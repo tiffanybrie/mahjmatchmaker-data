@@ -922,8 +922,20 @@
    ]
   },
   "works_for_holiday": {
+   "bam-bird-boutique--plaid-neoprene-green-with-pink": [
+    "green",
+    "dark"
+   ],
    "oh-my-mahjong--dapper-1-retired": [
     "earthy"
+   ],
+   "sunday-mahjong--rattan": [
+    "earthy"
+   ],
+   "bam-bird-boutique--plaid-neoprene-green-and-blue": [
+    "green",
+    "dark",
+    "simple"
    ],
    "tigre-de-tartan--estate-sale": [
     "red",
@@ -931,25 +943,13 @@
     "florals",
     "brights"
    ],
-   "oh-my-mahjong--dapper-2": [
-    "purple",
-    "dark"
-   ],
-   "sunday-mahjong--rattan": [
-    "earthy"
-   ],
-   "bam-bird-boutique--plaid-neoprene-green-with-pink": [
-    "green",
-    "dark"
-   ],
    "luxe-mahjong--the-polo-club": [
     "dark",
     "yellow"
    ],
-   "bam-bird-boutique--plaid-neoprene-green-and-blue": [
-    "green",
-    "dark",
-    "simple"
+   "oh-my-mahjong--dapper-2": [
+    "purple",
+    "dark"
    ]
   }
  },
