@@ -49,7 +49,7 @@ def crop(im, box):
 
 # 1. mats
 mcb = re.search(r'MCB=new Set\(\[([0-9, ]+)\]\);', h); chunk = max(int(v) for v in mcb.group(1).split(',')) + 1
-maxN = max(int(o['f'].split('/')[1].split('.')[0]) for o in M.values() if o.get('f', '').startswith('m/'))
+maxN = max(n_ for n_ in (int(o['f'].split('/')[1].split('.')[0]) for o in M.values() if o.get('f', '').startswith('m/')) if n_ < 900000)  # Nov 29: 99000x = special single files (OMM Lily/Starling), not chunk numbers
 chunk = max(chunk, maxN // 12 + 1); n0 = chunk * 12
 for x in SPEC['mats']:
     key = x['key']

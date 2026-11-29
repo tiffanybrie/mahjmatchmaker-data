@@ -61,7 +61,7 @@ assert [c['order'] for c in main] == list(range(1, len(main) + 1)) and len(hol) 
 figs = ''.join(figure(n, c, False) for n, c in enumerate(main, 1))
 hfigs = ''.join(figure(n, c, True) for n, c in enumerate(hol, 1))
 nb = len({c['brand'] for c in man})
-assert [c['mat'] for c in man[:3]] == ['Gilded Peacock', 'Deco Dragon (Mulberry)', 'Crane Cloud'], [c['mat'] for c in man[:3]]
+assert [c['mat'] for c in man if c['mat'] != 'Deco Deep & Gold (Pattern Side)'][:3] == ['Gilded Peacock', 'Deco Dragon (Mulberry)', 'Crane Cloud'], [c['mat'] for c in man[:4]]  # Nov 29: her added card sits #2
 top = ("My top mat picks for Bam Bird Boutique's Deco (Lagoon) tiles are the Deco Dragon mat in Mulberry by Bam Bird Boutique, "
        'and Reba and Viola by Britt Mills.')
 tpl = open(R + 'site/livepatch/juniper-album-nov07/juniper-codeblock.html').read()
