@@ -60,6 +60,7 @@ def footer(c):  # Nov 8 HARD RULE: the tiles are a partner, so the code band is 
     return 'SAVE WITH CODE : MAHJMATCH' if c['brand'] in NOPCT else '10% OFF  USE CODE : MAHJMATCH'
 cards, man = [], []; SO_USED = [0]; RUSE = {}
 for c in A['mats']:
+    if os.environ.get('ONLY') and c['name'] != os.environ['ONLY']: continue  # Nov 29: build a single added card
     nm, brand = c['name'], c['brand']
     src = Image.open(R + c['img']); m = flat(src).crop(tuple(c['box'])) if c.get('box') else crop(src)
     mr = []

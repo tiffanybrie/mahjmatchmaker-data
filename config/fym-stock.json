@@ -10242,6 +10242,16 @@
 "in": true,
 "how": "product page read Nov 22 (config/fym-adds-nov22-v12216.json)",
 "price": 75.0
+},
+"m:themahjonghouse.com/tmh-rbtm1?side=star-border": {
+"in": true,
+"how": "product page read Nov 29 (config/fym-adds-nov29-v1232.json)",
+"price": 135.0
+},
+"m:themahjonghouse.com/tmh-rbtm1?side=pattern": {
+"in": true,
+"how": "product page read Nov 29 (config/fym-adds-nov29-v1232.json)",
+"price": 135.0
 }
 }
 }

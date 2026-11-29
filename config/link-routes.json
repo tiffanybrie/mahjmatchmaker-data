@@ -707,8 +707,9 @@
     "themahjonghouse.pxf.io"
    ],
    "commission_pct": 4,
-   "notes": "4% on ShopMy, she takes it (application to their own program is in). ShopMy hands off through their Impact link (themahjonghouse.pxf.io); merchant 5% via Impact, her share 4%",
-   "source": "docs/shopmy-rates-oct20.md (ShopMy link-maker rate check) + memory affiliate-income"
+   "notes": "4% on ShopMy, she takes it (application to their own program is in). ShopMy hands off through their Impact link (themahjonghouse.pxf.io); merchant 5% via Impact, her share 4% | Nov 29: Deco Deep & Gold links are the URL ShopMy resolves to (themahjonghouse.com/products/...?im_ref=<her id>&irgwc=1...), copied from her ShopMy account; link_route_check accepts it via own_link_param (needs the im_ref).",
+   "source": "docs/shopmy-rates-oct20.md (ShopMy link-maker rate check) + memory affiliate-income",
+   "own_link_param": "im_ref=Qjhyn8Wv2xyZWruWQj1TdzyVUkrRyLQ1IVQtVs0"
   },
   "Tigre de Tartan": {
    "route": "code-site",

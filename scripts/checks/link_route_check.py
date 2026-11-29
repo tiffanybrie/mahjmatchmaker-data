@@ -164,6 +164,8 @@ def verdict(row, u, cache, resolve_it, tables):
             d = resolve_amzn(u, cache) if resolve_it else {'tag': tag}
             return (d.get('tag') == tag, f'amzn.to link without Associates tag {tag}')
         return (f'tag={tag}' in u, f'amazon.com link without Associates tag {tag}')
+    if route == 'shopmy-site' and row.get('own_link_param') and row['own_link_param'] in u and same(h, hosts):
+        return True, "her ShopMy link as ShopMy resolves it (brand's own store URL carrying her Impact id, own_link_param)"  # Nov 29: Mahjong House Deco Deep & Gold
     return False, f'plain {h} link, route is {route} (needs a go.shopmy.us link)'
 
 

@@ -16461,6 +16461,13 @@
      ]
     ],
     [
+     "themahjonghouse.com/tmh-rbtm1?side=pattern",
+     [
+      "www.bambirdboutique.com/wooden-mahjong-rack-pusher-set?v=53275469938997",
+      "www.bambirdboutique.com/wooden-mahjong-rack-pusher-set?v=52307844202805"
+     ]
+    ],
+    [
      "www.bambirdboutique.com/deco-neoprene-mahjong-mat-copy-2?v=67663098347829",
      [
       "www.bambirdboutique.com/wooden-mahjong-rack-pusher-set?v=53275469938997",
@@ -18198,6 +18205,13 @@
   "bam-bird-boutique-deco-indigo": {
    "m": [
     [
+     "themahjonghouse.com/tmh-rbtm1?side=pattern",
+     [
+      "www.bambirdboutique.com/wooden-mahjong-rack-pusher-set?v=52307844137269",
+      "www.bambirdboutique.com/wooden-mahjong-rack-pusher-set?v=52307844202805"
+     ]
+    ],
+    [
      "www.bambirdboutique.com/deco-neoprene-mahjong-mat-copy-2?v=67663098347829",
      [
       "www.bambirdboutique.com/wooden-mahjong-rack-pusher-set?v=52307844137269",
@@ -18595,6 +18609,13 @@
     ],
     [
      "www.bambirdboutique.com/deco-neoprene-mahjong-mat",
+     [
+      "www.bambirdboutique.com/wooden-mahjong-rack-pusher-set?v=52307844202805",
+      "www.bambirdboutique.com/wooden-mahjong-rack-pusher-set?v=53275469938997"
+     ]
+    ],
+    [
+     "themahjonghouse.com/tmh-rbtm1?side=pattern",
      [
       "www.bambirdboutique.com/wooden-mahjong-rack-pusher-set?v=52307844202805",
       "www.bambirdboutique.com/wooden-mahjong-rack-pusher-set?v=53275469938997"
@@ -43413,6 +43434,38 @@
     1,
     2,
     3
+   ],
+   "hid": false
+  },
+  "themahjonghouse.com/tmh-rbtm1?side=star-border": {
+   "n": "Deco Deep & Gold (Star Border Side)",
+   "bn": "The Mahjong House",
+   "f": "m/990012.webp",
+   "th": "m1232d9c4df4b",
+   "rt": false,
+   "mf": [
+    "dark",
+    "blue"
+   ],
+   "mt": [
+    0,
+    1
+   ],
+   "hid": false
+  },
+  "themahjonghouse.com/tmh-rbtm1?side=pattern": {
+   "n": "Deco Deep & Gold (Pattern Side)",
+   "bn": "The Mahjong House",
+   "f": "m/990013.webp",
+   "th": "m123203129f71",
+   "rt": false,
+   "mf": [
+    "dark",
+    "neutral"
+   ],
+   "mt": [
+    0,
+    1
    ],
    "hid": false
   }
