@@ -38,6 +38,7 @@ old_rows = [a for a in X['rows'] if str(a.get('added', '')).endswith('-sync') an
 X['rows'] = [a for a in X['rows'] if a not in old_rows]
 
 # --- the gallery as build_v5 makes it today (without rows from an earlier run of this script) ---
+_XORIG = open(XP).read()  # Nov 29: a dry run (no --write) stripped 939 sync rows from this file and a commit carried it; restored at the end unless --write
 json.dump(X, open(XP, 'w'), indent=1, ensure_ascii=False)
 try:
     out = subprocess.run([sys.executable, GAL + 'build_v5.py', REPO + 'builder/fym_fix_oct20/mat_audit_report.csv', GAL + 'phash_pairs_oct20.json'],
@@ -243,4 +244,4 @@ if WRITE:
     print('written', len(rows), 'rows + webps; img_commit = PENDING until the webps are committed; build_v6.py fills it from git (the commit that added the file)')
 else:
     for r in rows: os.remove(r['_tmp'])
-    json.dump(dict(X, rows=X['rows'] + old_rows), open(XP, 'w'), indent=1, ensure_ascii=False)  # dry run: leave the config as it was
+    open(XP, 'w').write(_XORIG)  # dry run: leave the config byte-for-byte as it was (Nov 29: the old rewrite lost 939 rows)

@@ -177,6 +177,11 @@
    "url": "https://mahjongrowandco.com/products/marlowe-green-mahjong-mat?sca_ref=12475363.JLitn0fWe79Xnn",
    "name": "Mahjong Row & Co. Marlowe Green",
    "why": "Nov 22: REMOVED brand (config/code-truth.json removed_brands; link route \"none\"): no code claim. FYM v122-14 carries /discount/MAHJMATCH on these 5 adds-nov17 mats; the gallery uses the same plain product link form as the 9 Mahjong Row mats already there. Decision for Tiffany whether these 5 belong in the gallery at all."
+  },
+  "wren-mats--winter-wreaths": {
+   "url": "https://www.wrenmats.com/mats/p/7jyl017326ffcjt7c2oo44pgt4u5p5-a4wz3-cpyhw",
+   "name": "Winter Wreaths",
+   "note": "Nov 29: stored link was truncated (404); live Squarespace page ends -cpyhw (read from /mats?format=json)"
   }
  }
 }
