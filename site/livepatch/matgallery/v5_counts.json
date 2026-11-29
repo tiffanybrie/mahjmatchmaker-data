@@ -922,11 +922,7 @@
    ]
   },
   "works_for_holiday": {
-   "oh-my-mahjong--dapper-2": [
-    "purple",
-    "dark"
-   ],
-   "sunday-mahjong--rattan": [
+   "oh-my-mahjong--dapper-1-retired": [
     "earthy"
    ],
    "tigre-de-tartan--estate-sale": [
@@ -935,8 +931,16 @@
     "florals",
     "brights"
    ],
-   "oh-my-mahjong--dapper-1-retired": [
+   "oh-my-mahjong--dapper-2": [
+    "purple",
+    "dark"
+   ],
+   "sunday-mahjong--rattan": [
     "earthy"
+   ],
+   "bam-bird-boutique--plaid-neoprene-green-with-pink": [
+    "green",
+    "dark"
    ],
    "luxe-mahjong--the-polo-club": [
     "dark",
@@ -946,10 +950,6 @@
     "green",
     "dark",
     "simple"
-   ],
-   "bam-bird-boutique--plaid-neoprene-green-with-pink": [
-    "green",
-    "dark"
    ]
   }
  },
@@ -1785,7 +1785,7 @@
    "accent": 70
   },
   "teal": {
-   "primary": 76,
+   "primary": 78,
    "also": 58,
    "accent": 30
   },
@@ -1811,7 +1811,7 @@
   },
   "dark": {
    "primary": 38,
-   "also": 174,
+   "also": 176,
    "accent": 35
   },
   "bw": {
@@ -1861,12 +1861,12 @@
   "orange": 200,
   "yellow": 115,
   "green": 653,
-  "teal": 164,
+  "teal": 166,
   "blue": 686,
   "purple": 170,
   "neutral": 460,
   "earthy": 487,
-  "dark": 247,
+  "dark": 249,
   "bw": 13,
   "simple": 231,
   "pastel": 294,
@@ -1883,12 +1883,12 @@
   "orange": 203,
   "yellow": 120,
   "green": 666,
-  "teal": 170,
+  "teal": 172,
   "blue": 697,
   "purple": 173,
   "neutral": 465,
   "earthy": 491,
-  "dark": 249,
+  "dark": 251,
   "bw": 13,
   "simple": 233,
   "pastel": 303,
@@ -1898,7 +1898,7 @@
   "holiday": 239,
   "multi": 0
  },
- "unique_active_mats": 1780,
+ "unique_active_mats": 1782,
  "retired": 29,
  "hidden": 18,
  "dedupe_groups": 12,

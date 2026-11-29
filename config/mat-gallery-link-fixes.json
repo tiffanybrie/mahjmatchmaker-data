@@ -174,14 +174,54 @@
    "why": "Nov 22: REMOVED brand (config/code-truth.json removed_brands; link route \"none\"): no code claim. FYM v122-14 carries /discount/MAHJMATCH on these 5 adds-nov17 mats; the gallery uses the same plain product link form as the 9 Mahjong Row mats already there. Decision for Tiffany whether these 5 belong in the gallery at all."
   },
   "mahjong-row-co--marlowe-green": {
-   "url": "https://mahjongrowandco.com/products/marlowe-green-mahjong-mat?sca_ref=12475363.JLitn0fWe79Xnn",
+   "url": "",
    "name": "Mahjong Row & Co. Marlowe Green",
-   "why": "Nov 22: REMOVED brand (config/code-truth.json removed_brands; link route \"none\"): no code claim. FYM v122-14 carries /discount/MAHJMATCH on these 5 adds-nov17 mats; the gallery uses the same plain product link form as the 9 Mahjong Row mats already there. Decision for Tiffany whether these 5 belong in the gallery at all."
+   "why": "shop link 404 (Nov 29 curl, product not in store products.json); no button, not retired"
   },
   "wren-mats--winter-wreaths": {
    "url": "https://www.wrenmats.com/mats/p/7jyl017326ffcjt7c2oo44pgt4u5p5-a4wz3-cpyhw",
    "name": "Winter Wreaths",
    "note": "Nov 29: stored link was truncated (404); live Squarespace page ends -cpyhw (read from /mats?format=json)"
+  },
+  "fait-a-main--le-madeline": {
+   "url": "",
+   "name": "Fait à Main Le Madeline",
+   "why": "shop link 404 (Nov 29 curl, product not in store products.json); no button, not retired"
+  },
+  "fait-a-main--saint-remy": {
+   "url": "",
+   "name": "Fait à Main Saint-Rémy",
+   "why": "shop link 404 (Nov 29 curl, product not in store products.json); no button, not retired"
+  },
+  "fait-a-main--texas-mon-amour-chocolate-blue": {
+   "url": "",
+   "name": "Fait à Main Texas Mon Amour Chocolate Blue",
+   "why": "shop link 404 (Nov 29 curl, product not in store products.json); no button, not retired"
+  },
+  "fait-a-main--texas-mon-amour-cream": {
+   "url": "",
+   "name": "Fait à Main Texas Mon Amour Cream",
+   "why": "shop link 404 (Nov 29 curl, product not in store products.json); no button, not retired"
+  },
+  "fait-a-main--texas-mon-amour-peach": {
+   "url": "",
+   "name": "Fait à Main Texas Mon Amour Peach",
+   "why": "shop link 404 (Nov 29 curl, product not in store products.json); no button, not retired"
+  },
+  "loveshackfancy--fleur": {
+   "url": "",
+   "name": "LoveShackFancy Fleur",
+   "why": "shop link 404 (Nov 29 curl, product not in store products.json); no button, not retired"
+  },
+  "mahjong-row-co--autumn-saffron": {
+   "url": "",
+   "name": "Mahjong Row & Co. Autumn Saffron",
+   "why": "shop link 404 (Nov 29 curl, product not in store products.json); no button, not retired"
+  },
+  "yolo-mahjong--pastel-chinese-garden": {
+   "url": "",
+   "name": "YOLO Mahjong Pastel Chinese Garden",
+   "why": "shop link 404 (Nov 29 curl, product not in store products.json); no button, not retired"
   }
  }
 }

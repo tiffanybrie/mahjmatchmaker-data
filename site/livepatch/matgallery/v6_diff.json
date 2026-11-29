@@ -1,9 +1,9 @@
 {
- "fym_version": "v122",
+ "fym_version": "v123",
  "before_rows": 793,
- "after_rows": 1749,
+ "after_rows": 1751,
  "before_active": 764,
- "after_active": 1690,
+ "after_active": 1692,
  "before_retired": 29,
  "after_retired": 59,
  "added": [
@@ -921,6 +921,8 @@
   "Sunday Mahjong | Blue Gingham Premium (sunday-mahjong--blue-gingham-premium)",
   "Sunday Mahjong | Blue Rattan Premium (sunday-mahjong--blue-rattan-premium)",
   "Sunday Mahjong | Green Gingham Premium (sunday-mahjong--green-gingham-premium)",
+  "The Mahjong House | Deco Deep & Gold (Pattern Side) (the-mahjong-house--deco-deep-gold-pattern)",
+  "The Mahjong House | Deco Deep & Gold (Star Border Side) (the-mahjong-house--deco-deep-gold-star-border)",
   "The Mahjong House | Ruby Table Double-Sided (the-mahjong-house--ruby-table-double-sided)",
   "Tuckernuck | In Full Bloom (Oh My Mahjong x Tuckernuck) (tuckernuck--in-full-bloom-oh-my-mahjong-x-tuckernuck)",
   "Waiting On Martha | Cocktails Double Sided (waiting-on-martha--cocktails-double-sided)",
@@ -1083,6 +1085,7 @@
   "Ozark Mahjongg": 3,
   "Southern Living": 3,
   "Sunday Mahjong": 3,
+  "The Mahjong House": 3,
   "Waiting On Martha": 3,
   "Wren Mats": 3,
   "Anders Ruff": 2,
@@ -1097,7 +1100,6 @@
   "Mary Benson": 1,
   "Royal Mahjong Society": 1,
   "Soirée All Day": 1,
-  "The Mahjong House": 1,
   "Tuckernuck": 1
  }
 }
