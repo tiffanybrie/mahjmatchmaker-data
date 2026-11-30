@@ -187,7 +187,8 @@
   "schedule": "unknown",
   "minimum": "unknown",
   "hold_days": "unknown",
-  "source": "dashboards + payment emails read Nov 4"
+  "source": "dashboards + payment emails read Nov 4",
+  "schedule_note": "Paid $101.34 Nov 29-30 for orders through Oct 19 (PayPal payer name: Pacific Edge Innovations LLC); support@viroramahjong.com email with receipt. Cadence still not stated."
  },
  "Amanda Toppe Living": {
   "network": "GoAffPro",
@@ -274,5 +275,11 @@
   "coupon": "MAHJMATCH (auto-applied via the link)",
   "tax_field": "0 (Tiffany Nov 4)",
   "source": "Tiffany Nov 4 3:27pm + dashboard screenshots"
+ },
+ "Lemondrop Mahjong Co.": {
+  "network": "UpPromote (own)",
+  "account_email": "mahjmatchmaker@",
+  "method": "PayPal",
+  "schedule": "monthly on the 1st for the previous month's completed sales (their welcome email Nov 26)"
  }
 }

@@ -11,7 +11,7 @@ Thanks so much, as always, for being a partner brand!
 
 Recipients (owed per tracker Nov 17, no payout yet / schedule unknown):
 - Mahj Mood ($372.78, never paid; GoAffPro): address unknown (no email on site/inbox) -> find on Mon
-- Virora Mahjong ($258.30, never paid; GoAffPro): support@viroramahjong.com
+- (DROPPED Nov 30: Virora paid $101.34 Nov 29 for orders through Oct 19, as Pacific Edge Innovations LLC; they pay on their own)
 - Anders Ruff ($294.71, never paid; UpPromote Marketplace): joanna@andersruff.com
 - Mini Mahjer ($196.94, never paid): marian@minimahjer.com
 - Mac + Miller ($115.02, never paid): partnerships@macandmillermahjong.com
