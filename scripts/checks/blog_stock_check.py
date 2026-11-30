@@ -3,7 +3,7 @@
 retired items without noting them as retired and that they can be found secondhand via Facebook groups... We'd rather send them to
 [a brand] where they can buy"). Reads every /blog/ post in the sitemap, checks every Shopify product link (/products/<handle>.js),
 and lists links whose product is GONE (retired/removed) or sold out, unless the sentence around it already says 'retired' or 'sold out'.
-Run weekly (Monday desk cleanup) and before any blog publish. usage: python3 scripts/checks/blog_stock_check.py [--post <slug>]"""
+FIX RULE (Tiffany Nov 30 1:10pm): never a blanket delete. Retired = "Retired but worth looking for" section (secondhand via Facebook groups), plus a live alternative; holiday items sold out = usually seasonal ("sold out for now, usually back next season"). Run weekly (Monday desk cleanup) and before any blog publish. usage: python3 scripts/checks/blog_stock_check.py [--post <slug>]"""
 import re, sys, json, html, subprocess, concurrent.futures as cf
 get = lambda u: subprocess.run(['curl', '-sL', '--max-time', '20', u], capture_output=True, text=True).stdout
 posts = sorted(set(re.findall(r'<loc>(https://www\.mahjmatchmaker\.com/blog/[^<]+)</loc>', get('https://www.mahjmatchmaker.com/sitemap.xml'))))
