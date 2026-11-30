@@ -56,15 +56,16 @@ for sec in ('this_week', 'coming_soon', 'just_dropped', 'sales'):
             fails.append(f'[2] {b}: Coming soon item dated {x["date"]} has passed: move it to Just dropped with what happened ("{what}")')
         # [2b] Nov 30 12:31pm (Tiffany: "You knew that the launch for Oasis tiles was today, but you did nothing to update Brand Watch"):
         # any visible item (not only Coming soon) still worded as a future launch, or marked SOON, after its launch time has passed.
-        if sec in ('this_week', 'just_dropped') and x.get('date'):
+        if sec in ('this_week', 'just_dropped', 'coming_soon') and x.get('date'):
             _due = x['date'][:10] < TODAY.isoformat()
             if x['date'][:10] == TODAY.isoformat():
                 _m = re.search(r'(\d{1,2})(?::(\d\d))?\s*(am|pm)\s*(CT|ET)?', str(x.get('time') or '') + ' ' + x.get('what', ''), re.I)
+                _due = True   # Tiffany 12:38pm: "If it's today's date, then it's launched" (unless a later time today is given)
                 if _m:
                     _h = int(_m.group(1)) % 12 + (12 if _m.group(3).lower() == 'pm' else 0) + (1 if (_m.group(4) or 'CT').upper() == 'CT' else 0)
                     _now = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=-5)))
                     _due = (_now.hour, _now.minute) >= (_h, int(_m.group(2) or 0))
-            if _due and (x.get('urgency') == 'SOON' or re.search(r'\b(launch(es)?|drops?|arriv(es|ing)|opens?|goes live)\s+(today|tomorrow|mon|tue|wed|thu|fri|sat|sun|\d)', x.get('what', ''), re.I)):
+            if _due and (sec == 'coming_soon' or x.get('urgency') == 'SOON' or re.search(r'\b(launch(es)?|drops?|arriv(es|ing)|opens?|goes live)\s+(today|tomorrow|mon|tue|wed|thu|fri|sat|sun|\d)', x.get('what', ''), re.I)):
                 fails.append(f'[2b] {b}: launch time {x["date"][:10]} {x.get("time") or ""} has passed but the item still reads as upcoming: reword it to out now ("{what}")')
         if sec == 'sales':
             e = end_date(x)
