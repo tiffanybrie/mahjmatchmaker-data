@@ -5,18 +5,19 @@
   {
    "partner": true,
    "urgency": "NOW",
-   "found": "2026-11-25T09:40",
-   "day": "Thu 11/26",
-   "date": "2026-11-26",
+   "found": "2026-11-30T13:50",
+   "day": "Mon 11/30",
+   "date": "2026-11-30",
    "brand": "Bam Bird Boutique",
    "new": true,
-   "what": "Deco Indigo goes on sale Thursday 11/26 as a very short preorder. Orders are expected to ship Dec 10-15.",
+   "what": "Deco Indigo tiles are on sale now as a short preorder ($350 with bag, $370 with Lucite box; IG reel Mon 11/30 12:23pm ET). Orders are expected to ship Dec 10-15.",
    "tag": "tiles",
-   "buy": "https://www.bambirdboutique.com",
-   "url": "https://www.bambirdboutique.com",
+   "buy": "https://www.bambirdboutique.com/products/deco-tile-set",
+   "url": "https://www.bambirdboutique.com/products/deco-tile-set",
    "source": "IG reel Tue 11/24 7:09pm ET",
-   "source_link": "https://www.instagram.com/reel/DgJNALCRrDM/",
-   "source_kind": "social"
+   "source_link": "https://www.instagram.com/reel/DgX6SocRjjx/",
+   "source_kind": "social",
+   "time": "LIVE now (preorder)"
   },
   {
    "date": "2026-11-18",
@@ -316,6 +317,37 @@
      "what": "Rosemary Beach Tiles + Mat bundle and Coral & Coast Holiday Bundle launch Tue 11/24 at 1pm ET. Product pages are published but not purchasable yet."
     }
    ]
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-11-30T13:50",
+   "date": "2026-12-01",
+   "day": "Tue 12/1",
+   "time": "4pm CT",
+   "brand": "Tigre de Tartán (image-only)",
+   "what": "The Katherine Hartman x Tigre de Tartán Birdsong mat ($225) returns Tue 12/1 at 4pm CT. No promo codes on this collab.",
+   "tag": "mat",
+   "buy": "https://tigredetartan.com/products/katherine-hartman-x-tigre-de-tartan",
+   "url": "https://tigredetartan.com/products/katherine-hartman-x-tigre-de-tartan",
+   "source": "email (Tartan Tattler Mon 11/30)",
+   "source_kind": "email"
+  },
+  {
+   "brand": "Tigre de Tartan",
+   "partner": true,
+   "urgency": "NOW",
+   "date": "2026-12-01",
+   "day": "Tue 12/1",
+   "time": "4pm CT",
+   "what": "Mahj Pit's Merry Merry Holiday Travel Tiles ($465), made for Tigre de Tartán, go on sale Tue 12/1 at 4pm CT in a very small allotment.",
+   "tag": "tiles",
+   "url": "https://tigredetartan.com/products/merry-merry-holiday-travel-tiles-mahj-pit-for-tigre",
+   "buy": "https://tigredetartan.com/products/merry-merry-holiday-travel-tiles-mahj-pit-for-tigre",
+   "img": "https://cdn.shopify.com/s/files/1/0567/2566/7876/files/DO01020593.jpg?v=1795993034",
+   "found": "2026-11-30T13:50",
+   "source": "email (Tartan Tattler Mon 11/30)",
+   "source_kind": "email"
   }
  ],
  "coming_soon": [
@@ -682,15 +714,6 @@
    "action": "HIDDEN Nov 22 (STANDING RULE): never show Royal's Heirloom Crown Jewels on Brand Watch. See top-level never_show; the builder drops any such item."
   },
   {
-   "brand": "Tigre de Tartán",
-   "partner": true,
-   "what": "The Katherine Hartman x Tigre de Tartán Birdsong mat ($225) is coming back soon, no date yet. No promo codes on this collab.",
-   "tag": "mat",
-   "urgency": "LATER",
-   "source": "https://tigredetartan.com/products/katherine-hartman-x-tigre-de-tartan",
-   "url": "https://tigredetartan.com/products/katherine-hartman-x-tigre-de-tartan"
-  },
-  {
    "brand": "Mah Jongg Maven",
    "partner": true,
    "what": "A Diet Coke tile set and mats are in the works; followers are voting on the slogans. No name or date yet.",
@@ -820,6 +843,23 @@
   }
  ],
  "just_dropped": [
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-11-30T13:50",
+   "date": "2026-11-30",
+   "day": "Mon 11/30",
+   "time": "Back in stock",
+   "brand": "Mahjong by SI",
+   "what": "Fall on the Wild Side mat is back in stock ($100 to $140, neoprene or faux leather).",
+   "tag": "mat",
+   "new": true,
+   "buy": "https://www.mahjongbysi.com/products/fall-on-the-wild-side-mahjong-mat",
+   "url": "https://www.mahjongbysi.com/products/fall-on-the-wild-side-mahjong-mat",
+   "img": "https://cdn.shopify.com/s/files/1/0688/5182/6771/files/download_c90bfedf-ab54-45a6-9c07-11879d9027d2.png?v=1790019708",
+   "source": "store diff Mon 11/30 1:30pm",
+   "source_kind": "store"
+  },
   {
    "partner": true,
    "urgency": "NOW",
@@ -1238,23 +1278,6 @@
    "url": "https://sweetjojodesigns.com/products/mahjmat-seaside-bu-port-mahjong-mat-for-table",
    "buy": "https://sweetjojodesigns.com/products/mahjmat-seaside-bu-port-mahjong-mat-for-table",
    "img": "https://cdn.shopify.com/s/files/1/0714/9315/6947/files/Seaside-BU-PORT_MahjMat_MAIN_LARGE_daefcf10-ffb1-407e-8037-75b97433b938.jpg?v=1794335823",
-   "found": "2026-11-30T12:46",
-   "source": "store, Main sweep Mon 11/30",
-   "source_kind": "store"
-  },
-  {
-   "brand": "Tigre de Tartan",
-   "partner": true,
-   "new": true,
-   "urgency": "NOW",
-   "date": "2026-11-29",
-   "day": "Sun 11/29",
-   "time": "Out now",
-   "what": "NEW Merry Merry Holiday Travel Tiles, made by Mahj Pit for Tigre de Tartán ($465).",
-   "tag": "tiles",
-   "url": "https://tigredetartan.com/products/merry-merry-holiday-travel-tiles-mahj-pit-for-tigre",
-   "buy": "https://tigredetartan.com/products/merry-merry-holiday-travel-tiles-mahj-pit-for-tigre",
-   "img": "https://cdn.shopify.com/s/files/1/0567/2566/7876/files/DO01020593.jpg?v=1795993034",
    "found": "2026-11-30T12:46",
    "source": "store, Main sweep Mon 11/30",
    "source_kind": "store"
@@ -4089,7 +4112,7 @@
    "url": ""
   }
  ],
- "updated": "2026-11-30T12:52",
+ "updated": "2026-11-30T13:50",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
