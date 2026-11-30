@@ -67,3 +67,9 @@ Method note: the favorites menu only updates after a reload, so each add was con
 - Spools (partner, approved Nov 18): spools.com footer still has no Instagram link; NOT followed (never guess a handle). Still open.
 - Sunday Mahjong read in Chrome (Planoly can't): newest unpinned posts are reels: velvet pouch unboxing, tartan acrylic racks, a shipping-delay reel, holiday game card, mini vs standard Hummingbird tiles. No dates shown on the grid. Non-partner, so not on the reshare list.
 - Favorites now about 44 of 50 (40 at Oct 21 + 8 later adds + Betty June + 3 today, minus none): room for partners still.
+
+## Nov 30 (Monday brand watch, Chrome signed in as @mahjmatchmaker)
+- Lemondrop Mahjong Co. (new partner, approved Nov 25; code MahjMatch 10%): @Lemondrop_Mahjong_Co, verified from the Follow-us/social block in the lemondropmahjongco.com footer (curl, one instagram.com link). Added to ig-handles.json. FOLLOWED + ADDED TO FAVORITES, reload-confirmed ("Remove from favorites"). Favorites now about 45 of 50.
+- New ShopMy brands this week: none (ShopMy crosscheck Nov 30: no brand new since Nov 23; The Mahjong House +8 pins and Dreamframer Art +1 pin, both already followed). Etsy favourite shops not re-scanned this run.
+- Spools (partner, approved Nov 18): spools.com footer still has no Instagram link; NOT followed. Still open.
+- Sunday Mahjong read in Chrome (Planoly can't): grid is all reels (who designs Sunday tiles, velvet pouch, tartan acrylic racks, shipping-delay, holiday game card, tablescape). No dates shown. Non-partner for reshares, so not on the list.
