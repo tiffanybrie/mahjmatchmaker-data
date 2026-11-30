@@ -77,6 +77,23 @@ if '--stores' in sys.argv:   # [6] = what scripts/watch/brand_watch_autoadd.py w
         if l.startswith('  + '): fails.append('[6] not on Brand Watch: ' + l[4:] + ' (run scripts/watch/brand_watch_autoadd.py)')
     age = (datetime.datetime.now(datetime.timezone.utc) - datetime.datetime.fromisoformat(json.load(open(R + 'docs/status/partner-launches.json'))['run_at'])).total_seconds() / 3600
     if age > 12: fails.append(f'[6] store read is {age:.0f}h old: run python3 scripts/watch/partner_launch_watch.py first')
+if '--stores' in sys.argv:   # [6b] Nov 30 (Tiffany 12:44pm: Miss Mahjong's Black Friday was "all over their homepage" and not on Brand Watch,
+    # "21 Black Friday deals... but we have over 45 partner brands"): every partner homepage is read; a sale banner there with no visible
+    # sale/Black Friday card for that brand FAILS. Newsletter sign-up offers ("off your first order") are not sales.
+    import urllib.request, html as _h
+    sys.path.insert(0, R + 'scripts/watch'); import importlib; _plw = importlib.import_module('partner_launch_watch')
+    _vis = {n(x['brand']) for x in d['sales'] + d['this_week'] + d['just_dropped'] + d['coming_soon'] if x.get('partner') and not x.get('hidden') and (x in d['sales'] or x.get('bf') or re.search(r'sale|% off|black friday|cyber', x.get('what', ''), re.I))}
+    _SALE = re.compile(r'black friday|cyber monday|cyber week|\b\d{1,2}\s?% off (?:everything|sitewide|site wide|all)|sitewide|site wide sale|bogo|buy one|gift with purchase|biggest sale|holiday sale', re.I)
+    def _home(dom):
+        try:
+            t = urllib.request.urlopen(urllib.request.Request('https://' + dom, headers={'User-Agent': 'curl/8.5.0'}), timeout=20).read().decode('utf-8', 'ignore')
+        except Exception: return None
+        t = re.sub(r'<script.*?</script>|<style.*?</style>', ' ', t, flags=re.S); t = _h.unescape(re.sub(r'<[^>]+>', ' ', t)); t = re.sub(r'\s+', ' ', t)
+        return [t[max(0, m.start() - 60):m.end() + 80] for m in _SALE.finditer(t) if not re.search(r'first order|sign up|subscribe|welcome', t[max(0, m.start() - 60):m.end() + 80], re.I)]
+    with cf.ThreadPoolExecutor(10) as ex:
+        for (dom, b), hits in zip(_plw.STORES.items(), ex.map(_home, _plw.STORES.keys())):
+            if hits and n(b) not in _vis and not any(n(b).startswith(v) or v.startswith(n(b)) for v in _vis if v) and n(b) not in NONPARTNER and 'splash' not in n(b) and any(k and (k == n(b) or k.startswith(n(b)) or n(b).startswith(k)) for k in list(pct) + list(terms)):
+                fails.append(f'[6b] {b}: their homepage shows a sale ("{hits[0].strip()[:110]}") and Brand Watch has no visible sale card for them')
 if '--stores' in sys.argv or '--images' in sys.argv:   # [7] Nov 24 (Tiffany 10:45am: broken Sadie Jane photo on the live page). Brands (OMM)
     # RENAME their Shopify image files when a listing goes live; the old file then breaks in shoppers' browsers, though a cloud fetch and a
     # cloud headless Chrome still get it from cache (checked Nov 24: both said fine). So: every card photo on a Shopify CDN must be one of the

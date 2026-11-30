@@ -22,18 +22,19 @@ def is_partner(b):
     k = n(b)
     return k not in SKIPB and any(p and (p == k or p.startswith(k) or k.startswith(p)) for p in partners)
 txt = ' '.join((x.get('what', '') + ' ' + str(x.get('buy', '')) + ' ' + str(x.get('url', '')) + ' ' + ' '.join(x.get('handles') or [])).lower() for s in ('this_week', 'coming_soon', 'just_dropped', 'sales') for x in d[s])
-STOP = set('mahjong mahj tiles tile set mat mats the and of with a in rack racks bundle pre order preorder full size travel new edition collection sleek surface american double sided made usa sleeksurface'.split())
+STOP = set('playing print artist designs design limited mahjong mahj tiles tile set mat mats the and of with a in rack racks bundle pre order preorder full size travel new edition collection sleek surface american double sided made usa sleeksurface'.split())
 def on_page(r):
     if r['handle'] in txt: return True
     w = [x for x in re.findall(r"[a-z0-9']+", r['title'].lower()) if x not in STOP and len(x) > 2]
-    if bool(w) and sum(x in txt for x in w) >= max(1, (len(w) + 1) // 2): return True
+    # Nov 30: was 'half the name words' -> Miss Mahjong Marigold Playing Mat counted as on the page because 'playing' was in the China Cabinet card.
+    if bool(w) and all(re.search(r'\b' + re.escape(x) + r'\b', txt) for x in w): return True
     return any(f'{a} {b}' in txt or f'{a} to {b}' in txt for a, b in zip(w, w[1:]))   # 'Summit to Sea' = two name words together
 cut = (datetime.date.today() - datetime.timedelta(days=10)).isoformat()
 now = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=-5)))
 by = {}
 for r in L.get('recent', []) + [e for e in L.get('events', []) if e.get('ev') == 'new']:
     if r.get('kind') not in ('tiles', 'mat', 'rack', 'travel tiles'): continue
-    if re.search(r'tablecloth|printable|pillow|placemat|napkin|runner|sweatshirt|tee\b|bag|pouch|tray|coaster|ornament|sticker|candle|scarf|notepad|mouse|cutting board|apron|oven|toaster', r['title'], re.I): continue   # the watcher's kind guess calls a tablecloth a 'mat'
+    if re.search(r'tablecloth|printable|pillow|placemat|napkin|runner|sweatshirt|tee\b|bag|pouch|tray|coaster|ornament|sticker|candle|scarf|notepad|mouse|cutting board|apron|oven|toaster|magnet', r['title'], re.I): continue   # the watcher's kind guess calls a tablecloth a 'mat'
     if (r.get('when') or now.date().isoformat()) < cut or not is_partner(r['brand']) or on_page(r): continue
     if any(x['handle'] == r['handle'] for x in by.get(r['brand'], [])): continue
     by.setdefault(r['brand'], []).append(r)
