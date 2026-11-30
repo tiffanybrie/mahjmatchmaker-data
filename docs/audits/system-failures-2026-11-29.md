@@ -31,3 +31,7 @@
 - What: Bespoke changed the product's handle. The mat was already in FYM as two split square cards (Side A: Pool, Side B: Ski Lift) on the old handle; the sweep saw the new handle as a new product and 1.23.4 added a third, unsplit card (then hidden as 'photo is the artwork').
 - Why: the sweep and adds scripts compare handles only; a renamed listing looks new, and nothing checks whether an existing same-brand item's page just died.
 - Fix: 1.23.6 repointed both split cards to the new handle and hid the copy. Mechanical: adds1242.py (template for every later adds script) refuses a new item whose handle shares 85%+ of its words with an existing same-brand item whose page is gone, and says to repoint instead.
+
+## Nov 30 ~5pm: Juniper's small tile photo was a scattered cut-out, Dandy's had a baked-in circle (Tiffany 4:57pm)
+- Why: the small 'pile' thumbnail and the big photo are separate fields; album rule 3 (album photo = canon) was only checked on the big photo; Dandy's file was an old circle-cropped export.
+- Fix: 1.24.6 (Juniper thumb from its album pile; Dandy = square inside the circle). Audit method (Playwright, % near-white pixels in each set's pile thumb) found only these among ALBUM sets; ~40 catalog sets use the brand's own scattered-on-white photo, which is their real photo. Next gate: fym_gate check that an album set's pile thumb comes from its album photo (OVERDUE).
