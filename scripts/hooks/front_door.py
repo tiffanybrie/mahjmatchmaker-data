@@ -107,6 +107,14 @@ try:
     r=subprocess.run(['python3','scripts/watch/new_product_ledger.py','--front'],capture_output=True,text=True,timeout=90)
     if r.stdout.strip(): out.insert(0,r.stdout.strip())
 except Exception: pass
+# Nov 30 (Tiffany 1:13pm: we must receive a newsletter from every brand that sends one): coverage file must be fresh and gaps worked.
+try:
+    import datetime as _dt
+    _ns=json.load(open('config/newsletter-status.json'))
+    _age=(_dt.datetime.now()-_dt.datetime.fromisoformat(_ns['checked'])).days
+    if _age>7 or _ns.get('missing'):
+        out.append(f"NEWSLETTERS: {len(_ns.get('missing',{}))} partners not sending us newsletters ({', '.join(list(_ns.get('missing',{}))[:6])}...); last full check {_ns['checked'][:10]}. Sign them up (docs/PARTNER-NEWSLETTERS.md), recheck Gmail weekly, update config/newsletter-status.json.")
+except Exception: pass
 # Nov 10 10:33pm (Tiffany: new affiliates get forgotten and left out of everything): new partners with open onboarding steps.
 try:
     r=subprocess.run(['python3','scripts/checks/partner_checklist.py','--front'],capture_output=True,text=True,timeout=30)

@@ -50,3 +50,5 @@ Run this list top to bottom the day an album goes live. Every item is Claude's j
 
 ## OMM albums: no tile pick (Tiffany Nov 24 1:13am)
 Oh My Mahjong albums use the OMM tile pile photo as the tile image. Never send her a tile-pick sheet for an OMM set: start the album the moment the set is announced.
+
+- [ ] MASCULINE SET? (Tiffany Nov 30 1:13pm) If the set has masculine tones (wood, navy, forest/hunter green, brown, plaid, tortoise), add it to /blog/best-mahjong-sets-for-men (tile-pile photo, shop link first, price with MAHJMATCH) AND its album to the "My masculine tile match albums" section there + /masculine-mahjong-tile-matches. Pending now: Beaumont, Origami Timber, Hunt Club albums when they go live.

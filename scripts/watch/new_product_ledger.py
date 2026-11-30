@@ -60,6 +60,8 @@ for key, row in led['rows'].items():
     if splash and row['kind'].startswith('tiles'): why.append('never: Splash tile sets')
     if splash and not row['kind'].startswith('tiles'): why.append('big-catalog quota: 10 per coverage run (Partner coverage owner)')
     row['hold'] = '; '.join(why) or row.get('hold_manual', '')
+    # Tiffany Nov 30 1:13pm: a new set with masculine tones triggers an update of /blog/best-mahjong-sets-for-men (+ the masculine albums page)
+    row['men_post'] = bool(re.search(r'wood|walnut|timber|oak|tortoise|navy|forest|hunter|olive|plaid|tartan|leather|cognac|chestnut|brown|hunt|duck|golf|whiskey|bourbon|camp|lodge', row['title'], re.I))
     row['done'] = bool((row['brand_watch'] or splash) and (row.get('fym') or row['hold']))
 json.dump(led, open(LED, 'w'), indent=1, ensure_ascii=False)
 open_rows = [(k, r) for k, r in led['rows'].items() if not r['done']]
@@ -70,6 +72,8 @@ if '--front' in sys.argv:
         for k, r in old: by.setdefault(r['brand'], []).append(r['title'][:40] + ('' if r['brand_watch'] else ' [not on Brand Watch]') + ('' if r.get('fym') else ' [not in FYM]'))
         print(f'NEW PRODUCTS NOT FINISHED ({len(old)} over 24h; done = Brand Watch + Find Your Mat-ch + Mat Gallery, one release): ' + ' | '.join(f'{b}: ' + ', '.join(v[:3]) + (f' +{len(v)-3}' if len(v) > 3 else '') for b, v in by.items())[:900])
     sys.exit(0)
+men=[r['title'][:40] for r in led['rows'].values() if r.get('men_post') and not r.get('men_done')]
+if men and '--front' not in sys.argv: print('MEN POST UPDATE NEEDED (set men_done when added to /blog/best-mahjong-sets-for-men): ' + ', '.join(men))
 print(f'NEW PRODUCT LEDGER (FYM {ver}): {len(led["rows"])} rows, {len(open_rows)} open')
 for k, r in sorted(open_rows, key=lambda x: x[1]['brand']):
     print(f"  {r['brand']:24} {r['kind']:10} {r['title'][:55]:55} BW={'Y' if r['brand_watch'] else '-'} FYM={'Y' if r.get('fym') else '-'}  {k}")
