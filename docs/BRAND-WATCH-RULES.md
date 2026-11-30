@@ -116,3 +116,7 @@ Nothing else gets built automatically.
 ## Where sales come from (Tiffany Nov 11 12:08pm)
 - Never scrape a partner's SALE off their social (it bypasses our code: "working a little too hard for them"). A sale is a candidate only if the brand sent it to us (affiliate update / partner email), or it is huge public news (OMM warehouse sale, Black Friday). Record `source_kind`: email | social | store. Social-sourced sales stay hidden; the watch doesn't even ask.
 - Buy links: an explicit `buy` always wins; the page never word-guesses a product unless the kind matches (tiles/mat/rack/table/tablecloth, travel vs full size). Two bad guesses found Nov 11: Noli June table -> tablecloth; Cabana Club full-size tiles -> a scratch-and-dent mat.
+
+## LAUNCH DAY = LAUNCHED (Tiffany Nov 30 12:38pm: "If it's today's date, then it's launched. It's in the just launched section.")
+- An item dated today is launched (unless it names a later time today). The moment its date/time arrives it moves to Just dropped, worded "out now", and the website page is published. Gate [2b] fails any item in any section (Coming soon included) still reading as upcoming once its moment has passed; it shows on the front door every message.
+- Every dated launch gets a LAUNCH FLIP wake at its launch time (+5 min) the day it is added to the list (send_later from the chat, or the next attended chat if a scheduled run added it), so the flip never waits for the next watch run. Set Nov 30: Wed 12/2 9:10am ET, Thu 12/3 11:05am ET, Tue 12/8 5:05pm ET.
