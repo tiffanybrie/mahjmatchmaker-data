@@ -10252,6 +10252,26 @@
 "in": true,
 "how": "product page read Nov 29 (config/fym-adds-nov29-v1232.json)",
 "price": 135.0
+},
+"m:www.ohmymahjong.com/lily-mat-in-tube": {
+"in": true,
+"how": "product page read Nov 29 (pre-launch items: not purchasable until launch, not sold out) (config/fym-adds-nov30-v1233.json)",
+"price": 90.0
+},
+"m:www.ohmymahjong.com/starling-mat-in-tube": {
+"in": true,
+"how": "product page read Nov 29 (pre-launch items: not purchasable until launch, not sold out) (config/fym-adds-nov30-v1233.json)",
+"price": 90.0
+},
+"t:www.ohmymahjong.com/oasis-mahjong-tiles": {
+"in": true,
+"how": "product page read Nov 29 (pre-launch items: not purchasable until launch, not sold out) (config/fym-adds-nov30-v1233.json)",
+"price": 475.0
+},
+"t:www.ohmymahjong.com/beaumont-mahjong-tiles": {
+"in": true,
+"how": "product page read Nov 29 (pre-launch items: not purchasable until launch, not sold out) (config/fym-adds-nov30-v1233.json)",
+"price": 475.0
 }
 }
 }

@@ -1693,12 +1693,14 @@
  },
  "beaumont": {
   "back": "#633314",
-  "type": "tortoise",
-  "src": "tortoiseshell back measured on the OMM pile shot assets/tiles/album/beaumont.jpg (Nov 24 2026; amber mid tone, dark side #2f1c12). Cobalt + chartreuse are the side layers."
+  "type": "pattern",
+  "src": "tortoiseshell back measured on the OMM pile shot assets/tiles/album/beaumont.jpg (Nov 24 2026; amber mid tone, dark side #2f1c12). Cobalt + chartreuse are the side layers.; Nov 29 v1233: Table view patch = 2x2 sheet of 4 real backs from assets/tiles/album/beaumont.jpg (builder/table_view/patch_sheet_nov20.py boxes 990,110,1270,470 860,830,1060,1030 250,1300,460,1500 1500,1680,1690,1860)",
+  "patch": "assets/table-view/backs/beaumont.webp"
  },
  "oasis": {
   "back": "#5d6655",
   "type": "pattern",
-  "src": "marbled jade/sage back measured on the OMM pile shot assets/tiles/album/oasis.jpg (Nov 24 2026; light swirl #7a7870). Teal + orchid pink are the side layers."
+  "src": "marbled jade/sage back measured on the OMM pile shot assets/tiles/album/oasis.jpg (Nov 24 2026; light swirl #7a7870). Teal + orchid pink are the side layers.; Nov 29 v1233: Table view patch = 2x2 sheet of 4 real backs from assets/tiles/album/oasis.jpg (builder/table_view/patch_sheet_nov20.py boxes 1620,1030,2100,1800 2050,3280,2600,3820 2050,4640,2550,5290 1450,280,2000,640)",
+  "patch": "assets/table-view/backs/oasis.webp"
  }
 }

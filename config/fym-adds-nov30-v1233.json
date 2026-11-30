@@ -1,0 +1,99 @@
+{
+ "_about": "FYM 1.23.3 adds (Nov 29 2026, staged; Main asked): OMM Oasis + Beaumont tile sets (catalog, m=[]). Link fields copied from the live OMM pattern (Sadie Jane/Serendipity: code-site route, config/link-routes.json 'Oh My Mahjong'). Tile photos = the album photos assets/tiles/album/<set>.jpg (canon rule 3; OMM pile shots 05-Tile_*_f, tile backs + side layers + faces). Walls: pattern patches cut from 4 real backs in the same photo (builder/table_view/patch_sheet_nov20.py), median back colour. Prices from /products/<handle>.json Nov 29 ($475, code 10%). Oasis + Starling not purchasable yet on Nov 29 (product .js available=false; launch Mon Nov 30 10am CT) -> pre. The Lily and Starling mats were ALREADY in the app (round-2 preview r2-nov23, carried into 1.23.x): this release keeps their entries and photos (flat render 01, all listing photos viewed Nov 29: Lily 5, Starling 4), adds the repo records (flags, locks, stock) they never got, marks Starling pre, and colour-ranks both (gate [107]).",
+ "made": "2026-11-29",
+ "tiles": [
+  {
+   "key": "www.ohmymahjong.com/oasis-mahjong-tiles",
+   "slug": "oasis",
+   "name": "Oasis",
+   "bn": "Oh My Mahjong",
+   "u": "https://ohmymahjong.com/discount/MAHJMATCH?redirect=%2Fproducts%2Foasis-mahjong-tiles",
+   "u0": "https://www.ohmymahjong.com/products/oasis-mahjong-tiles",
+   "dc": "https://mahjmatchmaker.com/oh-my-mahjong-discount-code",
+   "pa": true,
+   "img": "assets/tiles/album/oasis.jpg",
+   "tc": "#5d6655",
+   "group": [
+    "Green",
+    "Natural Patterns"
+   ],
+   "back": {
+    "b": "#5d6655",
+    "patch": "assets/table-view/backs/oasis.webp",
+    "boxes": "1620,1030,2100,1800 2050,3280,2600,3820 2050,4640,2550,5290 1450,280,2000,640",
+    "b_why": "album colour-card back (config/tableview-back-colors.json, Nov 24); the patch carries the real pattern"
+   },
+   "pt": [
+    475.0,
+    427.5,
+    1
+   ],
+   "pre": 1,
+   "oos": 0,
+   "hol": false,
+   "tc_why": "gate [103]: a card title is the tile back colour (dark back: config/colorcards.json backs[0])"
+  },
+  {
+   "key": "www.ohmymahjong.com/beaumont-mahjong-tiles",
+   "slug": "beaumont",
+   "name": "Beaumont",
+   "bn": "Oh My Mahjong",
+   "u": "https://ohmymahjong.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fbeaumont-mahjong-tiles",
+   "u0": "https://www.ohmymahjong.com/products/beaumont-mahjong-tiles",
+   "dc": "https://mahjmatchmaker.com/oh-my-mahjong-discount-code",
+   "pa": true,
+   "img": "assets/tiles/album/beaumont.jpg",
+   "tc": "#633314",
+   "group": [
+    "Brown",
+    "Natural Patterns"
+   ],
+   "back": {
+    "b": "#633314",
+    "patch": "assets/table-view/backs/beaumont.webp",
+    "boxes": "990,110,1270,470 860,830,1060,1030 250,1300,460,1500 1500,1680,1690,1860",
+    "b_why": "album colour-card back (config/tableview-back-colors.json, Nov 24); the patch carries the real pattern"
+   },
+   "pt": [
+    475.0,
+    427.5,
+    1
+   ],
+   "oos": 0,
+   "hol": false,
+   "tc_why": "gate [103]: a card title is the tile back colour (dark back: config/colorcards.json backs[0])"
+  }
+ ],
+ "held": [],
+ "mats": [],
+ "existing_mats": [
+  {
+   "key": "www.ohmymahjong.com/lily-mat-in-tube",
+   "name": "Lily",
+   "bn": "Oh My Mahjong",
+   "img": "assets/launches/lily-mat/01-Matt_Lily_a.jpg",
+   "photos_viewed": 5,
+   "pm": [
+    90.0,
+    81.0,
+    1
+   ],
+   "cls": "A",
+   "pre": 0
+  },
+  {
+   "key": "www.ohmymahjong.com/starling-mat-in-tube",
+   "name": "Starling",
+   "bn": "Oh My Mahjong",
+   "img": "assets/launches/starling-mat/01-Matt_Starling_a.jpg",
+   "photos_viewed": 4,
+   "pm": [
+    90.0,
+    81.0,
+    1
+   ],
+   "cls": "A",
+   "pre": 1
+  }
+ ]
+}

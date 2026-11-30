@@ -43440,7 +43440,7 @@
   "themahjonghouse.com/tmh-rbtm1?side=star-border": {
    "n": "Deco Deep & Gold (Star Border Side)",
    "bn": "The Mahjong House",
-   "f": "m/990012.webp",
+   "f": "m/3432.webp",
    "th": "m1232d9c4df4b",
    "rt": false,
    "mf": [
@@ -43456,7 +43456,7 @@
   "themahjonghouse.com/tmh-rbtm1?side=pattern": {
    "n": "Deco Deep & Gold (Pattern Side)",
    "bn": "The Mahjong House",
-   "f": "m/990013.webp",
+   "f": "m/3433.webp",
    "th": "m123203129f71",
    "rt": false,
    "mf": [
@@ -43466,6 +43466,42 @@
    "mt": [
     0,
     1
+   ],
+   "hid": false
+  },
+  "www.ohmymahjong.com/lily-mat-in-tube": {
+   "n": "Lily",
+   "bn": "Oh My Mahjong",
+   "f": "m/990001.webp",
+   "th": "r2thlily",
+   "rt": false,
+   "mf": [
+    "blue",
+    "green",
+    "neutral"
+   ],
+   "mt": [
+    0,
+    1,
+    2
+   ],
+   "hid": false
+  },
+  "www.ohmymahjong.com/starling-mat-in-tube": {
+   "n": "Starling",
+   "bn": "Oh My Mahjong",
+   "f": "m/990003.webp",
+   "th": "r2thstarling",
+   "rt": false,
+   "mf": [
+    "green",
+    "blue",
+    "pink"
+   ],
+   "mt": [
+    0,
+    1,
+    2
    ],
    "hid": false
   }

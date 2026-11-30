@@ -770,5 +770,19 @@
   "flag": "ok",
   "note": "Nov 22 v12215 add (prep: config/fym-prep-nov22/adds/adds.json)",
   "photo": "V12215PIN/t12215/yellow-mountain-imports-koi-watercolor.jpg"
+ },
+ "oasis": {
+  "name": "Oasis",
+  "maker": "Oh My Mahjong",
+  "flag": "ok",
+  "note": "Nov 29 v1233 add: album photo (canon rule 3, OMM pile shot: backs + side layers + faces); all 7 listing photos viewed Nov 29",
+  "photo": "V1233PIN/t1233/oasis.jpg"
+ },
+ "beaumont": {
+  "name": "Beaumont",
+  "maker": "Oh My Mahjong",
+  "flag": "ok",
+  "note": "Nov 29 v1233 add: album photo (canon rule 3, OMM pile shot: backs + side layers + faces); all 7 listing photos viewed Nov 29",
+  "photo": "V1233PIN/t1233/beaumont.jpg"
  }
 }
