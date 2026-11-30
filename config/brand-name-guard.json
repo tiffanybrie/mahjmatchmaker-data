@@ -1,0 +1,35 @@
+{
+ "_about": "Three partner brands with near-identical names (Tiffany Nov 30 6:22pm: 'it's important nothing gets mixed up on them, their pages or their google data'). Every page, link, FYM item, Brand Watch row and Google/money row for one of these must use ONLY its own host, name and page. scripts/checks/brand_name_guard.py checks it.",
+ "brands": {
+  "Bird Bam Tiles": {
+   "host": "birdbamtiles.com",
+   "portal": "account.birdbamtiles.com",
+   "short": "BBT",
+   "never": [
+    "Bam Bird",
+    "Bird & Bamboo",
+    "Bird and Bamboo"
+   ],
+   "note": "new Nov 30 2026; blue bird logo"
+  },
+  "Bam Bird Boutique": {
+   "host": "bambirdboutique.com",
+   "portal": "GoAffPro/UpPromote per affiliate-income",
+   "short": "Bam Bird",
+   "never": [
+    "Bird Bam",
+    "Bird & Bamboo"
+   ],
+   "note": "Deco/MCM/Origami/Classic tiles; page /bam-bird-boutique-discount-code"
+  },
+  "Bird & Bamboo": {
+   "host": "birdandbamboo.com",
+   "short": "B&B",
+   "never": [
+    "Bird Bam",
+    "Bam Bird"
+   ],
+   "note": "Emily; page /bird-and-bamboo-discount-code-2"
+  }
+ }
+}

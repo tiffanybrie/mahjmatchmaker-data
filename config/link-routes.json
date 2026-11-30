@@ -835,5 +835,15 @@
    "source": "Tiffany in chat Nov 21 2026; Duet handoff Nov 19 (HQ brands/averill)",
    "link_only_until_code": true
   }
+ },
+ "Bird Bam Tiles": {
+  "route": "code-site",
+  "store_hosts": [
+   "birdbamtiles.com"
+  ],
+  "commission_pct": 10,
+  "notes": "own portal account.birdbamtiles.com; affiliate link https://birdbamtiles.com/mahjmatch + code MAHJMATCH. Not Bam Bird Boutique / Bird & Bamboo.",
+  "source": "Tiffany Nov 30 6:22pm dashboard screenshots",
+  "rate_compare": "code"
  }
 }

@@ -8,7 +8,8 @@ g('fetch','-q','origin','+refs/heads/fym-site-preview:refs/remotes/origin/fym-si
 tree=g('ls-tree','-d','--name-only','origin/fym-site-preview','site-app/')
 vs=sorted({tuple(map(int,m.groups())) for m in re.finditer(r'fym-v(\d{3})-(\d+)',tree)})
 last=vs[-1];maj,minr=divmod(last[0],100)
-print(f'last build on origin: 1.{last[0]-100}.{last[1]}  -> build the next one as fym-v{last[0]}-{last[1]+1} on top of origin/fym-site-preview')
+nx=(last[0],last[1]+1) if last[1]<9 else (last[0]+1,0)
+print(f'last build on origin: 1.{last[0]-100}.{last[1]}  -> build the next one as 1.{nx[0]-100}.{nx[1]} = fym-v{nx[0]}-{nx[1]} on top of origin/fym-site-preview')
 head=g('rev-parse','HEAD').strip();tip=g('rev-parse','origin/fym-site-preview').strip()
 if g('merge-base','--is-ancestor',tip,head)=='' and subprocess.run(['git','-C',wt,'merge-base','--is-ancestor',tip,head]).returncode!=0:
     print('WARNING: your branch does not contain origin/fym-site-preview: rebase first'); sys.exit(1)
