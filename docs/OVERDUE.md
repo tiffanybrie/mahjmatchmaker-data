@@ -3,6 +3,7 @@
 # Rules: one line per item, "- since YYYY-MM-DD | what | exact next step". Overdue has NO owner: the first chat
 # that can do it does it, then DELETES the line in the same commit. Anything past its day goes here (desk cleanup
 # moves it nightly). Never park, reword or "carry forward" a line here; do it or say exactly what blocks it.
+- since 2026-11-29 | PAYOUT SCHEDULE EMAILS (Tiffany 11:51pm): docs/payouts/payout-schedule-emails-2026-12-01.md. Mon: check terms/dashboards, drop brands whose schedule is found, find Mahj Mood's address. Tue Dec 1: send from Gmail web as Mahj Matchmaker ON HER YES. Owner: Main.
 - since 2026-11-29 | TUESDAY DEC 1 GROUP POST: DRAFTED Sun 10:55pm (docs/social/group-post-2026-12-01.post.txt); finish Mon ~11:20am ET (Maison Mahj reveal names, OMM live check, BF extension check) and show her Monday with images. Owner: Main (wake trig_01QxDUmbDJL6vtq7jBex2pAB).
 - since 2026-11-29 | MAHJONG CO. CLOSED (Tiffany 10:23pm, closed for good): its code page / hub row / code-truth entry: her call on what to do (asked); until then nothing removed.
 - since 2026-11-07 | Mahjong Register: code is LIVE since Nov 8 (MAHJMATCH + MAHJMATCHMAKER, 10% excl racks; code-truth + site + codes posts done; follow-up email no longer needed, Nov 9 morning report). REMAINING ONLY: FYM + Mat Gallery pick up the restored /discount/MAHJMATCH auto-apply links at the next release rebuild (commit 42a6ee5e) | Matches & Catalog, next FYM/gallery publish
