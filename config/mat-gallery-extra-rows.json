@@ -18953,6 +18953,185 @@
    "added": "fym-v123-sync",
    "ret": 0,
    "note": "fym-v123-sync (gallery_sync.py): photo = FYM v123 m/3462.webp (<= 640px, never upscaled); sections = FYM colours ['pink', 'blue', 'green'] mapped by the measured photo (shares {'pink': np.float64(31.4), 'green': np.float64(22.0), 'blue': np.float64(19.4), 'teal': np.float64(8.4)}); measured also-colours + accents by build_v5.py."
+  },
+  {
+   "img": "anders-ruff--ivy-league-pistachio-plaid",
+   "key": "shop.andersruff.com/ivy-league-pistachio-plaid-mahjong-ma",
+   "name": "Ivy League Pistachio Plaid",
+   "brand": "Anders Ruff",
+   "url": "https://shop.andersruff.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fivy-league-pistachio-plaid-mahjong-ma%3Fsca_ref%3D12490265.xTtN8oMUj9qSk1",
+   "code": "/anders-ruff-discount-code",
+   "secs": [
+    "green",
+    "pink",
+    "pastel"
+   ],
+   "img_commit": "PENDING",
+   "eye": 0,
+   "added": "fym-v123-sync",
+   "ret": 0,
+   "note": "fym-v123-sync (gallery_sync.py): photo = FYM v123 m/3468.webp (<= 640px, never upscaled); sections = FYM colours ['green', 'pink'] mapped by the measured photo (shares {'green': np.float64(53.0), 'pink': np.float64(40.0), 'earthy': np.float64(6.0), 'blue': np.float64(0.3)}); measured also-colours + accents by build_v5.py."
+  },
+  {
+   "img": "let-s-be-besties--pink-paloma",
+   "key": "letsbebesties.com/pink-paloma-mahjong-mat",
+   "name": "Pink Paloma",
+   "brand": "Let's Be Besties",
+   "url": "https://letsbebesties.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fpink-paloma-mahjong-mat%3Fsca_ref%3D12515508.SUyXEjJsqV",
+   "code": "/lets-be-besties-discount-code",
+   "secs": [
+    "pink",
+    "green",
+    "brights"
+   ],
+   "img_commit": "PENDING",
+   "eye": 0,
+   "added": "fym-v123-sync",
+   "ret": 0,
+   "note": "fym-v123-sync (gallery_sync.py): photo = FYM v123 m/3469.webp (<= 640px, never upscaled); sections = FYM colours ['pink', 'green'] mapped by the measured photo (shares {'purple': np.float64(69.1), 'green': np.float64(16.7), 'blue': np.float64(6.2), 'teal': np.float64(5.6)}); measured also-colours + accents by build_v5.py."
+  },
+  {
+   "img": "let-s-be-besties--primary-stained-glass-with-simple-middle",
+   "key": "letsbebesties.com/primary-stained-glass-with-simple-middle-mahjong-mat",
+   "name": "Primary Stained Glass with Simple Middle",
+   "brand": "Let's Be Besties",
+   "url": "https://letsbebesties.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fprimary-stained-glass-with-simple-middle-mahjong-mat%3Fsca_ref%3D12515508.SUyXEjJsqV",
+   "code": "/lets-be-besties-discount-code",
+   "secs": [
+    "blue",
+    "green",
+    "red",
+    "brights"
+   ],
+   "img_commit": "PENDING",
+   "eye": 0,
+   "added": "fym-v123-sync",
+   "ret": 0,
+   "note": "fym-v123-sync (gallery_sync.py): photo = FYM v123 m/3470.webp (<= 640px, never upscaled); sections = FYM colours ['blue', 'green', 'red'] mapped by the measured photo (shares {'blue': np.float64(72.1), 'green': np.float64(13.3), 'red': np.float64(7.5), 'pink': np.float64(2.3)}); measured also-colours + accents by build_v5.py."
+  },
+  {
+   "img": "let-s-be-besties--merlot-stained-glass",
+   "key": "letsbebesties.com/merlot-stained-glass-mahjong-mat",
+   "name": "Merlot Stained Glass",
+   "brand": "Let's Be Besties",
+   "url": "https://letsbebesties.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fmerlot-stained-glass-mahjong-mat%3Fsca_ref%3D12515508.SUyXEjJsqV",
+   "code": "/lets-be-besties-discount-code",
+   "secs": [
+    "blue",
+    "green",
+    "red",
+    "brights"
+   ],
+   "img_commit": "PENDING",
+   "eye": 0,
+   "added": "fym-v123-sync",
+   "ret": 0,
+   "note": "fym-v123-sync (gallery_sync.py): photo = FYM v123 m/3471.webp (<= 640px, never upscaled); sections = FYM colours ['blue', 'green', 'red'] mapped by the measured photo (shares {'blue': np.float64(64.2), 'green': np.float64(19.8), 'purple': np.float64(12.4), 'dark': np.float64(1.5)}); measured also-colours + accents by build_v5.py."
+  },
+  {
+   "img": "let-s-be-besties--tipsy-christmas",
+   "key": "letsbebesties.com/tipsy-cristmas-mahjong-mat",
+   "name": "Tipsy Christmas",
+   "brand": "Let's Be Besties",
+   "url": "https://letsbebesties.com/discount/MAHJMATCH?redirect=%2Fproducts%2Ftipsy-cristmas-mahjong-mat%3Fsca_ref%3D12515508.SUyXEjJsqV",
+   "code": "/lets-be-besties-discount-code",
+   "secs": [
+    "holiday"
+   ],
+   "img_commit": "PENDING",
+   "eye": 0,
+   "added": "fym-v123-sync",
+   "ret": 0,
+   "note": "fym-v123-sync (gallery_sync.py): photo = FYM v123 m/3472.webp (<= 640px, never upscaled); sections = FYM colours [] mapped by the measured photo (shares {'green': np.float64(63.5), 'red': np.float64(26.1), 'earthy': np.float64(9.9), 'orange': np.float64(0.4)}); holiday; measured also-colours + accents by build_v5.py."
+  },
+  {
+   "img": "let-s-be-besties--blue-and-cranberry-tie-dye",
+   "key": "letsbebesties.com/blue-and-cranberry-tie-dye-mahjong-mat",
+   "name": "Blue and Cranberry Tie Dye",
+   "brand": "Let's Be Besties",
+   "url": "https://letsbebesties.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fblue-and-cranberry-tie-dye-mahjong-mat%3Fsca_ref%3D12515508.SUyXEjJsqV",
+   "code": "/lets-be-besties-discount-code",
+   "secs": [
+    "blue",
+    "pink",
+    "purple",
+    "brights"
+   ],
+   "img_commit": "PENDING",
+   "eye": 0,
+   "added": "fym-v123-sync",
+   "ret": 0,
+   "note": "fym-v123-sync (gallery_sync.py): photo = FYM v123 m/3473.webp (<= 640px, never upscaled); sections = FYM colours ['blue', 'pink', 'purple'] mapped by the measured photo (shares {'blue': np.float64(38.9), 'pink': np.float64(37.4), 'purple': np.float64(12.9), 'neutral': np.float64(7.5)}); measured also-colours + accents by build_v5.py."
+  },
+  {
+   "img": "let-s-be-besties--prism-petals",
+   "key": "letsbebesties.com/prismatic-petals-mahjong-mat",
+   "name": "Prism Petals",
+   "brand": "Let's Be Besties",
+   "url": "https://letsbebesties.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fprismatic-petals-mahjong-mat%3Fsca_ref%3D12515508.SUyXEjJsqV",
+   "code": "/lets-be-besties-discount-code",
+   "secs": [
+    "blue",
+    "purple",
+    "pink",
+    "pastel"
+   ],
+   "img_commit": "PENDING",
+   "eye": 0,
+   "added": "fym-v123-sync",
+   "ret": 0,
+   "note": "fym-v123-sync (gallery_sync.py): photo = FYM v123 m/3474.webp (<= 640px, never upscaled); sections = FYM colours ['blue', 'purple', 'pink'] mapped by the measured photo (shares {'blue': np.float64(60.3), 'purple': np.float64(16.9), 'pink': np.float64(13.3), 'teal': np.float64(9.1)}); measured also-colours + accents by build_v5.py."
+  },
+  {
+   "img": "let-s-be-besties--electric-petal-garden",
+   "key": "letsbebesties.com/electric-petal-garden-mahjong-mat",
+   "name": "Electric Petal Garden",
+   "brand": "Let's Be Besties",
+   "url": "https://letsbebesties.com/discount/MAHJMATCH?redirect=%2Fproducts%2Felectric-petal-garden-mahjong-mat%3Fsca_ref%3D12515508.SUyXEjJsqV",
+   "code": "/lets-be-besties-discount-code",
+   "secs": [
+    "holiday"
+   ],
+   "img_commit": "PENDING",
+   "eye": 0,
+   "added": "fym-v123-sync",
+   "ret": 0,
+   "note": "fym-v123-sync (gallery_sync.py): photo = FYM v123 m/3475.webp (<= 640px, never upscaled); sections = FYM colours [] mapped by the measured photo (shares {'pink': np.float64(27.4), 'purple': np.float64(18.6), 'red': np.float64(16.0), 'neutral': np.float64(15.1)}); holiday; measured also-colours + accents by build_v5.py."
+  },
+  {
+   "img": "let-s-be-besties--savannah-lillian-claire-designs",
+   "key": "letsbebesties.com/savannah-lillian-claire-designs-artist-mahjong-mat",
+   "name": "Savannah (Lillian Claire Designs)",
+   "brand": "Let's Be Besties",
+   "url": "https://letsbebesties.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fsavannah-lillian-claire-designs-artist-mahjong-mat%3Fsca_ref%3D12515508.SUyXEjJsqV",
+   "code": "/lets-be-besties-discount-code",
+   "secs": [
+    "neutral",
+    "green",
+    "pink"
+   ],
+   "img_commit": "PENDING",
+   "eye": 0,
+   "added": "fym-v123-sync",
+   "ret": 0,
+   "note": "fym-v123-sync (gallery_sync.py): photo = FYM v123 m/3476.webp (<= 640px, never upscaled); sections = FYM colours ['neutral', 'green', 'pink'] mapped by the measured photo (shares {'earthy': np.float64(55.7), 'neutral': np.float64(24.1), 'pink': np.float64(8.4), 'yellow': np.float64(7.9)}); measured also-colours + accents by build_v5.py."
+  },
+  {
+   "img": "let-s-be-besties--pine-valley-lillian-claire-designs",
+   "key": "letsbebesties.com/pine-valley-lillian-claire-designs-artist-mahjong-mat",
+   "name": "Pine Valley (Lillian Claire Designs)",
+   "brand": "Let's Be Besties",
+   "url": "https://letsbebesties.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fpine-valley-lillian-claire-designs-artist-mahjong-mat%3Fsca_ref%3D12515508.SUyXEjJsqV",
+   "code": "/lets-be-besties-discount-code",
+   "secs": [
+    "neutral",
+    "green"
+   ],
+   "img_commit": "PENDING",
+   "eye": 0,
+   "added": "fym-v123-sync",
+   "ret": 0,
+   "note": "fym-v123-sync (gallery_sync.py): photo = FYM v123 m/3477.webp (<= 640px, never upscaled); sections = FYM colours ['neutral', 'green'] mapped by the measured photo (shares {'earthy': np.float64(41.7), 'neutral': np.float64(38.9), 'green': np.float64(10.3), 'pink': np.float64(4.5)}); measured also-colours + accents by build_v5.py."
   }
  ]
 }

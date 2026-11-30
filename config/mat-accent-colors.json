@@ -36522,6 +36522,207 @@
     "yellow": 1.0
    },
    "src": "pixel-families"
+  },
+  "anders-ruff--ivy-league-pistachio-plaid": {
+   "accents": [
+    "green",
+    "pink"
+   ],
+   "major": [
+    "green",
+    "pink"
+   ],
+   "shares": {
+    "blue": 0.3,
+    "earthy": 6.0,
+    "green": 53.0,
+    "neutral": 0.2,
+    "orange": 0.0,
+    "pink": 40.0,
+    "purple": 0.1,
+    "teal": 0.3
+   },
+   "src": "pixel-families"
+  },
+  "let-s-be-besties--pink-paloma": {
+   "accents": [
+    "purple",
+    "green"
+   ],
+   "major": [
+    "purple",
+    "green"
+   ],
+   "shares": {
+    "blue": 6.2,
+    "earthy": 0.1,
+    "dark": 0.1,
+    "green": 16.7,
+    "neutral": 1.9,
+    "pink": 0.2,
+    "purple": 69.1,
+    "red": 0.1,
+    "teal": 5.6
+   },
+   "src": "pixel-families"
+  },
+  "let-s-be-besties--primary-stained-glass-with-simple-middle": {
+   "accents": [
+    "blue",
+    "green"
+   ],
+   "major": [
+    "blue"
+   ],
+   "shares": {
+    "blue": 72.1,
+    "earthy": 1.6,
+    "dark": 0.1,
+    "green": 13.3,
+    "neutral": 1.2,
+    "orange": 1.4,
+    "pink": 2.3,
+    "purple": 0.3,
+    "red": 7.5,
+    "teal": 0.2
+   },
+   "src": "pixel-families"
+  },
+  "let-s-be-besties--merlot-stained-glass": {
+   "accents": [
+    "blue",
+    "green",
+    "purple"
+   ],
+   "major": [
+    "blue",
+    "green"
+   ],
+   "shares": {
+    "blue": 64.2,
+    "dark": 1.5,
+    "green": 19.8,
+    "neutral": 0.5,
+    "pink": 0.5,
+    "purple": 12.4,
+    "red": 0.3,
+    "teal": 0.8
+   },
+   "src": "pixel-families"
+  },
+  "let-s-be-besties--tipsy-christmas": {
+   "accents": [
+    "green",
+    "red"
+   ],
+   "major": [
+    "green",
+    "red"
+   ],
+   "shares": {
+    "earthy": 9.9,
+    "dark": 0.0,
+    "green": 63.5,
+    "orange": 0.4,
+    "red": 26.1
+   },
+   "src": "pixel-families"
+  },
+  "let-s-be-besties--blue-and-cranberry-tie-dye": {
+   "accents": [
+    "blue",
+    "pink",
+    "purple"
+   ],
+   "major": [
+    "blue",
+    "pink"
+   ],
+   "shares": {
+    "blue": 38.9,
+    "neutral": 7.5,
+    "pink": 37.4,
+    "purple": 12.9,
+    "red": 3.3
+   },
+   "src": "pixel-families"
+  },
+  "let-s-be-besties--prism-petals": {
+   "accents": [
+    "blue",
+    "purple",
+    "pink"
+   ],
+   "major": [
+    "blue",
+    "purple"
+   ],
+   "shares": {
+    "blue": 60.3,
+    "green": 0.4,
+    "pink": 13.3,
+    "purple": 16.9,
+    "teal": 9.1
+   },
+   "src": "pixel-families"
+  },
+  "let-s-be-besties--electric-petal-garden": {
+   "accents": [
+    "pink",
+    "purple",
+    "red",
+    "blue"
+   ],
+   "major": [
+    "pink",
+    "purple",
+    "red"
+   ],
+   "shares": {
+    "blue": 14.4,
+    "earthy": 3.4,
+    "green": 3.9,
+    "neutral": 15.1,
+    "orange": 1.2,
+    "pink": 27.4,
+    "purple": 18.6,
+    "red": 16.0,
+    "teal": 0.0,
+    "yellow": 0.0
+   },
+   "src": "pixel-families"
+  },
+  "let-s-be-besties--savannah-lillian-claire-designs": {
+   "accents": [
+    "earthy"
+   ],
+   "major": [],
+   "shares": {
+    "earthy": 55.7,
+    "neutral": 24.1,
+    "orange": 3.9,
+    "pink": 8.4,
+    "red": 0.0,
+    "yellow": 7.9
+   },
+   "src": "pixel-families"
+  },
+  "let-s-be-besties--pine-valley-lillian-claire-designs": {
+   "accents": [
+    "earthy"
+   ],
+   "major": [],
+   "shares": {
+    "earthy": 41.7,
+    "dark": 1.5,
+    "green": 10.3,
+    "neutral": 38.9,
+    "orange": 2.7,
+    "pink": 4.5,
+    "red": 0.0,
+    "yellow": 0.3
+   },
+   "src": "pixel-families"
   }
  }
 }
