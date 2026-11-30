@@ -12,13 +12,13 @@ def run(cmd,t):
     try: return subprocess.run(cmd,shell=True,capture_output=True,text=True,timeout=t).stdout
     except Exception: return ''
 run('git pull -q --rebase --autostash',10)
-out=[]
+out=[];_pr=[]
 try:
     pr=json.load(open('config/pause-recovery-2026-11.json'))
     op=[x for x in pr['items'] if not x.get('done')]
     if op:
-        out.append(f"PAUSE RECOVERY (Nov 25-29 pause, {len(op)} open; Main owns; close ONLY with proof in config/pause-recovery-2026-11.json):")
-        out+=['  - '+x['id']+': '+x['what'][:220] for x in op]
+        _pr=[f"PAUSE RECOVERY (Nov 25-29 pause, {len(op)} open; Main owns; close ONLY with proof in config/pause-recovery-2026-11.json):"]
+        _pr+=['  - '+x['id']+': '+x['what'][:220] for x in op]
 except Exception: pass
 st='docs/status/live-check.json'
 try:
@@ -182,4 +182,5 @@ try:
     if _due: out[0:0]=[f"CODE PAUSED -> LINKS: PUT THE CODE BACK TODAY for {', '.join(_due)} (config/code-paused-reverts.json has the exact text; Tiffany Nov 21: links must never stay without their code)"]
 except Exception: pass
 if out:
+    out=_pr+out
     print('=== FRONT DOOR (automatic, every message) ===\n'+'\n'.join(out)+'\nRule: if you tell Tiffany you will fix something, fix it BEFORE you reply, or add it to docs/OVERDUE.md in the same turn and tell her who/when.')
