@@ -34,7 +34,7 @@ SKIP = re.compile(r"gift card|replacement|flower tiles|numbered|coaster|bag|shuf
 ETA_TXT = re.compile(r"(ETA[^.<]{0,60}|ships? (?:in |by |late |early |mid[- ])?[A-Z][a-z]+[^.<]{0,40}|arriv(?:ing|es) [^.<]{0,50}|expected [^.<]{0,60}|back in stock [^.<]{0,50}|restock(?:ing)? [^.<]{0,60}|pre-?orders? (?:open|launch|close)[^.<]{0,60})", re.I)
 
 def get(url):
-    r = subprocess.run(["curl", "-sL", "--max-time", "40", "-A", UA, url], capture_output=True)
+    r = subprocess.run(["curl", "-sL", "--max-time", "40", url], capture_output=True)
     return r.stdout.decode("utf-8", "replace")
 
 def products(domain):
