@@ -9,3 +9,5 @@
 - coquette assets/tiles/album/coquette.jpg 10,50,95,145 400,75,465,145 365,435,455,525 20,60,85,135
 - palm-royale assets/tiles/album/palm-royale.jpg 295,255,360,335 395,210,470,280 130,70,210,125,1 90,140,150,200
 - emerald assets/tiles/album/emerald.jpg 260,180,315,245 310,450,365,535 410,245,480,310 160,25,240,85
+- charleston-mahjong-club-hunt-club-edition <its FYM full photo, fc121b32 site-app/... (1600x700)> 870,110,945,200 965,300,1040,375 1185,170,1260,250 1470,150,1545,220
+- charleston-mahjong-club-the-country-club-edition <its FYM full photo (1600x700)> 885,100,960,190 1180,180,1255,255 965,300,1040,370 1340,405,1415,480
