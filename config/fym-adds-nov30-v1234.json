@@ -1,0 +1,576 @@
+{
+ "_about": "FYM 1.23.4 adds (Nov 30 2026): 21 partner mats from the Nov 30 partner store sweep (new-products ledger); every listing photo looked at; Brewtifully room renders cropped to the mat and grayed in Table view.",
+ "made": "2026-11-30",
+ "tiles": [],
+ "held": [
+  {
+   "key": "hiphipmahjong.com/too-savvy-for-school-mahjong-mat",
+   "why": "listed, not for sale yet, no date (Brand Watch coming soon); comes in with its tiles when it opens"
+  },
+  {
+   "key": "brittmillsdesign.com/plumage-ii-neoprene-mahjong-mat",
+   "why": "only photo is a launch flyer with the mat small inside it; not for sale yet. Plumage leatherette is already in the app"
+  },
+  {
+   "key": "spools.com/mahjong-mat-octopus-by-beachy-mahj",
+   "why": "listed but not available on its first day; add when it can be bought"
+  }
+ ],
+ "mats": [
+  {
+   "key": "shop.brewtifully.com/mahjong-mat-sleeksurface-made-in-usa-img2565",
+   "name": "Dragon Wandering",
+   "bn": "Brewtifully",
+   "u": "https://shop.brewtifully.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fmahjong-mat-sleeksurface-made-in-usa-img2565%3Fsca_ref%3D12791501.UkLEYdzzWXP",
+   "u0": "https://shop.brewtifully.com/products/mahjong-mat-sleeksurface-made-in-usa-img2565",
+   "dc": "https://mahjmatchmaker.com/brewtifully-discount-code",
+   "pa": true,
+   "img": "assets/albums/catalog-new/brewtifully--mahjong-mat-sleeksurface-made-in-usa-img2565-full.jpg",
+   "box": [
+    0.0,
+    0.07,
+    1.0,
+    0.98
+   ],
+   "hol": false,
+   "oos": 0,
+   "pm": [
+    95.0,
+    80.75,
+    1
+   ],
+   "cls": "C",
+   "why": "checked 6 listing photos: room renders and a gaming graphic with tiles on the mat, plus a size chart; no flat, top-down photo of this mat yet.",
+   "mf": [
+    "pink",
+    "neutral"
+   ],
+   "mf_why": "by eye Nov 30 (room-render crops read the table and shadows as dark/neutral)"
+  },
+  {
+   "key": "shop.brewtifully.com/mahjong-mat-sleeksurface-made-in-usa-mahj-oh-peace-love-mod",
+   "name": "MAHJ OH Peace, Love + MOD",
+   "bn": "Brewtifully",
+   "u": "https://shop.brewtifully.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fmahjong-mat-sleeksurface-made-in-usa-mahj-oh-peace-love-mod%3Fsca_ref%3D12791501.UkLEYdzzWXP",
+   "u0": "https://shop.brewtifully.com/products/mahjong-mat-sleeksurface-made-in-usa-mahj-oh-peace-love-mod",
+   "dc": "https://mahjmatchmaker.com/brewtifully-discount-code",
+   "pa": true,
+   "img": "assets/albums/catalog-new/brewtifully--mahjong-mat-sleeksurface-made-in-usa-mahj-oh-peace-love-mod-full.jpg",
+   "box": [
+    0.0,
+    0.07,
+    1.0,
+    0.98
+   ],
+   "hol": false,
+   "oos": 0,
+   "pm": [
+    95.0,
+    80.75,
+    1
+   ],
+   "cls": "C",
+   "why": "checked 6 listing photos: room renders and a gaming graphic with tiles on the mat, plus a size chart; no flat, top-down photo of this mat yet.",
+   "mf": [
+    "green",
+    "yellow",
+    "pink"
+   ],
+   "mf_why": "by eye Nov 30 (room-render crops read the table and shadows as dark/neutral)"
+  },
+  {
+   "key": "shop.brewtifully.com/brewtifully-affiliate-mahj-mat-collaboration-o-h-i-mahj",
+   "name": "O-H-I-MAHJ",
+   "bn": "Brewtifully",
+   "u": "https://shop.brewtifully.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fbrewtifully-affiliate-mahj-mat-collaboration-o-h-i-mahj%3Fsca_ref%3D12791501.UkLEYdzzWXP",
+   "u0": "https://shop.brewtifully.com/products/brewtifully-affiliate-mahj-mat-collaboration-o-h-i-mahj",
+   "dc": "https://mahjmatchmaker.com/brewtifully-discount-code",
+   "pa": true,
+   "img": "assets/albums/catalog-new/brewtifully--brewtifully-affiliate-mahj-mat-collaboration-o-h-i-mahj-full.jpg",
+   "box": [
+    0.0,
+    0.07,
+    1.0,
+    0.98
+   ],
+   "hol": false,
+   "oos": 0,
+   "pm": [
+    95.0,
+    80.75,
+    1
+   ],
+   "cls": "C",
+   "why": "checked 6 listing photos: room renders and a gaming graphic with tiles on the mat, plus a size chart; no flat, top-down photo of this mat yet.",
+   "mf": [
+    "red",
+    "dark",
+    "blue"
+   ],
+   "mf_why": "by eye Nov 30 (room-render crops read the table and shadows as dark/neutral)"
+  },
+  {
+   "key": "shop.brewtifully.com/brewtifully-affiliate-mahj-mat-collaboration-bigskymahj",
+   "name": "Big Sky Mahj",
+   "bn": "Brewtifully",
+   "u": "https://shop.brewtifully.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fbrewtifully-affiliate-mahj-mat-collaboration-bigskymahj%3Fsca_ref%3D12791501.UkLEYdzzWXP",
+   "u0": "https://shop.brewtifully.com/products/brewtifully-affiliate-mahj-mat-collaboration-bigskymahj",
+   "dc": "https://mahjmatchmaker.com/brewtifully-discount-code",
+   "pa": true,
+   "img": "assets/albums/catalog-new/brewtifully--brewtifully-affiliate-mahj-mat-collaboration-bigskymahj-full.jpg",
+   "box": [
+    0.0,
+    0.07,
+    1.0,
+    0.98
+   ],
+   "hol": false,
+   "oos": 0,
+   "pm": [
+    95.0,
+    80.75,
+    1
+   ],
+   "cls": "C",
+   "why": "checked 6 listing photos: room renders and a gaming graphic with tiles on the mat, plus a size chart; no flat, top-down photo of this mat yet.",
+   "mf": [
+    "purple",
+    "blue"
+   ],
+   "mf_why": "by eye Nov 30 (room-render crops read the table and shadows as dark/neutral)"
+  },
+  {
+   "key": "shop.brewtifully.com/brewtifully-affiliate-mahj-mat-collaboration-island-breeze",
+   "name": "Island Breeze",
+   "bn": "Brewtifully",
+   "u": "https://shop.brewtifully.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fbrewtifully-affiliate-mahj-mat-collaboration-island-breeze%3Fsca_ref%3D12791501.UkLEYdzzWXP",
+   "u0": "https://shop.brewtifully.com/products/brewtifully-affiliate-mahj-mat-collaboration-island-breeze",
+   "dc": "https://mahjmatchmaker.com/brewtifully-discount-code",
+   "pa": true,
+   "img": "assets/albums/catalog-new/brewtifully--brewtifully-affiliate-mahj-mat-collaboration-island-breeze-full.jpg",
+   "box": [
+    0.0,
+    0.05,
+    1.0,
+    0.9
+   ],
+   "hol": false,
+   "oos": 0,
+   "pm": [
+    95.0,
+    80.75,
+    1
+   ],
+   "cls": "C",
+   "why": "checked 6 listing photos: room renders and a gaming graphic with tiles on the mat, plus a size chart; no flat, top-down photo of this mat yet.",
+   "mf": [
+    "blue",
+    "orange",
+    "pink"
+   ],
+   "mf_why": "by eye Nov 30 (room-render crops read the table and shadows as dark/neutral)"
+  },
+  {
+   "key": "shop.brewtifully.com/brewtifully-affiliate-mahj-mat-collaboration-blooming-oasis",
+   "name": "Blooming Oasis",
+   "bn": "Brewtifully",
+   "u": "https://shop.brewtifully.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fbrewtifully-affiliate-mahj-mat-collaboration-blooming-oasis%3Fsca_ref%3D12791501.UkLEYdzzWXP",
+   "u0": "https://shop.brewtifully.com/products/brewtifully-affiliate-mahj-mat-collaboration-blooming-oasis",
+   "dc": "https://mahjmatchmaker.com/brewtifully-discount-code",
+   "pa": true,
+   "img": "assets/albums/catalog-new/brewtifully--brewtifully-affiliate-mahj-mat-collaboration-blooming-oasis-full.jpg",
+   "box": null,
+   "hol": false,
+   "oos": 0,
+   "pm": [
+    150.0,
+    127.5,
+    1
+   ],
+   "cls": "A",
+   "why": "",
+   "mf": [
+    "neutral",
+    "blue"
+   ],
+   "mf_why": "by eye Nov 30 (room-render crops read the table and shadows as dark/neutral)"
+  },
+  {
+   "key": "shop.brewtifully.com/mahjong-mat-sleeksurface-made-in-usa-kitschy-cabin",
+   "name": "Kitschy Cabin",
+   "bn": "Brewtifully",
+   "u": "https://shop.brewtifully.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fmahjong-mat-sleeksurface-made-in-usa-kitschy-cabin%3Fsca_ref%3D12791501.UkLEYdzzWXP",
+   "u0": "https://shop.brewtifully.com/products/mahjong-mat-sleeksurface-made-in-usa-kitschy-cabin",
+   "dc": "https://mahjmatchmaker.com/brewtifully-discount-code",
+   "pa": true,
+   "img": "assets/albums/catalog-new/brewtifully--mahjong-mat-sleeksurface-made-in-usa-kitschy-cabin-full.jpg",
+   "box": [
+    0.0,
+    0.07,
+    1.0,
+    0.98
+   ],
+   "hol": true,
+   "oos": 0,
+   "pm": [
+    95.0,
+    80.75,
+    1
+   ],
+   "cls": "C",
+   "why": "checked 6 listing photos: room renders and a gaming graphic with tiles on the mat, plus a size chart; no flat, top-down photo of this mat yet.",
+   "mf": [
+    "blue",
+    "green",
+    "red"
+   ],
+   "mf_why": "by eye Nov 30 (room-render crops read the table and shadows as dark/neutral)"
+  },
+  {
+   "key": "shop.brewtifully.com/brewtifully-affiliate-mahj-mat-collaboration-beesandbows",
+   "name": "Bees & Bows",
+   "bn": "Brewtifully",
+   "u": "https://shop.brewtifully.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fbrewtifully-affiliate-mahj-mat-collaboration-beesandbows%3Fsca_ref%3D12791501.UkLEYdzzWXP",
+   "u0": "https://shop.brewtifully.com/products/brewtifully-affiliate-mahj-mat-collaboration-beesandbows",
+   "dc": "https://mahjmatchmaker.com/brewtifully-discount-code",
+   "pa": true,
+   "img": "assets/albums/catalog-new/brewtifully--brewtifully-affiliate-mahj-mat-collaboration-beesandbows-full.jpg",
+   "box": null,
+   "hol": false,
+   "oos": 0,
+   "pm": [
+    150.0,
+    127.5,
+    1
+   ],
+   "cls": "A",
+   "why": "",
+   "mf": [
+    "neutral",
+    "blue",
+    "green"
+   ],
+   "mf_why": "by eye Nov 30 (room-render crops read the table and shadows as dark/neutral)"
+  },
+  {
+   "key": "shop.brewtifully.com/brewtifully-affiliate-mahj-mat-collaboration-smallman-shuffle",
+   "name": "The Smallman Shuffle",
+   "bn": "Brewtifully",
+   "u": "https://shop.brewtifully.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fbrewtifully-affiliate-mahj-mat-collaboration-smallman-shuffle%3Fsca_ref%3D12791501.UkLEYdzzWXP",
+   "u0": "https://shop.brewtifully.com/products/brewtifully-affiliate-mahj-mat-collaboration-smallman-shuffle",
+   "dc": "https://mahjmatchmaker.com/brewtifully-discount-code",
+   "pa": true,
+   "img": "assets/albums/catalog-new/brewtifully--brewtifully-affiliate-mahj-mat-collaboration-smallman-shuffle-full.jpg",
+   "box": [
+    0.0,
+    0.07,
+    1.0,
+    0.98
+   ],
+   "hol": false,
+   "oos": 0,
+   "pm": [
+    95.0,
+    80.75,
+    1
+   ],
+   "cls": "C",
+   "why": "checked 6 listing photos: room renders and a gaming graphic with tiles on the mat, plus a size chart; no flat, top-down photo of this mat yet.",
+   "mf": [
+    "yellow",
+    "dark"
+   ],
+   "mf_why": "by eye Nov 30 (room-render crops read the table and shadows as dark/neutral)"
+  },
+  {
+   "key": "shop.brewtifully.com/mahjong-mat-sleeksurface-made-in-usa-peach-palm-mahjong",
+   "name": "Peach & Palm",
+   "bn": "Brewtifully",
+   "u": "https://shop.brewtifully.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fmahjong-mat-sleeksurface-made-in-usa-peach-palm-mahjong%3Fsca_ref%3D12791501.UkLEYdzzWXP",
+   "u0": "https://shop.brewtifully.com/products/mahjong-mat-sleeksurface-made-in-usa-peach-palm-mahjong",
+   "dc": "https://mahjmatchmaker.com/brewtifully-discount-code",
+   "pa": true,
+   "img": "assets/albums/catalog-new/brewtifully--mahjong-mat-sleeksurface-made-in-usa-peach-palm-mahjong-full.jpg",
+   "box": [
+    0.0,
+    0.07,
+    1.0,
+    0.98
+   ],
+   "hol": false,
+   "oos": 0,
+   "pm": [
+    95.0,
+    80.75,
+    1
+   ],
+   "cls": "C",
+   "why": "checked 6 listing photos: room renders and a gaming graphic with tiles on the mat, plus a size chart; no flat, top-down photo of this mat yet.",
+   "mf": [
+    "orange",
+    "pink",
+    "green"
+   ],
+   "mf_why": "by eye Nov 30 (room-render crops read the table and shadows as dark/neutral)"
+  },
+  {
+   "key": "shop.brewtifully.com/mahjong-mat-sleeksurface-made-in-usa-img2552",
+   "name": "Bird Bam Cheers to the New Year",
+   "bn": "Brewtifully",
+   "u": "https://shop.brewtifully.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fmahjong-mat-sleeksurface-made-in-usa-img2552%3Fsca_ref%3D12791501.UkLEYdzzWXP",
+   "u0": "https://shop.brewtifully.com/products/mahjong-mat-sleeksurface-made-in-usa-img2552",
+   "dc": "https://mahjmatchmaker.com/brewtifully-discount-code",
+   "pa": true,
+   "img": "assets/albums/catalog-new/brewtifully--mahjong-mat-sleeksurface-made-in-usa-img2552-full.jpg",
+   "box": [
+    0.0,
+    0.07,
+    1.0,
+    0.98
+   ],
+   "hol": false,
+   "oos": 0,
+   "pm": [
+    95.0,
+    80.75,
+    1
+   ],
+   "cls": "C",
+   "why": "checked 6 listing photos: room renders and a gaming graphic with tiles on the mat, plus a size chart; no flat, top-down photo of this mat yet.",
+   "mf": [
+    "dark",
+    "pink",
+    "yellow"
+   ],
+   "mf_why": "by eye Nov 30 (room-render crops read the table and shadows as dark/neutral)"
+  },
+  {
+   "key": "shop.brewtifully.com/brewtifully-affiliate-mahj-mat-collaboration-mahjong-mat-chenille-rug-one-more-hand",
+   "name": "One More Hand (Chenille Rug)",
+   "bn": "Brewtifully",
+   "u": "https://shop.brewtifully.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fbrewtifully-affiliate-mahj-mat-collaboration-mahjong-mat-chenille-rug-one-more-hand%3Fsca_ref%3D12791501.UkLEYdzzWXP",
+   "u0": "https://shop.brewtifully.com/products/brewtifully-affiliate-mahj-mat-collaboration-mahjong-mat-chenille-rug-one-more-hand",
+   "dc": "https://mahjmatchmaker.com/brewtifully-discount-code",
+   "pa": true,
+   "img": "assets/albums/catalog-new/brewtifully--brewtifully-affiliate-mahj-mat-collaboration-mahjong-mat-chenille-rug--full.jpg",
+   "box": null,
+   "hol": false,
+   "oos": 0,
+   "pm": [
+    95.0,
+    80.75,
+    1
+   ],
+   "cls": "A",
+   "why": "",
+   "mf": [
+    "dark",
+    "red"
+   ],
+   "mf_why": "by eye Nov 30 (room-render crops read the table and shadows as dark/neutral)"
+  },
+  {
+   "key": "missmahjong.com/marigold-mahjong-playing-mat",
+   "name": "Marigold",
+   "bn": "Miss Mahjong",
+   "u": "https://missmahjong.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fmarigold-mahjong-playing-mat%3Fref%3Dmahjmatch",
+   "u0": "https://missmahjong.com/products/marigold-mahjong-playing-mat",
+   "dc": "https://mahjmatchmaker.com/miss-mahjong-discount-code",
+   "pa": true,
+   "img": "assets/albums/catalog-new/miss-mahjong--marigold-mahjong-playing-mat-full.jpg",
+   "box": [
+    0.139,
+    0.0,
+    0.857,
+    1.0
+   ],
+   "hol": false,
+   "oos": 0,
+   "pm": [
+    80.0,
+    72.0,
+    1
+   ],
+   "cls": "A",
+   "why": ""
+  },
+  {
+   "key": "missmahjong.com/china-cabinet-mahjong-playing-mat",
+   "name": "China Cabinet",
+   "bn": "Miss Mahjong",
+   "u": "https://missmahjong.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fchina-cabinet-mahjong-playing-mat%3Fref%3Dmahjmatch",
+   "u0": "https://missmahjong.com/products/china-cabinet-mahjong-playing-mat",
+   "dc": "https://mahjmatchmaker.com/miss-mahjong-discount-code",
+   "pa": true,
+   "img": "assets/albums/catalog-new/miss-mahjong--china-cabinet-mahjong-playing-mat-full.jpg",
+   "box": [
+    0.138,
+    0.0,
+    0.857,
+    1.0
+   ],
+   "hol": false,
+   "oos": 0,
+   "pm": [
+    80.0,
+    72.0,
+    1
+   ],
+   "cls": "A",
+   "why": ""
+  },
+  {
+   "key": "www.bespokemahjong.com/bespoke-x-gray-malin-double-sided-mat-double-the-fun-gray-malingetawaydogs",
+   "name": "Gray Malin Double-Sided: Double the Fun / Getaway Dogs",
+   "bn": "Bespoke Mahjong",
+   "u": "https://bespokemahjong.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fbespoke-x-gray-malin-double-sided-mat-double-the-fun-gray-malingetawaydogs%3Fsca_ref%3D10217561.eoZg0pKJHSf8IQSE",
+   "u0": "https://www.bespokemahjong.com/products/bespoke-x-gray-malin-double-sided-mat-double-the-fun-gray-malingetawaydogs",
+   "dc": "https://mahjmatchmaker.com/bespoke-mahjong-discount-code",
+   "pa": true,
+   "img": "assets/albums/catalog-new/bespoke-mahjong--bespoke-x-gray-malin-double-sided-mat-double-the-fun-gray-malingetaway-full.jpg",
+   "box": null,
+   "hol": false,
+   "oos": 0,
+   "pm": [
+    155.0,
+    139.5,
+    1
+   ],
+   "cls": "C",
+   "why": "checked 7 listing photos: the two Gray Malin artworks (not the square mat) and table shots with tiles on it; no flat, top-down photo of this mat yet.",
+   "mf": [
+    "blue",
+    "pink",
+    "green"
+   ],
+   "mf_why": "by eye Nov 30 (room-render crops read the table and shadows as dark/neutral)"
+  },
+  {
+   "key": "spools.com/mahjong-mat-seahorse-black-and-white-by-beachy-mahj",
+   "name": "Seahorse Black and White (Beachy Mahj)",
+   "bn": "Spools",
+   "u": "https://spools.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fmahjong-mat-seahorse-black-and-white-by-beachy-mahj%3Fref%3DMAHJMATCH",
+   "u0": "https://spools.com/products/mahjong-mat-seahorse-black-and-white-by-beachy-mahj",
+   "dc": "https://mahjmatchmaker.com/spools-discount-code",
+   "pa": true,
+   "img": "assets/albums/catalog-new/spools--mahjong-mat-seahorse-black-and-white-by-beachy-mahj-full.jpg",
+   "box": null,
+   "hol": false,
+   "oos": 0,
+   "pm": [
+    70.0,
+    63.0,
+    1
+   ],
+   "cls": "A",
+   "why": ""
+  },
+  {
+   "key": "spools.com/purple-peacock-circle-mahjong-mat",
+   "name": "Purple Peacock Circle",
+   "bn": "Spools",
+   "u": "https://spools.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fpurple-peacock-circle-mahjong-mat%3Fref%3DMAHJMATCH",
+   "u0": "https://spools.com/products/purple-peacock-circle-mahjong-mat",
+   "dc": "https://mahjmatchmaker.com/spools-discount-code",
+   "pa": true,
+   "img": "assets/albums/catalog-new/spools--purple-peacock-circle-mahjong-mat-full.jpg",
+   "box": null,
+   "hol": false,
+   "oos": 0,
+   "pm": [
+    60.0,
+    54.0,
+    1
+   ],
+   "cls": "A",
+   "why": ""
+  },
+  {
+   "key": "spools.com/disco-dot-with-simple-middle-mahjong-mat",
+   "name": "Disco Dot with Simple Middle",
+   "bn": "Spools",
+   "u": "https://spools.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fdisco-dot-with-simple-middle-mahjong-mat%3Fref%3DMAHJMATCH",
+   "u0": "https://spools.com/products/disco-dot-with-simple-middle-mahjong-mat",
+   "dc": "https://mahjmatchmaker.com/spools-discount-code",
+   "pa": true,
+   "img": "assets/albums/catalog-new/spools--disco-dot-with-simple-middle-mahjong-mat-full.jpg",
+   "box": null,
+   "hol": false,
+   "oos": 0,
+   "pm": [
+    60.0,
+    54.0,
+    1
+   ],
+   "cls": "A",
+   "why": ""
+  },
+  {
+   "key": "letsbebesties.com/southern-charm-mahjong-mat",
+   "name": "Southern Charm",
+   "bn": "Let's Be Besties",
+   "u": "https://letsbebesties.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fsouthern-charm-mahjong-mat%3Fsca_ref%3D12515508.SUyXEjJsqV",
+   "u0": "https://letsbebesties.com/products/southern-charm-mahjong-mat",
+   "dc": "https://mahjmatchmaker.com/lets-be-besties-discount-code",
+   "pa": true,
+   "img": "assets/albums/catalog-new/lets-be-besties--southern-charm-mahjong-mat-full.jpg",
+   "box": null,
+   "hol": false,
+   "oos": 0,
+   "pm": [
+    60.0,
+    60.0,
+    0
+   ],
+   "cls": "A",
+   "why": "",
+   "mf": [
+    "green",
+    "neutral",
+    "orange"
+   ],
+   "mf_why": "by eye Nov 30 (room-render crops read the table and shadows as dark/neutral)"
+  },
+  {
+   "key": "letsbebesties.com/prep-school-mahjong-mat",
+   "name": "Prep School",
+   "bn": "Let's Be Besties",
+   "u": "https://letsbebesties.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fprep-school-mahjong-mat%3Fsca_ref%3D12515508.SUyXEjJsqV",
+   "u0": "https://letsbebesties.com/products/prep-school-mahjong-mat",
+   "dc": "https://mahjmatchmaker.com/lets-be-besties-discount-code",
+   "pa": true,
+   "img": "assets/albums/catalog-new/lets-be-besties--prep-school-mahjong-mat-full.jpg",
+   "box": null,
+   "hol": false,
+   "oos": 0,
+   "pm": [
+    60.0,
+    60.0,
+    0
+   ],
+   "cls": "A",
+   "why": ""
+  },
+  {
+   "key": "letsbebesties.com/blooming-besties-mahjong-mat",
+   "name": "Blooming Besties",
+   "bn": "Let's Be Besties",
+   "u": "https://letsbebesties.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fblooming-besties-mahjong-mat%3Fsca_ref%3D12515508.SUyXEjJsqV",
+   "u0": "https://letsbebesties.com/products/blooming-besties-mahjong-mat",
+   "dc": "https://mahjmatchmaker.com/lets-be-besties-discount-code",
+   "pa": true,
+   "img": "assets/albums/catalog-new/lets-be-besties--blooming-besties-mahjong-mat-full.jpg",
+   "box": null,
+   "hol": false,
+   "oos": 0,
+   "pm": [
+    60.0,
+    60.0,
+    0
+   ],
+   "cls": "A",
+   "why": ""
+  }
+ ],
+ "existing_mats": []
+}
