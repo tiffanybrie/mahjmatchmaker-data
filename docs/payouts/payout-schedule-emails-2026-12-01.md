@@ -1,11 +1,11 @@
-# Payout schedule check-in emails (Tiffany Nov 29 11:51pm: her wording, typed). Send TUE DEC 1 (no brand emails through Cyber Monday), from Gmail web as Mahj Matchmaker with her signature, ON HER YES.
+# Payout schedule check-in emails (Tiffany Nov 29 11:51pm: her wording, typed). Send TUE DEC 1 (no brand emails through Cyber Monday), from Gmail web as Mahj Matchmaker with her signature, HER YES GIVEN Nov 30 9:45am (she sent the final wording). Send Tue Dec 1 morning.
 First check each brand's program terms / dashboard payout settings Mon; a brand whose schedule is found there is dropped from the list.
 
 Subject: Quick question about payout schedule
-Body:
-Hi there,
+Body (FINAL, Tiffany's wording Mon Nov 30 9:45am = her yes to send):
+Hi there!
 
-Just wanted to check in. We were making notes regarding payout schedules, and our records didn't have yours. Could you please clarify what your payout schedule is?
+Just wanted to check in, we’re making notes regarding payout schedules, and wanted to make sure we have yours noted. Could you please clarify what your payout schedule is?
 
 Thanks so much, as always, for being a partner brand!
 
