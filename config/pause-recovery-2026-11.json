@@ -59,7 +59,7 @@
   },
   {
    "id": "payout-tracker",
-   "what": "Payout Tracker stale since Nov 17 (weekly update missed). Add PayPal payouts since then from tiffanybrie@ (Nov 13 Q Third LLC $1,051.30 + $396.00; Nov 15 + Nov 25 Rising Rock LLC $13.95 + $171.72; Nov 16 TdT $54.58, Middle & Main $108.02; Nov 19 Hip Hip $260.61; Nov 29 Pacific Edge Innovations LLC $101.34; earlier Nov: Design Mill $135.48, Amanda Toppe $85.85, M&L Affairs $32.85, Splash $27.04, Brandy Martinez $16.10, Charleston $40.95). Map each LLC to its brand from the email body (never guess), update docs/payouts/*.csv + the artifact, mark what's still owed with each program's real payout date, flag truly overdue ones for her.",
+   "what": "Payout Tracker stale since Nov 17 (weekly update missed). Add PayPal payouts since then from tiffanybrie@ (Nov 13 Q Third LLC $1,051.30 + $396.00; Nov 15 + Nov 25 Rising Rock LLC $13.95 + $171.72; Nov 16 TdT $54.58, Middle & Main $108.02; Nov 19 Hip Hip $260.61; Nov 29 Pacific Edge Innovations LLC $101.34; earlier Nov: Design Mill $135.48, Amanda Toppe $85.85, M&L Affairs $32.85, Splash $27.04, Brandy Martinez $16.10, Charleston $40.95). Q Third LLC = Oh My Mahjong (Tiffany Nov 29 11:48pm; the $396.00 = Mahjong Co., same parent). Map each OTHER LLC to its brand from the email body (never guess), update docs/payouts/*.csv + the artifact, mark what's still owed with each program's real payout date, flag truly overdue ones for her.",
    "done": false
   }
  ]
