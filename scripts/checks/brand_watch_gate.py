@@ -94,6 +94,16 @@ if '--stores' in sys.argv or '--images' in sys.argv:   # [7] Nov 24 (Tiffany 10:
     with cf.ThreadPoolExecutor(8) as ex:
         for r in ex.map(chk, set(cards)):
             if r: fails.append(r)
+# [8] Nov 30 (the public /brand-watch page sat on its Nov 24 11:06am block for six days while every partner-watch run updated only the
+# curated file and the HQ copy): the published site block must not be more than 3 hours behind the curated list.
+if '--publish-check' not in sys.argv:
+    try:
+        _lj = json.load(open(R + 'site/livepatch/brand-watch/live.json'))
+        _pub = datetime.datetime.fromisoformat(_lj['published']).replace(tzinfo=None)
+        _upd = datetime.datetime.fromisoformat(str(d.get('updated'))[:16])
+        if (_upd - _pub).total_seconds() > 3 * 3600:
+            fails.append(f'[8] the live /brand-watch page was last published {_lj["published"][:16]} but the list changed {d["updated"]}: run python3 scripts/site_brand_watch.py --publish-block && python3 scripts/site_brand_watch_publish.py')
+    except Exception as _e: fails.append(f'[8] could not read live.json / updated: {_e}')
 if '--front' in sys.argv:
     if fails: print(f'BRAND WATCH GATE FAILS ({len(fails)}): fix in config/brand-watch-curated.json, rebuild, publish:'); [print('  - ' + f) for f in fails[:10]]
     sys.exit(0)

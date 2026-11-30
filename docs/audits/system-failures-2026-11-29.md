@@ -14,3 +14,8 @@
 - Fixed: Mat Gallery v13 live 11:45pm with both (FYM 1.23.3).
 - Why: those two mats carry their photo INLINE in the app (MC["m/99000x.webp"]), not in a photo pack; builder/fym_fix_nov06/fym_photos.py only read packs, so gallery_sync skipped them as "no FYM photo" and printed only a count.
 - Mechanical fix: fym_photos.py reads inline photos; gallery_sync.py now FAILS (exit 3) and names every FYM mat it can't bring into the gallery.
+
+## Mon Nov 30 12:31pm: Brand Watch still showed Oasis + Starling as "launch today" after the 10am CT launch (Tiffany: "You knew that the launch for Oasis tiles was today, but you did nothing")
+- Item: 6 OMM cards (Oasis, Starling, Beaumont, Lily, Sadie Jane, Serendipity) reworded to out now; the Starling card also carried the Oasis text and a starter-kit photo (fixed). Site block published 12:33pm.
+- Why it got through: (1) gate [2] only checked the Coming soon section, so launch-dated items in This week never failed after their launch time; (2) the public /brand-watch page had not been published since Nov 24 11:06am: partner-watch runs since then updated the curated list and the HQ copy only ("preview publish denied" Nov 25), and nothing compared the live page to the list; (3) Main knew the launch time and had Chrome all morning and did not flip it.
+- Mechanical fix: gate [2b] fails any visible item still worded as upcoming (or SOON) after its date + time; gate [8] fails when live.json is more than 3 hours behind the curated list. Both show on the front door on every message (brand_watch_gate --front) and block publishing.
