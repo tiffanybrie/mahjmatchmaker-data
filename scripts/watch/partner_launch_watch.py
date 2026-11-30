@@ -239,6 +239,7 @@ def main():
     print(f"events {len(events)} (act {len(act)}), recent {len(recent)}, stores ok {sum(1 for s in status.values() if s.startswith('ok'))}/{len(status)}")
     if not a.no_save:   # Nov 23 (Tiffany): every find goes onto Brand Watch mechanically; the run polishes wording, it can't forget
         subprocess.run([sys.executable, REPO + 'scripts/watch/brand_watch_autoadd.py'])
+        subprocess.run([sys.executable, REPO + 'scripts/watch/new_product_ledger.py'])   # Nov 30: every find followed through Brand Watch + FYM + Gallery
 
 
 if __name__ == '__main__':
