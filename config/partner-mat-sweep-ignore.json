@@ -308,7 +308,15 @@
    "reason": "'Perfectly Imperfect' = a seconds/sale listing of Sweet Dreams (hidden + locked in FYM), a design already in FYM (not a new mat)",
    "added": "2026-11-07"
   },
-  "myfairmahjong.com/keepsake-triple-frame": "a three-tile keepsake picture frame (comes with a choice of 4 mat colours), not a playing mat (Nov 30)",
-  "brittmillsdesign.com/plumage-ii-neoprene-mahjong-mat": "only photo is a launch flyer with the mat small inside it, not for sale yet; the Plumage leatherette is in the app. Remove this line when it has a real photo and can be bought (Nov 30)"
+  "myfairmahjong.com/keepsake-triple-frame": {
+   "name": "THREE-TILE FRAME | Keepsake Collection",
+   "reason": "a three-tile keepsake picture frame, not a playing mat",
+   "added": "2026-11-30"
+  },
+  "brittmillsdesign.com/plumage-ii-neoprene-mahjong-mat": {
+   "name": "Plumage II Neoprene Mahjong Mat",
+   "reason": "only photo is a launch flyer, not for sale yet; Plumage leatherette is in the app. Remove when it has a real photo and can be bought",
+   "added": "2026-11-30"
+  }
  }
 }
