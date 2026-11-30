@@ -115,3 +115,6 @@ Marketing mail to mahjmatchmaker@ since Nov 12: My Fair, Mahj Mood, CMC, Let's M
 
 ## Nov 24 scheduled run
 - Averill + Spools signed up (rows above); no TODO rows left. Gmail Nov 24: first marketing mail now in mahjmatchmaker@ from Let's Be Besties (welcome), Amahj, Mahj Mood (welcome), Sweet Jojo, Hutch & Nook, Noli June, LoveShackFancy. Still nothing seen yet from the other Nov 23 hCaptcha signups (check Nov 26 per OVERDUE).
+
+## Nov 30 scheduled run
+- No TODO rows remain (checked every row; no OVERDUE "PARTNER NEWSLETTER" line exists to delete). Daily task "Partner newsletter signups (until done)" disabled. Remaining watch: weekly 30-day recheck + the OVERDUE line for Bam Bird / Bespoke / Peace Love re-signups (Chrome).
