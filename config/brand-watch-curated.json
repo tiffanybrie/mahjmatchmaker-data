@@ -348,6 +348,23 @@
    "found": "2026-11-30T13:50",
    "source": "email (Tartan Tattler Mon 11/30)",
    "source_kind": "email"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-11-30T18:40",
+   "date": "2026-12-01",
+   "day": "Tue 12/1",
+   "time": "4pm CT",
+   "brand": "Tigre de Tartán (image-only)",
+   "what": "A new faux suede self-finishing clutch (made by Blue Canary Canvas), in Camel or Navy, is available Tue 12/1 at 4pm CT.",
+   "tag": "accessory",
+   "new": true,
+   "buy": "https://tigredetartan.com",
+   "url": "https://tigredetartan.com",
+   "source": "Tigre de Tartán IG reel Mon 11/30 4:48pm ET",
+   "source_link": "https://www.instagram.com/reel/DgYZWXSOtEF/",
+   "source_kind": "social"
   }
  ],
  "coming_soon": [
@@ -355,18 +372,18 @@
    "partner": true,
    "urgency": "SOON",
    "found": "2026-11-30T12:45",
-   "date": "",
-   "day": "",
+   "date": "2026-12-05",
+   "day": "Sat 12/5",
    "brand": "Maison Mahj",
    "new": true,
-   "what": "Around the World, a new travel mahjong collection, was revealed Mon 11/30. It's expected to ship in late December.",
+   "what": "Around the World, a complete travel mahjong collection packed in a tote, opens as a limited drop in stages Sat 12/5 and Sun 12/6. It's expected to ship in late December.",
    "tag": "new",
    "buy": "",
    "url": "https://www.maisonmahj.com/collections/maison-mahj",
    "source": "Maison Mahj email Mon 11/30",
-   "source_link": "https://www.instagram.com/reel/DgU96yKh5F3/",
+   "source_link": "https://www.instagram.com/reel/DgXiuiDBHBM/",
    "source_kind": "email",
-   "time": ""
+   "time": "opens in stages 12/5-12/6"
   },
   {
    "partner": true,
@@ -843,6 +860,27 @@
   }
  ],
  "just_dropped": [
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-11-30T18:25",
+   "date": "2026-11-30",
+   "day": "Mon 11/30",
+   "time": "LIVE now",
+   "brand": "Let's Be Besties",
+   "what": "New on their site: Storytime Mat.",
+   "tag": "mat",
+   "new": true,
+   "buy": "https://letsbebesties.com/products/storytime-mahjong-mat",
+   "url": "https://letsbebesties.com/products/storytime-mahjong-mat",
+   "img": "https://cdn.shopify.com/s/files/1/0717/6178/9088/files/Storytime33smallfile.png?v=1796066517",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "brand_watch_autoadd (store read, no judgement step)",
+   "handles": [
+    "storytime-mahjong-mat"
+   ]
+  },
   {
    "partner": true,
    "urgency": "NOW",
@@ -4223,7 +4261,7 @@
    "url": ""
   }
  ],
- "updated": "2026-11-30T13:49",
+ "updated": "2026-11-30T18:40",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
