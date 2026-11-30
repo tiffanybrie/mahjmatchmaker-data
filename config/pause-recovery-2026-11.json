@@ -1,16 +1,61 @@
 {
  "_about": "Tiffany Nov 29 10:53pm: tasks were paused Nov 25-29 (usage). 'A month from now we'll discover something we did this week that got turned off and didn't get turned back on, or that was changed and didn't get changed back. I need you to make sure that doesn't happen.' Every item stays OPEN (shown at the top of every message by scripts/hooks/front_door.py) until 'done' is set WITH 'proof' (what was checked, when). Main owns all of it, incl. what Duet normally does.",
  "items": [
-  {"id": "tasks-on", "what": "36 paused tasks back on (31 recurring + Dec 1 roll + Dec 2 codes-back on; sales check back to 7 runs). PROOF NEEDED: each recurring task's next run actually SUCCEEDED (list_triggers last_run) by Wed Dec 2.", "done": false},
-  {"id": "tasks-off-decide", "what": "Left off, need a decision: morning Google & Revenue report, Mahji Mentor check, Partner IG Stories check, Main hand-off worker (asked her Nov 29 10:02pm, default = back on). Past one-shots never ran: Deco Indigo+Mulberry launch kit (Nov 26), Holiday albums Merry Merry + PLM Christmas (Nov 27), Pinterest pin redesign reminder (Nov 27), Bird Bam ambassador follow-up (Nov 28; after Cyber Monday only): each re-done or rescheduled.", "done": false},
-  {"id": "daily-read-chain", "what": "Daily Google + money read chain restarted (Mon 10:20am wake); each read books the next.", "done": false},
-  {"id": "money-gap", "what": "Money Nov 25-29 complete in HQ (both dashboards + tiffanybrie@ re-read for Nov 25, 26, 27; Nov 28-29 done Nov 29 night). '?' orders listed for screenshots.", "done": false},
-  {"id": "email-sweep", "what": "Both inboxes read for Nov 25-29: brand replies, approvals (Lemon Drop under review), policy/code changes, people waiting on a reply, site forms, album requests. Everything found acted on or on HQ.", "done": false},
-  {"id": "brand-watch", "what": "Brand Watch caught up for Nov 25-29 (newsletters, IG, store diffs) and published (scripts/site_brand_watch_publish.py, gate passes).", "done": false},
-  {"id": "fym-products", "what": "FYM: new partner products since Nov 25 in (OMM Oasis, Starling, Beaumont, Lily = 1.23.3 being staged), prices refreshed after Black Friday (no sale prices left as regular), partner_coverage gaps worked.", "done": false},
-  {"id": "bf-language-revert", "what": "Black Friday code language reverted: every code page / hub row / Brand Watch line / FYM note / config/code-truth note changed for Black Friday (e.g. 'code doesn't stack', 'paused', sale %) back to normal once the code works (Dec 2 task trig_01PJe2g7j7UtmDi57EBpu31D + Main checks the full list: grep repo history Nov 20-30 for BF edits).", "done": false},
-  {"id": "social-deco", "what": "Social catch-up delivered to HQ social for her to post when she has time: Mulberry reel + Lagoon reel (with covers), Mulberry + Lagoon catalog cards, the center card for all 3 Deco (Indigo, Mulberry, Lagoon).", "done": false},
-  {"id": "albums-beaumont-oasis", "what": "Beaumont + Oasis albums: review pages ready in HQ so she can fly through this week (no hard date; her call Nov 29).", "done": false},
-  {"id": "hq-now", "what": "HQ Now tab cleaned: only what she has to do, current, no stale asks.", "done": false}
+  {
+   "id": "tasks-on",
+   "what": "36 paused tasks back on (31 recurring + Dec 1 roll + Dec 2 codes-back on; sales check back to 7 runs). PROOF NEEDED: each recurring task's next run actually SUCCEEDED (list_triggers last_run) by Wed Dec 2.",
+   "done": false
+  },
+  {
+   "id": "tasks-off-decide",
+   "what": "Left off, need a decision: morning Google & Revenue report, Mahji Mentor check, Partner IG Stories check, Main hand-off worker (asked her Nov 29 10:02pm, default = back on). Past one-shots never ran: Deco Indigo+Mulberry launch kit (Nov 26), Holiday albums Merry Merry + PLM Christmas (Nov 27), Pinterest pin redesign reminder (Nov 27), Bird Bam ambassador follow-up (Nov 28; after Cyber Monday only): each re-done or rescheduled.",
+   "done": false
+  },
+  {
+   "id": "daily-read-chain",
+   "what": "Daily Google + money read chain restarted (Mon 10:20am wake); each read books the next.",
+   "done": false
+  },
+  {
+   "id": "money-gap",
+   "what": "Money Nov 25-29 complete in HQ (both dashboards + tiffanybrie@ re-read for Nov 25, 26, 27; Nov 28-29 done Nov 29 night). '?' orders listed for screenshots.",
+   "done": false
+  },
+  {
+   "id": "email-sweep",
+   "what": "Both inboxes read for Nov 25-29: brand replies, approvals (Lemon Drop under review), policy/code changes, people waiting on a reply, site forms, album requests. Everything found acted on or on HQ.",
+   "done": false
+  },
+  {
+   "id": "brand-watch",
+   "what": "Brand Watch caught up for Nov 25-29 (newsletters, IG, store diffs) and published (scripts/site_brand_watch_publish.py, gate passes).",
+   "done": false
+  },
+  {
+   "id": "fym-products",
+   "what": "FYM: new partner products since Nov 25 in (OMM Oasis, Starling, Beaumont, Lily = 1.23.3 being staged), prices refreshed after Black Friday (no sale prices left as regular), partner_coverage gaps worked.",
+   "done": false,
+   "progress": "Nov 29 11:45pm: FYM 1.23.3 live (Oasis, Beaumont; Lily + Starling ranked), Mat Gallery v13 live with Lily + Starling. STILL OPEN: post-Black-Friday price refresh + partner_coverage gaps."
+  },
+  {
+   "id": "bf-language-revert",
+   "what": "Black Friday code language reverted: every code page / hub row / Brand Watch line / FYM note / config/code-truth note changed for Black Friday (e.g. 'code doesn't stack', 'paused', sale %) back to normal once the code works (Dec 2 task trig_01PJe2g7j7UtmDi57EBpu31D + Main checks the full list: grep repo history Nov 20-30 for BF edits).",
+   "done": false
+  },
+  {
+   "id": "social-deco",
+   "what": "Social catch-up delivered to HQ social for her to post when she has time: Mulberry reel + Lagoon reel (with covers), Mulberry + Lagoon catalog cards, the center card for all 3 Deco (Indigo, Mulberry, Lagoon).",
+   "done": false
+  },
+  {
+   "id": "albums-beaumont-oasis",
+   "what": "Beaumont + Oasis albums: review pages ready in HQ so she can fly through this week (no hard date; her call Nov 29).",
+   "done": false
+  },
+  {
+   "id": "hq-now",
+   "what": "HQ Now tab cleaned: only what she has to do, current, no stale asks.",
+   "done": false
+  }
  ]
 }
