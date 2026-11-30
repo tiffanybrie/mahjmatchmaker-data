@@ -5,3 +5,7 @@
 - malachite assets/tiles/album/malachite.jpg 73,67,141,110,1 229,113,300,153,1 222,246,306,306 28,352,118,412
 - jade assets/tiles/album/jade.jpg 21,92,86,141,1 251,165,294,208 251,319,306,368 116,343,172,386
 - smith assets/tiles/album/smith.jpg 76,108,160,224 120,332,216,456 368,416,448,512 464,212,544,336
+- glow-wild assets/tiles/album/glow-wild.jpg 37,56,159,112,1 411,19,523,93,1 252,411,327,523 401,187,467,280
+- coquette assets/tiles/album/coquette.jpg 10,50,95,145 400,75,465,145 365,435,455,525 20,60,85,135
+- palm-royale assets/tiles/album/palm-royale.jpg 295,255,360,335 395,210,470,280 130,70,210,125,1 90,140,150,200
+- emerald assets/tiles/album/emerald.jpg 260,180,315,245 310,450,365,535 410,245,480,310 160,25,240,85
