@@ -98,3 +98,5 @@ Rebuild: `python3 ../../../scripts/colors/build_accents.py` then `python3 build_
 - Known check faults: gallery_sync_check.py reads the app version from the page block's fallback pin (v119), not live.json; a stray site-app/fym-v123 folder keeps gate [159b]/[104] red.
 
 Nov 22 2026 ~2:15pm: rebuilt from FYM 1.22.16: block @57dc529e095622cd6c717dd47d12b9aeceb6832a, rows @a542d39f4f73ef44f6079a82478cb77839c083e4, 1,749 cards (adds Mahjong by SI Ralph, Fall Lanterns; Ozark Baker Traditional, Trent Celadon, Trent Midnight). Pasted, read back: data-fym-build v122-16, 1749 mats, 0 broken images.
+
+Nov 30 2026 ~3:55pm: v14 = FYM 1.23.5. Block @5b23f062828b83ccf64e5d447add925e1ba0a9c3, rows @2e6ec5487e17081e7c518cc4e9177d1dce593301, data-fym-build v123-5. 1,781 cards (+29 partner mats; Bespoke x Gray Malin left out: FYM hides it). Pasted with the CodeMirror dispatch, saved, read live: 1781 mats, 0 broken images.
