@@ -240,9 +240,18 @@ BIG = lambda x: 0 if ('oh my mahjong' in x['brand'].lower() and TILEY(x)) else 1
 ALLS = d['sales'] + [x for x in d['coming_soon'] + d['this_week'] + d['just_dropped'] if x.get('bf')]
 BF = [x for x in ALLS if x.get('bf')]
 SALE = [x for x in d['sales'] if not x.get('bf') and x.get('approved') is True]
-sec = [('Black Friday deals', uniq(P(BF))),
+# TODAY (Tiffany Nov 30 12:47pm: "do we need a launching today section?... This is today's calendar... so they can plan their purchases
+# and not get locked out"): every item whose date is today (launches, drops, reveals) and every sale that ends today leads the page.
+_tdl = datetime.datetime.strptime(TODAY, '%Y-%m-%d').strftime('%a %-m/%-d')
+def _istoday(x):
+    if (x.get('date') or '')[:10] == TODAY and x.get('_sec') != 'sales' and not x.get('bf'): return True
+    return (x.get('ends') or '')[:10] == TODAY or (((x.get('date') or '')[:10] == TODAY) and re.search(r'tonight|today only|ends today', (x.get('time') or '') + ' ' + x['what'], re.I))
+TDY = [x for x in d['this_week'] + d['coming_soon'] + d['just_dropped'] + d['sales'] if _istoday(x) and (x.get('_sec') != 'sales' or x.get('bf') or x.get('approved') is True)]
+launch = [x for x in launch if (x.get('date') or '')[:10] > TODAY]
+sec = [('Today', uniq(P(sorted(TDY, key=lambda x: (BIG(x), 0 if x.get('_sec') != 'sales' else 1, x.get('time') or ''))))),
+       ('Black Friday deals', uniq(P(BF))),
        ('Big sale', uniq(P(newest([x for x in SALE if x.get('big')])))),
-       ('Launching now', uniq(P(sorted(launch, key=lambda x: (BIG(x), x.get('date') or '', x.get('time') or ''))))),
+       ('Coming this week', uniq(P(sorted(launch, key=lambda x: (BIG(x), x.get('date') or '', x.get('time') or ''))))),
        ('Just dropped', uniq(P(newest([x for x in dropped if not x.get('bf') and (x.get('found') or x.get('date') or '9') >= cut])))),
        ('Sale', uniq(P(newest([x for x in SALE if not x.get('big')])))),
        ('Coming soon', uniq(P(newest([x for x in d['coming_soon'] if not x.get('bf') and not ((x.get('date') or '9999') < TODAY and print('BRAND WATCH: past-dated Coming soon item skipped (move it to Just dropped): ' + x['brand'] + ' | ' + x['what'][:60], file=sys.stderr) is None)]))))]
@@ -310,12 +319,12 @@ open(R + 'site/livepatch/brand-watch/brand-watch.html', 'w').write(page); print(
 # (site/livepatch/brand-watch/live-skin-style.html / live-skin-script.html). Output: block-built.html. It becomes block.html and is PUBLISHED on every build (Nov 30); --no-publish for a dry look.
 _BW = R + 'site/livepatch/brand-watch/'
 _style = open(_BW + 'live-skin-style.html').read(); _script = open(_BW + 'live-skin-script.html').read()
-_sid = {'Black Friday deals': 'black-friday', 'Coming soon': 'coming-soon', 'Just dropped': 'just-dropped', 'This week': 'this-week', 'Sales': 'sales'}
+_sid = {'Today': 'today', 'Coming this week': 'this-week', 'Black Friday deals': 'black-friday', 'Coming soon': 'coming-soon', 'Just dropped': 'just-dropped', 'This week': 'this-week', 'Sales': 'sales'}
 _main = body[body.index('<div id="bw-main">') + len('<div id="bw-main">'):]
 _secs = re.findall(r'<section class="bw-sec">.*?</section>', body, re.S)
 _rest = body[body.index(_secs[-1]) + len(_secs[-1]):] if _secs else ''
 _chips = []; _out = []
-_order = ['Black Friday deals', 'Big sale', 'Launching now', 'Just dropped', 'Sale', 'Sales', 'This week', 'Coming soon']   # Tiffany Nov 11 10:04am order (launches, just dropped, sales, coming soon); Black Friday on top
+_order = ['Today', 'Black Friday deals', 'Big sale', 'Just dropped', 'Coming this week', 'Sale', 'Sales', 'This week', 'Coming soon']   # Nov 30: Today first (her calendar idea), then deals, just dropped, this week, sales, coming soon   # Tiffany Nov 11 10:04am order (launches, just dropped, sales, coming soon); Black Friday on top
 def _h2(x): return html.unescape(re.search(r'<h2[^>]*>(.*?)</h2>', x, re.S).group(1))
 for x in sorted(_secs, key=lambda x: _order.index(_h2(x)) if _h2(x) in _order else 99):
     name = _h2(x); sid = _sid.get(name) or re.sub(r'[^a-z0-9]+', '-', name.lower()).strip('-')
@@ -328,6 +337,7 @@ block = (_style + f'\n<div class="bw" id="bw-top"><div class="bw-week">{e(d.get(
          '<p class="bw-intro">News from our partner brands, all in one place: new tile sets, mats and racks, restocks and sales, updated through the day. Use code MAHJMATCH at checkout to save wherever a brand offers it.</p>\n'
          f'<div class="bw-tools"><nav class="bw-jump" aria-label="Jump to a section">{"".join(_chips)}</nav><label class="bw-filter"><span>Filter by brand</span><select id="bw-brand"><option value="">All brands</option>{_opts}</select></label></div>'
          '<div id="bw-main">' + ''.join(_out) + _rest + '</div>\n' + _script)
+block = block.replace('<h2>Today</h2>', f'<h2>Today \u00b7 {_tdl}</h2>', 1)
 open(_BW + 'block-built.html', 'w').write(block); print('block-built.html', len(block), 'bytes;', block.count('<article'), 'cards;', len(_brands), 'brands in the filter')
 # Nov 30 (Tiffany 12:37pm: "how do you not know what version is published and when it was last updated?"): the live /brand-watch page sat on
 # its Nov 24 block for six days because every run built block-built.html and stopped there. Building now PUBLISHES by default (gate first);
