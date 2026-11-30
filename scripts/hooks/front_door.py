@@ -115,6 +115,14 @@ try:
     if _age>7 or _ns.get('missing'):
         out.append(f"NEWSLETTERS: {len(_ns.get('missing',{}))} partners not sending us newsletters ({', '.join(list(_ns.get('missing',{}))[:6])}...); last full check {_ns['checked'][:10]}. Sign them up (docs/PARTNER-NEWSLETTERS.md), recheck Gmail weekly, update config/newsletter-status.json.")
 except Exception: pass
+# Nov 30 (Tiffany 1:17pm: "Is Sweet Jojo even a partner?... I've been asking this for weeks... why am I the one having to bring it up?"):
+# a pipeline brand that is not approved must carry a follow_up date; a missing or past date shows here until someone acts.
+try:
+    import datetime as _dt2
+    for _b in json.load(open('config/partners-pipeline.json'))['brands']:
+        if not _b.get('approved') and (not _b.get('follow_up') or _b['follow_up'] <= _dt2.date.today().isoformat()):
+            out.insert(0, f"PARTNER NOT APPROVED, FOLLOW-UP DUE: {_b['brand']} ({(_b.get('stage') or '')[:140]}). Send the follow-up (Gmail web as Mahj Matchmaker) and set the next follow_up date in config/partners-pipeline.json.")
+except Exception: pass
 # Nov 10 10:33pm (Tiffany: new affiliates get forgotten and left out of everything): new partners with open onboarding steps.
 try:
     r=subprocess.run(['python3','scripts/checks/partner_checklist.py','--front'],capture_output=True,text=True,timeout=30)
