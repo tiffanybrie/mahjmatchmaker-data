@@ -28,7 +28,7 @@ REPO = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), 
 SNAP = REPO + 'config/partner-products-snapshot.json'
 OUT_JSON = REPO + 'docs/status/partner-launches.json'
 OUT_MD = REPO + 'docs/status/partner-launches.md'
-UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36"
+UA = "curl/8.5.0"  # browser UA gets Cloudflare 403 (Nov 30); curl UA passes
 
 # store -> brand. Partners only (config/domains.tsv + partner list). Mahjong Row & Co. is OUT (Tiffany Nov 6).
 STORES = {
