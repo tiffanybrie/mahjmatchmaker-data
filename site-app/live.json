@@ -5,8 +5,8 @@
   "shipped": "2026-11-30T15:45:00-05:00",
   "note": "Read by the Find Your Mat-ch page block (since Nov 17). Change index (and base if needed) to ship a new build; both must be pinned jsDelivr URLs (40-char commit) or the page falls back to its pinned build.",
   "previous": {
-    "version": "1.23.2",
-    "index": "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@28040df50968c126f7ebcfa66cde6a072189a9d5/site-app/fym-v123-2/index.html",
-    "shipped": "2026-11-29T12:10:00-05:00"
+    "version": "1.23.3",
+    "index": "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@471bc9983d7a5384e1a9c3e8beb3448dea5c6b0b/site-app/fym-v123-3/index.html",
+    "shipped": "2026-11-29T23:40:00-05:00"
   }
 }
