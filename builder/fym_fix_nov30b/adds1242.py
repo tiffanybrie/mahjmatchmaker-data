@@ -36,6 +36,25 @@ def _resale(x):
     except Exception: return None
     if 'Shopify Collective' in (pj.get('tags') or []): return f"Shopify Collective resale (vendor {pj.get('vendor')})"
     return None
+# Nov 30 (Gray Malin Getaway Dogs came in twice: Bespoke changed the product handle, the old split Side A/B cards were already in the app):
+# a new item whose handle shares 4+ words with an existing same-brand item is a RENAMED listing -> repoint the old item, never add a copy.
+import re as _re
+def _toks(k): return set(t for t in _re.split(r'[^a-z0-9]+', k.split('/', 1)[-1].split('#')[0].lower()) if len(t) > 2 and t not in {'mahjong', 'mat', 'mats', 'the', 'and', 'tiles', 'set', 'copy', 'with'})
+def _renamed(x):
+    if x['key'] in M or x['key'] in T: return None
+    tk = _toks(x['key'])
+    for k, o in list(M.items()) + list(T.items()):
+        ok_ = _toks(k)
+        if o.get('bn') == x['bn'] and tk and ok_ and len(tk & ok_) >= 4 and len(tk & ok_) >= 0.85 * min(len(tk), len(ok_)):
+            u0_ = (o.get('u0') or '').split('?')[0].split('#')[0]
+            alive = False
+            if '/products/' in u0_:
+                try: json.loads(subprocess.run(['curl', '-sL', '-A', 'Mozilla/5.0 Chrome/120', '--max-time', '20', u0_ + '.js'], capture_output=True, text=True).stdout); alive = True
+                except Exception: alive = False
+            if not alive: return f"looks like a renamed listing of {k} (its old page is gone): repoint it with SPEC['repoint'] instead of adding a copy"
+    return None
+for _k in ('mats', 'tiles'):
+    SPEC[_k] = [x for x in SPEC[_k] if not (_renamed(x) and (SKIP.__setitem__(x['key'], _renamed(x)) or print('SKIP renamed', x['name'], '-', _renamed(x)) or True))]
 for _k in ('mats', 'tiles'):
     _keep = []
     for x in SPEC[_k]:

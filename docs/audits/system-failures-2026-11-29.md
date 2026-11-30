@@ -26,3 +26,8 @@
 - What: the Nov 30 partner sweep listed Spools "Purple Peacock Circle" and "Disco Dot with Simple Middle" as new Spools mats. They are Let's Be Besties designs sold on Spools through Shopify Collective (vendor Let's Be Besties, tag 'Shopify Collective'), and the LBB originals are already in FYM + the Mat Gallery. Seen only when the gallery contact sheet showed the same mat twice.
 - Why it got through: the sweep and the adds scripts read title/price/images, never the listing's vendor or tags; the Noli June rule (Oct 31) lived only as a hand-typed SKIP list.
 - Mechanical fix: builder/fym_fix_nov30b/adds1234.py (every later adds script is a copy) reads each item's /products/<handle>.js and refuses any listing tagged 'Shopify Collective' before it can enter the app.
+
+## Nov 30 ~3:45pm: Gray Malin Getaway Dogs came in as a "new" mat (Tiffany: "you're supposed to split the double-sided mats... You've done this before")
+- What: Bespoke changed the product's handle. The mat was already in FYM as two split square cards (Side A: Pool, Side B: Ski Lift) on the old handle; the sweep saw the new handle as a new product and 1.23.4 added a third, unsplit card (then hidden as 'photo is the artwork').
+- Why: the sweep and adds scripts compare handles only; a renamed listing looks new, and nothing checks whether an existing same-brand item's page just died.
+- Fix: 1.23.6 repointed both split cards to the new handle and hid the copy. Mechanical: adds1242.py (template for every later adds script) refuses a new item whose handle shares 85%+ of its words with an existing same-brand item whose page is gone, and says to repoint instead.
