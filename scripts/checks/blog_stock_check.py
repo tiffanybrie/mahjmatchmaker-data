@@ -21,7 +21,7 @@ for p in posts:
     except Exception: continue
     links = {}
     for m in re.finditer(r'href="(https://[^"]+/products/[^"]+)"', b):
-        u = html.unescape(m.group(1)); ctx = re.sub(r'<[^>]+>', ' ', b[m.start():b.find('</li>', m.start()) if '</li>' in b[m.start():m.start() + 1500] else m.start() + 600])
+        u = html.unescape(m.group(1)); ctx = re.sub(r'<[^>]+>', ' ', b[m.start():b.find('</li>', m.start()) if '</li>' in b[m.start():m.start() + 1500] else m.start() + 900])
         links.setdefault(u, ctx)
     with cf.ThreadPoolExecutor(10) as ex:
         for (u, ctx), st in zip(links.items(), ex.map(prod, links)):
