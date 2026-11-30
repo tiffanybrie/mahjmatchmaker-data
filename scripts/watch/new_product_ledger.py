@@ -43,6 +43,13 @@ bwtxt = ' '.join((x.get('what', '') + ' ' + str(x.get('buy', '')) + ' ' + str(x.
 L = json.load(open(R + 'docs/status/partner-launches.json'))
 led = json.load(open(LED)) if os.path.exists(LED) else {'_about': __doc__.split('\n')[0], 'rows': {}}
 cut = (now.date() - datetime.timedelta(days=21)).isoformat()
+# permanent holds written by an FYM adds run (config/fym-adds-*.json 'held'): resales of another maker's design never come in
+import glob as _g
+RESALE = {}
+for _f in _g.glob(R + 'config/fym-adds-*.json'):
+    for _h in json.load(open(_f)).get('held', []) if isinstance(json.load(open(_f)).get('held'), list) else []:
+        if not isinstance(_h, dict): continue
+        if 'resale' in _h.get('why', '').lower(): RESALE[_h['key'].replace('www.', '')] = _h['why']
 for r in L.get('recent', []) + [e for e in L.get('events', []) if e.get('ev') == 'new']:
     if r.get('kind') not in ('tiles', 'mat', 'rack', 'travel tiles', 'travel mat') or SKIP.search(r['title'] + ' ' + r['handle']): continue
     if (r.get('when') or '9') < cut or not partner(r['brand']): continue
@@ -58,6 +65,7 @@ for key, row in led['rows'].items():
     why = []
     if not code_ok(row['brand']): why.append('held: code not confirmed (CODE FIRST)')
     if splash and row['kind'].startswith('tiles'): why.append('never: Splash tile sets')
+    if key in RESALE: why.append('never: ' + RESALE[key])
     if splash and not row['kind'].startswith('tiles'): why.append('big-catalog quota: 10 per coverage run (Partner coverage owner)')
     row['hold'] = '; '.join(why) or row.get('hold_manual', '')
     # Tiffany Nov 30 1:13pm: a new set with masculine tones triggers an update of /blog/best-mahjong-sets-for-men (+ the masculine albums page)
