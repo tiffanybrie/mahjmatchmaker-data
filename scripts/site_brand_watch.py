@@ -307,8 +307,7 @@ open(R + 'site/livepatch/brand-watch/brand-watch.html', 'w').write(page); print(
 
 # --- LIVE SKIN (Nov 21 2026; Tiffany Nov 20 9:10am "make the page load from the repo"): the same items in the design that is live
 # on /brand-watch (Duet's Nov 20 design: chips, brand filter, 'Partner Brand Watch' title). Style + script are the live ones
-# (site/livepatch/brand-watch/live-skin-style.html / live-skin-script.html). Output: block-built.html. It becomes block.html (the
-# file scripts/site_brand_watch_publish.py publishes) only with --publish-block, after a look: block.html may hold hand edits.
+# (site/livepatch/brand-watch/live-skin-style.html / live-skin-script.html). Output: block-built.html. It becomes block.html and is PUBLISHED on every build (Nov 30); --no-publish for a dry look.
 _BW = R + 'site/livepatch/brand-watch/'
 _style = open(_BW + 'live-skin-style.html').read(); _script = open(_BW + 'live-skin-script.html').read()
 _sid = {'Black Friday deals': 'black-friday', 'Coming soon': 'coming-soon', 'Just dropped': 'just-dropped', 'This week': 'this-week', 'Sales': 'sales'}
@@ -330,4 +329,12 @@ block = (_style + f'\n<div class="bw" id="bw-top"><div class="bw-week">{e(d.get(
          f'<div class="bw-tools"><nav class="bw-jump" aria-label="Jump to a section">{"".join(_chips)}</nav><label class="bw-filter"><span>Filter by brand</span><select id="bw-brand"><option value="">All brands</option>{_opts}</select></label></div>'
          '<div id="bw-main">' + ''.join(_out) + _rest + '</div>\n' + _script)
 open(_BW + 'block-built.html', 'w').write(block); print('block-built.html', len(block), 'bytes;', block.count('<article'), 'cards;', len(_brands), 'brands in the filter')
-if '--publish-block' in sys.argv: open(_BW + 'block.html', 'w').write(block); print('block.html replaced: run scripts/site_brand_watch_publish.py')
+# Nov 30 (Tiffany 12:37pm: "how do you not know what version is published and when it was last updated?"): the live /brand-watch page sat on
+# its Nov 24 block for six days because every run built block-built.html and stopped there. Building now PUBLISHES by default (gate first);
+# --no-publish only for a dry look.
+if '--no-publish' not in sys.argv:
+    open(_BW + 'block.html', 'w').write(block)
+    import subprocess as _sp
+    _r = _sp.run([sys.executable, R + 'scripts/site_brand_watch_publish.py'], capture_output=True, text=True)
+    print(_r.stdout.strip()[-600:], _r.stderr.strip()[-300:])
+    if 'PUBLISHED' not in _r.stdout: sys.exit('BRAND WATCH BUILT BUT NOT PUBLISHED: fix the gate failure above and run again')
