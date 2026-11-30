@@ -17,5 +17,6 @@ out.textContent=L.join('\n');st.textContent='DONE det '+hs.length}
 async function find(){const hs=decodeURIComponent((location.search.match(/h=([^&]+)/)||[])[1]||'').split(',').filter(Boolean);const q=new RegExp(decodeURIComponent((location.search.match(/q=([^&]+)/)||[])[1]||'.'),'i');const L=[];
 await pool(hs.map(h=>async()=>{for(let pg=1;pg<=12;pg++){const j=await gj('https://'+h+'/products.json?limit=250&page='+pg);if(j._e){L.push('## '+h+' ERR '+j._e);break}const ps=j.products||[];for(const p of ps){if(q.test(p.title+' '+p.handle))L.push(h+'/'+p.handle+' | '+p.title+' | '+(p.variants||[]).some(v=>v.available)+' | '+(p.created_at||'').slice(0,10)+' | '+p.vendor+' | '+(p.variants&&p.variants[0]?p.variants[0].price:''))}if(ps.length<250)break}}),4);
 out.textContent=L.join('\n');st.textContent='DONE find '+L.length}
-({stock,cat,det,find}[mode]||stock)();
+function grid(){const us=decodeURIComponent((location.search.match(/g=([^&]+)/)||[])[1]||'').split('|').filter(Boolean);document.body.style.cssText='margin:0;background:#fff';document.body.innerHTML=us.map(u=>'<div style="display:inline-block;width:950px;height:950px;vertical-align:top;text-align:center"><img src="'+u+'" style="max-width:940px;max-height:940px;margin:5px"></div>').join('')}
+({stock,cat,det,find,grid}[mode]||stock)();
 </script>
