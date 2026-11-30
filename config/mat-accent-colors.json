@@ -28925,12 +28925,11 @@
     "orange"
    ],
    "shares": {
-    "earthy": 46.1,
+    "earthy": 46.0,
     "dark": 0.2,
-    "neutral": 9.1,
-    "orange": 33.7,
-    "pink": 0.0,
-    "yellow": 10.8
+    "neutral": 8.7,
+    "orange": 34.7,
+    "yellow": 10.5
    },
    "src": "pixel-families"
   },
@@ -28943,15 +28942,15 @@
     "green"
    ],
    "shares": {
-    "blue": 2.1,
-    "earthy": 12.6,
-    "green": 42.6,
-    "neutral": 38.8,
+    "blue": 2.3,
+    "earthy": 12.7,
+    "green": 41.4,
+    "neutral": 39.7,
     "orange": 1.4,
-    "pink": 2.0,
+    "pink": 2.1,
     "purple": 0.0,
-    "red": 0.3,
-    "yellow": 0.2
+    "red": 0.2,
+    "yellow": 0.1
    },
    "src": "pixel-families"
   },
@@ -28963,10 +28962,11 @@
    "shares": {
     "blue": 0.3,
     "earthy": 6.4,
-    "dark": 74.3,
-    "green": 6.8,
-    "neutral": 11.9,
-    "orange": 0.2
+    "dark": 74.5,
+    "green": 7.0,
+    "neutral": 11.6,
+    "orange": 0.2,
+    "yellow": 0.0
    },
    "src": "pixel-families"
   },
@@ -28997,11 +28997,11 @@
    ],
    "major": [],
    "shares": {
-    "blue": 0.1,
+    "blue": 0.2,
     "earthy": 14.6,
-    "dark": 1.4,
-    "neutral": 83.6,
-    "orange": 0.3
+    "dark": 1.3,
+    "neutral": 83.5,
+    "orange": 0.4
    },
    "src": "pixel-families"
   },
@@ -29012,13 +29012,13 @@
    ],
    "major": [],
    "shares": {
-    "blue": 2.6,
-    "earthy": 30.0,
+    "blue": 2.4,
+    "earthy": 29.9,
     "dark": 5.2,
-    "green": 0.5,
-    "neutral": 55.8,
-    "orange": 2.6,
-    "red": 1.6,
+    "green": 0.4,
+    "neutral": 56.0,
+    "orange": 2.7,
+    "red": 1.7,
     "teal": 1.8
    },
    "src": "pixel-families"
@@ -29030,11 +29030,12 @@
    ],
    "major": [],
    "shares": {
-    "blue": 3.9,
-    "earthy": 12.8,
-    "green": 0.0,
-    "neutral": 83.1,
-    "orange": 0.1
+    "blue": 4.0,
+    "earthy": 13.1,
+    "dark": 0.0,
+    "green": 0.1,
+    "neutral": 82.7,
+    "orange": 0.2
    },
    "src": "pixel-families"
   },
@@ -29047,11 +29048,11 @@
     "yellow"
    ],
    "shares": {
-    "earthy": 44.6,
-    "green": 0.7,
-    "neutral": 26.2,
-    "orange": 10.3,
-    "yellow": 18.3
+    "earthy": 44.9,
+    "green": 0.5,
+    "neutral": 26.4,
+    "orange": 10.2,
+    "yellow": 18.0
    },
    "src": "pixel-families"
   },
@@ -29134,11 +29135,11 @@
     "orange"
    ],
    "shares": {
-    "earthy": 39.5,
-    "dark": 5.8,
-    "green": 3.3,
+    "earthy": 39.3,
+    "dark": 5.9,
+    "green": 3.2,
     "neutral": 29.5,
-    "orange": 21.9,
+    "orange": 22.1,
     "yellow": 0.0
    },
    "src": "pixel-families"
@@ -29150,12 +29151,12 @@
    "major": [],
    "shares": {
     "earthy": 46.2,
-    "dark": 0.4,
-    "green": 1.9,
-    "neutral": 42.0,
-    "orange": 5.6,
-    "pink": 0.1,
-    "yellow": 3.9
+    "dark": 0.3,
+    "green": 1.8,
+    "neutral": 42.3,
+    "orange": 5.5,
+    "pink": 0.0,
+    "yellow": 3.8
    },
    "src": "pixel-families"
   },
@@ -29201,14 +29202,15 @@
    ],
    "major": [],
    "shares": {
-    "blue": 14.4,
-    "earthy": 14.4,
-    "dark": 0.1,
-    "green": 4.8,
-    "neutral": 57.7,
-    "orange": 6.9,
-    "pink": 0.9,
-    "teal": 0.8
+    "blue": 14.5,
+    "earthy": 14.1,
+    "dark": 0.2,
+    "green": 5.2,
+    "neutral": 57.0,
+    "orange": 7.3,
+    "pink": 1.0,
+    "teal": 0.7,
+    "yellow": 0.0
    },
    "src": "pixel-families"
   },
@@ -29233,9 +29235,9 @@
    "major": [],
    "shares": {
     "blue": 0.0,
-    "earthy": 87.6,
-    "dark": 5.9,
-    "neutral": 5.2,
+    "earthy": 87.8,
+    "dark": 5.5,
+    "neutral": 5.3,
     "orange": 1.3
    },
    "src": "pixel-families"
@@ -29283,13 +29285,13 @@
     "green"
    ],
    "shares": {
-    "earthy": 5.7,
+    "earthy": 5.6,
     "dark": 0.0,
     "green": 21.3,
-    "neutral": 16.8,
-    "orange": 12.9,
-    "pink": 1.7,
-    "yellow": 41.7
+    "neutral": 16.4,
+    "orange": 13.2,
+    "pink": 1.6,
+    "yellow": 41.8
    },
    "src": "pixel-families"
   },
@@ -29314,11 +29316,11 @@
    ],
    "major": [],
    "shares": {
-    "earthy": 23.8,
-    "dark": 72.2,
-    "green": 0.2,
-    "neutral": 3.0,
-    "orange": 0.8
+    "earthy": 24.6,
+    "dark": 71.3,
+    "green": 0.1,
+    "neutral": 3.1,
+    "orange": 0.9
    },
    "src": "pixel-families"
   },
@@ -29328,13 +29330,13 @@
    ],
    "major": [],
    "shares": {
-    "blue": 10.1,
-    "earthy": 3.2,
-    "dark": 60.5,
-    "green": 6.3,
-    "neutral": 17.9,
+    "blue": 10.3,
+    "earthy": 3.1,
+    "dark": 60.2,
+    "green": 6.2,
+    "neutral": 18.2,
     "orange": 0.2,
-    "teal": 1.7
+    "teal": 1.8
    },
    "src": "pixel-families"
   },
@@ -36074,6 +36076,50 @@
     "red": 1.5,
     "teal": 6.7,
     "yellow": 0.3
+   },
+   "src": "pixel-families"
+  },
+  "oh-my-mahjong--lily": {
+   "accents": [
+    "green",
+    "blue"
+   ],
+   "major": [
+    "green",
+    "blue"
+   ],
+   "shares": {
+    "blue": 34.3,
+    "earthy": 1.5,
+    "dark": 1.7,
+    "green": 42.4,
+    "neutral": 9.6,
+    "teal": 10.5
+   },
+   "src": "pixel-families"
+  },
+  "oh-my-mahjong--starling": {
+   "accents": [
+    "green",
+    "blue",
+    "pink"
+   ],
+   "major": [
+    "green",
+    "blue",
+    "pink"
+   ],
+   "shares": {
+    "blue": 28.4,
+    "earthy": 1.6,
+    "green": 39.5,
+    "neutral": 1.4,
+    "orange": 7.3,
+    "pink": 15.7,
+    "purple": 0.3,
+    "red": 0.4,
+    "teal": 5.2,
+    "yellow": 0.1
    },
    "src": "pixel-families"
   }

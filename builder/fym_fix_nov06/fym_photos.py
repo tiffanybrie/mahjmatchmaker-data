@@ -23,6 +23,10 @@ class FymPhotos:
                 for n in nums: self.rules.append((n, n, m.group(1), m.group(2)))
         self.MCN = int(re.search(r'MCN=(\d+)', h).group(1))
         self.cache = {}
+        # Nov 29 2026: some mats ship their photo INLINE in index.html (MC["m/99000x.webp"]="data:image/webp;base64,...",
+        # e.g. OMM Lily + Starling). Without this the gallery sync skipped them silently as 'no FYM photo' (Tiffany found Starling missing).
+        import base64
+        self.inline = {k: base64.b64decode(v) for k, v in re.findall(r'MC\["(m/\d+\.webp)"\]="data:image/webp;base64,([A-Za-z0-9+/=]+)"', h)}
 
     def where(self, c):
         for lo, hi, commit, d in self.rules:
@@ -41,6 +45,7 @@ class FymPhotos:
         return self.cache[c]
 
     def get(self, f):
+        if f in self.inline: return self.inline[f]
         c = int(f.split('/')[1].split('.')[0]) // self.MCN
         p = self.pack(c)
         if not p or f not in p[1]: return None

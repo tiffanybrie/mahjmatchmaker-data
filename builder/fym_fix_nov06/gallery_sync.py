@@ -140,7 +140,7 @@ def hue_checks(im):
 AFX_P = REPO + 'config/mat-accent-photo-fixes.json'
 AFX = json.load(open(AFX_P))
 AFX['mats'] = {i_: v_ for i_, v_ in AFX['mats'].items() if not str(v_.get('src', '')).startswith('gallery_sync')}  # rebuilt each run
-skipped = collections.Counter(); rows = []; P = FymPhotos(CHECKOUT, os.path.relpath(os.path.abspath(IDX), CHECKOUT))
+skipped = collections.Counter(); NOPHOTO = []; rows = []; P = FymPhotos(CHECKOUT, os.path.relpath(os.path.abspath(IDX), CHECKOUT))
 late_add = {'works_for_holiday': [], 'also_year_round': []}
 for k, m in M.items():
     if m.get('hid') or '#side-b' in k: continue
@@ -155,7 +155,7 @@ for k, m in M.items():
     partner = bool(m.get('pa')) or nz(bn) in PARTNERS or bn in NPA['brands'] or k in NPA['mats'] or str(m.get('u', '')).startswith(NPA['shopmy_prefix']) or k in MATCHED
     if not partner: skipped['non-partner not allowed'] += 1; print('  not allowed (gate [13] lockout):', bn, '|', m['n']); continue
     raw = photo_override(k) if k in POV else P.get(m['f'])
-    if raw is None: skipped['no FYM photo'] += 1; continue
+    if raw is None: skipped['no FYM photo'] += 1; NOPHOTO.append(f"{bn} | {m['n']} ({k}, {m.get('f')})"); continue
     name = re.sub(r'\s*\(retired\)\s*$', '', m.get('dn') or m['n'], flags=re.I).strip()
     img = slug(bn) + '--' + slug(name)[:70]
     base_img, n_ = img, 2
@@ -245,3 +245,9 @@ if WRITE:
 else:
     for r in rows: os.remove(r['_tmp'])
     open(XP, 'w').write(_XORIG)  # dry run: leave the config byte-for-byte as it was (Nov 29: the old rewrite lost 939 rows)
+
+# Nov 29 2026 (Tiffany: 'we shouldn't have a half onboard'): a partner mat that is in FYM but can't reach the gallery is a FAILURE, not a quiet skip.
+if NOPHOTO:
+    print('GALLERY SYNC FAIL: FYM mats with no readable photo (they would be missing from the Mat Gallery):')
+    for x in NOPHOTO: print('  -', x)
+    sys.exit(3)
