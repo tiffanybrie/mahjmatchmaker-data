@@ -35,3 +35,13 @@
 ## Nov 30 ~5pm: Juniper's small tile photo was a scattered cut-out, Dandy's had a baked-in circle (Tiffany 4:57pm)
 - Why: the small 'pile' thumbnail and the big photo are separate fields; album rule 3 (album photo = canon) was only checked on the big photo; Dandy's file was an old circle-cropped export.
 - Fix: 1.24.6 (Juniper thumb from its album pile; Dandy = square inside the circle). Audit method (Playwright, % near-white pixels in each set's pile thumb) found only these among ALBUM sets; ~40 catalog sets use the brand's own scattered-on-white photo, which is their real photo. Next gate: fym_gate check that an album set's pile thumb comes from its album photo (OVERDUE).
+
+## Nov 30 5:11pm: brand lock "not there", racks tonal, multicolour racks pink only
+- Miss: 1.24.4's lock sat in the filter row under the deck; she looked in the tiles menu (Table view sheet) and above the deck. Racks scored 65% on the tile-back colour, so they copied the tiles (agate with green). Multicolour racks had a single pink cut-out.
+- Why it got through: QA checked that the chip existed and clicked it by selector. Nobody walked her real path (brand menu, mat, deck) on a 390px screen, and nobody looked at rack picks across one mat's sets.
+- Mechanical fix: /tmp/ui1248.py goes into builder/qa as fym_flow_brandlock.py. It walks brand menu → mat → lock → deck at 390px, screenshots each step, and prints the rack pick for every set of the locked brand on one mat. It runs before any FYM UX release (gate to-do on OVERDUE). TVD.mc now holds per-seat images for multicolour racks.
+
+## Nov 30 ~5:50pm: two "1.24.8" builds
+- Miss: the Find Your Mat-ch thread pushed its own 1.24.8 (stock + 24 products) off 1.24.7 while Main built a different 1.24.8 off the same base. Main's push was rejected, so nothing was overwritten. Main rebuilt its changes on top of theirs as 1.24.9.
+- Why: no step checks the remote for the next free version before building.
+- Mechanical fix: scripts/checks/fym_version_claim.py prints the next free version from origin and fails if the branch is behind. Every FYM release starts with it (pin scripts: OVERDUE to call it).
