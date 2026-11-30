@@ -26,6 +26,23 @@ SKIP = {'mahjongstudios.com/easter-morning-christian-mahjong-tile-set': 'all Mah
         'nolijune.com/the-riviera-jet-set-mahjong-tiles-portofino-blue': _NJ + ' (maker Southern Sparrow)',
         'www.ymimports.com/hb-cb005-c': 'Qilin Kirin: discontinued, sold out, Chinese 144-tile set without jokers'}
 SPEC['tiles'] = [x for x in SPEC['tiles'] if x['key'] not in SKIP]
+# Nov 30 (Spools Purple Peacock Circle + Disco Dot were LBB designs sold through Shopify Collective, already in the app under LBB):
+# refuse any item whose store listing is another maker's product (vendor not this brand's store, or tag 'Shopify Collective').
+def _resale(x):
+    u0 = x.get('u0') or ''
+    if '/products/' not in u0: return None
+    try:
+        pj = json.loads(subprocess.run(['curl', '-sL', '--max-time', '20', u0.split('?')[0] + '.js'], capture_output=True, text=True).stdout)
+    except Exception: return None
+    if 'Shopify Collective' in (pj.get('tags') or []): return f"Shopify Collective resale (vendor {pj.get('vendor')})"
+    return None
+for _k in ('mats', 'tiles'):
+    _keep = []
+    for x in SPEC[_k]:
+        r_ = _resale(x)
+        if r_: SKIP[x['key']] = r_; print('SKIP resale', x['name'], '-', r_)
+        else: _keep.append(x)
+    SPEC[_k] = _keep
 YMI = 'Yellow Mountain Imports'; YMICODE = 'MAHJMATCH10-YMI-2025'
 src = open(REPO + 'builder/fym_fix_oct25/v92_splash.py').read()
 exec(src[src.index('def kmeans_sw'):src.index('tmpl = ')])

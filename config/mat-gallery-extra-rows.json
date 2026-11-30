@@ -18612,6 +18612,347 @@
    "added": "fym-v123-sync",
    "ret": 0,
    "note": "fym-v123-sync (gallery_sync.py): photo = FYM v123 m/990003.webp (<= 640px, never upscaled); sections = FYM colours ['green', 'blue', 'pink'] mapped by the measured photo (shares {'green': np.float64(39.5), 'blue': np.float64(28.4), 'pink': np.float64(15.7), 'orange': np.float64(7.3)}); measured also-colours + accents by build_v5.py."
+  },
+  {
+   "img": "brewtifully--dragon-wandering",
+   "key": "shop.brewtifully.com/mahjong-mat-sleeksurface-made-in-usa-img2565",
+   "name": "Dragon Wandering",
+   "brand": "Brewtifully",
+   "url": "https://shop.brewtifully.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fmahjong-mat-sleeksurface-made-in-usa-img2565%3Fsca_ref%3D12791501.UkLEYdzzWXP",
+   "code": "/brewtifully-discount-code",
+   "secs": [
+    "pink",
+    "neutral"
+   ],
+   "img_commit": "PENDING",
+   "eye": 0,
+   "added": "fym-v123-sync",
+   "ret": 0,
+   "note": "fym-v123-sync (gallery_sync.py): photo = FYM v123 m/3444.webp (<= 640px, never upscaled); sections = FYM colours ['pink', 'neutral'] mapped by the measured photo (shares {'earthy': np.float64(57.2), 'neutral': np.float64(13.2), 'red': np.float64(9.7), 'yellow': np.float64(7.7)}); measured also-colours + accents by build_v5.py."
+  },
+  {
+   "img": "brewtifully--mahj-oh-peace-love-mod",
+   "key": "shop.brewtifully.com/mahjong-mat-sleeksurface-made-in-usa-mahj-oh-peace-love-mod",
+   "name": "MAHJ OH Peace, Love + MOD",
+   "brand": "Brewtifully",
+   "url": "https://shop.brewtifully.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fmahjong-mat-sleeksurface-made-in-usa-mahj-oh-peace-love-mod%3Fsca_ref%3D12791501.UkLEYdzzWXP",
+   "code": "/brewtifully-discount-code",
+   "secs": [
+    "green",
+    "pink",
+    "brights"
+   ],
+   "img_commit": "PENDING",
+   "eye": 0,
+   "added": "fym-v123-sync",
+   "ret": 0,
+   "note": "fym-v123-sync (gallery_sync.py): photo = FYM v123 m/3445.webp (<= 640px, never upscaled); sections = FYM colours ['green', 'yellow', 'pink'] mapped by the measured photo (shares {'green': np.float64(40.1), 'earthy': np.float64(26.4), 'yellow': np.float64(10.1), 'neutral': np.float64(9.2)}); measured also-colours + accents by build_v5.py."
+  },
+  {
+   "img": "brewtifully--o-h-i-mahj",
+   "key": "shop.brewtifully.com/brewtifully-affiliate-mahj-mat-collaboration-o-h-i-mahj",
+   "name": "O-H-I-MAHJ",
+   "brand": "Brewtifully",
+   "url": "https://shop.brewtifully.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fbrewtifully-affiliate-mahj-mat-collaboration-o-h-i-mahj%3Fsca_ref%3D12791501.UkLEYdzzWXP",
+   "code": "/brewtifully-discount-code",
+   "secs": [
+    "red",
+    "earthy",
+    "blue"
+   ],
+   "img_commit": "PENDING",
+   "eye": 0,
+   "added": "fym-v123-sync",
+   "ret": 0,
+   "note": "fym-v123-sync (gallery_sync.py): photo = FYM v123 m/3446.webp (<= 640px, never upscaled); sections = FYM colours ['red', 'dark', 'blue'] mapped by the measured photo (shares {'earthy': np.float64(31.4), 'neutral': np.float64(26.2), 'red': np.float64(18.2), 'yellow': np.float64(7.8)}); measured also-colours + accents by build_v5.py."
+  },
+  {
+   "img": "brewtifully--big-sky-mahj",
+   "key": "shop.brewtifully.com/brewtifully-affiliate-mahj-mat-collaboration-bigskymahj",
+   "name": "Big Sky Mahj",
+   "brand": "Brewtifully",
+   "url": "https://shop.brewtifully.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fbrewtifully-affiliate-mahj-mat-collaboration-bigskymahj%3Fsca_ref%3D12791501.UkLEYdzzWXP",
+   "code": "/brewtifully-discount-code",
+   "secs": [
+    "purple",
+    "blue",
+    "brights"
+   ],
+   "img_commit": "PENDING",
+   "eye": 0,
+   "added": "fym-v123-sync",
+   "ret": 0,
+   "note": "fym-v123-sync (gallery_sync.py): photo = FYM v123 m/3447.webp (<= 640px, never upscaled); sections = FYM colours ['purple', 'blue'] mapped by the measured photo (shares {'purple': np.float64(27.7), 'blue': np.float64(18.7), 'earthy': np.float64(17.7), 'neutral': np.float64(15.3)}); measured also-colours + accents by build_v5.py."
+  },
+  {
+   "img": "brewtifully--island-breeze",
+   "key": "shop.brewtifully.com/brewtifully-affiliate-mahj-mat-collaboration-island-breeze",
+   "name": "Island Breeze",
+   "brand": "Brewtifully",
+   "url": "https://shop.brewtifully.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fbrewtifully-affiliate-mahj-mat-collaboration-island-breeze%3Fsca_ref%3D12791501.UkLEYdzzWXP",
+   "code": "/brewtifully-discount-code",
+   "secs": [
+    "teal",
+    "orange",
+    "pink",
+    "brights"
+   ],
+   "img_commit": "PENDING",
+   "eye": 0,
+   "added": "fym-v123-sync",
+   "ret": 0,
+   "note": "fym-v123-sync (gallery_sync.py): photo = FYM v123 m/3448.webp (<= 640px, never upscaled); sections = FYM colours ['blue', 'orange', 'pink'] mapped by the measured photo (shares {'green': np.float64(28.6), 'earthy': np.float64(25.9), 'orange': np.float64(19.7), 'neutral': np.float64(10.1)}); measured also-colours + accents by build_v5.py."
+  },
+  {
+   "img": "brewtifully--blooming-oasis",
+   "key": "shop.brewtifully.com/brewtifully-affiliate-mahj-mat-collaboration-blooming-oasis",
+   "name": "Blooming Oasis",
+   "brand": "Brewtifully",
+   "url": "https://shop.brewtifully.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fbrewtifully-affiliate-mahj-mat-collaboration-blooming-oasis%3Fsca_ref%3D12791501.UkLEYdzzWXP",
+   "code": "/brewtifully-discount-code",
+   "secs": [
+    "neutral",
+    "blue"
+   ],
+   "img_commit": "PENDING",
+   "eye": 0,
+   "added": "fym-v123-sync",
+   "ret": 0,
+   "note": "fym-v123-sync (gallery_sync.py): photo = FYM v123 m/3449.webp (<= 640px, never upscaled); sections = FYM colours ['neutral', 'blue'] mapped by the measured photo (shares {'earthy': np.float64(56.3), 'neutral': np.float64(32.8), 'green': np.float64(9.6), 'orange': np.float64(1.1)}); measured also-colours + accents by build_v5.py."
+  },
+  {
+   "img": "brewtifully--kitschy-cabin",
+   "key": "shop.brewtifully.com/mahjong-mat-sleeksurface-made-in-usa-kitschy-cabin",
+   "name": "Kitschy Cabin",
+   "brand": "Brewtifully",
+   "url": "https://shop.brewtifully.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fmahjong-mat-sleeksurface-made-in-usa-kitschy-cabin%3Fsca_ref%3D12791501.UkLEYdzzWXP",
+   "code": "/brewtifully-discount-code",
+   "secs": [
+    "holiday"
+   ],
+   "img_commit": "PENDING",
+   "eye": 0,
+   "added": "fym-v123-sync",
+   "ret": 0,
+   "note": "fym-v123-sync (gallery_sync.py): photo = FYM v123 m/3450.webp (<= 640px, never upscaled); sections = FYM colours [] mapped by the measured photo (shares {'green': np.float64(33.9), 'earthy': np.float64(27.7), 'neutral': np.float64(12.0), 'yellow': np.float64(8.8)}); holiday; measured also-colours + accents by build_v5.py."
+  },
+  {
+   "img": "brewtifully--bees-bows",
+   "key": "shop.brewtifully.com/brewtifully-affiliate-mahj-mat-collaboration-beesandbows",
+   "name": "Bees & Bows",
+   "brand": "Brewtifully",
+   "url": "https://shop.brewtifully.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fbrewtifully-affiliate-mahj-mat-collaboration-beesandbows%3Fsca_ref%3D12791501.UkLEYdzzWXP",
+   "code": "/brewtifully-discount-code",
+   "secs": [
+    "neutral",
+    "blue",
+    "green"
+   ],
+   "img_commit": "PENDING",
+   "eye": 0,
+   "added": "fym-v123-sync",
+   "ret": 0,
+   "note": "fym-v123-sync (gallery_sync.py): photo = FYM v123 m/3451.webp (<= 640px, never upscaled); sections = FYM colours ['neutral', 'blue', 'green'] mapped by the measured photo (shares {'earthy': np.float64(38.7), 'neutral': np.float64(29.6), 'orange': np.float64(26.5), 'blue': np.float64(3.5)}); measured also-colours + accents by build_v5.py."
+  },
+  {
+   "img": "brewtifully--the-smallman-shuffle",
+   "key": "shop.brewtifully.com/brewtifully-affiliate-mahj-mat-collaboration-smallman-shuffle",
+   "name": "The Smallman Shuffle",
+   "brand": "Brewtifully",
+   "url": "https://shop.brewtifully.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fbrewtifully-affiliate-mahj-mat-collaboration-smallman-shuffle%3Fsca_ref%3D12791501.UkLEYdzzWXP",
+   "code": "/brewtifully-discount-code",
+   "secs": [
+    "yellow",
+    "dark"
+   ],
+   "img_commit": "PENDING",
+   "eye": 1,
+   "added": "fym-v123-sync",
+   "ret": 0,
+   "note": "fym-v123-sync (gallery_sync.py): photo = FYM v123 m/3452.webp (<= 640px, never upscaled); sections = FYM colours ['yellow', 'dark'] mapped by the measured photo (shares {'earthy': np.float64(29.6), 'neutral': np.float64(23.9), 'orange': np.float64(23.3), 'yellow': np.float64(13.2)}); colour fix: mustard yellow with a black leopard centre (Nov 30); measured also-colours + accents by build_v5.py."
+  },
+  {
+   "img": "brewtifully--peach-palm",
+   "key": "shop.brewtifully.com/mahjong-mat-sleeksurface-made-in-usa-peach-palm-mahjong",
+   "name": "Peach & Palm",
+   "brand": "Brewtifully",
+   "url": "https://shop.brewtifully.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fmahjong-mat-sleeksurface-made-in-usa-peach-palm-mahjong%3Fsca_ref%3D12791501.UkLEYdzzWXP",
+   "code": "/brewtifully-discount-code",
+   "secs": [
+    "orange",
+    "pink",
+    "green",
+    "brights"
+   ],
+   "img_commit": "PENDING",
+   "eye": 0,
+   "added": "fym-v123-sync",
+   "ret": 0,
+   "note": "fym-v123-sync (gallery_sync.py): photo = FYM v123 m/3453.webp (<= 640px, never upscaled); sections = FYM colours ['orange', 'pink', 'green'] mapped by the measured photo (shares {'earthy': np.float64(46.3), 'orange': np.float64(15.9), 'red': np.float64(13.0), 'neutral': np.float64(9.8)}); measured also-colours + accents by build_v5.py."
+  },
+  {
+   "img": "brewtifully--bird-bam-cheers-to-the-new-year",
+   "key": "shop.brewtifully.com/mahjong-mat-sleeksurface-made-in-usa-img2552",
+   "name": "Bird Bam Cheers to the New Year",
+   "brand": "Brewtifully",
+   "url": "https://shop.brewtifully.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fmahjong-mat-sleeksurface-made-in-usa-img2552%3Fsca_ref%3D12791501.UkLEYdzzWXP",
+   "code": "/brewtifully-discount-code",
+   "secs": [
+    "dark",
+    "pink",
+    "yellow"
+   ],
+   "img_commit": "PENDING",
+   "eye": 1,
+   "added": "fym-v123-sync",
+   "ret": 0,
+   "note": "fym-v123-sync (gallery_sync.py): photo = FYM v123 m/3454.webp (<= 640px, never upscaled); sections = FYM colours ['dark', 'pink', 'yellow'] mapped by the measured photo (shares {'earthy': np.float64(29.3), 'dark': np.float64(28.2), 'neutral': np.float64(11.7), 'purple': np.float64(8.4)}); colour fix: deep maroon with pink birds and a chartreuse centre (Nov 30); measured also-colours + accents by build_v5.py."
+  },
+  {
+   "img": "brewtifully--one-more-hand-chenille-rug",
+   "key": "shop.brewtifully.com/brewtifully-affiliate-mahj-mat-collaboration-mahjong-mat-chenille-rug-one-more-hand",
+   "name": "One More Hand (Chenille Rug)",
+   "brand": "Brewtifully",
+   "url": "https://shop.brewtifully.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fbrewtifully-affiliate-mahj-mat-collaboration-mahjong-mat-chenille-rug-one-more-hand%3Fsca_ref%3D12791501.UkLEYdzzWXP",
+   "code": "/brewtifully-discount-code",
+   "secs": [
+    "earthy",
+    "dark",
+    "red",
+    "simple"
+   ],
+   "img_commit": "PENDING",
+   "eye": 0,
+   "added": "fym-v123-sync",
+   "ret": 0,
+   "note": "fym-v123-sync (gallery_sync.py): photo = FYM v123 m/3455.webp (<= 640px, never upscaled); sections = FYM colours ['dark', 'red'] mapped by the measured photo (shares {'dark': np.float64(74.6), 'earthy': np.float64(8.3), 'red': np.float64(8.2), 'purple': np.float64(3.9)}); measured also-colours + accents by build_v5.py."
+  },
+  {
+   "img": "miss-mahjong--marigold",
+   "key": "missmahjong.com/marigold-mahjong-playing-mat",
+   "name": "Marigold",
+   "brand": "Miss Mahjong",
+   "url": "https://missmahjong.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fmarigold-mahjong-playing-mat%3Fref%3Dmahjmatch",
+   "code": "/miss-mahjong-discount-code",
+   "secs": [
+    "earthy",
+    "orange"
+   ],
+   "img_commit": "PENDING",
+   "eye": 0,
+   "added": "fym-v123-sync",
+   "ret": 0,
+   "note": "fym-v123-sync (gallery_sync.py): photo = FYM v123 m/3456.webp (<= 640px, never upscaled); sections = FYM colours ['dark', 'orange'] mapped by the measured photo (shares {'earthy': np.float64(57.3), 'orange': np.float64(27.3), 'dark': np.float64(12.5), 'neutral': np.float64(2.3)}); measured also-colours + accents by build_v5.py."
+  },
+  {
+   "img": "miss-mahjong--china-cabinet",
+   "key": "missmahjong.com/china-cabinet-mahjong-playing-mat",
+   "name": "China Cabinet",
+   "brand": "Miss Mahjong",
+   "url": "https://missmahjong.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fchina-cabinet-mahjong-playing-mat%3Fref%3Dmahjmatch",
+   "code": "/miss-mahjong-discount-code",
+   "secs": [
+    "green",
+    "blue",
+    "pink",
+    "neutral"
+   ],
+   "img_commit": "PENDING",
+   "eye": 0,
+   "added": "fym-v123-sync",
+   "ret": 0,
+   "note": "fym-v123-sync (gallery_sync.py): photo = FYM v123 m/3457.webp (<= 640px, never upscaled); sections = FYM colours ['green', 'blue', 'pink', 'neutral'] mapped by the measured photo (shares {'green': np.float64(48.7), 'blue': np.float64(22.5), 'pink': np.float64(11.9), 'neutral': np.float64(10.2)}); measured also-colours + accents by build_v5.py."
+  },
+  {
+   "img": "bespoke-mahjong--gray-malin-double-sided-double-the-fun-getaway-dogs",
+   "key": "www.bespokemahjong.com/bespoke-x-gray-malin-double-sided-mat-double-the-fun-gray-malingetawaydogs",
+   "name": "Gray Malin Double-Sided: Double the Fun / Getaway Dogs",
+   "brand": "Bespoke Mahjong",
+   "url": "https://bespokemahjong.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fbespoke-x-gray-malin-double-sided-mat-double-the-fun-gray-malingetawaydogs%3Fsca_ref%3D10217561.eoZg0pKJHSf8IQSE",
+   "code": "/bespoke-mahjong-discount-code",
+   "secs": [
+    "blue",
+    "pink",
+    "green",
+    "pastel"
+   ],
+   "img_commit": "PENDING",
+   "eye": 0,
+   "added": "fym-v123-sync",
+   "ret": 0,
+   "note": "fym-v123-sync (gallery_sync.py): photo = FYM v123 m/3458.webp (<= 640px, never upscaled); sections = FYM colours ['blue', 'pink', 'green'] mapped by the measured photo (shares {'blue': np.float64(27.8), 'neutral': np.float64(27.8), 'orange': np.float64(19.4), 'earthy': np.float64(17.0)}); measured also-colours + accents by build_v5.py."
+  },
+  {
+   "img": "spools--seahorse-black-and-white-beachy-mahj",
+   "key": "spools.com/mahjong-mat-seahorse-black-and-white-by-beachy-mahj",
+   "name": "Seahorse Black and White (Beachy Mahj)",
+   "brand": "Spools",
+   "url": "https://spools.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fmahjong-mat-seahorse-black-and-white-by-beachy-mahj%3Fref%3DMAHJMATCH",
+   "code": "/spools-discount-code",
+   "secs": [
+    "neutral",
+    "dark"
+   ],
+   "img_commit": "PENDING",
+   "eye": 0,
+   "added": "fym-v123-sync",
+   "ret": 0,
+   "note": "fym-v123-sync (gallery_sync.py): photo = FYM v123 m/3459.webp (<= 640px, never upscaled); sections = FYM colours ['neutral', 'dark'] mapped by the measured photo (shares {'neutral': np.float64(51.4), 'dark': np.float64(48.6)}); measured also-colours + accents by build_v5.py."
+  },
+  {
+   "img": "let-s-be-besties--southern-charm",
+   "key": "letsbebesties.com/southern-charm-mahjong-mat",
+   "name": "Southern Charm",
+   "brand": "Let's Be Besties",
+   "url": "https://letsbebesties.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fsouthern-charm-mahjong-mat%3Fsca_ref%3D12515508.SUyXEjJsqV",
+   "code": "/lets-be-besties-discount-code",
+   "secs": [
+    "green",
+    "neutral",
+    "orange"
+   ],
+   "img_commit": "PENDING",
+   "eye": 0,
+   "added": "fym-v123-sync",
+   "ret": 0,
+   "note": "fym-v123-sync (gallery_sync.py): photo = FYM v123 m/3460.webp (<= 640px, never upscaled); sections = FYM colours ['green', 'neutral', 'orange'] mapped by the measured photo (shares {'earthy': np.float64(28.6), 'orange': np.float64(24.7), 'green': np.float64(21.0), 'yellow': np.float64(15.1)}); measured also-colours + accents by build_v5.py."
+  },
+  {
+   "img": "let-s-be-besties--prep-school",
+   "key": "letsbebesties.com/prep-school-mahjong-mat",
+   "name": "Prep School",
+   "brand": "Let's Be Besties",
+   "url": "https://letsbebesties.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fprep-school-mahjong-mat%3Fsca_ref%3D12515508.SUyXEjJsqV",
+   "code": "/lets-be-besties-discount-code",
+   "secs": [
+    "teal",
+    "dark",
+    "blue"
+   ],
+   "img_commit": "PENDING",
+   "eye": 0,
+   "added": "fym-v123-sync",
+   "ret": 0,
+   "note": "fym-v123-sync (gallery_sync.py): photo = FYM v123 m/3461.webp (<= 640px, never upscaled); sections = FYM colours ['dark', 'blue'] mapped by the measured photo (shares {'dark': np.float64(61.7), 'blue': np.float64(19.8), 'teal': np.float64(14.8), 'neutral': np.float64(3.6)}); measured also-colours + accents by build_v5.py."
+  },
+  {
+   "img": "let-s-be-besties--blooming-besties",
+   "key": "letsbebesties.com/blooming-besties-mahjong-mat",
+   "name": "Blooming Besties",
+   "brand": "Let's Be Besties",
+   "url": "https://letsbebesties.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fblooming-besties-mahjong-mat%3Fsca_ref%3D12515508.SUyXEjJsqV",
+   "code": "/lets-be-besties-discount-code",
+   "secs": [
+    "pink",
+    "blue",
+    "green",
+    "brights"
+   ],
+   "img_commit": "PENDING",
+   "eye": 0,
+   "added": "fym-v123-sync",
+   "ret": 0,
+   "note": "fym-v123-sync (gallery_sync.py): photo = FYM v123 m/3462.webp (<= 640px, never upscaled); sections = FYM colours ['pink', 'blue', 'green'] mapped by the measured photo (shares {'pink': np.float64(31.4), 'green': np.float64(22.0), 'blue': np.float64(19.4), 'teal': np.float64(8.4)}); measured also-colours + accents by build_v5.py."
   }
  ]
 }

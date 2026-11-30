@@ -93,6 +93,7 @@ leftout = []
 _BIG = set(J('config/curated-brands.json')['brands']); _seen = {}; _shown = []
 _NEVER = {(x['brand'], x['name']) for x in J('config/album-never-show.json')['mats']}
 for m in lo_all:
+    if not m.get('img'): print('left-out without photo, not shown:', m['name']); continue
     if (m['brand'], m['name']) in _NEVER: continue  # 'don't ever show me Christmas Cat again'
     if m['why'].startswith('You took it out') or m['why'].startswith('Your '): _shown.append(m); continue
     _seen[m['brand']] = _seen.get(m['brand'], 0) + 1

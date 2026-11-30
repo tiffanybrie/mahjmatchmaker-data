@@ -230,7 +230,9 @@ def slot_check(s):
     d = dt.date.fromisoformat(sl[keys[0]]); bad = []
     if dt.date.today() < d: bad.append(f"[10c] {s}: slot is {d}, not yet. Keep the page hidden until then")
     wk = d.isocalendar()[:2]
-    others = [k for k, v in sl.items() if k != keys[0] and dt.date.fromisoformat(v).isocalendar()[:2] == wk]
+    # Nov 26 (Tiffany, 2:08am): one album a week is a goal, not a rule. A week listed in overrides is waived for the albums named there.
+    waived = any(dt.date.fromisoformat(w).isocalendar()[:2] == wk for w in J('config/album-launch-slots.json', {}).get('overrides', {}))
+    others = [] if waived else [k for k, v in sl.items() if k != keys[0] and dt.date.fromisoformat(v).isocalendar()[:2] == wk]
     if others: bad.append(f"[10c] {s}: week of {d} already has {', '.join(others)}. One album a week: move it")
     return bad
 

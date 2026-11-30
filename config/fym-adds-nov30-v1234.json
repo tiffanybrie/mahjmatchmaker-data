@@ -14,6 +14,14 @@
   {
    "key": "spools.com/mahjong-mat-octopus-by-beachy-mahj",
    "why": "listed but not available on its first day; add when it can be bought"
+  },
+  {
+   "key": "spools.com/purple-peacock-circle-mahjong-mat",
+   "why": "Shopify Collective resale of a Let's Be Besties design (vendor Let's Be Besties); the LBB original is already in the app"
+  },
+  {
+   "key": "spools.com/disco-dot-with-simple-middle-mahjong-mat",
+   "why": "Shopify Collective resale of a Let's Be Besties design (vendor Let's Be Besties); the LBB original is already in the app"
   }
  ],
  "mats": [
@@ -460,46 +468,6 @@
    "pm": [
     70.0,
     63.0,
-    1
-   ],
-   "cls": "A",
-   "why": ""
-  },
-  {
-   "key": "spools.com/purple-peacock-circle-mahjong-mat",
-   "name": "Purple Peacock Circle",
-   "bn": "Spools",
-   "u": "https://spools.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fpurple-peacock-circle-mahjong-mat%3Fref%3DMAHJMATCH",
-   "u0": "https://spools.com/products/purple-peacock-circle-mahjong-mat",
-   "dc": "https://mahjmatchmaker.com/spools-discount-code",
-   "pa": true,
-   "img": "assets/albums/catalog-new/spools--purple-peacock-circle-mahjong-mat-full.jpg",
-   "box": null,
-   "hol": false,
-   "oos": 0,
-   "pm": [
-    60.0,
-    54.0,
-    1
-   ],
-   "cls": "A",
-   "why": ""
-  },
-  {
-   "key": "spools.com/disco-dot-with-simple-middle-mahjong-mat",
-   "name": "Disco Dot with Simple Middle",
-   "bn": "Spools",
-   "u": "https://spools.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fdisco-dot-with-simple-middle-mahjong-mat%3Fref%3DMAHJMATCH",
-   "u0": "https://spools.com/products/disco-dot-with-simple-middle-mahjong-mat",
-   "dc": "https://mahjmatchmaker.com/spools-discount-code",
-   "pa": true,
-   "img": "assets/albums/catalog-new/spools--disco-dot-with-simple-middle-mahjong-mat-full.jpg",
-   "box": null,
-   "hol": false,
-   "oos": 0,
-   "pm": [
-    60.0,
-    54.0,
     1
    ],
    "cls": "A",

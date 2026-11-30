@@ -79,6 +79,8 @@ NAVY = uri(R + _nv, 'PNG')  # Nov 6: spec 'navy' = another navy logo box (Junipe
 TL = json.load(open(R + 'config/rack-lengths.json'))['inches'] if spec.get('true_len') else {}
 from rack_body import body as _body
 MAT = uri(Image.open(R + spec['mat_file']).convert('RGB').crop(tuple(spec['mat_crop'])), maxs=1400) if spec.get('mat_file') else None
+def nowood(x):  # Nov 26 (Tiffany): rack names on cards drop the word Wood ("Bam Bird Boutique Lagoon")
+    return x[:-5] if x.endswith(' Wood') else x
 BRANDS = {'Middle & Main': 'Middle & Main Mahjong'}  # rack-name prefix -> builder/logos/map.json key
 def brand_of(label):
     for k in sorted(list(logos) + list(BRANDS), key=len, reverse=True):
@@ -101,7 +103,7 @@ def chart_for(c):
         im = RK.photo(l)
         if im is None: RK.MISSING.add(l); continue
         b, n = brand_of(l)
-        o = {'img': uri(im, 'PNG', maxs=700), 'name': n, 'full': l}
+        o = {'img': uri(im, 'PNG', maxs=700), 'name': nowood(n), 'full': nowood(l)}
         if l in TL: o['len'] = TL[l]; o['body'] = _body(im); o['ar'] = im.width / im.height
         other.append(o)
     return bars, other
@@ -123,7 +125,7 @@ for c in spec['cards']:
         seen.add(l); r = RK.by_label(l)
         if r:
             fr = 1.0 if l.startswith('Bird & Bamboo ') else RK.frac(l)  # size by the RACK; an OMM photo's pusher overhangs above it
-            dd = {'img': uri(r[0], 'PNG', maxs=1400), 'label': r[1], 'frac': fr, 'ar': r[0].width / r[0].height}
+            dd = {'img': uri(r[0], 'PNG', maxs=1400), 'label': nowood(r[1]), 'frac': fr, 'ar': r[0].width / r[0].height}
             if l in TL: dd['len'] = TL[l]; dd['body'] = _body(r[0])
             drawn.append(dd)  # card2: same angle + same length for every rack (Oct 15)
         else: missing.setdefault(c['slug'], []).append(l)

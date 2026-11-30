@@ -922,9 +922,20 @@
    ]
   },
   "works_for_holiday": {
-   "bam-bird-boutique--plaid-neoprene-green-with-pink": [
+   "tigre-de-tartan--estate-sale": [
+    "red",
     "green",
-    "dark"
+    "florals",
+    "brights"
+   ],
+   "bam-bird-boutique--plaid-neoprene-green-and-blue": [
+    "green",
+    "dark",
+    "simple"
+   ],
+   "luxe-mahjong--the-polo-club": [
+    "dark",
+    "yellow"
    ],
    "oh-my-mahjong--dapper-1-retired": [
     "earthy"
@@ -932,20 +943,9 @@
    "sunday-mahjong--rattan": [
     "earthy"
    ],
-   "bam-bird-boutique--plaid-neoprene-green-and-blue": [
+   "bam-bird-boutique--plaid-neoprene-green-with-pink": [
     "green",
-    "dark",
-    "simple"
-   ],
-   "tigre-de-tartan--estate-sale": [
-    "red",
-    "green",
-    "florals",
-    "brights"
-   ],
-   "luxe-mahjong--the-polo-club": [
-    "dark",
-    "yellow"
+    "dark"
    ],
    "oh-my-mahjong--dapper-2": [
     "purple",
@@ -1761,7 +1761,7 @@
  "section_tiers_active": {
   "pink": {
    "primary": 296,
-   "also": 287,
+   "also": 288,
    "accent": 83
   },
   "red": {
@@ -1780,8 +1780,8 @@
    "accent": 6
   },
   "green": {
-   "primary": 237,
-   "also": 346,
+   "primary": 238,
+   "also": 347,
    "accent": 70
   },
   "teal": {
@@ -1790,8 +1790,8 @@
    "accent": 30
   },
   "blue": {
-   "primary": 359,
-   "also": 250,
+   "primary": 360,
+   "also": 251,
    "accent": 77
   },
   "purple": {
@@ -1801,7 +1801,7 @@
   },
   "neutral": {
    "primary": 142,
-   "also": 227,
+   "also": 228,
    "accent": 91
   },
   "earthy": {
@@ -1831,7 +1831,7 @@
   },
   "brights": {
    "primary": 11,
-   "also": 383,
+   "also": 384,
    "accent": 0
   },
   "florals": {
@@ -1856,21 +1856,21 @@
   }
  },
  "section_counts_active": {
-  "pink": 666,
+  "pink": 667,
   "red": 199,
   "orange": 200,
   "yellow": 115,
-  "green": 653,
+  "green": 655,
   "teal": 166,
-  "blue": 686,
+  "blue": 688,
   "purple": 170,
-  "neutral": 460,
+  "neutral": 461,
   "earthy": 487,
   "dark": 249,
   "bw": 13,
   "simple": 231,
   "pastel": 294,
-  "brights": 394,
+  "brights": 395,
   "florals": 47,
   "animal": 35,
   "holiday": 237,
@@ -1878,27 +1878,27 @@
   "retired": 29
  },
  "section_counts_if_retired_shown": {
-  "pink": 680,
+  "pink": 681,
   "red": 202,
   "orange": 203,
   "yellow": 120,
-  "green": 666,
+  "green": 668,
   "teal": 172,
-  "blue": 697,
+  "blue": 699,
   "purple": 173,
-  "neutral": 465,
+  "neutral": 466,
   "earthy": 491,
   "dark": 251,
   "bw": 13,
   "simple": 233,
   "pastel": 303,
-  "brights": 406,
+  "brights": 407,
   "florals": 50,
   "animal": 35,
   "holiday": 239,
   "multi": 0
  },
- "unique_active_mats": 1782,
+ "unique_active_mats": 1784,
  "retired": 29,
  "hidden": 18,
  "dedupe_groups": 12,
