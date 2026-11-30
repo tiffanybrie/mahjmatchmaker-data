@@ -33,7 +33,11 @@ def _resale(x):
     if '/products/' not in u0: return None
     try:
         pj = json.loads(subprocess.run(['curl', '-sL', '--max-time', '20', u0.split('?')[0] + '.js'], capture_output=True, text=True).stdout)
-    except Exception: return None
+    except Exception:
+        # Nov 30 v1245: a cloud shell can't reach shop hosts, so this check used to PASS every item without reading it.
+        # Unreadable = refuse, unless the spec records that the listing's tags/vendor were read in the browser (probe #cat / #det).
+        if SPEC.get('resale_checked_in_browser'): return None
+        return "store listing could not be read for the Shopify Collective check: read tags/vendor in the browser and set SPEC['resale_checked_in_browser']"
     if 'Shopify Collective' in (pj.get('tags') or []): return f"Shopify Collective resale (vendor {pj.get('vendor')})"
     return None
 # Nov 30 (Gray Malin Getaway Dogs came in twice: Bespoke changed the product handle, the old split Side A/B cards were already in the app):
@@ -47,11 +51,13 @@ def _renamed(x):
         ok_ = _toks(k)
         if o.get('bn') == x['bn'] and tk and ok_ and len(tk & ok_) >= 4 and len(tk & ok_) >= 0.85 * min(len(tk), len(ok_)):
             u0_ = (o.get('u0') or '').split('?')[0].split('#')[0]
-            alive = False
+            # Nov 30 v1245 fix: the cloud shell can't reach shop hosts at all, so a failed read is UNKNOWN, not 'gone'. Refuse only on a real 404.
+            gone = False
             if '/products/' in u0_:
-                try: json.loads(subprocess.run(['curl', '-sL', '-A', 'Mozilla/5.0 Chrome/120', '--max-time', '20', u0_ + '.js'], capture_output=True, text=True).stdout); alive = True
-                except Exception: alive = False
-            if not alive: return f"looks like a renamed listing of {k} (its old page is gone): repoint it with SPEC['repoint'] instead of adding a copy"
+                r_ = subprocess.run(['curl', '-s', '-o', '/dev/null', '-w', '%{http_code}', '-A', 'Mozilla/5.0 Chrome/120', '--max-time', '20', u0_ + '.js'], capture_output=True, text=True).stdout.strip()
+                gone = r_ == '404'
+                if not gone: print('  rename check: could not read', u0_, '(http', r_ or 'none', ') -> not treated as renamed')
+            if gone: return f"looks like a renamed listing of {k} (its old page is gone): repoint it with SPEC['repoint'] instead of adding a copy"
     return None
 for _k in ('mats', 'tiles'):
     SPEC[_k] = [x for x in SPEC[_k] if not (_renamed(x) and (SKIP.__setitem__(x['key'], _renamed(x)) or print('SKIP renamed', x['name'], '-', _renamed(x)) or True))]
