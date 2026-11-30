@@ -107,13 +107,15 @@ try:
     r=subprocess.run(['python3','scripts/watch/new_product_ledger.py','--front'],capture_output=True,text=True,timeout=90)
     if r.stdout.strip(): out.insert(0,r.stdout.strip())
 except Exception: pass
-# Nov 30 (Tiffany 1:13pm: we must receive a newsletter from every brand that sends one): coverage file must be fresh and gaps worked.
+# Nov 30 (Tiffany 1:13pm + 1:18pm: we must receive a newsletter from every brand that sends one; "why this all isn't just documented in a
+# really good list"): the ONE list is docs/PARTNER-NEWSLETTERS.md. NOT receiving rows + a stale 'Last full Gmail check' line show here.
 try:
-    import datetime as _dt
-    _ns=json.load(open('config/newsletter-status.json'))
-    _age=(_dt.datetime.now()-_dt.datetime.fromisoformat(_ns['checked'])).days
-    if _age>7 or _ns.get('missing'):
-        out.append(f"NEWSLETTERS: {len(_ns.get('missing',{}))} partners not sending us newsletters ({', '.join(list(_ns.get('missing',{}))[:6])}...); last full check {_ns['checked'][:10]}. Sign them up (docs/PARTNER-NEWSLETTERS.md), recheck Gmail weekly, update config/newsletter-status.json.")
+    import datetime as _dt, re as _re
+    _pn=open('docs/PARTNER-NEWSLETTERS.md').read()
+    _lc=_re.search(r'Last full Gmail check: (\d{4}-\d\d-\d\d)',_pn)
+    _nr=[m.group(1) for m in _re.finditer(r'^\| ([^|]+?) \|[^\n]*\| NOT receiving',_pn,_re.M)]
+    _age=(_dt.date.today()-_dt.date.fromisoformat(_lc.group(1))).days if _lc else 99
+    if _nr or _age>7: out.append(f"NEWSLETTERS: {len(_nr)} partners NOT receiving ({', '.join(_nr[:8])}); last full Gmail check {_lc.group(1) if _lc else 'never'}{' (OVER 7 DAYS)' if _age>7 else ''}. Fix per docs/PARTNER-NEWSLETTERS.md.")
 except Exception: pass
 # Nov 30 (Tiffany 1:17pm: "Is Sweet Jojo even a partner?... I've been asking this for weeks... why am I the one having to bring it up?"):
 # a pipeline brand that is not approved must carry a follow_up date; a missing or past date shows here until someone acts.

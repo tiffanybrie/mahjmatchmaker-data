@@ -1,5 +1,8 @@
 # Partner newsletters: get mahjmatchmaker@gmail.com on every partner's list
 
+Last full Gmail check: 2026-11-30 (Main). THE ONE LIST: this file. Main checks it weekly and owns it; Duet may update rows. The front door shows the NOT receiving rows and flags this line when it is over 7 days old.
+Nov 30 lesson: the Nov 23 "check Nov 24" rows were never checked (pause + no owner wake). Receiving is not enough either: Miss Mahjong's Black Friday email and Maison's holiday-mats email arrived and were never turned into Brand Watch cards.
+
 Tiffany, Nov 6 5:22pm: "subscribe us to every newsletter for all of the partners... any we've never received a newsletter from, go back and get on their list. You have permission." Standing yes: signing up mahjmatchmaker@gmail.com to a PARTNER's email list needs no further OK (email only, never SMS/phone, never a purchase, never an account password).
 Why: launches like Cabana Club (CMC) and Bam Bird's MCM Olive restock were missed because we weren't on their lists.
 
@@ -33,7 +36,7 @@ Sources: brand list = codes-page brands (google-codes-audit/brand-pages-verified
 | Brand | Store | Last email | Status |
 |---|---|---|---|
 | Mac + Miller | macandmillermahjong.com | Nov 7 | receiving |
-| Britt Mills | brittmillsdesign.com | Oct 28 | receiving |
+| Britt Mills | brittmillsdesign.com | Oct 28 | NOT receiving: last marketing mail Oct 28; Tiffany Nov 30 1:17pm "Britt Mills definitely emails" -> we are not on the list: re-sign up |
 | Anders Ruff | andersruff.com | Oct 20 | receiving, but stale (only affiliate notices since). Nov 16: their AR Insiders Club signup form does not load on the site, so no re-signup possible; recheck |
 | Bam Bird | bambirdboutique.com | Aug 12 | signed up 2026-11-23 ~11:20pm by Tiffany (captcha); waiting for the first email, check Nov 24 |
 | Peace Love Mahjong | peacelovemahjong.com | Nov 10 | receiving |
@@ -54,25 +57,25 @@ Sources: brand list = codes-page brands (google-codes-audit/brand-pages-verified
 | Let's Be Besties | letsbebesties.com | none | receiving (welcome arrived Nov 23 11:2xpm) |
 | Let's Mahj On | letsmahj-on.com | none | signed up 2026-11-16 (footer form, customer_posted=true "Thanks for subscribing"); the Nov 8 popup signup never delivered |
 | Mahj Mood | mahjmood.com | Oct 28 (affiliate only) | receiving (welcome arrived Nov 23 11:2xpm) |
-| Mahj Squad | mahjsquad.com | none | signed up 2026-11-23 ~11:20pm by Tiffany (captcha); waiting for the first email, check Nov 24 |
+| Mahj Squad | mahjsquad.com | none | NOT receiving as of Nov 30 (Nov 23 signup never produced an email: look for an unconfirmed double opt-in, else re-sign up) |
 | Mahj & Vine | mahjandvine.com | Nov 8 | receiving (welcome) |
 | The Mahjong Co. | mahjongco.com | Nov 8 | receiving (confirmed) |
 | Mahjong Register | mahjongregister.com | - | no newsletter: no signup form on the site (rechecked Nov 16) |
 | Mahjong Studios | mahjongstudios.com | Nov 8 | receiving |
-| Middle & Main | www.middleandmainmahjong.com | none yet | signed up 2026-11-23 ~11:20pm by Tiffany (captcha); waiting for the first email, check Nov 24 |
+| Middle & Main | www.middleandmainmahjong.com | none yet | NOT receiving as of Nov 30 (Nov 23 signup never produced an email: look for an unconfirmed double opt-in, else re-sign up) |
 | Mini Mahjer | minimahjer.com | Nov 16 | signed up 2026-11-16 (popup, first name + email; SMS step skipped); welcome email arrived 11:43pm ET |
-| My Fair | myfairmahjong.com | none | signed up 2026-11-23 ~11:20pm by Tiffany (captcha); waiting for the first email, check Nov 24 |
-| The Mahjong Press | themahjongpress.com | none | signed up 2026-11-23 ~11:20pm by Tiffany (captcha); waiting for the first email, check Nov 24 |
-| Tigre de Tartán | tigredetartan.com | affiliate only | signed up 2026-11-23 ~11:20pm by Tiffany (captcha); waiting for the first email, check Nov 24 |
+| My Fair | myfairmahjong.com | none | receiving (Nov 30 check: smiles@ newsletters arriving) |
+| The Mahjong Press | themahjongpress.com | none | NOT receiving as of Nov 30 (Nov 23 signup never produced an email: look for an unconfirmed double opt-in, else re-sign up) |
+| Tigre de Tartán | tigredetartan.com | affiliate only | receiving (Nov 30: "Tartan Tattler" Nov 30) |
 | Virora | viroramahjong.com | affiliate only | needs Tiffany: Nov 8 popup signup never confirmed; site now shows no email box (popup suppressed, no footer form) |
 | Wren Mats | wrenmats.com | - | no newsletter: their own form says it "needs a storage option" (signup not connected), Nov 16 |
-| Splash of Color | splashofcolorco.com | none | signed up 2026-11-23 ~11:20pm by Tiffany (captcha); waiting for the first email, check Nov 24 |
+| Splash of Color | splashofcolorco.com | none | receiving (Nov 30 check) |
 | Yellow Mountain Imports | ymimports.com | Nov 16 | confirmed 2026-11-16 (footer form, then Klaviyo confirm link clicked: "You're All Set") |
 | Mah Jongg Maven | mahjonggmaven.com | Nov 10 | receiving (confirmed) |
 | Mahjong by SI | mahjongbysi.com | Nov 16 | receiving |
 | Maison Mahj | maisonmahj.com | Nov 4 | receiving |
 | YOLO Mahjong | yolomahjong.com | Nov 16 | receiving (welcome) |
-| Mahj Pit | mahjpit.co | affiliate only | signed up 2026-11-23 ~11:20pm by Tiffany (captcha); waiting for the first email, check Nov 24 |
+| Mahj Pit | mahjpit.co | affiliate only | NOT receiving as of Nov 30 (affiliate mail only; Nov 23 signup never produced an email) |
 | Noli June | nolijune.com | Nov 15 | receiving |
 | Sunday Mahjong | sundaymahjong.com | Nov 8 | receiving |
 | Bird Bam Tiles | birdbamtiles.com | Nov 12 | receiving |
@@ -107,7 +110,7 @@ The tiffanybrie@ forward note below has not shown up in practice: as of Nov 16 n
 
 ## Nov 19 scheduled run
 - No TODO rows were left. Brewtifully (approved Nov 18) had no row: added and signed up (footer form, Chrome). Scheduled newsletter task retired: from now on, new partners are signed up by the onboarding step (CLAUDE.md) and the weekly 30-day recheck.
-| Averill Mahjong | averillmahjong.com | none | signed up 2026-11-24 (Chrome, Spin-to-Win popup email only, "Thanks for subscribing"); waiting for first marketing email (only affiliate mail so far) |
+| Averill Mahjong | averillmahjong.com | none | receiving (Nov 30 check: hello@averillmahjong.com) |
 | Spools | spools.com | none | signed up 2026-11-24 (Chrome, popup email step; SMS step skipped/closed); waiting for first marketing email (only affiliate mail so far) |
 
 ## Nov 23 11:07pm audit (Tiffany: "why haven't those brands been signed up")

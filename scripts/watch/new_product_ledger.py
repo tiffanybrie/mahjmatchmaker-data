@@ -61,7 +61,7 @@ for key, row in led['rows'].items():
     if splash and not row['kind'].startswith('tiles'): why.append('big-catalog quota: 10 per coverage run (Partner coverage owner)')
     row['hold'] = '; '.join(why) or row.get('hold_manual', '')
     # Tiffany Nov 30 1:13pm: a new set with masculine tones triggers an update of /blog/best-mahjong-sets-for-men (+ the masculine albums page)
-    row['men_post'] = bool(re.search(r'wood|walnut|timber|oak|tortoise|navy|forest|hunter|olive|plaid|tartan|leather|cognac|chestnut|brown|hunt|duck|golf|whiskey|bourbon|camp|lodge', row['title'], re.I))
+    row['men_post'] = bool(re.search(r'wood|walnut|timber|oak|navy|forest|hunter|olive|plaid|tartan|leather|cognac|chestnut|brown|hunt|duck|golf|whiskey|bourbon|camp|lodge', row['title'], re.I))
     row['done'] = bool((row['brand_watch'] or splash) and (row.get('fym') or row['hold']))
 json.dump(led, open(LED, 'w'), indent=1, ensure_ascii=False)
 open_rows = [(k, r) for k, r in led['rows'].items() if not r['done']]
