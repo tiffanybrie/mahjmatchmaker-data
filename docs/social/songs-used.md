@@ -15,3 +15,4 @@
 - Day 7 Tinselle Emerald: Feliz Navidad (Jose Feliciano), Mistletoe (Justin Bieber), O Christmas Tree (Nat King Cole)
 - Day 8 Nivalee Blue: Let It Snow! (Dean Martin), Winter Wonderland (Darlene Love), Snowman (Sia)
 - Day 10 Tinselle Ruby: Christmas (Baby Please Come Home) (Darlene Love), Merry Christmas Everyone (Shakin' Stevens), Step Into Christmas (Elton John)
+- Day 12 Apres Ski Club: Baby, It's Cold Outside (Ella Fitzgerald & Louis Jordan), Cozy Little Christmas (Katy Perry), Have Yourself a Merry Little Christmas (Judy Garland)
