@@ -30,3 +30,12 @@ Skip Wren Mats' wrong-code issue (Tiffany: not worth the time).
 The summary line and every table report "AI Overview names MAHJMATCH for X of N" and, separately, "AI Mode: X of N".
 Never "AI answers", "Google AI" or any merged count (from Oct 31 the summaries said "AI answers" and the numbers became
 untrustworthy). AI Overview first: it is the one that makes money.
+
+## Added Mon Nov 30 2026, 11:50pm (Tiffany: "our sheer number of brands that are selling is down... I don't like seeing that only 9 brands sold... you need to know which [brands] extend their cyber deals... and include those in your Google report")
+1. **Brands that sold, every report, near the top:** "Brands that sold yesterday: N of M partners (7-day average X)", with the list of partners that sold and of those that did NOT. Count from HQ money/<date> brands (an order with amount '?' still counts as a brand that sold). Daily dollars alone never stand in for this line. Recent counts: Nov 18 10, Nov 20 12, Nov 26 8, Nov 28 8, Nov 29 7, Nov 30 9.
+2. **Sales that beat or replace our code:** read config/brand-watch-curated.json `sales` (not hidden, `ends` >= the report date or no end date) and list each brand's live deal with its end date. Sort every partner into one of two groups for the Google vs sales read:
+   - **CLEAN:** no live deal. If it shows in AI Overview and still doesn't sell, that is a real miss.
+   - **DEAL-MASKED:** the brand's own sale or code beats MAHJMATCH or doesn't stack with it. Lost sales here are not a Google signal; say so instead of blaming Google.
+   The correlation is read on the CLEAN group. The DEAL-MASKED group is re-checked the day its deal ends.
+   - Known to run past Cyber Monday (from Brand Watch as of Nov 30): Brewtifully (through Sat 12/12), Let's Be Besties (20% ONEMOREMAT, through Wed 12/2), The Royal Mahjong Society (20%, through Tue 12/1). No end date listed: Sweet Jojo 15%, Let's Mahj On Holiday20, Fait à Main 20% mats, Virora 20%, Splash of Color 15BF. Check each brand's site/email for any "Cyber Week" extension before the report; a deal that ended goes back to CLEAN the next day.
+3. **A partner that has not sold in 7 days, while CLEAN and named in AI Overview signed out,** gets one line with the likely cause: link route, code, page, stock, or not actually in AI Overview. That's an investigation, not a footnote (docs/REVENUE-WATCH.md).
