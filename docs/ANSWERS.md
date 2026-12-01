@@ -1871,3 +1871,4 @@ Tiffany: tabletop room images look AI, don't want them. Use the clean flat/aeria
 - 2026-11-30 11:46pm Tiffany: do NOT follow up with Courtney (Bam Bird); she will personally.
 - 2026-12-01 12:47-12:49am Tiffany: Lemondrop code page should have been done; wants the why + a fix that stops it happening again. DONE 12:58am: page live /lemondrop-mahjong-discount-code, codes-page row (45), one indexing request. Fix: CLAUDE.md NEW BRAND PAGE rule + front door line 1 + stop hook.
 - 2026-12-01 ~1:20am Main: Bird Bam Tiles page live /bird-bam-tiles-discount-code + codes-page row (46) + one indexing request (same night as approval+1, under the new NEW BRAND PAGE rule).
+- 2026-12-01 12:48am Tiffany: brands we always rank for on low-competition searches can be checked every few days instead of daily to save usage. DONE: GOOGLE-REPORT-RULES item 7 (3-day list, strict entry/exit) + config/aio-steady-brands.json + HQ hand-off to Duet for the checker routine.
