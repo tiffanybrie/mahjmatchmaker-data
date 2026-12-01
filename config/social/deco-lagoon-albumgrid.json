@@ -1,0 +1,21 @@
+[
+ {
+  "slug": "deco-lagoon",
+  "name": "Deco (Lagoon)",
+  "brand": "Bam Bird Boutique",
+  "code": true,
+  "count": 64,
+  "tiles": "assets/tiles/album/inset/deco-lagoon-flowers.jpg",
+  "sub": "My top 8 mat matches",
+  "mats": [
+   "assets/colorcards/deco/mats/bougie-mahjong-gilded-peacock.jpg",
+   "assets/colorcards/deco/mats/the-mahjong-house-deco-deep-gold-pattern.jpg",
+   "assets/colorcards/deco/mats/bam-bird-boutique-deco-dragon-mulberry.jpg",
+   "assets/colorcards/deco/mats/silk-mahjong-crane-cloud.jpg",
+   "assets/colorcards/deco/mats/bam-bird-boutique-deco-dragon-indigo.jpg",
+   "assets/albums/discovery/dreamframer-art-dark-blue-art-deco-gold-fans.jpg",
+   "assets/albums/deco-indigo/adds/isabel-harte-bamboo-dragon.jpg",
+   "assets/albums/beaumont/adds/mahj-tile-haus-white-lotus.jpg"
+  ]
+ }
+]

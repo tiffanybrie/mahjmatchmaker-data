@@ -28,16 +28,17 @@ h1{{font:{{fs}}px/1.02 Cap;color:#054689;margin:0 0 10px;text-align:center}}
 .g{{display:grid;gap:14px}}.g img{{width:100%;height:100%;object-fit:cover;border-radius:14px;display:block}}
 .t img{{outline:7px solid #054689;outline-offset:-7px}}
 .f{{margin-top:auto;text-align:center}}.p{{display:inline-block;background:#c8325f;color:#fff;font:700 27px Bit;padding:13px 30px;border-radius:40px}}
+.rb{{display:inline-block;background:#1a6e40;color:#fff;font:700 24px Bit;letter-spacing:2px;padding:8px 24px;border-radius:30px;margin:-30px 0 10px}}
 .code{{font:600 25px Bit;color:#062a55;margin-top:14px}}.wm{{height:44px;margin-top:16px}}'''
 def html(sp,cells,n):
-    cols,cell=(3,288) if n>=8 else (2,420) if n>=3 else (2,420)
+    cols,cell=(3,(270 if sp.get('ribbon') else 288)) if n>=8 else (2,420) if n>=3 else (2,420)
     fs=104 if len(sp['name'])<=14 else 76 if len(sp['name'])<=22 else 58
     g=''.join(f'<div class="{"t" if c=="tiles" else ""}" style="width:{cell}px;height:{cell}px"><img src="{c}.jpg"></div>' for c in cells)
     code=f'<div class="code">Code MAHJMATCH at {sp["brand"]}</div>' if sp.get('code') else f'<div class="code">Shop {sp["brand"]}</div>'
     return f'''<html><head><style>{CSS.replace("{fs}",str(fs))}</style></head><body><div class="c">
-<h1>{sp["name"]}</h1><div class="k">BY {sp["brand"].upper()}</div><div class="s">{sp.get("sub") or ("Her top "+str(n)+" holiday matches" if n>1 else "Her holiday match")}</div>
+{('<div class="rb">'+sp["ribbon"]+'</div>') if sp.get("ribbon") else ""}<h1>{sp["name"]}</h1><div class="k">BY {sp["brand"].upper()}</div><div class="s">{sp.get("sub") or ("Her top "+str(n)+" holiday matches" if n>1 else "Her holiday match")}</div>
 <div class="g" style="grid-template-columns:repeat({cols},{cell}px)">{g}</div>
-<div class="f"><div class="p">See all {sp["count"]} in the album · link in bio</div>{code}<img class="wm" src="{R}/assets/brand/mahjmatchmaker-wordmark-notag.png"></div></div></body></html>'''
+<div class="f"><div class="p">Comment ALBUM to see all {sp["count"]}</div>{code}<img class="wm" src="{R}/assets/brand/mahjmatchmaker-wordmark-notag.png"></div></div></body></html>'''
 spec=json.load(open(sys.argv[1])); out=sys.argv[2]; os.makedirs(out,exist_ok=True)
 with sync_playwright() as p:
     b=p.chromium.launch(); pg=b.new_page(viewport={'width':1080,'height':1350},device_scale_factor=2)

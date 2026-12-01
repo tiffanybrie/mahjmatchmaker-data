@@ -16,3 +16,4 @@
 - Item: her round-2 order (saved 2:24am, OMM up front, Elysium #10) was restored into the review db at 12:22pm (version 334); she reloaded.
 - Why: a new round seeds its order from the card manifest (review_template fresh()); the Beaumont cards were rebuilt in the round-1 order, so the page opened in it. Nothing compared the manifest with her last saved order.
 - Mechanical fix: scripts/albumreview/build_review.py now REFUSES when the manifest order differs from the last round's saved order (tested: it refuses the current Beaumont manifest at #2, Hawthorne vs Elysium).
+- 2026-12-01 Rule (Nov 23 'no link in bio' kept slipping into album grids/reels): scripts/social/albumgrid build.py + reel.py now print 'Comment ALBUM to see all N'.
