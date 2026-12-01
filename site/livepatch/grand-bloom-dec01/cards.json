@@ -147,5 +147,63 @@
    "Bird & Bamboo Hot Pink"
   ],
   "mat_src": "site/livepatch/grand-bloom-dec01/matphotos/grand-bloom.jpg"
+ },
+ {
+  "page": "osler",
+  "section": "main",
+  "tile_name": "Osler",
+  "mat": "Grand Bloom",
+  "brand": "Oh My Mahjong",
+  "key": "www.ohmymahjong.com/grand-bloom-mat",
+  "file": "osler-mahjong-tiles-oh-my-mahjong-grand-bloom-mat.jpg",
+  "tile_racks": [
+   "Bam Bird Boutique Walnut",
+   "Middle & Main Hawksbill Heritage Tortoise",
+   "Tigre de Tartán Oxblood Scallop",
+   "Bird & Bamboo Wine"
+  ],
+  "mat_racks": [
+   "Bird & Bamboo Light Blue",
+   "Bird & Bamboo Hot Pink"
+  ],
+  "mat_src": "site/livepatch/grand-bloom-dec01/matphotos/grand-bloom.jpg"
+ },
+ {
+  "page": "glow-wild",
+  "section": "main",
+  "tile_name": "Glow Wild",
+  "mat": "Grand Bloom",
+  "brand": "Oh My Mahjong",
+  "key": "www.ohmymahjong.com/grand-bloom-mat",
+  "file": "glow-wild-mahjong-tiles-oh-my-mahjong-grand-bloom-mat.jpg",
+  "tile_racks": [
+   "Bird & Bamboo Hot Pink",
+   "Bird & Bamboo Teal",
+   "Oh My Mahjong Tortoise Shell"
+  ],
+  "mat_racks": [
+   "Bird & Bamboo Light Blue",
+   "Bird & Bamboo Mulberry"
+  ],
+  "mat_src": "site/livepatch/grand-bloom-dec01/matphotos/grand-bloom.jpg"
+ },
+ {
+  "page": "luminaire",
+  "section": "main",
+  "tile_name": "Luminaire",
+  "mat": "Grand Bloom",
+  "brand": "Oh My Mahjong",
+  "key": "www.ohmymahjong.com/grand-bloom-mat",
+  "file": "luminaire-mahjong-tiles-oh-my-mahjong-grand-bloom-mat.jpg",
+  "tile_racks": [
+   "Miss Mahjong Scalloped Iridescent Opal",
+   "Miss Mahjong Peach Sorbet Scalloped",
+   "Bird & Bamboo Ballet Pink"
+  ],
+  "mat_racks": [
+   "Bird & Bamboo Light Blue",
+   "Bird & Bamboo Hot Pink"
+  ],
+  "mat_src": "site/livepatch/grand-bloom-dec01/matphotos/grand-bloom.jpg"
  }
 ]
