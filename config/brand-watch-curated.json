@@ -526,7 +526,7 @@
    "date": "2026-12-03",
    "brand": "Mahj Mood",
    "partner": true,
-   "what": "New transparent racks in Plum, Pink and Blue drop Thu 12/3 at 10am CT, in stock and ready to ship.",
+   "what": "New transparent racks in Plum, Pink and Blue ($120, set of 4 with scalloped pushers). Subscribers have early access now through Wed 12/2 night; public drop is Thu 12/3 at 10am CT, in stock and ready to ship.",
    "tag": "racks",
    "new": true,
    "urgency": "SOON",
@@ -544,7 +544,8 @@
    ],
    "day": "Thu 12/3",
    "time": "10am CT",
-   "source_kind": "social"
+   "source_kind": "social",
+   "found_note": "Mahj Mood email Tue 12/1 10am ET"
   },
   {
    "date": "",
@@ -861,6 +862,64 @@
   }
  ],
  "just_dropped": [
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-01T18:40",
+   "date": "2026-12-01",
+   "day": "Tue 12/1",
+   "time": "LIVE now",
+   "brand": "The Royal Mahjong Society",
+   "restock": true,
+   "what": "Travel mahjong mats are back in stock (their IG reel Tue 12/1).",
+   "tag": "mat",
+   "url": "https://www.instagram.com/reel/Dganvl9hIp5/",
+   "source": "instagram",
+   "source_kind": "instagram"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-01T18:40",
+   "date": "2026-12-01",
+   "day": "Tue 12/1",
+   "time": "LIVE now",
+   "brand": "Let's Be Besties",
+   "what": "The Catalina Lillian Claire Designs Artist Mahjong Mat is new on their site.",
+   "tag": "mat",
+   "new": true,
+   "buy": "https://letsbebesties.com/products/catalina-lillian-claire-designs-artist-mahjong-mat",
+   "url": "https://letsbebesties.com/products/catalina-lillian-claire-designs-artist-mahjong-mat",
+   "img": "https://cdn.shopify.com/s/files/1/0717/6178/9088/files/LBBCatalinaweb.png?v=1796165721",
+   "source": "store",
+   "source_kind": "store",
+   "handles": [
+    "catalina-lillian-claire-designs-artist-mahjong-mat"
+   ]
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-01T18:24",
+   "date": "2026-12-01",
+   "day": "Tue 12/1",
+   "time": "LIVE now",
+   "brand": "Mini Mahjer",
+   "what": "New tile sets on their site: The Instructor Bundle: Ultimate, The Instructor Bundle: Plus, The Instructor Bundle: Starter.",
+   "tag": "tiles",
+   "new": true,
+   "buy": "https://minimahjer.com/products/the-instructor-bundle-ultimate",
+   "url": "https://minimahjer.com/products/the-instructor-bundle-ultimate",
+   "img": "https://cdn.shopify.com/s/files/1/0715/2808/7772/files/The_Instructor_Bundle_Ultimate_2.png?v=1795134385",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "brand_watch_autoadd (store read, no judgement step)",
+   "handles": [
+    "the-instructor-bundle-ultimate",
+    "the-instructor-bundle-plus",
+    "the-instructor-bundle-starter"
+   ]
+  },
   {
    "partner": true,
    "urgency": "NOW",
@@ -4394,7 +4453,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-01T13:50",
+ "updated": "2026-12-01T18:40",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
