@@ -70,6 +70,7 @@ def footer(c):  # Nov 8 HARD RULE: the tiles are a partner, so the code band is 
     return 'SAVE WITH CODE : MAHJMATCH' if c['brand'] in NOPCT else '10% OFF  USE CODE : MAHJMATCH'
 cards, man = [], []; SO_USED = [0]; RUSE = {}
 for c in A['mats']:
+    if c.get('hold'): print('HOLD', c['name'], '-', c['hold']); continue  # Dec 1: no usable full-size photo
     nm, brand = c['name'], c['brand']
     src = Image.open(R + c['img']); m = flat(src).crop(tuple(c['box'])) if c.get('box') else crop(src)
     mr = []
@@ -111,7 +112,7 @@ json.dump({'_note': f'{KEY} album DRAFT (Nov 24)', 'cards': cards, 'max_racks': 
            'navy': 'assets/brand/card_navy_logo_v4.png', 'true_len': False}, open(W + '/spec.json', 'w'))
 json.dump({'set': CC['name'], 'status': "DRAFT: Claude's own picks, pending Tiffany's review", 'groups': A['groups'], 'cards': man,
            'title_color': CC['col'], 'tile': CC['tile'],
-           'racks_note': 'tile racks = OMM Tortoise Shell + My Fair Indigo Blue (draft); mat racks = partner racks first, else nearest Bird & Bamboo'},
+           'racks_note': 'tile racks = OMM Tortoise Shell + Bird & Bamboo Dark Blue (her review Dec 1); mat racks = partner racks first, else nearest Bird & Bamboo'},
           open(W + '/manifest.json', 'w'), indent=1, ensure_ascii=False)
 print(len(cards), 'cards')
 sys.path.insert(0, R + 'scripts/checks'); import rack_colour_check as _RC

@@ -20,6 +20,13 @@ G = '/usr/share/fonts/truetype/google-fonts/'
 BG = (245, 232, 220); PANEL = (251, 245, 240); EDGE = (236, 222, 210); NAVY = (31, 45, 92); GREY = (80, 80, 90)
 BB_RGB = {'Lavender': (190, 175, 253), 'Dark Blue': (27, 73, 157), 'Ballet Pink': (241, 215, 251), 'Lime Green': (175, 231, 69)}  # Bird & Bamboo painted colours (from /home/claude/racks/rackpanel.py RGB table)
 
+def _tex(c, path, box, radius):
+    """Dec 1 2026 (Tiffany, Beaumont review: 'the tortoise shell texture on the color card is misrepresented by a solid brown. It needs
+    to be represented by the true tortoise back texture'): a back with a 4th field = a real back photo crop, pasted with rounded corners."""
+    x0, y0, x1, y1 = box; im = Image.open(R + path).convert('RGB').resize((x1 - x0, y1 - y0))
+    m = Image.new('L', im.size, 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, im.width - 1, im.height - 1), radius=radius, fill=255)
+    c.paste(im, (x0, y0), m)
+
 PINK = (214, 96, 140)
 # Oct 19 (Tiffany): the cards are the set's dating PROFILE. V = None (classic Tile Edit wording), 'a' (minimal: profile wording only),
 # 'b' (a bit more dating-app: verified-match heart badge on the photo, heart field labels, match count, pass/like buttons). Same look.
@@ -160,8 +167,9 @@ def desktop(S, out):
     d.text((66, 300 - dy), 'by ' + S['brand'], font=lora(44), fill=NAVY)
     d.text((66, 365 - dy), S['sub'], font=lora(29), fill=GREY)
     label(c, d, 70, 445, lab('backs'), P('Poppins-Bold.ttf', 26), NAVY, 6); d = ImageDraw.Draw(c)
-    for i, (n, h, role) in enumerate(S['backs']):
+    for i, (n, h, role, *tx) in enumerate(S['backs']):
         x = 70 + i * 190; d.rounded_rectangle((x, 482, x + 170, 652), radius=16, fill=hx(h), outline=EDGE if pale(h) else None, width=3)
+        if tx: _tex(c, tx[0], (x, 482, x + 170, 652), 16); d = ImageDraw.Draw(c)
         d.text((x + 85, 675), n, font=P('Poppins-Medium.ttf', 21), fill=NAVY, anchor='mm'); d.text((x + 85, 704), role, font=P('Poppins-Regular.ttf', 18), fill=(90, 90, 100), anchor='mm')
     label(c, d, 70, 757, lab('faces'), P('Poppins-Bold.ttf', 26), NAVY, 6); d = ImageDraw.Draw(c)
     F = S['faces']; per = 3 if len(F) > 4 else 2 if len(F) == 4 else 3
@@ -210,8 +218,9 @@ def mobile(S, out):
     # backs + faces panel
     d.rounded_rectangle((80, 1830, 1920, 2300), radius=48, fill=PANEL)
     label(c, d, 500, 1868, lab('backs').replace('HER COLORS · ', 'HER '), P('Poppins-Bold.ttf', 27 * K), NAVY, 7 * K, True); d = ImageDraw.Draw(c)
-    for i, (n, h, role) in enumerate(S['backs']):
+    for i, (n, h, role, *tx) in enumerate(S['backs']):
         x = 140 + i * 256; d.rounded_rectangle((x, 1940, x + 222, 2162), radius=22, fill=hx(h), outline=EDGE if pale(h) else None, width=4)
+        if tx: _tex(c, tx[0], (x, 1940, x + 222, 2162), 22); d = ImageDraw.Draw(c)
         fz = 22 * K
         while d.textlength(n, font=P('Poppins-Medium.ttf', fz)) > 248 and fz > 14: fz -= 1  # Nov 6: long names (FOREST GREEN JADE) ran into the next label
         d.text((x + 111, 2196), n, font=P('Poppins-Medium.ttf', fz), fill=NAVY, anchor='mm'); d.text((x + 111, 2244), role, font=P('Poppins-Regular.ttf', 20 * K), fill=(90, 90, 100), anchor='mm')

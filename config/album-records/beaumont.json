@@ -1275,12 +1275,42 @@
    }
   ],
   "picks": [
-   "flower-lotus",
-   "joker-turtle",
-   "bam-1-bird",
-   "dragon-green",
-   "soap-pagoda"
-  ]
+   {
+    "key": "flower-lotus",
+    "why": "Your pick."
+   },
+   {
+    "key": "joker-turtle",
+    "why": "Your pick."
+   },
+   {
+    "key": "bam-1-bird",
+    "why": "Your pick."
+   },
+   {
+    "key": "dot-5",
+    "why": "Your pick."
+   },
+   {
+    "key": "dragon-red",
+    "why": "Your pick."
+   },
+   {
+    "key": "crak-5",
+    "why": "Your pick."
+   }
+  ],
+  "her": {
+   "round": 1,
+   "keys": [
+    "flower-lotus",
+    "joker-turtle",
+    "bam-1-bird",
+    "dot-5",
+    "dragon-red",
+    "crak-5"
+   ]
+  }
  },
  "discovery": {
   "at": "2026-11-24T07:20:00-05:00",
@@ -1338,5 +1368,312 @@
   "url": "https://claude.ai/artifact/LuNqD4N6YFHqqCKi5emnNC",
   "slug": "a12dc3b7-5e06-4845-9eda-e8bccec05511",
   "sent": "2026-11-24T08:30:00-05:00"
- }
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "applied_at": "2026-12-01T01:18:21-05:00",
+   "changes": [
+    "Order updated (4 positions changed); new top 3: Lily, Elysium, Palomino",
+    "Put back in: Green Scottish Plaid, Canopy Palm, Bandana – Olive Green/Dusty Lilac accents, Watercolor Christmas Tree, Perfectly Wrapped",
+    "Added from the catalog: Penelope, Veranda, Capri (retired), Darjeeling, Preppy Soiree, Hawthorne, Scarlett, Palm Paradise (retired), Enchanted (retired), Astor, Chinoiserie Denim, SoHo (retired), Brown Vegan Leather, Vegan Leather – Cognac, Vegan Leather – Navy, Vegan Leather – Caramel, Color Wave – Cobalt Center- Light Blue Scallop, Cobalt Garden, Flirty Leopards Mat - Cobalt Blue, Evergreen, Ralph, Highland Heritage Plaid, Palm Beach Ocean Blue Green, Year of the Dragon - Periwinkle, Heaven Scent, The Gilded Lotus, Greenly, Duck Camp, French Powder Blue, Powder Blue Garden Party, Cheetah in Chinoiserie, Whimsical Chinoiserie Meeting in the Pavilion, In Full Bloom (Oh My Mahjong x Tuckernuck), Chinoiserie Pagoda, Chinoiserie Plates, Christmas Chinoiserie Plates, Sedona, Pink Winds, Merrywood, Luna, Preppy Monkeys, Plaid Neoprene – Green and Blue, Winslow 1920 Navy, Trent Midnight, Cheetah Couture, White Lotus, Deco Dragon (Indigo)",
+    "Faces: flower-lotus, joker-turtle, bam-1-bird, dot-5, dragon-red, crak-5 (6)",
+    "Your note: “I think Bird & Bamboo dark blue may be a better fit for this mat than My Fair Mahjong Indigo.  Also the tortoise shell texture on the color card is misreprented by a solid brown.   It needs to be represented by the true tortoise back texture.\n\nAlso, for all tile match albums you should submit a rend”"
+   ],
+   "anything": "I think Bird & Bamboo dark blue may be a better fit for this mat than My Fair Mahjong Indigo.  Also the tortoise shell texture on the color card is misreprented by a solid brown.   It needs to be represented by the true tortoise back texture.\n\nAlso, for all tile match albums you should submit a render of the Find Your Match tile back render for me to approve so we make sure our pattern back tiles don't fall behind or get misrepresented inside the app",
+   "done": true,
+   "answers": {
+    "adds": [
+     {
+      "b": "Oh My Mahjong",
+      "k": "www.ohmymahjong.com/penelope-mat-in-tube",
+      "n": "Penelope"
+     },
+     {
+      "b": "Oh My Mahjong",
+      "k": "www.ohmymahjong.com/veranda-mat-in-tube",
+      "n": "Veranda"
+     },
+     {
+      "b": "Oh My Mahjong",
+      "k": "alb:coquette:Capri",
+      "n": "Capri (retired)"
+     },
+     {
+      "b": "Oh My Mahjong",
+      "k": "www.ohmymahjong.com/darjeeling-mat-w-tube",
+      "n": "Darjeeling"
+     },
+     {
+      "b": "Oh My Mahjong",
+      "k": "www.ohmymahjong.com/preppy-soiree-mat-in-tube",
+      "n": "Preppy Soiree"
+     },
+     {
+      "b": "Oh My Mahjong",
+      "k": "www.ohmymahjong.com/hawthorne-mat-in-tube",
+      "n": "Hawthorne"
+     },
+     {
+      "b": "Oh My Mahjong",
+      "k": "www.ohmymahjong.com/scarlett-mat-in-tube",
+      "n": "Scarlett"
+     },
+     {
+      "b": "Oh My Mahjong",
+      "k": "alb:amara:Palm Paradise",
+      "n": "Palm Paradise (retired)"
+     },
+     {
+      "b": "Oh My Mahjong",
+      "k": "alb:amara:Enchanted",
+      "n": "Enchanted (retired)"
+     },
+     {
+      "b": "Oh My Mahjong",
+      "k": "www.ohmymahjong.com/astor-mat-w-tube",
+      "n": "Astor"
+     },
+     {
+      "b": "Tigre de Tartan",
+      "k": "tigredetartan.com/mahjong-mat-chinoiserie-denim",
+      "n": "Chinoiserie Denim"
+     },
+     {
+      "b": "Oh My Mahjong",
+      "k": "alb:drake:SoHo",
+      "n": "SoHo (retired)"
+     },
+     {
+      "b": "Charleston Mahjong Club",
+      "k": "charlestonmahjongclub.com/new-brown-vegan-leather-mahjong-mat-w-carrying-bag-copy",
+      "n": "Brown Vegan Leather"
+     },
+     {
+      "b": "Peace Love Mahjong",
+      "k": "peacelovemahjong.com/leather-mat-with-mat-tube?v=67801473679652",
+      "n": "Vegan Leather – Cognac"
+     },
+     {
+      "b": "Bam Bird Boutique",
+      "k": "www.bambirdboutique.com/origami-leather-mat?v=51358452613429",
+      "n": "Vegan Leather – Navy"
+     },
+     {
+      "b": "Bam Bird Boutique",
+      "k": "www.bambirdboutique.com/origami-leather-mat?v=51114566746421",
+      "n": "Vegan Leather – Caramel"
+     },
+     {
+      "b": "My Fair Mahjong",
+      "k": "myfairmahjong.com/standard-mahjong-mats?v=49809801937207",
+      "n": "Color Wave – Cobalt Center- Light Blue Scallop"
+     },
+     {
+      "b": "Bougie Mahjong",
+      "k": "bougiemahjong.com/cobalt-garden-mahjong-mat",
+      "n": "Cobalt Garden"
+     },
+     {
+      "b": "Bespoke Mahjong",
+      "k": "www.bespokemahjong.com/cobalt-blue-leopard-game-mat",
+      "n": "Flirty Leopards Mat - Cobalt Blue"
+     },
+     {
+      "b": "That Mahjong Moment",
+      "k": "alb2:that-mahjong-moment-evergreen",
+      "n": "Evergreen"
+     },
+     {
+      "b": "Mahjong by SI",
+      "k": "www.mahjongbysi.com/ralph-mahjong-mat",
+      "n": "Ralph"
+     },
+     {
+      "b": "Mahjong by SI",
+      "k": "mahjongco.com/mahjong-by-si-highland-house-mahjong-mat",
+      "n": "Highland Heritage Plaid"
+     },
+     {
+      "b": "Anders Ruff",
+      "k": "shop.andersruff.com/palm-beach-ocean-blue-green-mahjong-mat",
+      "n": "Palm Beach Ocean Blue Green"
+     },
+     {
+      "b": "Bespoke Mahjong",
+      "k": "www.bespokemahjong.com/year-of-the-dragon-periwinkle",
+      "n": "Year of the Dragon - Periwinkle"
+     },
+     {
+      "b": "Birdsong Mahjong",
+      "k": "alb2:birdsong-mahjong-heaven-scent",
+      "n": "Heaven Scent"
+     },
+     {
+      "b": "Let's Be Besties",
+      "k": "letsbebesties.com/lillian-claire-designs-artist-mahjong-mat",
+      "n": "The Gilded Lotus"
+     },
+     {
+      "b": "Mahj & Vine",
+      "k": "mahjandvine.com/pre-order-zesty-plume-copy",
+      "n": "Greenly"
+     },
+     {
+      "b": "Mahjong Moxie",
+      "k": "alb2:mahjong-moxie-duck-camp",
+      "n": "Duck Camp"
+     },
+     {
+      "b": "Bougie Mahjong",
+      "k": "bougiemahjong.com/french-powder-blue-mahjong-mat",
+      "n": "French Powder Blue"
+     },
+     {
+      "b": "Miss Mahjong",
+      "k": "missmahjong.com/powder-blue-garden-party-mahjong-playing-mat",
+      "n": "Powder Blue Garden Party"
+     },
+     {
+      "b": "Sophie Clima",
+      "k": "www.etsy.com/listing/4515510897/preppy-mahjong-mat-with-white-bag",
+      "n": "Cheetah in Chinoiserie"
+     },
+     {
+      "b": "Sophie Clima",
+      "k": "www.etsy.com/listing/4504460459/preppy-mahjong-mat-whimsical-chinoiserie",
+      "n": "Whimsical Chinoiserie Meeting in the Pavilion"
+     },
+     {
+      "b": "Tuckernuck",
+      "k": "tnuck.com/in-full-bloom-mat-in-tube",
+      "n": "In Full Bloom (Oh My Mahjong x Tuckernuck)"
+     },
+     {
+      "b": "Let's Be Besties",
+      "k": "letsbebesties.com/chinoiserie-pagoda-wanda-viola-artist-mahjong-mat",
+      "n": "Chinoiserie Pagoda"
+     },
+     {
+      "b": "Let's Be Besties",
+      "k": "letsbebesties.com/chinoiserie-plates-wanda-viola-artist-mahjong-mat",
+      "n": "Chinoiserie Plates"
+     },
+     {
+      "b": "Let's Be Besties",
+      "k": "letsbebesties.com/christmas-chinoiserie-plates-wanda-viola-artist-mahjong-mat",
+      "n": "Christmas Chinoiserie Plates"
+     },
+     {
+      "b": "Oh My Mahjong",
+      "k": "www.ohmymahjong.com/sedona-mat-in-tube",
+      "n": "Sedona"
+     },
+     {
+      "b": "Amanda Toppe",
+      "k": "alb:coquette:Pink Winds",
+      "n": "Pink Winds"
+     },
+     {
+      "b": "Britt Mills",
+      "k": "brittmillsdesign.com/merrywood-neoprene-mahjong-mat-arriving-late-october",
+      "n": "Merrywood"
+     },
+     {
+      "b": "Oh My Mahjong",
+      "k": "www.ohmymahjong.com/luna-w-tube",
+      "n": "Luna"
+     },
+     {
+      "b": "Sophie Clima",
+      "k": "www.etsy.com/listing/4497975591/preppy-mahjong-mat-with-white-bag",
+      "n": "Preppy Monkeys"
+     },
+     {
+      "b": "Bam Bird Boutique",
+      "k": "www.bambirdboutique.com/plaid-neoprene-mahjong-mat?v=67963728232757",
+      "n": "Plaid Neoprene – Green and Blue"
+     },
+     {
+      "b": "Ozark Mahjongg",
+      "k": "ozarkmahjong.com/winslow-1920-original-navy-blue-mat",
+      "n": "Winslow 1920 Navy"
+     },
+     {
+      "b": "Ozark Mahjongg",
+      "k": "ozarkmahjong.com/trent-midnight-mahjong-mat",
+      "n": "Trent Midnight"
+     },
+     {
+      "b": "Bespoke Mahjong",
+      "k": "www.bespokemahjong.com/cheetah-couture",
+      "n": "Cheetah Couture"
+     },
+     {
+      "b": "Mahj Tile Haus",
+      "k": "mahjtilehaus.com/white-lotus-mat",
+      "n": "White Lotus"
+     },
+     {
+      "b": "Bam Bird Boutique",
+      "k": "www.bambirdboutique.com/deco-neoprene-mahjong-mat-copy-2?v=67663098282293",
+      "n": "Deco Dragon (Indigo)"
+     }
+    ],
+    "anything": "I think Bird & Bamboo dark blue may be a better fit for this mat than My Fair Mahjong Indigo.  Also the tortoise shell texture on the color card is misreprented by a solid brown.   It needs to be represented by the true tortoise back texture.\n\nAlso, for all tile match albums you should submit a render of the Find Your Match tile back render for me to approve so we make sure our pattern back tiles don't fall behind or get misrepresented inside the app",
+    "cover": 0,
+    "done": true,
+    "faces": [
+     "flower-lotus",
+     "joker-turtle",
+     "bam-1-bird",
+     "dot-5",
+     "dragon-red",
+     "crak-5"
+    ],
+    "finds": {},
+    "notes": {},
+    "order": {
+     "hol": [],
+     "main": [
+      "oh-my-mahjong-lily",
+      "oh-my-mahjong-elysium",
+      "oh-my-mahjong-palomino",
+      "oh-my-mahjong-larkspur",
+      "oh-my-mahjong-jade",
+      "oh-my-mahjong-serendipity",
+      "oh-my-mahjong-birdie-green",
+      "oh-my-mahjong-isla",
+      "oh-my-mahjong-hampton",
+      "oh-my-mahjong-cognac",
+      "lets-be-besties-blooming-lotus",
+      "lets-be-besties-bamboo-lotus",
+      "mahjong-moxie-heron-landing",
+      "britt-mills-peacock-garden",
+      "lets-be-besties-blue-me-away",
+      "my-fair-mahjong-garden-party-meadow",
+      "miss-mahjong-cherry-blossom-jade",
+      "bespoke-mahjong-chartreuse-garden",
+      "bespoke-mahjong-sapphire-blue-garden-mat",
+      "mahj-and-moon-citrus-chinoiserie",
+      "sunday-mahjong-rattan",
+      "anders-ruff-secret-garden",
+      "lets-be-besties-mountain-green"
+     ]
+    },
+    "ordering_off": false,
+    "putin": [
+     "lo-bam-bird-boutique-bandana-olive-green-dusty-lilac-accents",
+     "lo-peace-love-mahjong-perfectly-wrapped",
+     "lo-anders-ruff-watercolor-christmas-tree",
+     "lo-amazon-green-scottish-plaid",
+     "lo-miss-mahjong-canopy-palm"
+    ],
+    "round": 1,
+    "set": "beaumont",
+    "updated": "2026-12-01T06:05:36.826Z",
+    "v": {}
+   }
+  }
+ ]
 }

@@ -1,0 +1,46 @@
+{
+ "_about": "FYM 1.25.1 add (Dec 1 2026, Tiffany 12:46am): Mahjong by SI The Sanctuary mat, the brand's flat render (her clean mat card), with HER matches: Lola, Birdie, Osler, Moonlight, Sunday Mahjong Sunday set, Smith, Heritage 1.0 + 2.0; racks that follow the mat: Peace Love Mahjong Oak + Bird & Bamboo Dark Blue. Applied by builder/fym_fix_dec01/adds1251.py.",
+ "made": "2026-12-01",
+ "mats": [
+  {
+   "key": "www.mahjongbysi.com/the-sanctuary-mahjong-mat",
+   "name": "The Sanctuary",
+   "bn": "Mahjong by SI",
+   "u": "https://www.mahjongbysi.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fthe-sanctuary-mahjong-mat",
+   "u0": "https://www.mahjongbysi.com/products/the-sanctuary-mahjong-mat",
+   "dc": "https://www.mahjmatchmaker.com/mahjong-by-si-discount-code",
+   "pa": true,
+   "img": "assets/albums/catalog-new/mahjong-by-si-the-sanctuary.jpg",
+   "box": null,
+   "hol": false,
+   "oos": 0,
+   "pre": 0,
+   "pm": [
+    90.0,
+    81.0,
+    1
+   ],
+   "cls": "A"
+  }
+ ],
+ "tiles": [],
+ "existing_mats": [],
+ "held": [],
+ "resale_checked_in_browser": "Dec 1: product .js read (vendor Mahjong by SI, tags have no Shopify Collective): /tmp/sanct/p.json",
+ "matches": {
+  "rk": [
+   "peacelovemahjong.com/mahjong-racks-racks-pushers-set-of-4",
+   "bb:Dark Blue"
+  ],
+  "sets": [
+   "Lola",
+   "Birdie",
+   "Osler",
+   "Moonlight",
+   "Sunday",
+   "Smith",
+   "Heritage 1.0",
+   "Heritage 2.0"
+  ]
+ }
+}

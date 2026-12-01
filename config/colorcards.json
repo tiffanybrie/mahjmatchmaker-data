@@ -1914,7 +1914,8 @@
     [
      "TORTOISESHELL",
      "#633314",
-     "back"
+     "back",
+     "assets/colorcards/beaumont/back-tortoise.jpg"
     ],
     [
      "COBALT BLUE",
@@ -1956,11 +1957,10 @@
    ],
    "racks": [
     "Oh My Mahjong Tortoise Shell",
-    "My Fair Mahjong Indigo Blue"
+    "Bird & Bamboo Dark Blue"
    ],
    "rack_imgs": {
-    "Oh My Mahjong Tortoise Shell": "assets/racks/card/oh-my-mahjong-tortoise-shell.png",
-    "My Fair Mahjong Indigo Blue": "assets/racks/card/my-fair-mahjong-indigo-blue.png"
+    "Oh My Mahjong Tortoise Shell": "assets/racks/card/oh-my-mahjong-tortoise-shell.png"
    },
    "tile": "assets/tiles/album/beaumont.jpg",
    "tag": [
@@ -1979,7 +1979,7 @@
    },
    "shop": "Shop Beaumont · Oh My Mahjong",
    "shop_m": "Shop Beaumont · Oh My Mahjong",
-   "draft": "Nov 24 2026 (Main, scheduled run): measured by k-means on the OMM pile shot (backs) and the OMM laid-out faces image 01 (faces), nothing recoloured. Top 3 mats + racks filled after the by-sight pass; final after her review."
+   "draft": "Nov 24 2026 (Main, scheduled run): measured by k-means on the OMM pile shot (backs) and the OMM laid-out faces image 01 (faces), nothing recoloured. Top 3 mats + racks filled after the by-sight pass; final after her review. Dec 1 2026: her review: tortoise back shown as the real texture; Bird & Bamboo Dark Blue replaces My Fair Indigo Blue."
   },
   "oasis": {
    "name": "Oasis",
