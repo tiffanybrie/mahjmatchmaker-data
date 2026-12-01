@@ -1,13 +1,16 @@
 {
- "sha": "5eea53a9274b402a7ae7f5bf168f3421352bba5a",
+ "sha": "30bdd876221307c7b0cf6873dd0f0398aed83db5",
  "order": [
   "amara",
   "birdie",
   "gatsby",
+  "glow-wild",
   "jasmine",
   "la-fete",
   "lola",
+  "luminaire",
   "moonlight",
+  "osler",
   "sadie-jane"
  ],
  "pages": {
@@ -77,6 +80,33 @@
   "sadie-jane": {
    "url": "https://www.mahjmatchmaker.com/sadie-jane-mahjong-tile-matches",
    "file": "pages/sadie-jane.json",
+   "main": 1,
+   "holiday": 0,
+   "brands": [
+    "Oh My Mahjong"
+   ]
+  },
+  "osler": {
+   "url": "https://www.mahjmatchmaker.com/osler-mahjong-tile-matches",
+   "file": "pages/osler.json",
+   "main": 1,
+   "holiday": 0,
+   "brands": [
+    "Oh My Mahjong"
+   ]
+  },
+  "glow-wild": {
+   "url": "https://www.mahjmatchmaker.com/glow-wild-mahjong-tile-matches",
+   "file": "pages/glow-wild.json",
+   "main": 1,
+   "holiday": 0,
+   "brands": [
+    "Oh My Mahjong"
+   ]
+  },
+  "luminaire": {
+   "url": "https://www.mahjmatchmaker.com/luminaire-mahjong-tile-matches",
+   "file": "pages/luminaire.json",
    "main": 1,
    "holiday": 0,
    "brands": [
