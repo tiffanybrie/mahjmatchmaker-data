@@ -1,0 +1,58 @@
+{
+ "_note": "Dec 1 ShopMy daily check (report config/shopmy-crosscheck-2026-12-01.json): 2 new ShopMy mats, both The Mahjong House (Blue & Pink Flower Border, Purple & Red Flower Border; 0 from Amazon). Brand flat renders trimmed to the mat. Colours by eye on the contact sheet LOOKED at. Not holiday (judged from full-size photos). Link = go.shopmy.us, no code claim. 0 dead pins (both store pages 200). Goes into the next FYM release + Mat Gallery sync. Not published.",
+ "mats": [
+  {
+   "key": "themahjonghouse.com/blue-pink-flower-border-mahjong-mat",
+   "name": "Blue & Pink Flower Border Mahjong Mat",
+   "brand": "The Mahjong House",
+   "b": "The Mahjong House",
+   "u": "https://go.shopmy.us/p-114118035",
+   "product_url": "https://themahjonghouse.com/products/blue-pink-flower-border-mahjong-mat",
+   "img": "assets/mats/shopmy-dec01/the-mahjong-house-blue-pink-flower-border-mahjong-mat-114118035.jpg",
+   "src": "https://cdn.shopify.com/s/files/1/0711/9247/7915/files/Blue_PinkFlowerBorderMahjongMat.jpg?v=1773432487",
+   "crop": "trim",
+   "hol": false,
+   "hid": false,
+   "reason": "",
+   "shopmy_id": 114118035,
+   "shelf": "The Mahjong House",
+   "measured": [
+    "blue"
+   ],
+   "note": "brand flat render",
+   "mf": [
+    "blue",
+    "pink"
+   ],
+   "eye_why": "by eye on the Dec 1 contact sheet (assets/qa/shopmy-dec01/adds.jpg)"
+  },
+  {
+   "key": "themahjonghouse.com/purple-red-flower-border-mahjong-mat",
+   "name": "Purple & Red Flower Border Mahjong Mat",
+   "brand": "The Mahjong House",
+   "b": "The Mahjong House",
+   "u": "https://go.shopmy.us/p-114118744",
+   "product_url": "https://themahjonghouse.com/products/purple-red-flower-border-mahjong-mat",
+   "img": "assets/mats/shopmy-dec01/the-mahjong-house-purple-red-flower-border-mahjong-mat-114118744.jpg",
+   "src": "https://cdn.shopify.com/s/files/1/0711/9247/7915/files/Purple_RedFlowerBorderMahjongMat.jpg?v=1773433201",
+   "crop": "trim",
+   "hol": false,
+   "hid": false,
+   "reason": "",
+   "shopmy_id": 114118744,
+   "shelf": "The Mahjong House",
+   "measured": [
+    "pink",
+    "purple",
+    "red"
+   ],
+   "note": "brand flat render",
+   "mf": [
+    "purple",
+    "red"
+   ],
+   "eye_why": "by eye on the Dec 1 contact sheet (assets/qa/shopmy-dec01/adds.jpg)"
+  }
+ ],
+ "fixes": {}
+}
