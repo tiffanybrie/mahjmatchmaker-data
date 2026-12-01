@@ -20,9 +20,17 @@ Source: review page claude.ai/artifact/PW8ukJNHs2U3XhwaejpUKq (db collection `ve
 
 ## Tiffany Dec 1 11:16am (through Miss Mahjong + Oh My Mahjong notes in progress) — STANDING RULES
 - Every back is CUT from a real photo of that set's back (brand listing photos: curl /products/<handle>.json, look at ALL images), never a measured flat colour. Papaya Spritz (minus the black dot upper-left) and My Fair Style Your Life are the bar: real texture, reflection, dimension.
-- Pattern / logo / insignia backs: NOT allowed in Table view until a real cut is made and looked at; until then grayed out. No odd crops.
+- Pattern / logo / insignia backs: the real cut is made AT ONBOARDING, same run the set comes into FYM. Table view is the lead view: a set left out of Table view is a failure, never a parking spot. Gray-out only if the back truly can't be found after the brand research below, and then Tiffany is asked the same day (with what was checked). No odd crops, no kaleidoscope/diamond tiling of a texture: cut the real back, recreate only where no clean image exists.
 - Blank tiles are FACES (blank face), never the back. A back source must show the back side.
 - Variation: if real backs vary (tortoise, marble, pearl), use several cuts, one per tile.
 - Gloss/glassiness: comes from the real photo cut, not a painted streak where a photo exists.
 - Tile SHAPE: per-brand proportions measured from photos (OMM is shorter/wider than our current shape). Default shape: shorter and wider than now.
 - Claude does the full first pass for every set BEFORE her review; she checks, she does not research.
+
+## Tiffany Dec 1 11:25am (approach)
+- Work BY BRAND first: each brand follows a pattern (solid back same colour as faces / logo-insignia back / printed image under clear acrylic / cut marble-pearl sheet). Learn the brand once, then each set mostly follows; if one set's back is unclear, piece it together from the brand's other sets.
+- Variation: OMM printed-image backs repeat the SAME image on every tile (Heritage etc.) up to Talulah; OMM Beaumont + Oasis (and possibly newer) vary. Cut-sheet backs (marble, pearl, tortoise acrylic) vary per tile. Miss Mahjong backs vary.
+- Finish matters: glassy / light reflection vs matte comes from the real photo.
+- TILE SIZE + SHAPE: once PER BRAND from a listing's specs (height x width x depth); never per set. Large-format: Sunday, Miss Mahjong; shorter: OMM, Bam Bird Boutique.
+- Usage: don't look up what common sense derives from the brand pattern; look at sets only for their backs.
+- Show her the best Claude can do; she checks.
