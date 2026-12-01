@@ -846,6 +846,67 @@
  ],
  "just_dropped": [
   {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-01T09:40",
+   "date": "2026-11-27",
+   "day": "Fri 11/27",
+   "time": "Preorder open",
+   "brand": "Charleston Mahjong Club",
+   "what": "Preorder open: the Après Ski Club travel bundle.",
+   "tag": "tiles",
+   "new": true,
+   "buy": "https://www.charlestonmahjongclub.com/products/the-apres-ski-club-travel-bundle",
+   "url": "https://www.charlestonmahjongclub.com/products/the-apres-ski-club-travel-bundle",
+   "source": "store + Instagram 11/27",
+   "source_kind": "store"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-01T09:25",
+   "date": "2026-11-30",
+   "day": "Mon 11/30",
+   "time": "LIVE now",
+   "brand": "YOLO Mahjong",
+   "what": "New mats on their site: Peacock Round Mat (Ship Folded), Pastel Hydrangea Custom Round Mat (Ship Folded).",
+   "tag": "mat",
+   "new": true,
+   "buy": "https://yolomahjong.com/products/peacock-round-mahjong-mat-ship-folded",
+   "url": "https://yolomahjong.com/products/peacock-round-mahjong-mat-ship-folded",
+   "img": "https://cdn.shopify.com/s/files/1/0742/9613/1723/files/JTW_Final_Mat_Design_7.png?v=1796096617",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "brand_watch_autoadd (store read, no judgement step)",
+   "handles": [
+    "peacock-round-mahjong-mat-ship-folded",
+    "pastel-hydrangea-custom-round-mahjong-mat-ship-folded"
+   ]
+  },
+  {
+   "partner": true,
+   "urgency": "SOON",
+   "found": "2026-12-01T09:25",
+   "date": "2026-12-01",
+   "day": "Tue 12/1",
+   "time": "Listed, not yet available",
+   "brand": "Charleston Mahjong Club",
+   "what": "Three collab mats are listed on their site (First Blooms of Spring, The Green In Between, Joy Bomb), not yet available to buy.",
+   "tag": "mat",
+   "new": true,
+   "buy": "https://www.charlestonmahjongclub.com/products/collab-mat-first-blooms-of-spring",
+   "url": "https://www.charlestonmahjongclub.com/products/collab-mat-first-blooms-of-spring",
+   "img": "https://cdn.shopify.com/s/files/1/0880/7160/2481/files/IMG_4521.jpg?v=1796132549",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "brand_watch_autoadd (store read, no judgement step)",
+   "handles": [
+    "collab-mat-first-blooms-of-spring",
+    "collab-mat-the-green-in-between",
+    "collab-mat-joy-bomb"
+   ]
+  },
+  {
    "date": "2026-11-10",
    "day": "Tue 11/10",
    "time": "Out now",
@@ -4261,7 +4322,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-01T00:05",
+ "updated": "2026-12-01T09:25",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
