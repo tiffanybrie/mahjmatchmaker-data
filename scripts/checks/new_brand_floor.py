@@ -27,10 +27,16 @@ for r in d.get("brands", []):
     for cand in (s + "-discount-code", s + "-mahjong-discount-code", s + "-code"):
         code, _t = get("https://www.mahjmatchmaker.com/" + cand)
         if code == 200: break
-    on_hub = b.lower() in hub.lower()
+    # Dec 1 2026 (Tiffany 1:26am: Lemondrop + Bird Bam were only in the hidden glance list/schema, no visible section):
+    # 'on the codes page' = a VISIBLE section linking the brand's page ("See the full ... guide"), not the name anywhere.
+    on_hub = bool(code == 200 and re.search(r'href="/' + re.escape(cand) + r'"[^>]*>See the full', hub))
     if code == 200 and on_hub: continue
     try: days = (today - datetime.date.fromisoformat(str(r.get("approvedAt"))[:10])).days
     except Exception: days = "?"
     print(f"NEW BRAND NOT FINISHED: {b} | approved {r.get('approvedAt')} ({days} days) | page {'LIVE' if code==200 else 'MISSING'} | codes page {'yes' if on_hub else 'NO'}")
     if days == "?" or days >= 2: bad = 1
+# every brand in the at-a-glance list must also have its visible section (Dec 1 2026)
+_gl = set(re.findall(r'<li><a href="/([a-z0-9-]+-discount-code)"', hub)); _vis = set(re.findall(r'href="/([a-z0-9-]+-discount-code)"[^>]*>See the full', hub))
+for _m in sorted(_gl - _vis):
+    print(f"NEW BRAND NOT FINISHED: /{_m} is in the codes-page list but has NO visible section on /mahjong-discount-codes"); bad = 1
 sys.exit(bad)
