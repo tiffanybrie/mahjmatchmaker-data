@@ -57,16 +57,21 @@
    "lowres": false
   },
   {
-   "group": "yours",
-   "name": "SoHo (retired)",
+   "group": "omm",
+   "name": "Hampton",
    "brand": "Oh My Mahjong",
-   "img": "assets/albums/beaumont/adds/oh-my-mahjong-soho-retired.jpg",
-   "why": "Your add from the catalog search (round 1).",
+   "fym": "www.ohmymahjong.com/hampton-mat-in-tube",
+   "why": "chartreuse, aqua and coral cranes with pagoda lanterns",
    "retired": false,
-   "fym": "alb:drake:SoHo",
-   "lowres": false,
    "holiday": false,
-   "her_pick": true
+   "img": "assets/albums/beaumont/mats/oh-my-mahjong-hampton.jpg",
+   "box": [
+    132,
+    388,
+    1879,
+    2128
+   ],
+   "lowres": false
   },
   {
    "group": "omm",
@@ -87,32 +92,15 @@
   },
   {
    "group": "yours",
-   "name": "Darjeeling",
+   "name": "Sedona",
    "brand": "Oh My Mahjong",
-   "img": "assets/albums/beaumont/adds/oh-my-mahjong-darjeeling.jpg",
+   "img": "assets/albums/beaumont/adds/oh-my-mahjong-sedona.jpg",
    "why": "Your add from the catalog search (round 1).",
    "retired": false,
-   "fym": "www.ohmymahjong.com/darjeeling-mat-w-tube",
+   "fym": "www.ohmymahjong.com/sedona-mat-in-tube",
    "lowres": false,
    "holiday": false,
    "her_pick": true
-  },
-  {
-   "group": "omm",
-   "name": "Hampton",
-   "brand": "Oh My Mahjong",
-   "fym": "www.ohmymahjong.com/hampton-mat-in-tube",
-   "why": "chartreuse, aqua and coral cranes with pagoda lanterns",
-   "retired": false,
-   "holiday": false,
-   "img": "assets/albums/beaumont/mats/oh-my-mahjong-hampton.jpg",
-   "box": [
-    132,
-    388,
-    1879,
-    2128
-   ],
-   "lowres": false
   },
   {
    "group": "yours",
@@ -127,6 +115,30 @@
    "her_pick": true
   },
   {
+   "group": "yours",
+   "name": "SoHo (retired)",
+   "brand": "Oh My Mahjong",
+   "img": "assets/albums/beaumont/adds/oh-my-mahjong-soho-retired.jpg",
+   "why": "Your add from the catalog search (round 1).",
+   "retired": false,
+   "fym": "alb:drake:SoHo",
+   "lowres": false,
+   "holiday": false,
+   "her_pick": true
+  },
+  {
+   "group": "yours",
+   "name": "Darjeeling",
+   "brand": "Oh My Mahjong",
+   "img": "assets/albums/beaumont/adds/oh-my-mahjong-darjeeling.jpg",
+   "why": "Your add from the catalog search (round 1).",
+   "retired": false,
+   "fym": "www.ohmymahjong.com/darjeeling-mat-w-tube",
+   "lowres": false,
+   "holiday": false,
+   "her_pick": true
+  },
+  {
    "group": "omm",
    "name": "Birdie Green",
    "brand": "Oh My Mahjong",
@@ -135,6 +147,23 @@
    "retired": true,
    "holiday": false,
    "img": "assets/mats/omm-retired/birdie-green.jpg",
+   "lowres": false
+  },
+  {
+   "group": "omm",
+   "name": "Larkspur",
+   "brand": "Oh My Mahjong",
+   "fym": "www.ohmymahjong.com/larkspur-mat-in-tube",
+   "why": "chartreuse border around a coral cane centre: the coral craks and the chartreuse stripe",
+   "retired": false,
+   "holiday": false,
+   "img": "assets/albums/beaumont/mats/oh-my-mahjong-larkspur.jpg",
+   "box": [
+    145,
+    384,
+    1849,
+    2096
+   ],
    "lowres": false
   },
   {
@@ -172,18 +201,6 @@
    "lowres": false
   },
   {
-   "group": "yours",
-   "name": "Sedona",
-   "brand": "Oh My Mahjong",
-   "img": "assets/albums/beaumont/adds/oh-my-mahjong-sedona.jpg",
-   "why": "Your add from the catalog search (round 1).",
-   "retired": false,
-   "fym": "www.ohmymahjong.com/sedona-mat-in-tube",
-   "lowres": false,
-   "holiday": false,
-   "her_pick": true
-  },
-  {
    "group": "omm",
    "name": "Isla",
    "brand": "Oh My Mahjong",
@@ -197,23 +214,6 @@
     393,
     1816,
     2028
-   ],
-   "lowres": false
-  },
-  {
-   "group": "omm",
-   "name": "Larkspur",
-   "brand": "Oh My Mahjong",
-   "fym": "www.ohmymahjong.com/larkspur-mat-in-tube",
-   "why": "chartreuse border around a coral cane centre: the coral craks and the chartreuse stripe",
-   "retired": false,
-   "holiday": false,
-   "img": "assets/albums/beaumont/mats/oh-my-mahjong-larkspur.jpg",
-   "box": [
-    145,
-    384,
-    1849,
-    2096
    ],
    "lowres": false
   },
@@ -311,7 +311,14 @@
    "fym": "mahjandvine.com/pre-order-zesty-plume-copy",
    "lowres": false,
    "holiday": false,
-   "her_pick": true
+   "her_pick": true,
+   "box": [
+    40,
+    30,
+    2860,
+    2850
+   ],
+   "box_why": "Dec 1: no black box at the bottom, tube cut off (Tiffany 12:19pm)"
   },
   {
    "group": "yours",
@@ -424,7 +431,14 @@
    "fym": "alb2:mahjong-moxie-duck-camp",
    "lowres": true,
    "holiday": false,
-   "her_pick": true
+   "her_pick": true,
+   "box": [
+    24,
+    20,
+    618,
+    614
+   ],
+   "box_why": "Dec 1: no black edges (Tiffany 12:19pm)"
   },
   {
    "group": "picks",
@@ -821,18 +835,6 @@
   },
   {
    "group": "holiday",
-   "name": "Merrywood",
-   "brand": "Britt Mills",
-   "img": "assets/albums/beaumont/adds/britt-mills-merrywood.jpg",
-   "why": "Your add from the catalog search (round 1).",
-   "retired": false,
-   "fym": "brittmillsdesign.com/merrywood-neoprene-mahjong-mat-arriving-late-october",
-   "lowres": false,
-   "holiday": true,
-   "her_pick": true
-  },
-  {
-   "group": "holiday",
    "name": "Watercolor Christmas Tree",
    "brand": "Anders Ruff",
    "img": "assets/albums/leftout/beaumont/anders-ruff-watercolor-christmas-tree.jpg",
@@ -845,12 +847,12 @@
   },
   {
    "group": "holiday",
-   "name": "Perfectly Wrapped",
-   "brand": "Peace Love Mahjong",
-   "img": "assets/albums/beaumont/adds/peace-love-mahjong-perfectly-wrapped.jpg",
-   "why": "Your pick from Left out (round 1). Claude had said: Holiday: red-and-green Christmas takes over next to tortoise and cobalt",
+   "name": "Merrywood",
+   "brand": "Britt Mills",
+   "img": "assets/albums/beaumont/adds/britt-mills-merrywood.jpg",
+   "why": "Your add from the catalog search (round 1).",
    "retired": false,
-   "fym": "peacelovemahjong.com/mahjong-mats-holiday?v=67570521538852",
+   "fym": "brittmillsdesign.com/merrywood-neoprene-mahjong-mat-arriving-late-october",
    "lowres": false,
    "holiday": true,
    "her_pick": true
@@ -864,6 +866,18 @@
    "retired": false,
    "fym": "letsbebesties.com/christmas-chinoiserie-plates-wanda-viola-artist-mahjong-mat",
    "lowres": true,
+   "holiday": true,
+   "her_pick": true
+  },
+  {
+   "group": "holiday",
+   "name": "Perfectly Wrapped",
+   "brand": "Peace Love Mahjong",
+   "img": "assets/albums/beaumont/adds/peace-love-mahjong-perfectly-wrapped.jpg",
+   "why": "Your pick from Left out (round 1). Claude had said: Holiday: red-and-green Christmas takes over next to tortoise and cobalt",
+   "retired": false,
+   "fym": "peacelovemahjong.com/mahjong-mats-holiday?v=67570521538852",
+   "lowres": false,
    "holiday": true,
    "her_pick": true
   },

@@ -36,13 +36,23 @@ for _f in _g.glob(R + 'assets/cards/*/manifest.json'):
         if isinstance(_c, dict) and _c.get('mat_racks') and _c.get('brand') and _c.get('mat'):
             PAST.setdefault(f"{_c['brand']}|{_c['mat']}", _co.Counter())[tuple(_c['mat_racks'])] += 1
 def resolve(lst, m, exclude):
+    """'pick:<family>' = her direction ('pull the pink from the flowers'): the rack in that colour family (B&B or a partner rack
+    measured from its card PNG) closest to a real colour cluster of the mat photo, weighted by how much of the mat it covers."""
+    import numpy as _n
+    from scipy.cluster.vq import kmeans2
+    from skimage.color import rgb2lab, deltaE_ciede2000
+    import matpick as _mp
     out = []
-    for l in lst:
-        if not l.startswith('pick:'): out.append(l); continue
-        ws = FAM[l[5:]]
-        for c in pick(m, exclude=exclude + out, k=40, maxn=40):
-            if any(w.lower() in c.lower() for w in ws) and 'Carrot' not in c: out.append(c); break
-        else: raise SystemExit(f'no {l} rack found in the mat photo')
+    im = m.convert('RGB').copy(); im.thumbnail((220, 220)); a = _n.asarray(im).reshape(-1, 3) / 255.; a = a[a.min(1) < .95]
+    lab = rgb2lab(a[None])[0]; _n.random.seed(0); c, l = kmeans2(lab, 8, minit='++', seed=0); cnt = _n.bincount(l, minlength=8) / len(l)
+    pool = {('Bird & Bamboo ' + k): v for k, v in _mp.BBL.items() if k not in _mp.EXTRA}
+    pool.update({k: v for k, v in _mp.BBL.items() if k in _mp.EXTRA}); pool.update({k: _mp._lab(v) for k, v in PREF.items()})
+    for l_ in lst:
+        if not l_.startswith('pick:'): out.append(l_); continue
+        ws = FAM[l_[5:]]; cand = {k: v for k, v in pool.items() if any(w.lower() in k.lower() for w in ws) and 'Carrot' not in k and k not in exclude + out}
+        best = min(((deltaE_ciede2000(c[i], v) / (0.5 + cnt[i]), k) for i in range(8) if cnt[i] >= .02 for k, v in cand.items()), default=None)
+        if not best: raise SystemExit(f'no {l_} rack candidates')
+        out.append(best[1])
     return out
 NEVER = {(x['brand'], x['name']) for x in json.load(open(R + 'config/album-never-show.json'))['mats']}
 A['mats'] = [m for m in A['mats'] if (m.get('brand'), m.get('name')) not in NEVER]  # Nov 23: e.g. YOLO Christmas Cat

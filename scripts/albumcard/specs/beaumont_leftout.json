@@ -124,13 +124,6 @@
    "img": "assets/albums/leftout/beaumont/bam-bird-boutique-vegan-leather-caramel.jpg"
   },
   {
-   "name": "Green Scottish Plaid",
-   "brand": "Amazon",
-   "fym": "www.amazon.com/dp/B0GZW7N1K5",
-   "why": "Holiday: red-and-green Christmas takes over next to tortoise and cobalt",
-   "img": "assets/albums/leftout/beaumont/amazon-green-scottish-plaid.jpg"
-  },
-  {
    "name": "Green Dragons",
    "brand": "Let's Be Besties",
    "fym": "letsbebesties.com/green-dragons-lillian-claire-designs-artist-mahjong-mat",
@@ -159,13 +152,6 @@
    "why": "Brown on brown: sinks into the tortoiseshell backs with nothing of the cobalt, chartreuse or garden faces",
    "more_from": "Let's Be Besties",
    "img": "assets/albums/leftout/beaumont/let-s-be-besties-giraffe-pattern.jpg"
-  },
-  {
-   "name": "Canopy Palm",
-   "brand": "Miss Mahjong",
-   "fym": "missmahjong.com/canopy-mahjong-playing-mat",
-   "why": "A flat or dark green without the cobalt or garden detail that makes the set",
-   "img": "assets/albums/leftout/beaumont/miss-mahjong-canopy-palm.jpg"
   },
   {
    "name": "Bandit - Poppy Red",
@@ -285,20 +271,6 @@
    "img": "assets/albums/leftout/beaumont/yolo-mahjong-green-dragon-scales.jpg"
   },
   {
-   "name": "Bandana – Olive Green/Dusty Lilac accents",
-   "brand": "Bam Bird Boutique",
-   "fym": "www.bambirdboutique.com/bandana-neoprene-mahjong-mat?v=53345465172277",
-   "why": "A flat or dark green without the cobalt or garden detail that makes the set",
-   "img": "assets/albums/leftout/beaumont/bam-bird-boutique-bandana-olive-green-dusty-lilac-accents.jpg"
-  },
-  {
-   "name": "Watercolor Christmas Tree",
-   "brand": "Anders Ruff",
-   "fym": "shop.andersruff.com/watercolor-christmas-tree-mahjong-mat",
-   "why": "Holiday: red-and-green Christmas takes over next to tortoise and cobalt",
-   "img": "assets/albums/leftout/beaumont/anders-ruff-watercolor-christmas-tree.jpg"
-  },
-  {
    "name": "Red & Chartreuse Boho Rug",
    "brand": "Let's Be Besties",
    "fym": "letsbebesties.com/red-chartreuse-boho-rug-wanda-viola-artist-mahjong-mat",
@@ -329,13 +301,6 @@
    "why": "Holiday: red-and-green Christmas takes over next to tortoise and cobalt",
    "more_from": "Let's Be Besties",
    "img": "assets/albums/leftout/beaumont/let-s-be-besties-merry-gnome-mas.jpg"
-  },
-  {
-   "name": "Perfectly Wrapped",
-   "brand": "Peace Love Mahjong",
-   "fym": "peacelovemahjong.com/mahjong-mats-holiday?v=67570521538852",
-   "why": "Holiday: red-and-green Christmas takes over next to tortoise and cobalt",
-   "img": "assets/albums/leftout/beaumont/peace-love-mahjong-perfectly-wrapped.jpg"
   },
   {
    "name": "Happy Day!",
@@ -831,6 +796,66 @@
    "fym": "www.ohmymahjong.com/esme-mat-w-tube",
    "why": "Retired; teal + coral works, but only a small photo exists (no full-size listing left) so it can't make a sharp card. Put it in if you want it.",
    "img": "assets/albums/leftout/beaumont/oh-my-mahjong-esme.jpg"
+  },
+  {
+   "name": "Secret Garden",
+   "brand": "Anders Ruff",
+   "img": "assets/albums/beaumont/mats/anders-ruff-secret-garden.jpg",
+   "why": "You took it out (round 2): Round 2: \"Delete 62-67\"",
+   "retired": false,
+   "holiday": false,
+   "fym": "shop.andersruff.com/secret-garden-mahjong-mat",
+   "removed_by_her": 2
+  },
+  {
+   "name": "Flirty Leopards Mat - Cobalt Blue",
+   "brand": "Bespoke Mahjong",
+   "img": "assets/albums/beaumont/adds/bespoke-mahjong-flirty-leopards-mat-cobalt-blue.jpg",
+   "why": "You took it out (round 2): Round 2: \"Delete 62-67\"",
+   "retired": false,
+   "holiday": false,
+   "fym": "www.bespokemahjong.com/cobalt-blue-leopard-game-mat",
+   "removed_by_her": 2
+  },
+  {
+   "name": "Mountain Green",
+   "brand": "Let's Be Besties",
+   "img": "assets/albums/beaumont/mats/lets-be-besties-mountain-green.jpg",
+   "why": "You took it out (round 2): Round 2: \"Delete 62-67\"",
+   "retired": false,
+   "holiday": false,
+   "fym": "letsbebesties.com/mountain-green-mahjong-mat",
+   "removed_by_her": 2
+  },
+  {
+   "name": "Cheetah Couture",
+   "brand": "Bespoke Mahjong",
+   "img": "assets/albums/beaumont/adds/bespoke-mahjong-cheetah-couture.jpg",
+   "why": "You took it out (round 2): Round 2: \"Delete 62-67\"",
+   "retired": false,
+   "holiday": false,
+   "fym": "www.bespokemahjong.com/cheetah-couture",
+   "removed_by_her": 2
+  },
+  {
+   "name": "Blooming Lotus",
+   "brand": "Let's Be Besties",
+   "img": "assets/albums/beaumont/mats/lets-be-besties-blooming-lotus.jpg",
+   "why": "You took it out (round 2): Round 2: \"Delete 62-67\"",
+   "retired": false,
+   "holiday": false,
+   "fym": "letsbebesties.com/blooming-lotus-mahjong-mat",
+   "removed_by_her": 2
+  },
+  {
+   "name": "Citrus Chinoiserie",
+   "brand": "Mahj & Moon",
+   "img": "assets/mats/clean/bamboo-cut/mahj-and-moon-citrus-chinoiserie.jpg",
+   "why": "You took it out (round 2): Round 2: \"Delete 62-67\"",
+   "retired": false,
+   "holiday": false,
+   "fym": "mahjandmoon.com/citrus-chinoiserie-mahjong-mat",
+   "removed_by_her": 2
   }
  ]
 }
