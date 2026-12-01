@@ -11,7 +11,7 @@ for i, it in enumerate(sp['items']):
 def card(i, it, sz):
     return (f'<div class="k" style="width:{sz}px"><div class="n">{i+1}</div><img src="t{i}.jpg" style="width:{sz}px;height:{sz}px">'
             f'<div class="l"><b>{it["mat"]}</b><br>{it["by"]}</div></div>')
-I = sp['items']
+I = sp['items']; G4 = len(I) == 4  # Dec 1: 2x2 'top 4 on the table' variant (Lagoon) so no two albums share a middle-post format
 html = f'''<html><head><style>@font-face{{font-family:Cap;src:url({F}/Caprasimo.ttf)}}
 @font-face{{font-family:PF;font-style:italic;src:url({F}/playfair-display-latin-400-italic.woff2)}}
 @font-face{{font-family:Bit;font-weight:700;src:url({F}/bitter-latin-700-normal.woff2)}}
@@ -23,8 +23,8 @@ h1{{font:88px/1 Cap;color:#054689;margin:0 0 8px}}.b{{font:700 26px Bit;letter-s
 .l{{font:600 22px Bit;color:#062a55;margin-top:8px;line-height:1.25}}.row{{display:flex;gap:40px;margin-top:20px}}
 .f{{margin-top:auto;text-align:center}}.p{{display:inline-block;background:#c8325f;color:#fff;font:700 26px Bit;padding:12px 28px;border-radius:40px}}
 .code{{font:600 23px Bit;color:#062a55;margin-top:10px}}</style></head><body><div class="c">
-<h1>{sp["name"]}</h1><div class="b">BY {sp["brand"].upper()}</div><div class="s">Her top 3, set on the table in Find Your Mat-ch</div>
-{card(0, I[0], 520)}<div class="row">{card(1, I[1], 310)}{card(2, I[2], 310)}</div>
+<h1>{sp["name"]}</h1><div class="b">BY {sp["brand"].upper()}</div><div class="s">Her top {len(I)}, set on the table in Find Your Mat-ch</div>
+{(('<div class="row">'+card(0, I[0], 420)+card(1, I[1], 420)+'</div><div class="row">'+card(2, I[2], 420)+card(3, I[3], 420)+'</div>') if G4 else (card(0, I[0], 520)+'<div class="row">'+card(1, I[1], 310)+card(2, I[2], 310)+'</div>'))}
 <div class="f"><div class="p">Comment ALBUM to see all {sp["count"]}</div><div class="code">Code MAHJMATCH at {sp["brand"]}</div></div></div></body></html>'''
 open(f'{W}/p.html', 'w').write(html)
 with sync_playwright() as p:
