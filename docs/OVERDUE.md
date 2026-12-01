@@ -282,3 +282,6 @@ FYM, imperative first (Nov 24 8pm): (1) OMM Beaumont tiles + Lily mat into FYM b
 
 - since 2026-12-01 | PAYOUT EMAILS SENT 11:35am (6: Anders Ruff, Mini Mahjer, Mac + Miller, Royal, Bam! Let's Mahjong, My Fair). Mahj Mood: no email anywhere (contact form only) -> send her wording via mahjmood.com/pages/contact form next Chrome session. Watch replies -> Payout Tracker. | Main | Dec 2
 - since 2026-12-01 | TILE BACKS ROUND 2 BUILD: Tiffany done with notes for now (11:18am: 'make changes, prompt me again tomorrow'). Read verdicts in PW8ukJNHs2U3XhwaejpUKq db + her Dec 1 rules in docs/fym/backs-review-notes-2026-11-30.md; first pass for EVERY set (real back cuts, per-brand shape, blanks never backs). Prompt her Wed Dec 2. | Main | Dec 2
+
+- since 2026-12-01 | MONTH ROLL Dec 2 (docs/month-roll/2026-12.md): FIRST Request indexing Hip Hip + Mahj Mood (already re-dated, gate PASS, quota hit Dec 1); then Virora + Mac+Miller with code-paused reverts; then next 4 by sales; 8 requests/day. | Main | Wed Dec 2 9am
+- since 2026-12-01 | OMM FAVORITES (Tiffany 11:38am): Starling, Larkspur, then Vivienne = her new favorite OMM mats; add to the OMM page favourites at the NEXT allowed OMM edit (not before the Jan roll unless she says), never as a second submission this month. | Main | Jan 1
