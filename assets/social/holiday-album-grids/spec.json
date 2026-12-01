@@ -4,7 +4,7 @@
   "name": "Dear Santa",
   "brand": "Anders Ruff",
   "code": 1,
-  "count": 26,
+  "count": 29,
   "tiles": "assets/covers/holiday/bg_src/dear-santa.jpg",
   "mats": [
    "assets/mats/gallery/anders-ruff--candy-cane-lane-mahjong-mat.webp",
@@ -40,7 +40,7 @@
   "name": "Rackin' Rudolph",
   "brand": "Hip Hip Mahjong",
   "code": 1,
-  "count": 33,
+  "count": 36,
   "tiles": "assets/covers/holiday/bg_src/rackin-rudolph.jpg",
   "mats": [
    "assets/mats/gallery/anders-ruff--candy-cane-lane-mahjong-mat.webp",
@@ -82,7 +82,7 @@
   "name": "Holly Jolly in Rudolph Red",
   "brand": "Bam! Let's Mahjong",
   "code": 1,
-  "count": 22,
+  "count": 23,
   "tiles": "assets/covers/holiday/bg_src/holly-jolly-red.jpg",
   "mats": [
    "assets/blog/christmas-mats/gallery/bespoke-mahjong-holiday-love-red-green-mahjong-mat.jpg",
@@ -159,7 +159,7 @@
   "name": "Tinselle in Emerald Green",
   "brand": "Virora Mahjong",
   "code": 1,
-  "count": 22,
+  "count": 24,
   "tiles": "assets/covers/holiday/bg_src/tinselle-emerald.jpg",
   "mats": [
    "assets/mats/gallery/my-fair-mahjong--plaid-tidings.webp",
@@ -190,7 +190,7 @@
   "name": "Tinselle in Ruby Red",
   "brand": "Virora Mahjong",
   "code": 1,
-  "count": 23,
+  "count": 26,
   "tiles": "assets/covers/holiday/bg_src/tinselle-ruby.jpg",
   "mats": [
    "assets/mats/gallery/peace-love-mahjong--candy-cane-lane.webp",
@@ -241,7 +241,7 @@
   "name": "Nutcracker Ballet",
   "brand": "Mahj Squad",
   "code": 1,
-  "count": 23,
+  "count": 24,
   "tiles": "assets/covers/holiday/bg_src/nutcracker-ballet.jpg",
   "mats": [
    "assets/mats/gallery/mahj-squad--clara-s-dream-christmas-mahjong-mat.webp",
@@ -273,7 +273,7 @@
   "name": "December 1994",
   "brand": "Sunday Mahjong",
   "code": 0,
-  "count": 3,
+  "count": 31,
   "tiles": "assets/covers/holiday/bg_src/december-1994.jpg",
   "mats": [
    "assets/mats/gallery/anders-ruff--evergreen-tartan-mahjong-mat.webp",
@@ -283,10 +283,10 @@
  },
  {
   "slug": "cmc-apres-ski",
-  "name": "Apr\u00e8s Ski Club",
+  "name": "Après Ski Club",
   "brand": "Charleston Mahjong Club",
   "code": 1,
-  "count": 8,
+  "count": 16,
   "tiles": "assets/covers/holiday/bg_src/cmc-apres-ski.jpg",
   "mats": [
    "assets/mats/gallery/splash-of-color--alpine-ski-lodge-winter.webp",

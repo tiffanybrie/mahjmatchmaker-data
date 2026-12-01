@@ -18,3 +18,9 @@
 - Mechanical fix: scripts/albumreview/build_review.py now REFUSES when the manifest order differs from the last round's saved order (tested: it refuses the current Beaumont manifest at #2, Hawthorne vs Elysium).
 - 2026-12-01 Rule (Nov 23 'no link in bio' kept slipping into album grids/reels): scripts/social/albumgrid build.py + reel.py now print 'Comment ALBUM to see all N'.
 - 2026-12-01 Reel cover gate false-FAILed holiday covers whose real photo is plain (white table / dark plaid): fix = config/reel-cover-ok.json, written by the TALL=1 generator with its source photo; the gate prints the reason instead of failing.
+
+## 12 Days: stale album counts + repeated song suggestions (Dec 1, caught by Main before she posted)
+- Miss: Days 1-4 said "see all 26/33/23/26"; the live holiday page has 29/36/24/27. Day 4 and 5 song suggestions repeated Day 1/2 songs (Run Rudolph Run, Holly Jolly Christmas, Santa Baby).
+- Why: counts came from the Nov 18 grid spec (assets/social/holiday-album-grids/spec.json), never re-read from the live page; each day was hand-run from six scripts; song suggestions were not logged.
+- Mechanical fix: scripts/social/twelve_days/live_counts.py (reads the live page, --write updates the spec); reel.py now REFUSES a count that differs from live; scripts/social/twelve_days/build_day.py builds a whole day in one command (live counts first). Suggested songs per day are logged in docs/social/songs-used.md.
+- Days 1-4 rebuilt with live counts; HQ posts updated.

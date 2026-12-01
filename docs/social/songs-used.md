@@ -4,3 +4,10 @@
 - Green Light (Lorde): Jade reel
 - Launch reel redo (song "by Mahjong King", per Tiffany; confirm title)
 - Planet Mahjong (Mahjong King): launch reel redo + merged pinned FYM reel (Nov 7)
+
+## 12 Tile Sets of Christmas: songs SUGGESTED per day (Dec 1 2026). Never suggest one of these again.
+- Day 1 Dear Santa: Santa Tell Me (Ariana Grande), Santa Baby (Eartha Kitt), Underneath the Tree (Kelly Clarkson)
+- Day 2 Rackin' Rudolph: Run Rudolph Run (Chuck Berry), Rockin' Around the Christmas Tree (Brenda Lee), A Holly Jolly Christmas (Burl Ives)
+- Day 3 Nutcracker Ballet: Dance of the Sugar Plum Fairy (Pentatonix), Sleigh Ride (The Ronettes), Christmas Tree Farm (Taylor Swift)
+- Day 4 Holly Jolly Red + Green: You're a Mean One, Mr. Grinch (Thurl Ravenscroft), Jingle Bell Rock (Bobby Helms), It's Beginning to Look a Lot Like Christmas (Michael Buble)
+- Day 5 Holly Jolly Pink: Last Christmas (Wham!), Christmas Wrapping (The Waitresses), Wonderful Christmastime (Paul McCartney)

@@ -26,13 +26,15 @@
    "cover": "assets/covers/holiday/holly-jolly-red.jpg",
    "also": [
     "holly-jolly-green"
-   ]
+   ],
+   "pill": "Bam! Let's Mahjong mat · Table view"
   },
   {
    "slug": "holly-jolly-pink",
    "name": "Holly Jolly in Sugarplum Pink",
    "brand": "Bam! Let's Mahjong",
-   "cover": "assets/covers/holiday/holly-jolly-pink.jpg"
+   "cover": "assets/covers/holiday/holly-jolly-pink.jpg",
+   "pill": "Bam! Let's Mahjong mat · Table view"
   },
   {
    "slug": "december-1994",
@@ -74,7 +76,7 @@
   },
   {
    "slug": "cmc-apres-ski",
-   "name": "Apr\u00e8s Ski Club",
+   "name": "Après Ski Club",
    "brand": "Charleston Mahjong Club",
    "cover": "assets/covers/holiday/cmc-apres-ski.jpg"
   }

@@ -2,10 +2,16 @@
 to its album cover -> tall album cover -> top 8 grid animation (scripts/social/albumgrid/reel.py) -> end card (Comment ALBUM, Day N+1 tomorrow).
 Usage: reel.py <day> <tall_cover.jpg> <grid_reel.mp4> <count> <outdir> [phone_seg.mp4]   (silent: she adds the song)
 phone_seg = phone_seg.py output (Tiffany 1:01pm: show Find Your Mat-ch Table view with the brand's mats), placed before the end card."""
-import sys, os, subprocess
+import json, sys, os, subprocess
 R = '/home/claude/mahjmatchmaker-data'; T = R + '/scripts/social/twelve_days'
 day, cover, grid, count, od = sys.argv[1], os.path.abspath(sys.argv[2]), os.path.abspath(sys.argv[3]), sys.argv[4], os.path.abspath(sys.argv[5])
 PH = os.path.abspath(sys.argv[6]) if len(sys.argv) > 6 else None
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import live_counts as _LC  # Dec 1: the count must match the live holiday page
+_DAYS = json.load(open(os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))) + '/config/social/12-days.json'))['days']
+_d = _DAYS[int(day) - 1]
+if _d.get('also'): pass  # combined day: count is the sum, checked per album below
+else: _LC.check_count(_d['slug'], count)
+
 os.makedirs(od, exist_ok=True); w = od + '/work'; os.makedirs(w, exist_ok=True)
 run = lambda *a: subprocess.run(list(a), check=True)
 run('python3', T + '/advent.py', day, w + '/closed.png', '--closed'); run('python3', T + '/advent.py', day, w + '/open.png')
