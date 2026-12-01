@@ -31,6 +31,7 @@ SETS = [
  ('nutcracker-ballet', 'Nutcracker<br>Ballet', '', 'squad', 110, '214,120,140', '50% 50%', 'cover', .88, ('copy', 'nutcracker-ballet')),
  ('december-1994', 'December<br>1994', '', 'sunday', 84, '120,26,38', '45% 4%', 'auto 128%', .88, ('copy', 'december-1994')),
  ('cmc-apres-ski', 'Après Ski<br>Club', '', 'cmc', 130, '24,120,140', '50% 50%', 'cover', .88, ('copy', 'cmc-apres-ski')),
+ ('mahj-pit-merry-merry', 'Merry Merry', '', 'mahj-pit', 90, '179,18,46', '50% 50%', 'cover', .88, ('copy', 'mahj-pit-merry-merry')),  # Dec 1: 12 Days Day 9
  ('spirit-of-christmas', 'Spirit of<br>Christmas', '', 'plm', 130, '168,28,38', '50% 50%', 'cover', .88, ('copy', 'spirit-of-christmas')),  # Dec 1: 12 Days Day 11 (PLM)
 ]
 def bg(recipe, out):

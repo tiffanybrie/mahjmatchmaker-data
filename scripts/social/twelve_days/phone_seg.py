@@ -8,7 +8,7 @@ R = '/home/claude/mahjmatchmaker-data'; F = R + '/scripts/social/tileprofile/fon
 raw, brand, out, names = sys.argv[1], sys.argv[2], os.path.abspath(sys.argv[3]), sys.argv[4:]
 W, H, FPS = 1080, 1920, 24; wd = out + '_work'; shutil.rmtree(wd, ignore_errors=True); os.makedirs(wd + '/f')
 # background with headline (html for fonts)
-html = f'''<html><head><style>@font-face{{font-family:Cap;src:url({F}/Caprasimo.ttf)}}
+html = f'''<html><head><meta charset="utf-8"><style>@font-face{{font-family:Cap;src:url({F}/Caprasimo.ttf)}}
 @font-face{{font-family:PF;font-style:italic;font-weight:600;src:url({F}/playfair-display-latin-600-italic.woff2)}}
 @font-face{{font-family:Bit;font-weight:700;src:url({F}/bitter-latin-700-normal.woff2)}}
 body{{margin:0}}.c{{width:1080px;height:1920px;background:repeating-linear-gradient(45deg,#c8102e 0 22px,#fff 22px 44px);padding:26px;box-sizing:border-box}}

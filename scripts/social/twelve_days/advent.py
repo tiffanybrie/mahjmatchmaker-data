@@ -17,7 +17,7 @@ for i, d in enumerate(S, 1):
     lab = f'<div class="today">DAY {i}</div>' if i == day else ''
     tiles += f'<div class="t {cls}" style="width:{tw}px;height:{th}px"><div class="face">{face}</div>{lab}</div>'
 d = S[day - 1]
-html = f'''<html><head><style>@font-face{{font-family:Cap;src:url({F}/Caprasimo.ttf)}}
+html = f'''<html><head><meta charset="utf-8"><style>@font-face{{font-family:Cap;src:url({F}/Caprasimo.ttf)}}
 @font-face{{font-family:PF;font-style:italic;src:url({F}/playfair-display-latin-400-italic.woff2)}}
 @font-face{{font-family:Bit;font-weight:700;src:url({F}/bitter-latin-700-normal.woff2)}}
 body{{margin:0}}.c{{width:{W}px;height:{H}px;box-sizing:border-box;background:repeating-linear-gradient(45deg,#c8102e 0 22px,#fff 22px 44px);padding:26px}}

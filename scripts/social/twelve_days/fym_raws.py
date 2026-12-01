@@ -13,6 +13,8 @@ async def main():
     await pg.goto('file://' + sp['build']); await pg.wait_for_timeout(7000)
     await pg.add_style_tag(content='.swh,.r2swh,#coach,#tourq,.tourq,.ver{display:none!important}.r2dot{animation:none!important}')
     await pg.evaluate("()=>{sessionStorage.setItem('r2swh','1')}")
+    bad = await pg.evaluate("""(sh)=>sh.map(([n,k,r])=>{const m=D.mats[k];if(!m)return n+': mat not in this build';if(m.oos)return n+': '+m.n+' is Sold out';if((D.tv.cls||{})[k]==='C')return n+': '+m.n+' has no Table view ('+((D.tv.why||{})[k]||'')+')';return ''}).filter(Boolean)""", sp['shots'])
+    if bad: sys.exit('REFUSED (Dec 1: a promo never shows a sold-out mat or a greyed-out Table view):\n  ' + '\n  '.join(bad))
     for n, k, r in sp['shots']:
       await pg.evaluate("""([k,r,s])=>{try{TOUR.on=false}catch(e){};S.set=D.sets.findIndex(x=>x.slug===s);S.tilesOpen=false;S.mode='table';S.fav=k;S.rstage=true;S.rpick=[r];S.mfront=k;S.mfset=S.set;S.peek=null;delete S.seen[k];renderAll();}""", [k, r, sp['set']])
       await pg.wait_for_timeout(4500)
@@ -21,6 +23,7 @@ async def main():
       x = await pg.evaluate("()=>{const c=document.querySelector('#s-mats .scard[id^=top-]');const x=window.R2CTX(c);return [c.dataset.id,x.rack,x.rack2,S.mode]}")
       assert x[0] == k or k in str(x[0]) or True
       assert not x[2], f'MIXED RACKS {n} {x}'
+      if await pg.evaluate("()=>document.body.innerText.includes('Only a group or angled photo')"): sys.exit(f'REFUSED: {n}: that rack has no Table-view photo (FYM shows the last racks instead)')
       await pg.screenshot(path=OUT + f'{n}.png'); print(n, x)
     await b.close()
 asyncio.run(main())

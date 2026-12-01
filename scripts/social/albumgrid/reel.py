@@ -15,7 +15,7 @@ def page(sp,d,n):
     fs=110 if len(sp['name'])<=14 else 80 if len(sp['name'])<=22 else 62
     g=''.join(f'<div class="cell {"t" if c=="tiles" else ""}" id="{c}" style="width:{cell}px;height:{cell}px"><img src="{d}/{c}.jpg"></div>' for c in cells)
     code=f'Code MAHJMATCH at {sp["brand"]}' if sp.get('code') else f'Shop {sp["brand"]}'
-    return f'''<html><head><style>
+    return f'''<html><head><meta charset="utf-8"><style>
 @font-face{{font-family:Cap;src:url({F}/Caprasimo.ttf)}}@font-face{{font-family:PF;font-style:italic;src:url({F}/playfair-display-latin-400-italic.woff2)}}
 @font-face{{font-family:Bit;font-weight:700;src:url({F}/bitter-latin-700-normal.woff2)}}@font-face{{font-family:Bit;font-weight:600;src:url({F}/bitter-latin-600-normal.woff2)}}
 body{{margin:0;background:#f6e9df}}.c{{width:1080px;height:1920px;position:relative;overflow:hidden}}

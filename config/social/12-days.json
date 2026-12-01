@@ -47,39 +47,43 @@
    "slug": "tinselle-emerald",
    "name": "Tinselle in Emerald Green",
    "brand": "Virora Mahjong",
-   "cover": "assets/covers/holiday/tinselle-emerald.jpg"
+   "cover": "assets/covers/holiday/tinselle-emerald.jpg",
+   "pill": "Virora racks · Table view"
   },
   {
    "slug": "nivalee-blue",
    "name": "Nivalee in Glacier Blue",
    "brand": "Virora Mahjong",
-   "cover": "assets/covers/holiday/nivalee-blue.jpg"
+   "cover": "assets/covers/holiday/nivalee-blue.jpg",
+   "pill": "Virora mats · Table view"
   },
   {
    "slug": "mahj-pit-merry-merry",
    "name": "Merry Merry",
    "brand": "Mahj Pit",
-   "cover": null,
+   "cover": "assets/covers/holiday/mahj-pit-merry-merry.jpg",
    "album": "to build"
   },
   {
    "slug": "tinselle-ruby",
    "name": "Tinselle in Ruby Red",
    "brand": "Virora Mahjong",
-   "cover": "assets/covers/holiday/tinselle-ruby.jpg"
+   "cover": "assets/covers/holiday/tinselle-ruby.jpg",
+   "pill": "Virora racks · Table view"
   },
   {
    "slug": "spirit-of-christmas",
    "name": "Spirit of Christmas",
    "brand": "Peace Love Mahjong",
-   "cover": null,
+   "cover": "assets/covers/holiday/spirit-of-christmas.jpg",
    "album": "to build"
   },
   {
    "slug": "cmc-apres-ski",
    "name": "Après Ski Club",
    "brand": "Charleston Mahjong Club",
-   "cover": "assets/covers/holiday/cmc-apres-ski.jpg"
+   "cover": "assets/covers/holiday/cmc-apres-ski.jpg",
+   "pill": "Charleston Mahjong Club mats · Table view"
   }
  ]
 }

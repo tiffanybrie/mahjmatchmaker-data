@@ -10,7 +10,7 @@ _g = _G.get(d['slug'], {})
 # Dec 1: a non-partner brand (Sunday Mahjong) has no code; never print one (grid spec code 0 = no code)
 PILL = f'Code MAHJMATCH at {d["brand"]}' if _g.get('code', 1) else f'Shop {d["brand"]}'
 nxt = f'Day {day + 1} tomorrow' if day < 12 else 'Merry Christmas!'
-html = f'''<html><head><style>@font-face{{font-family:Cap;src:url({F}/Caprasimo.ttf)}}
+html = f'''<html><head><meta charset="utf-8"><style>@font-face{{font-family:Cap;src:url({F}/Caprasimo.ttf)}}
 @font-face{{font-family:PF;font-style:italic;src:url({F}/playfair-display-latin-400-italic.woff2)}}
 @font-face{{font-family:Bit;font-weight:700;src:url({F}/bitter-latin-700-normal.woff2)}}
 body{{margin:0}}.c{{width:1080px;height:1920px;box-sizing:border-box;background:repeating-linear-gradient(45deg,#c8102e 0 22px,#fff 22px 44px);padding:26px}}

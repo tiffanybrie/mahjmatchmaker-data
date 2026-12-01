@@ -12,3 +12,6 @@
 - Day 4 Holly Jolly Red + Green: You're a Mean One, Mr. Grinch (Thurl Ravenscroft), Jingle Bell Rock (Bobby Helms), It's Beginning to Look a Lot Like Christmas (Michael Buble)
 - Day 5 Holly Jolly Pink: Last Christmas (Wham!), Christmas Wrapping (The Waitresses), Wonderful Christmastime (Paul McCartney)
 - Day 6 December 1994: Christmas Time Is Here (Vince Guaraldi Trio), Blue Christmas (Elvis Presley), White Christmas (Bing Crosby)
+- Day 7 Tinselle Emerald: Feliz Navidad (Jose Feliciano), Mistletoe (Justin Bieber), O Christmas Tree (Nat King Cole)
+- Day 8 Nivalee Blue: Let It Snow! (Dean Martin), Winter Wonderland (Darlene Love), Snowman (Sia)
+- Day 10 Tinselle Ruby: Christmas (Baby Please Come Home) (Darlene Love), Merry Christmas Everyone (Shakin' Stevens), Step Into Christmas (Elton John)
