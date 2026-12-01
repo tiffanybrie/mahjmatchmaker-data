@@ -1,0 +1,87 @@
+{
+ "sha": "5eea53a9274b402a7ae7f5bf168f3421352bba5a",
+ "order": [
+  "amara",
+  "birdie",
+  "gatsby",
+  "jasmine",
+  "la-fete",
+  "lola",
+  "moonlight",
+  "sadie-jane"
+ ],
+ "pages": {
+  "lola": {
+   "url": "https://www.mahjmatchmaker.com/lola-mahjong-tile-matches",
+   "file": "pages/lola.json",
+   "main": 1,
+   "holiday": 0,
+   "brands": [
+    "Oh My Mahjong"
+   ]
+  },
+  "moonlight": {
+   "url": "https://www.mahjmatchmaker.com/moonlight-mahjong-tile-matches",
+   "file": "pages/moonlight.json",
+   "main": 1,
+   "holiday": 0,
+   "brands": [
+    "Oh My Mahjong"
+   ]
+  },
+  "la-fete": {
+   "url": "https://www.mahjmatchmaker.com/la-fete-mahjong-tile-matches",
+   "file": "pages/la-fete.json",
+   "main": 1,
+   "holiday": 0,
+   "brands": [
+    "Oh My Mahjong"
+   ]
+  },
+  "amara": {
+   "url": "https://www.mahjmatchmaker.com/amara-mahjong-tile-matches",
+   "file": "pages/amara.json",
+   "main": 1,
+   "holiday": 0,
+   "brands": [
+    "Oh My Mahjong"
+   ]
+  },
+  "jasmine": {
+   "url": "https://www.mahjmatchmaker.com/jasmine-mahjong-tile-matches",
+   "file": "pages/jasmine.json",
+   "main": 1,
+   "holiday": 0,
+   "brands": [
+    "Oh My Mahjong"
+   ]
+  },
+  "gatsby": {
+   "url": "https://www.mahjmatchmaker.com/gatsby-mahjong-tile-matches",
+   "file": "pages/gatsby.json",
+   "main": 1,
+   "holiday": 0,
+   "brands": [
+    "Oh My Mahjong"
+   ]
+  },
+  "birdie": {
+   "url": "https://www.mahjmatchmaker.com/birdie-mahjong-tile-matches",
+   "file": "pages/birdie.json",
+   "main": 1,
+   "holiday": 0,
+   "brands": [
+    "Oh My Mahjong"
+   ]
+  },
+  "sadie-jane": {
+   "url": "https://www.mahjmatchmaker.com/sadie-jane-mahjong-tile-matches",
+   "file": "pages/sadie-jane.json",
+   "main": 1,
+   "holiday": 0,
+   "brands": [
+    "Oh My Mahjong"
+   ]
+  }
+ }
+}
