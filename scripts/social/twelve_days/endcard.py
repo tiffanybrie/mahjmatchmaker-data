@@ -5,6 +5,10 @@ R = '/home/claude/mahjmatchmaker-data'; F = R + '/scripts/social/tileprofile/fon
 VERB = "Reply" if "--story" in sys.argv else "Comment"; sys.argv = [a for a in sys.argv if a != "--story"]
 day, count, out = int(sys.argv[1]), int(sys.argv[2]), os.path.abspath(sys.argv[3])
 S = json.load(open(R + '/config/social/12-days.json'))['days']; d = S[day - 1]
+_G = {x['slug']: x for x in json.load(open(R + '/assets/social/holiday-album-grids/spec.json'))}
+_g = _G.get(d['slug'], {})
+# Dec 1: a non-partner brand (Sunday Mahjong) has no code; never print one (grid spec code 0 = no code)
+PILL = f'Code MAHJMATCH at {d["brand"]}' if _g.get('code', 1) else f'Shop {d["brand"]}'
 nxt = f'Day {day + 1} tomorrow' if day < 12 else 'Merry Christmas!'
 html = f'''<html><head><style>@font-face{{font-family:Cap;src:url({F}/Caprasimo.ttf)}}
 @font-face{{font-family:PF;font-style:italic;src:url({F}/playfair-display-latin-400-italic.woff2)}}
@@ -16,7 +20,7 @@ body{{margin:0}}.c{{width:1080px;height:1920px;box-sizing:border-box;background:
 .n{{margin-top:56px;font:64px Cap;color:#1d6b3f}}.fh{{height:120px;margin-top:40px}}</style></head><body><div class="c"><div class="in">
 <div class="k">12 TILE SETS OF CHRISTMAS</div><h1>{VERB}<br>ALBUM</h1>
 <div class="s">for all {count} {d["name"]} matches<br>and Find Your Mat-ch</div>
-<div class="p">Code MAHJMATCH at {d["brand"]}</div><div class="n">{nxt}</div>
+<div class="p">{PILL}</div><div class="n">{nxt}</div>
 <img class="fh" src="{R}/assets/brand/flame-heart-holiday.png"></div></div></body></html>'''
 wd = out + '_work'; os.makedirs(wd, exist_ok=True); open(wd + '/p.html', 'w').write(html)
 with sync_playwright() as p:

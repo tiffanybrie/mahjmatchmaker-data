@@ -276,10 +276,16 @@
   "count": 31,
   "tiles": "assets/covers/holiday/bg_src/december-1994.jpg",
   "mats": [
-   "assets/mats/gallery/anders-ruff--evergreen-tartan-mahjong-mat.webp",
+   "assets/mats/gallery/sunday-mahjong--festive-plaid-premium.webp",
    "assets/mats/gallery/anders-ruff--tartan-tidings-mahjong-mat.webp",
-   "assets/mats/gallery/anders-ruff--tartan-toile-no-l-mahjong-mat.webp"
-  ]
+   "assets/mats/gallery/anders-ruff--candy-cane-lane-mahjong-mat.webp",
+   "assets/mats/gallery/anders-ruff--evergreen-tartan-mahjong-mat.webp",
+   "assets/mats/gallery/bam-bird-boutique--holiday-neoprene-mahjong-mat.webp",
+   "assets/mats/gallery/hip-hip-mahjong--rackin-rudolph-mahjong-mat.webp",
+   "assets/mats/gallery/let-s-be-besties--tartan-tweed.webp",
+   "assets/albums/mahjpit-merry-merry/adds/mahj-mood-sleigh-all-day-mat.jpg"
+  ],
+  "_dec01": "mats = first 8 holiday mats in the live album order (Brown Vegan Leather skipped: not a holiday mat); was 3 mats from Nov 18"
  },
  {
   "slug": "cmc-apres-ski",

@@ -11,3 +11,4 @@
 - Day 3 Nutcracker Ballet: Dance of the Sugar Plum Fairy (Pentatonix), Sleigh Ride (The Ronettes), Christmas Tree Farm (Taylor Swift)
 - Day 4 Holly Jolly Red + Green: You're a Mean One, Mr. Grinch (Thurl Ravenscroft), Jingle Bell Rock (Bobby Helms), It's Beginning to Look a Lot Like Christmas (Michael Buble)
 - Day 5 Holly Jolly Pink: Last Christmas (Wham!), Christmas Wrapping (The Waitresses), Wonderful Christmastime (Paul McCartney)
+- Day 6 December 1994: Christmas Time Is Here (Vince Guaraldi Trio), Blue Christmas (Elvis Presley), White Christmas (Bing Crosby)

@@ -8,7 +8,10 @@ from PIL import Image
 R = '/home/claude/mahjmatchmaker-data/'
 slug, out = sys.argv[1], sys.argv[2]; FOC = float(sys.argv[3]) if len(sys.argv) > 3 else .5
 W, H, DY = 1080, 1920, 285
-src = Image.open(R + f'assets/covers/holiday/bg/{slug}.jpg').convert('RGB')
+import os
+# Dec 1: a brand photo with a website strip burnt into its bottom (Sunday Mahjong) gets a <slug>-tall.jpg with the strip cropped off
+_t = R + f'assets/covers/holiday/bg/{slug}-tall.jpg'
+src = Image.open(_t if os.path.exists(_t) else R + f'assets/covers/holiday/bg/{slug}.jpg').convert('RGB')
 s = H / src.height; bg = src.resize((round(src.width * s), H), Image.LANCZOS)
 if bg.width < W: s = W / src.width; bg = src.resize((W, round(src.height * s)), Image.LANCZOS)
 x0 = round((bg.width - W) * FOC); y0 = round((bg.height - H) * .5); im = bg.crop((x0, y0, x0 + W, y0 + H))
