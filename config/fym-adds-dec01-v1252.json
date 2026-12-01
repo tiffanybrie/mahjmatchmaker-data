@@ -1,0 +1,51 @@
+{
+ "_about": "FYM 1.25.2 add (Dec 1 2026, Tiffany 11:49am): Oh My Mahjong x Brooke Wright Grand Bloom mat (RETIRED; flat render from the sold-out Neiman Marcus listing) with HER matches Lola, Moonlight, La Fete, Amara, Jasmine, Gatsby, Birdie, Sadie Jane. Racks follow the mat: B&B Hot Pink + B&B Turquoise Blue.",
+ "made": "2026-12-01",
+ "mats": [
+  {
+   "key": "www.ohmymahjong.com/grand-bloom-mat",
+   "name": "Grand Bloom",
+   "bn": "Oh My Mahjong",
+   "u": "",
+   "u0": "https://www.ohmymahjong.com/collections/all",
+   "dc": "https://mahjmatchmaker.com/oh-my-mahjong-discount-code",
+   "pa": true,
+   "img": "assets/mats/omm-retired/grand-bloom-omm-x-brooke-wright.jpg",
+   "box": [
+    0.07236842105263158,
+    0.14736842105263157,
+    0.9342105263157895,
+    0.8403508771929824
+   ],
+   "hol": false,
+   "oos": 1,
+   "pre": 0,
+   "pm": [
+    70.0,
+    70.0,
+    0
+   ],
+   "cls": "A",
+   "retired": true
+  }
+ ],
+ "tiles": [],
+ "existing_mats": [],
+ "held": [],
+ "matches": {
+  "rk": [
+   "bb:Hot Pink",
+   "bb:Turquoise Blue"
+  ],
+  "sets": [
+   "Lola",
+   "Moonlight",
+   "La Fete",
+   "Amara",
+   "Jasmine",
+   "Gatsby",
+   "Birdie",
+   "Sadie Jane"
+  ]
+ }
+}
