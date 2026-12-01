@@ -33,9 +33,10 @@ function missedFix(src, PAGE, opt) {
     const out = holAppend(src, opt.sid, figs); if (out == null) throw new Error('no section #' + opt.sid + ' in this block');
     return {src: out, note: notes.join('; ')};
   }
-  const hm = src.match(/<h2>(?:Every (.+?) match|My (.+?) matches)<\/h2>/);
-  if (!hm) throw new Error('no main heading ("Every X match" / "My X matches") in this block');
-  const setName = (hm[1] || hm[2]).replace(/&amp;/g, '&');
+  // Dec 1: newer albums (Sadie Jane) open with "Top Oh My Mahjong matches"; an OMM mat goes in that grid (opt.set = the set name)
+  const hm = src.match(/<h2>(?:Every (.+?) match|My (.+?) matches|Top Oh My Mahjong (matches))<\/h2>/);
+  if (!hm) throw new Error('no main heading ("Every X match" / "My X matches" / "Top Oh My Mahjong matches") in this block');
+  const setName = (hm[3] ? opt.set : (hm[1] || hm[2])).replace(/&amp;/g, '&');
   const before = new Set((src.match(FIG) || []).map(brandOf));
   const main = fresh(PAGE.main), hol = fresh(PAGE.holiday);
   if (!main.length && !hol.length) return {src, note: 'already'};
