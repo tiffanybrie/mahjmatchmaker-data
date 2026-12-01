@@ -13,6 +13,7 @@ A = json.load(open(R + f'scripts/albumcard/specs/{KEY}_nov25.json'))
 CC = json.load(open(R + 'config/colorcards.json'))['sets'][KEY]
 TRACKS = CC['racks']
 MEM = json.load(open(R + 'config/mat-rack-memory.json'))['mats']
+import rackmem
 NEVER = {(x['brand'], x['name']) for x in json.load(open(R + 'config/album-never-show.json'))['mats']}
 A['mats'] = [m for m in A['mats'] if (m.get('brand'), m.get('name')) not in NEVER]
 INSET = "assets/tiles/album/mahjpit-merry-merry.jpg"  # the approved, straightened tile photo itself (no flower/other inset crop for this set)
@@ -50,7 +51,8 @@ for c in A['mats']:
         if l not in mr and len(mr) < 2: mr.append(l)
     mr = [l for l in mr if l] or ['Bird & Bamboo Light Pink']
     if c.get('mat_racks'): mr = list(c['mat_racks'])
-    elif MEM.get(f"{c.get('brand')}|{c.get('name')}"): mr = list(MEM[f"{c.get('brand')}|{c.get('name')}"]['racks'])  # a mat keeps the racks she approved before, if any
+    elif rackmem.lookup(c.get('brand'), c.get('name'), m, list(TRACKS), KEY): mr = rackmem.lookup(c.get('brand'), c.get('name'), m, list(TRACKS), KEY)  # Dec 1: racks follow the mat (her saved calls, then the racks it had on published albums)
+    mr = rackmem.fix(mr)
     if len(mr) < 2:
         for l in pick(m, exclude=list(TRACKS) + _over + mr, k=8, maxn=2):
             if l not in mr: mr.append(l); break

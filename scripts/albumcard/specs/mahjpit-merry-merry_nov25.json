@@ -77,11 +77,18 @@
    "name": "Merry Mix",
    "brand": "Peace Love Mahjong",
    "fym": "peacelovemahjong.com/mahjong-mats-holiday",
-   "img": "assets/mats/gallery/peace-love-mahjong--merry-mix.webp",
+   "img": "assets/mats/plm-holiday/merry-mix.jpg",
    "why": "red/pink/green stripe, also year-round (CLAUDE.md also_year_round list).",
    "retired": false,
    "holiday": true,
-   "lowres": false
+   "lowres": false,
+   "box": [
+    190,
+    246,
+    1334,
+    1401
+   ],
+   "box_why": "Dec 1: trimmed to the mat (white product background)"
   },
   {
    "group": "picks",
@@ -93,6 +100,252 @@
    "retired": false,
    "holiday": false,
    "lowres": false
+  },
+  {
+   "group": "picks",
+   "name": "Ditsy Christmas Maraschino",
+   "brand": "Mahj Pit",
+   "fym": "mahjpit.co/mahjong-mat-ditsy-christmas-maraschino-w-rules",
+   "img": "assets/albums/mahjpit-merry-merry/adds/mahj-pit-ditsy-christmas-maraschino.jpg",
+   "why": "Mahj Pit's own Christmas mat: cherry red florals, the brand's pair for these tiles.",
+   "retired": false,
+   "holiday": true,
+   "lowres": true,
+   "added_round": 2,
+   "box": [
+    19,
+    19,
+    621,
+    620
+   ],
+   "box_why": "Dec 1: trimmed to the mat (white product background)"
+  },
+  {
+   "group": "picks",
+   "name": "Classic Very Merry Mahj",
+   "brand": "Anders Ruff",
+   "fym": "shop.andersruff.com/classic-very-merry-mahj-mahjong-mat",
+   "img": "assets/albums/mahjpit-merry-merry/adds/anders-ruff-classic-very-merry-mahj.jpg",
+   "why": "pistachio green with red and the ornament corners: her seafoam and red together.",
+   "retired": false,
+   "holiday": true,
+   "lowres": false,
+   "added_round": 2
+  },
+  {
+   "group": "picks",
+   "name": "Watercolor Christmas Tree",
+   "brand": "Anders Ruff",
+   "fym": "shop.andersruff.com/watercolor-christmas-tree-mahjong-mat",
+   "img": "assets/albums/mahjpit-merry-merry/adds/anders-ruff-watercolor-christmas-tree.jpg",
+   "why": "lime green centre in a red frame: the gold-green of her trees with her red.",
+   "retired": false,
+   "holiday": true,
+   "lowres": false,
+   "added_round": 2
+  },
+  {
+   "group": "picks",
+   "name": "Evergreen & Tartan",
+   "brand": "Anders Ruff",
+   "fym": "shop.andersruff.com/evergreen-tartan-mahjong-mat",
+   "img": "assets/albums/mahjpit-merry-merry/adds/anders-ruff-evergreen-tartan.jpg",
+   "why": "forest-green tartan with red bows: her pines on a deep green.",
+   "retired": false,
+   "holiday": true,
+   "lowres": false,
+   "added_round": 2
+  },
+  {
+   "group": "picks",
+   "name": "Sleigh All Day Mat",
+   "brand": "Mahj Mood",
+   "fym": "mahjmood.com/sleigh-all-day-mat",
+   "img": "assets/albums/mahjpit-merry-merry/adds/mahj-mood-sleigh-all-day-mat.jpg",
+   "why": "red-and-green plaid with a deep red frame.",
+   "retired": false,
+   "holiday": true,
+   "lowres": false,
+   "added_round": 2
+  },
+  {
+   "group": "picks",
+   "name": "Holly Berry Mat",
+   "brand": "Mahj Mood",
+   "fym": "mahjmood.com/holly-berry-mat",
+   "img": "assets/albums/mahjpit-merry-merry/adds/mahj-mood-holly-berry-mat.jpg",
+   "why": "forest green with red poinsettias and coral.",
+   "retired": false,
+   "holiday": true,
+   "lowres": false,
+   "added_round": 2
+  },
+  {
+   "group": "picks",
+   "name": "Yuletide",
+   "brand": "Oh My Mahjong",
+   "fym": "www.ohmymahjong.com/yuletide-mat-in-tube",
+   "img": "assets/albums/mahjpit-merry-merry/adds/oh-my-mahjong-yuletide.jpg",
+   "why": "emerald plaid with red ribbons and gold.",
+   "retired": false,
+   "holiday": true,
+   "lowres": false,
+   "added_round": 2
+  },
+  {
+   "group": "picks",
+   "name": "Nutcracker Noel - Red & Green",
+   "brand": "Peace Love Mahjong",
+   "fym": "peacelovemahjong.com/mahjong-mats-holiday?v=67570521309476",
+   "img": "assets/mats/plm-holiday/nutcracker-noel-red-and-green.jpg",
+   "why": "red and green stripes with gold stars and nutcrackers.",
+   "retired": false,
+   "holiday": true,
+   "lowres": false,
+   "added_round": 2,
+   "box": [
+    155,
+    197,
+    1345,
+    1395
+   ],
+   "box_why": "Dec 1: trimmed to the mat (white product background)"
+  },
+  {
+   "group": "picks",
+   "name": "Nutcracker Noel - Gold",
+   "brand": "Peace Love Mahjong",
+   "fym": "peacelovemahjong.com/mahjong-mats-holiday?v=67570521342244",
+   "img": "assets/mats/plm-holiday/nutcracker-noel-gold.jpg",
+   "why": "gold and cream stripes: her gold confetti backs.",
+   "retired": false,
+   "holiday": true,
+   "lowres": false,
+   "added_round": 2,
+   "box": [
+    278,
+    277,
+    1758,
+    1755
+   ],
+   "box_why": "Dec 1: trimmed to the mat (white product background)"
+  },
+  {
+   "group": "picks",
+   "name": "Poinsettia & Peace",
+   "brand": "Peace Love Mahjong",
+   "fym": "peacelovemahjong.com/mahjong-mats-holiday?v=67570521440548",
+   "img": "assets/mats/plm-holiday/poinsettia-and-peace.jpg",
+   "why": "red poinsettias with a gold centre on cream.",
+   "retired": false,
+   "holiday": true,
+   "lowres": false,
+   "added_round": 2,
+   "box": [
+    182,
+    265,
+    1377,
+    1427
+   ],
+   "box_why": "Dec 1: trimmed to the mat (white product background)"
+  },
+  {
+   "group": "picks",
+   "name": "Spirit of Christmas",
+   "brand": "Peace Love Mahjong",
+   "fym": "peacelovemahjong.com/mahjong-mats-holiday?v=67570521473316",
+   "img": "assets/mats/plm-holiday/spirit-of-christmas.jpg",
+   "why": "forest green with a ring of coloured lights: her multicolour faces.",
+   "retired": false,
+   "holiday": true,
+   "lowres": false,
+   "added_round": 2,
+   "box": [
+    157,
+    223,
+    1350,
+    1427
+   ],
+   "box_why": "Dec 1: trimmed to the mat (white product background)"
+  },
+  {
+   "group": "picks",
+   "name": "Plaid Tidings",
+   "brand": "My Fair Mahjong",
+   "fym": "myfairmahjong.com/mahjong-mat-plaid-tidings",
+   "img": "assets/albums/mahjpit-merry-merry/adds/my-fair-mahjong-plaid-tidings.jpg",
+   "why": "red and green plaid scallops round a deep green centre.",
+   "retired": false,
+   "holiday": true,
+   "lowres": false,
+   "added_round": 2,
+   "box": [
+    114,
+    112,
+    966,
+    967
+   ],
+   "box_why": "Dec 1: trimmed to the mat (white product background)"
+  },
+  {
+   "group": "picks",
+   "name": "Folk Christmas Reindeer",
+   "brand": "Amazon",
+   "fym": "www.amazon.com/dp/B0HD73R4PF",
+   "img": "assets/albums/mahjpit-merry-merry/adds/amazon-folk-christmas-reindeer.jpg",
+   "why": "cream folk reindeer in red, green and gold.",
+   "retired": false,
+   "holiday": true,
+   "lowres": true,
+   "added_round": 2
+  },
+  {
+   "group": "picks",
+   "name": "Tipsy Christmas",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/tipsy-cristmas-mahjong-mat",
+   "img": "assets/albums/mahjpit-merry-merry/adds/let-s-be-besties-tipsy-christmas.jpg",
+   "why": "forest green with a red centre and martini glasses.",
+   "retired": false,
+   "holiday": true,
+   "lowres": true,
+   "added_round": 2
+  },
+  {
+   "group": "picks",
+   "name": "Toasty & Tipsy",
+   "brand": "Soirée All Day",
+   "fym": "soireeallday.co/toasty-and-tipsy-mahjong-mat",
+   "img": "assets/albums/mahjpit-merry-merry/adds/soir-e-all-day-toasty-tipsy.jpg",
+   "why": "forest green and blush with gold ornaments.",
+   "retired": false,
+   "holiday": true,
+   "lowres": true,
+   "added_round": 2
+  },
+  {
+   "group": "picks",
+   "name": "Christmas Holly & Bows",
+   "brand": "Etsy",
+   "fym": "www.etsy.com/listing/4576618613/christmas-mahjong-mat",
+   "img": "assets/albums/mahjpit-merry-merry/adds/etsy-christmas-holly-bows.jpg",
+   "why": "cream with red bows and holly.",
+   "retired": false,
+   "holiday": true,
+   "lowres": true,
+   "added_round": 2
+  },
+  {
+   "group": "picks",
+   "name": "Christmas Ribbon Rhapsody",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/christmas-ribbon-rhapsody",
+   "img": "assets/albums/mahjpit-merry-merry/adds/let-s-be-besties-christmas-ribbon-rhapsody.jpg",
+   "why": "a gold tree on red with red and green ribbon stripes.",
+   "retired": false,
+   "holiday": true,
+   "lowres": true,
+   "added_round": 2
   }
  ]
 }

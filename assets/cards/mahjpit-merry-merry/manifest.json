@@ -123,8 +123,8 @@
     "Bird & Bamboo Gold Metallic"
    ],
    "mat_racks": [
-    "Bird & Bamboo Red",
-    "Bird & Bamboo Dark Blue"
+    "Peace Love Mahjong Oak",
+    "Mahjong Register Admiral Navy"
    ],
    "why": "deep cherry red, the face resin colour as a mat.",
    "fym": "www.ohmymahjong.com/scarlett-mat-in-tube",
@@ -167,14 +167,14 @@
    "partner": false,
    "file": "mahjpit-merry-merry-mahjong-tiles-peace-love-mahjong-merry-mix-mat.jpg",
    "code": "SAVE WITH CODE : MAHJMATCH",
-   "src": "assets/mats/gallery/peace-love-mahjong--merry-mix.webp",
+   "src": "assets/mats/plm-holiday/merry-mix.jpg",
    "racks": [
     "Bird & Bamboo Cherry Red",
     "Bird & Bamboo Gold Metallic"
    ],
    "mat_racks": [
-    "Bird & Bamboo Brick Red",
-    "Bird & Bamboo Peony"
+    "Bird & Bamboo Cherry Red",
+    "Bird & Bamboo Light Pink"
    ],
    "why": "red/pink/green stripe, also year-round (CLAUDE.md also_year_round list).",
    "fym": "peacelovemahjong.com/mahjong-mats-holiday",
@@ -205,6 +205,431 @@
    "fym": "nolijune.com/jean-always-chose-cranberry-from-a-can",
    "lowres": false,
    "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 9,
+   "group": "picks",
+   "mat": "Ditsy Christmas Maraschino",
+   "brand": "Mahj Pit",
+   "retired_mat": false,
+   "holiday": true,
+   "partner": true,
+   "file": "mahjpit-merry-merry-mahjong-tiles-mahj-pit-ditsy-christmas-maraschino-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mahjpit-merry-merry/adds/mahj-pit-ditsy-christmas-maraschino.jpg",
+   "racks": [
+    "Bird & Bamboo Cherry Red",
+    "Bird & Bamboo Gold Metallic"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Coral",
+    "Bird & Bamboo Brick Red"
+   ],
+   "why": "Mahj Pit's own Christmas mat: cherry red florals, the brand's pair for these tiles.",
+   "fym": "mahjpit.co/mahjong-mat-ditsy-christmas-maraschino-w-rules",
+   "lowres": true,
+   "caption_note": "Holiday match",
+   "rack_notes": []
+  },
+  {
+   "order": 10,
+   "group": "picks",
+   "mat": "Classic Very Merry Mahj",
+   "brand": "Anders Ruff",
+   "retired_mat": false,
+   "holiday": true,
+   "partner": true,
+   "file": "mahjpit-merry-merry-mahjong-tiles-anders-ruff-classic-very-merry-mahj-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/mahjpit-merry-merry/adds/anders-ruff-classic-very-merry-mahj.jpg",
+   "racks": [
+    "Bird & Bamboo Cherry Red",
+    "Bird & Bamboo Gold Metallic"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Seafoam",
+    "Bird & Bamboo Red"
+   ],
+   "why": "pistachio green with red and the ornament corners: her seafoam and red together.",
+   "fym": "shop.andersruff.com/classic-very-merry-mahj-mahjong-mat",
+   "lowres": false,
+   "caption_note": "Holiday match",
+   "rack_notes": []
+  },
+  {
+   "order": 11,
+   "group": "picks",
+   "mat": "Watercolor Christmas Tree",
+   "brand": "Anders Ruff",
+   "retired_mat": false,
+   "holiday": true,
+   "partner": true,
+   "file": "mahjpit-merry-merry-mahjong-tiles-anders-ruff-watercolor-christmas-tree-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/mahjpit-merry-merry/adds/anders-ruff-watercolor-christmas-tree.jpg",
+   "racks": [
+    "Bird & Bamboo Cherry Red",
+    "Bird & Bamboo Gold Metallic"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Lime Green",
+    "Bird & Bamboo Red"
+   ],
+   "why": "lime green centre in a red frame: the gold-green of her trees with her red.",
+   "fym": "shop.andersruff.com/watercolor-christmas-tree-mahjong-mat",
+   "lowres": false,
+   "caption_note": "Holiday match",
+   "rack_notes": []
+  },
+  {
+   "order": 12,
+   "group": "picks",
+   "mat": "Evergreen & Tartan",
+   "brand": "Anders Ruff",
+   "retired_mat": false,
+   "holiday": true,
+   "partner": true,
+   "file": "mahjpit-merry-merry-mahjong-tiles-anders-ruff-evergreen-and-tartan-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/mahjpit-merry-merry/adds/anders-ruff-evergreen-tartan.jpg",
+   "racks": [
+    "Bird & Bamboo Cherry Red",
+    "Bird & Bamboo Gold Metallic"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Dark Teal",
+    "Bird & Bamboo Evergreen"
+   ],
+   "why": "forest-green tartan with red bows: her pines on a deep green.",
+   "fym": "shop.andersruff.com/evergreen-tartan-mahjong-mat",
+   "lowres": false,
+   "caption_note": "Holiday match",
+   "rack_notes": []
+  },
+  {
+   "order": 13,
+   "group": "picks",
+   "mat": "Sleigh All Day Mat",
+   "brand": "Mahj Mood",
+   "retired_mat": false,
+   "holiday": true,
+   "partner": true,
+   "file": "mahjpit-merry-merry-mahjong-tiles-mahj-mood-sleigh-all-day-mat-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mahjpit-merry-merry/adds/mahj-mood-sleigh-all-day-mat.jpg",
+   "racks": [
+    "Bird & Bamboo Cherry Red",
+    "Bird & Bamboo Gold Metallic"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Red",
+    "Peace Love Mahjong Acrylic Burl"
+   ],
+   "why": "red-and-green plaid with a deep red frame.",
+   "fym": "mahjmood.com/sleigh-all-day-mat",
+   "lowres": false,
+   "caption_note": "Holiday match",
+   "rack_notes": []
+  },
+  {
+   "order": 14,
+   "group": "picks",
+   "mat": "Holly Berry Mat",
+   "brand": "Mahj Mood",
+   "retired_mat": false,
+   "holiday": true,
+   "partner": true,
+   "file": "mahjpit-merry-merry-mahjong-tiles-mahj-mood-holly-berry-mat-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mahjpit-merry-merry/adds/mahj-mood-holly-berry-mat.jpg",
+   "racks": [
+    "Bird & Bamboo Cherry Red",
+    "Bird & Bamboo Gold Metallic"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Evergreen",
+    "Bird & Bamboo Brick Red"
+   ],
+   "why": "forest green with red poinsettias and coral.",
+   "fym": "mahjmood.com/holly-berry-mat",
+   "lowres": false,
+   "caption_note": "Holiday match",
+   "rack_notes": []
+  },
+  {
+   "order": 15,
+   "group": "picks",
+   "mat": "Yuletide",
+   "brand": "Oh My Mahjong",
+   "retired_mat": false,
+   "holiday": true,
+   "partner": true,
+   "file": "mahjpit-merry-merry-mahjong-tiles-oh-my-mahjong-yuletide-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mahjpit-merry-merry/adds/oh-my-mahjong-yuletide.jpg",
+   "racks": [
+    "Bird & Bamboo Cherry Red",
+    "Bird & Bamboo Gold Metallic"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Forest Green",
+    "Bird & Bamboo Red"
+   ],
+   "why": "emerald plaid with red ribbons and gold.",
+   "fym": "www.ohmymahjong.com/yuletide-mat-in-tube",
+   "lowres": false,
+   "caption_note": "Holiday match",
+   "rack_notes": []
+  },
+  {
+   "order": 16,
+   "group": "picks",
+   "mat": "Nutcracker Noel - Red & Green",
+   "brand": "Peace Love Mahjong",
+   "retired_mat": false,
+   "holiday": true,
+   "partner": true,
+   "file": "mahjpit-merry-merry-mahjong-tiles-peace-love-mahjong-nutcracker-noel-red-and-green-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/mats/plm-holiday/nutcracker-noel-red-and-green.jpg",
+   "racks": [
+    "Bird & Bamboo Cherry Red",
+    "Bird & Bamboo Gold Metallic"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Radish",
+    "Bird & Bamboo Forest Green"
+   ],
+   "why": "red and green stripes with gold stars and nutcrackers.",
+   "fym": "peacelovemahjong.com/mahjong-mats-holiday?v=67570521309476",
+   "lowres": false,
+   "caption_note": "Holiday match",
+   "rack_notes": []
+  },
+  {
+   "order": 17,
+   "group": "picks",
+   "mat": "Nutcracker Noel - Gold",
+   "brand": "Peace Love Mahjong",
+   "retired_mat": false,
+   "holiday": true,
+   "partner": true,
+   "file": "mahjpit-merry-merry-mahjong-tiles-peace-love-mahjong-nutcracker-noel-gold-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/mats/plm-holiday/nutcracker-noel-gold.jpg",
+   "racks": [
+    "Bird & Bamboo Cherry Red",
+    "Bird & Bamboo Gold Metallic"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Pistachio",
+    "Bird & Bamboo Butter"
+   ],
+   "why": "gold and cream stripes: her gold confetti backs.",
+   "fym": "peacelovemahjong.com/mahjong-mats-holiday?v=67570521342244",
+   "lowres": false,
+   "caption_note": "Holiday match",
+   "rack_notes": []
+  },
+  {
+   "order": 18,
+   "group": "picks",
+   "mat": "Poinsettia & Peace",
+   "brand": "Peace Love Mahjong",
+   "retired_mat": false,
+   "holiday": true,
+   "partner": true,
+   "file": "mahjpit-merry-merry-mahjong-tiles-peace-love-mahjong-poinsettia-and-peace-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/mats/plm-holiday/poinsettia-and-peace.jpg",
+   "racks": [
+    "Bird & Bamboo Cherry Red",
+    "Bird & Bamboo Gold Metallic"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Cherry Red",
+    "Bird & Bamboo Magenta"
+   ],
+   "why": "red poinsettias with a gold centre on cream.",
+   "fym": "peacelovemahjong.com/mahjong-mats-holiday?v=67570521440548",
+   "lowres": false,
+   "caption_note": "Holiday match",
+   "rack_notes": []
+  },
+  {
+   "order": 19,
+   "group": "picks",
+   "mat": "Spirit of Christmas",
+   "brand": "Peace Love Mahjong",
+   "retired_mat": false,
+   "holiday": true,
+   "partner": true,
+   "file": "mahjpit-merry-merry-mahjong-tiles-peace-love-mahjong-spirit-of-christmas-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/mats/plm-holiday/spirit-of-christmas.jpg",
+   "racks": [
+    "Bird & Bamboo Cherry Red",
+    "Bird & Bamboo Gold Metallic"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Matcha",
+    "Bird & Bamboo Forest Green"
+   ],
+   "why": "forest green with a ring of coloured lights: her multicolour faces.",
+   "fym": "peacelovemahjong.com/mahjong-mats-holiday?v=67570521473316",
+   "lowres": false,
+   "caption_note": "Holiday match",
+   "rack_notes": []
+  },
+  {
+   "order": 20,
+   "group": "picks",
+   "mat": "Plaid Tidings",
+   "brand": "My Fair Mahjong",
+   "retired_mat": false,
+   "holiday": true,
+   "partner": true,
+   "file": "mahjpit-merry-merry-mahjong-tiles-my-fair-mahjong-plaid-tidings-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mahjpit-merry-merry/adds/my-fair-mahjong-plaid-tidings.jpg",
+   "racks": [
+    "Bird & Bamboo Cherry Red",
+    "Bird & Bamboo Gold Metallic"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Forest Green",
+    "Bam Bird Boutique Walnut"
+   ],
+   "why": "red and green plaid scallops round a deep green centre.",
+   "fym": "myfairmahjong.com/mahjong-mat-plaid-tidings",
+   "lowres": false,
+   "caption_note": "Holiday match",
+   "rack_notes": []
+  },
+  {
+   "order": 21,
+   "group": "picks",
+   "mat": "Folk Christmas Reindeer",
+   "brand": "Amazon",
+   "retired_mat": false,
+   "holiday": true,
+   "partner": false,
+   "file": "mahjpit-merry-merry-mahjong-tiles-amazon-folk-christmas-reindeer-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/mahjpit-merry-merry/adds/amazon-folk-christmas-reindeer.jpg",
+   "racks": [
+    "Bird & Bamboo Cherry Red",
+    "Bird & Bamboo Gold Metallic"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Brick Red",
+    "Peace Love Mahjong Acrylic Burl"
+   ],
+   "why": "cream folk reindeer in red, green and gold.",
+   "fym": "www.amazon.com/dp/B0HD73R4PF",
+   "lowres": true,
+   "caption_note": "Holiday match",
+   "rack_notes": []
+  },
+  {
+   "order": 22,
+   "group": "picks",
+   "mat": "Tipsy Christmas",
+   "brand": "Let's Be Besties",
+   "retired_mat": false,
+   "holiday": true,
+   "partner": false,
+   "file": "mahjpit-merry-merry-mahjong-tiles-lets-be-besties-tipsy-christmas-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/mahjpit-merry-merry/adds/let-s-be-besties-tipsy-christmas.jpg",
+   "racks": [
+    "Bird & Bamboo Cherry Red",
+    "Bird & Bamboo Gold Metallic"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Matcha",
+    "Bird & Bamboo Red"
+   ],
+   "why": "forest green with a red centre and martini glasses.",
+   "fym": "letsbebesties.com/tipsy-cristmas-mahjong-mat",
+   "lowres": true,
+   "caption_note": "Holiday match",
+   "rack_notes": []
+  },
+  {
+   "order": 23,
+   "group": "picks",
+   "mat": "Toasty & Tipsy",
+   "brand": "Soirée All Day",
+   "retired_mat": false,
+   "holiday": true,
+   "partner": true,
+   "file": "mahjpit-merry-merry-mahjong-tiles-soir-e-all-day-toasty-and-tipsy-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mahjpit-merry-merry/adds/soir-e-all-day-toasty-tipsy.jpg",
+   "racks": [
+    "Bird & Bamboo Cherry Red",
+    "Bird & Bamboo Gold Metallic"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Evergreen",
+    "Bam Bird Boutique Walnut"
+   ],
+   "why": "forest green and blush with gold ornaments.",
+   "fym": "soireeallday.co/toasty-and-tipsy-mahjong-mat",
+   "lowres": true,
+   "caption_note": "Holiday match",
+   "rack_notes": []
+  },
+  {
+   "order": 24,
+   "group": "picks",
+   "mat": "Christmas Holly & Bows",
+   "brand": "Etsy",
+   "retired_mat": false,
+   "holiday": true,
+   "partner": false,
+   "file": "mahjpit-merry-merry-mahjong-tiles-etsy-christmas-holly-and-bows-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/mahjpit-merry-merry/adds/etsy-christmas-holly-bows.jpg",
+   "racks": [
+    "Bird & Bamboo Cherry Red",
+    "Bird & Bamboo Gold Metallic"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Red",
+    "Bird & Bamboo Evergreen"
+   ],
+   "why": "cream with red bows and holly.",
+   "fym": "www.etsy.com/listing/4576618613/christmas-mahjong-mat",
+   "lowres": true,
+   "caption_note": "Holiday match",
+   "rack_notes": []
+  },
+  {
+   "order": 25,
+   "group": "picks",
+   "mat": "Christmas Ribbon Rhapsody",
+   "brand": "Let's Be Besties",
+   "retired_mat": false,
+   "holiday": true,
+   "partner": true,
+   "file": "mahjpit-merry-merry-mahjong-tiles-lets-be-besties-christmas-ribbon-rhapsody-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mahjpit-merry-merry/adds/let-s-be-besties-christmas-ribbon-rhapsody.jpg",
+   "racks": [
+    "Bird & Bamboo Cherry Red",
+    "Bird & Bamboo Gold Metallic"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Red",
+    "Bird & Bamboo Evergreen"
+   ],
+   "why": "a gold tree on red with red and green ribbon stripes.",
+   "fym": "letsbebesties.com/christmas-ribbon-rhapsody",
+   "lowres": true,
+   "caption_note": "Holiday match",
    "rack_notes": []
   }
  ],
