@@ -842,9 +842,81 @@
    "url": "https://www.hiphipmahjong.com/products/too-savvy-for-school-mahjong-tiles",
    "source": "store",
    "source_kind": "store"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-01T13:45",
+   "date": "2026-12-02",
+   "day": "Wed 12/2",
+   "time": "public launch",
+   "brand": "Peace Love Mahjong",
+   "new": true,
+   "what": "New Brass Dice Dish, PLM Scorecards (with holiday designs) and embroidered trucker and baseball hats launch to the public Wed 12/2. Red with Green Dice, Holiday Rack Pets and the Emerald Carryall bag are back in stock.",
+   "tag": "accessory",
+   "buy": "https://peacelovemahjong.com/products/brass-dice-dish",
+   "url": "https://peacelovemahjong.com",
+   "source": "Peace Love Mahjong affiliate email Tue 12/1",
+   "source_kind": "email"
   }
  ],
  "just_dropped": [
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-01T13:50",
+   "date": "2026-12-01",
+   "day": "Tue 12/1",
+   "time": "LIVE now",
+   "brand": "Amahj",
+   "restock": true,
+   "what": "The Garden Stamped Mahjong Tile Set ($158) is back in stock.",
+   "tag": "tiles",
+   "buy": "https://amahjline.com/products/garden-stamped-acrylic-tile-set",
+   "url": "https://amahjline.com/products/garden-stamped-acrylic-tile-set",
+   "img": "https://cdn.shopify.com/s/files/1/0675/3805/9486/files/IMG-4903.png?v=1757937750",
+   "source": "store",
+   "source_kind": "store"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-01T13:25",
+   "date": "2026-12-01",
+   "day": "Tue 12/1",
+   "time": "LIVE now",
+   "brand": "Mahjong by SI",
+   "what": "New mats on their site: Abstract Gallery, Daydream Symphony, Daisy Dance, Monet Soiree, and 15 more.",
+   "tag": "mat",
+   "new": true,
+   "buy": "https://www.mahjongbysi.com/products/abstract-gallery-mahjong-mat",
+   "url": "https://www.mahjongbysi.com/products/abstract-gallery-mahjong-mat",
+   "img": "https://cdn.shopify.com/s/files/1/0688/5182/6771/files/download_9ce62f66-19bd-458b-b5b0-a67fd87b89bb.png?v=1796104626",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "brand_watch_autoadd (store read, no judgement step)",
+   "handles": [
+    "abstract-gallery-mahjong-mat",
+    "daydream-symphony-mahjong-mat",
+    "daisy-dance-mahjong-mat",
+    "monet-soiree-mahjong-mat",
+    "electric-meadow-mahjong-mat",
+    "neon-nectar-mahjong-mat",
+    "sorbet-bouquet-mahjong-mat",
+    "twilight-irises-mahjong-mat",
+    "tropic-tempo-mahjong-mat",
+    "wildflower-reverie-mahjong-mat",
+    "emerald-ridge-mahjong-mat",
+    "champ-de-lavande-mahjong-mat",
+    "marshland-melody-mahjong-mat",
+    "indigo-tides-mahjong-mat",
+    "the-path-to-you-mahjong-mat",
+    "colette-mahjong-mat",
+    "once-in-a-plum-moon-mahjong-mat",
+    "lucky-little-goat-mahjong-mat",
+    "year-of-the-golden-goat-mahjong-mat"
+   ]
+  },
   {
    "partner": true,
    "urgency": "NOW",
@@ -4322,7 +4394,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-01T09:25",
+ "updated": "2026-12-01T13:50",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",

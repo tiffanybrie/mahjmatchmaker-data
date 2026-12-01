@@ -1,7 +1,143 @@
 {
- "run_at": "2026-11-30T23:27:36.812209+00:00",
+ "run_at": "2026-12-01T18:32:24.243768+00:00",
  "days": 10,
  "instagram": [
+  {
+   "src": "instagram",
+   "brand": "Let's Mahj On",
+   "handle": "letsmahjon",
+   "partner": true,
+   "kind": "sale",
+   "kinds": [
+    "sale"
+   ],
+   "products": [
+    "tiles"
+   ],
+   "dates": [],
+   "posted": "2026-12-01",
+   "url": "https://www.instagram.com/p/DgaX28voT1-/",
+   "caption": "From bold and colorful to classic and chic, there's a little something for every Mahj maven in our lineup!\n\nSwipe through all 14 of our mahjong tile sets, find the one that has your name written all over it, and enjoy 20% OFF (with code HOLIDAY20) - don't miss it, our 20% off sale ends Friday!\n\nNow for the hard part… which one are you taking home? 👀",
+   "slides": 14,
+   "never_name": false,
+   "never_social": false
+  },
+  {
+   "src": "instagram",
+   "brand": "Noli June",
+   "handle": "nolijunemahjong",
+   "partner": true,
+   "kind": "sale",
+   "kinds": [
+    "sale"
+   ],
+   "products": [
+    "tiles",
+    "mat"
+   ],
+   "dates": [],
+   "posted": "2026-12-01",
+   "url": "https://www.instagram.com/reel/DgaZXKnhOOB/",
+   "caption": "My why 🤍\n\nComment TUESDAY and I’ll welcome you to the NOLI JUNE family with 10% off your first (or 10th mat). \n\nSo glad you’re here 🫶\n.\n.\n.\nmahjong community, mahjong friends, mahjong group, mahjong night, girls night in, mahjong ladies, weekly mahjong game, mahjong with friends, finding your people, female friendship, come as you are, heirloom mahjong, mahjong legacy, generational mahjong, grandm",
+   "slides": 0,
+   "never_name": false,
+   "never_social": false
+  },
+  {
+   "src": "instagram",
+   "brand": "Mah Jongg Maven",
+   "handle": "mahjonggmaven",
+   "partner": true,
+   "kind": "drop date",
+   "kinds": [
+    "drop date"
+   ],
+   "products": [],
+   "dates": [],
+   "posted": "2026-12-01",
+   "url": "https://www.instagram.com/p/DgaOPhwxd6s/",
+   "caption": "❋ 12 Days of Christmas Day 1 ❋🎄🎁✨☃️🎄🧣\n\nFor the 1st Day of Christmas, Mah Jongg Maven Gave to Me... The NEW Raspberry Sparkle Two Layer! ✨\n\nTo Enter This Giveaway.. ❋ Follow MahJonggMaven ❋ Like THIS post! ❋ Tag a Mahj Friend & Comment your fave Holiday emojis! 🎄🎁✨☃️🎄🧣\n\nOpens 9:45AM ❋ Winner Chosen at 10 PM! Winner announced via our Story the following morning, STAY TUNED! 🎁\n\n**Prizes will be shipp",
+   "slides": 0,
+   "never_name": false,
+   "never_social": false
+  },
+  {
+   "src": "instagram",
+   "brand": "Fait à Main",
+   "handle": "fait.a.main",
+   "partner": true,
+   "kind": "preorder",
+   "kinds": [
+    "preorder"
+   ],
+   "products": [
+    "mat"
+   ],
+   "dates": [],
+   "posted": "2026-12-01",
+   "url": "https://www.instagram.com/p/DgZS_I6mxB-/",
+   "caption": "ONE MAT • TWO TABLES  Reversible mahjong mat: Fleurs de Fête Double Face, now on preorder. Send this to your mahjong group! New to mahjong? Start with two ✨ it’s the most wonderful mat of the year 🤎",
+   "slides": 6,
+   "never_name": false,
+   "never_social": false
+  },
+  {
+   "src": "instagram",
+   "brand": "Rebecca Illustrated",
+   "handle": "rebecca.illustrated",
+   "partner": true,
+   "kind": "launch",
+   "kinds": [
+    "launch"
+   ],
+   "products": [],
+   "dates": [],
+   "posted": "2026-12-01",
+   "url": "https://www.instagram.com/reel/DgaVMWlRf63/",
+   "caption": "Even Santa wanted in on the magic. 🎅🏻🎀\nThank you to everyone who came to celebrate our Watercolor Suite last night. We had an absolute blast!\nThere’s something incredibly special about bringing our illustrated world to life and seeing how much you all enjoy being a part of it. Our Watercolor Suite at the Mills House is officially available to book. Come spend a night inside our ridiculously happy ",
+   "slides": 0,
+   "never_name": false,
+   "never_social": false
+  },
+  {
+   "src": "instagram",
+   "brand": "LoveShackFancy",
+   "handle": "loveshackfancy",
+   "partner": false,
+   "kind": "drop date",
+   "kinds": [
+    "drop date"
+   ],
+   "products": [],
+   "dates": [
+    "tomorrow"
+   ],
+   "posted": "2026-12-01",
+   "url": "https://www.instagram.com/p/DganN47lp4O/",
+   "caption": "IT’S TIME TO PLAN YOUR BUY💗 Get your wishlists ready & set your alarms… Our new Resort Collection drops tomorrow at 8AM EST👀💗✨",
+   "slides": 6,
+   "never_name": false,
+   "never_social": false
+  },
+  {
+   "src": "instagram",
+   "brand": "LoveShackFancy",
+   "handle": "loveshackfancy",
+   "partner": false,
+   "kind": "drop date",
+   "kinds": [
+    "drop date",
+    "launch"
+   ],
+   "products": [],
+   "dates": [],
+   "posted": "2026-12-01",
+   "url": "https://www.instagram.com/p/DgYpwtLFrV7/",
+   "caption": "On set: new collection launching 12.02.26 👀✨",
+   "slides": 13,
+   "never_name": false,
+   "never_social": false
+  },
   {
    "src": "instagram",
    "brand": "Bespoke Mahjong",
@@ -465,6 +601,271 @@
   },
   {
    "src": "instagram",
+   "brand": "Oh My Mahjong",
+   "handle": "ohmymahjong",
+   "partner": true,
+   "kind": "launch",
+   "kinds": [
+    "launch"
+   ],
+   "products": [
+    "tiles",
+    "mat"
+   ],
+   "dates": [
+    "today"
+   ],
+   "posted": "2026-11-30",
+   "url": "https://www.instagram.com/reel/DgXWygbSHuq/",
+   "caption": "A little escape for your mahjong table. Meet the Oasis Tiles and Starling Mat, launching today at 10 AM CT! shop both new arrivals at a discount with our Black Friday special!",
+   "slides": 0,
+   "never_name": false,
+   "never_social": false
+  },
+  {
+   "src": "instagram",
+   "brand": "Bespoke Mahjong",
+   "handle": "bespoke_mahjong",
+   "partner": true,
+   "kind": "sale",
+   "kinds": [
+    "sale"
+   ],
+   "products": [],
+   "dates": [],
+   "posted": "2026-11-30",
+   "url": "https://www.instagram.com/reel/DgXgytCxgJR/",
+   "caption": "ONE DAY ONLY Cyber Monday sale ends midnight tonight.",
+   "slides": 0,
+   "never_name": false,
+   "never_social": false
+  },
+  {
+   "src": "instagram",
+   "brand": "Anders Ruff",
+   "handle": "andersruffdesignco",
+   "partner": true,
+   "kind": "sale",
+   "kinds": [
+    "sale"
+   ],
+   "products": [
+    "mat"
+   ],
+   "dates": [],
+   "posted": "2026-11-30",
+   "url": "https://www.instagram.com/reel/DgX5CT-BFVt/",
+   "caption": "CYBER MONDAY: Buy One Solo Play Mahjong Mat, get one 50% off; comment SOLO for code.",
+   "slides": 0,
+   "never_name": false,
+   "never_social": false
+  },
+  {
+   "src": "instagram",
+   "brand": "Peace Love Mahjong",
+   "handle": "peacelovemahjong",
+   "partner": true,
+   "kind": "sale",
+   "kinds": [
+    "sale",
+    "launch"
+   ],
+   "products": [],
+   "dates": [],
+   "posted": "2026-11-30",
+   "url": "https://www.instagram.com/p/DgYATnezP6q/",
+   "caption": "Our CYBER SALE is live. Last day to grab PLM goodies on sale!",
+   "slides": 0,
+   "never_name": false,
+   "never_social": false
+  },
+  {
+   "src": "instagram",
+   "brand": "Mini Mahjer",
+   "handle": "minimahjer",
+   "partner": true,
+   "kind": "sale",
+   "kinds": [
+    "sale"
+   ],
+   "products": [],
+   "dates": [],
+   "posted": "2026-11-30",
+   "url": "https://www.instagram.com/reel/DgXdnAyhRZB/",
+   "caption": "Cyber Monday last day of biggest sale.",
+   "slides": 0,
+   "never_name": false,
+   "never_social": false
+  },
+  {
+   "src": "instagram",
+   "brand": "Virora Mahjong",
+   "handle": "viroramahjongofficial",
+   "partner": true,
+   "kind": "drop date",
+   "kinds": [
+    "drop date"
+   ],
+   "products": [],
+   "dates": [],
+   "posted": "2026-11-30",
+   "url": "https://www.instagram.com/p/DgWT7HdPeft/",
+   "caption": "GIVEAWAY WINNER 🎉\n\nCongratulations to vickicorson ! A beautiful Florielle Mahjong Set is yours!\n\nThank you to everyone who joined our Thanksgiving giveaway and made it so special.\n\nWe’ll contact the winner via DM from viroramahjongofficial. Please respond within 72 hours to claim your prize.\n\nStay tuned for more exciting surprises from Virora!\n\n #Virora #mahjong #americanmahjong #GiveawayWinners",
+   "slides": 0,
+   "never_name": false,
+   "never_social": false
+  },
+  {
+   "src": "instagram",
+   "brand": "Bam! Let's Mahjong",
+   "handle": "bamletsmahjong",
+   "partner": true,
+   "kind": "launch",
+   "kinds": [
+    "launch"
+   ],
+   "products": [
+    "tiles",
+    "mat",
+    "rack",
+    "travel",
+    "bag"
+   ],
+   "dates": [],
+   "posted": "2026-11-30",
+   "url": "https://www.instagram.com/p/DgX4y--ERko/",
+   "caption": "Mahjong looks good on the go!🌴🦩💕\n\nMeet our Palm Royale Travel Mahjong Set — a little Palm Beach glamour wherever life takes you!\n\nEach travel set comes complete with mahjong tiles, a mat, racks, shufflers, and our signature embroidered tile bag. Everything you need for your next girls’ getaway, beach vacation, or spontaneous mahjong date!\n\nAvailable in three fabulous colors:\n🍋 Lemon Drop\n🍊 Tangeri",
+   "slides": 8,
+   "never_name": false,
+   "never_social": false
+  },
+  {
+   "src": "instagram",
+   "brand": "Mahj & Vine",
+   "handle": "mahjandvine",
+   "partner": true,
+   "kind": "sale",
+   "kinds": [
+    "sale"
+   ],
+   "products": [
+    "mat"
+   ],
+   "dates": [],
+   "posted": "2026-11-30",
+   "url": "https://www.instagram.com/p/DgXWr8vlo4F/",
+   "caption": "A little Cyber Monday treat for our mahjong lovers! 🩷🀄️\n\nGive the gift of colorful game days this holiday season, or pick up that mat you've been eyeing!\n\n✨ Signature mahjong mats for $65\n✨ Complimentary shipping & returns\n✨ Original designs you won't find anywhere else\n\nShop the sale at mahjandvine.com!\n\n#MahjAndVine #CyberMonday #Mahjong #MahjongMats #AmericanMahjong #ShopSmall #MahjongGifts",
+   "slides": 0,
+   "never_name": false,
+   "never_social": false
+  },
+  {
+   "src": "instagram",
+   "brand": "Mac + Miller Mahjong",
+   "handle": "macmillermahjong",
+   "partner": true,
+   "kind": "sale",
+   "kinds": [
+    "sale"
+   ],
+   "products": [
+    "tiles",
+    "mat",
+    "bag",
+    "card"
+   ],
+   "dates": [
+    "November 30",
+    "today"
+   ],
+   "posted": "2026-11-30",
+   "url": "https://www.instagram.com/p/DgWrzWFH4cc/",
+   "caption": "✨ One last day of holiday magic! ✨\n\nCyber Monday is here, and this is your last chance to shop our holiday sale. Whether you’re wrapping up a gift for your favorite mahjong friend or finally treating yourself to the set you’ve been eyeing, today’s the day. 🎁\n\n🀄 Tile bundles\nMardi Gras $395 · Sweet Dreams $425 · Verdant Fortune $350\n\n🎄 For the holiday table\nChinoiserie Round Mat $68 · Year of the H",
+   "slides": 4,
+   "never_name": false,
+   "never_social": false
+  },
+  {
+   "src": "instagram",
+   "brand": "Let's Be Besties",
+   "handle": "letsbebestiesmahjong",
+   "partner": true,
+   "kind": "sale",
+   "kinds": [
+    "sale"
+   ],
+   "products": [
+    "mat"
+   ],
+   "dates": [
+    "December 2nd"
+   ],
+   "posted": "2026-11-30",
+   "url": "https://www.instagram.com/reel/DgXdkVhBC0S/",
+   "caption": "Just a little reminder, besties! 💌 Our Black Friday sale is still going strong!\n\nSnag your favorite mahjong mats for 20% OFF with code ONEMOREMAT through December 2nd.\n\nDon’t let your favorite slip away! Shop the link in our bio. 🀄💕",
+   "slides": 0,
+   "never_name": false,
+   "never_social": false
+  },
+  {
+   "src": "instagram",
+   "brand": "Mahjong by SI",
+   "handle": "mahjongbysi",
+   "partner": true,
+   "kind": "sale",
+   "kinds": [
+    "sale"
+   ],
+   "products": [
+    "mat",
+    "bag"
+   ],
+   "dates": [],
+   "posted": "2026-11-30",
+   "url": "https://www.instagram.com/p/DgXg_IumSLw/",
+   "caption": "One last chance to MAHJ & SAVE! Cyber Monday is here, and the final hours of our biggest sale of the season are ticking away!\n\nEnjoy 30% OFF all mahjong mats and cross those last few gifts off your holiday shopping list (or treat yourself to something special).Make your final move before the savings disappear!\n\n✨ Use code: BLACKFRIDAY30\n🛒 Shop at www.mahjongbysi.com\n⏰ Sale ends TONIGHT at 11:59 PM",
+   "slides": 0,
+   "never_name": false,
+   "never_social": false
+  },
+  {
+   "src": "instagram",
+   "brand": "The Mahjong House",
+   "handle": "themahjonghouse",
+   "partner": true,
+   "kind": "sale",
+   "kinds": [
+    "sale"
+   ],
+   "products": [],
+   "dates": [],
+   "posted": "2026-11-30",
+   "url": "https://www.instagram.com/p/DgXsVvrh4yV/",
+   "caption": "Thankful Sale Last Chance! \n30% off with code THANKS30\nSale ends soon—shop now at TheMahjongHouse.com\n\n#mahjong #themahjonghouse #mahjongsale #sale #thankful",
+   "slides": 0,
+   "never_name": false,
+   "never_social": false
+  },
+  {
+   "src": "instagram",
+   "brand": "Rebecca Illustrated",
+   "handle": "rebecca.illustrated",
+   "partner": true,
+   "kind": "sale",
+   "kinds": [
+    "sale"
+   ],
+   "products": [],
+   "dates": [],
+   "posted": "2026-11-30",
+   "url": "https://www.instagram.com/reel/DgYS-k5Pxd9/",
+   "caption": "Opened (2!!) little shops in Charleston and filled it with all the things I love to make. Come by and have a look, darling. I think you’ll find it absolutely fabulous. \n\nAnd if you’re shopping from afar, take 30% off online with code BLACKFRIDAY30 until 11:30 tonight. 😉",
+   "slides": 0,
+   "never_name": false,
+   "never_social": false
+  },
+  {
+   "src": "instagram",
    "brand": "My Fair Mahjong",
    "handle": "myfairmahjong",
    "partner": true,
@@ -693,6 +1094,131 @@
    "kinds": [
     "sale"
    ],
+   "products": [],
+   "dates": [
+    "Nov 30"
+   ],
+   "posted": "2026-11-29",
+   "url": "https://www.instagram.com/reel/DgVAU9PBQyA/",
+   "caption": "My Fair Holiday Sale 20% off sitewide code BFCM26 ends Nov 30.",
+   "slides": 0,
+   "never_name": false,
+   "never_social": false
+  },
+  {
+   "src": "instagram",
+   "brand": "Bird & Bamboo",
+   "handle": "bird_and_bamboo",
+   "partner": true,
+   "kind": "sale",
+   "kinds": [
+    "sale"
+   ],
+   "products": [
+    "tiles",
+    "rack"
+   ],
+   "dates": [
+    "11/29",
+    "11/30"
+   ],
+   "posted": "2026-11-29",
+   "url": "https://www.instagram.com/reel/DgT_iDQAOaj/",
+   "caption": "CYBER MONDAY EARLY ACCESS deals 11/29 8AM ET through 11/30 11:59PM ET: 19in racks 20% off, tile sets 20% off, Starter Kit $470.",
+   "slides": 0,
+   "never_name": false,
+   "never_social": false
+  },
+  {
+   "src": "instagram",
+   "brand": "Mahj Mood",
+   "handle": "mahj_mood",
+   "partner": true,
+   "kind": "launch",
+   "kinds": [
+    "launch"
+   ],
+   "products": [
+    "rack"
+   ],
+   "dates": [
+    "12/3"
+   ],
+   "posted": "2026-11-29",
+   "url": "https://www.instagram.com/p/DgViMdKxq84/",
+   "caption": "NEW transparent racks Plum, Pink, Blue. Dropping Thursday 12/3 at 10AM CST! In stock and ready to ship!",
+   "slides": 0,
+   "never_name": false,
+   "never_social": false
+  },
+  {
+   "src": "instagram",
+   "brand": "Let's Mahj On",
+   "handle": "letsmahjon",
+   "partner": true,
+   "kind": "sale",
+   "kinds": [
+    "sale"
+   ],
+   "products": [
+    "tiles"
+   ],
+   "dates": [],
+   "posted": "2026-11-29",
+   "url": "https://www.instagram.com/reel/DgVR0JrAz2H/",
+   "caption": "It's time to add the festive sparkle to your holiday game nights, because deck the halls applies to game nights too 😍\n\nOur newest mahjong tile set, Let's Be Merry, is here and we can't wait for you to get yours!\n\nPS... use code HOLIDAY 20 for 20% off - hurry hurry before it's over (and don't gatekeep - send to your mahj besties!)",
+   "slides": 0,
+   "never_name": false,
+   "never_social": false
+  },
+  {
+   "src": "instagram",
+   "brand": "Averill",
+   "handle": "averillmahjong",
+   "partner": true,
+   "kind": "sale",
+   "kinds": [
+    "sale"
+   ],
+   "products": [],
+   "dates": [
+    "Dec 1",
+    "Nov 30"
+   ],
+   "posted": "2026-11-29",
+   "url": "https://www.instagram.com/p/DgUhj7Bm3Vx/",
+   "caption": "Somewhere on Main Street, the band is warming up. 🎄\nA Christmas Parade on Main Street brings the hometown parade to your table: drummers on the Jokers, a Ferris wheel over the shops, fireworks on the dots, and hot cocoa on every crak. Pearl back with a red bow, plus a pouch and tiny Christmas trinkets for each hand's winner. ⛄\nEarly Bird: $189.99 through Nov 30 ($229.99 from Dec 1)\nCode AVERILLMAH",
+   "slides": 3,
+   "never_name": false,
+   "never_social": false
+  },
+  {
+   "src": "instagram",
+   "brand": "The Mahjong House",
+   "handle": "themahjonghouse",
+   "partner": true,
+   "kind": "sale",
+   "kinds": [
+    "sale"
+   ],
+   "products": [],
+   "dates": [],
+   "posted": "2026-11-29",
+   "url": "https://www.instagram.com/p/DgVxLuIhv5J/",
+   "caption": "Not much time left to save 30% site-wide with the code THANKS30 🀄️💕 Our way of saying thanks for giving us a place at your table! \n\n#mahjong #themahjonghouse #mahjongsale",
+   "slides": 0,
+   "never_name": false,
+   "never_social": false
+  },
+  {
+   "src": "instagram",
+   "brand": "My Fair Mahjong",
+   "handle": "myfairmahjong",
+   "partner": true,
+   "kind": "sale",
+   "kinds": [
+    "sale"
+   ],
    "products": [
     "tiles"
    ],
@@ -765,6 +1291,89 @@
    "posted": "2026-11-28",
    "url": "https://www.instagram.com/reel/DgSlcP8RFAD/",
    "caption": "The countdown is on! Our Black Friday Sale ends Monday, November 30, at 11:59 PM! Enjoy 15% OFF STOREWIDE and grab your favorite Bam! Let's Mahjong goodies before the sale ends. Happy shopping! #BamLetsMahjong #BlackFriday #Mahjong #MahjongTiles",
+   "slides": 0,
+   "never_name": false,
+   "never_social": false
+  },
+  {
+   "src": "instagram",
+   "brand": "My Fair Mahjong",
+   "handle": "myfairmahjong",
+   "partner": true,
+   "kind": "sale",
+   "kinds": [
+    "sale"
+   ],
+   "products": [],
+   "dates": [
+    "Nov 30"
+   ],
+   "posted": "2026-11-28",
+   "url": "https://www.instagram.com/reel/DgSoYJphwar/",
+   "caption": "Small Business Saturday behind the scenes; 20% off through Nov 30.",
+   "slides": 0,
+   "never_name": false,
+   "never_social": false
+  },
+  {
+   "src": "instagram",
+   "brand": "Mahj Mood",
+   "handle": "mahj_mood",
+   "partner": true,
+   "kind": "sale",
+   "kinds": [
+    "sale"
+   ],
+   "products": [
+    "mat"
+   ],
+   "dates": [
+    "1/2",
+    "tomorrow"
+   ],
+   "posted": "2026-11-28",
+   "url": "https://www.instagram.com/p/DgTSibmMyyp/",
+   "caption": "MAT BOGO 1/2 OFF sale again tomorrow.",
+   "slides": 0,
+   "never_name": false,
+   "never_social": false
+  },
+  {
+   "src": "instagram",
+   "brand": "Bam! Let's Mahjong",
+   "handle": "bamletsmahjong",
+   "partner": true,
+   "kind": "sale",
+   "kinds": [
+    "sale"
+   ],
+   "products": [],
+   "dates": [
+    "November 30"
+   ],
+   "posted": "2026-11-28",
+   "url": "https://www.instagram.com/reel/DgSlcP8RFAD/",
+   "caption": "The countdown is on! Our Black Friday Sale ends Monday, November 30, at 11:59 PM! Enjoy 15% OFF STOREWIDE and grab your favorite Bam! Let’s Mahjong® goodies before the sale ends. Happy shopping! 🀄�\n\n#BamLetsMahjong #BlackFriday #Mahjong #MahjongTiles #Mahj",
+   "slides": 0,
+   "never_name": false,
+   "never_social": false
+  },
+  {
+   "src": "instagram",
+   "brand": "Piper Chase Studios",
+   "handle": "piperchasestudios",
+   "partner": false,
+   "kind": "sale",
+   "kinds": [
+    "sale"
+   ],
+   "products": [
+    "mat"
+   ],
+   "dates": [],
+   "posted": "2026-11-28",
+   "url": "https://www.instagram.com/p/DgSyR20ou_P/",
+   "caption": "The Black Friday fun isn’t over yet! 🛍️🀄\n\nAll mahjong mats are just $43 + FREE, fast shipping! Treat yourself or surprise your favorite mahjong bestie. Grab yours before the sale ends! 💕\n\nShop the link in bio!\n\n#mahjong #mahjongg #mahjonggifts #mahjongparty #americanmahjong",
    "slides": 0,
    "never_name": false,
    "never_social": false
@@ -1202,6 +1811,307 @@
   },
   {
    "src": "instagram",
+   "brand": "Oh My Mahjong",
+   "handle": "ohmymahjong",
+   "partner": true,
+   "kind": "launch",
+   "kinds": [
+    "launch"
+   ],
+   "products": [],
+   "dates": [],
+   "posted": "2026-11-27",
+   "url": "https://www.instagram.com/reel/DgRIfaDSca0/",
+   "caption": "Introducing Play Mahjong by OMM app, Apple App Store.",
+   "slides": 0,
+   "never_name": false,
+   "never_social": false
+  },
+  {
+   "src": "instagram",
+   "brand": "My Fair Mahjong",
+   "handle": "myfairmahjong",
+   "partner": true,
+   "kind": "sale",
+   "kinds": [
+    "sale"
+   ],
+   "products": [],
+   "dates": [
+    "Nov 27"
+   ],
+   "posted": "2026-11-27",
+   "url": "https://www.instagram.com/reel/DgP-ZnyBfTl/",
+   "caption": "Black Friday 20% off sitewide BFCM26 Nov 27-30.",
+   "slides": 0,
+   "never_name": false,
+   "never_social": false
+  },
+  {
+   "src": "instagram",
+   "brand": "Anders Ruff",
+   "handle": "andersruffdesignco",
+   "partner": true,
+   "kind": "sale",
+   "kinds": [
+    "sale"
+   ],
+   "products": [
+    "mat"
+   ],
+   "dates": [],
+   "posted": "2026-11-27",
+   "url": "https://www.instagram.com/reel/DgOqjsDpQkY/",
+   "caption": "BLACK FRIDAY DEAL #1: 30% off ALL Christmas mats, comment HOHOHO for code.",
+   "slides": 0,
+   "never_name": false,
+   "never_social": false
+  },
+  {
+   "src": "instagram",
+   "brand": "Mini Mahjer",
+   "handle": "minimahjer",
+   "partner": true,
+   "kind": "sale",
+   "kinds": [
+    "sale"
+   ],
+   "products": [],
+   "dates": [],
+   "posted": "2026-11-27",
+   "url": "https://www.instagram.com/reel/DgPvOJlBXuJ/",
+   "caption": "Black Friday 25% off site-wide through Cyber Monday.",
+   "slides": 0,
+   "never_name": false,
+   "never_social": false
+  },
+  {
+   "src": "instagram",
+   "brand": "Charleston Mahjong Club",
+   "handle": "charlestonmahjongclub",
+   "partner": true,
+   "kind": "preorder",
+   "kinds": [
+    "preorder"
+   ],
+   "products": [
+    "travel"
+   ],
+   "dates": [],
+   "posted": "2026-11-27",
+   "url": "https://www.instagram.com/p/DgPuxErxT1i/",
+   "caption": "MAHJ ON THE MOUNTAIN Pre-orders for Apres Ski Travel Bundles OPEN. Ships in a couple of weeks after kitting.",
+   "slides": 0,
+   "never_name": false,
+   "never_social": false
+  },
+  {
+   "src": "instagram",
+   "brand": "Charleston Mahjong Club",
+   "handle": "charlestonmahjongclub",
+   "partner": true,
+   "kind": "sale",
+   "kinds": [
+    "sale"
+   ],
+   "products": [],
+   "dates": [],
+   "posted": "2026-11-27",
+   "url": "https://www.instagram.com/p/DgPtmLgx-Ve/",
+   "caption": "Biggest sale of the year code BLACKFRIDAY through Cyber Monday.",
+   "slides": 0,
+   "never_name": false,
+   "never_social": false
+  },
+  {
+   "src": "instagram",
+   "brand": "Middle & Main Mahjong",
+   "handle": "middleandmainmahjong",
+   "partner": true,
+   "kind": "sale",
+   "kinds": [
+    "sale"
+   ],
+   "products": [],
+   "dates": [],
+   "posted": "2026-11-27",
+   "url": "https://www.instagram.com/p/DgOzk_Nh4sC/",
+   "caption": "Code BLACKFRIDAY2026 is available at checkout now through the weekend for 15% off site-wide! {Some exclusions will apply as noted.}\n\nOur website & store info are linked in bio above. \n\n#mahjongdiscountcode #mahjongblackfridaysale #mahjongdiscount #mahjongsale #blackfriday",
+   "slides": 0,
+   "never_name": false,
+   "never_social": false
+  },
+  {
+   "src": "instagram",
+   "brand": "Amanda Toppe",
+   "handle": "amandatoppeliving",
+   "partner": true,
+   "kind": "launch",
+   "kinds": [
+    "launch"
+   ],
+   "products": [],
+   "dates": [],
+   "posted": "2026-11-27",
+   "url": "https://www.instagram.com/p/DgQcW5EGdnc/",
+   "caption": "I am SO excited to introduce my newest acrylic block: SHALOM! For those who don’t know, Shalom is the Hebrew word for PEACE 🕊️\n\nThis is a design you’ve been asking me for, and I couldn’t be happier with how it turned out. I love how the colorful artwork brings a little pop of color and personality to any shelf, tabletop, or vignette. Mine is sitting in my foyer to welcome guests into my home 💕\n\nA ",
+   "slides": 5,
+   "never_name": false,
+   "never_social": false
+  },
+  {
+   "src": "instagram",
+   "brand": "Amanda Toppe",
+   "handle": "amandatoppeliving",
+   "partner": true,
+   "kind": "sale",
+   "kinds": [
+    "sale"
+   ],
+   "products": [
+    "mat"
+   ],
+   "dates": [
+    "November 30th"
+   ],
+   "posted": "2026-11-27",
+   "url": "https://www.instagram.com/p/DgQRMMdlTn8/",
+   "caption": "Thank you to those who participated! The giveaway is now closed. The winner is: mvpthrilla 🙌🏻\n\n🎉 SURPRISE GIVEAWAY! 🎉\n\nHelp me spread the word about my Black Friday Sale, and you could WIN TWO MAHJONG MATS! One Lila full-size mahjong mat PLUS one full-size mat of your choice! 💗\n\nHOW TO ENTER:\n\n1. Follow amandatoppeliving\n2. Like AND save this post.\n3. Tag at least 3 friends who are new to mahjong ",
+   "slides": 2,
+   "never_name": false,
+   "never_social": false
+  },
+  {
+   "src": "instagram",
+   "brand": "Mahj Squad",
+   "handle": "mahj_squad",
+   "partner": true,
+   "kind": "sale",
+   "kinds": [
+    "sale"
+   ],
+   "products": [
+    "tiles"
+   ],
+   "dates": [
+    "Today"
+   ],
+   "posted": "2026-11-27",
+   "url": "https://www.instagram.com/reel/DgQRWUlBJaq/",
+   "caption": "Our biggest sale of the year is here 🖤🀄\nDM me MAHJ FRIDAY for a secret discount code, good on everything, even the new mint nutcracker tiles 🎄\n⏰ Today only, ends at midnight!\n#mahjong #mahjongtiles #mahjongmat #americanmahjong #mahjsquad blackfriday blackfridaysale mahjongset giftideas holidaygifts",
+   "slides": 0,
+   "never_name": false,
+   "never_social": false
+  },
+  {
+   "src": "instagram",
+   "brand": "Let's Mahj On",
+   "handle": "letsmahjon",
+   "partner": true,
+   "kind": "sale",
+   "kinds": [
+    "sale"
+   ],
+   "products": [
+    "tiles",
+    "mat"
+   ],
+   "dates": [],
+   "posted": "2026-11-27",
+   "url": "https://www.instagram.com/reel/DgP43gel3eB/",
+   "caption": "In case you missed it, our Black Friday holiday sale is HERE! Save 20% on all the mahjong tile sets, mats, tablecloths, and mahjong accessories that have been living in your head rent free 🥳\n\nUse code HOLIDAY20 at checkout and treat your table (and yourself) to a glow up!",
+   "slides": 0,
+   "never_name": false,
+   "never_social": false
+  },
+  {
+   "src": "instagram",
+   "brand": "Bougie Mahjong",
+   "handle": "bougiemahjong",
+   "partner": false,
+   "kind": "sale",
+   "kinds": [
+    "sale",
+    "launch"
+   ],
+   "products": [
+    "tiles",
+    "mat",
+    "rack",
+    "bag"
+   ],
+   "dates": [
+    "December 1"
+   ],
+   "posted": "2026-11-27",
+   "url": "https://www.instagram.com/p/DgPVghInePR/",
+   "caption": "🖤 BLACK FRIDAY IS HERE - AND THE SALE IS LIVE.\n\nEverything in the shop is 25% off - mats, rack totes, tile bags, matching sets, all of it. Discount applies automatically at checkout. No code needed.\n\nBlack Friday is here, and your Tuesday group deserves it. Whether you're shopping for yourself, the hostess, or the friend who already has everything - this is the moment. Sale runs through Cyber Mond",
+   "slides": 0,
+   "never_name": false,
+   "never_social": false
+  },
+  {
+   "src": "instagram",
+   "brand": "Mahj Pit",
+   "handle": "mahjpit.co",
+   "partner": true,
+   "kind": "sale",
+   "kinds": [
+    "sale"
+   ],
+   "products": [],
+   "dates": [
+    "11/29"
+   ],
+   "posted": "2026-11-27",
+   "url": "https://www.instagram.com/reel/DgQBL-oPkFE/",
+   "caption": "Black Friday starts now mahjpit.co. 20% off with code Use code:Blackfriyay2026 // Valid on in-stock items only. Good until 11/29 at 9:30 am CST.",
+   "slides": 0,
+   "never_name": false,
+   "never_social": false
+  },
+  {
+   "src": "instagram",
+   "brand": "Mah Jongg Maven",
+   "handle": "mahjonggmaven",
+   "partner": true,
+   "kind": "sale",
+   "kinds": [
+    "sale"
+   ],
+   "products": [
+    "tiles"
+   ],
+   "dates": [],
+   "posted": "2026-11-27",
+   "url": "https://www.instagram.com/reel/DgQMU4Lsec8/",
+   "caption": "🎄❤️🎁✨ A little something we believe in at Mah Jongg Maven…\nFAIR PRICING. ALL YEAR LONG.\nWhile big Black Friday discounts are popping up everywhere, we like to do things a little differently! 🎅🏼\nWe work hard to keep our prices fair and accessible every single day, rather than building in big markups just to offer deep holiday discounts.\nOur beautiful tiles are engraved and hand-painted (NEVER print",
+   "slides": 0,
+   "never_name": false,
+   "never_social": false
+  },
+  {
+   "src": "instagram",
+   "brand": "The Mahjong House",
+   "handle": "themahjonghouse",
+   "partner": true,
+   "kind": "sale",
+   "kinds": [
+    "sale"
+   ],
+   "products": [],
+   "dates": [
+    "11/30"
+   ],
+   "posted": "2026-11-27",
+   "url": "https://www.instagram.com/p/DgLL4YAhiNI/",
+   "caption": "The Thankful Sale: 30% off site-wide* with the code THANKS30 ❤️\n\n*While supplies last. Some exclusions apply. Code cannot be combined with other offers or discounts. All sale purchases are final sale and will ship on or after 11/30. \n\n#mahjong #themahjonghouse #sale #thankful",
+   "slides": 0,
+   "never_name": false,
+   "never_social": false
+  },
+  {
+   "src": "instagram",
    "brand": "Bird & Bamboo",
    "handle": "bird_and_bamboo",
    "partner": true,
@@ -1377,6 +2287,111 @@
    "posted": "2026-11-26",
    "url": "https://www.instagram.com/reel/DgL-J5Bhj30/",
    "caption": "Transparent lucite racks just had a small restock! Get these crystal clear beauties before they're gone again! #mahjong #mahjongtable #mahjongstyle #mahjongracks #mahjongset",
+   "slides": 0,
+   "never_name": false,
+   "never_social": false
+  },
+  {
+   "src": "instagram",
+   "brand": "Bam Bird Boutique",
+   "handle": "bambirdboutique",
+   "partner": true,
+   "kind": "preorder",
+   "kinds": [
+    "preorder"
+   ],
+   "products": [],
+   "dates": [
+    "Dec 10",
+    "TOMORROW"
+   ],
+   "posted": "2026-11-26",
+   "url": "https://www.instagram.com/p/DgLyty-H8jN/",
+   "caption": "Indigo Deco TOMORROW 10AM CT, short preorder ships Dec 10-15.",
+   "slides": 3,
+   "never_name": false,
+   "never_social": false
+  },
+  {
+   "src": "instagram",
+   "brand": "Bird & Bamboo",
+   "handle": "bird_and_bamboo",
+   "partner": true,
+   "kind": "sale",
+   "kinds": [
+    "sale"
+   ],
+   "products": [],
+   "dates": [
+    "11/27"
+   ],
+   "posted": "2026-11-26",
+   "url": "https://www.instagram.com/reel/DgL52NYR3fC/",
+   "caption": "Black Friday 20% off sitewide code BF20 Fri 11/27 only.",
+   "slides": 0,
+   "never_name": false,
+   "never_social": false
+  },
+  {
+   "src": "instagram",
+   "brand": "Virora Mahjong",
+   "handle": "viroramahjongofficial",
+   "partner": true,
+   "kind": "sale",
+   "kinds": [
+    "sale"
+   ],
+   "products": [],
+   "dates": [],
+   "posted": "2026-11-26",
+   "url": "https://www.instagram.com/p/DgL3-3cN6Mw/",
+   "caption": "Florielle & Lilacée -Yellow | 20% OFF — Now Live!\n\nFloral elegance meets a cheerful touch of color.\n\nTwo special additions to our Black Friday & Cyber Monday celebration.\n\nIf either of these sets has been on your wishlist, now is the perfect time to make it yours.\n\n #Virora #mahjong #americanmahjong #blackfriday #mahjongset",
+   "slides": 4,
+   "never_name": false,
+   "never_social": false
+  },
+  {
+   "src": "instagram",
+   "brand": "Let's Be Besties",
+   "handle": "letsbebestiesmahjong",
+   "partner": true,
+   "kind": "sale",
+   "kinds": [
+    "sale"
+   ],
+   "products": [
+    "mat"
+   ],
+   "dates": [
+    "December 2nd",
+    "November 27th",
+    "TOMORROW",
+    "Today",
+    "tomorrow"
+   ],
+   "posted": "2026-11-26",
+   "url": "https://www.instagram.com/p/DgNdVdQRgOw/",
+   "caption": "Happy Thanksgiving, Besties! 🦃🤎 Today, we’re especially thankful for this wonderful mahjong community, the friendships made around the table, and your continued support of our small business!\n\nAnd as a little thank-you, we’re kicking off our Black Friday sale TOMORROW!\n\n✨ 20% OFF ALL MAHJONG MATS\n✨ November 27th – December 2nd\n✨ Use code ONEMOREMAT at checkout\n\nEnjoy your Thanksgiving, spend time ",
+   "slides": 0,
+   "never_name": false,
+   "never_social": false
+  },
+  {
+   "src": "instagram",
+   "brand": "Piper Chase Studios",
+   "handle": "piperchasestudios",
+   "partner": false,
+   "kind": "sale",
+   "kinds": [
+    "sale"
+   ],
+   "products": [
+    "mat"
+   ],
+   "dates": [],
+   "posted": "2026-11-26",
+   "url": "https://www.instagram.com/p/DgNH-N3xqvN/",
+   "caption": "We’re celebrating Black Friday with a blowout sale—all of our mahjong mats are just $43 + FREE shipping now through Sunday. Grab one for your own table or for your favorite mahjong partner before they’re gone!\nTap the link in bio to shop!\n#mahjong #mahj #mahjonggifts #mahjongmats #mahjongparty",
    "slides": 0,
    "never_name": false,
    "never_social": false
@@ -1639,6 +2654,67 @@
    "posted": "2026-11-25",
    "url": "https://www.instagram.com/p/DgLXNYqmvrP/",
    "caption": "Okay y'all, it's time for a What Would You Pass Wednesday with our newest mahjong tile set, Let's Stir Things Up (and don't forget to use HOLIDAY20 for 20% off all your mahjong wish list items)! What are you passing in the Charleston?",
+   "slides": 0,
+   "never_name": false,
+   "never_social": false
+  },
+  {
+   "src": "instagram",
+   "brand": "Miss Mahjong",
+   "handle": "missmahjongofficial",
+   "partner": true,
+   "kind": "sale",
+   "kinds": [
+    "sale"
+   ],
+   "products": [],
+   "dates": [],
+   "posted": "2026-11-25",
+   "url": "https://www.instagram.com/reel/DgLQk9hOePP/",
+   "caption": "The wall breaks Black Friday. Site-wide sale, store credit cash back deal, limited quantity bundles drop at 10am CT.",
+   "slides": 0,
+   "never_name": false,
+   "never_social": false
+  },
+  {
+   "src": "instagram",
+   "brand": "YOLO Mahjong",
+   "handle": "yolomahjong",
+   "partner": true,
+   "kind": "launch",
+   "kinds": [
+    "launch"
+   ],
+   "products": [
+    "tiles",
+    "rack"
+   ],
+   "dates": [],
+   "posted": "2026-11-25",
+   "url": "https://www.instagram.com/p/DgJjO9zDZaK/",
+   "caption": "🌟 🌟 🌟 🌟 🌟 5 star review from Beau: \n\nWe absolutely love our Journey to the West mahjong tiles!  We couldn’t wait to receive our tiles and the finished product exceeded our expectations.  The quality of the tiles is outstanding and they are gorgeous to look at when playing.  The tiles fit perfectly on the tortoise shell racks from YOLO Mahjong and feel substantial when handling them.  The tiles als",
+   "slides": 0,
+   "never_name": false,
+   "never_social": false
+  },
+  {
+   "src": "instagram",
+   "brand": "Noli June",
+   "handle": "nolijunemahjong",
+   "partner": true,
+   "kind": "sale",
+   "kinds": [
+    "sale"
+   ],
+   "products": [
+    "mat"
+   ],
+   "dates": [
+    "Nov 30"
+   ],
+   "posted": "2026-11-25",
+   "url": "https://www.instagram.com/reel/DgLq6Ayv08e/",
+   "caption": "oops 🤷‍♀️🀄 BLACK FRIDAY: grab the girls and save up to $376 🖤 now thru Nov 30. Comment FRIDAY for the link 🔗\n\nTable: Our Sue Adores a Scallop Mahjong Table, NOW TAKING ORDERS, SHIPPING NATIONWIDE 🤍 Comment TABLE for the link\n\nGifts for every mahjong player on your list 🔗 NOLIJUNE.COM\n\n🖤🀄🥂✨\n.\n.\n.\nmahjong black friday, black friday mahjong sale, black friday haul, mahjong gifts, gifts for mahjong pl",
    "slides": 0,
    "never_name": false,
    "never_social": false
@@ -2189,6 +3265,104 @@
    "posted": "2026-11-24",
    "url": "https://www.instagram.com/p/DgIcQUrITBn/",
    "caption": "THANKSGIVING GIVEAWAY. This Thanksgiving, we want to take a moment to thank our wonderful Mahjong community... giving away one of our butterfly-inspired Mahjong sets - Florielle! 1 Florielle Mahjong Set. HOW TO ENTER: 1. Follow viroramahjongofficial 2. Like this post 3. Tag the friends you'd love to play Mahjong with in the comments! Giveaway Period: November 24-27, 2026 (PST). A Special Thanksgiv",
+   "slides": 0,
+   "never_name": false,
+   "never_social": false
+  },
+  {
+   "src": "instagram",
+   "brand": "Bespoke Mahjong",
+   "handle": "bespoke_mahjong",
+   "partner": true,
+   "kind": "collab",
+   "kinds": [
+    "collab"
+   ],
+   "products": [],
+   "dates": [],
+   "posted": "2026-11-24",
+   "url": "https://www.instagram.com/p/DgIKRTnxwMN/",
+   "caption": "Grateful Dead x Bespoke giveaway.",
+   "slides": 0,
+   "never_name": false,
+   "never_social": false
+  },
+  {
+   "src": "instagram",
+   "brand": "Peace Love Mahjong",
+   "handle": "peacelovemahjong",
+   "partner": true,
+   "kind": "sale",
+   "kinds": [
+    "sale"
+   ],
+   "products": [],
+   "dates": [],
+   "posted": "2026-11-24",
+   "url": "https://www.instagram.com/p/DgIsm0_zoam/",
+   "caption": "Buy More Save More SALE LIVE; free shipping.",
+   "slides": 0,
+   "never_name": false,
+   "never_social": false
+  },
+  {
+   "src": "instagram",
+   "brand": "Peace Love Mahjong",
+   "handle": "peacelovemahjong",
+   "partner": true,
+   "kind": "sale",
+   "kinds": [
+    "sale"
+   ],
+   "products": [],
+   "dates": [
+    "11/24",
+    "11/29"
+   ],
+   "posted": "2026-11-24",
+   "url": "https://www.instagram.com/reel/DgGosTVTnA6/",
+   "caption": "BF Buy More Save More sale live 11/24 6AM CST through 11/29.",
+   "slides": 0,
+   "never_name": false,
+   "never_social": false
+  },
+  {
+   "src": "instagram",
+   "brand": "Virora Mahjong",
+   "handle": "viroramahjongofficial",
+   "partner": true,
+   "kind": "sale",
+   "kinds": [
+    "sale"
+   ],
+   "products": [],
+   "dates": [
+    "November 24",
+    "November 25"
+   ],
+   "posted": "2026-11-24",
+   "url": "https://www.instagram.com/p/DgIcQUrITBn/",
+   "caption": "The giveaway has officially ended!\n\nTHANKSGIVING GIVEAWAY 🍂\nThis Thanksgiving, we want to take a moment to thank our wonderful Mahjong community for all your love and support.\n\nAs a little thank-you from Virora, we’re giving away one of our butterfly-inspired Mahjong sets — Florielle!\n\n🎁 One lucky winner will receive:\n1 Florielle Mahjong Set\n\nHOW TO ENTER:\n1. Follow viroramahjongofficial\n2. Like t",
+   "slides": 0,
+   "never_name": false,
+   "never_social": false
+  },
+  {
+   "src": "instagram",
+   "brand": "Mahj Tile Haus",
+   "handle": "mahjtilehaus",
+   "partner": false,
+   "kind": "launch",
+   "kinds": [
+    "launch"
+   ],
+   "products": [
+    "tiles"
+   ],
+   "dates": [],
+   "posted": "2026-11-24",
+   "url": "https://www.instagram.com/reel/DgIjFt0R_TC/",
+   "caption": "Introducing Mahj Tile Haus × Rosemary Beach®, a collection inspired by a town unlike any other.\n\nFrom its enchanting, tree-lined boardwalks and iconic architecture to its charming little post office and the quiet beauty of coastal living, every detail is an ode to the places and moments so many hold close to their hearts.\n\nThoughtfully designed to capture the timeless charm of Rosemary Beach®, thi",
    "slides": 0,
    "never_name": false,
    "never_social": false
@@ -3317,6 +4491,106 @@
   },
   {
    "src": "instagram",
+   "brand": "Bird & Bamboo",
+   "handle": "bird_and_bamboo",
+   "partner": true,
+   "kind": "sale",
+   "kinds": [
+    "sale"
+   ],
+   "products": [],
+   "dates": [],
+   "posted": "2026-11-23",
+   "url": "https://www.instagram.com/p/DgF_3Rsxfgh/",
+   "caption": "We WILL be having a Black Friday sale.",
+   "slides": 0,
+   "never_name": false,
+   "never_social": false
+  },
+  {
+   "src": "instagram",
+   "brand": "Charleston Mahjong Club",
+   "handle": "charlestonmahjongclub",
+   "partner": true,
+   "kind": "sale",
+   "kinds": [
+    "sale"
+   ],
+   "products": [],
+   "dates": [],
+   "posted": "2026-11-23",
+   "url": "https://www.instagram.com/p/DgFzXhXREUY/",
+   "caption": "Biggest sale of the year BLACKFRIDAY code.",
+   "slides": 0,
+   "never_name": false,
+   "never_social": false
+  },
+  {
+   "src": "instagram",
+   "brand": "Mahj Tile Haus",
+   "handle": "mahjtilehaus",
+   "partner": false,
+   "kind": "drop date",
+   "kinds": [
+    "drop date"
+   ],
+   "products": [
+    "tiles"
+   ],
+   "dates": [
+    "tomorrow"
+   ],
+   "posted": "2026-11-23",
+   "url": "https://www.instagram.com/reel/DgGR4R0JqQ2/",
+   "caption": "A little nostalgia. A little holiday magic. ✨\n\nInspired by the beauty of cherished traditions and the joy of gathering, our Coral & Coast and Rosemary Beach® Holiday Supplement Tiles bring a festive touch to every game.\n\nAnd making its highly anticipated return… the beloved Aqua Pearl tile back you’ve all been waiting for!\n\nFor the memories we hold dear, the moments we share, and the traditions we",
+   "slides": 0,
+   "never_name": false,
+   "never_social": false
+  },
+  {
+   "src": "instagram",
+   "brand": "The Royal Mahjong Society",
+   "handle": "theroyalmahjongsociety",
+   "partner": true,
+   "kind": "sale",
+   "kinds": [
+    "sale",
+    "launch"
+   ],
+   "products": [],
+   "dates": [],
+   "posted": "2026-11-23",
+   "url": "https://www.instagram.com/reel/DgF9m3zTezz/",
+   "caption": "In stock and ready to ship! Take advantage of our BFCM sale with code: ROYAL20 for 20% off! 👑 Which set is your favorite?",
+   "slides": 0,
+   "never_name": false,
+   "never_social": false
+  },
+  {
+   "src": "instagram",
+   "brand": "Bougie Mahjong",
+   "handle": "bougiemahjong",
+   "partner": false,
+   "kind": "sale",
+   "kinds": [
+    "sale"
+   ],
+   "products": [
+    "tiles",
+    "mat",
+    "rack",
+    "bag"
+   ],
+   "dates": [],
+   "posted": "2026-11-23",
+   "url": "https://www.instagram.com/p/DgE9fSBHcyg/",
+   "caption": "🛍️ THE BLACK FRIDAY EDIT IS HERE.\n\nShe's been eyeing that mat. She's been thinking about that tile bag. She's been adding things to her cart and telling herself \"maybe later.\" Later is now.\n\n25% off everything in the shop - no code needed, discount applies automatically at checkout.\n\n🎁 Mahjong mats in every design she loves\n🎁 Rack totes for carrying her set in style\n🎁 Tile bags, accessory pouches,",
+   "slides": 0,
+   "never_name": false,
+   "never_social": false
+  },
+  {
+   "src": "instagram",
    "brand": "Mac + Miller Mahjong",
    "handle": "macmillermahjong",
    "partner": true,
@@ -3840,6 +5114,27 @@
   },
   {
    "src": "instagram",
+   "brand": "Mahj Tile Haus",
+   "handle": "mahjtilehaus",
+   "partner": false,
+   "kind": "launch",
+   "kinds": [
+    "launch",
+    "collab"
+   ],
+   "products": [
+    "tiles"
+   ],
+   "dates": [],
+   "posted": "2026-11-22",
+   "url": "https://www.instagram.com/reel/DgDedDrJXuF/",
+   "caption": "There’s something especially magical about Christmas in Rosemary Beach®. The glow of the beautifully lit trees, the festive wreaths adorning familiar doorways, and even the beloved little post office dressed for the season.\n\nAn ode to the holiday details we hold dear, our Rosemary Beach® Holiday Supplement Tiles capture the charm and nostalgia of Christmas in this treasured seaside town.\n\nA little",
+   "slides": 0,
+   "never_name": false,
+   "never_social": false
+  },
+  {
+   "src": "instagram",
    "brand": "Mahj Squad",
    "handle": "mahj_squad",
    "partner": true,
@@ -3856,42 +5151,6 @@
    "posted": "2026-11-22",
    "url": "https://www.instagram.com/p/DgDTH-3Bp14/",
    "caption": "Today's the day!!! The Mint Nutcracker tiles are now 15% off with free shipping all week!",
-   "slides": 0,
-   "never_name": false,
-   "never_social": false
-  },
-  {
-   "src": "instagram",
-   "brand": "Bam Bird Boutique",
-   "handle": "bambirdboutique",
-   "partner": true,
-   "kind": "sale",
-   "kinds": [
-    "sale"
-   ],
-   "products": [],
-   "dates": [],
-   "posted": "2026-11-21",
-   "url": "https://www.instagram.com/reel/DgAeawIRH3R/",
-   "caption": "Sitewide Black Friday Sale NOW! 15% off sitewide",
-   "slides": 0,
-   "never_name": false,
-   "never_social": false
-  },
-  {
-   "src": "instagram",
-   "brand": "Bam Bird Boutique",
-   "handle": "bambirdboutique",
-   "partner": true,
-   "kind": "sale",
-   "kinds": [
-    "sale"
-   ],
-   "products": [],
-   "dates": [],
-   "posted": "2026-11-21",
-   "url": "https://www.instagram.com/reel/DgAeawIRH3R/",
-   "caption": "Our sitewide Black Friday Sale is happening NOW!! Take 15% off sitewide.",
    "slides": 0,
    "never_name": false,
    "never_social": false
@@ -3943,24 +5202,6 @@
   },
   {
    "src": "instagram",
-   "brand": "Amanda Toppe",
-   "handle": "amandatoppeliving",
-   "partner": true,
-   "kind": "sale",
-   "kinds": [
-    "sale"
-   ],
-   "products": [],
-   "dates": [],
-   "posted": "2026-11-21",
-   "url": "https://www.instagram.com/p/DgAoxZlhkDw/",
-   "caption": "A little something for your mahjong table. 20% off everything! Shop your favorites now at www.amandatoppeliving.com! Use code BLACKFRIDAY20 💕 Which one is your favorite?",
-   "slides": 0,
-   "never_name": false,
-   "never_social": false
-  },
-  {
-   "src": "instagram",
    "brand": "Mahj Tile Haus",
    "handle": "mahjtilehaus",
    "partner": false,
@@ -3975,42 +5216,6 @@
    "posted": "2026-11-21",
    "url": "https://www.instagram.com/reel/DgBLJkIJVDm/",
    "caption": "A love letter to Rosemary Beach®️.\n\nInspired by its timeless architecture, enchanting boardwalks, lush botanicals, and understated coastal elegance, we’ve captured the spirit of this beloved seaside town in a collection made for gathering.\n\nIntroducing Mahj Tile Haus × Rosemary Beach®, where the art of mahjong meets the beauty of coastal living.\n\nDiscover the collection. Available Soon. \n\n#mahjtil",
-   "slides": 0,
-   "never_name": false,
-   "never_social": false
-  },
-  {
-   "src": "instagram",
-   "brand": "Bam Bird Boutique",
-   "handle": "bambirdboutique",
-   "partner": true,
-   "kind": "sale",
-   "kinds": [
-    "sale"
-   ],
-   "products": [],
-   "dates": [],
-   "posted": "2026-11-21",
-   "url": "https://www.instagram.com/reel/DgAeawIRH3R/",
-   "caption": "Our sitewide Black Friday Sale is happening NOW!! 🛍️\n\nTake 15% off sitewide and check a few names off your Christmas list (and maybe treat yourself while you’re at it 😉).\n\nShopping in Dallas? Stop by the store and shop with us in person, or shop online anytime!\n\nHappy holiday shopping!",
-   "slides": 0,
-   "never_name": false,
-   "never_social": false
-  },
-  {
-   "src": "instagram",
-   "brand": "Amanda Toppe",
-   "handle": "amandatoppeliving",
-   "partner": true,
-   "kind": "sale",
-   "kinds": [
-    "sale"
-   ],
-   "products": [],
-   "dates": [],
-   "posted": "2026-11-21",
-   "url": "https://www.instagram.com/p/DgAoxZlhkDw/",
-   "caption": "A little something for your mahjong table. 20% off everything! Shop your favorites now at www.amandatoppeliving.com! Use code BLACKFRIDAY20 💕 Which one is your favorite?",
    "slides": 0,
    "never_name": false,
    "never_social": false
@@ -4061,26 +5266,6 @@
   },
   {
    "src": "instagram",
-   "brand": "Mahj & Vine",
-   "handle": "mahjandvine",
-   "partner": true,
-   "kind": "sale",
-   "kinds": [
-    "sale"
-   ],
-   "products": [
-    "mat"
-   ],
-   "dates": [],
-   "posted": "2026-11-21",
-   "url": "https://www.instagram.com/p/DgAjBvtFval/",
-   "caption": "A little something for Black Friday ✨\nAll Mahj & Vine mats are on sale for a limited time. Thoughtfully designed, beautifully made, and ready for your next game night. Complimentary shipping + returns included.\n#MahjAndVine #MahjongMats #MahjongStyle #MahjongLife #MahjongAccessories #MahjongGifts #MahjongCommunity #MahjongLovers #BlackFridaySale #BlackFridayShopping #ShopSmallBusiness #ShopSmall",
-   "slides": 3,
-   "never_name": false,
-   "never_social": false
-  },
-  {
-   "src": "instagram",
    "brand": "Mahj Tile Haus",
    "handle": "mahjtilehaus",
    "partner": false,
@@ -4095,63 +5280,6 @@
    "posted": "2026-11-21",
    "url": "https://www.instagram.com/reel/DgBLJkIJVDm/",
    "caption": "A love letter to Rosemary Beach®️.\n\nInspired by its timeless architecture, enchanting boardwalks, lush botanicals, and understated coastal elegance, we’ve captured the spirit of this beloved seaside town in a collection made for gathering.\n\nIntroducing Mahj Tile Haus × Rosemary Beach®, where the art of mahjong meets the beauty of coastal living.\n\nDiscover the collection. Available Soon. \n\n#mahjtil",
-   "slides": 0,
-   "never_name": false,
-   "never_social": false
-  },
-  {
-   "src": "instagram",
-   "brand": "Fait à Main",
-   "handle": "fait.a.main",
-   "partner": true,
-   "kind": "preorder",
-   "kinds": [
-    "preorder",
-    "drop date"
-   ],
-   "products": [],
-   "dates": [],
-   "posted": "2026-11-21",
-   "url": "https://www.instagram.com/p/Df_iYaFlkpd/",
-   "caption": "Fleurs de Fête is here.\nA garden in full bloom for the season of gathering, in Bleu and in Vert. For every table that celebrates: Christmas, Hanukkah, or simply a long night of play.\nThe double sided edition is now open for preorder.\nAdd a handpainted monogram and it becomes made for you.\nShop now.\n#faitamain #mahjong #mahjongmat #handpainted #holidaygifts",
-   "slides": 9,
-   "never_name": false,
-   "never_social": false
-  },
-  {
-   "src": "instagram",
-   "brand": "Tigre de Tartán",
-   "handle": "tigre_de_tartan",
-   "partner": true,
-   "kind": "collab",
-   "kinds": [
-    "collab"
-   ],
-   "products": [],
-   "dates": [
-    "December 8"
-   ],
-   "posted": "2026-11-21",
-   "url": "https://www.instagram.com/reel/Df_3_OqBUeR/",
-   "caption": "Might we suggest some scalamandre on your wish list? This exclusive collaboration with The House of Scalamandré is on the top of ours by a mile 🫰. Previews will be arriving now through the launch, which is on Tuesday, December 8 at 4pm CT",
-   "slides": 0,
-   "never_name": true,
-   "never_social": false
-  },
-  {
-   "src": "instagram",
-   "brand": "Bam Bird Boutique",
-   "handle": "bambirdboutique",
-   "partner": true,
-   "kind": "sale",
-   "kinds": [
-    "sale"
-   ],
-   "products": [],
-   "dates": [],
-   "posted": "2026-11-21",
-   "url": "https://www.instagram.com/reel/DgAeawIRH3R/",
-   "caption": "Sitewide Black Friday Sale NOW, 15% off sitewide.",
    "slides": 0,
    "never_name": false,
    "never_social": false
@@ -4199,44 +5327,6 @@
   },
   {
    "src": "instagram",
-   "brand": "Amanda Toppe",
-   "handle": "amandatoppeliving",
-   "partner": true,
-   "kind": "sale",
-   "kinds": [
-    "sale"
-   ],
-   "products": [],
-   "dates": [],
-   "posted": "2026-11-21",
-   "url": "https://www.instagram.com/p/DgAoxZlhkDw/",
-   "caption": "20% off everything! Code BLACKFRIDAY20, amandatoppeliving.com.",
-   "slides": 0,
-   "never_name": false,
-   "never_social": false
-  },
-  {
-   "src": "instagram",
-   "brand": "Tigre de Tartán",
-   "handle": "tigre_de_tartan",
-   "partner": true,
-   "kind": "collab",
-   "kinds": [
-    "collab"
-   ],
-   "products": [],
-   "dates": [
-    "Dec 8"
-   ],
-   "posted": "2026-11-21",
-   "url": "https://www.instagram.com/reel/Df_3_OqBUeR/",
-   "caption": "Scalamandre exclusive collab with The House of Scalamandre. Previews through launch Tuesday Dec 8 at 4pm CT.",
-   "slides": 0,
-   "never_name": true,
-   "never_social": false
-  },
-  {
-   "src": "instagram",
    "brand": "Mahj Squad",
    "handle": "mahj_squad",
    "partner": true,
@@ -4273,121 +5363,6 @@
    "posted": "2026-11-21",
    "url": "https://www.instagram.com/p/DgBKKJjBll1/",
    "caption": "Playing a little Mahj and watching a little football!  Black Friday 15% off storewide",
-   "slides": 0,
-   "never_name": false,
-   "never_social": false
-  },
-  {
-   "src": "instagram",
-   "brand": "Amanda Toppe",
-   "handle": "amandatoppeliving",
-   "partner": true,
-   "kind": "sale",
-   "kinds": [
-    "sale"
-   ],
-   "products": [],
-   "dates": [],
-   "posted": "2026-11-21",
-   "url": "https://www.instagram.com/p/DgAoxZlhkDw/",
-   "caption": "A little something for your mahjong table. 20% off everything! Shop your favorites now at www.amandatoppeliving.com! Use code BLACKFRIDAY20 💕 Which one is your favorite?",
-   "slides": 0,
-   "never_name": false,
-   "never_social": false
-  },
-  {
-   "src": "instagram",
-   "brand": "Tigre de Tartán",
-   "handle": "tigre_de_tartan",
-   "partner": true,
-   "kind": "collab",
-   "kinds": [
-    "collab"
-   ],
-   "products": [],
-   "dates": [
-    "December 8"
-   ],
-   "posted": "2026-11-21",
-   "url": "https://www.instagram.com/reel/Df_3_OqBUeR/",
-   "caption": "Might we suggest some scalamandre on your wish list? This exclusive collaboration with The House of Scalamandré is on the top of ours by a mile 🫰. Previews will be arriving now through the launch, which is on Tuesday, December 8 at 4pm CT",
-   "slides": 0,
-   "never_name": true,
-   "never_social": false
-  },
-  {
-   "src": "instagram",
-   "brand": "Mahj & Vine",
-   "handle": "mahjandvine",
-   "partner": true,
-   "kind": "sale",
-   "kinds": [
-    "sale"
-   ],
-   "products": [
-    "mat"
-   ],
-   "dates": [],
-   "posted": "2026-11-21",
-   "url": "https://www.instagram.com/p/DgAjBvtFval/",
-   "caption": "A little something for Black Friday ✨\nAll Mahj & Vine mats are on sale for a limited time. Thoughtfully designed, beautifully made, and ready for your next game night. Complimentary shipping + returns included.\n#MahjAndVine #MahjongMats #MahjongStyle #MahjongLife #MahjongAccessories #MahjongGifts #MahjongCommunity #MahjongLovers #BlackFridaySale #BlackFridayShopping #ShopSmallBusiness #ShopSmall",
-   "slides": [],
-   "never_name": false,
-   "never_social": false
-  },
-  {
-   "src": "instagram",
-   "brand": "Tigre de Tartán",
-   "handle": "tigre_de_tartan",
-   "partner": true,
-   "kind": "collab",
-   "kinds": [
-    "collab"
-   ],
-   "products": [],
-   "dates": [
-    "December 8"
-   ],
-   "posted": "2026-11-21",
-   "url": "https://www.instagram.com/reel/Df_3_OqBUeR/",
-   "caption": "Might we suggest some scalamandre on your wish list? This exclusive collaboration with The House of Scalamandré is on the top of ours by a mile 🫰. Previews will be arriving now through the launch, which is on Tuesday, December 8 at 4pm CT",
-   "slides": [],
-   "never_name": true,
-   "never_social": false
-  },
-  {
-   "src": "instagram",
-   "brand": "Fait à Main",
-   "handle": "fait.a.main",
-   "partner": true,
-   "kind": "preorder",
-   "kinds": [
-    "preorder",
-    "drop date"
-   ],
-   "products": [],
-   "dates": [],
-   "posted": "2026-11-21",
-   "url": "https://www.instagram.com/p/Df_iYaFlkpd/",
-   "caption": "Fleurs de Fête is here.\nA garden in full bloom for the season of gathering, in Bleu and in Vert. For every table that celebrates: Christmas, Hanukkah, or simply a long night of play.\nThe double sided edition is now open for preorder.\nAdd a handpainted monogram and it becomes made for you.\nShop now.\n#faitamain #mahjong #mahjongmat #handpainted #holidaygifts",
-   "slides": [],
-   "never_name": false,
-   "never_social": false
-  },
-  {
-   "src": "instagram",
-   "brand": "Amanda Toppe",
-   "handle": "amandatoppeliving",
-   "partner": true,
-   "kind": "sale",
-   "kinds": [
-    "sale"
-   ],
-   "products": [],
-   "dates": [],
-   "posted": "2026-11-21",
-   "url": "https://www.instagram.com/p/DgAoxZlhkDw/",
-   "caption": "A little something for your mahjong table. 20% off everything! Shop your favorites now at www.amandatoppeliving.com! Use code BLACKFRIDAY20 Which one is your favorite?",
    "slides": 0,
    "never_name": false,
    "never_social": false
@@ -4434,45 +5409,429 @@
    "slides": 0,
    "never_name": false,
    "never_social": false
-  },
-  {
-   "src": "instagram",
-   "brand": "Amanda Toppe",
-   "handle": "amandatoppeliving",
-   "partner": true,
-   "kind": "sale",
-   "kinds": [
-    "sale"
-   ],
-   "products": [],
-   "dates": [],
-   "posted": "2026-11-21",
-   "url": "https://www.instagram.com/p/DgAoxZlhkDw/",
-   "caption": "A little something for your mahjong table. 20% off everything! Shop your favorites now at www.amandatoppeliving.com! Use code BLACKFRIDAY20",
-   "slides": 0,
-   "never_name": false,
-   "never_social": false
-  },
-  {
-   "src": "instagram",
-   "brand": "hiphipmahjong",
-   "handle": "hiphipmahjong",
-   "partner": true,
-   "kind": "sale",
-   "kinds": [
-    "sale"
-   ],
-   "products": [],
-   "dates": [],
-   "posted": "2026-11-21",
-   "url": "https://www.instagram.com/reel/DgAr2Odubtv/",
-   "caption": "Don't miss it!!! Some items will be sold out by the end of this sale! link in bio",
-   "slides": 0,
-   "never_name": false,
-   "never_social": false
   }
  ],
  "store": [
+  {
+   "src": "store",
+   "brand": "Charleston Mahjong Club",
+   "partner": true,
+   "kind": "launch",
+   "products": [
+    "mat"
+   ],
+   "posted": "2026-12-01",
+   "url": "https://www.charlestonmahjongclub.com/products/collab-mat-first-blooms-of-spring",
+   "caption": "Collab Mat: First Blooms of Spring",
+   "preorder": false,
+   "available": false
+  },
+  {
+   "src": "store",
+   "brand": "Charleston Mahjong Club",
+   "partner": true,
+   "kind": "launch",
+   "products": [
+    "mat"
+   ],
+   "posted": "2026-12-01",
+   "url": "https://www.charlestonmahjongclub.com/products/collab-mat-the-green-in-between",
+   "caption": "Collab Mat: The Green In Between",
+   "preorder": false,
+   "available": false
+  },
+  {
+   "src": "store",
+   "brand": "Charleston Mahjong Club",
+   "partner": true,
+   "kind": "launch",
+   "products": [
+    "mat"
+   ],
+   "posted": "2026-12-01",
+   "url": "https://www.charlestonmahjongclub.com/products/collab-mat-joy-bomb",
+   "caption": "Collab Mat: Joy Bomb",
+   "preorder": false,
+   "available": false
+  },
+  {
+   "src": "store",
+   "brand": "Virora Mahjong",
+   "partner": true,
+   "kind": "launch",
+   "products": [
+    "rack"
+   ],
+   "posted": "2026-12-01",
+   "url": "https://www.viroramahjong.com/products/peacock-blue-magnetic-acrylic-pusher",
+   "caption": "Peacock Blue Magnetic Acrylic Rack & Pusher Set",
+   "preorder": false,
+   "available": false
+  },
+  {
+   "src": "store",
+   "brand": "Virora Mahjong",
+   "partner": true,
+   "kind": "launch",
+   "products": [
+    "rack"
+   ],
+   "posted": "2026-12-01",
+   "url": "https://www.viroramahjong.com/products/jade-green-magnetic-acrylic-pusher",
+   "caption": "Jade Green Magnetic Acrylic Rack & Pusher Set",
+   "preorder": false,
+   "available": false
+  },
+  {
+   "src": "store",
+   "brand": "Splash of Color",
+   "partner": true,
+   "kind": "launch",
+   "products": [
+    "mat"
+   ],
+   "posted": "2026-12-01",
+   "url": "https://splashofcolorco.com/products/youve-got-mahj-mail-whimsical-nostalgic-mahjong-mat-sleek-surface",
+   "caption": "You've Got Mahj Mail Whimsical Nostalgic Mahjong Mat Sleek Surface",
+   "preorder": false,
+   "available": true
+  },
+  {
+   "src": "store",
+   "brand": "Splash of Color",
+   "partner": true,
+   "kind": "launch",
+   "products": [
+    "tiles"
+   ],
+   "posted": "2026-12-01",
+   "url": "https://splashofcolorco.com/products/youve-got-mahj-mail-whimsical-nostalgic-pink-engraved-christmas-mahjong-tiles-and-carry-case",
+   "caption": "You've Got Mahj Mail Whimsical Nostalgic  Pink Engraved Christmas Mahjong Tiles And Carry Case",
+   "preorder": false,
+   "available": true
+  },
+  {
+   "src": "store",
+   "brand": "Mahjong by SI",
+   "partner": true,
+   "kind": "launch",
+   "products": [
+    "mat"
+   ],
+   "posted": "2026-12-01",
+   "url": "https://www.mahjongbysi.com/products/abstract-gallery-mahjong-mat",
+   "caption": "Abstract Gallery",
+   "preorder": false,
+   "available": true
+  },
+  {
+   "src": "store",
+   "brand": "Mahjong by SI",
+   "partner": true,
+   "kind": "launch",
+   "products": [
+    "mat"
+   ],
+   "posted": "2026-12-01",
+   "url": "https://www.mahjongbysi.com/products/daydream-symphony-mahjong-mat",
+   "caption": "Daydream Symphony",
+   "preorder": false,
+   "available": true
+  },
+  {
+   "src": "store",
+   "brand": "Mahjong by SI",
+   "partner": true,
+   "kind": "launch",
+   "products": [
+    "mat"
+   ],
+   "posted": "2026-12-01",
+   "url": "https://www.mahjongbysi.com/products/blush-garden-mahjong-mat",
+   "caption": "Blush Garden",
+   "preorder": false,
+   "available": true
+  },
+  {
+   "src": "store",
+   "brand": "Mahjong by SI",
+   "partner": true,
+   "kind": "launch",
+   "products": [
+    "mat"
+   ],
+   "posted": "2026-12-01",
+   "url": "https://www.mahjongbysi.com/products/marigold-confetti-mahjong-mat",
+   "caption": "Marigold Confetti",
+   "preorder": false,
+   "available": true
+  },
+  {
+   "src": "store",
+   "brand": "Mahjong by SI",
+   "partner": true,
+   "kind": "launch",
+   "products": [
+    "mat"
+   ],
+   "posted": "2026-12-01",
+   "url": "https://www.mahjongbysi.com/products/daisy-dance-mahjong-mat",
+   "caption": "Daisy Dance",
+   "preorder": false,
+   "available": true
+  },
+  {
+   "src": "store",
+   "brand": "Mahjong by SI",
+   "partner": true,
+   "kind": "launch",
+   "products": [
+    "mat"
+   ],
+   "posted": "2026-12-01",
+   "url": "https://www.mahjongbysi.com/products/monet-soiree-mahjong-mat",
+   "caption": "Monet Soiree",
+   "preorder": false,
+   "available": true
+  },
+  {
+   "src": "store",
+   "brand": "Mahjong by SI",
+   "partner": true,
+   "kind": "launch",
+   "products": [
+    "mat"
+   ],
+   "posted": "2026-12-01",
+   "url": "https://www.mahjongbysi.com/products/petal-party-mahjong-mat",
+   "caption": "Petal Party",
+   "preorder": false,
+   "available": true
+  },
+  {
+   "src": "store",
+   "brand": "Mahjong by SI",
+   "partner": true,
+   "kind": "launch",
+   "products": [
+    "mat"
+   ],
+   "posted": "2026-12-01",
+   "url": "https://www.mahjongbysi.com/products/electric-meadow-mahjong-mat",
+   "caption": "Electric Meadow",
+   "preorder": false,
+   "available": true
+  },
+  {
+   "src": "store",
+   "brand": "Mahjong by SI",
+   "partner": true,
+   "kind": "launch",
+   "products": [
+    "mat"
+   ],
+   "posted": "2026-12-01",
+   "url": "https://www.mahjongbysi.com/products/neon-nectar-mahjong-mat",
+   "caption": "Neon Nectar",
+   "preorder": false,
+   "available": true
+  },
+  {
+   "src": "store",
+   "brand": "Mahjong by SI",
+   "partner": true,
+   "kind": "launch",
+   "products": [
+    "mat"
+   ],
+   "posted": "2026-12-01",
+   "url": "https://www.mahjongbysi.com/products/sorbet-bouquet-mahjong-mat",
+   "caption": "Sorbet Bouquet",
+   "preorder": false,
+   "available": true
+  },
+  {
+   "src": "store",
+   "brand": "Mahjong by SI",
+   "partner": true,
+   "kind": "launch",
+   "products": [
+    "mat"
+   ],
+   "posted": "2026-12-01",
+   "url": "https://www.mahjongbysi.com/products/twilight-irises-mahjong-mat",
+   "caption": "Twilight Irises",
+   "preorder": false,
+   "available": true
+  },
+  {
+   "src": "store",
+   "brand": "Mahjong by SI",
+   "partner": true,
+   "kind": "launch",
+   "products": [
+    "mat"
+   ],
+   "posted": "2026-12-01",
+   "url": "https://www.mahjongbysi.com/products/tropic-tempo-mahjong-mat",
+   "caption": "Tropic Tempo",
+   "preorder": false,
+   "available": true
+  },
+  {
+   "src": "store",
+   "brand": "Mahjong by SI",
+   "partner": true,
+   "kind": "launch",
+   "products": [
+    "mat"
+   ],
+   "posted": "2026-12-01",
+   "url": "https://www.mahjongbysi.com/products/wildflower-reverie-mahjong-mat",
+   "caption": "Wildflower Reverie",
+   "preorder": false,
+   "available": true
+  },
+  {
+   "src": "store",
+   "brand": "Mahjong by SI",
+   "partner": true,
+   "kind": "launch",
+   "products": [
+    "mat"
+   ],
+   "posted": "2026-12-01",
+   "url": "https://www.mahjongbysi.com/products/emerald-ridge-mahjong-mat",
+   "caption": "Emerald Ridge",
+   "preorder": false,
+   "available": true
+  },
+  {
+   "src": "store",
+   "brand": "Mahjong by SI",
+   "partner": true,
+   "kind": "launch",
+   "products": [
+    "mat"
+   ],
+   "posted": "2026-12-01",
+   "url": "https://www.mahjongbysi.com/products/champ-de-lavande-mahjong-mat",
+   "caption": "Champ de Lavande",
+   "preorder": false,
+   "available": true
+  },
+  {
+   "src": "store",
+   "brand": "Mahjong by SI",
+   "partner": true,
+   "kind": "launch",
+   "products": [
+    "mat"
+   ],
+   "posted": "2026-12-01",
+   "url": "https://www.mahjongbysi.com/products/marshland-melody-mahjong-mat",
+   "caption": "Marshland Melody",
+   "preorder": false,
+   "available": true
+  },
+  {
+   "src": "store",
+   "brand": "Mahjong by SI",
+   "partner": true,
+   "kind": "launch",
+   "products": [
+    "mat"
+   ],
+   "posted": "2026-12-01",
+   "url": "https://www.mahjongbysi.com/products/indigo-tides-mahjong-mat",
+   "caption": "Indigo Tides",
+   "preorder": false,
+   "available": true
+  },
+  {
+   "src": "store",
+   "brand": "Mahjong by SI",
+   "partner": true,
+   "kind": "launch",
+   "products": [
+    "mat"
+   ],
+   "posted": "2026-12-01",
+   "url": "https://www.mahjongbysi.com/products/the-path-to-you-mahjong-mat",
+   "caption": "The Path to You",
+   "preorder": false,
+   "available": true
+  },
+  {
+   "src": "store",
+   "brand": "Mahjong by SI",
+   "partner": true,
+   "kind": "launch",
+   "products": [
+    "mat"
+   ],
+   "posted": "2026-12-01",
+   "url": "https://www.mahjongbysi.com/products/colette-mahjong-mat",
+   "caption": "Mahjong by SI™ Colette Mahjong Mat",
+   "preorder": false,
+   "available": true
+  },
+  {
+   "src": "store",
+   "brand": "Mahjong by SI",
+   "partner": true,
+   "kind": "launch",
+   "products": [
+    "mat"
+   ],
+   "posted": "2026-12-01",
+   "url": "https://www.mahjongbysi.com/products/once-in-a-plum-moon-mahjong-mat",
+   "caption": "Mahjong by SI™ Once in a Plum Moon Mahjong Mat",
+   "preorder": false,
+   "available": true
+  },
+  {
+   "src": "store",
+   "brand": "Mahjong by SI",
+   "partner": true,
+   "kind": "launch",
+   "products": [
+    "mat"
+   ],
+   "posted": "2026-12-01",
+   "url": "https://www.mahjongbysi.com/products/lucky-little-goat-mahjong-mat",
+   "caption": "Mahjong by SI™ Lucky Little Goat Mahjong Mat",
+   "preorder": false,
+   "available": true
+  },
+  {
+   "src": "store",
+   "brand": "Mahjong by SI",
+   "partner": true,
+   "kind": "launch",
+   "products": [
+    "mat"
+   ],
+   "posted": "2026-12-01",
+   "url": "https://www.mahjongbysi.com/products/year-of-the-golden-goat-mahjong-mat",
+   "caption": "Mahjong by SI™ Year of the Golden Goat Mahjong Mat",
+   "preorder": false,
+   "available": true
+  },
+  {
+   "src": "store",
+   "brand": "Anders Ruff",
+   "partner": true,
+   "kind": "launch",
+   "products": [
+    "mat"
+   ],
+   "posted": "2026-11-30",
+   "url": "https://shop.andersruff.com/products/merry-money-christmas-auction-game-play-money-printable",
+   "caption": "Merry Money – Christmas Auction Game & Play Money Printable",
+   "preorder": false,
+   "available": true
+  },
   {
    "src": "store",
    "brand": "Let's Be Besties",
@@ -4484,6 +5843,34 @@
    "posted": "2026-11-30",
    "url": "https://letsbebesties.com/products/storytime-mahjong-mat",
    "caption": "Storytime Mahjong Mat",
+   "preorder": false,
+   "available": true
+  },
+  {
+   "src": "store",
+   "brand": "YOLO Mahjong",
+   "partner": true,
+   "kind": "launch",
+   "products": [
+    "mat"
+   ],
+   "posted": "2026-11-30",
+   "url": "https://yolomahjong.com/products/peacock-round-mahjong-mat-ship-folded",
+   "caption": "Peacock Round Mahjong Mat (Ship Folded)",
+   "preorder": false,
+   "available": true
+  },
+  {
+   "src": "store",
+   "brand": "YOLO Mahjong",
+   "partner": true,
+   "kind": "launch",
+   "products": [
+    "mat"
+   ],
+   "posted": "2026-11-30",
+   "url": "https://yolomahjong.com/products/pastel-hydrangea-custom-round-mahjong-mat-ship-folded",
+   "caption": "Pastel Hydrangea Custom Round Mahjong Mat (Ship Folded)",
    "preorder": false,
    "available": true
   },
@@ -4679,7 +6066,7 @@
    ],
    "posted": "2026-11-29",
    "url": "https://tigredetartan.com/products/merry-merry-holiday-travel-tiles-mahj-pit-for-tigre",
-   "caption": "Merry Merry Holiday Travel Tiles - Mahj Pit for Tigre",
+   "caption": "Merry Merry Holiday Travel Tiles - Mahj Pit at Tigre",
    "preorder": true,
    "available": true
   },
@@ -5030,174 +6417,6 @@
    "posted": "2026-11-26",
    "url": "https://brittmillsdesign.com/products/meet-me-at-the-mahjong-table-mahjong-magnet",
    "caption": "Meet me at the Mahjong Table Mahjong Magnet",
-   "preorder": false,
-   "available": true
-  },
-  {
-   "src": "store",
-   "brand": "Mac + Miller Mahjong",
-   "partner": true,
-   "kind": "launch",
-   "products": [
-    "mat"
-   ],
-   "posted": "2026-11-26",
-   "url": "https://www.macandmillermahjong.com/products/fire-fortune-bundle-verdant-fortune-tiles-year-of-the-horse-mat",
-   "caption": "Heirloom Fire + Fortune Bundle: Verdant Fortune Tiles & Year of the Horse Mat",
-   "preorder": false,
-   "available": true
-  },
-  {
-   "src": "store",
-   "brand": "Mac + Miller Mahjong",
-   "partner": true,
-   "kind": "launch",
-   "products": [
-    "mat"
-   ],
-   "posted": "2026-11-26",
-   "url": "https://www.macandmillermahjong.com/products/sweet-dreams-complete-bundle-tiles-tile-bag-mat",
-   "caption": "Sweet Dreams Complete Bundle: Tiles, Tile Bag & Mat",
-   "preorder": false,
-   "available": true
-  },
-  {
-   "src": "store",
-   "brand": "Mac + Miller Mahjong",
-   "partner": true,
-   "kind": "launch",
-   "products": [
-    "mat"
-   ],
-   "posted": "2026-11-26",
-   "url": "https://www.macandmillermahjong.com/products/mardi-gras-bundle-laissez-les-bons-temps-rouler-tiles-tile-bag-matching-mat",
-   "caption": "Mardi Gras Bundle: Laissez Les Bons Temps Rouler Tiles, Tile Bag & Matching Mat",
-   "preorder": false,
-   "available": true
-  },
-  {
-   "src": "store",
-   "brand": "Mac + Miller Mahjong",
-   "partner": true,
-   "kind": "launch",
-   "products": [
-    "mat"
-   ],
-   "posted": "2026-11-26",
-   "url": "https://www.macandmillermahjong.com/products/mardi-gras-bundle-laissez-les-bons-temps-rouler-tiles-tile-bag-let-the-good-times-toile-mat",
-   "caption": "Mardi Gras Bundle: Laissez Les Bons Temps Rouler Tiles, Tile Bag & Let the Good Times Toile Mat",
-   "preorder": false,
-   "available": true
-  },
-  {
-   "src": "store",
-   "brand": "Mac + Miller Mahjong",
-   "partner": true,
-   "kind": "launch",
-   "products": [
-    "mat"
-   ],
-   "posted": "2026-11-26",
-   "url": "https://www.macandmillermahjong.com/products/mardi-gras-bundle-laissez-les-bons-temps-rouler-tiles-tile-bag-carnival-in-bloom-mat",
-   "caption": "Mardi Gras Bundle: Laissez Les Bons Temps Rouler Tiles, Tile Bag & Carnival in Bloom Mat",
-   "preorder": false,
-   "available": true
-  },
-  {
-   "src": "store",
-   "brand": "Miss Mahjong",
-   "partner": true,
-   "kind": "launch",
-   "products": [
-    "rack"
-   ],
-   "posted": "2026-11-26",
-   "url": "https://missmahjong.com/products/miss-catrina-marigold-clear-rack-bundle",
-   "caption": "Miss Catrina + Marigold + Clear Rack Bundle",
-   "preorder": false,
-   "available": true
-  },
-  {
-   "src": "store",
-   "brand": "Miss Mahjong",
-   "partner": true,
-   "kind": "launch",
-   "products": [
-    "rack"
-   ],
-   "posted": "2026-11-26",
-   "url": "https://missmahjong.com/products/miss-out-of-office-oasis-peach-sorbet-racks-bundle",
-   "caption": "Miss Out Of Office + Oasis + Peach Sorbet Racks Bundle",
-   "preorder": false,
-   "available": true
-  },
-  {
-   "src": "store",
-   "brand": "Miss Mahjong",
-   "partner": true,
-   "kind": "launch",
-   "products": [
-    "rack"
-   ],
-   "posted": "2026-11-26",
-   "url": "https://missmahjong.com/products/miss-darling-lilac-after-party-bombshell-pink-racks-bundle",
-   "caption": "Miss Darling Lilac + After Party + Bombshell Pink Racks Bundle",
-   "preorder": false,
-   "available": true
-  },
-  {
-   "src": "store",
-   "brand": "Miss Mahjong",
-   "partner": true,
-   "kind": "launch",
-   "products": [
-    "rack"
-   ],
-   "posted": "2026-11-26",
-   "url": "https://missmahjong.com/products/miss-darling-cameo-blue-lattice-cornflower-racks-bundle",
-   "caption": "Miss Darling Cameo Blue + Lattice + Cornflower Racks Bundle",
-   "preorder": false,
-   "available": true
-  },
-  {
-   "src": "store",
-   "brand": "Miss Mahjong",
-   "partner": true,
-   "kind": "launch",
-   "products": [
-    "rack"
-   ],
-   "posted": "2026-11-26",
-   "url": "https://missmahjong.com/products/miss-cowgirl-og-pink-gingham-cornflower-racks-bundle",
-   "caption": "Miss Cowgirl OG Pink + Gingham + Cornflower Racks Bundle",
-   "preorder": false,
-   "available": true
-  },
-  {
-   "src": "store",
-   "brand": "Miss Mahjong",
-   "partner": true,
-   "kind": "launch",
-   "products": [
-    "rack"
-   ],
-   "posted": "2026-11-26",
-   "url": "https://missmahjong.com/products/miss-cowgirl-americana-gingham-peach-sorbet-racks-bundle",
-   "caption": "Miss Cowgirl Americana + Gingham + Peach Sorbet Racks Bundle",
-   "preorder": false,
-   "available": true
-  },
-  {
-   "src": "store",
-   "brand": "Miss Mahjong",
-   "partner": true,
-   "kind": "launch",
-   "products": [
-    "rack"
-   ],
-   "posted": "2026-11-26",
-   "url": "https://missmahjong.com/products/miss-cowgirl-americana-wild-west-peach-sorbet-racks-bundle",
-   "caption": "Miss Cowgirl Americana + Wild West + Peach Sorbet Racks Bundle",
    "preorder": false,
    "available": true
   },
@@ -5875,20 +7094,6 @@
   },
   {
    "src": "store",
-   "brand": "Mac + Miller Mahjong",
-   "partner": true,
-   "kind": "launch",
-   "products": [
-    "tiles"
-   ],
-   "posted": "2026-11-24",
-   "url": "https://www.macandmillermahjong.com/products/golden-heirloom-tile-set-full-size",
-   "caption": "Golden Heirloom Mahjong Tile Set (Full Size): Heirloom Collection Fire + Fortune",
-   "preorder": false,
-   "available": false
-  },
-  {
-   "src": "store",
    "brand": "Miss Mahjong",
    "partner": true,
    "kind": "launch",
@@ -5926,62 +7131,6 @@
    "posted": "2026-11-24",
    "url": "https://letsbebesties.com/products/pink-paloma-mahjong-mat",
    "caption": "Pink Paloma Mahjong Mat",
-   "preorder": false,
-   "available": true
-  },
-  {
-   "src": "store",
-   "brand": "Let's Be Besties",
-   "partner": true,
-   "kind": "launch",
-   "products": [
-    "mat"
-   ],
-   "posted": "2026-11-24",
-   "url": "https://letsbebesties.com/products/primary-stained-glass-with-simple-middle-mahjong-mat",
-   "caption": "Primary Stained Glass with Simple Middle Mahjong Mat",
-   "preorder": false,
-   "available": true
-  },
-  {
-   "src": "store",
-   "brand": "Let's Be Besties",
-   "partner": true,
-   "kind": "launch",
-   "products": [
-    "mat"
-   ],
-   "posted": "2026-11-24",
-   "url": "https://letsbebesties.com/products/merlot-stained-glass-mahjong-mat",
-   "caption": "Merlot Stained Glass Mahjong Mat",
-   "preorder": false,
-   "available": true
-  },
-  {
-   "src": "store",
-   "brand": "Let's Be Besties",
-   "partner": true,
-   "kind": "launch",
-   "products": [
-    "mat"
-   ],
-   "posted": "2026-11-24",
-   "url": "https://letsbebesties.com/products/tipsy-cristmas-mahjong-mat",
-   "caption": "Tipsy Cristmas Mahjong Mat",
-   "preorder": false,
-   "available": true
-  },
-  {
-   "src": "store",
-   "brand": "Let's Be Besties",
-   "partner": true,
-   "kind": "launch",
-   "products": [
-    "mat"
-   ],
-   "posted": "2026-11-24",
-   "url": "https://letsbebesties.com/products/blue-and-cranberry-tie-dye-mahjong-mat",
-   "caption": "Blue and Cranberry Tie Dye Mahjong Mat",
    "preorder": false,
    "available": true
   },
@@ -6038,104 +7187,6 @@
    "posted": "2026-11-24",
    "url": "https://nolijune.com/products/parisian-mahjong-tile-set",
    "caption": "Parisian Mahjong Tile Set",
-   "preorder": false,
-   "available": true
-  },
-  {
-   "src": "store",
-   "brand": "Splash of Color",
-   "partner": true,
-   "kind": "launch",
-   "products": [
-    "tiles"
-   ],
-   "posted": "2026-11-24",
-   "url": "https://splashofcolorco.com/products/bells-of-ireland-4-layer-american-engraved-mahjong-tiles-blue-green",
-   "caption": "Bells Of Ireland 4 Layer American Engraved Mahjong Tiles  Blue  Green",
-   "preorder": false,
-   "available": true
-  },
-  {
-   "src": "store",
-   "brand": "Anders Ruff",
-   "partner": true,
-   "kind": "launch",
-   "products": [
-    "mat"
-   ],
-   "posted": "2026-11-23",
-   "url": "https://shop.andersruff.com/products/ivy-league-pistachio-plaid-mahjong-ma",
-   "caption": "Ivy League - Pistachio Plaid Mahjong Mat",
-   "preorder": true,
-   "available": true
-  },
-  {
-   "src": "store",
-   "brand": "Anders Ruff",
-   "partner": true,
-   "kind": "launch",
-   "products": [
-    "tiles"
-   ],
-   "posted": "2026-11-23",
-   "url": "https://shop.andersruff.com/products/boho-thanksgiving-table-printable-bundle",
-   "caption": "Boho Thanksgiving Table Printable Bundle",
-   "preorder": false,
-   "available": true
-  },
-  {
-   "src": "store",
-   "brand": "Anders Ruff",
-   "partner": true,
-   "kind": "launch",
-   "products": [
-    "tiles"
-   ],
-   "posted": "2026-11-23",
-   "url": "https://shop.andersruff.com/products/fall-holiday-scattegory-game-printable",
-   "caption": "Fall & Holiday Category Game Printable",
-   "preorder": false,
-   "available": true
-  },
-  {
-   "src": "store",
-   "brand": "Splash of Color",
-   "partner": true,
-   "kind": "launch",
-   "products": [
-    "mat"
-   ],
-   "posted": "2026-11-23",
-   "url": "https://splashofcolorco.com/products/danny-boy-irish-mahjong-mat-sleek-surface",
-   "caption": "Danny Boy Irish Mahjong Mat Sleek Surface",
-   "preorder": false,
-   "available": true
-  },
-  {
-   "src": "store",
-   "brand": "Splash of Color",
-   "partner": true,
-   "kind": "launch",
-   "products": [
-    "mat"
-   ],
-   "posted": "2026-11-23",
-   "url": "https://splashofcolorco.com/products/when-irish-eyes-are-smiling-saint-patricks-mahjong-mat-sleek-surface",
-   "caption": "When Irish Eyes Are Smiling Saint Patrick's  Mahjong Mat Sleek Surface",
-   "preorder": false,
-   "available": true
-  },
-  {
-   "src": "store",
-   "brand": "Spools",
-   "partner": true,
-   "kind": "launch",
-   "products": [
-    "travel tiles"
-   ],
-   "posted": "2026-11-23",
-   "url": "https://spools.com/products/large-print-mahjong-tiles",
-   "caption": "Travel Mahjong Tiles - Large Print",
    "preorder": false,
    "available": true
   }
