@@ -6,3 +6,8 @@
 - Miss: many walls show a flat measured colour where the real back has a pattern, logo, insignia, texture or gloss; some measured from blank tile FACES; one tall/skinny tile shape for every brand.
 - Why the system let it through: the wall builder measured a dominant colour from the FYM tile photo (often blanks) and gate [56]/tableview_back_check only checked that a colour existed, not that it came from a real back cut that was looked at.
 - Mechanical fix (in progress, ships with backs round 2): back source must be a cut file (assets/tiles/backs/<set>/*.png) recorded with photo URL + "looked at" in config; tableview_back_check FAILS a visible wall that is a flat fill for a set flagged pattern/logo/texture, or whose source photo is tagged blank-face; per-brand tile aspect in config; flat sets get real-photo cuts too.
+
+## Beaumont round 2: Larkspur racks wrong, and rack calls she had already made were re-picked (Tiffany 12:08pm)
+- Item: Larkspur card showed B&B Avocado + Peony; her Oct 13 approval (26 live cards) is B&B Lime Green + Miss Mahjong Cornflower Blue Scalloped. Cognac, Hawthorne, Scarlett, Heron Landing got auto picks (Carrot for a natural tone).
+- Why it got through: scripts/albumcard/specs/beaumont_build.py read only config/mat-rack-memory.json, not the older registry config/mat-racks-picks.json; the colour picker had no ban on Carrot for tan/wood areas.
+- Mechanical fix: the builder now merges mat-racks-picks.json into the memory, resolves "pick:<family>" directions from the mat photo, and swaps any Carrot to PLM Oak. Her 31 calls are in mat-rack-memory.json so they follow the mat in every future album.

@@ -11,6 +11,26 @@ A = json.load(open(R + f'scripts/albumcard/specs/{KEY}_nov24.json'))
 CC = json.load(open(R + 'config/colorcards.json'))['sets'][KEY]
 TRACKS = CC['racks']
 MEM = json.load(open(R + 'config/mat-rack-memory.json'))['mats']
+# Dec 1 12:08pm (Tiffany: 'These choices need to be cataloged as choices that follow the mat'): the older registry
+# config/mat-racks-picks.json (Larkspur Oct 13 etc.) follows the mat too; Beaumont round 2 put Avocado + Peony on Larkspur because only MEM was read.
+for _k, _v in json.load(open(R + 'config/mat-racks-picks.json')).items():
+    if isinstance(_v, dict) and _v.get('mat') and _v.get('racks'):
+        _b, _, _n = _v['mat'].partition(' ') if not _v['mat'].startswith('Oh My Mahjong ') else ('Oh My Mahjong', ' ', _v['mat'][14:])
+        MEM.setdefault(f"{_b}|{_n}", {'racks': _v['racks'], 'when': 'mat-racks-picks ' + str(_v.get('approved', ''))})
+FAM = {'pink': ('Pink', 'Peony', 'Flamingo', 'Mauve', 'Magenta', 'Coral'), 'blue': ('Blue', 'Indigo', 'Navy', 'Cornflower', 'Periwinkle'),
+       'lightblue': ('Light Blue', 'Powder Blue', 'Macaron Blue', 'Sky', 'Periwinkle', 'Cornflower', 'Slate Blue'),
+       'brightblue': ('French Blue', 'Dark Blue', 'Indigo Blue', 'Harbor Blue', 'Turquoise', 'Cornflower'),
+       'green': ('Green', 'Kelly', 'Basil', 'Avocado', 'Moss', 'Matcha', 'Lime', 'Pistachio', 'Jade'),
+       'lightgreen': ('Pistachio', 'Matcha', 'Macaron Green', 'Sage', 'Icy Mint', 'Seafoam', 'Light Green')}
+def resolve(lst, m, exclude):
+    out = []
+    for l in lst:
+        if not l.startswith('pick:'): out.append(l); continue
+        ws = FAM[l[5:]]
+        for c in pick(m, exclude=exclude + out, k=40, maxn=40):
+            if any(w.lower() in c.lower() for w in ws) and 'Carrot' not in c: out.append(c); break
+        else: raise SystemExit(f'no {l} rack found in the mat photo')
+    return out
 NEVER = {(x['brand'], x['name']) for x in json.load(open(R + 'config/album-never-show.json'))['mats']}
 A['mats'] = [m for m in A['mats'] if (m.get('brand'), m.get('name')) not in NEVER]  # Nov 23: e.g. YOLO Christmas Cat
 INSET = "assets/tiles/album/beaumont.jpg"  # Tiffany Nov 16 11:37pm: the card gets the CENTER crop of the FYM split photo
@@ -85,13 +105,14 @@ for c in A['mats']:
         if l in SOLDOUT:
             if SO_USED[0] >= 2: mr[j] = None
             else: SO_USED[0] += 1
+    mr = ['Peace Love Mahjong Oak' if l == 'Bird & Bamboo Carrot' else l for l in mr]  # Dec 1 12:08pm: never Carrot for a natural tone
     mr = [l for l in mr if l] or ['Bird & Bamboo Light Pink']
     # NEVER two burls on one card (Tiffany Nov 17 2:24am: OMM Burl + PLM Acrylic Burl together 'is stupid')
     BURLS = {'Oh My Mahjong Burl', 'Peace Love Mahjong Acrylic Burl'}
     if sum(1 for l in mr if l in BURLS) > 1: mr = [l for i, l in enumerate(mr) if l not in BURLS or l == next(x for x in mr if x in BURLS)]
     # Mat-specific rack overrides (spec mat 'mat_racks'): e.g. brown leathers get CONTRAST racks, not same-tone burls (2:24am)
     if c.get('mat_racks'): mr = list(c['mat_racks'])
-    elif MEM.get(f"{c.get('brand')}|{c.get('name')}"): mr = list(MEM[f"{c.get('brand')}|{c.get('name')}"]['racks'])  # Nov 23: a mat keeps the racks she approved (config/mat-rack-memory.json): 'we should only have to match the mat once'
+    elif MEM.get(f"{c.get('brand')}|{c.get('name')}"): mr = resolve(list(MEM[f"{c.get('brand')}|{c.get('name')}"]['racks']), m, list(TRACKS))  # Nov 23: a mat keeps the racks she approved (config/mat-rack-memory.json): 'we should only have to match the mat once'
     pass  # 9:02am: anywhere MR Navy was, Bam Bird Indigo
     # ALWAYS TWO mat racks (Tiffany Nov 17 2:15am: 'You're supposed to pick two racks for the mat')
     if len(mr) < 2:
