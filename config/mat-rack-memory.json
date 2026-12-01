@@ -52,10 +52,10 @@
   },
   "Bam Bird Boutique|Vegan Leather – Navy": {
    "racks": [
-    "Bird & Bamboo Forest Green",
-    "Peace Love Mahjong Acrylic Burl"
+    "Peace Love Mahjong Acrylic Burl",
+    "Peace Love Mahjong Oak"
    ],
-   "when": "Tiffany Nov 17 9:02am"
+   "when": "Tiffany Dec 1 2026 12:19pm (Beaumont round 2 rack notes, part 2)"
   },
   "Ozark Mahjongg|Baker Traditional": {
    "racks": [
@@ -165,10 +165,10 @@
   },
   "Ozark Mahjongg|Winslow 1920 Navy": {
    "racks": [
-    "Bird & Bamboo Pebble",
-    "Peace Love Mahjong Oak"
+    "Peace Love Mahjong Oak",
+    "Bam Bird Boutique Walnut"
    ],
-   "when": "Tiffany Nov 17 10:52am"
+   "when": "Tiffany Dec 1 2026 12:19pm (Beaumont round 2 rack notes, part 2)"
   },
   "Sunday Mahjong|Retro Plaid Premium": {
    "racks": [
@@ -179,24 +179,24 @@
   },
   "Peace Love Mahjong|Vegan Leather – Cognac": {
    "racks": [
-    "Bam Bird Boutique Indigo",
-    "Peace Love Mahjong Oak"
+    "Peace Love Mahjong Oak",
+    "Bam Bird Boutique Walnut"
    ],
-   "when": "Tiffany Nov 17 10:52am"
+   "when": "Tiffany Dec 1 2026 12:19pm (Beaumont round 2 rack notes, part 2)"
   },
   "Bam Bird Boutique|Vegan Leather – Caramel": {
    "racks": [
-    "Bam Bird Boutique Indigo",
-    "Peace Love Mahjong Oak"
+    "Peace Love Mahjong Oak",
+    "Bam Bird Boutique Walnut"
    ],
-   "when": "Tiffany Nov 17 10:52am"
+   "when": "Tiffany Dec 1 2026 12:19pm (Beaumont round 2 rack notes, part 2)"
   },
   "Charleston Mahjong Club|Brown Vegan Leather": {
    "racks": [
-    "Bam Bird Boutique Indigo",
-    "Peace Love Mahjong Oak"
+    "Peace Love Mahjong Oak",
+    "Bam Bird Boutique Walnut"
    ],
-   "when": "Tiffany Nov 17 10:52am"
+   "when": "Tiffany Dec 1 2026 12:19pm (Beaumont round 2 rack notes, part 2)"
   },
   "Britt Mills|Savannah Leatherette": {
    "racks": [
@@ -320,10 +320,10 @@
   },
   "Bam Bird Boutique|Plaid Neoprene – Green and Blue": {
    "racks": [
-    "Bird & Bamboo Harbor Blue",
-    "Bird & Bamboo Kelly Green"
+    "Bam Bird Boutique Walnut",
+    "Bird & Bamboo Harbor Blue"
    ],
-   "when": "Tiffany Nov 17 10:52am"
+   "when": "Tiffany Dec 1 2026 12:19pm (Beaumont round 2 rack notes, part 2)"
   },
   "Bam Bird Boutique|Bandana – Holiday Green/Pink accents": {
    "racks": [
@@ -989,12 +989,147 @@
    ],
    "when": "Tiffany Dec 1 2026 12:08pm (Beaumont round 2 rack notes)",
    "note": "pick:<family> = the rack of that colour family measured from the mat photo (her direction, e.g. \"pull the pink from the flowers\"); resolved at build"
+  },
+  "That Mahjong Moment|Evergreen": {
+   "racks": [
+    "My Fair Mahjong Teal",
+    "Peace Love Mahjong Oak"
+   ],
+   "when": "Tiffany Dec 1 2026 12:19pm (Beaumont round 2 rack notes, part 2)"
+  },
+  "Mahjong by SI|Highland Heritage Plaid": {
+   "racks": [
+    "Peace Love Mahjong Oak",
+    "Mahjong Register Admiral Navy"
+   ],
+   "when": "Tiffany Dec 1 2026 12:19pm (Beaumont round 2 rack notes, part 2)"
+  },
+  "Bespoke Mahjong|Year of the Dragon - Periwinkle": {
+   "racks": [
+    "pick:green",
+    "Bird & Bamboo Mauve"
+   ],
+   "when": "Tiffany Dec 1 2026 12:19pm (Beaumont round 2 rack notes, part 2)"
+  },
+  "Birdsong Mahjong|Heaven Scent": {
+   "racks": [
+    "Bam Bird Boutique Olive",
+    "Bam Bird Boutique Indigo"
+   ],
+   "when": "Tiffany Dec 1 2026 12:19pm (Beaumont round 2 rack notes, part 2)"
+  },
+  "Let's Be Besties|The Gilded Lotus": {
+   "racks": [
+    "Bird & Bamboo Gold Metallic",
+    "Peace Love Mahjong Dark Green"
+   ],
+   "when": "Tiffany Dec 1 2026 12:19pm (Beaumont round 2 rack notes, part 2)"
+  },
+  "Mahj & Vine|Greenly": {
+   "racks": [
+    "Miss Mahjong Cornflower Blue Scalloped",
+    "Miss Mahjong Peach Sorbet Scalloped"
+   ],
+   "when": "Tiffany Dec 1 2026 12:19pm (Beaumont round 2 rack notes, part 2)"
+  },
+  "Mahjong Moxie|Duck Camp": {
+   "racks": [
+    "Peace Love Mahjong Dark Green",
+    "Peace Love Mahjong Oak"
+   ],
+   "when": "Tiffany Dec 1 2026 12:19pm (Beaumont round 2 rack notes, part 2)"
+  },
+  "Bougie Mahjong|French Powder Blue": {
+   "racks": [
+    "pick:navy",
+    "Bam Bird Boutique Slate Blue"
+   ],
+   "when": "Tiffany Dec 1 2026 12:19pm (Beaumont round 2 rack notes, part 2)"
+  },
+  "Miss Mahjong|Powder Blue Garden Party": {
+   "racks": [
+    "Bird & Bamboo Kelly Green",
+    "Bam Bird Boutique Slate Blue"
+   ],
+   "when": "Tiffany Dec 1 2026 12:19pm (Beaumont round 2 rack notes, part 2)"
+  },
+  "Sophie Clima|Cheetah in Chinoiserie": {
+   "racks": [
+    "pick:pink",
+    "Bird & Bamboo Lime Green"
+   ],
+   "when": "Tiffany Dec 1 2026 12:19pm (Beaumont round 2 rack notes, part 2)"
+  },
+  "Sophie Clima|Whimsical Chinoiserie Meeting in the Pavilion": {
+   "racks": [
+    "pick:pink",
+    "pick:green"
+   ],
+   "when": "Tiffany Dec 1 2026 12:19pm (Beaumont round 2 rack notes, part 2)"
+  },
+  "Tuckernuck|In Full Bloom (Oh My Mahjong x Tuckernuck)": {
+   "racks": [
+    "Peace Love Mahjong Acrylic Burl",
+    "Miss Mahjong Cornflower Blue Scalloped"
+   ],
+   "when": "Tiffany Dec 1 2026 12:19pm (Beaumont round 2 rack notes, part 2)"
+  },
+  "Let's Be Besties|Chinoiserie Pagoda": {
+   "racks": [
+    "Peace Love Mahjong Pink",
+    "My Fair Mahjong Indigo Blue"
+   ],
+   "when": "Tiffany Dec 1 2026 12:19pm (Beaumont round 2 rack notes, part 2)"
+  },
+  "Let's Be Besties|Chinoiserie Plates": {
+   "racks": [
+    "My Fair Mahjong Indigo Blue",
+    "Peace Love Mahjong Pink"
+   ],
+   "when": "Tiffany Dec 1 2026 12:19pm (Beaumont round 2 rack notes, part 2)"
+  },
+  "Oh My Mahjong|Sedona": {
+   "racks": [
+    "Bird & Bamboo Harbor Blue",
+    "Peace Love Mahjong Oak"
+   ],
+   "when": "Tiffany Dec 1 2026 12:19pm (Beaumont round 2 rack notes, part 2)"
+  },
+  "Amanda Toppe|Pink Winds": {
+   "racks": [
+    "pick:blue",
+    "pick:green"
+   ],
+   "when": "Tiffany Dec 1 2026 12:19pm (Beaumont round 2 rack notes, part 2)"
+  },
+  "Oh My Mahjong|Luna": {
+   "racks": [
+    "Bird & Bamboo Dark Blue",
+    "pick:teal"
+   ],
+   "when": "Tiffany Dec 1 2026 12:19pm (Beaumont round 2 rack notes, part 2)"
+  },
+  "Ozark Mahjongg|Trent Midnight": {
+   "racks": [
+    "Bam Bird Boutique Indigo",
+    "Bird & Bamboo Jade"
+   ],
+   "when": "Tiffany Dec 1 2026 12:19pm (Beaumont round 2 rack notes, part 2)"
+  },
+  "Bam Bird Boutique|Deco Dragon (Indigo)": {
+   "racks": [
+    "Bam Bird Boutique Indigo",
+    "Bam Bird Boutique Slate Blue"
+   ],
+   "when": "Tiffany Dec 1 2026 12:19pm (Beaumont round 2 rack notes, part 2)"
   }
  },
  "_rules": [
   "Tiffany Nov 23 2026 11:08am: WHITE SCALLOP CHOICE: bright white in the mat = Middle & Main milk glass scallop; off-white / ivory / very light beige = Miss Mahjong iridescent opal scallop.",
   "Tiffany Dec 1 2026 12:08pm (Beaumont round 2 rack notes): NEVER Bird & Bamboo Carrot for a natural / wood / tan tone: that is Peace Love Mahjong Oak.",
   "Tiffany Dec 1 2026 12:08pm (Beaumont round 2 rack notes): never a rack the same colour as the part of the mat it sits on (chartreuse rack on a chartreuse mat area, pistachio on chartreuse): pull a different colour from the mat.",
-  "Tiffany Dec 1 2026 12:08pm (Beaumont round 2 rack notes): a mat's approved racks FOLLOW THE MAT into every album (these entries + config/mat-racks-picks.json registry, e.g. Larkspur Oct 13). The builder reads both; a card that differs is a build error."
+  "Tiffany Dec 1 2026 12:08pm (Beaumont round 2 rack notes): a mat's approved racks FOLLOW THE MAT into every album (these entries + config/mat-racks-picks.json registry, e.g. Larkspur Oct 13). The builder reads both; a card that differs is a build error.",
+  "Tiffany Dec 1 2026 12:19pm (Beaumont round 2 rack notes, part 2): a mat that has been on a published album keeps those racks (Deco Dragon Indigo = Bam Bird Indigo on the Deco albums); she should never have to give them twice. Builder falls back to the racks the mat carried on past album manifests before any auto pick.",
+  "Tiffany Dec 1 2026 12:19pm (Beaumont round 2 rack notes, part 2): mat photos on cards must show NO black edges/boxes (Duck Camp top/left, Greenly bottom): crop to the mat, centred."
  ]
 }

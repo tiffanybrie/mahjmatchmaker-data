@@ -17,11 +17,24 @@ for _k, _v in json.load(open(R + 'config/mat-racks-picks.json')).items():
     if isinstance(_v, dict) and _v.get('mat') and _v.get('racks'):
         _b, _, _n = _v['mat'].partition(' ') if not _v['mat'].startswith('Oh My Mahjong ') else ('Oh My Mahjong', ' ', _v['mat'][14:])
         MEM.setdefault(f"{_b}|{_n}", {'racks': _v['racks'], 'when': 'mat-racks-picks ' + str(_v.get('approved', ''))})
-FAM = {'pink': ('Pink', 'Peony', 'Flamingo', 'Mauve', 'Magenta', 'Coral'), 'blue': ('Blue', 'Indigo', 'Navy', 'Cornflower', 'Periwinkle'),
+FAM = {'navy': ('Navy', 'Indigo', 'Dark Blue', 'Admiral'), 'teal': ('Teal', 'Lagoon', 'Jade', 'Peacock', 'Tiffany', 'Mermaid'),
+       'pink': ('Pink', 'Peony', 'Flamingo', 'Mauve', 'Magenta', 'Coral'), 'blue': ('Blue', 'Indigo', 'Navy', 'Cornflower', 'Periwinkle'),
        'lightblue': ('Light Blue', 'Powder Blue', 'Macaron Blue', 'Sky', 'Periwinkle', 'Cornflower', 'Slate Blue'),
        'brightblue': ('French Blue', 'Dark Blue', 'Indigo Blue', 'Harbor Blue', 'Turquoise', 'Cornflower'),
        'green': ('Green', 'Kelly', 'Basil', 'Avocado', 'Moss', 'Matcha', 'Lime', 'Pistachio', 'Jade'),
        'lightgreen': ('Pistachio', 'Matcha', 'Macaron Green', 'Sage', 'Icy Mint', 'Seafoam', 'Light Green')}
+# Dec 1 12:19pm ('I know we know what racks follow this mat because I've given them to you'): racks a mat carried on any
+# published album card follow it here too (most used), before any auto pick. MEM (her explicit calls) still wins.
+import glob as _g, collections as _co
+PAST = {}
+for _f in _g.glob(R + 'assets/cards/*/manifest.json'):
+    if f'/{KEY}/' in _f: continue
+    try: _M = json.load(open(_f))
+    except Exception: continue
+    _L = _M if isinstance(_M, list) else (_M.get('cards') if isinstance(_M, dict) else None)
+    for _c in (_L if isinstance(_L, list) else []):
+        if isinstance(_c, dict) and _c.get('mat_racks') and _c.get('brand') and _c.get('mat'):
+            PAST.setdefault(f"{_c['brand']}|{_c['mat']}", _co.Counter())[tuple(_c['mat_racks'])] += 1
 def resolve(lst, m, exclude):
     out = []
     for l in lst:
@@ -113,6 +126,7 @@ for c in A['mats']:
     # Mat-specific rack overrides (spec mat 'mat_racks'): e.g. brown leathers get CONTRAST racks, not same-tone burls (2:24am)
     if c.get('mat_racks'): mr = list(c['mat_racks'])
     elif MEM.get(f"{c.get('brand')}|{c.get('name')}"): mr = resolve(list(MEM[f"{c.get('brand')}|{c.get('name')}"]['racks']), m, list(TRACKS))  # Nov 23: a mat keeps the racks she approved (config/mat-rack-memory.json): 'we should only have to match the mat once'
+    elif PAST.get(f"{c.get('brand')}|{c.get('name')}"): mr = list(PAST[f"{c.get('brand')}|{c.get('name')}"].most_common(1)[0][0])
     pass  # 9:02am: anywhere MR Navy was, Bam Bird Indigo
     # ALWAYS TWO mat racks (Tiffany Nov 17 2:15am: 'You're supposed to pick two racks for the mat')
     if len(mr) < 2:

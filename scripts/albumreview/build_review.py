@@ -59,6 +59,19 @@ def put(pub, im=None, src=None, maxs=None, q=84):
 
 
 def cid(fn): return re.sub(r'-mat\.jpg$', '', fn.replace(f'{SET}-mahjong-tiles-', ''))
+# Dec 1 12:19pm (Beaumont round 3 opened in her ROUND-1 order although round 2 saved a new one: "this has happened with every
+# single album where I have to do the double work"). The page seeds a new round from the manifest order, so the manifest MUST
+# carry her last saved order. Refuse otherwise (rebuild the cards after read_review.py has applied the order).
+_last = [r for r in rec.get('rounds', []) if (r.get('answers') or {}).get('order') and not (r.get('answers') or {}).get('ordering_off')]
+if _last and not os.environ.get('ORDER_OK'):
+    _o = _last[-1]['answers']['order']; _want = [x for x in _o.get('main', []) + _o.get('hol', [])]
+    _cards = (man if isinstance(man, list) else man.get('cards', []))
+    _have = [cid(c['file']) for c in _cards]
+    _w = [x for x in _want if x in _have]; _h = [x for x in _have if x in _want]
+    if _w != _h:
+        _i = next(i for i, (a, b) in enumerate(zip(_w, _h)) if a != b)
+        sys.exit(f"REFUSED: manifest order differs from her round {_last[-1]['round']} order at #{_i+1} (hers {_w[_i]}, built {_h[_i]}). "
+                 "Re-run read_review.py on that round, rebuild the cards, then build_review. (ORDER_OK=1 only if she reordered since.)")
 
 
 def slug(s): return re.sub(r'[^a-z0-9]+', '-', s.lower().replace('&', 'and').replace("'", '')).strip('-')

@@ -11,3 +11,8 @@
 - Item: Larkspur card showed B&B Avocado + Peony; her Oct 13 approval (26 live cards) is B&B Lime Green + Miss Mahjong Cornflower Blue Scalloped. Cognac, Hawthorne, Scarlett, Heron Landing got auto picks (Carrot for a natural tone).
 - Why it got through: scripts/albumcard/specs/beaumont_build.py read only config/mat-rack-memory.json, not the older registry config/mat-racks-picks.json; the colour picker had no ban on Carrot for tan/wood areas.
 - Mechanical fix: the builder now merges mat-racks-picks.json into the memory, resolves "pick:<family>" directions from the mat photo, and swaps any Carrot to PLM Oak. Her 31 calls are in mat-rack-memory.json so they follow the mat in every future album.
+
+## Beaumont round 3 page opened in her ROUND-1 order (Tiffany 12:19-12:20pm: "this has happened with every single album where I have to do the double work")
+- Item: her round-2 order (saved 2:24am, OMM up front, Elysium #10) was restored into the review db at 12:22pm (version 334); she reloaded.
+- Why: a new round seeds its order from the card manifest (review_template fresh()); the Beaumont cards were rebuilt in the round-1 order, so the page opened in it. Nothing compared the manifest with her last saved order.
+- Mechanical fix: scripts/albumreview/build_review.py now REFUSES when the manifest order differs from the last round's saved order (tested: it refuses the current Beaumont manifest at #2, Hawthorne vs Elysium).
