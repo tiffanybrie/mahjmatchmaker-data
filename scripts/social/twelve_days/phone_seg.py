@@ -1,6 +1,6 @@
 """12 Tile Sets of Christmas: 'Or be the matchmaker' Find Your Mat-ch phone segment (Tiffany Dec 1 1:01pm).
 White iPhone rising from the bottom, the brand's own mats in Table view, swiped right one by one with a heart pop.
-Usage: phone_seg.py <raw dir> <brand> <out.mp4> name1 name2 ...  (raw/<name>.png = 390x844@3 captures from fym_raws.py)"""
+Usage: phone_seg.py <raw dir> <pill text, e.g. "Anders Ruff mats · Table view"> <out.mp4> name1 name2 ...  (raw/<name>.png = 390x844@3 captures from fym_raws.py)"""
 import sys, os, subprocess, math, shutil
 from PIL import Image, ImageDraw, ImageFont
 from playwright.sync_api import sync_playwright
@@ -15,7 +15,7 @@ body{{margin:0}}.c{{width:1080px;height:1920px;background:repeating-linear-gradi
 .in{{width:100%;height:100%;background:#f7ede3;border-radius:20px;text-align:center;padding-top:200px;box-sizing:border-box}}
 h1{{font:92px/1 Cap;color:#b3122b;margin:0}}h2{{font:78px/1.05 Cap;color:#1d6b3f;margin:6px 0 0}}h2 i{{font:italic 600 82px PF}}
 .p{{display:inline-block;margin-top:22px;background:#1d6b3f;color:#fff;font:700 34px Bit;padding:12px 30px;border-radius:40px}}</style></head>
-<body><div class="c"><div class="in"><h1>Or be the matchmaker</h1><h2>in Find <i>Your</i> Mat-ch</h2><div class="p">{brand} mats · Table view</div></div></div></body></html>'''
+<body><div class="c"><div class="in"><h1>Or be the matchmaker</h1><h2>in Find <i>Your</i> Mat-ch</h2><div class="p">{brand}</div></div></div></body></html>'''
 open(wd + '/bg.html', 'w').write(html)
 with sync_playwright() as p:
     b = p.chromium.launch(); pg = b.new_page(viewport={'width': W, 'height': H}); pg.goto('file://' + wd + '/bg.html'); pg.wait_for_timeout(700)

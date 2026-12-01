@@ -17,3 +17,4 @@
 - Why: a new round seeds its order from the card manifest (review_template fresh()); the Beaumont cards were rebuilt in the round-1 order, so the page opened in it. Nothing compared the manifest with her last saved order.
 - Mechanical fix: scripts/albumreview/build_review.py now REFUSES when the manifest order differs from the last round's saved order (tested: it refuses the current Beaumont manifest at #2, Hawthorne vs Elysium).
 - 2026-12-01 Rule (Nov 23 'no link in bio' kept slipping into album grids/reels): scripts/social/albumgrid build.py + reel.py now print 'Comment ALBUM to see all N'.
+- 2026-12-01 Reel cover gate false-FAILed holiday covers whose real photo is plain (white table / dark plaid): fix = config/reel-cover-ok.json, written by the TALL=1 generator with its source photo; the gate prints the reason instead of failing.
