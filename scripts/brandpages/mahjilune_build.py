@@ -96,6 +96,6 @@ body=f'''{style}
 '''
 open(f'{REPO}/brand-pages/mahjilune.html','w').write(body)
 json.dump({"title":"Mahjilune Discount Code: MAHJMATCH | Mahj Matchmaker","url":"/mahjilune-discount-code",
- "description":"Mahjilune discount code MAHJMATCH"+(f" for {PCT}" if PCT else "")+" on illustrated mahjong mats: Martini, Oyster Hour, 19th Hole, Riviera, Peacock and seasonal designs.",
+ "description":"Mahjilune discount code MAHJMATCH"+(f" for {PCT}" if PCT else " on")+" illustrated mahjong mats: Martini, Oyster Hour, 19th Hole, Riviera, Peacock and seasonal designs.",
  "status":"V1 STAGED Dec 1 2026; publish on GoAffPro approval (fill PCT first)."},open(f'{REPO}/brand-pages/mahjilune-seo.json','w'),indent=1,ensure_ascii=False)
 print('ok',len(body))
