@@ -1,0 +1,456 @@
+{
+ "_note": "PLM Spirit of Christmas album DRAFT (Dec 1 2026, 12 Days of Christmas Day 11): her 10 FYM picks first (group yours), then PLM's own holiday mats, then Claude's by-sight red/green Christmas mats (the white tiles carry red, green, blue, orange and gold).",
+ "groups": {
+  "tnt": "TNT recs",
+  "yours": "Your Find Your Mat-ch picks",
+  "picks": "Claude's candidates",
+  "holiday": "Holiday"
+ },
+ "mats": [
+  {
+   "group": "tnt",
+   "name": "Christmas Lights",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/christmas-lights-mahjong-mat",
+   "img": "assets/albums/spirit-of-christmas/adds/lets-be-besties-christmas-lights.jpg",
+   "why": "TNT rec · Christmas Lights · Let's Be Besties (Laurie Warschoff Goldstein, Nov 26).",
+   "retired": false,
+   "holiday": true,
+   "lowres": false,
+   "tnt": true
+  },
+  {
+   "group": "tnt",
+   "name": "Sleigh All Day Mat",
+   "brand": "Mahj Mood",
+   "fym": "mahjmood.com/sleigh-all-day-mat",
+   "img": "assets/albums/mahjpit-merry-merry/adds/mahj-mood-sleigh-all-day-mat.jpg",
+   "why": "TNT rec · Sleigh All Day Mat · Mahj Mood (Christine Chin Warren, Nov 28 photo).",
+   "retired": false,
+   "holiday": true,
+   "lowres": false,
+   "added_round": 2,
+   "tnt": true
+  },
+  {
+   "group": "yours",
+   "name": "Spirit of Christmas",
+   "brand": "Peace Love Mahjong",
+   "fym": "peacelovemahjong.com/mahjong-mats-holiday?v=67570521473316",
+   "img": "assets/mats/plm-holiday/spirit-of-christmas.jpg",
+   "why": "TNT rec + your Find Your Mat-ch pick (racks: your FYM rack picks).",
+   "retired": false,
+   "holiday": true,
+   "lowres": false,
+   "mat_racks": [
+    "Bird & Bamboo Matcha"
+   ],
+   "mat_racks_by": "Tiffany (Find Your Mat-ch rack picks, sets.spirit-of-christmas m list)",
+   "tnt": true,
+   "box": [
+    157,
+    223,
+    1350,
+    1427
+   ]
+  },
+  {
+   "group": "yours",
+   "name": "Vintage Noel",
+   "brand": "Peace Love Mahjong",
+   "fym": "peacelovemahjong.com/mahjong-mats-holiday?v=67570521407780",
+   "img": "assets/mats/plm-holiday/vintage-noel.jpg",
+   "why": "Your Find Your Mat-ch pick for this set (racks: your FYM rack picks).",
+   "retired": false,
+   "holiday": true,
+   "lowres": false,
+   "mat_racks": [
+    "Bird & Bamboo Mauve",
+    "Bird & Bamboo Basil"
+   ],
+   "mat_racks_by": "Tiffany (Find Your Mat-ch rack picks, sets.spirit-of-christmas m list)",
+   "box": [
+    208,
+    283,
+    1279,
+    1351
+   ]
+  },
+  {
+   "group": "yours",
+   "name": "Merry Mix",
+   "brand": "Peace Love Mahjong",
+   "fym": "peacelovemahjong.com/mahjong-mats-holiday?v=67570521276708",
+   "img": "assets/mats/plm-holiday/merry-mix.jpg",
+   "why": "Your Find Your Mat-ch pick for this set (racks: your FYM rack picks).",
+   "retired": false,
+   "holiday": true,
+   "lowres": false,
+   "mat_racks": [
+    "Bird & Bamboo Cherry Red",
+    "Bird & Bamboo Light Pink"
+   ],
+   "mat_racks_by": "Tiffany (Find Your Mat-ch rack picks, sets.spirit-of-christmas m list)",
+   "box": [
+    190,
+    246,
+    1334,
+    1401
+   ]
+  },
+  {
+   "group": "yours",
+   "name": "Pretty Little Christmas",
+   "brand": "Peace Love Mahjong",
+   "fym": "peacelovemahjong.com/mahjong-mats-holiday?v=67570521375012",
+   "img": "assets/mats/plm-holiday/pretty-little-christmas.jpg",
+   "why": "Your Find Your Mat-ch pick for this set (racks: your FYM rack picks).",
+   "retired": false,
+   "holiday": true,
+   "lowres": false,
+   "mat_racks": [
+    "Bird & Bamboo Light Blue",
+    "Bird & Bamboo Forest Green"
+   ],
+   "mat_racks_by": "Tiffany (Find Your Mat-ch rack picks, sets.spirit-of-christmas m list)",
+   "box": [
+    203,
+    234,
+    1314,
+    1383
+   ]
+  },
+  {
+   "group": "yours",
+   "name": "Merry & Striped",
+   "brand": "Peace Love Mahjong",
+   "fym": "peacelovemahjong.com/mahjong-mats-holiday?v=67570521506084",
+   "img": "assets/mats/plm-holiday/merry-and-striped.jpg",
+   "why": "Your Find Your Mat-ch pick for this set (racks: your FYM rack picks).",
+   "retired": false,
+   "holiday": true,
+   "lowres": false,
+   "mat_racks": [
+    "Bird & Bamboo Brick Red",
+    "Bird & Bamboo Matcha"
+   ],
+   "mat_racks_by": "Tiffany (Find Your Mat-ch rack picks, sets.spirit-of-christmas m list)",
+   "box": [
+    272,
+    262,
+    1242,
+    1232
+   ]
+  },
+  {
+   "group": "yours",
+   "name": "Tied With A Bow",
+   "brand": "Peace Love Mahjong",
+   "fym": "peacelovemahjong.com/mahjong-mats-holiday?v=67570778439972",
+   "img": "assets/mats/plm-holiday/tied-with-a-bow.jpg",
+   "why": "Your Find Your Mat-ch pick for this set (racks: your FYM rack picks). Whole-mat crop so the red ribbon shows.",
+   "retired": false,
+   "holiday": true,
+   "lowres": false,
+   "mat_racks": [
+    "Bird & Bamboo Light Pink",
+    "Bird & Bamboo Red"
+   ],
+   "box": [
+    238,
+    252,
+    1262,
+    1276
+   ],
+   "mat_racks_by": "Tiffany (Find Your Mat-ch rack picks, sets.spirit-of-christmas m list)"
+  },
+  {
+   "group": "yours",
+   "name": "Peace Love & Mistletoe",
+   "brand": "Peace Love Mahjong",
+   "fym": "peacelovemahjong.com/mahjong-mats-holiday?v=67570521571620",
+   "img": "assets/mats/plm-holiday/peace-love-and-mistletoe.jpg",
+   "why": "Your Find Your Mat-ch pick for this set (racks: your FYM rack picks).",
+   "retired": false,
+   "holiday": true,
+   "lowres": false,
+   "mat_racks": [
+    "Bird & Bamboo Evergreen",
+    "Bird & Bamboo Flamingo"
+   ],
+   "mat_racks_by": "Tiffany (Find Your Mat-ch rack picks, sets.spirit-of-christmas m list)",
+   "box": [
+    218,
+    260,
+    1287,
+    1359
+   ]
+  },
+  {
+   "group": "yours",
+   "name": "Poinsettia & Peace",
+   "brand": "Peace Love Mahjong",
+   "fym": "peacelovemahjong.com/mahjong-mats-holiday?v=67570521440548",
+   "img": "assets/mats/plm-holiday/poinsettia-and-peace.jpg",
+   "why": "TNT rec + your Find Your Mat-ch pick (racks: your FYM rack picks).",
+   "retired": false,
+   "holiday": true,
+   "lowres": false,
+   "mat_racks": [
+    "Bird & Bamboo Cherry Red",
+    "Bird & Bamboo Magenta"
+   ],
+   "mat_racks_by": "Tiffany (Find Your Mat-ch rack picks, sets.spirit-of-christmas m list)",
+   "tnt": true,
+   "box": [
+    252,
+    252,
+    1305,
+    1290
+   ]
+  },
+  {
+   "group": "yours",
+   "name": "Nutcracker Noel - Red & Green",
+   "brand": "Peace Love Mahjong",
+   "fym": "peacelovemahjong.com/mahjong-mats-holiday?v=67570521309476",
+   "img": "assets/mats/plm-holiday/nutcracker-noel-red-and-green.jpg",
+   "why": "Your Find Your Mat-ch pick for this set (racks: your FYM rack picks).",
+   "retired": false,
+   "holiday": true,
+   "lowres": false,
+   "mat_racks": [
+    "Bird & Bamboo Radish",
+    "Bird & Bamboo Forest Green"
+   ],
+   "mat_racks_by": "Tiffany (Find Your Mat-ch rack picks, sets.spirit-of-christmas m list)",
+   "box": [
+    155,
+    197,
+    1345,
+    1395
+   ]
+  },
+  {
+   "group": "yours",
+   "name": "Nutcracker Noel - Gold",
+   "brand": "Peace Love Mahjong",
+   "fym": "peacelovemahjong.com/mahjong-mats-holiday?v=67570521342244",
+   "img": "assets/mats/plm-holiday/nutcracker-noel-gold.jpg",
+   "why": "Your Find Your Mat-ch pick for this set (racks: your FYM rack picks).",
+   "retired": false,
+   "holiday": true,
+   "lowres": false,
+   "mat_racks": [
+    "Bird & Bamboo Pistachio"
+   ],
+   "mat_racks_by": "Tiffany (Find Your Mat-ch rack picks, sets.spirit-of-christmas m list)",
+   "box": [
+    292,
+    292,
+    1695,
+    1695
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Perfectly Wrapped",
+   "brand": "Peace Love Mahjong",
+   "fym": "peacelovemahjong.com/mahjong-mats-holiday?v=67570521538852",
+   "img": "assets/mats/plm-holiday/perfectly-wrapped.jpg",
+   "why": "PLM's own holiday mat (brand first): red/green/pink on light ground.",
+   "retired": false,
+   "holiday": true,
+   "lowres": false,
+   "box": [
+    175,
+    187,
+    1336,
+    1380
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Sugarplum Plaid",
+   "brand": "Peace Love Mahjong",
+   "fym": "peacelovemahjong.com/mahjong-mats-holiday?v=67570557321508",
+   "img": "assets/mats/plm-holiday/sugarplum-plaid.jpg",
+   "why": "PLM's own holiday mat (brand first): red/green/pink on light ground.",
+   "retired": false,
+   "holiday": true,
+   "lowres": false,
+   "box": [
+    183,
+    195,
+    1329,
+    1374
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Candy Cane Lane",
+   "brand": "Peace Love Mahjong",
+   "fym": "peacelovemahjong.com/mahjong-mats-holiday?v=67570557354276",
+   "img": "assets/mats/plm-holiday/candy-cane-lane.jpg",
+   "why": "PLM's own holiday mat (brand first): red/green/pink on light ground.",
+   "retired": false,
+   "holiday": true,
+   "lowres": false,
+   "box": [
+    179,
+    192,
+    1330,
+    1374
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Merrywood",
+   "brand": "Britt Mills",
+   "fym": "brittmillsdesign.com/merrywood-neoprene-mahjong-mat-arriving-late-october",
+   "img": "assets/colorcards/deco/mats/britt-mills-merrywood.jpg",
+   "why": "forest green with a red evergreen-tree border -- her tree tiles' own forest green + cherry.",
+   "retired": false,
+   "holiday": true,
+   "lowres": false
+  },
+  {
+   "group": "picks",
+   "name": "Tartan Tidings",
+   "brand": "Anders Ruff",
+   "fym": "shop.andersruff.com/tartan-tidings-mahjong-mat",
+   "img": "assets/colorcards/origami/mats/anders-ruff-tartan-tidings.jpg",
+   "why": "red tartan plaid, also year-round (CLAUDE.md also_year_round list).",
+   "retired": false,
+   "holiday": true,
+   "lowres": false
+  },
+  {
+   "group": "picks",
+   "name": "Classic Very Merry Mahj",
+   "brand": "Anders Ruff",
+   "fym": "shop.andersruff.com/classic-very-merry-mahj-mahjong-mat",
+   "img": "assets/albums/mahjpit-merry-merry/adds/anders-ruff-classic-very-merry-mahj.jpg",
+   "why": "pistachio green with red and the ornament corners: her seafoam and red together.",
+   "retired": false,
+   "holiday": true,
+   "lowres": false,
+   "added_round": 2
+  },
+  {
+   "group": "picks",
+   "name": "Watercolor Christmas Tree",
+   "brand": "Anders Ruff",
+   "fym": "shop.andersruff.com/watercolor-christmas-tree-mahjong-mat",
+   "img": "assets/albums/mahjpit-merry-merry/adds/anders-ruff-watercolor-christmas-tree.jpg",
+   "why": "lime green centre in a red frame: the gold-green of her trees with her red.",
+   "retired": false,
+   "holiday": true,
+   "lowres": false,
+   "added_round": 2
+  },
+  {
+   "group": "picks",
+   "name": "Evergreen & Tartan",
+   "brand": "Anders Ruff",
+   "fym": "shop.andersruff.com/evergreen-tartan-mahjong-mat",
+   "img": "assets/albums/mahjpit-merry-merry/adds/anders-ruff-evergreen-tartan.jpg",
+   "why": "forest-green tartan with red bows: her pines on a deep green.",
+   "retired": false,
+   "holiday": true,
+   "lowres": false,
+   "added_round": 2
+  },
+  {
+   "group": "picks",
+   "name": "Holly Berry Mat",
+   "brand": "Mahj Mood",
+   "fym": "mahjmood.com/holly-berry-mat",
+   "img": "assets/albums/mahjpit-merry-merry/adds/mahj-mood-holly-berry-mat.jpg",
+   "why": "forest green with red poinsettias and coral.",
+   "retired": false,
+   "holiday": true,
+   "lowres": false,
+   "added_round": 2
+  },
+  {
+   "group": "picks",
+   "name": "Yuletide",
+   "brand": "Oh My Mahjong",
+   "fym": "www.ohmymahjong.com/yuletide-mat-in-tube",
+   "img": "assets/albums/mahjpit-merry-merry/adds/oh-my-mahjong-yuletide.jpg",
+   "why": "emerald plaid with red ribbons and gold.",
+   "retired": false,
+   "holiday": true,
+   "lowres": false,
+   "added_round": 2
+  },
+  {
+   "group": "picks",
+   "name": "Plaid Tidings",
+   "brand": "My Fair Mahjong",
+   "fym": "myfairmahjong.com/mahjong-mat-plaid-tidings",
+   "img": "assets/albums/mahjpit-merry-merry/adds/my-fair-mahjong-plaid-tidings.jpg",
+   "why": "red and green plaid scallops round a deep green centre.",
+   "retired": false,
+   "holiday": true,
+   "lowres": false,
+   "added_round": 2,
+   "box": [
+    114,
+    112,
+    966,
+    967
+   ],
+   "box_why": "Dec 1: trimmed to the mat (white product background)"
+  },
+  {
+   "group": "picks",
+   "name": "Folk Christmas Reindeer",
+   "brand": "Amazon",
+   "fym": "www.amazon.com/dp/B0HD73R4PF",
+   "img": "assets/albums/mahjpit-merry-merry/adds/amazon-folk-christmas-reindeer.jpg",
+   "why": "cream folk reindeer in red, green and gold.",
+   "retired": false,
+   "holiday": true,
+   "lowres": true,
+   "added_round": 2
+  },
+  {
+   "group": "picks",
+   "name": "Tipsy Christmas",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/tipsy-cristmas-mahjong-mat",
+   "img": "assets/albums/mahjpit-merry-merry/adds/let-s-be-besties-tipsy-christmas.jpg",
+   "why": "forest green with a red centre and martini glasses.",
+   "retired": false,
+   "holiday": true,
+   "lowres": true,
+   "added_round": 2
+  },
+  {
+   "group": "picks",
+   "name": "Christmas Holly & Bows",
+   "brand": "Etsy",
+   "fym": "www.etsy.com/listing/4576618613/christmas-mahjong-mat",
+   "img": "assets/albums/mahjpit-merry-merry/adds/etsy-christmas-holly-bows.jpg",
+   "why": "cream with red bows and holly.",
+   "retired": false,
+   "holiday": true,
+   "lowres": true,
+   "added_round": 2
+  },
+  {
+   "group": "picks",
+   "name": "Christmas Ribbon Rhapsody",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/christmas-ribbon-rhapsody",
+   "img": "assets/albums/mahjpit-merry-merry/adds/let-s-be-besties-christmas-ribbon-rhapsody.jpg",
+   "why": "a gold tree on red with red and green ribbon stripes.",
+   "retired": false,
+   "holiday": true,
+   "lowres": true,
+   "added_round": 2
+  }
+ ]
+}

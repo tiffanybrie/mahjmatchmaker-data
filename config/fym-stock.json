@@ -11789,6 +11789,16 @@
 "in": true,
 "how": "product page .js read Nov 30 (config/fym-adds-nov30-v1245.json)",
 "price": 110.0
+},
+"m:www.mahjongbysi.com/the-sanctuary-mahjong-mat": {
+"in": true,
+"how": "product page .js read Nov 30 (config/fym-adds-dec01-v1251.json)",
+"price": 90.0
+},
+"m:www.ohmymahjong.com/grand-bloom-mat": {
+"in": false,
+"how": "product page .js read Nov 30 (config/fym-adds-dec01-v1252.json)",
+"price": 70.0
 }
 }
 }

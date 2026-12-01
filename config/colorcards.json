@@ -2117,6 +2117,83 @@
    "mats_source": "PENDING: by-sight pool pull not yet run (Nov 25 11:55am)",
    "racks_source": "Claude's own picks from the Bird & Bamboo paint table (no PLM racks of its own in the catalog)",
    "_nov25": "Backs/faces measured by eye from assets/tiles/album/plm-merry-nutcracker.jpg + box photo (peacelovemahjong.com product photos): ivory-white tile body, pine-green box + tree mat, ballet-pink scalloped box trim and ribbon; hand-drawn nutcracker ballet figures in candy pink, forest green, seafoam teal, cherry red and gold ink across the tile faces."
+  },
+  "spirit-of-christmas": {
+   "name": "Spirit of Christmas",
+   "col": "#b3202c",
+   "brand": "Peace Love Mahjong",
+   "sub": "A classic family-movie Christmas on crisp white tiles",
+   "backs": [
+    [
+     "IVORY WHITE",
+     "#f6f3ec",
+     "tile body"
+    ],
+    [
+     "CHERRY RED",
+     "#b3202c",
+     "box + racks"
+    ],
+    [
+     "PINE GREEN",
+     "#1d6b3a",
+     "holly back"
+    ]
+   ],
+   "faces": [
+    [
+     "CHERRY RED",
+     "#c8202e"
+    ],
+    [
+     "PINE GREEN",
+     "#1f7a3a"
+    ],
+    [
+     "ROYAL BLUE",
+     "#2f5fa8"
+    ],
+    [
+     "TANGERINE",
+     "#e2622a"
+    ],
+    [
+     "GOLDEN YELLOW",
+     "#e8b52a"
+    ]
+   ],
+   "racks": [
+    "Peace Love Mahjong Red",
+    "Peace Love Mahjong Dark Green"
+   ],
+   "rack_imgs": {
+    "Peace Love Mahjong Red": "assets/racks/card/peace-love-mahjong-red.png",
+    "Peace Love Mahjong Dark Green": "assets/racks/card/peace-love-mahjong-dark-green.png"
+   },
+   "tile": "assets/tiles/album/plm-spirit-of-christmas.jpg",
+   "tag": [
+    "Moose mugs, jelly of the month & a leg lamp",
+    "in red, green, blue & gold on white tiles"
+   ],
+   "profile_line": [
+    "Moose mugs, jelly of the month & a leg lamp",
+    "in red, green, blue & gold on white tiles"
+   ],
+   "mats": [
+    "Spirit of Christmas",
+    "Vintage Noel",
+    "Merry & Striped"
+   ],
+   "mat_imgs": {
+    "Spirit of Christmas": "assets/mats/plm-holiday/spirit-of-christmas.jpg",
+    "Vintage Noel": "assets/mats/plm-holiday/vintage-noel.jpg",
+    "Merry & Striped": "assets/mats/plm-holiday/merry-and-striped.jpg"
+   },
+   "shop": "Shop Spirit of Christmas · Peace Love Mahjong",
+   "shop_m": "Shop Spirit of Christmas · Peace Love Mahjong",
+   "mats_source": "Her own Find Your Mat-ch picks for this set (FYM sets.spirit-of-christmas m list), first three.",
+   "racks_source": "PLM's own Red + Dark Green racks (brand first; the PLM listing photo shows the set on red racks).",
+   "_dec01": "Faces measured by eye from PLM listing images (SpiritofChristmas-2.png 2400px): red, green, blue, orange, gold on white tiles."
   }
  },
  "_note_oct19_catchup": "Oct 19 catch-up: shangri-la, lilac-soiree, preppy-soiree, spring-love, sunday-tile-set got mat_imgs/rack_imgs and were rendered with the existing style. They use 'tag' (factual). When Tiffany approves the Papaya profile_line style, add profile_line to each set and re-run build.py <key>; nothing else changes."
