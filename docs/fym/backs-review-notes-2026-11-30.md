@@ -17,3 +17,12 @@ Source: review page claude.ai/artifact/PW8ukJNHs2U3XhwaejpUKq (db collection `ve
 6. **Pearlescent:** better, but still low resolution.
 7. **Emerald:** it is OMM Emerald (not malachite); could be better.
 - OK as is: Bam Bird Classic x3, Deco x3, EMW Emerald/Periwinkle, MCM x2, Origami, Boots & Bubbles Blue; YMI God of Fortune, Harbor Mint/Tide, Huntington, Indigo Bay, Koi, Panda, Pattaya, Peony, Pepper, Rosehill, Toucan; Anders Ruff Bams & Bubbly; Averill Charleston Garden No. 8 (both), Monet's Garden; Bam! Art Deco.
+
+## Tiffany Dec 1 11:16am (through Miss Mahjong + Oh My Mahjong notes in progress) — STANDING RULES
+- Every back is CUT from a real photo of that set's back (brand listing photos: curl /products/<handle>.json, look at ALL images), never a measured flat colour. Papaya Spritz (minus the black dot upper-left) and My Fair Style Your Life are the bar: real texture, reflection, dimension.
+- Pattern / logo / insignia backs: NOT allowed in Table view until a real cut is made and looked at; until then grayed out. No odd crops.
+- Blank tiles are FACES (blank face), never the back. A back source must show the back side.
+- Variation: if real backs vary (tortoise, marble, pearl), use several cuts, one per tile.
+- Gloss/glassiness: comes from the real photo cut, not a painted streak where a photo exists.
+- Tile SHAPE: per-brand proportions measured from photos (OMM is shorter/wider than our current shape). Default shape: shorter and wider than now.
+- Claude does the full first pass for every set BEFORE her review; she checks, she does not research.
