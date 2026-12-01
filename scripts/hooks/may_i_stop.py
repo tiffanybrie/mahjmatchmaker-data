@@ -8,6 +8,14 @@ import json, os, sys
 try: d = json.load(sys.stdin)
 except Exception: d = {}
 if d.get('stop_hook_active'): sys.exit(0)
+# Dec 1 2026 (Lemondrop page sat 6 days after approval): an approved brand with no live code page blocks the stop.
+try:
+    import subprocess
+    _r=os.environ.get('CLAUDE_PROJECT_DIR') or os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+    _nb=subprocess.run(['python3','scripts/checks/new_brand_floor.py'],cwd=_r,capture_output=True,text=True,timeout=15).stdout.strip()
+    if _nb:
+        print('YOU MAY NOT STOP: an approved partner has no live code page / codes-page row. Build and publish it now (Main does it, in her Chrome).\n'+_nb,file=sys.stderr); sys.exit(2)
+except Exception: pass
 R = os.environ.get('CLAUDE_PROJECT_DIR') or os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 try: lines = [l for l in open(os.path.join(R, 'docs/OVERDUE.md'), encoding='utf-8').read().split('\n') if l.startswith('- since ')]
 except Exception: sys.exit(0)

@@ -81,6 +81,15 @@
    "note": "V1 built Nov 19 (brand-pages/spools.html, scripts/brandpages/spools_build.py); NOT LIVE until MAHJMATCH is confirmed for Spools (GoAffPro invite Nov 18 11:33pm ET). On publish send her the link for her personal note + favorites.",
    "asked": [],
    "her_notes": ""
+  },
+  "Lemondrop Mahjong Co.": {
+   "url": "https://www.mahjmatchmaker.com/lemondrop-mahjong-discount-code",
+   "status": "pending",
+   "note": "V1 live Dec 1 2026 12:58am (brand-pages/lemondrop-mahjong-co.html, scripts/brandpages/lemondrop_build.py). No 'favorites' wording used. Waiting on her personal note.",
+   "asked": [
+    "2026-12-01"
+   ],
+   "her_notes": ""
   }
  }
 }

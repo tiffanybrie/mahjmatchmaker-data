@@ -1,0 +1,195 @@
+<style>
+.mmbg{--ink:#1e3a5f;--rose:#c8456f;--blush:#fdf2f5;--sand:#faf7f2;--line:#ead9df;max-width:880px;margin:0 auto;background:#fff;padding:36px 40px;border-radius:18px;color:var(--ink);line-height:1.65;font-size:17px}
+.mmbg *{box-sizing:border-box}
+.mmbg h1,.mmbg h2,.mmbg h3,.mmbg p,.mmbg li{color:var(--ink)}
+.mmbg a{color:var(--rose)}
+.mmbg .hero{position:relative;border-radius:20px;overflow:hidden;background:var(--sand)}
+.mmbg .hero img{display:block;width:100%;height:360px;object-fit:cover}
+.mmbg .hero-txt{padding:28px 36px 30px;background:#fff;margin:-70px 24px 0;position:relative;border-radius:16px;box-shadow:0 8px 30px rgba(30,58,95,.10)}
+.mmbg .eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:.72em;font-weight:700;color:var(--rose);margin:0 0 6px}
+.mmbg h1{font-size:2.3em;line-height:1.15;margin:0 0 10px}
+.mmbg .dek{font-size:1.08em;margin:0;opacity:.9}
+.mmbg section{margin:46px 0}
+.mmbg h2{font-size:1.55em;margin:0 0 14px;line-height:1.25}
+.mmbg .note{background:var(--sand);border-left:4px solid var(--rose);border-radius:0 14px 14px 0;padding:22px 26px}
+.mmbg .note p{margin:0 0 12px}.mmbg .note p:last-child{margin:0}
+.mmbg .sig{font-style:italic;font-weight:600}
+.mmbg .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.mmbg .card{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.mmbg .card img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;background:var(--sand)}
+.mmbg .card .in{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.mmbg .card h3{font-size:1.08em;margin:0}
+.mmbg .card p{margin:0;font-size:.95em}
+.mmbg .card .go{margin-top:auto;font-weight:700;text-decoration:none;font-size:.92em}
+.mmbg .tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.mmbg .tiles a{text-decoration:none;color:var(--ink)}
+.mmbg .tiles img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:12px;display:block}
+.mmbg .tiles span{display:block;font-weight:600;font-size:.92em;margin-top:6px}
+.mmbg .feat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;list-style:none;padding:0;margin:0}
+.mmbg .feat li{margin:0}
+.mmbg .feat a{display:block;padding:14px 16px;border:1px solid var(--line);border-radius:12px;text-decoration:none;color:var(--ink);background:#fff}
+.mmbg .feat a b{display:block;color:var(--rose);font-size:.75em;text-transform:uppercase;letter-spacing:.1em}
+.mmbg .perk{display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:var(--blush);border-radius:16px;padding:20px 24px}
+.mmbg .perk p{margin:0}
+.mmbg .perk .code{font-weight:800;letter-spacing:.08em;color:var(--rose)}
+.mmbg .btn{display:inline-block;background:var(--rose);color:#fff!important;padding:11px 22px;border-radius:999px;text-decoration:none;font-weight:700;font-size:.95em}
+.mmbg details{border-bottom:1px solid var(--line);padding:12px 0}
+.mmbg summary{cursor:pointer;font-weight:700}
+.mmbg details p{margin:8px 0 0}
+.mmbg .more{display:flex;flex-wrap:wrap;gap:8px}
+.mmbg .more a{border:1px solid var(--line);border-radius:999px;padding:6px 14px;text-decoration:none;font-size:.88em;color:var(--ink);background:#fff}
+.mmbg .small{font-size:.82em;opacity:.75}
+@media(max-width:700px){.mmbg{font-size:16px;padding:22px 16px}.mmbg .hero img{height:230px}.mmbg .hero-txt{margin:-40px 12px 0;padding:20px}.mmbg h1{font-size:1.8em}.mmbg .grid,.mmbg .feat{grid-template-columns:1fr}.mmbg .tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.mmbg .me{display:flex;gap:16px;align-items:center;margin:0 0 16px}.mmbg .me img{width:76px;height:76px;border-radius:50%;object-fit:cover;flex:0 0 76px;border:3px solid #fff;box-shadow:0 2px 10px rgba(30,58,95,.15)}.mmbg .me strong{display:block;font-size:1.05em}.mmbg .me span{display:block;font-size:.88em;opacity:.8}
+
+
+.mmbg .tiles.four{grid-template-columns:repeat(4,minmax(0,1fr))}
+.mmbg .tiles small{display:block;font-size:.8em;margin-top:2px}
+.mmbg .tiles small a{color:var(--rose);font-weight:600}
+@media(max-width:700px){.mmbg .tiles.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<div class="mmbg">
+<div class="hero">
+<img src="https://cdn.shopify.com/s/files/1/0803/6797/6698/files/ooh-la-tile-and-mat-bundle-929.webp?v=1792174406" style="object-position:50% 50%" alt="Lemondrop Mahjong Co. Ooh La La! Paris tiles and mat">
+<div class="hero-txt">
+<p class="eyebrow">Brand guide</p>
+<h1>Lemondrop Mahjong Co.</h1>
+<p class="dek">Paris-themed, hand-painted mahjong tiles and neoprene mats. Plus, my Lemondrop discount code for readers.</p>
+</div>
+</div>
+<div class="perk perk-top" style="margin:22px 0 4px">
+<p><strong>A thank-you for Mahj Matchmaker readers:</strong> use code <span class="code">MAHJMATCH</span> for 10% off at Lemondrop Mahjong Co.</p>
+<a class="btn" href="https://lemondropmahjongco.com?sca_ref=12727873.yV06Zj0ibIwHM" target="_blank" rel="sponsored noopener">Visit Lemondrop</a>
+</div>
+<section>
+<h2>About Lemondrop Mahjong Co.</h2>
+<div class="note">
+<p>Lemondrop started after a trip to Paris. Its founder came home wanting a Paris-themed mahjong set, couldn&rsquo;t find one, and started sketching one out with friends. Those sketches became the Ooh La La! tiles.</p>
+<p>The shop now carries the Paris tiles, a matching Paris mat, a line of neoprene mahjong mats, and bags and accessories for game night.</p>
+</div>
+</section>
+<section>
+<h2>Lemondrop tile sets</h2>
+<div class="grid">
+<div class="card">
+<img src="https://cdn.shopify.com/s/files/1/0803/6797/6698/files/ooh-la-tiles-tile-226.webp?v=1792174388" alt="Lemondrop Mahjong Co. Ooh La La! Tiles" loading="lazy">
+<div class="in">
+<h3>Ooh La La! Tiles</h3>
+<p>A Paris-themed American mahjong set: white acrylic tiles, laser engraved and hand painted, inspired by caf&eacute;-lined streets and patisserie windows. $350.</p>
+<a class="go" href="https://lemondropmahjongco.com/products/ohh-la-la-tiles?sca_ref=12727873.yV06Zj0ibIwHM" target="_blank" rel="sponsored noopener">Shop it &rarr;</a>
+</div>
+</div>
+<div class="card">
+<img src="https://cdn.shopify.com/s/files/1/0803/6797/6698/files/ooh-la-tile-and-mat-bundle-929.webp?v=1792174406" alt="Lemondrop Mahjong Co. Ooh La La! Tile and Mat Bundle" loading="lazy">
+<div class="in">
+<h3>Ooh La La! Tile and Mat Bundle</h3>
+<p>The Paris tiles with the matching Paris neoprene mat. $410.</p>
+<a class="go" href="https://lemondropmahjongco.com/products/ooh-la-la-tile-and-mat-bundle?sca_ref=12727873.yV06Zj0ibIwHM" target="_blank" rel="sponsored noopener">Shop it &rarr;</a>
+</div>
+</div>
+</div>
+</section>
+<section>
+<h2>Lemondrop mahjong mats</h2>
+<div class="grid">
+<div class="card">
+<img src="https://cdn.shopify.com/s/files/1/0803/6797/6698/files/paris-mahjong-mat-364.webp?v=1792175011" alt="Lemondrop Mahjong Co. Paris Mahjong Mat" loading="lazy">
+<div class="in">
+<h3>Paris Mahjong Mat</h3>
+<p>Soft florals and Parisian architectural details on non-slip neoprene. Made to match the Ooh La La! tiles. $75.</p>
+<a class="go" href="https://lemondropmahjongco.com/products/paris-mahjong-mat?sca_ref=12727873.yV06Zj0ibIwHM" target="_blank" rel="sponsored noopener">Shop it &rarr;</a>
+</div>
+</div>
+<div class="card">
+<img src="https://cdn.shopify.com/s/files/1/0803/6797/6698/files/midnight-botanicals-mat-mahjong-992.webp?v=1792174544" alt="Lemondrop Mahjong Co. Midnight Botanicals Mat" loading="lazy">
+<div class="in">
+<h3>Midnight Botanicals Mat</h3>
+<p>Pink, plum, lavender and green florals around a deep navy center. $80.</p>
+<a class="go" href="https://lemondropmahjongco.com/products/midnight-botanicals-mat?sca_ref=12727873.yV06Zj0ibIwHM" target="_blank" rel="sponsored noopener">Shop it &rarr;</a>
+</div>
+</div>
+<div class="card">
+<img src="https://cdn.shopify.com/s/files/1/0803/6797/6698/files/well-plaid-mat-mahjong-858.webp?v=1792298384" alt="Lemondrop Mahjong Co. Well Plaid Mat" loading="lazy">
+<div class="in">
+<h3>Well Plaid Mat</h3>
+<p>Slate blue-gray and warm brown plaid with a diamond center. 33-inch, 3 mm neoprene. $80.</p>
+<a class="go" href="https://lemondropmahjongco.com/products/peaky-bams?sca_ref=12727873.yV06Zj0ibIwHM" target="_blank" rel="sponsored noopener">Shop it &rarr;</a>
+</div>
+</div>
+<div class="card">
+<img src="https://cdn.shopify.com/s/files/1/0803/6797/6698/files/floral-affair-mat-mahjong-598.webp?v=1792174938" alt="Lemondrop Mahjong Co. Floral Affair Mat" loading="lazy">
+<div class="in">
+<h3>Floral Affair Mat</h3>
+<p>A neoprene mahjong mat in a full floral print. $80.</p>
+<a class="go" href="https://lemondropmahjongco.com/products/floral-affair-mat?sca_ref=12727873.yV06Zj0ibIwHM" target="_blank" rel="sponsored noopener">Shop it &rarr;</a>
+</div>
+</div>
+<div class="card">
+<img src="https://cdn.shopify.com/s/files/1/0803/6797/6698/files/mahjic-carpet-mat-mahjong-548.webp?v=1792174573" alt="Lemondrop Mahjong Co. Mahjic Carpet Mat" loading="lazy">
+<div class="in">
+<h3>Mahjic Carpet Mat</h3>
+<p>A rug-inspired neoprene mahjong mat. $80.</p>
+<a class="go" href="https://lemondropmahjongco.com/products/mahjic-carpet-mat?sca_ref=12727873.yV06Zj0ibIwHM" target="_blank" rel="sponsored noopener">Shop it &rarr;</a>
+</div>
+</div>
+<div class="card">
+<img src="https://cdn.shopify.com/s/files/1/0803/6797/6698/files/teal-of-the-wild-mahjong-mat-416.webp?v=1792174833" alt="Lemondrop Mahjong Co. Teal of the Wild Mat" loading="lazy">
+<div class="in">
+<h3>Teal of the Wild Mat</h3>
+<p>A teal neoprene mahjong mat. $80.</p>
+<a class="go" href="https://lemondropmahjongco.com/products/teal-of-the-wild-mahjong-mat?sca_ref=12727873.yV06Zj0ibIwHM" target="_blank" rel="sponsored noopener">Shop it &rarr;</a>
+</div>
+</div>
+</div>
+</section>
+<section>
+<h2>Bags and accessories</h2>
+<div class="grid">
+<div class="card">
+<img src="https://cdn.shopify.com/s/files/1/0803/6797/6698/files/woven-neoprene-carry-all-bag-and-pouch-arctic-blue-accessories-669.webp?v=1792175267" alt="Lemondrop Mahjong Co. Woven Neoprene Carry-All Bag and Pouch" loading="lazy">
+<div class="in">
+<h3>Woven Neoprene Carry-All Bag and Pouch</h3>
+<p>Fits tiles, racks, mat and accessories, with a matching tile pouch. $140.</p>
+<a class="go" href="https://lemondropmahjongco.com/products/woven-neoprene-carry-all-bag-and-pouch?sca_ref=12727873.yV06Zj0ibIwHM" target="_blank" rel="sponsored noopener">Shop it &rarr;</a>
+</div>
+</div>
+<div class="card">
+<img src="https://cdn.shopify.com/s/files/1/0803/6797/6698/files/mahjong-card-holder-pink-accessories-568.webp?v=1792174446" alt="Lemondrop Mahjong Co. Mahjong Card Holder" loading="lazy">
+<div class="in">
+<h3>Mahjong Card Holder</h3>
+<p>Holds your card upright at the table. $17.</p>
+<a class="go" href="https://lemondropmahjongco.com/products/mahjong-card-holder?sca_ref=12727873.yV06Zj0ibIwHM" target="_blank" rel="sponsored noopener">Shop it &rarr;</a>
+</div>
+</div>
+</div>
+</section>
+<section>
+<h2>Lemondrop Discount Code</h2>
+<div class="perk">
+<p><strong>A thank-you for Mahj Matchmaker readers:</strong> use code <span class="code">MAHJMATCH</span> for 10% off at Lemondrop Mahjong Co. Shop through my link so the code tracks.</p>
+<a class="btn" href="https://lemondropmahjongco.com?sca_ref=12727873.yV06Zj0ibIwHM" target="_blank" rel="sponsored noopener">Visit Lemondrop</a>
+</div>
+</section>
+<section>
+<h2>Questions about Lemondrop Mahjong Co.</h2>
+<details><summary>Is there a Lemondrop Mahjong Co. discount code?</summary><p>Yes. Use code MAHJMATCH at checkout on lemondropmahjongco.com for 10% off.</p></details>
+<details><summary>What are the Lemondrop Ooh La La! tiles?</summary><p>A Paris-themed American mahjong set. Lemondrop makes the tiles from white acrylic, laser engraves them and hand paints each one.</p></details>
+<details><summary>Is there a mat that matches the Paris tiles?</summary><p>Yes. The Paris Mahjong Mat was made to go with the Ooh La La! tiles, and Lemondrop sells the two together as the Ooh La La! Tile and Mat Bundle.</p></details>
+<details><summary>What are Lemondrop&#x27;s mahjong mats made of?</summary><p>Lemondrop&#x27;s mats are neoprene with a non-slip rubber backing; the Well Plaid mat is 33 inches square and 3 mm thick.</p></details>
+<details><summary>Can I combine the code with other offers?</summary><p>Most shops allow one discount code per order, so the code usually can&#x27;t be combined with a sale or another code.</p></details>
+</section>
+<section>
+<h2>More brands I love</h2>
+<div class="more">
+<a href="/oh-my-mahjong-discount-code">Oh My Mahjong</a>
+<a href="/miss-mahjong-discount-code">Miss Mahjong</a>
+<a href="/my-fair-mahjong-discount-code">My Fair Mahjong</a>
+<a href="/bam-bird-boutique-discount-code">Bam Bird Boutique</a>
+<a href="/peace-love-mahjong-discount-code">Peace Love Mahjong</a>
+<a href="/mahj-mood-discount-code">Mahj Mood</a>
+<a href="/mahjong-discount-codes">All brands &rarr;</a>
+</div>
+</section>
+<p class="small">Mahj Matchmaker may earn a commission when you shop through these links, at no extra cost to you. Thank you for supporting the tile match mock-ups and inspiration I share with the community.</p>
+</div>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is there a Lemondrop Mahjong Co. discount code?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Use code MAHJMATCH at checkout on lemondropmahjongco.com for 10% off."}}, {"@type": "Question", "name": "What are the Lemondrop Ooh La La! tiles?", "acceptedAnswer": {"@type": "Answer", "text": "A Paris-themed American mahjong set. Lemondrop makes the tiles from white acrylic, laser engraves them and hand paints each one."}}, {"@type": "Question", "name": "Is there a mat that matches the Paris tiles?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The Paris Mahjong Mat was made to go with the Ooh La La! tiles, and Lemondrop sells the two together as the Ooh La La! Tile and Mat Bundle."}}, {"@type": "Question", "name": "What are Lemondrop's mahjong mats made of?", "acceptedAnswer": {"@type": "Answer", "text": "Lemondrop's mats are neoprene with a non-slip rubber backing; the Well Plaid mat is 33 inches square and 3 mm thick."}}, {"@type": "Question", "name": "Can I combine the code with other offers?", "acceptedAnswer": {"@type": "Answer", "text": "Most shops allow one discount code per order, so the code usually can't be combined with a sale or another code."}}]}</script>

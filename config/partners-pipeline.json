@@ -44,14 +44,15 @@
   },
   {
    "brand": "Lemondrop Mahjong Co.",
-   "stage": "APPROVED Nov 25 2026 (UpPromote approval + 'Affiliate codes and details' email from Kari, support@lemondropmahjongco.com, Gmail thread 1a215f39684caad3; portal https://af.uppromote.com/u4wmq2-n1/login). Code confirmed in their email: MahjMatch = 10% off; 10% commission on post-discount total; paid monthly on the 1st via PayPal. Found Nov 30 by Main (pause recovery; Duet's inbox watch was paused Nov 25-29). NEXT: Duet builds + publishes the code page (onboarding), hub row, Brand Watch, newsletter, IG; Main checks + indexing request. Program rules: no coupon/deal sites, no paid ads on their brand terms, no stacking unless approved.",
+   "stage": "LIVE Dec 1 2026 12:58am ET: /lemondrop-mahjong-discount-code published by Main (code MAHJMATCH 10%, sca_ref link), codes-page row added (45), indexing requested once Dec 1. Was approved Nov 25; sat 6 days (Duet inbox watch paused Nov 25-29; Nov 30 Main wrote \"NEXT: Duet builds\" with no hand-off). NEXT: her review note (brand-page-reviews pending), Brand Watch reader, newsletter, IG, FYM products.",
    "store": "lemondropmahjongco.com",
    "approved": true,
    "approvedAt": "2026-11-25",
    "network": "UpPromote",
    "code": "MahjMatch",
    "pct": 10,
-   "affiliate_link": "https://lemondropmahjongco.com?sca_ref=12727873.yV06Zj0ibIwHM"
+   "affiliate_link": "https://lemondropmahjongco.com?sca_ref=12727873.yV06Zj0ibIwHM",
+   "slug": "lemondrop-mahjong"
   },
   {
    "brand": "Bird Bam Tiles",
@@ -62,7 +63,8 @@
    "network": "own portal (account.birdbamtiles.com)",
    "code": "MAHJMATCH",
    "pct": 10,
-   "link": "https://birdbamtiles.com/mahjmatch"
+   "link": "https://birdbamtiles.com/mahjmatch",
+   "slug": "bird-bam-tiles"
   }
  ]
 }
