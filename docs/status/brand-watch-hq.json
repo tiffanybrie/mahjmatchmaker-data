@@ -137,21 +137,6 @@
    "source_link": "https://www.instagram.com/stories/mahj_mood/"
   },
   {
-   "date": "",
-   "brand": "Miss Mahjong",
-   "partner": true,
-   "what": "Hope Chest, a new mat with a hexagon quilt print ($80), made to go with Miss Darling Lilac, drops in about 1-2 weeks. No exact date yet.",
-   "tag": "mat",
-   "new": true,
-   "urgency": "SOON",
-   "url": "https://missmahjong.com/products/hope-chest-mahjong-playing-mat",
-   "img": "https://cdn.shopify.com/s/files/1/0653/2294/2602/files/Hope-Chest-Mat-quilted-quilt-mahjong-neoprene-mat.png?v=1794972502",
-   "found": "2026-11-18T13:10",
-   "source": "IG story",
-   "source_kind": "social",
-   "source_link": "https://www.instagram.com/stories/missmahjongofficial/"
-  },
-  {
    "partner": true,
    "urgency": "LATER",
    "found": "2026-11-17T13:35",
@@ -335,9 +320,99 @@
    "url": "https://www.instagram.com/p/DgbmQiVtEgV/",
    "source": "IG post Tue 12/1 (giveaway caption)",
    "source_kind": "social"
+  },
+  {
+   "partner": true,
+   "brand": "Amahj",
+   "what": "On the Mountain Stamped Set, a new tile set inspired by snowy slopes and apres-ski, is coming soon. No date yet.",
+   "tag": "tiles",
+   "new": true,
+   "urgency": "LATER",
+   "date": "",
+   "found": "2026-12-02T13:40",
+   "url": "https://amahjline.com",
+   "source": "https://www.instagram.com/reel/DgatRYmpzn_/",
+   "source_kind": "social"
   }
  ],
  "just_dropped": [
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-02T13:40",
+   "date": "2026-12-02",
+   "day": "Wed 12/2",
+   "time": "LIVE now",
+   "brand": "Miss Mahjong",
+   "what": "NEW Hope Chest mat ($80), a hexagon quilt print made to go with Miss Darling Lilac, is in stock now.",
+   "tag": "mat",
+   "new": true,
+   "buy": "https://missmahjong.com/products/hope-chest-mahjong-playing-mat",
+   "url": "https://missmahjong.com/products/hope-chest-mahjong-playing-mat",
+   "img": "https://cdn.shopify.com/s/files/1/0653/2294/2602/files/Hope-Chest-Mat-quilted-quilt-mahjong-neoprene-mat.png?v=1794972502",
+   "source": "store",
+   "source_kind": "store",
+   "history": [
+    {
+     "found": "2026-11-18T13:10",
+     "what": "Hope Chest, a new mat with a hexagon quilt print ($80), made to go with Miss Darling Lilac, drops in about 1-2 weeks. No exact date yet."
+    }
+   ]
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-02T13:40",
+   "date": "2026-12-02",
+   "day": "Wed 12/2",
+   "time": "LIVE now",
+   "brand": "Miss Mahjong",
+   "what": "Bandit mat in Butter Yellow is back in stock.",
+   "tag": "mat",
+   "restock": true,
+   "buy": "https://missmahjong.com/products/bandit-mahjong-playing-mat",
+   "url": "https://missmahjong.com/products/bandit-mahjong-playing-mat",
+   "source": "store",
+   "source_kind": "store"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-02T13:40",
+   "date": "2026-12-02",
+   "day": "Wed 12/2",
+   "time": "LIVE now",
+   "brand": "Bespoke Mahjong",
+   "what": "The Ultimate Rack in Highlighter Pink is back in stock.",
+   "tag": "rack",
+   "restock": true,
+   "buy": "https://www.bespokemahjong.com/products/the-ultimate-rack-hottie-pink",
+   "url": "https://www.bespokemahjong.com/products/the-ultimate-rack-hottie-pink",
+   "source": "store",
+   "source_kind": "store"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-02T13:25",
+   "date": "2026-12-02",
+   "day": "Wed 12/2",
+   "time": "LIVE now",
+   "brand": "Charleston Mahjong Club",
+   "what": "New tile sets on their site: The Basics Bundle, The Bougie Bundle.",
+   "tag": "tiles",
+   "new": true,
+   "buy": "https://www.charlestonmahjongclub.com/products/the-basics-bundle",
+   "url": "https://www.charlestonmahjongclub.com/products/the-basics-bundle",
+   "img": "https://cdn.shopify.com/s/files/1/0880/7160/2481/files/IMG_1722copy.jpg?v=1781976387",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "brand_watch_autoadd (store read, no judgement step)",
+   "handles": [
+    "the-basics-bundle",
+    "copy-of-the-basics-bundle-1"
+   ]
+  },
   {
    "date": "2026-12-02",
    "brand": "Mahj Mood",
@@ -905,23 +980,6 @@
    ]
   },
   {
-   "brand": "Miss Mahjong",
-   "partner": true,
-   "new": true,
-   "urgency": "NOW",
-   "date": "2026-11-26",
-   "day": "Thu 11/26",
-   "time": "Out now",
-   "what": "NEW Black Friday bundles: Miss Cowgirl, Miss Catrina and Miss Out of Office tile sets with a mat and racks (like Miss Cowgirl Americana + Gingham mat + Peach Sorbet racks, $545), 15% off through Mon 11/30.",
-   "tag": "tiles + mat",
-   "url": "https://missmahjong.com/products/miss-cowgirl-americana-gingham-peach-sorbet-racks-bundle",
-   "buy": "https://missmahjong.com/products/miss-cowgirl-americana-gingham-peach-sorbet-racks-bundle",
-   "img": "https://cdn.shopify.com/s/files/1/0653/2294/2602/files/Miss-Cowgirl-Americana-Gingham-Mat-Peach-Sorbet-Acrylic-Racks-Black-Friday-Bundle.png?v=1795563140",
-   "found": "2026-11-30T12:46",
-   "source": "store, Main sweep Mon 11/30",
-   "source_kind": "store"
-  },
-  {
    "brand": "Mahj Mood",
    "partner": true,
    "new": true,
@@ -1348,9 +1406,9 @@
    "partner": true,
    "approved": true,
    "hidden": false,
-   "bf": true,
+   "bf": false,
    "tag": "sale",
-   "what": "Black Friday: the Secret Tile Society sale on hand-painted mats, and full-size tiles are on sale (discount shows in the cart).",
+   "what": "The Secret Tile Society sale on hand-painted mats, and full-size tiles are on sale (discount shows in the cart).",
    "day": "Thu 11/26",
    "time": "through Sat 12/12",
    "ends": "2026-12-12",
@@ -1366,12 +1424,11 @@
    "brand": "Let's Be Besties",
    "partner": true,
    "approved": true,
-   "hidden": false,
    "bf": true,
    "tag": "sale",
-   "what": "Black Friday: 20% off with their own code ONEMOREMAT.",
+   "what": "Black Friday + Cyber Monday: 20% off with their own code ONEMOREMAT, last day today (Wed 12/2).",
    "day": "Fri 11/27",
-   "time": "through Wed 12/2",
+   "time": "Last day: Wed 12/2",
    "ends": "2026-12-02",
    "date": "2026-11-30",
    "found": "2026-11-30T12:44",
@@ -1396,100 +1453,10 @@
    "buy": "https://www.letsmahj-on.com/",
    "nocode": true,
    "save_note": "Whether MAHJMATCH works on top of Holiday20 is not confirmed yet. Shop through our link.",
-   "bf": true,
+   "bf": false,
    "tag": "sale",
-   "order": 22
-  },
-  {
-   "brand": "Mini Mahjer",
-   "what": "Their biggest sale of the year: 25% off everything, no code needed.",
-   "partner": true,
-   "approved": true,
-   "hidden": false,
-   "source": "live Brand Watch block (Duet's edit), merged into the curated file by Main Nov 21",
-   "source_kind": "duet",
-   "day": "LIVE now",
-   "time": "no end date given",
-   "found": "2026-11-30T12:44",
-   "buy": "https://minimahjer.com?sca_ref=10080756.sEthzw6DMEH5JFUf",
-   "save_note": "Tested at checkout Tue 11/17, 4:00pm ET: MAHJMATCH stacks on the sale price and takes another 10% off. A $191.25 travel bundle came to $172.13 before shipping and tax.",
-   "bf": true,
-   "tag": "sale",
-   "order": 13
-  },
-  {
-   "brand": "Mahj & Vine",
-   "what": "Black Friday: every Mahj & Vine mahjong mat is $65 (regularly $70), with free US shipping and returns on mats.",
-   "partner": true,
-   "approved": true,
-   "hidden": false,
-   "source": "live Brand Watch block (Duet's edit), merged into the curated file by Main Nov 21",
-   "source_kind": "duet",
-   "day": "LIVE now",
-   "time": "no end date given",
-   "found": "2026-11-17T11:35",
-   "buy": "https://mahjandvine.com?sca_ref=10366165.hDgHZlY4LYtU0W",
-   "nocode": true,
-   "save_note": "Tested at checkout Tue 11/17, 12:15pm ET: MAHJMATCH takes another 10% off the $65 sale price, so a mat comes to $58.50.",
-   "bf": true,
-   "tag": "sale",
-   "order": 14
-  },
-  {
-   "brand": "Mah Jongg Maven",
-   "what": "Holiday sale: 5% off with code HOLIDAY5.",
-   "partner": true,
-   "approved": true,
-   "hidden": false,
-   "source": "live Brand Watch block (Duet's edit), merged into the curated file by Main Nov 21",
-   "source_kind": "duet",
-   "day": "LIVE now",
-   "time": "no end date given",
-   "found": "2026-11-17T15:45",
-   "buy": "https://mahjonggmaven.com/",
-   "nocode": true,
-   "save_note": "Tested at checkout Tue 11/17, 3:45pm ET: HOLIDAY5 takes 5% off. MAHJMATCH also takes 5%, but only one code works per order, so they don't stack. Either code saves the same.",
-   "bf": true,
-   "tag": "sale",
-   "order": 90
-  },
-  {
-   "brand": "Bam! Let's Mahjong",
-   "what": "Black Friday: 15% off taken automatically at checkout, plus free shipping on every tile set.",
-   "partner": true,
-   "approved": true,
-   "hidden": false,
-   "source": "live Brand Watch block (Duet's edit), merged into the curated file by Main Nov 21",
-   "source_kind": "duet",
-   "day": "LIVE now",
-   "time": "no end date given",
-   "found": "2026-11-20T08:45",
-   "buy": "https://bamletsmahjong.myshopify.com/mahjmatchmaker",
-   "nocode": true,
-   "save_note": "Tested at checkout Fri 11/20, 8:35am ET: MAHJMATCH can't be added on top of the automatic 15%.",
-   "bf": true,
-   "tag": "sale",
-   "order": 90
-  },
-  {
-   "tag": "sale",
-   "partner": true,
-   "approved": true,
-   "hidden": false,
-   "found": "2026-11-23T09:50",
-   "source_kind": "email",
-   "bf": true,
-   "date": "2026-11-23",
-   "day": "Mon 11/23",
-   "time": "Live now",
-   "brand": "Sweet Jojo",
-   "what": "Black Friday: 15% off sitewide.",
-   "urgency": "NOW",
-   "ends": "",
-   "buy": "https://sweetjojo.com",
-   "url": "https://sweetjojo.com",
-   "source": "email",
-   "order": 90
+   "order": 22,
+   "ends": "2026-12-04"
   },
   {
    "tag": "sale",
@@ -1564,6 +1531,25 @@
    "url": "https://theroyalmahjongsociety.com",
    "source": "Royal homepage Wed 12/2",
    "save_note": "ROYAL20 and MAHJMATCH don't both go on one order; use whichever saves more. Shop through our link."
+  },
+  {
+   "brand": "Miss Mahjong",
+   "partner": true,
+   "new": true,
+   "urgency": "NOW",
+   "date": "2026-11-26",
+   "day": "Thu 11/26",
+   "time": "Still on Wed 12/2 (no end date given)",
+   "what": "Black Friday bundles are still marked down on their site (Wed 12/2): Miss Cowgirl, Miss Catrina and Miss Out of Office tile sets with a mat and racks (like Miss Cowgirl Americana + Gingham mat + Peach Sorbet racks, $545, was $645).",
+   "tag": "tiles + mat",
+   "url": "https://missmahjong.com/products/miss-cowgirl-americana-gingham-peach-sorbet-racks-bundle",
+   "buy": "https://missmahjong.com/products/miss-cowgirl-americana-gingham-peach-sorbet-racks-bundle",
+   "img": "https://cdn.shopify.com/s/files/1/0653/2294/2602/files/Miss-Cowgirl-Americana-Gingham-Mat-Peach-Sorbet-Acrylic-Racks-Black-Friday-Bundle.png?v=1795563140",
+   "found": "2026-11-30T12:46",
+   "source": "store, Main sweep Mon 11/30",
+   "source_kind": "store",
+   "bf": true,
+   "ends": "2026-12-02"
   }
  ],
  "nonpartners": [
@@ -1684,7 +1670,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-02T09:55",
+ "updated": "2026-12-02T13:40",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
@@ -1697,6 +1683,24 @@
  ],
  "_order_note": "`order` (Nov 22 2026) sorts brand cards inside a section, low first; items without it are 50 and keep the builder's usual order. Black Friday: 11-19 = MAHJMATCH works on top of the sale, 21-29 = not confirmed yet, 31-39 = the brand has no working MAHJMATCH code yet, 90 = the sale does not stack with MAHJMATCH (bottom). Give every new Black Friday item one of these.",
  "auto": [
+  {
+   "date": "2026-12-02",
+   "brand": "Mah Jongg Maven",
+   "partner": true,
+   "kind": "drop date",
+   "what": "❋ 12 Days of Christmas Day 2 ❋🎄🎁✨☃️🎄🧣\n\nFor the 2nd Day of Christmas, Mah Jongg Maven Gave to Me... The NEW Magenta Sparkle Two Layer Tile Set! ✨\n\nTo Enter This ",
+   "url": "https://www.instagram.com/p/Dga2mFYsaqS/",
+   "src": "instagram"
+  },
+  {
+   "date": "2026-12-02",
+   "brand": "Betty June & Jeannette",
+   "partner": true,
+   "kind": "launch",
+   "what": "ICYMI, our website is live and we are swooning over some of our newest designs! 🀄️✨\n\nFrom festive seasonal favorites to chic florals and bold prints that bring ",
+   "url": "https://www.instagram.com/reel/DgbfwvHRtDd/",
+   "src": "instagram"
+  },
   {
    "date": "2026-12-01",
    "brand": "Let's Mahj On",
@@ -1744,20 +1748,20 @@
   },
   {
    "date": "2026-12-01",
-   "brand": "Charleston Mahjong Club",
+   "brand": "Mah Jongg Maven",
    "partner": true,
-   "kind": "launch",
-   "what": "2 new listings: Collab Mat: The Green In Between; Collab Mat: Joy Bomb",
-   "url": "https://www.charlestonmahjongclub.com/products/collab-mat-the-green-in-between",
-   "src": "store"
+   "kind": "drop date",
+   "what": "💗🐆✨ PRETTY IN PINK... WITH A WILD SIDE! 💅🏼🀄\n\nA closer look at our NEW Pink Leopard tiles, and OH MY GOODNESS! 😍 p.s.. they will be in our giveaway.. stay tuned ",
+   "url": "https://www.instagram.com/p/Dga5oRDo-Lm/",
+   "src": "instagram"
   },
   {
    "date": "2026-12-01",
    "brand": "Virora Mahjong",
    "partner": true,
    "kind": "launch",
-   "what": "2 new listings: Peacock Blue Magnetic Acrylic Rack & Pusher Set; Jade Green Magnetic Acrylic Rack & Pusher Set",
-   "url": "https://www.viroramahjong.com/products/peacock-blue-magnetic-acrylic-pusher",
+   "what": "6 new listings: Pomélia Mahjong Tiles; Orange Tortoiseshell Magnetic Acrylic Rack & Pusher Set; Amethyst Magnetic Acrylic Rack & Pusher Set; Pearl Pink Magnetic Acrylic Rack & Pusher Set …",
+   "url": "https://www.viroramahjong.com/products/pomelia-mahjong-tiles",
    "src": "store"
   },
   {
@@ -1905,29 +1909,11 @@
    "src": "instagram"
   },
   {
-   "date": "2026-11-27",
-   "brand": "Mini Mahjer",
-   "partner": true,
-   "kind": "sale",
-   "what": "Black Friday is here! Get 25% off site-wide now through Cyber Monday. No code needed; the discount is applied at checkout 🎄 Give the gift of family game night t",
-   "url": "https://www.instagram.com/reel/DgPvOJlBXuJ/",
-   "src": "instagram"
-  },
-  {
-   "date": "2026-11-27",
-   "brand": "Mah Jongg Maven",
-   "partner": true,
-   "kind": "sale",
-   "what": "🎄❤️🎁✨ A little something we believe in at Mah Jongg Maven…\nFAIR PRICING. ALL YEAR LONG.\nWhile big Black Friday discounts are popping up everywhere, we like to d",
-   "url": "https://www.instagram.com/reel/DgQMU4Lsec8/",
-   "src": "instagram"
-  },
-  {
    "brand": "Mahjong Studios",
    "what": "Black Friday: 30% off with Mahjong Studios' own Black Friday code, shown on their site now, plus free US shipping over $49.",
    "partner": true,
    "approved": true,
-   "hidden": false,
+   "hidden": true,
    "source": "live Brand Watch block (Duet's edit), merged into the curated file by Main Nov 21",
    "source_kind": "duet",
    "day": "LIVE now",
@@ -1939,6 +1925,7 @@
    "bf": true,
    "tag": "sale",
    "order": 90,
+   "hidden_reason": "Black Friday over (Tiffany Dec 2 10:57am)",
    "kind": "sale"
   },
   {
@@ -1959,6 +1946,15 @@
    "tag": "sale",
    "order": 90,
    "kind": "sale"
+  },
+  {
+   "date": "2026-12-02",
+   "brand": "Splash of Color",
+   "partner": true,
+   "kind": "launch",
+   "what": "5 new listings: Modern Bauhaus Scandi Designed Extended Mahjong Rack Set of 4  Scalloped Magnetic Tile Pusher; Modcentric Bauhaus Mahjong Mat  Smooth; Scandinavian Bauhaus Modern Folk Engraved American Mahjong Tiles  4Layer; Modern Nordic Scandinavian Bauhaus Mahjong Mat  Smooth …",
+   "url": "https://splashofcolorco.com/products/modern-bauhaus-scandi-designed-extended-mahjong-rack-set-of-4-scalloped-magnetic-tile-pusher",
+   "src": "store"
   },
   {
    "date": "2026-12-01",
@@ -2001,7 +1997,7 @@
    "brand": "Splash of Color",
    "partner": true,
    "kind": "launch",
-   "what": "9 new listings: The Mod Nordic Club Mahjong Mat Sleek Surface; Scandi Mod & Mahj Mahjong Mat Sleek Surface; Scandi Mod & Mahj Modern Folk American Mahjong Tiles  4Layer Engraved; The Mod Nordic Club Scandinavian Engraved American Mahjong Tiles  4 Layer …",
+   "what": "4 new listings: The Mod Nordic Club Mahjong Mat Sleek Surface; Scandi Mod & Mahj Mahjong Mat Sleek Surface; Scandi Mod & Mahj Modern Folk American Mahjong Tiles  4Layer Engraved; The Mod Nordic Club Scandinavian Engraved American Mahjong Tiles  4 Layer",
    "url": "https://splashofcolorco.com/products/the-mod-nordic-club-mahjong-mat-sleek-surface",
    "src": "store"
   }
@@ -2017,9 +2013,9 @@
   "Bougie Mahjong",
   "Piper Chase Studios"
  ],
- "updatedAt": "2026-12-02T14:30:06+00:00",
+ "updatedAt": "2026-12-02T18:29:31+00:00",
  "sources": {
-  "store_run": "2026-12-02T14:24:49+00:00",
-  "ig_run": "2026-12-01T23:27:08.881917+00:00"
+  "store_run": "2026-12-02T18:24:54+00:00",
+  "ig_run": "2026-12-02T18:28:54.122600+00:00"
  }
 }

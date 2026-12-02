@@ -441,22 +441,6 @@
    "action": "IG story Sat 11/21 ~9:30am ET: 'A couple of new SNEAKS on this @brittmillsdesign stunner' + question box. Stories check 8:37pm slot. Watch store for names/date."
   },
   {
-   "date": "",
-   "brand": "Miss Mahjong",
-   "partner": true,
-   "what": "Hope Chest, a new mat with a hexagon quilt print ($80), made to go with Miss Darling Lilac, drops in about 1-2 weeks. No exact date yet.",
-   "tag": "mat",
-   "new": true,
-   "urgency": "SOON",
-   "url": "https://missmahjong.com/products/hope-chest-mahjong-playing-mat",
-   "img": "https://cdn.shopify.com/s/files/1/0653/2294/2602/files/Hope-Chest-Mat-quilted-quilt-mahjong-neoprene-mat.png?v=1794972502",
-   "found": "2026-11-18T13:10",
-   "source": "IG story",
-   "source_kind": "social",
-   "source_link": "https://www.instagram.com/stories/missmahjongofficial/",
-   "action": "IG story Wed 11/18 (22h): 'Hope Chest mat drops in 1-2 weeks'. Store page listed, not available. Story frame saved assets/launches/miss-mahjong-hope-chest/."
-  },
-  {
    "partner": true,
    "urgency": "LATER",
    "found": "2026-11-17T13:35",
@@ -830,9 +814,99 @@
    "url": "https://www.instagram.com/p/DgbmQiVtEgV/",
    "source": "IG post Tue 12/1 (giveaway caption)",
    "source_kind": "social"
+  },
+  {
+   "partner": true,
+   "brand": "Amahj",
+   "what": "On the Mountain Stamped Set, a new tile set inspired by snowy slopes and apres-ski, is coming soon. No date yet.",
+   "tag": "tiles",
+   "new": true,
+   "urgency": "LATER",
+   "date": "",
+   "found": "2026-12-02T13:40",
+   "url": "https://amahjline.com",
+   "source": "https://www.instagram.com/reel/DgatRYmpzn_/",
+   "source_kind": "social"
   }
  ],
  "just_dropped": [
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-02T13:40",
+   "date": "2026-12-02",
+   "day": "Wed 12/2",
+   "time": "LIVE now",
+   "brand": "Miss Mahjong",
+   "what": "NEW Hope Chest mat ($80), a hexagon quilt print made to go with Miss Darling Lilac, is in stock now.",
+   "tag": "mat",
+   "new": true,
+   "buy": "https://missmahjong.com/products/hope-chest-mahjong-playing-mat",
+   "url": "https://missmahjong.com/products/hope-chest-mahjong-playing-mat",
+   "img": "https://cdn.shopify.com/s/files/1/0653/2294/2602/files/Hope-Chest-Mat-quilted-quilt-mahjong-neoprene-mat.png?v=1794972502",
+   "source": "store",
+   "source_kind": "store",
+   "history": [
+    {
+     "found": "2026-11-18T13:10",
+     "what": "Hope Chest, a new mat with a hexagon quilt print ($80), made to go with Miss Darling Lilac, drops in about 1-2 weeks. No exact date yet."
+    }
+   ]
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-02T13:40",
+   "date": "2026-12-02",
+   "day": "Wed 12/2",
+   "time": "LIVE now",
+   "brand": "Miss Mahjong",
+   "what": "Bandit mat in Butter Yellow is back in stock.",
+   "tag": "mat",
+   "restock": true,
+   "buy": "https://missmahjong.com/products/bandit-mahjong-playing-mat",
+   "url": "https://missmahjong.com/products/bandit-mahjong-playing-mat",
+   "source": "store",
+   "source_kind": "store"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-02T13:40",
+   "date": "2026-12-02",
+   "day": "Wed 12/2",
+   "time": "LIVE now",
+   "brand": "Bespoke Mahjong",
+   "what": "The Ultimate Rack in Highlighter Pink is back in stock.",
+   "tag": "rack",
+   "restock": true,
+   "buy": "https://www.bespokemahjong.com/products/the-ultimate-rack-hottie-pink",
+   "url": "https://www.bespokemahjong.com/products/the-ultimate-rack-hottie-pink",
+   "source": "store",
+   "source_kind": "store"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-02T13:25",
+   "date": "2026-12-02",
+   "day": "Wed 12/2",
+   "time": "LIVE now",
+   "brand": "Charleston Mahjong Club",
+   "what": "New tile sets on their site: The Basics Bundle, The Bougie Bundle.",
+   "tag": "tiles",
+   "new": true,
+   "buy": "https://www.charlestonmahjongclub.com/products/the-basics-bundle",
+   "url": "https://www.charlestonmahjongclub.com/products/the-basics-bundle",
+   "img": "https://cdn.shopify.com/s/files/1/0880/7160/2481/files/IMG_1722copy.jpg?v=1781976387",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "brand_watch_autoadd (store read, no judgement step)",
+   "handles": [
+    "the-basics-bundle",
+    "copy-of-the-basics-bundle-1"
+   ]
+  },
   {
    "partner": true,
    "urgency": "NOW",
@@ -4685,7 +4759,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-02T11:02",
+ "updated": "2026-12-02T13:40",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
