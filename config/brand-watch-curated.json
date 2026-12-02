@@ -491,31 +491,6 @@
    "action": "HIDDEN Nov 22: the Fri 11/20 restock is past (the restock itself is under Just dropped)."
   },
   {
-   "date": "2026-12-03",
-   "brand": "Mahj Mood",
-   "partner": true,
-   "what": "New transparent racks in Plum, Pink and Blue ($120, set of 4 with scalloped pushers). Subscribers have early access now through Wed 12/2 night; public drop is Thu 12/3 at 10am CT, in stock and ready to ship.",
-   "tag": "racks",
-   "new": true,
-   "urgency": "SOON",
-   "url": "https://mahjmood.com",
-   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/mahj-mood-transparent-blue-racks/mahj-mood-blue-racks-lake-day-mat-ig-story-nov12.jpg",
-   "found": "2026-11-30T09:40",
-   "source": "IG post Sun 11/29 2:03pm ET",
-   "source_link": "https://www.instagram.com/p/DgViMdKxq84/",
-   "action": "IG story 11/12 ~7:30pm ET Lake Day Q&A frame: 'transparent blue racks launching later this month'. Different from the wooden scalloped racks. Watch store. | IG story 11/18 Lake Day Q&A: 'Launching in stock later this month along with transparent pink and the highly anticipated transparent plum'.",
-   "history": [
-    {
-     "found": "2026-11-18T23:39",
-     "what": "Coming later in November, no date."
-    }
-   ],
-   "day": "Thu 12/3",
-   "time": "10am CT",
-   "source_kind": "social",
-   "found_note": "Mahj Mood email Tue 12/1 10am ET"
-  },
-  {
    "date": "",
    "brand": "Mahj Mood",
    "partner": true,
@@ -815,9 +790,74 @@
    "partner": true,
    "expected": "2026-12-02",
    "time": "No exact date yet"
+  },
+  {
+   "partner": true,
+   "urgency": "LATER",
+   "found": "2026-12-02T09:50",
+   "brand": "Virora Mahjong",
+   "tag": "tiles",
+   "new": true,
+   "what": "Pomélia, a new orchard-inspired tile set ($229), is listed on their site and not yet available to order. Coral-red backs with two blue layers. No date yet.",
+   "buy": "https://www.viroramahjong.com/products/pomelia-mahjong-tiles",
+   "url": "https://www.instagram.com/reel/DgbkwT1iStF/",
+   "img": "https://cdn.shopify.com/s/files/1/0734/6605/2791/files/20261202104513_11332_242.jpg?v=1796179600",
+   "source": "store + IG reel Tue 12/1",
+   "source_kind": "store"
+  },
+  {
+   "partner": true,
+   "urgency": "LATER",
+   "found": "2026-12-02T09:50",
+   "brand": "The Royal Mahjong Society",
+   "tag": "tiles",
+   "new": true,
+   "what": "The Newport collection is listed on their site, marked coming soon: Heirloom Newport tiles ($425), a full-size mat and Studio Series sets. No date yet.",
+   "buy": "https://theroyalmahjongsociety.com/products/newport-mahjong-tile-set",
+   "url": "https://theroyalmahjongsociety.com/products/newport-mahjong-tile-set",
+   "img": "https://cdn.shopify.com/s/files/1/0925/0491/6333/files/3_2.png?v=1759517797",
+   "source": "store",
+   "source_kind": "store"
+  },
+  {
+   "partner": true,
+   "urgency": "LATER",
+   "found": "2026-12-02T09:50",
+   "brand": "Middle & Main Mahjong",
+   "tag": "tiles",
+   "new": true,
+   "what": "Evergreen, a new mountain-inspired tile set, is on the way. Not released yet. No date yet.",
+   "url": "https://www.instagram.com/p/DgbmQiVtEgV/",
+   "source": "IG post Tue 12/1 (giveaway caption)",
+   "source_kind": "social"
   }
  ],
  "just_dropped": [
+  {
+   "date": "2026-12-02",
+   "brand": "Mahj Mood",
+   "partner": true,
+   "what": "NEW transparent racks in Plum, Pink and Blue ($120, set of 4 with scalloped pushers) are in stock now (their reel Wed 12/2). They were set for Thu 12/3 at 10am CT.",
+   "tag": "racks",
+   "new": true,
+   "urgency": "NOW",
+   "url": "https://www.instagram.com/reel/DgcqVKvxDD_/",
+   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/mahj-mood-transparent-blue-racks/mahj-mood-blue-racks-lake-day-mat-ig-story-nov12.jpg",
+   "found": "2026-12-02T09:50",
+   "source": "store + IG reel Wed 12/2",
+   "source_link": "https://www.instagram.com/reel/DgcqVKvxDD_/",
+   "history": [
+    {
+     "found": "2026-11-30T09:40",
+     "what": "Early access for subscribers, public drop set for Thu 12/3 10am CT."
+    }
+   ],
+   "day": "Wed 12/2",
+   "time": "LIVE now",
+   "source_kind": "store",
+   "found_note": "Mahj Mood email Tue 12/1 10am ET",
+   "buy": "https://mahjmood.com/products/transparent-acrylic-racks-and-pushers"
+  },
   {
    "partner": true,
    "urgency": "NOW",
@@ -837,27 +877,6 @@
    "added_by": "brand_watch_autoadd (store read, no judgement step)",
    "handles": [
     "leopard-andy-albert-artist-collective-mahjong-mat"
-   ]
-  },
-  {
-   "partner": true,
-   "urgency": "NOW",
-   "found": "2026-12-02T09:12",
-   "date": "2026-12-01",
-   "day": "Tue 12/1",
-   "time": "Preorder",
-   "brand": "Virora Mahjong",
-   "what": "New on their site: Pomélia Tiles.",
-   "tag": "tiles",
-   "new": true,
-   "buy": "https://www.viroramahjong.com/products/pomelia-mahjong-tiles",
-   "url": "https://www.viroramahjong.com/products/pomelia-mahjong-tiles",
-   "img": "https://cdn.shopify.com/s/files/1/0734/6605/2791/files/20261202104513_11332_242.jpg?v=1796179600",
-   "source": "store",
-   "source_kind": "store",
-   "added_by": "brand_watch_autoadd (store read, no judgement step)",
-   "handles": [
-    "pomelia-mahjong-tiles"
    ]
   },
   {
@@ -4614,7 +4633,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-02T09:35",
+ "updated": "2026-12-02T09:55",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
