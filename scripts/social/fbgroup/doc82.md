@@ -61,3 +61,5 @@ What happened Nov 24: the post went out with "@everyone" as plain text. Checked 
 2. The weekly allowance is saved for the Tuesday group post. No other post or comment uses @everyone.
 3. Post it LIVE at its time and pick @everyone from the dropdown. Never schedule a post that needs @everyone (Facebook drops the live tag on scheduled and edited posts).
 4. After publishing, open the post and confirm @everyone is a live tag (a link, not plain text). Only then may anyone say "tagged". If it is not live: tell her right away, never claim it was.
+
+## Dec 2 2026 (Tiffany): build every weekly draft from scripts/social/fbgroup/week_items.py (every partner launch since the last posted post + anything never featured). No YOLO, no brick-and-mortar news, no unnamed products, credit the maker, MAHJMATCH once, live partner count. Draft goes to her Monday as an image; posts Tuesday only on her yes.

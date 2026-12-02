@@ -259,29 +259,6 @@
    "notes": "no program likely; brand in as non-partner (Tiffany Nov 8 4:52pm); set its store host when its mats land",
    "source": "builder/fym_flags/nonpartner_allow.json + docs/ANSWERS.md 2026-11-08 4:51pm"
   },
-  "Lemondrop Mahjong Co": {
-   "route": "code-site",
-   "store_hosts": [
-    "lemondropmahjongco.com"
-   ],
-   "commission_pct": 10,
-   "notes": "Approved Nov 25 2026: code MahjMatch 10% off, 10% commission, paid monthly via PayPal (Lemondrop email Nov 26). Shopify: code goes in the cart by link (/discount/MAHJMATCH).",
-   "source": "builder/fym_flags/nonpartner_allow.json + docs/ANSWERS.md 2026-11-08 4:51pm",
-   "pending_swap": {
-    "status": "pending",
-    "why": "Tiffany Nov 8 6:20pm: link to the product page for now; swap to her affiliate link when Lemondrop approves her (UpPromote)",
-    "links": [
-     "https://lemondropmahjongco.com/products/sapphire-blooms-mahjong-mat",
-     "https://lemondropmahjongco.com/products/floral-affair-mat"
-    ],
-    "where": [
-     "https://www.mahjmatchmaker.com/deco-lagoon-mahjong-tile-matches (code block site/livepatch/deco-lagoon-album-nov08)",
-     "config/fym-catalog-adds-nov08-lagoon.json (FYM 1.19 + gallery)"
-    ],
-    "on_approval": "route -> code-site; links -> https://lemondropmahjongco.com/discount/MAHJMATCH?redirect=/products/<handle> (+ her ref param if UpPromote gives one); add to partners list + brand page; rebuild the Lagoon block and re-render the 2 cards with the 10% band if the % is known"
-   },
-   "rate_compare": "code"
-  },
   "Let's Be Besties": {
    "route": "code-site",
    "store_hosts": [
@@ -854,6 +831,29 @@
    "commission_pct": 15,
    "notes": "GoAffPro (mahjilune.goaffpro.com), approved Dec 1 2026: MAHJMATCH 10% off, 15% commission; referral link https://mahjilune.com/?ref=MAHJMATCH. Shopify store: product links use /discount/MAHJMATCH?redirect=... plus ref.",
    "source": "config/code-truth.json notes.Mahjilune",
+   "rate_compare": "code"
+  },
+  "Lemondrop Mahjong Co.": {
+   "route": "code-site",
+   "store_hosts": [
+    "lemondropmahjongco.com"
+   ],
+   "commission_pct": 10,
+   "notes": "Approved Nov 25 2026: code MahjMatch 10% off, 10% commission, paid monthly via PayPal (Lemondrop email Nov 26). Shopify: code goes in the cart by link (/discount/MAHJMATCH).",
+   "source": "builder/fym_flags/nonpartner_allow.json + docs/ANSWERS.md 2026-11-08 4:51pm",
+   "pending_swap": {
+    "status": "pending",
+    "why": "Tiffany Nov 8 6:20pm: link to the product page for now; swap to her affiliate link when Lemondrop approves her (UpPromote)",
+    "links": [
+     "https://lemondropmahjongco.com/products/sapphire-blooms-mahjong-mat",
+     "https://lemondropmahjongco.com/products/floral-affair-mat"
+    ],
+    "where": [
+     "https://www.mahjmatchmaker.com/deco-lagoon-mahjong-tile-matches (code block site/livepatch/deco-lagoon-album-nov08)",
+     "config/fym-catalog-adds-nov08-lagoon.json (FYM 1.19 + gallery)"
+    ],
+    "on_approval": "route -> code-site; links -> https://lemondropmahjongco.com/discount/MAHJMATCH?redirect=/products/<handle> (+ her ref param if UpPromote gives one); add to partners list + brand page; rebuild the Lagoon block and re-render the 2 cards with the 10% band if the % is known"
+   },
    "rate_compare": "code"
   }
  }

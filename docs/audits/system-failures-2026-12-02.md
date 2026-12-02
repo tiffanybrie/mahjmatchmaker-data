@@ -7,3 +7,4 @@
 - Black Friday cards with "no end date given" stayed up after Cyber Monday. FIX: gate [4b]; section renamed "Black Friday + Cyber Monday deals still on", only live ones.
 - partner_coverage name-matched Something Blue TILES to the existing Something Blue MAT, so the tile set never showed as missing. To fix: name match within the same kind only.
 - Weekly FB group post: draft sent 1:20am Tue (not Monday), not openable, never followed up. FIX: Monday 10am wake each week delivers the draft as an image in chat + HQ ten; Tuesday post only after her yes.
+- FB draft named 2 of Miss Mahjong's 5 new mats. WHY: typed by hand from a quick Brand Watch look, no list of what earlier posts featured. FIX: scripts/social/fbgroup/week_items.py lists every partner launch since the last post + anything never featured; the Monday wake builds from it.
