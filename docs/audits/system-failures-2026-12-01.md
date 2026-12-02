@@ -24,3 +24,7 @@
 - Why: counts came from the Nov 18 grid spec (assets/social/holiday-album-grids/spec.json), never re-read from the live page; each day was hand-run from six scripts; song suggestions were not logged.
 - Mechanical fix: scripts/social/twelve_days/live_counts.py (reads the live page, --write updates the spec); reel.py now REFUSES a count that differs from live; scripts/social/twelve_days/build_day.py builds a whole day in one command (live counts first). Suggested songs per day are logged in docs/social/songs-used.md.
 - Days 1-4 rebuilt with live counts; HQ posts updated.
+
+## HQ drifted sideways on her phone (Dec 1 7:42pm, Tiffany: "can't click the money tab... when I try to scroll, it moves")
+- Fix: HQ v1796172192 adds page-wide guards: html/body overflow-x:clip, tab panels minmax(0,1fr), overflow-wrap:anywhere in every card (long URLs/words wrap), media max-width 100%. Any future card content can no longer make the page wider than the screen.
+- Why it got through: the layout had no width guard, so one long unbroken string in data (URLs in post notes / brain lines) widened the whole page. Not testable from the cloud tonight (Chrome not connected); she checks on reload.
