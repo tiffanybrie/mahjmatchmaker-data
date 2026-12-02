@@ -36,7 +36,7 @@ Sources: brand list = codes-page brands (google-codes-audit/brand-pages-verified
 | Brand | Store | Last email | Status |
 |---|---|---|---|
 | Mac + Miller | macandmillermahjong.com | Nov 7 | receiving |
-| Britt Mills | brittmillsdesign.com | Oct 28 | NOT receiving: last marketing mail Oct 28; Tiffany Nov 30 1:17pm "Britt Mills definitely emails" -> we are not on the list: re-sign up |
+| Britt Mills | brittmillsdesign.com | Oct 28 | re-signed Dec 2 (store confirmed); check for welcome mail |
 | Anders Ruff | andersruff.com | Oct 20 | receiving: marketing mail from hello@andersruff.com to mahjmatchmaker@ (6 threads Nov 14-Dec 1, checked Dec 2 Gmail) |
 | Bam Bird | bambirdboutique.com | Aug 12 | signed up 2026-11-23 ~11:20pm by Tiffany (captcha); waiting for the first email, check Nov 24 |
 | Peace Love Mahjong | peacelovemahjong.com | Nov 10 | receiving |
@@ -57,15 +57,15 @@ Sources: brand list = codes-page brands (google-codes-audit/brand-pages-verified
 | Let's Be Besties | letsbebesties.com | none | receiving (welcome arrived Nov 23 11:2xpm) |
 | Let's Mahj On | letsmahj-on.com | none | signed up 2026-11-16 (footer form, customer_posted=true "Thanks for subscribing"); the Nov 8 popup signup never delivered |
 | Mahj Mood | mahjmood.com | Oct 28 (affiliate only) | receiving (welcome arrived Nov 23 11:2xpm) |
-| Mahj Squad | mahjsquad.com | none | NOT receiving as of Nov 30 (Nov 23 signup never produced an email: look for an unconfirmed double opt-in, else re-sign up) |
+| Mahj Squad | mahjsquad.com | none | re-signed Dec 2 (store confirmed); check for welcome mail |
 | Mahj & Vine | mahjandvine.com | Nov 8 | receiving (welcome) |
 | The Mahjong Co. | mahjongco.com | Nov 8 | receiving (confirmed) |
 | Mahjong Register | mahjongregister.com | - | no newsletter: no signup form on the site (rechecked Nov 16) |
 | Mahjong Studios | mahjongstudios.com | Nov 8 | receiving |
-| Middle & Main | www.middleandmainmahjong.com | none yet | NOT receiving as of Nov 30 (Nov 23 signup never produced an email: look for an unconfirmed double opt-in, else re-sign up) |
+| Middle & Main | www.middleandmainmahjong.com | none yet | re-signed Dec 2 (store confirmed); check for welcome mail |
 | Mini Mahjer | minimahjer.com | Nov 16 | signed up 2026-11-16 (popup, first name + email; SMS step skipped); welcome email arrived 11:43pm ET |
 | My Fair | myfairmahjong.com | none | receiving (Nov 30 check: smiles@ newsletters arriving) |
-| The Mahjong Press | themahjongpress.com | none | NOT receiving as of Nov 30 (Nov 23 signup never produced an email: look for an unconfirmed double opt-in, else re-sign up) |
+| The Mahjong Press | themahjongpress.com | none | re-signed Dec 2 (store confirmed); check for welcome mail |
 | Tigre de Tartán | tigredetartan.com | affiliate only | receiving (Nov 30: "Tartan Tattler" Nov 30) |
 | Virora | viroramahjong.com | affiliate only | receiving: support@viroramahjong.com newsletters reach mahjmatchmaker@ (4 threads Nov 18-30, checked Dec 2 Gmail) |
 | Wren Mats | wrenmats.com | - | no newsletter: their own form says it "needs a storage option" (signup not connected), Nov 16 |
@@ -127,3 +127,7 @@ Marketing mail to mahjmatchmaker@ since Nov 12: My Fair, Mahj Mood, CMC, Let's M
 - Open newsletter items stay with the weekly 30-day recheck and the OVERDUE line (Bam Bird / Bespoke / Peace Love re-signups, Britt Mills, Mahj Squad, Middle & Main, Mahjong Press, Mahj Pit) plus the Mahjilune onboarding line (newsletter signup). These are not TODO rows.
 
 Dec 2 2026 (Tiffany 11:10am): the checklist said Anders Ruff and Virora weren't signed up, but their newsletters ARE arriving (Gmail check): the table was stale, never re-read from the inbox. Rule: newsletter status comes from the mahjmatchmaker@ inbox (marketing mail in the last 30 days), re-read at every weekly check, not from this table's old notes.
+
+Dec 2 2026 ~12:15pm ET, Main in her Chrome (Tiffany 11:10am): signed up mahjmatchmaker@ and confirmed the store's 'customer_posted=true' / 'Thanks for subscribing' for: Mahjilune, Lemondrop Mahjong Co., Britt Mills (re-sign), Middle & Main (re-sign), Mahj Squad (re-sign), The Mahjong Press (re-sign). Mahj Pit: only a popup form protected by hCaptcha (no footer form) -> Tiffany's 10-second phone signup at mahjpit.co. Watch for welcome/double-opt-in mail and confirm it the same day.
+| Mahjilune | mahjilune.com | signed up Dec 2 | signed up Dec 2 (store confirmed) |
+| Lemondrop Mahjong Co. | lemondropmahjongco.com | signed up Dec 2 | signed up Dec 2 (store confirmed) |
