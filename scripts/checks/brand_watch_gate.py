@@ -115,6 +115,19 @@ if '--stores' in sys.argv or '--images' in sys.argv:   # [7] Nov 24 (Tiffany 10:
     with cf.ThreadPoolExecutor(8) as ex:
         for r in ex.map(chk, set(cards)):
             if r: fails.append(r)
+# [9] Dec 2 (Tiffany 10:55am: Brand Watch said "Match it in Find Your Mat-ch" for Anders Ruff Something Blue tiles that were NOT in
+# Find Your Mat-ch): a visible card may only point to Find Your Mat-ch when its product handle is in config/fym-items-index.json
+# (written by scripts/swipe/fym_snapshot.py at every FYM publish).
+try:
+    _fi = json.load(open(R + 'config/fym-items-index.json')); _fh = set(_fi.get('mats', [])) | set(_fi.get('tiles', [])) | set(_fi.get('racks', []))
+    for _sec in ('this_week', 'just_dropped', 'coming_soon', 'sales'):
+        for _x in d[_sec]:
+            if _x.get('hidden') or not _x.get('partner') or not re.search(r'find your mat-?ch', _x.get('what', ''), re.I): continue
+            _m = re.search(r'products(?:%2F|/)([^/?#&%"\s]+)', (_x.get('buy') or '') + ' ' + (_x.get('url') or ''))
+            if _m and _m.group(1) not in _fh:
+                fails.append(f'[9] {_x["brand"]}: says Find Your Mat-ch but {_m.group(1)} is not in Find Your Mat-ch (add it to FYM first, or drop the line)')
+except FileNotFoundError:
+    fails.append('[9] config/fym-items-index.json missing: run scripts/swipe/fym_snapshot.py on the live FYM build')
 # [8] Nov 30 (the public /brand-watch page sat on its Nov 24 11:06am block for six days while every partner-watch run updated only the
 # curated file and the HQ copy): the published site block must not be more than 3 hours behind the curated list.
 if '--publish-check' not in sys.argv:
