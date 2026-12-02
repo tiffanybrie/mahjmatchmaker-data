@@ -91,7 +91,9 @@ for k, p in sorted(partners.items(), key=lambda x: x[1]['brand'].lower()):
                 if it.get('kind') != kind or (it.get('min') or 0) < floor or BAD.search(it.get('title', '')): continue
                 if handle in have or handle in ign: continue
                 tn = tnorm(it.get('title', '')); bn = names.get(k, set())
-                if tn and any(tn == x or (len(x) > 5 and (tn.startswith(x) or x.startswith(tn))) for x in bn): continue
+                # Dec 2: a tile set must never count as present because a MAT of the same name is in the app (Something Blue,
+                # Bird Bam Grandmillennial/Heritage/Sweet Carolina): name fallback is for mats only.
+                if kind == 'mat' and tn and any(tn == x or (len(x) > 5 and (tn.startswith(x) or x.startswith(tn))) for x in bn): continue
                 if handle in pend and (today - datetime.date.fromisoformat(pend[handle][:10])).days <= 2: continue
                 miss.append(it['title'] + (' (queued since ' + pend[handle][:10] + ')' if handle in pend else ''))
         ex = excused(k, 'fym_' + kind)
