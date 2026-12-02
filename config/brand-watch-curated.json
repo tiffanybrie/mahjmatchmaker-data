@@ -340,26 +340,6 @@
   },
   {
    "partner": true,
-   "urgency": "LATER",
-   "found": "2026-11-24T18:35",
-   "date": "",
-   "day": "",
-   "time": "No date yet",
-   "brand": "Sunday Mahjong",
-   "what": "December 1994 Tile Set is listed on their site and not yet available to order. No date yet.",
-   "tag": "tiles",
-   "new": true,
-   "buy": "https://sundaymahjong.com/products/december-1994-tile-set",
-   "url": "https://sundaymahjong.com/products/december-1994-tile-set",
-   "img": "https://cdn.shopify.com/s/files/1/0946/7458/3873/files/December-1994.2.jpg?v=1786744763",
-   "source": "store",
-   "source_kind": "store",
-   "handles": [
-    "december-1994-tile-set"
-   ]
-  },
-  {
-   "partner": true,
    "urgency": "SOON",
    "found": "2026-11-24T13:35",
    "date": null,
@@ -830,6 +810,114 @@
   }
  ],
  "just_dropped": [
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-02T18:30",
+   "date": "2026-12-02",
+   "day": "Wed 12/2",
+   "time": "LIVE now",
+   "brand": "Sunday Mahjong",
+   "what": "December 1994 Tile Set final restock is available now. Ships within 48 hours.",
+   "tag": "tiles",
+   "new": false,
+   "restock": true,
+   "buy": "https://sundaymahjong.com/products/december-1994-mahjong-tile-set",
+   "url": "https://sundaymahjong.com/products/december-1994-mahjong-tile-set",
+   "img": "https://cdn.shopify.com/s/files/1/0946/7458/3873/files/December-1994.3.jpg?v=1787427864",
+   "source": "email",
+   "source_kind": "email",
+   "handles": [
+    "december-1994-mahjong-tile-set"
+   ]
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-02T18:25",
+   "date": "2026-12-02",
+   "day": "Wed 12/2",
+   "time": "LIVE now",
+   "brand": "Let's Be Besties",
+   "what": "New on their site: Jade Dynasty Mat.",
+   "tag": "mat",
+   "new": true,
+   "buy": "https://letsbebesties.com/products/jade-dynasty-mahjong-mat",
+   "url": "https://letsbebesties.com/products/jade-dynasty-mahjong-mat",
+   "img": "https://cdn.shopify.com/s/files/1/0717/6178/9088/files/JadeDynastysmallfile.png?v=1796245476",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "brand_watch_autoadd (store read, no judgement step)",
+   "handles": [
+    "jade-dynasty-mahjong-mat"
+   ]
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-02T18:25",
+   "date": "2026-12-02",
+   "day": "Wed 12/2",
+   "time": "LIVE now",
+   "brand": "Sunday Mahjong",
+   "what": "New on their site: Blue Rattan Premium Mat.",
+   "tag": "mat",
+   "new": true,
+   "buy": "https://sundaymahjong.com/products/rattan-premium-mahjong-mat-blue",
+   "url": "https://sundaymahjong.com/products/rattan-premium-mahjong-mat-blue",
+   "img": "https://cdn.shopify.com/s/files/1/0946/7458/3873/files/Blue-Rattan-by-Sunday-Mahjong-4.jpg?v=1793290418",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "brand_watch_autoadd (store read, no judgement step)",
+   "handles": [
+    "rattan-premium-mahjong-mat-blue"
+   ]
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-02T18:25",
+   "date": "2026-12-02",
+   "day": "Wed 12/2",
+   "time": "LIVE now",
+   "brand": "Miss Mahjong",
+   "what": "New on their site: Blackwatch Plaid Playing Mat.",
+   "tag": "mat",
+   "new": true,
+   "buy": "https://missmahjong.com/products/blackwatch-plaid-mahjong-playing-mat",
+   "url": "https://missmahjong.com/products/blackwatch-plaid-mahjong-playing-mat",
+   "img": "https://cdn.shopify.com/s/files/1/0653/2294/2602/files/Blackwatch-Plaid-Neoprene-Mahjong-Playing-Mat.png?v=1796253523",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "brand_watch_autoadd (store read, no judgement step)",
+   "handles": [
+    "blackwatch-plaid-mahjong-playing-mat"
+   ]
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-02T18:25",
+   "date": "2026-12-02",
+   "day": "Wed 12/2",
+   "time": "LIVE now",
+   "brand": "Oh My Mahjong",
+   "what": "New mats on their site: Envolée, Flor de Oro, Alys, Eloise.",
+   "tag": "mat",
+   "new": true,
+   "buy": "https://www.ohmymahjong.com/products/envolee-mat-in-tube",
+   "url": "https://www.ohmymahjong.com/products/envolee-mat-in-tube",
+   "img": "https://cdn.shopify.com/s/files/1/0680/9639/3500/files/Matt_envolee_c_25MP.jpg?v=1796248847",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "brand_watch_autoadd (store read, no judgement step)",
+   "handles": [
+    "envolee-mat-in-tube",
+    "flor-de-oro-mat-in-tube",
+    "lily-mat-in-tube-copy",
+    "eloise-mat-in-tube"
+   ]
+  },
   {
    "partner": true,
    "urgency": "NOW",
@@ -4759,7 +4847,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-02T13:40",
+ "updated": "2026-12-02T18:30",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",

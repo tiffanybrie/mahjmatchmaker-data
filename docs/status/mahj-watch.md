@@ -1,4 +1,4 @@
-# Mahj Watch: what's new across brands (last 10 days, run Dec 02 18:28 UTC)
+# Mahj Watch: what's new across brands (last 10 days, run Dec 02 23:27 UTC)
 
 Instagram (partner first). Store-watcher lines: docs/status/partner-launches.md.
 
@@ -23,6 +23,7 @@ Instagram (partner first). Store-watcher lines: docs/status/partner-launches.md.
 - **Mah Jongg Maven** [partner] · 2026-12-01 · ❋ THANK YOU, SHE IS CLOSED ❋🧣💕  For the 1st Day of Christmas, Mah Jongg Maven Gave to Me... The NEW Raspberry Sparkle Two Layer! ✨  To Enter This Giveaway.. ❋ F · https://www.instagram.com/p/DgaOPhwxd6s/
 - **Virora Mahjong** [partner] · 2026-12-02 · “Just one more game.” And before we knew it, the sun was setting.  We wanted to bring our new orchard-inspired Mahjong set to afternoons just like these. Coral- · https://www.instagram.com/reel/DgbkwT1iStF/
 - **Mah Jongg Maven** [partner] · 2026-12-02 · ❋ 12 Days of Christmas Day 2 ❋🎄🎁✨☃️🎄🧣  For the 2nd Day of Christmas, Mah Jongg Maven Gave to Me... The NEW Magenta Sparkle Two Layer Tile Set! ✨  To Enter This  · https://www.instagram.com/p/Dga2mFYsaqS/
+- **Virora Mahjong** [partner] · 2026-12-02 · Pomelia orchard-inspired set, coral-red backs, two blues. Coming Soon. · https://www.instagram.com/reel/DgbkwT1iStF/
 - **Mahj Tile Haus** [non-partner] · 2026-11-23 · dates: tomorrow · Coral & Coast and Rosemary Beach Holiday Supplement Tiles plus return of Aqua Pearl tile. Launching tomorrow at 12 PM CST! · https://www.instagram.com/reel/DgGR4R0JqQ2/
 - **Mahj Tile Haus** [non-partner] · 2026-11-23 · dates: tomorrow · A little nostalgia. A little holiday magic. ✨  Inspired by the beauty of cherished traditions and the joy of gathering, our Coral & Coast and Rosemary Beach® Ho · https://www.instagram.com/reel/DgGR4R0JqQ2/
 - **Mahj Tile Haus** [non-partner] · 2026-11-23 · dates: tomorrow · A little nostalgia. A little holiday magic. ✨  Inspired by the beauty of cherished traditions and the joy of gathering, our Coral & Coast and Rosemary Beach® Ho · https://www.instagram.com/reel/DgGR4R0JqQ2/
@@ -69,11 +70,6 @@ Instagram (partner first). Store-watcher lines: docs/status/partner-launches.md.
 - **Mahj Mood** [partner] · 2026-12-02 · Mahj Mood NEW Transparent Acrylic Racks are LIVE! A perfect way to show off your favorite mat, but also giving a pop of color!   Comment RACKS for link 💕  #mahj · https://www.instagram.com/reel/DgcqVKvxDD_/
 - **Mahj Mood** [partner] · 2026-12-02 · Mahj Mood NEW Transparent Acrylic Racks are LIVE! A perfect way to show off your favorite mat, but also giving a pop of color!   Comment RACKS for link 💕  #mahj · https://www.instagram.com/reel/DgcqVKvxDD_/
 - **Betty June & Jeannette** [partner] · 2026-12-02 · ICYMI, our website is live and we are swooning over some of our newest designs! 🀄️✨  From festive seasonal favorites to chic florals and bold prints that bring  · https://www.instagram.com/reel/DgbfwvHRtDd/
-- **Mahj Tile Haus** [non-partner] · 2026-11-22 · There’s something especially magical about Christmas in Rosemary Beach®. The glow of the beautifully lit trees, the festive wreaths adorning familiar doorways,  · https://www.instagram.com/reel/DgDedDrJXuF/
-- **Mahj Tile Haus** [non-partner] · 2026-11-22 · There’s something especially magical about Christmas in Rosemary Beach®. The glow of the beautifully lit trees, the festive wreaths adorning familiar doorways,  · https://www.instagram.com/reel/DgDedDrJXuF/
-- **Mahj Tile Haus** [non-partner] · 2026-11-22 · There’s something especially magical about Christmas in Rosemary Beach®. The glow of the beautifully lit trees, the festive wreaths adorning familiar doorways,  · https://www.instagram.com/reel/DgDedDrJXuF/
-- **Mahj Tile Haus** [non-partner] · 2026-11-22 · There’s something especially magical about Christmas in Rosemary Beach®. The glow of the beautifully lit trees, the festive wreaths adorning familiar doorways,  · https://www.instagram.com/reel/DgDedDrJXuF/
-- **Mahj Tile Haus** [non-partner] · 2026-11-22 · There’s something especially magical about Christmas in Rosemary Beach®. The glow of the beautifully lit trees, the festive wreaths adorning familiar doorways,  · https://www.instagram.com/reel/DgDedDrJXuF/
 - **LoveShackFancy** [non-partner] · 2026-11-23 · Snow cute❄️🎀 BOGNER FIRE + ICE x LoveShackFancy is LIVE!!🎿💖✨ · https://www.instagram.com/p/DgF_FQKFhdO/
 - **LoveShackFancy** [non-partner] · 2026-11-23 · First chair, best dressed❄️🎿🎀 BOGNER FIRE + ICE x LoveShackFancy is officially here with the prettiest ski looks for your best-dressed winter yet💖 · https://www.instagram.com/p/DgFcFUAlskd/
 - **Mahj Tile Haus** [non-partner] · 2026-11-24 · Introducing Mahj Tile Haus x Rosemary Beach. The Rosemary Beach Collection is now available. · https://www.instagram.com/reel/DgIjFt0R_TC/
@@ -94,7 +90,6 @@ Instagram (partner first). Store-watcher lines: docs/status/partner-launches.md.
 - **Tigre de Tartán** [partner] (image-only brand: never type its name) · 2026-12-02 · We are quietly putting out mahjpit.co ‘s Merry Merry tiles on the site 🤫 . If you’re on the hunt- visit tigredetartan.com and try your luck at our periodic rest · https://www.instagram.com/reel/DgdL-cIuXXF/
 
 ## Preorder
-- **Rebecca Illustrated** [partner] · 2026-11-22 · The Charleston Collection Mahjong Tiles 🀄️ are officially open for pre-order! A little Lowcountry charm for your next game night, illustrated by Rebecca.  Send  · https://www.instagram.com/reel/DgDdBobpZbQ/
 - **Maison Mahj** [partner] · 2026-11-23 · dates: February 2027 · House Line No. 1 in lavender book box. Preorder at link in bio. Expected to begin shipping in February 2027. · https://www.instagram.com/p/DgFffgbl2Kd/
 - **Maison Mahj** [partner] · 2026-11-23 · dates: February 2027 · Flowers on the table, gold dice in hand, and an afternoon with your favorite people.  Between games, House Line No. 1 has a home in our signature book box in la · https://www.instagram.com/p/DgFffgbl2Kd/
 - **Maison Mahj** [partner] · 2026-11-23 · dates: February 2027 · Flowers on the table, gold dice in hand... House Line No. 1 has a home in our signature book box in lavender. Preorder House Line No. 1 at the link in bio. Expe · https://www.instagram.com/p/DgFffgbl2Kd/
@@ -110,6 +105,7 @@ Instagram (partner first). Store-watcher lines: docs/status/partner-launches.md.
 - **Fait à Main** [partner] · 2026-12-01 · ONE MAT • TWO TABLES  Reversible mahjong mat: Fleurs de Fête Double Face, now on preorder. Send this to your mahjong group! New to mahjong? Start with two ✨ it’ · https://www.instagram.com/p/DgZS_I6mxB-/
 - **Fait à Main** [partner] · 2026-12-01 · ONE MAT • TWO TABLES  Reversible mahjong mat: Fleurs de Fête Double Face, now on preorder. Send this to your mahjong group! New to mahjong? Start with two ✨ it’ · https://www.instagram.com/p/DgZS_I6mxB-/
 - **Anders Ruff** [partner] · 2026-12-02 · Something borrowed, SOMETHING BLUE!! 💍🩵  Our newest Mahjong collection in collaboration with the original bachelorette, Trista Sutter is a timeless celebration  · https://www.instagram.com/reel/Dgc8l-8R0gi/
+- **Anders Ruff** [partner] · 2026-12-02 · Something Blue (Trista Sutter) pre-order, comment BLUE. · https://www.instagram.com/reel/Dgc8l-8R0gi/
 
 ## Sale
 - **Oh My Mahjong** [partner] · 2026-11-23 · Make your mahj list, check it twice. 🎁 Our Black Friday sale starts Wednesday at 10 AM CT until Monday at 11:59PM CT!  ✨ Spend $250 and get 15% off ✨ Spend $500 · https://www.instagram.com/reel/DgFVJZEy4ZY/
@@ -330,6 +326,7 @@ Instagram (partner first). Store-watcher lines: docs/status/partner-launches.md.
 - **Let's Mahj On** [partner] · 2026-12-01 · From bold and colorful to classic and chic, there's a little something for every Mahj maven in our lineup!  Swipe through all 14 of our mahjong tile sets, find  · https://www.instagram.com/p/DgaX28voT1-/
 - **Noli June** [partner] · 2026-12-01 · My why 🤍  Comment TUESDAY and I’ll welcome you to the NOLI JUNE family with 10% off your first (or 10th mat).   So glad you’re here 🫶 . . . mahjong community, m · https://www.instagram.com/reel/DgaZXKnhOOB/
 - **Let's Be Besties** [partner] · 2026-12-02 · One more mat? We think YES! 💙 Last chance to save 20% on your favorites before the sale ends TONIGHT at midnight!   Use code ONEMOREMAT at checkout. Happy shopp · https://www.instagram.com/p/Dgc_aSVMaVF/
+- **Let's Mahj On** [partner] · 2026-12-02 · New tile sets; HOLIDAY20 20% off couple more days. · https://www.instagram.com/p/DgdIFGFlBTp/
 - **Bougie Mahjong** [non-partner] · 2026-11-23 · 🛍️ THE BLACK FRIDAY EDIT IS HERE.  She's been eyeing that mat. She's been thinking about that tile bag. She's been adding things to her cart and telling herself · https://www.instagram.com/p/DgE9fSBHcyg/
 - **Bougie Mahjong** [non-partner] · 2026-11-23 · 🛍️ THE BLACK FRIDAY EDIT IS HERE.  She's been eyeing that mat. She's been thinking about that tile bag. She's been adding things to her cart and telling herself · https://www.instagram.com/p/DgE9fSBHcyg/
 - **Bougie Mahjong** [non-partner] · 2026-11-23 · 🛍️ THE BLACK FRIDAY EDIT IS HERE.  She's been eyeing that mat. She's been thinking about that tile bag. She's been adding things to her cart and telling herself · https://www.instagram.com/p/DgE9fSBHcyg/
@@ -362,4 +359,4 @@ Instagram (partner first). Store-watcher lines: docs/status/partner-launches.md.
 - **Peace Love Mahjong** [partner] · 2026-12-01 · dates: December 1, December 5 · 🎄🍪 THE SWEETEST GIVEAWAY OF THE SEASON! 🍪🎄  What’s better than Nutcracker mahjong tiles? Nutcracker mahjong tiles you can EAT! 😍  We’ve teamed up with our favor · https://www.instagram.com/p/DgbLu1HJXDs/
 - **LoveShackFancy** [non-partner] · 2026-11-23 · The best dressed on the slopes❄️🩷 BOGNER FIRE+ICE x LoveShackFancy is finally here🫶🏼 · https://www.instagram.com/reel/DgFrlcLiI4S/
 
-Store watcher items in window: 118
+Store watcher items in window: 120
