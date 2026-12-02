@@ -411,7 +411,7 @@ Standing order: RESTOCK FIRST (rule c), then Google #1, then the newest docs/ANS
 - **Done today (about 60 commits, 2:32am-9:03pm ET):** Mahjilune approved + code page LIVE (stays up, payout watch), month roll (9 pages re-dated, 7 requests), payout emails sent (6), FYM 1.25.1-1.25.3 (Sanctuary, Grand Bloom), Beaumont rounds 1-3 done by her, 12 Tile Sets of Christmas format + builder + 9 days built, Merry Merry round 2 + Spirit of Christmas round 1 review pages, hub + colour pages carry Sadie Jane + Deco Indigo + Mulberry (curl-verified), 3 partner watches, Google + revenue report, tile backs standing rules, Virora PayPal ACH return answered.
 - **Tonight:** Planoly audit (IG 0 scheduled, Pinterest 0 scheduled); lint (no new kinds, 52 known FAIL); (f) checked live; top 5 rewritten for Wed Dec 2; In-progress targets moved to Wed Dec 2 with 8 new rows; Waiting on Tiffany refreshed; Daily operations rewritten.
 - **Found mid-way and given a home:** stale Nov 24 scheduled story reminder; 12 Days not in Planoly; Pinterest missing 3 albums; Brand Watch page not rebuilt; tiffanybrie@ inbox unread; Merry Merry/Birdsong flip unverified. All are In-progress rows above and top 5.
-- **DESK: open items carried, 0 dropped (drop check result in the commit message).**
+- **DESK: 81 open items carried, 0 dropped (drop check: 0).**
 
 ## Log of this rewrite (Mon Nov 30 night)
 - **Done today (98 commits, 6:50am-6:51pm ET):** HQ cleanup, OMM Oasis/Starling live + Brand Watch sweep (45 stores) and 3 partner watches, FYM 1.23.4-1.24.8 + Mat Gallery v14, blog stock 48 -> 9 problem links, Google + revenue report, payout emails wording, Lemondrop onboarding, Bird Bam Tiles onboarding start + name guard, Tuesday group post drafted, backs review notes + OVERDUE round 2.
