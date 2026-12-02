@@ -73,3 +73,13 @@ The morning report checks BOTH for every brand: AI Overview (normal results) AND
 
 ## PACE RULE (Tiffany Nov 12 11:18pm, after Claude said "on track for \$9,000, ahead of October" from the month average)
 Any month projection = last 7 finished days x days left + month to date, stated with the 7-day average. Never project from the month-to-date average (launch days inflate it). Never say "on track"/"ahead" unless the 7-day pace says so.
+
+## Dec 2 2026, 4:35pm ET: GoAffPro decline (Tiffany asked Dec 2 ~10:50am)
+Read from the GoAffPro dashboard API in her Chrome (aggregate per week + order feed, 184 orders since Jan 1).
+- CLICKS ARE UP, ORDERS ARE DOWN. All GoAffPro stores, weekly clicks: Oct 19 99, Oct 26 143, Nov 2 145, Nov 9 130, Nov 16 177, Nov 23 224 (BF week). Orders did not follow.
+  - Miss Mahjong: 28 clicks / 11 orders (Oct 19 wk) -> 42/8 -> 36/5 -> 35/7 -> 35/9 -> 43/3 (BF wk) -> 9/0 (Nov 30-Dec 2).
+  - Peace Love: 25/11 -> 16/4 -> 37/2 -> 31/1 -> 44/4 -> 63/2 -> 14/0.
+- HOW GOAFFPRO ORDERS ARRIVE: about 85% of Miss + Peace Love orders carry NO referral visit (no affiliate_id/referrer in conversion_details): they are credited because the shopper typed MAHJMATCH, not because they clicked our link. So these sales depend on shoppers using the code at checkout.
+- TRACKING IS FINE: GoAffPro loader.js is live on missmahjong.com and peacelovemahjong.com (checked Dec 2), our code pages link with ?ref=mahjmatch / ?ref=Mahjmatch, and visits register. Both stores also carry a ShopMy script (Miss is a ShopMy merchant since Nov 8; Peace Love is not, per Nov 8 check: re-check).
+- LIKELY CAUSE: Black Friday/Cyber week sitewide sales and bundles (Miss BF bundles to Dec 2, Peace Love BF) where MAHJMATCH likely doesn't stack, so code-typing shoppers skip our code and the sale isn't credited. The longer slide (Peace Love from early Nov, Miss from mid Nov) is NOT explained by BF: it needs the signed-out Google check of what AI Overview shows for "Miss Mahjong discount code" / "Peace Love Mahjong discount code" (Duet's daily checks; Main to compare: is another code being quoted?).
+- NEXT: (1) Thu Dec 3, after their sales end, watch whether code orders return. (2) Main reads aioCloud rows for Miss + Peace Love for Nov 1-Dec 2 and writes a 'Main review' line in 00p. (3) Brand Watch stacking check next time either runs a sale (allowed during a live sale).
