@@ -8,3 +8,8 @@
 - partner_coverage name-matched Something Blue TILES to the existing Something Blue MAT, so the tile set never showed as missing. To fix: name match within the same kind only.
 - Weekly FB group post: draft sent 1:20am Tue (not Monday), not openable, never followed up. FIX: Monday 10am wake each week delivers the draft as an image in chat + HQ ten; Tuesday post only after her yes.
 - FB draft named 2 of Miss Mahjong's 5 new mats. WHY: typed by hand from a quick Brand Watch look, no list of what earlier posts featured. FIX: scripts/social/fbgroup/week_items.py lists every partner launch since the last post + anything never featured; the Monday wake builds from it.
+
+## 12:45pm Brand Watch publish re-pinned the OLD block
+- Miss: after FYM 1.25.5 shipped, the publish printed PUBLISHED with the 11:04 commit; the Something Blue FYM line never went out on that run.
+- Why: (1) the publish script only pins; the build (scripts/site_brand_watch.py) must run first, and the usage line only said 'edit block.html'. (2) Two stashes were popped in the wrong order, so the pull aborted and the block was left in a stash, yet the script went on.
+- Fix: publish script now uses ONE stash and exits non-zero if the pop fails; build ran (8810f5c3 live with the line). Rule: after any curated edit, run site_brand_watch.py (it builds AND publishes).
