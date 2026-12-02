@@ -1529,8 +1529,8 @@
    "urgency": "NOW",
    "date": "2026-11-26",
    "day": "Thu 11/26",
-   "time": "Out now",
-   "what": "NEW Black Friday bundles: Miss Cowgirl, Miss Catrina and Miss Out of Office tile sets with a mat and racks (like Miss Cowgirl Americana + Gingham mat + Peach Sorbet racks, $545), 15% off through Mon 11/30.",
+   "time": "Still on Wed 12/2 (no end date given)",
+   "what": "Black Friday bundles are still marked down on their site (Wed 12/2): Miss Cowgirl, Miss Catrina and Miss Out of Office tile sets with a mat and racks (like Miss Cowgirl Americana + Gingham mat + Peach Sorbet racks, $545, was $645).",
    "tag": "tiles + mat",
    "url": "https://missmahjong.com/products/miss-cowgirl-americana-gingham-peach-sorbet-racks-bundle",
    "buy": "https://missmahjong.com/products/miss-cowgirl-americana-gingham-peach-sorbet-racks-bundle",
@@ -1538,8 +1538,10 @@
    "found": "2026-11-30T12:46",
    "source": "store, Main sweep Mon 11/30",
    "source_kind": "store",
+   "bf": true,
+   "ends": "2026-12-02",
    "hidden": true,
-   "hidden_reason": "Black Friday over (Tiffany Dec 2 10:57am)"
+   "hidden_reason": "moved to the Black Friday + Cyber Monday section"
   },
   {
    "brand": "Miss Mahjong",
@@ -3708,12 +3710,11 @@
    "brand": "Let's Be Besties",
    "partner": true,
    "approved": true,
-   "hidden": true,
    "bf": true,
    "tag": "sale",
-   "what": "Black Friday: 20% off with their own code ONEMOREMAT.",
+   "what": "Black Friday + Cyber Monday: 20% off with their own code ONEMOREMAT, last day today (Wed 12/2).",
    "day": "Fri 11/27",
-   "time": "through Wed 12/2",
+   "time": "Last day: Wed 12/2",
    "ends": "2026-12-02",
    "date": "2026-11-30",
    "found": "2026-11-30T12:44",
@@ -3721,8 +3722,7 @@
    "source_kind": "store",
    "buy": "https://letsbebesties.com",
    "nocode": true,
-   "save_note": "Whether MAHJMATCH works on top of this sale is not confirmed. Shop through our link.",
-   "hidden_reason": "Black Friday over (Tiffany Dec 2 10:57am)"
+   "save_note": "Whether MAHJMATCH works on top of this sale is not confirmed. Shop through our link."
   },
   {
    "brand": "Bespoke Mahjong",
@@ -4543,6 +4543,25 @@
    "url": "https://theroyalmahjongsociety.com",
    "source": "Royal homepage Wed 12/2",
    "save_note": "ROYAL20 and MAHJMATCH don't both go on one order; use whichever saves more. Shop through our link."
+  },
+  {
+   "brand": "Miss Mahjong",
+   "partner": true,
+   "new": true,
+   "urgency": "NOW",
+   "date": "2026-11-26",
+   "day": "Thu 11/26",
+   "time": "Still on Wed 12/2 (no end date given)",
+   "what": "Black Friday bundles are still marked down on their site (Wed 12/2): Miss Cowgirl, Miss Catrina and Miss Out of Office tile sets with a mat and racks (like Miss Cowgirl Americana + Gingham mat + Peach Sorbet racks, $545, was $645).",
+   "tag": "tiles + mat",
+   "url": "https://missmahjong.com/products/miss-cowgirl-americana-gingham-peach-sorbet-racks-bundle",
+   "buy": "https://missmahjong.com/products/miss-cowgirl-americana-gingham-peach-sorbet-racks-bundle",
+   "img": "https://cdn.shopify.com/s/files/1/0653/2294/2602/files/Miss-Cowgirl-Americana-Gingham-Mat-Peach-Sorbet-Acrylic-Racks-Black-Friday-Bundle.png?v=1795563140",
+   "found": "2026-11-30T12:46",
+   "source": "store, Main sweep Mon 11/30",
+   "source_kind": "store",
+   "bf": true,
+   "ends": "2026-12-02"
   }
  ],
  "nonpartners": [
@@ -4644,7 +4663,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-02T11:10",
+ "updated": "2026-12-02T11:15",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",

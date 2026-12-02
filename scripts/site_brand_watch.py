@@ -249,7 +249,7 @@ def _istoday(x):
 TDY = [x for x in d['this_week'] + d['coming_soon'] + d['just_dropped'] + d['sales'] if _istoday(x) and (x.get('_sec') != 'sales' or x.get('bf') or x.get('approved') is True)]
 launch = [x for x in launch if (x.get('date') or '')[:10] > TODAY]
 sec = [('Today', uniq(P(sorted(TDY, key=lambda x: (BIG(x), 0 if x.get('_sec') != 'sales' else 1, x.get('time') or ''))))),
-       ('Black Friday deals', uniq(P(BF))),
+       ('Black Friday + Cyber Monday deals still on', uniq(P(BF))),
        ('Big sale', uniq(P(newest([x for x in SALE if x.get('big')])))),
        ('Coming this week', uniq(P(sorted(launch, key=lambda x: (BIG(x), x.get('date') or '', x.get('time') or ''))))),
        ('Just dropped', uniq(P(newest([x for x in dropped if not x.get('bf') and (x.get('found') or x.get('date') or '9') >= cut])))),
@@ -301,7 +301,7 @@ body{{background:var(--bg);color:var(--ink);font:16px/1.45 Georgia,'Times New Ro
 .bw-t-launching-now{{background:var(--pink);color:#fff}}
 .bw-t-just-dropped{{background:var(--navy);color:var(--bg)}}
 .bw-t-sale{{background:#e7b33c;color:#1d2b4f}}
-.bw-t-black-friday-deals{{background:#111;color:#fff}}
+.bw-t-black-friday-deals,.bw-t-black-friday-cyber-monday-deals-still-on{{background:#111;color:#fff}}
 .bw-t-big-sale{{background:#e7b33c;color:#1d2b4f}}
 .bw-sec h2{{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);z-index:2;padding-top:8px}}
 .bw-when{{font:500 13px system-ui,sans-serif;color:var(--muted)}}
@@ -319,12 +319,12 @@ open(R + 'site/livepatch/brand-watch/brand-watch.html', 'w').write(page); print(
 # (site/livepatch/brand-watch/live-skin-style.html / live-skin-script.html). Output: block-built.html. It becomes block.html and is PUBLISHED on every build (Nov 30); --no-publish for a dry look.
 _BW = R + 'site/livepatch/brand-watch/'
 _style = open(_BW + 'live-skin-style.html').read(); _script = open(_BW + 'live-skin-script.html').read()
-_sid = {'Today': 'today', 'Coming this week': 'this-week', 'Black Friday deals': 'black-friday', 'Coming soon': 'coming-soon', 'Just dropped': 'just-dropped', 'This week': 'this-week', 'Sales': 'sales'}
+_sid = {'Today': 'today', 'Coming this week': 'this-week', 'Black Friday + Cyber Monday deals still on': 'black-friday', 'Coming soon': 'coming-soon', 'Just dropped': 'just-dropped', 'This week': 'this-week', 'Sales': 'sales'}
 _main = body[body.index('<div id="bw-main">') + len('<div id="bw-main">'):]
 _secs = re.findall(r'<section class="bw-sec">.*?</section>', body, re.S)
 _rest = body[body.index(_secs[-1]) + len(_secs[-1]):] if _secs else ''
 _chips = []; _out = []
-_order = ['Today', 'Black Friday deals', 'Big sale', 'Just dropped', 'Coming this week', 'Sale', 'Sales', 'This week', 'Coming soon']   # Nov 30: Today first (her calendar idea), then deals, just dropped, this week, sales, coming soon   # Tiffany Nov 11 10:04am order (launches, just dropped, sales, coming soon); Black Friday on top
+_order = ['Today', 'Black Friday + Cyber Monday deals still on', 'Big sale', 'Just dropped', 'Coming this week', 'Sale', 'Sales', 'This week', 'Coming soon']   # Nov 30: Today first (her calendar idea), then deals, just dropped, this week, sales, coming soon   # Tiffany Nov 11 10:04am order (launches, just dropped, sales, coming soon); Black Friday on top
 def _h2(x): return html.unescape(re.search(r'<h2[^>]*>(.*?)</h2>', x, re.S).group(1))
 for x in sorted(_secs, key=lambda x: _order.index(_h2(x)) if _h2(x) in _order else 99):
     name = _h2(x); sid = _sid.get(name) or re.sub(r'[^a-z0-9]+', '-', name.lower()).strip('-')
