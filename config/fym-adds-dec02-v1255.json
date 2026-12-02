@@ -1,0 +1,160 @@
+{
+ "_about": "FYM 1.25.5 adds (Dec 2 2026): new partner tile sets with real Table view backs: Anders Ruff Something Blue, Lemondrop Ooh La La!, Bird Bam Tiles Grandmillennial / Heritage / Sweet Carolina (catalog, m=[]).",
+ "made": "2026-12-02",
+ "mats": [],
+ "tiles": [
+  {
+   "key": "shop.andersruff.com/something-blue-mahjong-tile-set",
+   "slug": "something-blue",
+   "name": "Something Blue",
+   "bn": "Anders Ruff",
+   "u": "https://shop.andersruff.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fsomething-blue-mahjong-tile-set",
+   "u0": "https://shop.andersruff.com/products/something-blue-mahjong-tile-set",
+   "dc": "https://mahjmatchmaker.com/anders-ruff-discount-code",
+   "pa": true,
+   "img": "assets/albums/catalog-new/something-blue-tiles.jpg",
+   "tc": "#6f95c2",
+   "group": [
+    "Blue"
+   ],
+   "back": {
+    "b": "#a3c6ea",
+    "patch": "assets/table-view/backs/anders-ruff-something-blue.webp",
+    "b_why": "real back from the listing photo (pale sky-blue backs with gold interlocking hearts, per the brand description)"
+   },
+   "pt": [
+    475.0,
+    427.5,
+    1
+   ],
+   "pre": 1,
+   "oos": 0,
+   "hol": false,
+   "tc_why": "dark version of the back colour"
+  },
+  {
+   "key": "lemondropmahjongco.com/ohh-la-la-tiles",
+   "slug": "ooh-la-la",
+   "name": "Ooh La La!",
+   "bn": "Lemondrop Mahjong Co.",
+   "u": "https://lemondropmahjongco.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fohh-la-la-tiles",
+   "u0": "https://lemondropmahjongco.com/products/ohh-la-la-tiles",
+   "dc": "https://mahjmatchmaker.com/lemondrop-mahjong-discount-code",
+   "pa": true,
+   "img": "assets/albums/catalog-new/ooh-la-la-tiles.jpg",
+   "tc": "#b97c86",
+   "group": [
+    "Pink",
+    "Green"
+   ],
+   "back": {
+    "b": "#d9a7ae",
+    "b_why": "brand description: 4 layers dusty pink (back), pistachio, soft pink, white; no listing photo shows the back face flat, colour sampled from the dusty pink layer"
+   },
+   "pt": [
+    350.0,
+    315.0,
+    1
+   ],
+   "pre": 0,
+   "oos": 0,
+   "hol": false,
+   "tc_why": "dark version of the back colour"
+  },
+  {
+   "key": "birdbamtiles.com/the-grand-millennial-collection-mahjong-tile-set",
+   "slug": "grandmillennial",
+   "name": "Grandmillennial",
+   "bn": "Bird Bam Tiles",
+   "u": "https://birdbamtiles.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fthe-grand-millennial-collection-mahjong-tile-set",
+   "u0": "https://birdbamtiles.com/products/the-grand-millennial-collection-mahjong-tile-set",
+   "dc": "https://mahjmatchmaker.com/bird-bam-tiles-discount-code",
+   "pa": true,
+   "img": "assets/albums/catalog-new/grandmillennial-tiles.jpg",
+   "tc": "#3f8f95",
+   "group": [
+    "Blue",
+    "Green"
+   ],
+   "back": {
+    "b": "#e9eef0",
+    "patch": "assets/table-view/backs/bird-bam-tiles-grandmillennial.webp",
+    "b_why": "real back from the listing photo (pearl white swirl backs over a teal layer)"
+   },
+   "pt": [
+    450.0,
+    405.0,
+    1
+   ],
+   "pre": 0,
+   "oos": 0,
+   "hol": false,
+   "tc_why": "dark version of the back colour"
+  },
+  {
+   "key": "birdbamtiles.com/the-heritage-collection-mahjong-tile-set",
+   "slug": "heritage-bird-bam",
+   "name": "Heritage",
+   "bn": "Bird Bam Tiles",
+   "u": "https://birdbamtiles.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fthe-heritage-collection-mahjong-tile-set",
+   "u0": "https://birdbamtiles.com/products/the-heritage-collection-mahjong-tile-set",
+   "dc": "https://mahjmatchmaker.com/bird-bam-tiles-discount-code",
+   "pa": true,
+   "img": "assets/albums/catalog-new/heritage-bird-bam-tiles.jpg",
+   "tc": "#6b3f22",
+   "group": [
+    "Pink",
+    "Natural Patterns"
+   ],
+   "back": {
+    "b": "#916642",
+    "patch": "assets/table-view/backs/bird-bam-tiles-heritage.webp",
+    "b_why": "real back from the listing photo (tortoise backs)"
+   },
+   "pt": [
+    450.0,
+    405.0,
+    1
+   ],
+   "pre": 0,
+   "oos": 0,
+   "hol": false,
+   "tc_why": "dark version of the back colour"
+  },
+  {
+   "key": "birdbamtiles.com/sweet-carolina-mahjong-set",
+   "slug": "sweet-carolina",
+   "name": "Sweet Carolina",
+   "bn": "Bird Bam Tiles",
+   "u": "https://birdbamtiles.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fsweet-carolina-mahjong-set",
+   "u0": "https://birdbamtiles.com/products/sweet-carolina-mahjong-set",
+   "dc": "https://mahjmatchmaker.com/bird-bam-tiles-discount-code",
+   "pa": true,
+   "img": "assets/albums/catalog-new/sweet-carolina-tiles.jpg",
+   "tc": "#1f5fb0",
+   "group": [
+    "Blue",
+    "Pink"
+   ],
+   "back": {
+    "b": "#006cd7",
+    "patch": "assets/table-view/backs/bird-bam-tiles-sweet-carolina.webp",
+    "b_why": "real back from the listing photo (solid blue backs, rainbow layers)"
+   },
+   "pt": [
+    400.0,
+    360.0,
+    1
+   ],
+   "pre": 0,
+   "oos": 0,
+   "hol": false,
+   "tc_why": "dark version of the back colour"
+  }
+ ],
+ "existing_mats": [],
+ "held": [],
+ "matches": [],
+ "resale_checked_in_browser": true,
+ "_resale_note": "vendors read from each listing JSON Dec 2 (Andersruff, Lemondrop Mahjong Co, Bird Bam Tiles); no Shopify Collective tags"
+}
