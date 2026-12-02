@@ -115,6 +115,14 @@ if '--stores' in sys.argv or '--images' in sys.argv:   # [7] Nov 24 (Tiffany 10:
     with cf.ThreadPoolExecutor(8) as ex:
         for r in ex.map(chk, set(cards)):
             if r: fails.append(r)
+# [4b] Dec 2 (Tiffany 10:57am: Let's Be Besties Black Friday, and other Black Friday cards with "no end date given", still showing
+# Wed Dec 2): a Black Friday card (bf, or 'Black Friday' in its text) is gone after Cyber Monday unless it states a later end date.
+_cm = datetime.date(TODAY.year, 11, 30) + datetime.timedelta(days=(0 - datetime.date(TODAY.year, 11, 30).weekday()) % 7)   # Cyber Monday = Mon on/after Nov 30
+for _sec in ('this_week', 'just_dropped', 'sales'):
+    for _x in d[_sec]:
+        if _x.get('hidden') or not _x.get('partner'): continue
+        if (_x.get('bf') or re.search(r'black friday|cyber monday', _x.get('what', ''), re.I)) and TODAY > _cm and (not _x.get('ends') or str(_x.get('ends')) < TODAY.isoformat()):
+            fails.append(f'[4b] {_x["brand"]}: Black Friday card still showing after Cyber Monday ({_x.get("what","")[:60]}): hide it')
 # [9] Dec 2 (Tiffany 10:55am: Brand Watch said "Match it in Find Your Mat-ch" for Anders Ruff Something Blue tiles that were NOT in
 # Find Your Mat-ch): a visible card may only point to Find Your Mat-ch when its product handle is in config/fym-items-index.json
 # (written by scripts/swipe/fym_snapshot.py at every FYM publish).

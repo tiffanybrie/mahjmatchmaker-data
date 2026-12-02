@@ -1537,7 +1537,9 @@
    "img": "https://cdn.shopify.com/s/files/1/0653/2294/2602/files/Miss-Cowgirl-Americana-Gingham-Mat-Peach-Sorbet-Acrylic-Racks-Black-Friday-Bundle.png?v=1795563140",
    "found": "2026-11-30T12:46",
    "source": "store, Main sweep Mon 11/30",
-   "source_kind": "store"
+   "source_kind": "store",
+   "hidden": true,
+   "hidden_reason": "Black Friday over (Tiffany Dec 2 10:57am)"
   },
   {
    "brand": "Miss Mahjong",
@@ -3650,9 +3652,9 @@
    "partner": true,
    "approved": true,
    "hidden": false,
-   "bf": true,
+   "bf": false,
    "tag": "sale",
-   "what": "Black Friday: the Secret Tile Society sale on hand-painted mats, and full-size tiles are on sale (discount shows in the cart).",
+   "what": "The Secret Tile Society sale on hand-painted mats, and full-size tiles are on sale (discount shows in the cart).",
    "day": "Thu 11/26",
    "time": "through Sat 12/12",
    "ends": "2026-12-12",
@@ -3706,7 +3708,7 @@
    "brand": "Let's Be Besties",
    "partner": true,
    "approved": true,
-   "hidden": false,
+   "hidden": true,
    "bf": true,
    "tag": "sale",
    "what": "Black Friday: 20% off with their own code ONEMOREMAT.",
@@ -3719,7 +3721,8 @@
    "source_kind": "store",
    "buy": "https://letsbebesties.com",
    "nocode": true,
-   "save_note": "Whether MAHJMATCH works on top of this sale is not confirmed. Shop through our link."
+   "save_note": "Whether MAHJMATCH works on top of this sale is not confirmed. Shop through our link.",
+   "hidden_reason": "Black Friday over (Tiffany Dec 2 10:57am)"
   },
   {
    "brand": "Bespoke Mahjong",
@@ -4051,9 +4054,10 @@
    "buy": "https://www.letsmahj-on.com/",
    "nocode": true,
    "save_note": "Whether MAHJMATCH works on top of Holiday20 is not confirmed yet. Shop through our link.",
-   "bf": true,
+   "bf": false,
    "tag": "sale",
-   "order": 22
+   "order": 22,
+   "ends": "2026-12-04"
   },
   {
    "brand": "Mahj Squad",
@@ -4170,7 +4174,7 @@
    "what": "Their biggest sale of the year: 25% off everything, no code needed.",
    "partner": true,
    "approved": true,
-   "hidden": false,
+   "hidden": true,
    "source": "live Brand Watch block (Duet's edit), merged into the curated file by Main Nov 21",
    "source_kind": "duet",
    "day": "LIVE now",
@@ -4180,14 +4184,15 @@
    "save_note": "Tested at checkout Tue 11/17, 4:00pm ET: MAHJMATCH stacks on the sale price and takes another 10% off. A $191.25 travel bundle came to $172.13 before shipping and tax.",
    "bf": true,
    "tag": "sale",
-   "order": 13
+   "order": 13,
+   "hidden_reason": "Black Friday over (Tiffany Dec 2 10:57am)"
   },
   {
    "brand": "Mahj & Vine",
    "what": "Black Friday: every Mahj & Vine mahjong mat is $65 (regularly $70), with free US shipping and returns on mats.",
    "partner": true,
    "approved": true,
-   "hidden": false,
+   "hidden": true,
    "source": "live Brand Watch block (Duet's edit), merged into the curated file by Main Nov 21",
    "source_kind": "duet",
    "day": "LIVE now",
@@ -4198,7 +4203,8 @@
    "save_note": "Tested at checkout Tue 11/17, 12:15pm ET: MAHJMATCH takes another 10% off the $65 sale price, so a mat comes to $58.50.",
    "bf": true,
    "tag": "sale",
-   "order": 14
+   "order": 14,
+   "hidden_reason": "Black Friday over (Tiffany Dec 2 10:57am)"
   },
   {
    "brand": "Mac + Miller Mahjong",
@@ -4245,7 +4251,7 @@
    "what": "Holiday sale: 5% off with code HOLIDAY5.",
    "partner": true,
    "approved": true,
-   "hidden": false,
+   "hidden": true,
    "source": "live Brand Watch block (Duet's edit), merged into the curated file by Main Nov 21",
    "source_kind": "duet",
    "day": "LIVE now",
@@ -4256,14 +4262,15 @@
    "save_note": "Tested at checkout Tue 11/17, 3:45pm ET: HOLIDAY5 takes 5% off. MAHJMATCH also takes 5%, but only one code works per order, so they don't stack. Either code saves the same.",
    "bf": true,
    "tag": "sale",
-   "order": 90
+   "order": 90,
+   "hidden_reason": "Black Friday over (Tiffany Dec 2 10:57am)"
   },
   {
    "brand": "Mahjong Studios",
    "what": "Black Friday: 30% off with Mahjong Studios' own Black Friday code, shown on their site now, plus free US shipping over $49.",
    "partner": true,
    "approved": true,
-   "hidden": false,
+   "hidden": true,
    "source": "live Brand Watch block (Duet's edit), merged into the curated file by Main Nov 21",
    "source_kind": "duet",
    "day": "LIVE now",
@@ -4274,7 +4281,8 @@
    "save_note": "Tested at checkout Tue 11/17, 12:15pm ET: their Black Friday code takes 30% off and replaces MAHJMATCH (10%). The two don't stack.",
    "bf": true,
    "tag": "sale",
-   "order": 90
+   "order": 90,
+   "hidden_reason": "Black Friday over (Tiffany Dec 2 10:57am)"
   },
   {
    "brand": "Hip Hip Mahjong",
@@ -4299,7 +4307,7 @@
    "what": "Black Friday: 15% off taken automatically at checkout, plus free shipping on every tile set.",
    "partner": true,
    "approved": true,
-   "hidden": false,
+   "hidden": true,
    "source": "live Brand Watch block (Duet's edit), merged into the curated file by Main Nov 21",
    "source_kind": "duet",
    "day": "LIVE now",
@@ -4310,7 +4318,8 @@
    "save_note": "Tested at checkout Fri 11/20, 8:35am ET: MAHJMATCH can't be added on top of the automatic 15%.",
    "bf": true,
    "tag": "sale",
-   "order": 90
+   "order": 90,
+   "hidden_reason": "Black Friday over (Tiffany Dec 2 10:57am)"
   },
   {
    "brand": "Noli June",
@@ -4375,7 +4384,7 @@
    "tag": "sale",
    "partner": true,
    "approved": true,
-   "hidden": false,
+   "hidden": true,
    "found": "2026-11-23T09:50",
    "source_kind": "email",
    "bf": true,
@@ -4389,7 +4398,8 @@
    "buy": "https://sweetjojo.com",
    "url": "https://sweetjojo.com",
    "source": "email",
-   "order": 90
+   "order": 90,
+   "hidden_reason": "Black Friday over (Tiffany Dec 2 10:57am)"
   },
   {
    "tag": "sale",
@@ -4634,7 +4644,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-02T11:05",
+ "updated": "2026-12-02T11:10",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
