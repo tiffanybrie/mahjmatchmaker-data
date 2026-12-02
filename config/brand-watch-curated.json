@@ -19,29 +19,6 @@
    "source_kind": "email"
   },
   {
-   "brand": "Anders Ruff",
-   "partner": true,
-   "what": "Launch day is today, Wed 12/2: Something Blue, a bridal mahjong collab with Trista Sutter (mat and tile set). Comment BLUE on their reel for first access. No product page yet as of midnight.",
-   "tag": "mat",
-   "action": "IG story Thu 11/19 (~1h): reel 'Something old, something new...' names Trista Sutter and shows 12.2.26. No product page or time yet. New in Find Your Mat-ch when live",
-   "url": "https://www.instagram.com/reel/Df7fmlzS4tt/",
-   "urgency": "NOW",
-   "date": "2026-12-02",
-   "found": "2026-11-19T12:53",
-   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/089662ddfcef7047f14e756a4469e59fa87ab2d4/assets/launches/anders-ruff-bridal-teaser/1.jpg",
-   "history": [
-    {
-     "found": "2026-11-10T13:40",
-     "what": "A bridal mahjong mat and tile set are coming, a collab with an OG Bachelorette. No date yet."
-    }
-   ],
-   "day": "Wed 12/2",
-   "new": true,
-   "source": "IG story",
-   "source_link": "https://www.instagram.com/stories/andersruffdesignco/",
-   "time": "Today (time not announced)"
-  },
-  {
    "partner": true,
    "urgency": "NOW",
    "found": "2026-11-30T13:50",
@@ -828,7 +805,7 @@
    "date": "",
    "day": "",
    "brand": "Hip Hip Mahjong",
-   "what": "I Heart Mahj tiles were expected around Wed 12/2. No product page yet.",
+   "what": "I Heart Mahj tiles are expected soon. No product page yet (checked Wed 12/2).",
    "tag": "new",
    "urgency": "LATER",
    "url": "https://www.instagram.com/p/DfuZpewIGPy/",
@@ -841,6 +818,126 @@
   }
  ],
  "just_dropped": [
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-02T09:12",
+   "date": "2026-12-01",
+   "day": "Tue 12/1",
+   "time": "LIVE now",
+   "brand": "Let's Be Besties",
+   "what": "New on their site: Leopard Andy Albert Photography Artist Collective Mat.",
+   "tag": "mat",
+   "new": true,
+   "buy": "https://letsbebesties.com/products/leopard-andy-albert-artist-collective-mahjong-mat",
+   "url": "https://letsbebesties.com/products/leopard-andy-albert-artist-collective-mahjong-mat",
+   "img": "https://cdn.shopify.com/s/files/1/0717/6178/9088/files/AndyAlbertLeopard-1.jpg?v=1796171151",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "brand_watch_autoadd (store read, no judgement step)",
+   "handles": [
+    "leopard-andy-albert-artist-collective-mahjong-mat"
+   ]
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-02T09:12",
+   "date": "2026-12-01",
+   "day": "Tue 12/1",
+   "time": "Preorder",
+   "brand": "Virora Mahjong",
+   "what": "New on their site: Pomélia Tiles.",
+   "tag": "tiles",
+   "new": true,
+   "buy": "https://www.viroramahjong.com/products/pomelia-mahjong-tiles",
+   "url": "https://www.viroramahjong.com/products/pomelia-mahjong-tiles",
+   "img": "https://cdn.shopify.com/s/files/1/0734/6605/2791/files/20261202104513_11332_242.jpg?v=1796179600",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "brand_watch_autoadd (store read, no judgement step)",
+   "handles": [
+    "pomelia-mahjong-tiles"
+   ]
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-02T09:12",
+   "date": "2026-12-02",
+   "day": "Wed 12/2",
+   "time": "LIVE now",
+   "brand": "Brewtifully",
+   "what": "New mats on their site: Mats: How to Print Your Own Mat, Procreate Draw-Along: Design Your Mat.",
+   "tag": "mat",
+   "new": true,
+   "buy": "https://shop.brewtifully.com/products/basic-mats-how-to-print-your-own-mahjong-mat",
+   "url": "https://shop.brewtifully.com/products/basic-mats-how-to-print-your-own-mahjong-mat",
+   "img": "https://cdn.shopify.com/s/files/1/0558/4850/1302/files/IMG_1831.jpg?v=1790267411",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "brand_watch_autoadd (store read, no judgement step)",
+   "handles": [
+    "basic-mats-how-to-print-your-own-mahjong-mat",
+    "procreate-draw-along-design-your-mahjong-mat"
+   ]
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-02T09:15",
+   "source": "Anders Ruff store Wed 12/2",
+   "source_kind": "store",
+   "brand": "Anders Ruff",
+   "new": true,
+   "day": "Wed 12/2",
+   "date": "2026-12-02",
+   "time": "Out now",
+   "history": [
+    {
+     "found": "2026-11-19T12:53",
+     "what": "Launching Wed 12/2."
+    },
+    {
+     "found": "2026-11-10T13:40",
+     "what": "A bridal mahjong mat and tile set are coming, a collab with an OG Bachelorette. No date yet."
+    }
+   ],
+   "source_link": "https://www.instagram.com/stories/andersruffdesignco/",
+   "tag": "tiles",
+   "what": "NEW Something Blue Mahjong Tile Set ($475), a bridal collab with Trista Sutter, is out now. Match it in Find Your Mat-ch.",
+   "buy": "https://shop.andersruff.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fsomething-blue-mahjong-tile-set",
+   "url": "https://shop.andersruff.com/products/something-blue-mahjong-tile-set",
+   "img": "https://cdn.shopify.com/s/files/1/0593/2200/7719/files/Wedding_Mahjong_Tiles_-_Bridal_Mahjong_-_Trista_Sutter_-_The_Bachelorette_15.jpg?v=1796165786"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-02T09:15",
+   "source": "Anders Ruff store Wed 12/2",
+   "source_kind": "store",
+   "brand": "Anders Ruff",
+   "new": true,
+   "day": "Wed 12/2",
+   "date": "2026-12-02",
+   "time": "Out now",
+   "history": [
+    {
+     "found": "2026-11-19T12:53",
+     "what": "Launching Wed 12/2."
+    },
+    {
+     "found": "2026-11-10T13:40",
+     "what": "A bridal mahjong mat and tile set are coming, a collab with an OG Bachelorette. No date yet."
+    }
+   ],
+   "source_link": "https://www.instagram.com/stories/andersruffdesignco/",
+   "tag": "mat",
+   "what": "NEW Something Blue and Mahj Ever After mats ($96 each), from the same Trista Sutter collection, are out now on preorder (Something Blue ships around Dec 18).",
+   "buy": "https://shop.andersruff.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fsomething-blue-mahjong-mat",
+   "url": "https://shop.andersruff.com/products/something-blue-mahjong-mat",
+   "img": "https://cdn.shopify.com/s/files/1/0593/2200/7719/files/Something-Blue-Mahjong-Mat_da59f696-c0ea-44f4-a0b1-c60554e44968.jpg?v=1790731624"
+  },
   {
    "partner": true,
    "urgency": "NOW",
@@ -4364,6 +4461,58 @@
    "source_kind": "social",
    "hidden": true,
    "found": "2026-11-25T13:45"
+  },
+  {
+   "date": "2026-12-02",
+   "day": "Wed 12/2",
+   "partner": true,
+   "tag": "sale",
+   "urgency": "NOW",
+   "source_kind": "store",
+   "found": "2026-12-02T09:30",
+   "nocode": true,
+   "brand": "Mahj Mood",
+   "what": "Today only: buy one mat, get the second 50% off (in-stock mats, taken off in the cart). Ends tonight at 8pm CT.",
+   "time": "Today until 8pm CT",
+   "ends": "2026-12-02",
+   "buy": "https://mahjmood.com/collections/mats",
+   "url": "https://mahjmood.com",
+   "source": "Mahj Mood homepage Wed 12/2",
+   "save_note": "Whether MAHJMATCH works on top of this sale is not confirmed. Shop through our link."
+  },
+  {
+   "date": "2026-12-02",
+   "day": "Wed 12/2",
+   "partner": true,
+   "tag": "sale",
+   "urgency": "NOW",
+   "source_kind": "store",
+   "found": "2026-12-02T09:30",
+   "nocode": true,
+   "brand": "Peace Love Mahjong",
+   "what": "12 Days of Ma(hj)ical Christmas: a different item gets 20% to 30% off each day with its own code, shown on their homepage.",
+   "time": "Through mid-December",
+   "buy": "https://peacelovemahjong.com",
+   "url": "https://peacelovemahjong.com",
+   "source": "Peace Love Mahjong homepage Wed 12/2",
+   "save_note": "Each day's code is on their homepage. Whether MAHJMATCH works on top is not confirmed. Shop through our link."
+  },
+  {
+   "date": "2026-12-02",
+   "day": "Wed 12/2",
+   "partner": true,
+   "tag": "sale",
+   "urgency": "NOW",
+   "source_kind": "store",
+   "found": "2026-12-02T09:30",
+   "nocode": true,
+   "brand": "The Royal Mahjong Society",
+   "what": "20% off sitewide with their own code ROYAL20, shown on their homepage.",
+   "time": "Live now · no end date given",
+   "buy": "https://theroyalmahjongsociety.com",
+   "url": "https://theroyalmahjongsociety.com",
+   "source": "Royal homepage Wed 12/2",
+   "save_note": "ROYAL20 and MAHJMATCH don't both go on one order; use whichever saves more. Shop through our link."
   }
  ],
  "nonpartners": [
@@ -4465,7 +4614,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-02T00:07",
+ "updated": "2026-12-02T09:35",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",

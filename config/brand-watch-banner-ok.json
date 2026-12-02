@@ -1,0 +1,7 @@
+{
+ "_note": "Gate [6b] false positives: homepage text that matches the sale words but is not a live sale. Each entry expires on 'until' so a real later sale is caught again. Added Dec 2 2026 (gate flagged a returns-policy line and an ended Black Friday banner).",
+ "brands": {
+  "Bird & Bamboo": {"until": "2026-12-31", "match": "Exchanges only on Cyber Monday gift", "why": "returns-policy line, not a sale"},
+  "Charleston Mahjong Club": {"until": "2026-12-09", "match": "BLACK FRIDAY - CYBER MONDAY", "why": "Black Friday banner left up after the sale ended Nov 30"}
+ }
+}

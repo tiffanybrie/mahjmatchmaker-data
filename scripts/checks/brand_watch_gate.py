@@ -90,8 +90,11 @@ if '--stores' in sys.argv:   # [6b] Nov 30 (Tiffany 12:44pm: Miss Mahjong's Blac
         except Exception: return None
         t = re.sub(r'<script.*?</script>|<style.*?</style>', ' ', t, flags=re.S); t = _h.unescape(re.sub(r'<[^>]+>', ' ', t)); t = re.sub(r'\s+', ' ', t)
         return [t[max(0, m.start() - 60):m.end() + 80] for m in _SALE.finditer(t) if not re.search(r'first order|sign up|subscribe|welcome', t[max(0, m.start() - 60):m.end() + 80], re.I)]
+    _BOK = json.load(open(R + 'config/brand-watch-banner-ok.json'))['brands']
     with cf.ThreadPoolExecutor(10) as ex:
         for (dom, b), hits in zip(_plw.STORES.items(), ex.map(_home, _plw.STORES.keys())):
+            _ok = _BOK.get(b) or {}
+            if hits and _ok and _ok.get('until', '') >= TODAY.isoformat(): hits = [h for h in hits if _ok['match'].lower() not in h.lower()]   # config/brand-watch-banner-ok.json (Dec 2: noise fix)
             if hits and n(b) not in _vis and not any(n(b).startswith(v) or v.startswith(n(b)) for v in _vis if v) and n(b) not in NONPARTNER and 'splash' not in n(b) and any(k and (k == n(b) or k.startswith(n(b)) or n(b).startswith(k)) for k in list(pct) + list(terms)):
                 fails.append(f'[6b] {b}: their homepage shows a sale ("{hits[0].strip()[:110]}") and Brand Watch has no visible sale card for them')
 if '--stores' in sys.argv or '--images' in sys.argv:   # [7] Nov 24 (Tiffany 10:45am: broken Sadie Jane photo on the live page). Brands (OMM)
