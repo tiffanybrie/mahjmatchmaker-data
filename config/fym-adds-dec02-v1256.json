@@ -1,0 +1,91 @@
+{
+ "_about": "FYM 1.25.6 Dec 2: Spools' own 4 mats (vendor Spools, collab runs with A La Mahj / Beachy Mahj); 17 Let's Be Besties Collective resales on spools.com skipped (config/collective-resales.json). Flat top-down art, class A.",
+ "made": "2026-12-02",
+ "resale_checked_in_browser": true,
+ "mats": [
+  {
+   "key": "spools.com/mahjong-mat-garden-party-by-a-la-mahj",
+   "name": "Garden Party (A La Mahj)",
+   "bn": "Spools",
+   "u": "https://spools.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fmahjong-mat-garden-party-by-a-la-mahj%3Fref%3DMAHJMATCH",
+   "u0": "https://spools.com/products/mahjong-mat-garden-party-by-a-la-mahj",
+   "dc": "https://mahjmatchmaker.com/spools-discount-code",
+   "pa": true,
+   "img": "assets/albums/catalog-new/spools--mahjong-mat-garden-party-by-a-la-mahj.jpg",
+   "box": null,
+   "hol": false,
+   "oos": 0,
+   "pre": 0,
+   "pm": [
+    55.0,
+    49.5,
+    1
+   ],
+   "cls": "A"
+  },
+  {
+   "key": "spools.com/mahjong-mat-green-octopus-by-beachy-mahj",
+   "name": "Green Octopus (Beachy Mahj)",
+   "bn": "Spools",
+   "u": "https://spools.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fmahjong-mat-green-octopus-by-beachy-mahj%3Fref%3DMAHJMATCH",
+   "u0": "https://spools.com/products/mahjong-mat-green-octopus-by-beachy-mahj",
+   "dc": "https://mahjmatchmaker.com/spools-discount-code",
+   "pa": true,
+   "img": "assets/albums/catalog-new/spools--mahjong-mat-green-octopus-by-beachy-mahj.jpg",
+   "box": null,
+   "hol": false,
+   "oos": 0,
+   "pre": 0,
+   "pm": [
+    70.0,
+    63.0,
+    1
+   ],
+   "cls": "A"
+  },
+  {
+   "key": "spools.com/mahjong-mat-octopus-by-beachy-mahj",
+   "name": "Octopus (Beachy Mahj)",
+   "bn": "Spools",
+   "u": "https://spools.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fmahjong-mat-octopus-by-beachy-mahj%3Fref%3DMAHJMATCH",
+   "u0": "https://spools.com/products/mahjong-mat-octopus-by-beachy-mahj",
+   "dc": "https://mahjmatchmaker.com/spools-discount-code",
+   "pa": true,
+   "img": "assets/albums/catalog-new/spools--mahjong-mat-octopus-by-beachy-mahj.jpg",
+   "box": null,
+   "hol": false,
+   "oos": 1,
+   "pre": 0,
+   "pm": [
+    70.0,
+    63.0,
+    1
+   ],
+   "cls": "A"
+  },
+  {
+   "key": "spools.com/mahjong-mat-happy-go-lucky-by-a-la-mahj",
+   "name": "Happy Go Lucky (A La Mahj)",
+   "bn": "Spools",
+   "u": "https://spools.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fmahjong-mat-happy-go-lucky-by-a-la-mahj%3Fref%3DMAHJMATCH",
+   "u0": "https://spools.com/products/mahjong-mat-happy-go-lucky-by-a-la-mahj",
+   "dc": "https://mahjmatchmaker.com/spools-discount-code",
+   "pa": true,
+   "img": "assets/albums/catalog-new/spools--mahjong-mat-happy-go-lucky-by-a-la-mahj.jpg",
+   "box": null,
+   "hol": false,
+   "oos": 0,
+   "pre": 0,
+   "pm": [
+    55.0,
+    49.5,
+    1
+   ],
+   "cls": "A"
+  }
+ ],
+ "tiles": [],
+ "existing_mats": [],
+ "held": [],
+ "matches": []
+}

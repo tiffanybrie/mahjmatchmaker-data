@@ -11959,6 +11959,26 @@
 "in": true,
 "how": "product page .js read Nov 30 (config/fym-adds-dec02-v1255.json)",
 "price": 450.0
+},
+"m:spools.com/mahjong-mat-garden-party-by-a-la-mahj": {
+"in": true,
+"how": "product page .js read Nov 30 (config/fym-adds-dec02-v1256.json)",
+"price": 55.0
+},
+"m:spools.com/mahjong-mat-green-octopus-by-beachy-mahj": {
+"in": true,
+"how": "product page .js read Nov 30 (config/fym-adds-dec02-v1256.json)",
+"price": 70.0
+},
+"m:spools.com/mahjong-mat-octopus-by-beachy-mahj": {
+"in": false,
+"how": "product page .js read Nov 30 (config/fym-adds-dec02-v1256.json)",
+"price": 70.0
+},
+"m:spools.com/mahjong-mat-happy-go-lucky-by-a-la-mahj": {
+"in": true,
+"how": "product page .js read Nov 30 (config/fym-adds-dec02-v1256.json)",
+"price": 55.0
 }
 }
 }

@@ -1,0 +1,22 @@
+{
+ "_about": "Handles on a partner store that are another maker's product resold via Shopify Collective (vendor + tag read in Chrome). partner_coverage skips them; the snapshot now records vendor/collective too (Dec 2).",
+ "spools.com": [
+  "purple-peacock-circle-mahjong-mat",
+  "disco-dot-with-simple-middle-mahjong-mat",
+  "willow-wings-mahjong-mat",
+  "florida-flamingo-mahjong-mat",
+  "ocean-jewel-ohbon-studios-artist-mahjong-mat",
+  "pickleball-with-instructions-mahjong-mat",
+  "garland-christmas-mahjong-mat",
+  "emerald-night-christmas-mahjong-mat",
+  "ocean-jewel-with-instructions-ohbon-studios-artist-mahjong-mat",
+  "coral-reef-ohbon-studios-artist-mahjong-mat",
+  "tropical-travels-navy-with-instructions-mahjong-mat",
+  "tropical-travels-mahjong-mat",
+  "save-the-tatas-mahjong-mat",
+  "hanukkah-glow-mahjong-mat",
+  "forest-haze-ohbon-studios-artist-mahjong-mat",
+  "winter-jewel-mahjong-mat",
+  "giraffe-pattern-ohbon-studios-artist-mahjong-mat"
+ ]
+}

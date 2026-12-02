@@ -77,6 +77,7 @@ REMOVED = {norm(b) for b in (ct.get('removed_brands') or {})}
 for _k in list(partners):
     if _k in REMOVED: partners.pop(_k)  # removed partners (e.g. Mahjong Row) are not partners any more
 CUR = {norm(b): v for b, v in J('config/curated-brands.json', {'brands': {}})['brands'].items()}
+COLLECTIVE = {h: set(v) for h, v in J('config/collective-resales.json', {}).items() if not h.startswith('_')}
 rows = []
 for k, p in sorted(partners.items(), key=lambda x: x[1]['brand'].lower()):
     r = {'brand': p['brand'], 'sources': sorted(set(p['sources'])), 'gaps': []}
@@ -89,6 +90,9 @@ for k, p in sorted(partners.items(), key=lambda x: x[1]['brand'].lower()):
         for h in hosts:
             for handle, it in snap[h].items():
                 if it.get('kind') != kind or (it.get('min') or 0) < floor or BAD.search(it.get('title', '')): continue
+                # Dec 2: another maker's product resold through Shopify Collective is NOT this brand's inventory (it is the
+                # maker's, e.g. LBB mats on spools.com): never a gap here; the maker's own store covers it.
+                if it.get('collective') or handle in COLLECTIVE.get(h.replace('www.', ''), set()): continue
                 if handle in have or handle in ign: continue
                 tn = tnorm(it.get('title', '')); bn = names.get(k, set())
                 # Dec 2: a tile set must never count as present because a MAT of the same name is in the app (Something Blue,

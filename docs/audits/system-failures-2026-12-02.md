@@ -13,3 +13,8 @@
 - Miss: after FYM 1.25.5 shipped, the publish printed PUBLISHED with the 11:04 commit; the Something Blue FYM line never went out on that run.
 - Why: (1) the publish script only pins; the build (scripts/site_brand_watch.py) must run first, and the usage line only said 'edit block.html'. (2) Two stashes were popped in the wrong order, so the pull aborted and the block was left in a stash, yet the script went on.
 - Fix: publish script now uses ONE stash and exits non-zero if the pop fails; build ran (8810f5c3 live with the line). Rule: after any curated edit, run site_brand_watch.py (it builds AND publishes).
+
+## 5:20pm Spools "14 mats not in FYM" was mostly noise
+- Miss: partner_coverage listed 14 Spools mats missing; 17 of Spools' mat listings are Let's Be Besties products resold through Shopify Collective (vendor LBB, tag Shopify Collective). Only 4 Spools-vendor mats were really missing.
+- Why: the partner snapshot never stored vendor/tags, so coverage could not tell a resale from the brand's own product (the same thing let Noli June resales in on Oct 31).
+- Fix: partner_launch_watch.py slim() now stores vendor + collective; partner_coverage.py skips collective items and handles in config/collective-resales.json. The 4 real mats shipped in FYM 1.25.6.

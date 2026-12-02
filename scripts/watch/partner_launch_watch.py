@@ -134,6 +134,8 @@ def slim(p):
         'avail': any(v['a'] for v in vs.values()), 'pre': bool(PRE.search(p.get('title') or '') or tags),
         'pretags': tags, 'min': min([v['p'] for v in vs.values()] or [0]), 'v': vs,
         'img': ((p.get('images') or [{}])[0] or {}).get('src'),
+        # Dec 2: Spools lists 17 Let's Be Besties mats via Shopify Collective; coverage counted them as Spools gaps.
+        'vendor': p.get('vendor'), 'collective': any('shopify collective' in str(t).lower() for t in (p.get('tags') or [])),
     }
 
 

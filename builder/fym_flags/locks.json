@@ -45031,6 +45031,74 @@
     2
    ],
    "hid": false
+  },
+  "spools.com/mahjong-mat-garden-party-by-a-la-mahj": {
+   "n": "Garden Party (A La Mahj)",
+   "bn": "Spools",
+   "f": "m/3576.webp",
+   "th": "m12568375d083",
+   "rt": false,
+   "mf": [
+    "pink",
+    "green",
+    "dark",
+    "neutral"
+   ],
+   "mt": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "hid": false
+  },
+  "spools.com/mahjong-mat-green-octopus-by-beachy-mahj": {
+   "n": "Green Octopus (Beachy Mahj)",
+   "bn": "Spools",
+   "f": "m/3577.webp",
+   "th": "m12566704a65a",
+   "rt": false,
+   "mf": [
+    "green",
+    "dark"
+   ],
+   "mt": [
+    0,
+    1
+   ],
+   "hid": false
+  },
+  "spools.com/mahjong-mat-octopus-by-beachy-mahj": {
+   "n": "Octopus (Beachy Mahj)",
+   "bn": "Spools",
+   "f": "m/3578.webp",
+   "th": "m1256a5e12a47",
+   "rt": false,
+   "mf": [
+    "blue",
+    "dark"
+   ],
+   "mt": [
+    0,
+    1
+   ],
+   "hid": false
+  },
+  "spools.com/mahjong-mat-happy-go-lucky-by-a-la-mahj": {
+   "n": "Happy Go Lucky (A La Mahj)",
+   "bn": "Spools",
+   "f": "m/3579.webp",
+   "th": "m1256115189a4",
+   "rt": false,
+   "mf": [
+    "blue",
+    "pink"
+   ],
+   "mt": [
+    0,
+    1
+   ],
+   "hid": false
   }
  },
  "_changes": [
