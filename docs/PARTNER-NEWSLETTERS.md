@@ -36,7 +36,7 @@ Sources: brand list = codes-page brands (google-codes-audit/brand-pages-verified
 | Brand | Store | Last email | Status |
 |---|---|---|---|
 | Mac + Miller | macandmillermahjong.com | Nov 7 | receiving |
-| Britt Mills | brittmillsdesign.com | Oct 28 | re-signed Dec 2 (store confirmed); check for welcome mail |
+| Britt Mills | brittmillsdesign.com | Dec 2 | receiving (Dec 2 Gmail: "15% off Britt Mills Design" from hello@brittmillsdesign.com + points mail; no confirm link needed) |
 | Anders Ruff | andersruff.com | Oct 20 | receiving: marketing mail from hello@andersruff.com to mahjmatchmaker@ (6 threads Nov 14-Dec 1, checked Dec 2 Gmail) |
 | Bam Bird | bambirdboutique.com | Aug 12 | signed up 2026-11-23 ~11:20pm by Tiffany (captcha); waiting for the first email, check Nov 24 |
 | Peace Love Mahjong | peacelovemahjong.com | Nov 10 | receiving |
@@ -130,4 +130,9 @@ Dec 2 2026 (Tiffany 11:10am): the checklist said Anders Ruff and Virora weren't 
 
 Dec 2 2026 ~12:15pm ET, Main in her Chrome (Tiffany 11:10am): signed up mahjmatchmaker@ and confirmed the store's 'customer_posted=true' / 'Thanks for subscribing' for: Mahjilune, Lemondrop Mahjong Co., Britt Mills (re-sign), Middle & Main (re-sign), Mahj Squad (re-sign), The Mahjong Press (re-sign). Mahj Pit: only a popup form protected by hCaptcha (no footer form) -> Tiffany's 10-second phone signup at mahjpit.co. Watch for welcome/double-opt-in mail and confirm it the same day.
 | Mahjilune | mahjilune.com | signed up Dec 2 | signed up Dec 2 (store confirmed) |
-| Lemondrop Mahjong Co. | lemondropmahjongco.com | signed up Dec 2 | signed up Dec 2 (store confirmed) |
+| Lemondrop Mahjong Co. | lemondropmahjongco.com | Dec 2 | receiving (Dec 2 Gmail: welcome "10% off your first order" from support@lemondropmahjongco.com; no confirm link) |
+
+## Dec 2 scheduled run (afternoon)
+- No TODO rows remain; no OVERDUE "PARTNER NEWSLETTER" line exists to delete. No Chrome work done.
+- Gmail check: Lemondrop welcome and Britt Mills marketing mail arrived (rows updated, no confirm links to click). Still no mail yet from Mahjilune, Middle & Main, Mahj Squad, The Mahjong Press (re-check at the weekly recheck).
+- The scheduled task "Partner newsletter signups (until done)" (trig_01Pv841YHm2T6VX7Lc1tkvgY) is STILL ENABLED: the disable call was denied by the permission check again today. Someone needs to switch it off in Scheduled tasks.
