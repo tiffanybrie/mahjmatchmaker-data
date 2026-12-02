@@ -6140,15 +6140,15 @@
  },
  "lemondropmahjongco.com/sapphire-blooms-mahjong-mat": {
   "name": "Sapphire Blooms",
-  "brand": "Lemondrop Mahjong Co",
-  "flag": "questionable",
-  "note": "2026-11-17 1.23 photo check (looked at): Big watermark across the mat, and the brand isn't a partner"
+  "brand": "Lemondrop Mahjong Co.",
+  "flag": "ok",
+  "note": "Nov 30 v1245 add"
  },
  "lemondropmahjongco.com/floral-affair-mat": {
   "name": "Floral Affair",
-  "brand": "Lemondrop Mahjong Co",
-  "flag": "questionable",
-  "note": "2026-11-17 1.23 photo check (looked at): Big watermark across the mat, and the brand isn't a partner"
+  "brand": "Lemondrop Mahjong Co.",
+  "flag": "ok",
+  "note": "Nov 30 v1245 add"
  },
  "letsbebesties.com/a-few-of-my-favorite-things-custom-mahjong-mat": {
   "name": "A Few of My Favorite Things Custom Mahjong Mat",
@@ -8133,6 +8133,168 @@
  "letsbebesties.com/fort-worth-lillian-claire-designs-artist-mahjong-mat": {
   "name": "Fort Worth",
   "brand": "Let's Be Besties",
+  "flag": "ok",
+  "note": "Nov 30 v1245 add"
+ },
+ "www.mahjongbysi.com/the-sanctuary-mahjong-mat": {
+  "name": "The Sanctuary",
+  "brand": "Mahjong by SI",
+  "flag": "ok",
+  "note": "Nov 30 v1245 add"
+ },
+ "www.ohmymahjong.com/grand-bloom-mat": {
+  "name": "Grand Bloom",
+  "brand": "Oh My Mahjong",
+  "flag": "ok",
+  "note": "Nov 30 v1245 add cropped to the mat"
+ },
+ "mahjilune.com/sweetheart": {
+  "name": "Sweetheart",
+  "brand": "Mahjilune",
+  "flag": "ok",
+  "note": "Nov 30 v1245 add"
+ },
+ "mahjilune.com/lucky-lantern": {
+  "name": "Lucky Lantern",
+  "brand": "Mahjilune",
+  "flag": "ok",
+  "note": "Nov 30 v1245 add"
+ },
+ "mahjilune.com/cheers": {
+  "name": "Cheers",
+  "brand": "Mahjilune",
+  "flag": "ok",
+  "note": "Nov 30 v1245 add"
+ },
+ "mahjilune.com/snow-day": {
+  "name": "Snow Day",
+  "brand": "Mahjilune",
+  "flag": "ok",
+  "note": "Nov 30 v1245 add"
+ },
+ "mahjilune.com/nutcracker": {
+  "name": "Nutcracker",
+  "brand": "Mahjilune",
+  "flag": "ok",
+  "note": "Nov 30 v1245 add"
+ },
+ "mahjilune.com/peacock": {
+  "name": "Peacock",
+  "brand": "Mahjilune",
+  "flag": "ok",
+  "note": "Nov 30 v1245 add"
+ },
+ "mahjilune.com/martini": {
+  "name": "Martini",
+  "brand": "Mahjilune",
+  "flag": "ok",
+  "note": "Nov 30 v1245 add"
+ },
+ "mahjilune.com/oyster-hour": {
+  "name": "Oyster Hour",
+  "brand": "Mahjilune",
+  "flag": "ok",
+  "note": "Nov 30 v1245 add"
+ },
+ "mahjilune.com/19th-hole": {
+  "name": "19th Hole",
+  "brand": "Mahjilune",
+  "flag": "ok",
+  "note": "Nov 30 v1245 add"
+ },
+ "mahjilune.com/riviera": {
+  "name": "Riviera",
+  "brand": "Mahjilune",
+  "flag": "ok",
+  "note": "Nov 30 v1245 add"
+ },
+ "mahjilune.com/seahorse": {
+  "name": "Seahorse",
+  "brand": "Mahjilune",
+  "flag": "ok",
+  "note": "Nov 30 v1245 add"
+ },
+ "lemondropmahjongco.com/peaky-bams": {
+  "name": "Well Plaid",
+  "brand": "Lemondrop Mahjong Co.",
+  "flag": "ok",
+  "note": "Nov 30 v1245 add"
+ },
+ "lemondropmahjongco.com/midnight-botanicals-mat": {
+  "name": "Midnight Botanicals",
+  "brand": "Lemondrop Mahjong Co.",
+  "flag": "ok",
+  "note": "Nov 30 v1245 add"
+ },
+ "lemondropmahjongco.com/mahjic-carpet-mat": {
+  "name": "Mahjic Carpet",
+  "brand": "Lemondrop Mahjong Co.",
+  "flag": "ok",
+  "note": "Nov 30 v1245 add"
+ },
+ "lemondropmahjongco.com/teal-of-the-wild-mahjong-mat": {
+  "name": "Teal of the Wild",
+  "brand": "Lemondrop Mahjong Co.",
+  "flag": "ok",
+  "note": "Nov 30 v1245 add"
+ },
+ "lemondropmahjongco.com/the-jen-pretty-little-wild-mahjong-mat": {
+  "name": "The Jenn (Pretty Little Wild)",
+  "brand": "Lemondrop Mahjong Co.",
+  "flag": "ok",
+  "note": "Nov 30 v1245 add"
+ },
+ "lemondropmahjongco.com/garnet-blooms-mahjong-mat": {
+  "name": "Garnet Blooms",
+  "brand": "Lemondrop Mahjong Co.",
+  "flag": "ok",
+  "note": "Nov 30 v1245 add"
+ },
+ "lemondropmahjongco.com/tropic-like-its-hot-mat": {
+  "name": "Tropic Like it's Hot",
+  "brand": "Lemondrop Mahjong Co.",
+  "flag": "ok",
+  "note": "Nov 30 v1245 add"
+ },
+ "lemondropmahjongco.com/pretty-in-peonies-mat": {
+  "name": "Pretty in Peonies",
+  "brand": "Lemondrop Mahjong Co.",
+  "flag": "ok",
+  "note": "Nov 30 v1245 add"
+ },
+ "lemondropmahjongco.com/paris-mahjong-mat": {
+  "name": "Paris",
+  "brand": "Lemondrop Mahjong Co.",
+  "flag": "ok",
+  "note": "Nov 30 v1245 add"
+ },
+ "birdbamtiles.com/the-garden-party-mahjong-mat": {
+  "name": "Garden Party",
+  "brand": "Bird Bam Tiles",
+  "flag": "ok",
+  "note": "Nov 30 v1245 add"
+ },
+ "birdbamtiles.com/blue-and-white-mahjong-mat": {
+  "name": "Cottage",
+  "brand": "Bird Bam Tiles",
+  "flag": "ok",
+  "note": "Nov 30 v1245 add"
+ },
+ "birdbamtiles.com/the-grandmillennial-collection-mahjong-mat": {
+  "name": "Grandmillennial",
+  "brand": "Bird Bam Tiles",
+  "flag": "ok",
+  "note": "Nov 30 v1245 add"
+ },
+ "birdbamtiles.com/the-heritage-collection-mahjong-mat": {
+  "name": "Heritage",
+  "brand": "Bird Bam Tiles",
+  "flag": "ok",
+  "note": "Nov 30 v1245 add"
+ },
+ "birdbamtiles.com/sweet-carolina-mahjong-mat": {
+  "name": "Sweet Carolina",
+  "brand": "Bird Bam Tiles",
   "flag": "ok",
   "note": "Nov 30 v1245 add"
  }

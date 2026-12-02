@@ -1710,5 +1710,33 @@
  "brewtifully-swirl-green-pink": {
   "back": "#a9b04e",
   "src": "Nov 30 v1245 add"
+ },
+ "something-blue": {
+  "back": "#a3c6ea",
+  "src": "Nov 30 v1245 add",
+  "type": "pattern",
+  "patch": "assets/table-view/backs/anders-ruff-something-blue.webp"
+ },
+ "ooh-la-la": {
+  "back": "#d9a7ae",
+  "src": "Nov 30 v1245 add"
+ },
+ "grandmillennial": {
+  "back": "#e9eef0",
+  "src": "Nov 30 v1245 add",
+  "type": "pattern",
+  "patch": "assets/table-view/backs/bird-bam-tiles-grandmillennial.webp"
+ },
+ "sweet-carolina": {
+  "back": "#006cd7",
+  "src": "Nov 30 v1245 add",
+  "type": "pattern",
+  "patch": "assets/table-view/backs/bird-bam-tiles-sweet-carolina.webp"
+ },
+ "heritage-bird-bam": {
+  "back": "#916642",
+  "src": "Nov 30 v1245 add",
+  "type": "pattern",
+  "patch": "assets/table-view/backs/bird-bam-tiles-heritage.webp"
  }
 }

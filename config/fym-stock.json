@@ -11799,6 +11799,166 @@
 "in": false,
 "how": "product page .js read Nov 30 (config/fym-adds-dec01-v1252.json)",
 "price": 70.0
+},
+"m:mahjilune.com/sweetheart": {
+"in": true,
+"how": "product page .js read Nov 30 (config/fym-adds-dec02-v1254.json)",
+"price": 120.0
+},
+"m:mahjilune.com/lucky-lantern": {
+"in": true,
+"how": "product page .js read Nov 30 (config/fym-adds-dec02-v1254.json)",
+"price": 120.0
+},
+"m:mahjilune.com/cheers": {
+"in": true,
+"how": "product page .js read Nov 30 (config/fym-adds-dec02-v1254.json)",
+"price": 120.0
+},
+"m:mahjilune.com/snow-day": {
+"in": true,
+"how": "product page .js read Nov 30 (config/fym-adds-dec02-v1254.json)",
+"price": 120.0
+},
+"m:mahjilune.com/nutcracker": {
+"in": true,
+"how": "product page .js read Nov 30 (config/fym-adds-dec02-v1254.json)",
+"price": 120.0
+},
+"m:mahjilune.com/peacock": {
+"in": true,
+"how": "product page .js read Nov 30 (config/fym-adds-dec02-v1254.json)",
+"price": 120.0
+},
+"m:mahjilune.com/martini": {
+"in": true,
+"how": "product page .js read Nov 30 (config/fym-adds-dec02-v1254.json)",
+"price": 120.0
+},
+"m:mahjilune.com/oyster-hour": {
+"in": true,
+"how": "product page .js read Nov 30 (config/fym-adds-dec02-v1254.json)",
+"price": 120.0
+},
+"m:mahjilune.com/19th-hole": {
+"in": true,
+"how": "product page .js read Nov 30 (config/fym-adds-dec02-v1254.json)",
+"price": 120.0
+},
+"m:mahjilune.com/riviera": {
+"in": true,
+"how": "product page .js read Nov 30 (config/fym-adds-dec02-v1254.json)",
+"price": 120.0
+},
+"m:mahjilune.com/seahorse": {
+"in": true,
+"how": "product page .js read Nov 30 (config/fym-adds-dec02-v1254.json)",
+"price": 120.0
+},
+"m:lemondropmahjongco.com/peaky-bams": {
+"in": true,
+"how": "product page .js read Nov 30 (config/fym-adds-dec02-v1254.json)",
+"price": 80.0
+},
+"m:lemondropmahjongco.com/midnight-botanicals-mat": {
+"in": true,
+"how": "product page .js read Nov 30 (config/fym-adds-dec02-v1254.json)",
+"price": 80.0
+},
+"m:lemondropmahjongco.com/floral-affair-mat": {
+"in": true,
+"how": "product page .js read Nov 30 (config/fym-adds-dec02-v1254.json)",
+"price": 80.0
+},
+"m:lemondropmahjongco.com/mahjic-carpet-mat": {
+"in": true,
+"how": "product page .js read Nov 30 (config/fym-adds-dec02-v1254.json)",
+"price": 80.0
+},
+"m:lemondropmahjongco.com/teal-of-the-wild-mahjong-mat": {
+"in": true,
+"how": "product page .js read Nov 30 (config/fym-adds-dec02-v1254.json)",
+"price": 80.0
+},
+"m:lemondropmahjongco.com/the-jen-pretty-little-wild-mahjong-mat": {
+"in": false,
+"how": "product page .js read Nov 30 (config/fym-adds-dec02-v1254.json)",
+"price": 80.0
+},
+"m:lemondropmahjongco.com/sapphire-blooms-mahjong-mat": {
+"in": true,
+"how": "product page .js read Nov 30 (config/fym-adds-dec02-v1254.json)",
+"price": 80.0
+},
+"m:lemondropmahjongco.com/garnet-blooms-mahjong-mat": {
+"in": true,
+"how": "product page .js read Nov 30 (config/fym-adds-dec02-v1254.json)",
+"price": 80.0
+},
+"m:lemondropmahjongco.com/tropic-like-its-hot-mat": {
+"in": true,
+"how": "product page .js read Nov 30 (config/fym-adds-dec02-v1254.json)",
+"price": 75.0
+},
+"m:lemondropmahjongco.com/pretty-in-peonies-mat": {
+"in": false,
+"how": "product page .js read Nov 30 (config/fym-adds-dec02-v1254.json)",
+"price": 75.0
+},
+"m:lemondropmahjongco.com/paris-mahjong-mat": {
+"in": true,
+"how": "product page .js read Nov 30 (config/fym-adds-dec02-v1254.json)",
+"price": 75.0
+},
+"m:birdbamtiles.com/the-garden-party-mahjong-mat": {
+"in": true,
+"how": "product page .js read Nov 30 (config/fym-adds-dec02-v1254.json)",
+"price": 90.0
+},
+"m:birdbamtiles.com/blue-and-white-mahjong-mat": {
+"in": true,
+"how": "product page .js read Nov 30 (config/fym-adds-dec02-v1254.json)",
+"price": 90.0
+},
+"m:birdbamtiles.com/the-grandmillennial-collection-mahjong-mat": {
+"in": true,
+"how": "product page .js read Nov 30 (config/fym-adds-dec02-v1254.json)",
+"price": 90.0
+},
+"m:birdbamtiles.com/the-heritage-collection-mahjong-mat": {
+"in": true,
+"how": "product page .js read Nov 30 (config/fym-adds-dec02-v1254.json)",
+"price": 90.0
+},
+"m:birdbamtiles.com/sweet-carolina-mahjong-mat": {
+"in": true,
+"how": "product page .js read Nov 30 (config/fym-adds-dec02-v1254.json)",
+"price": 90.0
+},
+"t:shop.andersruff.com/something-blue-mahjong-tile-set": {
+"in": true,
+"how": "product page .js read Nov 30 (config/fym-adds-dec02-v1255.json)",
+"price": 475.0
+},
+"t:lemondropmahjongco.com/ohh-la-la-tiles": {
+"in": true,
+"how": "product page .js read Nov 30 (config/fym-adds-dec02-v1255.json)",
+"price": 350.0
+},
+"t:birdbamtiles.com/the-grand-millennial-collection-mahjong-tile-set": {
+"in": true,
+"how": "product page .js read Nov 30 (config/fym-adds-dec02-v1255.json)",
+"price": 450.0
+},
+"t:birdbamtiles.com/sweet-carolina-mahjong-set": {
+"in": true,
+"how": "product page .js read Nov 30 (config/fym-adds-dec02-v1255.json)",
+"price": 400.0
+},
+"t:birdbamtiles.com/the-heritage-collection-mahjong-tile-set": {
+"in": true,
+"how": "product page .js read Nov 30 (config/fym-adds-dec02-v1255.json)",
+"price": 450.0
 }
 }
 }

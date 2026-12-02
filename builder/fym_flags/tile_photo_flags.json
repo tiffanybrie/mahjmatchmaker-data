@@ -798,5 +798,40 @@
   "flag": "ok",
   "note": "Nov 30 v1245 add: brand listing photo that shows faces + backs (catalog set, no album); listing photos viewed Nov 30 in the cloud browser",
   "photo": "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@2b343650ea9f7e76dfde0b495f09e17c7c89b8fa/site-app/fym-v124-8/t1245/brewtifully-swirl-green-pink.jpg"
+ },
+ "something-blue": {
+  "name": "Something Blue",
+  "maker": "Anders Ruff",
+  "flag": "ok",
+  "note": "Nov 30 v1245 add: brand listing photo that shows faces + backs (catalog set, no album); listing photos viewed Nov 30 in the cloud browser",
+  "photo": "V1255PIN/t1255/something-blue.jpg"
+ },
+ "ooh-la-la": {
+  "name": "Ooh La La!",
+  "maker": "Lemondrop Mahjong Co.",
+  "flag": "ok",
+  "note": "Nov 30 v1245 add: brand listing photo that shows faces + backs (catalog set, no album); listing photos viewed Nov 30 in the cloud browser",
+  "photo": "V1255PIN/t1255/ooh-la-la.jpg"
+ },
+ "grandmillennial": {
+  "name": "Grandmillennial",
+  "maker": "Bird Bam Tiles",
+  "flag": "ok",
+  "note": "Nov 30 v1245 add: brand listing photo that shows faces + backs (catalog set, no album); listing photos viewed Nov 30 in the cloud browser",
+  "photo": "V1255PIN/t1255/grandmillennial.jpg"
+ },
+ "sweet-carolina": {
+  "name": "Sweet Carolina",
+  "maker": "Bird Bam Tiles",
+  "flag": "ok",
+  "note": "Nov 30 v1245 add: brand listing photo that shows faces + backs (catalog set, no album); listing photos viewed Nov 30 in the cloud browser",
+  "photo": "V1255PIN/t1255/sweet-carolina.jpg"
+ },
+ "heritage-bird-bam": {
+  "name": "Heritage",
+  "maker": "Bird Bam Tiles",
+  "flag": "ok",
+  "note": "Nov 30 v1245 add: brand listing photo that shows faces + backs (catalog set, no album); listing photos viewed Nov 30 in the cloud browser",
+  "photo": "V1255PIN/t1255/heritage-bird-bam.jpg"
  }
 }
