@@ -165,6 +165,11 @@ try:
     r=subprocess.run(['python3','scripts/checks/new_brand_floor.py'],capture_output=True,text=True,timeout=60)
     _nb=[l for l in r.stdout.splitlines() if l.startswith('NEW BRAND NOT FINISHED')]
 except Exception: pass
+# Dec 2 (Tiffany 11:02am: new partners live with codes but not in Find Your Mat-ch): top of the front door, every message.
+try:
+    r=subprocess.run(['python3','scripts/checks/new_partner_fym_floor.py'],capture_output=True,text=True,timeout=200)
+    _nb=(_nb if '_nb' in dir() else [])+r.stdout.splitlines()
+except Exception: pass
 # Nov 11 2:19pm (Tiffany: Fait à Main + Maison Mahj half set up; "no gap between what we say and what happens"):
 # every partner, in ANY of our partner lists, checked against the codes page AND the app (tile sets + mats).
 try:
@@ -205,6 +210,6 @@ if out:
 # the NEW BRAND alarm sat at line 40 of a 358-line front door because every later check prepended above it. It is now
 # inserted LAST, so it is always line 1, with the order that goes with it.
 try:
-    if _nb: out[0:0]=['!!! DO THIS BEFORE ANYTHING ELSE IN THIS TURN (money on the floor): build + publish the code page and the codes-page row NOW, yourself (Main), in her Chrome. Never "Duet builds", never a hand-off line.']+_nb
+    if _nb: out[0:0]=['!!! DO THIS BEFORE ANYTHING ELSE IN THIS TURN (money on the floor): finish every new partner NOW, yourself (Main): code page + codes-page row in her Chrome, AND its tile sets + mats into Find Your Mat-ch the same day. Never a hand-off line.']+_nb
 except NameError: pass
 print('=== FRONT DOOR (automatic, every message) ===\n'+'\n'.join(out)+'\nRule: if you tell Tiffany you will fix something, fix it BEFORE you reply, or add it to docs/OVERDUE.md in the same turn and tell her who/when.')

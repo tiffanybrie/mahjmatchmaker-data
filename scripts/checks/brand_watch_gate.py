@@ -133,7 +133,7 @@ try:
             if _x.get('hidden') or not _x.get('partner') or not re.search(r'find your mat-?ch', _x.get('what', ''), re.I): continue
             _m = re.search(r'products(?:%2F|/)([^/?#&%"\s]+)', (_x.get('buy') or '') + ' ' + (_x.get('url') or ''))
             if _m and _m.group(1) not in _fh:
-                fails.append(f'[9] {_x["brand"]}: says Find Your Mat-ch but {_m.group(1)} is not in Find Your Mat-ch (add it to FYM first, or drop the line)')
+                fails.append(f'[9] {_x["brand"]}: says Find Your Mat-ch but {_m.group(1)} is not in Find Your Mat-ch (add it to Find Your Mat-ch now; never fix this by removing the line: Tiffany Dec 2)')
 except FileNotFoundError:
     fails.append('[9] config/fym-items-index.json missing: run scripts/swipe/fym_snapshot.py on the live FYM build')
 # [8] Nov 30 (the public /brand-watch page sat on its Nov 24 11:06am block for six days while every partner-watch run updated only the

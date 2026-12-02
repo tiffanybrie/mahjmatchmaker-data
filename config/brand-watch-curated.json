@@ -834,6 +834,28 @@
  ],
  "just_dropped": [
   {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-02T11:02",
+   "date": "2026-11-23",
+   "day": "Mon 11/23",
+   "time": "LIVE now",
+   "brand": "Mahjilune",
+   "what": "New mats on their site: Cheers, Snow Day.",
+   "tag": "mat",
+   "new": true,
+   "buy": "https://mahjilune.com/products/cheers",
+   "url": "https://mahjilune.com/products/cheers",
+   "img": "https://cdn.shopify.com/s/files/1/1052/9665/8767/files/Mockup2_4.png?v=1795442769",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "brand_watch_autoadd (store read, no judgement step)",
+   "handles": [
+    "cheers",
+    "snow-day"
+   ]
+  },
+  {
    "date": "2026-12-02",
    "brand": "Mahj Mood",
    "partner": true,
@@ -4663,7 +4685,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-02T11:15",
+ "updated": "2026-12-02T11:02",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",

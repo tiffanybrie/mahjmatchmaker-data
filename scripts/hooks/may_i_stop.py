@@ -15,6 +15,9 @@ try:
     _nb=subprocess.run(['python3','scripts/checks/new_brand_floor.py'],cwd=_r,capture_output=True,text=True,timeout=15).stdout.strip()
     if _nb:
         print('YOU MAY NOT STOP: an approved partner has no live code page / codes-page row. Build and publish it now (Main does it, in her Chrome).\n'+_nb,file=sys.stderr); sys.exit(2)
+    _fy=subprocess.run(['python3','scripts/checks/new_partner_fym_floor.py'],cwd=_r,capture_output=True,text=True,timeout=200).stdout.strip()
+    if _fy:
+        print('YOU MAY NOT STOP: a new partner is not in Find Your Mat-ch (onboarding step, same day as its page; Tiffany Dec 2). Bring its tile sets and mats in now (all-or-nothing gate, three places).\n'+_fy,file=sys.stderr); sys.exit(2)
 except Exception: pass
 R = os.environ.get('CLAUDE_PROJECT_DIR') or os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 try: lines = [l for l in open(os.path.join(R, 'docs/OVERDUE.md'), encoding='utf-8').read().split('\n') if l.startswith('- since ')]
