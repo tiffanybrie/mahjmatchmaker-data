@@ -16,3 +16,12 @@ for l in out.splitlines():
     if 'pipeline' not in src and b.lower() not in pipe: continue
     if re.search(r'\d+ (tile sets|mats) not in FYM|store not read automatically', gaps) and 'HELD' not in gaps:
         print(f'NEW PARTNER NOT IN FIND YOUR MAT-CH: {b}: {gaps[:300]}')
+
+# Dec 2 11:04am (Tiffany: "we must always at all times be aware of what's going on with both their products and their promotions"):
+# every partner's information pipeline is part of the same floor: page, link route, store watched, newsletter, Instagram, favorite.
+try:
+    _c = subprocess.run([sys.executable, os.path.join(R, 'scripts/checks/partner_checklist.py')], capture_output=True, text=True, cwd=R, timeout=120).stdout
+    for l in _c.splitlines():
+        m = re.match(r'\s{2}(.+?): (.+)$', l)
+        if m and not l.startswith('PARTNER'): print(f'PARTNER PIPELINE GAP: {m.group(1)}: {m.group(2)} (newsletter = signed up with mahjmatchmaker@; ig = followed; favorite = IG favorite; routes = config/link-routes.json)')
+except Exception: pass
