@@ -1,0 +1,3 @@
+# System failures Dec 2 2026
+- Brand Watch publish pinned a commit that a later rebase rewrote (live.json -> 45a103fe, never on GitHub; page would fall back to the old block). WHY: site_brand_watch_publish.py stashed only block.html before its pull, so with other unstaged files the pull refused silently; the push then failed. FIX: the script stashes everything and refuses to pin if the pull fails. Re-pinned to bf7054a4 by hand.
+- Brand Watch gate [6b] flagged a Bird & Bamboo returns-policy line and Charleston's leftover Black Friday banner as sales (noise). FIX: config/brand-watch-banner-ok.json (brand, match text, expiry date) read by the gate.

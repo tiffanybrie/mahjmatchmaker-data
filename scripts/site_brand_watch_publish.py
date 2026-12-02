@@ -23,7 +23,10 @@ if bad: sys.exit('NOT PUBLISHED: ' + '; '.join(bad))
 _g = subprocess.run([sys.executable, 'scripts/checks/brand_watch_gate.py', '--stores', '--publish-check'], capture_output=True, text=True)
 if _g.returncode != 0 and '--force-review' not in sys.argv: sys.exit('NOT PUBLISHED, Brand Watch gate failed:\n' + _g.stdout)
 run = lambda *a: subprocess.run(a, check=True, capture_output=True, text=True).stdout.strip()
-subprocess.run('git stash -q -- %s; git pull -q --rebase origin partner-catalogs-sqsp; git stash pop -q' % B, shell=True)   # be current BEFORE committing, so the pinned commit is never rewritten
+# Dec 2 2026: stashing only the block left OTHER unstaged files, so the pull refused, the commit was pinned, the push was refused,
+# and a later rebase rewrote the pinned commit (live.json pointed at a commit not on GitHub). Stash EVERYTHING, and stop if the pull fails.
+_p = subprocess.run('git stash -q --include-untracked -- %s; git stash -q; git pull -q --rebase origin partner-catalogs-sqsp; rc=$?; git stash pop -q; git stash pop -q; exit $rc' % B, shell=True)
+if _p.returncode != 0: sys.exit('NOT PUBLISHED: could not pull before pinning (fix the repo state and run again)')
 run('git', 'add', B)
 if run('git', 'diff', '--cached', '--name-only'):
     run('git', 'commit', '-q', '-m', 'Brand Watch block ' + (re.search(r'Last updated[^<]*', h) or [''])[0])
