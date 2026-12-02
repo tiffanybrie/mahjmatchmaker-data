@@ -1,0 +1,561 @@
+{
+ "_about": "FYM 1.25.4 adds (Dec 2 2026): new partners Mahjilune (11 mats), Lemondrop (11 mats), Bird Bam Tiles (5 mats). Tiffany Dec 2 10:54am: new partners must be in Find Your Mat-ch. Tile sets + racks follow in 1.25.5 (Table view backs).",
+ "made": "2026-12-02",
+ "mats": [
+  {
+   "key": "mahjilune.com/sweetheart",
+   "name": "Sweetheart",
+   "bn": "Mahjilune",
+   "u": "https://mahjilune.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fsweetheart%3Fref%3DMAHJMATCH",
+   "u0": "https://mahjilune.com/products/sweetheart",
+   "dc": "https://mahjmatchmaker.com/mahjilune-discount-code",
+   "pa": true,
+   "img": "assets/albums/catalog-new/mahjilune--sweetheart.jpg",
+   "box": null,
+   "hol": false,
+   "oos": 0,
+   "pre": 0,
+   "pm": [
+    120.0,
+    108.0,
+    1
+   ],
+   "cls": "A"
+  },
+  {
+   "key": "mahjilune.com/lucky-lantern",
+   "name": "Lucky Lantern",
+   "bn": "Mahjilune",
+   "u": "https://mahjilune.com/discount/MAHJMATCH?redirect=%2Fproducts%2Flucky-lantern%3Fref%3DMAHJMATCH",
+   "u0": "https://mahjilune.com/products/lucky-lantern",
+   "dc": "https://mahjmatchmaker.com/mahjilune-discount-code",
+   "pa": true,
+   "img": "assets/albums/catalog-new/mahjilune--lucky-lantern.jpg",
+   "box": null,
+   "hol": false,
+   "oos": 0,
+   "pre": 0,
+   "pm": [
+    120.0,
+    108.0,
+    1
+   ],
+   "cls": "A"
+  },
+  {
+   "key": "mahjilune.com/cheers",
+   "name": "Cheers",
+   "bn": "Mahjilune",
+   "u": "https://mahjilune.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fcheers%3Fref%3DMAHJMATCH",
+   "u0": "https://mahjilune.com/products/cheers",
+   "dc": "https://mahjmatchmaker.com/mahjilune-discount-code",
+   "pa": true,
+   "img": "assets/albums/catalog-new/mahjilune--cheers.jpg",
+   "box": null,
+   "hol": false,
+   "oos": 0,
+   "pre": 0,
+   "pm": [
+    120.0,
+    108.0,
+    1
+   ],
+   "cls": "A"
+  },
+  {
+   "key": "mahjilune.com/snow-day",
+   "name": "Snow Day",
+   "bn": "Mahjilune",
+   "u": "https://mahjilune.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fsnow-day%3Fref%3DMAHJMATCH",
+   "u0": "https://mahjilune.com/products/snow-day",
+   "dc": "https://mahjmatchmaker.com/mahjilune-discount-code",
+   "pa": true,
+   "img": "assets/albums/catalog-new/mahjilune--snow-day.jpg",
+   "box": null,
+   "hol": true,
+   "oos": 0,
+   "pre": 0,
+   "pm": [
+    120.0,
+    108.0,
+    1
+   ],
+   "cls": "A"
+  },
+  {
+   "key": "mahjilune.com/nutcracker",
+   "name": "Nutcracker",
+   "bn": "Mahjilune",
+   "u": "https://mahjilune.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fnutcracker%3Fref%3DMAHJMATCH",
+   "u0": "https://mahjilune.com/products/nutcracker",
+   "dc": "https://mahjmatchmaker.com/mahjilune-discount-code",
+   "pa": true,
+   "img": "assets/albums/catalog-new/mahjilune--nutcracker.jpg",
+   "box": null,
+   "hol": true,
+   "oos": 0,
+   "pre": 0,
+   "pm": [
+    120.0,
+    108.0,
+    1
+   ],
+   "cls": "A"
+  },
+  {
+   "key": "mahjilune.com/peacock",
+   "name": "Peacock",
+   "bn": "Mahjilune",
+   "u": "https://mahjilune.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fpeacock%3Fref%3DMAHJMATCH",
+   "u0": "https://mahjilune.com/products/peacock",
+   "dc": "https://mahjmatchmaker.com/mahjilune-discount-code",
+   "pa": true,
+   "img": "assets/albums/catalog-new/mahjilune--peacock.jpg",
+   "box": null,
+   "hol": false,
+   "oos": 0,
+   "pre": 0,
+   "pm": [
+    120.0,
+    108.0,
+    1
+   ],
+   "cls": "A"
+  },
+  {
+   "key": "mahjilune.com/martini",
+   "name": "Martini",
+   "bn": "Mahjilune",
+   "u": "https://mahjilune.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fmartini%3Fref%3DMAHJMATCH",
+   "u0": "https://mahjilune.com/products/martini",
+   "dc": "https://mahjmatchmaker.com/mahjilune-discount-code",
+   "pa": true,
+   "img": "assets/albums/catalog-new/mahjilune--martini.jpg",
+   "box": null,
+   "hol": false,
+   "oos": 0,
+   "pre": 0,
+   "pm": [
+    120.0,
+    108.0,
+    1
+   ],
+   "cls": "A"
+  },
+  {
+   "key": "mahjilune.com/oyster-hour",
+   "name": "Oyster Hour",
+   "bn": "Mahjilune",
+   "u": "https://mahjilune.com/discount/MAHJMATCH?redirect=%2Fproducts%2Foyster-hour%3Fref%3DMAHJMATCH",
+   "u0": "https://mahjilune.com/products/oyster-hour",
+   "dc": "https://mahjmatchmaker.com/mahjilune-discount-code",
+   "pa": true,
+   "img": "assets/albums/catalog-new/mahjilune--oyster-hour.jpg",
+   "box": null,
+   "hol": false,
+   "oos": 0,
+   "pre": 0,
+   "pm": [
+    120.0,
+    108.0,
+    1
+   ],
+   "cls": "A"
+  },
+  {
+   "key": "mahjilune.com/19th-hole",
+   "name": "19th Hole",
+   "bn": "Mahjilune",
+   "u": "https://mahjilune.com/discount/MAHJMATCH?redirect=%2Fproducts%2F19th-hole%3Fref%3DMAHJMATCH",
+   "u0": "https://mahjilune.com/products/19th-hole",
+   "dc": "https://mahjmatchmaker.com/mahjilune-discount-code",
+   "pa": true,
+   "img": "assets/albums/catalog-new/mahjilune--19th-hole.jpg",
+   "box": null,
+   "hol": false,
+   "oos": 0,
+   "pre": 0,
+   "pm": [
+    120.0,
+    108.0,
+    1
+   ],
+   "cls": "A"
+  },
+  {
+   "key": "mahjilune.com/riviera",
+   "name": "Riviera",
+   "bn": "Mahjilune",
+   "u": "https://mahjilune.com/discount/MAHJMATCH?redirect=%2Fproducts%2Friviera%3Fref%3DMAHJMATCH",
+   "u0": "https://mahjilune.com/products/riviera",
+   "dc": "https://mahjmatchmaker.com/mahjilune-discount-code",
+   "pa": true,
+   "img": "assets/albums/catalog-new/mahjilune--riviera.jpg",
+   "box": null,
+   "hol": false,
+   "oos": 0,
+   "pre": 0,
+   "pm": [
+    120.0,
+    108.0,
+    1
+   ],
+   "cls": "A"
+  },
+  {
+   "key": "mahjilune.com/seahorse",
+   "name": "Seahorse",
+   "bn": "Mahjilune",
+   "u": "https://mahjilune.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fseahorse%3Fref%3DMAHJMATCH",
+   "u0": "https://mahjilune.com/products/seahorse",
+   "dc": "https://mahjmatchmaker.com/mahjilune-discount-code",
+   "pa": true,
+   "img": "assets/albums/catalog-new/mahjilune--seahorse.jpg",
+   "box": null,
+   "hol": false,
+   "oos": 0,
+   "pre": 0,
+   "pm": [
+    120.0,
+    108.0,
+    1
+   ],
+   "cls": "A"
+  },
+  {
+   "key": "lemondropmahjongco.com/peaky-bams",
+   "name": "Well Plaid",
+   "bn": "Lemondrop Mahjong Co.",
+   "u": "https://lemondropmahjongco.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fpeaky-bams",
+   "u0": "https://lemondropmahjongco.com/products/peaky-bams",
+   "dc": "https://mahjmatchmaker.com/lemondrop-mahjong-discount-code",
+   "pa": true,
+   "img": "assets/albums/catalog-new/lemondrop-mahjong-co--peaky-bams.jpg",
+   "box": null,
+   "hol": false,
+   "oos": 0,
+   "pre": 0,
+   "pm": [
+    80.0,
+    72.0,
+    1
+   ],
+   "cls": "C",
+   "why": "checked 5 listing photos: every flat top-down shot carries a large 'Lemondrop Mahjong Co.' watermark across the mat; the rest are table/room shots with tiles and racks on the mat (Table view grayed until a clean photo exists)"
+  },
+  {
+   "key": "lemondropmahjongco.com/midnight-botanicals-mat",
+   "name": "Midnight Botanicals",
+   "bn": "Lemondrop Mahjong Co.",
+   "u": "https://lemondropmahjongco.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fmidnight-botanicals-mat",
+   "u0": "https://lemondropmahjongco.com/products/midnight-botanicals-mat",
+   "dc": "https://mahjmatchmaker.com/lemondrop-mahjong-discount-code",
+   "pa": true,
+   "img": "assets/albums/catalog-new/lemondrop-mahjong-co--midnight-botanicals-mat.jpg",
+   "box": null,
+   "hol": false,
+   "oos": 0,
+   "pre": 0,
+   "pm": [
+    80.0,
+    72.0,
+    1
+   ],
+   "cls": "C",
+   "why": "checked 3 listing photos: every flat top-down shot carries a large 'Lemondrop Mahjong Co.' watermark across the mat; the rest are table/room shots with tiles and racks on the mat (Table view grayed until a clean photo exists)"
+  },
+  {
+   "key": "lemondropmahjongco.com/floral-affair-mat",
+   "name": "Floral Affair",
+   "bn": "Lemondrop Mahjong Co.",
+   "u": "https://lemondropmahjongco.com/discount/MAHJMATCH?redirect=%2Fproducts%2Ffloral-affair-mat",
+   "u0": "https://lemondropmahjongco.com/products/floral-affair-mat",
+   "dc": "https://mahjmatchmaker.com/lemondrop-mahjong-discount-code",
+   "pa": true,
+   "img": "assets/albums/catalog-new/lemondrop-mahjong-co--floral-affair-mat.jpg",
+   "box": null,
+   "hol": false,
+   "oos": 0,
+   "pre": 0,
+   "pm": [
+    80.0,
+    72.0,
+    1
+   ],
+   "cls": "C",
+   "why": "checked 3 listing photos: every flat top-down shot carries a large 'Lemondrop Mahjong Co.' watermark across the mat; the rest are table/room shots with tiles and racks on the mat (Table view grayed until a clean photo exists)"
+  },
+  {
+   "key": "lemondropmahjongco.com/mahjic-carpet-mat",
+   "name": "Mahjic Carpet",
+   "bn": "Lemondrop Mahjong Co.",
+   "u": "https://lemondropmahjongco.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fmahjic-carpet-mat",
+   "u0": "https://lemondropmahjongco.com/products/mahjic-carpet-mat",
+   "dc": "https://mahjmatchmaker.com/lemondrop-mahjong-discount-code",
+   "pa": true,
+   "img": "assets/albums/catalog-new/lemondrop-mahjong-co--mahjic-carpet-mat.jpg",
+   "box": null,
+   "hol": false,
+   "oos": 0,
+   "pre": 0,
+   "pm": [
+    80.0,
+    72.0,
+    1
+   ],
+   "cls": "C",
+   "why": "checked 3 listing photos: every flat top-down shot carries a large 'Lemondrop Mahjong Co.' watermark across the mat; the rest are table/room shots with tiles and racks on the mat (Table view grayed until a clean photo exists)"
+  },
+  {
+   "key": "lemondropmahjongco.com/teal-of-the-wild-mahjong-mat",
+   "name": "Teal of the Wild",
+   "bn": "Lemondrop Mahjong Co.",
+   "u": "https://lemondropmahjongco.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fteal-of-the-wild-mahjong-mat",
+   "u0": "https://lemondropmahjongco.com/products/teal-of-the-wild-mahjong-mat",
+   "dc": "https://mahjmatchmaker.com/lemondrop-mahjong-discount-code",
+   "pa": true,
+   "img": "assets/albums/catalog-new/lemondrop-mahjong-co--teal-of-the-wild-mahjong-mat.jpg",
+   "box": null,
+   "hol": false,
+   "oos": 0,
+   "pre": 0,
+   "pm": [
+    80.0,
+    72.0,
+    1
+   ],
+   "cls": "C",
+   "why": "checked 3 listing photos: every flat top-down shot carries a large 'Lemondrop Mahjong Co.' watermark across the mat; the rest are table/room shots with tiles and racks on the mat (Table view grayed until a clean photo exists)"
+  },
+  {
+   "key": "lemondropmahjongco.com/the-jen-pretty-little-wild-mahjong-mat",
+   "name": "The Jenn (Pretty Little Wild)",
+   "bn": "Lemondrop Mahjong Co.",
+   "u": "https://lemondropmahjongco.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fthe-jen-pretty-little-wild-mahjong-mat",
+   "u0": "https://lemondropmahjongco.com/products/the-jen-pretty-little-wild-mahjong-mat",
+   "dc": "https://mahjmatchmaker.com/lemondrop-mahjong-discount-code",
+   "pa": true,
+   "img": "assets/albums/catalog-new/lemondrop-mahjong-co--the-jen-pretty-little-wild-mahjong-mat.jpg",
+   "box": null,
+   "hol": false,
+   "oos": 1,
+   "pre": 0,
+   "pm": [
+    80.0,
+    72.0,
+    1
+   ],
+   "cls": "C",
+   "why": "checked 3 listing photos: every flat top-down shot carries a large 'Lemondrop Mahjong Co.' watermark across the mat; the rest are table/room shots with tiles and racks on the mat (Table view grayed until a clean photo exists)"
+  },
+  {
+   "key": "lemondropmahjongco.com/sapphire-blooms-mahjong-mat",
+   "name": "Sapphire Blooms",
+   "bn": "Lemondrop Mahjong Co.",
+   "u": "https://lemondropmahjongco.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fsapphire-blooms-mahjong-mat",
+   "u0": "https://lemondropmahjongco.com/products/sapphire-blooms-mahjong-mat",
+   "dc": "https://mahjmatchmaker.com/lemondrop-mahjong-discount-code",
+   "pa": true,
+   "img": "assets/albums/catalog-new/lemondrop-mahjong-co--sapphire-blooms-mahjong-mat.jpg",
+   "box": null,
+   "hol": false,
+   "oos": 0,
+   "pre": 0,
+   "pm": [
+    80.0,
+    72.0,
+    1
+   ],
+   "cls": "C",
+   "why": "checked 6 listing photos: every flat top-down shot carries a large 'Lemondrop Mahjong Co.' watermark across the mat; the rest are table/room shots with tiles and racks on the mat (Table view grayed until a clean photo exists)"
+  },
+  {
+   "key": "lemondropmahjongco.com/garnet-blooms-mahjong-mat",
+   "name": "Garnet Blooms",
+   "bn": "Lemondrop Mahjong Co.",
+   "u": "https://lemondropmahjongco.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fgarnet-blooms-mahjong-mat",
+   "u0": "https://lemondropmahjongco.com/products/garnet-blooms-mahjong-mat",
+   "dc": "https://mahjmatchmaker.com/lemondrop-mahjong-discount-code",
+   "pa": true,
+   "img": "assets/albums/catalog-new/lemondrop-mahjong-co--garnet-blooms-mahjong-mat.jpg",
+   "box": null,
+   "hol": false,
+   "oos": 0,
+   "pre": 0,
+   "pm": [
+    80.0,
+    72.0,
+    1
+   ],
+   "cls": "C",
+   "why": "checked 3 listing photos: every flat top-down shot carries a large 'Lemondrop Mahjong Co.' watermark across the mat; the rest are table/room shots with tiles and racks on the mat (Table view grayed until a clean photo exists)"
+  },
+  {
+   "key": "lemondropmahjongco.com/tropic-like-its-hot-mat",
+   "name": "Tropic Like it's Hot",
+   "bn": "Lemondrop Mahjong Co.",
+   "u": "https://lemondropmahjongco.com/discount/MAHJMATCH?redirect=%2Fproducts%2Ftropic-like-its-hot-mat",
+   "u0": "https://lemondropmahjongco.com/products/tropic-like-its-hot-mat",
+   "dc": "https://mahjmatchmaker.com/lemondrop-mahjong-discount-code",
+   "pa": true,
+   "img": "assets/albums/catalog-new/lemondrop-mahjong-co--tropic-like-its-hot-mat.jpg",
+   "box": null,
+   "hol": false,
+   "oos": 0,
+   "pre": 0,
+   "pm": [
+    75.0,
+    67.5,
+    1
+   ],
+   "cls": "C",
+   "why": "checked 4 listing photos: every flat top-down shot carries a large 'Lemondrop Mahjong Co.' watermark across the mat; the rest are table/room shots with tiles and racks on the mat (Table view grayed until a clean photo exists)"
+  },
+  {
+   "key": "lemondropmahjongco.com/pretty-in-peonies-mat",
+   "name": "Pretty in Peonies",
+   "bn": "Lemondrop Mahjong Co.",
+   "u": "https://lemondropmahjongco.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fpretty-in-peonies-mat",
+   "u0": "https://lemondropmahjongco.com/products/pretty-in-peonies-mat",
+   "dc": "https://mahjmatchmaker.com/lemondrop-mahjong-discount-code",
+   "pa": true,
+   "img": "assets/albums/catalog-new/lemondrop-mahjong-co--pretty-in-peonies-mat.jpg",
+   "box": null,
+   "hol": false,
+   "oos": 1,
+   "pre": 0,
+   "pm": [
+    75.0,
+    67.5,
+    1
+   ],
+   "cls": "C",
+   "why": "checked 4 listing photos: every flat top-down shot carries a large 'Lemondrop Mahjong Co.' watermark across the mat; the rest are table/room shots with tiles and racks on the mat (Table view grayed until a clean photo exists)"
+  },
+  {
+   "key": "lemondropmahjongco.com/paris-mahjong-mat",
+   "name": "Paris",
+   "bn": "Lemondrop Mahjong Co.",
+   "u": "https://lemondropmahjongco.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fparis-mahjong-mat",
+   "u0": "https://lemondropmahjongco.com/products/paris-mahjong-mat",
+   "dc": "https://mahjmatchmaker.com/lemondrop-mahjong-discount-code",
+   "pa": true,
+   "img": "assets/albums/catalog-new/lemondrop-mahjong-co--paris-mahjong-mat.jpg",
+   "box": null,
+   "hol": false,
+   "oos": 0,
+   "pre": 0,
+   "pm": [
+    75.0,
+    67.5,
+    1
+   ],
+   "cls": "C",
+   "why": "checked 5 listing photos: every flat top-down shot carries a large 'Lemondrop Mahjong Co.' watermark across the mat; the rest are table/room shots with tiles and racks on the mat (Table view grayed until a clean photo exists)"
+  },
+  {
+   "key": "birdbamtiles.com/the-garden-party-mahjong-mat",
+   "name": "Garden Party",
+   "bn": "Bird Bam Tiles",
+   "u": "https://birdbamtiles.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fthe-garden-party-mahjong-mat",
+   "u0": "https://birdbamtiles.com/products/the-garden-party-mahjong-mat",
+   "dc": "https://mahjmatchmaker.com/bird-bam-tiles-discount-code",
+   "pa": true,
+   "img": "assets/albums/catalog-new/bird-bam-tiles--the-garden-party-mahjong-mat.jpg",
+   "box": null,
+   "hol": false,
+   "oos": 0,
+   "pre": 0,
+   "pm": [
+    90.0,
+    81.0,
+    1
+   ],
+   "cls": "A"
+  },
+  {
+   "key": "birdbamtiles.com/blue-and-white-mahjong-mat",
+   "name": "Cottage",
+   "bn": "Bird Bam Tiles",
+   "u": "https://birdbamtiles.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fblue-and-white-mahjong-mat",
+   "u0": "https://birdbamtiles.com/products/blue-and-white-mahjong-mat",
+   "dc": "https://mahjmatchmaker.com/bird-bam-tiles-discount-code",
+   "pa": true,
+   "img": "assets/albums/catalog-new/bird-bam-tiles--blue-and-white-mahjong-mat.jpg",
+   "box": null,
+   "hol": false,
+   "oos": 0,
+   "pre": 0,
+   "pm": [
+    90.0,
+    81.0,
+    1
+   ],
+   "cls": "A"
+  },
+  {
+   "key": "birdbamtiles.com/the-grandmillennial-collection-mahjong-mat",
+   "name": "Grandmillennial",
+   "bn": "Bird Bam Tiles",
+   "u": "https://birdbamtiles.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fthe-grandmillennial-collection-mahjong-mat",
+   "u0": "https://birdbamtiles.com/products/the-grandmillennial-collection-mahjong-mat",
+   "dc": "https://mahjmatchmaker.com/bird-bam-tiles-discount-code",
+   "pa": true,
+   "img": "assets/albums/catalog-new/bird-bam-tiles--the-grandmillennial-collection-mahjong-mat.jpg",
+   "box": null,
+   "hol": false,
+   "oos": 0,
+   "pre": 0,
+   "pm": [
+    90.0,
+    81.0,
+    1
+   ],
+   "cls": "A"
+  },
+  {
+   "key": "birdbamtiles.com/the-heritage-collection-mahjong-mat",
+   "name": "Heritage",
+   "bn": "Bird Bam Tiles",
+   "u": "https://birdbamtiles.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fthe-heritage-collection-mahjong-mat",
+   "u0": "https://birdbamtiles.com/products/the-heritage-collection-mahjong-mat",
+   "dc": "https://mahjmatchmaker.com/bird-bam-tiles-discount-code",
+   "pa": true,
+   "img": "assets/albums/catalog-new/bird-bam-tiles--the-heritage-collection-mahjong-mat.jpg",
+   "box": null,
+   "hol": false,
+   "oos": 0,
+   "pre": 0,
+   "pm": [
+    90.0,
+    81.0,
+    1
+   ],
+   "cls": "A"
+  },
+  {
+   "key": "birdbamtiles.com/sweet-carolina-mahjong-mat",
+   "name": "Sweet Carolina",
+   "bn": "Bird Bam Tiles",
+   "u": "https://birdbamtiles.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fsweet-carolina-mahjong-mat",
+   "u0": "https://birdbamtiles.com/products/sweet-carolina-mahjong-mat",
+   "dc": "https://mahjmatchmaker.com/bird-bam-tiles-discount-code",
+   "pa": true,
+   "img": "assets/albums/catalog-new/bird-bam-tiles--sweet-carolina-mahjong-mat.jpg",
+   "box": null,
+   "hol": false,
+   "oos": 0,
+   "pre": 0,
+   "pm": [
+    90.0,
+    81.0,
+    1
+   ],
+   "cls": "A"
+  }
+ ],
+ "tiles": [],
+ "existing_mats": [],
+ "held": [],
+ "matches": []
+}

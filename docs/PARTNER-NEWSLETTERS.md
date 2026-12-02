@@ -37,7 +37,7 @@ Sources: brand list = codes-page brands (google-codes-audit/brand-pages-verified
 |---|---|---|---|
 | Mac + Miller | macandmillermahjong.com | Nov 7 | receiving |
 | Britt Mills | brittmillsdesign.com | Oct 28 | NOT receiving: last marketing mail Oct 28; Tiffany Nov 30 1:17pm "Britt Mills definitely emails" -> we are not on the list: re-sign up |
-| Anders Ruff | andersruff.com | Oct 20 | receiving, but stale (only affiliate notices since). Nov 16: their AR Insiders Club signup form does not load on the site, so no re-signup possible; recheck |
+| Anders Ruff | andersruff.com | Oct 20 | receiving: marketing mail from hello@andersruff.com to mahjmatchmaker@ (6 threads Nov 14-Dec 1, checked Dec 2 Gmail) |
 | Bam Bird | bambirdboutique.com | Aug 12 | signed up 2026-11-23 ~11:20pm by Tiffany (captcha); waiting for the first email, check Nov 24 |
 | Peace Love Mahjong | peacelovemahjong.com | Nov 10 | receiving |
 | Miss Mahjong | missmahjong.com | Nov 10 | receiving |
@@ -67,7 +67,7 @@ Sources: brand list = codes-page brands (google-codes-audit/brand-pages-verified
 | My Fair | myfairmahjong.com | none | receiving (Nov 30 check: smiles@ newsletters arriving) |
 | The Mahjong Press | themahjongpress.com | none | NOT receiving as of Nov 30 (Nov 23 signup never produced an email: look for an unconfirmed double opt-in, else re-sign up) |
 | Tigre de Tartán | tigredetartan.com | affiliate only | receiving (Nov 30: "Tartan Tattler" Nov 30) |
-| Virora | viroramahjong.com | affiliate only | needs Tiffany: Nov 8 popup signup never confirmed; site now shows no email box (popup suppressed, no footer form) |
+| Virora | viroramahjong.com | affiliate only | receiving: support@viroramahjong.com newsletters reach mahjmatchmaker@ (4 threads Nov 18-30, checked Dec 2 Gmail) |
 | Wren Mats | wrenmats.com | - | no newsletter: their own form says it "needs a storage option" (signup not connected), Nov 16 |
 | Splash of Color | splashofcolorco.com | none | receiving (Nov 30 check) |
 | Yellow Mountain Imports | ymimports.com | Nov 16 | confirmed 2026-11-16 (footer form, then Klaviyo confirm link clicked: "You're All Set") |
@@ -125,3 +125,5 @@ Marketing mail to mahjmatchmaker@ since Nov 12: My Fair, Mahj Mood, CMC, Let's M
 ## Dec 1 scheduled run
 - No TODO rows remain (checked every row; no OVERDUE "PARTNER NEWSLETTER" line exists to delete). The Nov 30 note said this task was disabled, but it was still enabled and fired again Dec 1. A Dec 1 attempt to disable it (trig_01Pv841YHm2T6VX7Lc1tkvgY, "Partner newsletter signups (until done)", daily 12:41pm ET) was DENIED by the permission check, so it is STILL ENABLED: someone needs to switch it off in Scheduled tasks. No Chrome work done; no signups attempted this run.
 - Open newsletter items stay with the weekly 30-day recheck and the OVERDUE line (Bam Bird / Bespoke / Peace Love re-signups, Britt Mills, Mahj Squad, Middle & Main, Mahjong Press, Mahj Pit) plus the Mahjilune onboarding line (newsletter signup). These are not TODO rows.
+
+Dec 2 2026 (Tiffany 11:10am): the checklist said Anders Ruff and Virora weren't signed up, but their newsletters ARE arriving (Gmail check): the table was stale, never re-read from the inbox. Rule: newsletter status comes from the mahjmatchmaker@ inbox (marketing mail in the last 30 days), re-read at every weekly check, not from this table's old notes.
