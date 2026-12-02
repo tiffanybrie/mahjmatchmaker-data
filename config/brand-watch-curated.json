@@ -5,6 +5,45 @@
   {
    "partner": true,
    "urgency": "NOW",
+   "found": "2026-12-01T13:45",
+   "date": "2026-12-02",
+   "day": "Wed 12/2",
+   "time": "Out now",
+   "brand": "Peace Love Mahjong",
+   "new": true,
+   "what": "New Brass Dice Dish ($16), PLM Scorecards (with holiday designs) and embroidered trucker and baseball hats are out to the public today, Wed 12/2. Red with Green Dice, Holiday Rack Pets and the Emerald Carryall bag are back in stock.",
+   "tag": "accessory",
+   "buy": "https://peacelovemahjong.com/products/brass-dice-dish",
+   "url": "https://peacelovemahjong.com",
+   "source": "Peace Love Mahjong affiliate email Tue 12/1",
+   "source_kind": "email"
+  },
+  {
+   "brand": "Anders Ruff",
+   "partner": true,
+   "what": "Launch day is today, Wed 12/2: Something Blue, a bridal mahjong collab with Trista Sutter (mat and tile set). Comment BLUE on their reel for first access. No product page yet as of midnight.",
+   "tag": "mat",
+   "action": "IG story Thu 11/19 (~1h): reel 'Something old, something new...' names Trista Sutter and shows 12.2.26. No product page or time yet. New in Find Your Mat-ch when live",
+   "url": "https://www.instagram.com/reel/Df7fmlzS4tt/",
+   "urgency": "NOW",
+   "date": "2026-12-02",
+   "found": "2026-11-19T12:53",
+   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/089662ddfcef7047f14e756a4469e59fa87ab2d4/assets/launches/anders-ruff-bridal-teaser/1.jpg",
+   "history": [
+    {
+     "found": "2026-11-10T13:40",
+     "what": "A bridal mahjong mat and tile set are coming, a collab with an OG Bachelorette. No date yet."
+    }
+   ],
+   "day": "Wed 12/2",
+   "new": true,
+   "source": "IG story",
+   "source_link": "https://www.instagram.com/stories/andersruffdesignco/",
+   "time": "Today (time not announced)"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
    "found": "2026-11-30T13:50",
    "day": "Mon 11/30",
    "date": "2026-11-30",
@@ -302,54 +341,6 @@
      "what": "Rosemary Beach Tiles + Mat bundle and Coral & Coast Holiday Bundle launch Tue 11/24 at 1pm ET. Product pages are published but not purchasable yet."
     }
    ]
-  },
-  {
-   "partner": true,
-   "urgency": "NOW",
-   "found": "2026-11-30T13:50",
-   "date": "2026-12-01",
-   "day": "Tue 12/1",
-   "time": "4pm CT",
-   "brand": "Tigre de Tartán (image-only)",
-   "what": "The Katherine Hartman x Tigre de Tartán Birdsong mat ($225) returns Tue 12/1 at 4pm CT. No promo codes on this collab.",
-   "tag": "mat",
-   "buy": "https://tigredetartan.com/products/katherine-hartman-x-tigre-de-tartan",
-   "url": "https://tigredetartan.com/products/katherine-hartman-x-tigre-de-tartan",
-   "source": "email (Tartan Tattler Mon 11/30)",
-   "source_kind": "email"
-  },
-  {
-   "brand": "Tigre de Tartan",
-   "partner": true,
-   "urgency": "NOW",
-   "date": "2026-12-01",
-   "day": "Tue 12/1",
-   "time": "4pm CT",
-   "what": "Mahj Pit's Merry Merry Holiday Travel Tiles ($465), made for Tigre de Tartán, go on sale Tue 12/1 at 4pm CT in a very small allotment.",
-   "tag": "tiles",
-   "url": "https://tigredetartan.com/products/merry-merry-holiday-travel-tiles-mahj-pit-for-tigre",
-   "buy": "https://tigredetartan.com/products/merry-merry-holiday-travel-tiles-mahj-pit-for-tigre",
-   "img": "https://cdn.shopify.com/s/files/1/0567/2566/7876/files/DO01020593.jpg?v=1795993034",
-   "found": "2026-11-30T13:50",
-   "source": "email (Tartan Tattler Mon 11/30)",
-   "source_kind": "email"
-  },
-  {
-   "partner": true,
-   "urgency": "NOW",
-   "found": "2026-11-30T18:40",
-   "date": "2026-12-01",
-   "day": "Tue 12/1",
-   "time": "4pm CT",
-   "brand": "Tigre de Tartán (image-only)",
-   "what": "A new faux suede self-finishing clutch (made by Blue Canary Canvas), in Camel or Navy, is available Tue 12/1 at 4pm CT.",
-   "tag": "accessory",
-   "new": true,
-   "buy": "https://tigredetartan.com",
-   "url": "https://tigredetartan.com",
-   "source": "Tigre de Tartán IG reel Mon 11/30 4:48pm ET",
-   "source_link": "https://www.instagram.com/reel/DgYZWXSOtEF/",
-   "source_kind": "social"
   }
  ],
  "coming_soon": [
@@ -563,28 +554,6 @@
    "action": "Samples in, bulk order in transit; watch store end of Nov"
   },
   {
-   "brand": "Anders Ruff",
-   "partner": true,
-   "what": "Something Blue, a bridal mahjong collab with Trista Sutter (mat and tile set), launches Wed 12/2. Comment BLUE on their reel for first access.",
-   "tag": "mat",
-   "action": "IG story Thu 11/19 (~1h): reel 'Something old, something new...' names Trista Sutter and shows 12.2.26. No product page or time yet. New in Find Your Mat-ch when live",
-   "url": "https://www.instagram.com/reel/Df7fmlzS4tt/",
-   "urgency": "LATER",
-   "date": "2026-12-02",
-   "found": "2026-11-19T12:53",
-   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/089662ddfcef7047f14e756a4469e59fa87ab2d4/assets/launches/anders-ruff-bridal-teaser/1.jpg",
-   "history": [
-    {
-     "found": "2026-11-10T13:40",
-     "what": "A bridal mahjong mat and tile set are coming, a collab with an OG Bachelorette. No date yet."
-    }
-   ],
-   "day": "Wed 12/2",
-   "new": true,
-   "source": "IG story",
-   "source_link": "https://www.instagram.com/stories/andersruffdesignco/"
-  },
-  {
    "date": "2026-11-06",
    "brand": "Mah Jongg Maven",
    "partner": true,
@@ -742,19 +711,6 @@
    "action": "HIDDEN Nov 23 11pm (Main review of Duet): already rolling out, from Nov 13"
   },
   {
-   "date": "2026-12-02",
-   "day": "Wed 12/2",
-   "brand": "Hip Hip Mahjong",
-   "what": "I Heart Mahj tiles are due around Wed 12/2. No product page yet.",
-   "tag": "new",
-   "urgency": "LATER",
-   "url": "https://www.instagram.com/p/DfuZpewIGPy/",
-   "found": "2026-11-15T09:50",
-   "source": "IG",
-   "source_kind": "social",
-   "partner": true
-  },
-  {
    "date": null,
    "brand": "Anders Ruff",
    "what": "New rack cases, totes and a mat caddy are coming. No name or date yet.",
@@ -846,22 +802,93 @@
   },
   {
    "partner": true,
-   "urgency": "NOW",
-   "found": "2026-12-01T13:45",
-   "date": "2026-12-02",
-   "day": "Wed 12/2",
-   "time": "public launch",
-   "brand": "Peace Love Mahjong",
+   "urgency": "LATER",
+   "found": "2026-12-01T09:25",
+   "date": "",
+   "day": "",
+   "time": "No date yet",
+   "brand": "Charleston Mahjong Club",
+   "what": "Three collab mats ($85 each: First Blooms of Spring, The Green In Between, Joy Bomb) are listed on their site, not yet available to buy. No date yet.",
+   "tag": "mat",
    "new": true,
-   "what": "New Brass Dice Dish, PLM Scorecards (with holiday designs) and embroidered trucker and baseball hats launch to the public Wed 12/2. Red with Green Dice, Holiday Rack Pets and the Emerald Carryall bag are back in stock.",
-   "tag": "accessory",
-   "buy": "https://peacelovemahjong.com/products/brass-dice-dish",
-   "url": "https://peacelovemahjong.com",
-   "source": "Peace Love Mahjong affiliate email Tue 12/1",
-   "source_kind": "email"
+   "buy": "https://www.charlestonmahjongclub.com/products/collab-mat-first-blooms-of-spring",
+   "url": "https://www.charlestonmahjongclub.com/products/collab-mat-first-blooms-of-spring",
+   "img": "https://cdn.shopify.com/s/files/1/0880/7160/2481/files/IMG_4521.jpg?v=1796132549",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "brand_watch_autoadd (store read, no judgement step)",
+   "handles": [
+    "collab-mat-first-blooms-of-spring",
+    "collab-mat-the-green-in-between",
+    "collab-mat-joy-bomb"
+   ],
+   "listed": "2026-12-01"
+  },
+  {
+   "date": "",
+   "day": "",
+   "brand": "Hip Hip Mahjong",
+   "what": "I Heart Mahj tiles were expected around Wed 12/2. No product page yet.",
+   "tag": "new",
+   "urgency": "LATER",
+   "url": "https://www.instagram.com/p/DfuZpewIGPy/",
+   "found": "2026-11-15T09:50",
+   "source": "IG",
+   "source_kind": "social",
+   "partner": true,
+   "expected": "2026-12-02",
+   "time": "No exact date yet"
   }
  ],
  "just_dropped": [
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-11-30T13:50",
+   "date": "2026-12-01",
+   "day": "Tue 12/1",
+   "time": "Out now",
+   "brand": "Tigre de Tartán (image-only)",
+   "what": "The Katherine Hartman x Tigre de Tartán Birdsong mat ($225) is back and out now (since Tue 12/1, 4pm CT). No promo codes on this collab.",
+   "tag": "mat",
+   "buy": "https://tigredetartan.com/products/katherine-hartman-x-tigre-de-tartan",
+   "url": "https://tigredetartan.com/products/katherine-hartman-x-tigre-de-tartan",
+   "source": "email (Tartan Tattler Mon 11/30)",
+   "source_kind": "email"
+  },
+  {
+   "brand": "Tigre de Tartan",
+   "partner": true,
+   "urgency": "NOW",
+   "date": "2026-12-01",
+   "day": "Tue 12/1",
+   "time": "Out now",
+   "what": "Mahj Pit's Merry Merry Holiday Travel Tiles ($465), made for Tigre de Tartán, are out now (since Tue 12/1, 4pm CT) in a very small allotment.",
+   "tag": "tiles",
+   "url": "https://tigredetartan.com/products/merry-merry-holiday-travel-tiles-mahj-pit-for-tigre",
+   "buy": "https://tigredetartan.com/products/merry-merry-holiday-travel-tiles-mahj-pit-for-tigre",
+   "img": "https://cdn.shopify.com/s/files/1/0567/2566/7876/files/DO01020593.jpg?v=1795993034",
+   "found": "2026-11-30T13:50",
+   "source": "email (Tartan Tattler Mon 11/30)",
+   "source_kind": "email"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-11-30T18:40",
+   "date": "2026-12-01",
+   "day": "Tue 12/1",
+   "time": "Out now",
+   "brand": "Tigre de Tartán (image-only)",
+   "what": "theNDLPTbag faux suede needlepoint clutch by Blue Canary Canvas ($175), in Camel or Blue, is out now (since Tue 12/1, 4pm CT).",
+   "tag": "accessory",
+   "new": true,
+   "buy": "https://tigredetartan.com/products/the-ndlpt-bag-faux-suede-needlepoint-clutch",
+   "url": "https://tigredetartan.com/products/the-ndlpt-bag-faux-suede-needlepoint-clutch",
+   "source": "Tigre de Tartán IG reel Mon 11/30 4:48pm ET",
+   "source_link": "https://www.instagram.com/reel/DgYZWXSOtEF/",
+   "source_kind": "social"
+  },
   {
    "partner": true,
    "urgency": "NOW",
@@ -1012,29 +1039,6 @@
    "handles": [
     "peacock-round-mahjong-mat-ship-folded",
     "pastel-hydrangea-custom-round-mahjong-mat-ship-folded"
-   ]
-  },
-  {
-   "partner": true,
-   "urgency": "SOON",
-   "found": "2026-12-01T09:25",
-   "date": "2026-12-01",
-   "day": "Tue 12/1",
-   "time": "Listed, not yet available",
-   "brand": "Charleston Mahjong Club",
-   "what": "Three collab mats are listed on their site (First Blooms of Spring, The Green In Between, Joy Bomb), not yet available to buy.",
-   "tag": "mat",
-   "new": true,
-   "buy": "https://www.charlestonmahjongclub.com/products/collab-mat-first-blooms-of-spring",
-   "url": "https://www.charlestonmahjongclub.com/products/collab-mat-first-blooms-of-spring",
-   "img": "https://cdn.shopify.com/s/files/1/0880/7160/2481/files/IMG_4521.jpg?v=1796132549",
-   "source": "store",
-   "source_kind": "store",
-   "added_by": "brand_watch_autoadd (store read, no judgement step)",
-   "handles": [
-    "collab-mat-first-blooms-of-spring",
-    "collab-mat-the-green-in-between",
-    "collab-mat-joy-bomb"
    ]
   },
   {
@@ -3773,7 +3777,10 @@
    "source_kind": "email",
    "affiliate_terms": "Codes STACK with the BF deals; commission paid.",
    "found": "2026-11-13T12:05",
-   "order": 12
+   "order": 12,
+   "hidden": true,
+   "action": "HIDDEN Dec 2 daily roll: sale ended.",
+   "ends": "2026-11-30"
   },
   {
    "date": "2026-11-14",
@@ -3790,12 +3797,13 @@
    "source": "affiliate email Sat 11/14",
    "source_kind": "email",
    "approved": true,
-   "hidden": false,
+   "hidden": true,
    "bf": true,
    "time": "LIVE now through Dec 1",
    "affiliate_terms": "RMS affiliate email Nov 14: 20% off for our referrals via link; our code gives 20% too (up from 15%); commission unchanged.",
    "order": 11,
-   "updated": "2026-11-22T09:30"
+   "updated": "2026-11-22T09:30",
+   "action": "HIDDEN Dec 2 daily roll: sale ended."
   },
   {
    "date": "2026-11-21",
@@ -4006,7 +4014,7 @@
    "what": "Black Friday sale: 20% off sitewide with their own code BLACKFRIDAY20. It can't be combined with MAHJMATCH. Seen in their email, Fri 11/20.",
    "partner": true,
    "approved": true,
-   "hidden": false,
+   "hidden": true,
    "source": "live Brand Watch block (Duet's edit), merged into the curated file by Main Nov 21",
    "source_kind": "duet",
    "day": "Through Mon 11/30",
@@ -4017,7 +4025,9 @@
    "save_note": "MAHJMATCH does not stack with BLACKFRIDAY20. Shop through our link.",
    "bf": true,
    "tag": "sale",
-   "order": 90
+   "order": 90,
+   "action": "HIDDEN Dec 2 daily roll: sale ended.",
+   "ends": "2026-11-30"
   },
   {
    "brand": "Fait à Main",
@@ -4098,7 +4108,7 @@
    "what": "Black Friday sale: 20% off Petalée, Marivelle and Aveline tiles, all mats except Hollivia and Hiverelle, all pushers and all bags.",
    "partner": true,
    "approved": true,
-   "hidden": false,
+   "hidden": true,
    "source": "live Brand Watch block (Duet's edit), merged into the curated file by Main Nov 21",
    "source_kind": "duet",
    "day": "Thu 11/19 through Mon 11/30, 11:59pm PT",
@@ -4109,7 +4119,9 @@
    "save_note": "Virora says MAHJMATCH is turned off during the sale and can't be combined with the 20% off.",
    "bf": true,
    "tag": "sale",
-   "order": 90
+   "order": 90,
+   "action": "HIDDEN Dec 2 daily roll: sale ended.",
+   "ends": "2026-11-30"
   },
   {
    "brand": "Mah Jongg Maven",
@@ -4453,7 +4465,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-01T18:40",
+ "updated": "2026-12-02T00:07",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
