@@ -32,6 +32,7 @@ UA = "curl/8.5.0"  # browser UA gets Cloudflare 403 (Nov 30); curl UA passes
 
 # store -> brand. Partners only (config/domains.tsv + partner list). Mahjong Row & Co. is OUT (Tiffany Nov 6).
 STORES = {
+    'mahjilune.com': 'Mahjilune', 'lemondropmahjongco.com': 'Lemondrop Mahjong Co.', 'birdbamtiles.com': 'Bird Bam Tiles',   # Dec 2: new partners (approved Nov 25-Dec 1) were never added
     'www.ohmymahjong.com': 'Oh My Mahjong', 'amahjline.com': 'Amahj', 'shop.andersruff.com': 'Anders Ruff',
     'www.bambirdboutique.com': 'Bam Bird Boutique', 'www.bamletsmahjong.com': "Bam! Let's Mahjong",
     'www.bespokemahjong.com': 'Bespoke Mahjong', 'birdandbamboo.com': 'Bird & Bamboo', 'brittmillsdesign.com': 'Britt Mills',
