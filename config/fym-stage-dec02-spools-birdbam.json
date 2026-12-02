@@ -1,0 +1,17 @@
+{
+ "_read": "Dec 2 2026 ~4:50pm ET in her Chrome (products.json; container curl is 403 Cloudflare). Next FYM small release (1.25.6): Spools 22 mats + Bird Bam Tiles 3 acrylic racks. Racks need the white+navy rack photo review (gate [56]); mats need photo flags + colour + Table view per all-or-nothing [173].",
+ "spools_mats": [
+  ["purple-peacock-circle-mahjong-mat",85,1],["disco-dot-with-simple-middle-mahjong-mat",85,1],["willow-wings-mahjong-mat",85,1],["florida-flamingo-mahjong-mat",85,1],
+  ["ocean-jewel-ohbon-studios-artist-mahjong-mat",110,1],["pickleball-with-instructions-mahjong-mat",85,1],["garland-christmas-mahjong-mat",85,1],["emerald-night-christmas-mahjong-mat",85,1],
+  ["ocean-jewel-with-instructions-ohbon-studios-artist-mahjong-mat",110,1],["coral-reef-ohbon-studios-artist-mahjong-mat",110,1],["tropical-travels-navy-with-instructions-mahjong-mat",85,1],["tropical-travels-mahjong-mat",85,1],
+  ["save-the-tatas-mahjong-mat",85,1],["hanukkah-glow-mahjong-mat",85,1],["forest-haze-ohbon-studios-artist-mahjong-mat",110,1],["winter-jewel-mahjong-mat",85,1],
+  ["giraffe-pattern-ohbon-studios-artist-mahjong-mat",110,1],["mahjong-mat-garden-party-by-a-la-mahj",55,1],["mahjong-mat-green-octopus-by-beachy-mahj",70,1],["mahjong-mat-seahorse-black-and-white-by-beachy-mahj",70,1],
+  ["mahjong-mat-octopus-by-beachy-mahj",70,0],["mahjong-mat-happy-go-lucky-by-a-la-mahj",55,1]
+ ],
+ "spools_notes": "Spools CDN path cdn.shopify.com/s/files/1/0635/1323/1443/files/. 'with instructions' mats are the same art with printed rules; garland/emerald night/winter jewel/hanukkah glow = check holiday rule (Christmas, Hanukkah, winter snowy only). Sold-out octopus stays in (retired rule) once added.",
+ "birdbam_racks": [
+  {"handle":"blue-acrylic-scalloped-racks-pushers-set-of-4","price":160,"img":"https://cdn.shopify.com/s/files/1/0702/9201/3250/files/IMG_8589.jpg"},
+  {"handle":"pink-acrylic-scalloped-racks-pushers-set-of-4","price":160,"img":"https://cdn.shopify.com/s/files/1/0702/9201/3250/files/PinkScallopedAcrylicRacksandPushersBirdBamTiles01.jpg"},
+  {"handle":"clear-scalloped-acrylic-mahjong-racks","price":160,"img":"(read in Chrome at build time)"}
+ ]
+}
