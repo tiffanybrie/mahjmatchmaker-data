@@ -260,12 +260,12 @@
    "source": "builder/fym_flags/nonpartner_allow.json + docs/ANSWERS.md 2026-11-08 4:51pm"
   },
   "Lemondrop Mahjong Co": {
-   "route": "none",
+   "route": "code-site",
    "store_hosts": [
     "lemondropmahjongco.com"
    ],
-   "commission_pct": 0,
-   "notes": "applied (UpPromote), waiting for approval (Nov 8): route none until approved, then code-site. Deco Lagoon album uses plain product links for Sapphire Blooms (#5, her bring-in) and Floral Affair (#26).",
+   "commission_pct": 10,
+   "notes": "Approved Nov 25 2026: code MahjMatch 10% off, 10% commission, paid monthly via PayPal (Lemondrop email Nov 26). Shopify: code goes in the cart by link (/discount/MAHJMATCH).",
    "source": "builder/fym_flags/nonpartner_allow.json + docs/ANSWERS.md 2026-11-08 4:51pm",
    "pending_swap": {
     "status": "pending",
@@ -279,7 +279,8 @@
      "config/fym-catalog-adds-nov08-lagoon.json (FYM 1.19 + gallery)"
     ],
     "on_approval": "route -> code-site; links -> https://lemondropmahjongco.com/discount/MAHJMATCH?redirect=/products/<handle> (+ her ref param if UpPromote gives one); add to partners list + brand page; rebuild the Lagoon block and re-render the 2 cards with the 10% band if the % is known"
-   }
+   },
+   "rate_compare": "code"
   },
   "Let's Be Besties": {
    "route": "code-site",
@@ -834,16 +835,26 @@
    "notes": "LINK ONLY for now (Tiffany Nov 21 2026 6:35pm): UpPromote affiliate link ?sca_ref=12804202.cJsndO0eauww8PN on every product link; code MAHJMATCH requested from Averill, not working yet, so no code claim in the app (items nc:true). When the code is confirmed: /discount/MAHJMATCH links, nc false, dc page.",
    "source": "Tiffany in chat Nov 21 2026; Duet handoff Nov 19 (HQ brands/averill)",
    "link_only_until_code": true
+  },
+  "Bird Bam Tiles": {
+   "route": "code-site",
+   "store_hosts": [
+    "birdbamtiles.com"
+   ],
+   "commission_pct": 10,
+   "notes": "own portal account.birdbamtiles.com; affiliate link https://birdbamtiles.com/mahjmatch + code MAHJMATCH. Not Bam Bird Boutique / Bird & Bamboo.",
+   "source": "Tiffany Nov 30 6:22pm dashboard screenshots",
+   "rate_compare": "code"
+  },
+  "Mahjilune": {
+   "route": "code-site",
+   "store_hosts": [
+    "mahjilune.com"
+   ],
+   "commission_pct": 15,
+   "notes": "GoAffPro (mahjilune.goaffpro.com), approved Dec 1 2026: MAHJMATCH 10% off, 15% commission; referral link https://mahjilune.com/?ref=MAHJMATCH. Shopify store: product links use /discount/MAHJMATCH?redirect=... plus ref.",
+   "source": "config/code-truth.json notes.Mahjilune",
+   "rate_compare": "code"
   }
- },
- "Bird Bam Tiles": {
-  "route": "code-site",
-  "store_hosts": [
-   "birdbamtiles.com"
-  ],
-  "commission_pct": 10,
-  "notes": "own portal account.birdbamtiles.com; affiliate link https://birdbamtiles.com/mahjmatch + code MAHJMATCH. Not Bam Bird Boutique / Bird & Bamboo.",
-  "source": "Tiffany Nov 30 6:22pm dashboard screenshots",
-  "rate_compare": "code"
  }
 }
