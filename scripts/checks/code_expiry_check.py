@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Temporary discount rates must end on time (Dec 3 2026: Royal Mahjong Society kept its Black Friday 20% on our pages
+"""Temporary discount rates AND sale-time page changes must end on time (Dec 3 2026: Royal Mahjong Society kept its Black Friday 20% on our pages
 two days after Royal's sale ended Dec 1; the revert was only a DESK line owned by a task that was switched off).
 config/code-truth.json 'temporary': {brand: {temp_pct, back_to, until (YYYY-MM-DD, last day), page}}.
 FAILS when today (ET) is past 'until' and pct[brand] still equals temp_pct, or the live page still shows 'temp_pct% off'.
@@ -20,6 +20,25 @@ for b, t in d.get('temporary', {}).items():
                 if re.search(rf"\b{t['temp_pct']}% off", h): bad.append(f"{b}: {t['page']} still shows {t['temp_pct']}% off (ended {until})")
             except Exception as e: warn.append(f"{b}: page fetch failed {e}")
     elif (until - today).days <= 2: warn.append(f"{b}: {t['temp_pct']}% ends {until}; revert to {t['back_to']}% the next morning")
+
+# Part 2: config/code-paused-reverts.json (every page change made for a sale or a paused code, with its revert date).
+PAT = re.compile(r'code paused|is paused|paused during|Black Friday|Cyber Monday|through December 1|BLACKFRIDAY', re.I)
+try: rv = json.load(open(f'{ROOT}/config/code-paused-reverts.json'))['rows']
+except Exception: rv = []
+for r in rv:
+    try: due = datetime.date.fromisoformat(str(r.get('revert_on', ''))[:10])
+    except ValueError: continue
+    pg = r.get('page', '')
+    if today < due:
+        if (due - today).days <= 2: warn.append(f"{r['brand']}: revert due {due} ({pg})")
+        continue
+    if not pg.startswith('/'): bad.append(f"{r['brand']}: revert was due {due} ({pg}); check it and delete the row"); continue
+    try:
+        h = urllib.request.urlopen(urllib.request.Request('https://www.mahjmatchmaker.com' + pg, headers={'User-Agent': 'Mozilla/5.0'}), timeout=20).read().decode('utf8', 'ignore')
+        h = re.sub(r'<script(?![^>]*ld\+json).*?</script>|<style.*?</style>', '', h, flags=re.S)
+        m = PAT.search(re.sub(r'<[^>]+>', ' ', h))
+        bad.append(f"{r['brand']}: {pg} still shows '{m.group(0)}' (revert was due {due})" if m else f"{r['brand']}: {pg} is reverted: delete its row in config/code-paused-reverts.json")
+    except Exception as e: warn.append(f"{r['brand']}: fetch failed {e}")
 for w in warn: print('WARN', w)
 for x in bad: print('FAIL', x)
 print('FAIL' if bad else 'PASS', f'temporary rates: {len(bad)} overdue')

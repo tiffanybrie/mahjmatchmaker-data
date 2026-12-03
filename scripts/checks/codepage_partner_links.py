@@ -9,7 +9,8 @@ import re, sys, json, html, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 ROOT = __file__.rsplit('/scripts/', 1)[0]
 UA = {'User-Agent': 'Mozilla/5.0 (Macintosh) Chrome/131 mm-codelinks'}
-hosts = set(json.load(open(f'{ROOT}/config/autoapply-hosts.json'))['hosts']) | {'tigredetartan.com'}
+SKIP = {'nolijune.com': 'Noli June uses its own nolijune.com/MAHJMATCH link (auto-applies)', 'mahjongco.com': 'Mahjong Co. closed its doors (hub row)'}
+hosts = (set(json.load(open(f'{ROOT}/config/autoapply-hosts.json'))['hosts']) | {'tigredetartan.com'}) - set(SKIP)
 def get(p):
     return urllib.request.urlopen(urllib.request.Request('https://www.mahjmatchmaker.com' + p, headers=UA), timeout=25).read().decode('utf8', 'ignore')
 pages = sys.argv[1:]
