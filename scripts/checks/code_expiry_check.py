@@ -21,6 +21,24 @@ for b, t in d.get('temporary', {}).items():
             except Exception as e: warn.append(f"{b}: page fetch failed {e}")
     elif (until - today).days <= 2: warn.append(f"{b}: {t['temp_pct']}% ends {until}; revert to {t['back_to']}% the next morning")
 
+
+# Part 0 (Dec 3 2026, after Royal's 20% was written only in a free-text note): ANY rate that differs from the standard
+# baseline must be a 'temporary' row with an end date, and any note that mentions an end/revert date must have one too.
+try:
+    base = json.load(open(f'{ROOT}/config/code-pct-baseline.json'))['pct']
+    tmp = {k for k in d.get('temporary', {}) if not k.startswith('_')}
+    for b, v in d['pct'].items():
+        if b in base and base[b] != v and b not in tmp:
+            bad.append(f"{b}: rate {v}% differs from standard {base[b]}% but has no 'temporary' row (until/back_to). Add the row, or if permanent update config/code-pct-baseline.json with the brand email as source.")
+        if b not in base:
+            warn.append(f"{b}: new brand, not in config/code-pct-baseline.json yet: add it")
+    DATEWORD = re.compile(r'\b(until|through|ends?|back to|revert)\b.{0,40}\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.? \d', re.I)
+    for b, n in d.get('notes', {}).items():
+        if isinstance(n, str) and DATEWORD.search(n) and b not in tmp and d['pct'].get(b) != base.get(b, d['pct'].get(b)):
+            bad.append(f"{b}: note mentions an end date but there is no 'temporary' row: {n[:90]}")
+except FileNotFoundError:
+    bad.append("config/code-pct-baseline.json missing")
+
 # Part 2: config/code-paused-reverts.json (every page change made for a sale or a paused code, with its revert date).
 PAT = re.compile(r'code paused|is paused|paused during|Black Friday|Cyber Monday|through December 1|BLACKFRIDAY', re.I)
 try: rv = json.load(open(f'{ROOT}/config/code-paused-reverts.json'))['rows']
