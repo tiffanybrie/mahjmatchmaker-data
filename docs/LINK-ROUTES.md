@@ -47,3 +47,6 @@ A brand-wide fix running elsewhere can sit on the brand row as `pending_fix` (ST
 3. Catalog: stage it for FYM + gallery (`config/fym-*shopmy*.json` spec; normal photo gates).
 4. Fill the fields. `album_gate.py <set> --golive` FAILS until every bring-in has its paid link + catalog staging.
    The review page shows each brought-in find's status.
+
+## Brand changes platform (Dec 3 2026, Mini Mahjer UpPromote -> ShopMy)
+Any brand email/reply saying it moved affiliate platform (UpPromote/GoAffPro/ShopMy/other) = same turn: update config/link-routes.json for that brand AND swap every link on its code page, FYM, albums and gallery to the new route.

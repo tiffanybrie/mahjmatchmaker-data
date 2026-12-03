@@ -484,12 +484,12 @@
    "shopmy_pct": 0
   },
   "Mini Mahjer": {
-   "route": "code-site",
+   "route": "shopmy-site",
    "store_hosts": [
     "minimahjer.com"
    ],
    "commission_pct": 15,
-   "notes": "not in FYM (no mini/travel sets). ShopMy also 15%: ShopMy orders = the SAME UpPromote orders, never double count.",
+   "notes": "MOVED TO SHOPMY (Marian Dec 1 2026: 'Since we switched to Shopmy, affiliate payments are automatically processed and sent every month'). Old UpPromote sca_ref links no longer earn. ShopMy code MAHJMATCH. not in FYM (no mini/travel sets). ShopMy also 15%: ShopMy orders = the SAME UpPromote orders, never double count.",
    "source": "docs/ANSWERS.md 2026-10-29 4:14pm (Ops) + docs/shopmy-rates-oct20.md (ShopMy link-maker rate check)",
    "shopmy_pct": 15,
    "rate_compare": "same"
