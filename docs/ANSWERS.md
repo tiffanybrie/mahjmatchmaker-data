@@ -1931,3 +1931,4 @@ Tiffany: tabletop room images look AI, don't want them. Use the clean flat/aeria
 - Dec 3 4:03am Tiffany DECISION: every Google check is made as a US search ('Of course we should be looking from the US'). Handoff to Duet: gl=us&hl=en on every search from the next run. Earlier cloud rows = non-US vantage, label them so.
 
 - Dec 3 4:18am: Mobile screenshots in the chat layout ("Ask anything") after a normal search are the EXPANDED AI OVERVIEW (down arrow switches the layout to AI Mode). Count them as AI Overview checks. Her 4:11am OMM check = AI Overview, US, signed out, MAHJMATCH not named.
+- 2026-12-03 4:24am Tiffany: coupon sites: she submitted MAHJMATCH to SimplyCodes herself; Claude may submit to ANY other coupon site that does not require sending a private email (Wethrift stays out: email only). Standing yes; no account sign-ups with a password.
