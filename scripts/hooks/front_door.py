@@ -50,6 +50,10 @@ try:
     if _r4.stdout.startswith('FAIL '): out.append('PAYOUT TRACKER IS BEHIND (read tiffanybrie@ PayPal emails + Marketplace statuses + GoAffPro payouts, update docs/payouts + the tracker today):'); out+=['  '+x for x in _r4.stdout.splitlines()]
 except Exception: pass
 try:
+    _r5=_sp.run(['python3','scripts/checks/hub_latest_order_check.py'],capture_output=True,text=True,timeout=40)
+    if 'FAIL' in _r5.stdout: out.append('HUB LATEST ALBUMS ORDER IS WRONG (fix on /mahjong-tile-matches today, newest first):'); out+=['  '+x for x in _r5.stdout.splitlines()]
+except Exception: pass
+try:
     od=[l.strip() for l in open('docs/OVERDUE.md') if l.startswith('- ')]
     if od: out.append(f'OVERDUE ({len(od)}), no owner, do it now if you can, delete the line when done:'); out+=['  '+l for l in od]
 except Exception: pass
