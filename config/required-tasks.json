@@ -1,0 +1,20 @@
+{
+  "_about": "Tiffany Dec 2 11:06pm: 'how do I know about those things? I'm blind to that.' Every recurring scheduled task that must be ON. Main's daily read (10:20am) runs list_triggers(recurring, enabled=false) and compares with this list; any listed task that is off = top line of hq/now.brain + turned back on the same turn (or ONE tap ask if the switch is refused). A task leaves this list only on Tiffany's word, with her words in 'off_on_her_word'.",
+  "must_be_on": {
+    "trig_01WJr3TNL6XQXmxawBbTokc8": "Mahji Mentor group + OMM launch check (daily 1:07pm)",
+    "trig_01DFakcquGVfy8VUDmeMyw7W": "Partner Instagram Stories check",
+    "trig_01VXhUFvTz3sn24AXQtYoyeP": "Main hand-off worker",
+    "trig_01PoyoyQy1agihh2mahb1vCf": "Morning Google & Revenue report",
+    "trig_01XNqmfC7zPA8v2udH34tCVp": "Instagram engagement (paused 'this week' Nov 23 only)",
+    "trig_01XtVMqKNdDUQttmDFqpFMcL": "Sales check (7 runs)",
+    "trig_01K3c61Yfq1ovhVZka4k38qD": "Brand Watch daily calendar roll",
+    "trig_01TBdZPj3caRQCdJv3Bmpcvh": "HQ messages hourly",
+    "trig_016NjWW8588mtr7SFA8nuPET": "Weekly SEO strategy review"
+  },
+  "off_on_her_word": {
+    "trig_01GWw2snFHb96fws6iG7MTJF": "Google code report M/W/F: Nov 23 4:04pm 'should be stopped forever. We only do signed-out searches.'",
+    "trig_01Uw81mfNh52JUgFTZB2uf8D": "TNT weekly mat ideas: Nov 23 4:04pm 'TNT stays an album step only'",
+    "trig_012P44DeDt8S9EZVybe35PyA": "Old noon indexing job: off for good (Nov 23)"
+  },
+  "superseded_copies_ok_off": "Nov 11-21 originals replaced by the Nov 22 rebuild (old Instagram engagement, Partner coverage owner, Stories check, hand-off worker copies) and ended tests (money side-by-side, Averill email, Black Friday sweep ended Dec 2)."
+}
