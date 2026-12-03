@@ -323,3 +323,4 @@ FYM, imperative first (Nov 24 8pm): (1) OMM Beaumont tiles + Lily mat into FYM b
 - since 2026-12-02 | W-9 for Bam! Let's: Claude cannot type her SSN/EIN. She fills the IRS W-9 once (keep the PDF in Drive for every brand); Claude sends it. | Tiffany
 
 - since 2026-12-02 | 12 DAYS: Days 2 + 3 (and 4-8, 10, 12) ARE built and on HQ Social (review) since Dec 1; she was never told. Thu morning message names Day 3 (today) + Day 2 (missed). From now: every evening by 8pm ONE line 'Tomorrow's 12 Days post is ready on HQ Social'. Day 9 + 11 albums still owed (separate line). | Main | daily to Dec 12
+- since 2026-12-03 | HUB: hidden 'at a glance' section still says 'Updated November 19, 2026' (code block, ~char 644k); change to the same date as the SEO description (December 2, 2026) in the next hub code-block edit, then ONE indexing request for the hub (Dec 3 quota). | Main | Thu Dec 3
