@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T13:30",
+ "updated": "2026-12-03T13:55",
  "updatedBy": "Partner watch Thu 1pm ET",
  "rules": {
   "timing": {
@@ -2474,6 +2474,51 @@
    "status": "LIVE",
    "source": "IG reel + store",
    "sourceUrl": "https://www.bambirdboutique.com/products/deco-tile-set",
+   "album": false,
+   "affiliate": true,
+   "priority": 3,
+   "contentTiming": "record only"
+  },
+  {
+   "id": "mahjmood-wooden-racks-dec4",
+   "brand": "Mahj Mood",
+   "product": "5 new 20\" wooden scalloped rack colors (Mauve, Slate Blue, Mint, Greige, Almost Black)",
+   "type": "rack",
+   "date": "2026-12-04",
+   "window": "Fri 12/4 10am CT",
+   "status": "UPCOMING",
+   "source": "email + IG reel",
+   "sourceUrl": "https://www.instagram.com/reel/DgfYK82RiLX/",
+   "album": false,
+   "affiliate": true,
+   "priority": 3,
+   "contentTiming": "record only"
+  },
+  {
+   "id": "charleston-12-days-mahjmas-dec4",
+   "brand": "Charleston Mahjong Club",
+   "product": "12 Days of Mahj-mas, daily surprises",
+   "type": "event",
+   "date": "2026-12-04",
+   "window": "Dec 4-15",
+   "status": "UPCOMING",
+   "source": "IG post",
+   "sourceUrl": "https://www.instagram.com/p/DgfFalFOS8B/",
+   "album": false,
+   "affiliate": true,
+   "priority": 3,
+   "contentTiming": "record only"
+  },
+  {
+   "id": "missmahjong-winter-berry-dec3",
+   "brand": "Miss Mahjong",
+   "product": "Winter Berry mat (Hallmark x Miss Mahjong)",
+   "type": "mat",
+   "date": "2026-12-03",
+   "window": "Dec 3",
+   "status": "LIVE",
+   "source": "store",
+   "sourceUrl": "https://missmahjong.com/products/winter-berry-mahjong-playing-mat",
    "album": false,
    "affiliate": true,
    "priority": 3,

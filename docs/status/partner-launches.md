@@ -1,17 +1,48 @@
-# Partner launches & restocks (2026-12-03 14:24 UTC)
+# Partner launches & restocks (2026-12-03 18:24 UTC)
 
-## Since last run: 9 to act on
-- **RESTOCK** Mahjong Studios · 20" Red Luxury Acrylic Scalloped Mahjong Rack & Pusher (rack) · Default Title · https://mahjongstudios.com/products/20-red-luxury-acrylic-scalloped-mahjong-rack-pusher
-- **RESTOCK** Mahjong Studios · Mahjong Rack and Pusher Set of 4 - Solid Colors Pink Yellow Green Purple (rack) · Red · https://mahjongstudios.com/products/mahjong-rack-and-pusher-set-of-4-solid-colors-pink-yellow-green-purple
-- **RESTOCK** Mahjong Studios · All In One - Mahjong Tile Set + Bag - American Mahjong Set 152 Tiles (tiles) · Burgundy / Green · https://mahjongstudios.com/products/all-in-one-mahjong-tile-set-american-mahjong-set
-- **RESTOCK** Virora Mahjong · Hollivia Mahjong Mat (mat) · Default Title · https://www.viroramahjong.com/products/hollivia
-- **NEW** Let's Be Besties · The Fuchsia Affair Mahjong Mat (mat) · https://letsbebesties.com/products/the-fuchsia-affair-mahjong-mat
-- **RESTOCK** Mahj Pit · Merry Merry Holiday Travel Tiles  - Limited Edition (travel tiles) · Default Title · https://mahjpit.co/products/merry-merry-holiday-tiles-limited-edition
-- **RESTOCK** Mahj Pit · Commuter Skinny Tiles: Midnights (tiles) · Default Title · https://mahjpit.co/products/the-commuter-skinny-tiles-only
-- **NEW** Splash of Color · Whimsical Valentine Sky Rockets In Flight Mahjong Mat Sleek Surface (mat) · https://splashofcolorco.com/products/whimsical-valentine-sky-rockets-in-flight-mahjong-mat-sleek-surface
-- **NEW** Splash of Color · Jungle Love Traditional 4 Layer American Mahjong Tiles Set And Carry Case (tiles) · https://splashofcolorco.com/products/jungle-love-traditional-4-layer-american-mahjong-tiles-set-and-carry-case
+## Since last run: 34 to act on
+- **NEW** Britt Mills · Picnic Society Square Tablecloth (mat) · https://brittmillsdesign.com/products/picnic-society-square-tablecloth
+- **NEW** Britt Mills · Fast Company Square Tablecloth (Olive) (mat) · https://brittmillsdesign.com/products/fast-company-square-tablecloth-olive
+- **NEW** Britt Mills · House Print Neoprene Mahjong Mat (mat) · https://brittmillsdesign.com/products/house-print-neoprene-mahjong-mat
+- **RESTOCK** Hip Hip Mahjong · Too Savvy for School Mahjong Mat (mat) · Default Title · https://www.hiphipmahjong.com/products/too-savvy-for-school-mahjong-mat
+- **RESTOCK** Hip Hip Mahjong · Too Savvy for School Mahjong Tiles (tiles) · Default Title · https://www.hiphipmahjong.com/products/too-savvy-for-school-mahjong-tiles
+- **NEW** Miss Mahjong · Winter Berry Mahjong Playing Mat (mat) · https://missmahjong.com/products/winter-berry-mahjong-playing-mat
+- **RESTOCK** Virora Mahjong · Iriselle Mahjong Tiles (tiles) · Iriselle - Mint Green 4 Layers · https://www.viroramahjong.com/products/iriselle
+- **NEW** Let's Be Besties · The Art of Color Simple Middle Mahjong Mat (mat) · https://letsbebesties.com/products/the-art-of-color-simple-middle-mahjong-mat
+- **NEW** Let's Be Besties · The Art of Color Mahjong Mat (mat) · https://letsbebesties.com/products/the-art-of-color-mahjong-mat
+- **RESTOCK** Middle & Main Mahjong · Clear Acrylic Mahjong Rack and Pusher, Set of 4 (rack) · Default Title · https://www.middleandmainmahjong.com/products/clear-acrylic-mahjong-rack-and-pusher-set-of-4
+- **RESTOCK** Sweet Jojo Mahjong · Blue Italian Summer Collection - Lemon Print Mahjong Mat for Table - Shipped Rolled (mat) · Default Title · https://sweetjojomahjong.com/products/mahjmat-italiansummer-bu-lemon-mahjong-mat-for-table
+- **RESTOCK** Sweet Jojo Mahjong · Boho Floral Wildflower Burgundy Red and Orange Collection Mahjong Mat for Table - Shipped Rolled (mat) · Default Title · https://sweetjojomahjong.com/products/mahjmat-wildfloral-bur-mahjong-mat-for-table
+- **PREORDER** Sweet Jojo Mahjong · Boho Floral Wildflower Burgundy Red and Orange Collection Mahjong Mat for Table - Shipped Rolled (mat) · https://sweetjojomahjong.com/products/mahjmat-wildfloral-bur-mahjong-mat-for-table
+- **RESTOCK** Mahjong by SI · Mahjong by SI™ Brown Sugar Mahjong Mat (mat) · Neoprene — 31" x 31" · https://www.mahjongbysi.com/products/brown-sugar-mahjong-mat
+- **NEW** Mahjong by SI · Mardi Gras Belle (mat) · https://www.mahjongbysi.com/products/mardi-gras-belle-mahjong-mat
+- **RESTOCK** Mahjong by SI · Après Society (mat) · Neoprene — 31" x 31" · https://www.mahjongbysi.com/products/apres-society-mahjong-mat
+- **RESTOCK** Mahjong by SI · Positively Positano (mat) · Neoprene — 31" x 31" · https://www.mahjongbysi.com/products/positively-positano-mahjong-mat
+- **RESTOCK** Mahjong by SI · Mahjong by SI™ Pining For Stardust Mahjong Mat (mat) · Neoprene — 31" x 31" · https://www.mahjongbysi.com/products/pining-for-stardust-mahjong-mat
+- **RESTOCK** Mahjong by SI · Hummingbird Hullabaloo (mat) · Neoprene — 31" x 31" · https://www.mahjongbysi.com/products/hummingbird-hullabaloo-mahjong-mat
+- **RESTOCK** Mahjong by SI · Floral Hexception (mat) · Neoprene — 31" x 31" · https://www.mahjongbysi.com/products/floral-hexception-mahjong-mat
+- **RESTOCK** Mahjong by SI · Mahjong by SI™ Diamond in a Rhinestone World Mahjong Mat (mat) · Neoprene — 31" x 31" · https://www.mahjongbysi.com/products/diamond-in-a-rhinestone-world-mahjong-mat
+- **RESTOCK** Mahjong by SI · Amen Corner (mat) · Neoprene — 31" x 31" · https://www.mahjongbysi.com/products/amen-corner-mahjong-mat
+- **RESTOCK** Mahjong by SI · Pink Prism Party (mat) · Neoprene — 31" x 31" · https://www.mahjongbysi.com/products/pink-prism-party-mahjong-mat
+- **RESTOCK** Mahjong by SI · Mahjong by SI™ Coastal Cottage Mahjong Mat (mat) · Neoprene — 31" x 31" · https://www.mahjongbysi.com/products/coastal-cottage-mahjong-ma
+- **RESTOCK** Mahjong by SI · Ralph (mat) · Neoprene — 31" x 31" · https://www.mahjongbysi.com/products/ralph-mahjong-mat
+- **RESTOCK** Mahjong by SI · Alligator Sunshine (mat) · Neoprene — 31" x 31" · https://www.mahjongbysi.com/products/alligator-sunshine-mahjong-mat
+- **RESTOCK** Mahjong by SI · Mahjong by SI™ Solo Practice Makes Perfect Mahjong Mat (travel mat) · Neoprene — 31" x 31" · https://www.mahjongbysi.com/products/solo-practice-makes-perfect-mahjong-mat
+- **RESTOCK** Mahjong by SI · Mahjong by SI™ Confetti Wishes Mahjong Mat (mat) · Neoprene — 31" x 31" · https://www.mahjongbysi.com/products/confetti-wishes-mahjong-mat
+- **RESTOCK** Mahjong by SI · Mahjong by SI™ Bobbie's Sunny Side Mahjong Mat (mat) · Neoprene — 31" x 31" · https://www.mahjongbysi.com/products/bobbies-sunny-side-mahjong-mat
+- **RESTOCK** Mahjong by SI · Mahjong by SI™ Hydrangea Heaven Mahjong Mat (mat) · Neoprene — 31" x 31" · https://www.mahjongbysi.com/products/hydrangea-heaven-mahjong-mat
+- **RESTOCK** Mahjong by SI · Mahjong by SI™ Garden Gate Reverie Mahjong Mat (mat) · Neoprene — 31" x 31" · https://www.mahjongbysi.com/products/garden-gate-reverie
+- **RESTOCK** Mahjong by SI · Mahjong by SI™ Game Day Glam Mahjong Mat (mat) · Neoprene — 31" x 31" · https://www.mahjongbysi.com/products/game-day-glam
+- **RESTOCK** Mahjong by SI · Mahjong by SI™ Porcelain Princess Mahjong Mat (mat) · Neoprene — 31" x 31" · https://www.mahjongbysi.com/products/porcelain-princess-mahjong-mat
+- **RESTOCK** Mahjong by SI · Mahjong by SI™ Crane Dance | Blue Mahjong Mat (mat) · Neoprene — 31" x 31" · https://www.mahjongbysi.com/products/crane-dance-blue-mahjong-mat
 
 ## Created/published in the last 7 days (tiles, mats, racks)
+- 2026-12-03 · Britt Mills · Picnic Society Square Tablecloth (mat) · available · https://brittmillsdesign.com/products/picnic-society-square-tablecloth
+- 2026-12-03 · Britt Mills · Fast Company Square Tablecloth (Olive) (mat) · available · https://brittmillsdesign.com/products/fast-company-square-tablecloth-olive
+- 2026-12-03 · Britt Mills · House Print Neoprene Mahjong Mat (mat) · NOT available · https://brittmillsdesign.com/products/house-print-neoprene-mahjong-mat
+- 2026-12-03 · Miss Mahjong · Winter Berry Mahjong Playing Mat (mat) · available · https://missmahjong.com/products/winter-berry-mahjong-playing-mat
+- 2026-12-03 · Let's Be Besties · The Art of Color Simple Middle Mahjong Mat (mat) · available · https://letsbebesties.com/products/the-art-of-color-simple-middle-mahjong-mat
+- 2026-12-03 · Let's Be Besties · The Art of Color Mahjong Mat (mat) · available · https://letsbebesties.com/products/the-art-of-color-mahjong-mat
 - 2026-12-02 · Oh My Mahjong · Envolée Mat in Tube (mat) · available · https://www.ohmymahjong.com/products/envolee-mat-in-tube
 - 2026-12-02 · Oh My Mahjong · Plume and Bloom Mat in Tube (mat) · available · https://www.ohmymahjong.com/products/plume-and-bloom-mat-in-tube
 - 2026-12-02 · Oh My Mahjong · Flor de Oro Mat in Tube (mat) · available · https://www.ohmymahjong.com/products/flor-de-oro-mat-in-tube
@@ -85,8 +116,8 @@
 - 2026-11-29 · Bird & Bamboo · 🎁 The Paradise Mahjong Travel Mat - Island Green (100% off) (travel mat) · available · https://birdandbamboo.com/products/the-paradise-mahjong-travel-mat-island-green-sca_clone_freegift
 - 2026-11-29 · Bird & Bamboo · 🎁 The Neutre Blanc Mahjong Travel Mat (100% off) (travel mat) · available · https://birdandbamboo.com/products/the-neutre-blanc-mahjong-travel-mat-sca_clone_freegift
 - 2026-11-29 · Bird & Bamboo · 🎁 The Iconic Travel Mahjong Mat w/ Hot Pink Mat Bag (100% off) (travel mat) · available · https://birdandbamboo.com/products/the-iconic-travel-mahjong-mat-w-hot-pink-rack-bag-sca_clone_freegift
-- 2026-11-29 · Hip Hip Mahjong · Too Savvy for School Mahjong Mat (mat) · NOT available · https://www.hiphipmahjong.com/products/too-savvy-for-school-mahjong-mat
-- 2026-11-29 · Hip Hip Mahjong · Too Savvy for School Mahjong Tiles (tiles) · NOT available · https://www.hiphipmahjong.com/products/too-savvy-for-school-mahjong-tiles
+- 2026-11-29 · Hip Hip Mahjong · Too Savvy for School Mahjong Mat (mat) · available · https://www.hiphipmahjong.com/products/too-savvy-for-school-mahjong-mat
+- 2026-11-29 · Hip Hip Mahjong · Too Savvy for School Mahjong Tiles (tiles) · available · https://www.hiphipmahjong.com/products/too-savvy-for-school-mahjong-tiles
 - 2026-11-29 · Mahj Mood · White Pearl Travel Tiles – Radiant Mood Collection |Pre-Order Ships December (travel tiles) · available · PREORDER/COMING SOON · https://mahjmood.com/products/white-pearl-travel-tiles
 - 2026-11-29 · Mahj Mood · Color Splash Travel Mat (travel mat) · available · https://mahjmood.com/products/color-splash-travel-mat
 - 2026-11-29 · Mahj Mood · Secret Garden Travel Mat (travel mat) · available · https://mahjmood.com/products/secret-garden-travel-mat
@@ -112,14 +143,6 @@
 - 2026-11-27 · Let's Be Besties · The Mahjong Social Club Designs By Kate Artist Mahjong Mat (mat) · available · https://letsbebesties.com/products/the-mahjong-social-club-designs-by-kate-artist-mahjong-mat
 - 2026-11-27 · Let's Be Besties · Mahj-a-Go-Go Designs By Kate Artist Mahjong Mat (mat) · available · https://letsbebesties.com/products/mahj-a-go-go-designs-by-kate-artist-mahjong-mat
 - 2026-11-27 · Mahjong by SI · Mahjong by SI™ Blushing Pines Mahjong Mat (mat) · available · https://www.mahjongbysi.com/products/blushing-pines-mahjong-mat
-- 2026-11-26 · Britt Mills · Good Taste. Better Tiles. Mahjong Magnet (tiles) · available · https://brittmillsdesign.com/products/good-taste-better-tiles-mahjong-magnet
-- 2026-11-26 · Britt Mills · I have a type Mahjong Magnet (Olive) (tiles) · available · https://brittmillsdesign.com/products/i-have-a-type-mahjong-magnet-2
-- 2026-11-26 · Britt Mills · I have a type Mahjong Magnet (Oxblood) (tiles) · available · https://brittmillsdesign.com/products/i-have-a-type-mahjong-magnet-1
-- 2026-11-26 · Britt Mills · Meet me at the Mahjong Table Mahjong Magnet (mat) · available · https://brittmillsdesign.com/products/meet-me-at-the-mahjong-table-mahjong-magnet
-- 2026-11-26 · Mahj Pit · Mat Bag (mat) · available · https://mahjpit.co/products/mat-bag
-- 2026-11-26 · Splash of Color · Funny Mahjong Tee, Life Is Short Buy The Tiles Unisex Jersey Short Sleeve V-Neck Tee (tiles) · available · https://splashofcolorco.com/products/funny-mahjong-tee-life-is-short-buy-the-tiles-unisex-jersey-short-sleeve-v-neck-tee
-- 2026-11-26 · Splash of Color · Life Is Short, Buy The Tiles Large Colorful Mug (15oz) (tiles) · available · https://splashofcolorco.com/products/life-is-short-buy-the-tiles-large-colorful-mug-15oz
-- 2026-11-26 · Splash of Color · Life Is Short, Buy The Tiles Funny Mahjong 20oz Straight Stainless Steel Tumbler with Straw (tiles) · available · https://splashofcolorco.com/products/life-is-short-buy-the-tiles-funny-mahjong-20oz-straight-stainless-steel-tumbler-with-straw
 - 2026-11-26 · Mahjong by SI · Mahjong by SI™ Cecily Mahjong Mat (mat) · available · https://www.mahjongbysi.com/products/cecily-mahjong-mat
 - 2026-11-26 · Mahjong by SI · Mahjong by SI™ Rosalie Mahjong Mat (mat) · available · https://www.mahjongbysi.com/products/rosalie-mahjong-mat
 - 2026-11-26 · Mahjong by SI · Mahjong by SI™ Beatrice Mahjong Mat (mat) · available · https://www.mahjongbysi.com/products/beatrice-mahjong-mat
@@ -132,9 +155,9 @@
 - amahjline.com: ok 33 products
 - birdandbamboo.com: ok 65 products
 - birdbamtiles.com: ok 21 products
-- brittmillsdesign.com: ok 770 products
+- brittmillsdesign.com: ok 773 products
 - lemondropmahjongco.com: ok 21 products
-- letsbebesties.com: ok 808 products
+- letsbebesties.com: ok 810 products
 - mahjandvine.com: ok 21 products
 - mahjilune.com: ok 11 products
 - mahjmood.com: ok 51 products
@@ -145,7 +168,7 @@
 - mahjsquadshop.com: ok 61 products
 - maisonmahj.com: ok 44 products
 - minimahjer.com: ok 33 products
-- missmahjong.com: ok 110 products
+- missmahjong.com: ok 111 products
 - myfairmahjong.com: ok 112 products
 - nolijune.com: ok 62 products
 - peacelovemahjong.com: ok 108 products
@@ -153,7 +176,7 @@
 - shop.andersruff.com: ok 170 products
 - shop.brewtifully.com: ok 645 products
 - soireeallday.co: not checkable (not Shopify or blocked)
-- splashofcolorco.com: ok 2231 products
+- splashofcolorco.com: ok 2214 products
 - spools.com: ok 101 products
 - sundaymahjong.com: ok 91 products
 - sweetjojomahjong.com: ok 98 products

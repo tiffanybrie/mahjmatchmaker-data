@@ -1,6 +1,47 @@
 {
  "week_label": "Week of Sun Nov 22 – Sat Nov 28",
- "this_week": [],
+ "this_week": [
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-03T13:50",
+   "day": "Fri 12/4",
+   "date": "2026-12-04",
+   "time": "10am CT",
+   "brand": "Mahj Mood",
+   "what": "NEW 20\" wooden scalloped racks in 5 winter colors: Mauve, Slate Blue, Mint, Greige and Almost Black. They are in stock and ready to ship when they go live Friday 12/4 at 10am CT.",
+   "tag": "racks",
+   "new": true,
+   "buy": "https://mahjmood.com/products/double-wooden-mahjong-racks",
+   "url": "https://mahjmood.com/products/double-wooden-mahjong-racks",
+   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/mahj-mood-wooden-racks/mahj-mood-wooden-racks-ig-story-nov12.jpg",
+   "source": "email + IG reel Thu 12/3",
+   "source_kind": "email",
+   "source_link": "https://www.instagram.com/reel/DgfYK82RiLX/",
+   "history": [
+    {
+     "found": "2026-11-12T12:50",
+     "what": "Wooden racks in new colors were teased for the end of November, no date."
+    }
+   ]
+  },
+  {
+   "partner": true,
+   "urgency": "SOON",
+   "found": "2026-12-03T13:50",
+   "day": "Fri 12/4",
+   "date": "2026-12-04",
+   "time": "through Tue 12/15",
+   "brand": "Charleston Mahjong Club",
+   "what": "12 Days of Mahj-mas at the Club: a new surprise each day from December 4 to 15. Details are kept secret until each day.",
+   "tag": "event",
+   "source": "IG post Thu 12/3",
+   "source_kind": "social",
+   "source_link": "https://www.instagram.com/p/DgfFalFOS8B/",
+   "url": "https://www.instagram.com/p/DgfFalFOS8B/",
+   "buy": "https://charlestonmahjongclub.com"
+  }
+ ],
  "coming_soon": [
   {
    "partner": true,
@@ -80,10 +121,11 @@
    "source": "IG story",
    "source_kind": "social",
    "brand": "Miss Mahjong",
-   "what": "Hallmark x Miss Mahjong holiday mats: Joy To Your World is arriving any day (a snowy village print), and a Winter Berry holly mat in teal was shown too. No exact dates yet.",
+   "what": "Hallmark x Miss Mahjong holiday mat Joy To Your World (a snowy village print) is arriving any day. No exact date yet.",
    "tag": "mat",
    "new": true,
-   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/b6d5785ebc9ddb4ad47030019cb3f95ee3f97f63/assets/launches/miss-mahjong-hallmark-joy-to-your-world/story-2026-11-22-2040.jpg"
+   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/b6d5785ebc9ddb4ad47030019cb3f95ee3f97f63/assets/launches/miss-mahjong-hallmark-joy-to-your-world/story-2026-11-22-2040.jpg",
+   "found_note": "Winter Berry went live 12/3 (see just dropped)"
   },
   {
    "date": "",
@@ -113,20 +155,6 @@
    "source": "IG reel Mon 11/16 2:17pm ET",
    "source_kind": "social",
    "time": "No date yet"
-  },
-  {
-   "date": "",
-   "brand": "Mahj Mood",
-   "partner": true,
-   "what": "New wooden racks with scalloped pushers in six new colors: Dark Gray, Crimson Red, Slate Blue, Greige, Sea Foam/Mint and Mauve. Launching at the end of November, no exact date yet.",
-   "tag": "racks",
-   "new": true,
-   "urgency": "LATER",
-   "url": "https://mahjmood.com/products/double-wooden-mahjong-racks",
-   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/mahj-mood-wooden-racks/mahj-mood-wooden-racks-ig-story-nov12.jpg",
-   "found": "2026-11-12T12:50",
-   "source": "IG story",
-   "source_link": "https://www.instagram.com/stories/mahj_mood/"
   },
   {
    "brand": "Amanda Toppe",
@@ -189,21 +217,6 @@
    "source": "IG story",
    "source_kind": "social",
    "source_link": "https://www.instagram.com/stories/mahj_mood/"
-  },
-  {
-   "partner": true,
-   "urgency": "LATER",
-   "found": "2026-11-30T09:40",
-   "date": "",
-   "day": "",
-   "brand": "Hip Hip Mahjong",
-   "new": true,
-   "what": "Too Savvy for School tiles ($375) and mat are listed on their site, not yet available. No date yet.",
-   "tag": "tiles + mat",
-   "buy": "https://www.hiphipmahjong.com/products/too-savvy-for-school-mahjong-tiles",
-   "url": "https://www.hiphipmahjong.com/products/too-savvy-for-school-mahjong-tiles",
-   "source": "store",
-   "source_kind": "store"
   },
   {
    "partner": true,
@@ -296,9 +309,93 @@
    "url": "https://amahjline.com",
    "source": "https://www.instagram.com/reel/DgatRYmpzn_/",
    "source_kind": "social"
+  },
+  {
+   "partner": true,
+   "urgency": "LATER",
+   "found": "2026-12-03T13:50",
+   "day": "",
+   "date": "",
+   "brand": "Mahj & Vine",
+   "what": "New Greenly mat (dogwoods with a coral center and a jeweled border), made to pair with their Whispering Winds tiles. No date yet.",
+   "tag": "mat",
+   "new": true,
+   "source": "IG post Wed 12/2",
+   "source_kind": "social",
+   "source_link": "https://www.instagram.com/p/DgdQVycGLS5/",
+   "url": "https://www.instagram.com/p/DgdQVycGLS5/"
   }
  ],
  "just_dropped": [
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-03T13:50",
+   "date": "2026-12-03",
+   "day": "Thu 12/3",
+   "time": "LIVE now",
+   "brand": "Miss Mahjong",
+   "what": "NEW Winter Berry holiday mat (Hallmark x Miss Mahjong) is on their site.",
+   "tag": "mat",
+   "buy": "https://missmahjong.com/products/winter-berry-mahjong-playing-mat",
+   "url": "https://missmahjong.com/products/winter-berry-mahjong-playing-mat",
+   "source": "store",
+   "source_kind": "store",
+   "new": true
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-03T13:50",
+   "date": "2026-12-03",
+   "day": "Thu 12/3",
+   "time": "LIVE now",
+   "brand": "Hip Hip Mahjong",
+   "what": "Too Savvy for School tiles ($375) and mat are now available on their site.",
+   "tag": "tiles",
+   "buy": "https://www.hiphipmahjong.com/products/too-savvy-for-school-mahjong-tiles",
+   "url": "https://www.hiphipmahjong.com/products/too-savvy-for-school-mahjong-tiles",
+   "source": "store",
+   "source_kind": "store",
+   "new": true
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-03T13:50",
+   "date": "2026-12-03",
+   "day": "Thu 12/3",
+   "time": "LIVE now",
+   "brand": "Virora Mahjong",
+   "what": "Iriselle tiles in Mint Green (4-layer) are back in stock.",
+   "tag": "tiles",
+   "buy": "https://www.viroramahjong.com/products/iriselle",
+   "url": "https://www.viroramahjong.com/products/iriselle",
+   "source": "store",
+   "source_kind": "store",
+   "restock": true
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-03T13:24",
+   "date": "2026-12-03",
+   "day": "Thu 12/3",
+   "time": "LIVE now",
+   "brand": "Mahjong by SI",
+   "what": "New on their site: Mardi Gras Belle.",
+   "tag": "mat",
+   "new": true,
+   "buy": "https://www.mahjongbysi.com/products/mardi-gras-belle-mahjong-mat",
+   "url": "https://www.mahjongbysi.com/products/mardi-gras-belle-mahjong-mat",
+   "img": "https://cdn.shopify.com/s/files/1/0688/5182/6771/files/download_687db738-441e-43a6-bba0-7b9c9e351a12.png?v=1790975642",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "brand_watch_autoadd (store read, no judgement step)",
+   "handles": [
+    "mardi-gras-belle-mahjong-mat"
+   ]
+  },
   {
    "partner": true,
    "urgency": "NOW",
@@ -1541,7 +1638,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-03T09:24",
+ "updated": "2026-12-03T13:50",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
@@ -1554,6 +1651,42 @@
  ],
  "_order_note": "`order` (Nov 22 2026) sorts brand cards inside a section, low first; items without it are 50 and keep the builder's usual order. Black Friday: 11-19 = MAHJMATCH works on top of the sale, 21-29 = not confirmed yet, 31-39 = the brand has no working MAHJMATCH code yet, 90 = the sale does not stack with MAHJMATCH (bottom). Give every new Black Friday item one of these.",
  "auto": [
+  {
+   "date": "2026-12-03",
+   "brand": "Bam Bird Boutique",
+   "partner": true,
+   "kind": "collab",
+   "what": "Crate & Barrel exclusive Classic Tortoise tile collab seen in store",
+   "url": "https://www.instagram.com/reel/DgftBcJByoa/",
+   "src": "instagram"
+  },
+  {
+   "date": "2026-12-03",
+   "brand": "Tigre de Tartán",
+   "partner": true,
+   "kind": "launch",
+   "what": "All of our seasonal designs are in-stock and ready to ship",
+   "url": "https://www.instagram.com/reel/DgeNxniuEQD/",
+   "src": "instagram"
+  },
+  {
+   "date": "2026-12-03",
+   "brand": "Amahj",
+   "partner": true,
+   "kind": "sale",
+   "what": "We're back on Good Morning America! There's no greater gift than bringing people together, and we're so excited to share Amahj with even more people this holida",
+   "url": "https://www.instagram.com/reel/DgfsrrQpOU8/",
+   "src": "instagram"
+  },
+  {
+   "date": "2026-12-03",
+   "brand": "Britt Mills",
+   "partner": true,
+   "kind": "launch",
+   "what": "3 new listings: Picnic Society Square Tablecloth; Fast Company Square Tablecloth (Olive); House Print Neoprene Mahjong Mat",
+   "url": "https://brittmillsdesign.com/products/picnic-society-square-tablecloth",
+   "src": "store"
+  },
   {
    "date": "2026-12-02",
    "brand": "Mah Jongg Maven",
@@ -1744,42 +1877,6 @@
    "src": "instagram"
   },
   {
-   "date": "2026-11-29",
-   "brand": "The Mahjong House",
-   "partner": true,
-   "kind": "sale",
-   "what": "Not much time left to save 30% site-wide with the code THANKS30 🀄️💕 Our way of saying thanks for giving us a place at your table!\n\n#mahjong #themahjonghouse #ma",
-   "url": "https://www.instagram.com/p/DgVxLuIhv5J/",
-   "src": "instagram"
-  },
-  {
-   "date": "2026-11-29",
-   "brand": "Hip Hip Mahjong",
-   "partner": true,
-   "kind": "launch",
-   "what": "Too Savvy for School Mahjong Mat",
-   "url": "https://www.hiphipmahjong.com/products/too-savvy-for-school-mahjong-mat",
-   "src": "store"
-  },
-  {
-   "date": "2026-11-28",
-   "brand": "Bam! Let's Mahjong",
-   "partner": true,
-   "kind": "sale",
-   "what": "The countdown is on! Our Black Friday Sale ends Monday, November 30, at 11:59 PM! Enjoy 15% OFF STOREWIDE and grab your favorite Bam! Let's Mahjong goodies befo",
-   "url": "https://www.instagram.com/reel/DgSlcP8RFAD/",
-   "src": "instagram"
-  },
-  {
-   "date": "2026-11-28",
-   "brand": "The Mahjong House",
-   "partner": true,
-   "kind": "launch",
-   "what": "2 new listings: Purple & Red Flower Border Mahjong Mat; Blue & Pink Flower Border Mahjong Mat",
-   "url": "https://themahjonghouse.com/products/purple-red-flower-border-mahjong-mat",
-   "src": "store"
-  },
-  {
    "brand": "Mahjong Studios",
    "what": "Black Friday: 30% off with Mahjong Studios' own Black Friday code, shown on their site now, plus free US shipping over $49.",
    "partner": true,
@@ -1853,15 +1950,6 @@
    "what": "Pug Lover Chinoiserie Chic Engraved American Mahjong Tiles",
    "url": "https://splashofcolorco.com/products/pug-lover-chinoiserie-chic-engraved-american-mahjong-tiles",
    "src": "store"
-  },
-  {
-   "date": "2026-11-26",
-   "brand": "Splash of Color",
-   "partner": true,
-   "kind": "launch",
-   "what": "3 new listings: Funny Mahjong Tee, Life Is Short Buy The Tiles Unisex Jersey Short Sleeve V-Neck Tee; Life Is Short, Buy The Tiles Large Colorful Mug (15oz); Life Is Short, Buy The Tiles Funny Mahjong 20oz Straight Stainless Steel Tumbler with Straw",
-   "url": "https://splashofcolorco.com/products/funny-mahjong-tee-life-is-short-buy-the-tiles-unisex-jersey-short-sleeve-v-neck-tee",
-   "src": "store"
   }
  ],
  "np_brands": [
@@ -1875,9 +1963,9 @@
   "Bougie Mahjong",
   "Piper Chase Studios"
  ],
- "updatedAt": "2026-12-03T14:27:36+00:00",
+ "updatedAt": "2026-12-03T18:28:50+00:00",
  "sources": {
-  "store_run": "2026-12-03T14:24:26+00:00",
-  "ig_run": "2026-12-03T14:27:18.024352+00:00"
+  "store_run": "2026-12-03T18:24:26+00:00",
+  "ig_run": "2026-12-03T18:28:45.864838+00:00"
  }
 }
