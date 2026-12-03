@@ -41,3 +41,8 @@
 - WHY: the style `.card *{overflow-wrap:anywhere}` lets a table column shrink to a single letter on a narrow screen; HQ was never looked at at phone width.
 - MECHANICAL FIX (HQ 1796297970-98cb): table cells break only between words, number cells never split, the Google day table stacks one brand per block on a phone, and the "Black Friday this week" column is hidden after Dec 1.
 - STILL OPEN: not yet seen at phone width by Claude; needs a 402px render check added to the HQ publish step.
+
+## Payout Tracker 3 weeks behind on PayPal (she asked 6:43am who has not paid October)
+- MISS: 13 payouts from Nov 13-Dec 2 were not in the tracker; it still showed OMM owing October ($1,282.60) though OMM paid Nov 13.
+- WHY: the weekly refresh depends on the PayPal site, which is signed out; nobody fell back to the PayPal emails in tiffanybrie@ or to the Marketplace Paid/Approved statuses, and no check flags a tracker older than a week.
+- MECHANICAL FIX (to build, OVERDUE): scripts/checks/payout_tracker_check.py on the front door: FAIL when docs/payouts/payments.csv has no row newer than 8 days while money docs show sales, and print the three sources that need no PayPal sign-in (tiffanybrie@ PayPal emails, Marketplace statuses, GoAffPro history).

@@ -1,6 +1,19 @@
 date,brand,amount,account,for_month,sep_amount,oct_amount,nov_amount,how_sure,note
+2026-12-02,Yellow Mountain Imports,130.31,PayPal,Nov,,,130.31,known,"PayPal: Dunedain Group LLC. GoAffPro ""payment processed"" Dec 2."
 2026-12-01,Bam Bird Boutique,1263.33,Wise (bank),Nov,,,1263.33,known,"Wise 'You got paid' email Dec 1, reference Commission."
 2026-12-01,Mini Mahjer,314.25,Zelle (tiffanybrie@),Older UpPromote balance,,,,known,Marian Dec 1: remaining UpPromote balance sent by Zelle; Mini Mahjer now pays via ShopMy monthly.
+2026-12-01,Britt Mills,199.17,PayPal,Nov,0,0,199.17,known,Shows as Design Mill. Equals every November order marked Paid in the Marketplace.
+2026-12-01,Let's Be Besties,8.55,PayPal,Nov,0,0,8.55,known,Shows as M&L Affairs LLC.
+2026-11-30,Middle & Main,142.30,PayPal,Nov,0,0,142.30,known,"With the Nov 16 payout = $250.32, every November order."
+2026-11-30,Bam! Let's Mahjong,61.66,PayPal,Oct,0,61.66,0,known,Equals their October commissions to the cent.
+2026-11-29,Virora Mahjong,0,PayPal (returned),Oct,,,,known,$101.34 from Pacific Edge Innovations LLC for orders through Oct 19 was RETURNED by their bank as unauthorized (PayPal case). Counted as $0 until they resend.
+2026-11-25,My Fair Mahjong,171.72,PayPal,Oct,0,171.72,0,known,Shows as Rising Rock LLC. Equals the 8 October orders marked Paid in the Marketplace.
+2026-11-19,Hip Hip Mahjong,260.61,PayPal,Oct + Nov,,122.49,138.12,guess,October is $122.49; the rest is November or older (their own dashboard not read).
+2026-11-16,Middle & Main,108.02,PayPal,Nov,0,0,108.02,known,November orders.
+2026-11-16,Tigre de Tartán,54.58,PayPal,Older,54.58,0,0,guess,Not October: the Marketplace shows all 16 October orders still unpaid.
+2026-11-15,My Fair Mahjong,13.95,PayPal,Sep,13.95,0,0,known,Shows as Rising Rock LLC. The September order marked Paid in the Marketplace.
+2026-11-13,Oh My Mahjong,1051.30,PayPal,Oct,0,1051.30,0,known,"Q Third LLC, note ""OMM October Payment"". All 19 October orders marked Paid."
+2026-11-13,The Mahjong Co.,396.00,PayPal,Oct,0,396.00,0,known,"Q Third LLC, note ""MCO October Payment""."
 2026-11-12,Mahjong Row & Co.,2589.65,PayPal,Older + Oct + Nov,,,,known,"PAID IN FULL. PayPal shows +$2,512.22 = $2,589.65 owed minus PayPal's 2.99% fee ($77.43). Final payout after they ended the program Nov 5."
 2026-11-10,Splash of Color,27.04,PayPal,Oct + Nov,0,6.40,20.64,known,PayPal shows +$26.23 = Oct 9 ($6.40) + Nov 3 ($18.60) + Nov 7 ($2.04) = $27.04 minus 2.99% fee. Nothing owed.
 2026-11-09,Charleston Mahjong Club,40.95,PayPal,Oct,0,40.95,0,known,PayPal shows +$39.73 = their Oct 11 order ($40.95) minus 2.99% fee. Still owed: Oct 23 ($7.65) + November.

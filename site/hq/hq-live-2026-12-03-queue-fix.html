@@ -162,6 +162,15 @@ nav .xtra{display:none}nav.open .xtra{display:inline-block}#moreBtn{color:var(--
  #gDayCard td .small{display:inline;margin-left:6px}
  #gDayCard.nobf td:nth-child(5){display:none}
 }
+
+/* Dec 3: phone tab bar. The tabs sat in one sideways-scrolling row at the very top, under the Claude app's own floating buttons, and scrolled away with the page. On a phone they are now a bar fixed to the bottom, every tab visible, always reachable. */
+@media (max-width:640px){
+ nav[role=tablist]{position:fixed;left:0;right:0;bottom:0;z-index:40;margin:0;flex-wrap:wrap;overflow:visible;gap:6px;justify-content:center;background:var(--panel);border-top:1px solid var(--line);padding:8px 8px calc(8px + env(safe-area-inset-bottom,0px));box-shadow:0 -4px 14px rgba(0,0,0,.10);max-height:46vh;overflow-y:auto}
+ nav[role=tablist] button{font-size:13.5px;padding:9px 12px;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+ .wrap{padding-top:112px;padding-bottom:calc(150px + env(safe-area-inset-bottom,0px))}
+ #dictBtn{bottom:calc(var(--navh,104px) + 12px)}
+ #dictCap{bottom:calc(var(--navh,104px) + 66px)}
+}
 </style>
 
 <div class="wrap">
@@ -380,6 +389,10 @@ var QS=(function(){ var _q=[], _run=false, _slow=window.__hqSlow=[]; function _p
   const tabs=[...document.querySelectorAll('nav [role=tab]')];
   function show(p){ { const bt=document.getElementById('t-'+p), nv=document.querySelector('nav'), mb=document.getElementById('moreBtn'); if(bt&&nv&&bt.classList.contains('xtra')&&!nv.classList.contains('open')){ nv.classList.add('open'); if(mb){ mb.setAttribute('aria-expanded','true'); mb.textContent='Less ▴'; } } } tabs.forEach(t=>t.setAttribute('aria-selected',t.dataset.p===p?'true':'false')); document.querySelectorAll('[role=tabpanel]').forEach(s=>s.hidden=s.id!=='p-'+p); try{localStorage.setItem('hqTab',p)}catch(e){} }
   tabs.forEach(t=>t.addEventListener('click',()=>show(t.dataset.p)));
+  /* Dec 3: a finger tap switches tabs on touchend, without waiting for the browser's click (phone taps were being dropped). */
+  { const nv=document.querySelector('nav'); if(nv){ let sx=0,sy=0,st0=0,tb=null; nv.addEventListener('touchstart',e=>{ const t=e.touches[0]; sx=t.clientX; sy=t.clientY; st0=Date.now(); tb=e.target.closest&&e.target.closest('button'); },{passive:true});
+    nv.addEventListener('touchend',e=>{ const t=e.changedTouches[0]; if(!tb||Math.abs(t.clientX-sx)>12||Math.abs(t.clientY-sy)>12||Date.now()-st0>700) return; const b=tb; tb=null; e.preventDefault(); window.__hqTap=(window.__hqTap||0)+1; b.click(); window.scrollTo(0,0); });
+    const setH=()=>{ try{ document.documentElement.style.setProperty('--navh',nv.getBoundingClientRect().height+'px'); }catch(e){} }; setH(); window.addEventListener('resize',setH); nv.addEventListener('click',()=>setTimeout(setH,50)); } }
   { const nv=document.querySelector('nav'), mb=document.getElementById('moreBtn'); if(nv&&mb){ mb.addEventListener('click',()=>{ const o=nv.classList.toggle('open'); mb.setAttribute('aria-expanded',o?'true':'false'); mb.textContent=o?'Less ▴':'More ▾'; }); } }
   let start='now'; const h=(location.hash||'').slice(1); if(['now','launch','albums','social','done','later','shopmy','money','aff','watch','google','seo','builder','pfb','notes'].includes(h)) start=h; if(h==='needs') start='now'; show(start);
 
@@ -1091,7 +1104,7 @@ function renderAff(){ const ul=$('#affList'); if(!ul) return; if(typing()){ clea
   /* Diagnostics: page errors and whether keystrokes reach text boxes, saved to db 'diag' so Claude can see what broke. */
   (function(){ const sid='s'+Date.now(); const st={at:new Date().toISOString(),ua:navigator.userAgent.slice(0,180),focus:0,keydown:0,input:0,touch:0,navTouch:0,navClick:0,stallMax:0,stalls:0,w:window.innerWidth,errors:[]}; let dirty=false, sent=false;
     try{ const inNav=t=>!!(t&&t.closest&&t.closest('nav')); document.addEventListener('touchstart',e=>{ st.touch++; if(inNav(e.target)) st.navTouch++; dirty=true; },{capture:true,passive:true}); document.addEventListener('click',e=>{ if(inNav(e.target)){ st.navClick++; dirty=true; setTimeout(()=>push(),1500); } },true); let lastTick=Date.now(); setInterval(()=>{ const n=Date.now(), gap=n-lastTick-500; lastTick=n; if(!document.hidden&&gap>700){ st.stalls++; if(gap>st.stallMax) st.stallMax=gap; dirty=true; } },500); }catch(e){}
-    const push=async()=>{ if(!dirty) return; dirty=false; try{ const db=await claude.use('db'); if(db) await db.collection('diag').doc(sid).set(Object.assign({},st,{last:new Date().toISOString(),slow:(window.__hqSlow||[]).slice(0,6)})); }catch(e){} };
+    const push=async()=>{ if(!dirty) return; dirty=false; try{ const db=await claude.use('db'); if(db) await db.collection('diag').doc(sid).set(Object.assign({},st,{last:new Date().toISOString(),slow:(window.__hqSlow||[]).slice(0,6),navTap:window.__hqTap||0,v:'bottombar'})); }catch(e){} };
     const isBox=t=>t&&(t.tagName==='TEXTAREA'||(t.tagName==='INPUT'&&!/^(button|submit|checkbox|radio|file)$/i.test(t.type||'')));
     document.addEventListener('focusin',e=>{ if(isBox(e.target)){ st.focus++; dirty=true; } },true);
     document.addEventListener('keydown',e=>{ if(isBox(e.target)){ st.keydown++; dirty=true; } },true);
