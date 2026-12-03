@@ -59,3 +59,7 @@
 
 - 11:46am BEAUMONT WENT LIVE WITH THE RETIRED COLOUR WHEEL AND NO PROFILE CARDS; profile text ask sat unanswered since Dec 1. (1) FIXED: wheel off the live page and repo block. (2) WHY: the block was built Dec 2 night from the old template; the OVERDUE line itself said "replace the colour-wheel graphic" but go-live had no check for it; the profile-text ask was sent once (Dec 1 1:45pm) and never raised again, against "anything blocked on HER is an ask on every message". (3) MECHANICAL: album_gate.py --golive [10e] fails on any block with the colour wheel and on a set with no profile approved by her. (4) this line.
 - 11:46am HUB "LATEST" ORDER WRONG: Sadie Jane sat ahead of the Deco albums (Dec 1 hubfix put Sadie first; today Beaumont was put in front of that). FIXED 11:55am by hand. WHY: order is hand-inserted, nothing compares it with config/album-launch-slots.json. MECHANICAL FIX STILL OWED (OVERDUE): scripts/checks/hub_latest_order_check.py = live Latest order must follow go-live dates, newest first; wire into front_door.
+
+## Dec 3 2:35pm: Averill held 11 days with a live code
+- Why: the brand name differed between two files (pipeline "Averill", code-truth "Averill Mahjong"); the check matched names exactly and the pipeline row was never updated when the code was confirmed Nov 22.
+- Mechanical fix: partner_coverage matches names either way round; pipeline row corrected.

@@ -33,7 +33,9 @@ ct = J('config/code-truth.json', {})
 # terms status that starts with "confirmed". Until then its missing products are HELD (not to be added), and the gap is
 # "get the working code". When the code is confirmed, the same items show as missing again: that is the hand-back.
 _terms = {norm(k): str(v.get('status', '')) for k, v in (ct.get('terms') or {}).items() if isinstance(v, dict)}
-code_ok = lambda k: k in {norm(x) for x in ct.get('pct', {})} or _terms.get(k, '').lower().startswith('confirmed')
+_pk = {norm(x) for x in ct.get('pct', {})}
+# Dec 3 (Averill held for 11 days with a live code: pipeline said "Averill", code-truth "Averill Mahjong"): match either way round
+code_ok = lambda k: k in _pk or any(k.startswith(x) or x.startswith(k) for x in _pk if min(len(k), len(x)) >= 5) or _terms.get(k, '').lower().startswith('confirmed')
 for b in ct.get('pct', {}):
     add(b, 'code-truth')
 for b, v in J('config/link-routes.json')['brands'].items():
