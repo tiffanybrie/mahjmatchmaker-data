@@ -63,3 +63,6 @@
 ## Dec 3 2:35pm: Averill held 11 days with a live code
 - Why: the brand name differed between two files (pipeline "Averill", code-truth "Averill Mahjong"); the check matched names exactly and the pipeline row was never updated when the code was confirmed Nov 22.
 - Mechanical fix: partner_coverage matches names either way round; pipeline row corrected.
+
+## Brand sales status only said "never sells" (Tiffany Dec 3 2:47pm)
+Miss: the 30-day zero list could not tell a brand that never sold from one that just stopped, and a slow decline never tripped an alarm. Why: the watch had week-over-week flags but no status ladder and no weekly-average trend per brand. Mechanical fix: scripts/money/brand_watch.py now prints STATUS LADDER for every partner (never ever sold, 7/14/30+ days quiet, holding/growing/DECLINING) and raises a BRAND ALARM on DECLINING. Mini Mahjer (ShopMy since Dec 3) is marked ShopMy-tracked so UpPromote silence is not read as a drop.

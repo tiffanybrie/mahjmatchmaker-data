@@ -69,6 +69,30 @@ def dayflags(e):
     return fl
 day_flags = dayflags(end)
 brands = sorted({k for d in day.values() for k in d})
+try:  # every live partner shows on the ladder, zero-order ones as 'never ever sold' (Tiffany Dec 3 2026)
+    _ct = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'config', 'code-truth.json')))
+    for _k in _ct.get('pct', {}):
+        _n = norm(_k)
+        if _n not in brands and not any(_n.lower() in b.lower() or b.lower() in _n.lower() for b in brands): brands.append(_n)
+    brands.sort()
+except Exception: pass
+# STATUS LADDER (Tiffany Dec 3 2026 2:47pm: not just 'never sells' - 'never ever sold' vs 'not sold in 7/14/30 days', and a WEEKLY AVERAGE
+# of orders that should hold or rise; a falling one must be NOTICED and investigated the same day). Mini Mahjer moved to ShopMy Dec 3:
+# its UpPromote rows stop being a sales signal, so it is tracked through ShopMy and never alarms as 'quiet' from UpPromote data.
+SHOPMY_FROM = {'Mini Mahjer': '2026-12-03'}
+first_day = min(day) if day else None
+def weekly(b, n=6): return [sumd(rng(end - dt.timedelta(7 * i), 7), b)[0] for i in range(n)]  # newest week first
+def ladder(b, o_ever, gap, wk):
+    if b in SHOPMY_FROM and end.isoformat() >= SHOPMY_FROM[b]: return 'ShopMy-tracked (read ShopMy, not UpPromote)'
+    if o_ever == 0: return f'never ever sold (since {first_day})'
+    if gap is None: return 'never ever sold'
+    if gap >= 30: return f'not sold in 30+ days (last {gap}d ago)'
+    if gap >= 14: return f'not sold in 14+ days (last {gap}d ago)'
+    if gap >= 7: return f'not sold in 7+ days (last {gap}d ago)'
+    old = sum(wk[1:5]) / 4 if len(wk) >= 5 else 0
+    if old and wk[0] < old * 0.8: return f'DECLINING: {wk[0]} orders this week vs {old:.1f}/week average of the 4 weeks before'
+    if old and wk[0] > old * 1.2: return f'growing: {wk[0]} orders vs {old:.1f}/week average'
+    return 'holding'
 for b in brands:
     o7, c7 = sumd(last7, b); op, cp = sumd(prev7, b); o28, c28 = sumd(base28, b)
     wk = o28 / 4
@@ -82,11 +106,15 @@ for b in brands:
     if c28/4 >= 40 and c7 < 0.5 * c28/4: fl.append(f'commission ${c7:.0f} this week vs ${c28/4:.0f}/week baseline ({round(100*c7/(c28/4))}%)')
     if cp >= 60 and c7 < 0.5 * cp: fl.append(f'commission ${c7:.0f} vs ${cp:.0f} the week before')
     if fl: out['flags'].append({'brand': b, 'why': fl})
-    out['brands'].append({'brand': b, 'last7': [o7, c7], 'prev7': [op, cp], 'base28_weekly': [round(wk, 1), round(c28/4, 2)], 'lastOrder': lastd, 'daysSince': gap})
+    wk6 = weekly(b); o_ever = sum(v.get(b, [0])[0] for v in day.values()); status = ladder(b, o_ever, gap, wk6)
+    if status.startswith('DECLINING'): fl.append(status); out['flags'].append({'brand': b, 'why': [status]}) if not any(f['brand'] == b for f in out['flags']) else None
+    out['brands'].append({'status': status, 'weeklyOrders6': wk6, 'avg4wkOrders': round(sum(wk6[1:5]) / 4, 1), 'brand': b, 'last7': [o7, c7], 'prev7': [op, cp], 'base28_weekly': [round(wk, 1), round(c28/4, 2)], 'lastOrder': lastd, 'daysSince': gap})
 print(f"BRAND WATCH through {out['end']}: last 7 days {T7[0]} orders / ${T7[1]} · week before {P7[0]} / ${P7[1]} · 4-week weekly avg {out['total']['base28_weekly'][0]} / ${out['total']['base28_weekly'][1]} · best week ${peak[0]} (ending {peak[1]})")
 for t in tot_flags: print('TOTAL ALARM:', t)
 for t in day_flags: print('DAY ALARM:', t)
 for f in sorted(out['flags'], key=lambda f: -next(x['base28_weekly'][1] for x in out['brands'] if x['brand'] == f['brand'])):
     print('BRAND ALARM:', f['brand'], '·', '; '.join(f['why']))
+print('STATUS LADDER (weekly orders, newest week first):')
+for x in sorted(out['brands'], key=lambda x: (-x['avg4wkOrders'], x['brand'])): print(f"  {x['brand']}: {x['status']} | weeks {x['weeklyOrders6']} | 4-wk avg {x['avg4wkOrders']}")
 out['totalFlags'] = tot_flags; out['dayFlags'] = day_flags
 if a.json: json.dump(out, open(a.json, 'w'), indent=1)
