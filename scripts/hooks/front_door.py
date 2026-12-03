@@ -30,6 +30,12 @@ try:
     if j['fails']: out.append(f"LIVE SITE IS WRONG ({len(j['fails'])}, checked {j['at']}): fix in Squarespace NOW if Chrome is up, then re-run scripts/checks/live_codes_check.py until PASS:"); out+= ['  - '+f for f in j['fails'][:15]]
 except Exception: pass
 try:
+    import subprocess as _sp
+    _r=_sp.run(['python3','scripts/checks/code_expiry_check.py'],capture_output=True,text=True,timeout=40)
+    _l=[x for x in _r.stdout.splitlines() if x.startswith(('FAIL ','WARN '))]
+    if _l: out.append('TEMPORARY DISCOUNT RATES (config/code-truth.json temporary): revert on time:'); out+=['  - '+x for x in _l]
+except Exception: pass
+try:
     od=[l.strip() for l in open('docs/OVERDUE.md') if l.startswith('- ')]
     if od: out.append(f'OVERDUE ({len(od)}), no owner, do it now if you can, delete the line when done:'); out+=['  '+l for l in od]
 except Exception: pass

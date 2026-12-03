@@ -1,0 +1,26 @@
+#!/usr/bin/env python3
+"""Temporary discount rates must end on time (Dec 3 2026: Royal Mahjong Society kept its Black Friday 20% on our pages
+two days after Royal's sale ended Dec 1; the revert was only a DESK line owned by a task that was switched off).
+config/code-truth.json 'temporary': {brand: {temp_pct, back_to, until (YYYY-MM-DD, last day), page}}.
+FAILS when today (ET) is past 'until' and pct[brand] still equals temp_pct, or the live page still shows 'temp_pct% off'.
+Also warns 2 days before an end date so the revert is planned. Run by front_door + the daily read."""
+import json, sys, datetime, urllib.request, re
+ROOT = __file__.rsplit('/scripts/', 1)[0]
+d = json.load(open(f'{ROOT}/config/code-truth.json'))
+today = (datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None) - datetime.timedelta(hours=5)).date()
+bad, warn = [], []
+for b, t in d.get('temporary', {}).items():
+    if b.startswith('_'): continue
+    until = datetime.date.fromisoformat(t['until'])
+    if today > until:
+        if d['pct'].get(b) == t['temp_pct']: bad.append(f"{b}: code-truth still {t['temp_pct']}% after {until}; back to {t['back_to']}%")
+        if t.get('page'):
+            try:
+                h = urllib.request.urlopen(urllib.request.Request('https://www.mahjmatchmaker.com' + t['page'], headers={'User-Agent': 'Mozilla/5.0'}), timeout=20).read().decode('utf8', 'ignore')
+                if re.search(rf"\b{t['temp_pct']}% off", h): bad.append(f"{b}: {t['page']} still shows {t['temp_pct']}% off (ended {until})")
+            except Exception as e: warn.append(f"{b}: page fetch failed {e}")
+    elif (until - today).days <= 2: warn.append(f"{b}: {t['temp_pct']}% ends {until}; revert to {t['back_to']}% the next morning")
+for w in warn: print('WARN', w)
+for x in bad: print('FAIL', x)
+print('FAIL' if bad else 'PASS', f'temporary rates: {len(bad)} overdue')
+sys.exit(1 if bad else 0)
