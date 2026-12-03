@@ -182,7 +182,7 @@ def save_line(brand):
 CAP = 2   # Tiffany Nov 11 10:17am: big-inventory brands (Let's Be Besties: 175 new mats) can't dominate; 2 per brand per section, then "See all"
 bslug = lambda b: re.sub(r'[^a-z0-9]+', '-', clean(b).lower()).strip('-')
 def card(group, cap=CAP, label=''):
-    rank = sorted(group, key=(lambda x: (x.get('date') or '9999', RANK(x))) if label == 'Coming soon' else RANK)   # Nov 11 10:29am news rank inside a brand
+    rank = sorted(group, key=(lambda x: (x.get('date') or '9999', RANK(x))) if label == 'Coming soon' else (lambda x: (RESTOCK(x), RANK(x))))   # Nov 11 10:29am news rank inside a brand; Dec 3: new always before restock
     shown = rank[:cap] if cap else rank
     parts = [line(x) for x in shown]; img = next((i for i, _ in parts if i), None)
     pic = f'<img class="bw-img" src="{e(img)}" alt="" loading="lazy">' if img else ''
@@ -248,7 +248,12 @@ def _istoday(x):
     return (x.get('ends') or '')[:10] == TODAY or (((x.get('date') or '')[:10] == TODAY) and re.search(r'tonight|today only|ends today', (x.get('time') or '') + ' ' + x['what'], re.I))
 TDY = [x for x in d['this_week'] + d['coming_soon'] + d['just_dropped'] + d['sales'] if _istoday(x) and (x.get('_sec') != 'sales' or x.get('bf') or x.get('approved') is True)]
 launch = [x for x in launch if (x.get('date') or '')[:10] > TODAY]
+_cut3 = (datetime.datetime.strptime(TODAY, '%Y-%m-%d') - datetime.timedelta(days=3)).strftime('%Y-%m-%d')
+NEW3 = lambda x: not RESTOCK(x) and (x.get('new') or re.search(r'\bnew\b', x['what'], re.I)) and (x.get('found') or x.get('date') or '')[:10] >= _cut3 and not TEASER.search(x['what'].split(';')[0]) and x.get('_sec') != 'sales'
 sec = [('Today', uniq(P(sorted(TDY, key=lambda x: (BIG(x), 0 if x.get('_sec') != 'sales' else 1, x.get('time') or ''))))),
+       # NEW FOR 3 DAYS (Tiffany Dec 3 2:11pm: OMM's 5 new mats sat under "+3 more" while a Virora restock led): every NEW product
+       # (not a restock) found in the last 3 days stays near the top, every one shown (no cap), newest first.
+       ('New this week', uniq(P(sorted([x for x in d['just_dropped'] + d['this_week'] if NEW3(x)], key=lambda x: x.get('found') or x.get('date') or '', reverse=True)))),
        ('Black Friday + Cyber Monday deals still on', uniq(P(BF))),
        ('Big sale', uniq(P(newest([x for x in SALE if x.get('big')])))),
        ('Coming this week', uniq(P(sorted(launch, key=lambda x: (BIG(x), x.get('date') or '', x.get('time') or ''))))),
@@ -257,7 +262,8 @@ sec = [('Today', uniq(P(sorted(TDY, key=lambda x: (BIG(x), 0 if x.get('_sec') !=
        ('Coming soon', uniq(P(newest([x for x in d['coming_soon'] if not x.get('bf') and not ((x.get('date') or '9999') < TODAY and print('BRAND WATCH: past-dated Coming soon item skipped (move it to Just dropped): ' + x['brand'] + ' | ' + x['what'][:60], file=sys.stderr) is None)]))))]
 _pend = [x['brand'] for x in d['sales'] if x.get('partner') and not x.get('hidden') and not x.get('bf') and x.get('approved') is None]
 if _pend: print('BRAND WATCH: sales waiting on her yes (hidden until then): ' + ', '.join(_pend), file=sys.stderr)
-body = ''.join(f'<section class="bw-sec"><h2>{t}</h2><div class="bw-grid">{"".join(card(g, label=t) for g in grouped(L))}</div></section>' for t, L in sec if L)
+UNCAPPED = ('Today', 'New this week')   # Dec 3: never bury a new launch under "+N more" in the top sections
+body = ''.join(f'<section class="bw-sec"><h2>{t}</h2><div class="bw-grid">{"".join(card(g, cap=(0 if t in UNCAPPED else CAP), label=t) for g in grouped(L))}</div></section>' for t, L in sec if L)
 # One page per brand (Tiffany Nov 11 10:17am): every brand's full list lives on its own page; the main page feeds from them.
 # In the preview these are #<brand> views of the same file; on the website they become /brand-watch/<brand> pages.
 _allb = {}
@@ -324,7 +330,7 @@ _main = body[body.index('<div id="bw-main">') + len('<div id="bw-main">'):]
 _secs = re.findall(r'<section class="bw-sec">.*?</section>', body, re.S)
 _rest = body[body.index(_secs[-1]) + len(_secs[-1]):] if _secs else ''
 _chips = []; _out = []
-_order = ['Today', 'Black Friday + Cyber Monday deals still on', 'Big sale', 'Just dropped', 'Coming this week', 'Sale', 'Sales', 'This week', 'Coming soon']   # Nov 30: Today first (her calendar idea), then deals, just dropped, this week, sales, coming soon   # Tiffany Nov 11 10:04am order (launches, just dropped, sales, coming soon); Black Friday on top
+_order = ['Today', 'New this week', 'Black Friday + Cyber Monday deals still on', 'Big sale', 'Just dropped', 'Coming this week', 'Sale', 'Sales', 'This week', 'Coming soon']   # Nov 30: Today first (her calendar idea), then deals, just dropped, this week, sales, coming soon   # Tiffany Nov 11 10:04am order (launches, just dropped, sales, coming soon); Black Friday on top
 def _h2(x): return html.unescape(re.search(r'<h2[^>]*>(.*?)</h2>', x, re.S).group(1))
 for x in sorted(_secs, key=lambda x: _order.index(_h2(x)) if _h2(x) in _order else 99):
     name = _h2(x); sid = _sid.get(name) or re.sub(r'[^a-z0-9]+', '-', name.lower()).strip('-')
