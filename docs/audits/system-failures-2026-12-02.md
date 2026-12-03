@@ -22,3 +22,7 @@
 ## 7:25pm fym-v125-5/index.html kept changing in the working tree
 - Why: the combined gate dirs (/tmp/g1255 -> g1256 -> g1257, made with cp -a) held index.html as a SYMLINK to fym-v125-5/index.html; copying each new build's index.html into the gate dir wrote through the link into the 1.25.5 build. Live was never affected (1.25.5 is pinned to a commit; the change was never committed) and each gate did read the new build.
 - Fix: builder/make_gate_dir.sh builds the gate dir with a real index.html (rm first, refuses if it is still a link). Use it for every FYM gate run.
+
+## 8:50pm Dated stock lines on code pages; Lucky Daughters re-added
+- Miss 1: Britt Mills (and 10 other) code pages carried hand-typed dated / stock-status lines ("arriving mid-November", "coming soon", "(pre-order)"). Why: page templates allowed news lines and nothing checked them. Fix: scripts/checks/evergreen_check.py (FAILs those patterns on every live code page); pages queued for Thu Dec 3; to be wired into the publish step.
+- Miss 2: Lucky Daughters put on the HQ apply list though their Oct 7 email said no program (ANSWERS Nov 8; link-routes route 'none'). Why: followed an old OVERDUE line without checking ANSWERS/link-routes. Fix: removed the same turn; rule: before adding any brand to hq/applyList, read link-routes.json + grep ANSWERS for the brand.
