@@ -48,3 +48,8 @@
 - MECHANICAL FIX (to build, OVERDUE): scripts/checks/payout_tracker_check.py on the front door: FAIL when docs/payouts/payments.csv has no row newer than 8 days while money docs show sales, and print the three sources that need no PayPal sign-in (tiffanybrie@ PayPal emails, Marketplace statuses, GoAffPro history).
 - 7:40am BUILT: scripts/checks/payout_tracker_check.py (FAIL when no payout logged in 8 days, balances not re-read in 8 days, or a brand is 7+ days past its expected date and not marked) and wired into scripts/hooks/front_door.py. PASS today.
 - HQ phone, read 7:38am: session with the bottom tab bar (11:44Z, iPhone, w 402): 8 touches on the bar, 7 taps, 7 tab switches (the 8th touch was a scroll). Taps now land. The "stalls" counter (40, max 3.6s) is NOT a freeze: no redraw took over 47 ms; iOS pauses page timers while she scrolls. Stall counter to be replaced by a long-task measure.
+
+## Brand email sent through the Gmail connector (9:11am, Miss Mahjong)
+- MISS: her standing preference is Gmail web only; Chrome was down and Claude used the connector instead of waiting.
+- WHY: the preference lived in memory as a preference, not as a hard rule with the "Chrome down = wait" case spelled out; the connector's includeSignature option looked equivalent.
+- FIX: CLAUDE.md rule "BRAND EMAILS GO OUT FROM GMAIL WEB ONLY" (Chrome down = draft + OVERDUE + tell her). Result this time: signature was intact (read back from Sent).
