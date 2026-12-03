@@ -37,7 +37,7 @@ if KEY != 'papaya-spritz':
     _w = _p['swipe']
     P = dict(name=_p['name'], brand=_p['brand'], photo=_w.get('photo', _c['tile']), active=_p['launch_line'].split(' · ')[0],
              looking=_w['looking'], pills=_w['pills'], love=_w['love'], prompt_q=_w['prompt_q'], prompt_a=_w['prompt_a'],
-             basics=[], matches=_p['matches'], boxes=_w.get('boxes'), personality=_w.get('personality'))
+             basics=[], matches=_p['matches'], boxes=_w.get('boxes'), personality=_w.get('personality'), whose=_p.get('whose'))
     OUT = f'{R}/assets/colorcards/{KEY}/00-{KEY}-mahjong-tiles-profile-d-story.jpg'
 
 def svg(path, color, size, stroke=6, fill='none'):
@@ -121,7 +121,7 @@ html,body{{width:1080px;height:1920px;overflow:hidden;background:var(--cream);co
  </div>
 </div>
 <div class="btns">{buttons(130, 58, 62)}</div>
-<div class="foot">See all <b>{P['matches']}</b> of her matches · mahjmatchmaker.com</div>
+<div class="foot">See all <b>{P['matches']}</b> of {P.get('whose') or 'her'} matches · mahjmatchmaker.com</div>
 </div></body></html>"""
 
 async def main():
