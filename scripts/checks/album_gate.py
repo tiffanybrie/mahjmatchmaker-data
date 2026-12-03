@@ -245,6 +245,24 @@ def golive(s):
     for e in (record(s) or {}).get('bringins', []):
         m = BI.missing(e)
         if m: bad.append(f"[10b] bring-in {e.get('mat')} ({e.get('brand')}, route {e.get('route')}) still needs: " + ', '.join(m))
+    # [10e] Tiffany Dec 3 11:46am (Beaumont went live with the retired colour-wheel graphic and no profile cards:
+    # "we're no longer supposed to use the where her colors sit on the color wheel... those profile cards are
+    # supposed to be run through me for approval"). The page block must carry NO colour wheel, and the album's
+    # profile text must be approved by her (config/profiles/<set>.json "approved_by_tiffany") before go-live.
+    import glob as _g
+    for f in _g.glob(R + f'site/livepatch/{s}-album-*/*codeblock*.html'):
+        h = open(f, encoding='utf-8').read()
+        if 'mm3-wheel' in h or 'color-wheel' in h or 'colors on the wheel' in h:
+            bad.append(f"[10e] page block {f.split('site/livepatch/')[-1]} still has the colour wheel (retired): replace it with the profile cards")
+    pf = R + f'config/profiles/{s}.json'
+    if not os.path.exists(pf):
+        bad.append(f"[10e] no approved profile for {s}: her profile-text approval comes BEFORE go-live (draft: config/profiles/{s}-text-draft.json; ask her on every message until answered)")
+    else:
+        try:
+            if not json.load(open(pf, encoding='utf-8')).get('approved_by_tiffany') and s not in ('deco-indigo','deco-lagoon','deco-mulberry','sadie-jane','juniper','papaya-spritz'):
+                bad.append(f"[10e] config/profiles/{s}.json has no approved_by_tiffany: profile text goes through her first")
+        except Exception as e:
+            bad.append(f"[10e] config/profiles/{s}.json unreadable: {e}")
     return bad
 
 
