@@ -1,9 +1,8 @@
-# Mahj Watch: what's new across brands (last 10 days, run Dec 03 18:28 UTC)
+# Mahj Watch: what's new across brands (last 10 days, run Dec 03 23:25 UTC)
 
 Instagram (partner first). Store-watcher lines: docs/status/partner-launches.md.
 
 ## Drop Date
-- **Mah Jongg Maven** [partner] · 2026-11-23 · dates: December 1st · 🎄🎁 20K FOLLOWERS = 12 DAYS OF CHRISTMAS GIVEAWAYS! ✨🀄❤️ As a HUGE thank you for helping us reach 20,000 followers, we're celebrating with 12 DAYS OF CHRISTMAS G · https://www.instagram.com/reel/DgGTE4sMgXu/
 - **Oh My Mahjong** [partner] · 2026-11-24 · dates: tomorrow · Let's talk pink. Sadie Jane compares to pink tile sets. Sadie Jane launches tomorrow at 10 AM CST. · https://www.instagram.com/reel/DgH5_EMSXwo/
 - **Oh My Mahjong** [partner] · 2026-11-24 · dates: tomorrow · Let's talk pink. A closer look at how Sadie Jane compares to some of our favorite pink tile sets. Sadie Jane launches tomorrow at 10 AM CST. · https://www.instagram.com/reel/DgH5_EMSXwo/
 - **Oh My Mahjong** [partner] · 2026-11-24 · dates: tomorrow · Sadie Jane launches tomorrow at 10 AM CST. · https://www.instagram.com/reel/DgH5_EMSXwo/
@@ -21,20 +20,10 @@ Instagram (partner first). Store-watcher lines: docs/status/partner-launches.md.
 - **Virora Mahjong** [partner] · 2026-12-02 · “Just one more game.” And before we knew it, the sun was setting.  We wanted to bring our new orchard-inspired Mahjong set to afternoons just like these. Coral- · https://www.instagram.com/reel/DgbkwT1iStF/
 - **Mah Jongg Maven** [partner] · 2026-12-02 · ❋ 12 Days of Christmas Day 2 ❋🎄🎁✨☃️🎄🧣  For the 2nd Day of Christmas, Mah Jongg Maven Gave to Me... The NEW Magenta Sparkle Two Layer Tile Set! ✨  To Enter This  · https://www.instagram.com/p/Dga2mFYsaqS/
 - **Virora Mahjong** [partner] · 2026-12-02 · Pomelia orchard-inspired set, coral-red backs, two blues. Coming Soon. · https://www.instagram.com/reel/DgbkwT1iStF/
-- **Mahj Tile Haus** [non-partner] · 2026-11-23 · dates: tomorrow · Coral & Coast and Rosemary Beach Holiday Supplement Tiles plus return of Aqua Pearl tile. Launching tomorrow at 12 PM CST! · https://www.instagram.com/reel/DgGR4R0JqQ2/
-- **Mahj Tile Haus** [non-partner] · 2026-11-23 · dates: tomorrow · A little nostalgia. A little holiday magic. ✨  Inspired by the beauty of cherished traditions and the joy of gathering, our Coral & Coast and Rosemary Beach® Ho · https://www.instagram.com/reel/DgGR4R0JqQ2/
-- **Mahj Tile Haus** [non-partner] · 2026-11-23 · dates: tomorrow · A little nostalgia. A little holiday magic. ✨  Inspired by the beauty of cherished traditions and the joy of gathering, our Coral & Coast and Rosemary Beach® Ho · https://www.instagram.com/reel/DgGR4R0JqQ2/
-- **Mahj Tile Haus** [non-partner] · 2026-11-23 · dates: tomorrow · A little nostalgia. A little holiday magic. ✨  Inspired by the beauty of cherished traditions and the joy of gathering, our Coral & Coast and Rosemary Beach® Ho · https://www.instagram.com/reel/DgGR4R0JqQ2/
-- **Mahj Tile Haus** [non-partner] · 2026-11-23 · dates: tomorrow · A little nostalgia. A little holiday magic. ✨  Inspired by the beauty of cherished traditions and the joy of gathering, our Coral & Coast and Rosemary Beach® Ho · https://www.instagram.com/reel/DgGR4R0JqQ2/
 - **LoveShackFancy** [non-partner] · 2026-12-01 · dates: tomorrow · IT’S TIME TO PLAN YOUR BUY💗 Get your wishlists ready & set your alarms… Our new Resort Collection drops tomorrow at 8AM EST👀💗✨ · https://www.instagram.com/p/DganN47lp4O/
 - **LoveShackFancy** [non-partner] · 2026-12-01 · On set: new collection launching 12.02.26 👀✨ · https://www.instagram.com/p/DgYpwtLFrV7/
 
 ## Launch
-- **My Fair Mahjong** [partner] · 2026-11-23 · For the friendships made and the memories shared. Introducing our NEW Keepsake Collection! Individually designed Keepsake Tiles in five colors: Optic White, For · https://www.instagram.com/reel/DgGMEppy1z-/
-- **My Fair Mahjong** [partner] · 2026-11-23 · Introducing our NEW Keepsake Collection. Shop the NEW Keepsake Collection now! · https://www.instagram.com/reel/DgGMEppy1z-/
-- **My Fair Mahjong** [partner] · 2026-11-23 · For the friendships made and the memories shared🩷 Introducing our NEW Keepsake Collection!    Celebrate your favorite mahjong people, sayings and memories with  · https://www.instagram.com/reel/DgGMEppy1z-/
-- **My Fair Mahjong** [partner] · 2026-11-23 · For the friendships made and the memories shared🩷 Introducing our NEW Keepsake Collection!    Celebrate your favorite mahjong people, sayings and memories with  · https://www.instagram.com/reel/DgGMEppy1z-/
-- **My Fair Mahjong** [partner] · 2026-11-23 · For the friendships made and the memories shared🩷 Introducing our NEW Keepsake Collection!    Celebrate your favorite mahjong people, sayings and memories with  · https://www.instagram.com/reel/DgGMEppy1z-/
 - **Oh My Mahjong** [partner] · 2026-11-24 · PLAY MAHJONG BY OMM IS LIVE IN THE APP STORE! · https://www.instagram.com/reel/DgIhEUVDWVr/
 - **Oh My Mahjong** [partner] · 2026-11-24 · PLAY MAHJONG BY OMM IS LIVE IN THE APP STORE! · https://www.instagram.com/reel/DgIhEUVDWVr/
 - **Oh My Mahjong** [partner] · 2026-11-24 · PLAY MAHJONG BY OMM IS LIVE IN THE APP STORE! · https://www.instagram.com/reel/DgIhEUVDWVr/
@@ -83,11 +72,6 @@ Instagram (partner first). Store-watcher lines: docs/status/partner-launches.md.
 - **Mahj Tile Haus** [non-partner] · 2026-12-02 · You asked, they're here! A little holiday magic meets coastal charm with our Coral & Coast Holiday Supplement tiles, featuring the beloved Aqua Pearl tile back. · https://www.instagram.com/reel/DgbSrywRSBw/
 
 ## Restock
-- **Bam Bird Boutique** [partner] · 2026-11-23 · More in your cart, less at checkout! Enjoy FREE SHIPPING on orders over $300 from Thanksgiving through Cyber Monday. With plenty of tiles in stock, including ou · https://www.instagram.com/p/DgGNxJXg-rp/
-- **Bam Bird Boutique** [partner] · 2026-11-23 · FREE SHIPPING on orders over $300 from Thanksgiving through Cyber Monday. Newly restocked Classic Tortoise. · https://www.instagram.com/p/DgGNxJXg-rp/
-- **Bam Bird Boutique** [partner] · 2026-11-23 · FREE SHIPPING over $300 from Thanksgiving through Cyber Monday. Newly restocked Classic Tortoise. · https://www.instagram.com/p/DgGNxJXg-rp/
-- **Bam Bird Boutique** [partner] · 2026-11-23 · More in your cart, less at checkout! Enjoy FREE SHIPPING on orders over $300 from Thanksgiving through Cyber Monday.   With plenty of tiles in stock, including  · https://www.instagram.com/p/DgGNxJXg-rp/
-- **Bam Bird Boutique** [partner] · 2026-11-23 · More in your cart, less at checkout! Enjoy FREE SHIPPING on orders over $300 from Thanksgiving through Cyber Monday.   With plenty of tiles in stock, including  · https://www.instagram.com/p/DgGNxJXg-rp/
 - **Mahj Squad** [partner] · 2026-11-26 · Transparent lucite racks just had a small restock! Get these crystal clear beauties before they're gone again! #mahjong #mahjongtable #mahjongstyle #mahjongrack · https://www.instagram.com/reel/DgL-J5Bhj30/
 - **Mahj Squad** [partner] · 2026-11-26 · Transparent lucite racks just had a small restock! Get these crystal clear beauties before they’re gone again!  . . . #mahjong #mahjongtable #mahjongstyle #mahj · https://www.instagram.com/reel/DgL-J5Bhj30/
 - **Tigre de Tartán** [partner] (image-only brand: never type its name) · 2026-12-02 · We are quietly putting out mahjpit.co ‘s Merry Merry tiles on the site 🤫 . If you’re on the hunt- visit tigredetartan.com and try your luck at our periodic rest · https://www.instagram.com/reel/DgdL-cIuXXF/
@@ -111,7 +95,6 @@ Instagram (partner first). Store-watcher lines: docs/status/partner-launches.md.
 - **Anders Ruff** [partner] · 2026-12-02 · Something Blue pre-order, comment BLUE · https://www.instagram.com/reel/Dgc8l-8R0gi/
 
 ## Sale
-- **Rebecca Illustrated** [partner] · 2026-11-23 · The frost is melting… and the deals are HOT! 💗 Our BIGGEST SALE OF THE YEAR is almost here, and trust us, we never do this!   Plus, shop, sip & snack with Hampt · https://www.instagram.com/p/DgGhAX2DWNf/
 - **Peace Love Mahjong** [partner] · 2026-11-24 · dates: 11/24, 11/29 · Black Friday BUY MORE SAVE MORE live 11/24 6AM CST: $150+ 10%, $300+ 15%, $500+ 20%+free ship, $750+ 25%+free ship. No code. Sale runs 11/24-11/29. · https://www.instagram.com/reel/DgGosTVTnA6/
 - **Peace Love Mahjong** [partner] · 2026-11-24 · Buy More Save More sale LIVE, free shipping first time · https://www.instagram.com/p/DgIsm0_zoam/
 - **Virora Mahjong** [partner] · 2026-11-24 · dates: Nov 24, Nov 25 · Florielle giveaway Nov 24-27; 20% off Florielle from Nov 25 5PM PST · https://www.instagram.com/p/DgIcQUrITBn/
@@ -322,5 +305,6 @@ Instagram (partner first). Store-watcher lines: docs/status/partner-launches.md.
 - **Peace Love Mahjong** [partner] · 2026-12-01 · dates: December 1, December 5 · 🎄🍪 THE SWEETEST GIVEAWAY OF THE SEASON! 🍪🎄  What’s better than Nutcracker mahjong tiles? Nutcracker mahjong tiles you can EAT! 😍  We’ve teamed up with our favor · https://www.instagram.com/p/DgbLu1HJXDs/
 - **Anders Ruff** [partner] · 2026-12-03 · Anders Ruff x Trista Sutter Something Blue tile detail carousel · https://www.instagram.com/p/DgfZsq4AVvT/
 - **Bam Bird Boutique** [partner] · 2026-12-03 · Crate & Barrel exclusive Classic Tortoise tile collab seen in store · https://www.instagram.com/reel/DgftBcJByoa/
+- **Bam Bird Boutique** [partner] · 2026-12-03 · Crate & Barrel exclusive Classic Tortoise collab seen in store · https://www.instagram.com/p/DgftBcJByoa/
 
-Store watcher items in window: 113
+Store watcher items in window: 116

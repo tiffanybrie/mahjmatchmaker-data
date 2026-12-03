@@ -107,6 +107,8 @@ def main():
         if h in EXCLUDE:
             continue
         ts = datetime.fromisoformat(p["ts"].replace("Z", "+00:00").replace("+0000", "+00:00"))
+        if ts.tzinfo is None:
+            ts = ts.replace(tzinfo=timezone.utc)  # naive raw timestamps (Dec 3 fix)
         brand = h2b.get(h) or np.get(h) or h
         # every handle in ig-handles.json is a partner unless listed in watch-major-nonpartners.json
         partner = h not in np
