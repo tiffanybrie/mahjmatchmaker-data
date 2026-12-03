@@ -29,7 +29,7 @@ def scan(p):
     return p, sorted(set(bad))
 with ThreadPoolExecutor(8) as ex: res = dict(ex.map(scan, pages))
 bad = {p: b for p, b in res.items() if b}
-json.dump({'pages': len(pages), 'bad': bad}, open(f'{ROOT}/docs/status/codepage-partner-links.json', 'w'), indent=1)
+if not sys.argv[1:]: json.dump({'pages': len(pages), 'bad': bad}, open(f'{ROOT}/docs/status/codepage-partner-links.json', 'w'), indent=1)
 for p, b in bad.items():
     print(p); [print('   ', u) for u in b]
 print(f"{'FAIL' if bad else 'PASS'}: {sum(map(len, bad.values()))} plain partner links on {len(bad)} of {len(pages)} pages")
