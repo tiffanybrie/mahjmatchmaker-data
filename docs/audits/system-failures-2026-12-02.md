@@ -18,3 +18,7 @@
 - Miss: partner_coverage listed 14 Spools mats missing; 17 of Spools' mat listings are Let's Be Besties products resold through Shopify Collective (vendor LBB, tag Shopify Collective). Only 4 Spools-vendor mats were really missing.
 - Why: the partner snapshot never stored vendor/tags, so coverage could not tell a resale from the brand's own product (the same thing let Noli June resales in on Oct 31).
 - Fix: partner_launch_watch.py slim() now stores vendor + collective; partner_coverage.py skips collective items and handles in config/collective-resales.json. The 4 real mats shipped in FYM 1.25.6.
+
+## 7:25pm fym-v125-5/index.html kept changing in the working tree
+- Why: the combined gate dirs (/tmp/g1255 -> g1256 -> g1257, made with cp -a) held index.html as a SYMLINK to fym-v125-5/index.html; copying each new build's index.html into the gate dir wrote through the link into the 1.25.5 build. Live was never affected (1.25.5 is pinned to a commit; the change was never committed) and each gate did read the new build.
+- Fix: builder/make_gate_dir.sh builds the gate dir with a real index.html (rm first, refuses if it is still a link). Use it for every FYM gate run.
