@@ -12,7 +12,7 @@ Reads every *-discount-code page in the live sitemap and FAILS a page when any o
 Usage: code_page_standard_check.py [--json out.json]   exit 1 if any page fails."""
 import re, sys, json, html, urllib.request, datetime
 UA={"User-Agent":"Mozilla/5.0 (Macintosh) Chrome/131"}
-NO_VISIBLE_CODE=("tigre-de-tartan",)
+NO_VISIBLE_CODE=()   # TdT shows the code as text from Dec 3 2026 (Tiffany 5:57am)
 SKIP=("mahjong-discount-codes",)          # the hub has its own check
 MON="January February March April May June July August September October November December".split()
 def get(u): return urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=30).read().decode("utf8","ignore")
