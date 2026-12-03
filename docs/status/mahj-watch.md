@@ -1,4 +1,4 @@
-# Mahj Watch: what's new across brands (last 10 days, run Dec 02 23:27 UTC)
+# Mahj Watch: what's new across brands (last 10 days, run Dec 03 14:27 UTC)
 
 Instagram (partner first). Store-watcher lines: docs/status/partner-launches.md.
 
@@ -71,7 +71,6 @@ Instagram (partner first). Store-watcher lines: docs/status/partner-launches.md.
 - **Mahj Mood** [partner] · 2026-12-02 · Mahj Mood NEW Transparent Acrylic Racks are LIVE! A perfect way to show off your favorite mat, but also giving a pop of color!   Comment RACKS for link 💕  #mahj · https://www.instagram.com/reel/DgcqVKvxDD_/
 - **Betty June & Jeannette** [partner] · 2026-12-02 · ICYMI, our website is live and we are swooning over some of our newest designs! 🀄️✨  From festive seasonal favorites to chic florals and bold prints that bring  · https://www.instagram.com/reel/DgbfwvHRtDd/
 - **LoveShackFancy** [non-partner] · 2026-11-23 · Snow cute❄️🎀 BOGNER FIRE + ICE x LoveShackFancy is LIVE!!🎿💖✨ · https://www.instagram.com/p/DgF_FQKFhdO/
-- **LoveShackFancy** [non-partner] · 2026-11-23 · First chair, best dressed❄️🎿🎀 BOGNER FIRE + ICE x LoveShackFancy is officially here with the prettiest ski looks for your best-dressed winter yet💖 · https://www.instagram.com/p/DgFcFUAlskd/
 - **Mahj Tile Haus** [non-partner] · 2026-11-24 · Introducing Mahj Tile Haus x Rosemary Beach. The Rosemary Beach Collection is now available. · https://www.instagram.com/reel/DgIjFt0R_TC/
 - **Mahj Tile Haus** [non-partner] · 2026-11-24 · Introducing Mahj Tile Haus × Rosemary Beach®, a collection inspired by a town unlike any other.  From its enchanting, tree-lined boardwalks and iconic architect · https://www.instagram.com/reel/DgIjFt0R_TC/
 - **Mahj Tile Haus** [non-partner] · 2026-11-24 · Introducing Mahj Tile Haus × Rosemary Beach®, a collection inspired by a town unlike any other.  From its enchanting, tree-lined boardwalks and iconic architect · https://www.instagram.com/reel/DgIjFt0R_TC/
@@ -108,23 +107,15 @@ Instagram (partner first). Store-watcher lines: docs/status/partner-launches.md.
 - **Anders Ruff** [partner] · 2026-12-02 · Something Blue (Trista Sutter) pre-order, comment BLUE. · https://www.instagram.com/reel/Dgc8l-8R0gi/
 
 ## Sale
-- **Oh My Mahjong** [partner] · 2026-11-23 · Make your mahj list, check it twice. 🎁 Our Black Friday sale starts Wednesday at 10 AM CT until Monday at 11:59PM CT!  ✨ Spend $250 and get 15% off ✨ Spend $500 · https://www.instagram.com/reel/DgFVJZEy4ZY/
-- **Bam Bird Boutique** [partner] · 2026-11-23 · Shop smarter, not harder, and get your favorites before the sale ends! 🎁   It’s your last chance to save 15% on holiday accessories and game essentials. Our Bla · https://www.instagram.com/p/DgEXX0UEaXZ/
-- **Noli June** [partner] · 2026-11-23 · Girl to girl, pull up a chair 🀄💕 Every table needs someone who says “come sit, I’ll show you.”  Tag the friend who taught you to play 🤍  Mat: Harriet Got Lost i · https://www.instagram.com/reel/DgEN8BgtRaq/
-- **Oh My Mahjong** [partner] · 2026-11-23 · dates: November 30th · Make your mahj list, check it twice. Our Black Friday sale starts Wednesday at 10 AM CT until Monday, November 30th at 11:59PM CT! Spend $250 get 15% off, $500  · https://www.instagram.com/reel/DgFVJZEy4ZY/
 - **Charleston Mahjong Club** [partner] · 2026-11-23 · IT'S OUR BIGGEST SALE OF THE YEAR! Use code BLACKFRIDAY at checkout. Country Club, Yacht Club & Cocktail Club Bundles extra special discounts. Black Friday thro · https://www.instagram.com/p/DgFzXhXREUY/
 - **Bird & Bamboo** [partner] · 2026-11-23 · dates: this Wednesday · We WILL be having a Black Friday sale this year, and it's a BIG one. All the details drop this Wednesday, so keep an eye on our page. · https://www.instagram.com/p/DgF_3Rsxfgh/
-- **Oh My Mahjong** [partner] · 2026-11-23 · dates: November 30th · Make your mahj list, check it twice. Our Black Friday sale starts Wednesday at 10 AM CT until Monday, November 30th at 11:59PM CT! Spend $250 get 15% off; $500  · https://www.instagram.com/reel/DgFVJZEy4ZY/
 - **Bird & Bamboo** [partner] · 2026-11-23 · dates: this Wednesday · Just so you know... We WILL be having a Black Friday sale this year, and it's a BIG one. All the details drop this Wednesday, so keep an eye on our page and tur · https://www.instagram.com/p/DgF_3Rsxfgh/
 - **Charleston Mahjong Club** [partner] · 2026-11-23 · IT'S OUR BIGGEST SALE OF THE YEAR! Use code BLACKFRIDAY at checkout, more you shop more you save. Country Club, Yacht Club & Cocktail Club Bundles EXTRA special · https://www.instagram.com/p/DgFzXhXREUY/
 - **Mac + Miller Mahjong** [partner] · 2026-11-23 · Thank you to our return customers for making our year Jolly and Bright! Check your emails for the link to purchase our Black Friday sales. If you're worried abo · https://www.instagram.com/p/DgFp0VyTY3U/
 - **The Royal Mahjong Society** [partner] · 2026-11-23 · In stock and ready to ship! Take advantage of our BFCM sale with code: ROYAL20 for 20% off! Which set is your favorite? · https://www.instagram.com/reel/DgF9m3zTezz/
 - **Noli June** [partner] · 2026-11-23 · dates: Nov 30 · Black Friday sale: save up to $376, now thru Nov 30. Comment FRIDAY for link. Sue Adores a Scallop Mahjong Table now taking orders. NOLIJUNE.COM. [hashtags trim · https://www.instagram.com/reel/DgFqhLJzASg/
-- **Noli June** [partner] · 2026-11-23 · Girl to girl, pull up a chair. Mat: Harriet Got Lost in the Corn Maze; Racks Moro; Tiles Jade Garden. Comment TUESDAY for 10% off next purchase. [trimmed] · https://www.instagram.com/reel/DgEN8BgtRaq/
-- **Oh My Mahjong** [partner] · 2026-11-23 · dates: Nov 30 · Black Friday sale starts Wednesday 10 AM CT until Mon Nov 30 11:59PM CT. $250 15%, $500 20%, $750 25%, free tote while supplies last. · https://www.instagram.com/reel/DgFVJZEy4ZY/
 - **Bird & Bamboo** [partner] · 2026-11-23 · dates: this Wednesday · We WILL be having a Black Friday sale, a BIG one. Details drop this Wednesday. · https://www.instagram.com/p/DgF_3Rsxfgh/
 - **Charleston Mahjong Club** [partner] · 2026-11-23 · Biggest sale of the year, code BLACKFRIDAY; Black Friday through Cyber Monday; Country Club, Yacht Club, Cocktail Club bundles extra discounts. · https://www.instagram.com/p/DgFzXhXREUY/
-- **Oh My Mahjong** [partner] · 2026-11-23 · dates: Nov 30 · Black Friday sale starts Wednesday 10 AM CT until Monday Nov 30 11:59PM CT. Spend $250 15% off, $500 20%, $750 25%, free tote while supplies last. · https://www.instagram.com/reel/DgFVJZEy4ZY/
 - **Bird & Bamboo** [partner] · 2026-11-23 · dates: this Wednesday · We WILL be having a Black Friday sale, a BIG one. All details drop this Wednesday. · https://www.instagram.com/p/DgF_3Rsxfgh/
 - **Charleston Mahjong Club** [partner] · 2026-11-23 · Biggest sale of the year. Use code BLACKFRIDAY. Black Friday through Cyber Monday. Country Club, Yacht Club, Cocktail Club bundles extra discounts. · https://www.instagram.com/p/DgFzXhXREUY/
 - **Bird & Bamboo** [partner] · 2026-11-23 · dates: this Wednesday · Just so you know… 👀🀄 We WILL be having a Black Friday sale this year, and it’s a BIG one. 🖤 All the details drop this Wednesday, so keep an eye on our page and  · https://www.instagram.com/p/DgF_3Rsxfgh/
@@ -132,8 +123,6 @@ Instagram (partner first). Store-watcher lines: docs/status/partner-launches.md.
 - **Mac + Miller Mahjong** [partner] · 2026-11-23 · Thank you to our return customers for making our year Jolly and Bright! Check your emails for the link to purchase our Black Friday sales. If you’re worried abo · https://www.instagram.com/p/DgFp0VyTY3U/
 - **The Royal Mahjong Society** [partner] · 2026-11-23 · In stock and ready to ship! Take advantage of our BFCM sale with code: ROYAL20 for 20% off! 👑 Which set is your favorite? · https://www.instagram.com/reel/DgF9m3zTezz/
 - **Noli June** [partner] · 2026-11-23 · dates: Nov 30 · Honestly shopping our Black Friday sale is basically wellness 🀄Grab the girls and save up to $376 🖤 Now thru Nov 30. Comment FRIDAY for the link 🔗  Table: Our S · https://www.instagram.com/reel/DgFqhLJzASg/
-- **Noli June** [partner] · 2026-11-23 · Girl to girl, pull up a chair 🀄💕 Every table needs someone who says “come sit, I’ll show you.” Tag the friend who taught you to play 🤍  Mat: Harriet Got Lost in · https://www.instagram.com/reel/DgEN8BgtRaq/
-- **Oh My Mahjong** [partner] · 2026-11-23 · dates: November 30th · Make your mahj list, check it twice. 🎁 Our Black Friday sale starts Wednesday at 10 AM CT until Monday, November 30th at 11:59PM CT!  ✨ Spend $250 and get 15% o · https://www.instagram.com/reel/DgFVJZEy4ZY/
 - **Bird & Bamboo** [partner] · 2026-11-23 · dates: this Wednesday · Just so you know… 👀🀄 We WILL be having a Black Friday sale this year, and it’s a BIG one. 🖤 All the details drop this Wednesday, so keep an eye on our page and  · https://www.instagram.com/p/DgF_3Rsxfgh/
 - **Charleston Mahjong Club** [partner] · 2026-11-23 · IT’S OUR BIGGEST SALE OF THE YEAR! 🖤✨  The more you shop, the more you save! 🛍️ Use code BLACKFRIDAY at checkout for savings that keep getting sweeter.  And tha · https://www.instagram.com/p/DgFzXhXREUY/
 - **Rebecca Illustrated** [partner] · 2026-11-23 · The frost is melting… and the deals are HOT! 💗 Our BIGGEST SALE OF THE YEAR is almost here, and trust us, we never do this!   Plus, shop, sip & snack with Hampt · https://www.instagram.com/p/DgGhAX2DWNf/
@@ -153,7 +142,6 @@ Instagram (partner first). Store-watcher lines: docs/status/partner-launches.md.
 - **Mac + Miller Mahjong** [partner] · 2026-11-23 · Thank you to our return customers for making our year Jolly and Bright! Check your emails for the link to purchase our Black Friday sales. If you're worried abo · https://www.instagram.com/p/DgFp0VyTY3U/
 - **The Royal Mahjong Society** [partner] · 2026-11-23 · In stock and ready to ship! Take advantage of our BFCM sale with code: ROYAL20 for 20% off! Which set is your favorite? · https://www.instagram.com/reel/DgF9m3zTezz/
 - **Noli June** [partner] · 2026-11-23 · dates: Nov 30 · Shopping our Black Friday sale is basically wellness. Save up to $376. Now thru Nov 30. Comment FRIDAY for the link. Table: Our Sue Adores a Scallop Mahjong Tab · https://www.instagram.com/reel/DgFqhLJzASg/
-- **Noli June** [partner] · 2026-11-23 · Girl to girl, pull up a chair. Tag the friend who taught you to play. Mat: Harriet Got Lost in the Corn Maze. Racks: Moro from haus_of_charleston. Tiles: Jade G · https://www.instagram.com/reel/DgEN8BgtRaq/
 - **Peace Love Mahjong** [partner] · 2026-11-24 · dates: 11/24, 11/29 · Black Friday BUY MORE SAVE MORE live 11/24 6AM CST: $150+ 10%, $300+ 15%, $500+ 20%+free ship, $750+ 25%+free ship. No code. Sale runs 11/24-11/29. · https://www.instagram.com/reel/DgGosTVTnA6/
 - **Peace Love Mahjong** [partner] · 2026-11-24 · Buy More Save More sale LIVE, free shipping first time · https://www.instagram.com/p/DgIsm0_zoam/
 - **Virora Mahjong** [partner] · 2026-11-24 · dates: Nov 24, Nov 25 · Florielle giveaway Nov 24-27; 20% off Florielle from Nov 25 5PM PST · https://www.instagram.com/p/DgIcQUrITBn/
@@ -327,11 +315,6 @@ Instagram (partner first). Store-watcher lines: docs/status/partner-launches.md.
 - **Noli June** [partner] · 2026-12-01 · My why 🤍  Comment TUESDAY and I’ll welcome you to the NOLI JUNE family with 10% off your first (or 10th mat).   So glad you’re here 🫶 . . . mahjong community, m · https://www.instagram.com/reel/DgaZXKnhOOB/
 - **Let's Be Besties** [partner] · 2026-12-02 · One more mat? We think YES! 💙 Last chance to save 20% on your favorites before the sale ends TONIGHT at midnight!   Use code ONEMOREMAT at checkout. Happy shopp · https://www.instagram.com/p/Dgc_aSVMaVF/
 - **Let's Mahj On** [partner] · 2026-12-02 · New tile sets; HOLIDAY20 20% off couple more days. · https://www.instagram.com/p/DgdIFGFlBTp/
-- **Bougie Mahjong** [non-partner] · 2026-11-23 · 🛍️ THE BLACK FRIDAY EDIT IS HERE.  She's been eyeing that mat. She's been thinking about that tile bag. She's been adding things to her cart and telling herself · https://www.instagram.com/p/DgE9fSBHcyg/
-- **Bougie Mahjong** [non-partner] · 2026-11-23 · 🛍️ THE BLACK FRIDAY EDIT IS HERE.  She's been eyeing that mat. She's been thinking about that tile bag. She's been adding things to her cart and telling herself · https://www.instagram.com/p/DgE9fSBHcyg/
-- **Bougie Mahjong** [non-partner] · 2026-11-23 · 🛍️ THE BLACK FRIDAY EDIT IS HERE.  She's been eyeing that mat. She's been thinking about that tile bag. She's been adding things to her cart and telling herself · https://www.instagram.com/p/DgE9fSBHcyg/
-- **Bougie Mahjong** [non-partner] · 2026-11-23 · 🛍️ THE BLACK FRIDAY EDIT IS HERE.  She's been eyeing that mat. She's been thinking about that tile bag. She's been adding things to her cart and telling herself · https://www.instagram.com/p/DgE9fSBHcyg/
-- **Bougie Mahjong** [non-partner] · 2026-11-23 · 🛍️ THE BLACK FRIDAY EDIT IS HERE.  She's been eyeing that mat. She's been thinking about that tile bag. She's been adding things to her cart and telling herself · https://www.instagram.com/p/DgE9fSBHcyg/
 - **LoveShackFancy** [non-partner] · 2026-11-25 · Black Friday SALE is here with up to 75% off all sale styles with an additional 25% off applied at checkout🤭 · https://www.instagram.com/reel/DgK7KQKishS/
 - **Piper Chase Studios** [non-partner] · 2026-11-26 · We’re celebrating Black Friday with a blowout sale—all of our mahjong mats are just $43 + FREE shipping now through Sunday. Grab one for your own table or for y · https://www.instagram.com/p/DgNH-N3xqvN/
 - **Piper Chase Studios** [non-partner] · 2026-11-26 · We’re celebrating Black Friday with a blowout sale—all of our mahjong mats are just $43 + FREE shipping now through Sunday. Grab one for your own table or for y · https://www.instagram.com/p/DgNH-N3xqvN/
@@ -359,4 +342,4 @@ Instagram (partner first). Store-watcher lines: docs/status/partner-launches.md.
 - **Peace Love Mahjong** [partner] · 2026-12-01 · dates: December 1, December 5 · 🎄🍪 THE SWEETEST GIVEAWAY OF THE SEASON! 🍪🎄  What’s better than Nutcracker mahjong tiles? Nutcracker mahjong tiles you can EAT! 😍  We’ve teamed up with our favor · https://www.instagram.com/p/DgbLu1HJXDs/
 - **LoveShackFancy** [non-partner] · 2026-11-23 · The best dressed on the slopes❄️🩷 BOGNER FIRE+ICE x LoveShackFancy is finally here🫶🏼 · https://www.instagram.com/reel/DgFrlcLiI4S/
 
-Store watcher items in window: 120
+Store watcher items in window: 115

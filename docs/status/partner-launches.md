@@ -1,22 +1,15 @@
-# Partner launches & restocks (2026-12-02 23:25 UTC)
+# Partner launches & restocks (2026-12-03 14:24 UTC)
 
-## Since last run: 16 to act on
-- **NEW** Oh My Mahjong · Envolée Mat in Tube (mat) · https://www.ohmymahjong.com/products/envolee-mat-in-tube
-- **NEW** Oh My Mahjong · Plume and Bloom Mat in Tube (mat) · https://www.ohmymahjong.com/products/plume-and-bloom-mat-in-tube
-- **NEW** Oh My Mahjong · Flor de Oro Mat in Tube (mat) · https://www.ohmymahjong.com/products/flor-de-oro-mat-in-tube
-- **NEW** Oh My Mahjong · Alys Mat in Tube (mat) · https://www.ohmymahjong.com/products/lily-mat-in-tube-copy
-- **NEW** Oh My Mahjong · Eloise Mat in Tube (mat) · https://www.ohmymahjong.com/products/eloise-mat-in-tube
-- **RESTOCK** Mahjong Studios · Mahjong Studios - Rack and Pusher Set of 4 (rack) · 20" Luxury Clear Scalloped · https://mahjongstudios.com/products/mahjong-studios-rack-and-pusher-set-of-4
-- **RESTOCK** Mahjong Studios · Mahjong Studios - Tile Sets (tiles) · Lunaflor Pink · https://mahjongstudios.com/products/mahjong-studios-tiles-only
-- **NEW** Miss Mahjong · Blackwatch Plaid Mahjong Playing Mat (mat) · https://missmahjong.com/products/blackwatch-plaid-mahjong-playing-mat
-- **NEW** Sunday Mahjong · Blue Rattan Premium Mahjong Mat (mat) · https://sundaymahjong.com/products/rattan-premium-mahjong-mat-blue
-- **RESTOCK** Sunday Mahjong · December 1994 Tile Set (tiles) · Default Title · https://sundaymahjong.com/products/december-1994-mahjong-tile-set
-- **RESTOCK** Sunday Mahjong · Vegan Leather Mahjong Mat (mat) · Forest / Mini · https://sundaymahjong.com/products/vegan-leather-mini-mahjong-mat
-- **RESTOCK** Sunday Mahjong · Retro Plaid Premium Mahjong Mat (mat) · Regular · https://sundaymahjong.com/products/retro-plaid
-- **RESTOCK** Sunday Mahjong · Green Rattan Premium Mahjong Mat (mat) · Default Title · https://sundaymahjong.com/products/rattan-premium-mahjong-mat
-- **NEW** Let's Be Besties · Jade Dynasty Mahjong Mat (mat) · https://letsbebesties.com/products/jade-dynasty-mahjong-mat
-- **RESTOCK** Mahjong by SI · Mahjong by SI™ Tied with a Bow Mahjong Mat (mat) · Neoprene — 31" x 31" · https://www.mahjongbysi.com/products/tied-with-a-bow-mahjong-mat
-- **RESTOCK** Mahjong by SI · Mahjong by SI™ Flutter Weather Pink Mahjong Mat (mat) · Neoprene — 31" x 31" · https://www.mahjongbysi.com/products/flutter-weather-pink-mahjong-mat
+## Since last run: 9 to act on
+- **RESTOCK** Mahjong Studios · 20" Red Luxury Acrylic Scalloped Mahjong Rack & Pusher (rack) · Default Title · https://mahjongstudios.com/products/20-red-luxury-acrylic-scalloped-mahjong-rack-pusher
+- **RESTOCK** Mahjong Studios · Mahjong Rack and Pusher Set of 4 - Solid Colors Pink Yellow Green Purple (rack) · Red · https://mahjongstudios.com/products/mahjong-rack-and-pusher-set-of-4-solid-colors-pink-yellow-green-purple
+- **RESTOCK** Mahjong Studios · All In One - Mahjong Tile Set + Bag - American Mahjong Set 152 Tiles (tiles) · Burgundy / Green · https://mahjongstudios.com/products/all-in-one-mahjong-tile-set-american-mahjong-set
+- **RESTOCK** Virora Mahjong · Hollivia Mahjong Mat (mat) · Default Title · https://www.viroramahjong.com/products/hollivia
+- **NEW** Let's Be Besties · The Fuchsia Affair Mahjong Mat (mat) · https://letsbebesties.com/products/the-fuchsia-affair-mahjong-mat
+- **RESTOCK** Mahj Pit · Merry Merry Holiday Travel Tiles  - Limited Edition (travel tiles) · Default Title · https://mahjpit.co/products/merry-merry-holiday-tiles-limited-edition
+- **RESTOCK** Mahj Pit · Commuter Skinny Tiles: Midnights (tiles) · Default Title · https://mahjpit.co/products/the-commuter-skinny-tiles-only
+- **NEW** Splash of Color · Whimsical Valentine Sky Rockets In Flight Mahjong Mat Sleek Surface (mat) · https://splashofcolorco.com/products/whimsical-valentine-sky-rockets-in-flight-mahjong-mat-sleek-surface
+- **NEW** Splash of Color · Jungle Love Traditional 4 Layer American Mahjong Tiles Set And Carry Case (tiles) · https://splashofcolorco.com/products/jungle-love-traditional-4-layer-american-mahjong-tiles-set-and-carry-case
 
 ## Created/published in the last 7 days (tiles, mats, racks)
 - 2026-12-02 · Oh My Mahjong · Envolée Mat in Tube (mat) · available · https://www.ohmymahjong.com/products/envolee-mat-in-tube
@@ -31,6 +24,7 @@
 - 2026-12-02 · Miss Mahjong · Blackwatch Plaid Mahjong Playing Mat (mat) · available · https://missmahjong.com/products/blackwatch-plaid-mahjong-playing-mat
 - 2026-12-02 · Sunday Mahjong · Blue Rattan Premium Mahjong Mat (mat) · available · https://sundaymahjong.com/products/rattan-premium-mahjong-mat-blue
 - 2026-12-02 · Let's Be Besties · Jade Dynasty Mahjong Mat (mat) · available · https://letsbebesties.com/products/jade-dynasty-mahjong-mat
+- 2026-12-02 · Splash of Color · Whimsical Valentine Sky Rockets In Flight Mahjong Mat Sleek Surface (mat) · available · https://splashofcolorco.com/products/whimsical-valentine-sky-rockets-in-flight-mahjong-mat-sleek-surface
 - 2026-12-02 · Splash of Color · Modern Bauhaus Scandi Designed Extended Mahjong Rack Set of 4  Scalloped Magnetic Tile Pusher (rack) · available · https://splashofcolorco.com/products/modern-bauhaus-scandi-designed-extended-mahjong-rack-set-of-4-scalloped-magnetic-tile-pusher
 - 2026-12-02 · Splash of Color · Modcentric Bauhaus Mahjong Mat  Smooth (mat) · available · https://splashofcolorco.com/products/modcentric-bauhaus-mahjong-mat-smooth
 - 2026-12-02 · Splash of Color · Scandinavian Bauhaus Modern Folk Engraved American Mahjong Tiles  4Layer (tiles) · available · https://splashofcolorco.com/products/scandinavian-bauhaus-modern-folk-engraved-american-mahjong-tiles-4layer
@@ -133,12 +127,6 @@
 - 2026-11-26 · Mahjong by SI · Mahjong by SI™ Odette Mahjong Mat (mat) · available · https://www.mahjongbysi.com/products/odette-mahjong-mat
 - 2026-11-26 · Mahjong by SI · Mahjong by SI™ Delphine Mahjong Mat (mat) · available · https://www.mahjongbysi.com/products/delphine-mahjong-mat
 - 2026-11-26 · Mahjong by SI · Mahjong by SI™ Sylvie Mahjong Mat (mat) · available · https://www.mahjongbysi.com/products/sylvie-mahjong-mat
-- 2026-11-25 · Anders Ruff · The Rack Caddy - Regatta Navy (rack) · available · PREORDER/COMING SOON · https://shop.andersruff.com/products/the-rack-caddy-regatta-navy
-- 2026-11-25 · Anders Ruff · The Rack Caddy - Seaglass (rack) · available · PREORDER/COMING SOON · https://shop.andersruff.com/products/the-rack-caddy-seaglass
-- 2026-11-25 · Anders Ruff · The Rack Caddy - Champagne Toast (rack) · available · PREORDER/COMING SOON · https://shop.andersruff.com/products/the-rack-caddy-champagne-toast
-- 2026-11-25 · Anders Ruff · The Rack Caddy - Tuxedo Black (rack) · available · PREORDER/COMING SOON · https://shop.andersruff.com/products/the-rack-caddy-tuxedo-black
-- 2026-11-25 · Anders Ruff · The Rack Caddy - Pistachio Green (rack) · available · PREORDER/COMING SOON · https://shop.andersruff.com/products/the-rack-caddy-pistachio-green
-- 2026-11-25 · Anders Ruff · The Rack Caddy - MAHJenta Pink (rack) · available · PREORDER/COMING SOON · https://shop.andersruff.com/products/the-rack-caddy-mahjenta-pink
 
 ## Stores
 - amahjline.com: ok 33 products
@@ -165,15 +153,15 @@
 - shop.andersruff.com: ok 170 products
 - shop.brewtifully.com: ok 645 products
 - soireeallday.co: not checkable (not Shopify or blocked)
-- splashofcolorco.com: ok 2240 products
+- splashofcolorco.com: ok 2231 products
 - spools.com: ok 101 products
 - sundaymahjong.com: ok 91 products
 - sweetjojomahjong.com: ok 98 products
 - talamahj.com: ok 37 products
-- themahjonghouse.com: ok 119 products
+- themahjonghouse.com: ok 118 products
 - themahjongpress.com: ok 7 products
 - theroyalmahjongsociety.com: ok 59 products
-- tigredetartan.com: ok 141 products
+- tigredetartan.com: ok 140 products
 - www.averillmahjong.com: ok 6 products
 - www.bambirdboutique.com: ok 117 products
 - www.bamletsmahjong.com: ok 67 products
@@ -182,7 +170,7 @@
 - www.fait-a-main.com: ok 43 products
 - www.hiphipmahjong.com: ok 73 products
 - www.letsmahj-on.com: ok 90 products
-- www.macandmillermahjong.com: ok 39 products
+- www.macandmillermahjong.com: ok 40 products
 - www.mahjongbysi.com: ok 1901 products
 - www.middleandmainmahjong.com: ok 109 products
 - www.ohmymahjong.com: ok 246 products
