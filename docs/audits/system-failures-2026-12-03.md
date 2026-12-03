@@ -36,3 +36,8 @@
 - WHY THE SYSTEM LET IT THROUGH: 35 live feeds each redrew their panels the instant they arrived, hidden tabs included, back to back on page open. A laptop absorbs it; a phone froze for seconds and dropped the taps. HQ was only ever checked on the laptop.
 - MECHANICAL FIX: every feed callback now goes through a queue (QS) that runs 8 ms at a time and yields, so taps land between redraws; the 18 Google feeds redraw once instead of 18 times; any single redraw over 40 ms is recorded in diag `slow` with its name. HQ version 1796297731-7c8c. Source: site/hq/hq-live-2026-12-03-queue-fix.html.
 - CHECK: laptop load 6:35am, 0 errors, 0 stalls, Money tab opens. Phone: read the next iPhone diag session (stalls, stallMax, navTouch vs navClick, slow) and fix any named slow redraw.
+
+## HQ tables unreadable on her phone (6:37am screenshots: Money and Google columns one letter wide)
+- WHY: the style `.card *{overflow-wrap:anywhere}` lets a table column shrink to a single letter on a narrow screen; HQ was never looked at at phone width.
+- MECHANICAL FIX (HQ 1796297970-98cb): table cells break only between words, number cells never split, the Google day table stacks one brand per block on a phone, and the "Black Friday this week" column is hidden after Dec 1.
+- STILL OPEN: not yet seen at phone width by Claude; needs a 402px render check added to the HQ publish step.

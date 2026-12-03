@@ -146,6 +146,22 @@ td.chg-up{color:#2f7d4f;font-weight:600}td.chg-down{color:var(--rose);font-weigh
 nav .xtra{display:none}nav.open .xtra{display:inline-block}#moreBtn{color:var(--muted)}#fyiList li,#albFocus li{overflow-wrap:anywhere}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 .tenq{font-weight:600;margin:8px 0 4px}.tenimgs{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:8px 0}.tenimgs figure{margin:0}.tenimgs img{width:100%;border-radius:10px;display:block}.tenimgs figcaption{font-size:12.5px;text-align:center;margin-top:4px;font-weight:600}.tenans{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:8px}.tenin{flex:1 1 140px;min-width:0;font:inherit;padding:8px 10px;border-radius:999px;border:1px solid currentColor;background:transparent;color:inherit;opacity:.85}
+
+/* Dec 3: phone tables. '.card *{overflow-wrap:anywhere}' let table columns shrink to one letter wide (her screenshots 6:37am). Cells now break only between words, numbers never split, and the Google table stacks on a phone. */
+.card table th,.card table td{overflow-wrap:break-word}
+.card table .n{white-space:nowrap}
+#gDayCard.nobf th:nth-child(5),#gDayCard.nobf td:nth-child(5){display:none}
+@media (max-width:640px){
+ #repCard table{font-size:12.5px} #repCard th,#repCard td{padding:8px 4px}
+ #gDayCard table,#gDayCard tbody,#gDayCard tr,#gDayCard td{display:block;width:auto}
+ #gDayCard thead{display:none}
+ #gDayCard tr{padding:10px 0;border-bottom:1px solid var(--line)}
+ #gDayCard td{border:0;padding:2px 0;text-align:left;white-space:normal}
+ #gDayCard td:first-child{font-weight:700;font-size:15px}
+ #gDayCard td[data-l]::before{content:attr(data-l) ": ";color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.06em;font-weight:700}
+ #gDayCard td .small{display:inline;margin-left:6px}
+ #gDayCard.nobf td:nth-child(5){display:none}
+}
 </style>
 
 <div class="wrap">
@@ -953,10 +969,10 @@ function renderAff(){ const ul=$('#affList'); if(!ul) return; if(typing()){ clea
     const BF={}; ((state.bfcm&&state.bfcm.brands)||[]).forEach(b=>BF[bkey(b.brand)]=b);
     const keys=[...new Set([...Object.keys(T.per),...Object.keys(Y.per)])];
     keys.sort((a,b)=>{ const ia=AIO_TOP.indexOf(a), ib=AIO_TOP.indexOf(b); if(ia!==ib) return (ia<0?99:ia)-(ib<0?99:ib); return String((T.per[a]||Y.per[a]).brand).localeCompare(String((T.per[b]||Y.per[b]).brand)); });
-    const tb=$('#gDayRows'); tb.textContent='';
+    const tb=$('#gDayRows'); tb.textContent=''; $('#gDayCard').classList.toggle('nobf', t>'2026-12-01');
     const cell=p=>{ if(!p) return el('td','n nc','not checked'); const td=el('td','n '+(p.h===0?'miss':(p.h===p.n?'hit':'part')),p.h+' of '+p.n); td.style.fontWeight='700'; if(p.n===1) td.append(el('div','muted small','one look')); return td; };
-    keys.forEach(k=>{ const tp=T.per[k], yp=Y.per[k], L=(tp||yp).last, s=L.s; const tr=el('tr'); if(k==='ohmy') tr.className='omm'; const t1=el('td',null,(tp||yp).brand); if(AIO_TOP.includes(k)) t1.append(el('span','tag','top 10')); tr.append(t1, cell(tp), cell(yp));
-      const d=el('td','small'); const named=aioShown(s)&&onList(s); const pl=lPlace(s), z=lSize(s); const os=oSpot(s);
+    keys.forEach(k=>{ const tp=T.per[k], yp=Y.per[k], L=(tp||yp).last, s=L.s; const tr=el('tr'); if(k==='ohmy') tr.className='omm'; const t1=el('td',null,(tp||yp).brand); if(AIO_TOP.includes(k)) t1.append(el('span','tag','top 10')); { const c1=cell(tp), c2=cell(yp); c1.dataset.l='Today'; c2.dataset.l='Yesterday'; tr.append(t1,c1,c2); }
+      const d=el('td','small'); d.dataset.l='Latest'; const named=aioShown(s)&&onList(s); const pl=lPlace(s), z=lSize(s); const os=oSpot(s);
       d.append(el('b',named?'hit':'miss',named?('Named'+(pl?' '+o2(pl)+(z?' of '+z+' codes':''):'')):'Not named'));
       d.append(document.createTextNode(' · '+(String(L.at).slice(0,10)===t?'today ':fmtD(String(L.at).slice(0,10))+' ')+hm(L.at)+(/^\d+$/.test(os)?' · our page #'+os+' in regular results':(os?' · our page not on page 1':''))));
       const det=el('details'); det.append(el('summary','muted','what Google showed'));
