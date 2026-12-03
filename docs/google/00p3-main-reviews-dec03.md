@@ -131,3 +131,10 @@ Continues "00p GOOGLE MISSION + CHANGE LOG" and "00p2 addendum". Same rules. Rea
 - Sitemap resubmitted 11:40am ("Sitemap submitted successfully"; last read Dec 3, 142 pages).
 - REQUESTS TODAY: 10 (OMM, TdT, Spools, Lemondrop, Bird Bam Tiles, Brewtifully, My Fair, Peace Love, Anders Ruff, Hip Hip). No more today.
 - NEW PAGE Dec 3 ~11:50am: /beaumont-mahjong-tile-matches published (was "URL is unknown to Google"), ONE indexing request, "Indexing requested" seen. That makes 11 requests today; Search Console accepted it.
+
+## Code pages daily task, Dec 3 12:10pm ET (scheduled run, read only)
+- code_page_standard_check: 11 of 46 at the standard, 19 of 46 in December (25 still dated November, 2 with no date at all: Mahjong Register, Sunday Mahjong). 35 fail.
+- sitemap_date_check --top: 9 of 11 top pages with a sitemap date behind the page date (sitemap Nov 18-23, pages Dec 1); reported only, per rule (f).
+- NO page saved and NO indexing request by this run: today's requests were already used before noon (11 logged above, "No more today"). A save without its one request would break rule (c), so nothing was touched. Chrome was not opened.
+- NEXT 10 for tomorrow's run, in the task's order: Mahjong Register and Sunday Mahjong (no verified line; both HAND WORK per the README), then Bam Bird, Mini Mahjer, Mahj Mood, Virora (top brands still failing; only "merged" missing on three of them), then Charleston Mahjong Club, Bird & Bamboo, Britt Mills, Mac + Miller. Note: the README (order point 4) holds Bam Bird, Mini Mahjer and Mahj Mood, pages currently named FIRST, for her go; the task prompt and the locked-template rule ("winners included") put them in the top-10 group. Not settled by this run because no page was worked.
+- Anders Ruff: request from 11:30am "very likely in but not certain"; not re-requested. Last crawl to be read tomorrow.
