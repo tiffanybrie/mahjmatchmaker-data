@@ -26,3 +26,5 @@
 ## 8:50pm Dated stock lines on code pages; Lucky Daughters re-added
 - Miss 1: Britt Mills (and 10 other) code pages carried hand-typed dated / stock-status lines ("arriving mid-November", "coming soon", "(pre-order)"). Why: page templates allowed news lines and nothing checked them. Fix: scripts/checks/evergreen_check.py (FAILs those patterns on every live code page); pages queued for Thu Dec 3; to be wired into the publish step.
 - Miss 2: Lucky Daughters put on the HQ apply list though their Oct 7 email said no program (ANSWERS Nov 8; link-routes route 'none'). Why: followed an old OVERDUE line without checking ANSWERS/link-routes. Fix: removed the same turn; rule: before adding any brand to hq/applyList, read link-routes.json + grep ANSWERS for the brand.
+
+- 11:15pm OMM 20% end date: Main told Tiffany "no end date on record" while 6 docs said Nov 25. WHY: grep was for an email, not the notes. FIX: REVENUE-WATCH corrected; rate-watch rule (first 10% row = drop date) stays. Mahji Mentor check sat OFF Nov 25-Dec 2: the "default ON Tue" DESK line had no wake/gate. FIX: OVERDUE line (front door shows it every message).
