@@ -36,6 +36,11 @@ try:
     if _l: out.append('TEMPORARY DISCOUNT RATES (config/code-truth.json temporary): revert on time:'); out+=['  - '+x for x in _l]
 except Exception: pass
 try:
+    _r2=_sp.run(['python3','scripts/checks/sitemap_date_check.py','--top'],capture_output=True,text=True,timeout=60)
+    _l2=[x for x in _r2.stdout.splitlines() if x.startswith('FAIL ')]
+    if _l2: out.append('SITEMAP DATE BEHIND THE PAGE DATE (top code pages): re-save the page in the Squarespace editor or resubmit the sitemap in Search Console, log in 00p:'); out+=['  - '+x for x in _l2]
+except Exception: pass
+try:
     od=[l.strip() for l in open('docs/OVERDUE.md') if l.startswith('- ')]
     if od: out.append(f'OVERDUE ({len(od)}), no owner, do it now if you can, delete the line when done:'); out+=['  '+l for l in od]
 except Exception: pass
