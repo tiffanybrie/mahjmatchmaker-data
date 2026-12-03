@@ -66,3 +66,8 @@
 
 ## Brand sales status only said "never sells" (Tiffany Dec 3 2:47pm)
 Miss: the 30-day zero list could not tell a brand that never sold from one that just stopped, and a slow decline never tripped an alarm. Why: the watch had week-over-week flags but no status ladder and no weekly-average trend per brand. Mechanical fix: scripts/money/brand_watch.py now prints STATUS LADDER for every partner (never ever sold, 7/14/30+ days quiet, holding/growing/DECLINING) and raises a BRAND ALARM on DECLINING. Mini Mahjer (ShopMy since Dec 3) is marked ShopMy-tracked so UpPromote silence is not read as a drop.
+
+## ShopMy income missing from HQ money (found Dec 3 3pm, Tiffany asked to check Mini Mahjer/ShopMy)
+- Miss: $221.74 of ShopMy income never entered HQ (2 tier bonuses $150, Athleta + Hollister $71.74). Only Mahjong brands, Etsy and SharkNinja were picked up.
+- Why it got through: the close-out reads ShopMy's orders tab only for rows that look like mahjong/Etsy; tier bonuses and non-mahjong brands were treated as noise; no total check against ShopMy's own 30-day figure.
+- Mechanical fix (TODO, OVERDUE): daily read compares HQ ShopMy rows against ShopMy analytics/creator-orders every row (incl. bonuses, any brand) and against the 30-day Earnings total ($947 on Dec 3); mismatch = alarm.
