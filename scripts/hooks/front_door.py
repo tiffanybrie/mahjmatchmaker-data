@@ -41,6 +41,11 @@ try:
     if _l2: out.append('SITEMAP DATE BEHIND THE PAGE DATE (top code pages): re-save the page in the Squarespace editor or resubmit the sitemap in Search Console, log in 00p:'); out+=['  - '+x for x in _l2]
 except Exception: pass
 try:
+    _r3=_sp.run(['python3','scripts/checks/code_page_standard_check.py'],capture_output=True,text=True,timeout=150)
+    _l3=[x for x in _r3.stdout.splitlines() if x.startswith('FAIL ')]
+    if _l3: out.insert(0,f'CODE PAGES NOT AT THE ONE STANDARD ({len(_l3)}): box + ONE merged code+verified sentence + FAQ verified + SEO description verified + schema date, all the same day. Fix per site/livepatch/verified-merge-dec03/README.md; new brand pages may not publish until this passes:'); out[1:1]=['  - '+x for x in _l3[:12]]+(['  - ... and %d more'%(len(_l3)-12)] if len(_l3)>12 else [])
+except Exception: pass
+try:
     od=[l.strip() for l in open('docs/OVERDUE.md') if l.startswith('- ')]
     if od: out.append(f'OVERDUE ({len(od)}), no owner, do it now if you can, delete the line when done:'); out+=['  '+l for l in od]
 except Exception: pass
