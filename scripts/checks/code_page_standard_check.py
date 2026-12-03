@@ -52,6 +52,8 @@ for l in sorted(locs):
     if not mod or "FAQPage" not in s: miss.append("schema")
     if mod: dates.add(mod.group(1))
     if len(dates)>1: miss.append("agree:"+"/".join(sorted(dates)))
+    cur=datetime.date.today().strftime("%Y-%m")
+    if dates and any(not d.startswith(cur) for d in dates): miss.append("month:"+"/".join(sorted(dates)))
     if miss: bad+=1
     res.append({"slug":slug,"missing":miss,"dates":sorted(dates)})
 for r in res:
