@@ -5,22 +5,6 @@
   {
    "partner": true,
    "urgency": "NOW",
-   "found": "2026-12-01T13:45",
-   "date": "2026-12-02",
-   "day": "Wed 12/2",
-   "time": "Out now",
-   "brand": "Peace Love Mahjong",
-   "new": true,
-   "what": "New Brass Dice Dish ($16), PLM Scorecards (with holiday designs) and embroidered trucker and baseball hats are out to the public today, Wed 12/2. Red with Green Dice, Holiday Rack Pets and the Emerald Carryall bag are back in stock.",
-   "tag": "accessory",
-   "buy": "https://peacelovemahjong.com/products/brass-dice-dish",
-   "url": "https://peacelovemahjong.com",
-   "source": "Peace Love Mahjong affiliate email Tue 12/1",
-   "source_kind": "email"
-  },
-  {
-   "partner": true,
-   "urgency": "NOW",
    "found": "2026-11-30T13:50",
    "day": "Mon 11/30",
    "date": "2026-11-30",
@@ -810,6 +794,22 @@
   }
  ],
  "just_dropped": [
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-01T13:45",
+   "date": "2026-12-02",
+   "day": "Wed 12/2",
+   "time": "Out now",
+   "brand": "Peace Love Mahjong",
+   "new": true,
+   "what": "New Brass Dice Dish ($16), PLM Scorecards (with holiday designs) and embroidered trucker and baseball hats are out now (released Wed 12/2). Red with Green Dice, Holiday Rack Pets and the Emerald Carryall bag are back in stock.",
+   "tag": "accessory",
+   "buy": "https://peacelovemahjong.com/products/brass-dice-dish",
+   "url": "https://peacelovemahjong.com",
+   "source": "Peace Love Mahjong affiliate email Tue 12/1",
+   "source_kind": "email"
+  },
   {
    "partner": true,
    "urgency": "NOW",
@@ -3906,7 +3906,8 @@
    "source_kind": "store",
    "buy": "https://letsbebesties.com",
    "nocode": true,
-   "save_note": "Whether MAHJMATCH works on top of this sale is not confirmed. Shop through our link."
+   "save_note": "Whether MAHJMATCH works on top of this sale is not confirmed. Shop through our link.",
+   "hidden": true
   },
   {
    "brand": "Bespoke Mahjong",
@@ -4692,7 +4693,8 @@
    "buy": "https://mahjmood.com/collections/mats",
    "url": "https://mahjmood.com",
    "source": "Mahj Mood homepage Wed 12/2",
-   "save_note": "Whether MAHJMATCH works on top of this sale is not confirmed. Shop through our link."
+   "save_note": "Whether MAHJMATCH works on top of this sale is not confirmed. Shop through our link.",
+   "hidden": true
   },
   {
    "date": "2026-12-02",
@@ -4745,7 +4747,8 @@
    "source": "store, Main sweep Mon 11/30",
    "source_kind": "store",
    "bf": true,
-   "ends": "2026-12-02"
+   "ends": "2026-12-02",
+   "hidden": true
   }
  ],
  "nonpartners": [
@@ -4847,7 +4850,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-02T18:30",
+ "updated": "2026-12-03T00:05",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",

@@ -1,7 +1,30 @@
 {
  "_note": "Gate [6b] false positives: homepage text that matches the sale words but is not a live sale. Each entry expires on 'until' so a real later sale is caught again. Added Dec 2 2026 (gate flagged a returns-policy line and an ended Black Friday banner).",
  "brands": {
-  "Bird & Bamboo": {"until": "2026-12-31", "match": "Exchanges only on Cyber Monday gift", "why": "returns-policy line, not a sale"},
-  "Charleston Mahjong Club": {"until": "2026-12-09", "match": "BLACK FRIDAY - CYBER MONDAY", "why": "Black Friday banner left up after the sale ended Nov 30"}
+  "Bird & Bamboo": {
+   "until": "2026-12-31",
+   "match": "Exchanges only on Cyber Monday gift",
+   "why": "returns-policy line, not a sale"
+  },
+  "Charleston Mahjong Club": {
+   "until": "2026-12-09",
+   "match": "BLACK FRIDAY - CYBER MONDAY",
+   "why": "Black Friday banner left up after the sale ended Nov 30"
+  },
+  "Let's Be Besties": {
+   "until": "2026-12-09",
+   "match": "November 27–December 2",
+   "why": "Black Friday banner dated Nov 27-Dec 2 left up after it ended (Dec 3 roll)"
+  },
+  "Mahj Mood": {
+   "until": "2026-12-03",
+   "match": "TODAY ONLY Don't Miss Our Mat BOGO",
+   "why": "Wed 12/2 today-only BOGO (ended 8pm CT) banner still up just after midnight Dec 3; expires today so a rerun is caught"
+  },
+  "Miss Mahjong": {
+   "until": "2026-12-09",
+   "match": "Black Friday Bundles",
+   "why": "menu link left up; the bundle product pages return 404 (Dec 3 roll)"
+  }
  }
 }
