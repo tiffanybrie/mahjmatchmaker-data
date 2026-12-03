@@ -21,6 +21,18 @@
           }
         ]
       }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "mcp__Gmail__(send_message|reply|forward)",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/scripts/hooks/no_connector_send.py\"",
+            "timeout": 10
+          }
+        ]
+      }
     ]
   }
 }
