@@ -9,3 +9,8 @@ THE BIBLE (what works, do not forget why): Dec 3 5:10am the two pink-box lines o
 
 Roles: Main = lead + checks Duet; Duet = cloud worker. Open: Duet GitHub access broke (find why, SOP + mechanical check), Duet Google checks (~37 brands unchecked) + daily report.
 Also carried: Virora chargeback Dec 11 (reminders Dec 5/7/9), Anders Ruff payout follow-up, FYM 1.25.8 ship, Money tab by-month + 30-day zeros view, status ladder, Fable scheduled tasks -> Sonnet.
+
+## STATUS Dec 3 3:45pm (Main on Fable)
+DRAFTED and sent: plan doc https://claude.ai/artifact/Wp5D3W8Tk6zUcSrxSP7tG6 ; partner ledger sheet https://claude.ai/artifact/Jmtzsm5zUvwob74xa2nLo4 (source csv docs/ledgers/partner-ledger-draft-2026-12-03.csv, built by merging partner_checklist --json, code_page_standard_check --json, partner_coverage --json, code-truth, link-routes, affiliate-accounts, payouts/brands.csv).
+NOT DONE: nothing built yet (ledgers as source, album ledger, links_latest_check, proof-of-run table, short front door, Duet access cause, cleanup). All wait for her yes on the 7 asks at the end of the plan doc. Project docs were NOT each opened (sorted by title only). Scheduled-task list in the plan comes from docs/status/task-audit-2026-11-30.md, re-read live state before touching any. HQ card for the 7 asks not added yet.
+Numbers used (read Dec 3): 47 code pages / 12 at standard; 49 partners / 16 with setup gaps; coverage 47 / 21 half set up; product ledger 122 rows / 49 open / 41 over 24h; >=29 open hand-offs to Main dated Nov 19-23 (first 60 handoff docs read; more pages exist).

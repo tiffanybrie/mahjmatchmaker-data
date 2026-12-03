@@ -19,10 +19,11 @@
  "superseded_copies_ok_off": "Nov 11-21 originals replaced by the Nov 22 rebuild (old Instagram engagement, Partner coverage owner, Stories check, hand-off worker copies) and ended tests (money side-by-side, Averill email, Black Friday sweep ended Dec 2).",
  "tasks": [
   {
-   "id": "trig_01BWchUr3WWBuT9fB4SSqaJf",
+   "id": "trig_01SsXN6bb2PkhD2VTYCDTEdL",
    "name": "Code pages: one standard + month roll (daily)",
    "when": "12:07pm ET daily",
-   "must_be_on": true
+   "must_be_on": true,
+   "note": "Recreated on Sonnet Dec 3 2:41pm (old id trig_01BWchUr3WWBuT9fB4SSqaJf). Fixed Dec 3 3:45pm: this list still named the old id, so the tasks-on check was watching nothing."
   }
  ]
 }
