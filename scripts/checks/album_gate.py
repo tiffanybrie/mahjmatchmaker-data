@@ -31,7 +31,7 @@ Usage:
                         ShopMy link for shopmy-*; Amazon also saved in Associates + imported by Ops) AND catalog staging
                         (scripts/albumreview/bringins.py missing()). Run before the album goes live (NEW-ALBUM-CHECKLIST).
 Imported by scripts/albumreview/build_review.py (refuses to write the page on FAIL) and scripts/hooks/front_door.py."""
-import json, os, sys, glob
+import json, os, os, sys, glob
 R = '/home/claude/mahjmatchmaker-data/'
 sys.path.insert(0, R + 'scripts/checks')
 from tnt_check import complete as _tnt_complete, why_incomplete as _tnt_why
@@ -258,6 +258,14 @@ def main(a):
             if bad:
                 fails += 1
                 print(f'ALBUM GATE FAIL {s} ({len(bad)} missing): ' + bad[0][:150])
+        # [10d] Tiffany Dec 2 11:17pm ('Why didn't you publish the Beaumont album today?'): an album she has
+        # finished reviewing (last round done) with NO go-live slot is a FAIL, so it can never sit silent again.
+        for s in in_progress() + [x for x in os.listdir(R + 'config/album-records') if False]:
+            rec = record(s) or {}
+            rr = rec.get('rounds') or []
+            if rr and rr[-1].get('done') and not rec.get('live') and slot_check(s) and 'no go-live slot' in slot_check(s)[0]:
+                fails += 1
+                print(f'ALBUM GATE FAIL {s}: [10d] review DONE ({rr[-1].get("applied_at","?")[:10]}) but no go-live slot: write it in config/album-launch-slots.json and build the launch kit NOW')
         if not fails: print('ALBUM GATE PASS: every album in progress has steps 1-8 on record')
         return 1 if fails else 0
     if not a: sys.exit(__doc__)
