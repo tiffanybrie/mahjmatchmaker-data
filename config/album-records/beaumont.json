@@ -3,7 +3,7 @@
  "set": "beaumont",
  "name": "Beaumont",
  "brand": "Oh My Mahjong",
- "status": "REVIEW PAGE SENT Tue Nov 24 ~8:30am (23 cards): https://claude.ai/artifact/LuNqD4N6YFHqqCKi5emnNC",
+ "status": "LIVE Thu Dec 3 2026 ~11:50am ET: https://www.mahjmatchmaker.com/beaumont-mahjong-tile-matches (hub + brown + blue colour pages, indexing requested)",
  "slot_hint": "OMM drop Fri Nov 27 2026 (with the Lily mat); album staged hidden before then",
  "pair_mat": "Lily (Oh My Mahjong, launches with Beaumont)",
  "tile_photo": {
@@ -1998,5 +1998,17 @@
    "why": "no full-size photo: the brand only has watermarked close-ups and styled shots (checked 5 listing photos Dec 1)",
    "img": "assets/albums/beaumont/adds/mahj-tile-haus-white-lotus.jpg"
   }
- ]
+ ],
+ "live": {
+  "at": "2026-12-03",
+  "url": "/beaumont-mahjong-tile-matches",
+  "block": "d9c84b180e6faced46464f05089f32551280dd16",
+  "cards": 67,
+  "hub": true,
+  "colour_pages": [
+   "brown",
+   "blue"
+  ],
+  "indexing_requested": "2026-12-03"
+ }
 }

@@ -130,3 +130,4 @@ Continues "00p GOOGLE MISSION + CHANGE LOG" and "00p2 addendum". Same rules. Rea
 - ONE indexing request each after the save: My Fair, Peace Love, Hip Hip confirmed. ANDERS RUFF: the live test ran long and the "Indexing requested" box appeared after the next URL was typed, so it is very likely in but not certain. Do NOT request it again today; read its last crawl in tomorrow's read.
 - Sitemap resubmitted 11:40am ("Sitemap submitted successfully"; last read Dec 3, 142 pages).
 - REQUESTS TODAY: 10 (OMM, TdT, Spools, Lemondrop, Bird Bam Tiles, Brewtifully, My Fair, Peace Love, Anders Ruff, Hip Hip). No more today.
+- NEW PAGE Dec 3 ~11:50am: /beaumont-mahjong-tile-matches published (was "URL is unknown to Google"), ONE indexing request, "Indexing requested" seen. That makes 11 requests today; Search Console accepted it.
