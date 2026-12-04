@@ -55,6 +55,10 @@ for b, als in sorted(need.items()):
     for a in miss: fails.append(f"{b}: /{a} is live but not on /{slug}")
 print(f"albums with no brand code page (colour/theme albums are expected here; any other is a gap): {len(unknown)}: {', '.join(unknown)}")
 if not need: fails.append("no album could be matched to a code page: the check itself is broken")
+import datetime as _dt
+def _save(ok):
+    os.makedirs("docs/status", exist_ok=True)
+    json.dump({"at": _dt.datetime.now(_dt.timezone.utc).isoformat(timespec="minutes"), "ok": ok, "fails": fails[:20]}, open("docs/status/brand-page-albums.json", "w"), indent=1)
 if fails:
-    print("FAIL"); [print("  " + f) for f in fails]; sys.exit(1)
-print("PASS")
+    _save(False); print("FAIL"); [print("  " + f) for f in fails]; sys.exit(1)
+_save(True); print("PASS")

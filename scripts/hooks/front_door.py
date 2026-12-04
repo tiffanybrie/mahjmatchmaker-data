@@ -104,6 +104,16 @@ try:
     r=subprocess.run(['python3','scripts/checks/tnt_check.py'],capture_output=True,text=True,timeout=20)
     if r.returncode: out+=[l for l in r.stdout.splitlines() if l.strip()]
 except Exception: pass
+# Dec 4 (Tiffany Dec 3 9:53pm: OMM page missing albums): every live album must be linked from its brand code page.
+# Reads docs/status/brand-page-albums.json only (refresh: python3 scripts/checks/brand_page_albums_check.py; the daily read runs it).
+try:
+    _b=json.load(open('docs/status/brand-page-albums.json'))
+    _age=(datetime.datetime.now(datetime.timezone.utc)-datetime.datetime.fromisoformat(_b['at'])).days
+    if not _b.get('ok'):
+        out.append(f"ALBUMS MISSING FROM THEIR BRAND PAGE ({len(_b.get('fails',[]))}): add each tile to its brand code page (docs/status/brand-page-albums.json):")
+        out+=['  - '+f for f in _b.get('fails',[])[:6]]
+    elif _age>=2: out.append(f"BRAND-PAGE ALBUM CHECK NOT RUN FOR {_age} DAYS: python3 scripts/checks/brand_page_albums_check.py")
+except Exception: pass
 # Nov 8 (Album Playbook "How it's enforced"): album_gate for every album in progress (upcoming + colour cards with no live album).
 # Reads docs/status/live-albums.json only (refresh: python3 scripts/checks/album_gate.py --refresh-live).
 try:
