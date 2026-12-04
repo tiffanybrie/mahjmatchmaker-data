@@ -168,8 +168,16 @@ OMM Dec 3: 10 orders, $521.64. Rush 10:42am-4:37pm (7 orders, ~$485); then none 
 Cloud runs (7:21am, 9:21am, 2:20pm blocked, 4:21pm, 6:21pm, 10:20pm): the "Oh My Mahjong discount code" search NEVER named MAHJMATCH in any counted run (0 of 5); it named MAJMOM/MEL10/etc. Other 9 brands named MAHJMATCH almost every counted run, no time-of-day drop (4:21pm run stopped by Google bot check at search 6, so Mini Mahjer->Virora not checked; 2:20pm run 0 of 10 blocked). So: the cloud checker does NOT show OMM visible during the 10:42am-4:37pm order rush, and shows no drop-off at 4-5pm for the other brands. It does not explain the rush or the drop-off. Her incognito saw something the cloud did not (different vantage/location). Open question for Duet: why OMM query differs for the cloud browser; run OMM query from more locations/times.
 
 ## Code pages daily roll, Fri Dec 4 (scheduled run)
-Code pages: 14 of 47 at the standard, 22 of 47 in December (check counts 47 live code pages, not 46; start of run: 12 / 20). Sitemap check --top: 0 of 11 top pages behind.
-Requested today (page | time ET approx 12:14pm-12:40pm | last crawl before request):
-1. mahjilune-discount-code | saved + requested ~12:20pm | last crawl Dec 1, 2026 11:25:54 AM. No verified line before; now template sentence + FAQ + schema + SEO desc all Dec 4.
-2. mahjong-register-discount-code | saved + requested ~12:40pm | last crawl Dec 1, 2026 5:46:12 AM. SEO desc had no date before; all five spots Dec 4.
-CANNOT BRING TO STANDARD (needs Tiffany): sunday-mahjong-discount-code. The page says "No. There is no Sunday Mahjong discount code at this time ... not an affiliate partner." The locked template sentence names MAHJMATCH and an offer, which would be untrue here. Not touched. Needs her call (what honest standard applies to a no-code page).
+Code pages: 18 of 47 at the standard, 26 of 47 in December (check counts 47 live code pages, not 46; start of run: 12 / 20). Sitemap check --top: 0 of 11 top pages behind. (Counts as of the 6th request; see the end of this section for the final line.)
+Requested today (page | last crawl BEFORE the request, Search Console):
+1. mahjilune-discount-code | Dec 1, 2026 11:25:54 AM. Had no verified line; now template sentence + FAQ + schema + SEO desc, all Dec 4.
+2. mahjong-register-discount-code | Dec 1, 2026 5:46:12 AM. SEO desc had no date before; all five spots Dec 4.
+3. virora-mahjong-discount-code | Dec 2, 2026 11:46:39 AM. Already December (Dec 1): kept its date Dec 1 in all five spots, only the merged line was missing.
+4. amanda-toppe-discount-code | Dec 2, 2026 5:25:20 PM. Nov 17 -> Dec 4 in all five spots.
+5. yolo-mahjong-discount-code | Nov 13, 2026 12:46:15 PM. Nov 16 -> Dec 4.
+6. mahjong-by-si-discount-code | Nov 25, 2026 1:00:44 AM. Nov 16 -> Dec 4.
+Each: one editor save for the code block, one settings save for the SEO description, curl read-back, check passes for that page, ONE indexing request ("Indexing requested" shown).
+HELD, NOT DONE TODAY: Bam Bird, Mini Mahjer, Mahj Mood (in December already, missing only the merged line). The Dec 3 README says the pages currently named first by AI Overview change only on her go; I held them and worked month-roll pages instead. Needs her yes (or say "go" once and they join the roll).
+NO BOX AT ALL, needs hand work and new copy (not an exact swap): wren-mats, mahjong-co, i-love-mahj (no pink box, no discount-code FAQ, no FAQ schema). Not touched.
+CANNOT BRING TO STANDARD (needs Tiffany): sunday-mahjong-discount-code. The page says "No. There is no Sunday Mahjong discount code at this time ... not an affiliate partner." The locked template sentence names MAHJMATCH and an offer, which would be untrue here. Not touched. Needs her call on what an honest standard is for a no-code page.
+Also: The Mahjong Press has no "Is there a ... discount code?" FAQ (swap.js aborts); not touched.
