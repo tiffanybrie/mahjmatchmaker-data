@@ -157,3 +157,6 @@ Continues "00p GOOGLE MISSION + CHANGE LOG" and "00p2 addendum". Same rules. Rea
 - Non-partner brands searched on our hub: Lucky Bam Mahjong, Lucky Day Mahjong, Mahj & Co -> prospect list.
 - Search Console shows a link "performance in generative AI features on Google Search / Open report". NOT opened. To Duet + daily read: open it, record what it reports.
 - Hub live facts: title "Mahjong Discount Codes & Promo Codes | Save 10-15% with MAHJMATCH"; description "Updated December 2, 2026"; visible "Updated November 19, 2026"; no dateModified; schema FAQPage + ItemList; 49 H2; ~4,200 words. Proposal for her: https://claude.ai/artifact/JQ44vrFC5DQxH7dDczBu7k
+
+## Main note Dec 4 12:43am - Meta AI (Instagram search), separate vantage
+Tiffany's phone, signed in: Meta AI answer for "oh my mahjong" lists MAHJMATCH 10% off storewide. Footnote 5 scrolls to the post grid. Source UNKNOWN: footnote 5 jumps to the grid; counting row by row, 5 is the family photo (no code), not our Juniper post (4th, prints the code). Do not claim our post is the source. Not a Google AI Overview or AI Mode number. Learning: a code printed on a post image can be read by Meta AI; consider the same line on other brand posts.
