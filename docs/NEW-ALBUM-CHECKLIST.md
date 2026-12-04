@@ -52,3 +52,6 @@ Run this list top to bottom the day an album goes live. Every item is Claude's j
 Oh My Mahjong albums use the OMM tile pile photo as the tile image. Never send her a tile-pick sheet for an OMM set: start the album the moment the set is announced.
 
 - [ ] MASCULINE SET? (Tiffany Nov 30 1:13pm) If the set has masculine tones (wood, navy, forest/hunter green, brown, plaid; tortoise only when the faces are masculine, e.g. Beaumont), add it to /blog/best-mahjong-sets-for-men (tile-pile photo, shop link first, price with MAHJMATCH) AND its album to the "My masculine tile match albums" section there + /masculine-mahjong-tile-matches. Pending now: Beaumont, Origami Timber, Hunt Club albums when they go live.
+
+## After go-live: brand page link (Dec 4, from the OMM missing-albums miss, Tiffany Dec 3 9:53pm)
+- The album's tile goes on its brand's code page (/<brand>-discount-code#albums) and the album count on that page is updated, then `python3 scripts/checks/brand_page_albums_check.py` must print PASS. The front door shows any live album missing from its brand page until it does. Colour albums have no brand page and are exempt.
