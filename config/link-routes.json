@@ -651,12 +651,12 @@
    "source": "builder/fym_flags/nonpartner_allow.json + docs/ANSWERS.md 2026-11-08 4:51pm"
   },
   "Sweet Jojo Designs": {
-   "route": "shopmy-amazon",
+   "route": "code-site",
    "store_hosts": [
     "amazon.com"
    ],
-   "commission_pct": null,
-   "notes": "Amazon listing via direct amzn.to Associates link (tag heritagesig05-20) = paid. Partner application (UpPromote) pending: when approved switch to code-site on their own store.",
+   "commission_pct": 10,
+   "notes": "Approved Dec 4 2026 (UpPromote Marketplace). Own store, affiliate link https://sweetjojomahjong.com/Mahjmatchmaker + code MAHJMATCH 10%. Replaces the old Amazon/ShopMy links: swap every existing Sweet Jojo amzn.to/ShopMy link to the store route.",
    "source": "amzn.to resolve Nov 8 + docs/ANSWERS.md 2026-11-08 4:25pm",
    "associates_tag": "heritagesig05-20"
   },
