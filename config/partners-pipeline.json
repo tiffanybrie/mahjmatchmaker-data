@@ -2,18 +2,6 @@
  "_note": "Partners approved/onboarding but NOT yet on the live /mahjong-discount-codes page (Tiffany Nov 10 10:33pm: new affiliates must never fall off). scripts/checks/partner_checklist.py checks every loop for these too. Add a brand here THE MOMENT it is approved (any chat or task that sees the approval email); remove it once it is on the codes page. Applied-but-waiting brands live in HQ brands, not here.",
  "brands": [
   {
-   "brand": "Sweet Jojo Designs",
-   "stage": "APPROVED Dec 4 11:41am ET (UpPromote). Read in UpPromote Marketplace > Offers > My offers (Dec 4 12:50pm): Sweet Jojo Mahjong ACTIVE, 10% per order commission, link https://sweetjojomahjong.com/Mahjmatchmaker, coupon MAHJMATCH. Shopper discount CONFIRMED by Tiffany Dec 4 12:46pm: 10% off with MAHJMATCH (code confirmed, so CODE FIRST is satisfied). Pays via PayPal, schedule not listed. Next: code page + codes hub row + brand page, switch links off ShopMy/Amazon to code-site, FYM, newsletter, IG follow.",
-   "store": "sweetjojomahjong.com",
-   "approved": true,
-   "approvedAt": "2026-12-04",
-   "code": "MAHJMATCH",
-   "network": "UpPromote",
-   "affiliate_link": "https://sweetjojomahjong.com/Mahjmatchmaker",
-   "commission_pct": 10,
-   "pct": 10
-  },
-  {
    "brand": "Brewtifully",
    "stage": "APPROVED Nov 18 2:11am (UpPromote). Code MAHJMATCH 15% off, 10% commission. Next: codes page + brand page + FYM (onboarding builder), newsletter, IG follow.",
    "store": "shop.brewtifully.com",
