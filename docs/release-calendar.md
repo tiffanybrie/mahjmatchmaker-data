@@ -4,7 +4,7 @@ Updated 2026-12-03T13:55 from brand sites, the Sunday release schedule, brand In
 
 **Rule (Tiffany, Oct 21):** save restock content for the buying window. Don't spend a set's content before you can buy it; post 1-2 weeks before a dated restock so people pick their mat and have the code ready when it drops.
 
-## Next 8 weeks (Dec 03 - Jan 28)
+## Next 8 weeks (Dec 04 - Jan 29)
 
 | Post window | Brand | Product | Drop date / window | Album | Affiliate | What to post |
 |---|---|---|---|---|---|---|
@@ -18,10 +18,12 @@ Updated 2026-12-03T13:55 from brand sites, the Sunday release schedule, brand In
 | 2026-12-01 to 2026-12-05 | Miss Mahjong | Jade and Brass acrylic racks | ETA unconfirmed after Nov 24 (still listed, check Dec 3 with Hope Chest drop) | Jade (rack pairing) | yes | Small follow-up for Jade buyers ~Nov 20 ('the racks are coming back too'), then a story when live. Thanksgiving week: keep it short. |
 | 2026-12-01 to 2026-12-04 | Miss Mahjong | Hope Chest mat ($80) | 2026-12-03 | no | yes | Hold; story on arrival. |
 | 2026-12-01 to 2026-12-04 | Mahj Mood | Transparent racks | 2026-12-03 10:00 | no | yes | Story on launch day; tease Dec 1-2. |
-| 2026-12-03 | Miss Mahjong | Winter Berry mat (Hallmark x Miss Mahjong) | 2026-12-03 | no | yes | record only |
 | 2026-12-04 | Mahj Mood | 5 new 20" wooden scalloped rack colors (Mauve, Slate Blue, Mint, Greige, Almost Black) | 2026-12-04 | no | yes | record only |
 | 2026-12-04 | Charleston Mahjong Club | 12 Days of Mahj-mas, daily surprises | 2026-12-04 | no | yes | record only |
+| 2026-12-04 | Averill | Monet's Garden mat | 2026-12-04 | no | yes | record only |
 | 2026-12-07 | My Fair Mahjong | Collaboration (partner not named): announcement Mon 12/7, reveal + preorder Tue 12/8 |  | no | yes | Record only. |
+| 2026-12-07 | Bespoke Mahjong | Brooks Brothers x Bespoke collection (Oxford White tiles + travel kit listed) | 2026-12-07 | no | yes | record only |
+| 2026-12-07 | Noli June | 39th Collection: 2 mats + 2 tablecloths | 2026-12-07 | no | yes | record only |
 | 2027-01-04 | Sunday Mahjong | Nature Walk tiles | small restocks as sets arrive; larger restock early January 2027 | Nature Walk | no | Hold album content for the January restock (tease ~Dec 28-Jan 2 if a date is set). |
 | 2027-01-15 | Sunday Mahjong | Butter tiles (final 250 of 500) | mid to late January 2027 | no | no | Album candidate before January (no album yet). |
 | 2027-01-25 | Sunday Mahjong | Hummingbird tiles (full size) | late Jan/early Feb 2027 | Hummingbird | no | Hold album content; tease 1-2 weeks before once dated. |
@@ -51,6 +53,7 @@ Updated 2026-12-03T13:55 from brand sites, the Sunday release schedule, brand In
 | Anders Ruff | Christmas Solo Mat (pairs with Dear Santa tiles) | mat | 2026-11-06 | no | yes | Solo-play mat: record only. | [IG @andersruffdesignco](https://www.instagram.com/reel/DfaF_DdAQ51/) |
 | Anders Ruff | Bams & Bees mahjong mat | restock | 2026-11-09 | no | yes |  | [link](https://shop.andersruff.com/products/bams-bees-mahjong-mat) |
 | Anders Ruff | Bridal mahjong mat + tile set (surprise collab with 'an OG Bachelorette') | sneak-peek |  | no | yes |  | [link](https://www.instagram.com/p/DfkLmn4G0oh/) |
+| Averill | Monet's Garden mat | mat | 2026-12-04 | no | yes | record only | [store](https://www.averillmahjong.com/products/monets-garden-mahjong-mat) |
 | Bam Bird Boutique | Deco tiles (Lagoon, Mulberry) restock + new Deco Dragon mats (Mulberry, Lagoon, Indigo) + Lagoon wooden racks | restock | 2026-10-22 10:00 | no | yes | No album. Same-day story with code if we have a fitting pairing; otherwise log only. | [Bam Bird IG Oct 19-20](https://www.instagram.com/reel/DeuhDVtp6QT/) |
 | Bam Bird Boutique | Summer Send-Off Sale, 20% off select seasonal items (Floating Game Table) | sale | Oct 26 - Sun Nov 1 | no | yes | Log. | [IG Oct 26](https://www.instagram.com/p/De91RbKCVq6/) |
 | Bam Bird Boutique | Plaid Neoprene Mahjong Mats x3 (Pink on Pink, Green and Blue/Azure, Green with Pink), $80 | launch | 2026-10-27 | no | yes | Partner new mats: reshare Bam Bird's post to stories (Tiffany). FYM frames wait for FYM 1.6 (mats not in the live app yet). | [Instagram @bambirdboutique](https://www.instagram.com/p/DfDQepUHx3n/) |
@@ -62,6 +65,7 @@ Updated 2026-12-03T13:55 from brand sites, the Sunday release schedule, brand In
 | Bam! Let's Mahjong | White Embroidered tile bag (elephants) restock | restock | 2026-11-05 | no | yes | Accessory restock: record only. | [IG @bamletsmahjong Nov 5](https://www.instagram.com/p/DfXSHyxREr9/) |
 | Bam! Let's Mahjong | NEW mat (unnamed): white with hand-painted pink/peach rose bouquet + pink bow, lime-green wavy border, pink polka dots | coming soon | coming soon (no date) | no | yes | Watch the store; swipe book the day the listing appears (book gate). Teaser photos assets/launches/bamlets-new-mat-teaser/. | [IG @bamletsmahjong](https://www.instagram.com/p/DfZ5W0yEXtG/) |
 | Bespoke Mahjong | Sunshine Glow tiles (Garden Glow artwork, sunshine-yellow pearl, 160 tiles, $495) | launch | 2026-11-04 09:00 | no | yes | Partner new tile set: reshare Bespoke's drop post to stories Nov 4 (Tiffany). Not in FYM / no matches yet, so no FYM frames; swipe book waits on TNT rec + colour card (book gate). needs/launch-bespoke-sunshine-glow. | [Bespoke IG Nov 3 9:03am + 11:42am ET; store listing publishe](https://www.instagram.com/p/DfSCsFsCYKy/) |
+| Bespoke Mahjong | Brooks Brothers x Bespoke collection (Oxford White tiles + travel kit listed) | tiles | 2026-12-07 | no | yes | record only | [IG reel Dec 4 + store](https://www.instagram.com/reel/Dgh4j0dxliI/) |
 | Bird & Bamboo | 20in wood-STAIN racks back in stock (21in racks sold out until January) | restock | 2026-11-03 | no | yes | Racks, not tiles/mats: record only. Stain racks can be suggested again in wood-rack pairings. | Email from Emily Kelker (Bird & Bamboo) Nov 3, Rack Color Samples thread |
 | Bird & Bamboo | Wooden racks restock (colours not named) | restock | LIVE Oct 27 | no | yes | Log. | [IG Oct 27](https://www.instagram.com/reel/DfAeojVR2DJ/) |
 | Bird Bam Tiles | The Heritage Collection + The Grandmillennial Collection (preorder) | preorder | 2026-11-17 10:00 | no | no | Non-partner, no album (our "Heritage" album is the retired OMM set, unrelated). Log only. | [Bird Bam Tiles emails info@birdbamtiles.com Nov 11 + Nov 12 ](https://mail.google.com/mail/?authuser=mahjmatchmaker@gmail.com#all/1a1d0118f79f952f) |
@@ -101,6 +105,7 @@ Updated 2026-12-03T13:55 from brand sites, the Sunday release schedule, brand In
 | Mahj Mood | Lake Day tiles (ship Feb) + mat (ship Jan) | preorder | preorder live; tiles ship Feb, mat Jan | no | yes | No new content; record only. | [Nov 30 scan](https://mahjmood.com) |
 | Mahj Pit | Christmas tiles launch (red backs with folk-floral faces + gold-glitter confetti tiles; looks like the Merry Merry Holiday Tiles Limited Edition design, currently sold out on the store) | launch | 2026-11-11 | no | yes | Check store Nov 11; if it's a NEW design (not Merry Merry relisted) treat as a partner launch. Photo: assets/launches/mahjpit-christmas-tiles-teaser/. | [IG @mahjpit.co Oct 30 4:43pm ET (found Nov 5; Mahj Pit affil](https://www.instagram.com/p/DfId2tWPVhq/) |
 | Mahj Pit | Original Confetti tiles restock (Small $395 / Large $495) | restock | 2026-11-11 | no | yes | Restock of existing set; check store Nov 11. | [IG @mahjpit.co Oct 30](https://www.instagram.com/p/DfIeMuMPHrL/) |
+| Mahj Pit | Merry, Merry tiles small restock | tiles | 2026-12-03 | no | yes | record only | [IG post](https://www.instagram.com/p/DggYdEehUVP/) |
 | Mahj Pit x Tigre de Tartán | Merry Merry Holiday Travel Tiles (very small allotment) | launch | 2026-12-01 | no | yes | record only | [TdT email Mon 11/30](https://tigredetartan.com/products/merry-merry-holiday-travel-tiles-mahj-pit-for-tigre) |
 | Mahj Squad | Mint Nutcracker tile set | tiles | Sun 11/22 3pm ET | no | yes |  | [Mahj Squad IG reel Nov 19](https://www.instagram.com/reel/Df7fG1Sp97V/) |
 | Mahj Tile Haus | Rosemary Beach Tiles + Mat bundle; Coral & Coast Holiday Bundle | launch |  | no | yes | Record only. | [Tile Haus email](https://www.mahjtilehaus.com) |
@@ -141,6 +146,7 @@ Updated 2026-12-03T13:55 from brand sites, the Sunday release schedule, brand In
 | My Fair Mahjong | Collaboration (partner not named): announcement Mon 12/7, reveal + preorder Tue 12/8 | tiles |  | no | yes | Record only. | [My Fair Mahjong affiliate email Tue 11/24](https://www.instagram.com/p/DgIP_GdBDG7/) |
 | Noli June | FA LA LADIES winter collection: 4 mats (Marlene, Shirley, Ruth, Rochelle; $215) + 4 tablecloths + 4 dice dishes | launch | 2026-11-03 06:00 | no | yes | Partner (Shopify Collabs, MAHJMATCH 10% off $100+). Noli emails creator links 5am CT Tue. Add the 4 mats to FYM/gallery when public (MATCH-INBOX). Swipe book the day listings go public (check config/swipe-books.json first). Sweater Weather $197 -> $215 Tue. | [Noli June creator email Oct 31 + IG Oct 24/26](https://nolijune.com/pages/falaladies-waitlist) |
 | Noli June | Black Friday mat bundles (2 mats $329 to 5 mats $699; free shipping 3+; Postcard Collection out of the Summer Archive until Dec 1) | sale | Sat Nov 21 - Mon Nov 30 | no | yes | HOLD until Sat Nov 21 (brand embargo). Black Friday roundup slot Nov 21-30. | [Noli June affiliate email Nov 15](https://mail.google.com/mail/?authuser=mahjmatchmaker@gmail.com#all/1a1dff6f6c608b9f) |
+| Noli June | 39th Collection: 2 mats + 2 tablecloths | mat | 2026-12-07 | no | yes | record only | [IG reel Dec 3](https://www.instagram.com/reel/DgfpldCTL8Q/) |
 | Oh My Mahjong | Southern Sparrow Shufflers (restock) | restock | 2026-10-20 | no | yes | Accessory: optional story mention with MAHJMATCH through Planoly. | [OMM customer email](https://ohmymahjong.com/products/southern-sparrow-shufflers) |
 | Oh My Mahjong | Papaya Spritz tiles + Vivienne mat | launch | 2026-10-21 10:00 | Papaya Spritz (live) | yes | In progress (launch-papaya-spritz needs doc). Follow-up 'still in stock' post Oct 23-24. | [OMM IG Oct 21 + email Oct 20](https://www.instagram.com/p/DewQIDREXg1/) |
 | Oh My Mahjong | Moving sale | sale | Mentors Oct 27; public Wed Oct 28 10am CT; ends Sun Nov 1 | no | yes | Good window to push OMM album sets that are in stock (20% commission ends Nov 25). | HQ (mentor group) |

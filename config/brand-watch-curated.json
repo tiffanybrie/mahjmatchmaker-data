@@ -348,6 +348,45 @@
   {
    "partner": true,
    "urgency": "SOON",
+   "found": "2026-12-04T09:40",
+   "date": "2026-12-07",
+   "day": "Mon 12/7",
+   "time": "9am CT",
+   "brand": "Bespoke Mahjong",
+   "what": "Brooks Brothers x Bespoke Mahjong drops Monday Dec 7 at 9 AM CT. Oxford White tiles and an Oxford White travel tiles kit are already listed on their site but can't be ordered yet.",
+   "tag": "tiles",
+   "new": true,
+   "buy": "https://www.bespokemahjong.com/products/bespoke-x-gray-malin-travel-tiles-kit-getaway-dogs-copy",
+   "url": "https://www.bespokemahjong.com/products/bespoke-x-gray-malin-travel-tiles-kit-getaway-dogs-copy",
+   "img": "https://cdn.shopify.com/s/files/1/0837/2142/1083/files/Untitled_design_-_1.jpg?v=1793292218",
+   "source": "IG reel Fri 12/4 10:09am ET + store read",
+   "source_kind": "social",
+   "handles": [
+    "bespoke-x-gray-malin-travel-tiles-kit-getaway-dogs-copy",
+    "bespoke-x-brooks-brothers-mahjong-tiles-bright-white"
+   ],
+   "source_link": "https://www.instagram.com/reel/Dgh4j0dxliI/"
+  },
+  {
+   "partner": true,
+   "urgency": "SOON",
+   "found": "2026-12-04T09:40",
+   "date": null,
+   "day": null,
+   "time": "Next week, day not announced",
+   "brand": "Noli June",
+   "new": true,
+   "tag": "new",
+   "what": "The 39th Collection: two new mats and two new tablecloths, coming next week.",
+   "buy": "https://nolijune.com",
+   "url": "https://nolijune.com",
+   "source": "IG reel Thu 12/3",
+   "source_link": "https://www.instagram.com/reel/DgfpldCTL8Q/",
+   "source_kind": "social"
+  },
+  {
+   "partner": true,
+   "urgency": "SOON",
    "found": "2026-11-30T12:45",
    "date": "2026-12-05",
    "day": "Sat 12/5",
@@ -836,6 +875,39 @@
   }
  ],
  "just_dropped": [
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-04T09:40",
+   "date": "2026-12-04",
+   "day": "Fri 12/4",
+   "time": "LIVE now",
+   "brand": "Averill",
+   "new": true,
+   "what": "New Monet's Garden mat is on their site.",
+   "tag": "mat",
+   "buy": "https://www.averillmahjong.com/products/monets-garden-mahjong-mat",
+   "url": "https://www.averillmahjong.com/products/monets-garden-mahjong-mat",
+   "source": "store",
+   "source_kind": "store"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-04T09:40",
+   "date": "2026-12-03",
+   "day": "Thu 12/3",
+   "time": "small restock (IG Thu 12/3 7pm ET)",
+   "brand": "Mahj Pit",
+   "restock": true,
+   "tag": "tiles",
+   "what": "Small restock of the Merry, Merry tiles.",
+   "buy": "https://mahjpit.co",
+   "url": "https://mahjpit.co",
+   "source": "IG post Thu 12/3",
+   "source_link": "https://www.instagram.com/p/DggYdEehUVP/",
+   "source_kind": "social"
+  },
   {
    "partner": true,
    "urgency": "NOW",
@@ -5110,7 +5182,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-03T22:25",
+ "updated": "2026-12-04T09:40",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",

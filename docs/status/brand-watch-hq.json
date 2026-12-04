@@ -27,13 +27,13 @@
   },
   {
    "partner": true,
-   "urgency": "SOON",
+   "urgency": "NOW",
    "found": "2026-12-03T13:50",
    "day": "Fri 12/4",
    "date": "2026-12-04",
    "time": "through Tue 12/15",
    "brand": "Charleston Mahjong Club",
-   "what": "12 Days of Mahj-mas at the Club: a new surprise each day from December 4 to 15. Details are kept secret until each day.",
+   "what": "12 Days of Mahj-mas at the Club is on now: a new surprise each day from December 4 to 15. Details are kept secret until each day.",
    "tag": "event",
    "source": "IG post Thu 12/3",
    "source_kind": "social",
@@ -43,6 +43,45 @@
   }
  ],
  "coming_soon": [
+  {
+   "partner": true,
+   "urgency": "SOON",
+   "found": "2026-12-04T09:40",
+   "date": "2026-12-07",
+   "day": "Mon 12/7",
+   "time": "9am CT",
+   "brand": "Bespoke Mahjong",
+   "what": "Brooks Brothers x Bespoke Mahjong drops Monday Dec 7 at 9 AM CT. Oxford White tiles and an Oxford White travel tiles kit are already listed on their site but can't be ordered yet.",
+   "tag": "tiles",
+   "new": true,
+   "buy": "https://www.bespokemahjong.com/products/bespoke-x-gray-malin-travel-tiles-kit-getaway-dogs-copy",
+   "url": "https://www.bespokemahjong.com/products/bespoke-x-gray-malin-travel-tiles-kit-getaway-dogs-copy",
+   "img": "https://cdn.shopify.com/s/files/1/0837/2142/1083/files/Untitled_design_-_1.jpg?v=1793292218",
+   "source": "IG reel Fri 12/4 10:09am ET + store read",
+   "source_kind": "social",
+   "handles": [
+    "bespoke-x-gray-malin-travel-tiles-kit-getaway-dogs-copy",
+    "bespoke-x-brooks-brothers-mahjong-tiles-bright-white"
+   ],
+   "source_link": "https://www.instagram.com/reel/Dgh4j0dxliI/"
+  },
+  {
+   "partner": true,
+   "urgency": "SOON",
+   "found": "2026-12-04T09:40",
+   "date": null,
+   "day": null,
+   "time": "Next week, day not announced",
+   "brand": "Noli June",
+   "new": true,
+   "tag": "new",
+   "what": "The 39th Collection: two new mats and two new tablecloths, coming next week.",
+   "buy": "https://nolijune.com",
+   "url": "https://nolijune.com",
+   "source": "IG reel Thu 12/3",
+   "source_link": "https://www.instagram.com/reel/DgfpldCTL8Q/",
+   "source_kind": "social"
+  },
   {
    "partner": true,
    "urgency": "SOON",
@@ -330,6 +369,39 @@
   {
    "partner": true,
    "urgency": "NOW",
+   "found": "2026-12-04T09:40",
+   "date": "2026-12-04",
+   "day": "Fri 12/4",
+   "time": "LIVE now",
+   "brand": "Averill",
+   "new": true,
+   "what": "New Monet's Garden mat is on their site.",
+   "tag": "mat",
+   "buy": "https://www.averillmahjong.com/products/monets-garden-mahjong-mat",
+   "url": "https://www.averillmahjong.com/products/monets-garden-mahjong-mat",
+   "source": "store",
+   "source_kind": "store"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-04T09:40",
+   "date": "2026-12-03",
+   "day": "Thu 12/3",
+   "time": "small restock (IG Thu 12/3 7pm ET)",
+   "brand": "Mahj Pit",
+   "restock": true,
+   "tag": "tiles",
+   "what": "Small restock of the Merry, Merry tiles.",
+   "buy": "https://mahjpit.co",
+   "url": "https://mahjpit.co",
+   "source": "IG post Thu 12/3",
+   "source_link": "https://www.instagram.com/p/DggYdEehUVP/",
+   "source_kind": "social"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
    "found": "2026-12-03T18:24",
    "date": "2026-12-03",
    "day": "Thu 12/3",
@@ -592,7 +664,7 @@
    "new": true,
    "buy": "https://www.ohmymahjong.com/products/envolee-mat-in-tube",
    "url": "https://www.ohmymahjong.com/products/envolee-mat-in-tube",
-   "img": "https://cdn.shopify.com/s/files/1/0680/9639/3500/files/Matt_envolee_c_25MP.jpg?v=1796248847",
+   "img": "https://cdn.shopify.com/s/files/1/0680/9639/3500/files/envolee-mat-in-tube-3317458.jpg?v=1796340967",
    "source": "store",
    "source_kind": "store",
    "added_by": "Main Dec 3 2:20pm: split the Dec 2 combined OMM card into one card per mat (Tiffany 2:11pm)"
@@ -610,7 +682,7 @@
    "new": true,
    "buy": "https://www.ohmymahjong.com/products/plume-and-bloom-mat-in-tube",
    "url": "https://www.ohmymahjong.com/products/plume-and-bloom-mat-in-tube",
-   "img": "https://cdn.shopify.com/s/files/1/0680/9639/3500/files/Matt_Plume_de_blume_b_25MP.jpg?v=1796248758",
+   "img": "https://cdn.shopify.com/s/files/1/0680/9639/3500/files/plume-and-bloom-mat-in-tube-9197486.jpg?v=1796340967",
    "source": "store",
    "source_kind": "store",
    "added_by": "Main Dec 3 2:20pm: split the Dec 2 combined OMM card into one card per mat (Tiffany 2:11pm)"
@@ -628,7 +700,7 @@
    "new": true,
    "buy": "https://www.ohmymahjong.com/products/flor-de-oro-mat-in-tube",
    "url": "https://www.ohmymahjong.com/products/flor-de-oro-mat-in-tube",
-   "img": "https://cdn.shopify.com/s/files/1/0680/9639/3500/files/Flor_de_Oro_Mat_Only_Shopify.jpg?v=1795192896",
+   "img": "https://cdn.shopify.com/s/files/1/0680/9639/3500/files/flor-de-oro-mat-in-tube-9376078.jpg?v=1796340968",
    "source": "store",
    "source_kind": "store",
    "added_by": "Main Dec 3 2:20pm: split the Dec 2 combined OMM card into one card per mat (Tiffany 2:11pm)"
@@ -646,7 +718,7 @@
    "new": true,
    "buy": "https://www.ohmymahjong.com/products/lily-mat-in-tube-copy",
    "url": "https://www.ohmymahjong.com/products/lily-mat-in-tube-copy",
-   "img": "https://cdn.shopify.com/s/files/1/0680/9639/3500/files/Matt_Alys_a.jpg?v=1791383824",
+   "img": "https://cdn.shopify.com/s/files/1/0680/9639/3500/files/alys-mat-in-tube-6608413.jpg?v=1796340967",
    "source": "store",
    "source_kind": "store",
    "added_by": "Main Dec 3 2:20pm: split the Dec 2 combined OMM card into one card per mat (Tiffany 2:11pm)"
@@ -664,7 +736,7 @@
    "new": true,
    "buy": "https://www.ohmymahjong.com/products/eloise-mat-in-tube",
    "url": "https://www.ohmymahjong.com/products/eloise-mat-in-tube",
-   "img": "https://cdn.shopify.com/s/files/1/0680/9639/3500/files/Matt_Eloise_A.jpg?v=1787242478",
+   "img": "https://cdn.shopify.com/s/files/1/0680/9639/3500/files/eloise-mat-in-tube-3166432.jpg?v=1796340968",
    "source": "store",
    "source_kind": "store",
    "added_by": "Main Dec 3 2:20pm: split the Dec 2 combined OMM card into one card per mat (Tiffany 2:11pm)"
@@ -1406,50 +1478,6 @@
    "partner": true,
    "urgency": "NOW",
    "found": "2026-11-30T09:26",
-   "date": "2026-11-26",
-   "day": "Thu 11/26",
-   "time": "LIVE now",
-   "brand": "Miss Mahjong",
-   "what": "New on their site: Miss Cowgirl Americana + Gingham + Peach Sorbet Racks Bundle.",
-   "tag": "racks",
-   "new": true,
-   "buy": "https://missmahjong.com/products/miss-cowgirl-americana-gingham-peach-sorbet-racks-bundle",
-   "url": "https://missmahjong.com/products/miss-cowgirl-americana-gingham-peach-sorbet-racks-bundle",
-   "img": "https://cdn.shopify.com/s/files/1/0653/2294/2602/files/Miss-Cowgirl-Americana-Gingham-Mat-Peach-Sorbet-Acrylic-Racks-Black-Friday-Bundle.png?v=1795563140",
-   "source": "store",
-   "source_kind": "store",
-   "added_by": "brand_watch_autoadd (store read, no judgement step)",
-   "handles": [
-    "miss-cowgirl-americana-gingham-peach-sorbet-racks-bundle"
-   ]
-  },
-  {
-   "partner": true,
-   "urgency": "NOW",
-   "found": "2026-11-30T09:26",
-   "date": "2026-11-26",
-   "day": "Thu 11/26",
-   "time": "LIVE now",
-   "brand": "Britt Mills",
-   "what": "New tile sets on their site: Good Taste. Better Tiles. Magnet, I have a type Magnet (Olive), I have a type Magnet (Oxblood).",
-   "tag": "tiles",
-   "new": true,
-   "buy": "https://brittmillsdesign.com/products/good-taste-better-tiles-mahjong-magnet",
-   "url": "https://brittmillsdesign.com/products/good-taste-better-tiles-mahjong-magnet",
-   "img": "https://cdn.shopify.com/s/files/1/1184/0004/files/IvoryMahjongTilesonaVintageFridge-1.png?v=1795709416",
-   "source": "store",
-   "source_kind": "store",
-   "added_by": "brand_watch_autoadd (store read, no judgement step)",
-   "handles": [
-    "good-taste-better-tiles-mahjong-magnet",
-    "i-have-a-type-mahjong-magnet-2",
-    "i-have-a-type-mahjong-magnet-1"
-   ]
-  },
-  {
-   "partner": true,
-   "urgency": "NOW",
-   "found": "2026-11-30T09:26",
    "date": "2026-11-27",
    "day": "Fri 11/27",
    "time": "LIVE now",
@@ -1766,7 +1794,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-03T18:30",
+ "updated": "2026-12-04T09:40",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
@@ -1786,6 +1814,15 @@
    "kind": "collab",
    "what": "Crate & Barrel exclusive Classic Tortoise tile collab seen in store",
    "url": "https://www.instagram.com/reel/DgftBcJByoa/",
+   "src": "instagram"
+  },
+  {
+   "date": "2026-12-03",
+   "brand": "Bam Bird Boutique",
+   "partner": true,
+   "kind": "collab",
+   "what": "Crate & Barrel exclusive Classic Tortoise collab seen in store",
+   "url": "https://www.instagram.com/p/DgftBcJByoa/",
    "src": "instagram"
   },
   {
@@ -1996,15 +2033,6 @@
    "src": "instagram"
   },
   {
-   "date": "2026-11-29",
-   "brand": "Averill",
-   "partner": true,
-   "kind": "sale",
-   "what": "Somewhere on Main Street, the band is warming up. 🎄\nA Christmas Parade on Main Street brings the hometown parade to your table: drummers on the Jokers, a Ferris",
-   "url": "https://www.instagram.com/p/DgUhj7Bm3Vx/",
-   "src": "instagram"
-  },
-  {
    "brand": "Mahjong Studios",
    "what": "Black Friday: 30% off with Mahjong Studios' own Black Friday code, shown on their site now, plus free US shipping over $49.",
    "partner": true,
@@ -2091,9 +2119,9 @@
   "Bougie Mahjong",
   "Piper Chase Studios"
  ],
- "updatedAt": "2026-12-03T23:25:33+00:00",
+ "updatedAt": "2026-12-04T14:26:43+00:00",
  "sources": {
-  "store_run": "2026-12-03T23:24:25+00:00",
-  "ig_run": "2026-12-03T18:28:45.864838+00:00"
+  "store_run": "2026-12-04T14:24:07+00:00",
+  "ig_run": "2026-12-03T23:25:57.546512+00:00"
  }
 }
