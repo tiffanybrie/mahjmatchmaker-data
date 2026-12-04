@@ -1659,6 +1659,20 @@
    "post": "https://www.instagram.com/p/DgfO70eupvr/",
    "posted": "2026-12-02/03",
    "what": "Post"
+  },
+  {
+   "date": "2026-12-03",
+   "brand": "Charleston Mahjong Club",
+   "post": "(Favorites feed, URL not captured)",
+   "posted": "2026-12-03/04",
+   "what": "Day 1 Mahj-mas post (free shufflers), posted ~12-03 evening ET"
+  },
+  {
+   "date": "2026-12-03",
+   "brand": "Peace Love Mahjong",
+   "post": "(Favorites feed, URL not captured)",
+   "posted": "2026-12-03/04",
+   "what": "Holiday rack pets back in stock reel"
   }
  ],
  "approved": [],
@@ -2380,6 +2394,16 @@
      "bubble": "Their Crate & Barrel exclusive Classic Tortoise tiles are so pretty! Code MAHJMATCH for 10% off."
     }
    ]
+  },
+  {
+   "date": "2026-12-03",
+   "time_et": "22:2x (fired 03:22 UTC 12-04)",
+   "list_sent": false,
+   "list_items": 0,
+   "format": "no new list; today's list already sent 14:24 ET",
+   "likes_done": 2,
+   "method": "Favorites feed, manual single clicks, each confirmed filled heart; no action block. Skipped thetableoftheday + 2 others (partner coauthor not confirmed). Stopped after 2 to keep volume modest; the 9 older unliked items listed in the 14:24 run (and 11-24..12-02) are still undone.",
+   "repo_note": "Recipe in main CLAUDE.md worked."
   }
  ]
 }
