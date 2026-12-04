@@ -1,4 +1,4 @@
-# Mahj Watch: what's new across brands (last 10 days, run Dec 04 14:26 UTC)
+# Mahj Watch: what's new across brands (last 10 days, run Dec 04 18:28 UTC)
 
 Instagram (partner first). Store-watcher lines: docs/status/partner-launches.md.
 
@@ -22,10 +22,6 @@ Instagram (partner first). Store-watcher lines: docs/status/partner-launches.md.
 - **LoveShackFancy** [non-partner] · 2026-12-01 · On set: new collection launching 12.02.26 👀✨ · https://www.instagram.com/p/DgYpwtLFrV7/
 
 ## Launch
-- **Oh My Mahjong** [partner] · 2026-11-24 · PLAY MAHJONG BY OMM IS LIVE IN THE APP STORE! · https://www.instagram.com/reel/DgIhEUVDWVr/
-- **Oh My Mahjong** [partner] · 2026-11-24 · PLAY MAHJONG BY OMM IS LIVE IN THE APP STORE! · https://www.instagram.com/reel/DgIhEUVDWVr/
-- **Oh My Mahjong** [partner] · 2026-11-24 · PLAY MAHJONG BY OMM IS LIVE IN THE APP STORE! · https://www.instagram.com/reel/DgIhEUVDWVr/
-- **Mahjilune** [partner] · 2026-11-24 · Hello mahj friends! Our very first collection is here, and we couldn't be more excited to share it with you! Whether you're hosting a New Year's game night, cel · https://www.instagram.com/p/DgIkTs2CECp/
 - **YOLO Mahjong** [partner] · 2026-11-25 · 🌟 🌟 🌟 🌟 🌟 5 star review from Beau:   We absolutely love our Journey to the West mahjong tiles!  We couldn’t wait to receive our tiles and the finished product e · https://www.instagram.com/p/DgJjO9zDZaK/
 - **YOLO Mahjong** [partner] · 2026-11-25 · 🌟 🌟 🌟 🌟 🌟 5 star review from Beau:  We absolutely love our Journey to the West mahjong tiles!  We couldn’t wait to receive our tiles and the finished product ex · https://www.instagram.com/p/DgJjO9zDZaK/
 - **YOLO Mahjong** [partner] · 2026-11-25 · 🌟 🌟 🌟 🌟 🌟 5 star review from Beau:   We absolutely love our Journey to the West mahjong tiles!  We couldn’t wait to receive our tiles and the finished product e · https://www.instagram.com/p/DgJjO9zDZaK/
@@ -63,15 +59,11 @@ Instagram (partner first). Store-watcher lines: docs/status/partner-launches.md.
 - **Noli June** [partner] · 2026-12-03 · dates: JUNE 39th · Something is coming to the table. Two new mats. Two new tablecloths. Thirty-nine reasons, and we’re keeping every one of them to ourselves until next week.  Com · https://www.instagram.com/reel/DgfpldCTL8Q/
 - **Tigre de Tartán** [partner] (image-only brand: never type its name) · 2026-12-03 · All of our seasonal designs are in-stock and ready to ship · https://www.instagram.com/reel/DgeNxniuEQD/
 - **Tigre de Tartán** [partner] (image-only brand: never type its name) · 2026-12-04 · In-stock and ready to ship: Holiday styles that will turn up the wow factor at all of your merry gatherings! · https://www.instagram.com/reel/DggfnC6M1WJ/
-- **Mahj Tile Haus** [non-partner] · 2026-11-24 · Introducing Mahj Tile Haus x Rosemary Beach. The Rosemary Beach Collection is now available. · https://www.instagram.com/reel/DgIjFt0R_TC/
-- **Mahj Tile Haus** [non-partner] · 2026-11-24 · Introducing Mahj Tile Haus × Rosemary Beach®, a collection inspired by a town unlike any other.  From its enchanting, tree-lined boardwalks and iconic architect · https://www.instagram.com/reel/DgIjFt0R_TC/
-- **Mahj Tile Haus** [non-partner] · 2026-11-24 · Introducing Mahj Tile Haus × Rosemary Beach®, a collection inspired by a town unlike any other.  From its enchanting, tree-lined boardwalks and iconic architect · https://www.instagram.com/reel/DgIjFt0R_TC/
-- **Mahj Tile Haus** [non-partner] · 2026-11-24 · Introducing Mahj Tile Haus × Rosemary Beach®, a collection inspired by a town unlike any other.  From its enchanting, tree-lined boardwalks and iconic architect · https://www.instagram.com/reel/DgIjFt0R_TC/
-- **Mahj Tile Haus** [non-partner] · 2026-11-24 · Introducing Mahj Tile Haus × Rosemary Beach®, a collection inspired by a town unlike any other.  From its enchanting, tree-lined boardwalks and iconic architect · https://www.instagram.com/reel/DgIjFt0R_TC/
-- **Mahj Tile Haus** [non-partner] · 2026-11-24 · Introducing Mahj Tile Haus x Rosemary Beach, a collection inspired by a town unlike any other. From its enchanting, tree-lined boardwalks and iconic architectur · https://www.instagram.com/reel/DgIjFt0R_TC/
+- **Tigre de Tartán** [partner] (image-only brand: never type its name) · 2026-12-04 · In-stock and ready to ship holiday styles · https://www.instagram.com/reel/DggfnC6M1WJ/
 - **Mahj Tile Haus** [non-partner] · 2026-12-02 · You asked, they’re here! ✨  A little holiday magic meets coastal charm with our Coral & Coast Holiday Supplement tiles, featuring the beloved Aqua Pearl tile ba · https://www.instagram.com/reel/DgbSrywRSBw/
 - **Mahj Tile Haus** [non-partner] · 2026-12-02 · All wrapped up in a little Mahj magic! Discover our Coral & Coast Holiday Supplement, designed to complement your beloved year-round set. Both available now, ju · https://www.instagram.com/p/Dgdggj3G9pX/
 - **Mahj Tile Haus** [non-partner] · 2026-12-02 · You asked, they're here! A little holiday magic meets coastal charm with our Coral & Coast Holiday Supplement tiles, featuring the beloved Aqua Pearl tile back. · https://www.instagram.com/reel/DgbSrywRSBw/
+- **Mahj Tile Haus** [non-partner] · 2026-12-03 · Coral & Coast Holiday Supplement and Year-Round set available now · https://www.instagram.com/reel/DggSMcUR2zb/
 
 ## Restock
 - **Mahj Squad** [partner] · 2026-11-26 · Transparent lucite racks just had a small restock! Get these crystal clear beauties before they're gone again! #mahjong #mahjongtable #mahjongstyle #mahjongrack · https://www.instagram.com/reel/DgL-J5Bhj30/
@@ -80,6 +72,7 @@ Instagram (partner first). Store-watcher lines: docs/status/partner-launches.md.
 - **Tigre de Tartán** [partner] (image-only brand: never type its name) · 2026-12-02 · We are quietly putting out mahjpit.co 's Merry Merry tiles on the site. If you're on the hunt- visit tigredetartan.com and try your luck at our periodic restock · https://www.instagram.com/reel/DgdL-cIuXXF/
 - **Peace Love Mahjong** [partner] · 2026-12-04 · That’s right, holiday rack pets are back in stock for a limited time!!! Grab yours now before they sell out again! ❤️ · https://www.instagram.com/reel/DggkLCTTlsa/
 - **Mahj Pit** [partner] · 2026-12-04 · Small restock of our Merry, Merry tiles mahjpit.co · https://www.instagram.com/p/DggYdEehUVP/
+- **Peace Love Mahjong** [partner] · 2026-12-04 · Holiday rack pets back in stock for a limited time · https://www.instagram.com/reel/DggkLCTTlsa/
 
 ## Preorder
 - **Bam Bird Boutique** [partner] · 2026-11-25 · dates: 11/26, December 10 · THE TIME HAS COME. INDI-LET’S-GOOOOOOOOOO!!! 🥂  The wait is FINALLY over! Deco Indigo will officially be available for purchase on Thanksgiving, Thursday 11/26, · https://www.instagram.com/reel/DgJNALCRrDM/
@@ -100,18 +93,12 @@ Instagram (partner first). Store-watcher lines: docs/status/partner-launches.md.
 
 ## Sale
 - **Peace Love Mahjong** [partner] · 2026-11-24 · Buy More Save More sale LIVE, free shipping first time · https://www.instagram.com/p/DgIsm0_zoam/
-- **Virora Mahjong** [partner] · 2026-11-24 · dates: Nov 24, Nov 25 · Florielle giveaway Nov 24-27; 20% off Florielle from Nov 25 5PM PST · https://www.instagram.com/p/DgIcQUrITBn/
 - **Peace Love Mahjong** [partner] · 2026-11-24 · Our Buy More, Save More SALE is LIVE!!! And we’re offering free shipping for the first time ever!! ❤️💚 Happy shopping, ladies! · https://www.instagram.com/p/DgIsm0_zoam/
-- **Virora Mahjong** [partner] · 2026-11-24 · dates: November 24, November 25 · THANKSGIVING GIVEAWAY 🍂  This Thanksgiving, we want to take a moment to thank our wonderful Mahjong community for all your love and support.  As a little thank- · https://www.instagram.com/p/DgIcQUrITBn/
 - **Peace Love Mahjong** [partner] · 2026-11-24 · Our Buy More, Save More SALE is LIVE!!! And we’re offering free shipping for the first time ever!! ❤️💚 Happy shopping, ladies! · https://www.instagram.com/p/DgIsm0_zoam/
 - **Mahjong by SI** [partner] · 2026-11-24 · dates: November 27, November 30 · 🚨 THE BLACK FRIDAY COUNTDOWN IS ON! 🚨 Your favorite mahjong mats, can’t-miss deals, and FOUR DAYS to shop your favorites!   Trust us, this is one sale you'll wa · https://www.instagram.com/reel/DgI0SkwBgAf/
 - **Peace Love Mahjong** [partner] · 2026-11-24 · Our Buy More, Save More SALE is LIVE!!! And we’re offering free shipping for the first time ever!! ❤️💚 Happy shopping, ladies! · https://www.instagram.com/p/DgIsm0_zoam/
-- **Virora Mahjong** [partner] · 2026-11-24 · dates: November 24, November 25 · THANKSGIVING GIVEAWAY. This Thanksgiving, we want to take a moment to thank our wonderful Mahjong community... giving away one of our butterfly-inspired Mahjong · https://www.instagram.com/p/DgIcQUrITBn/
 - **Peace Love Mahjong** [partner] · 2026-11-24 · Buy More Save More SALE LIVE; free shipping. · https://www.instagram.com/p/DgIsm0_zoam/
-- **Virora Mahjong** [partner] · 2026-11-24 · dates: November 24, November 25 · The giveaway has officially ended!  THANKSGIVING GIVEAWAY 🍂 This Thanksgiving, we want to take a moment to thank our wonderful Mahjong community for all your lo · https://www.instagram.com/p/DgIcQUrITBn/
-- **Virora Mahjong** [partner] · 2026-11-24 · dates: November 24, November 25 · The giveaway has officially ended! THANKSGIVING GIVEAWAY. We’re giving away one of our butterfly-inspired Mahjong sets — Florielle! HOW TO ENTER: Follow, Like,  · https://www.instagram.com/p/DgIcQUrITBn/
 - **Peace Love Mahjong** [partner] · 2026-11-24 · Our Buy More, Save More SALE is LIVE!!! And we’re offering free shipping for the first time ever!! ❤️💚 Happy shopping, ladies! · https://www.instagram.com/p/DgIsm0_zoam/
-- **Virora Mahjong** [partner] · 2026-11-24 · dates: November 24, November 25 · The giveaway has officially ended!  THANKSGIVING GIVEAWAY 🍂 This Thanksgiving, we want to take a moment to thank our wonderful Mahjong community for all your lo · https://www.instagram.com/p/DgIcQUrITBn/
 - **Noli June** [partner] · 2026-11-24 · dates: Nov 30 · lol jk 😂 I love making content for you. Grab the girls and save up to $376 🖤 Now thru Nov 30. Comment FRIDAY for the link 🔗  Table: Our Sue Adores a Scallop Mah · https://www.instagram.com/p/DgJFGAdm1XT/
 - **Peace Love Mahjong** [partner] · 2026-11-24 · Our Buy More, Save More SALE is LIVE!!! And we’re offering free shipping for the first time ever!! ❤️💚 Happy shopping, ladies! · https://www.instagram.com/p/DgIsm0_zoam/
 - **Oh My Mahjong** [partner] · 2026-11-25 · Our Black Friday sale starts is here! Comment DEALS to shop. 🛍️  Spend $250 → 15% off Spend $500 → 20% off Spend $750 → 25% off  Plus, get a free tote bag with  · https://www.instagram.com/reel/DgK6Q40Sthp/
@@ -298,6 +285,9 @@ Instagram (partner first). Store-watcher lines: docs/status/partner-launches.md.
 - **Bam Bird Boutique** [partner] · 2026-12-03 · Crate & Barrel exclusive Classic Tortoise collab seen in store · https://www.instagram.com/p/DgftBcJByoa/
 - **Bam Bird Boutique** [partner] · 2026-12-03 · Come with us to track down our Crate & Barrel exclusive Classic Tortoise tile collab!  The set brings together our signature Classic Tortoise symbols and icons  · https://www.instagram.com/reel/DgftBcJByoa/
 - **Anders Ruff** [partner] · 2026-12-03 · The little details that make us fall in love… 🩵💍  Diamond rings, delicate lovebirds, wax-sealed love notes, wedding cakes and interlocking gold hearts. Every in · https://www.instagram.com/p/DgfZsq4AVvT/
+- **Bam Bird Boutique** [partner] · 2026-12-03 · Crate & Barrel exclusive Classic Tortoise tile collab on display in stores · https://www.instagram.com/reel/DgftBcJByoa/
 - **Bespoke Mahjong** [partner] · 2026-12-04 · dates: December 7 · Deal him in. 🀄️  A classic game, dressed by Brooks Brothers.  Brooks Brothers x Bespoke Mahjong Drops December 7 at 9 AM CT.⏰  Preview the collection at www.bes · https://www.instagram.com/reel/Dgh4j0dxliI/
+- **Bespoke Mahjong** [partner] · 2026-12-04 · dates: December 7 · Brooks Brothers x Bespoke Mahjong drops December 7 at 9 AM CT · https://www.instagram.com/reel/Dgh4j0dxliI/
+- **Anders Ruff** [partner] · 2026-12-04 · Behind the Shoot: Something Blue brides (Trista Sutter collab) · https://www.instagram.com/reel/DgiKyLSTpgE/
 
-Store watcher items in window: 112
+Store watcher items in window: 113

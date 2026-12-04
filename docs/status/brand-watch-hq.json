@@ -7,30 +7,6 @@
    "found": "2026-12-03T13:50",
    "day": "Fri 12/4",
    "date": "2026-12-04",
-   "time": "10am CT",
-   "brand": "Mahj Mood",
-   "what": "NEW 20\" wooden scalloped racks in 5 winter colors: Mauve, Slate Blue, Mint, Greige and Almost Black. They are in stock and ready to ship when they go live Friday 12/4 at 10am CT.",
-   "tag": "racks",
-   "new": true,
-   "buy": "https://mahjmood.com/products/double-wooden-mahjong-racks",
-   "url": "https://mahjmood.com/products/double-wooden-mahjong-racks",
-   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/mahj-mood-wooden-racks/mahj-mood-wooden-racks-ig-story-nov12.jpg",
-   "source": "email + IG reel Thu 12/3",
-   "source_kind": "email",
-   "source_link": "https://www.instagram.com/reel/DgfYK82RiLX/",
-   "history": [
-    {
-     "found": "2026-11-12T12:50",
-     "what": "Wooden racks in new colors were teased for the end of November, no date."
-    }
-   ]
-  },
-  {
-   "partner": true,
-   "urgency": "NOW",
-   "found": "2026-12-03T13:50",
-   "day": "Fri 12/4",
-   "date": "2026-12-04",
    "time": "through Tue 12/15",
    "brand": "Charleston Mahjong Club",
    "what": "12 Days of Mahj-mas at the Club is on now: a new surprise each day from December 4 to 15. Details are kept secret until each day.",
@@ -43,6 +19,38 @@
   }
  ],
  "coming_soon": [
+  {
+   "partner": true,
+   "urgency": "LATER",
+   "found": "2026-12-04T13:30",
+   "day": "",
+   "date": "",
+   "brand": "Mahj & Vine",
+   "what": "New Petal Parade mat (blush, coral and pink blooms around a grasscloth herringbone center). No date yet.",
+   "tag": "mat",
+   "new": true,
+   "source": "IG post Thu 12/3",
+   "source_kind": "social",
+   "source_link": "https://www.instagram.com/p/Dgf1JY8jYJ4/",
+   "url": "https://www.instagram.com/p/Dgf1JY8jYJ4/"
+  },
+  {
+   "partner": true,
+   "urgency": "LATER",
+   "found": "2026-12-04T12:58",
+   "day": "",
+   "date": "",
+   "time": "No date yet",
+   "brand": "Miss Mahjong",
+   "new": true,
+   "tag": "tiles",
+   "what": "Miss Mahjong says Heirloom has arrived at their warehouse. No product name or date yet.",
+   "url": "https://www.missmahjong.com",
+   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/miss-mahjong-heirloom/story-truck-2026-12-04.jpg",
+   "source": "IG story",
+   "source_kind": "social",
+   "source_link": "https://www.instagram.com/stories/missmahjongofficial/"
+  },
   {
    "partner": true,
    "urgency": "SOON",
@@ -150,21 +158,6 @@
      "what": "My Fair Mahjong is teasing something new. No name or date yet."
     }
    ]
-  },
-  {
-   "partner": true,
-   "urgency": "SOON",
-   "found": "2026-11-22T20:45",
-   "day": "",
-   "date": "",
-   "source": "IG story",
-   "source_kind": "social",
-   "brand": "Miss Mahjong",
-   "what": "Hallmark x Miss Mahjong holiday mat Joy To Your World (a snowy village print) is arriving any day. No exact date yet.",
-   "tag": "mat",
-   "new": true,
-   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/b6d5785ebc9ddb4ad47030019cb3f95ee3f97f63/assets/launches/miss-mahjong-hallmark-joy-to-your-world/story-2026-11-22-2040.jpg",
-   "found_note": "Winter Berry went live 12/3 (see just dropped)"
   },
   {
    "date": "",
@@ -366,6 +359,100 @@
   }
  ],
  "just_dropped": [
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-04T13:30",
+   "day": "Fri 12/4",
+   "date": "2026-12-04",
+   "time": "LIVE now",
+   "brand": "Let's Mahj On",
+   "what": "New on their site: four Let's Get Wild mats (Cheetah, Safari, Safari Border and Zebra) to go with the Let's Get Wild tile set.",
+   "tag": "mat",
+   "new": true,
+   "buy": "https://www.letsmahj-on.com/products/wild-cheetah-mahjong-mat",
+   "url": "https://www.letsmahj-on.com/products/wild-cheetah-mahjong-mat",
+   "source": "store",
+   "source_kind": "store",
+   "handles": [
+    "wild-cheetah-mahjong-mat",
+    "lets-get-wild-wild-safari-mahjong-mat",
+    "lets-get-wild-safari-border-mahjong-mat",
+    "lets-get-wild-zebra-mahjong-mat"
+   ]
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-04T13:30",
+   "day": "Thu 12/3",
+   "date": "2026-12-03",
+   "time": "Out now",
+   "brand": "Miss Mahjong",
+   "what": "NEW Joy To Your World holiday mat (Hallmark x Miss Mahjong, a snowy village print) is on their site.",
+   "tag": "mat",
+   "new": true,
+   "buy": "https://missmahjong.com/products/joy-to-your-world-mahjong-playing-mat",
+   "url": "https://missmahjong.com/products/joy-to-your-world-mahjong-playing-mat",
+   "source": "store",
+   "source_kind": "store",
+   "history": [
+    {
+     "found": "2026-11-22T20:45",
+     "what": "Hallmark x Miss Mahjong holiday mat Joy To Your World is arriving any day. No exact date yet."
+    }
+   ],
+   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/b6d5785ebc9ddb4ad47030019cb3f95ee3f97f63/assets/launches/miss-mahjong-hallmark-joy-to-your-world/story-2026-11-22-2040.jpg"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-04T13:24",
+   "date": "2026-12-04",
+   "day": "Fri 12/4",
+   "time": "LIVE now",
+   "brand": "Let's Mahj On",
+   "what": "New on their site: Game.Set.Mahj! Tennis Mat.",
+   "tag": "mat",
+   "new": true,
+   "buy": "https://www.letsmahj-on.com/products/game-set-mahj-mahjong-mat",
+   "url": "https://www.letsmahj-on.com/products/game-set-mahj-mahjong-mat",
+   "img": "https://cdn.shopify.com/s/files/1/0599/5475/7737/files/Screenshot2026-12-04at11.25.38AM.png?v=1796402732",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "brand_watch_autoadd (store read, no judgement step)",
+   "handles": [
+    "game-set-mahj-mahjong-mat"
+   ]
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-04T12:58",
+   "day": "Fri 12/4",
+   "date": "2026-12-04",
+   "time": "LIVE since 10am CT",
+   "brand": "Mahj Mood",
+   "what": "NEW 20\" wooden scalloped racks in 5 winter colors are out now: Mauve, Slate Blue, Mint, Greige and Almost Black. Limited supply of each color.",
+   "tag": "racks",
+   "new": true,
+   "buy": "https://mahjmood.com/products/double-wooden-mahjong-racks",
+   "url": "https://mahjmood.com/products/double-wooden-mahjong-racks",
+   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/mahj-mood-wooden-racks/mahj-mood-wooden-racks-ig-story-nov12.jpg",
+   "source": "IG story Fri 12/4",
+   "source_kind": "email",
+   "source_link": "https://www.instagram.com/reel/DgfYK82RiLX/",
+   "history": [
+    {
+     "found": "2026-12-03T13:50",
+     "what": "Wooden scalloped racks announced for Fri 12/4 at 10am CT."
+    },
+    {
+     "found": "2026-11-12T12:50",
+     "what": "Wooden racks in new colors were teased for the end of November, no date."
+    }
+   ]
+  },
   {
    "partner": true,
    "urgency": "NOW",
@@ -1794,7 +1881,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-04T09:40",
+ "updated": "2026-12-04T13:30",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
@@ -1807,6 +1894,42 @@
  ],
  "_order_note": "`order` (Nov 22 2026) sorts brand cards inside a section, low first; items without it are 50 and keep the builder's usual order. Black Friday: 11-19 = MAHJMATCH works on top of the sale, 21-29 = not confirmed yet, 31-39 = the brand has no working MAHJMATCH code yet, 90 = the sale does not stack with MAHJMATCH (bottom). Give every new Black Friday item one of these.",
  "auto": [
+  {
+   "date": "2026-12-04",
+   "brand": "Bespoke Mahjong",
+   "partner": true,
+   "kind": "collab",
+   "what": "Deal him in. 🀄️\n\nA classic game, dressed by Brooks Brothers.\n\nBrooks Brothers x Bespoke Mahjong\nDrops December 7 at 9 AM CT.⏰\n\nPreview the collection at www.bes",
+   "url": "https://www.instagram.com/reel/Dgh4j0dxliI/",
+   "src": "instagram"
+  },
+  {
+   "date": "2026-12-04",
+   "brand": "Peace Love Mahjong",
+   "partner": true,
+   "kind": "restock",
+   "what": "That’s right, holiday rack pets are back in stock for a limited time!!! Grab yours now before they sell out again! ❤️",
+   "url": "https://www.instagram.com/reel/DggkLCTTlsa/",
+   "src": "instagram"
+  },
+  {
+   "date": "2026-12-04",
+   "brand": "Tigre de Tartán",
+   "partner": true,
+   "kind": "launch",
+   "what": "In-stock and ready to ship: Holiday styles that will turn up the wow factor at all of your merry gatherings!",
+   "url": "https://www.instagram.com/reel/DggfnC6M1WJ/",
+   "src": "instagram"
+  },
+  {
+   "date": "2026-12-04",
+   "brand": "Bespoke Mahjong",
+   "partner": true,
+   "kind": "launch",
+   "what": "Bespoke X Brooks Brothers Mahjong Tiles - Oxford White",
+   "url": "https://www.bespokemahjong.com/products/bespoke-x-brooks-brothers-mahjong-tiles-bright-white",
+   "src": "store"
+  },
   {
    "date": "2026-12-03",
    "brand": "Bam Bird Boutique",
@@ -1823,6 +1946,33 @@
    "kind": "collab",
    "what": "Crate & Barrel exclusive Classic Tortoise collab seen in store",
    "url": "https://www.instagram.com/p/DgftBcJByoa/",
+   "src": "instagram"
+  },
+  {
+   "date": "2026-12-03",
+   "brand": "Amanda Toppe",
+   "partner": true,
+   "kind": "launch",
+   "what": "Hanukkah comes early this year! 💙\n\nMy acrylic Judaica blocks are IN STOCK and ready to ship the next business day, so there’s still time to get something specia",
+   "url": "https://www.instagram.com/p/DgfQoTZFQ3r/",
+   "src": "instagram"
+  },
+  {
+   "date": "2026-12-03",
+   "brand": "Noli June",
+   "partner": true,
+   "kind": "launch",
+   "what": "Something is coming to the table. Two new mats. Two new tablecloths. Thirty-nine reasons, and we’re keeping every one of them to ourselves until next week.\n\nCom",
+   "url": "https://www.instagram.com/reel/DgfpldCTL8Q/",
+   "src": "instagram"
+  },
+  {
+   "date": "2026-12-03",
+   "brand": "Noli June",
+   "partner": true,
+   "kind": "sale",
+   "what": "Comment LADIES for 10% off our FALALADIES Winter Collection ❄️\n\nOur Sue Adores a Scallop Mahjong Table, NOW TAKING ORDERS, SHIPPING NATIONWIDE 🤍 Comment TABLE f",
+   "url": "https://www.instagram.com/reel/DgfUQbpTXNR/",
    "src": "instagram"
   },
   {
@@ -1970,69 +2120,6 @@
    "src": "instagram"
   },
   {
-   "date": "2026-11-30",
-   "brand": "Peace Love Mahjong",
-   "partner": true,
-   "kind": "sale",
-   "what": "Our CYBER SALE is live and it’s a good one!!! Last day to grab PLM goodies on sale!",
-   "url": "https://www.instagram.com/p/DgYATnezP6q/",
-   "src": "instagram"
-  },
-  {
-   "date": "2026-11-30",
-   "brand": "Mahj & Vine",
-   "partner": true,
-   "kind": "sale",
-   "what": "A little Cyber Monday treat for our mahjong lovers! 🩷🀄️\n\nGive the gift of colorful game days this holiday season, or pick up that mat you've been eyeing!\n\n✨ Sig",
-   "url": "https://www.instagram.com/p/DgXWr8vlo4F/",
-   "src": "instagram"
-  },
-  {
-   "date": "2026-11-30",
-   "brand": "The Mahjong House",
-   "partner": true,
-   "kind": "sale",
-   "what": "Thankful Sale Last Chance!\n30% off with code THANKS30\nSale ends soon—shop now at TheMahjongHouse.com\n\n#mahjong #themahjonghouse #mahjongsale #sale #thankful",
-   "url": "https://www.instagram.com/p/DgXsVvrh4yV/",
-   "src": "instagram"
-  },
-  {
-   "date": "2026-11-30",
-   "brand": "Bam! Let's Mahjong",
-   "partner": true,
-   "kind": "launch",
-   "what": "Mahjong looks good on the go! Meet our Palm Royale Travel Mahjong Set - a little Palm Beach glamour wherever life takes you! Each travel set comes complete with",
-   "url": "https://www.instagram.com/p/DgX4y--ERko/",
-   "src": "instagram"
-  },
-  {
-   "date": "2026-11-30",
-   "brand": "Rebecca Illustrated",
-   "partner": true,
-   "kind": "sale",
-   "what": "Opened (2!!) little shops in Charleston and filled it with all the things I love to make. Come by and have a look, darling. I think you’ll find it absolutely fa",
-   "url": "https://www.instagram.com/reel/DgYS-k5Pxd9/",
-   "src": "instagram"
-  },
-  {
-   "date": "2026-11-30",
-   "brand": "Anders Ruff",
-   "partner": true,
-   "kind": "launch",
-   "what": "Merry Money – Christmas Auction Game & Play Money Printable",
-   "url": "https://shop.andersruff.com/products/merry-money-christmas-auction-game-play-money-printable",
-   "src": "store"
-  },
-  {
-   "date": "2026-11-29",
-   "brand": "My Fair Mahjong",
-   "partner": true,
-   "kind": "sale",
-   "what": "Add to cart, add to cart, add to cart…🛒😉\n\nConsider this your sign to grab everything on your mahjong wish list!\n\nThere’s still time to shop our My Fair Holiday ",
-   "url": "https://www.instagram.com/reel/DgVAU9PBQyA/",
-   "src": "instagram"
-  },
-  {
    "brand": "Mahjong Studios",
    "what": "Black Friday: 30% off with Mahjong Studios' own Black Friday code, shown on their site now, plus free US shipping over $49.",
    "partner": true,
@@ -2119,9 +2206,9 @@
   "Bougie Mahjong",
   "Piper Chase Studios"
  ],
- "updatedAt": "2026-12-04T14:26:43+00:00",
+ "updatedAt": "2026-12-04T18:27:51+00:00",
  "sources": {
-  "store_run": "2026-12-04T14:24:07+00:00",
-  "ig_run": "2026-12-03T23:25:57.546512+00:00"
+  "store_run": "2026-12-04T18:24:26+00:00",
+  "ig_run": "2026-12-04T14:26:43.989757+00:00"
  }
 }

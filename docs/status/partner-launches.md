@@ -1,13 +1,27 @@
-# Partner launches & restocks (2026-12-04 14:24 UTC)
+# Partner launches & restocks (2026-12-04 18:24 UTC)
 
-## Since last run: 3 to act on
-- **NEW** Bespoke Mahjong · Bespoke X Brooks Brothers Travel Tiles Kit - OXFORD WHITE (travel tiles) · https://www.bespokemahjong.com/products/bespoke-x-gray-malin-travel-tiles-kit-getaway-dogs-copy
-- **NEW** Bespoke Mahjong · Bespoke X Brooks Brothers Mahjong Tiles - Oxford White (tiles) · https://www.bespokemahjong.com/products/bespoke-x-brooks-brothers-mahjong-tiles-bright-white
-- **NEW** Averill · The Averill Mahjong Mat — Monet's Garden (mat) · https://www.averillmahjong.com/products/monets-garden-mahjong-mat
+## Since last run: 11 to act on
+- **RESTOCK** Britt Mills · Bella II Tablecloth (mat) · 55"x55" - Polyester · https://brittmillsdesign.com/products/bella-ii-tablecloth
+- **NEW** Let's Mahj On · Game.Set.Mahj! Tennis Mahjong Mat (mat) · https://www.letsmahj-on.com/products/game-set-mahj-mahjong-mat
+- **NEW** Let's Mahj On · Let's Get Wild! Cheetah Mahjong Mat (mat) · https://www.letsmahj-on.com/products/wild-cheetah-mahjong-mat
+- **NEW** Let's Mahj On · Let's Get Wild! Safari Mahjong Mat (mat) · https://www.letsmahj-on.com/products/lets-get-wild-wild-safari-mahjong-mat
+- **NEW** Let's Mahj On · Let's Get Wild! Safari Border Mahjong Mat (mat) · https://www.letsmahj-on.com/products/lets-get-wild-safari-border-mahjong-mat
+- **NEW** Let's Mahj On · Let's Get Wild! Zebra Mahjong Mat (mat) · https://www.letsmahj-on.com/products/lets-get-wild-zebra-mahjong-mat
+- **NEW VARIANT** Let's Mahj On · LMO Garden Party Floral Border Mat (mat) · Pastel Blue, Pastel Sea · https://www.letsmahj-on.com/products/lmo-floral-border-mats-copy
+- **NEW VARIANT** Let's Mahj On · Let’s Mahj-On! Garden Party Floral Mat (mat) · Petal, Pastel Blue, Pastel Sea · https://www.letsmahj-on.com/products/let-s-mahj-on-full-floral-mat
+- **NEW** Mahj Mood · Wooden Racks with Scalloped Pushers (4) (rack) · https://mahjmood.com/products/wooden-racks-with-scalloped-pushers
+- **RESTOCK** My Fair Mahjong · MAHJONG MAT  |  Brightside  |  33" x 33" (mat) · Brightside Green · https://myfairmahjong.com/products/mahjong-mat-brightside-33-x-33
+- **RESTOCK** Mahjong by SI · Bubble Pop Merry (mat) · Neoprene — 31" x 31" · https://www.mahjongbysi.com/products/bubble-pop-merry-mahjong-mat
 
 ## Created/published in the last 7 days (tiles, mats, racks)
 - 2026-12-04 · Bespoke Mahjong · Bespoke X Brooks Brothers Travel Tiles Kit - OXFORD WHITE (travel tiles) · NOT available · https://www.bespokemahjong.com/products/bespoke-x-gray-malin-travel-tiles-kit-getaway-dogs-copy
 - 2026-12-04 · Bespoke Mahjong · Bespoke X Brooks Brothers Mahjong Tiles - Oxford White (tiles) · NOT available · https://www.bespokemahjong.com/products/bespoke-x-brooks-brothers-mahjong-tiles-bright-white
+- 2026-12-04 · Let's Mahj On · Game.Set.Mahj! Tennis Mahjong Mat (mat) · available · https://www.letsmahj-on.com/products/game-set-mahj-mahjong-mat
+- 2026-12-04 · Let's Mahj On · Let's Get Wild! Cheetah Mahjong Mat (mat) · available · https://www.letsmahj-on.com/products/wild-cheetah-mahjong-mat
+- 2026-12-04 · Let's Mahj On · Let's Get Wild! Safari Mahjong Mat (mat) · available · https://www.letsmahj-on.com/products/lets-get-wild-wild-safari-mahjong-mat
+- 2026-12-04 · Let's Mahj On · Let's Get Wild! Safari Border Mahjong Mat (mat) · available · https://www.letsmahj-on.com/products/lets-get-wild-safari-border-mahjong-mat
+- 2026-12-04 · Let's Mahj On · Let's Get Wild! Zebra Mahjong Mat (mat) · available · https://www.letsmahj-on.com/products/lets-get-wild-zebra-mahjong-mat
+- 2026-12-04 · Mahj Mood · Wooden Racks with Scalloped Pushers (4) (rack) · available · https://mahjmood.com/products/wooden-racks-with-scalloped-pushers
 - 2026-12-04 · Averill · The Averill Mahjong Mat — Monet's Garden (mat) · available · https://www.averillmahjong.com/products/monets-garden-mahjong-mat
 - 2026-12-03 · Britt Mills · Picnic Society Square Tablecloth (mat) · available · https://brittmillsdesign.com/products/picnic-society-square-tablecloth
 - 2026-12-03 · Britt Mills · Fast Company Square Tablecloth (Olive) (mat) · available · https://brittmillsdesign.com/products/fast-company-square-tablecloth-olive
@@ -109,15 +123,10 @@
 - 2026-11-28 · Let's Be Besties · Fort Worth Lillian Claire Designs Artist Mahjong Mat (mat) · available · https://letsbebesties.com/products/fort-worth-lillian-claire-designs-artist-mahjong-mat
 - 2026-11-28 · The Mahjong House · Purple & Red Flower Border Mahjong Mat (mat) · available · https://themahjonghouse.com/products/purple-red-flower-border-mahjong-mat
 - 2026-11-28 · The Mahjong House · Blue & Pink Flower Border Mahjong Mat (mat) · available · https://themahjonghouse.com/products/blue-pink-flower-border-mahjong-mat
-- 2026-11-27 · My Fair Mahjong · (COMING SOON) Something New is Baking (tiles) · NOT available · PREORDER/COMING SOON · https://myfairmahjong.com/products/coming-soon-something-new-is-baking
-- 2026-11-27 · Mahjong Register · Purple Haze | 20" Premium Acrylic Magnetic Mahjong Racks – Set of 4 (rack) · available · https://mahjongregister.com/products/raspberry-quartz-20-premium-acrylic-magnetic-mahjong-racks-set-of-4-copy
-- 2026-11-27 · Mahjong Register · Raspberry Quartz | 20" Premium Acrylic Magnetic Mahjong Racks – Set of 4 (rack) · available · https://mahjongregister.com/products/midnight-moss-20-premium-acrylic-magnetic-mahjong-racks-set-of-4-copy
-- 2026-11-27 · Mahjong Register · Midnight Moss | 20" Premium Acrylic Magnetic Mahjong Racks – Set of 4 (rack) · available · https://mahjongregister.com/products/midnight-moss-20-premium-acrylic-magnetic-mahjong-racks-set-of-4
 - 2026-11-27 · Let's Be Besties · Mahj in Motion Designs By Kate Artist Mahjong Mat (mat) · available · https://letsbebesties.com/products/mahj-in-motion-designs-by-kate-artist-mahjong-mat
 - 2026-11-27 · Let's Be Besties · Silly Goose Society Designs By Kate Artist Mahjong Mat (mat) · available · https://letsbebesties.com/products/silly-goose-society-designs-by-kate-artist-mahjong-mat
 - 2026-11-27 · Let's Be Besties · The Mahjong Social Club Designs By Kate Artist Mahjong Mat (mat) · available · https://letsbebesties.com/products/the-mahjong-social-club-designs-by-kate-artist-mahjong-mat
 - 2026-11-27 · Let's Be Besties · Mahj-a-Go-Go Designs By Kate Artist Mahjong Mat (mat) · available · https://letsbebesties.com/products/mahj-a-go-go-designs-by-kate-artist-mahjong-mat
-- 2026-11-27 · Mahjong by SI · Mahjong by SI™ Blushing Pines Mahjong Mat (mat) · available · https://www.mahjongbysi.com/products/blushing-pines-mahjong-mat
 
 ## Stores
 - amahjline.com: ok 33 products
@@ -125,10 +134,10 @@
 - birdbamtiles.com: ok 21 products
 - brittmillsdesign.com: ok 773 products
 - lemondropmahjongco.com: ok 21 products
-- letsbebesties.com: ok 811 products
+- letsbebesties.com: ok 810 products
 - mahjandvine.com: ok 21 products
 - mahjilune.com: ok 11 products
-- mahjmood.com: ok 51 products
+- mahjmood.com: ok 52 products
 - mahjongco.com: ok 1 products
 - mahjongregister.com: ok 94 products
 - mahjongstudios.com: ok 155 products
@@ -140,14 +149,14 @@
 - myfairmahjong.com: ok 112 products
 - nolijune.com: ok 62 products
 - peacelovemahjong.com: ok 108 products
-- rebeccaillustrated.com: ok 1029 products
+- rebeccaillustrated.com: ok 1028 products
 - shop.andersruff.com: ok 170 products
 - shop.brewtifully.com: ok 645 products
 - soireeallday.co: not checkable (not Shopify or blocked)
-- splashofcolorco.com: ok 2194 products
+- splashofcolorco.com: ok 2155 products
 - spools.com: ok 101 products
 - sundaymahjong.com: ok 91 products
-- sweetjojomahjong.com: ok 98 products
+- sweetjojomahjong.com: ok 97 products
 - talamahj.com: ok 37 products
 - themahjonghouse.com: ok 118 products
 - themahjongpress.com: ok 7 products
@@ -159,8 +168,8 @@
 - www.bespokemahjong.com: ok 326 products
 - www.charlestonmahjongclub.com: ok 77 products
 - www.fait-a-main.com: ok 43 products
-- www.hiphipmahjong.com: ok 73 products
-- www.letsmahj-on.com: ok 90 products
+- www.hiphipmahjong.com: ok 74 products
+- www.letsmahj-on.com: ok 95 products
 - www.macandmillermahjong.com: ok 40 products
 - www.mahjongbysi.com: ok 1901 products
 - www.middleandmainmahjong.com: ok 109 products

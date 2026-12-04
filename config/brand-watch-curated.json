@@ -324,6 +324,21 @@
   {
    "partner": true,
    "urgency": "LATER",
+   "found": "2026-12-04T13:30",
+   "day": "",
+   "date": "",
+   "brand": "Mahj & Vine",
+   "what": "New Petal Parade mat (blush, coral and pink blooms around a grasscloth herringbone center). No date yet.",
+   "tag": "mat",
+   "new": true,
+   "source": "IG post Thu 12/3",
+   "source_kind": "social",
+   "source_link": "https://www.instagram.com/p/Dgf1JY8jYJ4/",
+   "url": "https://www.instagram.com/p/Dgf1JY8jYJ4/"
+  },
+  {
+   "partner": true,
+   "urgency": "LATER",
    "found": "2026-12-04T12:58",
    "day": "",
    "date": "",
@@ -447,21 +462,6 @@
      "what": "My Fair Mahjong is teasing something new. No name or date yet."
     }
    ]
-  },
-  {
-   "partner": true,
-   "urgency": "SOON",
-   "found": "2026-11-22T20:45",
-   "day": "",
-   "date": "",
-   "source": "IG story",
-   "source_kind": "social",
-   "brand": "Miss Mahjong",
-   "what": "Hallmark x Miss Mahjong holiday mat Joy To Your World (a snowy village print) is arriving any day. No exact date yet.",
-   "tag": "mat",
-   "new": true,
-   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/b6d5785ebc9ddb4ad47030019cb3f95ee3f97f63/assets/launches/miss-mahjong-hallmark-joy-to-your-world/story-2026-11-22-2040.jpg",
-   "found_note": "Winter Berry went live 12/3 (see just dropped)"
   },
   {
    "date": "",
@@ -869,6 +869,72 @@
   }
  ],
  "just_dropped": [
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-04T13:30",
+   "day": "Fri 12/4",
+   "date": "2026-12-04",
+   "time": "LIVE now",
+   "brand": "Let's Mahj On",
+   "what": "New on their site: four Let's Get Wild mats (Cheetah, Safari, Safari Border and Zebra) to go with the Let's Get Wild tile set.",
+   "tag": "mat",
+   "new": true,
+   "buy": "https://www.letsmahj-on.com/products/wild-cheetah-mahjong-mat",
+   "url": "https://www.letsmahj-on.com/products/wild-cheetah-mahjong-mat",
+   "source": "store",
+   "source_kind": "store",
+   "handles": [
+    "wild-cheetah-mahjong-mat",
+    "lets-get-wild-wild-safari-mahjong-mat",
+    "lets-get-wild-safari-border-mahjong-mat",
+    "lets-get-wild-zebra-mahjong-mat"
+   ]
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-04T13:30",
+   "day": "Thu 12/3",
+   "date": "2026-12-03",
+   "time": "Out now",
+   "brand": "Miss Mahjong",
+   "what": "NEW Joy To Your World holiday mat (Hallmark x Miss Mahjong, a snowy village print) is on their site.",
+   "tag": "mat",
+   "new": true,
+   "buy": "https://missmahjong.com/products/joy-to-your-world-mahjong-playing-mat",
+   "url": "https://missmahjong.com/products/joy-to-your-world-mahjong-playing-mat",
+   "source": "store",
+   "source_kind": "store",
+   "history": [
+    {
+     "found": "2026-11-22T20:45",
+     "what": "Hallmark x Miss Mahjong holiday mat Joy To Your World is arriving any day. No exact date yet."
+    }
+   ],
+   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/b6d5785ebc9ddb4ad47030019cb3f95ee3f97f63/assets/launches/miss-mahjong-hallmark-joy-to-your-world/story-2026-11-22-2040.jpg"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-04T13:24",
+   "date": "2026-12-04",
+   "day": "Fri 12/4",
+   "time": "LIVE now",
+   "brand": "Let's Mahj On",
+   "what": "New on their site: Game.Set.Mahj! Tennis Mat.",
+   "tag": "mat",
+   "new": true,
+   "buy": "https://www.letsmahj-on.com/products/game-set-mahj-mahjong-mat",
+   "url": "https://www.letsmahj-on.com/products/game-set-mahj-mahjong-mat",
+   "img": "https://cdn.shopify.com/s/files/1/0599/5475/7737/files/Screenshot2026-12-04at11.25.38AM.png?v=1796402732",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "brand_watch_autoadd (store read, no judgement step)",
+   "handles": [
+    "game-set-mahj-mahjong-mat"
+   ]
+  },
   {
    "partner": true,
    "urgency": "NOW",
@@ -5204,7 +5270,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-04T12:58",
+ "updated": "2026-12-04T13:30",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
