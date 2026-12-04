@@ -104,6 +104,11 @@ try:
     r=subprocess.run(['python3','scripts/checks/tnt_check.py'],capture_output=True,text=True,timeout=20)
     if r.returncode: out+=[l for l in r.stdout.splitlines() if l.strip()]
 except Exception: pass
+# Dec 4 (Tiffany 8:51am: Beaumont's approved profile sat unbuilt 19h): an approved profile's carousel must be built within 12h.
+try:
+    r=subprocess.run(['python3','scripts/checks/profile_carousel_check.py'],capture_output=True,text=True,timeout=20)
+    if r.returncode: out+=[l for l in r.stdout.splitlines() if l.strip()]
+except Exception: pass
 # Dec 4 (Tiffany Dec 3 9:53pm: OMM page missing albums): every live album must be linked from its brand code page.
 # Reads docs/status/brand-page-albums.json only (refresh: python3 scripts/checks/brand_page_albums_check.py; the daily read runs it).
 try:
