@@ -3,12 +3,14 @@
  "brands": [
   {
    "brand": "Sweet Jojo Designs",
-   "stage": "APPROVED Dec 4 11:41am ET (UpPromote emails 'affiliate account approved' + 'assigned a coupon code MAHJMATCH', both to mahjmatchmaker@; seen by Main 12:40pm after Tiffany pointed it out). Portal af.uppromote.com/sweetjojomahjong (needs its own sign-in: Chrome shows Let's Mahj On instead). Discount % + affiliate link NOT read yet (CODE FIRST). Next: read % + link from the portal, code page + codes hub row, brand page, FYM, newsletter, IG follow.",
+   "stage": "APPROVED Dec 4 11:41am ET (UpPromote). Read in UpPromote Marketplace > Offers > My offers (Dec 4 12:50pm): Sweet Jojo Mahjong ACTIVE, 10% per order commission, link https://sweetjojomahjong.com/Mahjmatchmaker, coupon MAHJMATCH. Shopper discount % NOT shown there (their portal af.uppromote.com/sweetjojomahjong redirects to Let's Mahj On in her Chrome) -> needs her word or a portal read; CODE FIRST. Next: code page + codes hub row + brand page, switch links off ShopMy/Amazon to code-site, FYM, newsletter, IG follow.",
    "store": "sweetjojomahjong.com",
    "approved": true,
    "approvedAt": "2026-12-04",
    "code": "MAHJMATCH",
-   "network": "UpPromote"
+   "network": "UpPromote",
+   "affiliate_link": "https://sweetjojomahjong.com/Mahjmatchmaker",
+   "commission_pct": 10
   },
   {
    "brand": "Brewtifully",
