@@ -1673,6 +1673,111 @@
    "post": "(Favorites feed, URL not captured)",
    "posted": "2026-12-03/04",
    "what": "Holiday rack pets back in stock reel"
+  },
+  {
+   "date": "2026-12-04",
+   "brand": "Mahj & Vine",
+   "post": "https://www.instagram.com/p/DgiZ7ggmQrj/",
+   "posted": "2026-12-04",
+   "what": "Porcelain Bloom mat in stock now"
+  },
+  {
+   "date": "2026-12-04",
+   "brand": "Lowcountry Mahj Society x Mahjong Moxie",
+   "post": "https://www.instagram.com/p/DgiRbaPCTdK/",
+   "posted": "2026-12-04",
+   "what": "Tablescape setup photo"
+  },
+  {
+   "date": "2026-12-04",
+   "brand": "I Love Mahj",
+   "post": "https://www.instagram.com/p/DgiMpP7qq0y/",
+   "posted": "2026-12-04",
+   "what": "Gift certificates post"
+  },
+  {
+   "date": "2026-12-04",
+   "brand": "My Fair Mahjong",
+   "post": "https://www.instagram.com/p/DgiIMbpB1aL/",
+   "posted": "2026-12-04",
+   "what": "Hilton marketing team visit reel"
+  },
+  {
+   "date": "2026-12-04",
+   "brand": "Peace Love Mahjong",
+   "post": "https://www.instagram.com/p/DgiDKN9pV_A/",
+   "posted": "2026-12-04",
+   "what": "Nutcracker Weekend of Giving Dec 5-6"
+  },
+  {
+   "date": "2026-12-04",
+   "brand": "Mahjong by SI",
+   "post": "https://www.instagram.com/p/DgiA1c_CAuR/",
+   "posted": "2026-12-04",
+   "what": "2026 Mahj Wrapped carousel"
+  },
+  {
+   "date": "2026-12-04",
+   "brand": "Bam! Let's Mahjong",
+   "post": "https://www.instagram.com/p/Dgh8z9lEc7t/",
+   "posted": "2026-12-04",
+   "what": "Post"
+  },
+  {
+   "date": "2026-12-04",
+   "brand": "Britt Mills",
+   "post": "https://www.instagram.com/p/Dgh73HViIln/",
+   "posted": "2026-12-04",
+   "what": "Reel"
+  },
+  {
+   "date": "2026-12-04",
+   "brand": "Bespoke Mahjong",
+   "post": "https://www.instagram.com/p/Dgh4j0dxliI/",
+   "posted": "2026-12-04",
+   "what": "Deal him in"
+  },
+  {
+   "date": "2026-12-04",
+   "brand": "Let's Be Besties Mahjong",
+   "post": "https://www.instagram.com/p/DggypZrs7x1/",
+   "posted": "2026-12-04",
+   "what": "Birthday sale, 20% off mats"
+  },
+  {
+   "date": "2026-12-04",
+   "brand": "Noli June",
+   "post": "https://www.instagram.com/p/Dghw4sJTh7J/",
+   "posted": "2026-12-04",
+   "what": "Reel"
+  },
+  {
+   "date": "2026-12-04",
+   "brand": "Mini Mahjer",
+   "post": "https://www.instagram.com/p/DghwwuThM91/",
+   "posted": "2026-12-04",
+   "what": "Reel"
+  },
+  {
+   "date": "2026-12-04",
+   "brand": "Mah Jongg Maven",
+   "post": "https://www.instagram.com/p/Dga28p3MbGC/",
+   "posted": "2026-12-04",
+   "what": "Post"
+  },
+  {
+   "date": "2026-12-04",
+   "brand": "Oh My Mahjong",
+   "post": "https://www.instagram.com/p/DgfjsDsxd6Z/",
+   "posted": "2026-12-04",
+   "what": "Post"
+  },
+  {
+   "date": "2026-12-04",
+   "brand": "Bird Bam Tiles",
+   "post": "https://www.instagram.com/p/DghjBE2vu_k/",
+   "posted": "2026-12-04",
+   "what": "Reel"
   }
  ],
  "approved": [],
@@ -2404,6 +2509,16 @@
    "likes_done": 2,
    "method": "Favorites feed, manual single clicks, each confirmed filled heart; no action block. Skipped thetableoftheday + 2 others (partner coauthor not confirmed). Stopped after 2 to keep volume modest; the 9 older unliked items listed in the 14:24 run (and 11-24..12-02) are still undone.",
    "repo_note": "Recipe in main CLAUDE.md worked."
+  },
+  {
+   "date": "2026-12-04",
+   "time_et": "14:25-15:00",
+   "list_sent": true,
+   "list_items": 6,
+   "format": "one chat message (SendUserMessage)",
+   "likes_done": 15,
+   "method": "Favorites feed scanned back to 12-04 03:00 UTC (everything older already covered by the 12-03 runs). 15 liked via real single clicks, each confirmed Unlike; no action block. Not liked, left for next run: rebecca.illustrated, themahjonghouse, brewtifully x2, mahjpit.co giveaway, and collab posts with unconfirmed partner coauthor (charleyinthespotlight, thetableoftheday, i_mahj_ination, for_the_love_of_mahj). Doc/table in task prompt skipped: docs/IG-ENGAGEMENT.md says chat message only. Older 11-24..12-03 backlog left undone.",
+   "repo_note": "Sparse recipe worked."
   }
  ]
 }
