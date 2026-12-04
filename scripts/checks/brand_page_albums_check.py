@@ -24,7 +24,8 @@ for slug, b in page_brand.items():
     slug_of.setdefault(b, slug)
 cache = json.load(open(CACHE)) if os.path.exists(CACHE) and "--refresh" not in sys.argv else {}
 sm = get(BASE + "sitemap.xml")
-codepages = sorted(set(re.findall(r"mahjmatchmaker\.com/([a-z0-9-]*discount-code[a-z0-9-]*)<", sm)))
+EXEMPT_PAGES = {"mahjong-discount-codes", "sunday-mahjong-discount-code"}  # hub is not a brand page; Sunday page retired (becomes a blog article, Dec 3)
+codepages = sorted(set(re.findall(r"mahjmatchmaker\.com/([a-z0-9-]*discount-code[a-z0-9-]*)<", sm)) - EXEMPT_PAGES)
 albums = sorted(set(re.findall(r"mahjmatchmaker\.com/([a-z0-9-]+-mahjong-tile-matches)<", sm)))
 for a in albums:
     if a in cache: continue
@@ -37,6 +38,8 @@ for a in albums:
         name = re.sub(r"-(mahjong-)?(discount-code|promo-code).*$", "", c)
         if len(name) > 3 and ("-" + name + "-") in tslug: hit = c; break
     cache[a] = {"brand": hit, "title": title[:120]}
+for a in cache:
+    if cache[a].get("brand") in EXEMPT_PAGES: cache[a]["brand"] = None
 json.dump(cache, open(CACHE, "w"), indent=1, ensure_ascii=False)
 need = {}
 for a in albums:
