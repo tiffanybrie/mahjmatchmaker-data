@@ -41,5 +41,99 @@
  },
  "caption": "🐢 Meet Beaumont.\nClassic looks. Bold personality. And a backside worth talking about. 😉\nDon't let that neutral tortoiseshell fool you. Beaumont has a colorful side, with bold cobalt blue and bright chartreuse layers just waiting for the right mat to bring them out. 💙💚\nThe dating style? Slow and steady. 🐢\nThe dating history? Well... let's just say Beaumont gets around. Tastefully, of course. 😂\nWe've been busy playing matchmaker, and it turns out Beaumont has quite the dating pool! From bold blue blooms and brilliant greens to unexpected combinations that just WORK, there's no shortage of chemistry here.\nAnd then there's Lily. A mat literally made for Beaumont.\nBut does that mean they're exclusive? Apparently not. 💘\n💕 Swipe through Beaumont's dating profile to meet the racks that caught Beaumont's eye, discover the soulmate mat, and see a few other eligible mat-ches.\nThink YOU can find Beaumont the one?\nHead to MahjMatchmaker.com to browse our curated matching album, or try Find Your Mat-ch to explore over 1,500 mats and 250 racks and create your own shareable mat-ch card!\nBecause a great backside might get you noticed... but it's the chemistry that makes a lasting mat-ch. 😉\n#Mahjong #Mahj #MahjMatch #MahjMatchmaker #Affiliate",
  "whose": "Beaumont’s",
- "_pronoun": "Tiffany's Dec 3 caption uses no pronoun for Beaumont (a masculine set): never 'her/she' on Beaumont pieces; say 'Beaumont' / 'Beaumont’s'."
+ "_pronoun": "Tiffany's Dec 3 caption uses no pronoun for Beaumont (a masculine set): never 'her/she' on Beaumont pieces; say 'Beaumont' / 'Beaumont’s'.",
+ "her_colors": {
+  "backs": [
+   [
+    "Tortoiseshell",
+    "#633314",
+    "back"
+   ],
+   [
+    "Cobalt Blue",
+    "#27498f",
+    "stripe layer"
+   ],
+   [
+    "Chartreuse",
+    "#898310",
+    "stripe layer"
+   ]
+  ],
+  "faces": [
+   [
+    "Bamboo Green",
+    "#7aaf6f"
+   ],
+   [
+    "Coral Pink",
+    "#d9838a"
+   ],
+   [
+    "Teal",
+    "#4594a7"
+   ],
+   [
+    "Blush",
+    "#e5b2af"
+   ],
+   [
+    "Powder Blue",
+    "#a2c9d7"
+   ]
+  ],
+  "tone": "Classic tortoiseshell with a bold cobalt and chartreuse streak.",
+  "supporting": [
+   [
+    "Bamboo Green",
+    "#7aaf6f"
+   ],
+   [
+    "Coral Pink",
+    "#d9838a"
+   ],
+   [
+    "Teal",
+    "#4594a7"
+   ],
+   [
+    "Blush",
+    "#e5b2af"
+   ],
+   [
+    "Powder Blue",
+    "#a2c9d7"
+   ]
+  ],
+  "source": "config/colorcards.json sets.beaumont (Main, Dec 4: filled from the approved colour card; her picks not yet applied to faces_photo/crop)",
+  "main_labels": [
+   "Tortoiseshell",
+   "Cobalt Blue",
+   "Chartreuse"
+  ]
+ },
+ "racks": [
+  {
+   "name": "Oh My Mahjong Tortoise Shell",
+   "why": "Beaumont's own tortoiseshell, in OMM's rack.",
+   "group": "color"
+  },
+  {
+   "name": "Oh My Mahjong White Acrylic",
+   "why": "Clean white so the cobalt and chartreuse stripes show.",
+   "group": "color"
+  }
+ ],
+ "album_peek": [
+  "oh-my-mahjong-isla",
+  "oh-my-mahjong-palomino",
+  "oh-my-mahjong-hawthorne",
+  "oh-my-mahjong-astor"
+ ],
+ "soulmate": {
+  "mat": "Lily",
+  "brand": "Oh My Mahjong",
+  "note": "A mat literally made for Beaumont (her caption)"
+ },
+ "_main_dec4": "Dec 4 9:40am: her_colors/racks/album_peek/soulmate filled from colour card + OVERDUE decisions. STILL NEEDED before intro.py: layers (tortoise/cobalt/chartreuse labelled cutout), best_features (her face picks from review page), field (other eligible mats), faces_dir/faces_photo+crop, colors_line, end_cta_html, Lily in a Find Your Mat-ch table render."
 }
