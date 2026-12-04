@@ -8,3 +8,9 @@
 - Item: Sweet Jojo "account approved" + "coupon MAHJMATCH assigned" emails reached mahjmatchmaker@ 11:41am ET; Tiffany spotted them at 12:39pm.
 - Why the system let it through: not a failed check, a gap. Nothing reads mahjmatchmaker@ for approval emails between the scheduled partner watch runs (about 9:23am and 1:23pm); the sales check reads the dashboards and tiffanybrie@, not approval mail; Main's own Gmail reads that morning were narrow (OMM order emails). Approval mail also stays in the inbox (label Programs), so nothing sorted it into view.
 - Mechanical fix (to do): (1) every Main turn starts with one Gmail search of mahjmatchmaker@ for `from:(secomapp.com OR goaffpro.com) subject:(approved OR "coupon code")` newer_than:1d, compared against config/partners-pipeline.json; (2) same search added to the 7x/day sales check; (3) front_door shows any pipeline brand with approved=false whose name appears in an approval email. Status: (1) in effect from now; (2) and (3) open on OVERDUE.
+
+## Dec 4 2:50pm - money catch-up read 1 of the 3 places
+- Miss: Main's 2:35pm "catch-up" read only the UpPromote Marketplace. GoAffPro (2 Yellow Mountain orders, $27.00) and the tiffanybrie@ inbox were skipped; Tiffany asked why.
+- Why it got through: the three-place rule lived only in CLAUDE.md prose; nothing made a run list all three before it could say "money checked".
+- Mechanical fix (OVERDUE): money checkLog must carry three timestamps (marketplace, goaffpro, tiffanybrie) and front_door.py treats lastCheck as stale unless all three are within 90 min.
+- Also: Tiffany's own signed-in Bam Bird UpPromote tab (af.upromote.com/f3b67f) shows #38886 $153.00 / $15.30 (2:34pm) and #38881 $18.00 / $1.80 (12:45pm) today; neither is in the Marketplace.
