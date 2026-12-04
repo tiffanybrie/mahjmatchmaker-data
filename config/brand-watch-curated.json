@@ -309,30 +309,6 @@
    "found": "2026-12-03T13:50",
    "day": "Fri 12/4",
    "date": "2026-12-04",
-   "time": "10am CT",
-   "brand": "Mahj Mood",
-   "what": "NEW 20\" wooden scalloped racks in 5 winter colors: Mauve, Slate Blue, Mint, Greige and Almost Black. They are in stock and ready to ship when they go live Friday 12/4 at 10am CT.",
-   "tag": "racks",
-   "new": true,
-   "buy": "https://mahjmood.com/products/double-wooden-mahjong-racks",
-   "url": "https://mahjmood.com/products/double-wooden-mahjong-racks",
-   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/mahj-mood-wooden-racks/mahj-mood-wooden-racks-ig-story-nov12.jpg",
-   "source": "email + IG reel Thu 12/3",
-   "source_kind": "email",
-   "source_link": "https://www.instagram.com/reel/DgfYK82RiLX/",
-   "history": [
-    {
-     "found": "2026-11-12T12:50",
-     "what": "Wooden racks in new colors were teased for the end of November, no date."
-    }
-   ]
-  },
-  {
-   "partner": true,
-   "urgency": "NOW",
-   "found": "2026-12-03T13:50",
-   "day": "Fri 12/4",
-   "date": "2026-12-04",
    "time": "through Tue 12/15",
    "brand": "Charleston Mahjong Club",
    "what": "12 Days of Mahj-mas at the Club is on now: a new surprise each day from December 4 to 15. Details are kept secret until each day.",
@@ -345,6 +321,24 @@
   }
  ],
  "coming_soon": [
+  {
+   "partner": true,
+   "urgency": "LATER",
+   "found": "2026-12-04T12:58",
+   "day": "",
+   "date": "",
+   "time": "No date yet",
+   "brand": "Miss Mahjong",
+   "new": true,
+   "tag": "tiles",
+   "what": "Miss Mahjong says Heirloom has arrived at their warehouse. No product name or date yet.",
+   "url": "https://www.missmahjong.com",
+   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/miss-mahjong-heirloom/story-truck-2026-12-04.jpg",
+   "source": "IG story",
+   "source_kind": "social",
+   "source_link": "https://www.instagram.com/stories/missmahjongofficial/",
+   "action": "IG story Fri 12/4 ~12:30pm ET 'Heirloom is FINALLY here! guess what's on this truck?' (forklift, delivery truck). Product type not named; 'tiles' tag is a guess, confirm on the store listing. Stories check 12:37pm slot. Watch store for the Heirloom listing."
+  },
   {
    "partner": true,
    "urgency": "SOON",
@@ -875,6 +869,34 @@
   }
  ],
  "just_dropped": [
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-04T12:58",
+   "day": "Fri 12/4",
+   "date": "2026-12-04",
+   "time": "LIVE since 10am CT",
+   "brand": "Mahj Mood",
+   "what": "NEW 20\" wooden scalloped racks in 5 winter colors are out now: Mauve, Slate Blue, Mint, Greige and Almost Black. Limited supply of each color.",
+   "tag": "racks",
+   "new": true,
+   "buy": "https://mahjmood.com/products/double-wooden-mahjong-racks",
+   "url": "https://mahjmood.com/products/double-wooden-mahjong-racks",
+   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/mahj-mood-wooden-racks/mahj-mood-wooden-racks-ig-story-nov12.jpg",
+   "source": "IG story Fri 12/4",
+   "source_kind": "email",
+   "source_link": "https://www.instagram.com/reel/DgfYK82RiLX/",
+   "history": [
+    {
+     "found": "2026-12-03T13:50",
+     "what": "Wooden scalloped racks announced for Fri 12/4 at 10am CT."
+    },
+    {
+     "found": "2026-11-12T12:50",
+     "what": "Wooden racks in new colors were teased for the end of November, no date."
+    }
+   ]
+  },
   {
    "partner": true,
    "urgency": "NOW",
@@ -5182,7 +5204,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-04T09:40",
+ "updated": "2026-12-04T12:58",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",

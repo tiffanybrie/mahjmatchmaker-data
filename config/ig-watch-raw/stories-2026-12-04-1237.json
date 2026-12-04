@@ -1,0 +1,29 @@
+{
+ "run": "2026-12-04 12:38pm-1:00pm ET (12:37pm slot)",
+ "handles_checked": ["ohmymahjong","bambirdboutique","missmahjongofficial","myfairmahjong","bespoke_mahjong","andersruffdesignco","peacelovemahjong","bird_and_bamboo","mahj_mood","minimahjer","charlestonmahjongclub","nolijunemahjong","maisonmahj","tigre_de_tartan"],
+ "with_stories": ["ohmymahjong","bambirdboutique","missmahjongofficial","myfairmahjong","bespoke_mahjong","andersruffdesignco","peacelovemahjong","mahj_mood","minimahjer","charlestonmahjongclub","nolijunemahjong","maisonmahj","tigre_de_tartan"],
+ "no_story": ["bird_and_bamboo"],
+ "frames_read": 85,
+ "frames_note": "approximate; Instagram resumes at each account's first unseen frame, and the viewer skipped a few frames that were still loading (My Fair frame 2, Anders and Mahj Mood loading frames, OMM frame before the IMC charity-sale frame)",
+ "finds": [
+  {"brand":"Miss Mahjong","what":"Story: 'Heirloom is FINALLY here! You guys, guess what's on this truck?' (delivery truck unloading, ~12:30pm ET Fri 12/4). Product not named, no date.","date":"","logged":"sheet row 268 + curated coming_soon","screenshot":"assets/launches/miss-mahjong-heirloom/story-truck-2026-12-04.jpg"},
+  {"brand":"Mahj Mood","what":"Status update, not new news: story 'LIVE NOW! Limited supply of each color' + 'new wooden colors launching this morning' confirms the 5 wooden racks are live (10am CT Fri 12/4). Moved this_week -> just_dropped.","logged":"curated just_dropped (sheet row already existed Dec 3 1:50pm)"}
+ ],
+ "seen_already_logged": [
+  "Bespoke Brooks Brothers drops 12/7 9am CT (on list)",
+  "Miss Mahjong Hallmark mats incl. Winter Berry + Bow Tied (logged)",
+  "PLM 12 Days of Merry Mahj, Day 2 20% off travel sets TRAVEL20 (sales, hidden, logged Dec 2)",
+  "CMC 12 Days of Mahj-mas Day 1 free shufflers with $100+ (logged Dec 3)",
+  "Anders Something Blue preorder repost (logged Dec 2)",
+  "Maison Mahj Around the World chapters, no new date",
+  "TdT Scalamandre 12/8 (on list)"
+ ],
+ "sales_pending_her_yes_not_logged": [
+  "OMM story: '15% of every IMC sale supports Alzheimer's research' (charity sale graphic, SHOP HERE link). Start frame and end date not read; social-sourced so never on the page. If it is a real dated sale, a later run/attended chat can read the frame before it."
+ ],
+ "notes": [
+  "Not finds: OMM Merry Mahj Madness giveaways, refund promos, shipping deadlines (12/10 monograms, 12/15 standard, 12/18 expedited), Hanukkah, press reposts; Bam Bird gift guide (scarves, cups, Old Maid, rack bands, gift cards, elf frames); My Fair/Anders/Mini/Noli customer reposts and Mahjukkah; PLM Nutcracker weekend of giving 12/5-6 (charity donation event); TdT tote/heart dish (non-mahj); Mahj Mood reviews and mat/rack styling.",
+  "Brand Watch publish BLOCKED: gate [6b] fails because Mahjong Studios homepage shows 'SaveFive' 5% sitewide and Brand Watch has no visible sale card for them (pre-existing, not from this run's change; showing a sale needs her yes). Curated list updated and committed; page not rebuilt/published. Mahjong Studios always ranks last.",
+  "No NOW push: Miss Mahjong Heirloom is undated and the catalog-only rule bars pushes."
+ ]
+}
