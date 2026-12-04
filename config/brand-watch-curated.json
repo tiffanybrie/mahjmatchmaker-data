@@ -329,13 +329,13 @@
   },
   {
    "partner": true,
-   "urgency": "SOON",
+   "urgency": "NOW",
    "found": "2026-12-03T13:50",
    "day": "Fri 12/4",
    "date": "2026-12-04",
    "time": "through Tue 12/15",
    "brand": "Charleston Mahjong Club",
-   "what": "12 Days of Mahj-mas at the Club: a new surprise each day from December 4 to 15. Details are kept secret until each day.",
+   "what": "12 Days of Mahj-mas at the Club is on now: a new surprise each day from December 4 to 15. Details are kept secret until each day.",
    "tag": "event",
    "source": "IG post Thu 12/3",
    "source_kind": "social",
@@ -1101,7 +1101,7 @@
    "new": true,
    "buy": "https://www.ohmymahjong.com/products/envolee-mat-in-tube",
    "url": "https://www.ohmymahjong.com/products/envolee-mat-in-tube",
-   "img": "https://cdn.shopify.com/s/files/1/0680/9639/3500/files/Matt_envolee_c_25MP.jpg?v=1796248847",
+   "img": "https://cdn.shopify.com/s/files/1/0680/9639/3500/files/envolee-mat-in-tube-3317458.jpg?v=1796340967",
    "source": "store",
    "source_kind": "store",
    "added_by": "Main Dec 3 2:20pm: split the Dec 2 combined OMM card into one card per mat (Tiffany 2:11pm)"
@@ -1119,7 +1119,7 @@
    "new": true,
    "buy": "https://www.ohmymahjong.com/products/plume-and-bloom-mat-in-tube",
    "url": "https://www.ohmymahjong.com/products/plume-and-bloom-mat-in-tube",
-   "img": "https://cdn.shopify.com/s/files/1/0680/9639/3500/files/Matt_Plume_de_blume_b_25MP.jpg?v=1796248758",
+   "img": "https://cdn.shopify.com/s/files/1/0680/9639/3500/files/plume-and-bloom-mat-in-tube-9197486.jpg?v=1796340967",
    "source": "store",
    "source_kind": "store",
    "added_by": "Main Dec 3 2:20pm: split the Dec 2 combined OMM card into one card per mat (Tiffany 2:11pm)"
@@ -1137,7 +1137,7 @@
    "new": true,
    "buy": "https://www.ohmymahjong.com/products/flor-de-oro-mat-in-tube",
    "url": "https://www.ohmymahjong.com/products/flor-de-oro-mat-in-tube",
-   "img": "https://cdn.shopify.com/s/files/1/0680/9639/3500/files/Flor_de_Oro_Mat_Only_Shopify.jpg?v=1795192896",
+   "img": "https://cdn.shopify.com/s/files/1/0680/9639/3500/files/flor-de-oro-mat-in-tube-9376078.jpg?v=1796340968",
    "source": "store",
    "source_kind": "store",
    "added_by": "Main Dec 3 2:20pm: split the Dec 2 combined OMM card into one card per mat (Tiffany 2:11pm)"
@@ -1155,7 +1155,7 @@
    "new": true,
    "buy": "https://www.ohmymahjong.com/products/lily-mat-in-tube-copy",
    "url": "https://www.ohmymahjong.com/products/lily-mat-in-tube-copy",
-   "img": "https://cdn.shopify.com/s/files/1/0680/9639/3500/files/Matt_Alys_a.jpg?v=1791383824",
+   "img": "https://cdn.shopify.com/s/files/1/0680/9639/3500/files/alys-mat-in-tube-6608413.jpg?v=1796340967",
    "source": "store",
    "source_kind": "store",
    "added_by": "Main Dec 3 2:20pm: split the Dec 2 combined OMM card into one card per mat (Tiffany 2:11pm)"
@@ -1173,7 +1173,7 @@
    "new": true,
    "buy": "https://www.ohmymahjong.com/products/eloise-mat-in-tube",
    "url": "https://www.ohmymahjong.com/products/eloise-mat-in-tube",
-   "img": "https://cdn.shopify.com/s/files/1/0680/9639/3500/files/Matt_Eloise_A.jpg?v=1787242478",
+   "img": "https://cdn.shopify.com/s/files/1/0680/9639/3500/files/eloise-mat-in-tube-3166432.jpg?v=1796340968",
    "source": "store",
    "source_kind": "store",
    "added_by": "Main Dec 3 2:20pm: split the Dec 2 combined OMM card into one card per mat (Tiffany 2:11pm)"
@@ -3320,7 +3320,7 @@
    "history": [],
    "nocode": true,
    "source_kind": "store",
-   "updated": "2026-11-15T14:05"
+   "updated": "2026-12-04T00:08"
   },
   {
    "date": "2026-11-13",
