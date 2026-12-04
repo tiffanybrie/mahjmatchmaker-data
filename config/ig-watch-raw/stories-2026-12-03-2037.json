@@ -1,0 +1,23 @@
+{
+ "run": "2026-12-03 10:25pm ET (scheduled 8:37pm slot, fired late)",
+ "handles_checked": ["ohmymahjong","bambirdboutique","missmahjongofficial","myfairmahjong","bespoke_mahjong","andersruffdesignco","peacelovemahjong","bird_and_bamboo","mahj_mood","minimahjer","charlestonmahjongclub","maisonmahj","tigre_de_tartan"],
+ "with_stories": ["ohmymahjong","bambirdboutique","missmahjongofficial","myfairmahjong","bespoke_mahjong","andersruffdesignco","peacelovemahjong","mahj_mood","minimahjer","charlestonmahjongclub","maisonmahj","tigre_de_tartan"],
+ "no_story": ["bird_and_bamboo"],
+ "frames_read": 75,
+ "finds": [
+  {"brand":"Oh My Mahjong","what":"Story: 'We've got something BIG up our sleeve. You'll want to check back on Tuesday!!!!' (floral goat graphic), posted ~1pm ET Thu 12/3","date":"2026-12-08","logged":"sheet row 263 + curated coming_soon (hidden, vague teaser)","screenshot":"none (frame expired before it could be saved)"}
+ ],
+ "seen_already_logged": [
+  "CMC 12 Days of Mahj-mas Dec 4-15 (sheet row Dec 3 1:50pm, release calendar)",
+  "Miss Mahjong Hallmark mats incl. Winter Berry + Bow Tied (logged Dec 3)",
+  "Mahj Mood Plum racks live (Dec 2) and 5 wooden racks Fri 12/4 (this_week); neutral mat shown with the racks",
+  "Mini Mahjer teacher/instructor bundles (logged Dec 1; 'on sale' wording is social-sourced, not logged)",
+  "Maison Mahj Around the World chapters, no new date (Dec 5-6 on list)",
+  "TdT Scalamandre Tue 12/8 4pm CT (on list)"
+ ],
+ "notes": [
+  "Not finds: OMM giveaways/Oh My Madness online game/press reposts; Bam Bird holiday ornaments (no dates) and tortoise tiles C&R exclusive; Bespoke ski pouch + boutique reposts; Anders/My Fair/PLM customer reposts; PLM 'They're baaaack' reel share (no product named); Mahj Mood Eloise mat poll ('would you buy if we brought it back'), Tiles Social Club retreat; TdT heart dish 'restocked' + tote (non-mahj goods).",
+  "Brand Watch publish BLOCKED: gate [7] fails on 5 Oh My Mahjong Dec 2 mat photos because ohmymahjong.com product JSON returns a Cloudflare 'Verifying your connection' page from this environment (not caused by this run's change; the new item is hidden). Next attended run: re-run python3 scripts/site_brand_watch.py with a working store read.",
+  "No NOW push: the one find is dated Tue 12/8 (not within 48h) and the catalog-only rule bars pushes."
+ ]
+}
