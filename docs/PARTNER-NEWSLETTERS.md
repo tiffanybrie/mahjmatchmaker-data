@@ -144,3 +144,6 @@ Dec 2 2026 ~12:15pm ET, Main in her Chrome (Tiffany 11:10am): signed up mahjmatc
 ## Dec 4 scheduled run
 - No TODO rows remain (checked every row); no OVERDUE "PARTNER NEWSLETTER" line exists to delete (the "MAHJ PIT NEWSLETTER" line is a live Tiffany ask, left). No Chrome work done, no signups attempted.
 - The scheduled task "Partner newsletter signups (until done)" (trig_01Pv841YHm2T6VX7Lc1tkvgY) is STILL ENABLED: the disable call was denied by the permission check a fourth time. Tiffany needs to switch it off in Scheduled tasks.
+
+## Dec 4 Sweet Jojo Mahjong
+- Signed mahjmatchmaker@gmail.com up via the footer email box on sweetjojomahjong.com (confirmed "Thanks for subscribing"), ~2:10pm ET. Instagram handle @sweetjojomahjong verified from the site footer; follow + Favorites next (IG-FAVORITES).
