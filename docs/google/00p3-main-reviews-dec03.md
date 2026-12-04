@@ -160,3 +160,6 @@ Continues "00p GOOGLE MISSION + CHANGE LOG" and "00p2 addendum". Same rules. Rea
 
 ## Main note Dec 4 12:43am - Meta AI (Instagram search), separate vantage
 Tiffany's phone, signed in: Meta AI answer for "oh my mahjong" lists MAHJMATCH 10% off storewide. Footnote 5 scrolls to the post grid. Source UNKNOWN: footnote 5 jumps to the grid; counting row by row, 5 is the family photo (no code), not our Juniper post (4th, prints the code). Do not claim our post is the source. Not a Google AI Overview or AI Mode number. Learning: a code printed on a post image can be read by Meta AI; consider the same line on other brand posts.
+
+## Main note Dec 4 12:50am - Dec 3 record day, drop-off (Tiffany's read, not a conclusion)
+OMM Dec 3: 10 orders, $521.64. Rush 10:42am-4:37pm (7 orders, ~$485); then none until 10:00pm ($3.60) and 10:43pm ($16.20). Tiffany's incognito checks stopped seeing us around the same time (4-5pm). One day only: could be Google variation, a post or promotion fading, or luck. Tiffany does NOT attribute it to Meta AI. TODO daily read: line up the cloud checker's Dec 3 check times against order times; compare Dec 4 order hours and incognito/cloud checks by time of day before any theory.
