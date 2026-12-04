@@ -1,4 +1,5 @@
 # Bam! Let's Mahjong (@bamletsmahjong): what they're pushing on Instagram
+- 2026-12-04 (6:30pm watch): sneak peek of the Butterfly Garden tile collection and a watercolor mat; pre-orders open next week (no day), delivery end of January. https://www.instagram.com/p/Dgh8z9lEc7t/
 - 2026-11-22: IG feature of Holly Jolly Christmas tiles (2025 product, not new).
 Newest first. Read before featuring this brand (FYM-REEL-RULES rule 12). Prune items older than ~6 weeks.
 

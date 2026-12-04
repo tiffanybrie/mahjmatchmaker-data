@@ -21,6 +21,23 @@
  "coming_soon": [
   {
    "partner": true,
+   "urgency": "SOON",
+   "found": "2026-12-04T18:30",
+   "date": null,
+   "day": null,
+   "time": "Pre-orders open next week, day not announced",
+   "brand": "Bam! Let's Mahjong",
+   "new": true,
+   "tag": "tiles",
+   "what": "Butterfly Garden tile collection and a watercolor mat previewed. Pre-orders open next week, delivery expected end of January.",
+   "buy": "https://www.bamletsmahjong.com",
+   "url": "https://www.instagram.com/p/Dgh8z9lEc7t/",
+   "source": "IG post Fri 12/4",
+   "source_link": "https://www.instagram.com/p/Dgh8z9lEc7t/",
+   "source_kind": "social"
+  },
+  {
+   "partner": true,
    "urgency": "LATER",
    "found": "2026-12-04T13:30",
    "day": "",
@@ -75,20 +92,26 @@
   },
   {
    "partner": true,
-   "urgency": "SOON",
-   "found": "2026-12-04T09:40",
+   "urgency": "NOW",
+   "found": "2026-12-04T18:30",
    "date": null,
    "day": null,
-   "time": "Next week, day not announced",
+   "time": "Early access Sunday morning; public drop this week",
    "brand": "Noli June",
    "new": true,
    "tag": "new",
-   "what": "The 39th Collection: two new mats and two new tablecloths, coming next week.",
+   "what": "The 39th Collection (two new mats, each with a coordinating tablecloth) drops this week. Early access opens Sunday morning; comment 39 on a Noli June post to join the early access list.",
    "buy": "https://nolijune.com",
    "url": "https://nolijune.com",
-   "source": "IG reel Thu 12/3",
+   "source": "Noli June affiliate email Fri 12/4 + IG",
    "source_link": "https://www.instagram.com/reel/DgfpldCTL8Q/",
-   "source_kind": "social"
+   "source_kind": "email",
+   "history": [
+    {
+     "found": "2026-12-04T09:40",
+     "what": "The 39th Collection: two new mats and two new tablecloths, coming next week."
+    }
+   ]
   },
   {
    "partner": true,
@@ -359,6 +382,27 @@
   }
  ],
  "just_dropped": [
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-04T18:24",
+   "date": "2026-12-04",
+   "day": "Fri 12/4",
+   "time": "LIVE now",
+   "brand": "Anders Ruff",
+   "what": "New on their site: Puppy Love Tile Set.",
+   "tag": "tiles",
+   "new": true,
+   "buy": "https://shop.andersruff.com/products/puppy-love-mahjong-tile-set",
+   "url": "https://shop.andersruff.com/products/puppy-love-mahjong-tile-set",
+   "img": "https://cdn.shopify.com/s/files/1/0593/2200/7719/files/Puppy_Love_Pink_Mahjong_Tile_Set_Mahj_Dog_Pet_Friendly.jpg?v=1796394526",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "brand_watch_autoadd (store read, no judgement step)",
+   "handles": [
+    "puppy-love-mahjong-tile-set"
+   ]
+  },
   {
    "partner": true,
    "urgency": "NOW",
@@ -1881,7 +1925,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-04T13:30",
+ "updated": "2026-12-04T18:30",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
@@ -1919,6 +1963,15 @@
    "kind": "launch",
    "what": "In-stock and ready to ship: Holiday styles that will turn up the wow factor at all of your merry gatherings!",
    "url": "https://www.instagram.com/reel/DggfnC6M1WJ/",
+   "src": "instagram"
+  },
+  {
+   "date": "2026-12-04",
+   "brand": "Britt Mills",
+   "partner": true,
+   "kind": "launch",
+   "what": "She is a classic. When I say tradition, reimagined. This is what I mean. Willow leatherette is in stock and ready to ship! #mahjong woodlandsmahjongsociety them",
+   "url": "https://www.instagram.com/reel/Dgh73HViIln/",
    "src": "instagram"
   },
   {
@@ -1973,6 +2026,24 @@
    "kind": "sale",
    "what": "Comment LADIES for 10% off our FALALADIES Winter Collection ❄️\n\nOur Sue Adores a Scallop Mahjong Table, NOW TAKING ORDERS, SHIPPING NATIONWIDE 🤍 Comment TABLE f",
    "url": "https://www.instagram.com/reel/DgfUQbpTXNR/",
+   "src": "instagram"
+  },
+  {
+   "date": "2026-12-03",
+   "brand": "Mac + Miller Mahjong",
+   "partner": true,
+   "kind": "launch",
+   "what": "A little velvet for your next mahjong night ✨\n\nMeet the Essential Velvet Tile Bag, live now! We gave it plush diamond-quilted velvet, a smooth pearl satin linin",
+   "url": "https://www.instagram.com/p/DgedVKrxdna/",
+   "src": "instagram"
+  },
+  {
+   "date": "2026-12-03",
+   "brand": "Amanda Toppe",
+   "partner": true,
+   "kind": "preorder",
+   "what": "The new Lila acrylic coaster set makes the perfect gift all on their own, but they’re even better paired with your new Lila mahjong mat! The prettiest little ad",
+   "url": "https://www.instagram.com/reel/Dgd1aVohzht/",
    "src": "instagram"
   },
   {
@@ -2093,33 +2164,6 @@
    "src": "store"
   },
   {
-   "date": "2026-11-30",
-   "brand": "Virora Mahjong",
-   "partner": true,
-   "kind": "drop date",
-   "what": "GIVEAWAY WINNER 🎉\n\nCongratulations to vickicorson ! A beautiful Florielle Mahjong Set is yours!\n\nThank you to everyone who joined our Thanksgiving giveaway and ",
-   "url": "https://www.instagram.com/p/DgWT7HdPeft/",
-   "src": "instagram"
-  },
-  {
-   "date": "2026-11-30",
-   "brand": "Mac + Miller Mahjong",
-   "partner": true,
-   "kind": "sale",
-   "what": "✨ One last day of holiday magic! ✨\n\nCyber Monday is here, and this is your last chance to shop our holiday sale. Whether you’re wrapping up a gift for your favo",
-   "url": "https://www.instagram.com/p/DgWrzWFH4cc/",
-   "src": "instagram"
-  },
-  {
-   "date": "2026-11-30",
-   "brand": "Anders Ruff",
-   "partner": true,
-   "kind": "sale",
-   "what": "💻 CYBER MONDAY DEAL! 💻\n\nDouble the Practice. Double the Mahj! 🀄💕\n\nPractice makes perfect, and this Cyber Monday, we're doubling down on solo play!\n\nBuy One Solo",
-   "url": "https://www.instagram.com/reel/DgX5CT-BFVt/",
-   "src": "instagram"
-  },
-  {
    "brand": "Mahjong Studios",
    "what": "Black Friday: 30% off with Mahjong Studios' own Black Friday code, shown on their site now, plus free US shipping over $49.",
    "partner": true,
@@ -2157,6 +2201,15 @@
    "tag": "sale",
    "order": 90,
    "kind": "sale"
+  },
+  {
+   "date": "2026-12-04",
+   "brand": "Splash of Color",
+   "partner": true,
+   "kind": "launch",
+   "what": "Candy Stripes Extended Mahjong Rack Set of 4  Scalloped Magnetic Tile Pusher",
+   "url": "https://splashofcolorco.com/products/candy-stripes-extended-mahjong-rack-set-of-4-scalloped-magnetic-tile-pusher",
+   "src": "store"
   },
   {
    "date": "2026-12-02",
@@ -2204,11 +2257,12 @@
   "Mahjong Moxie",
   "Hutch & Nook",
   "Bougie Mahjong",
-  "Piper Chase Studios"
+  "Piper Chase Studios",
+  "Sweet Jojo Mahjong"
  ],
- "updatedAt": "2026-12-04T18:27:51+00:00",
+ "updatedAt": "2026-12-04T23:28:34+00:00",
  "sources": {
-  "store_run": "2026-12-04T18:24:26+00:00",
-  "ig_run": "2026-12-04T14:26:43.989757+00:00"
+  "store_run": "2026-12-04T23:24:12+00:00",
+  "ig_run": "2026-12-04T23:27:22.232415+00:00"
  }
 }

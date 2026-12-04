@@ -323,6 +323,23 @@
  "coming_soon": [
   {
    "partner": true,
+   "urgency": "SOON",
+   "found": "2026-12-04T18:30",
+   "date": null,
+   "day": null,
+   "time": "Pre-orders open next week, day not announced",
+   "brand": "Bam! Let's Mahjong",
+   "new": true,
+   "tag": "tiles",
+   "what": "Butterfly Garden tile collection and a watercolor mat previewed. Pre-orders open next week, delivery expected end of January.",
+   "buy": "https://www.bamletsmahjong.com",
+   "url": "https://www.instagram.com/p/Dgh8z9lEc7t/",
+   "source": "IG post Fri 12/4",
+   "source_link": "https://www.instagram.com/p/Dgh8z9lEc7t/",
+   "source_kind": "social"
+  },
+  {
+   "partner": true,
    "urgency": "LATER",
    "found": "2026-12-04T13:30",
    "day": "",
@@ -378,20 +395,26 @@
   },
   {
    "partner": true,
-   "urgency": "SOON",
-   "found": "2026-12-04T09:40",
+   "urgency": "NOW",
+   "found": "2026-12-04T18:30",
    "date": null,
    "day": null,
-   "time": "Next week, day not announced",
+   "time": "Early access Sunday morning; public drop this week",
    "brand": "Noli June",
    "new": true,
    "tag": "new",
-   "what": "The 39th Collection: two new mats and two new tablecloths, coming next week.",
+   "what": "The 39th Collection (two new mats, each with a coordinating tablecloth) drops this week. Early access opens Sunday morning; comment 39 on a Noli June post to join the early access list.",
    "buy": "https://nolijune.com",
    "url": "https://nolijune.com",
-   "source": "IG reel Thu 12/3",
+   "source": "Noli June affiliate email Fri 12/4 + IG",
    "source_link": "https://www.instagram.com/reel/DgfpldCTL8Q/",
-   "source_kind": "social"
+   "source_kind": "email",
+   "history": [
+    {
+     "found": "2026-12-04T09:40",
+     "what": "The 39th Collection: two new mats and two new tablecloths, coming next week."
+    }
+   ]
   },
   {
    "partner": true,
@@ -869,6 +892,27 @@
   }
  ],
  "just_dropped": [
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-04T18:24",
+   "date": "2026-12-04",
+   "day": "Fri 12/4",
+   "time": "LIVE now",
+   "brand": "Anders Ruff",
+   "what": "New on their site: Puppy Love Tile Set.",
+   "tag": "tiles",
+   "new": true,
+   "buy": "https://shop.andersruff.com/products/puppy-love-mahjong-tile-set",
+   "url": "https://shop.andersruff.com/products/puppy-love-mahjong-tile-set",
+   "img": "https://cdn.shopify.com/s/files/1/0593/2200/7719/files/Puppy_Love_Pink_Mahjong_Tile_Set_Mahj_Dog_Pet_Friendly.jpg?v=1796394526",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "brand_watch_autoadd (store read, no judgement step)",
+   "handles": [
+    "puppy-love-mahjong-tile-set"
+   ]
+  },
   {
    "partner": true,
    "urgency": "NOW",
@@ -2347,7 +2391,7 @@
    "tag": "mat",
    "url": "https://sweetjojodesigns.com/products/mahjmat-seaside-bu-port-mahjong-mat-for-table",
    "buy": "https://sweetjojodesigns.com/products/mahjmat-seaside-bu-port-mahjong-mat-for-table",
-   "img": "https://cdn.shopify.com/s/files/1/0714/9315/6947/files/Seaside-BU-PORT_MahjMat_MAIN_LARGE_daefcf10-ffb1-407e-8037-75b97433b938.jpg?v=1794335823",
+   "img": "https://cdn.shopify.com/s/files/1/0703/0685/7037/files/Seaside-BU-PORT_MahjMat_MAIN_LARGE_2ab6f64a-ecb8-4870-9d6d-2cc8b02c62a3.jpg?v=1794335650",
    "found": "2026-11-30T12:46",
    "source": "store, Main sweep Mon 11/30",
    "source_kind": "store"
@@ -5270,7 +5314,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-04T13:30",
+ "updated": "2026-12-04T18:30",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
