@@ -1,0 +1,130 @@
+{
+"_about": "FYM 1.25.8 Dec 3: Oh My Mahjong's 5 new tube mats published Dec 2 (Tiffany 2:11pm: never surfaced). Flat top-down renders from the listing, cropped to the mat, Table view class A, $90 / $81 with code (same as Lily + Starling).",
+"made": "2026-12-03",
+"resale_checked_in_browser": true,
+"_resale_note": "vendor 'Oh My Mahjong', collective false in config/partner-products-snapshot.json (store read Dec 2-3); the cloud shell is bot-blocked from ohmymahjong.com",
+"mats": [
+{
+"key": "www.ohmymahjong.com/envolee-mat-in-tube",
+"name": "Envolée",
+"bn": "Oh My Mahjong",
+"u": "https://ohmymahjong.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fenvolee-mat-in-tube",
+"u0": "https://www.ohmymahjong.com/products/envolee-mat-in-tube",
+"dc": "https://mahjmatchmaker.com/oh-my-mahjong-discount-code",
+"pa": true,
+"img": "assets/albums/catalog-new/omm--envolee-mat-in-tube.jpg",
+"box": null,
+"hol": false,
+"oos": 0,
+"pre": 0,
+"pm": [
+90.0,
+81.0,
+1
+],
+"cls": "A",
+"mf": [
+"green",
+"purple",
+"pink"
+],
+"mf_why": "by eye Dec 3: lilac border + green centre; measure read the lilac as pink/blue"
+},
+{
+"key": "www.ohmymahjong.com/plume-and-bloom-mat-in-tube",
+"name": "Plume and Bloom",
+"bn": "Oh My Mahjong",
+"u": "https://ohmymahjong.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fplume-and-bloom-mat-in-tube",
+"u0": "https://www.ohmymahjong.com/products/plume-and-bloom-mat-in-tube",
+"dc": "https://mahjmatchmaker.com/oh-my-mahjong-discount-code",
+"pa": true,
+"img": "assets/albums/catalog-new/omm--plume-and-bloom-mat-in-tube.jpg",
+"box": null,
+"hol": false,
+"oos": 0,
+"pre": 0,
+"pm": [
+90.0,
+81.0,
+1
+],
+"cls": "A"
+},
+{
+"key": "www.ohmymahjong.com/flor-de-oro-mat-in-tube",
+"name": "Flor de Oro",
+"bn": "Oh My Mahjong",
+"u": "https://ohmymahjong.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fflor-de-oro-mat-in-tube",
+"u0": "https://www.ohmymahjong.com/products/flor-de-oro-mat-in-tube",
+"dc": "https://mahjmatchmaker.com/oh-my-mahjong-discount-code",
+"pa": true,
+"img": "assets/albums/catalog-new/omm--flor-de-oro-mat-in-tube.jpg",
+"box": null,
+"hol": false,
+"oos": 0,
+"pre": 0,
+"pm": [
+90.0,
+81.0,
+1
+],
+"cls": "A",
+"mf": [
+"blue",
+"pink",
+"neutral"
+],
+"mf_why": "by eye Dec 3: navy toile + blush + cream, no green"
+},
+{
+"key": "www.ohmymahjong.com/lily-mat-in-tube-copy",
+"name": "Alys",
+"bn": "Oh My Mahjong",
+"u": "https://ohmymahjong.com/discount/MAHJMATCH?redirect=%2Fproducts%2Flily-mat-in-tube-copy",
+"u0": "https://www.ohmymahjong.com/products/lily-mat-in-tube-copy",
+"dc": "https://mahjmatchmaker.com/oh-my-mahjong-discount-code",
+"pa": true,
+"img": "assets/albums/catalog-new/omm--lily-mat-in-tube-copy.jpg",
+"box": null,
+"hol": false,
+"oos": 0,
+"pre": 0,
+"pm": [
+90.0,
+81.0,
+1
+],
+"cls": "A",
+"mf": [
+"pink",
+"blue",
+"green"
+],
+"mf_why": "by eye Dec 3: hot pink plaid frame + turquoise centre, green trim"
+},
+{
+"key": "www.ohmymahjong.com/eloise-mat-in-tube",
+"name": "Eloise",
+"bn": "Oh My Mahjong",
+"u": "https://ohmymahjong.com/discount/MAHJMATCH?redirect=%2Fproducts%2Feloise-mat-in-tube",
+"u0": "https://www.ohmymahjong.com/products/eloise-mat-in-tube",
+"dc": "https://mahjmatchmaker.com/oh-my-mahjong-discount-code",
+"pa": true,
+"img": "assets/albums/catalog-new/omm--eloise-mat-in-tube.jpg",
+"box": null,
+"hol": false,
+"oos": 0,
+"pre": 0,
+"pm": [
+90.0,
+81.0,
+1
+],
+"cls": "A"
+}
+],
+"tiles": [],
+"existing_mats": [],
+"held": [],
+"matches": []
+}
