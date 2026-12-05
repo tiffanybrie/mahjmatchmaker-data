@@ -1,7 +1,7 @@
 """FYM 1.25.11 (Dec 5): Sweet Jojo Mahjong 7 wooden rack sets (racks + pushers + travel bag, $74.99 / $79.99).
 Photo = the brand's listing photo 1 (4 racks on white), blue bag cropped off the bottom. Coloured racks: white background
 flood-cut from the edges; WHITE racks keep the brand photo on white (rule 6b: a white rack that can't be cut cleanly).
-c:false (several racks in one shot): no Table view overlay. Usage: python3 racks12511_sweetjojo.py <build_dir> [--sheet out.jpg]"""
+c:false (several racks in one shot): no Table view overlay; checked all 5 listing photos per rack Dec 5: group shot, dimensions graphic, table lifestyle, feature graphic, no clean single rack. Usage: python3 racks12511_sweetjojo.py <build_dir> [--sheet out.jpg]"""
 import sys, os, io, json, base64, re, subprocess
 import numpy as np
 from PIL import Image, ImageDraw
@@ -58,7 +58,8 @@ for pre, name, rf, fin, ln in SPEC:
     R[k] = {'n': 'Sweet Jojo ' + name, 'bn': 'Sweet Jojo Mahjong', 'b': 'Sweet Jojo Mahjong',
             'u': f'https://sweetjojomahjong.com/discount/MAHJMATCH?redirect=%2Fproducts%2F{hd}%3F{REF}', 'u0': f'https://sweetjojomahjong.com/products/{hd}',
             'dc': 'https://mahjmatchmaker.com/sweet-jojo-mahjong-discount-code', 'pa': True, 'nc': False, 'rt': False, 'c': False, 'ml': False, 'sk': False,
-            'hx': hx, 'rf': rf, 'rs': {rf[0]: 1.6}, 'pq': 4, 'len': ln, 'add': 'dec05-v12511', 'im': key}
+            'hx': hx, 'rf': rf + (['white'] if white else []), 'rs': {rf[0]: 1.6}, 'pq': 4, 'len': ln, 'add': 'dec05-v12511', 'im': key}
+    if white: R[k]['wh'] = 1   # QA Dec 5: white racks must sit in the White rack filter (rf neutral+white, wh:1) like the other 25 white racks
     TV.setdefault('fin', {})[k] = [fin]; TV.setdefault('rt', {})[k] = fin
     TV.setdefault('price', {})[k] = [price, round(price * .9, 2), 1]
     print(name, hx, out.size, price, 'avail', any(v['available'] for v in p['variants']))
