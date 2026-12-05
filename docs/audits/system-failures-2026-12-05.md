@@ -16,3 +16,10 @@
 - Miss: agreed earlier that partners with no sales show as $0; HQ "How the brands are shifting" only listed brands that sold (and dropped small movers).
 - Fix (HQ v1796477807-2124): every live/approved partner with no sale in either period is listed at the bottom as "$0 → $0 · no sales in either period" (red); small movers no longer dropped. New "Brands selling by day" chart under Commission by day (same range buttons, 7-day line, red bar = under 60% of the 14 days before).
 - Gate added: partner_checklist.py now fails a live partner with no confirmed code in config/code-truth.json (front door shows it). First run found two more: I Love Mahj, Fait à Main.
+
+## Review of this morning's fixes (Fable, 8:45-9:00am)
+- HQ $0 list matched brand names exactly: Amahj, Britt Mills, Middle & Main, Let's Mahj On would have shown as false $0. Fixed (name normaliser), HQ v1796478541-2fac. Sweet Jojo HQ row was stale ("page not built"): updated.
+- partner_checklist --front only printed non-live partners, so the new code-on-file gap never reached the front door. Fixed: prints "NEW PARTNER CODE NOT ON FILE" for live partners (I Love Mahj, Fait à Main today).
+- Money gate was only a note. Built scripts/checks/money_check_gate.py (3 places named in newest checkLog entry; lastCheck age; --closeout needs no '?' rows). Tested on a 1-of-3 read (FAIL) and the closed Dec 4 doc (PASS).
+- Money to the cloud: HQ handoff 2026-12-05-money-in-cloud to Duet (her 8:45am ask).
+- Unsupported claim corrected to her: "coverage task shipped nothing since Nov 11" is verified only for Dec 2-4 (shallow git history).

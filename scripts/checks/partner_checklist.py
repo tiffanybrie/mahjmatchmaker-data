@@ -79,5 +79,8 @@ if '--front' not in a and ('--quiet' not in a or g):
 if '--front' in a:  # front door: only brand-NEW partners (pipeline) with gaps, so a new affiliate can't fall off
     for r in rows:
         if r['stage'] != 'live' and r['gaps']: print(f"NEW PARTNER NOT FULLY ONBOARDED: {r['brand']} ({r['stage']}): missing {', '.join(r['gaps'])}. Do the missing steps now (CLAUDE.md partner onboarding; checklist sheet).")
+    # Dec 5 2026: a LIVE partner whose code is not confirmed in config/code-truth.json holds its whole store out of Find Your Mat-ch (Sweet Jojo, 53 items).
+    for r in rows:
+        if r['stage'] == 'live' and 'code_on_file' in r['gaps']: print(f"NEW PARTNER CODE NOT ON FILE: {r['brand']} is live on the codes page but has no confirmed code in config/code-truth.json, so partner_coverage HOLDS its products out of Find Your Mat-ch. Confirm from the brand's own email/dashboard and write terms + pct + aliases now.")
     sys.exit(0)
 sys.exit(1 if g else 0)
