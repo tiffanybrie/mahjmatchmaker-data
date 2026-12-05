@@ -70,6 +70,8 @@ def dayflags(e):
     if ro >= 5 and o < 0.6 * ro: fl.append(f'{lab}: {o} orders vs {ro:.1f}/day average of the last {len(prev)} days ({round(100*o/ro)}%)')
     if rc >= 100 and c < 0.6 * rc and not unk.get(e.isoformat()): fl.append(f'{lab}: ${c:.0f} vs ${rc:.0f}/day average ({round(100*c/rc)}%): a low day, check now')
     elif rc >= 100 and c < 0.6 * rc: fl.append(f'{lab}: ${c:.0f} known so far (+{unk[e.isoformat()]} orders with no amount yet) vs ${rc:.0f}/day average: likely low, check now')
+    nb = len(day.get(e.isoformat(), {})); rb = sum(len(day[d]) for d in prev) / len(prev)
+    if rb >= 6 and nb < 0.6 * rb: fl.append(f'{lab}: {nb} brands selling vs {rb:.1f}/day average: codes may not be populating, check now')
     return fl
 day_flags = dayflags(end)
 brands = sorted({k for d in day.values() for k in d})
