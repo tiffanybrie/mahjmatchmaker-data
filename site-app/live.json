@@ -1,12 +1,12 @@
 {
-  "version": "1.25.11",
-  "index": "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@6a5c0c51b1a2a598d2d0eabc0faf3bce06adba76/site-app/fym-v125-11/index.html",
+  "version": "1.25.12",
+  "index": "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@7ad2e84819471e82c594f051b6f6520335152aae/site-app/fym-v125-12/index.html",
   "base": "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@ad0675e42242c3abad40cac9f539a265220e26eb/site-app/fym-v72/",
-  "shipped": "2026-12-05T13:42:47-05:00",
+  "shipped": "2026-12-05T14:39:13-05:00",
   "note": "Read by the Find Your Mat-ch page block (since Nov 17). Change index (and base if needed) to ship a new build; both must be pinned jsDelivr URLs (40-char commit) or the page falls back to its pinned build.",
   "previous": {
-    "version": "1.25.10",
-    "index": "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@8e61cbbbd4a4a5934475c9577916d9abe6b45d1b/site-app/fym-v125-10/index.html",
-    "shipped": "2026-12-05T10:26:21-05:00"
+    "version": "1.25.11",
+    "index": "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@6a5c0c51b1a2a598d2d0eabc0faf3bce06adba76/site-app/fym-v125-11/index.html",
+    "shipped": "2026-12-05T13:42:47-05:00"
   }
 }
