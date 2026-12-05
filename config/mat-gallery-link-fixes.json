@@ -222,6 +222,21 @@
    "url": "",
    "name": "YOLO Mahjong Pastel Chinese Garden",
    "why": "shop link 404 (Nov 29 curl, product not in store products.json); no button, not retired"
+  },
+  "bam-bird-boutique--the-pink-classic-neoprene-mahjong-mat": {
+   "url": "",
+   "name": "Bam Bird The Pink Classic Neoprene",
+   "why": "shop link 404 (Dec 5 build_v6 link check); no new handle in the store snapshot (Dec 5 re-read)"
+  },
+  "let-s-be-besties--rooster-sphere": {
+   "url": "",
+   "name": "LBB Rooster Sphere",
+   "why": "shop link 404 (Dec 5 build_v6 link check); no new handle in the store snapshot (Dec 5 re-read)"
+  },
+  "yolo-mahjong--pastel-rainbow-round": {
+   "url": "",
+   "name": "YOLO Pastel Rainbow Round",
+   "why": "shop link 404 (Dec 5 build_v6 link check); no new handle in the store snapshot (Dec 5 re-read)"
   }
  }
 }
