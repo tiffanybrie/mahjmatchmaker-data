@@ -1,7 +1,7 @@
 {
  "_about": "Written by scripts/checks/fym_all_or_nothing.py on every FYM build. Per brand: visible items missing a view/filter.",
  "fym_version": "",
- "total_gaps": 30,
+ "total_gaps": 29,
  "new_gaps": 11,
  "brands": {
   "Bespoke Mahjong": {
@@ -26,9 +26,6 @@
    "mat price (or mark retired)": 3
   },
   "Splash of Color": {
-   "mat price (or mark retired)": 1
-  },
-  "Sweet Jojo Designs": {
    "mat price (or mark retired)": 1
   }
  },
@@ -200,15 +197,6 @@
    "key": "alb2:bespoke-mahjong-cranes-and-clouds",
    "brand": "Bespoke Mahjong",
    "name": "Cranes and Clouds",
-   "missing": [
-    "price (or mark retired)"
-   ]
-  },
-  {
-   "kind": "mat",
-   "key": "alb2:sweet-jojo-designs-boho-wildflower",
-   "brand": "Sweet Jojo Designs",
-   "name": "Boho Wildflower",
    "missing": [
     "price (or mark retired)"
    ]

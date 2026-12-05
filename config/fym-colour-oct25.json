@@ -74607,6 +74607,105 @@
 ]
 ],
 "tone": "pastel"
+},
+"sweetjojomahjong.com/mahjmat-birdhat-gr-mahjong-mat-for-table": {
+"sw": [
+[
+"#dcd8d6",
+0.291
+],
+[
+"#909791",
+0.136
+],
+[
+"#c3799a",
+0.132
+],
+[
+"#c091a5",
+0.117
+],
+[
+"#bf5d89",
+0.1
+],
+[
+"#446453",
+0.093
+],
+[
+"#cfb2bd",
+0.071
+],
+[
+"#ad2a68",
+0.06
+]
+],
+"tone": "muted"
+},
+"sweetjojomahjong.com/purple-classic-collection-mahjong-mat-for-table-shipped-rolled": {
+"sw": [
+[
+"#e8e3d7",
+0.487
+],
+[
+"#cabfc3",
+0.189
+],
+[
+"#aa9aac",
+0.133
+],
+[
+"#806e8c",
+0.07
+],
+[
+"#492a65",
+0.056
+]
+],
+"tone": "muted"
+},
+"sweetjojomahjong.com/green-classic-collection-mahjong-mat-for-table-shipped-rolled": {
+"sw": [
+[
+"#f6efe3",
+0.513
+],
+[
+"#a7ac97",
+0.119
+],
+[
+"#5e652c",
+0.099
+],
+[
+"#ccccbc",
+0.096
+],
+[
+"#95995e",
+0.056
+],
+[
+"#c0bf92",
+0.045
+],
+[
+"#8795a0",
+0.037
+],
+[
+"#354c73",
+0.035
+]
+],
+"tone": "pastel"
 }
 },
 "sets": {
@@ -86212,6 +86311,860 @@
 "tone": null,
 "src": "photo",
 "back": "#916642"
+},
+"sweet-jojo-blue-tiger": {
+"sw": [
+[
+"#224296",
+0.468
+],
+[
+"#bad2dc",
+0.2
+],
+[
+"#cbb2c6",
+0.092
+],
+[
+"#9dcbb2",
+0.09
+],
+[
+"#6882bb",
+0.089
+],
+[
+"#d6769d",
+0.061
+]
+],
+"tone": null,
+"src": "photo",
+"back": "#214194"
+},
+"sweet-jojo-pink-mask": {
+"sw": [
+[
+"#c00c53",
+0.462
+],
+[
+"#bdd3d4",
+0.192
+],
+[
+"#9cc498",
+0.131
+],
+[
+"#dbacb8",
+0.085
+],
+[
+"#7c87ae",
+0.069
+],
+[
+"#d16c9a",
+0.062
+]
+],
+"tone": null,
+"src": "photo",
+"back": "#bb014e"
+},
+"sweet-jojo-celestial-pearl": {
+"sw": [
+[
+"#cecdca",
+0.426
+],
+[
+"#b4bab0",
+0.199
+],
+[
+"#b6b5bc",
+0.195
+],
+[
+"#978e9e",
+0.088
+],
+[
+"#7c637c",
+0.05
+]
+],
+"tone": null,
+"src": "photo",
+"back": "#e7e7e5"
+},
+"sweet-jojo-golden-pearl": {
+"sw": [
+[
+"#d0c7c4",
+0.329
+],
+[
+"#aea9a6",
+0.259
+],
+[
+"#938780",
+0.168
+],
+[
+"#5d4741",
+0.086
+],
+[
+"#d59b9c",
+0.081
+],
+[
+"#c06063",
+0.076
+]
+],
+"tone": null,
+"src": "photo",
+"back": "#e5e5e5"
+},
+"sweet-jojo-judaica-pearl": {
+"sw": [
+[
+"#d2cdc7",
+0.322
+],
+[
+"#c3bab1",
+0.268
+],
+[
+"#ada6a4",
+0.177
+],
+[
+"#87858a",
+0.106
+],
+[
+"#a09181",
+0.089
+]
+],
+"tone": null,
+"src": "photo",
+"back": "#e0e0df"
+},
+"sweet-jojo-green-hat": {
+"sw": [
+[
+"#136f61",
+0.397
+],
+[
+"#b8cac3",
+0.247
+],
+[
+"#deb1ce",
+0.126
+],
+[
+"#75c98f",
+0.122
+],
+[
+"#e0659e",
+0.094
+]
+],
+"tone": null,
+"src": "photo",
+"back": "#00695b"
+},
+"sweet-jojo-blue-art-deco": {
+"sw": [
+[
+"#076278",
+0.325
+],
+[
+"#c1ced4",
+0.232
+],
+[
+"#d4c2bf",
+0.17
+],
+[
+"#99b2ba",
+0.137
+],
+[
+"#588d99",
+0.091
+]
+],
+"tone": null,
+"src": "photo",
+"back": "#006279"
+},
+"sweet-jojo-blue-coastal-paradise": {
+"sw": [
+[
+"#bcd3d1",
+0.575
+],
+[
+"#98b4b1",
+0.168
+],
+[
+"#e4d0bb",
+0.121
+]
+],
+"tone": null,
+"src": "photo",
+"back": "#b7d5d4"
+},
+"sweet-jojo-mjti-community-blue": {
+"sw": [
+[
+"#0d4a72",
+0.347
+],
+[
+"#c7cbcb",
+0.277
+],
+[
+"#6282a0",
+0.156
+],
+[
+"#94a8b0",
+0.111
+],
+[
+"#b0436a",
+0.062
+]
+],
+"tone": null,
+"src": "photo",
+"back": "#004771"
+},
+"sweet-jojo-blue-monkey-melamine": {
+"sw": [
+[
+"#5993c6",
+0.387
+],
+[
+"#bec3c9",
+0.246
+],
+[
+"#8f8ba1",
+0.139
+],
+[
+"#92b1d4",
+0.136
+]
+],
+"tone": null,
+"src": "photo",
+"back": "#5693c8"
+},
+"sweet-jojo-green-classic": {
+"sw": [
+[
+"#053d1b",
+0.306
+],
+[
+"#c0bec1",
+0.262
+],
+[
+"#949495",
+0.17
+],
+[
+"#725e69",
+0.102
+],
+[
+"#3e6a50",
+0.086
+],
+[
+"#9fb997",
+0.073
+]
+],
+"tone": null,
+"src": "photo",
+"back": "#023b1a"
+},
+"sweet-jojo-holiday-red-christmas": {
+"sw": [
+[
+"#c9c4c1",
+0.33
+],
+[
+"#810811",
+0.323
+],
+[
+"#b1908e",
+0.113
+],
+[
+"#9c5750",
+0.104
+],
+[
+"#d7c295",
+0.067
+],
+[
+"#6d796c",
+0.063
+]
+],
+"tone": null,
+"src": "photo",
+"back": "#82000d"
+},
+"sweet-jojo-blue-italian-summer": {
+"sw": [
+[
+"#0d1f78",
+0.356
+],
+[
+"#cec8bc",
+0.226
+],
+[
+"#a7aeb7",
+0.179
+],
+[
+"#a38779",
+0.092
+],
+[
+"#c9af79",
+0.079
+],
+[
+"#687aa6",
+0.069
+]
+],
+"tone": null,
+"src": "photo",
+"back": "#0d1d75"
+},
+"sweet-jojo-yellow-italian-summer": {
+"sw": [
+[
+"#e0ca6a",
+0.363
+],
+[
+"#c4c1bc",
+0.25
+],
+[
+"#d4c89f",
+0.126
+],
+[
+"#8f9cb1",
+0.112
+],
+[
+"#a68873",
+0.104
+]
+],
+"tone": null,
+"src": "photo",
+"back": "#e1ca6c"
+},
+"sweet-jojo-blue-abstract-melamine": {
+"sw": [
+[
+"#0b3e66",
+0.349
+],
+[
+"#bcc6cb",
+0.282
+],
+[
+"#6887a2",
+0.121
+],
+[
+"#e4c2bd",
+0.097
+],
+[
+"#95a48f",
+0.08
+],
+[
+"#db8587",
+0.071
+]
+],
+"tone": null,
+"src": "photo",
+"back": "#003a62"
+},
+"sweet-jojo-blue-seaside-melamine": {
+"sw": [
+[
+"#0d3e66",
+0.345
+],
+[
+"#caced0",
+0.224
+],
+[
+"#97abc0",
+0.158
+],
+[
+"#4b698b",
+0.139
+],
+[
+"#d0a895",
+0.067
+],
+[
+"#959f9b",
+0.067
+]
+],
+"tone": null,
+"src": "photo",
+"back": "#003c63"
+},
+"sweet-jojo-mint-green-jester": {
+"sw": [
+[
+"#c5dcca",
+0.481
+],
+[
+"#b6c4d2",
+0.192
+],
+[
+"#829cbc",
+0.12
+],
+[
+"#e4b5c9",
+0.078
+],
+[
+"#d96f9c",
+0.077
+],
+[
+"#34474c",
+0.051
+]
+],
+"tone": null,
+"src": "photo",
+"back": "#cae1d1"
+},
+"sweet-jojo-mint-green-royal-palm": {
+"sw": [
+[
+"#bedacb",
+0.575
+],
+[
+"#ddbfb1",
+0.158
+],
+[
+"#d3776a",
+0.083
+],
+[
+"#a2aa80",
+0.075
+],
+[
+"#a9bbcf",
+0.063
+]
+],
+"tone": null,
+"src": "photo",
+"back": "#c0dfd0"
+},
+"sweet-jojo-navy-blue-folk": {
+"sw": [
+[
+"#124464",
+0.35
+],
+[
+"#bcbfc6",
+0.236
+],
+[
+"#7e8b9a",
+0.193
+],
+[
+"#d4b4a9",
+0.12
+],
+[
+"#c98174",
+0.059
+]
+],
+"tone": null,
+"src": "photo",
+"back": "#013c5a"
+},
+"sweet-jojo-orange-folk": {
+"sw": [
+[
+"#b1573e",
+0.339
+],
+[
+"#c4c0c6",
+0.201
+],
+[
+"#e3c5b3",
+0.174
+],
+[
+"#8e90a5",
+0.127
+],
+[
+"#c78c82",
+0.104
+],
+[
+"#97968a",
+0.055
+]
+],
+"tone": null,
+"src": "photo",
+"back": "#b1543a"
+},
+"sweet-jojo-mjti-community-pink": {
+"sw": [
+[
+"#ac2f58",
+0.368
+],
+[
+"#c8c9c9",
+0.258
+],
+[
+"#95a8ae",
+0.116
+],
+[
+"#c2899f",
+0.116
+],
+[
+"#6384aa",
+0.103
+]
+],
+"tone": null,
+"src": "photo",
+"back": "#ad2a54"
+},
+"sweet-jojo-pink-pagoda": {
+"sw": [
+[
+"#eccecb",
+0.329
+],
+[
+"#c4c2c4",
+0.234
+],
+[
+"#a6a7b6",
+0.182
+],
+[
+"#d9aeb5",
+0.117
+],
+[
+"#797780",
+0.102
+]
+],
+"tone": null,
+"src": "photo",
+"back": "#eed1cd"
+},
+"sweet-jojo-pink-shabby-chic": {
+"sw": [
+[
+"#e3c5c2",
+0.456
+],
+[
+"#c3c5c7",
+0.23
+],
+[
+"#a6a4a5",
+0.104
+],
+[
+"#cd9ea3",
+0.094
+],
+[
+"#b56675",
+0.072
+]
+],
+"tone": null,
+"src": "photo",
+"back": "#e9cac5"
+},
+"sweet-jojo-pink-western": {
+"sw": [
+[
+"#d0afce",
+0.405
+],
+[
+"#ccc2c0",
+0.261
+],
+[
+"#a68a7d",
+0.143
+],
+[
+"#623c35",
+0.077
+],
+[
+"#86a272",
+0.07
+]
+],
+"tone": null,
+"src": "photo",
+"back": "#d2b1d0"
+},
+"sweet-jojo-purple-classic": {
+"sw": [
+[
+"#3c1f5e",
+0.303
+],
+[
+"#c0c0bf",
+0.212
+],
+[
+"#bfabc1",
+0.17
+],
+[
+"#8f8097",
+0.142
+],
+[
+"#503a6b",
+0.103
+],
+[
+"#8c71aa",
+0.07
+]
+],
+"tone": null,
+"src": "photo",
+"back": "#3d1d5d"
+},
+"sweet-jojo-purple-secret-garden": {
+"sw": [
+[
+"#c59dcf",
+0.391
+],
+[
+"#c8cdcc",
+0.2
+],
+[
+"#e0c0bb",
+0.161
+],
+[
+"#dab9d7",
+0.121
+],
+[
+"#aeb294",
+0.079
+]
+],
+"tone": null,
+"src": "photo",
+"back": "#c49cce"
+},
+"sweet-jojo-red-vintage-antique": {
+"sw": [
+[
+"#cfc4bd",
+0.351
+],
+[
+"#7d0617",
+0.32
+],
+[
+"#9f978f",
+0.124
+],
+[
+"#906362",
+0.085
+],
+[
+"#c8ab7b",
+0.064
+],
+[
+"#913f49",
+0.056
+]
+],
+"tone": null,
+"src": "photo",
+"back": "#7f0115"
+},
+"sweet-jojo-sage-green-vintage-paradise": {
+"sw": [
+[
+"#92a489",
+0.367
+],
+[
+"#c9c9c9",
+0.261
+],
+[
+"#d2b6b0",
+0.155
+],
+[
+"#ba7827",
+0.097
+],
+[
+"#798e94",
+0.068
+],
+[
+"#c67c6c",
+0.052
+]
+],
+"tone": null,
+"src": "photo",
+"back": "#8ca085"
+},
+"sweet-jojo-sage-green-woodland": {
+"sw": [
+[
+"#92a48b",
+0.37
+],
+[
+"#b9c4bc",
+0.195
+],
+[
+"#d8c9bf",
+0.175
+],
+[
+"#b59096",
+0.105
+],
+[
+"#c17b2b",
+0.094
+],
+[
+"#994a56",
+0.061
+]
+],
+"tone": null,
+"src": "photo",
+"back": "#93a58a"
+},
+"sweet-jojo-sky-blue-coastal-paradise": {
+"sw": [
+[
+"#647fb3",
+0.352
+],
+[
+"#c9c4c7",
+0.256
+],
+[
+"#8d9cbb",
+0.207
+],
+[
+"#7d876e",
+0.076
+],
+[
+"#c08984",
+0.062
+]
+],
+"tone": null,
+"src": "photo",
+"back": "#6580b5"
 }
 }
 }
