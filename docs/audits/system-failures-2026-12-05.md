@@ -47,3 +47,8 @@
 ## Blog post image fix did not save the first time (Main, caught by site_image_check 2:40pm)
 - MISS: in a BLOG POST code block, closing the editor with Escape discards the change (Save stays disabled); on regular pages Escape keeps it. Main clicked Save on a disabled button and moved on.
 - MECHANICAL FIX: after any Squarespace code-block edit, read the Save button state (must be enabled) before clicking, and re-run the check that found the problem before calling it done. For blog posts close the editor by clicking outside it, not Escape. Added to site/livepatch/verified-merge-dec03/README.md.
+
+## Main built the same FYM release the Partner coverage task had just shipped (3:30-4:05pm, found at push: non-fast-forward)
+- MISS: Main spent a build + gate on 12 partner mats while the Partner coverage owner task shipped 1.25.12 (19 mats, 7 of the same) at ~2:50pm. One job, two owners. Nothing wrong reached the site: Main's push was rejected and the build was dropped.
+- WHY: Main's worktree (/home/claude/fsp) was not fetched before starting, and the wake note assigned Main a job the coverage task owns (now that its 'no build workspace' excuse is fixed, it ships).
+- MECHANICAL FIX: (1) rule in docs/OVERDUE.md header + here: partner catalog gaps belong to the Partner coverage task; Main brings in only a NEW partner's first whole store and fixes the task when it ships nothing. (2) Before any FYM build: `git -C /home/claude/fsp fetch origin fym-site-preview && git -C /home/claude/fsp log HEAD..FETCH_HEAD --oneline` must print nothing, else rebase first. (3) Left for the coverage task's next run: Let's Mahj On Let's Get Wild! Cheetah / Safari / Safari Border / Zebra, YOLO Pastel Hydrangea Round.
