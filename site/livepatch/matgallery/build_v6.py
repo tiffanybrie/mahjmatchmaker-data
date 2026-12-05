@@ -139,6 +139,8 @@ LFIX = json.load(open(REPO + 'config/mat-gallery-link-fixes.json'))['mats']
 for r in G:
     if r[0] in LFIX:
         r[3] = AA.autoapply(LFIX[r[0]]['url'])[0] if LFIX[r[0]]['url'] else ''
+        if LFIX[r[0]].get('brand'): r[2] = LFIX[r[0]]['brand']   # Dec 5: a matched mat whose brand became a partner under a new name (Sweet Jojo Designs -> Sweet Jojo Mahjong)
+        if LFIX[r[0]].get('dc') is not None: r[6] = LFIX[r[0]]['dc']
 stats['link_fixes'] = sorted(f"{v['name']}: {'new link' if v['url'] else 'no shop button'}" for k, v in LFIX.items() if k in {r[0] for r in G})
 
 # --- 2a2. (FYM 1.16, Nov 6) Mahjong Co. mats are HIDDEN in the gallery too (Tiffany 3:56pm: "hide every one", FYM + Mat Gallery;
