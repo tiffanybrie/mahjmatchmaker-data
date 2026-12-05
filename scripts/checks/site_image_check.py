@@ -25,7 +25,7 @@ def page(p):
         except Exception: res.append(('live.json block unreadable', 0, s))
     for m in re.finditer(r'<img[^>]+?(?:data-src|src)="([^"]+)"', s):
         u = html.unescape(m.group(1))
-        if u.startswith('data:'): continue
+        if u.startswith('data:') or re.search(r"['+${}()\\s]", u): continue   # JS template strings inside page scripts, not images
         if not u.startswith('http'): u = 'https://www.mahjmatchmaker.com/' + u.lstrip('/')   # Dec 5: a repo path ('assets/...') was skipped and showed broken
         if 'squarespace-cdn' in u or 'static1.squarespace' in u: continue   # our own uploads do not rename
         res.append((u, m.start(), s))
