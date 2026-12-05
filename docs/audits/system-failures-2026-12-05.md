@@ -43,3 +43,7 @@
 - MISS: after the store-watcher classifier fix, old listings ('Classic ...', '... with Travel Bag') became visible for the first time; the watcher reported them as ev=new with no date, and brand_watch_autoadd treated "no date" as today.
 - WHY: autoadd's 10-day cut used `when or today`; a first-seen handle carries no `when`.
 - MECHANICAL FIX: autoadd now looks the handle up in config/partner-products-snapshot.json and skips anything the store published (or created) more than 10 days ago. Re-run: 1 real row (Brewtifully), 5 false rows gone. Nothing false reached the page.
+
+## Blog post image fix did not save the first time (Main, caught by site_image_check 2:40pm)
+- MISS: in a BLOG POST code block, closing the editor with Escape discards the change (Save stays disabled); on regular pages Escape keeps it. Main clicked Save on a disabled button and moved on.
+- MECHANICAL FIX: after any Squarespace code-block edit, read the Save button state (must be enabled) before clicking, and re-run the check that found the problem before calling it done. For blog posts close the editor by clicking outside it, not Escape. Added to site/livepatch/verified-merge-dec03/README.md.

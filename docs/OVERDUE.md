@@ -395,8 +395,7 @@ since 2026-12-04 | MONEY CATCH-UP (Main read Marketplace only, 2:36pm ET): 11 or
 - since 2026-12-05 | SALES CHECK LEAVES TAB GROUPS OPEN (6 in her Chrome 10:58am): add close-tabs as the last step when the laptop sales check prompt is trimmed for the Duet move (needs her Mac approval); see docs/audits/system-failures-2026-12-05.md.
 
 - since 2026-12-05 | MAC + MILLER PAGE: saved 11:38am at the standard with rehosted photos; indexing request refused (quota exceeded 11:44am). Dec 6: ONE request, read last crawl + sitemap date, log in 00p3. Also trace who used Dec 5's quota before noon.
-- since 2026-12-05 | BROKEN IMAGES LEFT (5): /blog/most-versatile-mahjong-tiles + /blog/my-favorite-green-mahjong-tiles (Verdant photo: use assets/brand-pages/mac-miller/verdant-tiles.jpg @731c052c), /brand-watch 2 (brand_watch_curated img fields + gated publish), 1 more: run site_image_check.
-- since 2026-12-05 | CHROME DROPPED 1:07pm mid-task (blog image fix): one Main tab may be left open on the Squarespace Blog panel (nothing edited, nothing unsaved): close it first when Chrome is back. Then: 2 blog posts' Verdant photo -> jsDelivr @731c052c assets/brand-pages/mac-miller/verdant-tiles.jpg; /brand-watch: the 2 dead images are in the PASTED fallback block only (current block.html is clean): re-paste site/livepatch/brand-watch page-block-loader.html.
 
 - since 2026-12-05 | FYM Up close: group-photo racks draw ~210px tall on the mat (QA N2: .rkov img max-height:54px is not taking effect, existing behaviour, more visible now). Fix the CSS in the next release + gate check.
-- since 2026-12-05 | MONEY-IN-CLOUD NOT STARTED: Duet had not read hand-off 2026-12-05-money-in-cloud by 1:40pm (no result, no Duet checkLog). Laptop Chrome offline since 1:07pm, so no read after 12:04pm. She was asked 1:45pm.
+
+- since 2026-12-05 | DUET MONEY: hand-off 2026-12-05-money-in-cloud still unread by Duet at 2:45pm (laptop sales check ran 12:04pm + 2:04pm, so money is current). Check again at each read; trim the laptop task only after Duet's first full day passes money_check_gate.
