@@ -71,7 +71,7 @@ K_MAT = re.compile(r"\bmats?\b|table ?cloth|table ?cover|tablecloth", re.I)
 K_RACK = re.compile(r"\bracks?\b|pushers?", re.I)
 SKIP = re.compile(r"gift card|e-?gift|replacement|coaster|ornament|sticker|shirt|sweatshirt|hoodie|hat\b|cap\b|sock|towel|"
                   r"card holder|nmjl|\bcards?\b(?! set)|scorecard|necklace|earring|bracelet|charm|pin\b|keychain|candle|"
-                  r"wholesale|sample|bundle deposit|shipping|insurance|protection|class|lesson|ticket|membership|"
+                  r"wholesale|sample|bundle deposit|shipping|insurance|protection|\bclass(es)?\b|lesson|ticket|membership|"
                   r"shuffler|dice|wallet|joker|blanks?\b", re.I)
 
 
@@ -103,20 +103,25 @@ BAG = re.compile(r"\bbags?\b|clutch|pool mat|floating|pool float", re.I)
 
 
 def kind_of(p):
-    if BAG.search(p.get('title') or '') and not re.search(r"\btiles\b|\bmats?\b", p.get('title') or '', re.I):
+    # Dec 5 2026: Sweet Jojo's 21 tile sets ("... American Mahjong Tile Set (160pc) ... with Travel Bag") and 7 rack sets
+    # ("Racks with Pushers & Travel Bag") were dropped here as bags, and "Green Hat Collection" tiles/mat by SKIP 'hat'.
+    # A title that names a tile set, a mat or racks is that product, whatever accessory it ships with.
+    _core = re.search(r"tile set|\btiles\b|\bmats?\b|\bracks?\b", p.get('title') or '', re.I)
+    if BAG.search(p.get('title') or '') and not _core:
         return None
     if re.search(r"\bpool\b|floating", p.get('title') or '', re.I):
         return None
     t = (p.get('title') or '') + ' ' + (p.get('product_type') or '') + ' ' + ' '.join(p.get('tags') or [])
     title = p.get('title') or ''
-    if SKIP.search(title):
+    if SKIP.search(title) and not (_core and re.search(r"\bhat\b|\bcap\b", title, re.I) and not SKIP.search(re.sub(r"\b(hat|cap)\b", '', title, flags=re.I))):
         return None
+    _trav = re.sub(r"(with|&|and)\s+travel\s+(bag|case)", '', title, flags=re.I)   # 'with Travel Bag' is packaging, not a travel-size set
     if K_RACK.search(t) and not K_MAT.search(title):
         return 'rack'
     if K_MAT.search(title) or (K_MAT.search(t) and not K_TILE.search(title)):
-        return 'travel mat' if TRAVEL.search(title) else 'mat'
+        return 'travel mat' if TRAVEL.search(_trav) else 'mat'
     if K_TILE.search(t):
-        return 'travel tiles' if TRAVEL.search(title) else 'tiles'
+        return 'travel tiles' if TRAVEL.search(_trav) else 'tiles'
     return None
 
 

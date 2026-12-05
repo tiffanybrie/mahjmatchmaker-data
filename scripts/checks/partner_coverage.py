@@ -80,6 +80,8 @@ ign = {k.split('/')[-1] for k in J('config/partner-mat-sweep-ignore.json', {'ite
 ign |= {k.split('/')[-1] for k in J('config/partner-coverage-excuse.json', {'products': {}}).get('products', {})}
 BAD = re.compile(r'travel|mini|solo|sample|gift card|e-?gift|bundle|replacement|single tile|blank|bag|case|pouch|sticker|preorder deposit|table ?cloth|table cover|tote|wall art|framed|kids|little mahj|odd lots|less than perfect|seconds|imperfect|rummi|rummy|special order - the \w+ table', re.I)
 
+# Dec 5 2026: 'with Travel Bag' / 'with ... Case' is packaging, not a travel-size or bag product (Sweet Jojo: 21 full-size tile sets were not counted)
+_pkg = lambda t: re.sub(r"(with|&|and)\s+(a\s+)?(travel|carrying|storage)\s+(bag|case|pouch)", '', t, flags=re.I)
 REMOVED = {norm(b) for b in (ct.get('removed_brands') or {})}
 for _k in list(partners):
     if _k in REMOVED: partners.pop(_k)  # removed partners (e.g. Mahjong Row) are not partners any more
@@ -96,7 +98,7 @@ for k, p in sorted(partners.items(), key=lambda x: x[1]['brand'].lower()):
         miss = []
         for h in hosts:
             for handle, it in snap[h].items():
-                if it.get('kind') != kind or (it.get('min') or 0) < floor or BAD.search(it.get('title', '')): continue
+                if it.get('kind') != kind or (it.get('min') or 0) < floor or BAD.search(_pkg(it.get('title', ''))): continue
                 # Dec 2: another maker's product resold through Shopify Collective is NOT this brand's inventory (it is the
                 # maker's, e.g. LBB mats on spools.com): never a gap here; the maker's own store covers it.
                 if it.get('collective') or handle in COLLECTIVE.get(h.replace('www.', ''), set()): continue
@@ -109,7 +111,7 @@ for k, p in sorted(partners.items(), key=lambda x: x[1]['brand'].lower()):
                 miss.append(it['title'] + (' (queued since ' + pend[handle][:10] + ')' if handle in pend else ''))
         ex = excused(k, 'fym_' + kind)
         r['fym_' + kind] = ('excused: ' + ex) if (miss and ex) else (miss or 'ok')
-        r['shop_' + kind] = r.get('shop_' + kind, 0) + sum(1 for h in hosts for it in snap[h].values() if it.get('kind') == kind and (it.get('min') or 0) >= floor and not BAD.search(it.get('title', '')))
+        r['shop_' + kind] = r.get('shop_' + kind, 0) + sum(1 for h in hosts for it in snap[h].values() if it.get('kind') == kind and (it.get('min') or 0) >= floor and not BAD.search(_pkg(it.get('title', ''))))
         r['miss_' + kind] = miss
         if k in CUR:   # big-catalog brand (Nov 11 4:41pm): whole store comes in, 10 per run, never floods suggestions
             if miss: r['gaps'].append(f'BIG CATALOG: {len(miss)} {label} to bring in, 10 per coverage run (more on spare-usage weekends); suggestions capped')
