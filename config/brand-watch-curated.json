@@ -419,23 +419,6 @@
   {
    "partner": true,
    "urgency": "SOON",
-   "found": "2026-11-30T12:45",
-   "date": "2026-12-05",
-   "day": "Sat 12/5",
-   "brand": "Maison Mahj",
-   "new": true,
-   "what": "Around the World, a complete travel mahjong collection packed in a tote, opens as a limited drop in stages Sat 12/5 and Sun 12/6. It's expected to ship in late December.",
-   "tag": "new",
-   "buy": "",
-   "url": "https://www.maisonmahj.com/collections/maison-mahj",
-   "source": "Maison Mahj email Mon 11/30",
-   "source_link": "https://www.instagram.com/reel/DgXiuiDBHBM/",
-   "source_kind": "email",
-   "time": "opens in stages 12/5-12/6"
-  },
-  {
-   "partner": true,
-   "urgency": "SOON",
    "found": "2026-11-24T13:35",
    "date": null,
    "day": null,
@@ -892,6 +875,23 @@
   }
  ],
  "just_dropped": [
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-11-30T12:45",
+   "date": "2026-12-05",
+   "day": "Sat 12/5",
+   "brand": "Maison Mahj",
+   "new": true,
+   "what": "Around the World, a complete travel mahjong collection packed in a tote, is a limited drop that opens in stages Sat 12/5 and Sun 12/6. It is expected to ship in late December.",
+   "tag": "new",
+   "buy": "",
+   "url": "https://www.maisonmahj.com/collections/maison-mahj",
+   "source": "Maison Mahj email Mon 11/30",
+   "source_link": "https://www.instagram.com/reel/DgXiuiDBHBM/",
+   "source_kind": "email",
+   "time": "Limited drop, in stages 12/5-12/6"
+  },
   {
    "partner": true,
    "urgency": "NOW",
@@ -4693,7 +4693,7 @@
    "what": "20% off with their own code Holiday20, plus free shipping on orders over $200. Seen in their email, Fri 11/20.",
    "partner": true,
    "approved": true,
-   "hidden": false,
+   "hidden": true,
    "source": "live Brand Watch block (Duet's edit), merged into the curated file by Main Nov 21",
    "source_kind": "duet",
    "day": "Fri 11/20",
@@ -5213,6 +5213,44 @@
    "bf": true,
    "ends": "2026-12-02",
    "hidden": true
+  },
+  {
+   "date": "2026-12-05",
+   "day": "Sat 12/5",
+   "partner": true,
+   "tag": "sale",
+   "urgency": "NOW",
+   "source_kind": "store",
+   "found": "2026-12-05T00:10",
+   "nocode": true,
+   "brand": "Mahj Mood",
+   "what": "Today only: buy one mat, get the second 50% off (taken off in the cart).",
+   "time": "Today only",
+   "ends": "2026-12-05",
+   "buy": "https://mahjmood.com/collections/mats",
+   "url": "https://mahjmood.com",
+   "source": "Mahj Mood homepage banner Sat 12/5",
+   "save_note": "Whether MAHJMATCH works on top of this sale is not confirmed. Shop through our link.",
+   "hidden": false
+  },
+  {
+   "date": "2026-12-05",
+   "day": "Sat 12/5",
+   "partner": true,
+   "tag": "sale",
+   "urgency": "NOW",
+   "source_kind": "store",
+   "found": "2026-12-05T00:10",
+   "nocode": true,
+   "brand": "Mahjong Studios",
+   "what": "5% off your cart, sitewide, with their own code SaveFive. Free US shipping.",
+   "time": "On now",
+   "ends": "",
+   "buy": "https://www.mahjongstudios.com/mahjmatchmaker",
+   "url": "https://www.mahjongstudios.com",
+   "source": "Mahjong Studios homepage banner Sat 12/5",
+   "save_note": "Whether MAHJMATCH works on top of this sale is not confirmed. Shop through our link.",
+   "hidden": false
   }
  ],
  "nonpartners": [
@@ -5314,7 +5352,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-04T18:30",
+ "updated": "2026-12-05T00:15",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
