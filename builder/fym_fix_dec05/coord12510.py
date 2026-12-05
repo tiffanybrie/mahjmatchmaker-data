@@ -24,3 +24,18 @@ for k in list(c):
 c.update(pairs)
 for k in pairs: c['_src'][k] = 'Sweet Jojo: tiles + mat(s) are one same-named collection on the store (Dec 5 2026)'
 json.dump(c, open(cp, 'w'), indent=1, ensure_ascii=False); print('pairs', len(pairs))
+
+# gate [74] (Tiffany Oct 26): on a Holiday tile set, no Amazon mat sits in the first 6 places of the colour ranking ahead of partner
+# holiday mats. New holiday set here: Holiday Red Christmas. Amazon mats found in the first 8 visible places move to just after them.
+h = open(P).read(); i = h.index('const D=') + 8; D, end = json.JSONDecoder().raw_decode(h[i:]); end += i
+for s in D['sets']:
+    if s.get('maker') == 'Sweet Jojo Mahjong' and s['name'] == 'Holiday Red Christmas' and 'cr' in s:
+        vis = [j for j in s['cr'] if not D['mats'][D['order'][j]].get('hid')]; head = vis[:8]
+        am = [j for j in head if D['mats'][D['order'][j]].get('b') == 'Amazon']
+        while am:
+            rest = [j for j in s['cr'] if j not in am]; vis_rest = [j for j in rest if not D['mats'][D['order'][j]].get('hid')]
+            cut = rest.index(vis_rest[8]) if len(vis_rest) > 8 else len(rest)
+            s['cr'] = rest[:cut] + am + rest[cut:]
+            vis = [j for j in s['cr'] if not D['mats'][D['order'][j]].get('hid')]; am = [j for j in vis[:8] if D['mats'][D['order'][j]].get('b') == 'Amazon']
+        print('Holiday Red Christmas top 6:', [D['mats'][D['order'][j]]['n'] + ' | ' + D['mats'][D['order'][j]]['b'] for j in vis[:6]])
+h = h[:i] + json.dumps(D, ensure_ascii=False, separators=(',', ':')) + h[end:]; open(P, 'w').write(h)
