@@ -27,3 +27,9 @@
 ## tiffanybrie@ order mail read from the inbox only (found 9:50am)
 - Miss: Main's Dec 4 2:50pm "no new order emails in tiffanybrie@" searched in:inbox; the order notices are filtered to label Affiliate/Orders, so Bam Bird/Hip Hip/Mahj Squad orders were invisible to that search.
 - Fix: docs/MONEY-IN-CLOUD.md now gives the label search; money/2026-12-05 started with the label read (Bam Bird 2 orders).
+
+## Store watcher hid 39 of Sweet Jojo's 97 products (found 10am while building the tile sets)
+- Miss: config/partner-products-snapshot.json held 9 tile sets for Sweet Jojo; the store has 30 (+7 rack sets, +3 mats). partner_coverage therefore said "5 tile sets missing" when 30 were.
+- Why: scripts/watch/partner_launch_watch.py kind_of() dropped any title with "bag" unless it said "tiles"/"mat" ("... Tile Set (160pc) ... with Travel Bag", "Racks with Pushers & Travel Bag"), SKIP dropped "hat" (Green Hat, Green Bird Hat) and "class" (Purple/Green Classic); partner_coverage BAD dropped "travel"/"bag" again.
+- Fix: kind_of keeps any title that names a tile set / mat / racks; "with Travel Bag" is not travel-size; SKIP 'hat/cap' only when the title is not a set/mat; `\bclass(es)?\b`; partner_coverage strips the packaging phrase before BAD. Re-read: 52 mats, 30 tile sets (+Single Tiles), 7 racks.
+- Still to do (OVERDUE): re-run the watcher for ALL stores with the fixed classifier and review what newly appears (other brands' "Classic" / "with bag" sets were hidden the same way).
