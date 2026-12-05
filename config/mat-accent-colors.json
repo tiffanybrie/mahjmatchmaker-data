@@ -36419,30 +36419,6 @@
    },
    "src": "pixel-families"
   },
-  "bespoke-mahjong--gray-malin-double-sided-double-the-fun-getaway-dogs": {
-   "accents": [
-    "blue",
-    "orange",
-    "earthy"
-   ],
-   "major": [
-    "blue",
-    "orange"
-   ],
-   "shares": {
-    "blue": 27.8,
-    "earthy": 17.0,
-    "dark": 1.3,
-    "green": 0.1,
-    "neutral": 27.8,
-    "orange": 19.4,
-    "pink": 5.2,
-    "purple": 0.9,
-    "red": 0.4,
-    "yellow": 0.0
-   },
-   "src": "pixel-families"
-  },
   "spools--seahorse-black-and-white-beachy-mahj": {
    "accents": [
     "neutral",
@@ -36721,6 +36697,2667 @@
     "pink": 4.5,
     "red": 0.0,
     "yellow": 0.3
+   },
+   "src": "pixel-families"
+  },
+  "mahjong-by-si--peony-please": {
+   "accents": [
+    "pink",
+    "green"
+   ],
+   "major": [
+    "pink",
+    "green"
+   ],
+   "shares": {
+    "blue": 7.5,
+    "earthy": 1.8,
+    "green": 27.0,
+    "neutral": 1.0,
+    "orange": 1.8,
+    "pink": 42.7,
+    "purple": 4.1,
+    "red": 2.5,
+    "teal": 5.2,
+    "yellow": 6.4
+   },
+   "src": "pixel-families"
+  },
+  "mahjong-by-si--apricot-hour": {
+   "accents": [
+    "orange",
+    "pink"
+   ],
+   "major": [
+    "orange",
+    "pink"
+   ],
+   "shares": {
+    "blue": 3.1,
+    "earthy": 6.0,
+    "dark": 0.1,
+    "green": 4.8,
+    "neutral": 6.5,
+    "orange": 39.2,
+    "pink": 28.4,
+    "purple": 0.0,
+    "red": 7.6,
+    "teal": 0.0,
+    "yellow": 4.3
+   },
+   "src": "pixel-families"
+  },
+  "mahjong-by-si--cecily": {
+   "accents": [
+    "green",
+    "pink",
+    "earthy"
+   ],
+   "major": [
+    "green",
+    "pink"
+   ],
+   "shares": {
+    "blue": 11.1,
+    "earthy": 17.1,
+    "green": 30.5,
+    "neutral": 9.8,
+    "orange": 0.4,
+    "pink": 27.3,
+    "red": 2.1,
+    "teal": 1.2,
+    "yellow": 0.6
+   },
+   "src": "pixel-families"
+  },
+  "mahjong-by-si--blushing-pines": {
+   "accents": [
+    "green",
+    "pink"
+   ],
+   "major": [
+    "green",
+    "pink"
+   ],
+   "shares": {
+    "blue": 11.6,
+    "earthy": 2.8,
+    "dark": 1.4,
+    "green": 37.3,
+    "neutral": 27.4,
+    "orange": 0.1,
+    "pink": 18.8,
+    "red": 0.4,
+    "teal": 0.3
+   },
+   "src": "pixel-families"
+  },
+  "mahjong-by-si--peony-estate": {
+   "accents": [
+    "neutral",
+    "green",
+    "earthy"
+   ],
+   "major": [
+    "green"
+   ],
+   "shares": {
+    "earthy": 12.8,
+    "dark": 0.1,
+    "green": 21.1,
+    "neutral": 66.0,
+    "teal": 0.0
+   },
+   "src": "pixel-families"
+  },
+  "mahjong-by-si--merry-menagerie": {
+   "accents": [
+    "red",
+    "dark",
+    "purple",
+    "green"
+   ],
+   "major": [
+    "red",
+    "purple"
+   ],
+   "shares": {
+    "blue": 0.0,
+    "earthy": 4.7,
+    "dark": 23.8,
+    "green": 14.0,
+    "neutral": 5.3,
+    "orange": 0.0,
+    "pink": 3.5,
+    "purple": 19.8,
+    "red": 28.7,
+    "yellow": 0.0
+   },
+   "src": "pixel-families"
+  },
+  "mahjong-by-si--merry-dragons": {
+   "accents": [
+    "blue",
+    "green"
+   ],
+   "major": [
+    "blue",
+    "green"
+   ],
+   "shares": {
+    "blue": 39.1,
+    "earthy": 8.2,
+    "dark": 4.0,
+    "green": 18.7,
+    "neutral": 19.0,
+    "orange": 0.1,
+    "pink": 0.4,
+    "purple": 2.0,
+    "red": 8.5,
+    "teal": 0.0,
+    "yellow": 0.0
+   },
+   "src": "pixel-families"
+  },
+  "mahjong-by-si--merry-by-design": {
+   "accents": [
+    "red",
+    "green"
+   ],
+   "major": [
+    "red",
+    "green"
+   ],
+   "shares": {
+    "earthy": 2.9,
+    "green": 29.5,
+    "neutral": 4.0,
+    "pink": 2.5,
+    "red": 61.0,
+    "yellow": 0.0
+   },
+   "src": "pixel-families"
+  },
+  "mahjong-by-si--wildly-merry": {
+   "accents": [
+    "red",
+    "green",
+    "earthy"
+   ],
+   "major": [
+    "red",
+    "green"
+   ],
+   "shares": {
+    "earthy": 16.0,
+    "dark": 5.1,
+    "green": 24.3,
+    "neutral": 28.2,
+    "orange": 0.1,
+    "pink": 1.2,
+    "red": 25.1,
+    "teal": 0.0
+   },
+   "src": "pixel-families"
+  },
+  "mahjong-by-si--merry-bright": {
+   "accents": [
+    "yellow",
+    "blue",
+    "pink"
+   ],
+   "major": [
+    "yellow",
+    "blue",
+    "pink"
+   ],
+   "shares": {
+    "blue": 26.8,
+    "earthy": 1.4,
+    "dark": 0.5,
+    "green": 6.7,
+    "neutral": 9.6,
+    "orange": 0.0,
+    "pink": 20.9,
+    "purple": 4.4,
+    "red": 0.0,
+    "teal": 1.9,
+    "yellow": 27.8
+   },
+   "src": "pixel-families"
+  },
+  "let-s-be-besties--mahj-in-motion": {
+   "accents": [
+    "yellow",
+    "orange",
+    "green",
+    "pink"
+   ],
+   "major": [
+    "yellow",
+    "orange",
+    "green",
+    "pink"
+   ],
+   "shares": {
+    "blue": 1.3,
+    "earthy": 2.0,
+    "dark": 0.8,
+    "green": 16.7,
+    "neutral": 4.1,
+    "orange": 17.4,
+    "pink": 16.1,
+    "purple": 0.0,
+    "red": 1.0,
+    "yellow": 40.4
+   },
+   "src": "pixel-families"
+  },
+  "let-s-be-besties--happy-christmas": {
+   "accents": [
+    "pink",
+    "green",
+    "blue"
+   ],
+   "major": [
+    "pink",
+    "green"
+   ],
+   "shares": {
+    "blue": 12.5,
+    "earthy": 9.1,
+    "green": 22.2,
+    "neutral": 8.0,
+    "orange": 1.4,
+    "pink": 37.6,
+    "purple": 1.7,
+    "red": 6.3,
+    "teal": 0.6,
+    "yellow": 0.6
+   },
+   "src": "pixel-families"
+  },
+  "let-s-be-besties--blooming-fabulous": {
+   "accents": [
+    "blue",
+    "red",
+    "pink"
+   ],
+   "major": [
+    "blue",
+    "red",
+    "pink"
+   ],
+   "shares": {
+    "blue": 25.9,
+    "earthy": 2.1,
+    "dark": 14.7,
+    "green": 11.2,
+    "neutral": 2.4,
+    "orange": 6.4,
+    "pink": 15.9,
+    "purple": 1.3,
+    "red": 16.9,
+    "teal": 0.4,
+    "yellow": 2.8
+   },
+   "src": "pixel-families"
+  },
+  "let-s-be-besties--somebody-to-love": {
+   "accents": [
+    "orange",
+    "green",
+    "yellow",
+    "blue"
+   ],
+   "major": [
+    "orange",
+    "green"
+   ],
+   "shares": {
+    "blue": 14.0,
+    "earthy": 0.1,
+    "green": 22.9,
+    "neutral": 1.0,
+    "orange": 40.4,
+    "pink": 4.8,
+    "red": 0.0,
+    "teal": 2.7,
+    "yellow": 14.1
+   },
+   "src": "pixel-families"
+  },
+  "let-s-be-besties--good-vibrations": {
+   "accents": [
+    "blue",
+    "yellow"
+   ],
+   "major": [
+    "blue",
+    "yellow"
+   ],
+   "shares": {
+    "blue": 46.5,
+    "earthy": 9.4,
+    "green": 5.0,
+    "neutral": 6.1,
+    "orange": 4.2,
+    "pink": 3.4,
+    "purple": 0.5,
+    "teal": 0.2,
+    "yellow": 24.8
+   },
+   "src": "pixel-families"
+  },
+  "let-s-be-besties--fort-worth": {
+   "accents": [
+    "dark",
+    "earthy"
+   ],
+   "major": [],
+   "shares": {
+    "earthy": 18.2,
+    "dark": 66.4,
+    "green": 0.0,
+    "neutral": 14.3,
+    "orange": 0.1,
+    "pink": 1.0
+   },
+   "src": "pixel-families"
+  },
+  "let-s-be-besties--silly-goose-society": {
+   "accents": [
+    "orange",
+    "yellow",
+    "blue"
+   ],
+   "major": [
+    "orange",
+    "yellow"
+   ],
+   "shares": {
+    "blue": 12.8,
+    "earthy": 3.3,
+    "dark": 0.2,
+    "green": 6.6,
+    "neutral": 10.6,
+    "orange": 34.5,
+    "pink": 3.4,
+    "purple": 0.3,
+    "red": 0.4,
+    "yellow": 27.7
+   },
+   "src": "pixel-families"
+  },
+  "let-s-be-besties--mahj-a-go-go": {
+   "accents": [
+    "blue",
+    "pink"
+   ],
+   "major": [
+    "blue",
+    "pink"
+   ],
+   "shares": {
+    "blue": 34.0,
+    "earthy": 3.3,
+    "dark": 2.0,
+    "green": 1.6,
+    "neutral": 4.8,
+    "orange": 1.9,
+    "pink": 33.3,
+    "purple": 11.3,
+    "red": 2.1,
+    "yellow": 5.6
+   },
+   "src": "pixel-families"
+  },
+  "let-s-be-besties--the-mahjong-social-club": {
+   "accents": [
+    "pink",
+    "blue"
+   ],
+   "major": [
+    "pink",
+    "blue"
+   ],
+   "shares": {
+    "blue": 18.7,
+    "earthy": 3.6,
+    "dark": 1.0,
+    "green": 7.8,
+    "neutral": 6.7,
+    "orange": 10.9,
+    "pink": 44.0,
+    "purple": 3.4,
+    "red": 0.2,
+    "teal": 0.0,
+    "yellow": 3.7
+   },
+   "src": "pixel-families"
+  },
+  "let-s-be-besties--porcelain-posies": {
+   "accents": [
+    "dark",
+    "earthy",
+    "blue"
+   ],
+   "major": [],
+   "shares": {
+    "blue": 12.6,
+    "earthy": 25.1,
+    "dark": 28.3,
+    "green": 4.1,
+    "neutral": 4.1,
+    "orange": 2.1,
+    "pink": 8.2,
+    "purple": 4.0,
+    "red": 10.8,
+    "teal": 0.6,
+    "yellow": 0.0
+   },
+   "src": "pixel-families"
+  },
+  "brewtifully--grandma-s-treasure": {
+   "accents": [
+    "neutral",
+    "earthy"
+   ],
+   "major": [],
+   "shares": {
+    "earthy": 19.8,
+    "dark": 4.6,
+    "neutral": 75.5,
+    "pink": 0.0,
+    "red": 0.0
+   },
+   "src": "pixel-families"
+  },
+  "brewtifully--folkarts-autumn-love": {
+   "accents": [
+    "earthy"
+   ],
+   "major": [],
+   "shares": {
+    "earthy": 86.4,
+    "dark": 0.6,
+    "neutral": 0.3,
+    "orange": 5.4,
+    "red": 7.3
+   },
+   "src": "pixel-families"
+  },
+  "mahjong-by-si--the-sanctuary": {
+   "accents": [
+    "green"
+   ],
+   "major": [
+    "green"
+   ],
+   "shares": {
+    "blue": 2.5,
+    "earthy": 11.2,
+    "dark": 0.1,
+    "green": 64.8,
+    "neutral": 5.5,
+    "orange": 0.3,
+    "pink": 2.9,
+    "red": 0.3,
+    "teal": 12.1,
+    "yellow": 0.4
+   },
+   "src": "pixel-families"
+  },
+  "oh-my-mahjong--grand-bloom": {
+   "accents": [
+    "blue",
+    "pink"
+   ],
+   "major": [
+    "blue",
+    "pink"
+   ],
+   "shares": {
+    "blue": 68.5,
+    "green": 1.8,
+    "neutral": 0.9,
+    "pink": 17.7,
+    "purple": 2.7,
+    "teal": 8.4
+   },
+   "src": "pixel-families"
+  },
+  "mahjilune--sweetheart": {
+   "accents": [
+    "pink",
+    "red",
+    "orange"
+   ],
+   "major": [
+    "pink",
+    "red",
+    "orange"
+   ],
+   "shares": {
+    "blue": 0.1,
+    "earthy": 4.3,
+    "neutral": 1.0,
+    "orange": 20.1,
+    "pink": 45.8,
+    "red": 28.7,
+    "yellow": 0.0
+   },
+   "src": "pixel-families"
+  },
+  "mahjilune--lucky-lantern": {
+   "accents": [
+    "orange",
+    "red"
+   ],
+   "major": [
+    "orange",
+    "red"
+   ],
+   "shares": {
+    "earthy": 9.7,
+    "dark": 0.4,
+    "green": 0.6,
+    "orange": 57.7,
+    "red": 31.3,
+    "yellow": 0.3
+   },
+   "src": "pixel-families"
+  },
+  "mahjilune--cheers": {
+   "accents": [
+    "blue",
+    "pink",
+    "red"
+   ],
+   "major": [
+    "blue",
+    "pink"
+   ],
+   "shares": {
+    "blue": 40.4,
+    "earthy": 4.6,
+    "dark": 9.4,
+    "neutral": 4.7,
+    "orange": 6.5,
+    "pink": 18.3,
+    "purple": 1.3,
+    "red": 14.7
+   },
+   "src": "pixel-families"
+  },
+  "mahjilune--snow-day": {
+   "accents": [
+    "blue"
+   ],
+   "major": [
+    "blue"
+   ],
+   "shares": {
+    "blue": 53.2,
+    "earthy": 5.5,
+    "green": 0.6,
+    "neutral": 22.4,
+    "orange": 12.0,
+    "pink": 5.8,
+    "red": 0.6
+   },
+   "src": "pixel-families"
+  },
+  "mahjilune--nutcracker": {
+   "accents": [
+    "orange",
+    "earthy",
+    "red",
+    "pink"
+   ],
+   "major": [
+    "orange",
+    "red"
+   ],
+   "shares": {
+    "blue": 6.1,
+    "earthy": 21.7,
+    "dark": 0.7,
+    "green": 2.7,
+    "neutral": 9.3,
+    "orange": 29.7,
+    "pink": 13.8,
+    "purple": 0.1,
+    "red": 15.6,
+    "teal": 0.2,
+    "yellow": 0.0
+   },
+   "src": "pixel-families"
+  },
+  "mahjilune--peacock": {
+   "accents": [
+    "orange",
+    "green",
+    "earthy"
+   ],
+   "major": [
+    "orange",
+    "green"
+   ],
+   "shares": {
+    "blue": 7.5,
+    "earthy": 16.7,
+    "dark": 3.5,
+    "green": 18.3,
+    "neutral": 7.7,
+    "orange": 29.0,
+    "pink": 2.4,
+    "red": 4.8,
+    "teal": 9.3,
+    "yellow": 0.7
+   },
+   "src": "pixel-families"
+  },
+  "mahjilune--martini": {
+   "accents": [
+    "yellow",
+    "earthy",
+    "orange"
+   ],
+   "major": [
+    "yellow",
+    "orange"
+   ],
+   "shares": {
+    "earthy": 24.6,
+    "dark": 0.4,
+    "green": 0.8,
+    "neutral": 2.2,
+    "orange": 22.3,
+    "pink": 6.9,
+    "red": 11.4,
+    "yellow": 31.4
+   },
+   "src": "pixel-families"
+  },
+  "mahjilune--oyster-hour": {
+   "accents": [
+    "orange"
+   ],
+   "major": [
+    "orange"
+   ],
+   "shares": {
+    "blue": 11.5,
+    "earthy": 11.4,
+    "dark": 0.2,
+    "green": 0.0,
+    "neutral": 35.9,
+    "orange": 38.2,
+    "pink": 1.7,
+    "red": 0.4,
+    "yellow": 0.6
+   },
+   "src": "pixel-families"
+  },
+  "mahjilune--19th-hole": {
+   "accents": [
+    "green"
+   ],
+   "major": [
+    "green"
+   ],
+   "shares": {
+    "earthy": 6.9,
+    "dark": 2.6,
+    "green": 66.7,
+    "neutral": 3.8,
+    "orange": 4.8,
+    "pink": 11.7,
+    "red": 2.7,
+    "yellow": 0.8
+   },
+   "src": "pixel-families"
+  },
+  "mahjilune--riviera": {
+   "accents": [
+    "orange",
+    "earthy"
+   ],
+   "major": [
+    "orange"
+   ],
+   "shares": {
+    "blue": 5.8,
+    "earthy": 16.7,
+    "dark": 3.2,
+    "green": 5.6,
+    "neutral": 6.9,
+    "orange": 51.9,
+    "pink": 3.6,
+    "red": 1.5,
+    "teal": 4.6,
+    "yellow": 0.2
+   },
+   "src": "pixel-families"
+  },
+  "mahjilune--seahorse": {
+   "accents": [
+    "orange",
+    "blue"
+   ],
+   "major": [
+    "orange",
+    "blue"
+   ],
+   "shares": {
+    "blue": 22.0,
+    "earthy": 5.1,
+    "dark": 0.0,
+    "green": 7.6,
+    "neutral": 7.2,
+    "orange": 40.5,
+    "pink": 5.8,
+    "red": 2.5,
+    "teal": 9.1,
+    "yellow": 0.2
+   },
+   "src": "pixel-families"
+  },
+  "lemondrop-mahjong-co--well-plaid": {
+   "accents": [
+    "neutral",
+    "dark",
+    "earthy"
+   ],
+   "major": [],
+   "shares": {
+    "blue": 2.7,
+    "earthy": 18.3,
+    "dark": 26.3,
+    "green": 1.2,
+    "neutral": 51.5,
+    "pink": 0.0
+   },
+   "src": "pixel-families"
+  },
+  "lemondrop-mahjong-co--midnight-botanicals": {
+   "accents": [
+    "blue",
+    "pink"
+   ],
+   "major": [
+    "blue",
+    "pink"
+   ],
+   "shares": {
+    "blue": 26.0,
+    "earthy": 1.6,
+    "dark": 13.5,
+    "green": 0.4,
+    "neutral": 28.5,
+    "orange": 0.1,
+    "pink": 23.4,
+    "purple": 5.5,
+    "red": 0.9,
+    "yellow": 0.0
+   },
+   "src": "pixel-families"
+  },
+  "lemondrop-mahjong-co--floral-affair": {
+   "accents": [
+    "earthy",
+    "blue"
+   ],
+   "major": [],
+   "shares": {
+    "blue": 12.7,
+    "earthy": 14.6,
+    "dark": 19.5,
+    "green": 0.9,
+    "neutral": 33.8,
+    "orange": 1.4,
+    "pink": 6.0,
+    "purple": 3.7,
+    "red": 4.5,
+    "teal": 2.9
+   },
+   "src": "pixel-families"
+  },
+  "lemondrop-mahjong-co--mahjic-carpet": {
+   "accents": [
+    "pink",
+    "red",
+    "earthy"
+   ],
+   "major": [
+    "pink",
+    "red"
+   ],
+   "shares": {
+    "blue": 2.5,
+    "earthy": 16.8,
+    "green": 0.2,
+    "neutral": 30.6,
+    "orange": 4.3,
+    "pink": 22.5,
+    "purple": 2.5,
+    "red": 20.7
+   },
+   "src": "pixel-families"
+  },
+  "lemondrop-mahjong-co--teal-of-the-wild": {
+   "accents": [
+    "teal",
+    "blue"
+   ],
+   "major": [
+    "teal",
+    "blue"
+   ],
+   "shares": {
+    "blue": 29.7,
+    "dark": 0.6,
+    "green": 7.1,
+    "neutral": 7.7,
+    "pink": 3.1,
+    "purple": 4.9,
+    "teal": 46.8
+   },
+   "src": "pixel-families"
+  },
+  "lemondrop-mahjong-co--the-jenn-pretty-little-wild": {
+   "accents": [
+    "earthy",
+    "orange",
+    "pink"
+   ],
+   "major": [
+    "orange",
+    "pink"
+   ],
+   "shares": {
+    "blue": 0.0,
+    "earthy": 27.2,
+    "dark": 18.9,
+    "neutral": 10.4,
+    "orange": 19.8,
+    "pink": 19.5,
+    "purple": 0.3,
+    "red": 3.7,
+    "yellow": 0.1
+   },
+   "src": "pixel-families"
+  },
+  "lemondrop-mahjong-co--sapphire-blooms": {
+   "accents": [
+    "blue",
+    "purple"
+   ],
+   "major": [
+    "blue"
+   ],
+   "shares": {
+    "blue": 59.2,
+    "earthy": 1.0,
+    "dark": 12.2,
+    "green": 3.9,
+    "neutral": 5.1,
+    "orange": 0.0,
+    "pink": 0.9,
+    "purple": 13.8,
+    "red": 2.0,
+    "teal": 2.0
+   },
+   "src": "pixel-families"
+  },
+  "lemondrop-mahjong-co--garnet-blooms": {
+   "accents": [
+    "red",
+    "pink"
+   ],
+   "major": [
+    "red",
+    "pink"
+   ],
+   "shares": {
+    "earthy": 9.7,
+    "dark": 11.4,
+    "neutral": 6.8,
+    "orange": 1.4,
+    "pink": 21.1,
+    "purple": 4.1,
+    "red": 45.5
+   },
+   "src": "pixel-families"
+  },
+  "lemondrop-mahjong-co--tropic-like-it-s-hot": {
+   "accents": [
+    "green",
+    "blue",
+    "earthy",
+    "yellow"
+   ],
+   "major": [
+    "green",
+    "blue"
+   ],
+   "shares": {
+    "blue": 15.4,
+    "earthy": 13.8,
+    "dark": 10.4,
+    "green": 15.7,
+    "neutral": 13.8,
+    "orange": 8.9,
+    "pink": 2.8,
+    "purple": 0.5,
+    "red": 5.8,
+    "teal": 0.0,
+    "yellow": 12.9
+   },
+   "src": "pixel-families"
+  },
+  "lemondrop-mahjong-co--pretty-in-peonies": {
+   "accents": [
+    "pink",
+    "green",
+    "earthy"
+   ],
+   "major": [
+    "pink",
+    "green"
+   ],
+   "shares": {
+    "blue": 1.8,
+    "earthy": 28.3,
+    "dark": 0.0,
+    "green": 29.5,
+    "neutral": 2.9,
+    "orange": 2.6,
+    "pink": 30.0,
+    "purple": 0.0,
+    "red": 2.2,
+    "teal": 0.1,
+    "yellow": 2.6
+   },
+   "src": "pixel-families"
+  },
+  "lemondrop-mahjong-co--paris": {
+   "accents": [
+    "pink",
+    "blue",
+    "earthy"
+   ],
+   "major": [
+    "pink",
+    "blue"
+   ],
+   "shares": {
+    "blue": 21.8,
+    "earthy": 19.7,
+    "dark": 0.1,
+    "green": 10.7,
+    "neutral": 5.4,
+    "orange": 1.3,
+    "pink": 30.9,
+    "purple": 4.6,
+    "red": 1.7,
+    "yellow": 3.6
+   },
+   "src": "pixel-families"
+  },
+  "bird-bam-tiles--garden-party": {
+   "accents": [
+    "neutral",
+    "green"
+   ],
+   "major": [
+    "green"
+   ],
+   "shares": {
+    "green": 32.1,
+    "neutral": 55.9,
+    "orange": 0.4,
+    "pink": 5.0,
+    "purple": 0.2,
+    "teal": 4.6,
+    "yellow": 1.7
+   },
+   "src": "pixel-families"
+  },
+  "bird-bam-tiles--cottage": {
+   "accents": [
+    "blue"
+   ],
+   "major": [
+    "blue"
+   ],
+   "shares": {
+    "blue": 93.4,
+    "green": 0.7,
+    "neutral": 0.0,
+    "orange": 0.3,
+    "pink": 3.6,
+    "purple": 0.1,
+    "teal": 1.4,
+    "yellow": 0.5
+   },
+   "src": "pixel-families"
+  },
+  "bird-bam-tiles--grandmillennial": {
+   "accents": [
+    "green",
+    "blue",
+    "earthy"
+   ],
+   "major": [
+    "green",
+    "blue"
+   ],
+   "shares": {
+    "blue": 17.5,
+    "earthy": 15.0,
+    "green": 34.9,
+    "neutral": 13.4,
+    "orange": 4.9,
+    "pink": 11.0,
+    "purple": 0.4,
+    "red": 0.4,
+    "teal": 1.0,
+    "yellow": 1.4
+   },
+   "src": "pixel-families"
+  },
+  "bird-bam-tiles--heritage": {
+   "accents": [
+    "pink",
+    "green"
+   ],
+   "major": [
+    "pink",
+    "green"
+   ],
+   "shares": {
+    "blue": 3.2,
+    "earthy": 8.7,
+    "green": 15.2,
+    "neutral": 7.5,
+    "orange": 0.8,
+    "pink": 54.8,
+    "purple": 0.6,
+    "red": 1.1,
+    "teal": 8.1
+   },
+   "src": "pixel-families"
+  },
+  "bird-bam-tiles--sweet-carolina": {
+   "accents": [
+    "blue",
+    "pink",
+    "earthy"
+   ],
+   "major": [
+    "blue",
+    "pink"
+   ],
+   "shares": {
+    "blue": 31.1,
+    "earthy": 14.4,
+    "dark": 2.7,
+    "green": 8.5,
+    "neutral": 3.5,
+    "orange": 0.0,
+    "pink": 28.5,
+    "purple": 3.7,
+    "red": 2.5,
+    "teal": 0.0,
+    "yellow": 4.9
+   },
+   "src": "pixel-families"
+  },
+  "spools--garden-party-a-la-mahj": {
+   "accents": [
+    "pink",
+    "green"
+   ],
+   "major": [
+    "pink"
+   ],
+   "shares": {
+    "blue": 1.9,
+    "earthy": 1.6,
+    "dark": 8.9,
+    "green": 14.2,
+    "neutral": 9.5,
+    "pink": 56.4,
+    "purple": 3.7,
+    "red": 3.8
+   },
+   "src": "pixel-families"
+  },
+  "spools--green-octopus-beachy-mahj": {
+   "accents": [
+    "green"
+   ],
+   "major": [
+    "green"
+   ],
+   "shares": {
+    "blue": 1.7,
+    "earthy": 9.2,
+    "dark": 0.0,
+    "green": 72.0,
+    "neutral": 3.1,
+    "orange": 0.8,
+    "pink": 2.0,
+    "purple": 5.1,
+    "red": 5.4,
+    "teal": 0.3,
+    "yellow": 0.4
+   },
+   "src": "pixel-families"
+  },
+  "spools--octopus-beachy-mahj": {
+   "accents": [
+    "blue"
+   ],
+   "major": [
+    "blue"
+   ],
+   "shares": {
+    "blue": 67.6,
+    "earthy": 9.1,
+    "dark": 0.1,
+    "green": 3.3,
+    "neutral": 4.0,
+    "orange": 1.0,
+    "pink": 2.3,
+    "purple": 7.1,
+    "red": 5.2,
+    "teal": 0.0,
+    "yellow": 0.4
+   },
+   "src": "pixel-families"
+  },
+  "spools--happy-go-lucky-a-la-mahj": {
+   "accents": [
+    "blue"
+   ],
+   "major": [
+    "blue"
+   ],
+   "shares": {
+    "blue": 72.7,
+    "earthy": 0.6,
+    "green": 0.1,
+    "neutral": 3.7,
+    "orange": 2.0,
+    "pink": 9.4,
+    "purple": 5.9,
+    "red": 0.7,
+    "teal": 5.0,
+    "yellow": 0.1
+   },
+   "src": "pixel-families"
+  },
+  "oh-my-mahjong--envolee": {
+   "accents": [
+    "pink",
+    "green",
+    "blue"
+   ],
+   "major": [
+    "pink",
+    "green"
+   ],
+   "shares": {
+    "blue": 13.3,
+    "earthy": 5.1,
+    "dark": 0.4,
+    "green": 20.7,
+    "neutral": 6.5,
+    "orange": 3.6,
+    "pink": 35.0,
+    "purple": 2.2,
+    "red": 10.4,
+    "teal": 2.3,
+    "yellow": 0.5
+   },
+   "src": "pixel-families"
+  },
+  "oh-my-mahjong--plume-and-bloom": {
+   "accents": [
+    "pink",
+    "blue"
+   ],
+   "major": [
+    "pink",
+    "blue"
+   ],
+   "shares": {
+    "blue": 29.8,
+    "earthy": 5.0,
+    "dark": 0.0,
+    "green": 11.0,
+    "neutral": 5.1,
+    "orange": 1.1,
+    "pink": 38.3,
+    "purple": 2.5,
+    "red": 0.7,
+    "teal": 5.1,
+    "yellow": 1.4
+   },
+   "src": "pixel-families"
+  },
+  "oh-my-mahjong--flor-de-oro": {
+   "accents": [
+    "blue",
+    "green",
+    "purple"
+   ],
+   "major": [
+    "blue",
+    "green"
+   ],
+   "shares": {
+    "blue": 38.8,
+    "earthy": 0.2,
+    "green": 24.5,
+    "neutral": 11.6,
+    "pink": 11.1,
+    "purple": 13.8,
+    "red": 0.0,
+    "yellow": 0.0
+   },
+   "src": "pixel-families"
+  },
+  "oh-my-mahjong--alys": {
+   "accents": [
+    "green",
+    "blue"
+   ],
+   "major": [
+    "green",
+    "blue"
+   ],
+   "shares": {
+    "blue": 34.0,
+    "earthy": 1.7,
+    "green": 46.0,
+    "neutral": 1.5,
+    "pink": 8.5,
+    "purple": 0.2,
+    "red": 0.0,
+    "teal": 8.0
+   },
+   "src": "pixel-families"
+  },
+  "oh-my-mahjong--eloise": {
+   "accents": [
+    "pink",
+    "blue"
+   ],
+   "major": [
+    "pink",
+    "blue"
+   ],
+   "shares": {
+    "blue": 33.3,
+    "green": 0.0,
+    "neutral": 9.7,
+    "pink": 53.7,
+    "purple": 3.2,
+    "teal": 0.0,
+    "yellow": 0.0
+   },
+   "src": "pixel-families"
+  },
+  "sweet-jojo-mahjong--blue-italian-summer": {
+   "accents": [
+    "blue"
+   ],
+   "major": [
+    "blue"
+   ],
+   "shares": {
+    "blue": 71.1,
+    "earthy": 3.1,
+    "dark": 1.7,
+    "green": 0.1,
+    "neutral": 8.9,
+    "orange": 0.6,
+    "pink": 0.6,
+    "purple": 0.9,
+    "red": 6.8,
+    "teal": 0.0,
+    "yellow": 6.4
+   },
+   "src": "pixel-families"
+  },
+  "sweet-jojo-mahjong--blue-italian-summer-lemon-print": {
+   "accents": [
+    "blue"
+   ],
+   "major": [
+    "blue"
+   ],
+   "shares": {
+    "blue": 56.9,
+    "earthy": 10.8,
+    "dark": 0.2,
+    "green": 7.0,
+    "neutral": 16.7,
+    "orange": 0.2,
+    "pink": 0.0,
+    "yellow": 8.0
+   },
+   "src": "pixel-families"
+  },
+  "sweet-jojo-mahjong--blue-abstract-floral-print": {
+   "accents": [
+    "blue",
+    "orange",
+    "earthy"
+   ],
+   "major": [
+    "blue",
+    "orange"
+   ],
+   "shares": {
+    "blue": 43.1,
+    "earthy": 16.8,
+    "dark": 1.0,
+    "green": 3.3,
+    "neutral": 9.9,
+    "orange": 20.5,
+    "pink": 3.3,
+    "red": 2.0,
+    "teal": 0.0,
+    "yellow": 0.2
+   },
+   "src": "pixel-families"
+  },
+  "sweet-jojo-mahjong--blue-abstract": {
+   "accents": [
+    "blue"
+   ],
+   "major": [
+    "blue"
+   ],
+   "shares": {
+    "blue": 59.1,
+    "earthy": 1.7,
+    "dark": 2.2,
+    "green": 9.5,
+    "neutral": 6.6,
+    "orange": 7.0,
+    "pink": 2.5,
+    "purple": 0.0,
+    "red": 11.1,
+    "teal": 0.2
+   },
+   "src": "pixel-families"
+  },
+  "sweet-jojo-mahjong--blue-seaside-port-print": {
+   "accents": [
+    "blue",
+    "orange"
+   ],
+   "major": [
+    "blue",
+    "orange"
+   ],
+   "shares": {
+    "blue": 58.1,
+    "earthy": 8.5,
+    "dark": 0.0,
+    "green": 0.4,
+    "neutral": 5.3,
+    "orange": 17.7,
+    "pink": 0.0,
+    "red": 0.0,
+    "teal": 10.0,
+    "yellow": 0.0
+   },
+   "src": "pixel-families"
+  },
+  "sweet-jojo-mahjong--blue-seaside-floral-print": {
+   "accents": [
+    "blue",
+    "orange"
+   ],
+   "major": [
+    "blue",
+    "orange"
+   ],
+   "shares": {
+    "blue": 50.4,
+    "earthy": 10.0,
+    "green": 9.9,
+    "neutral": 7.1,
+    "orange": 20.4,
+    "pink": 0.0,
+    "red": 0.2,
+    "teal": 0.5,
+    "yellow": 1.5
+   },
+   "src": "pixel-families"
+  },
+  "sweet-jojo-mahjong--blue-seaside": {
+   "accents": [
+    "blue",
+    "earthy",
+    "orange"
+   ],
+   "major": [
+    "blue"
+   ],
+   "shares": {
+    "blue": 45.6,
+    "earthy": 18.5,
+    "dark": 1.9,
+    "green": 5.9,
+    "neutral": 12.0,
+    "orange": 12.9,
+    "pink": 1.1,
+    "purple": 0.1,
+    "red": 0.7,
+    "teal": 1.4,
+    "yellow": 0.1
+   },
+   "src": "pixel-families"
+  },
+  "sweet-jojo-mahjong--blue-tiger": {
+   "accents": [
+    "pink",
+    "blue",
+    "green"
+   ],
+   "major": [
+    "pink",
+    "blue",
+    "green"
+   ],
+   "shares": {
+    "blue": 26.2,
+    "earthy": 0.3,
+    "green": 24.8,
+    "neutral": 8.9,
+    "orange": 3.7,
+    "pink": 30.7,
+    "purple": 0.4,
+    "red": 1.0,
+    "teal": 0.9,
+    "yellow": 3.3
+   },
+   "src": "pixel-families"
+  },
+  "sweet-jojo-mahjong--pink-masquerade": {
+   "accents": [
+    "blue",
+    "pink",
+    "green"
+   ],
+   "major": [
+    "blue",
+    "pink",
+    "green"
+   ],
+   "shares": {
+    "blue": 48.7,
+    "earthy": 0.6,
+    "dark": 0.0,
+    "green": 16.1,
+    "neutral": 2.6,
+    "orange": 0.1,
+    "pink": 26.5,
+    "purple": 4.2,
+    "red": 1.0,
+    "teal": 0.3
+   },
+   "src": "pixel-families"
+  },
+  "sweet-jojo-mahjong--boho-floral-wildflower-rust-orange-and-ivory": {
+   "accents": [
+    "earthy",
+    "red"
+   ],
+   "major": [],
+   "shares": {
+    "earthy": 47.7,
+    "green": 0.1,
+    "neutral": 26.8,
+    "orange": 2.2,
+    "pink": 9.8,
+    "red": 12.4,
+    "yellow": 1.0
+   },
+   "src": "pixel-families"
+  },
+  "sweet-jojo-mahjong--boho-floral-wildflower-burgundy-red-and-orange": {
+   "accents": [
+    "dark",
+    "red"
+   ],
+   "major": [
+    "red"
+   ],
+   "shares": {
+    "earthy": 6.8,
+    "dark": 47.1,
+    "neutral": 16.2,
+    "pink": 1.0,
+    "purple": 1.5,
+    "red": 27.3
+   },
+   "src": "pixel-families"
+  },
+  "sweet-jojo-mahjong--boho-floral-wildflower-black-and-purple": {
+   "accents": [
+    "neutral"
+   ],
+   "major": [],
+   "shares": {
+    "earthy": 0.1,
+    "green": 0.2,
+    "neutral": 98.4,
+    "pink": 0.4,
+    "purple": 1.0
+   },
+   "src": "pixel-families"
+  },
+  "sweet-jojo-mahjong--peony-floral-garden-black-and-ivory": {
+   "accents": [
+    "neutral",
+    "earthy"
+   ],
+   "major": [],
+   "shares": {
+    "earthy": 35.7,
+    "dark": 5.1,
+    "neutral": 59.1,
+    "orange": 0.0,
+    "pink": 0.1
+   },
+   "src": "pixel-families"
+  },
+  "sweet-jojo-mahjong--peony-floral-garden-black-and-rose": {
+   "accents": [
+    "pink",
+    "purple"
+   ],
+   "major": [
+    "pink"
+   ],
+   "shares": {
+    "earthy": 0.2,
+    "dark": 4.3,
+    "neutral": 44.7,
+    "pink": 35.9,
+    "purple": 14.9,
+    "red": 0.0
+   },
+   "src": "pixel-families"
+  },
+  "sweet-jojo-mahjong--peony-floral-garden-black-and-purple": {
+   "accents": [
+    "neutral",
+    "purple"
+   ],
+   "major": [],
+   "shares": {
+    "earthy": 0.3,
+    "dark": 11.7,
+    "neutral": 72.6,
+    "pink": 3.3,
+    "purple": 12.1
+   },
+   "src": "pixel-families"
+  },
+  "sweet-jojo-mahjong--peony-floral-garden-black-and-pink": {
+   "accents": [
+    "pink",
+    "red"
+   ],
+   "major": [
+    "pink",
+    "red"
+   ],
+   "shares": {
+    "earthy": 2.2,
+    "dark": 6.1,
+    "neutral": 26.4,
+    "orange": 0.1,
+    "pink": 40.7,
+    "purple": 0.0,
+    "red": 24.5
+   },
+   "src": "pixel-families"
+  },
+  "sweet-jojo-mahjong--sage-green-and-ivory-watercolor-magnolia": {
+   "accents": [
+    "earthy",
+    "green"
+   ],
+   "major": [
+    "green"
+   ],
+   "shares": {
+    "earthy": 44.7,
+    "dark": 0.8,
+    "green": 16.2,
+    "neutral": 37.3,
+    "orange": 0.4,
+    "pink": 0.6
+   },
+   "src": "pixel-families"
+  },
+  "sweet-jojo-mahjong--holiday-red-christmas-cardinal-print": {
+   "accents": [
+    "earthy",
+    "green"
+   ],
+   "major": [
+    "green"
+   ],
+   "shares": {
+    "blue": 0.0,
+    "earthy": 36.4,
+    "dark": 0.2,
+    "green": 26.8,
+    "neutral": 20.2,
+    "orange": 0.9,
+    "pink": 7.8,
+    "red": 7.6,
+    "yellow": 0.1
+   },
+   "src": "pixel-families"
+  },
+  "sweet-jojo-mahjong--celestial-pearl": {
+   "accents": [
+    "dark",
+    "earthy"
+   ],
+   "major": [],
+   "shares": {
+    "blue": 1.0,
+    "earthy": 23.1,
+    "dark": 69.7,
+    "green": 0.7,
+    "neutral": 5.0,
+    "purple": 0.2,
+    "red": 0.2,
+    "yellow": 0.2
+   },
+   "src": "pixel-families"
+  },
+  "sweet-jojo-mahjong--celestial-pearl-owl-print": {
+   "accents": [
+    "neutral",
+    "earthy"
+   ],
+   "major": [],
+   "shares": {
+    "blue": 7.3,
+    "earthy": 12.1,
+    "dark": 4.1,
+    "green": 4.4,
+    "neutral": 69.0,
+    "orange": 0.1,
+    "pink": 0.5,
+    "purple": 2.5,
+    "red": 0.0,
+    "teal": 0.0
+   },
+   "src": "pixel-families"
+  },
+  "sweet-jojo-mahjong--blue-monkey": {
+   "accents": [
+    "blue",
+    "purple"
+   ],
+   "major": [
+    "blue",
+    "purple"
+   ],
+   "shares": {
+    "blue": 59.4,
+    "dark": 0.1,
+    "green": 2.3,
+    "neutral": 1.3,
+    "pink": 4.3,
+    "purple": 32.3,
+    "teal": 0.2
+   },
+   "src": "pixel-families"
+  },
+  "sweet-jojo-mahjong--red-vintage-antique": {
+   "accents": [
+    "neutral",
+    "earthy"
+   ],
+   "major": [],
+   "shares": {
+    "earthy": 30.8,
+    "dark": 1.0,
+    "neutral": 66.8,
+    "orange": 0.7,
+    "red": 0.5,
+    "yellow": 0.1
+   },
+   "src": "pixel-families"
+  },
+  "sweet-jojo-mahjong--red-vintage-antique-floral-print": {
+   "accents": [
+    "neutral",
+    "earthy"
+   ],
+   "major": [],
+   "shares": {
+    "earthy": 20.6,
+    "neutral": 74.1,
+    "pink": 2.2,
+    "red": 3.1
+   },
+   "src": "pixel-families"
+  },
+  "sweet-jojo-mahjong--holiday-red-christmas": {
+   "accents": [
+    "red",
+    "earthy"
+   ],
+   "major": [
+    "red"
+   ],
+   "shares": {
+    "earthy": 23.0,
+    "dark": 14.1,
+    "green": 1.4,
+    "neutral": 11.1,
+    "orange": 0.1,
+    "pink": 0.5,
+    "red": 49.8
+   },
+   "src": "pixel-families"
+  },
+  "sweet-jojo-mahjong--mjti-community-phoenix": {
+   "accents": [
+    "blue",
+    "earthy"
+   ],
+   "major": [
+    "blue"
+   ],
+   "shares": {
+    "blue": 38.5,
+    "earthy": 24.0,
+    "neutral": 29.4,
+    "orange": 1.2,
+    "pink": 4.7,
+    "purple": 1.0,
+    "red": 1.1
+   },
+   "src": "pixel-families"
+  },
+  "sweet-jojo-mahjong--mjti-community-floral": {
+   "accents": [
+    "pink",
+    "green",
+    "blue"
+   ],
+   "major": [
+    "pink",
+    "green",
+    "blue"
+   ],
+   "shares": {
+    "blue": 17.0,
+    "earthy": 1.8,
+    "dark": 1.5,
+    "green": 20.8,
+    "neutral": 34.8,
+    "pink": 22.8,
+    "purple": 0.0,
+    "red": 1.3
+   },
+   "src": "pixel-families"
+  },
+  "sweet-jojo-mahjong--judaica-pearl": {
+   "accents": [
+    "blue",
+    "earthy"
+   ],
+   "major": [
+    "blue"
+   ],
+   "shares": {
+    "blue": 60.5,
+    "earthy": 16.9,
+    "dark": 7.6,
+    "green": 0.0,
+    "neutral": 13.9,
+    "orange": 0.3,
+    "red": 0.1,
+    "yellow": 0.7
+   },
+   "src": "pixel-families"
+  },
+  "sweet-jojo-mahjong--sage-green-woodland": {
+   "accents": [
+    "neutral",
+    "earthy"
+   ],
+   "major": [],
+   "shares": {
+    "earthy": 34.0,
+    "dark": 0.0,
+    "green": 0.3,
+    "neutral": 65.7
+   },
+   "src": "pixel-families"
+  },
+  "sweet-jojo-mahjong--sky-blue-coastal-paradise": {
+   "accents": [
+    "neutral",
+    "blue",
+    "earthy"
+   ],
+   "major": [
+    "blue"
+   ],
+   "shares": {
+    "blue": 33.1,
+    "earthy": 14.4,
+    "green": 0.1,
+    "neutral": 51.1,
+    "orange": 0.1,
+    "pink": 1.1,
+    "red": 0.0
+   },
+   "src": "pixel-families"
+  },
+  "sweet-jojo-mahjong--mint-green-jester": {
+   "accents": [
+    "green",
+    "blue",
+    "pink"
+   ],
+   "major": [
+    "green",
+    "blue",
+    "pink"
+   ],
+   "shares": {
+    "blue": 34.9,
+    "earthy": 0.2,
+    "green": 44.9,
+    "neutral": 0.6,
+    "orange": 0.2,
+    "pink": 17.0,
+    "red": 0.3,
+    "teal": 1.9
+   },
+   "src": "pixel-families"
+  },
+  "sweet-jojo-mahjong--pink-pagoda": {
+   "accents": [
+    "blue",
+    "earthy"
+   ],
+   "major": [
+    "blue"
+   ],
+   "shares": {
+    "blue": 41.0,
+    "earthy": 19.9,
+    "green": 0.0,
+    "neutral": 29.9,
+    "orange": 0.1,
+    "pink": 2.7,
+    "red": 6.4
+   },
+   "src": "pixel-families"
+  },
+  "sweet-jojo-mahjong--blue-folk": {
+   "accents": [
+    "neutral",
+    "orange",
+    "earthy"
+   ],
+   "major": [
+    "orange"
+   ],
+   "shares": {
+    "blue": 2.6,
+    "earthy": 14.8,
+    "dark": 0.4,
+    "green": 4.6,
+    "neutral": 60.4,
+    "orange": 17.0,
+    "teal": 0.1,
+    "yellow": 0.1
+   },
+   "src": "pixel-families"
+  },
+  "sweet-jojo-mahjong--floral-golden-pearl": {
+   "accents": [
+    "earthy",
+    "dark"
+   ],
+   "major": [],
+   "shares": {
+    "earthy": 51.5,
+    "dark": 41.9,
+    "orange": 2.7,
+    "red": 3.9
+   },
+   "src": "pixel-families"
+  },
+  "sweet-jojo-mahjong--golden-pearl": {
+   "accents": [
+    "dark",
+    "red",
+    "earthy"
+   ],
+   "major": [
+    "red"
+   ],
+   "shares": {
+    "earthy": 27.0,
+    "dark": 45.2,
+    "orange": 0.0,
+    "red": 27.8
+   },
+   "src": "pixel-families"
+  },
+  "sweet-jojo-mahjong--peony-floral-garden-pink-and-ivory-with-rules": {
+   "accents": [
+    "pink"
+   ],
+   "major": [
+    "pink"
+   ],
+   "shares": {
+    "blue": 0.0,
+    "earthy": 2.1,
+    "green": 0.5,
+    "neutral": 21.9,
+    "orange": 0.4,
+    "pink": 64.1,
+    "purple": 0.7,
+    "red": 10.3
+   },
+   "src": "pixel-families"
+  },
+  "sweet-jojo-mahjong--peony-floral-garden-lavender-purple-and-ivory-with-rules": {
+   "accents": [
+    "pink",
+    "purple"
+   ],
+   "major": [
+    "pink",
+    "purple"
+   ],
+   "shares": {
+    "blue": 0.0,
+    "earthy": 0.3,
+    "dark": 0.1,
+    "green": 0.8,
+    "neutral": 12.7,
+    "pink": 70.7,
+    "purple": 15.3,
+    "red": 0.0
+   },
+   "src": "pixel-families"
+  },
+  "sweet-jojo-mahjong--boho-western-cowgirl": {
+   "accents": [
+    "earthy"
+   ],
+   "major": [],
+   "shares": {
+    "earthy": 53.4,
+    "neutral": 32.7,
+    "pink": 12.0,
+    "red": 1.9
+   },
+   "src": "pixel-families"
+  },
+  "sweet-jojo-mahjong--pink-shabby-chic": {
+   "accents": [
+    "blue",
+    "pink"
+   ],
+   "major": [
+    "blue",
+    "pink"
+   ],
+   "shares": {
+    "blue": 51.5,
+    "earthy": 0.1,
+    "green": 4.3,
+    "neutral": 1.7,
+    "pink": 34.7,
+    "teal": 7.6
+   },
+   "src": "pixel-families"
+  },
+  "sweet-jojo-mahjong--orange-folk": {
+   "accents": [
+    "blue",
+    "dark"
+   ],
+   "major": [
+    "blue"
+   ],
+   "shares": {
+    "blue": 49.9,
+    "earthy": 10.1,
+    "dark": 29.0,
+    "green": 4.9,
+    "neutral": 5.0,
+    "orange": 0.6,
+    "pink": 0.0,
+    "purple": 0.0,
+    "red": 0.6
+   },
+   "src": "pixel-families"
+  },
+  "sweet-jojo-mahjong--mint-green-royal-palm": {
+   "accents": [
+    "pink",
+    "teal",
+    "green"
+   ],
+   "major": [
+    "pink",
+    "teal",
+    "green"
+   ],
+   "shares": {
+    "earthy": 3.8,
+    "green": 23.9,
+    "neutral": 0.7,
+    "orange": 6.3,
+    "pink": 35.5,
+    "teal": 29.1,
+    "yellow": 0.7
+   },
+   "src": "pixel-families"
+  },
+  "sweet-jojo-mahjong--purple-secret-garden": {
+   "accents": [
+    "purple",
+    "green"
+   ],
+   "major": [
+    "purple",
+    "green"
+   ],
+   "shares": {
+    "blue": 8.1,
+    "earthy": 1.2,
+    "green": 26.6,
+    "neutral": 5.7,
+    "orange": 0.2,
+    "pink": 8.6,
+    "purple": 46.6,
+    "teal": 0.8,
+    "yellow": 2.2
+   },
+   "src": "pixel-families"
+  },
+  "sweet-jojo-mahjong--peony-floral-garden-lavender-purple-and-ivory": {
+   "accents": [
+    "pink"
+   ],
+   "major": [
+    "pink"
+   ],
+   "shares": {
+    "blue": 0.1,
+    "earthy": 0.2,
+    "dark": 0.0,
+    "green": 1.9,
+    "neutral": 4.1,
+    "orange": 1.7,
+    "pink": 79.5,
+    "purple": 11.3,
+    "teal": 0.5,
+    "yellow": 0.8
+   },
+   "src": "pixel-families"
+  },
+  "sweet-jojo-mahjong--aqua-blue-coastal-paradise": {
+   "accents": [
+    "blue",
+    "green"
+   ],
+   "major": [
+    "blue",
+    "green"
+   ],
+   "shares": {
+    "blue": 24.9,
+    "earthy": 10.8,
+    "green": 15.3,
+    "neutral": 40.3,
+    "orange": 5.2,
+    "pink": 3.2,
+    "teal": 0.3
+   },
+   "src": "pixel-families"
+  },
+  "sweet-jojo-mahjong--blue-art-deco": {
+   "accents": [
+    "dark",
+    "teal"
+   ],
+   "major": [
+    "teal"
+   ],
+   "shares": {
+    "blue": 5.6,
+    "earthy": 0.3,
+    "dark": 42.1,
+    "green": 7.8,
+    "neutral": 3.7,
+    "teal": 40.4
+   },
+   "src": "pixel-families"
+  },
+  "sweet-jojo-mahjong--boho-floral-wildflower-black-and-orange-with-rules": {
+   "accents": [
+    "earthy",
+    "dark"
+   ],
+   "major": [],
+   "shares": {
+    "blue": 1.0,
+    "earthy": 44.6,
+    "dark": 39.7,
+    "green": 0.0,
+    "neutral": 13.1,
+    "orange": 0.1,
+    "pink": 0.5,
+    "red": 1.1
+   },
+   "src": "pixel-families"
+  },
+  "sweet-jojo-mahjong--taupe-vintage-paradise": {
+   "accents": [
+    "neutral",
+    "earthy"
+   ],
+   "major": [],
+   "shares": {
+    "earthy": 33.8,
+    "dark": 0.1,
+    "green": 0.3,
+    "neutral": 64.7,
+    "orange": 0.0,
+    "pink": 1.0
+   },
+   "src": "pixel-families"
+  },
+  "sweet-jojo-mahjong--peony-floral-garden-pink-and-ivory": {
+   "accents": [
+    "pink",
+    "orange"
+   ],
+   "major": [
+    "pink"
+   ],
+   "shares": {
+    "blue": 0.1,
+    "earthy": 0.4,
+    "green": 1.3,
+    "neutral": 4.0,
+    "orange": 14.7,
+    "pink": 72.8,
+    "purple": 0.2,
+    "red": 4.4,
+    "teal": 0.3,
+    "yellow": 1.8
+   },
+   "src": "pixel-families"
+  },
+  "sweet-jojo-mahjong--green-bird-hat": {
+   "accents": [
+    "pink"
+   ],
+   "major": [
+    "pink"
+   ],
+   "shares": {
+    "dark": 2.5,
+    "green": 7.9,
+    "neutral": 23.2,
+    "pink": 59.3,
+    "purple": 7.2
+   },
+   "src": "pixel-families"
+  },
+  "sweet-jojo-mahjong--purple-classic": {
+   "accents": [
+    "neutral",
+    "purple"
+   ],
+   "major": [
+    "purple"
+   ],
+   "shares": {
+    "blue": 3.6,
+    "earthy": 3.0,
+    "dark": 1.4,
+    "green": 5.2,
+    "neutral": 51.3,
+    "orange": 0.1,
+    "pink": 8.3,
+    "purple": 26.3,
+    "yellow": 0.7
+   },
+   "src": "pixel-families"
+  },
+  "sweet-jojo-mahjong--green-classic": {
+   "accents": [
+    "orange",
+    "earthy",
+    "yellow"
+   ],
+   "major": [
+    "orange"
+   ],
+   "shares": {
+    "blue": 5.5,
+    "earthy": 16.5,
+    "dark": 0.8,
+    "green": 6.7,
+    "neutral": 27.0,
+    "orange": 28.5,
+    "pink": 0.0,
+    "yellow": 14.9
+   },
+   "src": "pixel-families"
+  },
+  "amanda-toppe--lila": {
+   "accents": [
+    "blue",
+    "purple"
+   ],
+   "major": [
+    "blue",
+    "purple"
+   ],
+   "shares": {
+    "blue": 55.3,
+    "earthy": 0.8,
+    "green": 7.0,
+    "neutral": 6.4,
+    "pink": 10.5,
+    "purple": 20.0
+   },
+   "src": "pixel-families"
+  },
+  "britt-mills--house-print-neoprene": {
+   "accents": [
+    "earthy",
+    "orange"
+   ],
+   "major": [
+    "orange"
+   ],
+   "shares": {
+    "blue": 5.0,
+    "earthy": 30.7,
+    "dark": 0.3,
+    "green": 7.9,
+    "neutral": 9.7,
+    "orange": 22.5,
+    "pink": 9.1,
+    "purple": 0.0,
+    "teal": 6.4,
+    "yellow": 8.5
+   },
+   "src": "pixel-families"
+  },
+  "hip-hip-mahjong--too-savvy-for-school": {
+   "accents": [
+    "green",
+    "earthy",
+    "blue"
+   ],
+   "major": [
+    "green"
+   ],
+   "shares": {
+    "blue": 13.6,
+    "earthy": 25.7,
+    "dark": 0.3,
+    "green": 45.9,
+    "neutral": 1.1,
+    "orange": 0.0,
+    "pink": 5.3,
+    "purple": 0.6,
+    "red": 4.8,
+    "teal": 0.0,
+    "yellow": 2.7
+   },
+   "src": "pixel-families"
+  },
+  "let-s-mahj-on--game-set-mahj-tennis": {
+   "accents": [
+    "green"
+   ],
+   "major": [
+    "green"
+   ],
+   "shares": {
+    "green": 99.6,
+    "yellow": 0.4
+   },
+   "src": "pixel-families"
+  },
+  "miss-mahjong--bow-tied": {
+   "accents": [
+    "neutral"
+   ],
+   "major": [],
+   "shares": {
+    "earthy": 3.2,
+    "dark": 7.5,
+    "neutral": 87.5,
+    "red": 1.8
+   },
+   "src": "pixel-families"
+  },
+  "miss-mahjong--winter-berry": {
+   "accents": [
+    "green"
+   ],
+   "major": [
+    "green"
+   ],
+   "shares": {
+    "dark": 0.0,
+    "green": 97.2,
+    "neutral": 2.1,
+    "red": 0.6
+   },
+   "src": "pixel-families"
+  },
+  "miss-mahjong--blackwatch-plaid": {
+   "accents": [
+    "dark",
+    "blue"
+   ],
+   "major": [
+    "blue"
+   ],
+   "shares": {
+    "blue": 15.1,
+    "earthy": 0.1,
+    "dark": 79.1,
+    "neutral": 0.1,
+    "pink": 0.1,
+    "purple": 0.8,
+    "red": 4.6,
+    "yellow": 0.0
+   },
+   "src": "pixel-families"
+  },
+  "yolo-mahjong--peacock-round": {
+   "accents": [
+    "blue",
+    "green"
+   ],
+   "major": [
+    "blue",
+    "green"
+   ],
+   "shares": {
+    "blue": 41.7,
+    "earthy": 4.6,
+    "green": 30.3,
+    "neutral": 14.5,
+    "orange": 0.1,
+    "pink": 0.1,
+    "teal": 7.8,
+    "yellow": 0.9
+   },
+   "src": "pixel-families"
+  },
+  "let-s-be-besties--el-tigre": {
+   "accents": [
+    "blue",
+    "green"
+   ],
+   "major": [
+    "blue"
+   ],
+   "shares": {
+    "blue": 50.1,
+    "earthy": 4.3,
+    "dark": 2.0,
+    "green": 13.1,
+    "neutral": 7.1,
+    "orange": 4.6,
+    "pink": 7.5,
+    "purple": 0.2,
+    "red": 0.0,
+    "teal": 0.7,
+    "yellow": 10.4
+   },
+   "src": "pixel-families"
+  },
+  "let-s-be-besties--nordic-feathered-paper": {
+   "accents": [
+    "neutral",
+    "blue"
+   ],
+   "major": [
+    "blue"
+   ],
+   "shares": {
+    "blue": 26.2,
+    "dark": 4.1,
+    "green": 0.1,
+    "neutral": 69.5,
+    "pink": 0.0,
+    "teal": 0.1,
+    "yellow": 0.0
+   },
+   "src": "pixel-families"
+  },
+  "let-s-be-besties--the-art-of-color-simple-middle": {
+   "accents": [
+    "blue",
+    "dark",
+    "pink"
+   ],
+   "major": [
+    "blue",
+    "pink"
+   ],
+   "shares": {
+    "blue": 24.9,
+    "earthy": 2.6,
+    "dark": 23.2,
+    "green": 6.1,
+    "neutral": 1.2,
+    "orange": 9.4,
+    "pink": 17.5,
+    "purple": 1.3,
+    "red": 0.8,
+    "teal": 5.1,
+    "yellow": 7.8
+   },
+   "src": "pixel-families"
+  },
+  "let-s-be-besties--the-art-of-color": {
+   "accents": [
+    "blue",
+    "pink"
+   ],
+   "major": [
+    "blue",
+    "pink"
+   ],
+   "shares": {
+    "blue": 24.2,
+    "earthy": 2.8,
+    "dark": 8.2,
+    "green": 9.1,
+    "neutral": 1.3,
+    "orange": 9.7,
+    "pink": 20.7,
+    "purple": 1.5,
+    "red": 0.9,
+    "teal": 11.2,
+    "yellow": 10.5
+   },
+   "src": "pixel-families"
+  },
+  "let-s-be-besties--jade-dynasty": {
+   "accents": [
+    "pink",
+    "blue",
+    "green"
+   ],
+   "major": [
+    "pink",
+    "blue"
+   ],
+   "shares": {
+    "blue": 28.3,
+    "earthy": 1.4,
+    "dark": 1.3,
+    "green": 13.0,
+    "neutral": 14.7,
+    "orange": 0.6,
+    "pink": 34.4,
+    "purple": 3.6,
+    "red": 2.6
+   },
+   "src": "pixel-families"
+  },
+  "let-s-be-besties--gilded-garden": {
+   "accents": [
+    "earthy",
+    "orange"
+   ],
+   "major": [],
+   "shares": {
+    "earthy": 44.5,
+    "dark": 0.6,
+    "green": 1.8,
+    "neutral": 34.1,
+    "orange": 13.3,
+    "pink": 0.0,
+    "yellow": 5.8
+   },
+   "src": "pixel-families"
+  },
+  "let-s-be-besties--the-ruby-dragon": {
+   "accents": [
+    "blue",
+    "pink",
+    "red"
+   ],
+   "major": [
+    "blue",
+    "pink"
+   ],
+   "shares": {
+    "blue": 33.5,
+    "earthy": 6.7,
+    "dark": 0.3,
+    "green": 8.5,
+    "neutral": 8.5,
+    "orange": 9.0,
+    "pink": 15.1,
+    "purple": 5.4,
+    "red": 12.3,
+    "teal": 0.2,
+    "yellow": 0.6
+   },
+   "src": "pixel-families"
+  },
+  "let-s-be-besties--leopard-andy-albert": {
+   "accents": [
+    "earthy",
+    "dark"
+   ],
+   "major": [],
+   "shares": {
+    "blue": 8.7,
+    "earthy": 42.7,
+    "dark": 33.4,
+    "green": 0.1,
+    "neutral": 7.0,
+    "orange": 6.2,
+    "yellow": 1.9
+   },
+   "src": "pixel-families"
+  },
+  "let-s-be-besties--catalina": {
+   "accents": [
+    "purple",
+    "green"
+   ],
+   "major": [
+    "purple",
+    "green"
+   ],
+   "shares": {
+    "blue": 0.2,
+    "green": 19.6,
+    "neutral": 20.6,
+    "orange": 0.1,
+    "pink": 0.6,
+    "purple": 55.0,
+    "teal": 1.1,
+    "yellow": 2.8
+   },
+   "src": "pixel-families"
+  },
+  "let-s-be-besties--storytime": {
+   "accents": [
+    "dark",
+    "blue",
+    "purple"
+   ],
+   "major": [
+    "blue"
+   ],
+   "shares": {
+    "blue": 15.5,
+    "earthy": 8.7,
+    "dark": 40.0,
+    "green": 8.5,
+    "neutral": 6.6,
+    "orange": 2.2,
+    "pink": 1.7,
+    "purple": 14.2,
+    "red": 2.0,
+    "teal": 0.1,
+    "yellow": 0.5
+   },
+   "src": "pixel-families"
+  },
+  "miss-mahjong--joy-to-your-world": {
+   "accents": [
+    "earthy",
+    "green"
+   ],
+   "major": [],
+   "shares": {
+    "earthy": 45.8,
+    "dark": 0.0,
+    "green": 13.0,
+    "neutral": 32.5,
+    "pink": 4.3,
+    "red": 4.4
    },
    "src": "pixel-families"
   }
