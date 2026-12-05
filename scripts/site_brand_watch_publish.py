@@ -18,6 +18,15 @@ if h.count('<article') != h.count('</article>') or h.count('<article') < 40: bad
 if 'class="bw"' not in h or 'bw-updated' not in h or len(h) < 20000: bad.append('not a Brand Watch block')
 if re.search(r'claude\.ai|sca_ref=[^"&]*["&][^>]*>Shop[^<]*</a>\s*<div class="bw-save">[^<]*Tested at checkout', h) and 'claude.ai' in h: bad.append('claude.ai link')
 if re.search(r'Yellow Mountain', h): bad.append('Yellow Mountain Imports is never featured')
+# Dec 5 2026 (Tiffany 4:32pm: "I also keep finding missing images all over our site"; the Charleston card on /brand-watch was a broken box):
+# every <img> in the block must be an https URL that answers 200, or nothing is published.
+import html as _html, concurrent.futures as _cf
+_srcs = sorted({_html.unescape(u) for u in re.findall(r'<img[^>]+src="([^"]*)"', h)})
+def _code(u):
+    if not u.startswith('https://'): return 'not https'
+    return subprocess.run(['curl', '-s', '-o', '/dev/null', '-w', '%{http_code}', '-L', '-A', 'Mozilla/5.0', '--max-time', '20', u], capture_output=True, text=True).stdout
+with _cf.ThreadPoolExecutor(12) as _ex: _bad_img = [(c, u) for u, c in zip(_srcs, _ex.map(_code, _srcs)) if c != '200']
+if _bad_img: bad.append('broken images: ' + ', '.join(f'{c} {u[:90]}' for c, u in _bad_img))
 if bad: sys.exit('NOT PUBLISHED: ' + '; '.join(bad))
 # Nov 23 11:10pm (Tiffany: "You are not checking Duet's work"): every publish, by any chat or task, passes the Brand Watch gate first
 _g = subprocess.run([sys.executable, 'scripts/checks/brand_watch_gate.py', '--stores', '--publish-check'], capture_output=True, text=True)

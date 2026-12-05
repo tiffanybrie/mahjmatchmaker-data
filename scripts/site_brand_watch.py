@@ -112,6 +112,18 @@ def stamp(f):   # Tiffany Nov 11 10:04am: every update timestamped (when WE post
 # Tiffany Nov 11 10:23am: every partner gets a photo (be fair). If the snapshot doesn't have the product yet (brand-new drop),
 # read the product's own image from its live page (/products/<handle>.js); teasers with no product page get an `img` in the list.
 _LIVE = {}
+
+# Dec 5 2026 (Tiffany 4:32pm, broken Charleston image on the live page): an `img` written as a repo path ('assets/...') is turned into a
+# jsDelivr URL pinned to the commit that last changed that file; a path that is not committed yet stops the build.
+_PINS = {}
+def REPOIMG(path):
+    import subprocess
+    path = path.lstrip('./')
+    if path not in _PINS:
+        sha = subprocess.run(['git', '-C', R, 'log', '-1', '--format=%H', '--', path], capture_output=True, text=True).stdout.strip()
+        if not sha: sys.exit(f'BRAND WATCH REFUSED: image {path} is not committed, so it cannot be pinned (git add --sparse + commit + push first)')
+        _PINS[path] = f'https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@{sha}/{path}'
+    return _PINS[path]
 def live_img(x):
     import subprocess
     for k in ('buy', 'url', 'source'):
@@ -136,7 +148,8 @@ def line(x):
     # pulled the HUNT CLUB photo. A copied product page carries the old product's photos, so it needs its own `img`.
     if x.get('partner') and not x.get('hidden') and not x.get('img') and COPYPAGE.search((x.get('buy') or x.get('url') or '').replace('%E2%84%A2', '')):
         sys.exit(f"BRAND WATCH REFUSED: {x['brand']} '{x['what'][:60]}' links a COPIED product page ({x.get('buy') or x.get('url')}); its photo may be the old product's. Set `img` to a photo of THIS product.")
-    (lk, img) = shop(x); img = None if NOPHOTO(x) else (x.get('img') or img or live_img(x))   # Nov 11: explicit photo > snapshot > the live product page; Nov 22: text-only items/brands get none
+    (lk, img) = shop(x); img = None if NOPHOTO(x) else (x.get('img') or img or live_img(x))
+    if img and not re.match(r'https://', img): img = REPOIMG(img)   # Dec 5: 'assets/...' paths resolved against mahjmatchmaker.com and broke on the live page   # Nov 11: explicit photo > snapshot > the live product page; Nov 22: text-only items/brands get none
     when = ' · '.join(t for t in (x.get('day'), x.get('time')) if t)
     btn = ''
     if lk:
@@ -155,7 +168,29 @@ def KIND(x):   # the item's tag decides first ("mat ... pair with Catrina tiles"
     w = x['what']
     if re.search(r'\btiles?\b|tile set|travel set', w, re.I) and not re.search(r'clutch|bag|case|numbered flower|pair with', w, re.I): return 0
     return 1 if re.search(r'\bracks?\b|pusher', w, re.I) else 2 if re.search(r'\bmats?\b', w, re.I) else 3
-RESTOCK = lambda x: bool(x.get('restock')) or (not x.get('new') and bool(re.search(r'back in stock|restock|\bback\b|coming back', x['what'], re.I)))
+def _dates(x):   # the store's own (created, published) dates for the product this item links (config/partner-products-snapshot.json)
+    for k in ('buy', 'url', 'source'):
+        u = (x.get(k) or '').replace('%2F', '/')
+        m = re.search(r'https?://(?:www\.)?([^/?]+)/.*?products/([^/?#&]+)', u)
+        if not m: continue
+        for dom, ps in SNAP.items():
+            if isinstance(ps, dict) and dom.replace('www.', '') == m.group(1) and m.group(2) in ps:
+                q = ps[m.group(2)]; return (q.get('created') or '')[:10], (q.get('published') or '')[:10]
+    for h in x.get('handles') or []:
+        for dom, ps in SNAP.items():
+            if isinstance(ps, dict) and h in ps: return (ps[h].get('created') or '')[:10], (ps[h].get('published') or '')[:10]
+    return '', ''
+_AUTO = re.compile(r'^New (?:on their site|mats on their site|tile sets on their site|pieces on their site)', re.I)
+def OLDLISTING(x):   # Dec 5 (Tiffany 4:31pm): OMM's Clear Acrylic racks (listed 2023) and Sunday's Blue Rattan mat (made Oct 29) led as NEW.
+    # Published more than 21 days before we found it = a relisting / restock, whoever wrote the line. Created more than 21 days before
+    # = a restock too when the line was written by the store watcher alone ("New on their site: ..."); brands build launch pages weeks
+    # ahead, so a hand-written launch line (OMM Oasis, Bespoke x Brooks Brothers) is judged by its publish date only.
+    if x.get('force_new'): return False
+    c, pub = _dates(x); f = (x.get('found') or x.get('date') or '')[:10]
+    if not f: return False
+    age = lambda t: (datetime.date.fromisoformat(f) - datetime.date.fromisoformat(t)).days if t else -1
+    return bool(_AUTO.search(x['what'])) and (age(pub) > 21 or age(c) > 21)   # hand-written lines carry `restock` themselves
+RESTOCK = lambda x: bool(x.get('restock')) or OLDLISTING(x) or (not x.get('new') and bool(re.search(r'back in stock|restock|\bback\b|coming back', x['what'], re.I)))
 try: KNOWN = {k.lower(): v for k, v in json.load(open(R + 'config/brand-known-for.json')).items() if not k.startswith('_')}
 except Exception: KNOWN = {}
 def RANK(x):
@@ -182,7 +217,7 @@ def save_line(brand):
 CAP = 2   # Tiffany Nov 11 10:17am: big-inventory brands (Let's Be Besties: 175 new mats) can't dominate; 2 per brand per section, then "See all"
 bslug = lambda b: re.sub(r'[^a-z0-9]+', '-', clean(b).lower()).strip('-')
 def card(group, cap=CAP, label=''):
-    rank = sorted(group, key=(lambda x: (x.get('date') or '9999', RANK(x))) if label == 'Coming soon' else (lambda x: (RESTOCK(x), RANK(x))))   # Nov 11 10:29am news rank inside a brand; Dec 3: new always before restock
+    rank = sorted(group, key=(lambda x: (x.get('date') or '9999', RANK(x))) if label in ('Coming soon', 'On the calendar') else (lambda x: (RESTOCK(x), RANK(x))))   # Nov 11 10:29am news rank inside a brand; Dec 3: new always before restock
     shown = rank[:cap] if cap else rank
     parts = [line(x) for x in shown]; img = next((i for i, _ in parts if i), None)
     pic = f'<img class="bw-img" src="{e(img)}" alt="" loading="lazy">' if img else ''
@@ -197,11 +232,12 @@ def TIER(x):   # Tiffany Nov 23 10:51pm: top-tier brands lead every section (ig-
     for i, t in enumerate(_TA):
         if t in b or b in t: return i
     return 100 + (min([i for i, t in enumerate(_TB) if t in b or b in t] or [99]))
-def grouped(L):
+def grouped(L, keep=False):
     order, G = [], {}
     for x in L:
         k = clean(x['brand']); (order.append(k) if k not in G else None); G.setdefault(k, []).append(x)
     gs = [G[k] for k in order]
+    if keep: return gs   # Dec 5: urgency sections keep their own order (soonest launch / biggest news first), not brand tier
     # Nov 22 2026: `order` on an item (low first, default 50) places its brand card ahead of the usual sort: the Black Friday groups
     # (code works 11-19, not confirmed 21-29, no code yet 31-39, no-stack sales 90) and Splash of Color at the bottom (99).
     return sorted(gs, key=lambda g: (min(x.get('order', 50) for x in g), min(BIG(x) for x in g) if 'BIG' in globals() else 1, min(TIER(x) for x in g), min(RANK(x)[:1] for x in g)))   # stable: tile news first, then the rest in date order
@@ -250,20 +286,41 @@ TDY = [x for x in d['this_week'] + d['coming_soon'] + d['just_dropped'] + d['sal
 launch = [x for x in launch if (x.get('date') or '')[:10] > TODAY]
 _cut3 = (datetime.datetime.strptime(TODAY, '%Y-%m-%d') - datetime.timedelta(days=3)).strftime('%Y-%m-%d')
 NEW3 = lambda x: not RESTOCK(x) and (x.get('new') or re.search(r'\bnew\b', x['what'], re.I)) and (x.get('found') or x.get('date') or '')[:10] >= _cut3 and not TEASER.search(x['what'].split(';')[0]) and x.get('_sec') != 'sales'
-sec = [('Today', uniq(P(sorted(TDY, key=lambda x: (BIG(x), 0 if x.get('_sec') != 'sales' else 1, x.get('time') or ''))))),
-       # NEW FOR 3 DAYS (Tiffany Dec 3 2:11pm: OMM's 5 new mats sat under "+3 more" while a Virora restock led): every NEW product
-       # (not a restock) found in the last 3 days stays near the top, every one shown (no cap), newest first.
-       ('New this week', uniq(P(sorted([x for x in d['just_dropped'] + d['this_week'] if NEW3(x)], key=lambda x: x.get('found') or x.get('date') or '', reverse=True)))),
+# URGENCY FIRST (Tiffany Dec 5 4:31pm: "Brand Watch is a useless page right now. It doesn't tell people any of the urgent things they
+# need to know... Bespoke's Brooks Brothers set launching Monday with a date and a time... buried under coming soon"; OMM's clear racks and
+# Sunday's Blue Rattan (both restocks) led as new). The page reads like a calendar of what a shopper must act on:
+#   1. On the calendar: every launch / pre-sale / reveal with a date in the next 7 days, soonest first (date + time).
+#   2. Today: new things that went live today (no restocks).
+#   3. New this week: new products from the last 3 days, ranked by how big the news is (tile sets > mats > racks > accessories),
+#      photo before no photo; a store listing created long before we found it is a relisting, never "new".
+#   4. deals, just dropped (new only), sale, coming soon (dated first, soonest first), and LAST: Back in stock.
+_wk = (datetime.datetime.strptime(TODAY, '%Y-%m-%d') + datetime.timedelta(days=7)).strftime('%Y-%m-%d')
+def TKEY(x):   # clock time in ET minutes for ordering ('9am CT' = 10am ET)
+    t = (x.get('time') or '') + ' ' + x['what']
+    m = re.search(r'\b(\d{1,2})(?::(\d\d))?\s*(am|pm)\s*(ET|CT|EST|CST|PT|MT)?', t, re.I)
+    if not m: return 9999
+    h = int(m.group(1)) % 12 + (12 if m.group(3).lower() == 'pm' else 0); mi = int(m.group(2) or 0)
+    z = (m.group(4) or 'ET').upper(); h += {'CT': 1, 'CST': 1, 'MT': 2, 'PT': 3}.get(z, 0)
+    return h * 60 + mi
+DATED = lambda x: TODAY <= (x.get('date') or '')[:10] <= _wk and not RESTOCK(x) and x.get('_sec') in ('coming_soon', 'this_week') and not x.get('bf') and (x.get('_sec') == 'coming_soon' or (x.get('date') or '')[:10] > TODAY or TKEY(x) < 9999 and not LIVE.search(x.get('time') or ''))
+CAL = [x for x in d['coming_soon'] + d['this_week'] if DATED(x)]
+HASIMG = lambda x: 0 if (x.get('img') or (not NOPHOTO(x) and (x.get('buy') or x.get('url') or x.get('handles')))) else 1
+IMPORTANCE = lambda x: (HASIMG(x), KIND(x) if KIND(x) != 1 else 2.5, TIER(x))   # tiles 0, mats 2, racks 2.5, other 3
+sec = [('On the calendar', uniq(P(sorted(CAL, key=lambda x: ((x.get('date') or '')[:10], TKEY(x)))))),
+       ('Today', uniq(P(sorted([x for x in TDY if not RESTOCK(x)], key=lambda x: (BIG(x), 0 if x.get('_sec') != 'sales' else 1, IMPORTANCE(x)))))),
+       ('New this week', uniq(P(sorted([x for x in d['just_dropped'] + d['this_week'] if NEW3(x)], key=lambda x: (BIG(x), IMPORTANCE(x), ''.join(chr(255 - ord(c)) for c in (x.get('found') or x.get('date') or ''))))))),
        ('Black Friday + Cyber Monday deals still on', uniq(P(BF))),
        ('Big sale', uniq(P(newest([x for x in SALE if x.get('big')])))),
-       ('Coming this week', uniq(P(sorted(launch, key=lambda x: (BIG(x), x.get('date') or '', x.get('time') or ''))))),
-       ('Just dropped', uniq(P(newest([x for x in dropped if not x.get('bf') and (x.get('found') or x.get('date') or '9') >= cut])))),
+       ('Coming this week', uniq(P(sorted(launch, key=lambda x: (BIG(x), x.get('date') or '', TKEY(x)))))),
+       ('Just dropped', uniq(P(sorted([x for x in dropped if not x.get('bf') and not RESTOCK(x) and (x.get('found') or x.get('date') or '9') >= cut], key=lambda x: (IMPORTANCE(x)[:2], ''.join(chr(255 - ord(c)) for c in (x.get('found') or x.get('date') or ''))))))),
        ('Sale', uniq(P(newest([x for x in SALE if not x.get('big')])))),
-       ('Coming soon', uniq(P(newest([x for x in d['coming_soon'] if not x.get('bf') and not ((x.get('date') or '9999') < TODAY and print('BRAND WATCH: past-dated Coming soon item skipped (move it to Just dropped): ' + x['brand'] + ' | ' + x['what'][:60], file=sys.stderr) is None)]))))]
+       ('Coming soon', uniq(P(sorted([x for x in d['coming_soon'] if not x.get('bf') and not RESTOCK(x) and not ((x.get('date') or '9999') < TODAY and print('BRAND WATCH: past-dated Coming soon item skipped (move it to Just dropped): ' + x['brand'] + ' | ' + x['what'][:60], file=sys.stderr) is None)], key=lambda x: ((x.get('date') or '9999')[:10], 0 if re.search(r'this week|next week|tomorrow|early access|pre-?order', (x.get('time') or '') + ' ' + x['what'], re.I) else 1, HASIMG(x), KIND(x)))))),
+       ('Back in stock', uniq(P(newest([x for x in d['this_week'] + d['just_dropped'] + d['coming_soon'] if RESTOCK(x) and not x.get('bf') and (x.get('found') or x.get('date') or '9') >= cut]))))]
 _pend = [x['brand'] for x in d['sales'] if x.get('partner') and not x.get('hidden') and not x.get('bf') and x.get('approved') is None]
 if _pend: print('BRAND WATCH: sales waiting on her yes (hidden until then): ' + ', '.join(_pend), file=sys.stderr)
-UNCAPPED = ('Today', 'New this week')   # Dec 3: never bury a new launch under "+N more" in the top sections
-body = ''.join(f'<section class="bw-sec"><h2>{t}</h2><div class="bw-grid">{"".join(card(g, cap=(0 if t in UNCAPPED else CAP), label=t) for g in grouped(L))}</div></section>' for t, L in sec if L)
+UNCAPPED = ('On the calendar', 'Today', 'New this week')
+KEEP = ('On the calendar', 'Today', 'New this week', 'Just dropped', 'Coming soon')   # Dec 3: never bury a new launch under "+N more" in the top sections
+body = ''.join(f'<section class="bw-sec"><h2>{t}</h2><div class="bw-grid">{"".join(card(g, cap=(0 if t in UNCAPPED else CAP), label=t) for g in grouped(L, keep=t in KEEP))}</div></section>' for t, L in sec if L)
 # One page per brand (Tiffany Nov 11 10:17am): every brand's full list lives on its own page; the main page feeds from them.
 # In the preview these are #<brand> views of the same file; on the website they become /brand-watch/<brand> pages.
 _allb = {}
@@ -325,12 +382,12 @@ open(R + 'site/livepatch/brand-watch/brand-watch.html', 'w').write(page); print(
 # (site/livepatch/brand-watch/live-skin-style.html / live-skin-script.html). Output: block-built.html. It becomes block.html and is PUBLISHED on every build (Nov 30); --no-publish for a dry look.
 _BW = R + 'site/livepatch/brand-watch/'
 _style = open(_BW + 'live-skin-style.html').read(); _script = open(_BW + 'live-skin-script.html').read()
-_sid = {'Today': 'today', 'Coming this week': 'this-week', 'Black Friday + Cyber Monday deals still on': 'black-friday', 'Coming soon': 'coming-soon', 'Just dropped': 'just-dropped', 'This week': 'this-week', 'Sales': 'sales'}
+_sid = {'On the calendar': 'calendar', 'Back in stock': 'back-in-stock', 'Today': 'today', 'Coming this week': 'this-week', 'Black Friday + Cyber Monday deals still on': 'black-friday', 'Coming soon': 'coming-soon', 'Just dropped': 'just-dropped', 'This week': 'this-week', 'Sales': 'sales'}
 _main = body[body.index('<div id="bw-main">') + len('<div id="bw-main">'):]
 _secs = re.findall(r'<section class="bw-sec">.*?</section>', body, re.S)
 _rest = body[body.index(_secs[-1]) + len(_secs[-1]):] if _secs else ''
 _chips = []; _out = []
-_order = ['Today', 'New this week', 'Black Friday + Cyber Monday deals still on', 'Big sale', 'Just dropped', 'Coming this week', 'Sale', 'Sales', 'This week', 'Coming soon']   # Nov 30: Today first (her calendar idea), then deals, just dropped, this week, sales, coming soon   # Tiffany Nov 11 10:04am order (launches, just dropped, sales, coming soon); Black Friday on top
+_order = ['On the calendar', 'Today', 'New this week', 'Black Friday + Cyber Monday deals still on', 'Big sale', 'Just dropped', 'Coming this week', 'Sale', 'Sales', 'This week', 'Coming soon', 'Back in stock']   # Nov 30: Today first (her calendar idea), then deals, just dropped, this week, sales, coming soon   # Tiffany Nov 11 10:04am order (launches, just dropped, sales, coming soon); Black Friday on top
 def _h2(x): return html.unescape(re.search(r'<h2[^>]*>(.*?)</h2>', x, re.S).group(1))
 for x in sorted(_secs, key=lambda x: _order.index(_h2(x)) if _h2(x) in _order else 99):
     name = _h2(x); sid = _sid.get(name) or re.sub(r'[^a-z0-9]+', '-', name.lower()).strip('-')

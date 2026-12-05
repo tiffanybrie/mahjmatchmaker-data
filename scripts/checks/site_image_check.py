@@ -20,8 +20,13 @@ def check(u):
 out = []
 def page(p):
     s = get(p); res = []
-    for m in re.finditer(r'<img[^>]+?(?:data-src|src)="(https?:[^"]+)"', s):
+    if '/brand-watch' in p:   # Dec 5: the live page swaps in the block named by live.json at run time; curl only sees the pasted fallback
+        try: s += get(json.loads(get('https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/site/livepatch/brand-watch/live.json'))['block'])
+        except Exception: res.append(('live.json block unreadable', 0, s))
+    for m in re.finditer(r'<img[^>]+?(?:data-src|src)="([^"]+)"', s):
         u = html.unescape(m.group(1))
+        if u.startswith('data:'): continue
+        if not u.startswith('http'): u = 'https://www.mahjmatchmaker.com/' + u.lstrip('/')   # Dec 5: a repo path ('assets/...') was skipped and showed broken
         if 'squarespace-cdn' in u or 'static1.squarespace' in u: continue   # our own uploads do not rename
         res.append((u, m.start(), s))
     return p, res
