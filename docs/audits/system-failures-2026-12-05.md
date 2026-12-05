@@ -11,3 +11,7 @@
 - Fix: code-truth terms/pct/aliases/page_brand added; partner_coverage.py now joins brands through code-truth aliases. Sweet Jojo now shows 53 items missing -> the coverage owner (1:47pm daily) brings them in; Main does the Boho Wildflower link swap in the same release.
 - Wider: partner_coverage shows 24 of 48 partners with gaps (e.g. Miss Mahjong 4 mats, Tigre 4 mats, OMM 5 mats, My Fair 7 sets, Bespoke 7 sets, Virora 2 sets, Hip Hip 1 set + 1 mat). The daily owner runs at ~40 items/run and its last run (Dec 4) reported success, so the backlog is pace, not a stopped job; review by her decision on spare usage.
 - Onboarding gate (OVERDUE): partner_checklist.py must FAIL a new partner that is on the codes page but missing from code-truth terms.
+
+## Zero-sale brands never shown (Tiffany 8:36am)
+- Miss: agreed earlier that partners with no sales show as $0; HQ "How the brands are shifting" only listed brands that sold (and dropped small movers).
+- Fix (HQ v1796477807-2124): every live/approved partner with no sale in either period is listed at the bottom as "$0 → $0 · no sales in either period" (red); small movers no longer dropped. New "Brands selling by day" chart under Commission by day (same range buttons, 7-day line, red bar = under 60% of the 14 days before).
