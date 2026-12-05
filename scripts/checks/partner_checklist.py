@@ -31,7 +31,7 @@ for line in open(R + 'docs/PARTNER-NEWSLETTERS.md'):
     if len(c) in (3, 4) and c[0] not in ('Brand', '---') and not c[0].startswith('-'): nl[norm(c[0])] = (c[0], c[1], c[-1])   # Nov 23: the table has 4 columns since Nov 16; reading only 3-column rows made EVERY partner show 'newsletter' as a gap, so the real gaps were lost in noise
 snap = json.load(open(R + 'config/partner-products-snapshot.json'))
 snaphosts = {h.replace('www.', '') for h in snap}
-ALIAS = {norm('Sweet Jojo Mahjong'): norm('Sweet Jojo Designs')}  # Dec 4: link-routes keeps the FYM brand name Sweet Jojo Designs; Nov 11: Mah Jongg Maven now has its own route; the MahjjMaven (Etsy) alias hid that it was never onboarded
+ALIAS = {}  # Dec 4: link-routes keeps the FYM brand name Sweet Jojo Designs; Nov 11: Mah Jongg Maven now has its own route; the MahjjMaven (Etsy) alias hid that it was never onboarded
 def find(d, b):
     k = norm(b)
     if d is routes: k = ALIAS.get(k, k)
