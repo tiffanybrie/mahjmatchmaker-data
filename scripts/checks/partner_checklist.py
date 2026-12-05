@@ -64,7 +64,7 @@ for b, url, stage, pstore in names:
     ck = next((k for k in list(_ct.get('terms', {})) + list(_ct.get('pct', {})) if norm(k) == norm(b) or norm(b) in {norm(x) for x in _ct.get('aliases', {}).get(k, [])}), None)
     r['code_on_file'] = 'yes' if ck and (ck in _ct.get('pct', {}) or str((_ct.get('terms', {}).get(ck) or {}).get('status', '')).startswith('confirmed')) else 'MISSING'
     # a non-% perk partner with nothing to bring into the app (I Love Mahj: an online game, perk = free trial) is not a code-on-file gap
-    if ck and (_ct.get('terms', {}).get(ck) or {}).get('perk') and (_ct.get('terms', {}).get(ck) or {}).get('pct') is None: r['code_on_file'] = 'n/a (perk partner, no products)'
+    if ck and (_ct.get('terms', {}).get(ck) or {}).get('perk') and (_ct.get('terms', {}).get(ck) or {}).get('pct') is None and 'coming soon' not in str((_ct.get('terms', {}).get(ck) or {}).get('perk')).lower(): r['code_on_file'] = 'n/a (perk partner, no products)'
     if stage == 'live' and r['code_on_file'] == 'MISSING': gaps.insert(0, 'code_on_file')
     r['gaps'] = gaps; rows.append(r)
 if arg('--json'): json.dump(rows, open(arg('--json'), 'w'), indent=1, ensure_ascii=False)
