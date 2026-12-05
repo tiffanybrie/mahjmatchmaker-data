@@ -5315,6 +5315,20 @@
    "hidden": true,
    "approved": null,
    "tag": "sale"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-05T12:50",
+   "date": "2026-12-05",
+   "day": "Sat 12/5",
+   "brand": "Peace Love Mahjong",
+   "what": "Day 3 of 12 Days of Merry Mahj: 20% off all Little Mahj kids sets with code LITTLEMAH20.",
+   "source": "IG story Sat 12/5",
+   "source_kind": "social",
+   "hidden": true,
+   "approved": null,
+   "tag": "sale"
   }
  ],
  "nonpartners": [
@@ -5416,7 +5430,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-05T12:12",
+ "updated": "2026-12-05T12:50",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
