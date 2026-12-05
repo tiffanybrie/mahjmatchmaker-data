@@ -39,6 +39,7 @@ def find(d, b):
         n = norm(kk) if not isinstance(d, dict) or kk not in nl else kk
         if n and (n == k or n.startswith(k) or k.startswith(n)): return kk
     return None
+_ct = json.load(open(R + 'config/code-truth.json')) if 'R' in globals() else json.load(open('config/code-truth.json'))
 rows = []
 names = [(b, u, 'live', '') for b, u in live] + [(p['brand'], p.get('page', ''), p.get('stage', 'pipeline'), p.get('store', '')) for p in pipe if not any(norm(p['brand']) == norm(b) for b, _ in live)]
 for b, url, stage, pstore in names:
@@ -58,6 +59,11 @@ for b, url, stage, pstore in names:
     gaps = [k for k in ('page', 'routes', 'ig', 'store_watched') if str(r[k]).startswith('MISSING')]
     if not r['newsletter_ok']: gaps.append('newsletter')
     if r['favorited'] == 'NO': gaps.append('favorite')
+    # CODE ON FILE (Dec 5 2026: Sweet Jojo was live with MAHJMATCH, but onboarding never wrote config/code-truth.json, so the
+    # catalog owner held all 53 products as 'no code yet'). A live partner must have its code confirmed there.
+    ck = next((k for k in list(_ct.get('terms', {})) + list(_ct.get('pct', {})) if norm(k) == norm(b) or norm(b) in {norm(x) for x in _ct.get('aliases', {}).get(k, [])}), None)
+    r['code_on_file'] = 'yes' if ck and (ck in _ct.get('pct', {}) or str((_ct.get('terms', {}).get(ck) or {}).get('status', '')).startswith('confirmed')) else 'MISSING'
+    if stage == 'live' and r['code_on_file'] == 'MISSING': gaps.insert(0, 'code_on_file')
     r['gaps'] = gaps; rows.append(r)
 if arg('--json'): json.dump(rows, open(arg('--json'), 'w'), indent=1, ensure_ascii=False)
 if arg('--csv'):

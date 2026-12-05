@@ -15,3 +15,4 @@
 ## Zero-sale brands never shown (Tiffany 8:36am)
 - Miss: agreed earlier that partners with no sales show as $0; HQ "How the brands are shifting" only listed brands that sold (and dropped small movers).
 - Fix (HQ v1796477807-2124): every live/approved partner with no sale in either period is listed at the bottom as "$0 → $0 · no sales in either period" (red); small movers no longer dropped. New "Brands selling by day" chart under Commission by day (same range buttons, 7-day line, red bar = under 60% of the 14 days before).
+- Gate added: partner_checklist.py now fails a live partner with no confirmed code in config/code-truth.json (front door shows it). First run found two more: I Love Mahj, Fait à Main.
