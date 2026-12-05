@@ -58,14 +58,18 @@ for f in files:
     d = os.path.basename(f)[:-5]
     if d in day: unk[d] = sum(1 for b in json.load(open(f)).get('brands', []) if not isinstance(b.get('commission'), (int, float)))
 def dayflags(e):
+    # Tiffany Dec 5 2026 8:18am: day-vs-same-weekday is worthless ("you're just comparing days"). The baseline is the
+    # TRAILING 14-DAY DAILY AVERAGE (orders and dollars); a day well under it is the alarm, whatever the brand count.
     fl = []
-    if e.isoformat() in HOL: return fl
-    ref = e - dt.timedelta(7)
-    if ref.isoformat() in HOL: ref = e - dt.timedelta(14)
-    o, c = sumd([e.isoformat()]); ro, rc = sumd([ref.isoformat()])
-    if ro >= 5 and o < 0.6 * ro: fl.append(f'{e.strftime("%a %b %-d")}: {o} orders vs {ro} on {ref.strftime("%a %b %-d")} ({round(100*o/ro)}%)')
-    if rc >= 100 and c < 0.6 * rc and not unk.get(e.isoformat()): fl.append(f'{e.strftime("%a %b %-d")}: ${c:.0f} vs ${rc:.0f} on {ref.strftime("%a %b %-d")} ({round(100*c/rc)}%)')
-    elif rc >= 100 and c < 0.6 * rc: fl.append(f'{e.strftime("%a %b %-d")}: ${c:.0f} known so far (+{unk[e.isoformat()]} orders with no amount yet) vs ${rc:.0f} on {ref.strftime("%a %b %-d")}: likely a low day, check now')
+    prev = [(e - dt.timedelta(i)).isoformat() for i in range(1, 15)]
+    prev = [d for d in prev if d in day]
+    if len(prev) < 7: return fl
+    ro = sum(sumd([d])[0] for d in prev) / len(prev); rc = sum(sumd([d])[1] for d in prev) / len(prev)
+    o, c = sumd([e.isoformat()])
+    lab = e.strftime("%a %b %-d")
+    if ro >= 5 and o < 0.6 * ro: fl.append(f'{lab}: {o} orders vs {ro:.1f}/day average of the last {len(prev)} days ({round(100*o/ro)}%)')
+    if rc >= 100 and c < 0.6 * rc and not unk.get(e.isoformat()): fl.append(f'{lab}: ${c:.0f} vs ${rc:.0f}/day average ({round(100*c/rc)}%): a low day, check now')
+    elif rc >= 100 and c < 0.6 * rc: fl.append(f'{lab}: ${c:.0f} known so far (+{unk[e.isoformat()]} orders with no amount yet) vs ${rc:.0f}/day average: likely low, check now')
     return fl
 day_flags = dayflags(end)
 brands = sorted({k for d in day.values() for k in d})
