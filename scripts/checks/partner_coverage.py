@@ -28,6 +28,11 @@ def add(name, src, hosts=()):
     k = norm(name); p = partners.setdefault(k, {'brand': name, 'hosts': set(), 'sources': []})
     p['sources'].append(src); p['hosts'] |= {h.replace('www.', '') for h in hosts if h}
 ct = J('config/code-truth.json', {})
+# ALIASES (Dec 5 2026: Sweet Jojo sat HELD as 'Sweet Jojo Designs' in link-routes while code-truth and the page say
+# 'Sweet Jojo Mahjong', so the coverage owner never brought its products in). One brand = one key, via code-truth aliases.
+_base_norm = norm
+_AL = {_base_norm(x): _base_norm(k) for k, v in (ct.get('aliases') or {}).items() for x in v}
+norm = lambda t: _AL.get(_base_norm(t), _base_norm(t))
 # CODE FIRST (Tiffany Nov 11 4:15pm): a partner's products must NOT come into Find Your Mat-ch before its code/link works,
 # or the app fills with plain links that earn nothing and are hard to find later. code_ok = a live % in code-truth, or a
 # terms status that starts with "confirmed". Until then its missing products are HELD (not to be added), and the gap is

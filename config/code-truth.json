@@ -36,7 +36,8 @@
   "Averill Mahjong": 10,
   "Spools": 10,
   "Bird Bam Tiles": 10,
-  "Mahjilune": 10
+  "Mahjilune": 10,
+    "Sweet Jojo Mahjong": 10
  },
  "notes": {
   "Amanda Toppe": "10% (Tiffany Nov 2 2026)",
@@ -99,14 +100,16 @@
   "The Royal Mahjong Society": [
    "Royal Mahjong Society"
   ],
-  "Fait à Main": [
+  "Sweet Jojo Mahjong": ["Sweet Jojo Designs", "Sweet Jojo"],
+    "Fait à Main": [
    "Fait a Main",
    "Fait À Main"
   ]
  },
  "page_brand": {
   "/royal-mahjong-society-discount-code": "The Royal Mahjong Society",
-  "/bird-and-bamboo-discount-code-2": "Bird & Bamboo"
+  "/bird-and-bamboo-discount-code-2": "Bird & Bamboo",
+    "/sweet-jojo-mahjong-discount-code": "Sweet Jojo Mahjong"
  },
  "terms": {
   "Tigre de Tartan": {
@@ -286,7 +289,8 @@
    "status": "confirmed",
    "source": "Spools GoAffPro dashboard shopspools.goaffpro.com (her signed-in Chrome, read by Partner coverage owner Nov 19 2026 ~19:20 UTC): Coupon Code MAHJMATCH 10% off; referral link https://spools.com/?ref=MAHJMATCH, 10% commission. Account approved email Nov 19 05:56 UTC. /discount/MAHJMATCH sets discount_code cookie (Playwright Nov 19)."
   },
-  "Lemondrop Mahjong Co.": {
+  "Sweet Jojo Mahjong": {"code": "MAHJMATCH", "pct": 10, "hub_must": "10% off", "status": "confirmed", "source": "Sweet Jojo UpPromote emails Dec 4 2026 16:41 UTC (mahjmatchmaker@): account approved + coupon code assigned MAHJMATCH; 10% off confirmed by Tiffany Dec 4; 10% commission, PayPal. First sale #10184 Dec 4 7:27pm."},
+    "Lemondrop Mahjong Co.": {
    "code": "MahjMatch",
    "pct": 10,
    "hub_must": "10% off",
