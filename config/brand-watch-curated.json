@@ -878,6 +878,27 @@
   {
    "partner": true,
    "urgency": "NOW",
+   "found": "2026-12-05T08:30",
+   "date": "2026-12-05",
+   "day": "Sat 12/5",
+   "time": "LIVE now",
+   "brand": "Brewtifully",
+   "what": "New on their site: Mat Flourish- multiple color-ways and substrates.",
+   "tag": "mat",
+   "new": true,
+   "buy": "https://shop.brewtifully.com/products/mahjong-mat-sleeksurface-made-in-usa-flourish-multiple-colorways",
+   "url": "https://shop.brewtifully.com/products/mahjong-mat-sleeksurface-made-in-usa-flourish-multiple-colorways",
+   "img": "https://cdn.shopify.com/s/files/1/0558/4850/1302/files/63fe49cde40b7722b806a09391ade56a.jpg?v=1796454547",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "brand_watch_autoadd (store read, no judgement step)",
+   "handles": [
+    "mahjong-mat-sleeksurface-made-in-usa-flourish-multiple-colorways"
+   ]
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
    "found": "2026-11-30T12:45",
    "date": "2026-12-05",
    "day": "Sat 12/5",
@@ -1771,18 +1792,26 @@
   {
    "partner": true,
    "urgency": "NOW",
-   "found": "2026-12-01T09:40",
-   "date": "2026-11-27",
-   "day": "Fri 11/27",
-   "time": "Preorder open",
+   "found": "2026-12-05T08:35",
+   "date": "2026-12-05",
+   "day": "Sat 12/5",
+   "time": "In stock now",
    "brand": "Charleston Mahjong Club",
-   "what": "Preorder open: the Après Ski Club travel bundle.",
-   "tag": "tiles",
-   "new": true,
+   "what": "The Après Ski Club Travel Bundle ($375) is in stock now.",
+   "tag": "travel set",
+   "new": false,
    "buy": "https://www.charlestonmahjongclub.com/products/the-apres-ski-club-travel-bundle",
    "url": "https://www.charlestonmahjongclub.com/products/the-apres-ski-club-travel-bundle",
-   "source": "store + Instagram 11/27",
-   "source_kind": "store"
+   "source": "IG story Sat 12/5 + store",
+   "source_kind": "store",
+   "history": [
+    {
+     "found": "2026-12-01T09:40",
+     "what": "Preorder open: the Après Ski Club travel bundle."
+    }
+   ],
+   "img": "assets/launches/charleston-apres-ski-travel-bundle/story-2026-12-05-0830.png",
+   "restock": true
   },
   {
    "partner": true,
@@ -5251,6 +5280,20 @@
    "source": "Mahjong Studios homepage banner Sat 12/5",
    "save_note": "Whether MAHJMATCH works on top of this sale is not confirmed. Shop through our link.",
    "hidden": false
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-05T08:35",
+   "date": "2026-12-05",
+   "day": "Sat 12/5",
+   "brand": "Charleston Mahjong Club",
+   "what": "Day 2 of 12 Days of Mahj-mas: 15% off tile bags and rack bags.",
+   "source": "IG story Sat 12/5",
+   "source_kind": "social",
+   "hidden": true,
+   "approved": null,
+   "tag": "sale"
   }
  ],
  "nonpartners": [
@@ -5352,7 +5395,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-05T00:15",
+ "updated": "2026-12-05T08:30",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
