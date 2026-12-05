@@ -22,6 +22,9 @@ Each read, all three cloud places, then write HQ `money/<date>` (pin the version
 Close-out (12:04am): re-read both dashboards for the day just ended AND the day before; add late orders; `partial=false` only when missing[] is empty.
 Signed out in the cloud browser: ONE item at the top of hq/now `vip` + one push to her the same hour. Never type a password.
 
+## Reading the tiffanybrie@ order mail (Dec 5 lesson)
+Order notices there are FILTERED out of the inbox into the label Affiliate/Orders. Search the label (`label:affiliate-orders after:<date>`), never `in:inbox`: an inbox-only search shows nothing (Main's Dec 4 2:50pm "no new order emails" was wrong for this reason: Bam Bird had orders).
+
 ## How Main checks it (mechanical)
 - `python3 scripts/checks/money_check_gate.py <exported money doc> [--closeout]` must print PASS before anyone says "money checked" or "closed": newest checkLog entry names the places read, lastCheck is under 150 minutes old during the day, and (close-out) no order without an amount.
 - First Main turn each morning: yesterday's doc through the gate with --closeout. FAIL = fix it in that turn (Main reads the dashboards in her Chrome if up) and a line in docs/audits/system-failures-<date>.md.

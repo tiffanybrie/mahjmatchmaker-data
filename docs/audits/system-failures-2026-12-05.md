@@ -23,3 +23,7 @@
 - Money gate was only a note. Built scripts/checks/money_check_gate.py (3 places named in newest checkLog entry; lastCheck age; --closeout needs no '?' rows). Tested on a 1-of-3 read (FAIL) and the closed Dec 4 doc (PASS).
 - Money to the cloud: HQ handoff 2026-12-05-money-in-cloud to Duet (her 8:45am ask).
 - Unsupported claim corrected to her: "coverage task shipped nothing since Nov 11" is verified only for Dec 2-4 (shallow git history).
+
+## tiffanybrie@ order mail read from the inbox only (found 9:50am)
+- Miss: Main's Dec 4 2:50pm "no new order emails in tiffanybrie@" searched in:inbox; the order notices are filtered to label Affiliate/Orders, so Bam Bird/Hip Hip/Mahj Squad orders were invisible to that search.
+- Fix: docs/MONEY-IN-CLOUD.md now gives the label search; money/2026-12-05 started with the label read (Bam Bird 2 orders).
