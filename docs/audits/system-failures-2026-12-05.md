@@ -38,3 +38,8 @@
 - MISS: each laptop sales-check run opens its own tab group (Marketplace, GoAffPro, Gmail) and ends without closing it. CLOSE YOUR TABS rule (Oct 22) broken by a scheduled task, not a chat.
 - WHY THE SYSTEM LET IT THROUGH: the rule lives in CLAUDE.md; the task's own prompt has no "last tool call = close every tab in your group" step, and nothing checks for leftover groups. Another session cannot close them: tabs_context only shows a session's own group (Main sees only the Awin tab).
 - MECHANICAL FIX: (1) money moves to Duet's cloud browser (docs/MONEY-IN-CLOUD.md), so the laptop sales check stops opening tabs once it is trimmed to the tiffanybrie@ inbox read; (2) the trimmed prompt ends with the close-tabs step and "close leftover groups named 'Sales check' first" (prompt change = her Mac approval, same approval as the trim); (3) until then Main closes leftover groups by hand when she says yes (computer use), or she closes each group with right-click > Close group.
+
+## Brand Watch auto-add wrote 6 false "New on their site" rows (caught by Main 12:15pm before any publish)
+- MISS: after the store-watcher classifier fix, old listings ('Classic ...', '... with Travel Bag') became visible for the first time; the watcher reported them as ev=new with no date, and brand_watch_autoadd treated "no date" as today.
+- WHY: autoadd's 10-day cut used `when or today`; a first-seen handle carries no `when`.
+- MECHANICAL FIX: autoadd now looks the handle up in config/partner-products-snapshot.json and skips anything the store published (or created) more than 10 days ago. Re-run: 1 real row (Brewtifully), 5 false rows gone. Nothing false reached the page.

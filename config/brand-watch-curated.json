@@ -878,6 +878,27 @@
   {
    "partner": true,
    "urgency": "NOW",
+   "found": "2026-12-05T12:12",
+   "date": "2026-12-05",
+   "day": "Sat 12/5",
+   "time": "LIVE now",
+   "brand": "Brewtifully",
+   "what": "New on their site: Mat SleekSurface (Made in USA) Sugar Cookie Valentine- Mille color ways.",
+   "tag": "mat",
+   "new": true,
+   "buy": "https://shop.brewtifully.com/products/mahjong-mat-sleeksurface-made-in-usa-sugar-cookies-on-pink",
+   "url": "https://shop.brewtifully.com/products/mahjong-mat-sleeksurface-made-in-usa-sugar-cookies-on-pink",
+   "img": "https://cdn.shopify.com/s/files/1/0558/4850/1302/files/4350c00263e0ad29eb58df3f0a62d7d1.jpg?v=1796488386",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "brand_watch_autoadd (store read, no judgement step)",
+   "handles": [
+    "mahjong-mat-sleeksurface-made-in-usa-sugar-cookies-on-pink"
+   ]
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
    "found": "2026-12-05T08:30",
    "date": "2026-12-05",
    "day": "Sat 12/5",
@@ -5395,7 +5416,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-05T08:30",
+ "updated": "2026-12-05T12:12",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",

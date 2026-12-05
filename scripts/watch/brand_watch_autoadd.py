@@ -29,6 +29,7 @@ def on_page(r):
     # Nov 30: was 'half the name words' -> Miss Mahjong Marigold Playing Mat counted as on the page because 'playing' was in the China Cabinet card.
     if bool(w) and all(re.search(r'\b' + re.escape(x) + r'\b', txt) for x in w): return True
     return any(f'{a} {b}' in txt or f'{a} to {b}' in txt for a, b in zip(w, w[1:]))   # 'Summit to Sea' = two name words together
+_SNAP = json.load(open('config/partner-products-snapshot.json')) if os.path.exists('config/partner-products-snapshot.json') else {}
 cut = (datetime.date.today() - datetime.timedelta(days=10)).isoformat()
 now = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=-5)))
 by = {}
@@ -36,6 +37,11 @@ for r in L.get('recent', []) + [e for e in L.get('events', []) if e.get('ev') ==
     if r.get('kind') not in ('tiles', 'mat', 'rack', 'travel tiles'): continue
     if re.search(r'tablecloth|printable|pillow|placemat|napkin|runner|sweatshirt|tee\b|bag|pouch|tray|coaster|ornament|sticker|candle|scarf|notepad|mouse|cutting board|apron|oven|toaster|magnet', r['title'], re.I): continue   # the watcher's kind guess calls a tablecloth a 'mat'
     if (r.get('when') or now.date().isoformat()) < cut or not is_partner(r['brand']) or on_page(r): continue
+    # Dec 5 2026: a handle the watcher sees for the first time is NOT a new product when the store published it long ago
+    # (the Dec 5 classifier fix made 20+ old 'Classic' / 'with bag' listings visible and autoadd wrote 6 false 'New on their site' rows).
+    _pub = next((v.get(r.get('handle'), {}) for v in _SNAP.values() if isinstance(v, dict) and r.get('handle') in v), {})
+    _pd = (_pub.get('published') or _pub.get('created') or '')[:10]
+    if _pd and _pd < cut: continue
     if any(x['handle'] == r['handle'] for x in by.get(r['brand'], [])): continue
     by.setdefault(r['brand'], []).append(r)
 added = []
