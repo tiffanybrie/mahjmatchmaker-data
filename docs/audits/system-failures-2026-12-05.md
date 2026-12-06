@@ -75,3 +75,8 @@
 - Miss: the 12:04pm sales check read a 'referral order has been approved' email (10:21am) as a NEW order. It was the approval notice for Dec 1 #6507 ($3.40, now Approved). Four runs carried it as "1 order, amount ?", and Main asked her for a screenshot of a sale that never happened.
 - Why it got through: an email-only brand is counted from the email alone, and approval emails look like order emails. Nothing compares the email's order number/date to the day.
 - Fix: removed from money/2026-12-05 (sales 26 -> 25, missing empty). Rule for the sales-check task + MONEY-IN-CLOUD.md: an 'approved' / 'paid' email is NOT an order; count an email-only order only if it names an order number created that day; log the number. Needs her Mac approval to put in the task prompt (already on OVERDUE with the trim).
+
+## Dec 5 10:04pm: Google report printed "OMM named 0 of 1" and "OMM not named" alarm from one disputed cloud draw, with 4 of 5 runs blocked (Tiffany: misleading)
+- Item fixed: report rule 8 added (docs/reports/GOOGLE-REPORT-RULES.md): blocked = not checked, never a zero or a denominator; OMM cloud line shown as disputed beside her own checks; no OMM alarm from cloud alone.
+- Why it got through: the blocked-is-not-a-zero rule existed for the rate lines but not for the per-brand "named X of N" line or the alarm line, and the OMM disputed status lived only in 00p, not in the report rules.
+- Mechanical fix still open: Duet to search with gl=us and run OMM last (hand-off needed); a report check that fails any "of N" whose N includes a blocked run.
