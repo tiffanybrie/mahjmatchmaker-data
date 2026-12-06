@@ -1,0 +1,23 @@
+# Rebuild plan (branch: rebuild)
+
+Source: "the Bible, the Pillars and the rebuild plan" (https://claude.ai/artifact/Wp5D3W8Tk6zUcSrxSP7tG6), all seven calls approved by Tiffany Dec 3 9:00pm.
+Changes from the doc: her 24-hour rule replaces every 48 hours; a daily drain of the oldest doable items is added.
+
+Rules for this branch:
+- Built by the rebuild session only. Main keeps running the business on partner-catalogs-sqsp, unchanged.
+- New files only. No file the daily jobs read is renamed, reshaped or edited here (Main's list, Dec 6 12:10am).
+- No Squarespace, Gmail, dashboards or scheduled-task prompt edits. Nothing merges until switch-over.
+- Switch-over only after the ten-question test passes, on a day Tiffany picks, with a written undo.
+- One line a day in STATUS.md saying what is now true. A day with nothing built says so.
+
+| # | Step | Target date | Status |
+|---|------|-------------|--------|
+| 1 | Sort OVERDUE: dead/duplicate, waiting on Tiffany, Claude can do (owner + date) | Dec 6 | not started |
+| 2 | Album and content ledger, Beaumont as row 1, launch gate reads it | Dec 7 | not started |
+| 3 | Partner ledger as the source (from the Dec 3 draft) | Dec 8 | not started |
+| 4 | Product ledger with an owner and a daily number | Dec 9 | not started |
+| 5 | Daily drain: oldest doable items first, count closed / added / left | Dec 9 | not started |
+| 6 | Proof-of-run table + short front door | Dec 10 | not started |
+| 7 | One-page rules file, history kept word for word | Dec 11 | not started |
+| 8 | Ten-question test | Dec 12 | not started |
+| 9 | Switch-over, on her day, with an undo | her pick | not started |
