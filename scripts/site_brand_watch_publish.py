@@ -46,3 +46,16 @@ open(J, 'w').write(json.dumps(j, indent=2) + '\n')
 run('git', 'add', J); run('git', 'commit', '-q', '-m', 'Brand Watch live.json -> ' + sha[:8])
 subprocess.run('git push -q origin HEAD:partner-catalogs-sqsp', shell=True, check=True)   # if this is refused (someone pushed meanwhile), run the script again: never rebase after pinning
 print('PUBLISHED', j['version'], sha[:8], '(live within about 5 minutes)')
+# Dec 5 2026 (Tiffany: "NO BROKEN IMAGES ON OUR SITE"): the pasted fallback (page-block-loader.html) was refreshed by hand and went stale
+# with a dead image path and plain Averill links. It is now rebuilt from the published block on EVERY publish; an attended chat with
+# Chrome pastes it into the /brand-watch code block the same day (line on docs/OVERDUE.md is added here so it cannot be forgotten).
+try:
+    _L = 'site/livepatch/brand-watch/page-block-loader.html'; _l = open(_L).read()
+    _si = _l.rfind('<script', 0, _l.find("live.json'"))
+    open(_L, 'w').write('<div id="bw-root" data-bw-ver="%s">\n' % j['version'] + open(B).read().rstrip('\n') + '\n</div>\n' + _l[_si:])
+    _o = open('docs/OVERDUE.md').read()
+    if 'BRAND WATCH FALLBACK PASTE' not in _o:
+        open('docs/OVERDUE.md', 'a').write(f"- since {now.strftime('%Y-%m-%d')} | BRAND WATCH FALLBACK PASTE: site/livepatch/brand-watch/page-block-loader.html was rebuilt by the publish; paste it over the /brand-watch code block in Squarespace (needs Chrome), then delete this line. | first chat with Chrome\n")
+    run('git', 'add', _L, 'docs/OVERDUE.md'); run('git', 'commit', '-q', '-m', 'Brand Watch fallback loader rebuilt from the published block')
+    subprocess.run('git push -q origin HEAD:partner-catalogs-sqsp', shell=True)
+except Exception as _e: print('fallback loader NOT rebuilt:', _e)
