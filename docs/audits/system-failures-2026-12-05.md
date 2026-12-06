@@ -97,3 +97,8 @@
 - Miss: NEC went on the today list, day table and shift rows; the brand report table (the one listing $0 brands) builds its name cell separately and was skipped.
 - Why: the edit was published without opening the page ("not visually verified" was written down and left). Fix: tag added to the report table and LOOKED AT in Chrome (Averill, Bespoke, Bird Bam, Brewtifully, Besties, Noli June, Spools tagged on $0 rows).
 - Found while looking: "Brewtifully" (1 sale) and "Brewtifully (Tracy Dawn Brewer)" ($0) are the same brand under two names = a false zero. On HER-ASKS.
+
+## Brand Watch broken Charleston image + plain Averill links stayed on the page (fixed Dec 5 10:57pm)
+- Miss: the pasted fallback in Squarespace (what the page shows before/without the live swap, and what Google reads) had a repo-relative image path and plain Averill links; her browser showed that copy at 10:10pm.
+- Why: publishes only moved live.json; the fallback was re-pasted by hand "about weekly" and nobody owned it; Main verified the live block and called the image fixed without looking at the page she was looking at.
+- Mechanical fix: site_brand_watch_publish.py rebuilds page-block-loader.html on every publish and adds an OVERDUE line to paste it; pasted + saved in Squarespace tonight; public page read back: 0 relative images, every image 200, Averill links carry /discount/MAHJMATCH.
