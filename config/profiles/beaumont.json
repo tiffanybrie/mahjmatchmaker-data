@@ -306,5 +306,32 @@
   "sisters": [],
   "strong_label": "Strong match potential"
  },
- "rack_natural": true
+ "rack_natural": true,
+ "field": {
+  "_note": "Dec 6 2026: the 'few other eligible mat-ches' slide her Dec 3 caption promises. Find Your Mat-ch Table-view pictures (scripts/social/reels/beaumont_field_tables.py), racks from her Dec 1 rack notes. Hawthorne + Palomino are #2 and #3 in her album order; two more brands so it is not all Oh My Mahjong.",
+  "title": "A few other<br>eligible mat-ches",
+  "sub": "",
+  "mats": [
+   {
+    "img": "assets/social/beaumont-launch/fym-table/beaumont-table-hawthorne.jpg",
+    "mat": "Hawthorne",
+    "brand": "Oh My Mahjong"
+   },
+   {
+    "img": "assets/social/beaumont-launch/fym-table/beaumont-table-palomino.jpg",
+    "mat": "Palomino",
+    "brand": "Oh My Mahjong"
+   },
+   {
+    "img": "assets/social/beaumont-launch/fym-table/beaumont-table-heron-landing.jpg",
+    "mat": "Heron Landing",
+    "brand": "Mahjong Moxie"
+   },
+   {
+    "img": "assets/social/beaumont-launch/fym-table/beaumont-table-peacock-garden.jpg",
+    "mat": "Peacock Garden",
+    "brand": "Britt Mills"
+   }
+  ]
+ }
 }
