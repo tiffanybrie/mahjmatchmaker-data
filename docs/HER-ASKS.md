@@ -1,0 +1,6 @@
+# HER ASKS: things Tiffany told Claude directly to do. Worked BEFORE anything Claude thought of itself, oldest first.
+# One line per ask: `- asked <YYYY-MM-DD HH:MM> | <what, in her words> | <exact next step>`. Delete the line only when it is done and she can see it.
+# scripts/checks/next_job.py reads this file. Every wake and every turn starts with it. (Dec 5 2026: Beaumont's kit fell off the wake chain after 3 wakes.)
+- asked 2026-12-03 12:00 | Homepage batch: blog feature off Halloween (lead with the Christmas guide), email sign-up block at the bottom, footer look on desktop + phone, 8th Shop by Brand tile | Squarespace editor (hexaflexagon-denim-nhf4), home code block 5194; evergreen, no dates
+- asked 2026-12-04 08:49 | "Why aren't Beaumont's social assets in HQ?" Build the profile carousel, every-slide stories, reel + cover, and put them in HQ Social | config/profiles/beaumont.json still needs layers, faces, field, colors_line, end_cta_html; then scripts/social/tileprofile/intro.py beaumont
+- asked 2026-12-05 16:32 | "NO BROKEN IMAGES ON OUR SITE": Brand Watch pasted fallback in Squarespace still has a relative Charleston image path | re-paste page-block-loader fallback; make site_image_check.py fail on any non-https img in the fallback

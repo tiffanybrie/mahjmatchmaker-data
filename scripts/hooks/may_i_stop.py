@@ -20,6 +20,13 @@ try:
         print('YOU MAY NOT STOP: a new partner is not in Find Your Mat-ch (onboarding step, same day as its page; Tiffany Dec 2). Bring its tile sets and mats in now (all-or-nothing gate, three places).\n'+_fy,file=sys.stderr); sys.exit(2)
 except Exception: pass
 R = os.environ.get('CLAUDE_PROJECT_DIR') or os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+# Dec 5 2026: her direct asks come first (docs/HER-ASKS.md); the old message showed only the 6 NEWEST overdue lines, so older asks never surfaced.
+try:
+    import subprocess as _sp
+    _nj=_sp.run(['python3',os.path.join(R,'scripts/checks/next_job.py')],capture_output=True,text=True,timeout=10)
+    if 'DO LINE 1' in _nj.stdout: print('YOU MAY NOT STOP while her asks are open, unless this reply answers her and a wake is set whose first act is next_job.py line 1.\n'+_nj.stdout,file=sys.stderr); sys.exit(2)
+except SystemExit: raise
+except Exception: pass
 try: lines = [l for l in open(os.path.join(R, 'docs/OVERDUE.md'), encoding='utf-8').read().split('\n') if l.startswith('- since ')]
 except Exception: sys.exit(0)
 if not lines: sys.exit(0)

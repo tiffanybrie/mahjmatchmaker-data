@@ -86,3 +86,9 @@
 - Why it got through: album_gate --golive checked slot + profile approval but nothing required the launch kit; the OVERDUE line was never worked first.
 - Mechanical fix: album_gate.py golive [10f] now fails without caption, carousel, story and reel cover in assets/social/<set>-launch/.
 - Still open: build Beaumont's carousel, stories, reel + cover, HQ Social card (OVERDUE, Main).
+
+## "How did you stop for 37 hours?" (Tiffany Dec 5 10:33pm): Main did not stop; the wake chain dropped her ask
+- Fact (list_triggers): wakes fired about every 45 min Dec 4-5. Beaumont's carousel was item 2-3 in the 11:35am, 12:25pm and 1:00pm wakes on Dec 4, then Sweet Jojo onboarding took the 2:13pm wake and Beaumont was in no wake after that.
+- Why: each wake wrote the next wake's list from memory; her direct asks had no higher rank than Claude's own lines; OVERDUE has 269 lines and the stop hook showed only the 6 newest; in the Main session the repo hooks (front door, stop hook) are not loaded at all (session starts in /home/claude, settings live in the repo folder).
+- Mechanical fix: docs/HER-ASKS.md + scripts/checks/next_job.py (her asks first, oldest first, LATE after 24h); may_i_stop.py refuses the stop while an ask is open; hooks installed at /home/claude/.claude/settings.json (NOT yet seen firing: check the next message); CLAUDE.md rule HER ASKS FIRST.
+- Also wrong today: Main told her "nothing flagged it" after reading one OVERDUE line instead of grepping the file.
