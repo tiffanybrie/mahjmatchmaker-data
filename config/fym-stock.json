@@ -1,6 +1,6 @@
 {
-"_about": "FYM stock check (In stock only filter). Nov 30: store read in the cloud browser (builder/fym_fix_nov30c/store-read-nov30.json), applied by builder/fym_fix_nov30c/stock1245.py.",
-"checked": "2026-11-30",
+"_about": "FYM stock check (In stock only filter). Dec 6: store read from the shell (every visible item /products/<handle>.js), applied by builder/fym_fix_dec05/stock12513.py.",
+"checked": "2026-12-06",
 "items": {
 "m:alb2:bespoke-mahjong-cranes-and-clouds": {
 "in": true,
@@ -53,7 +53,8 @@
 },
 "m:alb2:sweet-jojo-designs-boho-wildflower": {
 "in": true,
-"how": "unknown (not a Shopify product link)"
+"how": "shopify product",
+"price": 59.99
 },
 "m:alb2:that-mahjong-moment-evergreen": {
 "in": true,
@@ -258,6 +259,10 @@
 "in": true,
 "how": "unknown (not a Shopify product link)"
 },
+"m:amandatoppeart.com/lila-mahjong-mat": {
+"in": true,
+"how": "unknown (not a Shopify product link)"
+},
 "m:birdandbamboo.com/the-dahlia-mahjong-mat": {
 "in": true,
 "how": "shopify product",
@@ -337,6 +342,31 @@
 "in": true,
 "how": "shopify product",
 "price": 75.0
+},
+"m:birdbamtiles.com/blue-and-white-mahjong-mat": {
+"in": true,
+"how": "shopify product",
+"price": 90.0
+},
+"m:birdbamtiles.com/sweet-carolina-mahjong-mat": {
+"in": true,
+"how": "shopify product",
+"price": 90.0
+},
+"m:birdbamtiles.com/the-garden-party-mahjong-mat": {
+"in": true,
+"how": "shopify product",
+"price": 90.0
+},
+"m:birdbamtiles.com/the-grandmillennial-collection-mahjong-mat": {
+"in": true,
+"how": "shopify product",
+"price": 90.0
+},
+"m:birdbamtiles.com/the-heritage-collection-mahjong-mat": {
+"in": true,
+"how": "shopify product",
+"price": 90.0
 },
 "m:bougiemahjong.com/amethyst-luxe-mahjong-mat": {
 "in": true,
@@ -757,7 +787,8 @@
 },
 "m:brittmillsdesign.com/dabney-neoprene-mahjong-mat-arriving-late-october": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 90.0
 },
 "m:brittmillsdesign.com/daphne-leatherette-mahjong-mat": {
 "in": true,
@@ -765,7 +796,7 @@
 "price": 180.0
 },
 "m:brittmillsdesign.com/daphne-neoprene-mahjong-mat": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 90.0
 },
@@ -810,7 +841,8 @@
 },
 "m:brittmillsdesign.com/grayson-leatherette-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 180.0
 },
 "m:brittmillsdesign.com/haven-leatherette-mahjong-mat": {
 "in": true,
@@ -832,6 +864,11 @@
 "how": "shopify product",
 "price": 180.0
 },
+"m:brittmillsdesign.com/house-print-neoprene-mahjong-mat": {
+"in": false,
+"how": "shopify product",
+"price": 90.0
+},
 "m:brittmillsdesign.com/huntley-leatherette-mahjong-mat": {
 "in": true,
 "how": "shopify product",
@@ -839,7 +876,8 @@
 },
 "m:brittmillsdesign.com/huntley-neoprene-mahjong-mat-arriving-late-october": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 90.0
 },
 "m:brittmillsdesign.com/in-the-jungle-leatherette-mahjong-mat": {
 "in": true,
@@ -848,7 +886,8 @@
 },
 "m:brittmillsdesign.com/isla-leatherette-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 180.0
 },
 "m:brittmillsdesign.com/isla-neoprene-mahjong-mat-arriving-late-november": {
 "in": true,
@@ -881,7 +920,8 @@
 },
 "m:brittmillsdesign.com/mallard-manor-leatherette-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 180.0
 },
 "m:brittmillsdesign.com/merrywood-leatherette-mahjong-mat": {
 "in": true,
@@ -890,7 +930,7 @@
 },
 "m:brittmillsdesign.com/merrywood-neoprene-mahjong-mat-arriving-late-october": {
 "in": true,
-"how": "shopify product"
+"how": "preorder (store says unavailable, link says arriving / pre-order)"
 },
 "m:brittmillsdesign.com/mia-leatherette-mahjong-mat": {
 "in": true,
@@ -918,7 +958,8 @@
 },
 "m:brittmillsdesign.com/nutcracker-neoprene-mahjong-mat-arriving-late-october": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 90.0
 },
 "m:brittmillsdesign.com/peacock-garden-leatherette-mahjong-mat": {
 "in": true,
@@ -927,19 +968,23 @@
 },
 "m:brittmillsdesign.com/peacock-garden-neoprene-mahjong-mat-arriving-late-october": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 90.0
 },
 "m:brittmillsdesign.com/plumage-ii-leatherette-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 180.0
 },
 "m:brittmillsdesign.com/plumage-leatherette-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 180.0
 },
 "m:brittmillsdesign.com/plumage-neoprene-mahjong-mat": {
 "in": false,
-"how": "shopify product"
+"how": "shopify product",
+"price": 90.0
 },
 "m:brittmillsdesign.com/quinn-britt-mills-mahjong-mat": {
 "in": true,
@@ -1002,7 +1047,7 @@
 "price": 180.0
 },
 "m:brittmillsdesign.com/savannah-neoprene-mahjong-mat": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 90.0
 },
@@ -1038,7 +1083,8 @@
 },
 "m:brittmillsdesign.com/viola-neoprene-mahjong-mat-arriving-late-october": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 90.0
 },
 "m:brittmillsdesign.com/walk-in-the-park-britt-mills-mahjong-mat": {
 "in": true,
@@ -1127,27 +1173,28 @@
 },
 "m:faitamainstudio.com/le-madeline": {
 "in": true,
-"how": "unknown (product page gone (404) Nov 30)"
+"how": "unknown (http 404)"
 },
 "m:faitamainstudio.com/saint-remy-mat": {
 "in": false,
-"how": "kept earlier sold-out flag (product page gone (404) Nov 30)"
+"how": "kept earlier sold-out flag (http 404)"
 },
 "m:faitamainstudio.com/texas-mon-amour-mat": {
 "in": false,
-"how": "kept earlier sold-out flag (product page gone (404) Nov 30)"
+"how": "kept earlier sold-out flag (http 404)"
 },
 "m:faitamainstudio.com/texas-mon-amour-mat-chocolate-blue": {
 "in": true,
-"how": "unknown (product page gone (404) Nov 30)"
+"how": "unknown (http 404)"
 },
 "m:faitamainstudio.com/texas-mon-amour-mat-green": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 175.0
 },
 "m:faitamainstudio.com/texas-mon-amour-mat-peach": {
 "in": true,
-"how": "unknown (product page gone (404) Nov 30)"
+"how": "unknown (http 404)"
 },
 "m:goldenpond:midori-shadows": {
 "in": true,
@@ -1207,7 +1254,8 @@
 },
 "m:hutchandnook.com/mahjong-mat-moody-mat-songbird-bloom": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 49.99
 },
 "m:hutchandnook.com/mahjong-mat-peacock-garden": {
 "in": true,
@@ -1233,85 +1281,160 @@
 "in": true,
 "how": "unknown (not a Shopify product link)"
 },
+"m:lemondropmahjongco.com/floral-affair-mat": {
+"in": true,
+"how": "shopify product",
+"price": 80.0
+},
+"m:lemondropmahjongco.com/garnet-blooms-mahjong-mat": {
+"in": true,
+"how": "shopify product",
+"price": 80.0
+},
+"m:lemondropmahjongco.com/mahjic-carpet-mat": {
+"in": true,
+"how": "shopify product",
+"price": 80.0
+},
+"m:lemondropmahjongco.com/midnight-botanicals-mat": {
+"in": true,
+"how": "shopify product",
+"price": 80.0
+},
+"m:lemondropmahjongco.com/paris-mahjong-mat": {
+"in": true,
+"how": "shopify product",
+"price": 75.0
+},
+"m:lemondropmahjongco.com/peaky-bams": {
+"in": true,
+"how": "shopify product",
+"price": 80.0
+},
+"m:lemondropmahjongco.com/pretty-in-peonies-mat": {
+"in": false,
+"how": "shopify product",
+"price": 75.0
+},
+"m:lemondropmahjongco.com/sapphire-blooms-mahjong-mat": {
+"in": true,
+"how": "shopify product",
+"price": 80.0
+},
+"m:lemondropmahjongco.com/teal-of-the-wild-mahjong-mat": {
+"in": true,
+"how": "shopify product",
+"price": 80.0
+},
+"m:lemondropmahjongco.com/the-jen-pretty-little-wild-mahjong-mat": {
+"in": false,
+"how": "shopify product",
+"price": 80.0
+},
+"m:lemondropmahjongco.com/tropic-like-its-hot-mat": {
+"in": true,
+"how": "shopify product",
+"price": 75.0
+},
 "m:letsbebesties.com/abstract-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/acrylic-flowers-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/agate-whirlpool-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/alabama-elephant-black-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/aloha-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/alpine-snowflakes-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/amalfi-fish-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/amelia-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/america-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/american-west-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/amethyst-garden-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/amys-boots-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/apres-skiing-in-teal-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/apres-skiing-in-teal-with-skiers-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/art-deco-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/auburn-eagle-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/autumn-blooms-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/autumn-wreath-by-charmaine-j-w-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/bam-bird-toile-pink-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/bam-dragons-lillian-claire-designs": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/bamboo-butterfly-garden-mahjong-mat": {
 "in": true,
@@ -1320,64 +1443,83 @@
 },
 "m:letsbebesties.com/bamboo-lotus-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/barn-owl-wanda-viola-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 165.0
 },
 "m:letsbebesties.com/basketball-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 70.0
 },
 "m:letsbebesties.com/beachy-wreath-christmas-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/beachymahj-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/bird-bam-cheers-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/birds-kissing-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/black-peacock-circle-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/black-snake-skin-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/black-tie-affair-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/black-tie-plaid-ohbon-studios-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/bloom-blessings-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/blooming-besties-mahjong-mat": {
 "in": true,
 "how": "shopify product",
 "price": 60.0
 },
+"m:letsbebesties.com/blooming-fabulous-mahjong-mat": {
+"in": true,
+"how": "shopify product",
+"price": 60.0
+},
 "m:letsbebesties.com/blooming-lotus-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/blue-and-coral-floral-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/blue-and-cranberry-tie-dye-mahjong-mat": {
 "in": true,
@@ -1386,67 +1528,83 @@
 },
 "m:letsbebesties.com/blue-bamboo-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/blue-empress-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/blue-hamsa-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/blue-hamsa-open-middle-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/blue-heron-striped-wanda-viola-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 165.0
 },
 "m:letsbebesties.com/blue-heron-wanda-viola-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 165.0
 },
 "m:letsbebesties.com/blue-me-away-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/blue-octagon-ohbon-studios-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/blue-octopus-beachymahj-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/blue-palms-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/blue-peacock-wanda-viola": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 165.0
 },
 "m:letsbebesties.com/blue-shark-beachymahj-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/blue-willow-chinoiserie-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/blueberry-hill-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/blush-and-bashful-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/blush-burst-ohbon-studios-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/bohemian-kaleidoscope-artist-collab-neoprene-mahjong-mat": {
 "in": true,
@@ -1455,27 +1613,33 @@
 },
 "m:letsbebesties.com/boho-rug-wanda-viola-artist-mahjong-mat": {
 "in": true,
-"how": "unknown (store refused the read (rate limit) Nov 30)"
+"how": "shopify product",
+"price": 165.0
 },
 "m:letsbebesties.com/book-lover-wanda-viola-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 165.0
 },
 "m:letsbebesties.com/botanical-garden-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/botanical-jewel-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/bougie-dragons-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/bow-baubles-christmas-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/brooklyn-branches-mahjong-mat": {
 "in": true,
@@ -1484,11 +1648,13 @@
 },
 "m:letsbebesties.com/busy-bees-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/butter-your-pancakes-wanda-viola-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 165.0
 },
 "m:letsbebesties.com/butterscotch-birdie-mahjong-mat": {
 "in": true,
@@ -1507,139 +1673,178 @@
 },
 "m:letsbebesties.com/cajun-christmas-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/camellia-kaleidoscope-ohbon-studios-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/candy-cane-christmas-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/candy-stripe-confetti-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/caroline-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
+},
+"m:letsbebesties.com/catalina-lillian-claire-designs-artist-mahjong-mat": {
+"in": true,
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/catrina-blooms-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/cats-play-mahj-with-directions-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/cavalier-king-charles-spaniel-wanda-viola-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 165.0
 },
 "m:letsbebesties.com/celestial-bloom-by-charmaine-j-w-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/champagne-toast-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/champange-bubbles-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/charlottes-web-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/chartreuse-boho-rug-wanda-viola-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 165.0
 },
 "m:letsbebesties.com/checkerboard-with-instructions-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/cheetah-and-cockatoos-wanda-viola": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 165.0
 },
 "m:letsbebesties.com/cheyennes-web-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/chino-monkey-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/chinoiserie-cabbage-plates-wanda-viola-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 165.0
 },
 "m:letsbebesties.com/chinoiserie-christmas-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/chinoiserie-christmas-tree-wanda-viola": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 165.0
 },
 "m:letsbebesties.com/chinoiserie-dragonfly-wanda-viola": {
 "in": true,
-"how": "unknown (store refused the read (rate limit) Nov 30)"
+"how": "shopify product",
+"price": 165.0
 },
 "m:letsbebesties.com/chinoiserie-garden-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "unknown (store refused the read (rate limit) Nov 30)"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/chinoiserie-pagoda-wanda-viola-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 165.0
 },
 "m:letsbebesties.com/chinoiserie-peacock-wanda-viola-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 165.0
 },
 "m:letsbebesties.com/chinoiserie-plates-wanda-viola-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 165.0
 },
 "m:letsbebesties.com/chinoiserie-tiger-wanda-viola-artist-mahjong-mat": {
 "in": true,
-"how": "unknown (store refused the read (rate limit) Nov 30)"
+"how": "shopify product",
+"price": 165.0
 },
 "m:letsbebesties.com/chocolate-gator-leatherette-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/christmas-bows-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/christmas-chinoiserie-plates-wanda-viola-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 165.0
 },
 "m:letsbebesties.com/christmas-eve-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/christmas-leopard-wanda-viola-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 165.0
 },
 "m:letsbebesties.com/christmas-lights-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/christmas-nutcracker-wanda-viola-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 165.0
 },
 "m:letsbebesties.com/christmas-party-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/christmas-ribbon-rhapsody": {
 "in": true,
@@ -1648,67 +1853,83 @@
 },
 "m:letsbebesties.com/christmas-tradition-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/christmas-village-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/christmas-whimsy-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/christmas-whimsy-stripes-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/citrus-fronds-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/city-lights-octagon-ohbon-studios-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/city-lights-ohbon-studios-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/coastal-wanda-viola-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 165.0
 },
 "m:letsbebesties.com/cold-steel-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/color-me-birdie-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/colorado-river-aa-artist-collective-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 125.0
 },
 "m:letsbebesties.com/colorful-corners-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/community-garden-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/community-joy-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/confetti-kaleidoscope-ohbon-studios-artist-mahjong-ma": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/confetti-pop-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/coral-lake-mahjong-mat": {
 "in": true,
@@ -1722,59 +1943,73 @@
 },
 "m:letsbebesties.com/crab-cabana-beachymahj-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/cranberry-tapestry-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/crimson-black-paisley-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/crimson-crane-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/dachshund-wanda-viola-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 165.0
 },
 "m:letsbebesties.com/dark-blue-travel-stamps-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/dark-green-travel-stamps-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/dark-red-cheetah-boho-rug-wanda-viola-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 165.0
 },
 "m:letsbebesties.com/dawgs-on-campus-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/day-of-the-dead-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/deck-the-halls-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/deep-blue-floral-mahjong-mat-with-instructions": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/deep-sea-besties-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/denim-darling-stm-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 125.0
 },
 "m:letsbebesties.com/diamond-pattern-with-directions-artist-collab-leatherette": {
 "in": false,
@@ -1782,27 +2017,33 @@
 },
 "m:letsbebesties.com/disco-dot-with-simple-middle-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/disco-dots-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/dolly-smiles-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/dopamine-rug-simple-center-wanda-viola-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 165.0
 },
 "m:letsbebesties.com/dopamine-rug-wanda-viola-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 165.0
 },
 "m:letsbebesties.com/dopamine-tiger-wanda-viola-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 165.0
 },
 "m:letsbebesties.com/dots-and-stripes-travel-mahjong-mat-mahj-game-tabletop-20-9-inch": {
 "in": false,
@@ -1810,35 +2051,48 @@
 },
 "m:letsbebesties.com/ducking-away-ac-studios-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 125.0
 },
 "m:letsbebesties.com/dusty-rose-peonies-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/easter-eggs-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/eastern-blooms-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/egret-bam-bird-andy-albert-artist-collective-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 125.0
 },
 "m:letsbebesties.com/egyptian-eye-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/eiffel-tower-wanda-viola-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 165.0
+},
+"m:letsbebesties.com/el-tigre-lillian-claire-designs-artist-mahjong-mat": {
+"in": true,
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/electric-avenue-stm-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 125.0
 },
 "m:letsbebesties.com/electric-petal-garden-mahjong-mat": {
 "in": true,
@@ -1847,7 +2101,8 @@
 },
 "m:letsbebesties.com/electric-zigzag-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/emerald-lace-mahjong-mat": {
 "in": true,
@@ -1856,184 +2111,238 @@
 },
 "m:letsbebesties.com/emerald-night-christmas-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/emperors-aviary-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/evergreen-medallion-ohbon-studios-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/evil-eye-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/exotic-snakes-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/fair-isle-pink-snowflakes-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/fall-barn-quilt-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/fall-pheasant-wanda-viola-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 165.0
 },
 "m:letsbebesties.com/fall-pop-garden-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/falling-flowers-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/festival-bloom-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/festival-of-lights-artist-collab-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/festive-frost-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/fiesta-flora-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/fifth-ave-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/fiji-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/flaming-dreidels-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/floral-bam-bird-mahjong-mat-mahj-game-tabletop-31-5-inch": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/floral-embers-ac-studios-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 125.0
 },
 "m:letsbebesties.com/floral-instincts-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/floral-kaleidoscope-leatherette-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/floral-pink-watercolor-travel-mahjong-mat-20-9-x-20-9-inch": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/floral-scrolls-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/florence-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/florida-flamingo-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/flower-paper-mahjong-mat": {
 "in": true,
-"how": "unknown (store refused the read (rate limit) Nov 30)"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/flower-power-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/flutter-for-a-cause-mahjong-mat-charity-donation-included": {
 "in": true,
-"how": "unknown (store refused the read (rate limit) Nov 30)"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/folk-art-floral-rug-wanda-viola": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 165.0
 },
 "m:letsbebesties.com/folk-garden-neoprene-mahjong-mat": {
 "in": true,
-"how": "unknown (store refused the read (rate limit) Nov 30)"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/forest-haze-artist-collab-neoprene-mahjong-mat": {
 "in": true,
 "how": "shopify product",
 "price": 110.0
 },
+"m:letsbebesties.com/fort-worth-lillian-claire-designs-artist-mahjong-mat": {
+"in": true,
+"how": "shopify product",
+"price": 110.0
+},
 "m:letsbebesties.com/french-bulldog-wanda-viola-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 165.0
 },
 "m:letsbebesties.com/fruit-stripe-mahjong-mat": {
 "in": true,
-"how": "unknown (store refused the read (rate limit) Nov 30)"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/funny-lady-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/gallery-glow-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/game-day-tailgate-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/garden-etchings-ac-studios-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 125.0
 },
 "m:letsbebesties.com/garden-glass-with-instructions-ohbon-studios-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/garden-glow-by-charmaine-j-w-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/garden-lilies-neoprene-artist-collab-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/garden-rorschach-with-instructions-ohbon-studios-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/garland-christmas-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/gatsby-glow-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/georgia-peach-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
+},
+"m:letsbebesties.com/gilded-garden-mahjong-mat": {
+"in": true,
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/gilded-pearl-stm-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 165.0
 },
 "m:letsbebesties.com/giraffe-pattern-mahjong-mat": {
 "in": true,
@@ -2042,47 +2351,63 @@
 },
 "m:letsbebesties.com/go-blue-michigan-artist-collab-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/go-gators-artist-collab-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/golf-cart-wanda-viola-artist-mahjong-mat": {
 "in": true,
-"how": "unknown (store refused the read (rate limit) Nov 30)"
+"how": "shopify product",
+"price": 165.0
+},
+"m:letsbebesties.com/good-vibrations-lillian-claire-designs-artist-mahjong-mat": {
+"in": true,
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/gramercy-park-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/grand-rose-medallion-chinoiserie-neoprene-mahjong-mat": {
 "in": true,
-"how": "unknown (store refused the read (rate limit) Nov 30)"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/gray-dragon-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/gray-empress-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/gray-shark-beachymahj-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/great-frontier-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "unknown (store refused the read (rate limit) Nov 30)"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/green-apres-skiing-in-teal-with-skiers-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/green-bamboo-blossoms-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/green-blooms-neoprene-mahjong-mat": {
 "in": true,
@@ -2096,271 +2421,363 @@
 },
 "m:letsbebesties.com/green-dragons-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/green-english-garden-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/green-turtles-in-paradise-beachymahj-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/grinches-mahj-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/groovy-vibes-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/halloween-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/halloween-pumpkin-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/hanky-panky-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/hanukkah-glow-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/happy-as-a-lark-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/happy-birthday-neoprene-mahjong-mat": {
 "in": true,
-"how": "unknown (store refused the read (rate limit) Nov 30)"
+"how": "shopify product",
+"price": 60.0
+},
+"m:letsbebesties.com/happy-christmas-lillian-claire-designs-artist-mahjong-mat": {
+"in": true,
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/happy-day-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/happy-halloween-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/harvest-leaves-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/hawaiian-sun-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/hearts-outlined-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/highland-clover-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/ho-ho-ho-christmas-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/holly-coastal-christmas-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/holly-jolly-gingham-neoprene-mahjong-mat": {
 "in": true,
-"how": "unknown (store refused the read (rate limit) Nov 30)"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/holly-starburst-leatherette-mahjong-mat": {
 "in": true,
-"how": "unknown (store refused the read (rate limit) Nov 30)"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/hometown-christmas-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "unknown (store refused the read (rate limit) Nov 30)"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/honeybees-and-hydrangeas-mahjong-mat": {
 "in": true,
-"how": "unknown (store refused the read (rate limit) Nov 30)"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/hummingbird-blossoms-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/hummingbird-spring-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/indigo-and-olive-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/indigo-wings-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/irish-cream-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/italian-piazza-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/jacks-black-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
+},
+"m:letsbebesties.com/jade-dynasty-mahjong-mat": {
+"in": true,
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/jemma-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/jewel-garden-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/jewel-of-diwali-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/jewel-tone-rug-wanda-viola-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 165.0
 },
 "m:letsbebesties.com/jewel-tone-western-rug-wanda-viola-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 165.0
 },
 "m:letsbebesties.com/jewish-star-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/jewish-star-wave-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/jingle-jungle-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/just-wing-it-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/kates-gala-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/koi-after-dark-ac-studios-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 125.0
 },
 "m:letsbebesties.com/koi-fish-wanda-viola-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 165.0
 },
 "m:letsbebesties.com/koi-swimming-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/lagoon-lace-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/lavender-flowers-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/lavender-gator-skin-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/leatherette-summer-wash": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/leatherette-summer-wash-copy": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
+},
+"m:letsbebesties.com/leopard-andy-albert-artist-collective-mahjong-mat": {
+"in": true,
+"how": "shopify product",
+"price": 125.0
 },
 "m:letsbebesties.com/leopard-love-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/lets-celebrate-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/lilas-garden-lillian-claire-designs-artist-mahjong-mats": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/lillian-claire-designs-10": {
 "in": true,
-"how": "unknown (store refused the read (rate limit) Nov 30)"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/london-calling-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/lucchese-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/luna-moth-wanda-viola-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 165.0
 },
 "m:letsbebesties.com/mad-for-plaid-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/magic-castle-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
+},
+"m:letsbebesties.com/mahj-a-go-go-designs-by-kate-artist-mahjong-mat": {
+"in": true,
+"how": "shopify product",
+"price": 110.0
+},
+"m:letsbebesties.com/mahj-in-motion-designs-by-kate-artist-mahjong-mat": {
+"in": true,
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/mahj-tab-stm-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 125.0
 },
 "m:letsbebesties.com/mahjong-dragon-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/manatee-wanda-viola-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 165.0
 },
 "m:letsbebesties.com/mandala-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/mandala-peonies-burst-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/mardi-gras-argyle-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/mardi-gras-celebration-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/martini-shaken-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/mediterranean-fishes-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/merlot-stained-glass-mahjong-mat": {
 "in": true,
@@ -2369,7 +2786,8 @@
 },
 "m:letsbebesties.com/mermaid-cove-beachymahj-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/merry-bright-holiday-prism-artist-collab-neoprene-mahjong-mat": {
 "in": true,
@@ -2378,31 +2796,38 @@
 },
 "m:letsbebesties.com/merry-bright-octopus-beachymahj-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/merry-gnome-mas-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/metro-botanicals-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/mid-century-floral-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/mid-century-pop-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/midnight-blooms-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/midnight-flight-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/midnight-jubilee-mahjong-mat": {
 "in": true,
@@ -2411,11 +2836,13 @@
 },
 "m:letsbebesties.com/midnight-mosaic-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/miracle-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/mocha-kaleidoscope-artist-collab-leatherette-mahjong-mat": {
 "in": true,
@@ -2424,103 +2851,133 @@
 },
 "m:letsbebesties.com/mod-daisies-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/mod-flowers-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/mod-merry-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/morning-meadow-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/morocco-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/mountain-green-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/multi-color-boho-rug-wanda-viola-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 165.0
 },
 "m:letsbebesties.com/multi-hearts-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/mums-the-word-neoprene-mahjong-mat": {
 "in": true,
-"how": "unknown (store refused the read (rate limit) Nov 30)"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/nantucket-floral-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/navy-and-red-pop-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/navy-dots-and-stripes-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/navy-sky-mint-gator-skin-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/neon-daze-queen-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/neon-peacock-circle-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/new-york-city-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
+},
+"m:letsbebesties.com/nordic-feathered-paper-mahjong-mat": {
+"in": true,
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/nutcracker-christmas-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/ocean-florals-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/ocean-jewel-ohbon-studios-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/ocean-pop-beachymahj-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/octopus-wanda-viola-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 165.0
 },
 "m:letsbebesties.com/off-duval-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/oh-canada-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/oh-holy-night-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/ohbon-studios-artist-collab-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/old-lady-funny-mahjong-mat-with-border": {
 "in": true,
@@ -2529,23 +2986,28 @@
 },
 "m:letsbebesties.com/olive-plaid-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/oopsy-daisy-lillian-claire-designs-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/orange-and-pink-christmas-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/orange-blossoms-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/oras-dress-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/ornamental-charm-artist-collab-neoprene-mahjong-mat": {
 "in": true,
@@ -2554,11 +3016,13 @@
 },
 "m:letsbebesties.com/ouro4us-stm-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 125.0
 },
 "m:letsbebesties.com/oysters-wanda-viola-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 165.0
 },
 "m:letsbebesties.com/paint-feathers-neoprene-mahjong-mat": {
 "in": true,
@@ -2567,67 +3031,83 @@
 },
 "m:letsbebesties.com/paint-feathers-simple-middle-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/painted-paradise-artist-collab-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/paisley-blues-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/paisley-petals-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/palm-court-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/palm-fronds-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/pandas-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/par-3-argyle-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/paradise-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/peach-petals-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/peacock-and-the-lotus-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/peacock-circle-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/peacock-feathers-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/peacock-flair-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/peacock-in-the-hydrangeas-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/peacock-lagoon-mahjong-mat": {
 "in": true,
-"how": "unknown (store refused the read (rate limit) Nov 30)"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/peacock-on-a-branch-artist-collab-neoprene-mahjong-mat": {
 "in": true,
@@ -2636,39 +3116,48 @@
 },
 "m:letsbebesties.com/peonies-burst-neoprene-mahjong-mat": {
 "in": true,
-"how": "unknown (store refused the read (rate limit) Nov 30)"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/peppermint-patty-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/periwinkle-open-heart-mahjong-mat": {
 "in": true,
-"how": "unknown (store refused the read (rate limit) Nov 30)"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/petals-after-dark-neoprene-mahjong-mat": {
 "in": true,
-"how": "unknown (store refused the read (rate limit) Nov 30)"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/petals-and-pungs-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/petals-and-pungs-with-instructions-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/pickleball-club-mahjong-mat": {
 "in": true,
-"how": "unknown (store refused the read (rate limit) Nov 30)"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/pickleball-wanda-viola-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 165.0
 },
 "m:letsbebesties.com/pickleball-with-directions-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/pine-valley-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
@@ -2677,19 +3166,23 @@
 },
 "m:letsbebesties.com/pineapple-pattern-no-36-artist-collab-leatherette-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/pink-and-blue-tie-dye-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/pink-and-green-gator-skin-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/pink-and-green-open-heart-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/pink-and-orange-tie-dye-mahjong-mat": {
 "in": true,
@@ -2703,63 +3196,83 @@
 },
 "m:letsbebesties.com/pink-calico-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/pink-christmas-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/pink-paloma-mahjong-mat": {
 "in": true,
-"how": "unknown (store refused the read (rate limit) Nov 30)"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/pink-panther-party-ac-studios-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 125.0
 },
 "m:letsbebesties.com/pink-paris-watercolor-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/pink-pizzazz-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/pink-red-cheetahs-wanda-viola-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 165.0
 },
 "m:letsbebesties.com/pink-trellis-ohbon-studios-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/pink-turtles-in-paradise-beachymahj-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/pink-voltage-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/plum-lotus-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/pop-bloom-with-directions-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/pop-of-spring-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/poppies-in-lime-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/porcelain-garden-ohbon-studios-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
+},
+"m:letsbebesties.com/porcelain-posies-ac-studios-artist-mahjong-mat": {
+"in": true,
+"how": "shopify product",
+"price": 125.0
 },
 "m:letsbebesties.com/prep-school-mahjong-mat": {
 "in": true,
@@ -2768,23 +3281,28 @@
 },
 "m:letsbebesties.com/preppy-palms-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/pretty-in-pink-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/primary-arabesque-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/primary-floral-red-and-white-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/primary-florals-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/primary-stained-glass-with-simple-middle-mahjong-mat": {
 "in": true,
@@ -2798,11 +3316,13 @@
 },
 "m:letsbebesties.com/pumpkin-patch-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/pups-at-play-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/purple-and-pink-plaid-mahjong-mat": {
 "in": true,
@@ -2811,79 +3331,98 @@
 },
 "m:letsbebesties.com/purple-boho-rug-wanda-viola-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 165.0
 },
 "m:letsbebesties.com/purple-english-garden-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/purple-haze-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/purple-peacock-circle-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/queen-bee-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/queen-bee-with-instructions-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/rainbow-border-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/rainbow-flower-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/rainbow-rhapsody-by-charmaine-j-w-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/rainbow-row-wanda-viola-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 165.0
 },
 "m:letsbebesties.com/rainbow-sun-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/ramblin-wreck-artist-collab-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/red-and-blue-paisley-bandana-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/red-chartreuse-boho-rug-wanda-viola-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 165.0
 },
 "m:letsbebesties.com/red-crowned-crane-red-striped-wanda-viola-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 165.0
 },
 "m:letsbebesties.com/red-crowned-crane-wanda-viola-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 165.0
 },
 "m:letsbebesties.com/red-dragon-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/red-hearts-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/retro-palm-burst-mahjong-mat": {
 "in": true,
-"how": "unknown (store refused the read (rate limit) Nov 30)"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/retro-riviera-mahjong-mat": {
 "in": true,
@@ -2897,23 +3436,27 @@
 },
 "m:letsbebesties.com/roatan-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/rooster-sphere-mahjong-mat": {
 "in": true,
-"how": "unknown (store refused the read (rate limit) Nov 30)"
+"how": "unknown (http 404)"
 },
 "m:letsbebesties.com/rose-bunches-mahjong-mat-mahj-game-tabletop": {
 "in": true,
-"how": "unknown (store refused the read (rate limit) Nov 30)"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/rose-water-dots-and-stripes-mahjong-mat": {
 "in": true,
-"how": "unknown (store refused the read (rate limit) Nov 30)"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/rosy-posy-ac-studios-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 125.0
 },
 "m:letsbebesties.com/royal-peacock-mahjong-mat": {
 "in": true,
@@ -2922,19 +3465,23 @@
 },
 "m:letsbebesties.com/royal-peacock-mahjong-mat-2": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/safari-garden-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/sage-mosaic-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/sanford-stadium-uga-artist-collab-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/sapphire-leaves-mahjong-mat": {
 "in": true,
@@ -2948,59 +3495,77 @@
 },
 "m:letsbebesties.com/save-the-tatas-charity-donation-included-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "unknown (http 404)"
 },
 "m:letsbebesties.com/scalloped-striped-bright-wanda-viola-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 165.0
 },
 "m:letsbebesties.com/scandinavian-floral-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/sea-garden-party-beachymahj-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/sea-glass-mahjong-mat-mahj-game-tabletop": {
 "in": true,
-"how": "unknown (store refused the read (rate limit) Nov 30)"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/sea-of-hydrangeas-leatherette": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/sea-of-hydrangeas-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/seahorse-and-mermaids-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/seaside-holiday-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/seaside-reef-beachymahj-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/seasons-mid-century-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/secret-garden-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/sedona-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/serengeti-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
+},
+"m:letsbebesties.com/silly-goose-society-designs-by-kate-artist-mahjong-mat": {
+"in": true,
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/sky-blue-florals-mahjong-mat": {
 "in": true,
@@ -3009,27 +3574,38 @@
 },
 "m:letsbebesties.com/slate-steel-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/sleeping-tiger-wanda-viola-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 165.0
 },
 "m:letsbebesties.com/snake-skin-leatherette": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/snakes-of-eden-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/snowflake-holiday-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
+},
+"m:letsbebesties.com/somebody-to-love-lillian-claire-designs-artist-mahjong-mat": {
+"in": true,
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/songbird-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/southern-charm-mahjong-mat": {
 "in": true,
@@ -3043,27 +3619,33 @@
 },
 "m:letsbebesties.com/sparrow-in-azure-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/sparrow-in-eggplant-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/sparrow-in-olive-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/speakeasy-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/spill-the-tea-plaid-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/spinning-dreidel-ohbon-studios-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/stained-glass-neoprene-mahjong-mat": {
 "in": true,
@@ -3072,27 +3654,38 @@
 },
 "m:letsbebesties.com/starfish-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/stay-groovy-beachymahj-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
+},
+"m:letsbebesties.com/storytime-mahjong-mat": {
+"in": true,
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/studio-54-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/summer-whimsy-coral-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/summer-whimsy-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/sunny-lemons-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/surfs-up-mahjong-mat": {
 "in": false,
@@ -3100,11 +3693,13 @@
 },
 "m:letsbebesties.com/swifties-mahj-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/swimming-tigers-ac-studios-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 125.0
 },
 "m:letsbebesties.com/talulah-panda-neoprene-mahjong-mat": {
 "in": true,
@@ -3118,43 +3713,63 @@
 },
 "m:letsbebesties.com/tea-time-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/teal-dots-and-stripes-with-directions-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/teal-marble-with-gold-splash-mahjong-mat": {
 "in": true,
-"how": "unknown (store refused the read (rate limit) Nov 30)"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/teal-tapestry-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/tee-time-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/tennis-club-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/tennis-raquets-wanda-viola-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 165.0
 },
 "m:letsbebesties.com/texas-a-m-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/texas-horns-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/texas-yellow-rose-and-pink-celebration-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
+},
+"m:letsbebesties.com/the-art-of-color-mahjong-mat": {
+"in": true,
+"how": "shopify product",
+"price": 60.0
+},
+"m:letsbebesties.com/the-art-of-color-simple-middle-mahjong-mat": {
+"in": true,
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/the-country-house-mahjong-mat": {
 "in": true,
@@ -3163,9 +3778,20 @@
 },
 "m:letsbebesties.com/the-hamptons-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
+},
+"m:letsbebesties.com/the-mahjong-social-club-designs-by-kate-artist-mahjong-mat": {
+"in": true,
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/the-mariner-mahjong-mat": {
+"in": true,
+"how": "shopify product",
+"price": 60.0
+},
+"m:letsbebesties.com/the-ruby-dragon-mahjong-mat": {
 "in": true,
 "how": "shopify product",
 "price": 60.0
@@ -3182,36 +3808,42 @@
 },
 "m:letsbebesties.com/tiger-stripes-ohbon-studios-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/tipsy-cristmas-mahjong-mat": {
+"in": true,
+"how": "unknown (http 404)"
+},
+"m:letsbebesties.com/tomato-tango-ac-studios-artist-mahjong-mat": {
+"in": true,
+"how": "shopify product",
+"price": 125.0
+},
+"m:letsbebesties.com/tossing-tiles-ohbon-studios-artist-mahjong-mat": {
+"in": true,
+"how": "shopify product",
+"price": 110.0
+},
+"m:letsbebesties.com/travel-stamps-mahjong-mat": {
 "in": true,
 "how": "shopify product",
 "price": 60.0
 },
-"m:letsbebesties.com/tomato-tango-ac-studios-artist-mahjong-mat": {
-"in": true,
-"how": "shopify product"
-},
-"m:letsbebesties.com/tossing-tiles-ohbon-studios-artist-mahjong-mat": {
-"in": true,
-"how": "shopify product"
-},
-"m:letsbebesties.com/travel-stamps-mahjong-mat": {
-"in": true,
-"how": "shopify product"
-},
 "m:letsbebesties.com/tropical-pop-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/tropical-travels-navy-directions-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/tropical-travels-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/tropicana-mahjong-mat": {
 "in": true,
@@ -3220,23 +3852,28 @@
 },
 "m:letsbebesties.com/uga-bulldog-artist-collab-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/uga-bulldogs-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/uga-white-bulldogs-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/underwater-diva-beachymahj-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/valentines-day-hearts-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/vibrant-purple-scarf-leatherette": {
 "in": true,
@@ -3250,39 +3887,48 @@
 },
 "m:letsbebesties.com/vibrant-vortex-with-simple-middle-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/vintage-noel-leatherette-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/walking-on-sunshine-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/watercolor-lilies-leatherette": {
 "in": true,
-"how": "unknown (store refused the read (rate limit) Nov 30)"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/watercolor-pink-blooms-artist-collab-mahjong-mat": {
 "in": true,
-"how": "unknown (store refused the read (rate limit) Nov 30)"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/welcome-to-the-80s-neoprene-mahjong-mat": {
 "in": true,
-"how": "unknown (store refused the read (rate limit) Nov 30)"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/western-boot-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/whimsical-rug-wanda-viola-artist-mahjong-mat-1": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 165.0
 },
 "m:letsbebesties.com/whimsical-rug-with-a-simple-middle-wanda-viola-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 165.0
 },
 "m:letsbebesties.com/white-pattern-no-10-artist-collab-leatherette-mahjong-mat": {
 "in": false,
@@ -3290,15 +3936,18 @@
 },
 "m:letsbebesties.com/whoosh-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/wild-horses-artist-collab-leatherette-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/wildflowers-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/wildly-starstruck-mahjong-mat": {
 "in": true,
@@ -3307,7 +3956,8 @@
 },
 "m:letsbebesties.com/willow-wings-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/winter-jewel-neoprene-mahjong-mat": {
 "in": true,
@@ -3316,11 +3966,13 @@
 },
 "m:letsbebesties.com/winter-wonderland-leatherette": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 60.0
 },
 "m:letsbebesties.com/year-of-the-g-o-a-t-stm-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 125.0
 },
 "m:letsbebesties.com/year-of-the-horse-artist-collab-mahjong-mat": {
 "in": false,
@@ -3332,59 +3984,73 @@
 },
 "m:letsbebesties.com/year-of-the-horse-wanda-viola-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 165.0
 },
 "m:letsbebesties.com/zebra-leatherette-pattern": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/zodiac-aquarius-lillian-claire-designs-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/zodiac-aries-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/zodiac-cancer-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/zodiac-capricorn-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/zodiac-gemini-lillian-claire-designs-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/zodiac-leo-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/zodiac-libra-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/zodiac-pisces-lillian-claire-designs": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/zodiac-sagittarius-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/zodiac-scorpio-lillian-claire-designs": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/zodiac-taurus-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:letsbebesties.com/zodiac-virgo-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 110.0
 },
 "m:luckydaughters.com/astor-place-mat": {
 "in": true,
@@ -3403,7 +4069,8 @@
 },
 "m:luxemahjong.com/untitled-sep29_16-36-07": {
 "in": true,
-"how": "preorder (store says unavailable, link says arriving / pre-order)"
+"how": "shopify product",
+"price": 85.0
 },
 "m:mahjandmoon.com/amalfi-soleil-mahjong-mat": {
 "in": true,
@@ -3948,6 +4615,61 @@
 "how": "shopify product",
 "price": 70.0
 },
+"m:mahjilune.com/19th-hole": {
+"in": true,
+"how": "shopify product",
+"price": 99.0
+},
+"m:mahjilune.com/cheers": {
+"in": true,
+"how": "shopify product",
+"price": 109.0
+},
+"m:mahjilune.com/lucky-lantern": {
+"in": true,
+"how": "shopify product",
+"price": 109.0
+},
+"m:mahjilune.com/martini": {
+"in": true,
+"how": "shopify product",
+"price": 99.0
+},
+"m:mahjilune.com/nutcracker": {
+"in": true,
+"how": "shopify product",
+"price": 109.0
+},
+"m:mahjilune.com/oyster-hour": {
+"in": true,
+"how": "shopify product",
+"price": 99.0
+},
+"m:mahjilune.com/peacock": {
+"in": true,
+"how": "shopify product",
+"price": 99.0
+},
+"m:mahjilune.com/riviera": {
+"in": true,
+"how": "shopify product",
+"price": 99.0
+},
+"m:mahjilune.com/seahorse": {
+"in": true,
+"how": "shopify product",
+"price": 99.0
+},
+"m:mahjilune.com/snow-day": {
+"in": true,
+"how": "shopify product",
+"price": 109.0
+},
+"m:mahjilune.com/sweetheart": {
+"in": true,
+"how": "shopify product",
+"price": 109.0
+},
 "m:mahjmood.com/90s-girl-mat": {
 "in": false,
 "how": "shopify product",
@@ -4003,8 +4725,9 @@
 "price": 65.0
 },
 "m:mahjmood.com/rally-in-pink-mat-four-winds-social-collab-mat-benefitting-pink-fund": {
-"in": true,
-"how": "preorder (store says unavailable, link says arriving / pre-order)"
+"in": false,
+"how": "shopify product",
+"price": 70.0
 },
 "m:mahjmood.com/secret-garden-mat": {
 "in": true,
@@ -4032,212 +4755,258 @@
 },
 "m:mahjongco.com/gatsby-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 70.0
 },
 "m:mahjongco.com/mahjong-by-si-highland-house-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 50.0
 },
 "m:mahjongco.com/mahjong-by-si-the-hunt-club-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 50.0
 },
 "m:mahjongco.com/mahjong-by-si-tracing-the-tides-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 50.0
 },
 "m:mahjongco.com/mahjong-mat-vintage-oxblood-leather-sclp": {
 "in": false,
-"how": "shopify product"
+"how": "shopify product",
+"price": 80.0
 },
 "m:mahjongco.com/the-lodge-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 70.0
 },
 "m:mahjongregister.com/blaire-briar-double-sided-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 95.0
 },
 "m:mahjongregister.com/buttercup-cherie-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 85.0
 },
 "m:mahjongregister.com/butterfly-belle-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 85.0
 },
 "m:mahjongregister.com/colette-s-kaleidoscope-double-sided-leatherette-mahjong-mat-31-5-x-31-5-copy": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 115.0
 },
 "m:mahjongregister.com/emerald-leopard-in-bloom-premium-padded-mahjong-mat-33": {
 "in": true,
 "how": "shopify product",
-"price": 80.0
+"price": 85.0
 },
 "m:mahjongregister.com/highland-cow-hide-safari-club-collection-mahjong-mat-33": {
 "in": true,
 "how": "shopify product",
-"price": 80.0
+"price": 75.0
 },
 "m:mahjongregister.com/holly-jolly-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 85.0
 },
 "m:mahjongregister.com/letters-to-santa-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 85.0
 },
 "m:mahjongregister.com/moonlit-crane-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 85.0
 },
 "m:mahjongregister.com/paisley-jubilee-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 85.0
 },
 "m:mahjongregister.com/paisley-jubilee-premium-mahjong-mat-33-copy": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 85.0
 },
 "m:mahjongregister.com/palm-beach-pink-leopard-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 65.0
 },
 "m:mahjongregister.com/peach-spotted-cheetah-in-bloom-premium-mahjong-mat-33": {
 "in": true,
 "how": "shopify product",
-"price": 80.0
+"price": 85.0
 },
 "m:mahjongregister.com/peach-spotted-cheetah-in-bloom-premium-mahjong-mat-33-copy": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 85.0
 },
 "m:mahjongregister.com/peony-sociale-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 85.0
 },
 "m:mahjongregister.com/peony-sociale-premium-mahjong-mat-33-copy": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 85.0
 },
 "m:mahjongregister.com/peppermint-patty-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 85.0
 },
 "m:mahjongregister.com/pink-zebra-in-bloom-premium-padded-mahjong-mat-33": {
 "in": true,
 "how": "shopify product",
-"price": 80.0
+"price": 85.0
 },
 "m:mahjongregister.com/poppy-prep-double-sided-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 95.0
 },
 "m:mahjongregister.com/pre-order-coral-aqua-double-sided-leatherette-mahjong-mat-33-x-33-estimated-ship-oct-9th-copy": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 75.0
 },
 "m:mahjongregister.com/pre-order-coral-aqua-double-sided-leatherette-mahjong-mat-33-x-33-estimated-ship-oct-9th-copy-1": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 85.0
 },
 "m:mahjongregister.com/pre-order-emerald-teal-celedon-green-double-sided-leatherette-mahjong-mat-33-x-33-estimated-ship-oct-9th-copy": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 85.0
 },
 "m:mahjongregister.com/pre-order-gold-leatherette-mahjong-mat-33-x-33-estimated-ship-oct-9th-copy": {
 "in": false,
-"how": "shopify product"
+"how": "shopify product",
+"price": 75.0
 },
 "m:mahjongregister.com/pre-order-gold-leatherette-mahjong-mat-33-x-33-estimated-ship-oct-9th-copy-1": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 115.0
 },
 "m:mahjongregister.com/pre-order-letters-to-santa-double-sided-leatherette-mahjong-mat-31-5-x-31-5-copy": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 95.0
 },
 "m:mahjongregister.com/pre-order-letters-to-santa-premium-mahjong-mat-33-estimated-ship-sep-25th-2026-copy": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 85.0
 },
 "m:mahjongregister.com/pre-order-purple-coral-pink-double-sided-leatherette-mahjong-mat-33-x-33-estimated-ship-oct-9th-copy-copy": {
-"in": true,
-"how": "shopify product"
+"in": false,
+"how": "shopify product",
+"price": 85.0
 },
 "m:mahjongregister.com/pre-order-seafoam-green-slate-blue-double-sided-leatherette-mahjong-mat-33-x-33-estimated-ship-oct-9th-copy": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 85.0
 },
 "m:mahjongregister.com/pre-order-snowflake-lodge-premium-mahjong-mat-33-estimated-ship-sep-25th-2026-copy": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 85.0
 },
 "m:mahjongregister.com/pre-order-very-merry-wreath-double-sided-leatherette-mahjong-mat-31-5-x-31-5-copy": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 115.0
 },
 "m:mahjongregister.com/pre-order-very-merry-wreath-double-sided-leatherette-mahjong-mat-31-5-x-31-5-copy-1": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 115.0
 },
 "m:mahjongregister.com/preorder-buttercup-cherie-premium-mahjong-mat-33-estimated-ship-oct-30th-copy": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 85.0
 },
 "m:mahjongregister.com/preorder-butterfly-belle-premium-mahjong-mat-33-estimated-ship-oct-30th-copy": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 85.0
 },
 "m:mahjongregister.com/preorder-holly-jolly-christams-mahjong-mat-33-estimated-ship-oct-1st-2026": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 85.0
 },
 "m:mahjongregister.com/preorder-letters-to-santa-premium-mahjong-mat-33-estimated-ship-oct-1st-2026": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 85.0
 },
 "m:mahjongregister.com/preorder-moonlit-crane-premium-mahjong-mat-33-estimated-ship-aug-20th-copy": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 85.0
 },
 "m:mahjongregister.com/preorder-moonlit-crane-premium-mahjong-mat-33-estimated-ship-oct-30th": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 85.0
 },
 "m:mahjongregister.com/preorder-pretty-in-plum-premium-mahjong-mat-33-estimated-ship-oct-30th-copy": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 85.0
 },
 "m:mahjongregister.com/pretty-in-plum-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 85.0
 },
 "m:mahjongregister.com/rosewater-wine-double-sided-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 95.0
 },
 "m:mahjongregister.com/savannah-stripe-safari-club-collection-33-mahjong-mat": {
 "in": true,
 "how": "shopify product",
-"price": 80.0
+"price": 75.0
 },
 "m:mahjongregister.com/snowflake-lodge-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 85.0
 },
 "m:mahjongregister.com/snowflake-reindeer-lodge-double-sided-leatherette-mahjong-mat-31-5-x-31-5-copy": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 115.0
 },
 "m:mahjongregister.com/sunday-sherbert-double-sided-leatherette-mahjong-mat-31-5-x-31-5-copy": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 115.0
 },
 "m:mahjongregister.com/tangerine-twist-double-sided-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 95.0
 },
 "m:mahjongregister.com/teal-rivera-leopard-33-mahjong-mat": {
 "in": true,
@@ -4246,64 +5015,78 @@
 },
 "m:mahjongregister.com/teal-rivera-leopard-33-mahjong-mat-copy": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 65.0
 },
 "m:mahjongregister.com/very-merry-wreath-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 85.0
 },
 "m:mahjongregister.com/zebra-noir-safari-club-collection-33-mahjong-mat": {
 "in": true,
 "how": "shopify product",
-"price": 80.0
+"price": 75.0
 },
 "m:mahjongrowandco.com/autumn-saffron-mat": {
 "in": true,
-"how": "unknown (product page gone (404) Nov 30)"
+"how": "shopify product",
+"price": 80.0
 },
 "m:mahjongrowandco.com/ellington-navy-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 80.0
 },
 "m:mahjongrowandco.com/foxhill-plaid-mahjong-mat": {
-"in": true,
-"how": "shopify product"
+"in": false,
+"how": "shopify product",
+"price": 80.0
 },
 "m:mahjongrowandco.com/hawthorne-floral-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 80.0
 },
 "m:mahjongrowandco.com/ivy-reverie-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 80.0
 },
 "m:mahjongrowandco.com/marigold-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 80.0
 },
 "m:mahjongrowandco.com/marlowe-green-mahjong-mat": {
 "in": true,
-"how": "unknown (product page gone (404) Nov 30)"
+"how": "shopify product",
+"price": 80.0
 },
 "m:mahjongrowandco.com/mocha-bloom-light-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 80.0
 },
 "m:mahjongrowandco.com/osmanthus-grove-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 80.0
 },
 "m:mahjongrowandco.com/sloane-floral-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 80.0
 },
 "m:mahjongrowandco.com/spring-awakening-porcelain-blue-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 80.0
 },
 "m:mahjongrowandco.com/spring-awakening-warm-honey-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 80.0
 },
 "m:mahjpit.co/acid-in-the-library-may": {
 "in": false,
@@ -4317,7 +5100,8 @@
 },
 "m:mahjpit.co/birds-of-a-feather": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 98.0
 },
 "m:mahjpit.co/deep-blue-mat": {
 "in": false,
@@ -4326,7 +5110,8 @@
 },
 "m:mahjpit.co/evergreen-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 98.0
 },
 "m:mahjpit.co/flower-shop": {
 "in": false,
@@ -4340,7 +5125,8 @@
 },
 "m:mahjpit.co/lamarie-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 98.0
 },
 "m:mahjpit.co/mahjong-gaming-mat-el-tigre-rules-edition": {
 "in": false,
@@ -4368,7 +5154,7 @@
 "price": 98.0
 },
 "m:mahjpit.co/pixel-pusher-mat": {
-"in": false,
+"in": true,
 "how": "shopify product",
 "price": 98.0
 },
@@ -4513,7 +5299,7 @@
 "price": 90.0
 },
 "m:mahjsquadshop.com/the-study-mat": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 90.0
 },
@@ -4544,15 +5330,18 @@
 },
 "m:maisonmahj.com/the-afternoon-tea-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 95.0
 },
 "m:maisonmahj.com/the-alpine-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 95.0
 },
 "m:maisonmahj.com/the-archway-mat": {
 "in": false,
-"how": "shopify product"
+"how": "shopify product",
+"price": 95.0
 },
 "m:maisonmahj.com/the-chalet-mat": {
 "in": true,
@@ -4561,67 +5350,83 @@
 },
 "m:maisonmahj.com/the-downtown-martini-mat-espresso": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 95.0
 },
 "m:maisonmahj.com/the-emerald-martini-nyc-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 95.0
 },
 "m:maisonmahj.com/the-evergreen-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 95.0
 },
 "m:maisonmahj.com/the-flower-market-mat": {
 "in": false,
-"how": "shopify product"
+"how": "shopify product",
+"price": 95.0
 },
 "m:maisonmahj.com/the-house-mat-checkmate-edition": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 95.0
 },
 "m:maisonmahj.com/the-house-mat-monogram-edition": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 95.0
 },
 "m:maisonmahj.com/the-house-mat-stripe-edition": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 95.0
 },
 "m:maisonmahj.com/the-house-mat-tile-edition": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 95.0
 },
 "m:maisonmahj.com/the-london-icons-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 95.0
 },
 "m:maisonmahj.com/the-maison-ribbon-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 95.0
 },
 "m:maisonmahj.com/the-mayfair-stripe-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 95.0
 },
 "m:maisonmahj.com/the-palm-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 95.0
 },
 "m:maisonmahj.com/the-paris-mat-la-vie-en-mahj-edition": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 95.0
 },
 "m:maisonmahj.com/the-paris-mat-rue-de-paris-edition": {
 "in": false,
-"how": "shopify product"
+"how": "shopify product",
+"price": 95.0
 },
 "m:maisonmahj.com/the-snowfall-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 95.0
 },
 "m:maisonmahj.com/the-winter-garland-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 95.0
 },
 "m:missmahjong.com/after-party-mahjong-playing-mat": {
 "in": true,
@@ -4634,6 +5439,16 @@
 "price": 70.0
 },
 "m:missmahjong.com/bandit-mahjong-playing-mat-poppy-red": {
+"in": true,
+"how": "shopify product",
+"price": 80.0
+},
+"m:missmahjong.com/blackwatch-plaid-mahjong-playing-mat": {
+"in": true,
+"how": "shopify product",
+"price": 80.0
+},
+"m:missmahjong.com/bow-tied-mahjong-playing-mat": {
 "in": true,
 "how": "shopify product",
 "price": 80.0
@@ -4685,14 +5500,11 @@
 },
 "m:missmahjong.com/giverny-mahjong-playing-mat": {
 "in": true,
-"how": "shopify product"
-},
-"m:missmahjong.com/hallmark-joy-to-your-world-mahjong-mat": {
-"in": true,
-"how": "unknown (not a Shopify product link)"
+"how": "shopify product",
+"price": 80.0
 },
 "m:missmahjong.com/hope-chest-mahjong-playing-mat": {
-"in": false,
+"in": true,
 "how": "shopify product",
 "price": 80.0
 },
@@ -4700,6 +5512,11 @@
 "in": true,
 "how": "shopify product",
 "price": 70.0
+},
+"m:missmahjong.com/joy-to-your-world-mahjong-playing-mat": {
+"in": true,
+"how": "shopify product",
+"price": 80.0
 },
 "m:missmahjong.com/lattice-mahjong-playing-mat-pre-order": {
 "in": true,
@@ -4738,7 +5555,8 @@
 },
 "m:missmahjong.com/pressed-flowers-mahjong-playing-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 80.0
 },
 "m:missmahjong.com/toile-de-los-muertos": {
 "in": true,
@@ -4754,6 +5572,11 @@
 "in": true,
 "how": "shopify product",
 "price": 70.0
+},
+"m:missmahjong.com/winter-berry-mahjong-playing-mat": {
+"in": true,
+"how": "shopify product",
+"price": 80.0
 },
 "m:myfairmahjong.com/mahjong-mat-brightside-33-x-33": {
 "in": true,
@@ -4806,7 +5629,7 @@
 "price": 65.0
 },
 "m:myfairmahjong.com/mat-garden-party-meadow": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 65.0
 },
@@ -4858,59 +5681,67 @@
 "m:nolijune.com/harriet-got-lost-in-the-corn-maze": {
 "in": true,
 "how": "shopify product",
-"price": 197.0
+"price": 215.0
 },
 "m:nolijune.com/jean-always-chose-cranberry-from-a-can": {
 "in": true,
 "how": "shopify product",
-"price": 197.0
+"price": 215.0
 },
 "m:nolijune.com/lena-took-seven-months-to-needlepoint-a-pillow": {
 "in": true,
 "how": "shopify product",
-"price": 197.0
+"price": 215.0
 },
 "m:nolijune.com/marlene-ate-gelato-three-times-a-day": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 215.0
 },
 "m:nolijune.com/marlene-put-out-a-spread-on-the-eighth-night": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 215.0
 },
 "m:nolijune.com/rochelle-didnt-make-it-to-midnight": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 215.0
 },
 "m:nolijune.com/rochelle-stayed-an-extra-week-at-the-dude-ranch": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 215.0
 },
 "m:nolijune.com/ruth-stared-down-a-lion": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 215.0
 },
 "m:nolijune.com/ruth-took-the-last-run-in-the-dark": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 215.0
 },
 "m:nolijune.com/shirley-ran-off-with-the-scuba-instructor": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 215.0
 },
 "m:nolijune.com/shirley-wore-a-parka-to-the-beach": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 215.0
 },
 "m:nolijune.com/soiree-at-sues": {
 "in": true,
 "how": "shopify product",
-"price": 197.0
+"price": 215.0
 },
 "m:nolijune.com/sue-dabbled-in-spellwork": {
 "in": true,
 "how": "shopify product",
-"price": 197.0
+"price": 215.0
 },
 "m:omm:holly-jolly": {
 "in": true,
@@ -4942,22 +5773,22 @@
 "how": "kept earlier sold-out flag (not a Shopify product link)"
 },
 "m:peacelovemahjong.com/leather-mat-with-mat-tube?v=67801473679652": {
-"in": true,
+"in": false,
 "how": "shopify variant",
 "price": 100.0
 },
 "m:peacelovemahjong.com/leather-mat-with-mat-tube?v=67801473745188": {
-"in": true,
+"in": false,
 "how": "shopify variant",
 "price": 100.0
 },
 "m:peacelovemahjong.com/leather-mat-with-mat-tube?v=67801473777956": {
-"in": true,
+"in": false,
 "how": "shopify variant",
 "price": 100.0
 },
 "m:peacelovemahjong.com/leather-mat-with-mat-tube?v=67801473810724": {
-"in": true,
+"in": false,
 "how": "shopify variant",
 "price": 100.0
 },
@@ -5032,7 +5863,7 @@
 "price": 70.0
 },
 "m:peacelovemahjong.com/mahjong-mats-holiday?v=67570521375012": {
-"in": false,
+"in": true,
 "how": "shopify variant",
 "price": 70.0
 },
@@ -5047,7 +5878,7 @@
 "price": 70.0
 },
 "m:peacelovemahjong.com/mahjong-mats-holiday?v=67570521473316": {
-"in": false,
+"in": true,
 "how": "shopify variant",
 "price": 70.0
 },
@@ -5137,7 +5968,7 @@
 "price": 70.0
 },
 "m:peacelovemahjong.com/mahjong-mats-plaid-striped?v=52798578753828": {
-"in": true,
+"in": false,
 "how": "shopify variant",
 "price": 70.0
 },
@@ -5370,7 +6201,7 @@
 "price": 96.0
 },
 "m:shop.andersruff.com/garden-hydrangea-mahjong-mat": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 96.0
 },
@@ -5421,7 +6252,8 @@
 },
 "m:shop.andersruff.com/mahj-ever-after-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 96.0
 },
 "m:shop.andersruff.com/mahj-in-bloom-mahjong-mat": {
 "in": true,
@@ -5534,7 +6366,7 @@
 "price": 106.0
 },
 "m:shop.andersruff.com/van-gogh-starry-night-wheat-field-with-cypresses-reversible-mahjong-mat": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 106.0
 },
@@ -5581,7 +6413,7 @@
 "m:shop.brewtifully.com/brewtifully-affiliate-mahj-mat-collaboration-mahjong-mat-chenille-rug-one-more-hand": {
 "in": true,
 "how": "shopify product",
-"price": 95.0
+"price": 65.0
 },
 "m:shop.brewtifully.com/brewtifully-affiliate-mahj-mat-collaboration-o-h-i-mahj": {
 "in": true,
@@ -5592,6 +6424,16 @@
 "in": true,
 "how": "shopify product",
 "price": 95.0
+},
+"m:shop.brewtifully.com/mahjong-mat-sleeksurface-made-in-usa-folkarts-autumn-love": {
+"in": true,
+"how": "shopify product",
+"price": 55.0
+},
+"m:shop.brewtifully.com/mahjong-mat-sleeksurface-made-in-usa-grandma-s-treasure": {
+"in": true,
+"how": "shopify product",
+"price": 55.0
 },
 "m:shop.brewtifully.com/mahjong-mat-sleeksurface-made-in-usa-img2552": {
 "in": true,
@@ -5620,35 +6462,35 @@
 },
 "m:silkmahjong.com/mahjong-mat-2993989": {
 "in": true,
-"how": "unknown (product page gone (404) Nov 30)"
+"how": "unknown (http 404)"
 },
 "m:silkmahjong.com/mahjong-mat-2994000": {
 "in": true,
-"how": "unknown (product page gone (404) Nov 30)"
+"how": "unknown (http 404)"
 },
 "m:silkmahjong.com/mahjong-mat-2994005": {
 "in": true,
-"how": "unknown (product page gone (404) Nov 30)"
+"how": "unknown (http 404)"
 },
 "m:silkmahjong.com/mahjong-mat-2994012": {
 "in": true,
-"how": "unknown (product page gone (404) Nov 30)"
+"how": "unknown (http 404)"
 },
 "m:silkmahjong.com/mahjong-mat-2994018": {
 "in": true,
-"how": "unknown (product page gone (404) Nov 30)"
+"how": "unknown (http 404)"
 },
 "m:silkmahjong.com/mahjong-mat-3105516": {
 "in": true,
-"how": "unknown (product page gone (404) Nov 30)"
+"how": "unknown (http 404)"
 },
 "m:silkmahjong.com/mahjong-mat-3105518": {
 "in": true,
-"how": "unknown (product page gone (404) Nov 30)"
+"how": "unknown (http 404)"
 },
 "m:silkmahjong.com/mahjong-mat-3105519": {
 "in": true,
-"how": "unknown (product page gone (404) Nov 30)"
+"how": "unknown (http 404)"
 },
 "m:soireeallday.co/bird-bam-cheers-mahjong-mat": {
 "in": true,
@@ -5701,11 +6543,12 @@
 "m:splashofcolorco.com/alpine-ski-lodge-mahjong-winter-play-mat": {
 "in": true,
 "how": "shopify product",
-"price": 72.0
+"price": 75.0
 },
 "m:splashofcolorco.com/art-deco-mahjong-mat-lady-luck-s-teal-lounge": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 75.0
 },
 "m:splashofcolorco.com/asian-chinoiserie-citrus-orange-blue-mahjong-mat": {
 "in": true,
@@ -5723,7 +6566,28 @@
 },
 "m:splashofcolorco.com/santa-baby-s-cocktail-hour-mahjong-mat-sleek-surface": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 80.0
+},
+"m:spools.com/mahjong-mat-garden-party-by-a-la-mahj": {
+"in": true,
+"how": "shopify product",
+"price": 55.0
+},
+"m:spools.com/mahjong-mat-green-octopus-by-beachy-mahj": {
+"in": true,
+"how": "shopify product",
+"price": 70.0
+},
+"m:spools.com/mahjong-mat-happy-go-lucky-by-a-la-mahj": {
+"in": true,
+"how": "shopify product",
+"price": 55.0
+},
+"m:spools.com/mahjong-mat-octopus-by-beachy-mahj": {
+"in": false,
+"how": "shopify product",
+"price": 70.0
 },
 "m:spools.com/mahjong-mat-seahorse-black-and-white-by-beachy-mahj": {
 "in": true,
@@ -5806,11 +6670,263 @@
 },
 "m:sundaymahjong.com/vegan-leather-premium-mahjong-mat?v=forrest": {
 "in": true,
-"how": "shopify variant"
+"how": "shopify variant",
+"price": 149.0
 },
 "m:sundaymahjong.com/vegan-leather-premium-mahjong-mat?v=ruby": {
 "in": true,
-"how": "shopify variant"
+"how": "shopify variant",
+"price": 149.0
+},
+"m:sweetjojomahjong.com/blue-art-deco-collection-mahjong-mat-for-table-shipped-rolled": {
+"in": true,
+"how": "shopify product",
+"price": 59.99
+},
+"m:sweetjojomahjong.com/blue-coastal-paradise-collection-mahjong-mat-for-table-shipped-rolled": {
+"in": true,
+"how": "shopify product",
+"price": 59.99
+},
+"m:sweetjojomahjong.com/blue-folk-collection-mahjong-mat-for-table-shipped-rolled": {
+"in": true,
+"how": "shopify product",
+"price": 59.99
+},
+"m:sweetjojomahjong.com/boho-floral-wildflower-black-and-orange-collection-mahjong-mat-for-table-with-rules-shipped-rolled": {
+"in": true,
+"how": "shopify product",
+"price": 59.99
+},
+"m:sweetjojomahjong.com/boho-floral-wildflower-black-and-orange-collection-mahjong-mat-for-table-with-rules-shipped-rolled-1": {
+"in": true,
+"how": "shopify product",
+"price": 59.99
+},
+"m:sweetjojomahjong.com/boho-western-cowgirl-collection-mahjong-mat-for-table-shipped-rolled": {
+"in": true,
+"how": "shopify product",
+"price": 59.99
+},
+"m:sweetjojomahjong.com/floral-golden-pearl-collection-mahjong-mat-for-table-shipped-rolled": {
+"in": true,
+"how": "shopify product",
+"price": 59.99
+},
+"m:sweetjojomahjong.com/golden-pearl-collection-mahjong-mat-for-table-shipped-rolled": {
+"in": true,
+"how": "shopify product",
+"price": 59.99
+},
+"m:sweetjojomahjong.com/green-classic-collection-mahjong-mat-for-table-shipped-rolled": {
+"in": true,
+"how": "shopify product",
+"price": 59.99
+},
+"m:sweetjojomahjong.com/holiday-red-christmas-collection-mahjong-mat-for-table-shipped-rolled": {
+"in": true,
+"how": "shopify product",
+"price": 59.99
+},
+"m:sweetjojomahjong.com/judaica-pearl-collection-mahjong-mat-for-table-shipped-rolled": {
+"in": true,
+"how": "shopify product",
+"price": 59.99
+},
+"m:sweetjojomahjong.com/mahjmat-abstract-bu-elephant-mahjong-mat-for-table": {
+"in": true,
+"how": "shopify product",
+"price": 59.99
+},
+"m:sweetjojomahjong.com/mahjmat-abstract-bu-geo-mahjong-mat-for-table": {
+"in": true,
+"how": "shopify product",
+"price": 59.99
+},
+"m:sweetjojomahjong.com/mahjmat-birdhat-gr-mahjong-mat-for-table": {
+"in": true,
+"how": "shopify product",
+"price": 59.99
+},
+"m:sweetjojomahjong.com/mahjmat-celestialpearl-wh-owl-mahjong-mat-for-table": {
+"in": true,
+"how": "shopify product",
+"price": 59.99
+},
+"m:sweetjojomahjong.com/mahjmat-celestialpearl-wh-sun-mahjong-mat-for-table": {
+"in": true,
+"how": "shopify product",
+"price": 59.99
+},
+"m:sweetjojomahjong.com/mahjmat-christmas-bur-snow-mahjong-mat-for-table": {
+"in": true,
+"how": "shopify product",
+"price": 59.99
+},
+"m:sweetjojomahjong.com/mahjmat-italiansummer-bu-coast-mahjong-mat-for-table": {
+"in": true,
+"how": "shopify product",
+"price": 59.99
+},
+"m:sweetjojomahjong.com/mahjmat-italiansummer-bu-lemon-mahjong-mat-for-table": {
+"in": true,
+"how": "shopify product",
+"price": 59.99
+},
+"m:sweetjojomahjong.com/mahjmat-magnolia-gr-iv-mahjong-mat-for-table": {
+"in": true,
+"how": "shopify product",
+"price": 59.99
+},
+"m:sweetjojomahjong.com/mahjmat-masquerade-pk-mahjong-mat-for-table": {
+"in": true,
+"how": "shopify product",
+"price": 59.99
+},
+"m:sweetjojomahjong.com/mahjmat-monkey-bu-mahjong-mat-for-table": {
+"in": true,
+"how": "shopify product",
+"price": 59.99
+},
+"m:sweetjojomahjong.com/mahjmat-peony-bk-pk-mahjong-mat-for-table": {
+"in": true,
+"how": "shopify product",
+"price": 59.99
+},
+"m:sweetjojomahjong.com/mahjmat-peony-bk-pu-mahjong-mat-for-table": {
+"in": true,
+"how": "shopify product",
+"price": 59.99
+},
+"m:sweetjojomahjong.com/mahjmat-peony-bk-rose-mahjong-mat-for-table": {
+"in": true,
+"how": "shopify product",
+"price": 59.99
+},
+"m:sweetjojomahjong.com/mahjmat-peony-bk-wh-mahjong-mat-for-table": {
+"in": true,
+"how": "shopify product",
+"price": 59.99
+},
+"m:sweetjojomahjong.com/mahjmat-seaside-bu-dock-mahjong-mat-for-table": {
+"in": true,
+"how": "shopify product",
+"price": 59.99
+},
+"m:sweetjojomahjong.com/mahjmat-seaside-bu-floral-mahjong-mat-for-table": {
+"in": true,
+"how": "shopify product",
+"price": 59.99
+},
+"m:sweetjojomahjong.com/mahjmat-seaside-bu-port-mahjong-mat-for-table": {
+"in": true,
+"how": "shopify product",
+"price": 59.99
+},
+"m:sweetjojomahjong.com/mahjmat-tig-bu-mahjong-mat-for-table": {
+"in": true,
+"how": "shopify product",
+"price": 59.99
+},
+"m:sweetjojomahjong.com/mahjmat-wildfloral-bk-pu-mahjong-mat-for-table": {
+"in": true,
+"how": "shopify product",
+"price": 59.99
+},
+"m:sweetjojomahjong.com/mahjmat-wildfloral-bur-mahjong-mat-for-table": {
+"in": true,
+"how": "shopify product",
+"price": 59.99
+},
+"m:sweetjojomahjong.com/mahjmat-wildfloral-iv-or-mahjong-mat-for-table": {
+"in": true,
+"how": "shopify product",
+"price": 59.99
+},
+"m:sweetjojomahjong.com/mint-green-jester-collection-mahjong-mat-for-table-shipped-rolled": {
+"in": true,
+"how": "shopify product",
+"price": 59.99
+},
+"m:sweetjojomahjong.com/mint-green-royal-palm-collection-mahjong-mat-for-table-shipped-rolled-copy": {
+"in": true,
+"how": "shopify product",
+"price": 59.99
+},
+"m:sweetjojomahjong.com/mjti-community-collection-floral-mahjong-mat-for-table-shipped-rolled": {
+"in": true,
+"how": "shopify product",
+"price": 59.99
+},
+"m:sweetjojomahjong.com/mjti-community-collection-phoenix-mahjong-mat-for-table-shipped-rolled": {
+"in": true,
+"how": "shopify product",
+"price": 59.99
+},
+"m:sweetjojomahjong.com/orange-folk-collection-mahjong-mat-for-table-shipped-rolled": {
+"in": true,
+"how": "shopify product",
+"price": 59.99
+},
+"m:sweetjojomahjong.com/peony-floral-garden-lavender-purple-ivory-collection-mahjong-mat-for-table-shipped-rolled": {
+"in": true,
+"how": "shopify product",
+"price": 59.99
+},
+"m:sweetjojomahjong.com/peony-floral-garden-lavender-purple-ivory-collection-mahjong-mat-for-table-with-rules-shipped-rolled": {
+"in": true,
+"how": "shopify product",
+"price": 59.99
+},
+"m:sweetjojomahjong.com/peony-floral-garden-pink-ivory-collection-mahjong-mat-for-table-with-rules-shipped-rolled": {
+"in": true,
+"how": "shopify product",
+"price": 59.99
+},
+"m:sweetjojomahjong.com/pink-pagoda-collection-mahjong-mat-for-table-shipped-rolled": {
+"in": true,
+"how": "shopify product",
+"price": 59.99
+},
+"m:sweetjojomahjong.com/pink-shabby-chic-collection-mahjong-mat-for-table-shipped-rolled": {
+"in": true,
+"how": "shopify product",
+"price": 59.99
+},
+"m:sweetjojomahjong.com/purple-classic-collection-mahjong-mat-for-table-shipped-rolled": {
+"in": true,
+"how": "shopify product",
+"price": 59.99
+},
+"m:sweetjojomahjong.com/purple-secret-garden-collection-mahjong-mat-for-table-shipped-rolled": {
+"in": true,
+"how": "shopify product",
+"price": 59.99
+},
+"m:sweetjojomahjong.com/red-vintage-antique-collection-floral-print-mahjong-mat-for-table-shipped-rolled": {
+"in": true,
+"how": "shopify product",
+"price": 59.99
+},
+"m:sweetjojomahjong.com/red-vintage-antique-collection-mahjong-mat-for-table-shipped-rolled": {
+"in": true,
+"how": "shopify product",
+"price": 59.99
+},
+"m:sweetjojomahjong.com/sage-green-woodland-collection-mahjong-mat-for-table-shipped-rolled": {
+"in": true,
+"how": "shopify product",
+"price": 59.99
+},
+"m:sweetjojomahjong.com/sky-blue-coastal-paradise-collection-mahjong-mat-for-table-shipped-rolled": {
+"in": true,
+"how": "shopify product",
+"price": 59.99
+},
+"m:sweetjojomahjong.com/taupe-vintage-paradise-collection-mahjong-mat-for-table-shipped-rolled": {
+"in": true,
+"how": "shopify product",
+"price": 59.99
 },
 "m:talamahj.com/cabana-mahjong-mat-eucalyptus-ivory-with-soft-coral-fringe": {
 "in": false,
@@ -5916,7 +7032,7 @@
 "price": 395.0
 },
 "m:tigredetartan.com/katherine-hartman-x-tigre-de-tartan": {
-"in": false,
+"in": true,
 "how": "shopify product",
 "price": 225.0
 },
@@ -6202,8 +7318,7 @@
 },
 "m:www.bambirdboutique.com/classic-neoprene-mahjong-mat-copy": {
 "in": true,
-"how": "shopify product",
-"price": 70.0
+"how": "unknown (http 404)"
 },
 "m:www.bambirdboutique.com/deco-neoprene-mahjong-mat": {
 "in": true,
@@ -6432,7 +7547,7 @@
 },
 "m:www.bespokemahjong.com/cheetah-couture-instructional-mat-copy": {
 "in": false,
-"how": "kept earlier sold-out flag (product page gone (404) Nov 30)"
+"how": "kept earlier sold-out flag (http 404)"
 },
 "m:www.bespokemahjong.com/cobalt-blue-leopard-game-mat": {
 "in": true,
@@ -6475,32 +7590,32 @@
 "m:www.bespokemahjong.com/double-sided-mat-double-the-fun-bespoke-x-grateful-dead-dancing-bears-copy": {
 "in": true,
 "how": "shopify product",
-"price": 100.0
+"price": 80.0
 },
 "m:www.bespokemahjong.com/double-sided-mat-double-the-fun-bespoke-x-grateful-dead-dancing-bears-copy#side-b": {
 "in": true,
 "how": "shopify product",
-"price": 100.0
+"price": 80.0
 },
 "m:www.bespokemahjong.com/double-sided-mat-double-the-fun-bespoke-x-grateful-dead-skull": {
 "in": true,
 "how": "shopify product",
-"price": 100.0
+"price": 80.0
 },
 "m:www.bespokemahjong.com/double-sided-mat-double-the-fun-bespoke-x-grateful-dead-skull#side-b": {
 "in": true,
 "how": "shopify product",
-"price": 100.0
+"price": 80.0
 },
 "m:www.bespokemahjong.com/double-sided-mat-double-the-fun-bespoke-x-grateful-dead-sunshine-galaxy-copy": {
 "in": true,
 "how": "shopify product",
-"price": 100.0
+"price": 80.0
 },
 "m:www.bespokemahjong.com/double-sided-mat-double-the-fun-bespoke-x-grateful-dead-sunshine-galaxy-copy#side-b": {
 "in": true,
 "how": "shopify product",
-"price": 100.0
+"price": 80.0
 },
 "m:www.bespokemahjong.com/double-sided-mat-double-the-fun-girl-talk-mat-copy": {
 "in": true,
@@ -6640,7 +7755,7 @@
 "m:www.bespokemahjong.com/mahjholidaymat": {
 "in": true,
 "how": "shopify product",
-"price": 90.0
+"price": 67.5
 },
 "m:www.bespokemahjong.com/preorder-double-sided-mat-double-the-fun-year-of-the-horse-mat-harlequin-copy": {
 "in": true,
@@ -6675,7 +7790,7 @@
 "m:www.bespokemahjong.com/preppy-pink-garden-copy": {
 "in": true,
 "how": "shopify product",
-"price": 60.0
+"price": 90.0
 },
 "m:www.bespokemahjong.com/sapphireblue-garden-mat-copy": {
 "in": true,
@@ -7523,6 +8638,16 @@
 "how": "shopify product",
 "price": 80.0
 },
+"m:www.hiphipmahjong.com/too-savvy-for-school-mahjong-mat": {
+"in": true,
+"how": "shopify product",
+"price": 80.0
+},
+"m:www.letsmahj-on.com/game-set-mahj-mahjong-mat": {
+"in": true,
+"how": "shopify product",
+"price": 60.0
+},
 "m:www.letsmahj-on.com/let-s-mahj-on-full-floral-mat": {
 "in": true,
 "how": "shopify product",
@@ -7624,11 +8749,13 @@
 },
 "m:www.macandmillermahjong.com/heirloom-collection-chinoiserie-scalloped-mahjong-mat-copy": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 79.0
 },
 "m:www.macandmillermahjong.com/heirloom-collection-gilded-ginkgo-classic-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 79.0
 },
 "m:www.macandmillermahjong.com/heirloom-collection-navy-chinoiserie-mahjong-mat": {
 "in": true,
@@ -7660,27 +8787,85 @@
 "how": "shopify product",
 "price": 80.0
 },
+"m:www.mahjongbysi.com/apricot-hour-mahjong-mat": {
+"in": true,
+"how": "shopify product",
+"price": 50.0
+},
+"m:www.mahjongbysi.com/blushing-pines-mahjong-mat": {
+"in": true,
+"how": "shopify product",
+"price": 50.0
+},
+"m:www.mahjongbysi.com/cecily-mahjong-mat": {
+"in": true,
+"how": "shopify product",
+"price": 50.0
+},
 "m:www.mahjongbysi.com/fall-lanterns-mahjong-mat": {
 "in": true,
 "how": "shopify product",
-"price": 110.0
+"price": 70.0
+},
+"m:www.mahjongbysi.com/merry-and-bright-mahjong-mat": {
+"in": true,
+"how": "shopify product",
+"price": 70.0
+},
+"m:www.mahjongbysi.com/merry-by-design-mahjong-mat": {
+"in": true,
+"how": "shopify product",
+"price": 70.0
+},
+"m:www.mahjongbysi.com/merry-dragons-mahjong-mat": {
+"in": true,
+"how": "shopify product",
+"price": 70.0
+},
+"m:www.mahjongbysi.com/merry-menagerie-mahjong-mat": {
+"in": true,
+"how": "shopify product",
+"price": 70.0
+},
+"m:www.mahjongbysi.com/peony-please-mahjong-mat": {
+"in": true,
+"how": "shopify product",
+"price": 50.0
+},
+"m:www.mahjongbysi.com/peony-salon-estate-mahjong-mat": {
+"in": true,
+"how": "shopify product",
+"price": 50.0
 },
 "m:www.mahjongbysi.com/peony-salon-keepsake-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 50.0
 },
 "m:www.mahjongbysi.com/peony-salon-reverie-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 50.0
 },
 "m:www.mahjongbysi.com/porch-blooms-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 70.0
 },
 "m:www.mahjongbysi.com/ralph-mahjong-mat": {
 "in": true,
 "how": "shopify product",
-"price": 110.0
+"price": 70.0
+},
+"m:www.mahjongbysi.com/the-sanctuary-mahjong-mat": {
+"in": true,
+"how": "shopify product",
+"price": 50.0
+},
+"m:www.mahjongbysi.com/wildly-merry-mahjong-mat": {
+"in": true,
+"how": "shopify product",
+"price": 70.0
 },
 "m:www.middleandmainmahjong.com/all-season-s-robin-s-egg-blue-mat": {
 "in": true,
@@ -7768,12 +8953,31 @@
 "how": "shopify product",
 "price": 90.0
 },
+"m:www.ohmymahjong.com/eloise-mat-in-tube": {
+"in": true,
+"how": "shopify product",
+"price": 90.0
+},
 "m:www.ohmymahjong.com/elysium-mat-in-tube": {
 "in": true,
 "how": "shopify product",
 "price": 90.0
 },
+"m:www.ohmymahjong.com/envolee-mat-in-tube": {
+"in": true,
+"how": "shopify product",
+"price": 90.0
+},
 "m:www.ohmymahjong.com/esme-mat-w-tube": {
+"in": false,
+"how": "retired"
+},
+"m:www.ohmymahjong.com/flor-de-oro-mat-in-tube": {
+"in": true,
+"how": "shopify product",
+"price": 90.0
+},
+"m:www.ohmymahjong.com/grand-bloom-mat": {
 "in": false,
 "how": "retired"
 },
@@ -7812,6 +9016,11 @@
 "how": "retired"
 },
 "m:www.ohmymahjong.com/lily-mat-in-tube": {
+"in": false,
+"how": "shopify product",
+"price": 90.0
+},
+"m:www.ohmymahjong.com/lily-mat-in-tube-copy": {
 "in": true,
 "how": "shopify product",
 "price": 90.0
@@ -7824,7 +9033,7 @@
 "m:www.ohmymahjong.com/lotus-cove-mat-in-tube": {
 "in": false,
 "how": "shopify product",
-"price": 90
+"price": 90.0
 },
 "m:www.ohmymahjong.com/luna-w-tube": {
 "in": true,
@@ -7842,6 +9051,11 @@
 "price": 90.0
 },
 "m:www.ohmymahjong.com/penelope-mat-in-tube": {
+"in": true,
+"how": "shopify product",
+"price": 90.0
+},
+"m:www.ohmymahjong.com/plume-and-bloom-mat-in-tube": {
 "in": true,
 "how": "shopify product",
 "price": 90.0
@@ -8068,42 +9282,42 @@
 "m:www.yolomahjong.com/black-white-abstract-square-mahjong-mat-ship-rolled-up": {
 "in": true,
 "how": "shopify product",
-"price": 89.0
+"price": 79.0
 },
 "m:www.yolomahjong.com/blue-chinoiserie-mahjong-mat": {
 "in": true,
 "how": "shopify product",
-"price": 89.0
+"price": 74.0
 },
 "m:www.yolomahjong.com/blue-chinoiserie-peacock-mahjong-mat": {
 "in": true,
 "how": "shopify product",
-"price": 89.0
+"price": 74.0
 },
 "m:www.yolomahjong.com/blue-coral-watercolor-mahjong-mat": {
 "in": true,
 "how": "shopify product",
-"price": 89.0
+"price": 74.0
 },
 "m:www.yolomahjong.com/blush-ripple-mahjong-mat": {
 "in": true,
 "how": "shopify product",
-"price": 89.0
+"price": 74.0
 },
 "m:www.yolomahjong.com/bold-pop-art-square-mahjong-mat-ship-rolled-up": {
 "in": true,
 "how": "shopify product",
-"price": 89.0
+"price": 79.0
 },
 "m:www.yolomahjong.com/botanical-garden-round-mahjong-mat": {
 "in": true,
 "how": "shopify product",
-"price": 99.0
+"price": 84.0
 },
 "m:www.yolomahjong.com/christmas-botanical-bow-mahjong-mat": {
 "in": true,
 "how": "shopify product",
-"price": 64.0
+"price": 49.0
 },
 "m:www.yolomahjong.com/christmas-cat-square-mahjong-mat-ship-rolled-up": {
 "in": false,
@@ -8112,57 +9326,57 @@
 "m:www.yolomahjong.com/christmas-holly-mahjong-mat": {
 "in": true,
 "how": "shopify product",
-"price": 64.0
+"price": 49.0
 },
 "m:www.yolomahjong.com/christmas-knit-mahjong-mat": {
 "in": true,
 "how": "shopify product",
-"price": 64.0
+"price": 49.0
 },
 "m:www.yolomahjong.com/classic-christmas-plaid-mahjong-mat": {
 "in": true,
 "how": "shopify product",
-"price": 64.0
+"price": 49.0
 },
 "m:www.yolomahjong.com/classic-red-tartan-mahjong-mat-ship-rolled-up": {
 "in": true,
 "how": "shopify product",
-"price": 64.0
+"price": 49.0
 },
 "m:www.yolomahjong.com/colorful-watercolor-peacock-mahjong-mat": {
 "in": true,
 "how": "shopify product",
-"price": 89.0
+"price": 74.0
 },
 "m:www.yolomahjong.com/crane-moon-mahjong-mat-floral-chinese-mahjong-table-mat-for-mahjong-set-31-5-x-31-5-inch": {
 "in": true,
 "how": "shopify product",
-"price": 89.0
+"price": 74.0
 },
 "m:www.yolomahjong.com/evergreen-christmas-plaid-mahjong-mat-ship-rolled-up": {
 "in": true,
 "how": "shopify product",
-"price": 64.0
+"price": 49.0
 },
 "m:www.yolomahjong.com/golden-christmas-mahjong-mat": {
 "in": true,
 "how": "shopify product",
-"price": 64.0
+"price": 49.0
 },
 "m:www.yolomahjong.com/golden-hour-ripple-mahjong-mat": {
 "in": true,
 "how": "shopify product",
-"price": 89.0
+"price": 74.0
 },
 "m:www.yolomahjong.com/halloween-mandala-mahjong-mat": {
 "in": true,
 "how": "shopify product",
-"price": 64.0
+"price": 49.0
 },
 "m:www.yolomahjong.com/ivory-scroll-mahjong-mat": {
 "in": true,
 "how": "shopify product",
-"price": 89.0
+"price": 74.0
 },
 "m:www.yolomahjong.com/journey-to-the-west-collection-mat-31-5-shipped-rolled": {
 "in": true,
@@ -8172,27 +9386,27 @@
 "m:www.yolomahjong.com/lavender-scroll-mahjong-mat": {
 "in": true,
 "how": "shopify product",
-"price": 89.0
+"price": 74.0
 },
 "m:www.yolomahjong.com/loop-border-mahjong-mat": {
 "in": true,
 "how": "shopify product",
-"price": 89.0
+"price": 74.0
 },
 "m:www.yolomahjong.com/mahjong-mat-31-5x31-5-ship-folded-2": {
 "in": true,
 "how": "shopify product",
-"price": 89.0
+"price": 74.0
 },
 "m:www.yolomahjong.com/mahjong-mat-31-5x31-5-ship-folded-3": {
 "in": true,
 "how": "shopify product",
-"price": 89.0
+"price": 74.0
 },
 "m:www.yolomahjong.com/mahjong-mat-31-5x31-5-ship-folded-4": {
 "in": true,
 "how": "shopify product",
-"price": 89.0
+"price": 74.0
 },
 "m:www.yolomahjong.com/mahjong-mat-31-5x31-5-ship-rolled-up-2": {
 "in": false,
@@ -8205,27 +9419,27 @@
 "m:www.yolomahjong.com/mahjong-mat-31-5x31-5-ship-rolled-up-blue-hydrangea-mahjong-mat-with-soft-yellow-floral-border": {
 "in": true,
 "how": "shopify product",
-"price": 89.0
+"price": 74.0
 },
 "m:www.yolomahjong.com/mahjong-mat-31-5x31-5-ship-rolled-up-blue-pastel-hydrangea-mahjong-mat-with-watercolor-floral-design": {
 "in": true,
 "how": "shopify product",
-"price": 89.0
+"price": 74.0
 },
 "m:www.yolomahjong.com/mahjong-mat-blue-pool-float-mahjong-mat-summer-pool-party-mahjong-game-mat": {
 "in": true,
 "how": "shopify product",
-"price": 89.0
+"price": 74.0
 },
 "m:www.yolomahjong.com/mahjong-mat-green-dragon-scales-print-31-5-square-non-slip-table-mat": {
 "in": true,
 "how": "shopify product",
-"price": 89.0
+"price": 74.0
 },
 "m:www.yolomahjong.com/mahjong-mat-martini-mahjong-mat-pink-orange": {
 "in": true,
 "how": "shopify product",
-"price": 89.0
+"price": 74.0
 },
 "m:www.yolomahjong.com/mahjong-mat-miami-beach-vibes": {
 "in": false,
@@ -8234,86 +9448,90 @@
 "m:www.yolomahjong.com/mocha-ripple-mahjong-mat": {
 "in": true,
 "how": "shopify product",
-"price": 89.0
+"price": 74.0
 },
 "m:www.yolomahjong.com/modern-abstract-watercolor-mahjong-mat": {
 "in": true,
 "how": "shopify product",
-"price": 89.0
+"price": 74.0
 },
 "m:www.yolomahjong.com/orange-black-abstract-square-mahjong-mat-ship-rolled-up": {
 "in": true,
 "how": "shopify product",
-"price": 89.0
+"price": 79.0
 },
 "m:www.yolomahjong.com/pastel-blue-mahjong-mat-shipped-rolled": {
 "in": true,
 "how": "shopify product",
-"price": 79.0
+"price": 74.0
 },
 "m:www.yolomahjong.com/pastel-chinese-garden-mahjong-mat": {
 "in": true,
-"how": "unknown (product page gone (404) Nov 30)"
+"how": "unknown (http 404)"
 },
 "m:www.yolomahjong.com/pastel-coastal-beach-mahjong-mat": {
 "in": true,
 "how": "shopify product",
-"price": 89.0
+"price": 74.0
 },
 "m:www.yolomahjong.com/pastel-green-mahjong-mat-shipped-rolled": {
 "in": true,
 "how": "shopify product",
-"price": 79.0
+"price": 74.0
 },
 "m:www.yolomahjong.com/pastel-grey-mahjong-mat-shipped-rolled": {
 "in": true,
 "how": "shopify product",
-"price": 79.0
+"price": 74.0
 },
 "m:www.yolomahjong.com/pastel-hydrangea-mahjong-mat": {
 "in": true,
 "how": "shopify product",
-"price": 89.0
+"price": 74.0
 },
 "m:www.yolomahjong.com/pastel-parrot-round-mahjong-mat": {
 "in": true,
 "how": "shopify product",
-"price": 99.0
+"price": 84.0
 },
 "m:www.yolomahjong.com/pastel-parrot-square-mahjong-mat": {
 "in": true,
 "how": "shopify product",
-"price": 89.0
+"price": 74.0
 },
 "m:www.yolomahjong.com/pastel-pink-mahjong-mat-shipped-rolled": {
 "in": true,
 "how": "shopify product",
-"price": 79.0
+"price": 74.0
 },
 "m:www.yolomahjong.com/pastel-rainbow-round-mahjong-mat": {
 "in": true,
+"how": "unknown (http 404)"
+},
+"m:www.yolomahjong.com/peacock-round-mahjong-mat-ship-folded": {
+"in": true,
 "how": "shopify product",
-"price": 99.0
+"price": 84.0
 },
 "m:www.yolomahjong.com/pink-black-polka-dot-square-mahjong-mat-ship-rolled-up": {
 "in": true,
 "how": "shopify product",
-"price": 89.0
+"price": 79.0
 },
 "m:www.yolomahjong.com/pink-hydrangea-mahjong-mat": {
 "in": true,
 "how": "shopify product",
-"price": 89.0
+"price": 74.0
 },
 "m:www.yolomahjong.com/pink-tropical-mahjong-mat": {
 "in": true,
 "how": "shopify product",
-"price": 89.0
+"price": 74.0
 },
 "m:www.yolomahjong.com/plum-scallop-mahjong-mat": {
 "in": true,
 "how": "shopify product",
-"price": 64.0
+"price": 49.0
 },
 "m:www.yolomahjong.com/pre-order-neoprene-heritage-christmas-tartan-mahjong-mat-ship-rolled-up": {
 "in": true,
@@ -8328,73 +9546,77 @@
 "m:www.yolomahjong.com/rainbow-retro-pop-art-square-mahjong-mat-ship-rolled-up": {
 "in": true,
 "how": "shopify product",
-"price": 89.0
+"price": 79.0
 },
 "m:www.yolomahjong.com/sage-pink-watercolor-mahjong-mat": {
 "in": true,
 "how": "shopify product",
-"price": 89.0
+"price": 74.0
 },
 "m:www.yolomahjong.com/sage-ripple-mahjong-mat": {
 "in": true,
 "how": "shopify product",
-"price": 89.0
+"price": 74.0
 },
 "m:www.yolomahjong.com/scalloped-blue-green-mahjong-mat": {
 "in": true,
 "how": "shopify product",
-"price": 89.0
+"price": 74.0
 },
 "m:www.yolomahjong.com/scalloped-pink-purple-mahjong-mat": {
 "in": true,
 "how": "shopify product",
-"price": 89.0
+"price": 74.0
 },
 "m:www.yolomahjong.com/scandinavian-green-leaf-mahjong-mat": {
 "in": true,
 "how": "shopify product",
-"price": 89.0
+"price": 74.0
 },
 "m:www.yolomahjong.com/serene-pastel-turtles-mahjong-mat": {
 "in": true,
 "how": "shopify product",
-"price": 89.0
+"price": 74.0
 },
 "m:www.yolomahjong.com/terracotta-diamond-mahjong-mat": {
 "in": true,
 "how": "shopify product",
-"price": 89.0
+"price": 74.0
 },
 "m:www.yolomahjong.com/tropical-palm-beach-mahjong-mat": {
 "in": true,
 "how": "shopify product",
-"price": 89.0
+"price": 74.0
 },
 "m:www.yolomahjong.com/whale-shark-coastal-mahjong-mat": {
 "in": true,
 "how": "shopify product",
-"price": 89.0
+"price": 74.0
 },
 "m:yolo:pink-tiger": {
 "in": true,
 "how": "shopify product",
-"price": 89.0
+"price": 74.0
 },
 "m:yolomahjong.com/coastal-blue-ripple-mahjong-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 74.0
 },
 "m:yolomahjong.com/ivory-crocodile-print-mahjong-mat-shipped-rolled-up": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 79.0
 },
 "m:yolomahjong.com/mahjong-mat-preppy-pink-floral-mahjong-mat-watercolor-peony-hydrangea-game-mat": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 74.0
 },
 "m:yolomahjong.com/sage-green-crocodile-print-mahjong-mat-shipped-rolled-up": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 79.0
 },
 "r:bb:Almond": {
 "in": true,
@@ -8861,15 +10083,20 @@
 "how": "shopify variant",
 "price": 135.0
 },
+"r:birdbamtiles.com/pink-acrylic-scalloped-racks-pushers-set-of-4": {
+"in": true,
+"how": "shopify product",
+"price": 160.0
+},
 "r:mahjmood.com/baby-blue-wooden-racks-with-scalloped-pushers": {
 "in": true,
 "how": "shopify product",
-"price": 95.0
+"price": 99.0
 },
 "r:mahjmood.com/chocolate-brown-wooden-racks-with-scalloped-pushers": {
 "in": false,
 "how": "shopify product",
-"price": 95.0
+"price": 99.0
 },
 "r:mahjmood.com/copy-scalloped-clear-acrylic-rack-and-pusher-set-of-4": {
 "in": true,
@@ -8892,9 +10119,9 @@
 "price": 130.0
 },
 "r:mahjmood.com/moss-green-wooden-racks-with-scalloped-pushers": {
-"in": false,
+"in": true,
 "how": "shopify product",
-"price": 95.0
+"price": 99.0
 },
 "r:mahjmood.com/navy-blue-acrylic-rack-and-pusher-set-of-4": {
 "in": false,
@@ -8928,7 +10155,7 @@
 "r:mahjmood.com/white-wooden-racks-with-scalloped-pushers": {
 "in": true,
 "how": "shopify product",
-"price": 95.0
+"price": 99.0
 },
 "r:mahjongregister.com/set-of-4-luxury-pearlized-acrylic-mahjong-racks-20-scalloped-edge-design-copy?v=53555876069688": {
 "in": false,
@@ -8993,7 +10220,7 @@
 "r:mahjongregister.com/signature-collection-acrylic-mahjong-racks-set-of-4-20-luxury-tile-holders?v=53017141248312": {
 "in": true,
 "how": "shopify variant",
-"price": 149.0
+"price": 145.0
 },
 "r:mahjongregister.com/signature-collection-acrylic-mahjong-racks-set-of-4-20-luxury-tile-holders?v=53017141281080": {
 "in": true,
@@ -9022,15 +10249,18 @@
 },
 "r:missmahjong.com/bombshell-pink-scalloped-acrylic-racks": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 150.0
 },
 "r:missmahjong.com/butter-yellow-scalloped-acrylic-racks": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 150.0
 },
 "r:missmahjong.com/chartreuse-scalloped-acrylic-racks": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 150.0
 },
 "r:missmahjong.com/cornflower-blue-scalloped-acrylic-racks": {
 "in": true,
@@ -9048,7 +10278,7 @@
 "price": 150.0
 },
 "r:missmahjong.com/iridescent-opal-scalloped-acrylic-racks": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 150.0
 },
@@ -9069,11 +10299,13 @@
 },
 "r:missmahjong.com/peony-scalloped-acrylic-racks": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 150.0
 },
 "r:missmahjong.com/pistachio-scalloped-acrylic-racks": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 150.0
 },
 "r:missmahjong.com/scalloped-acrylic-racks": {
 "in": true,
@@ -9116,7 +10348,7 @@
 "price": 150.0
 },
 "r:myfairmahjong.com/acrylic-mahjong-racks?v=52896920207671": {
-"in": true,
+"in": false,
 "how": "shopify variant",
 "price": 150.0
 },
@@ -9141,7 +10373,7 @@
 "price": 125.0
 },
 "r:myfairmahjong.com/wooden-painted-mahjong-racks-20-set-of-4-blue-and-pink-sets-magnetic-attached-pusher?v=51249730847031": {
-"in": false,
+"in": true,
 "how": "shopify variant",
 "price": 125.0
 },
@@ -9301,7 +10533,7 @@
 "price": 195.0
 },
 "r:shop.andersruff.com/jade-acrylic-mahjong-rack-set-straight-pushers": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 205.0
 },
@@ -9349,6 +10581,41 @@
 "in": true,
 "how": "shopify product",
 "price": 169.0
+},
+"r:sweetjojomahjong.com/18in-dark-brown-wooden-mahjong-racks-with-pushers-travel-bag-set-of-4": {
+"in": false,
+"how": "shopify product",
+"price": 74.99
+},
+"r:sweetjojomahjong.com/18in-white-wooden-mahjong-racks-with-pushers-travel-bag-set-of-4": {
+"in": true,
+"how": "shopify product",
+"price": 74.99
+},
+"r:sweetjojomahjong.com/20in-black-wooden-mahjong-racks-with-pushers-travel-bag-set-of-4": {
+"in": true,
+"how": "shopify product",
+"price": 79.99
+},
+"r:sweetjojomahjong.com/20in-dark-brown-wooden-mahjong-racks-with-pushers-travel-bag-set-of-4": {
+"in": true,
+"how": "shopify product",
+"price": 79.99
+},
+"r:sweetjojomahjong.com/20in-light-brown-wooden-mahjong-racks-with-pushers-travel-bag-set-of-4": {
+"in": true,
+"how": "shopify product",
+"price": 79.99
+},
+"r:sweetjojomahjong.com/20in-white-wooden-mahjong-racks-with-pushers-travel-bag-set-of-4": {
+"in": true,
+"how": "shopify product",
+"price": 79.99
+},
+"r:sweetjojomahjong.com/cherry-stain-wooden-mahjong-racks-with-pushers-20in-travel-bag-set-of-4": {
+"in": true,
+"how": "shopify product",
+"price": 79.99
 },
 "r:talamahj.com/horizon-rack": {
 "in": true,
@@ -9494,7 +10761,7 @@
 "price": 50.0
 },
 "r:www.bambirdboutique.com/wooden-mahjong-rack-pusher-set": {
-"in": true,
+"in": false,
 "how": "shopify variant",
 "price": 90.0
 },
@@ -9603,7 +10870,7 @@
 "price": 250.0
 },
 "r:www.bespokemahjong.com/the-ultimate-rack-hottie-pink": {
-"in": false,
+"in": true,
 "how": "shopify product",
 "price": 250.0
 },
@@ -9679,7 +10946,7 @@
 "price": 88.0
 },
 "r:www.middleandmainmahjong.com/clear-acrylic-mahjong-rack-and-pusher-set-of-4": {
-"in": false,
+"in": true,
 "how": "shopify product",
 "price": 86.0
 },
@@ -9705,8 +10972,7 @@
 },
 "r:www.ohmymahjong.com/agate-rack-and-pusher-set": {
 "in": true,
-"how": "shopify product",
-"price": 110.0
+"how": "unknown (http 404)"
 },
 "r:www.ohmymahjong.com/blond-tortoise-rack-and-pusher-set": {
 "in": true,
@@ -9725,8 +10991,7 @@
 },
 "r:www.ohmymahjong.com/carrara-rack-pusher-set": {
 "in": true,
-"how": "shopify product",
-"price": 110.0
+"how": "unknown (http 404)"
 },
 "r:www.ohmymahjong.com/clear-acrylic-rack-and-pusher-set": {
 "in": true,
@@ -9879,7 +11144,7 @@
 "price": 180.6
 },
 "t:amahjline.com/coastal-set-green": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 258.0
 },
@@ -9947,6 +11212,21 @@
 "how": "shopify product",
 "price": 375.0
 },
+"t:birdbamtiles.com/sweet-carolina-mahjong-set": {
+"in": true,
+"how": "shopify product",
+"price": 400.0
+},
+"t:birdbamtiles.com/the-grand-millennial-collection-mahjong-tile-set": {
+"in": true,
+"how": "shopify product",
+"price": 450.0
+},
+"t:birdbamtiles.com/the-heritage-collection-mahjong-tile-set": {
+"in": true,
+"how": "shopify product",
+"price": 450.0
+},
 "t:charlestonmahjongclub.com/the-country-club-edition": {
 "in": true,
 "how": "unknown (not a Shopify product link)"
@@ -9976,7 +11256,7 @@
 "price": 450.0
 },
 "t:hol:nivalee-blue": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 299.0
 },
@@ -10001,16 +11281,24 @@
 "price": 299.0
 },
 "t:hol:tinselle-ruby": {
+"in": false,
+"how": "shopify product",
+"price": 299.0
+},
+"t:lemondropmahjongco.com/ohh-la-la-tiles": {
 "in": true,
-"how": "preorder (store says unavailable, link says arriving / pre-order)"
+"how": "shopify product",
+"price": 350.0
 },
 "t:mahjmood.com/90s-tile-set?v=58077240328495": {
-"in": true,
-"how": "preorder (store says unavailable, link says arriving / pre-order)"
+"in": false,
+"how": "shopify variant",
+"price": 390.0
 },
 "t:mahjmood.com/90s-tile-set?v=58077240361263": {
-"in": true,
-"how": "preorder (store says unavailable, link says arriving / pre-order)"
+"in": false,
+"how": "shopify variant",
+"price": 390.0
 },
 "t:mahjmood.com/ballerina-pink-tiles": {
 "in": false,
@@ -10099,7 +11387,7 @@
 "t:mahjongstudios.com/amber-jade-mahjong-tiles": {
 "in": true,
 "how": "shopify product",
-"price": 315.0
+"price": 395.0
 },
 "t:mahjongstudios.com/black-mahjong-tiles-neon-shadow": {
 "in": true,
@@ -10113,8 +11401,7 @@
 },
 "t:mahjongstudios.com/christmas-kiss-american-mahjong-tile-set-160-tiles-red-bundle": {
 "in": true,
-"how": "shopify product",
-"price": 175.0
+"how": "unknown (http 404)"
 },
 "t:mahjongstudios.com/essential-mahjong-tiles": {
 "in": true,
@@ -10199,7 +11486,7 @@
 "t:mahjongstudios.com/mahjong-studios-tiles-only": {
 "in": true,
 "how": "shopify product",
-"price": 59.0
+"price": 175.0
 },
 "t:mahjongstudios.com/mahjong-tiles-blue-edition-american-mahjong-tile-set-166-tiles-2-color-blue": {
 "in": true,
@@ -10242,12 +11529,12 @@
 "price": 495.0
 },
 "t:mahjpit.co/merry-merry-holiday-tiles-limited-edition": {
-"in": false,
+"in": true,
 "how": "shopify product",
 "price": 465.0
 },
 "t:mahjpit.co/the-commuter-skinny-tiles-only": {
-"in": false,
+"in": true,
 "how": "shopify product",
 "price": 285.0
 },
@@ -10263,7 +11550,8 @@
 },
 "t:mahjpit.co/the-raven-tiles-large": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 395.0
 },
 "t:mahjsquadshop.com/blue-chinoiserie-mahjong-tiles-cornflower-blue-and-white-mahjongg-set-blue-mahj-tiles-american-mahjong-tiles-1": {
 "in": true,
@@ -10286,27 +11574,33 @@
 },
 "t:maisonmahj.com/apres-mahj-tile-set": {
 "in": false,
-"how": "shopify product"
+"how": "shopify product",
+"price": 595.0
 },
 "t:maisonmahj.com/empire-state-of-mahj-tile-set": {
 "in": false,
-"how": "shopify product"
+"how": "shopify product",
+"price": 595.0
 },
 "t:maisonmahj.com/house-line-no-1-tile-set": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 595.0
 },
 "t:maisonmahj.com/keep-calm-and-mahj-on": {
 "in": false,
-"how": "shopify product"
+"how": "shopify product",
+"price": 595.0
 },
 "t:maisonmahj.com/la-vie-en-mahj-the-complete-paris-mahjong-tile-set": {
 "in": false,
-"how": "shopify product"
+"how": "shopify product",
+"price": 595.0
 },
 "t:maisonmahj.com/the-baja-mahj-tile-set": {
 "in": false,
-"how": "shopify product"
+"how": "shopify product",
+"price": 595.0
 },
 "t:missmahjong.com/classic-jade-numbered-flower-tiles": {
 "in": false,
@@ -10353,7 +11647,8 @@
 },
 "t:missmahjong.com/miss-darling-mahjong-tile-set-lilac": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 425.0
 },
 "t:missmahjong.com/miss-out-of-office-mahjong-tile-set": {
 "in": true,
@@ -10428,7 +11723,7 @@
 "t:myfairmahjong.com/park-series": {
 "in": true,
 "how": "shopify product",
-"price": 310.0
+"price": 350.0
 },
 "t:myfairmahjong.com/scandinavian": {
 "in": true,
@@ -10462,19 +11757,23 @@
 },
 "t:nolijune.com/best-in-show-mahjong-tiles-pink": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 375.0
 },
 "t:nolijune.com/holiday-soiree-mahjong-tiles": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 385.0
 },
 "t:nolijune.com/the-chinoiserie-set-mahjong-tiles-breezy-blue": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 399.0
 },
 "t:nolijune.com/the-chinoiserie-set-mahjong-tiles-polished-pink": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 399.0
 },
 "t:peacelovemahjong.com/mod-chartreuse-mahjong-tiles-tile-pouch": {
 "in": true,
@@ -10582,17 +11881,30 @@
 "how": "shopify product",
 "price": 450.0
 },
+"t:shop.andersruff.com/something-blue-mahjong-tile-set": {
+"in": true,
+"how": "shopify product",
+"price": 475.0
+},
+"t:shop.brewtifully.com/4layer-american-mahjong-tiles-set-swirl-green-and-pink": {
+"in": true,
+"how": "shopify product",
+"price": 350.0
+},
 "t:sundaymahjong.com/december-1994-tile-set-preorder-est-nov-27": {
-"in": false,
-"how": "shopify product"
+"in": true,
+"how": "shopify product",
+"price": 549.0
 },
 "t:sundaymahjong.com/hummingbird-tile-set-1": {
 "in": false,
-"how": "shopify product"
+"how": "shopify product",
+"price": 525.0
 },
 "t:sundaymahjong.com/nature-walk-tile-set-preorder-est-oct-26": {
 "in": false,
-"how": "shopify product"
+"how": "shopify product",
+"price": 495.0
 },
 "t:sundaymahjong.com/plum-panda-tile-set-1": {
 "in": false,
@@ -10608,6 +11920,156 @@
 "in": false,
 "how": "shopify product",
 "price": 475.0
+},
+"t:sweetjojomahjong.com/american-mahjong-tile-set-160pc-blue": {
+"in": true,
+"how": "shopify product",
+"price": 159.99
+},
+"t:sweetjojomahjong.com/american-mahjong-tile-set-160pc-green": {
+"in": true,
+"how": "shopify product",
+"price": 159.99
+},
+"t:sweetjojomahjong.com/american-mahjong-tile-set-160pc-pink": {
+"in": true,
+"how": "shopify product",
+"price": 179.99
+},
+"t:sweetjojomahjong.com/blue-art-deco-collection-american-mahjong-tile-set-160pc": {
+"in": true,
+"how": "shopify product",
+"price": 249.99
+},
+"t:sweetjojomahjong.com/blue-coastal-paradise-collection-american-mahjong-tile-set-160pc": {
+"in": true,
+"how": "shopify product",
+"price": 249.99
+},
+"t:sweetjojomahjong.com/blue-mjti-community-collection-american-mahjong-tile-set-160pc": {
+"in": true,
+"how": "shopify product",
+"price": 249.99
+},
+"t:sweetjojomahjong.com/blue-monkey-collection-melamine-american-mahjong-tile-set-160pc": {
+"in": true,
+"how": "shopify product",
+"price": 149.99
+},
+"t:sweetjojomahjong.com/celestial-pearl-collection-american-mahjong-tile-set-160pc": {
+"in": true,
+"how": "shopify product",
+"price": 299.99
+},
+"t:sweetjojomahjong.com/golden-pearl-collection-american-mahjong-tile-set-160pc": {
+"in": true,
+"how": "shopify product",
+"price": 299.99
+},
+"t:sweetjojomahjong.com/green-classic-collection-american-mahjong-tile-set-160pc": {
+"in": true,
+"how": "shopify product",
+"price": 249.99
+},
+"t:sweetjojomahjong.com/holiday-red-christmas-collection-american-mahjong-tile-set-160pc": {
+"in": true,
+"how": "shopify product",
+"price": 249.99
+},
+"t:sweetjojomahjong.com/judaica-pearl-collection-american-mahjong-tile-set-160pc": {
+"in": true,
+"how": "shopify product",
+"price": 269.99
+},
+"t:sweetjojomahjong.com/mahj-italiansummer-bu-american-mahjong-tile-set": {
+"in": true,
+"how": "shopify product",
+"price": 229.99
+},
+"t:sweetjojomahjong.com/mahj-italiansummer-yw-american-mahjong-tile-set": {
+"in": true,
+"how": "shopify product",
+"price": 229.99
+},
+"t:sweetjojomahjong.com/mahjmel-abstract-bu-american-mahjong-tile-set-melamine": {
+"in": true,
+"how": "shopify product",
+"price": 149.99
+},
+"t:sweetjojomahjong.com/mahjmel-seaside-bu-american-mahjong-tile-set-melamine": {
+"in": true,
+"how": "shopify product",
+"price": 149.99
+},
+"t:sweetjojomahjong.com/mint-green-jester-collection-american-mahjong-tile-set-160pc": {
+"in": true,
+"how": "shopify product",
+"price": 179.99
+},
+"t:sweetjojomahjong.com/mint-green-royal-palm-collection-american-mahjong-tile-set-160pc": {
+"in": true,
+"how": "shopify product",
+"price": 219.99
+},
+"t:sweetjojomahjong.com/navy-blue-folk-collection-american-mahjong-tile-set-160pc": {
+"in": true,
+"how": "shopify product",
+"price": 249.99
+},
+"t:sweetjojomahjong.com/orange-folk-collection-american-mahjong-tile-set-160pc": {
+"in": true,
+"how": "shopify product",
+"price": 249.99
+},
+"t:sweetjojomahjong.com/pink-mjti-community-collection-american-mahjong-tile-set-160pc": {
+"in": true,
+"how": "shopify product",
+"price": 249.99
+},
+"t:sweetjojomahjong.com/pink-pagoda-collection-american-mahjong-tile-set-160pc-1": {
+"in": true,
+"how": "shopify product",
+"price": 219.99
+},
+"t:sweetjojomahjong.com/pink-shabby-chic-collection-american-mahjong-tile-set-160pc": {
+"in": true,
+"how": "shopify product",
+"price": 219.99
+},
+"t:sweetjojomahjong.com/pink-western-collection-american-mahjong-tile-set-160pc": {
+"in": true,
+"how": "shopify product",
+"price": 209.99
+},
+"t:sweetjojomahjong.com/purple-classic-collection-american-mahjong-tile-set-160pc": {
+"in": true,
+"how": "shopify product",
+"price": 249.99
+},
+"t:sweetjojomahjong.com/purple-secret-garden-collection-american-mahjong-tile-set-160pc": {
+"in": true,
+"how": "shopify product",
+"price": 209.99
+},
+"t:sweetjojomahjong.com/red-antique-collection-american-mahjong-tile-set-160pc": {
+"in": true,
+"how": "shopify product",
+"price": 249.99
+},
+"t:sweetjojomahjong.com/sage-green-vintage-paradise-collection-american-mahjong-tile-set-160pc": {
+"in": true,
+"how": "shopify product",
+"price": 219.99
+},
+"t:sweetjojomahjong.com/sage-green-woodland-collection-american-mahjong-tile-set-160pc": {
+"in": true,
+"how": "shopify product",
+"price": 219.99
+},
+"t:sweetjojomahjong.com/sky-blue-coastal-paradise-collection-american-mahjong-tile-set-160pc": {
+"in": true,
+"how": "shopify product",
+"price": 219.99
 },
 "t:talamahj.com/tradewind-mahjong-tiles-aqua": {
 "in": true,
@@ -10655,7 +12117,7 @@
 "price": 425.0
 },
 "t:theroyalmahjongsociety.com/newport-mahjong-tile-set": {
-"in": false,
+"in": true,
 "how": "shopify product",
 "price": 425.0
 },
@@ -10711,23 +12173,27 @@
 },
 "t:www.averillmahjong.com/charleston-garden-no-8": {
 "in": false,
-"how": "shopify product"
+"how": "shopify product",
+"price": 159.99
 },
 "t:www.averillmahjong.com/charleston-garden-no-8-four-layer-edition": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 189.99
 },
 "t:www.averillmahjong.com/monets-garden": {
 "in": false,
-"how": "shopify product"
+"how": "shopify product",
+"price": 159.99
 },
 "t:www.averillmahjong.com/monets-garden-pearl-christmas-gift-edition": {
 "in": true,
-"how": "unknown (product page gone (404) Nov 30)"
+"how": "unknown (http 404)"
 },
 "t:www.averillmahjong.com/monets-garden-pearl-edition": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 189.99
 },
 "t:www.bambirdboutique.com/boots-bubbles-mahjong-tile-set": {
 "in": true,
@@ -10805,7 +12271,7 @@
 "price": 315.0
 },
 "t:www.bambirdboutique.com/tiles-box-die?v=47188580139317": {
-"in": true,
+"in": false,
 "how": "shopify variant",
 "price": 315.0
 },
@@ -10886,7 +12352,8 @@
 },
 "t:www.bespokemahjong.com/bespoke-mahjong-x-gray-malin-beach-club-xl-mega-tiles-cabana-blue": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 525.0
 },
 "t:www.bespokemahjong.com/bespoke-x-corey-paige-color-crush-set-pearl": {
 "in": false,
@@ -10906,22 +12373,22 @@
 "t:www.bespokemahjong.com/bespoke-x-grateful-dead-mahjong-tiles-rose-pink": {
 "in": true,
 "how": "shopify product",
-"price": 580.0
+"price": 395.0
 },
 "t:www.bespokemahjong.com/bespoke-x-grateful-dead-mahjong-tiles-stealie-blue": {
 "in": true,
 "how": "shopify product",
-"price": 580.0
+"price": 395.0
 },
 "t:www.bespokemahjong.com/bespoke-x-grateful-dead-mahjong-tiles-sunshine-daydream": {
 "in": true,
 "how": "shopify product",
-"price": 580.0
+"price": 395.0
 },
 "t:www.bespokemahjong.com/bespoke-x-grateful-dead-xl-mega-tiles-stealie-light-blue": {
 "in": true,
 "how": "shopify product",
-"price": 615.0
+"price": 395.0
 },
 "t:www.bespokemahjong.com/bespoke-x-gray-malin-getaway-dogs-mahjong-tiles-aspen-blue": {
 "in": true,
@@ -10939,7 +12406,7 @@
 "price": 545.0
 },
 "t:www.bespokemahjong.com/bespoke-x-gray-malin-getaway-dogs-xl-mega-tiles-bright-white": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 565.0
 },
@@ -10951,7 +12418,7 @@
 "t:www.bespokemahjong.com/coming-this-november-mahjong-its-a-vibe-glitter-glow-green": {
 "in": true,
 "how": "shopify product",
-"price": 495
+"price": 375.0
 },
 "t:www.bespokemahjong.com/gardenglowtiles": {
 "in": false,
@@ -10965,7 +12432,8 @@
 },
 "t:www.bespokemahjong.com/gray-malin-beach-club-set-oceanblue": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 545.0
 },
 "t:www.bespokemahjong.com/lucky-charms-marshmallow": {
 "in": false,
@@ -10974,25 +12442,27 @@
 },
 "t:www.bespokemahjong.com/lucky-charms-mega-tiles-mint-green-copy": {
 "in": false,
-"how": "shopify product"
+"how": "shopify product",
+"price": 525.0
 },
 "t:www.bespokemahjong.com/mega-springtime-safari-bright-white": {
 "in": false,
-"how": "shopify product"
+"how": "shopify product",
+"price": 525.0
 },
 "t:www.bespokemahjong.com/pearlcream": {
 "in": false,
-"how": "shopify product",
-"price": 495.0
+"how": "kept earlier sold-out flag (http 404)"
 },
 "t:www.bespokemahjong.com/pop-diva": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 450.0
 },
 "t:www.bespokemahjong.com/pop-divas-mega-tiles-baddie-black-copy": {
-"in": true,
-"how": "shopify product"
+"in": false,
+"how": "shopify product",
+"price": 525.0
 },
 "t:www.bespokemahjong.com/popdivacottoncandy": {
 "in": true,
@@ -11001,7 +12471,8 @@
 },
 "t:www.bespokemahjong.com/springtime-safari-wild-pink-pearl": {
 "in": false,
-"how": "shopify product"
+"how": "shopify product",
+"price": 495.0
 },
 "t:www.bespokemahjong.com/springtimesafaripetalpink": {
 "in": false,
@@ -11015,12 +12486,13 @@
 },
 "t:www.bespokemahjong.com/springtimesafariwildpink": {
 "in": false,
-"how": "shopify product"
+"how": "shopify product",
+"price": 450.0
 },
 "t:www.bespokemahjong.com/sunshineglow": {
 "in": true,
 "how": "shopify product",
-"price": 495
+"price": 495.0
 },
 "t:www.bespokemahjong.com/the-chalet-frostypearlwhite": {
 "in": true,
@@ -11028,12 +12500,14 @@
 "price": 485.0
 },
 "t:www.bespokemahjong.com/xl-mega-pop-divas-hottie-pink": {
-"in": true,
-"how": "shopify product"
+"in": false,
+"how": "shopify product",
+"price": 525.0
 },
 "t:www.bespokemahjong.com/xl-mega-springtime-safari-petal-pink": {
 "in": false,
-"how": "shopify product"
+"how": "shopify product",
+"price": 525.0
 },
 "t:www.bespokemahjong.com/yearofhorsesaddlepink": {
 "in": true,
@@ -11058,7 +12532,7 @@
 "how": "unknown (not a Shopify product link)"
 },
 "t:www.hiphipmahjong.com/birthday-mahjong-tiles": {
-"in": false,
+"in": true,
 "how": "shopify product",
 "price": 375.0
 },
@@ -11073,7 +12547,7 @@
 "price": 425.0
 },
 "t:www.hiphipmahjong.com/i-love-mahj-tiles": {
-"in": false,
+"in": true,
 "how": "shopify product",
 "price": 400.0
 },
@@ -11117,6 +12591,11 @@
 "how": "shopify product",
 "price": 375.0
 },
+"t:www.letsmahj-on.com/lets-be-merry": {
+"in": true,
+"how": "shopify product",
+"price": 385.0
+},
 "t:www.letsmahj-on.com/lets-cocktail-tile-set": {
 "in": false,
 "how": "shopify product",
@@ -11144,19 +12623,23 @@
 },
 "t:www.letsmahj-on.com/lets-get-wild": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 249.0
 },
 "t:www.letsmahj-on.com/lets-golf-celedon-mist": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 385.0
 },
 "t:www.letsmahj-on.com/lets-golf-celedon-mist-copy": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 385.0
 },
 "t:www.letsmahj-on.com/lets-stir-things-up": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 385.0
 },
 "t:www.letsmahj-on.com/lets-wander-tile-set": {
 "in": true,
@@ -11203,7 +12686,8 @@
 },
 "t:www.middleandmainmahjong.com/clearwater-dockside-tiles-a-southern-lake-inspired-mahjong-set": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 250.0
 },
 "t:www.middleandmainmahjong.com/palmetto-tiles-a-south-carolina-inspired-mahjong-set": {
 "in": true,
@@ -11217,7 +12701,8 @@
 },
 "t:www.middleandmainmahjong.com/summit-sea-tiles-a-north-carolina-inspired-mahjong-set": {
 "in": true,
-"how": "shopify product"
+"how": "shopify product",
+"price": 325.0
 },
 "t:www.middleandmainmahjong.com/sunshine-tiles-a-florida-inspired-mahjong-set": {
 "in": true,
@@ -11275,12 +12760,11 @@
 },
 "t:www.ohmymahjong.com/jasmine-tile-set": {
 "in": false,
-"how": "shopify product",
-"price": 400.0
+"how": "kept earlier sold-out flag (http 404)"
 },
 "t:www.ohmymahjong.com/jubilee-mahjong-tiles": {
 "in": true,
-"how": "shopify product"
+"how": "unknown (http 404)"
 },
 "t:www.ohmymahjong.com/juniper-mahjong-tiles": {
 "in": true,
@@ -11298,7 +12782,7 @@
 "price": 400.0
 },
 "t:www.ohmymahjong.com/luminaire-tiles": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 400.0
 },
@@ -11329,13 +12813,11 @@
 },
 "t:www.ohmymahjong.com/pearlescent-tile-set": {
 "in": false,
-"how": "shopify product",
-"price": 475.0
+"how": "kept earlier sold-out flag (http 404)"
 },
 "t:www.ohmymahjong.com/pippa-mahjong-tiles": {
 "in": true,
-"how": "shopify product",
-"price": 400.0
+"how": "unknown (http 404)"
 },
 "t:www.ohmymahjong.com/poppy-debutant-tile-set": {
 "in": true,
@@ -11349,8 +12831,7 @@
 },
 "t:www.ohmymahjong.com/seabreeze-mahjong-tiles": {
 "in": true,
-"how": "shopify product",
-"price": 400.0
+"how": "unknown (http 404)"
 },
 "t:www.ohmymahjong.com/sierra-tile-set": {
 "in": true,
@@ -11393,8 +12874,9 @@
 "price": 229.0
 },
 "t:www.viroramahjong.com/christmas-collection-ii-nivalee": {
-"in": true,
-"how": "preorder (store says unavailable, link says arriving / pre-order)"
+"in": false,
+"how": "shopify product",
+"price": 299.0
 },
 "t:www.viroramahjong.com/elanisse": {
 "in": false,
@@ -11402,7 +12884,7 @@
 "price": 209.0
 },
 "t:www.viroramahjong.com/florea": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 229.0
 },
@@ -11486,7 +12968,7 @@
 "price": 192.99
 },
 "t:www.ymimports.com/fx-am018-a": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 149.99
 },
@@ -11508,7 +12990,7 @@
 "t:www.ymimports.com/fx-am022-a": {
 "in": true,
 "how": "shopify product",
-"price": 168.99
+"price": 160.99
 },
 "t:www.ymimports.com/fx-am024-a": {
 "in": true,
@@ -11541,14 +13023,14 @@
 "price": 180.0
 },
 "t:www.ymimports.com/tc-af009-a": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 248.99
 },
 "t:www.ymimports.com/tc-af010-a": {
 "in": true,
 "how": "shopify product",
-"price": 219.99
+"price": 209.99
 },
 "t:www.ymimports.com/tc-at001-a": {
 "in": false,
@@ -11598,7 +13080,7 @@
 "t:www.ymimports.com/us-af035-a": {
 "in": true,
 "how": "shopify product",
-"price": 219.99
+"price": 208.99
 },
 "t:www.ymimports.com/us-am001-h": {
 "in": false,
@@ -11606,7 +13088,7 @@
 "price": 186.99
 },
 "t:www.ymimports.com/us-am008-a": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 196.99
 },
@@ -11670,835 +13152,65 @@
 "how": "shopify product",
 "price": 438.0
 },
-"m:www.mahjongbysi.com/peony-please-mahjong-mat": {
+"m:www.letsmahj-on.com/wild-cheetah-mahjong-mat": {
 "in": true,
-"how": "product page .js read Nov 30 (config/fym-adds-nov30-v1245.json)",
-"price": 90.0
-},
-"m:www.mahjongbysi.com/apricot-hour-mahjong-mat": {
-"in": true,
-"how": "product page .js read Nov 30 (config/fym-adds-nov30-v1245.json)",
-"price": 90.0
-},
-"m:www.mahjongbysi.com/cecily-mahjong-mat": {
-"in": true,
-"how": "product page .js read Nov 30 (config/fym-adds-nov30-v1245.json)",
-"price": 90.0
-},
-"m:www.mahjongbysi.com/blushing-pines-mahjong-mat": {
-"in": true,
-"how": "product page .js read Nov 30 (config/fym-adds-nov30-v1245.json)",
-"price": 90.0
-},
-"m:www.mahjongbysi.com/peony-salon-estate-mahjong-mat": {
-"in": true,
-"how": "product page .js read Nov 30 (config/fym-adds-nov30-v1245.json)",
-"price": 90.0
-},
-"m:www.mahjongbysi.com/merry-menagerie-mahjong-mat": {
-"in": true,
-"how": "product page .js read Nov 30 (config/fym-adds-nov30-v1245.json)",
-"price": 110.0
-},
-"m:www.mahjongbysi.com/merry-dragons-mahjong-mat": {
-"in": true,
-"how": "product page .js read Nov 30 (config/fym-adds-nov30-v1245.json)",
-"price": 110.0
-},
-"m:www.mahjongbysi.com/merry-by-design-mahjong-mat": {
-"in": true,
-"how": "product page .js read Nov 30 (config/fym-adds-nov30-v1245.json)",
-"price": 110.0
-},
-"m:www.mahjongbysi.com/wildly-merry-mahjong-mat": {
-"in": true,
-"how": "product page .js read Nov 30 (config/fym-adds-nov30-v1245.json)",
-"price": 110.0
-},
-"m:www.mahjongbysi.com/merry-and-bright-mahjong-mat": {
-"in": true,
-"how": "product page .js read Nov 30 (config/fym-adds-nov30-v1245.json)",
-"price": 110.0
-},
-"m:letsbebesties.com/mahj-in-motion-designs-by-kate-artist-mahjong-mat": {
-"in": true,
-"how": "product page .js read Nov 30 (config/fym-adds-nov30-v1245.json)",
-"price": 110.0
-},
-"m:letsbebesties.com/blooming-fabulous-mahjong-mat": {
-"in": true,
-"how": "product page .js read Nov 30 (config/fym-adds-nov30-v1245.json)",
+"how": "store read from the shell Dec 6 (config/fym-adds-dec06-v12513.json)",
 "price": 60.0
 },
-"m:letsbebesties.com/silly-goose-society-designs-by-kate-artist-mahjong-mat": {
+"m:www.letsmahj-on.com/lets-get-wild-wild-safari-mahjong-mat": {
 "in": true,
-"how": "product page .js read Nov 30 (config/fym-adds-nov30-v1245.json)",
-"price": 110.0
+"how": "store read from the shell Dec 6 (config/fym-adds-dec06-v12513.json)",
+"price": 60.0
 },
-"m:letsbebesties.com/mahj-a-go-go-designs-by-kate-artist-mahjong-mat": {
+"m:www.letsmahj-on.com/lets-get-wild-safari-border-mahjong-mat": {
 "in": true,
-"how": "product page .js read Nov 30 (config/fym-adds-nov30-v1245.json)",
-"price": 110.0
+"how": "store read from the shell Dec 6 (config/fym-adds-dec06-v12513.json)",
+"price": 60.0
 },
-"m:letsbebesties.com/the-mahjong-social-club-designs-by-kate-artist-mahjong-mat": {
+"m:www.letsmahj-on.com/lets-get-wild-zebra-mahjong-mat": {
 "in": true,
-"how": "product page .js read Nov 30 (config/fym-adds-nov30-v1245.json)",
-"price": 110.0
+"how": "store read from the shell Dec 6 (config/fym-adds-dec06-v12513.json)",
+"price": 60.0
 },
-"m:letsbebesties.com/porcelain-posies-ac-studios-artist-mahjong-mat": {
+"m:shop.brewtifully.com/mahjong-mat-sleeksurface-made-in-usa-flourish-multiple-colorways": {
 "in": true,
-"how": "product page .js read Nov 30 (config/fym-adds-nov30-v1245.json)",
-"price": 125.0
-},
-"m:shop.brewtifully.com/mahjong-mat-sleeksurface-made-in-usa-grandma-s-treasure": {
-"in": true,
-"how": "product page .js read Nov 30 (config/fym-adds-nov30-v1245.json)",
+"how": "store read from the shell Dec 6 (config/fym-adds-dec06-v12513.json)",
 "price": 95.0
 },
-"m:shop.brewtifully.com/mahjong-mat-sleeksurface-made-in-usa-folkarts-autumn-love": {
+"m:shop.brewtifully.com/mahjong-mat-sleeksurface-made-in-usa-dear-valentine-multiple-colorways": {
 "in": true,
-"how": "product page .js read Nov 30 (config/fym-adds-nov30-v1245.json)",
+"how": "store read from the shell Dec 6 (config/fym-adds-dec06-v12513.json)",
 "price": 95.0
 },
-"t:www.letsmahj-on.com/lets-be-merry": {
+"m:shop.brewtifully.com/mahjong-mat-sleeksurface-made-in-usa-sugar-cookies-on-pink": {
 "in": true,
-"how": "product page .js read Nov 30 (config/fym-adds-nov30-v1245.json)",
-"price": 385.0
-},
-"t:shop.brewtifully.com/4layer-american-mahjong-tiles-set-swirl-green-and-pink": {
-"in": true,
-"how": "product page .js read Nov 30 (config/fym-adds-nov30-v1245.json)",
-"price": 350.0
-},
-"m:letsbebesties.com/happy-christmas-lillian-claire-designs-artist-mahjong-mat": {
-"in": true,
-"how": "product page .js read Nov 30 (config/fym-adds-nov30-v1245.json)",
-"price": 110.0
-},
-"m:letsbebesties.com/somebody-to-love-lillian-claire-designs-artist-mahjong-mat": {
-"in": true,
-"how": "product page .js read Nov 30 (config/fym-adds-nov30-v1245.json)",
-"price": 110.0
-},
-"m:letsbebesties.com/good-vibrations-lillian-claire-designs-artist-mahjong-mat": {
-"in": true,
-"how": "product page .js read Nov 30 (config/fym-adds-nov30-v1245.json)",
-"price": 110.0
-},
-"m:letsbebesties.com/fort-worth-lillian-claire-designs-artist-mahjong-mat": {
-"in": true,
-"how": "product page .js read Nov 30 (config/fym-adds-nov30-v1245.json)",
-"price": 110.0
-},
-"m:www.mahjongbysi.com/the-sanctuary-mahjong-mat": {
-"in": true,
-"how": "product page .js read Nov 30 (config/fym-adds-dec01-v1251.json)",
-"price": 90.0
-},
-"m:www.ohmymahjong.com/grand-bloom-mat": {
-"in": false,
-"how": "product page .js read Nov 30 (config/fym-adds-dec01-v1252.json)",
-"price": 70.0
-},
-"m:mahjilune.com/sweetheart": {
-"in": true,
-"how": "product page .js read Nov 30 (config/fym-adds-dec02-v1254.json)",
-"price": 120.0
-},
-"m:mahjilune.com/lucky-lantern": {
-"in": true,
-"how": "product page .js read Nov 30 (config/fym-adds-dec02-v1254.json)",
-"price": 120.0
-},
-"m:mahjilune.com/cheers": {
-"in": true,
-"how": "product page .js read Nov 30 (config/fym-adds-dec02-v1254.json)",
-"price": 120.0
-},
-"m:mahjilune.com/snow-day": {
-"in": true,
-"how": "product page .js read Nov 30 (config/fym-adds-dec02-v1254.json)",
-"price": 120.0
-},
-"m:mahjilune.com/nutcracker": {
-"in": true,
-"how": "product page .js read Nov 30 (config/fym-adds-dec02-v1254.json)",
-"price": 120.0
-},
-"m:mahjilune.com/peacock": {
-"in": true,
-"how": "product page .js read Nov 30 (config/fym-adds-dec02-v1254.json)",
-"price": 120.0
-},
-"m:mahjilune.com/martini": {
-"in": true,
-"how": "product page .js read Nov 30 (config/fym-adds-dec02-v1254.json)",
-"price": 120.0
-},
-"m:mahjilune.com/oyster-hour": {
-"in": true,
-"how": "product page .js read Nov 30 (config/fym-adds-dec02-v1254.json)",
-"price": 120.0
-},
-"m:mahjilune.com/19th-hole": {
-"in": true,
-"how": "product page .js read Nov 30 (config/fym-adds-dec02-v1254.json)",
-"price": 120.0
-},
-"m:mahjilune.com/riviera": {
-"in": true,
-"how": "product page .js read Nov 30 (config/fym-adds-dec02-v1254.json)",
-"price": 120.0
-},
-"m:mahjilune.com/seahorse": {
-"in": true,
-"how": "product page .js read Nov 30 (config/fym-adds-dec02-v1254.json)",
-"price": 120.0
-},
-"m:lemondropmahjongco.com/peaky-bams": {
-"in": true,
-"how": "product page .js read Nov 30 (config/fym-adds-dec02-v1254.json)",
-"price": 80.0
-},
-"m:lemondropmahjongco.com/midnight-botanicals-mat": {
-"in": true,
-"how": "product page .js read Nov 30 (config/fym-adds-dec02-v1254.json)",
-"price": 80.0
-},
-"m:lemondropmahjongco.com/floral-affair-mat": {
-"in": true,
-"how": "product page .js read Nov 30 (config/fym-adds-dec02-v1254.json)",
-"price": 80.0
-},
-"m:lemondropmahjongco.com/mahjic-carpet-mat": {
-"in": true,
-"how": "product page .js read Nov 30 (config/fym-adds-dec02-v1254.json)",
-"price": 80.0
-},
-"m:lemondropmahjongco.com/teal-of-the-wild-mahjong-mat": {
-"in": true,
-"how": "product page .js read Nov 30 (config/fym-adds-dec02-v1254.json)",
-"price": 80.0
-},
-"m:lemondropmahjongco.com/the-jen-pretty-little-wild-mahjong-mat": {
-"in": false,
-"how": "product page .js read Nov 30 (config/fym-adds-dec02-v1254.json)",
-"price": 80.0
-},
-"m:lemondropmahjongco.com/sapphire-blooms-mahjong-mat": {
-"in": true,
-"how": "product page .js read Nov 30 (config/fym-adds-dec02-v1254.json)",
-"price": 80.0
-},
-"m:lemondropmahjongco.com/garnet-blooms-mahjong-mat": {
-"in": true,
-"how": "product page .js read Nov 30 (config/fym-adds-dec02-v1254.json)",
-"price": 80.0
-},
-"m:lemondropmahjongco.com/tropic-like-its-hot-mat": {
-"in": true,
-"how": "product page .js read Nov 30 (config/fym-adds-dec02-v1254.json)",
-"price": 75.0
-},
-"m:lemondropmahjongco.com/pretty-in-peonies-mat": {
-"in": false,
-"how": "product page .js read Nov 30 (config/fym-adds-dec02-v1254.json)",
-"price": 75.0
-},
-"m:lemondropmahjongco.com/paris-mahjong-mat": {
-"in": true,
-"how": "product page .js read Nov 30 (config/fym-adds-dec02-v1254.json)",
-"price": 75.0
-},
-"m:birdbamtiles.com/the-garden-party-mahjong-mat": {
-"in": true,
-"how": "product page .js read Nov 30 (config/fym-adds-dec02-v1254.json)",
-"price": 90.0
-},
-"m:birdbamtiles.com/blue-and-white-mahjong-mat": {
-"in": true,
-"how": "product page .js read Nov 30 (config/fym-adds-dec02-v1254.json)",
-"price": 90.0
-},
-"m:birdbamtiles.com/the-grandmillennial-collection-mahjong-mat": {
-"in": true,
-"how": "product page .js read Nov 30 (config/fym-adds-dec02-v1254.json)",
-"price": 90.0
-},
-"m:birdbamtiles.com/the-heritage-collection-mahjong-mat": {
-"in": true,
-"how": "product page .js read Nov 30 (config/fym-adds-dec02-v1254.json)",
-"price": 90.0
-},
-"m:birdbamtiles.com/sweet-carolina-mahjong-mat": {
-"in": true,
-"how": "product page .js read Nov 30 (config/fym-adds-dec02-v1254.json)",
-"price": 90.0
-},
-"t:shop.andersruff.com/something-blue-mahjong-tile-set": {
-"in": true,
-"how": "product page .js read Nov 30 (config/fym-adds-dec02-v1255.json)",
-"price": 475.0
-},
-"t:lemondropmahjongco.com/ohh-la-la-tiles": {
-"in": true,
-"how": "product page .js read Nov 30 (config/fym-adds-dec02-v1255.json)",
-"price": 350.0
-},
-"t:birdbamtiles.com/the-grand-millennial-collection-mahjong-tile-set": {
-"in": true,
-"how": "product page .js read Nov 30 (config/fym-adds-dec02-v1255.json)",
-"price": 450.0
-},
-"t:birdbamtiles.com/sweet-carolina-mahjong-set": {
-"in": true,
-"how": "product page .js read Nov 30 (config/fym-adds-dec02-v1255.json)",
-"price": 400.0
-},
-"t:birdbamtiles.com/the-heritage-collection-mahjong-tile-set": {
-"in": true,
-"how": "product page .js read Nov 30 (config/fym-adds-dec02-v1255.json)",
-"price": 450.0
-},
-"m:spools.com/mahjong-mat-garden-party-by-a-la-mahj": {
-"in": true,
-"how": "product page .js read Nov 30 (config/fym-adds-dec02-v1256.json)",
-"price": 55.0
-},
-"m:spools.com/mahjong-mat-green-octopus-by-beachy-mahj": {
-"in": true,
-"how": "product page .js read Nov 30 (config/fym-adds-dec02-v1256.json)",
-"price": 70.0
-},
-"m:spools.com/mahjong-mat-octopus-by-beachy-mahj": {
-"in": false,
-"how": "product page .js read Nov 30 (config/fym-adds-dec02-v1256.json)",
-"price": 70.0
-},
-"m:spools.com/mahjong-mat-happy-go-lucky-by-a-la-mahj": {
-"in": true,
-"how": "product page .js read Nov 30 (config/fym-adds-dec02-v1256.json)",
-"price": 55.0
-},
-"m:www.ohmymahjong.com/envolee-mat-in-tube": {
-"in": true,
-"how": "product page .js read Nov 30 (config/fym-adds-dec03-v1258.json)",
-"price": 90.0
-},
-"m:www.ohmymahjong.com/plume-and-bloom-mat-in-tube": {
-"in": true,
-"how": "product page .js read Nov 30 (config/fym-adds-dec03-v1258.json)",
-"price": 90.0
-},
-"m:www.ohmymahjong.com/flor-de-oro-mat-in-tube": {
-"in": true,
-"how": "product page .js read Nov 30 (config/fym-adds-dec03-v1258.json)",
-"price": 90.0
-},
-"m:www.ohmymahjong.com/lily-mat-in-tube-copy": {
-"in": true,
-"how": "product page .js read Nov 30 (config/fym-adds-dec03-v1258.json)",
-"price": 90.0
-},
-"m:www.ohmymahjong.com/eloise-mat-in-tube": {
-"in": true,
-"how": "product page .js read Nov 30 (config/fym-adds-dec03-v1258.json)",
-"price": 90.0
-},
-"m:sweetjojomahjong.com/mahjmat-italiansummer-bu-coast-mahjong-mat-for-table": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v1259.json)",
-"price": 59.99
-},
-"m:sweetjojomahjong.com/mahjmat-italiansummer-bu-lemon-mahjong-mat-for-table": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v1259.json)",
-"price": 59.99
-},
-"m:sweetjojomahjong.com/mahjmat-abstract-bu-elephant-mahjong-mat-for-table": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v1259.json)",
-"price": 59.99
-},
-"m:sweetjojomahjong.com/mahjmat-abstract-bu-geo-mahjong-mat-for-table": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v1259.json)",
-"price": 59.99
-},
-"m:sweetjojomahjong.com/mahjmat-seaside-bu-port-mahjong-mat-for-table": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v1259.json)",
-"price": 59.99
-},
-"m:sweetjojomahjong.com/mahjmat-seaside-bu-floral-mahjong-mat-for-table": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v1259.json)",
-"price": 59.99
-},
-"m:sweetjojomahjong.com/mahjmat-seaside-bu-dock-mahjong-mat-for-table": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v1259.json)",
-"price": 59.99
-},
-"m:sweetjojomahjong.com/mahjmat-tig-bu-mahjong-mat-for-table": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v1259.json)",
-"price": 59.99
-},
-"m:sweetjojomahjong.com/mahjmat-masquerade-pk-mahjong-mat-for-table": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v1259.json)",
-"price": 59.99
-},
-"m:sweetjojomahjong.com/mahjmat-wildfloral-iv-or-mahjong-mat-for-table": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v1259.json)",
-"price": 59.99
-},
-"m:sweetjojomahjong.com/mahjmat-wildfloral-bur-mahjong-mat-for-table": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v1259.json)",
-"price": 59.99
-},
-"m:sweetjojomahjong.com/mahjmat-wildfloral-bk-pu-mahjong-mat-for-table": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v1259.json)",
-"price": 59.99
-},
-"m:sweetjojomahjong.com/mahjmat-peony-bk-wh-mahjong-mat-for-table": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v1259.json)",
-"price": 59.99
-},
-"m:sweetjojomahjong.com/mahjmat-peony-bk-rose-mahjong-mat-for-table": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v1259.json)",
-"price": 59.99
-},
-"m:sweetjojomahjong.com/mahjmat-peony-bk-pu-mahjong-mat-for-table": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v1259.json)",
-"price": 59.99
-},
-"m:sweetjojomahjong.com/mahjmat-peony-bk-pk-mahjong-mat-for-table": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v1259.json)",
-"price": 59.99
-},
-"m:sweetjojomahjong.com/mahjmat-magnolia-gr-iv-mahjong-mat-for-table": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v1259.json)",
-"price": 59.99
-},
-"m:sweetjojomahjong.com/mahjmat-christmas-bur-snow-mahjong-mat-for-table": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v1259.json)",
-"price": 59.99
-},
-"m:sweetjojomahjong.com/mahjmat-celestialpearl-wh-sun-mahjong-mat-for-table": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v1259.json)",
-"price": 59.99
-},
-"m:sweetjojomahjong.com/mahjmat-celestialpearl-wh-owl-mahjong-mat-for-table": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v1259.json)",
-"price": 59.99
-},
-"m:sweetjojomahjong.com/mahjmat-monkey-bu-mahjong-mat-for-table": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v1259.json)",
-"price": 59.99
-},
-"m:sweetjojomahjong.com/red-vintage-antique-collection-mahjong-mat-for-table-shipped-rolled": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v1259.json)",
-"price": 59.99
-},
-"m:sweetjojomahjong.com/red-vintage-antique-collection-floral-print-mahjong-mat-for-table-shipped-rolled": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v1259.json)",
-"price": 59.99
-},
-"m:sweetjojomahjong.com/holiday-red-christmas-collection-mahjong-mat-for-table-shipped-rolled": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v1259.json)",
-"price": 59.99
-},
-"m:sweetjojomahjong.com/mjti-community-collection-phoenix-mahjong-mat-for-table-shipped-rolled": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v1259.json)",
-"price": 59.99
-},
-"m:sweetjojomahjong.com/mjti-community-collection-floral-mahjong-mat-for-table-shipped-rolled": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v1259.json)",
-"price": 59.99
-},
-"m:sweetjojomahjong.com/judaica-pearl-collection-mahjong-mat-for-table-shipped-rolled": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v1259.json)",
-"price": 59.99
-},
-"m:sweetjojomahjong.com/sage-green-woodland-collection-mahjong-mat-for-table-shipped-rolled": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v1259.json)",
-"price": 59.99
-},
-"m:sweetjojomahjong.com/sky-blue-coastal-paradise-collection-mahjong-mat-for-table-shipped-rolled": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v1259.json)",
-"price": 59.99
-},
-"m:sweetjojomahjong.com/mint-green-jester-collection-mahjong-mat-for-table-shipped-rolled": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v1259.json)",
-"price": 59.99
-},
-"m:sweetjojomahjong.com/pink-pagoda-collection-mahjong-mat-for-table-shipped-rolled": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v1259.json)",
-"price": 59.99
-},
-"m:sweetjojomahjong.com/blue-folk-collection-mahjong-mat-for-table-shipped-rolled": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v1259.json)",
-"price": 59.99
-},
-"m:sweetjojomahjong.com/floral-golden-pearl-collection-mahjong-mat-for-table-shipped-rolled": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v1259.json)",
-"price": 59.99
-},
-"m:sweetjojomahjong.com/golden-pearl-collection-mahjong-mat-for-table-shipped-rolled": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v1259.json)",
-"price": 59.99
-},
-"m:sweetjojomahjong.com/peony-floral-garden-pink-ivory-collection-mahjong-mat-for-table-with-rules-shipped-rolled": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v1259.json)",
-"price": 59.99
-},
-"m:sweetjojomahjong.com/peony-floral-garden-lavender-purple-ivory-collection-mahjong-mat-for-table-with-rules-shipped-rolled": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v1259.json)",
-"price": 59.99
-},
-"m:sweetjojomahjong.com/boho-western-cowgirl-collection-mahjong-mat-for-table-shipped-rolled": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v1259.json)",
-"price": 59.99
-},
-"m:sweetjojomahjong.com/pink-shabby-chic-collection-mahjong-mat-for-table-shipped-rolled": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v1259.json)",
-"price": 59.99
-},
-"m:sweetjojomahjong.com/orange-folk-collection-mahjong-mat-for-table-shipped-rolled": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v1259.json)",
-"price": 59.99
-},
-"m:sweetjojomahjong.com/mint-green-royal-palm-collection-mahjong-mat-for-table-shipped-rolled-copy": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v1259.json)",
-"price": 59.99
-},
-"m:sweetjojomahjong.com/purple-secret-garden-collection-mahjong-mat-for-table-shipped-rolled": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v1259.json)",
-"price": 59.99
-},
-"m:sweetjojomahjong.com/peony-floral-garden-lavender-purple-ivory-collection-mahjong-mat-for-table-shipped-rolled": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v1259.json)",
-"price": 59.99
-},
-"m:sweetjojomahjong.com/blue-coastal-paradise-collection-mahjong-mat-for-table-shipped-rolled": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v1259.json)",
-"price": 59.99
-},
-"m:sweetjojomahjong.com/blue-art-deco-collection-mahjong-mat-for-table-shipped-rolled": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v1259.json)",
-"price": 59.99
-},
-"m:sweetjojomahjong.com/boho-floral-wildflower-black-and-orange-collection-mahjong-mat-for-table-with-rules-shipped-rolled-1": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v1259.json)",
-"price": 59.99
-},
-"m:sweetjojomahjong.com/taupe-vintage-paradise-collection-mahjong-mat-for-table-shipped-rolled": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v1259.json)",
-"price": 59.99
-},
-"m:sweetjojomahjong.com/boho-floral-wildflower-black-and-orange-collection-mahjong-mat-for-table-with-rules-shipped-rolled": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v1259.json)",
-"price": 59.99
-},
-"t:sweetjojomahjong.com/american-mahjong-tile-set-160pc-blue": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v12510.json)",
-"price": 159.99
-},
-"t:sweetjojomahjong.com/american-mahjong-tile-set-160pc-pink": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v12510.json)",
-"price": 179.99
-},
-"t:sweetjojomahjong.com/celestial-pearl-collection-american-mahjong-tile-set-160pc": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v12510.json)",
-"price": 299.99
-},
-"t:sweetjojomahjong.com/golden-pearl-collection-american-mahjong-tile-set-160pc": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v12510.json)",
-"price": 299.99
-},
-"t:sweetjojomahjong.com/judaica-pearl-collection-american-mahjong-tile-set-160pc": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v12510.json)",
-"price": 269.99
-},
-"m:sweetjojomahjong.com/mahjmat-birdhat-gr-mahjong-mat-for-table": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v12510.json)",
-"price": 59.99
-},
-"m:sweetjojomahjong.com/purple-classic-collection-mahjong-mat-for-table-shipped-rolled": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v12510.json)",
-"price": 59.99
-},
-"m:sweetjojomahjong.com/green-classic-collection-mahjong-mat-for-table-shipped-rolled": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v12510.json)",
-"price": 59.99
-},
-"t:sweetjojomahjong.com/american-mahjong-tile-set-160pc-green": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v12510.json)",
-"price": 159.99
-},
-"t:sweetjojomahjong.com/blue-art-deco-collection-american-mahjong-tile-set-160pc": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v12510.json)",
-"price": 249.99
-},
-"t:sweetjojomahjong.com/blue-coastal-paradise-collection-american-mahjong-tile-set-160pc": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v12510.json)",
-"price": 249.99
-},
-"t:sweetjojomahjong.com/blue-mjti-community-collection-american-mahjong-tile-set-160pc": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v12510.json)",
-"price": 249.99
-},
-"t:sweetjojomahjong.com/blue-monkey-collection-melamine-american-mahjong-tile-set-160pc": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v12510.json)",
-"price": 149.99
-},
-"t:sweetjojomahjong.com/green-classic-collection-american-mahjong-tile-set-160pc": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v12510.json)",
-"price": 249.99
-},
-"t:sweetjojomahjong.com/holiday-red-christmas-collection-american-mahjong-tile-set-160pc": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v12510.json)",
-"price": 249.99
-},
-"t:sweetjojomahjong.com/mahj-italiansummer-bu-american-mahjong-tile-set": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v12510.json)",
-"price": 229.99
-},
-"t:sweetjojomahjong.com/mahj-italiansummer-yw-american-mahjong-tile-set": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v12510.json)",
-"price": 229.99
-},
-"t:sweetjojomahjong.com/mahjmel-abstract-bu-american-mahjong-tile-set-melamine": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v12510.json)",
-"price": 149.99
-},
-"t:sweetjojomahjong.com/mahjmel-seaside-bu-american-mahjong-tile-set-melamine": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v12510.json)",
-"price": 149.99
-},
-"t:sweetjojomahjong.com/mint-green-jester-collection-american-mahjong-tile-set-160pc": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v12510.json)",
-"price": 179.99
-},
-"t:sweetjojomahjong.com/mint-green-royal-palm-collection-american-mahjong-tile-set-160pc": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v12510.json)",
-"price": 219.99
-},
-"t:sweetjojomahjong.com/navy-blue-folk-collection-american-mahjong-tile-set-160pc": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v12510.json)",
-"price": 249.99
-},
-"t:sweetjojomahjong.com/orange-folk-collection-american-mahjong-tile-set-160pc": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v12510.json)",
-"price": 249.99
-},
-"t:sweetjojomahjong.com/pink-mjti-community-collection-american-mahjong-tile-set-160pc": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v12510.json)",
-"price": 249.99
-},
-"t:sweetjojomahjong.com/pink-pagoda-collection-american-mahjong-tile-set-160pc-1": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v12510.json)",
-"price": 219.99
-},
-"t:sweetjojomahjong.com/pink-shabby-chic-collection-american-mahjong-tile-set-160pc": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v12510.json)",
-"price": 219.99
-},
-"t:sweetjojomahjong.com/pink-western-collection-american-mahjong-tile-set-160pc": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v12510.json)",
-"price": 209.99
-},
-"t:sweetjojomahjong.com/purple-classic-collection-american-mahjong-tile-set-160pc": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v12510.json)",
-"price": 249.99
-},
-"t:sweetjojomahjong.com/purple-secret-garden-collection-american-mahjong-tile-set-160pc": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v12510.json)",
-"price": 209.99
-},
-"t:sweetjojomahjong.com/red-antique-collection-american-mahjong-tile-set-160pc": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v12510.json)",
-"price": 249.99
-},
-"t:sweetjojomahjong.com/sage-green-vintage-paradise-collection-american-mahjong-tile-set-160pc": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v12510.json)",
-"price": 219.99
-},
-"t:sweetjojomahjong.com/sage-green-woodland-collection-american-mahjong-tile-set-160pc": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v12510.json)",
-"price": 219.99
-},
-"t:sweetjojomahjong.com/sky-blue-coastal-paradise-collection-american-mahjong-tile-set-160pc": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v12510.json)",
-"price": 219.99
-},
-"m:amandatoppeart.com/lila-mahjong-mat": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v12512.json)",
+"how": "store read from the shell Dec 6 (config/fym-adds-dec06-v12513.json)",
 "price": 95.0
 },
-"m:brittmillsdesign.com/house-print-neoprene-mahjong-mat": {
-"in": false,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v12512.json)",
+"m:www.averillmahjong.com/monets-garden-mahjong-mat": {
+"in": true,
+"how": "store read from the shell Dec 6 (config/fym-adds-dec06-v12513.json)",
+"price": 39.99
+},
+"m:brittmillsdesign.com/plumage-ii-neoprene-mahjong-mat": {
+"in": true,
+"how": "store read from the shell Dec 6 (config/fym-adds-dec06-v12513.json)",
 "price": 90.0
 },
-"m:www.hiphipmahjong.com/too-savvy-for-school-mahjong-mat": {
+"m:letsbebesties.com/the-fuchsia-affair-mahjong-mat": {
 "in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v12512.json)",
-"price": 80.0
+"how": "store read from the shell Dec 6 (config/fym-adds-dec06-v12513.json)",
+"price": 85.0
 },
-"m:www.letsmahj-on.com/game-set-mahj-mahjong-mat": {
+"m:www.mahjongbysi.com/mardi-gras-belle-mahjong-mat": {
 "in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v12512.json)",
-"price": 60.0
-},
-"m:missmahjong.com/bow-tied-mahjong-playing-mat": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v12512.json)",
-"price": 80.0
-},
-"m:missmahjong.com/winter-berry-mahjong-playing-mat": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v12512.json)",
-"price": 80.0
-},
-"m:missmahjong.com/blackwatch-plaid-mahjong-playing-mat": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v12512.json)",
-"price": 80.0
-},
-"m:www.yolomahjong.com/peacock-round-mahjong-mat-ship-folded": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v12512.json)",
-"price": 84.0
-},
-"m:letsbebesties.com/el-tigre-lillian-claire-designs-artist-mahjong-mat": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v12512.json)",
+"how": "store read from the shell Dec 6 (config/fym-adds-dec06-v12513.json)",
 "price": 110.0
 },
-"m:letsbebesties.com/nordic-feathered-paper-mahjong-mat": {
+"m:www.mahjongbysi.com/abstract-gallery-mahjong-mat": {
 "in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v12512.json)",
-"price": 60.0
-},
-"m:letsbebesties.com/the-art-of-color-simple-middle-mahjong-mat": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v12512.json)",
-"price": 60.0
-},
-"m:letsbebesties.com/the-art-of-color-mahjong-mat": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v12512.json)",
-"price": 60.0
-},
-"m:letsbebesties.com/jade-dynasty-mahjong-mat": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v12512.json)",
-"price": 60.0
-},
-"m:letsbebesties.com/gilded-garden-mahjong-mat": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v12512.json)",
-"price": 60.0
-},
-"m:letsbebesties.com/the-ruby-dragon-mahjong-mat": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v12512.json)",
-"price": 60.0
-},
-"m:letsbebesties.com/leopard-andy-albert-artist-collective-mahjong-mat": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v12512.json)",
-"price": 125.0
-},
-"m:letsbebesties.com/catalina-lillian-claire-designs-artist-mahjong-mat": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v12512.json)",
+"how": "store read from the shell Dec 6 (config/fym-adds-dec06-v12513.json)",
 "price": 110.0
-},
-"m:letsbebesties.com/storytime-mahjong-mat": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v12512.json)",
-"price": 60.0
-},
-"m:missmahjong.com/joy-to-your-world-mahjong-playing-mat": {
-"in": true,
-"how": "partner_launch_watch store read Dec 4 (config/fym-adds-dec05-v12512.json)",
-"price": 80.0
 }
 }
 }
