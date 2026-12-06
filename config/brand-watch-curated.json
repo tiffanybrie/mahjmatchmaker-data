@@ -340,6 +340,25 @@
  "coming_soon": [
   {
    "partner": true,
+   "urgency": "LATER",
+   "found": "2026-12-05T20:50",
+   "day": "",
+   "date": "",
+   "time": "No date yet",
+   "brand": "Tigre de Tartán",
+   "new": true,
+   "tag": "storage box",
+   "what": "Tigre de Tartán previewed a new storage box with a needlepoint canvas lid, shown in clear acrylic and tortoise. No price yet. No date yet.",
+   "buy": "https://tigredetartan.com",
+   "url": "https://tigredetartan.com",
+   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/tigre-de-tartan-storage-box/story-teaser-2026-12-05.png",
+   "source": "IG story",
+   "source_kind": "social",
+   "source_link": "https://www.instagram.com/stories/tigre_de_tartan/",
+   "action": "IG story Sat 12/5 ~8:40pm ET: 'Sign up for emails about our new storage box with needlepoint canvas lid' (email-list link sticker). Stories check 8:37pm."
+  },
+  {
+   "partner": true,
    "urgency": "SOON",
    "found": "2026-12-04T18:30",
    "date": null,
@@ -5511,7 +5530,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-05T13:40",
+ "updated": "2026-12-05T20:50",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
