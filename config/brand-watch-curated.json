@@ -432,14 +432,14 @@
   {
    "partner": true,
    "urgency": "NOW",
-   "found": "2026-12-04T18:30",
-   "date": null,
-   "day": null,
-   "time": "Early access Sunday morning; public drop this week",
+   "found": "2026-12-06T13:45",
+   "date": "2026-12-08",
+   "day": "Tue 12/8",
+   "time": "Early access open now; list gets access Tue 12/8",
    "brand": "Noli June",
    "new": true,
    "tag": "new",
-   "what": "The 39th Collection (two new mats, each with a coordinating tablecloth) drops this week. Early access opens Sunday morning; comment 39 on a Noli June post to join the early access list.",
+   "what": "The 39th Collection (two new mats, each with a coordinating tablecloth) opens to the public list Tuesday 12/8. Early access is open now: comment 39 on a Noli June post to join the early access list.",
    "buy": "https://nolijune.com",
    "url": "https://nolijune.com",
    "source": "Noli June affiliate email Fri 12/4 + IG",
@@ -449,6 +449,10 @@
     {
      "found": "2026-12-04T09:40",
      "what": "The 39th Collection: two new mats and two new tablecloths, coming next week."
+    },
+    {
+     "found": "2026-12-04T18:30",
+     "what": "Early access opens Sunday morning; public drop this week."
     }
    ]
   },
@@ -5558,7 +5562,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-06T12:46",
+ "updated": "2026-12-06T13:45",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",

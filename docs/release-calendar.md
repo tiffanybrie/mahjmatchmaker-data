@@ -4,7 +4,7 @@ Updated 2026-12-03T13:55 from brand sites, the Sunday release schedule, brand In
 
 **Rule (Tiffany, Oct 21):** save restock content for the buying window. Don't spend a set's content before you can buy it; post 1-2 weeks before a dated restock so people pick their mat and have the code ready when it drops.
 
-## Next 8 weeks (Dec 04 - Jan 29)
+## Next 8 weeks (Dec 06 - Jan 31)
 
 | Post window | Brand | Product | Drop date / window | Album | Affiliate | What to post |
 |---|---|---|---|---|---|---|
@@ -13,14 +13,7 @@ Updated 2026-12-03T13:55 from brand sites, the Sunday release schedule, brand In
 | 2026-11-11 | Amahj | New tile set for the Stamped line (unnamed; mint-green tiles in teaser photo) | soon, no date | no | yes | Watch the store; when it lists, FYM pending queue + Brand news sheet + group post on her yes. |
 | 2026-11-25 | Sunday Mahjong | December 1994 tiles (Christmas) | leftovers listed late Nov/early Dec (re-checked Nov 30) | no | no | Holiday content: holiday mat matches post when leftovers list (holiday mats only; never single-colour). |
 | 2026-11-28 to 2026-12-10 | Tigre de Tartán | The House of Scalamandré x Tigre de Tartán collab (Leopardo, Zebras Chestnut x2 coming-soon mats) | 2026-12-08 16:00 | no | yes | No album. Tease ~Nov 28-Dec 1, launch-day story Dec 8. Paige Spearin Apres Mahj ROUND is also coming soon: do NOT promote (no commission). TdT Black Friday giveaways Fri-Sun, no returns during promo. |
-| 2026-11-30 to 2026-12-04 | Miss Mahjong | Hallmark x Miss Mahjong Miss Heirloom bundle (final restock) | Dec 2 (scan Nov 30: arrivalDate 2026-12-02) | no | yes | Gift-guide mention only (no album). |
 | 2026-11-30 to 2026-12-10 | Bam Bird Boutique | Deco Indigo tiles | PREORDER LIVE Thu Nov 26; ships Dec 10-15 | Deco (Indigo) | yes | Launch-day story/post now (preorder live); content window Dec 1-10; restock arrives Dec 10-15: one 'shipping now' story. Indigo reels held by HQ albums-review-deco-nov12: check before posting. |
-| 2026-12-01 to 2026-12-05 | Miss Mahjong | Jade and Brass acrylic racks | ETA unconfirmed after Nov 24 (still listed, check Dec 3 with Hope Chest drop) | Jade (rack pairing) | yes | Small follow-up for Jade buyers ~Nov 20 ('the racks are coming back too'), then a story when live. Thanksgiving week: keep it short. |
-| 2026-12-01 to 2026-12-04 | Miss Mahjong | Hope Chest mat ($80) | 2026-12-03 | no | yes | Hold; story on arrival. |
-| 2026-12-01 to 2026-12-04 | Mahj Mood | Transparent racks | 2026-12-03 10:00 | no | yes | Story on launch day; tease Dec 1-2. |
-| 2026-12-04 | Mahj Mood | 5 new 20" wooden scalloped rack colors (Mauve, Slate Blue, Mint, Greige, Almost Black) | 2026-12-04 | no | yes | record only |
-| 2026-12-04 | Charleston Mahjong Club | 12 Days of Mahj-mas, daily surprises | 2026-12-04 | no | yes | record only |
-| 2026-12-04 | Averill | Monet's Garden mat | 2026-12-04 | no | yes | record only |
 | 2026-12-07 | My Fair Mahjong | Collaboration (partner not named): announcement Mon 12/7, reveal + preorder Tue 12/8 |  | no | yes | Record only. |
 | 2026-12-07 | Bespoke Mahjong | Brooks Brothers x Bespoke collection (Oxford White tiles + travel kit listed) | 2026-12-07 | no | yes | record only |
 | 2026-12-07 | Noli June | 39th Collection: 2 mats + 2 tablecloths | 2026-12-07 | no | yes | record only |

@@ -15,10 +15,29 @@
    "buy": "https://brittmillsdesign.com/collections/plumage",
    "url": "https://brittmillsdesign.com/collections/plumage",
    "source": "email + store",
-   "source_kind": "email"
+   "source_kind": "email",
+   "img": "https://cdn.shopify.com/s/files/1/1184/0004/files/PlumageIIListing_6d897b6a-a1cc-440a-a97e-0526cfe28a59.jpg?v=1795456798"
   }
  ],
  "coming_soon": [
+  {
+   "partner": true,
+   "urgency": "LATER",
+   "found": "2026-12-05T20:50",
+   "day": "",
+   "date": "",
+   "time": "No date yet",
+   "brand": "Tigre de Tartán",
+   "new": true,
+   "tag": "storage box",
+   "what": "Tigre de Tartán previewed a new storage box with a needlepoint canvas lid, shown in clear acrylic and tortoise. No price yet. No date yet.",
+   "buy": "https://tigredetartan.com",
+   "url": "https://tigredetartan.com",
+   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/tigre-de-tartan-storage-box/story-teaser-2026-12-05.png",
+   "source": "IG story",
+   "source_kind": "social",
+   "source_link": "https://www.instagram.com/stories/tigre_de_tartan/"
+  },
   {
    "partner": true,
    "urgency": "SOON",
@@ -93,14 +112,14 @@
   {
    "partner": true,
    "urgency": "NOW",
-   "found": "2026-12-04T18:30",
-   "date": null,
-   "day": null,
-   "time": "Early access Sunday morning; public drop this week",
+   "found": "2026-12-06T13:45",
+   "date": "2026-12-08",
+   "day": "Tue 12/8",
+   "time": "Early access open now; list gets access Tue 12/8",
    "brand": "Noli June",
    "new": true,
    "tag": "new",
-   "what": "The 39th Collection (two new mats, each with a coordinating tablecloth) drops this week. Early access opens Sunday morning; comment 39 on a Noli June post to join the early access list.",
+   "what": "The 39th Collection (two new mats, each with a coordinating tablecloth) opens to the public list Tuesday 12/8. Early access is open now: comment 39 on a Noli June post to join the early access list.",
    "buy": "https://nolijune.com",
    "url": "https://nolijune.com",
    "source": "Noli June affiliate email Fri 12/4 + IG",
@@ -110,6 +129,10 @@
     {
      "found": "2026-12-04T09:40",
      "what": "The 39th Collection: two new mats and two new tablecloths, coming next week."
+    },
+    {
+     "found": "2026-12-04T18:30",
+     "what": "Early access opens Sunday morning; public drop this week."
     }
    ]
   },
@@ -415,14 +438,14 @@
    "day": "Sat 12/5",
    "brand": "Maison Mahj",
    "new": true,
-   "what": "Around the World, a complete travel mahjong collection packed in a tote, is a limited drop that opens in stages Sat 12/5 and Sun 12/6. It is expected to ship in late December.",
+   "what": "Around the World, a complete travel mahjong collection packed in a tote, is out now. It is a limited drop that went out in stages Sat 12/5 and Sun 12/6, and it is expected to ship in late December.",
    "tag": "new",
    "buy": "",
    "url": "https://www.maisonmahj.com/collections/maison-mahj",
    "source": "Maison Mahj email Mon 11/30",
    "source_link": "https://www.instagram.com/reel/DgXiuiDBHBM/",
    "source_kind": "email",
-   "time": "Limited drop, in stages 12/5-12/6"
+   "time": "Out now, limited drop"
   },
   {
    "partner": true,
@@ -550,7 +573,7 @@
    "new": true,
    "what": "New Monet's Garden mat is on their site.",
    "tag": "mat",
-   "buy": "https://www.averillmahjong.com/products/monets-garden-mahjong-mat",
+   "buy": "https://www.averillmahjong.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fmonets-garden-mahjong-mat",
    "url": "https://www.averillmahjong.com/products/monets-garden-mahjong-mat",
    "source": "store",
    "source_kind": "store"
@@ -1386,27 +1409,6 @@
    "partner": true,
    "urgency": "NOW",
    "found": "2026-11-30T12:49",
-   "date": "2026-11-28",
-   "day": "Sat 11/28",
-   "time": "LIVE now",
-   "brand": "Let's Be Besties",
-   "what": "New on their site: Blooming Besties Mat.",
-   "tag": "mat",
-   "new": true,
-   "buy": "https://letsbebesties.com/products/blooming-besties-mahjong-mat",
-   "url": "https://letsbebesties.com/products/blooming-besties-mahjong-mat",
-   "img": "https://cdn.shopify.com/s/files/1/0717/6178/9088/files/BloomingBestiessmallfile_4c91d99e-8680-4a87-9463-2f27b22ca03c.png?v=1795918967",
-   "source": "store",
-   "source_kind": "store",
-   "added_by": "brand_watch_autoadd (store read, no judgement step)",
-   "handles": [
-    "blooming-besties-mahjong-mat"
-   ]
-  },
-  {
-   "partner": true,
-   "urgency": "NOW",
-   "found": "2026-11-30T12:49",
    "date": "2026-11-30",
    "day": "Mon 11/30",
    "time": "LIVE now",
@@ -1572,27 +1574,6 @@
      "found": "2026-11-23T18:35",
      "what": "Next tile set announced, no date."
     }
-   ]
-  },
-  {
-   "partner": true,
-   "urgency": "NOW",
-   "found": "2026-11-30T09:26",
-   "date": "2026-11-28",
-   "day": "Sat 11/28",
-   "time": "LIVE now",
-   "brand": "Let's Be Besties",
-   "what": "New on their site: Blooming Fabulous Mat.",
-   "tag": "mat",
-   "new": true,
-   "buy": "https://letsbebesties.com/products/blooming-fabulous-mahjong-mat",
-   "url": "https://letsbebesties.com/products/blooming-fabulous-mahjong-mat",
-   "img": "https://cdn.shopify.com/s/files/1/0717/6178/9088/files/BloomingFabulous33smallfile.png?v=1795918396",
-   "source": "store",
-   "source_kind": "store",
-   "added_by": "brand_watch_autoadd (store read, no judgement step)",
-   "handles": [
-    "blooming-fabulous-mahjong-mat"
    ]
   },
   {
@@ -1801,8 +1782,8 @@
    "found": "2026-12-05T00:10",
    "nocode": true,
    "brand": "Mahj Mood",
-   "what": "Today only: buy one mat, get the second 50% off (taken off in the cart).",
-   "time": "Today only",
+   "what": "Buy one mat, get the second 50% off. Ends tonight, Sat 12/5 (taken off in the cart).",
+   "time": "Ends tonight, Sat 12/5",
    "ends": "2026-12-05",
    "buy": "https://mahjmood.com/collections/mats",
    "url": "https://mahjmood.com",
@@ -1929,7 +1910,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-05T13:40",
+ "updated": "2026-12-06T13:45",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
@@ -1942,6 +1923,24 @@
  ],
  "_order_note": "`order` (Nov 22 2026) sorts brand cards inside a section, low first; items without it are 50 and keep the builder's usual order. Black Friday: 11-19 = MAHJMATCH works on top of the sale, 21-29 = not confirmed yet, 31-39 = the brand has no working MAHJMATCH code yet, 90 = the sale does not stack with MAHJMATCH (bottom). Give every new Black Friday item one of these.",
  "auto": [
+  {
+   "date": "2026-12-06",
+   "brand": "Anders Ruff",
+   "partner": true,
+   "kind": "collab",
+   "what": "The sweetest moments are spent around the table, sharing laughter, making memories and celebrating life's beautiful milestones. 🩵\n\nSomething Blue is a collectio",
+   "url": "https://www.instagram.com/p/DgluzoCjvAc/",
+   "src": "instagram"
+  },
+  {
+   "date": "2026-12-06",
+   "brand": "Mah Jongg Maven",
+   "partner": true,
+   "kind": "drop date",
+   "what": "❋ 12 Days of Christmas Day 6 ❋🎄🎁✨☃️🎄🧣\n\nFor the 6th Day of Christmas, Mah Jongg Maven Gave to Me... The Brown Leopard Tile Set with Primary Ink!✨\n\nTo Enter This ",
+   "url": "https://www.instagram.com/p/Dga3x6BMUWf/",
+   "src": "instagram"
+  },
   {
    "date": "2026-12-05",
    "brand": "Noli June",
@@ -1967,6 +1966,15 @@
    "kind": "drop date",
    "what": "❋ 12 Days of Christmas Day 5 ❋🎄🎁✨☃️🎄🧣\n\nFor the 5th Day of Christmas, Mah Jongg Maven Gave to Me... The Teal Blue Jelly Tile Set with Jewel Tone Ink ✨\n\nTo Enter ",
    "url": "https://www.instagram.com/p/Dga3UHJsL2R/",
+   "src": "instagram"
+  },
+  {
+   "date": "2026-12-05",
+   "brand": "Tigre de Tartán",
+   "partner": true,
+   "kind": "launch",
+   "what": "Aprés Mahj is just one of a collection of prints paigespearinstudio has painted for our shop. Find more of her work at our online store, tigredetartan.com . It ",
+   "url": "https://www.instagram.com/p/Dgk_qwIlnn4/",
    "src": "instagram"
   },
   {
@@ -2141,33 +2149,6 @@
    "src": "instagram"
   },
   {
-   "date": "2026-12-02",
-   "brand": "Let's Mahj On",
-   "partner": true,
-   "kind": "sale",
-   "what": "New tile sets; HOLIDAY20 20% off couple more days.",
-   "url": "https://www.instagram.com/p/DgdIFGFlBTp/",
-   "src": "instagram"
-  },
-  {
-   "date": "2026-12-02",
-   "brand": "Sweet Jojo Mahjong",
-   "partner": true,
-   "kind": "sale",
-   "what": "🚨🀄 BIG PRICE DROP ALERT! 🀄🚨\n\nYour mahjong wishlist just got a little more affordable! 😉💗\n\nWe’ve officially dropped the price on 10 of our gorgeous Sweet Jojo Ma",
-   "url": "https://www.instagram.com/p/DgctriwIPYC/",
-   "src": "instagram"
-  },
-  {
-   "date": "2026-12-01",
-   "brand": "Let's Mahj On",
-   "partner": true,
-   "kind": "sale",
-   "what": "From bold and colorful to classic and chic, there's a little something for every Mahj maven in our lineup!\n\nSwipe through all 14 of our mahjong tile sets, find ",
-   "url": "https://www.instagram.com/p/DgaX28voT1-/",
-   "src": "instagram"
-  },
-  {
    "brand": "Mahjong Studios",
    "what": "Black Friday: 30% off with Mahjong Studios' own Black Friday code, shown on their site now, plus free US shipping over $49.",
    "partner": true,
@@ -2227,6 +2208,15 @@
    "kind": "sale"
   },
   {
+   "date": "2026-12-05",
+   "brand": "Splash of Color",
+   "partner": true,
+   "kind": "launch",
+   "what": "2 new listings: Funny Mahjong, Life Is Short, Buy The Tiles Portable Mahjong Tile Accessory Bag; You've Got Mahj Mail Whimsical Scandi Folk Art Christmas Mahjong Tiles  And Carry Tote",
+   "url": "https://splashofcolorco.com/products/funny-mahjong-life-is-short-buy-the-tiles-portable-mahjong-tile-accessory-bag",
+   "src": "store"
+  },
+  {
    "date": "2026-12-04",
    "brand": "Splash of Color",
    "partner": true,
@@ -2261,15 +2251,6 @@
    "what": "Modern Boho Scandinavian Infusion Custom Round Mahjong Mat",
    "url": "https://splashofcolorco.com/products/modern-boho-scandinavian-infusion-custom-round-mahjong-mat",
    "src": "store"
-  },
-  {
-   "date": "2026-11-29",
-   "brand": "Splash of Color",
-   "partner": true,
-   "kind": "launch",
-   "what": "Pug Lover Chinoiserie Chic Engraved American Mahjong Tiles",
-   "url": "https://splashofcolorco.com/products/pug-lover-chinoiserie-chic-engraved-american-mahjong-tiles",
-   "src": "store"
   }
  ],
  "np_brands": [
@@ -2283,9 +2264,9 @@
   "Bougie Mahjong",
   "Piper Chase Studios"
  ],
- "updatedAt": "2026-12-05T18:30:03+00:00",
+ "updatedAt": "2026-12-06T18:27:55+00:00",
  "sources": {
-  "store_run": "2026-12-05T18:24:14+00:00",
-  "ig_run": "2026-12-05T18:29:54.207079+00:00"
+  "store_run": "2026-12-06T18:23:59+00:00",
+  "ig_run": "2026-12-06T18:27:46.036005+00:00"
  }
 }
