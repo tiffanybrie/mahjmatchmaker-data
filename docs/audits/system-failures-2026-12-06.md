@@ -7,3 +7,8 @@
 
 ## Homepage headline (her ask Dec 3, 70h) still open at Dec 6 11am
 - What stopped it: the fix (non-breaking hyphen in the hero H1) is a Squarespace editor save on her homepage; the line is marked BLOCKED on her yes (asked in chat + hq/now ten Dec 6 10:45am) and no yes has come. This run had no Chrome and did not touch it.
+
+## 6:43pm: Bam Bird screenshot ask was only in chat, not on HQ; chat reported money without "+ ?"
+- Miss: 3 Bam Bird orders (Dec 5 10:08pm, 11:02pm; Dec 6 12:13pm) had no amount. The ask reached her only when she asked "Do you need screenshots?". Main's money reply gave $507.85 without "+ ?".
+- Why: nothing turned a money day's `missing` rows into an HQ ask; the Now-tab totals and the Money KPI used money(total) and never showed unknowns; the sales-check log line joined the missing objects (shown as [object Object]). The daily brain for Dec 6 was also never written.
+- Fix (mechanical): HQ page v1796600679: renderTen builds an ask by itself from every money doc in the last 3 days with `missing`, until filled; mtot() shows "$x + ?" on Now (today/yesterday), Today total, Money KPI (with the brands/counts unknown); log line fixed. Dec 6 brain written; Google-blocked ask put on vip.
