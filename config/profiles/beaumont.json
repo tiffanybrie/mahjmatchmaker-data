@@ -110,6 +110,13 @@
    "Tortoiseshell",
    "Cobalt Blue",
    "Chartreuse"
+  ],
+  "faces_photo": "assets/launches/beaumont-tiles/01-Tile_Beaumont_a.jpg",
+  "faces_crop": [
+   280,
+   720,
+   1720,
+   1680
   ]
  },
  "racks": [
@@ -139,16 +146,165 @@
  "bio": "A lotus pond at dusk: tortoiseshell backs, cobalt stripes and a turtle joker who takes her time.",
  "dealbreaker": "Plain tan and beige mats. Next to her tortoiseshell they disappear. Give her cobalt, green or coral to play against.",
  "her_type": [
-  "Lily (her official pair, Oh My Mahjong)",
-  "Hawthorne (Oh My Mahjong)",
-  "Palomino (Oh My Mahjong)"
+  {
+   "label": "Her official pair",
+   "mat": "Lily",
+   "brand": "Oh My Mahjong",
+   "chips": [
+    "#7fc241",
+    "#2bb5c9"
+   ],
+   "why": "Oh My Mahjong made Lily for Beaumont: lotus pond, herons, and the green and blue from her layers."
+  },
+  {
+   "label": "Cobalt + plum",
+   "mat": "Hawthorne",
+   "brand": "Oh My Mahjong",
+   "chips": [
+    "#2b4da0",
+    "#4a1830"
+   ],
+   "why": "A cobalt border that picks up her blue layer, with warm rattan next to her tortoiseshell."
+  },
+  {
+   "label": "Tortoise + cobalt",
+   "mat": "Palomino",
+   "brand": "Oh My Mahjong",
+   "chips": [
+    "#8a4b22",
+    "#2f6fd0"
+   ],
+   "why": "Warm browns that sit with her tortoiseshell backs, and cobalt blooms for the stripe."
+  }
  ],
- "best_features": [
-  "Lotus flower",
-  "Turtle joker",
-  "Bird bam",
-  "5 dot",
-  "Red dragon",
-  "5 crak"
- ]
+ "best_features": {
+  "_status": "Keys from her approved list (lotus flower, turtle joker, bird bam, 5 dot, red dragon, 5 crak); captions are plain descriptions, for her review.",
+  "shop": "Shop Beaumont at Oh My Mahjong",
+  "top": [
+   "The lotus + the turtle",
+   [
+    "flower-lotus",
+    "joker-turtle"
+   ],
+   "Her lotus flower and her turtle joker"
+  ],
+  "singles": [
+   [
+    "The bird",
+    "bam-1-bird",
+    "Her green<br>bird bam"
+   ],
+   [
+    "The dragon",
+    "dragon-red",
+    "Her red<br>dragon"
+   ],
+   [
+    "The 5 dot",
+    "dot-5",
+    "Her 5 dot"
+   ]
+  ]
+ },
+ "_draft_text_her_approved": {
+  "her_type": [
+   "Lily (her official pair, Oh My Mahjong)",
+   "Hawthorne (Oh My Mahjong)",
+   "Palomino (Oh My Mahjong)"
+  ],
+  "best_features": [
+   "Lotus flower",
+   "Turtle joker",
+   "Bird bam",
+   "5 dot",
+   "Red dragon",
+   "5 crak"
+  ]
+ },
+ "launch_photos": {
+  "hero": "assets/launches/beaumont-tiles/05-Tile_Beaumont_f.jpg",
+  "single": "assets/launches/beaumont-tiles/03-Tile_Beaumont_c.jpg",
+  "all": "assets/launches/beaumont-tiles/02-Tile_Beaumont_b.jpg"
+ },
+ "colors_line": "Tortoiseshell backs with a cobalt and a chartreuse layer, under a white face.",
+ "layers_hand": "see the layers?<br>cobalt + chartreuse, under a tortoiseshell back.",
+ "layers": {
+  "_note": "Dec 5: crop of OMM photo 03 (lone joker tile, all four layers visible).",
+  "img": "assets/social/beaumont-launch/intro/her-colors-layers-crop.jpg",
+  "labels": [
+   [
+    470,
+    300,
+    "White face",
+    "#ebecec"
+   ],
+   [
+    440,
+    345,
+    "Cobalt layer",
+    "#27498f"
+   ],
+   [
+    440,
+    395,
+    "Chartreuse layer",
+    "#898310"
+   ],
+   [
+    420,
+    440,
+    "Tortoiseshell back",
+    "#633314"
+   ]
+  ],
+  "label_y": [
+   340,
+   415,
+   490,
+   565
+  ],
+  "wheel_notes": [
+   [
+    "Tortoiseshell",
+    "deep, warm brown (dark)"
+   ],
+   [
+    "Cobalt",
+    "bold, clear blue"
+   ],
+   [
+    "Chartreuse",
+    "sharp yellow-green"
+   ],
+   [
+    "Bamboo green",
+    "fresh mid green"
+   ],
+   [
+    "Coral pink",
+    "soft, warm pink"
+   ]
+  ]
+ },
+ "first_dates": [
+  "Lily",
+  "Hawthorne",
+  "Palomino"
+ ],
+ "racks_hand": "both Oh My Mahjong, picked for her",
+ "end_cta_html": "<div class=\"pill\" style=\"margin-top:22px;background:var(--pink)\">Comment ALBUM</div><div class=\"pf\" style=\"font-size:32px;margin-top:16px;color:#3c4f73\">or match her up yourself in Find <i>Your</i> Mat-ch&trade;</div>",
+ "omm_launch": {
+  "pair": {
+   "mat": "Lily",
+   "brand": "Oh My Mahjong",
+   "img": "assets/albums/beaumont/adds/oh-my-mahjong-lily-2400.jpg",
+   "together": "assets/launches/lily-mat/02-sk_beaumont_lily_b.jpg",
+   "together_fit": "contain",
+   "together_caption": "Beaumont on Lily. Photo: Oh My Mahjong",
+   "why": "A mat literally made for Beaumont: her lotus pond and herons, in the green and blue of her layers."
+  },
+  "sisters": [],
+  "strong_label": "Strong match potential"
+ },
+ "rack_natural": true
 }

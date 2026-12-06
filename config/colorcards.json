@@ -1960,7 +1960,8 @@
     "Bird & Bamboo Dark Blue"
    ],
    "rack_imgs": {
-    "Oh My Mahjong Tortoise Shell": "assets/racks/card/oh-my-mahjong-tortoise-shell.png"
+    "Oh My Mahjong Tortoise Shell": "assets/racks/card/oh-my-mahjong-tortoise-shell.png",
+    "Oh My Mahjong White Acrylic": "assets/racks/card/oh-my-mahjong-white-acrylic.png"
    },
    "tile": "assets/tiles/album/beaumont.jpg",
    "tag": [
@@ -1975,7 +1976,9 @@
    "mat_imgs": {
     "Lily": "assets/albums/beaumont/adds/oh-my-mahjong-lily-2400.jpg",
     "Elysium": "assets/albums/beaumont/mats/oh-my-mahjong-elysium.jpg",
-    "Larkspur": "assets/albums/beaumont/mats/oh-my-mahjong-larkspur.jpg"
+    "Larkspur": "assets/albums/beaumont/mats/oh-my-mahjong-larkspur.jpg",
+    "Hawthorne": "assets/albums/beaumont/adds/oh-my-mahjong-hawthorne.jpg",
+    "Palomino": "assets/albums/beaumont/mats/oh-my-mahjong-palomino.jpg"
    },
    "shop": "Shop Beaumont · Oh My Mahjong",
    "shop_m": "Shop Beaumont · Oh My Mahjong",
