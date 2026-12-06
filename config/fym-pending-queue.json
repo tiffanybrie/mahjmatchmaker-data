@@ -31,7 +31,7 @@
   },
   {
    "added": "2026-11-07",
-   "brand": "Fait à Main",
+   "brand": "Fait \u00e0 Main",
    "name": "Texas Mon Amour Mat Cream (reuses old handle texas-mon-amour-mat; repoint FYM Green card to -green)",
    "kind": "mat",
    "url": "https://www.faitamainstudio.com/products/texas-mon-amour-mat",
@@ -149,10 +149,80 @@
   {
    "added": "2026-11-12",
    "brand": "(12 partners)",
-   "name": "38 partner items (24 mats + 14 tile sets: Noli June 13, Maison Mahj 4, Mahjong Register 4, Mahj Pit 3, YOLO 3, Britt Mills 2, Mahj Mood 2, Wren 2, YMI 2, Middle & Main 1, Miss Mahjong 1, Soirée 1) staged in config/fym-partner-adds-nov12-coverage.json with photo, colours, own-code link; 11 flagged hidden (packaging/close-up/too far/no photo)",
+   "name": "38 partner items (24 mats + 14 tile sets: Noli June 13, Maison Mahj 4, Mahjong Register 4, Mahj Pit 3, YOLO 3, Britt Mills 2, Mahj Mood 2, Wren 2, YMI 2, Middle & Main 1, Miss Mahjong 1, Soir\u00e9e 1) staged in config/fym-partner-adds-nov12-coverage.json with photo, colours, own-code link; 11 flagged hidden (packaging/close-up/too far/no photo)",
    "kind": "mixed",
    "status": "staged; tile sets need back colour + walls; ships in next small FYM release",
    "source": "partner coverage owner"
+  },
+  {
+   "added": "2026-12-06",
+   "brand": "Let's Be Besties",
+   "name": "Blue Paint Feathers with a Simple Middle Mahjong Mat",
+   "kind": "mat",
+   "holiday": false,
+   "url": "https://letsbebesties.com/products/blue-paint-feathers-with-a-simple-middle-mahjong-mat",
+   "status": "pending photo flags",
+   "source": "partner_launch_watch"
+  },
+  {
+   "added": "2026-12-06",
+   "brand": "Let's Be Besties",
+   "name": "Don't Be Koi STM Artist Mahjong Mat",
+   "kind": "mat",
+   "holiday": false,
+   "url": "https://letsbebesties.com/products/dont-be-koi-stm-artist-mahjong-mat",
+   "status": "pending photo flags",
+   "source": "partner_launch_watch"
+  },
+  {
+   "added": "2026-12-06",
+   "brand": "Let's Be Besties",
+   "name": "Year of the G.O.A.T. STM Artist Mahjong Mat",
+   "kind": "mat",
+   "holiday": false,
+   "url": "https://letsbebesties.com/products/year-of-the-g-o-a-t-stm-artist-mahjong-mat",
+   "status": "pending photo flags",
+   "source": "partner_launch_watch"
+  },
+  {
+   "added": "2026-12-06",
+   "brand": "Let's Be Besties",
+   "name": "Ouro4us STM Artist Mahjong Mat",
+   "kind": "mat",
+   "holiday": false,
+   "url": "https://letsbebesties.com/products/ouro4us-stm-artist-mahjong-mat",
+   "status": "pending photo flags",
+   "source": "partner_launch_watch"
+  },
+  {
+   "added": "2026-12-06",
+   "brand": "Let's Be Besties",
+   "name": "Mahj Tab STM Artist Mahjong Mat",
+   "kind": "mat",
+   "holiday": false,
+   "url": "https://letsbebesties.com/products/mahj-tab-stm-artist-mahjong-mat",
+   "status": "pending photo flags",
+   "source": "partner_launch_watch"
+  },
+  {
+   "added": "2026-12-06",
+   "brand": "Let's Be Besties",
+   "name": "Electric Avenue STM Artist Mahjong Mat",
+   "kind": "mat",
+   "holiday": false,
+   "url": "https://letsbebesties.com/products/electric-avenue-stm-artist-mahjong-mat",
+   "status": "pending photo flags",
+   "source": "partner_launch_watch"
+  },
+  {
+   "added": "2026-12-06",
+   "brand": "Let's Be Besties",
+   "name": "Denim Darling STM Artist Mahjong Mat",
+   "kind": "mat",
+   "holiday": false,
+   "url": "https://letsbebesties.com/products/denim-darling-stm-artist-mahjong-mat",
+   "status": "pending photo flags",
+   "source": "partner_launch_watch"
   }
  ]
 }
