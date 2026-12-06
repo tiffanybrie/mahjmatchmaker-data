@@ -79,4 +79,4 @@
 ## Dec 5 10:04pm: Google report printed "OMM named 0 of 1" and "OMM not named" alarm from one disputed cloud draw, with 4 of 5 runs blocked (Tiffany: misleading)
 - Item fixed: report rule 8 added (docs/reports/GOOGLE-REPORT-RULES.md): blocked = not checked, never a zero or a denominator; OMM cloud line shown as disputed beside her own checks; no OMM alarm from cloud alone.
 - Why it got through: the blocked-is-not-a-zero rule existed for the rate lines but not for the per-brand "named X of N" line or the alarm line, and the OMM disputed status lived only in 00p, not in the report rules.
-- Mechanical fix still open: Duet to search with gl=us and run OMM last (hand-off needed); a report check that fails any "of N" whose N includes a blocked run.
+- Mechanical fix: scripts/checks/google_report_gate.py (fails an OMM cloud line without "disputed", a blocked run not labelled "not checked", "named 0 of N" beside a blocked run); the report rules require it before saving. Still open: Duet gl=us + OMM last.
