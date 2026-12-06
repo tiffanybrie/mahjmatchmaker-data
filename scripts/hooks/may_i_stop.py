@@ -7,6 +7,20 @@ Rule: CLAUDE.md NEVER STOP WORKING."""
 import json, os, sys
 try: d = json.load(sys.stdin)
 except Exception: d = {}
+# Dec 5 2026 10:42pm (Tiffany: "there's no reason to wait and yet you just did"): Main answered her and left two doable asks for a wake
+# 20 minutes later. While docs/HER-ASKS.md has a line NOT marked BLOCKED, the stop is refused again and again (up to 4 times a turn,
+# so a broken tool cannot loop forever); "I answered her and set a wake" is no longer a way out.
+try:
+    _R0=os.environ.get('CLAUDE_PROJECT_DIR') or os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+    _open=[l for l in open(os.path.join(_R0,'docs/HER-ASKS.md'),encoding='utf-8') if l.startswith('- asked ') and 'BLOCKED:' not in l]
+    _cf='/tmp/may_i_stop_count_'+str(d.get('session_id','x'))
+    _n=int(open(_cf).read()) if os.path.exists(_cf) and d.get('stop_hook_active') else 0
+    if _open and _n<4:
+        open(_cf,'w').write(str(_n+1))
+        print('YOU MAY NOT STOP. Her asks are open and doable right now. Do line 1 in THIS turn; a wake is only a safety net, never the plan. '
+              'Only a line marked "BLOCKED: <what only she can do>" (and she has been told) may be left.\n'+''.join(_open[:4]),file=sys.stderr); sys.exit(2)
+except SystemExit: raise
+except Exception: pass
 if d.get('stop_hook_active'): sys.exit(0)
 # Dec 1 2026 (Lemondrop page sat 6 days after approval): an approved brand with no live code page blocks the stop.
 try:
