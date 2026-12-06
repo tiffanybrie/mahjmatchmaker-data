@@ -1,0 +1,60 @@
+{
+ "run": "2026-12-05T20:37 ET slot (read ~20:30-20:50)",
+ "handles_checked": [
+  "ohmymahjong",
+  "bambirdboutique",
+  "missmahjongofficial",
+  "myfairmahjong",
+  "bespoke_mahjong",
+  "andersruffdesignco",
+  "peacelovemahjong",
+  "bird_and_bamboo",
+  "mahj_mood",
+  "minimahjer",
+  "charlestonmahjongclub",
+  "brittmillsdesign",
+  "tigre_de_tartan"
+ ],
+ "with_stories": [
+  "ohmymahjong",
+  "bambirdboutique",
+  "myfairmahjong",
+  "bespoke_mahjong",
+  "andersruffdesignco",
+  "peacelovemahjong",
+  "mahj_mood",
+  "minimahjer",
+  "charlestonmahjongclub",
+  "brittmillsdesign",
+  "tigre_de_tartan"
+ ],
+ "no_story": [
+  "missmahjongofficial",
+  "bird_and_bamboo"
+ ],
+ "frames_read": "about 62",
+ "finds": [
+  {
+   "brand": "Tigre de Tart\u00e1n",
+   "item": "New storage box with needlepoint canvas lid (teaser, email signup, no price/date)",
+   "found": "2026-12-05T20:50",
+   "img": "assets/launches/tigre-de-tartan-storage-box/story-teaser-2026-12-05.png"
+  }
+ ],
+ "already_logged_not_new": [
+  "Peace Love 12 Days Day 3 20% kids sets (12:50pm)",
+  "Charleston Day 2 + Apres Ski bundle in stock (8:35am)",
+  "Mahj Mood plum racks in stock (12/2)",
+  "Britt Mills Plumage presale 12/7 (1:40pm)"
+ ],
+ "skipped": [
+  "customer reposts (OMM, My Fair, Bespoke, Anders, Mini Mahjer, Mahj Mood, Britt Mills)",
+  "Bespoke 'on sale now' link on a customer repost (social sale, no end date)",
+  "OMM shipping deadlines/Sleigh promo/Oh My Madness",
+  "Bam Bird holiday open play reel",
+  "PLM Nutcracker charity weekend",
+  "Britt Mills rebrand/quotes",
+  "TdT Paige Spearin x TdT Apres Mahj frames (excluded), Drenched contest (giveaway)"
+ ],
+ "no_push": "catalog-only rule (Nov 12); undated teaser, not NOW"
+}
