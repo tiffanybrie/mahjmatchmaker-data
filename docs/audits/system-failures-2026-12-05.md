@@ -92,3 +92,8 @@
 - Why: each wake wrote the next wake's list from memory; her direct asks had no higher rank than Claude's own lines; OVERDUE has 269 lines and the stop hook showed only the 6 newest; in the Main session the repo hooks (front door, stop hook) are not loaded at all (session starts in /home/claude, settings live in the repo folder).
 - Mechanical fix: docs/HER-ASKS.md + scripts/checks/next_job.py (her asks first, oldest first, LATE after 24h); may_i_stop.py refuses the stop while an ask is open; hooks installed at /home/claude/.claude/settings.json (NOT yet seen firing: check the next message); CLAUDE.md rule HER ASKS FIRST.
 - Also wrong today: Main told her "nothing flagged it" after reading one OVERDUE line instead of grepping the file.
+
+## NEC tag missed the report table with the $0 brands (Tiffany Dec 5 10:37pm)
+- Miss: NEC went on the today list, day table and shift rows; the brand report table (the one listing $0 brands) builds its name cell separately and was skipped.
+- Why: the edit was published without opening the page ("not visually verified" was written down and left). Fix: tag added to the report table and LOOKED AT in Chrome (Averill, Bespoke, Bird Bam, Brewtifully, Besties, Noli June, Spools tagged on $0 rows).
+- Found while looking: "Brewtifully" (1 sale) and "Brewtifully (Tracy Dawn Brewer)" ($0) are the same brand under two names = a false zero. On HER-ASKS.
