@@ -922,9 +922,22 @@
    ]
   },
   "works_for_holiday": {
+   "bam-bird-boutique--plaid-neoprene-green-with-pink": [
+    "green",
+    "dark"
+   ],
    "luxe-mahjong--the-polo-club": [
     "dark",
     "yellow"
+   ],
+   "bam-bird-boutique--plaid-neoprene-green-and-blue": [
+    "green",
+    "dark",
+    "simple"
+   ],
+   "oh-my-mahjong--dapper-2": [
+    "purple",
+    "dark"
    ],
    "oh-my-mahjong--dapper-1-retired": [
     "earthy"
@@ -937,19 +950,6 @@
     "green",
     "florals",
     "brights"
-   ],
-   "bam-bird-boutique--plaid-neoprene-green-and-blue": [
-    "green",
-    "dark",
-    "simple"
-   ],
-   "bam-bird-boutique--plaid-neoprene-green-with-pink": [
-    "green",
-    "dark"
-   ],
-   "oh-my-mahjong--dapper-2": [
-    "purple",
-    "dark"
    ]
   }
  },
