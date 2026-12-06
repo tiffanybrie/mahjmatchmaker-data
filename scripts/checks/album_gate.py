@@ -68,6 +68,13 @@ def check(s):
     rec = record(s)
     if rec is None:
         return [f'[0] no album record config/album-records/{s}.json'], proof
+    # [0t] Tiffany Dec 5 2026 11:04pm (Mahj Pit Merry Merry cancelled after a review page was built): "they are TRAVEL tiles and we
+    # don't match travel tiles to full size mats." A travel / mini set never gets an album; a cancelled record never comes back.
+    if rec.get('status', '').upper().startswith('CANCELLED'):
+        return [f"[0t] {s} is CANCELLED by Tiffany ({rec.get('cancelled','')}): never rebuild, re-surface or publish it"], proof
+    import re as _re
+    if _re.search(r'(?i)\btravel[- ]?size|\btravel (tiles?|set)|\bmini (tiles?|set)', ' '.join(str(rec.get(k, '')) for k in ('_about', 'name', 'spec', 'notes'))) and not rec.get('travel_ok_by_tiffany'):
+        bad.append(f"[0t] {s} reads as a TRAVEL / mini tile set: no album for travel tiles on full-size mats (her rule Dec 5). Stop before any work.")
     # [0] tile photo approved by her in chat (Playbook step 0, Nov 8 1:37pm)
     from tile_photo_check import problem as tp_problem, tile_photo
     tpp = tp_problem(s)

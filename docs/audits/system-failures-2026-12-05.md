@@ -102,3 +102,7 @@
 - Miss: the pasted fallback in Squarespace (what the page shows before/without the live swap, and what Google reads) had a repo-relative image path and plain Averill links; her browser showed that copy at 10:10pm.
 - Why: publishes only moved live.json; the fallback was re-pasted by hand "about weekly" and nobody owned it; Main verified the live block and called the image fixed without looking at the page she was looking at.
 - Mechanical fix: site_brand_watch_publish.py rebuilds page-block-loader.html on every publish and adds an OVERDUE line to paste it; pasted + saved in Squarespace tonight; public page read back: 0 relative images, every image 200, Averill links carry /discount/MAHJMATCH.
+
+## Merry Merry: a travel-tile album was built and sent for review; step 3b printed one letter per comma (Tiffany Dec 5 11:04-11:08pm)
+- Miss 1: the record itself said "travel size" and an album was still built, with Facebook research MISSING. Why: nothing checked tile size before album work. Fix: album_gate [0t] fails any travel/mini set and any CANCELLED record.
+- Miss 2: review page step "3b Mat discovery" joined a sentence letter by letter (misses_added was a string, the builder expected a list). Why: nobody looked at the built review page top to bottom. Fix: build_review.py accepts either; Merry Merry's page is not republished (cancelled).
