@@ -9215,6 +9215,102 @@
    "gallery_only": true,
    "src": "gallery_sync fym-v125-sync",
    "why": "saturated orange 0%, peach 1% of the photo (cream/beige read as orange) saturated yellow 0% (cream read as yellow)"
+  },
+  "let-s-mahj-on--let-s-get-wild-cheetah": {
+   "drop": [
+    "orange",
+    "yellow"
+   ],
+   "gallery_only": true,
+   "src": "gallery_sync fym-v125-sync",
+   "why": "saturated orange 0%, peach 0% of the photo (cream/beige read as orange) saturated yellow 0% (cream read as yellow)"
+  },
+  "let-s-mahj-on--let-s-get-wild-safari": {
+   "drop": [
+    "orange",
+    "yellow"
+   ],
+   "gallery_only": true,
+   "src": "gallery_sync fym-v125-sync",
+   "why": "saturated orange 0%, peach 0% of the photo (cream/beige read as orange) saturated yellow 0% (cream read as yellow)"
+  },
+  "let-s-mahj-on--let-s-get-wild-safari-border": {
+   "drop": [
+    "orange",
+    "yellow"
+   ],
+   "gallery_only": true,
+   "src": "gallery_sync fym-v125-sync",
+   "why": "saturated orange 0%, peach 0% of the photo (cream/beige read as orange) saturated yellow 0% (cream read as yellow)"
+  },
+  "let-s-mahj-on--let-s-get-wild-zebra": {
+   "drop": [
+    "orange",
+    "yellow"
+   ],
+   "gallery_only": true,
+   "src": "gallery_sync fym-v125-sync",
+   "why": "saturated orange 0%, peach 0% of the photo (cream/beige read as orange) saturated yellow 0% (cream read as yellow)"
+  },
+  "brewtifully--flourish": {
+   "drop": [
+    "yellow"
+   ],
+   "gallery_only": true,
+   "src": "gallery_sync fym-v125-sync",
+   "why": " saturated yellow 2% (cream read as yellow)"
+  },
+  "brewtifully--dear-valentine": {
+   "drop": [
+    "orange",
+    "yellow"
+   ],
+   "gallery_only": true,
+   "src": "gallery_sync fym-v125-sync",
+   "why": "saturated orange 2%, peach 2% of the photo (cream/beige read as orange) saturated yellow 0% (cream read as yellow)"
+  },
+  "brewtifully--sugar-cookie-valentine": {
+   "drop": [
+    "yellow"
+   ],
+   "gallery_only": true,
+   "src": "gallery_sync fym-v125-sync",
+   "why": " saturated yellow 0% (cream read as yellow)"
+  },
+  "averill-mahjong--monet-s-garden": {
+   "drop": [
+    "orange",
+    "yellow"
+   ],
+   "gallery_only": true,
+   "src": "gallery_sync fym-v125-sync",
+   "why": "saturated orange 3%, peach 8% of the photo (cream/beige read as orange) saturated yellow 0% (cream read as yellow)"
+  },
+  "let-s-be-besties--the-fuchsia-affair": {
+   "drop": [
+    "orange",
+    "yellow"
+   ],
+   "gallery_only": true,
+   "src": "gallery_sync fym-v125-sync",
+   "why": "saturated orange 0%, peach 0% of the photo (cream/beige read as orange) saturated yellow 0% (cream read as yellow)"
+  },
+  "mahjong-by-si--mardi-gras-belle": {
+   "drop": [
+    "orange",
+    "yellow"
+   ],
+   "gallery_only": true,
+   "src": "gallery_sync fym-v125-sync",
+   "why": "saturated orange 0%, peach 0% of the photo (cream/beige read as orange) saturated yellow 1% (cream read as yellow)"
+  },
+  "mahjong-by-si--abstract-gallery": {
+   "drop": [
+    "yellow"
+   ],
+   "gallery_only": true,
+   "src": "gallery_sync fym-v125-sync",
+   "why": " saturated yellow 2% (cream read as yellow)"
   }
  },
  "checked_kept": {
