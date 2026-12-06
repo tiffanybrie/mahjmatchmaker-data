@@ -70,3 +70,8 @@
 - Miss: the zero-sale partner list shipped Dec 5 8:36am only in the "How the brands are shifting" card at the bottom of Money. The Affiliate report table at the top (the one she reads) filtered out any brand with 0 orders, so a brand that stopped selling just vanished from it.
 - Why it got through: her ask was built into one card, not into the standard for every table; no check lists the Money tab's tables and asks if zeros show.
 - Fix: HQ page 8:40pm: the report table now appends every live/approved partner with no sale in the chosen period as 0 orders / $0.00. TODO gate: scripts/checks should load HQ and fail if a live partner is missing from the report table for Today.
+
+## Splash of Color counted as a Dec 5 order that did not exist (Tiffany Dec 5 8:38pm screenshot: newest Splash order is #6507, Dec 1 11:51pm; "I don't see a splash of color from today")
+- Miss: the 12:04pm sales check read a 'referral order has been approved' email (10:21am) as a NEW order. It was the approval notice for Dec 1 #6507 ($3.40, now Approved). Four runs carried it as "1 order, amount ?", and Main asked her for a screenshot of a sale that never happened.
+- Why it got through: an email-only brand is counted from the email alone, and approval emails look like order emails. Nothing compares the email's order number/date to the day.
+- Fix: removed from money/2026-12-05 (sales 26 -> 25, missing empty). Rule for the sales-check task + MONEY-IN-CLOUD.md: an 'approved' / 'paid' email is NOT an order; count an email-only order only if it names an order number created that day; log the number. Needs her Mac approval to put in the task prompt (already on OVERDUE with the trim).
