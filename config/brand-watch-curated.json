@@ -5429,6 +5429,34 @@
    "hidden": true,
    "approved": null,
    "tag": "sale"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-06T12:46",
+   "date": "2026-12-06",
+   "day": "Sun 12/6",
+   "brand": "Charleston Mahjong Club",
+   "what": "Day 3 of 12 Days of Mahj-mas: a free change purse with a $50 purchase.",
+   "source": "IG story Sun 12/6",
+   "source_kind": "social",
+   "hidden": true,
+   "approved": null,
+   "tag": "sale"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-06T12:46",
+   "date": "2026-12-06",
+   "day": "Sun 12/6",
+   "brand": "Peace Love Mahjong",
+   "what": "Day 4 of 12 Days of Merry Mahj: 30% off Holiday Mahjong Mats with code HOLMATS30.",
+   "source": "IG story Sun 12/6",
+   "source_kind": "social",
+   "hidden": true,
+   "approved": null,
+   "tag": "sale"
   }
  ],
  "nonpartners": [
@@ -5530,7 +5558,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-06T00:04",
+ "updated": "2026-12-06T12:46",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",

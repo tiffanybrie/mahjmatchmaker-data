@@ -1,0 +1,16 @@
+{
+ "run": "2026-12-06T12:37 ET slot (read ~12:40-12:46)",
+ "handles_checked": ["ohmymahjong","bambirdboutique","missmahjongofficial","myfairmahjong","bespoke_mahjong","andersruffdesignco","peacelovemahjong","bird_and_bamboo","mahj_mood","minimahjer","charlestonmahjongclub","brittmillsdesign","tigre_de_tartan","nolijunemahjong"],
+ "with_stories": ["ohmymahjong","bambirdboutique","bespoke_mahjong","andersruffdesignco","peacelovemahjong","bird_and_bamboo","mahj_mood","minimahjer","charlestonmahjongclub","brittmillsdesign","tigre_de_tartan","nolijunemahjong"],
+ "no_story": ["missmahjongofficial","myfairmahjong"],
+ "frames_read": "about 75",
+ "finds": [
+  {"brand": "Peace Love Mahjong", "item": "12 Days of Merry Mahj Day 4 (Sun 12/6): 30% off Holiday Mahjong Mats, code HOLMATS30", "kind": "sale (social, hidden, pending her yes)", "found": "2026-12-06T12:46"},
+  {"brand": "Charleston Mahjong Club", "item": "Day 3 of 12 Days of Mahj-mas (Sun 12/6): free change purse with $50 purchase", "kind": "sale (social, hidden, pending her yes)", "found": "2026-12-06T12:46"}
+ ],
+ "already_logged_not_new": ["Anders Ruff Something Blue (launched 12/2)", "Mahj Mood plum racks in stock (12/2, repost)", "Britt Mills Plumage presale 12/7"],
+ "skipped": ["customer reposts (OMM, Bespoke, Anders, Bird & Bamboo, Mini Mahjer, Mahj Mood, Britt Mills, Noli June Hanukkah)", "OMM community/teacher program/Oh My Madness", "Bam Bird Holiday Open Play event reel", "Bespoke automatic tables promo reel", "Britt Mills quotes and rebrand preview", "TdT Paige Spearin x TdT Apres Mahj frames (excluded), highlights reminder, Sunday greeting"],
+ "not_checked_extra": "No dated Dec 7-13 partner beyond A tier + Britt Mills, TdT, Noli June; Bespoke and My Fair are in A.",
+ "no_push": "catalog-only rule (Nov 12); sales from stories are hidden pending her yes",
+ "screenshots": "none saved: both finds are promo graphics, not product/teaser frames"
+}
