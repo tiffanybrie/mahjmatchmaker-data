@@ -65,3 +65,8 @@
 - Miss: Bam Bird's row had 4 of 5 amounts unknown but no `unknown` field, so HQ printed $33.30 over 5 orders and a false $6.66 per order, with no '+4?'. Splash showed '? (1)' only because its commission was null. And no ask for her screenshots was on hq/now; Main had only said it in chat.
 - Why it got through: the sales check wrote missing[] but the HQ table reads brand.unknown; nothing checked the two agree. Nothing required an HQ ask for a brand with unknown amounts.
 - Mechanical fix: scripts/checks/money_check_gate.py now FAILS when a missing[] brand's row has a commission total but no `unknown`, and (with --hq-now) when no ten/vip ask names the brand. Money doc v8 + hq/now ten item 'money-amounts-bam-splash' written 8:40pm. TODO: the sales-check task prompt should set unknown and the ask itself (needs her Mac approval, already on OVERDUE with the trim).
+
+## HQ Money report table left out brands with no sales (Tiffany Dec 5 8:36pm: "I thought HQ was also supposed to record zeros for brands not selling... mentioned this yesterday")
+- Miss: the zero-sale partner list shipped Dec 5 8:36am only in the "How the brands are shifting" card at the bottom of Money. The Affiliate report table at the top (the one she reads) filtered out any brand with 0 orders, so a brand that stopped selling just vanished from it.
+- Why it got through: her ask was built into one card, not into the standard for every table; no check lists the Money tab's tables and asks if zeros show.
+- Fix: HQ page 8:40pm: the report table now appends every live/approved partner with no sale in the chosen period as 0 orders / $0.00. TODO gate: scripts/checks should load HQ and fail if a live partner is missing from the report table for Today.
