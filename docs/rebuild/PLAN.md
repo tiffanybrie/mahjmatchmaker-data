@@ -12,7 +12,7 @@ Rules for this branch:
 
 | # | Step | Target date | Status |
 |---|------|-------------|--------|
-| 1 | Sort OVERDUE: dead/duplicate, waiting on Tiffany, Claude can do (owner + date) | Dec 6 | not started |
+| 1 | Sort OVERDUE: dead/duplicate, waiting on Tiffany, Claude can do (owner + date) | Dec 6 | first pass done (overdue-sort.md); check the 51 done/stale and the 44 waiting-on-her lines next |
 | 2 | Album and content ledger, Beaumont as row 1, launch gate reads it | Dec 7 | not started |
 | 3 | Partner ledger as the source (from the Dec 3 draft) | Dec 8 | not started |
 | 4 | Product ledger with an owner and a daily number | Dec 9 | not started |
