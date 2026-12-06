@@ -21495,14 +21495,13 @@
    "code": "/lets-mahj-on-discount-code",
    "secs": [
     "blue",
-    "green",
-    "pastel"
+    "neutral"
    ],
    "img_commit": "fe99ee42279ed0dfa71354fed9b4df1665bd1dc7",
-   "eye": 0,
+   "eye": 1,
    "added": "fym-v125-sync",
    "ret": 0,
-   "note": "fym-v125-sync (gallery_sync.py): photo = FYM v125 m/3686.webp (<= 640px, never upscaled); sections = FYM colours ['blue', 'green'] mapped by the measured photo (shares {'blue': np.float64(69.9), 'green': np.float64(17.9), 'teal': np.float64(7.3), 'neutral': np.float64(2.7)}); measured also-colours + accents by build_v5.py."
+   "note": "fym-v125-sync (gallery_sync.py): photo = FYM v125 m/3686.webp (<= 640px, never upscaled); sections = FYM colours ['blue'] mapped by the measured photo (shares {'blue': np.float64(69.9), 'green': np.float64(17.9), 'teal': np.float64(7.3), 'neutral': np.float64(2.7)}); colour fix: navy and sky-blue leaf border on white; no green (Dec 6 gallery QA: the aqua leaves read green); measured also-colours + accents by build_v5.py."
   },
   {
    "img": "let-s-mahj-on--let-s-get-wild-zebra",

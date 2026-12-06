@@ -929,8 +929,11 @@
     "dark",
     "yellow"
    ],
-   "sunday-mahjong--rattan": [
-    "earthy"
+   "tigre-de-tartan--estate-sale": [
+    "red",
+    "green",
+    "florals",
+    "brights"
    ],
    "bam-bird-boutique--plaid-neoprene-green-and-blue": [
     "green",
@@ -945,11 +948,8 @@
     "purple",
     "dark"
    ],
-   "tigre-de-tartan--estate-sale": [
-    "red",
-    "green",
-    "florals",
-    "brights"
+   "sunday-mahjong--rattan": [
+    "earthy"
    ]
   }
  },
@@ -1781,7 +1781,7 @@
   },
   "green": {
    "primary": 254,
-   "also": 392,
+   "also": 391,
    "accent": 71
   },
   "teal": {
@@ -1801,7 +1801,7 @@
   },
   "neutral": {
    "primary": 174,
-   "also": 267,
+   "also": 268,
    "accent": 91
   },
   "earthy": {
@@ -1826,7 +1826,7 @@
   },
   "pastel": {
    "primary": 0,
-   "also": 308,
+   "also": 307,
    "accent": 0
   },
   "brights": {
@@ -1860,16 +1860,16 @@
   "red": 227,
   "orange": 229,
   "yellow": 122,
-  "green": 717,
+  "green": 716,
   "teal": 175,
   "blue": 769,
   "purple": 192,
-  "neutral": 532,
+  "neutral": 533,
   "earthy": 559,
   "dark": 281,
   "bw": 13,
   "simple": 236,
-  "pastel": 308,
+  "pastel": 307,
   "brights": 429,
   "florals": 47,
   "animal": 35,
@@ -1882,16 +1882,16 @@
   "red": 230,
   "orange": 232,
   "yellow": 127,
-  "green": 730,
+  "green": 729,
   "teal": 181,
   "blue": 780,
   "purple": 195,
-  "neutral": 537,
+  "neutral": 538,
   "earthy": 563,
   "dark": 283,
   "bw": 13,
   "simple": 238,
-  "pastel": 317,
+  "pastel": 316,
   "brights": 441,
   "florals": 50,
   "animal": 35,
