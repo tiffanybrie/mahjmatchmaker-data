@@ -80,3 +80,9 @@
 - Item fixed: report rule 8 added (docs/reports/GOOGLE-REPORT-RULES.md): blocked = not checked, never a zero or a denominator; OMM cloud line shown as disputed beside her own checks; no OMM alarm from cloud alone.
 - Why it got through: the blocked-is-not-a-zero rule existed for the rate lines but not for the per-brand "named X of N" line or the alarm line, and the OMM disputed status lived only in 00p, not in the report rules.
 - Mechanical fix: scripts/checks/google_report_gate.py (fails an OMM cloud line without "disputed", a blocked run not labelled "not checked", "named 0 of N" beside a blocked run); the report rules require it before saving. Still open: Duet gl=us + OMM last.
+
+## Beaumont went live with no social kit (Tiffany Dec 5 10:28pm)
+- Miss: Beaumont live Dec 3 with no profile carousel, stories, reel or HQ Social card; the gap was on OVERDUE from Dec 4 8:49am ("start now") and sat 37 hours after a 9:35am profile-fill commit.
+- Why it got through: album_gate --golive checked slot + profile approval but nothing required the launch kit; the OVERDUE line was never worked first.
+- Mechanical fix: album_gate.py golive [10f] now fails without caption, carousel, story and reel cover in assets/social/<set>-launch/.
+- Still open: build Beaumont's carousel, stories, reel + cover, HQ Social card (OVERDUE, Main).

@@ -242,6 +242,14 @@ def golive(s):
     sys.path.insert(0, R + 'scripts/albumreview')
     import bringins as BI
     bad = []
+    # [10f] Dec 5 2026 (Tiffany 10:28pm: "how did Beaumont go live without the carousel/stories/reel?"): the kit was in the
+    # checklist but nothing refused go-live without it. assets/social/<set>-launch/ must hold caption, carousel, story, reel cover.
+    _kn = s.replace('_', '-')
+    _kd = R + f'assets/social/{_kn}-launch/'
+    _have = os.listdir(_kd) if os.path.isdir(_kd) else []
+    for _need, _pat in (('caption', 'ig-caption.txt'), ('carousel', 'carousel'), ('story', 'story'), ('reel cover', 'cover')):
+        if not any(_pat in f for f in _have):
+            bad.append(f"[10f] launch kit missing {_need} in assets/social/{_kn}-launch/ (carousel + every-slide stories + reel with cover are built BEFORE go-live)")
     for e in (record(s) or {}).get('bringins', []):
         m = BI.missing(e)
         if m: bad.append(f"[10b] bring-in {e.get('mat')} ({e.get('brand')}, route {e.get('route')}) still needs: " + ', '.join(m))
