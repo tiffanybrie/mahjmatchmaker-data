@@ -918,6 +918,44 @@
   {
    "partner": true,
    "urgency": "NOW",
+   "found": "2026-12-07T09:24",
+   "date": "2026-12-07",
+   "day": "Mon 12/7",
+   "time": "LIVE now",
+   "brand": "Mac + Miller Mahjong",
+   "what": "New on their site: Perfectly Imperfect Red, White, & Blues Collection Tile Set - Shoreline Blue.",
+   "tag": "tiles",
+   "new": true,
+   "buy": "https://www.macandmillermahjong.com/products/perfectly-imperfect-red-white-blues-collection-tile-set-shoreline-blue",
+   "url": "https://www.macandmillermahjong.com/products/perfectly-imperfect-red-white-blues-collection-tile-set-shoreline-blue",
+   "img": "https://cdn.shopify.com/s/files/1/0957/7991/4038/files/red-white-blues-collection-tile-set-tiles-806.webp?v=1780610094",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "brand_watch_autoadd (store read, no judgement step)",
+   "handles": [
+    "perfectly-imperfect-red-white-blues-collection-tile-set-shoreline-blue"
+   ]
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-07T09:45",
+   "date": "2026-12-07",
+   "day": "Mon 12/7",
+   "time": "LIVE now",
+   "brand": "Oh My Mahjong",
+   "what": "Lotus Cove Mat in Tube is back in stock.",
+   "tag": "mat",
+   "restock": true,
+   "buy": "https://www.ohmymahjong.com/products/lotus-cove-mat-in-tube",
+   "url": "https://www.ohmymahjong.com/products/lotus-cove-mat-in-tube",
+   "img": "https://cdn.shopify.com/s/files/1/0680/9639/3500/files/lotus-cove-mat-in-tube-3067585.jpg?v=1793772310",
+   "source": "store",
+   "source_kind": "store"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
    "found": "2026-12-05T12:12",
    "date": "2026-12-05",
    "day": "Sat 12/5",
@@ -5381,12 +5419,11 @@
    "what": "Buy one mat, get the second 50% off. Ends tonight, Sat 12/5 (taken off in the cart).",
    "time": "Ends tonight, Sat 12/5",
    "ends": "2026-12-05",
-   "hidden": true,
+   "hidden": false,
    "buy": "https://mahjmood.com/collections/mats",
    "url": "https://mahjmood.com",
    "source": "Mahj Mood homepage banner Sat 12/5",
-   "save_note": "Whether MAHJMATCH works on top of this sale is not confirmed. Shop through our link.",
-   "hidden": false
+   "save_note": "Whether MAHJMATCH works on top of this sale is not confirmed. Shop through our link."
   },
   {
    "date": "2026-12-05",
@@ -5563,7 +5600,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-07T00:05",
+ "updated": "2026-12-07T09:45",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",

@@ -1,18 +1,13 @@
-# Partner launches & restocks (2026-12-06 23:24 UTC)
+# Partner launches & restocks (2026-12-07 14:24 UTC)
 
-## Since last run: 10 to act on
-- **NEW** Let's Be Besties · Blue Paint Feathers with a Simple Middle Mahjong Mat (mat) · https://letsbebesties.com/products/blue-paint-feathers-with-a-simple-middle-mahjong-mat
-- **NEW VARIANT** Let's Be Besties · Don't Be Koi STM Artist Mahjong Mat (mat) · Neoprene (31.5") · https://letsbebesties.com/products/dont-be-koi-stm-artist-mahjong-mat
-- **NEW VARIANT** Let's Be Besties · Year of the G.O.A.T. STM Artist Mahjong Mat (mat) · Neoprene (31.5") · https://letsbebesties.com/products/year-of-the-g-o-a-t-stm-artist-mahjong-mat
-- **NEW VARIANT** Let's Be Besties · Ouro4us STM Artist Mahjong Mat (mat) · Neoprene (31.5") · https://letsbebesties.com/products/ouro4us-stm-artist-mahjong-mat
-- **NEW VARIANT** Let's Be Besties · Mahj Tab STM Artist Mahjong Mat (mat) · Neoprene (31.5") · https://letsbebesties.com/products/mahj-tab-stm-artist-mahjong-mat
-- **NEW VARIANT** Let's Be Besties · Electric Avenue STM Artist Mahjong Mat (mat) · Neoprene (31.5") · https://letsbebesties.com/products/electric-avenue-stm-artist-mahjong-mat
-- **NEW VARIANT** Let's Be Besties · Denim Darling STM Artist Mahjong Mat (mat) · Neoprene (31.5") · https://letsbebesties.com/products/denim-darling-stm-artist-mahjong-mat
-- **NEW** Splash of Color · Mahjong Camping Glamping Mini Mahjong Travel Set SingleLayer Engraved Tiles (travel tiles) · https://splashofcolorco.com/products/mahjong-camping-glamping-mini-mahjong-travel-set-singlelayer-engraved-tiles
-- **NEW** Splash of Color · Mahjong Camping Mini Custom Mahjong Mat (travel mat) · https://splashofcolorco.com/products/mahjong-camping-mini-custom-mahjong-mat
-- **NEW** Splash of Color · RV Camping 4Layer American Engraved Mahjong Tiles  Blue  Green (tiles) · https://splashofcolorco.com/products/rv-camping-4layer-american-engraved-mahjong-tiles-blue-green
+## Since last run: 4 to act on
+- **RESTOCK** Oh My Mahjong · Lotus Cove Mat in Tube (mat) · Default Title · https://www.ohmymahjong.com/products/lotus-cove-mat-in-tube
+- **RESTOCK** Britt Mills · Plumage II Neoprene Mahjong Mat [PRE-ORDER] (mat) · 32" x 32" · https://brittmillsdesign.com/products/plumage-ii-neoprene-mahjong-mat
+- **RESTOCK** Britt Mills · Plumage Neoprene Mahjong Mat [PRE-ORDER] (mat) · 32" x 32" · https://brittmillsdesign.com/products/plumage-neoprene-mahjong-mat
+- **NEW** Mac + Miller Mahjong · Perfectly Imperfect Red, White, & Blues Collection Tile Set - Shoreline Blue (tiles) · https://www.macandmillermahjong.com/products/perfectly-imperfect-red-white-blues-collection-tile-set-shoreline-blue
 
 ## Created/published in the last 7 days (tiles, mats, racks)
+- 2026-12-07 · Mac + Miller Mahjong · Perfectly Imperfect Red, White, & Blues Collection Tile Set - Shoreline Blue (tiles) · available · https://www.macandmillermahjong.com/products/perfectly-imperfect-red-white-blues-collection-tile-set-shoreline-blue
 - 2026-12-06 · Let's Be Besties · Blue Paint Feathers with a Simple Middle Mahjong Mat (mat) · available · https://letsbebesties.com/products/blue-paint-feathers-with-a-simple-middle-mahjong-mat
 - 2026-12-06 · Let's Be Besties · Whimsical Swan Wanda Viola Artist Mahjong Mat - Leatherette (mat) · available · https://letsbebesties.com/products/whimsical-swan-wanda-viola-artist-mahjong-mat-leatherette
 - 2026-12-06 · Let's Be Besties · Whimsical Peonies in Vase Wanda Viola Artist Mahjong Mat - Leatherette (mat) · available · https://letsbebesties.com/products/whimsical-peonies-in-vase-wanda-viola-artist-mahjong-mat-leatherette
@@ -36,7 +31,7 @@
 - 2026-12-04 · Anders Ruff · Puppy Love Mahjong Tile Set - Coming soon! (tiles) · available · PREORDER/COMING SOON · https://shop.andersruff.com/products/puppy-love-mahjong-tile-set
 - 2026-12-04 · Bespoke Mahjong · Bespoke X Brooks Brothers Travel Tiles Kit - OXFORD WHITE (travel tiles) · NOT available · https://www.bespokemahjong.com/products/bespoke-x-gray-malin-travel-tiles-kit-getaway-dogs-copy
 - 2026-12-04 · Bespoke Mahjong · DOUBLE-SIDED MAT | Double the Fun/Bespoke x Brooks Brothers - OXFORD CLASSIC (mat) · NOT available · https://www.bespokemahjong.com/products/double-sided-mat-double-the-fun-bespoke-x-brooks-brothers-oxford-classic
-- 2026-12-04 · Bespoke Mahjong · Bespoke X Brooks Brothers Mahjong Tiles - Oxford White (tiles) · NOT available · https://www.bespokemahjong.com/products/bespoke-x-brooks-brothers-mahjong-tiles-bright-white
+- 2026-12-04 · Bespoke Mahjong · Bespoke X Brooks Brothers Mahjong Tiles (tiles) · NOT available · https://www.bespokemahjong.com/products/bespoke-x-brooks-brothers-mahjong-tiles-bright-white
 - 2026-12-04 · Let's Mahj On · Game.Set.Mahj! Tennis Mahjong Mat (mat) · available · https://www.letsmahj-on.com/products/game-set-mahj-mahjong-mat
 - 2026-12-04 · Let's Mahj On · Let's Get Wild! Cheetah Mahjong Mat (mat) · available · https://www.letsmahj-on.com/products/wild-cheetah-mahjong-mat
 - 2026-12-04 · Let's Mahj On · Let's Get Wild! Safari Mahjong Mat (mat) · available · https://www.letsmahj-on.com/products/lets-get-wild-wild-safari-mahjong-mat
@@ -124,9 +119,6 @@
 - 2026-11-30 · YOLO Mahjong · Pastel Hydrangea Custom Round Mahjong Mat (Ship Folded) (mat) · available · https://yolomahjong.com/products/pastel-hydrangea-custom-round-mahjong-mat-ship-folded
 - 2026-11-30 · Splash of Color · Modern Boho Scandinavian Infusion Custom Round Mahjong Mat (mat) · available · https://splashofcolorco.com/products/modern-boho-scandinavian-infusion-custom-round-mahjong-mat
 - 2026-11-30 · Brewtifully · Mahjong Mat SleekSurface (Made in USA) Grandma’s treasure (mat) · available · https://shop.brewtifully.com/products/mahjong-mat-sleeksurface-made-in-usa-grandma-s-treasure
-- 2026-11-29 · Bespoke Mahjong · COMING SOON - FLIRTY LEOPARDS (tiles) · available · PREORDER/COMING SOON · https://www.bespokemahjong.com/products/coming-soon-flirty-leopards
-- 2026-11-29 · Hip Hip Mahjong · Too Savvy for School Mahjong Mat (mat) · available · https://www.hiphipmahjong.com/products/too-savvy-for-school-mahjong-mat
-- 2026-11-29 · Tigre de Tartán · Merry Merry Holiday Travel Tiles - Mahj Pit at Tigre (travel tiles) · available · https://tigredetartan.com/products/merry-merry-holiday-travel-tiles-mahj-pit-for-tigre
 
 ## Stores
 - amahjline.com: ok 33 products
@@ -153,7 +145,7 @@
 - shop.andersruff.com: ok 171 products
 - shop.brewtifully.com: ok 649 products
 - soireeallday.co: not checkable (not Shopify or blocked)
-- splashofcolorco.com: ok 2180 products
+- splashofcolorco.com: ok 2182 products
 - spools.com: ok 101 products
 - sundaymahjong.com: ok 91 products
 - sweetjojomahjong.com: ok 97 products
@@ -170,7 +162,7 @@
 - www.fait-a-main.com: ok 43 products
 - www.hiphipmahjong.com: ok 74 products
 - www.letsmahj-on.com: ok 95 products
-- www.macandmillermahjong.com: ok 40 products
+- www.macandmillermahjong.com: ok 41 products
 - www.mahjongbysi.com: ok 1901 products
 - www.middleandmainmahjong.com: ok 109 products
 - www.ohmymahjong.com: ok 239 products
