@@ -8,3 +8,6 @@
 - [Dec 7 00:11] Research: where the code sits in the Instagram/Facebook posts Google cites (first line vs middle vs end), before any caption rule for new posts. Do with the signed-out checks; log in 00p.
 - [Dec 7 00:29] TEACHMAHJ: strategy to get the leaked instructor code off SimplyCodes' top spot / out of Google's 20% line.
 - [Dec 7 01:04] SEPARATE CONVERSATION she wants to come back to: protecting the brand (trademarks for Mahj Matchmaker / Find Your Mat-ch / MAHJMATCH; the 'MahjMatch TM' app and game by Celebrate Everything; getting her planned features into Find Your Mat-ch; App Store later). Not tonight. Main is not a lawyer: prepare facts + questions for a trademark attorney.
+- 2026-12-07 6:08am | OMM code page + new /faq: her FULL YES on both previews. Save today noon-5pm ET (wake 12:10pm): site/livepatch/omm-page-dec07/README.md "AT THE SAVE". Date change + sitemap resubmit + one indexing request each.
+- 2026-12-07 6:08am | Find Your Mat-ch: long load times, "need a smarter solution". Diagnose (measure the live page), fix, tell her what changed.
+- 2026-12-07 6:08am | Brand Watch: "the layout feels long and hard to follow - it needs a redesign and an assessment of the most user friendly and eye catching/helpful version". Assessment + redesign preview for her yes.
