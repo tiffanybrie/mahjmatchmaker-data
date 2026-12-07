@@ -481,7 +481,8 @@ button{font-family:inherit;color:inherit}
   r={ci:ci,pri:pri,seq:++seqn,started:false,stamp:scanId};r.p=new Promise(function(res,rej){r.res=res;r.rej=rej;});
   pend[ci]=r;inflight[ci]=r.p;dem++;pump();return r.p;}
  function done(r){delete pend[r.ci];delete inflight[r.ci];dem--;act--;}
- function pump(){while(act<MAXC){var best=null;for(var c in pend){var r=pend[c];if(r.started)continue;if(r.pri===2&&r.stamp!==scanId)continue;
+ function pump(){for(var c0 in pend){var r0=pend[c0];if(!r0.started&&r0.pri===2&&r0.stamp!==scanId){delete pend[c0];delete inflight[c0];dem--;r0.rej(0);}}
+  while(act<MAXC){var best=null;for(var c in pend){var r=pend[c];if(r.started)continue;if(r.pri===2&&r.stamp!==scanId)continue;
    if(!best||r.pri>best.pri||(r.pri===best.pri&&r.seq<best.seq))best=r;}
   if(!best)return;var q=best;q.started=true;act++;
   getJSON(cn[q.ci]).then(function(o){var ks=[];for(var k in o){store[k]=o[k];ks.push(k);}loaded[q.ci]=1;done(q);q.res();changed(ks);pump();},
