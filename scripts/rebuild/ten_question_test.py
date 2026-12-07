@@ -51,7 +51,13 @@ def slots():
 def jobs():
     m = re.search(r"Red: (\d+) of (\d+)", py("proof_of_run.py")); return bool(m), f"{m[1]} of {m[2]} tracked jobs red today"
 def money():
-    return False, "no money in the rebuild ledgers (orders vs dollars, with '+ ?'): spec-money-report.md is a spec, not built"
+    files = subprocess.run(["git","-C",str(R),"ls-tree","--name-only","origin/live","docs/reports/google-revenue/"],capture_output=True,text=True).stdout.split()
+    latest = sorted(files)[-1]
+    t = subprocess.run(["git","-C",str(R),"show","origin/live:"+latest],capture_output=True,text=True).stdout
+    m = re.search(r"Money:\s*([A-Za-z]{3} [A-Za-z]{3} \d+) closed (\d+) orders / \$([\d,.]+)([^.]*)", t)
+    if not m: return False, f"no 'Money: <day> closed N orders / $X' line in {latest}"
+    unknown = "?" in m[4]
+    return True, f"{m[1]}: {m[2]} orders / ${m[3]}{' + ?' if unknown else ' (all amounts known)'} (read from {latest.split('/')[-1]}; a daily written line, not yet a ledger with per-brand rows or the '+ ?' split)"
 q("Is Averill's code live?", averill)
 q("What is left on Beaumont?", beaumont)
 q("Who has not been paid for October?", october)

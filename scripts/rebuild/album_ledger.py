@@ -29,6 +29,10 @@ for n in names:
     except Exception: pass
 order = ['beaumont'] + sorted(set(list(recs) + list(slots)) - {'beaumont'})
 hub_status, hub = get('/mahjong-tile-matches')
+links_status, links_html = get('/links')
+import re as _re
+_il = open(os.path.join(os.path.dirname(__file__), '..', '..', 'docs/rebuild/ledger-indexing.md')).read() if os.path.exists(os.path.join(os.path.dirname(__file__), '..', '..', 'docs/rebuild/ledger-indexing.md')) else ''
+def _indexed(slug): return any(('/'+slug) in l and '| OK |' in l for l in _il.splitlines())
 brand_cache = {}
 rows = []
 for s in order:
@@ -46,7 +50,7 @@ for s in order:
             'album_page_live_200': st == 200,
             'listed_on_hub': (slug in hub) if hub_status == 200 else 'unknown',
             'listed_on_brand_page': (slug in bhtml) if brand and bhtml else ('exempt (no brand page)' if brand is None else 'unknown'),
-            'links_page': 'unknown', 'fym_wired': 'unknown', 'indexing_requested': 'unknown',
+            'links_page': (slug in links_html) if links_status == 200 else 'unknown', 'fym_wired': 'unknown', 'indexing_requested': True if _indexed(slug) else 'unknown',
             'planoly_carousel_story_fb': 'unknown', 'pinterest_queued': 'unknown',
             'fb_group_post': 'unknown', 'email_sent': 'unknown', 'reel_finished': 'unknown',
         },

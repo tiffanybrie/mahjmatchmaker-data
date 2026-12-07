@@ -1,4 +1,5 @@
 # Rebuild status (newest first)
+- 2026-12-07 night: PASTE-FOR-MAIN.md written (11 items, each with a default). Ten-question test 9 of 10. Beaumont links_page and indexing now verified from live site and ledger.
 - 2026-12-07 night: step 8 test built: 7 of 10 pass. Missing: Beaumont steps unverified, payout-by-month, money report build. Partner ledger needs regenerating (stale vs the 3pm month roll).
 - 2026-12-07 night: step 7 first draft: RULES-ONE-PAGE-DRAFT.md + verbatim CLAUDE.md copy. Left: Main/Tiffany review of the draft; step 8 ten-question test; stale scan of DESK/HER-ASKS.
 - 2026-12-07 night: step 6 first version: proof_of_run.py + front_door.py (8 lines). Left: Q3 spot checks, more jobs in the table (needs live task list), step 7 rules file next.
