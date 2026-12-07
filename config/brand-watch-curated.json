@@ -341,6 +341,23 @@
   {
    "partner": true,
    "urgency": "LATER",
+   "found": "2026-12-07T13:40",
+   "date": "",
+   "day": "",
+   "time": "No date yet",
+   "brand": "Mah Jongg Maven",
+   "new": true,
+   "tag": "tiles",
+   "what": "Pearl Siamese, a new engraved and hand-painted tile set, was shown Mon 12/7. No price or date yet.",
+   "buy": "https://mahjonggmaven.com",
+   "url": "https://mahjonggmaven.com",
+   "source": "IG reel Mon 12/7",
+   "source_kind": "social",
+   "source_link": "https://www.instagram.com/reel/Dgp8T3gxUB-/"
+  },
+  {
+   "partner": true,
+   "urgency": "LATER",
    "found": "2026-12-07T12:52",
    "date": "",
    "day": "",
@@ -902,20 +919,85 @@
    "partner": true,
    "urgency": "SOON",
    "found": "2026-12-03T22:25",
-   "date": "2026-12-08",
-   "day": "Tue 12/8",
+   "date": "2026-12-10",
+   "day": "Thu 12/10",
    "brand": "Oh My Mahjong",
    "new": true,
-   "what": "Oh My Mahjong is teasing something big and says to check back Tuesday 12/8. No product named yet.",
+   "what": "Oh My Mahjong is teasing a big launch on Thu 12/10. No product named yet.",
    "tag": "teaser",
-   "url": "https://www.instagram.com/stories/ohmymahjong/",
-   "source": "IG story",
+   "url": "https://www.instagram.com/p/DgqDvI4Ebi9/",
+   "source": "IG post Mon 12/7",
    "source_kind": "social",
    "hidden": true,
-   "action": "HIDDEN (vague teaser, no product named, same as other no-name teasers). Unhide when OMM names it Tue 12/8. Found by Stories check Dec 3 10:25pm; no screenshot saved (frame expired)."
+   "action": "HIDDEN (no product named). Date named by IG carousel Mon 12/7 ~1:20pm ET (12.10.26). Unhide when OMM names it.",
+   "source_link": "https://www.instagram.com/p/DgqDvI4Ebi9/"
   }
  ],
  "just_dropped": [
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-07T13:40",
+   "date": "2026-12-07",
+   "day": "Mon 12/7",
+   "time": "Preorder",
+   "brand": "Bird Bam Tiles",
+   "what": "Blue Scalloped Racks & Pushers (20 in acrylic) are open for pre-order and expected to ship at the end of December.",
+   "tag": "rack",
+   "new": true,
+   "buy": "https://birdbamtiles.com",
+   "url": "https://birdbamtiles.com",
+   "source": "IG post Mon 12/7",
+   "source_kind": "social",
+   "source_link": "https://www.instagram.com/p/DgbCPtfzAfr/"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-07T13:24",
+   "date": "2026-12-07",
+   "day": "Mon 12/7",
+   "time": "Preorder",
+   "brand": "Anders Ruff",
+   "what": "New on their site: Alice Tile Set.",
+   "tag": "tiles",
+   "new": true,
+   "buy": "https://shop.andersruff.com/products/alice-mahjong-tile-set",
+   "url": "https://shop.andersruff.com/products/alice-mahjong-tile-set",
+   "img": "https://cdn.shopify.com/s/files/1/0593/2200/7719/files/alice-mahjong-tiles.jpg?v=1796415514",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "brand_watch_autoadd (store read, no judgement step)",
+   "handles": [
+    "alice-mahjong-tile-set"
+   ]
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-07T13:24",
+   "date": "2026-12-07",
+   "day": "Mon 12/7",
+   "time": "LIVE now",
+   "brand": "Oh My Mahjong",
+   "what": "New pieces on their site: Birdie Tiles, Birdie Green, Limoncello Tiles, Imperial, and 2 more.",
+   "tag": "tiles",
+   "new": true,
+   "buy": "https://www.ohmymahjong.com/products/birdie-mahjong-tiles",
+   "url": "https://www.ohmymahjong.com/products/birdie-mahjong-tiles",
+   "img": "https://cdn.shopify.com/s/files/1/0680/9639/3500/files/birdie-mahjong-tiles-220730.jpg?v=1741167372",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "brand_watch_autoadd (store read, no judgement step)",
+   "handles": [
+    "birdie-mahjong-tiles",
+    "anthro-birdie-green-mat-w-tube",
+    "limoncello-tiles",
+    "imperial-mat-w-tube",
+    "esme-mat-w-tube",
+    "anthro-capri-mat-w-tube"
+   ]
+  },
   {
    "partner": true,
    "urgency": "NOW",
@@ -5556,6 +5638,24 @@
    "hidden": true,
    "approved": null,
    "tag": "sale"
+  },
+  {
+   "brand": "Sweet Jojo Mahjong",
+   "partner": true,
+   "approved": null,
+   "hidden": true,
+   "tag": "sale",
+   "what": "Holiday sale: 15% off sitewide, Mon 12/7 to Sun 12/13 (code on their site).",
+   "day": "Mon 12/7",
+   "time": "through Sun 12/13",
+   "ends": "2026-12-13",
+   "date": "2026-12-07",
+   "found": "2026-12-07T13:40",
+   "source": "store homepage + IG",
+   "source_kind": "store",
+   "buy": "https://sweetjojomahjong.com",
+   "nocode": true,
+   "action": "Asked, hidden until her yes (brand code HOLIDAY15 replaces ours). Brand Watch gate [6b] blocks the website publish until she says yes or no."
   }
  ],
  "nonpartners": [
@@ -5657,7 +5757,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-07T12:52",
+ "updated": "2026-12-07T13:40",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",

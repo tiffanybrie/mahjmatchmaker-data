@@ -23,6 +23,41 @@
   {
    "partner": true,
    "urgency": "LATER",
+   "found": "2026-12-07T13:40",
+   "date": "",
+   "day": "",
+   "time": "No date yet",
+   "brand": "Mah Jongg Maven",
+   "new": true,
+   "tag": "tiles",
+   "what": "Pearl Siamese, a new engraved and hand-painted tile set, was shown Mon 12/7. No price or date yet.",
+   "buy": "https://mahjonggmaven.com",
+   "url": "https://mahjonggmaven.com",
+   "source": "IG reel Mon 12/7",
+   "source_kind": "social",
+   "source_link": "https://www.instagram.com/reel/Dgp8T3gxUB-/"
+  },
+  {
+   "partner": true,
+   "urgency": "LATER",
+   "found": "2026-12-07T12:52",
+   "date": "",
+   "day": "",
+   "time": "No date yet",
+   "brand": "Mahj Mood",
+   "new": true,
+   "tag": "tiles",
+   "what": "Valentine's tiles are being engraved. No name or date yet.",
+   "buy": "https://mahjmood.com",
+   "url": "https://mahjmood.com",
+   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/mahj-mood-valentines-tiles-dec7/mahj-mood-valentines-tiles-engraving-ig-story-dec7.jpg",
+   "source": "IG story Mon 12/7",
+   "source_kind": "social",
+   "source_link": "https://www.instagram.com/stories/mahj_mood/"
+  },
+  {
+   "partner": true,
+   "urgency": "LATER",
    "found": "2026-12-05T20:50",
    "day": "",
    "date": "",
@@ -89,28 +124,6 @@
   },
   {
    "partner": true,
-   "urgency": "SOON",
-   "found": "2026-12-04T09:40",
-   "date": "2026-12-07",
-   "day": "Mon 12/7",
-   "time": "9am CT",
-   "brand": "Bespoke Mahjong",
-   "what": "Brooks Brothers x Bespoke Mahjong drops Monday Dec 7 at 9 AM CT. Oxford White tiles and an Oxford White travel tiles kit are already listed on their site but can't be ordered yet.",
-   "tag": "tiles",
-   "new": true,
-   "buy": "https://www.bespokemahjong.com/products/bespoke-x-gray-malin-travel-tiles-kit-getaway-dogs-copy",
-   "url": "https://www.bespokemahjong.com/products/bespoke-x-gray-malin-travel-tiles-kit-getaway-dogs-copy",
-   "img": "https://cdn.shopify.com/s/files/1/0837/2142/1083/files/Untitled_design_-_1.jpg?v=1793292218",
-   "source": "IG reel Fri 12/4 10:09am ET + store read",
-   "source_kind": "social",
-   "handles": [
-    "bespoke-x-gray-malin-travel-tiles-kit-getaway-dogs-copy",
-    "bespoke-x-brooks-brothers-mahjong-tiles-bright-white"
-   ],
-   "source_link": "https://www.instagram.com/reel/Dgh4j0dxliI/"
-  },
-  {
-   "partner": true,
    "urgency": "NOW",
    "found": "2026-12-06T13:45",
    "date": "2026-12-08",
@@ -169,24 +182,29 @@
   {
    "partner": true,
    "urgency": "LATER",
-   "found": "2026-11-24T18:35",
+   "found": "2026-12-07T12:52",
    "date": "2026-12-08",
    "day": "Tue 12/8",
-   "source": "brand email + IG post Tue 11/24",
-   "source_kind": "email",
+   "source": "IG story Mon 12/7",
+   "source_kind": "social",
    "brand": "My Fair Mahjong",
-   "what": "My Fair Mahjong has a collaboration coming. Partnership announcement Mon 12/7; product reveal and preorder Tue 12/8.",
+   "what": "My Fair Mahjong x Panera Bread: the collaboration was announced Mon 12/7. Product reveal and preorder Tue 12/8.",
    "tag": "teaser",
    "new": true,
    "hidden": false,
    "url": "https://www.instagram.com/p/DgIP_GdBDG7/",
-   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/my-fair-something-new-baking-nov24/my-fair-something-new-baking-ig-story-nov24.jpg",
+   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/my-fair-panera-bread-dec7/my-fair-x-panera-bread-ig-story-dec7.jpg",
    "history": [
+    {
+     "found": "2026-11-24T18:35",
+     "what": "My Fair Mahjong has a collaboration coming. Partnership announcement Mon 12/7; product reveal and preorder Tue 12/8."
+    },
     {
      "found": "2026-11-24T12:45",
      "what": "My Fair Mahjong is teasing something new. No name or date yet."
     }
-   ]
+   ],
+   "source_link": "https://www.instagram.com/stories/myfairmahjong/"
   },
   {
    "date": "",
@@ -388,6 +406,115 @@
   }
  ],
  "just_dropped": [
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-07T13:40",
+   "date": "2026-12-07",
+   "day": "Mon 12/7",
+   "time": "Preorder",
+   "brand": "Bird Bam Tiles",
+   "what": "Blue Scalloped Racks & Pushers (20 in acrylic) are open for pre-order and expected to ship at the end of December.",
+   "tag": "rack",
+   "new": true,
+   "buy": "https://birdbamtiles.com",
+   "url": "https://birdbamtiles.com",
+   "source": "IG post Mon 12/7",
+   "source_kind": "social",
+   "source_link": "https://www.instagram.com/p/DgbCPtfzAfr/"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-07T13:40",
+   "date": "2026-12-07",
+   "day": "Mon 12/7",
+   "time": "Live now",
+   "brand": "The Mahjong House",
+   "what": "New Western Collection is out now on their site.",
+   "tag": "mat",
+   "new": true,
+   "buy": "https://themahjonghouse.com",
+   "url": "https://themahjonghouse.com",
+   "source": "IG post Mon 12/7",
+   "source_kind": "social",
+   "source_link": "https://www.instagram.com/p/Dgpxhe3xTlN/"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-07T13:24",
+   "date": "2026-12-07",
+   "day": "Mon 12/7",
+   "time": "Preorder",
+   "brand": "Anders Ruff",
+   "what": "New on their site: Alice Tile Set.",
+   "tag": "tiles",
+   "new": true,
+   "buy": "https://shop.andersruff.com/products/alice-mahjong-tile-set",
+   "url": "https://shop.andersruff.com/products/alice-mahjong-tile-set",
+   "img": "https://cdn.shopify.com/s/files/1/0593/2200/7719/files/alice-mahjong-tiles.jpg?v=1796415514",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "brand_watch_autoadd (store read, no judgement step)",
+   "handles": [
+    "alice-mahjong-tile-set"
+   ]
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-07T13:24",
+   "date": "2026-12-07",
+   "day": "Mon 12/7",
+   "time": "LIVE now",
+   "brand": "Oh My Mahjong",
+   "what": "New pieces on their site: Birdie Tiles, Birdie Green, Limoncello Tiles, Imperial, and 2 more.",
+   "tag": "tiles",
+   "new": true,
+   "buy": "https://www.ohmymahjong.com/products/birdie-mahjong-tiles",
+   "url": "https://www.ohmymahjong.com/products/birdie-mahjong-tiles",
+   "img": "https://cdn.shopify.com/s/files/1/0680/9639/3500/files/birdie-mahjong-tiles-220730.jpg?v=1741167372",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "brand_watch_autoadd (store read, no judgement step)",
+   "handles": [
+    "birdie-mahjong-tiles",
+    "anthro-birdie-green-mat-w-tube",
+    "limoncello-tiles",
+    "imperial-mat-w-tube",
+    "esme-mat-w-tube",
+    "anthro-capri-mat-w-tube"
+   ]
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-07T12:52",
+   "date": "2026-12-07",
+   "day": "Mon 12/7",
+   "time": "Out now",
+   "brand": "Bespoke Mahjong",
+   "what": "Brooks Brothers x Bespoke Mahjong is out now (since Mon 12/7, 9am CT). Oxford White tiles and an Oxford White travel tiles kit.",
+   "tag": "tiles",
+   "new": true,
+   "buy": "https://www.bespokemahjong.com/products/bespoke-x-gray-malin-travel-tiles-kit-getaway-dogs-copy",
+   "url": "https://www.bespokemahjong.com/products/bespoke-x-gray-malin-travel-tiles-kit-getaway-dogs-copy",
+   "img": "https://cdn.shopify.com/s/files/1/0837/2142/1083/files/Untitled_design_-_1.jpg?v=1793292218",
+   "source": "IG story Mon 12/7 (Shop Now sticker)",
+   "source_kind": "social",
+   "handles": [
+    "bespoke-x-gray-malin-travel-tiles-kit-getaway-dogs-copy",
+    "bespoke-x-brooks-brothers-mahjong-tiles-bright-white"
+   ],
+   "source_link": "https://www.instagram.com/reel/Dgh4j0dxliI/",
+   "history": [
+    {
+     "found": "2026-12-04T09:40",
+     "what": "Brooks Brothers x Bespoke Mahjong drops Monday Dec 7 at 9 AM CT. Oxford White tiles and an Oxford White travel tiles kit are already listed on their site but can't be ordered yet."
+    }
+   ]
+  },
   {
    "partner": true,
    "urgency": "NOW",
@@ -1825,7 +1952,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-07T09:45",
+ "updated": "2026-12-07T13:40",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
@@ -1848,12 +1975,30 @@
    "src": "instagram"
   },
   {
-   "date": "2026-12-06",
-   "brand": "Anders Ruff",
+   "date": "2026-12-07",
+   "brand": "Tigre de Tartán",
    "partner": true,
    "kind": "collab",
-   "what": "The sweetest moments are spent around the table, sharing laughter, making memories and celebrating life's beautiful milestones. 🩵\n\nSomething Blue is a collectio",
-   "url": "https://www.instagram.com/p/DgluzoCjvAc/",
+   "what": "What’s on your wishlist? May we suggest a leather gift from our collaboration with scalamandre ? Find links and listings to send to your friends and family in t",
+   "url": "https://www.instagram.com/reel/Dgp0MDrBGjD/",
+   "src": "instagram"
+  },
+  {
+   "date": "2026-12-07",
+   "brand": "Mah Jongg Maven",
+   "partner": true,
+   "kind": "drop date",
+   "what": "❋ 12 Days of Christmas Day 7 ❋🎄🎁✨☃️🎄🧣\n\nFor the 7th Day of Christmas, Mah Jongg Maven Gave to Me... The NEW Raspberry Sparkle Two Layer! ✨\n\nTo Enter This Giveawa",
+   "url": "https://www.instagram.com/p/Dga34x2smxR/",
+   "src": "instagram"
+  },
+  {
+   "date": "2026-12-07",
+   "brand": "Sweet Jojo Mahjong",
+   "partner": true,
+   "kind": "sale",
+   "what": "Let the holiday festivities begin! ✨🎁\n\nGive the gift of Mahjong this holiday season and enjoy 15% OFF SITEWIDE + GUARANTEED DELIVERY BEFORE CHRISTMAS!\n\n🚨 IMPORT",
+   "url": "https://www.instagram.com/p/DgpoT6zI19n/",
    "src": "instagram"
   },
   {
@@ -2046,24 +2191,6 @@
    "src": "instagram"
   },
   {
-   "date": "2026-12-03",
-   "brand": "Amahj",
-   "partner": true,
-   "kind": "sale",
-   "what": "We’re back on Good Morning America! 🎉\n\nThere’s no greater gift than bringing people together, and we’re so excited to share Amahj with even more people this hol",
-   "url": "https://www.instagram.com/reel/DgfsrrQpOU8/",
-   "src": "instagram"
-  },
-  {
-   "date": "2026-12-03",
-   "brand": "Britt Mills",
-   "partner": true,
-   "kind": "launch",
-   "what": "3 new listings: Picnic Society Square Tablecloth; Fast Company Square Tablecloth (Olive); House Print Neoprene Mahjong Mat",
-   "url": "https://brittmillsdesign.com/products/picnic-society-square-tablecloth",
-   "src": "store"
-  },
-  {
    "brand": "Mahjong Studios",
    "what": "Black Friday: 30% off with Mahjong Studios' own Black Friday code, shown on their site now, plus free US shipping over $49.",
    "partner": true,
@@ -2121,6 +2248,15 @@
    "save_note": "Whether MAHJMATCH works on top of this sale is not confirmed. Shop through our link.",
    "hidden": false,
    "kind": "sale"
+  },
+  {
+   "date": "2026-12-07",
+   "brand": "Splash of Color",
+   "partner": true,
+   "kind": "launch",
+   "what": "5 new listings: Funny Mahjong Sorry I Can't Talk Right Now, Nostalgic Valentine Round Mahjong Mat; My Funny Valentine Nostalgic Round Mahjong Mat; Chickadee Polka Dot Spring Easter Round Mahjong Mat; Cupid Draw Back Your Bow, Modcentric Vintage Valentine Round Mahjong Mat …",
+   "url": "https://splashofcolorco.com/products/funny-mahjong-sorry-i-cant-talk-right-now-nostalgic-valentine-round-mahjong-mat",
+   "src": "store"
   },
   {
    "date": "2026-12-06",
@@ -2188,9 +2324,9 @@
   "Bougie Mahjong",
   "Piper Chase Studios"
  ],
- "updatedAt": "2026-12-07T14:27:02+00:00",
+ "updatedAt": "2026-12-07T18:29:42+00:00",
  "sources": {
-  "store_run": "2026-12-07T14:24:04+00:00",
-  "ig_run": "2026-12-07T14:25:37.412160+00:00"
+  "store_run": "2026-12-07T18:24:13+00:00",
+  "ig_run": "2026-12-07T18:29:41.712374+00:00"
  }
 }
