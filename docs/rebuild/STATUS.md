@@ -1,4 +1,5 @@
 # Rebuild status (newest first)
+- 2026-12-07: all open questions collected in docs/rebuild/FOR-TIFFANY.md. Main answered: Duet did money pulls until Nov 23; first drop Dec 5; cause unknown (matches Tiffany memory).
 - 2026-12-07: money spec corrected by Tiffany: group dashboards are the rule; email counting only for tiffanybrie@ brands; GoAffPro lag to be tested.
 - 2026-12-07: money-report spec written from Tiffany (orders counted from email always; dollars shown as "$111 + ?" until a screenshot/Marketplace gives them; one HQ entry closed by whoever logs the screenshots). Handed to Main to build; test added to step 6.
 - 2026-12-07: Tiffany corrected two asks. Fait a Main needs NO login from her (Marketplace under mahjmatchmaker@; individual UpPromote screens never used). Awin login was given before and lost. UpPromote rule written to HANDOFF.md as standing.
