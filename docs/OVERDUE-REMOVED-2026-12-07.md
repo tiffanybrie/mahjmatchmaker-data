@@ -186,3 +186,10 @@ PROOF: ANSWERS.md L2022: - Dec 5 8:25am CORRECTION: the '?' screenshots Dec 4 = 
 LINE:
 - since 2026-12-05 | MONEY-IN-CLOUD NOT STARTED: Duet had not read hand-off 2026-12-05-money-in-cloud by 1:40pm (no result, no Duet checkLog). Laptop Chrome offline since 1:07pm, so no read after 12:04pm. She was asked 1:45pm.
 PROOF: ANSWERS.md L2031: - 2026-12-05 11:34pm Tiffany: money does NOT live with Duet if Duet can't stay signed in; no Duet double work burning usage; determine why Duet can't stay signed in like it used to. DONE: CLAUDE.md mo
+
+## REWRITTEN (not removed) Dec 7 at Tiffany's correction: Fait a Main login ask
+OLD 1: (af.uppromote.com/fait-a-main-studio; Chrome's UpPromote session opens Tigre de Tartán)
+NEW 1: (read it in the UpPromote MARKETPLACE dashboard under mahjmatchmaker@; never the individual af.uppromote.com brand screen, Tiffany Dec 7)
+OLD 2: (re-checked Nov 14: af.uppromote.com/fait-a-main-studio/login asks for a login; Claude never logs in: TIFFANY must log in once in Chrome; no code email in Gmail either)
+NEW 2: (Tiffany Dec 7: Fait à Main is on the mahjmatchmaker@ UpPromote MARKETPLACE: read the code there, no login from her, never the individual brand screen)
+REASON: UpPromote brands on mahjmatchmaker@ are read in the Marketplace; individual brand login screens hold one sign-in at a time and are never used.
