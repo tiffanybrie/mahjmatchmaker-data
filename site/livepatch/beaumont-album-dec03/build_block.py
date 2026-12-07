@@ -133,10 +133,7 @@ body = (
  '<figcaption><strong>The Tile Edit</strong><p>Tortoiseshell backs with cobalt and chartreuse side layers, and bamboo green, coral pink, teal, blush and powder blue on the faces. '
  "Oh My Mahjong's own Tortoise Shell rack matches the backs, and a deep blue rack picks up the cobalt stripe.</p></figcaption></figure>"
  '<style>.mm3-gg>.mm3-g:has(img[src*="tile-edit-moodboard"]){grid-column:1/-1}.mm3-gg>.mm3-g:has(img[src*="tile-edit-moodboard"]) figcaption{max-width:860px;margin:0 auto;padding:20px 26px 12px;font-size:16px}</style>'
- f'<figure class="mm3-g mm3-wheel"><img src="{CDN}assets/colorwheels/beaumont-color-wheel.jpg" data-lb="" alt="Beaumont mahjong tiles on the color wheel: tortoise amber, cobalt, chartreuse, coral pink and teal" loading="lazy">'
- '<figcaption><strong>The colors on the wheel</strong><p>Beaumont pairs warm tortoise with cool cobalt and fresh greens. Mats with blue, green or coral bring out the faces; '
- 'warm browns and cognac vegan leathers echo the tortoise backs.</p></figcaption></figure>'
- '<style>.mm3-gg>.mm3-g.mm3-wheel{grid-column:1/-1;max-width:760px;width:100%;margin:6px auto 0}</style>'
+# colour wheel figure removed: her Dec 3 call (commit de0ee1a7 took it off the page; the builder now matches)
  '</div></section>\n' +
  f'<section id="top-omm-matches"><h2>Top Oh My Mahjong matches</h2><p class="mm3-sub">My favorite Oh My Mahjong mats for Beaumont. More matches from other brands are below.</p><div class="mm3-grid">{ofigs}</div></section>'
  f'<section id="cross-brand-matches"><h2>Beaumont across more brands</h2><p class="mm3-sub">More mat brands that match Beaumont, my top picks first. Tap any photo to see it bigger.</p><div class="mm3-grid">{cfigs}</div></section>'

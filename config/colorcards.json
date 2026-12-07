@@ -1970,7 +1970,7 @@
    ],
    "mats": [
     "Lily",
-    "Elysium",
+    "Hawthorne",
     "Palomino"
    ],
    "mat_imgs": {
@@ -1983,7 +1983,7 @@
    "shop": "Shop Beaumont · Oh My Mahjong",
    "shop_m": "Shop Beaumont · Oh My Mahjong",
    "draft": "Nov 24 2026 (Main, scheduled run): measured by k-means on the OMM pile shot (backs) and the OMM laid-out faces image 01 (faces), nothing recoloured. Top 3 mats + racks filled after the by-sight pass; final after her review. Dec 1 2026: her review: tortoise back shown as the real texture; Bird & Bamboo Dark Blue replaces My Fair Indigo Blue.",
-   "mats_why": "Tiffany Dec 6 7:15pm: her top 3 = the first 3 of her album order (Lily, Elysium, Palomino); never Claude's pick"
+   "mats_why": "her top 3 = the first 3 of her FINAL album order (round 3 Dec 1, assets/cards/beaumont/manifest.json order: Lily, Hawthorne, Palomino); never Claude's pick"
   },
   "oasis": {
    "name": "Oasis",

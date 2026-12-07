@@ -36,11 +36,11 @@ sys.path.insert(0, R + 'scripts/social'); import fym_headline as FH
 d.rectangle((0, 262, 1080, 352), fill=im.getpixel((20, 300))); FH.draw_fym(d, 540, 334, s, NAVY)
 ok_, bots_ = FH.check_baseline(im, (100, 262, 980, 352), NAVY); assert ok_, ('Find Your Mat-ch baseline off', bots_)
 F['01-cta'] = im
-HOOK = ['lily', 'elysium', 'palomino', 'larkspur', 'jade', 'serendipity', 'birdie-green', 'isla', 'hampton']   # HER album order (her_picks_ok 1-9), Dec 6 7:15pm
+HOOK = ['omm-' + n for n, _ in __import__('json').load(open(R + 'assets/social/beaumont-launch/fym-table/omm-order.json'))]   # her 24 OMM matches in her order (Dec 6 7:20pm)
 for i, m in enumerate(HOOK): F[f'{i + 2:02d}-hook-{m}'] = screen('hook-hawthorne.png', m + '.png', 390)
-n = 11
+n = len(HOOK) + 2
 for raw, l1, l2 in [('lily', 'Choose your view', 'Table'), ('view-close', 'Choose your view', 'Up close'), ('view-aerial', 'Choose your view', 'Aerial'),
-                    ('rack-tort', 'Swap racks:', 'Tortoise'), ('rack-white', 'Swap racks:', 'White'), ('rack-corn', 'Swap racks:', 'Cornflower')]:
+                    ('rack-tort', 'Swap racks:', 'Tortoise'), ('rack-white', 'Swap racks:', 'White'), ('rack-clear', 'Swap racks:', 'Clear')]:
     F[f'{n:02d}-{raw}'] = head(screen('view-table.png', raw + '.png', 546), l1, l2); n += 1
 # stickers + match cards: headline pixels from the Deco frame, our cards tilted on the cream page
 hd = Image.open(DECO + 'card-1.png').convert('RGB').crop((0, 170, 1080, 370))
@@ -84,7 +84,7 @@ Image.open(T + '/e/' + fr[-1]).save(OUT + 'end.png')
 # assemble
 segs = []
 for k in sorted(x[:-4] for x in os.listdir(OUT) if x[:2].isdigit() and x.endswith('.png')):
-    d_ = 2.0 if 'cta' in k or 'view-close' in k else 3.0 if 'yourturn' in k else 1.0
+    d_ = 2.0 if 'cta' in k or 'view-close' in k else 3.0 if 'yourturn' in k else 0.6 if '-hook-' in k else 1.0   # 24 hook mats at 0.6s
     o = f'{T}/{k}.mp4'; subprocess.check_call(['ffmpeg', '-v', 'error', '-y', '-loop', '1', '-t', str(d_), '-i', OUT + k + '.png', '-vf', 'fps=30,format=yuv420p', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', o]); segs.append(o)
 segs.append(OUT + 'endcard.mp4'); open(T + '/l.txt', 'w').write(''.join(f"file '{s}'\n" for s in segs))
 subprocess.check_call(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', T + '/l.txt', '-c', 'copy', OUT + 'beaumont-fym-reel.mp4'])

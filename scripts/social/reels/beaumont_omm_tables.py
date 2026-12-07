@@ -1,6 +1,6 @@
 # Beaumont OMM Find Your Mat-ch Table-view pictures, Sadie Jane format (Tiffany Dec 6 7:19pm: "With Sadie Jane we setup how OMM social assets
 # should go. ... add the 3rd rack for Beaumont which is the OMM clear and do the top 8 OMM mats in my order"). Soulmate = Lily on the table;
-# field = her top 8 OMM mats after Lily, in HER album order (config/album-records/beaumont.json her_picks_ok), racks = the three OMM racks
+# field = her top 8 OMM mats after Lily, in HER album order (assets/cards/beaumont/manifest.json = the live album page order; her_picks_ok is round 1 and stale), racks = the three OMM racks
 # she named for Beaumont (Tortoise Shell, White Acrylic, Clear Acrylic), two styles per table like the Sadie Jane slides.
 import asyncio,base64,io,json
 from PIL import Image
@@ -8,15 +8,16 @@ from playwright.async_api import async_playwright
 R='/home/claude/mahjmatchmaker-data/'; OUT=R+'assets/social/beaumont-launch/fym-table/'
 TORT='Oh My Mahjong Tortoise Shell'; WHITE='Oh My Mahjong White Acrylic'; CLEAR='Clear Acrylic Rack & Pushers Set'
 PAIRS=[(TORT,WHITE),(TORT,CLEAR),(WHITE,CLEAR)]
-ORDER=json.load(open(R+'config/album-records/beaumont.json'))['her_picks_ok']
+ORDER=[c['mat'] for c in json.load(open(R+'assets/cards/beaumont/manifest.json'))['cards']]   # her FINAL album order (round 3), the live page order
 async def main():
   async with async_playwright() as p:
     b=await p.chromium.launch(args=['--no-sandbox'])
     pg=await (await b.new_context(viewport={'width':390,'height':844},device_scale_factor=3,is_mobile=True,has_touch=True)).new_page()
     await pg.goto('file:///home/claude/fymws/r2f/index.html');await pg.wait_for_timeout(6000)
-    omm=await pg.evaluate("(names)=>names.map(n=>{const h=Object.entries(D.mats).filter(([k,v])=>v.bn==='Oh My Mahjong'&&!v.hid&&v.n.toLowerCase()===n.toLowerCase()&&D.tv.cls[k]!=='C');return h.length?[n,h[0][0]]:null}).filter(Boolean)",ORDER)
+    omm=await pg.evaluate(r"""(names)=>{const nm=x=>x.replace(/ \(retired\)$/i,'').trim().toLowerCase();return names.map(n=>{const h=Object.entries(D.mats).filter(([k,v])=>(v.bn==='Oh My Mahjong'||/Oh My Mahjong/.test(v.n))&&!v.hid&&nm(v.n)===nm(n));return h.length?[n,h[0][0]]:null}).filter(Boolean)}""",ORDER)
+    assert len(omm)==24, (len(omm),[o[0] for o in omm])   # her 24 Oh My Mahjong matches, current + retired + the Tuckernuck collab (Tiffany Dec 6 7:20pm)
     assert omm[0][0]=='Lily', omm[:2]
-    T=[('lily',omm[0][1],(TORT,WHITE))]+[(n.lower().replace(' ','-'),k,PAIRS[i%3]) for i,(n,k) in enumerate(omm[1:9])]
+    T=[('lily',omm[0][1],(TORT,WHITE))]+[(n.lower().replace(' ','-').replace('(','').replace(')',''),k,PAIRS[i%3]) for i,(n,k) in enumerate(omm[1:])]
     print('her order, OMM:',[t[0] for t in T])
     json.dump([[t[0],t[1]] for t in T],open(OUT+'omm-order.json','w'))
     for n,k,rs in T:

@@ -15,6 +15,8 @@ from PIL import Image
 import swipe_profile as SP
 from common import css, url, load, R
 key = sys.argv[1]; P, S = load(key); e = html.escape
+# Dec 6 (Tiffany 7:15pm: 'I pick an order for a reason'): refuse to build when the profile's mats are not in her album order
+if os.path.exists(R + f'assets/cards/{key}/manifest.json'): subprocess.check_call([sys.executable, R + 'scripts/checks/her_order_check.py', key])
 SRC = f'{R}assets/social/{key}-launch/intro'; OUT = f'{R}assets/social/{key}-launch/intro-framed' + ('-open' if os.environ.get('OPEN') == '1' else ''); H = f'{R}assets/social/{key}-launch/html'
 CARD = f'{R}assets/colorcards/{key}/00-{key}-mahjong-tiles-profile-d-card@2x.png'
 os.makedirs(OUT, exist_ok=True); TMP = os.path.dirname(os.path.abspath(__file__)) + '/html'

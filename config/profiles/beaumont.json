@@ -122,12 +122,17 @@
  "racks": [
   {
    "name": "Oh My Mahjong Tortoise Shell",
-   "why": "Beaumont's own tortoiseshell, in OMM's rack.",
+   "why": "Beaumont's own tortoiseshell, in Oh My Mahjong's rack.",
    "group": "color"
   },
   {
    "name": "Oh My Mahjong White Acrylic",
    "why": "Clean white so the cobalt and chartreuse stripes show.",
+   "group": "color"
+  },
+  {
+   "name": "Oh My Mahjong Clear Acrylic",
+   "why": "Clear: goes with every mat.",
    "group": "color"
   }
  ],
@@ -291,47 +296,71 @@
   "Hawthorne",
   "Palomino"
  ],
- "racks_hand": "both Oh My Mahjong, picked for her",
+ "racks_hand": "all Oh My Mahjong, all picked for her",
  "end_cta_html": "<div class=\"pill\" style=\"margin-top:22px;background:var(--pink)\">Comment ALBUM</div><div class=\"pf\" style=\"font-size:32px;margin-top:16px;color:#3c4f73\">or match her up yourself in Find <i>Your</i> Mat-ch&trade;</div>",
  "omm_launch": {
   "pair": {
    "mat": "Lily",
    "brand": "Oh My Mahjong",
    "img": "assets/albums/beaumont/adds/oh-my-mahjong-lily-2400.jpg",
-   "together": "assets/launches/lily-mat/02-sk_beaumont_lily_b.jpg",
-   "together_fit": "contain",
-   "together_caption": "Beaumont on Lily. Photo: Oh My Mahjong",
-   "why": "A mat literally made for Beaumont: her lotus pond and herons, in the green and blue of her layers."
+   "together": "assets/social/beaumont-launch/fym-table/beaumont-omm-lily.jpg",
+   "together_fit": "cover",
+   "together_caption": "Beaumont on Lily, set up in Find Your Mat-ch",
+   "why": "A mat literally made for Beaumont: her lotus pond and herons, in the green and blue of her layers.",
+   "big": true,
+   "big_pos": "50% 50%",
+   "circle": "assets/tiles/album/beaumont.jpg"
   },
   "sisters": [],
   "strong_label": "Strong match potential"
  },
  "rack_natural": true,
  "field": {
-  "_note": "Dec 6 2026: the 'few other eligible mat-ches' slide her Dec 3 caption promises. Find Your Mat-ch Table-view pictures (scripts/social/reels/beaumont_field_tables.py), racks from her Dec 1 rack notes. Hawthorne + Palomino are #2 and #3 in her album order; two more brands so it is not all Oh My Mahjong.",
-  "title": "A few other<br>eligible mat-ches",
-  "sub": "",
+  "_note": "Dec 6 7:19pm (Tiffany: Sadie Jane OMM format): her top 8 Oh My Mahjong mats after Lily, in her final album order (assets/cards/beaumont/manifest.json), Find Your Mat-ch Table view with OMM Tortoise / White / Clear racks (scripts/social/reels/beaumont_omm_tables.py).",
   "mats": [
    {
-    "img": "assets/social/beaumont-launch/fym-table/beaumont-table-hawthorne.jpg",
+    "img": "assets/social/beaumont-launch/fym-table/beaumont-omm-hawthorne.jpg",
     "mat": "Hawthorne",
     "brand": "Oh My Mahjong"
    },
    {
-    "img": "assets/social/beaumont-launch/fym-table/beaumont-table-palomino.jpg",
+    "img": "assets/social/beaumont-launch/fym-table/beaumont-omm-palomino.jpg",
     "mat": "Palomino",
     "brand": "Oh My Mahjong"
    },
    {
-    "img": "assets/social/beaumont-launch/fym-table/beaumont-table-heron-landing.jpg",
-    "mat": "Heron Landing",
-    "brand": "Mahjong Moxie"
+    "img": "assets/social/beaumont-launch/fym-table/beaumont-omm-hampton.jpg",
+    "mat": "Hampton",
+    "brand": "Oh My Mahjong"
    },
    {
-    "img": "assets/social/beaumont-launch/fym-table/beaumont-table-peacock-garden.jpg",
-    "mat": "Peacock Garden",
-    "brand": "Britt Mills"
+    "img": "assets/social/beaumont-launch/fym-table/beaumont-omm-serendipity.jpg",
+    "mat": "Serendipity",
+    "brand": "Oh My Mahjong"
    }
-  ]
+  ],
+  "mats2": [
+   {
+    "img": "assets/social/beaumont-launch/fym-table/beaumont-omm-sedona.jpg",
+    "mat": "Sedona",
+    "brand": "Oh My Mahjong"
+   },
+   {
+    "img": "assets/social/beaumont-launch/fym-table/beaumont-omm-preppy-soiree.jpg",
+    "mat": "Preppy Soiree",
+    "brand": "Oh My Mahjong"
+   },
+   {
+    "img": "assets/social/beaumont-launch/fym-table/beaumont-omm-soho-retired.jpg",
+    "mat": "SoHo",
+    "brand": "Oh My Mahjong"
+   },
+   {
+    "img": "assets/social/beaumont-launch/fym-table/beaumont-omm-darjeeling.jpg",
+    "mat": "Darjeeling",
+    "brand": "Oh My Mahjong"
+   }
+  ],
+  "sub": "Her top 8 Oh My Mahjong matches"
  }
 }

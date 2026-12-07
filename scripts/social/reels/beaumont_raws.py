@@ -8,15 +8,15 @@ OUT='/home/claude/mahjmatchmaker-data/assets/social/beaumont-launch/fym-phones/r
 LILY=O+'lily-mat-in-tube'; HAW=O+'hawthorne-mat-in-tube'; PAL=O+'palomino-mat-in-tube'
 RN={'DB':'Bird & Bamboo Dark Blue','OAK':'Peace Love Mahjong Oak','BURL':'Peace Love Mahjong Acrylic Burlwood','PINK':'Peace Love Mahjong Pink',
     'AVO':'Bird & Bamboo Avocado','NAVY':'Mahjong Register Admiral Navy','BASIL':'Bird & Bamboo Basil','MFI':'My Fair Mahjong Indigo Blue',
-    'TORT':'Oh My Mahjong Tortoise Shell','HOTP':'Oh My Mahjong Hot Pink','LIME':'Bird & Bamboo Lime Green','MACP':'My Fair Mahjong Macaron Pink','LPINK':'Peace Love Mahjong Light Pink','KELLY':'Bird & Bamboo Kelly Green','MACB':'My Fair Mahjong Macaron Blue','CHART':'Peace Love Mahjong Chartreuse','WHITE':'Oh My Mahjong White Acrylic','BBC':'Bird & Bamboo Cornflower Blue','CORN':'Miss Mahjong Cornflower Blue Scalloped'}
-# Dec 6 7:15pm (Tiffany: 'you went rogue and just picked mats... I pick an order for a reason'): the hook = HER album order
-# (config/album-records/beaumont.json her_picks_ok, first 9), each with the FIRST rack from her Dec 1 rack notes (config/mat-rack-memory.json).
-SHOTS=[('lily',LILY,'DB','table'),('elysium',O+'elysium-mat-in-tube','HOTP','table'),('palomino',PAL,'BURL','table'),
-('larkspur',O+'larkspur-mat-in-tube','LIME','table'),('jade',O+'jade-mat-in-tube','MACP','table'),('serendipity',O+'serendipity-mat-in-tube','LPINK','table'),
-('birdie-green','alb:coquette:Birdie Green','KELLY','table'),('isla',O+'isla-mat-in-tube','MACB','table'),('hampton',O+'hampton-mat-in-tube','CHART','table'),
-('view-close',LILY,'DB','close'),('view-aerial',LILY,'DB','aerial'),
-('rack-tort',LILY,'TORT','table'),('rack-white',LILY,'WHITE','table'),('rack-corn',LILY,'CORN','table')]
-CARDS=[('card-0',LILY,['DB'],'phone|sticker'),('card-1',LILY,['DB'],'tri'),('card-2',HAW,['OAK'],'tri'),('card-3',LILY,['DB'],'table@aerial')]
+    'TORT':'Oh My Mahjong Tortoise Shell','CLEAR':'Clear Acrylic Rack & Pushers Set','HOTP':'Oh My Mahjong Hot Pink','LIME':'Bird & Bamboo Lime Green','MACP':'My Fair Mahjong Macaron Pink','LPINK':'Peace Love Mahjong Light Pink','KELLY':'Bird & Bamboo Kelly Green','MACB':'My Fair Mahjong Macaron Blue','CHART':'Peace Love Mahjong Chartreuse','WHITE':'Oh My Mahjong White Acrylic','BBC':'Bird & Bamboo Cornflower Blue','CORN':'Miss Mahjong Cornflower Blue Scalloped'}
+# Dec 6 7:20pm (Tiffany: "For the reel, you should feature the 24 OMM mat matches for Beaumont current and retired"; 7:19pm: Sadie Jane
+# OMM format): the hook = ALL 24 of her Oh My Mahjong matches in HER final album order (fym-table/omm-order.json, made from
+# assets/cards/beaumont/manifest.json), each with ONE Oh My Mahjong rack style (Tortoise Shell / White Acrylic / Clear Acrylic in turn).
+_OMM=json.load(open(OUT+'../../fym-table/omm-order.json')); _RC=['TORT','WHITE','CLEAR']
+SHOTS=[(f'omm-{n}',k,_RC[i%3],'table') for i,(n,k) in enumerate(_OMM)]+[
+('view-close',LILY,'TORT','close'),('view-aerial',LILY,'TORT','aerial'),
+('rack-tort',LILY,'TORT','table'),('rack-white',LILY,'WHITE','table'),('rack-clear',LILY,'CLEAR','table')]
+CARDS=[('card-0',LILY,['TORT'],'phone|sticker'),('card-1',LILY,['TORT'],'tri'),('card-2',HAW,['WHITE'],'tri'),('card-3',LILY,['TORT'],'table@aerial')]
 async def main():
   async with async_playwright() as p:
     b=await p.chromium.launch(args=['--no-sandbox'])
@@ -36,7 +36,7 @@ async def main():
     for n,k,r,mode in SHOTS:
       await pg.evaluate("""([k,r,m,s])=>{try{TOUR.on=false}catch(e){};S.set=D.sets.findIndex(x=>x.slug===s);S.tilesOpen=false;S.mode=m;S.fav=k;S.rstage=true;S.rpick=[r];S.mfront=k;S.mfset=S.set;S.peek=null;delete S.seen[k];renderAll();}""",[k,RK[r],mode,SET])
       await pg.wait_for_timeout(4500)
-      await pg.evaluate("(m)=>{const c=document.querySelector('#s-mats .scard[id^=top-]');let y=c.getBoundingClientRect().top+scrollY-78;if(m==='close'){const t=[...document.querySelectorAll('#s-mats *')].filter(e=>/Beaumont tiles/.test(e.textContent)&&e.children.length<4&&e.getBoundingClientRect().height>0).pop();if(t){let el=t;while(el&&el.getBoundingClientRect().height<120)el=el.parentElement;y=el.getBoundingClientRect().top+scrollY-92;}else{y=c.getBoundingClientRect().top+scrollY-78-150;}}window.scrollTo(0,y)}",mode)
+      await pg.evaluate("(m)=>{const c=document.querySelector('#s-mats .scard[id^=top-]');let y=c.getBoundingClientRect().top+scrollY-78;if(m==='close'){const t=[...document.querySelectorAll('#s-mats *')].filter(e=>/Beaumont tiles/.test(e.textContent)&&e.children.length<4&&e.getBoundingClientRect().height>0).pop();if(t){let el=t;while(el&&el.getBoundingClientRect().height<120)el=el.parentElement;y=el.getBoundingClientRect().top+scrollY-112;}else{y=c.getBoundingClientRect().top+scrollY-78-150;}}window.scrollTo(0,y)}",mode)
       await pg.wait_for_timeout(3500)
       x=await pg.evaluate("()=>{const c=document.querySelector('#s-mats .scard[id^=top-]');const x=window.R2CTX(c);return [c.dataset.id,x.rack,x.rack2,S.mode]}")
       assert not x[2], f'MIXED RACKS {n} {x}'
@@ -47,7 +47,7 @@ async def main():
       await pg.wait_for_timeout(8000)
       u=await pg.evaluate("()=>cardURL")
       open(OUT+f'{n}.png','wb').write(base64.b64decode(u.split(',',1)[1])); print(n,len(u))
-    await pg.evaluate("""([k,r,s])=>{try{localStorage.clear()}catch(e){};S.set=D.sets.findIndex(x=>x.slug===s);S.fav=k;S.rpick=[r];S.fmt='story';S.mode='table';S.view='tri';S.made=true;renderAll();}""",[LILY,RK['DB'],SET])
+    await pg.evaluate("""([k,r,s])=>{try{localStorage.clear()}catch(e){};S.set=D.sets.findIndex(x=>x.slug===s);S.fav=k;S.rpick=[r];S.fmt='story';S.mode='table';S.view='tri';S.made=true;renderAll();}""",[LILY,RK['TORT'],SET])
     await pg.wait_for_timeout(7000)
     await pg.evaluate("()=>{document.querySelectorAll('.shop .si.done').forEach(e=>e.classList.remove('done'));const h=document.querySelector('.shop h3');window.scrollTo(0,h.getBoundingClientRect().top+scrollY-90)}")
     await pg.wait_for_timeout(2500)
