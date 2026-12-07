@@ -239,3 +239,9 @@ Query "oh my mahjong discount code" (caps and lower case), 6 AI Overview generat
   6. lets-mahj-on-discount-code - Nov 17 -> Dec 7 in all five spots; indexing requested Dec 7.
   7. mahj-and-vine-discount-code - Nov 17 -> Dec 7; indexing requested Dec 7.
   8. middle-and-main-mahjong-discount-code - Nov 17 -> Dec 7; indexing requested Dec 7.
+  9. splash-of-color-discount-code - Nov 17 -> Dec 7; indexing requested Dec 7.
+  10. lets-be-besties-discount-code - Nov 17 -> Dec 7 (offer kept: 10% off mats); indexing requested Dec 7. That is 10 requests; stopped.
+- END OF RUN Dec 7: **37 of 48 at the standard, 37 of 48 in December** (10 still in Nov 17-19; Sunday Mahjong has no date at all). sitemap_date_check --top: 0 behind. Last-crawl time per page not read this run (URL Inspection showed "URL is on Google" and accepted each request; read it on the next pass).
+- LEFT FOR TOMORROW (next 10, same order): averill, mah-jongg-maven (month only), noli-june (month only), royal-mahjong-society, soiree-all-day, the-mahjong-press, yellow-mountain-imports (all swap.js-able; Yellow Mountain/Noli/Soiree/Press/Averill/Royal have page-specific offer wording, see README).
+- NEEDS HER / HAND WORK (swap.js cannot run, old template with no perk-top box and no FAQ block): wren-mats, i-love-mahj, mahjong-co, sunday-mahjong. Standard needs a new pink box + FAQ + FAQ schema built from scratch on each; that is new page structure, so pushed to Tiffany instead of improvised.
+- Tools note: swap.js source is kept in the Squarespace tab's localStorage ('__swapsrc'); `window.__swap=eval(localStorage.getItem('__swapsrc'))` re-arms it after each page load.
