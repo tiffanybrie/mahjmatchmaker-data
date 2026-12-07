@@ -28,3 +28,6 @@
 - Why Dec 6 stopped after 2 pages; requests Nov 24-Dec 2.
 
 ## Main's stopgap (partner-catalogs-sqsp): docs/google/INDEXING-LEDGER.md, scripts/checks/indexing_slots.py, trigger trig_01SsXN6bb2PkhD2VTYCDTEdL OFF. Rebuild to absorb or replace. NOT yet read by this session (fetch was slow).
+
+## Tiffany's account: the model switch nobody warned her about (Dec 7)
+Her view: the plan needed Main back on Fable for the noon OMM + FAQ indexing task. She was never told the plan would fail if she did not switch the model, so she assumed it was all on track and only saw the failure late in the afternoon. Rebuild rule drawn from it: a plan that depends on a model, mode or setting being changed by her must say so at the moment the plan is made, and the run must check its own model at start and report "wrong model" at once, not fail silently.
