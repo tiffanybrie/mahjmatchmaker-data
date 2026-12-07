@@ -24,3 +24,4 @@
 
 ## Old information review (Dec 7)
 Open docs/rebuild/STALE-CANDIDATES.md. List A (14 lines): say "remove" and I will. List B (13 lines): Main checks. List C: CLAUDE.md swipe-book lines (Main, at switch-over). Not scanned yet: DESK, HER-ASKS, HQ cards, Planoly drafts.
+- Review the one-page rules draft (docs/rebuild/RULES-ONE-PAGE-DRAFT.md): Main checks nothing important was lost; it cites every CLAUDE.md line.

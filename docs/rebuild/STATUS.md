@@ -1,4 +1,5 @@
 # Rebuild status (newest first)
+- 2026-12-07 night: step 7 first draft: RULES-ONE-PAGE-DRAFT.md + verbatim CLAUDE.md copy. Left: Main/Tiffany review of the draft; step 8 ten-question test; stale scan of DESK/HER-ASKS.
 - 2026-12-07 night: step 6 first version: proof_of_run.py + front_door.py (8 lines). Left: Q3 spot checks, more jobs in the table (needs live task list), step 7 rules file next.
 - 2026-12-07 night: absorbed Main stopgap into rebuild: scripts/rebuild/indexing_slots.py (slots, --reserve N, contradiction check) + ledger snapshot. Check: Dec 8 3:45pm ET has 10 free; 2 free from 3:18pm. HQ store still to build (needs Main/HQ write access).
 - 2026-12-07 evening: indexing-ledger spec written from Main failure report (spec-indexing-ledger.md); Tiffany answered who moved the 3:07pm task (Main proposed, she said yes). Next: read Main stopgap script, build slot checker in rebuild.
