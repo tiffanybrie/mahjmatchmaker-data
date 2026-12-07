@@ -19,5 +19,5 @@ Rules for this branch:
 | 5 | Daily drain: oldest doable items first, count closed / added / left | Dec 9 | first version built Dec 7 (drain-log.md: Dec 7 closed 37, added 0; oldest doable list) |
 | 6 | Proof-of-run table + short front door | Dec 10 | first version built Dec 7: proof_of_run.py (7 jobs, self-test passes, 0 red), front_door.py (8 lines, one count per ledger); Q3 spot checks not automated; hook not wired (switch-over) |
 | 7 | One-page rules file, history kept word for word | Dec 11 | first draft Dec 7 (RULES-ONE-PAGE-DRAFT.md, 20 rules citing line numbers; CLAUDE.md copied word for word to rules-history-CLAUDE-md-2026-12-07.md); needs Main and Tiffany review, not condensed from full text of every rule |
-| 8 | Ten-question test | Dec 12 | not started |
+| 8 | Ten-question test | Dec 12 | built Dec 7 (ten_question_test.py, ten-question-test.md): 7 of 10 pass. FAIL: Beaumont steps unverified (7), October payouts (no month column), money (not built). Partner ledger snapshot is from Dec 7 morning: regenerate before the real run (month roll changed dates since) |
 | 9 | Switch-over, on her day, with an undo | her pick | not started |
