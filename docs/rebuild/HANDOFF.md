@@ -37,3 +37,7 @@ Tiffany's experience: Duet breaks down under complexity, gives wrong answers, an
 - Fable usage: let scripts do date-reading so Fable is spent on judgment only.
 - ShopMy linking matters (keeps Find Your Mat-ch current). Old pattern: Ops chat on Sonnet using the browser, run at her prompt. Open: can a Sonnet project task hold a ShopMy sign-in and run on a schedule? Ask Main; test before retiring Duet's ShopMy sign-in.
 - Cloud browser is in beta in regular Claude too, so Duet's sign-in edge may be short-lived.
+
+## Dec 7 decisions and open items
+- Tiffany Dec 7: 12 Days of Christmas DAY 9 (Wed Dec 9) = Charleston Mahjong Club Apres Ski album (slug cmc-cabana-apres-ski). Closes overdue item 264. NOTE: the album ledger shows this album's slot is Dec 7 and its page is NOT live yet, so it must be live by Dec 9 for Day 9. Owner: Main (album build/go-live).
+- OPEN, code-page standard (Main/Fable decides, no edits until Tiffany approves): the live pages write the verified date in two spellings (24 of 27 pages with both: headline "December 4, 2026", FAQ "Dec 4, 2026"; 3 long in both; 19 pages no FAQ date). Tiffany remembers deciding one spelled-out month everywhere; no record of it in the repo. Recommendation: long month in every spot incl. meta description and hidden data, rolled out without any script writing to the pages. Rebuild scripts only READ pages and normalise both spellings before comparing.
