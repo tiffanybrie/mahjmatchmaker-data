@@ -51,6 +51,7 @@
 .mmbg .lead{font-size:1.05em;margin:18px 0 0}
 .mmbg .newlist{margin:0;padding-left:1.2em}.mmbg .newlist li{margin:0 0 6px}
 .mmbg .tiles.swipe{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch;padding:2px 2px 12px;margin:0 0 6px}.mmbg .tiles.swipe>div{flex:0 0 42%;max-width:210px;scroll-snap-align:start}
+@media(min-width:768px){.mmbg .tiles.swipe{overflow:visible}.mmbg .tiles.swipe>div{flex:1 1 0;max-width:none;min-width:0}.mmbg .tiles.swipe.wrap5{flex-wrap:wrap;justify-content:center}.mmbg .tiles.swipe.wrap5>div{flex:0 0 calc((100% - 56px)/5)}}
 .mmbg h4{font-size:1.08em;margin:24px 0 8px}
 @media(max-width:700px){.mmbg .tiles.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
@@ -115,7 +116,7 @@
 </div>
 <h4>My favorite retired Oh My Mahjong mats</h4>
 <p>I&rsquo;ve been an Oh My Mahjong fan for a while, and I have many retired favorites as well, including Spring Fling, Goldie, Capri, Camellia, Enchanted, Mirage, Darjeeling, Dapper and Cognac.</p>
-<div class="tiles mats swipe">
+<div class="tiles mats swipe wrap5">
 <div><a href="/mahjong-mats"><img src="https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@ae02d66a4404ebec83cae6b54b019aee4a1dc0a9/assets/mats/gallery/oh-my-mahjong--spring-fling-retired.webp" alt="Oh My Mahjong Spring Fling mahjong mat" loading="lazy" width="640" height="640"><span>Spring Fling</span></a></div>
 <div><a href="/mahjong-mats"><img src="https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@ae02d66a4404ebec83cae6b54b019aee4a1dc0a9/assets/mats/gallery/oh-my-mahjong--goldie-retired.webp" alt="Oh My Mahjong Goldie mahjong mat" loading="lazy" width="640" height="640"><span>Goldie</span></a></div>
 <div><a href="/mahjong-mats"><img src="https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@ae02d66a4404ebec83cae6b54b019aee4a1dc0a9/assets/mats/gallery/oh-my-mahjong--capri-retired.webp" alt="Oh My Mahjong Capri mahjong mat" loading="lazy" width="640" height="640"><span>Capri</span></a></div>

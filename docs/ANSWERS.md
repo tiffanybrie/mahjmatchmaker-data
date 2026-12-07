@@ -2076,3 +2076,4 @@ Tiffany: tabletop room images look AI, don't want them. Use the clean flat/aeria
 2026-12-07 5:21am Tiffany: on the OMM page, 'along with the LoveShackFancy collab' becomes 'along with Sadie Jane' (it earns). DONE in preview.
 2026-12-07 5:32am Tiffany: retired favorite OMM tile sets = Pearlescent + Limoncello, Birdie, Dandy, Luminaire, Jasmine. DONE in preview (each links to its match album).
 2026-12-07 5:35am Tiffany: retired favorite mats order = Spring Fling, Goldie, Capri, Camellia, Enchanted, Mirage, Darjeeling, Dapper, Cognac. DONE in preview (row + sentence).
+2026-12-07 5:37am Tiffany: show the desktop-grid version of the favorites rows (phones keep the swipe). DONE in preview: on computers each row shows every card in one line (7, 6, 6) and retired mats as 5 + 4 centered.
