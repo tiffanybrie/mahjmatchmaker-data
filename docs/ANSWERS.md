@@ -2075,3 +2075,4 @@ Tiffany: tabletop room images look AI, don't want them. Use the clean flat/aeria
 2026-12-07 5:20am Tiffany: the Mahjong Co. FAQ becomes 'Are there any alternatives to Oh My Mahjong you recommend?' with her wording (sister company Mahjong Co. closed; Virora, not affiliated with OMM, similar four-layer look and tile size, lower price). DONE in preview.
 2026-12-07 5:21am Tiffany: on the OMM page, 'along with the LoveShackFancy collab' becomes 'along with Sadie Jane' (it earns). DONE in preview.
 2026-12-07 5:32am Tiffany: retired favorite OMM tile sets = Pearlescent + Limoncello, Birdie, Dandy, Luminaire, Jasmine. DONE in preview (each links to its match album).
+2026-12-07 5:35am Tiffany: retired favorite mats order = Spring Fling, Goldie, Capri, Camellia, Enchanted, Mirage, Darjeeling, Dapper, Cognac. DONE in preview (row + sentence).

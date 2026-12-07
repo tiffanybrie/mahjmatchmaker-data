@@ -53,13 +53,13 @@ def mat(name, img, href, ext=True):
     return f'<div>{a}<img src="{img}" alt="Oh My Mahjong {name} mahjong mat" loading="lazy" width="640" height="640"><span>{name}</span></a></div>'
 CUR = [('Jade','jade','jade-mat-in-tube',G1),('Heron','heron','heron-mat-in-tube',G1),('Starling','starling','starling-mat-in-tube',G2),
        ('Larkspur','larkspur','larkspur-mat-in-tube',G1),('Vivienne','vivienne','vivienne-mat-in-tube',G1),('Lotus Cove','lotus-cove','lotus-cove-mat-in-tube',G2)]
-RET = [('Dapper','dapper-2'),('Cognac Vegan Leather','cognac'),('Goldie','goldie-retired'),('Darjeeling','darjeeling'),('Spring Fling','spring-fling-retired'),
-       ('Capri','capri-retired'),('Camellia','camellia-retired'),('Enchanted','enchanted-retired'),('Mirage','mirage-retired')]
+RET = [('Spring Fling','spring-fling-retired'),('Goldie','goldie-retired'),('Capri','capri-retired'),('Camellia','camellia-retired'),('Enchanted','enchanted-retired'),
+       ('Mirage','mirage-retired'),('Darjeeling','darjeeling'),('Dapper','dapper-2'),('Cognac Vegan Leather','cognac')]
 MATS = ('<h4 id="favorite-mats">My favorite current Oh My Mahjong mats</h4>\n'
         '<p>As for mats, don&rsquo;t ask. It&rsquo;s like picking a favorite child. OK, you asked, so I&rsquo;ll try, but know that my love of OMM mats runs deep, and new favorites make their way into my life <s>sometimes</s> often.</p>\n'
         '<div class="tiles mats swipe">\n' + '\n'.join(mat(n, f'{g}{f}.webp', GO + h) for n, f, h, g in CUR) + '\n</div>\n'
         '<h4>My favorite retired Oh My Mahjong mats</h4>\n'
-        '<p>I&rsquo;ve been an Oh My Mahjong fan for a while, and I have many retired favorites as well, including Dapper, Cognac, Goldie, Darjeeling, Spring Fling, Capri, Camellia, Enchanted and Mirage.</p>\n'
+        '<p>I&rsquo;ve been an Oh My Mahjong fan for a while, and I have many retired favorites as well, including Spring Fling, Goldie, Capri, Camellia, Enchanted, Mirage, Darjeeling, Dapper and Cognac.</p>\n'
         '<div class="tiles mats swipe">\n' + '\n'.join(mat(n, f'{G1}{f}.webp', '/mahjong-mats', ext=False) for n, f in RET) + '\n</div>\n')
 RETIRED = ('<section id="retired-mats"><h2>Have a retired Oh My Mahjong mat?</h2>'
            '<p>Every Oh My Mahjong mat ever made, retired ones included, has a home on Mahj Matchmaker:</p>'
