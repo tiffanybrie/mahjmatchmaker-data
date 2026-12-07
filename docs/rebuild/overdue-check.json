@@ -1,0 +1,762 @@
+[
+ {
+  "n": 8,
+  "summary": "Sign up for Mahj Pit newsletter; blocked by captcha, needs Tiffany's phone",
+  "old_bucket": "waiting_on_tiffany",
+  "verdict": "STILL_OPEN",
+  "proof": "",
+  "note": "Her answer is truly missing. docs/PARTNER-NEWSLETTERS.md still lists Mahj Pit as 'NOT receiving' (Nov 23 signup never produced an email) and Dec 2 Main was blocked again by hCaptcha. Needs ~10 sec on her phone."
+ },
+ {
+  "n": 15,
+  "summary": "Send payout-schedule question emails to brands from Gmail once Tiffany says yes",
+  "old_bucket": "waiting_on_tiffany",
+  "verdict": "SETTLED",
+  "proof": "ANSWERS.md L1886: - 2026-12-01 11:35am: payout check-in emails sent from mahjmatchmaker@ (her final wording + signature) to Anders Ruff, Mini Mahjer, Mac + Miller, Royal Mahjong Society, Bam! Let's Mahjong, My Fair Mah",
+  "note": "Her yes was given Nov 30 9:45am ('yes to send'); sent Dec 1 to 6 brands; Mahj Mood sent via contact form Dec 3 3pm and answered Dec 4 12:30pm (ANSWERS)."
+ },
+ {
+  "n": 16,
+  "summary": "Finish and show Tiffany the Tuesday Dec 1 Facebook group post",
+  "old_bucket": "done_or_stale",
+  "verdict": "UNSURE",
+  "proof": "ANSWERS.md L1875: - 2026-12-01 1:08am Tiffany: f [...]  whole album. Also: FB group post draft for this week wasn't sent (sent 1:20am).",
+  "note": "Date passed (Dec 1). Only a weak line says the weekly group-post draft was sent 1:20am Dec 1; 'this week' is not explicitly the Dec 1 post. Safe to close by date, but no explicit done-line."
+ },
+ {
+  "n": 17,
+  "summary": "Decide what to do with Mahjong Co. code page and listings after it closed",
+  "old_bucket": "waiting_on_tiffany",
+  "verdict": "STILL_OPEN",
+  "proof": "ANSWERS.md L1865: - 2026-11-30 ~3:20pm DONE (Mai [...] me and FAQ mention; code page /mahjong-co-discount-code untouched (her call on it still open). Blog stock: 9 posts fixed per her 1:10pm rule (48 -> 9 problem links; rest on OVERDUE). FYM 1.23.4/1.23.5 built (29",
+  "note": "Her answer is missing: nothing after Nov 30 says what to do with the Mahjong Co. code page. Hub already says 'closed its doors'."
+ },
+ {
+  "n": 23,
+  "summary": "Set up Bing Webmaster Tools; needs Tiffany's one-tap Google sign-in first",
+  "old_bucket": "waiting_on_tiffany",
+  "verdict": "STILL_OPEN",
+  "proof": "docs/DESK.md L230: - **Bing Webmaster Tools** (her yes Nov 6): one tap from her on Google's account chooser (OVERDUE line has the steps).",
+  "note": "Her yes to Bing exists (Nov 6 5:29pm) but the one-tap Google sign-in by her is missing; no later line anywhere."
+ },
+ {
+  "n": 24,
+  "summary": "Turn six paused scheduled tasks back on in the app",
+  "old_bucket": "waiting_on_tiffany",
+  "verdict": "UNSURE",
+  "proof": "ANSWERS.md L1910: - 2026-12-02 11:06-11:08pm (Ma [...] ' line had no gate. Turned back on 11:07pm: Mahji Mentor check, Partner IG Stories check, Main hand-off worker, Morning Google & Revenue report, Instagram engagement (her pause was 'this week' Nov 23). Left off",
+  "note": "Conflict: ANSWERS shows 5 of the 6 re-enabled (Nov 8 6:54pm, Nov 29 9:54pm, Dec 2 11:07pm) but OVERDUE item 280 (later, Dec 2 11:12pm) says Mahji Mentor was refused by the safety check and still needs her tap. Treat as part of the task re-approval group."
+ },
+ {
+  "n": 30,
+  "summary": "Add launch-kit step to Album Playbook; build Deco Lagoon and Juniper kits",
+  "old_bucket": "done_or_stale",
+  "verdict": "SETTLED",
+  "proof": "ANSWERS.md L1397: - 2026-11-11 2:23-2:25pm Tiffa [...] eyard of old info). DONE: Album Playbook (artifact 14oGH3ovycd2xMgrHbodJZ) step 11 + Speed rule corrected (it still said \"go live the same day it's final\") to the Nov 10 hidden-stage + one-a-week slot + launch ",
+  "note": "Playbook step/changelog done Nov 11; Deco Lagoon kit built Nov 25 (ANSWERS 2026-11-25 12:10pm); Juniper reel/kit built Nov 10. Nov 8/11 launches long passed."
+ },
+ {
+  "n": 31,
+  "summary": "Put Black Friday deals page live on the site",
+  "old_bucket": "done_or_stale",
+  "verdict": "UNSURE",
+  "proof": "ANSWERS.md L1925: - Dec 3 2:45am DONE (Tiffany 2:33am: check everything switched back after Black Friday): checked only the logged changes + a curl sweep of all 47 code pages, hub and homepage for paused/Black Friday t",
+  "note": "Black Friday is over (ended Dec 1) and Brand Watch BF cards were removed Dec 3, so the deadline is moot. No line says the standalone /mahjong-black-friday-deals page ever went live. Close by date; flagging because the page itself is unproven."
+ },
+ {
+  "n": 38,
+  "summary": "Dear Santa reel, posts and last-call post before it ships",
+  "old_bucket": "done_or_stale",
+  "verdict": "UNSURE",
+  "proof": "ANSWERS.md L1526: - 2026-11-17 3:35am HOLIDAY RE [...] rès Ski Club (CMC); Dear Santa v3 reused (built Nov 9, never posted). Stock checked Nov 17: Dear Santa, Tinselle Emerald, Après Ski in stock; Sunday December 1994 tile set SOLD OUT (both listings) -> no 1994 re",
+  "note": "Nov 17: Dear Santa reel was never posted; drafts set for Wed 11/18; Nov 19 Planoly calendars were emptied on purpose. No line shows it posted. Both dates (Mon 7pm, ~Nov 20) are long past."
+ },
+ {
+  "n": 41,
+  "summary": "Put Brand Watch page live on site after Tiffany approves preview",
+  "old_bucket": "waiting_on_tiffany",
+  "verdict": "SETTLED",
+  "proof": "ANSWERS.md L1569: - 2026-11-20 8:47am | DONE re 7:46am 'main publish it': /brand-watch live, 'Last updated Fri 11/20 · 8:45am ET', 181 cards, signed-out curl confirmed (Mint Nutcracker, My Fair 20%, Hip Hip, Averill, S",
+  "note": "Her yes was given Nov 20 7:46am ('main publish it'); page live Nov 20 8:47am; later republished Dec 5."
+ },
+ {
+  "n": 48,
+  "summary": "Edit Nov 10 'Today in mahj' group post with two restocks",
+  "old_bucket": "done_or_stale",
+  "verdict": "UNSURE",
+  "proof": "ANSWERS.md L1318: - 2026-11-10 12:30pm (Matches  [...] ist. DONE ~12:40pm: 'Today in mahj' 11/10 edited to include Cabana Club (+ matching mat), Virora Tinselle Ruby pre-order, Mahj Mood flash sale, plus 3 photos (10 total); docs/social/today-in-mahj-2026-11-10.pos",
+  "note": "The 12:40pm Nov 10 edit is logged; the 7:39pm restock edit (MFM Confetti Calm Blue, Virora Tinselle Emerald) has no done-line. Nov 10 news is stale; close by date."
+ },
+ {
+  "n": 52,
+  "summary": "Create Instagram stories check scheduled task; needs Tiffany's OK in chat",
+  "old_bucket": "waiting_on_tiffany",
+  "verdict": "SETTLED",
+  "proof": "ANSWERS.md L1403: - 2026-11-11 3:18pm Tiffany: ( [...] lse before go-live. (3) YES create the Stories task: DONE trig_01CK1pEru75f1PSRLFv3CGPA, 12:37pm + 8:37pm ET, her computer. (4) Merry Merry tile photo YES, straighten it: DONE assets/tiles/album/mahjpit-merry-m",
+  "note": "Created Nov 11 3:18pm on her yes; 'Partner IG Stories check' turned back on Dec 2 11:07pm."
+ },
+ {
+  "n": 54,
+  "summary": "Get Fait a Main code from UpPromote and publish its brand page",
+  "old_bucket": "waiting_on_tiffany",
+  "verdict": "STILL_OPEN",
+  "proof": "OVERDUE L70: - since 2026-11-11 | Fait à Main: codes-page row \"code coming soon\" is LIVE (Nov 11 onboarding run, glance list + ItemList 41; code-truth terms pct null). REMAINING: find the real code in their UpProm",
+  "note": "Needs her UpPromote login (Claude never logs in); no answer anywhere. Note: Dec 3 5:10pm rule retires 'code coming soon' rows, so this brand may need a different handling decision."
+ },
+ {
+  "n": 55,
+  "summary": "Old desk-drop check investigation",
+  "old_bucket": "done_or_stale",
+  "verdict": "SETTLED",
+  "proof": "OVERDUE L71: - [x] CLOSED Nov 25 (Main, non-Chrome OVERDUE line): desk_drop_check.py doesn't actually implement a `--commit <sha>` historical mode (checked: passing one is silently ignored, it only ever checks \"si",
+  "note": "Line is self-closed Nov 25 and should have been deleted."
+ },
+ {
+  "n": 59,
+  "summary": "Add Fait a Main code links in FYM once Tiffany logs into UpPromote",
+  "old_bucket": "waiting_on_tiffany",
+  "verdict": "STILL_OPEN",
+  "proof": "OVERDUE L75: - since 2026-11-11 | Fait à Main: 8 items are visible in FYM with plain links and no confirmed code (code_link_check NO CODE YET): once the code is read from their UpPromote dashboard (re-checked Nov ",
+  "note": "Same blocker as item 54 (her UpPromote login). Group with 54."
+ },
+ {
+  "n": 64,
+  "summary": "Get Tiffany's own notes for newer brand pages, one brand at a time",
+  "old_bucket": "waiting_on_tiffany",
+  "verdict": "STILL_OPEN",
+  "proof": "",
+  "note": "Her notes are missing for the four named brands (Mahjong Register, Mahjong by SI, Noli June, Mahj Pit). Only Maison Mahj and Sunday notes exist (docs/brand-notes/maison-mahj-sunday-tiffany-2026-12-03.md, ANSWERS Dec 3 12:16pm)."
+ },
+ {
+  "n": 67,
+  "summary": "Reply to Let's Be Besties feature-week offer; ask for ongoing 15%",
+  "old_bucket": "waiting_on_tiffany",
+  "verdict": "STILL_OPEN",
+  "proof": "ANSWERS.md L1408: - 2026-11-11 5:13pm Tiffany: S [...] Matchmaker Mats'?). Let's Be Besties offered a feature + 15% for a week (4,139 followers, reposted our story); she wants to LEAD it, wants ongoing 15% to match MJTI later; brand awareness > code showdown now. S",
+  "note": "Partial: her stance exists (Nov 11 5:13pm: she wants to LEAD it, wants ongoing 15%). No line shows a reply drafted/sent or her yes to the draft; feature week is long past."
+ },
+ {
+  "n": 75,
+  "summary": "Tiffany decides if Tile Haus watermark is okay in Table view",
+  "old_bucket": "waiting_on_tiffany",
+  "verdict": "STILL_OPEN",
+  "proof": "",
+  "note": "Her call is missing. Only older general line 'Watermarks are NOT a rule (Sunday Blues has one)' (Oct 25) exists; nothing about Mahj Tile Haus Coral & Coast after Nov 11."
+ },
+ {
+  "n": 76,
+  "summary": "Ship FYM 1.19 with all tile wall colours to site and gallery",
+  "old_bucket": "done_or_stale",
+  "verdict": "SETTLED",
+  "proof": "ANSWERS.md L1485: - 2026-11-16 11:23pm ET Tiffany: Squarespace is signed in and her laptop is open daily; why isn't FYM updated? -> FYM 1.19 SHIPPED ~11:55pm ET (website: /find-your-match + preview; Miss Mahjong 5 rack",
+  "note": "Shipped Nov 16; later releases 1.22.x to 1.25.x live."
+ },
+ {
+  "n": 79,
+  "summary": "Schedule Juniper launch IG post and send launch emails",
+  "old_bucket": "done_or_stale",
+  "verdict": "SETTLED",
+  "proof": "OVERDUE L7: - since 2026-12-06 | PLANOLY FB TARGETS missing on 10 IG groups (rule d): 01a1c66f Juniper Nov 11, 01a1a859 codes grid post (caption says 'updated Nov 6', dated, so rebuild evergreen instead of reusin",
+  "note": "Overtaken: Juniper launch posts went out Nov 9-10 (ANSWERS); the leftover Juniper Nov 11 draft is now carried by the Dec 6 Planoly line. No explicit 'posted Nov 12' proof."
+ },
+ {
+  "n": 80,
+  "summary": "Schedule 4 IG posts for Nov 13-19 and build Deco Lagoon week kit",
+  "old_bucket": "done_or_stale",
+  "verdict": "SETTLED",
+  "proof": "ANSWERS.md L1565: - 2026-11-19 9:00pm | PLANOLY (Tiffany, said in the Duet chat, relayed by Duet's handoff dont-restore-planoly): \"we're really not using Planoly.\" The emptied calendars were on purpose (Duet set 75 sch",
+  "note": "Window Nov 13-19 passed; Nov 19 she said 'we're really not using Planoly' and 75 groups were set back to drafts on purpose. The rolling rule (d) lives on in newer lines (Dec 6 audit)."
+ },
+ {
+  "n": 88,
+  "summary": "Strengthen dropped top brands' pages with first-hand content, on Tiffany's OK",
+  "old_bucket": "waiting_on_tiffany",
+  "verdict": "UNSURE",
+  "proof": "ANSWERS.md L1919: - Dec 3 1:55am DONE (Tiffany 1:33am, Bam Bird page \"really weak\"): /bam-bird-boutique-discount-code: \"New from Bam Bird Boutique: Deco (Lagoon)\" section removed; new \"My Bam Bird Boutique match albums",
+  "note": "Only Bam Bird's page was strengthened (Dec 3, at her ask). Her OK for Anders Ruff, Peace Love, Charleston, OMM, Britt Mills is not found; OMM page plan is pending her full yes (Dec 7 12:19am)."
+ },
+ {
+  "n": 89,
+  "summary": "Decide with Tiffany whether to delete live Mahjong Row pin",
+  "old_bucket": "waiting_on_tiffany",
+  "verdict": "STILL_OPEN",
+  "proof": "OVERDUE L106: - since 2026-11-12 | PINTEREST: Mahjong Row & Co. pins. The FIRST one (Cypress Forest 'What Mahjong Mat Goes With Cypress Forest Tiles?', 01a15fba-8fcf) PUBLISHED Tue Nov 17 11:28am ET (hard deadline ",
+  "note": "Her yes/no to deleting the live Mahjong Row pin is missing."
+ },
+ {
+  "n": 92,
+  "summary": "Partner newsletter sign-ups and first-email check",
+  "old_bucket": "done_or_stale",
+  "verdict": "SETTLED",
+  "proof": "ANSWERS.md L1772: - 2026-11-23 11:21pm Tiffany: signed up mahjmatchmaker@ for the 15 captcha newsletters herself. Welcomes already in: Let's Be Besties, Amahj, Mahj Mood (+1 Shopify store unnamed). Rest marked 'signed ",
+  "note": "Line itself says DONE Nov 23 by Tiffany. Caveat: Mahj Pit never produced an email (see item 8)."
+ },
+ {
+  "n": 94,
+  "summary": "Ask Bam Bird whether Black Friday sale stacks with our code",
+  "old_bucket": "done_or_stale",
+  "verdict": "SETTLED",
+  "proof": "ANSWERS.md L1871: - 2026-11-30 11:46pm Tiffany: do NOT follow up with Courtney (Bam Bird); she will personally.",
+  "note": "BF ended; Nov 30 she said not to follow up with Bam Bird, she will do it herself."
+ },
+ {
+  "n": 95,
+  "summary": "Shorten too-long captions on the Deco Lagoon Wednesday reel",
+  "old_bucket": "done_or_stale",
+  "verdict": "SETTLED",
+  "proof": "ANSWERS.md L1565: - 2026-11-19 9:00pm | PLANOLY (Tiffany, said in the Duet chat, relayed by Duet's handoff dont-restore-planoly): \"we're really not using Planoly.\" The emptied calendars were on purpose (Duet set 75 sch",
+  "note": "Reel week Nov 16 passed; Planoly calendars emptied Nov 19 on purpose. No explicit line that the caption was shortened."
+ },
+ {
+  "n": 96,
+  "summary": "Read partner stories missed on Friday Nov 13 evening",
+  "old_bucket": "done_or_stale",
+  "verdict": "UNSURE",
+  "proof": "",
+  "note": "24-hour story window expired Nov 14. No done-line exists, but nothing can be done now. Safe to close by arithmetic."
+ },
+ {
+  "n": 97,
+  "summary": "Read partner stories missed on Sunday Nov 15 evening",
+  "old_bucket": "done_or_stale",
+  "verdict": "UNSURE",
+  "proof": "",
+  "note": "24-hour story window expired Nov 16. No done-line exists, but nothing can be done now. Safe to close by arithmetic."
+ },
+ {
+  "n": 101,
+  "summary": "Add code and hashtag to the Nov 18 new-arrivals story caption",
+  "old_bucket": "done_or_stale",
+  "verdict": "SETTLED",
+  "proof": "ANSWERS.md L1565: - 2026-11-19 9:00pm | PLANOLY (Tiffany, said in the Duet chat, relayed by Duet's handoff dont-restore-planoly): \"we're really not using Planoly.\" The emptied calendars were on purpose (Duet set 75 sch",
+  "note": "Story for Wed 11/18 passed; Planoly groups were set back to drafts Nov 19 (none deleted). No line that the caption was fixed."
+ },
+ {
+  "n": 104,
+  "summary": "Decide whether to repoint Charleston product links on four blog pages to ShopMy",
+  "old_bucket": "waiting_on_tiffany",
+  "verdict": "STILL_OPEN",
+  "proof": "",
+  "note": "Her call is missing; nothing after Nov 17 on the four Charleston blog/links pages."
+ },
+ {
+  "n": 105,
+  "summary": "Decide whether to hide or relink 83 app shop links that now 404",
+  "old_bucket": "waiting_on_tiffany",
+  "verdict": "STILL_OPEN",
+  "proof": "",
+  "note": "Her call (hide or relink 83 dead shop links) is missing; no later line."
+ },
+ {
+  "n": 114,
+  "summary": "Build Merry Nutcracker holiday cards once she finishes the pick sheet",
+  "old_bucket": "waiting_on_tiffany",
+  "verdict": "STILL_OPEN",
+  "proof": "ANSWERS.md L1836: - 2026-11-25 11:56am Tiffany: PAUSE Christmas albums until through Deco Mulberry + Indigo (social done, she's finalizing Mulberry) and the 2 OMM sets (Beaumont launches Fri, Oasis/Starling launches Mo",
+  "note": "Her 'done' on the Merry Nutcracker pick sheet is not found. Nov 25 she paused Christmas albums."
+ },
+ {
+  "n": 115,
+  "summary": "Send drafted reply to Bam Bird about featuring more sets",
+  "old_bucket": "waiting_on_tiffany",
+  "verdict": "SETTLED",
+  "proof": "ANSWERS.md L1871: - 2026-11-30 11:46pm Tiffany: do NOT follow up with Courtney (Bam Bird); she will personally.",
+  "note": "Overtaken Nov 30: she said she will handle Bam Bird herself. The drafted reply was never recorded as sent; draft may still sit in Gmail."
+ },
+ {
+  "n": 120,
+  "summary": "Make story drafts for holiday reels of Nov 18-21",
+  "old_bucket": "done_or_stale",
+  "verdict": "SETTLED",
+  "proof": "ANSWERS.md L1565: - 2026-11-19 9:00pm | PLANOLY (Tiffany, said in the Duet chat, relayed by Duet's handoff dont-restore-planoly): \"we're really not using Planoly.\" The emptied calendars were on purpose (Duet set 75 sch",
+  "note": "Nov 18-21 passed; Planoly calendars emptied Nov 19 on purpose. No line that the story drafts were made."
+ },
+ {
+  "n": 124,
+  "summary": "Show Facebook group posts for Nov 19 and 21 inline on HQ card",
+  "old_bucket": "done_or_stale",
+  "verdict": "UNSURE",
+  "proof": "",
+  "note": "Dates (Nov 19/21) passed; her Nov 12 complaint is the only evidence. No line shows the inline card was fixed."
+ },
+ {
+  "n": 125,
+  "summary": "Schedule Instagram posts for Nov 18-24",
+  "old_bucket": "done_or_stale",
+  "verdict": "SETTLED",
+  "proof": "ANSWERS.md L1565: - 2026-11-19 9:00pm | PLANOLY (Tiffany, said in the Duet chat, relayed by Duet's handoff dont-restore-planoly): \"we're really not using Planoly.\" The emptied calendars were on purpose (Duet set 75 sch",
+  "note": "Window Nov 18-24 passed; Planoly calendars emptied Nov 19 on purpose. Newer Planoly lines (Dec 6) restate the rule."
+ },
+ {
+  "n": 134,
+  "summary": "Edit scheduled task instructions: sales check rules, remove steps, merge jobs",
+  "old_bucket": "waiting_on_tiffany",
+  "verdict": "STILL_OPEN",
+  "proof": "docs/rebuild/HANDOFF.md L6: - Step 1 (sort OVERDUE) first  [...] he waiting ones are one action: re-approving task prompts; several look already settled).",
+  "note": "No evidence the sales-check Nov 19 rule block, swipe-step removal or job merges were applied. Mahji Mentor fix was done by another chat (ANSWERS Nov 20 9:12am). Needs her Mac approval. In the re-approval group."
+ },
+ {
+  "n": 135,
+  "summary": "Add 'read handoffs first' step to every scheduled task",
+  "old_bucket": "waiting_on_tiffany",
+  "verdict": "STILL_OPEN",
+  "proof": "",
+  "note": "No evidence 'read handoffs first' step was added to any task. Needs her at the Mac. In the re-approval group."
+ },
+ {
+  "n": 139,
+  "summary": "Add GoAffPro orders, payouts and coupon check steps to sales check task",
+  "old_bucket": "waiting_on_tiffany",
+  "verdict": "STILL_OPEN",
+  "proof": "",
+  "note": "No evidence the GoAffPro/payout steps were added to the sales check. Needs her at the Mac. In the re-approval group."
+ },
+ {
+  "n": 140,
+  "summary": "Apply HQ cleanup rules when merging the two cleanup jobs",
+  "old_bucket": "waiting_on_tiffany",
+  "verdict": "STILL_OPEN",
+  "proof": "",
+  "note": "No evidence the HQ cleanup merge happened. In the re-approval group (needs a task edit)."
+ },
+ {
+  "n": 144,
+  "summary": "Rewrite step A of noon indexing task",
+  "old_bucket": "done_or_stale",
+  "verdict": "SETTLED",
+  "proof": "OVERDUE L165: - RETIRED Nov 23 (her yes to the four-job design; the noon job stays OFF for good, do NOT rewrite or re-enable) | was: NOON JOB STEP A (handoff 2026-11-20-noon-job-no-daily-refresh): rewrite STEP A of",
+  "note": "Line itself says retired; do NOT rewrite."
+ },
+ {
+  "n": 145,
+  "summary": "Saturday status note: promised Sadie Jane, holiday cards, Sunday Blues, task edits",
+  "old_bucket": "done_or_stale",
+  "verdict": "SETTLED",
+  "proof": "ANSWERS.md L1613: - Nov 21 11:30pm (Main): Tiffany is reviewing Sadie Jane (db review/sadie-jane, not done yet). Her card notes so far, FIXED on the cards (boxes in the spec) and swapped on the page v6: Serendipity ref",
+  "note": "Snapshot; Sadie Jane review page, holiday picks (her Done tap Nov 21 10:20pm) and later items moved on. Task edits from this snapshot are tracked in items 134-140."
+ },
+ {
+  "n": 149,
+  "summary": "Origami Timber: apply her answer on photo turn and card order",
+  "old_bucket": "waiting_on_tiffany",
+  "verdict": "STILL_OPEN",
+  "proof": "ANSWERS.md L1582: - Nov 21 5:14pm (Main): Origami Timber inset = B (which faces to show). It must be straightened and centered, and only 2 columns of faces shown. She wants to see the fixed version.",
+  "note": "Her answer on the 180-degree photo turn and order check is missing (she approved inset B Nov 21 6:32pm, before this ask). Open on HQ per Nov 21 9:27pm line."
+ },
+ {
+  "n": 153,
+  "summary": "Status: Brand Watch loader pasted, app checked; gallery paste owed",
+  "old_bucket": "done_or_stale",
+  "verdict": "SETTLED",
+  "proof": "OVERDUE L176: - since 2026-11-21 | DONE Sat ~10:30pm in her Chrome (no action): Brand Watch loader pasted + verified signed out; live /find-your-match shows Version 1.22.10 with Sadie Jane, Serendipity, Averill, 0 ",
+  "note": "Line itself says DONE; gallery paste owed was done later (1.22.x gallery lines)."
+ },
+ {
+  "n": 154,
+  "summary": "Album order: finish Sadie Jane, Deco Indigo, Deco Mulberry after her taps",
+  "old_bucket": "waiting_on_tiffany",
+  "verdict": "SETTLED",
+  "proof": "ANSWERS.md L1834: - 2026-11-25 ~9:55am ET | HQ h [...]  for Claude to do); Deco Indigo row closed (she tapped Done 2:58am, page now staged + curl-verified) and replaced with the Thu 11/26 launch status; Deco Mulberry still waiting on her Done tap | Main",
+  "note": "Sadie Jane: she tapped Done Nov 23 4:14pm (ANSWERS); Deco Indigo Done Nov 25; Deco Mulberry was still waiting on her Done tap Nov 25 but OVERDUE (Dec 2) says Deco Indigo and Deco Mulberry are 'live since Nov 26'."
+ },
+ {
+  "n": 161,
+  "summary": "Sadie Jane: finish rack review with her, then build final assets",
+  "old_bucket": "waiting_on_tiffany",
+  "verdict": "SETTLED",
+  "proof": "ANSWERS.md L1707: - 2026-11-23 4:14pm Tiffany: tapped Done on the Sadie Jane review page (db done=true 21:10:58Z, round 2 closed; final order in db v437). NEW RULE, OMM ALBUM PAGE: an Oh My Mahjong album opens with a \"",
+  "note": "Done tap Nov 23 4:14pm, round 2 closed."
+ },
+ {
+  "n": 167,
+  "summary": "Rebuild or delete stale Juniper Instagram draft lacking Facebook target",
+  "old_bucket": "waiting_on_tiffany",
+  "verdict": "SETTLED",
+  "proof": "OVERDUE L7: - since 2026-12-06 | PLANOLY FB TARGETS missing on 10 IG groups (rule d): 01a1c66f Juniper Nov 11, 01a1a859 codes grid post (caption says 'updated Nov 6', dated, so rebuild evergreen instead of reusin",
+  "note": "Overtaken: Dec 6 line changes the plan to 'roll forward or recreate with the target and delete nothing', so her yes to delete is no longer needed. Underlying rebuild still open (Dec 6 line)."
+ },
+ {
+  "n": 168,
+  "summary": "Publish Sadie Jane rack notes to review page",
+  "old_bucket": "done_or_stale",
+  "verdict": "SETTLED",
+  "proof": "OVERDUE L199: - DONE Nov 23 10:45am (page v11 published on her 'free to edit') | was: SADIE JANE RACK NOTES HELD: her Nov 23 9:52am rack notes (cards 14-39) are applied in the spec and the 61 cards are rebuilt in a",
+  "note": "Line itself says DONE."
+ },
+ {
+  "n": 170,
+  "summary": "Sadie Jane to completion: order, capital J, assets, OMM promo set",
+  "old_bucket": "done_or_stale",
+  "verdict": "SETTLED",
+  "proof": "OVERDUE L205: - since 2026-11-23 | SADIE JANE to completion (launch Wed Nov 25 11am ET): (a) she orders the 12 NEW cards / taps Done on review v11 -> read_review.py (round 2 closes), final order; (b) CAPRASIMO CAPI",
+  "note": "Older copy of item 173; superseded by it."
+ },
+ {
+  "n": 173,
+  "summary": "Sadie Jane to completion after her Done tap; cover, assets, promo set",
+  "old_bucket": "waiting_on_tiffany",
+  "verdict": "SETTLED",
+  "proof": "ANSWERS.md L1793: - 2026-11-24 12:40am DONE (Main): Sadie Jane album page already loads signed-out (WebFetch check) = public for the 9am group post.",
+  "note": "Done tap Nov 23; album public Nov 24 9am; launch kit posted Tue Nov 24. Unverified leftovers: cover rebuilt with capital J, jsDelivr font shims."
+ },
+ {
+  "n": 174,
+  "summary": "Rebuild Pink & Blue Grandmillennial card with opal scallop",
+  "old_bucket": "done_or_stale",
+  "verdict": "SETTLED",
+  "proof": "OVERDUE L206: - DONE Nov 23 11:45am (published v16 on her go-ahead) | was: SADIE JANE HELD FOR HER DONE TAP: Pink & Blue Grandmillennial card with the opal scallop (spec is changed; rebuild the card and publish wit",
+  "note": "Line itself says DONE."
+ },
+ {
+  "n": 183,
+  "summary": "Log her signed-out code screenshots and search rankings when she sends them",
+  "old_bucket": "waiting_on_tiffany",
+  "verdict": "SETTLED",
+  "proof": "ANSWERS.md L1672: - 2026-11-23 2:08pm (Main): her 36 signed-out screenshots logged in 00p as a counted vantage: AI Overview names MAHJMATCH for 13 of 14 brands, Oh My Mahjong first. \"Cloud browser location\" explanation",
+  "note": "Her screenshots arrived Nov 23 2:08pm and again Dec 3 5:17pm; both logged."
+ },
+ {
+  "n": 184,
+  "summary": "Add signed-out alert and log steps to the laptop sales-check task",
+  "old_bucket": "waiting_on_tiffany",
+  "verdict": "STILL_OPEN",
+  "proof": "OVERDUE L219: - SALES CHECK PROMPT (device task, her laptop): add 'signed out -> hq/now vip + push' and 'write checkLog' to its instructions. Editing a laptop task from a chat can void her Mac approval, so this nee",
+  "note": "Needs her 30-second re-approve; no approval found. In the re-approval group."
+ },
+ {
+  "n": 193,
+  "summary": "Show Tiffany four new Oh My Mahjong products; add to app when buyable",
+  "old_bucket": "done_or_stale",
+  "verdict": "SETTLED",
+  "proof": "OVERDUE L268: FYM, imperative first (Nov 24 8pm): (1) OMM Beaumont tiles + Lily mat into FYM before Fri 11/27 drop; (2) OMM Oasis tiles + Starling mat before Mon 11/30; (3) Miss Mahjong Marigold + China Cabinet mat",
+  "note": "Beaumont review page built Nov 24 (ANSWERS); product adds tracked on a newer line. Launches Nov 25-30 passed."
+ },
+ {
+  "n": 194,
+  "summary": "Update Oh My Mahjong code page mat section, waiting on her list",
+  "old_bucket": "done_or_stale",
+  "verdict": "STILL_OPEN",
+  "proof": "ANSWERS.md L1693: - 2026-11-23 2:53pm (Main): Tiffany's CURRENT SIX favorite Oh My Mahjong mats: Jade, Heron, Starling (\"Starling Mat\"; never say \"in tube\": they are all in tubes), Larkspur, Vivian, Lotus Cove. Retired",
+  "note": "Her list exists (Nov 23 2:53pm), so no longer waiting on her. The page edit is not done: OMM page is frozen and changes wait on her full-plan yes (Dec 7 12:19am)."
+ },
+ {
+  "n": 203,
+  "summary": "Fast-track Beaumont album review and publish by Nov 26",
+  "old_bucket": "done_or_stale",
+  "verdict": "SETTLED",
+  "proof": "ANSWERS.md L1899: - 2026-12-01 12:27pm (db) Tiffany DONE Beaumont round 3 page: final order saved (Lily, Hawthorne, Palomino, Hampton, Serendipity, Sedona, Preppy Soiree, SoHo, Darjeeling, Birdie Green...); 'move 62 to",
+  "note": "Fast-track dates passed; round 3 done Dec 1."
+ },
+ {
+  "n": 206,
+  "summary": "Launch-day links page and homepage refresh for Sadie Jane, Nov 24",
+  "old_bucket": "done_or_stale",
+  "verdict": "SETTLED",
+  "proof": "OVERDUE L273: - since 2026-11-24 | NEW ALBUM (f) Sadie Jane (public since Tue 9am): /links DONE Wed 11:50am (feature card + strip, verified from outside) -- still not on /mahjong-tile-matches, /pink + /blue colour ",
+  "note": "/links done Nov 25; Sadie Jane public Nov 24. Related: colour pages added Dec 1 (OVERDUE)."
+ },
+ {
+  "n": 209,
+  "summary": "Christmas reel status fix and story version for Nov 25 post",
+  "old_bucket": "done_or_stale",
+  "verdict": "UNSURE",
+  "proof": "",
+  "note": "Post date Nov 25 passed. DESK Nov 24 line says Christmas style reel scheduled; no line that the story version was built."
+ },
+ {
+  "n": 210,
+  "summary": "Reconnect Facebook in Planoly so comment automation can answer",
+  "old_bucket": "waiting_on_tiffany",
+  "verdict": "STILL_OPEN",
+  "proof": "ANSWERS.md L1745: - 2026-11-23 7:31pm Tiffany: MATCH automation only sent 2 though she saw ~3 Facebook comments + another on IG. Checked: IG side matches (Dear Santa reel 2 comments = 2 sent; other IG posts 0-1 comment",
+  "note": "Her 1-minute Facebook reconnect in Planoly: no evidence she did it. Nov 19 she said she is not using Planoly, which may change the need."
+ },
+ {
+  "n": 211,
+  "summary": "Schedule enough Instagram posts for Nov 24-30",
+  "old_bucket": "done_or_stale",
+  "verdict": "SETTLED",
+  "proof": "ANSWERS.md L1788: - 2026-11-24 12:05am (Main) DONE: Sadie Jane carousel scheduled in Planoly Tue 11/24 9:30am ET, IG grid (tag @ohmymahjong) + FB Page, group 01a20bee-55ac-70ba-a6aa-87f39b267678; caption: Comment ALBUM",
+  "note": "Nov 24-30 window passed; carousel scheduled Nov 24 12:05am."
+ },
+ {
+  "n": 212,
+  "summary": "Sadie Jane album launch-day go-live checklist",
+  "old_bucket": "done_or_stale",
+  "verdict": "SETTLED",
+  "proof": "OVERDUE L26: - since 2026-11-30 | NEW ALBUM (f): DONE Dec 1 7:20pm ET (Main, Chrome, curl-verified): Sadie Jane added to /mahjong-tile-matches (Latest + Pink group), /pink- and /blue-mahjong-tile-matches; Deco Ind",
+  "note": "Launch passed. Sadie Jane on /mahjong-tile-matches and colour pages Dec 1; Pinterest pins still open under newer lines."
+ },
+ {
+  "n": 213,
+  "summary": "Correct launch dates on HQ card for Beaumont and Oasis",
+  "old_bucket": "done_or_stale",
+  "verdict": "SETTLED",
+  "proof": "OVERDUE L255: - since 2026-11-23 | HQ CARD l [...] rds Nov 23 6:29pm); card updated Nov 23 night | Main",
+  "note": "Line itself says updated."
+ },
+ {
+  "n": 222,
+  "summary": "Story image size check script",
+  "old_bucket": "done_or_stale",
+  "verdict": "SETTLED",
+  "proof": "OVERDUE L264: - [x] DONE Nov 25 ~1:50pm (Main): scripts/checks/story_size_check.py built -- fails any story-tagged image file that isn't exactly 1080x1920. Run with no args to scan every assets/social/**/ story fol",
+  "note": "Line itself says DONE."
+ },
+ {
+  "n": 226,
+  "summary": "Check that hand-posted social items have reminder wakes",
+  "old_bucket": "done_or_stale",
+  "verdict": "SETTLED",
+  "proof": "OVERDUE L269: - [x] DONE Nov 25 ~2:05pm (Main): scripts/checks/handpost_wake_check.py built -- fails any hq/social 'needs-you' item with a real time that has no matching entry in config/handpost-wakes.json. Reads a",
+  "note": "Line itself says DONE."
+ },
+ {
+  "n": 231,
+  "summary": "Shorten Christmas reel captions before Nov 25 post",
+  "old_bucket": "done_or_stale",
+  "verdict": "UNSURE",
+  "proof": "",
+  "note": "Nov 25 7:15pm passed. No line that the captions were shortened."
+ },
+ {
+  "n": 232,
+  "summary": "Schedule Deco launch kit for Nov 26 and keep four weekly posts",
+  "old_bucket": "done_or_stale",
+  "verdict": "SETTLED",
+  "proof": "ANSWERS.md L1837: - 2026-11-25 12:10pm DONE (Main): Deco Lagoon social build finished -- grid (8 mats, Deco Dragon Mulberry pair + Reba/Viola/Gilded Peacock/Pretty in Plum/Spring Blooms/YOTD Black/Deco Neoprene) + FYM ",
+  "note": "Deco launch Nov 26 passed; kits built Nov 25. Current Planoly audit is a newer line."
+ },
+ {
+  "n": 233,
+  "summary": "Sadie Jane drop-day reel prompt and wording switch Nov 25",
+  "old_bucket": "done_or_stale",
+  "verdict": "SETTLED",
+  "proof": "ANSWERS.md L1834: - 2026-11-25 ~9:55am ET | HQ hq/albums rows updated: dropped the Sadie Jane reel row (she said it just needs to sit in Social, nothing for Claude to do); Deco Indigo row closed (she tapped Done 2:58am",
+  "note": "Drop day Nov 25 passed; she said the reel just needs to sit in Social."
+ },
+ {
+  "n": 237,
+  "summary": "Deco trio social posts for Nov 26 launch",
+  "old_bucket": "done_or_stale",
+  "verdict": "UNSURE",
+  "proof": "ANSWERS.md L1837: - 2026-11-25 12:10pm DONE (Main): Deco Lagoon social build finished -- grid (8 mats, Deco Dragon Mulberry pair + Reba/Viola/Gilded Peacock/Pretty in Plum/Spring Blooms/YOTD Black/Deco Neoprene) + FYM ",
+  "note": "Lagoon kit built Nov 25; Indigo needed her notes; Dec 1 12:32pm she still asked for Mulberry/Lagoon assets on HQ Social. Not proven that all three were out Nov 26."
+ },
+ {
+  "n": 249,
+  "summary": "Watch for Mahjilune affiliate approval, then publish code page",
+  "old_bucket": "done_or_stale",
+  "verdict": "SETTLED",
+  "proof": "ANSWERS.md L1884: - 2026-12-01 11:25am: Mahjilune code page LIVE /mahjilune-discount-code (MAHJMATCH 10% off per portal); codes page section + row 47; one indexing request. HQ log line added.",
+  "note": "Page live Dec 1 11:25am."
+ },
+ {
+  "n": 250,
+  "summary": "Apply Beaumont rack review round 3 and republish",
+  "old_bucket": "done_or_stale",
+  "verdict": "SETTLED",
+  "proof": "ANSWERS.md L1899: - 2026-12-01 12:27pm (db) Tiffany DONE Beaumont round 3 page: final order saved (Lily, Hawthorne, Palomino, Hampton, Serendipity, Sedona, Preppy Soiree, SoHo, Darjeeling, Birdie Green...); 'move 62 to",
+  "note": "Round 3 saved Dec 1 12:27pm."
+ },
+ {
+  "n": 260,
+  "summary": "Beaumont round 3 rebuild, carousel, crops, final order",
+  "old_bucket": "done_or_stale",
+  "verdict": "SETTLED",
+  "proof": "OVERDUE L310: - since 2026-12-01 | BEAUMONT: round 3 DONE (67 cards @36b96cc6, her final order, rack memory, crops). Profile TEXT draft sent 1:45pm (config/profiles/beaumont-text-draft.json) for her edits; after he",
+  "note": "Round 3 done per newer line."
+ },
+ {
+  "n": 262,
+  "summary": "Beaumont profile carousel and posts after her text edits; stage album",
+  "old_bucket": "waiting_on_tiffany",
+  "verdict": "STILL_OPEN",
+  "proof": "ANSWERS.md L1971: - 2026-12-03 1:57pm Tiffany sent the BEAUMONT CAPTION (verbatim in config/profiles/beaumont-text-draft.json tiffany_caption_2026_12_03). Profile text + caption are now hers = approved. NEXT: build the",
+  "note": "Her answer exists: Dec 3 1:57pm she sent the caption; profile text and caption are approved. Remaining work is Claude's (profile carousel built Dec 5 per HER-ASKS; reel, pins, stage album still open), so it is no longer waiting on her."
+ },
+ {
+  "n": 264,
+  "summary": "Build 12 Days posts for Day 9 and Day 11 once albums approved",
+  "old_bucket": "waiting_on_tiffany",
+  "verdict": "STILL_OPEN",
+  "proof": "ANSWERS.md L2029: - 2026-12-05 11:33pm Tiffany: Mahj Pit's new set is CONFETTI; it does NOT replace Merry Merry (not a Christmas album) and is a LOW PRIORITY album. 12 Days Day 9 therefore has no album yet (open: which",
+  "note": "Her pick is truly missing: Day 9 has no album after Merry Merry was cancelled (Dec 5 11:33pm; HER-ASKS last line 'BLOCKED: which Christmas tile set she wants')."
+ },
+ {
+  "n": 280,
+  "summary": "Turn the Mahji Mentor group check scheduled task back on",
+  "old_bucket": "waiting_on_tiffany",
+  "verdict": "STILL_OPEN",
+  "proof": "OVERDUE L329: - since 2026-12-02 | MAHJI MENTOR CHECK (trig_01WJr3TNL6XQXmxawBbTokc8) OFF since Nov 25; DESK default \"ON Tue Dec 1\" never happened; Main re-enable refused by the safety check Dec 2 11:12pm -> Tiffan",
+  "note": "Conflicts with ANSWERS Dec 2 11:07pm 'Turned back on ... Mahji Mentor check', but this OVERDUE line is later (11:12pm) and says refused. Her tap is the answer needed. In the re-approval group."
+ },
+ {
+  "n": 281,
+  "summary": "Follow up on affiliate account-email switch requests to several brands",
+  "old_bucket": "waiting_on_tiffany",
+  "verdict": "SETTLED",
+  "proof": "ANSWERS.md L1912: - 2026-12-02 11:35pm (Main) DONE: account-switch follow-ups to Hip Hip, Bam! Let's, Amahj Line SCHEDULED for Thu Dec 3 8:00am ET in Gmail (mahjmatchmaker@, replies in the Nov 17 threads, signature abo",
+  "note": "Follow-ups scheduled Dec 3 8am for 3 brands. Splash not followed up; Let's Mahj-On never asked (Dec 3 5:27pm)."
+ },
+ {
+  "n": 283,
+  "summary": "Fill in IRS W-9 form for Bam! Let's payout",
+  "old_bucket": "waiting_on_tiffany",
+  "verdict": "STILL_OPEN",
+  "proof": "",
+  "note": "Her filled W-9 is missing. Only older note (Nov 8): W-9 kept on her own computer, not Dropbox. Nothing after Dec 2."
+ },
+ {
+  "n": 297,
+  "summary": "Keep OMM page frozen Dec 3 and count US checks that day",
+  "old_bucket": "done_or_stale",
+  "verdict": "SETTLED",
+  "proof": "ANSWERS.md L2039: - 2026-12-06 10:53pm (Tiffany, RE-DATE RHYTHM, replaces \"showing page only at the month turn\" for the top brands): TOP 10 money brands (maybe top 15 later) get their code page re-dated EVERY WEEK, a M",
+  "note": "Day-specific (Dec 3); replaced by her Dec 6 re-date rhythm and OMM weekly roll starting Dec 7."
+ },
+ {
+  "n": 299,
+  "summary": "TdT follow-ups: hub row text, album cards/FYM wording, link issue, config cleanup",
+  "old_bucket": "waiting_on_tiffany",
+  "verdict": "UNSURE",
+  "proof": "ANSWERS.md L1948: - 2026-12-03 5:57am Tiffany: TIGRE DE TARTAN: the discount is not auto-applying through their link. Take the code IMAGE out and show MAHJMATCH as visible text, and correct the link. 'I understand what",
+  "note": "Her Dec 3 5:57am answer exists (take code image out, show MAHJMATCH as text, correct link). No line shows the hub edit was done; album cards/FYM wording decision not found."
+ },
+ {
+  "n": 302,
+  "summary": "Collect payouts: Mac + Miller request, Miss Mahjong reply, Mahj Mood question",
+  "old_bucket": "waiting_on_tiffany",
+  "verdict": "SETTLED",
+  "proof": "ANSWERS.md L2004: - 2026-12-03 10:09pm Tiffany (screenshot): Mac + Miller PAID $185.95 via Venmo (2:43pm text, Brittany Sullivan), = Oct $115.02 + Nov $70.93, so nothing owed. Logged payments.csv + brands.csv. TODO: HQ",
+  "note": "Mac + Miller paid Dec 3 (no request tap needed); Miss Mahjong paid $955.35 Dec 3 3:57pm; Mahj Mood answered Dec 4 12:30pm."
+ },
+ {
+  "n": 311,
+  "summary": "Put her 7 restructure yes/no questions on HQ as buttons",
+  "old_bucket": "done_or_stale",
+  "verdict": "SETTLED",
+  "proof": "ANSWERS.md L2000: - 2026-12-03 9:00pm Tiffany: ( [...] nstagram first. (2) THE 7 YES/NO CALLS: 'I ran through the yes, no's. And it looked good to me' = YES to all seven (pillars as written; three ledgers with gates reading them; Claude posts no-music carousels/ima",
+  "note": "Her yes to all 7 Dec 3 9:00pm; also docs/rebuild/PLAN.md says all seven approved."
+ },
+ {
+  "n": 314,
+  "summary": "Update sales check prompt and send missing account-switch emails",
+  "old_bucket": "waiting_on_tiffany",
+  "verdict": "STILL_OPEN",
+  "proof": "ANSWERS.md L1988: - 2026-12-03 5:26-5:27pm Tiffa [...] gned in to ShopMy). Let's Mahj-On was NOT in the Nov 17 switch emails (those went to Hip Hip, Bam! Let's, Amahj Line, Splash); never asked. Amanda Toppe's Dec 3 order is not on the mahjmatchmaker@ GoAffPro hub ",
+  "note": "Sales check prompt edit needs her Mac approval (none found); Let's Mahj-On account-switch email still never sent as of Dec 3. In the re-approval group."
+ },
+ {
+  "n": 315,
+  "summary": "Publish rewritten FAQ page once she approves draft",
+  "old_bucket": "waiting_on_tiffany",
+  "verdict": "STILL_OPEN",
+  "proof": "ANSWERS.md L1990: - 2026-12-03 5:36pm Tiffany: t [...] chema, 5 questions. DRAFT for her yes: https://claude.ai/artifact/YBHPK1UkeoRMqUs8jo7tuB (title, description, 23 Q+A in 5 groups, Dapper removed, 5 asks). NOT published (new public wording).",
+  "note": "Her yes to the FAQ draft is missing; not published."
+ },
+ {
+  "n": 317,
+  "summary": "Homepage batch: email sign-up, footer, holiday blog feature",
+  "old_bucket": "waiting_on_tiffany",
+  "verdict": "SETTLED",
+  "proof": "docs/HER-ASKS.md L4: - asked 2026-12-03 12:00 | Homepage batch, what is LEFT: a phone look at the whole page (window resize did not change the viewport; use the Squarespace editor Mobile View) and the FAQ still says \"40+ ",
+  "note": "HER-ASKS says DONE Dec 5: Christmas feature, racks card, 8th tile, sign-up confirmed, footer. Still left: phone look at the page and FAQ text '40+ partner brands' edit."
+ },
+ {
+  "n": 323,
+  "summary": "Identify unconfirmed brands Lucky Bam, Lucky Day, Mahj & Co",
+  "old_bucket": "done_or_stale",
+  "verdict": "SETTLED",
+  "proof": "OVERDUE L375: - since 2026-12-03 9pm | PROSPECTS: Lucky Day Mahjong (luckydaymahjong.com, bot wall: read in Chrome + Instagram), Lucky Bam Mahjong (find on Instagram), Mahj & Co (Awin program: needs her yes, Awin n",
+  "note": "Supersedes the 7:05pm 'not confirmed' line; she also said Lucky Day and Lucky Bam are real brands (Dec 3 9:00pm)."
+ },
+ {
+  "n": 327,
+  "summary": "Publish Sunday Mahjong 'Current Crush' article after her read",
+  "old_bucket": "waiting_on_tiffany",
+  "verdict": "STILL_OPEN",
+  "proof": "OVERDUE L377: - SUNDAY ARTICLE \"Current Crush: Sunday Mahjong\": DRAFT written Dec 3 10:25pm (https://claude.ai/artifact/PQhdx2QSAwEtfkbtWBrkqz), from her Dec 3 notes; Josh Avren spelling confirmed from sundaymahjon",
+  "note": "Her read is missing; series name only 'leaning' (Dec 3 1:55pm)."
+ },
+ {
+  "n": 329,
+  "summary": "Sign in to Awin so Main can apply to Mahj & Co",
+  "old_bucket": "waiting_on_tiffany",
+  "verdict": "STILL_OPEN",
+  "proof": "ANSWERS.md L2003: - Dec 3 9:55pm Tiffany: YES to Awin or any affiliate hub (Mahj & Co). ",
+  "note": "Her yes to Awin exists; her one-time Awin sign-in is missing (OVERDUE: Chrome signed out Dec 3 11:10pm)."
+ },
+ {
+  "n": 331,
+  "summary": "Follow up with Sweet Jojo on affiliate approval",
+  "old_bucket": "done_or_stale",
+  "verdict": "SETTLED",
+  "proof": "ANSWERS.md L2012: - 2026-12-04 12:39pm Tiffany: Sweet Jojo approved us (custom link, code MAHJMATCH as always); asked \"have you already tracked that? how often are you in my email?\" Answer: NO, missed. UpPromote emails",
+  "note": "Approved Dec 4 11:41am; code page live Dec 4; first sale Dec 4 7:27pm."
+ },
+ {
+  "n": 337,
+  "summary": "Dec 4 money comparisons, same-weekday and 7-day",
+  "old_bucket": "done_or_stale",
+  "verdict": "SETTLED",
+  "proof": "ANSWERS.md L2022: - Dec 5 8:25am CORRECTION: the '?' screenshots Dec 4 = 7 orders / $162.36 (not 8). DEC 4 FINAL (Marketplace 23 orders $882.78 [OMM 5/$487.80, My Fair 8/$128.84, Anders Ruff 3/$94.46, Mahj Pit 1/$56.25",
+  "note": "Dec 4 final totals written Dec 5 8:25am; comparisons overtaken."
+ },
+ {
+  "n": 338,
+  "summary": "Build Planoly posts for 12 Days, Beaumont and pins (Dec 5 target)",
+  "old_bucket": "done_or_stale",
+  "verdict": "STILL_OPEN",
+  "proof": "OVERDUE L6: - since 2026-12-06 | PLANOLY AUDIT (d) Sun Dec 6 ~9:50pm ET (6th night): IG workspace 019fc27c has 0 groups dated Dec 6-13 (<4), Pinterest 019fc27b 0 scheduled; lint has nothing in the window. | EXACT",
+  "note": "Not overtaken in substance: Dec 6 audit still shows 0 IG groups for Dec 6-13 and Pinterest 0; the work (12 Days, Beaumont, pins) is still open on a newer line. Could be merged into that line."
+ },
+ {
+  "n": 341,
+  "summary": "Close oldest 20 match-inbox lines (Dec 4)",
+  "old_bucket": "done_or_stale",
+  "verdict": "SETTLED",
+  "proof": "OVERDUE L12: - since 2026-12-06 | MATCH-INBOX (rule e) count Sun Dec 6 9:50pm: 184 undone lines ('- ' lines with no DONE/FOLDED/CLOSED), 139 dated Oct-Dec 4; none closed today. | EXACT NEXT: Main Mon Dec 7: close ",
+  "note": "Dec 4 line superseded by Dec 5/6 counts (recurring chore, 184 undone Dec 6; 8 closed Dec 5). The chore itself is not finished."
+ },
+ {
+  "n": 342,
+  "summary": "Close out Dec 4 money totals and unknown rows",
+  "old_bucket": "done_or_stale",
+  "verdict": "SETTLED",
+  "proof": "ANSWERS.md L2022: - Dec 5 8:25am CORRECTION: the '?' screenshots Dec 4 = 7 orders / $162.36 (not 8). DEC 4 FINAL (Marketplace 23 orders $882.78 [OMM 5/$487.80, My Fair 8/$128.84, Anders Ruff 3/$94.46, Mahj Pit 1/$56.25",
+  "note": "Dec 4 final 34 orders / $1,106.55 recorded Dec 5 8:25am."
+ },
+ {
+  "n": 344,
+  "summary": "Get her approval for new coverage task prompt",
+  "old_bucket": "waiting_on_tiffany",
+  "verdict": "STILL_OPEN",
+  "proof": "OVERDUE L397: - COVERAGE TASK PROMPT: new prompt (no 40 cap for new partners; sparse-checkout add site-app; zero-ship run = fail) needs her Mac approval in a Cowork chat on that computer. Ask her once.",
+  "note": "Her Mac approval is missing. Dec 6 coverage run failed with no release. In the re-approval group."
+ },
+ {
+  "n": 347,
+  "summary": "Re-run store watcher for all stores and add newly visible products",
+  "old_bucket": "done_or_stale",
+  "verdict": "SETTLED",
+  "proof": "OVERDUE L398: - since 2026-12-05 | FYM AFTER 1.25.10 (live 10:30am: Sweet Jojo 30 tile sets + 51 mats in): (1) DONE 1.25.11 1:43pm: Sweet Jojo 7 rack sets live (read the live page footer in Chrome when it is back);",
+  "note": "Line says DONE Dec 5 12:15pm fixed watcher re-read for all stores (47/48 ok)."
+ },
+ {
+  "n": 348,
+  "summary": "Make sales check close its Chrome tab groups",
+  "old_bucket": "waiting_on_tiffany",
+  "verdict": "STILL_OPEN",
+  "proof": "OVERDUE L401: - since 2026-12-05 | SALES CHECK LEAVES TAB GROUPS OPEN (6 in her Chrome 10:58am): add close-tabs as the last step when the laptop sales check prompt is trimmed for the Duet move (needs her Mac approv",
+  "note": "Needs her Mac approval; none found. In the re-approval group."
+ },
+ {
+  "n": 352,
+  "summary": "Money-in-cloud hand-off not started by Duet",
+  "old_bucket": "done_or_stale",
+  "verdict": "SETTLED",
+  "proof": "ANSWERS.md L2031: - 2026-12-05 11:34pm Tiffany: money does NOT live with Duet if Duet can't stay signed in; no Duet double work burning usage; determine why Duet can't stay signed in like it used to. DONE: CLAUDE.md mo",
+  "note": "Overtaken Dec 5 11:34pm: money back on the laptop sales check; Duet told to stop money reads."
+ }
+]

@@ -12,7 +12,7 @@ Rules for this branch:
 
 | # | Step | Target date | Status |
 |---|------|-------------|--------|
-| 1 | Sort OVERDUE: dead/duplicate, waiting on Tiffany, Claude can do (owner + date) | Dec 6 | first pass done (overdue-sort.md); check the 51 done/stale and the 44 waiting-on-her lines next |
+| 1 | Sort OVERDUE: dead/duplicate, waiting on Tiffany, Claude can do (owner + date) | Dec 6 | DONE Dec 7: all 95 lines checked against the record (overdue-check.md/json): 51 settled (50 proof lines verified against the log), 31 still open, 13 unsure; OVERDUE itself not yet edited (switch-over) |
 | 2 | Album and content ledger, Beaumont as row 1, launch gate reads it | Dec 7 | first version built (ledger-albums.md + gate); live-site steps verified, 7 steps still unverified |
 | 3 | Partner ledger as the source (from the Dec 3 draft) | Dec 8 | first version built (ledger-partners.md): 47 live code pages read; 19 lack the FAQ date, 1 lacks the verified line; joins to link routes, payouts and Instagram still to do |
 | 4 | Product ledger with an owner and a daily number | Dec 9 | first version built: daily number = 63 (product-ledger-report.md); owner proposed, needs Tiffany approval |
