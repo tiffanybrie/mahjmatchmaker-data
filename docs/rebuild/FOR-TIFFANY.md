@@ -1,6 +1,6 @@
 # For Tiffany: one list, go through it when you have time (updated Dec 7)
 
-## Needs you (nothing urgent)
+## Needs you (nothing urgent; I will nudge you with a push if this sits)
 1. /faq draft: look at it once Main's Fable pass is back (old link https://claude.ai/artifact/YBHPK1UkeoRMqUs8jo7tuB). Approve only the "Post Fable optimization" version.
 2. W-9 for Bam! Let's ($114.30 pending): not filed yet. Goes to the top of HQ (Main puts it there).
 3. Sign-ins: Google (for Bing) and Awin (find the old Awin login first; I'll look where it was saved). Fait a Main needs NO login.

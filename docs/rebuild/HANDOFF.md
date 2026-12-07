@@ -53,3 +53,9 @@ Tiffany's experience: Duet breaks down under complexity, gives wrong answers, an
 - Money report spec written: docs/rebuild/spec-money-report.md (orders always counted; dollars '+ ?' until known; one HQ screenshots entry that the logger closes).
 - Tiffany Dec 7: /faq rewrite (overdue 315) handed back to Main for a Fable optimization pass. Item STAYS OPEN, labeled 'Post Fable optimization' in HQ; she approves only that version. Old draft link https://claude.ai/artifact/YBHPK1UkeoRMqUs8jo7tuB is superseded once Main sends the new one.
 - Tiffany Dec 7 correction to the money spec: email counting is ONLY for tiffanybrie@ brands. mahjmatchmaker@ brands come from the group dashboards (UpPromote Marketplace accurate; GoAffPro may lag, needs a 7-day lag test + safety net). Spec rewritten.
+
+## Duet review: candidates to TEST (from Main on Fable, Dec 7; none audited)
+For: Squarespace signed in since ~Nov 17 and ShopMy since before Dec 5 (Duet's own claim, corrected once); Nov 23 Duet had Averill's code status right when Main had it wrong; published new brand code pages in Nov (Spools and Brewtifully then waited Nov 18-23).
+Against: UpPromote/GoAffPro sign-ins drop within hours (Dec 5, ~3h40m); Google checks blocked repeatedly (moved to Main); Tiffany reports yes-when-no answers and "dates correct" when they were not.
+Unproven: newsletter/inbox watching (test: script lists partners with no newsletter in 30 days vs what Duet flagged); Brand Watch collecting (test vs the brands' own sites for a week).
+Main's recommendation: keep Duet only as hands in the signed-in cloud browser (new brand page build in Squarespace, ShopMy linking, Mini Mahjer payout read); every result checked by a script against the live page or the record, never by Duet or another bot; Duet never edits an existing code page; each kept task passes a ten-day test first. This matches the rule already in this file.
