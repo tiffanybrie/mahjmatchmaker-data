@@ -24,3 +24,8 @@
 ## Homepage headline fix sat 80h as an 'OK to make that edit? (yes/no)' card
 - Why: Main turned part of her own Dec 3 homepage directive into a new yes/no ask (exactly the 'on her yes' step her Dec 5 10:35pm rule bans), and next_job showed it as BLOCKED-ish so nobody did it.
 - Fix: done (U+2011 in the H1, live 8:40pm, Shrikhand renders it). Rule already in CLAUDE.md; no new rule (frozen). The HQ card is removed.
+
+## Beaumont album page: 1 image 403 after paste (Dec 6 evening)
+- What: block pinned to a new commit; jsDelivr answered 403 "Package size exceeded 50 MB" for some new-commit asset URLs (one mat image broken live; a HEAD-sha rebuild had all 69 broken).
+- Why it got through: no check of every CDN URL in an album block before paste (gallery got one earlier today, album blocks did not).
+- Fix: block rebuilt on commits jsDelivr serves (97e484c7 + b53c3c56 for the colour card/moodboard); live check 71 URLs, 0 failing, In Full Bloom in OMM section. Mechanical: run `python3 scripts/checks/gallery_block_urls.py <block.html>` style check on album blocks before any paste (OVERDUE line to make it a gate in build_block.py).
