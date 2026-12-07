@@ -30,6 +30,7 @@ swap(f"The Oh My Mahjong discount code is MAHJMATCH, verified {old_short}. " + h
 
 # ---- 2. small fixes ----
 swap('opens with my colour card', 'opens with my color card')
+swap('Oh My Mahjong&rsquo;s long mat bags are well made', 'Oh My Mahjong&rsquo;s <a href="https://ohmymahjong.com/discount/MAHJMATCH?redirect=%2Fcollections%2Fmat-storage-bags" target="_blank" rel="sponsored noopener">long mat storage bags</a> are well made')
 # albums: brand name in every alt (image search), and a tighter grid so the FAQ comes sooner
 _n = len(re.findall(r' mahjong tiles with matching mats and racks" loading="lazy" width="300" height="375"', s)); assert _n == 41, _n
 s = re.sub(r'alt="([^"]+) mahjong tiles with matching mats and racks"', r'alt="Oh My Mahjong \1 mahjong tiles with matching mats and racks: match album"', s)
