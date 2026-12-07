@@ -1,0 +1,120 @@
+#!/usr/bin/env python3
+"""Oh My Mahjong code page, Dec 7 2026 save. Usage: build_omm.py <block-in.html> <block-out.html> <YYYY-MM-DD>
+Every swap must match exactly once, or the build stops. Nothing here writes to the site."""
+import sys, re, json, datetime, html
+src, out, day = sys.argv[1], sys.argv[2], sys.argv[3]
+s = open(src, encoding='utf-8').read()
+d = datetime.date.fromisoformat(day)
+LONG = f"{d.strftime('%B')} {d.day}, {d.year}"      # December 7, 2026
+SHORT = f"{d.strftime('%b')} {d.day}, {d.year}"     # Dec 7, 2026
+def swap(a, b, n=1):
+    global s
+    assert s.count(a) == n, (s.count(a), a[:90])
+    s = s.replace(a, b)
+GO = 'https://ohmymahjong.com/discount/MAHJMATCH?redirect=%2Fproducts%2F'
+A = 'target="_blank" rel="sponsored noopener"'
+G1 = 'https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@ae02d66a4404ebec83cae6b54b019aee4a1dc0a9/assets/mats/gallery/oh-my-mahjong--'
+G2 = 'https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@1068a7adae9fc6f08a44df5e6784290fb326ad07/assets/mats/gallery/oh-my-mahjong--'
+
+# ---- 1. THE DATES (on-page spots; the SEO description is set in page settings) ----
+m = re.search(r'verified <time datetime="(\d{4}-\d\d-\d\d)">([A-Z][a-z]+ \d{1,2}, \d{4})</time>', s); assert m
+old_iso, old_long = m.group(1), m.group(2)
+od = datetime.date.fromisoformat(old_iso); old_short = f"{od.strftime('%b')} {od.day}, {od.year}"
+swap(f'verified <time datetime="{old_iso}">{old_long}</time>', f'verified <time datetime="{day}">{LONG}</time>')
+swap(f'"dateModified":"{old_iso}"', f'"dateModified":"{day}"')
+Q1_OLD_TAIL = "It saves 10% on eligible Oh My Mahjong products. If it doesn&rsquo;t apply, the item may be excluded or already on sale."
+Q1_NEW_TAIL = "It saves 10% on eligible Oh My Mahjong products. It works on tile sets, mats, racks and bags, including starter kits. It does not apply to sample tile packs, NMJL cards or monogramming."
+swap(f"The Oh My Mahjong discount code is MAHJMATCH, verified {old_short}. {Q1_OLD_TAIL}", f"The Oh My Mahjong discount code is MAHJMATCH, verified {SHORT}. {Q1_NEW_TAIL}")
+swap(f"The Oh My Mahjong discount code is MAHJMATCH, verified {old_short}. " + html.unescape(Q1_OLD_TAIL).replace('’', "'"),
+     f"The Oh My Mahjong discount code is MAHJMATCH, verified {SHORT}. {Q1_NEW_TAIL}")
+
+# ---- 2. small fixes ----
+swap('opens with my colour card', 'opens with my color card')
+swap('mats and racks by colour', 'mats and racks by color')
+swap('41 albums and 1,076 mat matches so far', '40+ albums and 1,500+ mat matches so far')
+swap('.mmbg .tiles small a{color:var(--rose);font-weight:600}',
+     '.mmbg .tiles small a{color:var(--rose);font-weight:600}\n.mmbg .tiles.mats img{aspect-ratio:1/1}\n.mmbg .lead{font-size:1.05em;margin:18px 0 0}\n.mmbg .newlist{margin:0;padding-left:1.2em}.mmbg .newlist li{margin:0 0 6px}')
+
+# ---- 3. new pieces ----
+AUTH = ('<p class="lead">I&rsquo;ve matched every Oh My Mahjong tile set ever made, current and retired: <a href="#albums">40+ match albums</a> and 1,500+ mat matches. '
+        'Every Oh My Mahjong mat ever made is in my <a href="/mahjong-mats">Mat Gallery</a> and in <a href="/find-your-match">Find Your Mat-ch</a>.</p>')
+def L(handle, text): return f'<a href="{GO}{handle}" {A}>{text}</a>'
+NEW = ('<section id="new"><h2>New or restocked at Oh My Mahjong</h2>'
+       '<p>The latest arrivals at Oh My Mahjong. Code <strong>MAHJMATCH</strong> takes 10% off all of them.</p>'
+       '<ul class="newlist">'
+       f'<li><strong>Tile sets:</strong> {L("oasis-mahjong-tiles","Oasis")}, {L("beaumont-mahjong-tiles","Beaumont")} (<a href="/beaumont-mahjong-tile-matches">see the matches</a>) and {L("sadie-jane-mahjong-tiles","Sadie Jane")} (<a href="/sadie-jane-mahjong-tile-matches">see the matches</a>)</li>'
+       f'<li><strong>Mats:</strong> {L("envolee-mat-in-tube","Envol&eacute;e")}, {L("plume-and-bloom-mat-in-tube","Plume and Bloom")}, {L("flor-de-oro-mat-in-tube","Flor de Oro")}, {L("lily-mat-in-tube-copy","Alys")}, {L("eloise-mat-in-tube","Eloise")}, {L("starling-mat-in-tube","Starling")} and {L("serendipity-mat-in-tube","Serendipity")}</li>'
+       f'<li><strong>Racks:</strong> {L("clear-acrylic-rack-and-pusher-set","Clear Acrylic Rack &amp; Pushers Set")}</li>'
+       '</ul></section>')
+def mat(name, img, href, ext=True):
+    a = f'<a href="{href}" {A}>' if ext else f'<a href="{href}">'
+    return f'<div>{a}<img src="{img}" alt="Oh My Mahjong {name} mahjong mat" loading="lazy" width="640" height="640"><span>{name}</span></a></div>'
+CUR = [('Jade','jade','jade-mat-in-tube',G1),('Heron','heron','heron-mat-in-tube',G1),('Starling','starling','starling-mat-in-tube',G2),
+       ('Larkspur','larkspur','larkspur-mat-in-tube',G1),('Vivienne','vivienne','vivienne-mat-in-tube',G1),('Lotus Cove','lotus-cove','lotus-cove-mat-in-tube',G2)]
+RET = [('Dapper','dapper-2'),('Cognac Vegan Leather','cognac'),('Goldie','goldie-retired'),('Darjeeling','darjeeling'),('Spring Fling','spring-fling-retired'),
+       ('Capri','capri-retired'),('Camellia','camellia-retired'),('Enchanted','enchanted-retired'),('Mirage','mirage-retired')]
+MATS = ('<section id="favorite-mats"><h2>My favorite Oh My Mahjong mats</h2>\n'
+        '<p>As for mats, don&rsquo;t ask. It&rsquo;s like picking a favorite child. OK, you asked, so I&rsquo;ll try, but know that my love of OMM mats runs deep, and new favorites make their way into my life <s>sometimes</s> often.</p>\n'
+        '<div class="tiles mats">\n' + '\n'.join(mat(n, f'{g}{f}.webp', GO + h) for n, f, h, g in CUR) + '\n</div>\n'
+        '<h3 style="margin:26px 0 8px">Retired favorites</h3>\n'
+        '<p>I&rsquo;ve been an Oh My Mahjong fan for a while, and I have many retired favorites as well, including Dapper, Cognac, Goldie, Darjeeling, Spring Fling, Capri, Camellia, Enchanted and Mirage.</p>\n'
+        '<div class="tiles mats">\n' + '\n'.join(mat(n, f'{G1}{f}.webp', '/mahjong-mats', ext=False) for n, f in RET) + '\n</div>\n'
+        '</section>')
+RETIRED = ('<section id="retired-mats"><h2>Have a retired Oh My Mahjong mat?</h2>'
+           '<p>Every Oh My Mahjong mat ever made, retired ones included, has a home on Mahj Matchmaker:</p>'
+           '<ul>'
+           '<li><strong>In my match albums.</strong> Retired mats sit right beside current ones in my <a href="#albums">Oh My Mahjong match albums</a>.</li>'
+           '<li><strong>In the Mat Gallery.</strong> Search any retired mat by name in the <a href="/mahjong-mats">Mat Gallery</a>, then tap it to see all of its match cards in one place.</li>'
+           '<li><strong>In Find Your Mat-ch.</strong> Every retired Oh My Mahjong mat is in <a href="/find-your-match">Find Your Mat-ch</a>, so you can match it yourself. Oh My Mahjong&rsquo;s Build Your Set tool shows what&rsquo;s in stock today; Find Your Mat-ch picks up from there with every Oh My Mahjong mat and tile set ever made, retired ones included.</li>'
+           '</ul>'
+           '<p><strong>Looking to buy one?</strong> Retired mats often come up for sale in my <a href="https://www.facebook.com/groups/mahjmatchmaker" target="_blank" rel="noopener">Mahj Matchmaker Facebook group</a>, which is a buy-and-sell group too.</p>'
+           '</section>')
+FAQ_NEW = [
+ ('Is there a 20% off code for Oh My Mahjong?',
+  'Not a public one. The 20% codes that show up in searches, MONROE20 and MJTI, do not work: I tested MONROE20 at checkout myself, and MJTI was discontinued. The standard discount with a partner code at Oh My Mahjong is 10%, and MAHJMATCH is a working 10% code. Oh My Mahjong does run its own sales from time to time, and those can be bigger.'),
+ ('Does the Oh My Mahjong discount code work on starter kits?',
+  'Yes. MAHJMATCH takes 10% off Oh My Mahjong starter kits in every size, including the Ultimate Starter Kit. I&rsquo;ve tested it at checkout. Lists that say starter kits are excluded are out of date.'),
+ ('Does MAHJMATCH work on a first order at Oh My Mahjong?',
+  'Yes. MAHJMATCH works on your first Oh My Mahjong order and on every order after it. It is not a first-order-only code.'),
+ ('Can I use MAHJMATCH with Oh My Rewards points?',
+  'Yes. MAHJMATCH stacks with Oh My Rewards points, so you can use the code and your points on the same order.'),
+]
+
+# ---- 4. take the page apart by section and put it back in the approved order ----
+i = s.index('<div class="mmbg">'); head, body = s[:i], s[i:]
+secs = re.findall(r'<section\b.*?</section>', body, re.S)
+assert len(secs) == 9, len(secs)
+key = lambda t: re.search(r'<h2>(.*?)</h2>', t).group(1)
+S = {key(t): t for t in secs}
+names = ['Why Oh My Mahjong is special to me','My favorite Oh My Mahjong tiles','My favorite Oh My Mahjong mats','My Oh My Mahjong tile set albums (41)',
+         'Is Oh My Mahjong worth the money? My honest breakdown','Where Oh My Mahjong shows up on Mahj Matchmaker','Shop Oh My Mahjong','Questions about Oh My Mahjong','More brands I love']
+assert list(S) == names, list(S)
+first, last = body.index(secs[0]), body.index(secs[-1]) + len(secs[-1])
+top, tail = body[:first], body[last:]
+between = body[first:last]
+for t in secs: between = between.replace(t, '', 1)
+assert between.strip() == '', repr(between[:200])
+assert top.rstrip().endswith('Visit Oh My Mahjong</a></div>'), top[-120:]
+# FAQ: add the four new questions right after the first one (visible + hidden data)
+faq = S['Questions about Oh My Mahjong']
+first_q_end = faq.index('</details>') + len('</details>')
+faq = faq[:first_q_end] + '\n' + '\n'.join(f'\n<details><summary>{q}</summary>\n<p>{a}</p>\n</details>' for q, a in FAQ_NEW) + faq[first_q_end:]
+new_body = top.rstrip() + '\n' + AUTH + '\n' + '\n\n'.join([NEW, S[names[0]], S[names[4]], S[names[1]], MATS, S[names[3]], RETIRED, S[names[5]], S[names[6]], faq, S[names[8]]]) + tail
+s = head + new_body
+m = re.search(r'<script type="application/ld\+json">(.*?)</script>', s, re.S); data = json.loads(m.group(1))
+fq = [g for g in data['@graph'] if g['@type'] == 'FAQPage'][0]['mainEntity']
+plain = lambda t: html.unescape(re.sub(r'<[^>]+>', '', t)).replace('’', "'")
+fq[1:1] = [{"@type": "Question", "name": plain(q), "acceptedAnswer": {"@type": "Answer", "text": plain(a)}} for q, a in FAQ_NEW]
+s = s[:m.start(1)] + json.dumps(data, ensure_ascii=False, separators=(',', ':')) + s[m.end(1):]
+
+# ---- 5. checks ----
+vis = re.findall(r'<summary>(.*?)</summary>', s); hid = [x['name'] for x in fq]
+assert [plain(v) for v in vis] == hid and len(hid) == 11, (len(vis), len(hid))
+assert s.count(LONG) == 1 and s.count(SHORT) == 2 and s.count(f'"{day}"') == 2 and old_long not in s and old_short not in s and old_iso not in s
+assert 'TEACHMAHJ' not in s and 'colour' not in s and s.count('<h1>') == 1
+assert s.count('<section') == s.count('</section>') == 11
+for w in ('2026',):  # the only year mentions allowed are the dated spots
+    assert s.count(w) == 5, s.count(w)
+open(out, 'w', encoding='utf-8').write(s)
+DESC = f"Oh My Mahjong discount code: MAHJMATCH for 10% off, verified {LONG}. From a certified Oh My Mahjong instructor, with 1,500+ mat matches across 40+ OMM tile albums."
+print('OK', len(s), 'chars;', 'SEO description', len(DESC), 'chars:'); print(DESC)
