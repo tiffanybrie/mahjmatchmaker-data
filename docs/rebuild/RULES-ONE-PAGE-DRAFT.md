@@ -24,7 +24,7 @@ Status: first draft from the rule TITLES in CLAUDE.md as it stood Dec 7 on partn
 
 ## Albums and social
 16. Albums: finish before starting, nearest-done first; one a week; plain posts, no cute copy; launch = announced; playbook + checklist (L13, 63, 61, 62, 60, 64). Reel covers one size (L14).
-17. Planoly carries every post; she is not the social media manager; she reviews social in Planoly; nothing disappears from Planoly; every feed post also goes to stories and Facebook (L119 to 139).
+17. (OUT OF DATE per Main Dec 7: she no longer uses Planoly; kit lives in HQ Social, her confirmation wanted) Planoly rules L119 to 139; every feed post also goes to stories and Facebook.
 18. Brand watch: every partner has Instagram and newsletter checks; weekly Monday scan (L141 to 147).
 
 ## Find Your Mat-ch

@@ -34,6 +34,9 @@ import re as _re
 _il = open(os.path.join(os.path.dirname(__file__), '..', '..', 'docs/rebuild/ledger-indexing.md')).read() if os.path.exists(os.path.join(os.path.dirname(__file__), '..', '..', 'docs/rebuild/ledger-indexing.md')) else ''
 def _indexed(slug): return any(('/'+slug) in l and '| OK |' in l for l in _il.splitlines())
 brand_cache = {}
+_ov = {}
+_op = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'docs/rebuild/album-overrides.json')
+if os.path.exists(_op): _ov = json.load(open(_op))
 rows = []
 for s in order:
     r = recs.get(s, {})
@@ -55,6 +58,8 @@ for s in order:
             'fb_group_post': 'unknown', 'email_sent': 'unknown', 'reel_finished': 'unknown',
         },
     }
+    for k, v in (_ov.get(s) or {}).items():
+        if k not in ('source',) and row['steps'].get(k) == 'unknown': row['steps'][k] = v[0]; row.setdefault('notes', {})[k] = v[1]
     rows.append(row)
 now = datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%d %H:%MZ')
 out = {'generated': now, 'rule': 'true/false = read from the live site just now. unknown = nothing checked it; never read as done.', 'rows': rows}

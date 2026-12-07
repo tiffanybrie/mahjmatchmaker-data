@@ -25,3 +25,10 @@
 ## Old information review (Dec 7)
 Open docs/rebuild/STALE-CANDIDATES.md. List A (14 lines): say "remove" and I will. List B (13 lines): Main checks. List C: CLAUDE.md swipe-book lines (Main, at switch-over). Not scanned yet: DESK, HER-ASKS, HQ cards, Planoly drafts.
 - Review the one-page rules draft (docs/rebuild/RULES-ONE-PAGE-DRAFT.md): Main checks nothing important was lost; it cites every CLAUDE.md line.
+
+## From Main's answers (Dec 7 6:35pm, docs/FOR-REBUILD.md on partner-catalogs-sqsp)
+- NEEDS HER YES: one month spelling on code pages. Main recommends the long form ("December 7, 2026", as on Oh My Mahjong, also in the FAQ). It changes the locked template.
+- Cabana Club Apres Ski: not live by Dec 8; realistic Mon Dec 14, earlier only if she approves a sample card. Main moves the slot.
+- Main owes: Dec 9 review of the rules draft + stale list B + HQ indexing fields; Dec 11 money graph; W-9 to top of HQ.
+- Planoly: Main says she no longer uses Planoly. Rules draft item 17 (Planoly carries every post) is out of date: step reads "kit in HQ Social". Her confirmation wanted.
+- Beaumont pins say 66; right number is 67 (Main fixes before scheduling).

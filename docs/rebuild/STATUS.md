@@ -1,4 +1,5 @@
 # Rebuild status (newest first)
+- 2026-12-07 night: Main answered all 11 items directly (docs/FOR-REBUILD.md on partner-catalogs-sqsp). Test now 10 of 10. Open for Tiffany: month spelling yes, Planoly no longer used. Main owes Dec 9 (rules review, list B, HQ indexing) and Dec 11 (money graph). Daily run now reads FOR-REBUILD.md first.
 - 2026-12-07 6:30pm: Main re-defined the indexing task (Code pages + indexing sittings, files-driven). Rebuild slot checker now reads the live ledger. Dec 8 3:47pm run is the first test: I check ledger + contradictions after it.
 - 2026-12-07 night: PASTE-FOR-MAIN.md written (11 items, each with a default). Ten-question test 9 of 10. Beaumont links_page and indexing now verified from live site and ledger.
 - 2026-12-07 night: step 8 test built: 7 of 10 pass. Missing: Beaumont steps unverified, payout-by-month, money report build. Partner ledger needs regenerating (stale vs the 3pm month roll).

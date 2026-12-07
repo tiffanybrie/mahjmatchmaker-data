@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07 23:17Z",
+ "generated": "2026-12-07 23:31Z",
  "rule": "true/false = read from the live site just now. unknown = nothing checked it; never read as done.",
  "rows": [
   {
@@ -13,13 +13,21 @@
     "listed_on_hub": true,
     "listed_on_brand_page": true,
     "links_page": true,
-    "fym_wired": "unknown",
+    "fym_wired": false,
     "indexing_requested": true,
-    "planoly_carousel_story_fb": "unknown",
-    "pinterest_queued": "unknown",
-    "fb_group_post": "unknown",
-    "email_sent": "unknown",
-    "reel_finished": "unknown"
+    "planoly_carousel_story_fb": false,
+    "pinterest_queued": false,
+    "fb_group_post": false,
+    "email_sent": false,
+    "reel_finished": false
+   },
+   "notes": {
+    "fym_wired": "NOT DONE: 1.25.15 not built (OVERDUE line 10)",
+    "planoly_carousel_story_fb": "kit built, waiting on her in HQ Social; Planoly no longer used, step should read 'kit in HQ Social'",
+    "pinterest_queued": "3 pins built, 0 scheduled; pins say 66 where 67 is right, Main fixes before scheduling",
+    "fb_group_post": "no record",
+    "email_sent": "no record",
+    "reel_finished": "built, waiting on her review; not approved or posted"
    }
   },
   {
