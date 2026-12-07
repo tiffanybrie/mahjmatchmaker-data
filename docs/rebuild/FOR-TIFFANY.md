@@ -21,3 +21,6 @@
 
 ## Facts learned (for the record)
 - Duet did the money pulls until the Nov 23 role reset; first drop on record Dec 5 (signed in 8:56am, out by 8:45pm; second sign-in 9:05pm lasted ~3h40m). Cause unknown. This supports Tiffany's memory that it worked for a long while; my earlier note that money-in-cloud only started Dec 5 meant the re-handoff, not the first time.
+
+## Old information review (Dec 7)
+Open docs/rebuild/STALE-CANDIDATES.md. List A (14 lines): say "remove" and I will. List B (13 lines): Main checks. List C: CLAUDE.md swipe-book lines (Main, at switch-over). Not scanned yet: DESK, HER-ASKS, HQ cards, Planoly drafts.
