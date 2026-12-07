@@ -63,3 +63,9 @@
 - Miss: one of 34 edits ran on fixed screen positions; that post's layout sat a few pixels left, the click hit "#affiliate" and opened another account's post. Nothing was changed there.
 - Why it got through: positions were reused from the first post instead of finding the buttons on each page.
 - Fix: Instagram edits find "More options", "Edit" and "Done" on each page before clicking (done for the last three edits); every run ends with a read-back of all captions through Planoly.
+
+## Dec 7 1:34am: Mini Mahjer amounts asked of her although ShopMy shows them
+- Miss: Dec 6 close-out left Mini Mahjer as "?" ("needs her screenshot"); she has said more than once that Mini Mahjer is readable in her ShopMy (shopmy.us/payouts).
+- Why it got through: the rule lived only in chat answers. The sales check's three places do not include ShopMy, its close-out skipped ShopMy when the page looked signed out, and no gate objected to Mini Mahjer in missing[].
+- Mechanical fix: money_check_gate.py now FAILS when a ShopMy-readable brand (Mini Mahjer) is in missing[]. Main's hand catch-ups read shopmy.us/payouts for it.
+- Still open (needs her yes, task prompt edit): add shopmy.us/payouts as a fourth place in the sales check task. Line on OVERDUE.

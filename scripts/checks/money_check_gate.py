@@ -28,6 +28,11 @@ for m in d.get('missing') or []:
     r = rows.get(m.get('brand'))
     if r is None: fails.append(f"{m.get('brand')}: in missing[] but has no brands row")
     elif r.get('commission') is not None and r.get('commission') != '' and not r.get('unknown'): fails.append(f"{m.get('brand')}: row shows a commission total for {r.get('orders')} orders but unknown is not set (HQ would show a false per-order); set unknown={m.get('orders')}")
+# Dec 7 2026 (Tiffany 1:34am: "I shouldn't have to pull in Mini Mahjer, it is readable thru my ShopMy but this request never seems to take"):
+# brands whose amounts are on shopmy.us/payouts are NEVER left as '?' and never asked of her. Read ShopMy payouts instead.
+SHOPMY_READABLE = ('mini mahjer',)
+for m in d.get('missing') or []:
+    if (m.get('brand') or '').lower() in SHOPMY_READABLE: fails.append(f"{m.get('brand')}: amount left as ? but it is on shopmy.us/payouts (her ShopMy, signed in in her Chrome). Read it there; never ask her for a screenshot")
 if '--hq-now' in a:
     n = json.load(open(a[a.index('--hq-now') + 1])); n = n.get('data', n)
     asks = json.dumps((n.get('ten') or []) + (n.get('vip') or [])).lower()
