@@ -2,20 +2,25 @@
 
 Where she looks: the HQ MONEY GRAPH/report, several times a day. A "?" there is her signal that she must send screenshots. A task-list entry alone is not enough; she may never open the task list.
 
-## Rules
-1. EVERY order is counted, from the email (order number logged), the minute it arrives. Order COUNT never waits for a screenshot.
-2. DOLLARS come from the UpPromote Marketplace (mahjmatchmaker@ brands) or from her screenshots (brands still under tiffanybrie@). Chrome cannot read dollars for the tiffanybrie@ brands. Never use or sign in to individual UpPromote brand screens.
-3. A brand/day never shows a dollar total as if complete when any order has no amount. Per brand per day show two parts:
-   - Orders: `known + unknown`, e.g. `3 + 2` (3 orders with amounts, 2 orders counted from email with no amount yet).
-   - Money: `$111 + ?`, a "?" whenever at least one order has no amount. No "?" only when every order that day has an amount.
-4. When more orders arrive after a screenshot was processed, the unknown part grows (`3 + 3`), the money keeps what is known and gains the "?" (`$111 + ?`). NEVER bump the count to 6 and leave the old dollar figure looking final.
-5. Any "?" on the graph is the at-a-glance indicator of which brands need screenshots. The graph shows which brand and which order numbers.
-6. ONE HQ task entry: "Screenshots needed: <brands and order numbers>". It is created when the first "?" appears and updated in place (not duplicated).
-7. CLOSING: when her screenshots arrive, the task that logs them fills in the amounts, removes the "?" for those orders, AND closes the single HQ entry. She may answer straight from the money graph without opening the task list, so the graph is the source of truth and the closer must close the entry herself.
-8. Day totals and month-to-date also carry the "?" while any order is unpriced.
+## Two eras (Tiffany Dec 7): group dashboards are the RULE, screenshots the exception
+- mahjmatchmaker@ brands: orders AND dollars come from the group dashboards. UpPromote Marketplace is very accurate: read it, do NOT also search email, log each email as an order, and re-verify against the dashboard (that was the pre-dashboard era). GoAffPro Marketplace may LAG: it must be tested (below) before anyone trusts it fully.
+- tiffanybrie@ brands (individual UpPromote screens, never signed in by Claude): the ONLY way to see sales is the email. Count every order from the email (order number logged). Dollars are unknown until she sends a screenshot.
+
+## Rules for the tiffanybrie@ brands (email-counted, screenshot-priced)
+1. Every order is counted from the email the moment it arrives; the count never waits for a screenshot.
+2. Dollars come only from her screenshots. Per brand per day show two parts: Orders `known + unknown` (e.g. `3 + 2`) and Money `$111 + ?`. The "?" stays while any order that day has no amount.
+3. When more orders arrive after a screenshot was processed, the unknown part grows (`3 + 3`) and the money keeps its "?". Never bump the count and leave the old dollar figure looking final.
+4. The "?" on the HQ money graph is her signal of which brands need screenshots (brand + order numbers). Day totals and month-to-date carry the "?" too.
+5. ONE HQ entry "Screenshots needed"; whoever logs the screenshots fills the amounts, removes the "?", and closes the entry. The graph is the source of truth; she may never open the task list.
+6. Never open or sign in to individual UpPromote brand screens.
+
+## GoAffPro lag test (to figure out, because she must not learn tomorrow she was shorted)
+- For 7 days log, for every GoAffPro order email on mahjmatchmaker@, the time the email arrived and the time the order first appears on the GoAffPro dashboard. Report max/median lag and any order seen in email but not on the dashboard.
+- Until the test shows the lag is small, keep a cheap SAFETY NET for GoAffPro only: compare the day's GoAffPro emails to the dashboard and show any gap as "+ N not yet on dashboard". If the lag is real, say so on the report instead of under-reporting. Drop the safety net only on her word.
+- UpPromote Marketplace: no email cross-check needed.
 
 ## Checks (mechanical, not memory)
-- Every order number in the day's emails exists as a row; a row with no amount forces "?" on its brand/day and on the totals.
+- tiffanybrie@ brands: every order number in the day's emails exists as a row; a row with no amount forces "?" on its brand/day and on the totals.
 - No brand/day total is final if any row lacks an amount.
 
 ## Owner / where built
