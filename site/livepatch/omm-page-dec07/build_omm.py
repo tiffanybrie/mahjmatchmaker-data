@@ -30,6 +30,7 @@ swap(f"The Oh My Mahjong discount code is MAHJMATCH, verified {old_short}. " + h
 
 # ---- 2. small fixes ----
 swap('opens with my colour card', 'opens with my color card')
+swap('and you can still carry a rolled mat in a tube or canvas bag. Where a bag like that', 'and you can still carry a rolled mat in a tube or canvas bag. The <a href="https://maisonmahj.com/products/the-house-tote" target="_blank" rel="sponsored noopener">Maison Mahj House Tote</a> is a similar option. Where a bag like that')
 swap('storage bags: non-Oh My Mahjong styles are easy to find on Amazon, and many Oh My Mahjong styles go for much less', 'storage bags: many Oh My Mahjong styles go for much less')
 # needs the new /faq published first (her yes Dec 7 6:04am): its "What is a match album?" answer carries this id
 swap('<p>I&rsquo;ve made a match album for every Oh My Mahjong tile set, including', '<p>I&rsquo;ve made <a href="/faq#what-is-a-match-album">a match album</a> for every Oh My Mahjong tile set, including')
@@ -44,11 +45,15 @@ BAGS = [('Cognac','cognac'),('Olive','olive'),('Mint','mint'),('Coral','coral'),
 BAGROW = ('<h4 id="favorite-bags">My favorite Oh My Mahjong tile bags</h4>\n<div class="tiles mats swipe bags">\n' + '\n'.join(
     f'<div><a href="https://ohmymahjong.com/discount/MAHJMATCH?redirect=%2Fproducts%2F{h}-tile-storage-bag" target="_blank" rel="sponsored noopener"><img src="{SB}omm-{h}-tile-bag.webp" alt="Oh My Mahjong {n} zippered tile storage bag" loading="lazy" width="640" height="640"><span>{n}</span></a></div>'
     for n, h in BAGS) + '\n</div>\n')
+TB2 = 'https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@d42d39ea5412cfcc6186b218e152103a59b5a701/assets/brand-pages/omm/'
+BBB = 'https://www.bambirdboutique.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fclassic-tote%3Fsca_ref%3D10069575.cf1ZUJEgbaOpCDgy'
 MB = [('Oh My Mahjong Mat Storage Bag','https://ohmymahjong.com/discount/MAHJMATCH?redirect=%2Fcollections%2Fmat-storage-bags','https://cdn.shopify.com/s/files/1/0680/9639/3500/files/taupe-mat-storage-bag-7520609.jpg?width=700','Oh My Mahjong long mat storage bag holding rolled mahjong mats'),
       ('Tigre de Tart&aacute;n Field Bag','https://tigredetartan.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fquick-ship-the-mahjong-field-bag%3Fsca_ref%3D11798386.tvil8GTGTp6s2','https://cdn.shopify.com/s/files/1/0567/2566/7876/files/IMG_4670.heic?width=700','Tigre de Tart&aacute;n Field Bag for mahjong mats'),
-      ('Bam Bird Boutique Classic Tote','https://www.bambirdboutique.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fclassic-tote%3Fsca_ref%3D10069575.cf1ZUJEgbaOpCDgy','https://cdn.shopify.com/s/files/1/0783/7237/2789/files/BamBird-_Travel-1.jpg?width=700','Bam Bird Boutique Classic Tote mahjong bag with silk twilly scarf')]
+      ('Bam Bird Classic Tote, mat across the top',BBB,TB2+'bam-bird-classic-tote-with-mat.webp','Bam Bird Boutique Classic Tote with a rolled mahjong mat in a tube secured across the top of the bag'),
+      ('Bam Bird Classic Tote, monogrammed',BBB,TB2+'bam-bird-classic-tote-monogrammed.webp','Bam Bird Boutique Classic Tote in caramel with monogram and silk twilly scarf'),
+      ('Maison Mahj House Tote','https://maisonmahj.com/products/the-house-tote',TB2+'maison-mahj-house-tote.webp','Maison Mahj House Tote mahjong bag')]
 MBROW = ('<h4 id="mat-bags">The mat bags I mention</h4>\n<div class="tiles mats swipe">\n' + '\n'.join(
-    f'<div><a href="{h}" target="_blank" rel="sponsored noopener"><img src="{i}" alt="{alt}" loading="lazy"{' style="object-position:50% 78%"' if 'Bam Bird' in n else ''}><span>{n}</span></a></div>' for n, h, i, alt in MB) + '\n</div>\n')
+    f'<div><a href="{h}" target="_blank" rel="sponsored noopener"><img src="{i}" alt="{alt}" loading="lazy"><span>{n}</span></a></div>' for n, h, i, alt in MB) + '\n</div>\n')
 swap('re a practical choice.</li>\n</ul>\n<p>If you&rsquo;re a casual player', 're a practical choice.</li>\n</ul>\n' + MBROW + '<p>If you&rsquo;re a casual player')
 swap('and I own all of them.</p>', 'and I own all of them.</p>\n' + BAGROW)
 swap('mats and racks by colour', 'mats and racks by color')
