@@ -1,0 +1,6 @@
+Read in Squarespace page settings Dec 7 2026 4:58pm ET (before the save)
+SEO title: Oh My Mahjong Discount Code: 10% Off with MAHJMATCH
+SEO description: Oh My Mahjong discount code: MAHJMATCH for 10% off, verified December 1, 2026. From a certified Oh My Mahjong instructor, with 949 mat matches across 39 OMM tile albums.
+Code block: editor-block-before-save.html (sha256 efd6aa7e...; identical to the block in the live page at 4:50pm)
+Squarespace copy: "OMM backup (do not enable)", slug /oh-my-mahjong-discount-code-1, disabled + hidden from search.
+Rollback: paste editor-block-before-save.html into the code block, set these SEO fields, change ONE date (all five spots) to the rollback day, one save.
