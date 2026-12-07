@@ -1,4 +1,5 @@
 # Rebuild status (newest first)
+- 2026-12-07 (step 4): product ledger daily number built: 63 rows older than 24h and unfinished (47 missing Find Your Mat-ch, 31 Brand Watch, 10 gallery). The Bible said 41 on Dec 3; the ledger has grown since and my count may define "open" slightly differently, to be reconciled. Owner (Partner coverage owner task) proposed, needs her approval to edit its prompt.
 - 2026-12-07 (step 3): partner ledger v1 from the live hub: 47 code pages read, all visible verified dates agree, 19 pages have no FAQ date, Wren Mats has no verified line, 2 pipeline brands (Brewtifully, Spools) need checking. Reads visible text only; meta description and schema not read yet.
 - 2026-12-07 (step 2): album ledger v1 built from the live site (16 albums, Beaumont row 1) plus launch gate. Gate FAILS today: Cabana Club Apres Ski is due Dec 7 and not live. 7 steps per album (links, FYM, indexing, Planoly, Pinterest, group post, email) are unverified because nothing reads them yet.
 
