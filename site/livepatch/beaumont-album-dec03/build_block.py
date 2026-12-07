@@ -1,3 +1,4 @@
+import sys
 """Beaumont (Oh My Mahjong) album page code block, Dec 3 2026, from the Deco Indigo builder (Sadie Jane layout: OMM first, cross-brand, holiday). Tiffany round 3 DONE Dec 1 12:28pm.
 Original notes: Sadie Jane (Oh My Mahjong) album page code block (Tiffany's review round 2 closed Nov 23 4:14pm, final order in
 review db v437 -> scripts/albumcard/specs/beaumont_nov24.json order).
@@ -156,3 +157,6 @@ urls = sorted(set(re.findall(r'https://cdn\.jsdelivr\.net/gh/[^"\s)]+', out)))
 open(HERE + 'urls.txt', 'w').write('\n'.join(urls) + '\n')
 print(len(re.findall(r'<figure class="mm3-c', out)), 'cards:', len(omm), 'OMM +', len(cross), 'cross-brand +', len(hol), 'holiday;', nb, 'brands;', len(urls), 'cdn urls;', len(out), 'bytes')
 print('racks with no link:', sorted(set(MISSR)))
+import subprocess as _sp
+_r=_sp.run([sys.executable,'scripts/checks/album_block_urls.py',HERE+'beaumont-codeblock.html'])
+if _r.returncode: print('DO NOT PASTE: some image URLs fail (re-pin to a commit jsDelivr serves)')
