@@ -45,5 +45,6 @@ VERDICT: the structure is right and nothing is lost from history (word-for-word 
 
 ## Main owes the rebuild (dates)
 - DONE Dec 7 6:50pm: review of RULES-ONE-PAGE-DRAFT.md and STALE-CANDIDATES (above).
-- Before Tue Dec 8 3:47pm ET: HQ indexing fields + INDEXING-HQ.md.
+- DONE Dec 7 6:58pm: HQ store created: doc `hq/indexing-ledger` (rows[] strings "YYYY-MM-DD HH:MM | /page | who | OK or REFUSED | note", limit, lastSitting{date,result,waiting[],next}, updatedAt, updatedBy; 40 rows Dec 3-7, version 1). docs/google/INDEXING-HQ.md tells the task to read it at the start, write it in the same step as each click, and stop if HQ and the repo ledger disagree. NOT done: the HQ Google TAB is not yet drawn from it (page code change); her tab still shows the old table plus the corrected `quota` text.
+- Indexing task time: moves to 11:20am ET once December's requests age out (her word: after 11:15 is safe).
 - Fri Dec 11: HQ money graph.
