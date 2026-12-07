@@ -8,8 +8,10 @@ TITLE = 'Mahjong Mat, Rack & Discount Code FAQ | Mahj Matchmaker'
 DESC = ('Answers on matching mahjong mats and racks to your tile set, mat and rack sizes, and discount code MAHJMATCH: '
         '10% off at Oh My Mahjong and 45+ mahjong brands.')
 H1 = 'Mahjong mat, rack and discount code questions, answered'
-INTRO = ('Mahj Matchmaker is a styling guide for the American mahjong table: tile sets paired with coordinating mats and racks from 45+ brands, '
-         'shown as mock-ups before you buy. Our discount code is MAHJMATCH. It saves 10% at Oh My Mahjong and works at 45+ partner mahjong brands.')
+INTRO = ('Welcome! Mahj Matchmaker is a hub of mahjong matching resources: part styling guide, part matching tool, for pairing tile sets, mats and racks '
+         'across 45+ brands. Here you will find match albums, Find Your Mat-ch, the Mat Gallery, our blog and our community. '
+         'Our discount code is MAHJMATCH. It saves 10% at Oh My Mahjong and works at 45+ partner mahjong brands.')
+FB = '<a href="https://www.facebook.com/groups/mahjmatchmaker">Facebook group</a>'
 def L(path, text): return f'<a href="{B}/{path}">{text}</a>'
 G = [
  ('Discount code MAHJMATCH', [
@@ -18,7 +20,7 @@ G = [
   ('Does MAHJMATCH work at Oh My Mahjong?',
    f'Yes. MAHJMATCH takes 10% off at Oh My Mahjong. The {L("oh-my-mahjong-discount-code","Oh My Mahjong discount code")} page has the details and the date the code was last verified.'),
   ('How much does MAHJMATCH save?',
-   'At most partner brands it takes 10% off. A few brands have their own terms, such as a minimum order or mats only. Each brand\'s code page lists the exact offer and the date it was last verified.'),
+   'At all our partner brands the code saves you money, often a 10% discount or higher. A few brands have their own terms, such as free shipping on a tile set, a minimum order or mats only. Each brand\'s code page lists the exact offer and the date it was last verified.'),
   ('How do I use the code?',
    'Type MAHJMATCH in the discount code box at checkout. At many brands you do not need to type anything: our links carry the code into your cart.'),
   ('Does the code work during a sale?',
@@ -77,6 +79,24 @@ G = [
    f'Please do. Send photos through {L("share-your-table","Share Your Table")} and we may feature them, with credit. For anything else, use our {L("contact","contact form")}.'),
  ]),
 ]
+Q = {q: a for _, qs in G for q, a in qs}
+Q['What is Mahj Matchmaker?'] = (f'Mahj Matchmaker is a hub of mahjong matching resources for tiles, mats and racks across 45+ brands. It is part styling guide and part matching tool: {L("mahjong-tile-matches","match albums")} for the most-loved tile sets, {L("find-your-match","Find Your Mat-ch")} for building your own pairing, a searchable {L("mahjong-mats","Mat Gallery")}, a {L("blog","blog")}, and a community in our {FB}. It all began with two questions asked in mahjong Facebook groups hundreds of times a day: what mat goes with these tiles, and what tiles go with this mat?')
+Q['Can I request an album for my tile set?'] = (f'Yes, and we love hearing which sets you want to see. Send yours through the {L("request-an-album","album request")} form. We build new albums for the most-requested tile sets first, so a request is a vote rather than a guarantee. If your set becomes an album, we will email you when it goes live. In the meantime, {L("find-your-match","Find Your Mat-ch")} can suggest matches for it right away.')
+Q['I already own a mat. Can I start there?'] = 'Absolutely. Tap Start with a mat and swipe through the tile sets that match it, then add racks.'
+Q['Do I need an account?'] = 'Nope. Sign in with your email only if you want your hearts and match cards saved on every device.'
+Q['Will any mat work with any tile set?'] = Q['Will any mat work with any tile set?'].replace('That is what our matches are for.', 'Mixing brands is half the fun, and it is exactly what our matches are for.')
+Q['Can I share a photo of my table, or get in touch?'] = Q['Can I share a photo of my table, or get in touch?'].replace('Please do.', 'Please do, we love seeing your tables!')
+ORDER = [
+ ('Start here', ['What is Mahj Matchmaker?', 'What is a match album?', 'What is Find Your Mat-ch?', 'What is the Mat Gallery?']),
+ ('Discount code MAHJMATCH', [q for q, _ in G[0][1]]),
+ ('Matching mats, racks and tiles', [q for q, _ in G[1][1]]),
+ ('Using Find Your Mat-ch', ['I already own a mat. Can I start there?', "What are Tiffany's picks?", 'Do I need an account?', 'My tile set or mat is not there. Can you add it?']),
+ ('Albums and more', ['Can I request an album for my tile set?', 'Do you have holiday mahjong matches?', 'How do I find out about new mahjong launches and restocks?']),
+ ('About Mahj Matchmaker', ['Who is behind Mahj Matchmaker?', 'Do you sell mahjong sets or mats?', 'Is Mahj Matchmaker free? How do you make money?', 'Can I share a photo of my table, or get in touch?']),
+]
+used = [q for _, qs in ORDER for q in qs]
+assert sorted(used) == sorted(Q), set(Q) ^ set(used)
+G = [(g, [(q, Q[q]) for q in qs]) for g, qs in ORDER]
 strip = lambda s: re.sub(r'<[^>]+>', '', s)
 schema = {'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [
     {'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for _, qs in G for q, a in qs]}
@@ -93,7 +113,8 @@ changes = [
  ('Title', f'{TITLE} ({len(TITLE)} characters). The draft title ran to 76 and would be cut off in results. This one leads with what people search: mat, rack, discount code.'),
  ('Search description', f'{DESC} ({len(DESC)} characters, fits without being cut). Names the code, the 10%, and Oh My Mahjong.'),
  ('Page heading', f'"{H1}" replaces "Questions, answered", which tells Google nothing. A two-sentence opener under it states what the site is and the code in plain words.'),
- ('Order', 'Discount code first, then the matching questions, then the tool, then albums, then About. The draft opened with five About questions before the code appeared.'),
+ ('Order', 'Starts with the four basics (what Mahj Matchmaker is, what a match album is, what Find Your Mat-ch is, what the Mat Gallery is), with the code in the opening lines. Then the discount code, then how to match, then using the tool, albums, and About.'),
+ ('Your 3:36am edits', 'Opening and "What is Mahj Matchmaker?" now describe a hub of matching resources (albums, Find Your Mat-ch, Mat Gallery, blog, Facebook group) with "styling guide" kept as part of it. Album requests are worded as a vote, not a promise. A few answers warmed up.'),
  ('New questions people search', 'Does MAHJMATCH work at Oh My Mahjong? · How do I match a mahjong mat to my tile set? · What size is a mahjong mat? · Will any mat work with any tile set? · Do I need racks and pushers? · How many tiles are in an American mahjong set? · Can I match a mat I already own, or one that is retired?'),
  ('Facts checked', 'Mat size: Oh My Mahjong lists its full-size mats at 33 x 33 inches (its own product pages and three retailers); other brands list 31.5 to 33.5 inches; mini mats 20 to 22. Racks: brands list 18, 18.5, 19 and 20 inches. Tiles: 152 in American mahjong (108 suits, 28 winds and dragons, 8 flowers, 8 jokers). Partner brands: 47 code pages are live today, so "45+" is safe.'),
  ('Your Dec 7 edits', 'Certified Oh My Mahjong instructor restored. "What is Mahj Matchmaker" and "Who is behind it" rewritten with the Facebook-group origin story. Find Your Mat-ch answers now cover color sampling, Tiffany\'s picks, color filters, shopping by direct link, emailing links, saved favorites and the code. Mat sizes are the two common ones (33 and 31.5 inches). Travel sets noted as the exception. Match cards described as digital mock-ups. Mat Gallery described as searchable and filterable, with every match card for a chosen mat. "How are matches chosen?" became "What are Tiffany\'s picks?" so it no longer repeats the matching answer.'),
