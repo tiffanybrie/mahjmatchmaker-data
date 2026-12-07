@@ -236,3 +236,6 @@ Query "oh my mahjong discount code" (caps and lower case), 6 AI Overview generat
   3. charleston-mahjong-club-discount-code - already Dec 1, kept its date (only the merged sentence was missing); indexing requested Dec 7.
   4. bird-and-bamboo-discount-code - already Dec 1, kept its date; indexing requested Dec 7.
   5. britt-mills-discount-code - already Dec 1, kept its date; indexing requested Dec 7.
+  6. lets-mahj-on-discount-code - Nov 17 -> Dec 7 in all five spots; indexing requested Dec 7.
+  7. mahj-and-vine-discount-code - Nov 17 -> Dec 7; indexing requested Dec 7.
+  8. middle-and-main-mahjong-discount-code - Nov 17 -> Dec 7; indexing requested Dec 7.
