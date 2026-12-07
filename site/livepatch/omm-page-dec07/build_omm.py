@@ -32,6 +32,8 @@ swap(f"The Oh My Mahjong discount code is MAHJMATCH, verified {old_short}. " + h
 swap('opens with my colour card', 'opens with my color card')
 swap('mats and racks by colour', 'mats and racks by color')
 swap('41 albums and 1,076 mat matches so far', '40+ albums and 1,500+ mat matches so far')
+swap('along with the <a href="https://www.ohmymahjong.com/discount/MAHJMATCH?redirect=%2Fcollections%2Floveshackfancy-x-omm" target="_blank" rel="sponsored noopener">LoveShackFancy collab</a>.',
+     'along with <a href="https://ohmymahjong.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fsadie-jane-mahjong-tiles" target="_blank" rel="sponsored noopener">Sadie Jane</a>.')
 swap('.mmbg .tiles small a{color:var(--rose);font-weight:600}',
      '.mmbg .tiles small a{color:var(--rose);font-weight:600}\n.mmbg .tiles.mats img{aspect-ratio:1/1}\n.mmbg .lead{font-size:1.05em;margin:18px 0 0}\n.mmbg .newlist{margin:0;padding-left:1.2em}.mmbg .newlist li{margin:0 0 6px}\n.mmbg .tiles.swipe{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch;padding:2px 2px 12px;margin:0 0 6px}.mmbg .tiles.swipe>div{flex:0 0 42%;max-width:210px;scroll-snap-align:start}\n.mmbg h4{font-size:1.08em;margin:24px 0 8px}')
 
