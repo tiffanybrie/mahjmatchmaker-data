@@ -88,6 +88,19 @@ B = sys.argv[1]
 # (builder/fym_fix_nov06/mr_out.py, gate [160]); checks that expect their items visible ([8b] leads, [11] her picks, [92], [114]) skip them.
 try: _RBN = set(json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'config', 'code-truth.json'))).get('removed_brands', {}))
 except Exception: _RBN = set()
+# Dec 7 2026 (fast-load, docs/fym/LOAD-TIME-PLAN-dec07.md step 1): a fast-load build ships its photos as c/*.json chunks and the mat rankings as c/rk.json.
+# Every older check reads the page as it was before (D with rank/cr + photos, IMG blocks), so a fast build is rehydrated into a temp dir first
+# (builder/fym_fastload.py rehydrate, selftest-proven identical) and B points there; the new [175] checks run on the real dir (B0).
+B0 = B
+import tempfile, gzip, hashlib
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+def _is_fast(path): return '<script>/*FYMLAZY*/' in open(path, encoding='utf-8').read()
+if _is_fast(os.path.join(B, 'index.html')):
+    import fym_fastload as _ffl
+    _R = tempfile.mkdtemp(prefix='fymgate_')
+    for _f in os.listdir(B):
+        if _f not in ('index.html', 'c'): os.symlink(os.path.abspath(os.path.join(B, _f)), os.path.join(_R, _f))
+    _ffl.rehydrate(B, _R); B = _R
 h = open(os.path.join(B, 'index.html')).read()
 i = h.find('const D=') + 8
 D, end = json.JSONDecoder().raw_decode(h, i)
@@ -1605,9 +1618,11 @@ if '--site' in sys.argv:
         if _rel: F.append(f"[115] website copy has {len(_rel)} tile photo paths that 404 from the v72 base (need absolute CDN URLs): {_rel[:4]}")
         # [119] (Oct 31, v109): jsDelivr refuses files > 20MB (fym-v108 index hit 19.6MB). Site index must stay < 15MB; every
         # thumbnail id the data uses must be inline or in the thumbs.js it loads (checked from the local fym-site copy).
-        if len(_sh.encode()) > 15_000_000: F.append(f"[119] website index is {len(_sh.encode())/1e6:.1f}MB (jsDelivr limit 20MB; keep < 15MB: move IMG blocks to thumbs.js)")
+        _fast119 = '<script>/*FYMLAZY*/' in _sh
+        if len(_sh.encode()) > 15_000_000 and not _fast119: F.append(f"[119] website index is {len(_sh.encode())/1e6:.1f}MB (jsDelivr limit 20MB; keep < 15MB: move IMG blocks to thumbs.js)")
         _ids = set()
         for _m in re.finditer(r'window\.IMG=Object\.assign\(window\.IMG\|\|\{\},', _sh): _ids |= set(json.JSONDecoder().raw_decode(_sh[_m.end():])[0])
+        if _fast119: _ids |= set(json.JSONDecoder().raw_decode(_sh[_sh.index('CFG=') + 4:])[0]['idx'])   # fast copy: every photo is a chunk key
         for _m in re.finditer(r'src="https://cdn\.jsdelivr\.net/gh/tiffanybrie/mahjmatchmaker-data@[0-9a-f]+/(site-app/fym-v\d+/thumbs\.js)"', _sh):
             _tp = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(_sp)))), _m.group(1))
             if os.path.exists(_tp): _tj = open(_tp).read(); _ids |= set(json.JSONDecoder().raw_decode(_tj[_tj.index('{},') + 3:])[0])
@@ -1616,6 +1631,7 @@ if '--site' in sys.argv:
         _prev = max((int(re.search(r'fym-v(\d+)$', d_).group(1)) for d_ in glob.glob(_sd + '/fym-v*') if re.search(r'fym-v(\d+)$', d_) and int(re.search(r'fym-v(\d+)$', d_).group(1)) < _cur and os.path.exists(d_ + '/index.html')), default=None)
         if _prev:
             _ph = open(f'{_sd}/fym-v{_prev}/index.html').read(); _pids = set()
+            if '<script>/*FYMLAZY*/' in _ph: _pids |= set(json.JSONDecoder().raw_decode(_ph[_ph.index('CFG=') + 4:])[0]['idx'])
             for _m in re.finditer(r'window\.IMG=Object\.assign\(window\.IMG\|\|\{\},', _ph): _pids |= set(json.JSONDecoder().raw_decode(_ph[_m.end():])[0])
             for _m in re.finditer(r'src="https://cdn\.jsdelivr\.net/gh/tiffanybrie/mahjmatchmaker-data@[0-9a-f]+/(site-app/fym-v\d+/thumbs\.js)"', _ph):
                 _tp = os.path.join(os.path.dirname(_sd), _m.group(1))
@@ -2101,6 +2117,49 @@ try:
     _r174 = _sp174.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'scripts', 'checks', 'album_picks_in_fym.py'), os.path.join(B, 'index.html')], capture_output=True, text=True, cwd=os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
     if _r174.returncode: F.append('[174] ' + ' | '.join(l for l in _r174.stdout.splitlines() if l.startswith('FAIL')))
 except Exception as _e174: print('FYM GATE WARNING [174] check did not run:', _e174)
+# [175] Dec 7 2026 (Tiffany: Find Your Mat-ch takes too long to load; LOAD-TIME-PLAN-dec07.md step 1): the page must start on its own code plus the
+# first screen's photos. FAIL if the website copy (or the artifact copy) has more than 3 blocking <script src> tags, or its first-screen download
+# (gzipped index + the gzipped first chunks; the rankings and every other chunk load later) is over 2 MB, or a chunk / sidecar file is missing,
+# or a placeholder in the page does not resolve to a stored photo, or the runtime does not start in node.
+def _g175(path, where, local_dir):
+    out = []
+    t = open(path, encoding='utf-8').read()
+    nblock = len(re.findall(r'<script\b(?![^>]*\b(?:async|defer)\b)[^>]*\bsrc=', t))
+    if nblock > 3: out.append(f"[175] {where}: {nblock} blocking script tags (max 3)")
+    if '<script>/*FYMLAZY*/' not in t: return out + [f"[175] {where}: not in fast-load form (no lazy photo runtime)"]
+    cfg = json.JSONDecoder().raw_decode(t[t.index('CFG=') + 4:])[0]
+    gz = lambda b: len(gzip.compress(b, 6))
+    first = gz(t.encode('utf-8')); allk = {}
+    for ci, nm in enumerate(cfg['cn']):
+        fp = os.path.join(local_dir, 'c', nm)
+        if not os.path.exists(fp): out.append(f"[175] {where}: chunk file missing c/{nm}"); continue
+        b = open(fp, 'rb').read()
+        if ci in cfg['first']: first += gz(b)
+        for k in json.loads(b): allk[k] = ci
+    if not os.path.exists(os.path.join(local_dir, 'c', cfg['rk'])): out.append(f"[175] {where}: rankings sidecar c/{cfg['rk']} missing")
+    if first > 2_000_000: out.append(f"[175] {where}: first-screen download is {first/1e6:.2f} MB (gzipped index + first chunks), limit 2 MB")
+    bad = [k for k, e in cfg['idx'].items() if allk.get(k) != e[0]]
+    if bad: out.append(f"[175] {where}: {len(bad)} photo keys not in the chunk the index says: {bad[:4]}")
+    PF = 'data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20data-fym=%27'
+    miss = sorted({k for k in re.findall(re.escape(PF) + r'([A-Za-z0-9_.-]+)%27', t) if k not in allk})
+    if miss: out.append(f"[175] {where}: {len(miss)} placeholders with no stored photo: {miss[:4]}")
+    for bs in cfg['bases']:
+        if 'jsdelivr' in bs and not re.search(r'@[0-9a-f]{40}/', bs): out.append(f"[175] {where}: chunk base {bs} is not pinned to a commit")
+    if '"rank":[' in t[:t.index('</script>', t.index('const D='))] and re.search(r'"rank":\[\d', t): out.append(f"[175] {where}: mat rankings are back inside the page (D.sets[].rank)")
+    # runtime starts in node and answers a lookup with a sized placeholder
+    m = re.search(r'<script>/\*FYMLAZY\*/(.*?)</script>', t, re.S)
+    js = "global.window=global;global.fetch=undefined;" + m.group(1) + ";var k=Object.keys(FYMLAZY.idx)[0];var v=window.IMG[k];if(typeof v!=='string'||v.indexOf('data-fym=')<0)throw new Error('IMG lookup gave no placeholder');if(FYMLAZY.keyOf(v)!==k)throw new Error('placeholder key round trip');if(!window.__imgsReady)throw new Error('__imgsReady not set');"
+    r = subprocess.run(['node', '-'], input=js, capture_output=True, text=True)
+    if r.returncode: out.append(f"[175] {where}: lazy-photo runtime does not start in node: {r.stderr.strip()[-160:]}")
+    return out
+try:
+    if '<script>/*FYMLAZY*/' in open(os.path.join(B0, 'index.html'), encoding='utf-8').read(): F += _g175(os.path.join(B0, 'index.html'), 'artifact copy', B0)
+    elif '--site' in sys.argv: pass
+    _site175 = sys.argv[sys.argv.index('--site') + 1] if '--site' in sys.argv else None
+    if _site175:
+        F += _g175(_site175, 'website copy', os.path.dirname(os.path.abspath(_site175)))
+    else: print('FYM GATE WARNING [175]: no --site given, website copy not checked for blocking scripts / first-screen size')
+except Exception as _e175: F.append(f"[175] fast-load check did not run: {_e175}")
 if F:
     print(f"FYM GATE: FAIL ({len(F)} problems)")
     for f in F: print('  ' + f)
