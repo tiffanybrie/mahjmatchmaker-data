@@ -391,6 +391,44 @@
   {
    "partner": true,
    "urgency": "NOW",
+   "found": "2026-12-07T09:24",
+   "date": "2026-12-07",
+   "day": "Mon 12/7",
+   "time": "LIVE now",
+   "brand": "Mac + Miller Mahjong",
+   "what": "New on their site: Perfectly Imperfect Red, White, & Blues Collection Tile Set - Shoreline Blue.",
+   "tag": "tiles",
+   "new": true,
+   "buy": "https://www.macandmillermahjong.com/products/perfectly-imperfect-red-white-blues-collection-tile-set-shoreline-blue",
+   "url": "https://www.macandmillermahjong.com/products/perfectly-imperfect-red-white-blues-collection-tile-set-shoreline-blue",
+   "img": "https://cdn.shopify.com/s/files/1/0957/7991/4038/files/red-white-blues-collection-tile-set-tiles-806.webp?v=1780610094",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "brand_watch_autoadd (store read, no judgement step)",
+   "handles": [
+    "perfectly-imperfect-red-white-blues-collection-tile-set-shoreline-blue"
+   ]
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-07T09:45",
+   "date": "2026-12-07",
+   "day": "Mon 12/7",
+   "time": "LIVE now",
+   "brand": "Oh My Mahjong",
+   "what": "Lotus Cove Mat in Tube is back in stock.",
+   "tag": "mat",
+   "restock": true,
+   "buy": "https://www.ohmymahjong.com/products/lotus-cove-mat-in-tube",
+   "url": "https://www.ohmymahjong.com/products/lotus-cove-mat-in-tube",
+   "img": "https://cdn.shopify.com/s/files/1/0680/9639/3500/files/lotus-cove-mat-in-tube-3067585.jpg?v=1793772310",
+   "source": "store",
+   "source_kind": "store"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
    "found": "2026-12-05T12:12",
    "date": "2026-12-05",
    "day": "Sat 12/5",
@@ -1052,7 +1090,7 @@
    "new": true,
    "buy": "https://letsbebesties.com/products/leopard-andy-albert-artist-collective-mahjong-mat",
    "url": "https://letsbebesties.com/products/leopard-andy-albert-artist-collective-mahjong-mat",
-   "img": "https://cdn.shopify.com/s/files/1/0717/6178/9088/files/AndyAlbertLeopard-1.jpg?v=1796171151",
+   "img": "https://cdn.shopify.com/s/files/1/0717/6178/9088/files/AA_Leopard_in_grass_33.png?v=1796578619",
    "source": "store",
    "source_kind": "store",
    "added_by": "brand_watch_autoadd (store read, no judgement step)",
@@ -1453,61 +1491,6 @@
   {
    "partner": true,
    "urgency": "NOW",
-   "found": "2026-11-30T12:49",
-   "date": "2026-11-29",
-   "day": "Sun 11/29",
-   "time": "Listed",
-   "brand": "Bespoke Mahjong",
-   "what": "Flirty Leopards is listed on their site, not yet available to order. No details or date yet.",
-   "tag": "tiles",
-   "new": true,
-   "buy": "https://www.bespokemahjong.com/products/coming-soon-flirty-leopards",
-   "url": "https://www.bespokemahjong.com/products/coming-soon-flirty-leopards",
-   "img": "https://cdn.shopify.com/s/files/1/0837/2142/1083/files/tablebundles-08.png?v=1751909785",
-   "source": "store",
-   "source_kind": "store",
-   "added_by": "brand_watch_autoadd (store read, no judgement step)",
-   "handles": [
-    "coming-soon-flirty-leopards"
-   ]
-  },
-  {
-   "brand": "Mahj Mood",
-   "partner": true,
-   "new": true,
-   "urgency": "NOW",
-   "date": "2026-11-29",
-   "day": "Sun 11/29",
-   "time": "Out now",
-   "what": "NEW Secret Garden and Color Splash travel mats ($48 each).",
-   "tag": "mat",
-   "url": "https://mahjmood.com/products/secret-garden-travel-mat",
-   "buy": "https://mahjmood.com/products/secret-garden-travel-mat",
-   "img": "https://cdn.shopify.com/s/files/1/0944/7712/3887/files/1FFC4296-E9BA-4A1F-AF25-6BCD0209F2A2.jpg?v=1781836783",
-   "found": "2026-11-30T12:46",
-   "source": "store, Main sweep Mon 11/30",
-   "source_kind": "store"
-  },
-  {
-   "brand": "Brewtifully",
-   "partner": true,
-   "new": true,
-   "urgency": "NOW",
-   "date": "2026-11-29",
-   "day": "Sun 11/29",
-   "time": "Out now",
-   "what": "NEW 4-layer Swirl tile set in green and pink ($350).",
-   "tag": "tiles",
-   "url": "https://shop.brewtifully.com/products/4layer-american-mahjong-tiles-set-swirl-green-and-pink",
-   "buy": "https://shop.brewtifully.com/products/4layer-american-mahjong-tiles-set-swirl-green-and-pink",
-   "img": "https://cdn.shopify.com/s/files/1/0558/4850/1302/files/b2cd010e6592ef7862791a150ebceade.jpg?v=1795989979",
-   "found": "2026-11-30T12:46",
-   "source": "store, Main sweep Mon 11/30",
-   "source_kind": "store"
-  },
-  {
-   "partner": true,
-   "urgency": "NOW",
    "found": "2026-11-30T09:40",
    "source": "IG reel Mon 11/30 7:00am ET",
    "source_kind": "social",
@@ -1551,74 +1534,6 @@
      "found": "2026-11-23T12:01",
      "what": "Launching Monday 11/30."
     }
-   ]
-  },
-  {
-   "partner": true,
-   "urgency": "NOW",
-   "found": "2026-11-30T09:40",
-   "date": "2026-11-29",
-   "day": "Sun 11/29",
-   "time": "LIVE now",
-   "brand": "Let's Mahj On",
-   "new": true,
-   "what": "The Let's Be Merry tile set, a festive, sparkly set, is out now.",
-   "tag": "tiles",
-   "buy": "https://letsmahjon.com",
-   "url": "https://letsmahjon.com",
-   "source": "IG reel Sun 11/29 11:39am ET",
-   "source_link": "https://www.instagram.com/reel/DgVR0JrAz2H/",
-   "source_kind": "social",
-   "history": [
-    {
-     "found": "2026-11-23T18:35",
-     "what": "Next tile set announced, no date."
-    }
-   ]
-  },
-  {
-   "partner": true,
-   "urgency": "NOW",
-   "found": "2026-11-30T09:26",
-   "date": "2026-11-29",
-   "day": "Sun 11/29",
-   "time": "LIVE now",
-   "brand": "Mahjong Register",
-   "what": "New pieces on their site: Glacier Mist | 20\" Premium Acrylic Magnetic Racks – Set of 4, Purple Haze | 20\" Premium Acrylic Magnetic Racks – Set of 4, Raspberry Quartz | 20\" Premium Acrylic Magnetic Racks – Set of 4, Midnight Moss | 20\" Premium Acrylic Magnetic Racks – Set of 4.",
-   "tag": "racks",
-   "new": true,
-   "buy": "https://mahjongregister.com/products/raspberry-quartz-20-premium-acrylic-magnetic-mahjong-racks-set-of-4-copy-1",
-   "url": "https://mahjongregister.com/products/raspberry-quartz-20-premium-acrylic-magnetic-mahjong-racks-set-of-4-copy-1",
-   "img": "https://cdn.shopify.com/s/files/1/0877/7039/9032/files/Blue_13.jpg?v=1795983781",
-   "source": "store",
-   "source_kind": "store",
-   "added_by": "brand_watch_autoadd (store read, no judgement step)",
-   "handles": [
-    "raspberry-quartz-20-premium-acrylic-magnetic-mahjong-racks-set-of-4-copy-1",
-    "raspberry-quartz-20-premium-acrylic-magnetic-mahjong-racks-set-of-4-copy",
-    "midnight-moss-20-premium-acrylic-magnetic-mahjong-racks-set-of-4-copy",
-    "midnight-moss-20-premium-acrylic-magnetic-mahjong-racks-set-of-4"
-   ]
-  },
-  {
-   "partner": true,
-   "urgency": "NOW",
-   "found": "2026-11-30T09:26",
-   "date": "2026-11-29",
-   "day": "Sun 11/29",
-   "time": "LIVE now",
-   "brand": "Bird & Bamboo",
-   "what": "New on their site: The Starter Kit.",
-   "tag": "racks",
-   "new": true,
-   "buy": "https://birdandbamboo.com/products/the-starter-kit",
-   "url": "https://birdandbamboo.com/products/the-starter-kit",
-   "img": "https://cdn.shopify.com/s/files/1/0668/7293/4552/files/Bird_Bamboo_Cyber_Monday_Early_Access_Instagram_Story_set_1080_x_1080_px_-2.png?v=1795949723",
-   "source": "store",
-   "source_kind": "store",
-   "added_by": "brand_watch_autoadd (store read, no judgement step)",
-   "handles": [
-    "the-starter-kit"
    ]
   },
   {
@@ -1785,11 +1700,11 @@
    "what": "Buy one mat, get the second 50% off. Ends tonight, Sat 12/5 (taken off in the cart).",
    "time": "Ends tonight, Sat 12/5",
    "ends": "2026-12-05",
+   "hidden": false,
    "buy": "https://mahjmood.com/collections/mats",
    "url": "https://mahjmood.com",
    "source": "Mahj Mood homepage banner Sat 12/5",
-   "save_note": "Whether MAHJMATCH works on top of this sale is not confirmed. Shop through our link.",
-   "hidden": false
+   "save_note": "Whether MAHJMATCH works on top of this sale is not confirmed. Shop through our link."
   }
  ],
  "nonpartners": [
@@ -1910,7 +1825,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-06T13:45",
+ "updated": "2026-12-07T09:45",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
@@ -1923,6 +1838,15 @@
  ],
  "_order_note": "`order` (Nov 22 2026) sorts brand cards inside a section, low first; items without it are 50 and keep the builder's usual order. Black Friday: 11-19 = MAHJMATCH works on top of the sale, 21-29 = not confirmed yet, 31-39 = the brand has no working MAHJMATCH code yet, 90 = the sale does not stack with MAHJMATCH (bottom). Give every new Black Friday item one of these.",
  "auto": [
+  {
+   "date": "2026-12-07",
+   "brand": "Charleston Mahjong Club",
+   "partner": true,
+   "kind": "sale",
+   "what": "DAY 4 OF MAHJ-MAS (DEC 7th): 15% OFF all tablecloths, December 7th only.",
+   "url": "https://www.instagram.com/p/DgoDJweuHEi/",
+   "src": "instagram"
+  },
   {
    "date": "2026-12-06",
    "brand": "Anders Ruff",
@@ -1939,6 +1863,15 @@
    "kind": "drop date",
    "what": "❋ 12 Days of Christmas Day 6 ❋🎄🎁✨☃️🎄🧣\n\nFor the 6th Day of Christmas, Mah Jongg Maven Gave to Me... The Brown Leopard Tile Set with Primary Ink!✨\n\nTo Enter This ",
    "url": "https://www.instagram.com/p/Dga3x6BMUWf/",
+   "src": "instagram"
+  },
+  {
+   "date": "2026-12-06",
+   "brand": "Let's Mahj On",
+   "partner": true,
+   "kind": "sale",
+   "what": "Iconic Mahjong tile sets; 15% off holiday sale.",
+   "url": "https://www.instagram.com/reel/Dgn_VRPARby/",
    "src": "instagram"
   },
   {
@@ -2036,7 +1969,7 @@
    "brand": "Bespoke Mahjong",
    "partner": true,
    "kind": "launch",
-   "what": "2 new listings: DOUBLE-SIDED MAT | Double the Fun/Bespoke x Brooks Brothers - OXFORD CLASSIC; Bespoke X Brooks Brothers Mahjong Tiles - Oxford White",
+   "what": "2 new listings: DOUBLE-SIDED MAT | Double the Fun/Bespoke x Brooks Brothers - OXFORD CLASSIC; Bespoke X Brooks Brothers Mahjong Tiles",
    "url": "https://www.bespokemahjong.com/products/double-sided-mat-double-the-fun-bespoke-x-brooks-brothers-oxford-classic",
    "src": "store"
   },
@@ -2131,24 +2064,6 @@
    "src": "store"
   },
   {
-   "date": "2026-12-02",
-   "brand": "Mah Jongg Maven",
-   "partner": true,
-   "kind": "drop date",
-   "what": "❋ 12 Days of Christmas Day 2 ❋🎄🎁✨☃️🎄🧣\n\nFor the 2nd Day of Christmas, Mah Jongg Maven Gave to Me... The NEW Magenta Sparkle Two Layer Tile Set! ✨\n\nTo Enter This ",
-   "url": "https://www.instagram.com/p/Dga2mFYsaqS/",
-   "src": "instagram"
-  },
-  {
-   "date": "2026-12-02",
-   "brand": "Betty June & Jeannette",
-   "partner": true,
-   "kind": "launch",
-   "what": "ICYMI, our website is live and we are swooning over some of our newest designs! 🀄️✨\n\nFrom festive seasonal favorites to chic florals and bold prints that bring ",
-   "url": "https://www.instagram.com/reel/DgbfwvHRtDd/",
-   "src": "instagram"
-  },
-  {
    "brand": "Mahjong Studios",
    "what": "Black Friday: 30% off with Mahjong Studios' own Black Friday code, shown on their site now, plus free US shipping over $49.",
    "partner": true,
@@ -2208,6 +2123,15 @@
    "kind": "sale"
   },
   {
+   "date": "2026-12-06",
+   "brand": "Splash of Color",
+   "partner": true,
+   "kind": "launch",
+   "what": "3 new listings: Mahjong Camping Glamping Mini Mahjong Travel Set SingleLayer Engraved Tiles; Mahjong Camping Mini Custom Mahjong Mat; RV Camping 4Layer American Engraved Mahjong Tiles  Blue  Green",
+   "url": "https://splashofcolorco.com/products/mahjong-camping-glamping-mini-mahjong-travel-set-singlelayer-engraved-tiles",
+   "src": "store"
+  },
+  {
    "date": "2026-12-05",
    "brand": "Splash of Color",
    "partner": true,
@@ -2264,9 +2188,9 @@
   "Bougie Mahjong",
   "Piper Chase Studios"
  ],
- "updatedAt": "2026-12-06T18:27:55+00:00",
+ "updatedAt": "2026-12-07T14:27:02+00:00",
  "sources": {
-  "store_run": "2026-12-06T18:23:59+00:00",
-  "ig_run": "2026-12-06T18:27:46.036005+00:00"
+  "store_run": "2026-12-07T14:24:04+00:00",
+  "ig_run": "2026-12-07T14:25:37.412160+00:00"
  }
 }
