@@ -115,8 +115,15 @@ t_intro = re.search(r'<p>It&rsquo;s hard for me.*?</p>', t, re.S).group(0)
 t_out = re.search(r'<p>I also love Willow.*?</p>', t, re.S).group(0)
 cards = re.findall(r'<div><a href=.*?</small></div>', t); assert len(cards) == 8
 pearl = [c for c in cards if '<span>Pearlescent</span>' in c]; cur_t = [c for c in cards if c not in pearl]; assert len(pearl) == 1
+TB = 'https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@%s/assets/tiles/album/%s.jpg'
+C9, CA = '9dd3b3c9393879c3307b02f84abee309312473bc', 'ae02d66a4404ebec83cae6b54b019aee4a1dc0a9'
+def rt(name, slug, img): return (f'<div><a href="/{slug}-mahjong-tile-matches"><img src="{img}" alt="Oh My Mahjong {name} mahjong tiles (retired)" loading="lazy"><span>{name}</span></a>'
+                                 f'<small><a href="/{slug}-mahjong-tile-matches">See the matches</a></small></div>')
+pimg = re.search(r'<img src="([^"]+)"', pearl[0]).group(1)
+ret_t = [rt('Pearlescent', 'pearlescent', pimg)] + [rt(n, sl, TB % (c, sl)) for n, sl, c in
+         (('Limoncello', 'limoncello', C9), ('Birdie', 'birdie', C9), ('Dandy', 'dandy', C9), ('Luminaire', 'luminaire', CA), ('Jasmine', 'jasmine', CA))]
 TILES = ('<h4 id="favorite-tiles">My favorite current Oh My Mahjong tiles</h4>\n' + t_intro + '\n<div class="tiles swipe">\n' + '\n'.join(cur_t) + '\n</div>\n' + t_out + '\n'
-         '<h4>My favorite retired Oh My Mahjong tiles</h4>\n<div class="tiles swipe">\n' + '\n'.join(pearl) + '\n</div>\n')
+         '<h4>My favorite retired Oh My Mahjong tiles</h4>\n<div class="tiles swipe">\n' + '\n'.join(ret_t) + '\n</div>\n')
 for mark, frag in (('<h3>2. Oh My Mahjong mats</h3>', TILES), ('<h3>3. Oh My Mahjong racks</h3>', MATS)):
     assert rev.count(mark) == 1; rev = rev.replace(mark, frag + '\n' + mark)
 new_body = top.rstrip() + '\n' + AUTH + '\n' + '\n\n'.join([NEW, S[names[0]], rev, S[names[3]], RETIRED, S[names[5]], S[names[6]], faq, S[names[8]]]) + tail
