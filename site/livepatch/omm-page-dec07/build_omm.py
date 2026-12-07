@@ -35,7 +35,7 @@ swap('41 albums and 1,076 mat matches so far', '40+ albums and 1,500+ mat matche
 swap('along with the <a href="https://www.ohmymahjong.com/discount/MAHJMATCH?redirect=%2Fcollections%2Floveshackfancy-x-omm" target="_blank" rel="sponsored noopener">LoveShackFancy collab</a>.',
      'along with <a href="https://ohmymahjong.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fsadie-jane-mahjong-tiles" target="_blank" rel="sponsored noopener">Sadie Jane</a>.')
 swap('.mmbg .tiles small a{color:var(--rose);font-weight:600}',
-     '.mmbg .tiles small a{color:var(--rose);font-weight:600}\n.mmbg .tiles.mats img{aspect-ratio:1/1}\n.mmbg .lead{font-size:1.05em;margin:18px 0 0}\n.mmbg .newlist{margin:0;padding-left:1.2em}.mmbg .newlist li{margin:0 0 6px}\n.mmbg .tiles.swipe{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch;padding:2px 2px 12px;margin:0 0 6px}.mmbg .tiles.swipe>div{flex:0 0 42%;max-width:210px;scroll-snap-align:start}\n@media(min-width:768px){.mmbg .tiles.swipe{overflow:visible}.mmbg .tiles.swipe>div{flex:1 1 0;max-width:none;min-width:0}.mmbg .tiles.swipe.wrap5{flex-wrap:wrap;justify-content:center}.mmbg .tiles.swipe.wrap5>div{flex:0 0 calc((100% - 56px)/5)}}\n.mmbg h4{font-size:1.08em;margin:24px 0 8px}')
+     '.mmbg .tiles small a{color:var(--rose);font-weight:600}\n.mmbg .tiles.mats img{aspect-ratio:1/1}\n.mmbg .lead{font-size:1.05em;margin:18px 0 0}\n.mmbg .newlist{margin:0;padding-left:1.2em}.mmbg .newlist li{margin:0 0 6px}\n.mmbg .tiles.swipe{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch;padding:2px 2px 12px;margin:0 0 6px}.mmbg .tiles.swipe>div{flex:0 0 42%;max-width:210px;scroll-snap-align:start}\n@media(min-width:768px){.mmbg .tiles.swipe{overflow:visible}.mmbg .tiles.swipe>div{flex:1 1 0;max-width:none;min-width:0}.mmbg .tiles.swipe.wrap5{flex-wrap:wrap;justify-content:center}.mmbg .tiles.swipe.wrap5>div{flex:0 0 calc((100% - 56px)/5)}}\n.mmbg .zoom{display:none;position:fixed;inset:0;z-index:99999;background:rgba(20,28,40,.88);align-items:center;justify-content:center;flex-direction:column;padding:16px;text-decoration:none}.mmbg .zoom:target{display:flex}.mmbg .zoom img{max-width:min(92vw,640px);max-height:80vh;width:auto;height:auto;border-radius:14px}.mmbg .zoom span{color:#fff;font-weight:600;margin-top:12px;text-align:center}.mmbg .tiles .zin{cursor:zoom-in}.mmbg #retired-favorites{scroll-margin-top:150px}\n.mmbg h4{font-size:1.08em;margin:24px 0 8px}')
 
 # ---- 3. new pieces ----
 AUTH = ('<p class="lead">I&rsquo;ve matched every Oh My Mahjong tile set ever made, current and retired: <a href="#albums">40+ match albums</a> and 1,500+ mat matches. '
@@ -51,6 +51,8 @@ NEW = ('<section id="new"><h2>New or restocked at Oh My Mahjong</h2>'
 def mat(name, img, href, ext=True):
     a = f'<a href="{href}" {A}>' if ext else f'<a href="{href}">'
     return f'<div>{a}<img src="{img}" alt="Oh My Mahjong {name} mahjong mat" loading="lazy" width="640" height="640"><span>{name}</span></a></div>'
+def zmat(name, img, f):
+    return f'<div><a class="zin" href="#zoom-{f}"><img src="{img}" alt="Oh My Mahjong {name} mahjong mat (retired)" loading="lazy" width="640" height="640"><span>{name}</span></a></div>'
 CUR = [('Jade','jade','jade-mat-in-tube',G1),('Heron','heron','heron-mat-in-tube',G1),('Starling','starling','starling-mat-in-tube',G2),
        ('Larkspur','larkspur','larkspur-mat-in-tube',G1),('Vivienne','vivienne','vivienne-mat-in-tube',G1),('Lotus Cove','lotus-cove','lotus-cove-mat-in-tube',G2)]
 RET = [('Spring Fling','spring-fling-retired'),('Goldie','goldie-retired'),('Capri','capri-retired'),('Camellia','camellia-retired'),('Enchanted','enchanted-retired'),
@@ -60,7 +62,8 @@ MATS = ('<h4 id="favorite-mats">My favorite current Oh My Mahjong mats</h4>\n'
         '<div class="tiles mats swipe">\n' + '\n'.join(mat(n, f'{g}{f}.webp', GO + h) for n, f, h, g in CUR) + '\n</div>\n'
         '<h4>My favorite retired Oh My Mahjong mats</h4>\n'
         '<p>I&rsquo;ve been an Oh My Mahjong fan for a while, and I have many retired favorites as well, including Spring Fling, Goldie, Capri, Camellia, Enchanted, Mirage, Darjeeling, Dapper and Cognac.</p>\n'
-        '<div class="tiles mats swipe wrap5">\n' + '\n'.join(mat(n, f'{G1}{f}.webp', '/mahjong-mats', ext=False) for n, f in RET) + '\n</div>\n')
+        '<div class="tiles mats swipe wrap5" id="retired-favorites">\n' + '\n'.join(zmat(n, f'{G1}{f}.webp', f) for n, f in RET) + '\n</div>\n'
+        + ''.join(f'<a class="zoom" id="zoom-{f}" href="#retired-favorites" aria-label="Close larger view"><img src="{G1}{f}.webp" alt="Oh My Mahjong {n} mahjong mat (retired), larger view" loading="lazy" width="640" height="640"><span>{n} (retired) &middot; tap to close</span></a>' for n, f in RET) + '\n')
 RETIRED = ('<section id="retired-mats"><h2>Have a retired Oh My Mahjong mat?</h2>'
            '<p>Every Oh My Mahjong mat ever made, retired ones included, has a home on Mahj Matchmaker:</p>'
            '<ul>'
