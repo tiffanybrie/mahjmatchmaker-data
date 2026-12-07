@@ -1,4 +1,5 @@
 # Rebuild status (newest first)
+- 2026-12-07: money-report spec written from Tiffany (orders counted from email always; dollars shown as "$111 + ?" until a screenshot/Marketplace gives them; one HQ entry closed by whoever logs the screenshots). Handed to Main to build; test added to step 6.
 - 2026-12-07: Tiffany corrected two asks. Fait a Main needs NO login from her (Marketplace under mahjmatchmaker@; individual UpPromote screens never used). Awin login was given before and lost. UpPromote rule written to HANDOFF.md as standing.
 - 2026-12-07: Day 9 of the 12 Days = CMC Apres Ski album (her call). That album is due Dec 7 and not live; must be live by Dec 9. Month-spelling decision sent to Main (open).
 - 2026-12-07 (step 1 done): the 95 "done" and "waiting on her" lines checked against the record. 51 settled, 31 still open, 13 unsure. Her real waiting list is 32 lines but only about 4 actions: re-approve 10 task prompts on her Mac, sign in to Google/UpPromote/Awin, pick the Day 9 album (due Dec 9), and a handful of one-word decisions. Note: file_line values in overdue-sort.json are off by 9+ lines against the live OVERDUE; matched by text.
