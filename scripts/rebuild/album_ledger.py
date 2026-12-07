@@ -1,0 +1,65 @@
+#!/usr/bin/env python3
+"""Album ledger (rebuild step 2). One row per album, Beaumont first.
+Verifies what can be read from the live site; everything else is 'unknown'
+(never assumed done). Reads the live branch config via `git show`.
+Run: python3 scripts/rebuild/album_ledger.py   -> docs/rebuild/ledger-albums.{json,md}
+"""
+import json, re, subprocess, urllib.request, random, datetime, sys, os
+BR = 'origin/partner-catalogs-sqsp'
+SITE = 'https://www.mahjmatchmaker.com'
+def show(p):
+    r = subprocess.run(['git', 'show', f'{BR}:{p}'], capture_output=True, text=True)
+    return r.stdout if r.returncode == 0 else ''
+def get(path):
+    u = f'{SITE}{path}?cb={random.randint(1,10**9)}'
+    try:
+        with urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'ledger-check'}), timeout=25) as r:
+            return r.status, r.read().decode('utf-8', 'ignore')
+    except urllib.error.HTTPError as e:
+        return e.code, ''
+    except Exception as e:
+        return 0, ''
+slots = json.loads(show('config/album-launch-slots.json') or '{}').get('slots', {})
+bp = json.loads(show('config/album-brand-pages.json') or '{}')
+names = subprocess.run(['git', 'ls-tree', '--name-only', f'{BR}', 'config/album-records/'], capture_output=True, text=True).stdout.split()
+recs = {}
+for n in names:
+    try:
+        d = json.loads(show(n)); recs[d.get('set') or os.path.basename(n)[:-5]] = d
+    except Exception: pass
+order = ['beaumont'] + sorted(set(list(recs) + list(slots)) - {'beaumont'})
+hub_status, hub = get('/mahjong-tile-matches')
+brand_cache = {}
+rows = []
+for s in order:
+    r = recs.get(s, {})
+    slug = f'{s}-mahjong-tile-matches'
+    st, html = get('/' + slug)
+    brand = (bp.get(slug) or {}).get('brand')
+    if brand and brand not in brand_cache:
+        brand_cache[brand] = get('/' + brand)
+    bhtml = brand_cache.get(brand, (0, ''))[1] if brand else ''
+    row = {
+        'album': r.get('name') or s, 'set': s, 'brand': r.get('brand'),
+        'slot': slots.get(s), 'record_status': (r.get('status') or '')[:160],
+        'steps': {
+            'album_page_live_200': st == 200,
+            'listed_on_hub': (slug in hub) if hub_status == 200 else 'unknown',
+            'listed_on_brand_page': (slug in bhtml) if brand and bhtml else ('exempt (no brand page)' if brand is None else 'unknown'),
+            'links_page': 'unknown', 'fym_wired': 'unknown', 'indexing_requested': 'unknown',
+            'planoly_carousel_story_fb': 'unknown', 'pinterest_queued': 'unknown',
+            'fb_group_post': 'unknown', 'email_sent': 'unknown', 'reel_finished': 'unknown',
+        },
+    }
+    rows.append(row)
+now = datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%d %H:%MZ')
+out = {'generated': now, 'rule': 'true/false = read from the live site just now. unknown = nothing checked it; never read as done.', 'rows': rows}
+json.dump(out, open('docs/rebuild/ledger-albums.json', 'w'), indent=1)
+cols = list(rows[0]['steps'])
+md = [f'# Album ledger (rebuild step 2)\n\nGenerated {now}. Beaumont is row 1. `yes/no` = read from the live site; `?` = nothing verifies it yet (not done).\n',
+      '| Album | Slot | ' + ' | '.join(cols) + ' |', '|' + '---|' * (len(cols) + 2)]
+for r in rows:
+    f = lambda v: 'yes' if v is True else ('no' if v is False else ('?' if v == 'unknown' else str(v)))
+    md.append(f"| {r['album']} | {r['slot'] or ''} | " + ' | '.join(f(r['steps'][c]) for c in cols) + ' |')
+open('docs/rebuild/ledger-albums.md', 'w').write('\n'.join(md) + '\n')
+print(len(rows), 'rows;', sum(1 for r in rows if r['steps']['album_page_live_200']), 'live pages')

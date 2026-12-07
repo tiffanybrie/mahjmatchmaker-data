@@ -1,4 +1,5 @@
 # Rebuild status (newest first)
+- 2026-12-07 (step 2): album ledger v1 built from the live site (16 albums, Beaumont row 1) plus launch gate. Gate FAILS today: Cabana Club Apres Ski is due Dec 7 and not live. 7 steps per album (links, FYM, indexing, Planoly, Pinterest, group post, email) are unverified because nothing reads them yet.
 
 - 2026-12-07: Google signed-out checks move from Duet to Main (desktop app, signed out). Logged in HANDOFF.md; watchdog Part B dependency flagged for Main.
 - 2026-12-06 (hand-off): HANDOFF.md written so a fresh session can continue from files alone. Daily run moves to fresh sessions.

@@ -1,0 +1,326 @@
+{
+ "generated": "2026-12-07 07:19Z",
+ "rule": "true/false = read from the live site just now. unknown = nothing checked it; never read as done.",
+ "rows": [
+  {
+   "album": "Beaumont",
+   "set": "beaumont",
+   "brand": "Oh My Mahjong",
+   "slot": "2026-12-03",
+   "record_status": "LIVE Thu Dec 3 2026 ~11:50am ET: https://www.mahjmatchmaker.com/beaumont-mahjong-tile-matches (hub + brown + blue colour pages, indexing requested)",
+   "steps": {
+    "album_page_live_200": true,
+    "listed_on_hub": true,
+    "listed_on_brand_page": true,
+    "links_page": "unknown",
+    "fym_wired": "unknown",
+    "indexing_requested": "unknown",
+    "planoly_carousel_story_fb": "unknown",
+    "pinterest_queued": "unknown",
+    "fb_group_post": "unknown",
+    "email_sent": "unknown",
+    "reel_finished": "unknown"
+   }
+  },
+  {
+   "album": "Cabana Club",
+   "set": "cabana-club",
+   "brand": "Charleston Mahjong Club",
+   "slot": null,
+   "record_status": "",
+   "steps": {
+    "album_page_live_200": false,
+    "listed_on_hub": false,
+    "listed_on_brand_page": "exempt (no brand page)",
+    "links_page": "unknown",
+    "fym_wired": "unknown",
+    "indexing_requested": "unknown",
+    "planoly_carousel_story_fb": "unknown",
+    "pinterest_queued": "unknown",
+    "fb_group_post": "unknown",
+    "email_sent": "unknown",
+    "reel_finished": "unknown"
+   }
+  },
+  {
+   "album": "cmc-cabana-apres-ski",
+   "set": "cmc-cabana-apres-ski",
+   "brand": null,
+   "slot": "2026-12-07",
+   "record_status": "",
+   "steps": {
+    "album_page_live_200": false,
+    "listed_on_hub": false,
+    "listed_on_brand_page": "exempt (no brand page)",
+    "links_page": "unknown",
+    "fym_wired": "unknown",
+    "indexing_requested": "unknown",
+    "planoly_carousel_story_fb": "unknown",
+    "pinterest_queued": "unknown",
+    "fb_group_post": "unknown",
+    "email_sent": "unknown",
+    "reel_finished": "unknown"
+   }
+  },
+  {
+   "album": "Deco (Indigo)",
+   "set": "deco-indigo",
+   "brand": "Bam Bird Boutique",
+   "slot": "2026-11-26",
+   "record_status": "",
+   "steps": {
+    "album_page_live_200": true,
+    "listed_on_hub": true,
+    "listed_on_brand_page": true,
+    "links_page": "unknown",
+    "fym_wired": "unknown",
+    "indexing_requested": "unknown",
+    "planoly_carousel_story_fb": "unknown",
+    "pinterest_queued": "unknown",
+    "fb_group_post": "unknown",
+    "email_sent": "unknown",
+    "reel_finished": "unknown"
+   }
+  },
+  {
+   "album": "Deco (Lagoon)",
+   "set": "deco-lagoon",
+   "brand": "Bam Bird Boutique",
+   "slot": "2026-11-08",
+   "record_status": "",
+   "steps": {
+    "album_page_live_200": true,
+    "listed_on_hub": true,
+    "listed_on_brand_page": true,
+    "links_page": "unknown",
+    "fym_wired": "unknown",
+    "indexing_requested": "unknown",
+    "planoly_carousel_story_fb": "unknown",
+    "pinterest_queued": "unknown",
+    "fb_group_post": "unknown",
+    "email_sent": "unknown",
+    "reel_finished": "unknown"
+   }
+  },
+  {
+   "album": "Deco (Mulberry)",
+   "set": "deco-mulberry",
+   "brand": "Bam Bird Boutique",
+   "slot": "2026-11-26",
+   "record_status": "",
+   "steps": {
+    "album_page_live_200": true,
+    "listed_on_hub": true,
+    "listed_on_brand_page": true,
+    "links_page": "unknown",
+    "fym_wired": "unknown",
+    "indexing_requested": "unknown",
+    "planoly_carousel_story_fb": "unknown",
+    "pinterest_queued": "unknown",
+    "fb_group_post": "unknown",
+    "email_sent": "unknown",
+    "reel_finished": "unknown"
+   }
+  },
+  {
+   "album": "holiday-nov18-picks",
+   "set": "holiday-nov18-picks",
+   "brand": null,
+   "slot": null,
+   "record_status": "",
+   "steps": {
+    "album_page_live_200": false,
+    "listed_on_hub": false,
+    "listed_on_brand_page": "exempt (no brand page)",
+    "links_page": "unknown",
+    "fym_wired": "unknown",
+    "indexing_requested": "unknown",
+    "planoly_carousel_story_fb": "unknown",
+    "pinterest_queued": "unknown",
+    "fb_group_post": "unknown",
+    "email_sent": "unknown",
+    "reel_finished": "unknown"
+   }
+  },
+  {
+   "album": "juniper",
+   "set": "juniper",
+   "brand": null,
+   "slot": "2026-11-09",
+   "record_status": "",
+   "steps": {
+    "album_page_live_200": true,
+    "listed_on_hub": true,
+    "listed_on_brand_page": true,
+    "links_page": "unknown",
+    "fym_wired": "unknown",
+    "indexing_requested": "unknown",
+    "planoly_carousel_story_fb": "unknown",
+    "pinterest_queued": "unknown",
+    "fb_group_post": "unknown",
+    "email_sent": "unknown",
+    "reel_finished": "unknown"
+   }
+  },
+  {
+   "album": "Merry Merry",
+   "set": "mahjpit-merry-merry",
+   "brand": "Mahj Pit",
+   "slot": null,
+   "record_status": "CANCELLED",
+   "steps": {
+    "album_page_live_200": false,
+    "listed_on_hub": false,
+    "listed_on_brand_page": "exempt (no brand page)",
+    "links_page": "unknown",
+    "fym_wired": "unknown",
+    "indexing_requested": "unknown",
+    "planoly_carousel_story_fb": "unknown",
+    "pinterest_queued": "unknown",
+    "fb_group_post": "unknown",
+    "email_sent": "unknown",
+    "reel_finished": "unknown"
+   }
+  },
+  {
+   "album": "Oasis",
+   "set": "oasis",
+   "brand": "Oh My Mahjong",
+   "slot": null,
+   "record_status": "REVIEW PAGE SENT Tue Nov 24 ~8:31am (21 cards): https://claude.ai/artifact/P4kGbWbP8yx4BdtfMGLgyk",
+   "steps": {
+    "album_page_live_200": false,
+    "listed_on_hub": false,
+    "listed_on_brand_page": "exempt (no brand page)",
+    "links_page": "unknown",
+    "fym_wired": "unknown",
+    "indexing_requested": "unknown",
+    "planoly_carousel_story_fb": "unknown",
+    "pinterest_queued": "unknown",
+    "fb_group_post": "unknown",
+    "email_sent": "unknown",
+    "reel_finished": "unknown"
+   }
+  },
+  {
+   "album": "Origami Timber",
+   "set": "origami-timber",
+   "brand": "Bam Bird Boutique",
+   "slot": null,
+   "record_status": "",
+   "steps": {
+    "album_page_live_200": false,
+    "listed_on_hub": false,
+    "listed_on_brand_page": "exempt (no brand page)",
+    "links_page": "unknown",
+    "fym_wired": "unknown",
+    "indexing_requested": "unknown",
+    "planoly_carousel_story_fb": "unknown",
+    "pinterest_queued": "unknown",
+    "fb_group_post": "unknown",
+    "email_sent": "unknown",
+    "reel_finished": "unknown"
+   }
+  },
+  {
+   "album": "Merry Nutcracker",
+   "set": "plm-merry-nutcracker",
+   "brand": "Peace Love Mahjong",
+   "slot": null,
+   "record_status": "Steps 0-2 DONE (tile photo, colour card, wheel). Next: catalog_refresh.py + per-album card spec build + by-sight pass (same pattern as mahjpit-merry-merry).",
+   "steps": {
+    "album_page_live_200": false,
+    "listed_on_hub": false,
+    "listed_on_brand_page": "exempt (no brand page)",
+    "links_page": "unknown",
+    "fym_wired": "unknown",
+    "indexing_requested": "unknown",
+    "planoly_carousel_story_fb": "unknown",
+    "pinterest_queued": "unknown",
+    "fb_group_post": "unknown",
+    "email_sent": "unknown",
+    "reel_finished": "unknown"
+   }
+  },
+  {
+   "album": "Sadie Jane",
+   "set": "sadie-jane",
+   "brand": "Oh My Mahjong",
+   "slot": "2026-11-24",
+   "record_status": "REVIEW PAGE SENT Sat Nov 21 ~6:50pm (43 cards). Owed: FB/TNT research + discovery as add-on (Chrome).",
+   "steps": {
+    "album_page_live_200": true,
+    "listed_on_hub": true,
+    "listed_on_brand_page": true,
+    "links_page": "unknown",
+    "fym_wired": "unknown",
+    "indexing_requested": "unknown",
+    "planoly_carousel_story_fb": "unknown",
+    "pinterest_queued": "unknown",
+    "fb_group_post": "unknown",
+    "email_sent": "unknown",
+    "reel_finished": "unknown"
+   }
+  },
+  {
+   "album": "Spirit of Christmas",
+   "set": "spirit-of-christmas",
+   "brand": "Peace Love Mahjong",
+   "slot": null,
+   "record_status": "",
+   "steps": {
+    "album_page_live_200": false,
+    "listed_on_hub": false,
+    "listed_on_brand_page": "exempt (no brand page)",
+    "links_page": "unknown",
+    "fym_wired": "unknown",
+    "indexing_requested": "unknown",
+    "planoly_carousel_story_fb": "unknown",
+    "pinterest_queued": "unknown",
+    "fb_group_post": "unknown",
+    "email_sent": "unknown",
+    "reel_finished": "unknown"
+   }
+  },
+  {
+   "album": "Sunday Blues",
+   "set": "sunday-blues",
+   "brand": "Sunday Mahjong",
+   "slot": null,
+   "record_status": "",
+   "steps": {
+    "album_page_live_200": false,
+    "listed_on_hub": false,
+    "listed_on_brand_page": "exempt (no brand page)",
+    "links_page": "unknown",
+    "fym_wired": "unknown",
+    "indexing_requested": "unknown",
+    "planoly_carousel_story_fb": "unknown",
+    "pinterest_queued": "unknown",
+    "fb_group_post": "unknown",
+    "email_sent": "unknown",
+    "reel_finished": "unknown"
+   }
+  },
+  {
+   "album": "House Tigers, Oyster",
+   "set": "tdt-house-tigers-oyster",
+   "brand": "Tigre de Tartan",
+   "slot": null,
+   "record_status": "prelim",
+   "steps": {
+    "album_page_live_200": false,
+    "listed_on_hub": false,
+    "listed_on_brand_page": "exempt (no brand page)",
+    "links_page": "unknown",
+    "fym_wired": "unknown",
+    "indexing_requested": "unknown",
+    "planoly_carousel_story_fb": "unknown",
+    "pinterest_queued": "unknown",
+    "fb_group_post": "unknown",
+    "email_sent": "unknown",
+    "reel_finished": "unknown"
+   }
+  }
+ ]
+}
