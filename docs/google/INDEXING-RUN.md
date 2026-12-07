@@ -1,0 +1,35 @@
+# Indexing sitting: the run steps (owner: the "Code pages + indexing" scheduled task; Main keeps this file)
+The task's prompt only says "follow this file". Change the job HERE, never in the task prompt (a prompt edit needs Tiffany's Mac approval; she must not be part of this job).
+Her rules (Dec 7 2026): one submitter; a brain, no holes; a refusal means too early; nothing asked of her mid-run; HQ is the record.
+
+## 0. Before anything
+- Run `python3 scripts/checks/indexing_slots.py`. It reads docs/google/INDEXING-LEDGER.md and prints slots in use (limit about 11 per ROLLING 24 hours) and the minute the next one frees.
+- Run `python3 scripts/checks/code_page_standard_check.py`. WORK LIST = new pages waiting for a first request (ledger note "saved, not requested", /faq first if still waiting), then failing code pages: old month or no verified line, top money brands first (OMM, Bam Bird, Miss Mahjong, My Fair, Anders Ruff, Mini Mahjer, Peace Love, Hip Hip, Mahj Mood, Virora), then the rest. On Mondays outside the month roll: the top money brands' weekly re-date (scripts/checks/weekly_redate_check.py).
+- Nothing on the work list: write one HQ log line "Indexing: nothing due" and stop.
+- PLAN = the first N pages, N = free slots now plus slots that free within the next 90 minutes. Never save a page you cannot request in this sitting.
+- Chrome: tabs_context first; one tab; Search Console must show the mahjmatchmaker property (on Dec 7 it opened as another Google account: switch account in the avatar menu; never type a password). If it cannot be reached, go to step 5.
+
+## 1. Each page, in order
+a. Squarespace: both saves back to back (code block via site/livepatch/verified-merge-dec03/swap.js, then SEO description in page settings). Rules of CLAUDE.md "ONE STANDARD" and "THE DATES". A page already in the current month keeps its date.
+b. curl the live page: all five on-page date spots agree; the standard check passes for that page. If not: fix it now; do not move on with a page that disagrees with itself.
+c. Slots check again. If full: WAIT (Monitor/sleep) until the printed minute. Never quit for the day on "too early".
+d. URL Inspection: read "Last crawl" first, then Request indexing ONCE.
+e. SAME STEP: append the ledger line (time ET to the minute, page, "indexing task", OK or REFUSED, last crawl before) and commit + push. Not in the ledger = not made.
+f. REFUSED while the slots check said a slot was free = a contradiction. Stop requesting. Work it out from the ledger (a request missing from it? times marked ~ approximate?). Write what you found in the ledger note. If it cannot be explained, go to step 5 with "unexplained refusal".
+
+## 2. Hand work
+Pages swap.js cannot do (no pink box or FAQ: wren-mats, i-love-mahj, mahjong-co, the-mahjong-press) and sunday-mahjong (no code) are NOT improvised. They stay on docs/OVERDUE.md for Main.
+
+## 3. After the last page
+- Update HQ (artifact 5f9eff6f-cb0b-483a-a292-78d3967a86ef) doc hq/indexing: prepend today's line to the `quota` text (pages, times, refused), and write the same facts wherever docs/google/INDEXING-HQ.md says (if that file exists, it wins).
+- hq/now brain gets one line: "Code pages: N of M at the standard, K in <month>; requested today: <pages>; next sitting <when>".
+- Close every tab you opened.
+
+## 4. Short day
+If pages on the work list are still waiting when you stop, that is a FAIL: add ONE item to hq/now `vip`: "Indexing ended short: <N> pages waiting because <exact reason>", and one line in docs/audits/system-failures-<date>.md. Never log a short day as normal.
+
+## 5. Cannot run (Chrome, laptop, Search Console account, unexplained refusal)
+Do every step that needs no browser. Put ONE item on hq/now `vip` saying exactly what is blocked, send one push, and stop. Do not ask her to do anything else.
+
+## Never
+Test a discount code. Type a password. Solve a CAPTCHA. Make a second request for a page the same day. Edit a page on docs/OVERDUE.md "hand work". Request indexing from any other task or chat.
