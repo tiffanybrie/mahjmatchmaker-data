@@ -245,3 +245,12 @@ Query "oh my mahjong discount code" (caps and lower case), 6 AI Overview generat
 - LEFT FOR TOMORROW (next 10, same order): averill, mah-jongg-maven (month only), noli-june (month only), royal-mahjong-society, soiree-all-day, the-mahjong-press, yellow-mountain-imports (all swap.js-able; Yellow Mountain/Noli/Soiree/Press/Averill/Royal have page-specific offer wording, see README).
 - NEEDS HER / HAND WORK (swap.js cannot run, old template with no perk-top box and no FAQ block): wren-mats, i-love-mahj, mahjong-co, sunday-mahjong. Standard needs a new pink box + FAQ + FAQ schema built from scratch on each; that is new page structure, so pushed to Tiffany instead of improvised.
 - Tools note: swap.js source is kept in the Squarespace tab's localStorage ('__swapsrc'); `window.__swap=eval(localStorage.getItem('__swapsrc'))` re-arms it after each page load.
+
+
+## Dec 7 2026: OMM page save (Main, Fable, her Chrome)
+- Before: last crawl Dec 3 5:20:46am (URL Inspection read 5:05pm Dec 7). Five on-page spots read Dec 1.
+- 5:10pm: ONE save of the code block built by site/livepatch/omm-page-dec07/build_omm.py on the editor's own text (sha256 matched the backup), then the SEO description. Read back by curl 5:12pm: time tag 2026-12-07, visible FAQ 'verified December 7, 2026', SEO description (all tags) December 7, dateModified 2026-12-07, FAQ data Dec 7; no Dec 1 left; structured data parses (WebPage, Person, Organization, FAQPage). code_page_standard_check: page passes.
+- 5:14pm: ONE indexing request ('Indexing requested'). 5:19pm: sitemap resubmitted ('submitted successfully'). Sitemap lastmod and Google's new crawl: NOT read yet (OVERDUE, read Dec 8).
+- New /faq live 4:47pm (27 questions + FAQPage data, title 'Mahjong Mat, Rack & Discount Code FAQ', description set). Search Console: 'URL is unknown to Google'; indexing request refused 5:16pm, daily quota used. Request Dec 8.
+- Backup: Squarespace page 'OMM backup (do not enable)' (/oh-my-mahjong-discount-code-1, disabled, hidden from search, returns 404) + site/livepatch/omm-backup-dec07/ (editor block, SEO fields, live before/after).
+- Checked live after the save: 90 images, 0 broken; retired-mat larger view opens.
