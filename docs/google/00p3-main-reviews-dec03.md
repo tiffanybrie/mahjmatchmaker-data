@@ -201,3 +201,12 @@ Remaining 25 failing; tomorrow's next 10 start with the GoAffPro and oldest-mont
   - Search Console quota was NOT hit today (4 requests accepted). The run stopped after 2 page edits + 2 catch-up requests because each Squarespace edit + request is slow in the browser; it did NOT stop for quota. 21 pages still fail; tomorrow's run starts with: Averill (hand work, no % offer), then Bespoke, Bam Let's, Bird and Bamboo, Britt Mills, Charleston, Let's Be Besties, Let's Mahj On, Mahj and Vine, Middle and Main, Royal, Soiree, Yellow Mountain, Splash, Noli June, Mah Jongg Maven. Hand work/needs Tiffany unchanged: Wren Mats, Mahjong Co, I Love Mahj (no box), Mahjong Press (no FAQ), Sunday Mahjong (no-code page).
   - Chrome note: the Squarespace admin lives at hexaflexagon-denim-nhf4.squarespace.com/config/pages (www.mahjmatchmaker.com/config/pages redirects there). Search Console: type the page URL in the top inspect box (the /inspect?id= deep link 404s).
   - Daily brain line: Code pages: 27 of 48 at the standard, 31 of 48 in December, 4 requested today.
+
+## Main review 2026-12-06 (her signed-out incognito checks, 9:29-9:42pm ET; cloud checker blocked today)
+Query "oh my mahjong discount code" (caps and lower case), 6 AI Overview generations + 1 organic read. AI Mode not checked.
+- AI Overview named MAHJMATCH in 1 of 6 (9:29pm): 2nd of the 10% codes, "Listed for 10% off on Mahj Matchmaker", link chip to our page dated December 1, 2026. Listed first: LARASMAHJONGEDIT (Facebook video dated Dec 6, 2026). Sources that time: Facebook Mah Jongg That's It, SimplyCodes (Dec 3), TenereTeam (Dec 1), Instagram, Lara's FB.
+- The 5 misses (9:32, 9:35, 9:41, 9:42, 9:42) all led with mockingbirdmagnolia.com (+3 to +6), plus Stylin Brunette, Reddit r/GrandmillennialInspo, the old Facebook thread, OMM Rewards. Codes: MAHJONGMONKEY, TM10, MOCKINGBIRD10, missymahjong, THEMAHJONGGUILD, MAJMOM, MidlandMahj, MAHJCLASS10.
+- MONROE20 (20%) in 6 of 6. MJTI (dead) still in 4. Mahjongwithlo 15% in 1. TEACHMAHJ is SimplyCodes' top pick but was not named by the AI Overview.
+- Regular results: we are about 5th (SimplyCodes, Facebook thread, OMM Rewards, TenereTeam, then us: "6 days ago - The Oh My Mahjong discount code is MAHJMATCH, verified Dec 1, 2026").
+- Money beside it: OMM 9 orders $503.10 Dec 6, 8 orders $292.64 Dec 5.
+- Read: two source sets. The "fresh" set (pages dated this month) includes us; the "review" set led by mockingbirdmagnolia does not. Six checks in 13 minutes from one browser is a small sample.
