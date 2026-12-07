@@ -135,7 +135,7 @@
    "name": "My tile set or mat is not there. Can you add it?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Partner brands' full lines are being added all the time, and new launches go in as they come out. If yours is missing, email us the brand and the name."
+    "text": "Partner brands' full lines are being added all the time, and new launches go in as they come out. If yours is missing, send us the brand and the name through our <a href=\"https://www.mahjmatchmaker.com/contact\">contact form</a>."
    }
   },
   {
@@ -191,7 +191,7 @@
    "name": "Do you sell mahjong sets or mats?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "No. We do not sell or ship anything. Every piece links to the brand that makes it, and you buy from the brand."
+    "text": "No. We do not currently sell or ship anything. Every piece links to the brand that makes it, and you buy from the brand."
    }
   },
   {
@@ -199,7 +199,7 @@
    "name": "Is Mahj Matchmaker free? How do you make money?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "The site, the albums and Find Your Mat-ch are free. We are an affiliate partner of the brands we feature: when you buy through our links or use code MAHJMATCH, the brand pays us a small commission. It costs you nothing extra, and at most partner brands the code saves you money."
+    "text": "The site, the albums and Find Your Mat-ch are free. We are an affiliate partner of some of the brands we feature: when you buy through our links or use code MAHJMATCH, the brand pays us a small commission. It costs you nothing extra, and at all our partner brands the code saves you money, often a 10% discount or higher."
    }
   },
   {
@@ -215,7 +215,7 @@
    "name": "Can I share a photo of my table, or get in touch?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Please do. Send photos through <a href=\"https://www.mahjmatchmaker.com/share-your-table\">Share Your Table</a> and we may feature them, with credit. For anything else, email mahjmatchmaker@gmail.com."
+    "text": "Please do. Send photos through <a href=\"https://www.mahjmatchmaker.com/share-your-table\">Share Your Table</a> and we may feature them, with credit. For anything else, use our <a href=\"https://www.mahjmatchmaker.com/contact\">contact form</a>."
    }
   }
  ]

@@ -50,7 +50,7 @@ G = [
   ('Do I need an account?',
    'No. Sign in with your email only if you want your hearts and match cards saved on every device.'),
   ('My tile set or mat is not there. Can you add it?',
-   'Partner brands\' full lines are being added all the time, and new launches go in as they come out. If yours is missing, email us the brand and the name.'),
+   'Partner brands\' full lines are being added all the time, and new launches go in as they come out. If yours is missing, send us the brand and the name through our ' + L("contact","contact form") + '.'),
  ]),
  ('Match albums and the Mat Gallery', [
   ('What is a match album?',
@@ -68,13 +68,13 @@ G = [
   ('Who is behind Mahj Matchmaker?',
    f'Tiffany, a certified Oh My Mahjong instructor with a design background. Every match album is put together by her. She also designed {L("find-your-match","Find Your Mat-ch")}, an interactive mahjong matching tool, to make her matching process and her mock-ups available to everyone. On her own mahj journey she saw the same two questions fill mahjong Facebook groups every day: what mat goes with these tiles, and what tiles go with this mat? Find Your Mat-ch answers both without sorting through hundreds of comments.'),
   ('Do you sell mahjong sets or mats?',
-   'No. We do not sell or ship anything. Every piece links to the brand that makes it, and you buy from the brand.'),
+   'No. We do not currently sell or ship anything. Every piece links to the brand that makes it, and you buy from the brand.'),
   ('Is Mahj Matchmaker free? How do you make money?',
-   'The site, the albums and Find Your Mat-ch are free. We are an affiliate partner of the brands we feature: when you buy through our links or use code MAHJMATCH, the brand pays us a small commission. It costs you nothing extra, and at most partner brands the code saves you money.'),
+   'The site, the albums and Find Your Mat-ch are free. We are an affiliate partner of some of the brands we feature: when you buy through our links or use code MAHJMATCH, the brand pays us a small commission. It costs you nothing extra, and at all our partner brands the code saves you money, often a 10% discount or higher.'),
   ('How do I find out about new mahjong launches and restocks?',
    f'{L("brand-watch","Brand Watch")} lists what is launching, what is back in stock and which sales are on, across the brands we follow.'),
   ('Can I share a photo of my table, or get in touch?',
-   f'Please do. Send photos through {L("share-your-table","Share Your Table")} and we may feature them, with credit. For anything else, email mahjmatchmaker@gmail.com.'),
+   f'Please do. Send photos through {L("share-your-table","Share Your Table")} and we may feature them, with credit. For anything else, use our {L("contact","contact form")}.'),
  ]),
 ]
 strip = lambda s: re.sub(r'<[^>]+>', '', s)
@@ -99,6 +99,7 @@ changes = [
  ('Your Dec 7 edits', 'Certified Oh My Mahjong instructor restored. "What is Mahj Matchmaker" and "Who is behind it" rewritten with the Facebook-group origin story. Find Your Mat-ch answers now cover color sampling, Tiffany\'s picks, color filters, shopping by direct link, emailing links, saved favorites and the code. Mat sizes are the two common ones (33 and 31.5 inches). Travel sets noted as the exception. Match cards described as digital mock-ups. Mat Gallery described as searchable and filterable, with every match card for a chosen mat. "How are matches chosen?" became "What are Tiffany\'s picks?" so it no longer repeats the matching answer.'),
  ('Internal links', f'{len(links)} pages linked, all checked live: adds the Oh My Mahjong code page and the tile matches page, which the draft never linked.'),
  ('Merged or cut', '"Is it free?" and "How do you make money?" are one question. "Share a photo" and "How do I reach you?" are one. "Requesters are the first to hear" is cut until album emails go out. "Why do I see sold-out mats?" became the retired-mat question. The Dapper question stays out.'),
+ ('Later edits', 'We do not "currently" sell anything. Affiliate partner of "some of" the brands. The code saves money at all partner brands, often 10% or higher. Contact goes to the contact form; the email address is off the page.'),
  ('Wording', 'American spelling (color). No dates anywhere on the page. "Discount code" throughout, never coupon or promo.'),
  ('Schema', f'FAQPage data for all {n} questions, built from the same text as the page so the two can never disagree. Honest note: Google rarely shows FAQ drop-downs for sites like ours now; the data is there so Google and its AI Overview can read each question and answer cleanly.'),
 ]
