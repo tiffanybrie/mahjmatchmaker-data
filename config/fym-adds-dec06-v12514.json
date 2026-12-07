@@ -1,0 +1,209 @@
+{
+ "_about": "FYM 1.25.14 Dec 6 2026 night: 5 partner tile sets from Brand Watch (Miss Classic Jade, Hip Hip Too Savvy for School, Virora Pomelia, Mac + Miller Golden Heirloom, Bespoke x Brooks Brothers Oxford White). Held: Anders Ruff Puppy Love (only listing photo is dogs on a table, tiles not visible), Bespoke Flirty Leopards (a $4,250 table bundle, not a tile set), Charleston Basics/Bougie Bundles (bundles), My Fair 'something new is baking' (teaser). Miss Classic Jade is NOT new: it is the album set 'jade' whose listing moved to a new handle (old /products/miss-classic-mahjong-tile-set now 404); repointed instead of added. Charleston collab mats (Tiffany Burkhart artist series) First Blooms of Spring, The Green In Between, Joy Bomb with her ShopMy pins (15%, made Dec 6 7:10pm); store says unavailable -> sold out until the store reads in stock. Cabana Club tile set link -> ShopMy pin p-116750990 (route shopmy-site, OVERDUE since Nov 10).",
+ "made": "2026-12-06",
+ "resale_checked_in_browser": true,
+ "mats": [
+  {
+   "key": "charlestonmahjongclub.com/collab-mat-first-blooms-of-spring",
+   "name": "First Blooms of Spring",
+   "bn": "Charleston Mahjong Club",
+   "u": "https://go.shopmy.us/p-116750466",
+   "u0": "https://www.charlestonmahjongclub.com/products/collab-mat-first-blooms-of-spring",
+   "dc": "",
+   "pa": false,
+   "img": "assets/albums/catalog-new/charleston-mahjong-club--collab-mat-first-blooms-of-spring.jpg",
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "hol": false,
+   "oos": 1,
+   "pre": 0,
+   "pm": [
+    85.0,
+    85.0,
+    0
+   ],
+   "cls": "A"
+  },
+  {
+   "key": "charlestonmahjongclub.com/collab-mat-the-green-in-between",
+   "name": "The Green In Between",
+   "bn": "Charleston Mahjong Club",
+   "u": "https://go.shopmy.us/p-116750657",
+   "u0": "https://www.charlestonmahjongclub.com/products/collab-mat-the-green-in-between",
+   "dc": "",
+   "pa": false,
+   "img": "assets/albums/catalog-new/charleston-mahjong-club--collab-mat-the-green-in-between.jpg",
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "hol": false,
+   "oos": 1,
+   "pre": 0,
+   "pm": [
+    85.0,
+    85.0,
+    0
+   ],
+   "cls": "A"
+  },
+  {
+   "key": "charlestonmahjongclub.com/collab-mat-joy-bomb",
+   "name": "Joy Bomb",
+   "bn": "Charleston Mahjong Club",
+   "u": "https://go.shopmy.us/p-116750826",
+   "u0": "https://www.charlestonmahjongclub.com/products/collab-mat-joy-bomb",
+   "dc": "",
+   "pa": false,
+   "img": "assets/albums/catalog-new/charleston-mahjong-club--collab-mat-joy-bomb.jpg",
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "hol": false,
+   "oos": 1,
+   "pre": 0,
+   "pm": [
+    85.0,
+    85.0,
+    0
+   ],
+   "cls": "A"
+  }
+ ],
+ "tiles": [
+  {
+   "key": "www.hiphipmahjong.com/too-savvy-for-school-mahjong-tiles",
+   "slug": "too-savvy-for-school",
+   "name": "Too Savvy for School",
+   "bn": "Hip Hip Mahjong",
+   "u": "https://www.hiphipmahjong.com/discount/MAHJMATCH?redirect=%2Fproducts%2Ftoo-savvy-for-school-mahjong-tiles",
+   "u0": "https://www.hiphipmahjong.com/products/too-savvy-for-school-mahjong-tiles",
+   "dc": "https://mahjmatchmaker.com/hip-hip-mahjong-discount-code",
+   "pa": true,
+   "img": "assets/albums/catalog-new/dec06b/too-savvy-for-school-tiles.jpg",
+   "tc": "#1f6358",
+   "group": [
+    "Green"
+   ],
+   "back": {
+    "b": "#a2bf6a",
+    "b_why": "lime-green backs: the scattered face-down tiles in the listing photo"
+   },
+   "pt": [
+    375.0,
+    337.5,
+    1
+   ],
+   "pre": 0,
+   "oos": 0,
+   "hol": false,
+   "tc_why": "the back colour"
+  },
+  {
+   "key": "www.viroramahjong.com/pomelia-mahjong-tiles",
+   "slug": "pomelia",
+   "name": "Pomélia",
+   "bn": "Virora Mahjong",
+   "u": "https://www.viroramahjong.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fpomelia-mahjong-tiles%3Fref%3DMahjmatchmaker",
+   "u0": "https://www.viroramahjong.com/products/pomelia-mahjong-tiles",
+   "dc": "https://mahjmatchmaker.com/virora-mahjong-discount-code",
+   "pa": true,
+   "img": "assets/albums/catalog-new/dec06b/pomelia-tiles.jpg",
+   "tc": "#c2552a",
+   "group": [
+    "Yellow & Orange"
+   ],
+   "back": {
+    "b": "#fa7237",
+    "b_why": "coral-orange back layer on the stacked tiles in the listing photo"
+   },
+   "pt": [
+    229.0,
+    206.1,
+    1
+   ],
+   "pre": 0,
+   "oos": 1,
+   "hol": false,
+   "tc_why": "the back colour"
+  },
+  {
+   "key": "www.macandmillermahjong.com/golden-heirloom-tile-set-full-size",
+   "slug": "golden-heirloom",
+   "name": "Golden Heirloom",
+   "bn": "Mac + Miller Mahjong",
+   "u": "https://www.macandmillermahjong.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fgolden-heirloom-tile-set-full-size",
+   "u0": "https://www.macandmillermahjong.com/products/golden-heirloom-tile-set-full-size",
+   "dc": "https://mahjmatchmaker.com/mac-and-miller-mahjong-discount-code",
+   "pa": true,
+   "img": "assets/albums/catalog-new/dec06b/golden-heirloom-tiles.jpg",
+   "tc": "#a8862f",
+   "group": [
+    "Ivory"
+   ],
+   "back": {
+    "b": "#f3ead9",
+    "b_why": "solid ivory tiles (Heirloom collection, single layer); listing photos show ivory faces, no coloured back"
+   },
+   "pt": [
+    325.0,
+    292.5,
+    1
+   ],
+   "pre": 0,
+   "oos": 1,
+   "hol": false,
+   "tc_why": "the back colour"
+  },
+  {
+   "key": "www.bespokemahjong.com/bespoke-x-brooks-brothers-mahjong-tiles-bright-white",
+   "slug": "bespoke-brooks-brothers-oxford-white",
+   "name": "Brooks Brothers Oxford White",
+   "bn": "Bespoke Mahjong",
+   "u": "https://bespokemahjong.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fbespoke-x-brooks-brothers-mahjong-tiles-bright-white%3Fsca_ref%3D10217561.eoZg0pKJHSf8IQSE",
+   "u0": "https://bespokemahjong.com/products/bespoke-x-brooks-brothers-mahjong-tiles-bright-white",
+   "dc": "https://mahjmatchmaker.com/bespoke-mahjong-discount-code",
+   "pa": true,
+   "img": "assets/albums/catalog-new/dec06b/bespoke-brooks-brothers-oxford-white-tiles.jpg",
+   "tc": "#2c4a7a",
+   "group": [
+    "Ivory"
+   ],
+   "back": {
+    "b": "#f7f3ea",
+    "b_why": "bright-white tiles (Oxford White); the listing photo of the scattered set shows white backs"
+   },
+   "pt": [
+    535.0,
+    481.5,
+    1
+   ],
+   "pre": 0,
+   "oos": 1,
+   "hol": false,
+   "tc_why": "the back colour"
+  }
+ ],
+ "repoint_tiles": [
+  [
+   "missmahjong.com/miss-classic-mahjong-tile-set",
+   "miss-classic-mahjong-tile-set",
+   "miss-classic-mahjong-tile-set-jade"
+  ]
+ ],
+ "tile_links": [
+  [
+   "www.charlestonmahjongclub.com/the-hunt-club-edition™-copy",
+   "https://go.shopmy.us/p-116750990"
+  ]
+ ]
+}
