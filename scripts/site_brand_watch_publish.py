@@ -46,6 +46,16 @@ open(J, 'w').write(json.dumps(j, indent=2) + '\n')
 run('git', 'add', J); run('git', 'commit', '-q', '-m', 'Brand Watch live.json -> ' + sha[:8])
 subprocess.run('git push -q origin HEAD:partner-catalogs-sqsp', shell=True, check=True)   # if this is refused (someone pushed meanwhile), run the script again: never rebase after pinning
 print('PUBLISHED', j['version'], sha[:8], '(live within about 5 minutes)')
+# Dec 7 2026: the Dec 6 + Dec 7 midnight rolls printed PUBLISHED but the page stayed on Dec 5: jsDelivr answered the new block with
+# 403 "Package size exceeded the configured limit of 50 MB" until someone fetched it again. WARM it here: fetch until 200, or say FAIL.
+import time as _t
+for _i in range(15):
+    _r = subprocess.run(['curl', '-s', '-o', '/dev/null', '-w', '%{http_code} %{size_download}', '--max-time', '40', j['block']], capture_output=True, text=True).stdout.split()
+    if _r and _r[0] == '200' and int(float(_r[1])) > 5000: print('WARMED: jsDelivr serves the new block (try %d)' % (_i + 1)); break
+    _t.sleep(10)
+else:
+    print('FAIL: jsDelivr still refuses the new block after 15 tries; the page shows the OLD version. Fetch', j['block'], 'until it answers 200.')
+    open('docs/OVERDUE.md', 'a').write(f"- since {now.strftime('%Y-%m-%d')} | BRAND WATCH NOT LIVE: jsDelivr refused the published block ({j['block']}); fetch it until 200, then delete this line. | any run\n")
 # Dec 5 2026 (Tiffany: "NO BROKEN IMAGES ON OUR SITE"): the pasted fallback (page-block-loader.html) was refreshed by hand and went stale
 # with a dead image path and plain Averill links. It is now rebuilt from the published block on EVERY publish; an attended chat with
 # Chrome pastes it into the /brand-watch code block the same day (line on docs/OVERDUE.md is added here so it cannot be forgotten).
