@@ -29,3 +29,8 @@
 - What: block pinned to a new commit; jsDelivr answered 403 "Package size exceeded 50 MB" for some new-commit asset URLs (one mat image broken live; a HEAD-sha rebuild had all 69 broken).
 - Why it got through: no check of every CDN URL in an album block before paste (gallery got one earlier today, album blocks did not).
 - Fix: block rebuilt on commits jsDelivr serves (97e484c7 + b53c3c56 for the colour card/moodboard); live check 71 URLs, 0 failing, In Full Bloom in OMM section. Mechanical: run `python3 scripts/checks/gallery_block_urls.py <block.html>` style check on album blocks before any paste (OVERDUE line to make it a gate in build_block.py).
+
+## HQ still showed money without "?" (her 8:52pm, second time today)
+- What: the 6:45pm fix put "+ ?" on today/yesterday only. "December to date" (Now + Money tabs), the report total, the chart tooltips/notes and the month view still printed plain dollar totals while Dec 5 and Dec 6 have unknown amounts. The brain card also still said the 6:04pm number.
+- Why: I fixed the spot she pointed at, not every place a total is printed.
+- Fix: HQ v1796608417: one helper (mtdTxt/monthUnk + mUnknown) used for every total on the page: month to date, report KPI, chart day tooltip, finished-days note, month rows. Brain rewritten at 8:55pm with the 8:04pm numbers.
