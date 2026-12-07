@@ -58,3 +58,8 @@
 - Miss: table told her TM10 and MAJMOM both come from the Stylin Brunette page. MAJMOM is Mah Jongg Mommas' code; her page lists only her own.
 - Why it got through: the row was built from a source chip ("Stylin Brunette +5") without opening the page. A "+N" chip names one of several sources.
 - Fix: research-list rule in 00p3: a code -> source row is written only after the source page was opened and the code read on it; otherwise the row says "source not opened".
+
+## Dec 7 12:30am: a caption edit click landed on a hashtag (Instagram, Glow Wild cover)
+- Miss: one of 34 edits ran on fixed screen positions; that post's layout sat a few pixels left, the click hit "#affiliate" and opened another account's post. Nothing was changed there.
+- Why it got through: positions were reused from the first post instead of finding the buttons on each page.
+- Fix: Instagram edits find "More options", "Edit" and "Done" on each page before clicking (done for the last three edits); every run ends with a read-back of all captions through Planoly.
