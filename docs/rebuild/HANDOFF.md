@@ -15,3 +15,10 @@ Owner: the rebuild session. Branch: `rebuild` (never merge before switch-over). 
 - Public repo holds payout data. Sales-check prompt says 2 light runs but cron runs 7.
 - Open question for Tiffany: Beaumont pins say 66 matches, caption and group post say 67.
 - Rules: new files only, no Squarespace/Gmail/dashboard/task-prompt edits, one STATUS line a day, ten-question test before switch-over.
+
+## Dec 7 change: signed-out Google checks move from Duet to Main
+- Main found a way to run the signed-out code checks through the signed-out Claude desktop app. Tiffany is telling Duet to stop the Google AI Overview check (trig_01VGmq3LaQg3tesetwWZCvvb).
+- Duet is NOT deleted. At switch-over, Duet's remaining jobs get decided; the Google AI Overview check is no longer one of them.
+- Dependency to fix (Main's job, a task-prompt edit): Duet's "Google codes watchdog" Part B reads HQ aioCloud/<today> (index, -b1..b4, -q docs) and reports a miss when there are no counted rows. If Main writes results somewhere else or in another shape, that watchdog will report a miss every 3:20pm run. Either Main keeps writing the same aioCloud docs and fields, or the watchdog's Part B is repointed.
+- Keep the rule: a blocked or unread check is "not checked", never a zero.
+- Rebuild ledgers (steps 2-4) should list the Google check owner as Main, not Duet.
