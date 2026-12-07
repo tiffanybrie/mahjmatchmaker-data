@@ -25,6 +25,6 @@ for slug in C['pages']:
     if ld and ld>=d: continue
     w=C.get('waiting_on_her',{}).get(slug)
     tail=(' | WAITING ON HER: '+w+' (ask her, top of the message)') if w else ''
-    if today==d and now.hour<12: print(f'DUE TODAY {slug}: before the 12:07pm noon job (page says {ld}){tail}')
+    if today==d and now.hour<17: print(f'DUE TODAY {slug}: by 5pm ET, in her noon-5pm laptop window (page says {ld}){tail}')
     else: print(f'FAIL {slug}: weekly re-date due {d}, page still says {ld}. Do it today with TODAY\'s date{tail}'); bad+=1
 sys.exit(1 if bad else 0)
