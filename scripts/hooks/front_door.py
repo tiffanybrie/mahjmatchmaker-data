@@ -36,6 +36,11 @@ try:
     if _l: out.append('TEMPORARY DISCOUNT RATES (config/code-truth.json temporary): revert on time:'); out+=['  - '+x for x in _l]
 except Exception: pass
 try:
+    _rw=_sp.run(['python3','scripts/checks/weekly_redate_check.py'],capture_output=True,text=True,timeout=90)
+    _lw=[x for x in _rw.stdout.splitlines() if x.startswith(('FAIL ','DUE TODAY '))]
+    if _lw: out.insert(0,'WEEKLY TOP-10 CODE PAGE RE-DATE (config/weekly-redate.json; hand edit by Main, no script, no date in the block, one save + one request per page):'); out[1:1]=['  - '+x for x in _lw]
+except Exception: pass
+try:
     _r2=_sp.run(['python3','scripts/checks/sitemap_date_check.py','--top'],capture_output=True,text=True,timeout=60)
     _l2=[x for x in _r2.stdout.splitlines() if x.startswith('FAIL ')]
     if _l2: out.append('SITEMAP DATE BEHIND THE PAGE DATE (top code pages): re-save the page in the Squarespace editor or resubmit the sitemap in Search Console, log in 00p:'); out+=['  - '+x for x in _l2]

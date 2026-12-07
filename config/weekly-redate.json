@@ -1,0 +1,8 @@
+{
+ "_rule": "Tiffany Dec 6 2026 10:53pm + 11:55pm (docs/ANSWERS.md). Top-10 brand code pages get ONE hand edit + that day's date in all five spots + ONE indexing request every Monday morning, before the 12:07pm noon job. Hand edit in the Squarespace editor by Main only, never a script. Facts come from Brand Watch; NO date ever goes in the block. Nothing new for a brand that week = ask Tiffany, never skip silently. Pages Google's quota refuses on Monday are done Tuesday with Tuesday's date. scripts/checks/weekly_redate_check.py reads this file; front_door.py shows a FAIL at the top of every message.",
+ "first_due": {"oh-my-mahjong-discount-code": "2026-12-07"},
+ "first_due_default": "2026-12-08",
+ "weekly_from": "2026-12-14",
+ "pages": ["oh-my-mahjong-discount-code", "bam-bird-boutique-discount-code", "miss-mahjong-discount-code", "my-fair-mahjong-discount-code", "anders-ruff-discount-code", "mini-mahjer-discount-code", "peace-love-mahjong-discount-code", "hip-hip-mahjong-discount-code", "mahj-mood-discount-code", "virora-mahjong-discount-code"],
+ "waiting_on_her": {"oh-my-mahjong-discount-code": "her FULL YES on the Dec 7 big save (preview first)"}
+}
