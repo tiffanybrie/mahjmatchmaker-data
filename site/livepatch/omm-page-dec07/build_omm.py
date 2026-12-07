@@ -33,7 +33,7 @@ swap('opens with my colour card', 'opens with my color card')
 swap('mats and racks by colour', 'mats and racks by color')
 swap('41 albums and 1,076 mat matches so far', '40+ albums and 1,500+ mat matches so far')
 swap('.mmbg .tiles small a{color:var(--rose);font-weight:600}',
-     '.mmbg .tiles small a{color:var(--rose);font-weight:600}\n.mmbg .tiles.mats img{aspect-ratio:1/1}\n.mmbg .lead{font-size:1.05em;margin:18px 0 0}\n.mmbg .newlist{margin:0;padding-left:1.2em}.mmbg .newlist li{margin:0 0 6px}')
+     '.mmbg .tiles small a{color:var(--rose);font-weight:600}\n.mmbg .tiles.mats img{aspect-ratio:1/1}\n.mmbg .lead{font-size:1.05em;margin:18px 0 0}\n.mmbg .newlist{margin:0;padding-left:1.2em}.mmbg .newlist li{margin:0 0 6px}\n.mmbg .tiles.swipe{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch;padding:2px 2px 12px;margin:0 0 6px}.mmbg .tiles.swipe>div{flex:0 0 42%;max-width:210px;scroll-snap-align:start}\n.mmbg h4{font-size:1.08em;margin:24px 0 8px}')
 
 # ---- 3. new pieces ----
 AUTH = ('<p class="lead">I&rsquo;ve matched every Oh My Mahjong tile set ever made, current and retired: <a href="#albums">40+ match albums</a> and 1,500+ mat matches. '
@@ -53,13 +53,12 @@ CUR = [('Jade','jade','jade-mat-in-tube',G1),('Heron','heron','heron-mat-in-tube
        ('Larkspur','larkspur','larkspur-mat-in-tube',G1),('Vivienne','vivienne','vivienne-mat-in-tube',G1),('Lotus Cove','lotus-cove','lotus-cove-mat-in-tube',G2)]
 RET = [('Dapper','dapper-2'),('Cognac Vegan Leather','cognac'),('Goldie','goldie-retired'),('Darjeeling','darjeeling'),('Spring Fling','spring-fling-retired'),
        ('Capri','capri-retired'),('Camellia','camellia-retired'),('Enchanted','enchanted-retired'),('Mirage','mirage-retired')]
-MATS = ('<section id="favorite-mats"><h2>My favorite Oh My Mahjong mats</h2>\n'
+MATS = ('<h4 id="favorite-mats">My favorite current Oh My Mahjong mats</h4>\n'
         '<p>As for mats, don&rsquo;t ask. It&rsquo;s like picking a favorite child. OK, you asked, so I&rsquo;ll try, but know that my love of OMM mats runs deep, and new favorites make their way into my life <s>sometimes</s> often.</p>\n'
-        '<div class="tiles mats">\n' + '\n'.join(mat(n, f'{g}{f}.webp', GO + h) for n, f, h, g in CUR) + '\n</div>\n'
-        '<h3 style="margin:26px 0 8px">Retired favorites</h3>\n'
+        '<div class="tiles mats swipe">\n' + '\n'.join(mat(n, f'{g}{f}.webp', GO + h) for n, f, h, g in CUR) + '\n</div>\n'
+        '<h4>My favorite retired Oh My Mahjong mats</h4>\n'
         '<p>I&rsquo;ve been an Oh My Mahjong fan for a while, and I have many retired favorites as well, including Dapper, Cognac, Goldie, Darjeeling, Spring Fling, Capri, Camellia, Enchanted and Mirage.</p>\n'
-        '<div class="tiles mats">\n' + '\n'.join(mat(n, f'{G1}{f}.webp', '/mahjong-mats', ext=False) for n, f in RET) + '\n</div>\n'
-        '</section>')
+        '<div class="tiles mats swipe">\n' + '\n'.join(mat(n, f'{G1}{f}.webp', '/mahjong-mats', ext=False) for n, f in RET) + '\n</div>\n')
 RETIRED = ('<section id="retired-mats"><h2>Have a retired Oh My Mahjong mat?</h2>'
            '<p>Every Oh My Mahjong mat ever made, retired ones included, has a home on Mahj Matchmaker:</p>'
            '<ul>'
@@ -78,6 +77,10 @@ FAQ_NEW = [
   'Yes. MAHJMATCH works on your first Oh My Mahjong order and on every order after it. It is not a first-order-only code.'),
  ('Can I use MAHJMATCH with Oh My Rewards points?',
   'Yes. MAHJMATCH stacks with Oh My Rewards points, so you can use the code and your points on the same order.'),
+]
+FAQ_END = [
+ ('Is Mahjong Co. still open?',
+  'No. Mahjong Co., Oh My Mahjong&rsquo;s former budget sister brand, has closed and no longer sells tile sets. You may still see older blog posts recommending it as a cheaper starter alternative. If you want a cheaper set with a similar Oh My Mahjong look, my recommendation is <a href="/virora-mahjong-discount-code">Virora Mahjong</a>. You can read more about Virora, and find my Virora discount code, on that page.'),
 ]
 
 # ---- 4. take the page apart by section and put it back in the approved order ----
@@ -99,20 +102,36 @@ assert top.rstrip().endswith('Visit Oh My Mahjong</a></div>'), top[-120:]
 faq = S['Questions about Oh My Mahjong']
 first_q_end = faq.index('</details>') + len('</details>')
 faq = faq[:first_q_end] + '\n' + '\n'.join(f'\n<details><summary>{q}</summary>\n<p>{a}</p>\n</details>' for q, a in FAQ_NEW) + faq[first_q_end:]
-new_body = top.rstrip() + '\n' + AUTH + '\n' + '\n\n'.join([NEW, S[names[0]], S[names[4]], S[names[1]], MATS, S[names[3]], RETIRED, S[names[5]], S[names[6]], faq, S[names[8]]]) + tail
+last_q_end = faq.rindex('</details>') + len('</details>')
+faq = faq[:last_q_end] + ''.join(f'\n\n<details><summary>{q}</summary>\n<p>{a}</p>\n</details>' for q, a in FAQ_END) + faq[last_q_end:]
+# review: Mahjong Co. note leaves (now an FAQ); favorite tiles and mats move inside as swipe rows
+rev = S[names[4]]
+mc = re.search(r'<li><strong>A note on Mahjong Co\.:</strong>.*?</li>\n?', rev, re.S); assert mc and 'Virora' in mc.group(0)
+rev = rev[:mc.start()] + rev[mc.end():]; assert 'Mahjong Co.' not in rev
+t = S[names[1]]
+t_intro = re.search(r'<p>It&rsquo;s hard for me.*?</p>', t, re.S).group(0)
+t_out = re.search(r'<p>I also love Willow.*?</p>', t, re.S).group(0)
+cards = re.findall(r'<div><a href=.*?</small></div>', t); assert len(cards) == 8
+pearl = [c for c in cards if '<span>Pearlescent</span>' in c]; cur_t = [c for c in cards if c not in pearl]; assert len(pearl) == 1
+TILES = ('<h4 id="favorite-tiles">My favorite current Oh My Mahjong tiles</h4>\n' + t_intro + '\n<div class="tiles swipe">\n' + '\n'.join(cur_t) + '\n</div>\n' + t_out + '\n'
+         '<h4>My favorite retired Oh My Mahjong tiles</h4>\n<div class="tiles swipe">\n' + '\n'.join(pearl) + '\n</div>\n')
+for mark, frag in (('<h3>2. Oh My Mahjong mats</h3>', TILES), ('<h3>3. Oh My Mahjong racks</h3>', MATS)):
+    assert rev.count(mark) == 1; rev = rev.replace(mark, frag + '\n' + mark)
+new_body = top.rstrip() + '\n' + AUTH + '\n' + '\n\n'.join([NEW, S[names[0]], rev, S[names[3]], RETIRED, S[names[5]], S[names[6]], faq, S[names[8]]]) + tail
 s = head + new_body
 m = re.search(r'<script type="application/ld\+json">(.*?)</script>', s, re.S); data = json.loads(m.group(1))
 fq = [g for g in data['@graph'] if g['@type'] == 'FAQPage'][0]['mainEntity']
-plain = lambda t: html.unescape(re.sub(r'<[^>]+>', '', t)).replace('’', "'")
-fq[1:1] = [{"@type": "Question", "name": plain(q), "acceptedAnswer": {"@type": "Answer", "text": plain(a)}} for q, a in FAQ_NEW]
+plain = lambda t: html.unescape(re.sub(r'<[^>]+>', '', t)).replace('\u2019', "'")
+mk = lambda q, a: {"@type": "Question", "name": plain(q), "acceptedAnswer": {"@type": "Answer", "text": plain(a)}}
+fq[1:1] = [mk(q, a) for q, a in FAQ_NEW]; fq.extend(mk(q, a) for q, a in FAQ_END)
 s = s[:m.start(1)] + json.dumps(data, ensure_ascii=False, separators=(',', ':')) + s[m.end(1):]
 
 # ---- 5. checks ----
 vis = re.findall(r'<summary>(.*?)</summary>', s); hid = [x['name'] for x in fq]
-assert [plain(v) for v in vis] == hid and len(hid) == 11, (len(vis), len(hid))
+assert [plain(v) for v in vis] == hid and len(hid) == 12, (len(vis), len(hid))
 assert s.count(LONG) == 1 and s.count(SHORT) == 2 and s.count(f'"{day}"') == 2 and old_long not in s and old_short not in s and old_iso not in s
 assert 'TEACHMAHJ' not in s and 'colour' not in s and s.count('<h1>') == 1
-assert s.count('<section') == s.count('</section>') == 11
+assert s.count('<section') == s.count('</section>') == 9
 for w in ('2026',):  # the only year mentions allowed are the dated spots
     assert s.count(w) == 5, s.count(w)
 open(out, 'w', encoding='utf-8').write(s)
