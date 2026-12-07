@@ -72,3 +72,4 @@
 
 ## Britt Mills $0 commission closed as known (Tiffany Dec 7 3:47am)
 Miss: Dec 6 doc closed (missing []) with Britt Mills #16326 at commission 0. Why it passed: the close-out treats any number as known; a Marketplace "$0 pending" is a not-yet-calculated amount, not a real zero (same "never a zero for unknown" rule). Fix now: doc reopened, amount "?" in missing[]. Mechanical fix due: money_check_gate.py must FAIL a closed day where any Marketplace row has commission 0 and sale > 0 (add with the other Dec 7 money gate work).
+Correction 3:49am: the Britt Mills $0 WAS real (0% "Special product", her screenshot), so the 3:47am reopen was wrong. Real gap: the day carried no reason for the $0, so it looked like a miss. Fix: any $0-commission row gets its reason in the note (rate applied) at the time it is logged. Gate idea changed from "fail on $0" to "warn on a $0 with no reason in the note".
