@@ -44,6 +44,12 @@ BAGS = [('Cognac','cognac'),('Olive','olive'),('Mint','mint'),('Coral','coral'),
 BAGROW = ('<h4 id="favorite-bags">My favorite Oh My Mahjong tile bags</h4>\n<div class="tiles mats swipe bags">\n' + '\n'.join(
     f'<div><a href="https://ohmymahjong.com/discount/MAHJMATCH?redirect=%2Fproducts%2F{h}-tile-storage-bag" target="_blank" rel="sponsored noopener"><img src="{SB}omm-{h}-tile-bag.webp" alt="Oh My Mahjong {n} zippered tile storage bag" loading="lazy" width="640" height="640"><span>{n}</span></a></div>'
     for n, h in BAGS) + '\n</div>\n')
+MB = [('Oh My Mahjong Mat Storage Bag','https://ohmymahjong.com/discount/MAHJMATCH?redirect=%2Fcollections%2Fmat-storage-bags','https://cdn.shopify.com/s/files/1/0680/9639/3500/files/taupe-mat-storage-bag-7520609.jpg?width=700','Oh My Mahjong long mat storage bag holding rolled mahjong mats'),
+      ('Tigre de Tart&aacute;n Field Bag','https://tigredetartan.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fquick-ship-the-mahjong-field-bag%3Fsca_ref%3D11798386.tvil8GTGTp6s2','https://cdn.shopify.com/s/files/1/0567/2566/7876/files/IMG_4670.heic?width=700','Tigre de Tart&aacute;n Field Bag for mahjong mats'),
+      ('Bam Bird Boutique Classic Tote','https://www.bambirdboutique.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fclassic-tote%3Fsca_ref%3D10069575.cf1ZUJEgbaOpCDgy','https://cdn.shopify.com/s/files/1/0783/7237/2789/files/BamBird-_Travel-1.jpg?width=700','Bam Bird Boutique Classic Tote mahjong bag with silk twilly scarf')]
+MBROW = ('<h4 id="mat-bags">The mat bags I mention</h4>\n<div class="tiles mats swipe">\n' + '\n'.join(
+    f'<div><a href="{h}" target="_blank" rel="sponsored noopener"><img src="{i}" alt="{alt}" loading="lazy"{' style="object-position:50% 78%"' if 'Bam Bird' in n else ''}><span>{n}</span></a></div>' for n, h, i, alt in MB) + '\n</div>\n')
+swap('re a practical choice.</li>\n</ul>\n<p>If you&rsquo;re a casual player', 're a practical choice.</li>\n</ul>\n' + MBROW + '<p>If you&rsquo;re a casual player')
 swap('and I own all of them.</p>', 'and I own all of them.</p>\n' + BAGROW)
 swap('mats and racks by colour', 'mats and racks by color')
 swap('41 albums and 1,076 mat matches so far', '40+ albums and 1,500+ mat matches so far')
