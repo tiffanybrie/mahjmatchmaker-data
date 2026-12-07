@@ -3,3 +3,4 @@
 # scripts/checks/next_job.py reads this file. Every wake and every turn starts with it. (Dec 5 2026: Beaumont's kit fell off the wake chain after 3 wakes.)
 
 - asked 2026-12-05 23:33 | 12 Tile Sets of Christmas Day 9 (Wed Dec 9) has no album now that Merry Merry is cancelled and Confetti is not Christmas | BLOCKED: which Christmas tile set she wants for Day 9 (asked in chat Dec 5 11:40pm)
+- asked 2026-11-23 14:53 (again 2026-12-06 22:09) | OMM code page mat section made current: "My current favorite Oh My Mahjong mats" = Jade, Heron, Starling ("Starling Mat"), Larkspur, Vivienne, Lotus Cove; "Retired favorites" from Dapper, Cognac, Goldie, Darjeeling + Spring Fling, Mirage, Enchanted | build the section, show her a picture tonight; goes live in the ONE Monday Dec 7 morning save with the 20% FAQ + Dec 7 date + one indexing request (her yes to FAQ wording + Monday morning given 10:09pm; full yes on the whole save still needed)
