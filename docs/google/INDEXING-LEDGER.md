@@ -1,0 +1,48 @@
+# Indexing ledger: every "Request indexing" click, accepted or refused
+Owner: Main (Fable). Rule: CLAUDE.md "INDEXING REQUESTS: ONE OWNER". Limit: about 11 accepted in any rolling 24 hours.
+One line per request, written in the same step as the click. Times are ET. Result is OK or REFUSED.
+Lines marked `~` have an approximate time (rebuilt Dec 7 from docs/google/00p3; the run's start/end is known, not each click).
+Not yet compiled: Nov 24 to Dec 2. Dec 3 lines marked UNCONFIRMED were logged as planned, each confirmation not re-read.
+
+| when (ET) | page | who | result | note |
+|---|---|---|---|---|
+| 2026-12-03 05:17 | /oh-my-mahjong-discount-code | Main | OK | crawled 05:20 |
+| 2026-12-03 06:05~ | /tigre-de-tartan-discount-code | Main | OK | |
+| 2026-12-03 07:05~ | /spools-discount-code | Main | OK | |
+| 2026-12-03 11:00~ | /lemondrop-mahjong-discount-code | Main | OK | UNCONFIRMED |
+| 2026-12-03 11:00~ | /bird-bam-tiles-discount-code | Main | OK | UNCONFIRMED |
+| 2026-12-03 11:00~ | /brewtifully-discount-code | Main | OK | UNCONFIRMED |
+| 2026-12-03 11:20~ | /my-fair-mahjong-discount-code | Main | OK | UNCONFIRMED |
+| 2026-12-03 11:20~ | /peace-love-mahjong-discount-code | Main | OK | UNCONFIRMED |
+| 2026-12-03 11:30~ | /anders-ruff-discount-code | Main | OK | UNCONFIRMED |
+| 2026-12-03 11:30~ | /hip-hip-mahjong-discount-code | Main | OK | UNCONFIRMED |
+| 2026-12-03 11:50~ | /beaumont-mahjong-tile-matches | Main | OK | new page; log: "that makes 11" |
+| 2026-12-04 12:15~ | /mahjilune-discount-code | daily task | OK | |
+| 2026-12-04 12:25~ | /mahjong-register-discount-code | daily task | OK | |
+| 2026-12-04 12:35~ | /virora-mahjong-discount-code | daily task | OK | |
+| 2026-12-04 12:45~ | /amanda-toppe-discount-code | daily task | OK | |
+| 2026-12-04 12:55~ | /yolo-mahjong-discount-code | daily task | OK | |
+| 2026-12-04 13:05~ | /mahjong-by-si-discount-code | daily task | OK | |
+| 2026-12-04 13:15~ | /amahj-discount-code | daily task | OK | |
+| 2026-12-04 13:25~ | /mahj-pit-discount-code | daily task | OK | |
+| 2026-12-04 13:32~ | /mahjong-studios-discount-code | daily task | OK | |
+| 2026-12-04 13:40~ | /mahj-squad-discount-code | daily task | OK | |
+| 2026-12-04 13:50~ | /sweet-jojo-mahjong-discount-code | Main | OK | new page |
+| 2026-12-05 11:44 | /mac-and-miller-mahjong-discount-code | Main | REFUSED | too early: Dec 4 requests still inside 24h |
+| 2026-12-05 12:10~ | /mahj-mood-discount-code | daily task | REFUSED | too early; run then quit for the day |
+| 2026-12-06 15:10~ | /bam-bird-boutique-discount-code | daily task | OK | time of day not in log |
+| 2026-12-06 15:15~ | /mini-mahjer-discount-code | daily task | OK | |
+| 2026-12-06 15:20~ | /mahj-mood-discount-code | daily task | OK | owed from Dec 5 |
+| 2026-12-06 15:25~ | /mac-and-miller-mahjong-discount-code | daily task | OK | owed from Dec 5 |
+| 2026-12-07 15:10~ | /bam-lets-mahjong-discount-code | daily task | OK | run 15:07-15:38 |
+| 2026-12-07 15:13~ | /bespoke-mahjong-discount-code | daily task | OK | |
+| 2026-12-07 15:16~ | /charleston-mahjong-club-discount-code | daily task | OK | |
+| 2026-12-07 15:19~ | /bird-and-bamboo-discount-code | daily task | OK | |
+| 2026-12-07 15:22~ | /britt-mills-discount-code | daily task | OK | |
+| 2026-12-07 15:25~ | /lets-mahj-on-discount-code | daily task | OK | |
+| 2026-12-07 15:28~ | /mahj-and-vine-discount-code | daily task | OK | |
+| 2026-12-07 15:31~ | /middle-and-main-mahjong-discount-code | daily task | OK | |
+| 2026-12-07 15:34~ | /splash-of-color-discount-code | daily task | OK | |
+| 2026-12-07 15:38~ | /lets-be-besties-discount-code | daily task | OK | |
+| 2026-12-07 17:14 | /oh-my-mahjong-discount-code | Main | OK | after 17:10 save |
+| 2026-12-07 17:16 | /faq | Main | REFUSED | too early: 11 inside 24h |

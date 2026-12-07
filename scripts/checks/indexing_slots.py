@@ -1,0 +1,24 @@
+#!/usr/bin/env python3
+"""How many indexing requests are inside the rolling 24 hours, and when the next slot frees.
+Reads docs/google/INDEXING-LEDGER.md. Usage: indexing_slots.py [--at 'YYYY-MM-DD HH:MM'] (ET)."""
+import re, sys, datetime as dt, zoneinfo, pathlib
+LIMIT = 11
+ET = zoneinfo.ZoneInfo("America/New_York")
+now = dt.datetime.now(ET).replace(tzinfo=None)
+if "--at" in sys.argv:
+    now = dt.datetime.strptime(sys.argv[sys.argv.index("--at") + 1], "%Y-%m-%d %H:%M")
+rows = []
+for line in pathlib.Path(__file__).resolve().parents[2].joinpath("docs/google/INDEXING-LEDGER.md").read_text().splitlines():
+    m = re.match(r"\|\s*(\d{4}-\d\d-\d\d \d\d:\d\d)(~?)\s*\|\s*(\S+)\s*\|\s*([^|]+)\|\s*(OK|REFUSED)\s*\|", line)
+    if m:
+        rows.append((dt.datetime.strptime(m[1], "%Y-%m-%d %H:%M"), m[3], m[4].strip(), m[5], bool(m[2])))
+live = sorted(r for r in rows if r[3] == "OK" and now - dt.timedelta(hours=24) < r[0] <= now)
+free = LIMIT - len(live)
+print(f"Indexing slots at {now:%a %b %-d %-I:%M%p} ET: {len(live)} of {LIMIT} in use, {max(free,0)} free.")
+for i, r in enumerate(live):
+    t = r[0] + dt.timedelta(hours=24, minutes=5 if r[4] else 1)
+    print(f"  frees {t:%a %-I:%M%p}{' (approx)' if r[4] else ''}: {r[1]} ({r[2]})")
+if free <= 0:
+    t = live[0][0] + dt.timedelta(hours=24, minutes=5 if live[0][4] else 1)
+    print(f"DO NOT REQUEST. Next slot: {t:%a %b %-d %-I:%M%p} ET.")
+    sys.exit(1)
