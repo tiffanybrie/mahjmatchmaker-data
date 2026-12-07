@@ -409,6 +409,30 @@
   {
    "partner": true,
    "urgency": "NOW",
+   "found": "2026-12-07T18:24",
+   "date": "2026-12-07",
+   "day": "Mon 12/7",
+   "time": "LIVE now",
+   "brand": "Amahj",
+   "what": "New tile sets on their site: Amahj Garden Travel Bundle, Amahj Original Travel Bundle, Amahj Garden Bundle, Amahj Original Bundle.",
+   "tag": "tiles",
+   "new": true,
+   "buy": "https://amahjline.com/products/amahj-garden-travel-bundle",
+   "url": "https://amahjline.com/products/amahj-garden-travel-bundle",
+   "img": "https://cdn.shopify.com/s/files/1/0675/3805/9486/files/TRAVEL_SET_-_1.png?v=1796674008",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "brand_watch_autoadd (store read, no judgement step)",
+   "handles": [
+    "amahj-garden-travel-bundle",
+    "amahj-original-travel-bundle",
+    "amahj-garden-bundle",
+    "amahj-original-bundle"
+   ]
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
    "found": "2026-12-07T13:40",
    "date": "2026-12-07",
    "day": "Mon 12/7",
@@ -422,23 +446,6 @@
    "source": "IG post Mon 12/7",
    "source_kind": "social",
    "source_link": "https://www.instagram.com/p/DgbCPtfzAfr/"
-  },
-  {
-   "partner": true,
-   "urgency": "NOW",
-   "found": "2026-12-07T13:40",
-   "date": "2026-12-07",
-   "day": "Mon 12/7",
-   "time": "Live now",
-   "brand": "The Mahjong House",
-   "what": "New Western Collection is out now on their site.",
-   "tag": "mat",
-   "new": true,
-   "buy": "https://themahjonghouse.com",
-   "url": "https://themahjonghouse.com",
-   "source": "IG post Mon 12/7",
-   "source_kind": "social",
-   "source_link": "https://www.instagram.com/p/Dgpxhe3xTlN/"
   },
   {
    "partner": true,
@@ -1952,7 +1959,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-07T13:40",
+ "updated": "2026-12-07T18:24",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
@@ -2324,9 +2331,9 @@
   "Bougie Mahjong",
   "Piper Chase Studios"
  ],
- "updatedAt": "2026-12-07T18:29:42+00:00",
+ "updatedAt": "2026-12-07T23:27:12+00:00",
  "sources": {
-  "store_run": "2026-12-07T18:24:13+00:00",
+  "store_run": "2026-12-07T23:24:19+00:00",
   "ig_run": "2026-12-07T18:29:41.712374+00:00"
  }
 }
