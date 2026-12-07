@@ -341,6 +341,24 @@
   {
    "partner": true,
    "urgency": "LATER",
+   "found": "2026-12-07T12:52",
+   "date": "",
+   "day": "",
+   "time": "No date yet",
+   "brand": "Mahj Mood",
+   "new": true,
+   "tag": "tiles",
+   "what": "Valentine's tiles are being engraved. No name or date yet.",
+   "buy": "https://mahjmood.com",
+   "url": "https://mahjmood.com",
+   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/mahj-mood-valentines-tiles-dec7/mahj-mood-valentines-tiles-engraving-ig-story-dec7.jpg",
+   "source": "IG story Mon 12/7",
+   "source_kind": "social",
+   "source_link": "https://www.instagram.com/stories/mahj_mood/"
+  },
+  {
+   "partner": true,
+   "urgency": "LATER",
    "found": "2026-12-05T20:50",
    "day": "",
    "date": "",
@@ -409,28 +427,6 @@
   },
   {
    "partner": true,
-   "urgency": "SOON",
-   "found": "2026-12-04T09:40",
-   "date": "2026-12-07",
-   "day": "Mon 12/7",
-   "time": "9am CT",
-   "brand": "Bespoke Mahjong",
-   "what": "Brooks Brothers x Bespoke Mahjong drops Monday Dec 7 at 9 AM CT. Oxford White tiles and an Oxford White travel tiles kit are already listed on their site but can't be ordered yet.",
-   "tag": "tiles",
-   "new": true,
-   "buy": "https://www.bespokemahjong.com/products/bespoke-x-gray-malin-travel-tiles-kit-getaway-dogs-copy",
-   "url": "https://www.bespokemahjong.com/products/bespoke-x-gray-malin-travel-tiles-kit-getaway-dogs-copy",
-   "img": "https://cdn.shopify.com/s/files/1/0837/2142/1083/files/Untitled_design_-_1.jpg?v=1793292218",
-   "source": "IG reel Fri 12/4 10:09am ET + store read",
-   "source_kind": "social",
-   "handles": [
-    "bespoke-x-gray-malin-travel-tiles-kit-getaway-dogs-copy",
-    "bespoke-x-brooks-brothers-mahjong-tiles-bright-white"
-   ],
-   "source_link": "https://www.instagram.com/reel/Dgh4j0dxliI/"
-  },
-  {
-   "partner": true,
    "urgency": "NOW",
    "found": "2026-12-06T13:45",
    "date": "2026-12-08",
@@ -489,25 +485,30 @@
   {
    "partner": true,
    "urgency": "LATER",
-   "found": "2026-11-24T18:35",
+   "found": "2026-12-07T12:52",
    "date": "2026-12-08",
    "day": "Tue 12/8",
-   "source": "brand email + IG post Tue 11/24",
-   "source_kind": "email",
+   "source": "IG story Mon 12/7",
+   "source_kind": "social",
    "brand": "My Fair Mahjong",
-   "what": "My Fair Mahjong has a collaboration coming. Partnership announcement Mon 12/7; product reveal and preorder Tue 12/8.",
+   "what": "My Fair Mahjong x Panera Bread: the collaboration was announced Mon 12/7. Product reveal and preorder Tue 12/8.",
    "tag": "teaser",
    "new": true,
    "hidden": false,
    "url": "https://www.instagram.com/p/DgIP_GdBDG7/",
-   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/my-fair-something-new-baking-nov24/my-fair-something-new-baking-ig-story-nov24.jpg",
-   "action": "Brand email Tue 11/24 3:50pm ET said announcement 12/7, reveal + preorder 12/8; first IG teaser DgIP_GdBDG7.",
+   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/my-fair-panera-bread-dec7/my-fair-x-panera-bread-ig-story-dec7.jpg",
+   "action": "IG story Mon 12/7 ~11:45am ET names the collab partner: Panera Bread. Reveal + preorder still Tue 12/8.",
    "history": [
+    {
+     "found": "2026-11-24T18:35",
+     "what": "My Fair Mahjong has a collaboration coming. Partnership announcement Mon 12/7; product reveal and preorder Tue 12/8."
+    },
     {
      "found": "2026-11-24T12:45",
      "what": "My Fair Mahjong is teasing something new. No name or date yet."
     }
-   ]
+   ],
+   "source_link": "https://www.instagram.com/stories/myfairmahjong/"
   },
   {
    "date": "",
@@ -915,6 +916,34 @@
   }
  ],
  "just_dropped": [
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-07T12:52",
+   "date": "2026-12-07",
+   "day": "Mon 12/7",
+   "time": "Out now",
+   "brand": "Bespoke Mahjong",
+   "what": "Brooks Brothers x Bespoke Mahjong is out now (since Mon 12/7, 9am CT). Oxford White tiles and an Oxford White travel tiles kit.",
+   "tag": "tiles",
+   "new": true,
+   "buy": "https://www.bespokemahjong.com/products/bespoke-x-gray-malin-travel-tiles-kit-getaway-dogs-copy",
+   "url": "https://www.bespokemahjong.com/products/bespoke-x-gray-malin-travel-tiles-kit-getaway-dogs-copy",
+   "img": "https://cdn.shopify.com/s/files/1/0837/2142/1083/files/Untitled_design_-_1.jpg?v=1793292218",
+   "source": "IG story Mon 12/7 (Shop Now sticker)",
+   "source_kind": "social",
+   "handles": [
+    "bespoke-x-gray-malin-travel-tiles-kit-getaway-dogs-copy",
+    "bespoke-x-brooks-brothers-mahjong-tiles-bright-white"
+   ],
+   "source_link": "https://www.instagram.com/reel/Dgh4j0dxliI/",
+   "history": [
+    {
+     "found": "2026-12-04T09:40",
+     "what": "Brooks Brothers x Bespoke Mahjong drops Monday Dec 7 at 9 AM CT. Oxford White tiles and an Oxford White travel tiles kit are already listed on their site but can't be ordered yet."
+    }
+   ]
+  },
   {
    "partner": true,
    "urgency": "NOW",
@@ -5499,6 +5528,34 @@
    "hidden": true,
    "approved": null,
    "tag": "sale"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-07T12:52",
+   "date": "2026-12-07",
+   "day": "Mon 12/7",
+   "brand": "Peace Love Mahjong",
+   "what": "Day 5 of 12 Days of Merry Mahj: 25% off Patterns & Icons mats with code MATS25.",
+   "source": "IG story Mon 12/7",
+   "source_kind": "social",
+   "hidden": true,
+   "approved": null,
+   "tag": "sale"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-07T12:52",
+   "date": "2026-12-07",
+   "day": "Mon 12/7",
+   "brand": "Charleston Mahjong Club",
+   "what": "Day 4 of 12 Days of Mahj-mas: 15% off tablecloths.",
+   "source": "IG story Mon 12/7",
+   "source_kind": "social",
+   "hidden": true,
+   "approved": null,
+   "tag": "sale"
   }
  ],
  "nonpartners": [
@@ -5600,7 +5657,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-07T09:45",
+ "updated": "2026-12-07T12:52",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
