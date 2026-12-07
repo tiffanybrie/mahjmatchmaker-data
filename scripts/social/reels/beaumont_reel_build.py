@@ -30,6 +30,12 @@ im = screen('cta.png', 'lily.png', 546); d = ImageDraw.Draw(im); d.rectangle((0,
 s = 60
 while ImageDraw.Draw(im).textlength('Match Deco Indigo up in', font=cap(s + 1)) <= 901: s += 1
 bb = cap(s).getbbox('Match'); ctr(d, 'Match Beaumont up in', cap(s), 200 - bb[1]); F['01-cta'] = im
+# Dec 6 7:02pm (Tiffany: 'Your is constantly not aligned'): the Deco frame's own 'Find Your Mat-ch' line had 'Your' 15px below the
+# baseline. Redraw the line with one shared baseline (scripts/social/fym_headline.py) and refuse the frame if it is still off.
+sys.path.insert(0, R + 'scripts/social'); import fym_headline as FH
+d.rectangle((0, 262, 1080, 352), fill=im.getpixel((20, 300))); FH.draw_fym(d, 540, 334, s, NAVY)
+ok_, bots_ = FH.check_baseline(im, (100, 262, 980, 352), NAVY); assert ok_, ('Find Your Mat-ch baseline off', bots_)
+F['01-cta'] = im
 HOOK = ['lily', 'heron-landing', 'hawthorne', 'cherry-blossom-jade', 'palomino', 'peacock-garden', 'garden-party-meadow', 'sapphire-blue-garden', 'bamboo-lotus']
 for i, m in enumerate(HOOK): F[f'{i + 2:02d}-hook-{m}'] = screen('hook-hawthorne.png', m + '.png', 390)
 n = 11

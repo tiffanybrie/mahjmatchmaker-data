@@ -8,7 +8,7 @@ STORY=1 (Tiffany, Oct 21 1:47pm): the same 7 slides as 1080x1920 story frames ->
   The card + X/heart row is rendered natively (never a cropped feed slide, so the buttons are always whole), scaled as big as
   the story safe band allows (top 250 / bottom 340 clear) and centered in it. No empty sticker band: stickers go over the
   cream margin. Slide 7 (plain graphic) is rendered at 2x and fitted by story_frames.fit()."""
-import sys, os, asyncio, shutil, html
+import sys, os, asyncio, shutil, html, subprocess
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from playwright.async_api import async_playwright
 from PIL import Image
@@ -45,6 +45,11 @@ labs = ''.join(f'{ab(M(798, 0)[0] + 12, M(0, y)[1] - 17, "display:flex;align-ite
                for y, t, c in ((390, 'Papaya', cpap), (490, 'Lavender layer', clav), (590, 'Light lime layer', clime)))
 capy = M(0, 760)[1]
 LY = P.get('layers') or {}
+# Dec 6 7:02pm (Tiffany: the layer shot is ALWAYS cut out from its white background for OMM sets): use the -cutout.png; make it if missing
+if LY.get('img') and not LY['img'].endswith('-cutout.png'):
+    _cut = LY['img'].rsplit('.', 1)[0] + '-cutout.png'
+    if not os.path.exists(R + _cut): subprocess.check_call([sys.executable, R + 'scripts/colorwheel/layers_cutout.py', R + LY['img']])
+    LY = dict(LY, img=_cut)
 if LY.get('labels'):   # Juniper-style sets (Nov 10): layer arrows on OMM's own tile photo + wheel notes from the profile, no Papaya text
     sc = 380 / LY.get('img_w', 732); ox, oy = 110, (230 if LY.get('split') else 200)
     pts = [(ox + x * sc, oy + y * sc, t, c) for x, y, t, c in LY['labels']]
@@ -101,6 +106,12 @@ s3 = (hdr(('Her faces', 84)) +
 FT = R + (P.get('faces_dir') or f'assets/tiles/faces/{key}/clean/')   # Nov 11: shared faces dir (Deco)
 FAV = P.get('best_features', {'top': ['The dancing dragons', ['dragon-coral', 'dragon-green'], 'My favorite dragons, and they come as a pair'],
        'singles': [['The crane', 'crane', 'Her gray-crowned<br>crane bird bam'], ['Ginger Lola', 'lola-ginger', 'The redheaded<br>matriarch'], ['The parasols', 'dot3', 'Little umbrellas']]})
+# Dec 6 7:02pm (Tiffany: 'the tile shots also are not cut out well'): every face shown is a clean rounded cutout (face_cutout.py), checked
+import face_cutout as _FC
+for _k in [k for k in (FAV['top'][1] + [x for _, kk, _ in FAV['singles'] for x in (kk if isinstance(kk, list) else [kk])]) if isinstance(k, str)]:
+    _p = FT + _k + '.png'
+    if Image.open(_p).mode != 'RGBA': subprocess.check_call([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'face_cutout.py'), FT, _k])
+    assert _FC.cut_ok(_p), ('face cutout has a dark edge', _p)
 ft = lambda kk, w: f'<img src="file://{FT}{kk}.png" style="width:{w}px;display:block">'
 fl = lambda t: f'<div class="caps" style="font-size:21px;color:var(--pink);text-align:center;white-space:nowrap">{t}</div>'
 fc = lambda t, s: f'<div class="pf" style="font-size:{s}px;line-height:1.22;color:#3c4f73;text-align:center">{t}</div>'
@@ -166,10 +177,19 @@ s6 = (hdr(('Her soulmate', 84)) +   # Tiffany Nov 10 3:49pm: fits 'Her colors / 
       f'<div style="width:212px;height:212px;border-radius:18px;background:url({url(pr["img"])}) center/114%;box-shadow:0 8px 22px rgba(6,40,90,.16)"></div></div>'
       f'{ab(L, 984, "", W)}<div style="display:flex;align-items:center;gap:10px">{VER(34)}<span class="caps" style="font-size:20px;color:var(--pink)">Official pair</span></div>'
       f'<div style="font:400 29px/1.35 Bit;margin-top:10px;color:#2c3e63;text-wrap:balance">{e(pr["why"]).replace("light lime", "light&nbsp;lime")}</div></div>')
-if pr.get('big'):   # Tiffany Nov 23 8:25pm: one big photo of the tiles on the mat, no circle tile + mat thumbnails
+# no white box around the photo (her rule): trim a near-white border off the pair photo before showing it whole
+import numpy as _np
+_TI = Image.open(R + pr['together']).convert('RGB'); _a = _np.asarray(_TI).astype(int); _nw = ~((_a.min(2) > 235) & ((_a.max(2) - _a.min(2)) < 14))
+_ys, _xs = _np.where(_nw)
+if len(_ys):
+    _TI = _TI.crop((max(0, _xs.min() - 4), max(0, _ys.min() - 4), min(_TI.width, _xs.max() + 5), min(_TI.height, _ys.max() + 5)))
+    _tp = R + 'assets/social/' + key + '-launch/html/soulmate-pair-trim.jpg'; os.makedirs(os.path.dirname(_tp), exist_ok=True); _TI.save(_tp, quality=93)
+    pr = dict(pr, together=_tp[len(R):])
+_BH = min(740, round(W * _TI.height / _TI.width))   # whole photo, never cropped
+if True:   # Dec 6 7:03pm (Tiffany: 'should never have the small circle and mat photo anymore, it should be a full shot of the pair mat'); was: if pr.get('big'):   # Tiffany Nov 23 8:25pm: one big photo of the tiles on the mat, no circle tile + mat thumbnails
     s6 = (hdr(('Her soulmate', 84)) +
           f'{ab(L, 166, "", W)}<div class="pf" style="font-size:{31 if len(pr["mat"]) < 16 else 26}px;color:#3c4f73;white-space:nowrap">Her official {e(pr["brand"])} mat pair: <b style="font-weight:600;color:var(--navy)">{e(pr["mat"])}</b></div></div>'
-          f'<div style="position:absolute;left:{L}px;top:226px;width:{W}px;height:740px;border-radius:22px;background:url({url(pr["together"])}) {pr.get("big_pos", "50% 45%")}/cover;box-shadow:0 10px 26px rgba(6,40,90,.16)">'
+          f'<div style="position:absolute;left:{L}px;top:226px;width:{W}px;height:{_BH}px;border-radius:22px;background:url({url(pr["together"])}) center/100% 100%;box-shadow:0 10px 26px rgba(6,40,90,.16)">'
           f'<div style="position:absolute;left:16px;bottom:16px;background:rgba(255,255,255,.93);border-radius:99px;padding:8px 18px;font:600 20px Bit;color:var(--navy)">{e(cap)}</div></div>'
           f'{ab(L, 1000, "", W)}<div style="display:flex;align-items:center;gap:10px">{VER(34)}<span class="caps" style="font-size:20px;color:var(--pink)">Official pair</span></div>'
           f'<div style="font:400 29px/1.35 Bit;margin-top:10px;color:#2c3e63;text-wrap:balance">{e(pr["why"])}</div></div>')
