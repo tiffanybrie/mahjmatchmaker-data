@@ -2095,6 +2095,12 @@ if W97:
 if W:
     print(f"FYM GATE WARNING [9]: {sum(map(len, W.values()))} unmatched non-partner mats visible, brands pending Tiffany's decision (builder/fym_flags/nonpartner_pending.json):")
     for b, v in sorted(W.items()): print(f"  {b} ({len(v)}): " + ', '.join(v[:8]) + (' ...' if len(v) > 8 else ''))
+# [174] Dec 6 2026 (Tiffany 8:57pm): every album live by its launch slot has her picks in FYM (Beaumont went live with m=[])
+try:
+    import subprocess as _sp174
+    _r174 = _sp174.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'scripts', 'checks', 'album_picks_in_fym.py'), os.path.join(B, 'index.html')], capture_output=True, text=True, cwd=os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
+    if _r174.returncode: F.append('[174] ' + ' | '.join(l for l in _r174.stdout.splitlines() if l.startswith('FAIL')))
+except Exception as _e174: print('FYM GATE WARNING [174] check did not run:', _e174)
 if F:
     print(f"FYM GATE: FAIL ({len(F)} problems)")
     for f in F: print('  ' + f)
