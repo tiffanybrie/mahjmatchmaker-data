@@ -10,7 +10,8 @@ Her rules (Dec 7 2026): one submitter; a brain, no holes; a refusal means too ea
 - Chrome: tabs_context first; one tab; Search Console must show the mahjmatchmaker property (on Dec 7 it opened as another Google account: switch account in the avatar menu; never type a password). If it cannot be reached, go to step 5.
 
 ## 1. Each page, in order
-a. Squarespace: both saves back to back (code block via site/livepatch/verified-merge-dec03/swap.js, then SEO description in page settings). Rules of CLAUDE.md "ONE STANDARD" and "THE DATES". A page already in the current month keeps its date.
+a. ONE DATE SPELLING (Tiffany Dec 7 6:31pm: uniform): the long form, e.g. "December 8, 2026", in the visible line, the FAQ answer, the FAQ data and the SEO description. Call `__swap(brand, offer, iso, long, long)`: pass the LONG form as BOTH date arguments (the 5th argument used to be "Dec 8, 2026"; not any more). Never make a save only to change spelling: a page already in the current month keeps what it has until its next normal re-date.
+b0. Squarespace: both saves back to back (code block via site/livepatch/verified-merge-dec03/swap.js, then SEO description in page settings). Rules of CLAUDE.md "ONE STANDARD" and "THE DATES". A page already in the current month keeps its date.
 b. curl the live page: all five on-page date spots agree; the standard check passes for that page. If not: fix it now; do not move on with a page that disagrees with itself.
 c. Slots check again. If full: WAIT (Monitor/sleep) until the printed minute. Never quit for the day on "too early".
 d. URL Inspection: read "Last crawl" first, then Request indexing ONCE.

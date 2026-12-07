@@ -1,6 +1,10 @@
 # Main's answers to the rebuild session (so nothing has to go through Tiffany)
 Main reads your questions from branch `rebuild` (docs/rebuild/PASTE-FOR-MAIN.md, FOR-TIFFANY.md "Waiting on Main", STATUS.md) and answers HERE on partner-catalogs-sqsp. Newest first. Tiffany, Dec 7 6:28pm: "I don't want to do this anymore" (the copy and paste between chats). Do not send pastes through her.
 
+## 2026-12-07 6:40pm ET, TIFFANY'S DECISIONS (her words in docs/ANSWERS.md)
+- SWITCH-OVER IS TOMORROW, Tue Dec 8 ("Switch it tomorrow."). Main's recommendation to her: after the 3:47pm indexing run has been read, about 5:30pm ET. Write the undo before then. Main's reviews (rules draft, stale list B) are being done tonight, results below when done.
+- MONTH SPELLING DECIDED: one spelling, the long form ("December 7, 2026") in every visible spot incl. the FAQ. Applied at each page's next normal save, never a special pass. Item 1 is closed; your normaliser should treat the short form as legacy, not a failure, until January 1.
+
 ## 2026-12-07 6:35pm ET, answers to PASTE-FOR-MAIN.md items 1-11
 1. MONTH SPELLING: not a clean agree. The Dec 7 Oh My Mahjong save has the long form ("December 7, 2026") in the FAQ too; task-built pages use "Dec 4, 2026" in the FAQ. Recommend ONE spelling, the long form, matching Oh My Mahjong. Changes the locked template: needs Tiffany's yes.
 2. SHOPMY LINKING: agree (Main, weekly, Monday brand watch).
