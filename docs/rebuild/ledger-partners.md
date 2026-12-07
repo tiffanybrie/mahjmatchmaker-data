@@ -1,6 +1,6 @@
 # Partner ledger (rebuild step 3)
 
-Generated 2026-12-07 07:20Z from the live hub (47 code pages) plus pipeline brands. `?` = not read.
+Generated 2026-12-07 23:16Z from the live hub (47 code pages) plus pipeline brands. `?` = not read.
 
 | Brand | Page | Live | Code on page | Verified line | FAQ date | Agree | Last payout row |
 |---|---|---|---|---|---|---|---|
@@ -9,21 +9,21 @@ Generated 2026-12-07 07:20Z from the live hub (47 code pages) plus pipeline bran
 | Anders Ruff | /anders-ruff-discount-code | yes | True | December 1, 2026 | Dec 1, 2026 | True | none on record |
 | Averill Mahjong | /averill-mahjong-discount-code | yes | True | November 19, 2026 | - | True | none on record |
 | Bam Bird Boutique | /bam-bird-boutique-discount-code | yes | True | December 1, 2026 | Dec 1, 2026 | True | 2026-12-01 |
-| Bam Lets Mahjong | /bam-lets-mahjong-discount-code | yes | True | November 17, 2026 | - | True | none on record |
-| Bespoke Mahjong | /bespoke-mahjong-discount-code | yes | True | November 18, 2026 | - | True | none on record |
-| Bird And Bamboo | /bird-and-bamboo-discount-code | yes | True | December 1, 2026 | - | True | none on record |
+| Bam Lets Mahjong | /bam-lets-mahjong-discount-code | yes | True | December 7, 2026 | Dec 7, 2026 | True | none on record |
+| Bespoke Mahjong | /bespoke-mahjong-discount-code | yes | True | December 7, 2026 | Dec 7, 2026 | True | none on record |
+| Bird And Bamboo | /bird-and-bamboo-discount-code | yes | True | December 1, 2026 | Dec 1, 2026 | True | none on record |
 | Bird Bam Tiles | /bird-bam-tiles-discount-code | yes | True | December 3, 2026 | Dec 3, 2026 | True | none on record |
 | Brewtifully | /brewtifully-discount-code | yes | True | December 3, 2026 | Dec 3, 2026 | True | none on record |
-| Britt Mills | /britt-mills-discount-code | yes | True | December 1, 2026 | - | True | 2026-12-01 |
-| Charleston Mahjong Club | /charleston-mahjong-club-discount-code | yes | True | December 1, 2026 | - | True | 2026-11-09 |
+| Britt Mills | /britt-mills-discount-code | yes | True | December 1, 2026 | Dec 1, 2026 | True | 2026-12-01 |
+| Charleston Mahjong Club | /charleston-mahjong-club-discount-code | yes | True | December 1, 2026 | Dec 1, 2026 | True | 2026-11-09 |
 | Hip Hip Mahjong | /hip-hip-mahjong-discount-code | yes | True | December 1, 2026 | Dec 1, 2026 | True | 2026-11-19 |
 | I Love Mahj | /i-love-mahj-discount-code | yes | True | November 18, 2026 | - | True | none on record |
 | Lemondrop Mahjong | /lemondrop-mahjong-discount-code | yes | True | December 3, 2026 | Dec 3, 2026 | True | none on record |
-| Lets Be Besties | /lets-be-besties-discount-code | yes | True | November 17, 2026 | - | True | none on record |
-| Lets Mahj On | /lets-mahj-on-discount-code | yes | True | November 17, 2026 | - | True | none on record |
+| Lets Be Besties | /lets-be-besties-discount-code | yes | True | December 7, 2026 | Dec 7, 2026 | True | none on record |
+| Lets Mahj On | /lets-mahj-on-discount-code | yes | True | December 7, 2026 | Dec 7, 2026 | True | none on record |
 | Mac And Miller Mahjong | /mac-and-miller-mahjong-discount-code | yes | True | December 5, 2026 | Dec 5, 2026 | True | none on record |
 | Mah Jongg Maven | /mah-jongg-maven-discount-code | yes | True | November 19, 2026 | - | True | none on record |
-| Mahj And Vine | /mahj-and-vine-discount-code | yes | True | November 17, 2026 | - | True | none on record |
+| Mahj And Vine | /mahj-and-vine-discount-code | yes | True | December 7, 2026 | Dec 7, 2026 | True | none on record |
 | Mahj Mood | /mahj-mood-discount-code | yes | True | December 1, 2026 | Dec 1, 2026 | True | none on record |
 | Mahj Pit | /mahj-pit-discount-code | yes | True | December 4, 2026 | Dec 4, 2026 | True | none on record |
 | Mahj Squad | /mahj-squad-discount-code | yes | True | December 4, 2026 | Dec 4, 2026 | True | 2026-10-17 |
@@ -33,16 +33,16 @@ Generated 2026-12-07 07:20Z from the live hub (47 code pages) plus pipeline bran
 | Mahjong Register | /mahjong-register-discount-code | yes | True | December 4, 2026 | Dec 4, 2026 | True | 2026-11-02 |
 | Mahjong Studios | /mahjong-studios-discount-code | yes | True | December 4, 2026 | Dec 4, 2026 | True | none on record |
 | Maison Mahj | /maison-mahj-discount-code | yes | True | December 3, 2026 | Dec 3, 2026 | True | 2026-12-03 |
-| Middle And Main Mahjong | /middle-and-main-mahjong-discount-code | yes | True | November 17, 2026 | - | True | none on record |
+| Middle And Main Mahjong | /middle-and-main-mahjong-discount-code | yes | True | December 7, 2026 | Dec 7, 2026 | True | none on record |
 | Mini Mahjer | /mini-mahjer-discount-code | yes | True | December 1, 2026 | Dec 1, 2026 | True | 2026-12-01 |
 | Miss Mahjong | /miss-mahjong-discount-code | yes | True | December 1, 2026 | December 1, 2026 | True | 2026-12-03 |
 | My Fair Mahjong | /my-fair-mahjong-discount-code | yes | True | December 1, 2026 | Dec 1, 2026 | True | 2026-11-25 |
 | Noli June | /noli-june-discount-code | yes | True | November 17, 2026 | - | True | none on record |
-| Oh My Mahjong | /oh-my-mahjong-discount-code | yes | True | December 1, 2026 | Dec 1, 2026 | True | 2026-11-13 |
+| Oh My Mahjong | /oh-my-mahjong-discount-code | yes | True | December 7, 2026 | Dec 7, 2026 | True | 2026-11-13 |
 | Peace Love Mahjong | /peace-love-mahjong-discount-code | yes | True | December 1, 2026 | Dec 1, 2026 | True | 2026-11-03 |
 | Royal Mahjong Society | /royal-mahjong-society-discount-code | yes | True | November 18, 2026 | - | True | none on record |
 | Soiree All Day | /soiree-all-day-discount-code | yes | True | November 18, 2026 | - | True | none on record |
-| Splash Of Color | /splash-of-color-discount-code | yes | True | November 17, 2026 | - | True | 2026-11-10 |
+| Splash Of Color | /splash-of-color-discount-code | yes | True | December 7, 2026 | Dec 7, 2026 | True | 2026-11-10 |
 | Spools | /spools-discount-code | yes | True | December 3, 2026 | Dec 3, 2026 | True | none on record |
 | Sweet Jojo Mahjong | /sweet-jojo-mahjong-discount-code | yes | True | December 4, 2026 | December 4, 2026 | True | none on record |
 | The Mahjong Press | /the-mahjong-press-discount-code | yes | True | November 17, 2026 | - | True | none on record |

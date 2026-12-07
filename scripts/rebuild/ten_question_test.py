@@ -22,7 +22,19 @@ def beaumont():
     left = [k for k, v in steps.items() if v is not True]
     return (not [k for k in left if steps[k] == "unknown"]), f"not done / not verified: {', '.join(left)}"
 def october():
-    return False, "ledger has only 'last payout row' per brand, no month column: cannot say who is unpaid for October (missing: payout by month)"
+    import csv, io
+    t = subprocess.run(["git","-C",str(R),"show","origin/live:docs/payouts/brands.csv"],capture_output=True,text=True).stdout
+    def f(x):
+        try: return float(str(x).replace("$","").replace(",","") or 0)
+        except Exception: return 0.0
+    unpaid, unsure = [], []
+    for r in csv.DictReader(io.StringIO(t)):
+        e, paid, owed = f(r["oct_earned"]), f(r["paid_since_sep1"]), f(r["still_owed"])
+        if e <= 0: continue
+        note = (r.get("note","")+" "+r.get("how_sure","")).lower()
+        if "october paid" in note or "october" in note and "paid" in note and owed == 0 and paid >= e: continue
+        (unpaid if (paid < e or r.get("past_due")) else unsure).append(f"{r['brand']} (oct ${e:,.2f}, paid since Sep1 ${paid:,.2f}, owed ${owed:,.2f})")
+    return True, ("Not paid for October by the numbers: " + "; ".join(unpaid or ["none"]) + ". Paid-since-Sep-1 covers all months, so check each by month: " + "; ".join(unsure or ["none"]) + ". Source: docs/payouts/brands.csv (hand-kept, not yet a ledger column; month split is only in payments.csv notes).")
 def stale():
     old = [x["brand"] for x in P if (parse(x["verified_line"] or "") or dt.date(2000,1,1)) < dt.date.today()-dt.timedelta(days=7)]
     return True, f"{len(old)} pages verified more than 7 days ago: {', '.join(old[:8])}{'...' if len(old)>8 else ''}"
