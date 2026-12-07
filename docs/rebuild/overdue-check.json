@@ -68,7 +68,7 @@
   "summary": "Dear Santa reel, posts and last-call post before it ships",
   "old_bucket": "done_or_stale",
   "verdict": "UNSURE",
-  "proof": "ANSWERS.md L1526: - 2026-11-17 3:35am HOLIDAY RE [...] rès Ski Club (CMC); Dear Santa v3 reused (built Nov 9, never posted). Stock checked Nov 17: Dear Santa, Tinselle Emerald, Après Ski in stock; Sunday December 1994 tile set SOLD OUT (both listings) -> no 1994 re",
+  "proof": "ANSWERS.md L1526: - 2026-11-17 3:35am HOLIDAY RE [...] r\u00e8s Ski Club (CMC); Dear Santa v3 reused (built Nov 9, never posted). Stock checked Nov 17: Dear Santa, Tinselle Emerald, Apr\u00e8s Ski in stock; Sunday December 1994 tile set SOLD OUT (both listings) -> no 1994 re",
   "note": "Nov 17: Dear Santa reel was never posted; drafts set for Wed 11/18; Nov 19 Planoly calendars were emptied on purpose. No line shows it posted. Both dates (Mon 7pm, ~Nov 20) are long past."
  },
  {
@@ -76,7 +76,7 @@
   "summary": "Put Brand Watch page live on site after Tiffany approves preview",
   "old_bucket": "waiting_on_tiffany",
   "verdict": "SETTLED",
-  "proof": "ANSWERS.md L1569: - 2026-11-20 8:47am | DONE re 7:46am 'main publish it': /brand-watch live, 'Last updated Fri 11/20 · 8:45am ET', 181 cards, signed-out curl confirmed (Mint Nutcracker, My Fair 20%, Hip Hip, Averill, S",
+  "proof": "ANSWERS.md L1569: - 2026-11-20 8:47am | DONE re 7:46am 'main publish it': /brand-watch live, 'Last updated Fri 11/20 \u00b7 8:45am ET', 181 cards, signed-out curl confirmed (Mint Nutcracker, My Fair 20%, Hip Hip, Averill, S",
   "note": "Her yes was given Nov 20 7:46am ('main publish it'); page live Nov 20 8:47am; later republished Dec 5."
  },
  {
@@ -99,9 +99,9 @@
   "n": 54,
   "summary": "Get Fait a Main code from UpPromote and publish its brand page",
   "old_bucket": "waiting_on_tiffany",
-  "verdict": "STILL_OPEN",
-  "proof": "OVERDUE L70: - since 2026-11-11 | Fait à Main: codes-page row \"code coming soon\" is LIVE (Nov 11 onboarding run, glance list + ItemList 41; code-truth terms pct null). REMAINING: find the real code in their UpProm",
-  "note": "Needs her UpPromote login (Claude never logs in); no answer anywhere. Note: Dec 3 5:10pm rule retires 'code coming soon' rows, so this brand may need a different handling decision."
+  "verdict": "REFRAMED",
+  "proof": "OVERDUE L70: - since 2026-11-11 | Fait \u00e0 Main: codes-page row \"code coming soon\" is LIVE (Nov 11 onboarding run, glance list + ItemList 41; code-truth terms pct null). REMAINING: find the real code in their UpProm",
+  "note": "Tiffany Dec 7: WRONG ASK. Fait a Main is an UpPromote brand under the mahjmatchmaker@ Marketplace login; read its code there. Never use individual UpPromote brand login screens (one sign-in at a time). Not waiting on her; Claude can do it in Chrome from the Marketplace."
  },
  {
   "n": 55,
@@ -115,9 +115,9 @@
   "n": 59,
   "summary": "Add Fait a Main code links in FYM once Tiffany logs into UpPromote",
   "old_bucket": "waiting_on_tiffany",
-  "verdict": "STILL_OPEN",
-  "proof": "OVERDUE L75: - since 2026-11-11 | Fait à Main: 8 items are visible in FYM with plain links and no confirmed code (code_link_check NO CODE YET): once the code is read from their UpPromote dashboard (re-checked Nov ",
-  "note": "Same blocker as item 54 (her UpPromote login). Group with 54."
+  "verdict": "REFRAMED",
+  "proof": "OVERDUE L75: - since 2026-11-11 | Fait \u00e0 Main: 8 items are visible in FYM with plain links and no confirmed code (code_link_check NO CODE YET): once the code is read from their UpPromote dashboard (re-checked Nov ",
+  "note": "Tiffany Dec 7: WRONG ASK. Fait a Main is an UpPromote brand under the mahjmatchmaker@ Marketplace login; read its code there. Never use individual UpPromote brand login screens (one sign-in at a time). Not waiting on her; Claude can do it in Chrome from the Marketplace."
  },
  {
   "n": 64,
@@ -685,7 +685,7 @@
   "old_bucket": "waiting_on_tiffany",
   "verdict": "STILL_OPEN",
   "proof": "ANSWERS.md L2003: - Dec 3 9:55pm Tiffany: YES to Awin or any affiliate hub (Mahj & Co). ",
-  "note": "Her yes to Awin exists; her one-time Awin sign-in is missing (OVERDUE: Chrome signed out Dec 3 11:10pm)."
+  "note": "Her yes to Awin exists; her one-time Awin sign-in is missing (OVERDUE: Chrome signed out Dec 3 11:10pm). | Tiffany Dec 7: she already gave an Awin login earlier (lost it); may need it again. Check where the Awin login was stored before asking her."
  },
  {
   "n": 331,
