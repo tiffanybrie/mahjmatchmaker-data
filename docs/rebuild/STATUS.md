@@ -1,4 +1,5 @@
 # Rebuild status (newest first)
+- 2026-12-07: removed 37 settled lines from the live OVERDUE (archived word for word, live file 376 -> 339), rewrote the Fait a Main ask. Review lists for Tiffany/Main in STALE-CANDIDATES.md. Not yet scanned: DESK, HER-ASKS, HQ, Planoly drafts.
 - 2026-12-07: all open questions collected in docs/rebuild/FOR-TIFFANY.md. Main answered: Duet did money pulls until Nov 23; first drop Dec 5; cause unknown (matches Tiffany memory).
 - 2026-12-07: money spec corrected by Tiffany: group dashboards are the rule; email counting only for tiffanybrie@ brands; GoAffPro lag to be tested.
 - 2026-12-07: money-report spec written from Tiffany (orders counted from email always; dollars shown as "$111 + ?" until a screenshot/Marketplace gives them; one HQ entry closed by whoever logs the screenshots). Handed to Main to build; test added to step 6.
