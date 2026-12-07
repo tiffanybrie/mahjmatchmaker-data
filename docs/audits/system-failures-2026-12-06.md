@@ -39,3 +39,11 @@
 - I called it fixed after editing code, and never opened HQ to look at the screen she looks at. Each time I fixed the one spot named, guessed the rest, and reported "fixed" from the edit alone.
 - The 9:15pm fix also failed silently: HQ's money docs are read-only, so writing `unknown` onto them threw an error that a try/catch swallowed. Opening the page once would have shown it.
 - Fix: read-only lookup mFor/bUnk (HQ v1796609984); VERIFIED on screen in her Chrome: Yesterday = "$782.08 + ?", Bam Bird "$110.43 +2?". Rule I follow from now on: an HQ or FYM fix is "done" only after I have looked at the rendered page in Chrome for the exact case she reported.
+
+## Find Your Mat-ch: 90-second load, Beaumont with no picks, frozen racks, two racks on one table, pink racks on a no-pink mat (her 8:56-9:17pm)
+- Load: the page block fetched the 15.7 MB build from jsDelivr only, with no time limit; a cold CDN copy hung the page. FIX LIVE 9:28pm: block fetches jsDelivr and raw GitHub at once, first good copy wins (checked in her Chrome: app ready at 1.8s, both requests fired).
+- Beaumont: the album went live Dec 3+ but its 67 picks never went into FYM (s.m=[]), so the colour ranking led with a mat that has no Table view. Why: the album launch had no gate that a live album's set has its m list. 1.25.15: picks in (Lily first); Table view puts mats with a table photo first.
+- Racks frozen: pickRack returned the Racks-step pick before the Table-view swap. 1.25.15: a swap replaces the pick.
+- Two racks on one table: Table view drew the 2nd rack pick on two sides. Her rule: one rack on all four sides unless it is a multi-colour set. 1.25.15: rack2 removed in Table view and on the card image.
+- Pink racks: 'clear' beside 'pink' counted as neutral, and the colour score never checked the mat's colour list. 1.25.15: a coloured rack is only suggested when the mat has that colour.
+- 1.25.15 is in independent QA; ships on SHIP.
