@@ -79,8 +79,8 @@ FAQ_NEW = [
   'Yes. MAHJMATCH stacks with Oh My Rewards points, so you can use the code and your points on the same order.'),
 ]
 FAQ_END = [
- ('Is Mahjong Co. still open?',
-  'No. Mahjong Co., Oh My Mahjong&rsquo;s former budget sister brand, has closed and no longer sells tile sets. You may still see older blog posts recommending it as a cheaper starter alternative. If you want a cheaper set with a similar Oh My Mahjong look, my recommendation is <a href="/virora-mahjong-discount-code">Virora Mahjong</a>. You can read more about Virora, and find my Virora discount code, on that page.'),
+ ('Are there any alternatives to Oh My Mahjong you recommend?',
+  'Oh My Mahjong used to have a sister company, Mahjong Co., that offered a similar Oh My Mahjong look at a lower price. Mahjong Co. is no longer open, so I&rsquo;m unable to recommend it. However, <a href="/virora-mahjong-discount-code">Virora Mahjong</a>, which is not affiliated with Oh My Mahjong, has a similar four-layer tile look and similarly sized tiles, in beautiful colorways at a lower price point. You can find my Virora discount code on my <a href="/virora-mahjong-discount-code">Virora Mahjong discount code page</a>.'),
 ]
 
 # ---- 4. take the page apart by section and put it back in the approved order ----
