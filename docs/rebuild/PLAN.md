@@ -17,7 +17,7 @@ Rules for this branch:
 | 3 | Partner ledger as the source (from the Dec 3 draft) | Dec 8 | first version built (ledger-partners.md): 47 live code pages read; 19 lack the FAQ date, 1 lacks the verified line; joins to link routes, payouts and Instagram still to do |
 | 4 | Product ledger with an owner and a daily number | Dec 9 | first version built: daily number = 63 (product-ledger-report.md); owner proposed, needs Tiffany approval |
 | 5 | Daily drain: oldest doable items first, count closed / added / left | Dec 9 | first version built Dec 7 (drain-log.md: Dec 7 closed 37, added 0; oldest doable list) |
-| 6 | Proof-of-run table + short front door | Dec 10 | not started |
+| 6 | Proof-of-run table + short front door | Dec 10 | first version built Dec 7: proof_of_run.py (7 jobs, self-test passes, 0 red), front_door.py (8 lines, one count per ledger); Q3 spot checks not automated; hook not wired (switch-over) |
 | 7 | One-page rules file, history kept word for word | Dec 11 | not started |
 | 8 | Ten-question test | Dec 12 | not started |
 | 9 | Switch-over, on her day, with an undo | her pick | not started |
