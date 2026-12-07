@@ -8,8 +8,8 @@ TITLE = 'Mahjong Mat, Rack & Discount Code FAQ | Mahj Matchmaker'
 DESC = ('Answers on matching mahjong mats and racks to your tile set, mat and rack sizes, and discount code MAHJMATCH: '
         '10% off at Oh My Mahjong and 45+ mahjong brands.')
 H1 = 'Mahjong mat, rack and discount code questions, answered'
-INTRO = ('Mahj Matchmaker matches mahjong tile sets with the mats and racks that go with them, across brands. '
-         'Our discount code is MAHJMATCH. It saves 10% at Oh My Mahjong and works at 45+ partner mahjong brands.')
+INTRO = ('Mahj Matchmaker is a styling guide for the American mahjong table: tile sets paired with coordinating mats and racks from 45+ brands, '
+         'shown as mock-ups before you buy. Our discount code is MAHJMATCH. It saves 10% at Oh My Mahjong and works at 45+ partner mahjong brands.')
 def L(path, text): return f'<a href="{B}/{path}">{text}</a>'
 G = [
  ('Discount code MAHJMATCH', [
@@ -28,11 +28,11 @@ G = [
  ]),
  ('Matching mats, racks and tiles', [
   ('How do I match a mahjong mat to my tile set?',
-   f'Match by color. Look at the backs, the layers and the faces of your tiles, then choose a mat that repeats one or two of those colors. {L("find-your-match","Find Your Mat-ch")} does this for you, and the {L("mahjong-tile-matches","match albums")} show finished pairings for each tile set.'),
+   f'Match by color. Look at the backs, the layers and the faces of your tiles, then choose a mat that repeats or coordinates with those colors. {L("find-your-match","Find Your Mat-ch")} does this for you by color-sampling mats, tiles and racks, and it has Tiffany\'s picks built in for every tile set she has made a match album for. Where Tiffany has not matched a set yet, its color matching suggests pairings for you. You can also filter by the colors of the mats, racks or tiles you want to match. The {L("mahjong-tile-matches","match albums")} show her finished pairings for each tile set.'),
   ('What size is a mahjong mat?',
-   'Most full-size mahjong mats are square and about 31 to 34 inches on each side. Oh My Mahjong mats are 33 x 33 inches. Travel and mini mats are smaller, around 20 to 22 inches. Measure your table before you buy.'),
+   'Full-size mahjong mats are square. The two most common sizes are 33 x 33 inches and 31.5 x 31.5 inches. Oh My Mahjong mats are 33 x 33 inches. Travel and mini mats are smaller, around 20 to 22 inches. Measure your table before you buy.'),
   ('Will any mat work with any tile set?',
-   'Yes. Mats are not made to fit one brand of tiles, so you can pair a mat from one brand with tiles from another. That is what our matches are for.'),
+   'Yes. Mats are not made to fit one brand of tiles, so you can pair a mat from one brand with tiles from another. That is what our matches are for. The one exception is travel sets: travel mats and travel tiles are scaled down, so they work best paired with each other.'),
   ('Do I need racks and pushers for American mahjong?',
    'American mahjong is played with four racks, one for each player, and most players use pushers too. Many racks come with a pusher attached. Most racks are 18 to 20 inches long, so check the length if your tiles are oversized.'),
   ('How many tiles are in an American mahjong set?',
@@ -42,11 +42,11 @@ G = [
  ]),
  ('Find Your Mat-ch', [
   ('What is Find Your Mat-ch?',
-   f'{L("find-your-match","Find Your Mat-ch")} is our free matching tool. Start with your tile set or your mat, swipe through what matches, add racks, and save the result as a match card you can share.'),
+   f'{L("find-your-match","Find Your Mat-ch")} is our free, interactive mahjong matching tool. Start with your tile set or your mat, swipe through what matches, and add racks. Then shop each piece through its direct link, email the links to yourself, or save the result as a match card you can share. Create a free account to keep your favorite matches. Code MAHJMATCH saves you money at our partner brands.'),
   ('I already own a mat. Can I start there?',
    'Yes. Tap Start with a mat and swipe through the tile sets that match it, then add racks.'),
-  ('How are matches chosen?',
-   'By color. Each mat is measured against the colors in the tile set: the backs, the layers and the faces. Tiffany\'s own matches for a set are marked Tiffany\'s match, and you can tap Tiffany\'s picks to see only hers.'),
+  ('What are Tiffany\'s picks?',
+   'The pairings Tiffany chose herself for the tile sets in her match albums. They are marked Tiffany\'s match, and you can tap Tiffany\'s picks to see only hers. Every other suggestion comes from color matching.'),
   ('Do I need an account?',
    'No. Sign in with your email only if you want your hearts and match cards saved on every device.'),
   ('My tile set or mat is not there. Can you add it?',
@@ -54,19 +54,19 @@ G = [
  ]),
  ('Match albums and the Mat Gallery', [
   ('What is a match album?',
-   f'A page for one tile set showing the mats and racks Tiffany matched to it, each as a match card with a link to every piece. Browse them all on the {L("mahjong-tile-matches","mahjong tile matches")} page.'),
+   f'A match album is a page for one tile set, filled with match cards. A match card is a digital mock-up of coordinating tiles, mat and racks, so you can see the whole table together, with a link to every piece. Browse the albums by tile set on the {L("mahjong-tile-matches","mahjong tile matches")} page.'),
   ('Can I request an album for my tile set?',
    f'Yes. Use the {L("request-an-album","album request")} form.'),
   ('What is the Mat Gallery?',
-   f'The {L("mahjong-mats","Mat Gallery")} shows every mat in our library, sorted by color, so you can shop by the color you need.'),
+   f'The {L("mahjong-mats","Mat Gallery")} shows every mat in our library. Search it by name, or filter by color and brand. Choose a mat and you can see every match card it appears in, for each tile set it has been matched with.'),
   ('Do you have holiday mahjong matches?',
    f'Yes. {L("holiday-mahjong-matches","Holiday mahjong matches")} covers Christmas, Hanukkah and winter tile sets and mats.'),
  ]),
  ('About Mahj Matchmaker', [
   ('What is Mahj Matchmaker?',
-   'Mahj Matchmaker matches mahjong tile sets with the mats and racks that go with them, across brands. It is built for American mahjong players who want their table to look pulled together.'),
+   'Mahj Matchmaker is a styling guide for the American mahjong table. It began with two questions asked in mahjong Facebook groups hundreds of times a day: what mat goes with these tiles, and what tiles go with this mat? Tiffany started answering them with match cards, mock-ups that pair a tile set with coordinating mats and racks across 45+ brands. Today the site holds her match albums, a searchable Mat Gallery, and Find Your Mat-ch, a tool that lets you build the pairing yourself.'),
   ('Who is behind Mahj Matchmaker?',
-   'Tiffany, a designer by background who plays American mahjong. Every match album is put together by her.'),
+   f'Tiffany, a certified Oh My Mahjong instructor with a design background. Every match album is put together by her. She also designed {L("find-your-match","Find Your Mat-ch")}, an interactive mahjong matching tool, to make her matching process and her mock-ups available to everyone. On her own mahj journey she saw the same two questions fill mahjong Facebook groups every day: what mat goes with these tiles, and what tiles go with this mat? Find Your Mat-ch answers both without sorting through hundreds of comments.'),
   ('Do you sell mahjong sets or mats?',
    'No. We do not sell or ship anything. Every piece links to the brand that makes it, and you buy from the brand.'),
   ('Is Mahj Matchmaker free? How do you make money?',
@@ -96,14 +96,14 @@ changes = [
  ('Order', 'Discount code first, then the matching questions, then the tool, then albums, then About. The draft opened with five About questions before the code appeared.'),
  ('New questions people search', 'Does MAHJMATCH work at Oh My Mahjong? · How do I match a mahjong mat to my tile set? · What size is a mahjong mat? · Will any mat work with any tile set? · Do I need racks and pushers? · How many tiles are in an American mahjong set? · Can I match a mat I already own, or one that is retired?'),
  ('Facts checked', 'Mat size: Oh My Mahjong lists its full-size mats at 33 x 33 inches (its own product pages and three retailers); other brands list 31.5 to 33.5 inches; mini mats 20 to 22. Racks: brands list 18, 18.5, 19 and 20 inches. Tiles: 152 in American mahjong (108 suits, 28 winds and dragons, 8 flowers, 8 jokers). Partner brands: 47 code pages are live today, so "45+" is safe.'),
+ ('Your Dec 7 edits', 'Certified Oh My Mahjong instructor restored. "What is Mahj Matchmaker" and "Who is behind it" rewritten with the Facebook-group origin story. Find Your Mat-ch answers now cover color sampling, Tiffany\'s picks, color filters, shopping by direct link, emailing links, saved favorites and the code. Mat sizes are the two common ones (33 and 31.5 inches). Travel sets noted as the exception. Match cards described as digital mock-ups. Mat Gallery described as searchable and filterable, with every match card for a chosen mat. "How are matches chosen?" became "What are Tiffany\'s picks?" so it no longer repeats the matching answer.'),
  ('Internal links', f'{len(links)} pages linked, all checked live: adds the Oh My Mahjong code page and the tile matches page, which the draft never linked.'),
  ('Merged or cut', '"Is it free?" and "How do you make money?" are one question. "Share a photo" and "How do I reach you?" are one. "Requesters are the first to hear" is cut until album emails go out. "Why do I see sold-out mats?" became the retired-mat question. The Dapper question stays out.'),
  ('Wording', 'American spelling (color). No dates anywhere on the page. "Discount code" throughout, never coupon or promo.'),
  ('Schema', f'FAQPage data for all {n} questions, built from the same text as the page so the two can never disagree. Honest note: Google rarely shows FAQ drop-downs for sites like ours now; the data is there so Google and its AI Overview can read each question and answer cleanly.'),
 ]
 asks = [
- '"Who is behind Mahj Matchmaker?" I wrote "a designer by background who plays American mahjong". The earlier draft said "certified Oh My Mahjong instructor", which I could not confirm. Give me the wording you want.',
- '"How are matches chosen?" still avoids saying whether your picks lead the deck, because the app and your rule disagree today.',
+ 'Read the answers you rewrote on Dec 7 (What is Mahj Matchmaker, Who is behind it, How do I match, What is Find Your Mat-ch, Tiffany\'s picks, match album, Mat Gallery) and change any wording that still sounds off.',
  'Yes to publish this version (page + title + description + hidden FAQ data).',
 ]
 css = '''body{font:17px/1.55 -apple-system,Segoe UI,Roboto,sans-serif;color:#2b2b2b;margin:0;background:#faf7f5}

@@ -55,7 +55,7 @@
    "name": "How do I match a mahjong mat to my tile set?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Match by color. Look at the backs, the layers and the faces of your tiles, then choose a mat that repeats one or two of those colors. <a href=\"https://www.mahjmatchmaker.com/find-your-match\">Find Your Mat-ch</a> does this for you, and the <a href=\"https://www.mahjmatchmaker.com/mahjong-tile-matches\">match albums</a> show finished pairings for each tile set."
+    "text": "Match by color. Look at the backs, the layers and the faces of your tiles, then choose a mat that repeats or coordinates with those colors. <a href=\"https://www.mahjmatchmaker.com/find-your-match\">Find Your Mat-ch</a> does this for you by color-sampling mats, tiles and racks, and it has Tiffany's picks built in for every tile set she has made a match album for. Where Tiffany has not matched a set yet, its color matching suggests pairings for you. You can also filter by the colors of the mats, racks or tiles you want to match. The <a href=\"https://www.mahjmatchmaker.com/mahjong-tile-matches\">match albums</a> show her finished pairings for each tile set."
    }
   },
   {
@@ -63,7 +63,7 @@
    "name": "What size is a mahjong mat?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Most full-size mahjong mats are square and about 31 to 34 inches on each side. Oh My Mahjong mats are 33 x 33 inches. Travel and mini mats are smaller, around 20 to 22 inches. Measure your table before you buy."
+    "text": "Full-size mahjong mats are square. The two most common sizes are 33 x 33 inches and 31.5 x 31.5 inches. Oh My Mahjong mats are 33 x 33 inches. Travel and mini mats are smaller, around 20 to 22 inches. Measure your table before you buy."
    }
   },
   {
@@ -71,7 +71,7 @@
    "name": "Will any mat work with any tile set?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. Mats are not made to fit one brand of tiles, so you can pair a mat from one brand with tiles from another. That is what our matches are for."
+    "text": "Yes. Mats are not made to fit one brand of tiles, so you can pair a mat from one brand with tiles from another. That is what our matches are for. The one exception is travel sets: travel mats and travel tiles are scaled down, so they work best paired with each other."
    }
   },
   {
@@ -103,7 +103,7 @@
    "name": "What is Find Your Mat-ch?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "<a href=\"https://www.mahjmatchmaker.com/find-your-match\">Find Your Mat-ch</a> is our free matching tool. Start with your tile set or your mat, swipe through what matches, add racks, and save the result as a match card you can share."
+    "text": "<a href=\"https://www.mahjmatchmaker.com/find-your-match\">Find Your Mat-ch</a> is our free, interactive mahjong matching tool. Start with your tile set or your mat, swipe through what matches, and add racks. Then shop each piece through its direct link, email the links to yourself, or save the result as a match card you can share. Create a free account to keep your favorite matches. Code MAHJMATCH saves you money at our partner brands."
    }
   },
   {
@@ -116,10 +116,10 @@
   },
   {
    "@type": "Question",
-   "name": "How are matches chosen?",
+   "name": "What are Tiffany's picks?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "By color. Each mat is measured against the colors in the tile set: the backs, the layers and the faces. Tiffany's own matches for a set are marked Tiffany's match, and you can tap Tiffany's picks to see only hers."
+    "text": "The pairings Tiffany chose herself for the tile sets in her match albums. They are marked Tiffany's match, and you can tap Tiffany's picks to see only hers. Every other suggestion comes from color matching."
    }
   },
   {
@@ -143,7 +143,7 @@
    "name": "What is a match album?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "A page for one tile set showing the mats and racks Tiffany matched to it, each as a match card with a link to every piece. Browse them all on the <a href=\"https://www.mahjmatchmaker.com/mahjong-tile-matches\">mahjong tile matches</a> page."
+    "text": "A match album is a page for one tile set, filled with match cards. A match card is a digital mock-up of coordinating tiles, mat and racks, so you can see the whole table together, with a link to every piece. Browse the albums by tile set on the <a href=\"https://www.mahjmatchmaker.com/mahjong-tile-matches\">mahjong tile matches</a> page."
    }
   },
   {
@@ -159,7 +159,7 @@
    "name": "What is the Mat Gallery?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "The <a href=\"https://www.mahjmatchmaker.com/mahjong-mats\">Mat Gallery</a> shows every mat in our library, sorted by color, so you can shop by the color you need."
+    "text": "The <a href=\"https://www.mahjmatchmaker.com/mahjong-mats\">Mat Gallery</a> shows every mat in our library. Search it by name, or filter by color and brand. Choose a mat and you can see every match card it appears in, for each tile set it has been matched with."
    }
   },
   {
@@ -175,7 +175,7 @@
    "name": "What is Mahj Matchmaker?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Mahj Matchmaker matches mahjong tile sets with the mats and racks that go with them, across brands. It is built for American mahjong players who want their table to look pulled together."
+    "text": "Mahj Matchmaker is a styling guide for the American mahjong table. It began with two questions asked in mahjong Facebook groups hundreds of times a day: what mat goes with these tiles, and what tiles go with this mat? Tiffany started answering them with match cards, mock-ups that pair a tile set with coordinating mats and racks across 45+ brands. Today the site holds her match albums, a searchable Mat Gallery, and Find Your Mat-ch, a tool that lets you build the pairing yourself."
    }
   },
   {
@@ -183,7 +183,7 @@
    "name": "Who is behind Mahj Matchmaker?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Tiffany, a designer by background who plays American mahjong. Every match album is put together by her."
+    "text": "Tiffany, a certified Oh My Mahjong instructor with a design background. Every match album is put together by her. She also designed <a href=\"https://www.mahjmatchmaker.com/find-your-match\">Find Your Mat-ch</a>, an interactive mahjong matching tool, to make her matching process and her mock-ups available to everyone. On her own mahj journey she saw the same two questions fill mahjong Facebook groups every day: what mat goes with these tiles, and what tiles go with this mat? Find Your Mat-ch answers both without sorting through hundreds of comments."
    }
   },
   {
