@@ -69,3 +69,6 @@
 - Why it got through: the rule lived only in chat answers. The sales check's three places do not include ShopMy, its close-out skipped ShopMy when the page looked signed out, and no gate objected to Mini Mahjer in missing[].
 - Mechanical fix: money_check_gate.py now FAILS when a ShopMy-readable brand (Mini Mahjer) is in missing[]. Main's hand catch-ups read shopmy.us/payouts for it.
 - Still open (needs her yes, task prompt edit): add shopmy.us/payouts as a fourth place in the sales check task. Line on OVERDUE.
+
+## Britt Mills $0 commission closed as known (Tiffany Dec 7 3:47am)
+Miss: Dec 6 doc closed (missing []) with Britt Mills #16326 at commission 0. Why it passed: the close-out treats any number as known; a Marketplace "$0 pending" is a not-yet-calculated amount, not a real zero (same "never a zero for unknown" rule). Fix now: doc reopened, amount "?" in missing[]. Mechanical fix due: money_check_gate.py must FAIL a closed day where any Marketplace row has commission 0 and sale > 0 (add with the other Dec 7 money gate work).
