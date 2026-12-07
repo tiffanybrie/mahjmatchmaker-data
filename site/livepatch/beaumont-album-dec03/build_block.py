@@ -98,7 +98,9 @@ def CAROUSEL(key, setname, slides):
             f'<div class="mm3-car">{imgs}</div></section>')
 
 main = [s for s in spec if not s.get('holiday')]; hol = [s for s in spec if s.get('holiday')]
-omm = [s for s in main if s['brand'] == 'Oh My Mahjong']; cross = [s for s in main if s['brand'] != 'Oh My Mahjong']
+# Dec 6 7:20pm (Tiffany): an Oh My Mahjong collab (e.g. 'In Full Bloom (Oh My Mahjong x Tuckernuck)') belongs in the OMM section
+_isomm = lambda s: s['brand'] == 'Oh My Mahjong' or 'Oh My Mahjong' in s['name']
+omm = [s for s in main if _isomm(s)]; cross = [s for s in main if not _isomm(s)]
 assert len(omm) + len(cross) + len(hol) == len(spec) == len(man)
 
 ofigs = ''.join(figure(n, s, False) for n, s in enumerate(omm, 1))

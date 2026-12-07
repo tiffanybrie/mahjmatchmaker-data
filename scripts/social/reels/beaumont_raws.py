@@ -8,13 +8,12 @@ OUT='/home/claude/mahjmatchmaker-data/assets/social/beaumont-launch/fym-phones/r
 LILY=O+'lily-mat-in-tube'; HAW=O+'hawthorne-mat-in-tube'; PAL=O+'palomino-mat-in-tube'
 RN={'DB':'Bird & Bamboo Dark Blue','OAK':'Peace Love Mahjong Oak','BURL':'Peace Love Mahjong Acrylic Burlwood','PINK':'Peace Love Mahjong Pink',
     'AVO':'Bird & Bamboo Avocado','NAVY':'Mahjong Register Admiral Navy','BASIL':'Bird & Bamboo Basil','MFI':'My Fair Mahjong Indigo Blue',
-    'TORT':'Oh My Mahjong Tortoise Shell','WHITE':'Oh My Mahjong White Acrylic','BBC':'Bird & Bamboo Cornflower Blue','CORN':'Miss Mahjong Cornflower Blue Scalloped'}
-SHOTS=[('lily',LILY,'DB','table'),('hawthorne',HAW,'OAK','table'),('palomino',PAL,'BURL','table'),
-('heron-landing','www.mahjong-moxie.com/heron-landing-mat','OAK','table'),('garden-party-meadow','myfairmahjong.com/mat-garden-party-meadow','PINK','table'),
-('cherry-blossom-jade','missmahjong.com/cherry-blossom-mahjong-playing-mat-jade','PINK','table'),
-('peacock-garden','brittmillsdesign.com/peacock-garden-neoprene-mahjong-mat-arriving-late-october','NAVY','table'),
-('sapphire-blue-garden','www.bespokemahjong.com/sapphireblue-garden-mat-copy','BASIL','table'),
-('bamboo-lotus','letsbebesties.com/bamboo-lotus-neoprene-mahjong-mat','MFI','table'),
+    'TORT':'Oh My Mahjong Tortoise Shell','HOTP':'Oh My Mahjong Hot Pink','LIME':'Bird & Bamboo Lime Green','MACP':'My Fair Mahjong Macaron Pink','LPINK':'Peace Love Mahjong Light Pink','KELLY':'Bird & Bamboo Kelly Green','MACB':'My Fair Mahjong Macaron Blue','CHART':'Peace Love Mahjong Chartreuse','WHITE':'Oh My Mahjong White Acrylic','BBC':'Bird & Bamboo Cornflower Blue','CORN':'Miss Mahjong Cornflower Blue Scalloped'}
+# Dec 6 7:15pm (Tiffany: 'you went rogue and just picked mats... I pick an order for a reason'): the hook = HER album order
+# (config/album-records/beaumont.json her_picks_ok, first 9), each with the FIRST rack from her Dec 1 rack notes (config/mat-rack-memory.json).
+SHOTS=[('lily',LILY,'DB','table'),('elysium',O+'elysium-mat-in-tube','HOTP','table'),('palomino',PAL,'BURL','table'),
+('larkspur',O+'larkspur-mat-in-tube','LIME','table'),('jade',O+'jade-mat-in-tube','MACP','table'),('serendipity',O+'serendipity-mat-in-tube','LPINK','table'),
+('birdie-green','alb:coquette:Birdie Green','KELLY','table'),('isla',O+'isla-mat-in-tube','MACB','table'),('hampton',O+'hampton-mat-in-tube','CHART','table'),
 ('view-close',LILY,'DB','close'),('view-aerial',LILY,'DB','aerial'),
 ('rack-tort',LILY,'TORT','table'),('rack-white',LILY,'WHITE','table'),('rack-corn',LILY,'CORN','table')]
 CARDS=[('card-0',LILY,['DB'],'phone|sticker'),('card-1',LILY,['DB'],'tri'),('card-2',HAW,['OAK'],'tri'),('card-3',LILY,['DB'],'table@aerial')]

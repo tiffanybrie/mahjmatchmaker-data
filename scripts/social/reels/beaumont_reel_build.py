@@ -36,7 +36,7 @@ sys.path.insert(0, R + 'scripts/social'); import fym_headline as FH
 d.rectangle((0, 262, 1080, 352), fill=im.getpixel((20, 300))); FH.draw_fym(d, 540, 334, s, NAVY)
 ok_, bots_ = FH.check_baseline(im, (100, 262, 980, 352), NAVY); assert ok_, ('Find Your Mat-ch baseline off', bots_)
 F['01-cta'] = im
-HOOK = ['lily', 'heron-landing', 'hawthorne', 'cherry-blossom-jade', 'palomino', 'peacock-garden', 'garden-party-meadow', 'sapphire-blue-garden', 'bamboo-lotus']
+HOOK = ['lily', 'elysium', 'palomino', 'larkspur', 'jade', 'serendipity', 'birdie-green', 'isla', 'hampton']   # HER album order (her_picks_ok 1-9), Dec 6 7:15pm
 for i, m in enumerate(HOOK): F[f'{i + 2:02d}-hook-{m}'] = screen('hook-hawthorne.png', m + '.png', 390)
 n = 11
 for raw, l1, l2 in [('lily', 'Choose your view', 'Table'), ('view-close', 'Choose your view', 'Up close'), ('view-aerial', 'Choose your view', 'Aerial'),
