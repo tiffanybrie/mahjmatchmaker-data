@@ -106,7 +106,13 @@ here = os.path.dirname(os.path.abspath(__file__)); os.makedirs(here + '/preview'
 json.dump(schema, open(here + '/faq-schema.json', 'w'), indent=1, ensure_ascii=False)
 page = f'<h1>{H1}</h1>\n<p class="mmfaq-intro">{INTRO}</p>\n' + ''.join(
     f'<h2>{g}</h2>\n' + ''.join(f'<h3 id="{slug(q)}">{html.escape(q)}</h3>\n<p>{a}</p>\n' for q, a in qs) for g, qs in G)
-block = f'<div class="mmfaq">\n{page}</div>\n<script type="application/ld+json">{json.dumps(schema, ensure_ascii=False)}</script>\n'
+STYLE = ('<style>.fe-block:has(.mm-privacy){grid-column:2 / -2 !important}</style>'
+         '<style>.mm-privacy{background:#fffaf5;color:#283445;border-radius:18px;padding:28px 24px;box-sizing:border-box;line-height:1.6;font-size:16px}'
+         '.mm-privacy p,.mm-privacy li{color:#283445}.mm-privacy a{color:#c8325f}.mm-privacy h1{color:#05468a;margin:0 0 .3em;font-size:2em;line-height:1.15}'
+         '.mmfaq h2{color:#05468a;font-size:1.45em;line-height:1.2;margin:1.5em 0 .2em;padding-top:.9em;border-top:2px solid #f1dfe6}'
+         '.mmfaq h3{font-family:inherit;font-style:normal;font-weight:700;font-size:1.05em;line-height:1.4;letter-spacing:0;text-transform:none;color:#283445;margin:1.1em 0 .2em;scroll-margin-top:110px}'
+         '.mmfaq p{margin:0 0 .6em}.mmfaq-intro{font-size:1.05em}</style>')  # live card look kept from the old /faq block (Dec 7 save)
+block = f'{STYLE}<div class="mm-privacy mm-faq mmfaq" style="max-width:760px;margin:0 auto;">\n{page}</div>\n<script type="application/ld+json">{json.dumps(schema, ensure_ascii=False)}</script>\n'
 open(here + '/faq-block.html', 'w').write(block)
 n = sum(len(qs) for _, qs in G); links = sorted(set(re.findall(r'href="([^"]+)"', page)))
 assert len(TITLE) <= 60 and len(DESC) <= 160, (len(TITLE), len(DESC))
