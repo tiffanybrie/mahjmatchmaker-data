@@ -97,13 +97,15 @@ ORDER = [
 used = [q for _, qs in ORDER for q in qs]
 assert sorted(used) == sorted(Q), set(Q) ^ set(used)
 G = [(g, [(q, Q[q]) for q in qs]) for g, qs in ORDER]
+slug = lambda q: re.sub(r'[^a-z0-9]+', '-', q.lower().replace("'", '')).strip('-')
+assert len({slug(q) for q in Q}) == len(Q)
 strip = lambda s: re.sub(r'<[^>]+>', '', s)
 schema = {'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [
     {'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for _, qs in G for q, a in qs]}
 here = os.path.dirname(os.path.abspath(__file__)); os.makedirs(here + '/preview', exist_ok=True)
 json.dump(schema, open(here + '/faq-schema.json', 'w'), indent=1, ensure_ascii=False)
 page = f'<h1>{H1}</h1>\n<p class="mmfaq-intro">{INTRO}</p>\n' + ''.join(
-    f'<h2>{g}</h2>\n' + ''.join(f'<h3>{html.escape(q)}</h3>\n<p>{a}</p>\n' for q, a in qs) for g, qs in G)
+    f'<h2>{g}</h2>\n' + ''.join(f'<h3 id="{slug(q)}">{html.escape(q)}</h3>\n<p>{a}</p>\n' for q, a in qs) for g, qs in G)
 block = f'<div class="mmfaq">\n{page}</div>\n<script type="application/ld+json">{json.dumps(schema, ensure_ascii=False)}</script>\n'
 open(here + '/faq-block.html', 'w').write(block)
 n = sum(len(qs) for _, qs in G); links = sorted(set(re.findall(r'href="([^"]+)"', page)))

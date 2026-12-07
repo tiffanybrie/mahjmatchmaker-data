@@ -30,6 +30,8 @@ swap(f"The Oh My Mahjong discount code is MAHJMATCH, verified {old_short}. " + h
 
 # ---- 2. small fixes ----
 swap('opens with my colour card', 'opens with my color card')
+# needs the new /faq published first (her yes Dec 7 6:04am): its "What is a match album?" answer carries this id
+swap('<p>I&rsquo;ve made a match album for every Oh My Mahjong tile set, including', '<p>I&rsquo;ve made <a href="/faq#what-is-a-match-album">a match album</a> for every Oh My Mahjong tile set, including')
 swap('Oh My Mahjong&rsquo;s long mat bags are well made', 'Oh My Mahjong&rsquo;s <a href="https://ohmymahjong.com/discount/MAHJMATCH?redirect=%2Fcollections%2Fmat-storage-bags" target="_blank" rel="sponsored noopener">long mat storage bags</a> are well made')
 # albums: brand name in every alt (image search), and a tighter grid so the FAQ comes sooner
 _n = len(re.findall(r' mahjong tiles with matching mats and racks" loading="lazy" width="300" height="375"', s)); assert _n == 41, _n
