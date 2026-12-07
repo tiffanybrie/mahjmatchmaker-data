@@ -22,3 +22,11 @@ Owner: the rebuild session. Branch: `rebuild` (never merge before switch-over). 
 - Dependency to fix (Main's job, a task-prompt edit): Duet's "Google codes watchdog" Part B reads HQ aioCloud/<today> (index, -b1..b4, -q docs) and reports a miss when there are no counted rows. If Main writes results somewhere else or in another shape, that watchdog will report a miss every 3:20pm run. Either Main keeps writing the same aioCloud docs and fields, or the watchdog's Part B is repointed.
 - Keep the rule: a blocked or unread check is "not checked", never a zero.
 - Rebuild ledgers (steps 2-4) should list the Google check owner as Main, not Duet.
+
+## Dec 7: Duet decision rule (Tiffany)
+Tiffany's experience: Duet breaks down under complexity, gives wrong answers, and its model can't be controlled from here. It does well on simple single-purpose prompts. So Duet earns jobs by proof, not by default.
+- Scorecard per Duet task, last 14 days: ran / finished / output correct (spot-checked by the rebuild session against the real source, never Duet's self-report). Seen so far: first sign-in answer wrong on Dec 7 (said only ShopMy; Squarespace too); Dec 5 7:20pm and 10:20pm Google runs did not fire; Google runs blocked all of Dec 6.
+- Keep a job on Duet only after a month of verified clean runs. Otherwise it moves to a Sonnet cloud task in the project (Main builds it; Tiffany approves each prompt; run beside Duet's copy for 2 days first).
+- Duet reports; it never decides.
+- Signed-in cloud browser: Squarespace held since at least Nov 17, ShopMy for days. UpPromote and GoAffPro dropped; cause UNKNOWN (one test, Dec 5, 3h40m). Earlier laptop sign-ins dropped too (Oct 29, Oct 31, Dec 3). Money-in-cloud on Duet only started Dec 5 per the record seen; Duet's earlier money history not checked. Do not write "UpPromote ends sessions" as fact.
+- Phone notifications are the one thing Duet does that project tasks are unproven at; test before retiring anything.
