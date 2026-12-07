@@ -1,6 +1,5 @@
 # HER ASKS: things Tiffany told Claude directly to do. Worked BEFORE anything Claude thought of itself, oldest first.
 # One line per ask: `- asked <YYYY-MM-DD HH:MM> | <what, in her words> | <exact next step>`. Delete the line only when it is done and she can see it.
 # scripts/checks/next_job.py reads this file. Every wake and every turn starts with it. (Dec 5 2026: Beaumont's kit fell off the wake chain after 3 wakes.)
-- asked 2026-12-03 12:00 | Homepage batch, what is LEFT: the hero headline splits "Find Your Mat-" / "ch™ is here" on iPhones while Safari's bars show (390x664; fine at 375x667, 390x844, 393x852, 414x896, 430x932, 360x780). Fix = swap the hyphen in the H1 for a non-breaking hyphen (U+2011; Shrikhand renders it, tested), one save in the Squarespace editor, then re-run the phone render. DONE Dec 6: phone look of the whole live page at 390px (no sideways scroll, no broken images, 45+ in both spots, footer centred); FAQ page reads "45+ partner brands" (read back by curl) | BLOCKED: her yes to edit the homepage headline (asked in chat + hq/now ten Dec 6 10:45am)
 
 - asked 2026-12-05 23:33 | 12 Tile Sets of Christmas Day 9 (Wed Dec 9) has no album now that Merry Merry is cancelled and Confetti is not Christmas | BLOCKED: which Christmas tile set she wants for Day 9 (asked in chat Dec 5 11:40pm)

@@ -20,3 +20,7 @@
 ## 7:15-7:20pm: Beaumont social used Claude's mat picks, not her order; colour card top 3 wrong; not in the Sadie Jane OMM format; In Full Bloom in the cross-brand section
 - Why: reel/field scripts had hand-typed mat lists; the colour card top 3 was hand-set (Larkspur) and the record's her_picks_ok is her ROUND 1 order (stale; the final round-3 order lives in assets/cards/<set>/manifest.json); the album builder split OMM by brand field only, so an OMM collab sold by Tuckernuck fell out; the Sadie Jane OMM format (3 OMM racks, soulmate in FYM, 2 top-8 OMM slides, all-OMM reel) was never written down as the rule for OMM sets.
 - Fix: scripts/checks/her_order_check.py (colour card + profile field must follow the manifest order) run by intro_framed before every build; beaumont_omm_tables.py + raws read the manifest order; album builder treats any 'Oh My Mahjong' in the mat name as OMM. Rebuilt: colour card (Lily, Hawthorne, Palomino), album page live (24 OMM incl. In Full Bloom), carousel 9 + stories 9 + reel (24 OMM) in HQ Social.
+
+## Homepage headline fix sat 80h as an 'OK to make that edit? (yes/no)' card
+- Why: Main turned part of her own Dec 3 homepage directive into a new yes/no ask (exactly the 'on her yes' step her Dec 5 10:35pm rule bans), and next_job showed it as BLOCKED-ish so nobody did it.
+- Fix: done (U+2011 in the H1, live 8:40pm, Shrikhand renders it). Rule already in CLAUDE.md; no new rule (frozen). The HQ card is removed.
