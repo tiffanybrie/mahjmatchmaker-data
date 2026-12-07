@@ -78,3 +78,8 @@ Method note: the favorites menu only updates after a reload, so each add was con
 - Spools: still no Instagram link anywhere on spools.com; not followed (never guess).
 - Dec 2 ~7:30pm: favorites were at the 50 cap. REMOVED @mahjongrowandco from favorites (Mahjong Row is a removed brand in code-truth removed_brands; still followed). ADDED @mahjilune (partner), reload-confirmed. Favorites = 50.
 - Dec 4 ~2:20pm: @sweetjojomahjong already followed (286 following them, "Following" shown). "Add to favorites" did NOT stick (50 cap). Web IG has no favorites-only list: needs the IG app/Following > Favorites view to drop one non-partner/ShopMy-only favorite (partners have first claim), then favorite @sweetjojomahjong. Left on OVERDUE.
+
+## Dec 7 (Monday brand watch, Chrome signed in as @mahjmatchmaker)
+- New partners since Nov 30: Lemondrop (Nov 30), Bird Bam Tiles + Mahjilune (Dec 2) already followed + favorited (see above). No new partner or ShopMy brand this week (ShopMy adds were The Mahjong House mats, brand already in ig-handles.json). Bloomjong is still only APPLIED (GoAffPro pending), nothing to follow yet.
+- @sweetjojomahjong: followed; favorite still not stuck (50 cap). Unchanged: needs the IG app Following > Favorites view to drop one non-partner/ShopMy-only favorite. Stays on OVERDUE.
+- Sunday Mahjong read in Chrome: grid is all reels (small-business reality, nutcracker tiles, tartan racks, mats feature); no dates shown. Non-partner, so not on the reshare list. Reshares list written to hq/social (Dec 7 week).
