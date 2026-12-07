@@ -30,6 +30,14 @@ swap(f"The Oh My Mahjong discount code is MAHJMATCH, verified {old_short}. " + h
 
 # ---- 2. small fixes ----
 swap('opens with my colour card', 'opens with my color card')
+swap('My verdict: love the tile cubes, mixed feelings on mat totes.', 'My verdict: love the zippered tile bags, mixed feelings on mat totes.')
+SB = 'https://cdn.shopify.com/s/files/1/0680/9639/3500/files/'
+BAGS = [('Cognac','cognac','cognac-tile-storage-bag-8428406.jpg'),('Olive','olive','olive-tile-storage-bag-6950695.jpg'),('Mint','mint','jasmine-starter-kit-3646756.jpg'),
+        ('Coral','coral','coral-tile-storage-bag-3964954.jpg'),('Lavender','lavender','lavender-tile-storage-bag-7872928.jpg')]
+BAGROW = ('<h4 id="favorite-bags">My favorite Oh My Mahjong tile bags</h4>\n<div class="tiles mats swipe">\n' + '\n'.join(
+    f'<div><a href="https://ohmymahjong.com/discount/MAHJMATCH?redirect=%2Fproducts%2F{h}-tile-storage-bag" target="_blank" rel="sponsored noopener"><img src="{SB}{f}?width=700" alt="Oh My Mahjong {n} zippered tile storage bag" loading="lazy"><span>{n}</span></a></div>'
+    for n, h, f in BAGS) + '\n</div>\n')
+swap('and I own all of them.</p>', 'and I own all of them.</p>\n' + BAGROW)
 swap('mats and racks by colour', 'mats and racks by color')
 swap('41 albums and 1,076 mat matches so far', '40+ albums and 1,500+ mat matches so far')
 swap('along with the <a href="https://www.ohmymahjong.com/discount/MAHJMATCH?redirect=%2Fcollections%2Floveshackfancy-x-omm" target="_blank" rel="sponsored noopener">LoveShackFancy collab</a>.',
