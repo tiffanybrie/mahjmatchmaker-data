@@ -1601,7 +1601,7 @@
    "new": true,
    "buy": "https://letsbebesties.com/products/leopard-andy-albert-artist-collective-mahjong-mat",
    "url": "https://letsbebesties.com/products/leopard-andy-albert-artist-collective-mahjong-mat",
-   "img": "https://cdn.shopify.com/s/files/1/0717/6178/9088/files/AndyAlbertLeopard-1.jpg?v=1796171151",
+   "img": "https://cdn.shopify.com/s/files/1/0717/6178/9088/files/AA_Leopard_in_grass_33.png?v=1796578619",
    "source": "store",
    "source_kind": "store",
    "added_by": "brand_watch_autoadd (store read, no judgement step)",
@@ -5381,6 +5381,7 @@
    "what": "Buy one mat, get the second 50% off. Ends tonight, Sat 12/5 (taken off in the cart).",
    "time": "Ends tonight, Sat 12/5",
    "ends": "2026-12-05",
+   "hidden": true,
    "buy": "https://mahjmood.com/collections/mats",
    "url": "https://mahjmood.com",
    "source": "Mahj Mood homepage banner Sat 12/5",
@@ -5562,7 +5563,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-06T13:45",
+ "updated": "2026-12-07T00:05",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
