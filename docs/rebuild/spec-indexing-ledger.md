@@ -31,3 +31,12 @@
 
 ## Tiffany's account: the model switch nobody warned her about (Dec 7)
 Her view: the plan needed Main back on Fable for the noon OMM + FAQ indexing task. She was never told the plan would fail if she did not switch the model, so she assumed it was all on track and only saw the failure late in the afternoon. Rebuild rule drawn from it: a plan that depends on a model, mode or setting being changed by her must say so at the moment the plan is made, and the run must check its own model at start and report "wrong model" at once, not fail silently.
+
+## Main's change, Dec 7 6:30pm ET (answers part of paste item 9)
+- trig_01SsXN6bb2PkhD2VTYCDTEdL is now "Code pages + indexing sittings (1st-10th + Mondays)", ON, cron 3:47pm ET on days 1-10 and every Monday (next Dec 8, 9, 10, 14). Prompt replaced and re-signed; it is the ONLY submitter and follows docs/google/INDEXING-RUN.md (file wins over prompt).
+- Defined by files on partner-catalogs-sqsp: INDEXING-RUN.md, INDEXING-LEDGER.md, indexing_slots.py. Hook: docs/google/INDEXING-HQ.md (not yet created) will point the task at the HQ store when ready.
+- Model still Sonnet 5.5 (cannot be patched from a chat). Main will read the Dec 8 run and report if Sonnet did it cleanly.
+- Loose end: one-off wake trig_01V8LDdFViEDDVjEcDpkhH6B (Dec 8 3:45pm) could not be switched off; Main will not submit.
+- First run list (Dec 8 3:47pm): /faq, then code pages still on November dates; 10 slots free about 3:15-3:43pm. Hand-work pages excluded.
+- Rebuild's slot checker now reads Main's live ledger by default. Still open: the HQ store (INDEXING-HQ.md).
+- Check after Dec 8 3:47pm run: indexing_slots.py (contradiction check) and the ledger for 'FAIL' short-day items.
