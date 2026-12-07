@@ -16,7 +16,7 @@ Rules for this branch:
 | 2 | Album and content ledger, Beaumont as row 1, launch gate reads it | Dec 7 | first version built (ledger-albums.md + gate); live-site steps verified, 7 steps still unverified |
 | 3 | Partner ledger as the source (from the Dec 3 draft) | Dec 8 | first version built (ledger-partners.md): 47 live code pages read; 19 lack the FAQ date, 1 lacks the verified line; joins to link routes, payouts and Instagram still to do |
 | 4 | Product ledger with an owner and a daily number | Dec 9 | first version built: daily number = 63 (product-ledger-report.md); owner proposed, needs Tiffany approval |
-| 5 | Daily drain: oldest doable items first, count closed / added / left | Dec 9 | not started |
+| 5 | Daily drain: oldest doable items first, count closed / added / left | Dec 9 | first version built Dec 7 (drain-log.md: Dec 7 closed 37, added 0; oldest doable list) |
 | 6 | Proof-of-run table + short front door | Dec 10 | not started |
 | 7 | One-page rules file, history kept word for word | Dec 11 | not started |
 | 8 | Ten-question test | Dec 12 | not started |
