@@ -30,3 +30,10 @@ Tiffany's experience: Duet breaks down under complexity, gives wrong answers, an
 - Duet reports; it never decides.
 - Signed-in cloud browser: Squarespace held since at least Nov 17, ShopMy for days. UpPromote and GoAffPro dropped; cause UNKNOWN (one test, Dec 5, 3h40m). Earlier laptop sign-ins dropped too (Oct 29, Oct 31, Dec 3). Money-in-cloud on Duet only started Dec 5 per the record seen; Duet's earlier money history not checked. Do not write "UpPromote ends sessions" as fact.
 - Phone notifications are the one thing Duet does that project tasks are unproven at; test before retiring anything.
+
+## Dec 7: code pages and Duet (Tiffany)
+- Duet never edits or judges code pages (history: asked "do all dates agree?" repeatedly, answered yes without reading the whole page). Code-page edits stay with Main on Fable, one page at a time, with the front-door standard check as the gate.
+- A model never answers a pass/fail question on its own. A script prints every value it found (all five date spots per page: visible line, FAQ, description, hidden WebPage dateModified, hidden FAQ text) and the model only relays it. TODO for the rebuild: check scripts/checks/code_page_standard_check.py and live_codes_check.py print every date, not just pass/fail; replace Duet's daily date-match check with that script output.
+- Fable usage: let scripts do date-reading so Fable is spent on judgment only.
+- ShopMy linking matters (keeps Find Your Mat-ch current). Old pattern: Ops chat on Sonnet using the browser, run at her prompt. Open: can a Sonnet project task hold a ShopMy sign-in and run on a schedule? Ask Main; test before retiring Duet's ShopMy sign-in.
+- Cloud browser is in beta in regular Claude too, so Duet's sign-in edge may be short-lived.
