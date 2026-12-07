@@ -473,19 +473,32 @@ button{font-family:inherit;color:inherit}
    if(b+1<CFG.bases.length)return getJSON(rel,b+1,0);
    if(n<2)return new Promise(function(ok){setTimeout(ok,700*(n+1));}).then(function(){return getJSON(rel,0,n+1);});
    fails++;throw e;});}
- function get(ci){if(loaded[ci])return Promise.resolve();if(inflight[ci])return inflight[ci];dem++;
-  return inflight[ci]=getJSON(cn[ci]).then(function(o){var ks=[];for(var k in o){store[k]=o[k];ks.push(k);}loaded[ci]=1;delete inflight[ci];dem--;changed(ks);},
-   function(e){delete inflight[ci];dem--;throw e;});}
- function changed(ks){clearTimeout(swapT);swapT=setTimeout(swap,30);for(var i=0;i<listeners.length;i++){try{listeners[i](ks);}catch(e){}}}
- function swap(){try{var d=W.document;if(!d||!d.querySelectorAll)return;
+ /* chunk queue: at most 6 requests at once; explicit waits (card canvases) first (3), then what the visible screen shows (2, re-checked on every scan so a
+    screen the shopper already left is dropped), then idle prefetch (0) */
+ var MAXC=6,act=0,pend={},seqn=0,scanId=0;
+ function get(ci,pri){pri=pri||0;if(loaded[ci])return Promise.resolve();var r=pend[ci];
+  if(r){if(pri>r.pri)r.pri=pri;if(pri===2)r.stamp=scanId;return inflight[ci];}
+  r={ci:ci,pri:pri,seq:++seqn,started:false,stamp:scanId};r.p=new Promise(function(res,rej){r.res=res;r.rej=rej;});
+  pend[ci]=r;inflight[ci]=r.p;dem++;pump();return r.p;}
+ function done(r){delete pend[r.ci];delete inflight[r.ci];dem--;act--;}
+ function pump(){while(act<MAXC){var best=null;for(var c in pend){var r=pend[c];if(r.started)continue;if(r.pri===2&&r.stamp!==scanId)continue;
+   if(!best||r.pri>best.pri||(r.pri===best.pri&&r.seq<best.seq))best=r;}
+  if(!best)return;var q=best;q.started=true;act++;
+  getJSON(cn[q.ci]).then(function(o){var ks=[];for(var k in o){store[k]=o[k];ks.push(k);}loaded[q.ci]=1;done(q);q.res();changed(ks);pump();},
+   function(e){done(q);q.rej(e);pump();});}}
+ function schedSwap(ms){if(swapT)return;swapT=setTimeout(function(){swapT=0;swap();},ms);}
+ function changed(ks){schedSwap(30);for(var i=0;i<listeners.length;i++){try{listeners[i](ks);}catch(e){}}}
+ function vis(el){try{var r=el.getBoundingClientRect(),H=W.innerHeight||800,Wd=W.innerWidth||800;return r.width>0&&r.height>0&&r.bottom>-H*.5&&r.top<H*1.5&&r.right>-Wd*.5&&r.left<Wd*1.5;}catch(e){return true;}}
+ function swap(){try{var d=W.document;if(!d||!d.querySelectorAll)return;scanId++;var left=0;
   var im=d.querySelectorAll('img[src^="data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20data-fym="]');
-  for(var i=0;i<im.length;i++){var k=keyOf(im[i].getAttribute('src'));if(!k)continue;note(k);if(k in store)im[i].setAttribute('src',store[k]);else want(k);}
+  for(var i=0;i<im.length;i++){var k=keyOf(im[i].getAttribute('src'));if(!k)continue;note(k);if(k in store)im[i].setAttribute('src',store[k]);else{left++;if(vis(im[i]))want(k,2);}}
   var st=d.querySelectorAll('[style*="data-fym="]');
-  for(var j=0;j<st.length;j++){var s=st[j].getAttribute('style');var n=s.replace(/data:image\/svg\+xml,%3Csvg%20xmlns=%27http:\/\/www\.w3\.org\/2000\/svg%27%20data-fym=%27([^%]+)%27[^)"']*/g,function(m,kk){note(kk);if(kk in store)return store[kk];want(kk);return m;});if(n!==s)st[j].setAttribute('style',n);}
+  for(var j=0;j<st.length;j++){var s=st[j].getAttribute('style');var n=s.replace(/data:image\/svg\+xml,%3Csvg%20xmlns=%27http:\/\/www\.w3\.org\/2000\/svg%27%20data-fym=%27([^%]+)%27[^)"']*/g,function(m,kk){note(kk);if(kk in store)return store[kk];left++;if(vis(st[j]))want(kk,2);return m;});if(n!==s)st[j].setAttribute('style',n);}
+  pump();if(left)schedSwap(800);
  }catch(e){}}
  function real(s){var k=keyOf(s)||s;if(k in store)return Promise.resolve(store[k]);var e=idx[k];if(!e)return Promise.resolve(s);
-  return get(e[0]).then(function(){return store[k]!==undefined?store[k]:s;},function(){return s;});}
- var seen={};function note(k){if(idx[k]&&!seen[k]){seen[k]=1;if(log.length<4000)log.push(k);}}function want(k){var e=idx[k];if(!e)return;note(k);if(loaded[e[0]]||inflight[e[0]])return;get(e[0]).catch(function(){});}
+  return get(e[0],3).then(function(){return store[k]!==undefined?store[k]:s;},function(){return s;});}
+ var seen={};function note(k){if(idx[k]&&!seen[k]){seen[k]=1;if(log.length<4000)log.push(k);}}function want(k,pri){var e=idx[k];if(!e)return;note(k);if(loaded[e[0]])return;get(e[0],pri||2).catch(function(){});}
  var IMG=new Proxy(Object.create(null),{
   get:function(t,k){if(typeof k!=='string')return undefined;
    if(k in store){var v=store[k];if(typeof v==='string'){var kk=keyOf(v);if(kk&&kk in store)return store[kk];}return v;}
@@ -496,7 +509,7 @@ button{font-family:inherit;color:inherit}
   ownKeys:function(){var o=Object.keys(idx);for(var k in store)if(!(k in idx))o.push(k);return o;},
   getOwnPropertyDescriptor:function(t,k){if(!(k in store||k in idx))return undefined;return{value:IMG[k],writable:true,enumerable:true,configurable:true};}});
  W.IMG=IMG;
- try{if(W.MutationObserver&&W.document){var mo=new W.MutationObserver(function(){clearTimeout(swapT);swapT=setTimeout(swap,60);});var go=function(){if(W.document.documentElement)mo.observe(W.document.documentElement,{childList:true,subtree:true,attributes:true,attributeFilter:['src','style']});};if(W.document.documentElement)go();else W.document.addEventListener('DOMContentLoaded',go);}}catch(e){}
+ try{if(W.MutationObserver&&W.document){var mo=new W.MutationObserver(function(){schedSwap(60);});var go=function(){if(W.document.documentElement){mo.observe(W.document.documentElement,{childList:true,subtree:true,attributes:true,attributeFilter:['src','style','class','hidden']});W.addEventListener('scroll',function(){schedSwap(120);},{capture:true,passive:true});}};if(W.document.documentElement)go();else W.document.addEventListener('DOMContentLoaded',go);}}catch(e){}
  /* new Image().src = placeholder: wait for the real photo (the card + Table view canvases must never draw a placeholder). A photo already in the page keeps the placeholder until the swap. */
  try{if(typeof HTMLImageElement!=='undefined'){var d0=Object.getOwnPropertyDescriptor(HTMLImageElement.prototype,'src');
   if(d0&&d0.set&&!HTMLImageElement.prototype.__fym){Object.defineProperty(HTMLImageElement.prototype,'src',{configurable:true,enumerable:d0.enumerable,get:d0.get,
@@ -520,7 +533,7 @@ button{font-family:inherit;color:inherit}
  function step(){if(W.document&&document.hidden){setTimeout(step,2500);return;}if(dem>0){setTimeout(step,300);return;}
   if(!RK&&!rkP){rkLoad().then(function(){sched(step);},function(){sched(step);});return;}
   while(ip<CFG.order.length&&(loaded[CFG.order[ip]]||inflight[CFG.order[ip]]))ip++;if(ip>=CFG.order.length)return;
-  get(CFG.order[ip]).then(function(){sched(step);},function(){setTimeout(step,3000);});}
+  get(CFG.order[ip],0).then(function(){sched(step);},function(){setTimeout(step,3000);});}
  function startIdle(){if(idleOn)return;idleOn=true;if(CFG.noidle||W.__FYMNOIDLE||!W.fetch)return;
   /* the rankings are small enough to fetch even on a slow line; photo prefetch is not */
   if(slow()){rkLoad().catch(function(){});return;}
@@ -529,7 +542,7 @@ button{font-family:inherit;color:inherit}
   stats:function(){var n=0;for(var i=0;i<cn.length;i++)if(loaded[i])n++;return{chunks:cn.length,loaded:n,inflight:Object.keys(inflight).length,rank:!!RK,syncRank:sync,fails:fails,asked:log.length,ms:Date.now()-t0};},
   log:log,cfg:CFG,order:CFG.order};
  /* first-screen photos start downloading now, in parallel with the page's own code */
- if(W.fetch)(CFG.first||[]).forEach(function(ci){get(ci).catch(function(){});});
+ if(W.fetch){Promise.all((CFG.first||[]).map(function(ci){return get(ci,3).catch(function(){});})).then(function(){rkLoad().catch(function(){});});}
  if(W.document&&document.readyState!=='loading')startIdle();else if(W.addEventListener)W.addEventListener('load',startIdle);
  W.__imgsReady=true;
 })();
