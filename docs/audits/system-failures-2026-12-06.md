@@ -47,3 +47,9 @@
 - Two racks on one table: Table view drew the 2nd rack pick on two sides. Her rule: one rack on all four sides unless it is a multi-colour set. 1.25.15: rack2 removed in Table view and on the card image.
 - Pink racks: 'clear' beside 'pink' counted as neutral, and the colour score never checked the mat's colour list. 1.25.15: a coloured rack is only suggested when the mat has that colour.
 - 1.25.15 is in independent QA; ships on SHIP.
+
+## Phantom Splash of Color order (Dec 6 7:41pm), second time (Dec 5 one was removed at 8:42pm)
+- Evidence the sales check had: ONE "new earnings" email in tiffanybrie@ at 7:41pm that it labelled Splash. No dashboard row. Her screenshots 9:22pm: Splash's commission page shows nothing after Dec 1; Bam Bird's shows #39059 $66.60 at 7:28pm. The email was Bam Bird's.
+- Why it got through: the sales check names the brand of a tiffanybrie@ order email from the email's look, not from the sender/brand in it, and nothing checks a "?" row against a second source before it goes on HQ.
+- Fixed now: Dec 6 $921.54 (Bam Bird $99.90 from 2), Dec 5 closed $807.73 (Bam Bird $136.08 from 7), Splash row removed, all amounts known. HQ shows "+N?" on the order count, not the commission (her 9:25pm).
+- Still to do (OVERDUE): the sales check must take the brand from the email's From/brand name only, and an email it cannot tie to a brand goes on HQ as "1 order, brand ?", never as a named brand.
