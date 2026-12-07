@@ -233,3 +233,6 @@ Query "oh my mahjong discount code" (caps and lower case), 6 AI Overview generat
 - DONE (one Squarespace save + SEO description, all five spots Dec 7, curl read-back, check PASS, ONE indexing request):
   1. bam-lets-mahjong-discount-code - Request indexing accepted ("Indexing requested") Dec 7.
   2. bespoke-mahjong-discount-code - Request indexing accepted Dec 7.
+  3. charleston-mahjong-club-discount-code - already Dec 1, kept its date (only the merged sentence was missing); indexing requested Dec 7.
+  4. bird-and-bamboo-discount-code - already Dec 1, kept its date; indexing requested Dec 7.
+  5. britt-mills-discount-code - already Dec 1, kept its date; indexing requested Dec 7.
