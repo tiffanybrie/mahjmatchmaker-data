@@ -53,3 +53,8 @@
 - Why it got through: the sales check names the brand of a tiffanybrie@ order email from the email's look, not from the sender/brand in it, and nothing checks a "?" row against a second source before it goes on HQ.
 - Fixed now: Dec 6 $921.54 (Bam Bird $99.90 from 2), Dec 5 closed $807.73 (Bam Bird $136.08 from 7), Splash row removed, all amounts known. HQ shows "+N?" on the order count, not the commission (her 9:25pm).
 - Still to do (OVERDUE): the sales check must take the brand from the email's From/brand name only, and an email it cannot tie to a brand goes on HQ as "1 order, brand ?", never as a named brand.
+
+## 11:05pm: a code was pinned on a page that does not carry it (Stylin Brunette / MAJMOM)
+- Miss: table told her TM10 and MAJMOM both come from the Stylin Brunette page. MAJMOM is Mah Jongg Mommas' code; her page lists only her own.
+- Why it got through: the row was built from a source chip ("Stylin Brunette +5") without opening the page. A "+N" chip names one of several sources.
+- Fix: research-list rule in 00p3: a code -> source row is written only after the source page was opened and the code read on it; otherwise the row says "source not opened".
