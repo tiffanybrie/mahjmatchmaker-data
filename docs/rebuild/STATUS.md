@@ -1,4 +1,5 @@
 # Rebuild status (newest first)
+- 2026-12-07 evening: indexing-ledger spec written from Main failure report (spec-indexing-ledger.md); Tiffany answered who moved the 3:07pm task (Main proposed, she said yes). Next: read Main stopgap script, build slot checker in rebuild.
 - 2026-12-07 (daily run): step 5 first version, drain-log.md (closed 37, added 0, oldest 15 doable items listed). Left: steps 6-8; DESK/HER-ASKS stale scan. Needs Tiffany: nothing new.
 - 2026-12-07: removed 37 settled lines from the live OVERDUE (archived word for word, live file 376 -> 339), rewrote the Fait a Main ask. Review lists for Tiffany/Main in STALE-CANDIDATES.md. Not yet scanned: DESK, HER-ASKS, HQ, Planoly drafts.
 - 2026-12-07: all open questions collected in docs/rebuild/FOR-TIFFANY.md. Main answered: Duet did money pulls until Nov 23; first drop Dec 5; cause unknown (matches Tiffany memory).
