@@ -54,7 +54,7 @@ def grid(i):
 def end():
     return doc(f"""
 <div class="cap" style="position:absolute;left:70px;right:70px;top:230px;text-align:center;font-size:96px;line-height:1.02">Which one<br>is your<br>mat-ch?</div>
-<div class="pf" style="position:absolute;left:110px;right:110px;top:620px;text-align:center;font-size:42px;line-height:1.3;color:#3c4f73">Set {e(SET)} on any of them, plus 1,500+ more mats,<br>in Find <span style="font-weight:600">Your</span> Mat-ch&trade; at mahjmatchmaker.com</div>
+<div class="pf" style="position:absolute;left:110px;right:110px;top:620px;text-align:center;font-size:42px;line-height:1.3;color:#3c4f73">Set {e(SET)} on any of them,<br>or on 1,500+ more mats,<br>in Find <span style="font-weight:600">Your</span> Mat-ch&trade;<br>at mahjmatchmaker.com</div>
 <div style="position:absolute;left:0;right:0;top:900px;text-align:center"><span class="pill">Code MAHJMATCH at Oh My Mahjong</span></div>""")
 
 async def main():
