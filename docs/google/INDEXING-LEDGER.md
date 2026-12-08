@@ -46,3 +46,4 @@ Not yet compiled: Nov 24 to Dec 2. Dec 3 lines marked UNCONFIRMED were logged as
 | 2026-12-07 15:38~ | /lets-be-besties-discount-code | daily task | OK | |
 | 2026-12-07 17:14 | /oh-my-mahjong-discount-code | Main | OK | after 17:10 save |
 | 2026-12-07 17:16 | /faq | Main | REFUSED | too early: 11 inside 24h |
+| 2026-12-08 15:49 | /faq | Main | OK | first request; last crawl before: N/A (Discovered, not indexed) |
