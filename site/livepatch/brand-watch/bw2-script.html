@@ -1,0 +1,21 @@
+<script>(function(){var root=document.getElementById('bw-top');if(!root||root.getAttribute('data-bw2'))return;root.setAttribute('data-bw2','1');root.className+=' bw2-js';
+var K='all',B='',OPEN={},LIM=6,sel=root.querySelector('#bw-brand'),tabs=[].slice.call(root.querySelectorAll('.bw2-tab')),secs=[].slice.call(root.querySelectorAll('.bw2-sec')),calw=root.querySelector('#calendar'),evs=[].slice.call(root.querySelectorAll('.bw2-ev'));
+var MAP={'new-this-week':'new','today':'new','just-dropped':'new','sales':'sale','sale':'sale','black-friday':'sale','big-sale':'sale','coming-soon':'soon','this-week':'soon','back-in-stock':'back','all':'all','bw-main':'all'};
+root.querySelectorAll('.bw2-row').forEach(function(r){if(r.querySelector('.bw2-more')){var b=document.createElement('button');b.type='button';b.className='bw2-tog';b.textContent='More';var m=r.querySelector('.bw2-meta'),g=m.querySelector('.bw2-go');m.insertBefore(b,g);}});
+secs.forEach(function(s){var b=document.createElement('button');b.type='button';b.className='bw2-showmore';b.setAttribute('data-o',s.getAttribute('data-k'));s.querySelector('.bw2-rows').appendChild(b)});
+function draw(){var tot=0,cnt={};
+secs.forEach(function(s){var k=s.getAttribute('data-k'),rows=[].slice.call(s.querySelectorAll('.bw2-row')),vis=rows.filter(function(r){return !B||r.getAttribute('data-b')===B}),show=(K==='all'||K===k)&&vis.length>0,lim=(K==='all'&&!OPEN[k])?LIM:1e9;cnt[k]=vis.length;tot+=vis.length;s.hidden=!show;
+rows.forEach(function(r){r.hidden=!((!B||r.getAttribute('data-b')===B)&&vis.indexOf(r)<lim)});
+s.querySelector('.bw2-n').textContent=vis.length;var sm=s.querySelector('.bw2-showmore');sm.hidden=!(show&&vis.length>lim);sm.textContent='Show all '+vis.length});
+tabs.forEach(function(t){var k=t.getAttribute('data-k');t.className='bw2-tab'+(k===K?' on':'');t.querySelector('span').textContent=k==='all'?tot:(cnt[k]||0)});
+var n=0;evs.forEach(function(v){var h=!!B&&v.getAttribute('data-b')!==B;v.hidden=h;if(!h)n++});if(calw)calw.hidden=!n}
+root.addEventListener('click',function(e){var t=e.target.closest?e.target.closest('.bw2-tab'):null;
+if(t){e.preventDefault();K=t.getAttribute('data-k');draw();var bar=root.querySelector('.bw2-bar');if(bar&&bar.getBoundingClientRect().top<0)bar.scrollIntoView();return}
+var o=e.target.closest('.bw2-showmore');if(o){OPEN[o.getAttribute('data-o')]=1;draw();return}
+var g=e.target.closest('.bw2-tog');if(g){var r=g.closest('.bw2-row');r.classList.toggle('open');g.textContent=r.classList.contains('open')?'Less':'More'}});
+sel.addEventListener('change',function(){B=sel.value;draw()});
+function hash(){var h=decodeURIComponent((location.hash||'').slice(1));if(!h){return}
+if(MAP[h]){K=MAP[h];B='';sel.value='';draw();var e=document.getElementById(h);if(e&&h!=='bw-main'&&h!=='all')setTimeout(function(){e.scrollIntoView()},0);return}
+var has=[].slice.call(sel.options).some(function(o){return o.value===h});if(has){B=h;K='all';sel.value=h;draw();var bar=root.querySelector('.bw2-bar');if(bar)bar.scrollIntoView()}}
+if(window.__bw2h)window.removeEventListener('hashchange',window.__bw2h);window.__bw2h=hash;window.addEventListener('hashchange',hash);draw();hash();
+})();</script>

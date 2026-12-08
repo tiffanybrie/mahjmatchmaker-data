@@ -103,7 +103,11 @@ if '--stores' in sys.argv or '--images' in sys.argv:   # [7] Nov 24 (Tiffany 10:
     # linked product's CURRENT images (/products/<handle>.json). This also catches the pre-launch photos that will break on launch day.
     import urllib.request
     B = open(R + 'site/livepatch/brand-watch/block.html').read()
-    cards = re.findall(r'<img class="bw-img" src="(https://cdn\.shopify\.com/[^"]+)"(?:(?!<img class="bw-img").)*?href="(https://[^"]+)"', B, re.S)
+    # Dec 7 2026: the redesigned block is one <article> per item; the photo is the first <img>, the product link the first products/ href in that article.
+    cards = []
+    for _a in B.split('<article')[1:]:
+        _i = re.search(r'<img[^>]*src="(https://cdn\.shopify\.com/[^"]+)"', _a); _h = re.search(r'href="(https://[^"]*products[^"]+)"', _a)
+        if _i and _h: cards.append((_i.group(1).replace('&amp;', '&'), _h.group(1).replace('&amp;', '&')))
     def chk(c):
         img, href = c; m = re.search(r'https://([^/]+)/(?:discount/[^?]+\?redirect=)?/?products/([^/?#"&]+)', href.replace('%2F', '/'))
         if not m: return None
@@ -115,6 +119,27 @@ if '--stores' in sys.argv or '--images' in sys.argv:   # [7] Nov 24 (Tiffany 10:
     with cf.ThreadPoolExecutor(8) as ex:
         for r in ex.map(chk, set(cards)):
             if r: fails.append(r)
+# [10] Dec 7 2026 (Tiffany: "some broken images... a continued problem on Brand Watch"; she approved the redesign on the condition that no item
+# shows an empty picture box): every <img> in the block that is about to be published must be https, answer 200 as an image of real size, and sit
+# in a picture box that has a photo in it. A background-image box, an empty src or a picture box with no <img> FAILS. (the loader's older
+# 'article count' + 200-only check in site_brand_watch_publish.py stays as a second net.)
+if '--stores' in sys.argv or '--images' in sys.argv or '--publish-check' in sys.argv:
+    import html as _hh
+    _B = open(R + 'site/livepatch/brand-watch/block.html').read()
+    _srcs = [_hh.unescape(u) for u in re.findall(r'<img\b[^>]*?\bsrc="([^"]*)"', _B)]
+    if re.search(r'<img\b(?![^>]*\bsrc=)', _B) or any(not u.strip() for u in _srcs): fails.append('[10] an <img> in the block has no src (empty picture box)')
+    if re.search(r'background-image\s*:\s*url|class="(?:bw2-th|bw2-im)"\s*>\s*</div>|class="bw2-th"\s*style', _B): fails.append('[10] the block has a picture box with no photo inside (background-image or empty box): text-only rows must have no box at all')
+    def _imgcheck(u):
+        if not u.startswith('https://'): return 'not https'
+        for _t in (1, 2):
+            r = subprocess.run(['curl', '-s', '-o', '/dev/null', '-L', '-A', 'Mozilla/5.0', '--max-time', '25', '-w', '%{http_code} %{content_type} %{size_download}', u], capture_output=True, text=True).stdout.split(' ')
+            if len(r) >= 3 and r[0] == '200' and r[1].lower().startswith('image/') and int(float(r[2])) >= 300: return 'ok'
+            last = ' '.join(r).strip()
+        return last or 'no answer'
+    _us = sorted(set(u for u in _srcs if u.strip()))
+    with cf.ThreadPoolExecutor(12) as _ex:
+        for _u, _c in zip(_us, _ex.map(_imgcheck, _us)):
+            if _c != 'ok': fails.append(f'[10] image does not load ({_c}): {_u[:140]}')
 # [4b] Dec 2 (Tiffany 10:57am: Let's Be Besties Black Friday, and other Black Friday cards with "no end date given", still showing
 # Wed Dec 2): a Black Friday card (bf, or 'Black Friday' in its text) is gone after Cyber Monday unless it states a later end date.
 _cm = datetime.date(TODAY.year, 11, 30) + datetime.timedelta(days=(0 - datetime.date(TODAY.year, 11, 30).weekday()) % 7)   # Cyber Monday = Mon on/after Nov 30
