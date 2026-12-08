@@ -1,0 +1,8 @@
+{
+ "_about": "Captions Tiffany wrote herself (dating-profile carousels). content_lint skips ONLY the 350-char length check for these paths; every other rule still runs.",
+ "paths": [
+  "assets/social/catchup-dec08/2-lagoon-carousel.txt",
+  "assets/social/catchup-dec08/4-mulberry-carousel.txt",
+  "assets/social/catchup-dec08/6-beaumont-carousel.txt"
+ ]
+}

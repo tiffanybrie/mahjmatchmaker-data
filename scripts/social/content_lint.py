@@ -48,7 +48,8 @@ ALLOWED_CODES = {'MAHJMATCH'}
 BANNED = re.compile(r"\b(crush(?:es|ed|ing)?|nope[sd]?|pass(?:es|ed)?)\b", re.I)
 OLD_PROFILE = re.compile(r"long[- ]term mat partner|coordinating racks|beige tablecloth", re.I)
 FYM_OLD = re.compile(r"find\s+your\s+match\b", re.I)
-MATCH_CARD = re.compile(r"mat-ch\s+cards?", re.I)
+# Dec 8: "shareable mat-ch card" is the Find Your Mat-ch share card (the tool), so it is right; only album "mat-ch cards" fail
+MATCH_CARD = re.compile(r"(?<!shareable )mat-ch\s+cards?", re.I)
 ICONS = re.compile('[★☆⚡↺↻⟲⟳\U0001F31F⭐]')  # ★ ☆ ⚡ ↺ ↻ ⟲ ⟳ 🌟 ⭐
 CODE_AFTER_WORD = re.compile(r"\bcodes?\b\s*[:\-]?\s*[\"'“]?([A-Z][A-Z0-9]{3,})\b")
 CODE_SHAPE = re.compile(r"\b([A-Z]{3,}\d{1,3}|TEACHMAHJ)\b")
@@ -67,6 +68,8 @@ _H = json.load(open(os.path.join(R, 'config', 'social', 'ig-handles.json')))
 HANDLES = {b: h for b, h in _H.items() if isinstance(h, str) and h and not b.startswith('_')}
 NEW_KINDS = {'brand-tag', 'mahjmatch-missing', 'hashtag', 'banned-phrase', 'short-brand', 'no-feature', 'tdt-policy', 'maison-mahj'}
 BASELINE_PATH = os.path.join(R, 'config', 'social', 'content_lint_baseline.json')
+# Dec 8: captions she wrote herself (dating-profile carousels) run long on purpose; listed in config/social/her-captions.json, exempt from length ONLY
+HER = set(json.load(open(os.path.join(R, 'config', 'social', 'her-captions.json'))).get('paths', [])) if os.path.exists(os.path.join(R, 'config', 'social', 'her-captions.json')) else set()
 LIMIT = {'instagram': 350, 'facebook': 350, 'pinterest': 500, 'file': 350}
 # Already posted: kept for the record, linted as INFO only. Add a path here only once the post is live.
 ARCHIVE = {
@@ -94,7 +97,7 @@ def before_hashtags(caption):
     return re.sub(r'(\s#\w+)+\s*$', '', body).strip()
 
 
-def lint(text, platform='file', codes_list=False):
+def lint(text, platform='file', codes_list=False, her_caption=False):
     out = []
     box, cap = split_box(text)
     for part, where in ((cap, 'caption'), (box, 'reminder box')):
@@ -115,7 +118,7 @@ def lint(text, platform='file', codes_list=False):
             out.append(('code', f'{c} in {where} (only MAHJMATCH)'))
     if cap:
         body = before_hashtags(cap); lim = LIMIT.get(platform, 350)
-        if len(body) > lim and not codes_list:
+        if len(body) > lim and not codes_list and not her_caption:
             out.append(('length', f'{len(body)} chars before hashtags (limit {lim})'))
         social = platform in ('instagram', 'facebook', 'file')
         tdt = TDT.search(cap)
@@ -132,6 +135,8 @@ def lint(text, platform='file', codes_list=False):
                 out.append(('banned-phrase', f'"{m.group(0)}"'))
         # Tiffany Nov 11 7:31pm: "you cannot say every... We don't have every. You just give the numbers." (any caption/copy, social or not)
         for m in EVERY_CLAIM.finditer(cap):
+            if cap[m.end():m.end() + 3].lower() == '-ch':   # Dec 8 (Tiffany): "<Set> Tiles are all mat-ched up!" is her line, not an "every" claim
+                continue
             out.append(('banned-phrase', f'"{m.group(0)}": never claim "every"; give the number (e.g. 1,300+ mats, 280+ tile sets)'))
             for m in SHORT_BRAND.finditer(cap):
                 out.append(('short-brand', f'"{m.group(0)}" -> full brand name'))
@@ -190,7 +195,7 @@ def main():
     fails = infos = 0
     warns = 0
     for label, plat, text, archived in items:
-        probs = lint(text, plat, a.codes_list)
+        probs = lint(text, plat, a.codes_list, label in HER)
         for kind, msg in probs:
             tag = 'INFO' if archived else 'FAIL'
             if tag == 'FAIL' and kind in NEW_KINDS:
