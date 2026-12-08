@@ -171,6 +171,16 @@ if '--publish-check' not in sys.argv:
         if (_upd - _pub).total_seconds() > 3 * 3600:
             fails.append(f'[8] the live /brand-watch page was last published {_lj["published"][:16]} but the list changed {d["updated"]}: run python3 scripts/site_brand_watch.py --publish-block && python3 scripts/site_brand_watch_publish.py')
     except Exception as _e: fails.append(f'[8] could not read live.json / updated: {_e}')
+# [11] Dec 8 (Tiffany 12:38pm: "We should have pictures ... the Tigre de Tartan Scalamandre and the Virora racks ... not sure why they're
+# leading without the pictures"): both cards came from an email / IG post and pointed at the brand's HOMEPAGE, so no product photo was looked
+# for, while the products were already listed on the store. A visible partner card on the calendar (this_week / coming_soon, dated) with
+# no img and a buy/url that is a bare homepage FAILS: point it at the product or collection page and use its photo.
+for _sec in ('this_week', 'coming_soon'):
+    for _x in d[_sec]:
+        if _x.get('hidden') or not _x.get('partner') or _x.get('img') or not _x.get('date') or (_x.get('tag') or '') in ('event', 'teaser', 'giveaway', 'sale'): continue   # events have no product photo
+        _u = (_x.get('buy') or _x.get('url') or '')
+        if re.fullmatch(r'https?://[^/]+/?', _u):
+            fails.append(f'[11] {_x["brand"]} ({_x.get("date")}): calendar card has no photo and links only to the homepage {_u}: find the product/collection page on their store and use its photo')
 if '--front' in sys.argv:
     if fails: print(f'BRAND WATCH GATE FAILS ({len(fails)}): fix in config/brand-watch-curated.json, rebuild, publish:'); [print('  - ' + f) for f in fails[:10]]
     sys.exit(0)

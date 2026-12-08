@@ -322,19 +322,20 @@
   {
    "partner": true,
    "urgency": "NOW",
-   "found": "2026-12-08T09:40",
+   "found": "2026-12-08T12:40",
    "day": "Wed 12/9",
    "date": "2026-12-09",
    "time": "5pm PT / 8pm ET",
    "brand": "Virora Mahjong",
    "new": true,
-   "what": "New 20-inch Premium Acrylic Rack & Pusher Collection: two tortoiseshell designs with the Virora logo, plus purple and pink pearlescent finishes (four styles).",
+   "what": "New 20-inch magnetic acrylic rack & pusher sets ($109) go on sale Wed 12/9 at 5pm PT: Classic Tortoiseshell, Orange Tortoiseshell, Amethyst, Pearl Pink, Jade Green and Peacock Blue. They're listed on Virora's site now but can't be ordered until then.",
    "tag": "rack",
-   "buy": "https://www.viroramahjong.com",
+   "buy": "https://www.viroramahjong.com/products/classic-tortoiseshell-magnetic-acrylic-pusher",
    "url": "https://www.viroramahjong.com",
    "source": "IG Mon 12/7",
    "source_kind": "social",
-   "source_link": "https://www.instagram.com/p/Dgq9AyoJpGy/"
+   "source_link": "https://www.instagram.com/p/Dgq9AyoJpGy/",
+   "img": "https://cdn.shopify.com/s/files/1/0734/6605/2791/files/2_2_f7ffefd6-9be2-43a2-ad46-24e4eb56c6e7.jpg?v=1796110524"
   }
  ],
  "coming_soon": [
@@ -695,17 +696,18 @@
   {
    "date": "2026-12-08",
    "day": "Tue 12/8",
-   "time": "4pm CT",
+   "time": "4pm CT today",
    "brand": "Tigre de Tartán",
-   "what": "Preview of an exclusive collection with The House of Scalamandre, Tue 12/8 at 4pm CT.",
-   "tag": "tiles",
-   "urgency": "LATER",
-   "buy": "https://tigredetartan.com",
-   "url": "https://tigredetartan.com",
-   "source": "email",
+   "what": "Scalamandré × Tigre de Tartán drops today at 4pm CT: Zebras mats (Light Chestnut, with or without rules), the round Chi'En Dragon mat in Persimmon, Leopardo, plus a pouch, dice tray and tote. The pieces are already on their site but can't be ordered until 4pm. This collection is not eligible for discount codes.",
+   "tag": "mat",
+   "urgency": "NOW",
+   "buy": "https://tigredetartan.com/collections/scalamandre-x-tigre-de-tartan",
+   "url": "https://tigredetartan.com/collections/scalamandre-x-tigre-de-tartan",
+   "source": "email Mon 12/7 (The Tuesday Drop)",
    "source_kind": "email",
    "partner": true,
-   "found": "2026-11-21T13:40"
+   "found": "2026-12-08T12:40",
+   "img": "https://cdn.shopify.com/s/files/1/0567/2566/7876/files/IMG_1185.jpg?v=1795482866"
   },
   {
    "date": "",
@@ -833,19 +835,20 @@
   {
    "partner": true,
    "urgency": "SOON",
-   "found": "2026-12-03T22:25",
+   "found": "2026-12-08T12:40",
    "date": "2026-12-10",
    "day": "Thu 12/10",
    "brand": "Oh My Mahjong",
    "new": true,
-   "what": "Oh My Mahjong is teasing a big launch on Thu 12/10. No product named yet.",
-   "tag": "teaser",
-   "url": "https://www.instagram.com/p/DgqDvI4Ebi9/",
-   "source": "IG post Mon 12/7",
+   "what": "Year of the Goat Heirloom Edition ($2,500) opens for preorder Thu 12/10: 168 birchwood-and-acrylic tiles, a lavender lacquered chest, a coordinating mat, fan shufflers and more. The mat ships right away; the rest by end of March 2027. Preorders are final sale.",
+   "tag": "tiles",
+   "url": "https://www.instagram.com/reel/DgshJPtNg-t/",
+   "source": "IG reel Tue 12/8 12:17pm ET + store page",
    "source_kind": "social",
-   "hidden": true,
-   "action": "HIDDEN (no product named). Date named by IG carousel Mon 12/7 ~1:20pm ET (12.10.26). Unhide when OMM names it.",
-   "source_link": "https://www.instagram.com/p/DgqDvI4Ebi9/"
+   "source_link": "https://www.instagram.com/reel/DgshJPtNg-t/",
+   "buy": "https://www.ohmymahjong.com/products/year-of-the-goat-collection",
+   "img": "https://cdn.shopify.com/s/files/1/0680/9639/3500/files/YOTG_Kit_shufflers.jpg?v=1796749768",
+   "time": "Preorder Thu 12/10"
   },
   {
    "date": null,
@@ -5887,7 +5890,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-08T09:40",
+ "updated": "2026-12-08T12:40",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
