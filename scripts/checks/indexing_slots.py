@@ -22,3 +22,11 @@ if free <= 0:
     t = live[0][0] + dt.timedelta(hours=24, minutes=5 if live[0][4] else 1)
     print(f"DO NOT REQUEST. Next slot: {t:%a %b %-d %-I:%M%p} ET.")
     sys.exit(1)
+
+# Dec 8 2026: two sessions both submitted /faq in the same minute. Every run prints who the one submitter is.
+try:
+    import os
+    print('SUBMITTER: ' + open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'docs', 'google', 'INDEXING-OWNER.txt')).read().strip())
+    print('If you are not that submitter: do NOT save pages or request indexing.')
+except Exception as e:
+    print('SUBMITTER: unknown (docs/google/INDEXING-OWNER.txt missing): stop and ask Main')
