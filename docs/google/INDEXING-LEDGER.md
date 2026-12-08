@@ -49,3 +49,4 @@ Not yet compiled: Nov 24 to Dec 2. Dec 3 lines marked UNCONFIRMED were logged as
 | 2026-12-08 15:49 | /faq | Main | OK | first request; last crawl before: N/A (Discovered, not indexed) |
 | 2026-12-08 15:49 | /faq | indexing task | OK | SECOND request same minute as Main's line above (two sessions both clicked; Google says repeat submits do not change queue). Counts as a slot. |
 | 2026-12-08 15:54 | /royal-mahjong-society-discount-code | Main | OK | both saves 15:52, five spots December 8; last crawl before: Dec 3 8:49pm |
+| 2026-12-08 15:59 | /soiree-all-day-discount-code | Main | OK | both saves 15:57, five spots December 8; last crawl before: Dec 4 9:12am |
