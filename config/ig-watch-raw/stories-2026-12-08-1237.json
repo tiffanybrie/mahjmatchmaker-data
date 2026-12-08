@@ -1,0 +1,15 @@
+{
+ "run": "2026-12-08T12:37 ET slot (read 12:20-12:42pm ET)",
+ "handles_checked": ["ohmymahjong","bambirdboutique","missmahjongofficial","myfairmahjong","bespoke_mahjong","andersruffdesignco","peacelovemahjong","bird_and_bamboo","mahj_mood","minimahjer","charlestonmahjongclub","viroramahjongofficial","tigre_de_tartan","nolijunemahjong"],
+ "with_stories": ["ohmymahjong","bambirdboutique","missmahjongofficial","myfairmahjong","bespoke_mahjong","andersruffdesignco","peacelovemahjong","minimahjer","charlestonmahjongclub","tigre_de_tartan","nolijunemahjong"],
+ "no_story": ["bird_and_bamboo","mahj_mood","viroramahjongofficial"],
+ "frames_read": "approx 75 (Anders Ruff ~20-frame video repost read in part; TdT first 2 frames loading blank)",
+ "finds": [
+  "My Fair Mahjong x Panera Bread: story shows 'The Cafe Series PRE-ORDER NOW'. Tile set ($375, store product cafe-series) was missing from Brand Watch (item still said reveal Tue 12/8). Updated + published 12:44 ET. Sheet row already existed (9:40am), so no new row."
+ ],
+ "already_logged_not_new": ["OMM Year of the Goat Heirloom Edition preorder Thu 12/10 (story: 'PREORDER THIS THURS', lilac chest, dovetail wooden backs, dots/bams/craks); another run added it at 12:40 ET with price and details","CMC 12 Days Day 5 free wristlet (social promo, hidden)","Anders Ruff Himalayan Salt Pink racks coming soon (customer repost)"],
+ "skipped": ["Bam Bird magazine shoutouts, tile gift guide, elf frames","Miss Mahjong repost of own holiday mats post","Bespoke influencer reposts with code OME10","Peace Love giveaway winner","Mini Mahjer holiday giveaway reel","TdT Learning Center / lunch behind the scenes","Noli June reel"],
+ "photos_saved": "assets/launches/oh-my-mahjong-year-of-the-goat-dec8/omm-year-of-the-goat-heirloom-ig-story-dec8.png (OMM item already has its own photo)",
+ "push": "none: catalog-only rule (docs/BRAND-WATCH-RULES.md 00000, Nov 12) bans NOW pushes",
+ "not_done": "claude.ai Brand Watch preview not republished (website page is the one that counts)"
+}

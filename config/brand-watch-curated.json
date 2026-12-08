@@ -938,20 +938,24 @@
   {
    "partner": true,
    "urgency": "NOW",
-   "found": "2026-12-07T12:52",
+   "found": "2026-12-08T12:55",
    "date": "2026-12-08",
    "day": "Tue 12/8",
-   "source": "IG story Mon 12/7",
+   "source": "IG story Tue 12/8",
    "source_kind": "social",
    "brand": "My Fair Mahjong",
-   "what": "My Fair Mahjong x Panera Bread: the collaboration was announced Mon 12/7. The product reveal and preorder are Tue 12/8.",
-   "tag": "teaser",
+   "what": "My Fair Mahjong x Panera Bread: The Cafe Series tile set ($375) is open for preorder now. The Cozy Cafe mat ($65) is on preorder too.",
+   "tag": "tiles",
    "new": true,
    "hidden": false,
-   "url": "https://www.instagram.com/p/DgIP_GdBDG7/",
-   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/my-fair-panera-bread-dec7/my-fair-x-panera-bread-ig-story-dec7.jpg",
-   "action": "IG story Mon 12/7 ~11:45am ET names the collab partner: Panera Bread. Reveal + preorder still Tue 12/8.",
+   "url": "https://myfairmahjong.com/products/cafe-series",
+   "img": "https://cdn.shopify.com/s/files/1/0703/3369/4263/files/Temporary_Listing_Main_Photo.png?v=1796732002",
+   "action": "IG story Tue 12/8 ~12:40pm ET: The Cafe Series PRE-ORDER NOW. Store product cafe-series $375 (listed 11/27). Sheet row already logged 9:40am.",
    "history": [
+    {
+     "found": "2026-12-07T12:52",
+     "what": "My Fair Mahjong x Panera Bread: the collaboration was announced Mon 12/7. The product reveal and preorder are Tue 12/8."
+    },
     {
      "found": "2026-11-24T18:35",
      "what": "My Fair Mahjong has a collaboration coming. Partnership announcement Mon 12/7; product reveal and preorder Tue 12/8."
@@ -962,7 +966,8 @@
     }
    ],
    "source_link": "https://www.instagram.com/stories/myfairmahjong/",
-   "time": "Tue 12/8"
+   "time": "LIVE now (preorder)",
+   "buy": "https://myfairmahjong.com/products/cafe-series"
   },
   {
    "partner": true,
@@ -5890,7 +5895,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-08T12:40",
+ "updated": "2026-12-08T12:55",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
