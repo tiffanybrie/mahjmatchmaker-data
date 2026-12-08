@@ -2,36 +2,37 @@
 .mmh{max-width:1180px;margin:0 auto;padding:34px 24px 44px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,520px);gap:24px 48px;align-items:center}
 .mmh>*{min-width:0}
 .mmh-pill{display:inline-block;background:#054689;color:#fff;border-radius:999px;padding:7px 16px;font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;margin:0 0 14px}
-.mmh h1{margin:0 0 .25em!important;text-align:left!important;white-space:nowrap}
+.mmh h1{margin:0 0 .25em!important;text-align:left!important;white-space:nowrap;font-size:clamp(38px,4.5vw,62px)!important;line-height:1.1!important}
 .mmh-sub{font-size:clamp(21px,2.3vw,28px);line-height:1.3;font-weight:700;color:#1f3a6b;margin:0 0 12px;text-wrap:balance}
 .mmh-p,.mmh-code{text-wrap:balance}.mmh-p{font-size:18px;line-height:1.55;margin:0 0 18px;max-width:34em}
 .mmh-steps{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px;padding:0;list-style:none}
 .mmh-steps li{display:flex;align-items:center;gap:7px;background:#fff;border-radius:999px;padding:6px 14px 6px 6px;font-weight:700;font-size:15px;color:#c8325f;box-shadow:0 2px 8px rgba(200,50,95,.12);margin:0}
 .mmh-steps b{width:24px;height:24px;border-radius:50%;background:#c8325f;color:#fff;display:grid;place-items:center;font-size:13px}
 .mmh-go{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;margin:0 0 14px}
-.mmh-btn{display:inline-block;background:#c8325f;color:#fff!important;text-decoration:none!important;font-weight:700;font-size:18px;padding:16px 34px;border-radius:999px;box-shadow:0 8px 20px rgba(200,50,95,.28)}
+.mmh-btn{display:inline-block;background:#c8325f!important;opacity:1!important;color:#fff!important;text-decoration:none!important;font-weight:700;font-size:18px;padding:16px 34px;border-radius:999px;box-shadow:0 8px 20px rgba(200,50,95,.28)}
 .mmh-alt{font-weight:700;color:#1f3a6b!important;border-bottom:2px solid #f56b8b;text-decoration:none!important}
-.mmh-code{font-size:16px;margin:0}
+.mmh-code{font-size:16px;margin:0;color:#1f3a6b!important}.mmh-code b{color:#fff!important}
 .mmh-code b{background:#1d2b4f;color:#fff;border-radius:6px;padding:1px 8px;letter-spacing:.06em}
 .mmh-stage{position:relative;aspect-ratio:1/1.06;width:100%;max-width:520px;margin:0 auto}
 .mmh-stage img{height:auto!important;max-width:none}
 .mmh-card{position:absolute;width:45%;top:14%;border-radius:10px;box-shadow:0 10px 24px rgba(29,43,79,.22)}
 .mmh-card.a{left:0;transform:rotate(-9deg)}.mmh-card.b{right:0;transform:rotate(9deg)}
 .mmh-phone{position:absolute;left:50%;top:0;width:52%;transform:translateX(-50%);filter:drop-shadow(0 18px 30px rgba(29,43,79,.30))}
-.mmh-phone img{width:100%;display:block}
-@media(max-width:860px){.mmh{grid-template-columns:1fr;text-align:center;padding:22px 18px 34px}.mmh h1{text-align:center!important;font-size:clamp(30px,9.4vw,50px)!important}.mmh-p{margin-left:auto;margin-right:auto;font-size:17px}.mmh-steps,.mmh-go{justify-content:center}.mmh-vis{order:-1;width:92%;margin:0 auto}}
+.mmh-phone .mmh-fr{width:100%;display:block;position:relative}.mmh-scr{position:absolute;left:5.95%;top:2.62%;width:88.1%;height:94.76%;object-fit:cover;border-radius:12% / 5.6%;background:#fff}
+@media(max-width:860px){.mmh{grid-template-columns:1fr;text-align:center;padding:18px 16px 30px;gap:0}.mmh-copy{display:contents}
+.mmh-pill{justify-self:center;order:1;margin-bottom:10px}.mmh h1{order:2;text-align:center!important;font-size:clamp(28px,8.6vw,48px)!important}.mmh-sub{order:3;margin-bottom:14px}
+.mmh-vis{order:4;width:94%;margin:0 auto 16px}.mmh-steps{order:5;justify-content:center;margin-bottom:16px}.mmh-go{order:6;justify-content:center}.mmh-code{order:7}}
 </style>
 <div class="mmh">
 <div class="mmh-copy"><p class="mmh-pill">Free matching tool</p>
 <h1>Find Your Mat‑ch™</h1>
-<p class="mmh-sub">See your tiles on any mat before you buy.</p>
-<p class="mmh-p">Pick your tile set or your mat and swipe through hundreds of matches, current and retired. Filter by color, brand or price, add racks, and see the whole table come together.</p>
+<p class="mmh-sub">See your tiles on any mat <span style="white-space:nowrap">before you buy.</span></p>
 <ul class="mmh-steps"><li><b>1</b>Tiles</li><li><b>2</b>Mats</li><li><b>3</b>Racks</li><li><b>4</b>Match card</li><li><b>5</b>Shop</li></ul>
 <p class="mmh-go"><a class="mmh-btn" href="/find-your-match">Start matching</a><a class="mmh-alt" href="/mahjong-tile-matches">or browse my Match Albums</a></p>
-<p class="mmh-code">Then shop your match right from the app: code <b>MAHJMATCH</b> saves at 45+ partner brands.</p></div>
+<p class="mmh-code">Code <b>MAHJMATCH</b> saves at <span style="white-space:nowrap">45+ partner brands.</span></p></div>
 <div class="mmh-vis"><div class="mmh-stage">
-<img class="mmh-card a" src="https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@646edf4457d04e16d2679241eef0cd78881743a5/assets/albums/fym-band/beaumont/card-a.jpg" alt="A match card made in Find Your Mat-ch" width="480" height="853">
-<img class="mmh-card b" src="https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@646edf4457d04e16d2679241eef0cd78881743a5/assets/albums/fym-band/beaumont/card-b.jpg" alt="Another match card made in Find Your Mat-ch" width="480" height="853">
-<div class="mmh-phone"><img src="https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@646edf4457d04e16d2679241eef0cd78881743a5/assets/albums/fym-band/beaumont/phone.webp" alt="Mahjong tiles on a mat with racks in Find Your Mat-ch, on a phone" width="660" height="1328"></div>
+<img class="mmh-card a" src="https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@cb7ebad3085e7c9fa67d80419470efef8ecbe3ca/assets/albums/fym-band/beaumont/card-a.jpg" alt="A match card made in Find Your Mat-ch" width="480" height="853">
+<img class="mmh-card b" src="https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@cb7ebad3085e7c9fa67d80419470efef8ecbe3ca/assets/albums/fym-band/beaumont/card-b.jpg" alt="Another match card made in Find Your Mat-ch" width="480" height="853">
+<div class="mmh-phone"><video class="mmh-scr" src="https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@cb7ebad3085e7c9fa67d80419470efef8ecbe3ca/assets/albums/fym-band/beaumont/screen.mp4" poster="https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@cb7ebad3085e7c9fa67d80419470efef8ecbe3ca/assets/albums/fym-band/beaumont/screen-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Mats swiping under a tile set in Find Your Mat-ch"></video><img class="mmh-fr" src="https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@cb7ebad3085e7c9fa67d80419470efef8ecbe3ca/assets/albums/fym-band/beaumont/frame.webp" alt="" width="664" height="1336"></div>
 </div></div>
 </div>
