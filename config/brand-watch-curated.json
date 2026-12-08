@@ -5666,20 +5666,23 @@
   {
    "brand": "Sweet Jojo Mahjong",
    "partner": true,
-   "approved": null,
-   "hidden": true,
+   "approved": true,
+   "hidden": false,
    "tag": "sale",
-   "what": "Holiday sale: 15% off sitewide, Mon 12/7 to Sun 12/13 (code on their site).",
+   "what": "Holiday sale: 15% off sitewide with Sweet Jojo's code HOLIDAY15, through Sun 12/13 at 9am ET. Guaranteed Christmas delivery applies to in-stock items only, not pre-sale items.",
    "day": "Mon 12/7",
-   "time": "through Sun 12/13",
+   "time": "through Sun 12/13, 9am ET",
    "ends": "2026-12-13",
    "date": "2026-12-07",
    "found": "2026-12-07T13:40",
-   "source": "store homepage + IG",
-   "source_kind": "store",
-   "buy": "https://sweetjojomahjong.com",
+   "source": "affiliate email Mon 12/7 9:37am (Riley) + store homepage",
+   "source_kind": "email",
+   "buy": "https://sweetjojomahjong.com/?sca_ref=12665306.DKXh0PCIjG055V",
    "nocode": true,
-   "action": "Asked, hidden until her yes (brand code HOLIDAY15 replaces ours). Brand Watch gate [6b] blocks the website publish until she says yes or no."
+   "action": "Tiffany Dec 7 7:10pm: show it, never leading (their code trumps ours); link must be our affiliate link.",
+   "url": "https://sweetjojomahjong.com/?sca_ref=12665306.DKXh0PCIjG055V",
+   "order": 95,
+   "affiliate_terms": "HOLIDAY15 does not combine with MAHJMATCH; our affiliate link still earns commission (Riley's email Dec 7)."
   }
  ],
  "nonpartners": [
@@ -5781,7 +5784,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-07T18:24",
+ "updated": "2026-12-07T19:10",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
