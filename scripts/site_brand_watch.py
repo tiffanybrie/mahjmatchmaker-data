@@ -477,6 +477,8 @@ if '--old-skin' not in sys.argv:
     _opts2 = ''.join(f'<option value="{k}">{e(n)}</option>' for k, n in _bl)
     _css = """<style>
 .bw2{--bg:#fbf6ef;--card:#fff;--ink:#1d2b4f;--navy:#054689;--pink:#c8325f;--muted:#5a6b85;--line:#ecdfd2;--blush:#fdeef2;background:var(--bg);color:var(--ink);font:16px/1.45 Georgia,'Times New Roman',serif;max-width:920px;margin:0 auto;padding:18px 14px 60px;box-sizing:border-box}
+#bw-root,#bw-top{display:block;width:100%;min-width:0}#bw-top.bw{max-width:none;padding:0;background:var(--bg,#fbf6ef)}
+.bw2{width:100%}
 .bw2 *{box-sizing:border-box}
 .bw2 h1{font-size:30px;margin:2px 0 2px;color:var(--navy);font-style:italic}
 .bw2 .bw-week{font:700 11px system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--pink)}
@@ -520,7 +522,7 @@ tabs.forEach(function(t){t.addEventListener('click',function(){k=t.getAttribute(
 if(sel)sel.addEventListener('change',function(){b=sel.value;draw()});
 function hash(){var h=decodeURIComponent((location.hash||'').slice(1));if(!h)return;if(sel&&sel.querySelector('option[value="'+h+'"]')){sel.value=h;b=h;draw();R.scrollIntoView()}else{var e=document.getElementById(h);if(e){open[h]=1;draw();setTimeout(function(){e.scrollIntoView()},0)}}}
 window.addEventListener('hashchange',hash);draw();hash()})();</script>"""
-    block = (_css + f'\n<div class="bw" id="bw-top"><div class="bw2"><div class="bw-week">{e(d.get("week_label",""))}</div><h1>Partner Brand Watch</h1>\n'
+    block = (_style + _css + f'\n<div class="bw" id="bw-top"><div class="bw2"><div class="bw-week">{e(d.get("week_label",""))}</div><h1>Partner Brand Watch</h1>\n'
              f'<p class="bw-updated">Last updated {e(stamp(d.get("updated")))}</p>\n'
              '<div class="bw2-code">Code <b>MAHJMATCH</b> saves at our partner brands. The saving is shown on each item.</div>\n'
              + (f'<h2 class="bw2-h" id="calendar">On the calendar this week</h2><div class="bw2-cal">{"".join(_ev(i) for i in _cal)}</div>' if _cal else '')
