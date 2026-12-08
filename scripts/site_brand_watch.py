@@ -191,6 +191,15 @@ def OLDLISTING(x):   # Dec 5 (Tiffany 4:31pm): OMM's Clear Acrylic racks (listed
     age = lambda t: (datetime.date.fromisoformat(f) - datetime.date.fromisoformat(t)).days if t else -1
     return bool(_AUTO.search(x['what'])) and (age(pub) > 21 or age(c) > 21)   # hand-written lines carry `restock` themselves
 RESTOCK = lambda x: bool(x.get('restock')) or OLDLISTING(x) or (not x.get('new') and bool(re.search(r'back in stock|restock|\bback\b|coming back', x['what'], re.I)))
+# Dec 8 (Tiffany 12:46pm: "Stop saying new when it's not new. New is new... A restock is a restock"): an item the page treats as a
+# restock never says "new". The store watcher's "New ... on their site: X" becomes "Back in stock: X"; a leading NEW/New is dropped.
+for _k in ('this_week', 'just_dropped', 'coming_soon', 'sales'):
+    for _x in d[_k]:
+        if not RESTOCK(_x): continue
+        _w = re.sub(r'^New (?:mats |tile sets |pieces |racks )?on their site:\s*', 'Back in stock: ', _x['what'])
+        _w = re.sub(r'^(?:NEW|New)\s+', '', _w)
+        _w = re.sub(r'\bis new on (?:their|the) (?:site|store)\b', 'is back in stock', _w)
+        _x['what'] = _w[:1].upper() + _w[1:]; _x['new'] = False
 try: KNOWN = {k.lower(): v for k, v in json.load(open(R + 'config/brand-known-for.json')).items() if not k.startswith('_')}
 except Exception: KNOWN = {}
 def RANK(x):

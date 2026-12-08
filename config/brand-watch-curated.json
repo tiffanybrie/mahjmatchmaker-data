@@ -899,9 +899,9 @@
    "day": "Mon 12/7",
    "time": "LIVE now",
    "brand": "Bam Bird Boutique",
-   "what": "New mats on their site: Boots & Bubbles Neoprene Mat, Neoprene Umbrella Mat, Simply Scalloped Neoprene Mat.",
+   "what": "Back in stock: Boots & Bubbles, Umbrella and Simply Scalloped neoprene mats.",
    "tag": "mat",
-   "new": true,
+   "new": false,
    "buy": "https://www.bambirdboutique.com/products/boots-bubbles-neoprene-mahjong-mat",
    "url": "https://www.bambirdboutique.com/products/boots-bubbles-neoprene-mahjong-mat",
    "img": "https://cdn.shopify.com/s/files/1/0783/7237/2789/files/Mat-BootsBubbles-3Colors.jpg?v=1790956469",
@@ -912,7 +912,8 @@
     "boots-bubbles-neoprene-mahjong-mat",
     "neoprene-umbrella-mahjong-mat",
     "simply-scalloped-neoprene-mahjong-mat"
-   ]
+   ],
+   "restock": true
   },
   {
    "partner": true,
@@ -1083,23 +1084,27 @@
    "day": "Mon 12/7",
    "time": "LIVE now",
    "brand": "Oh My Mahjong",
-   "what": "New pieces on their site: Birdie Tiles, Birdie Green, Limoncello Tiles, Imperial, and 2 more.",
+   "what": "Back for a limited time: Oh My Mahjong brought back retired favorites. Birdie, Emerald, Limoncello and Sorbet tiles, plus the Birdie Green, Garden Party, Imperial and Capri mats.",
    "tag": "tiles",
-   "new": true,
+   "new": false,
    "buy": "https://www.ohmymahjong.com/products/birdie-mahjong-tiles",
    "url": "https://www.ohmymahjong.com/products/birdie-mahjong-tiles",
    "img": "https://cdn.shopify.com/s/files/1/0680/9639/3500/files/birdie-mahjong-tiles-220730.jpg?v=1741167372",
    "source": "store",
    "source_kind": "store",
-   "added_by": "brand_watch_autoadd (store read, no judgement step)",
+   "added_by": "Main Dec 8 12:50pm (Tiffany 12:46pm: retired pieces brought back temporarily, not new)",
    "handles": [
     "birdie-mahjong-tiles",
-    "anthro-birdie-green-mat-w-tube",
+    "emerald-mahjong-tile-set",
     "limoncello-tiles",
+    "sorbet-tiles",
+    "anthro-birdie-green-mat-w-tube",
+    "garden-party-mat-in-tube",
     "imperial-mat-w-tube",
-    "esme-mat-w-tube",
-    "anthro-capri-mat-w-tube"
-   ]
+    "anthro-capri-mat-w-tube",
+    "esme-mat-w-tube"
+   ],
+   "restock": true
   },
   {
    "partner": true,
@@ -1137,7 +1142,7 @@
    "day": "Mon 12/7",
    "time": "LIVE now",
    "brand": "Mac + Miller Mahjong",
-   "what": "New on their site: Perfectly Imperfect Red, White, & Blues Collection Tile Set - Shoreline Blue.",
+   "what": "NEW Perfectly Imperfect Red, White & Blues Collection tile set in Shoreline Blue is on their site.",
    "tag": "tiles",
    "new": true,
    "buy": "https://www.macandmillermahjong.com/products/perfectly-imperfect-red-white-blues-collection-tile-set-shoreline-blue",
@@ -1148,7 +1153,9 @@
    "added_by": "brand_watch_autoadd (store read, no judgement step)",
    "handles": [
     "perfectly-imperfect-red-white-blues-collection-tile-set-shoreline-blue"
-   ]
+   ],
+   "force_new": true,
+   "note": "Tiffany Dec 8 12:38pm: new set (store created Jul 15, published Dec 7)"
   },
   {
    "partner": true,
@@ -1418,15 +1425,15 @@
   },
   {
    "partner": true,
-   "urgency": "NOW",
+   "urgency": "LATER",
    "found": "2026-12-03T18:30",
    "date": "2026-12-03",
    "day": "Thu 12/3",
    "time": "LIVE now",
    "brand": "Oh My Mahjong",
-   "what": "New on their site: Clear Acrylic Rack & Pushers Set.",
+   "what": "Clear Acrylic Rack & Pusher Set is back in stock.",
    "tag": "rack",
-   "new": true,
+   "new": false,
    "buy": "https://www.ohmymahjong.com/products/clear-acrylic-rack-and-pusher-set",
    "url": "https://www.ohmymahjong.com/products/clear-acrylic-rack-and-pusher-set",
    "img": "https://cdn.shopify.com/s/files/1/0680/9639/3500/files/clear-acrylic-rack-pushers-set-3771179.jpg?v=1785220390",
@@ -1434,7 +1441,8 @@
    "source_kind": "store",
    "handles": [
     "clear-acrylic-rack-and-pusher-set"
-   ]
+   ],
+   "restock": true
   },
   {
    "partner": true,
@@ -5895,7 +5903,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-08T12:55",
+ "updated": "2026-12-08T12:52",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
