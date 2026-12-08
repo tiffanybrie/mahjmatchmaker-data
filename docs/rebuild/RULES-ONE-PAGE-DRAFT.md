@@ -1,5 +1,5 @@
 # Mahj Matchmaker rules, one page (DRAFT, rebuild step 7, Dec 7)
-Status: first draft from the rule TITLES in CLAUDE.md as it stood Dec 7 on partner-catalogs-sqsp. Each line cites its line number in `rules-history-CLAUDE-md-2026-12-07.md`, a word-for-word copy, so nothing is lost. Not in force until switch-over; Main and Tiffany review. Rules marked (?) are ones I could not fully condense from the title alone.
+Status: v2 Dec 8, fixed per Main's review (docs/FOR-REBUILD.md Dec 7 6:50pm). First draft from the rule TITLES in CLAUDE.md as it stood Dec 7 on partner-catalogs-sqsp. Each line cites its line number in `rules-history-CLAUDE-md-2026-12-07.md`, a word-for-word copy, so nothing is lost. Not in force until switch-over; Main and Tiffany review. Rules marked (?) are ones I could not fully condense from the title alone.
 
 ## How we work
 1. Her asks first, oldest first; a yes is a yes; no answer is not a no; blocked is not dropped; nothing slips; never stop working (L3, 66, 68, 69, 19, 8).
@@ -24,7 +24,7 @@ Status: first draft from the rule TITLES in CLAUDE.md as it stood Dec 7 on partn
 
 ## Albums and social
 16. Albums: finish before starting, nearest-done first; one a week; plain posts, no cute copy; launch = announced; playbook + checklist (L13, 63, 61, 62, 60, 64). Reel covers one size (L14).
-17. (OUT OF DATE per Main Dec 7: she no longer uses Planoly; kit lives in HQ Social, her confirmation wanted) Planoly rules L119 to 139; every feed post also goes to stories and Facebook.
+17. Social: kits are built with the album and wait for her in HQ Social; nothing is scheduled or posted without her yes; every reel has a real cover. Planoly rules (L119-139) are kept in history only (her Nov 19: not using Planoly). Facebook group has three post kinds, built FROM the published Brand Watch and diffed against the previous post (see below).
 18. Brand watch: every partner has Instagram and newsletter checks; weekly Monday scan (L141 to 147).
 
 ## Find Your Mat-ch
@@ -32,4 +32,14 @@ Status: first draft from the rule TITLES in CLAUDE.md as it stood Dec 7 on partn
 20. Naming: Find Your Mat-ch (italic Your), "It's a mat-ch!", plain "match card" (L149 to 153).
 
 ## Candidates to retire at switch-over (not removed here)
-- Swipe book gate L59 (swipe books retired Nov 8, per album handoff); Revenue watch L70 and Desk L71 wording after the ledgers replace them. (?) Main confirms.
+- Swipe book gate L59 (swipe books retired Nov 24 8:30pm, HOLIDAY PIVOT; every holiday set becomes an album by the Playbook): retire the gate but KEEP its content rule in rule 16 (TNT recs lead, FYM photos only, no Mahjong Studios or Splash mats). Desk L71 wording after the ledgers replace it. Do NOT retire Revenue watch L70: ledgers replace the list, not the duty (a falling brand gets a same-day investigation and a line to her).
+
+## Added per Main's review (each has cost her before)
+21. Google ownership, one line: signed-out checks = the 1pm scheduled task in the desktop app browser; Main reads them and writes the daily brain; indexing = the indexing task, Main accountable. Duet's Google role is an open decision of hers (L36 and L37 contradict each other).
+22. Never test a discount code in a cart or at checkout (L17). Core recurring jobs never ask her (L16). A blocked or throttled Google check is never a zero (L38 part 2).
+23. Pages are not locked against edits: the DATE and the one-request rule are frozen (L11). One date spelling on code pages: the long form ("December 7, 2026"), applied at each page's next normal save; the short form is legacy, not a failure, until Jan 1.
+24. Colour and holiday rules for Mat Gallery and FYM (L112-117): holiday = Christmas, Hanukkah, snow only, two named exception lists, the sort rule. FYM L84-104: "Tiffany's match" only from her real picks, locks, photo bar, racks looked at, link routes.
+25. Brand guide read before writing anything (L47-48); pick/review pages show mat and tiles together (L58); never publish a review page while she is in it (L13). Big-catalog brands and weights (L26); Yellow Mountain off social except its own album (L29); partner checklist and whole-store coverage (L24, L78).
+26. NEW Dec 7: (a) every plan ends "Needs from you: <thing, by when>" or "Needs from you: nothing"; nothing is asked of her mid-run. (b) HQ is the working record Claude reads and writes, never a display copy. (c) Do not give her homework; she never carries messages between chats (Main and the rebuild talk through docs/FOR-REBUILD.md). (d) A wake or task runs on the model it is set to; if a job needs a stronger model that is stated when the plan is made.
+27. NEW Dec 7 (scripts/rebuild/registers.py): one blocked register (a row ages; Tiffany-only rows over 3h go on hq/now, Claude-clearable rows are line 1 of the next turn); hand-offs carry a receipt (named artifact + time; missing = blocked row for the sender; never routed through her); a gate that waits on her must show its question in the queue with a time and a place, else it fails as "question not asked"; a sale row is written only after searching mahjmatchmaker@ for that brand's mail from the last 3 days.
+Keep the L-citations: titles alone drop the operative numbers (11 per rolling 24h; seven date places; 67).
