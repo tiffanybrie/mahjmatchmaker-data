@@ -3240,7 +3240,7 @@
    "url": "https://myfairmahjong.com/products/cafe-series",
    "published": null,
    "first_seen": "2026-12-07T13:24",
-   "brand_watch": false,
+   "brand_watch": true,
    "fym": false,
    "fym_hidden": false,
    "fym_checked": "1.25.15",
@@ -3472,6 +3472,22 @@
    "hold": "big-catalog quota: 10 per coverage run (Partner coverage owner)",
    "men_post": false,
    "done": true
+  },
+  "shop.brewtifully.com/mahjong-mat-woodlands-lore-copy": {
+   "brand": "Brewtifully",
+   "title": "Mahjong Mat Woodlands Lore -sleek Neoprene",
+   "kind": "mat",
+   "url": "https://shop.brewtifully.com/products/mahjong-mat-woodlands-lore-copy",
+   "published": "2026-12-08",
+   "first_seen": "2026-12-08T13:25",
+   "brand_watch": false,
+   "fym": false,
+   "fym_hidden": false,
+   "fym_checked": "1.25.15",
+   "gallery": false,
+   "hold": "",
+   "men_post": true,
+   "done": false
   }
  }
 }

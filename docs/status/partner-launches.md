@@ -1,20 +1,52 @@
-# Partner launches & restocks (2026-12-08 14:24 UTC)
+# Partner launches & restocks (2026-12-08 18:25 UTC)
 
-## Since last run: 0 to act on
+## Since last run: 21 to act on
+- **RESTOCK** Sweet Jojo Mahjong · (20in.) White Wooden Mahjong Racks with Pushers & Travel Bag - Set of 4 (rack) · Default Title · https://sweetjojomahjong.com/products/20in-white-wooden-mahjong-racks-with-pushers-travel-bag-set-of-4
+- **RESTOCK** Anders Ruff · Jade Acrylic Mahjong Rack Set — Straight Pushers (rack) · Default Title · https://shop.andersruff.com/products/jade-acrylic-mahjong-rack-set-straight-pushers
+- **PREORDER** Anders Ruff · Jade Acrylic Mahjong Rack Set — Straight Pushers (rack) · https://shop.andersruff.com/products/jade-acrylic-mahjong-rack-set-straight-pushers
+- **RESTOCK** Bam Bird Boutique · Boots & Bubbles Mahjong Tile Set (tiles) · Blue Swirl / Velvet Tile Bag- Forest Green/Navy, Pink Swirl / Velvet Tile Bag- Teal/Pink · https://www.bambirdboutique.com/products/boots-bubbles-mahjong-tile-set
+- **RESTOCK** Bam Bird Boutique · Mat Storage Tube (mat) · Default Title · https://www.bambirdboutique.com/products/mat-storage-tube
+- **RESTOCK** Bam Bird Boutique · Classic Mahjong Tile Set (tiles) · Rose / Lucite Display Box, Rose / Velvet Tile Bag- Pink/Pink, Rose / Velvet Tile Bag- Lavender/Pink, Teal / Lucite Display Box · https://www.bambirdboutique.com/products/tiles-box-die
+- **RESTOCK** Mahjong Register · Cane Cabana | Real Rattan Acrylic Mahjong Racks – Set of 4 (rack) · Add Rack Bag · https://mahjongregister.com/products/cane-cabana-rattan-acrylic-mahjong-racks-set-of-4
+- **NEW** Let's Be Besties · Whimsical Hearts Wanda Viola Artist Mahjong Mat - Leatherette (mat) · https://letsbebesties.com/products/whimsical-hearts-wanda-viola-artist-mahjong-mat-leatherette
+- **NEW** Let's Be Besties · Park Ave Lillian Claire Designs Artist Mahjong Mat (mat) · https://letsbebesties.com/products/park-ave-lillian-claire-designs-artist-mahjong-mat
+- **NEW** Let's Be Besties · Madison Ave Lillian Claire Designs Artist Mahjong Mat (mat) · https://letsbebesties.com/products/madison-ave-lillian-claire-designs-artist-mahjong-mat
+- **NEW** Let's Be Besties · Fifth Ave Lillian Claire Designs Artist Mahjong Mat (mat) · https://letsbebesties.com/products/fifth-ave-lillian-claire-designs-artist-mahjong-mat-1
+- **NEW** Let's Be Besties · Fleur Sauvage Lillian Claire Designs Artist Mahjong Mat (mat) · https://letsbebesties.com/products/fleur-sauvage-lillian-claire-designs-artist-mahjong-mat
+- **NEW** Let's Be Besties · Chinoiserie Leprechaun Wanda Viola Artist Mahjong Mat - Leatherette (mat) · https://letsbebesties.com/products/chinoiserie-leprechaun-wanda-viola-artist-mahjong-mat-leatherette
+- **NEW** Mahjong by SI · Ribbons and Lace Mahjong Mat (mat) · https://www.mahjongbysi.com/products/doily-be-mine
+- **NEW** Mahjong by SI · Love in Bloom Mahjong Mat (mat) · https://www.mahjongbysi.com/products/bouquet-call
+- **NEW** Mahjong by SI · PS I Love You Mahjong Mat (mat) · https://www.mahjongbysi.com/products/daisy-got-mail
+- **NEW** Mahjong by SI · Sweet Nothings Mahjong Mat (mat) · https://www.mahjongbysi.com/products/lace-yourself-valentine
+- **NEW** Mahjong by SI · French Quarter Fleurs Mahjong Mat (mat) · https://www.mahjongbysi.com/products/fleur-jeter
+- **NEW** Mahjong by SI · Leather and Leopard Mahjong Mat (mat) · https://www.mahjongbysi.com/products/leopard-it-to-me
+- **NEW** Brewtifully · Mahjong Mat Woodlands Lore -sleek Neoprene (mat) · https://shop.brewtifully.com/products/mahjong-mat-woodlands-lore-copy
+- **NEW VARIANT** Brewtifully · Mahjong Mat Woodlands Lore -Leatherette and Chenille Rug options (mat) · Chenille rug style 31.5"×31.5" -no storage bag, Intro Leatherette 33"×33"-no storage bag, Deluxe pebble leatherette 33"x33" with matching leather pouch · https://shop.brewtifully.com/products/mahjong-mat-sleeksurface-made-in-usa-img2764
 
 ## Created/published in the last 7 days (tiles, mats, racks)
 - 2026-12-08 · My Fair Mahjong · (PRE-ORDER) MAHJONG MAT  |  Cozy Cafe  |  31" x 31" (mat) · available · PREORDER/COMING SOON · https://myfairmahjong.com/products/mahjong-mat-cozy-cafe
 - 2026-12-08 · My Fair Mahjong · (PRE-ORDER) THE CAFE SERIES  |  Where Every Tile is a Treat  |  MFM x Panera Bread® (tiles) · available · PREORDER/COMING SOON · https://myfairmahjong.com/products/cafe-series
+- 2026-12-08 · Let's Be Besties · Whimsical Hearts Wanda Viola Artist Mahjong Mat - Leatherette (mat) · available · https://letsbebesties.com/products/whimsical-hearts-wanda-viola-artist-mahjong-mat-leatherette
+- 2026-12-08 · Let's Be Besties · Park Ave Lillian Claire Designs Artist Mahjong Mat (mat) · available · https://letsbebesties.com/products/park-ave-lillian-claire-designs-artist-mahjong-mat
+- 2026-12-08 · Let's Be Besties · Madison Ave Lillian Claire Designs Artist Mahjong Mat (mat) · available · https://letsbebesties.com/products/madison-ave-lillian-claire-designs-artist-mahjong-mat
+- 2026-12-08 · Let's Be Besties · Fifth Ave Lillian Claire Designs Artist Mahjong Mat (mat) · available · https://letsbebesties.com/products/fifth-ave-lillian-claire-designs-artist-mahjong-mat-1
+- 2026-12-08 · Let's Be Besties · Fleur Sauvage Lillian Claire Designs Artist Mahjong Mat (mat) · available · https://letsbebesties.com/products/fleur-sauvage-lillian-claire-designs-artist-mahjong-mat
+- 2026-12-08 · Let's Be Besties · Chinoiserie Leprechaun Wanda Viola Artist Mahjong Mat - Leatherette (mat) · available · https://letsbebesties.com/products/chinoiserie-leprechaun-wanda-viola-artist-mahjong-mat-leatherette
+- 2026-12-08 · Mahjong by SI · Ribbons and Lace Mahjong Mat (mat) · available · https://www.mahjongbysi.com/products/doily-be-mine
+- 2026-12-08 · Mahjong by SI · Love in Bloom Mahjong Mat (mat) · available · https://www.mahjongbysi.com/products/bouquet-call
+- 2026-12-08 · Mahjong by SI · PS I Love You Mahjong Mat (mat) · available · https://www.mahjongbysi.com/products/daisy-got-mail
+- 2026-12-08 · Mahjong by SI · Sweet Nothings Mahjong Mat (mat) · available · https://www.mahjongbysi.com/products/lace-yourself-valentine
+- 2026-12-08 · Mahjong by SI · French Quarter Fleurs Mahjong Mat (mat) · available · https://www.mahjongbysi.com/products/fleur-jeter
+- 2026-12-08 · Mahjong by SI · Leather and Leopard Mahjong Mat (mat) · available · https://www.mahjongbysi.com/products/leopard-it-to-me
+- 2026-12-08 · Brewtifully · Mahjong Mat Woodlands Lore -sleek Neoprene (mat) · available · https://shop.brewtifully.com/products/mahjong-mat-woodlands-lore-copy
 - 2026-12-07 · Lemondrop Mahjong Co. · Merry Magnolia Mat (mat) · available · https://lemondropmahjongco.com/products/merry-magnolia-mat
 - 2026-12-07 · Oh My Mahjong · Birdie Mahjong Tiles (tiles) · available · https://www.ohmymahjong.com/products/birdie-mahjong-tiles
-- 2026-12-07 · Oh My Mahjong · Lilac Rack & Pusher Set (rack) · available · https://www.ohmymahjong.com/products/lilac-rack-and-pusher-set
 - 2026-12-07 · Oh My Mahjong · Birdie Green Mat in Tube (mat) · available · https://www.ohmymahjong.com/products/anthro-birdie-green-mat-w-tube
 - 2026-12-07 · Oh My Mahjong · Emerald Mahjong Tiles (tiles) · available · https://www.ohmymahjong.com/products/emerald-mahjong-tile-set
 - 2026-12-07 · Oh My Mahjong · Limoncello Mahjong Tiles (tiles) · available · https://www.ohmymahjong.com/products/limoncello-tiles
 - 2026-12-07 · Oh My Mahjong · Sorbet Mahjong Tiles (tiles) · available · https://www.ohmymahjong.com/products/sorbet-tiles
 - 2026-12-07 · Oh My Mahjong · Garden Party Mat in Tube (mat) · available · https://www.ohmymahjong.com/products/garden-party-mat-in-tube
 - 2026-12-07 · Oh My Mahjong · Imperial Mat in Tube (mat) · available · https://www.ohmymahjong.com/products/imperial-mat-w-tube
-- 2026-12-07 · Oh My Mahjong · Esme Mat in Tube (mat) · available · https://www.ohmymahjong.com/products/esme-mat-w-tube
 - 2026-12-07 · Oh My Mahjong · Capri Mat in Tube (mat) · available · https://www.ohmymahjong.com/products/anthro-capri-mat-w-tube
 - 2026-12-07 · Amahj · Amahj Garden Travel Bundle (travel tiles) · NOT available · https://amahjline.com/products/amahj-garden-travel-bundle
 - 2026-12-07 · Amahj · Amahj Original Travel Bundle (travel tiles) · NOT available · https://amahjline.com/products/amahj-original-travel-bundle
@@ -116,28 +148,6 @@
 - 2026-12-01 · Let's Be Besties · The Ruby Dragon Mahjong Mat (mat) · available · https://letsbebesties.com/products/the-ruby-dragon-mahjong-mat
 - 2026-12-01 · Let's Be Besties · Leopard Andy Albert Photography Artist Collective Mahjong Mat (mat) · available · https://letsbebesties.com/products/leopard-andy-albert-artist-collective-mahjong-mat
 - 2026-12-01 · Let's Be Besties · Catalina Lillian Claire Designs Artist Mahjong Mat (mat) · available · https://letsbebesties.com/products/catalina-lillian-claire-designs-artist-mahjong-mat
-- 2026-12-01 · Mahjong by SI · Abstract Gallery (mat) · available · https://www.mahjongbysi.com/products/abstract-gallery-mahjong-mat
-- 2026-12-01 · Mahjong by SI · Daydream Symphony (mat) · available · https://www.mahjongbysi.com/products/daydream-symphony-mahjong-mat
-- 2026-12-01 · Mahjong by SI · Blush Garden (mat) · available · https://www.mahjongbysi.com/products/blush-garden-mahjong-mat
-- 2026-12-01 · Mahjong by SI · Marigold Confetti (mat) · available · https://www.mahjongbysi.com/products/marigold-confetti-mahjong-mat
-- 2026-12-01 · Mahjong by SI · Daisy Dance (mat) · available · https://www.mahjongbysi.com/products/daisy-dance-mahjong-mat
-- 2026-12-01 · Mahjong by SI · Monet Soiree (mat) · available · https://www.mahjongbysi.com/products/monet-soiree-mahjong-mat
-- 2026-12-01 · Mahjong by SI · Petal Party (mat) · available · https://www.mahjongbysi.com/products/petal-party-mahjong-mat
-- 2026-12-01 · Mahjong by SI · Electric Meadow (mat) · available · https://www.mahjongbysi.com/products/electric-meadow-mahjong-mat
-- 2026-12-01 · Mahjong by SI · Neon Nectar (mat) · available · https://www.mahjongbysi.com/products/neon-nectar-mahjong-mat
-- 2026-12-01 · Mahjong by SI · Sorbet Bouquet (mat) · available · https://www.mahjongbysi.com/products/sorbet-bouquet-mahjong-mat
-- 2026-12-01 · Mahjong by SI · Twilight Irises (mat) · available · https://www.mahjongbysi.com/products/twilight-irises-mahjong-mat
-- 2026-12-01 · Mahjong by SI · Tropic Tempo (mat) · available · https://www.mahjongbysi.com/products/tropic-tempo-mahjong-mat
-- 2026-12-01 · Mahjong by SI · Wildflower Reverie (mat) · available · https://www.mahjongbysi.com/products/wildflower-reverie-mahjong-mat
-- 2026-12-01 · Mahjong by SI · Emerald Ridge (mat) · available · https://www.mahjongbysi.com/products/emerald-ridge-mahjong-mat
-- 2026-12-01 · Mahjong by SI · Champ de Lavande (mat) · available · https://www.mahjongbysi.com/products/champ-de-lavande-mahjong-mat
-- 2026-12-01 · Mahjong by SI · Marshland Melody (mat) · available · https://www.mahjongbysi.com/products/marshland-melody-mahjong-mat
-- 2026-12-01 · Mahjong by SI · Indigo Tides (mat) · available · https://www.mahjongbysi.com/products/indigo-tides-mahjong-mat
-- 2026-12-01 · Mahjong by SI · The Path to You (mat) · available · https://www.mahjongbysi.com/products/the-path-to-you-mahjong-mat
-- 2026-12-01 · Mahjong by SI · Mahjong by SI™ Colette Mahjong Mat (mat) · available · https://www.mahjongbysi.com/products/colette-mahjong-mat
-- 2026-12-01 · Mahjong by SI · Mahjong by SI™ Once in a Plum Moon Mahjong Mat (mat) · available · https://www.mahjongbysi.com/products/once-in-a-plum-moon-mahjong-mat
-- 2026-12-01 · Mahjong by SI · Mahjong by SI™ Lucky Little Goat Mahjong Mat (mat) · available · https://www.mahjongbysi.com/products/lucky-little-goat-mahjong-mat
-- 2026-12-01 · Mahjong by SI · Mahjong by SI™ Year of the Golden Goat Mahjong Mat (mat) · available · https://www.mahjongbysi.com/products/year-of-the-golden-goat-mahjong-mat
 
 ## Stores
 - amahjline.com: ok 37 products
@@ -145,7 +155,7 @@
 - birdbamtiles.com: ok 21 products
 - brittmillsdesign.com: ok 775 products
 - lemondropmahjongco.com: ok 22 products
-- letsbebesties.com: ok 820 products
+- letsbebesties.com: ok 826 products
 - mahjandvine.com: ok 21 products
 - mahjilune.com: ok 11 products
 - mahjmood.com: ok 52 products
@@ -162,13 +172,13 @@
 - peacelovemahjong.com: ok 108 products
 - rebeccaillustrated.com: ok 1028 products
 - shop.andersruff.com: ok 172 products
-- shop.brewtifully.com: ok 649 products
+- shop.brewtifully.com: ok 650 products
 - soireeallday.co: not checkable (not Shopify or blocked)
 - splashofcolorco.com: ok 2193 products
 - spools.com: ok 101 products
 - sundaymahjong.com: ok 91 products
 - sweetjojomahjong.com: ok 97 products
-- talamahj.com: ok 37 products
+- talamahj.com: ok 38 products
 - themahjonghouse.com: ok 118 products
 - themahjongpress.com: ok 7 products
 - theroyalmahjongsociety.com: ok 59 products
@@ -177,12 +187,12 @@
 - www.bambirdboutique.com: ok 115 products
 - www.bamletsmahjong.com: ok 67 products
 - www.bespokemahjong.com: ok 324 products
-- www.charlestonmahjongclub.com: ok 76 products
-- www.fait-a-main.com: not checkable (not Shopify or blocked)
+- www.charlestonmahjongclub.com: ok 75 products
+- www.fait-a-main.com: ok 43 products
 - www.hiphipmahjong.com: ok 74 products
 - www.letsmahj-on.com: ok 95 products
 - www.macandmillermahjong.com: ok 41 products
-- www.mahjongbysi.com: ok 1894 products
+- www.mahjongbysi.com: ok 1900 products
 - www.middleandmainmahjong.com: ok 109 products
 - www.ohmymahjong.com: ok 246 products
 - www.viroramahjong.com: ok 44 products
