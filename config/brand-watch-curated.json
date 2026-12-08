@@ -695,22 +695,6 @@
    "source_kind": "social"
   },
   {
-   "date": "2026-12-08",
-   "day": "Tue 12/8",
-   "time": "4pm CT today",
-   "brand": "Tigre de Tartán",
-   "what": "Scalamandré × Tigre de Tartán drops today at 4pm CT: Zebras mats (Light Chestnut, with or without rules), the round Chi'En Dragon mat in Persimmon, Leopardo, plus a pouch, dice tray and tote. The pieces are already on their site but can't be ordered until 4pm. This collection is not eligible for discount codes.",
-   "tag": "mat",
-   "urgency": "NOW",
-   "buy": "https://tigredetartan.com/collections/scalamandre-x-tigre-de-tartan",
-   "url": "https://tigredetartan.com/collections/scalamandre-x-tigre-de-tartan",
-   "source": "email Mon 12/7 (The Tuesday Drop)",
-   "source_kind": "email",
-   "partner": true,
-   "found": "2026-12-08T12:40",
-   "img": "https://cdn.shopify.com/s/files/1/0567/2566/7876/files/IMG_1185.jpg?v=1795482866"
-  },
-  {
    "date": "",
    "brand": "Mahj Mood",
    "partner": true,
@@ -868,6 +852,25 @@
   }
  ],
  "just_dropped": [
+  {
+   "date": "2026-12-08",
+   "day": "Tue 12/8",
+   "time": "LIVE now",
+   "brand": "Tigre de Tartán",
+   "what": "Scalamandré × Tigre de Tartán is out now: Zebras mats in Light Chestnut (with or without rules, $225), the round Chi'en Dragon mat in Persimmon ($250), and the Leopardo mat ($225), plus a leather pouch, snap tray and denim tote. This collection is not eligible for discount codes.",
+   "tag": "mat",
+   "urgency": "NOW",
+   "buy": "https://tigredetartan.com/collections/scalamandre-x-tigre-de-tartan",
+   "url": "https://tigredetartan.com/collections/scalamandre-x-tigre-de-tartan",
+   "source": "email Mon 12/7 (The Tuesday Drop)",
+   "source_kind": "email",
+   "partner": true,
+   "found": "2026-12-08T17:12",
+   "img": "https://cdn.shopify.com/s/files/1/0567/2566/7876/files/IMG_1185.jpg?v=1795482866",
+   "new": true,
+   "hidden": false,
+   "action": "Dec 8 4pm CT drop confirmed live: store products.json shows all 7 pieces available."
+  },
   {
    "partner": true,
    "found": "2026-12-08T13:45",
@@ -1036,7 +1039,7 @@
    "source": "IG story Tue 12/8",
    "source_kind": "social",
    "brand": "My Fair Mahjong",
-   "what": "My Fair Mahjong x Panera Bread: The Cafe Series tile set ($375) and the matching Cozy Cafe mat ($65) are open for preorder now.",
+   "what": "My Fair Mahjong x Panera Bread: The Cafe Series tile set ($375) and the matching Cozy Cafe mat ($65) are out now for preorder. Tile sets are expected to ship late January.",
    "tag": "tiles",
    "new": true,
    "hidden": false,
@@ -1058,7 +1061,7 @@
     }
    ],
    "source_link": "https://www.instagram.com/stories/myfairmahjong/",
-   "time": "LIVE now (preorder)",
+   "time": "LIVE now",
    "buy": "https://myfairmahjong.com/products/cafe-series"
   },
   {
@@ -6047,7 +6050,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-08T13:50",
+ "updated": "2026-12-08T17:12",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
