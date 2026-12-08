@@ -16,6 +16,7 @@ if h.count('<div') != h.count('</div>'): bad.append('unbalanced <div>')
 if h.count('<section') != h.count('</section>'): bad.append('unbalanced <section>')
 if h.count('<article') != h.count('</article>') or h.count('<article') < 40: bad.append('article count')
 if 'class="bw"' not in h or 'bw-updated' not in h or len(h) < 20000: bad.append('not a Brand Watch block')
+if '.fe-block:has(.bw)' not in h: bad.append('page layout rules missing (.fe-block:has(.bw)): without them the block collapses to a narrow column on the live page (Dec 7 2026 7:21pm)')
 if re.search(r'claude\.ai|sca_ref=[^"&]*["&][^>]*>Shop[^<]*</a>\s*<div class="bw-save">[^<]*Tested at checkout', h) and 'claude.ai' in h: bad.append('claude.ai link')
 if re.search(r'Yellow Mountain', h): bad.append('Yellow Mountain Imports is never featured')
 # Dec 5 2026 (Tiffany 4:32pm: "I also keep finding missing images all over our site"; the Charleston card on /brand-watch was a broken box):
