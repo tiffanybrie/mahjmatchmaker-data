@@ -5,7 +5,7 @@ with sync_playwright() as p:
     b=p.chromium.launch()
     for w,n,scale in [(390,'phone',2),(1200,'desktop',1)]:
         pg=b.new_page(viewport={'width':w,'height':900},device_scale_factor=scale)
-        pg.goto('https://www.mahjmatchmaker.com/beaumont-mahjong-tile-matches',wait_until='domcontentloaded',timeout=60000); pg.wait_for_timeout(4000)
+        pg.goto('https://www.mahjmatchmaker.com/beaumont-mahjong-tile-matches',wait_until='commit',timeout=90000); pg.wait_for_timeout(4000)
         pg.evaluate("h=>{var t=document.getElementById('top-omm-matches');var d=document.createElement('div');d.innerHTML=h;while(d.firstChild)t.parentNode.insertBefore(d.firstChild,t);}",add)
         pg.evaluate("document.querySelectorAll('.mmx-sl img,.mmx-stage img').forEach(i=>i.loading='eager')")
         for sel in ('.mm3-guides','.mmx-prof','#find-your-match','#top-omm-matches'):
