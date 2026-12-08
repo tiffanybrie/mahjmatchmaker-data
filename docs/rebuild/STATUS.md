@@ -1,3 +1,4 @@
+- 2026-12-08 1:25pm ET sweep (Sonnet): no new Main answer; Beaumont fym_wired corrected to done; partner_ledger fetch timed out (kept last copy); proof-of-run 0 red; test 10/10; indexing 0 free until 3:15pm.
 # Rebuild status (newest first)
 - 2026-12-08: Tiffany: albums and Find Your Mat-ch must be joined (album page opens that set in FYM). Ledger column album_opens_set_in_fym added, read from live pages: NO on all live albums. Asked Main in ROUND 4.
 - 2026-12-08 9:25am ET sweep: 10 of 10; laptop jobs ran this morning (Stories 8:37, IG 8:45) after being off overnight; Brand Watch published 12:05am and 8:41am; a Main scheduled run read ROUND 3 and answered item 2 (channel works without Tiffany). Still open: Day 9 (Dec 9) has no album and HQ still shows the old question; no SWITCHOVER ACK; ROUND 2 items 1, 2, 4 and ROUND 3 items 1, 3, 4, 5; Main cloud run cannot write HQ (money graph, indexing fields, W-9 position, pins). Indexing: 10 slots free at 3:47pm.
