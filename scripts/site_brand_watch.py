@@ -438,7 +438,7 @@ for L in _items.values():
 print(f'BRAND WATCH images: {len(_urls)} checked, {len(_urls) - len({u for _,_,_,u in _dropped})} load, {len({u for _,_,_,u in _dropped})} dropped to text-only')
 for b_, h_, c_, u_ in _dropped: print(f'  IMAGE DROPPED (text-only row): {b_} | {h_} | {c_} | {u_}')
 def _img(i, cls):
-    return f'<div class="{cls}"><img src="{e(i["img"])}" alt="" width="84" height="84" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></div>' if i['img'] else ''
+    return f'<div class="{cls}"><img src="{e(i["img"])}" alt="" width="84" height="84" loading="{'eager' if cls == 'bw2-im' else 'lazy'}" decoding="async" onerror="this.parentNode.remove()"></div>' if i['img'] else ''
 def _row(i, k):
     meta = ''.join([('<span class="bw2-pill bw2-new">NEW</span>' if i['new'] and k == 'new' else ''), ('<span class="bw2-pill bw2-back">Back in stock</span>' if k == 'back' else ''),
                     (f'<span class="bw2-pill">{e(i["when"])}</span>' if i['when'] else ''), (f'<span class="bw2-pill bw2-pct">{e(i["save"])}</span>' if i['save'] else ''),
