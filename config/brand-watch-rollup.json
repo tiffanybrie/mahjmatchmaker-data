@@ -1,0 +1,8 @@
+{
+  "_note": "Tiffany Dec 8 2026 12:54pm: brands with huge inventories (frequent mat drops) never take over the feed. Their new mats (anything but a tile set) become ONE row per section: 'New mat drop from <brand>', a short list, and a link to the brand's own what's-new page. Every other brand shows at most `cap` rows per section, then 'plus N more'. Read by scripts/site_brand_watch.py.",
+  "cap": 3,
+  "brands": {
+    "Let's Be Besties": "https://letsbebesties.com/collections/new-arrivals",
+    "Mahjong by SI": "https://www.mahjongbysi.com/collections/new-arrivals"
+  }
+}

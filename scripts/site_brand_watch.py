@@ -190,7 +190,7 @@ def OLDLISTING(x):   # Dec 5 (Tiffany 4:31pm): OMM's Clear Acrylic racks (listed
     if not f: return False
     age = lambda t: (datetime.date.fromisoformat(f) - datetime.date.fromisoformat(t)).days if t else -1
     return bool(_AUTO.search(x['what'])) and (age(pub) > 21 or age(c) > 21)   # hand-written lines carry `restock` themselves
-RESTOCK = lambda x: bool(x.get('restock')) or OLDLISTING(x) or (not x.get('new') and bool(re.search(r'back in stock|restock|\bback\b|coming back', x['what'], re.I)))
+RESTOCK = lambda x: not x.get('force_new') and (bool(x.get('restock')) or OLDLISTING(x) or bool(re.search(r'back in stock|\brestock', x['what'], re.I)) or (not x.get('new') and bool(re.search(r'\bback\b|coming back', x['what'], re.I))))   # Dec 8: 'back in stock' in the words is a restock even if the watcher flagged it new
 # Dec 8 (Tiffany 12:46pm: "Stop saying new when it's not new. New is new... A restock is a restock"): an item the page treats as a
 # restock never says "new". The store watcher's "New ... on their site: X" becomes "Back in stock: X"; a leading NEW/New is dropped.
 for _k in ('this_week', 'just_dropped', 'coming_soon', 'sales'):
@@ -294,7 +294,10 @@ def _istoday(x):
 TDY = [x for x in d['this_week'] + d['coming_soon'] + d['just_dropped'] + d['sales'] if _istoday(x) and (x.get('_sec') != 'sales' or x.get('bf') or x.get('approved') is True)]
 launch = [x for x in launch if (x.get('date') or '')[:10] > TODAY]
 _cut3 = (datetime.datetime.strptime(TODAY, '%Y-%m-%d') - datetime.timedelta(days=3)).strftime('%Y-%m-%d')
-NEW3 = lambda x: not RESTOCK(x) and (x.get('new') or re.search(r'\bnew\b', x['what'], re.I)) and (x.get('found') or x.get('date') or '')[:10] >= _cut3 and not TEASER.search(x['what'].split(';')[0]) and x.get('_sec') != 'sales'
+# Dec 8 (Tiffany 12:54pm: Maison Mahj's Nov 14 mats and Noli June's table kept showing as new): an item's age is its OWN date (when it
+# dropped), not when the watcher re-found it; an item with no date at all is never new, just dropped or back in stock.
+AGE = lambda x: (x.get('date') or x.get('found') or '')[:10]
+NEW3 = lambda x: not RESTOCK(x) and (x.get('new') or re.search(r'\bnew\b', x['what'], re.I)) and AGE(x) >= _cut3 and not TEASER.search(x['what'].split(';')[0]) and x.get('_sec') != 'sales'
 # URGENCY FIRST (Tiffany Dec 5 4:31pm: "Brand Watch is a useless page right now. It doesn't tell people any of the urgent things they
 # need to know... Bespoke's Brooks Brothers set launching Monday with a date and a time... buried under coming soon"; OMM's clear racks and
 # Sunday's Blue Rattan (both restocks) led as new). The page reads like a calendar of what a shopper must act on:
@@ -321,10 +324,81 @@ sec = [('On the calendar', uniq(P(sorted(CAL, key=lambda x: ((x.get('date') or '
        ('Black Friday + Cyber Monday deals still on', uniq(P(BF))),
        ('Big sale', uniq(P(newest([x for x in SALE if x.get('big')])))),
        ('Coming this week', uniq(P(sorted(launch, key=lambda x: (BIG(x), x.get('date') or '', TKEY(x)))))),
-       ('Just dropped', uniq(P(sorted([x for x in dropped if not x.get('bf') and not RESTOCK(x) and (x.get('found') or x.get('date') or '9') >= cut], key=lambda x: (IMPORTANCE(x)[:2], ''.join(chr(255 - ord(c)) for c in (x.get('found') or x.get('date') or ''))))))),
+       ('Just dropped', uniq(P(sorted([x for x in dropped if not x.get('bf') and not RESTOCK(x) and AGE(x) >= cut], key=lambda x: (IMPORTANCE(x)[:2], ''.join(chr(255 - ord(c)) for c in (x.get('found') or x.get('date') or ''))))))),
        ('Sale', uniq(P(newest([x for x in SALE if not x.get('big')])))),
        ('Coming soon', uniq(P(sorted([x for x in d['coming_soon'] if not x.get('bf') and not RESTOCK(x) and not ((x.get('date') or '9999') < TODAY and print('BRAND WATCH: past-dated Coming soon item skipped (move it to Just dropped): ' + x['brand'] + ' | ' + x['what'][:60], file=sys.stderr) is None)], key=lambda x: ((x.get('date') or '9999')[:10], 0 if re.search(r'this week|next week|tomorrow|early access|pre-?order', (x.get('time') or '') + ' ' + x['what'], re.I) else 1, HASIMG(x), KIND(x)))))),
-       ('Back in stock', uniq(P(newest([x for x in d['this_week'] + d['just_dropped'] + d['coming_soon'] if RESTOCK(x) and not x.get('bf') and (x.get('found') or x.get('date') or '9') >= cut]))))]
+       ('Back in stock', uniq(P(newest([x for x in d['this_week'] + d['just_dropped'] + d['coming_soon'] if RESTOCK(x) and not x.get('bf') and AGE(x) >= cut]))))]
+# KEEP THE FEED CURRENT AND SHORT (Tiffany Dec 8 2026 12:54pm). Runs on every build, after the sections are chosen:
+#  1. SUPERSEDED: a brand's "listed on their site, not yet available" / teaser row goes once that brand has a newer row (My Fair's
+#     'Something New is Baking' bread teaser sat under the Panera launch); a brand's store row that names the same product as its
+#     calendar item goes too (Tigre's old Scalamandre store listing under the 4pm drop).
+#  2. STILL "NOT YET AVAILABLE"? Each such row older than 2 days is re-read from the store at build: on sale now = says so; gone = dropped.
+#  3. BIG-INVENTORY BRANDS (config/brand-watch-rollup.json): their new mats become ONE row, "New mat drop from <brand>", linking their
+#     own what's-new page. Tile sets still get their own row.
+#  4. CAP: any other brand shows at most `cap` rows per group (new / back in stock), then "Plus N more".
+_RU = json.load(open(R + 'config/brand-watch-rollup.json')); _RCAP = _RU.get('cap', 3); _RB = {k.lower(): v for k, v in _RU['brands'].items()}
+_NYA = re.compile(r'not yet available|listed on their site|marked coming soon|sneak peek|teaser', re.I)
+_WSTOP = STOP | set('their site store available order now out open preorder pre-order collection listed details date yet new mats tile sets each with made limited first second'.split())
+_words = lambda x: {w for w in re.findall(r"[a-z][a-z'é]{4,}", (x.get('what') or '').lower()) if w not in _WSTOP} - set(re.findall(r"[a-z][a-z'é]{4,}", x['brand'].lower()))
+def _live_state(x):
+    u = x.get('buy') or x.get('url') or ''
+    m = re.search(r'https?://(?:www\.)?([^/?]+)/.*?products/([^/?#&]+)', u.replace('%2F', '/'))
+    if not m: return None
+    try:
+        r = subprocess.run(['curl', '-sL', '-A', 'Mozilla/5.0', '--max-time', '15', '-w', '\n%{http_code}', f'https://{m.group(1)}/products/{m.group(2)}.js'], capture_output=True, text=True).stdout
+        body, code = r.rsplit('\n', 1)
+        if code.strip() == '404': return 'gone'
+        return 'available' if json.loads(body).get('available') else 'not yet'
+    except Exception: return None
+import subprocess
+_GRP = {'Today': 'new', 'New this week': 'new', 'Just dropped': 'new', 'Back in stock': 'back'}
+_cal_by_brand = {}
+for x in dict(sec).get('On the calendar', []): _cal_by_brand.setdefault(clean(x['brand']).lower(), []).append(_words(x))
+_newest = {}
+for t, L in sec:
+    if t in _GRP or t == 'On the calendar':
+        for x in L:
+            b = clean(x['brand']).lower(); _newest[b] = max(_newest.get(b, ''), x.get('found') or x.get('date') or '')
+_count, _roll, _sec2, _last = {}, {}, [], {}
+for t, L in sec:
+    g = _GRP.get(t)
+    if not g: _sec2.append((t, L)); continue
+    out = []
+    for x in L:
+        b = clean(x['brand']).lower(); xf = x.get('found') or x.get('date') or ''
+        if _NYA.search(x['what']) and not x.get('keep'):
+            if _newest.get(b, '') > xf and _newest[b][:10] > xf[:10]:
+                print(f'BRAND WATCH: superseded by a newer {x["brand"]} item, dropped: {x["what"][:70]}', file=sys.stderr); continue
+            if AGE(x) and AGE(x) < (datetime.datetime.strptime(TODAY, '%Y-%m-%d') - datetime.timedelta(days=2)).strftime('%Y-%m-%d'):
+                st = _live_state(x)
+                if st == 'gone': print(f'BRAND WATCH: store page gone, dropped: {x["brand"]} | {x["what"][:70]}', file=sys.stderr); continue
+                if st == 'available':
+                    x = dict(x); x['what'] = re.sub(r'\s*is listed on their site,? not yet available to order\.?.*$', ' is available to order now.', x['what']); print(f'BRAND WATCH: now on sale, wording updated: {x["brand"]} | {x["what"][:70]}', file=sys.stderr)
+                elif st == 'not yet': print(f'BRAND WATCH: still not on sale ({AGE(x)}), kept: {x["brand"]} | {x["what"][:70]}', file=sys.stderr)
+        if any(len(_words(x) & cw) >= 2 for cw in _cal_by_brand.get(b, [])) and x.get('_sec') != 'coming_soon':
+            print(f'BRAND WATCH: same product as its calendar item, dropped: {x["brand"]} | {x["what"][:70]}', file=sys.stderr); continue
+        if b in _RB and KIND(x) != 0:
+            k = (g, b)
+            if k not in _roll:
+                _roll[k] = {'brand': x['brand'], 'partner': True, '_sec': x.get('_sec'), 'found': x.get('found'), 'date': x.get('date'), 'tag': 'mat', 'force_new': g == 'new',
+                            'restock': g == 'back', 'img': x.get('img'), 'buy': _RB[b], 'url': _RB[b], '_names': [], 'what': ''}
+                out.append(_roll[k])
+            nm = x['what'].split(':', 1)[1] if ':' in x['what'][:40] else re.sub(r'^(?:The|New|NEW)\s+', '', x['what'])
+            nm = re.sub(r'\s+(?:is|are)\s+(?:new\s+)?(?:on|in|back).*$|\s+(?:is|are)\s+new.*$', '', nm.strip()).rstrip('.')
+            if not _roll[k].get('img'): _roll[k]['img'] = x.get('img')
+            _roll[k]['_extra'] = _roll[k].get('_extra', 0) + sum(int(m) for m in re.findall(r'(\d+) more', nm))
+            _roll[k]['_names'] += [n.strip() for n in re.split(r',\s*(?:and\s+)?|\s+and\s+', nm) if n.strip() and not re.match(r'\d+ more', n.strip())]
+            continue
+        k = (g, b); _count[k] = _count.get(k, 0) + 1
+        if _count[k] > _RCAP:
+            prev = _last[k]; prev['_more'] = prev.get('_more', 0) + 1; continue
+        out.append(x); _last[k] = x
+    _sec2.append((t, out))
+for (g, b), r in _roll.items():
+    names = list(dict.fromkeys(r.pop('_names'))); bn = clean(r['brand']); _ex = r.pop('_extra', 0)
+    _ls = ', '.join(names[:3]) + (f' and {len(names) - 3 + _ex} more' if len(names) + _ex > 3 else '')
+    r['what'] = (f'New mat drop from {bn}. Including {_ls}. See everything new on their site.' if g == 'new' else f'Back in stock at {bn}: {_ls}.')
+sec = _sec2
 _pend = [x['brand'] for x in d['sales'] if x.get('partner') and not x.get('hidden') and not x.get('bf') and x.get('approved') is None]
 if _pend: print('BRAND WATCH: sales waiting on her yes (hidden until then): ' + ', '.join(_pend), file=sys.stderr)
 UNCAPPED = ('On the calendar', 'Today', 'New this week')
@@ -421,6 +495,7 @@ def idata(x, label):
     if img and not re.match(r'https://', img): img = REPOIMG(img)
     head, rest = split_text(x['what']); sv, q = saving_pill(x['brand']) if (lk and lk[1] and not x.get('nocode')) else ('', '')
     note = x.get('save_note') or q
+    if x.get('_more'): note = (note + ' ' if note else '') + f'Plus {x["_more"]} more new from {clean(x["brand"])} on their site.'
     return {'brand': clean(x['brand']), 'slug': bslug(x['brand']), 'head': head, 'rest': rest, 'what': re.sub(r'^NEW:\s*', '', x['what']),
             'when': ' · '.join(t for t in (x.get('day'), x.get('time')) if t), 'href': lk[0] if lk else '', 'btn': (lk[2] if lk and len(lk) > 2 else 'Shop') if lk else '',
             'img': img, 'save': sv, 'note': note,

@@ -306,22 +306,6 @@
   {
    "partner": true,
    "urgency": "NOW",
-   "found": "2026-12-03T13:50",
-   "day": "Fri 12/4",
-   "date": "2026-12-04",
-   "time": "through Tue 12/15",
-   "brand": "Charleston Mahjong Club",
-   "what": "12 Days of Mahj-mas at the Club is on now: a new surprise each day from December 4 to 15. Details are kept secret until each day.",
-   "tag": "event",
-   "source": "IG post Thu 12/3",
-   "source_kind": "social",
-   "source_link": "https://www.instagram.com/p/DgfFalFOS8B/",
-   "url": "https://www.instagram.com/p/DgfFalFOS8B/",
-   "buy": "https://charlestonmahjongclub.com"
-  },
-  {
-   "partner": true,
-   "urgency": "NOW",
    "found": "2026-12-08T12:40",
    "day": "Wed 12/9",
    "date": "2026-12-09",
@@ -934,7 +918,9 @@
    "added_by": "brand_watch_autoadd (store read, no judgement step)",
    "handles": [
     "mahjong-mat-cozy-cafe"
-   ]
+   ],
+   "hidden": true,
+   "hidden_why": "Dec 8: merged into the MFM x Panera card (Cozy Cafe mat is part of it)"
   },
   {
    "partner": true,
@@ -945,7 +931,7 @@
    "source": "IG story Tue 12/8",
    "source_kind": "social",
    "brand": "My Fair Mahjong",
-   "what": "My Fair Mahjong x Panera Bread: The Cafe Series tile set ($375) is open for preorder now. The Cozy Cafe mat ($65) is on preorder too.",
+   "what": "My Fair Mahjong x Panera Bread: The Cafe Series tile set ($375) and the matching Cozy Cafe mat ($65) are open for preorder now.",
    "tag": "tiles",
    "new": true,
    "hidden": false,
@@ -1005,7 +991,7 @@
    "day": "Mon 12/7",
    "time": "Pre-sale open",
    "brand": "Britt Mills",
-   "what": "Plumage and Plumage II neoprene mats ($90 each, 32 x 32 in) are open for pre-sale now (opened Mon 12/7 at 10am ET). Mats arrive in January and February.",
+   "what": "Plumage and Plumage II mats are open for pre-sale: neoprene ($90 each, 32 x 32 in) and leatherette ($180). Mats arrive in January and February.",
    "tag": "mat",
    "new": true,
    "buy": "https://brittmillsdesign.com/collections/plumage",
@@ -1225,7 +1211,7 @@
    "brand": "Maison Mahj",
    "new": true,
    "what": "Around the World, a complete travel mahjong collection packed in a tote, is out now. It is a limited drop that went out in stages Sat 12/5 and Sun 12/6, and it is expected to ship in late December.",
-   "tag": "new",
+   "tag": "tiles",
    "buy": "",
    "url": "https://www.maisonmahj.com/collections/maison-mahj",
    "source": "Maison Mahj email Mon 11/30",
@@ -1297,7 +1283,7 @@
      "what": "Hallmark x Miss Mahjong holiday mat Joy To Your World is arriving any day. No exact date yet."
     }
    ],
-   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/b6d5785ebc9ddb4ad47030019cb3f95ee3f97f63/assets/launches/miss-mahjong-hallmark-joy-to-your-world/story-2026-11-22-2040.jpg"
+   "img": "https://cdn.shopify.com/s/files/1/0653/2294/2602/files/Joy-To-Your-World-Christmas-Neoprene-Mahjong-Playing-Mat-Hallmark.png?v=1796323909"
   },
   {
    "partner": true,
@@ -1548,7 +1534,8 @@
    "buy": "https://peacelovemahjong.com/products/brass-dice-dish",
    "url": "https://peacelovemahjong.com",
    "source": "Peace Love Mahjong affiliate email Tue 12/1",
-   "source_kind": "email"
+   "source_kind": "email",
+   "force_new": true
   },
   {
    "partner": true,
@@ -2280,7 +2267,9 @@
     "the-house-of-scalamandre-tigre-de-tartan-chien-dragon-persimmon",
     "the-house-of-scalamandre-tigre-de-tartan-zebras-chestnut-with-rules",
     "the-house-of-scalamandre-tigre-de-tartan-zebras-chestnut"
-   ]
+   ],
+   "hidden": true,
+   "hidden_why": "Dec 8 Tiffany: old store listing; the Dec 8 4pm drop card replaces it"
   },
   {
    "partner": true,
@@ -2313,12 +2302,12 @@
    "brand": "Mahjong by SI",
    "what": "Fall on the Wild Side mat is back in stock ($100 to $140, neoprene or faux leather).",
    "tag": "mat",
-   "new": true,
    "buy": "https://www.mahjongbysi.com/products/fall-on-the-wild-side-mahjong-mat",
    "url": "https://www.mahjongbysi.com/products/fall-on-the-wild-side-mahjong-mat",
    "img": "https://cdn.shopify.com/s/files/1/0688/5182/6771/files/download_c90bfedf-ab54-45a6-9c07-11879d9027d2.png?v=1790019708",
    "source": "store diff Mon 11/30 1:30pm",
-   "source_kind": "store"
+   "source_kind": "store",
+   "restock": true
   },
   {
    "partner": true,
@@ -2480,7 +2469,9 @@
    "added_by": "brand_watch_autoadd (store read, no judgement step)",
    "handles": [
     "coming-soon-something-new-is-baking"
-   ]
+   ],
+   "hidden": true,
+   "hidden_why": "Dec 8 Tiffany: superseded by the MFM x Panera Cafe Series launch card"
   },
   {
    "partner": true,
@@ -2676,7 +2667,9 @@
    "img": "https://cdn.shopify.com/s/files/1/1184/0004/files/PlumageLeatheretteListing.jpg?v=1794498991",
    "found": "2026-11-30T12:46",
    "source": "store, Main sweep Mon 11/30",
-   "source_kind": "store"
+   "source_kind": "store",
+   "hidden": true,
+   "hidden_why": "Dec 8 Tiffany: one Plumage card (neoprene + leatherette), and Nov 12 is old"
   },
   {
    "brand": "Mac + Miller Mahjong",
@@ -2710,7 +2703,9 @@
    "img": "https://cdn.shopify.com/s/files/1/0703/8513/9889/files/DSC02748.jpg?v=1791830581",
    "found": "2026-11-30T12:46",
    "source": "store, Main sweep Mon 11/30",
-   "source_kind": "store"
+   "source_kind": "store",
+   "hidden": true,
+   "hidden_why": "Dec 8 Tiffany: Nov 14 news, no longer new"
   },
   {
    "brand": "Spools",
@@ -2982,7 +2977,9 @@
     "good-taste-better-tiles-mahjong-magnet",
     "i-have-a-type-mahjong-magnet-2",
     "i-have-a-type-mahjong-magnet-1"
-   ]
+   ],
+   "hidden": true,
+   "hidden_why": "Dec 8 Tiffany: magnets are not mahjong news; not a tile set"
   },
   {
    "partner": true,
@@ -3836,7 +3833,9 @@
    "source": "store",
    "source_kind": "store",
    "partner": true,
-   "urgency": "NOW"
+   "urgency": "NOW",
+   "hidden": true,
+   "hidden_why": "Dec 8 Tiffany: Nov 14 news, no longer new"
   },
   {
    "date": "2026-11-15",
@@ -3923,7 +3922,9 @@
    "found": "2026-11-13T13:40",
    "source": "store",
    "source_kind": "store",
-   "new": true
+   "new": true,
+   "hidden": true,
+   "hidden_why": "Dec 8: old (Nov 13), Plumage is one card"
   },
   {
    "date": "2026-11-13",
@@ -4206,7 +4207,9 @@
    "source": "https://www.instagram.com/reel/DfkkSTiTCNW/",
    "url": "https://www.instagram.com/reel/DfkkSTiTCNW/",
    "buy": "https://nolijune.com/products/the-scalloped-mahjong-table",
-   "img": "https://cdn.shopify.com/s/files/1/1035/9898/1201/files/sue-marshmallow-35_1dd1da32-b62d-4d43-a6ae-8b81b4d91a8c.png?v=1788015490"
+   "img": "https://cdn.shopify.com/s/files/1/1035/9898/1201/files/sue-marshmallow-35_1dd1da32-b62d-4d43-a6ae-8b81b4d91a8c.png?v=1788015490",
+   "hidden": true,
+   "hidden_why": "Dec 8 Tiffany: the table is not a new product"
   },
   {
    "date": "2026-11-10",
@@ -5802,6 +5805,25 @@
    "source_kind": "email",
    "buy": "https://www.letsmahj-on.com",
    "nocode": true
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-03T13:50",
+   "day": "Fri 12/4",
+   "date": "2026-12-04",
+   "time": "through Tue 12/15",
+   "brand": "Charleston Mahjong Club",
+   "what": "12 Days of Mahj-mas at the Club is on now: a new surprise each day from December 4 to 15. Details are kept secret until each day.",
+   "tag": "sale",
+   "source": "IG post Thu 12/3",
+   "source_kind": "social",
+   "source_link": "https://www.instagram.com/p/DgfFalFOS8B/",
+   "url": "https://www.instagram.com/p/DgfFalFOS8B/",
+   "buy": "https://charlestonmahjongclub.com",
+   "approved": true,
+   "ends": "2026-12-15",
+   "moved_why": "Dec 8 Tiffany: a daily-surprise promotion is a sale, not a new drop"
   }
  ],
  "nonpartners": [
@@ -5903,12 +5925,17 @@
    "url": ""
   }
  ],
- "updated": "2026-12-08T12:52",
+ "updated": "2026-12-08T13:20",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
    "pattern": "heirloom[^.;]{0,80}crown jewels|crown jewels[^.;]{0,80}heirloom|heirloom-crown-jewels",
    "why": "Standing rule (Nov 22 2026): never show Royal's Heirloom Crown Jewels on Brand Watch. site_brand_watch.py drops any visible item of this brand whose text or link matches, and says so on stderr."
+  },
+  {
+   "brand": "",
+   "pattern": "\\bmagnets?\\b",
+   "why": "Dec 8 Tiffany: magnets and other non-mahjong goods are never Brand Watch news"
   }
  ],
  "no_photo_brands": [

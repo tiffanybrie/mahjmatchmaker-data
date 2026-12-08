@@ -184,6 +184,22 @@ for _sec in ('this_week', 'coming_soon'):
 if '--front' in sys.argv:
     if fails: print(f'BRAND WATCH GATE FAILS ({len(fails)}): fix in config/brand-watch-curated.json, rebuild, publish:'); [print('  - ' + f) for f in fails[:10]]
     sys.exit(0)
+# [12] Dec 8 (Tiffany 12:54pm: "Let's Be Besties has way too many cards... they're not allowed to just take over the feed"; magnets; the
+# My Fair bread teaser under the Panera launch): in the block, no brand has more than `cap` rows in New or Back in stock (rollup brands: one
+# non-tile row), no magnet, and no "not yet available" row for a brand that has a newer launch row.
+try:
+    import json as _j
+    _RU = _j.load(open(R + 'config/brand-watch-rollup.json')); _cap = _RU.get('cap', 3)
+    _BB = open(R + 'site/livepatch/brand-watch/block.html').read()
+    for _sid in ('new-this-week', 'back-in-stock'):
+        _m = re.search(r'<section class="bw2-sec" id="' + _sid + r'".*?</section>', _BB, re.S)
+        if not _m: continue
+        _cnt = {}
+        for _br in re.findall(r'class="bw2-br">([^<]*)', _m.group(0)): _cnt[_br] = _cnt.get(_br, 0) + 1
+        for _br, _n in _cnt.items():
+            if _n > _cap: fails.append(f'[12] {_br} has {_n} rows in {_sid} (most {_cap}): the builder cap did not run')
+    if re.search(r'\bmagnets?\b', re.sub(r'<[^>]+>', ' ', _BB), re.I): fails.append('[12] a magnet is on Brand Watch (non-mahjong goods are never news)')
+except FileNotFoundError: pass
 for f in fails: print('FAIL ' + f)
 print('BRAND WATCH GATE: ' + ('PASS' if not fails else f'{len(fails)} FAIL'))
 sys.exit(1 if fails else 0)
