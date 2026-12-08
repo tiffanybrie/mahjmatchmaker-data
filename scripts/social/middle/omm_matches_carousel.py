@@ -34,7 +34,21 @@ FOOT = f'<img src="{url("assets/brand/mahjmatchmaker-wordmark-notag.png")}" styl
 def doc(body):
     return f'<!doctype html><html><head><meta charset=utf8><style>{css(1080, 1350, "#054689")}html,body{{background:#f6e9df}}</style></head><body>{BG}{body}{FOOT}</body></html>'
 
-def cover():
+PHONE = f'{R}assets/social/{key}-launch/fym-phones/raw/omm-lily.png'   # Beaumont on Lily in Find Your Mat-ch, in the phone (her Dec 8 12:42pm: lead with the phone)
+ALBUM_COVER = f'{R}assets/covers/albums/00-{key}-mahjong-tiles-cover.jpg'
+CARDS = [f'{R}assets/cards/{key}/{key}-mahjong-tiles-oh-my-mahjong-{m}-mat.jpg' for m in ('hawthorne', 'lily', 'palomino')]
+NCARDS = len(json.load(open(f'{R}assets/cards/{key}/manifest.json'))['cards'])
+ncur = N - nret
+
+def cover():   # Dec 8 12:42pm (Tiffany): lead with Beaumont on a mat in Find Your Mat-ch ON THE PHONE; say current AND retired loud
+    return doc(f"""
+<div class="cap" style="position:absolute;left:40px;right:40px;top:60px;text-align:center;font-size:64px;line-height:1.02">{e(SET)}'s Oh My Mahjong<br>mat-ches</div>
+<div style="position:absolute;left:0;right:0;top:232px;text-align:center"><span style="display:inline-block;background:#c8325f;color:#fff;border-radius:999px;font:700 34px Bit;letter-spacing:.12em;padding:14px 34px">CURRENT + RETIRED</span></div>
+<div class="pf" style="position:absolute;left:0;right:0;top:322px;text-align:center;font-size:34px;color:#3c4f73">{ncur} current + {nret} retired, set on the table in Find <span style="font-weight:600">Your</span> Mat-ch&trade;</div>
+<div style="position:absolute;left:285px;top:410px;width:510px;height:1000px;border-radius:72px;background:#111;padding:16px;box-shadow:0 24px 50px rgba(5,40,90,.25)">
+ <div style="width:100%;height:100%;border-radius:58px;overflow:hidden;background:#fff url({url(PHONE)}) center 0/100% auto no-repeat;position:relative"><div style="position:absolute;left:50%;top:14px;transform:translateX(-50%);width:150px;height:40px;border-radius:20px;background:#111"></div></div></div>""").replace(FOOT, '')
+
+def cover_old():
     return doc(f"""
 <div style="position:absolute;left:0;right:0;top:96px;text-align:center" class="caps">Oh My Mahjong · {e(SET)}</div>
 <div class="cap" style="position:absolute;left:60px;right:60px;top:150px;text-align:center;font-size:104px;line-height:1">{e(SET)}'s<br>Oh My Mahjong<br>mat-ches</div>
@@ -48,10 +62,22 @@ def grid(i):
         + ('<div style="position:absolute;left:14px;top:14px;background:#fff;border-radius:99px;padding:6px 16px;font:700 18px Bit;letter-spacing:.16em;text-transform:uppercase;color:#c8325f">Retired</div>' if m['ret'] else '')
         + f'</div><div style="margin-top:12px;font:700 28px/1.1 Bit;color:var(--navy);text-align:center">{e(m["name"])}</div></div>' for m in chunk)
     return doc(f"""
-<div style="position:absolute;left:0;right:0;top:70px;text-align:center" class="caps">{e(SET)} on Oh My Mahjong · {i * PER + 1}-{i * PER + len(chunk)} of {N}</div>
-<div style="position:absolute;left:70px;right:70px;top:140px;display:grid;grid-template-columns:440px 440px;gap:34px 60px;justify-content:center">{cells}</div>""")
+<div style="position:absolute;left:0;right:0;top:56px;text-align:center" class="caps">{e(SET)} on Oh My Mahjong · {i * PER + 1}-{i * PER + len(chunk)} of {N}</div>
+<div class="pf" style="position:absolute;left:0;right:0;top:94px;text-align:center;font-size:27px;color:#3c4f73">current + retired, in Find <span style="font-weight:600">Your</span> Mat-ch&trade; Table view</div>
+<div style="position:absolute;left:70px;right:70px;top:152px;display:grid;grid-template-columns:440px 440px;gap:30px 60px;justify-content:center">{cells}</div>""")
 
-def end():
+def end():   # Dec 8 12:42pm: tie it together: the album's match cards + Comment MATCH (sends Find Your Mat-ch + the albums) + code
+    fan = ''.join(f'<div style="position:absolute;left:{x}px;top:{y}px;width:300px;height:375px;transform:rotate({r}deg);border-radius:14px;overflow:hidden;box-shadow:0 14px 30px rgba(5,40,90,.22);background:url({url(f)}) center/cover"></div>'
+                  for f, x, y, r in ((CARDS[0], 150, 260, -9), (CARDS[2], 630, 260, 9), (ALBUM_COVER, 380, 220, 0)))
+    return doc(f"""
+<div class="cap" style="position:absolute;left:60px;right:60px;top:70px;text-align:center;font-size:76px;line-height:1">{e(SET)} is all<br>mat-ched up!</div>
+{fan}
+<div class="pf" style="position:absolute;left:80px;right:80px;top:690px;text-align:center;font-size:35px;line-height:1.3;color:#3c4f73">See all {NCARDS} match cards in {e(SET)}'s album,<br>or try {e(SET)} on any mat in Find <span style="font-weight:600">Your</span>&nbsp;Mat&#8209;ch&trade;</div>
+<div style="position:absolute;left:0;right:0;top:850px;text-align:center"><span style="display:inline-block;background:#c8325f;color:#fff;border-radius:999px;font:700 40px Bit;padding:20px 44px">Comment MATCH</span></div>
+<div style="position:absolute;left:0;right:0;top:960px;text-align:center;font:600 28px Bit;color:#3c4f73">for a link to Find Your Mat-ch + {e(SET)}'s album</div>
+<div style="position:absolute;left:0;right:0;top:1040px;text-align:center"><span class="pill" style="font-size:28px;padding:14px 30px">Code MAHJMATCH at Oh My Mahjong</span></div>""")
+
+def end_old():
     return doc(f"""
 <div class="cap" style="position:absolute;left:70px;right:70px;top:230px;text-align:center;font-size:96px;line-height:1.02">Which one<br>is your<br>mat-ch?</div>
 <div class="pf" style="position:absolute;left:110px;right:110px;top:620px;text-align:center;font-size:42px;line-height:1.3;color:#3c4f73">Set {e(SET)} on any of them,<br>or on 1,500+ more mats,<br>in Find <span style="font-weight:600">Your</span> Mat-ch&trade;<br>at mahjmatchmaker.com</div>
