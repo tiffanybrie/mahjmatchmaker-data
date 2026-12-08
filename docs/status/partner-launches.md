@@ -1,9 +1,23 @@
-# Partner launches & restocks (2026-12-08 00:11 UTC)
+# Partner launches & restocks (2026-12-08 13:41 UTC)
 
-## Since last run: 1 to act on
-- **RESTOCK** Mac + Miller Mahjong · Golden Heirloom Mahjong Tile Set (Full Size): Heirloom Collection Fire + Fortune (tiles) · Velvet Bag - Antique Gold, Velvet Bag - Ruby Rose, Velvet Bag - Orchid Plum, Velvet Bag - Midnight Sapphire, Signature Acrylic Tile Case (+$25.00) · https://www.macandmillermahjong.com/products/golden-heirloom-tile-set-full-size
+## Since last run: 13 to act on
+- **NEW** Oh My Mahjong · Clear Acrylic Rack & Pushers Set (rack) · https://www.ohmymahjong.com/products/clear-acrylic-rack-and-pusher-set
+- **NEW VARIANT** Bam Bird Boutique · Boots & Bubbles Neoprene Mahjong Mat (mat) · Periwinkle / Without Embroidery, Periwinkle / Name, Periwinkle / Initials in two tone, Periwinkle / Initials in Diagonal, Soft Blue / Without Embroidery, Soft Blue / Name, Soft Blue / Initials in two tone, Soft Blue / Initials in Diagonal, Green / Without Embroidery, Green / Name, Green / Initials in two tone, Green / Initials in Diagonal · https://www.bambirdboutique.com/products/boots-bubbles-neoprene-mahjong-mat
+- **NEW VARIANT** Bam Bird Boutique · Neoprene Umbrella Mahjong Mat (mat) · Sky blue / Without Embroidery, Sky blue / Name, Sky blue / Initials in two tone, Sky blue / Initials in Diagonal, Purple / Without Embroidery, Purple / Name, Purple / Initials in two tone, Purple / Initials in Diagonal, Olive Green/Dusty Lilac accents / Without Embroidery, Olive Green/Dusty Lilac accents / Name, Olive Green/Dusty Lilac accents / Initials in two tone, Olive Green/Dusty Lilac accents / Initials in Diagonal, Bright Abstract / Without Embroidery, Bright Abstract / Name, Bright Abstract / Initials in two tone, Bright Abstract / Initials in Diagonal, Blue/Pink accents / Without Embroidery, Blue/Pink accents / Name, Blue/Pink accents / Initials in two tone, Blue/Pink accents / Initials in Diagonal · https://www.bambirdboutique.com/products/neoprene-umbrella-mahjong-mat
+- **NEW VARIANT** Bam Bird Boutique · Simply Scalloped Neoprene Mahjong Mat (mat) · Without Embroidery, Name, Initials in two tone, Initials in Diagonal · https://www.bambirdboutique.com/products/simply-scalloped-neoprene-mahjong-mat
+- **NEW VARIANT** Bam Bird Boutique · Bandana Neoprene Mahjong Mat (mat) · Olive Green/Dusty Lilac accents / Without Embroidery, Olive Green/Dusty Lilac accents / Name, Olive Green/Dusty Lilac accents / Initials in two tone, Olive Green/Dusty Lilac accents / Initials in Diagonal, Blue/Pink accents / Without Embroidery, Blue/Pink accents / Name, Blue/Pink accents / Initials in two tone, Blue/Pink accents / Initials in Diagonal, Holiday Green/Pink accents / Without Embroidery, Holiday Green/Pink accents / Name, Holiday Green/Pink accents / Initials in two tone, Holiday Green/Pink accents / Initials in Diagonal · https://www.bambirdboutique.com/products/bandana-neoprene-mahjong-mat
+- **NEW VARIANT** Bam Bird Boutique · Holiday Neoprene Mahjong Mat (mat) · Without Embroidery, Name, Initials in two tone, Initials in Diagonal · https://www.bambirdboutique.com/products/holiday-neoprene-mahjong-mat
+- **NEW** Bam Bird Boutique · MCM Neoprene Mahjong Mats (mat) · https://www.bambirdboutique.com/products/mcm-neoprene-mahjong-mats
+- **NEW VARIANT** Bam Bird Boutique · Deco Neoprene Mahjong Mat (mat) · Without Embroidery, Name, Initials in two tone, Initials in Diagonal · https://www.bambirdboutique.com/products/deco-neoprene-mahjong-mat
+- **NEW** Bam Bird Boutique · Travel Neoprene Mahjong Mat (travel mat) · https://www.bambirdboutique.com/products/travel-neoprene-mahjong-mat
+- **NEW** Bam Bird Boutique · East Meets West Neoprene Mahjong Mat (mat) · https://www.bambirdboutique.com/products/east-meets-west-neoprene-mahjong-mat
+- **NEW** My Fair Mahjong · (PRE-ORDER) MAHJONG MAT  |  Cozy Cafe  |  31" x 31" (mat) · https://myfairmahjong.com/products/mahjong-mat-cozy-cafe
+- **RESTOCK** My Fair Mahjong · (PRE-ORDER) THE CAFE SERIES  |  Where Every Tile is a Treat  |  MFM x Panera Bread® (tiles) · Default Title · https://myfairmahjong.com/products/cafe-series
+- **NEW** Splash of Color · Americana 4th Of July Round Mahjong Mat (mat) · https://splashofcolorco.com/products/americana-4th-of-july-round-mahjong-mat
 
 ## Created/published in the last 14 days (tiles, mats, racks)
+- 2026-12-08 · My Fair Mahjong · (PRE-ORDER) MAHJONG MAT  |  Cozy Cafe  |  31" x 31" (mat) · available · PREORDER/COMING SOON · https://myfairmahjong.com/products/mahjong-mat-cozy-cafe
+- 2026-12-08 · My Fair Mahjong · (PRE-ORDER) THE CAFE SERIES  |  Where Every Tile is a Treat  |  MFM x Panera Bread® (tiles) · available · PREORDER/COMING SOON · https://myfairmahjong.com/products/cafe-series
 - 2026-12-07 · Lemondrop Mahjong Co. · Merry Magnolia Mat (mat) · available · https://lemondropmahjongco.com/products/merry-magnolia-mat
 - 2026-12-07 · Oh My Mahjong · Birdie Mahjong Tiles (tiles) · available · https://www.ohmymahjong.com/products/birdie-mahjong-tiles
 - 2026-12-07 · Oh My Mahjong · Lilac Rack & Pusher Set (rack) · available · https://www.ohmymahjong.com/products/lilac-rack-and-pusher-set
@@ -20,7 +34,17 @@
 - 2026-12-07 · Amahj · Amahj Garden Bundle (tiles) · NOT available · https://amahjline.com/products/amahj-garden-bundle
 - 2026-12-07 · Amahj · Amahj Original Bundle (tiles) · NOT available · https://amahjline.com/products/amahj-original-bundle
 - 2026-12-07 · Anders Ruff · Alice Mahjong Tile Set (tiles) · NOT available · PREORDER/COMING SOON · https://shop.andersruff.com/products/alice-mahjong-tile-set
+- 2026-12-07 · Bam Bird Boutique · Boots & Bubbles Neoprene Mahjong Mat (mat) · available · https://www.bambirdboutique.com/products/boots-bubbles-neoprene-mahjong-mat
+- 2026-12-07 · Bam Bird Boutique · Neoprene Umbrella Mahjong Mat (mat) · available · https://www.bambirdboutique.com/products/neoprene-umbrella-mahjong-mat
+- 2026-12-07 · Bam Bird Boutique · Simply Scalloped Neoprene Mahjong Mat (mat) · available · https://www.bambirdboutique.com/products/simply-scalloped-neoprene-mahjong-mat
+- 2026-12-07 · Bam Bird Boutique · Bandana Neoprene Mahjong Mat (mat) · available · https://www.bambirdboutique.com/products/bandana-neoprene-mahjong-mat
+- 2026-12-07 · Bam Bird Boutique · Holiday Neoprene Mahjong Mat (mat) · available · https://www.bambirdboutique.com/products/holiday-neoprene-mahjong-mat
+- 2026-12-07 · Bam Bird Boutique · MCM Neoprene Mahjong Mats (mat) · available · https://www.bambirdboutique.com/products/mcm-neoprene-mahjong-mats
+- 2026-12-07 · Bam Bird Boutique · Deco Neoprene Mahjong Mat (mat) · available · https://www.bambirdboutique.com/products/deco-neoprene-mahjong-mat
+- 2026-12-07 · Bam Bird Boutique · Travel Neoprene Mahjong Mat (travel mat) · available · https://www.bambirdboutique.com/products/travel-neoprene-mahjong-mat
+- 2026-12-07 · Bam Bird Boutique · East Meets West Neoprene Mahjong Mat (mat) · available · https://www.bambirdboutique.com/products/east-meets-west-neoprene-mahjong-mat
 - 2026-12-07 · Mac + Miller Mahjong · Perfectly Imperfect Red, White, & Blues Collection Tile Set - Shoreline Blue (tiles) · available · https://www.macandmillermahjong.com/products/perfectly-imperfect-red-white-blues-collection-tile-set-shoreline-blue
+- 2026-12-07 · Splash of Color · Americana 4th Of July Round Mahjong Mat (mat) · available · https://splashofcolorco.com/products/americana-4th-of-july-round-mahjong-mat
 - 2026-12-07 · Splash of Color · Party In The USA 4th of July Round Mahjong Mat (mat) · available · https://splashofcolorco.com/products/party-in-the-usa-4th-of-july-round-mahjong-mat
 - 2026-12-07 · Splash of Color · Irish Cottage Countryside Round Mahjong Mat (mat) · available · https://splashofcolorco.com/products/irish-cottage-countryside-round-mahjong-mat
 - 2026-12-07 · Splash of Color · Oh Danny Boy Saint Patrick's Day Irish Round Mahjong Mat (mat) · available · https://splashofcolorco.com/products/oh-danny-boy-saint-patricks-day-irish-round-mahjong-mat
@@ -164,7 +188,6 @@
 - 2026-11-28 · Let's Be Besties · Fort Worth Lillian Claire Designs Artist Mahjong Mat (mat) · available · https://letsbebesties.com/products/fort-worth-lillian-claire-designs-artist-mahjong-mat
 - 2026-11-28 · The Mahjong House · Purple & Red Flower Border Mahjong Mat (mat) · available · https://themahjonghouse.com/products/purple-red-flower-border-mahjong-mat
 - 2026-11-28 · The Mahjong House · Blue & Pink Flower Border Mahjong Mat (mat) · available · https://themahjonghouse.com/products/blue-pink-flower-border-mahjong-mat
-- 2026-11-27 · My Fair Mahjong · (COMING SOON) THE CAFE SERIES  |  Where Every Tile is a Treat  |  MFM x Panera Bread® (tiles) · NOT available · PREORDER/COMING SOON · https://myfairmahjong.com/products/cafe-series
 - 2026-11-27 · Mahjong Register · Purple Haze | 20" Premium Acrylic Magnetic Mahjong Racks – Set of 4 (rack) · available · https://mahjongregister.com/products/raspberry-quartz-20-premium-acrylic-magnetic-mahjong-racks-set-of-4-copy
 - 2026-11-27 · Mahjong Register · Raspberry Quartz | 20" Premium Acrylic Magnetic Mahjong Racks – Set of 4 (rack) · available · https://mahjongregister.com/products/midnight-moss-20-premium-acrylic-magnetic-mahjong-racks-set-of-4-copy
 - 2026-11-27 · Mahjong Register · Midnight Moss | 20" Premium Acrylic Magnetic Mahjong Racks – Set of 4 (rack) · available · https://mahjongregister.com/products/midnight-moss-20-premium-acrylic-magnetic-mahjong-racks-set-of-4
@@ -238,13 +261,6 @@
 - 2026-11-24 · Noli June · Blue Chinoiserie Mahjong Tiles (tiles) · available · https://nolijune.com/products/blue-chinoiserie-mahjong-tiles
 - 2026-11-24 · Noli June · Mint and White Nutcracker Mahjong Tiles with Tile Bag (tiles) · available · https://nolijune.com/products/mint-and-white-nutcracker-mahjong-tiles-with-tile-bag-15-off-all-thanksgiving-week
 - 2026-11-24 · Noli June · Parisian Mahjong Tile Set (tiles) · available · https://nolijune.com/products/parisian-mahjong-tile-set
-- 2026-11-24 · Splash of Color · Bells Of Ireland 4 Layer American Engraved Mahjong Tiles  Blue  Green (tiles) · available · https://splashofcolorco.com/products/bells-of-ireland-4-layer-american-engraved-mahjong-tiles-blue-green
-- 2026-11-23 · Anders Ruff · Ivy League - Pistachio Plaid Mahjong Mat (mat) · available · PREORDER/COMING SOON · https://shop.andersruff.com/products/ivy-league-pistachio-plaid-mahjong-ma
-- 2026-11-23 · Anders Ruff · Boho Thanksgiving Table Printable Bundle (tiles) · available · https://shop.andersruff.com/products/boho-thanksgiving-table-printable-bundle
-- 2026-11-23 · Anders Ruff · Fall & Holiday Category Game Printable (tiles) · available · https://shop.andersruff.com/products/fall-holiday-scattegory-game-printable
-- 2026-11-23 · Splash of Color · Danny Boy Irish Mahjong Mat Sleek Surface (mat) · available · https://splashofcolorco.com/products/danny-boy-irish-mahjong-mat-sleek-surface
-- 2026-11-23 · Splash of Color · When Irish Eyes Are Smiling Saint Patrick's  Mahjong Mat Sleek Surface (mat) · available · https://splashofcolorco.com/products/when-irish-eyes-are-smiling-saint-patricks-mahjong-mat-sleek-surface
-- 2026-11-23 · Spools · Travel Mahjong Tiles - Large Print (travel tiles) · available · https://spools.com/products/large-print-mahjong-tiles
 
 ## Stores
 - amahjline.com: ok 37 products
@@ -264,14 +280,14 @@
 - maisonmahj.com: ok 45 products
 - minimahjer.com: ok 33 products
 - missmahjong.com: ok 113 products
-- myfairmahjong.com: ok 110 products
+- myfairmahjong.com: ok 111 products
 - nolijune.com: ok 62 products
 - peacelovemahjong.com: ok 108 products
 - rebeccaillustrated.com: ok 1028 products
 - shop.andersruff.com: ok 172 products
 - shop.brewtifully.com: ok 649 products
 - soireeallday.co: not checkable (not Shopify or blocked)
-- splashofcolorco.com: ok 2193 products
+- splashofcolorco.com: ok 2194 products
 - spools.com: ok 101 products
 - sundaymahjong.com: ok 91 products
 - sweetjojomahjong.com: ok 97 products
@@ -281,15 +297,15 @@
 - theroyalmahjongsociety.com: ok 59 products
 - tigredetartan.com: ok 141 products
 - www.averillmahjong.com: ok 7 products
-- www.bambirdboutique.com: ok 116 products
+- www.bambirdboutique.com: ok 115 products
 - www.bamletsmahjong.com: ok 67 products
-- www.bespokemahjong.com: ok 326 products
+- www.bespokemahjong.com: ok 324 products
 - www.charlestonmahjongclub.com: ok 76 products
 - www.fait-a-main.com: ok 43 products
 - www.hiphipmahjong.com: ok 74 products
 - www.letsmahj-on.com: ok 95 products
 - www.macandmillermahjong.com: ok 41 products
-- www.mahjongbysi.com: ok 1910 products
+- www.mahjongbysi.com: ok 1894 products
 - www.middleandmainmahjong.com: ok 109 products
 - www.ohmymahjong.com: ok 246 products
 - www.viroramahjong.com: ok 44 products

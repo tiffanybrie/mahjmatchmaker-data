@@ -844,9 +844,68 @@
    "hidden": true,
    "action": "HIDDEN (no product named). Date named by IG carousel Mon 12/7 ~1:20pm ET (12.10.26). Unhide when OMM names it.",
    "source_link": "https://www.instagram.com/p/DgqDvI4Ebi9/"
+  },
+  {
+   "date": null,
+   "time": "Early 2027",
+   "brand": "Anders Ruff",
+   "partner": true,
+   "what": "Pink and Himalayan Salt Pink racks are coming in early 2027 (January to March), to pair with the Brownstone Bloom collection.",
+   "tag": "racks",
+   "new": true,
+   "urgency": "LATER",
+   "buy": "https://shop.andersruff.com/collections/brownstone-bloom",
+   "url": "https://www.instagram.com/stories/andersruffdesignco/",
+   "found": "2026-12-08T08:55",
+   "source": "IG story",
+   "source_kind": "social"
   }
  ],
  "just_dropped": [
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-08T08:41",
+   "date": "2026-12-07",
+   "day": "Mon 12/7",
+   "time": "LIVE now",
+   "brand": "Bam Bird Boutique",
+   "what": "New mats on their site: Boots & Bubbles Neoprene Mat, Neoprene Umbrella Mat, Simply Scalloped Neoprene Mat.",
+   "tag": "mat",
+   "new": true,
+   "buy": "https://www.bambirdboutique.com/products/boots-bubbles-neoprene-mahjong-mat",
+   "url": "https://www.bambirdboutique.com/products/boots-bubbles-neoprene-mahjong-mat",
+   "img": "https://cdn.shopify.com/s/files/1/0783/7237/2789/files/Mat-BootsBubbles-3Colors.jpg?v=1790956469",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "brand_watch_autoadd (store read, no judgement step)",
+   "handles": [
+    "boots-bubbles-neoprene-mahjong-mat",
+    "neoprene-umbrella-mahjong-mat",
+    "simply-scalloped-neoprene-mahjong-mat"
+   ]
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-08T08:41",
+   "date": "2026-12-08",
+   "day": "Tue 12/8",
+   "time": "LIVE now",
+   "brand": "My Fair Mahjong",
+   "what": "New on their site: (PRE-ORDER) MAT | Cozy Cafe | 31\" x 31\".",
+   "tag": "mat",
+   "new": true,
+   "buy": "https://myfairmahjong.com/products/mahjong-mat-cozy-cafe",
+   "url": "https://myfairmahjong.com/products/mahjong-mat-cozy-cafe",
+   "img": "https://cdn.shopify.com/s/files/1/0703/3369/4263/files/COZY_CAFE_MAT_1.png?v=1796734898",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "brand_watch_autoadd (store read, no judgement step)",
+   "handles": [
+    "mahjong-mat-cozy-cafe"
+   ]
+  },
   {
    "partner": true,
    "urgency": "NOW",
@@ -5785,7 +5844,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-08T00:20",
+ "updated": "2026-12-08T08:41",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
