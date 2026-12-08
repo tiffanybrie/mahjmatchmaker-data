@@ -53,7 +53,7 @@ for s in order:
             'album_page_live_200': st == 200,
             'listed_on_hub': (slug in hub) if hub_status == 200 else 'unknown',
             'listed_on_brand_page': (slug in bhtml) if brand and bhtml else ('exempt (no brand page)' if brand is None else 'unknown'),
-            'links_page': (slug in links_html) if links_status == 200 else 'unknown', 'fym_wired': 'unknown', 'indexing_requested': True if _indexed(slug) else 'unknown',
+            'links_page': (slug in links_html) if links_status == 200 else 'unknown', 'fym_wired': 'unknown', 'album_opens_set_in_fym': (bool(re.search(r'find-your-match[^"\' <]*' + re.escape(s), html, re.I)) if st == 200 else 'unknown'), 'indexing_requested': True if _indexed(slug) else 'unknown',
             'carousel_cards_on_album_page': 'unknown', 'carousel_approved': 'unknown', 'carousel_posted_planoly': 'unknown', 'pinterest_queued': 'unknown',
             'fb_group_post': 'unknown', 'email_sent': 'unknown', 'reel_finished': 'unknown', 'reel_in_social_tab_with_song_caption_cover': 'unknown',
         },
