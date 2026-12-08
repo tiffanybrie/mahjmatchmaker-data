@@ -1,4 +1,5 @@
 # Rebuild status (newest first)
+- 2026-12-08 (Tiffany): long month spelling APPROVED; social flow recorded (approval is an album-creation step, carousels and singles via Planoly after her approval, reels with her music go to her in the social tab with song, caption, cover). Album ledger columns changed to match; launch gate now fails Beaumont until its kit steps are done (true).
 - 2026-12-07 night: Main answered all 11 items directly (docs/FOR-REBUILD.md on partner-catalogs-sqsp). Test now 10 of 10. Open for Tiffany: month spelling yes, Planoly no longer used. Main owes Dec 9 (rules review, list B, HQ indexing) and Dec 11 (money graph). Daily run now reads FOR-REBUILD.md first.
 - 2026-12-07 6:30pm: Main re-defined the indexing task (Code pages + indexing sittings, files-driven). Rebuild slot checker now reads the live ledger. Dec 8 3:47pm run is the first test: I check ledger + contradictions after it.
 - 2026-12-07 night: PASTE-FOR-MAIN.md written (11 items, each with a default). Ten-question test 9 of 10. Beaumont links_page and indexing now verified from live site and ledger.

@@ -1,22 +1,22 @@
 # Album ledger (rebuild step 2)
 
-Generated 2026-12-07 23:31Z. Beaumont is row 1. `yes/no` = read from the live site; `?` = nothing verifies it yet (not done).
+Generated 2026-12-08 00:19Z. Beaumont is row 1. `yes/no` = read from the live site; `?` = nothing verifies it yet (not done).
 
-| Album | Slot | album_page_live_200 | listed_on_hub | listed_on_brand_page | links_page | fym_wired | indexing_requested | planoly_carousel_story_fb | pinterest_queued | fb_group_post | email_sent | reel_finished |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Beaumont | 2026-12-03 | yes | yes | yes | yes | no | yes | no | no | no | no | no |
-| Cabana Club |  | no | no | exempt (no brand page) | no | ? | ? | ? | ? | ? | ? | ? |
-| cmc-cabana-apres-ski | 2026-12-07 | no | no | exempt (no brand page) | no | ? | ? | ? | ? | ? | ? | ? |
-| Deco (Indigo) | 2026-11-26 | yes | yes | yes | yes | ? | ? | ? | ? | ? | ? | ? |
-| Deco (Lagoon) | 2026-11-08 | yes | yes | yes | yes | ? | ? | ? | ? | ? | ? | ? |
-| Deco (Mulberry) | 2026-11-26 | yes | yes | yes | yes | ? | ? | ? | ? | ? | ? | ? |
-| holiday-nov18-picks |  | no | no | exempt (no brand page) | no | ? | ? | ? | ? | ? | ? | ? |
-| juniper | 2026-11-09 | yes | yes | yes | yes | ? | ? | ? | ? | ? | ? | ? |
-| Merry Merry |  | no | no | exempt (no brand page) | no | ? | ? | ? | ? | ? | ? | ? |
-| Oasis |  | no | no | exempt (no brand page) | no | ? | ? | ? | ? | ? | ? | ? |
-| Origami Timber |  | no | no | exempt (no brand page) | no | ? | ? | ? | ? | ? | ? | ? |
-| Merry Nutcracker |  | no | no | exempt (no brand page) | no | ? | ? | ? | ? | ? | ? | ? |
-| Sadie Jane | 2026-11-24 | yes | yes | yes | yes | ? | ? | ? | ? | ? | ? | ? |
-| Spirit of Christmas |  | no | no | exempt (no brand page) | no | ? | ? | ? | ? | ? | ? | ? |
-| Sunday Blues |  | no | no | exempt (no brand page) | no | ? | ? | ? | ? | ? | ? | ? |
-| House Tigers, Oyster |  | no | no | exempt (no brand page) | no | ? | ? | ? | ? | ? | ? | ? |
+| Album | Slot | album_page_live_200 | listed_on_hub | listed_on_brand_page | links_page | fym_wired | indexing_requested | carousel_cards_on_album_page | carousel_approved | carousel_posted_planoly | pinterest_queued | fb_group_post | email_sent | reel_finished | reel_in_social_tab_with_song_caption_cover |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Beaumont | 2026-12-03 | yes | yes | yes | yes | no | yes | no | no | no | no | no | no | no | no |
+| Cabana Club |  | no | no | exempt (no brand page) | no | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
+| cmc-cabana-apres-ski | 2026-12-07 | no | no | exempt (no brand page) | no | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
+| Deco (Indigo) | 2026-11-26 | yes | yes | yes | yes | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
+| Deco (Lagoon) | 2026-11-08 | yes | yes | yes | yes | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
+| Deco (Mulberry) | 2026-11-26 | yes | yes | yes | yes | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
+| holiday-nov18-picks |  | no | no | exempt (no brand page) | no | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
+| juniper | 2026-11-09 | yes | yes | yes | yes | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
+| Merry Merry |  | no | no | exempt (no brand page) | no | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
+| Oasis |  | no | no | exempt (no brand page) | no | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
+| Origami Timber |  | no | no | exempt (no brand page) | no | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
+| Merry Nutcracker |  | no | no | exempt (no brand page) | no | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
+| Sadie Jane | 2026-11-24 | yes | yes | yes | yes | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
+| Spirit of Christmas |  | no | no | exempt (no brand page) | no | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
+| Sunday Blues |  | no | no | exempt (no brand page) | no | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
+| House Tigers, Oyster |  | no | no | exempt (no brand page) | no | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |

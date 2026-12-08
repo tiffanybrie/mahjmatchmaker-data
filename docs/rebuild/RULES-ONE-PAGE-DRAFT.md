@@ -24,7 +24,7 @@ Status: v2 Dec 8, fixed per Main's review (docs/FOR-REBUILD.md Dec 7 6:50pm). Fi
 
 ## Albums and social
 16. Albums: finish before starting, nearest-done first; one a week; plain posts, no cute copy; launch = announced; playbook + checklist (L13, 63, 61, 62, 60, 64). Reel covers one size (L14).
-17. Social: kits are built with the album and wait for her in HQ Social; nothing is scheduled or posted without her yes; every reel has a real cover. Planoly rules (L119-139) are kept in history only (her Nov 19: not using Planoly). Facebook group has three post kinds, built FROM the published Brand Watch and diffed against the previous post (see below).
+17. Social (Tiffany Dec 8, her words): approval of social assets is a STEP OF ALBUM CREATION, done together once the album is final. She sees draft carousel cards on the album page and sends feedback; then Claude posts carousels and single posts through Planoly. Planoly stays available to Claude for SILENT posts (carousels, reels with music Claude can use); she stopped using it herself (too many drafts). Reels that need music from her library go to HER in the social tab with a song recommendation, caption and a real cover (most reels). Nothing is posted without her approval step. She says this has never once gone that way: the album ledger now has a column for each step. Planoly rules L119-139 stay in history; facebook group post kinds: see Main's e.
 18. Brand watch: every partner has Instagram and newsletter checks; weekly Monday scan (L141 to 147).
 
 ## Find Your Mat-ch

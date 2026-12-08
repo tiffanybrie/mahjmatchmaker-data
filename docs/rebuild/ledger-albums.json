@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07 23:31Z",
+ "generated": "2026-12-08 00:19Z",
  "rule": "true/false = read from the live site just now. unknown = nothing checked it; never read as done.",
  "rows": [
   {
@@ -15,19 +15,25 @@
     "links_page": true,
     "fym_wired": false,
     "indexing_requested": true,
-    "planoly_carousel_story_fb": false,
+    "carousel_cards_on_album_page": false,
+    "carousel_approved": false,
+    "carousel_posted_planoly": false,
     "pinterest_queued": false,
     "fb_group_post": false,
     "email_sent": false,
-    "reel_finished": false
+    "reel_finished": false,
+    "reel_in_social_tab_with_song_caption_cover": false
    },
    "notes": {
     "fym_wired": "NOT DONE: 1.25.15 not built (OVERDUE line 10)",
-    "planoly_carousel_story_fb": "kit built, waiting on her in HQ Social; Planoly no longer used, step should read 'kit in HQ Social'",
     "pinterest_queued": "3 pins built, 0 scheduled; pins say 66 where 67 is right, Main fixes before scheduling",
     "fb_group_post": "no record",
     "email_sent": "no record",
-    "reel_finished": "built, waiting on her review; not approved or posted"
+    "reel_finished": "built, waiting on her review; not approved or posted",
+    "carousel_cards_on_album_page": "social kit built, waiting on her in HQ Social (Main Dec 7); cards not shown on the album page for approval",
+    "carousel_approved": "not approved (Main Dec 7)",
+    "carousel_posted_planoly": "nothing posted",
+    "reel_in_social_tab_with_song_caption_cover": "reel built, waiting on her review; not sent with song recommendation, caption and cover"
    }
   },
   {
@@ -43,11 +49,14 @@
     "links_page": false,
     "fym_wired": "unknown",
     "indexing_requested": "unknown",
-    "planoly_carousel_story_fb": "unknown",
+    "carousel_cards_on_album_page": "unknown",
+    "carousel_approved": "unknown",
+    "carousel_posted_planoly": "unknown",
     "pinterest_queued": "unknown",
     "fb_group_post": "unknown",
     "email_sent": "unknown",
-    "reel_finished": "unknown"
+    "reel_finished": "unknown",
+    "reel_in_social_tab_with_song_caption_cover": "unknown"
    }
   },
   {
@@ -63,11 +72,14 @@
     "links_page": false,
     "fym_wired": "unknown",
     "indexing_requested": "unknown",
-    "planoly_carousel_story_fb": "unknown",
+    "carousel_cards_on_album_page": "unknown",
+    "carousel_approved": "unknown",
+    "carousel_posted_planoly": "unknown",
     "pinterest_queued": "unknown",
     "fb_group_post": "unknown",
     "email_sent": "unknown",
-    "reel_finished": "unknown"
+    "reel_finished": "unknown",
+    "reel_in_social_tab_with_song_caption_cover": "unknown"
    }
   },
   {
@@ -83,11 +95,14 @@
     "links_page": true,
     "fym_wired": "unknown",
     "indexing_requested": "unknown",
-    "planoly_carousel_story_fb": "unknown",
+    "carousel_cards_on_album_page": "unknown",
+    "carousel_approved": "unknown",
+    "carousel_posted_planoly": "unknown",
     "pinterest_queued": "unknown",
     "fb_group_post": "unknown",
     "email_sent": "unknown",
-    "reel_finished": "unknown"
+    "reel_finished": "unknown",
+    "reel_in_social_tab_with_song_caption_cover": "unknown"
    }
   },
   {
@@ -103,11 +118,14 @@
     "links_page": true,
     "fym_wired": "unknown",
     "indexing_requested": "unknown",
-    "planoly_carousel_story_fb": "unknown",
+    "carousel_cards_on_album_page": "unknown",
+    "carousel_approved": "unknown",
+    "carousel_posted_planoly": "unknown",
     "pinterest_queued": "unknown",
     "fb_group_post": "unknown",
     "email_sent": "unknown",
-    "reel_finished": "unknown"
+    "reel_finished": "unknown",
+    "reel_in_social_tab_with_song_caption_cover": "unknown"
    }
   },
   {
@@ -123,11 +141,14 @@
     "links_page": true,
     "fym_wired": "unknown",
     "indexing_requested": "unknown",
-    "planoly_carousel_story_fb": "unknown",
+    "carousel_cards_on_album_page": "unknown",
+    "carousel_approved": "unknown",
+    "carousel_posted_planoly": "unknown",
     "pinterest_queued": "unknown",
     "fb_group_post": "unknown",
     "email_sent": "unknown",
-    "reel_finished": "unknown"
+    "reel_finished": "unknown",
+    "reel_in_social_tab_with_song_caption_cover": "unknown"
    }
   },
   {
@@ -143,11 +164,14 @@
     "links_page": false,
     "fym_wired": "unknown",
     "indexing_requested": "unknown",
-    "planoly_carousel_story_fb": "unknown",
+    "carousel_cards_on_album_page": "unknown",
+    "carousel_approved": "unknown",
+    "carousel_posted_planoly": "unknown",
     "pinterest_queued": "unknown",
     "fb_group_post": "unknown",
     "email_sent": "unknown",
-    "reel_finished": "unknown"
+    "reel_finished": "unknown",
+    "reel_in_social_tab_with_song_caption_cover": "unknown"
    }
   },
   {
@@ -163,11 +187,14 @@
     "links_page": true,
     "fym_wired": "unknown",
     "indexing_requested": "unknown",
-    "planoly_carousel_story_fb": "unknown",
+    "carousel_cards_on_album_page": "unknown",
+    "carousel_approved": "unknown",
+    "carousel_posted_planoly": "unknown",
     "pinterest_queued": "unknown",
     "fb_group_post": "unknown",
     "email_sent": "unknown",
-    "reel_finished": "unknown"
+    "reel_finished": "unknown",
+    "reel_in_social_tab_with_song_caption_cover": "unknown"
    }
   },
   {
@@ -183,11 +210,14 @@
     "links_page": false,
     "fym_wired": "unknown",
     "indexing_requested": "unknown",
-    "planoly_carousel_story_fb": "unknown",
+    "carousel_cards_on_album_page": "unknown",
+    "carousel_approved": "unknown",
+    "carousel_posted_planoly": "unknown",
     "pinterest_queued": "unknown",
     "fb_group_post": "unknown",
     "email_sent": "unknown",
-    "reel_finished": "unknown"
+    "reel_finished": "unknown",
+    "reel_in_social_tab_with_song_caption_cover": "unknown"
    }
   },
   {
@@ -203,11 +233,14 @@
     "links_page": false,
     "fym_wired": "unknown",
     "indexing_requested": "unknown",
-    "planoly_carousel_story_fb": "unknown",
+    "carousel_cards_on_album_page": "unknown",
+    "carousel_approved": "unknown",
+    "carousel_posted_planoly": "unknown",
     "pinterest_queued": "unknown",
     "fb_group_post": "unknown",
     "email_sent": "unknown",
-    "reel_finished": "unknown"
+    "reel_finished": "unknown",
+    "reel_in_social_tab_with_song_caption_cover": "unknown"
    }
   },
   {
@@ -223,11 +256,14 @@
     "links_page": false,
     "fym_wired": "unknown",
     "indexing_requested": "unknown",
-    "planoly_carousel_story_fb": "unknown",
+    "carousel_cards_on_album_page": "unknown",
+    "carousel_approved": "unknown",
+    "carousel_posted_planoly": "unknown",
     "pinterest_queued": "unknown",
     "fb_group_post": "unknown",
     "email_sent": "unknown",
-    "reel_finished": "unknown"
+    "reel_finished": "unknown",
+    "reel_in_social_tab_with_song_caption_cover": "unknown"
    }
   },
   {
@@ -243,11 +279,14 @@
     "links_page": false,
     "fym_wired": "unknown",
     "indexing_requested": "unknown",
-    "planoly_carousel_story_fb": "unknown",
+    "carousel_cards_on_album_page": "unknown",
+    "carousel_approved": "unknown",
+    "carousel_posted_planoly": "unknown",
     "pinterest_queued": "unknown",
     "fb_group_post": "unknown",
     "email_sent": "unknown",
-    "reel_finished": "unknown"
+    "reel_finished": "unknown",
+    "reel_in_social_tab_with_song_caption_cover": "unknown"
    }
   },
   {
@@ -263,11 +302,14 @@
     "links_page": true,
     "fym_wired": "unknown",
     "indexing_requested": "unknown",
-    "planoly_carousel_story_fb": "unknown",
+    "carousel_cards_on_album_page": "unknown",
+    "carousel_approved": "unknown",
+    "carousel_posted_planoly": "unknown",
     "pinterest_queued": "unknown",
     "fb_group_post": "unknown",
     "email_sent": "unknown",
-    "reel_finished": "unknown"
+    "reel_finished": "unknown",
+    "reel_in_social_tab_with_song_caption_cover": "unknown"
    }
   },
   {
@@ -283,11 +325,14 @@
     "links_page": false,
     "fym_wired": "unknown",
     "indexing_requested": "unknown",
-    "planoly_carousel_story_fb": "unknown",
+    "carousel_cards_on_album_page": "unknown",
+    "carousel_approved": "unknown",
+    "carousel_posted_planoly": "unknown",
     "pinterest_queued": "unknown",
     "fb_group_post": "unknown",
     "email_sent": "unknown",
-    "reel_finished": "unknown"
+    "reel_finished": "unknown",
+    "reel_in_social_tab_with_song_caption_cover": "unknown"
    }
   },
   {
@@ -303,11 +348,14 @@
     "links_page": false,
     "fym_wired": "unknown",
     "indexing_requested": "unknown",
-    "planoly_carousel_story_fb": "unknown",
+    "carousel_cards_on_album_page": "unknown",
+    "carousel_approved": "unknown",
+    "carousel_posted_planoly": "unknown",
     "pinterest_queued": "unknown",
     "fb_group_post": "unknown",
     "email_sent": "unknown",
-    "reel_finished": "unknown"
+    "reel_finished": "unknown",
+    "reel_in_social_tab_with_song_caption_cover": "unknown"
    }
   },
   {
@@ -323,11 +371,14 @@
     "links_page": false,
     "fym_wired": "unknown",
     "indexing_requested": "unknown",
-    "planoly_carousel_story_fb": "unknown",
+    "carousel_cards_on_album_page": "unknown",
+    "carousel_approved": "unknown",
+    "carousel_posted_planoly": "unknown",
     "pinterest_queued": "unknown",
     "fb_group_post": "unknown",
     "email_sent": "unknown",
-    "reel_finished": "unknown"
+    "reel_finished": "unknown",
+    "reel_in_social_tab_with_song_caption_cover": "unknown"
    }
   }
  ]
