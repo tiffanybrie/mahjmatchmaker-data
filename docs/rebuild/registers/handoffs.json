@@ -9,7 +9,9 @@
    "ref": "a commit or published version of the redesign; none found by Main",
    "branch": "partner-catalogs-sqsp"
   },
-  "due": "2026-12-07T20:00:00Z"
+  "due": "2026-12-07T20:00:00Z",
+  "received": true,
+  "note": "Main built and published it itself (live Dec 7 11:51pm; FOR-REBUILD Dec 8 12:30am; HQ fyi says seen at phone and desktop width)"
  },
  {
   "id": "h-fym-fastload",
