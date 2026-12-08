@@ -150,22 +150,22 @@
  },
  "layers": {
   "_note": "Nov 7: Deco tiles are two layers (ivory face on a jewel-tone acrylic back with a gold-foil palm). Diagram = the approved faces|backs split photo (assets/tiles/v92), labels point at the back, the palm and the face.",
-  "img": "assets/tiles/v92/bam-bird-boutique-deco-lagoon-split.jpg",
+  "img": "assets/social/deco-lagoon-launch/intro/her-colors-split-crop.jpg",
   "labels": [
    [
-    300,
-    300,
+    200,
+    330,
     "Ivory face",
     "#f4efe6"
    ],
    [
-    1060,
-    190,
+    640,
+    200,
     "Gold-foil palm",
     "#c9a24a"
    ],
    [
-    1240,
+    720,
     560,
     "Lagoon back",
     "#0a4a56"
@@ -196,8 +196,16 @@
   ],
   "wheel_legend": "Center = light. Outer ring = dark.<br>Middle ring = full, clear color.",
   "split": true,
-  "img_w": 1600,
-  "split_y": null
+  "img_w": 800,
+  "split_y": [
+   465,
+   305,
+   535
+  ],
+  "iw": 450,
+  "oy": 215,
+  "_note_nov26": "Tiffany Nov 26 9:45am: centre crop of the split (3 columns of faces | 3 of backs), bigger.",
+  "_note_dec08": "Tiffany Dec 8 1:35pm: Lagoon + Mulberry must match the posted Indigo carousel exactly (same crop, sizes, 4 racks, 3 big singles)."
  },
  "her_type": [
   {
@@ -242,6 +250,16 @@
    "name": "Bam Bird Boutique Mulberry Wood",
    "why": "The mulberry from her crak frames and South wind.",
    "group": "color"
+  },
+  {
+   "name": "Bam Bird Boutique Indigo",
+   "why": "Her sister Indigo's backs, in Bam Bird's own wood rack.",
+   "group": "color"
+  },
+  {
+   "name": "Bam Bird Boutique Walnut",
+   "why": "Warm walnut wood that goes with everything.",
+   "group": "color"
   }
  ],
  "first_dates": [
@@ -251,7 +269,8 @@
  ],
  "bio": "Art deco after dark. Deep teal, a little gold, and a lion on the joker.",
  "best_features": {
-  "_status": "Tiffany's picks (review round 1, Nov 8 6:19pm): final, never swap",
+  "_status": "Dec 8 (Tiffany 1:35pm): same layout as Indigo (dragons + 3 big singles); all five faces are in her Nov 8 Lagoon picks",
+  "shop": "Shop Deco at Bam Bird Boutique",
   "top": [
    "The dragons",
    [
@@ -267,25 +286,16 @@
     "Her gold-winged<br>crane bird bam"
    ],
    [
-    "The peacock",
-    "wind-east",
-    "A gold peacock<br>feather East wind"
-   ],
-   [
-    "The irises",
-    [
-     "flower-iris-gold",
-     "flower-iris-navy"
-    ],
-    "A gold iris and<br>a navy iris"
+    "The iris",
+    "flower-iris-navy",
+    "A navy iris<br>in full bloom"
    ],
    [
     "The lion",
     "joker-rose-lion",
-    "Her rose lion<br>in teal stripes"
+    "Her rose<br>lion joker"
    ]
-  ],
-  "shop": "Shop Deco at Bam Bird Boutique"
+  ]
  },
  "omm_launch": {
   "pair": {
@@ -350,5 +360,45 @@
    }
   ]
  },
- "end_cta_html": "<div class=\"pill\" style=\"margin-top:22px;background:var(--pink)\">Comment ALBUM</div><div class=\"pf\" style=\"font-size:32px;margin-top:16px;color:#3c4f73\">or match her up yourself in Find <i>Your</i> Mat-ch&trade;</div>"
+ "end_cta_html": "<div class=\"pill\" style=\"margin-top:22px;background:var(--pink)\">Comment ALBUM</div><div class=\"pf\" style=\"font-size:32px;margin-top:16px;color:#3c4f73\">or match her up yourself in Find <i>Your</i> Mat-ch&trade;</div>",
+ "racks_sub": "Her Lagoon, her sisters' mulberry and indigo, or warm walnut, all in Bam Bird's own wood.",
+ "rack_gap": 30,
+ "racks_hand_framed": "all Bam Bird Boutique, all picked for her",
+ "best_features_round1_dec08_retired": {
+  "_status": "Tiffany's picks (review round 1, Nov 8 6:19pm): final, never swap",
+  "top": [
+   "The dragons",
+   [
+    "dragon-green",
+    "dragon-red"
+   ],
+   "A teal-framed dragon and her mulberry twin"
+  ],
+  "singles": [
+   [
+    "The crane",
+    "bam-1-crane",
+    "Her gold-winged<br>crane bird bam"
+   ],
+   [
+    "The peacock",
+    "wind-east",
+    "A gold peacock<br>feather East wind"
+   ],
+   [
+    "The irises",
+    [
+     "flower-iris-gold",
+     "flower-iris-navy"
+    ],
+    "A gold iris and<br>a navy iris"
+   ],
+   [
+    "The lion",
+    "joker-rose-lion",
+    "Her rose lion<br>in teal stripes"
+   ]
+  ],
+  "shop": "Shop Deco at Bam Bird Boutique"
+ }
 }

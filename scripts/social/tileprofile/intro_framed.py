@@ -48,7 +48,8 @@ labs = ''.join(f'{ab(M(798, 0)[0] + 12, M(0, y)[1] - 17, "display:flex;align-ite
 capy = M(0, 760)[1]
 LY = P.get('layers') or {}
 # Dec 6 7:02pm (Tiffany: the layer shot is ALWAYS cut out from its white background for OMM sets): use the -cutout.png; make it if missing
-if LY.get('img') and not LY['img'].endswith('-cutout.png'):
+# Dec 8 (Lagoon + Mulberry 'Her colors' came out empty): a faces|backs SPLIT photo is a full photo with no white background; never cut it out.
+if LY.get('img') and not LY['img'].endswith('-cutout.png') and not LY.get('split'):
     _cut = LY['img'].rsplit('.', 1)[0] + '-cutout.png'
     if not os.path.exists(R + _cut): subprocess.check_call([sys.executable, R + 'scripts/colorwheel/layers_cutout.py', R + LY['img']])
     LY = dict(LY, img=_cut)
