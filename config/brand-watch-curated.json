@@ -318,6 +318,23 @@
    "source_link": "https://www.instagram.com/p/DgfFalFOS8B/",
    "url": "https://www.instagram.com/p/DgfFalFOS8B/",
    "buy": "https://charlestonmahjongclub.com"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-08T09:40",
+   "day": "Wed 12/9",
+   "date": "2026-12-09",
+   "time": "5pm PT / 8pm ET",
+   "brand": "Virora Mahjong",
+   "new": true,
+   "what": "New 20-inch Premium Acrylic Rack & Pusher Collection: two tortoiseshell designs with the Virora logo, plus purple and pink pearlescent finishes (four styles).",
+   "tag": "rack",
+   "buy": "https://www.viroramahjong.com",
+   "url": "https://www.viroramahjong.com",
+   "source": "IG Mon 12/7",
+   "source_kind": "social",
+   "source_link": "https://www.instagram.com/p/Dgq9AyoJpGy/"
   }
  ],
  "coming_soon": [
@@ -424,21 +441,6 @@
    "source_kind": "social",
    "source_link": "https://www.instagram.com/stories/missmahjongofficial/",
    "action": "IG story Fri 12/4 ~12:30pm ET 'Heirloom is FINALLY here! guess what's on this truck?' (forklift, delivery truck). Product type not named; 'tiles' tag is a guess, confirm on the store listing. Stories check 12:37pm slot. Watch store for the Heirloom listing."
-  },
-  {
-   "partner": true,
-   "urgency": "LATER",
-   "found": "2026-11-24T13:35",
-   "date": null,
-   "day": null,
-   "time": "No date yet",
-   "brand": "Mac + Miller Mahjong",
-   "what": "New Golden Heirloom Mahjong Tile Set (full size), Heirloom Collection Fire + Fortune, is listed on their site. No date yet.",
-   "tag": "tiles",
-   "buy": "https://www.macandmillermahjong.com/products/golden-heirloom-tile-set-full-size",
-   "url": "https://www.macandmillermahjong.com/products/golden-heirloom-tile-set-full-size",
-   "source_kind": "store",
-   "new": true
   },
   {
    "date": "",
@@ -862,6 +864,30 @@
   }
  ],
  "just_dropped": [
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-08T09:40",
+   "day": "Mon 12/7",
+   "date": "2026-12-07",
+   "time": "LIVE now",
+   "brand": "Mac + Miller Mahjong",
+   "new": true,
+   "what": "Golden Heirloom, a full-size tile set with ivory faces and golden ginkgo leaves on the backs, is available now ($325 with a velvet tile bag, $350 with an acrylic case). The first batch was air-shipped in time for Christmas.",
+   "tag": "tiles",
+   "buy": "https://macandmillermahjong.com/products/golden-heirloom-tile-set-full-size",
+   "url": "https://macandmillermahjong.com/products/golden-heirloom-tile-set-full-size",
+   "img": "https://cdn.shopify.com/s/files/1/0957/7991/4038/files/IMG_2593.jpg?v=1796683139",
+   "source": "IG Mon 12/7 + store",
+   "source_kind": "social",
+   "source_link": "https://www.instagram.com/p/Dgqvayyjdf4/",
+   "history": [
+    {
+     "found": "2026-11-24T13:35",
+     "what": "Listed on the store, no date yet."
+    }
+   ]
+  },
   {
    "partner": true,
    "urgency": "NOW",
@@ -5743,6 +5769,23 @@
    "url": "https://sweetjojomahjong.com/?sca_ref=12665306.DKXh0PCIjG055V",
    "order": 95,
    "affiliate_terms": "HOLIDAY15 does not combine with MAHJMATCH; our affiliate link still earns commission (Riley's email Dec 7)."
+  },
+  {
+   "brand": "Let's Mahj On",
+   "partner": true,
+   "approved": null,
+   "hidden": true,
+   "tag": "sale",
+   "what": "15% off with their own code HOLIDAY15, through Dec 18.",
+   "day": "Tue 12/8",
+   "time": "through Fri 12/18",
+   "ends": "2026-12-18",
+   "date": "2026-12-08",
+   "found": "2026-12-08T09:40",
+   "source": "brand email Mon 12/7",
+   "source_kind": "email",
+   "buy": "https://www.letsmahj-on.com",
+   "nocode": true
   }
  ],
  "nonpartners": [
@@ -5844,7 +5887,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-08T08:41",
+ "updated": "2026-12-08T09:40",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
