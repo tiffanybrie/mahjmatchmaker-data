@@ -1,0 +1,55 @@
+#!/usr/bin/env python3
+"""Three registers that stop 'blocked and nobody picks it up' (Main's a, b, c, Dec 7 7:20pm). Stores: docs/rebuild/registers/*.json
+ blocked.json   rows: {id, what, since, unblock, who_can, owner_type: 'tiffany'|'claude', cleared}
+ handoffs.json  rows: {id, from, to, task, artifact: {kind: 'git_file'|'git_commit_msg'|'hq_doc'|'manual', ref, branch}, due, received}
+ questions.json rows: {id, text, asked_at, where_shown, gate, answered}
+Usage: registers.py check | add-blocked ... | selftest.  Alarms (printed, exit 1):
+ BLOCKED   a row Tiffany-only older than 3h not marked on hq/now (shown=true), a row Claude can clear older than 0h (line 1 of next turn)
+ HANDOFF   due time passed and the artifact is not found (git artifacts are checked here; hq_doc/manual need a reader from Main and print UNCHECKED, never OK)
+ QUESTION  a gate names a question id that is missing or has no asked_at/where_shown ('question not asked'); unanswered > 24h
+Nothing here routes anything through Tiffany: alarms go to the front door and hq/now."""
+import json, sys, subprocess, pathlib, datetime as dt
+R = pathlib.Path(__file__).resolve().parents[2]; D = R/"docs/rebuild/registers"
+now = dt.datetime.now(dt.timezone.utc)
+def load(n):
+    p = D/f"{n}.json"; return json.loads(p.read_text()) if p.exists() else []
+def t(s): return dt.datetime.fromisoformat(s.replace("Z","+00:00"))
+def alarms(blocked, handoffs, questions, now=now, gates=None):
+    A = []
+    for b in blocked:
+        if b.get("cleared"): continue
+        age = (now - t(b["since"])).total_seconds()/3600
+        if b["owner_type"] == "claude": A.append(f"BLOCKED (Claude can clear, line 1 next turn, {age:.0f}h old): {b['what']} | unblock: {b['unblock']}")
+        elif age > 3 and not b.get("shown"): A.append(f"BLOCKED (only Tiffany can clear, {age:.0f}h old, NOT on hq/now): {b['what']} | unblock: {b['unblock']}")
+    for h in handoffs:
+        if h.get("received"): continue
+        if now < t(h["due"]): continue
+        a = h["artifact"]
+        if a["kind"] == "git_file":
+            r = subprocess.run(["git","-C",str(R),"cat-file","-e",f"{a['branch']}:{a['ref']}"],capture_output=True)
+            if r.returncode == 0: continue
+            A.append(f"HANDOFF MISSING: {h['task']} ({h['from']} -> {h['to']}), expected {a['ref']} on {a['branch']} by {h['due']}. Becomes a BLOCKED row for the sender.")
+        elif a["kind"] == "git_text":
+            r = subprocess.run(["git","-C",str(R),"show",f"{a['branch']}:{a['ref']}"],capture_output=True,text=True)
+            if a["contains"] in r.stdout: continue
+            A.append(f"HANDOFF MISSING: {h['task']} ({h['from']} -> {h['to']}), expected the text '{a['contains']}' in {a['ref']} on {a['branch']} by {h['due']}.")
+        else: A.append(f"HANDOFF UNCHECKED: {h['task']} ({h['from']} -> {h['to']}), due {h['due']}, artifact kind {a['kind']} has no reader yet.")
+    qs = {q["id"]: q for q in questions}
+    for g, qid in (gates or {}).items():
+        q = qs.get(qid)
+        if not q or not q.get("asked_at") or not q.get("where_shown"): A.append(f"QUESTION NOT ASKED: gate '{g}' waits on {qid} but it is not in the queue with a time and a place")
+    for q in questions:
+        if not q.get("answered") and q.get("asked_at") and (now - t(q["asked_at"])).total_seconds() > 86400: A.append(f"QUESTION UNANSWERED >24h: {q['text']} (shown in {q['where_shown']})")
+    return A
+def selftest():
+    n = dt.datetime(2026,12,8,12,0,tzinfo=dt.timezone.utc)
+    bad_b = [{"id":"b1","what":"x","since":"2026-12-08T00:00:00Z","unblock":"y","who_can":"T","owner_type":"tiffany"}]
+    bad_h = [{"id":"h1","from":"Main","to":"Sonnet chat","task":"BW redesign","artifact":{"kind":"git_file","ref":"nope/none.md","branch":"HEAD"},"due":"2026-12-08T01:00:00Z"}]
+    out = alarms(bad_b, bad_h, [], n, {"sale gate":"q-missing"})
+    ok = len(out) == 3 and any(x.startswith("BLOCKED") for x in out) and any(x.startswith("HANDOFF") for x in out) and any(x.startswith("QUESTION NOT ASKED") for x in out)
+    print("\n".join(out)); print("selftest:", "PASS (all three known-bad inputs alarm)" if ok else "FAIL"); return 0 if ok else 1
+if __name__ == "__main__":
+    if "selftest" in sys.argv: sys.exit(selftest())
+    gates = json.loads((D/"gates.json").read_text()) if (D/"gates.json").exists() else {}
+    A = alarms(load("blocked"), load("handoffs"), load("questions"), gates=gates)
+    print("\n".join(A) if A else "registers clean"); sys.exit(1 if A else 0)

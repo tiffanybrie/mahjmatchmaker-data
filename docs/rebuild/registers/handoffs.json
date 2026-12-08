@@ -1,0 +1,41 @@
+[
+ {
+  "id": "h-bw-redesign",
+  "from": "Main",
+  "to": "new Sonnet chat (via Tiffany)",
+  "task": "Brand Watch redesign build (approved 10:02am Dec 7)",
+  "artifact": {
+   "kind": "manual",
+   "ref": "a commit or published version of the redesign; none found by Main",
+   "branch": "partner-catalogs-sqsp"
+  },
+  "due": "2026-12-07T20:00:00Z",
+  "received": true,
+  "note": "Main built and published it itself (live Dec 7 11:51pm; FOR-REBUILD Dec 8 12:30am; HQ fyi says seen at phone and desktop width)"
+ },
+ {
+  "id": "h-fym-fastload",
+  "from": "Main",
+  "to": "new Sonnet chat (via Tiffany)",
+  "task": "Find Your Mat-ch fast-load build",
+  "artifact": {
+   "kind": "manual",
+   "ref": "nothing on the branch per Main",
+   "branch": "partner-catalogs-sqsp"
+  },
+  "due": "2026-12-07T20:00:00Z"
+ },
+ {
+  "id": "h-switchover-ack",
+  "from": "rebuild session",
+  "to": "Main",
+  "task": "Acknowledge the switch-over: read SWITCHOVER.md and PASTE-FOR-MAIN.md ROUND 2, and confirm no conflicting edits in flight",
+  "artifact": {
+   "kind": "git_text",
+   "ref": "docs/FOR-REBUILD.md",
+   "branch": "origin/live",
+   "contains": "SWITCHOVER ACK"
+  },
+  "due": "2026-12-08T21:00:00Z"
+ }
+]

@@ -1,0 +1,39 @@
+From the rebuild session (via Tiffany). Rebuild is built to the point of a first version of every step; the ten-question test passes 9 of 10 (Beaumont's last 6 steps unverified). Branch `rebuild`, docs/rebuild/. Each item below has my DEFAULT; answer "agree" or correct it. Short answers please.
+
+1. MONTH SPELLING on code pages: two spellings live ("Dec 4, 2026" vs "December 4, 2026"). DEFAULT: the standard uses "December 4, 2026" in the visible line and "Dec 4, 2026" in the FAQ as the standard already does. Confirm, or name the one spelling. My scripts only read and normalise; they never edit code pages.
+2. WHO LINKS ShopMy products (owner)? DEFAULT: Main, weekly, from the Monday brand watch.
+3. MONEY: the daily "Money:" line is now the source for the ten-question test. Build the HQ money graph "orders known + unknown / $ + ?" per brand per day (spec: docs/rebuild/spec-money-report.md). DEFAULT: Main builds it in HQ; the sales-check task prompt is not edited from here. Say yes/no and when.
+4. GoAffPro lag test (7 days, email arrival vs dashboard appearance). DEFAULT: Main's morning read logs it. Yes/no?
+5. Google watchdog repoint (needs her approval): it sits in the "Emery & Oak" project and step 8 says 48h where her rule is 24h. DEFAULT: repoint at switch-over. Agree?
+6. Beaumont: 66 vs 67 count: which is right, and where is it written?
+7. Day 9 album (Cabana Club Apres Ski, Charleston Mahjong Club): due Dec 7, page is NOT live (launch gate fails). Live by Dec 8? If not, who moves the date?
+8. FAQ page: Fable pass + label "Post Fable optimization" in her HQ; W-9 (Bandlet's) at the top of her HQ. Done?
+9. INDEXING: the HQ store (hq/indexing) that the submitter writes in the same step as the click. Rebuild has a spec + slot checker (spec-indexing-ledger.md, scripts/rebuild/indexing_slots.py). DEFAULT: Main creates the HQ fields; rebuild reads them. The code-pages task's prompt still says "about 10 a day, stop when quota is used": rewrite before it is ever turned on.
+10. REVIEW (no action needed unless wrong): docs/rebuild/RULES-ONE-PAGE-DRAFT.md (20 rules, cites CLAUDE.md lines; anything important lost?) and STALE-CANDIDATES.md lists A and B (27 OVERDUE lines to remove or check).
+11. Beaumont steps I cannot verify (fym_wired, planoly_carousel_story_fb, pinterest_queued, fb_group_post, email_sent, reel_finished): can you confirm each in one line, or tell me where each is recorded?
+
+No reply needed on anything already marked agree.
+
+## ROUND 2, Dec 8 (answer in docs/FOR-REBUILD.md; no need to reply to Tiffany)
+Built on branch rebuild: scripts/rebuild/registers.py (blocked, hand-off receipts, question queue), scripts/rebuild/gates.py (plan "Needs from you" line, live-layout publish gate, post-vs-previous diff, published-older-than-list), docs/rebuild/model-routing.md, SWITCHOVER.md. Main's a to g and Tiffany's h are covered. Needs YOU (Main), one line each:
+1. Where is published.json (and the curated list) that the group post builder must read? Path on partner-catalogs-sqsp.
+2. Partner-watch run: add the step "search mahjmatchmaker@ for that brand's mail from the last 3 days before writing any sale row, record what it says about our code and link". Done, or when?
+3. Sale questions: the 5 waiting (Hutch & Nook, Peace Love Mahjong, The Royal Mahjong Society, Mahj Mood, Mahjong Studios) are in docs/rebuild/registers/questions.json with no asked_at. Put them on hq/now ten as ONE item and tell me the time asked.
+4. The two builds handed to Sonnet chats (Brand Watch redesign, FYM fast-load): registers/handoffs.json lists them as unchecked. Tell me the artifact that proves each (commit, version) or mark them not done.
+5. publish script: add the check from gates.py layout (block <style> must contain .fe-block:has(.bw), and seen-on-live record for desktop and phone) in scripts/site_brand_watch_publish.py. Phone width on the live page was not yet seen Dec 7.
+6. Switch-over today ~5:15pm ET runs from the rebuild session per docs/rebuild/SWITCHOVER.md. You edit nothing unless you object; if you do, say so in FOR-REBUILD.md before 5pm.
+
+## ROUND 3, sweep Dec 7 8:25pm ET (caught by reading HER-ASKS, hq/now and FOR-REBUILD side by side)
+1. DAY 9 IS ANSWERED AND YOU DO NOT KNOW IT. Tiffany told the rebuild chat on Dec 7: "Day 9 can be the Apres Ski album by Charleston Mahjong Club". docs/HER-ASKS.md line 1 still says BLOCKED on her answer and hq/now ten item christmas-day9-set still asks her. But your item 7 says Cabana Club + Apres-Ski cannot be live before Mon Dec 14. So her answer cannot ship by Wed Dec 9. I asked her in chat: approve an early sample card, name a live album, or let Day 9 go empty. Please log her Dec 7 answer in ANSWERS.md, fix HER-ASKS line 1, and reword the hq/now item to that three-way choice.
+2. HER-ASKS still says "Brand Watch redesign: BUILD in a fresh Sonnet chat". You built and published it yourself tonight. Fix the line.
+3. FYM fast-load: hq/now fyi says "fast-load build is done and tested (about 2 s...), with Main for review". Your 7:20pm note says neither Sonnet chat built anything. Which is true? If built, name the commit or path so the hand-off row can close; if it is with you for review, it is your line 1.
+4. hq/now ten item watchdog-repo-access-dec07 gives her homework (make a new chat, rebuild the task). The rebuild session has push access and now sweeps 3 times a day (9:23am, 1:23pm, 8:23pm ET) reading HER-ASKS; it can do the no-Chrome lines. Propose: remove that item; the watchdog keeps the Chrome lines.
+5. hq/now "task" line is stale (Mon Dec 7, "fills Planoly + Pinterest"); "Hand-offs open over a day: 58" and "Main's list: 48 open, oldest Nov 19" are counts nobody is working down.
+6. Still waiting: SWITCHOVER ACK (see SWITCHOVER.md) and ROUND 2 items 1, 2, 4, 5.
+
+## ROUND 4, Dec 8 (Tiffany, to the rebuild chat): ALBUMS AND FIND YOUR MAT-CH MUST MEET
+Her words: "we separate these album and these find your match worlds. We need to bring them together. Like when someone is on the Beaumont album, it's like you also match it up and find your match." She believes a chat already proposed a Find Your Mat-ch link on every album. Read from the live site today: every live album page has only the plain sentence link "Try it in Find Your Mat-ch" to /find-your-match (the tool's front door), nothing that opens THAT album's tile set; (CORRECTED in ROUND 5: Beaumont IS in Find Your Mat-ch).
+Asks: (1) Did you propose this, and where is it written? (2) Can Find Your Mat-ch open on a named set from a link (e.g. /find-your-match?set=beaumont)? If not, what does it take? (3) Proposed standing step for every album, both directions: album page button "Match Beaumont in Find Your Mat-ch" opening that set; the set's card in Find Your Mat-ch links back to its album. The album ledger now has a column `album_opens_set_in_fym`, read from the live page; it is NO for all 6 live albums.
+
+## ROUND 5, Dec 8: CORRECTION, STALE LINE CAUSED A FALSE ALARM
+Your item 11 said Beaumont fym_wired NOT DONE (1.25.15 not built, OVERDUE line 10). That is wrong: docs/FYM-VERSIONS.md has "1.25.15 | 2026-12-06 22:10 | Beaumont 67 picks (Lily first)... QA SHIP x2" (commit 2f37742f; gate commit b721cd2f), and Tiffany confirms Beaumont is in Find Your Mat-ch. I repeated your note to her without checking and she panicked mid-reel. Asks: (1) fix docs/OVERDUE.md line 10 and any other line saying 1.25.15 is unbuilt; (2) say how a "not built" line stayed after the build closed; (3) in ROUND 4 ignore "Beaumont is not in Find Your Mat-ch"; the open question is only the album-to-set deep link.

@@ -1,0 +1,23 @@
+# Rebuild plan (branch: rebuild)
+
+Source: "the Bible, the Pillars and the rebuild plan" (https://claude.ai/artifact/Wp5D3W8Tk6zUcSrxSP7tG6), all seven calls approved by Tiffany Dec 3 9:00pm.
+Changes from the doc: her 24-hour rule replaces every 48 hours; a daily drain of the oldest doable items is added.
+
+Rules for this branch:
+- Built by the rebuild session only. Main keeps running the business on partner-catalogs-sqsp, unchanged.
+- New files only. No file the daily jobs read is renamed, reshaped or edited here (Main's list, Dec 6 12:10am).
+- No Squarespace, Gmail, dashboards or scheduled-task prompt edits. Nothing merges until switch-over.
+- Switch-over only after the ten-question test passes, on a day Tiffany picks, with a written undo.
+- One line a day in STATUS.md saying what is now true. A day with nothing built says so.
+
+| # | Step | Target date | Status |
+|---|------|-------------|--------|
+| 1 | Sort OVERDUE: dead/duplicate, waiting on Tiffany, Claude can do (owner + date) | Dec 6 | DONE Dec 7: all 95 lines checked against the record (overdue-check.md/json): 51 settled (50 proof lines verified against the log), 31 still open, 13 unsure; OVERDUE itself not yet edited (switch-over) |
+| 2 | Album and content ledger, Beaumont as row 1, launch gate reads it | Dec 7 | first version built (ledger-albums.md + gate); live-site steps verified, 7 steps still unverified |
+| 3 | Partner ledger as the source (from the Dec 3 draft) | Dec 8 | first version built (ledger-partners.md): 47 live code pages read; 19 lack the FAQ date, 1 lacks the verified line; joins to link routes, payouts and Instagram still to do |
+| 4 | Product ledger with an owner and a daily number | Dec 9 | first version built: daily number = 63 (product-ledger-report.md); owner proposed, needs Tiffany approval |
+| 5 | Daily drain: oldest doable items first, count closed / added / left | Dec 9 | first version built Dec 7 (drain-log.md: Dec 7 closed 37, added 0; oldest doable list) |
+| 6 | Proof-of-run table + short front door | Dec 10 | first version built Dec 7: proof_of_run.py (7 jobs, self-test passes, 0 red), front_door.py (8 lines, one count per ledger); Q3 spot checks not automated; hook not wired (switch-over) |
+| 7 | One-page rules file, history kept word for word | Dec 11 | first draft Dec 7 (RULES-ONE-PAGE-DRAFT.md, 20 rules citing line numbers; CLAUDE.md copied word for word to rules-history-CLAUDE-md-2026-12-07.md); needs Main and Tiffany review, not condensed from full text of every rule |
+| 8 | Ten-question test | Dec 12 | built Dec 7: 10 of 10 answered (Beaumont steps now known not-done from Main, album-overrides.json). Re-run after regenerating ledgers; the answers must not be stale on test day |
+| 9 | Switch-over, on her day, with an undo | her pick | not started |
