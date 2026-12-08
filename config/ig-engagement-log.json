@@ -2191,6 +2191,111 @@
    "post": "",
    "what": "Post",
    "summary": "Post"
+  },
+  {
+   "date": "2026-12-08",
+   "brand": "The Mahjong House",
+   "post": "",
+   "what": "Post",
+   "summary": "Favorites feed"
+  },
+  {
+   "date": "2026-12-08",
+   "brand": "The Mahjong House",
+   "post": "",
+   "what": "Post",
+   "summary": "Favorites feed"
+  },
+  {
+   "date": "2026-12-08",
+   "brand": "Mah Jongg Maven",
+   "post": "",
+   "what": "Post",
+   "summary": "Favorites feed"
+  },
+  {
+   "date": "2026-12-08",
+   "brand": "Mini Mahjer",
+   "post": "",
+   "what": "Post",
+   "summary": "Favorites feed"
+  },
+  {
+   "date": "2026-12-08",
+   "brand": "Oh My Mahjong",
+   "post": "",
+   "what": "Post",
+   "summary": "Favorites feed"
+  },
+  {
+   "date": "2026-12-08",
+   "brand": "Bird Bam Tiles",
+   "post": "",
+   "what": "Post",
+   "summary": "Favorites feed"
+  },
+  {
+   "date": "2026-12-08",
+   "brand": "Charleston Mahjong Club",
+   "post": "",
+   "what": "Post",
+   "summary": "Favorites feed"
+  },
+  {
+   "date": "2026-12-08",
+   "brand": "Mahjong by SI",
+   "post": "",
+   "what": "Post",
+   "summary": "Favorites feed"
+  },
+  {
+   "date": "2026-12-08",
+   "brand": "Brewtifully",
+   "post": "",
+   "what": "Post",
+   "summary": "Favorites feed"
+  },
+  {
+   "date": "2026-12-08",
+   "brand": "Brewtifully",
+   "post": "",
+   "what": "Post",
+   "summary": "Favorites feed"
+  },
+  {
+   "date": "2026-12-08",
+   "brand": "Mac + Miller Mahjong",
+   "post": "",
+   "what": "Post",
+   "summary": "Favorites feed"
+  },
+  {
+   "date": "2026-12-08",
+   "brand": "Noli June",
+   "post": "",
+   "what": "Post",
+   "summary": "Favorites feed"
+  },
+  {
+   "date": "2026-12-08",
+   "brand": "Soirée All Day",
+   "post": "",
+   "what": "Post",
+   "summary": "Favorites feed"
+  },
+  {
+   "date": "2026-12-08",
+   "brand": "Bam Bird Boutique",
+   "post": "",
+   "what": "Post",
+   "summary": "Favorites feed"
+  },
+  {
+   "date": "2026-12-08",
+   "brand": "Maison Mahj",
+   "post": "",
+   "what": "Post",
+   "summary": "Favorites feed"
   }
  ],
  "approved": [],
@@ -3051,6 +3156,49 @@
     {
      "n": 6,
      "brand": "Bam Bird Boutique",
+     "action": "worth a repost (hers)",
+     "bubble": "Such a fun holiday giveaway! Use code MAHJMATCH"
+    }
+   ],
+   "repo_note": "Sparse recipe worked."
+  },
+  {
+   "date": "2026-12-08",
+   "time_et": "08:36-09:10",
+   "list_sent": true,
+   "list_items": 5,
+   "format": "one chat message (SendUserMessage), per docs/IG-ENGAGEMENT.md; no Doc",
+   "likes_done": 15,
+   "method": "Favorites feed, real single clicks, each confirmed filled heart; no action block. Scanned back to 12-07 20:00 UTC. Not liked (not partners): mahjongandcoffee, dragonwandering, will_travel_for_mahjong, favorite.finds.edit, birdbambeth. Virora already liked.",
+   "rolled_from_12_07": "No reply to 12-07 list; Mahjong House Western item re-offered as #2, rest dropped as stale.",
+   "pending_list": [
+    {
+     "n": 1,
+     "brand": "Mac + Miller Mahjong",
+     "action": "comment",
+     "text": "Golden Heirloom is gorgeous, so perfect for the holidays!"
+    },
+    {
+     "n": 2,
+     "brand": "The Mahjong House",
+     "action": "comment",
+     "text": "Saddle up! The Western collection is so fun!"
+    },
+    {
+     "n": 3,
+     "brand": "Maison Mahj",
+     "action": "comment",
+     "text": "A table for four in the sun sounds perfect right now!"
+    },
+    {
+     "n": 4,
+     "brand": "Charleston Mahjong Club",
+     "action": "comment",
+     "text": "All I want for Christmas is mahj too!"
+    },
+    {
+     "n": 5,
+     "brand": "Oh My Mahjong",
      "action": "worth a repost (hers)",
      "bubble": "Such a fun holiday giveaway! Use code MAHJMATCH"
     }
