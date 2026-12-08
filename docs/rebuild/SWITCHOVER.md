@@ -20,5 +20,10 @@
 - Everything: `git revert` the switch-over commits (steps 2 to 4), or `git checkout pre-switchover-2026-12-08 -- .` on the branch. The tag is the known good state.
 - Nothing in steps 1 to 5 touches Squarespace, HQ, Gmail or task prompts, so undo needs no approvals from her.
 
-## Who does what (changed Dec 8: she is not on a timer and is not asked for a word)
-Tiffany's Dec 7 "Switch it tomorrow" IS the go. The rebuild session executes steps 1 to 5 itself (this session can push to partner-catalogs-sqsp; Main's two live edits, .claude/settings.json and CLAUDE.md, are done by this session from Main's reviewed text) as soon as the preconditions pass, after the Dec 8 3:47pm sitting is read (check set for 5:15pm ET). If a precondition fails, it does not switch; it writes a blocked row and reports the one thing that fails. After it runs it reports in one line: SWITCHED <commit> or NOT SWITCHED (<reason>), with the undo line. She does nothing and is never asked for a time.
+## Who does what (Dec 8, revised: SILENCE IS NOT CONSENT)
+Tiffany's Dec 7 "Switch it tomorrow" is the go for the day; she is not asked for a word or a time.
+Main must POSITIVELY acknowledge: a line "SWITCHOVER ACK <time>: <anything in flight on CLAUDE.md, .claude/settings.json or code pages, or none>" in docs/FOR-REBUILD.md on partner-catalogs-sqsp (registers.py tracks it as hand-off h-switchover-ack, due 5pm ET). If Main has not acknowledged, Main may not have read this, so:
+- Steps 1 and 2 (tag, copy new files in) still run: they are additive and change nothing Main reads.
+- Steps 3 and 4 (front door, CLAUDE.md) WAIT. They change what Main's chat is told on every message while its context may still hold the old rules and an unfinished edit.
+- The report says: "PARTLY SWITCHED <commit>: files copied, front door and rules waiting for Main's acknowledgement" and puts one line on hq/now: "Open Main once and say: read docs/FOR-REBUILD.md and acknowledge". That is the only thing asked of her.
+If Main acknowledges, steps 3 and 4 run the same minute. If Main reports something in flight, they run after it lands.

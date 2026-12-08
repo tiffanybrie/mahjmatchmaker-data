@@ -29,6 +29,10 @@ def alarms(blocked, handoffs, questions, now=now, gates=None):
             r = subprocess.run(["git","-C",str(R),"cat-file","-e",f"{a['branch']}:{a['ref']}"],capture_output=True)
             if r.returncode == 0: continue
             A.append(f"HANDOFF MISSING: {h['task']} ({h['from']} -> {h['to']}), expected {a['ref']} on {a['branch']} by {h['due']}. Becomes a BLOCKED row for the sender.")
+        elif a["kind"] == "git_text":
+            r = subprocess.run(["git","-C",str(R),"show",f"{a['branch']}:{a['ref']}"],capture_output=True,text=True)
+            if a["contains"] in r.stdout: continue
+            A.append(f"HANDOFF MISSING: {h['task']} ({h['from']} -> {h['to']}), expected the text '{a['contains']}' in {a['ref']} on {a['branch']} by {h['due']}.")
         else: A.append(f"HANDOFF UNCHECKED: {h['task']} ({h['from']} -> {h['to']}), due {h['due']}, artifact kind {a['kind']} has no reader yet.")
     qs = {q["id"]: q for q in questions}
     for g, qid in (gates or {}).items():

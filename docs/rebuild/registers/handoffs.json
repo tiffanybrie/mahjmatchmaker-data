@@ -22,5 +22,18 @@
    "branch": "partner-catalogs-sqsp"
   },
   "due": "2026-12-07T20:00:00Z"
+ },
+ {
+  "id": "h-switchover-ack",
+  "from": "rebuild session",
+  "to": "Main",
+  "task": "Acknowledge the switch-over: read SWITCHOVER.md and PASTE-FOR-MAIN.md ROUND 2, and confirm no conflicting edits in flight",
+  "artifact": {
+   "kind": "git_text",
+   "ref": "docs/FOR-REBUILD.md",
+   "branch": "origin/live",
+   "contains": "SWITCHOVER ACK"
+  },
+  "due": "2026-12-08T21:00:00Z"
  }
 ]
