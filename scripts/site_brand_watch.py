@@ -401,6 +401,132 @@ block = (_style + f'\n<div class="bw" id="bw-top"><div class="bw-week">{e(d.get(
          f'<div class="bw-tools"><nav class="bw-jump" aria-label="Jump to a section">{"".join(_chips)}</nav><label class="bw-filter"><span>Filter by brand</span><select id="bw-brand"><option value="">All brands</option>{_opts}</select></label></div>'
          '<div id="bw-main">' + ''.join(_out) + _rest + '</div>\n' + _script)
 block = block.replace('<h2>Today</h2>', f'<h2>Today \u00b7 {_tdl}</h2>', 1)
+
+# --- REDESIGN (Tiffany's yes Dec 7 2026 10:02am: "Definitely a big improvement... let's do it"; spec site/livepatch/brand-watch-redesign-dec07/README.md).
+# Same items, same links, same rules; a calendar swipe row, tabs + brand filter, compact rows with pills, 6 rows per group then "Show all".
+# Every row is plain HTML in the page (links + text for Google); the tabs / filter / More are a small script on top. --old-skin = the card layout.
+if '--old-skin' not in sys.argv:
+    import concurrent.futures as _cf, subprocess as _sub
+    _KIND2 = {'On the calendar': 'soon', 'Coming this week': 'soon', 'Coming soon': 'soon', 'Today': 'new', 'New this week': 'new', 'Just dropped': 'new',
+              'Black Friday + Cyber Monday deals still on': 'sale', 'Big sale': 'sale', 'Sale': 'sale', 'Back in stock': 'back'}
+    def _pct(x):
+        if x.get('nocode'): return ''
+        k = _ckey(x['brand']); k2 = _ckey(_CTA.get(k, x['brand']))
+        t = next((v for kk, v in (_CT.get('terms') or {}).items() if _ckey(kk) in (k, k2)), {}) or {}
+        if t.get('code_visible') == 'image_only' or 'tigre' in k: return ''
+        pct = t.get('pct') if t else None
+        if pct is None: pct = next((v for kk, v in _CT['pct'].items() if _ckey(kk) in (k, k2) or _ckey(kk).startswith(k) or k.startswith(_ckey(kk))), None)
+        if t.get('perk'): return 'Free shipping on tile sets' if 'shipping' in t['perk'] else t['perk'][:40]
+        return (f'Save {pct}%' + (f' over ${t["min_order"]}' if t.get('min_order') else '')) if pct else ''
+    def _split(w):
+        m = re.match(r'(.+?[.!?])\s+(?=[A-Z0-9"“(])(.+)$', w.strip(), re.S)
+        return (m.group(1), m.group(2)) if m and len(m.group(1)) >= 25 else (w.strip(), '')
+    _items = []
+    for _t, _L in sec:
+        for _x in _L:
+            if _x.get('hidden'): continue
+            if _x.get('partner') and not _x.get('img') and COPYPAGE.search((_x.get('buy') or _x.get('url') or '').replace('%E2%84%A2', '')): continue   # line() already refused these above
+            (_lk, _im) = shop(_x); _im = None if NOPHOTO(_x) else (_x.get('img') or _im or live_img(_x))
+            if _im and not re.match(r'https://', _im): _im = REPOIMG(_im)
+            _hd, _rs = _split(_x['what'])
+            _items.append({'sec': _t, 'k': _KIND2.get(_t, 'new'), 'x': _x, 'lk': _lk, 'img': _im, 'head': _hd, 'rest': _rs,
+                           'when': ' · '.join(t for t in (_x.get('day'), _x.get('time')) if t), 'pct': _pct(_x) if (_lk and _lk[1]) else '',
+                           'new': not RESTOCK(_x) and _x.get('_sec') != 'sales' and (_x.get('found') or _x.get('date') or '')[:10] >= _NEWCUT,
+                           'back': RESTOCK(_x)})
+    # NO BROKEN OR BLANK IMAGES (her words Dec 7): fetch every photo at build; anything that does not answer 200 becomes a text-only row.
+    def _ok(u):
+        try: return _sub.run(['curl', '-s', '-L', '-o', '/dev/null', '-w', '%{http_code}', '--max-time', '20', '-A', 'Mozilla/5.0', '-r', '0-2047', u], capture_output=True, text=True).stdout.strip() in ('200', '206')
+        except Exception: return False
+    _urls = sorted({i['img'] for i in _items if i['img']})
+    with _cf.ThreadPoolExecutor(12) as _ex: _good = dict(zip(_urls, _ex.map(_ok, _urls)))
+    _dropped = [u for u in _urls if not _good[u]]
+    for i in _items:
+        if i['img'] and not _good[i['img']]: i['img'] = None
+    if _dropped: print('BRAND WATCH: photos that did not load at build, shown as text-only rows:\n  ' + '\n  '.join(_dropped), file=sys.stderr)
+    def _btn(i):
+        if not i['lk']: return ''
+        return f'<a class="bw2-go" href="{e(i["lk"][0])}" target="_blank" rel="noopener">{i["lk"][2] if len(i["lk"]) > 2 else "Shop"}</a>'
+    def _pills(i, when=True):
+        return ''.join([('<span class="bw2-pill bw2-new">New</span>' if i['new'] else ''), ('<span class="bw2-pill bw2-back">Back in stock</span>' if i['back'] else ''),
+                        (f'<span class="bw2-pill">{e(i["when"])}</span>' if when and i['when'] else ''), (f'<span class="bw2-pill bw2-pct">{e(i["pct"])}</span>' if i['pct'] else '')])
+    def _row(i):
+        x = i['x']; im = f'<img class="bw-img bw2-th" src="{e(i["img"])}" alt="" loading="lazy">' if i['img'] else ''
+        note = ('<p class="bw2-more">' + e(x['save_note']) + '</p>') if x.get('save_note') else ''
+        more = (f'<p class="bw2-more">{e(i["rest"])}</p>' if i['rest'] else '') + note
+        tog = '<button class="bw2-tog" type="button" hidden>More</button>' if more else ''
+        return (f'<article class="bw2-row" data-k="{i["k"]}" data-b="{bslug(x["brand"])}">{im}<div class="bw2-tx"><div class="bw-brand">{e(clean(x["brand"]))}</div>'
+                f'<p class="bw2-hd">{e(i["head"])}</p>{more}<div class="bw2-meta">{_pills(i)}{tog}{_btn(i)}</div></div></article>')
+    def _ev(i):
+        x = i['x']; im = f'<img class="bw2-evim" src="{e(i["img"])}" alt="" loading="lazy">' if i['img'] else ''
+        tag = 'a' if i['lk'] else 'div'; href = f' href="{e(i["lk"][0])}" target="_blank" rel="noopener"' if i['lk'] else ''
+        return f'<{tag} class="bw2-ev"{href}>{im}<div class="bw2-evb"><span class="bw2-when">{e(i["when"] or "This week")}</span><div class="bw-brand">{e(clean(x["brand"]))}</div><p>{e(i["head"])}</p>{('<span class="bw2-pill bw2-pct bw2-evp">' + e(i["pct"]) + '</span>') if i["pct"] else ''}</div></{tag}>'
+    _cal = [i for i in _items if i['sec'] == 'On the calendar']   # the swipe row IS the calendar: these items are not repeated as rows below
+    _items = [i for i in _items if i['sec'] != 'On the calendar']
+    _order2 = ['On the calendar', 'Today', 'New this week', 'Black Friday + Cyber Monday deals still on', 'Big sale', 'Just dropped', 'Coming this week', 'Sale', 'Coming soon', 'Back in stock']
+    _rows = ''
+    for _t in _order2:
+        _g = [i for i in _items if i['sec'] == _t]
+        _g = sorted(_g, key=lambda i: i['x'].get('order', 50))   # stable; `order` on an item (default 50) still places it: a sale that replaces our code (order 90+) never leads
+        if not _g: continue
+        _id = _sid.get(_t) or re.sub(r'[^a-z0-9]+', '-', _t.lower()).strip('-')
+        _title = (f'Today · {_tdl}' if _t == 'Today' else _t)
+        _rows += f'<section class="bw2-grp" id="{_id}" data-k="{_g[0]["k"]}"><h2 class="bw2-sec">{e(_title)}</h2><div class="bw2-rows">' + ''.join(_row(i) for i in _g) + '</div></section>'
+    _n = lambda k: sum(1 for i in _items if i['k'] == k)
+    _tabs = ''.join(f'<button class="bw2-tab{" on" if k == "" else ""}" type="button" data-k="{k}">{lab}<span>{len(_items) if k == "" else _n(k)}</span></button>' for k, lab in (('', 'All'), ('new', 'New'), ('sale', 'Sales'), ('soon', 'Coming soon'), ('back', 'Back in stock')) if k == '' or _n(k))
+    _bl = sorted({(bslug(i['x']['brand']), clean(i['x']['brand'])) for i in _items}, key=lambda t: t[1].lower().replace('the ', ''))
+    _opts2 = ''.join(f'<option value="{k}">{e(n)}</option>' for k, n in _bl)
+    _css = """<style>
+.bw2{--bg:#fbf6ef;--card:#fff;--ink:#1d2b4f;--navy:#054689;--pink:#c8325f;--muted:#5a6b85;--line:#ecdfd2;--blush:#fdeef2;background:var(--bg);color:var(--ink);font:16px/1.45 Georgia,'Times New Roman',serif;max-width:920px;margin:0 auto;padding:18px 14px 60px;box-sizing:border-box}
+.bw2 *{box-sizing:border-box}
+.bw2 h1{font-size:30px;margin:2px 0 2px;color:var(--navy);font-style:italic}
+.bw2 .bw-week{font:700 11px system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--pink)}
+.bw2 .bw-updated{font:13px system-ui,sans-serif;color:var(--muted);margin:0 0 12px}
+.bw2-code{background:var(--blush);border:1px solid #f3cdd8;border-radius:12px;padding:10px 14px;font:15px system-ui,sans-serif;margin:0 0 18px}.bw2-code b{color:var(--pink);letter-spacing:.06em}
+.bw2 h2.bw2-h{font-size:20px;color:var(--navy);margin:22px 0 10px}
+.bw2-cal{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x proximity;padding:2px 2px 12px;-webkit-overflow-scrolling:touch}
+.bw2-ev{flex:0 0 232px;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;scroll-snap-align:start;text-decoration:none;color:inherit;display:flex;flex-direction:column}
+.bw2-evim{width:100%;aspect-ratio:16/10;object-fit:cover;display:block;background:#eadfd2}
+.bw2-evb{padding:10px 12px 12px}.bw2-evb p{margin:4px 0 0;font-size:14.5px;line-height:1.35;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.bw2-evp{display:inline-block;margin-top:8px;font:600 12px system-ui,sans-serif}
+.bw2-when{display:inline-block;background:var(--navy);color:#fff;font:700 12px system-ui,sans-serif;border-radius:999px;padding:3px 10px;margin-bottom:6px}
+.bw2 .bw-brand{font:700 11px system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--pink)}
+.bw2-bar{position:sticky;top:0;z-index:5;background:var(--bg);padding:8px 0;border-bottom:1px solid var(--line);margin-top:8px}
+.bw2-tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:2px}
+.bw2-tab{flex:0 0 auto;border:1.5px solid var(--navy);color:var(--navy);background:#fff;border-radius:999px;padding:7px 13px;font:600 14px system-ui,sans-serif;cursor:pointer}
+.bw2-tab.on{background:var(--navy);color:#fff}.bw2-tab span{opacity:.7;font-weight:500;margin-left:5px}
+.bw2 select{margin-top:8px;width:100%;max-width:320px;padding:8px 10px;border-radius:10px;border:1px solid var(--line);font:15px system-ui,sans-serif;background:#fff;color:var(--ink)}
+.bw2 h2.bw2-sec{font:700 12px system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:20px 0 4px;scroll-margin-top:110px}
+.bw2-grp{scroll-margin-top:110px}
+.bw2-row{display:flex;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px;margin:10px 0;align-items:flex-start;min-width:0}
+.bw2-row .bw2-th{flex:0 0 84px;width:84px;height:84px;border-radius:10px;object-fit:cover;background:#eadfd2;aspect-ratio:auto}
+.bw2-tx{flex:1;min-width:0}.bw2-hd{font-size:15.5px;line-height:1.35;margin:2px 0 4px;overflow-wrap:anywhere}
+.bw2-more{font-size:14px;color:var(--muted);margin:0 0 6px;overflow-wrap:anywhere}
+.bw2.js .bw2-more{display:none}.bw2.js .bw2-row.open .bw2-more{display:block}
+.bw2-meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font:600 12px system-ui,sans-serif}
+.bw2-pill{border-radius:999px;padding:3px 9px;background:#eef3fa;color:var(--navy)}.bw2-pill.bw2-new{background:var(--pink);color:#fff}.bw2-pill.bw2-pct{background:#e8f5ec;color:#1c6b3a}.bw2-pill.bw2-back{background:#fff4dc;color:#7a5200}
+.bw2-go{margin-left:auto;background:var(--navy);color:#fff!important;text-decoration:none;border-radius:999px;padding:6px 14px;font:700 13px system-ui,sans-serif;white-space:nowrap}
+.bw2-tog{background:none;border:0;color:var(--navy);font:600 13px system-ui,sans-serif;padding:0;cursor:pointer;text-decoration:underline}
+.bw2-showmore{display:block;margin:12px auto;border:1.5px solid var(--navy);background:#fff;color:var(--navy);border-radius:999px;padding:9px 18px;font:700 14px system-ui,sans-serif;cursor:pointer}
+.bw2 [hidden]{display:none!important}
+@media(min-width:760px){.bw2-rows{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}}
+</style>"""
+    _js = """<script>(function(){var R=document.querySelector('#bw-top .bw2');if(!R)return;R.classList.add('js');var k='',b='',open={};
+var tabs=R.querySelectorAll('.bw2-tab'),sel=document.getElementById('bw-brand'),grps=R.querySelectorAll('.bw2-grp');
+R.querySelectorAll('.bw2-tog').forEach(function(t){t.hidden=false;t.addEventListener('click',function(){var r=t.closest('.bw2-row');r.classList.toggle('open');t.textContent=r.classList.contains('open')?'Less':'More'})});
+function draw(){grps.forEach(function(g){var rows=g.querySelectorAll('.bw2-row'),n=0,shown=0,lim=(b||open[g.id])?1e9:6;
+rows.forEach(function(r){var ok=(!k||r.getAttribute('data-k')===k)&&(!b||r.getAttribute('data-b')===b);if(ok){n++;r.hidden=n>lim;if(n<=lim)shown++}else r.hidden=true});
+g.hidden=!n;var m=g.querySelector('.bw2-showmore');if(n>shown){if(!m){m=document.createElement('button');m.type='button';m.className='bw2-showmore';m.addEventListener('click',function(){open[g.id]=1;draw()});g.appendChild(m)}m.hidden=false;m.textContent='Show all '+n}else if(m)m.hidden=true})}
+tabs.forEach(function(t){t.addEventListener('click',function(){k=t.getAttribute('data-k');tabs.forEach(function(o){o.classList.toggle('on',o===t)});draw()})});
+if(sel)sel.addEventListener('change',function(){b=sel.value;draw()});
+function hash(){var h=decodeURIComponent((location.hash||'').slice(1));if(!h)return;if(sel&&sel.querySelector('option[value="'+h+'"]')){sel.value=h;b=h;draw();R.scrollIntoView()}else{var e=document.getElementById(h);if(e){open[h]=1;draw();setTimeout(function(){e.scrollIntoView()},0)}}}
+window.addEventListener('hashchange',hash);draw();hash()})();</script>"""
+    block = (_css + f'\n<div class="bw" id="bw-top"><div class="bw2"><div class="bw-week">{e(d.get("week_label",""))}</div><h1>Partner Brand Watch</h1>\n'
+             f'<p class="bw-updated">Last updated {e(stamp(d.get("updated")))}</p>\n'
+             '<div class="bw2-code">Code <b>MAHJMATCH</b> saves at our partner brands. The saving is shown on each item.</div>\n'
+             + (f'<h2 class="bw2-h" id="calendar">On the calendar this week</h2><div class="bw2-cal">{"".join(_ev(i) for i in _cal)}</div>' if _cal else '')
+             + f'<div class="bw2-bar"><div class="bw2-tabs">{_tabs}</div><label><select id="bw-brand" aria-label="Filter by brand"><option value="">All brands</option>{_opts2}</select></label></div>'
+             + f'<div id="bw-main">{_rows}</div></div></div>\n' + _js)
+    print('redesign block:', len(_items), 'rows;', len(_cal), 'on the calendar row;', len(_dropped), 'photos dropped to text-only')
 open(_BW + 'block-built.html', 'w').write(block); print('block-built.html', len(block), 'bytes;', block.count('<article'), 'cards;', len(_brands), 'brands in the filter')
 # Nov 30 (Tiffany 12:37pm: "how do you not know what version is published and when it was last updated?"): the live /brand-watch page sat on
 # its Nov 24 block for six days because every run built block-built.html and stopped there. Building now PUBLISHES by default (gate first);
