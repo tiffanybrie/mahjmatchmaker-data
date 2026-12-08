@@ -318,23 +318,6 @@
    "source_link": "https://www.instagram.com/p/DgfFalFOS8B/",
    "url": "https://www.instagram.com/p/DgfFalFOS8B/",
    "buy": "https://charlestonmahjongclub.com"
-  },
-  {
-   "partner": true,
-   "found": "2026-12-05T13:40",
-   "urgency": "NOW",
-   "date": "2026-12-07",
-   "day": "Mon 12/7",
-   "time": "10am ET",
-   "brand": "Britt Mills",
-   "what": "Plumage and Plumage II neoprene mats ($90 each, 32 x 32 in) open for pre-sale Monday 12/7 at 10am ET. Mats arrive in January and February.",
-   "tag": "mat",
-   "new": true,
-   "buy": "https://brittmillsdesign.com/collections/plumage",
-   "url": "https://brittmillsdesign.com/collections/plumage",
-   "source": "email + store",
-   "source_kind": "email",
-   "img": "https://cdn.shopify.com/s/files/1/1184/0004/files/PlumageIIListing_6d897b6a-a1cc-440a-a97e-0526cfe28a59.jpg?v=1795456798"
   }
  ],
  "coming_soon": [
@@ -444,48 +427,6 @@
   },
   {
    "partner": true,
-   "urgency": "NOW",
-   "found": "2026-12-06T13:45",
-   "date": "2026-12-08",
-   "day": "Tue 12/8",
-   "time": "Early access open now; list gets access Tue 12/8",
-   "brand": "Noli June",
-   "new": true,
-   "tag": "new",
-   "what": "The 39th Collection (two new mats, each with a coordinating tablecloth) opens to the public list Tuesday 12/8. Early access is open now: comment 39 on a Noli June post to join the early access list.",
-   "buy": "https://nolijune.com",
-   "url": "https://nolijune.com",
-   "source": "Noli June affiliate email Fri 12/4 + IG",
-   "source_link": "https://www.instagram.com/reel/DgfpldCTL8Q/",
-   "source_kind": "email",
-   "history": [
-    {
-     "found": "2026-12-04T09:40",
-     "what": "The 39th Collection: two new mats and two new tablecloths, coming next week."
-    },
-    {
-     "found": "2026-12-04T18:30",
-     "what": "Early access opens Sunday morning; public drop this week."
-    }
-   ]
-  },
-  {
-   "partner": true,
-   "urgency": "SOON",
-   "found": "2026-11-24T13:35",
-   "date": null,
-   "day": null,
-   "time": "Pre-order open",
-   "brand": "Sweet Jojo",
-   "what": "Celestial Pearl Collection American mahjong tile set (160 pieces) is open for pre-order. Ship date not stated.",
-   "tag": "tiles",
-   "buy": "https://sweetjojomahjong.com/products/celestial-pearl-collection-american-mahjong-tile-set-160pc",
-   "url": "https://sweetjojomahjong.com/products/celestial-pearl-collection-american-mahjong-tile-set-160pc",
-   "source_kind": "store",
-   "new": true
-  },
-  {
-   "partner": true,
    "urgency": "LATER",
    "found": "2026-11-24T13:35",
    "date": null,
@@ -498,34 +439,6 @@
    "url": "https://www.macandmillermahjong.com/products/golden-heirloom-tile-set-full-size",
    "source_kind": "store",
    "new": true
-  },
-  {
-   "partner": true,
-   "urgency": "LATER",
-   "found": "2026-12-07T12:52",
-   "date": "2026-12-08",
-   "day": "Tue 12/8",
-   "source": "IG story Mon 12/7",
-   "source_kind": "social",
-   "brand": "My Fair Mahjong",
-   "what": "My Fair Mahjong x Panera Bread: the collaboration was announced Mon 12/7. Product reveal and preorder Tue 12/8.",
-   "tag": "teaser",
-   "new": true,
-   "hidden": false,
-   "url": "https://www.instagram.com/p/DgIP_GdBDG7/",
-   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/my-fair-panera-bread-dec7/my-fair-x-panera-bread-ig-story-dec7.jpg",
-   "action": "IG story Mon 12/7 ~11:45am ET names the collab partner: Panera Bread. Reveal + preorder still Tue 12/8.",
-   "history": [
-    {
-     "found": "2026-11-24T18:35",
-     "what": "My Fair Mahjong has a collaboration coming. Partnership announcement Mon 12/7; product reveal and preorder Tue 12/8."
-    },
-    {
-     "found": "2026-11-24T12:45",
-     "what": "My Fair Mahjong is teasing something new. No name or date yet."
-    }
-   ],
-   "source_link": "https://www.instagram.com/stories/myfairmahjong/"
   },
   {
    "date": "",
@@ -934,6 +847,79 @@
   }
  ],
  "just_dropped": [
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-07T12:52",
+   "date": "2026-12-08",
+   "day": "Tue 12/8",
+   "source": "IG story Mon 12/7",
+   "source_kind": "social",
+   "brand": "My Fair Mahjong",
+   "what": "My Fair Mahjong x Panera Bread: the collaboration was announced Mon 12/7. The product reveal and preorder are Tue 12/8.",
+   "tag": "teaser",
+   "new": true,
+   "hidden": false,
+   "url": "https://www.instagram.com/p/DgIP_GdBDG7/",
+   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/my-fair-panera-bread-dec7/my-fair-x-panera-bread-ig-story-dec7.jpg",
+   "action": "IG story Mon 12/7 ~11:45am ET names the collab partner: Panera Bread. Reveal + preorder still Tue 12/8.",
+   "history": [
+    {
+     "found": "2026-11-24T18:35",
+     "what": "My Fair Mahjong has a collaboration coming. Partnership announcement Mon 12/7; product reveal and preorder Tue 12/8."
+    },
+    {
+     "found": "2026-11-24T12:45",
+     "what": "My Fair Mahjong is teasing something new. No name or date yet."
+    }
+   ],
+   "source_link": "https://www.instagram.com/stories/myfairmahjong/",
+   "time": "Tue 12/8"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-06T13:45",
+   "date": "2026-12-08",
+   "day": "Tue 12/8",
+   "time": "Public list Tue 12/8",
+   "brand": "Noli June",
+   "new": true,
+   "tag": "new",
+   "what": "The 39th Collection (two new mats, each with a coordinating tablecloth) is open to the public list from Tue 12/8. Early access started Sun 12/6: comment 39 on a Noli June post to join the early access list.",
+   "buy": "https://nolijune.com",
+   "url": "https://nolijune.com",
+   "source": "Noli June affiliate email Fri 12/4 + IG",
+   "source_link": "https://www.instagram.com/reel/DgfpldCTL8Q/",
+   "source_kind": "email",
+   "history": [
+    {
+     "found": "2026-12-04T09:40",
+     "what": "The 39th Collection: two new mats and two new tablecloths, coming next week."
+    },
+    {
+     "found": "2026-12-04T18:30",
+     "what": "Early access opens Sunday morning; public drop this week."
+    }
+   ]
+  },
+  {
+   "partner": true,
+   "found": "2026-12-05T13:40",
+   "urgency": "NOW",
+   "date": "2026-12-07",
+   "day": "Mon 12/7",
+   "time": "Pre-sale open",
+   "brand": "Britt Mills",
+   "what": "Plumage and Plumage II neoprene mats ($90 each, 32 x 32 in) are open for pre-sale now (opened Mon 12/7 at 10am ET). Mats arrive in January and February.",
+   "tag": "mat",
+   "new": true,
+   "buy": "https://brittmillsdesign.com/collections/plumage",
+   "url": "https://brittmillsdesign.com/collections/plumage",
+   "source": "email + store",
+   "source_kind": "email",
+   "img": "https://cdn.shopify.com/s/files/1/1184/0004/files/PlumageIIListing_6d897b6a-a1cc-440a-a97e-0526cfe28a59.jpg?v=1795456798"
+  },
   {
    "partner": true,
    "urgency": "NOW",
@@ -4565,6 +4551,21 @@
    "url": "https://www.instagram.com/reel/DgjxnUFgKxT/",
    "source": "IG reel Sat 12/5",
    "source_kind": "social"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-11-24T13:35",
+   "date": "2026-11-24",
+   "day": "Tue 11/24",
+   "time": "Pre-order open",
+   "brand": "Sweet Jojo",
+   "what": "Celestial Pearl Collection American mahjong tile set (160 pieces) is open for pre-order. Ship date not stated.",
+   "tag": "tiles",
+   "buy": "https://sweetjojomahjong.com/products/celestial-pearl-collection-american-mahjong-tile-set-160pc",
+   "url": "https://sweetjojomahjong.com/products/celestial-pearl-collection-american-mahjong-tile-set-160pc",
+   "source_kind": "store",
+   "new": true
   }
  ],
  "sales": [
@@ -5554,7 +5555,7 @@
    "what": "Buy one mat, get the second 50% off. Ends tonight, Sat 12/5 (taken off in the cart).",
    "time": "Ends tonight, Sat 12/5",
    "ends": "2026-12-05",
-   "hidden": false,
+   "hidden": true,
    "buy": "https://mahjmood.com/collections/mats",
    "url": "https://mahjmood.com",
    "source": "Mahj Mood homepage banner Sat 12/5",
@@ -5784,7 +5785,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-07T19:10",
+ "updated": "2026-12-08T00:20",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
