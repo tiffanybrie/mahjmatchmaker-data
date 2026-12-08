@@ -34,3 +34,10 @@ Do every step that needs no browser. Put ONE item on hq/now `vip` saying exactly
 
 ## Never
 Test a discount code. Type a password. Solve a CAPTCHA. Make a second request for a page the same day. Edit a page on docs/OVERDUE.md "hand work". Request indexing from any other task or chat.
+
+## Dec 8 notes for the next sitting (Main)
+- swap.js now takes a 7th argument, the page's own code, for a page whose code is not plain MAHJMATCH: `__swap(brand, offer, iso, long, long, plain, code)`. Yellow Mountain was done with 'MAHJMATCH10-YMI-2025'. It also removes an old trailing "Verified <date>." sentence from the FAQ answer, so one answer never carries two dates.
+- STILL WAITING, do these first on Dec 9: Noli June `__swap('Noli June','10% off Noli June&rsquo;s eligible collections on orders of $100 or more', iso, long, long)`; Mah Jongg Maven `__swap('Mah Jongg Maven','5% off (not valid on NMJL cards or custom Jokers)', iso, long, long)`. Dry run of both against the live pages was clean (tmpl 1 faqver 2 dm 2 topfirst 1). A brand written with an HTML entity in the page (Soir&eacute;e) is passed that way as `brand`, with the plain spelling as `plain`.
+- SEO description pattern used Dec 8: "<Brand> discount code: <CODE> for <offer>, verified <Month D, YYYY>. <what they sell>, plus my favorites."
+- If Squarespace will not enter edit mode (toolbar shows a black square, no Save/Exit, after 60 seconds): do not keep clicking. Close the tab, open a new one, try once more; if it still hangs, stop, save nothing, and log the pages as waiting.
+- Before touching Chrome: `python3 scripts/checks/indexing_slots.py` prints SUBMITTER. If that is not you, stop.

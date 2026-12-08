@@ -51,3 +51,4 @@ Not yet compiled: Nov 24 to Dec 2. Dec 3 lines marked UNCONFIRMED were logged as
 | 2026-12-08 15:54 | /royal-mahjong-society-discount-code | Main | OK | both saves 15:52, five spots December 8; last crawl before: Dec 3 8:49pm |
 | 2026-12-08 15:59 | /soiree-all-day-discount-code | Main | OK | both saves 15:57, five spots December 8; last crawl before: Dec 4 9:12am |
 | 2026-12-08 16:03 | /yellow-mountain-imports-discount-code | Main | OK | both saves 16:01, five spots December 8; last crawl before: Dec 2 4:36pm |
+| 2026-12-08 16:18 | /oh-my-mahjong-discount-code | Main | READ ONLY | no request; last crawl Dec 7 4:52pm = before the Dec 7 5:10pm save (Google has not re-read that save yet) |

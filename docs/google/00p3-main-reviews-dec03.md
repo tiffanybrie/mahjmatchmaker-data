@@ -254,3 +254,8 @@ Query "oh my mahjong discount code" (caps and lower case), 6 AI Overview generat
 - New /faq live 4:47pm (27 questions + FAQPage data, title 'Mahjong Mat, Rack & Discount Code FAQ', description set). Search Console: 'URL is unknown to Google'; indexing request refused 5:16pm, daily quota used. Request Dec 8.
 - Backup: Squarespace page 'OMM backup (do not enable)' (/oh-my-mahjong-discount-code-1, disabled, hidden from search, returns 404) + site/livepatch/omm-backup-dec07/ (editor block, SEO fields, live before/after).
 - Checked live after the save: 90 images, 0 broken; retired-mat larger view opens.
+
+## Main review Dec 8 (indexing sitting, 3:49-4:30pm ET)
+- Requested and accepted: /faq (first request), Royal Mahjong Society, Soirée All Day, Yellow Mountain Imports: each with December 8, 2026 in all five on-page spots, read back by curl before the request. Last crawl before: Royal Dec 3 8:49pm, Soirée Dec 4 9:12am, Yellow Mountain Dec 2 4:36pm, /faq never crawled. Sitemap dates and Google's copy after the requests: not read.
+- Oh My Mahjong (read only): URL is on Google; last crawl Dec 7, 2026 4:52pm. The Dec 7 save was 5:10pm and the request 5:14pm, so Google's stored copy is from BEFORE that save. No request made today (one per page per day; its Dec 7 slot frees 5:15pm). Next read: the Dec 9 sitting.
+- Not done: Noli June, Mah Jongg Maven (Squarespace editor would not enter edit mode from about 4:05pm; no save made), Averill (hand work).
