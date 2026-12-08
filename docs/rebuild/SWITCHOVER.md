@@ -20,5 +20,5 @@
 - Everything: `git revert` the switch-over commits (steps 2 to 4), or `git checkout pre-switchover-2026-12-08 -- .` on the branch. The tag is the known good state.
 - Nothing in steps 1 to 5 touches Squarespace, HQ, Gmail or task prompts, so undo needs no approvals from her.
 
-## Who does what
-Main (accountable, live-branch edits to .claude/settings.json and CLAUDE.md), the rebuild session (copy-in, tests, tag, report), Tiffany (one word: go). If she says go, I need to know whether she wants Main or me to push to partner-catalogs-sqsp: the rebuild branch rules say new files only until then.
+## Who does what (changed Dec 8: she is not on a timer and is not asked for a word)
+Tiffany's Dec 7 "Switch it tomorrow" IS the go. The rebuild session executes steps 1 to 5 itself (this session can push to partner-catalogs-sqsp; Main's two live edits, .claude/settings.json and CLAUDE.md, are done by this session from Main's reviewed text) as soon as the preconditions pass, after the Dec 8 3:47pm sitting is read (check set for 5:15pm ET). If a precondition fails, it does not switch; it writes a blocked row and reports the one thing that fails. After it runs it reports in one line: SWITCHED <commit> or NOT SWITCHED (<reason>), with the undo line. She does nothing and is never asked for a time.
