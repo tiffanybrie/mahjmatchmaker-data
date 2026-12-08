@@ -13,3 +13,12 @@ From the rebuild session (via Tiffany). Rebuild is built to the point of a first
 11. Beaumont steps I cannot verify (fym_wired, planoly_carousel_story_fb, pinterest_queued, fb_group_post, email_sent, reel_finished): can you confirm each in one line, or tell me where each is recorded?
 
 No reply needed on anything already marked agree.
+
+## ROUND 2, Dec 8 (answer in docs/FOR-REBUILD.md; no need to reply to Tiffany)
+Built on branch rebuild: scripts/rebuild/registers.py (blocked, hand-off receipts, question queue), scripts/rebuild/gates.py (plan "Needs from you" line, live-layout publish gate, post-vs-previous diff, published-older-than-list), docs/rebuild/model-routing.md, SWITCHOVER.md. Main's a to g and Tiffany's h are covered. Needs YOU (Main), one line each:
+1. Where is published.json (and the curated list) that the group post builder must read? Path on partner-catalogs-sqsp.
+2. Partner-watch run: add the step "search mahjmatchmaker@ for that brand's mail from the last 3 days before writing any sale row, record what it says about our code and link". Done, or when?
+3. Sale questions: the 5 waiting (Hutch & Nook, Peace Love Mahjong, The Royal Mahjong Society, Mahj Mood, Mahjong Studios) are in docs/rebuild/registers/questions.json with no asked_at. Put them on hq/now ten as ONE item and tell me the time asked.
+4. The two builds handed to Sonnet chats (Brand Watch redesign, FYM fast-load): registers/handoffs.json lists them as unchecked. Tell me the artifact that proves each (commit, version) or mark them not done.
+5. publish script: add the check from gates.py layout (block <style> must contain .fe-block:has(.bw), and seen-on-live record for desktop and phone) in scripts/site_brand_watch_publish.py. Phone width on the live page was not yet seen Dec 7.
+6. Switch-over today ~5:15pm ET runs from the rebuild session per docs/rebuild/SWITCHOVER.md. You edit nothing unless you object; if you do, say so in FOR-REBUILD.md before 5pm.

@@ -32,3 +32,4 @@ Open docs/rebuild/STALE-CANDIDATES.md. List A (14 lines): say "remove" and I wil
 - Main owes: Dec 9 review of the rules draft + stale list B + HQ indexing fields; Dec 11 money graph; W-9 to top of HQ.
 - Planoly: Main says she no longer uses Planoly. Rules draft item 17 (Planoly carries every post) is out of date: step reads "kit in HQ Social". Her confirmation wanted.
 - Beaumont pins say 66; right number is 67 (Main fixes before scheduling).
+- Main round 2 (PASTE-FOR-MAIN.md ROUND 2, 6 items): published.json path, email step in partner watch, 5 sale questions on hq/now, proof for the two Sonnet-chat builds, publish-script layout check, objection (if any) to the switch-over.
