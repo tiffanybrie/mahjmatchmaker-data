@@ -337,6 +337,23 @@
    "source_kind": "social",
    "source_link": "https://www.instagram.com/reel/DgshJPtNg-t/",
    "img": "https://cdn.shopify.com/s/files/1/0680/9639/3500/files/YOTG_Kit_shufflers.jpg?v=1796749768"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-08T18:40",
+   "day": "Wed 12/9",
+   "date": "2026-12-09",
+   "time": "10am CT",
+   "brand": "Miss Mahjong",
+   "new": false,
+   "what": "Jade & Brass Acrylic Racks are back Wed 12/9 at 10am CT.",
+   "tag": "rack",
+   "buy": "https://missmahjong.com/products/jade-and-brass-acrylic-racks",
+   "url": "https://missmahjong.com/products/jade-and-brass-acrylic-racks",
+   "img": "https://cdn.shopify.com/s/files/1/0653/2294/2602/files/Cover-JadeandBrassRacks_1.png?v=1790045123",
+   "source": "affiliate email Tue 12/8 3:53pm ET",
+   "source_kind": "email"
   }
  ],
  "coming_soon": [
@@ -852,6 +869,27 @@
   }
  ],
  "just_dropped": [
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-08T18:24",
+   "date": "2026-12-08",
+   "day": "Tue 12/8",
+   "time": "LIVE now",
+   "brand": "Let's Be Besties",
+   "what": "New on their site: Vibrant Mahj Tab STM Artist Mat.",
+   "tag": "mat",
+   "new": true,
+   "buy": "https://letsbebesties.com/products/vibrant-mahj-tab-stm-artist-mahjong-mat",
+   "url": "https://letsbebesties.com/products/vibrant-mahj-tab-stm-artist-mahjong-mat",
+   "img": "https://cdn.shopify.com/s/files/1/0717/6178/9088/files/STM_Bright_Guest_Check_small_file.png?v=1796770637",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "brand_watch_autoadd (store read, no judgement step)",
+   "handles": [
+    "vibrant-mahj-tab-stm-artist-mahjong-mat"
+   ]
+  },
   {
    "date": "2026-12-08",
    "day": "Tue 12/8",
@@ -4778,6 +4816,39 @@
    "url": "https://sweetjojomahjong.com/products/celestial-pearl-collection-american-mahjong-tile-set-160pc",
    "source_kind": "store",
    "new": true
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-08T18:40",
+   "day": "Tue 12/8",
+   "date": "2026-12-08",
+   "time": "LIVE now",
+   "brand": "Miss Mahjong",
+   "what": "Iridescent Opal Scalloped Acrylic Racks are back in stock.",
+   "tag": "rack",
+   "buy": "https://missmahjong.com/products/iridescent-opal-scalloped-acrylic-racks",
+   "url": "https://missmahjong.com/products/iridescent-opal-scalloped-acrylic-racks",
+   "img": "https://cdn.shopify.com/s/files/1/0653/2294/2602/files/IridescentOpalScallop.png?v=1767750744",
+   "source": "store watch",
+   "source_kind": "store"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-08T18:40",
+   "day": "Tue 12/8",
+   "date": "2026-12-08",
+   "time": "LIVE now",
+   "brand": "Peace Love Mahjong",
+   "new": true,
+   "what": "New on their site: Wavy Mahjong Rack Pusher Sets.",
+   "tag": "rack",
+   "buy": "https://peacelovemahjong.com/products/wavy-mahjong-rack-pusher-set",
+   "url": "https://peacelovemahjong.com/products/wavy-mahjong-rack-pusher-set",
+   "img": "https://cdn.shopify.com/s/files/1/0812/7230/8004/files/Colorful_Wavy_Sunburst_Wheel.png?v=1796761865",
+   "source": "store watch",
+   "source_kind": "store"
   }
  ],
  "sales": [
@@ -6050,7 +6121,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-08T17:12",
+ "updated": "2026-12-08T18:45",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",

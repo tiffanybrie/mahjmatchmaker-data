@@ -4,7 +4,7 @@ Updated 2026-12-07T08:30 from brand sites, the Sunday release schedule, brand In
 
 **Rule (Tiffany, Oct 21):** save restock content for the buying window. Don't spend a set's content before you can buy it; post 1-2 weeks before a dated restock so people pick their mat and have the code ready when it drops.
 
-## Next 8 weeks (Dec 07 - Feb 01)
+## Next 8 weeks (Dec 08 - Feb 02)
 
 | Post window | Brand | Product | Drop date / window | Album | Affiliate | What to post |
 |---|---|---|---|---|---|---|
@@ -15,8 +15,6 @@ Updated 2026-12-07T08:30 from brand sites, the Sunday release schedule, brand In
 | 2026-11-30 to 2026-12-10 | Bam Bird Boutique | Deco Indigo tiles | PREORDER LIVE Thu Nov 26; ships Dec 10-15 | Deco (Indigo) | yes | Launch-day story/post now (preorder live); content window Dec 1-10; restock arrives Dec 10-15: one 'shipping now' story. Indigo reels held by HQ albums-review-deco-nov12: check before posting. |
 | 2026-12-02 | Sunday Mahjong | December 1994 tiles (Christmas) | leftovers listed late Nov/early Dec (re-checked Nov 30) | no | no | Holiday content: holiday mat matches post when leftovers list (holiday mats only; never single-colour). |
 | 2026-12-07 | My Fair Mahjong | Collaboration (partner not named): announcement Mon 12/7, reveal + preorder Tue 12/8 |  | no | yes | Record only. |
-| 2026-12-07 | Bespoke Mahjong | Brooks Brothers x Bespoke collection (Oxford White tiles + travel kit listed) | 2026-12-07 | no | yes | record only |
-| 2026-12-07 | Noli June | 39th Collection: 2 mats + 2 tablecloths | 2026-12-07 | no | yes | record only |
 | 2026-12-07 to 2026-12-08 | Britt Mills | Plumage + Plumage II neoprene mats ($90 each) presale | 2026-12-07 10:00 | no | yes | No album. Launch-day story only; presale, mats ship Jan/Feb. |
 | 2026-12-07 to 2026-12-08 | Mahj Tile Haus | Restock: White Lotus Onyx Rose, Atelier de Maison, Coral & Coast, Imperial Lotus, Palm Royale, Couture Confection, Sunwashed Citrus (limited; larger restock early 2027) | 2026-12-07 11:00 | yes | no | Album set Palm Royale only. Non-partner (applied Nov 6, no reply): no code; story only, no push. |
 | 2027-01-04 | Sunday Mahjong | Nature Walk tiles | small restocks as sets arrive; larger restock early January 2027 | Nature Walk | no | Hold album content for the January restock (tease ~Dec 28-Jan 2 if a date is set). |
