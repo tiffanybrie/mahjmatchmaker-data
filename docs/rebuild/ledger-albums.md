@@ -1,10 +1,10 @@
 # Album ledger (rebuild step 2)
 
-Generated 2026-12-08 18:04Z. Beaumont is row 1. `yes/no` = read from the live site; `?` = nothing verifies it yet (not done).
+Generated 2026-12-08 18:07Z. Beaumont is row 1. `yes/no` = read from the live site; `?` = nothing verifies it yet (not done).
 
 | Album | Slot | album_page_live_200 | listed_on_hub | listed_on_brand_page | links_page | fym_wired | album_opens_set_in_fym | indexing_requested | carousel_cards_on_album_page | carousel_approved | carousel_posted_planoly | pinterest_queued | fb_group_post | email_sent | reel_finished | reel_in_social_tab_with_song_caption_cover |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Beaumont | 2026-12-03 | yes | yes | yes | yes | no | no | yes | no | no | no | no | no | no | no | no |
+| Beaumont | 2026-12-03 | yes | yes | yes | yes | yes | no | yes | no | no | no | no | no | no | no | no |
 | Cabana Club |  | no | no | exempt (no brand page) | no | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
 | cmc-cabana-apres-ski | 2026-12-07 | no | no | exempt (no brand page) | no | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
 | Deco (Indigo) | 2026-11-26 | yes | yes | yes | yes | ? | no | ? | ? | ? | ? | ? | ? | ? | ? | ? |

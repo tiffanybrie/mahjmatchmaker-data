@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08 18:04Z",
+ "generated": "2026-12-08 18:07Z",
  "rule": "true/false = read from the live site just now. unknown = nothing checked it; never read as done.",
  "rows": [
   {
@@ -13,7 +13,7 @@
     "listed_on_hub": true,
     "listed_on_brand_page": true,
     "links_page": true,
-    "fym_wired": false,
+    "fym_wired": true,
     "album_opens_set_in_fym": false,
     "indexing_requested": true,
     "carousel_cards_on_album_page": false,
@@ -26,7 +26,7 @@
     "reel_in_social_tab_with_song_caption_cover": false
    },
    "notes": {
-    "fym_wired": "NOT DONE: 1.25.15 not built (OVERDUE line 10)",
+    "fym_wired": "DONE per docs/FYM-VERSIONS.md: 1.25.15 live Dec 6 22:10, Beaumont 67 picks (Lily first), QA SHIP x2; commits 2f37742f, b721cd2f. Tiffany confirmed Dec 8: Beaumont is in Find Your Mat-ch. Earlier NOT DONE came from stale OVERDUE line 10.",
     "pinterest_queued": "3 pins built, 0 scheduled; pins say 66 where 67 is right, Main fixes before scheduling",
     "fb_group_post": "no record",
     "email_sent": "no record",

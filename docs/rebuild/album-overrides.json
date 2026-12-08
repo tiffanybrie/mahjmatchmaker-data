@@ -2,8 +2,8 @@
  "source": "Main, docs/FOR-REBUILD.md on partner-catalogs-sqsp, Dec 7 6:35pm ET, item 11 (and item 7 for Cabana Club). Applied only where the site cannot show the step. Re-check with Main when the step changes.",
  "beaumont": {
   "fym_wired": [
-   false,
-   "NOT DONE: 1.25.15 not built (OVERDUE line 10)"
+   true,
+   "DONE per docs/FYM-VERSIONS.md: 1.25.15 live Dec 6 22:10, Beaumont 67 picks (Lily first), QA SHIP x2; commits 2f37742f, b721cd2f. Tiffany confirmed Dec 8: Beaumont is in Find Your Mat-ch. Earlier NOT DONE came from stale OVERDUE line 10."
   ],
   "pinterest_queued": [
    false,
