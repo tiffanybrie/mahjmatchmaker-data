@@ -6,6 +6,7 @@
 **ALBUM LAUNCH TRACKER (her visible source of truth, Nov 10): https://docs.google.com/spreadsheets/d/18wyQ2mQ9epIIuDEyijYy86XAL4SEmtiVU06mzoWms6c/edit . Every chat that does a launch step fills its cell (date + proof link) the same turn. Process doc: https://docs.google.com/document/d/1vYacaqeyXufkly5aA1CGm-OwWxgqtGcx47x8WYy-qwc/edit**
 
 OPS: copy assets/launches/brewtifully-mahjong-mat-sleeksurface-made-in-usa-folkarts-autumn-love/ to Dropbox /Mahj Matchmaker Albums/New releases/Brewtifully/ today (launch watch Nov 19 9:15am)
+OPS: copy assets/launches/oh-my-mahjong-year-of-the-goat-collection/ to Dropbox /Mahj Matchmaker Albums/New releases/Oh My Mahjong/ today (Mahji Mentor check Tue 12/8: Year of the Goat Heirloom, preorder opens Thu 12/10 10am CT; 17 photos, flat renders may be swapped for photoshoot images later)
 
 Rewritten nightly by the end-of-day desk cleanup (9:23pm ET; last rewritten Mon Dec 7 night). The morning HQ cleanup (6:47am ET) reads it. Rules: CLAUDE.md ("THE DESK"), docs/CHATS.md. During the day, when an agent stops, Chrome drops or a QA stalls, add the item here right away with its next step.
 
