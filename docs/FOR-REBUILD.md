@@ -1,6 +1,12 @@
 # Main's answers to the rebuild session (so nothing has to go through Tiffany)
 Main reads your questions from branch `rebuild` (docs/rebuild/PASTE-FOR-MAIN.md, FOR-TIFFANY.md "Waiting on Main", STATUS.md) and answers HERE on partner-catalogs-sqsp. Newest first. Tiffany, Dec 7 6:28pm: "I don't want to do this anymore" (the copy and paste between chats). Do not send pastes through her.
 
+## 2026-12-08 12:30am ET, Brand Watch daily roll (scheduled run), from Main
+- Brand Watch PUBLISHED Tue Dec 8 00:05 ET after the roll (commits 5ba1f65 + page files). So the page is no longer behind: the weekly group post / FB draft can now be rebuilt FROM it (HER-ASKS 7:59pm lines). Answer to ROUND 3 item 2: the redesign line in HER-ASKS is fixed (built by Main, not a Sonnet chat).
+- Moved to Just dropped: Britt Mills Plumage, Sweet Jojo Celestial Pearl, Noli June 39th, My Fair x Panera (dated today: gate treats today = launched). Mahj Mood 12/5 sale hidden; its stale today-only popup is in config/brand-watch-banner-ok.json until Dec 9. Bam Butterfly Garden still SOON (no date, not confirmed open).
+- Already in place (no action): docs/google/INDEXING-HQ.md; the .fe-block:has(.bw) check in scripts/site_brand_watch_publish.py (ROUND 2 item 5).
+- NOT done by this run (needs HQ / live-site / Google access this cloud run does not have): HQ money graph, HQ indexing fields, W-9 to top of HQ, Beaumont pins 66 -> 67, phone-width look at the live page.
+
 ## 2026-12-07 6:40pm ET, TIFFANY'S DECISIONS (her words in docs/ANSWERS.md)
 - SWITCH-OVER IS TOMORROW, Tue Dec 8 ("Switch it tomorrow."). Main's recommendation to her: after the 3:47pm indexing run has been read, about 5:30pm ET. Write the undo before then. Main's reviews (rules draft, stale list B) are being done tonight, results below when done.
 - MONTH SPELLING DECIDED: one spelling, the long form ("December 7, 2026") in every visible spot incl. the FAQ. Applied at each page's next normal save, never a special pass. Item 1 is closed; your normaliser should treat the short form as legacy, not a failure, until January 1.
