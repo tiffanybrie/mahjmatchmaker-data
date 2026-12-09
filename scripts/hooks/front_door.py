@@ -104,6 +104,11 @@ try:
         out+=['  - '+f"{f['page']} | {f['card']} | {f['why']}" for f in cs.get('fails',[])[:8]]
         if len(cs.get('fails',[]))>8: out.append(f"  ... +{len(cs['fails'])-8} more: docs/status/card-sharpness.json")
 except Exception: pass
+# Dec 9 2026 (Tiffany: HQ showed old Google + Money numbers as current Dec 8-9): HQ freshness at the top.
+try:
+    r=subprocess.run(['python3','scripts/checks/hq_fresh_check.py','--front'],capture_output=True,text=True,timeout=20)
+    if r.returncode: out[0:0]=[l for l in r.stdout.splitlines() if l.strip()]
+except Exception: pass
 # Nov 8 12:57pm (Tiffany: TNT recs "get missed every single time"): every album set needs a Tiles & Tablescapes search on record.
 try:
     r=subprocess.run(['python3','scripts/checks/tnt_check.py'],capture_output=True,text=True,timeout=20)
