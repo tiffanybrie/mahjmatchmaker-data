@@ -1,3 +1,4 @@
+- 2026-12-08 8:23pm ET sweep: still no SWITCHOVER ACK or new Main answer; ack item and Day 9 + sale questions are on hq/now; proof-of-run 0 red; test 10/10; indexing slots free from 3:50pm Wed. Front door + rules still waiting.
 - 2026-12-08 5:15pm ET switch-over: PARTLY SWITCHED. Undo anchor = branch pre-switchover-2026-12-08 @c0c528a3 (tag push refused by proxy). Rebuild files copied to partner-catalogs-sqsp @2e97b8cc. Front door + CLAUDE.md waiting: no SWITCHOVER ACK from Main. Indexing sitting read: 5 of 11 slots used, /faq OK 3:49pm, no contradiction.
 - 2026-12-08 1:25pm ET sweep (Sonnet): no new Main answer; Beaumont fym_wired corrected to done; partner_ledger fetch timed out (kept last copy); proof-of-run 0 red; test 10/10; indexing 0 free until 3:15pm.
 # Rebuild status (newest first)
