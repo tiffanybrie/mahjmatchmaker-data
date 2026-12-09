@@ -52,3 +52,4 @@ Not yet compiled: Nov 24 to Dec 2. Dec 3 lines marked UNCONFIRMED were logged as
 | 2026-12-08 15:59 | /soiree-all-day-discount-code | Main | OK | both saves 15:57, five spots December 8; last crawl before: Dec 4 9:12am |
 | 2026-12-08 16:03 | /yellow-mountain-imports-discount-code | Main | OK | both saves 16:01, five spots December 8; last crawl before: Dec 2 4:36pm |
 | 2026-12-08 16:18 | /oh-my-mahjong-discount-code | Main | READ ONLY | no request; last crawl Dec 7 4:52pm = before the Dec 7 5:10pm save (Google has not re-read that save yet) |
+| 2026-12-09 15:53 | /noli-june-discount-code | indexing task | OK | both saves ~15:50 (code block twice: swap + stray FAQ date, then SEO description), five spots December 9, standard check PASS; last crawl before: Nov 29 8:53am |
