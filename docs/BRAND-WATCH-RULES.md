@@ -101,7 +101,7 @@ Nothing else gets built automatically.
 
 ## Sales, Black Friday, savings lines, timing, what counts (Tiffany Nov 11 11:37-11:42am)
 - Section is "Sale", never "On sale now" (reads like "for sale").
-- A sale usually replaces our code, so a sale shows ONLY on her yes (`approved: true`; `null` = asked, hidden). Never surface comment-for-link / DM-for-code discounts (Noli June FALALADIES: hidden, `hidden: true`).
+- SALES SHOW WITHOUT ASKING (Tiffany Dec 9 10:30am, replaces Nov 11: "If it's a sale then it goes in the sale section. Why was this brought to me?"): every partner sale goes in Sale the run it is found; never put a show/hide question on HQ. Only her explicit no (`approved: false`) or `hidden: true` keeps one off. Never surface comment-for-link / DM-for-code discounts (Noli June FALALADIES: hidden, `hidden: true`).
 - Black Friday is a standing yes (too big to hide): `bf: true` items get their own "Black Friday deals" section at the very top. A huge sale she approves (OMM warehouse-sale size) gets `big: true` and leads too.
 - Under every code button: "Use code MAHJMATCH at <Brand> to save N%" from config/code-truth.json; Maison Mahj = free shipping on tile set orders; Tigre de Tartán gets no typed line (image-only code).
 - Coming soon must say WHEN, or "No date yet" / "No name or date yet". Build refuses otherwise.

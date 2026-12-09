@@ -48,7 +48,7 @@ for sec in ('this_week', 'coming_soon', 'just_dropped', 'sales'):
                 if f and (TODAY - datetime.date.fromisoformat(f)).days > 1: fails.append(f'[3] {b}: hidden on a HOLD since {f}, never released ("{a[:90]}"): unhide it or close the hold')
             continue
         if not x.get('partner'): continue   # the page only renders partner items (site_brand_watch.py P())
-        if sec == 'sales' and not x.get('bf') and x.get('approved') is not True: continue
+        if sec == 'sales' and not x.get('bf') and x.get('approved') is False: continue   # Dec 9: sales show without her yes
         note = (x.get('save_note') or '') + ' ' + what
         if confirmed(b) and re.search(r"no MAHJMATCH|MAHJMATCH (code )?(isn't|is not) (live|active)|code (isn't|is not) live|not (live|active) yet|code (is )?coming soon|no working code", note, re.I):
             fails.append(f'[1] {b}: note says there is no working code, but code-truth has it confirmed ({sec}: "{(x.get("save_note") or what)[:80]}")')

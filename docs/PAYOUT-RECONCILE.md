@@ -39,3 +39,6 @@ WEEKLY (Main, standing): read PayPal + GoAffPro + UpPromote payment emails/dashb
 
 ## Close October (Nov 7)
 Payout Tracker top section 'Close October': payments.csv has account + for_month + sep/oct/nov split + how_sure; moves.csv logs PayPal->Byline transfers she tells us about (Claude never moves money). Safe to move = PayPal October money - moved. Update both files and re-upload when a payout lands or she moves money.
+
+## Unknown payer (Tiffany Dec 9 10:34am: "you would have figured it out by simply typing her name there")
+Before ANY ask to her: search tiffanybrie@ in Chrome (mail.google.com/mail/u/1) for the payer's exact name (PayPal receipts carry the note) and mahjmatchmaker@ (connector); "Shopify Inc." = Shopify Collabs payout: list the Collabs brands from "Shopify Collabs" mail in both inboxes and match by date/amount. Ask her only if both searches fail, saying what was searched. Known payer names: Q Third LLC = OMM/Mahjong Co.; Rising Rock = My Fair; Design Mill = Britt Mills; M&L Affairs = Let's Be Besties; Dunedain Group = YMI; Pacific Edge Innovations = Virora; Brandy Martinez = Mahjong Register; Kathrine Zell = Let's Mahj On; Shopify Inc. (May-Jul 2026) = Tigre de Tartán via Collabs (likely).

@@ -279,19 +279,20 @@ def uniq(L):
 newest = lambda L: sorted(L, key=lambda x: x.get('found') or x.get('date') or '', reverse=True)
 cut = (datetime.datetime.now() - datetime.timedelta(days=10)).strftime('%Y-%m-%d')
 BIG = lambda x: 0 if ('oh my mahjong' in x['brand'].lower() and TILEY(x)) else 1   # Tiffany Nov 11 10:22am: OMM tile launch day always leads
-# SALES (Tiffany Nov 11 11:37am): a sale usually replaces our code, so a sale shows ONLY on her yes (`approved: true`).
+# SALES (Tiffany Dec 9 10:30am, replaces Nov 11 'only on her yes': "If it's a sale then it goes in the sale section. Why was this
+# brought to me?"): every partner sale shows in Sale automatically; only `approved: false` (her explicit no) or `hidden` keeps one off.
 # Black Friday is a standing yes (too big to hide) and gets its own section at the very top; a huge sale (OMM warehouse) she
 # approves with `big: true` leads too. "On sale now" read like "for sale": the section is just "Sale".
 ALLS = d['sales'] + [x for x in d['coming_soon'] + d['this_week'] + d['just_dropped'] if x.get('bf')]
 BF = [x for x in ALLS if x.get('bf')]
-SALE = [x for x in d['sales'] if not x.get('bf') and x.get('approved') is True]
+SALE = [x for x in d['sales'] if not x.get('bf') and x.get('approved') is not False]
 # TODAY (Tiffany Nov 30 12:47pm: "do we need a launching today section?... This is today's calendar... so they can plan their purchases
 # and not get locked out"): every item whose date is today (launches, drops, reveals) and every sale that ends today leads the page.
 _tdl = datetime.datetime.strptime(TODAY, '%Y-%m-%d').strftime('%a %-m/%-d')
 def _istoday(x):
     if (x.get('date') or '')[:10] == TODAY and x.get('_sec') != 'sales' and not x.get('bf'): return True
     return (x.get('ends') or '')[:10] == TODAY or (((x.get('date') or '')[:10] == TODAY) and re.search(r'tonight|today only|ends today', (x.get('time') or '') + ' ' + x['what'], re.I))
-TDY = [x for x in d['this_week'] + d['coming_soon'] + d['just_dropped'] + d['sales'] if _istoday(x) and (x.get('_sec') != 'sales' or x.get('bf') or x.get('approved') is True)]
+TDY = [x for x in d['this_week'] + d['coming_soon'] + d['just_dropped'] + d['sales'] if _istoday(x) and (x.get('_sec') != 'sales' or x.get('bf') or x.get('approved') is not False)]
 launch = [x for x in launch if (x.get('date') or '')[:10] > TODAY]
 _cut3 = (datetime.datetime.strptime(TODAY, '%Y-%m-%d') - datetime.timedelta(days=3)).strftime('%Y-%m-%d')
 # Dec 8 (Tiffany 12:54pm: Maison Mahj's Nov 14 mats and Noli June's table kept showing as new): an item's age is its OWN date (when it
@@ -399,8 +400,6 @@ for (g, b), r in _roll.items():
     _ls = ', '.join(names[:3]) + (f' and {len(names) - 3 + _ex} more' if len(names) + _ex > 3 else '')
     r['what'] = (f'New mat drop from {bn}. Including {_ls}. See everything new on their site.' if g == 'new' else f'Back in stock at {bn}: {_ls}.')
 sec = _sec2
-_pend = [x['brand'] for x in d['sales'] if x.get('partner') and not x.get('hidden') and not x.get('bf') and x.get('approved') is None]
-if _pend: print('BRAND WATCH: sales waiting on her yes (hidden until then): ' + ', '.join(_pend), file=sys.stderr)
 UNCAPPED = ('On the calendar', 'Today', 'New this week')
 KEEP = ('On the calendar', 'Today', 'New this week', 'Just dropped', 'Coming soon')   # Dec 3: never bury a new launch under "+N more" in the top sections
 body = ''.join(f'<section class="bw-sec"><h2>{t}</h2><div class="bw-grid">{"".join(card(g, cap=(0 if t in UNCAPPED else CAP), label=t) for g in grouped(L, keep=t in KEEP))}</div></section>' for t, L in sec if L)

@@ -5099,7 +5099,7 @@
    "what": "Holiday thank-you sale: 15% off one mat or 25% off two or more.",
    "tag": "sale",
    "approved": null,
-   "hidden": false,
+   "hidden": true,
    "nocode": true,
    "urgency": "NOW",
    "buy": "https://hutchandnook.com",
@@ -5108,7 +5108,8 @@
    "source_kind": "email",
    "affiliate_terms": "Brand email Nov 23 does not say whether MAHJMATCH stacks.",
    "partner": true,
-   "found": "2026-11-23T18:35"
+   "found": "2026-11-23T18:35",
+   "action": " Dec 9: hidden, Hutch & Nook is not a partner (Brand Watch is partners only)."
   },
   {
    "date": "2026-11-27",
@@ -6022,7 +6023,7 @@
    "brand": "Let's Mahj On",
    "partner": true,
    "approved": null,
-   "hidden": true,
+   "hidden": false,
    "tag": "sale",
    "what": "15% off with their own code HOLIDAY15, through Dec 18.",
    "day": "Tue 12/8",
@@ -6033,7 +6034,8 @@
    "source": "brand email Mon 12/7",
    "source_kind": "email",
    "buy": "https://www.letsmahj-on.com",
-   "nocode": true
+   "nocode": true,
+   "action": " Dec 9: shown (sales show without asking, Tiffany Dec 9 10:30am)."
   },
   {
    "partner": true,
@@ -6058,7 +6060,7 @@
    "brand": "Let's Be Besties",
    "partner": true,
    "approved": null,
-   "hidden": true,
+   "hidden": false,
    "tag": "sale",
    "what": "20% off all mats with their own code JOLLY, through Fri 12/11. Order by 12/13 for Christmas delivery.",
    "day": "Tue 12/8",
@@ -6069,7 +6071,8 @@
    "source": "brand email Tue 12/8 10:06am + IG post",
    "source_kind": "email",
    "buy": "https://letsbebesties.com",
-   "nocode": true
+   "nocode": true,
+   "action": " Dec 9: shown (sales show without asking, Tiffany Dec 9 10:30am)."
   }
  ],
  "nonpartners": [
