@@ -1,3 +1,4 @@
+- 2026-12-09: Tiffany: dating-profile cards are NOT retired (100% part of launch); only comedic dating reels dropped. ALBUM-STEPS + ROUND 9 corrected.
 - 2026-12-09: ALBUM-STEPS.md from Tiffany (social inside album creation, Pinterest paused, 3 launch posts, email); album ledger columns rebuilt; launch_gate fails LAUNCHED SILENTLY; ROUND 9 to Main.
 - 2026-12-09: Tiffany: rule 28 applies to everything; only exception is her explicit usage warning.
 - 2026-12-09: rule 28 drafted (a run stops only at empty list or all-blocked); sweep to alarm on open-but-unblocked rows after a run.

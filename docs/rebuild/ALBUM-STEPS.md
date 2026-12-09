@@ -41,7 +41,7 @@ The album's row in the album ledger is the list (rule 28: keep working; done / b
 - FAIL: launch date passed and any D step not done.
 
 ## Old rules this replaces (CLAUDE.md on partner-catalogs-sqsp, to change at the rules switch-over)
-- "PLAIN POSTS, NO CUTE COPY ... tile 'dating profiles' ... retired" (Nov 10): REPLACED. The dating-profile carousel is now one of the three launch posts (Dec 9).
+- "PLAIN POSTS, NO CUTE COPY ... tile 'dating profiles' ... retired" (Nov 10): CORRECTED by Tiffany Dec 9: "dating profiles aren't retired... the dating profile cards are 100% part of the social media launch." What changed was the FOCUS: comedic dating-themed reels (e.g. the Papaya Spritz reel) did not land well and took a long time to get through creative, so those are not a focus. The dating-profile CARDS (the carousel) are a required launch post.
 - "WHEN THERE'S NO TASK ... Pinterest: are the boards full, 2+ weeks queued?" and "pins auto-post": PAUSED until the Pinterest overhaul.
 - "SHE REVIEWS SOCIAL IN PLANOLY, NOT HQ" (Nov 3) and "Planoly carries every post": REPLACED by her Dec 8-9 flow: review on the album review card; reel to HQ Social; Claude posts carousel, story and middle card via Planoly.
 - "ALBUM LAUNCH = ANNOUNCED" and "ONE ALBUM A WEEK": kept; ALBUM-STEPS.md is the step list.
