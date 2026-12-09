@@ -200,6 +200,19 @@ try:
             if _n > _cap: fails.append(f'[12] {_br} has {_n} rows in {_sid} (most {_cap}): the builder cap did not run')
     if re.search(r'\bmagnets?\b', re.sub(r'<[^>]+>', ' ', _BB), re.I): fails.append('[12] a magnet is on Brand Watch (non-mahjong goods are never news)')
 except FileNotFoundError: pass
+# [13] (Tiffany Dec 9 11:26am screenshot: OMM Year of the Goat shown twice on the calendar) no visible item may repeat:
+# same brand + same date + the same product words in two rows (across sections) fails.
+_seen = {}
+for _sec in ('this_week', 'just_dropped', 'coming_soon', 'sales'):
+    for _x in d.get(_sec, []):
+        if _x.get('hidden') or not _x.get('partner'): continue
+        if (_x.get('date') or '')[:10] < (TODAY - datetime.timedelta(days=10)).isoformat(): continue   # only items the page still shows
+        _t = re.sub(r'^(new|now|back in stock|restock(ed)?)\b[^:]*:\s*', '', (_x.get('what') or '').strip(), flags=re.I)
+        _w = ' '.join(re.findall(r'[a-z0-9]+', _t.lower())[:4])
+        _k = (n(_x['brand']), (_x.get('date') or '')[:10])
+        for _o in _seen.get(_k, []):
+            if _w and _w == _o[1]: fails.append(f'[13] {_x["brand"]} {_k[1]}: same item twice ({_o[0]} and {_sec}): "{(_x.get("what") or "")[:60]}"')
+        _seen.setdefault(_k, []).append((_sec, _w))
 for f in fails: print('FAIL ' + f)
 print('BRAND WATCH GATE: ' + ('PASS' if not fails else f'{len(fails)} FAIL'))
 sys.exit(1 if fails else 0)
