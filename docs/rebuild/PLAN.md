@@ -21,3 +21,8 @@ Rules for this branch:
 | 7 | One-page rules file, history kept word for word | Dec 11 | first draft Dec 7 (RULES-ONE-PAGE-DRAFT.md, 20 rules citing line numbers; CLAUDE.md copied word for word to rules-history-CLAUDE-md-2026-12-07.md); needs Main and Tiffany review, not condensed from full text of every rule |
 | 8 | Ten-question test | Dec 12 | built Dec 7: 10 of 10 answered (Beaumont steps now known not-done from Main, album-overrides.json). Re-run after regenerating ledgers; the answers must not be stale on test day |
 | 9 | Switch-over, on her day, with an undo | her pick | not started |
+
+## Every sweep, from Dec 9 (sweep prompt could not be edited: permission denied)
+- After reading hq/now + money/<today>: write docs/status/hq-snapshot.json on partner-catalogs-sqsp ({readAt, by, now, moneyToday}), run scripts/checks/hq_fresh_check.py, push, report FAIL lines.
+- If FOR-REBUILD.md has "SWITCHOVER ACK": run SWITCHOVER.md steps 3 and 4 the same run.
+- Report any SECOND SUBMITTER line from indexing_slots.py.
