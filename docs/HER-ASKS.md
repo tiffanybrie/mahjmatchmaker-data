@@ -27,3 +27,4 @@
 - 2026-12-09 10:29am: Post Sweet Jojo's intro post to Facebook.
 - 2026-12-09 10:36am: Take the Mahjong Co. brand page off the site and remove its logo from the partner-brands graphic (on the discount code page and in the FB group).
 - 2026-12-09 10:41am: Peace Love Spirit of Christmas tile backs are 4 Christmas lights (see https://peacelovemahjong.com/cdn/shop/files/IMG_5577.jpg): make a new tile-pile photo showing backs + faces and update the album review card before she reviews the album.
+- 2026-12-09 11:38am | Every new OMM thing and every new Mahji Mentors group post goes in front of her (red, top of HQ) and stays there. Year of the Goat put back on hq/now vip 11:52am. NEXT: Claude Code paste (Mentor task writes straight to hq/now vip; cleanup may not archive OMM/Mentor news; HQ Now shows a News strip). | Main
