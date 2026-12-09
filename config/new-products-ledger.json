@@ -2440,14 +2440,14 @@
    "url": "https://www.macandmillermahjong.com/products/heirloom-collection-chinoiserie-scalloped-mahjong-mat-copy",
    "published": null,
    "first_seen": "2026-12-05T12:11",
-   "brand_watch": false,
+   "brand_watch": true,
    "fym": true,
    "fym_hidden": false,
    "fym_checked": "1.25.15",
    "gallery": true,
    "hold": "",
    "men_post": false,
-   "done": false
+   "done": true
   },
   "macandmillermahjong.com/heirloom-collection-navy-chinoiserie-mahjong-mat": {
    "brand": "Mac + Miller Mahjong",
@@ -2520,14 +2520,14 @@
    "url": "https://missmahjong.com/products/wood-racks-with-classic-pusher",
    "published": null,
    "first_seen": "2026-12-05T12:11",
-   "brand_watch": false,
+   "brand_watch": true,
    "fym": true,
    "fym_hidden": false,
    "fym_checked": "1.25.15",
    "gallery": null,
    "hold": "",
    "men_post": true,
-   "done": false
+   "done": true
   },
   "missmahjong.com/dark-tortoise-classic-acrylic-racks": {
    "brand": "Miss Mahjong",
@@ -2680,7 +2680,7 @@
    "url": "https://www.ymimports.com/products/us-am005-a",
    "published": null,
    "first_seen": "2026-12-05T12:11",
-   "brand_watch": false,
+   "brand_watch": true,
    "fym": false,
    "fym_hidden": false,
    "fym_checked": "1.25.15",
@@ -3648,6 +3648,38 @@
    "hold": "",
    "men_post": false,
    "done": false
+  },
+  "splashofcolorco.com/the-hawthorn-jasmine-william-morris-heritage-collection-round-mahjong-mat": {
+   "brand": "Splash of Color",
+   "title": "The Hawthorn Jasmine William Morris  Heritage Collection Round Mahjong Mat (",
+   "kind": "mat",
+   "url": "https://splashofcolorco.com/products/the-hawthorn-jasmine-william-morris-heritage-collection-round-mahjong-mat",
+   "published": "2026-12-09",
+   "first_seen": "2026-12-09T13:48",
+   "brand_watch": null,
+   "fym": false,
+   "fym_hidden": false,
+   "fym_checked": "1.25.15",
+   "gallery": false,
+   "hold": "big-catalog quota: 10 per coverage run (Partner coverage owner)",
+   "men_post": false,
+   "done": true
+  },
+  "splashofcolorco.com/the-hawthorn-jasmine-william-morris-heritage-collection-earthy-botanical-engraved-american-mahjong-tiles": {
+   "brand": "Splash of Color",
+   "title": "The Hawthorn Jasmine William Morris Heritage Collection Earthy Botanical Engraved American Mahjong Tiles",
+   "kind": "tiles",
+   "url": "https://splashofcolorco.com/products/the-hawthorn-jasmine-william-morris-heritage-collection-earthy-botanical-engraved-american-mahjong-tiles",
+   "published": "2026-12-09",
+   "first_seen": "2026-12-09T13:48",
+   "brand_watch": null,
+   "fym": false,
+   "fym_hidden": false,
+   "fym_checked": "1.25.15",
+   "gallery": null,
+   "hold": "never: Splash tile sets",
+   "men_post": false,
+   "done": true
   }
  }
 }
