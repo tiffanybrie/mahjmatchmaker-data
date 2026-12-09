@@ -10,7 +10,11 @@ d = json.load(open('docs/rebuild/ledger-albums.json'))
 today = datetime.date.today().isoformat()
 fails, unver = [], []
 for r in d['rows']:
-    due = r['steps']['album_page_live_200'] or (r['slot'] and r['slot'] <= today)
+    st = r['steps']
+    if st.get('album_page_live_200') is True:
+        for k in ('launch_date_set_by_her', 'social_approved_by_her', 'carousel_on_album_page'):
+            if st.get(k) is not True: fails.append(f"{r['album']}: LAUNCHED SILENTLY, page live but {k} not done (ALBUM-STEPS.md)")
+    due = st['album_page_live_200'] or (r['slot'] and r['slot'] <= today)
     if not due: continue
     for k, v in r['steps'].items():
         if v is False: fails.append(f"{r['album']}: {k} = NO")

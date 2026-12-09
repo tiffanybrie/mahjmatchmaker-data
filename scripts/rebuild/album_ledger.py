@@ -54,8 +54,11 @@ for s in order:
             'listed_on_hub': (slug in hub) if hub_status == 200 else 'unknown',
             'listed_on_brand_page': (slug in bhtml) if brand and bhtml else ('exempt (no brand page)' if brand is None else 'unknown'),
             'links_page': (slug in links_html) if links_status == 200 else 'unknown', 'fym_wired': 'unknown', 'album_opens_set_in_fym': (bool(re.search(r'find-your-match[^"\' <]*' + re.escape(s), html, re.I)) if st == 200 else 'unknown'), 'indexing_requested': True if _indexed(slug) else 'unknown',
-            'carousel_cards_on_album_page': 'unknown', 'carousel_approved': 'unknown', 'carousel_posted_planoly': 'unknown', 'pinterest_queued': 'unknown',
-            'fb_group_post': 'unknown', 'email_sent': 'unknown', 'reel_finished': 'unknown', 'reel_in_social_tab_with_song_caption_cover': 'unknown',
+            # docs/rebuild/ALBUM-STEPS.md (Tiffany Dec 9): social is part of album creation; Pinterest paused.
+            'match_cards_final': 'unknown', 'profile_cards_final': 'unknown', 'ordered_by_her': 'unknown',
+            'social_drafts_on_review_card': 'unknown', 'social_approved_by_her': 'unknown', 'launch_date_set_by_her': 'unknown',
+            'carousel_on_album_page': 'unknown', 'carousel_posted_planoly': 'unknown', 'carousel_story_posted_planoly': 'unknown',
+            'middle_card_posted_planoly': 'unknown', 'reel_in_hq_social': 'unknown', 'fb_group_public_post': 'unknown', 'email_sent': 'unknown',
         },
     }
     for k, v in (_ov.get(s) or {}).items():

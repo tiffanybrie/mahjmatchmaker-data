@@ -1,3 +1,4 @@
+- 2026-12-09: ALBUM-STEPS.md from Tiffany (social inside album creation, Pinterest paused, 3 launch posts, email); album ledger columns rebuilt; launch_gate fails LAUNCHED SILENTLY; ROUND 9 to Main.
 - 2026-12-09: Tiffany: rule 28 applies to everything; only exception is her explicit usage warning.
 - 2026-12-09: rule 28 drafted (a run stops only at empty list or all-blocked); sweep to alarm on open-but-unblocked rows after a run.
 - 2026-12-09: Tiffany caught two indexing submitters on Dec 8 (Main 4 requests + task). indexing_slots.py now flags SECOND SUBMITTER; ROUND 8 to Main.
