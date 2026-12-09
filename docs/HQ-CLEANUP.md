@@ -158,3 +158,6 @@ The Nov 7 rewrite deleted "| Fait à Main code | Main | MAHJMATCH still not appl
 Tabs in her order: **Now** (always opens first) → Money → Google → Affiliates → Brand Watch → Albums → Social → Find Your Match → ShopMy → SEO → Launch → Partner feedback → My notes → Done → Parking lot. The old "Needs you" tab is gone: everything that needs her is the FIRST thing on Now, money items (needs/amounts-*, screenshots, commission) always on top, then red / yellow / green. "Don't make me check every tab." Never add a tab that holds her to-dos anywhere but Now.
 
 - Albums tab (Nov 24): hq/albums `rows` [{name, you, need, date, link}] + `later` [names] drive the Albums tab. Refresh them every morning from album-launch-slots + hq/now albumFocus; a row whose date passed is updated or removed. No groups, no ordering buttons.
+
+## NEVER ON HER LIST: Claude's own plumbing (Tiffany Dec 9 11:08am, 3rd re-creation of the watchdog card)
+Repo access, task permissions, watchdog saves, hand-off wiring and every other Claude-setup problem are Main's job and NEVER an hq/now `ten` or `vip` card. Before writing any card, check `archivedTen`: an id or topic she archived is never re-created under a new id (watchdog-repo-access-dec08, watchdog-push-denied-dec08, -dec08b, watchdog-repo-write-dec09 were all the same card). Put such problems in docs/OVERDUE.md for Main.
