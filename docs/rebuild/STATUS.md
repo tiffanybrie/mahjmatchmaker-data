@@ -1,3 +1,12 @@
+- 2026-12-09 ~12pm ET: HQ page live Google + Money card published (1796834345-a67f); hq_fresh_check.py + front door on partner-catalogs-sqsp (014228f8, 40f28fd6); first run FAIL: hq/now.next undated. Sweep prompt edit denied; steps added to PLAN.md instead.
+- 2026-12-09: Tiffany: dating-profile cards are NOT retired (100% part of launch); only comedic dating reels dropped. ALBUM-STEPS + ROUND 9 corrected.
+- 2026-12-09: ALBUM-STEPS.md from Tiffany (social inside album creation, Pinterest paused, 3 launch posts, email); album ledger columns rebuilt; launch_gate fails LAUNCHED SILENTLY; ROUND 9 to Main.
+- 2026-12-09: Tiffany: rule 28 applies to everything; only exception is her explicit usage warning.
+- 2026-12-09: rule 28 drafted (a run stops only at empty list or all-blocked); sweep to alarm on open-but-unblocked rows after a run.
+- 2026-12-09: Tiffany caught two indexing submitters on Dec 8 (Main 4 requests + task). indexing_slots.py now flags SECOND SUBMITTER; ROUND 8 to Main.
+- 2026-12-09 9:23am ET sweep: no new Main answer, no SWITCHOVER ACK; Main closed my ack item + Day 9 on hq/now at 6:55am without writing it to FOR-REBUILD (ROUND 6 asks). 0 red, test 10/10.
+- 2026-12-08 8:23pm ET sweep: still no SWITCHOVER ACK or new Main answer; ack item and Day 9 + sale questions are on hq/now; proof-of-run 0 red; test 10/10; indexing slots free from 3:50pm Wed. Front door + rules still waiting.
+- 2026-12-08 5:15pm ET switch-over: PARTLY SWITCHED. Undo anchor = branch pre-switchover-2026-12-08 @c0c528a3 (tag push refused by proxy). Rebuild files copied to partner-catalogs-sqsp @2e97b8cc. Front door + CLAUDE.md waiting: no SWITCHOVER ACK from Main. Indexing sitting read: 5 of 11 slots used, /faq OK 3:49pm, no contradiction.
 - 2026-12-08 1:25pm ET sweep (Sonnet): no new Main answer; Beaumont fym_wired corrected to done; partner_ledger fetch timed out (kept last copy); proof-of-run 0 red; test 10/10; indexing 0 free until 3:15pm.
 # Rebuild status (newest first)
 - 2026-12-08: Tiffany: albums and Find Your Mat-ch must be joined (album page opens that set in FYM). Ledger column album_opens_set_in_fym added, read from live pages: NO on all live albums. Asked Main in ROUND 4.

@@ -5,7 +5,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python3 \"$CLAUDE_PROJECT_DIR/scripts/hooks/front_door.py\"",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/scripts/hooks/front_door_short.py\"",
             "timeout": 60
           }
         ]
