@@ -35,6 +35,9 @@ Do every step that needs no browser. Put ONE item on hq/now `vip` saying exactly
 ## Never
 Test a discount code. Type a password. Solve a CAPTCHA. Make a second request for a page the same day. Edit a page on docs/OVERDUE.md "hand work". Request indexing from any other task or chat.
 
+## Every sitting (added Dec 9 by Main)
+- Read the Oh My Mahjong page's last crawl in URL Inspection (read only) and write it as a READ ONLY ledger line, even on a day with nothing to save. Dec 9 Main reading: last crawl still Dec 7 4:52pm, before the Dec 7 5:10pm save.
+
 ## Dec 8 notes for the next sitting (Main)
 - swap.js now takes a 7th argument, the page's own code, for a page whose code is not plain MAHJMATCH: `__swap(brand, offer, iso, long, long, plain, code)`. Yellow Mountain was done with 'MAHJMATCH10-YMI-2025'. It also removes an old trailing "Verified <date>." sentence from the FAQ answer, so one answer never carries two dates.
 - STILL WAITING, do these first on Dec 9: Noli June `__swap('Noli June','10% off Noli June&rsquo;s eligible collections on orders of $100 or more', iso, long, long)`; Mah Jongg Maven `__swap('Mah Jongg Maven','5% off (not valid on NMJL cards or custom Jokers)', iso, long, long)`. Dry run of both against the live pages was clean (tmpl 1 faqver 2 dm 2 topfirst 1). A brand written with an HTML entity in the page (Soir&eacute;e) is passed that way as `brand`, with the plain spelling as `plain`.

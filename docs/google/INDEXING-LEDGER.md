@@ -54,3 +54,4 @@ Not yet compiled: Nov 24 to Dec 2. Dec 3 lines marked UNCONFIRMED were logged as
 | 2026-12-08 16:18 | /oh-my-mahjong-discount-code | Main | READ ONLY | no request; last crawl Dec 7 4:52pm = before the Dec 7 5:10pm save (Google has not re-read that save yet) |
 | 2026-12-09 15:53 | /noli-june-discount-code | indexing task | OK | both saves ~15:50 (code block twice: swap + stray FAQ date, then SEO description), five spots December 9, standard check PASS; last crawl before: Nov 29 8:53am |
 | 2026-12-09 15:56 | /mah-jongg-maven-discount-code | indexing task | OK | both saves ~15:55, five spots December 9, standard check PASS; last crawl before: Dec 9 1:27pm (before the save) |
+| 2026-12-09 16:55 | /oh-my-mahjong-discount-code | Main | READ ONLY | no request; last crawl STILL Dec 7 4:52pm (before the Dec 7 5:10pm save, 2 days unread despite the 5:14pm request); indexed, canonical OK. Same day OMM dropped out of the AI Overview (1pm check). |
