@@ -41,6 +41,40 @@
   {
    "partner": true,
    "urgency": "LATER",
+   "found": "2026-12-09T18:35",
+   "date": "",
+   "day": "",
+   "time": "No date yet",
+   "brand": "Charleston Mahjong Club",
+   "new": true,
+   "tag": "rack",
+   "what": "15-inch travel racks in white, hot pink, tortoise and clear were shown ahead of their showroom opening. No date yet.",
+   "buy": "https://www.charlestonmahjongclub.com",
+   "url": "https://www.charlestonmahjongclub.com",
+   "source": "IG reel Wed 12/9",
+   "source_kind": "social",
+   "source_link": "https://www.instagram.com/reel/DgvKdQMxjjK/"
+  },
+  {
+   "partner": true,
+   "urgency": "LATER",
+   "found": "2026-12-09T18:35",
+   "date": "",
+   "day": "",
+   "time": "No date yet",
+   "brand": "Anders Ruff",
+   "new": true,
+   "tag": "tiles",
+   "what": "A new mahjong collection with a cute paw-print theme is coming. No name or date yet.",
+   "buy": "https://shop.andersruff.com",
+   "url": "https://shop.andersruff.com",
+   "source": "IG reel Mon 12/7",
+   "source_kind": "social",
+   "source_link": "https://www.instagram.com/reel/Dgps5qdsTMD/"
+  },
+  {
+   "partner": true,
+   "urgency": "LATER",
    "found": "2026-12-07T13:40",
    "date": "",
    "day": "",
@@ -358,6 +392,48 @@
   }
  ],
  "just_dropped": [
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-09T18:24",
+   "date": "2026-12-09",
+   "day": "Wed 12/9",
+   "time": "LIVE now",
+   "brand": "Mahjong by SI",
+   "what": "New on their site: Carnival in Bloom.",
+   "tag": "mat",
+   "new": true,
+   "buy": "https://www.mahjongbysi.com/products/carnival-in-bloom-mahjong-mat",
+   "url": "https://www.mahjongbysi.com/products/carnival-in-bloom-mahjong-mat",
+   "img": "https://cdn.shopify.com/s/files/1/0688/5182/6771/files/download_e4bf7d26-9bbb-4a09-a76f-91dd915b1781.png?v=1796837636",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "brand_watch_autoadd (store read, no judgement step)",
+   "handles": [
+    "carnival-in-bloom-mahjong-mat"
+   ]
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-09T18:24",
+   "date": "2026-12-09",
+   "day": "Wed 12/9",
+   "time": "LIVE now",
+   "brand": "Bespoke Mahjong",
+   "what": "New on their site: IN STOCK - YEAR OF THE DRAGON - PERIWINKLE.",
+   "tag": "tiles",
+   "new": true,
+   "buy": "https://www.bespokemahjong.com/products/coming-soon-year-of-the-dragon-periwinkle",
+   "url": "https://www.bespokemahjong.com/products/coming-soon-year-of-the-dragon-periwinkle",
+   "img": "https://cdn.shopify.com/s/files/1/0837/2142/1083/files/Screenshot2026-05-19at12.16.35PM.png?v=1779211002",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "brand_watch_autoadd (store read, no judgement step)",
+   "handles": [
+    "coming-soon-year-of-the-dragon-periwinkle"
+   ]
+  },
   {
    "partner": true,
    "urgency": "NOW",
@@ -2073,7 +2149,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-09T13:55",
+ "updated": "2026-12-09T18:36",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
@@ -2441,9 +2517,9 @@
   "Bougie Mahjong",
   "Piper Chase Studios"
  ],
- "updatedAt": "2026-12-09T18:29:09+00:00",
+ "updatedAt": "2026-12-09T23:26:48+00:00",
  "sources": {
-  "store_run": "2026-12-09T18:24:18+00:00",
+  "store_run": "2026-12-09T23:24:26+00:00",
   "ig_run": "2026-12-09T18:27:31.092928+00:00"
  }
 }
