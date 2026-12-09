@@ -1,6 +1,6 @@
 {
- "readAt": "2026-12-09T16:40:00Z",
- "by": "rebuild session (db_get hq/now v337, money/2026-12-09)",
+ "readAt": "2026-12-09T17:37:00Z",
+ "by": "Main (db_get hq/now v341 + own write v342, money/2026-12-09 v4)",
  "now": {
   "albumFocus": [
    {
@@ -59,22 +59,9 @@
   "brain": {
    "at": "2026-12-09T16:40:00Z",
    "date": "2026-12-09",
-   "head": "Wed Dec 9, 11:40am ET. Money: $93.71 from 5 orders so far (last read 10:50am), all amounts known; Dec 8 closed at $791.30 from 30 orders; December to date $6,692.68. Google: today's 1pm signed-out run hasn't happened yet; your own signed-out check at 10:27am had MAHJMATCH named first in the Oh My Mahjong AI Overview.",
-   "lines": [
-    {
-     "label": "Money",
-     "text": "Today so far (10:50am read): $93.71 from 5 orders (Miss Mahjong $44.55, Bam Bird $33.30, Peace Love $11.03, My Fair $4.77, Britt Mills $0.06). Yesterday Dec 8: $791.30 from 30 orders. Last 7 days $6,027.64 vs $3,086.29 the 7 before. GoAffPro dashboard is erroring, so GoAffPro orders are read from their order emails."
-    },
-    {
-     "label": "Google: AI Overview, signed out",
-     "text": "Today's 1pm cloud run not in yet. Your Incognito check 10:27am ('oh my mahjong discount code'): AI Overview opens 'You can try MAHJMATCH for 10% off', lists it as 'Verified' and the others as 'Listed'; our page cited as a source (snippet 'verified Dec 7, 2026')."
-    },
-    {
-     "label": "Payouts",
-     "text": "October still owed: $1,588.45 from 13 brands (biggest: My Fair, Bird & Bamboo, Mahj Mood, Virora, Anders Ruff). PayPal balance $1,469.04 at 11:20am; $185.20 of it is October money safe to move."
-    }
-   ],
-   "next": "Wed Dec 9 after the 1pm Google run"
+   "head": "Wed Dec 9, 11:40am ET read (see HQ)",
+   "lines": [],
+   "next": "after the 1pm Google run"
   },
   "detail": "Wed Dec 9: the Bam! Let's W-9.",
   "fyi": [
@@ -87,88 +74,43 @@
    "Hand-offs open over a day: 57 (oldest: project files sort into CURRENT/OLD, waiting on the main chat)"
   ],
   "next": [
-   "Main: code-page month roll into December, about 10 pages a day, plus the locked verified-line template on every code page (your Dec 3 5:49-6:01am).",
-   "Main: Tigre de Tartan page: visible MAHJMATCH text and corrected link (your Dec 3 5:57am)."
+   "Main: 12 Tile Sets of Christmas posts built and on HQ Social for your look before Sat Dec 12.",
+   "Main: Deco Indigo / Mulberry / Lagoon launch-row posts + Beaumont middle carousel on HQ Social.",
+   "Main: Find Your Mat-ch link that opens an album's own tile set, by Fri Dec 11."
   ],
-  "task": "Wed Dec 9: Claude is on launches and restocks (Miss Mahjong + Virora racks, OMM Year of the Goat prep), indexing the three waiting code pages, and showing you the Deco + Beaumont posts and the album FYM ad + homepage hero for one look each. Nav rename to Match Albums is queued. You: only the short list below.",
+  "task": "Wed Dec 9: homepage hero live, Mahjong Co. off the logo strip, menu renamed Match Albums. Now: 12 Tile Sets of Christmas posts (run Sat Dec 12 - Thu Dec 24) and the launch-row middle posts, then OMM Year of the Goat prep for tomorrow's preorder. You: only the short list below.",
   "ten": [
    {
-    "id": "w9-bam-lets-dec08",
-    "ifNothing": "Bam! Let's keeps holding your pending $114.30 until a W-9 is on file.",
-    "label": "",
-    "minutes": 5,
-    "owner": "Tiffany",
-    "text": "Bam! Let's asked for a W-9 (their Dec 1 payout email). Claude cannot enter your SSN/EIN, so please fill the IRS W-9 once and send it to them; keep the PDF for every other brand that asks.",
-    "url": ""
+    "id": "w9-bam-lets-dec08"
+   },
+   {
+    "id": "hero-phone-check-dec09b"
    }
   ],
   "tenNote": "Wed Dec 9 morning: only things that need you. Everything Claude owns is off your list.",
-  "updatedAt": "2026-12-09T16:36:00Z",
+  "updatedAt": "2026-12-09T17:36:00Z",
   "vip": [
    {
-    "label": "Open HQ hand-offs",
+    "nid": "omm-year-of-the-goat-dec10",
+    "since": "2026-12-08T16:00:00Z"
+   },
+   {
     "nid": "handoff-2026-12-01-old-main-to-main-month-roll",
-    "since": "2026-12-01T14:05:00Z",
-    "text": "Code pages still show November dates; month roll not done",
-    "url": "https://claude.ai/artifact/Cor6pKtesou4mFRQ41P6Ye",
-    "why": "Waiting on the main chat with laptop and Chrome since Dec 1, 9:05am ET."
+    "since": "2026-12-01T14:05:00Z"
    }
-  ]
+  ],
+  "taskAt": "2026-12-09T17:36:00Z",
+  "nextAt": "2026-12-09T17:36:00Z",
+  "fyiAt": "2026-12-09T17:36:00Z",
+  "albumFocusAt": "2026-12-09T17:36:00Z"
  },
  "moneyToday": {
-  "brands": [
-   {
-    "brand": "Britt Mills Design",
-    "commission": 0.06,
-    "note": "#16660 $25.83 sale, $0.06, 12:27am pending (Marketplace).",
-    "orders": 1
-   },
-   {
-    "brand": "Miss Mahjong",
-    "commission": 44.55,
-    "note": "GoAffPro email #26646 $445.50 sale, $44.55, 7:08am.",
-    "orders": 1
-   },
-   {
-    "brand": "Bam Bird Boutique",
-    "commission": 33.3,
-    "note": "Her screenshot 10:19am: #39339 $333 sale, $33.30, 8:25am pending.",
-    "orders": 1
-   },
-   {
-    "brand": "My Fair Mahjong",
-    "commission": 4.77,
-    "note": "#80937 $47.69 sale, $4.77, 8:45am pending (Marketplace).",
-    "orders": 1
-   },
-   {
-    "brand": "Peace Love Mahjong",
-    "commission": 11.03,
-    "note": "GoAffPro email #44194 $121.23 sale, $11.03, 9:15am.",
-    "orders": 1
-   }
-  ],
-  "checkLog": [
-   {
-    "at": "2026-12-09T15:22:00Z",
-    "by": "Main catch-up 10:20am (her Chrome)",
-    "read": "Marketplace + GoAffPro order emails (dashboard erroring) + tiffanybrie@ Affiliate/Orders + ShopMy payouts (no Dec 9 line)."
-   },
-   {
-    "at": "2026-12-09T15:53:00Z",
-    "by": "sales check 10:50am",
-    "read": "Marketplace (2 Dec 9 rows, both already counted) + tiffanybrie@ (only Bam Bird 8:25am, already counted). GoAffPro dashboard still 'Application error'; ShopMy skipped, no Mini Mahjer orders today."
-   }
-  ],
   "date": "2026-12-09",
-  "dateLabel": "Wed Dec 9",
-  "lastCheck": "2026-12-09T15:53:00Z",
+  "lastCheck": "2026-12-09T17:10:00Z",
+  "sales": 12,
+  "total": 314.01,
+  "mtd": 6912.98,
   "missing": [],
-  "mtd": 6692.68,
-  "note": "So far at 10:50am: 5 orders, $93.71, all amounts known, nothing new since 10:25am. GoAffPro dashboard still erroring, so GoAffPro orders today come from order emails only. mtd = Dec 8 mtd 6598.97 + 93.71.",
-  "partial": true,
-  "sales": 5,
-  "tableUrl": "https://claude.ai/artifact/FxUMVAiUbgQJ2ddScssD6b",
-  "total": 93.71
+  "partial": true
  }
 }
