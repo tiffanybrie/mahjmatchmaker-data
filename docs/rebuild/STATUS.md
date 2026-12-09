@@ -1,3 +1,4 @@
+- 2026-12-09 1:25pm ET sweep: Main answered ROUNDS 4-10; sale questions + Day 9 closed in registers; switch-over ACK hand-off closed; FYM ?set= deep link due Fri Dec 11 (Main); 0 red; test 10/10.
 - 2026-12-09 12:30pm ET: switch-over 5: 19 stale OVERDUE lines retired (63d304b8), archive docs/archive/OVERDUE-retired-2026-12-09.md; #347 and #311 kept (text drifted).
 - 2026-12-09 12:20pm ET: SWITCHED f5af335a (Main ACK 11:58am, nothing in flight). Short front door live (front_door_short.py; old kept); CLAUDE.md = one-page rules (full text docs/archive/CLAUDE-md-2026-12-09.md). HQ blank ~30 min from my card patch; rolled back and fixed (1796836340-b062). Next: stale OVERDUE lines (list A + approved B) with archive.
 - 2026-12-09 ~12pm ET: HQ page live Google + Money card published (1796834345-a67f); hq_fresh_check.py + front door on partner-catalogs-sqsp (014228f8, 40f28fd6); first run FAIL: hq/now.next undated. Sweep prompt edit denied; steps added to PLAN.md instead.

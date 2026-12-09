@@ -1,6 +1,6 @@
 # Album ledger (rebuild step 2)
 
-Generated 2026-12-09 16:04Z. Beaumont is row 1. `yes/no` = read from the live site; `?` = nothing verifies it yet (not done).
+Generated 2026-12-09 18:23Z. Beaumont is row 1. `yes/no` = read from the live site; `?` = nothing verifies it yet (not done).
 
 | Album | Slot | album_page_live_200 | listed_on_hub | listed_on_brand_page | links_page | fym_wired | album_opens_set_in_fym | indexing_requested | match_cards_final | profile_cards_final | ordered_by_her | social_drafts_on_review_card | social_approved_by_her | launch_date_set_by_her | carousel_on_album_page | carousel_posted_planoly | carousel_story_posted_planoly | middle_card_posted_planoly | reel_in_hq_social | fb_group_public_post | email_sent |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
