@@ -55,3 +55,6 @@ Oh My Mahjong albums use the OMM tile pile photo as the tile image. Never send h
 
 ## After go-live: brand page link (Dec 4, from the OMM missing-albums miss, Tiffany Dec 3 9:53pm)
 - The album's tile goes on its brand's code page (/<brand>-discount-code#albums) and the album count on that page is updated, then `python3 scripts/checks/brand_page_albums_check.py` must print PASS. The front door shows any live album missing from its brand page until it does. Colour albums have no brand page and are exempt.
+
+## After launch: no dated launch wording (Dec 9 2026)
+The day after an album's launch date, run `python3 scripts/checks/album_launch_wording.py` and make it PASS: hero pill, intro, footer AND the page's SEO description must read evergreen ("Shop <Set> at <Brand>"), never "launches Nov 11" / "preorder opens 11/26". Juniper, Sadie Jane and Deco Indigo kept theirs for weeks.
