@@ -271,7 +271,7 @@ Standing order: RESTOCK FIRST (rule c), then Google #1, then the newest docs/ANS
 - **Hidden sales pending her yes:** Peace Love Day 4 HOLMATS30 (30% off mats), Charleston Day 3 free change purse with $50. Owner Main adds to Brand Watch on her yes. Date Mon Dec 7.
 - **Google blocked our checker: run the 10 brands signed out and screenshot** (list on HQ Now). Owner Main logs in 00p. Date Mon Dec 7.
 - **PayPal unknown payers** (Kathrine Zell x3, Shopify Inc. x3), 3 minutes, on HQ Now.
-- **Hourly watchdog cannot save to the repo:** open a new Claude chat with the repo attached and replace the scheduled task (2 minutes, on HQ Now).
+- **Hourly watchdog cannot save to the repo:** Main fixes the repo-save WITHOUT recreating the task (Tiffany Dec 6 10:38am: "Watchdog task: no delete/recreate/prompt edits"); the HQ Now card was removed Dec 9, nothing for her.
 **New Wed Dec 2 night (what she can answer now; the same cards are on HQ Now):**
 - **Merry Merry (Mahj Pit) review page, 25 cards: tap Done** (https://claude.ai/artifact/2G5ykKEbhBKRQvQwTHRLWe). Owner Main reads it on Done. Date: Thu Dec 3 (Day 9 is Dec 9). **CLOSED Dec 6 by desk cleanup: she CANCELLED Merry Merry Dec 5 11:04pm (travel tiles are not matched to full-size mats; docs/ANSWERS.md); never reopen. HQ albums row removed.**
 - **Spirit of Christmas (PLM) review page, 27 cards: tap Done** (https://claude.ai/artifact/AiTYR3xZrKeLkyE8pwsHGL). Owner Main. Date: Thu Dec 3 (Day 11 Fri 12/11).
