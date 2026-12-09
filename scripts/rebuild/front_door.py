@@ -13,12 +13,19 @@ part = (R/"docs/rebuild/ledger-partners.md").read_text()
 rows = [l for l in part.splitlines() if l.startswith("| ") and "/" in l and "Brand" not in l]
 nofaq = [l for l in rows if re.search(r"\|\s*-\s*\|\s*\w+\s*\|[^|]*\|$", l)]
 slots = run("indexing_slots.py").stdout.splitlines()[0]
-L=[f"FRONT DOOR (draft) {dt.date.today()}",
-"Money: read not automated in the rebuild yet (see spec-money-report.md); blind until Main's report lands.",
+def money_line():
+    try:
+        rep = sorted((R/"docs/reports/google-revenue").glob("20*.md"))[-1]
+        m = re.search(r"Money:\s*([A-Za-z]{3} [A-Za-z]{3} \d+) closed (\d+) orders / \$([\d,.]+)", rep.read_text())
+        return f"Money: {m[1]} closed {m[2]} orders / ${m[3]} ({rep.name}); live numbers on HQ Now." if m else f"Money: no closed-day line in {rep.name}; live numbers on HQ Now."
+    except Exception: return "Money: report not readable; live numbers on HQ Now."
+L=[f"FRONT DOOR {dt.date.today()} (short; old one: python3 scripts/hooks/front_door_old.py)",
+money_line(),
 f"Jobs that did not produce output: {red[1]} of {red[2]} red (proof-of-run.md)." if red else "Proof of run: could not read.",
 f"Albums: {len(fails)} launch-gate failure(s)" + (": "+"; ".join(f.strip() for f in fails[:3]) if fails else "") + f"; {len(unver)} steps unverified.",
 f"Code pages: {len(rows)} live in the partner ledger; {len(nofaq)} without a FAQ date.",
 f"Products: {prod[1] if prod else '?'} unfinished older than 24h (product ledger).",
 slots.replace("Indexing slots at","Indexing:"),
 "Everything else lives in the ledgers, not here."]
-(R/"docs/rebuild/front-door-draft.md").write_text("\n".join(L)+"\n"); print("\n".join(L))
+if "--no-write" not in sys.argv: (R/"docs/rebuild/front-door-draft.md").write_text("\n".join(L)+"\n")
+print("\n".join(L))

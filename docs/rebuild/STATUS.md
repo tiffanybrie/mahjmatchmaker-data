@@ -1,3 +1,4 @@
+- 2026-12-09 12:20pm ET: SWITCHED f5af335a (Main ACK 11:58am, nothing in flight). Short front door live (front_door_short.py; old kept); CLAUDE.md = one-page rules (full text docs/archive/CLAUDE-md-2026-12-09.md). HQ blank ~30 min from my card patch; rolled back and fixed (1796836340-b062). Next: stale OVERDUE lines (list A + approved B) with archive.
 - 2026-12-09 ~12pm ET: HQ page live Google + Money card published (1796834345-a67f); hq_fresh_check.py + front door on partner-catalogs-sqsp (014228f8, 40f28fd6); first run FAIL: hq/now.next undated. Sweep prompt edit denied; steps added to PLAN.md instead.
 - 2026-12-09: Tiffany: dating-profile cards are NOT retired (100% part of launch); only comedic dating reels dropped. ALBUM-STEPS + ROUND 9 corrected.
 - 2026-12-09: ALBUM-STEPS.md from Tiffany (social inside album creation, Pinterest paused, 3 launch posts, email); album ledger columns rebuilt; launch_gate fails LAUNCHED SILENTLY; ROUND 9 to Main.
