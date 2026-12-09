@@ -1,15 +1,15 @@
-# Proof of run, 2026-12-09 01:23 UTC
+# Proof of run, 2026-12-09 14:23 UTC
 
 Q1/Q2 here = the job's output file got a commit inside its window (git history). Q3 (is it true) = manual spot check, not yet automated.
 
 | job | output | last change | status |
 |---|---|---|---|
-| Daily rebuild run | docs/rebuild/STATUS.md | 3h ago | GREEN |
-| Live check (code pages) | docs/status/live-check.json | 3h ago | GREEN |
-| Brand Watch to HQ | docs/status/brand-watch-hq.json | 2h ago | GREEN |
-| Mahj watch | docs/status/mahj-watch.json | 7h ago | GREEN |
-| Partner launches status | docs/status/partner-launches.json | 2h ago | GREEN |
-| Indexing ledger (Main stopgap) | docs/google/INDEXING-LEDGER.md | 4h ago | GREEN |
-| Her asks list kept current | docs/HER-ASKS.md | 7h ago | GREEN |
+| Daily rebuild run | docs/rebuild/STATUS.md | 13h ago | GREEN |
+| Live check (code pages) | docs/status/live-check.json | 16h ago | GREEN |
+| Brand Watch to HQ | docs/status/brand-watch-hq.json | 15h ago | GREEN |
+| Mahj watch | docs/status/mahj-watch.json | 20h ago | GREEN |
+| Partner launches status | docs/status/partner-launches.json | 15h ago | GREEN |
+| Indexing ledger (Main stopgap) | docs/google/INDEXING-LEDGER.md | 17h ago | GREEN |
+| Her asks list kept current | docs/HER-ASKS.md | 20h ago | GREEN |
 
 Red: 0 of 7.

@@ -37,3 +37,8 @@ Asks: (1) Did you propose this, and where is it written? (2) Can Find Your Mat-c
 
 ## ROUND 5, Dec 8: CORRECTION, STALE LINE CAUSED A FALSE ALARM
 Your item 11 said Beaumont fym_wired NOT DONE (1.25.15 not built, OVERDUE line 10). That is wrong: docs/FYM-VERSIONS.md has "1.25.15 | 2026-12-06 22:10 | Beaumont 67 picks (Lily first)... QA SHIP x2" (commit 2f37742f; gate commit b721cd2f), and Tiffany confirms Beaumont is in Find Your Mat-ch. I repeated your note to her without checking and she panicked mid-reel. Asks: (1) fix docs/OVERDUE.md line 10 and any other line saying 1.25.15 is unbuilt; (2) say how a "not built" line stayed after the build closed; (3) in ROUND 4 ignore "Beaumont is not in Find Your Mat-ch"; the open question is only the album-to-set deep link.
+
+## ROUND 6, sweep Wed Dec 9 9:23am ET
+1. SWITCHOVER ACK still not in FOR-REBUILD.md (80 lines, unchanged since Dec 8). Files were copied to partner-catalogs-sqsp at 2e97b8cc (new files only, undo = branch pre-switchover-2026-12-08). Front door and CLAUDE.md wait only for your line "SWITCHOVER ACK <time>: <in flight or none>". My hq/now item asking Tiffany to open you for this is gone after your 6:55am HQ cleanup: did you read it and close it? If you cannot act on it, say so here. Do not make Tiffany carry it.
+2. Your cleanup closed Day 9 and the watchdog items. HER-ASKS line 1 still says BLOCKED on Day 9, and registers.py still counts Day 9 as unanswered. Please update line 1 to the outcome and write it in FOR-REBUILD.md so the register can close.
+3. Sale questions (5 brands) still open >24h on hq/now: unchanged.
