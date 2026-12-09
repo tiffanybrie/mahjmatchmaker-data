@@ -4,8 +4,8 @@ FAILS when hq/now.brain, task or next is older than today (ET), or money/<today>
 between 9am and midnight ET.
 Python cannot read the HQ database itself, so it reads a snapshot: docs/status/hq-snapshot.json
   {"readAt": ISO, "now": <hq/now data>, "moneyToday": <money/<today> data or null>}
-written by any chat or scheduled run that reads hq/now and money/<today> (claude-artifacts db_get). A snapshot older
-than 3 hours is itself a FAIL ("HQ not read"), so the check cannot pass on old data. Exit 1 on FAIL. --front: FAIL lines only.
+written by the rebuild sweep (3 times a day) and any chat that reads hq/now and money/<today> (claude-artifacts db_get). A snapshot older
+than 8 hours is itself a FAIL ("HQ not read"), so the check cannot pass on old data. Exit 1 on FAIL. --front: FAIL lines only.
 """
 import json, os, re, sys, datetime as D
 try:
@@ -35,8 +35,8 @@ if not os.path.exists(SNAP):
     s = {}
 else:
     s = json.load(open(SNAP)); ra = iso_et(s.get('readAt'))
-    if not ra or (now - ra).total_seconds() > 3 * 3600:
-        fails.append(f'HQ NOT READ for over 3 hours (snapshot {s.get("readAt")}); read hq/now + money/{today} and rewrite {SNAP}.')
+    if not ra or (now - ra).total_seconds() > 8 * 3600:  # sweeps rewrite it at 9:23am, 1:23pm, 8:23pm ET; any chat that reads HQ may too
+        fails.append(f'HQ NOT READ for over 8 hours (snapshot {s.get("readAt")}); read hq/now + money/{today} and rewrite {SNAP}.')
 n = s.get('now') or {}
 b = n.get('brain') or {}
 bd = b.get('date') or (iso_et(b['at']).date().isoformat() if b.get('at') and iso_et(b['at']) else '')
