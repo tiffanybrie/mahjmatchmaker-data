@@ -168,5 +168,5 @@ Repo access, task permissions, watchdog saves, hand-off wiring and every other C
 ## OMM + MAHJI MENTORS NEWS ALWAYS REACHES HER (Tiffany Dec 9 11:38am)
 "I should have been red alerted to the Oh My Mahjong Year of the Goat set... Anything OMM that's new, anything from the Facebook group should be put in front of me." What went wrong: the Mahji Mentor check (trig_01WJr3TNL6XQXmxawBbTokc8) found Year of the Goat Tue Dec 8 1:10pm and made red card needs/launch-omm-year-of-the-goat, but this cleanup archived it Wed 6:47am as "info only, nothing needed from her". Same with the Dec 7 retired-product sale card. RULE: anything new from Oh My Mahjong (launch, preorder, restock, sale, retired sale, commission change) and anything new posted in the Mahji Mentors group is NEWS she must see. It goes on hq/now `vip` (red, top) and is NEVER archived by the cleanup as "info only". It comes off only (a) when she taps it seen / answers, or (b) the day after the launch/sale date has passed. The "only things she has to do" rule does not apply to these.
 
-## Album launch wording (Dec 9 2026)
+## Album pages carry no dates (Dec 9 2026, permanent)
 The morning cleanup runs `python3 scripts/checks/album_launch_wording.py` (all live album pages); any FAIL is a Claude job for Main the same day (Squarespace code block + page SEO description), never an HQ card.

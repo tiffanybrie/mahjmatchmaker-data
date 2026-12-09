@@ -20,6 +20,8 @@ The album's row in the album ledger is the list (rule 28: keep working; done / b
    She may bring dating-profile wording from elsewhere ("here's your dating profile verbiage"); Claude puts it into the template.
 7. social_approved_by_her (review on the card).
 
+- album_page_undated: the page carries no dates, year, launch wording or launch pill anywhere (Tiffany Dec 9 3:10pm, permanent); `python3 scripts/checks/album_launch_wording.py` PASS. The launch date lives in this ledger, never on the page.
+
 ## C. Ready to launch (she decides)
 8. launch_date_set_by_her: only she clears an album for launch and picks the date. No page goes live before this.
 9. carousel_on_album_page: the approved profile carousel is ON the album web page (before, it only went to posts and never reached the site).

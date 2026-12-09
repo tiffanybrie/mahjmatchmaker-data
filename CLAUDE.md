@@ -19,7 +19,7 @@ UNDO: restore this file from docs/archive/CLAUDE-md-2026-12-09.md.
 
 ## Partners and pages
 12. Never drop a partner on your own; partner onboarding is a checklist; code first, then products; her review for new brand pages (L30, 24, 25, 28, 22).
-13. Dates: seven places; no dates outside code pages; sale-time changes always get a revert row (L7, 9, 10).
+13. Dates: seven places; no dates outside code pages; sale-time changes always get a revert row (L7, 9, 10). ALBUM PAGES: NO DATES EVER (Tiffany Dec 9 3:10pm, "permanently"): no launch date, year, "available now"/"new album" pill on any album page, SEO or schema; gate scripts/checks/album_launch_wording.py.
 14. Brand emails go out from Gmail web only; affiliate outreach has one copy in HQ (L44, 45).
 15. Non-partner brands locked out of Mat Gallery and FYM; no Mahjong Studios mats (L106 to 110).
 
