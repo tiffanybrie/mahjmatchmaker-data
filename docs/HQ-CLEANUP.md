@@ -161,3 +161,6 @@ Tabs in her order: **Now** (always opens first) → Money → Google → Affilia
 
 ## NEVER ON HER LIST: Claude's own plumbing (Tiffany Dec 9 11:08am, 3rd re-creation of the watchdog card)
 Repo access, task permissions, watchdog saves, hand-off wiring and every other Claude-setup problem are Main's job and NEVER an hq/now `ten` or `vip` card. Before writing any card, check `archivedTen`: an id or topic she archived is never re-created under a new id (watchdog-repo-access-dec08, watchdog-push-denied-dec08, -dec08b, watchdog-repo-write-dec09 were all the same card). Put such problems in docs/OVERDUE.md for Main.
+
+## NOT LIVE = NOT ON HER LIST (Tiffany Dec 9 11:34am)
+"That should not be on my dashboard until I can actually check it." A "check it / look at it" card goes on hq/now ten ONLY after Claude has confirmed the thing is live (curl of the live URL shows it, or the published artifact link opens). Never post a card that says "once X is live" or "Claude is putting it up". The hero phone-check card returns only after `curl -s https://www.mahjmatchmaker.com/ | grep -c 'class="mmh'` is above 0.
