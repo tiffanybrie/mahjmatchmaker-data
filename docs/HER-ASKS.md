@@ -24,3 +24,4 @@
 - 2026-12-08 13:35-13:36 FYM ad: real modern phone frame (not the flat CSS one); no orphan words anywhere (step 1 'you', step 2 'price'); step 4 is 'Match card'; Shop is numbered step 5; the two match cards shown must be DIFFERENT kinds of match card.
 - 2026-12-09 10:26am: Reconcile the payout spreadsheet against PayPal (PayPal open in her Chrome).
 - 2026-12-09 10:26am: Homepage FYM hero: tagline is "Match mahjong tiles, mats and racks across brands" (NOT "see your tiles on any mat before you buy"); bigger phones instead of open space; the "tiles, mats, racks" bullets explain nothing; mobile layout too long for iPhone proportions; must check on a real phone.
+- 2026-12-09 10:29am: Post Sweet Jojo's intro post to Facebook.
