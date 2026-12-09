@@ -1,3 +1,4 @@
+- 2026-12-09: Tiffany: rule 28 applies to everything; only exception is her explicit usage warning.
 - 2026-12-09: rule 28 drafted (a run stops only at empty list or all-blocked); sweep to alarm on open-but-unblocked rows after a run.
 - 2026-12-09: Tiffany caught two indexing submitters on Dec 8 (Main 4 requests + task). indexing_slots.py now flags SECOND SUBMITTER; ROUND 8 to Main.
 - 2026-12-09 9:23am ET sweep: no new Main answer, no SWITCHOVER ACK; Main closed my ack item + Day 9 on hq/now at 6:55am without writing it to FOR-REBUILD (ROUND 6 asks). 0 red, test 10/10.
