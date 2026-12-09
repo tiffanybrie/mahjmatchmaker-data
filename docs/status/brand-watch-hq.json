@@ -24,11 +24,11 @@
    "found": "2026-12-08T13:45",
    "date": "2026-12-10",
    "day": "Thu 12/10",
-   "time": "Preorder opens (time not stated)",
+   "time": "Thu 12/10 10am CT",
    "brand": "Oh My Mahjong",
    "urgency": "NOW",
    "tag": "tiles",
-   "what": "Year of the Goat Heirloom Edition opens for preorder Thursday 12/10: 168-tile birchwood and acrylic set with a lavender lacquered chest, coordinating mat and fan-shaped shufflers. The Year of the Goat mat ships right away; the rest expected by end of March 2027. All preorder sales final. Product page is already listed on their store (not yet available to order).",
+   "what": "Year of the Goat Heirloom Edition opens for preorder Thursday 12/10: 168-tile birchwood and acrylic set with a lavender lacquered chest, coordinating mat and fan-shaped shufflers. The Year of the Goat mat ships right away; the rest expected by end of March 2027. All preorder sales final. Product page is already listed on their store (not yet available to order). Preorder opens at 10am CT.",
    "buy": "https://ohmymahjong.com/products/year-of-the-goat-collection",
    "url": "https://ohmymahjong.com/products/year-of-the-goat-collection",
    "source": "IG reel Tue 12/8 ~12:17pm ET",
@@ -348,7 +348,7 @@
    "day": "Thu 12/10",
    "brand": "Oh My Mahjong",
    "new": true,
-   "what": "Year of the Goat Heirloom Edition ($2,500) opens for preorder Thu 12/10: 168 birchwood-and-acrylic tiles, a lavender lacquered chest, a coordinating mat, fan shufflers and more. The mat ships right away; the rest by end of March 2027. Preorders are final sale.",
+   "what": "Year of the Goat Heirloom Edition ($2,500) opens for preorder Thu 12/10: 168 birchwood-and-acrylic tiles, a lavender lacquered chest, a coordinating mat, fan shufflers and more. The mat ships right away; the rest by end of March 2027. Preorders are final sale. Preorder opens at 10am CT.",
    "tag": "tiles",
    "url": "https://www.instagram.com/reel/DgshJPtNg-t/",
    "source": "IG reel Tue 12/8 12:17pm ET + store page",
@@ -356,7 +356,7 @@
    "source_link": "https://www.instagram.com/reel/DgshJPtNg-t/",
    "buy": "https://www.ohmymahjong.com/products/year-of-the-goat-collection",
    "img": "https://cdn.shopify.com/s/files/1/0680/9639/3500/files/YOTG_Kit_shufflers.jpg?v=1796749768",
-   "time": "Preorder Thu 12/10"
+   "time": "Preorder Thu 12/10 10am CT"
   },
   {
    "date": null,
@@ -375,6 +375,83 @@
   }
  ],
  "just_dropped": [
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-09T09:24",
+   "date": "2026-12-09",
+   "day": "Wed 12/9",
+   "time": "BACK in stock",
+   "brand": "Virora Mahjong",
+   "restock": true,
+   "tag": "tiles",
+   "what": "Christmas Collection II Nivalee tiles in Emerald Green (4 layers) are back in stock.",
+   "buy": "https://www.viroramahjong.com/products/christmas-collection-ii-nivalee",
+   "url": "https://www.viroramahjong.com/products/christmas-collection-ii-nivalee",
+   "img": "https://cdn.shopify.com/s/files/1/0734/6605/2791/files/20260901174757_10356_87.jpg?v=1788256687",
+   "source": "store",
+   "source_kind": "store"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-09T09:24",
+   "date": "2026-12-09",
+   "day": "Wed 12/9",
+   "time": "LIVE now (open to everyone)",
+   "brand": "Noli June",
+   "what": "The 39th Collection is open to everyone: Sue Held Court in the Sunroom and Shirley Never Missed a Tuesday mats ($215 each), plus Sue Watered the Ferns and Shirley Always Came Early tablecloths ($115 each). Every mat ships in a NOLI JUNE leatherette sleeve with a gold snap.",
+   "tag": "mat",
+   "new": true,
+   "buy": "https://nolijune.com/collections/the-39-collection",
+   "url": "https://nolijune.com/collections/the-39-collection",
+   "img": "https://cdn.shopify.com/s/files/1/1035/9898/1201/files/3176706_copy-of-39-collection-mat-1_0_1.jpg?v=1796486929",
+   "source": "Noli June affiliate email Wed 12/9 6:30am ET + store",
+   "source_kind": "email",
+   "added_by": "brand_watch_autoadd (store read, no judgement step)",
+   "handles": [
+    "shirley-never-missed-a-tuesday",
+    "sue-held-court-in-the-sunroom",
+    "shirley-always-came-early-tablecloth",
+    "sue-watered-the-ferns-tablecloth"
+   ],
+   "source_link": "https://www.instagram.com/reel/DgfpldCTL8Q/",
+   "history": [
+    {
+     "found": "2026-12-04T09:40",
+     "what": "The 39th Collection: two new mats and two new tablecloths, coming next week."
+    },
+    {
+     "found": "2026-12-04T18:30",
+     "what": "Early access opens Sunday morning; public drop this week."
+    },
+    {
+     "found": "2026-12-06T13:45",
+     "what": "Early access started Sun 12/6; public list from Tue 12/8."
+    }
+   ]
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-09T09:24",
+   "date": "2026-12-09",
+   "day": "Wed 12/9",
+   "time": "LIVE now",
+   "brand": "Bam Bird Boutique",
+   "what": "New on their site: Vegan Leather Mat (with plastic storage tube).",
+   "tag": "mat",
+   "new": true,
+   "buy": "https://www.bambirdboutique.com/products/origami-leather-mat",
+   "url": "https://www.bambirdboutique.com/products/origami-leather-mat",
+   "img": "https://cdn.shopify.com/s/files/1/0783/7237/2789/files/BamBird_Gold_Mat-8.jpg?v=1768432537",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "brand_watch_autoadd (store read, no judgement step)",
+   "handles": [
+    "origami-leather-mat"
+   ]
+  },
   {
    "partner": true,
    "urgency": "NOW",
@@ -582,33 +659,6 @@
    "source_link": "https://www.instagram.com/stories/myfairmahjong/",
    "time": "LIVE now",
    "buy": "https://myfairmahjong.com/products/cafe-series"
-  },
-  {
-   "partner": true,
-   "urgency": "NOW",
-   "found": "2026-12-06T13:45",
-   "date": "2026-12-08",
-   "day": "Tue 12/8",
-   "time": "Public list Tue 12/8",
-   "brand": "Noli June",
-   "new": true,
-   "tag": "new",
-   "what": "The 39th Collection (two new mats, each with a coordinating tablecloth) is open to the public list from Tue 12/8. Early access started Sun 12/6: comment 39 on a Noli June post to join the early access list.",
-   "buy": "https://nolijune.com",
-   "url": "https://nolijune.com",
-   "source": "Noli June affiliate email Fri 12/4 + IG",
-   "source_link": "https://www.instagram.com/reel/DgfpldCTL8Q/",
-   "source_kind": "email",
-   "history": [
-    {
-     "found": "2026-12-04T09:40",
-     "what": "The 39th Collection: two new mats and two new tablecloths, coming next week."
-    },
-    {
-     "found": "2026-12-04T18:30",
-     "what": "Early access opens Sunday morning; public drop this week."
-    }
-   ]
   },
   {
    "partner": true,
@@ -1444,27 +1494,6 @@
    "partner": true,
    "urgency": "NOW",
    "found": "2026-12-02T09:12",
-   "date": "2026-12-01",
-   "day": "Tue 12/1",
-   "time": "LIVE now",
-   "brand": "Let's Be Besties",
-   "what": "New on their site: Leopard Andy Albert Photography Artist Collective Mat.",
-   "tag": "mat",
-   "new": true,
-   "buy": "https://letsbebesties.com/products/leopard-andy-albert-artist-collective-mahjong-mat",
-   "url": "https://letsbebesties.com/products/leopard-andy-albert-artist-collective-mahjong-mat",
-   "img": "https://cdn.shopify.com/s/files/1/0717/6178/9088/files/AA_Leopard_in_grass_33.png?v=1796578619",
-   "source": "store",
-   "source_kind": "store",
-   "added_by": "brand_watch_autoadd (store read, no judgement step)",
-   "handles": [
-    "leopard-andy-albert-artist-collective-mahjong-mat"
-   ]
-  },
-  {
-   "partner": true,
-   "urgency": "NOW",
-   "found": "2026-12-02T09:12",
    "date": "2026-12-02",
    "day": "Wed 12/2",
    "time": "LIVE now",
@@ -1538,168 +1567,6 @@
    "buy": "https://shop.andersruff.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fsomething-blue-mahjong-mat",
    "url": "https://shop.andersruff.com/products/something-blue-mahjong-mat",
    "img": "https://cdn.shopify.com/s/files/1/0593/2200/7719/files/Something-Blue-Mahjong-Mat_da59f696-c0ea-44f4-a0b1-c60554e44968.jpg?v=1790731624"
-  },
-  {
-   "partner": true,
-   "urgency": "NOW",
-   "found": "2026-11-30T13:50",
-   "date": "2026-12-01",
-   "day": "Tue 12/1",
-   "time": "Out now",
-   "brand": "Tigre de Tartán (image-only)",
-   "what": "The Katherine Hartman x Tigre de Tartán Birdsong mat ($225) is back and out now (since Tue 12/1, 4pm CT). No promo codes on this collab.",
-   "tag": "mat",
-   "buy": "https://tigredetartan.com/products/katherine-hartman-x-tigre-de-tartan",
-   "url": "https://tigredetartan.com/products/katherine-hartman-x-tigre-de-tartan",
-   "source": "email (Tartan Tattler Mon 11/30)",
-   "source_kind": "email"
-  },
-  {
-   "brand": "Tigre de Tartan",
-   "partner": true,
-   "urgency": "NOW",
-   "date": "2026-12-01",
-   "day": "Tue 12/1",
-   "time": "Out now",
-   "what": "Mahj Pit's Merry Merry Holiday Travel Tiles ($465), made for Tigre de Tartán, are out now (since Tue 12/1, 4pm CT) in a very small allotment.",
-   "tag": "tiles",
-   "url": "https://tigredetartan.com/products/merry-merry-holiday-travel-tiles-mahj-pit-for-tigre",
-   "buy": "https://tigredetartan.com/products/merry-merry-holiday-travel-tiles-mahj-pit-for-tigre",
-   "img": "https://cdn.shopify.com/s/files/1/0567/2566/7876/files/DO01020593.jpg?v=1795993034",
-   "found": "2026-11-30T13:50",
-   "source": "email (Tartan Tattler Mon 11/30)",
-   "source_kind": "email"
-  },
-  {
-   "partner": true,
-   "urgency": "NOW",
-   "found": "2026-11-30T18:40",
-   "date": "2026-12-01",
-   "day": "Tue 12/1",
-   "time": "Out now",
-   "brand": "Tigre de Tartán (image-only)",
-   "what": "theNDLPTbag faux suede needlepoint clutch by Blue Canary Canvas ($175), in Camel or Blue, is out now (since Tue 12/1, 4pm CT).",
-   "tag": "accessory",
-   "new": true,
-   "buy": "https://tigredetartan.com/products/the-ndlpt-bag-faux-suede-needlepoint-clutch",
-   "url": "https://tigredetartan.com/products/the-ndlpt-bag-faux-suede-needlepoint-clutch",
-   "source": "Tigre de Tartán IG reel Mon 11/30 4:48pm ET",
-   "source_link": "https://www.instagram.com/reel/DgYZWXSOtEF/",
-   "source_kind": "social"
-  },
-  {
-   "partner": true,
-   "urgency": "NOW",
-   "found": "2026-12-01T18:40",
-   "date": "2026-12-01",
-   "day": "Tue 12/1",
-   "time": "LIVE now",
-   "brand": "The Royal Mahjong Society",
-   "restock": true,
-   "what": "Travel mahjong mats are back in stock (their IG reel Tue 12/1).",
-   "tag": "mat",
-   "url": "https://www.instagram.com/reel/Dganvl9hIp5/",
-   "source": "instagram",
-   "source_kind": "instagram"
-  },
-  {
-   "partner": true,
-   "urgency": "NOW",
-   "found": "2026-12-01T18:40",
-   "date": "2026-12-01",
-   "day": "Tue 12/1",
-   "time": "LIVE now",
-   "brand": "Let's Be Besties",
-   "what": "The Catalina Lillian Claire Designs Artist Mahjong Mat is new on their site.",
-   "tag": "mat",
-   "new": true,
-   "buy": "https://letsbebesties.com/products/catalina-lillian-claire-designs-artist-mahjong-mat",
-   "url": "https://letsbebesties.com/products/catalina-lillian-claire-designs-artist-mahjong-mat",
-   "img": "https://cdn.shopify.com/s/files/1/0717/6178/9088/files/LBBCatalinaweb.png?v=1796165721",
-   "source": "store",
-   "source_kind": "store",
-   "handles": [
-    "catalina-lillian-claire-designs-artist-mahjong-mat"
-   ]
-  },
-  {
-   "partner": true,
-   "urgency": "NOW",
-   "found": "2026-12-01T18:24",
-   "date": "2026-12-01",
-   "day": "Tue 12/1",
-   "time": "LIVE now",
-   "brand": "Mini Mahjer",
-   "what": "New tile sets on their site: The Instructor Bundle: Ultimate, The Instructor Bundle: Plus, The Instructor Bundle: Starter.",
-   "tag": "tiles",
-   "new": true,
-   "buy": "https://minimahjer.com/products/the-instructor-bundle-ultimate",
-   "url": "https://minimahjer.com/products/the-instructor-bundle-ultimate",
-   "img": "https://cdn.shopify.com/s/files/1/0715/2808/7772/files/The_Instructor_Bundle_Ultimate_2.png?v=1795134385",
-   "source": "store",
-   "source_kind": "store",
-   "added_by": "brand_watch_autoadd (store read, no judgement step)",
-   "handles": [
-    "the-instructor-bundle-ultimate",
-    "the-instructor-bundle-plus",
-    "the-instructor-bundle-starter"
-   ]
-  },
-  {
-   "partner": true,
-   "urgency": "NOW",
-   "found": "2026-12-01T13:50",
-   "date": "2026-12-01",
-   "day": "Tue 12/1",
-   "time": "LIVE now",
-   "brand": "Amahj",
-   "restock": true,
-   "what": "The Garden Stamped Mahjong Tile Set ($158) is back in stock.",
-   "tag": "tiles",
-   "buy": "https://amahjline.com/products/garden-stamped-acrylic-tile-set",
-   "url": "https://amahjline.com/products/garden-stamped-acrylic-tile-set",
-   "img": "https://cdn.shopify.com/s/files/1/0675/3805/9486/files/IMG-4903.png?v=1757937750",
-   "source": "store",
-   "source_kind": "store"
-  },
-  {
-   "partner": true,
-   "urgency": "NOW",
-   "found": "2026-12-01T13:25",
-   "date": "2026-12-01",
-   "day": "Tue 12/1",
-   "time": "LIVE now",
-   "brand": "Mahjong by SI",
-   "what": "New mats on their site: Abstract Gallery, Daydream Symphony, Daisy Dance, Monet Soiree, and 15 more.",
-   "tag": "mat",
-   "new": true,
-   "buy": "https://www.mahjongbysi.com/products/abstract-gallery-mahjong-mat",
-   "url": "https://www.mahjongbysi.com/products/abstract-gallery-mahjong-mat",
-   "img": "https://cdn.shopify.com/s/files/1/0688/5182/6771/files/download_9ce62f66-19bd-458b-b5b0-a67fd87b89bb.png?v=1796104626",
-   "source": "store",
-   "source_kind": "store",
-   "added_by": "brand_watch_autoadd (store read, no judgement step)",
-   "handles": [
-    "abstract-gallery-mahjong-mat",
-    "daydream-symphony-mahjong-mat",
-    "daisy-dance-mahjong-mat",
-    "monet-soiree-mahjong-mat",
-    "electric-meadow-mahjong-mat",
-    "neon-nectar-mahjong-mat",
-    "sorbet-bouquet-mahjong-mat",
-    "twilight-irises-mahjong-mat",
-    "tropic-tempo-mahjong-mat",
-    "wildflower-reverie-mahjong-mat",
-    "emerald-ridge-mahjong-mat",
-    "champ-de-lavande-mahjong-mat",
-    "marshland-melody-mahjong-mat",
-    "indigo-tides-mahjong-mat",
-    "the-path-to-you-mahjong-mat",
-    "colette-mahjong-mat",
-    "once-in-a-plum-moon-mahjong-mat",
-    "lucky-little-goat-mahjong-mat",
-    "year-of-the-golden-goat-mahjong-mat"
-   ]
   },
   {
    "partner": true,
@@ -2057,7 +1924,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-08T18:45",
+ "updated": "2026-12-09T09:45",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
@@ -2075,6 +1942,15 @@
  ],
  "_order_note": "`order` (Nov 22 2026) sorts brand cards inside a section, low first; items without it are 50 and keep the builder's usual order. Black Friday: 11-19 = MAHJMATCH works on top of the sale, 21-29 = not confirmed yet, 31-39 = the brand has no working MAHJMATCH code yet, 90 = the sale does not stack with MAHJMATCH (bottom). Give every new Black Friday item one of these.",
  "auto": [
+  {
+   "date": "2026-12-09",
+   "brand": "Charleston Mahjong Club",
+   "partner": true,
+   "kind": "sale",
+   "what": "Day 6 of the 12 Days of Mahj-mas: 10% OFF Apres Ski Travel Bundles all day on December 9th. One day only.",
+   "url": "https://www.instagram.com/reel/DgtqVajORHX/",
+   "src": "instagram"
+  },
   {
    "date": "2026-12-08",
    "brand": "Mah Jongg Maven",
@@ -2292,15 +2168,6 @@
    "src": "instagram"
   },
   {
-   "date": "2026-12-03",
-   "brand": "Bam Bird Boutique",
-   "partner": true,
-   "kind": "collab",
-   "what": "Crate & Barrel exclusive Classic Tortoise collab seen in store",
-   "url": "https://www.instagram.com/p/DgftBcJByoa/",
-   "src": "instagram"
-  },
-  {
    "brand": "Mahjong Studios",
    "what": "Black Friday: 30% off with Mahjong Studios' own Black Friday code, shown on their site now, plus free US shipping over $49.",
    "partner": true,
@@ -2360,6 +2227,15 @@
    "kind": "sale"
   },
   {
+   "date": "2026-12-08",
+   "brand": "Splash of Color",
+   "partner": true,
+   "kind": "launch",
+   "what": "3 new listings: Wild Thang Floral Chinoiseirie Zebra, Leopard Print Square Mahjong Tablecloth Dining Cover; Mahjong Year Of The Goat Watercolor Mat Sleek Surface; Mahjong Year Of The Goat Chinoiserie Chic American Engraved Mahjong Tiles",
+   "url": "https://splashofcolorco.com/products/wild-thang-floral-chinoiseirie-zebra-leopard-print-square-mahjong-tablecloth-dining-cover",
+   "src": "store"
+  },
+  {
    "date": "2026-12-07",
    "brand": "Splash of Color",
    "partner": true,
@@ -2416,9 +2292,9 @@
   "Bougie Mahjong",
   "Piper Chase Studios"
  ],
- "updatedAt": "2026-12-08T23:27:15+00:00",
+ "updatedAt": "2026-12-09T14:27:18+00:00",
  "sources": {
-  "store_run": "2026-12-08T23:24:33+00:00",
-  "ig_run": "2026-12-08T18:29:47.530048+00:00"
+  "store_run": "2026-12-09T14:24:31+00:00",
+  "ig_run": "2026-12-09T14:27:17.558084+00:00"
  }
 }
