@@ -112,6 +112,15 @@ for c in A['mats']:
     if len(mr) < 2:
         for l in pick(m, exclude=list(TRACKS) + _over + mr, k=8, maxn=2, prefer={k: v for k, v in POOL20.items() if k not in mr}, prefer_de=999):
             if l not in mr: mr.append(l); break
+    # Tiffany Dec 9 10:51pm (Goat): EVERY mat rack is a 20in rack. pick() falls back to Bird & Bamboo when two mat colours share
+    # one nearest 20in rack; swap any non-20in pick for the nearest 20in rack to that colour not already on the card.
+    import matpick as _MP
+    from skimage.color import deltaE_ciede2000 as _dE
+    for j, l in enumerate(mr):
+        if l in POOL20: continue
+        _bb = _MP.BBL.get(l.replace('Bird & Bamboo ', ''))
+        _cands = {k: _MP._lab(v) for k, v in POOL20.items() if k not in mr}  # colour beats the 12-card spread cap here (a wrong-colour rack is the worse miss)
+        if _bb is not None and _cands: mr[j] = min(_cands, key=lambda k: _dE(_bb, _cands[k]))
     if all(l in SOLDOUT for l in mr): mr = mr + ['Miss Mahjong Peony Scalloped']  # never only out-of-stock racks
     rnotes = [f'{l}: {SOLDOUT[l]}' for l in mr if l in SOLDOUT]
     for l in mr: RUSE[l] = RUSE.get(l, 0) + 1

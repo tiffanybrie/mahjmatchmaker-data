@@ -271,8 +271,14 @@
    "why": "lilac garden with greens and gold lattice: lilac + spring green + oak",
    "retired": false,
    "holiday": false,
-   "img": "assets/albums/year-of-the-goat/mats/betty-june-and-jeannette-allie-purple.jpg",
-   "lowres": false
+   "img": "assets/mats/gallery-new/full/betty-june-jeannette--allie-purple.jpg",
+   "lowres": false,
+   "box": [
+    225,
+    120,
+    1976,
+    1920
+   ]
   },
   {
    "group": "picks",
@@ -415,7 +421,13 @@
    "retired": false,
    "holiday": false,
    "img": "assets/albums/year-of-the-goat/mats/betty-june-and-jeannette-livy.jpg",
-   "lowres": false
+   "lowres": false,
+   "box": [
+    140,
+    720,
+    2100,
+    2740
+   ]
   },
   {
    "group": "picks",
@@ -459,7 +471,13 @@
    "retired": false,
    "holiday": false,
    "img": "assets/albums/year-of-the-goat/mats/middle-and-main-mahjong-martha-and-mae-vintage-quilt.jpg",
-   "lowres": false
+   "lowres": false,
+   "box": [
+    80,
+    80,
+    1110,
+    1140
+   ]
   },
   {
    "group": "picks",
@@ -547,7 +565,13 @@
    "retired": false,
    "holiday": false,
    "img": "assets/albums/year-of-the-goat/mats/oh-my-mahjong-flor-de-oro.jpg",
-   "lowres": false
+   "lowres": false,
+   "box": [
+    165,
+    585,
+    1445,
+    1900
+   ]
   },
   {
    "group": "omm",
@@ -613,7 +637,13 @@
    "retired": false,
    "holiday": false,
    "img": "assets/albums/year-of-the-goat/mats/virora-mahjong-coralia.jpg",
-   "lowres": false
+   "lowres": false,
+   "box": [
+    10,
+    305,
+    818,
+    1135
+   ]
   },
   {
    "group": "picks",

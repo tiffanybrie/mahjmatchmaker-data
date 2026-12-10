@@ -29,5 +29,32 @@
    false,
    "reel built, waiting on her review; not sent with song recommendation, caption and cover"
   ]
- }
+ },
+ "year-of-the-goat": {
+  "match_cards_final": [
+   false,
+   "Round 2 built Dec 10 2:50am ET (67 cards, 20in mat racks, her tile racks); waiting on her review: https://claude.ai/artifact/VgpzmV33BfyPFPxaNYsvdF (HQ ten goat-round2-review-dec10)"
+  ],
+  "ordered_by_her": [
+   true,
+   "Round 1 order (review db v234, Dec 10 2:20am ET) applied: cards in her order, holiday last"
+  ],
+  "profile_cards_final": [
+   false,
+   "not started: dating-profile cards come after the album is final (her Dec 10 note)"
+  ],
+  "fym_wired": [
+   false,
+   "OWED after review: load the Goat mat + set into Find Your Mat-ch with the 3 images in assets/tiles/goat-dec09/ (split, circle, 5x5); FYM needs per-set circle image support"
+  ],
+  "social_drafts_on_review_card": [
+   false,
+   "after the album is final (ALBUM-STEPS)"
+  ],
+  "launch_date_set_by_her": [
+   false,
+   "not yet; album pages never carry dates"
+  ]
+ },
+ "year-of-the-goat_owed": "Album page must cover what is special about the collection incl. the lavender lacquered collector's chest, and show the set photos (her Dec 10 round-1 note). Mahj Squad Pink Floral Chinoiserie is hidden in FYM (hid:true), so it did not show in review-page search: unhide at next FYM publish."
 }

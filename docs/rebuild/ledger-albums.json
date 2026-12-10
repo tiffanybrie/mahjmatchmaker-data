@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09 16:04Z",
+ "generated": "2026-12-10 07:48Z",
  "rule": "true/false = read from the live site just now. unknown = nothing checked it; never read as done.",
  "rows": [
   {
@@ -473,6 +473,43 @@
     "reel_in_hq_social": "unknown",
     "fb_group_public_post": "unknown",
     "email_sent": "unknown"
+   }
+  },
+  {
+   "album": "Year of the Goat",
+   "set": "year-of-the-goat",
+   "brand": "Oh My Mahjong",
+   "slot": null,
+   "record_status": "REVIEW PAGE SENT Wed Dec 9 11:12pm ET (47 cards + 37 Left out): https://claude.ai/artifact/VgpzmV33BfyPFPxaNYsvdF",
+   "steps": {
+    "album_page_live_200": false,
+    "listed_on_hub": false,
+    "listed_on_brand_page": "exempt (no brand page)",
+    "links_page": false,
+    "fym_wired": false,
+    "album_opens_set_in_fym": "unknown",
+    "indexing_requested": "unknown",
+    "match_cards_final": false,
+    "profile_cards_final": false,
+    "ordered_by_her": true,
+    "social_drafts_on_review_card": false,
+    "social_approved_by_her": "unknown",
+    "launch_date_set_by_her": false,
+    "carousel_on_album_page": "unknown",
+    "carousel_posted_planoly": "unknown",
+    "carousel_story_posted_planoly": "unknown",
+    "middle_card_posted_planoly": "unknown",
+    "reel_in_hq_social": "unknown",
+    "fb_group_public_post": "unknown",
+    "email_sent": "unknown"
+   },
+   "notes": {
+    "match_cards_final": "Round 2 built Dec 10 2:50am ET (67 cards, 20in mat racks, her tile racks); waiting on her review: https://claude.ai/artifact/VgpzmV33BfyPFPxaNYsvdF (HQ ten goat-round2-review-dec10)",
+    "ordered_by_her": "Round 1 order (review db v234, Dec 10 2:20am ET) applied: cards in her order, holiday last",
+    "profile_cards_final": "not started: dating-profile cards come after the album is final (her Dec 10 note)",
+    "fym_wired": "OWED after review: load the Goat mat + set into Find Your Mat-ch with the 3 images in assets/tiles/goat-dec09/ (split, circle, 5x5); FYM needs per-set circle image support",
+    "social_drafts_on_review_card": "after the album is final (ALBUM-STEPS)",
+    "launch_date_set_by_her": "not yet; album pages never carry dates"
    }
   }
  ]

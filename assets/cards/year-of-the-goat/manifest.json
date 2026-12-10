@@ -1,0 +1,1691 @@
+{
+ "set": "Year of the Goat",
+ "status": "DRAFT: Claude's own picks, pending Tiffany's review",
+ "groups": {
+  "pair": "Made for Year of the Goat",
+  "omm": "Top Oh My Mahjong matches",
+  "picks": "More mat brands that match Year of the Goat",
+  "holiday": "Holiday",
+  "yours": "Your adds"
+ },
+ "cards": [
+  {
+   "order": 1,
+   "group": "pair",
+   "mat": "Year of the Goat",
+   "brand": "Oh My Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "year-of-the-goat-mahjong-tiles-oh-my-mahjong-year-of-the-goat-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/year-of-the-goat/adds/oh-my-mahjong-year-of-the-goat-mat.jpg",
+   "racks": [
+    "My Fair Mahjong Macaron Purple",
+    "Miss Mahjong Cornflower Blue Scalloped"
+   ],
+   "mat_racks": [
+    "Peace Love Mahjong Light Pink",
+    "My Fair Mahjong Macaron Blue"
+   ],
+   "why": "Oh My Mahjong's own mat for the Year of the Goat set (ships first with the preorder).",
+   "fym": null,
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 2,
+   "group": "omm",
+   "mat": "Year of the Horse",
+   "brand": "Oh My Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "year-of-the-goat-mahjong-tiles-oh-my-mahjong-year-of-the-horse-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/year-of-the-goat/mats/oh-my-mahjong-year-of-the-horse.jpg",
+   "racks": [
+    "My Fair Mahjong Macaron Purple",
+    "Miss Mahjong Cornflower Blue Scalloped"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Macaron Blue",
+    "Peace Love Mahjong Pink"
+   ],
+   "why": "pink, lilac and periwinkle with gold horse medallion: the oak glow plus the pink faces (her pick)",
+   "fym": "www.ohmymahjong.com/year-of-the-horse-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 3,
+   "group": "omm",
+   "mat": "Chantilly",
+   "brand": "Oh My Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "year-of-the-goat-mahjong-tiles-oh-my-mahjong-chantilly-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/year-of-the-goat/mats/oh-my-mahjong-chantilly.jpg",
+   "racks": [
+    "My Fair Mahjong Macaron Purple",
+    "Miss Mahjong Cornflower Blue Scalloped"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Macaron Blue",
+    "Peace Love Mahjong Light Pink"
+   ],
+   "why": "lilac-blue medallion with soft pinks: the lilac and sky-blue faces",
+   "fym": "www.ohmymahjong.com/chantilly-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 4,
+   "group": "omm",
+   "mat": "Vivara",
+   "brand": "Oh My Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "year-of-the-goat-mahjong-tiles-oh-my-mahjong-vivara-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/year-of-the-goat/mats/oh-my-mahjong-vivara.jpg",
+   "racks": [
+    "My Fair Mahjong Macaron Purple",
+    "Miss Mahjong Cornflower Blue Scalloped"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Macaron Blue",
+    "Peace Love Mahjong Light Pink"
+   ],
+   "why": "periwinkle and blush florals: lilac and pink faces",
+   "fym": "www.ohmymahjong.com/vivara-mat-w-tube",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 5,
+   "group": "omm",
+   "mat": "Garden Party",
+   "brand": "Oh My Mahjong",
+   "retired_mat": true,
+   "holiday": false,
+   "partner": false,
+   "file": "year-of-the-goat-mahjong-tiles-oh-my-mahjong-garden-party-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/year-of-the-goat/mats/oh-my-mahjong-garden-party.jpg",
+   "racks": [
+    "My Fair Mahjong Macaron Purple",
+    "Miss Mahjong Cornflower Blue Scalloped"
+   ],
+   "mat_racks": [
+    "Peace Love Mahjong Chartreuse",
+    "Peace Love Mahjong White"
+   ],
+   "why": "pink and spring green: the bamboo greens and pink flowers",
+   "fym": "alb:limoncello:Garden Party",
+   "lowres": false,
+   "caption_note": "Retired",
+   "rack_notes": []
+  },
+  {
+   "order": 6,
+   "group": "picks",
+   "mat": "YOTD Raspberry",
+   "brand": "Bespoke Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "year-of-the-goat-mahjong-tiles-bespoke-mahjong-yotd-raspberry-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/year-of-the-goat/mats/bespoke-mahjong-yotd-raspberry.jpg",
+   "racks": [
+    "My Fair Mahjong Macaron Purple",
+    "Miss Mahjong Cornflower Blue Scalloped"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Magenta",
+    "Peace Love Mahjong Pink"
+   ],
+   "why": "raspberry-lilac with peonies and dragons: plum, pink, lilac",
+   "fym": "www.bespokemahjong.com/year-of-the-dragon-mat-white-copy",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 7,
+   "group": "picks",
+   "mat": "Vintage Plum",
+   "brand": "Bam Bird Boutique",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "year-of-the-goat-mahjong-tiles-bam-bird-boutique-vintage-plum-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/year-of-the-goat/mats/bam-bird-boutique-vintage-plum.jpg",
+   "racks": [
+    "My Fair Mahjong Macaron Purple",
+    "Miss Mahjong Cornflower Blue Scalloped"
+   ],
+   "mat_racks": [
+    "Peace Love Mahjong Light Pink",
+    "My Fair Mahjong Macaron Pink"
+   ],
+   "why": "plain plum-pink: the pink and plum faces",
+   "fym": "www.bambirdboutique.com/vintage-plum-neoprene-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 8,
+   "group": "picks",
+   "mat": "Classic Neoprene in Lavender",
+   "brand": "Bam Bird Boutique",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "year-of-the-goat-mahjong-tiles-bam-bird-boutique-classic-neoprene-in-lavender-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/year-of-the-goat/mats/bam-bird-boutique-classic-neoprene-in-lavender.jpg",
+   "racks": [
+    "My Fair Mahjong Macaron Purple",
+    "Miss Mahjong Cornflower Blue Scalloped"
+   ],
+   "mat_racks": [
+    "Peace Love Mahjong Light Pink",
+    "My Fair Mahjong Macaron Pink"
+   ],
+   "why": "plain lavender: the lilac faces",
+   "fym": "www.bambirdboutique.com/neoprene-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 9,
+   "group": "omm",
+   "mat": "Peri-twinkle",
+   "brand": "Oh My Mahjong",
+   "retired_mat": true,
+   "holiday": false,
+   "partner": false,
+   "file": "year-of-the-goat-mahjong-tiles-oh-my-mahjong-peri-twinkle-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/year-of-the-goat/mats/oh-my-mahjong-peri-twinkle.jpg",
+   "racks": [
+    "My Fair Mahjong Macaron Purple",
+    "Miss Mahjong Cornflower Blue Scalloped"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Macaron Blue",
+    "Peace Love Mahjong Light Pink"
+   ],
+   "why": "lilac-periwinkle lace: the lilac and blue dots",
+   "fym": "alb:coquette:Peri-twinkle",
+   "lowres": false,
+   "caption_note": "Retired",
+   "rack_notes": []
+  },
+  {
+   "order": 10,
+   "group": "omm",
+   "mat": "Larkspur",
+   "brand": "Oh My Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "year-of-the-goat-mahjong-tiles-oh-my-mahjong-larkspur-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/year-of-the-goat/mats/oh-my-mahjong-larkspur.jpg",
+   "racks": [
+    "My Fair Mahjong Macaron Purple",
+    "Miss Mahjong Cornflower Blue Scalloped"
+   ],
+   "mat_racks": [
+    "Peace Love Mahjong Pink",
+    "Peace Love Mahjong Chartreuse"
+   ],
+   "why": "pink with spring green and parrots: pink flowers + green bamboo",
+   "fym": "www.ohmymahjong.com/larkspur-mat-in-tube",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 11,
+   "group": "omm",
+   "mat": "Vivienne",
+   "brand": "Oh My Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "year-of-the-goat-mahjong-tiles-oh-my-mahjong-vivienne-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/year-of-the-goat/mats/oh-my-mahjong-vivienne.jpg",
+   "racks": [
+    "My Fair Mahjong Macaron Purple",
+    "Miss Mahjong Cornflower Blue Scalloped"
+   ],
+   "mat_racks": [
+    "Peace Love Mahjong Red",
+    "Peace Love Mahjong Pink"
+   ],
+   "why": "blush with pink and green blooms: pink + spring green",
+   "fym": "www.ohmymahjong.com/vivienne-mat-in-tube",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 12,
+   "group": "omm",
+   "mat": "Amethyst",
+   "brand": "Oh My Mahjong",
+   "retired_mat": true,
+   "holiday": false,
+   "partner": false,
+   "file": "year-of-the-goat-mahjong-tiles-oh-my-mahjong-amethyst-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/year-of-the-goat/mats/oh-my-mahjong-amethyst.jpg",
+   "racks": [
+    "My Fair Mahjong Macaron Purple",
+    "Miss Mahjong Cornflower Blue Scalloped"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Macaron Blue",
+    "Mahjong Register Peacock Teal"
+   ],
+   "why": "pink, aqua and peacock blues: the peacock-feather winds and pink faces",
+   "fym": "alb:emerald:Amethyst",
+   "lowres": false,
+   "caption_note": "Retired",
+   "rack_notes": []
+  },
+  {
+   "order": 13,
+   "group": "omm",
+   "mat": "Poppins",
+   "brand": "Oh My Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "year-of-the-goat-mahjong-tiles-oh-my-mahjong-poppins-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/year-of-the-goat/mats/oh-my-mahjong-poppins.jpg",
+   "racks": [
+    "My Fair Mahjong Macaron Purple",
+    "Miss Mahjong Cornflower Blue Scalloped"
+   ],
+   "mat_racks": [
+    "Peace Love Mahjong Pink",
+    "My Fair Mahjong Macaron Blue"
+   ],
+   "why": "pink frame with sky-blue garden: pink and sky-blue faces",
+   "fym": "www.ohmymahjong.com/poppins-mat-in-tube",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 14,
+   "group": "omm",
+   "mat": "Anastasia",
+   "brand": "Oh My Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "year-of-the-goat-mahjong-tiles-oh-my-mahjong-anastasia-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/year-of-the-goat/mats/oh-my-mahjong-anastasia.jpg",
+   "racks": [
+    "My Fair Mahjong Macaron Purple",
+    "Miss Mahjong Cornflower Blue Scalloped"
+   ],
+   "mat_racks": [
+    "Peace Love Mahjong Pink",
+    "Mahjong Register Peacock Teal"
+   ],
+   "why": "pink centre in aqua and orange-gold border: pink faces, gold ties the oak",
+   "fym": "www.ohmymahjong.com/anastasia-mat-in-tube",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 15,
+   "group": "omm",
+   "mat": "Camellia",
+   "brand": "Oh My Mahjong",
+   "retired_mat": true,
+   "holiday": false,
+   "partner": false,
+   "file": "year-of-the-goat-mahjong-tiles-oh-my-mahjong-camellia-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/year-of-the-goat/mats/oh-my-mahjong-camellia.jpg",
+   "racks": [
+    "My Fair Mahjong Macaron Purple",
+    "Miss Mahjong Cornflower Blue Scalloped"
+   ],
+   "mat_racks": [
+    "Peace Love Mahjong Pink",
+    "Peace Love Mahjong Light Pink"
+   ],
+   "why": "pink flower ring on blush: the pink peonies",
+   "fym": "alb:amara:Camellia",
+   "lowres": false,
+   "caption_note": "Retired",
+   "rack_notes": []
+  },
+  {
+   "order": 16,
+   "group": "picks",
+   "mat": "Pink Orchids",
+   "brand": "Amanda Toppe",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "year-of-the-goat-mahjong-tiles-amanda-toppe-pink-orchids-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/year-of-the-goat/mats/amanda-toppe-pink-orchids.jpg",
+   "racks": [
+    "My Fair Mahjong Macaron Purple",
+    "Miss Mahjong Cornflower Blue Scalloped"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Macaron Pink",
+    "Peace Love Mahjong Light Pink"
+   ],
+   "why": "blush orchid border: pink and lilac",
+   "fym": "alb:coquette:Pink Orchids",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 17,
+   "group": "picks",
+   "mat": "Petalwing",
+   "brand": "Virora Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "year-of-the-goat-mahjong-tiles-virora-mahjong-petalwing-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/year-of-the-goat/mats/virora-mahjong-petalwing.jpg",
+   "racks": [
+    "My Fair Mahjong Macaron Purple",
+    "Miss Mahjong Cornflower Blue Scalloped"
+   ],
+   "mat_racks": [
+    "Mahjong Register Peacock Teal",
+    "My Fair Mahjong Macaron Blue"
+   ],
+   "why": "blue and pink birds: blue and pink faces",
+   "fym": "www.viroramahjong.com/petalwing",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 18,
+   "group": "omm",
+   "mat": "Goldie",
+   "brand": "Oh My Mahjong",
+   "retired_mat": true,
+   "holiday": false,
+   "partner": false,
+   "file": "year-of-the-goat-mahjong-tiles-oh-my-mahjong-goldie-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/year-of-the-goat/mats/oh-my-mahjong-goldie.jpg",
+   "racks": [
+    "My Fair Mahjong Macaron Purple",
+    "Miss Mahjong Cornflower Blue Scalloped"
+   ],
+   "mat_racks": [
+    "Peace Love Mahjong Pink",
+    "Peace Love Mahjong Light Pink"
+   ],
+   "why": "apricot and pink with gold: the oak/goldenrod back with the pink faces",
+   "fym": "alb:amara:Goldie",
+   "lowres": false,
+   "caption_note": "Retired",
+   "rack_notes": []
+  },
+  {
+   "order": 19,
+   "group": "omm",
+   "mat": "Grand Bloom",
+   "brand": "Oh My Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "year-of-the-goat-mahjong-tiles-oh-my-mahjong-grand-bloom-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/year-of-the-goat/mats/oh-my-mahjong-grand-bloom.jpg",
+   "racks": [
+    "My Fair Mahjong Macaron Purple",
+    "Miss Mahjong Cornflower Blue Scalloped"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Macaron Blue",
+    "Mahjong Register Peacock Teal"
+   ],
+   "why": "periwinkle and lilac florals: lilac and blue faces",
+   "fym": "www.ohmymahjong.com/grand-bloom-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 20,
+   "group": "omm",
+   "mat": "Birdie Pink",
+   "brand": "Oh My Mahjong",
+   "retired_mat": true,
+   "holiday": false,
+   "partner": false,
+   "file": "year-of-the-goat-mahjong-tiles-oh-my-mahjong-birdie-pink-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/year-of-the-goat/mats/oh-my-mahjong-birdie-pink.jpg",
+   "racks": [
+    "My Fair Mahjong Macaron Purple",
+    "Miss Mahjong Cornflower Blue Scalloped"
+   ],
+   "mat_racks": [
+    "Peace Love Mahjong Light Pink",
+    "My Fair Mahjong Macaron Pink"
+   ],
+   "why": "blush pink garden: the pink faces",
+   "fym": "alb:amara:Birdie Pink",
+   "lowres": false,
+   "caption_note": "Retired",
+   "rack_notes": []
+  },
+  {
+   "order": 21,
+   "group": "omm",
+   "mat": "Lorelei",
+   "brand": "Oh My Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "year-of-the-goat-mahjong-tiles-oh-my-mahjong-lorelei-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/year-of-the-goat/mats/oh-my-mahjong-lorelei.jpg",
+   "racks": [
+    "My Fair Mahjong Macaron Purple",
+    "Miss Mahjong Cornflower Blue Scalloped"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Macaron Blue",
+    "Peace Love Mahjong Light Pink"
+   ],
+   "why": "pink and aqua chinoiserie: pinks, blue and green",
+   "fym": "www.ohmymahjong.com/lorelei-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 22,
+   "group": "omm",
+   "mat": "Heron",
+   "brand": "Oh My Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "year-of-the-goat-mahjong-tiles-oh-my-mahjong-heron-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/year-of-the-goat/mats/oh-my-mahjong-heron.jpg",
+   "racks": [
+    "My Fair Mahjong Macaron Purple",
+    "Miss Mahjong Cornflower Blue Scalloped"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Macaron Pink",
+    "Peace Love Mahjong Light Pink"
+   ],
+   "why": "blush with cranes and plum: pink and plum faces",
+   "fym": "www.ohmymahjong.com/heron-mat-in-tube",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 23,
+   "group": "omm",
+   "mat": "Luna",
+   "brand": "Oh My Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "year-of-the-goat-mahjong-tiles-oh-my-mahjong-luna-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/year-of-the-goat/mats/oh-my-mahjong-luna.jpg",
+   "racks": [
+    "My Fair Mahjong Macaron Purple",
+    "Miss Mahjong Cornflower Blue Scalloped"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Macaron Blue",
+    "Peace Love Mahjong White"
+   ],
+   "why": "lilac-blue hydrangea medallion: lilac and blue faces",
+   "fym": "www.ohmymahjong.com/luna-w-tube",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 24,
+   "group": "picks",
+   "mat": "Allie (Purple)",
+   "brand": "Betty June & Jeannette",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": false,
+   "file": "year-of-the-goat-mahjong-tiles-betty-june-and-jeannette-allie-purple-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/mats/gallery-new/full/betty-june-jeannette--allie-purple.jpg",
+   "racks": [
+    "My Fair Mahjong Macaron Purple",
+    "Miss Mahjong Cornflower Blue Scalloped"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Macaron Green",
+    "Peace Love Mahjong White"
+   ],
+   "why": "lilac garden with greens and gold lattice: lilac + spring green + oak",
+   "fym": "www.etsy.com/listing/4483578899/the-allie-purple-mahjong-mat-lavender",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 25,
+   "group": "picks",
+   "mat": "The Kerry",
+   "brand": "Betty June & Jeannette",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": false,
+   "file": "year-of-the-goat-mahjong-tiles-betty-june-and-jeannette-the-kerry-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/year-of-the-goat/mats/betty-june-and-jeannette-the-kerry.jpg",
+   "racks": [
+    "My Fair Mahjong Macaron Purple",
+    "Miss Mahjong Cornflower Blue Scalloped"
+   ],
+   "mat_racks": [
+    "Peace Love Mahjong Oak",
+    "My Fair Mahjong Macaron Pink"
+   ],
+   "why": "spring green and pink mirrored garden: green bamboo + pink peonies",
+   "fym": "www.etsy.com/listing/4493549326/the-kerry-mahjong-mat-watercolor-pink",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 26,
+   "group": "picks",
+   "mat": "Preppy Pink Garden Mat",
+   "brand": "Bespoke Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "year-of-the-goat-mahjong-tiles-bespoke-mahjong-preppy-pink-garden-mat-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/year-of-the-goat/mats/bespoke-mahjong-preppy-pink-garden-mat.jpg",
+   "racks": [
+    "My Fair Mahjong Macaron Purple",
+    "Miss Mahjong Cornflower Blue Scalloped"
+   ],
+   "mat_racks": [
+    "Mahjong Register Peacock Teal",
+    "My Fair Mahjong Macaron Pink"
+   ],
+   "why": "pastel wildflower border on lilac: pinks, purples, greens",
+   "fym": "www.bespokemahjong.com/copy-of-moss-green-spring-garden-game-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 27,
+   "group": "picks",
+   "mat": "Violet Vines Wisteria",
+   "brand": "Middle & Main Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "year-of-the-goat-mahjong-tiles-middle-and-main-mahjong-violet-vines-wisteria-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/year-of-the-goat/mats/middle-and-main-mahjong-violet-vines-wisteria.jpg",
+   "racks": [
+    "My Fair Mahjong Macaron Purple",
+    "Miss Mahjong Cornflower Blue Scalloped"
+   ],
+   "mat_racks": [
+    "Peace Love Mahjong Pink",
+    "My Fair Mahjong Macaron Pink"
+   ],
+   "why": "lilac wisteria: the lilac faces",
+   "fym": "www.middleandmainmahjong.com/violet-vines-wisteria-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 28,
+   "group": "picks",
+   "mat": "Tova",
+   "brand": "Britt Mills",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "year-of-the-goat-mahjong-tiles-britt-mills-tova-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/year-of-the-goat/mats/britt-mills-tova.jpg",
+   "racks": [
+    "My Fair Mahjong Macaron Purple",
+    "Miss Mahjong Cornflower Blue Scalloped"
+   ],
+   "mat_racks": [
+    "Peace Love Mahjong Pink",
+    "Miss Mahjong Peach Sorbet Scalloped"
+   ],
+   "why": "pink with navy-floral border: pink and plum",
+   "fym": "brittmillsdesign.com/tova-neoprene-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 29,
+   "group": "picks",
+   "mat": "Parrotia",
+   "brand": "Virora Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "year-of-the-goat-mahjong-tiles-virora-mahjong-parrotia-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/year-of-the-goat/mats/virora-mahjong-parrotia.jpg",
+   "racks": [
+    "My Fair Mahjong Macaron Purple",
+    "Miss Mahjong Cornflower Blue Scalloped"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Macaron Pink",
+    "My Fair Mahjong Macaron Blue"
+   ],
+   "why": "pink and powder blue: pink and sky-blue faces",
+   "fym": "www.viroramahjong.com/parrotia",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 30,
+   "group": "picks",
+   "mat": "Hydrangea Bliss",
+   "brand": "Amanda Toppe",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "year-of-the-goat-mahjong-tiles-amanda-toppe-hydrangea-bliss-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/year-of-the-goat/mats/amanda-toppe-hydrangea-bliss.jpg",
+   "racks": [
+    "My Fair Mahjong Macaron Purple",
+    "Miss Mahjong Cornflower Blue Scalloped"
+   ],
+   "mat_racks": [
+    "Peace Love Mahjong White",
+    "Peace Love Mahjong Acrylic Burl"
+   ],
+   "why": "soft green and lilac-blue: spring green and lilac",
+   "fym": "alb:coquette:Hydrangea Bliss",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 31,
+   "group": "picks",
+   "mat": "Danay",
+   "brand": "Bird & Bamboo",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "year-of-the-goat-mahjong-tiles-bird-and-bamboo-danay-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/year-of-the-goat/mats/bird-and-bamboo-danay.jpg",
+   "racks": [
+    "My Fair Mahjong Macaron Purple",
+    "Miss Mahjong Cornflower Blue Scalloped"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Macaron Pink",
+    "Peace Love Mahjong Light Pink"
+   ],
+   "why": "plain lilac: the lilac faces",
+   "fym": "birdandbamboo.com/the-danay-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 32,
+   "group": "picks",
+   "mat": "Fleur",
+   "brand": "LoveShackFancy",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": false,
+   "file": "year-of-the-goat-mahjong-tiles-loveshackfancy-fleur-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/year-of-the-goat/mats/loveshackfancy-fleur.jpg",
+   "racks": [
+    "My Fair Mahjong Macaron Purple",
+    "Miss Mahjong Cornflower Blue Scalloped"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Macaron Pink",
+    "Peace Love Mahjong Pink"
+   ],
+   "why": "blush with pink roses: the pink faces",
+   "fym": "www.loveshackfancy.com/pink-floral-designer-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 33,
+   "group": "picks",
+   "mat": "Summer Bloom",
+   "brand": "Mahj & Moon",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": false,
+   "file": "year-of-the-goat-mahjong-tiles-mahj-and-moon-summer-bloom-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/year-of-the-goat/mats/mahj-and-moon-summer-bloom.jpg",
+   "racks": [
+    "My Fair Mahjong Macaron Purple",
+    "Miss Mahjong Cornflower Blue Scalloped"
+   ],
+   "mat_racks": [
+    "Peace Love Mahjong Pink",
+    "My Fair Mahjong Magenta"
+   ],
+   "why": "lilac with pink, blue and green blooms: the full face palette",
+   "fym": "mahjandmoon.com/summer-bloom-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 34,
+   "group": "picks",
+   "mat": "Petal Party",
+   "brand": "Soirée All Day",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "year-of-the-goat-mahjong-tiles-soir-e-all-day-petal-party-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/year-of-the-goat/mats/soir-e-all-day-petal-party.jpg",
+   "racks": [
+    "My Fair Mahjong Macaron Purple",
+    "Miss Mahjong Cornflower Blue Scalloped"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Magenta",
+    "My Fair Mahjong Macaron Pink"
+   ],
+   "why": "lilac centre with pink floral border: lilac + pink",
+   "fym": "soireeallday.co/petal-party-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 35,
+   "group": "picks",
+   "mat": "Pressed Flowers",
+   "brand": "Miss Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "year-of-the-goat-mahjong-tiles-miss-mahjong-pressed-flowers-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/year-of-the-goat/mats/miss-mahjong-pressed-flowers.jpg",
+   "racks": [
+    "My Fair Mahjong Macaron Purple",
+    "Miss Mahjong Cornflower Blue Scalloped"
+   ],
+   "mat_racks": [
+    "Mahjong Register Peacock Teal",
+    "My Fair Mahjong Macaron Blue"
+   ],
+   "why": "periwinkle floral: the blue and lilac faces",
+   "fym": "missmahjong.com/pressed-flowers-mahjong-playing-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 36,
+   "group": "picks",
+   "mat": "Tilly Neoprene",
+   "brand": "Britt Mills",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "year-of-the-goat-mahjong-tiles-britt-mills-tilly-neoprene-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/year-of-the-goat/mats/britt-mills-tilly-neoprene.jpg",
+   "racks": [
+    "My Fair Mahjong Macaron Purple",
+    "Miss Mahjong Cornflower Blue Scalloped"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Magenta",
+    "Mahjong Register Admiral Navy"
+   ],
+   "why": "lilac with a flower-crowned bust and gold: lilac, pink and gold for the oak",
+   "fym": "brittmillsdesign.com/tilly-neoprene-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 37,
+   "group": "picks",
+   "mat": "Livy",
+   "brand": "Betty June & Jeannette",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": false,
+   "file": "year-of-the-goat-mahjong-tiles-betty-june-and-jeannette-livy-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/year-of-the-goat/mats/betty-june-and-jeannette-livy.jpg",
+   "racks": [
+    "My Fair Mahjong Macaron Purple",
+    "Miss Mahjong Cornflower Blue Scalloped"
+   ],
+   "mat_racks": [
+    "Peace Love Mahjong White",
+    "Miss Mahjong Peach Sorbet Scalloped"
+   ],
+   "why": "your put-in (round 1)",
+   "fym": "www.etsy.com/listing/4544550775/the-livy-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 38,
+   "group": "picks",
+   "mat": "Viola",
+   "brand": "Britt Mills",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "year-of-the-goat-mahjong-tiles-britt-mills-viola-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/year-of-the-goat/mats/britt-mills-viola.jpg",
+   "racks": [
+    "My Fair Mahjong Macaron Purple",
+    "Miss Mahjong Cornflower Blue Scalloped"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Teal",
+    "Miss Mahjong Peach Sorbet Scalloped"
+   ],
+   "why": "your put-in (round 1)",
+   "fym": "brittmillsdesign.com/viola-neoprene-mahjong-mat-arriving-late-october",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 39,
+   "group": "picks",
+   "mat": "Garden Party – Mulberry",
+   "brand": "My Fair Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "year-of-the-goat-mahjong-tiles-my-fair-mahjong-garden-party-mulberry-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/year-of-the-goat/mats/my-fair-mahjong-garden-party-mulberry.jpg",
+   "racks": [
+    "My Fair Mahjong Macaron Purple",
+    "Miss Mahjong Cornflower Blue Scalloped"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Magenta",
+    "Peace Love Mahjong Pink"
+   ],
+   "why": "your put-in (round 1)",
+   "fym": "myfairmahjong.com/mat-garden-party-mulberry",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 40,
+   "group": "picks",
+   "mat": "Deco Dragon (Mulberry)",
+   "brand": "Bam Bird Boutique",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "year-of-the-goat-mahjong-tiles-bam-bird-boutique-deco-dragon-mulberry-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/year-of-the-goat/mats/bam-bird-boutique-deco-dragon-mulberry.jpg",
+   "racks": [
+    "My Fair Mahjong Macaron Purple",
+    "Miss Mahjong Cornflower Blue Scalloped"
+   ],
+   "mat_racks": [
+    "Peace Love Mahjong Navy",
+    "My Fair Mahjong Magenta"
+   ],
+   "why": "your put-in (round 1)",
+   "fym": "www.bambirdboutique.com/deco-neoprene-mahjong-mat-copy-2?v=67663098347829",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 41,
+   "group": "picks",
+   "mat": "Martha & Mae Vintage Quilt",
+   "brand": "Middle & Main Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "year-of-the-goat-mahjong-tiles-middle-and-main-mahjong-martha-and-mae-vintage-quilt-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/year-of-the-goat/mats/middle-and-main-mahjong-martha-and-mae-vintage-quilt.jpg",
+   "racks": [
+    "My Fair Mahjong Macaron Purple",
+    "Miss Mahjong Cornflower Blue Scalloped"
+   ],
+   "mat_racks": [
+    "Peace Love Mahjong White",
+    "Peace Love Mahjong Light Pink"
+   ],
+   "why": "your put-in (round 1)",
+   "fym": "www.middleandmainmahjong.com/martha-mae-vintage-quilt-pattern-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 42,
+   "group": "picks",
+   "mat": "Lavender",
+   "brand": "Hutch & Nook",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": false,
+   "file": "year-of-the-goat-mahjong-tiles-hutch-and-nook-lavender-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/year-of-the-goat/mats/hutch-and-nook-lavender.jpg",
+   "racks": [
+    "My Fair Mahjong Macaron Purple",
+    "Miss Mahjong Cornflower Blue Scalloped"
+   ],
+   "mat_racks": [
+    "Peace Love Mahjong White",
+    "My Fair Mahjong Magenta"
+   ],
+   "why": "your add (round 1)",
+   "fym": "hutchandnook.com/mahjong-mat-lavender",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 43,
+   "group": "picks",
+   "mat": "Lavender Garden Party",
+   "brand": "Miss Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "year-of-the-goat-mahjong-tiles-miss-mahjong-lavender-garden-party-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/year-of-the-goat/mats/miss-mahjong-lavender-garden-party.jpg",
+   "racks": [
+    "My Fair Mahjong Macaron Purple",
+    "Miss Mahjong Cornflower Blue Scalloped"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Teal",
+    "Peace Love Mahjong Oak"
+   ],
+   "why": "your add (round 1)",
+   "fym": "missmahjong.com/lavender-garden-party-mahjong-playing-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 44,
+   "group": "picks",
+   "mat": "Sparrow's Nest",
+   "brand": "Amanda Toppe",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "year-of-the-goat-mahjong-tiles-amanda-toppe-sparrows-nest-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/year-of-the-goat/mats/amanda-toppe-sparrows-nest.jpg",
+   "racks": [
+    "My Fair Mahjong Macaron Purple",
+    "Miss Mahjong Cornflower Blue Scalloped"
+   ],
+   "mat_racks": [
+    "Peace Love Mahjong White",
+    "Peace Love Mahjong Light Pink"
+   ],
+   "why": "your add (round 1)",
+   "fym": "alb:coquette:Sparrow's Nest",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 45,
+   "group": "picks",
+   "mat": "Daphne Neoprene",
+   "brand": "Britt Mills",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "year-of-the-goat-mahjong-tiles-britt-mills-daphne-neoprene-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/year-of-the-goat/mats/britt-mills-daphne-neoprene.jpg",
+   "racks": [
+    "My Fair Mahjong Macaron Purple",
+    "Miss Mahjong Cornflower Blue Scalloped"
+   ],
+   "mat_racks": [
+    "Miss Mahjong Peach Sorbet Scalloped",
+    "My Fair Mahjong Magenta"
+   ],
+   "why": "your add (round 1)",
+   "fym": "brittmillsdesign.com/daphne-neoprene-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 46,
+   "group": "picks",
+   "mat": "Haven",
+   "brand": "Britt Mills",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "year-of-the-goat-mahjong-tiles-britt-mills-haven-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/year-of-the-goat/mats/britt-mills-haven.jpg",
+   "racks": [
+    "My Fair Mahjong Macaron Purple",
+    "Miss Mahjong Cornflower Blue Scalloped"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Magenta",
+    "Mahjong Register Admiral Navy"
+   ],
+   "why": "your add (round 1)",
+   "fym": "brittmillsdesign.com/haven-neoprene-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 47,
+   "group": "picks",
+   "mat": "Mabel Neoprene",
+   "brand": "Britt Mills",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "year-of-the-goat-mahjong-tiles-britt-mills-mabel-neoprene-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/year-of-the-goat/mats/britt-mills-mabel-neoprene.jpg",
+   "racks": [
+    "My Fair Mahjong Macaron Purple",
+    "Miss Mahjong Cornflower Blue Scalloped"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Magenta",
+    "Mahjong Register Cane Cabana"
+   ],
+   "why": "your add (round 1)",
+   "fym": "brittmillsdesign.com/mabel-neoprene-mahjong-mat-1",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 48,
+   "group": "picks",
+   "mat": "Lila",
+   "brand": "Amanda Toppe",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "year-of-the-goat-mahjong-tiles-amanda-toppe-lila-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/year-of-the-goat/mats/amanda-toppe-lila.jpg",
+   "racks": [
+    "My Fair Mahjong Macaron Purple",
+    "Miss Mahjong Cornflower Blue Scalloped"
+   ],
+   "mat_racks": [
+    "Peace Love Mahjong White",
+    "Peace Love Mahjong Light Pink"
+   ],
+   "why": "your add (round 1)",
+   "fym": "amandatoppeart.com/lila-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 49,
+   "group": "omm",
+   "mat": "Flor de Oro",
+   "brand": "Oh My Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "year-of-the-goat-mahjong-tiles-oh-my-mahjong-flor-de-oro-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/year-of-the-goat/mats/oh-my-mahjong-flor-de-oro.jpg",
+   "racks": [
+    "My Fair Mahjong Macaron Purple",
+    "Miss Mahjong Cornflower Blue Scalloped"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Macaron Green",
+    "Peace Love Mahjong White"
+   ],
+   "why": "your add (round 1)",
+   "fym": "www.ohmymahjong.com/flor-de-oro-mat-in-tube",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 50,
+   "group": "omm",
+   "mat": "Jade",
+   "brand": "Oh My Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "year-of-the-goat-mahjong-tiles-oh-my-mahjong-jade-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/year-of-the-goat/mats/oh-my-mahjong-jade.jpg",
+   "racks": [
+    "My Fair Mahjong Macaron Purple",
+    "Miss Mahjong Cornflower Blue Scalloped"
+   ],
+   "mat_racks": [
+    "Mahjong Register Peacock Teal",
+    "My Fair Mahjong Teal"
+   ],
+   "why": "your add (round 1)",
+   "fym": "www.ohmymahjong.com/jade-mat-in-tube",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 51,
+   "group": "picks",
+   "mat": "Gigi",
+   "brand": "Betty June & Jeannette",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": false,
+   "file": "year-of-the-goat-mahjong-tiles-betty-june-and-jeannette-gigi-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/year-of-the-goat/mats/betty-june-and-jeannette-gigi-canvas-art-repaired.jpg",
+   "racks": [
+    "My Fair Mahjong Macaron Purple",
+    "Miss Mahjong Cornflower Blue Scalloped"
+   ],
+   "mat_racks": [
+    "Miss Mahjong Peach Sorbet Scalloped",
+    "Peace Love Mahjong White"
+   ],
+   "why": "your add (round 1)",
+   "fym": "www.etsy.com/listing/4571558388/the-gigi-katelyn-bruhn-and-bjj-collab",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 52,
+   "group": "picks",
+   "mat": "Lattice",
+   "brand": "Miss Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "year-of-the-goat-mahjong-tiles-miss-mahjong-lattice-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/year-of-the-goat/mats/miss-mahjong-lattice.jpg",
+   "racks": [
+    "My Fair Mahjong Macaron Purple",
+    "Miss Mahjong Cornflower Blue Scalloped"
+   ],
+   "mat_racks": [
+    "Mahjong Register Peacock Teal",
+    "Peace Love Mahjong White"
+   ],
+   "why": "your add (round 1)",
+   "fym": "missmahjong.com/lattice-mahjong-playing-mat-pre-order",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 53,
+   "group": "picks",
+   "mat": "Blue Willow",
+   "brand": "Amanda Toppe",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "year-of-the-goat-mahjong-tiles-amanda-toppe-blue-willow-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/year-of-the-goat/mats/amanda-toppe-blue-willow.jpg",
+   "racks": [
+    "My Fair Mahjong Macaron Purple",
+    "Miss Mahjong Cornflower Blue Scalloped"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Macaron Green",
+    "Peace Love Mahjong Oak"
+   ],
+   "why": "your add (round 1)",
+   "fym": "alb:coquette:Blue Willow",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 54,
+   "group": "picks",
+   "mat": "Limoncea",
+   "brand": "Virora Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "year-of-the-goat-mahjong-tiles-virora-mahjong-limoncea-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/year-of-the-goat/mats/virora-mahjong-limoncea.jpg",
+   "racks": [
+    "My Fair Mahjong Macaron Purple",
+    "Miss Mahjong Cornflower Blue Scalloped"
+   ],
+   "mat_racks": [
+    "Peace Love Mahjong Chartreuse",
+    "Mahjong Register Peacock Teal"
+   ],
+   "why": "your add (round 1)",
+   "fym": "www.viroramahjong.com/limoncea",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 55,
+   "group": "picks",
+   "mat": "Coralia",
+   "brand": "Virora Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "year-of-the-goat-mahjong-tiles-virora-mahjong-coralia-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/year-of-the-goat/mats/virora-mahjong-coralia.jpg",
+   "racks": [
+    "My Fair Mahjong Macaron Purple",
+    "Miss Mahjong Cornflower Blue Scalloped"
+   ],
+   "mat_racks": [
+    "Miss Mahjong Peach Sorbet Scalloped",
+    "Peace Love Mahjong Light Pink"
+   ],
+   "why": "your add (round 1)",
+   "fym": "www.viroramahjong.com/coralia",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 56,
+   "group": "picks",
+   "mat": "Bandana – Blue/Pink accents",
+   "brand": "Bam Bird Boutique",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "year-of-the-goat-mahjong-tiles-bam-bird-boutique-bandana-blue-pink-accents-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/year-of-the-goat/mats/bam-bird-boutique-bandana-blue-pink-accents.jpg",
+   "racks": [
+    "My Fair Mahjong Macaron Purple",
+    "Miss Mahjong Cornflower Blue Scalloped"
+   ],
+   "mat_racks": [
+    "Mahjong Register Peacock Teal",
+    "My Fair Mahjong Macaron Blue"
+   ],
+   "why": "your add (round 1)",
+   "fym": "www.bambirdboutique.com/bandana-neoprene-mahjong-mat?v=53345465205045",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 57,
+   "group": "picks",
+   "mat": "East Meets West – Purple",
+   "brand": "Bam Bird Boutique",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "year-of-the-goat-mahjong-tiles-bam-bird-boutique-east-meets-west-purple-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/year-of-the-goat/mats/bam-bird-boutique-east-meets-west-purple.jpg",
+   "racks": [
+    "My Fair Mahjong Macaron Purple",
+    "Miss Mahjong Cornflower Blue Scalloped"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Magenta",
+    "Peace Love Mahjong Pink"
+   ],
+   "why": "your add (round 1)",
+   "fym": "www.bambirdboutique.com/east-meets-west-neoprene-mat?v=49857170702645",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 58,
+   "group": "picks",
+   "mat": "Limelight",
+   "brand": "Amanda Toppe",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "year-of-the-goat-mahjong-tiles-amanda-toppe-limelight-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/year-of-the-goat/mats/amanda-toppe-limelight.jpg",
+   "racks": [
+    "My Fair Mahjong Macaron Purple",
+    "Miss Mahjong Cornflower Blue Scalloped"
+   ],
+   "mat_racks": [
+    "Peace Love Mahjong Oak",
+    "Mahjong Register Peacock Teal"
+   ],
+   "why": "your add (round 1)",
+   "fym": "alb:coquette:Limelight",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 59,
+   "group": "omm",
+   "mat": "Capri",
+   "brand": "Oh My Mahjong",
+   "retired_mat": true,
+   "holiday": false,
+   "partner": false,
+   "file": "year-of-the-goat-mahjong-tiles-oh-my-mahjong-capri-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/year-of-the-goat/mats/oh-my-mahjong-capri.jpg",
+   "racks": [
+    "My Fair Mahjong Macaron Purple",
+    "Miss Mahjong Cornflower Blue Scalloped"
+   ],
+   "mat_racks": [
+    "Peace Love Mahjong Chartreuse",
+    "Peace Love Mahjong Oak"
+   ],
+   "why": "your add (round 1)",
+   "fym": "alb:coquette:Capri",
+   "lowres": false,
+   "caption_note": "Retired",
+   "rack_notes": []
+  },
+  {
+   "order": 60,
+   "group": "omm",
+   "mat": "Citrus Songbird",
+   "brand": "Oh My Mahjong",
+   "retired_mat": true,
+   "holiday": false,
+   "partner": false,
+   "file": "year-of-the-goat-mahjong-tiles-oh-my-mahjong-citrus-songbird-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/year-of-the-goat/mats/oh-my-mahjong-citrus-songbird.jpg",
+   "racks": [
+    "My Fair Mahjong Macaron Purple",
+    "Miss Mahjong Cornflower Blue Scalloped"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Macaron Green",
+    "Peace Love Mahjong Oak"
+   ],
+   "why": "your add (round 1)",
+   "fym": "alb:amara:Citrus Songbird",
+   "lowres": false,
+   "caption_note": "Retired",
+   "rack_notes": []
+  },
+  {
+   "order": 61,
+   "group": "omm",
+   "mat": "Alys",
+   "brand": "Oh My Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "year-of-the-goat-mahjong-tiles-oh-my-mahjong-alys-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/year-of-the-goat/mats/oh-my-mahjong-alys.jpg",
+   "racks": [
+    "My Fair Mahjong Macaron Purple",
+    "Miss Mahjong Cornflower Blue Scalloped"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Macaron Green",
+    "My Fair Mahjong Macaron Blue"
+   ],
+   "why": "your add (round 1)",
+   "fym": "www.ohmymahjong.com/lily-mat-in-tube-copy",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 62,
+   "group": "picks",
+   "mat": "Pink Floral Chinoiserie",
+   "brand": "Mahj Squad",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "year-of-the-goat-mahjong-tiles-mahj-squad-pink-floral-chinoiserie-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/year-of-the-goat/mats/mahj-squad-pink-floral-chinoiserie.jpg",
+   "racks": [
+    "My Fair Mahjong Macaron Purple",
+    "Miss Mahjong Cornflower Blue Scalloped"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Magenta",
+    "Miss Mahjong Peach Sorbet Scalloped"
+   ],
+   "why": "your add (round 1); hidden in FYM right now",
+   "fym": "mahjsquadshop.com/pink-chinoiserie-mahjong-mat-pink-floral-neoprene-mahjongg-mat-pink-chintz-mahj-mat-colorful-floral-mahj-ongg-mat-spring-1",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 63,
+   "group": "holiday",
+   "mat": "Sugarplum",
+   "brand": "Oh My Mahjong",
+   "retired_mat": false,
+   "holiday": true,
+   "partner": true,
+   "file": "year-of-the-goat-mahjong-tiles-oh-my-mahjong-sugarplum-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/year-of-the-goat/mats/oh-my-mahjong-sugarplum.jpg",
+   "racks": [
+    "My Fair Mahjong Macaron Purple",
+    "Miss Mahjong Cornflower Blue Scalloped"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Macaron Green",
+    "Mahjong Register Peacock Teal"
+   ],
+   "why": "lilac and pink sugarplum holiday: lilac + pink faces",
+   "fym": "www.ohmymahjong.com/sugarplum-mat",
+   "lowres": false,
+   "caption_note": "Holiday match",
+   "rack_notes": []
+  },
+  {
+   "order": 64,
+   "group": "holiday",
+   "mat": "Clara's Dream Christmas",
+   "brand": "Mahj Squad",
+   "retired_mat": false,
+   "holiday": true,
+   "partner": true,
+   "file": "year-of-the-goat-mahjong-tiles-mahj-squad-claras-dream-christmas-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/year-of-the-goat/mats/mahj-squad-claras-dream-christmas.jpg",
+   "racks": [
+    "My Fair Mahjong Macaron Purple",
+    "Miss Mahjong Cornflower Blue Scalloped"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Macaron Green",
+    "Peace Love Mahjong Chartreuse"
+   ],
+   "why": "pink and lilac Nutcracker holiday: pinks + lilac",
+   "fym": "mahjsquadshop.com/claras-dream",
+   "lowres": false,
+   "caption_note": "Holiday match",
+   "rack_notes": []
+  },
+  {
+   "order": 65,
+   "group": "holiday",
+   "mat": "Candy Cane Pink Wonderland",
+   "brand": "Mahj Squad",
+   "retired_mat": false,
+   "holiday": true,
+   "partner": true,
+   "file": "year-of-the-goat-mahjong-tiles-mahj-squad-candy-cane-pink-wonderland-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/year-of-the-goat/mats/mahj-squad-candy-cane-pink-wonderland.jpg",
+   "racks": [
+    "My Fair Mahjong Macaron Purple",
+    "Miss Mahjong Cornflower Blue Scalloped"
+   ],
+   "mat_racks": [
+    "Miss Mahjong Peach Sorbet Scalloped",
+    "My Fair Mahjong Macaron Green"
+   ],
+   "why": "soft pink holiday with spring green",
+   "fym": "mahjsquadshop.com/candy-cane-pink-wonderland-mahjong-mat",
+   "lowres": false,
+   "caption_note": "Holiday match",
+   "rack_notes": []
+  },
+  {
+   "order": 66,
+   "group": "holiday",
+   "mat": "Merriment",
+   "brand": "Oh My Mahjong",
+   "retired_mat": false,
+   "holiday": true,
+   "partner": true,
+   "file": "year-of-the-goat-mahjong-tiles-oh-my-mahjong-merriment-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/year-of-the-goat/mats/oh-my-mahjong-merriment.jpg",
+   "racks": [
+    "My Fair Mahjong Macaron Purple",
+    "Miss Mahjong Cornflower Blue Scalloped"
+   ],
+   "mat_racks": [
+    "Miss Mahjong Peach Sorbet Scalloped",
+    "My Fair Mahjong Macaron Green"
+   ],
+   "why": "your add (round 1)",
+   "fym": "www.ohmymahjong.com/merriment-mat-in-tube",
+   "lowres": false,
+   "caption_note": "Holiday match",
+   "rack_notes": []
+  },
+  {
+   "order": 67,
+   "group": "holiday",
+   "mat": "Nutcracker",
+   "brand": "Britt Mills",
+   "retired_mat": false,
+   "holiday": true,
+   "partner": true,
+   "file": "year-of-the-goat-mahjong-tiles-britt-mills-nutcracker-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/year-of-the-goat/mats/britt-mills-nutcracker.jpg",
+   "racks": [
+    "My Fair Mahjong Macaron Purple",
+    "Miss Mahjong Cornflower Blue Scalloped"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Macaron Green",
+    "Miss Mahjong Peach Sorbet Scalloped"
+   ],
+   "why": "your add (round 1)",
+   "fym": "brittmillsdesign.com/nutcracker-neoprene-mahjong-mat-arriving-late-october",
+   "lowres": false,
+   "caption_note": "Holiday match",
+   "rack_notes": []
+  }
+ ],
+ "title_color": "#887295",
+ "tile": "assets/tiles/album/year-of-the-goat.jpg",
+ "racks_note": "tile racks = OMM Pink Quartz + OMM Burl (draft; Goat tiles are larger: racks optional, OMM 18.5in racks hold 14); mat racks = partner racks first, else nearest Bird & Bamboo"
+}

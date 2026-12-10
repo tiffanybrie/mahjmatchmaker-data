@@ -3,7 +3,7 @@
  "set": "year-of-the-goat",
  "name": "Year of the Goat",
  "brand": "Oh My Mahjong",
- "status": "REVIEW PAGE SENT Wed Dec 9 11:12pm ET (47 cards + 37 Left out): https://claude.ai/artifact/VgpzmV33BfyPFPxaNYsvdF",
+ "status": "ROUND 2 REVIEW SENT Dec 10 2:50am ET (67 cards) https://claude.ai/artifact/VgpzmV33BfyPFPxaNYsvdF; waiting on her Done",
  "pair_mat": "Year of the Goat (Oh My Mahjong mat, part of the collection; ships first)",
  "tile_photo": {
   "file": "assets/tiles/album/year-of-the-goat.jpg",
@@ -1893,5 +1893,69 @@
   "artifact": "e84f77d4-6341-4448-80f0-0bcdd047014a",
   "url": "https://claude.ai/artifact/VgpzmV33BfyPFPxaNYsvdF",
   "sent": "2026-12-09T23:12:00-05:00"
- }
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "applied_at": "2026-12-10T02:55:00-05:00",
+   "applied_by": "Main by hand (commit 818228e6) + subagent finish",
+   "changes": [
+    "8 cards you X'd are gone (Let's Be Besties x5, Bird & Bamboo The Pastel Deco, Mahj Squad Bejeweled Dream, Splash of Color Peony and Parasol)",
+    "5 you put back in from Left out: Martha & Mae Vintage Quilt, Livy, Viola, Deco Dragon (Mulberry), Garden Party (Mulberry)",
+    "23 added: your 22 'Missed one?' adds + Mahj Squad Pink Floral Chinoiserie",
+    "Cards are in your order, holiday matches last",
+    "Tile racks are your pick: My Fair Mahjong Macaron Purple + Miss Mahjong Cornflower Blue Scalloped",
+    "Every mat card's two mat racks are 20-inch racks (Peace Love Mahjong, My Fair Mahjong, Mahjong Register, Miss Mahjong scalloped)",
+    "Colour card green fixed: Spring Green is now #879b65, measured from the green dragon",
+    "Year of the Goat mat white border trimmed; white edges trimmed on Allie, Livy, Martha & Mae, Flor de Oro; 'Mat only' caption cropped off Coralia; The Kerry uses the brand's true-colour photo",
+    "Cover is the backs + faces split",
+    "Your 7 faces, with general names (Flowers, Flower coin dots, 1 Bird/Peacock Bam, Winds: peacock feather)",
+    "The big colour-wheel card is retired: only the colour card shows"
+   ],
+   "anything": "The cover card should be none of the choices you gave me. It should be a split of the backs and faces I think. / The chosen tiles are the general tile, not specific numbers ... Flowers are flowers ... / The color wheel card no longer needs to be produced ... can be retired. / The green you pulled in the color card is not the dominant green in the faces of these tiles. / This is a special collection and the album page should mention the things that are special about it - including the way it comes in its collectors lacquered chest and we should show the photos of the set. / Year of the Goat mat has white space around it / Mahj Squad Pink Floral Chinoiserie should be in but doesn't show up in search / For racks let's try My Fair Mahjong Macaron Purple and Miss Mahjong Cornflower blue as the racks that match the tiles",
+   "done": true,
+   "answers": {
+    "set": "year-of-the-goat",
+    "round": 1,
+    "done": true,
+    "updated": "2026-12-10T07:20:54.481Z",
+    "cover": 0,
+    "faces": [
+     "joker-goat",
+     "bam-1-peacock",
+     "flower-pink-peony",
+     "dragon-green",
+     "dragon-red",
+     "dot-9",
+     "wind-w"
+    ],
+    "v": {
+     "bird-and-bamboo-the-pastel-deco": "remove",
+     "lets-be-besties-dusty-rose-peonies": "remove",
+     "lets-be-besties-flutter-for-a-cause": "remove",
+     "lets-be-besties-peacock-flair": "remove",
+     "lets-be-besties-watercolor-pink-blooms": "remove",
+     "lets-be-besties-year-of-the-horse-wanda-viola": "remove",
+     "mahj-squad-bejeweled-dream": "remove",
+     "splash-of-color-peony-and-parasol": "remove"
+    },
+    "putin": [
+     "lo-middle-and-main-mahjong-martha-and-mae-vintage-quilt",
+     "lo-betty-june-and-jeannette-livy",
+     "lo-britt-mills-viola",
+     "lo-bam-bird-boutique-deco-dragon-mulberry",
+     "lo-my-fair-mahjong-garden-party-mulberry"
+    ],
+    "adds_count": 22,
+    "ordering_off": false,
+    "_full_copy": "review db key review/year-of-the-goat v234 on artifact e84f77d4 (read Dec 10 2:50am ET)"
+   }
+  }
+ ],
+ "owed": [
+  "Load the Goat mat + set into Find Your Mat-ch with the 3 images in assets/tiles/goat-dec09/ (needs per-set circle image support in FYM)",
+  "Album page: cover the lavender lacquered collector's chest and what is special about the collection; show the set photos",
+  "Album page rack disclaimer: 'Racks are not required. If you choose to use Oh My Mahjong's 18.5-inch racks, your walls will extend past the racks, but you can fit 14 of these tiles onto an 18.5-inch rack.'",
+  "Mahj Squad Pink Floral Chinoiserie is HIDDEN in Find Your Mat-ch (snapshot hid:true), which is why it did not show in the review-page search; it is on the round-2 cards. Unhide it in FYM at the next FYM publish (Main / FYM gate)."
+ ]
 }

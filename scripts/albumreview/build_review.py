@@ -132,7 +132,8 @@ for f in disc.get('new_finds', []):
 # ---- tiles, covers, colour card, wheel, faces
 put('t/tile.jpg', src=TP['file'], maxs=1400)
 put('t/cc.jpg', src=rec['colorcard_img'], maxs=1400)
-put('t/wheel.jpg', src=rec['wheel_img'], maxs=1200)
+# Dec 10 2026 (Tiffany, Goat round 1): the large colour-WHEEL card is RETIRED; the review page shows the colour card only.
+# (the dating-profile carousel carries its own colour-wheel graphic later). wheel_img is no longer required or published.
 covers = []
 for n, o in enumerate(rec['covers']['options']):
     put(f't/cover-{n}.jpg', src=o['img'], maxs=1080)
