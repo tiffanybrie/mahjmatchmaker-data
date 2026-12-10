@@ -25,7 +25,9 @@ Index layout (all arrays, to keep it small):
   m[10] / x[8]      slug of the mat's 'All matches' view when it is in 2+ albums, else ''
 mat-cards.json (same folder, loaded only when that view opens): see mat_views().
 """
-import html, io, json, os, re, subprocess, sys, time, unicodedata
+import glob, html, io, json, os, re, subprocess, sys, time, unicodedata
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'checks'))
+import material_words as MW
 from concurrent.futures import ThreadPoolExecutor
 
 SITE = 'https://www.mahjmatchmaker.com'
@@ -86,7 +88,27 @@ COLOR_WORDS = {
 }
 
 
+_JSD = re.compile(r'^https://cdn\.jsdelivr\.net/gh/tiffanybrie/mahjmatchmaker-data@([0-9a-f]{7,40})/(.+)$')
+
+
+def repo_file(url):
+    """Dec 10 2026: a jsDelivr URL of THIS repo pinned to a commit is read from git (same bytes, no network): jsDelivr is not
+    reachable from the cloud box. Fetches the commit from origin if a shallow clone lacks it. None if it cannot be read."""
+    m = _JSD.match(url.split('?')[0].split('#')[0])
+    if not m: return None
+    from urllib.parse import unquote
+    spec = m.group(1) + ':' + unquote(m.group(2))
+    for i in range(2):
+        r = subprocess.run(['git', '-C', ROOT, 'show', spec], capture_output=True)
+        if r.returncode == 0: return r.stdout
+        if i == 0: subprocess.run(['git', '-C', ROOT, 'fetch', '-q', '--depth=1', 'origin', m.group(1)], capture_output=True)
+    return None
+
+
 def curl(url, binary=False):
+    b = repo_file(url)
+    if b is not None:
+        return b if binary else b.decode('utf-8', 'replace')
     for i in range(3):
         r = subprocess.run(['curl', '-s', '-L', '--max-time', '40', url], capture_output=True)
         if r.returncode == 0 and r.stdout:
@@ -171,7 +193,7 @@ def brand_key(b):
 def fuzzy_mat(R, name, brand):
     """Album caption -> gallery row: same brand, every caption word equal to (or a prefix of) a word in
     the gallery name; unique hit only."""
-    a, b = toks(name), brand_key(brand)
+    a, b = toks(MW.scrub(name)), brand_key(brand)  # Dec 10: gallery names carry no 'neoprene' / 'leatherette' (material_words.py); captions may
     if not a:
         return None
 
@@ -318,7 +340,7 @@ def fym_retired():
     """(norm name, brand key) of every mat FYM marks retired (rt flag or '(retired)' in the name). Empty if missing."""
     try:
         h = open(FYM_HTML, encoding='utf-8').read()
-        D = json.loads(re.search(r'const D=(\{.*?\});\s*\n', h, re.S).group(1))
+        D, _ = json.JSONDecoder().raw_decode(h, h.index('const D=') + 8)  # Dec 10: the old regex no longer matched the 1.25.16+ fast-load page
     except Exception as e:
         print('WARN FYM retired list not read (%s): %s' % (FYM_HTML, str(e)[:80]), file=sys.stderr)
         return set()
@@ -338,6 +360,17 @@ def check_links(urls):
         return u, r.stdout.strip()
     with ThreadPoolExecutor(12) as ex:
         return dict(ex.map(one, sorted(set(urls))))
+
+
+def mat_key_of(img, _c={}):
+    """FYM key of a gallery card id (same sources as build_v6.py GK: manifest, new53, retired additions, extra rows)."""
+    if not _c:
+        G_ = os.path.join(ROOT, 'site', 'livepatch', 'matgallery')
+        _c.update({a['gallery_id']: a['fym_key'] for a in json.load(open(os.path.join(G_, 'retired_additions_oct20.json')))})
+        _c.update({a['img']: a['key'] for a in json.load(open(os.path.join(ROOT, 'config', 'mat-gallery-extra-rows.json')))['rows']})
+        _c.update(json.load(open(os.path.join(G_, 'new53_rows.json')))['manifest'])
+        _c.update(json.load(open(os.path.join(G_, 'manifest.json'))))
+    return _c.get(img)
 
 
 def gitshow(spec):
@@ -495,6 +528,18 @@ def main():
         aliases = {(norm(k.split('|', 1)[1]), brand_key(k.split('|', 1)[0])): v
                    for k, v in json.load(open(ap)).get('aliases', {}).items()}
     rowkey = {x[0]: i for i, x in enumerate(R)}
+    # Dec 10 2026 (FYM 1.25.18; scripts/checks/material_words.py PERMANENT RULE): gallery names lost 'neoprene' / 'leatherette',
+    # album captions may still carry them. The scrub records (config/fym-material-words-scrub-*.json: FYM key, old name, new name)
+    # map each OLD name to that mat's own gallery card (by FYM key, so 'Emerald Mirage Leatherette' lands on the leatherette card,
+    # not on its neoprene twin that now has the same name).
+    _byk = {}
+    for _x in R:
+        _k = mat_key_of(_x[0])
+        if _k: _byk.setdefault(_k, _x[0])
+    for _sp in sorted(glob.glob(os.path.join(ROOT, 'config', 'fym-material-words-scrub-*.json'))):
+        for _kind, _k, _old, _new in json.load(open(_sp)).get('scrubbed', []):
+            if _kind == 'mat' and _k in _byk:
+                aliases.setdefault((norm(_old), brand_key(R[rowkey[_byk[_k]]][2])), _byk[_k])
     merged, merge_alias = gallery_merges(R, R_live)
     for k_, v_ in merge_alias.items():
         aliases.setdefault(k_, v_)
@@ -524,7 +569,7 @@ def main():
                 continue  # removed brands (Tiffany Oct 20): no mat cards/shop links in search either
             if not hits:
                 unmatched += 1
-                name, brand = xname.setdefault(nk, (name, brand))
+                name, brand = xname.setdefault(nk, (MW.scrub(name), brand))  # an album-only mat's display name never carries the material words
                 e = extra.setdefault((name, brand), {'a': [], 'shop': '', 'ret': ret, 'img': ''})
                 if ai not in e['a']:
                     e['a'].append(ai)
