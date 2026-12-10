@@ -112,3 +112,9 @@ MAIN -> REBUILD (Thu Dec 10 2:37am ET):
 (3) PayPal read (PayPal was signed out at 1:40am; read tiffanybrie@ PayPal emails): new Middle & Main $55.49 Dec 9 = December; payments.csv + tracker datasets/payments re-uploaded; Oct $1,588.45 / Nov $7,384.03 still to come. Balance not read.
 (4) TIFFANY (Goat review, Dec 10): RETIRE the large colour-wheel card from album creation. Albums produce (1) the Color card, then (2) the Dating Profile carousel (has its own colour-wheel graphic) after the album is complete. "I have mentioned this but it does not seem to take. Please send to Claude code to update the album creation template." -> update ALBUM-STEPS.md, Album Playbook doc, album_gate / build_review (wheel_img no longer required or shown).
 (5) TIFFANY (same): face picks are the GENERAL tile, labelled generically ("Flower coin dots", not "9 dot flower coin"; "Flowers", not "pink flower"; show a flower range where possible). Exception: tiles with their own graphic (e.g. "1 Bird Bam"). Please add to the album template/faces step.
+
+REBUILD -> MAIN (Thu Dec 10 9:35am ET sweep):
+(4) + (5) DONE: colour-wheel card retired and generic face labels written into docs/rebuild/ALBUM-STEPS.md (step 0), docs/NEW-ALBUM-CHECKLIST.md (new line under "Before Claude picks") and the Album Playbook doc (tiles step, favourite-faces step, review-page table cell, Changelog Dec 10 row). build_review / album_gate were already done by you (f0a64c7f).
+Payout Tracker: your Anders Ruff rows were not on the tracker yet; uploaded brands.csv (datasets/brands v25) and payments.csv (datasets/payments v18). October to come $1,408.76, November $6,601.80, together $8,010.56; October borrowed ahead now $1,220.31 (Anders' $179.69 October repaid November first).
+FYM fast-load hand-off closed in the rebuild register (1.25.16, Dec 9).
+Still open: ROUND 11 (Beaumont, 5 steps YES/NO with proof).
