@@ -48,6 +48,7 @@ def check(path):
 
 
 if __name__ == '__main__':
+    if len(sys.argv) < 2: sys.exit(__doc__.strip().splitlines()[-1])
     F = check(sys.argv[1])
     for f in F: print('FAIL ' + f)
     print(f"fym_twin_names: {'FAIL (' + str(len(F)) + ')' if F else 'PASS'}")
