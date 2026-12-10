@@ -3,6 +3,23 @@
  "this_week": [],
  "coming_soon": [
   {
+   "partner": true,
+   "urgency": "LATER",
+   "found": "2026-12-10T13:30",
+   "date": "",
+   "day": "",
+   "time": "No date yet",
+   "brand": "Mah Jongg Maven",
+   "new": true,
+   "tag": "tiles",
+   "what": "New Jade tiles with Brighter Ink, shown with Christmas mats. No date or price yet.",
+   "buy": "https://www.mahjonggmaven.com",
+   "url": "https://www.mahjonggmaven.com",
+   "source": "IG reel Thu 12/10 12:41pm ET",
+   "source_kind": "social",
+   "source_link": "https://www.instagram.com/reel/DgxtWDWxQUh/"
+  },
+  {
    "urgency": "LATER",
    "date": "",
    "day": "",
@@ -374,24 +391,6 @@
    "url": "https://www.instagram.com/p/DgdQVycGLS5/"
   },
   {
-   "partner": true,
-   "urgency": "SOON",
-   "found": "2026-12-08T12:40",
-   "date": "2026-12-10",
-   "day": "Thu 12/10",
-   "brand": "Oh My Mahjong",
-   "new": true,
-   "what": "Year of the Goat Heirloom Edition ($2,500) opens for preorder Thu 12/10: 168 birchwood-and-acrylic tiles, a lavender lacquered chest, a coordinating mat, fan shufflers and more. The mat ships right away; the rest by end of March 2027. Preorders are final sale. Preorder opens at 10am CT.",
-   "tag": "tiles",
-   "url": "https://www.instagram.com/reel/DgshJPtNg-t/",
-   "source": "IG reel Tue 12/8 12:17pm ET + store page",
-   "source_kind": "social",
-   "source_link": "https://www.instagram.com/reel/DgshJPtNg-t/",
-   "buy": "https://www.ohmymahjong.com/products/year-of-the-goat-collection",
-   "img": "https://cdn.shopify.com/s/files/1/0680/9639/3500/files/year-of-the-goat-collection-9280184.jpg?v=1796839935",
-   "time": "Preorder Thu 12/10 10am CT"
-  },
-  {
    "date": null,
    "time": "Early 2027",
    "brand": "Anders Ruff",
@@ -408,6 +407,115 @@
   }
  ],
  "just_dropped": [
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-10T13:30",
+   "date": "2026-12-10",
+   "day": "Thu 12/10",
+   "time": "Out now",
+   "brand": "Middle & Main Mahjong",
+   "restock": true,
+   "tag": "tiles",
+   "what": "The Charleston Tiles, a South Carolina inspired tile set, are back in stock.",
+   "buy": "https://www.middleandmainmahjong.com/products/charleston-tiles-a-south-carolina-inspired-mahjong-set",
+   "url": "https://www.middleandmainmahjong.com/products/charleston-tiles-a-south-carolina-inspired-mahjong-set",
+   "source": "store diff",
+   "source_kind": "store",
+   "img": "https://cdn.shopify.com/s/files/1/0662/4316/6361/files/1_b1d60e20-bd97-4c2b-aa8c-6bcac44b6663.png?v=1772372208"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-10T13:30",
+   "date": "2026-12-10",
+   "day": "Thu 12/10",
+   "time": "Out now",
+   "brand": "Middle & Main Mahjong",
+   "restock": true,
+   "tag": "rack",
+   "what": "The La Vie En Rose Rack and Pusher Set of 4 is back in stock.",
+   "buy": "https://www.middleandmainmahjong.com/products/la-vie-en-rose-mahjong-rack-and-pusher-set-of-4",
+   "url": "https://www.middleandmainmahjong.com/products/la-vie-en-rose-mahjong-rack-and-pusher-set-of-4",
+   "source": "store diff",
+   "source_kind": "store",
+   "img": "https://cdn.shopify.com/s/files/1/0662/4316/6361/files/1_8fcbc106-e2a5-4415-9472-5d0d3a260304.png?v=1767805734"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-10T13:30",
+   "date": "2026-12-10",
+   "day": "Thu 12/10",
+   "time": "Out now",
+   "brand": "Mahjong Register",
+   "restock": true,
+   "tag": "rack",
+   "what": "The Signature Acrylic Racks (set of 4, 20 inch) are back in stock in Blonde Tortoise with a rack bag.",
+   "buy": "https://mahjongregister.com/products/signature-collection-acrylic-mahjong-racks-set-of-4-20-luxury-tile-holders",
+   "url": "https://mahjongregister.com/products/signature-collection-acrylic-mahjong-racks-set-of-4-20-luxury-tile-holders",
+   "source": "store diff",
+   "source_kind": "store",
+   "img": "https://cdn.shopify.com/s/files/1/0877/7039/9032/files/Your_paragraph_text_-_2026-11-01T203327.938.jpg?v=1793586890"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-10T13:30",
+   "date": "2026-12-10",
+   "day": "Thu 12/10",
+   "time": "Out now",
+   "brand": "Bespoke Mahjong",
+   "restock": true,
+   "tag": "rack",
+   "what": "The Ultimate Rack in Crystal Clear is back in stock.",
+   "buy": "https://www.bespokemahjong.com/products/the-ultimate-rack-clear",
+   "url": "https://www.bespokemahjong.com/products/the-ultimate-rack-clear",
+   "source": "store diff",
+   "source_kind": "store",
+   "img": "https://cdn.shopify.com/s/files/1/0837/2142/1083/files/IMG_4052.jpg?v=1766530052"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-10T13:30",
+   "date": "2026-12-10",
+   "day": "Thu 12/10",
+   "time": "Out now",
+   "brand": "Bam Bird Boutique",
+   "restock": true,
+   "tag": "mat",
+   "what": "The Vegan Leather Mat (with plastic storage tube) is back in stock in Cream, without embroidery.",
+   "buy": "https://www.bambirdboutique.com/products/origami-leather-mat",
+   "url": "https://www.bambirdboutique.com/products/origami-leather-mat",
+   "source": "store diff",
+   "source_kind": "store",
+   "img": "https://cdn.shopify.com/s/files/1/0783/7237/2789/files/BamBird_Gold_Mat-8.jpg?v=1768432537"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-10T12:55",
+   "date": "2026-12-10",
+   "day": "Thu 12/10",
+   "brand": "Oh My Mahjong",
+   "new": true,
+   "what": "Year of the Goat Heirloom Edition ($2,500) is out now for preorder (opened Thu 12/10 10am CT): 168 birchwood-and-acrylic tiles, a lavender lacquered chest, a coordinating mat, fan shufflers and more. The mat ships right away; the rest by end of March 2027. Preorders are final sale.",
+   "tag": "tiles",
+   "url": "https://www.instagram.com/reel/DgshJPtNg-t/",
+   "source": "IG story Thu 12/10 (preorder today 10am CT) + store page orderable",
+   "source_kind": "social",
+   "source_link": "https://www.instagram.com/reel/DgshJPtNg-t/",
+   "buy": "https://www.ohmymahjong.com/products/year-of-the-goat-collection",
+   "img": "https://cdn.shopify.com/s/files/1/0680/9639/3500/files/year-of-the-goat-collection-9280184.jpg?v=1796839935",
+   "time": "LIVE since 10am CT",
+   "history": [
+    {
+     "found": "2026-12-08T12:40",
+     "what": "Year of the Goat Heirloom Edition ($2,500) opens for preorder Thu 12/10: 168 birchwood-and-acrylic tiles, a lavender lacquered chest, a coordinating mat, fan shufflers and more. The mat ships right away; the rest by end of March 2027. Preorders are final sale. Preorder opens at 10am CT."
+    }
+   ]
+  },
   {
    "urgency": "NOW",
    "date": "2026-12-09",
@@ -437,7 +545,7 @@
    "what": "New on their site: Flutter & Bloom Watercolor Mat, Bright Colorway ($95).",
    "buy": "https://www.bamletsmahjong.com/products/flutter-bloom-watercolor-mahjong-mat-bright-colorway",
    "url": "https://www.bamletsmahjong.com/products/flutter-bloom-watercolor-mahjong-mat-bright-colorway",
-   "img": "https://cdn.shopify.com/s/files/1/0689/4377/3854/files/WatercolorButterflyBrightMatWeb.png?v=1796910289",
+   "img": "https://cdn.shopify.com/s/files/1/0689/4377/3854/files/Flutter_and_Bloom_Watercolor_Mat.png?v=1796913367",
    "source": "store",
    "partner": true,
    "found": "2026-12-10T09:40",
@@ -1919,7 +2027,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-10T09:45",
+ "updated": "2026-12-10T13:35",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
@@ -2309,9 +2417,9 @@
   "Bougie Mahjong",
   "Piper Chase Studios"
  ],
- "updatedAt": "2026-12-10T14:29:18+00:00",
+ "updatedAt": "2026-12-10T18:29:42+00:00",
  "sources": {
-  "store_run": "2026-12-10T14:24:34+00:00",
+  "store_run": "2026-12-10T18:24:50+00:00",
   "ig_run": "2026-12-10T14:28:28.645397+00:00"
  }
 }
