@@ -178,6 +178,29 @@ EMAILS = [
         ],
     },
     {
+        # Dec 10 2026: Year of the Goat launch email (approved album-launch template, Tiffany Nov 12 3:58pm). DRAFT for her launch day
+        # (posting Fri Dec 11); Claude sends on launch day per docs/EMAIL.md. Her words verbatim where used (docs/social/year-of-the-goat-copy.md).
+        "id": "new-album-year-of-the-goat",
+        "name": "Campaign: Year of the Goat album is live",
+        "kind": "campaign",
+        "when": "Claude builds it in Squarespace and sends it the day the Goat album goes live (her launch date)",
+        "to": "All subscribers",
+        "subject": "The Year of the Goat album is live 🐐",
+        "preview": "64 mats matched to the new Oh My Mahjong set.",
+        "h1": "The Year of the Goat album is live",
+        "hero_src": ("assets/covers/albums/00-year-of-the-goat-mahjong-tiles-cover.jpg", "Year of the Goat mahjong tiles by Oh My Mahjong: album cover", 1080, 1350),
+        "hero_link": f"{SITE}/year-of-the-goat-mahjong-tile-matches",
+        "paras": [
+            'Meet the exclusive <b>Year of the Goat</b> Mahjong Tiles by Oh My Mahjong! 🐐 52 Pantone colors, exquisite floral details, and a lavender lacquered chest.',
+            'As always, I have an album for you: <b>64 mats matched to Year of the Goat</b>, starting with her own Oh My Mahjong mat (plus an album for every Oh My Mahjong set ever made).',
+        ],
+        "button": ("See the Year of the Goat album", f"{SITE}/year-of-the-goat-mahjong-tile-matches"),
+        "after": [
+            f'You can also create your own tile, mat and rack combinations in <a href="{SITE}/find-your-match">{FYM_HTML}</a>, along with over 2,000 mats on the mahj market!',
+            CODE,
+        ],
+    },
+    {
         "id": "album-live-juniper",
         "name": "Campaign: Your Juniper album is live (album requesters)",
         "kind": "campaign",

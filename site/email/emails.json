@@ -105,6 +105,21 @@
   }
  },
  {
+  "id": "new-album-year-of-the-goat",
+  "name": "Campaign: Year of the Goat album is live",
+  "kind": "campaign",
+  "when": "Claude builds it in Squarespace and sends it the day the Goat album goes live (her launch date)",
+  "to": "All subscribers",
+  "subject": "The Year of the Goat album is live 🐐",
+  "preview": "64 mats matched to the new Oh My Mahjong set.",
+  "text": "[IMAGE heading: The Year of the Goat album is live]\n\n[IMAGE: Year of the Goat mahjong tiles by Oh My Mahjong: album cover → https://www.mahjmatchmaker.com/year-of-the-goat-mahjong-tile-matches]\n\nMeet the exclusive Year of the Goat Mahjong Tiles by Oh My Mahjong! 🐐 52 Pantone colors, exquisite floral details, and a lavender lacquered chest.\n\nAs always, I have an album for you: 64 mats matched to Year of the Goat, starting with her own Oh My Mahjong mat (plus an album for every Oh My Mahjong set ever made).\n\n[BUTTON: See the Year of the Goat album → https://www.mahjmatchmaker.com/year-of-the-goat-mahjong-tile-matches]\n\nYou can also create your own tile, mat and rack combinations in Find Your Mat-ch™, along with over 2,000 mats on the mahj market!\n\nUse code MAHJMATCH to save 💕\n\nHappy mat-ching!\nxo, Tiffany",
+  "deliverability": {
+   "images": 2,
+   "image_kb": 257,
+   "live_words": 107
+  }
+ },
+ {
   "id": "album-live-juniper",
   "name": "Campaign: Your Juniper album is live (album requesters)",
   "kind": "campaign",

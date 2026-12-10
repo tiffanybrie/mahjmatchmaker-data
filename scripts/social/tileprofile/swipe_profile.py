@@ -37,7 +37,8 @@ if KEY != 'papaya-spritz':
     _w = _p['swipe']
     P = dict(name=_p['name'], brand=_p['brand'], photo=_w.get('photo', _c['tile']), active=_p['launch_line'].split(' · ')[0],
              looking=_w['looking'], pills=_w['pills'], love=_w['love'], prompt_q=_w['prompt_q'], prompt_a=_w['prompt_a'],
-             basics=[], matches=_p['matches'], boxes=_w.get('boxes'), personality=_w.get('personality'), whose=_p.get('whose'))
+             basics=[], matches=_p['matches'], boxes=_w.get('boxes'), personality=_w.get('personality'), whose=_p.get('whose'),
+             photo_h=_w.get('photo_h', 850))  # Dec 10 (Goat): three 2-line answers need a shorter photo so the boxes clear the X/heart row on the framed slide
     OUT = f'{R}/assets/colorcards/{KEY}/00-{KEY}-mahjong-tiles-profile-d-story.jpg'
 
 def svg(path, color, size, stroke=6, fill='none'):
@@ -73,7 +74,7 @@ html,body{{width:1080px;height:1920px;overflow:hidden;background:var(--cream);co
 .abs{{position:absolute}}
 .card{{position:absolute;left:60px;top:170px;width:960px;height:1500px;background:#fff;border-radius:44px;overflow:hidden;
   box-shadow:0 30px 70px rgba(5,40,90,.20),0 4px 12px rgba(5,40,90,.10)}}
-.photo{{position:absolute;left:0;top:0;width:960px;height:850px;background:url('{u(P['photo'])}') center/cover}}
+._ph{{}}.photo{{position:absolute;left:0;top:0;width:960px;height:{P.get('photo_h', 850)}px;background:url('{u(P['photo'])}') center/cover}}
 .bars{{position:absolute;left:24px;right:24px;top:22px;display:flex;gap:10px}}
 .bars i{{flex:1;height:8px;border-radius:4px;background:rgba(255,255,255,.5)}}
 .bars i:first-child{{background:#fff}}
@@ -90,10 +91,10 @@ html,body{{width:1080px;height:1920px;overflow:hidden;background:var(--cream);co
 .pill{{font:600 23px Bit;color:#fff;border:2.5px solid rgba(255,255,255,.85);border-radius:999px;padding:8px 20px;white-space:nowrap;background:rgba(255,255,255,.12)}}
 .stamp{{position:absolute;left:64px;top:110px;transform:rotate(-12deg);border:9px solid #3fae5a;color:#3fae5a;font:700 104px Bit;letter-spacing:.06em;
   padding:0 26px;border-radius:18px;background:rgba(255,255,255,.80)}}
-.body{{position:absolute;left:44px;right:44px;top:884px}}
+.body{{position:absolute;left:44px;right:44px;top:{P.get('photo_h', 850) + 34}px}}
 .box{{background:#fdf4ee;border-radius:26px;padding:22px 30px;margin-bottom:20px}}
 .q{{font:700 22px Bit;letter-spacing:.2em;text-transform:uppercase;color:var(--rose);margin-bottom:8px;display:flex;align-items:center;gap:12px}}
-.a{{font-family:Capra;font-size:43px;line-height:1.08;color:var(--navy);white-space:nowrap}}.a.wr{{white-space:normal;font-size:36px}}
+.a{{font-family:Capra;font-size:43px;line-height:1.08;color:var(--navy);white-space:nowrap}}.a.wr{{white-space:normal;font-size:36px;text-wrap:balance}}
 .pa{{font-family:Capra;font-size:43px;line-height:1.05;color:var(--navy);white-space:nowrap}}/* Nov 24 (Tiffany): the third answer matches the other two, no italic */
 .basics{{display:flex;flex-wrap:nowrap;gap:9px}}
 .basic{{display:inline-flex;align-items:center;gap:10px;font:600 23px Bit;color:var(--navy);background:#fff;border:2.5px solid #ecdcd0;border-radius:999px;padding:8px 16px 8px 10px}}

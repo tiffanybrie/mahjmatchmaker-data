@@ -2204,7 +2204,7 @@
    "name": "Year of the Goat",
    "col": "#887295",
    "brand": "Oh My Mahjong",
-   "sub": "Oak birchwood backs under white acrylic faces in pinks, lilac, plum, spring green and blues",
+   "sub": "Oak birchwood backs, white acrylic faces",
    "backs": [
     [
      "OAK",
@@ -2262,14 +2262,19 @@
     "oak wood backs"
    ],
    "mats": [
-    "Year of the Goat"
+    "Year of the Goat",
+    "Anastasia",
+    "Flor de Oro"
    ],
    "mat_imgs": {
-    "Year of the Goat": "assets/albums/year-of-the-goat/adds/oh-my-mahjong-year-of-the-goat-mat.jpg"
+    "Year of the Goat": "assets/albums/year-of-the-goat/adds/oh-my-mahjong-year-of-the-goat-mat.jpg",
+    "Anastasia": "assets/albums/year-of-the-goat/mats/oh-my-mahjong-anastasia.jpg",
+    "Flor de Oro": "assets/albums/year-of-the-goat/mats/oh-my-mahjong-flor-de-oro.jpg"
    },
    "shop": "Shop Year of the Goat · Oh My Mahjong",
    "shop_m": "Shop Year of the Goat · Oh My Mahjong",
-   "draft": "Dec 9 2026 10:55pm (Main): faces by k-means on OMM's Tile_Yoga_a layout shot (nothing recoloured); oak back measured on OMM's single wood tile. Tiffany Dec 9: reads like Love Shack Fancy pinks/purples + Taylor, Luminaire, Lilac Soiree, Gemma; oak pulls goldenrod. Dec 10 (round 1 review): tile racks MFM Macaron Purple + Miss Mahjong Cornflower Blue Scalloped; green re-measured from the green dragon (#879b65)."
+   "draft": "Dec 9 2026 10:55pm (Main): faces by k-means on OMM's Tile_Yoga_a layout shot (nothing recoloured); oak back measured on OMM's single wood tile. Tiffany Dec 9: reads like Love Shack Fancy pinks/purples + Taylor, Luminaire, Lilac Soiree, Gemma; oak pulls goldenrod. Dec 10 (round 1 review): tile racks MFM Macaron Purple + Miss Mahjong Cornflower Blue Scalloped; green re-measured from the green dragon (#879b65).",
+   "mats_note": "Dec 10: her first 3 (final order, review v577): Year of the Goat, Anastasia, Flor de Oro (her_order_check)"
   }
  },
  "_note_oct19_catchup": "Oct 19 catch-up: shangri-la, lilac-soiree, preppy-soiree, spring-love, sunday-tile-set got mat_imgs/rack_imgs and were rendered with the existing style. They use 'tag' (factual). When Tiffany approves the Papaya profile_line style, add profile_line to each set and re-run build.py <key>; nothing else changes."

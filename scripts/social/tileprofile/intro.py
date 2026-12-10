@@ -11,7 +11,9 @@ from PIL import Image
 
 key = sys.argv[1]; P, S = load(key)
 OUT = R + f'assets/social/{key}-launch/intro'; H = R + f'assets/social/{key}-launch/html'; os.makedirs(OUT, exist_ok=True)
-subprocess.run(['python3', R + 'scripts/social/tileprofile/carousel.py', key, H], check=True, capture_output=True)
+END_ONLY = os.environ.get('END_ONLY') == '1'   # Dec 10 (Goat): intro_framed.py only takes 1.jpg + 7.jpg from here; END_ONLY builds just those,
+# so a set whose profile text is all hers (no bio / dealbreaker / her_type copy) never needs invented copy for the unused old slides
+if not END_ONLY: subprocess.run(['python3', R + 'scripts/social/tileprofile/carousel.py', key, H], check=True, capture_output=True)
 nodots = lambda s: re.sub(r'<div class="dots">.*?</div>', '', s, flags=re.S)
 
 # slide 1: dating profile story cropped to 4:5 on cream
@@ -51,6 +53,10 @@ end = f"""<!doctype html><html><head><meta charset=utf8><style>{css(1080, 1350, 
  <div style="margin-top:28px;font:700 30px Bit">Code <span style="color:var(--pink)">MAHJMATCH</span> at {e(P['brand'])}</div>
  <img src="{url('assets/brand/mahjmatchmaker-wordmark-notag.png')}" style="width:{380 if _T else 420}px;margin-top:{22 if _T else 34}px">
 </div></body></html>"""
+if END_ONLY:
+    _p = f'{H}/intro-7.html'; open(_p, 'w').write(end)
+    subprocess.run(['node', R + 'scripts/social/tileprofile/shot.js', '1080', '1350', _p, f'{OUT}/7.jpg'], check=True, cwd=R + 'scripts/social/tileprofile', env={**os.environ, 'NODE_PATH': subprocess.check_output(['npm', 'root', '-g']).decode().strip()})
+    print(OUT, '(END_ONLY: 1.jpg + 7.jpg)'); sys.exit(0)
 # merged "Her colors" slide (Tiffany, Oct 19 night): layer diagram from the brand's back + side photo, small color wheel, face dots
 BACK = P.get('back_photo', 'assets/tiles/backs/' + key + '-back-and-side-omm.jpg')
 BACK_CUT = BACK.rsplit('.', 1)[0] + '-cutout.png'

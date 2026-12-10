@@ -1,0 +1,425 @@
+{
+ "_note": "Year of the Goat Tile Set Profile (Dec 10 2026, Main's helper). Profile TEXT = Tiffany's own, word for word (docs/social/year-of-the-goat-copy.md, Dec 10 11:34am ET): interests, my type, relationship status, most likely to, reel song, Instagram caption. Nothing in her words is rewritten, shortened or added to. Mat order = her final album order (review db v577): OMM #1-21, non-OMM #22-59, holiday after.",
+ "approved_by_tiffany": "2026-12-10 11:34am ET (her own dating-profile text, song and caption)",
+ "key": "year-of-the-goat",
+ "name": "Year of the Goat",
+ "brand": "Oh My Mahjong",
+ "status": "Lives at Oh My Mahjong",
+ "launch_line": "Dating Profile · Oh My Mahjong",
+ "matches": 64,
+ "album": "https://www.mahjmatchmaker.com/year-of-the-goat-mahjong-tile-matches",
+ "her_words": {
+  "title": "YEAR OF THE GOAT — OH MY MAHJONG",
+  "sub": "Dating Profile",
+  "interests": [
+   "Peacocks",
+   "Fine china",
+   "Botanical gardens",
+   "Family heirlooms"
+  ],
+  "my_type": "Someone who can handle all 52 shades of me.",
+  "relationship_status": "It's complicated. I came with my own mat. 💅",
+  "most_likely_to": "Show up with baggage. A lavender lacquered chest, to be precise.",
+  "song": "Glamorous — Fergie ft. Ludacris"
+ },
+ "swipe": {
+  "looking": "Someone who can handle all 52 shades of me.",
+  "pills": [
+   "Peacocks",
+   "Fine china",
+   "Botanical gardens",
+   "Family heirlooms"
+  ],
+  "love": "It's complicated. I came with my own mat. 💅",
+  "prompt_q": "Most likely to",
+  "prompt_a": "Show up with baggage. A lavender lacquered chest, to be precise.",
+  "boxes": [
+   [
+    "My type",
+    "Someone who can handle all 52 shades of me."
+   ],
+   [
+    "Relationship status",
+    "It's complicated. I came with my own mat. 💅"
+   ],
+   [
+    "Most likely to",
+    "Show up with baggage. A lavender lacquered chest, to be precise."
+   ]
+  ],
+  "personality": "Dating Profile",
+  "photo": "assets/launches/oh-my-mahjong-year-of-the-goat-collection/11-Tile_Yoga_c.jpg",
+  "photo_h": 740
+ },
+ "caption": "🐐 Meet the exclusive Year of the Goat Mahjong Tiles by Oh My Mahjong!\nSave 10% at Oh My Mahjong with code MAHJMATCH!\n52 Pantone colors, exquisite floral details, and a lavender lacquered chest. Some dates bring flowers. This one brings an entire heirloom.\nRelationship status? It's complicated. I came with my own mat. 😂\nBut we're not letting a little commitment stop us from exploring other mahjong mat and rack combinations.\nComment MATCH and we'll send you TWO links: our curated Year of the Goat match album AND Find Your Mat-ch™, where you can create your own mahjong tile, mat, and rack combinations!\n#Mahjong #MahjongTiles #OhMyMahjong #MahjMatchmaker #Affiliate",
+ "whose": "her",
+ "her_colors": {
+  "backs": [
+   [
+    "OAK",
+    "#bc7e4d",
+    "back"
+   ],
+   [
+    "GOLDENROD",
+    "#c9a24a",
+    "wood glow"
+   ],
+   [
+    "WHITE",
+    "#ece9e4",
+    "face layer"
+   ]
+  ],
+  "faces": [
+   [
+    "PINK",
+    "#dd9cb1"
+   ],
+   [
+    "LILAC",
+    "#887295"
+   ],
+   [
+    "PLUM",
+    "#75465e"
+   ],
+   [
+    "SPRING GREEN",
+    "#879b65"
+   ],
+   [
+    "BLUE",
+    "#455d93"
+   ],
+   [
+    "SKY BLUE",
+    "#a0bbdf"
+   ]
+  ],
+  "supporting": [
+   [
+    "PINK",
+    "#dd9cb1"
+   ],
+   [
+    "LILAC",
+    "#887295"
+   ],
+   [
+    "PLUM",
+    "#75465e"
+   ],
+   [
+    "SPRING GREEN",
+    "#879b65"
+   ],
+   [
+    "BLUE",
+    "#455d93"
+   ],
+   [
+    "SKY BLUE",
+    "#a0bbdf"
+   ]
+  ],
+  "main_labels": [
+   "Oak",
+   "Goldenrod",
+   "White"
+  ],
+  "source": "config/colorcards.json sets.year-of-the-goat (the approved colour card)"
+ },
+ "racks": [
+  {
+   "name": "My Fair Mahjong Macaron Purple",
+   "why": "",
+   "group": "color"
+  },
+  {
+   "name": "Miss Mahjong Cornflower Blue Scalloped",
+   "why": "",
+   "group": "color"
+  }
+ ],
+ "racks_sub": "Racks are not required. If you choose to use Oh My Mahjong's 18.5-inch racks, your walls will extend past the racks, but you can fit 14 of these tiles onto an 18.5-inch rack.",
+ "faces_dir": "assets/tiles/faces/year-of-the-goat/hires/",
+ "faces_grid": "assets/tiles/goat-dec09/oh-my-mahjong-year-of-the-goat-split-5x5.jpg",
+ "best_features": {
+  "_status": "Her face picks from the review page (round 2): joker-goat, bam-1-peacock, flower-pink-peony, dragon-green, dragon-red, dot-9, wind-w. Labels are plain tile names (generic, Dec 10 rule).",
+  "shop": "Shop Year of the Goat at Oh My Mahjong",
+  "top": [
+   "The goat + the peacock",
+   [
+    "joker-goat",
+    "bam-1-peacock"
+   ],
+   "Her goat joker and her peacock"
+  ],
+  "singles": [
+   [
+    "The flowers",
+    "flower-pink-peony",
+    "Flowers"
+   ],
+   [
+    "The dragons",
+    "dragon-green",
+    "Green dragon"
+   ],
+   [
+    "The 9 dot",
+    "dot-9",
+    "9 dot"
+   ]
+  ]
+ },
+ "soulmate": {
+  "mat": "Year of the Goat",
+  "brand": "Oh My Mahjong",
+  "note": "her own mat: 'I came with my own mat' (her words)"
+ },
+ "album_peek": [
+  "oh-my-mahjong-year-of-the-goat",
+  "oh-my-mahjong-anastasia",
+  "oh-my-mahjong-flor-de-oro",
+  "oh-my-mahjong-chantilly"
+ ],
+ "profile_line": [
+  "Someone who can handle all 52 shades of me.",
+  "It's complicated. I came with my own mat. 💅"
+ ],
+ "_profile_line_note": "her words only (no added copy)",
+ "end_fan": [
+  "oh-my-mahjong-anastasia",
+  "oh-my-mahjong-flor-de-oro",
+  "cover"
+ ],
+ "end_cta_html": "<div class=\"pill\" style=\"margin-top:22px;background:var(--pink)\">Comment MATCH</div><div class=\"pf\" style=\"font-size:32px;margin-top:16px;color:#3c4f73\">or match her up yourself in Find <i>Your</i> Mat-ch&trade;</div>",
+ "_end_cta_note": "'Comment MATCH' = her caption's keyword (her Dec 10 caption: 'Comment MATCH and we'll send you TWO links'); rest = the approved Beaumont end-card wording",
+ "layers": {
+  "_note": "Dec 10: centre crop of the approved faces|backs split (assets/tiles/goat-dec09): white acrylic faces on oak birchwood backs.",
+  "img": "assets/social/year-of-the-goat-launch/intro/her-colors-split-crop.jpg",
+  "split": true,
+  "img_w": 830,
+  "iw": 470,
+  "oy": 215,
+  "labels": [
+   [
+    150,
+    330,
+    "White face",
+    "#ece9e4"
+   ],
+   [
+    640,
+    330,
+    "Oak back",
+    "#bc7e4d"
+   ]
+  ],
+  "split_y": [
+   470,
+   470
+  ],
+  "wheel_notes": [
+   [
+    "Oak",
+    "warm wood brown"
+   ],
+   [
+    "White",
+    "the face layer"
+   ],
+   [
+    "Pink + lilac",
+    "her faces"
+   ],
+   [
+    "Plum",
+    "her deepest face colour"
+   ],
+   [
+    "Spring green",
+    "her bamboo"
+   ]
+  ],
+  "wheel_legend": "Center = light. Outer ring = dark.<br>Middle ring = full, clear color."
+ },
+ "omm_launch": {
+  "pair": {
+   "mat": "Year of the Goat",
+   "brand": "Oh My Mahjong",
+   "img": "assets/albums/year-of-the-goat/adds/oh-my-mahjong-year-of-the-goat-mat.jpg",
+   "together": "assets/social/year-of-the-goat-launch/field/oh-my-mahjong-year-of-the-goat.jpg",
+   "together_fit": "cover",
+   "together_caption": "Year of the Goat on her own mat",
+   "why": "It's complicated. I came with my own mat. 💅",
+   "big": true,
+   "big_pos": "50% 50%",
+   "circle": "assets/tiles/goat-dec09/oh-my-mahjong-year-of-the-goat-circle.jpg"
+  },
+  "sisters": [],
+  "strong_label": "Strong match potential"
+ },
+ "field": {
+  "_note": "Tiffany Dec 10: Top 8 = OMM #1-4 + non-OMM #22-25, her order (BE SURE TO USE MY ORDER). Mat photo + the Goat tile circle (the Find Your Mat-ch match-card circle); Goat is not in the live Find Your Mat-ch yet, so no Table-view screens.",
+  "mats": [
+   {
+    "img": "assets/social/year-of-the-goat-launch/field/oh-my-mahjong-year-of-the-goat.jpg",
+    "mat": "Year of the Goat",
+    "brand": "Oh My Mahjong"
+   },
+   {
+    "img": "assets/social/year-of-the-goat-launch/field/oh-my-mahjong-anastasia.jpg",
+    "mat": "Anastasia",
+    "brand": "Oh My Mahjong"
+   },
+   {
+    "img": "assets/social/year-of-the-goat-launch/field/oh-my-mahjong-flor-de-oro.jpg",
+    "mat": "Flor de Oro",
+    "brand": "Oh My Mahjong"
+   },
+   {
+    "img": "assets/social/year-of-the-goat-launch/field/oh-my-mahjong-chantilly.jpg",
+    "mat": "Chantilly",
+    "brand": "Oh My Mahjong"
+   }
+  ],
+  "mats2": [
+   {
+    "img": "assets/social/year-of-the-goat-launch/field/britt-mills-haven.jpg",
+    "mat": "Haven",
+    "brand": "Britt Mills"
+   },
+   {
+    "img": "assets/social/year-of-the-goat-launch/field/britt-mills-daphne.jpg",
+    "mat": "Daphne",
+    "brand": "Britt Mills"
+   },
+   {
+    "img": "assets/social/year-of-the-goat-launch/field/britt-mills-viola.jpg",
+    "mat": "Viola",
+    "brand": "Britt Mills"
+   },
+   {
+    "img": "assets/social/year-of-the-goat-launch/field/bespoke-mahjong-yotd-raspberry.jpg",
+    "mat": "YOTD Raspberry",
+    "brand": "Bespoke Mahjong"
+   }
+  ],
+  "sub": "Her top Oh My Mahjong matches",
+  "sub2": "Her top matches from more brands"
+ },
+ "top12": {
+  "_note": "Tiffany Dec 10: Top 12 = OMM #1-6 + non-OMM #22-27, her order",
+  "mats": [
+   {
+    "img": "assets/social/year-of-the-goat-launch/field/oh-my-mahjong-year-of-the-goat.jpg",
+    "mat": "Year of the Goat",
+    "brand": "Oh My Mahjong"
+   },
+   {
+    "img": "assets/social/year-of-the-goat-launch/field/oh-my-mahjong-anastasia.jpg",
+    "mat": "Anastasia",
+    "brand": "Oh My Mahjong"
+   },
+   {
+    "img": "assets/social/year-of-the-goat-launch/field/oh-my-mahjong-flor-de-oro.jpg",
+    "mat": "Flor de Oro",
+    "brand": "Oh My Mahjong"
+   },
+   {
+    "img": "assets/social/year-of-the-goat-launch/field/oh-my-mahjong-chantilly.jpg",
+    "mat": "Chantilly",
+    "brand": "Oh My Mahjong"
+   },
+   {
+    "img": "assets/social/year-of-the-goat-launch/field/oh-my-mahjong-vivara.jpg",
+    "mat": "Vivara",
+    "brand": "Oh My Mahjong"
+   },
+   {
+    "img": "assets/social/year-of-the-goat-launch/field/oh-my-mahjong-year-of-the-horse.jpg",
+    "mat": "Year of the Horse",
+    "brand": "Oh My Mahjong"
+   },
+   {
+    "img": "assets/social/year-of-the-goat-launch/field/britt-mills-haven.jpg",
+    "mat": "Haven",
+    "brand": "Britt Mills"
+   },
+   {
+    "img": "assets/social/year-of-the-goat-launch/field/britt-mills-daphne.jpg",
+    "mat": "Daphne",
+    "brand": "Britt Mills"
+   },
+   {
+    "img": "assets/social/year-of-the-goat-launch/field/britt-mills-viola.jpg",
+    "mat": "Viola",
+    "brand": "Britt Mills"
+   },
+   {
+    "img": "assets/social/year-of-the-goat-launch/field/bespoke-mahjong-yotd-raspberry.jpg",
+    "mat": "YOTD Raspberry",
+    "brand": "Bespoke Mahjong"
+   },
+   {
+    "img": "assets/social/year-of-the-goat-launch/field/betty-june-and-jeannette-livy.jpg",
+    "mat": "Livy",
+    "brand": "Betty June & Jeannette"
+   },
+   {
+    "img": "assets/social/year-of-the-goat-launch/field/miss-mahjong-lavender-garden-party.jpg",
+    "mat": "Lavender Garden Party",
+    "brand": "Miss Mahjong"
+   }
+  ]
+ },
+ "_faces_note": "Dec 10: 2x face cutouts from OMM 08-Tile_Yoga_a.jpg (3948px), located by template match on the 1946px layout the clean/ faces came from; face_cutout.py edge gate PASS for every pick",
+ "racks_hand_framed": "both picked for her tiles",
+ "racks_photo": "assets/social/year-of-the-goat-launch/intro/her-walls-cutout.png",
+ "racks_photo_head": "Her walls",
+ "racks_photo_caption": "14 of her tiles fit an 18.5-inch rack",
+ "extra_slides": [
+  {
+   "file": "1b-52-shades",
+   "bar": 1,
+   "head": "All 52 shades of her",
+   "quote": "Someone who can handle all 52 shades of me.",
+   "img": "assets/social/year-of-the-goat-launch/intro/52-shades-faces.jpg",
+   "fit": "cover",
+   "pos": "50% 50%",
+   "img_top": 345,
+   "img_h": 635,
+   "cap": "Her faces, from Oh My Mahjong's own photo"
+  },
+  {
+   "file": "1c-her-baggage",
+   "bar": 1,
+   "head": "Her baggage",
+   "quote": "Show up with baggage. A lavender lacquered chest, to be precise.",
+   "img": "assets/social/year-of-the-goat-launch/intro/baggage-chest-cutout.png",
+   "fit": "contain",
+   "pos": "50% 50%",
+   "img_top": 300,
+   "img_h": 800,
+   "cap": "The lavender lacquered chest, from Oh My Mahjong's own photo",
+   "cutout": true
+  }
+ ],
+ "_extra_note": "Tiffany Dec 10 11:52am (via Main): SHOW what the joke means: 52 shades -> the colourful faces; baggage -> the actual chest; own mat -> the Goat mat (slide 6, Her soulmate). Quotes are her words, verbatim.",
+ "carousel_order": [
+  "1",
+  "1b-52-shades",
+  "1c-her-baggage",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "6b-play-the-field",
+  "6c-play-the-field-2",
+  "7"
+ ]
+}

@@ -143,7 +143,7 @@ RACK.update({k: v for k, v in S.get('rack_imgs', {}).items() if k not in RACK}) 
 for _r in P['racks'] + P.get('racks_social_extra', []):   # Nov 11 (Deco): fall back to assets/racks/card/<slug>.png
     _f = 'assets/racks/card/' + __import__('re').sub(r'[^a-z0-9]+', '-', _r['name'].lower()).strip('-') + '.png'
     if _r['name'] not in RACK and os.path.exists(R + _f): RACK[_r['name']] = _f
-BRANDS = ('Oh My Mahjong', 'Bird & Bamboo', 'Peace Love Mahjong', 'Middle & Main', 'Miss Mahjong', 'Mahjong Row & Co.', 'Bam Bird Boutique')
+BRANDS = ('Oh My Mahjong', 'Bird & Bamboo', 'Peace Love Mahjong', 'Middle & Main', 'Miss Mahjong', 'Mahjong Row & Co.', 'Bam Bird Boutique', 'My Fair Mahjong', 'Mahjong Register', 'Virora Mahjong', 'Virora', 'Anders Ruff', 'Britt Mills')  # Dec 10: 'My Fair Mahjong' was split as brand 'My'
 def rrow(r):   # same as the APPROVED carousel slide (carousel.py): brand + name on one line, racks at real proportions
     b = next((x for x in BRANDS if r['name'].startswith(x)), r['name'].split()[0]); c = r['name'][len(b) + 1:]
     return (f'<div style="margin-top:{P.get("rack_gap", 32)}px"><div style="display:flex;align-items:baseline;gap:14px"><span class="caps" style="font-size:17px;color:#8a6a80">{e(b)}</span><span class="pf" style="font-size:40px;font-weight:600">{e(c)}</span></div>'
@@ -219,8 +219,19 @@ if FL:
                      f'{ab(L, 228, "", W)}<div class="pf" style="font-size:29px;line-height:1.25;color:#3c4f73">{FL.get("sub2", FL.get("sub", ""))}</div></div>'
                      f'{ab(L, 292, "display:grid;grid-template-columns:330px 330px;gap:18px 40px;justify-content:center", W)}{tiles2}</div>')
 
+# Dec 10 2026 (Tiffany, Year of the Goat creative direction 11:52am: "SHOW what the joke means"): profile 'extra_slides' = native cards in the
+# same frame, each {file, bar, head, quote (her words, verbatim), img, fit, pos, cap}. Written to <file>.jpg (feed) and story-<file>.jpg.
+EXTRA, EXTRA_BAR = {}, {}
+for _i, _x in enumerate(P.get('extra_slides', [])):
+    _n = 20 + _i; EXTRA[_n] = _x; EXTRA_BAR[_n] = _x.get('bar', 1)
+    NATIVE[_n] = (f'<div class="caps" style="position:absolute;left:{L}px;top:48px;font-size:17px;color:#5a6b85">{e(P["name"])} · her profile</div>'
+                  f'<div class="cap" style="position:absolute;left:{L}px;top:80px;font-size:{_x.get("head_px", 72)}px;line-height:1">{e(_x["head"])}</div>'
+                  f'{ab(L, 176, "", W)}<div class="pf" style="font-size:31px;line-height:1.25;color:#3c4f73">&ldquo;{e(_x["quote"])}&rdquo;</div></div>'
+                  f'<div style="position:absolute;left:{L}px;top:{_x.get("img_top", 300)}px;width:{W}px;height:{_x.get("img_h", 760)}px;border-radius:22px;'
+                  f'background:{"transparent" if _x.get("cutout") else "#fff"} url({url(_x["img"])}) {_x.get("pos", "50% 50%")}/{_x.get("fit", "cover")} no-repeat;{"filter:drop-shadow(0 14px 18px rgba(80,40,60,.18))" if _x.get("cutout") else "box-shadow:0 10px 26px rgba(6,40,90,.16)"}"></div>'
+                  + (f'{ab(L, _x.get("img_top", 300) + _x.get("img_h", 760) + 14, "text-align:center", W)}<div class="pf" style="font-size:23px;color:#5a6b85">{e(_x["cap"])}</div></div>' if _x.get('cap') else ''))
 def page(n):
-    bars = ''.join(f'<i style="background:{"#054689" if j == (7 if n in (8, 9) else n) else "rgba(5,70,137,.16)"}"></i>' for j in range(1, 8))
+    bars = ''.join(f'<i style="background:{"#054689" if j == EXTRA_BAR.get(n, 7 if n in (8, 9) else n) else "rgba(5,70,137,.16)"}"></i>' for j in range(1, 8))
     if n == 1:
         inner = f'<img src="file://{CARD}" style="position:absolute;inset:0;width:100%;height:100%"><div style="position:absolute;left:0;right:0;bottom:0;height:60px;background:#fff"></div>'
     else:
@@ -279,11 +290,11 @@ async def main():
     async with async_playwright() as p:
         b = await p.chromium.launch(); pg = await b.new_page(viewport={'width': 1080, 'height': 1920 if STORY else 1350}, device_scale_factor=2)
         if STORY:
-            for n in [*range(1, 7), *[k for k in (8, 9) if k in NATIVE]]:   # Nov 24: play-the-field cards get story frames too
+            for n in [*range(1, 7), *[k for k in (8, 9) if k in NATIVE], *EXTRA]:   # Nov 24: play-the-field cards get story frames too; Dec 10: extra slides
                 hp = f'{TMP}/story-{n}.html'; open(hp, 'w').write(page(n))
                 await pg.goto('file://' + hp); await pg.wait_for_load_state('networkidle'); await pg.evaluate('document.fonts.ready')
                 png = f'{TMP}/story-{n}@2x.png'; await pg.screenshot(path=png)
-                Image.open(png).convert('RGB').resize((1080, 1920), Image.LANCZOS).save(f'{OUT}/story-{n}.jpg', quality=93)
+                Image.open(png).convert('RGB').resize((1080, 1920), Image.LANCZOS).save(f'{OUT}/story-{EXTRA[n]["file"] if n in EXTRA else n}.jpg', quality=93)
             # slide 7: intro.py's plain graphic, rendered at 2x and fitted into the safe band
             await pg.set_viewport_size({'width': 1080, 'height': 1350})
             # Oct 21 (story QA): the story's slide 7 swaps in (a) 10%-band versions of any peek card in <key>-launch/intro-story/src/
@@ -317,6 +328,11 @@ async def main():
             await pg.goto('file://' + hp); await pg.wait_for_load_state('networkidle'); await pg.evaluate('document.fonts.ready')
             png = f'{TMP}/framed-9@2x.png'; await pg.screenshot(path=png)
             Image.open(png).convert('RGB').resize((1080, 1350), Image.LANCZOS).save(f'{OUT}/6c-play-the-field-2.jpg', quality=93)
+        for n in EXTRA:
+            hp = f'{TMP}/framed-{n}.html'; open(hp, 'w').write(page(n))
+            await pg.goto('file://' + hp); await pg.wait_for_load_state('networkidle'); await pg.evaluate('document.fonts.ready')
+            png = f'{TMP}/framed-{n}@2x.png'; await pg.screenshot(path=png)
+            Image.open(png).convert('RGB').resize((1080, 1350), Image.LANCZOS).save(f'{OUT}/{EXTRA[n]["file"]}.jpg', quality=93)
         await b.close()
     shutil.copy(f'{SRC}/7.jpg', f'{OUT}/7.jpg')
     if OPEN: shutil.copy(OUT.replace('-open', '') + '/1.jpg', f'{OUT}/1.jpg')   # slide 1 = the same profile card   # slide 7 = plain graphic, not in the card
