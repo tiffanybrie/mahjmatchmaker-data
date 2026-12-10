@@ -56,28 +56,6 @@
   },
   {
    "group": "omm",
-   "name": "Amethyst",
-   "brand": "Oh My Mahjong",
-   "fym": "alb:emerald:Amethyst",
-   "why": "pink, aqua and peacock blues: the peacock-feather winds and pink faces",
-   "retired": true,
-   "holiday": false,
-   "img": "assets/albums/year-of-the-goat/mats/oh-my-mahjong-amethyst.jpg",
-   "lowres": false
-  },
-  {
-   "group": "omm",
-   "name": "Poppins",
-   "brand": "Oh My Mahjong",
-   "fym": "www.ohmymahjong.com/poppins-mat-in-tube",
-   "why": "pink frame with sky-blue garden: pink and sky-blue faces",
-   "retired": false,
-   "holiday": false,
-   "img": "assets/albums/year-of-the-goat/mats/oh-my-mahjong-poppins.jpg",
-   "lowres": false
-  },
-  {
-   "group": "omm",
    "name": "Garden Party",
    "brand": "Oh My Mahjong",
    "fym": "alb:limoncello:Garden Party",
@@ -88,14 +66,36 @@
    "lowres": false
   },
   {
-   "group": "omm",
-   "name": "Camellia",
-   "brand": "Oh My Mahjong",
-   "fym": "alb:amara:Camellia",
-   "why": "pink flower ring on blush: the pink peonies",
-   "retired": true,
+   "group": "picks",
+   "name": "YOTD Raspberry",
+   "brand": "Bespoke Mahjong",
+   "fym": "www.bespokemahjong.com/year-of-the-dragon-mat-white-copy",
+   "why": "raspberry-lilac with peonies and dragons: plum, pink, lilac",
+   "retired": false,
    "holiday": false,
-   "img": "assets/albums/year-of-the-goat/mats/oh-my-mahjong-camellia.jpg",
+   "img": "assets/albums/year-of-the-goat/mats/bespoke-mahjong-yotd-raspberry.jpg",
+   "lowres": false
+  },
+  {
+   "group": "picks",
+   "name": "Vintage Plum",
+   "brand": "Bam Bird Boutique",
+   "fym": "www.bambirdboutique.com/vintage-plum-neoprene-mahjong-mat",
+   "why": "plain plum-pink: the pink and plum faces",
+   "retired": false,
+   "holiday": false,
+   "img": "assets/albums/year-of-the-goat/mats/bam-bird-boutique-vintage-plum.jpg",
+   "lowres": false
+  },
+  {
+   "group": "picks",
+   "name": "Classic Neoprene in Lavender",
+   "brand": "Bam Bird Boutique",
+   "fym": "www.bambirdboutique.com/neoprene-mat",
+   "why": "plain lavender: the lilac faces",
+   "retired": false,
+   "holiday": false,
+   "img": "assets/albums/year-of-the-goat/mats/bam-bird-boutique-classic-neoprene-in-lavender.jpg",
    "lowres": false
   },
   {
@@ -133,6 +133,28 @@
   },
   {
    "group": "omm",
+   "name": "Amethyst",
+   "brand": "Oh My Mahjong",
+   "fym": "alb:emerald:Amethyst",
+   "why": "pink, aqua and peacock blues: the peacock-feather winds and pink faces",
+   "retired": true,
+   "holiday": false,
+   "img": "assets/albums/year-of-the-goat/mats/oh-my-mahjong-amethyst.jpg",
+   "lowres": false
+  },
+  {
+   "group": "omm",
+   "name": "Poppins",
+   "brand": "Oh My Mahjong",
+   "fym": "www.ohmymahjong.com/poppins-mat-in-tube",
+   "why": "pink frame with sky-blue garden: pink and sky-blue faces",
+   "retired": false,
+   "holiday": false,
+   "img": "assets/albums/year-of-the-goat/mats/oh-my-mahjong-poppins.jpg",
+   "lowres": false
+  },
+  {
+   "group": "omm",
    "name": "Anastasia",
    "brand": "Oh My Mahjong",
    "fym": "www.ohmymahjong.com/anastasia-mat-in-tube",
@@ -140,6 +162,39 @@
    "retired": false,
    "holiday": false,
    "img": "assets/albums/year-of-the-goat/mats/oh-my-mahjong-anastasia.jpg",
+   "lowres": false
+  },
+  {
+   "group": "omm",
+   "name": "Camellia",
+   "brand": "Oh My Mahjong",
+   "fym": "alb:amara:Camellia",
+   "why": "pink flower ring on blush: the pink peonies",
+   "retired": true,
+   "holiday": false,
+   "img": "assets/albums/year-of-the-goat/mats/oh-my-mahjong-camellia.jpg",
+   "lowres": false
+  },
+  {
+   "group": "picks",
+   "name": "Pink Orchids",
+   "brand": "Amanda Toppe",
+   "fym": "alb:coquette:Pink Orchids",
+   "why": "blush orchid border: pink and lilac",
+   "retired": false,
+   "holiday": false,
+   "img": "assets/albums/year-of-the-goat/mats/amanda-toppe-pink-orchids.jpg",
+   "lowres": false
+  },
+  {
+   "group": "picks",
+   "name": "Petalwing",
+   "brand": "Virora Mahjong",
+   "fym": "www.viroramahjong.com/petalwing",
+   "why": "blue and pink birds: blue and pink faces",
+   "retired": false,
+   "holiday": false,
+   "img": "assets/albums/year-of-the-goat/mats/virora-mahjong-petalwing.jpg",
    "lowres": false
   },
   {
@@ -243,28 +298,6 @@
   },
   {
    "group": "picks",
-   "name": "Peacock Flair",
-   "brand": "Let's Be Besties",
-   "fym": "letsbebesties.com/peacock-flair-mahjong-mat",
-   "why": "plum with peacock feathers: the peacock-feather winds and plum",
-   "retired": false,
-   "holiday": false,
-   "img": "assets/albums/year-of-the-goat/mats/lets-be-besties-peacock-flair.jpg",
-   "lowres": false
-  },
-  {
-   "group": "picks",
-   "name": "Peony and Parasol",
-   "brand": "Splash of Color",
-   "fym": "splashofcolorco.com/peony-and-parasol",
-   "why": "pink, green and gold chinoiserie: pinks, spring green, gold for the oak",
-   "retired": false,
-   "holiday": false,
-   "img": "assets/albums/year-of-the-goat/mats/splash-of-color-peony-and-parasol.jpg",
-   "lowres": false
-  },
-  {
-   "group": "picks",
    "name": "Violet Vines Wisteria",
    "brand": "Middle & Main Mahjong",
    "fym": "www.middleandmainmahjong.com/violet-vines-wisteria-mat",
@@ -287,17 +320,6 @@
   },
   {
    "group": "picks",
-   "name": "Petalwing",
-   "brand": "Virora Mahjong",
-   "fym": "www.viroramahjong.com/petalwing",
-   "why": "blue and pink birds: blue and pink faces",
-   "retired": false,
-   "holiday": false,
-   "img": "assets/albums/year-of-the-goat/mats/virora-mahjong-petalwing.jpg",
-   "lowres": false
-  },
-  {
-   "group": "picks",
    "name": "Parrotia",
    "brand": "Virora Mahjong",
    "fym": "www.viroramahjong.com/parrotia",
@@ -309,17 +331,6 @@
   },
   {
    "group": "picks",
-   "name": "Pink Orchids",
-   "brand": "Amanda Toppe",
-   "fym": "alb:coquette:Pink Orchids",
-   "why": "blush orchid border: pink and lilac",
-   "retired": false,
-   "holiday": false,
-   "img": "assets/albums/year-of-the-goat/mats/amanda-toppe-pink-orchids.jpg",
-   "lowres": false
-  },
-  {
-   "group": "picks",
    "name": "Hydrangea Bliss",
    "brand": "Amanda Toppe",
    "fym": "alb:coquette:Hydrangea Bliss",
@@ -327,39 +338,6 @@
    "retired": false,
    "holiday": false,
    "img": "assets/albums/year-of-the-goat/mats/amanda-toppe-hydrangea-bliss.jpg",
-   "lowres": false
-  },
-  {
-   "group": "picks",
-   "name": "Vintage Plum",
-   "brand": "Bam Bird Boutique",
-   "fym": "www.bambirdboutique.com/vintage-plum-neoprene-mahjong-mat",
-   "why": "plain plum-pink: the pink and plum faces",
-   "retired": false,
-   "holiday": false,
-   "img": "assets/albums/year-of-the-goat/mats/bam-bird-boutique-vintage-plum.jpg",
-   "lowres": false
-  },
-  {
-   "group": "picks",
-   "name": "Classic Neoprene in Lavender",
-   "brand": "Bam Bird Boutique",
-   "fym": "www.bambirdboutique.com/neoprene-mat",
-   "why": "plain lavender: the lilac faces",
-   "retired": false,
-   "holiday": false,
-   "img": "assets/albums/year-of-the-goat/mats/bam-bird-boutique-classic-neoprene-in-lavender.jpg",
-   "lowres": false
-  },
-  {
-   "group": "picks",
-   "name": "Bejeweled Dream",
-   "brand": "Mahj Squad",
-   "fym": "mahjsquadshop.com/bejeweled-dream-mahjong-mat",
-   "why": "lilac-blue with pink tiles scattered: lilac + pink",
-   "retired": false,
-   "holiday": false,
-   "img": "assets/albums/year-of-the-goat/mats/mahj-squad-bejeweled-dream.jpg",
    "lowres": false
   },
   {
@@ -397,17 +375,6 @@
   },
   {
    "group": "picks",
-   "name": "Watercolor Pink Blooms",
-   "brand": "Let's Be Besties",
-   "fym": "letsbebesties.com/watercolor-pink-blooms-artist-collab-mahjong-mat",
-   "why": "pink watercolor blooms: the pink faces",
-   "retired": false,
-   "holiday": false,
-   "img": "assets/albums/year-of-the-goat/mats/lets-be-besties-watercolor-pink-blooms.jpg",
-   "lowres": false
-  },
-  {
-   "group": "picks",
    "name": "Petal Party",
    "brand": "Soirée All Day",
    "fym": "soireeallday.co/petal-party-mahjong-mat",
@@ -415,39 +382,6 @@
    "retired": false,
    "holiday": false,
    "img": "assets/albums/year-of-the-goat/mats/soir-e-all-day-petal-party.jpg",
-   "lowres": false
-  },
-  {
-   "group": "picks",
-   "name": "Dusty Rose Peonies",
-   "brand": "Let's Be Besties",
-   "fym": "letsbebesties.com/dusty-rose-peonies-mahjong-mat",
-   "why": "pink peonies: the pink peony flowers",
-   "retired": false,
-   "holiday": false,
-   "img": "assets/albums/year-of-the-goat/mats/lets-be-besties-dusty-rose-peonies.jpg",
-   "lowres": false
-  },
-  {
-   "group": "picks",
-   "name": "YOTD Raspberry",
-   "brand": "Bespoke Mahjong",
-   "fym": "www.bespokemahjong.com/year-of-the-dragon-mat-white-copy",
-   "why": "raspberry-lilac with peonies and dragons: plum, pink, lilac",
-   "retired": false,
-   "holiday": false,
-   "img": "assets/albums/year-of-the-goat/mats/bespoke-mahjong-yotd-raspberry.jpg",
-   "lowres": false
-  },
-  {
-   "group": "picks",
-   "name": "Flutter for a Cause",
-   "brand": "Let's Be Besties",
-   "fym": "letsbebesties.com/flutter-for-a-cause-mahjong-mat-charity-donation-included",
-   "why": "pink butterfly of flowers: pinks + spring green",
-   "retired": false,
-   "holiday": false,
-   "img": "assets/albums/year-of-the-goat/mats/lets-be-besties-flutter-for-a-cause.jpg",
    "lowres": false
   },
   {
@@ -474,24 +408,288 @@
   },
   {
    "group": "picks",
-   "name": "The Pastel Deco",
-   "brand": "Bird & Bamboo",
-   "fym": "birdandbamboo.com/the-pastel-deco-mahjong-mat",
-   "why": "pink with sky-blue deco: pink + sky blue",
+   "name": "Livy",
+   "brand": "Betty June & Jeannette",
+   "fym": "www.etsy.com/listing/4544550775/the-livy-mahjong-mat",
+   "why": "your put-in (round 1)",
    "retired": false,
    "holiday": false,
-   "img": "assets/albums/year-of-the-goat/mats/bird-and-bamboo-the-pastel-deco.jpg",
+   "img": "assets/albums/year-of-the-goat/mats/betty-june-and-jeannette-livy.jpg",
    "lowres": false
   },
   {
    "group": "picks",
-   "name": "Year of the Horse (Wanda Viola)",
-   "brand": "Let's Be Besties",
-   "fym": "letsbebesties.com/year-of-the-horse-wanda-viola-artist-mahjong-mat",
-   "why": "horses in pink, lilac and gold: her Year of the Horse lead, other brand",
+   "name": "Viola",
+   "brand": "Britt Mills",
+   "fym": "brittmillsdesign.com/viola-neoprene-mahjong-mat-arriving-late-october",
+   "why": "your put-in (round 1)",
    "retired": false,
    "holiday": false,
-   "img": "assets/albums/year-of-the-goat/mats/lets-be-besties-year-of-the-horse-wanda-viola.jpg",
+   "img": "assets/albums/year-of-the-goat/mats/britt-mills-viola.jpg",
+   "lowres": false
+  },
+  {
+   "group": "picks",
+   "name": "Garden Party – Mulberry",
+   "brand": "My Fair Mahjong",
+   "fym": "myfairmahjong.com/mat-garden-party-mulberry",
+   "why": "your put-in (round 1)",
+   "retired": false,
+   "holiday": false,
+   "img": "assets/albums/year-of-the-goat/mats/my-fair-mahjong-garden-party-mulberry.jpg",
+   "lowres": false
+  },
+  {
+   "group": "picks",
+   "name": "Deco Dragon (Mulberry)",
+   "brand": "Bam Bird Boutique",
+   "fym": "www.bambirdboutique.com/deco-neoprene-mahjong-mat-copy-2?v=67663098347829",
+   "why": "your put-in (round 1)",
+   "retired": false,
+   "holiday": false,
+   "img": "assets/albums/year-of-the-goat/mats/bam-bird-boutique-deco-dragon-mulberry.jpg",
+   "lowres": false
+  },
+  {
+   "group": "picks",
+   "name": "Martha & Mae Vintage Quilt",
+   "brand": "Middle & Main Mahjong",
+   "fym": "www.middleandmainmahjong.com/martha-mae-vintage-quilt-pattern-mat",
+   "why": "your put-in (round 1)",
+   "retired": false,
+   "holiday": false,
+   "img": "assets/albums/year-of-the-goat/mats/middle-and-main-mahjong-martha-and-mae-vintage-quilt.jpg",
+   "lowres": false
+  },
+  {
+   "group": "picks",
+   "name": "Lavender",
+   "brand": "Hutch & Nook",
+   "fym": "hutchandnook.com/mahjong-mat-lavender",
+   "why": "your add (round 1)",
+   "retired": false,
+   "holiday": false,
+   "img": "assets/albums/year-of-the-goat/mats/hutch-and-nook-lavender.jpg",
+   "lowres": false
+  },
+  {
+   "group": "picks",
+   "name": "Lavender Garden Party",
+   "brand": "Miss Mahjong",
+   "fym": "missmahjong.com/lavender-garden-party-mahjong-playing-mat",
+   "why": "your add (round 1)",
+   "retired": false,
+   "holiday": false,
+   "img": "assets/albums/year-of-the-goat/mats/miss-mahjong-lavender-garden-party.jpg",
+   "lowres": false
+  },
+  {
+   "group": "picks",
+   "name": "Sparrow's Nest",
+   "brand": "Amanda Toppe",
+   "fym": "alb:coquette:Sparrow's Nest",
+   "why": "your add (round 1)",
+   "retired": false,
+   "holiday": false,
+   "img": "assets/albums/year-of-the-goat/mats/amanda-toppe-sparrows-nest.jpg",
+   "lowres": false
+  },
+  {
+   "group": "picks",
+   "name": "Daphne Neoprene",
+   "brand": "Britt Mills",
+   "fym": "brittmillsdesign.com/daphne-neoprene-mahjong-mat",
+   "why": "your add (round 1)",
+   "retired": false,
+   "holiday": false,
+   "img": "assets/albums/year-of-the-goat/mats/britt-mills-daphne-neoprene.jpg",
+   "lowres": false
+  },
+  {
+   "group": "picks",
+   "name": "Haven",
+   "brand": "Britt Mills",
+   "fym": "brittmillsdesign.com/haven-neoprene-mahjong-mat",
+   "why": "your add (round 1)",
+   "retired": false,
+   "holiday": false,
+   "img": "assets/albums/year-of-the-goat/mats/britt-mills-haven.jpg",
+   "lowres": false
+  },
+  {
+   "group": "picks",
+   "name": "Mabel Neoprene",
+   "brand": "Britt Mills",
+   "fym": "brittmillsdesign.com/mabel-neoprene-mahjong-mat-1",
+   "why": "your add (round 1)",
+   "retired": false,
+   "holiday": false,
+   "img": "assets/albums/year-of-the-goat/mats/britt-mills-mabel-neoprene.jpg",
+   "lowres": false
+  },
+  {
+   "group": "picks",
+   "name": "Lila",
+   "brand": "Amanda Toppe",
+   "fym": "amandatoppeart.com/lila-mahjong-mat",
+   "why": "your add (round 1)",
+   "retired": false,
+   "holiday": false,
+   "img": "assets/albums/year-of-the-goat/mats/amanda-toppe-lila.jpg",
+   "lowres": false
+  },
+  {
+   "group": "omm",
+   "name": "Flor de Oro",
+   "brand": "Oh My Mahjong",
+   "fym": "www.ohmymahjong.com/flor-de-oro-mat-in-tube",
+   "why": "your add (round 1)",
+   "retired": false,
+   "holiday": false,
+   "img": "assets/albums/year-of-the-goat/mats/oh-my-mahjong-flor-de-oro.jpg",
+   "lowres": false
+  },
+  {
+   "group": "omm",
+   "name": "Jade",
+   "brand": "Oh My Mahjong",
+   "fym": "www.ohmymahjong.com/jade-mat-in-tube",
+   "why": "your add (round 1)",
+   "retired": false,
+   "holiday": false,
+   "img": "assets/albums/year-of-the-goat/mats/oh-my-mahjong-jade.jpg",
+   "lowres": false
+  },
+  {
+   "group": "picks",
+   "name": "Gigi",
+   "brand": "Betty June & Jeannette",
+   "fym": "www.etsy.com/listing/4571558388/the-gigi-katelyn-bruhn-and-bjj-collab",
+   "why": "your add (round 1)",
+   "retired": false,
+   "holiday": false,
+   "img": "assets/albums/year-of-the-goat/mats/betty-june-and-jeannette-gigi-canvas-art-repaired.jpg",
+   "lowres": false
+  },
+  {
+   "group": "picks",
+   "name": "Lattice",
+   "brand": "Miss Mahjong",
+   "fym": "missmahjong.com/lattice-mahjong-playing-mat-pre-order",
+   "why": "your add (round 1)",
+   "retired": false,
+   "holiday": false,
+   "img": "assets/albums/year-of-the-goat/mats/miss-mahjong-lattice.jpg",
+   "lowres": false
+  },
+  {
+   "group": "picks",
+   "name": "Blue Willow",
+   "brand": "Amanda Toppe",
+   "fym": "alb:coquette:Blue Willow",
+   "why": "your add (round 1)",
+   "retired": false,
+   "holiday": false,
+   "img": "assets/albums/year-of-the-goat/mats/amanda-toppe-blue-willow.jpg",
+   "lowres": false
+  },
+  {
+   "group": "picks",
+   "name": "Limoncea",
+   "brand": "Virora Mahjong",
+   "fym": "www.viroramahjong.com/limoncea",
+   "why": "your add (round 1)",
+   "retired": false,
+   "holiday": false,
+   "img": "assets/albums/year-of-the-goat/mats/virora-mahjong-limoncea.jpg",
+   "lowres": false
+  },
+  {
+   "group": "picks",
+   "name": "Coralia",
+   "brand": "Virora Mahjong",
+   "fym": "www.viroramahjong.com/coralia",
+   "why": "your add (round 1)",
+   "retired": false,
+   "holiday": false,
+   "img": "assets/albums/year-of-the-goat/mats/virora-mahjong-coralia.jpg",
+   "lowres": false
+  },
+  {
+   "group": "picks",
+   "name": "Bandana – Blue/Pink accents",
+   "brand": "Bam Bird Boutique",
+   "fym": "www.bambirdboutique.com/bandana-neoprene-mahjong-mat?v=53345465205045",
+   "why": "your add (round 1)",
+   "retired": false,
+   "holiday": false,
+   "img": "assets/albums/year-of-the-goat/mats/bam-bird-boutique-bandana-blue-pink-accents.jpg",
+   "lowres": false
+  },
+  {
+   "group": "picks",
+   "name": "East Meets West – Purple",
+   "brand": "Bam Bird Boutique",
+   "fym": "www.bambirdboutique.com/east-meets-west-neoprene-mat?v=49857170702645",
+   "why": "your add (round 1)",
+   "retired": false,
+   "holiday": false,
+   "img": "assets/albums/year-of-the-goat/mats/bam-bird-boutique-east-meets-west-purple.jpg",
+   "lowres": false
+  },
+  {
+   "group": "picks",
+   "name": "Limelight",
+   "brand": "Amanda Toppe",
+   "fym": "alb:coquette:Limelight",
+   "why": "your add (round 1)",
+   "retired": false,
+   "holiday": false,
+   "img": "assets/albums/year-of-the-goat/mats/amanda-toppe-limelight.jpg",
+   "lowres": false
+  },
+  {
+   "group": "omm",
+   "name": "Capri",
+   "brand": "Oh My Mahjong",
+   "fym": "alb:coquette:Capri",
+   "why": "your add (round 1)",
+   "retired": true,
+   "holiday": false,
+   "img": "assets/albums/year-of-the-goat/mats/oh-my-mahjong-capri.jpg",
+   "lowres": false
+  },
+  {
+   "group": "omm",
+   "name": "Citrus Songbird",
+   "brand": "Oh My Mahjong",
+   "fym": "alb:amara:Citrus Songbird",
+   "why": "your add (round 1)",
+   "retired": true,
+   "holiday": false,
+   "img": "assets/albums/year-of-the-goat/mats/oh-my-mahjong-citrus-songbird.jpg",
+   "lowres": false
+  },
+  {
+   "group": "omm",
+   "name": "Alys",
+   "brand": "Oh My Mahjong",
+   "fym": "www.ohmymahjong.com/lily-mat-in-tube-copy",
+   "why": "your add (round 1)",
+   "retired": false,
+   "holiday": false,
+   "img": "assets/albums/year-of-the-goat/mats/oh-my-mahjong-alys.jpg",
+   "lowres": false
+  },
+  {
+   "group": "picks",
+   "name": "Pink Floral Chinoiserie",
+   "brand": "Mahj Squad",
+   "fym": "mahjsquadshop.com/pink-chinoiserie-mahjong-mat-pink-floral-neoprene-mahjongg-mat-pink-chintz-mahj-mat-colorful-floral-mahj-ongg-mat-spring-1",
+   "why": "your add (round 1); hidden in FYM right now",
+   "retired": false,
+   "holiday": false,
+   "img": "assets/albums/year-of-the-goat/mats/mahj-squad-pink-floral-chinoiserie.jpg",
    "lowres": false
   },
   {
@@ -525,6 +723,28 @@
    "retired": false,
    "holiday": true,
    "img": "assets/albums/year-of-the-goat/mats/mahj-squad-candy-cane-pink-wonderland.jpg",
+   "lowres": false
+  },
+  {
+   "group": "holiday",
+   "name": "Merriment",
+   "brand": "Oh My Mahjong",
+   "fym": "www.ohmymahjong.com/merriment-mat-in-tube",
+   "why": "your add (round 1)",
+   "retired": false,
+   "holiday": true,
+   "img": "assets/albums/year-of-the-goat/mats/oh-my-mahjong-merriment.jpg",
+   "lowres": false
+  },
+  {
+   "group": "holiday",
+   "name": "Nutcracker",
+   "brand": "Britt Mills",
+   "fym": "brittmillsdesign.com/nutcracker-neoprene-mahjong-mat-arriving-late-october",
+   "why": "your add (round 1)",
+   "retired": false,
+   "holiday": true,
+   "img": "assets/albums/year-of-the-goat/mats/britt-mills-nutcracker.jpg",
    "lowres": false
   }
  ]

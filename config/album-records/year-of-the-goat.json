@@ -1686,11 +1686,11 @@
     "items": [
      {
       "key": "joker-goat",
-      "label": "Joker: flowered goat (burgundy)"
+      "label": "Joker: flowered goat"
      },
      {
       "key": "joker-goat-blue",
-      "label": "Joker: flowered goat (blue)"
+      "label": "Joker: flowered goat"
      },
      {
       "key": "dragon-green",
@@ -1698,7 +1698,7 @@
      },
      {
       "key": "dragon-red",
-      "label": "Red dragon (pink)"
+      "label": "Red dragon"
      },
      {
       "key": "dragon-soap",
@@ -1711,19 +1711,19 @@
     "items": [
      {
       "key": "flower-pink-peony",
-      "label": "Flower: pink peony"
+      "label": "Flowers"
      },
      {
       "key": "flower-blue-peony",
-      "label": "Flower: blue peony"
+      "label": "Flowers"
      },
      {
       "key": "flower-orchid",
-      "label": "Flower: lilac orchid"
+      "label": "Flowers"
      },
      {
       "key": "flower-yellow",
-      "label": "Flower: yellow blossom"
+      "label": "Flowers"
      }
     ]
    },
@@ -1732,15 +1732,15 @@
     "items": [
      {
       "key": "bam-1-peacock",
-      "label": "1 Bam: peacock"
+      "label": "1 Bird/Peacock Bam"
      },
      {
       "key": "wind-e",
-      "label": "East wind: peacock feather"
+      "label": "Winds: peacock feather"
      },
      {
       "key": "wind-w",
-      "label": "West wind: peacock feather"
+      "label": "Winds: peacock feather"
      }
     ]
    },
@@ -1749,15 +1749,15 @@
     "items": [
      {
       "key": "dot-7",
-      "label": "7 Dot: flower coins"
+      "label": "Flower coin dots"
      },
      {
       "key": "dot-9",
-      "label": "9 Dot: flower coins"
+      "label": "Flower coin dots"
      },
      {
       "key": "crak-5",
-      "label": "5 Crak: mountains"
+      "label": "Craks: mountains"
      }
     ]
    }
@@ -1767,8 +1767,11 @@
    "bam-1-peacock",
    "flower-pink-peony",
    "dragon-green",
-   "dragon-red"
-  ]
+   "dragon-red",
+   "dot-9",
+   "wind-w"
+  ],
+  "label_rule": "Tiffany Dec 10: generic labels for the general tile (\"Flower coin dots\", \"Flowers\"), not the one tile; own-graphic tiles keep a name (1 Bird/Peacock Bam)."
  },
  "catalog_checked": {
   "at": "2026-12-09T23:04:46-05:00",
@@ -1863,6 +1866,11 @@
  "covers": {
   "options": [
    {
+    "img": "assets/tiles/goat-dec09/oh-my-mahjong-year-of-the-goat-split-5x5.jpg",
+    "label": "Backs + faces split (her pick)",
+    "note": "Dec 10 round 1: Tiffany wants the backs/faces split as the cover, not the 3 OMM shots."
+   },
+   {
     "img": "assets/launches/oh-my-mahjong-year-of-the-goat-collection/08-Tile_Yoga_a.jpg",
     "label": "All the faces laid out (OMM)",
     "note": "Dec 9: OMM layout shot, no split, no packaging."
@@ -1879,7 +1887,7 @@
    }
   ],
   "default": 0,
-  "chosen": null
+  "chosen": 0
  },
  "review": {
   "artifact": "e84f77d4-6341-4448-80f0-0bcdd047014a",

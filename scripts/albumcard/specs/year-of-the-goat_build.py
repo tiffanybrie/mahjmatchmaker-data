@@ -44,6 +44,21 @@ for _n in ['Peace Love Mahjong Chartreuse', 'Peace Love Mahjong Navy', 'Peace Lo
         _a = _np.asarray(Image.open(R + 'assets/racks/card/' + os.path.basename(_f)).convert('RGBA')).reshape(-1, 4)
         _a = _a[_a[:, 3] > 200][:, :3]; _c = _np.median(_a, 0).astype(int); PREF[_n] = '#%02x%02x%02x' % tuple(_c)
     except Exception: pass
+
+# Tiffany Dec 9 10:51pm (Goat): 20in racks on EVERY mat card. Pool = brands whose racks are 20in on their own product pages
+# (config/rack-lengths.json sources: Peace Love Mahjong Wavy, My Fair Mahjong, Mahjong Register, Miss Mahjong scalloped 20in);
+# Miss Mahjong Iridescent Opal is 19in; Jade & Brass and PLM Dark Green are her bans.
+_L20 = json.load(open(R + 'config/rack-lengths.json'))['inches']
+POOL20 = {}
+for _n, _e in _IDX.items():
+    if not _n.startswith(('Peace Love Mahjong', 'My Fair Mahjong', 'Mahjong Register', 'Miss Mahjong')): continue
+    if _L20.get(_n, 20) < 20 or any(b in _n for b in ('Opal', 'Jade & Brass', 'Dark Green')) or _n in TRACKS: continue
+    _f = _e.get('file') if isinstance(_e, dict) else _e
+    try:
+        _a = _np.asarray(Image.open(R + 'assets/racks/card/' + os.path.basename(_f)).convert('RGBA')).reshape(-1, 4)
+        _a = _a[_a[:, 3] > 200][:, :3]; POOL20[_n] = '#%02x%02x%02x' % tuple(_np.median(_a, 0).astype(int))
+    except Exception: pass
+PREF = POOL20
 SISTER = set()
 def flat(im):
     if im.mode in ('RGBA', 'LA', 'P'):
@@ -78,26 +93,26 @@ for c in A['mats']:
     # the set racks, so proportional) win when they match the mat; else Bird & Bamboo colours.
     _pref = PREF
     _over = [k for k, v in RUSE.items() if v >= 12]  # no one rack on more than 12 cards: keep the mat matches varied
-    for l in pick(m, exclude=list(TRACKS) + _over, prefer=_pref, prefer_de=10):  # only when the mat really has that colour (Tiffany 1:43am: match the mat)
+    for l in pick(m, exclude=list(TRACKS) + _over, prefer=_pref, prefer_de=999):  # only when the mat really has that colour (Tiffany 1:43am: match the mat)
         if l not in mr and len(mr) < 2: mr.append(l)
     if sum(1 for l in mr if l in SOLDOUT) > 1: mr = [l for l in mr if l not in SOLDOUT][:1] + [l for l in mr if l in SOLDOUT][:1]
     for j, l in enumerate(mr):  # a sold-out new rack: at most 2 cards per album, then its in-stock sibling
         if l in SOLDOUT:
             if SO_USED[0] >= 2: mr[j] = None
             else: SO_USED[0] += 1
-    mr = [l for l in mr if l] or ['Bird & Bamboo Light Pink']
+    mr = [l for l in mr if l] or ['Miss Mahjong Peony Scalloped']
     # NEVER two burls on one card (Tiffany Nov 17 2:24am: OMM Burl + PLM Acrylic Burl together 'is stupid')
     BURLS = {'Oh My Mahjong Burl', 'Peace Love Mahjong Acrylic Burl'}
     if sum(1 for l in mr if l in BURLS) > 1: mr = [l for i, l in enumerate(mr) if l not in BURLS or l == next(x for x in mr if x in BURLS)]
     # Mat-specific rack overrides (spec mat 'mat_racks'): e.g. brown leathers get CONTRAST racks, not same-tone burls (2:24am)
     if c.get('mat_racks'): mr = list(c['mat_racks'])
-    elif MEM.get(f"{c.get('brand')}|{c.get('name')}"): mr = list(MEM[f"{c.get('brand')}|{c.get('name')}"]['racks'])  # Nov 23: a mat keeps the racks she approved (config/mat-rack-memory.json): 'we should only have to match the mat once'
+    elif MEM.get(f"{c.get('brand')}|{c.get('name')}") and all(r in POOL20 for r in MEM[f"{c.get('brand')}|{c.get('name')}"]['racks']): mr = list(MEM[f"{c.get('brand')}|{c.get('name')}"]['racks'])  # Goat: remembered racks only if all 20in  # Nov 23: a mat keeps the racks she approved (config/mat-rack-memory.json): 'we should only have to match the mat once'
     pass  # 9:02am: anywhere MR Navy was, Bam Bird Indigo
     # ALWAYS TWO mat racks (Tiffany Nov 17 2:15am: 'You're supposed to pick two racks for the mat')
     if len(mr) < 2:
-        for l in pick(m, exclude=list(TRACKS) + _over + mr, k=8, maxn=2):
+        for l in pick(m, exclude=list(TRACKS) + _over + mr, k=8, maxn=2, prefer={k: v for k, v in POOL20.items() if k not in mr}, prefer_de=999):
             if l not in mr: mr.append(l); break
-    if all(l in SOLDOUT for l in mr): mr = mr + ['Bird & Bamboo Light Pink']  # never only out-of-stock racks
+    if all(l in SOLDOUT for l in mr): mr = mr + ['Miss Mahjong Peony Scalloped']  # never only out-of-stock racks
     rnotes = [f'{l}: {SOLDOUT[l]}' for l in mr if l in SOLDOUT]
     for l in mr: RUSE[l] = RUSE.get(l, 0) + 1
     fn = f"{KEY}-mahjong-tiles-{slug(brand)}-{slug(nm)}-mat.jpg"; n = len(cards) + 1

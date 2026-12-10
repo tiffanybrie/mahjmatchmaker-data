@@ -2236,7 +2236,7 @@
     ],
     [
      "SPRING GREEN",
-     "#6c7d45"
+     "#879b65"
     ],
     [
      "BLUE",
@@ -2248,12 +2248,12 @@
     ]
    ],
    "racks": [
-    "Oh My Mahjong Pink Quartz",
-    "Oh My Mahjong Burl"
+    "My Fair Mahjong Macaron Purple",
+    "Miss Mahjong Cornflower Blue Scalloped"
    ],
    "rack_imgs": {
-    "Oh My Mahjong Pink Quartz": "assets/racks/card/oh-my-mahjong-pink-quartz.png",
-    "Oh My Mahjong Burl": "assets/racks/card/oh-my-mahjong-burl.png"
+    "My Fair Mahjong Macaron Purple": "assets/racks/card/my-fair-mahjong-macaron-purple.png",
+    "Miss Mahjong Cornflower Blue Scalloped": "assets/racks/card/miss-mahjong-cornflower-blue-scalloped.png"
    },
    "tile": "assets/tiles/album/year-of-the-goat.jpg",
    "tag": [
@@ -2268,7 +2268,7 @@
    },
    "shop": "Shop Year of the Goat · Oh My Mahjong",
    "shop_m": "Shop Year of the Goat · Oh My Mahjong",
-   "draft": "Dec 9 2026 10:55pm (Main): faces by k-means on OMM's Tile_Yoga_a layout shot (nothing recoloured); oak back measured on OMM's single wood tile. Tiffany Dec 9: reads like Love Shack Fancy pinks/purples + Taylor, Luminaire, Lilac Soiree, Gemma; oak pulls goldenrod."
+   "draft": "Dec 9 2026 10:55pm (Main): faces by k-means on OMM's Tile_Yoga_a layout shot (nothing recoloured); oak back measured on OMM's single wood tile. Tiffany Dec 9: reads like Love Shack Fancy pinks/purples + Taylor, Luminaire, Lilac Soiree, Gemma; oak pulls goldenrod. Dec 10 (round 1 review): tile racks MFM Macaron Purple + Miss Mahjong Cornflower Blue Scalloped; green re-measured from the green dragon (#879b65)."
   }
  },
  "_note_oct19_catchup": "Oct 19 catch-up: shangri-la, lilac-soiree, preppy-soiree, spring-love, sunday-tile-set got mat_imgs/rack_imgs and were rendered with the existing style. They use 'tag' (factual). When Tiffany approves the Papaya profile_line style, add profile_line to each set and re-run build.py <key>; nothing else changes."
