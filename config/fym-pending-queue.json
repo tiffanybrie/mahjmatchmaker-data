@@ -31,7 +31,7 @@
   },
   {
    "added": "2026-11-07",
-   "brand": "Fait \u00e0 Main",
+   "brand": "Fait à Main",
    "name": "Texas Mon Amour Mat Cream (reuses old handle texas-mon-amour-mat; repoint FYM Green card to -green)",
    "kind": "mat",
    "url": "https://www.faitamainstudio.com/products/texas-mon-amour-mat",
@@ -149,7 +149,7 @@
   {
    "added": "2026-11-12",
    "brand": "(12 partners)",
-   "name": "38 partner items (24 mats + 14 tile sets: Noli June 13, Maison Mahj 4, Mahjong Register 4, Mahj Pit 3, YOLO 3, Britt Mills 2, Mahj Mood 2, Wren 2, YMI 2, Middle & Main 1, Miss Mahjong 1, Soir\u00e9e 1) staged in config/fym-partner-adds-nov12-coverage.json with photo, colours, own-code link; 11 flagged hidden (packaging/close-up/too far/no photo)",
+   "name": "38 partner items (24 mats + 14 tile sets: Noli June 13, Maison Mahj 4, Mahjong Register 4, Mahj Pit 3, YOLO 3, Britt Mills 2, Mahj Mood 2, Wren 2, YMI 2, Middle & Main 1, Miss Mahjong 1, Soirée 1) staged in config/fym-partner-adds-nov12-coverage.json with photo, colours, own-code link; 11 flagged hidden (packaging/close-up/too far/no photo)",
    "kind": "mixed",
    "status": "staged; tile sets need back colour + walls; ships in next small FYM release",
    "source": "partner coverage owner"
@@ -221,6 +221,16 @@
    "kind": "mat",
    "holiday": false,
    "url": "https://letsbebesties.com/products/denim-darling-stm-artist-mahjong-mat",
+   "status": "pending photo flags",
+   "source": "partner_launch_watch"
+  },
+  {
+   "added": "2026-12-10",
+   "brand": "Bam! Let's Mahjong",
+   "name": "Flutter & Bloom Watercolor Mahjong Mat - Bright Colorway",
+   "kind": "mat",
+   "holiday": false,
+   "url": "https://www.bamletsmahjong.com/products/flutter-bloom-watercolor-mahjong-mat-bright-colorway",
    "status": "pending photo flags",
    "source": "partner_launch_watch"
   }
