@@ -51,6 +51,19 @@ def _hq_albums(r):
         ok = h.get('url') == url and int(h.get('round') or 0) >= rnd and datetime.datetime.fromisoformat(h['at'].replace('Z', '+00:00')) >= datetime.datetime.fromisoformat(t.replace('Z', '+00:00'))
     except Exception: ok = False
     return ok
+# Tiffany Dec 10 11:38am (Goat said "in Find Your Mat-ch" while the live app had no Goat set): fym_wired = the album's
+# FYM set is in the LIVE build. Read from the live branch's docs/status/fym-live-keys.json (written by
+# scripts/checks/fym_live_check.py), trusted only when its index matches fym-site-preview site-app/live.json.
+_afs = (json.loads(show('config/album-fym-sets.json') or '{}').get('colorcards') or {})
+_flk = json.loads(show('docs/status/fym-live-keys.json') or '{}')
+_lj = subprocess.run(['git', 'show', 'origin/fym-site-preview:site-app/live.json'], capture_output=True, text=True)
+try: _lji = json.loads(_lj.stdout)['index'] if _lj.returncode == 0 else None
+except Exception: _lji = None
+def _fym_wired(s):
+    slug = _afs.get(s)
+    if not slug: return 'no FYM set mapped'
+    if not _flk.get('sets') or (_lji and _flk.get('index') != _lji): return 'unknown'
+    return slug in _flk['sets']
 rows = []
 for s in order:
     r = recs.get(s, {})
@@ -68,7 +81,7 @@ for s in order:
             'listed_on_hub': (slug in hub) if hub_status == 200 else 'unknown',
             'listed_on_brand_page': (slug in bhtml) if brand and bhtml else ('exempt (no brand page)' if brand is None else 'unknown'),
             'review_on_hq_albums': _hq_albums(r),
-            'links_page': (slug in links_html) if links_status == 200 else 'unknown', 'fym_wired': 'unknown', 'album_opens_set_in_fym': (bool(re.search(r'find-your-match[^"\' <]*' + re.escape(s), html, re.I)) if st == 200 else 'unknown'), 'indexing_requested': True if _indexed(slug) else 'unknown',
+            'links_page': (slug in links_html) if links_status == 200 else 'unknown', 'fym_wired': _fym_wired(s), 'album_opens_set_in_fym': (bool(re.search(r'find-your-match[^"\' <]*' + re.escape(s), html, re.I)) if st == 200 else 'unknown'), 'indexing_requested': True if _indexed(slug) else 'unknown',
             # docs/rebuild/ALBUM-STEPS.md (Tiffany Dec 9): social is part of album creation; Pinterest paused.
             'match_cards_final': 'unknown', 'profile_cards_final': 'unknown', 'ordered_by_her': 'unknown',
             'social_drafts_on_review_card': 'unknown', 'social_approved_by_her': 'unknown', 'launch_date_set_by_her': 'unknown',
