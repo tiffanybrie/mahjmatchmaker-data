@@ -131,7 +131,7 @@
  },
  "_open_items": {
   "twin_names": {
-   "status": "OPEN (Dec 10 QA round: do NOT rename now)",
+   "status": "CLOSED Dec 10 (FYM 1.25.19): NOT an open question. Tiffany's rule was already settled (docs/ANSWERS.md Nov 8 / Dec 8; Dec 10 ~2:25pm + ~2:30pm correction): one card per design, neoprene preview, both shop links. See config/fym-twins-dec10-v12519.json; the 3 same-name pairs below were different designs, renamed from their store handles.",
    "why": "The material-word scrub left neoprene/leatherette twins with the SAME display name and brand (separate listings, separate cards). Needs a short distinguishing word (e.g. 'Double-Sided', colourway, size) decided with Tiffany; never 'neoprene' / 'leatherette' (material_words.py).",
    "count": 30,
    "pairs": [

@@ -2,7 +2,7 @@
  "by": "claude-photo-review",
  "date": "2026-10-20",
  "method": "measured palette (config/mat-accent-colors.json, thresholds eye-checked on contact sheets): a color covering >= 15% of the mat is promoted to an also-color. Never applied to mats Tiffany has called (her v5 final calls or any tiffany-chat override) or to the 53 new mats (tagged by eye in tiffany-color-notes/2026-10-20-new53-claude-tags.json).",
- "count": 178,
+ "count": 177,
  "mats": {
   "amahj--lilac-green-squiggle-mahjong-game-mat": [
    "green"
@@ -530,10 +530,6 @@
   "virora-mahjong--limoncea-2": [
    "blue",
    "pink"
-  ],
-  "mahjong-register--paisley-jubilee-premium-2": [
-   "green",
-   "yellow"
   ],
   "royal-mahjong-society--girly-2": [
    "green"

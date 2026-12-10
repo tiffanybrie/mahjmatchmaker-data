@@ -168,6 +168,18 @@ for r in G:
 # of the gallery too (FYM hides for the photo bar, the non-partner lockout or a brand pull). Exception: removed brands (Mahjong Row):
 # Tiffany Nov 6 1:33pm kept the handful of their mats she matched on albums in the gallery (no code claim, above).
 _hid3 = [r for r in G if r[2] not in _RBN and (lambda k_: bool(k_) and bool(M[k_].get('hid')))(fym_key(r)[0])]
+# (FYM 1.25.19, Dec 10) a row whose FYM mat is hidden only as the twin of a merged card (M.tw) stays when the gallery has no row for the
+# kept card: it becomes that card (same design; 2b2 gives it the kept card's links), so the design never drops out of the gallery.
+TWK = {kk: k for k, o in M.items() if o.get('tw') and not o.get('hid') for _, kk in o['tw'] if kk != k}
+_kept_rows = {fym_key(r)[0] for r in G if r not in _hid3}
+_twin_keep = []
+for r in _hid3:
+    k_ = TWK.get(fym_key(r)[0])
+    if k_ and k_ not in _kept_rows: _kept_rows.add(k_); _twin_keep.append(r); r.append(('TWK', k_))
+_hid3 = [r for r in _hid3 if r not in _twin_keep]
+stats['twin_row_stands_for_kept_card'] = sorted(f'{r[2]} | {r[1]} ({r[0]}) -> {r[-1][1]}' for r in _twin_keep)
+for r in _twin_keep: r.pop()
+_TWROW = {r[0]: TWK[fym_key(r)[0]] for r in _twin_keep}
 stats['hidden_in_fym_out'] = sorted(f'{r[2]} | {r[1]} ({r[0]})' for r in _hid3)
 G = [r for r in G if r not in _hid3]
 if _hid3: log(f'{len(_hid3)} gallery cards out because FYM hides the mat: ' + '; '.join(stats['hidden_in_fym_out']))
@@ -191,6 +203,23 @@ stats['held_rows'] = sorted(f'{GI[i_][2]} | {GI[i_][1]}' for i_ in HOLDI if i_ i
 G = [r for r in G if r[0] not in HOLDI]
 for r in G:
     while len(r) < 16: r.append(0 if len(r) < 14 else '')
+# --- 2b2. (FYM 1.25.19, Dec 10 2026; Tiffany settled Nov 8 / Dec 8 + Dec 10 ~2:30pm) one card per design: a row whose FYM mat is a
+# merged card (M.tw, builder/fym_fix_dec10/twins12519.py; its twin is hidden in FYM, so its row left in 2a3) gets FYM's sub-line
+# ('Neoprene and leatherette available', field 14), a labelled main button (field 16, e.g. 'Shop neoprene') and one labelled button
+# per other listing (field 15 = flat [label, url, label, url, ...]); sold out (13) only when every listing is.
+stats['twins_one_card'] = []
+for r in G:
+    k_ = _TWROW.get(r[0]) or fym_key(r)[0]; o_ = M.get(k_) if k_ else None
+    if not o_ or not o_.get('tw') or r[4]: continue
+    if r[0] in _TWROW: r[3] = AA.autoapply(o_['u'])[0] if good_link(o_.get('u')) else r[3]   # the row stands for the kept card: its main link is the kept listing
+    _lab = lambda kk, l: ('Sold out \u00b7 ' if M[kk].get('oos') else 'Shop ') + l.lower()
+    r[14] = o_.get('alt') or ''
+    while len(r) < 17: r.append('')
+    r[16] = _lab(o_['tw'][0][1], o_['tw'][0][0])
+    r[15] = [x_ for l_, kk in o_['tw'][1:] if M.get(kk, {}).get('u') for x_ in (_lab(kk, l_), AA.autoapply(M[kk]['u'])[0])]
+    r[13] = 1 if all(M[kk].get('oos') for _, kk in o_['tw'] if kk in M) else 0
+    stats['twins_one_card'].append(f"{r[2]} | {r[1]}: " + ' + '.join(l_ for l_, _ in o_['tw']))
+if stats['twins_one_card']: log(f"{len(stats['twins_one_card'])} cards offer both materials (one card per design)")
 try:
     import numpy as _np
     from PIL import Image as _Im
@@ -220,7 +249,9 @@ if DATA_COMMIT or os.environ.get('MMG_LINKCHECK', '1') != '0':
     _L = {}
     for r in G:
         if r[3]: _L.setdefault(r[3], []).append(f'{r[2]} | {r[1]} ({r[0]})')
-        if len(r) > 15 and r[15] and r[15][1]: _L.setdefault(r[15][1], []).append(f'{r[2]} | {r[1]} (second shop link)')
+        if len(r) > 15 and r[15]:
+            for _j in range(1, len(r[15]), 2):
+                if r[15][_j]: _L.setdefault(r[15][_j], []).append(f'{r[2]} | {r[1]} ({r[15][_j - 1]})')
     def _chk(u):
         for _t in range(3):
             o = subprocess.run(['curl', '-sSL', '-g', '-o', '/dev/null', '-m', '40', '--max-redirs', '10', '-A', 'Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1', '-w', '%{http_code}', u], capture_output=True, text=True).stdout.strip()
@@ -258,7 +289,7 @@ else:
     out = out[:m_.start(2)] + data + out[m_.end(2):]
 OLD_CARD = "function card(x,i){var shop=x[3]?'<a class=\"mmg-shop\" href=\"'+esc(x[3])+'\" target=\"_blank\" rel=\"sponsored noopener\">Shop the mat</a>'"
 assert OLD_CARD in out, 'card() changed in build_v5.py: update build_v6.py'
-out = out.replace(OLD_CARD, "function card(x,i){var shop=x[3]?'<a class=\"mmg-shop\" href=\"'+esc(x[3])+'\" target=\"_blank\" rel=\"sponsored noopener\">'+(x[13]?'Sold out \\u00b7 see the mat':'Shop the mat')+'</a>'")
+out = out.replace(OLD_CARD, "function card(x,i){var shop=x[3]?'<a class=\"mmg-shop\" href=\"'+esc(x[3])+'\" target=\"_blank\" rel=\"sponsored noopener\">'+(x[16]||(x[13]?'Sold out \\u00b7 see the mat':'Shop the mat'))+'</a>'")
 OLD_IMG = "return '<li class=\"mmg-card\" data-b=\"'"
 assert OLD_IMG in out
 out = out.replace("var img='<img src=", "var img=(x[13]&&!x[4]?'<em class=\"mmg-pill\">Sold out</em>':'')+'<img src=", 1)
@@ -266,7 +297,7 @@ out = out.replace(OLD_IMG, "return '<li class=\"mmg-card'+(x[13]&&!x[4]?' is-sol
 OLD_NAME = "<span class=\"mmg-name\">'+esc(x[1])+'</span>'"
 assert OLD_NAME in out, 'card name markup changed'
 out = out.replace(OLD_NAME, OLD_NAME + "+(x[14]?'<span class=\"mmg-also\">'+esc(x[14])+'</span>':'')", 1)
-out = out.replace("+shop+'</div></li>'", "+shop+(x[15]&&x[15][1]&&!x[4]?'<a class=\"mmg-shop mmg-shop2\" href=\"'+esc(x[15][1])+'\" target=\"_blank\" rel=\"sponsored noopener\">'+esc(x[15][0])+'</a>':'')+'</div></li>'", 1)
+out = out.replace("+shop+'</div></li>'", "+shop+(x[15]&&!x[4]?x[15].map(function(v,j){return j%2&&v?'<a class=\"mmg-shop mmg-shop2\" href=\"'+esc(v)+'\" target=\"_blank\" rel=\"sponsored noopener\">'+esc(x[15][j-1])+'</a>':''}).join(''):'')+'</div></li>'", 1)  # Dec 10: field 15 = flat [label, url, ...] (one per other listing)
 assert 'mmg-shop2' in out, 'card end markup changed'
 CSS6 = '.mmg-also{display:block;font-size:.82em;color:#6f655d;font-style:italic;margin-top:.15em}.mmg-shop2{margin-top:2px!important;padding-top:2px!important;font-size:.78em!important}.mmg-img{position:relative}.mmg-pill{position:absolute;top:8px;left:8px;z-index:2;background:#9a8f86;color:#fff;font-style:normal;font-weight:700;font-size:10px;line-height:1;letter-spacing:.12em;text-transform:uppercase;padding:5px 9px;border-radius:10px;box-shadow:0 1px 4px rgba(0,0,0,.18);pointer-events:none}.mmg-card.is-sold .mmg-img img{opacity:.82}\n'
 out = out.replace('</style>', CSS6 + '</style>', 1)

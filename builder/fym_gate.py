@@ -2117,6 +2117,14 @@ try:
     _r174 = _sp174.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'scripts', 'checks', 'album_picks_in_fym.py'), os.path.join(B, 'index.html')], capture_output=True, text=True, cwd=os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
     if _r174.returncode: F.append('[174] ' + ' | '.join(l for l in _r174.stdout.splitlines() if l.startswith('FAIL')))
 except Exception as _e174: print('FYM GATE WARNING [174] check did not run:', _e174)
+# [176] Dec 10 2026 (Tiffany, settled Nov 8 / Dec 8; 1.25.18 left 30 neoprene/leatherette twins as two same-named listings): one card per
+# design. FAIL when two visible mats of one brand share a display name, or a merged card does not offer every listing (shop links).
+try:
+    import subprocess as _sp176
+    _r176 = _sp176.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'scripts', 'checks', 'fym_twin_names.py'), os.path.join(B, 'index.html')], capture_output=True, text=True)
+    F += ['[176] ' + l[5:] for l in _r176.stdout.splitlines() if l.startswith('FAIL ')]
+    if _r176.returncode and not any(l.startswith('FAIL ') for l in _r176.stdout.splitlines()): F.append('[176] fym_twin_names did not run: ' + (_r176.stderr or '')[-200:])
+except Exception as _e176: F.append(f'[176] fym_twin_names did not run: {_e176}')
 # [175] Dec 7 2026 (Tiffany: Find Your Mat-ch takes too long to load; LOAD-TIME-PLAN-dec07.md step 1): the page must start on its own code plus the
 # first screen's photos. FAIL if the website copy (or the artifact copy) has more than 3 blocking <script src> tags, or its first-screen download
 # (gzipped index + the gzipped first chunks; the rankings and every other chunk load later) is over 2 MB, or a chunk / sidecar file is missing,
