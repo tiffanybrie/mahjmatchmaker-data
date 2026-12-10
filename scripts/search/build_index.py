@@ -540,6 +540,23 @@ def main():
         for _kind, _k, _old, _new in json.load(open(_sp)).get('scrubbed', []):
             if _kind == 'mat' and _k in _byk:
                 aliases.setdefault((norm(_old), brand_key(R[rowkey[_byk[_k]]][2])), _byk[_k])
+    # Dec 10 2026 (FYM 1.25.19, config/fym-twins-dec10-v12519.json): one card per design. A caption naming a hidden twin or the old
+    # same-product listing ('Very Merry Wreath Premium', 'Emerald Mirage Leatherette') lands on the design's one gallery card.
+    _tp = os.path.join(ROOT, 'config', 'fym-twins-dec10-v12519.json')
+    if os.path.exists(_tp):
+        try:
+            _h = open(FYM_HTML, encoding='utf-8').read(); _FM = json.JSONDecoder().raw_decode(_h, _h.index('const D=') + 8)[0]['mats']
+        except Exception:
+            _FM = {}
+        _olds = {}
+        for _sp in sorted(glob.glob(os.path.join(ROOT, 'config', 'fym-material-words-scrub-*.json'))):
+            for _kind, _k, _old, _new in json.load(open(_sp)).get('scrubbed', []):
+                if _kind == 'mat': _olds.setdefault(_k, []).append(_old)
+        for _g in json.load(open(_tp))['groups']:
+            _row = _byk.get(_g['keep']) or _byk.get(_g['hide'])
+            if not _row: continue
+            for _nm in [(_FM.get(_g['hide']) or {}).get('n')] + _olds.get(_g['hide'], []):
+                if _nm: aliases[(norm(_nm), brand_key(R[rowkey[_row]][2]))] = _row
     merged, merge_alias = gallery_merges(R, R_live)
     for k_, v_ in merge_alias.items():
         aliases.setdefault(k_, v_)
