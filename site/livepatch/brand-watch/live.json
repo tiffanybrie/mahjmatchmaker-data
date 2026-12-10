@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-09T18:27",
-  "block": "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@532f1dc8a7f7e8f577c856d66b8dd6a365997650/site/livepatch/brand-watch/block.html",
-  "published": "2026-12-09T18:27:00-05:00",
+  "version": "2026-12-09T20:41",
+  "block": "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@f1b1947ceaed6824767132ac6e73c67a75b28077/site/livepatch/brand-watch/block.html",
+  "published": "2026-12-09T20:41:30-05:00",
   "note": "Read by the /brand-watch page block (since Nov 20). To publish: commit a new site/livepatch/brand-watch/block.html, then set block to its pinned jsDelivr URL (40-char commit) and change version. Use scripts/site_brand_watch_publish.py."
 }
