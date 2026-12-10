@@ -62,6 +62,9 @@ def live_sets():
     except Exception: return set()
 
 
+CLOSED = {'live', 'archived', 'cancelled', 'done', 'launched'}
+
+
 def problems(only=None):
     """[10g] For every album whose newest review send is waiting on her (not live, last round not done):
     rec.hq_albums must be at/after that send, same url, same round; and when the HQ snapshot is newer than
@@ -96,9 +99,11 @@ def problems(only=None):
         elif int(h.get('round') or 0) < rnd: why = f"hq_albums says round {h.get('round')}, review is round {rnd}"
         if not why and st and st >= t:
             row = [r for r in snap.get('rows', []) if r.get('link') == url and r.get('you')]
-            it = [i for i in snap.get('items', []) if i.get('link') == url and i.get('stage') == 'review-sent']
+            # Dec 10 1:30pm sweep: Main moved Goat to stage 'launch-ready' at round 3 (album final, round 3 = social OK). Any open
+            # stage counts; only a closed one (live/archived/cancelled/done) means the send is not in front of her.
+            it = [i for i in snap.get('items', []) if i.get('link') == url and str(i.get('stage') or '') not in CLOSED]
             if not row: why = 'HQ Albums rows[] has no you:true row with this link (snapshot ' + snap.get('at', '?') + ')'
-            elif not it: why = 'HQ Albums items[] has no review-sent item with this link (snapshot ' + snap.get('at', '?') + ')'
+            elif not it: why = 'HQ Albums items[] has no open item with this link (snapshot ' + snap.get('at', '?') + ')'
             elif int(it[0].get('round') or 1) < rnd: why = f"HQ Albums item says round {it[0].get('round') or 1}, review is round {rnd}"
         if why:
             bad.append(f"[10g] {s}: review page not on HQ Albums (round {rnd}, sent {t.strftime('%b %d %H:%M')}): {why}. "
@@ -140,10 +145,10 @@ def snapshot(path):
     keep = lambda x, ks: {k: x.get(k) for k in ks if k in x}
     out = {'at': d.get('updatedAt') or d.get('rowsAt'), 'rowsAt': d.get('rowsAt'),
            'rows': [keep(r, ('name', 'link', 'date', 'you')) for r in d.get('rows', [])],
-           'items': [keep(i, ('name', 'link', 'stage', 'round', 'set', 'updated')) for i in d.get('items', []) if i.get('stage') == 'review-sent']}
+           'items': [keep(i, ('name', 'link', 'stage', 'round', 'set', 'updated')) for i in d.get('items', []) if i.get('link')]}
     os.makedirs(R + 'docs/status', exist_ok=True)
     json.dump(out, open(R + SNAP, 'w'), indent=1, ensure_ascii=False)
-    print(f'wrote {SNAP}: {len(out["rows"])} rows, {len(out["items"])} review-sent items, at {out["at"]}')
+    print(f'wrote {SNAP}: {len(out["rows"])} rows, {len(out["items"])} items, at {out["at"]}')
 
 
 if __name__ == '__main__':

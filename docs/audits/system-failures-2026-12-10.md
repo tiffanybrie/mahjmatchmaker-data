@@ -11,3 +11,7 @@
 - Mechanical fix (bbeeef06): scripts/checks/fym_live_check.py + album_gate [1L]: the album's FYM set and every record fym_mats key must be in the build site-app/live.json names (read via git; cannot read = FAIL, never pass). Main's fym_live.py drives review step 1 (ticks only when live); it now falls back to git when jsDelivr is blocked. build_review prints [1L] as a NOTE so a review page can still be built, with step 1 not done.
 - Ran across every album (24 colour-card sets vs live 1.25.17): Year of the Goat is the only false one.
 - Fix for Goat itself: FYM 1.25.18 (Goat tile set + Goat mat), building now; [1L] turns PASS only when live.json points at it.
+
+## Sweep 1:23pm: album_gate [10g] false alarm on Year of the Goat round 3
+- HQ Albums had Goat at round 3 with stage 'launch-ready' (Main: album final, round 3 = social OK); [10g] only accepted stage 'review-sent' and the snapshot dropped every other item.
+- Fixed: any open stage counts (closed = live/archived/cancelled/done/launched); snapshot keeps every item with a link. Tested: PASS on real data, FAIL when the Goat item is set to 'live'.

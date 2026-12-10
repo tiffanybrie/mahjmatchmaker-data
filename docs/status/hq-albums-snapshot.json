@@ -1,9 +1,9 @@
 {
- "at": "2026-12-10T16:20:00Z",
- "rowsAt": "2026-12-10T16:20:00Z",
+ "at": "2026-12-10T17:12:00Z",
+ "rowsAt": "2026-12-10T17:12:00Z",
  "rows": [
   {
-   "name": "Year of the Goat (Oh My Mahjong), round 2",
+   "name": "Year of the Goat (Oh My Mahjong): launch graphics for your OK",
    "link": "https://claude.ai/artifact/VgpzmV33BfyPFPxaNYsvdF",
    "date": "now",
    "you": true
@@ -38,12 +38,30 @@
  ],
  "items": [
   {
+   "name": "Album Calendar: every album by week, with readiness",
+   "link": "https://claude.ai/artifact/TGMRNYPC8dH63SnjGx5tes",
+   "stage": "weeks proposed",
+   "updated": "2026-11-11T19:40:00Z"
+  },
+  {
+   "name": "Deco (Mulberry) (Bam Bird Boutique)",
+   "link": "https://claude.ai/artifact/FAiTL4JE8X4sjekeK8VJuE",
+   "stage": "live",
+   "updated": "2026-12-10T02:45:00Z"
+  },
+  {
+   "name": "Beaumont (Oh My Mahjong)",
+   "link": "https://claude.ai/artifact/LuNqD4N6YFHqqCKi5emnNC",
+   "stage": "live",
+   "updated": "2026-12-10T02:45:00Z"
+  },
+  {
    "name": "Year of the Goat (Oh My Mahjong)",
    "link": "https://claude.ai/artifact/VgpzmV33BfyPFPxaNYsvdF",
-   "stage": "review-sent",
-   "round": 2,
+   "stage": "launch-ready",
+   "round": 3,
    "set": "year-of-the-goat",
-   "updated": "2026-12-10T16:20:00Z"
+   "updated": "2026-12-10T17:12:00Z"
   },
   {
    "name": "Oasis (Oh My Mahjong) + Starling mat",
@@ -54,10 +72,532 @@
    "updated": "2026-12-10T16:20:00Z"
   },
   {
+   "name": "Origami (Timber) (Bam Bird Boutique)",
+   "link": "https://claude.ai/artifact/NdCHw9he47aFJfTDxKMMLM",
+   "stage": "cards",
+   "updated": "2026-12-02T02:35:00Z"
+  },
+  {
+   "name": "Holiday albums: Grinch Green, Nivalee Blue, Après Ski, Dear Santa, Spirit of Christmas",
+   "link": "https://claude.ai/artifact/Wb8hHKV7d217u19UNReQTo",
+   "stage": "cards",
+   "updated": "2026-11-22T03:30:00Z"
+  },
+  {
+   "name": "Cabana Club + Après-Ski (Charleston Mahjong Club): double album",
+   "link": "https://claude.ai/artifact/TGMRNYPC8dH63SnjGx5tes",
+   "stage": "swiped",
+   "updated": "2026-12-10T02:45:00Z"
+  },
+  {
+   "name": "Late holiday mats + Santa Baby yeses in the holiday albums",
+   "link": "https://www.mahjmatchmaker.com/holiday-mahjong-matches",
+   "stage": "live",
+   "updated": "2026-11-04T21:00:00Z"
+  },
+  {
+   "name": "Deco (Indigo) (Bam Bird Boutique)",
+   "link": "https://claude.ai/artifact/A54V27DoUEgpgKitTFVjk8",
+   "stage": "live",
+   "updated": "2026-12-10T02:45:00Z"
+  },
+  {
+   "name": "Deco (Lagoon) (Bam Bird Boutique)",
+   "link": "https://www.mahjmatchmaker.com/deco-lagoon-mahjong-tile-matches",
+   "stage": "live",
+   "updated": "2026-12-10T02:45:00Z"
+  },
+  {
+   "name": "Mat swipe-book hearts into tile albums (Larkspur first)",
+   "link": "https://www.mahjmatchmaker.com/mahjong-tile-matches",
+   "stage": "live",
+   "updated": "2026-11-11T02:50:00Z"
+  },
+  {
+   "name": "Petalée (Virora Mahjong)",
+   "link": "https://claude.ai/artifact/RTtaTzgkN2ssmiAP3FxvJF",
+   "stage": "cards",
+   "updated": "2026-11-11T02:50:00Z"
+  },
+  {
+   "name": "Sunday Tile Set (Sunday Mahjong)",
+   "link": "https://www.mahjmatchmaker.com/sunday-tile-set-mahjong-tile-matches",
+   "stage": "live",
+   "updated": "2026-10-21"
+  },
+  {
+   "name": "December 1994 (Sunday Mahjong)",
+   "link": "https://www.mahjmatchmaker.com/holiday-mahjong-matches",
+   "stage": "live",
+   "updated": "2026-11-10T02:45:00Z"
+  },
+  {
+   "name": "Papaya Spritz (Oh My Mahjong)",
+   "link": "https://www.mahjmatchmaker.com/papaya-spritz-mahjong-tile-matches",
+   "stage": "live",
+   "updated": "2026-10-21"
+  },
+  {
+   "name": "Brownstone Bloom tiles (Anders Ruff)",
+   "link": "https://www.mahjmatchmaker.com/brownstone-bloom-mahjong-tile-matches",
+   "stage": "live",
+   "updated": "2026-11-01"
+  },
+  {
+   "name": "From the Vault: Spring Love (retired OMM)",
+   "link": "https://www.mahjmatchmaker.com/spring-love-mahjong-tile-matches",
+   "stage": "live",
+   "updated": "2026-10-21"
+  },
+  {
+   "name": "From the Vault: Lilac Soiree (retired OMM)",
+   "link": "https://www.mahjmatchmaker.com/lilac-soiree-mahjong-tile-matches",
+   "stage": "live",
+   "updated": "2026-10-21"
+  },
+  {
+   "name": "From the Vault: Preppy Soiree (retired OMM)",
+   "link": "https://www.mahjmatchmaker.com/preppy-soiree-mahjong-tile-matches",
+   "stage": "live",
+   "updated": "2026-10-21"
+  },
+  {
+   "name": "From the Vault: Shangri-la (retired OMM)",
+   "link": "https://www.mahjmatchmaker.com/shangri-la-mahjong-tile-matches",
+   "stage": "live",
+   "updated": "2026-10-21"
+  },
+  {
+   "name": "Holiday Mahjong Matches page + 34 album holiday sections",
+   "link": "https://www.mahjmatchmaker.com/holiday-mahjong-matches",
+   "stage": "live",
+   "updated": "2026-10-13"
+  },
+  {
+   "name": "Dear Santa (Anders Ruff)",
+   "link": "https://www.mahjmatchmaker.com/holiday-mahjong-matches",
+   "stage": "live",
+   "updated": "2026-10-13"
+  },
+  {
+   "name": "Rackin' Rudolph (Hip Hip Mahjong)",
+   "link": "https://www.mahjmatchmaker.com/holiday-mahjong-matches",
+   "stage": "live",
+   "updated": "2026-10-13"
+  },
+  {
+   "name": "Holly Jolly Rudolph Red (Bam! Let's Mahjong)",
+   "link": "https://www.mahjmatchmaker.com/holiday-mahjong-matches",
+   "stage": "live",
+   "updated": "2026-10-15"
+  },
+  {
+   "name": "Holly Jolly Grinch Green (Bam! Let's Mahjong)",
+   "link": "https://www.mahjmatchmaker.com/holiday-mahjong-matches",
+   "stage": "live",
+   "updated": "2026-10-13"
+  },
+  {
+   "name": "Holly Jolly Sugarplum Pink (Bam! Let's Mahjong)",
+   "link": "https://www.mahjmatchmaker.com/holiday-mahjong-matches",
+   "stage": "live",
+   "updated": "2026-10-15"
+  },
+  {
+   "name": "Nivalee Glacier Blue (Virora Mahjong)",
+   "link": "https://www.mahjmatchmaker.com/holiday-mahjong-matches",
+   "stage": "live",
+   "updated": "2026-10-13"
+  },
+  {
+   "name": "Nutcracker Ballet (Mahj Squad)",
+   "link": "https://www.mahjmatchmaker.com/holiday-mahjong-matches",
+   "stage": "live",
+   "updated": "2026-10-13"
+  },
+  {
+   "name": "Après Ski Club (Charleston Mahjong Club)",
+   "link": "https://www.mahjmatchmaker.com/holiday-mahjong-matches",
+   "stage": "live",
+   "updated": "2026-10-13"
+  },
+  {
+   "name": "Tinselle Emerald (Virora Mahjong)",
+   "link": "https://www.mahjmatchmaker.com/holiday-mahjong-matches",
+   "stage": "live",
+   "updated": "2026-11-11T02:50:00Z"
+  },
+  {
+   "name": "Tinselle Ruby (Virora Mahjong)",
+   "link": "https://www.mahjmatchmaker.com/holiday-mahjong-matches",
+   "stage": "live",
+   "updated": "2026-11-05T02:55:00Z"
+  },
+  {
+   "name": "OMM holiday mats: Merry Mahjong, Miracle, Twilight Waltz",
+   "link": "https://claude.ai/artifact/2P1oLA6G2NLu6EER2AVY18",
+   "stage": "swiped",
+   "updated": "2026-11-17T06:58:00Z"
+  },
+  {
+   "name": "Peace Love holiday mats (13)",
+   "link": "https://claude.ai/artifact/AuKT7i6bNL2S4ijy6vCwmB",
+   "stage": "swiped",
+   "updated": "2026-11-17T06:58:00Z"
+  },
+  {
+   "name": "Santa Baby's Cocktail Hour (Splash of Color mat)",
+   "link": "https://claude.ai/artifact/UR5b8BGefbWLCPhTduFcLn",
+   "stage": "live",
+   "updated": "2026-11-05T02:55:00Z"
+  },
+  {
    "name": "Peace Love Spirit of Christmas + Merry Nutcracker tiles",
    "link": "https://claude.ai/artifact/AiTYR3xZrKeLkyE8pwsHGL",
    "stage": "review-sent",
    "updated": "2026-12-02T02:35:00Z"
+  },
+  {
+   "name": "Amara (Oh My Mahjong)",
+   "link": "https://www.mahjmatchmaker.com/amara-mahjong-tile-matches",
+   "stage": "live",
+   "updated": "2026-10-11"
+  },
+  {
+   "name": "Birdie (Oh My Mahjong retired)",
+   "link": "https://www.mahjmatchmaker.com/birdie-mahjong-tile-matches",
+   "stage": "live",
+   "updated": "2026-10-11"
+  },
+  {
+   "name": "Coquette (LoveShackFancy x Oh My Mahjong)",
+   "link": "https://www.mahjmatchmaker.com/coquette-mahjong-tile-matches",
+   "stage": "live",
+   "updated": "2026-10-11"
+  },
+  {
+   "name": "Cypress (Mahjong Row & Co.)",
+   "link": "https://www.mahjmatchmaker.com/cypress-forest-mahjong-tile-matches",
+   "stage": "live",
+   "updated": "2026-10-11"
+  },
+  {
+   "name": "Dandy (Oh My Mahjong retired)",
+   "link": "https://www.mahjmatchmaker.com/dandy-mahjong-tile-matches",
+   "stage": "live",
+   "updated": "2026-10-11"
+  },
+  {
+   "name": "Drake (Oh My Mahjong)",
+   "link": "https://www.mahjmatchmaker.com/drake-mahjong-tile-matches",
+   "stage": "live",
+   "updated": "2026-10-11"
+  },
+  {
+   "name": "Emerald (Oh My Mahjong)",
+   "link": "https://www.mahjmatchmaker.com/emerald-mahjong-tile-matches",
+   "stage": "live",
+   "updated": "2026-11-02"
+  },
+  {
+   "name": "Gatsby (Oh My Mahjong)",
+   "link": "https://www.mahjmatchmaker.com/gatsby-mahjong-tile-matches",
+   "stage": "live",
+   "updated": "2026-10-11"
+  },
+  {
+   "name": "Gemma (Oh My Mahjong)",
+   "link": "https://www.mahjmatchmaker.com/gemma-mahjong-tile-matches",
+   "stage": "live",
+   "updated": "2026-10-11"
+  },
+  {
+   "name": "Glitterville (Oh My Mahjong retired)",
+   "link": "https://www.mahjmatchmaker.com/glitterville-mahjong-tile-matches",
+   "stage": "live",
+   "updated": "2026-10-11"
+  },
+  {
+   "name": "Glow Wild (Oh My Mahjong)",
+   "link": "https://www.mahjmatchmaker.com/glow-wild-mahjong-tile-matches",
+   "stage": "live",
+   "updated": "2026-10-11"
+  },
+  {
+   "name": "Heritage 2.0 (Oh My Mahjong)",
+   "link": "https://www.mahjmatchmaker.com/heritage-2-0-mahjong-tile-matches",
+   "stage": "live",
+   "updated": "2026-10-11"
+  },
+  {
+   "name": "Heritage (Oh My Mahjong)",
+   "link": "https://www.mahjmatchmaker.com/heritage-mahjong-tile-matches",
+   "stage": "live",
+   "updated": "2026-10-11"
+  },
+  {
+   "name": "Jade (Miss Mahjong)",
+   "link": "https://www.mahjmatchmaker.com/jade-mahjong-tile-matches",
+   "stage": "live",
+   "updated": "2026-10-11"
+  },
+  {
+   "name": "Jasmine (Oh My Mahjong)",
+   "link": "https://www.mahjmatchmaker.com/jasmine-mahjong-tile-matches",
+   "stage": "live",
+   "updated": "2026-10-11"
+  },
+  {
+   "name": "La Fete (Oh My Mahjong)",
+   "link": "https://www.mahjmatchmaker.com/la-fete-mahjong-tile-matches",
+   "stage": "live",
+   "updated": "2026-10-11"
+  },
+  {
+   "name": "Lagoon (Oh My Mahjong)",
+   "link": "https://www.mahjmatchmaker.com/lagoon-mahjong-tile-matches",
+   "stage": "live",
+   "updated": "2026-10-11"
+  },
+  {
+   "name": "Limoncello (Oh My Mahjong retired)",
+   "link": "https://www.mahjmatchmaker.com/limoncello-mahjong-tile-matches",
+   "stage": "live",
+   "updated": "2026-10-11"
+  },
+  {
+   "name": "Lola (Oh My Mahjong retired)",
+   "link": "https://www.mahjmatchmaker.com/lola-mahjong-tile-matches",
+   "stage": "live",
+   "updated": "2026-10-11"
+  },
+  {
+   "name": "Luminaire (Oh My Mahjong)",
+   "link": "https://www.mahjmatchmaker.com/luminaire-mahjong-tile-matches",
+   "stage": "live",
+   "updated": "2026-10-11"
+  },
+  {
+   "name": "Malachite (Miss Mahjong)",
+   "link": "https://www.mahjmatchmaker.com/malachite-mahjong-tile-matches",
+   "stage": "live",
+   "updated": "2026-10-11"
+  },
+  {
+   "name": "Moonlight (Oh My Mahjong)",
+   "link": "https://www.mahjmatchmaker.com/moonlight-mahjong-tile-matches",
+   "stage": "live",
+   "updated": "2026-10-11"
+  },
+  {
+   "name": "Nantucket (Oh My Mahjong)",
+   "link": "https://www.mahjmatchmaker.com/nantucket-mahjong-tile-matches",
+   "stage": "live",
+   "updated": "2026-10-11"
+  },
+  {
+   "name": "Osler (Oh My Mahjong)",
+   "link": "https://www.mahjmatchmaker.com/osler-mahjong-tile-matches",
+   "stage": "live",
+   "updated": "2026-10-11"
+  },
+  {
+   "name": "Palm Royale (Oh My Mahjong)",
+   "link": "https://www.mahjmatchmaker.com/palm-royale-mahjong-tile-matches",
+   "stage": "live",
+   "updated": "2026-10-11"
+  },
+  {
+   "name": "Pearlescent (Oh My Mahjong)",
+   "link": "https://www.mahjmatchmaker.com/pearlescent-mahjong-tile-matches",
+   "stage": "live",
+   "updated": "2026-11-02"
+  },
+  {
+   "name": "Pippa (Oh My Mahjong)",
+   "link": "https://www.mahjmatchmaker.com/pippa-mahjong-tile-matches",
+   "stage": "live",
+   "updated": "2026-10-11"
+  },
+  {
+   "name": "Seabreeze (Oh My Mahjong)",
+   "link": "https://www.mahjmatchmaker.com/seabreeze-mahjong-tile-matches",
+   "stage": "live",
+   "updated": "2026-10-11"
+  },
+  {
+   "name": "Sierra (Oh My Mahjong)",
+   "link": "https://www.mahjmatchmaker.com/sierra-mahjong-tile-matches",
+   "stage": "live",
+   "updated": "2026-10-11"
+  },
+  {
+   "name": "Smith (Oh My Mahjong)",
+   "link": "https://www.mahjmatchmaker.com/smith-mahjong-tile-matches",
+   "stage": "live",
+   "updated": "2026-10-11"
+  },
+  {
+   "name": "Solara (Oh My Mahjong)",
+   "link": "https://www.mahjmatchmaker.com/solara-mahjong-tile-matches",
+   "stage": "live",
+   "updated": "2026-10-11"
+  },
+  {
+   "name": "Sorbet (Oh My Mahjong retired)",
+   "link": "https://www.mahjmatchmaker.com/sorbet-mahjong-tile-matches",
+   "stage": "live",
+   "updated": "2026-10-11"
+  },
+  {
+   "name": "Sunset (Oh My Mahjong retired)",
+   "link": "https://www.mahjmatchmaker.com/sunset-mahjong-tile-matches",
+   "stage": "live",
+   "updated": "2026-10-11"
+  },
+  {
+   "name": "Talulah (Oh My Mahjong)",
+   "link": "https://www.mahjmatchmaker.com/talulah-mahjong-tile-matches",
+   "stage": "live",
+   "updated": "2026-10-11"
+  },
+  {
+   "name": "Taylor (Oh My Mahjong retired)",
+   "link": "https://www.mahjmatchmaker.com/taylor-mahjong-tile-matches",
+   "stage": "live",
+   "updated": "2026-10-11"
+  },
+  {
+   "name": "Classic Tortoise (Bam Bird Boutique)",
+   "link": "https://www.mahjmatchmaker.com/tortoise-mahjong-tile-matches",
+   "stage": "live",
+   "updated": "2026-10-11"
+  },
+  {
+   "name": "Willow (Oh My Mahjong)",
+   "link": "https://www.mahjmatchmaker.com/willow-mahjong-tile-matches",
+   "stage": "live",
+   "updated": "2026-10-11"
+  },
+  {
+   "name": "Green Light Gatsby (Anders Ruff)",
+   "link": "https://claude.ai/artifact/PNi1a7ckEZKQwxDs88sVJ7",
+   "stage": "swiped",
+   "updated": "2026-11-09T02:50:00Z"
+  },
+  {
+   "name": "Thin albums (Sorbet, Sunset, Limoncello, Gemma, Taylor, Jasmine, Nantucket, Pippa, Osler)",
+   "link": "https://claude.ai/artifact/UQy4YpGD2RR5Z1WqswJWYM",
+   "stage": "live",
+   "updated": "2026-11-02"
+  },
+  {
+   "name": "Bespoke Garden Glow - Sunshine Glow",
+   "link": "https://bespokemahjong.com/products/sunshineglow",
+   "stage": "needs-tnt",
+   "updated": "2026-11-05T02:55:00Z"
+  },
+  {
+   "name": "Juniper (Oh My Mahjong)",
+   "link": "https://www.mahjmatchmaker.com/juniper-mahjong-tile-matches",
+   "stage": "live",
+   "updated": "2026-11-11T02:50:00Z"
+  },
+  {
+   "name": "Bespoke It's a Vibe Glitter Glow Green",
+   "link": "https://www.bespokemahjong.com/products/coming-this-november-mahjong-its-a-vibe-glitter-glow-green",
+   "stage": "needs-tnt",
+   "updated": "2026-11-03T23:15:00Z"
+  },
+  {
+   "name": "Playing For Keeps mat (Mahj Mood)",
+   "link": "https://claude.ai/artifact/JTgtEfAAdS6qrDJUhvPB3n",
+   "stage": "needs-swipe",
+   "updated": "2026-11-05T23:05:00Z"
+  },
+  {
+   "name": "Middle & Main Clearwater Dockside",
+   "link": "https://www.middleandmainmahjong.com/products/clearwater-dockside-tiles-a-southern-lake-inspired-mahjong-set",
+   "stage": "needs-tnt",
+   "updated": "2026-11-05T23:05:00Z"
+  },
+  {
+   "name": "Le Bandana Pink & Green mat (Fait à Main)",
+   "link": "https://claude.ai/artifact/EMbrWBQp3ah2GGH62dfZB3",
+   "stage": "needs-swipe",
+   "updated": "2026-11-06T14:10:00Z"
+  },
+  {
+   "name": "Splash of Color new mats (optional)",
+   "link": "https://claude.ai/artifact/SNED3mKhfnp41Y5m6BZEUS",
+   "stage": "needs-swipe",
+   "updated": "2026-11-06T23:20:00Z"
+  },
+  {
+   "name": "Texas Mon Amour Cream mat (Fait à Main)",
+   "link": "https://claude.ai/artifact/SQ95amcyW1VY8K5pNkDJZC",
+   "stage": "needs-swipe",
+   "updated": "2026-11-08T04:20:00Z"
+  },
+  {
+   "name": "Mahj Pit The Raven Tiles - Large",
+   "link": "https://mahjpit.co/products/the-raven-tiles-large",
+   "stage": "needs-tnt",
+   "updated": "2026-11-11T23:05:00Z"
+  },
+  {
+   "name": "Missed mats for 43 live albums (yes-only)",
+   "link": "https://claude.ai/artifact/C9RNQPxnYr7MdFiDNgoXmJ",
+   "stage": "cards",
+   "updated": "2026-11-08T02:50:00Z"
+  },
+  {
+   "name": "Let's Mahj On Let's Golf! in Celadon Mist",
+   "link": "https://www.letsmahj-on.com/products/lets-golf-celedon-mist",
+   "stage": "needs-tnt",
+   "updated": "2026-11-09T23:15:00Z"
+  },
+  {
+   "name": "Let's Mahj On Let's Golf! in Magnolia Blush",
+   "link": "https://www.letsmahj-on.com/products/lets-golf-celedon-mist-copy",
+   "stage": "needs-tnt",
+   "updated": "2026-11-09T23:15:00Z"
+  },
+  {
+   "name": "Yellow Mountain Imports Aristo-Cat",
+   "link": "https://www.ymimports.com/products/us-af036-a",
+   "stage": "needs-colourcard",
+   "updated": "2026-11-10T14:05:00Z"
+  },
+  {
+   "name": "Mahjong Studios Easter Morning",
+   "link": "https://mahjongstudios.com/products/easter-morning-christian-mahjong-tile-set",
+   "stage": "needs-tnt",
+   "updated": "2026-11-12"
+  },
+  {
+   "name": "Mahjong Studios Some Bunny",
+   "link": "https://mahjongstudios.com/products/some-bunny-easter-mahjong-tile-set",
+   "stage": "needs-tnt",
+   "updated": "2026-11-12"
+  },
+  {
+   "name": "Sadie Jane (Oh My Mahjong)",
+   "link": "https://claude.ai/artifact/B9DYMfdvxG3473xRz1rzKk",
+   "stage": "live",
+   "updated": "2026-12-01T02:30:00Z"
+  },
+  {
+   "name": "Let's Mahj On Let's Get Wild!",
+   "link": "https://www.letsmahj-on.com/products/lets-get-wild",
+   "stage": "needs-tnt",
+   "updated": "2026-11-18T23:20:00Z"
+  },
+  {
+   "name": "Let's Mahj On Let's Stir Things Up!",
+   "link": "https://www.letsmahj-on.com/products/lets-stir-things-up",
+   "stage": "needs-tnt",
+   "updated": "2026-11-18T23:20:00Z"
   }
  ]
 }

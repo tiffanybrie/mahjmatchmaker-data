@@ -1,301 +1,245 @@
 {
- "readAt": "2026-12-10T01:25:00Z",
- "by": "rebuild sweep 8:23pm",
- "now": {
-  "albumFocus": [
-   {
-    "due": "Waiting on you",
-    "text": "Spirit of Christmas (Day 11; new Christmas-lights tile photo is on the review card) and Oasis + Starling review pages are waiting for your Done."
-   },
-   {
-    "due": "Started, stalled (Claude)",
-    "text": "Cabana Club + Apres-Ski double album: page not live and its Mon Dec 7 slot passed. Claude moves the slot (realistic Mon Dec 14) unless you approve a sample card first."
-   },
-   {
-    "due": "Claude building",
-    "text": "Deco Indigo / Mulberry / Lagoon launch-row posts and the Beaumont middle carousel go on HQ Social for your look. Pinterest is paused (your Dec 9)."
-   },
-   {
-    "due": "Live",
-    "text": "Beaumont, Deco Indigo, Deco Lagoon, Deco Mulberry and Sadie Jane are live and on /links."
-   },
-   {
-    "due": "Banked / not started",
-    "text": "Origami Timber, Sunday Blues (restock after the holidays), Peace Love Christmas tiles, Mahj Pit Confetti (low priority), OMM Year of the Goat (preorder Thu Dec 10)."
-   }
-  ],
-  "albumFocusAt": "2026-12-09T17:36:00Z",
-  "archivedTen": [
-   {
-    "archivedAt": "2026-12-09T15:20:00-05:00",
-    "id": "handoff-2026-12-01-old-main-to-main-month-roll",
-    "reason": "Claude plumbing (code page month roll), never her item. Main does it."
-   },
-   {
-    "archivedAt": "2026-12-09T11:36:00-05:00",
-    "id": "hero-phone-check-dec09",
-    "reason": "Tiffany Dec 9 11:34am: the hero is not live yet, so it must not be on her list until she can actually check it. Re-added only after Claude confirms it on the live site."
-   },
-   {
-    "archivedAt": "2026-12-09T11:10:00-05:00",
-    "id": "watchdog-repo-write-dec09",
-    "reason": "Tiffany Dec 9 11:08am: remove it, it shouldn't be there."
-   },
-   {
-    "archivedAt": "2026-12-09T10:36:00-05:00",
-    "id": "sale-questions-dec08",
-    "reason": "Tiffany Dec 9 10:30am: sales go in the sale section without asking."
-   },
-   {
-    "archivedAt": "2026-12-09T10:36:00-05:00",
-    "id": "group-posts-dec08",
-    "reason": "Tiffany Dec 9 10:29am: post Sweet Jojo's intro to Facebook (Claude posted it)."
-   },
-   {
-    "archivedAt": "2026-12-09T10:36:00-05:00",
-    "id": "paypal-unknown-payers",
-    "reason": "Tiffany Dec 9: Kathrine Zell = Let's Mahj On; only Oct-Dec onward is reconciled."
-   }
-  ],
-  "brain": {
-   "at": "2026-12-09T21:55:00Z",
-   "date": "2026-12-09",
-   "head": "Wed Dec 9, 4:55pm ET. GOOGLE: Oh My Mahjong DROPPED today. The 1pm signed-out check (desktop app browser, 12:58pm) found MAHJMATCH not named in the AI Overview for 'Oh My Mahjong promo code' or 'coupon code'. Yesterday at 1pm it was named FIRST in both. The other 17 brands held. Money: Dec 8 closed at $791.30 from 30 orders.",
-   "lines": [
-    {
-     "label": "Google: why OMM fell (Main's read)",
-     "text": "Google swapped its sources for OMM today (Instagram creators, Reddit, Mockingbird instead of us). Our OMM page has never been strong in regular results for OMM searches (not on page 1, or 8th). Google has not re-read our OMM page since Dec 7 4:52pm (Search Console, read 4:55pm today), so the Dec 7 5:10pm save is still unread. The next 1pm check (Thu) shows whether it bounced back; the date stays frozen (one-request rule)."
-    },
-    {
-     "label": "Google: AI Overview, signed out (1pm run)",
-     "text": "MAHJMATCH named in 17 of 20 searches (first in 13). Missing: Oh My Mahjong (promo + coupon) and I Love Mahj. AI Mode and 'discount code' searches are not in the daily check yet: the paste for Claude Code is in your chat."
-    },
-    {
-     "label": "Money",
-     "text": "Today at 10:50am: $93.71 from 5 orders. Yesterday Dec 8: $791.30 from 30 orders. Last 7 days $6,027.64 vs $3,086.29 the 7 before."
-    },
-    {
-     "label": "Code pages / indexing (3:47pm sitting)",
-     "text": "Requested today: Noli June 3:53pm, Mah Jongg Maven 3:56pm (both at the standard). 42 of 47 code pages at the standard; the other 5 (Averill, I Love Mahj, Sunday Mahjong, The Mahjong Press, Wren Mats) are Main's hand work. Next sitting Thu Dec 10 3:47pm ET."
-    }
-   ],
-   "next": "Thu Dec 10 after the 1pm Google run"
-  },
-  "detail": "Wed Dec 9: the Bam! Let's W-9, and a look at the live homepage hero on your iPhone.",
-  "fyi": [
-   {
-    "at": "2026-12-10T05:00:00Z",
-    "text": "Hourly watchdog could not save to the repo (GitHub access denied for tiffanybrie/mahjmatchmaker-data); its Dec 10 notes are only in its own copy. Rebuild sweep: please log that there are no new rounds past ROUND 10."
-   },
-   "Find Your Mat-ch 1.25.16 is LIVE (Wed 2:05pm): it opens in about 2 seconds instead of about 30, and a link like mahjmatchmaker.com/find-your-match?set=beaumont opens straight on that tile set. Checked by a separate QA pass at phone and desktop size, and on the live page.",
-   "New homepage hero is live (Wed 11:45am): new tagline, bigger phone, Mahjong Co. off the logo strip, menu says Match Albums.",
-   "Virora PayPal chargeback (case PP-R-ZPD-655984811, $101.34, PayPal response due Dec 11), check #3 Wed Dec 9 12:20pm ET: still no reply from Emily (her last message was Dec 2). PayPal case is still open and awaiting your response (their Dec 9 reminder). Claude sent Emily a polite reply from mahjmatchmaker@ in Gmail web: we must respond to PayPal and will on Dec 10, and if she drops the chargeback it avoids a formal dispute and her fee; we agree the payment is valid. Next: Dec 10 Claude answers PayPal with the receipt (transaction 8P099846X5402882S).",
-   "Payouts: October still owed $1,588.45 from 13 brands; $185.20 of the PayPal balance is October money safe to move. Payout Tracker https://claude.ai/artifact/Q3r6wMhYLqoyJSYnfKmtH2",
-   "Main's list: 55 open, 1 finished today (0-of-10 Google line), oldest waiting since Nov 19.",
-   "Hand-offs open over a day: 56 (oldest: merge the two HQ cleanups to her rules, waiting on the main chat)"
-  ],
-  "fyiAt": "2026-12-09T17:30:00-05:00",
-  "next": [
-   "Main: 12 Tile Sets of Christmas: Day 9 (Sun 12/20) needs a Christmas set; Day 11 Spirit of Christmas reel after your album Done.",
-   "Main: OMM Year of the Goat: check the store for a standalone mat Thu after 11am ET; album after the preorder opens.",
-   "Main: Virora PayPal reply prepared Thu Dec 10 (due Fri); you are asked before anything is sent to PayPal."
-  ],
-  "nextAt": "2026-12-09T21:55:00Z",
-  "task": "Wed Dec 9: homepage hero live, Mahjong Co. off the logo strip, menu renamed Match Albums. Now: 12 Tile Sets of Christmas posts (run Sat Dec 12 - Thu Dec 24) and the launch-row middle posts, then OMM Year of the Goat prep for tomorrow's preorder. You: only the short list below.",
-  "taskAt": "2026-12-09T17:36:00Z",
-  "ten": [
-   {
-    "at": "2026-12-09T17:58:00Z",
-    "id": "social-review-dec09",
-    "ifNothing": "Nothing posts. The 12 Days start Sat 12/12 waits on these.",
-    "label": "Open the Social tab",
-    "minutes": 10,
-    "owner": "Tiffany",
-    "text": "Social tab: yes / skip / change on the posts waiting for you. First: the 12 Tile Sets of Christmas (Day 1 Sat 12/12 through Day 12 Wed 12/23, now re-dated), the new Beaumont middle carousel (v2 from your Dec 8 notes), and the Deco Indigo / Lagoon / Mulberry rows. On each yes Claude posts the carousels and stories through Planoly; reels with music come back to you with cover, caption and song.",
-    "url": "https://claude.ai/artifact/Cor6pKtesou4mFRQ41P6Ye"
-   },
-   {
-    "id": "w9-bam-lets-dec08",
-    "ifNothing": "Bam! Let's keeps holding your pending $114.30 until a W-9 is on file.",
-    "label": "",
-    "minutes": 5,
-    "owner": "Tiffany",
-    "text": "Bam! Let's asked for a W-9 (their Dec 1 payout email). Claude cannot enter your SSN/EIN, so please fill the IRS W-9 once and send it to them; keep the PDF for every other brand that asks.",
-    "url": ""
-   },
-   {
-    "id": "hero-phone-check-dec09b",
-    "ifNothing": "It stays as it is; Claude checked it at iPhone width on the live site.",
-    "label": "Open mahjmatchmaker.com",
-    "minutes": 2,
-    "owner": "Tiffany",
-    "text": "The new Find Your Mat-ch hero is live on mahjmatchmaker.com (since Wed 11:45am). Open it on your iPhone and tell Claude anything that looks off.",
-    "url": "https://www.mahjmatchmaker.com/"
-   }
-  ],
-  "tenNote": "Wed Dec 9 morning: only things that need you. Everything Claude owns is off your list.",
-  "updatedAt": "2026-12-09T21:55:00Z",
-  "vip": [
-   {
-    "label": "Open the preorder page",
-    "nid": "omm-year-of-the-goat-dec10",
-    "since": "2026-12-08T16:00:00Z",
-    "text": "OMM NEW: Year of the Goat Heirloom Collection, preorder TOMORROW Thu Dec 10, 10am CT / 11am ET. $2,500 (168 birchwood-and-acrylic tiles, lavender lacquered chest, coordinating mat, fan shufflers). The mat ships right away, the rest by end of March 2027; preorders are final. Burgundy fan shufflers are already live at $20 (mentors: TEACHMAHJSHUFFLERS). Announced by Elizabeth in Mahji Mentors Tue Dec 8 ~11am CT.",
-    "url": "https://ohmymahjong.com/products/year-of-the-goat-collection",
-    "why": "OMM news + Mahji Mentors group: always in front of you (your Dec 9 11:38am). Photos saved; album and swipe book are Claude's."
-   },
-   {
-    "label": "",
-    "nid": "handoff-2026-12-01-old-main-to-main-month-roll",
-    "since": "2026-12-01T14:05:00Z",
-    "text": "Code page month roll stalled; pages still show November",
-    "url": "",
-    "why": "Waiting on the main chat with a laptop and Chrome since Dec 1 9:05am ET."
-   }
-  ]
- },
- "moneyToday": {
-  "brands": [
-   {
-    "brand": "Britt Mills Design",
-    "commission": 0.06,
-    "note": "#16660 $25.83 sale, $0.06, 12:27am pending (Marketplace). Refund row #16660 -$25.83 / -$0.06 at 6:21pm, not counted as a sale.",
-    "orders": 1
-   },
-   {
-    "brand": "Miss Mahjong",
-    "commission": 44.55,
-    "note": "GoAffPro email #26646 $445.50 sale, $44.55, 7:08am.",
-    "orders": 1
-   },
-   {
-    "brand": "Bam Bird Boutique",
-    "commission": 33.3,
-    "note": "#39339 $333 sale, $33.30, 8:25am pending (her screenshot 10:19am). 2 NEW orders, amounts ?: tracked emails 1:23pm and 2:18pm (approval emails 11:25am and 3:09pm are approvals, not new orders).",
-    "orders": 3
-   },
-   {
-    "brand": "My Fair Mahjong",
-    "commission": 146.75,
-    "note": "#80937 $47.69 sale, $4.77, 8:45am; #80998 $344.46 sale, $34.45, 11:00am; #81002 $115.19 sale, $11.52, 11:14am; #81030 $234 sale, $23.40, 12:52pm; #81033 $266.39 sale, $26.64, 1:01pm; #81055 $115.19 sale, $11.52, 2:48pm; #81127 $344.46 sale, $34.45, 8:00pm (all pending, Marketplace).",
-    "orders": 7
-   },
-   {
-    "brand": "Peace Love Mahjong",
-    "commission": 11.03,
-    "note": "GoAffPro email #44194 $121.23 sale, $11.03, 9:15am.",
-    "orders": 1
-   },
-   {
-    "brand": "Oh My Mahjong",
-    "commission": 264.6,
-    "note": "#316854 $598.50 sale, $119.70, 11:16am (approved); #316951 $387 sale, $77.40, 2:09pm (approved); #317097 $337.50 sale, $67.50, 6:15pm (approved) (Marketplace).",
-    "orders": 3
-   },
-   {
-    "brand": "Anders Ruff Design Co.",
-    "commission": 6.93,
-    "note": "#11697 $26.10 sale, $2.61, 11:07am; #11700 $43.20 sale, $4.32, 11:43am (pending, Marketplace).",
-    "orders": 2
-   },
-   {
-    "brand": "Charleston Mahjong Club",
-    "commission": 47.7,
-    "note": "#7351 $49.50 sale, $4.95, 11:18am; #7352 $427.50 sale, $42.75, 12:03pm (pending, Marketplace).",
-    "orders": 2
-   },
-   {
-    "brand": "Tigre de Tart\u00e1n",
-    "commission": 42.3,
-    "note": "#23062 $157.50 sale, $15.75, 1:24pm; #23069 $265.50 sale, $26.55, 2:12pm (pending, Marketplace).",
-    "orders": 2
-   },
-   {
-    "brand": "Brewtifully",
-    "commission": 8.08,
-    "note": "#1820 $80.75 sale, $8.08, 1:23pm pending (Marketplace).",
-    "orders": 1
-   },
-   {
-    "brand": "Mini Mahjer",
-    "commission": 45.09,
-    "note": "2 referral-order emails: 2:50pm (ref 36813721) and 5:03pm (ref 36817545). ShopMy payouts Dec 9: $144 order $21.60 (pending); $156.59 order $23.49 (pending).",
-    "orders": 2
-   },
-   {
-    "brand": "Mahj Pit",
-    "commission": 46.5,
-    "note": "#4315 $465 sale, $46.50, 4:24pm approved (Marketplace).",
-    "orders": 1
-   },
-   {
-    "brand": "Lemondrop Mahjong Co",
-    "commission": 5.85,
-    "note": "#2632 $58.50 sale, $5.85, 5:22pm pending (Marketplace).",
-    "orders": 1
-   },
-   {
-    "brand": "Bam! Let's Mahjong",
-    "commission": null,
-    "note": "1 referral-order email 6:54pm (ref 36819850), amount ? (not on the two dashboards or ShopMy).",
-    "orders": 1
-   }
-  ],
-  "checkLog": [
-   {
-    "at": "2026-12-09T15:22:00Z",
-    "by": "Main catch-up 10:20am (her Chrome)",
-    "read": "Marketplace + GoAffPro order emails (dashboard erroring) + tiffanybrie@ Affiliate/Orders + ShopMy payouts (no Dec 9 line)."
-   },
-   {
-    "at": "2026-12-09T15:53:00Z",
-    "by": "sales check 10:50am",
-    "read": "Marketplace (2 Dec 9 rows, both already counted) + tiffanybrie@ (only Bam Bird 8:25am, already counted). GoAffPro dashboard still 'Application error'; ShopMy skipped, no Mini Mahjer orders today."
-   },
-   {
-    "at": "2026-12-09T17:10:00Z",
-    "by": "sales check 12:04pm",
-    "read": "Marketplace (9 Dec 9 rows, 7 new) + tiffanybrie@ (nothing new). GoAffPro dashboard still 'Application error'; ShopMy skipped, no Mini Mahjer orders today."
-   },
-   {
-    "at": "2026-12-09T19:10:00Z",
-    "by": "sales check 2:04pm",
-    "read": "Marketplace (4 new Dec 9 rows) + tiffanybrie@ (nothing new). GoAffPro dashboard still 'Application error'; ShopMy skipped, no Mini Mahjer orders today."
-   },
-   {
-    "at": "2026-12-09T21:15:00Z",
-    "by": "sales check 4:04pm",
-    "read": "Marketplace (16 Dec 9 rows, 3 new) + tiffanybrie@ (Bam Bird x2 new, Mini Mahjer x1 new) + ShopMy payouts (Mini Mahjer $21.60). GoAffPro dashboard still 'Application error'."
-   },
-   {
-    "at": "2026-12-09T23:12:00Z",
-    "by": "sales check 6:04pm",
-    "read": "Marketplace (18 Dec 9 rows, 2 new) + tiffanybrie@ (nothing new) + ShopMy payouts (Mini Mahjer $21.60 confirmed; 2nd Dec 9 line seen, not counted). GoAffPro dashboard still 'Application error'."
-   },
-   {
-    "at": "2026-12-10T01:20:00Z",
-    "by": "sales check 8:04pm (ran about 2h after the 6:04pm check)",
-    "read": "Marketplace (21 Dec 9 rows, 2 new sales + 1 refund) + tiffanybrie@ (Mini Mahjer 5:03pm, Bam! Let's Mahjong 6:54pm) + ShopMy payouts (Mini Mahjer $23.49 filled). GoAffPro dashboard still 'Application error'."
-   }
-  ],
-  "date": "2026-12-09",
-  "dateLabel": "Wed Dec 9",
-  "lastCheck": "2026-12-10T01:20:00Z",
-  "missing": [
-   {
-    "brand": "Bam Bird Boutique",
-    "count": 2
-   },
-   {
-    "brand": "Bam! Let's Mahjong",
-    "count": 1
-   }
-  ],
-  "mtd": 7301.71,
-  "note": "So far at 8:04pm: 28 orders, $702.74 known, 3 orders amounts ? (Bam Bird x2, Bam! Let's Mahjong x1). New since 6:04pm: My Fair Mahjong $34.45, Oh My Mahjong $67.50 (Marketplace); Mini Mahjer 2nd order $23.49 (ShopMy); Bam! Let's Mahjong 1 (?). 1 refund row today: Britt Mills #16660 -$25.83 sale / -$0.06 commission at 6:21pm, not counted as a sale. GoAffPro dashboard still erroring ('Application error'), so GoAffPro orders today come from order emails only (read at close-out). mtd = Dec 8 mtd 6598.97 + 702.74.",
-  "partial": true,
-  "sales": 28,
-  "tableUrl": "https://claude.ai/artifact/FxUMVAiUbgQJ2ddScssD6b",
-  "total": 702.74
- }
+"readAt": "2026-12-10T18:24:55+00:00",
+"by": "rebuild sweep Dec 10 1:23pm",
+"now": {
+"albumFocus": [
+{
+"due": "Waiting on you",
+"text": "Spirit of Christmas (Day 11; new Christmas-lights tile photo is on the review card) and Oasis + Starling review pages are waiting for your Done."
+},
+{
+"due": "Started, stalled (Claude)",
+"text": "Cabana Club + Apres-Ski double album: page not live and its Mon Dec 7 slot passed. Claude moves the slot (realistic Mon Dec 14) unless you approve a sample card first."
+},
+{
+"due": "Claude building",
+"text": "Deco Indigo / Mulberry / Lagoon launch-row posts and the Beaumont middle carousel go on HQ Social for your look. Pinterest is paused (your Dec 9)."
+},
+{
+"due": "Live",
+"text": "Beaumont, Deco Indigo, Deco Lagoon, Deco Mulberry and Sadie Jane are live and on /links."
+},
+{
+"due": "Banked / not started",
+"text": "Origami Timber, Sunday Blues (restock after the holidays), Peace Love Christmas tiles, Mahj Pit Confetti (low priority), OMM Year of the Goat (preorder Thu Dec 10)."
+}
+],
+"albumFocusAt": "2026-12-09T17:36:00Z",
+"archivedTen": [
+{
+"archivedAt": "2026-12-10T06:52:00-05:00",
+"id": "google-10aday-approve-dec09",
+"reason": "Tiffany Dec 9 8:59pm: \"NO, I don't care about AI Mode. I only care about AI overview and I want the top 10 brands checked AT LEAST 6 times per day. I want Oh My Mahjong checked 10 times per day.\" She has answered; the task change and its MacBook approval are Claude plumbing (Main puts the approval in its own chat; OVERDUE line), never an HQ card."
+},
+{
+"archivedAt": "2026-12-09T15:20:00-05:00",
+"id": "handoff-2026-12-01-old-main-to-main-month-roll",
+"reason": "Claude plumbing (code page month roll), never her item. Main does it."
+},
+{
+"archivedAt": "2026-12-09T11:36:00-05:00",
+"id": "hero-phone-check-dec09",
+"reason": "Tiffany Dec 9 11:34am: the hero is not live yet, so it must not be on her list until she can actually check it. Re-added only after Claude confirms it on the live site."
+},
+{
+"archivedAt": "2026-12-09T11:10:00-05:00",
+"id": "watchdog-repo-write-dec09",
+"reason": "Tiffany Dec 9 11:08am: remove it, it shouldn't be there."
+},
+{
+"archivedAt": "2026-12-09T10:36:00-05:00",
+"id": "sale-questions-dec08",
+"reason": "Tiffany Dec 9 10:30am: sales go in the sale section without asking."
+},
+{
+"archivedAt": "2026-12-09T10:36:00-05:00",
+"id": "group-posts-dec08",
+"reason": "Tiffany Dec 9 10:29am: post Sweet Jojo's intro to Facebook (Claude posted it)."
+},
+{
+"archivedAt": "2026-12-09T10:36:00-05:00",
+"id": "paypal-unknown-payers",
+"reason": "Tiffany Dec 9: Kathrine Zell = Let's Mahj On; only Oct-Dec onward is reconciled."
+}
+],
+"brain": {
+"at": "2026-12-10T02:02:00Z",
+"date": "2026-12-09",
+"head": "Wed Dec 9, 9:00pm ET. GOOGLE: Oh My Mahjong DROPPED today. The 1pm signed-out check (desktop app browser, 12:58pm) found MAHJMATCH not named in the AI Overview for 'Oh My Mahjong promo code' or 'coupon code'. Yesterday at 1pm it was named FIRST in both. The other 17 brands held. Money: Dec 8 closed at $791.30 from 30 orders.",
+"lines": [
+{
+"label": "Google: why OMM fell (Main's read)",
+"text": "Google swapped its sources for OMM today (Instagram creators, Reddit, Mockingbird instead of us). Our OMM page has never been strong in regular results for OMM searches (not on page 1, or 8th). Google has not re-read our OMM page since Dec 7 4:52pm (Search Console, read 4:55pm today), so the Dec 7 5:10pm save is still unread. The date stays frozen (one-request rule)."
+},
+{
+"label": "Google: AI Overview, signed out (1pm run)",
+"text": "MAHJMATCH named in 17 of 20 searches (first in 13). Missing: Oh My Mahjong (promo + coupon) and I Love Mahj. Your Dec 9 9pm decision: AI Overview only (no AI Mode); top 10 brands at least 6 checks a day, Oh My Mahjong 10 a day, searching 'discount code'. Today it is 1 check a day until Claude Code changes the task (your paste)."
+},
+{
+"label": "Money",
+"text": "Today at 10:50am: $93.71 from 5 orders. Yesterday Dec 8: $791.30 from 30 orders. Last 7 days $6,027.64 vs $3,086.29 the 7 before."
+},
+{
+"label": "Code pages / indexing (3:47pm sitting)",
+"text": "Requested today: Noli June 3:53pm, Mah Jongg Maven 3:56pm (both at the standard). 42 of 47 code pages at the standard; the other 5 (Averill, I Love Mahj, Sunday Mahjong, The Mahjong Press, Wren Mats) are Main's hand work. Next sitting Thu Dec 10 3:47pm ET."
+}
+],
+"next": "Thu Dec 10 after the 1pm Google run"
+},
+"detail": "Wed Dec 9: the Bam! Let's W-9, and a look at the live homepage hero on your iPhone.",
+"fyi": [
+{
+"at": "2026-12-10T17:19:00Z",
+"text": "Virora PayPal chargeback (case PP-R-ZPD-655984811, $101.34): your response was already submitted Wed 11:37pm ET, so nothing is due from you today. Emily (Virora) wrote at 1:18am: they cannot withdraw it, will reissue the $101.34 and reimburse any PayPal fee, and asked for the case status. PayPal sign-in was not available in this check, so the live case status was not re-read; no PayPal email since the submission."
+},
+{
+"at": "2026-12-10T08:55:00Z",
+"text": "The Kerry (Betty June & Jeannette) now shows the brand's true colours across Find Your Mat-ch (1.25.17, live), the Mat Gallery and 13 album cards (11 Kerry cards on the Birdie, Coquette, Dandy, La Fete, Luminaire, Moonlight, Pearlescent, Sorbet, Talulah, Taylor and Willow pages, plus Juniper and Limoncello), and in site search. Sadie Jane's Kerry card already used the brand photo. Same release: Mahj Squad Pink Floral Chinoiserie is back in Find Your Mat-ch and the Mat Gallery (in stock, your Year of the Goat pick)."
+},
+{
+"at": "2026-12-10T08:50:00Z",
+"text": "Anders Ruff follow-up is scheduled in Gmail web (mahjmatchmaker@, reply to Joanna, Thu Dec 10 8:00am ET); watchdog saw it in Scheduled at 3:45am. HER-ASKS line could not be deleted (repo push denied): sweep please remove the Anders Ruff line."
+},
+{
+"at": "2026-12-10T04:37:00Z",
+"text": "Virora PayPal dispute submitted Wed 11:37pm ET (case PP-R-ZPD-655984811, $101.34): receipt + Virora's emails attached; PayPal now shows it Under review. Virora said they will reissue the $101.34."
+},
+{
+"at": "2026-12-10T05:00:00Z",
+"text": "Hourly watchdog could not save to the repo (GitHub access denied for tiffanybrie/mahjmatchmaker-data); its Dec 10 notes are only in its own copy. Rebuild sweep: please log that there are no new rounds past ROUND 10, and that ROUND 11 (Beaumont steps) was answered by the watchdog only locally: (1) match cards YES, (2) profile text YES / cards NO, (3) ordered YES, (4) social on review card NO pre-process, (5) launch date NO record pre-process."
+},
+"Find Your Mat-ch 1.25.16 is LIVE (Wed 2:05pm): it opens in about 2 seconds instead of about 30, and a link like mahjmatchmaker.com/find-your-match?set=beaumont opens straight on that tile set. Checked by a separate QA pass at phone and desktop size, and on the live page.",
+"New homepage hero is live (Wed 11:45am): new tagline, bigger phone, Mahjong Co. off the logo strip, menu says Match Albums.",
+"Payouts: October still owed $1,588.45 from 13 brands; $185.20 of the PayPal balance is October money safe to move. Payout Tracker https://claude.ai/artifact/Q3r6wMhYLqoyJSYnfKmtH2",
+"Main's list: 54 open, 2 finished today (0-of-10 Google line, OMM racks rule), oldest waiting since Nov 19.",
+"Hand-offs open over a day: 58 (oldest: sort the project files, waiting on the main chat)"
+],
+"fyiAt": "2026-12-10T17:19:00Z",
+"next": [
+"Main: 12 Tile Sets of Christmas: Day 9 (Sun 12/20) needs a Christmas set; Day 11 Spirit of Christmas reel after your album Done.",
+"Main: OMM Year of the Goat: check the store for a standalone mat Thu after 11am ET; album after the preorder opens."
+],
+"nextAt": "2026-12-10T04:37:00Z",
+"task": "Wed Dec 9: homepage hero live, Mahjong Co. off the logo strip, menu renamed Match Albums. Now: 12 Tile Sets of Christmas posts (run Sat Dec 12 - Thu Dec 24) and the launch-row middle posts, then OMM Year of the Goat prep for tomorrow's preorder. You: only the short list below.",
+"taskAt": "2026-12-09T17:36:00Z",
+"ten": [
+{
+"at": "2026-12-10T18:05:00Z",
+"id": "goat-launch-graphics-dec10",
+"ifNothing": "Nothing posts Friday; the album page stays staged, not live.",
+"label": "Open the Year of the Goat review",
+"minutes": 15,
+"owner": "Tiffany",
+"text": "Year of the Goat launch kit, checked and rebuilt by the senior reviewer (12:31pm), for posting Fri Dec 11. Angle: 52 Pantone colors on natural dovetailed wood backs, so they seem to match everything; OMM mats lead. At the top of the review page: a 13-slide dating carousel + story in your words (the chest is the 'baggage', the Goat mat is 'my own mat', a new all-21-OMM-matches slide), your Top 12 middle post, a new 40-second full-frame reel (cover, Glamorous), the Facebook group post and the email. Tap Looks good or type a change on each.",
+"url": "https://claude.ai/artifact/VgpzmV33BfyPFPxaNYsvdF"
+},
+{
+"at": "2026-12-10T08:15:00Z",
+"id": "oasis-round2-review-dec10",
+"ifNothing": "The album waits at round 2; nothing goes live without your Done.",
+"label": "Open the Oasis review",
+"minutes": 10,
+"owner": "Tiffany",
+"text": "Oasis round 2 ready for your review: 32 cards in your order with your 8 removes, 8 put-backs, 10 adds + Flor de Oro. Rack suggestions you asked for are at the top with pictures and reasons: tile racks OMM Hot Pink + Bam Bird Lagoon Wood (the deep teal stripe), alternates OMM White, My Fair Teal, Peace Love Pink. Lemondrop now shows in Missed one?. Tap Done when finished.",
+"url": "https://claude.ai/artifact/P4kGbWbP8yx4BdtfMGLgyk"
+},
+{
+"at": "2026-12-09T17:58:00Z",
+"id": "social-review-dec09",
+"ifNothing": "Nothing posts. The 12 Days start Sat 12/12 waits on these.",
+"label": "Open the Social tab",
+"minutes": 10,
+"owner": "Tiffany",
+"text": "Social tab: yes / skip / change on the posts waiting for you. First: the 12 Tile Sets of Christmas (Day 1 Sat 12/12 through Day 12 Wed 12/23, now re-dated), the new Beaumont middle carousel (v2 from your Dec 8 notes), and the Deco Indigo / Lagoon / Mulberry rows. On each yes Claude posts the carousels and stories through Planoly; reels with music come back to you with cover, caption and song.",
+"url": "https://claude.ai/artifact/Cor6pKtesou4mFRQ41P6Ye"
+},
+{
+"id": "w9-bam-lets-dec08",
+"ifNothing": "Bam! Let's keeps holding your pending $114.30 until a W-9 is on file.",
+"label": "",
+"minutes": 5,
+"owner": "Tiffany",
+"text": "Bam! Let's asked for a W-9 (their Dec 1 payout email). Claude cannot enter your SSN/EIN, so please fill the IRS W-9 once and send it to them; keep the PDF for every other brand that asks.",
+"url": ""
+}
+],
+"tenNote": "Thu Dec 10 morning: only things that need you. Everything Claude owns is off your list.",
+"updatedAt": "2026-12-10T18:05:00Z",
+"vip": [
+{
+"label": "Open the preorder page",
+"nid": "omm-year-of-the-goat-dec10",
+"since": "2026-12-08T16:00:00Z",
+"text": "OMM NEW: Year of the Goat Heirloom Collection, preorder open since Thu Dec 10, 11am ET. $2,500 (168 birchwood-and-acrylic tiles, lavender lacquered chest, coordinating mat, fan shufflers). The mat ships right away, the rest by end of March 2027; preorders are final. Not sold as a mat on its own yet (Claude checks again Thu Dec 17).",
+"url": "https://ohmymahjong.com/products/year-of-the-goat-collection",
+"why": "OMM news: always in front of you (your Dec 9 11:38am)."
+}
+]
+},
+"moneyToday": {
+"brands": [
+{
+"brand": "Oh My Mahjong",
+"commission": 72,
+"note": "#317224 $360 sale, $72, 1:31am approved (Marketplace).",
+"orders": 1
+},
+{
+"brand": "Middle and Main Mahjong",
+"commission": 11.61,
+"note": "#6509 $77.40 sale, $11.61, 1:05am pending (Marketplace).",
+"orders": 1
+},
+{
+"brand": "My Fair Mahjong",
+"commission": 34.4,
+"note": "#81177 $53.09 sale, $5.31, 7:48am; #81228 $52.19 sale, $5.22, 11:06am; #81244 $238.71 sale, $23.87, 11:51am (all pending, Marketplace).",
+"orders": 3
+},
+{
+"brand": "Mac+Miller Mahjong",
+"commission": 155.61,
+"note": "#3507 $386.10 sale, $38.61, 10:05am; #3509 $292.50, $29.25, 11:19am; #3510 $292.50, $29.25, 11:23am; #3512 $292.50, $29.25, 11:45am; #3514 $292.50, $29.25, 11:56am (Marketplace; #3507-3512 approved, #3514 pending).",
+"orders": 5
+},
+{
+"brand": "Bam Bird Boutique",
+"commission": null,
+"note": "'?' New referral order tracked email 1:30am.",
+"orders": 1
+},
+{
+"brand": "Amahj Line",
+"commission": null,
+"note": "'?' Referral 36832761 approved email 7:37am (instant approval, not previously counted).",
+"orders": 1
+}
+],
+"checkLog": [
+{
+"at": "2026-12-10T15:10:00Z",
+"by": "sales check 10:04am",
+"read": "Marketplace (3 Dec 10 rows) + tiffanybrie@ (Bam Bird 1:30am, Amahj Line 7:37am). GoAffPro dashboard 'Application error'; ShopMy skipped, no Mini Mahjer orders today."
+},
+{
+"at": "2026-12-10T17:12:00Z",
+"by": "sales check 12:04pm",
+"read": "Marketplace (10 Dec 10 rows, 7 new: Mac+Miller x5, My Fair x2) + tiffanybrie@ (nothing new). GoAffPro dashboard still 'Application error'; ShopMy skipped, no Mini Mahjer orders today."
+}
+],
+"date": "2026-12-10",
+"dateLabel": "Thu Dec 10",
+"dayNote": "Tiffany, Dec 10: Oh My Mahjong is selling its one-off $2,500 Year of the Goat set today. If OMM commissions run much higher today, that set is the likely reason. Do NOT treat today's OMM total as a new OMM benchmark (leave it out of OMM averages and trend lines).",
+"lastCheck": "2026-12-10T17:12:00Z",
+"missing": [
+"Bam Bird Boutique (1 order)",
+"Amahj Line (1 order)"
+],
+"mtd": 7924.13,
+"note": "OMM NOTE (Tiffany): Oh My Mahjong is selling its one-off $2,500 Year of the Goat set today, so a high OMM day is that set, not a new OMM benchmark. 12 orders so far, $273.62 known, 2 with '?' amounts. 0 refund rows today. GoAffPro dashboard still 'Application error', so Miss Mahjong / Mahj Mood / Virora / Peace Love orders can only be seen once their emails or the dashboard come back. ShopMy skipped, no Mini Mahjer orders today.",
+"partial": true,
+"sales": 12,
+"tableUrl": "https://claude.ai/artifact/FxUMVAiUbgQJ2ddScssD6b",
+"total": 273.62
+}
 }
