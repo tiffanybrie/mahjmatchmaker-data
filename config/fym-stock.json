@@ -13251,6 +13251,16 @@
 "in": false,
 "how": "store read from the shell Dec 6 (config/fym-adds-dec06-v12514.json)",
 "price": 85.0
+},
+"m:www.ohmymahjong.com/year-of-the-goat-mat": {
+"in": true,
+"how": "NOT read from the store (ohmymahjong.com blocked from the shell Dec 10): preorder opened Dec 10 10am CT (config/brand-watch-curated.json); config/fym-adds-dec10-v12518.json",
+"price": 2500.0
+},
+"t:www.ohmymahjong.com/year-of-the-goat-collection": {
+"in": true,
+"how": "NOT read from the store (ohmymahjong.com blocked from the shell Dec 10): preorder opened Dec 10 10am CT (config/brand-watch-curated.json); config/fym-adds-dec10-v12518.json",
+"price": 2500.0
 }
 }
 }

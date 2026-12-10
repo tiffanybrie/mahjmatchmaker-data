@@ -1078,5 +1078,12 @@
   "flag": "ok",
   "note": "Nov 30 v1245 add: brand listing photo that shows faces + backs (catalog set, no album); listing photos viewed Nov 30 in the cloud browser",
   "photo": "V12514PIN/t12514/bespoke-brooks-brothers-oxford-white.jpg"
+ },
+ "year-of-the-goat": {
+  "name": "Year of the Goat",
+  "maker": "Oh My Mahjong",
+  "flag": "ok",
+  "note": "Dec 10 v12518 add: backs + faces split approved by Tiffany Dec 9 10:31pm (assets/tiles/goat-dec09/oh-my-mahjong-year-of-the-goat-split-5x5.jpg); catalog set, album page not live",
+  "photo": "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@b4e7834fa5aa2433254958187f511ea83f3d0394/site-app/fym-v125-18/t12518/year-of-the-goat.jpg"
  }
 }

@@ -1,0 +1,131 @@
+{
+ "_about": "FYM 1.25.18 Dec 10 2026: Oh My Mahjong Year of the Goat (Heirloom Edition) tile set + the Year of the Goat mat as its own listing. Catalog only (m=[]: her album review is not done), album '' (album page not live). Also in this release: Tiffany's permanent rule (Dec 10 11:24am) never 'neoprene'/'leatherette' in any display name: every D.mats / D.tiles / D.sets display name is scrubbed with scripts/checks/material_words.py scrub(). Built by builder/fym_fix_dec10/adds12518.py on top of live 1.25.17 (fast-load).",
+ "made": "2026-12-10",
+ "resale_checked_in_browser": false,
+ "_resale_why": "OMM is the maker (own collection, own store); the store could not be read from this shell (ohmymahjong.com blocked by the session proxy), so no Shopify Collective read was possible; not a resale by construction.",
+ "tiles": [
+  {
+   "key": "www.ohmymahjong.com/year-of-the-goat-collection",
+   "slug": "year-of-the-goat",
+   "name": "Year of the Goat",
+   "bn": "Oh My Mahjong",
+   "u": "https://ohmymahjong.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fyear-of-the-goat-collection",
+   "u0": "https://www.ohmymahjong.com/products/year-of-the-goat-collection",
+   "_u_why": "Same link pattern as Oasis (MAHJMATCH discount redirect). The set's product page is the collection page recorded in config/brand-watch-curated.json (buy/url, Dec 8 IG reel + store page) and docs/FOR-REBUILD.md (Main's link). ohmymahjong.com could not be read from this shell (proxy 403 Dec 10), so no separate set handle could be checked; the collection IS the set listing (Heirloom Edition: tiles + chest + mat + shufflers).",
+   "dc": "https://mahjmatchmaker.com/oh-my-mahjong-discount-code",
+   "pa": true,
+   "full_img": "assets/tiles/goat-dec09/oh-my-mahjong-year-of-the-goat-split-5x5.jpg",
+   "_full_why": "Approved by Tiffany Dec 9 10:28-10:31pm (docs/ANSWERS.md): split like Bam Bird, backs built from OMM's wooden tile, faces straight from OMM's photo.",
+   "circle_img": "assets/tiles/goat-dec09/oh-my-mahjong-year-of-the-goat-circle.jpg",
+   "_circle_why": "Approved Dec 9 10:42pm ('that's good'): FYM match card circle (T.cf).",
+   "pile_img": "assets/tiles/goat-dec09/oh-my-mahjong-year-of-the-goat-card-tiles.jpg",
+   "_pile_why": "Album card tile box (approved Dec 9 'I like the new one more'); its centre square is the deck / Aerial pile thumb (T.pile).",
+   "src": "assets/tiles/album/year-of-the-goat.jpg",
+   "tc": "#bc7e4d",
+   "_tc_why": "Card title = the tile BACK colour (gate [103], every set): OAK #bc7e4d. Her colour card col #887295 (LILAC) stays on the colour card.",
+   "group": [
+    "Brown",
+    "Purple",
+    "Pink"
+   ],
+   "_group_why": "Main's helper note (docs/FOR-REBUILD.md Dec 10 ~12pm): BACKG Brown (oak backs) + Purple + Pink.",
+   "back": {
+    "b": "#bc7e4d",
+    "b_why": "config/tableview-back-colors.json year-of-the-goat: OAK, solid, measured on OMM's wooden tile (Tile_Yoga_a) Dec 9."
+   },
+   "split": 1,
+   "bf": [
+    0.5,
+    0.5
+   ],
+   "tw": 1.0,
+   "_tw_why": "Tiffany's notes: tiles 1.4in x 1in x 0.75in (larger/thicker than normal OMM tiles; fit OMM 18.5in racks, 14 a rack, walls extend past, not designed for racks). tw 1.0 = 1in wide: the app's fits() then keeps 18.5in racks out of this set's Table view and cards (her rule: 20in racks on every mat card).",
+   "pt": [
+    2500.0,
+    2250.0,
+    1
+   ],
+   "_pt_why": "Price $2,500: config/brand-watch-curated.json coming_soon row ('Year of the Goat Heirloom Edition ($2,500) opens for preorder Thu 12/10', IG reel Dec 8 + store page) and docs/ANSWERS.md line 2165 (Tiffany Dec 10 10:52am: OMM is selling its unique $2,500 Year of the Goat set today). 2250 = 10% MAHJMATCH (config/code-truth.json pct Oh My Mahjong 10). NOT verified on the store from this shell (ohmymahjong.com blocked): whether the code applies to this preorder is unknown.",
+   "pre": 1,
+   "oos": 0,
+   "_stock_why": "Preorder opened Thu Dec 10 10am CT (brand-watch); tiles ship by end of March 2027. Sold-out state could NOT be read from this shell (ohmymahjong.com blocked by the session proxy); marked preorder, in stock. If OMM sold out the edition, set oos and re-run.",
+   "hol": false
+  }
+ ],
+ "mats": [
+  {
+   "key": "www.ohmymahjong.com/year-of-the-goat-mat",
+   "_key_why": "OMM mat key style is www.ohmymahjong.com/<handle>; the mat has no product handle of its own yet, so <collection>-mat with no '#' (a '#' breaks ?mat= deep links).",
+   "name": "Year of the Goat",
+   "bn": "Oh My Mahjong",
+   "u": "https://ohmymahjong.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fyear-of-the-goat-collection",
+   "u0": "https://www.ohmymahjong.com/products/year-of-the-goat-collection",
+   "_u_why": "OMM does not sell the mat alone yet: link = the collection page via the MAHJMATCH redirect (Main, docs/FOR-REBUILD.md). SWITCH the link when OMM lists the mat alone (Main's check Dec 17).",
+   "dc": "https://mahjmatchmaker.com/oh-my-mahjong-discount-code",
+   "pa": true,
+   "img": "assets/albums/year-of-the-goat/adds/oh-my-mahjong-year-of-the-goat-mat.jpg",
+   "_img_why": "Trimmed flat top-down OMM mat photo used on the album cards (Goat round 1: white space trimmed). App copy: 640px WebP q78 inline (fast-load first-screen budget, gate [175] 2 MB).",
+   "hol": false,
+   "oos": 0,
+   "pre": 0,
+   "_pre_why": "brand-watch: the Year of the Goat mat ships right away (only the tiles are preorder).",
+   "pm": [
+    2500.0,
+    2250.0,
+    1
+   ],
+   "_pm_why": "No standalone mat price exists (sold only inside the $2,500 Heirloom collection; no precedent in the app for a collection-only mat). Price shown = what it costs to get the mat today (the collection), with M.alt saying it comes with the set. Replace with the mat's own price when OMM lists it (Dec 17 check).",
+   "alt": "Comes with the Year of the Goat set; not sold alone yet",
+   "cls": "A",
+   "_cls_why": "Flat, top-down, whole-mat photo (Table view class A like the other OMM mats)."
+  }
+ ],
+ "material_words": "scrub D.mats[*].n, D.tiles[*].n, D.sets[*].name (scripts/checks/material_words.py scrub); keys, links and data fields untouched",
+ "tableview_cls": {
+  "_why": "fym_gate [169] + [173] failed on 1.25.17 already: 11 visible Maison Mahj mats never got a Table view class (OVERDUE since Nov). Classified Dec 10 by eye from the app's own photos (same A / C rules and C reason wording as the rest of the app) so the gates pass on 1.25.18.",
+  "maisonmahj.com/the-downtown-martini-mat-espresso": [
+   "C",
+   "its photo has props, tiles or racks on the mat."
+  ],
+  "maisonmahj.com/the-emerald-martini-nyc-mat": [
+   "C",
+   "its photo has props, tiles or racks on the mat."
+  ],
+  "maisonmahj.com/the-paris-mat-la-vie-en-mahj-edition": [
+   "C",
+   "its photo has props, tiles or racks on the mat."
+  ],
+  "maisonmahj.com/the-paris-mat-rue-de-paris-edition": [
+   "A",
+   "flat, top-down photo of the whole mat (viewed Dec 10 from the app's own photo)"
+  ],
+  "maisonmahj.com/the-london-icons-mat": [
+   "A",
+   "flat, top-down photo of the whole mat (viewed Dec 10 from the app's own photo)"
+  ],
+  "maisonmahj.com/the-afternoon-tea-mat": [
+   "A",
+   "flat, top-down photo of the whole mat (viewed Dec 10 from the app's own photo)"
+  ],
+  "maisonmahj.com/the-mayfair-stripe-mat": [
+   "A",
+   "flat, top-down photo of the whole mat (viewed Dec 10 from the app's own photo)"
+  ],
+  "maisonmahj.com/the-flower-market-mat": [
+   "A",
+   "flat, top-down photo of the whole mat (viewed Dec 10 from the app's own photo)"
+  ],
+  "maisonmahj.com/the-house-mat-tile-edition": [
+   "A",
+   "flat, top-down photo of the whole mat (viewed Dec 10 from the app's own photo)"
+  ],
+  "maisonmahj.com/the-house-mat-stripe-edition": [
+   "A",
+   "flat, top-down photo of the whole mat (viewed Dec 10 from the app's own photo)"
+  ],
+  "maisonmahj.com/the-house-mat-checkmate-edition": [
+   "A",
+   "flat, top-down photo of the whole mat (viewed Dec 10 from the app's own photo)"
+  ]
+ }
+}

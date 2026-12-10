@@ -75884,6 +75884,39 @@
 ]
 ],
 "tone": "muted"
+},
+"www.ohmymahjong.com/year-of-the-goat-mat": {
+"sw": [
+[
+"#dbcbde",
+0.208
+],
+[
+"#b9cfec",
+0.206
+],
+[
+"#cfd8e9",
+0.186
+],
+[
+"#ddbad8",
+0.182
+],
+[
+"#be98c3",
+0.122
+],
+[
+"#b9b9a8",
+0.041
+],
+[
+"#dd98b6",
+0.038
+]
+],
+"tone": "pastel"
 }
 },
 "sets": {
@@ -88486,6 +88519,33 @@
 "tone": null,
 "src": "photo",
 "back": "#f7f3ea"
+},
+"year-of-the-goat": {
+"sw": [
+[
+"#d2cfc0",
+0.304
+],
+[
+"#d0abb8",
+0.212
+],
+[
+"#c4c7d3",
+0.197
+],
+[
+"#c4bf8c",
+0.152
+],
+[
+"#8394bf",
+0.085
+]
+],
+"tone": null,
+"src": "photo (faces half of the split, adds12518)",
+"back": "#bc7e4d"
 }
 }
 }
