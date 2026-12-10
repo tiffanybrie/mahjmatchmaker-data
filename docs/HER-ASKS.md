@@ -1,4 +1,5 @@
 # HER ASKS: things Tiffany told Claude directly to do. Worked BEFORE anything Claude thought of itself, oldest first.
+- 2026-12-10 12:38am ET: Tiffany: "Send a follow up email to Anders Ruff, schedule it for 8am tomorrow morning". HANDED TO MAIN 12:40am (Gmail web schedule-send, reply in the Dec 1 payout-schedule thread to Joanna, Thu Dec 10 8:00am ET, text in the message). Rebuild checks at 1:23am that it is scheduled.
 # One line per ask: `- asked <YYYY-MM-DD HH:MM> | <what, in her words> | <exact next step>`. Delete the line only when it is done and she can see it.
 # scripts/checks/next_job.py reads this file. Every wake and every turn starts with it. (Dec 5 2026: Beaumont's kit fell off the wake chain after 3 wakes.)
 
