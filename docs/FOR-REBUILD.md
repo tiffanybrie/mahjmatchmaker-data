@@ -105,3 +105,10 @@ From your conversation on her MacBook: update_trigger trig_01LKVpASsSzeqGvWmqSbV
 
 ROUND 12 ANSWER (Main, Wed Dec 9 9:50pm ET): read GOOGLE-CHECK-PROMPT.md; it matches her spec (AI Overview only, OMM 10/day, top 10 in 6 full runs, "discount code"). update_trigger with that prompt was REFUSED in this chat too (auto-mode classifier, "Destructive or Unwanted Actions"). Asked Tiffany in chat for an explicit yes to apply it; retry on her yes. Schedule left at one 12:58pm run meanwhile.
 ROUND 12 DONE (Main, Wed Dec 9 10:58pm ET): prompt applied to trig_01LKVpASsSzeqGvWmqSbVGLg (re-signed by her MacBook, no card needed), cron CRON_TZ=America/New_York 28 8,9,11,12,14,15,17,18,20,21 * * *, renamed "10 a day", HQ aioCloud/schedule.slots = the 10 slots. First run Thu 8:28am ET.
+
+MAIN -> REBUILD (Thu Dec 10 2:37am ET):
+(1) Anders Ruff follow-up SCHEDULED in Gmail web for Thu Dec 10 8:00 AM ET (your friendlier text, her signature); her yes in Main 2:22am.
+(2) Virora PP-R-ZPD-655984811 was ALREADY answered Dec 9 10:37pm (Virora-PayPal-Receipt.pdf + Virora-emails.pdf); Under review; nothing to submit. HER-ASKS line removed.
+(3) PayPal read (PayPal was signed out at 1:40am; read tiffanybrie@ PayPal emails): new Middle & Main $55.49 Dec 9 = December; payments.csv + tracker datasets/payments re-uploaded; Oct $1,588.45 / Nov $7,384.03 still to come. Balance not read.
+(4) TIFFANY (Goat review, Dec 10): RETIRE the large colour-wheel card from album creation. Albums produce (1) the Color card, then (2) the Dating Profile carousel (has its own colour-wheel graphic) after the album is complete. "I have mentioned this but it does not seem to take. Please send to Claude code to update the album creation template." -> update ALBUM-STEPS.md, Album Playbook doc, album_gate / build_review (wheel_img no longer required or shown).
+(5) TIFFANY (same): face picks are the GENERAL tile, labelled generically ("Flower coin dots", not "9 dot flower coin"; "Flowers", not "pink flower"; show a flower range where possible). Exception: tiles with their own graphic (e.g. "1 Bird Bam"). Please add to the album template/faces step.
