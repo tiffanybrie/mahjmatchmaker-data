@@ -27,6 +27,32 @@ class FymPhotos:
         # e.g. OMM Lily + Starling). Without this the gallery sync skipped them silently as 'no FYM photo' (Tiffany found Starling missing).
         import base64
         self.inline = {k: base64.b64decode(v) for k, v in re.findall(r'MC\["(m/\d+\.webp)"\]="data:image/webp;base64,([A-Za-z0-9+/=]+)"', h)}
+        # Dec 10 2026 (FYM 1.25.16+ fast-load, builder/fym_fastload.py): inline photos became SVG placeholders that carry the photo key
+        # (MC["m/990001.webp"]="data:image/svg+xml,...data-fym='x1d7e...'..."); the real photo sits in the /*FYMLAZY*/ CFG chunk
+        # CFG.cn[CFG.idx[key][0]] under CFG.bases[0] (a pinned commit). Without this the gallery sync failed OMM Lily + Starling.
+        self.lazy = {}
+        if '/*FYMLAZY*/' in h:
+            from urllib.parse import unquote
+            i = h.index('CFG=', h.index('/*FYMLAZY*/')) + 4
+            self.cfg, _ = json.JSONDecoder().raw_decode(h, i)
+            for k, v in re.findall(r'MC\["(m/\d+\.webp)"\]="(data:image/svg\+xml,[^"]+)"', h):
+                m = re.search(r"data-fym='([^']+)'", unquote(v))
+                if m and k not in self.inline: self.lazy[k] = m.group(1)
+        self.chunks = {}
+
+    def lazy_get(self, f):
+        key = self.lazy[f]; ent = self.cfg['idx'].get(key)
+        if not ent: return None
+        cn = self.cfg['cn'][ent[0]]
+        if cn not in self.chunks:
+            m = re.search(r'@([0-9a-f]{40})/(site-app/[^/]+/c)/', self.cfg['bases'][0])
+            try:
+                self.chunks[cn] = json.loads(subprocess.run(['git', '-C', self.repo, 'show', f'{m.group(1)}:{m.group(2)}/{cn}'], capture_output=True, check=True).stdout)
+            except Exception:
+                self.chunks[cn] = {}
+        import base64
+        uri = self.chunks[cn].get(key, '')
+        return base64.b64decode(uri.split(',', 1)[1]) if uri.startswith('data:image/webp;base64,') else None
 
     def where(self, c):
         for lo, hi, commit, d in self.rules:
@@ -46,6 +72,7 @@ class FymPhotos:
 
     def get(self, f):
         if f in self.inline: return self.inline[f]
+        if f in self.lazy: return self.lazy_get(f)
         c = int(f.split('/')[1].split('.')[0]) // self.MCN
         p = self.pack(c)
         if not p or f not in p[1]: return None

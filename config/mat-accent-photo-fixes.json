@@ -217,6 +217,15 @@
    "src": "gallery_sync fym-v125-sync",
    "why": " saturated yellow 0% (cream read as yellow)"
   },
+  "virora-mahjong--limoncea-2": {
+   "drop": [
+    "orange",
+    "yellow"
+   ],
+   "gallery_only": true,
+   "src": "gallery_sync fym-v125-sync",
+   "why": "saturated orange 0%, peach 4% of the photo (cream/beige read as orange) saturated yellow 1% (cream read as yellow)"
+  },
   "mahjong-register--paisley-jubilee-premium-2": {
    "drop": [
     "orange"
@@ -5177,12 +5186,11 @@
   },
   "luna-ek-studio--umbrella-koi-pond": {
    "drop": [
-    "orange",
     "yellow"
    ],
    "gallery_only": true,
    "src": "gallery_sync fym-v125-sync",
-   "why": "saturated orange 4%, peach 5% of the photo (cream/beige read as orange) saturated yellow 0% (cream read as yellow)"
+   "why": " saturated yellow 0% (cream read as yellow)"
   },
   "luna-ek-studio--swallow-peony-dance": {
    "drop": [
@@ -5200,7 +5208,7 @@
    ],
    "gallery_only": true,
    "src": "gallery_sync fym-v125-sync",
-   "why": "saturated orange 1%, peach 3% of the photo (cream/beige read as orange) saturated yellow 1% (cream read as yellow)"
+   "why": "saturated orange 1%, peach 2% of the photo (cream/beige read as orange) saturated yellow 1% (cream read as yellow)"
   },
   "luna-ek-studio--japanese-sakura-scene": {
    "drop": [
@@ -5259,7 +5267,7 @@
    ],
    "gallery_only": true,
    "src": "gallery_sync fym-v125-sync",
-   "why": "saturated orange 0%, peach 3% of the photo (cream/beige read as orange) saturated yellow 0% (cream read as yellow)"
+   "why": "saturated orange 0%, peach 2% of the photo (cream/beige read as orange) saturated yellow 0% (cream read as yellow)"
   },
   "luna-ek-studio--celadon-blossom-garden": {
    "drop": [
@@ -5268,7 +5276,7 @@
    ],
    "gallery_only": true,
    "src": "gallery_sync fym-v125-sync",
-   "why": "saturated orange 1%, peach 7% of the photo (cream/beige read as orange) saturated yellow 0% (cream read as yellow)"
+   "why": "saturated orange 1%, peach 6% of the photo (cream/beige read as orange) saturated yellow 0% (cream read as yellow)"
   },
   "luna-ek-studio--terracotta-floral-tapestry": {
    "drop": [
@@ -5302,7 +5310,7 @@
    ],
    "gallery_only": true,
    "src": "gallery_sync fym-v125-sync",
-   "why": "saturated orange 0%, peach 2% of the photo (cream/beige read as orange) saturated yellow 0% (cream read as yellow)"
+   "why": "saturated orange 0%, peach 1% of the photo (cream/beige read as orange) saturated yellow 0% (cream read as yellow)"
   },
   "luna-ek-studio--koi-flower-pond": {
    "drop": [
@@ -9338,6 +9346,15 @@
    "gallery_only": true,
    "src": "gallery_sync fym-v125-sync",
    "why": "saturated orange 3%, peach 2% of the photo (cream/beige read as orange) saturated yellow 1% (cream read as yellow)"
+  },
+  "oh-my-mahjong--year-of-the-goat": {
+   "drop": [
+    "orange",
+    "yellow"
+   ],
+   "gallery_only": true,
+   "src": "gallery_sync fym-v125-sync",
+   "why": "saturated orange 1%, peach 0% of the photo (cream/beige read as orange) saturated yellow 0% (cream read as yellow)"
   }
  },
  "checked_kept": {

@@ -65,6 +65,15 @@ RA = {a['gallery_id']: a['fym_key'] for a in json.load(open(GAL + 'retired_addit
 RA.update({a['img']: a['key'] for a in X['rows']})
 GK = lambda im: MAN.get(im) or N53.get(im) or RA.get(im)
 GKS = {GK(r[0]) for r in G}; GU = {nu(r[3]) for r in G if r[3]}; GN = {nz(r[1]) + '|' + nz(r[2]) for r in G}
+# Dec 10 2026 (FYM 1.25.18 material-word scrub: 30 Britt Mills / Mahjong Register neoprene + leatherette pairs now share a name,
+# e.g. 'Bella'): a name + brand match only counts when that gallery row is not already the key / product-URL match of a DIFFERENT
+# FYM mat. GNC[name|brand] = the FYM keys whose key or URL matches a gallery row of that name (empty set = no row claimed).
+_KU = collections.defaultdict(set)
+for _k, _m in M.items():
+    for _u in {nu(_m.get('u0')), nu(_m.get('u')), nu(_k)} - {''}: _KU[_u].add(_k)
+GNC = {}
+for r in G:
+    GNC.setdefault(nz(r[1]) + '|' + nz(r[2]), set()).update(({GK(r[0])} & set(M)) | (_KU.get(nu(r[3]), set()) if r[3] else set()))
 USED = {r[0] for r in G} | set(MAN) | {a['img'] for a in X['rows']}
 XT = json.load(open(REPO + 'config/mat-gallery-crosstags.json'))
 RMI, RMB = set(XT['remove_mats'].get('imgs', [])), set(XT['remove_mats'].get('brands', []))
@@ -86,8 +95,20 @@ def photo_override(k):
         fn = os.path.join(CACHE, re.sub(r'[^A-Za-z0-9._-]', '_', src.split('/')[-1]))
         if not os.path.exists(fn):
             subprocess.run(['curl', '-sSf', '-o', fn, src], check=False)
-        return open(fn, 'rb').read() if os.path.exists(fn) and os.path.getsize(fn) > 1000 else None
+        if os.path.exists(fn) and os.path.getsize(fn) > 1000: return open(fn, 'rb').read()
+        # Dec 10 2026: the override's host is not reachable from this machine (e.g. i.etsystatic.com blocked in the cloud box).
+        # Reuse the gallery webp an earlier sync already exported from this SAME override (already cropped + <= 640px): it is
+        # kept byte-for-byte (PREV_OVR), never re-cropped or re-encoded. No earlier export -> None (fails loudly as 'no FYM photo').
+        for a in old_rows:
+            wp = REPO + f"assets/mats/gallery/{a['img']}.webp"
+            if a.get('key') == k and ('override ' + src) in str(a.get('note', '')) and os.path.exists(wp):
+                PREV_OVR[k] = wp; return open(wp, 'rb').read()
+        return None
     return open(REPO + src, 'rb').read()
+
+
+PREV_OVR = {}
+OLDIMG = {a.get('key'): a['img'] for a in old_rows}
 
 
 HOLDS = json.load(open(REPO + 'config/mat-gallery-photo-holds.json'))['mats']
@@ -145,7 +166,10 @@ late_add = {'works_for_holiday': [], 'also_year_round': []}
 for k, m in M.items():
     if m.get('hid') or '#side-b' in k: continue
     us = {nu(m.get('u0')), nu(m.get('u')), nu(k)} - {''}
-    if k in GKS or us & GU or (nz(re.sub(r'\s*\(retired\)', '', m['n'], flags=re.I)) + '|' + nz(m.get('bn'))) in GN or (nz(m['n']) + '|' + nz(m.get('bn'))) in GN:
+    if k in GKS or us & GU:
+        continue
+    _nk = {nz(re.sub(r'\s*\(retired\)', '', m['n'], flags=re.I)) + '|' + nz(m.get('bn')), nz(m['n']) + '|' + nz(m.get('bn'))}
+    if any(x in GN and GNC.get(x, set()) <= {k} for x in _nk):
         continue
     bn = m.get('bn')
     if bn in GALLERY_SKIP_BRANDS: skipped[bn + ' (FYM only for now)'] += 1; continue
@@ -159,13 +183,18 @@ for k, m in M.items():
     name = re.sub(r'\s*\(retired\)\s*$', '', m.get('dn') or m['n'], flags=re.I).strip()
     img = slug(bn) + '--' + slug(name)[:70]
     base_img, n_ = img, 2
+    # Dec 10 2026: a mat an earlier sync already put in the gallery KEEPS its card id / webp name when FYM renames it (1.25.18
+    # material-word scrub: 39 renames would have changed ids that search.js galleryJump, the dedupe / not_dupes / accent-fix
+    # lists and shared links use). Only the display name changes.
+    if OLDIMG.get(k) and OLDIMG[k] not in USED: img = OLDIMG[k]
     while img in USED: img = f'{base_img}-{n_}'; n_ += 1
     USED.add(img)
     im = Image.open(io.BytesIO(raw)).convert('RGB')
-    if k in POV and POV[k].get('crop'):
+    if k in POV and POV[k].get('crop') and k not in PREV_OVR:
         W_, H_ = im.size; x0, y0, x1, y1 = POV[k]['crop']; im = im.crop((int(x0 * W_), int(y0 * H_), int(x1 * W_), int(y1 * H_)))
     im.thumbnail((640, 640))  # shrinks only: a small photo stays at its native size, never upscaled
     tmp = os.path.join(tempfile.gettempdir(), img + '.webp'); im.save(tmp, 'WEBP', quality=84)
+    if k in PREV_OVR: open(tmp, 'wb').write(raw)  # the earlier export, unchanged
     acc, sh = pick(measure(tmp))
     secs = []
     for c in (m.get('mf') or []):
@@ -215,7 +244,7 @@ for k, m in M.items():
     code = re.sub(r'^https?://(www\.)?mahjmatchmaker\.com', '', m.get('dc') or '') if m.get('pa') else ''
     rows.append({'img': img, 'key': k, 'name': name, 'brand': bn, 'url': '' if m.get('rt') else (m.get('u') or ''), 'code': code, 'secs': secs,
                  'img_commit': 'PENDING', 'eye': eye_, 'added': TAG, 'ret': 1 if m.get('rt') else 0,
-                 'note': f"{TAG} (gallery_sync.py): photo = {('override ' + POV[k]['src']) if k in POV else ('FYM ' + VER + ' ' + m['f'])} (<= 640px, never upscaled); sections = FYM colours {m.get('mf')} mapped by the measured photo"
+                 'note': f"{TAG} (gallery_sync.py): photo = {('override ' + POV[k]['src'] + (' (reused earlier export: source not reachable)' if k in PREV_OVR else '')) if k in POV else ('FYM ' + VER + ' ' + m['f'])} (<= 640px, never upscaled); sections = FYM colours {m.get('mf')} mapped by the measured photo"
                          f" (shares {dict(sorted(sh.items(), key=lambda kv: -kv[1])[:4])}){'; holiday' if hol else ''}{('; colour fix: ' + CFIX[k]['why']) if k in CFIX else ''}; measured also-colours + accents by build_v5.py.",
                  '_tmp': tmp})
 

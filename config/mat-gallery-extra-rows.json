@@ -1822,7 +1822,7 @@
   {
    "img": "britt-mills--tilly-neoprene",
    "key": "brittmillsdesign.com/tilly-neoprene-mahjong-mat",
-   "name": "Tilly Neoprene",
+   "name": "Tilly",
    "brand": "Britt Mills",
    "url": "https://brittmillsdesign.com/discount/MAHJMATCH?redirect=%2Fproducts%2Ftilly-neoprene-mahjong-mat",
    "code": "/britt-mills-discount-code",
@@ -1839,7 +1839,7 @@
   {
    "img": "britt-mills--soiree-scalloped-neoprene",
    "key": "brittmillsdesign.com/soiree-scalloped-neoprene-mahjong-mat",
-   "name": "Soirée Scalloped Neoprene",
+   "name": "Soirée Scalloped",
    "brand": "Britt Mills",
    "url": "https://brittmillsdesign.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fsoiree-scalloped-neoprene-mahjong-mat",
    "code": "/britt-mills-discount-code",
@@ -1858,7 +1858,7 @@
   {
    "img": "britt-mills--flourish-neoprene",
    "key": "brittmillsdesign.com/flourish-neoprene-mahjong-mat",
-   "name": "Flourish Neoprene",
+   "name": "Flourish",
    "brand": "Britt Mills",
    "url": "https://brittmillsdesign.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fflourish-neoprene-mahjong-mat",
    "code": "/britt-mills-discount-code",
@@ -1908,6 +1908,23 @@
    "added": "fym-v125-sync",
    "ret": 0,
    "note": "fym-v125-sync (gallery_sync.py): photo = FYM v125 m/1445.webp (<= 640px, never upscaled); sections = FYM colours ['blue', 'pink', 'dark'] mapped by the measured photo (shares {'blue': np.float64(41.6), 'red': np.float64(18.5), 'neutral': np.float64(11.0), 'earthy': np.float64(10.6)}); measured also-colours + accents by build_v5.py."
+  },
+  {
+   "img": "virora-mahjong--limoncea-2",
+   "key": "www.viroramahjong.com/limoncea-with-flower",
+   "name": "Limoncea",
+   "brand": "Virora Mahjong",
+   "url": "https://www.viroramahjong.com/discount/MAHJMATCH?redirect=%2Fproducts%2Flimoncea-with-flower",
+   "code": "/virora-mahjong-discount-code",
+   "secs": [
+    "earthy",
+    "pastel"
+   ],
+   "img_commit": "PENDING",
+   "eye": 0,
+   "added": "fym-v125-sync",
+   "ret": 0,
+   "note": "fym-v125-sync (gallery_sync.py): photo = FYM v125 m/1479.webp (<= 640px, never upscaled); sections = FYM colours ['yellow'] mapped by the measured photo (shares {'earthy': np.float64(24.3), 'blue': np.float64(23.4), 'pink': np.float64(21.4), 'neutral': np.float64(10.5)}); measured also-colours + accents by build_v5.py."
   },
   {
    "img": "mahjong-register--paisley-jubilee-premium-2",
@@ -2136,7 +2153,7 @@
   {
    "img": "britt-mills--regal-bloom-neoprene-2",
    "key": "brittmillsdesign.com/regal-bloom-neoprene-mahjong-mat",
-   "name": "Regal Bloom Neoprene",
+   "name": "Regal Bloom",
    "brand": "Britt Mills",
    "url": "https://brittmillsdesign.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fregal-bloom-neoprene-mahjong-mat",
    "code": "/britt-mills-discount-code",
@@ -2187,7 +2204,7 @@
   {
    "img": "britt-mills--quinn-leatherette-2",
    "key": "brittmillsdesign.com/quinn-leatherette-mahjong-mat",
-   "name": "Quinn Leatherette",
+   "name": "Quinn",
    "brand": "Britt Mills",
    "url": "https://brittmillsdesign.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fquinn-leatherette-mahjong-mat%3Fsca_ref%3D11205153.24gc8ncLZw3",
    "code": "/britt-mills-discount-code",
@@ -2237,7 +2254,7 @@
   {
    "img": "bam-bird-boutique--plaid-neoprene-pink-on-pink",
    "key": "www.bambirdboutique.com/plaid-neoprene-mahjong-mat?v=67963728199989",
-   "name": "Plaid Neoprene – Pink on Pink",
+   "name": "Plaid – Pink on Pink",
    "brand": "Bam Bird Boutique",
    "url": "https://www.bambirdboutique.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fplaid-neoprene-mahjong-mat%3Fvariant%3D67963728199989%26sca_ref%3D10069575.cf1ZUJEgbaOpCDgy",
    "code": "/bam-bird-boutique-discount-code",
@@ -2254,7 +2271,7 @@
   {
    "img": "bam-bird-boutique--plaid-neoprene-green-and-blue",
    "key": "www.bambirdboutique.com/plaid-neoprene-mahjong-mat?v=67963728232757",
-   "name": "Plaid Neoprene – Green and Blue",
+   "name": "Plaid – Green and Blue",
    "brand": "Bam Bird Boutique",
    "url": "https://www.bambirdboutique.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fplaid-neoprene-mahjong-mat%3Fvariant%3D67963728232757%26sca_ref%3D10069575.cf1ZUJEgbaOpCDgy",
    "code": "/bam-bird-boutique-discount-code",
@@ -2272,7 +2289,7 @@
   {
    "img": "bam-bird-boutique--plaid-neoprene-green-with-pink",
    "key": "www.bambirdboutique.com/plaid-neoprene-mahjong-mat?v=67963852194101",
-   "name": "Plaid Neoprene – Green with Pink",
+   "name": "Plaid – Green with Pink",
    "brand": "Bam Bird Boutique",
    "url": "https://www.bambirdboutique.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fplaid-neoprene-mahjong-mat%3Fvariant%3D67963852194101%26sca_ref%3D10069575.cf1ZUJEgbaOpCDgy",
    "code": "/bam-bird-boutique-discount-code",
@@ -6870,7 +6887,7 @@
   {
    "img": "britt-mills--calista-leatherette",
    "key": "brittmillsdesign.com/calista-leatherette-mahjong-mat",
-   "name": "Calista Leatherette",
+   "name": "Calista",
    "brand": "Britt Mills",
    "url": "https://brittmillsdesign.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fcalista-leatherette-mahjong-mat%3Fsca_ref%3D11205153.24gc8ncLZw3",
    "code": "/britt-mills-discount-code",
@@ -6887,7 +6904,7 @@
   {
    "img": "britt-mills--colorful-chinoiserie-leatherette",
    "key": "brittmillsdesign.com/colorful-chinoiserie-leatherette-mahjong-mat",
-   "name": "Colorful Chinoiserie Leatherette",
+   "name": "Colorful Chinoiserie",
    "brand": "Britt Mills",
    "url": "https://brittmillsdesign.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fcolorful-chinoiserie-leatherette-mahjong-mat%3Fsca_ref%3D11205153.24gc8ncLZw3",
    "code": "/britt-mills-discount-code",
@@ -6905,7 +6922,7 @@
   {
    "img": "britt-mills--daphne-leatherette",
    "key": "brittmillsdesign.com/daphne-leatherette-mahjong-mat",
-   "name": "Daphne Leatherette",
+   "name": "Daphne",
    "brand": "Britt Mills",
    "url": "https://brittmillsdesign.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fdaphne-leatherette-mahjong-mat%3Fsca_ref%3D11205153.24gc8ncLZw3",
    "code": "/britt-mills-discount-code",
@@ -6923,7 +6940,7 @@
   {
    "img": "britt-mills--aria-leatherette",
    "key": "brittmillsdesign.com/aria-leatherette-mahjong-mat",
-   "name": "Aria Leatherette",
+   "name": "Aria",
    "brand": "Britt Mills",
    "url": "https://brittmillsdesign.com/discount/MAHJMATCH?redirect=%2Fproducts%2Faria-leatherette-mahjong-mat%3Fsca_ref%3D11205153.24gc8ncLZw3",
    "code": "/britt-mills-discount-code",
@@ -6941,7 +6958,7 @@
   {
    "img": "britt-mills--bella-leatherette",
    "key": "brittmillsdesign.com/bella-leatherette-mahjong-mat",
-   "name": "Bella Leatherette",
+   "name": "Bella",
    "brand": "Britt Mills",
    "url": "https://brittmillsdesign.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fbella-leatherette-mahjong-mat%3Fsca_ref%3D11205153.24gc8ncLZw3",
    "code": "/britt-mills-discount-code",
@@ -6958,7 +6975,7 @@
   {
    "img": "britt-mills--emerald-mirage-neoprene",
    "key": "brittmillsdesign.com/emerald-mirage-neoprene-mahjong-mat",
-   "name": "Emerald Mirage Neoprene",
+   "name": "Emerald Mirage",
    "brand": "Britt Mills",
    "url": "https://brittmillsdesign.com/discount/MAHJMATCH?redirect=%2Fproducts%2Femerald-mirage-neoprene-mahjong-mat%3Fsca_ref%3D11205153.24gc8ncLZw3",
    "code": "/britt-mills-discount-code",
@@ -7828,7 +7845,7 @@
   {
    "img": "let-s-be-besties--chocolate-gator-leatherette",
    "key": "letsbebesties.com/chocolate-gator-leatherette-mahjong-mat",
-   "name": "Chocolate Gator Leatherette",
+   "name": "Chocolate Gator",
    "brand": "Let's Be Besties",
    "url": "https://letsbebesties.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fchocolate-brown-gator-mahjong-mat%3Fsca_ref%3D12515508.SUyXEjJsqV",
    "code": "/lets-be-besties-discount-code",
@@ -11707,7 +11724,7 @@
   {
    "img": "let-s-be-besties--winter-wonderland-leatherette",
    "key": "letsbebesties.com/winter-wonderland-leatherette",
-   "name": "Winter Wonderland Leatherette",
+   "name": "Winter Wonderland",
    "brand": "Let's Be Besties",
    "url": "https://letsbebesties.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fwinter-wonderland-neoprene-mahjong-mat%3Fsca_ref%3D12515508.SUyXEjJsqV",
    "code": "/lets-be-besties-discount-code",
@@ -12418,7 +12435,7 @@
    "eye": 0,
    "added": "fym-v125-sync",
    "ret": 0,
-   "note": "fym-v125-sync (gallery_sync.py): photo = override https://i.etsystatic.com/x/il_fullxfull.8630882946_mxcu.jpg (<= 640px, never upscaled); sections = FYM colours ['dark', 'neutral'] mapped by the measured photo (shares {'neutral': np.float64(41.3), 'earthy': np.float64(35.6), 'dark': np.float64(16.8), 'green': np.float64(4.9)}); measured also-colours + accents by build_v5.py."
+   "note": "fym-v125-sync (gallery_sync.py): photo = override https://i.etsystatic.com/x/il_fullxfull.8630882946_mxcu.jpg (reused earlier export: source not reachable) (<= 640px, never upscaled); sections = FYM colours ['dark', 'neutral'] mapped by the measured photo (shares {'neutral': np.float64(41.3), 'earthy': np.float64(35.6), 'dark': np.float64(16.8), 'green': np.float64(4.9)}); measured also-colours + accents by build_v5.py."
   },
   {
    "img": "luna-ek-studio--herbal-drawing-butterfly-border",
@@ -12435,7 +12452,7 @@
    "eye": 0,
    "added": "fym-v125-sync",
    "ret": 0,
-   "note": "fym-v125-sync (gallery_sync.py): photo = override https://i.etsystatic.com/x/il_fullxfull.8238581965_czo6.jpg (<= 640px, never upscaled); sections = FYM colours ['dark', 'neutral'] mapped by the measured photo (shares {'earthy': np.float64(49.0), 'neutral': np.float64(21.2), 'yellow': np.float64(14.1), 'orange': np.float64(13.8)}); measured also-colours + accents by build_v5.py."
+   "note": "fym-v125-sync (gallery_sync.py): photo = override https://i.etsystatic.com/x/il_fullxfull.8238581965_czo6.jpg (reused earlier export: source not reachable) (<= 640px, never upscaled); sections = FYM colours ['dark', 'neutral'] mapped by the measured photo (shares {'earthy': np.float64(49.0), 'neutral': np.float64(21.2), 'yellow': np.float64(14.1), 'orange': np.float64(13.8)}); measured also-colours + accents by build_v5.py."
   },
   {
    "img": "luna-ek-studio--fern-berry-wreath",
@@ -12452,7 +12469,7 @@
    "eye": 0,
    "added": "fym-v125-sync",
    "ret": 0,
-   "note": "fym-v125-sync (gallery_sync.py): photo = override https://i.etsystatic.com/x/il_fullxfull.8406373356_j6kf.jpg (<= 640px, never upscaled); sections = FYM colours ['dark', 'neutral'] mapped by the measured photo (shares {'earthy': np.float64(46.0), 'orange': np.float64(34.7), 'yellow': np.float64(10.5), 'neutral': np.float64(8.7)}); measured also-colours + accents by build_v5.py."
+   "note": "fym-v125-sync (gallery_sync.py): photo = override https://i.etsystatic.com/x/il_fullxfull.8406373356_j6kf.jpg (reused earlier export: source not reachable) (<= 640px, never upscaled); sections = FYM colours ['dark', 'neutral'] mapped by the measured photo (shares {'earthy': np.float64(46.0), 'orange': np.float64(34.7), 'yellow': np.float64(10.5), 'neutral': np.float64(8.7)}); measured also-colours + accents by build_v5.py."
   },
   {
    "img": "luna-ek-studio--spring-pond-dream",
@@ -12470,7 +12487,7 @@
    "eye": 0,
    "added": "fym-v125-sync",
    "ret": 0,
-   "note": "fym-v125-sync (gallery_sync.py): photo = override https://i.etsystatic.com/x/il_fullxfull.8392529194_fu80.jpg (<= 640px, never upscaled); sections = FYM colours ['neutral', 'green', 'dark'] mapped by the measured photo (shares {'green': np.float64(41.4), 'neutral': np.float64(39.7), 'earthy': np.float64(12.7), 'blue': np.float64(2.3)}); measured also-colours + accents by build_v5.py."
+   "note": "fym-v125-sync (gallery_sync.py): photo = override https://i.etsystatic.com/x/il_fullxfull.8392529194_fu80.jpg (reused earlier export: source not reachable) (<= 640px, never upscaled); sections = FYM colours ['neutral', 'green', 'dark'] mapped by the measured photo (shares {'green': np.float64(41.4), 'neutral': np.float64(39.7), 'earthy': np.float64(12.7), 'blue': np.float64(2.3)}); measured also-colours + accents by build_v5.py."
   },
   {
    "img": "luna-ek-studio--dark-wood-butterfly-fungi",
@@ -12488,7 +12505,7 @@
    "eye": 0,
    "added": "fym-v125-sync",
    "ret": 0,
-   "note": "fym-v125-sync (gallery_sync.py): photo = override https://i.etsystatic.com/x/il_fullxfull.8168803084_27fp.jpg (<= 640px, never upscaled); sections = FYM colours ['dark', 'neutral'] mapped by the measured photo (shares {'dark': np.float64(74.5), 'neutral': np.float64(11.6), 'green': np.float64(7.0), 'earthy': np.float64(6.4)}); measured also-colours + accents by build_v5.py."
+   "note": "fym-v125-sync (gallery_sync.py): photo = override https://i.etsystatic.com/x/il_fullxfull.8168803084_27fp.jpg (reused earlier export: source not reachable) (<= 640px, never upscaled); sections = FYM colours ['dark', 'neutral'] mapped by the measured photo (shares {'dark': np.float64(74.5), 'neutral': np.float64(11.6), 'green': np.float64(7.0), 'earthy': np.float64(6.4)}); measured also-colours + accents by build_v5.py."
   },
   {
    "img": "luna-ek-studio--lotus-breeze-koi",
@@ -12506,7 +12523,7 @@
    "eye": 0,
    "added": "fym-v125-sync",
    "ret": 0,
-   "note": "fym-v125-sync (gallery_sync.py): photo = override https://i.etsystatic.com/x/il_fullxfull.8384442001_h56c.jpg (<= 640px, never upscaled); sections = FYM colours ['neutral', 'green', 'dark'] mapped by the measured photo (shares {'neutral': np.float64(59.1), 'green': np.float64(22.1), 'earthy': np.float64(12.2), 'blue': np.float64(4.7)}); measured also-colours + accents by build_v5.py."
+   "note": "fym-v125-sync (gallery_sync.py): photo = override https://i.etsystatic.com/x/il_fullxfull.8384442001_h56c.jpg (reused earlier export: source not reachable) (<= 640px, never upscaled); sections = FYM colours ['neutral', 'green', 'dark'] mapped by the measured photo (shares {'neutral': np.float64(59.1), 'green': np.float64(22.1), 'earthy': np.float64(12.2), 'blue': np.float64(4.7)}); measured also-colours + accents by build_v5.py."
   },
   {
    "img": "luna-ek-studio--crane-square-panel",
@@ -12523,7 +12540,7 @@
    "eye": 0,
    "added": "fym-v125-sync",
    "ret": 0,
-   "note": "fym-v125-sync (gallery_sync.py): photo = override https://i.etsystatic.com/x/il_fullxfull.8332127984_794z.jpg (<= 640px, never upscaled); sections = FYM colours ['neutral', 'dark'] mapped by the measured photo (shares {'neutral': np.float64(83.5), 'earthy': np.float64(14.6), 'dark': np.float64(1.3), 'orange': np.float64(0.4)}); measured also-colours + accents by build_v5.py."
+   "note": "fym-v125-sync (gallery_sync.py): photo = override https://i.etsystatic.com/x/il_fullxfull.8332127984_794z.jpg (reused earlier export: source not reachable) (<= 640px, never upscaled); sections = FYM colours ['neutral', 'dark'] mapped by the measured photo (shares {'neutral': np.float64(83.5), 'earthy': np.float64(14.6), 'dark': np.float64(1.3), 'orange': np.float64(0.4)}); measured also-colours + accents by build_v5.py."
   },
   {
    "img": "luna-ek-studio--umbrella-koi-pond",
@@ -12540,7 +12557,7 @@
    "eye": 0,
    "added": "fym-v125-sync",
    "ret": 0,
-   "note": "fym-v125-sync (gallery_sync.py): photo = override https://i.etsystatic.com/x/il_fullxfull.8368450967_iut9.jpg (<= 640px, never upscaled); sections = FYM colours ['neutral', 'dark'] mapped by the measured photo (shares {'neutral': np.float64(56.0), 'earthy': np.float64(29.9), 'dark': np.float64(5.2), 'orange': np.float64(2.7)}); measured also-colours + accents by build_v5.py."
+   "note": "fym-v125-sync (gallery_sync.py): photo = override https://i.etsystatic.com/x/il_fullxfull.8368450967_iut9.jpg (reused earlier export: source not reachable) (<= 640px, never upscaled); sections = FYM colours ['neutral', 'dark'] mapped by the measured photo (shares {'neutral': np.float64(56.0), 'earthy': np.float64(29.9), 'dark': np.float64(5.2), 'orange': np.float64(2.7)}); measured also-colours + accents by build_v5.py."
   },
   {
    "img": "luna-ek-studio--swallow-peony-dance",
@@ -12557,7 +12574,7 @@
    "eye": 1,
    "added": "fym-v125-sync",
    "ret": 0,
-   "note": "fym-v125-sync (gallery_sync.py): photo = override https://i.etsystatic.com/x/il_fullxfull.8316415302_rnrb.jpg (<= 640px, never upscaled); sections = FYM colours ['green', 'neutral'] mapped by the measured photo (shares {'neutral': np.float64(82.7), 'earthy': np.float64(13.1), 'blue': np.float64(4.0), 'orange': np.float64(0.2)}); colour fix: sage green ground, cream florals; measured also-colours + accents by build_v5.py."
+   "note": "fym-v125-sync (gallery_sync.py): photo = override https://i.etsystatic.com/x/il_fullxfull.8316415302_rnrb.jpg (reused earlier export: source not reachable) (<= 640px, never upscaled); sections = FYM colours ['green', 'neutral'] mapped by the measured photo (shares {'neutral': np.float64(82.7), 'earthy': np.float64(13.1), 'blue': np.float64(4.0), 'orange': np.float64(0.2)}); colour fix: sage green ground, cream florals; measured also-colours + accents by build_v5.py."
   },
   {
    "img": "luna-ek-studio--meadow-butterfly-border",
@@ -12574,7 +12591,7 @@
    "eye": 0,
    "added": "fym-v125-sync",
    "ret": 0,
-   "note": "fym-v125-sync (gallery_sync.py): photo = override https://i.etsystatic.com/x/il_fullxfull.8364298545_24rv.jpg (<= 640px, never upscaled); sections = FYM colours ['dark', 'neutral'] mapped by the measured photo (shares {'earthy': np.float64(44.9), 'neutral': np.float64(26.4), 'yellow': np.float64(18.0), 'orange': np.float64(10.2)}); measured also-colours + accents by build_v5.py."
+   "note": "fym-v125-sync (gallery_sync.py): photo = override https://i.etsystatic.com/x/il_fullxfull.8364298545_24rv.jpg (reused earlier export: source not reachable) (<= 640px, never upscaled); sections = FYM colours ['dark', 'neutral'] mapped by the measured photo (shares {'earthy': np.float64(44.9), 'neutral': np.float64(26.4), 'yellow': np.float64(18.0), 'orange': np.float64(10.2)}); measured also-colours + accents by build_v5.py."
   },
   {
    "img": "luna-ek-studio--japanese-sakura-scene",
@@ -12593,7 +12610,7 @@
    "eye": 1,
    "added": "fym-v125-sync",
    "ret": 0,
-   "note": "fym-v125-sync (gallery_sync.py): photo = override https://i.etsystatic.com/x/il_fullxfull.8520746714_ieii.jpg (<= 640px, never upscaled); sections = FYM colours ['neutral', 'red', 'blue', 'orange'] mapped by the measured photo (shares {'earthy': np.float64(30.8), 'orange': np.float64(21.5), 'neutral': np.float64(18.9), 'yellow': np.float64(11.0)}); colour fix: cream centre, red maples, navy waves, orange accents; measured also-colours + accents by build_v5.py."
+   "note": "fym-v125-sync (gallery_sync.py): photo = override https://i.etsystatic.com/x/il_fullxfull.8520746714_ieii.jpg (reused earlier export: source not reachable) (<= 640px, never upscaled); sections = FYM colours ['neutral', 'red', 'blue', 'orange'] mapped by the measured photo (shares {'earthy': np.float64(30.8), 'orange': np.float64(21.5), 'neutral': np.float64(18.9), 'yellow': np.float64(11.0)}); colour fix: cream centre, red maples, navy waves, orange accents; measured also-colours + accents by build_v5.py."
   },
   {
    "img": "luna-ek-studio--crane-lantern-pattern",
@@ -12612,7 +12629,7 @@
    "eye": 0,
    "added": "fym-v125-sync",
    "ret": 0,
-   "note": "fym-v125-sync (gallery_sync.py): photo = override https://i.etsystatic.com/x/il_fullxfull.8545238307_d8p7.jpg (<= 640px, never upscaled); sections = FYM colours ['green', 'dark', 'neutral', 'orange'] mapped by the measured photo (shares {'green': np.float64(28.8), 'earthy': np.float64(18.3), 'orange': np.float64(18.0), 'neutral': np.float64(13.7)}); measured also-colours + accents by build_v5.py."
+   "note": "fym-v125-sync (gallery_sync.py): photo = override https://i.etsystatic.com/x/il_fullxfull.8545238307_d8p7.jpg (reused earlier export: source not reachable) (<= 640px, never upscaled); sections = FYM colours ['green', 'dark', 'neutral', 'orange'] mapped by the measured photo (shares {'green': np.float64(28.8), 'earthy': np.float64(18.3), 'orange': np.float64(18.0), 'neutral': np.float64(13.7)}); measured also-colours + accents by build_v5.py."
   },
   {
    "img": "luna-ek-studio--pondside-bloom-ripple",
@@ -12630,7 +12647,7 @@
    "eye": 0,
    "added": "fym-v125-sync",
    "ret": 0,
-   "note": "fym-v125-sync (gallery_sync.py): photo = override https://i.etsystatic.com/x/il_fullxfull.8246974545_2onb.jpg (<= 640px, never upscaled); sections = FYM colours ['green', 'blue', 'neutral'] mapped by the measured photo (shares {'green': np.float64(49.7), 'blue': np.float64(26.7), 'neutral': np.float64(17.6), 'earthy': np.float64(3.7)}); measured also-colours + accents by build_v5.py."
+   "note": "fym-v125-sync (gallery_sync.py): photo = override https://i.etsystatic.com/x/il_fullxfull.8246974545_2onb.jpg (reused earlier export: source not reachable) (<= 640px, never upscaled); sections = FYM colours ['green', 'blue', 'neutral'] mapped by the measured photo (shares {'green': np.float64(49.7), 'blue': np.float64(26.7), 'neutral': np.float64(17.6), 'earthy': np.float64(3.7)}); measured also-colours + accents by build_v5.py."
   },
   {
    "img": "luna-ek-studio--terracotta-botanicals",
@@ -12648,7 +12665,7 @@
    "eye": 0,
    "added": "fym-v125-sync",
    "ret": 0,
-   "note": "fym-v125-sync (gallery_sync.py): photo = override https://i.etsystatic.com/x/il_fullxfull.8636519160_93bh.jpg (<= 640px, never upscaled); sections = FYM colours ['dark', 'neutral', 'orange'] mapped by the measured photo (shares {'earthy': np.float64(39.3), 'neutral': np.float64(29.5), 'orange': np.float64(22.1), 'dark': np.float64(5.9)}); measured also-colours + accents by build_v5.py."
+   "note": "fym-v125-sync (gallery_sync.py): photo = override https://i.etsystatic.com/x/il_fullxfull.8636519160_93bh.jpg (reused earlier export: source not reachable) (<= 640px, never upscaled); sections = FYM colours ['dark', 'neutral', 'orange'] mapped by the measured photo (shares {'earthy': np.float64(39.3), 'neutral': np.float64(29.5), 'orange': np.float64(22.1), 'dark': np.float64(5.9)}); measured also-colours + accents by build_v5.py."
   },
   {
    "img": "luna-ek-studio--blossom-pavilion-waterscape",
@@ -12665,7 +12682,7 @@
    "eye": 0,
    "added": "fym-v125-sync",
    "ret": 0,
-   "note": "fym-v125-sync (gallery_sync.py): photo = override https://i.etsystatic.com/x/il_fullxfull.8497347066_m63s.jpg (<= 640px, never upscaled); sections = FYM colours ['dark', 'neutral'] mapped by the measured photo (shares {'earthy': np.float64(46.2), 'neutral': np.float64(42.3), 'orange': np.float64(5.5), 'yellow': np.float64(3.8)}); measured also-colours + accents by build_v5.py."
+   "note": "fym-v125-sync (gallery_sync.py): photo = override https://i.etsystatic.com/x/il_fullxfull.8497347066_m63s.jpg (reused earlier export: source not reachable) (<= 640px, never upscaled); sections = FYM colours ['dark', 'neutral'] mapped by the measured photo (shares {'earthy': np.float64(46.2), 'neutral': np.float64(42.3), 'orange': np.float64(5.5), 'yellow': np.float64(3.8)}); measured also-colours + accents by build_v5.py."
   },
   {
    "img": "luna-ek-studio--jade-bamboo-garden-frame",
@@ -12683,7 +12700,7 @@
    "eye": 0,
    "added": "fym-v125-sync",
    "ret": 0,
-   "note": "fym-v125-sync (gallery_sync.py): photo = override https://i.etsystatic.com/x/il_fullxfull.8321363087_jyzg.jpg (<= 640px, never upscaled); sections = FYM colours ['green', 'neutral', 'dark'] mapped by the measured photo (shares {'green': np.float64(41.2), 'neutral': np.float64(36.4), 'earthy': np.float64(21.6), 'yellow': np.float64(0.5)}); measured also-colours + accents by build_v5.py."
+   "note": "fym-v125-sync (gallery_sync.py): photo = override https://i.etsystatic.com/x/il_fullxfull.8321363087_jyzg.jpg (reused earlier export: source not reachable) (<= 640px, never upscaled); sections = FYM colours ['green', 'neutral', 'dark'] mapped by the measured photo (shares {'green': np.float64(41.2), 'neutral': np.float64(36.4), 'earthy': np.float64(21.6), 'yellow': np.float64(0.5)}); measured also-colours + accents by build_v5.py."
   },
   {
    "img": "luna-ek-studio--hummingbird-floral-frame-blue",
@@ -12701,7 +12718,7 @@
    "eye": 0,
    "added": "fym-v125-sync",
    "ret": 0,
-   "note": "fym-v125-sync (gallery_sync.py): photo = override https://i.etsystatic.com/x/il_fullxfull.8320540624_7deo.jpg (<= 640px, never upscaled); sections = FYM colours ['neutral', 'blue', 'dark'] mapped by the measured photo (shares {'neutral': np.float64(43.6), 'orange': np.float64(42.6), 'earthy': np.float64(13.5), 'yellow': np.float64(0.4)}); measured also-colours + accents by build_v5.py."
+   "note": "fym-v125-sync (gallery_sync.py): photo = override https://i.etsystatic.com/x/il_fullxfull.8320540624_7deo.jpg (reused earlier export: source not reachable) (<= 640px, never upscaled); sections = FYM colours ['neutral', 'blue', 'dark'] mapped by the measured photo (shares {'neutral': np.float64(43.6), 'orange': np.float64(42.6), 'earthy': np.float64(13.5), 'yellow': np.float64(0.4)}); measured also-colours + accents by build_v5.py."
   },
   {
    "img": "luna-ek-studio--celadon-blossom-garden",
@@ -12719,7 +12736,7 @@
    "eye": 0,
    "added": "fym-v125-sync",
    "ret": 0,
-   "note": "fym-v125-sync (gallery_sync.py): photo = override https://i.etsystatic.com/x/il_fullxfull.8695770971_de8v.jpg (<= 640px, never upscaled); sections = FYM colours ['neutral', 'dark', 'blue'] mapped by the measured photo (shares {'neutral': np.float64(57.0), 'blue': np.float64(14.5), 'earthy': np.float64(14.1), 'orange': np.float64(7.3)}); measured also-colours + accents by build_v5.py."
+   "note": "fym-v125-sync (gallery_sync.py): photo = override https://i.etsystatic.com/x/il_fullxfull.8695770971_de8v.jpg (reused earlier export: source not reachable) (<= 640px, never upscaled); sections = FYM colours ['neutral', 'dark', 'blue'] mapped by the measured photo (shares {'neutral': np.float64(57.0), 'blue': np.float64(14.5), 'earthy': np.float64(14.1), 'orange': np.float64(7.3)}); measured also-colours + accents by build_v5.py."
   },
   {
    "img": "luna-ek-studio--terracotta-floral-tapestry",
@@ -12735,7 +12752,7 @@
    "eye": 0,
    "added": "fym-v125-sync",
    "ret": 0,
-   "note": "fym-v125-sync (gallery_sync.py): photo = override https://i.etsystatic.com/x/il_fullxfull.8618443989_cgpj.jpg (<= 640px, never upscaled); sections = FYM colours ['dark'] mapped by the measured photo (shares {'earthy': np.float64(86.7), 'dark': np.float64(12.6), 'orange': np.float64(0.4), 'neutral': np.float64(0.3)}); measured also-colours + accents by build_v5.py."
+   "note": "fym-v125-sync (gallery_sync.py): photo = override https://i.etsystatic.com/x/il_fullxfull.8618443989_cgpj.jpg (reused earlier export: source not reachable) (<= 640px, never upscaled); sections = FYM colours ['dark'] mapped by the measured photo (shares {'earthy': np.float64(86.7), 'dark': np.float64(12.6), 'orange': np.float64(0.4), 'neutral': np.float64(0.3)}); measured also-colours + accents by build_v5.py."
   },
   {
    "img": "luna-ek-studio--cloud-crane-floral-frame",
@@ -12751,7 +12768,7 @@
    "eye": 0,
    "added": "fym-v125-sync",
    "ret": 0,
-   "note": "fym-v125-sync (gallery_sync.py): photo = override https://i.etsystatic.com/x/il_fullxfull.8332117680_2mxc.jpg (<= 640px, never upscaled); sections = FYM colours ['dark'] mapped by the measured photo (shares {'earthy': np.float64(87.8), 'dark': np.float64(5.5), 'neutral': np.float64(5.3), 'orange': np.float64(1.3)}); measured also-colours + accents by build_v5.py."
+   "note": "fym-v125-sync (gallery_sync.py): photo = override https://i.etsystatic.com/x/il_fullxfull.8332117680_2mxc.jpg (reused earlier export: source not reachable) (<= 640px, never upscaled); sections = FYM colours ['dark'] mapped by the measured photo (shares {'earthy': np.float64(87.8), 'dark': np.float64(5.5), 'neutral': np.float64(5.3), 'orange': np.float64(1.3)}); measured also-colours + accents by build_v5.py."
   },
   {
    "img": "luna-ek-studio--purple-bellflower-moths",
@@ -12769,7 +12786,7 @@
    "eye": 0,
    "added": "fym-v125-sync",
    "ret": 0,
-   "note": "fym-v125-sync (gallery_sync.py): photo = override https://i.etsystatic.com/x/il_fullxfull.8302928022_dki7.jpg (<= 640px, never upscaled); sections = FYM colours ['dark', 'neutral'] mapped by the measured photo (shares {'dark': np.float64(74.4), 'neutral': np.float64(11.9), 'purple': np.float64(8.3), 'earthy': np.float64(3.1)}); measured also-colours + accents by build_v5.py."
+   "note": "fym-v125-sync (gallery_sync.py): photo = override https://i.etsystatic.com/x/il_fullxfull.8302928022_dki7.jpg (reused earlier export: source not reachable) (<= 640px, never upscaled); sections = FYM colours ['dark', 'neutral'] mapped by the measured photo (shares {'dark': np.float64(74.4), 'neutral': np.float64(11.9), 'purple': np.float64(8.3), 'earthy': np.float64(3.1)}); measured also-colours + accents by build_v5.py."
   },
   {
    "img": "luna-ek-studio--lotus-garden-frame",
@@ -12787,7 +12804,7 @@
    "eye": 0,
    "added": "fym-v125-sync",
    "ret": 0,
-   "note": "fym-v125-sync (gallery_sync.py): photo = override https://i.etsystatic.com/x/il_fullxfull.8202757136_44x3.jpg (<= 640px, never upscaled); sections = FYM colours ['dark', 'neutral', 'green'] mapped by the measured photo (shares {'earthy': np.float64(56.7), 'neutral': np.float64(19.6), 'green': np.float64(11.3), 'yellow': np.float64(8.7)}); measured also-colours + accents by build_v5.py."
+   "note": "fym-v125-sync (gallery_sync.py): photo = override https://i.etsystatic.com/x/il_fullxfull.8202757136_44x3.jpg (reused earlier export: source not reachable) (<= 640px, never upscaled); sections = FYM colours ['dark', 'neutral', 'green'] mapped by the measured photo (shares {'earthy': np.float64(56.7), 'neutral': np.float64(19.6), 'green': np.float64(11.3), 'yellow': np.float64(8.7)}); measured also-colours + accents by build_v5.py."
   },
   {
    "img": "luna-ek-studio--koi-flower-pond",
@@ -12804,7 +12821,7 @@
    "eye": 0,
    "added": "fym-v125-sync",
    "ret": 0,
-   "note": "fym-v125-sync (gallery_sync.py): photo = override https://i.etsystatic.com/x/il_fullxfull.8560158251_2ypw.jpg (<= 640px, never upscaled); sections = FYM colours ['neutral', 'green'] mapped by the measured photo (shares {'yellow': np.float64(41.8), 'green': np.float64(21.3), 'neutral': np.float64(16.4), 'orange': np.float64(13.2)}); measured also-colours + accents by build_v5.py."
+   "note": "fym-v125-sync (gallery_sync.py): photo = override https://i.etsystatic.com/x/il_fullxfull.8560158251_2ypw.jpg (reused earlier export: source not reachable) (<= 640px, never upscaled); sections = FYM colours ['neutral', 'green'] mapped by the measured photo (shares {'yellow': np.float64(41.8), 'green': np.float64(21.3), 'neutral': np.float64(16.4), 'orange': np.float64(13.2)}); measured also-colours + accents by build_v5.py."
   },
   {
    "img": "luna-ek-studio--lotus-garden-koi",
@@ -12821,7 +12838,7 @@
    "eye": 0,
    "added": "fym-v125-sync",
    "ret": 0,
-   "note": "fym-v125-sync (gallery_sync.py): photo = override https://i.etsystatic.com/x/il_fullxfull.8355066703_86zp.jpg (<= 640px, never upscaled); sections = FYM colours ['dark', 'neutral'] mapped by the measured photo (shares {'earthy': np.float64(61.4), 'neutral': np.float64(37.7), 'dark': np.float64(0.4), 'green': np.float64(0.4)}); measured also-colours + accents by build_v5.py."
+   "note": "fym-v125-sync (gallery_sync.py): photo = override https://i.etsystatic.com/x/il_fullxfull.8355066703_86zp.jpg (reused earlier export: source not reachable) (<= 640px, never upscaled); sections = FYM colours ['dark', 'neutral'] mapped by the measured photo (shares {'earthy': np.float64(61.4), 'neutral': np.float64(37.7), 'dark': np.float64(0.4), 'green': np.float64(0.4)}); measured also-colours + accents by build_v5.py."
   },
   {
    "img": "luna-ek-studio--black-gold-koi",
@@ -12839,7 +12856,7 @@
    "eye": 0,
    "added": "fym-v125-sync",
    "ret": 0,
-   "note": "fym-v125-sync (gallery_sync.py): photo = override https://i.etsystatic.com/x/il_fullxfull.8384631122_4ei4.jpg (<= 640px, never upscaled); sections = FYM colours ['dark'] mapped by the measured photo (shares {'dark': np.float64(71.3), 'earthy': np.float64(24.6), 'neutral': np.float64(3.1), 'orange': np.float64(0.9)}); measured also-colours + accents by build_v5.py."
+   "note": "fym-v125-sync (gallery_sync.py): photo = override https://i.etsystatic.com/x/il_fullxfull.8384631122_4ei4.jpg (reused earlier export: source not reachable) (<= 640px, never upscaled); sections = FYM colours ['dark'] mapped by the measured photo (shares {'dark': np.float64(71.3), 'earthy': np.float64(24.6), 'neutral': np.float64(3.1), 'orange': np.float64(0.9)}); measured also-colours + accents by build_v5.py."
   },
   {
    "img": "luna-ek-studio--moth-floral-wreath",
@@ -12858,7 +12875,7 @@
    "eye": 0,
    "added": "fym-v125-sync",
    "ret": 0,
-   "note": "fym-v125-sync (gallery_sync.py): photo = override https://i.etsystatic.com/x/il_fullxfull.8302906460_kk3m.jpg (<= 640px, never upscaled); sections = FYM colours ['dark', 'neutral', 'blue'] mapped by the measured photo (shares {'dark': np.float64(60.2), 'neutral': np.float64(18.2), 'blue': np.float64(10.3), 'green': np.float64(6.2)}); measured also-colours + accents by build_v5.py."
+   "note": "fym-v125-sync (gallery_sync.py): photo = override https://i.etsystatic.com/x/il_fullxfull.8302906460_kk3m.jpg (reused earlier export: source not reachable) (<= 640px, never upscaled); sections = FYM colours ['dark', 'neutral', 'blue'] mapped by the measured photo (shares {'dark': np.float64(60.2), 'neutral': np.float64(18.2), 'blue': np.float64(10.3), 'green': np.float64(6.2)}); measured also-colours + accents by build_v5.py."
   },
   {
    "img": "mahj-moon--tropical-toucan-pink-palm",
@@ -17092,7 +17109,7 @@
   {
    "img": "britt-mills--plumage-leatherette",
    "key": "brittmillsdesign.com/plumage-leatherette-mahjong-mat",
-   "name": "Plumage Leatherette",
+   "name": "Plumage",
    "brand": "Britt Mills",
    "url": "https://brittmillsdesign.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fplumage-leatherette-mahjong-mat%3Fsca_ref%3D11205153.24gc8ncLZw3",
    "code": "/britt-mills-discount-code",
@@ -17109,7 +17126,7 @@
   {
    "img": "britt-mills--mallard-manor-leatherette",
    "key": "brittmillsdesign.com/mallard-manor-leatherette-mahjong-mat",
-   "name": "Mallard Manor Leatherette",
+   "name": "Mallard Manor",
    "brand": "Britt Mills",
    "url": "https://brittmillsdesign.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fmallard-manor-leatherette-mahjong-mat%3Fsca_ref%3D11205153.24gc8ncLZw3",
    "code": "/britt-mills-discount-code",
@@ -17128,7 +17145,7 @@
   {
    "img": "mahjong-register--poppy-prep-double-sided-neoprene",
    "key": "mahjongregister.com/poppy-prep-double-sided-neoprene-mahjong-mat",
-   "name": "Poppy & Prep Double-Sided Neoprene",
+   "name": "Poppy & Prep Double-Sided",
    "brand": "Mahjong Register",
    "url": "https://mahjongregister.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fpoppy-prep-double-sided-neoprene-mahjong-mat",
    "code": "/mahjong-register-discount-code",
@@ -17147,7 +17164,7 @@
   {
    "img": "mahjong-register--tangerine-twist-double-sided-neoprene",
    "key": "mahjongregister.com/tangerine-twist-double-sided-neoprene-mahjong-mat",
-   "name": "Tangerine & Twist Double-Sided Neoprene",
+   "name": "Tangerine & Twist Double-Sided",
    "brand": "Mahjong Register",
    "url": "https://mahjongregister.com/discount/MAHJMATCH?redirect=%2Fproducts%2Ftangerine-twist-double-sided-neoprene-mahjong-mat",
    "code": "/mahjong-register-discount-code",
@@ -17166,7 +17183,7 @@
   {
    "img": "mahjong-register--blaire-briar-double-sided-neoprene",
    "key": "mahjongregister.com/blaire-briar-double-sided-neoprene-mahjong-mat",
-   "name": "Blaire & Briar Double-Sided Neoprene",
+   "name": "Blaire & Briar Double-Sided",
    "brand": "Mahjong Register",
    "url": "https://mahjongregister.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fblaire-briar-double-sided-neoprene-mahjong-mat",
    "code": "/mahjong-register-discount-code",
@@ -17184,7 +17201,7 @@
   {
    "img": "mahjong-register--rosewater-wine-double-sided-neoprene",
    "key": "mahjongregister.com/rosewater-wine-double-sided-neoprene-mahjong-mat",
-   "name": "Rosewater & Wine Double-Sided Neoprene",
+   "name": "Rosewater & Wine Double-Sided",
    "brand": "Mahjong Register",
    "url": "https://mahjongregister.com/discount/MAHJMATCH?redirect=%2Fproducts%2Frosewater-wine-double-sided-neoprene-mahjong-mat",
    "code": "/mahjong-register-discount-code",
@@ -17433,7 +17450,7 @@
   {
    "img": "britt-mills--plumage-neoprene",
    "key": "brittmillsdesign.com/plumage-neoprene-mahjong-mat",
-   "name": "Plumage Neoprene",
+   "name": "Plumage",
    "brand": "Britt Mills",
    "url": "https://brittmillsdesign.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fplumage-neoprene-mahjong-mat%3Fsca_ref%3D11205153.24gc8ncLZw3",
    "code": "/britt-mills-discount-code",
@@ -17450,7 +17467,7 @@
   {
    "img": "britt-mills--plumage-ii-leatherette",
    "key": "brittmillsdesign.com/plumage-ii-leatherette-mahjong-mat",
-   "name": "Plumage II Leatherette",
+   "name": "Plumage II",
    "brand": "Britt Mills",
    "url": "https://brittmillsdesign.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fplumage-ii-leatherette-mahjong-mat%3Fsca_ref%3D11205153.24gc8ncLZw3",
    "code": "/britt-mills-discount-code",
@@ -17467,7 +17484,7 @@
   {
    "img": "britt-mills--grayson-leatherette",
    "key": "brittmillsdesign.com/grayson-leatherette-mahjong-mat",
-   "name": "Grayson Leatherette",
+   "name": "Grayson",
    "brand": "Britt Mills",
    "url": "https://brittmillsdesign.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fgrayson-leatherette-mahjong-mat%3Fsca_ref%3D11205153.24gc8ncLZw3",
    "code": "/britt-mills-discount-code",
@@ -18027,7 +18044,7 @@
   {
    "img": "mahjong-register--butterfly-belle-neoprene",
    "key": "mahjongregister.com/butterfly-belle-neoprene-mahjong-mat",
-   "name": "Butterfly Belle Neoprene",
+   "name": "Butterfly Belle",
    "brand": "Mahjong Register",
    "url": "https://mahjongregister.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fbutterfly-belle-neoprene-mahjong-mat",
    "code": "/mahjong-register-discount-code",
@@ -18045,7 +18062,7 @@
   {
    "img": "mahjong-register--pretty-in-plum-neoprene",
    "key": "mahjongregister.com/pretty-in-plum-neoprene-mahjong-mat",
-   "name": "Pretty in Plum Neoprene",
+   "name": "Pretty in Plum",
    "brand": "Mahjong Register",
    "url": "https://mahjongregister.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fpretty-in-plum-neoprene-mahjong-mat",
    "code": "/mahjong-register-discount-code",
@@ -18064,7 +18081,7 @@
   {
    "img": "mahjong-register--buttercup-cherie-neoprene",
    "key": "mahjongregister.com/buttercup-cherie-neoprene-mahjong-mat",
-   "name": "Buttercup Cherie Neoprene",
+   "name": "Buttercup Cherie",
    "brand": "Mahjong Register",
    "url": "https://mahjongregister.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fbuttercup-cherie-neoprene-mahjong-mat",
    "code": "/mahjong-register-discount-code",
@@ -18082,7 +18099,7 @@
   {
    "img": "mahjong-register--snowflake-lodge-neoprene",
    "key": "mahjongregister.com/snowflake-lodge-neoprene-mahjong-mat",
-   "name": "Snowflake Lodge Neoprene",
+   "name": "Snowflake Lodge",
    "brand": "Mahjong Register",
    "url": "https://mahjongregister.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fsnowflake-lodge-neoprene-mahjong-mat",
    "code": "/mahjong-register-discount-code",
@@ -18098,7 +18115,7 @@
   {
    "img": "mahjong-register--peppermint-patty-neoprene",
    "key": "mahjongregister.com/peppermint-patty-neoprene-mahjong-mat",
-   "name": "Peppermint Patty Neoprene",
+   "name": "Peppermint Patty",
    "brand": "Mahjong Register",
    "url": "https://mahjongregister.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fpeppermint-patty-neoprene-mahjong-mat",
    "code": "/mahjong-register-discount-code",
@@ -18114,7 +18131,7 @@
   {
    "img": "mahjong-register--letters-to-santa-neoprene",
    "key": "mahjongregister.com/letters-to-santa-neoprene-mahjong-mat",
-   "name": "Letters to Santa Neoprene",
+   "name": "Letters to Santa",
    "brand": "Mahjong Register",
    "url": "https://mahjongregister.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fletters-to-santa-neoprene-mahjong-mat",
    "code": "/mahjong-register-discount-code",
@@ -18130,7 +18147,7 @@
   {
    "img": "mahjong-register--very-merry-wreath-neoprene",
    "key": "mahjongregister.com/very-merry-wreath-neoprene-mahjong-mat",
-   "name": "Very Merry Wreath Neoprene",
+   "name": "Very Merry Wreath",
    "brand": "Mahjong Register",
    "url": "https://mahjongregister.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fvery-merry-wreath-neoprene-mahjong-mat",
    "code": "/mahjong-register-discount-code",
@@ -18146,7 +18163,7 @@
   {
    "img": "mahjong-register--holly-jolly-neoprene",
    "key": "mahjongregister.com/holly-jolly-neoprene-mahjong-mat",
-   "name": "Holly Jolly Neoprene",
+   "name": "Holly Jolly",
    "brand": "Mahjong Register",
    "url": "https://mahjongregister.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fholly-jolly-neoprene-mahjong-mat",
    "code": "/mahjong-register-discount-code",
@@ -18162,7 +18179,7 @@
   {
    "img": "mahjong-register--paisley-jubilee-neoprene",
    "key": "mahjongregister.com/paisley-jubilee-neoprene-mahjong-mat",
-   "name": "Paisley Jubilee Neoprene",
+   "name": "Paisley Jubilee",
    "brand": "Mahjong Register",
    "url": "https://mahjongregister.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fpaisley-jubilee-neoprene-mahjong-mat",
    "code": "/mahjong-register-discount-code",
@@ -18182,7 +18199,7 @@
   {
    "img": "mahjong-register--moonlit-crane-neoprene",
    "key": "mahjongregister.com/moonlit-crane-neoprene-mahjong-mat",
-   "name": "Moonlit Crane Neoprene",
+   "name": "Moonlit Crane",
    "brand": "Mahjong Register",
    "url": "https://mahjongregister.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fmoonlit-crane-neoprene-mahjong-mat",
    "code": "/mahjong-register-discount-code",
@@ -18199,7 +18216,7 @@
   {
    "img": "mahjong-register--peony-sociale-neoprene",
    "key": "mahjongregister.com/peony-sociale-neoprene-mahjong-mat",
-   "name": "Peony Sociale Neoprene",
+   "name": "Peony Sociale",
    "brand": "Mahjong Register",
    "url": "https://mahjongregister.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fpeony-sociale-neoprene-mahjong-mat",
    "code": "/mahjong-register-discount-code",
@@ -18217,7 +18234,7 @@
   {
    "img": "mahjong-register--palm-beach-pink-leopard-neoprene",
    "key": "mahjongregister.com/palm-beach-pink-leopard-neoprene-mahjong-mat",
-   "name": "Palm Beach Pink Leopard Neoprene",
+   "name": "Palm Beach Pink Leopard",
    "brand": "Mahjong Register",
    "url": "https://mahjongregister.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fpalm-beach-pink-leopard-neoprene-mahjong-mat",
    "code": "/mahjong-register-discount-code",
@@ -18325,7 +18342,7 @@
   {
    "img": "britt-mills--isla-leatherette",
    "key": "brittmillsdesign.com/isla-leatherette-mahjong-mat",
-   "name": "Isla Leatherette",
+   "name": "Isla",
    "brand": "Britt Mills",
    "url": "https://brittmillsdesign.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fisla-leatherette-mahjong-mat%3Fsca_ref%3D11205153.24gc8ncLZw3",
    "code": "/britt-mills-discount-code",
@@ -21130,7 +21147,7 @@
   {
    "img": "britt-mills--house-print-neoprene",
    "key": "brittmillsdesign.com/house-print-neoprene-mahjong-mat",
-   "name": "House Print Neoprene",
+   "name": "House Print",
    "brand": "Britt Mills",
    "url": "https://brittmillsdesign.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fhouse-print-neoprene-mahjong-mat%3Fsca_ref%3D11205153.24gc8ncLZw3",
    "code": "/britt-mills-discount-code",
@@ -21722,6 +21739,25 @@
    "added": "fym-v125-sync",
    "ret": 0,
    "note": "fym-v125-sync (gallery_sync.py): photo = FYM v125 m/3698.webp (<= 640px, never upscaled); sections = FYM colours ['blue', 'green'] mapped by the measured photo (shares {'teal': np.float64(47.0), 'blue': np.float64(16.8), 'green': np.float64(12.7), 'pink': np.float64(6.0)}); measured also-colours + accents by build_v5.py."
+  },
+  {
+   "img": "oh-my-mahjong--year-of-the-goat",
+   "key": "www.ohmymahjong.com/year-of-the-goat-mat",
+   "name": "Year of the Goat",
+   "brand": "Oh My Mahjong",
+   "url": "https://ohmymahjong.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fyear-of-the-goat-collection",
+   "code": "/oh-my-mahjong-discount-code",
+   "secs": [
+    "pink",
+    "blue",
+    "purple",
+    "pastel"
+   ],
+   "img_commit": "PENDING",
+   "eye": 0,
+   "added": "fym-v125-sync",
+   "ret": 0,
+   "note": "fym-v125-sync (gallery_sync.py): photo = FYM v125 m/990011.webp (<= 640px, never upscaled); sections = FYM colours ['pink', 'blue', 'purple'] mapped by the measured photo (shares {'pink': np.float64(45.3), 'blue': np.float64(36.7), 'purple': np.float64(11.8), 'earthy': np.float64(3.1)}); measured also-colours + accents by build_v5.py."
   }
  ]
 }
