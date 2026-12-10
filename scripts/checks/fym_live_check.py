@@ -22,13 +22,15 @@ def _git(*a, timeout=240):
     return subprocess.run(['git', '-C', R, *a], capture_output=True, timeout=timeout)
 
 
+STALE = {}
+
+
 def _live_json():
-    for ref in ('origin/fym-site-preview', 'refs/remotes/origin/fym-site-preview'):
-        r = _git('show', f'{ref}:site-app/live.json')
-        if r.returncode == 0: break
-    else:
-        _git('fetch', '-q', '--depth', '1', '--filter=blob:none', 'origin', 'fym-site-preview:refs/remotes/origin/fym-site-preview')
-        r = _git('show', 'origin/fym-site-preview:site-app/live.json')
+    # Dec 10 2:15pm: right after live.json moved to 1.25.18 this check still read 1.25.17 from a stale local ref.
+    # Always fetch the pointer first; a failed fetch is reported (STALE) and the local copy is used only as a fallback.
+    f = _git('fetch', '-q', '--depth', '1', '--filter=blob:none', 'origin', '+fym-site-preview:refs/remotes/origin/fym-site-preview', timeout=120)
+    STALE['fetch_failed'] = f.returncode != 0
+    r = _git('show', 'refs/remotes/origin/fym-site-preview:site-app/live.json')
     if r.returncode: raise RuntimeError('cannot read site-app/live.json on fym-site-preview')
     return json.loads(r.stdout)
 
@@ -38,6 +40,7 @@ def live(refresh=False):
     a check that cannot see the live build must FAIL, never pass."""
     if 'v' in _mem and not refresh: return _mem['v']
     lj = _live_json()
+    if STALE.get('fetch_failed'): print('fym_live_check: could not fetch fym-site-preview; using the local copy of live.json', file=sys.stderr)
     try: c = json.load(open(R + CACHE))
     except Exception: c = {}
     if not refresh and c.get('index') == lj['index']:

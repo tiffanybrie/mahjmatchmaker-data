@@ -15,3 +15,4 @@
 ## Sweep 1:23pm: album_gate [10g] false alarm on Year of the Goat round 3
 - HQ Albums had Goat at round 3 with stage 'launch-ready' (Main: album final, round 3 = social OK); [10g] only accepted stage 'review-sent' and the snapshot dropped every other item.
 - Fixed: any open stage counts (closed = live/archived/cancelled/done/launched); snapshot keeps every item with a link. Tested: PASS on real data, FAIL when the Goat item is set to 'live'.
+- CLOSED 2:12pm: FYM 1.25.18 live (Goat set + Goat mat), independent QA 2 rounds. [1L] PASS for all 24 album sets. Second miss found while closing: fym_live_check read a stale local copy of live.json (said 1.25.17 after the move); fixed: it fetches the pointer every run and says so when the fetch fails.

@@ -2081,7 +2081,6 @@
   }
  ],
  "owed": [
-  "Load the Goat mat + set into Find Your Mat-ch with the 3 images in assets/tiles/goat-dec09/ (needs per-set circle image support in FYM)",
   "Album page: cover the lavender lacquered collector's chest and what is special about the collection; show the set photos",
   "Album page rack disclaimer: 'Racks are not required. If you choose to use Oh My Mahjong's 18.5-inch racks, your walls will extend past the racks, but you can fit 14 of these tiles onto an 18.5-inch rack.'",
   "Mahj Squad Pink Floral Chinoiserie is HIDDEN in Find Your Mat-ch (snapshot hid:true), which is why it did not show in the review-page search; it is on the round-2 cards. Unhide it in FYM at the next FYM publish (Main / FYM gate)."
@@ -2179,5 +2178,15 @@
     ]
    }
   ]
+ },
+ "fym_mats": [
+  "www.ohmymahjong.com/year-of-the-goat-mat"
+ ],
+ "fym_live": {
+  "version": "1.25.18",
+  "index": "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@77638a9539773669109bdac760431b8752f50369/site-app/fym-v125-18/index.html",
+  "live_json_commit": "7771b6b4",
+  "at": "2026-12-10T14:12:00-05:00",
+  "by": "rebuild session; independent QA r2 PASS"
  }
 }
