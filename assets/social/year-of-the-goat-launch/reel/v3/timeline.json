@@ -1,0 +1,75 @@
+{
+ "scenes": {
+  "open": [
+   0.0,
+   2.6
+  ],
+  "faces": [
+   2.6,
+   6.6
+  ],
+  "backs": [
+   6.6,
+   10.0
+  ],
+  "chest": [
+   10.0,
+   13.0
+  ],
+  "heir": [
+   13.0,
+   16.2
+  ],
+  "mat": [
+   16.2,
+   19.4
+  ],
+  "field": [
+   19.4,
+   22.8
+  ],
+  "match": [
+   22.8,
+   33.1
+  ],
+  "cta": [
+   33.1,
+   38.3
+  ]
+ },
+ "body_s": 38.3,
+ "total_s": 45.3,
+ "match_cards_version": "A",
+ "end_card": "reel/v2/endcard.mp4 (approved, untouched)",
+ "omm_cards_in_her_order": [
+  "Year of the Goat",
+  "Anastasia",
+  "Flor de Oro",
+  "Chantilly",
+  "Vivara",
+  "Year of the Horse",
+  "Capri",
+  "Alys",
+  "Garden Party",
+  "Jade",
+  "Citrus Songbird",
+  "Vivienne",
+  "Peri-twinkle",
+  "Grand Bloom",
+  "Fleur",
+  "Lorelei",
+  "Birdie Pink",
+  "Goldie",
+  "Camellia",
+  "Larkspur",
+  "Amethyst"
+ ],
+ "fym_screens": [
+  "Year of the Goat",
+  "Chantilly",
+  "Flor de Oro",
+  "Jade",
+  "Heron",
+  "Eloise"
+ ]
+}

@@ -2092,92 +2092,113 @@
   "version": 122
  },
  "social_drafts": {
-  "lede": "The album is done. These are the launch posts, for posting Fri Dec 11. Your words are used word for word. Updated 12:45pm after a second, tougher design pass: the reel is rebuilt, every tile photo is now sharp, and the carousel has two new slides. Tap Looks good on each one, or type a change. Nothing posts until you OK it.",
+  "lede": "Round 2, rebuilt from your 3:29pm and 3:44pm voice notes (every point is in the table in the kit doc). For posting Fri Dec 11. No Facebook group post and no email for this set (your call). New at the bottom: the launch-day site + profile updates. Tap Looks good on each one, or type a change. Nothing posts until you OK it.",
   "items": [
    {
     "k": "carousel",
-    "title": "1. Dating-profile carousel (13 slides)",
-    "why": "Your profile words on slide 1; then the jokes shown for real: all 52 shades = the faces (bigger now), the baggage = the lavender lacquered chest, her own mat = the Year of the Goat mat. New slide 6, Why she matches everything: the dovetail joint close up, 52 Pantone colors on natural dovetailed wood backs. New slide 11: all 21 of her Oh My Mahjong matches in your order around the tiles. The tile photos are rebuilt from Oh My Mahjong's full-size originals, so nothing is soft. Caption below = yours.",
+    "title": "1. Dating-profile carousel (13 slides, new order)",
+    "why": "New order: Why she matches everything (first, new picture), All 52 shades of her, the profile card, Her baggage, Her colors, Her faces, Her best features, Racks she's into, Her soulmate, her Oh My Mahjong matches (current and retired, full mats, 20+), other brands, and 32 more, She's been MAT-ched. Progress bars sit in their own slots. MY TYPE / MOST LIKELY TO / RELATIONSHIP STATUS are heart labels above your lines. Interests now read Woodworking. Her colors shows the side view (birchwood back, dovetail joint, white acrylic). Her faces shows full faces with the dragons and one column of birchwood. Dots, never 9 dot. Racks are the brands' own photos: Oh My Mahjong Pink Quartz (18.5-inch), My Fair Mahjong Macaron Purple and Miss Mahjong Cornflower Blue Scalloped (20-inch); the wall is one row of 14 tiles. Her soulmate is the real Find Your Mat-ch Table view. The end card has 5 match cards and a phone running Find Your Mat-ch; the count now reads 59 match cards (+5 for the holidays). Chest, dots, flowers and dragons use Oh My Mahjong's own words. Caption below = yours, with @ohmymahjong added above the hashtags.",
     "imgs": [
-     "assets/social/year-of-the-goat-launch/intro-framed/1.jpg",
-     "assets/social/year-of-the-goat-launch/intro-framed/1b-52-shades.jpg",
-     "assets/social/year-of-the-goat-launch/intro-framed/1c-her-baggage.jpg",
-     "assets/social/year-of-the-goat-launch/intro-framed/2.jpg",
-     "assets/social/year-of-the-goat-launch/intro-framed/3.jpg",
-     "assets/social/year-of-the-goat-launch/intro-framed/3b-matches-everything.jpg",
-     "assets/social/year-of-the-goat-launch/intro-framed/4.jpg",
-     "assets/social/year-of-the-goat-launch/intro-framed/5.jpg",
-     "assets/social/year-of-the-goat-launch/intro-framed/6.jpg",
-     "assets/social/year-of-the-goat-launch/intro-framed/6b-play-the-field.jpg",
-     "assets/social/year-of-the-goat-launch/intro-framed/6b2-omm-21.jpg",
-     "assets/social/year-of-the-goat-launch/intro-framed/6c-play-the-field-2.jpg",
-     "assets/social/year-of-the-goat-launch/intro-framed/7.jpg"
+     "assets/social/year-of-the-goat-launch/intro-framed/01-why-she-matches-everything.jpg",
+     "assets/social/year-of-the-goat-launch/intro-framed/02-52-shades.jpg",
+     "assets/social/year-of-the-goat-launch/intro-framed/03-profile.jpg",
+     "assets/social/year-of-the-goat-launch/intro-framed/04-her-baggage.jpg",
+     "assets/social/year-of-the-goat-launch/intro-framed/05-her-colors.jpg",
+     "assets/social/year-of-the-goat-launch/intro-framed/06-her-faces.jpg",
+     "assets/social/year-of-the-goat-launch/intro-framed/07-her-best-features.jpg",
+     "assets/social/year-of-the-goat-launch/intro-framed/08-racks.jpg",
+     "assets/social/year-of-the-goat-launch/intro-framed/09-her-soulmate.jpg",
+     "assets/social/year-of-the-goat-launch/intro-framed/10-play-the-field-omm.jpg",
+     "assets/social/year-of-the-goat-launch/intro-framed/11-play-the-field-more.jpg",
+     "assets/social/year-of-the-goat-launch/intro-framed/12-and-more.jpg",
+     "assets/social/year-of-the-goat-launch/intro-framed/13-shes-been-matched.jpg"
     ],
     "text_file": "assets/social/year-of-the-goat-launch/ig-caption.txt"
    },
    {
     "k": "story",
-    "title": "2. Story version of the carousel",
-    "why": "The same 13 slides as 9:16 story frames, inside the safe zones.",
+    "title": "2. Story version (13 frames, bigger)",
+    "why": "The same 13 cards, 23% larger than last time: each card now runs from near the top of the frame to near the bottom (984px wide), with the words kept inside the safe zones.",
     "imgs": [
-     "assets/social/year-of-the-goat-launch/intro-story/frames/story-1.jpg",
-     "assets/social/year-of-the-goat-launch/intro-story/frames/story-1b-52-shades.jpg",
-     "assets/social/year-of-the-goat-launch/intro-story/frames/story-1c-her-baggage.jpg",
-     "assets/social/year-of-the-goat-launch/intro-story/frames/story-2.jpg",
-     "assets/social/year-of-the-goat-launch/intro-story/frames/story-3.jpg",
-     "assets/social/year-of-the-goat-launch/intro-story/frames/story-3b-matches-everything.jpg",
-     "assets/social/year-of-the-goat-launch/intro-story/frames/story-4.jpg",
-     "assets/social/year-of-the-goat-launch/intro-story/frames/story-5.jpg",
-     "assets/social/year-of-the-goat-launch/intro-story/frames/story-6.jpg",
-     "assets/social/year-of-the-goat-launch/intro-story/frames/story-8.jpg",
-     "assets/social/year-of-the-goat-launch/intro-story/frames/story-6b2-omm-21.jpg",
-     "assets/social/year-of-the-goat-launch/intro-story/frames/story-9.jpg",
-     "assets/social/year-of-the-goat-launch/intro-story/frames/story-7.jpg"
+     "assets/social/year-of-the-goat-launch/intro-story/frames/story-01-why-she-matches-everything.jpg",
+     "assets/social/year-of-the-goat-launch/intro-story/frames/story-02-52-shades.jpg",
+     "assets/social/year-of-the-goat-launch/intro-story/frames/story-03-profile.jpg",
+     "assets/social/year-of-the-goat-launch/intro-story/frames/story-04-her-baggage.jpg",
+     "assets/social/year-of-the-goat-launch/intro-story/frames/story-05-her-colors.jpg",
+     "assets/social/year-of-the-goat-launch/intro-story/frames/story-06-her-faces.jpg",
+     "assets/social/year-of-the-goat-launch/intro-story/frames/story-07-her-best-features.jpg",
+     "assets/social/year-of-the-goat-launch/intro-story/frames/story-08-racks.jpg",
+     "assets/social/year-of-the-goat-launch/intro-story/frames/story-09-her-soulmate.jpg",
+     "assets/social/year-of-the-goat-launch/intro-story/frames/story-10-play-the-field-omm.jpg",
+     "assets/social/year-of-the-goat-launch/intro-story/frames/story-11-play-the-field-more.jpg",
+     "assets/social/year-of-the-goat-launch/intro-story/frames/story-12-and-more.jpg",
+     "assets/social/year-of-the-goat-launch/intro-story/frames/story-13-shes-been-matched.jpg"
     ],
     "tall": true
    },
    {
     "k": "middle",
-    "title": "3. Middle post: your Top 12",
-    "why": "Your Top 12 in your order (Oh My Mahjong #1-6, then #22-27) around the tiles; numbered with your album numbers. Feed + story size. The tiles in the middle are now sharp.",
+    "title": "3. Middle post: Year of the Goat by Oh My Mahjong, current and retired Oh My Mahjong matches",
+    "why": "Full mats (no corners), no album numbers, retired mats tagged, full frame on plum. The big square is the real Find Your Mat-ch Table view of her tiles on her own mat. Comment MATCH is the call to action.",
     "imgs": [
-     "assets/social/year-of-the-goat-launch/middle/top12.jpg",
-     "assets/social/year-of-the-goat-launch/middle/top12-story.jpg"
+     "assets/social/year-of-the-goat-launch/middle/omm-current-and-retired.jpg"
     ]
+   },
+   {
+    "k": "middlestory",
+    "title": "4. Story for the middle post (moving, 8 seconds)",
+    "why": "Her Oh My Mahjong mats slide across the whole frame in four rows; the plate reads Year of the Goat: versatile birchwood backs + 52 Pantone colors, with Oh My Mahjong's logo and the real tiles. Made for Oh My Mahjong to reshare. The still is the fallback if you want a photo story.",
+    "video": "assets/social/year-of-the-goat-launch/middle/omm-mats-story.mp4",
+    "poster": "assets/social/year-of-the-goat-launch/middle/omm-mats-story.jpg",
+    "imgs": [
+     "assets/social/year-of-the-goat-launch/middle/omm-mats-story.jpg"
+    ],
+    "tall": true
    },
    {
     "k": "reel",
-    "title": "4. Reel, rebuilt (you post it; song: Glamorous, Fergie ft. Ludacris)",
-    "why": "40 seconds, rebuilt as a moving, full-frame reel from Oh My Mahjong's own photos: the goat jokers and the dovetail joint up close, a pan across the faces (52 Pantone colors), the natural dovetailed wood backs, the lavender lacquered chest and its four drawers, her own mat with her tiles dropped on it, then all 21 of her Oh My Mahjong match cards in your order dealt onto a stack with the real tiles held underneath, Comment MATCH with the two links and the code, and the approved end card (unchanged). Words on screen are your caption. Text stays inside Instagram's safe zones; pictures and colour run to the edges. Real cover below (same cover, now sharp).",
-    "video": "assets/social/year-of-the-goat-launch/reel/v2/year-of-the-goat-reel.mp4",
-    "poster": "assets/covers/albums/reel-tall/year-of-the-goat.jpg",
+    "title": "5. Reel v3 (45 seconds, match cards version A: moving carousel)",
+    "why": "Rebuilt frame by frame from your reel notes. Opening frame in our purple with Year of the Goat on one line and a large Oh My Mahjong logo. Faces: no scallop, words higher, 4 seconds. Backs: a new photo framed on the tile, down to the dovetail joint, with a super versatile sticker. Chest: your line, the handles now see-through, everything higher. Heirloom: the four drawers settle calmly. Her own mat: no emoji, smaller words, the whole mat, a soulmates sticker. Then ...but I play the field with the frame full of 20+ current and retired Oh My Mahjong mats, our favorite Oh My Mahjong match cards (big, nothing touching, no tiles strip), and the new CTA: Comment MATCH, We'll send you 2 links, the album as a book of match cards and a phone running the real Find Your Mat-ch with the Goat on Oh My Mahjong mats. End card untouched. You add the song. Cover below.",
+    "video": "assets/social/year-of-the-goat-launch/reel/v3/year-of-the-goat-reel.mp4",
+    "poster": "assets/social/year-of-the-goat-launch/reel/v3/cover.jpg",
     "imgs": [
-     "assets/covers/albums/reel-tall/year-of-the-goat.jpg"
+     "assets/social/year-of-the-goat-launch/reel/v3/cover.jpg"
     ],
-    "text_file": "assets/social/year-of-the-goat-launch/song.txt"
+    "text_file": "assets/social/year-of-the-goat-launch/reel/v3/post-text.txt",
+    "tall": true
    },
    {
-    "k": "fbgroup",
-    "title": "5. Facebook group public post",
-    "why": "Album cover, your profile card, your Top 12, the chest and all 21 Oh My Mahjong matches as photos.",
-    "imgs": [
-     "assets/covers/albums/00-year-of-the-goat-mahjong-tiles-cover.jpg",
-     "assets/social/year-of-the-goat-launch/intro-framed/1.jpg",
-     "assets/social/year-of-the-goat-launch/middle/top12.jpg",
-     "assets/social/year-of-the-goat-launch/intro-framed/1c-her-baggage.jpg",
-     "assets/social/year-of-the-goat-launch/intro-framed/6b2-omm-21.jpg"
-    ],
-    "text_file": "assets/social/year-of-the-goat-launch/group-post.txt"
+    "k": "reelB",
+    "title": "5b. Match cards section, version B: full-frame wall",
+    "why": "The same section as a wall of match cards filling the whole frame, columns moving in opposite directions. Type A, B or C in the note on the reel card and the reel is rendered with that one.",
+    "video": "assets/social/year-of-the-goat-launch/reel/v3/match-cards-B.mp4",
+    "tall": true
    },
    {
-    "k": "email",
-    "title": "6. Email to all subscribers (approved album template)",
-    "why": "Sent on launch day. Uses your caption line.",
+    "k": "reelC",
+    "title": "5c. Match cards section, version C: swipe right",
+    "why": "The third idea, in the dating theme: each Oh My Mahjong match card gets a heart and flies right, with a running count.",
+    "video": "assets/social/year-of-the-goat-launch/reel/v3/match-cards-C.mp4",
+    "tall": true
+   },
+   {
+    "k": "launchday",
+    "title": "6. Launch-day site + profile updates",
+    "why": "The pieces that get forgotten, ready before launch. (1) The /links latest album card for the Goat. (2) The homepage hero with the Goat in the same layout as the live one: the phone plays the real Find Your Mat-ch swiping the Goat through Oh My Mahjong mats, and the two cards are real app match cards. (3) Below: the Instagram bio line, the link in bio, and the direct links the Comment MATCH auto-reply will send for this post. Nothing here is live; Claude swaps the site pieces in on launch day after your OK.",
     "imgs": [
-     "site/email/shots/new-album-year-of-the-goat.png"
-    ]
+     "site/livepatch/links-goat-dec10/links-card-goat.png",
+     "site/livepatch/home-hero-goat-dec10/home-hero-goat-desktop.png",
+     "site/livepatch/home-hero-goat-dec10/home-hero-goat-phone.png"
+    ],
+    "text_file": "assets/social/year-of-the-goat-launch/launch-day-profile.txt"
    }
-  ]
+  ],
+  "published": {
+   "at": "2026-12-10 4:41pm ET",
+   "version": "1796938899-5212",
+   "round": "social round 2 (her Dec 10 3:29pm + 3:44pm voice feedback)",
+   "db_checked": "review/year-of-the-goat v577 done=true before publishing"
+  }
  },
  "fym_mats": [
   "www.ohmymahjong.com/year-of-the-goat-mat"

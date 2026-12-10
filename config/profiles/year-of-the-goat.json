@@ -13,7 +13,7 @@
   "sub": "Dating Profile",
   "interests": [
    "Peacocks",
-   "Fine china",
+   "Woodworking",
    "Botanical gardens",
    "Family heirlooms"
   ],
@@ -26,7 +26,7 @@
   "looking": "Someone who can handle all 52 shades of me.",
   "pills": [
    "Peacocks",
-   "Fine china",
+   "Woodworking",
    "Botanical gardens",
    "Family heirlooms"
   ],
@@ -56,7 +56,7 @@
  "her_colors": {
   "backs": [
    [
-    "OAK",
+    "BIRCHWOOD",
     "#bc7e4d",
     "back"
    ],
@@ -124,7 +124,7 @@
    ]
   ],
   "main_labels": [
-   "Oak",
+   "Birchwood",
    "Goldenrod",
    "White"
   ],
@@ -454,5 +454,6 @@
   "7"
  ],
  "faces_h": 490,
- "supporting_one_row": true
+ "supporting_one_row": true,
+ "_round2_note": "Dec 10 2026 5pm: the launch carousel, story frames, middle post, reel v3 and site pieces are built by scripts/social/goat_r2/ (assets.py, slides.py, middle_story.py, reel_v3.py, site_pieces.py) from Tiffany's Dec 10 feedback (docs/social/year-of-the-goat-feedback-dec10.md). intro_framed.py is NOT the builder for this set any more; the fields below (extra_slides, field, top12, layers, racks_sub, carousel_order) are the round-1 record. Interests now read Woodworking (her 3:29pm change). Back chip = BIRCHWOOD."
 }

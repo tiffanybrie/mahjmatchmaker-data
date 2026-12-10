@@ -2204,10 +2204,10 @@
    "name": "Year of the Goat",
    "col": "#887295",
    "brand": "Oh My Mahjong",
-   "sub": "Oak birchwood backs, white acrylic faces",
+   "sub": "Birchwood backs, white acrylic faces",
    "backs": [
     [
-     "OAK",
+     "BIRCHWOOD",
      "#bc7e4d",
      "back"
     ],
@@ -2259,7 +2259,7 @@
    "tile": "assets/tiles/album/year-of-the-goat.jpg",
    "tag": [
     "Peonies, peacock feathers and a flowered goat",
-    "oak wood backs"
+    "birchwood backs"
    ],
    "mats": [
     "Year of the Goat",
