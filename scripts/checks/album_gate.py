@@ -22,7 +22,7 @@ Checks, in playbook order:
   [8] cards + code band manifest exists, every card file exists, card_code_band_check passes on it
   [8b] card sharpness   no card has a blurry/pixelated mat (card_sharpness.py; Nov 9)
   [1L] FYM live      the album's FYM set + record fym_mats are in the LIVE build (fym_live_check.py; Tiffany Dec 10)
-  [8m] material words   no 'neoprene'/'leatherette' in any display name (material_words.py; Tiffany Dec 10)
+  [8m] material words   no 'neoprene'/'leatherette' in a MATCH CARD TITLE (material_words.py; Tiffany Dec 10; captions may name them)
 
 Usage:
   python3 scripts/checks/album_gate.py <set>        PASS / FAIL with the missing steps (exit 1 on FAIL)
@@ -197,10 +197,10 @@ def check(s):
             if os.path.exists(f) and c['file'] not in _ok and _CS.blurry(_CS.measure(_I.open(f))): _soft.append(c['file'])
         if _soft: bad.append(f'[8b] {len(_soft)} card(s) with a blurry/pixelated mat, e.g. {_soft[0]}: re-render from the brand full-size photo')
         proof['cards'] = {'n': len(man['cards']), 'tnt': sum(1 for c in man['cards'] if c.get('caption_note') == 'TNT rec'), 'band': 'PASS' if not band else 'FAIL'}
-    try:  # [8m] Tiffany Dec 10 2026 (Goat round 2): never "neoprene"/"leatherette" in a title, card, caption or page text
+    try:  # [8m] Tiffany Dec 10 2026: never "neoprene"/"leatherette" in a MATCH CARD TITLE (captions/pages may name them, her 2:30pm correction)
         import material_words as _MW
         _mw = _MW.check_album(s)
-        if _mw: bad.append(f'[8m] "neoprene"/"leatherette" in a display name ({len(_mw)}), e.g. {_mw[0]}: scrub it (scripts/checks/material_words.py)')
+        if _mw: bad.append(f'[8m] "neoprene"/"leatherette" in a match card title ({len(_mw)}), e.g. {_mw[0]}: scrub it (scripts/checks/material_words.py)')
     except Exception as _e: bad.append(f'[8m] material_words check did not run: {_e}')
     return bad, proof
 

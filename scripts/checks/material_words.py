@@ -1,13 +1,15 @@
 """Material words never go in a title (Tiffany Dec 10 2026 11:24am, Year of the Goat round 2: "Don't ever put the words
 'neoprene' or 'leatherette' on the title, remove them wherever you've done that").
 
-PERMANENT RULE. A mat's DISPLAY name (card title, album page caption/alt/headings, SEO + schema text, social captions, Find Your
-Mat-ch / Mat Gallery display name 'n') never carries NEOPRENE or LEATHERETTE. The brand's own product name may keep it only where it
-is data, never shown: spec 'product_name', shop URLs / FYM keys / file paths of OTHER albums that are already live.
+PERMANENT RULE, SCOPE CORRECTED by Tiffany Dec 10 ~2:30pm: "I was only referring to the match cards... I just meant on the
+title of the card." The words never go in a MATCH CARD TITLE (spec name/short that become the title, card manifest mat). Album
+captions / page text and Find Your Mat-ch / Mat Gallery DO note "neoprene and leatherette available" where a design comes in both
+(e.g. every Britt Mills mat). Twins (same design, two materials) are ONE card in Find Your Mat-ch and the Mat Gallery, with both shop
+links; never two listings of the same mat.
 
   scrub(name)          -> display name with the words removed ("Daphne Neoprene" -> "Daphne", "Classic Neoprene in Lavender" -> "Classic Lavender")
   bad(text)            -> list of the banned words found in text
-  check_album(set)     -> problems for one album: spec names, manifest mats, card titles (gen2 spec), the album page block(s)
+  check_album(set)     -> problems for one album: match card titles only (spec name/short, card manifest mat)
 Used by: scripts/albumcard/shortname.py (every card title is scrubbed), scripts/albumcard/gen2.py (refuses a card title with the
 words), scripts/checks/album_gate.py [8m] (an album fails while any display name carries them).
 CLI: python3 scripts/checks/material_words.py <set>       one album (exit 1 on FAIL)
@@ -61,12 +63,7 @@ def check_album(s):
         for c in man.get('cards', []):
             if bad(c.get('mat')): out.append(f"card manifest mat: {c.get('mat')!r} ({c.get('brand')})")
     except Exception: pass
-    for f in sorted(glob.glob(R + f'site/livepatch/*{s}*/*.html')):
-        t = _page_text(f)
-        for m in _RX.finditer(t):
-            ctx = re.sub(r'\s+', ' ', t[max(0, m.start() - 50):m.end() + 30])
-            out.append(f"page {f.replace(R, '')}: ...{ctx}...")
-            if len(out) > 40: break
+    # album page text/captions are NOT checked: they may say "neoprene and leatherette available" (Tiffany Dec 10 ~2:30pm)
     return out
 
 
