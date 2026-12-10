@@ -10,6 +10,7 @@ Run this list top to bottom the day an album goes live. Every item is Claude's j
 
 ## 1. Before it's live
 - [ ] **Before Claude picks (code-enforced; NO swipe books since Nov 8: Claude picks, she reviews on the review page, Album Playbook):** colour card built (config/colorcards.json / assets/colorcards/<set>/), TNT recs searched and saved in config/tnt-recs.json, book built from the WIDEST pool (full FYM catalog, measured colour shares) with FYM photos; `python3 scripts/swipe/book_gate.py <book>` = PASS (build_book.py / finish_patch.py refuse otherwise).
+- [ ] **Colour pieces and faces (Tiffany Dec 10, Goat review: "I have mentioned this but it does not seem to take").** The album makes the COLOR CARD at creation, then the DATING-PROFILE CAROUSEL (it has its own colour-wheel graphic) once the album is complete. The large colour-WHEEL card is RETIRED: do not build it, show it on the review card or put it on the album page. Face picks are the GENERAL tile with a generic label ("Flower coin dots", not "9 dot flower coin"; "Flowers", not "pink flower"; show a range of flowers where possible); only a tile with its own graphic keeps its name (e.g. "1 Bird Bam").
 - [ ] Her card order saved (order page) and her yes on the cover.
 - [ ] Album page built + warmed on jsDelivr; color card first (doc 86b).
 
