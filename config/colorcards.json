@@ -2198,6 +2198,77 @@
    "mats_source": "Her own Find Your Mat-ch picks for this set (FYM sets.spirit-of-christmas m list), first three.",
    "racks_source": "PLM's own Red + Dark Green racks (brand first; the PLM listing photo shows the set on red racks).",
    "_dec01": "Faces measured by eye from PLM listing images (SpiritofChristmas-2.png 2400px): red, green, blue, orange, gold on white tiles."
+  },
+  "year-of-the-goat": {
+   "name": "Year of the Goat",
+   "col": "#887295",
+   "brand": "Oh My Mahjong",
+   "sub": "Oak birchwood backs under white acrylic faces in pinks, lilac, plum, spring green and blues",
+   "backs": [
+    [
+     "OAK",
+     "#bc7e4d",
+     "back"
+    ],
+    [
+     "GOLDENROD",
+     "#c9a24a",
+     "wood glow"
+    ],
+    [
+     "WHITE",
+     "#ece9e4",
+     "face layer"
+    ]
+   ],
+   "faces": [
+    [
+     "PINK",
+     "#dd9cb1"
+    ],
+    [
+     "LILAC",
+     "#887295"
+    ],
+    [
+     "PLUM",
+     "#75465e"
+    ],
+    [
+     "SPRING GREEN",
+     "#6c7d45"
+    ],
+    [
+     "BLUE",
+     "#455d93"
+    ],
+    [
+     "SKY BLUE",
+     "#a0bbdf"
+    ]
+   ],
+   "racks": [
+    "Oh My Mahjong Pink Quartz",
+    "Oh My Mahjong Burl"
+   ],
+   "rack_imgs": {
+    "Oh My Mahjong Pink Quartz": "assets/racks/card/oh-my-mahjong-pink-quartz.png",
+    "Oh My Mahjong Burl": "assets/racks/card/oh-my-mahjong-burl.png"
+   },
+   "tile": "assets/tiles/album/year-of-the-goat.jpg",
+   "tag": [
+    "Peonies, peacock feathers and a flowered goat",
+    "oak wood backs"
+   ],
+   "mats": [
+    "Year of the Goat"
+   ],
+   "mat_imgs": {
+    "Year of the Goat": "assets/albums/year-of-the-goat/adds/oh-my-mahjong-year-of-the-goat-mat.jpg"
+   },
+   "shop": "Shop Year of the Goat · Oh My Mahjong",
+   "shop_m": "Shop Year of the Goat · Oh My Mahjong",
+   "draft": "Dec 9 2026 10:55pm (Main): faces by k-means on OMM's Tile_Yoga_a layout shot (nothing recoloured); oak back measured on OMM's single wood tile. Tiffany Dec 9: reads like Love Shack Fancy pinks/purples + Taylor, Luminaire, Lilac Soiree, Gemma; oak pulls goldenrod."
   }
  },
  "_note_oct19_catchup": "Oct 19 catch-up: shangri-la, lilac-soiree, preppy-soiree, spring-love, sunday-tile-set got mat_imgs/rack_imgs and were rendered with the existing style. They use 'tag' (factual). When Tiffany approves the Papaya profile_line style, add profile_line to each set and re-run build.py <key>; nothing else changes."
