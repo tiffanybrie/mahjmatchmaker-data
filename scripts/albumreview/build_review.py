@@ -30,6 +30,11 @@ SCR = os.environ.get('CLAUDE_SCRATCH') or '/tmp/claude-0/-home-claude/05549d34-8
 OUT = sys.argv[2] if len(sys.argv) > 2 else os.path.join(SCR if os.path.isdir(SCR) else '/tmp', 'albumreview', SET)
 
 bad, proof = album_gate.check(SET)
+# [1L] (set not yet in the LIVE app) does not stop the review page: step 1 shows NOT in the live app instead, and
+# album_gate keeps failing on the front door until the release ships.
+FYM_PENDING = [b for b in bad if b.startswith('[1L]')]
+bad = [b for b in bad if not b.startswith('[1L]')]
+if FYM_PENDING: print('NOTE: ' + ' | '.join(FYM_PENDING))
 if bad:
     sys.exit('REFUSED (album_gate): the review page is built only when steps 1-8 are on record:\n  ' + '\n  '.join(bad))
 

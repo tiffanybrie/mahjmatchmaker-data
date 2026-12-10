@@ -11,7 +11,7 @@ read (and says how old it is). Never answers 'live' from a config mapping.
   live(refresh=True) -> dict        has_set(slug) -> bool|None (None = never read)        has_mat(key) -> bool|None
 CLI: python3 scripts/checks/fym_live.py [--set <slug>] [--mat <key>]"""
 import json, os, sys, re, subprocess, datetime
-R = '/home/claude/mahjmatchmaker-data/'
+R = os.environ.get('MM_REPO') or '/home/claude/mahjmatchmaker-data/'
 CACHE = R + 'config/fym-live-cache.json'
 PTR = 'https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/fym-site-preview/site-app/live.json'
 
@@ -20,9 +20,23 @@ def _get(u, t=60):
     return subprocess.run(['curl', '-sL', '--max-time', str(t), '-A', 'Mozilla/5.0 mm-check', u], capture_output=True, text=True).stdout
 
 
+def _read_git(ptr):
+    # jsDelivr/raw can be blocked (cloud sessions): read the same pinned build through git
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import fym_live_check as _C
+    m = re.search(r'@([0-9a-f]{40})/(site-app/[^/]+/index\.html)', ptr['index'])
+    r = _C._git('show', f'{m.group(1)}:{m.group(2)}')
+    if r.returncode:
+        _C._git('fetch', '-q', '--depth', '1', '--filter=blob:none', 'origin', m.group(1)); r = _C._git('show', f'{m.group(1)}:{m.group(2)}')
+    return r.stdout.decode('utf8', 'replace')
+
+
 def read_live():
-    ptr = json.loads(_get(PTR, 30))
+    try: ptr = json.loads(_get(PTR, 30))
+    except Exception:
+        import fym_live_check as _C; ptr = _C._live_json()
     h = _get(ptr['index'], 120)
+    if 'const D=' not in h: h = _read_git(ptr)
     i = h.index('const D=') + 8
     D, _ = json.JSONDecoder().raw_decode(h[i:])
     T = D.get('tiles', {})

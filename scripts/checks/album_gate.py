@@ -21,6 +21,7 @@ Checks, in playbook order:
   [7] faces pre-picked  record faces.picks = 5 keys, each with a face image
   [8] cards + code band manifest exists, every card file exists, card_code_band_check passes on it
   [8b] card sharpness   no card has a blurry/pixelated mat (card_sharpness.py; Nov 9)
+  [1L] FYM live      the album's FYM set + record fym_mats are in the LIVE build (fym_live_check.py; Tiffany Dec 10)
   [8m] material words   no 'neoprene'/'leatherette' in any display name (material_words.py; Tiffany Dec 10)
 
 Usage:
@@ -89,7 +90,13 @@ def check(s):
     w = walls.get(slug) if slug else None
     if not slug: bad.append(f'[1] tiles not set up in Find Your Mat-ch: config/album-fym-sets.json colorcards.{s} has no FYM set')
     elif not (isinstance(w, dict) and w.get('back')): bad.append(f'[1] FYM set {slug} has no walls (config/tableview-back-colors.json)')
-    proof['fym'] = {'slug': slug, 'back': (w or {}).get('back'), 'photo': tp.get('file')}
+    # [1L] Tiffany Dec 10 11:38am: Goat's review page said "in Find Your Mat-ch" from these config entries while the live
+    # app had no Goat set. In the app = in the LIVE build (site-app/live.json), read by scripts/checks/fym_live_check.py.
+    import fym_live_check as _FLC
+    _fl = _FLC.problems(s)
+    bad += _fl
+    proof['fym'] = {'slug': slug, 'back': (w or {}).get('back'), 'photo': tp.get('file'), 'live': not _fl,
+                    'live_version': (_FLC._mem.get('v') or {}).get('version'), 'live_problems': _fl}
     for k in ('file', 'inset'):
         if tp.get(k) and not os.path.exists(R + tp[k]): bad.append(f"[1] tile photo file missing: {tp[k]}")
     # [2] colour card
