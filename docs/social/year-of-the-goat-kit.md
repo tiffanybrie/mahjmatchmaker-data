@@ -1,6 +1,6 @@
 # Year of the Goat (Oh My Mahjong): launch kit, ROUND 2 (Dec 10 2026, 5pm ET)
 
-Rebuilt end to end from Tiffany's voice feedback of Dec 10 3:29pm (carousel, story, middle post) and 3:44pm (reel): docs/social/year-of-the-goat-feedback-dec10.md. Every point is in the "Round 2" table below. For posting **Fri Dec 11** after her OK on the review page: https://claude.ai/artifact/VgpzmV33BfyPFPxaNYsvdF (top section "Social drafts", republished 4:41pm ET, version 1796938899-5212; her review doc was v577, done = true, no social taps). Nothing is posted, scheduled, or changed on the live site or the Instagram profile.
+Rebuilt end to end from Tiffany's voice feedback of Dec 10 3:29pm (carousel, story, middle post) and 3:44pm (reel): docs/social/year-of-the-goat-feedback-dec10.md. Every point is in the "Round 2" table below. For posting **Fri Dec 11** after her OK on the review page: https://claude.ai/artifact/VgpzmV33BfyPFPxaNYsvdF (top section "Social drafts", republished 4:47pm ET, version 1796939237-280e; her review doc was v577, done = true, no social taps). Nothing is posted, scheduled, or changed on the live site or the Instagram profile.
 
 ## Scope decisions (Tiffany, Dec 10 3:45-3:51pm)
 - **NO Facebook group post and NO subscriber email for this set** ($2,500 set; she expects nasty comments). Both are off the review page and HQ Social; assets/social/year-of-the-goat-launch/group-post*.txt are deleted. The email entry new-album-year-of-the-goat in site/email (build.py, emails.json, templates/) is NOT to be sent.
@@ -82,6 +82,9 @@ Real Find Your Mat-ch: the CTA phone, the end-card phone, "Her soulmate" and the
 | "@ohmymahjong" in her caption; posting instructions on HQ, not chat | Caption line added; checklist on HQ Social |
 
 ## Still open / flagged
+- Rack lengths on the Racks card: Miss Mahjong 20 in is from their product page; Oh My Mahjong 18.5 in and My Fair 20 in are Tiffany's figures (3:29pm note), not re-read from those two stores.
+- Oh My Mahjong's product page was read through the fetch tool (a summary with their phrases); the store's .json endpoint is behind a Cloudflare check from this workspace, so the wording above is their phrases, not a full verbatim copy.
+- HQ: hq/social v42 (Goat item + Fri Dec 11 plan + posting checklist), posts/2026-12-11-year-of-the-goat-launch (her caption with the tag, Copy button), hq/now v374 (to-do text). Commits a895cbb9 + 3c0c0e29.
 - The colour card still shows a GOLDENROD "wood glow" back chip and the old strip-style rack pictures (assets/racks/card/...): not in this pass's brief beyond the BIRCHWOOD rename.
 - Find Your Mat-ch (rebuild lane): the app's match card prints a raw product title for one My Fair rack ("My Fair Mahjong MAHJONG RACKS | Premiu..."), and its Mat-ching step still says "Tiffany hasn't matched Year of the Goat yet". The review page's step 1 still reads the cached live version 1.25.15 (config/fym-live-cache.json), although 1.25.18 with the Goat is what the live page served during capture.
 - Song sync is not locked (she lays Glamorous in herself).
