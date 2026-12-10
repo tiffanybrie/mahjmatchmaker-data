@@ -26,3 +26,8 @@ Rules for this branch:
 - After reading hq/now + money/<today>: write docs/status/hq-snapshot.json on partner-catalogs-sqsp ({readAt, by, now, moneyToday}), run scripts/checks/hq_fresh_check.py, push, report FAIL lines.
 - If FOR-REBUILD.md has "SWITCHOVER ACK": run SWITCHOVER.md steps 3 and 4 the same run.
 - Report any SECOND SUBMITTER line from indexing_slots.py.
+
+## Google check, from Dec 10 (Tiffany Dec 9 spec; docs/google/GOOGLE-CHECK-PROMPT.md on live)
+Every sweep: list_triggers / get_trigger trig_01LKVpASsSzeqGvWmqSbVGLg. If its prompt starts "Mahj Matchmaker (Tiffany): SIGNED-OUT GOOGLE CODE CHECK, 10 runs a day" and the cron is still "58 12": set cron "CRON_TZ=America/New_York 28 8,9,11,12,14,15,17,18,20,21 * * *" and name "(10 a day 8:28am-9:28pm, desktop app browser)", set HQ aioCloud/schedule.slots = pending_slots, archive hq/now ten item google-10aday-approve-dec09 to archivedTen, write one line in FOR-REBUILD. Never change the cron to 10 a day while the old prompt is in (it would overwrite -b1 ten times).
+Every sweep: HQ "Google today" must match aioCloud/<today>.batches; a slot 25+ min past with no batch goes into the report line.
+Mondays: recompute aioCloud/top-brands from the last 30 days of money docs (commission), same fields.

@@ -1,3 +1,4 @@
+- Dec 9 9:50pm ET: Google check fix (her Dec 9 spec): top-brands doc, HQ card shows every run + OMM trail (1796870777-f3b2), prompt pending her MacBook approval (Main ROUND 12, hq/now ten item), schedule kept at 12:58 until then.
 - Dec 9 8:35pm ET sweep: hq snapshot pushed (hq_fresh PASS, e4ef1025); Planoly read: no posts since Dec 1, Beaumont story/middle card set NO; ten-question Q2 now splits not-done vs not-verified (5 unreadable steps asked of Main, ROUND 11 at 37f46516); SECOND SUBMITTER now counts only after Main's Dec 9 noon confirmation (0 alarms). Tests 9 of 10.
 - 2026-12-09 1:25pm ET sweep: Main answered ROUNDS 4-10; sale questions + Day 9 closed in registers; switch-over ACK hand-off closed; FYM ?set= deep link due Fri Dec 11 (Main); 0 red; test 10/10.
 - 2026-12-09 12:30pm ET: switch-over 5: 19 stale OVERDUE lines retired (63d304b8), archive docs/archive/OVERDUE-retired-2026-12-09.md; #347 and #311 kept (text drifted).
