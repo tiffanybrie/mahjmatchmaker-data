@@ -20,7 +20,8 @@ def averill():
 def beaumont():
     r = next(x for x in A if x["album"] == "Beaumont"); steps = r["steps"]
     left = [k for k, v in steps.items() if v is not True]
-    return (not [k for k in left if steps[k] == "unknown"]), f"not done / not verified: {', '.join(left)}"
+    unk = [k for k in left if steps[k] == "unknown"]; no = [k for k in left if steps[k] is False]
+    return (not unk), f"not done: {', '.join(no) or 'none'}" + (f" | NOT VERIFIED (no reader, ask Main): {', '.join(unk)}" if unk else "")
 def october():
     import csv, io
     t = subprocess.run(["git","-C",str(R),"show","origin/live:docs/payouts/brands.csv"],capture_output=True,text=True).stdout

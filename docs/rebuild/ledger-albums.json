@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09 18:23Z",
+ "generated": "2026-12-10 01:27Z",
  "rule": "true/false = read from the live site just now. unknown = nothing checked it; never read as done.",
  "rows": [
   {
@@ -24,8 +24,8 @@
     "launch_date_set_by_her": "unknown",
     "carousel_on_album_page": false,
     "carousel_posted_planoly": false,
-    "carousel_story_posted_planoly": "unknown",
-    "middle_card_posted_planoly": "unknown",
+    "carousel_story_posted_planoly": false,
+    "middle_card_posted_planoly": false,
     "reel_in_hq_social": false,
     "fb_group_public_post": false,
     "email_sent": false
@@ -33,11 +33,13 @@
    "notes": {
     "fym_wired": "DONE per docs/FYM-VERSIONS.md: 1.25.15 live Dec 6 22:10, Beaumont 67 picks (Lily first), QA SHIP x2; commits 2f37742f, b721cd2f. Tiffany confirmed Dec 8: Beaumont is in Find Your Mat-ch. Earlier NOT DONE came from stale OVERDUE line 10.",
     "email_sent": "no record",
-    "carousel_posted_planoly": "nothing posted",
+    "carousel_posted_planoly": "nothing posted; Planoly read Dec 9 8:30pm ET: no post groups since Dec 1 in either Mahj Matchmaker workspace (rebuild sweep)",
     "carousel_on_album_page": "social kit built, waiting on her in HQ Social (Main Dec 7); cards not shown on the album page for approval",
     "social_approved_by_her": "not approved (Main Dec 7)",
     "fb_group_public_post": "no record",
-    "reel_in_hq_social": "reel built, waiting on her review; not sent with song recommendation, caption and cover"
+    "reel_in_hq_social": "reel built, waiting on her review; not sent with song recommendation, caption and cover",
+    "carousel_story_posted_planoly": "Planoly read Dec 9 8:30pm ET: no post groups since Dec 1 in either Mahj Matchmaker workspace (rebuild sweep)",
+    "middle_card_posted_planoly": "Planoly read Dec 9 8:30pm ET: no post groups since Dec 1 in either Mahj Matchmaker workspace (rebuild sweep)"
    }
   },
   {

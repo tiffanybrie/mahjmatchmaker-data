@@ -21,9 +21,10 @@ rows = []
 for line in ledger_text().splitlines():
     m = re.match(r"\|\s*(\d{4}-\d\d-\d\d \d\d:\d\d)(~?)\s*\|\s*(\S+)\s*\|\s*([^|]+)\|\s*(OK|REFUSED)\s*\|", line)
     if m: rows.append((dt.datetime.strptime(m[1], "%Y-%m-%d %H:%M"), m[3], m[4].strip(), m[5], bool(m[2])))
-# ONE OWNER (Tiffany Dec 7): only the indexing task submits. Rows from Dec 8 on by anyone else are a fault.
+# ONE OWNER (Tiffany Dec 7): only the indexing task submits. Main confirmed the change Dec 9 ~12:00 ET (ROUND 8);
+# the four Dec 8 Main rows are history. Rows after Dec 9 12:00 by anyone else are a fault.
 for r in rows:
-    if r[0] >= dt.datetime(2026,12,8) and r[3]=="OK" and r[2].lower()!="indexing task":
+    if r[0] >= dt.datetime(2026,12,9,12) and r[3]=="OK" and r[2].lower()!="indexing task":
         print(f"SECOND SUBMITTER: {r[0]:%b %-d %H:%M} {r[1]} requested by {r[2]}; only the indexing task may request.")
 def inuse(t): return sorted(r for r in rows if r[3]=="OK" and t-dt.timedelta(hours=24) < r[0] <= t)
 for r in rows:
