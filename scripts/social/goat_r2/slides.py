@@ -44,7 +44,7 @@ def chip(n, h, w, sw=56, fs=22):
     return (f'<div style="width:{w}px;background:#fff;border-radius:14px;box-shadow:0 2px 10px rgba(5,40,90,.13);overflow:hidden"><div style="height:{sw}px;background:{h}"></div>'
             f'<div style="padding:8px 4px 9px;text-align:center"><div style="font:700 {fs}px/1.1 Bit;color:{NAVY};letter-spacing:.03em">{e(n)}</div><div style="font:500 13px Bit;letter-spacing:.06em;color:#7a879c;margin-top:3px">{h.upper()}</div></div></div>')
 def cta(big='Comment MATCH', small='to see every match card', fs=40):
-    return (f'<div style="flex:none;display:flex;align-items:center;justify-content:center;gap:18px;margin-top:20px"><div style="background:{PINK};color:#fff;font:700 {fs}px Bit;padding:16px 34px;border-radius:99px;box-shadow:0 10px 22px rgba(200,50,95,.30);white-space:nowrap">{big}</div>'
+    return (f'<div style="flex:none;display:flex;align-items:center;justify-content:center;gap:18px;margin-top:20px;margin-bottom:16px"><div style="background:{PINK};color:#fff;font:700 {fs}px Bit;padding:16px 34px;border-radius:99px;box-shadow:0 10px 22px rgba(200,50,95,.30);white-space:nowrap">{big}</div>'
             f'<div class="pf" style="font-size:{round(fs*.78)}px;line-height:1.12;color:{NAVY}">{small}</div></div>')
 def mat(d, sz, tag=True, r=14):
     t = (f'<div style="position:absolute;left:5px;bottom:5px;background:rgba(117,70,94,.94);color:#fff;font:700 {max(10, round(sz*.085))}px Bit;letter-spacing:.1em;padding:3px 7px;border-radius:99px">RETIRED</div>' if tag and d['retired'] else '')
@@ -154,7 +154,7 @@ cells = [mat(d, 116, False, 12) for d in rest]
 block = (f'<div style="grid-column:5/span 2;grid-row:5/span 2;border-radius:18px;background:{PINK};color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;box-shadow:0 8px 20px rgba(200,50,95,.32)">'
          f'<div style="font:700 19px Bit;letter-spacing:.16em">COMMENT</div><div class="cap" style="font-size:52px;line-height:1;margin-top:4px">MATCH</div><div class="pf" style="font-size:22px;line-height:1.15;margin-top:8px">for the whole<br>album</div></div>')
 S['12-and-more'] = (10, head(f'&hellip;and {NMORE} more', 84) +
-    f'<div class="pf" style="flex:none;font-size:28px;line-height:1.22;color:#3c4f73;margin-top:12px">{CNT["other"]} mats from {CNT["other_brands"]} more brands, each on its own match card with rack picks</div>'
+    f'<div class="pf" style="flex:none;font-size:28px;line-height:1.22;color:#3c4f73;margin-top:12px">{CNT["other"]} mats from {CNT["other_brands"]} more brands, each on its own match card</div>'
     f'<div style="flex:1;min-height:0;display:flex;flex-direction:column;justify-content:center"><div style="display:grid;grid-template-columns:repeat(6,116px);grid-auto-rows:116px;gap:10px;justify-content:space-between">{"".join(cells)}{block}</div></div>')
 
 BARS = lambda n: ''.join(f'<i style="background:{"#054689" if j == n else "rgba(5,70,137,.16)"}"></i>' for j in range(1, NB + 1))
@@ -203,7 +203,7 @@ def endcard(story):
 <div style="position:absolute;left:60px;top:{G['by']}px;width:{G['bw']}px">
 <div style="display:inline-block;background:{PINK};color:#fff;font:700 {G['pill']}px Bit;padding:{round(G['pill']*.33)}px {round(G['pill']*.8)}px;border-radius:99px;box-shadow:0 12px 26px rgba(200,50,95,.32)">Comment MATCH</div>
 <div class="pf" style="font-size:{G['txt']}px;line-height:1.22;color:{NAVY};margin-top:{round(G['txt']*.6)}px;text-wrap:balance">and we&rsquo;ll send you TWO links: her album of <b style="color:{PINK};font-weight:600">{CNT["non_holiday"]}&nbsp;match&nbsp;cards</b> (+{CNT["holiday"]}&nbsp;for the holidays) and <span style="white-space:nowrap">Find <i>Your</i> Mat&#8209;ch&trade;</span>, where you match her up yourself.</div>
-<div style="font:700 {round(G['txt']*.84)}px Bit;color:{NAVY};margin-top:{round(G['txt']*.6)}px">Save 10% at Oh My Mahjong with code <span style="color:{PINK}">MAHJMATCH</span></div>
+<div style="font:700 {round(G['txt']*.84)}px Bit;color:{NAVY};margin-top:{round(G['txt']*.6)}px;white-space:nowrap">Save 10% at Oh My Mahjong with code <span style="color:{PINK}">MAHJMATCH</span></div>
 <img src="{WM}" style="width:{round(G['txt']*8.6)}px;margin-top:{round(G['txt']*.55)}px;display:block"></div></body></html>"""
 
 # ---- middle post: "Year of the Goat by Oh My Mahjong: current and retired Oh My Mahjong matches" (full mats, no album numbers, colourful, full frame) ----
