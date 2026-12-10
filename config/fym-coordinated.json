@@ -111,7 +111,8 @@
   "sweet-jojo-purple-secret-garden": "Sweet Jojo: tiles + mat(s) are one same-named collection on the store (Dec 5 2026)",
   "sweet-jojo-red-vintage-antique": "Sweet Jojo: tiles + mat(s) are one same-named collection on the store (Dec 5 2026)",
   "sweet-jojo-sage-green-woodland": "Sweet Jojo: tiles + mat(s) are one same-named collection on the store (Dec 5 2026)",
-  "sweet-jojo-sky-blue-coastal-paradise": "Sweet Jojo: tiles + mat(s) are one same-named collection on the store (Dec 5 2026)"
+  "sweet-jojo-sky-blue-coastal-paradise": "Sweet Jojo: tiles + mat(s) are one same-named collection on the store (Dec 5 2026)",
+  "year-of-the-goat": "OMM: the Year of the Goat collection (Heirloom Edition) sells the tile set with this mat; tiles + mat are one same-named collection (FYM 1.25.18, Dec 10). Her Goat album order (round 2, Dec 10 11:24am) has this mat #1, so it leads without a _top3 lead."
  },
  "_skipped": {
   "bespoke-mahjong-the-chalet-*": "Bespoke says The Chalet Mat coordinates with the Chalet tiles, but the mat is tagged Holiday and the Chalet tiles are not: holiday rule wins until Tiffany says (could go on works_for_holiday/also_year_round)",
@@ -555,5 +556,8 @@
  ],
  "sweet-jojo-sky-blue-coastal-paradise": [
   "sweetjojomahjong.com/sky-blue-coastal-paradise-collection-mahjong-mat-for-table-shipped-rolled"
+ ],
+ "year-of-the-goat": [
+  "www.ohmymahjong.com/year-of-the-goat-mat"
  ]
 }

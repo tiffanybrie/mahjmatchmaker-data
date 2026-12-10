@@ -26,6 +26,7 @@ def scrub(name):
     if not name: return name
     s = _RX.sub('', name)
     s = re.sub(r'\(\s*\)', '', s)                 # "(Neoprene)" -> ""
+    s = re.sub(r'\(\s+', '(', s); s = re.sub(r'\s+\)', ')', s)   # Dec 10 (FYM 1.25.18 QA): "Betty (Pastel Floral Neoprene)" -> "Betty (Pastel Floral)", never "( " / " )"
     s = re.sub(r'\s*[-–|/,]\s*$', '', s.strip())  # dangling separators
     s = re.sub(r'^\s*[-–|/,]\s*', '', s)
     s = re.sub(r'\s{2,}', ' ', s).strip()

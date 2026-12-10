@@ -27,6 +27,14 @@ import material_words as MW
 B = os.path.abspath(sys.argv[1]); P = B + '/index.html'
 SPEC = json.load(open(REPO + 'config/fym-adds-dec10-v12518.json'))
 ADD = 'dec10-v12518'; PIN = 'V12518PIN/'; RAW = 'V12518RAW/'; MCF = 'm/990011.webp'
+# Dec 10 QA round (r2): the Goat set + the Goat mat are a true pair (Tiffany Oct 26 rule: tiles + mat are one same-named collection).
+# Written BEFORE the rankers: v104rank (protected leading block) and tilerank_v118 (+0.30 in the mat door's tile deck) read it.
+CO_P = REPO + 'config/fym-coordinated.json'; CO = json.load(open(CO_P))
+CO['year-of-the-goat'] = [SPEC['mats'][0]['key']]
+CO['_src']['year-of-the-goat'] = ("OMM: the Year of the Goat collection (Heirloom Edition) sells the tile set with this mat; tiles + mat are one "
+                                  "same-named collection (FYM 1.25.18, Dec 10). Her Goat album order (round 2, Dec 10 11:24am) has this mat #1, "
+                                  "so it leads without a _top3 lead.")
+json.dump(CO, open(CO_P, 'w'), indent=1, ensure_ascii=False)
 TO = {'teal': 'blue', 'earthy': 'dark', 'brown': 'dark', 'gold': 'yellow'}
 dec = json.JSONDecoder()
 
@@ -190,6 +198,9 @@ h2, i2, e2, D2 = load(t + '/index.html')
 g = D2['sets'][NS]; assert g['slug'] == slug and g.get('bsw'), 'v95 did not rank the Goat (no bsw)'
 g['rank'] = list(g['cr']) + [j_ for j_ in g['rank'] if j_ not in set(g['cr'])]   # the Goat's own colour order first
 OI2 = {k_: n_ for n_, k_ in enumerate(D2['order'])}
+_top = CO.get('_top3', {}).get(slug, {}).get('lead', [])   # v92: _top3 lead mats first (none for the Goat), then the coordinated mats
+front = [OI2[m_] for m_ in _top + CO[slug] if m_ in OI2 and not D2['mats'][m_].get('hid')]
+for f_ in ('cr', 'rank'): g[f_] = front + [j_ for j_ in g[f_] if j_ not in front]
 for kb in D2['mats']:   # double-sided mats: side B right after side A (gate [78], v104rank glue)
     if kb.endswith('#side-b') and kb.split('#')[0] in OI2:
         ja, jb = OI2[kb.split('#')[0]], OI2[kb]
@@ -226,6 +237,14 @@ R_NEW = ["function getJSON(rel,b,n,BS){b=b||0;n=n||0;BS=BS||CFG.bases;var u=BS[b
          "for(var RB=CFG.rkb||CFG.bases,b=0;b<RB.length;b++){try{var x=new XMLHttpRequest();x.open('GET',RB[b]+CFG.rk,false);"]
 for ro, rn in zip(R_OLD, R_NEW): assert h.count(ro) == 1, ro; h = h.replace(ro, rn, 1)
 h = h.replace('Find Your Mat-ch 1.25.17', 'Find Your Mat-ch 1.25.18', 1)
+# Dec 10 QA (390px): the 'Shop your match' list is a one-column grid whose track grew to a sub-line's max-content (em.alt nowrap):
+# 414px with the Goat mat, Shop buttons + 'Text or email me this list' cut off (1px over already in 1.25.17). Track capped at the
+# container (minmax(0,1fr)); names / brand / code links wrap, em.alt ellipsizes inside .tx (min-width:0).
+a = '.shop{display:grid;gap:6px}'; assert h.count(a) == 1
+h = h.replace(a, '.shop{display:grid;gap:6px;grid-template-columns:minmax(0,1fr)}.si .tx b,.si .tx small,.si .tx a.dc{overflow-wrap:anywhere}', 1)
+# prices >= 1000 print with a thousands comma ($2,500): money() (the one formatter; two scripts each define it)
+a = "const money=v=>'$'+(Math.round(v)===v?v:v.toFixed(2));"; assert h.count(a) == 2
+h = h.replace(a, "const money=v=>'$'+String(Math.round(v)===v?v:v.toFixed(2)).replace(/\\B(?=(\\d{3})+(?!\\d))/g,',');")
 open(P, 'w').write(h)
 if not os.path.lexists(B + '/V12518PIN'): pass   # no symlink in the committed folder: the page is pinned before it is used
 json.dump({'scrubbed': [list(r) for r in SCRUB]}, open(REPO + 'config/fym-material-words-scrub-v12518.json', 'w'), indent=1, ensure_ascii=False)
@@ -237,13 +256,14 @@ FL[x['key']] = {'name': x['name'], 'brand': x['bn'], 'flag': 'ok', 'note': 'Dec 
 LK['mats'][x['key']] = {k_: o.get(k_) for k_ in ('n', 'bn', 'f', 'th', 'rt', 'mf', 'mt')}; LK['mats'][x['key']]['hid'] = bool(o.get('hid'))
 nl = 0
 for kind, k_, old, new in SCRUB:   # material words: the locked display name follows her Dec 10 rule
-    if kind == 'mat' and k_ in LK['mats'] and LK['mats'][k_].get('n') == old: LK['mats'][k_]['n'] = new; nl += 1
-    if kind == 'mat' and k_ in FL and FL[k_].get('name') == old: FL[k_]['name'] = new
+    _was = lambda v: v == old or re.sub(r'\s+', ' ', re.sub(r'\s+\)', ')', re.sub(r'\(\s+', '(', v or ''))).strip() == new  # old, or the r1 scrub ('Betty (Pastel Floral )')
+    if kind == 'mat' and k_ in LK['mats'] and _was(LK['mats'][k_].get('n')): LK['mats'][k_]['n'] = new; nl += 1
+    if kind == 'mat' and k_ in FL and _was(FL[k_].get('name')): FL[k_]['name'] = new
 print('locks: mat names scrubbed', nl)
 json.dump(FL, open(REPO + 'builder/fym_flags/mat_photo_flags.json', 'w'), indent=1, ensure_ascii=False)
 json.dump(LK, open(REPO + 'builder/fym_flags/locks.json', 'w'), indent=1, ensure_ascii=False)
 BC = json.load(open(REPO + 'config/tableview-back-colors.json'))
-x = SPEC['tiles'][0]; assert BC[x['slug']]['back'] == x['back']['b']; BC[x['slug']]['src'] += '; in FYM from 1.25.18 (Dec 10, adds12518)'
+x = SPEC['tiles'][0]; assert BC[x['slug']]['back'] == x['back']['b']; BC[x['slug']]['src'] += '' if 'in FYM from 1.25.18' in BC[x['slug']]['src'] else '; in FYM from 1.25.18 (Dec 10, adds12518)'
 json.dump(BC, open(REPO + 'config/tableview-back-colors.json', 'w'), indent=1, ensure_ascii=False)
 ST = json.load(open(REPO + 'config/fym-stock.json'))
 for kd, xx, pk in (('m', SPEC['mats'][0], 'pm'), ('t', SPEC['tiles'][0], 'pt')):

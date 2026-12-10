@@ -67,17 +67,18 @@
    "_img_why": "Trimmed flat top-down OMM mat photo used on the album cards (Goat round 1: white space trimmed). App copy: 640px WebP q78 inline (fast-load first-screen budget, gate [175] 2 MB).",
    "hol": false,
    "oos": 0,
-   "pre": 0,
-   "_pre_why": "brand-watch: the Year of the Goat mat ships right away (only the tiles are preorder).",
+   "pre": 1,
+   "_pre_why": "PREORDER like the set (pre:1): HQ hq/now vip omm-year-of-the-goat-dec10 (Dec 10): OMM's 'Year of the Goat Heirloom Collection' opened as a preorder Thu Dec 10 11am ET, $2,500, and the mat is sold only inside that collection (coordinator, Dec 10 fix round). Replaces the earlier brand-watch reading 'the mat ships right away' (in stock).",
    "pm": [
     2500.0,
     2250.0,
     1
    ],
    "_pm_why": "No standalone mat price exists (sold only inside the $2,500 Heirloom collection; no precedent in the app for a collection-only mat). Price shown = what it costs to get the mat today (the collection), with M.alt saying it comes with the set. Replace with the mat's own price when OMM lists it (Dec 17 check).",
-   "alt": "Comes with the Year of the Goat set; not sold alone yet",
+   "alt": "Sold only with the Goat set",
    "cls": "A",
-   "_cls_why": "Flat, top-down, whole-mat photo (Table view class A like the other OMM mats)."
+   "_cls_why": "Flat, top-down, whole-mat photo (Table view class A like the other OMM mats).",
+   "_alt_why": "Dec 10 QA round: the 390px mat card cut 'Comes with the Year of the Goat set; not sold alone yet'; short form keeps the meaning (OMM sells this mat only inside the Year of the Goat collection)."
   }
  ],
  "material_words": "scrub D.mats[*].n, D.tiles[*].n, D.sets[*].name (scripts/checks/material_words.py scrub); keys, links and data fields untouched",
@@ -127,5 +128,281 @@
    "A",
    "flat, top-down photo of the whole mat (viewed Dec 10 from the app's own photo)"
   ]
+ },
+ "_open_items": {
+  "twin_names": {
+   "status": "OPEN (Dec 10 QA round: do NOT rename now)",
+   "why": "The material-word scrub left neoprene/leatherette twins with the SAME display name and brand (separate listings, separate cards). Needs a short distinguishing word (e.g. 'Double-Sided', colourway, size) decided with Tiffany; never 'neoprene' / 'leatherette' (material_words.py).",
+   "count": 30,
+   "pairs": [
+    {
+     "name": "Aria",
+     "brand": "Britt Mills",
+     "keys": [
+      "brittmillsdesign.com/aria-britt-mills-mahjong-mat",
+      "brittmillsdesign.com/aria-leatherette-mahjong-mat"
+     ]
+    },
+    {
+     "name": "Bella",
+     "brand": "Britt Mills",
+     "keys": [
+      "brittmillsdesign.com/bella-neoprene-mahjong-mat",
+      "brittmillsdesign.com/bella-leatherette-mahjong-mat"
+     ]
+    },
+    {
+     "name": "Calista",
+     "brand": "Britt Mills",
+     "keys": [
+      "brittmillsdesign.com/lucy-neoprene-mahjong-mat",
+      "brittmillsdesign.com/calista-leatherette-mahjong-mat"
+     ]
+    },
+    {
+     "name": "Colorful Chinoiserie",
+     "brand": "Britt Mills",
+     "keys": [
+      "brittmillsdesign.com/colorful-chinoiserie-britt-mills-mahjong-mat",
+      "brittmillsdesign.com/colorful-chinoiserie-leatherette-mahjong-mat"
+     ]
+    },
+    {
+     "name": "Crimson Harvest",
+     "brand": "Britt Mills",
+     "keys": [
+      "brittmillsdesign.com/crimson-harvest-neoprene-mahjong-mat",
+      "brittmillsdesign.com/crimson-harvest-leatherette-mahjong-mat"
+     ]
+    },
+    {
+     "name": "Dabney",
+     "brand": "Britt Mills",
+     "keys": [
+      "brittmillsdesign.com/dabney-neoprene-mahjong-mat-arriving-late-october",
+      "brittmillsdesign.com/dabney-leatherette-mahjong-mat"
+     ]
+    },
+    {
+     "name": "Daphne",
+     "brand": "Britt Mills",
+     "keys": [
+      "brittmillsdesign.com/daphne-neoprene-mahjong-mat",
+      "brittmillsdesign.com/daphne-leatherette-mahjong-mat"
+     ]
+    },
+    {
+     "name": "Eden",
+     "brand": "Britt Mills",
+     "keys": [
+      "brittmillsdesign.com/eden-neoprene-mahjong-mat",
+      "brittmillsdesign.com/eden-leatherette-mahjong-mat"
+     ]
+    },
+    {
+     "name": "Emerald Mirage",
+     "brand": "Britt Mills",
+     "keys": [
+      "brittmillsdesign.com/in-the-jungle-leatherette-mahjong-mat",
+      "brittmillsdesign.com/emerald-mirage-neoprene-mahjong-mat"
+     ]
+    },
+    {
+     "name": "Enchanted",
+     "brand": "Britt Mills",
+     "keys": [
+      "brittmillsdesign.com/enchanted-neoprene-mahjong-mat-arriving-late-november",
+      "brittmillsdesign.com/enchanted-leatherette-mahjong-mat"
+     ]
+    },
+    {
+     "name": "Haven",
+     "brand": "Britt Mills",
+     "keys": [
+      "brittmillsdesign.com/haven-neoprene-mahjong-mat",
+      "brittmillsdesign.com/haven-leatherette-mahjong-mat"
+     ]
+    },
+    {
+     "name": "House Print",
+     "brand": "Britt Mills",
+     "keys": [
+      "brittmillsdesign.com/house-print-leatherette-mahjong-mat",
+      "brittmillsdesign.com/house-print-neoprene-mahjong-mat"
+     ]
+    },
+    {
+     "name": "Huntley",
+     "brand": "Britt Mills",
+     "keys": [
+      "brittmillsdesign.com/huntley-neoprene-mahjong-mat-arriving-late-october",
+      "brittmillsdesign.com/huntley-leatherette-mahjong-mat"
+     ]
+    },
+    {
+     "name": "Isla",
+     "brand": "Britt Mills",
+     "keys": [
+      "brittmillsdesign.com/isla-neoprene-mahjong-mat-arriving-late-november",
+      "brittmillsdesign.com/isla-leatherette-mahjong-mat"
+     ]
+    },
+    {
+     "name": "Legacy",
+     "brand": "Britt Mills",
+     "keys": [
+      "brittmillsdesign.com/legacy-britt-mills-mahjong-mat",
+      "brittmillsdesign.com/legacy-leatherette-mahjong-mat"
+     ]
+    },
+    {
+     "name": "Merrywood",
+     "brand": "Britt Mills",
+     "keys": [
+      "brittmillsdesign.com/merrywood-neoprene-mahjong-mat-arriving-late-october",
+      "brittmillsdesign.com/merrywood-leatherette-mahjong-mat"
+     ]
+    },
+    {
+     "name": "Mia",
+     "brand": "Britt Mills",
+     "keys": [
+      "brittmillsdesign.com/mia-neoprene-mahjong-mat",
+      "brittmillsdesign.com/mia-leatherette-mahjong-mat"
+     ]
+    },
+    {
+     "name": "Novella",
+     "brand": "Britt Mills",
+     "keys": [
+      "brittmillsdesign.com/novella-neoprene-mahjong-mat-arriving-late-november",
+      "brittmillsdesign.com/novella-leatherette-mahjong-mat"
+     ]
+    },
+    {
+     "name": "Nutcracker",
+     "brand": "Britt Mills",
+     "keys": [
+      "brittmillsdesign.com/nutcracker-neoprene-mahjong-mat-arriving-late-october",
+      "brittmillsdesign.com/nutcracker-leatherette-mahjong-mat"
+     ]
+    },
+    {
+     "name": "Palm Beach Pink Leopard",
+     "brand": "Mahjong Register",
+     "keys": [
+      "mahjongregister.com/teal-rivera-leopard-33-mahjong-mat-copy",
+      "mahjongregister.com/palm-beach-pink-leopard-neoprene-mahjong-mat"
+     ]
+    },
+    {
+     "name": "Peacock Garden",
+     "brand": "Britt Mills",
+     "keys": [
+      "brittmillsdesign.com/peacock-garden-neoprene-mahjong-mat-arriving-late-october",
+      "brittmillsdesign.com/peacock-garden-leatherette-mahjong-mat"
+     ]
+    },
+    {
+     "name": "Plumage",
+     "brand": "Britt Mills",
+     "keys": [
+      "brittmillsdesign.com/plumage-leatherette-mahjong-mat",
+      "brittmillsdesign.com/plumage-neoprene-mahjong-mat"
+     ]
+    },
+    {
+     "name": "Plumage II",
+     "brand": "Britt Mills",
+     "keys": [
+      "brittmillsdesign.com/plumage-ii-leatherette-mahjong-mat",
+      "brittmillsdesign.com/plumage-ii-neoprene-mahjong-mat"
+     ]
+    },
+    {
+     "name": "Quinn",
+     "brand": "Britt Mills",
+     "keys": [
+      "brittmillsdesign.com/quinn-britt-mills-mahjong-mat",
+      "brittmillsdesign.com/quinn-leatherette-mahjong-mat"
+     ]
+    },
+    {
+     "name": "Revelry",
+     "brand": "Britt Mills",
+     "keys": [
+      "brittmillsdesign.com/revelry-neoprene-mahjong-mat",
+      "brittmillsdesign.com/revelry-leatherette-mahjong-mat"
+     ]
+    },
+    {
+     "name": "Rosalie",
+     "brand": "Britt Mills",
+     "keys": [
+      "brittmillsdesign.com/rosalie-neoprene-mahjong-mat",
+      "brittmillsdesign.com/rosalie-leatherette-mahjong-mat"
+     ]
+    },
+    {
+     "name": "Savannah",
+     "brand": "Britt Mills",
+     "keys": [
+      "brittmillsdesign.com/savannah-neoprene-mahjong-mat",
+      "brittmillsdesign.com/savannah-leatherette-mahjong-mat"
+     ]
+    },
+    {
+     "name": "Walk in the Park",
+     "brand": "Britt Mills",
+     "keys": [
+      "brittmillsdesign.com/walk-in-the-park-britt-mills-mahjong-mat",
+      "brittmillsdesign.com/walk-in-the-park-leatherette-mahjong-mat"
+     ]
+    },
+    {
+     "name": "Willow",
+     "brand": "Britt Mills",
+     "keys": [
+      "brittmillsdesign.com/willow-neoprene-mahjong-mat",
+      "brittmillsdesign.com/willow-leatherette-mahjong-mat"
+     ]
+    },
+    {
+     "name": "Winter Berry",
+     "brand": "Britt Mills",
+     "keys": [
+      "brittmillsdesign.com/winter-berry-neoprene-mahjong-mat",
+      "brittmillsdesign.com/winter-berry-leatherette-mahjong-mat"
+     ]
+    }
+   ],
+   "same_name_before_the_scrub": [
+    {
+     "name": "Limoncea",
+     "brand": "Virora Mahjong",
+     "keys": [
+      "www.viroramahjong.com/limoncea",
+      "www.viroramahjong.com/limoncea-with-flower"
+     ]
+    },
+    {
+     "name": "Palm Beach American",
+     "brand": "Mahj & Moon",
+     "keys": [
+      "mahjandmoon.com/palm-beach-bermuda-american-mahjong-mat",
+      "mahjandmoon.com/palm-beach-american-mahjong-mat"
+     ]
+    },
+    {
+     "name": "Retro Waves",
+     "brand": "Mahj & Moon",
+     "keys": [
+      "mahjandmoon.com/retro-waves-mahjong-mat-blue",
+      "mahjandmoon.com/retro-waves-mahjong-mat-purple",
+      "mahjandmoon.com/retro-waves-mahjong-mat"
+     ]
+    }
+   ]
+  }
  }
 }
