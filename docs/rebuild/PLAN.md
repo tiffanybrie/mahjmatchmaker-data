@@ -31,3 +31,6 @@ Rules for this branch:
 Every sweep: list_triggers / get_trigger trig_01LKVpASsSzeqGvWmqSbVGLg. If its prompt starts "Mahj Matchmaker (Tiffany): SIGNED-OUT GOOGLE CODE CHECK, 10 runs a day" and the cron is still "58 12": set cron "CRON_TZ=America/New_York 28 8,9,11,12,14,15,17,18,20,21 * * *" and name "(10 a day 8:28am-9:28pm, desktop app browser)", set HQ aioCloud/schedule.slots = pending_slots, archive hq/now ten item google-10aday-approve-dec09 to archivedTen, write one line in FOR-REBUILD. Never change the cron to 10 a day while the old prompt is in (it would overwrite -b1 ten times).
 Every sweep: HQ "Google today" must match aioCloud/<today>.batches; a slot 25+ min past with no batch goes into the report line.
 Mondays: recompute aioCloud/top-brands from the last 30 days of money docs (commission), same fields.
+
+## HQ Albums check, from Dec 10 (Tiffany 10:53am)
+Every sweep: `db_get hq/albums as_file` -> `MM_REPO=<live checkout>/ python3 scripts/albumreview/hq_albums.py snapshot <file>` (commit docs/status/hq-albums-snapshot.json on the live branch), then `hq_albums.py check`. A [10g] FAIL = "review page not on HQ Albums": add the row + item in that sweep (sweeps may write HQ docs, never code pages) and tell Main in FOR-REBUILD which run skipped it.

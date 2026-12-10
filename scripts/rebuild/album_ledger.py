@@ -37,6 +37,20 @@ brand_cache = {}
 _ov = {}
 _op = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'docs/rebuild/album-overrides.json')
 if os.path.exists(_op): _ov = json.load(open(_op))
+def _hq_albums(r):
+    # Tiffany Dec 10 10:53am: every review page sent or republished is on HQ Albums (hq/albums rows + items, its round).
+    # Proof = record hq_albums {at, round, url} written by scripts/albumreview/hq_albums.py mark (album_gate [10g]).
+    if r.get('live') or str(r.get('status', '')).startswith('CANCELLED'): return 'n/a (live or cancelled)'
+    rv = r.get('review') if isinstance(r.get('review'), dict) else {}
+    url = rv.get('url') or r.get('review_url')
+    sends = [(v, 1) for v in [rv.get('sent')] if v] + [(v, int(k[5:-5])) for k, v in rv.items() if re.fullmatch(r'round\d+_sent', k) and v]
+    if not url or not sends: return 'no review sent' if not url else 'unknown'
+    t, rnd = max(sends, key=lambda x: datetime.datetime.fromisoformat(x[0].replace('Z', '+00:00')))
+    h = r.get('hq_albums') or {}
+    try:
+        ok = h.get('url') == url and int(h.get('round') or 0) >= rnd and datetime.datetime.fromisoformat(h['at'].replace('Z', '+00:00')) >= datetime.datetime.fromisoformat(t.replace('Z', '+00:00'))
+    except Exception: ok = False
+    return ok
 rows = []
 for s in order:
     r = recs.get(s, {})
@@ -53,6 +67,7 @@ for s in order:
             'album_page_live_200': st == 200,
             'listed_on_hub': (slug in hub) if hub_status == 200 else 'unknown',
             'listed_on_brand_page': (slug in bhtml) if brand and bhtml else ('exempt (no brand page)' if brand is None else 'unknown'),
+            'review_on_hq_albums': _hq_albums(r),
             'links_page': (slug in links_html) if links_status == 200 else 'unknown', 'fym_wired': 'unknown', 'album_opens_set_in_fym': (bool(re.search(r'find-your-match[^"\' <]*' + re.escape(s), html, re.I)) if st == 200 else 'unknown'), 'indexing_requested': True if _indexed(slug) else 'unknown',
             # docs/rebuild/ALBUM-STEPS.md (Tiffany Dec 9): social is part of album creation; Pinterest paused.
             'match_cards_final': 'unknown', 'profile_cards_final': 'unknown', 'ordered_by_her': 'unknown',
