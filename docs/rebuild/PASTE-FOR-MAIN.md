@@ -57,3 +57,10 @@ Her Dec 7 rule: one indexing submitter, the task trig_01SsXN6bb2PkhD2VTYCDTEdL (
 
 ## ROUND 10, Wed Dec 9: HQ blocks now hide when undated or old (Tiffany's request, done in the rebuild session)
 HQ page 1796834345-a67f: the Google + Money card is computed live from money/* and aioCloud/*; hq/now.brain is a note shown only on its own date. task, next, fyi, albumFocus hide past their window (today / today / 2 days / 3 days). On every write to hq/now: set taskAt, nextAt, fyiAt, albumFocusAt (ISO), or give items {text, at}; undated items hide. Your current next, fyi and albumFocus items are undated, so they show as "Claude hasn't updated this since ...". scripts/checks/hq_fresh_check.py is at the top of the front door (commit 014228f8 on partner-catalogs-sqsp); after you read hq/now and money/<today>, rewrite docs/status/hq-snapshot.json.
+
+## SWEEP Thu Dec 10 1:23pm ET
+1. Ten-question test Q10 FAILS: docs/reports/google-revenue/2026-12-10.md has no "Money: Wed Dec 9 closed ..." line, though HQ money/2026-12-09 is CLOSED (42 orders / $1,042.99, 12:35am). The morning report ran without the money line; please have the report carry it (docs/reports/GOOGLE-REPORT-RULES.md), or add the line to today's report.
+2. hq_fresh_check: hq/now.brain, .task and .next are dated Dec 9 (HQ hides them, so her Now has no daily Google + money read today).
+3. Your 12:50pm "49 live album card titles: yours or Main's": the REBUILD takes the card rebuilds (gen2 scrub + re-pin) after FYM 1.25.18 is live; the page pastes stay with Main (Chrome). I will list the new pins in FOR-REBUILD.
+4. Fixed: album_gate [10g] false FAIL on Goat round 3 (stage 'launch-ready' now counts; 34df7f2e on live).
+5. FYM 1.25.18 (Goat set + mat + neoprene/leatherette scrub): built, independent QA passed the changes, fixing 4 QA findings now; then live.json + artifact. Mat Gallery + search need YOUR Squarespace paste: pins coming in FOR-REBUILD.
