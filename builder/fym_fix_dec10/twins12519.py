@@ -71,6 +71,28 @@ for k, n in SPEC['renames'].items():
     if k in FL: FL[k]['name'] = n
 # rankings: the hidden twins leave every rank / cr list (no other order change)
 for f in ('rank', 'cr'): RK[f] = [[j for j in L if j not in hidx] for L in RK[f]]
+# Gate [74] / v96_amazon_holiday.py rule (Tiffany Oct 26 11:16): on a Holiday tile set, an Amazon (ShopMy) mat
+# never sits in the first 6 non-pick places of s.cr while a partner holiday mat matches (top 30). Merging twins can shrink that
+# window (a hidden twin leaves it; a remapped pick turns the kept card into a pick), so Amazon mats that slid into it move down
+# to just after the 6th non-pick place, keeping their own order. Nothing else moves.
+_bg = re.search(r'BACKG=(\{.*?\});', h); HOLS = set(json.loads(_bg.group(1)).get('Holiday', [])) if _bg else set()
+rep['holiday_shopmy_moved'] = []
+for n_, s_ in enumerate(D['sets']):
+    if s_.get('hid') or s_['name'] not in HOLS: continue
+    L = RK['cr'][n_]; vis = [j for j in L if not M[O[j]].get('hid')]
+    if not any(M[O[j]].get('pa') and M[O[j]].get('hol') for j in vis[:30]): continue
+    pk = {x[0] if isinstance(x, list) else x for x in (s_.get('m') or [])}
+    shop = lambda j: M[O[j]].get('b') == 'Amazon'   # the gate's [74] test; Etsy ShopMy picks keep their 1.25.18 places
+    out, held, cnt = [], [], 0
+    for j in L:
+        if cnt < 6 and shop(j) and not M[O[j]].get('hid') and O[j] not in pk: held.append(j); continue
+        out.append(j)
+        if not M[O[j]].get('hid') and O[j] not in pk: cnt += 1
+        if cnt == 6 and held: out += held; held = []
+    out += held
+    if out != L:
+        rep['holiday_shopmy_moved'].append(f"{s_['name']}: " + ', '.join(M[O[j]]['n'] for j in L if shop(j) and L.index(j) != out.index(j)))
+        RK['cr'][n_] = out
 json.dump(RK, open(B + '/c/rk.json', 'w'), separators=(',', ':'))
 h = h[:i] + json.dumps(D, ensure_ascii=False, separators=(',', ':')) + h[e:]
 
@@ -84,7 +106,7 @@ sub("""${o.oos&&!o.rt?' <b class="sob">Sold out</b>':''}${!mat&&UNI""", """${(ma
 sub('<div class="tx"><b>${esc(nm)}</b><small>${esc(BDN(o.bn))}</small>', '<div class="tx"><b>${esc(nm)}</b><small>${esc(BDN(o.bn))}</small>${M[id]&&o.tw?TWPR(id):\'\'}')
 sub("${o.u?`<a class=\"go\" href=\"${esc(o.u)}\" target=\"_blank\" rel=\"noopener\">${o.rt?'Retired':((o.oos||",
     "${M[id]&&o.tw&&!o.rt?TWGO(id):o.u?`<a class=\"go\" href=\"${esc(o.u)}\" target=\"_blank\" rel=\"noopener\">${o.rt?'Retired':((o.oos||")
-sub(r"return `${kind} \u00b7 ${nm} by ${BDN(o.bn)}\n${o.u||", r"return `${kind} \u00b7 ${nm} by ${BDN(o.bn)}\n${M[id]&&o.tw&&!o.rt?TWL(id).map(t=>t.l+': '+t.o.u).join('\n'):o.u||")
+sub(r"return `${kind} \u00b7 ${nm} by ${BDN(o.bn)}\n${o.u||", r"return `${kind} \u00b7 ${nm} by ${BDN(o.bn)}\n${o.u&&M[id]&&o.tw&&!o.rt?TWL(id).map(t=>t.l+': '+t.o.u).join('\n'):o.u||")
 sub('.shop{display:grid;gap:6px;grid-template-columns:minmax(0,1fr)}',
     '.shop{display:grid;gap:6px;grid-template-columns:minmax(0,1fr)}.si .gos{display:flex;flex-direction:column;gap:5px;flex:none}.si .gos a.go{text-align:center}.si .tx small.twp{display:block;font-size:12px;color:var(--mute)}.si .tx em.alt{white-space:normal}')
 TWJS = ("<script>/*v12519 twins*/function TWL(id){const o=M[id];return (o&&o.tw||[]).map(t=>({l:t[0],k:t[1],o:M[t[1]]})).filter(t=>t.o&&t.o.u);}"
@@ -101,4 +123,4 @@ json.dump(LK, open(REPO + 'builder/fym_flags/locks.json', 'w'), indent=1, ensure
 json.dump(FL, open(REPO + 'builder/fym_flags/mat_photo_flags.json', 'w'), indent=1, ensure_ascii=False)
 json.dump(rep, open(B + '/twins12519-report.json', 'w'), indent=1, ensure_ascii=False)
 print('hidden', len(rep['hidden']), '| m remaps', len(rep['remap']), '| dropped double picks', len(rep['dropped_dupe_pick']), '| lead', len(rep['lead']),
-      '| renamed', len(rep['renamed']), '| locks hid', rep['locks_hid'], '| merged cards', sum(1 for o in M.values() if o.get('tw')))
+      '| renamed', len(rep['renamed']), '| holiday ShopMy moved', rep['holiday_shopmy_moved'], '| locks hid', rep['locks_hid'], '| merged cards', sum(1 for o in M.values() if o.get('tw')))

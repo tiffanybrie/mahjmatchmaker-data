@@ -180,6 +180,16 @@ _hid3 = [r for r in _hid3 if r not in _twin_keep]
 stats['twin_row_stands_for_kept_card'] = sorted(f'{r[2]} | {r[1]} ({r[0]}) -> {r[-1][1]}' for r in _twin_keep)
 for r in _twin_keep: r.pop()
 _TWROW = {r[0]: TWK[fym_key(r)[0]] for r in _twin_keep}
+# the kept card's own gallery id + photo (the neoprene preview, Tiffany Dec 10 2:30pm) when the gallery has one: the Oct 20 dedupe
+# (hidden_oct20.csv) kept the leatherette row id; re-key the row to the kept listing's id (manifest / new53) if its webp exists.
+_GID_OF = {}
+for _im, _k in list(MAN.items()) + list(N53.items()):
+    if os.path.exists(REPO + f'assets/mats/gallery/{_im}.webp'): _GID_OF.setdefault(_k, []).append(_im)
+_ids_now = {r[0] for r in G}; stats['twin_row_rekeyed'] = []
+for r in _twin_keep:
+    k_ = _TWROW.pop(r[0]); nid = next((x for x in sorted(_GID_OF.get(k_, [])) if x not in _ids_now), None)
+    if nid: stats['twin_row_rekeyed'].append(f'{r[0]} -> {nid}'); _ids_now.add(nid); r[0] = nid
+    _TWROW[r[0]] = k_
 stats['hidden_in_fym_out'] = sorted(f'{r[2]} | {r[1]} ({r[0]})' for r in _hid3)
 G = [r for r in G if r not in _hid3]
 if _hid3: log(f'{len(_hid3)} gallery cards out because FYM hides the mat: ' + '; '.join(stats['hidden_in_fym_out']))
