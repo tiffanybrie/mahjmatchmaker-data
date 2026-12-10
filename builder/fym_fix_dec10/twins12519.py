@@ -107,11 +107,17 @@ sub('<div class="tx"><b>${esc(nm)}</b><small>${esc(BDN(o.bn))}</small>', '<div c
 sub("${o.u?`<a class=\"go\" href=\"${esc(o.u)}\" target=\"_blank\" rel=\"noopener\">${o.rt?'Retired':((o.oos||",
     "${M[id]&&o.tw&&!o.rt?TWGO(id):o.u?`<a class=\"go\" href=\"${esc(o.u)}\" target=\"_blank\" rel=\"noopener\">${o.rt?'Retired':((o.oos||")
 sub(r"return `${kind} \u00b7 ${nm} by ${BDN(o.bn)}\n${o.u||", r"return `${kind} \u00b7 ${nm} by ${BDN(o.bn)}\n${o.u&&M[id]&&o.tw&&!o.rt?TWL(id).map(t=>t.l+': '+t.o.u).join('\n'):o.u||")
+# r5 (QA Dec 10): on a merged row the TAPPED listing's button is the one marked 'Shopped \u2713' (it was always the row's first button)
+sub("const a=r.querySelector('a.go');if(a&&!a.dataset.t0)a.dataset.t0=a.textContent;if(a)a.textContent=on?'Shopped \\u2713':a.dataset.t0;",
+    "const W=TWS(),A=[...r.querySelectorAll('a.go')];A.forEach((a,j)=>{if(!a.dataset.t0)a.dataset.t0=a.textContent;const hit=on&&(A.length<2||(W[r.dataset.sid]?W[r.dataset.sid]===a.getAttribute('href'):j===0));a.textContent=hit?'Shopped \\u2713':a.dataset.t0;});")
+sub("const r=a.closest('.si');const d=shopDone();if(!d.includes(r.dataset.sid)){d.push(r.dataset.sid);try{sessionStorage.setItem(shopKey(),JSON.stringify(d));}catch(x){}}",
+    "const r=a.closest('.si');const d=shopDone();if(!d.includes(r.dataset.sid)){d.push(r.dataset.sid);try{sessionStorage.setItem(shopKey(),JSON.stringify(d));}catch(x){}}if(a.closest('.gos')){const W=TWS();W[r.dataset.sid]=a.getAttribute('href');try{sessionStorage.setItem(shopKey()+':tw',JSON.stringify(W));}catch(x){}}")
 sub('.shop{display:grid;gap:6px;grid-template-columns:minmax(0,1fr)}',
     '.shop{display:grid;gap:6px;grid-template-columns:minmax(0,1fr)}.si .gos{display:flex;flex-direction:column;gap:5px;flex:none}.si .gos a.go{text-align:center}.si .tx small.twp{display:block;font-size:12px;color:var(--mute)}.si .tx em.alt{white-space:normal}')
 TWJS = ("<script>/*v12519 twins*/function TWL(id){const o=M[id];return (o&&o.tw||[]).map(t=>({l:t[0],k:t[1],o:M[t[1]]})).filter(t=>t.o&&t.o.u);}"
         "const TWM=v=>'$'+String(Math.round(v)===v?v:v.toFixed(2)).replace(/\\B(?=(\\d{3})+(?!\\d))/g,',');"
-        "function TWGO(id){return '<span class=\"gos\">'+TWL(id).map(t=>`<a class=\"go\" href=\"${esc(t.o.u)}\" target=\"_blank\" rel=\"noopener\">${t.o.oos?'Sold out \\u00b7 ':''}${esc(t.l)} \\u203a</a>`).join('')+'</span>';}"
+        "function TWGO(id){return '<span class=\"gos\">'+TWL(id).map(t=>`<a class=\"go\" href=\"${esc(t.o.u)}\" target=\"_blank\" rel=\"noopener\">${t.o.oos?'Sold out \\u00b7 ':''}${esc(t.l.replace(/^Double-sided leatherette$/i,'Double-sided'))} \\u203a</a>`).join('')+'</span>';}"
+        "function TWS(){try{return JSON.parse(sessionStorage.getItem(shopKey()+':tw')||'{}');}catch(e){return {};}}"
         "function TWPR(id){const P=TWL(id).map(t=>[t.l,((typeof TVD==='object'&&TVD.pm)||{})[t.k]]).filter(x=>x[1]);if(P.length<2||new Set(P.map(x=>x[1][0])).size<2)return '';return '<small class=\"twp\">'+P.map(x=>esc(x[0])+' '+TWM(x[1][0])).join(' \\u00b7 ')+'</small>';}</script>")
 k_ = h.index('/*FYMLAZY*/'); k_ = h.index('</script>', k_) + len('</script>'); h = h[:k_] + TWJS + h[k_:]
 cm = re.search(r'CFG=(\{"v":1,"bases":)', h); ci = cm.start(1); cfg, ce = dec.raw_decode(h[ci:]); ce += ci
