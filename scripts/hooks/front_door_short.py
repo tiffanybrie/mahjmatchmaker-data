@@ -18,6 +18,12 @@ if not any(os.path.exists(f'docs/reports/google-revenue/{today - dt.timedelta(da
     out.insert(1, "GOOGLE REPORT DIDN'T RUN (no report for today or yesterday in docs/reports/google-revenue). Say it first; fire trig_01LZjGfVneN3vKwweVXwbzub.")
 # 3. HQ freshness (Dec 9)
 out += [l for l in run(['scripts/checks/hq_fresh_check.py', '--front']).splitlines() if l.strip()]
+# 3b. Rebuild questions waiting for Main (Dec 9: so she never carries pastes; Main answers in docs/FOR-REBUILD.md)
+try:
+    heads = [l for l in open('docs/FOR-REBUILD.md') if l.startswith('## ')]
+    if heads and 'for Main' in heads[-1]:
+        out.insert(1, f"REBUILD ASKS MAIN: {heads[-1][3:].strip()} in docs/FOR-REBUILD.md is unanswered. Answer under it with a '## Main answers' heading.")
+except Exception: pass
 # 4. Register alarms: blocked rows, hand-offs without proof, questions not asked
 out += [l for l in run(['scripts/rebuild/registers.py']).splitlines() if l.strip()][:8]
 # 5. One line per ledger
