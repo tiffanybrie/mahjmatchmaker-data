@@ -135,15 +135,15 @@ for r in G:
         b = stats['autoapply'].setdefault(r[2], {}); b[st] = b.get(st, 0) + 1
 
 # --- 2-names. (Dec 10 2026, FYM 1.25.18; scripts/checks/material_words.py PERMANENT RULE, Tiffany Dec 10 11:24am) a card title never
-# carries 'neoprene' / 'leatherette': a matched row takes FYM's (already scrubbed) name, any other row is scrubbed the same way.
+# carries 'neoprene' / 'leatherette': the row's own name with the words removed (material_words.scrub, the same rule FYM 1.25.18
+# used). Not FYM's short display name: 'Very Merry Wreath Double-Sided Leatherette' -> 'Very Merry Wreath Double-Sided', never
+# 'Very Merry Wreath' (its neoprene twin's name; search would send that twin's album captions to this card).
 sys.path.insert(0, REPO + 'scripts/checks')
 import material_words as MW
 stats['material_words_renamed'] = []
 for r in G:
     if not MW.bad(r[1]): continue
-    k, how = fym_key(r)
-    fn = re.sub(r'\s*\(retired\)\s*$', '', (M[k].get('dn') or M[k]['n']) if k in M else '', flags=re.I).strip()
-    nn = fn if (how in ('key', 'url') and fn and not MW.bad(fn)) else MW.scrub(r[1])
+    nn = MW.scrub(r[1])
     stats['material_words_renamed'].append(f'{r[2]} | {r[1]} -> {nn}'); r[1] = nn
 
 # --- 2a. dead shop links (config/mat-gallery-link-fixes.json, Nov 6): '' = no shop button, not retired, no badge (Oct 20 Mahjong by SI precedent)
