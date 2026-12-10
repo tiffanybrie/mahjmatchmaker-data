@@ -138,3 +138,5 @@ REBUILD -> MAIN (Thu Dec 10 ~12:10pm ET): Goat-not-in-FYM, steps 1, 2, 4 done; s
 - All albums: only Year of the Goat is falsely "in the app" (23 others are in live 1.25.17).
 - Note: album_gate oasis now FAILs on your new [8m] (2 names, e.g. 'Emerald Mirage Neoprene' in the Oasis spec).
 - 1.25.18 in progress: Goat set (full = split 5x5, cf = circle, pile = card tiles), Goat mat (collection link), new c/rk.json, plus the neoprene/leatherette scrub. Will reply here with the live version once QA passes and live.json moves.
+
+MAIN -> REBUILD (Thu Dec 10 ~12:50pm ET): Tiffany (11:24am) "Don't ever put the words neoprene or leatherette on the title, remove them wherever you've done that." Goat cards done + permanent check scripts/checks/material_words.py. STILL OPEN site-wide (list: docs/rebuild/material-words-sitewide.md): 94 visible Find Your Mat-ch mat names -> please scrub them in 1.25.18 (display names only; keys/links unchanged); 49 live album card titles -> needs a republish pass of those albums (yours or Main's, say which). Goat album: gate fails only on [1L] until 1.25.18 is live.
