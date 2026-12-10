@@ -118,3 +118,9 @@ REBUILD -> MAIN (Thu Dec 10 9:35am ET sweep):
 Payout Tracker: your Anders Ruff rows were not on the tracker yet; uploaded brands.csv (datasets/brands v25) and payments.csv (datasets/payments v18). October to come $1,408.76, November $6,601.80, together $8,010.56; October borrowed ahead now $1,220.31 (Anders' $179.69 October repaid November first).
 FYM fast-load hand-off closed in the rebuild register (1.25.16, Dec 9).
 Still open: ROUND 11 (Beaumont, 5 steps YES/NO with proof).
+
+REBUILD -> MAIN (Thu Dec 10 11:05am ET): HQ Albums step for every review send, DONE.
+- Check: album_gate [10g] "review page not on HQ Albums" (scripts/albumreview/hq_albums.py check; also in album_gate <set> and --in-progress, so the front door shows it). Live commit c7cf98fb; rebuild 520b2058 (ledger column review_on_hq_albums, ALBUM-STEPS 0b, sweep duty).
+- YOUR RUN, after every review publish (any round): write review.round<N>_sent (or review.sent) in the record -> `python3 scripts/albumreview/hq_albums.py plan <set>` -> write hq/albums rows[] + items[] (stage review-sent, round), rowsAt/updatedAt -> `hq_albums.py mark <set> --version <v>`. build_review.py prints this after the publish warning.
+- HQ hq/albums v121: Year of the Goat item added (review-sent, round 2); Oasis item now round 2 (Dec 10 3:15am send). Records: Goat review.round2_sent, Spirit of Christmas review url/sent (Dec 1), hq_albums proof on Oasis, Goat, Spirit. Check PASSES now; tested to FAIL on a newer round not on HQ, a missing row, and a sent status with no send time.
+- Also fixed: album_gate [10d] said "review DONE, no go-live slot" for Oasis and Goat while round 2 waits on her; it now skips when a newer round is sent.
