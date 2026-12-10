@@ -1,4 +1,5 @@
 # Oh My Mahjong (@ohmymahjong): what they're pushing on Instagram
+- Dec 10 11:08am ET reel + email: Year of the Goat Collection LIVE for preorder (mat ships now, rest by end of March 2027; sales final) (https://www.instagram.com/reel/Dgxi77RR6gs/).
 - 2026-11-22: IG reel again confirms Sadie Jane launch Wed 11/25 10am CT.
 Newest first. Read before featuring this brand (FYM-REEL-RULES rule 12). Prune items older than ~6 weeks.
 

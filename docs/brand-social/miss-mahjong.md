@@ -1,6 +1,7 @@
 # Miss Mahjong (@missmahjongofficial): what they're pushing on Instagram
 Newest first. Read before featuring this brand (FYM-REEL-RULES rule 12). Prune items older than ~6 weeks.
 
+- Dec 10 1:20pm ET reel: Miss Heirloom bundle ($350: tiles, mat, scalloped acrylic box) restocked; comment HEIRLOOM for link (https://www.instagram.com/reel/Dgxx9OYhK3L/). Store shows in stock.
 - Nov 9 9:52pm ET email 'Butter Yellow, anyone?': five SCALLOPED acrylic rack colors (Butter Yellow, Pistachio, Chartreuse, Peony, Bombshell Pink) go live Tue 11/10 10am CT, $150/set; selling points = magnet strength, no 3rd pusher magnet, backrest height, fits tiles up to 40mm, pusher never blocks exposures. Group post drafted Nov 10 (docs/social/miss-mahjong-scalloped-racks-2026-11-10.post.txt).
 - Nov 9 5:36pm CT (store, no IG post yet): Día de Muertos mats back in stock, tagged 'coming-back': Papel Picado + Toile de los Muertos ($80), El Último Refresco ($175, Tigre de Tartán collab). They pair with Miss Catrina tiles. Racks drop Tue 11/10 10am CT still on.
 - Nov 5 11:00am ET: reel 'Bombshell Pink. Butter Yellow. Pistachio. Peony. Chartreuse. New acrylic racks dropping 11/10 at 10 am CT.' (https://www.instagram.com/reel/DfXaYEaR791/). NEW accessory drop (racks, not tiles): record only. Palette = soft pastels + chartreuse; likely styled with their pastel sets (Miss Darling Lilac etc.). No hashtags; 'comment X' CTAs.
