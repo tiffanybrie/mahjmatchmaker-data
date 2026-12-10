@@ -97,13 +97,14 @@ def chip(n, h, w, sw, fs, hs):
     return (f'<div style="width:{w}px;background:#fff;border-radius:14px;box-shadow:0 2px 10px rgba(5,40,90,.13);overflow:hidden"><div style="height:{sw}px;background:{h}"></div>'
             f'<div style="padding:9px 6px 10px;text-align:center"><div style="font:700 {fs}px/1.1 Bit;color:var(--navy)">{e(n)}</div><div style="font:500 {hs}px Bit;letter-spacing:.06em;color:#7a879c;margin-top:4px">{h.upper()}</div></div></div>')
 mains = ''.join(chip(n, h, 236, 66, 27, 16) for n, h in ([(b[0].title() if b[0].islower() else b[0], b[1]) for b in hc['backs']][:3] if LY.get('labels') else [('Papaya', cpap), ('Lavender', clav), ('Light lime', clime)]))
-_ns = max(4, len(hc["supporting"])) if len(hc["supporting"]) <= 5 else 4; sw = (W - (_ns - 1) * 16) // _ns; sups = [chip(n, h, sw, 40, 23, 14) for n, h in hc['supporting']]
+_FH = P.get('faces_h', 470); _fd = _FH - 470   # Dec 10 review: the faces photo box can take the photo's own shape (no white bars beside it)
+_ns = len(hc["supporting"]) if P.get("supporting_one_row") else (max(4, len(hc["supporting"])) if len(hc["supporting"]) <= 5 else 4); sw = (W - (_ns - 1) * 16) // _ns; sups = [chip(n, h, sw, 40, 23 if sw > 130 else 17, 14 if sw > 130 else 12) for n, h in hc['supporting']]
 s3 = (hdr(('Her faces', 84)) +
-      f'<div style="position:absolute;left:{L}px;top:192px;width:{W}px;height:470px;border-radius:20px;background:#fff url({url(P["faces_grid"]) if P.get("faces_grid") else url(H + "/faces-crop.jpg")}) center/{"contain no-repeat" if P.get("faces_grid") else "cover"};box-shadow:0 0 0 8px #fff,0 12px 26px rgba(6,40,90,.16)"></div>'
-      + cl('Main colors', 700, '<span style="font:400 21px Bit;color:#5a6b85;margin-left:12px">her back + layers</span>') +
-      f'{ab(L, 736, "display:flex;gap:20px", W)}{mains}</div>'
-      + cl('Supporting colors', 900, '<span style="font:400 21px Bit;color:#5a6b85;margin-left:12px">from her faces</span>') +
-      f'{ab(L, 936, "display:flex;gap:16px", W)}{"".join(sups[:_ns])}</div>{ab(L, 1046, "display:flex;gap:16px", W)}{"".join(sups[_ns:2*_ns])}</div>')
+      f'<div style="position:absolute;left:{L}px;top:192px;width:{W}px;height:{_FH}px;border-radius:20px;background:#fff url({url(P["faces_grid"]) if P.get("faces_grid") else url(H + "/faces-crop.jpg")}) center/{"contain no-repeat" if P.get("faces_grid") else "cover"};box-shadow:0 0 0 8px #fff,0 12px 26px rgba(6,40,90,.16)"></div>'
+      + cl('Main colors', 700 + _fd, '<span style="font:400 21px Bit;color:#5a6b85;margin-left:12px">her back + layers</span>') +
+      f'{ab(L, 736 + _fd, "display:flex;gap:20px", W)}{mains}</div>'
+      + cl('Supporting colors', 900 + _fd, '<span style="font:400 21px Bit;color:#5a6b85;margin-left:12px">from her faces</span>') +
+      f'{ab(L, 936 + _fd, "display:flex;gap:16px", W)}{"".join(sups[:_ns])}</div>{ab(L, 1046 + _fd, "display:flex;gap:16px", W)}{"".join(sups[_ns:2*_ns])}</div>')
 
 # ---- slide 4: her best features
 FT = R + (P.get('faces_dir') or f'assets/tiles/faces/{key}/clean/')   # Nov 11: shared faces dir (Deco)
@@ -225,9 +226,9 @@ EXTRA, EXTRA_BAR = {}, {}
 for _i, _x in enumerate(P.get('extra_slides', [])):
     _n = 20 + _i; EXTRA[_n] = _x; EXTRA_BAR[_n] = _x.get('bar', 1)
     NATIVE[_n] = (f'<div class="caps" style="position:absolute;left:{L}px;top:48px;font-size:17px;color:#5a6b85">{e(P["name"])} · her profile</div>'
-                  f'<div class="cap" style="position:absolute;left:{L}px;top:80px;font-size:{_x.get("head_px", 72)}px;line-height:1">{e(_x["head"])}</div>'
-                  f'{ab(L, 176, "", W)}<div class="pf" style="font-size:31px;line-height:1.25;color:#3c4f73">&ldquo;{e(_x["quote"])}&rdquo;</div></div>'
-                  f'<div style="position:absolute;left:{L}px;top:{_x.get("img_top", 300)}px;width:{W}px;height:{_x.get("img_h", 760)}px;border-radius:22px;'
+                  f'<div class="cap" style="position:absolute;left:{L}px;top:80px;font-size:{_x.get("head_px", 72)}px;line-height:1">{e(_x["head"]).replace("|", "<br>")}</div>'
+                  + (f'{ab(L, 176, "", W)}<div class="pf" style="font-size:31px;line-height:1.25;color:#3c4f73">&ldquo;{e(_x["quote"])}&rdquo;</div></div>' if _x.get('quote') else f'{ab(L, _x.get("note_top", 176), "", W)}<div class="pf" style="font-size:{_x.get("note_px", 31)}px;line-height:1.25;color:#3c4f73">{e(_x.get("note", ""))}</div></div>')   # Dec 10 review: 'note' = a plain line (not her quote, so no quote marks)
+                  + f'<div style="position:absolute;left:{L}px;top:{_x.get("img_top", 300)}px;width:{W}px;height:{_x.get("img_h", 760)}px;border-radius:22px;'
                   f'background:{"transparent" if _x.get("cutout") else "#fff"} url({url(_x["img"])}) {_x.get("pos", "50% 50%")}/{_x.get("fit", "cover")} no-repeat;{"filter:drop-shadow(0 14px 18px rgba(80,40,60,.18))" if _x.get("cutout") else "box-shadow:0 10px 26px rgba(6,40,90,.16)"}"></div>'
                   + (f'{ab(L, _x.get("img_top", 300) + _x.get("img_h", 760) + 14, "text-align:center", W)}<div class="pf" style="font-size:23px;color:#5a6b85">{e(_x["cap"])}</div></div>' if _x.get('cap') else ''))
 def page(n):

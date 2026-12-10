@@ -144,7 +144,7 @@
  ],
  "racks_sub": "Racks are not required. If you choose to use Oh My Mahjong's 18.5-inch racks, your walls will extend past the racks, but you can fit 14 of these tiles onto an 18.5-inch rack.",
  "faces_dir": "assets/tiles/faces/year-of-the-goat/hires/",
- "faces_grid": "assets/tiles/goat-dec09/oh-my-mahjong-year-of-the-goat-split-5x5.jpg",
+ "faces_grid": "assets/tiles/goat-dec09/oh-my-mahjong-year-of-the-goat-split-5x5@2x.jpg",
  "best_features": {
   "_status": "Her face picks from the review page (round 2): joker-goat, bam-1-peacock, flower-pink-peony, dragon-green, dragon-red, dot-9, wind-w. Labels are plain tile names (generic, Dec 10 rule).",
   "shop": "Shop Year of the Goat at Oh My Mahjong",
@@ -257,7 +257,7 @@
    "why": "It's complicated. I came with my own mat. 💅",
    "big": true,
    "big_pos": "50% 50%",
-   "circle": "assets/tiles/goat-dec09/oh-my-mahjong-year-of-the-goat-circle.jpg"
+   "circle": "assets/tiles/goat-dec09/oh-my-mahjong-year-of-the-goat-circle@2x.jpg"
   },
   "sisters": [],
   "strong_label": "Strong match potential"
@@ -390,8 +390,8 @@
    "img": "assets/social/year-of-the-goat-launch/intro/52-shades-faces.jpg",
    "fit": "cover",
    "pos": "50% 50%",
-   "img_top": 345,
-   "img_h": 635,
+   "img_top": 290,
+   "img_h": 800,
    "cap": "Her faces, from Oh My Mahjong's own photo"
   },
   {
@@ -403,23 +403,56 @@
    "fit": "contain",
    "pos": "50% 50%",
    "img_top": 300,
-   "img_h": 800,
+   "img_h": 790,
    "cap": "The lavender lacquered chest, from Oh My Mahjong's own photo",
    "cutout": true
+  },
+  {
+   "file": "3b-matches-everything",
+   "bar": 3,
+   "head": "Why she matches|everything",
+   "head_px": 66,
+   "note": "52 Pantone colors on natural dovetailed wood backs.",
+   "note_top": 236,
+   "img": "assets/social/year-of-the-goat-launch/intro/wood-dovetail.jpg",
+   "fit": "cover",
+   "pos": "50% 50%",
+   "img_top": 296,
+   "img_h": 796,
+   "cap": "The dovetail joint, from Oh My Mahjong's own photo"
+  },
+  {
+   "file": "6b2-omm-21",
+   "bar": 7,
+   "head": "All 21 of her Oh My|Mahjong matches",
+   "head_px": 62,
+   "note": "Her own mat first, then 20 more Oh My Mahjong mats.",
+   "note_top": 228,
+   "img": "assets/social/year-of-the-goat-launch/intro/omm-21.png",
+   "fit": "contain",
+   "pos": "50% 50%",
+   "img_top": 292,
+   "img_h": 748,
+   "cutout": true,
+   "cap": "Comment MATCH to see every match card"
   }
  ],
- "_extra_note": "Tiffany Dec 10 11:52am (via Main): SHOW what the joke means: 52 shades -> the colourful faces; baggage -> the actual chest; own mat -> the Goat mat (slide 6, Her soulmate). Quotes are her words, verbatim.",
+ "_extra_note": "Tiffany Dec 10 11:52am (via Main): SHOW what the joke means: 52 shades -> the colourful faces; baggage -> the actual chest; own mat -> the Goat mat (slide 6, Her soulmate). Quotes are her words, verbatim. Dec 10 creative review: + 3b-matches-everything (the dovetail joint close up; the line is from her 11:52am brief: 52 Pantone colors, natural dovetailed wood backs, match everything) and 6b2-omm-21 (all 21 of her OMM matches in her order: her brief says feature all the OMM mats). Pictures rebuilt sharp by scripts/social/tileprofile/goat_kit_assets.py.",
  "carousel_order": [
   "1",
   "1b-52-shades",
   "1c-her-baggage",
   "2",
   "3",
+  "3b-matches-everything",
   "4",
   "5",
   "6",
   "6b-play-the-field",
+  "6b2-omm-21",
   "6c-play-the-field-2",
   "7"
- ]
+ ],
+ "faces_h": 490,
+ "supporting_one_row": true
 }
