@@ -17,9 +17,9 @@
    "why": "Black Friday banner dated Nov 27-Dec 2 left up after it ended (Dec 3 roll)"
   },
   "Mahj Mood": {
-   "until": "2026-12-09",
+   "until": "2026-12-17",
    "match": "TODAY ONLY Don't Miss Our Mat BOGO",
-   "why": "Today-only BOGO popup text on their homepage is unchanged since the Wed 12/2 and Sat 12/5 sales (both ended 8pm CT); popup still up just after midnight Dec 8, also still mentions 'orders placed through August 4th' (stale). Our 12/5 sale card is hidden as ended. Expires Dec 9 so a real new sale is caught again (Dec 8 roll)"
+   "why": "Today-only BOGO popup text on their homepage is unchanged since the Wed 12/2 and Sat 12/5 sales (both ended 8pm CT); popup still up just after midnight Dec 8, also still mentions 'orders placed through August 4th' (stale). Our 12/5 sale card is hidden as ended. Expires Dec 9 so a real new sale is caught again (Dec 8 roll). Dec 10 roll: re-read their homepage; the popup script has a hard-coded expireDate of 2026-11-30T02:00Z so it never shows (dead markup, not a live sale); extended to Dec 17"
   },
   "Miss Mahjong": {
    "until": "2026-12-09",

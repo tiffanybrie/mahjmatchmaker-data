@@ -305,24 +305,6 @@
   },
   {
    "partner": true,
-   "urgency": "NOW",
-   "found": "2026-12-08T12:40",
-   "day": "Wed 12/9",
-   "date": "2026-12-09",
-   "time": "5pm PT / 8pm ET",
-   "brand": "Virora Mahjong",
-   "new": true,
-   "what": "New 20-inch magnetic acrylic rack & pusher sets ($109) go on sale Wed 12/9 at 5pm PT: Classic Tortoiseshell, Orange Tortoiseshell, Amethyst, Pearl Pink, Jade Green and Peacock Blue. They're listed on Virora's site now but can't be ordered until then.",
-   "tag": "rack",
-   "buy": "https://www.viroramahjong.com/products/classic-tortoiseshell-magnetic-acrylic-pusher",
-   "url": "https://www.viroramahjong.com",
-   "source": "IG Mon 12/7",
-   "source_kind": "social",
-   "source_link": "https://www.instagram.com/p/Dgq9AyoJpGy/",
-   "img": "https://cdn.shopify.com/s/files/1/0734/6605/2791/files/2_2_f7ffefd6-9be2-43a2-ad46-24e4eb56c6e7.jpg?v=1796110524"
-  },
-  {
-   "partner": true,
    "found": "2026-12-08T13:45",
    "date": "2026-12-10",
    "day": "Thu 12/10",
@@ -339,23 +321,6 @@
    "img": "https://cdn.shopify.com/s/files/1/0680/9639/3500/files/year-of-the-goat-collection-9280184.jpg?v=1796839935",
    "hidden": true,
    "action": " Dec 9: hidden, duplicate of the coming_soon Year of the Goat row (Tiffany screenshot 11:26am)."
-  },
-  {
-   "partner": true,
-   "urgency": "NOW",
-   "found": "2026-12-08T18:40",
-   "day": "Wed 12/9",
-   "date": "2026-12-09",
-   "time": "10am CT",
-   "brand": "Miss Mahjong",
-   "new": false,
-   "what": "Jade & Brass Acrylic Racks are back Wed 12/9 at 10am CT.",
-   "tag": "rack",
-   "buy": "https://missmahjong.com/products/jade-and-brass-acrylic-racks",
-   "url": "https://missmahjong.com/products/jade-and-brass-acrylic-racks",
-   "img": "https://cdn.shopify.com/s/files/1/0653/2294/2602/files/Cover-JadeandBrassRacks_1.png?v=1790045123",
-   "source": "affiliate email Tue 12/8 3:53pm ET",
-   "source_kind": "email"
   }
  ],
  "coming_soon": [
@@ -905,6 +870,44 @@
   }
  ],
  "just_dropped": [
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-08T12:40",
+   "day": "Wed 12/9",
+   "date": "2026-12-09",
+   "time": "Out now",
+   "brand": "Virora Mahjong",
+   "new": true,
+   "what": "New 20-inch magnetic acrylic rack & pusher sets ($109) are out now (on sale since Wed 12/9 at 5pm PT): Classic Tortoiseshell, Orange Tortoiseshell, Amethyst, Pearl Pink, Jade Green and Peacock Blue.",
+   "tag": "rack",
+   "buy": "https://www.viroramahjong.com/products/classic-tortoiseshell-magnetic-acrylic-pusher",
+   "url": "https://www.viroramahjong.com",
+   "source": "IG Mon 12/7",
+   "source_kind": "social",
+   "source_link": "https://www.instagram.com/p/Dgq9AyoJpGy/",
+   "img": "https://cdn.shopify.com/s/files/1/0734/6605/2791/files/2_2_f7ffefd6-9be2-43a2-ad46-24e4eb56c6e7.jpg?v=1796110524",
+   "action": " Dec 10 roll: was upcoming, moved to just_dropped."
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-08T18:40",
+   "day": "Wed 12/9",
+   "date": "2026-12-09",
+   "time": "Out now",
+   "brand": "Miss Mahjong",
+   "new": false,
+   "what": "Jade & Brass Acrylic Racks are back in stock (restocked Wed 12/9 at 10am CT).",
+   "tag": "rack",
+   "buy": "https://missmahjong.com/products/jade-and-brass-acrylic-racks",
+   "url": "https://missmahjong.com/products/jade-and-brass-acrylic-racks",
+   "img": "https://cdn.shopify.com/s/files/1/0653/2294/2602/files/Cover-JadeandBrassRacks_1.png?v=1790045123",
+   "source": "affiliate email Tue 12/8 3:53pm ET",
+   "source_kind": "email",
+   "restock": true,
+   "action": " Dec 10 roll: was upcoming, moved to just_dropped."
+  },
   {
    "partner": true,
    "urgency": "NOW",
@@ -6419,7 +6422,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-09T20:41",
+ "updated": "2026-12-10T00:03",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
