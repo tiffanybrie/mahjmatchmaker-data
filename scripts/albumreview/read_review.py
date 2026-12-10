@@ -149,3 +149,4 @@ lo_file[rec['leftout']['key']] = lo; json.dump(lo_file, open(R + rec['leftout'][
 json.dump(rec, open(R + rec_p, 'w'), indent=1, ensure_ascii=False)
 print('Next: rebuild the cards:'); [print('  ' + c.format(work=f'/tmp/albumbuild-{SET}')) for c in rec.get('card_build', [])]
 print(f'  python3 scripts/albumreview/build_review.py {SET}   then republish to {rec.get("review_url", "<review_url>")}')
+print(f'  then record review.round<N>_sent and put it on HQ Albums: python3 scripts/albumreview/hq_albums.py plan {SET} (album_gate [10g])')

@@ -1892,7 +1892,8 @@
  "review": {
   "artifact": "e84f77d4-6341-4448-80f0-0bcdd047014a",
   "url": "https://claude.ai/artifact/VgpzmV33BfyPFPxaNYsvdF",
-  "sent": "2026-12-09T23:12:00-05:00"
+  "sent": "2026-12-09T23:12:00-05:00",
+  "round2_sent": "2026-12-10T02:50:00-05:00"
  },
  "rounds": [
   {
@@ -1957,5 +1958,11 @@
   "Album page: cover the lavender lacquered collector's chest and what is special about the collection; show the set photos",
   "Album page rack disclaimer: 'Racks are not required. If you choose to use Oh My Mahjong's 18.5-inch racks, your walls will extend past the racks, but you can fit 14 of these tiles onto an 18.5-inch rack.'",
   "Mahj Squad Pink Floral Chinoiserie is HIDDEN in Find Your Mat-ch (snapshot hid:true), which is why it did not show in the review-page search; it is on the round-2 cards. Unhide it in FYM at the next FYM publish (Main / FYM gate)."
- ]
+ ],
+ "hq_albums": {
+  "at": "2026-12-10T15:58:49Z",
+  "round": 2,
+  "url": "https://claude.ai/artifact/VgpzmV33BfyPFPxaNYsvdF",
+  "version": 121
+ }
 }

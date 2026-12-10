@@ -1,0 +1,63 @@
+{
+ "at": "2026-12-10T16:20:00Z",
+ "rowsAt": "2026-12-10T16:20:00Z",
+ "rows": [
+  {
+   "name": "Year of the Goat (Oh My Mahjong), round 2",
+   "link": "https://claude.ai/artifact/VgpzmV33BfyPFPxaNYsvdF",
+   "date": "now",
+   "you": true
+  },
+  {
+   "name": "Oasis + Starling (Oh My Mahjong), round 2",
+   "link": "https://claude.ai/artifact/P4kGbWbP8yx4BdtfMGLgyk",
+   "date": "now",
+   "you": true
+  },
+  {
+   "name": "Spirit of Christmas (Peace Love Mahjong)",
+   "link": "https://claude.ai/artifact/AiTYR3xZrKeLkyE8pwsHGL",
+   "date": "by Fri 12/11",
+   "you": true
+  },
+  {
+   "name": "Beaumont (Oh My Mahjong)",
+   "date": "Live",
+   "you": false
+  },
+  {
+   "name": "Deco Indigo + Mulberry + Lagoon, Sadie Jane",
+   "date": "Live",
+   "you": false
+  },
+  {
+   "name": "Sunday Blues restock (December, no date yet)",
+   "date": "Dec",
+   "you": false
+  }
+ ],
+ "items": [
+  {
+   "name": "Year of the Goat (Oh My Mahjong)",
+   "link": "https://claude.ai/artifact/VgpzmV33BfyPFPxaNYsvdF",
+   "stage": "review-sent",
+   "round": 2,
+   "set": "year-of-the-goat",
+   "updated": "2026-12-10T16:20:00Z"
+  },
+  {
+   "name": "Oasis (Oh My Mahjong) + Starling mat",
+   "link": "https://claude.ai/artifact/P4kGbWbP8yx4BdtfMGLgyk",
+   "stage": "review-sent",
+   "round": 2,
+   "set": "oasis",
+   "updated": "2026-12-10T16:20:00Z"
+  },
+  {
+   "name": "Peace Love Spirit of Christmas + Merry Nutcracker tiles",
+   "link": "https://claude.ai/artifact/AiTYR3xZrKeLkyE8pwsHGL",
+   "stage": "review-sent",
+   "updated": "2026-12-02T02:35:00Z"
+  }
+ ]
+}

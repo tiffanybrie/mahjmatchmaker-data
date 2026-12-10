@@ -243,4 +243,9 @@ STOP BEFORE YOU PUBLISH THIS PAGE (CLAUDE.md, ALBUMS rule 5):
   1. ArtifactData get review/<set> on the review artifact.
   2. If `done` is false and `updated` is less than 2 hours old, she is in the page: DO NOT PUBLISH. Not the page, not one card image.
   3. Queue the fix (docs/OVERDUE.md) and apply it after she taps Done.
+
+SAME RUN, RIGHT AFTER YOU PUBLISH (Tiffany Dec 10: "Year of the Goat round 2 never showed on my HQ Albums tab"):
+  4. Record the send: review.url + review.sent (round 1) or review.round<N>_sent in config/album-records/<set>.json.
+  5. Put it on HQ Albums: python3 scripts/albumreview/hq_albums.py plan <set>  (row + item to write to hq/albums),
+     then python3 scripts/albumreview/hq_albums.py mark <set> --version <hq/albums version>. album_gate [10g] FAILS until both are done.
 ''')

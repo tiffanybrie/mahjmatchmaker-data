@@ -296,13 +296,27 @@ def main(a):
         for s in in_progress() + [x for x in os.listdir(R + 'config/album-records') if False]:
             rec = record(s) or {}
             rr = rec.get('rounds') or []
+            sys.path.insert(0, R + 'scripts/albumreview')
+            import hq_albums as _HA0
+            _ls = _HA0.last_send(rec)
+            if _ls and _ls[1] > len(rr): continue  # a newer round is sent and waiting on her: not done yet (Dec 10)
             if rr and rr[-1].get('done') and not rec.get('live') and slot_check(s) and 'no go-live slot' in slot_check(s)[0]:
                 fails += 1
                 print(f'ALBUM GATE FAIL {s}: [10d] review DONE ({rr[-1].get("applied_at","?")[:10]}) but no go-live slot: write it in config/album-launch-slots.json and build the launch kit NOW')
+        # [10g] Tiffany Dec 10 10:53am (Year of the Goat round 2 sent, never on her HQ Albums tab): every review page sent
+        # or republished must be on HQ Albums (hq/albums rows[] + items[] review-sent with its round) in the same run.
+        sys.path.insert(0, R + 'scripts/albumreview')
+        import hq_albums as _HA
+        for b in _HA.problems():
+            fails += 1
+            print('ALBUM GATE FAIL ' + b)
         if not fails: print('ALBUM GATE PASS: every album in progress has steps 1-8 on record')
         return 1 if fails else 0
     if not a: sys.exit(__doc__)
     bad, proof = check(a[0])
+    sys.path.insert(0, R + 'scripts/albumreview')
+    import hq_albums as _HA
+    bad += _HA.problems(a[0])  # [10g] review page on HQ Albums
     if '--golive' in a: bad += golive(a[0]) + slot_check(a[0])
     if bad:
         print(f'ALBUM GATE FAIL {a[0]} ({len(bad)}):'); [print('  ' + b) for b in bad]; return 1
