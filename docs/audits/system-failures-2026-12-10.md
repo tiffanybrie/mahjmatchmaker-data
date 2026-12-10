@@ -16,3 +16,7 @@
 - HQ Albums had Goat at round 3 with stage 'launch-ready' (Main: album final, round 3 = social OK); [10g] only accepted stage 'review-sent' and the snapshot dropped every other item.
 - Fixed: any open stage counts (closed = live/archived/cancelled/done/launched); snapshot keeps every item with a link. Tested: PASS on real data, FAIL when the Goat item is set to 'live'.
 - CLOSED 2:12pm: FYM 1.25.18 live (Goat set + Goat mat), independent QA 2 rounds. [1L] PASS for all 24 album sets. Second miss found while closing: fym_live_check read a stale local copy of live.json (said 1.25.17 after the move); fixed: it fetches the pointer every run and says so when the fetch fails.
+
+## Twin mats called "her decision" though she had settled it (Tiffany ~2:25pm: "That decision was already settled")
+- The 1.25.18 scrub left 30 neoprene/leatherette twin pairs as two FYM listings with one name, and the rebuild reported it as a decision for her. Her rule was in ANSWERS (Nov 8: twins are one card; Dec 8: "= ONE card"); nobody searched ANSWERS before calling it open.
+- Fix: FYM 1.25.19 merges each pair to one card (her album picks keep their own twin); new gate check FAILs when two visible mats of one brand share a name. Rule kept: before writing "open item / her call", grep docs/ANSWERS.md + HER-ASKS for the topic.
