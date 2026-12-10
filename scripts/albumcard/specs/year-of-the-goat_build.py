@@ -67,8 +67,17 @@ def flat(im):
 def uri(im, maxs=1400):
     im = im.copy(); im.thumbnail((maxs, maxs)); b = io.BytesIO(); im.convert('RGB').save(b, 'JPEG', quality=90)
     return 'data:image/jpeg;base64,' + base64.b64encode(b.getvalue()).decode()
-def crop(im):  # Juniper/Papaya default framing: whole mat for small photos, a 72% bottom-left zoom for big ones
-    im = flat(im); Wd, H = im.size; z = .72 if Wd >= 900 else 1.0
+import numpy as np
+def _trim(im, thr=238, frac=.97):  # drop plain white/near-white margins round a flat render (Dec 10)
+    a = np.asarray(im.convert('L')); rows = (a > thr).mean(1) < frac; cols = (a > thr).mean(0) < frac
+    if not rows.any() or not cols.any(): return im
+    y0, y1 = int(np.argmax(rows)), len(rows) - int(np.argmax(rows[::-1])); x0, x1 = int(np.argmax(cols)), len(cols) - int(np.argmax(cols[::-1]))
+    return im.crop((x0, y0, x1, y1)) if (x1 - x0) > .5 * im.width and (y1 - y0) > .5 * im.height else im
+def crop(im, z=None):  # Juniper/Papaya framing: a bottom-left ZOOM on every card (Tiffany Dec 10 Goat round 2: 'Some mats do not have a
+    # zoomed in view, such as Amanda Toppe's'). Was: whole mat for photos under 900px. Now: 72% zoom, or as close to it as the photo
+    # allows without a >2x upscale (card_sharpness MAX_UPSCALE); spec 'zoom' overrides (1.0 = whole photo, e.g. a photo that is already a close crop).
+    im = _trim(flat(im)); Wd, H = im.size
+    if z is None: z = min(1.0, max(.72, 1110 / 2.0 / H, 1080 / 2.0 / Wd))
     cw = int(Wd * z); ch = int(cw / .973)
     if ch > H: ch = H; cw = int(ch * .973)
     return im.crop((0, H - ch, cw, H))
@@ -87,7 +96,7 @@ def footer(c):  # Nov 8 HARD RULE: the tiles are a partner, so the code band is 
 cards, man = [], []; SO_USED = [0]; RUSE = {}
 for c in A['mats']:
     nm, brand = c['name'], c['brand']
-    src = Image.open(R + c['img']); m = flat(src).crop(tuple(c['box'])) if c.get('box') else crop(src)
+    src = Image.open(R + c['img']); m = flat(src).crop(tuple(c['box'])) if c.get('box') else crop(src, c.get('zoom'))
     mr = []
     # Nov 8 1:50pm (Playbook step 8): the tile brand's own racks first. Bam Bird's other cut-out racks (Olive, Walnut, 19in like
     # the set racks, so proportional) win when they match the mat; else Bird & Bamboo colours.
@@ -122,6 +131,7 @@ for c in A['mats']:
         _cands = {k: _MP._lab(v) for k, v in POOL20.items() if k not in mr}  # colour beats the 12-card spread cap here (a wrong-colour rack is the worse miss)
         if _bb is not None and _cands: mr[j] = min(_cands, key=lambda k: _dE(_bb, _cands[k]))
     if all(l in SOLDOUT for l in mr): mr = mr + ['Miss Mahjong Peony Scalloped']  # never only out-of-stock racks
+    if A.get('no_mat_racks'): mr = []  # Tiffany Dec 10 (Goat round 2): no 'match the mat' racks this album; tile racks stay
     rnotes = [f'{l}: {SOLDOUT[l]}' for l in mr if l in SOLDOUT]
     for l in mr: RUSE[l] = RUSE.get(l, 0) + 1
     fn = f"{KEY}-mahjong-tiles-{slug(brand)}-{slug(nm)}-mat.jpg"; n = len(cards) + 1
@@ -132,11 +142,11 @@ for c in A['mats']:
     man.append({'order': n, 'group': c['group'], 'mat': nm, 'brand': brand, 'retired_mat': c['retired'], 'holiday': hol, 'partner': is_partner(c), 'file': fn,
                 'code': code, 'src': c['img'], 'racks': TRACKS, 'mat_racks': mr, 'why': c['why'], 'fym': c.get('fym'), 'lowres': c.get('lowres'),
                 'caption_note': note, 'rack_notes': rnotes})
-json.dump({'_note': f'{KEY} album DRAFT (Dec 9)', 'cards': cards, 'max_racks': 4, 'tile_brand': 'Oh My Mahjong',
+json.dump({'_note': f'{KEY} album FINAL (Dec 10)', 'cards': cards, 'max_racks': 4, 'tile_brand': 'Oh My Mahjong',
            'navy': 'assets/brand/card_navy_logo_v4.png', 'true_len': False}, open(W + '/spec.json', 'w'))
-json.dump({'set': CC['name'], 'status': "DRAFT: Claude's own picks, pending Tiffany's review", 'groups': A['groups'], 'cards': man,
+json.dump({'set': CC['name'], 'status': 'FINAL (Tiffany Dec 10 11:24am: album is done)', 'groups': A['groups'], 'cards': man,
            'title_color': CC['col'], 'tile': CC['tile'],
-           'racks_note': 'tile racks = OMM Pink Quartz + OMM Burl (draft; Goat tiles are larger: racks optional, OMM 18.5in racks hold 14); mat racks = partner racks first, else nearest Bird & Bamboo'},
+           'racks_note': 'tile racks = ' + ' + '.join(TRACKS) + ' (Goat tiles are larger: racks not required; OMM 18.5in racks hold 14). No mat racks this album (Tiffany Dec 10).'},
           open(W + '/manifest.json', 'w'), indent=1, ensure_ascii=False)
 print(len(cards), 'cards')
 sys.path.insert(0, R + 'scripts/checks'); import rack_colour_check as _RC

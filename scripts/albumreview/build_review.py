@@ -182,9 +182,17 @@ ck = P.get('catalog') or {}
 import datetime as _dt
 CKT = _dt.datetime.fromisoformat(ck['at']).strftime('%b %-d, %-I:%M %p').replace('AM', 'am').replace('PM', 'pm') if ck.get('at') else ''
 nhol = sum(1 for c in cards if c['hol'])
+# Dec 10 2026 (Tiffany 11:38am: 'the tiles are not there. AND I was told this item was DONE on my review page'): step 1 reads the LIVE app
+# (scripts/checks/fym_live.py), never the config mapping alone.
+import fym_live as _FL
+_FYML = _FL.live(True) or {}
+_FYM_LIVE = bool(P['fym'].get('slug') and P['fym'].get('slug') in (_FYML.get('sets') or []))
 steps = [
- {'n': 1, 'name': 'Tiles ready in Find Your Mat-ch', 'ok': bool(P['fym'].get('slug') and P['fym'].get('back')),
-  'txt': (f"Your tile photo yes: {TP['approved_at'][:16].replace('T', ' ')}. " if TP.get('approved_at') else '') + f"Tile photo, colours and back colour (walls in Table view, {P['fym'].get('back')}) are in the app (photo below). The tile shot on the cards is under The tiles.", 'img': 't/tile.jpg'},
+ {'n': 1, 'name': 'Tiles ready in Find Your Mat-ch', 'ok': bool(_FYM_LIVE),
+  'txt': (f"Your tile photo yes: {TP['approved_at'][:16].replace('T', ' ')}. " if TP.get('approved_at') else '')
+         + (f"In the LIVE app (Find Your Mat-ch {_FYML.get('version')}, read {_FYML.get('read_at', '')[:16].replace('T', ' ')} UTC): tile photo, colours and Table view walls ({P['fym'].get('back')})." if _FYM_LIVE
+            else f"NOT in the live Find Your Mat-ch yet (read {(_FYML or {}).get('read_at', 'never')[:16].replace('T', ' ')} UTC, version {(_FYML or {}).get('version', '?')}). The set is prepared in config only; this turns done when the live app has it.")
+         + " The tile shot on the cards is under The tiles.", 'img': 't/tile.jpg'},
  {'n': 2, 'name': 'Colour card', 'ok': bool(P['colorcard'].get('img')), 'txt': 'Back colour first, then layers, then face colours by how many tiles carry them.', 'img': 't/cc.jpg'},
  {'n': 3, 'name': 'Facebook research', 'ok': bool(t.get('scanned') and og.get('scanned')),
   'txt': f"Searched {groups_txt}. Terms: {terms}. Tiles & Tablescapes recs: {tnt_recs}; other groups: {og_recs}. " + (og.get('note') or '')},

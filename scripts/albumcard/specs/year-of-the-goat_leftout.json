@@ -8,13 +8,6 @@
    "why": "Photo: the only photo on file renders soft on a card; the colours fit. Put it in if you want it and I'll find a sharper photo."
   },
   {
-   "name": "Pink Orchids",
-   "brand": "Sophie Clima",
-   "fym": "www.etsy.com/listing/4506841316/preppy-mahjong-mat-with-white-bag-pink",
-   "img": "assets/albums/year-of-the-goat/mats/sophie-clima-pink-orchids.jpg",
-   "why": "Photo: the only photo on file renders soft on a card; the colours fit. Put it in if you want it and I'll find a sharper photo."
-  },
-  {
    "name": "Astor",
    "brand": "Oh My Mahjong",
    "fym": "www.ohmymahjong.com/astor-mat-w-tube",
@@ -220,6 +213,46 @@
    "fym": "birdandbamboo.com/the-paradise-mahjong-mat-passion-pink",
    "why": "pull shortlist: hot/saturated pink or magenta; the Goat faces are soft pastel pinks and lilac",
    "img": "assets/albums/year-of-the-goat/mats/bird-and-bamboo-the-paradise-passion-pink.jpg"
+  },
+  {
+   "name": "Heron",
+   "brand": "Oh My Mahjong",
+   "img": "assets/albums/year-of-the-goat/mats/oh-my-mahjong-heron.jpg",
+   "why": "You took it out (round 2).",
+   "retired": false,
+   "holiday": false,
+   "fym": "www.ohmymahjong.com/heron-mat-in-tube",
+   "removed_by_her": 2
+  },
+  {
+   "name": "Luna",
+   "brand": "Oh My Mahjong",
+   "img": "assets/albums/year-of-the-goat/mats/oh-my-mahjong-luna.jpg",
+   "why": "You took it out (round 2).",
+   "retired": false,
+   "holiday": false,
+   "fym": "www.ohmymahjong.com/luna-w-tube",
+   "removed_by_her": 2
+  },
+  {
+   "name": "Poppins",
+   "brand": "Oh My Mahjong",
+   "img": "assets/albums/year-of-the-goat/mats/oh-my-mahjong-poppins.jpg",
+   "why": "You took it out (round 2).",
+   "retired": false,
+   "holiday": false,
+   "fym": "www.ohmymahjong.com/poppins-mat-in-tube",
+   "removed_by_her": 2
+  },
+  {
+   "name": "Coralia",
+   "brand": "Virora Mahjong",
+   "img": "assets/albums/year-of-the-goat/mats/virora-mahjong-coralia.jpg",
+   "why": "You took it out (round 2).",
+   "retired": false,
+   "holiday": false,
+   "fym": "www.viroramahjong.com/coralia",
+   "removed_by_her": 2
   }
  ]
 }

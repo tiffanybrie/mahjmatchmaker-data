@@ -13,8 +13,12 @@ import json, os
 _OV = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'config', 'card-short-names.json')
 OV = json.load(open(_OV)) if os.path.exists(_OV) else {}
 def _clean(s): return re.sub(r'\s{2,}', ' ', s).strip(' -,:')
+import sys as _sys
+_sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'checks'))
+from material_words import scrub as _scrub_material  # Tiffany Dec 10 2026: never "neoprene"/"leatherette" in a title, at ANY length
 def short_mat(nm, mx=MAX):
-    if nm in OV: return OV[nm]
+    nm = _scrub_material(OV.get(nm, nm))
+    if nm in OV: return _scrub_material(OV[nm])
     s = nm.strip()
     if len(s) <= mx: return s
     for f in FLUFF: s = _clean(re.sub(f, '', s, flags=re.I))
