@@ -9,51 +9,21 @@
  },
  "mats": [
   {
-   "group": "pair",
-   "name": "Starling",
-   "brand": "Oh My Mahjong",
-   "fym": null,
-   "partner": true,
-   "store_url": "https://ohmymahjong.com/products/starling-mat-in-tube",
-   "img": "assets/albums/oasis/adds/oh-my-mahjong-starling-2400.jpg",
-   "box": [
-    12,
-    249,
-    4371,
-    4371
-   ],
-   "why": "Oh My Mahjong's own mat for Oasis, dropping with it Mon Nov 30.",
+   "group": "picks",
+   "name": "Texas Mon Amour Green",
+   "brand": "Fait à Main",
+   "fym": "faitamainstudio.com/texas-mon-amour-mat-green",
+   "why": "jade green with pink paisley",
    "retired": false,
    "holiday": false,
-   "lowres": false
-  },
-  {
-   "group": "omm",
-   "name": "Jade",
-   "brand": "Oh My Mahjong",
-   "fym": "www.ohmymahjong.com/jade-mat-in-tube",
-   "why": "deep teal and jade green garden: the stripe layer and the jade faces",
-   "retired": false,
-   "holiday": false,
-   "img": "assets/albums/oasis/mats/oh-my-mahjong-jade.jpg",
+   "img": "assets/albums/oasis/mats/fait-main-texas-mon-amour-green.jpg",
    "box": [
-    157,
-    391,
-    1865,
-    2099
+    37,
+    37,
+    1042,
+    1042
    ],
-   "lowres": false
-  },
-  {
-   "group": "omm",
-   "name": "Enchanted",
-   "brand": "Oh My Mahjong",
-   "fym": "alb:amara:Enchanted",
-   "why": "jade green and teal around orchid pink: the whole set in one mat",
-   "retired": true,
-   "holiday": false,
-   "img": "assets/mats/omm-retired/enchanted.jpg",
-   "lowres": false
+   "lowres": true
   },
   {
    "group": "omm",
@@ -64,6 +34,53 @@
    "retired": true,
    "holiday": false,
    "img": "assets/mats/omm-retired/serengeti.jpg",
+   "lowres": false
+  },
+  {
+   "group": "pair",
+   "name": "Starling",
+   "brand": "Oh My Mahjong",
+   "fym": null,
+   "partner": true,
+   "store_url": "https://ohmymahjong.com/products/starling-mat-in-tube",
+   "img": "assets/albums/oasis/adds/oh-my-mahjong-starling-2400.jpg",
+   "box": [
+    84,
+    1312,
+    2992,
+    4300
+   ],
+   "why": "Oh My Mahjong's own mat for Oasis, dropping with it Mon Nov 30.",
+   "retired": false,
+   "holiday": false,
+   "lowres": false
+  },
+  {
+   "group": "picks",
+   "name": "Playing For Keeps",
+   "brand": "Mahj Mood",
+   "fym": "mahjmood.com/playing-for-keeps-mat",
+   "why": "pink and sage ogee",
+   "retired": false,
+   "holiday": false,
+   "img": "assets/albums/oasis/mats/mahj-mood-playing-for-keeps.jpg",
+   "lowres": true
+  },
+  {
+   "group": "omm",
+   "name": "Elysium",
+   "brand": "Oh My Mahjong",
+   "fym": "www.ohmymahjong.com/elysium-mat-in-tube",
+   "why": "green lattice, deep teal and pink blossoms",
+   "retired": false,
+   "holiday": false,
+   "img": "assets/albums/oasis/mats/oh-my-mahjong-elysium.jpg",
+   "box": [
+    121,
+    373,
+    1862,
+    2116
+   ],
    "lowres": false
   },
   {
@@ -85,6 +102,40 @@
   },
   {
    "group": "omm",
+   "name": "Jade",
+   "brand": "Oh My Mahjong",
+   "fym": "www.ohmymahjong.com/jade-mat-in-tube",
+   "why": "deep teal and jade green garden: the stripe layer and the jade faces",
+   "retired": false,
+   "holiday": false,
+   "img": "assets/albums/oasis/mats/oh-my-mahjong-jade.jpg",
+   "box": [
+    157,
+    391,
+    1865,
+    2099
+   ],
+   "lowres": false
+  },
+  {
+   "group": "picks",
+   "name": "Border – Dark Green",
+   "brand": "Peace Love Mahjong",
+   "fym": "peacelovemahjong.com/mahjong-mats-solid-borders?v=52799171395876",
+   "why": "tonal deep green: rests the eye with pink racks",
+   "retired": false,
+   "holiday": false,
+   "img": "assets/albums/oasis/mats/peace-love-mahjong-border-dark-green.jpg",
+   "box": [
+    174,
+    191,
+    1337,
+    1382
+   ],
+   "lowres": false
+  },
+  {
+   "group": "omm",
    "name": "Birdie Green",
    "brand": "Oh My Mahjong",
    "fym": "alb:coquette:Birdie Green",
@@ -95,20 +146,25 @@
    "lowres": false
   },
   {
-   "group": "omm",
-   "name": "Larkspur",
-   "brand": "Oh My Mahjong",
-   "fym": "www.ohmymahjong.com/larkspur-mat-in-tube",
-   "why": "green border around a pink-coral centre",
+   "group": "picks",
+   "name": "Green Bamboo Blossoms",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/green-bamboo-blossoms-mahjong-mat",
+   "why": "sage green with pink blossoms and bamboo: the backs and the orchids",
    "retired": false,
    "holiday": false,
-   "img": "assets/albums/oasis/mats/oh-my-mahjong-larkspur.jpg",
-   "box": [
-    145,
-    384,
-    1849,
-    2096
-   ],
+   "img": "assets/albums/oasis/mats/lets-be-besties-green-bamboo-blossoms.jpg",
+   "lowres": false
+  },
+  {
+   "group": "picks",
+   "name": "Evergreen Medallion",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/evergreen-medallion-ohbon-studios-artist-mahjong-mat",
+   "why": "sage medallions with pink ribbons",
+   "retired": false,
+   "holiday": false,
+   "img": "assets/albums/oasis/mats/lets-be-besties-evergreen-medallion.jpg",
    "lowres": false
   },
   {
@@ -125,118 +181,6 @@
     380,
     1874,
     2104
-   ],
-   "lowres": false
-  },
-  {
-   "group": "omm",
-   "name": "Elysium",
-   "brand": "Oh My Mahjong",
-   "fym": "www.ohmymahjong.com/elysium-mat-in-tube",
-   "why": "green lattice, deep teal and pink blossoms",
-   "retired": false,
-   "holiday": false,
-   "img": "assets/albums/oasis/mats/oh-my-mahjong-elysium.jpg",
-   "box": [
-    121,
-    373,
-    1862,
-    2116
-   ],
-   "lowres": false
-  },
-  {
-   "group": "picks",
-   "name": "Green Bamboo Blossoms",
-   "brand": "Let's Be Besties",
-   "fym": "letsbebesties.com/green-bamboo-blossoms-mahjong-mat",
-   "why": "sage green with pink blossoms and bamboo: the backs and the orchids",
-   "retired": false,
-   "holiday": false,
-   "img": "assets/albums/oasis/mats/lets-be-besties-green-bamboo-blossoms.jpg",
-   "lowres": false
-  },
-  {
-   "group": "picks",
-   "name": "Playing For Keeps",
-   "brand": "Mahj Mood",
-   "fym": "mahjmood.com/playing-for-keeps-mat",
-   "why": "pink and sage ogee",
-   "retired": false,
-   "holiday": false,
-   "img": "assets/albums/oasis/mats/mahj-mood-playing-for-keeps.jpg",
-   "lowres": true
-  },
-  {
-   "group": "picks",
-   "name": "Mulberry and Sage",
-   "brand": "Wren Mats",
-   "fym": "www.wrenmats.com/3amygp8zy5kl2w9em6hb14uo0mkes6",
-   "why": "sage centre with a berry stripe border",
-   "retired": false,
-   "holiday": false,
-   "img": "assets/albums/leftout/sadie-jane/wren-mats-mulberry-and-sage.jpg",
-   "lowres": true
-  },
-  {
-   "group": "picks",
-   "name": "Texas Mon Amour Green",
-   "brand": "Fait à Main",
-   "fym": "faitamainstudio.com/texas-mon-amour-mat-green",
-   "why": "jade green with pink paisley",
-   "retired": false,
-   "holiday": false,
-   "img": "assets/albums/oasis/mats/fait-main-texas-mon-amour-green.jpg",
-   "box": [
-    37,
-    37,
-    1042,
-    1042
-   ],
-   "lowres": true
-  },
-  {
-   "group": "picks",
-   "name": "Hot Tips – Vintage Blooms",
-   "brand": "Peace Love Mahjong",
-   "fym": "peacelovemahjong.com/mahjong-mats-hot-tips?v=52799151112484",
-   "why": "deep teal with coral-pink blooms",
-   "retired": false,
-   "holiday": false,
-   "img": "assets/albums/oasis/mats/peace-love-mahjong-hot-tips-vintage-blooms.jpg",
-   "box": [
-    180,
-    175,
-    1298,
-    1304
-   ],
-   "lowres": false
-  },
-  {
-   "group": "picks",
-   "name": "Midnight Peacock",
-   "brand": "Anders Ruff",
-   "fym": "shop.andersruff.com/midnight-peacock-mahjong-mat",
-   "why": "deep teal and sage with gold palms",
-   "retired": false,
-   "holiday": false,
-   "img": "assets/albums/oasis/mats/anders-ruff-midnight-peacock.jpg",
-   "lowres": true
-  },
-  {
-   "group": "picks",
-   "name": "Plaid Neoprene – Green with Pink",
-   "brand": "Bam Bird Boutique",
-   "fym": "www.bambirdboutique.com/plaid-neoprene-mahjong-mat?v=67963852194101",
-   "why": "green plaid with a pink line",
-   "retired": false,
-   "holiday": false,
-   "img": "assets/albums/oasis/mats/bam-bird-boutique-plaid-neoprene-green-with-pink.jpg",
-   "box": [
-    107,
-    630,
-    1905,
-    2419
    ],
    "lowres": false
   },
@@ -258,60 +202,278 @@
    "lowres": true
   },
   {
-   "group": "picks",
-   "name": "Evergreen Medallion",
-   "brand": "Let's Be Besties",
-   "fym": "letsbebesties.com/evergreen-medallion-ohbon-studios-artist-mahjong-mat",
-   "why": "sage medallions with pink ribbons",
+   "group": "yours",
+   "name": "Lotus Cove",
+   "brand": "Oh My Mahjong",
+   "img": "assets/albums/oasis/mats/oh-my-mahjong-lotus-cove.jpg",
+   "why": "Your pick from Left out (round 1). Claude had said: Photo: OMM's listing photo is the styled shot with racks, tiles and cards on the mat; no clean shot for a card. Colours fit (Put it in if you want it).",
    "retired": false,
+   "fym": "www.ohmymahjong.com/lotus-cove-mat-in-tube",
+   "lowres": false,
    "holiday": false,
-   "img": "assets/albums/oasis/mats/lets-be-besties-evergreen-medallion.jpg",
-   "lowres": false
-  },
-  {
-   "group": "picks",
-   "name": "Sunday Premium",
-   "brand": "Sunday Mahjong",
-   "fym": "sundaymahjong.com/sunday-premium-mahjong-mat",
-   "why": "deep teal with a crane",
-   "retired": false,
-   "holiday": false,
-   "img": "assets/albums/oasis/mats/sunday-mahjong-sunday-premium.jpg",
+   "her_pick": true,
    "box": [
-    52,
-    53,
-    1143,
-    1145
-   ],
-   "lowres": false
+    149,
+    843,
+    1364,
+    2091
+   ]
   },
   {
-   "group": "picks",
-   "name": "Green Gingham Premium",
-   "brand": "Sunday Mahjong",
-   "fym": "sundaymahjong.com/green-gingham-premium-mahjong-mat",
-   "why": "jade gingham",
+   "group": "yours",
+   "name": "Liliora",
+   "brand": "Virora Mahjong",
+   "img": "assets/albums/oasis/mats/virora-mahjong-liliora.jpg",
+   "why": "Your pick from Left out (round 1). Claude had said: Photo: the listing photo has a curled-up corner; a card needs a flat shot (corner repair owed if you want it in). Colours fit (Put it in if you want it).",
    "retired": false,
+   "fym": "www.viroramahjong.com/liliora",
+   "lowres": false,
    "holiday": false,
-   "img": "assets/albums/oasis/mats/sunday-mahjong-green-gingham-premium.jpg",
-   "lowres": true
+   "her_pick": true,
+   "box": [
+    40,
+    409,
+    1129,
+    1528
+   ]
   },
   {
-   "group": "picks",
-   "name": "Border – Dark Green",
+   "group": "yours",
+   "name": "Jungle Hot Pink",
+   "brand": "Bespoke Mahjong",
+   "img": "assets/albums/leftout/oasis/bespoke-mahjong-jungle-hot-pink.jpg",
+   "why": "Your pick from Left out (round 1). Claude had said: Green only, a flat olive or a holiday green: no pink or teal to pick up the stripes and faces",
+   "retired": false,
+   "fym": "alb2:bespoke-mahjong-jungle-hot-pink",
+   "lowres": false,
+   "holiday": false,
+   "her_pick": true
+  },
+  {
+   "group": "yours",
+   "name": "The Paradise - Passion Pink",
+   "brand": "Bird & Bamboo",
+   "img": "assets/albums/leftout/oasis/bird-bamboo-the-paradise-passion-pink.jpg",
+   "why": "Your pick from Left out (round 1). Claude had said: All pink, magenta or plum with no green: matches the stripe but loses the jade backs",
+   "retired": false,
+   "fym": "birdandbamboo.com/the-paradise-mahjong-mat-passion-pink",
+   "lowres": false,
+   "holiday": false,
+   "her_pick": true,
+   "short": "Paradise Passion Pink"
+  },
+  {
+   "group": "yours",
+   "name": "Vintage Plum",
+   "brand": "Bam Bird Boutique",
+   "img": "assets/albums/leftout/oasis/bam-bird-boutique-vintage-plum.jpg",
+   "why": "Your pick from Left out (round 1). Claude had said: All pink, magenta or plum with no green: matches the stripe but loses the jade backs",
+   "retired": false,
+   "fym": "www.bambirdboutique.com/vintage-plum-neoprene-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "her_pick": true
+  },
+  {
+   "group": "yours",
+   "name": "Border – Dark Pink",
    "brand": "Peace Love Mahjong",
-   "fym": "peacelovemahjong.com/mahjong-mats-solid-borders?v=52799171395876",
-   "why": "tonal deep green: rests the eye with pink racks",
+   "img": "assets/albums/leftout/oasis/peace-love-mahjong-border-dark-pink.jpg",
+   "why": "Your pick from Left out (round 1). Claude had said: All pink, magenta or plum with no green: matches the stripe but loses the jade backs",
    "retired": false,
+   "fym": "peacelovemahjong.com/mahjong-mats-solid-borders?v=52799717769508",
+   "lowres": false,
    "holiday": false,
-   "img": "assets/albums/oasis/mats/peace-love-mahjong-border-dark-green.jpg",
+   "her_pick": true,
    "box": [
-    174,
-    191,
-    1337,
-    1382
+    12,
+    12,
+    1042,
+    1062
+   ]
+  },
+  {
+   "group": "yours",
+   "name": "Pink, Blue + Green",
+   "brand": "Amahj",
+   "img": "assets/albums/leftout/oasis/amahj-pink-blue-green.jpg",
+   "why": "Your pick from Left out (round 1). Claude had said: Green only, a flat olive or a holiday green: no pink or teal to pick up the stripes and faces",
+   "retired": false,
+   "fym": "amahjline.com/pink-green-amahj-game-mat",
+   "lowres": false,
+   "holiday": false,
+   "her_pick": true,
+   "short": "Pink Blue Green"
+  },
+  {
+   "group": "yours",
+   "name": "Petal Party",
+   "brand": "Soirée All Day",
+   "img": "assets/albums/leftout/oasis/soir-e-all-day-petal-party.jpg",
+   "why": "Your pick from Left out (round 1). Claude had said: All pink, magenta or plum with no green: matches the stripe but loses the jade backs",
+   "retired": false,
+   "fym": "soireeallday.co/petal-party-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "her_pick": true
+  },
+  {
+   "group": "yours",
+   "name": "Chinoiserie Scalloped",
+   "brand": "Betty June & Jeannette",
+   "img": "assets/albums/oasis/adds/betty-june-and-jeannette-chinoiserie-scalloped.jpg",
+   "why": "Your add from the catalog search (round 1).",
+   "retired": false,
+   "fym": "www.etsy.com/listing/4450567960/chinoiserie-scalloped",
+   "lowres": true,
+   "holiday": false,
+   "her_pick": true
+  },
+  {
+   "group": "yours",
+   "name": "The Dahlia",
+   "brand": "Bird & Bamboo",
+   "img": "assets/albums/oasis/adds/bird-and-bamboo-the-dahlia.jpg",
+   "why": "Your add from the catalog search (round 1).",
+   "retired": false,
+   "fym": "birdandbamboo.com/the-dahlia-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "her_pick": true
+  },
+  {
+   "group": "yours",
+   "name": "Emerald Mirage Neoprene",
+   "brand": "Britt Mills",
+   "img": "assets/colorcards/juniper/mats/emerald-mirage-britt-mills.jpg",
+   "why": "Your add from the catalog search (round 1).",
+   "retired": false,
+   "fym": "brittmillsdesign.com/emerald-mirage-neoprene-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "her_pick": true
+  },
+  {
+   "group": "yours",
+   "name": "Lemon Lime Floral",
+   "brand": "Etsy",
+   "img": "assets/albums/oasis/adds/etsy-lemon-lime-floral.jpg",
+   "why": "Your add from the catalog search (round 1).",
+   "retired": false,
+   "fym": "www.etsy.com/listing/4466728401/mahjong-mat-lemon-lime-floral-custom",
+   "lowres": true,
+   "holiday": false,
+   "her_pick": true
+  },
+  {
+   "group": "yours",
+   "name": "Bougie Dragons",
+   "brand": "Let's Be Besties",
+   "img": "assets/albums/catalog-new/lets-be-besties--bougie-dragons-lillian-claire-designs-artist-mahjong-mat.jpg",
+   "why": "Your add from the catalog search (round 1).",
+   "retired": false,
+   "fym": "letsbebesties.com/bougie-dragons-lillian-claire-designs-artist-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "her_pick": true
+  },
+  {
+   "group": "yours",
+   "name": "Chinoiserie Bird & Floral",
+   "brand": "Mahj & Moon",
+   "img": "assets/albums/oasis/adds/mahj-and-moon-chinoiserie-bird-and-floral-914.png",
+   "why": "Your add from the catalog search (round 1).",
+   "retired": false,
+   "fym": "mahjandmoon.com/chinoiserie-bird-floral-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "her_pick": true,
+   "box": [
+    90,
+    90,
+    880,
+    860
+   ]
+  },
+  {
+   "group": "yours",
+   "name": "Pastel Garden Landscape",
+   "brand": "Mahj & Moon",
+   "img": "assets/albums/oasis/adds/mahj-and-moon-pastel-garden-landscape-875.png",
+   "why": "Your add from the catalog search (round 1).",
+   "retired": false,
+   "fym": "mahjandmoon.com/pastel-garden-landscape-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "her_pick": true,
+   "box": [
+    60,
+    60,
+    840,
+    840
+   ]
+  },
+  {
+   "group": "yours",
+   "name": "Whimsical Chinoiserie Meeting in the Pavilion",
+   "brand": "Sophie Clima",
+   "img": "assets/albums/oasis/adds/sophie-clima-whimsical-chinoiserie-meeting-in-the-pavilion.jpg",
+   "why": "Your add from the catalog search (round 1).",
+   "retired": false,
+   "fym": "www.etsy.com/listing/4504460459/preppy-mahjong-mat-whimsical-chinoiserie",
+   "lowres": true,
+   "holiday": false,
+   "her_pick": true,
+   "box": [
+    32,
+    28,
+    616,
+    611
+   ]
+  },
+  {
+   "group": "yours",
+   "name": "Year of the Dragon Mat - Amped-Up Pink",
+   "brand": "Bespoke Mahjong",
+   "img": "assets/albums/oasis/adds/bespoke-mahjong-year-of-the-dragon-mat-amped-up-pink.jpg",
+   "why": "Your add from the catalog search (round 1).",
+   "retired": false,
+   "fym": "www.bespokemahjong.com/year-of-the-dragon-amped-up-pink-1",
+   "lowres": false,
+   "holiday": false,
+   "her_pick": true,
+   "short": "Amped-Up Pink Dragon"
+  },
+  {
+   "group": "yours",
+   "name": "Year of the Dragon - Periwinkle",
+   "brand": "Bespoke Mahjong",
+   "img": "assets/albums/oasis/adds/bespoke-mahjong-year-of-the-dragon-periwinkle.jpg",
+   "why": "Your add from the catalog search (round 1).",
+   "retired": false,
+   "fym": "www.bespokemahjong.com/year-of-the-dragon-periwinkle",
+   "lowres": false,
+   "holiday": false,
+   "her_pick": true,
+   "short": "Periwinkle Dragon"
+  },
+  {
+   "group": "yours",
+   "name": "Flor de Oro",
+   "brand": "Oh My Mahjong",
+   "img": "assets/albums/year-of-the-goat/mats/oh-my-mahjong-flor-de-oro.jpg",
+   "box": [
+    165,
+    585,
+    1445,
+    1900
    ],
-   "lowres": false
+   "why": "Your add (round 1 note: \"OMM Flor de Oro\"). Teal-blue and orchid pink on a cream ground.",
+   "retired": false,
+   "fym": "www.ohmymahjong.com/flor-de-oro-mat-in-tube",
+   "lowres": false,
+   "holiday": false,
+   "her_pick": true
   }
  ]
 }

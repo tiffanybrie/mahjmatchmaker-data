@@ -11,6 +11,56 @@
  "cards": [
   {
    "order": 1,
+   "group": "picks",
+   "mat": "Texas Mon Amour Green",
+   "brand": "Fait à Main",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": false,
+   "file": "oasis-mahjong-tiles-fait-main-texas-mon-amour-green-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/oasis/mats/fait-main-texas-mon-amour-green.jpg",
+   "racks": [
+    "Oh My Mahjong Hot Pink",
+    "Bam Bird Boutique Lagoon Wood"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Teal",
+    "Bird & Bamboo Jade"
+   ],
+   "why": "jade green with pink paisley",
+   "fym": "faitamainstudio.com/texas-mon-amour-mat-green",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 2,
+   "group": "omm",
+   "mat": "Serengeti",
+   "brand": "Oh My Mahjong",
+   "retired_mat": true,
+   "holiday": false,
+   "partner": false,
+   "file": "oasis-mahjong-tiles-oh-my-mahjong-serengeti-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/mats/omm-retired/serengeti.jpg",
+   "racks": [
+    "Oh My Mahjong Hot Pink",
+    "Bam Bird Boutique Lagoon Wood"
+   ],
+   "mat_racks": [
+    "Bam Bird Boutique Teal Wood",
+    "Peace Love Mahjong Pink"
+   ],
+   "why": "teal centre with pink blooms in a pink frame",
+   "fym": "alb:amara:Serengeti",
+   "lowres": false,
+   "caption_note": "Retired",
+   "rack_notes": []
+  },
+  {
+   "order": 3,
    "group": "pair",
    "mat": "Starling",
    "brand": "Oh My Mahjong",
@@ -21,12 +71,12 @@
    "code": "10% OFF  USE CODE : MAHJMATCH",
    "src": "assets/albums/oasis/adds/oh-my-mahjong-starling-2400.jpg",
    "racks": [
-    "Oh My Mahjong Pink Quartz",
-    "Virora Spring Jade"
+    "Oh My Mahjong Hot Pink",
+    "Bam Bird Boutique Lagoon Wood"
    ],
    "mat_racks": [
-    "My Fair Mahjong Macaron Green",
-    "My Fair Mahjong Macaron Blue"
+    "Bird & Bamboo Kelly Green",
+    "Mahjong Register Cane Cabana"
    ],
    "why": "Oh My Mahjong's own mat for Oasis, dropping with it Mon Nov 30.",
    "fym": null,
@@ -35,7 +85,82 @@
    "rack_notes": []
   },
   {
-   "order": 2,
+   "order": 4,
+   "group": "picks",
+   "mat": "Playing For Keeps",
+   "brand": "Mahj Mood",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "oasis-mahjong-tiles-mahj-mood-playing-for-keeps-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/oasis/mats/mahj-mood-playing-for-keeps.jpg",
+   "racks": [
+    "Oh My Mahjong Hot Pink",
+    "Bam Bird Boutique Lagoon Wood"
+   ],
+   "mat_racks": [
+    "Peace Love Mahjong Pink",
+    "Anders Ruff MAHJenta Pink Scalloped"
+   ],
+   "why": "pink and sage ogee",
+   "fym": "mahjmood.com/playing-for-keeps-mat",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 5,
+   "group": "omm",
+   "mat": "Elysium",
+   "brand": "Oh My Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "oasis-mahjong-tiles-oh-my-mahjong-elysium-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/oasis/mats/oh-my-mahjong-elysium.jpg",
+   "racks": [
+    "Oh My Mahjong Hot Pink",
+    "Bam Bird Boutique Lagoon Wood"
+   ],
+   "mat_racks": [
+    "Mahjong Register Admiral Navy",
+    "Bird & Bamboo French Blue"
+   ],
+   "why": "green lattice, deep teal and pink blossoms",
+   "fym": "www.ohmymahjong.com/elysium-mat-in-tube",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 6,
+   "group": "omm",
+   "mat": "Lorelei",
+   "brand": "Oh My Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "oasis-mahjong-tiles-oh-my-mahjong-lorelei-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/oasis/mats/oh-my-mahjong-lorelei.jpg",
+   "racks": [
+    "Oh My Mahjong Hot Pink",
+    "Bam Bird Boutique Lagoon Wood"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Macaron Blue",
+    "Peace Love Mahjong Light Pink"
+   ],
+   "why": "aqua frame around pink pagodas",
+   "fym": "www.ohmymahjong.com/lorelei-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 7,
    "group": "omm",
    "mat": "Jade",
    "brand": "Oh My Mahjong",
@@ -46,8 +171,8 @@
    "code": "10% OFF  USE CODE : MAHJMATCH",
    "src": "assets/albums/oasis/mats/oh-my-mahjong-jade.jpg",
    "racks": [
-    "Oh My Mahjong Pink Quartz",
-    "Virora Spring Jade"
+    "Oh My Mahjong Hot Pink",
+    "Bam Bird Boutique Lagoon Wood"
    ],
    "mat_racks": [
     "My Fair Mahjong Macaron Pink",
@@ -60,82 +185,32 @@
    "rack_notes": []
   },
   {
-   "order": 3,
-   "group": "omm",
-   "mat": "Enchanted",
-   "brand": "Oh My Mahjong",
-   "retired_mat": true,
-   "holiday": false,
-   "partner": false,
-   "file": "oasis-mahjong-tiles-oh-my-mahjong-enchanted-mat.jpg",
-   "code": "SAVE WITH CODE : MAHJMATCH",
-   "src": "assets/mats/omm-retired/enchanted.jpg",
-   "racks": [
-    "Oh My Mahjong Pink Quartz",
-    "Virora Spring Jade"
-   ],
-   "mat_racks": [
-    "Bird & Bamboo Hot Pink",
-    "Bird & Bamboo Kelly Green"
-   ],
-   "why": "jade green and teal around orchid pink: the whole set in one mat",
-   "fym": "alb:amara:Enchanted",
-   "lowres": false,
-   "caption_note": "Retired",
-   "rack_notes": []
-  },
-  {
-   "order": 4,
-   "group": "omm",
-   "mat": "Serengeti",
-   "brand": "Oh My Mahjong",
-   "retired_mat": true,
-   "holiday": false,
-   "partner": false,
-   "file": "oasis-mahjong-tiles-oh-my-mahjong-serengeti-mat.jpg",
-   "code": "SAVE WITH CODE : MAHJMATCH",
-   "src": "assets/mats/omm-retired/serengeti.jpg",
-   "racks": [
-    "Oh My Mahjong Pink Quartz",
-    "Virora Spring Jade"
-   ],
-   "mat_racks": [
-    "Bird & Bamboo Turks Blue",
-    "Peace Love Mahjong Pink"
-   ],
-   "why": "teal centre with pink blooms in a pink frame",
-   "fym": "alb:amara:Serengeti",
-   "lowres": false,
-   "caption_note": "Retired",
-   "rack_notes": []
-  },
-  {
-   "order": 5,
-   "group": "omm",
-   "mat": "Lorelei",
-   "brand": "Oh My Mahjong",
+   "order": 8,
+   "group": "picks",
+   "mat": "Border – Dark Green",
+   "brand": "Peace Love Mahjong",
    "retired_mat": false,
    "holiday": false,
    "partner": true,
-   "file": "oasis-mahjong-tiles-oh-my-mahjong-lorelei-mat.jpg",
+   "file": "oasis-mahjong-tiles-peace-love-mahjong-border-dark-green-mat.jpg",
    "code": "10% OFF  USE CODE : MAHJMATCH",
-   "src": "assets/albums/oasis/mats/oh-my-mahjong-lorelei.jpg",
+   "src": "assets/albums/oasis/mats/peace-love-mahjong-border-dark-green.jpg",
    "racks": [
-    "Oh My Mahjong Pink Quartz",
-    "Virora Spring Jade"
+    "Oh My Mahjong Hot Pink",
+    "Bam Bird Boutique Lagoon Wood"
    ],
    "mat_racks": [
-    "My Fair Mahjong Macaron Blue",
-    "My Fair Mahjong Macaron Pink"
+    "Bird & Bamboo Evergreen",
+    "Bird & Bamboo Basil"
    ],
-   "why": "aqua frame around pink pagodas",
-   "fym": "www.ohmymahjong.com/lorelei-mat",
+   "why": "tonal deep green: rests the eye with pink racks",
+   "fym": "peacelovemahjong.com/mahjong-mats-solid-borders?v=52799171395876",
    "lowres": false,
    "caption_note": null,
    "rack_notes": []
   },
   {
-   "order": 6,
+   "order": 9,
    "group": "omm",
    "mat": "Birdie Green",
    "brand": "Oh My Mahjong",
@@ -146,8 +221,8 @@
    "code": "SAVE WITH CODE : MAHJMATCH",
    "src": "assets/mats/omm-retired/birdie-green.jpg",
    "racks": [
-    "Oh My Mahjong Pink Quartz",
-    "Virora Spring Jade"
+    "Oh My Mahjong Hot Pink",
+    "Bam Bird Boutique Lagoon Wood"
    ],
    "mat_racks": [
     "Bird & Bamboo Kelly Green",
@@ -157,81 +232,6 @@
    "fym": "alb:coquette:Birdie Green",
    "lowres": false,
    "caption_note": "Retired",
-   "rack_notes": []
-  },
-  {
-   "order": 7,
-   "group": "omm",
-   "mat": "Larkspur",
-   "brand": "Oh My Mahjong",
-   "retired_mat": false,
-   "holiday": false,
-   "partner": true,
-   "file": "oasis-mahjong-tiles-oh-my-mahjong-larkspur-mat.jpg",
-   "code": "10% OFF  USE CODE : MAHJMATCH",
-   "src": "assets/albums/oasis/mats/oh-my-mahjong-larkspur.jpg",
-   "racks": [
-    "Oh My Mahjong Pink Quartz",
-    "Virora Spring Jade"
-   ],
-   "mat_racks": [
-    "Bird & Bamboo Avocado",
-    "Bird & Bamboo Peony"
-   ],
-   "why": "green border around a pink-coral centre",
-   "fym": "www.ohmymahjong.com/larkspur-mat-in-tube",
-   "lowres": false,
-   "caption_note": null,
-   "rack_notes": []
-  },
-  {
-   "order": 8,
-   "group": "omm",
-   "mat": "Heron",
-   "brand": "Oh My Mahjong",
-   "retired_mat": false,
-   "holiday": false,
-   "partner": true,
-   "file": "oasis-mahjong-tiles-oh-my-mahjong-heron-mat.jpg",
-   "code": "10% OFF  USE CODE : MAHJMATCH",
-   "src": "assets/albums/oasis/mats/oh-my-mahjong-heron.jpg",
-   "racks": [
-    "Oh My Mahjong Pink Quartz",
-    "Virora Spring Jade"
-   ],
-   "mat_racks": [
-    "Miss Mahjong Iridescent Opal Scalloped",
-    "Miss Mahjong Cornflower Blue Scalloped"
-   ],
-   "why": "pink cranes: the orchid pink side",
-   "fym": "www.ohmymahjong.com/heron-mat-in-tube",
-   "lowres": false,
-   "caption_note": null,
-   "rack_notes": []
-  },
-  {
-   "order": 9,
-   "group": "omm",
-   "mat": "Elysium",
-   "brand": "Oh My Mahjong",
-   "retired_mat": false,
-   "holiday": false,
-   "partner": true,
-   "file": "oasis-mahjong-tiles-oh-my-mahjong-elysium-mat.jpg",
-   "code": "10% OFF  USE CODE : MAHJMATCH",
-   "src": "assets/albums/oasis/mats/oh-my-mahjong-elysium.jpg",
-   "racks": [
-    "Oh My Mahjong Pink Quartz",
-    "Virora Spring Jade"
-   ],
-   "mat_racks": [
-    "Oh My Mahjong Hot Pink",
-    "Bam Bird Boutique Indigo"
-   ],
-   "why": "green lattice, deep teal and pink blossoms",
-   "fym": "www.ohmymahjong.com/elysium-mat-in-tube",
-   "lowres": false,
-   "caption_note": null,
    "rack_notes": []
   },
   {
@@ -246,12 +246,12 @@
    "code": "10% OFF  USE CODE : MAHJMATCH",
    "src": "assets/albums/oasis/mats/lets-be-besties-green-bamboo-blossoms.jpg",
    "racks": [
-    "Oh My Mahjong Pink Quartz",
-    "Virora Spring Jade"
+    "Oh My Mahjong Hot Pink",
+    "Bam Bird Boutique Lagoon Wood"
    ],
    "mat_racks": [
-    "Bird & Bamboo Moss",
-    "Bam Bird Boutique Olive"
+    "Bird & Bamboo Forest Green",
+    "Bird & Bamboo Light Pink"
    ],
    "why": "sage green with pink blossoms and bamboo: the backs and the orchids",
    "fym": "letsbebesties.com/green-bamboo-blossoms-mahjong-mat",
@@ -262,181 +262,6 @@
   {
    "order": 11,
    "group": "picks",
-   "mat": "Playing For Keeps",
-   "brand": "Mahj Mood",
-   "retired_mat": false,
-   "holiday": false,
-   "partner": true,
-   "file": "oasis-mahjong-tiles-mahj-mood-playing-for-keeps-mat.jpg",
-   "code": "10% OFF  USE CODE : MAHJMATCH",
-   "src": "assets/albums/oasis/mats/mahj-mood-playing-for-keeps.jpg",
-   "racks": [
-    "Oh My Mahjong Pink Quartz",
-    "Virora Spring Jade"
-   ],
-   "mat_racks": [
-    "Peace Love Mahjong Pink",
-    "Bird & Bamboo Mulberry"
-   ],
-   "why": "pink and sage ogee",
-   "fym": "mahjmood.com/playing-for-keeps-mat",
-   "lowres": true,
-   "caption_note": null,
-   "rack_notes": []
-  },
-  {
-   "order": 12,
-   "group": "picks",
-   "mat": "Mulberry and Sage",
-   "brand": "Wren Mats",
-   "retired_mat": false,
-   "holiday": false,
-   "partner": false,
-   "file": "oasis-mahjong-tiles-wren-mats-mulberry-and-sage-mat.jpg",
-   "code": "SAVE WITH CODE : MAHJMATCH",
-   "src": "assets/albums/leftout/sadie-jane/wren-mats-mulberry-and-sage.jpg",
-   "racks": [
-    "Oh My Mahjong Pink Quartz",
-    "Virora Spring Jade"
-   ],
-   "mat_racks": [
-    "Bird & Bamboo Radish",
-    "Bird & Bamboo Moss"
-   ],
-   "why": "sage centre with a berry stripe border",
-   "fym": "www.wrenmats.com/3amygp8zy5kl2w9em6hb14uo0mkes6",
-   "lowres": true,
-   "caption_note": null,
-   "rack_notes": []
-  },
-  {
-   "order": 13,
-   "group": "picks",
-   "mat": "Texas Mon Amour Green",
-   "brand": "Fait à Main",
-   "retired_mat": false,
-   "holiday": false,
-   "partner": false,
-   "file": "oasis-mahjong-tiles-fait-main-texas-mon-amour-green-mat.jpg",
-   "code": "SAVE WITH CODE : MAHJMATCH",
-   "src": "assets/albums/oasis/mats/fait-main-texas-mon-amour-green.jpg",
-   "racks": [
-    "Oh My Mahjong Pink Quartz",
-    "Virora Spring Jade"
-   ],
-   "mat_racks": [
-    "My Fair Mahjong Teal",
-    "Bird & Bamboo Jade"
-   ],
-   "why": "jade green with pink paisley",
-   "fym": "faitamainstudio.com/texas-mon-amour-mat-green",
-   "lowres": true,
-   "caption_note": null,
-   "rack_notes": []
-  },
-  {
-   "order": 14,
-   "group": "picks",
-   "mat": "Hot Tips – Vintage Blooms",
-   "brand": "Peace Love Mahjong",
-   "retired_mat": false,
-   "holiday": false,
-   "partner": true,
-   "file": "oasis-mahjong-tiles-peace-love-mahjong-hot-tips-vintage-blooms-mat.jpg",
-   "code": "10% OFF  USE CODE : MAHJMATCH",
-   "src": "assets/albums/oasis/mats/peace-love-mahjong-hot-tips-vintage-blooms.jpg",
-   "racks": [
-    "Oh My Mahjong Pink Quartz",
-    "Virora Spring Jade"
-   ],
-   "mat_racks": [
-    "Bird & Bamboo Basil",
-    "Bird & Bamboo Flamingo"
-   ],
-   "why": "deep teal with coral-pink blooms",
-   "fym": "peacelovemahjong.com/mahjong-mats-hot-tips?v=52799151112484",
-   "lowres": false,
-   "caption_note": null,
-   "rack_notes": []
-  },
-  {
-   "order": 15,
-   "group": "picks",
-   "mat": "Midnight Peacock",
-   "brand": "Anders Ruff",
-   "retired_mat": false,
-   "holiday": false,
-   "partner": true,
-   "file": "oasis-mahjong-tiles-anders-ruff-midnight-peacock-mat.jpg",
-   "code": "SAVE WITH CODE : MAHJMATCH",
-   "src": "assets/albums/oasis/mats/anders-ruff-midnight-peacock.jpg",
-   "racks": [
-    "Oh My Mahjong Pink Quartz",
-    "Virora Spring Jade"
-   ],
-   "mat_racks": [
-    "Bird & Bamboo Evergreen",
-    "Bird & Bamboo Jade"
-   ],
-   "why": "deep teal and sage with gold palms",
-   "fym": "shop.andersruff.com/midnight-peacock-mahjong-mat",
-   "lowres": true,
-   "caption_note": null,
-   "rack_notes": []
-  },
-  {
-   "order": 16,
-   "group": "picks",
-   "mat": "Plaid Neoprene – Green with Pink",
-   "brand": "Bam Bird Boutique",
-   "retired_mat": false,
-   "holiday": false,
-   "partner": true,
-   "file": "oasis-mahjong-tiles-bam-bird-boutique-plaid-neoprene-green-with-pink-mat.jpg",
-   "code": "10% OFF  USE CODE : MAHJMATCH",
-   "src": "assets/albums/oasis/mats/bam-bird-boutique-plaid-neoprene-green-with-pink.jpg",
-   "racks": [
-    "Oh My Mahjong Pink Quartz",
-    "Virora Spring Jade"
-   ],
-   "mat_racks": [
-    "Bird & Bamboo Forest Green",
-    "Bird & Bamboo Evergreen"
-   ],
-   "why": "green plaid with a pink line",
-   "fym": "www.bambirdboutique.com/plaid-neoprene-mahjong-mat?v=67963852194101",
-   "lowres": false,
-   "caption_note": null,
-   "rack_notes": []
-  },
-  {
-   "order": 17,
-   "group": "picks",
-   "mat": "Garden Party – Mulberry",
-   "brand": "My Fair Mahjong",
-   "retired_mat": false,
-   "holiday": false,
-   "partner": true,
-   "file": "oasis-mahjong-tiles-my-fair-mahjong-garden-party-mulberry-mat.jpg",
-   "code": "10% OFF  USE CODE : MAHJMATCH",
-   "src": "assets/albums/oasis/mats/my-fair-mahjong-garden-party-mulberry.jpg",
-   "racks": [
-    "Oh My Mahjong Pink Quartz",
-    "Virora Spring Jade"
-   ],
-   "mat_racks": [
-    "Bird & Bamboo Eggplant",
-    "Mahjong Register Peacock Teal"
-   ],
-   "why": "orchid-magenta centre in a teal scallop",
-   "fym": "myfairmahjong.com/mat-garden-party-mulberry",
-   "lowres": true,
-   "caption_note": null,
-   "rack_notes": []
-  },
-  {
-   "order": 18,
-   "group": "picks",
    "mat": "Evergreen Medallion",
    "brand": "Let's Be Besties",
    "retired_mat": false,
@@ -446,8 +271,8 @@
    "code": "10% OFF  USE CODE : MAHJMATCH",
    "src": "assets/albums/oasis/mats/lets-be-besties-evergreen-medallion.jpg",
    "racks": [
-    "Oh My Mahjong Pink Quartz",
-    "Virora Spring Jade"
+    "Oh My Mahjong Hot Pink",
+    "Bam Bird Boutique Lagoon Wood"
    ],
    "mat_racks": [
     "Bird & Bamboo Moss",
@@ -460,76 +285,526 @@
    "rack_notes": []
   },
   {
-   "order": 19,
-   "group": "picks",
-   "mat": "Sunday Premium",
-   "brand": "Sunday Mahjong",
+   "order": 12,
+   "group": "omm",
+   "mat": "Heron",
+   "brand": "Oh My Mahjong",
    "retired_mat": false,
    "holiday": false,
-   "partner": false,
-   "file": "oasis-mahjong-tiles-sunday-mahjong-sunday-premium-mat.jpg",
-   "code": "SAVE WITH CODE : MAHJMATCH",
-   "src": "assets/albums/oasis/mats/sunday-mahjong-sunday-premium.jpg",
+   "partner": true,
+   "file": "oasis-mahjong-tiles-oh-my-mahjong-heron-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/oasis/mats/oh-my-mahjong-heron.jpg",
    "racks": [
-    "Oh My Mahjong Pink Quartz",
-    "Virora Spring Jade"
+    "Oh My Mahjong Hot Pink",
+    "Bam Bird Boutique Lagoon Wood"
    ],
    "mat_racks": [
-    "My Fair Mahjong Teal",
-    "My Fair Mahjong Macaron Green"
+    "Miss Mahjong Iridescent Opal Scalloped",
+    "Miss Mahjong Cornflower Blue Scalloped"
    ],
-   "why": "deep teal with a crane",
-   "fym": "sundaymahjong.com/sunday-premium-mahjong-mat",
+   "why": "pink cranes: the orchid pink side",
+   "fym": "www.ohmymahjong.com/heron-mat-in-tube",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 13,
+   "group": "picks",
+   "mat": "Garden Party – Mulberry",
+   "brand": "My Fair Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "oasis-mahjong-tiles-my-fair-mahjong-garden-party-mulberry-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/oasis/mats/my-fair-mahjong-garden-party-mulberry.jpg",
+   "racks": [
+    "Oh My Mahjong Hot Pink",
+    "Bam Bird Boutique Lagoon Wood"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Berry Purple",
+    "Bam Bird Boutique Walnut"
+   ],
+   "why": "orchid-magenta centre in a teal scallop",
+   "fym": "myfairmahjong.com/mat-garden-party-mulberry",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 14,
+   "group": "yours",
+   "mat": "Lotus Cove",
+   "brand": "Oh My Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "oasis-mahjong-tiles-oh-my-mahjong-lotus-cove-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/oasis/mats/oh-my-mahjong-lotus-cove.jpg",
+   "racks": [
+    "Oh My Mahjong Hot Pink",
+    "Bam Bird Boutique Lagoon Wood"
+   ],
+   "mat_racks": [
+    "Oh My Mahjong White Acrylic",
+    "Bird & Bamboo Peony"
+   ],
+   "why": "Your pick from Left out (round 1). Claude had said: Photo: OMM's listing photo is the styled shot with racks, tiles and cards on the mat; no clean shot for a card. Colours fit (Put it in if you want it).",
+   "fym": "www.ohmymahjong.com/lotus-cove-mat-in-tube",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 15,
+   "group": "yours",
+   "mat": "Liliora",
+   "brand": "Virora Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "oasis-mahjong-tiles-virora-mahjong-liliora-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/oasis/mats/virora-mahjong-liliora.jpg",
+   "racks": [
+    "Oh My Mahjong Hot Pink",
+    "Bam Bird Boutique Lagoon Wood"
+   ],
+   "mat_racks": [
+    "Peace Love Mahjong Light Pink",
+    "Anders Ruff MAHJenta Pink Scalloped"
+   ],
+   "why": "Your pick from Left out (round 1). Claude had said: Photo: the listing photo has a curled-up corner; a card needs a flat shot (corner repair owed if you want it in). Colours fit (Put it in if you want it).",
+   "fym": "www.viroramahjong.com/liliora",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 16,
+   "group": "yours",
+   "mat": "Jungle Hot Pink",
+   "brand": "Bespoke Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "oasis-mahjong-tiles-bespoke-mahjong-jungle-hot-pink-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/leftout/oasis/bespoke-mahjong-jungle-hot-pink.jpg",
+   "racks": [
+    "Oh My Mahjong Hot Pink",
+    "Bam Bird Boutique Lagoon Wood"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Mulberry",
+    "Bird & Bamboo Magenta"
+   ],
+   "why": "Your pick from Left out (round 1). Claude had said: Green only, a flat olive or a holiday green: no pink or teal to pick up the stripes and faces",
+   "fym": "alb2:bespoke-mahjong-jungle-hot-pink",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 17,
+   "group": "yours",
+   "mat": "The Paradise - Passion Pink",
+   "brand": "Bird & Bamboo",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "oasis-mahjong-tiles-bird-and-bamboo-the-paradise-passion-pink-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/leftout/oasis/bird-bamboo-the-paradise-passion-pink.jpg",
+   "racks": [
+    "Oh My Mahjong Hot Pink",
+    "Bam Bird Boutique Lagoon Wood"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Magenta",
+    "Bird & Bamboo Hot Pink"
+   ],
+   "why": "Your pick from Left out (round 1). Claude had said: All pink, magenta or plum with no green: matches the stripe but loses the jade backs",
+   "fym": "birdandbamboo.com/the-paradise-mahjong-mat-passion-pink",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 18,
+   "group": "yours",
+   "mat": "Vintage Plum",
+   "brand": "Bam Bird Boutique",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "oasis-mahjong-tiles-bam-bird-boutique-vintage-plum-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/leftout/oasis/bam-bird-boutique-vintage-plum.jpg",
+   "racks": [
+    "Oh My Mahjong Hot Pink",
+    "Bam Bird Boutique Lagoon Wood"
+   ],
+   "mat_racks": [
+    "Peace Love Mahjong Light Pink",
+    "My Fair Mahjong Macaron Pink"
+   ],
+   "why": "Your pick from Left out (round 1). Claude had said: All pink, magenta or plum with no green: matches the stripe but loses the jade backs",
+   "fym": "www.bambirdboutique.com/vintage-plum-neoprene-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 19,
+   "group": "yours",
+   "mat": "Border – Dark Pink",
+   "brand": "Peace Love Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "oasis-mahjong-tiles-peace-love-mahjong-border-dark-pink-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/leftout/oasis/peace-love-mahjong-border-dark-pink.jpg",
+   "racks": [
+    "Oh My Mahjong Hot Pink",
+    "Bam Bird Boutique Lagoon Wood"
+   ],
+   "mat_racks": [
+    "Peace Love Mahjong Pink",
+    "Bird & Bamboo Peony"
+   ],
+   "why": "Your pick from Left out (round 1). Claude had said: All pink, magenta or plum with no green: matches the stripe but loses the jade backs",
+   "fym": "peacelovemahjong.com/mahjong-mats-solid-borders?v=52799717769508",
    "lowres": false,
    "caption_note": null,
    "rack_notes": []
   },
   {
    "order": 20,
-   "group": "picks",
-   "mat": "Green Gingham Premium",
-   "brand": "Sunday Mahjong",
+   "group": "yours",
+   "mat": "Pink, Blue + Green",
+   "brand": "Amahj",
    "retired_mat": false,
    "holiday": false,
-   "partner": false,
-   "file": "oasis-mahjong-tiles-sunday-mahjong-green-gingham-premium-mat.jpg",
-   "code": "SAVE WITH CODE : MAHJMATCH",
-   "src": "assets/albums/oasis/mats/sunday-mahjong-green-gingham-premium.jpg",
+   "partner": true,
+   "file": "oasis-mahjong-tiles-amahj-pink-blue-green-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/leftout/oasis/amahj-pink-blue-green.jpg",
    "racks": [
-    "Oh My Mahjong Pink Quartz",
-    "Virora Spring Jade"
+    "Oh My Mahjong Hot Pink",
+    "Bam Bird Boutique Lagoon Wood"
    ],
    "mat_racks": [
-    "Bird & Bamboo Seafoam",
-    "My Fair Mahjong Teal"
+    "Peace Love Mahjong Pink",
+    "Bird & Bamboo Kelly Green"
    ],
-   "why": "jade gingham",
-   "fym": "sundaymahjong.com/green-gingham-premium-mahjong-mat",
-   "lowres": true,
+   "why": "Your pick from Left out (round 1). Claude had said: Green only, a flat olive or a holiday green: no pink or teal to pick up the stripes and faces",
+   "fym": "amahjline.com/pink-green-amahj-game-mat",
+   "lowres": false,
    "caption_note": null,
    "rack_notes": []
   },
   {
    "order": 21,
-   "group": "picks",
-   "mat": "Border – Dark Green",
-   "brand": "Peace Love Mahjong",
+   "group": "yours",
+   "mat": "Petal Party",
+   "brand": "Soirée All Day",
    "retired_mat": false,
    "holiday": false,
    "partner": true,
-   "file": "oasis-mahjong-tiles-peace-love-mahjong-border-dark-green-mat.jpg",
+   "file": "oasis-mahjong-tiles-soir-e-all-day-petal-party-mat.jpg",
    "code": "10% OFF  USE CODE : MAHJMATCH",
-   "src": "assets/albums/oasis/mats/peace-love-mahjong-border-dark-green.jpg",
+   "src": "assets/albums/leftout/oasis/soir-e-all-day-petal-party.jpg",
    "racks": [
-    "Oh My Mahjong Pink Quartz",
-    "Virora Spring Jade"
+    "Oh My Mahjong Hot Pink",
+    "Bam Bird Boutique Lagoon Wood"
    ],
    "mat_racks": [
-    "Bird & Bamboo Evergreen",
-    "Bird & Bamboo Basil"
+    "My Fair Mahjong Magenta",
+    "My Fair Mahjong Macaron Pink"
    ],
-   "why": "tonal deep green: rests the eye with pink racks",
-   "fym": "peacelovemahjong.com/mahjong-mats-solid-borders?v=52799171395876",
+   "why": "Your pick from Left out (round 1). Claude had said: All pink, magenta or plum with no green: matches the stripe but loses the jade backs",
+   "fym": "soireeallday.co/petal-party-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 22,
+   "group": "yours",
+   "mat": "Chinoiserie Scalloped",
+   "brand": "Betty June & Jeannette",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": false,
+   "file": "oasis-mahjong-tiles-betty-june-and-jeannette-chinoiserie-scalloped-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/oasis/adds/betty-june-and-jeannette-chinoiserie-scalloped.jpg",
+   "racks": [
+    "Oh My Mahjong Hot Pink",
+    "Bam Bird Boutique Lagoon Wood"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Macaron Pink",
+    "Bird & Bamboo Ballet Pink"
+   ],
+   "why": "Your add from the catalog search (round 1).",
+   "fym": "www.etsy.com/listing/4450567960/chinoiserie-scalloped",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 23,
+   "group": "yours",
+   "mat": "The Dahlia",
+   "brand": "Bird & Bamboo",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "oasis-mahjong-tiles-bird-and-bamboo-the-dahlia-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/oasis/adds/bird-and-bamboo-the-dahlia.jpg",
+   "racks": [
+    "Oh My Mahjong Hot Pink",
+    "Bam Bird Boutique Lagoon Wood"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Petal Purple",
+    "Bird & Bamboo Jade"
+   ],
+   "why": "Your add from the catalog search (round 1).",
+   "fym": "birdandbamboo.com/the-dahlia-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 24,
+   "group": "yours",
+   "mat": "Emerald Mirage Neoprene",
+   "brand": "Britt Mills",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "oasis-mahjong-tiles-britt-mills-emerald-mirage-neoprene-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/colorcards/juniper/mats/emerald-mirage-britt-mills.jpg",
+   "racks": [
+    "Oh My Mahjong Hot Pink",
+    "Bam Bird Boutique Lagoon Wood"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Matcha",
+    "Bird & Bamboo Avocado"
+   ],
+   "why": "Your add from the catalog search (round 1).",
+   "fym": "brittmillsdesign.com/emerald-mirage-neoprene-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 25,
+   "group": "yours",
+   "mat": "Lemon Lime Floral",
+   "brand": "Etsy",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": false,
+   "file": "oasis-mahjong-tiles-etsy-lemon-lime-floral-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/oasis/adds/etsy-lemon-lime-floral.jpg",
+   "racks": [
+    "Oh My Mahjong Hot Pink",
+    "Bam Bird Boutique Lagoon Wood"
+   ],
+   "mat_racks": [
+    "Virora Maldives Green",
+    "Bird & Bamboo Avocado"
+   ],
+   "why": "Your add from the catalog search (round 1).",
+   "fym": "www.etsy.com/listing/4466728401/mahjong-mat-lemon-lime-floral-custom",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 26,
+   "group": "yours",
+   "mat": "Bougie Dragons",
+   "brand": "Let's Be Besties",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "oasis-mahjong-tiles-lets-be-besties-bougie-dragons-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/catalog-new/lets-be-besties--bougie-dragons-lillian-claire-designs-artist-mahjong-mat.jpg",
+   "racks": [
+    "Oh My Mahjong Hot Pink",
+    "Bam Bird Boutique Lagoon Wood"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Matcha",
+    "Bird & Bamboo Avocado"
+   ],
+   "why": "Your add from the catalog search (round 1).",
+   "fym": "letsbebesties.com/bougie-dragons-lillian-claire-designs-artist-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 27,
+   "group": "yours",
+   "mat": "Chinoiserie Bird & Floral",
+   "brand": "Mahj & Moon",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": false,
+   "file": "oasis-mahjong-tiles-mahj-and-moon-chinoiserie-bird-and-floral-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/oasis/adds/mahj-and-moon-chinoiserie-bird-and-floral-914.png",
+   "racks": [
+    "Oh My Mahjong Hot Pink",
+    "Bam Bird Boutique Lagoon Wood"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Seafoam",
+    "Bird & Bamboo Avocado"
+   ],
+   "why": "Your add from the catalog search (round 1).",
+   "fym": "mahjandmoon.com/chinoiserie-bird-floral-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 28,
+   "group": "yours",
+   "mat": "Pastel Garden Landscape",
+   "brand": "Mahj & Moon",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": false,
+   "file": "oasis-mahjong-tiles-mahj-and-moon-pastel-garden-landscape-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/oasis/adds/mahj-and-moon-pastel-garden-landscape-875.png",
+   "racks": [
+    "Oh My Mahjong Hot Pink",
+    "Bam Bird Boutique Lagoon Wood"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Macaron Pink",
+    "Bird & Bamboo Seafoam"
+   ],
+   "why": "Your add from the catalog search (round 1).",
+   "fym": "mahjandmoon.com/pastel-garden-landscape-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 29,
+   "group": "yours",
+   "mat": "Whimsical Chinoiserie Meeting in the Pavilion",
+   "brand": "Sophie Clima",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": false,
+   "file": "oasis-mahjong-tiles-sophie-clima-whimsical-chinoiserie-meeting-in-the-pavilion-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/oasis/adds/sophie-clima-whimsical-chinoiserie-meeting-in-the-pavilion.jpg",
+   "racks": [
+    "Oh My Mahjong Hot Pink",
+    "Bam Bird Boutique Lagoon Wood"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Peony",
+    "Bird & Bamboo Moss"
+   ],
+   "why": "Your add from the catalog search (round 1).",
+   "fym": "www.etsy.com/listing/4504460459/preppy-mahjong-mat-whimsical-chinoiserie",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 30,
+   "group": "yours",
+   "mat": "Year of the Dragon Mat - Amped-Up Pink",
+   "brand": "Bespoke Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "oasis-mahjong-tiles-bespoke-mahjong-year-of-the-dragon-mat-amped-up-pink-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/oasis/adds/bespoke-mahjong-year-of-the-dragon-mat-amped-up-pink.jpg",
+   "racks": [
+    "Oh My Mahjong Hot Pink",
+    "Bam Bird Boutique Lagoon Wood"
+   ],
+   "mat_racks": [
+    "Bam Bird Boutique Mulberry Wood",
+    "Bird & Bamboo Matcha"
+   ],
+   "why": "Your add from the catalog search (round 1).",
+   "fym": "www.bespokemahjong.com/year-of-the-dragon-amped-up-pink-1",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 31,
+   "group": "yours",
+   "mat": "Year of the Dragon - Periwinkle",
+   "brand": "Bespoke Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "oasis-mahjong-tiles-bespoke-mahjong-year-of-the-dragon-periwinkle-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/oasis/adds/bespoke-mahjong-year-of-the-dragon-periwinkle.jpg",
+   "racks": [
+    "Oh My Mahjong Hot Pink",
+    "Bam Bird Boutique Lagoon Wood"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Pistachio",
+    "Bird & Bamboo Mauve"
+   ],
+   "why": "Your add from the catalog search (round 1).",
+   "fym": "www.bespokemahjong.com/year-of-the-dragon-periwinkle",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 32,
+   "group": "yours",
+   "mat": "Flor de Oro",
+   "brand": "Oh My Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "oasis-mahjong-tiles-oh-my-mahjong-flor-de-oro-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/year-of-the-goat/mats/oh-my-mahjong-flor-de-oro.jpg",
+   "racks": [
+    "Oh My Mahjong Hot Pink",
+    "Bam Bird Boutique Lagoon Wood"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Macaron Green",
+    "Peace Love Mahjong White"
+   ],
+   "why": "Your add (round 1 note: \"OMM Flor de Oro\"). Teal-blue and orchid pink on a cream ground.",
+   "fym": "www.ohmymahjong.com/flor-de-oro-mat-in-tube",
    "lowres": false,
    "caption_note": null,
    "rack_notes": []
@@ -537,5 +812,5 @@
  ],
  "title_color": "#104344",
  "tile": "assets/tiles/album/oasis.jpg",
- "racks_note": "tile racks = OMM Pink Quartz + Virora Spring Jade (draft); mat racks = partner racks first, else nearest Bird & Bamboo"
+ "racks_note": "Dec 10 round 2 (Claude's suggestion, her call): OMM Hot Pink (orchid/magenta faces + pink stripe; OMM's own, in stock) + Bam Bird Lagoon Wood (the deep teal stripe, measured dE 2.5; in stock). Was Pink Quartz + Virora Spring Jade: Spring Jade measures light aqua #93e8f4, not jade; Pink Quartz swirl is out (Nov 23). No OMM Agate: no agate with green tiles (Nov 30) and it is no longer on OMM's site.; mat racks = partner racks first, picked from each mat's own colours (accent, not tonal), else nearest Bird & Bamboo"
 }

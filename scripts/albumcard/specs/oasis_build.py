@@ -1,10 +1,12 @@
-"""Oasis (Oh My Mahjong) album cards, DRAFT (Nov 24 2026): sadie_jane_build.py adapted. Tile racks = colorcards beaumont racks (OMM Pink Quartz = the tile brand's own rack for the orchid stripe + Virora Spring Jade for the jade backs). Mat racks: partner racks preferred (Playbook Nov 23: diversify rack brands), else nearest Bird & Bamboo. Tile racks = config/colorcards.json
+"""Oasis (Oh My Mahjong) album cards. Round 2 (Dec 10 2026): tile racks from config/colorcards.json (OMM Hot Pink + Bam Bird Lagoon Wood, Claude's suggestion); her round-1 answers applied by read_review.py. Originally DRAFT (Nov 24 2026): sadie_jane_build.py adapted. Tile racks = colorcards beaumont racks (OMM Pink Quartz = the tile brand's own rack for the orchid stripe + Virora Spring Jade for the jade backs). Mat racks: partner racks preferred (Playbook Nov 23: diversify rack brands), else nearest Bird & Bamboo. Tile racks = config/colorcards.json
 sadie-jane racks (Bird & Bamboo Shell Pink + French Blue: nearest to the blush back and the denim stripe; OMM is the tile brand).
 Mat racks = matpick nearest Bird & Bamboo colours (2). Usage: python3 sadie_jane_build.py sadie-jane <workdir>; then gen2.py <workdir>/spec.json assets/cards/sadie-jane"""
 import json, io, base64, re, os, sys
 from PIL import Image
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from matpick import pick
+import matpick as _MP, rackmem as RM
+from skimage.color import deltaE_ciede2000 as _dE
 R = '/home/claude/mahjmatchmaker-data/'
 KEY, W = sys.argv[1], sys.argv[2]; os.makedirs(W, exist_ok=True)
 A = json.load(open(R + f'scripts/albumcard/specs/{KEY}_nov24.json'))
@@ -35,7 +37,9 @@ PREF = {}
 for _n in ['Peace Love Mahjong Chartreuse', 'Peace Love Mahjong Navy', 'Peace Love Mahjong Pink', 'Peace Love Mahjong White', 'My Fair Mahjong Indigo Blue',
            'My Fair Mahjong Teal', 'My Fair Mahjong Macaron Green', 'My Fair Mahjong Macaron Blue', 'My Fair Mahjong Macaron Pink', 'Mahjong Register Peacock Teal',
            'Mahjong Register Admiral Navy', 'Virora Maldives Green', 'Virora Spring Jade', 'Bam Bird Boutique Olive', 'Bam Bird Boutique Indigo',
-           'Bam Bird Boutique Slate Blue', 'Miss Mahjong Cornflower Blue Scalloped', 'Oh My Mahjong Tortoise Shell']:
+           'Bam Bird Boutique Slate Blue', 'Miss Mahjong Cornflower Blue Scalloped', 'Oh My Mahjong Tortoise Shell',
+           'Bam Bird Boutique Dusty Lilac Wood', 'Bam Bird Boutique Mulberry Wood', 'Bam Bird Boutique Teal Wood', 'My Fair Mahjong Macaron Purple', 'My Fair Mahjong Magenta',
+           'Virora Pink', 'Virora Purple', 'Peace Love Mahjong Light Pink', 'Anders Ruff MAHJenta Pink Scalloped', 'Mahjong Register Cane Cabana']:  # Dec 10: wider partner pool (Nov 23: diversify every colour)
     _e = _IDX.get(_n)
     _f = (_e.get('file') if isinstance(_e, dict) else _e) if _e else None
     if not _f: continue
@@ -90,7 +94,21 @@ for c in A['mats']:
     if sum(1 for l in mr if l in BURLS) > 1: mr = [l for i, l in enumerate(mr) if l not in BURLS or l == next(x for x in mr if x in BURLS)]
     # Mat-specific rack overrides (spec mat 'mat_racks'): e.g. brown leathers get CONTRAST racks, not same-tone burls (2:24am)
     if c.get('mat_racks'): mr = list(c['mat_racks'])
-    elif MEM.get(f"{c.get('brand')}|{c.get('name')}"): mr = list(MEM[f"{c.get('brand')}|{c.get('name')}"]['racks'])  # Nov 23: a mat keeps the racks she approved (config/mat-rack-memory.json): 'we should only have to match the mat once'
+    else:
+        # Dec 10 round 2: racks follow the mat (rackmem: her saved racks incl. 'pick:<family>' directions, else the racks the mat carried
+        # on a published album card); 'we should only have to match the mat once' (Nov 23)
+        _mem = RM.lookup(brand, nm, m, list(TRACKS), skip_album=KEY, pref=PREF)
+        if _mem and not any(l in TRACKS for l in _mem): mr = RM.fix(list(_mem))
+        else:
+            # Nov 23 rack brand rules: diversify, Bird & Bamboo is the fallback when all else is equal -> a B&B pick becomes the
+            # nearest partner rack when that rack is close in colour (dE < 8, measured from the real card PNGs)
+            for j, l in enumerate(mr):
+                if not l.startswith('Bird & Bamboo '): continue
+                _bb = _MP.BBL.get(l.replace('Bird & Bamboo ', ''))
+                _c = {k: _MP._lab(v) for k, v in PREF.items() if k not in mr and k not in TRACKS}
+                if _bb is None or not _c: continue
+                _k = min(_c, key=lambda k: _dE(_bb, _c[k]))
+                if _dE(_bb, _c[_k]) < 8: mr[j] = _k
     pass  # 9:02am: anywhere MR Navy was, Bam Bird Indigo
     # ALWAYS TWO mat racks (Tiffany Nov 17 2:15am: 'You're supposed to pick two racks for the mat')
     if len(mr) < 2:
@@ -111,7 +129,7 @@ json.dump({'_note': f'{KEY} album DRAFT (Nov 24)', 'cards': cards, 'max_racks': 
            'navy': 'assets/brand/card_navy_logo_v4.png', 'true_len': False}, open(W + '/spec.json', 'w'))
 json.dump({'set': CC['name'], 'status': "DRAFT: Claude's own picks, pending Tiffany's review", 'groups': A['groups'], 'cards': man,
            'title_color': CC['col'], 'tile': CC['tile'],
-           'racks_note': 'tile racks = OMM Pink Quartz + Virora Spring Jade (draft); mat racks = partner racks first, else nearest Bird & Bamboo'},
+           'racks_note': CC.get('racks_note', 'tile racks = ' + ' + '.join(TRACKS)) + '; mat racks = partner racks first, picked from each mat\'s own colours (accent, not tonal), else nearest Bird & Bamboo'},
           open(W + '/manifest.json', 'w'), indent=1, ensure_ascii=False)
 print(len(cards), 'cards')
 sys.path.insert(0, R + 'scripts/checks'); import rack_colour_check as _RC

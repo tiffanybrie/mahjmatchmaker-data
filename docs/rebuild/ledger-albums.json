@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10 07:48Z",
+ "generated": "2026-12-10 08:12Z",
  "rule": "true/false = read from the live site just now. unknown = nothing checked it; never read as done.",
  "rows": [
   {
@@ -283,15 +283,15 @@
     "listed_on_hub": false,
     "listed_on_brand_page": "exempt (no brand page)",
     "links_page": false,
-    "fym_wired": "unknown",
+    "fym_wired": false,
     "album_opens_set_in_fym": "unknown",
     "indexing_requested": "unknown",
-    "match_cards_final": "unknown",
-    "profile_cards_final": "unknown",
-    "ordered_by_her": "unknown",
-    "social_drafts_on_review_card": "unknown",
+    "match_cards_final": false,
+    "profile_cards_final": false,
+    "ordered_by_her": true,
+    "social_drafts_on_review_card": false,
     "social_approved_by_her": "unknown",
-    "launch_date_set_by_her": "unknown",
+    "launch_date_set_by_her": false,
     "carousel_on_album_page": "unknown",
     "carousel_posted_planoly": "unknown",
     "carousel_story_posted_planoly": "unknown",
@@ -299,6 +299,14 @@
     "reel_in_hq_social": "unknown",
     "fb_group_public_post": "unknown",
     "email_sent": "unknown"
+   },
+   "notes": {
+    "match_cards_final": "Round 2 built Dec 10 ~3:15am ET (32 cards; tile racks OMM Hot Pink + Bam Bird Lagoon Wood, Claude's suggestion); waiting on her review: https://claude.ai/artifact/P4kGbWbP8yx4BdtfMGLgyk (HQ ten oasis-round2-review-dec10)",
+    "ordered_by_her": "Round 1 order (review db v115, Dec 10 2:50am ET) applied: her 13 kept cards in her order, then put-backs and adds",
+    "profile_cards_final": "not started: dating-profile cards come after the album is final",
+    "fym_wired": "check after the album is final",
+    "social_drafts_on_review_card": "after the album is final (ALBUM-STEPS)",
+    "launch_date_set_by_her": "not yet; album pages never carry dates"
    }
   },
   {
@@ -480,7 +488,7 @@
    "set": "year-of-the-goat",
    "brand": "Oh My Mahjong",
    "slot": null,
-   "record_status": "REVIEW PAGE SENT Wed Dec 9 11:12pm ET (47 cards + 37 Left out): https://claude.ai/artifact/VgpzmV33BfyPFPxaNYsvdF",
+   "record_status": "ROUND 2 REVIEW SENT Dec 10 2:50am ET (67 cards) https://claude.ai/artifact/VgpzmV33BfyPFPxaNYsvdF; waiting on her Done",
    "steps": {
     "album_page_live_200": false,
     "listed_on_hub": false,

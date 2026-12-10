@@ -1,32 +1,11 @@
 {
  "oasis": [
   {
-   "name": "Lotus Cove",
-   "brand": "Oh My Mahjong",
-   "fym": "www.ohmymahjong.com/lotus-cove-mat-in-tube",
-   "img": "assets/albums/oasis/mats/oh-my-mahjong-lotus-cove.jpg",
-   "why": "Photo: OMM's listing photo is the styled shot with racks, tiles and cards on the mat; no clean shot for a card. Colours fit (Put it in if you want it)."
-  },
-  {
-   "name": "Liliora",
-   "brand": "Virora Mahjong",
-   "fym": "www.viroramahjong.com/liliora",
-   "img": "assets/albums/oasis/mats/virora-mahjong-liliora.jpg",
-   "why": "Photo: the listing photo has a curled-up corner; a card needs a flat shot (corner repair owed if you want it in). Colours fit (Put it in if you want it)."
-  },
-  {
    "name": "Pink Christmas",
    "brand": "Let's Be Besties",
    "fym": "letsbebesties.com/pink-christmas-mahjong-mat",
    "why": "Holiday: red Christmas or a busy holiday scene takes over next to jade and orchid",
    "img": "assets/albums/leftout/oasis/let-s-be-besties-pink-christmas.jpg"
-  },
-  {
-   "name": "Jungle Hot Pink",
-   "brand": "Bespoke Mahjong",
-   "fym": "alb2:bespoke-mahjong-jungle-hot-pink",
-   "why": "Green only, a flat olive or a holiday green: no pink or teal to pick up the stripes and faces",
-   "img": "assets/albums/leftout/oasis/bespoke-mahjong-jungle-hot-pink.jpg"
   },
   {
    "name": "Parquet Petal",
@@ -71,25 +50,11 @@
    "img": "assets/albums/leftout/oasis/britt-mills-scarlett-neoprene.jpg"
   },
   {
-   "name": "The Paradise - Passion Pink",
-   "brand": "Bird & Bamboo",
-   "fym": "birdandbamboo.com/the-paradise-mahjong-mat-passion-pink",
-   "why": "All pink, magenta or plum with no green: matches the stripe but loses the jade backs",
-   "img": "assets/albums/leftout/oasis/bird-bamboo-the-paradise-passion-pink.jpg"
-  },
-  {
    "name": "Neon Daze Queen",
    "brand": "Let's Be Besties",
    "fym": "letsbebesties.com/neon-daze-queen-neoprene-mahjong-mat",
    "why": "All pink, magenta or plum with no green: matches the stripe but loses the jade backs",
    "img": "assets/albums/leftout/oasis/let-s-be-besties-neon-daze-queen.jpg"
-  },
-  {
-   "name": "Vintage Plum",
-   "brand": "Bam Bird Boutique",
-   "fym": "www.bambirdboutique.com/vintage-plum-neoprene-mahjong-mat",
-   "why": "All pink, magenta or plum with no green: matches the stripe but loses the jade backs",
-   "img": "assets/albums/leftout/oasis/bam-bird-boutique-vintage-plum.jpg"
   },
   {
    "name": "Pink Amahj",
@@ -132,13 +97,6 @@
    "fym": "peacelovemahjong.com/mahjong-mats-patterns?v=52799194005796",
    "why": "All pink, magenta or plum with no green: matches the stripe but loses the jade backs",
    "img": "assets/albums/leftout/oasis/peace-love-mahjong-lover-era-pink.jpg"
-  },
-  {
-   "name": "Border – Dark Pink",
-   "brand": "Peace Love Mahjong",
-   "fym": "peacelovemahjong.com/mahjong-mats-solid-borders?v=52799717769508",
-   "why": "All pink, magenta or plum with no green: matches the stripe but loses the jade backs",
-   "img": "assets/albums/leftout/oasis/peace-love-mahjong-border-dark-pink.jpg"
   },
   {
    "name": "East Meets West – Magenta",
@@ -360,25 +318,11 @@
    "img": "assets/albums/leftout/oasis/oh-my-mahjong-sweet-marie-retired.jpg"
   },
   {
-   "name": "Pink, Blue + Green",
-   "brand": "Amahj",
-   "fym": "amahjline.com/pink-green-amahj-game-mat",
-   "why": "Green only, a flat olive or a holiday green: no pink or teal to pick up the stripes and faces",
-   "img": "assets/albums/leftout/oasis/amahj-pink-blue-green.jpg"
-  },
-  {
    "name": "Mirage (retired)",
    "brand": "Oh My Mahjong",
    "fym": "alb:amara:Mirage",
    "why": "All pink, magenta or plum with no green: matches the stripe but loses the jade backs",
    "img": "assets/albums/leftout/oasis/oh-my-mahjong-mirage-retired.jpg"
-  },
-  {
-   "name": "Petal Party",
-   "brand": "Soirée All Day",
-   "fym": "soireeallday.co/petal-party-mahjong-mat",
-   "why": "All pink, magenta or plum with no green: matches the stripe but loses the jade backs",
-   "img": "assets/albums/leftout/oasis/soir-e-all-day-petal-party.jpg"
   },
   {
    "name": "Hunter Green & Navy Double-Sided Leatherette",
@@ -665,6 +609,86 @@
    "fym": "www.ohmymahjong.com/esme-mat-w-tube",
    "why": "Retired; teal + coral pink fits, but only a small photo exists so it can't make a sharp card. Put it in if you want it.",
    "img": "assets/albums/leftout/oasis/oh-my-mahjong-esme.jpg"
+  },
+  {
+   "name": "Midnight Peacock",
+   "brand": "Anders Ruff",
+   "img": "assets/albums/oasis/mats/anders-ruff-midnight-peacock.jpg",
+   "why": "You took it out (round 1).",
+   "retired": false,
+   "holiday": false,
+   "fym": "shop.andersruff.com/midnight-peacock-mahjong-mat",
+   "removed_by_her": 1
+  },
+  {
+   "name": "Plaid Neoprene – Green with Pink",
+   "brand": "Bam Bird Boutique",
+   "img": "assets/albums/oasis/mats/bam-bird-boutique-plaid-neoprene-green-with-pink.jpg",
+   "why": "You took it out (round 1).",
+   "retired": false,
+   "holiday": false,
+   "fym": "www.bambirdboutique.com/plaid-neoprene-mahjong-mat?v=67963852194101",
+   "removed_by_her": 1
+  },
+  {
+   "name": "Enchanted",
+   "brand": "Oh My Mahjong",
+   "img": "assets/mats/omm-retired/enchanted.jpg",
+   "why": "You took it out (round 1).",
+   "retired": true,
+   "holiday": false,
+   "fym": "alb:amara:Enchanted",
+   "removed_by_her": 1
+  },
+  {
+   "name": "Larkspur",
+   "brand": "Oh My Mahjong",
+   "img": "assets/albums/oasis/mats/oh-my-mahjong-larkspur.jpg",
+   "why": "You took it out (round 1).",
+   "retired": false,
+   "holiday": false,
+   "fym": "www.ohmymahjong.com/larkspur-mat-in-tube",
+   "removed_by_her": 1
+  },
+  {
+   "name": "Hot Tips – Vintage Blooms",
+   "brand": "Peace Love Mahjong",
+   "img": "assets/albums/oasis/mats/peace-love-mahjong-hot-tips-vintage-blooms.jpg",
+   "why": "You took it out (round 1).",
+   "retired": false,
+   "holiday": false,
+   "fym": "peacelovemahjong.com/mahjong-mats-hot-tips?v=52799151112484",
+   "removed_by_her": 1
+  },
+  {
+   "name": "Sunday Premium",
+   "brand": "Sunday Mahjong",
+   "img": "assets/albums/oasis/mats/sunday-mahjong-sunday-premium.jpg",
+   "why": "You took it out (round 1).",
+   "retired": false,
+   "holiday": false,
+   "fym": "sundaymahjong.com/sunday-premium-mahjong-mat",
+   "removed_by_her": 1
+  },
+  {
+   "name": "Green Gingham Premium",
+   "brand": "Sunday Mahjong",
+   "img": "assets/albums/oasis/mats/sunday-mahjong-green-gingham-premium.jpg",
+   "why": "You took it out (round 1).",
+   "retired": false,
+   "holiday": false,
+   "fym": "sundaymahjong.com/green-gingham-premium-mahjong-mat",
+   "removed_by_her": 1
+  },
+  {
+   "name": "Mulberry and Sage",
+   "brand": "Wren Mats",
+   "img": "assets/albums/leftout/sadie-jane/wren-mats-mulberry-and-sage.jpg",
+   "why": "You took it out (round 1).",
+   "retired": false,
+   "holiday": false,
+   "fym": "www.wrenmats.com/3amygp8zy5kl2w9em6hb14uo0mkes6",
+   "removed_by_her": 1
   }
  ]
 }

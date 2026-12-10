@@ -3,7 +3,7 @@
  "set": "oasis",
  "name": "Oasis",
  "brand": "Oh My Mahjong",
- "status": "REVIEW PAGE SENT Tue Nov 24 ~8:31am (21 cards): https://claude.ai/artifact/P4kGbWbP8yx4BdtfMGLgyk",
+ "status": "ROUND 2 REVIEW SENT Dec 10 ~3:30am ET (32 cards) https://claude.ai/artifact/P4kGbWbP8yx4BdtfMGLgyk; waiting on her Done",
  "slot_hint": "OMM drop Mon Nov 30 2026 10am CT (with the Starling mat); album staged hidden before then",
  "pair_mat": "Starling (Oh My Mahjong, launches with Oasis)",
  "tile_photo": {
@@ -1132,12 +1132,37 @@
    }
   ],
   "picks": [
-   "flower-orchid",
-   "joker-koi",
-   "bam-1-hummingbird",
-   "dragon-green",
-   "crak-5-lantern"
-  ]
+   {
+    "key": "flower-orchid",
+    "why": "Your pick."
+   },
+   {
+    "key": "joker-koi",
+    "why": "Your pick."
+   },
+   {
+    "key": "bam-1-hummingbird",
+    "why": "Your pick."
+   },
+   {
+    "key": "crak-5-lantern",
+    "why": "Your pick."
+   },
+   {
+    "key": "dragon-red",
+    "why": "Your pick."
+   }
+  ],
+  "her": {
+   "round": 1,
+   "keys": [
+    "flower-orchid",
+    "joker-koi",
+    "bam-1-hummingbird",
+    "crak-5-lantern",
+    "dragon-red"
+   ]
+  }
  },
  "discovery": {
   "at": "2026-11-24T08:35:00-05:00",
@@ -1152,8 +1177,8 @@
   "note": "Light search (usage-light week): results were catalog brands already in FYM or non-partner Etsy prints; nothing new to bring in."
  },
  "racks_draft": [
-  "Oh My Mahjong Pink Quartz",
-  "Virora Spring Jade"
+  "Oh My Mahjong Hot Pink",
+  "Bam Bird Boutique Lagoon Wood"
  ],
  "owed_chrome": [
   "[3] Tiles & Tablescapes search (oasis, starling)",
@@ -1175,6 +1200,183 @@
  "review": {
   "url": "https://claude.ai/artifact/P4kGbWbP8yx4BdtfMGLgyk",
   "slug": "b2aef27d-479b-43ec-8c4c-206306b6e3bf",
-  "sent": "2026-11-24T08:31:00-05:00"
- }
+  "sent": "2026-11-24T08:31:00-05:00",
+  "round2_sent": "2026-12-10T03:15:00-05:00",
+  "version": "1796890314-9d59"
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "applied_at": "2026-12-10T02:51:54-05:00",
+   "changes": [
+    "8 cards you X'd are gone (Midnight Peacock, Plaid Neoprene Green with Pink, Enchanted, Larkspur, Hot Tips Vintage Blooms, Sunday Premium, Green Gingham Premium, Mulberry and Sage)",
+    "8 put back in from Left out: Lotus Cove, Liliora, Jungle Hot Pink, The Paradise (Passion Pink), Vintage Plum, Border (Dark Pink), Amahj Pink Blue Green, Petal Party",
+    "11 added: your 10 'Missed one?' adds + OMM Flor de Oro from your note",
+    "Cards are in your order (Texas Mon Amour Green, Serengeti, Starling first); your adds follow",
+    "Your 5 faces: orchid flower, koi joker, hummingbird 1 bam, lantern 5 crak, red dragon",
+    "Tile racks changed to Claude's suggestion (your call, see the rack notes): Oh My Mahjong Hot Pink + Bam Bird Boutique Lagoon Wood",
+    "Mat racks follow each mat's own colours; a mat you already approved racks for keeps them; Bird & Bamboo only where no partner rack is close",
+    "Full-size photos: Emerald Mirage (Britt Mills), Bougie Dragons, both Mahj & Moon mats (white/background trimmed); white margins trimmed on Starling, Lotus Cove, Liliora, Meeting in the Pavilion",
+    "Colour card rebuilt: new tile racks, top mats are your top 3",
+    "Lemondrop Mahjong now shows in 'Missed one?' (the old page's catalog was from Nov 24, before Lemondrop was added; rebuilt today)"
+   ],
+   "anything": "Lemondrop Mahjong doesn't populate under the \"missed one\" - what's broken?\n\n\nSide bars - if Pink Bow Garden isn't in the Coquette album it should be.  Also let me see Zesty Plum in Year of the Goat album.\n\nOMM Flor de Oro\n\n",
+   "done": true,
+   "answers": {
+    "adds": [
+     {
+      "b": "Betty June & Jeannette",
+      "k": "www.etsy.com/listing/4450567960/chinoiserie-scalloped",
+      "n": "Chinoiserie Scalloped"
+     },
+     {
+      "b": "Bird & Bamboo",
+      "k": "birdandbamboo.com/the-dahlia-mahjong-mat",
+      "n": "The Dahlia"
+     },
+     {
+      "b": "Britt Mills",
+      "k": "brittmillsdesign.com/emerald-mirage-neoprene-mahjong-mat",
+      "n": "Emerald Mirage Neoprene"
+     },
+     {
+      "b": "Etsy",
+      "k": "www.etsy.com/listing/4466728401/mahjong-mat-lemon-lime-floral-custom",
+      "n": "Lemon Lime Floral"
+     },
+     {
+      "b": "Let's Be Besties",
+      "k": "letsbebesties.com/bougie-dragons-lillian-claire-designs-artist-mahjong-mat",
+      "n": "Bougie Dragons"
+     },
+     {
+      "b": "Mahj & Moon",
+      "k": "mahjandmoon.com/chinoiserie-bird-floral-mahjong-mat",
+      "n": "Chinoiserie Bird & Floral"
+     },
+     {
+      "b": "Mahj & Moon",
+      "k": "mahjandmoon.com/pastel-garden-landscape-mahjong-mat",
+      "n": "Pastel Garden Landscape"
+     },
+     {
+      "b": "Sophie Clima",
+      "k": "www.etsy.com/listing/4504460459/preppy-mahjong-mat-whimsical-chinoiserie",
+      "n": "Whimsical Chinoiserie Meeting in the Pavilion"
+     },
+     {
+      "b": "Bespoke Mahjong",
+      "k": "www.bespokemahjong.com/year-of-the-dragon-amped-up-pink-1",
+      "n": "Year of the Dragon Mat - Amped-Up Pink"
+     },
+     {
+      "b": "Bespoke Mahjong",
+      "k": "www.bespokemahjong.com/year-of-the-dragon-periwinkle",
+      "n": "Year of the Dragon - Periwinkle"
+     }
+    ],
+    "anything": "Lemondrop Mahjong doesn't populate under the \"missed one\" - what's broken?\n\n\nSide bars - if Pink Bow Garden isn't in the Coquette album it should be.  Also let me see Zesty Plum in Year of the Goat album.\n\nOMM Flor de Oro\n\n",
+    "cover": 0,
+    "done": true,
+    "faces": [
+     "flower-orchid",
+     "joker-koi",
+     "bam-1-hummingbird",
+     "crak-5-lantern",
+     "dragon-red"
+    ],
+    "finds": {},
+    "notes": {},
+    "order": {
+     "hol": [],
+     "main": [
+      "fait-main-texas-mon-amour-green",
+      "oh-my-mahjong-serengeti",
+      "oh-my-mahjong-starling",
+      "mahj-mood-playing-for-keeps",
+      "oh-my-mahjong-elysium",
+      "oh-my-mahjong-lorelei",
+      "oh-my-mahjong-jade",
+      "peace-love-mahjong-border-dark-green",
+      "oh-my-mahjong-birdie-green",
+      "lets-be-besties-green-bamboo-blossoms",
+      "lets-be-besties-evergreen-medallion",
+      "oh-my-mahjong-enchanted",
+      "oh-my-mahjong-heron",
+      "my-fair-mahjong-garden-party-mulberry",
+      "wren-mats-mulberry-and-sage",
+      "peace-love-mahjong-hot-tips-vintage-blooms",
+      "anders-ruff-midnight-peacock",
+      "bam-bird-boutique-plaid-neoprene-green-with-pink",
+      "sunday-mahjong-sunday-premium",
+      "sunday-mahjong-green-gingham-premium",
+      "oh-my-mahjong-larkspur"
+     ]
+    },
+    "ordering_off": false,
+    "putin": [
+     "lo-oh-my-mahjong-lotus-cove",
+     "lo-virora-mahjong-liliora",
+     "lo-bespoke-mahjong-jungle-hot-pink",
+     "lo-bam-bird-boutique-vintage-plum",
+     "lo-bird-and-bamboo-the-paradise-passion-pink",
+     "lo-peace-love-mahjong-border-dark-pink",
+     "lo-amahj-pink-blue-green",
+     "lo-soir-e-all-day-petal-party"
+    ],
+    "round": 1,
+    "set": "oasis",
+    "updated": "2026-12-10T07:50:31.055Z",
+    "v": {
+     "anders-ruff-midnight-peacock": "remove",
+     "bam-bird-boutique-plaid-neoprene-green-with-pink": "remove",
+     "oh-my-mahjong-enchanted": "remove",
+     "oh-my-mahjong-larkspur": "remove",
+     "peace-love-mahjong-hot-tips-vintage-blooms": "remove",
+     "sunday-mahjong-sunday-premium": "remove",
+     "sunday-mahjong-green-gingham-premium": "remove",
+     "wren-mats-mulberry-and-sage": "remove"
+    }
+   },
+   "applied_by": "subagent (Dec 10 ~3:10am ET): read_review.py + by-hand photo fixes"
+  }
+ ],
+ "rack_suggestions": {
+  "at": "2026-12-10T03:20:00-05:00",
+  "by": "subagent (Tiffany 2:50am: \"You didn't make rack suggestions so go ahead and do that.\")",
+  "method": "median colour of each real rack card PNG (assets/racks/card) vs the Oasis colour card (CIEDE2000), then looked at side by side with the tile photo; stock read on the brand sites Dec 10 ~3am",
+  "tile_racks": [
+   {
+    "rack": "Oh My Mahjong Hot Pink",
+    "why": "OMM's own rack (same 18.5in shape as the set's brand); picks up the orchid/magenta faces and the pink stripe (dE 4.7 to the magenta). In stock."
+   },
+   {
+    "rack": "Bam Bird Boutique Lagoon Wood",
+    "why": "The deep teal stripe layer, almost exact (dE 2.5, the closest rack of 63). OMM has no teal rack. In stock."
+   }
+  ],
+  "alternates": [
+   {
+    "rack": "Oh My Mahjong White Acrylic",
+    "why": "Same OMM shape as Hot Pink for a matched pair; picks up the white face layer. In stock."
+   },
+   {
+    "rack": "My Fair Mahjong Teal",
+    "why": "20in teal, a touch brighter than the stripe (dE 5.0). In stock."
+   },
+   {
+    "rack": "Peace Love Mahjong Pink",
+    "why": "The softer orchid pink of the stripe rather than the hot pink faces (dE 7.6). In stock."
+   }
+  ],
+  "not_used": {
+   "Virora Spring Jade": "in the Nov 24 draft; its photo measures light aqua #93e8f4, nowhere near the jade backs",
+   "Oh My Mahjong Pink Quartz": "in the Nov 24 draft; the Pink Quartz swirl is out (Nov 23) and pink-on-pink with the stripe",
+   "Oh My Mahjong Agate": "no agate with green tiles (Tiffany Nov 30); also no longer listed on ohmymahjong.com"
+  },
+  "mat_racks": "Each mat gets two racks from its OWN colours (accent, not the tiles' colours): racks you already approved for that mat keep (mat-rack memory / past album cards), else partner racks measured from their real photos (My Fair, Peace Love, Bam Bird, Mahjong Register, Miss Mahjong, Virora, Anders Ruff), Bird & Bamboo only when no partner rack is within close colour. The tile racks never repeat as mat racks."
+ },
+ "owed": [
+  "Her round-1 side notes for OTHER albums (Dec 10): (a) Coquette: if Mahj & Moon Pink Bow Garden is not in the Coquette album it should be; (b) Year of the Goat: 'let me see Zesty Plum' = Mahj & Vine Zesty Plume (FYM key mahjandvine.com/pre-order-chinoiserie-elephant-copy) as a Goat card next round. Not done in the Oasis run (Goat round 2 is out for her review; never republish while she may be in it)."
+ ]
 }
