@@ -1,8 +1,8 @@
-FRONT DOOR (draft) 2026-12-08
-Money: read not automated in the rebuild yet (see spec-money-report.md); blind until Main's report lands.
+FRONT DOOR 2026-12-10 (short; old one: python3 scripts/hooks/front_door_old.py)
+Money: no closed-day line in 2026-12-05.md; live numbers on HQ Now.
 Jobs that did not produce output: 0 of 7 red (proof-of-run.md).
-Albums: 17 launch-gate failure(s): FAIL Beaumont: album_opens_set_in_fym = NO; FAIL Beaumont: carousel_cards_on_album_page = NO; FAIL Beaumont: carousel_approved = NO; 20 steps unverified.
-Code pages: 48 live in the partner ledger; 9 without a FAQ date.
+Albums: 35 launch-gate failure(s): FAIL Beaumont: LAUNCHED SILENTLY, page live but launch_date_set_by_her not done (ALBUM-STEPS.md); FAIL Beaumont: LAUNCHED SILENTLY, page live but social_approved_by_her not done (ALBUM-STEPS.md); FAIL Beaumont: LAUNCHED SILENTLY, page live but carousel_on_album_page not done (ALBUM-STEPS.md); 20 steps unverified.
+Code pages: 47 live in the partner ledger; 3 without a FAQ date.
 Products: 63 unfinished older than 24h (product ledger).
-Indexing: Tue Dec 8 1:25PM ET: 11 of 11 in use, 0 free.
+Indexing: Thu Dec 10 9:26AM ET: 2 of 11 in use, 9 free.
 Everything else lives in the ledgers, not here.

@@ -4,6 +4,9 @@
 The album's row in the album ledger is the list (rule 28: keep working; done / blocked / scheduled only).
 
 ## A. Build the album (Claude, with her)
+0. color_card + faces (before picks). Tiffany Dec 10 (Goat review), "I have mentioned this but it does not seem to take":
+   - The album makes TWO colour pieces, in this order: (1) the COLOR CARD, at album creation; (2) the DATING-PROFILE CAROUSEL, which carries its own colour-wheel graphic, after the album is complete. The large colour-WHEEL card is RETIRED: never built, never on the review card, never on the album page (album_gate [10e] fails a page block with a wheel; build_review no longer needs wheel_img).
+   - Face picks are the GENERAL tile with a GENERIC label: "Flower coin dots", not "9 dot flower coin"; "Flowers", not "pink flower"; show a range of the flowers where possible. Exception: a tile with its own graphic keeps its own name (e.g. "1 Bird Bam").
 1. match_cards_final
 2. profile_cards_final
 3. ordered_by_her: she goes through the album and ranks it. Social pulls from the TOP-RANKED matches, so B cannot start before this.

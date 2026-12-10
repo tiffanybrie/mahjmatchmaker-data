@@ -23,7 +23,9 @@
    "ref": "nothing on the branch per Main",
    "branch": "partner-catalogs-sqsp"
   },
-  "due": "2026-12-07T20:00:00Z"
+  "due": "2026-12-07T20:00:00Z",
+  "received": true,
+  "note": "Shipped in FYM 1.25.16 (Dec 9 2:05pm): fast-load (photos in ~2 s) + deep link ?set=<slug> / ?mat=<key>; independent QA SHIP Dec 9 (docs/FYM-VERSIONS.md line 67 on partner-catalogs-sqsp). Closed by rebuild sweep Dec 10."
  },
  {
   "id": "h-switchover-ack",

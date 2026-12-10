@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08 14:27Z",
+ "generated": "2026-12-10 14:26Z",
  "hub_status": 200,
  "rows": [
   {
@@ -56,7 +56,7 @@
     "2026-12-01"
    ],
    "verified_present": true,
-   "last_payout_row": "none on record",
+   "last_payout_row": "2026-12-10",
    "route": "see link-routes.json (not joined yet)"
   },
   {
@@ -345,14 +345,14 @@
    "page": "/mah-jongg-maven-discount-code",
    "page_live_200": true,
    "code_named_on_page": true,
-   "verified_line": "November 19, 2026",
-   "faq_verified": null,
+   "verified_line": "December 9, 2026",
+   "faq_verified": "December 9, 2026",
    "verified_spots_agree": true,
    "dates_seen_in_text": [
-    "November 19, 2026"
+    "December 9, 2026"
    ],
    "dateModified": [
-    "2026-11-19"
+    "2026-12-09"
    ],
    "verified_present": true,
    "last_payout_row": "none on record",
@@ -432,7 +432,7 @@
     "2026-12-04"
    ],
    "verified_present": true,
-   "last_payout_row": "2026-10-17",
+   "last_payout_row": "2026-12-06",
    "route": "see link-routes.json (not joined yet)"
   },
   {
@@ -469,22 +469,6 @@
    "dateModified": [
     "2026-12-04"
    ],
-   "verified_present": true,
-   "last_payout_row": "none on record",
-   "route": "see link-routes.json (not joined yet)"
-  },
-  {
-   "brand": "Mahjong Co",
-   "page": "/mahjong-co-discount-code",
-   "page_live_200": true,
-   "code_named_on_page": true,
-   "verified_line": "November 18, 2026",
-   "faq_verified": null,
-   "verified_spots_agree": true,
-   "dates_seen_in_text": [
-    "November 18, 2026"
-   ],
-   "dateModified": [],
    "verified_present": true,
    "last_payout_row": "none on record",
    "route": "see link-routes.json (not joined yet)"
@@ -626,14 +610,14 @@
    "page": "/noli-june-discount-code",
    "page_live_200": true,
    "code_named_on_page": true,
-   "verified_line": "November 17, 2026",
-   "faq_verified": null,
+   "verified_line": "December 9, 2026",
+   "faq_verified": "December 9, 2026",
    "verified_spots_agree": true,
    "dates_seen_in_text": [
-    "November 17, 2026"
+    "December 9, 2026"
    ],
    "dateModified": [
-    "2026-11-17"
+    "2026-12-09"
    ],
    "verified_present": true,
    "last_payout_row": "none on record",
@@ -682,13 +666,15 @@
    "page": "/royal-mahjong-society-discount-code",
    "page_live_200": true,
    "code_named_on_page": true,
-   "verified_line": "November 18, 2026",
-   "faq_verified": null,
+   "verified_line": "December 8, 2026",
+   "faq_verified": "December 8, 2026",
    "verified_spots_agree": true,
    "dates_seen_in_text": [
-    "November 18, 2026"
+    "December 8, 2026"
    ],
-   "dateModified": [],
+   "dateModified": [
+    "2026-12-08"
+   ],
    "verified_present": true,
    "last_payout_row": "none on record",
    "route": "see link-routes.json (not joined yet)"
@@ -698,13 +684,15 @@
    "page": "/soiree-all-day-discount-code",
    "page_live_200": true,
    "code_named_on_page": true,
-   "verified_line": "November 18, 2026",
-   "faq_verified": null,
+   "verified_line": "December 8, 2026",
+   "faq_verified": "December 8, 2026",
    "verified_spots_agree": true,
    "dates_seen_in_text": [
-    "November 18, 2026"
+    "December 8, 2026"
    ],
-   "dateModified": [],
+   "dateModified": [
+    "2026-12-08"
+   ],
    "verified_present": true,
    "last_payout_row": "none on record",
    "route": "see link-routes.json (not joined yet)"
@@ -726,7 +714,7 @@
     "2026-12-07"
    ],
    "verified_present": true,
-   "last_payout_row": "2026-11-10",
+   "last_payout_row": "2026-12-06",
    "route": "see link-routes.json (not joined yet)"
   },
   {
@@ -840,13 +828,15 @@
    "page": "/yellow-mountain-imports-discount-code",
    "page_live_200": true,
    "code_named_on_page": true,
-   "verified_line": "November 19, 2026",
-   "faq_verified": null,
+   "verified_line": "December 8, 2026",
+   "faq_verified": "December 8, 2026",
    "verified_spots_agree": true,
    "dates_seen_in_text": [
-    "November 19, 2026"
+    "December 8, 2026"
    ],
-   "dateModified": [],
+   "dateModified": [
+    "2026-12-08"
+   ],
    "verified_present": true,
    "last_payout_row": "2026-12-02",
    "route": "see link-routes.json (not joined yet)"
