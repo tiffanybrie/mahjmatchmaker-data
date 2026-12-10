@@ -888,24 +888,6 @@
    "url": "https://www.instagram.com/p/DgdQVycGLS5/"
   },
   {
-   "partner": true,
-   "urgency": "SOON",
-   "found": "2026-12-08T12:40",
-   "date": "2026-12-10",
-   "day": "Thu 12/10",
-   "brand": "Oh My Mahjong",
-   "new": true,
-   "what": "Year of the Goat Heirloom Edition ($2,500) opens for preorder Thu 12/10: 168 birchwood-and-acrylic tiles, a lavender lacquered chest, a coordinating mat, fan shufflers and more. The mat ships right away; the rest by end of March 2027. Preorders are final sale. Preorder opens at 10am CT.",
-   "tag": "tiles",
-   "url": "https://www.instagram.com/reel/DgshJPtNg-t/",
-   "source": "IG reel Tue 12/8 12:17pm ET + store page",
-   "source_kind": "social",
-   "source_link": "https://www.instagram.com/reel/DgshJPtNg-t/",
-   "buy": "https://www.ohmymahjong.com/products/year-of-the-goat-collection",
-   "img": "https://cdn.shopify.com/s/files/1/0680/9639/3500/files/year-of-the-goat-collection-9280184.jpg?v=1796839935",
-   "time": "Preorder Thu 12/10 10am CT"
-  },
-  {
    "date": null,
    "time": "Early 2027",
    "brand": "Anders Ruff",
@@ -922,6 +904,30 @@
   }
  ],
  "just_dropped": [
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-10T12:55",
+   "date": "2026-12-10",
+   "day": "Thu 12/10",
+   "brand": "Oh My Mahjong",
+   "new": true,
+   "what": "Year of the Goat Heirloom Edition ($2,500) is out now for preorder (opened Thu 12/10 10am CT): 168 birchwood-and-acrylic tiles, a lavender lacquered chest, a coordinating mat, fan shufflers and more. The mat ships right away; the rest by end of March 2027. Preorders are final sale.",
+   "tag": "tiles",
+   "url": "https://www.instagram.com/reel/DgshJPtNg-t/",
+   "source": "IG story Thu 12/10 (preorder today 10am CT) + store page orderable",
+   "source_kind": "social",
+   "source_link": "https://www.instagram.com/reel/DgshJPtNg-t/",
+   "buy": "https://www.ohmymahjong.com/products/year-of-the-goat-collection",
+   "img": "https://cdn.shopify.com/s/files/1/0680/9639/3500/files/year-of-the-goat-collection-9280184.jpg?v=1796839935",
+   "time": "LIVE since 10am CT",
+   "history": [
+    {
+     "found": "2026-12-08T12:40",
+     "what": "Year of the Goat Heirloom Edition ($2,500) opens for preorder Thu 12/10: 168 birchwood-and-acrylic tiles, a lavender lacquered chest, a coordinating mat, fan shufflers and more. The mat ships right away; the rest by end of March 2027. Preorders are final sale. Preorder opens at 10am CT."
+    }
+   ]
+  },
   {
    "urgency": "NOW",
    "date": "2026-12-09",
@@ -951,7 +957,7 @@
    "what": "New on their site: Flutter & Bloom Watercolor Mat, Bright Colorway ($95).",
    "buy": "https://www.bamletsmahjong.com/products/flutter-bloom-watercolor-mahjong-mat-bright-colorway",
    "url": "https://www.bamletsmahjong.com/products/flutter-bloom-watercolor-mahjong-mat-bright-colorway",
-   "img": "https://cdn.shopify.com/s/files/1/0689/4377/3854/files/WatercolorButterflyBrightMatWeb.png?v=1796910289",
+   "img": "https://cdn.shopify.com/s/files/1/0689/4377/3854/files/Flutter_and_Bloom_Watercolor_Mat.png?v=1796913367",
    "source": "store",
    "partner": true,
    "found": "2026-12-10T09:40",
@@ -6466,6 +6472,35 @@
    "source_kind": "social",
    "buy": "https://www.mahjongbysi.com",
    "nocode": true
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-10T12:50",
+   "date": "2026-12-10",
+   "day": "Thu 12/10",
+   "source": "IG story Thu 12/10",
+   "source_kind": "social",
+   "hidden": true,
+   "approved": null,
+   "tag": "sale",
+   "brand": "Peace Love Mahjong",
+   "what": "Day 8 of 12 Days of Merry Mahj: 25% off Spirit of Christmas and Merry Nutcracker tile sets with code HOLTILES25.",
+   "source_link": "https://www.instagram.com/stories/peacelovemahjong/"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-10T12:50",
+   "date": "2026-12-10",
+   "day": "Thu 12/10",
+   "source": "IG story Thu 12/10",
+   "source_kind": "social",
+   "hidden": true,
+   "approved": null,
+   "tag": "sale",
+   "brand": "Charleston Mahjong Club",
+   "what": "Day 7 of 12 Days of Mahj-mas: 25% off tote bags."
   }
  ],
  "nonpartners": [
@@ -6567,7 +6602,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-10T09:45",
+ "updated": "2026-12-10T12:55",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
