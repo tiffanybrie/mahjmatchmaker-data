@@ -225,6 +225,20 @@ DATA = {'set': SET, 'name': rec['name'], 'brand': rec['brand'], 'round': ROUND,
         'finds': finds, 'faces': fgroups, 'picks': picks, 'legacyFaces': rec.get('legacy_faces_key'), 'cards': cards, 'leftout': leftout,
         'groupsOrder': list(dict.fromkeys(c['g'] for c in cards if not c['hol']))}
 
+# ---- social drafts (ALBUM-STEPS B6, Dec 10 2026): record 'social_drafts' {lede, items:[{k,title,why,imgs[],video,poster,text_file,tall}]}
+# -> copied under s/ and shown at the top of the page; her "Looks good" + notes save to review/<set>.social.
+SOC = rec.get('social_drafts') or {}
+soc_items = []
+os.makedirs(os.path.join(OUT, 's'), exist_ok=True)
+for it in SOC.get('items', []):
+    x = {'k': it['k'], 'title': it['title'], 'why': it.get('why', ''), 'tall': bool(it.get('tall'))}
+    x['imgs'] = [put(f"s/{it['k']}-{i}.jpg", src=src_, maxs=1350, q=86) for i, src_ in enumerate(it.get('imgs', []))]
+    if it.get('video'):
+        pub = f"s/{it['k']}.mp4"; shutil.copyfile(R + it['video'], os.path.join(OUT, pub)); FILES[pub] = os.path.join(OUT, pub); x['video'] = pub
+    if it.get('poster'): x['poster'] = put(f"s/{it['k']}-poster.jpg", src=it['poster'], maxs=1080)
+    if it.get('text_file'): x['text'] = open(R + it['text_file']).read()
+    soc_items.append(x)
+DATA['social'] = soc_items; DATA['socialLede'] = SOC.get('lede', '')
 e = html.escape
 TPL = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'review_template.html')).read()
 page = (TPL.replace('__TITLE__', e(f"{rec['name']} Album Review"))

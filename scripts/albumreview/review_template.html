@@ -167,6 +167,15 @@ textarea{width:100%;min-height:140px;font:16px/1.45 var(--body);border:2px solid
 #lbx{position:fixed;top:calc(10px + env(safe-area-inset-top,0px));right:max(12px,env(safe-area-inset-right,0px));min-height:40px;border-radius:999px;border:0;background:#fff;color:#0b3f78;padding:0 16px}
 @media (prefers-reduced-motion:no-preference){.mc,.face,.cov{transition:box-shadow .15s,border-color .15s,opacity .15s}}
 @media (min-width:560px){.fgrid{grid-template-columns:repeat(6,1fr)}}
+/* Dec 10 2026 (ALBUM-STEPS B6/B7): social drafts on the album review card, her approval saves to review/<set>.social */
+.soc{margin:10px 0 22px;padding:14px;border:2px solid var(--dim);border-radius:16px;background:#fff}
+.soc h3{margin:0 0 4px}.soc .why{margin:0 0 10px;color:#5a6b85;font-size:.92em}
+.srow{display:flex;gap:10px;overflow-x:auto;padding-bottom:8px;scroll-snap-type:x mandatory}
+.srow img{flex:0 0 auto;height:300px;border-radius:10px;scroll-snap-align:start;cursor:zoom-in;box-shadow:0 2px 8px rgba(0,0,0,.12)}
+.srow.tall img{height:360px}.soc video{width:100%;max-width:320px;border-radius:12px;display:block;margin:0 auto 8px}
+.soc pre{white-space:pre-wrap;font:inherit;background:#fbf6ef;border-radius:10px;padding:10px 12px;margin:8px 0}
+.sok{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:8px}.sok button{min-height:44px;border-radius:999px;border:2px solid var(--ok);background:#fff;color:var(--ok);font-weight:700;padding:0 18px}
+.sok button[aria-pressed=true]{background:var(--ok);color:#fff}.sok input{flex:1 1 220px;min-height:44px}
 </style>
 
 <div class="wrap">
@@ -174,6 +183,7 @@ textarea{width:100%;min-height:140px;font:16px/1.45 var(--body);border:2px solid
   <h1>__SETNAME__</h1>
   <p class="lede">Every tap saves on its own. Nothing to copy or paste. When you're finished, tap <b>Done</b> at the bottom, or just say “done” in chat.</p>
   <div id="round"></div>
+  <section id="socialbox" hidden><h2 id="social">Social drafts: for your OK</h2><p class="lede" id="soclede"></p><div id="soc"></div></section>
   <div class="donebar" id="donebar" hidden><span>You tapped Done. Everything still works: keep ordering, every tap still saves.</span><button id="reopen">Still ordering</button></div>
   <div class="topview"><span>Matches view</span><div class="vt" role="group" aria-label="Matches view (top)" data-sec="main"><button data-view="cards" aria-pressed="true">Cards</button><button data-view="grid" aria-pressed="false">Grid</button></div><a href="#matches">Go to the matches ↓</a></div>
   <section id="newbox" hidden aria-live="polite"></section>
@@ -240,7 +250,7 @@ const D="__DATA__";
 const $=s=>document.querySelector(s), esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const byId=Object.fromEntries(D.cards.map(c=>[c.id,c]));
 function fresh(){return{set:D.set,round:D.round,v:{},notes:{},order:{main:D.cards.filter(c=>!c.hol).map(c=>c.id),hol:D.cards.filter(c=>c.hol).map(c=>c.id)},
-  ordering_off:false,faces:D.picks.slice(),cover:D.coverDefault,putin:[],adds:[],finds:{},anything:'',done:false}}
+  ordering_off:false,faces:D.picks.slice(),cover:D.coverDefault,putin:[],adds:[],finds:{},anything:'',done:false,social:{}}}
 let S=fresh();
 function hydrate(d){ // keep only ids this round knows about
   const n=fresh(),ok=new Set(D.cards.map(c=>c.id)),lo=new Set(D.leftout.map(l=>l.id)),fk=new Set(D.faces.flatMap(g=>g.items.map(i=>i.k)));
@@ -251,7 +261,8 @@ function hydrate(d){ // keep only ids this round knows about
   if(Number.isInteger(d.cover)&&D.covers[d.cover])n.cover=d.cover;
   n.putin=(d.putin||[]).filter(i=>lo.has(i));n.adds=(d.adds||[]).filter(a=>a&&a.k).slice(0,60);
   const fi=new Set(D.finds.map(f=>f.id));for(const[k,v]of Object.entries(d.finds||{}))if(fi.has(k)&&(v==='in'||v==='skip'))n.finds[k]=v;
-  n.anything=typeof d.anything==='string'?d.anything.slice(0,5000):'';n.done=!!d.done;return n}
+  n.anything=typeof d.anything==='string'?d.anything.slice(0,5000):'';n.done=!!d.done;
+  const sk=new Set((D.social||[]).map(x=>x.k));for(const[k,v]of Object.entries(d.social||{}))if(sk.has(k)&&v&&typeof v==='object')n.social[k]={ok:!!v.ok,note:typeof v.note==='string'?v.note.slice(0,1000):''};return n}
 
 /* ---------- saving: one write at a time, coalesced ---------- */
 let REF=null,dirty=false,writing=false,timer=null,readonly=false;
@@ -366,7 +377,13 @@ function renderNew(){const el=$('#newbox'),fa=document.activeElement,fid=fa&&el.
    return `<div class="nb"><img src="c/${id}.jpg" alt="${esc(D.name)} + ${esc(c.mat)} match card" data-z="c/${id}.jpg"><div><h4>${esc(c.title)}</h4><p class="bn">${esc(c.brand)} · now #${i+1} of ${a.length}${c.hol?' (holiday)':''}</p><p class="why">${esc(c.why)}</p>
 <div class="mv"><label for="nmv-${id}">Move to #</label><input id="nmv-${id}" data-mv="${id}" data-sec="${sec}" inputmode="numeric" pattern="[0-9]*" enterkeyhint="go" autocomplete="off"><button data-go="nmv-${id}" aria-label="Move ${esc(c.mat)} to that number">Go</button><span>of ${a.length}</span></div><button class="see" data-see="${id}" data-sec="${sec}">See it in the list</button></div></div>`}).join('');
   if(fid)document.getElementById(fid)?.focus({preventScroll:true})}
-function renderAll(){renderRound();renderNew();renderCovers();renderFaces();renderList('main');renderList('hol');renderTally();renderLeft();renderFinds();renderAdds();renderDone()}
+function renderSocial(){const L=D.social||[];if(!L.length)return;$('#socialbox').hidden=false;$('#soclede').textContent=D.socialLede||'';
+  $('#soc').innerHTML=L.map(x=>{const v=S.social[x.k]||{};return `<div class="soc" id="soc-${x.k}"><h3>${esc(x.title)}</h3><p class="why">${esc(x.why||'')}</p>
+${x.video?`<video controls playsinline preload="metadata" poster="${x.poster||''}" src="${x.video}"></video>`:''}
+${(x.imgs||[]).length?`<div class="srow${x.tall?' tall':''}">${x.imgs.map((m,i)=>`<img src="${m}" data-z="${m}" alt="${esc(x.title)} ${i+1}" loading="lazy">`).join('')}</div>`:''}
+${x.text?`<pre>${esc(x.text)}</pre>`:''}
+<div class="sok"><button data-sok="${x.k}" aria-pressed="${!!v.ok}">${v.ok?'Looks good ✓':'Looks good'}</button><label class="bn" for="sn-${x.k}">Note</label><input class="note" id="sn-${x.k}" data-snote="${x.k}" maxlength="1000" placeholder="change anything? type it here" value="${esc(v.note||'')}"></div></div>`}).join('')}
+function renderAll(){renderSocial();renderRound();renderNew();renderCovers();renderFaces();renderList('main');renderList('hol');renderTally();renderLeft();renderFinds();renderAdds();renderDone()}
 
 /* ---------- search ---------- */
 let CAT=null,catLoading=null;
@@ -403,11 +420,13 @@ document.addEventListener('click',e=>{const t=e.target;
   const un=t.closest('[data-unadd]');if(un){S.adds=S.adds.filter(x=>x.k!==un.dataset.unadd);renderAdds();save();return}
   if(t.id==='lbx'||t.id==='lb'){$('#lb').hidden=true;return}
   if(t.closest('#lb img')){$('#lb').classList.toggle('big');return}
+  const so=t.closest('[data-sok]');if(so){const k=so.dataset.sok,v=S.social[k]||{ok:false,note:''};v.ok=!v.ok;S.social[k]=v;renderSocial();save(true);document.querySelector(`[data-sok="${k}"]`)?.focus();return}
   if(t.id==='done'){S.done=!S.done;renderDone();save(true);return}
   if(t.id==='reopen'){S.done=false;renderDone();save(true);return}
   const see=t.closest('[data-see]');if(see){showInList(see.dataset.sec,see.dataset.see);return}});
 document.addEventListener('input',e=>{const t=e.target;
   if(t.dataset.note){const v=t.value.trim();v?S.notes[t.dataset.note]=t.value:delete S.notes[t.dataset.note];save()}
+  else if(t.dataset.snote){const k=t.dataset.snote,v=S.social[k]||{ok:false,note:''};v.note=t.value;S.social[k]=v;save(true)}
   else if(t.id==='anything'){S.anything=t.value;save(true)}
   else if(t.id==='q'){loadCat();search()}});
 $('#q').addEventListener('focus',loadCat);

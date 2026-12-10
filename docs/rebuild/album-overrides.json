@@ -32,31 +32,55 @@
  },
  "year-of-the-goat": {
   "match_cards_final": [
-   false,
-   "Round 2 built Dec 10 2:50am ET (67 cards, 20in mat racks, her tile racks); waiting on her review: https://claude.ai/artifact/VgpzmV33BfyPFPxaNYsvdF (HQ ten goat-round2-review-dec10)"
+   true,
+   "FINAL Dec 10 ~12pm ET: her round-2 Done (v577) applied: 64 cards in her order (OMM #1-21, non-OMM #22-59, holiday after), zoomed view on every mat card, YOTD Raspberry whole, no mat racks, material words scrubbed; album_gate PASS, material_words PASS (commit a72f7415)"
   ],
   "ordered_by_her": [
    true,
-   "Round 1 order (review db v234, Dec 10 2:20am ET) applied: cards in her order, holiday last"
+   "Round 2 order (review db v577) applied: Year of the Goat mat #1"
   ],
   "profile_cards_final": [
-   false,
-   "not started: dating-profile cards come after the album is final (her Dec 10 note)"
-  ],
-  "fym_wired": [
-   false,
-   "OWED after review: load the Goat mat + set into Find Your Mat-ch with the 3 images in assets/tiles/goat-dec09/ (split, circle, 5x5); FYM needs per-set circle image support"
+   true,
+   "Dating-profile carousel built from HER words verbatim (docs/social/year-of-the-goat-copy.md): assets/social/year-of-the-goat-launch/intro-framed/ (11 slides) + intro-story/frames/; her approval is step 7"
   ],
   "social_drafts_on_review_card": [
+   true,
+   "Dec 10 12:08pm ET: carousel, story, Top 12 middle, reel (cover, safe zones, approved end card, song Glamorous), FB group post, email on the review page (round 3) https://claude.ai/artifact/VgpzmV33BfyPFPxaNYsvdF; HQ Social plan for Fri Dec 11"
+  ],
+  "social_approved_by_her": [
    false,
-   "after the album is final (ALBUM-STEPS)"
+   "BLOCKED on her: Looks good per item on the review page (saves to review/year-of-the-goat.social); for posting Fri Dec 11"
   ],
   "launch_date_set_by_her": [
    false,
-   "not yet; album pages never carry dates"
+   "BLOCKED on her: posting Fri Dec 11 per Main's 11:52am relay; album page goes live only on her launch date (config/album-launch-slots.json not set by Claude)"
+  ],
+  "carousel_on_album_page": [
+   false,
+   "SCHEDULED after her social OK: block builder has CAROUSEL(); add to site/livepatch/year-of-the-goat-album-dec10 and rebuild"
+  ],
+  "album_page_live_200": [
+   false,
+   "STAGED: site/livepatch/year-of-the-goat-album-dec10/year-of-the-goat-codeblock.html (64 cards, set section + chest + set photos, rack disclaimer verbatim, undated; 73 jsDelivr URLs 200). BLOCKED: Squarespace page creation needs Chrome (Main/Duet, one driver) and her launch date"
+  ],
+  "fym_wired": [
+   false,
+   "BLOCKED on the rebuild: Find Your Mat-ch 1.25.18 (Goat tile set + Goat mat own listing) is the rebuild's release (Main 11:5x: helper stood down, no FYM build/gate/publish). Notes for it in docs/FOR-REBUILD.md"
+  ],
+  "album_opens_set_in_fym": [
+   false,
+   "after 1.25.18: album page FYM link ?set=year-of-the-goat"
+  ],
+  "reel_in_hq_social": [
+   false,
+   "SCHEDULED: reel + cover + caption + song are in HQ Social (needs-you) for Fri Dec 11; she posts it after her OK"
+  ],
+  "email_sent": [
+   false,
+   "SCHEDULED for launch day: template new-album-year-of-the-goat (site/email/build.py), Claude sends"
   ]
  },
- "year-of-the-goat_owed": "Album page must cover what is special about the collection incl. the lavender lacquered collector's chest, and show the set photos (her Dec 10 round-1 note). Mahj Squad Pink Floral Chinoiserie is hidden in FYM (hid:true), so it did not show in review-page search: unhide at next FYM publish.",
+ "year-of-the-goat_owed": "(1) Album page on Squarespace (hidden until her launch date) + hub/brand page/links/colour pages at launch: needs Chrome. (2) FYM 1.25.18 by the rebuild. (3) Site-wide neoprene/leatherette display-name cleanup on LIVE albums + FYM (docs/rebuild/material-words-sitewide.md). (4) IG/FB auto-DM: today sends FYM + albums hub; the hub lists the Goat once the page is live (no automation edit needed unless Main wants a Goat-specific link).",
  "oasis": {
   "match_cards_final": [
    false,

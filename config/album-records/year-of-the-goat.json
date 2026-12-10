@@ -3,7 +3,7 @@
  "set": "year-of-the-goat",
  "name": "Year of the Goat",
  "brand": "Oh My Mahjong",
- "status": "ROUND 2 REVIEW SENT Dec 10 2:50am ET (67 cards) https://claude.ai/artifact/VgpzmV33BfyPFPxaNYsvdF; waiting on her Done",
+ "status": "ALBUM FINAL (her round 2 Done Dec 10 11:24am, applied). Social drafts on the review page (round 3, Dec 10 12:08pm ET) for her OK, for posting Fri Dec 11. Album page block staged (site/livepatch/year-of-the-goat-album-dec10), not on Squarespace. FYM: the rebuild's 1.25.18.",
  "pair_mat": "Year of the Goat (Oh My Mahjong mat, part of the collection; ships first)",
  "tile_photo": {
   "file": "assets/tiles/album/year-of-the-goat.jpg",
@@ -1893,7 +1893,10 @@
   "artifact": "e84f77d4-6341-4448-80f0-0bcdd047014a",
   "url": "https://claude.ai/artifact/VgpzmV33BfyPFPxaNYsvdF",
   "sent": "2026-12-09T23:12:00-05:00",
-  "round2_sent": "2026-12-10T02:50:00-05:00"
+  "round2_sent": "2026-12-10T02:50:00-05:00",
+  "social_round_note": "Dec 10: round 3 = social approval on the same review page (album itself final, applied at round 2)",
+  "round3_sent": "2026-12-10T12:08:00-05:00",
+  "round3_version": "1796922512-7ac0"
  },
  "rounds": [
   {
@@ -1959,7 +1962,14 @@
     "Order updated (60 positions changed); new top 3: Year of the Goat, Anastasia, Flor de Oro",
     "Taken out: Heron, Luna, Poppins, Coralia",
     "Put back in: Pink Orchids",
-    "Your note: “Some mats do not have a zoomed in view, such as Amanda Toppe's.\n\nYear of the Dragon Plum mat is TOO zoomed in\n\nKeep the racks for \"match the tiles\" but remove all the racks for \"match the mat\" this time.  I don't have time to do that step and for this one it's not as important because the tiles work”"
+    "Your note: “Some mats do not have a zoomed in view, such as Amanda Toppe's.\n\nYear of the Dragon Plum mat is TOO zoomed in\n\nKeep the racks for \"match the tiles\" but remove all the racks for \"match the mat\" this time.  I don't have time to do that step and for this one it's not as important because the tiles work”",
+    "Every mat card now has the zoomed-in view: brand full-size photos for Amanda Toppe (Pink Orchids, Sparrow's Nest, Lila, Hydrangea Bliss, Limelight, Blue Willow), Summer Bloom, Pressed Flowers and Garden Party Mulberry",
+    "Year of the Dragon (YOTD Raspberry): shown whole now, not zoomed",
+    "Match-the-mat racks taken off every card; your tile racks (Macaron Purple + Cornflower Blue Scalloped) and the rack note stay",
+    "'Neoprene' and 'leatherette' are off every title (Daphne, Mabel, Tilly, Classic Lavender) and a permanent check now stops them anywhere",
+    "Sophie Clima Pink Orchids is back, with its page-curl corner repaired",
+    "Colour card now shows your first 3: Year of the Goat, Anastasia, Flor de Oro",
+    "Step 1 (Find Your Mat-ch) said Done but the Goat was not in the live app: it now reads the live app and shows Missing until the Goat is really there"
    ],
    "anything": "Some mats do not have a zoomed in view, such as Amanda Toppe's.\n\nYear of the Dragon Plum mat is TOO zoomed in\n\nKeep the racks for \"match the tiles\" but remove all the racks for \"match the mat\" this time.  I don't have time to do that step and for this one it's not as important because the tiles work without racks\n\nOMM matches 1-21\n\nNon OMM Matches 22-58\n\nTop Match is the Year of the Goat mat by OMM.  \n\nTop 8 are #1-4 OMM and #1-14 non OMM.  Top 12 Takes 2 more from each batch (OMM vs Non-OMM) - BE SURE TO USE MY ORDER FOR SOCIAL MEDIA ASSETS!!\n\nALBUM IS DONE, BUILD SOCIAL & PREPARE LAUNCH GRAPHICS\n\nDon't ever put the words \"neoprene\" or \"leatherette\" on the title, remove them wherever you've done that",
    "done": true,
@@ -2075,9 +2085,92 @@
   "Mahj Squad Pink Floral Chinoiserie is HIDDEN in Find Your Mat-ch (snapshot hid:true), which is why it did not show in the review-page search; it is on the round-2 cards. Unhide it in FYM at the next FYM publish (Main / FYM gate)."
  ],
  "hq_albums": {
-  "at": "2026-12-10T15:58:49Z",
-  "round": 2,
+  "at": "2026-12-10T17:11:33Z",
+  "round": 3,
   "url": "https://claude.ai/artifact/VgpzmV33BfyPFPxaNYsvdF",
-  "version": 121
+  "version": 122
+ },
+ "social_drafts": {
+  "lede": "The album is done. These are the launch posts, for posting Fri Dec 11. Your words are used word for word. Tap Looks good on each one, or type a change. Nothing posts until you OK it.",
+  "items": [
+   {
+    "k": "carousel",
+    "title": "1. Dating-profile carousel (11 slides)",
+    "why": "Your profile words on slide 1; then the jokes shown for real: all 52 shades = the faces, the baggage = the lavender lacquered chest, her own mat = the Year of the Goat mat. Her colors, faces, best features (your face picks), racks + your rack note, her top Oh My Mahjong matches (#1-4) and her top matches from more brands (#22-25), then MAT-ched. Caption below = yours.",
+    "imgs": [
+     "assets/social/year-of-the-goat-launch/intro-framed/1.jpg",
+     "assets/social/year-of-the-goat-launch/intro-framed/1b-52-shades.jpg",
+     "assets/social/year-of-the-goat-launch/intro-framed/1c-her-baggage.jpg",
+     "assets/social/year-of-the-goat-launch/intro-framed/2.jpg",
+     "assets/social/year-of-the-goat-launch/intro-framed/3.jpg",
+     "assets/social/year-of-the-goat-launch/intro-framed/4.jpg",
+     "assets/social/year-of-the-goat-launch/intro-framed/5.jpg",
+     "assets/social/year-of-the-goat-launch/intro-framed/6.jpg",
+     "assets/social/year-of-the-goat-launch/intro-framed/6b-play-the-field.jpg",
+     "assets/social/year-of-the-goat-launch/intro-framed/6c-play-the-field-2.jpg",
+     "assets/social/year-of-the-goat-launch/intro-framed/7.jpg"
+    ],
+    "text_file": "assets/social/year-of-the-goat-launch/ig-caption.txt"
+   },
+   {
+    "k": "story",
+    "title": "2. Story version of the carousel",
+    "why": "The same slides as 9:16 story frames, inside the safe zones.",
+    "imgs": [
+     "assets/social/year-of-the-goat-launch/intro-story/frames/story-1.jpg",
+     "assets/social/year-of-the-goat-launch/intro-story/frames/story-1b-52-shades.jpg",
+     "assets/social/year-of-the-goat-launch/intro-story/frames/story-1c-her-baggage.jpg",
+     "assets/social/year-of-the-goat-launch/intro-story/frames/story-2.jpg",
+     "assets/social/year-of-the-goat-launch/intro-story/frames/story-3.jpg",
+     "assets/social/year-of-the-goat-launch/intro-story/frames/story-4.jpg",
+     "assets/social/year-of-the-goat-launch/intro-story/frames/story-5.jpg",
+     "assets/social/year-of-the-goat-launch/intro-story/frames/story-6.jpg",
+     "assets/social/year-of-the-goat-launch/intro-story/frames/story-8.jpg",
+     "assets/social/year-of-the-goat-launch/intro-story/frames/story-9.jpg",
+     "assets/social/year-of-the-goat-launch/intro-story/frames/story-7.jpg"
+    ],
+    "tall": true
+   },
+   {
+    "k": "middle",
+    "title": "3. Middle post: your Top 12",
+    "why": "Your Top 12 in your order (Oh My Mahjong #1-6, then #22-27) around the tiles; numbered with your album numbers. Feed + story size.",
+    "imgs": [
+     "assets/social/year-of-the-goat-launch/middle/top12.jpg",
+     "assets/social/year-of-the-goat-launch/middle/top12-story.jpg"
+    ]
+   },
+   {
+    "k": "reel",
+    "title": "4. Reel (you post it; song: Glamorous, Fergie ft. Ludacris)",
+    "why": "36 seconds: the faces, the chest, the wood backs, her own mat, then all 21 of her Oh My Mahjong match cards in your order, a Find Your Mat-ch plug with Comment MATCH, and the approved end card. Real cover below. Text stays inside Instagram's safe zones. Caption = yours.",
+    "video": "assets/social/year-of-the-goat-launch/reel/v1/year-of-the-goat-reel.mp4",
+    "poster": "assets/covers/albums/reel-tall/year-of-the-goat.jpg",
+    "imgs": [
+     "assets/covers/albums/reel-tall/year-of-the-goat.jpg"
+    ],
+    "text_file": "assets/social/year-of-the-goat-launch/song.txt"
+   },
+   {
+    "k": "fbgroup",
+    "title": "5. Facebook group public post",
+    "why": "Album cover, your profile card, your Top 12 and the chest as photos.",
+    "imgs": [
+     "assets/covers/albums/00-year-of-the-goat-mahjong-tiles-cover.jpg",
+     "assets/social/year-of-the-goat-launch/intro-framed/1.jpg",
+     "assets/social/year-of-the-goat-launch/middle/top12.jpg",
+     "assets/social/year-of-the-goat-launch/intro-framed/1c-her-baggage.jpg"
+    ],
+    "text_file": "assets/social/year-of-the-goat-launch/group-post.txt"
+   },
+   {
+    "k": "email",
+    "title": "6. Email to all subscribers (approved album template)",
+    "why": "Sent on launch day. Uses your caption line.",
+    "imgs": [
+     "site/email/shots/new-album-year-of-the-goat.png"
+    ]
+   }
+  ]
  }
 }

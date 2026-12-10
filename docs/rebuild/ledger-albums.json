@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10 08:12Z",
+ "generated": "2026-12-10 17:12Z",
  "rule": "true/false = read from the live site just now. unknown = nothing checked it; never read as done.",
  "rows": [
   {
@@ -277,7 +277,7 @@
    "set": "oasis",
    "brand": "Oh My Mahjong",
    "slot": null,
-   "record_status": "REVIEW PAGE SENT Tue Nov 24 ~8:31am (21 cards): https://claude.ai/artifact/P4kGbWbP8yx4BdtfMGLgyk",
+   "record_status": "ROUND 2 REVIEW SENT Dec 10 ~3:30am ET (32 cards) https://claude.ai/artifact/P4kGbWbP8yx4BdtfMGLgyk; waiting on her Done",
    "steps": {
     "album_page_live_200": false,
     "listed_on_hub": false,
@@ -495,29 +495,34 @@
     "listed_on_brand_page": "exempt (no brand page)",
     "links_page": false,
     "fym_wired": false,
-    "album_opens_set_in_fym": "unknown",
+    "album_opens_set_in_fym": false,
     "indexing_requested": "unknown",
-    "match_cards_final": false,
-    "profile_cards_final": false,
+    "match_cards_final": true,
+    "profile_cards_final": true,
     "ordered_by_her": true,
-    "social_drafts_on_review_card": false,
-    "social_approved_by_her": "unknown",
+    "social_drafts_on_review_card": true,
+    "social_approved_by_her": false,
     "launch_date_set_by_her": false,
-    "carousel_on_album_page": "unknown",
+    "carousel_on_album_page": false,
     "carousel_posted_planoly": "unknown",
     "carousel_story_posted_planoly": "unknown",
     "middle_card_posted_planoly": "unknown",
-    "reel_in_hq_social": "unknown",
+    "reel_in_hq_social": false,
     "fb_group_public_post": "unknown",
-    "email_sent": "unknown"
+    "email_sent": false
    },
    "notes": {
-    "match_cards_final": "Round 2 built Dec 10 2:50am ET (67 cards, 20in mat racks, her tile racks); waiting on her review: https://claude.ai/artifact/VgpzmV33BfyPFPxaNYsvdF (HQ ten goat-round2-review-dec10)",
-    "ordered_by_her": "Round 1 order (review db v234, Dec 10 2:20am ET) applied: cards in her order, holiday last",
-    "profile_cards_final": "not started: dating-profile cards come after the album is final (her Dec 10 note)",
-    "fym_wired": "OWED after review: load the Goat mat + set into Find Your Mat-ch with the 3 images in assets/tiles/goat-dec09/ (split, circle, 5x5); FYM needs per-set circle image support",
-    "social_drafts_on_review_card": "after the album is final (ALBUM-STEPS)",
-    "launch_date_set_by_her": "not yet; album pages never carry dates"
+    "match_cards_final": "FINAL Dec 10 ~12pm ET: her round-2 Done (v577) applied: 64 cards in her order (OMM #1-21, non-OMM #22-59, holiday after), zoomed view on every mat card, YOTD Raspberry whole, no mat racks, material words scrubbed; album_gate PASS, material_words PASS (commit a72f7415)",
+    "ordered_by_her": "Round 2 order (review db v577) applied: Year of the Goat mat #1",
+    "profile_cards_final": "Dating-profile carousel built from HER words verbatim (docs/social/year-of-the-goat-copy.md): assets/social/year-of-the-goat-launch/intro-framed/ (11 slides) + intro-story/frames/; her approval is step 7",
+    "social_drafts_on_review_card": "Dec 10 12:08pm ET: carousel, story, Top 12 middle, reel (cover, safe zones, approved end card, song Glamorous), FB group post, email on the review page (round 3) https://claude.ai/artifact/VgpzmV33BfyPFPxaNYsvdF; HQ Social plan for Fri Dec 11",
+    "social_approved_by_her": "BLOCKED on her: Looks good per item on the review page (saves to review/year-of-the-goat.social); for posting Fri Dec 11",
+    "launch_date_set_by_her": "BLOCKED on her: posting Fri Dec 11 per Main's 11:52am relay; album page goes live only on her launch date (config/album-launch-slots.json not set by Claude)",
+    "carousel_on_album_page": "SCHEDULED after her social OK: block builder has CAROUSEL(); add to site/livepatch/year-of-the-goat-album-dec10 and rebuild",
+    "fym_wired": "BLOCKED on the rebuild: Find Your Mat-ch 1.25.18 (Goat tile set + Goat mat own listing) is the rebuild's release (Main 11:5x: helper stood down, no FYM build/gate/publish). Notes for it in docs/FOR-REBUILD.md",
+    "album_opens_set_in_fym": "after 1.25.18: album page FYM link ?set=year-of-the-goat",
+    "reel_in_hq_social": "SCHEDULED: reel + cover + caption + song are in HQ Social (needs-you) for Fri Dec 11; she posts it after her OK",
+    "email_sent": "SCHEDULED for launch day: template new-album-year-of-the-goat (site/email/build.py), Claude sends"
    }
   }
  ]
