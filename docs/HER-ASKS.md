@@ -2,7 +2,6 @@
 # One line per ask: `- asked <YYYY-MM-DD HH:MM> | <what, in her words> | <exact next step>`. Delete the line only when it is done and she can see it.
 # scripts/checks/next_job.py reads this file. Every wake and every turn starts with it. (Dec 5 2026: Beaumont's kit fell off the wake chain after 3 wakes.)
 
-- asked 2026-12-09 21:55 | "Virora replied that we can dispute it so please submit our receipt" + 21:56 "My paypal is logged in" (her YES to submit; Virora case PP-R-ZPD-655984811, $101.34 ACH return, due Thu Dec 11 11:59pm CT) | In her Chrome (PayPal signed in): open the case, respond/dispute with the Virora receipt PDF + Virora's Nov 30 payout email and their reply saying we can dispute; submit; screenshot the confirmation; log in docs/ANSWERS.md; one hq/now fyi "Virora PayPal dispute submitted <time>". Rebuild session has no browser; Main or the watchdog does it now, not at the Dec 10 reminder.
 - [Dec 6 23:11] Review her Instagram grid: album-cover captions name 'partner brands' not the brand shown; list every post + proposed caption fix (Google play, grid-only edits). REVIEW DONE 11:20pm (docs/social/ig-review-2026-12-06.md) | DONE Dec 7 12:35am (34 covers + 2 Sadie Jane; Coquette + Cypress Forest need her word).
 - [Dec 7 00:11] Research: where the code sits in the Instagram/Facebook posts Google cites (first line vs middle vs end), before any caption rule for new posts. Do with the signed-out checks; log in 00p.
 - [Dec 7 00:29] TEACHMAHJ: strategy to get the leaked instructor code off SimplyCodes' top spot / out of Google's 20% line.

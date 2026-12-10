@@ -19,3 +19,4 @@ Recipients (owed per tracker Nov 17, no payout yet / schedule unknown):
 - Bam! Let's Mahjong ($61.66): info@bamletsmahjong.com
 - My Fair Mahjong (~$395 left, irregular; pays as Rising Rock LLC): smiles@myfairmahjong.com
 Not emailed: Miss Mahjong (schedule known: twice monthly; Oct 16-31 payout looks late -> check GoAffPro payouts first), Bird & Bamboo / Mahj Squad / Charleston / Britt Mills / OMM (known, not due yet).
+- 2026-12-10 2:35am: Anders Ruff follow-up scheduled in Gmail web for Thu Dec 10 8:00 AM ET (reply in the Dec 1 thread to joanna@andersruff.com), Tiffany's yes 2:22am.
