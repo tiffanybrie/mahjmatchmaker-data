@@ -58,3 +58,5 @@ Read before building ANY reel, carousel or story that shows the FYM app. Written
 ## Added Dec 10 2026 (Tiffany 10:59pm)
 - **Racks contrast, not tone-match.** In every Find Your Mat-ch visual (reels, hero, stories, swipes) do not default to racks that match the mat's edge colour; that flattens the tablescape (Chantilly + blue racks reads all blue). Pick a contrasting rack that makes the mat pop (Chantilly + purple). Tonal racks only when she chose them.
 - **The Instagram bio text never changes** (evergreen). Launch-day updates go to the /links page (link in bio), never the bio.
+
+- **Neutral backgrounds by default (Tiffany Dec 10 11:34pm).** Posts, middle posts and stories sit on white, off-white/beige (#f6e9e0, Sadie Jane middle post) or peach so the mats pop; no strong backgrounds (plum, green, patterns, circles) competing with mats. Peach/green accents only where she asked (Goat reel).
