@@ -10,3 +10,9 @@ Canvas: https://claude.ai/artifact/7Mw7er5wu6nSKCA1T8JZXB ("making my graphic de
 7. RAINBOW ORDER: all albums together in rainbow order is a signature. The site separates albums by colour groups with GAPS and NOT in rainbow order (reds/pinks, blues, greens, violets...). Fix: one continuous true rainbow sequence (ROYGBIV, then neutrals) so a zoomed-out view reads as a rainbow; use it when explaining albums ("the depth of colour knowledge inside the albums").
 8. ALBUM COVERS ARE 4:5, never cropped square: square crops lose the tiles and show the box. 4:5 started as the Facebook post size and shows the tiles.
 (Message ended mid-sentence: "the more you can kind of see the tiles helps to ...")
+
+## Continued, 12:22am
+9. EYE CANDY: "the more you can see the tiles helps to visually entice people. Mahjong is an eye candy thing... it's a beautiful game. Don't cover up the game." Let tiles be seen; let rainbow order shine.
+10. COLOUR THEORY IS THE BRAND'S BIG IDEA: her Instagram profile icon has the COLOUR WHEEL around it on purpose: "everything around here relates to colour theory, matching, colour and colourfulness." For a rebrand she'd love the colour wheel / spectrum / rainbow to "sing louder than any single colour", more than pink and navy everywhere. Keep the base: navy flame heart with pink heart centre (she loves it). Navy = neutral (and masculine), pink = love (feminine); she's fine with LESS pink. Rainbows are happy; showcasing rainbow colour is "a very happy place".
+11. Origin of the colour-wheel idea: Claude's colour-wheel graphic of a tile set's real colours ("we're using real colour matching... the colour wheel should be part of this brand for sure").
+12. FORGOTTEN ASSETS to consider: the favicon's TWO-TILE HEARTS (two little tiles loving each other) "that you never use"; the old reels' WIGGLING TILE that wiggles up next to a mat (a mat and a tile getting close). Some old pieces are good, some should go.
