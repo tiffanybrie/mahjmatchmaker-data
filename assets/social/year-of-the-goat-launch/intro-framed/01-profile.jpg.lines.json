@@ -1,0 +1,431 @@
+[
+{
+"text": "Year of the Goat",
+"size": 80,
+"align": "start",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+166,
+432,
+822,
+508
+],
+"avail": 656,
+"lines": [
+{
+"box": [
+166,
+424,
+822,
+515
+],
+"words": 4
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0
+},
+{
+"text": "Dating Profile",
+"size": 29,
+"align": "start",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+166,
+516,
+914,
+551
+],
+"avail": 748,
+"lines": [
+{
+"box": [
+166,
+516,
+380,
+551
+],
+"words": 2
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0
+},
+{
+"text": "Lives at Oh My Mahjong",
+"size": 27,
+"align": "start",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+166,
+559,
+914,
+591
+],
+"avail": 748,
+"lines": [
+{
+"box": [
+166,
+559,
+492,
+591
+],
+"words": 5
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0
+},
+{
+"text": "Interests",
+"size": 27,
+"align": "start",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+166,
+601,
+914,
+633
+],
+"avail": 748,
+"lines": [
+{
+"box": [
+166,
+601,
+282,
+633
+],
+"words": 1
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0
+},
+{
+"text": "Peacocks",
+"size": 22,
+"align": "start",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+166,
+643,
+298,
+686
+],
+"avail": 128,
+"lines": [
+{
+"box": [
+185,
+651,
+279,
+678
+],
+"words": 1
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0
+},
+{
+"text": "Woodworking",
+"size": 22,
+"align": "start",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+308,
+643,
+489,
+686
+],
+"avail": 177,
+"lines": [
+{
+"box": [
+327,
+651,
+470,
+678
+],
+"words": 1
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0
+},
+{
+"text": "Botanical gardens",
+"size": 22,
+"align": "start",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+499,
+643,
+720,
+686
+],
+"avail": 217,
+"lines": [
+{
+"box": [
+518,
+651,
+701,
+678
+],
+"words": 2
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0
+},
+{
+"text": "Family heirlooms",
+"size": 22,
+"align": "start",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+730,
+643,
+946,
+686
+],
+"avail": 212,
+"lines": [
+{
+"box": [
+749,
+651,
+927,
+678
+],
+"words": 2
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0
+},
+{
+"text": "MY TYPE",
+"size": 18,
+"align": "start",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+190,
+758,
+890,
+781
+],
+"avail": 700,
+"lines": [
+{
+"box": [
+190,
+758,
+326,
+781
+],
+"words": 2
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0
+},
+{
+"text": "Someone who can handle all 52 shades of me.",
+"size": 30,
+"align": "start",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+190,
+790,
+890,
+826
+],
+"avail": 700,
+"lines": [
+{
+"box": [
+190,
+790,
+872,
+825
+],
+"words": 9
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0
+},
+{
+"text": "RELATIONSHIP STATUS",
+"size": 18,
+"align": "start",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+190,
+886,
+890,
+909
+],
+"avail": 700,
+"lines": [
+{
+"box": [
+190,
+886,
+500,
+909
+],
+"words": 2
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0
+},
+{
+"text": "It\u2019s complicated. I came with my own mat. \ud83d\udc85",
+"size": 30,
+"align": "start",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+190,
+918,
+890,
+954
+],
+"avail": 700,
+"lines": [
+{
+"box": [
+190,
+918,
+875,
+953
+],
+"words": 9
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0
+},
+{
+"text": "MOST LIKELY TO",
+"size": 18,
+"align": "start",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+190,
+1014,
+890,
+1037
+],
+"avail": 700,
+"lines": [
+{
+"box": [
+190,
+1014,
+420,
+1037
+],
+"words": 3
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0
+},
+{
+"text": "Show up with baggage. A lavender and gold lacquered chest, to be precise.",
+"size": 30,
+"align": "start",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+190,
+1046,
+890,
+1118
+],
+"avail": 700,
+"lines": [
+{
+"box": [
+190,
+1046,
+854,
+1081
+],
+"words": 8
+},
+{
+"box": [
+190,
+1082,
+644,
+1117
+],
+"words": 5
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0
+},
+{
+"text": "DATING PROFILE",
+"size": 15,
+"align": "start",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+457,
+1229,
+623,
+1247
+],
+"avail": 166,
+"lines": [
+{
+"box": [
+457,
+1229,
+623,
+1247
+],
+"words": 2
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0
+}
+]

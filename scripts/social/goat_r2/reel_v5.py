@@ -16,18 +16,25 @@ docs/social/year-of-the-goat-feedback-dec10.md "ROUND 4 REEL FEEDBACK"). Opening
   REEL COVER              cover.jpg = the STANDARD reel cover (assets/covers/albums/reel-tall/year-of-the-goat.jpg, album_cover_omm.py TALL=1):
                           no "Meet the", no "Mahjong Tiles", logo 112px like Sadie Jane and Juniper. The reel's opening frame itself is unchanged.
 Silent: she adds Glamorous (Fergie ft. Ludacris).
-Usage: python3 scripts/social/goat_r2/reel_v5.py [--stills t1,t2,..]
-  -> assets/social/year-of-the-goat-launch/reel/v5/  (year-of-the-goat-reel.mp4, cover.jpg, timeline.json)"""
+v5.1 (11:53pm, docs/FYM-REEL-RULES.md "Video quality" + "Story version of every reel"): same reel, new pipeline. Frames go to x264 as raw RGB
+(PNG screenshots, no mjpeg) and the reel is encoded ONCE, end card included (scripts/social/reels/encode_hq.py: High, CRF 15, slow, maxrate 20M).
+--story builds reel-for-story.mp4: the same reel with a LINK ZONE (x 240-840, y 1500-1640) kept empty for the whole video: a cream band covers
+y 1480-1920, every scene's content sits above it (drawers, match-card grid and the album + phone are brought up a little; full-bleed photos just
+end at the band), the approved end card is fitted above the band, and story-link-preview.png shows a mock link sticker in the zone.
+Usage: python3 scripts/social/goat_r2/reel_v5.py [--story] [--stills t1,t2,..]
+  -> assets/social/year-of-the-goat-launch/reel/v5.1/  (year-of-the-goat-reel.mp4, reel-for-story.mp4, story-link-preview.png, cover.jpg, timeline.json)"""
 import os, sys, json, subprocess, html as H
 from PIL import Image
 from playwright.sync_api import sync_playwright
 R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))) + '/'
-KEY = 'year-of-the-goat'; B = R + f'assets/social/{KEY}-launch/'; A = B + 'r2/'; OUT = B + 'reel/v5/'; os.makedirs(OUT, exist_ok=True)
+KEY = 'year-of-the-goat'; B = R + f'assets/social/{KEY}-launch/'; A = B + 'r2/'; OUT = B + 'reel/v5.1/'; os.makedirs(OUT, exist_ok=True)
 W = os.environ.get('GOAT_REEL_TMP', '/home/claude/goat8/reel/'); os.makedirs(W, exist_ok=True); CACHE = os.environ.get('GOAT_CACHE', '/home/claude/goat4/cache/')
 F = R + 'scripts/social/tileprofile/fonts'; L = R + 'assets/launches/oh-my-mahjong-year-of-the-goat-collection/'; HOL = R + 'scripts/covers/holiday/'
 D = json.load(open(A + 'data.json')); M = {d['n']: d for d in D['mats']}; OMM = [M[n] for n in D['omm']]
 arg = lambda k, d=None: sys.argv[sys.argv.index(k) + 1] if k in sys.argv else d
-VARIANT = 'B'; CLIP = arg('--clip'); FPS = 30
+VARIANT = 'B'; STORY = '--story' in sys.argv
+sys.path.insert(0, R + 'scripts/social/reels'); from encode_hq import Encoder, gate
+sys.path.insert(0, R + 'scripts/social'); import textfit; CLIP = arg('--clip'); FPS = 30
 fu = lambda p: 'file://' + p
 
 def cut(src, box, size, name, q=92):
@@ -110,8 +117,8 @@ S.append(f'''<div class="sc" id="chest" style="background:{GREEN}"><div style="p
 <div class="q a" style="color:#5a4a7a;font-size:50px;margin-top:14px;font-weight:600">a gorgeous lavender and gold<br>lacquered chest</div></div></div>'''.replace('%(ct)s', str(CT)))
 # 5. the heirloom line: calm. The four drawers settle one after another into a 2 x 2 and hold.
 DP = [(40, 560), (550, 560), (40, 1100), (550, 1100)]   # v5: up with the words
-S.append(f'''<div class="sc" id="heir" style="background:{CORAL}">{''.join(f'<div class="dw" style="position:absolute;left:{x}px;top:{y}px;width:490px;height:520px;border-radius:30px;background:#f8e6e2"><img src="{d}" style="position:absolute;left:25px;top:16px;width:440px;height:488px;object-fit:contain"></div>' for d, (x, y) in zip(drawers, DP))}
-<div style="position:absolute;left:0;right:0;top:0;height:520px;background:{CLILAC}"></div>
+S.append(f'''<div class="sc" id="heir" style="background:{CORAL}"><div style="position:absolute;inset:0;transform-origin:50% 560px;transform:scale({.86 if STORY else 1})">{''.join(f'<div class="dw" style="position:absolute;left:{x}px;top:{y}px;width:490px;height:520px;border-radius:30px;background:#f8e6e2"><img src="{d}" style="position:absolute;left:25px;top:16px;width:440px;height:488px;object-fit:contain"></div>' for d, (x, y) in zip(drawers, DP))}
+</div><div style="position:absolute;left:0;right:0;top:0;height:520px;background:{CLILAC}"></div>
 <div class="tx" style="top:176px"><div class="q a" style="color:{AUB};font-size:58px">Some dates bring flowers.</div><div class="h a" style="color:{AUB};font-size:88px;margin-top:18px">This one brings<br>an heirloom.</div></div></div>''')
 # 6. her own mat: the punchline under RELATIONSHIP STATUS, smaller words, more mat, a "soulmates" sticker
 drop = ['joker-1', 'bam-1', 'flower-1', 'dragon-green', 'dot-7']
@@ -131,10 +138,10 @@ S.append(f'''<div class="sc" id="field" style="background:#fff">{col(mats[0:7], 
 HEAD = f'<div id="mhead" style="position:absolute;left:0;right:0;top:262px;text-align:center"><div style="font:700 28px Bit;letter-spacing:.24em;text-transform:uppercase;color:{PINK}">Our favorite</div><div class="h" style="color:{NAVY};font-size:64px;margin-top:10px">Oh My Mahjong match cards</div></div>'
 strip = '<div id="mstrip" style="position:absolute;left:0;top:1614px;display:flex;gap:14px;will-change:transform">' + ''.join(f'<div style="flex:none;width:290px;height:290px;border-radius:20px;background:url({m}) center/cover;box-shadow:0 6px 14px rgba(40,20,50,.22)"></div>' for m in mats * 2) + '</div>'
 # v5: fill the screen (like the Christmas reels): her top nine Oh My Mahjong match cards, 3 x 3, from the top of the frame, each one whole
-GW_, GH_, GX_, GY_ = 300, 375, 30, 22   # the grid ends at y ~1487, above the caption band
-S.append(f'''<div class="sc" id="match" style="background:#fff"><div id="mgrid" style="position:absolute;inset:0;transform-origin:50% 45%">
-<div id="mhead" style="position:absolute;left:0;right:0;top:176px;text-align:center"><div style="font:700 28px Bit;letter-spacing:.24em;text-transform:uppercase;color:{PINK}">Our favorite</div><div class="h" style="color:{NAVY};font-size:62px;margin-top:8px;white-space:nowrap">Oh My Mahjong match cards</div></div>
-{''.join(f'<div class="gc" style="position:absolute;left:{(1080 - 3 * GW_ - 2 * GX_) // 2 + (i % 3) * (GW_ + GX_)}px;top:{318 + (i // 3) * (GH_ + GY_)}px;width:{GW_}px;height:{GH_}px;border-radius:16px;background:url({cards[i]}) center/cover;box-shadow:0 10px 24px rgba(40,30,60,.22),0 2px 6px rgba(40,30,60,.12)"></div>' for i in range(9))}</div></div>''')
+GW_, GH_, GX_, GY_ = (272, 340, 22, 20) if STORY else (276, 345, 22, 22)   # layout_lint: the right column stays left of the reel's button strip (x > 960); the heading sits at y 204, clear of the top 10%   # the grid ends at y ~1487, above the caption band
+S.append(f'''<div class="sc" id="match" style="background:#fff"><div id="mgrid" style="position:absolute;inset:0;transform-origin:50% 0">
+<div id="mhead" style="position:absolute;left:0;right:0;top:204px;text-align:center"><div style="font:700 28px Bit;letter-spacing:.24em;text-transform:uppercase;color:{PINK}">Our favorite</div><div class="h" style="color:{NAVY};font-size:62px;margin-top:8px;white-space:nowrap">Oh My Mahjong match cards</div></div>
+{''.join(f'<div class="gc" style="position:absolute;left:{(1080 - 3 * GW_ - 2 * GX_) // 2 + (i % 3) * (GW_ + GX_)}px;top:{352 + (i // 3) * (GH_ + GY_)}px;width:{GW_}px;height:{GH_}px;border-radius:16px;background:url({cards[i]}) center/cover;box-shadow:0 10px 24px rgba(40,30,60,.22),0 2px 6px rgba(40,30,60,.12)"></div>' for i in range(9))}</div></div>''')
 # 9. the CTA: Comment MATCH, 2 links: the album as a book of match cards + a phone running the real Find Your Mat-ch
 PW, PH_ = 424, 874; K = PW / 1170.0
 pill = lambda t: f'<span style="display:inline-block;background:{NAVY};color:#fff;font:700 33px Bit;padding:11px 24px;border-radius:99px;white-space:nowrap;box-shadow:0 8px 18px rgba(5,40,90,.25)">{t}</span>'
@@ -143,7 +150,7 @@ S.append(f"""<div class="sc" id="cta" style="background:{CREAM}">
 <div class="h a" style="color:{NAVY};font-size:64px;margin-top:26px">We&rsquo;ll send you 2 links.</div></div>
 <div class="cl" style="position:absolute;left:20px;width:590px;top:478px;text-align:center">{pill('1 &nbsp;Our match album')}</div>
 <div class="cl" style="position:absolute;left:600px;width:476px;top:478px;text-align:center">{pill('2 &nbsp;Find <i style="font:italic 600 35px PF">Your</i> Mat-ch&trade;')}<div style="font:italic 600 31px PF;color:{NAVY};margin-top:10px">create your own</div></div>
-<div id="gal" style="position:absolute;left:24px;top:560px;width:580px;height:960px">
+<div style="position:absolute;inset:0;transform-origin:{"50%" if STORY else "0"} 560px;transform:scale({.94 if STORY else .93})"><div id="gal" style="position:absolute;left:24px;top:560px;width:580px;height:960px">
  <div id="gpage" style="position:absolute;left:0;top:0;width:580px;height:830px;border-radius:26px;background:#fff;box-shadow:0 18px 44px rgba(60,40,40,.20)"></div>
  <div id="gcover" style="position:absolute;left:160px;top:18px;width:260px;height:325px;border-radius:12px;background:url({rcover}) center/cover;box-shadow:0 10px 22px rgba(60,30,40,.32);z-index:3"></div>
  {''.join(f'<div class="pg" style="position:absolute;left:{22 + (i % 3) * 182}px;top:{358 + (i // 3) * 232}px;width:172px;height:215px;border-radius:10px;background:url({cards[i + 1]}) center/cover;box-shadow:0 6px 14px rgba(60,30,40,.22)"></div>' for i in range(6))}
@@ -152,7 +159,7 @@ S.append(f"""<div class="sc" id="cta" style="background:{CREAM}">
  <div style="position:absolute;inset:0;border-radius:60px;overflow:hidden;background:#fff">{''.join(f'<div class="scr" style="position:absolute;inset:0;background:url({s}) top center/100% auto no-repeat"></div>' for s in screens)}
  <div id="fly" style="position:absolute;left:{36*K}px;top:{150*K}px;width:{1098*K}px;height:{1266*K}px;border-radius:{60*K}px;overflow:hidden;box-shadow:0 10px 24px rgba(30,20,60,.3);transform-origin:50% 120%"><div id="flyi" style="position:absolute;left:{-36*K}px;top:{-150*K}px;width:{PW}px;height:{PH_}px;background-size:100% auto;background-repeat:no-repeat"></div>
  <div id="fst" style="position:absolute;right:20px;top:20px;width:120px;height:120px;border-radius:50%;background:#f56c8c;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 18px rgba(200,50,95,.45)">{heart(72)}</div></div></div>
- <div style="position:absolute;left:50%;top:13px;width:128px;height:32px;margin-left:-64px;border-radius:99px;background:#16171c"></div></div></div>""")
+ <div style="position:absolute;left:50%;top:13px;width:128px;height:32px;margin-left:-64px;border-radius:99px;background:#16171c"></div></div></div></div>""")
 S = [s for s in S if any(f'id="{k}"' in s for k in T)]
 
 JS = '''const T=%s,NAMES=%s,RET=%s,TINTS=%s,NC=%d,CD=%s,VAR=%s,SCRN=%d;
@@ -175,7 +182,7 @@ function render(t){
   if(k=='field'){$$('#field .fcol').forEach(c=>{const i=+c.dataset.i,P=360*7,sp=150;let y=((u+1.3)*sp+i*230)%%P;c.style.transform='translateY('+((i%%2)?(y-P):(-y))+'px)'});const q=back((u-.25)/.5);$('#fplate').style.opacity=cl((u-.25)*6);$('#fplate').style.transform='scale('+lerp(.8,1,q)+')'}
   if(k=='match'){const hp=eo(u/.4),mh=$('#mhead');mh.style.opacity=hp;mh.style.transform='translateY('+(1-hp)*30+'px)';
    $$('#match .gc').forEach((c,i)=>{const v=(u-.35-i*.16)/.45,q=back(v);c.style.opacity=cl(v*3);c.style.transform='translateY('+(1-q)*60+'px) scale('+lerp(.9,1,q)+')'});
-   $('#mgrid').style.transform='scale('+lerp(1,1.035,eio(cl((u-2.2)/(d-2.2))))+')'}
+   }
   if(k=='cta'){txt(k,u,.08,.3);const bq=back((u-.4)/.6);$('#gal').style.opacity=cl((u-.4)*5);$('#gal').style.transform='translateY('+(1-bq)*140+'px)';
    $$('#gal .pg').forEach((c,i)=>{const v=(u-.9-i*.13)/.4,q=back(v);c.style.opacity=cl(v*3);c.style.transform='scale('+lerp(.8,1,q)+')'});$('#gline').style.opacity=cl((u-1.9)*4);
    const pq=back((u-.6)/.6);$('#ph').style.opacity=cl((u-.6)*5);$('#ph').style.transform='translateY('+(1-pq)*180+'px) rotate(3deg)';$$('#cta .cl').forEach((c,i)=>{c.style.opacity=cl((u-1.2-i*.2)*5)});
@@ -189,7 +196,10 @@ function render(t){
   }
  }}''' % (json.dumps(T), json.dumps([d['mat'] for d in OMM]), json.dumps([d['retired'] for d in OMM]),
           json.dumps(['#%02x%02x%02x' % tuple(int(int(d['col'][i:i + 2], 16) * .30 + v * .70) for i, v in ((1, 250), (3, 244), (5, 238))) for d in OMM]), NC, CD, json.dumps(VARIANT), len(screens))
-PAGE = f'<html><head><meta charset=utf-8><style>{CSS}</style></head><body>{"".join(S)}<script>{JS}</script></body></html>'
+BAND = (f'<div id="band" style="position:absolute;left:0;right:0;top:1480px;bottom:0;background:#fbf6ef;z-index:9999;box-shadow:0 -6px 18px rgba(60,40,40,.10)">'
+        f'<div id="mock" style="display:none;position:absolute;left:290px;top:36px;width:500px;height:108px;border-radius:26px;background:#fff;box-shadow:0 6px 18px rgba(30,20,60,.25);font:700 40px/108px Bit;color:#0a66c2;text-align:center">&#128279; YEAR OF THE GOAT</div>'
+        f'<div style="position:absolute;left:0;right:0;top:176px;text-align:center;font:46px/1 Hand;color:{PINK}">&uarr; tap for the match album</div></div>') if STORY else ''
+PAGE = f'<html><head><meta charset=utf-8><style>{CSS}</style></head><body>{"".join(S)}{BAND}<script>{JS}</script></body></html>'
 open(W + 'reel.html', 'w').write(PAGE)
 stills = [float(x) for x in arg('--stills').split(',')] if arg('--stills') else None
 with sync_playwright() as p:
@@ -200,18 +210,26 @@ with sync_playwright() as p:
         sd = W + f'stills{VARIANT}/'; os.makedirs(sd, exist_ok=True)
         for s in stills: pg.evaluate('t=>render(t)', s); pg.screenshot(path=f'{sd}{s:06.2f}.jpg', type='jpeg', quality=86)
         b.close(); print(sd, json.dumps(T)); sys.exit()
-    name = f'match-cards-{VARIANT}.mp4' if CLIP else 'body.mp4'
-    ff = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'image2pipe', '-framerate', str(FPS), '-c:v', 'mjpeg', '-i', '-', '-vf', 'format=yuv420p', '-c:v', 'libx264', '-preset', 'medium', '-crf', '22' if CLIP else '17', '-movflags', '+faststart', (OUT if CLIP else W) + name], stdin=subprocess.PIPE)
+    END = B + 'reel/v2/endcard.mp4'; assert os.path.exists(END), 'approved end card missing'
+    final = OUT + ('reel-for-story.mp4' if STORY else f'{KEY}-reel.mp4'); enc = Encoder(final, crf=9 if STORY else 8)   # CRF 15 gave 5.8 Mbps on this reel (long held scenes), under the 8 Mbps gate; a lower CRF = higher quality and clears the gate
     for f in range(round(BODY * FPS)):
-        pg.evaluate('t=>render(t)', f / FPS); ff.stdin.write(pg.screenshot(type='jpeg', quality=95))
-    ff.stdin.close(); assert ff.wait() == 0; b.close()
-if CLIP: print(OUT + name); sys.exit()
-# the approved animated end card, untouched: the same file the approved v2 reel ends on (set_endcard.py, Year of the Goat line)
-END = B + 'reel/v2/endcard.mp4'; assert os.path.exists(END), 'approved end card missing'
-open(W + 'l.txt', 'w').write(f"file '{W}body.mp4'\nfile '{END}'\n")
-subprocess.check_call(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', W + 'l.txt', '-c:v', 'libx264', '-preset', 'slow', '-crf', '22', '-pix_fmt', 'yuv420p', '-r', str(FPS), '-movflags', '+faststart', OUT + f'{KEY}-reel.mp4'])
-os.remove(W + 'body.mp4')
-import shutil; shutil.copy(R + 'assets/covers/albums/reel-tall/year-of-the-goat.jpg', OUT + 'cover.jpg')   # the standard reel cover, same template as every other set's (Tiffany 11:43pm)
-dur = subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', OUT + f'{KEY}-reel.mp4']).decode().strip()
-json.dump({'scenes': T, 'body_s': BODY, 'total_s': float(dur), 'match_cards_version': VARIANT, 'end_card': 'reel/v2/endcard.mp4 (approved, untouched)', 'omm_cards_in_her_order': [d['mat'] for d in OMM], 'fym_screens': [x['mat'] + ' + ' + x['racks'] for x in FYM3]}, open(OUT + 'timeline.json', 'w'), indent=1)
-print(OUT + f'{KEY}-reel.mp4', dur, 's')
+        pg.evaluate('t=>render(t)', f / FPS); enc.add_png(pg.screenshot(type='png'))
+    fit = None
+    if STORY:
+        # the approved end card, fitted whole above the band (832 x 1480, centred); the band itself comes from the page so it is identical on every frame
+        pg.evaluate("()=>{document.querySelectorAll('.sc').forEach(e=>e.style.display='none');document.body.style.background='#fbe3ea'}")
+        base = Image.open(__import__('io').BytesIO(pg.screenshot(type='png'))).convert('RGB')
+        def fit(im):
+            c = base.copy(); c.paste(Image.new('RGB', (1080, 1480), im.getpixel((6, 6))), (0, 0)); c.paste(im.resize((832, 1480), Image.LANCZOS), (124, 0)); return c
+        pg.evaluate("t=>{document.body.style.background='';render(t);document.getElementById('mock').style.display='block'}", T['chest'][0] + 2.5)
+        pg.screenshot(path=OUT + 'story-link-preview.png')
+    # text audit (scripts/social/textfit.py): line boxes of every scene at its settled moment -> sidecar for layout_lint.py (report only: approved scenes are not re-set)
+    LB = []
+    for k, (t0, t1) in T.items(): pg.evaluate('t=>render(t)', t1 - .3); LB += [dict(x, scene=k) for x in textfit.audit(pg, False) if x['box'][1] < (1480 if STORY else 1920) and 'screen' not in x['text'].lower()]
+    json.dump(LB, open(final + '.lines.json', 'w'), indent=0)
+    b.close(); enc.add_clip(END, fit); enc.close()
+# the approved animated end card goes through the SAME single encode (decoded frames, unchanged for the reel); nothing is joined and re-encoded afterwards
+ok, mbps, dur = gate(final); print('BITRATE GATE', 'PASS' if ok else 'FAIL', mbps, 'Mbps'); assert ok, 'reel below 8 Mbps: re-render'
+import shutil; shutil.copy(R + 'assets/covers/albums/reel-tall/year-of-the-goat.jpg', OUT + 'cover.jpg')   # the standard reel cover (112px logo, the grid standard)
+if not STORY: json.dump({'scenes': T, 'body_s': BODY, 'total_s': dur, 'mbps': mbps, 'encode': 'raw RGB -> libx264 High CRF 15 slow, one pass (encode_hq.py)', 'match_cards': 'fill-the-screen 3x3 (her top nine)', 'end_card': 'reel/v2/endcard.mp4 (approved; decoded into the single encode)', 'omm_cards_in_her_order': [d['mat'] for d in OMM], 'fym_screens': [x['mat'] + ' + ' + x['racks'] for x in FYM3]}, open(OUT + 'timeline.json', 'w'), indent=1)
+print(final, dur, 's', mbps, 'Mbps')

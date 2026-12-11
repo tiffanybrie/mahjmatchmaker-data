@@ -1,0 +1,179 @@
+[
+{
+"text": "YEAR OF THE GOAT \u00b7 HER PROFILE",
+"size": 17,
+"align": "start",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+166,
+70,
+914,
+91
+],
+"avail": 748,
+"lines": [
+{
+"box": [
+166,
+70,
+550,
+91
+],
+"words": 7
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0
+},
+{
+"text": "All 52 shades of her",
+"size": 78,
+"align": "start",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+166,
+101,
+914,
+257
+],
+"avail": 748,
+"lines": [
+{
+"box": [
+166,
+95,
+684,
+185
+],
+"words": 3
+},
+{
+"box": [
+166,
+173,
+402,
+263
+],
+"words": 2
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0
+},
+{
+"text": "MY TYPE",
+"size": 20,
+"align": "start",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+166,
+275,
+914,
+299
+],
+"avail": 748,
+"lines": [
+{
+"box": [
+166,
+275,
+309,
+299
+],
+"words": 2
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0
+},
+{
+"text": "Someone who can handle all 52 shades of me.",
+"size": 33,
+"align": "start",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+166,
+307,
+914,
+347
+],
+"avail": 748,
+"lines": [
+{
+"box": [
+166,
+305,
+794,
+349
+],
+"words": 9
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0
+},
+{
+"text": "Photo credit Oh My Mahjong",
+"size": 15,
+"align": "right",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+166,
+1135,
+914,
+1153
+],
+"avail": 748,
+"lines": [
+{
+"box": [
+703,
+1135,
+914,
+1153
+],
+"words": 5
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0
+},
+{
+"text": "DATING PROFILE",
+"size": 15,
+"align": "start",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+457,
+1229,
+623,
+1247
+],
+"avail": 166,
+"lines": [
+{
+"box": [
+457,
+1229,
+623,
+1247
+],
+"words": 2
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0
+}
+]

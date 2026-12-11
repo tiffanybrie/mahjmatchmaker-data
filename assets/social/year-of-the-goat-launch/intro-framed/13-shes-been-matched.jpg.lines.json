@@ -1,0 +1,216 @@
+[
+{
+"text": "YEAR OF THE GOAT \u00b7 HER PROFILE",
+"size": 19,
+"align": "center",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+0,
+132,
+1080,
+155
+],
+"avail": 1080,
+"lines": [
+{
+"box": [
+326,
+132,
+754,
+155
+],
+"words": 7
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0
+},
+{
+"text": "She\u2019s been MAT-ched!",
+"size": 92,
+"align": "center",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+0,
+163,
+1080,
+340
+],
+"avail": 1080,
+"lines": [
+{
+"box": [
+299,
+154,
+781,
+259
+],
+"words": 2
+},
+{
+"box": [
+296,
+242,
+784,
+347
+],
+"words": 1
+}
+],
+"orphan": false,
+"falseBreak": true,
+"forcedBr": 1
+},
+{
+"text": "Find Your Mat-ch\u2122",
+"size": 21,
+"align": "center",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+816,
+1143,
+1044,
+1202
+],
+"avail": 226,
+"lines": [
+{
+"box": [
+834,
+1156,
+1026,
+1192
+],
+"words": 3
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0
+},
+{
+"text": "Comment MATCH",
+"size": 54,
+"align": "start",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+60,
+826,
+597,
+926
+],
+"avail": 537,
+"lines": [
+{
+"box": [
+103,
+844,
+554,
+908
+],
+"words": 2
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0
+},
+{
+"text": "for TWO links: her album of 59 match cards and Find Your Mat\u2011ch\u2122.",
+"size": 32,
+"align": "start",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+60,
+945,
+780,
+1024
+],
+"avail": 720,
+"lines": [
+{
+"box": [
+60,
+943,
+727,
+986
+],
+"words": 10
+},
+{
+"box": [
+60,
+983,
+345,
+1026
+],
+"words": 4
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0
+},
+{
+"text": "Save 10% at Oh My Mahjong with code MAHJMATCH",
+"size": 27,
+"align": "start",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+60,
+1042,
+780,
+1074
+],
+"avail": 720,
+"lines": [
+{
+"box": [
+60,
+1042,
+708,
+1074
+],
+"words": 9
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0
+},
+{
+"text": "MATCHING MAHJONG TILES, MATS & RACKS",
+"size": 12.4,
+"align": "center",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+360,
+1303,
+720,
+1331
+],
+"avail": 360,
+"lines": [
+{
+"box": [
+367,
+1310,
+713,
+1325
+],
+"words": 6
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0
+}
+]

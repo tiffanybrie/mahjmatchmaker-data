@@ -1,0 +1,412 @@
+[
+{
+"text": "Year of the Goat",
+"size": 80,
+"align": "start",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+372,
+58,
+1040,
+136
+],
+"avail": 668,
+"lines": [
+{
+"box": [
+372,
+51,
+1028,
+142
+],
+"words": 4
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0
+},
+{
+"text": "Current and retired Oh My Mahjong matches",
+"size": 41,
+"align": "start",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+372,
+152,
+1040,
+247
+],
+"avail": 668,
+"lines": [
+{
+"box": [
+372,
+148,
+717,
+202
+],
+"words": 3
+},
+{
+"box": [
+372,
+196,
+802,
+250
+],
+"words": 4
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 1
+},
+{
+"text": "RETIRED",
+"size": 14,
+"align": "start",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+551,
+620,
+633,
+643
+],
+"avail": 82,
+"lines": [
+{
+"box": [
+558,
+623,
+626,
+640
+],
+"words": 1
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0
+},
+{
+"text": "RETIRED",
+"size": 14,
+"align": "start",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+895,
+620,
+977,
+643
+],
+"avail": 82,
+"lines": [
+{
+"box": [
+902,
+623,
+970,
+640
+],
+"words": 1
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0
+},
+{
+"text": "RETIRED",
+"size": 14,
+"align": "start",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+207,
+792,
+289,
+815
+],
+"avail": 82,
+"lines": [
+{
+"box": [
+214,
+795,
+282,
+812
+],
+"words": 1
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0
+},
+{
+"text": "RETIRED",
+"size": 14,
+"align": "start",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+551,
+792,
+633,
+815
+],
+"avail": 82,
+"lines": [
+{
+"box": [
+558,
+795,
+626,
+812
+],
+"words": 1
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0
+},
+{
+"text": "RETIRED",
+"size": 14,
+"align": "start",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+207,
+964,
+289,
+987
+],
+"avail": 82,
+"lines": [
+{
+"box": [
+214,
+967,
+282,
+984
+],
+"words": 1
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0
+},
+{
+"text": "RETIRED",
+"size": 14,
+"align": "start",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+379,
+964,
+461,
+987
+],
+"avail": 82,
+"lines": [
+{
+"box": [
+386,
+967,
+454,
+984
+],
+"words": 1
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0
+},
+{
+"text": "RETIRED",
+"size": 14,
+"align": "start",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+551,
+964,
+633,
+987
+],
+"avail": 82,
+"lines": [
+{
+"box": [
+558,
+967,
+626,
+984
+],
+"words": 1
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0
+},
+{
+"text": "RETIRED",
+"size": 14,
+"align": "start",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+895,
+964,
+977,
+987
+],
+"avail": 82,
+"lines": [
+{
+"box": [
+902,
+967,
+970,
+984
+],
+"words": 1
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0
+},
+{
+"text": "OUR FAVORITE OH MY MAHJONG MATCHES \u00b7 20+ AND COUNTING",
+"size": 21,
+"align": "center",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+0,
+1024,
+1080,
+1050
+],
+"avail": 1080,
+"lines": [
+{
+"box": [
+123,
+1024,
+957,
+1050
+],
+"words": 10
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0
+},
+{
+"text": "Comment MATCH",
+"size": 56,
+"align": "start",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+148,
+1076,
+712,
+1183
+],
+"avail": 564,
+"lines": [
+{
+"box": [
+196,
+1096,
+664,
+1163
+],
+"words": 2
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0
+},
+{
+"text": "to see every match card",
+"size": 40,
+"align": "start",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+738,
+1085,
+932,
+1174
+],
+"avail": 195,
+"lines": [
+{
+"box": [
+738,
+1080,
+932,
+1133
+],
+"words": 3
+},
+{
+"box": [
+738,
+1125,
+929,
+1178
+],
+"words": 2
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 1
+},
+{
+"text": "MATCHING MAHJONG TILES, MATS & RACKS",
+"size": 15.2,
+"align": "center",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+320,
+1288,
+760,
+1322
+],
+"avail": 440,
+"lines": [
+{
+"box": [
+328,
+1296,
+752,
+1314
+],
+"words": 6
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0
+}
+]

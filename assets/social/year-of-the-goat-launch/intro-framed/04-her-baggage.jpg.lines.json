@@ -1,0 +1,383 @@
+[
+{
+"text": "YEAR OF THE GOAT \u00b7 HER PROFILE",
+"size": 17,
+"align": "start",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+166,
+70,
+914,
+91
+],
+"avail": 748,
+"lines": [
+{
+"box": [
+166,
+70,
+550,
+91
+],
+"words": 7
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0
+},
+{
+"text": "Her baggage",
+"size": 78,
+"align": "start",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+166,
+101,
+914,
+179
+],
+"avail": 748,
+"lines": [
+{
+"box": [
+166,
+95,
+645,
+185
+],
+"words": 2
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0
+},
+{
+"text": "MOST LIKELY TO",
+"size": 20,
+"align": "start",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+166,
+197,
+914,
+221
+],
+"avail": 748,
+"lines": [
+{
+"box": [
+166,
+197,
+414,
+221
+],
+"words": 3
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0
+},
+{
+"text": "Show up with baggage. A lavender and gold lacquered chest, to be precise.",
+"size": 31,
+"align": "start",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+166,
+229,
+914,
+305
+],
+"avail": 748,
+"lines": [
+{
+"box": [
+166,
+226,
+870,
+268
+],
+"words": 9
+},
+{
+"box": [
+166,
+264,
+416,
+306
+],
+"words": 4
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0
+},
+{
+"text": "Four drawers, fitted lined trays",
+"size": 17,
+"align": "center",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+764,
+505,
+896,
+545
+],
+"avail": 131,
+"lines": [
+{
+"box": [
+775,
+504,
+885,
+525
+],
+"words": 2
+},
+{
+"box": [
+764,
+524,
+896,
+545
+],
+"words": 3
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 1
+},
+{
+"text": "A 12-sided die in a flower-shaped holder",
+"size": 17,
+"align": "center",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+746,
+703,
+914,
+765
+],
+"avail": 168,
+"lines": [
+{
+"box": [
+759,
+702,
+901,
+723
+],
+"words": 5
+},
+{
+"box": [
+771,
+723,
+889,
+744
+],
+"words": 1
+},
+{
+"box": [
+804,
+743,
+857,
+764
+],
+"words": 1
+}
+],
+"orphan": true,
+"falseBreak": false,
+"forcedBr": 1
+},
+{
+"text": "A Goat cameo on the side",
+"size": 17,
+"align": "center",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+775,
+923,
+885,
+963
+],
+"avail": 110,
+"lines": [
+{
+"box": [
+775,
+922,
+885,
+943
+],
+"words": 3
+},
+{
+"box": [
+787,
+942,
+873,
+963
+],
+"words": 3
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 1
+},
+{
+"text": "Soft lavender lacquer with a high-gloss shine",
+"size": 23,
+"align": "start",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+193,
+1023,
+674,
+1053
+],
+"avail": 481,
+"lines": [
+{
+"box": [
+193,
+1023,
+674,
+1051
+],
+"words": 7
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0
+},
+{
+"text": "Gold-tone hinges; the lid is lined in rose suede-like fabric",
+"size": 23,
+"align": "start",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+193,
+1060,
+800,
+1090
+],
+"avail": 607,
+"lines": [
+{
+"box": [
+193,
+1060,
+800,
+1088
+],
+"words": 10
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0
+},
+{
+"text": "Fluted clear acrylic handles with champagne gold-tone caps",
+"size": 23,
+"align": "start",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+193,
+1097,
+834,
+1127
+],
+"avail": 641,
+"lines": [
+{
+"box": [
+193,
+1097,
+834,
+1125
+],
+"words": 8
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0
+},
+{
+"text": "Photo credit Oh My Mahjong",
+"size": 15,
+"align": "right",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+166,
+1135,
+914,
+1153
+],
+"avail": 748,
+"lines": [
+{
+"box": [
+703,
+1135,
+914,
+1153
+],
+"words": 5
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0
+},
+{
+"text": "DATING PROFILE",
+"size": 15,
+"align": "start",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+457,
+1229,
+623,
+1247
+],
+"avail": 166,
+"lines": [
+{
+"box": [
+457,
+1229,
+623,
+1247
+],
+"words": 2
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0
+}
+]

@@ -249,8 +249,10 @@ def middle(way):
 <div style="position:absolute;left:{(1080-440)//2}px;top:1218px">{lockup(440)}</div>
 </body></html>"""
 
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); import textfit
+AUDIT = '--audit' in sys.argv
 async def main():
-    only = sys.argv[1].split(',') if len(sys.argv) > 1 else None
+    only = ([a for a in sys.argv[1:] if not a.startswith('--')] or [None])[0]; only = only.split(',') if only else None
     jobs = []
     for name in S:
         jobs.append((name, False, page(name, False), B + f'intro-framed/{name}.jpg', (1080, 1350)))
@@ -266,6 +268,8 @@ async def main():
             pg = await b.new_page(viewport={'width': w, 'height': hh}, device_scale_factor=2)
             hp = f'{TMP}{"s-" if story else ""}{name}.html'; open(hp, 'w').write(h)
             await pg.goto('file://' + hp); await pg.wait_for_load_state('networkidle'); await pg.evaluate('document.fonts.ready'); await pg.wait_for_timeout(250)
+            if AUDIT:   # scripts/social/textfit.py: line boxes -> sidecar for layout_lint.py. REPORT ONLY: nothing is re-set and no image is written (approved cards stay as they are)
+                await pg.evaluate(textfit.FIT_JS); json.dump(await pg.evaluate('textfit(false)'), open(out + '.lines.json', 'w'), indent=0); await pg.close(); continue
             png = hp[:-5] + '.png'; await pg.screenshot(path=png); await pg.close()
             Image.open(png).convert('RGB').resize((w, hh), Image.LANCZOS).save(out, quality=93); os.remove(png); print(out[len(R):])
         await b.close()

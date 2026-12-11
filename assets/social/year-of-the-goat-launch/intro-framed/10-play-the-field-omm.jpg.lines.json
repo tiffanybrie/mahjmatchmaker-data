@@ -1,0 +1,459 @@
+[
+{
+"text": "YEAR OF THE GOAT \u00b7 HER PROFILE",
+"size": 17,
+"align": "start",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+166,
+70,
+914,
+91
+],
+"avail": 748,
+"lines": [
+{
+"box": [
+166,
+70,
+550,
+91
+],
+"words": 7
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0
+},
+{
+"text": "But she likes to play the field",
+"size": 50.5,
+"align": "start",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+166,
+101,
+914,
+156
+],
+"avail": 748,
+"lines": [
+{
+"box": [
+166,
+99,
+911,
+157
+],
+"words": 7
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0
+},
+{
+"text": "Our favorite Oh My Mahjong matches, current and retired.",
+"size": 28.5,
+"align": "start",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+166,
+168,
+914,
+202
+],
+"avail": 748,
+"lines": [
+{
+"box": [
+166,
+166,
+910,
+204
+],
+"words": 9
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0
+},
+{
+"text": "RETIRED",
+"size": 12,
+"align": "start",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+779,
+518,
+852,
+538
+],
+"avail": 73,
+"lines": [
+{
+"box": [
+786,
+521,
+845,
+535
+],
+"words": 1
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0
+},
+{
+"text": "RETIRED",
+"size": 12,
+"align": "start",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+323,
+670,
+396,
+690
+],
+"avail": 73,
+"lines": [
+{
+"box": [
+330,
+673,
+389,
+687
+],
+"words": 1
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0
+},
+{
+"text": "RETIRED",
+"size": 12,
+"align": "start",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+627,
+670,
+700,
+690
+],
+"avail": 73,
+"lines": [
+{
+"box": [
+634,
+673,
+693,
+687
+],
+"words": 1
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0
+},
+{
+"text": "RETIRED",
+"size": 12,
+"align": "start",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+171,
+822,
+244,
+842
+],
+"avail": 73,
+"lines": [
+{
+"box": [
+178,
+825,
+237,
+839
+],
+"words": 1
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0
+},
+{
+"text": "RETIRED",
+"size": 12,
+"align": "start",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+779,
+822,
+852,
+842
+],
+"avail": 73,
+"lines": [
+{
+"box": [
+786,
+825,
+845,
+839
+],
+"words": 1
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0
+},
+{
+"text": "RETIRED",
+"size": 12,
+"align": "start",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+171,
+974,
+244,
+994
+],
+"avail": 73,
+"lines": [
+{
+"box": [
+178,
+977,
+237,
+991
+],
+"words": 1
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0
+},
+{
+"text": "RETIRED",
+"size": 12,
+"align": "start",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+323,
+974,
+396,
+994
+],
+"avail": 73,
+"lines": [
+{
+"box": [
+330,
+977,
+389,
+991
+],
+"words": 1
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0
+},
+{
+"text": "RETIRED",
+"size": 12,
+"align": "start",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+627,
+974,
+700,
+994
+],
+"avail": 73,
+"lines": [
+{
+"box": [
+634,
+977,
+693,
+991
+],
+"words": 1
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0
+},
+{
+"text": "20+",
+"size": 50,
+"align": "center",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+799,
+885,
+889,
+935
+],
+"avail": 90,
+"lines": [
+{
+"box": [
+799,
+881,
+889,
+938
+],
+"words": 1
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0
+},
+{
+"text": "OH MY MAHJONG MATCHES",
+"size": 13,
+"align": "center",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+780,
+941,
+908,
+974
+],
+"avail": 128,
+"lines": [
+{
+"box": [
+780,
+941,
+908,
+956
+],
+"words": 3
+},
+{
+"box": [
+808,
+957,
+880,
+972
+],
+"words": 1
+}
+],
+"orphan": true,
+"falseBreak": false,
+"forcedBr": 1
+},
+{
+"text": "Comment MATCH",
+"size": 40,
+"align": "start",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+176,
+1057,
+579,
+1137
+],
+"avail": 402,
+"lines": [
+{
+"box": [
+210,
+1073,
+545,
+1121
+],
+"words": 2
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0
+},
+{
+"text": "to see every match card",
+"size": 31,
+"align": "start",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+597,
+1080,
+904,
+1114
+],
+"avail": 307,
+"lines": [
+{
+"box": [
+597,
+1076,
+904,
+1118
+],
+"words": 5
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0
+},
+{
+"text": "DATING PROFILE",
+"size": 15,
+"align": "start",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+457,
+1229,
+623,
+1247
+],
+"avail": 166,
+"lines": [
+{
+"box": [
+457,
+1229,
+623,
+1247
+],
+"words": 2
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0
+}
+]

@@ -1,0 +1,430 @@
+[
+{
+"text": "YEAR OF THE GOAT \u00b7 HER PROFILE",
+"size": 17,
+"align": "start",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+166,
+70,
+914,
+91
+],
+"avail": 748,
+"lines": [
+{
+"box": [
+166,
+70,
+550,
+91
+],
+"words": 7
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0
+},
+{
+"text": "Her best features",
+"size": 72,
+"align": "start",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+166,
+101,
+914,
+173
+],
+"avail": 748,
+"lines": [
+{
+"box": [
+166,
+96,
+789,
+178
+],
+"words": 3
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0
+},
+{
+"text": "THE GOAT",
+"size": 20,
+"align": "start",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+345,
+211,
+477,
+235
+],
+"avail": 132,
+"lines": [
+{
+"box": [
+345,
+211,
+477,
+235
+],
+"words": 2
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0
+},
+{
+"text": "Her jokers: the Goat of the year, crowned with flowers",
+"size": 23,
+"align": "center",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+256,
+479,
+565,
+534
+],
+"avail": 310,
+"lines": [
+{
+"box": [
+256,
+477,
+565,
+508
+],
+"words": 7
+},
+{
+"box": [
+308,
+505,
+513,
+536
+],
+"words": 3
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 1
+},
+{
+"text": "THE PEACOCK",
+"size": 20,
+"align": "start",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+655,
+211,
+838,
+235
+],
+"avail": 183,
+"lines": [
+{
+"box": [
+655,
+211,
+838,
+235
+],
+"words": 2
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0
+},
+{
+"text": "In full display, on her 1 Bam",
+"size": 23,
+"align": "center",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+676,
+479,
+817,
+534
+],
+"avail": 141,
+"lines": [
+{
+"box": [
+676,
+477,
+817,
+508
+],
+"words": 3
+},
+{
+"box": [
+683,
+505,
+810,
+536
+],
+"words": 4
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 1
+},
+{
+"text": "THE FLOWERS",
+"size": 20,
+"align": "start",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+448,
+566,
+632,
+590
+],
+"avail": 185,
+"lines": [
+{
+"box": [
+448,
+566,
+632,
+590
+],
+"words": 2
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0
+},
+{
+"text": "Peony, orchid, plum blossom and more",
+"size": 23,
+"align": "center",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+352,
+783,
+728,
+810
+],
+"avail": 376,
+"lines": [
+{
+"box": [
+352,
+781,
+728,
+812
+],
+"words": 6
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0
+},
+{
+"text": "THE DRAGONS",
+"size": 20,
+"align": "start",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+262,
+842,
+451,
+866
+],
+"avail": 189,
+"lines": [
+{
+"box": [
+262,
+842,
+451,
+866
+],
+"words": 2
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0
+},
+{
+"text": "Two dragons, and a soap framed in blue-and-white porcelain",
+"size": 23,
+"align": "center",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+197,
+1040,
+516,
+1095
+],
+"avail": 319,
+"lines": [
+{
+"box": [
+197,
+1038,
+516,
+1069
+],
+"words": 6
+},
+{
+"box": [
+218,
+1066,
+496,
+1097
+],
+"words": 3
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 1
+},
+{
+"text": "THE DOTS",
+"size": 20,
+"align": "start",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+658,
+842,
+789,
+866
+],
+"avail": 131,
+"lines": [
+{
+"box": [
+658,
+842,
+789,
+866
+],
+"words": 2
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0
+},
+{
+"text": "Clusters of five-petal blossoms in plum, rose, sapphire and jade",
+"size": 23,
+"align": "center",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+562,
+1040,
+884,
+1095
+],
+"avail": 322,
+"lines": [
+{
+"box": [
+562,
+1038,
+884,
+1069
+],
+"words": 5
+},
+{
+"box": [
+579,
+1066,
+867,
+1097
+],
+"words": 5
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 1
+},
+{
+"text": "Photo credit Oh My Mahjong",
+"size": 15,
+"align": "right",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+166,
+1135,
+914,
+1153
+],
+"avail": 748,
+"lines": [
+{
+"box": [
+703,
+1135,
+914,
+1153
+],
+"words": 5
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0
+},
+{
+"text": "DATING PROFILE",
+"size": 15,
+"align": "start",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+457,
+1229,
+623,
+1247
+],
+"avail": 166,
+"lines": [
+{
+"box": [
+457,
+1229,
+623,
+1247
+],
+"words": 2
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0
+}
+]
