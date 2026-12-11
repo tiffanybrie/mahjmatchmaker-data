@@ -89,3 +89,5 @@ Canvas: https://claude.ai/artifact/7Mw7er5wu6nSKCA1T8JZXB ("making my graphic de
 64. Social avatar: approved.
 65. Instagram link sticker has a rainbow colour mode she uses: design around it.
 66. NEW STANDARD NEEDED: a cohesive set of story/reel end pages in the new brand (story sign-off, final logo page, "Comment MATCH" page, end card), since every reel also goes to stories. All existing end pages get redone to match.
+67. (2:22am) Phone mockups are ALWAYS the WHITE phone. A black phone is too harsh.
+68. (2:25am) The heroes lost the rainbow: "sad and navy again." Rainbow is NOT limited to the button and the menu wheel. Keep the approved copy block: FREE MATCHING TOOL pill with wheel dot; rainbow-underlined "or browse the albums by color"; rainbow divider with the flame heart; "Code MAHJMATCH saves at 30+ partner brands." The only limit: the spectrum never touches a phone, match card or mat.
