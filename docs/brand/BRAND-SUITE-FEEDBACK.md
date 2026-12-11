@@ -70,3 +70,10 @@ Canvas: https://claude.ai/artifact/7Mw7er5wu6nSKCA1T8JZXB ("making my graphic de
 51. B1 (pale pie wheel) she actually likes, but it fights: the rainbow logo + rainbow accents + a third tone (pastels). B2 (white) loses the wheel ("looks like a peppermint"). A true full-colour wheel at that size would overpower Find Your Mat-ch.
 52. Direction: get OUT OF "Literalville". Not a mat, not a circle, not a colour wheel: something that keeps FYM from just floating and makes it POP: maybe shadow, a split/division of the hero (white vs not-white, a two-colour split, a box, a sweeping cutout), a typical strong hero layout/transition. Floating separate shapes read badly; a single sweeping cutout could work. Matching = two things side by side; the swipe motion is ours (maybe).
 53. She will post reference examples of hero layouts/transitions next. WAIT for them before the next hero round.
+54. HERO REFERENCES (Tiffany 2:09am; "don't take these literally, just examples of creativity in hero layouts"):
+   - https://dribbble.com/shots/27686475-ANDROID-PHONE-HERO-SECTION
+   - https://www.bonniechristine.com/
+   - https://dribbble.com/shots/27654150--All-in-One-AI-Assistant-Landing-Page-Hero-Section
+   - https://dribbble.com/shots/25127447-Alinma-Bank-Web-Design-Animation-Alinma-App-Page
+55. PHONE MOCKUPS need much more REALISM (real device frame, reflections/edges, shadows, perspective).
+56. Design rounds run on Opus (her call).
