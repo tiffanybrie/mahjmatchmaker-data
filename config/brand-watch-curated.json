@@ -6707,7 +6707,7 @@
   {
    "brand": "Mahjong by SI",
    "partner": true,
-   "hidden": true,
+   "hidden": false,
    "tag": "sale",
    "what": "A Little Extra Mahj flash sale on in-stock mats, Fri 12/11 at 7am ET.",
    "day": "Fri 12/11",
@@ -6850,7 +6850,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-10T18:30",
+ "updated": "2026-12-11T00:10",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
