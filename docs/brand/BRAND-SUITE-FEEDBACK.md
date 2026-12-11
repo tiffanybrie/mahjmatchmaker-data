@@ -46,3 +46,9 @@ Canvas: https://claude.ai/artifact/7Mw7er5wu6nSKCA1T8JZXB ("making my graphic de
 34. The white edge around the tile circle: thinner stroke.
 35. Spectrum around tiles on a mat = outside colour touching the match: never. A brand divider above the logo is fine.
 (Her message ended at "Round 3, hero both ways. Wheel with the tool, clean match, post, and story.")
+
+## Round 3 hero review, Tiffany Dec 11 1:34am
+36. The TILE WHEEL BIG = clip art / hokey / too literal; it upstages the product and the phone shrinks because images fight. The tile wheel belongs SMALL, as iconography: in the MENU BAR next to the Mahj Matchmaker wordmark (the menu bar "falls flat" without colour), labels, buttons. Large-scale colour needs a different, more abstract expression, not the tile wheel framed out.
+37. Hero B (FYM as the star) is much better; the mat shape behind it adds little, but is more intentional than a random circle.
+38. HERO IDEA: return to the original homepage look (big circle + small corner circle), but make the big shape a ROUNDED-SQUARE MAT the size of that circle, turned at an angle, in a defined brand colour, plus the small corner circle = mat + tiles, big and abstract (only we need to "get it"). Alternative: large-scale spectrum as a PIE/segmented colour-wheel shape (with dividers), possibly turned all white (white-on-white, subtle).
+39. What failed in Round 2 Pair: everything got squared up and CENTRALISED; it became the main image demanding attention. The brand graphics must be SUBTLE background abstractions ("subtlety is an art"), not the subject.
