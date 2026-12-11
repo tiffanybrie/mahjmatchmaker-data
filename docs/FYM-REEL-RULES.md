@@ -60,3 +60,15 @@ Read before building ANY reel, carousel or story that shows the FYM app. Written
 - **The Instagram bio text never changes** (evergreen). Launch-day updates go to the /links page (link in bio), never the bio.
 
 - **Neutral backgrounds by default (Tiffany Dec 10 11:34pm).** Posts, middle posts and stories sit on white, off-white/beige (#f6e9e0, Sadie Jane middle post) or peach so the mats pop; no strong backgrounds (plum, green, patterns, circles) competing with mats. Peach/green accents only where she asked (Goat reel).
+
+## Video quality (Tiffany Dec 10 11:53pm: the Beaumont reel looked soft on replay; "sharp, crystal clear, nothing grainy")
+Cause found: Beaumont reel = 1080x1920 at only 2.2 Mbps; the Goat builder pipes frames as JPEG (mjpeg, lossy) and then re-encodes the joined reel a SECOND time at CRF 22 (3.1 Mbps). Instagram re-compresses whatever we upload, so a soft upload gets softer.
+RULE for every reel/story video:
+- Frames go to the encoder losslessly (PNG / raw RGB pipe, never mjpeg/JPEG intermediates).
+- Encode ONCE: no re-encoding of joined clips. Join sections with the concat demuxer and `-c copy` (all sections encoded with identical settings), or render the whole timeline in one pass.
+- libx264, High profile, yuv420p, 1080x1920, 30fps, `-crf 15 -preset slow`, `-maxrate 20M -bufsize 40M`, `-movflags +faststart`, AAC only if there is audio.
+- Gate before delivery: ffprobe overall bitrate >= 8 Mbps for a 1080x1920 reel; look at 3 full-size frames of small text/edges at 100% zoom. Fail = re-render.
+
+## Story version of every reel = its own file with a LINK-STICKER ZONE (Tiffany Dec 10 11:53pm)
+Why: the reel is for reach; the STORY is what brands reshare and where viewers can tap a link (no comment needed). The link sticker stays on screen the whole time, so it needs a home that never covers anything.
+RULE: every reel ships with TWO files: (1) the reel (no sticker zone); (2) reel-for-story.mp4: the same reel re-laid so a fixed, empty LINK ZONE stays clear for the ENTIRE video, inside the story safe area, NOT in the logo/profile zone at the top and NOT in the reply bar at the bottom. Default link zone: centered band y 1500-1640 (x 240-840) on 1080x1920; all scene content is composed above it (story content fits y ~170-1480). Optional subtle cue under the zone ("tap the link" arrow) that does not compete with the sticker. Deliver with a preview PNG showing a mock link sticker in the zone so she knows exactly where to drop it. The story file also gets the quality rules above.
