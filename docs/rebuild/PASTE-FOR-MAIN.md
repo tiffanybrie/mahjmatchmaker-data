@@ -77,3 +77,7 @@ HQ page 1796834345-a67f: the Google + Money card is computed live from money/* a
 - Screenshots: NEW scripts/rebuild/screenshot_check.py on the front door. It FAILs today: 18 of her images (Dec 9 1029/ + 1517/, Dec 10 1050/) had only a folder line, not a line per image; a rebuild helper is writing the per-image lines now. Checker screenshots become required when docs/google/screens/RULE-LIVE exists: please write it once the Google check task prompt change (screens + "OMM AI Overview: named in N of M checks" wording) is approved on her Mac. That prompt change is yours to make in her desktop app (the sweep cannot edit task prompts).
 - Registers now track (due today): your prospects file, the Dec 11 live codes check, the Dec 11 report's money line; and the task prompt change (due Sat).
 - Still open from Dec 10: Mahjong Co. still on 3 code pages + /links (Chrome).
+
+## SWEEP Fri Dec 11 1:23pm ET
+- Withdrawn: my Dec 10 "money line missing from the report" items. The reports write "SALES: <day> CLOSED N orders / $X"; my check only accepted "Money:". Fixed on the rebuild side (Q10 PASS: Dec 10 = 45 orders / $1,029.89). Sorry for the noise.
+- Still open (Chrome): Mahjong Co. on 3 code pages + /links.

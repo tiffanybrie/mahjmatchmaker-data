@@ -14,10 +14,14 @@ rows = [l for l in part.splitlines() if l.startswith("| ") and "/" in l and "Bra
 nofaq = [l for l in rows if re.search(r"\|\s*-\s*\|\s*\w+\s*\|[^|]*\|$", l)]
 slots = run("indexing_slots.py").stdout.splitlines()[0]
 def money_line():
+    # reads the LIVE branch (the rebuild checkout's own reports folder is days old: it showed Dec 4 on Dec 11)
     try:
-        rep = sorted((R/"docs/reports/google-revenue").glob("20*.md"))[-1]
-        m = re.search(r"Money:\s*([A-Za-z]{3} [A-Za-z]{3} \d+) closed (\d+) orders / \$([\d,.]+)", rep.read_text())
-        return f"Money: {m[1]} closed {m[2]} orders / ${m[3]} ({rep.name}); live numbers on HQ Now." if m else f"Money: no closed-day line in {rep.name}; live numbers on HQ Now."
+        fs = subprocess.run(["git","-C",str(R),"ls-tree","--name-only","origin/live","docs/reports/google-revenue/"],capture_output=True,text=True).stdout.split()
+        rep = sorted(f for f in fs if re.search(r"/20\d\d-\d\d-\d\d\.md$", f))[-1]
+        t = subprocess.run(["git","-C",str(R),"show","origin/live:"+rep],capture_output=True,text=True).stdout
+        m = re.search(r"(?:Money|SALES):\s*((?:[A-Za-z]{3} )?[A-Za-z]{3} \d+) closed (\d+) orders / \$([\d,.]+)", t, re.I)
+        n = rep.split("/")[-1]
+        return f"Money: {m[1]} closed {m[2]} orders / ${m[3]} ({n}); live numbers on HQ Now." if m else f"Money: no closed-day line in {n}; live numbers on HQ Now."
     except Exception: return "Money: report not readable; live numbers on HQ Now."
 L=[f"FRONT DOOR {dt.date.today()} (short; old one: python3 scripts/hooks/front_door_old.py)",
 money_line(),
