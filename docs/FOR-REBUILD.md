@@ -204,3 +204,6 @@ Tiffany's yes (12:03am Dec 11, "make sure Claude Code gets that note") covers ad
 
 ## Dec 11 12:30am ET, Main: FIND YOUR MAT-CH NEXT PHASE (Tiffany, roadmap item, her call on timing)
 "We need to get competitive with these closet apps... the end game still is potentially an actual app." Next feature: let users UPLOAD A PHOTO OF THEIR OWN TILES and/or THEIR OWN MAT and use them in the existing templates (table view, aerial, etc.) alongside our 50+ brands / 1,500 products. Her view: far simpler than our live-inventory clipping. Also ties to the album "colour idea gallery" (browse a similar-colour album, then bring your own tiles into FYM). Needs: client-side upload + crop/fit into tile strip / mat slot (no server storage unless she decides), privacy note, mobile-friendly. Add to PLAN.md as a scoped roadmap item; Main will spec it with her before building.
+
+## Dec 11 1:00am ET, Main: FYM bug found by the brand-suite job
+The live Find Your Mat-ch tool looks broken at PORTRAIT TABLET width (~820px): the left text column is cut off. Reproduce at 820x1180 on /find-your-match and fix in the next FYM release (gate + QA as usual).
