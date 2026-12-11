@@ -3,3 +3,8 @@
 - 2216-omm-web-results.jpg: our OMM code page in the regular results (title "Oh My Mahjong Discount Code: 10% Off with MAHJMATCH", snippet "verified Dec 7, 2026"), directly above Missy Mahjong.
 - 2216-omm-sponsored-and-coupon-results.jpg: sponsored products (My Fair, Beauty Shop Bellaire, Pink Pineapple), then SimplyCodes and TenereTeam results.
 HQ record: aioCloud/2026-12-10-b11 (source "tiffany").
+
+Also saved from her chat uploads (batches by upload time; a batch can include non-Google screenshots she sent at the same moment):
+- 1050/ = her Dec 10 10:50am incognito OMM check (7 screenshots; HQ aioCloud/2026-12-10-b10).
+- ../2026-12-09/1029/ = her Dec 9 ~10:27am screenshots (HQ aioCloud/2026-12-09-b2 + money screenshots sent with them).
+- ../2026-12-09/1517/ = her Dec 9 3:17pm screenshots (her AI Mode OMM check: no MAHJMATCH).
