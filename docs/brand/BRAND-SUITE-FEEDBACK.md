@@ -29,3 +29,20 @@ Canvas: https://claude.ai/artifact/7Mw7er5wu6nSKCA1T8JZXB ("making my graphic de
 19. TABLE direction: odd rack placement doesn't work; its divider no.
 20. B: add "share it to your Facebook group" to the FYM card uses. Album cards as a gallery: "YES, exactly... we're finally marketing what we actually do." Small cards make people want to click: drives comment/link asks.
 21. C devices: yes, but everything is too BEIGE. Fill with the segmented colour spectrum (like the "free matching tool" pie-wheel icon) instead of beige/gradient circles.
+
+## Round 3 review, Tiffany Dec 11 1:24am ("we're on to something... right direction... much closer than we think")
+22. WHITE "art gallery" ground can feel stark unless colour is brought in the right way.
+23. Round 2 A (Direction 1 colour) is very pretty but the spectrum behind the phone reads like SOUND WAVES and fills the whole phone background. Try a PARTIAL colour wheel: just a corner/section (e.g. upper left running down the screen), like the live homepage's big circle you only see part of, or the small piece on the left of Find Your Mat-ch. Not centred behind the phone. Also toy with spectrum behind the phone on the FYM graphic.
+24. LOVES: "Find your colour, open an album" board ("so happy"); album page gallery view + shopping panel ("crazy good improvement"); the simple spectrum colour bar under it ("exactly right for us"). Keep it CLEAN with spectrum ACCENTS; we may be overthinking.
+25. It's a mat-ch post: no spectrum there; and its layout is OFF-CENTRE: fix.
+26. Open question she raised: maybe look at the Mahj Matchmaker LOGO in general ("you can disagree").
+27. Opener storyboard (whole rainbow -> zoom -> "Today in the greens. Meet Juniper. Lush lantern-lit garden. Flip through her mats. Every colour has an album"): YES.
+28. "Style of Your Life" album cover on the wall: that album was KILLED; remove it. Never show albums that aren't live (verify every cover). Sidebar: we owe My Fair Mahjong an album (2nd biggest affiliate now): pick their next one.
+29. Tile colour wheel: A (solid tile backs) chosen; C (two rings) acceptable; B (faces) too busy. Explore a BIGGER flame heart inside the tile wheel. Logo lockup proportions: icon too large next to the wordmark: size the wordmark up / wheel down.
+30. BUTTONS: prefer the Round 2 style with tiles INCORPORATED in the button (not tiles sitting below with a gap).
+31. DIVIDERS: no navy-square + pink-circle divider. Keep the top two tile-shaped ones; linear gradient OK; gradient split by the flame heart OK; idea: a 3-layer tile seen from the side in 3 tones per hue (careful, may be too literal). Dividers ALWAYS use the brand ROYGBIV order, never a mat's own colours. Don't use the tile-stack divider near a match (reads like a set's colour cards); simpler, or none.
+32. COPY: use the word MOCK-UP: "digital mock-ups of tiles, mats and racks across brands, organized by tile set and by colour".
+33. FIND YOUR MAT-CH wordmark: the "Your" colour leans red (reads red-white-blue/patriotic) and isn't in her pinks or the wheel: change it to a less-red brand colour.
+34. The white edge around the tile circle: thinner stroke.
+35. Spectrum around tiles on a mat = outside colour touching the match: never. A brand divider above the logo is fine.
+(Her message ended at "Round 3, hero both ways. Wheel with the tool, clean match, post, and story.")
