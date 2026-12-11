@@ -1,12 +1,10 @@
-# Mahj Watch: what's new across brands (last 10 days, run Dec 11 14:32 UTC)
+# Mahj Watch: what's new across brands (last 10 days, run Dec 11 18:28 UTC)
 
 Instagram (partner first). Store-watcher lines: docs/status/partner-launches.md.
 
 ## Drop Date
-- **Mah Jongg Maven** [partner] · 2026-12-01 · ❋ 12 Days of Christmas Day 1 ❋🎄🎁✨☃️🎄🧣  For the 1st Day of Christmas, Mah Jongg Maven Gave to Me... The NEW Raspberry Sparkle Two Layer! ✨  To Enter This Giveawa · https://www.instagram.com/p/DgaOPhwxd6s/
 - **Amahj** [partner] · 2026-12-01 · The mountains are calling… and we must mahj. 🏔️  Inspired by snowy slopes, cozy cabins, alpine wildflowers and après-ski afternoons, our newest On the Mountain  · https://www.instagram.com/reel/DgatRYmpzn_/
 - **Mah Jongg Maven** [partner] · 2026-12-01 · 💗🐆✨ PRETTY IN PINK... WITH A WILD SIDE! 💅🏼🀄  A closer look at our NEW Pink Leopard tiles, and OH MY GOODNESS! 😍 p.s.. they will be in our giveaway.. stay tuned  · https://www.instagram.com/p/Dga5oRDo-Lm/
-- **Mah Jongg Maven** [partner] · 2026-12-01 · ❋ THANK YOU, SHE IS CLOSED ❋🧣💕  For the 1st Day of Christmas, Mah Jongg Maven Gave to Me... The NEW Raspberry Sparkle Two Layer! ✨  To Enter This Giveaway.. ❋ F · https://www.instagram.com/p/DgaOPhwxd6s/
 - **Amahj** [partner] · 2026-12-01 · The mountains are calling… and we must mahj. 🏔️  Inspired by snowy slopes, cozy cabins, alpine wildflowers and après-ski afternoons, our newest On the Mountain  · https://www.instagram.com/reel/DgatRYmpzn_/
 - **Amahj** [partner] · 2026-12-01 · The mountains are calling… and we must mahj. 🏔️  Inspired by snowy slopes, cozy cabins, alpine wildflowers and après-ski afternoons, our newest On the Mountain  · https://www.instagram.com/reel/DgatRYmpzn_/
 - **Amahj** [partner] · 2026-12-01 · The mountains are calling… and we must mahj. 🏔️  Inspired by snowy slopes, cozy cabins, alpine wildflowers and après-ski afternoons, our newest On the Mountain  · https://www.instagram.com/reel/DgatRYmpzn_/
@@ -47,12 +45,8 @@ Instagram (partner first). Store-watcher lines: docs/status/partner-launches.md.
 - **Anders Ruff** [partner] · 2026-12-09 · Something Blue, wrapped up just for you! 🎁🩵 The perfect gift for the mahj-loving bride.  Gifting before the tiles arrive? We've got you covered! We'll provide a · https://www.instagram.com/reel/DgvENl8on2Y/
 - **Anders Ruff** [partner] · 2026-12-09 · Something Blue, wrapped up just for you! 🎁🩵 The perfect gift for the mahj-loving bride.  Gifting before the tiles arrive? We've got you covered! We'll provide a · https://www.instagram.com/reel/DgvENl8on2Y/
 - **Mah Jongg Maven** [partner] · 2026-12-10 · ❋ 12 Days of Christmas Day 10 ❋🎄🎁✨☃️🎄🧣  For the 10th Day of Christmas, Mah Jongg Maven Gave to Me... The Teal Blue Jelly Tile Set with Jewel Tone Ink! ✨  To Ent · https://www.instagram.com/p/Dga4N3JMErw/
-- **LoveShackFancy** [non-partner] · 2026-12-01 · dates: tomorrow · IT’S TIME TO PLAN YOUR BUY💗 Get your wishlists ready & set your alarms… Our new Resort Collection drops tomorrow at 8AM EST👀💗✨ · https://www.instagram.com/p/DganN47lp4O/
 
 ## Launch
-- **Rebecca Illustrated** [partner] · 2026-12-01 · Even Santa wanted in on the magic. 🎅🏻🎀 Thank you to everyone who came to celebrate our Watercolor Suite last night. We had an absolute blast! There’s something  · https://www.instagram.com/reel/DgaVMWlRf63/
-- **Rebecca Illustrated** [partner] · 2026-12-01 · Even Santa wanted in on the magic. 🎅🏻🎀 Thank you to everyone who came to celebrate our Watercolor Suite last night. We had an absolute blast! There’s something  · https://www.instagram.com/reel/DgaVMWlRf63/
-- **Rebecca Illustrated** [partner] · 2026-12-01 · Even Santa wanted in on the magic. Thank you to everyone who came to celebrate our Watercolor Suite last night. Our Watercolor Suite at the Mills House is offic · https://www.instagram.com/reel/DgaVMWlRf63/
 - **Mahj Mood** [partner] · 2026-12-02 · Mahj Mood NEW Transparent Acrylic Racks are LIVE! A perfect way to show off your favorite mat, but also giving a pop of color!   Comment RACKS for link 💕  #mahj · https://www.instagram.com/reel/DgcqVKvxDD_/
 - **Mahj Mood** [partner] · 2026-12-02 · Mahj Mood NEW Transparent Acrylic Racks are LIVE! A perfect way to show off your favorite mat, but also giving a pop of color!   Comment RACKS for link 💕  #mahj · https://www.instagram.com/reel/DgcqVKvxDD_/
 - **Betty June & Jeannette** [partner] · 2026-12-02 · ICYMI, our website is live and we are swooning over some of our newest designs! 🀄️✨  From festive seasonal favorites to chic florals and bold prints that bring  · https://www.instagram.com/reel/DgbfwvHRtDd/
@@ -190,6 +184,7 @@ Instagram (partner first). Store-watcher lines: docs/status/partner-launches.md.
 - **Mahj Pit** [partner] · 2026-12-04 · Small restock of our Merry, Merry tiles mahjpit.co · https://www.instagram.com/p/DggYdEehUVP/
 - **Miss Mahjong** [partner] · 2026-12-10 · Miss Heirloom is officially restocked!   A set inspired by the things worth holding onto.  Miss Heirloom, created in collaboration with Hallmark, inspired by ha · https://www.instagram.com/reel/Dgxx9OYhK3L/
 - **Miss Mahjong** [partner] · 2026-12-10 · Miss Heirloom is officially restocked; bundle $350 · https://www.instagram.com/reel/Dgxx9OYhK3L/
+- **Miss Mahjong** [partner] · 2026-12-10 · Miss Heirloom restocked, bundle $350 · https://www.instagram.com/reel/Dgxx9OYhK3L/
 - **Mahj Tile Haus** [non-partner] · 2026-12-06 · A little holiday magic for your mahjong wish list!  The sets you’ve been dreaming of, waiting for, and checking twice for are making their much-anticipated retu · https://www.instagram.com/reel/Dgn1AWWxAPs/
 - **Mahj Tile Haus** [non-partner] · 2026-12-06 · A little holiday magic for your mahjong wish list!  The sets you’ve been dreaming of, waiting for, and checking twice for are making their much-anticipated retu · https://www.instagram.com/reel/Dgn1AWWxAPs/
 - **Mahj Tile Haus** [non-partner] · 2026-12-06 · A little holiday magic for your mahjong wish list!  The sets you’ve been dreaming of, waiting for, and checking twice for are making their much-anticipated retu · https://www.instagram.com/reel/Dgn1AWWxAPs/
@@ -245,18 +240,9 @@ Instagram (partner first). Store-watcher lines: docs/status/partner-launches.md.
 - **Oh My Mahjong** [partner] · 2026-12-10 · The wait is over! Our limited-edition Year of the Goat Collection is officially LIVE for preorder! 🐐  A closer look at everything included in this extraordinary · https://www.instagram.com/reel/Dgxi77RR6gs/
 - **Amanda Toppe** [partner] · 2026-12-10 · SHE’S HERE! The Lila shipment arrived and after all the anticipation and waiting, I am SO relieved and excited that these beauties made it here in time for Chri · https://www.instagram.com/p/DgyOFL2N9TW/
 - **Oh My Mahjong** [partner] · 2026-12-10 · Year of the Goat Collection LIVE for preorder; mat ships immediately, rest by end of March 2027 · https://www.instagram.com/reel/Dgxi77RR6gs/
+- **Oh My Mahjong** [partner] · 2026-12-10 · Year of the Goat Collection LIVE for preorder; mat ships now, rest end of March 2027 · https://www.instagram.com/reel/Dgxi77RR6gs/
 
 ## Sale
-- **Let's Mahj On** [partner] · 2026-12-01 · From bold and colorful to classic and chic, there's a little something for every Mahj maven in our lineup!  Swipe through all 14 of our mahjong tile sets, find  · https://www.instagram.com/p/DgaX28voT1-/
-- **Noli June** [partner] · 2026-12-01 · My why 🤍  Comment TUESDAY and I’ll welcome you to the NOLI JUNE family with 10% off your first (or 10th mat).   So glad you’re here 🫶 . . . mahjong community, m · https://www.instagram.com/reel/DgaZXKnhOOB/
-- **Let's Mahj On** [partner] · 2026-12-01 · From bold and colorful to classic and chic, there's a little something for every Mahj maven in our lineup! Swipe through all 14 of our mahjong tile sets and enj · https://www.instagram.com/p/DgaX28voT1-/
-- **Noli June** [partner] · 2026-12-01 · My why. Comment TUESDAY and I’ll welcome you to the NOLI JUNE family with 10% off your first (or 10th mat). So glad you’re here. · https://www.instagram.com/reel/DgaZXKnhOOB/
-- **Let's Mahj On** [partner] · 2026-12-01 · From bold and colorful to classic and chic, there's a little something for every Mahj maven in our lineup!  Swipe through all 14 of our mahjong tile sets, find  · https://www.instagram.com/p/DgaX28voT1-/
-- **Noli June** [partner] · 2026-12-01 · My why 🤍  Comment TUESDAY and I’ll welcome you to the NOLI JUNE family with 10% off your first (or 10th mat).   So glad you’re here 🫶 . . . mahjong community, m · https://www.instagram.com/reel/DgaZXKnhOOB/
-- **Let's Mahj On** [partner] · 2026-12-01 · From bold and colorful to classic and chic, there's a little something for every Mahj maven in our lineup!  Swipe through all 14 of our mahjong tile sets, find  · https://www.instagram.com/p/DgaX28voT1-/
-- **Noli June** [partner] · 2026-12-01 · My why 🤍  Comment TUESDAY and I’ll welcome you to the NOLI JUNE family with 10% off your first (or 10th mat).   So glad you’re here 🫶 . . . mahjong community, m · https://www.instagram.com/reel/DgaZXKnhOOB/
-- **Let's Mahj On** [partner] · 2026-12-01 · From bold and colorful to classic and chic, there's a little something for every Mahj maven in our lineup!  Swipe through all 14 of our mahjong tile sets, find  · https://www.instagram.com/p/DgaX28voT1-/
-- **Let's Mahj On** [partner] · 2026-12-01 · From bold and colorful to classic and chic, there's a little something for every Mahj maven in our lineup!  Swipe through all 14 of our mahjong tile sets, find  · https://www.instagram.com/p/DgaX28voT1-/
 - **Let's Be Besties** [partner] · 2026-12-02 · One more mat? We think YES! 💙 Last chance to save 20% on your favorites before the sale ends TONIGHT at midnight!   Use code ONEMOREMAT at checkout. Happy shopp · https://www.instagram.com/p/Dgc_aSVMaVF/
 - **Let's Mahj On** [partner] · 2026-12-02 · New tile sets; HOLIDAY20 20% off couple more days. · https://www.instagram.com/p/DgdIFGFlBTp/
 - **Let's Mahj On** [partner] · 2026-12-02 · We're still GIDDY over how pretty our new tiles are! And don't forget, only a couple more days to use code HOLIDAY20 for 20% off 🥳  Which of our new mahjong til · https://www.instagram.com/p/DgdIFGFlBTp/
@@ -338,6 +324,7 @@ Instagram (partner first). Store-watcher lines: docs/status/partner-launches.md.
 - **Sweet Jojo Mahjong** [partner] · 2026-12-10 · dates: 12/13 · 🌊💙 Bring a little seaside charm to your mahjong table! 🐚☀️  Meet our THREE NEW Blue Seaside Collection Mahjong Mats, designed to perfectly coordinate with our B · https://www.instagram.com/p/DgxkagtoBjo/
 - **Charleston Mahjong Club** [partner] · 2026-12-10 · dates: Dec 10 · Day 7 12 Days of Mahj-mas: 15% off tote bags Dec 10 · https://www.instagram.com/p/DgxFvVexAwl/
 - **Charleston Mahjong Club** [partner] · 2026-12-11 · dates: today · Day 8: 15% off all mahjong mats, today only. · https://www.instagram.com/p/DgzlvWgxyeP/
+- **Charleston Mahjong Club** [partner] · 2026-12-11 · dates: Dec 11, today · Day 8: 15% off mats today only Dec 11 (social-sourced) · https://www.instagram.com/p/DgzlvWgxyeP/
 - **Piper Chase Studios** [non-partner] · 2026-12-01 · Santa called and he’s not messing around! 🎅📞 Your bestie (and everyone else’s) is dreaming of a gorgeous new Mahjong mat. Make their Christmas dreams come true  · https://www.instagram.com/p/DgawvjnIzy8/
 - **Piper Chase Studios** [non-partner] · 2026-12-01 · Santa called and he’s not messing around! 🎅📞 Your bestie (and everyone else’s) is dreaming of a gorgeous new Mahjong mat. Make their Christmas dreams come true  · https://www.instagram.com/p/DgawvjnIzy8/
 - **Piper Chase Studios** [non-partner] · 2026-12-01 · Santa called and he’s not messing around! 🎅📞 Your bestie (and everyone else’s) is dreaming of a gorgeous new Mahjong mat. Make their Christmas dreams come true  · https://www.instagram.com/p/DgawvjnIzy8/
@@ -409,4 +396,4 @@ Instagram (partner first). Store-watcher lines: docs/status/partner-launches.md.
 - **LoveShackFancy** [non-partner] · 2026-12-08 · The only gift we want to see under the tree this year🎄🤭💖 Our limited- edition Stanley 1913 x LoveShackFancy holiday drop is yours exclusively at LoveShackFancy. · https://www.instagram.com/p/Dgsfos0lrAb/
 - **LoveShackFancy** [non-partner] · 2026-12-08 · The season of cheers is here! Our limited-edition Stanley 1913 x LoveShackFancy holiday drop  is yours exclusively at LoveShackFancy. Gift one to someone you lo · https://www.instagram.com/reel/DgsRnhnC18x/
 
-Store watcher items in window: 434
+Store watcher items in window: 503

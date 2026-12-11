@@ -35,7 +35,7 @@ now = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=-5)))
 by = {}
 for r in L.get('recent', []) + [e for e in L.get('events', []) if e.get('ev') == 'new']:
     if r.get('kind') not in ('tiles', 'mat', 'rack', 'travel tiles'): continue
-    if re.search(r'tablecloth|printable|pillow|placemat|napkin|runner|sweatshirt|tee\b|bag|pouch|tray|coaster|ornament|sticker|candle|scarf|notepad|mouse|cutting board|apron|oven|toaster|magnet', r['title'], re.I): continue   # the watcher's kind guess calls a tablecloth a 'mat'
+    if re.search(r'tablecloth|printable|pillow|placemat|napkin|runner|sweatshirt|tee\b|bag|pouch|tray|coaster|ornament|sticker|candle|scarf|notepad|mouse|cutting board|apron|oven|toaster|magnet|^in stock - ', r['title'], re.I): continue   # Dec 11: Bespoke 'IN STOCK - <name>' = mahjong TABLES (tag TABLES, White/Black Base), not tiles;   # the watcher's kind guess calls a tablecloth a 'mat'
     if (r.get('when') or now.date().isoformat()) < cut or not is_partner(r['brand']) or on_page(r): continue
     # Dec 5 2026: a handle the watcher sees for the first time is NOT a new product when the store published it long ago
     # (the Dec 5 classifier fix made 20+ old 'Classic' / 'with bag' listings visible and autoadd wrote 6 false 'New on their site' rows).

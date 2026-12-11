@@ -392,6 +392,27 @@
   {
    "partner": true,
    "urgency": "NOW",
+   "found": "2026-12-11T13:24",
+   "date": "2026-12-11",
+   "day": "Fri 12/11",
+   "time": "LIVE now",
+   "brand": "Brewtifully",
+   "what": "New on their site: Mat-terpiece Collection-December 2026.",
+   "tag": "mat",
+   "new": true,
+   "buy": "https://shop.brewtifully.com/products/mat-terpiece-collection",
+   "url": "https://shop.brewtifully.com/products/mat-terpiece-collection",
+   "img": "https://cdn.shopify.com/s/files/1/0558/4850/1302/files/IMG_2461.jpg?v=1793549951",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "brand_watch_autoadd (store read, no judgement step)",
+   "handles": [
+    "mat-terpiece-collection"
+   ]
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
    "found": "2026-12-11T09:40",
    "date": "2026-12-11",
    "day": "Fri 12/11",
@@ -425,7 +446,7 @@
    "what": "The Black Tie racks (set of four, 20 inch, $195) and a vegan leather rack carrier ($75, presale) are on their site and available.",
    "buy": "https://mahjsquadshop.com/products/black-gold-mahjong-racks-set-of-4",
    "url": "https://mahjsquadshop.com/products/black-gold-mahjong-racks-set-of-4",
-   "img": "https://cdn.shopify.com/s/files/1/0659/3200/1489/files/the-black-tie-mahjong-racks-set-of-four-20-inch-287.webp?v=1796962445",
+   "img": "https://cdn.shopify.com/s/files/1/0659/3200/1489/files/the-black-tie-mahjong-racks-in-stock-to-ship-now-588.webp?v=1797001445",
    "source": "store + IG Fri 12/11 10:17am ET",
    "source_link": "https://www.instagram.com/p/Dgz7MSvm073/",
    "source_kind": "store"
@@ -2062,7 +2083,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-11T09:45",
+ "updated": "2026-12-11T13:40",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
@@ -2080,6 +2101,15 @@
  ],
  "_order_note": "`order` (Nov 22 2026) sorts brand cards inside a section, low first; items without it are 50 and keep the builder's usual order. Black Friday: 11-19 = MAHJMATCH works on top of the sale, 21-29 = not confirmed yet, 31-39 = the brand has no working MAHJMATCH code yet, 90 = the sale does not stack with MAHJMATCH (bottom). Give every new Black Friday item one of these.",
  "auto": [
+  {
+   "date": "2026-12-11",
+   "brand": "Charleston Mahjong Club",
+   "partner": true,
+   "kind": "sale",
+   "what": "Day 8: 15% off all mahjong mats, today only.",
+   "url": "https://www.instagram.com/p/DgzlvWgxyeP/",
+   "src": "instagram"
+  },
   {
    "date": "2026-12-10",
    "brand": "Charleston Mahjong Club",
@@ -2297,15 +2327,6 @@
    "src": "instagram"
   },
   {
-   "date": "2026-12-04",
-   "brand": "Bam! Let's Mahjong",
-   "partner": true,
-   "kind": "preorder",
-   "what": "A little sneak peek of something beautiful coming your way! 🦋🌷\n\nIntroducing our newest collection, our Butterfly Garden! Filled with whimsical butterflies, deli",
-   "url": "https://www.instagram.com/p/Dgh8z9lEc7t/",
-   "src": "instagram"
-  },
-  {
    "partner": true,
    "urgency": "NOW",
    "found": "2026-12-10T13:53",
@@ -2412,6 +2433,15 @@
    "kind": "sale"
   },
   {
+   "date": "2026-12-10",
+   "brand": "Splash of Color",
+   "partner": true,
+   "kind": "launch",
+   "what": "Wildly Whimsical Peony Mahj Mahjong Mat Sleek Surface",
+   "url": "https://splashofcolorco.com/products/wildly-whimsical-mahj-mahjong-mat-sleek-surface",
+   "src": "store"
+  },
+  {
    "date": "2026-12-09",
    "brand": "Splash of Color",
    "partner": true,
@@ -2477,9 +2507,9 @@
   "Bougie Mahjong",
   "Piper Chase Studios"
  ],
- "updatedAt": "2026-12-11T14:30:37+00:00",
+ "updatedAt": "2026-12-11T18:27:20+00:00",
  "sources": {
-  "store_run": "2026-12-11T14:24:19+00:00",
-  "ig_run": "2026-12-10T23:29:34.811010+00:00"
+  "store_run": "2026-12-11T18:24:29+00:00",
+  "ig_run": "2026-12-11T14:32:03.874950+00:00"
  }
 }
