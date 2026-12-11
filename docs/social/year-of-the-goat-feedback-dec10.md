@@ -107,3 +107,8 @@ MIDDLE POST ("Year of the Goat by Oh My Mahjong, current and retired"): NOT WORK
 ## ROUND 3 REEL part 3, Tiffany Dec 10 10:55pm ET (supersedes the match-card point in part 2)
 - MATCH-CARDS SECTION: she picks VERSION B (match-cards-B.mp4). "So much better" than A's all-21 scroll. Use B in the reel; C is out. (Top-8 + zoom-out idea from part 2 is replaced by B.)
 - COLOR DIRECTION: the PEACH and the GREEN make the purple/lilac tones (the lacquered chest, the match cards) pop. Peach shows for a second in 5C and looks far better behind the match cards than a same-family lilac/grey. The "show up with baggage" frame's green + pink + peach is cute. On the next frame (now all purple), try PEACH behind the purple chest (not green again: needs a change). Lean into peach + green with the purples across the reel, carousel and stories; avoid lilac-on-lilac/grey backgrounds.
+
+## ROUND 3 launch pieces, Tiffany Dec 10 10:59pm ET ("I think that's everything. Get to work.")
+- HOMEPAGE FIND YOUR MAT-CH HERO: not Chantilly (not in her top 3). Use the YEAR OF THE GOAT MAT, front and center; the playing swipe through other mats is good.
+- RACK CONTRAST in Find Your Mat-ch visuals: stop picking racks that tone-match the mat edge (Chantilly + blue racks = flat, all blue). Show CONTRASTING racks (Chantilly looks great with PURPLE racks). Tonal is fine occasionally (the Goat mat's lilac racks were her pick), but not everything.
+- INSTAGRAM BIO: NEVER change the bio text. It stays evergreen; no "Year of the Goat", no "Comment MATCH" in the bio. "Bio" in her words = the LINK IN BIO = our /links page; THAT gets the latest-album card. Remove the "Instagram profile update / bio" launch step. The Comment MATCH auto-DM is set per post only.

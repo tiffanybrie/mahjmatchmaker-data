@@ -53,3 +53,8 @@ Read before building ANY reel, carousel or story that shows the FYM app. Written
 41. **Centre every scene in the safe area (Tiffany Nov 3 2:36pm).** Compose each scene's content as ONE group and centre it vertically between y 250 and 1500 (balanced space above and below); never stack from the top at fixed heights and leave a dead band below. Check margins scene by scene on the contact sheet.
 
 39. **SPOTLIGHT IS THE HOUSE STYLE FOR SHOWING THE TOOL (Tiffany Nov 2 9:24am, re-stated Nov 6 5:57pm: "you keep changing the style").** Every app/tutorial moment: push in on the action AND spotlight it: keep the button/card/chip being used bright, dim the rest of the screen (~58%, soft cut-out), like web-tool tutorials. Reference build: assets/social/holiday-nov1/intro/build/v2_capture.py + v2_reel.py (holiday-intro-reel-v2, her posted reel). Never ship an FYM reel without it.
+
+
+## Added Dec 10 2026 (Tiffany 10:59pm)
+- **Racks contrast, not tone-match.** In every Find Your Mat-ch visual (reels, hero, stories, swipes) do not default to racks that match the mat's edge colour; that flattens the tablescape (Chantilly + blue racks reads all blue). Pick a contrasting rack that makes the mat pop (Chantilly + purple). Tonal racks only when she chose them.
+- **The Instagram bio text never changes** (evergreen). Launch-day updates go to the /links page (link in bio), never the bio.
