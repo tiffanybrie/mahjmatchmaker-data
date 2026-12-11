@@ -16,6 +16,11 @@ docs/social/year-of-the-goat-feedback-dec10.md "ROUND 4 REEL FEEDBACK"). Opening
   REEL COVER              cover.jpg = the STANDARD reel cover (assets/covers/albums/reel-tall/year-of-the-goat.jpg, album_cover_omm.py TALL=1):
                           no "Meet the", no "Mahjong Tiles", logo 112px like Sadie Jane and Juniper. The reel's opening frame itself is unchanged.
 Silent: she adds Glamorous (Fergie ft. Ludacris).
+v5.2 (Dec 11 12:39am, docs/FYM-REEL-RULES.md "ONE reel file that also works as a story"): NO separate story file. The reel itself keeps a LINK ZONE
+(x 240-840, y 1540-1700) free of our text and key imagery in every frame, so she can share the same reel to stories and drop a link sticker
+there. No band, no box, no cue. Only one thing intruded: the lower pair of drawers in the heirloom scene (they ran to y 1620); the four drawers
+are scaled to 90% from their top edge (now end at y ~1514). Nothing else moved. story-link-preview.png = a reel frame with a mock sticker in
+the zone. The --story path below is RETIRED (kept only so v5.1 can be reproduced).
 v5.1 (11:53pm, docs/FYM-REEL-RULES.md "Video quality" + "Story version of every reel"): same reel, new pipeline. Frames go to x264 as raw RGB
 (PNG screenshots, no mjpeg) and the reel is encoded ONCE, end card included (scripts/social/reels/encode_hq.py: High, CRF 15, slow, maxrate 20M).
 --story builds reel-for-story.mp4: the same reel with a LINK ZONE (x 240-840, y 1500-1640) kept empty for the whole video: a cream band covers
@@ -27,7 +32,7 @@ import os, sys, json, subprocess, html as H
 from PIL import Image
 from playwright.sync_api import sync_playwright
 R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))) + '/'
-KEY = 'year-of-the-goat'; B = R + f'assets/social/{KEY}-launch/'; A = B + 'r2/'; OUT = B + 'reel/v5.1/'; os.makedirs(OUT, exist_ok=True)
+KEY = 'year-of-the-goat'; B = R + f'assets/social/{KEY}-launch/'; A = B + 'r2/'; OUT = B + 'reel/v5.2/'; os.makedirs(OUT, exist_ok=True)
 W = os.environ.get('GOAT_REEL_TMP', '/home/claude/goat8/reel/'); os.makedirs(W, exist_ok=True); CACHE = os.environ.get('GOAT_CACHE', '/home/claude/goat4/cache/')
 F = R + 'scripts/social/tileprofile/fonts'; L = R + 'assets/launches/oh-my-mahjong-year-of-the-goat-collection/'; HOL = R + 'scripts/covers/holiday/'
 D = json.load(open(A + 'data.json')); M = {d['n']: d for d in D['mats']}; OMM = [M[n] for n in D['omm']]
@@ -117,7 +122,7 @@ S.append(f'''<div class="sc" id="chest" style="background:{GREEN}"><div style="p
 <div class="q a" style="color:#5a4a7a;font-size:50px;margin-top:14px;font-weight:600">a gorgeous lavender and gold<br>lacquered chest</div></div></div>'''.replace('%(ct)s', str(CT)))
 # 5. the heirloom line: calm. The four drawers settle one after another into a 2 x 2 and hold.
 DP = [(40, 560), (550, 560), (40, 1100), (550, 1100)]   # v5: up with the words
-S.append(f'''<div class="sc" id="heir" style="background:{CORAL}"><div style="position:absolute;inset:0;transform-origin:50% 560px;transform:scale({.86 if STORY else 1})">{''.join(f'<div class="dw" style="position:absolute;left:{x}px;top:{y}px;width:490px;height:520px;border-radius:30px;background:#f8e6e2"><img src="{d}" style="position:absolute;left:25px;top:16px;width:440px;height:488px;object-fit:contain"></div>' for d, (x, y) in zip(drawers, DP))}
+S.append(f'''<div class="sc" id="heir" style="background:{CORAL}"><div style="position:absolute;inset:0;transform-origin:50% 560px;transform:scale({.86 if STORY else .9})">{''.join(f'<div class="dw" style="position:absolute;left:{x}px;top:{y}px;width:490px;height:520px;border-radius:30px;background:#f8e6e2"><img src="{d}" style="position:absolute;left:25px;top:16px;width:440px;height:488px;object-fit:contain"></div>' for d, (x, y) in zip(drawers, DP))}
 </div><div style="position:absolute;left:0;right:0;top:0;height:520px;background:{CLILAC}"></div>
 <div class="tx" style="top:176px"><div class="q a" style="color:{AUB};font-size:58px">Some dates bring flowers.</div><div class="h a" style="color:{AUB};font-size:88px;margin-top:18px">This one brings<br>an heirloom.</div></div></div>''')
 # 6. her own mat: the punchline under RELATIONSHIP STATUS, smaller words, more mat, a "soulmates" sticker
@@ -227,6 +232,9 @@ with sync_playwright() as p:
     LB = []
     for k, (t0, t1) in T.items(): pg.evaluate('t=>render(t)', t1 - .3); LB += [dict(x, scene=k) for x in textfit.audit(pg, False) if x['box'][1] < (1480 if STORY else 1920) and 'screen' not in x['text'].lower()]
     json.dump(LB, open(final + '.lines.json', 'w'), indent=0)
+    if not STORY:   # where the link sticker goes when she shares the reel to her story: a real frame + a MOCK sticker in the link zone
+        pg.evaluate("t=>{render(t);const m=document.createElement('div');m.style.cssText='position:absolute;left:290px;top:1566px;width:500px;height:108px;border-radius:26px;background:#fff;box-shadow:0 6px 18px rgba(30,20,60,.25);font:700 40px/108px Bit;color:#0a66c2;text-align:center;z-index:99999';m.textContent='\\u{1F517} YEAR OF THE GOAT';document.body.appendChild(m)}", T['chest'][0] + 2.5)
+        pg.screenshot(path=OUT + 'story-link-preview.png')
     b.close(); enc.add_clip(END, fit); enc.close()
 # the approved animated end card goes through the SAME single encode (decoded frames, unchanged for the reel); nothing is joined and re-encoded afterwards
 ok, mbps, dur = gate(final); print('BITRATE GATE', 'PASS' if ok else 'FAIL', mbps, 'Mbps'); assert ok, 'reel below 8 Mbps: re-render'
