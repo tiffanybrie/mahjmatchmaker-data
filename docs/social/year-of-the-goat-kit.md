@@ -65,6 +65,7 @@ Colours sampled from Oh My Mahjong's open-chest photo (03-Tile_Yoga_Top.jpg; pix
 
 ## Reel v6 (Tiffany ROUND 5, Dec 11 12:49am): assets/social/year-of-the-goat-launch/reel/v6/
 year-of-the-goat-reel.mp4 (50.5s, ~10 Mbps, encode_hq.py), story-link-preview.png, cover.jpg, timeline.json. Builder scripts/social/goat_r2/reel_v6.py. v5.x folders are superseded.
+Review page (NEW link): https://claude.ai/artifact/WUzb1Th2EvPU4emXJZqdvz (1796969019-fb5e); HQ hq/social v48. layout_lint: no text or link-bar failures; FOCAL LOW on the faces scene (approved) and on the baggage frame (64-66%: the chest was moved DOWN at her request, so this one is her call over the lint).
 Scenes: opening 0-2.6 · faces 2.6-6.6 · backs 6.6-10.4 · baggage frame 10.4-17.4 (chest 3s, then the four drawer cut-outs, 0.9s each) · It's complicated 17.4-22.0 · play the field 22.0-26.6 · match cards 26.6-35.1 · CTA 35.1-43.5 · approved end card 43.5-50.5.
 | Her point | What v6 does |
 |---|---|

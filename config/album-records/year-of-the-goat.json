@@ -1925,6 +1925,13 @@
    "version": "1796968126-a9fb",
    "published": "2026-12-11T00:49:00-05:00",
    "note": "Reel v5.2 = one reel that also works as a story (link zone). Page player is a preview (32 MiB file limit); full-quality file linked at commit b885e107. HQ social v47. v5 / v5.1 pages are out of date."
+  },
+  "reel_v6_page": {
+   "url": "https://claude.ai/artifact/WUzb1Th2EvPU4emXJZqdvz",
+   "artifact": "eec1977e-8fb6-4cdb-9aeb-eee5bc54e6eb",
+   "version": "1796969019-fb5e",
+   "published": "2026-12-11T01:04:00-05:00",
+   "note": "Reel v6 (round 5). Page player is a preview; full-quality file linked at commit 22551553. HQ social v48. Earlier reel pages are out of date."
   }
  },
  "rounds": [
