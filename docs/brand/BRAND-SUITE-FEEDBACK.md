@@ -77,3 +77,15 @@ Canvas: https://claude.ai/artifact/7Mw7er5wu6nSKCA1T8JZXB ("making my graphic de
    - https://dribbble.com/shots/25127447-Alinma-Bank-Web-Design-Animation-Alinma-App-Page
 55. PHONE MOCKUPS need much more REALISM (real device frame, reflections/edges, shadows, perspective).
 56. Design rounds run on Opus (her call).
+
+## Round 5 notes, late (Tiffany, Dec 11 2:21am)
+57. Side-view tile brand card: wrong shape. A tile on its side is NOT a pill; it stays a rounded rectangle, built from equal layers of colour and white. Redraw realistically.
+58. Heart: likes flat as well as shaded. Still owe a ONE-COLOUR and a BLACK version. The heart came out wonky (asymmetric) because its shadow was cut off: fix, never crop the shadow. Add a flat heart to the mix; final pick later.
+59. Spacing fix approved; no squat tiles approved; shaded heart agreed.
+60. APPROVED logos: "Ribbon becomes tiles" = MAIN LOGO (her favourite and ours). Also approved as specialty logos: horizontal with the wheel, horizontal no tagline, horizontal stacked. REJECTED: stacked ("just doesn't work").
+61. Lockup rules confirmed: same wordmark and flame heart cut from the real logo, never redrawn; tagline always shorter than the wordmark.
+62. Show the menu bar (site header) both ways: with the "ribbon becomes tiles" logo and with the horizontal-with-wheel logo. The logo must not get too small; it has to stay strong.
+63. Story sign-off block bar under the photo: loved. The rainbow separator between juniper and white may be one rainbow too far, or perfect; show with and without.
+64. Social avatar: approved.
+65. Instagram link sticker has a rainbow colour mode she uses: design around it.
+66. NEW STANDARD NEEDED: a cohesive set of story/reel end pages in the new brand (story sign-off, final logo page, "Comment MATCH" page, end card), since every reel also goes to stories. All existing end pages get redone to match.
