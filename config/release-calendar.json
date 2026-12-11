@@ -2694,6 +2694,19 @@
    "affiliate": true,
    "priority": 3,
    "contentTiming": "Hold until a restock date is announced."
+  },
+  {
+   "id": "sunday-tiles-restock-1213",
+   "brand": "Sunday Mahjong",
+   "product": "Sunday Tiles restock (small)",
+   "type": "restock",
+   "window": "Sun 12/13 10am (time zone not stated)",
+   "status": "announced by brand email Fri 12/11, not yet on store",
+   "source": "brand email Dec 11",
+   "sourceUrl": "https://sundaymahjong.com",
+   "affiliate": true,
+   "priority": 2,
+   "contentTiming": "Catalog only (Tiffany Nov 12). Check the store Sun 12/13 after 10am."
   }
  ],
  "sources": {

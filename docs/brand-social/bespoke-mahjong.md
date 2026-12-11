@@ -1,4 +1,5 @@
 # Bespoke Mahjong (@bespoke_mahjong): what they're pushing on Instagram
+- 2026-12-11: IG reel 3pm ET: free Brooks Brothers x Bespoke mat with a Brooks Brothers standard tile set, auto-applied, order by 12/16, ends 12/18 (social-sourced promo, not on page).
 - 2026-11-22: Ultimate Travel Racks, Ultimate Rack Mojito Dream + Highlighter Pink back in stock (store). Black Friday 25% sitewide ends tonight 11/22. No new IG posts since 11/18.
 Newest first. Read before featuring this brand (FYM-REEL-RULES rule 12). Prune items older than ~6 weeks.
 

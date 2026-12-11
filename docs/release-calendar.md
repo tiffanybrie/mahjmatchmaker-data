@@ -4,19 +4,13 @@ Updated 2026-12-07T08:30 from brand sites, the Sunday release schedule, brand In
 
 **Rule (Tiffany, Oct 21):** save restock content for the buying window. Don't spend a set's content before you can buy it; post 1-2 weeks before a dated restock so people pick their mat and have the code ready when it drops.
 
-## Next 8 weeks (Dec 08 - Feb 02)
+## Next 8 weeks (Dec 11 - Feb 05)
 
 | Post window | Brand | Product | Drop date / window | Album | Affiliate | What to post |
 |---|---|---|---|---|---|---|
-| 2026-11-02 | Amanda Toppe | Lila mat (full size 33in; travel 22.5in releases first) | Travel Lila (22.5in, 100 made, with case) Mon Nov 2 10am ET; full-size 33in in production, preorder once arrival date is firm | no | yes | Sneak peek flagged to Tiffany Oct 29. Travel version: no album (travel rule). Full-size Lila: watch the store; swipe book the day photos/listing appear. Painterly hydrangea blues, lilac, pink and soft green. Photos: assets/launches/amandatoppe-lila-teaser/ |
 | 2026-11-03 | Noli June | FA LA LADIES winter collection: 4 mats (Marlene, Shirley, Ruth, Rochelle; $215) + 4 tablecloths + 4 dice dishes | 2026-11-03 06:00 | no | yes | Partner (Shopify Collabs, MAHJMATCH 10% off $100+). Noli emails creator links 5am CT Tue. Add the 4 mats to FYM/gallery when public (MATCH-INBOX). Swipe book the day listings go public (check config/swipe-books.json first). Sweater Weather $197 -> $215 Tue. |
 | 2026-11-11 | Amahj | New tile set for the Stamped line (unnamed; mint-green tiles in teaser photo) | soon, no date | no | yes | Watch the store; when it lists, FYM pending queue + Brand news sheet + group post on her yes. |
-| 2026-11-28 to 2026-12-10 | Tigre de Tartán | The House of Scalamandré x Tigre de Tartán collab (Leopardo, Zebras Chestnut x2 coming-soon mats) | 2026-12-08 16:00 | no | yes | No album. Tease ~Nov 28-Dec 1, launch-day story Dec 8. Paige Spearin Apres Mahj ROUND is also coming soon: do NOT promote (no commission). TdT Black Friday giveaways Fri-Sun, no returns during promo. |
-| 2026-11-30 to 2026-12-10 | Bam Bird Boutique | Deco Indigo tiles | PREORDER LIVE Thu Nov 26; ships Dec 10-15 | Deco (Indigo) | yes | Launch-day story/post now (preorder live); content window Dec 1-10; restock arrives Dec 10-15: one 'shipping now' story. Indigo reels held by HQ albums-review-deco-nov12: check before posting. |
 | 2026-12-02 | Sunday Mahjong | December 1994 tiles (Christmas) | leftovers listed late Nov/early Dec (re-checked Nov 30) | no | no | Holiday content: holiday mat matches post when leftovers list (holiday mats only; never single-colour). |
-| 2026-12-07 | My Fair Mahjong | Collaboration (partner not named): announcement Mon 12/7, reveal + preorder Tue 12/8 |  | no | yes | Record only. |
-| 2026-12-07 to 2026-12-08 | Britt Mills | Plumage + Plumage II neoprene mats ($90 each) presale | 2026-12-07 10:00 | no | yes | No album. Launch-day story only; presale, mats ship Jan/Feb. |
-| 2026-12-07 to 2026-12-08 | Mahj Tile Haus | Restock: White Lotus Onyx Rose, Atelier de Maison, Coral & Coast, Imperial Lotus, Palm Royale, Couture Confection, Sunwashed Citrus (limited; larger restock early 2027) | 2026-12-07 11:00 | yes | no | Album set Palm Royale only. Non-partner (applied Nov 6, no reply): no code; story only, no push. |
 | 2027-01-04 | Sunday Mahjong | Nature Walk tiles | small restocks as sets arrive; larger restock early January 2027 | Nature Walk | no | Hold album content for the January restock (tease ~Dec 28-Jan 2 if a date is set). |
 | 2027-01-15 | Sunday Mahjong | Butter tiles (final 250 of 500) | mid to late January 2027 | no | no | Album candidate before January (no album yet). |
 | 2027-01-25 | Sunday Mahjong | Hummingbird tiles (full size) | late Jan/early Feb 2027 | Hummingbird | no | Hold album content; tease 1-2 weeks before once dated. |
@@ -186,6 +180,7 @@ Updated 2026-12-07T08:30 from brand sites, the Sunday release schedule, brand In
 | Sunday Mahjong | Sunday Emerald Green racks (first run) | launch | in stock (first run); schedule Nov 9 lists without a date | no | no | Rack-pairing story for green album sets once public. | [Release schedule](https://sundaymahjong.com/pages/release-schedule) |
 | Sunday Mahjong | Blonde Tortoise, Candy Blue, Clear, Tortoise, Mini Blonde Tortoise racks; Vegan Leather Mini mat; card sets | re-release | no date | no | no | Watch only. | [Release schedule](https://sundaymahjong.com/pages/release-schedule) |
 | Sunday Mahjong | Peachie Speechie tile set (first run) | launch | no date (new on release schedule, Oct 26) | no | no | Watch; album candidate once dated (no code, non-partner). | [Release schedule (updated Oct 26)](https://sundaymahjong.com/pages/release-schedule) |
+| Sunday Mahjong | Sunday Tiles restock (small) | restock | Sun 12/13 10am (time zone not stated) | no | yes | Catalog only (Tiffany Nov 12). Check the store Sun 12/13 after 10am. | [brand email Dec 11](https://sundaymahjong.com) |
 | Sweet Jojo | Black Friday 15% off sitewide | sale |  | no | no | Record only. | [Sweet Jojo email](https://sweetjojo.com) |
 | Sweet Jojo Mahjong | Navy Blue Folk tile set: price drop | sale | 2026-11-03 | no | no | Non-partner: record only. | [email support@sweetjojomahjong.com](https://sweetjojomahjong.com) |
 | Sweet Jojo Mahjong | Blue Seaside + Blue Abstract melamine sets ($149.99, blue backs exclusive); Mint Green Royal Palm price drop $249.99; SAVE50 48h sale ended ~Nov 16 | preorder | 2026-11-11 | no | no | Affiliate application pending (HQ brands: applied). Log only. | [Sweet Jojo emails Nov 10, 11, 14](https://mail.google.com/mail/?authuser=mahjmatchmaker@gmail.com#all/1a1cc675721a4fe4) |

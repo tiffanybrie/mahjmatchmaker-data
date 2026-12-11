@@ -3935,7 +3935,7 @@
    "url": "https://www.bespokemahjong.com/products/in-stock-argyle-girl",
    "published": "2026-12-11",
    "first_seen": "2026-12-11T13:24",
-   "brand_watch": true,
+   "brand_watch": false,
    "gallery": null,
    "hold": "",
    "men_post": false,
@@ -4083,6 +4083,19 @@
    "hold": "",
    "men_post": false,
    "done": false
+  },
+  "splashofcolorco.com/posh-paws-and-pearls-puppy-love-american-mahjong-engraved-tiles-4layer": {
+   "brand": "Splash of Color",
+   "title": "Posh Paws And Pearls Puppy Love American Mahjong Engraved Tiles  4Layer",
+   "kind": "tiles",
+   "url": "https://splashofcolorco.com/products/posh-paws-and-pearls-puppy-love-american-mahjong-engraved-tiles-4layer",
+   "published": "2026-12-11",
+   "first_seen": "2026-12-11T18:24",
+   "brand_watch": null,
+   "gallery": null,
+   "hold": "never: Splash tile sets",
+   "men_post": false,
+   "done": true
   }
  }
 }

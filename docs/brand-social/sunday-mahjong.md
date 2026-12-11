@@ -1,4 +1,5 @@
 # Sunday Mahjong (@sunday_mahjong): what they're pushing on Instagram
+- 2026-12-11: Brand email: Sunday Tiles restock Sun 12/13 10am (small, ship by 12/17; next late Jan/early Feb). Racks all in stock, Green Gingham mat, December 1994 tiles a few left. IG still not readable by Planoly.
 - 2026-11-22: NEW Georgia Mahjong Rack Set in stock; Sunday Cherry Cola Mahjong Rack Set listed, not yet available (store). IG handle sunday_mahjong not readable by Planoly (not a Business/Creator account).
 Newest first. Read before featuring this brand (FYM-REEL-RULES rule 12). Prune items older than ~6 weeks.
 

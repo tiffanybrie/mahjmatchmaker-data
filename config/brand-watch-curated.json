@@ -4,6 +4,22 @@
  "this_week": [
   {
    "partner": true,
+   "found": "2026-12-11T18:45",
+   "date": "2026-12-13",
+   "day": "Sun 12/13",
+   "time": "Sun 12/13 10am",
+   "brand": "Sunday Mahjong",
+   "urgency": "NOW",
+   "tag": "tiles",
+   "what": "Sunday Tiles restock Sunday 12/13 at 10am: a small restock, aimed to ship by 12/17. Next restock expected late January or early February.",
+   "buy": "https://sundaymahjong.com/products/sunday-tile-set-1",
+   "url": "https://sundaymahjong.com/products/sunday-tile-set-1",
+   "source": "brand email Fri 12/11",
+   "source_kind": "email",
+   "img": "https://cdn.shopify.com/s/files/1/0946/7458/3873/files/Sunday-Mahjong-Sunday-Set-16.jpg?v=1763160080"
+  },
+  {
+   "partner": true,
    "urgency": "NOW",
    "found": "2026-11-30T13:50",
    "day": "Mon 11/30",
@@ -906,6 +922,51 @@
   {
    "partner": true,
    "urgency": "NOW",
+   "found": "2026-12-11T18:24",
+   "date": "2026-12-11",
+   "day": "Fri 12/11",
+   "time": "LIVE now",
+   "brand": "Mahjong by SI",
+   "what": "New mats on their site: The Clover Club, Colors of Courage, The Hare Society.",
+   "tag": "mat",
+   "new": true,
+   "buy": "https://www.mahjongbysi.com/products/the-clover-club-mahjong-mat",
+   "url": "https://www.mahjongbysi.com/products/the-clover-club-mahjong-mat",
+   "img": "https://cdn.shopify.com/s/files/1/0688/5182/6771/files/download_450abf24-57a0-4043-9692-a15e8bb463c8.png?v=1796972807",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "brand_watch_autoadd (store read, no judgement step)",
+   "handles": [
+    "the-clover-club-mahjong-mat",
+    "colors-of-courage-mahjong-mat",
+    "the-hare-society-mahjong-mat"
+   ]
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-11T18:24",
+   "date": "2026-12-11",
+   "day": "Fri 12/11",
+   "time": "LIVE now",
+   "brand": "Let's Be Besties",
+   "what": "New mats on their site: Soap Mod Mood Mat, Oyster Cult Mat.",
+   "tag": "mat",
+   "new": true,
+   "buy": "https://letsbebesties.com/products/soap-mod-mood-mahjong-mat",
+   "url": "https://letsbebesties.com/products/soap-mod-mood-mahjong-mat",
+   "img": "https://cdn.shopify.com/s/files/1/0717/6178/9088/files/Soap_MOD_Mood_small_file.png?v=1797030273",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "brand_watch_autoadd (store read, no judgement step)",
+   "handles": [
+    "soap-mod-mood-mahjong-mat",
+    "oyster-cult-mahjong-mat"
+   ]
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
    "found": "2026-12-11T13:24",
    "date": "2026-12-11",
    "day": "Fri 12/11",
@@ -937,7 +998,7 @@
    "what": "Social Butterfly tile collection, Bright Colorway ($425) is on their site and available to order. Three colors: Brilliant Blue, Pink Tulip, Garden Green.",
    "buy": "https://www.bamletsmahjong.com/products/social-butterfly-mahjong-tile-collection-bright-colorway",
    "url": "https://www.bamletsmahjong.com/products/social-butterfly-mahjong-tile-collection-bright-colorway",
-   "img": "https://cdn.shopify.com/s/files/1/0689/4377/3854/files/ButterflyTileCollectionFullPhoto.jpg?v=1796915011",
+   "img": "https://cdn.shopify.com/s/files/1/0689/4377/3854/files/Butterfly_Tiles_Full_Photo_Bright_Color.jpg?v=1797023101",
    "source": "store",
    "source_kind": "store",
    "history": [
@@ -2025,7 +2086,7 @@
    "new": true,
    "buy": "https://www.bespokemahjong.com/products/bespoke-x-gray-malin-travel-tiles-kit-getaway-dogs-copy",
    "url": "https://www.bespokemahjong.com/products/bespoke-x-gray-malin-travel-tiles-kit-getaway-dogs-copy",
-   "img": "https://cdn.shopify.com/s/files/1/0837/2142/1083/files/Untitled_design_-_1.jpg?v=1793292218",
+   "img": "https://cdn.shopify.com/s/files/1/0837/2142/1083/files/BespokeMahjong20261242.jpg?v=1797031436",
    "source": "IG story Mon 12/7 (Shop Now sticker)",
    "source_kind": "social",
    "handles": [
@@ -6960,7 +7021,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-11T13:40",
+ "updated": "2026-12-11T18:45",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
