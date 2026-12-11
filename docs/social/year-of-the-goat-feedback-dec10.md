@@ -124,3 +124,16 @@ APPROVED as is: cover/profile card, "why she matches", 52 shades/My type, Her ba
 MIDDLE POST: pick = the NEUTRAL (right) version but with NO GREEN: all off-white + peach only (green fights the mats). Keep our logo (consistent with Sadie Jane / Jupiter / Pia Spritz middle posts: beige/peach neutral backgrounds). She wondered about smaller OMM logo/title to make mats bigger, and a carousel instead, then decided: "leave that alone", no carousel.
 MIDDLE-POST STORY: remove the circles (interfere with text; too much pattern). Show SOLID-background options: solid peach, solid neutral/beige (as in the Sadie Jane OMM middle post), solid lilac, and solid WHITE ("white is our best friend; lets the mats pop"). Keep the layout she loves: OMM logo, Year of the Goat, birchwood backs + 52 Pantone colors, the tiles laid out with the back, "current and retired Oh My Mahjong matches".
 STANDING: neutrals (white, off-white/beige, peach) are the default for our posts so the mats pop; avoid adding strong colour that competes with mats.
+
+## ROUND 4 REEL FEEDBACK, Tiffany Dec 10 11:42pm ET (reel v4)
+- Good "all the way up until ...but I play the field".
+- GREEN BOX (play-the-field / mat wall plate): remove. That green isn't the set's (not the green dragon). The green she liked = the LIGHT green in the "most likely to show up with baggage" frame with purple + peach.
+- BACKGROUND COLOUR generally: colour is fighting the mats. Behind match cards/mats, the peach washes things out: try WHITE (let the mats pop). Peach is pretty only with the purple case + light green.
+- CIRCLES/decorative emblems: undefined, remove them (flat backgrounds read fine). If any emblem is used it must mean something for our brand (flame heart / hearts, sparingly), not random circles.
+- TEXT HEIGHT: "Some days bring flowers. This one brings an heirloom." text is low again. Every scene's text at the same height as "Most likely to show up with baggage" (that was right); images may come up higher too.
+- COPY FLOW: "...I come with my own mat..." leads into "...but I like to play the field" (ellipses linking the two).
+- PLAY THE FIELD: currently two carousel-style sections in a row (mat wall + match cards) = repetitive. Replace the match-cards section (B was the best of what existed, but) with a FILL-THE-SCREEN layout like the Christmas reels: "Our favorite Oh My Mahjong match cards" laid out across the whole frame starting at the top, each visible, not piling toward the viewer.
+- CTA / ALBUM FRAME ("Comment MATCH and we'll send you 2 links"): cards fanned too far, off screen; still can't tell what they are. Make it read as a PHOTO ALBUM / GALLERY; put the album cover card at the top. Say the count here: "Browse 59+ Year of the Goat tiles match MOCKUP cards" (use "mock-up"; don't say "her"). Always use the word mock-up for match cards.
+- FIND YOUR MAT-CH swipes: this is an OMM-driven piece: show OMM RACKS, at least one: Pink Quartz on Anastasia instead of Cornflower Blue; try OMM Hot Pink on Jade; use OMM racks where they look good.
+- End card (approved): keep.
+- REVIEW PAGE RULE BROKEN: the review page was republished while she was watching the reel ("Are you in it right now? Because that messes me up"). Never republish a review page while she may be reviewing; batch changes and republish only after she says she's done, or put new versions at a NEW link.
