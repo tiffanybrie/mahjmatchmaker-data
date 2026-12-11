@@ -90,3 +90,9 @@ DATING-PROFILE CAROUSEL
 - Overall: "pretty good, few changes, nothing crazy; get the order corrected."
 STORY VERSION of carousel: much better, fills the frame. Same edits apply.
 MIDDLE POST ("Year of the Goat by Oh My Mahjong, current and retired"): NOT WORKING. The burgundy/plum background "makes all the mats look awful, doesn't sing at all": change the color. Take "Save 10% on OMM with code MAHJMATCH" OFF the image (put in caption) unless it's an SEO need; keep "Comment MATCH to see every match card". Likely more saves/shares without the code on it. Middle-post story: rebuild with the new color too (she expects to hate anything based on the plum).
+
+## ROUND 3 REEL FEEDBACK, Tiffany voice note Dec 10 10:45pm ET (part 1; more may follow)
+- PACING overall: "You fly through things... give people a minute. We're not as fast as you." Slow it down a little (not so slow it's boring). Frames that need more hold time: the chest/baggage frame (now ~10.0-13.0s, only ~2-3s: viewers can't read "show up with baggage... lavender and gold chest" and get the joke), "Relationship status: it's complicated. I came with my own mat", "...but I play the field / 20+ Oh My Mahjong mats, current and retired".
+- CHEST FRAME (lacquered box on the green background, one of her FAVORITE shots): the chest is cut off at the bottom and the prettiest part sits under the shadowy/grey bottom zone. Move the chest UP, the text up, the whole frame up so the chest is fully visible and clear of the bottom overlay. General: stop pushing images down to the bottom; place the focal image where people look.
+- COLOR: the plum tone is not the set's color; it's "okay" on the opening/cover frame but the set's defining color is the chest's lavender/lilac. (She hated the scallop; the thin line is fine.) Check the cover is the one she approved.
+- "Some days bring flowers. This one brings an heirloom": cute, keep.
