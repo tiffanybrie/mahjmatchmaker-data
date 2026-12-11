@@ -47,6 +47,9 @@ function render(t){{t=Math.max(0,t-{HOLD});const i=Math.floor(t/SD)%N,fr=(t/SD)%
 T = '/home/claude/goat4/tmp/html/'; os.makedirs(T, exist_ok=True); open(T + 'hero-screen.html', 'w').write(PG)
 HERO = open(HH + 'live-hero-dec10-rollback.html').read()   # the hero block as it is LIVE on Dec 10 (read from the public page; also the rollback copy)
 assert HERO.count('/assets/albums/fym-band/beaumont/') == 5
+# Tiffany Dec 10 11:48pm: Mahj Matchmaker is the speaker: "or browse OUR Match Albums". The rollback file stays the true copy of what is live
+# (it still says "my"); the staged block carries the new wording so the next live paste has it.
+assert HERO.count('or browse my Match Albums') == 1; STAGED = HERO.replace('or browse my Match Albums', 'or browse our Match Albums')
 base = HERO.split('/assets/albums/fym-band/beaumont/')[0].rsplit('"', 1)[1]
 shutil.copy(R + 'assets/albums/fym-band/beaumont/frame.webp', FB + 'frame.webp')
 with sync_playwright() as p:
@@ -58,9 +61,9 @@ with sync_playwright() as p:
     for f in range(round((HOLD + 1.4 * n) * 24)): pg.evaluate('t=>render(t)', f / 24); ff.stdin.write(pg.screenshot(type='jpeg', quality=93))
     ff.stdin.close(); assert ff.wait() == 0; pg.close()
     # the staged block: the live hero with ONLY its five asset URLs swapped to the Goat set (pin <COMMIT> + warm jsDelivr at paste time)
-    goat = HERO.replace(base + '/assets/albums/fym-band/beaumont/', 'https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@<COMMIT>/assets/albums/fym-band/year-of-the-goat/')
+    goat = STAGED.replace(base + '/assets/albums/fym-band/beaumont/', 'https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@<COMMIT>/assets/albums/fym-band/year-of-the-goat/')
     open(HH + 'hero-goat.html', 'w').write(goat)
-    local = HERO.replace(base + '/assets/albums/fym-band/beaumont/', 'file://' + FB)
+    local = STAGED.replace(base + '/assets/albums/fym-band/beaumont/', 'file://' + FB)
     for w, h, nme, sc in ((1280, 760, 'desktop', 1), (390, 1010, 'phone', 2)):
         pv = f'''<html><head><meta charset=utf8><meta name=viewport content="width=device-width"><style>@font-face{{font-family:Cap;src:url({F}/Caprasimo.ttf)}}@font-face{{font-family:Bit;src:url({F}/bitter-latin-700-normal.woff2);font-weight:700}}@font-face{{font-family:Bit;src:url({F}/bitter-latin-400-normal.woff2)}}
 body{{margin:0;font-family:Bit,Georgia,serif;color:#1f3a6b;background:radial-gradient(circle at 78% 62%,#fbe1e8 0,#fbe1e8 38%,transparent 38.2%),radial-gradient(circle at 0% 110%,#fbe1e8 0,#fbe1e8 16%,transparent 16.2%),#fbf3ea}}

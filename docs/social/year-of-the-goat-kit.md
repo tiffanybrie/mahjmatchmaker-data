@@ -37,6 +37,32 @@ Real Find Your Mat-ch, re-captured for round 3 (scripts/social/goat_r2/fym_captu
 - /links latest-album card: assets/links/v2/feature-year-of-the-goat.jpg (896x492) + album-year-of-the-goat.jpg; staged card HTML site/livepatch/links-goat-dec10/card.html (the words "now available" are left off), preview links-card-goat.png. On launch day: NEWSET in scripts/covers/holiday/links_build.py, pin + warm jsDelivr, paste. (The card band is still plum #75465e: flagged below.)
 - Homepage hero, Goat version: site/livepatch/home-hero-goat-dec10/hero-goat.html = the hero block as it is live on Dec 10 (rollback copy live-hero-dec10-rollback.html) with only its five asset URLs pointed at assets/albums/fym-band/year-of-the-goat/. Round 3: the phone LEADS with the Year of the Goat mat (poster + a 1.3s first hold), then swipes through Anastasia, Flor de Oro, Chantilly, Jade with contrasting racks; card-a = the app's Goat match card, card-b = the app's Anastasia + Cornflower Blue card (the Chantilly + blue card is gone). Previews home-hero-goat-desktop.png / -phone.png. Replace <COMMIT> with the pinned commit at paste time. Builder scripts/social/goat_r2/site_pieces.py.
 
+## Reel v5 (Dec 10 11:42pm to 11:48pm notes): assets/social/year-of-the-goat-launch/reel/v5/
+year-of-the-goat-reel.mp4 (49.4s, silent; Glamorous), cover.jpg (= the STANDARD reel cover, assets/covers/albums/reel-tall/year-of-the-goat.jpg), timeline.json, post-text.txt. Builder scripts/social/goat_r2/reel_v5.py. Its own review page (NEW link, the album review page was NOT republished): https://claude.ai/artifact/LiUngbzf9cbMKsvUQVUieH (version 1796964649-f94a). HQ hq/social v45 points to it.
+
+Colours sampled from Oh My Mahjong's open-chest photo (03-Tile_Yoga_Top.jpg; pixels picked by hue range, median of the lit pixels):
+| Swatch | Hex | Where it comes from |
+|---|---|---|
+| Chest lilac | `#d5c0d3` | lit lacquer (all-lacquer median `#bba6bb`) |
+| Lining coral | `#de9d96` | lit lid lining (all-lining median `#bc786f`) |
+| Jade tray green | `#72a69e` | the green drawer photo (04); the open-chest photo has no green |
+| Light green | `#cdd7b8` | the baggage frame's ground (ours, not sampled) |
+| Text aubergine | `#4b2a45` | a deep shade of her plum face colour, for words on light panels |
+
+| Her point | What v5 does |
+|---|---|
+| Green box | Removed; "...but I like to play the field." on a white plate; mats on white |
+| White behind mats / match cards | Mat wall and match cards on white |
+| Circles | Removed from the CTA (flat). The baggage frame was left exactly as approved (it still has its soft light-green and peach shapes) |
+| Text height | "This one brings an heirloom." starts at y 176 like every other scene; drawers moved up |
+| Copy flow | "It's complicated. I came with my own mat..." -> "...but I like to play the field." |
+| Match cards: fill the screen | Her top nine Oh My Mahjong match cards, 3 x 3 from the top of the frame, each whole; the moving wall B is gone |
+| Album CTA | A photo album page: cover card on top, six match mock-up cards under it, nothing off screen; "Browse 59+ Year of the Goat tiles match mock-up cards" |
+| OMM racks in the phone | NOT DONE: the live app (1.25.19) marks every Oh My Mahjong rack "Too short for these tiles" for this set and will not place it, so no real screen can show Pink Quartz or Hot Pink. Needs the rebuild lane (rack-fit rule in builder/table_view/preview_tv.js `fits`) or her ruling. The v4 screens stay |
+| Reel cover | Standard reel cover: no "Meet the", no "Mahjong Tiles"; logo 150px = the Beaumont cover's size (Sadie Jane / Juniper use 112px). The reel's opening frame is unchanged |
+| Chest-photo colours | Lilac panel + aubergine words on "all 52 shades of me" and "This one brings an heirloom"; coral behind the drawers and as the accent line. Not applied to the carousel/story (approved, and the album review page is frozen while she reviews) |
+| Hero wording | Staged hero says "or browse our Match Albums" (site_pieces.py); the rollback file still holds the live wording ("my") so it stays a true rollback copy. Not pasted live |
+
 ## Round 4: her point -> what changed (Dec 10 11:34pm; everything else in the carousel + story is APPROVED and was not touched)
 | Her point | What changed |
 |---|---|
