@@ -35,6 +35,9 @@ Do every step that needs no browser. Put ONE item on hq/now `vip` saying exactly
 ## Never
 Test a discount code. Type a password. Solve a CAPTCHA. Make a second request for a page the same day. Edit a page on docs/OVERDUE.md "hand work". Request indexing from any other task or chat.
 
+## Waiting list (new pages saved, not yet requested)
+- Dec 11 2026 ~7:55pm ET (Goat launch lane): https://www.mahjmatchmaker.com/year-of-the-goat-mahjong-tile-matches (new album page, first request; do NOT click from a chat). Also on the list: /mahjong-tile-matches (edited: Goat card added first + Purple grid) and /links (not needed).
+
 ## Every sitting (added Dec 9 by Main)
 - Read the Oh My Mahjong page's last crawl in URL Inspection (read only) and write it as a READ ONLY ledger line, even on a day with nothing to save. Dec 9 Main reading: last crawl still Dec 7 4:52pm, before the Dec 7 5:10pm save.
 
