@@ -142,9 +142,10 @@ S['08-racks'] = (7, head("Racks she&rsquo;s into", 78) +
 # ---- 9. Her soulmate (slot 7): the punchline lands under RELATIONSHIP STATUS; the picture is the real Find Your Mat-ch Table view ----
 S['09-her-soulmate'] = (8, head('Her soulmate', 84) + leadin('Relationship status', 'It’s complicated. I came with my own mat. 💅', 35) +
     f'<div style="flex:1;min-height:0;margin-top:18px;display:flex;justify-content:center;align-items:center;container-type:size"><div style="width:min(100cqw,100cqh);height:min(100cqw,100cqh);border-radius:22px;background:url({u("fym/tv-goat.jpg")}) center/cover;box-shadow:0 10px 26px rgba(6,40,90,.18)"></div></div>'
-    f'<div style="flex:none;display:flex;align-items:center;justify-content:center;gap:10px;margin-top:22px;white-space:nowrap">{VER(28)}<span class="caps" style="font-size:19px;color:{PINK}">Official pair</span>'
-    f'<span style="font:400 22px Bit;color:#3c4f73">&nbsp;her tiles on her own mat</span></div>'
-    f'<div data-fit style="flex:none;text-align:center;font:400 22px Bit;color:#3c4f73;margin-top:9px;margin-bottom:10px;white-space:nowrap;overflow:hidden"><b style="color:{PINK}">Comment MATCH</b> for a link to our free mockup tool, <b style="color:{NAVY}">Find <i class="pf" style="font-weight:600">Your</i> Mat-ch&trade;</b></div>')
+    # round 4 (11:34pm): the mat is NAMED under the photo, then Official pair, then the Comment MATCH line
+    f'<div data-fit style="flex:none;text-align:center;font:600 21px Bit;color:{NAVY};margin-top:16px;white-space:nowrap;overflow:hidden">Find <i class="pf" style="font-weight:600">Your</i> Mat-ch&trade; table view: Year of the Goat tiles on the Year of the Goat mat</div>'
+    f'<div style="flex:none;display:flex;align-items:center;justify-content:center;gap:10px;margin-top:11px;white-space:nowrap">{VER(26)}<span class="caps" style="font-size:19px;color:{PINK}">Official pair</span></div>'
+    f'<div data-fit style="flex:none;text-align:center;font:400 22px Bit;color:#3c4f73;margin-top:9px;margin-bottom:8px;white-space:nowrap;overflow:hidden"><b style="color:{PINK}">Comment MATCH</b> for a link to our free mockup tool, <b style="color:{NAVY}">Find <i class="pf" style="font-weight:600">Your</i> Mat-ch&trade;</b></div>')
 # ---- 10. But she likes to play the field: Oh My Mahjong, current and retired, FULL mats (slot 8) ----
 more = (f'<div style="border-radius:16px;background:#5f8049;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;box-shadow:0 4px 12px rgba(6,40,90,.18)">'
         f'<div class="cap" style="font-size:50px;line-height:1">20+</div><div style="font:700 13px/1.25 Bit;letter-spacing:.12em;margin-top:6px">OH MY MAHJONG<br>MATCHES</div></div>')
@@ -162,12 +163,15 @@ S['11-play-the-field-more'] = (10, head('And our favorite non-OMM matches across
 # ---- 12. ...and N more (slot 10) ----
 rest = OTHER[6:]; NMORE = len(rest)
 assert NMORE == 32, NMORE
-cells = [mat(d, 116, False, 12) for d in rest]
-block = (f'<div style="grid-column:5/span 2;grid-row:5/span 2;border-radius:18px;background:{PINK};color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;box-shadow:0 8px 20px rgba(200,50,95,.32)">'
-         f'<div style="font:700 19px Bit;letter-spacing:.16em">COMMENT</div><div class="cap" style="font-size:52px;line-height:1;margin-top:4px">MATCH</div><div class="pf" style="font-size:22px;line-height:1.15;margin-top:8px">for the whole<br>album</div></div>')
-S['12-and-more'] = (11, head(f'+{NMORE} more matches', 78) +
-    f'<div class="pf" style="flex:none;font-size:28px;line-height:1.22;color:#3c4f73;margin-top:12px">{CNT["other"]} matches from {CNT["other_brands"]} more brands, each on its own match card.</div>'
-    f'<div style="flex:1;min-height:0;display:flex;flex-direction:column;justify-content:center"><div style="display:grid;grid-template-columns:repeat(6,116px);grid-auto-rows:116px;gap:10px;justify-content:space-between">{"".join(cells)}{block}</div></div>')
+# round 4 (11:34pm): 5 columns (bigger mats), one more row, ONE count line. 7 x 5 = 35 cells = all 32 mats + a 3-wide Comment MATCH block,
+# so "+32 more" is exactly what is shown. No "38", no holiday count.
+MS = 126; cells = [mat(d, MS, False, 13) for d in rest]
+block = (f'<div style="grid-column:3/span 3;border-radius:18px;background:{PINK};color:#fff;display:flex;align-items:center;justify-content:center;gap:14px;box-shadow:0 8px 20px rgba(200,50,95,.32);white-space:nowrap">'
+         f'<div><div style="font:700 17px Bit;letter-spacing:.16em">COMMENT</div><div class="cap" style="font-size:46px;line-height:1;margin-top:2px">MATCH</div></div><div class="pf" style="font-size:25px;line-height:1.12">for the<br>whole album</div></div>')
+assert len(cells) + 3 == 35
+S['12-and-more'] = (11, head(f'+{NMORE} more matches', 60) +
+    f'<div class="pf" style="flex:none;font-size:27px;line-height:1.22;color:#3c4f73;margin-top:8px;white-space:nowrap">from {CNT["other_brands"]} more brands, each on its own match card</div>'
+    f'<div style="flex:1;min-height:0;display:flex;flex-direction:column;justify-content:center"><div style="display:grid;grid-template-columns:repeat(5,{MS}px);grid-auto-rows:{MS}px;gap:9px 16px;justify-content:center">{"".join(cells)}{block}</div></div>')
 
 FIT = '<script>document.fonts.ready.then(()=>document.querySelectorAll("[data-fit]").forEach(el=>{let f=parseFloat(getComputedStyle(el).fontSize);while(el.scrollWidth>el.clientWidth&&f>12){f-=.5;el.style.fontSize=f+"px"}}))</script>'
 BARS = lambda n: ''.join(f'<i style="background:{"#054689" if j == n else "rgba(5,70,137,.16)"}"></i>' for j in range(1, NB + 1))
@@ -197,7 +201,7 @@ def phone(screen, w, rot=0, extra=''):
     return (f'<div style="position:relative;width:{w}px;height:{h}px;border-radius:{r}px;background:#fff;box-shadow:0 0 0 3px #d9dbe2,0 0 0 {round(w*.035)}px #fff,0 0 0 {round(w*.035)+3}px #cfd2da,0 30px 50px rgba(30,20,60,.35);transform:rotate({rot}deg);{extra}">'
             f'<div style="position:absolute;inset:0;border-radius:{r}px;overflow:hidden;background:#fff url({screen}) top center/100% auto no-repeat"></div>'
             f'<div style="position:absolute;left:50%;top:{round(w*.03)}px;width:{round(w*.30)}px;height:{round(w*.075)}px;margin-left:-{round(w*.15)}px;border-radius:99px;background:#16171c"></div></div>')
-FAN = [4, 2, 1, 3, 5]   # her order #1-5 of the album: the Goat mat in the middle, then Anastasia, Flor de Oro, Chantilly, Vivara
+FAN = [2, 1, 3]   # round 4: THREE big match cards (her #1 the Goat mat in the middle, Anastasia, Flor de Oro) so they can be read
 def lockup(w, tag_col='#f56c8c'):   # the standard Mahj Matchmaker lockup: wordmark + the pink tagline ribbon (assets/brand/mahjmatchmaker-wordmark.png, redrawn sharp at any size)
     return (f'<div style="width:{w}px"><img src="{WM}" style="width:{w}px;display:block"><div style="margin-top:{round(w*.022)}px;background:{tag_col};color:#fff;text-align:center;font:700 {w*.0345:.1f}px Bit;letter-spacing:.2em;'
             f'padding:{w*.019:.1f}px 0 {w*.017:.1f}px;white-space:nowrap">MATCHING MAHJONG TILES, MATS &amp; RACKS</div></div>')
@@ -205,31 +209,30 @@ def endcard(story):
     """Round 3: the five match cards sit in ONE ROW (each card ~90% visible; the old fan hid four of them behind the first), the phone label
     and its handwritten line run parallel, and the sign-off is the standard lockup with its tagline, centred."""
     Hh = 1920 if story else 1350
-    G = (dict(top=172, lg=108, kick=24, ts=136, fy=654, cw=200, step=208, pw=226, px=800, py=952, pill=62, by=980, txt=40, bw=680, lab=26, lk=420, ly=1512, sv=29) if story else
-         dict(top=44, lg=88, kick=20, ts=106, fy=426, cw=200, step=208, pw=215, px=800, py=722, pill=58, by=752, txt=35, bw=680, lab=23, lk=400, ly=1238, sv=29))
-    cw = G['cw']; ch = round(cw * 1.25); rots = [-3, -1.500, 0, 1.500, 3]; ys = [.045, .012, 0, .012, .045]; order = [0, 4, 1, 3, 2]; x0 = (1080 - cw - 4 * G['step']) // 2
-    fan = ''.join(f'<div style="position:absolute;left:{x0 + i * G["step"]}px;top:{G["fy"] + round(ys[i] * ch)}px;width:{cw}px;height:{ch}px;border-radius:{round(cw*.055)}px;background:url({card(FAN[i])}) center/cover;transform:rotate({rots[i]}deg);box-shadow:0 12px 26px rgba(30,20,60,.28);z-index:{order.index(i) + 1}"></div>' for i in range(5))
+    G = (dict(top=172, lg=108, kick=24, ts=128, fy=636, cw=312, step=336, pw=212, px=806, py=1090, pill=60, by=1104, txt=38, bw=690, lab=24, lk=400, ly=1548, sv=29) if story else
+         dict(top=40, lg=80, kick=19, ts=92, fy=372, cw=312, step=336, pw=176, px=842, py=812, pill=54, by=826, txt=32, bw=720, lab=21, lk=360, ly=1246, sv=27))
+    cw = G['cw']; ch = round(cw * 1.25); rots = [-3, 0, 3]; ys = [.03, 0, .03]; order = [0, 2, 1]; x0 = (1080 - cw - 2 * G['step']) // 2
+    fan = ''.join(f'<div style="position:absolute;left:{x0 + i * G["step"]}px;top:{G["fy"] + round(ys[i] * ch)}px;width:{cw}px;height:{ch}px;border-radius:{round(cw*.055)}px;background:url({card(FAN[i])}) center/cover;transform:rotate({rots[i]}deg);box-shadow:0 12px 26px rgba(30,20,60,.28);z-index:{order.index(i) + 1}"></div>' for i in range(3))
     ph = round(G['pw'] * 2.06)
     return f"""<!doctype html><html><head><meta charset=utf8><style>{css(1080, Hh, PLUM)} html,body{{background:#f6e9df}}</style></head><body>
 <div style="position:absolute;right:-200px;top:-200px;width:700px;height:700px;border-radius:50%;background:#f9dccf"></div><div style="position:absolute;left:-220px;bottom:-240px;width:680px;height:680px;border-radius:50%;background:#efdccd"></div>
-<div style="position:absolute;left:0;right:0;top:{G['top']}px;text-align:center"><img src="{LOGO}" style="height:{G['lg']}px;display:block;margin:0 auto"><div class="caps" style="font-size:{G['kick']}px;color:#5a6b85;margin-top:14px">Year of the Goat · her profile</div>
-<div class="cap" style="font-size:{G['ts']}px;line-height:.96;margin-top:10px">She&rsquo;s been<br><span style="color:{LILAC}">MAT-ched!</span></div></div>
+<div style="position:absolute;left:0;right:0;top:{G['top']}px;text-align:center"><img src="{LOGO}" style="height:{G['lg']}px;display:block;margin:0 auto"><div class="caps" style="font-size:{G['kick']}px;color:#5a6b85;margin-top:12px">Year of the Goat · her profile</div>
+<div class="cap" style="font-size:{G['ts']}px;line-height:.96;margin-top:8px">She&rsquo;s been<br><span style="color:{LILAC}">MAT-ched!</span></div></div>
 {fan}
 <div style="position:absolute;left:{G['px']}px;top:{G['py']}px;z-index:9">{phone(u("fym/screen-00.jpg"), G['pw'], 5)}</div>
-<div style="position:absolute;left:{G['px'] - 40}px;width:{G['pw'] + 80}px;top:{G['py'] + ph + 26}px;text-align:center;z-index:9;transform:rotate(-3deg)"><span style="display:inline-block;background:{NAVY};color:#fff;border-radius:99px;padding:10px 20px;font:700 {G['lab']}px Bit;white-space:nowrap;box-shadow:0 8px 18px rgba(5,40,90,.3)">Find <i class="pf" style="font-weight:600">Your</i> Mat-ch&trade;</span>
-<div class="hand" style="font-size:{round(G['lab']*1.55)}px;line-height:1;margin-top:10px;color:{PINK};white-space:nowrap">try her on any mat</div></div>
+<div style="position:absolute;left:{G['px'] - 50}px;width:{G['pw'] + 100}px;top:{G['py'] + ph - 26}px;text-align:center;z-index:9;transform:rotate(-3deg)"><span style="display:inline-block;background:{NAVY};color:#fff;border-radius:99px;padding:9px 18px;font:700 {G['lab']}px Bit;white-space:nowrap;box-shadow:0 8px 18px rgba(5,40,90,.3)">Find <i class="pf" style="font-weight:600">Your</i> Mat-ch&trade;</span></div>
 <div style="position:absolute;left:60px;top:{G['by']}px;width:{G['bw']}px">
 <div style="display:inline-block;background:{PINK};color:#fff;font:700 {G['pill']}px Bit;padding:{round(G['pill']*.33)}px {round(G['pill']*.8)}px;border-radius:99px;white-space:nowrap;box-shadow:0 12px 26px rgba(200,50,95,.32)">Comment MATCH</div>
-<div class="pf" style="font-size:{G['txt']}px;line-height:1.22;color:{NAVY};margin-top:{round(G['txt']*.6)}px;text-wrap:pretty">and we&rsquo;ll send you TWO links: her album of <b style="color:{PINK};font-weight:600">{CNT["non_holiday"]}&nbsp;match&nbsp;cards</b> (+{CNT["holiday"]}&nbsp;for the holidays) and <span style="white-space:nowrap">Find <i>Your</i> Mat&#8209;ch&trade;</span>, where you match her up yourself.</div>
-<div style="font:700 {G['sv']}px Bit;color:{NAVY};margin-top:{round(G['txt']*.6)}px;white-space:nowrap">Save 10% at Oh My Mahjong with code <span style="color:{PINK}">MAHJMATCH</span></div></div>
+<div class="pf" style="font-size:{G['txt']}px;line-height:1.24;color:{NAVY};margin-top:{round(G['txt']*.6)}px;text-wrap:pretty">for TWO links: her album of <b style="color:{PINK};font-weight:600">{CNT["non_holiday"]}&nbsp;match&nbsp;cards</b> and <span style="white-space:nowrap">Find <i>Your</i> Mat&#8209;ch&trade;</span>.</div>
+<div style="font:700 {G['sv']}px Bit;color:{NAVY};margin-top:{round(G['txt']*.55)}px;white-space:nowrap">Save 10% at Oh My Mahjong with code <span style="color:{PINK}">MAHJMATCH</span></div></div>
 <div style="position:absolute;left:{(1080 - G['lk']) // 2}px;top:{G['ly']}px">{lockup(G['lk'])}</div></body></html>"""
 
 # ---- middle post: "Year of the Goat by Oh My Mahjong: current and retired Oh My Mahjong matches" (full mats, no album numbers, full frame) ----
 # Round 3 (10:40pm + 10:41pm): the plum ground "makes all the mats look awful": NO dark ground anywhere. Two light colourways for her to pick:
 # LILAC (soft lilac, ties to the lavender chest) and NEUTRAL (warm cream, brand "Warm cream"/"Paper cream"). The code line is OFF the image (caption has it).
 # 10:55pm: peach + green make the purples pop: lilac = lilac ground with PEACH accents; neutral = warm cream with PEACH + GREEN accents. No lilac-on-lilac, grey or plum.
-WAYS = {'lilac': dict(bg='#e8dff1', b1='#f9d9c8', b2='#fbe6da', sub='#4a3f74', cap=PINK, sh='rgba(70,40,110,.22)'),
-        'neutral': dict(bg='#f8f1e6', b1='#f9d9c8', b2='#dbe6cd', sub='#3c4f73', cap='#55733f', sh='rgba(90,60,30,.20)')}
+# ROUND 4 (11:34pm): her pick = NEUTRAL with NO green: off-white + peach only ("green fights the mats"). Lilac version retired. Our logo stays.
+WAYS = {'neutral': dict(bg='#f8f1e6', b1='#f9d9c8', b2='#fbe6da', sub='#3c4f73', cap=PINK, sh='rgba(90,60,30,.20)')}
 def middle(way):
     C = WAYS[way]; cell, gap = 160, 12; gw = 6 * cell + 5 * gap
     g = (f'<div style="position:absolute;left:{(1080-gw)//2}px;top:316px;display:grid;grid-template-columns:repeat(6,{cell}px);grid-auto-rows:{cell}px;gap:{gap}px">'

@@ -6,7 +6,7 @@ edge to edge and top to bottom; the plate in the middle carries Oh My Mahjong's 
 Out: assets/social/year-of-the-goat-launch/middle/omm-mats-story.mp4 (8s loop, 1080x1920, silent) + omm-mats-story.jpg (the still).
 ROUND 3 (Dec 10 10:41pm): "definitely not bad", layout and motion stay EXACTLY; only the dark plum ground goes. Two light colourways for her
 to pick, the same two as the middle post: LILAC (ties to the lavender chest) and NEUTRAL (warm cream). Out: omm-mats-story-<way>.mp4 + .jpg.
-Usage: python3 scripts/social/goat_r2/middle_story.py [--still] [lilac|neutral]"""
+Usage: python3 scripts/social/goat_r2/middle_story.py [--still] [peach|beige|lilac|white]"""
 import os, sys, json, subprocess
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))) + '/tileprofile')
 from common import css, url, R
@@ -14,7 +14,8 @@ from playwright.sync_api import sync_playwright
 B = R + 'assets/social/year-of-the-goat-launch/'; A = B + 'r2/'; D = json.load(open(A + 'data.json')); M = {d['n']: d for d in D['mats']}
 OMM = [M[n] for n in D['omm']]; TMP = os.environ.get('GOAT_TMP', '/home/claude/goat4/tmp/html/'); os.makedirs(TMP, exist_ok=True)
 u = lambda p: url(A + p); PINK, NAVY = '#c8325f', '#054689'
-WAYS = {'lilac': dict(bg='#e8dff1', b1='#f9d9c8', b2='#fbe6da', sub='#4a3f74', cap=PINK, sh='rgba(70,40,110,.24)'), 'neutral': dict(bg='#f8f1e6', b1='#f9d9c8', b2='#dbe6cd', sub='#3c4f73', cap='#55733f', sh='rgba(90,60,30,.22)')}   # 10:55pm: peach (+ green) accents behind the plate
+# ROUND 4 (11:34pm): no circles (they fight the words); SOLID grounds only, four options: peach, beige (the Sadie Jane OMM middle post's #f6e9e0), lilac, white
+WAYS = {'peach': dict(bg='#f9dccf', sub='#3c4f73', cap=PINK, sh='rgba(120,60,30,.22)'), 'beige': dict(bg='#f6e9e0', sub='#3c4f73', cap=PINK, sh='rgba(90,60,30,.22)'), 'lilac': dict(bg='#e8dff1', sub='#4a3f74', cap=PINK, sh='rgba(70,40,110,.24)'), 'white': dict(bg='#ffffff', sub='#3c4f73', cap=PINK, sh='rgba(40,30,60,.20)')}
 SZ, GAP = 300, 16; ROWS = [OMM[0:6], OMM[5:11], OMM[10:16], OMM[15:21]]   # every mat appears; rows overlap by one so each row is 6 wide
 YS = [14, 14 + SZ + GAP, 1920 - 14 - 2 * SZ - GAP, 1920 - 14 - SZ]          # two rows above the plate, two below: the frame is full top to bottom
 def row(ms, y, i, C):
@@ -23,7 +24,6 @@ def row(ms, y, i, C):
     return f'<div class="row" data-i="{i}" style="position:absolute;left:0;top:{y}px;display:flex;gap:{GAP}px;will-change:transform">{cells}</div>'
 tiles = ''.join(f'<img src="{u("t/" + k + ".png")}" style="height:128px;filter:drop-shadow(0 6px 8px rgba(60,40,70,.28))">' for k in ('dot-7', 'flower-1', 'bam-1', 'joker-1', 'dragon-green', 'back-1'))
 def page(C): return f"""<!doctype html><html><head><meta charset=utf8><style>{css(1080, 1920, '#887295')} html,body{{background:{C['bg']}}}</style></head><body>
-<div style="position:absolute;right:-260px;top:520px;width:760px;height:760px;border-radius:50%;background:{C['b1']}"></div><div style="position:absolute;left:-300px;top:820px;width:700px;height:700px;border-radius:50%;background:{C['b2']}"></div>
 {''.join(row(ms, y, i, C) for i, (ms, y) in enumerate(zip(ROWS, YS)))}
 <div style="position:absolute;left:0;right:0;top:{YS[1] + SZ + 26}px;height:{YS[2] - YS[1] - SZ - 52}px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center">
 <img src="{url('scripts/covers/holiday/omm_live.png')}" style="height:128px">

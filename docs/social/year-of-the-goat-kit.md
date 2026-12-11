@@ -37,6 +37,19 @@ Real Find Your Mat-ch, re-captured for round 3 (scripts/social/goat_r2/fym_captu
 - /links latest-album card: assets/links/v2/feature-year-of-the-goat.jpg (896x492) + album-year-of-the-goat.jpg; staged card HTML site/livepatch/links-goat-dec10/card.html (the words "now available" are left off), preview links-card-goat.png. On launch day: NEWSET in scripts/covers/holiday/links_build.py, pin + warm jsDelivr, paste. (The card band is still plum #75465e: flagged below.)
 - Homepage hero, Goat version: site/livepatch/home-hero-goat-dec10/hero-goat.html = the hero block as it is live on Dec 10 (rollback copy live-hero-dec10-rollback.html) with only its five asset URLs pointed at assets/albums/fym-band/year-of-the-goat/. Round 3: the phone LEADS with the Year of the Goat mat (poster + a 1.3s first hold), then swipes through Anastasia, Flor de Oro, Chantilly, Jade with contrasting racks; card-a = the app's Goat match card, card-b = the app's Anastasia + Cornflower Blue card (the Chantilly + blue card is gone). Previews home-hero-goat-desktop.png / -phone.png. Replace <COMMIT> with the pinned commit at paste time. Builder scripts/social/goat_r2/site_pieces.py.
 
+## Round 4: her point -> what changed (Dec 10 11:34pm; everything else in the carousel + story is APPROVED and was not touched)
+| Her point | What changed |
+|---|---|
+| Her soulmate: the mat is never named | Under the photo: "Find Your Mat-ch table view: Year of the Goat tiles on the Year of the Goat mat", then "Official pair", then the Comment MATCH line |
+| +32 more card: too much white space; 5 columns, another row; one count line, no 38 | 5 columns x 7 rows, mats 126px (were 116px), all 32 mats + a 3-wide Comment MATCH block, so "+32 more matches" is exactly what is shown; line "from 15 more brands, each on its own match card" |
+| Last card: match cards too small; 3 big ones; too much text; text lower | Three cards 312px wide (Anastasia, the Goat mat, Flor de Oro; were five at 200px); text cut to "Comment MATCH for TWO links: her album of 59 match cards and Find Your Mat-ch." + the code line; phone smaller; "try her on any mat" dropped |
+| Story version: all good, same fixes | Frames 9, 12, 13 rebuilt; the other ten are unchanged |
+| Middle post: neutral, NO green; keep our logo; no carousel | middle/omm-current-and-retired-neutral.jpg: off-white + peach only. The lilac version is deleted |
+| Middle story: remove the circles; solid options | Four solid grounds, same layout and motion: omm-mats-story-peach / -beige (#f6e9e0, the Sadie Jane middle post) / -lilac / -white (.mp4 + .jpg) |
+| Standing: neutrals (white, off-white/beige, peach) are the default so the mats pop | Noted here for the next kit; rule text is Main's to add |
+
+Round 4 record: review page **1796963937-6de5** (over 1796963017-03ae; her doc done = true), HQ hq/social v44. Sections 1-3 above describe round 3; where they differ, this table is current (card 12 layout, end card, middle post = one neutral image, story = four solid grounds).
+
 ## Round 3: her point -> what changed
 | Her point (Dec 10, 10:40pm to 10:59pm) | What changed |
 |---|---|

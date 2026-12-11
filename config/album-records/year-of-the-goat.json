@@ -1901,7 +1901,10 @@
   "round3_republish_note": "Creative review pass: reel v2, sharp tile photos, 13-slide carousel. Her round data untouched (db v577, done true, no social taps yet). docs/social/year-of-the-goat-review.md",
   "social_round3_version": "1796963017-03ae",
   "social_round3_republished": "2026-12-10T23:45:00-05:00",
-  "social_round3_note": "Social drafts round 3 (her Dec 10 10:40pm-10:59pm notes): carousel + story reordered, middle post + story in two colourways, reel v4, hero leads with the Goat mat, bio step removed. Her round data untouched (db v577, done true, updated 16:23Z; no social taps). HQ social v43. docs/social/year-of-the-goat-kit.md Republished again as 1796963017-03ae with the fixed album cover + the lilac /links card on the launch-day card."
+  "social_round3_note": "Social drafts round 3 (her Dec 10 10:40pm-10:59pm notes): carousel + story reordered, middle post + story in two colourways, reel v4, hero leads with the Goat mat, bio step removed. Her round data untouched (db v577, done true, updated 16:23Z; no social taps). HQ social v43. docs/social/year-of-the-goat-kit.md Republished again as 1796963017-03ae with the fixed album cover + the lilac /links card on the launch-day card.",
+  "social_round4_version": "1796963937-6de5",
+  "social_round4_republished": "2026-12-10T23:39:00-05:00",
+  "social_round4_note": "Her 11:34pm note: soulmate label, +32 more card (5 columns, 7 rows), last card (3 big cards), middle post neutral without green, story on four solid grounds. done true at publish. HQ social v44."
  },
  "rounds": [
   {
@@ -2095,12 +2098,12 @@
   "version": 122
  },
  "social_drafts": {
-  "lede": "Round 3, from your 10:40pm to 10:59pm voice notes (every point is in the Round 3 table in the kit doc): carousel, story, middle post in two colors, reel v4, and the launch-day pieces. For posting Fri Dec 11. Tap Looks good on each one, or type a change. Nothing posts until you OK it.",
+  "lede": "Round 4, from your 11:34pm voice note. Changed only what you flagged: Her soulmate, the +32 more card and the last card (carousel and story), the middle post (neutral, no green) and its story (no circles, four solid backgrounds to pick from). Everything else is as you approved it. For posting Fri Dec 11. Tap Looks good on each one, or type a change. Nothing posts until you OK it.",
   "items": [
    {
     "k": "carousel",
-    "title": "1. Dating-profile carousel (13 slides, round 3: cover first)",
-    "why": "Order fixed: the profile card is the cover (no dashes), then Why she matches everything (dash 1), All 52 shades of her, Her baggage, Her colors, Her faces, Her best features, Racks she's into, Her soulmate, But she likes to play the field, our favorite non-OMM matches, +32 more matches, She's been MAT-ched. Swipe to meet her is one line. No forced line breaks (the baggage line now reads a lavender and gold lacquered chest, as you said it; tell me if you want it back to your written line). Goat cameo centered. Arrows are back on Her colors. Jokers: crowned with flowers. Racks: the wall is gone and the three rack photos are bigger. Her soulmate: the words sit between the mat and the buttons, with Comment MATCH for a link to our free mockup tool, Find Your Mat-ch. Play the field is one line with a stronger subline. Last card: five match cards in a row so each one shows, the label and try her on any mat run parallel, and the logo is the standard one with its tagline, centered. Caption below = yours.",
+    "title": "1. Dating-profile carousel (13 slides, round 4: three cards changed)",
+    "why": "Cards 1 to 8, the Oh My Mahjong matches card and the non-OMM favorites card are exactly as you approved them. Changed: (9) Her soulmate now names the mat under the photo: Find Your Mat-ch table view: Year of the Goat tiles on the Year of the Goat mat, then Official pair, then the Comment MATCH line. (12) +32 more matches: 5 columns and one more row, so the mats are bigger and all 32 are on the card; one count line, from 15 more brands, each on its own match card (no 38, no holiday count). (13) Last card: three big match cards instead of five, less text, and the text sits lower. Caption below = yours.",
     "imgs": [
      "assets/social/year-of-the-goat-launch/intro-framed/01-profile.jpg",
      "assets/social/year-of-the-goat-launch/intro-framed/02-why-she-matches-everything.jpg",
@@ -2120,8 +2123,8 @@
    },
    {
     "k": "story",
-    "title": "2. Story version (13 frames, same edits)",
-    "why": "The layout you liked, with the same round 3 edits on every frame.",
+    "title": "2. Story version (13 frames, same three fixes)",
+    "why": "Same three fixes on frames 9, 12 and 13. The other ten frames are unchanged.",
     "imgs": [
      "assets/social/year-of-the-goat-launch/intro-story/frames/story-01-profile.jpg",
      "assets/social/year-of-the-goat-launch/intro-story/frames/story-02-why-she-matches-everything.jpg",
@@ -2141,33 +2144,44 @@
    },
    {
     "k": "middle",
-    "title": "3. Middle post, two colors to pick from: A Lilac (left) or B Neutral (right)",
-    "why": "The plum is gone. Same layout in two light colors: A = soft lilac (ties to the lavender chest), B = warm cream. The Save 10% code line is off the image and in the caption below (a plain caption Claude drafted for this post: change any word). Comment MATCH to see every match card stays. Type A or B in the note.",
+    "title": "3. Middle post: neutral, no green",
+    "why": "Your pick, with the green taken out: off-white and peach only. Our logo stays. One image, no carousel. The caption below carries the code line (a plain caption Claude drafted: change any word).",
     "imgs": [
-     "assets/social/year-of-the-goat-launch/middle/omm-current-and-retired-lilac.jpg",
      "assets/social/year-of-the-goat-launch/middle/omm-current-and-retired-neutral.jpg"
     ],
     "text_file": "assets/social/year-of-the-goat-launch/middle/caption.txt"
    },
    {
     "k": "middlestory",
-    "title": "4. Story for the middle post (moving, 8 seconds), same two colors: A Lilac or B Neutral",
-    "why": "Layout and motion exactly as before; only the dark color changed. Both play below, with their stills under them. Type A or B in the note.",
+    "title": "4. Story for the middle post: four solid backgrounds to pick from",
+    "why": "No circles. Same layout and motion. A = peach, B = beige (the Sadie Jane middle post color), C = lilac, D = white. All four play below, with their stills under them. Type A, B, C or D in the note.",
     "imgs": [
+     "assets/social/year-of-the-goat-launch/middle/omm-mats-story-peach.jpg",
+     "assets/social/year-of-the-goat-launch/middle/omm-mats-story-beige.jpg",
      "assets/social/year-of-the-goat-launch/middle/omm-mats-story-lilac.jpg",
-     "assets/social/year-of-the-goat-launch/middle/omm-mats-story-neutral.jpg"
+     "assets/social/year-of-the-goat-launch/middle/omm-mats-story-white.jpg"
     ],
     "tall": true,
     "videos": [
      {
-      "src": "assets/social/year-of-the-goat-launch/middle/omm-mats-story-lilac.mp4",
-      "poster": "assets/social/year-of-the-goat-launch/middle/omm-mats-story-lilac.jpg",
-      "label": "A · Lilac"
+      "src": "assets/social/year-of-the-goat-launch/middle/omm-mats-story-peach.mp4",
+      "poster": "assets/social/year-of-the-goat-launch/middle/omm-mats-story-peach.jpg",
+      "label": "A · Peach"
      },
      {
-      "src": "assets/social/year-of-the-goat-launch/middle/omm-mats-story-neutral.mp4",
-      "poster": "assets/social/year-of-the-goat-launch/middle/omm-mats-story-neutral.jpg",
-      "label": "B · Neutral"
+      "src": "assets/social/year-of-the-goat-launch/middle/omm-mats-story-beige.mp4",
+      "poster": "assets/social/year-of-the-goat-launch/middle/omm-mats-story-beige.jpg",
+      "label": "B · Beige"
+     },
+     {
+      "src": "assets/social/year-of-the-goat-launch/middle/omm-mats-story-lilac.mp4",
+      "poster": "assets/social/year-of-the-goat-launch/middle/omm-mats-story-lilac.jpg",
+      "label": "C · Lilac"
+     },
+     {
+      "src": "assets/social/year-of-the-goat-launch/middle/omm-mats-story-white.mp4",
+      "poster": "assets/social/year-of-the-goat-launch/middle/omm-mats-story-white.jpg",
+      "label": "D · White"
      }
     ]
    },
