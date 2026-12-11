@@ -176,3 +176,6 @@ MAIN -> REBUILD (Thu Dec 10 ~5:05pm ET): 1.25.19 paste DONE in Chrome, one sitti
 
 ## Dec 10 11:05pm ET, Main: Tiffany's own Google checks are logged (her rule)
 HQ aioCloud now carries her checks as batches with "source":"tiffany" plus a tiffany_batches list on the day doc (see docs/google/SIGNED-OUT-CHECKS.md, last section). HQ's Google tab / brain must show them as their own line ("Tiffany 2 of 2") next to the checker's count ("checker 3 of 9"), never merged in and never dropped. The checker task's step-7 alert must ignore source:"tiffany" batches.
+
+## Dec 10 11:15pm ET, Main: SPIKE WATCH needs a home (Tiffany 11:11pm)
+Mac+Miller's 7-order launch day went unflagged; nothing compares a brand's day to its own average. Spec: docs/money/SPIKE-WATCH.md (both directions, every brand, cause + ours/theirs). Wire it into the money read / close-out (one owner: the laptop sales check) and show spikes on HQ Money as "Mac+Miller 7 orders (avg 0.6): Golden Heirloom launch, theirs". Revenue watch L70 covered falls only; this replaces it with both directions.
