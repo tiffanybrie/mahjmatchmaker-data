@@ -1,4 +1,4 @@
-# Mahj Watch: what's new across brands (last 10 days, run Dec 10 23:29 UTC)
+# Mahj Watch: what's new across brands (last 10 days, run Dec 11 14:32 UTC)
 
 Instagram (partner first). Store-watcher lines: docs/status/partner-launches.md.
 
@@ -48,7 +48,6 @@ Instagram (partner first). Store-watcher lines: docs/status/partner-launches.md.
 - **Anders Ruff** [partner] · 2026-12-09 · Something Blue, wrapped up just for you! 🎁🩵 The perfect gift for the mahj-loving bride.  Gifting before the tiles arrive? We've got you covered! We'll provide a · https://www.instagram.com/reel/DgvENl8on2Y/
 - **Mah Jongg Maven** [partner] · 2026-12-10 · ❋ 12 Days of Christmas Day 10 ❋🎄🎁✨☃️🎄🧣  For the 10th Day of Christmas, Mah Jongg Maven Gave to Me... The Teal Blue Jelly Tile Set with Jewel Tone Ink! ✨  To Ent · https://www.instagram.com/p/Dga4N3JMErw/
 - **LoveShackFancy** [non-partner] · 2026-12-01 · dates: tomorrow · IT’S TIME TO PLAN YOUR BUY💗 Get your wishlists ready & set your alarms… Our new Resort Collection drops tomorrow at 8AM EST👀💗✨ · https://www.instagram.com/p/DganN47lp4O/
-- **LoveShackFancy** [non-partner] · 2026-12-01 · On set: new collection launching 12.02.26 👀✨ · https://www.instagram.com/p/DgYpwtLFrV7/
 
 ## Launch
 - **Rebecca Illustrated** [partner] · 2026-12-01 · Even Santa wanted in on the magic. 🎅🏻🎀 Thank you to everyone who came to celebrate our Watercolor Suite last night. We had an absolute blast! There’s something  · https://www.instagram.com/reel/DgaVMWlRf63/
@@ -142,6 +141,7 @@ Instagram (partner first). Store-watcher lines: docs/status/partner-launches.md.
 - **Tigre de Tartán** [partner] (image-only brand: never type its name) · 2026-12-08 · The scalamandre x tigre_de_tartan collection is live! Shop our exclusive colorways and designs, all available now at tigredetartan.com ⭐️ Leather and canvas acc · https://www.instagram.com/reel/DgtCfSJhCUN/
 - **YOLO Mahjong** [partner] · 2026-12-09 · A little winter magic. A touch of gold. ✨❄️  Our Winter Ski Mahjong Mat and Golden Mahjong Racks are officially IN STOCK and READY TO SHIP!  Bring the beauty of · https://www.instagram.com/reel/DgtcbLoT2Ne/
 - **YOLO Mahjong** [partner] · 2026-12-09 · A little winter magic. A touch of gold. ✨❄️  Our Winter Ski Mahjong Mat and Golden Mahjong Racks are officially IN STOCK and READY TO SHIP!  Bring the beauty of · https://www.instagram.com/reel/DgtcbLoT2Ne/
+- **Mahj Squad** [partner] · 2026-12-11 · Racks available now: Black Tie racks and vegan leather rack carrier (presale). · https://www.instagram.com/p/Dgz7MSvm073/
 - **Mahj Tile Haus** [non-partner] · 2026-12-02 · You asked, they’re here! ✨  A little holiday magic meets coastal charm with our Coral & Coast Holiday Supplement tiles, featuring the beloved Aqua Pearl tile ba · https://www.instagram.com/reel/DgbSrywRSBw/
 - **Mahj Tile Haus** [non-partner] · 2026-12-02 · All wrapped up in a little Mahj magic! 🩵✨  Discover our Coral & Coast Holiday Supplement, designed to complement your beloved year-round set.  Both available no · https://www.instagram.com/p/Dgdggj3G9pX/
 - **Mahj Tile Haus** [non-partner] · 2026-12-02 · You asked, they’re here! ✨  A little holiday magic meets coastal charm with our Coral & Coast Holiday Supplement tiles, featuring the beloved Aqua Pearl tile ba · https://www.instagram.com/reel/DgbSrywRSBw/
@@ -196,15 +196,6 @@ Instagram (partner first). Store-watcher lines: docs/status/partner-launches.md.
 - **Mahj Tile Haus** [non-partner] · 2026-12-06 · A little holiday magic for your mahjong wish list!  The sets you’ve been dreaming of, waiting for, and checking twice for are making their much-anticipated retu · https://www.instagram.com/reel/Dgn1AWWxAPs/
 
 ## Preorder
-- **Fait à Main** [partner] · 2026-12-01 · ONE MAT • TWO TABLES  Reversible mahjong mat: Fleurs de Fête Double Face, now on preorder. Send this to your mahjong group! New to mahjong? Start with two ✨ it’ · https://www.instagram.com/p/DgZS_I6mxB-/
-- **Fait à Main** [partner] · 2026-12-01 · ONE MAT • TWO TABLES  Reversible mahjong mat: Fleurs de Fête Double Face, now on preorder. Send this to your mahjong group! New to mahjong? Start with two ✨ it’ · https://www.instagram.com/p/DgZS_I6mxB-/
-- **Fait à Main** [partner] · 2026-12-01 · ONE MAT • TWO TABLES  Reversible mahjong mat: Fleurs de Fête Double Face, now on preorder. Send this to your mahjong group! New to mahjong? Start with two ✨ it’ · https://www.instagram.com/p/DgZS_I6mxB-/
-- **Fait à Main** [partner] · 2026-12-01 · ONE MAT • TWO TABLES  Reversible mahjong mat: Fleurs de Fête Double Face, now on preorder. Send this to your mahjong group! New to mahjong? Start with two ✨ it’ · https://www.instagram.com/p/DgZS_I6mxB-/
-- **Fait à Main** [partner] · 2026-12-01 · ONE MAT • TWO TABLES  Reversible mahjong mat: Fleurs de Fête Double Face, now on preorder. Send this to your mahjong group! New to mahjong? Start with two ✨ it’ · https://www.instagram.com/p/DgZS_I6mxB-/
-- **Fait à Main** [partner] · 2026-12-01 · ONE MAT • TWO TABLES  Reversible mahjong mat: Fleurs de Fête Double Face, now on preorder. Send this to your mahjong group! New to mahjong? Start with two ✨ it’ · https://www.instagram.com/p/DgZS_I6mxB-/
-- **Fait à Main** [partner] · 2026-12-01 · ONE MAT • TWO TABLES  Reversible mahjong mat: Fleurs de Fête Double Face, now on preorder. Send this to your mahjong group! New to mahjong? Start with two ✨ it’ · https://www.instagram.com/p/DgZS_I6mxB-/
-- **Fait à Main** [partner] · 2026-12-01 · ONE MAT • TWO TABLES  Reversible mahjong mat: Fleurs de Fête Double Face, now on preorder. Send this to your mahjong group! New to mahjong? Start with two ✨ it’ · https://www.instagram.com/p/DgZS_I6mxB-/
-- **Fait à Main** [partner] · 2026-12-01 · ONE MAT - TWO TABLES Reversible mahjong mat: Fleurs de Fete Double Face, now on preorder. Send this to your mahjong group! New to mahjong? Start with two it's t · https://www.instagram.com/p/DgZS_I6mxB-/
 - **Anders Ruff** [partner] · 2026-12-02 · Something borrowed, SOMETHING BLUE!! 💍🩵  Our newest Mahjong collection in collaboration with the original bachelorette, Trista Sutter is a timeless celebration  · https://www.instagram.com/reel/Dgc8l-8R0gi/
 - **Anders Ruff** [partner] · 2026-12-02 · Something Blue (Trista Sutter) pre-order, comment BLUE. · https://www.instagram.com/reel/Dgc8l-8R0gi/
 - **Anders Ruff** [partner] · 2026-12-02 · Something Blue pre-order, comment BLUE · https://www.instagram.com/reel/Dgc8l-8R0gi/
@@ -346,6 +337,7 @@ Instagram (partner first). Store-watcher lines: docs/status/partner-launches.md.
 - **Rebecca Illustrated** [partner] · 2026-12-10 · Good taste deserves a little extra. ✨ For two days only, enjoy up to $75 extra on us when you purchase a Rebecca Illustrated gift card. A gift for them (or your · https://www.instagram.com/reel/DgxdqQ8B7LI/
 - **Sweet Jojo Mahjong** [partner] · 2026-12-10 · dates: 12/13 · 🌊💙 Bring a little seaside charm to your mahjong table! 🐚☀️  Meet our THREE NEW Blue Seaside Collection Mahjong Mats, designed to perfectly coordinate with our B · https://www.instagram.com/p/DgxkagtoBjo/
 - **Charleston Mahjong Club** [partner] · 2026-12-10 · dates: Dec 10 · Day 7 12 Days of Mahj-mas: 15% off tote bags Dec 10 · https://www.instagram.com/p/DgxFvVexAwl/
+- **Charleston Mahjong Club** [partner] · 2026-12-11 · dates: today · Day 8: 15% off all mahjong mats, today only. · https://www.instagram.com/p/DgzlvWgxyeP/
 - **Piper Chase Studios** [non-partner] · 2026-12-01 · Santa called and he’s not messing around! 🎅📞 Your bestie (and everyone else’s) is dreaming of a gorgeous new Mahjong mat. Make their Christmas dreams come true  · https://www.instagram.com/p/DgawvjnIzy8/
 - **Piper Chase Studios** [non-partner] · 2026-12-01 · Santa called and he’s not messing around! 🎅📞 Your bestie (and everyone else’s) is dreaming of a gorgeous new Mahjong mat. Make their Christmas dreams come true  · https://www.instagram.com/p/DgawvjnIzy8/
 - **Piper Chase Studios** [non-partner] · 2026-12-01 · Santa called and he’s not messing around! 🎅📞 Your bestie (and everyone else’s) is dreaming of a gorgeous new Mahjong mat. Make their Christmas dreams come true  · https://www.instagram.com/p/DgawvjnIzy8/
@@ -417,4 +409,4 @@ Instagram (partner first). Store-watcher lines: docs/status/partner-launches.md.
 - **LoveShackFancy** [non-partner] · 2026-12-08 · The only gift we want to see under the tree this year🎄🤭💖 Our limited- edition Stanley 1913 x LoveShackFancy holiday drop is yours exclusively at LoveShackFancy. · https://www.instagram.com/p/Dgsfos0lrAb/
 - **LoveShackFancy** [non-partner] · 2026-12-08 · The season of cheers is here! Our limited-edition Stanley 1913 x LoveShackFancy holiday drop  is yours exclusively at LoveShackFancy. Gift one to someone you lo · https://www.instagram.com/reel/DgsRnhnC18x/
 
-Store watcher items in window: 137
+Store watcher items in window: 434

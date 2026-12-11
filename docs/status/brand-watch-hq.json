@@ -5,6 +5,23 @@
   {
    "partner": true,
    "urgency": "LATER",
+   "found": "2026-12-11T09:40",
+   "date": null,
+   "day": null,
+   "time": "No date yet",
+   "brand": "Virora Mahjong",
+   "tag": "mat",
+   "new": true,
+   "what": "Three new mats are listed on their site and not yet available to order: Aperisse, Nacrine and Citrelia ($45 each). No date yet.",
+   "buy": "https://www.viroramahjong.com/products/aperisse",
+   "url": "https://www.viroramahjong.com/products/aperisse",
+   "img": "https://cdn.shopify.com/s/files/1/0734/6605/2791/files/1_448a5c45-0a50-4cb6-b094-d64ac5296135.jpg?v=1796960044",
+   "source": "store",
+   "source_kind": "store"
+  },
+  {
+   "partner": true,
+   "urgency": "LATER",
    "found": "2026-12-10T13:30",
    "date": "",
    "day": "",
@@ -49,24 +66,6 @@
    "url": "https://mahjmood.com/products/the-eloise-collection-mat-collab-with-four-winds-social-pre-order-estimated-delivery",
    "img": "https://cdn.shopify.com/s/files/1/0944/7712/3887/files/E330D0F1-8C5D-4801-AD54-CF4E03AB1690.jpg?v=1784563405",
    "source": "store",
-   "partner": true,
-   "found": "2026-12-10T09:40",
-   "source_kind": "store"
-  },
-  {
-   "urgency": "NOW",
-   "date": "",
-   "day": "",
-   "time": "This week (no day given)",
-   "brand": "Mac + Miller Mahjong",
-   "tag": "rack",
-   "new": true,
-   "what": "New Crystal Clear and Agave racks with velvet rack bags ($150 each) are listed as coming soon. Their reel says the clear racks arrive this week.",
-   "buy": "https://www.macandmillermahjong.com/products/crystal-clear-scalloped-mahjong-racks-velvet-bag-coming-soon",
-   "url": "https://www.macandmillermahjong.com/products/crystal-clear-scalloped-mahjong-racks-velvet-bag-coming-soon",
-   "img": "https://cdn.shopify.com/s/files/1/0957/7991/4038/files/IMG_9557.jpg?v=1794937275",
-   "source": "store + IG reel Wed 12/9 7:35pm ET",
-   "source_link": "https://www.instagram.com/reel/Dgv4QaoT0jY/",
    "partner": true,
    "found": "2026-12-10T09:40",
    "source_kind": "store"
@@ -157,23 +156,6 @@
    "source": "IG story",
    "source_kind": "social",
    "source_link": "https://www.instagram.com/stories/tigre_de_tartan/"
-  },
-  {
-   "partner": true,
-   "urgency": "SOON",
-   "found": "2026-12-04T18:30",
-   "date": null,
-   "day": null,
-   "time": "Pre-orders open next week, day not announced",
-   "brand": "Bam! Let's Mahjong",
-   "new": true,
-   "tag": "tiles",
-   "what": "Butterfly Garden tile collection and a watercolor mat previewed. Pre-orders open next week, delivery expected end of January.",
-   "buy": "https://www.bamletsmahjong.com",
-   "url": "https://www.instagram.com/p/Dgh8z9lEc7t/",
-   "source": "IG post Fri 12/4",
-   "source_link": "https://www.instagram.com/p/Dgh8z9lEc7t/",
-   "source_kind": "social"
   },
   {
    "partner": true,
@@ -410,6 +392,113 @@
   {
    "partner": true,
    "urgency": "NOW",
+   "found": "2026-12-11T09:40",
+   "date": "2026-12-11",
+   "day": "Fri 12/11",
+   "time": "Live now",
+   "brand": "Bam! Let's Mahjong",
+   "tag": "tiles",
+   "new": true,
+   "what": "Social Butterfly tile collection, Bright Colorway ($425) is on their site and available to order. Three colors: Brilliant Blue, Pink Tulip, Garden Green.",
+   "buy": "https://www.bamletsmahjong.com/products/social-butterfly-mahjong-tile-collection-bright-colorway",
+   "url": "https://www.bamletsmahjong.com/products/social-butterfly-mahjong-tile-collection-bright-colorway",
+   "img": "https://cdn.shopify.com/s/files/1/0689/4377/3854/files/ButterflyTileCollectionFullPhoto.jpg?v=1796915011",
+   "source": "store",
+   "source_kind": "store",
+   "history": [
+    {
+     "found": "2026-12-04T18:30",
+     "what": "Previewed as Butterfly Garden tiles on Instagram, pre-orders to open the following week."
+    }
+   ]
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-11T09:40",
+   "date": "2026-12-11",
+   "day": "Fri 12/11",
+   "time": "Live now",
+   "brand": "Mahj Squad",
+   "tag": "rack",
+   "new": true,
+   "what": "The Black Tie racks (set of four, 20 inch, $195) and a vegan leather rack carrier ($75, presale) are on their site and available.",
+   "buy": "https://mahjsquadshop.com/products/black-gold-mahjong-racks-set-of-4",
+   "url": "https://mahjsquadshop.com/products/black-gold-mahjong-racks-set-of-4",
+   "img": "https://cdn.shopify.com/s/files/1/0659/3200/1489/files/the-black-tie-mahjong-racks-set-of-four-20-inch-287.webp?v=1796962445",
+   "source": "store + IG Fri 12/11 10:17am ET",
+   "source_link": "https://www.instagram.com/p/Dgz7MSvm073/",
+   "source_kind": "store"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-11T09:40",
+   "date": "2026-12-10",
+   "day": "Thu 12/10",
+   "time": "In stock now",
+   "brand": "Mac + Miller Mahjong",
+   "tag": "rack",
+   "restock": true,
+   "what": "The Crystal Clear and Agave racks with velvet rack bags ($150 each) arrived early and are available to order.",
+   "buy": "https://www.macandmillermahjong.com/products/crystal-clear-scalloped-mahjong-racks-velvet-bag-coming-soon",
+   "url": "https://www.macandmillermahjong.com/products/crystal-clear-scalloped-mahjong-racks-velvet-bag-coming-soon",
+   "img": "https://cdn.shopify.com/s/files/1/0957/7991/4038/files/IMG_9557.jpg?v=1794937275",
+   "source": "store + IG Thu 12/10 7:35pm ET",
+   "source_link": "https://www.instagram.com/p/DgydBy9z4MJ/",
+   "source_kind": "store"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-11T09:40",
+   "date": "2026-12-11",
+   "day": "Fri 12/11",
+   "time": "Back in stock",
+   "brand": "Peace Love Mahjong",
+   "tag": "mat",
+   "restock": true,
+   "what": "Vegan Leather Mahjong Mats with Mat Tube ($100) are back in stock.",
+   "buy": "https://www.peacelovemahjong.com/products/leather-mat-with-mat-tube",
+   "url": "https://www.peacelovemahjong.com/products/leather-mat-with-mat-tube",
+   "img": "https://cdn.shopify.com/s/files/1/0812/7230/8004/files/IMG_1175.jpg?v=1792442532",
+   "source": "store",
+   "source_kind": "store"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-11T09:24",
+   "date": "2026-12-10",
+   "day": "Thu 12/10",
+   "time": "LIVE now",
+   "brand": "Mahjong by SI",
+   "what": "New mats on their site: Red Rock Rally, Red Dirt Rivalry, Tangerine in the Foothills, Gold on the Bend, Palms at the Fifty, Burnt Orange Sundown, Heartland Gold Rush, and 4 more.",
+   "tag": "mat",
+   "new": true,
+   "buy": "https://www.mahjongbysi.com/products/red-rock-rally-mahjong-mat",
+   "url": "https://www.mahjongbysi.com/products/red-rock-rally-mahjong-mat",
+   "img": "https://cdn.shopify.com/s/files/1/0688/5182/6771/files/download_0b410b7d-4eb7-4a45-acbd-4fe293733486.png?v=1796837645",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "brand_watch_autoadd (store read, no judgement step)",
+   "handles": [
+    "red-rock-rally-mahjong-mat",
+    "red-dirt-rivalry-mahjong-mat",
+    "tangerine-in-the-foothills-mahjong-mat",
+    "gold-on-the-bend-mahjong-mat",
+    "palms-at-the-fifty-mahjong-mat",
+    "burnt-orange-sundown-mahjong-mat",
+    "heartland-gold-rush-mahjong-mat",
+    "crimson-on-kirkwood-mahjong-mat",
+    "red-clay-saturday-mahjong-mat",
+    "wasatch-in-watercolor-mahjong-mat",
+    "high-desert-huddle-mahjong-mat"
+   ]
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
    "found": "2026-12-10T18:30",
    "date": "2026-12-10",
    "day": "Thu 12/10",
@@ -506,24 +595,7 @@
    "source": "store",
    "source_kind": "store",
    "new": true,
-   "img": "https://cdn.shopify.com/s/files/1/0703/0685/7037/files/RATTAN_MahjRack20-ACSC_MAIN_LARGE_d7506dea-bedb-4952-934b-70e01eadac82.jpg?v=1796931888"
-  },
-  {
-   "partner": true,
-   "urgency": "NOW",
-   "found": "2026-12-10T18:30",
-   "date": "2026-12-10",
-   "day": "Thu 12/10",
-   "time": "Live now",
-   "brand": "The Mahjong House",
-   "what": "New on their site: Deco Circle Double-Sided Mahjong Mat.",
-   "tag": "mat",
-   "buy": "https://themahjonghouse.com/products/deco-circle-double-sided-mahjong-mat",
-   "url": "https://themahjonghouse.com/products/deco-circle-double-sided-mahjong-mat",
-   "source": "store",
-   "source_kind": "store",
-   "img": "https://cdn.shopify.com/s/files/1/0711/9247/7915/files/DecoCircleDouble-SidedMahjongMat.jpg?v=1771220821",
-   "new": true
+   "img": "https://cdn.shopify.com/s/files/1/0703/0685/7037/files/CLEAR_MahjRack20-ACSC_MAIN_LARGE_c11bd526-fa59-41c2-8deb-2221a5d45513.jpg?v=1796931882"
   },
   {
    "partner": true,
@@ -684,7 +756,7 @@
    "what": "New on their site: Flutter & Bloom Watercolor Mat, Bright Colorway ($95).",
    "buy": "https://www.bamletsmahjong.com/products/flutter-bloom-watercolor-mahjong-mat-bright-colorway",
    "url": "https://www.bamletsmahjong.com/products/flutter-bloom-watercolor-mahjong-mat-bright-colorway",
-   "img": "https://cdn.shopify.com/s/files/1/0689/4377/3854/files/Flutter_and_Bloom_Watercolor_Mat.png?v=1796913367",
+   "img": "https://cdn.shopify.com/s/files/1/0689/4377/3854/files/flutter-bloom-watercolor-mahjong-mat-bright-colorway-shop-all-bam-lets-mahjong-8877865.png?v=1796970191",
    "source": "store",
    "partner": true,
    "found": "2026-12-10T09:40",
@@ -1505,29 +1577,6 @@
   {
    "partner": true,
    "urgency": "NOW",
-   "found": "2026-12-04T13:30",
-   "day": "Thu 12/3",
-   "date": "2026-12-03",
-   "time": "Out now",
-   "brand": "Miss Mahjong",
-   "what": "NEW Joy To Your World holiday mat (Hallmark x Miss Mahjong, a snowy village print) is on their site.",
-   "tag": "mat",
-   "new": true,
-   "buy": "https://missmahjong.com/products/joy-to-your-world-mahjong-playing-mat",
-   "url": "https://missmahjong.com/products/joy-to-your-world-mahjong-playing-mat",
-   "source": "store",
-   "source_kind": "store",
-   "history": [
-    {
-     "found": "2026-11-22T20:45",
-     "what": "Hallmark x Miss Mahjong holiday mat Joy To Your World is arriving any day. No exact date yet."
-    }
-   ],
-   "img": "https://cdn.shopify.com/s/files/1/0653/2294/2602/files/Joy-To-Your-World-Christmas-Neoprene-Mahjong-Playing-Mat-Hallmark.png?v=1796323909"
-  },
-  {
-   "partner": true,
-   "urgency": "NOW",
    "found": "2026-12-04T13:24",
    "date": "2026-12-04",
    "day": "Fri 12/4",
@@ -1589,176 +1638,6 @@
    "url": "https://www.averillmahjong.com/products/monets-garden-mahjong-mat",
    "source": "store",
    "source_kind": "store"
-  },
-  {
-   "partner": true,
-   "urgency": "NOW",
-   "found": "2026-12-04T09:40",
-   "date": "2026-12-03",
-   "day": "Thu 12/3",
-   "time": "small restock (IG Thu 12/3 7pm ET)",
-   "brand": "Mahj Pit",
-   "restock": true,
-   "tag": "tiles",
-   "what": "Small restock of the Merry, Merry tiles.",
-   "buy": "https://mahjpit.co",
-   "url": "https://mahjpit.co",
-   "source": "IG post Thu 12/3",
-   "source_link": "https://www.instagram.com/p/DggYdEehUVP/",
-   "source_kind": "social"
-  },
-  {
-   "partner": true,
-   "urgency": "NOW",
-   "found": "2026-12-03T18:24",
-   "date": "2026-12-03",
-   "day": "Thu 12/3",
-   "time": "LIVE now",
-   "brand": "Let's Be Besties",
-   "what": "New on their site: Nordic Feathered Paper Mat.",
-   "tag": "mat",
-   "new": true,
-   "buy": "https://letsbebesties.com/products/nordic-feathered-paper-mahjong-mat",
-   "url": "https://letsbebesties.com/products/nordic-feathered-paper-mahjong-mat",
-   "img": "https://cdn.shopify.com/s/files/1/0717/6178/9088/files/Nordic_Feathered_Paper_small_file.png?v=1796338928",
-   "source": "store",
-   "source_kind": "store",
-   "added_by": "brand_watch_autoadd (store read, no judgement step)",
-   "handles": [
-    "nordic-feathered-paper-mahjong-mat"
-   ]
-  },
-  {
-   "partner": true,
-   "urgency": "NOW",
-   "found": "2026-12-03T18:24",
-   "date": "2026-12-03",
-   "day": "Thu 12/3",
-   "time": "LIVE now",
-   "brand": "Miss Mahjong",
-   "what": "New on their site: Bow Tied Playing Mat.",
-   "tag": "mat",
-   "new": true,
-   "buy": "https://missmahjong.com/products/bow-tied-mahjong-playing-mat",
-   "url": "https://missmahjong.com/products/bow-tied-mahjong-playing-mat",
-   "img": "https://cdn.shopify.com/s/files/1/0653/2294/2602/files/Bow-Tied-Mahjong-Playing-Mat-Red-Ribbon-Plaid-tweed-herringbone-neutral-upscale.png?v=1796329937",
-   "source": "store",
-   "source_kind": "store",
-   "added_by": "brand_watch_autoadd (store read, no judgement step)",
-   "handles": [
-    "bow-tied-mahjong-playing-mat"
-   ]
-  },
-  {
-   "partner": true,
-   "urgency": "LATER",
-   "found": "2026-12-03T18:30",
-   "date": "2026-12-03",
-   "day": "Thu 12/3",
-   "time": "LIVE now",
-   "brand": "Oh My Mahjong",
-   "what": "Clear Acrylic Rack & Pusher Set is back in stock.",
-   "tag": "rack",
-   "new": false,
-   "buy": "https://www.ohmymahjong.com/products/clear-acrylic-rack-and-pusher-set",
-   "url": "https://www.ohmymahjong.com/products/clear-acrylic-rack-and-pusher-set",
-   "img": "https://cdn.shopify.com/s/files/1/0680/9639/3500/files/clear-acrylic-rack-pushers-set-3771179.jpg?v=1785220390",
-   "source": "store",
-   "source_kind": "store",
-   "handles": [
-    "clear-acrylic-rack-and-pusher-set"
-   ],
-   "restock": true
-  },
-  {
-   "partner": true,
-   "urgency": "NOW",
-   "found": "2026-12-03T13:50",
-   "date": "2026-12-03",
-   "day": "Thu 12/3",
-   "time": "LIVE now",
-   "brand": "Miss Mahjong",
-   "what": "NEW Winter Berry holiday mat (Hallmark x Miss Mahjong) is on their site.",
-   "tag": "mat",
-   "buy": "https://missmahjong.com/products/winter-berry-mahjong-playing-mat",
-   "url": "https://missmahjong.com/products/winter-berry-mahjong-playing-mat",
-   "source": "store",
-   "source_kind": "store",
-   "new": true
-  },
-  {
-   "partner": true,
-   "urgency": "NOW",
-   "found": "2026-12-03T13:50",
-   "date": "2026-12-03",
-   "day": "Thu 12/3",
-   "time": "LIVE now",
-   "brand": "Hip Hip Mahjong",
-   "what": "Too Savvy for School tiles ($375) and mat are now available on their site.",
-   "tag": "tiles",
-   "buy": "https://www.hiphipmahjong.com/products/too-savvy-for-school-mahjong-tiles",
-   "url": "https://www.hiphipmahjong.com/products/too-savvy-for-school-mahjong-tiles",
-   "source": "store",
-   "source_kind": "store",
-   "new": true
-  },
-  {
-   "partner": true,
-   "urgency": "NOW",
-   "found": "2026-12-03T13:50",
-   "date": "2026-12-03",
-   "day": "Thu 12/3",
-   "time": "LIVE now",
-   "brand": "Virora Mahjong",
-   "what": "Iriselle tiles in Mint Green (4-layer) are back in stock.",
-   "tag": "tiles",
-   "buy": "https://www.viroramahjong.com/products/iriselle",
-   "url": "https://www.viroramahjong.com/products/iriselle",
-   "source": "store",
-   "source_kind": "store",
-   "restock": true
-  },
-  {
-   "partner": true,
-   "urgency": "NOW",
-   "found": "2026-12-03T13:24",
-   "date": "2026-12-03",
-   "day": "Thu 12/3",
-   "time": "LIVE now",
-   "brand": "Mahjong by SI",
-   "what": "New on their site: Mardi Gras Belle.",
-   "tag": "mat",
-   "new": true,
-   "buy": "https://www.mahjongbysi.com/products/mardi-gras-belle-mahjong-mat",
-   "url": "https://www.mahjongbysi.com/products/mardi-gras-belle-mahjong-mat",
-   "img": "https://cdn.shopify.com/s/files/1/0688/5182/6771/files/download_687db738-441e-43a6-bba0-7b9c9e351a12.png?v=1790975642",
-   "source": "store",
-   "source_kind": "store",
-   "added_by": "brand_watch_autoadd (store read, no judgement step)",
-   "handles": [
-    "mardi-gras-belle-mahjong-mat"
-   ]
-  },
-  {
-   "partner": true,
-   "urgency": "NOW",
-   "found": "2026-12-03T09:24",
-   "date": "2026-12-03",
-   "day": "Thu 12/3",
-   "time": "LIVE now",
-   "brand": "Let's Be Besties",
-   "what": "New on their site: The Fuchsia Affair Mat.",
-   "tag": "mat",
-   "new": true,
-   "buy": "https://letsbebesties.com/products/the-fuchsia-affair-mahjong-mat",
-   "url": "https://letsbebesties.com/products/the-fuchsia-affair-mahjong-mat",
-   "img": "https://cdn.shopify.com/s/files/1/0717/6178/9088/files/Save_the_Tatas_33_small_file.png?v=1791145723",
-   "source": "store",
-   "source_kind": "store",
-   "added_by": "brand_watch_autoadd (store read, no judgement step)",
-   "handles": [
-    "the-fuchsia-affair-mahjong-mat"
-   ]
   },
   {
    "partner": true,
@@ -2046,6 +1925,23 @@
    "source_kind": "email",
    "buy": "https://letsbebesties.com",
    "nocode": true
+  },
+  {
+   "brand": "Mahjong by SI",
+   "partner": true,
+   "hidden": false,
+   "tag": "sale",
+   "what": "A Little Extra Mahj flash sale: 25% off all in-stock mats for 48 hours, applied automatically at checkout. Mats only, can't be combined with other offers.",
+   "day": "Fri 12/11",
+   "time": "Fri 12/11 7am ET to Sun 12/13 7am ET",
+   "ends": "2026-12-13",
+   "date": "2026-12-11",
+   "found": "2026-12-09T13:50",
+   "source": "brand email Fri 12/11",
+   "source_link": "https://www.instagram.com/p/DgvJegIFsha/",
+   "source_kind": "email",
+   "buy": "https://www.mahjongbysi.com",
+   "nocode": true
   }
  ],
  "nonpartners": [
@@ -2166,7 +2062,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-10T18:30",
+ "updated": "2026-12-11T09:45",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
@@ -2204,11 +2100,11 @@
   },
   {
    "date": "2026-12-10",
-   "brand": "Mac + Miller Mahjong",
+   "brand": "Tigre de Tartán",
    "partner": true,
    "kind": "launch",
-   "what": "Agave Mahjong Racks + Velvet Rack Bag (Coming Soon)",
-   "url": "https://www.macandmillermahjong.com/products/agave-mahjong-racks-rack-bag",
+   "what": "Mahj Pit Merry Merry Holiday Travel Tiles",
+   "url": "https://tigredetartan.com/products/mahj-pit-merry-merry-holiday-travel-tiles",
    "src": "store"
   },
   {
@@ -2402,11 +2298,11 @@
   },
   {
    "date": "2026-12-04",
-   "brand": "Britt Mills",
+   "brand": "Bam! Let's Mahjong",
    "partner": true,
-   "kind": "launch",
-   "what": "She is a classic. When I say tradition, reimagined. This is what I mean. Willow leatherette is in stock and ready to ship! #mahjong woodlandsmahjongsociety them",
-   "url": "https://www.instagram.com/reel/Dgh73HViIln/",
+   "kind": "preorder",
+   "what": "A little sneak peek of something beautiful coming your way! 🦋🌷\n\nIntroducing our newest collection, our Butterfly Garden! Filled with whimsical butterflies, deli",
+   "url": "https://www.instagram.com/p/Dgh8z9lEc7t/",
    "src": "instagram"
   },
   {
@@ -2581,9 +2477,9 @@
   "Bougie Mahjong",
   "Piper Chase Studios"
  ],
- "updatedAt": "2026-12-10T23:27:29+00:00",
+ "updatedAt": "2026-12-11T14:30:37+00:00",
  "sources": {
-  "store_run": "2026-12-10T23:24:17+00:00",
-  "ig_run": "2026-12-10T18:30:12.173338+00:00"
+  "store_run": "2026-12-11T14:24:19+00:00",
+  "ig_run": "2026-12-10T23:29:34.811010+00:00"
  }
 }
