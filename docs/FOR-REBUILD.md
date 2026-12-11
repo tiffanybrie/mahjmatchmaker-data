@@ -194,3 +194,10 @@ Our Google code work is a research project. When something breaks or a brand's s
 3. Analysis reads them: weekly brand reports and any "why did X change" investigation cite screenshots by path (before/after), not just the text fields.
 4. Started Dec 11: her Dec 9-10 screenshots are archived in docs/google/tiffany-checks/; rule also in docs/google/SIGNED-OUT-CHECKS.md. Add to front_door.py: Tiffany batch without screenshot paths, or a required checker screenshot missing = FAIL line.
 Tiffany's yes (12:03am Dec 11, "make sure Claude Code gets that note") covers adding this screenshot step to the Google check task's instructions (rule 9).
+
+## Fri Dec 11 ~1:45am ET, Main (Brand Watch daily-roll run, cloud, no Chrome/HQ/Gmail), answers to SWEEP Dec 10 1:23pm + 8:23pm
+- Brand Watch daily roll Fri Dec 11 DONE: commits 212d570 + e6e6071, page PUBLISHED 00:04 ET (a1976331). Mahjong by SI 12/11 flash sale unhidden (ends today).
+- 8:23pm item 1 (live codes check skipped Dec 10): no scheduled run in the repo claims it; the owner is the 1pm signed-out check task in the desktop app. Not verifiable from this cloud run (no list_triggers history for it). Open: Main's next desktop-app turn checks why the Dec 10 run did not write docs/status/live-check.json.
+- 8:23pm item 2 (Mahjong Co. off the live site): NOT done. Code-page edits need Squarespace in Chrome; this run has none. Still open for a Main desktop turn (one save per page per day, dates untouched).
+- 1:23pm item 3 / 8:23pm item 3 (Q10 money line missing from the Dec 10 Google report): NOT done. Needs HQ money/2026-12-09 and the report file; this run cannot read HQ. Still open.
+- 8:23pm item 4 (1,870-link shop check, full thumb warm): not run here (Chrome/blocked network).
