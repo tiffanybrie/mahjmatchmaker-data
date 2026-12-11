@@ -14,7 +14,7 @@ docs/social/year-of-the-goat-feedback-dec10.md "ROUND 4 REEL FEEDBACK"). Opening
   COLOUR (11:45pm)        text panels use the chest photo's own colours, sampled: lilac #d5c0d3 (52 shades, heirloom panels) and coral #de9d96
                           (behind the drawers, accent lines), with aubergine #4b2a45 text; never behind mats or match cards (those are white).
   REEL COVER              cover.jpg = the STANDARD reel cover (assets/covers/albums/reel-tall/year-of-the-goat.jpg, album_cover_omm.py TALL=1):
-                          no "Meet the", no "Mahjong Tiles", logo at the Beaumont cover's size. The reel's opening frame itself is unchanged.
+                          no "Meet the", no "Mahjong Tiles", logo 112px like Sadie Jane and Juniper. The reel's opening frame itself is unchanged.
 Silent: she adds Glamorous (Fergie ft. Ludacris).
 Usage: python3 scripts/social/goat_r2/reel_v5.py [--stills t1,t2,..]
   -> assets/social/year-of-the-goat-launch/reel/v5/  (year-of-the-goat-reel.mp4, cover.jpg, timeline.json)"""

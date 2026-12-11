@@ -59,7 +59,7 @@ Colours sampled from Oh My Mahjong's open-chest photo (03-Tile_Yoga_Top.jpg; pix
 | Match cards: fill the screen | Her top nine Oh My Mahjong match cards, 3 x 3 from the top of the frame, each whole; the moving wall B is gone |
 | Album CTA | A photo album page: cover card on top, six match mock-up cards under it, nothing off screen; "Browse 59+ Year of the Goat tiles match mock-up cards" |
 | OMM racks in the phone | NOT DONE: the live app (1.25.19) marks every Oh My Mahjong rack "Too short for these tiles" for this set and will not place it, so no real screen can show Pink Quartz or Hot Pink. Needs the rebuild lane (rack-fit rule in builder/table_view/preview_tv.js `fits`) or her ruling. The v4 screens stay |
-| Reel cover | Standard reel cover: no "Meet the", no "Mahjong Tiles"; logo 150px = the Beaumont cover's size (Sadie Jane / Juniper use 112px). The reel's opening frame is unchanged |
+| Reel cover | Standard reel cover: no "Meet the", no "Mahjong Tiles"; logo 112px, the grid standard (Sadie Jane and Juniper; Main Dec 10 11:55pm). The 4:5 album cover keeps 150px. The reel's opening frame is unchanged |
 | Chest-photo colours | Lilac panel + aubergine words on "all 52 shades of me" and "This one brings an heirloom"; coral behind the drawers and as the accent line. Not applied to the carousel/story (approved, and the album review page is frozen while she reviews) |
 | Hero wording | Staged hero says "or browse our Match Albums" (site_pieces.py); the rollback file still holds the live wording ("my") so it stays a true rollback copy. Not pasted live |
 
