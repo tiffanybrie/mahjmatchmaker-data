@@ -91,3 +91,13 @@ Canvas: https://claude.ai/artifact/7Mw7er5wu6nSKCA1T8JZXB ("making my graphic de
 66. NEW STANDARD NEEDED: a cohesive set of story/reel end pages in the new brand (story sign-off, final logo page, "Comment MATCH" page, end card), since every reel also goes to stories. All existing end pages get redone to match.
 67. (2:22am) Phone mockups are ALWAYS the WHITE phone. A black phone is too harsh.
 68. (2:25am) The heroes lost the rainbow: "sad and navy again." Rainbow is NOT limited to the button and the menu wheel. Keep the approved copy block: FREE MATCHING TOOL pill with wheel dot; rainbow-underlined "or browse the albums by color"; rainbow divider with the flame heart; "Code MAHJMATCH saves at 30+ partner brands." The only limit: the spectrum never touches a phone, match card or mat.
+
+## Hero rounds 6c and 7 (Tiffany, Dec 11 2:42am)
+69. Favourites: 6c C1 (split), 6c C3 (framed stage), 6c C2 (rainbow rim), and the box-breaking idea from C6. Round 7 is out: it does too much and doesn't work as a versatile hero.
+70. Give the TOOL more space than the text. On C1, move the split well left.
+71. Too much rainbow. Keep: the rainbow bar along the top of the menu (from C3; it follows the whole site), the FREE MATCHING TOOL wheel dot, the button strip, and the rainbow underline under "or browse the albums by color" (that underline is what was missing). Remove: the flame-heart rainbow divider, and vertical rainbow seams or bars (on mobile they feel like dividers). Removing the divider also lets the phones move up so more of them shows.
+72. Backgrounds go NEUTRAL: warm, natural neutrals. Not navy-tonal blue-gray, not lilac, not peach. Peach was specific to that tile set's social asset, never a brand colour. She liked 7C's background more than 6c C1's.
+73. C3: does the tool continue below when you scroll? It must not cut off. Show the scroll and the wider phone view.
+74. C6: crossing out of the box is good, but the shape behind it reads like a "D". Use two rectangles OR a circle behind (she's intrigued by a circle).
+75. C2: neutral inside the rainbow rim, and the phones must fill the space properly.
+76. ANIMATION: not swipes or things flying off. Like the albums: everything stays in place and only the mats, tiles and racks rotate through, so it reads as a mock-up tool where you keep changing combinations right before your eyes.
