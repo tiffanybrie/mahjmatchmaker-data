@@ -1,0 +1,93 @@
+<!-- mm-pinned: Start Here row on /blog -->
+<style>
+.mm-pin{max-width:1200px;margin:0 auto 48px;padding:0 4vw;color:#1f3a6b}
+.mm-pin h2{font-size:1.6rem;margin:0 0 4px;text-align:center}
+.mm-pin p.mm-pin-sub{text-align:center;margin:0 0 22px;opacity:.85}
+.mm-pin-g{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.mm-pin a.mm-pin-c{display:block;text-decoration:none;color:inherit;background:#fff;border:1px solid #e3e8f1;border-radius:14px;overflow:hidden;box-shadow:0 2px 10px rgba(31,58,107,.08);transition:transform .15s}
+.mm-pin a.mm-pin-c:hover{transform:translateY(-3px)}
+.mm-pin-c img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.mm-pin-c span{display:block;padding:12px 14px 14px}
+.mm-pin-c b{display:block;font-size:1.05rem;line-height:1.3}
+.mm-pin-c em{display:block;font-style:normal;font-size:.9rem;opacity:.8;margin-top:4px}
+.mm-pin-tag{display:inline-block;font-style:normal;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;background:#1f3a6b;color:#fff;border-radius:20px;padding:2px 9px;margin-bottom:6px}
+@media(max-width:767px){.mm-pin{margin-bottom:32px}.mm-pin-g{grid-template-columns:1fr;gap:12px}.mm-pin a.mm-pin-c{display:flex;align-items:center}.mm-pin-c img{width:112px;min-width:112px;aspect-ratio:1/1}.mm-pin-c span{padding:10px 12px}.mm-pin-c b{font-size:1rem}}
+</style>
+<script>
+(function(){
+function go(){
+ var p=location.pathname.replace(/\/$/,'');
+ if(p!=='/blog'||/offset=/.test(location.search)||document.querySelector('.mm-pin'))return;
+ var w=document.querySelector('.blog-side-by-side-wrapper')||document.querySelector('.collection-content-wrapper');
+ if(!w)return;
+ var C=[
+  ['/blog/most-versatile-mahjong-tiles','https://cdn.shopify.com/s/files/1/0680/9639/3500/files/Tiles_Heritage_a.jpg?width=800','My Most Versatile Mahjong Tile Sets','Wood, pearl, tortoise and stone looks that match the most mats.'],
+  ['/blog/most-versatile-mahjong-mats','https://images.squarespace-cdn.com/content/v1/69b1d01289d0f8016ee3d508/1773287793403-SMWCA224NFIZU1ZM7PER/Sierra_Darjeeling_1.jpg?format=1000w','The Most Versatile Mahjong Mats','Mats that work with almost any tile set.'],
+  ['/blog/my-favorite-mahjong-racks','https://images.squarespace-cdn.com/content/v1/69b1d01289d0f8016ee3d508/1773288488317-9F2U3VVGGIH8G9CSEBCC/JadeandBrassRacks_da648ced-fbdf-4226-bd78-c67bbedbf044.webp?format=1000w','My Favorite Mahjong Racks','The racks I recommend first.']
+ ];
+ var h='<h2>Start Here</h2><p class="mm-pin-sub">My most popular guides for building a table you love.</p><div class="mm-pin-g">';
+ C.forEach(function(c){h+='<a class="mm-pin-c" href="'+c[0]+'"><img src="'+c[1]+'" alt="'+c[2]+'" loading="lazy"><span><i class="mm-pin-tag">Pinned</i><b>'+c[2]+'</b><em>'+c[3]+'</em></span></a>';});
+ h+='</div>';
+ var d=document.createElement('div');d.className='mm-pin';d.innerHTML=h;
+ w.parentNode.insertBefore(d,w);
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();
+})();
+</script>
+<!-- /mm-pinned -->
+<!-- mm-discover-btn -->
+<script>
+(function(){function go(){var b=document.querySelector('#block-78a5df24fbab14c4dd62 .sqs-html-content');if(!b||b.querySelector('.mm-disc-btn'))return;var d=document.createElement('div');d.className='mm-disc-btn';d.style.marginTop='18px';d.innerHTML='<a href="/mahjong-tile-matches" class="sqs-block-button-element--medium sqs-button-element--primary sqs-block-button-element">See All Tile Matches</a>';b.appendChild(d);}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();})();
+</script>
+<!-- /mm-discover-btn -->
+<!-- mm-album-mobile-fixes (Oct 9, 2026): phone side margins on album pages + color-card lightbox shows the phone image -->
+<style>@media (max-width:700px){.mm3{padding:0 20px !important}}</style>
+<script>
+(function(){
+  function fix(big){
+    var base=(big.getAttribute('src')||'').split('?')[0];
+    var ims=document.querySelectorAll('picture img[data-lb]');
+    for(var i=0;i<ims.length;i++){var im=ims[i];
+      if(im.src.split('?')[0]===base && im.currentSrc && im.currentSrc.split('?')[0]!==base){big.src=im.currentSrc.replace(/format=\d+w/,'format=2500w');return;}}
+  }
+  var mo=new MutationObserver(function(ms){ms.forEach(function(m){if(m.target.tagName==='IMG')fix(m.target)})});
+  function hook(){document.querySelectorAll('.mm3-lb img').forEach(function(b){mo.observe(b,{attributes:true,attributeFilter:['src']})})}
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',function(){setTimeout(hook,0)})}else{setTimeout(hook,0)}
+})();
+</script>
+<!-- /mm-album-mobile-fixes -->
+
+<!-- mm-disclosure: footer affiliate disclosure (Tiffany Oct 21 3:22/3:25pm). Rollback = delete this block. -->
+<style>
+.mm-disc{position:relative;z-index:2;margin:0;padding:2px 0 0;width:100%;text-align:center;font-size:11.5px!important;line-height:1.5!important;letter-spacing:0!important;text-transform:none!important;opacity:.72}
+@media(min-width:1200px){.mm-disc{white-space:nowrap}}
+</style>
+<script>
+(function(){
+ function go(){
+  var f=document.querySelector('footer.sections')||document.querySelector('footer');
+  if(!f||f.querySelector('.mm-disc'))return;
+  var secs=f.querySelectorAll('section'),last=secs.length?secs[secs.length-1]:f,cw=last.querySelector('.content-wrapper'),host=(cw&&cw.firstElementChild)||last;
+  var ref=f.querySelector('p')||f, p=document.createElement('p');
+  p.className='mm-disc';
+  p.style.color=getComputedStyle(ref).color;
+  p.style.fontFamily=getComputedStyle(ref).fontFamily;
+  p.textContent='Some links on this site are affiliate links, which means I may earn a commission at no extra cost to you. All opinions are my own. As an Amazon Associate I earn from qualifying purchases.';
+  host.appendChild(p);
+ }
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();
+})();
+</script>
+<!-- /mm-disclosure -->
+<!-- album -> Find Your Mat-ch button (Dec 9 2026, rebuild ROUND 4; source site/livepatch/album-fym-link/) -->
+<style>.mm3-cta .mm3-fym{background:#fff!important;color:#c8325f!important;border:2px solid #c8325f!important;margin-top:8px}</style>
+<script>(function(){try{var M={"/amara-mahjong-tile-matches":["amara","Amara"],"/heritage-mahjong-tile-matches":["heritage","Heritage 1.0"],"/gatsby-mahjong-tile-matches":["gatsby","Gatsby"],"/heritage-2-0-mahjong-tile-matches":["heritage-2-0","Heritage 2.0"],"/drake-mahjong-tile-matches":["drake","Drake"],"/lagoon-mahjong-tile-matches":["lagoon","Lagoon"],"/seabreeze-mahjong-tile-matches":["seabreeze","Seabreeze"],"/talulah-mahjong-tile-matches":["talulah","Talulah"],"/willow-mahjong-tile-matches":["willow","Willow"],"/cypress-forest-mahjong-tile-matches":["cypress-forest","Cypress"],"/solara-mahjong-tile-matches":["solara","Solara"],"/coquette-mahjong-tile-matches":["coquette","Coquette"],"/emerald-mahjong-tile-matches":["emerald","Emerald"],"/gemma-mahjong-tile-matches":["gemma","Gemma"],"/glow-wild-mahjong-tile-matches":["glow-wild","Glow Wild"],"/jasmine-mahjong-tile-matches":["jasmine","Jasmine"],"/la-fete-mahjong-tile-matches":["la-fete","La Fete"],"/luminaire-mahjong-tile-matches":["luminaire","Luminaire"],"/moonlight-mahjong-tile-matches":["moonlight","Moonlight"],"/nantucket-mahjong-tile-matches":["nantucket","Nantucket"],"/osler-mahjong-tile-matches":["osler","Osler"],"/palm-royale-mahjong-tile-matches":["palm-royale","Palm Royale"],"/pearlescent-mahjong-tile-matches":["pearlescent","Pearlescent"],"/pippa-mahjong-tile-matches":["pippa","Pippa"],"/sierra-mahjong-tile-matches":["sierra","Sierra"],"/smith-mahjong-tile-matches":["smith","Smith"],"/tortoise-mahjong-tile-matches":["tortoise","Classic Tortoise"],"/jade-mahjong-tile-matches":["jade","Miss Classic Jade"],"/malachite-mahjong-tile-matches":["malachite","Miss Classic Malachite"],"/birdie-mahjong-tile-matches":["birdie","Birdie"],"/dandy-mahjong-tile-matches":["dandy","Dandy"],"/glitterville-mahjong-tile-matches":["glitterville","Glitterville"],"/limoncello-mahjong-tile-matches":["limoncello","Limoncello"],"/lola-mahjong-tile-matches":["lola","Lola"],"/sorbet-mahjong-tile-matches":["sorbet","Sorbet"],"/sunset-mahjong-tile-matches":["sunset","Sunset"],"/taylor-mahjong-tile-matches":["taylor","Taylor"],"/brownstone-bloom-mahjong-tile-matches":["anders-ruff-brownstone-bloom","Brownstone Bloom"],"/deco-lagoon-mahjong-tile-matches":["bam-bird-boutique-deco","Deco Lagoon"],"/deco-mulberry-mahjong-tile-matches":["bam-bird-boutique-deco-mulberry","Deco Mulberry"],"/deco-indigo-mahjong-tile-matches":["bam-bird-boutique-deco-indigo","Deco Indigo"],"/juniper-mahjong-tile-matches":["juniper","Juniper"],"/sadie-jane-mahjong-tile-matches":["sadie-jane","Sadie Jane"],"/beaumont-mahjong-tile-matches":["beaumont","Beaumont"]};var p=location.pathname.replace(/\/$/,'');var s=M[p];if(!s)return;
+var go=function(){var a=document.querySelector('.mm3');if(!a)return false;var u='/find-your-match?set='+encodeURIComponent(s[0]);
+document.querySelectorAll('.mm3 a[href="/find-your-match"]').forEach(function(x){x.setAttribute('href',u)});
+if(!document.querySelector('.mm3-fym')){var c=a.querySelector('.mm3-cta');if(c){var b=document.createElement('a');b.className='mm3-btn mm3-btn-l mm3-fym';b.href=u;b.textContent='Match '+s[1]+' in Find Your Mat-ch';var l=c.querySelector('.mm3-btn');if(l&&l.nextSibling)c.insertBefore(b,l.nextSibling);else c.appendChild(b)}}return true};
+if(!go())document.addEventListener('DOMContentLoaded',go)}catch(e){}})();</script>
+<!-- holiday page: one Find Your Mat-ch button per set section (Dec 9 2026) -->
+<script>(function(){try{if(location.pathname.replace(/\/$/,'')!=='/holiday-mahjong-matches')return;var H={"dear-santa":"Dear Santa","rackin-rudolph":"Rackin' Rudolph","holly-jolly-red":"Holly Jolly (Rudolph Red)","holly-jolly-green":"Holly Jolly (Grinch Green)","holly-jolly-pink":"Holly Jolly (Sugarplum Pink)","nivalee-blue":"Nivalee (Glacier Blue)","tinselle-emerald":"Tinselle (Emerald Green)","tinselle-ruby":"Tinselle (Ruby Red)","nutcracker-ballet":"Nutcracker Ballet","cmc-apres-ski":"Après Ski Club"};
+var go=function(){var ss=document.querySelectorAll('section.mm3-hol[id]');if(!ss.length)return false;ss.forEach(function(sec){var n=H[sec.id];if(!n||sec.querySelector('.mm3-fym'))return;var p=document.createElement('p');p.className='mm3-cta';p.style.cssText='justify-content:center;margin:8px 0 14px';var b=document.createElement('a');b.className='mm3-btn mm3-btn-l mm3-fym';b.href='/find-your-match?set='+encodeURIComponent(sec.id);b.textContent='Match '+n+' in Find Your Mat-ch';p.appendChild(b);var sub=sec.querySelector('.mm3-sub');if(sub&&sub.parentNode)sub.parentNode.insertBefore(p,sub.nextSibling);else sec.insertBefore(p,sec.firstChild.nextSibling)});return true};
+if(!go())document.addEventListener('DOMContentLoaded',go)}catch(e){}})();</script>
