@@ -1,0 +1,72 @@
+{
+ "scenes": {
+  "open": [
+   0.0,
+   2.6
+  ],
+  "faces": [
+   2.6,
+   9.0
+  ],
+  "backs": [
+   9.0,
+   14.2
+  ],
+  "chest": [
+   14.2,
+   20.4
+  ],
+  "mat": [
+   20.4,
+   25.0
+  ],
+  "field": [
+   25.0,
+   29.6
+  ],
+  "match": [
+   29.6,
+   39.8
+  ],
+  "cta": [
+   39.8,
+   49.4
+  ]
+ },
+ "body_s": 49.4,
+ "total_s": 56.4,
+ "mbps": 9.99,
+ "encode": "raw RGB -> libx264 High CRF 15 slow, one pass (encode_hq.py)",
+ "match_cards": "fill-the-screen 3x3 (her top nine)",
+ "end_card": "reel/v2/endcard.mp4 (approved; decoded into the single encode)",
+ "omm_cards_in_her_order": [
+  "Year of the Goat",
+  "Anastasia",
+  "Flor de Oro",
+  "Chantilly",
+  "Vivara",
+  "Year of the Horse",
+  "Capri",
+  "Alys",
+  "Garden Party",
+  "Jade",
+  "Citrus Songbird",
+  "Vivienne",
+  "Peri-twinkle",
+  "Grand Bloom",
+  "Fleur",
+  "Lorelei",
+  "Birdie Pink",
+  "Goldie",
+  "Camellia",
+  "Larkspur",
+  "Amethyst"
+ ],
+ "fym_screens": [
+  "Year of the Goat + My Fair Mahjong Macaron Purple (her pick for the Goat mat)",
+  "Anastasia + Oh My Mahjong Pink Quartz",
+  "Flor de Oro + My Fair Mahjong Macaron Pink",
+  "Chantilly + My Fair Mahjong Macaron Purple",
+  "Jade + Oh My Mahjong Hot Pink"
+ ]
+}
