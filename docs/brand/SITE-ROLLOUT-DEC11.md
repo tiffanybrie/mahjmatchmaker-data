@@ -42,3 +42,12 @@ Before/after pairs (top crops, JPEG): site/livepatch/rainbow-dec11/shots/{before
 
 ## Next tweaks to expect (hers)
 Hero (3-phone, abstract mat shape), logo ribbon -> tiles, mobile header: the wordmark is ~200px wide next to the icon (was 243px) because the phone header has no more room; if she wants it bigger, the icon shrinks to ~32px.
+
+## Round 2, Dec 11 2026 ~3:00am (Tiffany's 2:48 / 2:50 / 2:53am notes), same block, same undo
+Rollback copy of the HEADER before this round: site/livepatch/rainbow-dec11/rollback/code-injection-header-PRE-2848am-tweaks-2026-12-11-0300ET.html (paste as the whole HEADER and Save to undo just this round). Deleting the START..END block still undoes everything.
+1. Hero circles: gone. All-white hero, no circle, box or panel (her 2:53am pick; the page's own pink radial-gradient rule is overridden). Hero layout otherwise untouched.
+2. Nav: desktop text 15px at 1280 / ~15.8px at 1440 (clamp 15-16px; 13.5px between 1024 and 1199 so nothing overflows), items spread across the free width (space-between) with Squarespace's 0.8em item margins zeroed; header side padding 2vw left / 1.5vw right (was 2.5vw), nav lead-in 54px so "Find Your Mat-ch" clears the search icon. Icon and wordmark sizes unchanged. Mobile hamburger untouched.
+3. Rainbow strip = SOLID backgrounds only (point 78). Buttons over a photo/image section are plain navy #1d4584, no strip. Found over photo: homepage "View All Mahjong Coupon Codes" (Charleston photo section), /blog "View Mahjong Discount Codes", /mahjong-tile-matches "View Mahjong Coupon Codes" (all three on the Mirage/Charleston photo band above the footer). Rule is generic (any `.sqs-block-button-element` / newsletter button in a section whose background is an image or video, except the hero), so a future photo section is covered automatically.
+4. Navy: the darker ink looked too dark around Find Your Mat-ch. Sampled from her approved screenshot: "Find" and "Mat-ch" and the Start matching button are #1d4584 (her sub-line text is #253968). Brighter navy #1d4584 now = Find Your Mat-ch headline, every pill button, headings (Squarespace heading colour variables), links, pills, h4s. Body text stays ink #1f3a6b. #054689 retired. Note: her screenshot's italic "Your" is #b83f60 (deeper rose than our #d6608c); left as is until she says.
+5. Code-page h4 subheads: `.mmbg h4{color:#1d4584}` (were white on the white card).
+6. Ground: #fdf8f3 read cream; every use in the layer is now #faf9f7 (hero is pure white). No oat/tan/beige added (her 2:50am note).
