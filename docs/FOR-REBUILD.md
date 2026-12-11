@@ -207,3 +207,28 @@ Tiffany's yes (12:03am Dec 11, "make sure Claude Code gets that note") covers ad
 
 ## Dec 11 1:00am ET, Main: FYM bug found by the brand-suite job
 The live Find Your Mat-ch tool looks broken at PORTRAIT TABLET width (~820px): the left text column is cut off. Reproduce at 820x1180 on /find-your-match and fix in the next FYM release (gate + QA as usual).
+## Dec 11 — Mah Jongg Maven was never in Find Your Mat-ch (Tiffany: audit every brand)
+
+WHAT HAPPENED
+- Mah Jongg Maven (Debbie, mahjonggmaven.com, WooCommerce/WordPress, code MAHJMATCH 5%) has been a partner since Jan 23 2026.
+- Nov 11 2026 5:27pm, Tiffany decided to bring the tile sets into FYM (rules are in config/curated-brands.json "Mah Jongg Maven" tile_rules; ANSWERS.md ~lines 1402-1412). The plan was "10 per coverage run".
+- Nothing was added until Dec 11 4:26pm, when Tiffany found Maven missing from the FYM brand grid herself.
+
+ROOT CAUSE (from the code and OVERDUE entries, not from one log line)
+1. Every FYM adds recipe and builder/fym_harvest.py reads Shopify products.json only. config/fym_extra_brands.json had Maven with a null domain and platform.
+2. scripts/watch/nonshopify_watch.py did read Maven's WooCommerce API into a snapshot, but nothing turned that snapshot into an FYM spec.
+3. The coverage owner task shipped nothing: it stopped at "no FYM build workspace", and the Dec 10 run is logged as failed.
+4. The Maven gap line sat in config/partner-coverage-state.json from Nov 11 with no owner. A check RECORDED the gap; nothing ACTED on it, and nothing alarmed to Tiffany.
+5. So when Tiffany asked earlier whether every brand is in FYM, the "yes" came from lists, not from the live app.
+
+FIXED Dec 11
+- FYM 1.25.21 is live with 25 Maven tile sets. 21 are held for photo cleanup and 12 are sold out; both lists are in config/maven-photo-cleanup.json. The 33 mats are not in yet.
+- 1.25.22 is staging bigger, tighter Maven tile photos.
+- Maven's domain and platform are now set in fym_extra_brands.json (mahjonggmaven.com / woocommerce), and builder/fym_fix_dec11/adds12521.py builds from WooCommerce data.
+- 11 brands in fym_extra_brands.json are still null and unverified: Royal Mahjong Society, Ozark, Woodlands, Brooklyn, Kat Hollo, Nawuno, Mahjong Supply Co, Oh Hello Mahj, Bam & Dot, Mahj Life, The Mahjong Club.
+
+WHAT TIFFANY WANTS FROM YOU (Claude Code)
+Audit EVERY partner brand against the LIVE app, not against config lists.
+- For each partner on the codes page or in HQ brands: is it in the live FYM brand grid? How many tile sets, mats and racks are live, versus what the brand's store sells (after her rules)? Which platform is the store on, and does any job actually read it?
+- Flag every brand that is missing or under-covered.
+- Then build a standing check that compares live FYM with the partner list and ALARMS (an HQ item plus a push) when a partner is missing or a gap sits unowned for more than 48 hours. A gap file nobody reads is not a check.
