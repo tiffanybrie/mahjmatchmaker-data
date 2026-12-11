@@ -18,3 +18,7 @@ Main runs the checks from the built-in browser of the Claude desktop app on her 
 
 ## Daily batch (must be written before 3:20pm ET)
 10 top brands "<brand> promo code" (OMM, Bam Bird, Miss Mahjong, My Fair, Anders Ruff, Mini Mahjer, Peace Love, Hip Hip, Mahj Mood, Virora) + "coupon code" for Oh My Mahjong, Bam Bird, Miss Mahjong = 13 searches.
+
+## TIFFANY'S OWN CHECKS ARE LOGGED (Tiffany Dec 10 11:00pm: "Make sure mine make it in. But note it as mine.")
+Whenever she sends a check (screenshots of a signed-out "oh my mahjong discount code" search or any brand), the chat that receives it writes it into HQ the same turn as its own batch: aioCloud/<date>-b<n> with "source": "tiffany", runner "TIFFANY'S OWN CHECK", slot "<time> ET (Tiffany)", same search fields (unknowns null, never guessed), and adds the id to aioCloud/<date>.batches AND aioCloud/<date>.tiffany_batches. Never discarded. Reports show them SEPARATELY from the scheduled checker, e.g. "OMM: checker 3 of 9, Tiffany 2 of 2", so patterns between her results and the checker's are visible. The scheduled task's step 7 alert must compare only against checker batches (source not "tiffany").
+Backfilled Dec 10: 2026-12-09-b2 (10:27am), 2026-12-10-b10 (10:50am), 2026-12-10-b11 (10:16pm).

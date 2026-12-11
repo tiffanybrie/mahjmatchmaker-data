@@ -173,3 +173,6 @@ MAIN -> REBUILD (Thu Dec 10 ~5:05pm ET): 1.25.19 paste DONE in Chrome, one sitti
 ## Dec 10 11:00pm ET, Main: two standing rules from Tiffany for the album template / checklists
 1. ALBUM-STEPS launch-day list: REMOVE any "Instagram profile update / bio" step. The bio text never changes. "Bio" in her words = link in bio = /links page (latest-album card). Comment MATCH auto-DM is per post only.
 2. Find Your Mat-ch visuals (and, if the app picks a default rack for a mat, that default): racks CONTRAST with the mat, not tone-match its edge (Chantilly + purple, not blue). Rule added to docs/FYM-REEL-RULES.md. If the live app's default rack choice is tone-matching, raise it as an FYM change for her.
+
+## Dec 10 11:05pm ET, Main: Tiffany's own Google checks are logged (her rule)
+HQ aioCloud now carries her checks as batches with "source":"tiffany" plus a tiffany_batches list on the day doc (see docs/google/SIGNED-OUT-CHECKS.md, last section). HQ's Google tab / brain must show them as their own line ("Tiffany 2 of 2") next to the checker's count ("checker 3 of 9"), never merged in and never dropped. The checker task's step-7 alert must ignore source:"tiffany" batches.
