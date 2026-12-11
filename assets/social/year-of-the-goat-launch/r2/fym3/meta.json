@@ -1,0 +1,45 @@
+{
+ "app_version": "1.25.19",
+ "screens": [
+  {
+   "i": 0,
+   "mat": "Year of the Goat",
+   "racks": "My Fair Mahjong Macaron Purple (her pick for the Goat mat)",
+   "picked_mat": "Year of the Goat",
+   "picked_rack": "(app default: her lilac pick)",
+   "img": "fym3/screen-0.jpg"
+  },
+  {
+   "i": 1,
+   "mat": "Anastasia",
+   "racks": "Miss Mahjong Cornflower Blue Scalloped",
+   "picked_mat": "Anastasia",
+   "picked_rack": "Miss Mahjong Cornflower Blue Scalloped",
+   "img": "fym3/screen-1.jpg"
+  },
+  {
+   "i": 2,
+   "mat": "Flor de Oro",
+   "racks": "My Fair Mahjong Macaron Pink",
+   "picked_mat": "Flor de Oro",
+   "picked_rack": "My Fair Mahjong Macaron Pink",
+   "img": "fym3/screen-2.jpg"
+  },
+  {
+   "i": 3,
+   "mat": "Chantilly",
+   "racks": "My Fair Mahjong Macaron Purple",
+   "picked_mat": "Chantilly",
+   "picked_rack": "My Fair Mahjong Macaron Purple",
+   "img": "fym3/screen-3.jpg"
+  },
+  {
+   "i": 4,
+   "mat": "Jade",
+   "racks": "Peace Love Mahjong Pink",
+   "picked_mat": "Jade",
+   "picked_rack": "Peace Love Mahjong Pink",
+   "img": "fym3/screen-4.jpg"
+  }
+ ]
+}

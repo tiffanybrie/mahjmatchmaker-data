@@ -1898,7 +1898,10 @@
   "round3_sent": "2026-12-10T12:08:00-05:00",
   "round3_version": "1796923888-aba4",
   "round3_republished": "2026-12-10T12:31:00-05:00",
-  "round3_republish_note": "Creative review pass: reel v2, sharp tile photos, 13-slide carousel. Her round data untouched (db v577, done true, no social taps yet). docs/social/year-of-the-goat-review.md"
+  "round3_republish_note": "Creative review pass: reel v2, sharp tile photos, 13-slide carousel. Her round data untouched (db v577, done true, no social taps yet). docs/social/year-of-the-goat-review.md",
+  "social_round3_version": "1796962706-2095",
+  "social_round3_republished": "2026-12-10T23:18:00-05:00",
+  "social_round3_note": "Social drafts round 3 (her Dec 10 10:40pm-10:59pm notes): carousel + story reordered, middle post + story in two colourways, reel v4, hero leads with the Goat mat, bio step removed. Her round data untouched (db v577, done true, updated 16:23Z; no social taps). HQ social v43. docs/social/year-of-the-goat-kit.md"
  },
  "rounds": [
   {
@@ -2092,7 +2095,7 @@
   "version": 122
  },
  "social_drafts": {
-  "lede": "Round 3, from your 10:40pm voice note (carousel, story, middle post; every point is in the Round 3 table in the kit doc). The reel cards below are still reel v3: your reel notes are being worked next. For posting Fri Dec 11. Tap Looks good on each one, or type a change. Nothing posts until you OK it.",
+  "lede": "Round 3, from your 10:40pm to 10:59pm voice notes (every point is in the Round 3 table in the kit doc): carousel, story, middle post in two colors, reel v4, and the launch-day pieces. For posting Fri Dec 11. Tap Looks good on each one, or type a change. Nothing posts until you OK it.",
   "items": [
    {
     "k": "carousel",
@@ -2170,34 +2173,20 @@
    },
    {
     "k": "reel",
-    "title": "5. Reel v3 (45 seconds, match cards version A: moving carousel)",
-    "why": "Rebuilt frame by frame from your reel notes. Opening frame in our purple with Year of the Goat on one line and a large Oh My Mahjong logo. Faces: no scallop, words higher, 4 seconds. Backs: a new photo framed on the tile, down to the dovetail joint, with a super versatile sticker. Chest: your line, the handles now see-through, everything higher. Heirloom: the four drawers settle calmly. Her own mat: no emoji, smaller words, the whole mat, a soulmates sticker. Then ...but I play the field with the frame full of 20+ current and retired Oh My Mahjong mats, our favorite Oh My Mahjong match cards (big, nothing touching, no tiles strip), and the new CTA: Comment MATCH, We'll send you 2 links, the album as a book of match cards and a phone running the real Find Your Mat-ch with the Goat on Oh My Mahjong mats. End card untouched. You add the song. Cover below.",
-    "video": "assets/social/year-of-the-goat-launch/reel/v3/year-of-the-goat-reel.mp4",
-    "poster": "assets/social/year-of-the-goat-launch/reel/v3/cover.jpg",
+    "title": "5. Reel v4 (51 seconds; you add Glamorous, Fergie ft. Ludacris)",
+    "why": "Slower: the chest frame, It's complicated and ...but I play the field each hold about 4.6 seconds, and the match cards run 9 seconds. The chest sits higher and shows whole, clear of the bottom band. Lilac is the set color now (opening frame, faces); peach and green sit behind the purples (peach behind the drawers, the mat wall and the match cards). Match cards = version B, your pick. The phone runs the real Find Your Mat-ch and only swipes mats in your album, with racks that contrast: Year of the Goat (your lilac racks), Anastasia + Cornflower Blue, Flor de Oro + Macaron Pink, Chantilly + Macaron Purple, Jade + pink. No Heron. The album is a gallery now: five different match cards fan out behind the cover (big Oh My Mahjong logo, Year of the / Goat Tiles). Words start higher on every frame. This one brings an heirloom and the end card are untouched. Cover below = the opening frame.",
+    "video": "assets/social/year-of-the-goat-launch/reel/v4/year-of-the-goat-reel.mp4",
+    "poster": "assets/social/year-of-the-goat-launch/reel/v4/cover.jpg",
     "imgs": [
-     "assets/social/year-of-the-goat-launch/reel/v3/cover.jpg"
+     "assets/social/year-of-the-goat-launch/reel/v4/cover.jpg"
     ],
-    "text_file": "assets/social/year-of-the-goat-launch/reel/v3/post-text.txt",
-    "tall": true
-   },
-   {
-    "k": "reelB",
-    "title": "5b. Match cards section, version B: full-frame wall",
-    "why": "The same section as a wall of match cards filling the whole frame, columns moving in opposite directions. Type A, B or C in the note on the reel card and the reel is rendered with that one.",
-    "video": "assets/social/year-of-the-goat-launch/reel/v3/match-cards-B.mp4",
-    "tall": true
-   },
-   {
-    "k": "reelC",
-    "title": "5c. Match cards section, version C: swipe right",
-    "why": "The third idea, in the dating theme: each Oh My Mahjong match card gets a heart and flies right, with a running count.",
-    "video": "assets/social/year-of-the-goat-launch/reel/v3/match-cards-C.mp4",
+    "text_file": "assets/social/year-of-the-goat-launch/reel/v4/post-text.txt",
     "tall": true
    },
    {
     "k": "launchday",
-    "title": "6. Launch-day site + profile updates",
-    "why": "The pieces that get forgotten, ready before launch. (1) The /links latest album card for the Goat. (2) The homepage hero with the Goat in the same layout as the live one: the phone plays the real Find Your Mat-ch swiping the Goat through Oh My Mahjong mats, and the two cards are real app match cards. (3) Below: the Instagram bio line, the link in bio, and the direct links the Comment MATCH auto-reply will send for this post. Nothing here is live; Claude swaps the site pieces in on launch day after your OK.",
+    "title": "6. Launch-day site updates (the bio does not change)",
+    "why": "Your Instagram bio stays exactly as it is: no bio step. (1) The /links latest album card for the Goat: that is your link in bio. (2) The homepage hero: the phone now leads with the Year of the Goat mat, then swipes through Anastasia, Flor de Oro, Chantilly and Jade with contrasting racks; the two cards are real app match cards (the Goat mat, and Anastasia with Cornflower Blue racks). (3) Below: the direct links the Comment MATCH auto-reply sends for this post. Nothing here is live; Claude swaps the site pieces in on launch day after your OK.",
     "imgs": [
      "site/livepatch/links-goat-dec10/links-card-goat.png",
      "site/livepatch/home-hero-goat-dec10/home-hero-goat-desktop.png",

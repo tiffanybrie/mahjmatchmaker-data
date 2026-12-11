@@ -1,11 +1,11 @@
-# Year of the Goat (Oh My Mahjong): launch kit, ROUND 2 (Dec 10 2026, 5pm ET)
+# Year of the Goat (Oh My Mahjong): launch kit, ROUND 3 (Dec 10 2026, night)
 
-Rebuilt end to end from Tiffany's voice feedback of Dec 10 3:29pm (carousel, story, middle post) and 3:44pm (reel): docs/social/year-of-the-goat-feedback-dec10.md. Every point is in the "Round 2" table below. For posting **Fri Dec 11** after her OK on the review page: https://claude.ai/artifact/VgpzmV33BfyPFPxaNYsvdF (top section "Social drafts", republished 4:47pm ET, version 1796939237-280e; her review doc was v577, done = true, no social taps). Nothing is posted, scheduled, or changed on the live site or the Instagram profile.
+Round 3 rebuilds the carousel, its story version, the middle post + its story, the reel (v4) and the launch-day pieces from Tiffany's voice notes of Dec 10 10:40pm, 10:41pm, 10:45pm, 10:52pm, 10:55pm and 10:59pm: docs/social/year-of-the-goat-feedback-dec10.md (every "ROUND 3" section). Every point is in the "Round 3" table below; the Round 2 table is kept under it as history. For posting **Fri Dec 11** after her OK on the review page: https://claude.ai/artifact/VgpzmV33BfyPFPxaNYsvdF (top section "Social drafts"; version in the Round 3 record at the bottom). Nothing is posted, scheduled, or changed on the live site or the Instagram profile.
 
 ## Scope decisions (Tiffany, Dec 10 3:45-3:51pm)
 - **NO Facebook group post and NO subscriber email for this set** ($2,500 set; she expects nasty comments). Both are off the review page and HQ Social; assets/social/year-of-the-goat-launch/group-post*.txt are deleted. The email entry new-album-year-of-the-goat in site/email (build.py, emails.json, templates/) is NOT to be sent.
 - **For future albums: the album email must use the APPROVED album-launch template with our brand fonts** (docs/EMAIL.md "ALBUM LAUNCH EMAIL = APPROVED TEMPLATE", Tiffany Nov 12 3:58pm; source site/email/page/album-launch-email.html, page https://claude.ai/artifact/6vTx8YprmPvDd52YhyGorJ; headlines are Caprasimo IMAGES, body Book Serif). The Goat draft (site/email/templates/new-album-year-of-the-goat.html) set its headline in live Georgia text, which is the wrong font; do not copy it.
-- **Launch-day pieces that "always get forgotten" are now part of the kit** (section 5): Instagram bio + link in bio, the /links latest-album card, the homepage hero with the new album.
+- **Launch-day pieces that "always get forgotten" are part of the kit** (section 5): the /links latest-album card (her "link in bio") and the homepage hero with the new album. **The Instagram bio NEVER changes** (Tiffany Dec 10 10:59pm): no bio step, no set name or "Comment MATCH" in the bio.
 - **Comment MATCH links for this post are DIRECT**: Find Your Mat-ch https://www.mahjmatchmaker.com/find-your-match?set=year-of-the-goat (live now, 1.25.18) and the album https://www.mahjmatchmaker.com/year-of-the-goat-mahjong-tile-matches (live at launch). It is a post-specific auto-DM on the HQ Social posting checklist; the automation is NOT created yet.
 
 ## Oh My Mahjong's own product language (their product page, read Dec 10; facts used on the cards come only from here)
@@ -16,27 +16,62 @@ birchwood and acrylic tiles joined with a **dovetail joint**; a palette of **52 
 
 ## 1. Dating-profile carousel (13 slides, 1080x1350): assets/social/year-of-the-goat-launch/intro-framed/
 Builder: `python3 scripts/social/goat_r2/assets.py && python3 scripts/social/goat_r2/slides.py` (pictures cut into assets/social/year-of-the-goat-launch/r2/).
-01 why-she-matches-everything · 02 52-shades (bar 1) · 03 profile · 04 her-baggage (bar 2) · 05 her-colors (bar 3) · 06 her-faces (4) · 07 her-best-features (5) · 08 racks (6) · 09 her-soulmate (7) · 10 play-the-field-omm (8) · 11 play-the-field-more (9) · 12 and-more (10) · 13 shes-been-matched (plain end card).
+01 profile (the COVER, no bars) · 02 why-she-matches-everything (bar 1) · 03 52-shades (2) · 04 her-baggage (3) · 05 her-colors (4) · 06 her-faces (5) · 07 her-best-features (6) · 08 racks (7) · 09 her-soulmate (8) · 10 play-the-field-omm (9) · 11 play-the-field-more = "And our favorite non-OMM matches across brands" (10) · 12 and-more = "+32 more matches" (11) · 13 shes-been-matched (plain end card).
 Caption: assets/social/year-of-the-goat-launch/ig-caption.txt (hers, plus "@ohmymahjong" on its own line above the hashtags).
 
 ## 2. Story version (13 frames, 1080x1920): assets/social/year-of-the-goat-launch/intro-story/frames/story-NN-*.jpg
-The same cards at 1.2x: the card is 984px wide and runs y 84 to 1836; words stay inside y 250 to 1640. (Round 1 was 0.975x with the card centred in the safe band.)
+The same cards at 1.2x (card 984px wide, y 84 to 1836). Round 3: words start at y ~175 (FYM-REEL-RULES rule 30, was 250) and each card is composed from the top down.
 
-## 3. Middle post + its story: assets/social/year-of-the-goat-launch/middle/
-omm-current-and-retired.jpg (1080x1350): "Year of the Goat" + Oh My Mahjong's logo, "Current and retired Oh My Mahjong matches", 21 full mats (retired tagged), no numbers, the big square = the real Find Your Mat-ch Table view, Comment MATCH.
-omm-mats-story.mp4 (8s loop) + omm-mats-story.jpg: four rows of the Oh My Mahjong mats sliding edge to edge, plate "Year of the Goat: versatile birchwood backs + 52 Pantone colors". Builder scripts/social/goat_r2/middle_story.py.
+## 3. Middle post + its story, TWO colourways for her to pick: assets/social/year-of-the-goat-launch/middle/
+No plum or dark ground anywhere. A = LILAC (soft lilac ground, peach accents). B = NEUTRAL (warm cream, peach + green accents).
+omm-current-and-retired-lilac.jpg / -neutral.jpg (1080x1350): same layout as round 2; the "Save 10% ... MAHJMATCH" line is OFF the image and in middle/caption.txt (a plain caption drafted by Claude: needs her OK); "Comment MATCH to see every match card" stays; standard lockup with tagline.
+omm-mats-story-lilac.mp4 / -neutral.mp4 (8s loops) + .jpg stills: layout and motion exactly as round 2, recoloured. Builder scripts/social/goat_r2/middle_story.py [lilac|neutral].
 
-## 4. Reel v3: assets/social/year-of-the-goat-launch/reel/v3/
-year-of-the-goat-reel.mp4 (45.3s, 1080x1920, 30fps, silent: she adds **Glamorous, Fergie ft. Ludacris**), cover.jpg (= the opening frame), timeline.json, match-cards-B.mp4 and match-cards-C.mp4 (the two other versions of the match-cards section). Builder scripts/social/goat_r2/reel_v3.py (`--variant B|C` renders the reel with that version; `--clip match` renders only that section).
-Scenes: opening frame 0-2.6 · faces 2.6-6.6 · backs 6.6-10.0 · chest 10.0-13.0 · heirloom 13.0-16.2 · her own mat 16.2-19.4 · ...but I play the field 19.4-22.8 · match cards (A) 22.8-33.1 · CTA 33.1-38.3 · approved end card 38.3-45.3 (reel/v2/endcard.mp4, untouched).
-Real Find Your Mat-ch: the CTA phone, the end-card phone, "Her soulmate" and the homepage hero all use screens captured from the LIVE app (1.25.18, ?set=year-of-the-goat, brand lock on) with scripts/social/goat_r2/fym_capture.py; the screen-to-screen swipe (card flies right with a heart, the phone never moves) is drawn over those real screens.
+## 4. Reel v4: assets/social/year-of-the-goat-launch/reel/v4/
+year-of-the-goat-reel.mp4 (1080x1920, 30fps, silent: she adds **Glamorous, Fergie ft. Ludacris**), cover.jpg (= the opening frame), timeline.json, post-text.txt. Builder scripts/social/goat_r2/reel_v4.py. reel/v3 (v3 + the B and C clips) stays as the record of what she reviewed.
+Scenes: opening frame 0-2.6 · faces 2.6-6.6 · backs 6.6-10.4 · chest 10.4-15.0 · heirloom 15.0-18.2 (untouched; peach behind) · her own mat 18.2-22.8 · ...but I play the field 22.8-27.4 · match cards = VERSION B wall 27.4-36.4 · CTA (album gallery + Find Your Mat-ch phone) 36.4-44.0 · approved end card 44.0-51.0 (reel/v2/endcard.mp4, untouched).
+Real Find Your Mat-ch, re-captured for round 3 (scripts/social/goat_r2/fym_capture_r3.py, live app 1.25.19, r2/fym3/): only mats IN her album, racks that CONTRAST with the mat: Year of the Goat + My Fair Macaron Purple (her own lilac pick, kept), Anastasia + Miss Mahjong Cornflower Blue Scalloped, Flor de Oro + My Fair Macaron Pink, Chantilly + My Fair Macaron Purple, Jade + Peace Love Mahjong Pink. Heron is never shown. (Oh My Mahjong Pink Quartz cannot be picked in the app for this set: "too short for these tiles".)
 
-## 5. Launch-day site + profile updates (shown on the review page; NOT live)
-- Instagram bio + link in bio + the auto-DM links: assets/social/year-of-the-goat-launch/launch-day-profile.txt.
-- /links latest-album card: assets/links/v2/feature-year-of-the-goat.jpg (896x492) + album-year-of-the-goat.jpg; staged card HTML site/livepatch/links-goat-dec10/card.html (plum band; the words "now available" are left off), preview links-card-goat.png. On launch day: NEWSET in scripts/covers/holiday/links_build.py, pin + warm jsDelivr, paste.
-- Homepage hero, Goat version: site/livepatch/home-hero-goat-dec10/hero-goat.html = the hero block as it is live on Dec 10 (rollback copy live-hero-dec10-rollback.html) with only its five asset URLs pointed at assets/albums/fym-band/year-of-the-goat/ (card-a.jpg, card-b.jpg = real app match cards; screen.mp4 + screen-poster.jpg = the real app swiping the Goat through Oh My Mahjong mats; frame.webp). Previews home-hero-goat-desktop.png / -phone.png. Replace <COMMIT> with the pinned commit at paste time. Builder scripts/social/goat_r2/site_pieces.py.
+## 5. Launch-day site updates (shown on the review page; NOT live)
+- **The Instagram bio never changes** (her rule, Dec 10 10:59pm). "Link in bio" = the /links page. The only per-launch pieces are the /links latest-album card and the Comment MATCH auto-DM for this post (direct links, in assets/social/year-of-the-goat-launch/launch-day-profile.txt, which no longer holds any bio text).
+- /links latest-album card: assets/links/v2/feature-year-of-the-goat.jpg (896x492) + album-year-of-the-goat.jpg; staged card HTML site/livepatch/links-goat-dec10/card.html (the words "now available" are left off), preview links-card-goat.png. On launch day: NEWSET in scripts/covers/holiday/links_build.py, pin + warm jsDelivr, paste. (The card band is still plum #75465e: flagged below.)
+- Homepage hero, Goat version: site/livepatch/home-hero-goat-dec10/hero-goat.html = the hero block as it is live on Dec 10 (rollback copy live-hero-dec10-rollback.html) with only its five asset URLs pointed at assets/albums/fym-band/year-of-the-goat/. Round 3: the phone LEADS with the Year of the Goat mat (poster + a 1.3s first hold), then swipes through Anastasia, Flor de Oro, Chantilly, Jade with contrasting racks; card-a = the app's Goat match card, card-b = the app's Anastasia + Cornflower Blue card (the Chantilly + blue card is gone). Previews home-hero-goat-desktop.png / -phone.png. Replace <COMMIT> with the pinned commit at paste time. Builder scripts/social/goat_r2/site_pieces.py.
 
-## Round 2: her point -> what changed
+## Round 3: her point -> what changed
+| Her point (Dec 10, 10:40pm to 10:59pm) | What changed |
+|---|---|
+| Order is wrong: the profile card is the cover | 01 = profile card (no dashes); then Why she matches everything (dash 1) ... +32 more matches (dash 11). Files renumbered |
+| "swipe to / meet her" set in two alignments | One line, one alignment: "swipe to meet her" with the arrow |
+| "My type" card: yes | Not touched (only its dash moved to slot 2) |
+| Baggage: don't break "lacquered" onto its own line; no forced breaks | No forced breaks anywhere in her lines; the line wraps naturally on the cover and on Her baggage. It now reads "A lavender and gold lacquered chest, to be precise." as she said it in the note (her written line had no "and gold": one word to revert, BAGGAGE in slides.py) |
+| Goat cameo not centred | Centred in its circle |
+| Her colors: bring back the arrows | Three callout arrows (line + ringed dot): White acrylic, Dovetail joint, Birchwood back. Nothing else on the card changed |
+| "crowned with blossoms" -> "crowned with flowers" | Done |
+| Racks: remove "her wall" (a 14-tile hand, not a wall); rack pictures larger | Wall removed; the three rack photos are 420x250 (were 300x176) and fill the card |
+| Soulmate: text up, centred between mat and buttons; add the Comment MATCH line | "Official pair: her tiles on her own mat" moved up; under it "Comment MATCH for a link to our free mockup tool, Find Your Mat-ch" (italic Your) |
+| "But she likes to play the field": no stacked breaks; stronger subline | One line (type sized to the line); subline in navy semibold: "Our favorite Oh My Mahjong matches, current and retired." |
+| Replace "And with other brands too" | "And our favorite non-OMM matches across brands" (Britt Mills x3, Bespoke, Betty June & Jeannette, Miss Mahjong); next card "+32 more matches": "38 matches from 15 more brands, each on its own match card." + Comment MATCH for the whole album. Counts checked against the manifest: 64 = 21 + 38 (15 brands) + 5 holiday; 38 - 6 = 32 |
+| Last card: logo on the left without tagline; pill and "try her on any mat" not parallel; fan hides the cards | Standard lockup (wordmark + "Matching mahjong tiles, mats & racks" ribbon), centred; the label and the handwritten line share one angle; five match cards in a row so each one shows |
+| Story version: same edits; text can sit higher | Same edits on all 13 frames; words start at y ~175 |
+| Middle post: plum "makes all the mats look awful"; take the code off the image | Two light colourways (lilac + peach; cream + peach/green); code line moved to middle/caption.txt; Comment MATCH stays |
+| Middle story: "definitely not bad", only the dark colour | Same layout and motion, the same two colourways |
+| Peach + green make the purples pop; no lilac-on-lilac, grey or plum grounds | Carousel "20+" tile is green (was plum); middle post + story accents; reel grounds (below) |
+| Colour card: back = birchwood + white | GOLDENROD "wood glow" chip removed (config/colorcards.json, config/profiles/year-of-the-goat.json); colour card rebuilt |
+| Reel pacing: "give people a minute" | Chest 4.6s (was 3.0), It's complicated 4.6s (3.2), play the field 4.6s (3.4), match cards 9s and slower, backs 3.8s, CTA 7.6s |
+| Reel chest frame cut off / under the bottom band | Words from y 176, chest directly under them, ending above y 1480; same green, a peach accent |
+| Reel colour: lilac is the set colour, not plum | Opening panel and faces band lilac; peach behind the drawers, the mat wall and the match cards; green plate on the wall |
+| "This one brings an heirloom": keep | Copy, layout and motion untouched; only the ground behind the drawers went from lilac to peach (her 10:55pm note) |
+| Match cards: VERSION B | B is in the reel (same look, slightly slower, on peach). A and C are out |
+| Find Your Mat-ch phone landed on Heron (not in the album) | Phone re-captured from the live app: Goat, Anastasia, Flor de Oro, Chantilly, Jade only; the builder refuses any mat that is not in the album |
+| Racks must contrast with the mat | Re-captured with contrasting racks (section 4). The Goat mat keeps her lilac racks |
+| Album visual: a gallery, not a fake book | Five different match cards fan out behind the album cover; labels "browse her ready-made matches" / "create your own" |
+| Album cover on that frame: logo small, "tiles" orphaned | Standard cover layout drawn for the reel with a large Oh My Mahjong logo and "Year of the / Goat Tiles" |
+| Reel/story safe zone: bring everything up | Words start at y ~176 on every reel scene; bands shortened so pictures sit higher |
+| End card | reel/v2/endcard.mp4 concatenated unchanged |
+| Homepage hero: Goat mat front and centre, not Chantilly | Phone leads with the Goat mat; second card = Anastasia + Cornflower Blue (section 5) |
+| Bio never changes | Bio text removed from the kit, the review page and HQ; /links card + per-post auto-DM kept |
+
+## Round 2: her point -> what changed (history; superseded where Round 3 differs)
 | Her point (Dec 10) | What changed |
 |---|---|
 | INTERESTS: Woodworking, not Fine china | Profile card pills: Peacocks · Woodworking · Botanical gardens · Family heirlooms (copy doc + profile config updated) |
@@ -81,14 +116,22 @@ Real Find Your Mat-ch: the CTA phone, the end-card phone, "Her soulmate" and the
 | FB group post + email | Removed for this set |
 | "@ohmymahjong" in her caption; posting instructions on HQ, not chat | Caption line added; checklist on HQ Social |
 
-## Still open / flagged
-- Rack lengths on the Racks card: Miss Mahjong 20 in is from their product page; Oh My Mahjong 18.5 in and My Fair 20 in are Tiffany's figures (3:29pm note), not re-read from those two stores.
-- Oh My Mahjong's product page was read through the fetch tool (a summary with their phrases); the store's .json endpoint is behind a Cloudflare check from this workspace, so the wording above is their phrases, not a full verbatim copy.
-- HQ: hq/social v42 (Goat item + Fri Dec 11 plan + posting checklist), posts/2026-12-11-year-of-the-goat-launch (her caption with the tag, Copy button), hq/now v374 (to-do text). Commits a895cbb9 + 3c0c0e29.
-- The colour card still shows a GOLDENROD "wood glow" back chip and the old strip-style rack pictures (assets/racks/card/...): not in this pass's brief beyond the BIRCHWOOD rename.
-- Find Your Mat-ch (rebuild lane): the app's match card prints a raw product title for one My Fair rack ("My Fair Mahjong MAHJONG RACKS | Premiu..."), and its Mat-ching step still says "Tiffany hasn't matched Year of the Goat yet". The review page's step 1 still reads the cached live version 1.25.15 (config/fym-live-cache.json), although 1.25.18 with the Goat is what the live page served during capture.
-- Song sync is not locked (she lays Glamorous in herself).
+## Still open / flagged (round 3)
+- "A lavender and gold lacquered chest" on the cover and Her baggage follows her spoken line in the 10:40pm note; her written profile line (docs/social/year-of-the-goat-copy.md) says "A lavender lacquered chest". One constant to revert.
+- middle/caption.txt is a plain caption drafted by Claude for the middle post (it carries the code line that came off the image). Needs her OK like any wording.
+- The ALBUM COVER FILE itself (assets/covers/albums/00-year-of-the-goat-mahjong-tiles-cover.jpg: small Oh My Mahjong logo, "Tiles" alone on line 2) is NOT changed: it belongs to the album page/cover builder. Only the reel draws the corrected layout. The /links card thumbnail still uses the old cover file, and the /links card band is still plum.
+- The album's own match cards (assets/cards) and the app's older saved cards (r2/fym/card-chantilly.jpg, card-flor-de-oro.jpg) carry tone-matched racks; they are no longer used in the hero. The Her soulmate picture and the end-card phone show the Goat mat with her lilac racks (her pick).
+- Mobile colour card: with two back chips the pair sits left of centre under "THE BACKS" (builder layout for 3 chips).
+- Rack lengths on the Racks card: Miss Mahjong 20 in is from their product page; Oh My Mahjong 18.5 in and My Fair 20 in are Tiffany's figures. The app marks Oh My Mahjong Pink Quartz "too short for these tiles" while the Racks card recommends it per her note: a conflict for her / the rebuild lane.
+- Find Your Mat-ch (rebuild lane): the review page's step 1 still reads the cached live version 1.25.15 (config/fym-live-cache.json); the live page served 1.25.19 during the round-3 capture.
+- Comment MATCH auto-DM for this post is NOT created yet. Song sync is not locked (she lays Glamorous in herself).
 - LoveShackFancy Fleur is shown among the Oh My Mahjong matches because it sits in her Oh My Mahjong batch (#15).
+
+## Round 3 record
+- Review page republished Dec 10 11:18pm ET: version **1796962706-2095** (over 1796939237-280e). Her review doc was v577, done = true, last updated 16:23Z, no social taps: nothing of hers was touched. Old clips s/reelB.mp4, s/reelC.mp4 and the plum story were removed from the page. The review builder now shows two videos side by side under one approval (scripts/albumreview/build_review.py `videos`, review_template.html `.svids`).
+- HQ: hq/social v43 (only the Goat item, the Fri Dec 11 plan rows and the plan note changed; both captions are in the Goat item). posts/2026-12-11-year-of-the-goat-launch was not changed (her caption is the same).
+- Commits: e3bf6597 (carousel, story, middle post, colour card) + the round-3 reel/launch-pieces commit that carries this line.
+- Not done here, on purpose: nothing posted or scheduled, Planoly not touched, live site and Instagram not touched.
 
 ## Round 1 record (superseded)
 docs/social/year-of-the-goat-review.md (12:35pm creative review of v1) describes reel v2 and the 13-slide round-1 carousel; those files were replaced by this round. reel/v2 keeps only the approved end card (endcard.mp4, end.png), its cover and timeline.

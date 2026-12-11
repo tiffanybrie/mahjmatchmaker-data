@@ -1,0 +1,74 @@
+{
+ "scenes": {
+  "open": [
+   0.0,
+   2.6
+  ],
+  "faces": [
+   2.6,
+   6.6
+  ],
+  "backs": [
+   6.6,
+   10.4
+  ],
+  "chest": [
+   10.4,
+   15.0
+  ],
+  "heir": [
+   15.0,
+   18.2
+  ],
+  "mat": [
+   18.2,
+   22.8
+  ],
+  "field": [
+   22.8,
+   27.4
+  ],
+  "match": [
+   27.4,
+   36.4
+  ],
+  "cta": [
+   36.4,
+   44.0
+  ]
+ },
+ "body_s": 44.0,
+ "total_s": 51.0,
+ "match_cards_version": "B",
+ "end_card": "reel/v2/endcard.mp4 (approved, untouched)",
+ "omm_cards_in_her_order": [
+  "Year of the Goat",
+  "Anastasia",
+  "Flor de Oro",
+  "Chantilly",
+  "Vivara",
+  "Year of the Horse",
+  "Capri",
+  "Alys",
+  "Garden Party",
+  "Jade",
+  "Citrus Songbird",
+  "Vivienne",
+  "Peri-twinkle",
+  "Grand Bloom",
+  "Fleur",
+  "Lorelei",
+  "Birdie Pink",
+  "Goldie",
+  "Camellia",
+  "Larkspur",
+  "Amethyst"
+ ],
+ "fym_screens": [
+  "Year of the Goat + My Fair Mahjong Macaron Purple (her pick for the Goat mat)",
+  "Anastasia + Miss Mahjong Cornflower Blue Scalloped",
+  "Flor de Oro + My Fair Mahjong Macaron Pink",
+  "Chantilly + My Fair Mahjong Macaron Purple",
+  "Jade + Peace Love Mahjong Pink"
+ ]
+}
