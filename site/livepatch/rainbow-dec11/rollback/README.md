@@ -1,5 +1,5 @@
 # Rollback copies, rainbow site layer (Dec 11 2026)
-Taken from Squarespace Settings > Developer tools > Code Injection on Dec 11 2026 ~2:30am ET, BEFORE the RAINBOW-DEC11 block was added.
+Taken from Squarespace Settings > Developer tools > Code Injection on Dec 11 2026 ~2:05am ET, BEFORE the RAINBOW-DEC11 block was added.
 Verified byte-exact: SHA-256 of each file equals the SHA-256 of the CodeMirror value in the Squarespace editor.
 - code-injection-header-BEFORE.html (1350 chars) sha256 7a75893bd0eec2b8c1273a4816be682f03a73551dd99b06c974c1bc909c1f266
 - code-injection-footer-BEFORE.html (10850 chars) sha256 72fc7a4df0feb690001a5f93bc12fea2b11a4a5681dc31422b38f25a4c2f47b0
