@@ -214,3 +214,6 @@ Round 4 record: review page **1796963937-6de5** (over 1796963017-03ae; her doc d
 
 ## Round 1 record (superseded)
 docs/social/year-of-the-goat-review.md (12:35pm creative review of v1) describes reel v2 and the 13-slide round-1 carousel; those files were replaced by this round. reel/v2 keeps only the approved end card (endcard.mp4, end.png), its cover and timeline.
+
+## Reel v7 (Dec 11, FYM 1.25.20 live + new brand styling): assets/social/year-of-the-goat-launch/reel/v7/
+year-of-the-goat-reel.mp4 (50.5s, 9.98 Mbps, encode_hq.py CRF 8), story-link-preview.png, cover.jpg, timeline.json. Builder scripts/social/goat_r2/reel_v7.py (v6 untouched). Changed: OMM's own racks in the swipes (Anastasia + Oh My Mahjong Pink Quartz, Jade + Oh My Mahjong Hot Pink; both available in the app; r2/fym7 via fym_capture_v7.py at 3x); no flame-pink grounds (the "It's complicated" panel and ground are warm off-white #fdf8f3), navy ink #1f3a6b for text, "Your" #d6608c, navy Pair-pill buttons with a solid rainbow strip (Comment MATCH + the two CTA labels). Unchanged: end card, openers, timings. layout_lint: no text/link-zone failures; FOCAL LOW only in approved faces + chest scenes (same as v6).

@@ -1,0 +1,21 @@
+{
+ "app_version": "1.25.20",
+ "screens": [
+  {
+   "i": 0,
+   "mat": "Anastasia",
+   "racks": "Oh My Mahjong Pink Quartz",
+   "picked_mat": "Anastasia",
+   "picked_rack": "Oh My Mahjong Pink Quartz",
+   "img": "fym7/screen-0.jpg"
+  },
+  {
+   "i": 1,
+   "mat": "Jade",
+   "racks": "Oh My Mahjong Hot Pink",
+   "picked_mat": "Jade",
+   "picked_rack": "Oh My Mahjong Hot Pink",
+   "img": "fym7/screen-1.jpg"
+  }
+ ]
+}
