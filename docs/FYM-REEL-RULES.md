@@ -67,7 +67,7 @@ RULE for every reel/story video:
 - Frames go to the encoder losslessly (PNG / raw RGB pipe, never mjpeg/JPEG intermediates).
 - Encode ONCE: no re-encoding of joined clips. Join sections with the concat demuxer and `-c copy` (all sections encoded with identical settings), or render the whole timeline in one pass.
 - libx264, High profile, yuv420p, 1080x1920, 30fps, `-crf 15 -preset slow`, `-maxrate 20M -bufsize 40M`, `-movflags +faststart`, AAC only if there is audio.
-- Gate before delivery: ffprobe overall bitrate >= 8 Mbps for a 1080x1920 reel; look at 3 full-size frames of small text/edges at 100% zoom. Fail = re-render.
+- Gate before delivery: quality is set by CRF (CRF 8-12, single encode via scripts/social/reels/encode_hq.py), NOT by a bitrate number: reels of held stills compress small at any quality, so bitrate is only a warning (< 4 Mbps = look harder). The real gate: look at 3 full-size frames of small text/edges at 100% zoom; any softness, banding or blocking = re-render. (Main, Dec 11: settles the CRF-vs-8 Mbps conflict.)
 
 ## Story version of every reel = its own file with a LINK-STICKER ZONE (Tiffany Dec 10 11:53pm)
 Why: the reel is for reach; the STORY is what brands reshare and where viewers can tap a link (no comment needed). The link sticker stays on screen the whole time, so it needs a home that never covers anything.
