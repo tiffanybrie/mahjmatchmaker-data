@@ -88546,6 +88546,581 @@
 "tone": null,
 "src": "photo (faces half of the split, adds12518)",
 "back": "#bc7e4d"
+},
+"maven-teal-blue": {
+"sw": [
+[
+"#cacabb",
+0.317
+],
+[
+"#035375",
+0.253
+],
+[
+"#0e7191",
+0.247
+],
+[
+"#679197",
+0.149
+]
+],
+"tone": null,
+"src": "photo (listing photo, adds12521)",
+"back": "#167191"
+},
+"maven-turquoise": {
+"sw": [
+[
+"#c9c9c7",
+0.618
+],
+[
+"#4ab9b4",
+0.202
+],
+[
+"#b1c8d4",
+0.135
+]
+],
+"tone": null,
+"src": "photo (listing photo, adds12521)",
+"back": "#48bcb9"
+},
+"maven-black": {
+"sw": [
+[
+"#c9c9c4",
+0.701
+],
+[
+"#1d1c1d",
+0.142
+],
+[
+"#a2a5a9",
+0.069
+],
+[
+"#626861",
+0.067
+]
+],
+"tone": null,
+"src": "photo (listing photo, adds12521)",
+"back": "#262628"
+},
+"maven-lavender": {
+"sw": [
+[
+"#9c82ce",
+0.282
+],
+[
+"#c8c8d9",
+0.251
+],
+[
+"#b9a5d4",
+0.181
+],
+[
+"#785ba5",
+0.154
+],
+[
+"#527f53",
+0.085
+]
+],
+"tone": null,
+"src": "photo (listing photo, adds12521)",
+"back": "#a78ccf"
+},
+"maven-light-pink": {
+"sw": [
+[
+"#e0cecc",
+0.4
+],
+[
+"#e7abb0",
+0.318
+],
+[
+"#e58586",
+0.169
+]
+],
+"tone": null,
+"src": "photo (listing photo, adds12521)",
+"back": "#eaabad"
+},
+"maven-mauve": {
+"sw": [
+[
+"#d5cfcc",
+0.46
+],
+[
+"#b77a7c",
+0.319
+],
+[
+"#cba0a5",
+0.118
+]
+],
+"tone": null,
+"src": "photo (listing photo, adds12521)",
+"back": "#c2868a"
+},
+"maven-dark-pink": {
+"sw": [
+[
+"#e0cbcc",
+0.359
+],
+[
+"#d83658",
+0.209
+],
+[
+"#e76185",
+0.206
+],
+[
+"#e28da3",
+0.164
+]
+],
+"tone": null,
+"src": "photo (listing photo, adds12521)",
+"back": "#e57892"
+},
+"maven-butterscotch-yellow": {
+"sw": [
+[
+"#f5be1b",
+0.588
+],
+[
+"#dcd3c9",
+0.136
+],
+[
+"#f9daa1",
+0.119
+],
+[
+"#8b5055",
+0.057
+],
+[
+"#528456",
+0.051
+]
+],
+"tone": null,
+"src": "photo (listing photo, adds12521)",
+"back": "#fbc91b"
+},
+"maven-green": {
+"sw": [
+[
+"#c0cad3",
+0.651
+],
+[
+"#09a556",
+0.235
+]
+],
+"tone": null,
+"src": "photo (listing photo, adds12521)",
+"back": "#09a959"
+},
+"maven-light-blue": {
+"sw": [
+[
+"#5ebeeb",
+0.342
+],
+[
+"#bed3e2",
+0.3
+],
+[
+"#179dde",
+0.248
+],
+[
+"#46774f",
+0.07
+]
+],
+"tone": null,
+"src": "photo (listing photo, adds12521)",
+"back": "#5bbeec"
+},
+"maven-dark-pink-magenta-sparkle": {
+"sw": [
+[
+"#d3c7cd",
+0.526
+],
+[
+"#d51f77",
+0.228
+],
+[
+"#d32f48",
+0.105
+],
+[
+"#cf708b",
+0.093
+]
+],
+"tone": null,
+"src": "photo (listing photo, adds12521)",
+"back": "#d9447b"
+},
+"maven-burgundy-classic": {
+"sw": [
+[
+"#692829",
+0.418
+],
+[
+"#c7cdd2",
+0.189
+],
+[
+"#661219",
+0.138
+],
+[
+"#394c3c",
+0.103
+],
+[
+"#935c5e",
+0.077
+],
+[
+"#828a87",
+0.076
+]
+],
+"tone": null,
+"src": "photo (listing photo, adds12521)",
+"back": "#6d2a2c"
+},
+"maven-green-classic": {
+"sw": [
+[
+"#1b853f",
+0.536
+],
+[
+"#c5d0d7",
+0.202
+],
+[
+"#899a9a",
+0.096
+],
+[
+"#516259",
+0.073
+],
+[
+"#85b693",
+0.07
+]
+],
+"tone": null,
+"src": "photo (listing photo, adds12521)",
+"back": "#1e8741"
+},
+"maven-butter-yellow": {
+"sw": [
+[
+"#eee394",
+0.461
+],
+[
+"#ebe5b7",
+0.274
+],
+[
+"#ecd963",
+0.16
+]
+],
+"tone": null,
+"src": "photo (listing photo, adds12521)",
+"back": "#f0e595"
+},
+"maven-deep-sky-blue": {
+"sw": [
+[
+"#137cd5",
+0.496
+],
+[
+"#369de1",
+0.224
+],
+[
+"#adcae6",
+0.181
+]
+],
+"tone": null,
+"src": "photo (listing photo, adds12521)",
+"back": "#2f95e3"
+},
+"maven-mint-green-sparkle": {
+"sw": [
+[
+"#14b78b",
+0.64
+],
+[
+"#a4d7c8",
+0.192
+],
+[
+"#435b89",
+0.062
+],
+[
+"#acb6cb",
+0.051
+]
+],
+"tone": null,
+"src": "photo (listing photo, adds12521)",
+"back": "#19c198"
+},
+"maven-light-blue-sparkle": {
+"sw": [
+[
+"#5d93d0",
+0.326
+],
+[
+"#b9c6da",
+0.262
+],
+[
+"#3175bc",
+0.219
+],
+[
+"#1574d2",
+0.11
+],
+[
+"#7b8574",
+0.071
+]
+],
+"tone": null,
+"src": "photo (listing photo, adds12521)",
+"back": "#5791d3"
+},
+"maven-mediterranean-blue-sparkle": {
+"sw": [
+[
+"#0a6bd4",
+0.402
+],
+[
+"#aebfde",
+0.225
+],
+[
+"#0350c8",
+0.209
+],
+[
+"#4f7cc2",
+0.091
+]
+],
+"tone": null,
+"src": "photo (listing photo, adds12521)",
+"back": "#1374db"
+},
+"maven-black-with-pink-ink": {
+"sw": [
+[
+"#d1cec3",
+0.503
+],
+[
+"#151517",
+0.328
+],
+[
+"#3e403c",
+0.097
+]
+],
+"tone": null,
+"src": "photo (listing photo, adds12521)",
+"back": "#18191b"
+},
+"maven-blue-gray": {
+"sw": [
+[
+"#acd4e0",
+0.522
+],
+[
+"#91c5d5",
+0.254
+],
+[
+"#6dabb3",
+0.138
+]
+],
+"tone": null,
+"src": "photo (listing photo, adds12521)",
+"back": "#90c5d5"
+},
+"maven-emerald-jade-green": {
+"sw": [
+[
+"#126c3f",
+0.297
+],
+[
+"#1a5a38",
+0.274
+],
+[
+"#bccbc3",
+0.172
+],
+[
+"#619274",
+0.13
+],
+[
+"#013f14",
+0.104
+]
+],
+"tone": null,
+"src": "photo (listing photo, adds12521)",
+"back": "#1a6c44"
+},
+"maven-bubble-gum-pink": {
+"sw": [
+[
+"#efbcc6",
+0.685
+],
+[
+"#ed9da1",
+0.209
+]
+],
+"tone": null,
+"src": "photo (listing photo, adds12521)",
+"back": "#f2bcc9"
+},
+"maven-tangerine-orange": {
+"sw": [
+[
+"#f0740d",
+0.386
+],
+[
+"#fc8d08",
+0.325
+],
+[
+"#f7d4bb",
+0.112
+],
+[
+"#eca054",
+0.081
+],
+[
+"#686429",
+0.067
+]
+],
+"tone": null,
+"src": "photo (listing photo, adds12521)",
+"back": "#fb8d10"
+},
+"maven-royal-blue": {
+"sw": [
+[
+"#0454a7",
+0.413
+],
+[
+"#0b387f",
+0.197
+],
+[
+"#527eb6",
+0.158
+],
+[
+"#a1b7cf",
+0.147
+],
+[
+"#945c7d",
+0.051
+]
+],
+"tone": null,
+"src": "photo (listing photo, adds12521)",
+"back": "#2a62c3"
+},
+"maven-red": {
+"sw": [
+[
+"#9a0515",
+0.395
+],
+[
+"#d4c2c7",
+0.237
+],
+[
+"#b97f80",
+0.158
+],
+[
+"#b05157",
+0.102
+],
+[
+"#4c7456",
+0.054
+],
+[
+"#4c73b1",
+0.053
+]
+],
+"tone": null,
+"src": "photo (listing photo, adds12521)",
+"back": "#b3262c"
 }
 }
 }

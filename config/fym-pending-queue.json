@@ -233,6 +233,256 @@
    "url": "https://www.bamletsmahjong.com/products/flutter-bloom-watercolor-mahjong-mat-bright-colorway",
    "status": "pending photo flags",
    "source": "partner_launch_watch"
+  },
+  {
+   "added": "2026-12-11",
+   "brand": "Mah Jongg Maven",
+   "name": "Teal Blue tile set",
+   "kind": "tiles",
+   "holiday": false,
+   "url": "https://mahjonggmaven.com/product/3-layer-tiel-blue-with-light-pastel-ink-turquoise-pink-blue-engraved-and-hand-painted/",
+   "status": "staged in FYM 1.25.21 (fym-site-preview, not live until Main flips live.json after independent QA)",
+   "source": "maven release 1.25.21"
+  },
+  {
+   "added": "2026-12-11",
+   "brand": "Mah Jongg Maven",
+   "name": "Turquoise tile set",
+   "kind": "tiles",
+   "holiday": false,
+   "url": "https://mahjonggmaven.com/product/3-layer-turquoise-engraved-hand-painted-american-mah-jongg-tile-set/",
+   "status": "staged in FYM 1.25.21 (fym-site-preview, not live until Main flips live.json after independent QA)",
+   "source": "maven release 1.25.21"
+  },
+  {
+   "added": "2026-12-11",
+   "brand": "Mah Jongg Maven",
+   "name": "Black tile set",
+   "kind": "tiles",
+   "holiday": false,
+   "url": "https://mahjonggmaven.com/product/3-layer-black-engraved-hand-painted-american-mah-jongg-tile-set/",
+   "status": "staged in FYM 1.25.21 (fym-site-preview, not live until Main flips live.json after independent QA)",
+   "source": "maven release 1.25.21"
+  },
+  {
+   "added": "2026-12-11",
+   "brand": "Mah Jongg Maven",
+   "name": "Lavender tile set",
+   "kind": "tiles",
+   "holiday": false,
+   "url": "https://mahjonggmaven.com/product/3-layer-lavender-engraved-hand-painted-american-mah-jongg-tile-set/",
+   "status": "staged in FYM 1.25.21 (fym-site-preview, not live until Main flips live.json after independent QA)",
+   "source": "maven release 1.25.21"
+  },
+  {
+   "added": "2026-12-11",
+   "brand": "Mah Jongg Maven",
+   "name": "Light Pink tile set",
+   "kind": "tiles",
+   "holiday": false,
+   "url": "https://mahjonggmaven.com/product/3-layer-light-pink-engraved-hand-painted-american-mah-jongg-tile-set/",
+   "status": "staged in FYM 1.25.21 (fym-site-preview, not live until Main flips live.json after independent QA)",
+   "source": "maven release 1.25.21"
+  },
+  {
+   "added": "2026-12-11",
+   "brand": "Mah Jongg Maven",
+   "name": "Mauve tile set",
+   "kind": "tiles",
+   "holiday": false,
+   "url": "https://mahjonggmaven.com/product/3-layer-mauve-engraved-hand-painted-american-mah-jongg-tile-set/",
+   "status": "staged in FYM 1.25.21 (fym-site-preview, not live until Main flips live.json after independent QA)",
+   "source": "maven release 1.25.21"
+  },
+  {
+   "added": "2026-12-11",
+   "brand": "Mah Jongg Maven",
+   "name": "Dark Pink tile set",
+   "kind": "tiles",
+   "holiday": false,
+   "url": "https://mahjonggmaven.com/product/3-layer-dark-pink-engraved-handpainted-american-mah-jongg-tile-set/",
+   "status": "staged in FYM 1.25.21 (fym-site-preview, not live until Main flips live.json after independent QA)",
+   "source": "maven release 1.25.21"
+  },
+  {
+   "added": "2026-12-11",
+   "brand": "Mah Jongg Maven",
+   "name": "Butterscotch Yellow tile set",
+   "kind": "tiles",
+   "holiday": false,
+   "url": "https://mahjonggmaven.com/product/2-layer-butterscotch-yellow-engraved-and-handpainted-american-mah-jongg-set/",
+   "status": "staged in FYM 1.25.21 (fym-site-preview, not live until Main flips live.json after independent QA)",
+   "source": "maven release 1.25.21"
+  },
+  {
+   "added": "2026-12-11",
+   "brand": "Mah Jongg Maven",
+   "name": "Green tile set",
+   "kind": "tiles",
+   "holiday": false,
+   "url": "https://mahjonggmaven.com/product/2-layer-green-engraved-hand-painted-american-mah-jongg-tile-set/",
+   "status": "staged in FYM 1.25.21 (fym-site-preview, not live until Main flips live.json after independent QA)",
+   "source": "maven release 1.25.21"
+  },
+  {
+   "added": "2026-12-11",
+   "brand": "Mah Jongg Maven",
+   "name": "Light Blue tile set",
+   "kind": "tiles",
+   "holiday": false,
+   "url": "https://mahjonggmaven.com/product/2-layer-light-blue-engraved-hand-painted-american-mahjongg-tile-set/",
+   "status": "staged in FYM 1.25.21 (fym-site-preview, not live until Main flips live.json after independent QA)",
+   "source": "maven release 1.25.21"
+  },
+  {
+   "added": "2026-12-11",
+   "brand": "Mah Jongg Maven",
+   "name": "Dark Pink Magenta Sparkle tile set",
+   "kind": "tiles",
+   "holiday": false,
+   "url": "https://mahjonggmaven.com/product/3-layer-dark-pink-magenta-sparkle-tile-set/",
+   "status": "staged in FYM 1.25.21 (fym-site-preview, not live until Main flips live.json after independent QA)",
+   "source": "maven release 1.25.21"
+  },
+  {
+   "added": "2026-12-11",
+   "brand": "Mah Jongg Maven",
+   "name": "Burgundy Classic tile set",
+   "kind": "tiles",
+   "holiday": false,
+   "url": "https://mahjonggmaven.com/product/2-layer-burgandy-american-mah-jongg-tile-set-classic-traditional/",
+   "status": "staged in FYM 1.25.21 (fym-site-preview, not live until Main flips live.json after independent QA)",
+   "source": "maven release 1.25.21"
+  },
+  {
+   "added": "2026-12-11",
+   "brand": "Mah Jongg Maven",
+   "name": "Green Classic tile set",
+   "kind": "tiles",
+   "holiday": false,
+   "url": "https://mahjonggmaven.com/product/2-layer-green-mah-jongg-traditional-classic-tiles/",
+   "status": "staged in FYM 1.25.21 (fym-site-preview, not live until Main flips live.json after independent QA)",
+   "source": "maven release 1.25.21"
+  },
+  {
+   "added": "2026-12-11",
+   "brand": "Mah Jongg Maven",
+   "name": "Butter Yellow tile set",
+   "kind": "tiles",
+   "holiday": false,
+   "url": "https://mahjonggmaven.com/product/lemoncello-engraved-hand-painted-american-mahjong-tile-set/",
+   "status": "staged in FYM 1.25.21 (fym-site-preview, not live until Main flips live.json after independent QA)",
+   "source": "maven release 1.25.21"
+  },
+  {
+   "added": "2026-12-11",
+   "brand": "Mah Jongg Maven",
+   "name": "Deep Sky Blue tile set",
+   "kind": "tiles",
+   "holiday": false,
+   "url": "https://mahjonggmaven.com/product/deep-sky-blue-mahjong-tile-set-engraved-hand-painted/",
+   "status": "staged in FYM 1.25.21 (fym-site-preview, not live until Main flips live.json after independent QA)",
+   "source": "maven release 1.25.21"
+  },
+  {
+   "added": "2026-12-11",
+   "brand": "Mah Jongg Maven",
+   "name": "Mint Green Sparkle tile set",
+   "kind": "tiles",
+   "holiday": false,
+   "url": "https://mahjonggmaven.com/product/2-layer-mint-green-sparkle-mahjong-tile-set-engraved-hand-painted/",
+   "status": "staged in FYM 1.25.21 (fym-site-preview, not live until Main flips live.json after independent QA)",
+   "source": "maven release 1.25.21"
+  },
+  {
+   "added": "2026-12-11",
+   "brand": "Mah Jongg Maven",
+   "name": "Light Blue Sparkle tile set",
+   "kind": "tiles",
+   "holiday": false,
+   "url": "https://mahjonggmaven.com/product/2-layer-light-blue-sparkle-mahjong-tile-set-engraved-hand-painted/",
+   "status": "staged in FYM 1.25.21 (fym-site-preview, not live until Main flips live.json after independent QA)",
+   "source": "maven release 1.25.21"
+  },
+  {
+   "added": "2026-12-11",
+   "brand": "Mah Jongg Maven",
+   "name": "Mediterranean Blue Sparkle tile set",
+   "kind": "tiles",
+   "holiday": false,
+   "url": "https://mahjonggmaven.com/product/2-layer-mediterranean-blue-sparkle-mahjong-tile-set/",
+   "status": "staged in FYM 1.25.21 (fym-site-preview, not live until Main flips live.json after independent QA)",
+   "source": "maven release 1.25.21"
+  },
+  {
+   "added": "2026-12-11",
+   "brand": "Mah Jongg Maven",
+   "name": "Black with Pink Ink tile set",
+   "kind": "tiles",
+   "holiday": false,
+   "url": "https://mahjonggmaven.com/product/black-solids-dp-ink/",
+   "status": "staged in FYM 1.25.21 (fym-site-preview, not live until Main flips live.json after independent QA)",
+   "source": "maven release 1.25.21"
+  },
+  {
+   "added": "2026-12-11",
+   "brand": "Mah Jongg Maven",
+   "name": "Blue Gray tile set",
+   "kind": "tiles",
+   "holiday": false,
+   "url": "https://mahjonggmaven.com/product/hand-painted-blue-grey-tiles/",
+   "status": "staged in FYM 1.25.21 (fym-site-preview, not live until Main flips live.json after independent QA)",
+   "source": "maven release 1.25.21"
+  },
+  {
+   "added": "2026-12-11",
+   "brand": "Mah Jongg Maven",
+   "name": "Emerald Jade Green tile set",
+   "kind": "tiles",
+   "holiday": false,
+   "url": "https://mahjonggmaven.com/product/emerald-green-engraved-hand-painted-mah-jongg-set/",
+   "status": "staged in FYM 1.25.21 (fym-site-preview, not live until Main flips live.json after independent QA)",
+   "source": "maven release 1.25.21"
+  },
+  {
+   "added": "2026-12-11",
+   "brand": "Mah Jongg Maven",
+   "name": "Bubble Gum Pink tile set",
+   "kind": "tiles",
+   "holiday": false,
+   "url": "https://mahjonggmaven.com/product/bubble-gum-solids/",
+   "status": "staged in FYM 1.25.21 (fym-site-preview, not live until Main flips live.json after independent QA)",
+   "source": "maven release 1.25.21"
+  },
+  {
+   "added": "2026-12-11",
+   "brand": "Mah Jongg Maven",
+   "name": "Tangerine Orange tile set",
+   "kind": "tiles",
+   "holiday": false,
+   "url": "https://mahjonggmaven.com/product/hand-painted-tangerine-orange-mahjong-tiles/",
+   "status": "staged in FYM 1.25.21 (fym-site-preview, not live until Main flips live.json after independent QA)",
+   "source": "maven release 1.25.21"
+  },
+  {
+   "added": "2026-12-11",
+   "brand": "Mah Jongg Maven",
+   "name": "Royal Blue tile set",
+   "kind": "tiles",
+   "holiday": false,
+   "url": "https://mahjonggmaven.com/product/royal-blue-solids/",
+   "status": "staged in FYM 1.25.21 (fym-site-preview, not live until Main flips live.json after independent QA)",
+   "source": "maven release 1.25.21"
+  },
+  {
+   "added": "2026-12-11",
+   "brand": "Mah Jongg Maven",
+   "name": "Red tile set",
+   "kind": "tiles",
+   "holiday": false,
+   "url": "https://mahjonggmaven.com/product/the-artful-trio/",
+   "status": "staged in FYM 1.25.21 (fym-site-preview, not live until Main flips live.json after independent QA)",
+   "source": "maven release 1.25.21"
   }
  ]
 }

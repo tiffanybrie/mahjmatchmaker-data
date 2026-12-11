@@ -1889,5 +1889,105 @@
   "back": "#bc7e4d",
   "type": "solid",
   "src": "oak birchwood back measured on OMM's single wood tile in Tile_Yoga_a (Dec 9 2026); FYM set itself goes in with the next release (assets/tiles/goat-dec09); in FYM from 1.25.18 (Dec 10, adds12518)"
+ },
+ "maven-teal-blue": {
+  "back": "#167191",
+  "src": "Dec 11 v12521: median of the tile-body colour in the listing photo (isolated, shadow side excluded)"
+ },
+ "maven-turquoise": {
+  "back": "#48bcb9",
+  "src": "Dec 11 v12521: median of the tile-body colour in the listing photo (isolated, shadow side excluded)"
+ },
+ "maven-black": {
+  "back": "#262628",
+  "src": "Dec 11 v12521: median of the tile-body colour in the listing photo (isolated, shadow side excluded)"
+ },
+ "maven-lavender": {
+  "back": "#a78ccf",
+  "src": "Dec 11 v12521: median of the tile-body colour in the listing photo (isolated, shadow side excluded)"
+ },
+ "maven-light-pink": {
+  "back": "#eaabad",
+  "src": "Dec 11 v12521: median of the tile-body colour in the listing photo (isolated, shadow side excluded)"
+ },
+ "maven-mauve": {
+  "back": "#c2868a",
+  "src": "Dec 11 v12521: median of the tile-body colour in the listing photo (isolated, shadow side excluded)"
+ },
+ "maven-dark-pink": {
+  "back": "#e57892",
+  "src": "Dec 11 v12521: median of the tile-body colour in the listing photo (isolated, shadow side excluded)"
+ },
+ "maven-butterscotch-yellow": {
+  "back": "#fbc91b",
+  "src": "Dec 11 v12521: median of the tile-body colour in the listing photo (isolated, shadow side excluded)"
+ },
+ "maven-green": {
+  "back": "#09a959",
+  "src": "Dec 11 v12521: median of the tile-body colour in the listing photo (isolated, shadow side excluded)"
+ },
+ "maven-light-blue": {
+  "back": "#5bbeec",
+  "src": "Dec 11 v12521: median of the tile-body colour in the listing photo (isolated, shadow side excluded)"
+ },
+ "maven-dark-pink-magenta-sparkle": {
+  "back": "#d9447b",
+  "src": "Dec 11 v12521: median of the tile-body colour in the listing photo (isolated, shadow side excluded)"
+ },
+ "maven-burgundy-classic": {
+  "back": "#6d2a2c",
+  "src": "Dec 11 v12521: median of the tile-body colour in the listing photo (isolated, shadow side excluded)"
+ },
+ "maven-green-classic": {
+  "back": "#1e8741",
+  "src": "Dec 11 v12521: median of the tile-body colour in the listing photo (isolated, shadow side excluded)"
+ },
+ "maven-butter-yellow": {
+  "back": "#f0e595",
+  "src": "Dec 11 v12521: median of the tile-body colour in the listing photo (isolated, shadow side excluded)"
+ },
+ "maven-deep-sky-blue": {
+  "back": "#2f95e3",
+  "src": "Dec 11 v12521: median of the tile-body colour in the listing photo (isolated, shadow side excluded)"
+ },
+ "maven-mint-green-sparkle": {
+  "back": "#19c198",
+  "src": "Dec 11 v12521: median of the tile-body colour in the listing photo (isolated, shadow side excluded)"
+ },
+ "maven-light-blue-sparkle": {
+  "back": "#5791d3",
+  "src": "Dec 11 v12521: median of the tile-body colour in the listing photo (isolated, shadow side excluded)"
+ },
+ "maven-mediterranean-blue-sparkle": {
+  "back": "#1374db",
+  "src": "Dec 11 v12521: median of the tile-body colour in the listing photo (isolated, shadow side excluded)"
+ },
+ "maven-black-with-pink-ink": {
+  "back": "#18191b",
+  "src": "Dec 11 v12521: median of the tile-body colour in the listing photo (isolated, shadow side excluded)"
+ },
+ "maven-blue-gray": {
+  "back": "#90c5d5",
+  "src": "Dec 11 v12521: median of the tile-body colour in the listing photo (isolated, shadow side excluded)"
+ },
+ "maven-emerald-jade-green": {
+  "back": "#1a6c44",
+  "src": "Dec 11 v12521: median of the tile-body colour in the listing photo (isolated, shadow side excluded)"
+ },
+ "maven-bubble-gum-pink": {
+  "back": "#f2bcc9",
+  "src": "Dec 11 v12521: median of the tile-body colour in the listing photo (isolated, shadow side excluded)"
+ },
+ "maven-tangerine-orange": {
+  "back": "#fb8d10",
+  "src": "Dec 11 v12521: median of the tile-body colour in the listing photo (isolated, shadow side excluded)"
+ },
+ "maven-royal-blue": {
+  "back": "#2a62c3",
+  "src": "Dec 11 v12521: median of the tile-body colour in the listing photo (isolated, shadow side excluded)"
+ },
+ "maven-red": {
+  "back": "#b3262c",
+  "src": "Dec 11 v12521: median of the tile-body colour in the listing photo (isolated, shadow side excluded)"
  }
 }

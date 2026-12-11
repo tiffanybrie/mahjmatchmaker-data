@@ -1,0 +1,716 @@
+{
+ "_about": "FYM 1.25.21 Dec 11 2026: Mah Jongg Maven (WooCommerce, code MAHJMATCH 5%, scope: not NMJL cards or custom jokers) tile sets, catalog sets (m=[]). Tiffany Nov 11 5:27pm rules (config/curated-brands.json tile_rules): in-stock single-colour sets only; no novelty/character sets, no multi-colour or bundles, Classic Ivory skipped, 2-layer dropped where an identical in-stock 3-layer colour exists; photo quality is the cutoff (clean bright photos in, gray/low-light/lifestyle photos held in config/maven-photo-cleanup.json). Links = the product page (code-site route, no auto-apply coupon URL is verified for WooCommerce); the card shows Code MAHJMATCH.",
+ "made": "2026-12-11",
+ "tiles": [
+  {
+   "key": "mahjonggmaven.com/3-layer-tiel-blue-with-light-pastel-ink-turquoise-pink-blue-engraved-and-hand-painted",
+   "slug": "maven-teal-blue",
+   "name": "Teal Blue",
+   "bn": "Mah Jongg Maven",
+   "u": "https://mahjonggmaven.com/product/3-layer-tiel-blue-with-light-pastel-ink-turquoise-pink-blue-engraved-and-hand-painted/",
+   "u0": "https://mahjonggmaven.com/product/3-layer-tiel-blue-with-light-pastel-ink-turquoise-pink-blue-engraved-and-hand-painted/",
+   "dc": "https://mahjmatchmaker.com/mah-jongg-maven-discount-code",
+   "pa": true,
+   "img": "assets/tiles/maven/maven-teal-blue.jpg",
+   "tc": "#167191",
+   "group": [
+    "Blue"
+   ],
+   "back": {
+    "b": "#167191",
+    "b_why": "median of the tile-body colour in the listing photo (isolated, shadow side excluded)"
+   },
+   "pt": [
+    250.0,
+    237.5,
+    1
+   ],
+   "pre": 0,
+   "oos": 0,
+   "hol": false,
+   "listing_title": "3 Layer Teal Blue Jelly style with Light Pastel Ink (Turquoise  Pink, Blue). Engraved and Hand Painted"
+  },
+  {
+   "key": "mahjonggmaven.com/3-layer-turquoise-engraved-hand-painted-american-mah-jongg-tile-set",
+   "slug": "maven-turquoise",
+   "name": "Turquoise",
+   "bn": "Mah Jongg Maven",
+   "u": "https://mahjonggmaven.com/product/3-layer-turquoise-engraved-hand-painted-american-mah-jongg-tile-set/",
+   "u0": "https://mahjonggmaven.com/product/3-layer-turquoise-engraved-hand-painted-american-mah-jongg-tile-set/",
+   "dc": "https://mahjmatchmaker.com/mah-jongg-maven-discount-code",
+   "pa": true,
+   "img": "assets/tiles/maven/maven-turquoise.jpg",
+   "tc": "#48bcb9",
+   "group": [
+    "Blue"
+   ],
+   "back": {
+    "b": "#48bcb9",
+    "b_why": "median of the tile-body colour in the listing photo (isolated, shadow side excluded)"
+   },
+   "pt": [
+    250.0,
+    237.5,
+    1
+   ],
+   "pre": 0,
+   "oos": 0,
+   "hol": false,
+   "listing_title": "3 Layer Turquoise Engraved & Hand Painted American Mah Jongg tile set"
+  },
+  {
+   "key": "mahjonggmaven.com/3-layer-black-engraved-hand-painted-american-mah-jongg-tile-set",
+   "slug": "maven-black",
+   "name": "Black",
+   "bn": "Mah Jongg Maven",
+   "u": "https://mahjonggmaven.com/product/3-layer-black-engraved-hand-painted-american-mah-jongg-tile-set/",
+   "u0": "https://mahjonggmaven.com/product/3-layer-black-engraved-hand-painted-american-mah-jongg-tile-set/",
+   "dc": "https://mahjmatchmaker.com/mah-jongg-maven-discount-code",
+   "pa": true,
+   "img": "assets/tiles/maven/maven-black.jpg",
+   "tc": "#262628",
+   "group": [
+    "Blue"
+   ],
+   "back": {
+    "b": "#262628",
+    "b_why": "median of the tile-body colour in the listing photo (isolated, shadow side excluded)"
+   },
+   "pt": [
+    250.0,
+    237.5,
+    1
+   ],
+   "pre": 0,
+   "oos": 0,
+   "hol": false,
+   "listing_title": "3 Layer Black Engraved & Hand Painted American Mah Jongg tile set"
+  },
+  {
+   "key": "mahjonggmaven.com/3-layer-lavender-engraved-hand-painted-american-mah-jongg-tile-set",
+   "slug": "maven-lavender",
+   "name": "Lavender",
+   "bn": "Mah Jongg Maven",
+   "u": "https://mahjonggmaven.com/product/3-layer-lavender-engraved-hand-painted-american-mah-jongg-tile-set/",
+   "u0": "https://mahjonggmaven.com/product/3-layer-lavender-engraved-hand-painted-american-mah-jongg-tile-set/",
+   "dc": "https://mahjmatchmaker.com/mah-jongg-maven-discount-code",
+   "pa": true,
+   "img": "assets/tiles/maven/maven-lavender.jpg",
+   "tc": "#a78ccf",
+   "group": [
+    "Purple"
+   ],
+   "back": {
+    "b": "#a78ccf",
+    "b_why": "median of the tile-body colour in the listing photo (isolated, shadow side excluded)"
+   },
+   "pt": [
+    275.0,
+    261.25,
+    1
+   ],
+   "pre": 0,
+   "oos": 0,
+   "hol": false,
+   "listing_title": "3 Layer Lavender Engraved Hand Painted American Mah Jongg tile set"
+  },
+  {
+   "key": "mahjonggmaven.com/3-layer-light-pink-engraved-hand-painted-american-mah-jongg-tile-set",
+   "slug": "maven-light-pink",
+   "name": "Light Pink",
+   "bn": "Mah Jongg Maven",
+   "u": "https://mahjonggmaven.com/product/3-layer-light-pink-engraved-hand-painted-american-mah-jongg-tile-set/",
+   "u0": "https://mahjonggmaven.com/product/3-layer-light-pink-engraved-hand-painted-american-mah-jongg-tile-set/",
+   "dc": "https://mahjmatchmaker.com/mah-jongg-maven-discount-code",
+   "pa": true,
+   "img": "assets/tiles/maven/maven-light-pink.jpg",
+   "tc": "#eaabad",
+   "group": [
+    "Pink"
+   ],
+   "back": {
+    "b": "#eaabad",
+    "b_why": "median of the tile-body colour in the listing photo (isolated, shadow side excluded)"
+   },
+   "pt": [
+    250.0,
+    237.5,
+    1
+   ],
+   "pre": 0,
+   "oos": 0,
+   "hol": false,
+   "listing_title": "3 Layer Light Pink-Engraved & Hand Painted American Mah Jongg tile set"
+  },
+  {
+   "key": "mahjonggmaven.com/3-layer-mauve-engraved-hand-painted-american-mah-jongg-tile-set",
+   "slug": "maven-mauve",
+   "name": "Mauve",
+   "bn": "Mah Jongg Maven",
+   "u": "https://mahjonggmaven.com/product/3-layer-mauve-engraved-hand-painted-american-mah-jongg-tile-set/",
+   "u0": "https://mahjonggmaven.com/product/3-layer-mauve-engraved-hand-painted-american-mah-jongg-tile-set/",
+   "dc": "https://mahjmatchmaker.com/mah-jongg-maven-discount-code",
+   "pa": true,
+   "img": "assets/tiles/maven/maven-mauve.jpg",
+   "tc": "#c2868a",
+   "group": [
+    "Pink"
+   ],
+   "back": {
+    "b": "#c2868a",
+    "b_why": "median of the tile-body colour in the listing photo (isolated, shadow side excluded)"
+   },
+   "pt": [
+    250.0,
+    237.5,
+    1
+   ],
+   "pre": 0,
+   "oos": 0,
+   "hol": false,
+   "listing_title": "3 Layer Mauve- Engraved & Hand Painted American Mah Jongg tile set"
+  },
+  {
+   "key": "mahjonggmaven.com/3-layer-dark-pink-engraved-handpainted-american-mah-jongg-tile-set",
+   "slug": "maven-dark-pink",
+   "name": "Dark Pink",
+   "bn": "Mah Jongg Maven",
+   "u": "https://mahjonggmaven.com/product/3-layer-dark-pink-engraved-handpainted-american-mah-jongg-tile-set/",
+   "u0": "https://mahjonggmaven.com/product/3-layer-dark-pink-engraved-handpainted-american-mah-jongg-tile-set/",
+   "dc": "https://mahjmatchmaker.com/mah-jongg-maven-discount-code",
+   "pa": true,
+   "img": "assets/tiles/maven/maven-dark-pink.jpg",
+   "tc": "#e57892",
+   "group": [
+    "Pink"
+   ],
+   "back": {
+    "b": "#e57892",
+    "b_why": "median of the tile-body colour in the listing photo (isolated, shadow side excluded)"
+   },
+   "pt": [
+    275.0,
+    261.25,
+    1
+   ],
+   "pre": 0,
+   "oos": 0,
+   "hol": false,
+   "listing_title": "3 Layer Dark Pink- Engraved Handpainted American Mah Jongg tile set"
+  },
+  {
+   "key": "mahjonggmaven.com/2-layer-butterscotch-yellow-engraved-and-handpainted-american-mah-jongg-set",
+   "slug": "maven-butterscotch-yellow",
+   "name": "Butterscotch Yellow",
+   "bn": "Mah Jongg Maven",
+   "u": "https://mahjonggmaven.com/product/2-layer-butterscotch-yellow-engraved-and-handpainted-american-mah-jongg-set/",
+   "u0": "https://mahjonggmaven.com/product/2-layer-butterscotch-yellow-engraved-and-handpainted-american-mah-jongg-set/",
+   "dc": "https://mahjmatchmaker.com/mah-jongg-maven-discount-code",
+   "pa": true,
+   "img": "assets/tiles/maven/maven-butterscotch-yellow.jpg",
+   "tc": "#fbc91b",
+   "group": [
+    "Yellow & Orange"
+   ],
+   "back": {
+    "b": "#fbc91b",
+    "b_why": "median of the tile-body colour in the listing photo (isolated, shadow side excluded)"
+   },
+   "pt": [
+    225.0,
+    213.75,
+    1
+   ],
+   "pre": 0,
+   "oos": 0,
+   "hol": false,
+   "listing_title": "2 Layer Butterscotch Yellow- Engraved  and  Handpainted American Mah Jongg set"
+  },
+  {
+   "key": "mahjonggmaven.com/2-layer-green-engraved-hand-painted-american-mah-jongg-tile-set",
+   "slug": "maven-green",
+   "name": "Green",
+   "bn": "Mah Jongg Maven",
+   "u": "https://mahjonggmaven.com/product/2-layer-green-engraved-hand-painted-american-mah-jongg-tile-set/",
+   "u0": "https://mahjonggmaven.com/product/2-layer-green-engraved-hand-painted-american-mah-jongg-tile-set/",
+   "dc": "https://mahjmatchmaker.com/mah-jongg-maven-discount-code",
+   "pa": true,
+   "img": "assets/tiles/maven/maven-green.jpg",
+   "tc": "#09a959",
+   "group": [
+    "Green"
+   ],
+   "back": {
+    "b": "#09a959",
+    "b_why": "median of the tile-body colour in the listing photo (isolated, shadow side excluded)"
+   },
+   "pt": [
+    225.0,
+    213.75,
+    1
+   ],
+   "pre": 0,
+   "oos": 0,
+   "hol": false,
+   "listing_title": "2 Layer Green- Engraved  and Hand Painted American Mah Jongg tile set"
+  },
+  {
+   "key": "mahjonggmaven.com/2-layer-light-blue-engraved-hand-painted-american-mahjongg-tile-set",
+   "slug": "maven-light-blue",
+   "name": "Light Blue",
+   "bn": "Mah Jongg Maven",
+   "u": "https://mahjonggmaven.com/product/2-layer-light-blue-engraved-hand-painted-american-mahjongg-tile-set/",
+   "u0": "https://mahjonggmaven.com/product/2-layer-light-blue-engraved-hand-painted-american-mahjongg-tile-set/",
+   "dc": "https://mahjmatchmaker.com/mah-jongg-maven-discount-code",
+   "pa": true,
+   "img": "assets/tiles/maven/maven-light-blue.jpg",
+   "tc": "#5bbeec",
+   "group": [
+    "Blue"
+   ],
+   "back": {
+    "b": "#5bbeec",
+    "b_why": "median of the tile-body colour in the listing photo (isolated, shadow side excluded)"
+   },
+   "pt": [
+    250.0,
+    237.5,
+    1
+   ],
+   "pre": 0,
+   "oos": 0,
+   "hol": false,
+   "listing_title": "2 Layer Light Blue- Engraved and Hand Painted American MahJongg tile set"
+  },
+  {
+   "key": "mahjonggmaven.com/3-layer-dark-pink-magenta-sparkle-tile-set",
+   "slug": "maven-dark-pink-magenta-sparkle",
+   "name": "Dark Pink Magenta Sparkle",
+   "bn": "Mah Jongg Maven",
+   "u": "https://mahjonggmaven.com/product/3-layer-dark-pink-magenta-sparkle-tile-set/",
+   "u0": "https://mahjonggmaven.com/product/3-layer-dark-pink-magenta-sparkle-tile-set/",
+   "dc": "https://mahjmatchmaker.com/mah-jongg-maven-discount-code",
+   "pa": true,
+   "img": "assets/tiles/maven/maven-dark-pink-magenta-sparkle.jpg",
+   "tc": "#d9447b",
+   "group": [
+    "Pink"
+   ],
+   "back": {
+    "b": "#d9447b",
+    "b_why": "median of the tile-body colour in the listing photo (isolated, shadow side excluded)"
+   },
+   "pt": [
+    250.0,
+    237.5,
+    1
+   ],
+   "pre": 0,
+   "oos": 0,
+   "hol": false,
+   "listing_title": "3 Layer Dark Pink/Magenta Sparkle Tile set"
+  },
+  {
+   "key": "mahjonggmaven.com/2-layer-burgandy-american-mah-jongg-tile-set-classic-traditional",
+   "slug": "maven-burgundy-classic",
+   "name": "Burgundy Classic",
+   "bn": "Mah Jongg Maven",
+   "u": "https://mahjonggmaven.com/product/2-layer-burgandy-american-mah-jongg-tile-set-classic-traditional/",
+   "u0": "https://mahjonggmaven.com/product/2-layer-burgandy-american-mah-jongg-tile-set-classic-traditional/",
+   "dc": "https://mahjmatchmaker.com/mah-jongg-maven-discount-code",
+   "pa": true,
+   "img": "assets/tiles/maven/maven-burgundy-classic.jpg",
+   "tc": "#6d2a2c",
+   "group": [
+    "Red"
+   ],
+   "back": {
+    "b": "#6d2a2c",
+    "b_why": "median of the tile-body colour in the listing photo (isolated, shadow side excluded)"
+   },
+   "pt": [
+    85.0,
+    80.75,
+    1
+   ],
+   "pre": 0,
+   "oos": 0,
+   "hol": false,
+   "listing_title": "2 Layer Burgundy American Mah Jongg Tile set (classic/traditional)"
+  },
+  {
+   "key": "mahjonggmaven.com/2-layer-green-mah-jongg-traditional-classic-tiles",
+   "slug": "maven-green-classic",
+   "name": "Green Classic",
+   "bn": "Mah Jongg Maven",
+   "u": "https://mahjonggmaven.com/product/2-layer-green-mah-jongg-traditional-classic-tiles/",
+   "u0": "https://mahjonggmaven.com/product/2-layer-green-mah-jongg-traditional-classic-tiles/",
+   "dc": "https://mahjmatchmaker.com/mah-jongg-maven-discount-code",
+   "pa": true,
+   "img": "assets/tiles/maven/maven-green-classic.jpg",
+   "tc": "#1e8741",
+   "group": [
+    "Green"
+   ],
+   "back": {
+    "b": "#1e8741",
+    "b_why": "median of the tile-body colour in the listing photo (isolated, shadow side excluded)"
+   },
+   "pt": [
+    85.0,
+    80.75,
+    1
+   ],
+   "pre": 0,
+   "oos": 0,
+   "hol": false,
+   "listing_title": "2 Layer Green Mah Jongg  traditional classic tiles"
+  },
+  {
+   "key": "mahjonggmaven.com/lemoncello-engraved-hand-painted-american-mahjong-tile-set",
+   "slug": "maven-butter-yellow",
+   "name": "Butter Yellow",
+   "bn": "Mah Jongg Maven",
+   "u": "https://mahjonggmaven.com/product/lemoncello-engraved-hand-painted-american-mahjong-tile-set/",
+   "u0": "https://mahjonggmaven.com/product/lemoncello-engraved-hand-painted-american-mahjong-tile-set/",
+   "dc": "https://mahjmatchmaker.com/mah-jongg-maven-discount-code",
+   "pa": true,
+   "img": "assets/tiles/maven/maven-butter-yellow.jpg",
+   "tc": "#f0e595",
+   "group": [
+    "Yellow & Orange"
+   ],
+   "back": {
+    "b": "#f0e595",
+    "b_why": "median of the tile-body colour in the listing photo (isolated, shadow side excluded)"
+   },
+   "pt": [
+    250.0,
+    237.5,
+    1
+   ],
+   "pre": 0,
+   "oos": 0,
+   "hol": false,
+   "listing_title": "Butter Yellow Engraved & Hand Painted American MahJong tile set"
+  },
+  {
+   "key": "mahjonggmaven.com/deep-sky-blue-mahjong-tile-set-engraved-hand-painted",
+   "slug": "maven-deep-sky-blue",
+   "name": "Deep Sky Blue",
+   "bn": "Mah Jongg Maven",
+   "u": "https://mahjonggmaven.com/product/deep-sky-blue-mahjong-tile-set-engraved-hand-painted/",
+   "u0": "https://mahjonggmaven.com/product/deep-sky-blue-mahjong-tile-set-engraved-hand-painted/",
+   "dc": "https://mahjmatchmaker.com/mah-jongg-maven-discount-code",
+   "pa": true,
+   "img": "assets/tiles/maven/maven-deep-sky-blue.jpg",
+   "tc": "#2f95e3",
+   "group": [
+    "Blue"
+   ],
+   "back": {
+    "b": "#2f95e3",
+    "b_why": "median of the tile-body colour in the listing photo (isolated, shadow side excluded)"
+   },
+   "pt": [
+    250.0,
+    237.5,
+    1
+   ],
+   "pre": 0,
+   "oos": 0,
+   "hol": false,
+   "listing_title": "Deep Sky Blue MahJong tile set, Engraved & Hand Painted"
+  },
+  {
+   "key": "mahjonggmaven.com/2-layer-mint-green-sparkle-mahjong-tile-set-engraved-hand-painted",
+   "slug": "maven-mint-green-sparkle",
+   "name": "Mint Green Sparkle",
+   "bn": "Mah Jongg Maven",
+   "u": "https://mahjonggmaven.com/product/2-layer-mint-green-sparkle-mahjong-tile-set-engraved-hand-painted/",
+   "u0": "https://mahjonggmaven.com/product/2-layer-mint-green-sparkle-mahjong-tile-set-engraved-hand-painted/",
+   "dc": "https://mahjmatchmaker.com/mah-jongg-maven-discount-code",
+   "pa": true,
+   "img": "assets/tiles/maven/maven-mint-green-sparkle.jpg",
+   "tc": "#19c198",
+   "group": [
+    "Green"
+   ],
+   "back": {
+    "b": "#19c198",
+    "b_why": "median of the tile-body colour in the listing photo (isolated, shadow side excluded)"
+   },
+   "pt": [
+    175.0,
+    166.25,
+    1
+   ],
+   "pre": 0,
+   "oos": 0,
+   "hol": false,
+   "listing_title": "2 layer Mint Green Sparkle Mahjong tile set, Engraved Hand Painted"
+  },
+  {
+   "key": "mahjonggmaven.com/2-layer-light-blue-sparkle-mahjong-tile-set-engraved-hand-painted",
+   "slug": "maven-light-blue-sparkle",
+   "name": "Light Blue Sparkle",
+   "bn": "Mah Jongg Maven",
+   "u": "https://mahjonggmaven.com/product/2-layer-light-blue-sparkle-mahjong-tile-set-engraved-hand-painted/",
+   "u0": "https://mahjonggmaven.com/product/2-layer-light-blue-sparkle-mahjong-tile-set-engraved-hand-painted/",
+   "dc": "https://mahjmatchmaker.com/mah-jongg-maven-discount-code",
+   "pa": true,
+   "img": "assets/tiles/maven/maven-light-blue-sparkle.jpg",
+   "tc": "#5791d3",
+   "group": [
+    "Blue"
+   ],
+   "back": {
+    "b": "#5791d3",
+    "b_why": "median of the tile-body colour in the listing photo (isolated, shadow side excluded)"
+   },
+   "pt": [
+    195.0,
+    185.25,
+    1
+   ],
+   "pre": 0,
+   "oos": 0,
+   "hol": false,
+   "listing_title": "2 Layer Light Blue Sparkle American Mahjong tile set, Engraved  Hand Painted",
+   "bf": [
+    0.5,
+    0.6
+   ],
+   "bf_why": "tiles sit low in the listing photo: match-card band anchored lower (gate [45])"
+  },
+  {
+   "key": "mahjonggmaven.com/2-layer-mediterranean-blue-sparkle-mahjong-tile-set",
+   "slug": "maven-mediterranean-blue-sparkle",
+   "name": "Mediterranean Blue Sparkle",
+   "bn": "Mah Jongg Maven",
+   "u": "https://mahjonggmaven.com/product/2-layer-mediterranean-blue-sparkle-mahjong-tile-set/",
+   "u0": "https://mahjonggmaven.com/product/2-layer-mediterranean-blue-sparkle-mahjong-tile-set/",
+   "dc": "https://mahjmatchmaker.com/mah-jongg-maven-discount-code",
+   "pa": true,
+   "img": "assets/tiles/maven/maven-mediterranean-blue-sparkle.jpg",
+   "tc": "#1374db",
+   "group": [
+    "Blue"
+   ],
+   "back": {
+    "b": "#1374db",
+    "b_why": "median of the tile-body colour in the listing photo (isolated, shadow side excluded)"
+   },
+   "pt": [
+    195.0,
+    185.25,
+    1
+   ],
+   "pre": 0,
+   "oos": 0,
+   "hol": false,
+   "listing_title": "2 Layer Mediterranean Blue Sparkle Mahjong Tile set"
+  },
+  {
+   "key": "mahjonggmaven.com/black-solids-dp-ink",
+   "slug": "maven-black-with-pink-ink",
+   "name": "Black with Pink Ink",
+   "bn": "Mah Jongg Maven",
+   "u": "https://mahjonggmaven.com/product/black-solids-dp-ink/",
+   "u0": "https://mahjonggmaven.com/product/black-solids-dp-ink/",
+   "dc": "https://mahjmatchmaker.com/mah-jongg-maven-discount-code",
+   "pa": true,
+   "img": "assets/tiles/maven/maven-black-with-pink-ink.jpg",
+   "tc": "#18191b",
+   "group": [
+    "Blue"
+   ],
+   "back": {
+    "b": "#18191b",
+    "b_why": "median of the tile-body colour in the listing photo (isolated, shadow side excluded)"
+   },
+   "pt": [
+    250.0,
+    237.5,
+    1
+   ],
+   "pre": 0,
+   "oos": 0,
+   "hol": false,
+   "listing_title": "Black Solid Engraved and Hand Painted with  Pink  Ink- American Mah Jongg tile set"
+  },
+  {
+   "key": "mahjonggmaven.com/hand-painted-blue-grey-tiles",
+   "slug": "maven-blue-gray",
+   "name": "Blue Gray",
+   "bn": "Mah Jongg Maven",
+   "u": "https://mahjonggmaven.com/product/hand-painted-blue-grey-tiles/",
+   "u0": "https://mahjonggmaven.com/product/hand-painted-blue-grey-tiles/",
+   "dc": "https://mahjmatchmaker.com/mah-jongg-maven-discount-code",
+   "pa": true,
+   "img": "assets/tiles/maven/maven-blue-gray.jpg",
+   "tc": "#90c5d5",
+   "group": [
+    "Blue"
+   ],
+   "back": {
+    "b": "#90c5d5",
+    "b_why": "median of the tile-body colour in the listing photo (isolated, shadow side excluded)"
+   },
+   "pt": [
+    250.0,
+    237.5,
+    1
+   ],
+   "pre": 0,
+   "oos": 0,
+   "hol": false,
+   "listing_title": "Hand Painted Blue Gray MahJongg Tile set"
+  },
+  {
+   "key": "mahjonggmaven.com/emerald-green-engraved-hand-painted-mah-jongg-set",
+   "slug": "maven-emerald-jade-green",
+   "name": "Emerald Jade Green",
+   "bn": "Mah Jongg Maven",
+   "u": "https://mahjonggmaven.com/product/emerald-green-engraved-hand-painted-mah-jongg-set/",
+   "u0": "https://mahjonggmaven.com/product/emerald-green-engraved-hand-painted-mah-jongg-set/",
+   "dc": "https://mahjmatchmaker.com/mah-jongg-maven-discount-code",
+   "pa": true,
+   "img": "assets/tiles/maven/maven-emerald-jade-green.jpg",
+   "tc": "#1a6c44",
+   "group": [
+    "Green"
+   ],
+   "back": {
+    "b": "#1a6c44",
+    "b_why": "median of the tile-body colour in the listing photo (isolated, shadow side excluded)"
+   },
+   "pt": [
+    250.0,
+    237.5,
+    1
+   ],
+   "pre": 0,
+   "oos": 0,
+   "hol": false,
+   "listing_title": "Emerald Jade Green  Engraved & Hand Painted Mah Jongg Set"
+  },
+  {
+   "key": "mahjonggmaven.com/bubble-gum-solids",
+   "slug": "maven-bubble-gum-pink",
+   "name": "Bubble Gum Pink",
+   "bn": "Mah Jongg Maven",
+   "u": "https://mahjonggmaven.com/product/bubble-gum-solids/",
+   "u0": "https://mahjonggmaven.com/product/bubble-gum-solids/",
+   "dc": "https://mahjmatchmaker.com/mah-jongg-maven-discount-code",
+   "pa": true,
+   "img": "assets/tiles/maven/maven-bubble-gum-pink.jpg",
+   "tc": "#f2bcc9",
+   "group": [
+    "Pink"
+   ],
+   "back": {
+    "b": "#f2bcc9",
+    "b_why": "median of the tile-body colour in the listing photo (isolated, shadow side excluded)"
+   },
+   "pt": [
+    250.0,
+    237.5,
+    1
+   ],
+   "pre": 0,
+   "oos": 0,
+   "hol": false,
+   "listing_title": "Bubble Gum Solids"
+  },
+  {
+   "key": "mahjonggmaven.com/hand-painted-tangerine-orange-mahjong-tiles",
+   "slug": "maven-tangerine-orange",
+   "name": "Tangerine Orange",
+   "bn": "Mah Jongg Maven",
+   "u": "https://mahjonggmaven.com/product/hand-painted-tangerine-orange-mahjong-tiles/",
+   "u0": "https://mahjonggmaven.com/product/hand-painted-tangerine-orange-mahjong-tiles/",
+   "dc": "https://mahjmatchmaker.com/mah-jongg-maven-discount-code",
+   "pa": true,
+   "img": "assets/tiles/maven/maven-tangerine-orange.jpg",
+   "tc": "#fb8d10",
+   "group": [
+    "Yellow & Orange"
+   ],
+   "back": {
+    "b": "#fb8d10",
+    "b_why": "median of the tile-body colour in the listing photo (isolated, shadow side excluded)"
+   },
+   "pt": [
+    250.0,
+    237.5,
+    1
+   ],
+   "pre": 0,
+   "oos": 0,
+   "hol": false,
+   "listing_title": "Hand Painted Tangerine/ Orange Mahjongg Tiles"
+  },
+  {
+   "key": "mahjonggmaven.com/royal-blue-solids",
+   "slug": "maven-royal-blue",
+   "name": "Royal Blue",
+   "bn": "Mah Jongg Maven",
+   "u": "https://mahjonggmaven.com/product/royal-blue-solids/",
+   "u0": "https://mahjonggmaven.com/product/royal-blue-solids/",
+   "dc": "https://mahjmatchmaker.com/mah-jongg-maven-discount-code",
+   "pa": true,
+   "img": "assets/tiles/maven/maven-royal-blue.jpg",
+   "tc": "#2a62c3",
+   "group": [
+    "Blue"
+   ],
+   "back": {
+    "b": "#2a62c3",
+    "b_why": "median of the tile-body colour in the listing photo (isolated, shadow side excluded)"
+   },
+   "pt": [
+    250.0,
+    237.5,
+    1
+   ],
+   "pre": 0,
+   "oos": 0,
+   "hol": false,
+   "listing_title": "Royal Blue Solids Engraved & Hand Painted"
+  },
+  {
+   "key": "mahjonggmaven.com/the-artful-trio",
+   "slug": "maven-red",
+   "name": "Red",
+   "bn": "Mah Jongg Maven",
+   "u": "https://mahjonggmaven.com/product/the-artful-trio/",
+   "u0": "https://mahjonggmaven.com/product/the-artful-trio/",
+   "dc": "https://mahjmatchmaker.com/mah-jongg-maven-discount-code",
+   "pa": true,
+   "img": "assets/tiles/maven/maven-red.jpg",
+   "tc": "#b3262c",
+   "group": [
+    "Red"
+   ],
+   "back": {
+    "b": "#b3262c",
+    "b_why": "median of the tile-body colour in the listing photo (isolated, shadow side excluded)"
+   },
+   "pt": [
+    250.0,
+    237.5,
+    1
+   ],
+   "pre": 0,
+   "oos": 0,
+   "hol": false,
+   "listing_title": "3 Layer Red- Engraved and Hand Painted American MahJongg tile set",
+   "bf": [
+    0.5,
+    0.6
+   ],
+   "bf_why": "tiles sit low in the listing photo: match-card band anchored lower (gate [45])"
+  }
+ ]
+}

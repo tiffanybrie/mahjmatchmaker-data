@@ -1,0 +1,265 @@
+{
+ "_about": "Mah Jongg Maven tile sets that pass Tiffany's Nov 11 rules but whose listing photos are gray, low-light, lifestyle or soft-backdrop (photo quality is her cutoff, 5:25pm). NOT in FYM yet. Cleanup = cut the tiles out or brighten the backdrop WITHOUT shifting tile colour (her rule), then add to the next FYM release; spare-usage weekends keep working this list until it is empty (tile_rules, Nov 11 5:34pm). Written Dec 11 2026 by the 1.25.21 release (25 clean-photo sets shipped in that release). 'held' = work list; 'restock_watch' = rules-pass sets that are sold out today (add when back in stock and the photo is clean); 'excluded_by_rule' = for the record, never to be added.",
+ "updated": "2026-12-11",
+ "shipped_in": "1.25.21",
+ "held": [
+  {
+   "handle": "oro-splendente-sparkling-gold-mj-american-mah-jongg-tile-set",
+   "title": "Oro Splendente (Sparkling Gold) MJ American Mah Jongg tile set",
+   "price": 375.0,
+   "url": "https://mahjonggmaven.com/product/oro-splendente-sparkling-gold-mj-american-mah-jongg-tile-set/",
+   "reason": "gray/low-light, lifestyle or non-isolated product photo (no clean alternate among the first 3 listing photos)"
+  },
+  {
+   "handle": "3-layer-candy-apple-red-sparkle-engraved-and-hand-painted-mah-jongg-set",
+   "title": "3 Layer Candy Apple Red Sparkle , Engraved and  Hand Painted Mah Jongg set",
+   "price": 225.0,
+   "url": "https://mahjonggmaven.com/product/3-layer-candy-apple-red-sparkle-engraved-and-hand-painted-mah-jongg-set/",
+   "reason": "gray/low-light, lifestyle or non-isolated product photo (no clean alternate among the first 3 listing photos)"
+  },
+  {
+   "handle": "3-layer-teal-green-engraved-and-hand-painted-american-mah-jongg-tile-set-with-turquoise-pink-blue-ink",
+   "title": "3 Layer Teal Green Jelly style Engraved and Hand Painted American Mah Jongg tile set with Turquoise, Pink, Blue Ink",
+   "price": 250.0,
+   "url": "https://mahjonggmaven.com/product/3-layer-teal-green-engraved-and-hand-painted-american-mah-jongg-tile-set-with-turquoise-pink-blue-ink/",
+   "reason": "gray/low-light, lifestyle or non-isolated product photo (no clean alternate among the first 3 listing photos)"
+  },
+  {
+   "handle": "dark-blue-sparkle-engraved-hand-painted-american-mah-jongg-tile-set-with-turquoise-pink-blue-ink",
+   "title": "3 Layer Dark Blue Sparkle Engraved and Hand Painted American Mah Jongg tile set (2 ink colors available)",
+   "price": 250.0,
+   "url": "https://mahjonggmaven.com/product/dark-blue-sparkle-engraved-hand-painted-american-mah-jongg-tile-set-with-turquoise-pink-blue-ink/",
+   "reason": "gray/low-light, lifestyle or non-isolated product photo (no clean alternate among the first 3 listing photos)"
+  },
+  {
+   "handle": "3-layer-cranberry-pink-engraved-hand-painted-american-mah-jongg-set-with-turquoise-pink-blue-ink",
+   "title": "3 Layer Cranberry  PInk Jelly Engraved & Hand Painted American Mah Jongg set with Turquoise, Pink, Blue Ink",
+   "price": 250.0,
+   "url": "https://mahjonggmaven.com/product/3-layer-cranberry-pink-engraved-hand-painted-american-mah-jongg-set-with-turquoise-pink-blue-ink/",
+   "reason": "gray/low-light, lifestyle or non-isolated product photo (no clean alternate among the first 3 listing photos)"
+  },
+  {
+   "handle": "3-layer-deep-lake-blue-tiles-with-turquoise-pink-royal-blue-ink-american-mah-jongg-set",
+   "title": "3 Layer Midnight Blue tiles with Turquoise/Pink/Royal Blue ink -American Mah Jongg set",
+   "price": 250.0,
+   "url": "https://mahjonggmaven.com/product/3-layer-deep-lake-blue-tiles-with-turquoise-pink-royal-blue-ink-american-mah-jongg-set/",
+   "reason": "gray/low-light, lifestyle or non-isolated product photo (no clean alternate among the first 3 listing photos)"
+  },
+  {
+   "handle": "3-layer-royal-purple-engraved-hand-painted-american-mah-jongg-tile-set-turquoise-pink-blue-ink",
+   "title": "3 Layer  Royal Purple Jelly style   Engraved & Hand Painted American Mah Jongg tile set- Turquoise, Pink, Blue ink",
+   "price": 250.0,
+   "url": "https://mahjonggmaven.com/product/3-layer-royal-purple-engraved-hand-painted-american-mah-jongg-tile-set-turquoise-pink-blue-ink/",
+   "reason": "gray/low-light, lifestyle or non-isolated product photo (no clean alternate among the first 3 listing photos)"
+  },
+  {
+   "handle": "3-layer-light-pink-sparkle-engraved-and-hand-painted-american-mah-jongg-tile-set-2-ink-colors-available",
+   "title": "3 Layer Light Pink Sparkle Engraved and Hand Painted American Mah Jongg tile set (2 ink colors available)",
+   "price": 250.0,
+   "url": "https://mahjonggmaven.com/product/3-layer-light-pink-sparkle-engraved-and-hand-painted-american-mah-jongg-tile-set-2-ink-colors-available/",
+   "reason": "gray/low-light, lifestyle or non-isolated product photo (no clean alternate among the first 3 listing photos)"
+  },
+  {
+   "handle": "3-layer-purple-engraved-hand-painted-american-mah-jongg-tile-set",
+   "title": "3 Layer Purple- Engraved & Hand Painted American Mah Jongg tile set",
+   "price": 250.0,
+   "url": "https://mahjonggmaven.com/product/3-layer-purple-engraved-hand-painted-american-mah-jongg-tile-set/",
+   "reason": "gray/low-light, lifestyle or non-isolated product photo (no clean alternate among the first 3 listing photos)"
+  },
+  {
+   "handle": "3-layer-sparkle-mahjong-tile-set-with-jewel-tone-ink",
+   "title": "3 Layer Lilac Sparkle Mahjong tiles with light jewel tone ink",
+   "price": 250.0,
+   "url": "https://mahjonggmaven.com/product/3-layer-sparkle-mahjong-tile-set-with-jewel-tone-ink/",
+   "reason": "gray/low-light, lifestyle or non-isolated product photo (no clean alternate among the first 3 listing photos)"
+  },
+  {
+   "handle": "2-layer-dark-pink-sparkle-mah-jongg-tile-set-engraved-and-hand-painted",
+   "title": "2-Layer Raspberry Pink Sparkle Mah Jongg Tile Set – Engraved and Hand Painted",
+   "price": 195.0,
+   "url": "https://mahjonggmaven.com/product/2-layer-dark-pink-sparkle-mah-jongg-tile-set-engraved-and-hand-painted/",
+   "reason": "gray/low-light, lifestyle or non-isolated product photo (no clean alternate among the first 3 listing photos)"
+  },
+  {
+   "handle": "3-layer-blue-wave-engraved-hand-painted-mah-jongg-set",
+   "title": "3 Layer Blue Wave Engraved & Hand Painted Mah Jongg Set",
+   "price": 225.0,
+   "url": "https://mahjonggmaven.com/product/3-layer-blue-wave-engraved-hand-painted-mah-jongg-set/",
+   "reason": "gray/low-light, lifestyle or non-isolated product photo (no clean alternate among the first 3 listing photos)"
+  },
+  {
+   "handle": "hand-painted-three-layer-sparkle-tiles",
+   "title": "3 Layer  Light Green Sparkle  Engaved & Handpainted tiles",
+   "price": 250.0,
+   "url": "https://mahjonggmaven.com/product/hand-painted-three-layer-sparkle-tiles/",
+   "reason": "gray/low-light, lifestyle or non-isolated product photo (no clean alternate among the first 3 listing photos)"
+  },
+  {
+   "handle": "hand-painted-dove-gray-tiles",
+   "title": "Dove Gray  Engraved & Hand Painted American Mahjong Tile set",
+   "price": 250.0,
+   "url": "https://mahjonggmaven.com/product/hand-painted-dove-gray-tiles/",
+   "reason": "gray/low-light, lifestyle or non-isolated product photo (no clean alternate among the first 3 listing photos)"
+  },
+  {
+   "handle": "hand-painted-lime-green-tiles",
+   "title": "Lime Green Tiles Engraved and Hand Painted American Mah Jongg tile set",
+   "price": 250.0,
+   "url": "https://mahjonggmaven.com/product/hand-painted-lime-green-tiles/",
+   "reason": "gray/low-light, lifestyle or non-isolated product photo (no clean alternate among the first 3 listing photos)"
+  },
+  {
+   "handle": "3-layer-white-engraved-and-hand-painted-american-mah-jongg-set",
+   "title": "3 Layer White Engraved and Hand Painted American Mah Jongg set",
+   "price": 250.0,
+   "url": "https://mahjonggmaven.com/product/3-layer-white-engraved-and-hand-painted-american-mah-jongg-set/",
+   "reason": "white tile on gray gradient (soft gray, not bright white): hold for cleanup pass"
+  },
+  {
+   "handle": "solid-mint-green-engraved-and-hand-painted-american-mah-jongg-set",
+   "title": "Solid Pistachio Mint Green Engraved and Hand Painted American Mah Jongg set",
+   "price": 250.0,
+   "url": "https://mahjonggmaven.com/product/solid-mint-green-engraved-and-hand-painted-american-mah-jongg-set/",
+   "reason": "gray gradient background (soft gray, not bright white): hold for cleanup pass"
+  },
+  {
+   "handle": "3-layer-sparkle-olive-gold-mah-jongg-tile-set",
+   "title": "3 Layer Sparkle Olive Gold Mah Jongg tile set- Engraved Hand Painted",
+   "price": 225.0,
+   "url": "https://mahjonggmaven.com/product/3-layer-sparkle-olive-gold-mah-jongg-tile-set/",
+   "reason": "gray gradient background (soft gray, not bright white): hold for cleanup pass"
+  },
+  {
+   "handle": "3-layer-amythyst-sparkle-mah-jongg-tiles-with-pink-turquoise-light-blue-ink",
+   "title": "3 Layer Amythyst Sparkle Mah Jongg tiles with Pink, Turquoise, Light Blue ink",
+   "price": 250.0,
+   "url": "https://mahjonggmaven.com/product/3-layer-amythyst-sparkle-mah-jongg-tiles-with-pink-turquoise-light-blue-ink/",
+   "reason": "gray gradient background (soft gray, not bright white): hold for cleanup pass"
+  },
+  {
+   "handle": "3-layer-turquoise-sparkle-mah-jongg-tiles-with-light-jewel-tone-ink-engraved-hand-painted",
+   "title": "3 Layer Turquoise Sparkle Mah Jongg tiles with light jewel tone ink Engraved & Hand Painted",
+   "price": 275.0,
+   "url": "https://mahjonggmaven.com/product/3-layer-turquoise-sparkle-mah-jongg-tiles-with-light-jewel-tone-ink-engraved-hand-painted/",
+   "reason": "gray gradient background (soft gray, not bright white): hold for cleanup pass"
+  },
+  {
+   "handle": "3-layer-rose-gold-sparkle-mah-jongg-tile-set",
+   "title": "3 Layer-   Rose Gold  Sparkle – Engraved and  Hand Painted",
+   "price": 225.0,
+   "url": "https://mahjonggmaven.com/product/3-layer-rose-gold-sparkle-mah-jongg-tile-set/",
+   "reason": "soft gray backdrop, glitter faces barely visible (clean alternate photos: none among the 3 listing photos): hold for cleanup pass"
+  }
+ ],
+ "restock_watch": [
+  "3-layer-gold-sparkle-engraved-and-hand-painted-american-mah-jongg-set",
+  "3-layer-silver-sparkle-engraved-and-hand-painted-american-mah-jongg-tile-set",
+  "2-layer-silver-sparkle-engraved-hand-painted-american-mah-jongg-tile-set",
+  "3-layer-green-engraved-hand-painted-american-mah-jongg-tile-set",
+  "3-layer-light-blue-engraved-handpainted-american-mah-jongg-tile-set",
+  "2-layer-orange-engraved-hand-painted-mah-jongg-set",
+  "2-layer-turquoise-engraved-hand-painted-american-mah-jongg-tile-set",
+  "3-layer-dark-silver-sparkle-mah-jongg-tile-set",
+  "sapphire-blue-mahjongg-tile-set-engraved-hand-painted",
+  "3-layer-blue-squares-design-tile-with-traditonal-faces",
+  "2-layer-premium-machine-engraved-traditional-tiles",
+  "aquamarine-solids"
+ ],
+ "excluded_by_rule": {
+  "novelty/themed/artist/custom (her rule)": [
+   "midnight-pearl-siamese-cat-mahjong-set",
+   "pearl-noir-siamese-cat-mahjong-set",
+   "bubble-gum-pink-bunny-engraved-hand-painted-tile-set",
+   "royal-garden-olive-green-burgundy-white-mah-jongg-set-engraved-hand-painted",
+   "royal-garden-navy-olive-green-mah-jongg-set-engraved-hand-painted",
+   "3-layer-pink-leopard-mah-jongg-set",
+   "peanuts-gang-mah-jongg-set",
+   "sparkle-santa-christmas-mahjong-set-for-christmas-engraved-and-hand-painted",
+   "hamsa-design-2-layer-sparkle-engraved-and-hand-painted",
+   "coca-cola-classic-mah-jongg-set-tile-set",
+   "royal-garden-series-artist-inspired-3-layer-blue-jewel-tone-american-mah-jongg-set",
+   "3-layer-teal-blue-with-dolphins-american-mahjongg-tile-set",
+   "3-layer-cranberry-tiles-with-flamingos-american-mah-jongg-set",
+   "mahj-in-bloom-artist-inspired-american-mah-jongg-set",
+   "3-layer-royal-purple-with-engraved-bunnies-engraved-and-handpainted-american-mah-jongg",
+   "3-layer-teal-green-with-turtles-engraved-and-handpainted-american-mah-jongg",
+   "3-layer-cranberry-tiles-with-butterflies-engraved-and-handpainted-american-mah-jongg-set",
+   "daza-mahjong-peace-love-american-mah-jongg-tile-set-engraved-and-hand-painted",
+   "christmas-mah-jongg-sets-3-layer-red-sparkle-candy-canes-or-christmas-tree-design",
+   "royal-garden-series-artist-inspired-3-layer-orange-red-american-mah-jongg-set",
+   "light-pink-atlanta-themed-american-mah-jongg-set-engraved-hand-painted",
+   "engraved-heart-set-available-on-any-2-layer-sparkle-engraved-hand-painted-tile-set",
+   "3-layer-siamese-cat-blue-iris-tile-set-engraved-hand-painted",
+   "3-layer-rainbow-mosaic-glass-tile-set",
+   "3-layer-siamese-cat-blue-orchid",
+   "3-layer-mauve-mahjong-set-with-custom-bunny-drinking-wine-jokers",
+   "cherry-blossom-mah-jongg-tile-set-engraved-and-hand-painted",
+   "pretty-peacock-2-layer-engraved-and-hand-painted-american-mahjongg-tile-set",
+   "blue-iris-flower-2-layer-engraved-and-hand-painted-american-mahjongg-tile-set",
+   "prism-engraved-hand-painted-mah-jongg-set",
+   "sugar-plum-trio",
+   "star-of-david-2-layer-dark-blue-sparkle-tile-engraved-hand-painted-mahjongglight-blue-and-pink-sparkle-available",
+   "uga-custom-mah-jongg-set",
+   "slightly-taller-koi-fish-mahjong-tiles",
+   "3-layer-granite-inspired-mah-jongg-tile-design-4-colors-engraved-and-hand-painted-tiles-american",
+   "special-animal-tiles",
+   "two-layer-koi-fish-tiles",
+   "brown-leopard-engraved-hand-painted-american-mah-jongg-set"
+  ],
+  "multi-colour / bundle (her rule)": [
+   "3-layer-red-white-blue-mah-jongg-set",
+   "3-layer-light-pink-silver-mah-jongg-tiles-engraved-and-hand-painted-american-set",
+   "3-layer-navy-pink-white-engraved-and-hand-painted-american-mah-jongg-tiles-2",
+   "3-layer-red-pink-white-mah-jongg-set-mah-jongg-maven",
+   "3-layer-navy-green-white-mah-jongg-set",
+   "3-layer-pink-yellow-white-american-mah-jongg-set-engraved-and-hand-painted",
+   "mahjong-insider-black-friday-bundle",
+   "3-layer-sparkle-chicklet-set-with-jewel-tone-ink-american-mah-jongg-set",
+   "cotton-candy-trio",
+   "violet-veil-trio",
+   "rose-candy-trio",
+   "sparkle-chicklet-american-mahjongg-tile-set-engraved-and-hand-painted",
+   "candy-dreams-trio",
+   "3-layer-turquoise-lavender-white-engraved-and-hand-painted-american-mah-jongg-tiles",
+   "3-layer-black-blue-gray-white-engraed-and-hand-painted-american-mah-jongg-tiles",
+   "midnight-sky-trio",
+   "3-layer-light-blue-lavender-white-hand-painted-engraved-american-mahjong-tile-set",
+   "red-face-white-back-engraved-hand-painted-american-mahjong-tile-set",
+   "3-layer-purple-white-colored-tile-traditonal-faces",
+   "chicklet-rainbow-set-engraved-and-hand-painted-mahjongg-tile-set"
+  ],
+  "large-number / traditional-face variants": [
+   "2-layer-navy-large-number-mahjong-tile-set",
+   "3-layer-tile-large-number-mahjong-tile-set-jewel-tone-ink",
+   "3-layer-blue-stripe-tile-with-traditional-faces",
+   "3-layer-green-flowers-with-traditional-faces"
+  ],
+  "custom-joker sets": [
+   "3-layer-purple-engraved-hand-painted-set-with-custom-jokers",
+   "3-layer-gold-sparkle-mahjong-set-with-jester-jokers",
+   "3-layer-turqoise-mahjong-tile-set-with-custom-surprise-jokers",
+   "3-layer-turqoise-mahong-tile-set-with-custom-jester-jokers",
+   "3-layer-light-blue-mahjong-tile-set-with-customized-jokers"
+  ],
+  "Classic Ivory / ivory-white classic (her rule: YMI covers ivory)": [
+   "ivory-colored-tiles",
+   "ivory-solids",
+   "white-mah-jongg-tiles"
+  ],
+  "duplicate colour of a set that goes in (white-solids, lavender-solids, black-solids-lg, 2-layer twins)": [
+   "2-layer-blue-wave-engraved-hand-painted-mah-jongg-set-jewel-tone-ink",
+   "2-layer-silver-sparkle-engraved-hand-painted-american-mah-jongg-set",
+   "2-layer-light-pink-engraved-handpainted-american-mah-jongg-tile-set",
+   "2-layer-black-engraved-hand-painted-american-mah-jongg-tile-set",
+   "2-layer-lavender-engraved-hand-painted-american-mah-jongg-tile-set",
+   "2-layer-purple-engraved-handpainted-american-mah-jongg-tile-set",
+   "2-layer-mauve-engraved-handpainted-american-mah-jongg-tile-set",
+   "2-layer-dark-pink-engraved-hand-painted-american-mah-jongg-set",
+   "2-layer-lavender-sparkle-mahjongg-tile-set-engraved-and-hand-painted",
+   "9-color-choices-2-layer-engraved-and-hand-painted-american-mahjongg-tile-set",
+   "white-solids",
+   "lavender-solids",
+   "black-solids-lg"
+  ]
+ }
+}
