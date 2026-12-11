@@ -236,6 +236,9 @@ for it in SOC.get('items', []):
     if it.get('video'):
         pub = f"s/{it['k']}.mp4"; shutil.copyfile(R + it['video'], os.path.join(OUT, pub)); FILES[pub] = os.path.join(OUT, pub); x['video'] = pub
     if it.get('poster'): x['poster'] = put(f"s/{it['k']}-poster.jpg", src=it['poster'], maxs=1080)
+    for j, v in enumerate(it.get('videos', [])):   # Dec 10 2026: two versions side by side (e.g. two colourways of one story) under one approval
+        pub = f"s/{it['k']}-v{j}.mp4"; shutil.copyfile(R + v['src'], os.path.join(OUT, pub)); FILES[pub] = os.path.join(OUT, pub)
+        x.setdefault('videos', []).append({'src': pub, 'poster': put(f"s/{it['k']}-v{j}-poster.jpg", src=v['poster'], maxs=1080) if v.get('poster') else '', 'label': v.get('label', '')})
     if it.get('text_file'): x['text'] = open(R + it['text_file']).read()
     soc_items.append(x)
 DATA['social'] = soc_items; DATA['socialLede'] = SOC.get('lede', '')

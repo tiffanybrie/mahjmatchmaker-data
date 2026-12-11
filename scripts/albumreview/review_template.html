@@ -173,6 +173,7 @@ textarea{width:100%;min-height:140px;font:16px/1.45 var(--body);border:2px solid
 .srow{display:flex;gap:10px;overflow-x:auto;padding-bottom:8px;scroll-snap-type:x mandatory}
 .srow img{flex:0 0 auto;height:300px;border-radius:10px;scroll-snap-align:start;cursor:zoom-in;box-shadow:0 2px 8px rgba(0,0,0,.12)}
 .srow.tall img{height:360px}.soc video{width:100%;max-width:320px;border-radius:12px;display:block;margin:0 auto 8px}
+.svids{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-bottom:8px}.svids figure{margin:0;flex:1 1 140px;max-width:320px;text-align:center}.svids figcaption{font-weight:700;margin-bottom:6px}.svids video{margin:0}
 .soc pre{white-space:pre-wrap;font:inherit;background:#fbf6ef;border-radius:10px;padding:10px 12px;margin:8px 0}
 .sok{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:8px}.sok button{min-height:44px;border-radius:999px;border:2px solid var(--ok);background:#fff;color:var(--ok);font-weight:700;padding:0 18px}
 .sok button[aria-pressed=true]{background:var(--ok);color:#fff}.sok input{flex:1 1 220px;min-height:44px}
@@ -380,6 +381,7 @@ function renderNew(){const el=$('#newbox'),fa=document.activeElement,fid=fa&&el.
 function renderSocial(){const L=D.social||[];if(!L.length)return;$('#socialbox').hidden=false;$('#soclede').textContent=D.socialLede||'';
   $('#soc').innerHTML=L.map(x=>{const v=S.social[x.k]||{};return `<div class="soc" id="soc-${x.k}"><h3>${esc(x.title)}</h3><p class="why">${esc(x.why||'')}</p>
 ${x.video?`<video controls playsinline preload="metadata" poster="${x.poster||''}" src="${x.video}"></video>`:''}
+${(x.videos||[]).length?`<div class="svids">${x.videos.map(w=>`<figure><figcaption>${esc(w.label||'')}</figcaption><video controls playsinline preload="metadata" poster="${w.poster||''}" src="${w.src}"></video></figure>`).join('')}</div>`:''}
 ${(x.imgs||[]).length?`<div class="srow${x.tall?' tall':''}">${x.imgs.map((m,i)=>`<img src="${m}" data-z="${m}" alt="${esc(x.title)} ${i+1}" loading="lazy">`).join('')}</div>`:''}
 ${x.text?`<pre>${esc(x.text)}</pre>`:''}
 <div class="sok"><button data-sok="${x.k}" aria-pressed="${!!v.ok}">${v.ok?'Looks good ✓':'Looks good'}</button><label class="bn" for="sn-${x.k}">Note</label><input class="note" id="sn-${x.k}" data-snote="${x.k}" maxlength="1000" placeholder="change anything? type it here" value="${esc(v.note||'')}"></div></div>`}).join('')}
