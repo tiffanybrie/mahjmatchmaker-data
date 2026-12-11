@@ -1,13 +1,13 @@
 # Partner ledger (rebuild step 3)
 
-Generated 2026-12-11 01:24Z from the live hub (46 code pages) plus pipeline brands. `?` = not read.
+Generated 2026-12-11 14:24Z from the live hub (46 code pages) plus pipeline brands. `?` = not read.
 
 | Brand | Page | Live | Code on page | Verified line | FAQ date | Agree | Last payout row |
 |---|---|---|---|---|---|---|---|
 | Amahj | /amahj-discount-code | yes | True | December 4, 2026 | Dec 4, 2026 | True | none on record |
 | Amanda Toppe | /amanda-toppe-discount-code | yes | True | December 4, 2026 | Dec 4, 2026 | True | none on record |
 | Anders Ruff | /anders-ruff-discount-code | yes | True | December 1, 2026 | Dec 1, 2026 | True | 2026-12-10 |
-| Averill Mahjong | /averill-mahjong-discount-code | yes | True | November 19, 2026 | - | True | none on record |
+| Averill Mahjong | /averill-mahjong-discount-code | yes | True | December 10, 2026 | December 10, 2026 | True | none on record |
 | Bam Bird Boutique | /bam-bird-boutique-discount-code | yes | True | December 1, 2026 | Dec 1, 2026 | True | 2026-12-01 |
 | Bam Lets Mahjong | /bam-lets-mahjong-discount-code | yes | True | December 7, 2026 | Dec 7, 2026 | True | none on record |
 | Bespoke Mahjong | /bespoke-mahjong-discount-code | yes | True | December 7, 2026 | Dec 7, 2026 | True | none on record |
@@ -44,7 +44,7 @@ Generated 2026-12-11 01:24Z from the live hub (46 code pages) plus pipeline bran
 | Splash Of Color | /splash-of-color-discount-code | yes | True | December 7, 2026 | Dec 7, 2026 | True | 2026-12-06 |
 | Spools | /spools-discount-code | yes | True | December 3, 2026 | Dec 3, 2026 | True | none on record |
 | Sweet Jojo Mahjong | /sweet-jojo-mahjong-discount-code | yes | True | December 4, 2026 | December 4, 2026 | True | none on record |
-| The Mahjong Press | /the-mahjong-press-discount-code | yes | True | November 17, 2026 | - | True | none on record |
+| The Mahjong Press | /the-mahjong-press-discount-code | yes | True | December 10, 2026 | December 10, 2026 | True | none on record |
 | Tigre De Tartan | /tigre-de-tartan-discount-code | yes | True | December 1, 2026 | December 1, 2026 | True | none on record |
 | Virora Mahjong | /virora-mahjong-discount-code | yes | True | December 1, 2026 | Dec 1, 2026 | True | 2026-11-29 |
 | Wren Mats | /wren-mats-discount-code | yes | True | NONE | - | - | none on record |

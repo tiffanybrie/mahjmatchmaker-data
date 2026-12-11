@@ -41,5 +41,55 @@
   "due": "2026-12-08T21:00:00Z",
   "done": true,
   "proof": "FOR-REBUILD.md line 82 SWITCHOVER ACK Wed Dec 9 11:58am ET"
+ },
+ {
+  "id": "h-prospects-dec11",
+  "from": "Main",
+  "to": "Main",
+  "task": "New-partner prospect list ranked by '<brand> discount code' demand (Tiffany Dec 10 11:16pm)",
+  "artifact": {
+   "kind": "git_file",
+   "ref": "docs/partners/PROSPECTS-2026-12.md",
+   "branch": "origin/live"
+  },
+  "due": "2026-12-11T17:00:00Z"
+ },
+ {
+  "id": "h-livecheck-dec11",
+  "from": "1pm signed-out check task (Main's desktop app)",
+  "to": "everyone",
+  "task": "Live codes check writes docs/status/live-check.json every day (missed Dec 10)",
+  "artifact": {
+   "kind": "git_text",
+   "ref": "docs/status/live-check.json",
+   "branch": "origin/live",
+   "contains": "\"date\": \"2026-12-11\""
+  },
+  "due": "2026-12-11T20:00:00Z"
+ },
+ {
+  "id": "h-money-line-dec11",
+  "from": "Google report task",
+  "to": "everyone",
+  "task": "Morning report carries 'Money: <yesterday> closed N orders / $X' (missing Dec 10; ten-question Q10)",
+  "artifact": {
+   "kind": "git_text",
+   "ref": "docs/reports/google-revenue/2026-12-11.md",
+   "branch": "origin/live",
+   "contains": "Money: Thu Dec 10 closed"
+  },
+  "due": "2026-12-11T17:00:00Z"
+ },
+ {
+  "id": "h-google-task-screens",
+  "from": "Main",
+  "to": "Tiffany (Mac re-approve)",
+  "task": "Google check task prompt: screenshots step (her Dec 11 12:03am yes) + alert wording 'OMM AI Overview: named in N of M checks' (her Dec 10 10:23pm); Main edits on her desktop, she re-approves on the Mac, then writes docs/google/screens/RULE-LIVE",
+  "artifact": {
+   "kind": "git_file",
+   "ref": "docs/google/screens/RULE-LIVE",
+   "branch": "origin/live"
+  },
+  "due": "2026-12-12T17:00:00Z"
  }
 ]

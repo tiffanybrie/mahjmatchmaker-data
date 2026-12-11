@@ -47,3 +47,4 @@
 - 2026-12-06: branch created, plan and dates written. Nothing built yet.
 - 2026-12-10 1:23pm sweep: 0 red jobs; 10Q 8/10 (Q2 Beaumont, Q10 money line missing from today's report); [10g] false alarm fixed 34df7f2e; HQ brain stale (Main); FYM 1.25.18 in fix round
 - 2026-12-10 8:23pm sweep: live codes check missed Dec 10, ran it (f65d6d9c, 26 fails = Dec 9); Mahjong Co. removal (her Dec 9 ask) still visible on 3 code pages + /links -> Main; 10Q Q10 still FAIL; FYM 1.25.19 three places done
+- 2026-12-11 9:23am sweep: Main's 7 overnight notes placed in PLAN (owners) + 4 register hand-offs; new screenshot_check on the front door (18 of her shots lacked per-image lines; helper writing them); 10Q Q2+Q10 FAIL; 0 red jobs

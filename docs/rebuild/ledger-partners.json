@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11 01:24Z",
+ "generated": "2026-12-11 14:24Z",
  "hub_status": 200,
  "rows": [
   {
@@ -64,14 +64,14 @@
    "page": "/averill-mahjong-discount-code",
    "page_live_200": true,
    "code_named_on_page": true,
-   "verified_line": "November 19, 2026",
-   "faq_verified": null,
+   "verified_line": "December 10, 2026",
+   "faq_verified": "December 10, 2026",
    "verified_spots_agree": true,
    "dates_seen_in_text": [
-    "November 19, 2026"
+    "December 10, 2026"
    ],
    "dateModified": [
-    "2026-11-19"
+    "2026-12-10"
    ],
    "verified_present": true,
    "last_payout_row": "none on record",
@@ -759,13 +759,15 @@
    "page": "/the-mahjong-press-discount-code",
    "page_live_200": true,
    "code_named_on_page": true,
-   "verified_line": "November 17, 2026",
-   "faq_verified": null,
+   "verified_line": "December 10, 2026",
+   "faq_verified": "December 10, 2026",
    "verified_spots_agree": true,
    "dates_seen_in_text": [
-    "November 17, 2026"
+    "December 10, 2026"
    ],
-   "dateModified": [],
+   "dateModified": [
+    "2026-12-10"
+   ],
    "verified_present": true,
    "last_payout_row": "none on record",
    "route": "see link-routes.json (not joined yet)"

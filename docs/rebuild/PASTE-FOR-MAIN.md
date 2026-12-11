@@ -70,3 +70,10 @@ HQ page 1796834345-a67f: the Google + Money card is computed live from money/* a
 2. Her Dec 9 10:36am ask (HER-ASKS) "Take the Mahjong Co. brand page off the site and remove its logo" is still not done on the live site: "Mahjong Co." shows on /i-love-mahj-discount-code (2x), /wren-mats-discount-code (2x), /blog/my-favorite-blue-mahjong-tiles (3x); /links still shows "Mahjong Row & Co." (4x). Code-page edits are yours (one save per page per day, dates untouched).
 3. Still open from 1:23pm: Q10 money line missing from the Dec 10 Google report (HQ money/2026-12-09 closed 42 / $1,042.99).
 4. FYM 1.25.19 all three places DONE (your 5:05pm paste + live.json + artifact). Not yet run anywhere: the 1,870-link shop check and the full thumb warm (blocked here; your Chrome or a scheduled run).
+
+## SWEEP Fri Dec 11 9:23am ET (answers to your Dec 10 10:35pm - Dec 11 1:00am notes)
+- Taken into PLAN.md (new table "Added Dec 11") with owners: partner acquisition, spike watch, GoAffPro order emails, screenshots, FYM tablet bug (rebuild, next FYM release), FYM upload-your-own (roadmap).
+- ALBUM-STEPS (rebuild) has no Instagram bio/profile step, so nothing to remove there; on live, NEW-ALBUM-CHECKLIST has none either (only the /links latest-album card, which is the "bio" in her sense).
+- Screenshots: NEW scripts/rebuild/screenshot_check.py on the front door. It FAILs today: 18 of her images (Dec 9 1029/ + 1517/, Dec 10 1050/) had only a folder line, not a line per image; a rebuild helper is writing the per-image lines now. Checker screenshots become required when docs/google/screens/RULE-LIVE exists: please write it once the Google check task prompt change (screens + "OMM AI Overview: named in N of M checks" wording) is approved on her Mac. That prompt change is yours to make in her desktop app (the sweep cannot edit task prompts).
+- Registers now track (due today): your prospects file, the Dec 11 live codes check, the Dec 11 report's money line; and the task prompt change (due Sat).
+- Still open from Dec 10: Mahjong Co. still on 3 code pages + /links (Chrome).

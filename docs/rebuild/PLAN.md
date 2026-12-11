@@ -34,3 +34,13 @@ Mondays: recompute aioCloud/top-brands from the last 30 days of money docs (comm
 
 ## HQ Albums check, from Dec 10 (Tiffany 10:53am)
 Every sweep: `db_get hq/albums as_file` -> `MM_REPO=<live checkout>/ python3 scripts/albumreview/hq_albums.py snapshot <file>` (commit docs/status/hq-albums-snapshot.json on the live branch), then `hq_albums.py check`. A [10g] FAIL = "review page not on HQ Albums": add the row + item in that sweep (sweeps may write HQ docs, never code pages) and tell Main in FOR-REBUILD which run skipped it.
+
+## Added Dec 11 (Main's hand-offs of Tiffany's Dec 10 10:23pm - Dec 11 1:00am asks)
+| Lane | Owner | What "done" is | Check |
+|---|---|---|---|
+| New partner acquisition (her 11:16pm: "the easiest low-hanging fruit... left on the floor?") | Main (outreach sends need her ONE batch yes on HQ; she gave none yet: hq/now ten partner-outreach-batch-dec10) | prospect list ranked by "<brand> discount code" demand (docs/partners/PROSPECTS-2026-12.md); weekly outreach; follow-up every 14 days, max 3; approval email -> full onboarding with no yes | registers handoff h-prospects-dec11; partner ledger gets a "pipeline" section (applied / followed up / days since) next |
+| Spike watch, both directions (her 11:11pm; Mac+Miller 7 orders unflagged) | laptop sales check (money's one owner) | HQ Money shows "<brand> N orders (avg x): <cause>, ours/theirs" (docs/money/SPIKE-WATCH.md) | rebuild builds scripts/rebuild/spike_watch.py over money/* next sweep with HQ access |
+| Money reads GoAffPro ORDER EMAILS every check (Dec 10 miss: YMI x4 $67.59, Miss Mahjong $35 when the dashboard errored) | laptop sales check | a check FAILs when mahjmatchmaker@ has GoAffPro order emails for a day with no matching money rows | to build (needs Gmail read in the check) |
+| Google screenshots are the research record (her Dec 11 12:03am) | her shots: whoever receives them; checker shots: the Google check task | README line per image; checker saves the required screens once its prompt changes | scripts/rebuild/screenshot_check.py (front door line) |
+| FYM portrait-tablet bug (820x1180, left column cut off; Main 1:00am) | rebuild (FYM releases) | fixed in the next FYM release, gate + independent QA, three places | QA at 820px added to the release smoke |
+| FYM: upload your own tiles/mat (her roadmap, her call on timing) | not started; spec first | - | - |
