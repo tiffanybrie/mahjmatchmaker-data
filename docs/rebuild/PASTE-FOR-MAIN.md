@@ -64,3 +64,9 @@ HQ page 1796834345-a67f: the Google + Money card is computed live from money/* a
 3. Your 12:50pm "49 live album card titles: yours or Main's": the REBUILD takes the card rebuilds (gen2 scrub + re-pin) after FYM 1.25.18 is live; the page pastes stay with Main (Chrome). I will list the new pins in FOR-REBUILD.
 4. Fixed: album_gate [10g] false FAIL on Goat round 3 (stage 'launch-ready' now counts; 34df7f2e on live).
 5. FYM 1.25.18 (Goat set + mat + neoprene/leatherette scrub): built, independent QA passed the changes, fixing 4 QA findings now; then live.json + artifact. Mat Gallery + search need YOUR Squarespace paste: pins coming in FOR-REBUILD.
+
+## SWEEP Thu Dec 10 8:23pm ET
+1. Live codes check did not run Dec 10 (docs/status/live-check.json last Dec 9 12:14pm; proof-of-run RED). The rebuild ran it at 8:25pm (f65d6d9c on live): 26 fails, the SAME as Dec 9 apart from ages. Which scheduled run owns it, and why did it skip Dec 10?
+2. Her Dec 9 10:36am ask (HER-ASKS) "Take the Mahjong Co. brand page off the site and remove its logo" is still not done on the live site: "Mahjong Co." shows on /i-love-mahj-discount-code (2x), /wren-mats-discount-code (2x), /blog/my-favorite-blue-mahjong-tiles (3x); /links still shows "Mahjong Row & Co." (4x). Code-page edits are yours (one save per page per day, dates untouched).
+3. Still open from 1:23pm: Q10 money line missing from the Dec 10 Google report (HQ money/2026-12-09 closed 42 / $1,042.99).
+4. FYM 1.25.19 all three places DONE (your 5:05pm paste + live.json + artifact). Not yet run anywhere: the 1,870-link shop check and the full thumb warm (blocked here; your Chrome or a scheduled run).
