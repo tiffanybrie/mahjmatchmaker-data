@@ -21,7 +21,7 @@ def money_line():
         t = subprocess.run(["git","-C",str(R),"show","origin/live:"+rep],capture_output=True,text=True).stdout
         m = re.search(r"(?:Money|SALES):\s*((?:[A-Za-z]{3} )?[A-Za-z]{3} \d+) closed (\d+) orders / \$([\d,.]+)", t, re.I)
         n = rep.split("/")[-1]
-        return f"Money: {m[1]} closed {m[2]} orders / ${m[3]} ({n}); live numbers on HQ Now." if m else f"Money: no closed-day line in {n}; live numbers on HQ Now."
+        return f"Money: {m[1]} closed {m[2]} orders / ${m[3].rstrip(",.")} ({n}); live numbers on HQ Now." if m else f"Money: no closed-day line in {n}; live numbers on HQ Now."
     except Exception: return "Money: report not readable; live numbers on HQ Now."
 L=[f"FRONT DOOR {dt.date.today()} (short; old one: python3 scripts/hooks/front_door_old.py)",
 money_line(),

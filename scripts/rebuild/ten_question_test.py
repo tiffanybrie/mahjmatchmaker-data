@@ -60,7 +60,7 @@ def money():
     m = re.search(r"(?:Money|SALES):\s*((?:[A-Za-z]{3} )?[A-Za-z]{3} \d+) closed (\d+) orders / \$([\d,.]+)([^.]*)", t, re.I)
     if not m: return False, f"no 'Money: <day> closed N orders / $X' line in {latest}"
     unknown = "?" in m[4]
-    return True, f"{m[1]}: {m[2]} orders / ${m[3]}{' + ?' if unknown else ' (all amounts known)'} (read from {latest.split('/')[-1]}; a daily written line, not yet a ledger with per-brand rows or the '+ ?' split)"
+    return True, f"{m[1]}: {m[2]} orders / ${m[3].rstrip(",.")}{' + ?' if unknown else ' (all amounts known)'} (read from {latest.split('/')[-1]}; a daily written line, not yet a ledger with per-brand rows or the '+ ?' split)"
 q("Is Averill's code live?", averill)
 q("What is left on Beaumont?", beaumont)
 q("Who has not been paid for October?", october)
