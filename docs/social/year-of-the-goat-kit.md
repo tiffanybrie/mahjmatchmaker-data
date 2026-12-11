@@ -63,6 +63,22 @@ Colours sampled from Oh My Mahjong's open-chest photo (03-Tile_Yoga_Top.jpg; pix
 | Chest-photo colours | Lilac panel + aubergine words on "all 52 shades of me" and "This one brings an heirloom"; coral behind the drawers and as the accent line. Not applied to the carousel/story (approved, and the album review page is frozen while she reviews) |
 | Hero wording | Staged hero says "or browse our Match Albums" (site_pieces.py); the rollback file still holds the live wording ("my") so it stays a true rollback copy. Not pasted live |
 
+## Reel v6 (Tiffany ROUND 5, Dec 11 12:49am): assets/social/year-of-the-goat-launch/reel/v6/
+year-of-the-goat-reel.mp4 (50.5s, ~10 Mbps, encode_hq.py), story-link-preview.png, cover.jpg, timeline.json. Builder scripts/social/goat_r2/reel_v6.py. v5.x folders are superseded.
+Scenes: opening 0-2.6 · faces 2.6-6.6 · backs 6.6-10.4 · baggage frame 10.4-17.4 (chest 3s, then the four drawer cut-outs, 0.9s each) · It's complicated 17.4-22.0 · play the field 22.0-26.6 · match cards 26.6-35.1 · CTA 35.1-43.5 · approved end card 43.5-50.5.
+| Her point | What v6 does |
+|---|---|
+| Chest too high, too close to the words | Chest box 850 x 1002 at y 600-1602 (was 800 wide at y 500-1443) |
+| Drop the heirloom scene; blink through the chest photos as cut-outs | Scene removed. The baggage frame keeps its words and the picture changes, stop-motion, through the four drawer photos (transparent cut-outs; no slide, no fade) |
+| Stickers look cheesy | "super versatile" and "soulmates" are white pill labels in navy Playfair italic, no tilt, no handwriting |
+| ONE thin link bar; everything else down and bigger | LINK BAR x 240-840, y 1620-1740 (layout_lint ZONE updated). Chest, match cards and the CTA now run down to ~y 1500-1600 |
+| Match cards: too much text and flashing, too fast | Her top FOUR Oh My Mahjong cards, 2 x 2 at 452 x 565 (were nine at 276 x 345), one heading, one soft arrival, held 8.5s |
+| Album CTA: same size as the FYM card area; page turn, then arrow where only the mat changes | Album card 440 x 550 beside the phone (its mat card is ~437 wide): the cover turns open about its spine, then a navy arrow advances through five match mock-up cards; "Browse 59+ Year of the Goat tiles match mock-up cards" |
+| FYM frame: phone touching, stray "Create your own", space | Phone 466 x 961 with clear air on every side (the album's arrow sits inside the card), "create your own" removed, phone runs to y ~1591 |
+| OMM racks | NOT YET: waiting for Main's word that the app allows them; swipes unchanged |
+| End card | Untouched (her call pending); its logo rows still pass through the link bar |
+Still as approved: opening frame, faces, backs, It's complicated (mat edge passes behind the link bar), the mat wall.
+
 ## Reel v5.2 = ONE reel that also works as a story (Tiffany Dec 11 12:39am; replaces the separate story cut)
 Files: assets/social/year-of-the-goat-launch/reel/v5.2/ = year-of-the-goat-reel.mp4 (49.4s, 10.9 Mbps, encode_hq.py CRF 8), story-link-preview.png (a reel frame with a mock link sticker), cover.jpg, timeline.json, .lines.json. reel-for-story.mp4 is DELETED (no separate story version, ever).
 - Review page (NEW link): https://claude.ai/artifact/5qqJLN11fwiR8VjPFaYg5o (1796968126-a9fb); HQ hq/social v47.

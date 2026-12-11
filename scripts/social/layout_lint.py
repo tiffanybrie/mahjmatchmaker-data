@@ -10,7 +10,7 @@ Checks (1080x1920 numbers scale with the file):
   FOCAL LOW     centre of mass of the content (pixels that differ from the frame's ground colour) is below 60% of the height
   SIDE MARGINS  left and right margins of the content differ by more than 8% of the width (only when the content is not full-bleed)
   from the sidecar: ORPHAN, FALSE BREAK, MIXED ALIGNMENT
-  LINK ZONE     reel (Dec 11 12:39am, "ONE reel file that also works as a story"): no text of ours inside x 240-840, y 1540-1700 in any frame
+  LINK ZONE     reel (Dec 11 12:39am, "ONE reel file that also works as a story"): no text of ours inside the link bar x 240-840, y 1620-1740 in any frame
 OUR text vs PRODUCT print: with a sidecar, the margin / button-strip / link-zone checks use the sidecar's line boxes (the text WE set), so words
 printed on products (JOKER on a tile, DRAGON on a mat, anything inside a match card or an app screen) are not text violations. Without a
 sidecar the checks fall back to OCR and skip the PRODUCT_WORDS list.
@@ -34,7 +34,7 @@ def ocr_words(im):
     return [(d['text'][i].strip(), d['left'][i], d['top'][i], d['width'][i], d['height'][i]) for i in range(len(d['text']))
             if d['text'][i].strip().isalpha() and len(d['text'][i].strip()) >= 4 and float(d['conf'][i]) >= 80]
 PRODUCT_WORDS = {'JOKER', 'JOKE', 'DRAGON', 'DRAGONS', 'FLOWER', 'SEASON', 'EAST', 'WEST', 'NORTH', 'SOUTH', 'RETIRED'}
-ZONE = (240, 1540, 840, 1700)
+ZONE = (240, 1620, 840, 1740)   # the thin LINK BAR (refined Dec 11 12:49am; was y 1540-1700)
 def text_fails(cx, cyy, t, fmt):
     f = []
     if cyy < 192: f.append(f'TEXT MARGIN: "{t}" in the top 10% (y {round(cyy)})')
@@ -42,7 +42,7 @@ def text_fails(cx, cyy, t, fmt):
         if 240 < cx < 840 and 1500 < cyy < 1640: f.append(f'TEXT MARGIN: "{t}" inside the link zone')
     elif cyy > 1728: f.append(f'TEXT MARGIN: "{t}" in the bottom 10% (y {round(cyy)})')
     if fmt == 'reel' and cx > 960 and 1100 < cyy < 1700: f.append(f'TEXT MARGIN: "{t}" in the reel button strip')
-    if fmt == 'reel' and ZONE[0] < cx < ZONE[2] and ZONE[1] < cyy < ZONE[3]: f.append(f'LINK ZONE: "{t}" inside x 240-840, y 1540-1700')
+    if fmt == 'reel' and ZONE[0] < cx < ZONE[2] and ZONE[1] < cyy < ZONE[3]: f.append(f'LINK ZONE: "{t}" inside the link bar x 240-840, y 1620-1740')
     return f
 def lint_image(im, fmt, do_ocr=True):
     im = im.convert('RGB'); W, H = im.size; a = np.asarray(im).astype(float); sy = H / (1920.0 if fmt != 'feed' else H); fails = []
@@ -78,7 +78,7 @@ def lint(path, fmt, ignore_end=0.0):
         for b in boxes:                      # the text WE set, line by line (product print is not in the sidecar)
             for ln in b['lines']:
                 x0, y0, x1, y1 = ln['box']
-                if fmt == 'reel' and x0 < ZONE[2] and x1 > ZONE[0] and y0 < ZONE[3] and y1 > ZONE[1]: out.append(f'LINK ZONE: "{b["text"][:50]}" overlaps x 240-840, y 1540-1700')
+                if fmt == 'reel' and x0 < ZONE[2] and x1 > ZONE[0] and y0 < ZONE[3] and y1 > ZONE[1]: out.append(f'LINK ZONE: "{b["text"][:50]}" overlaps the link bar x 240-840, y 1620-1740')
                 else: out += [x.replace('"' + 'T' + '"', '') for x in text_fails((x0 + x1) / 2, (y0 + y1) / 2, b['text'][:50], fmt)]
         out += problems(boxes)
     return sorted(set(out), key=out.index)
