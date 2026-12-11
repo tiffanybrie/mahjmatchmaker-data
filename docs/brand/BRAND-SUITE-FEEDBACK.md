@@ -64,3 +64,9 @@ Canvas: https://claude.ai/artifact/7Mw7er5wu6nSKCA1T8JZXB ("making my graphic de
 47. LOGO: ready to LOSE the pink banner/rectangle ribbon: "ribbon becomes tiles": explore. Show it everywhere it would be used (linear gradient divider style, not full-size tiles).
 48. COLOUR HIERARCHY: navy + pink no longer dominate; they live only in the navy wordmark + pink heart inside the flame heart. Buttons go navy + rainbow; rainbow dividers.
 49. Round 4 hero: single phone = no; awaiting a 3-phone hero (point 40).
+
+## Round 5 hero review, Tiffany Dec 11 2:01am
+50. Heroes A1/A2 (angled mat + circle): NO, "looks confused"; drop the mat idea.
+51. B1 (pale pie wheel) she actually likes, but it fights: the rainbow logo + rainbow accents + a third tone (pastels). B2 (white) loses the wheel ("looks like a peppermint"). A true full-colour wheel at that size would overpower Find Your Mat-ch.
+52. Direction: get OUT OF "Literalville". Not a mat, not a circle, not a colour wheel: something that keeps FYM from just floating and makes it POP: maybe shadow, a split/division of the hero (white vs not-white, a two-colour split, a box, a sweeping cutout), a typical strong hero layout/transition. Floating separate shapes read badly; a single sweeping cutout could work. Matching = two things side by side; the swipe motion is ours (maybe).
+53. She will post reference examples of hero layouts/transitions next. WAIT for them before the next hero round.
