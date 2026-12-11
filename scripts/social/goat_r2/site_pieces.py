@@ -9,6 +9,7 @@ the live site or the Instagram profile: it builds the assets and staged blocks, 
   ROUND 3 (Tiffany Dec 10 10:59pm): the Instagram BIO NEVER CHANGES (no bio step in this kit). Her "link in bio" = the /links page, which gets the latest-album card (b).
   The hero leads with the YEAR OF THE GOAT MAT (poster + a longer first hold), then swipes through her top album mats with CONTRASTING racks
   (screens from fym_capture_r3.py); the second fanned card is the app's Anastasia + Cornflower Blue card (the Chantilly + blue card is gone).
+  /links card (Main, Dec 10 night): no plum band; lilac band (the set colour) with a peach 'New' pill lettered in green.
 Usage: python3 scripts/social/goat_r2/site_pieces.py"""
 import os, sys, json, subprocess, shutil
 from PIL import Image
@@ -23,7 +24,7 @@ def cover(im, w, h, cx=.5, cy=.5):
 # ---- (b) /links ----
 cover(Image.open(A + 'p/tiles-persp.jpg').convert('RGB'), 896, 492, .62, .45).save(R + 'assets/links/v2/feature-year-of-the-goat.jpg', quality=90)
 cover(Image.open(R + 'assets/covers/albums/00-year-of-the-goat-mahjong-tiles-cover.jpg').convert('RGB'), 280, 350).save(R + 'assets/links/v2/album-year-of-the-goat.jpg', quality=88)
-CARD = '''<a class="nw" href="https://www.mahjmatchmaker.com/year-of-the-goat-mahjong-tile-matches" style="background:#75465e;box-shadow:0 10px 24px rgba(117,70,94,.32)"><img src="{IMG}" alt="Year of the Goat mahjong tiles" width="448" height="246"><div><span class="new" style="color:#75465e">New</span><b>Year of the Goat<small>Oh My Mahjong · Our latest album · code MAHJMATCH</small></b><span style="font-size:26px">›</span></div></a>'''
+CARD = '''<a class="nw" href="https://www.mahjmatchmaker.com/year-of-the-goat-mahjong-tile-matches" style="background:#887295;box-shadow:0 10px 24px rgba(136,114,149,.34)"><img src="{IMG}" alt="Year of the Goat mahjong tiles" width="448" height="246"><div><span class="new" style="color:#48652f;background:#f8cfba">New</span><b>Year of the Goat<small>Oh My Mahjong · Our latest album · code MAHJMATCH</small></b><span style="font-size:26px">›</span></div></a>'''
 open(LK + 'card.html', 'w').write(CARD.replace('{IMG}', 'https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@<COMMIT>/assets/links/v2/feature-year-of-the-goat.jpg') + '\n')
 PREV = f'''<html><head><meta charset=utf8><style>@font-face{{font-family:Caprasimo;src:url({F}/Caprasimo.ttf)}}
 body{{margin:0;background:#fdf0e6;width:480px;padding:18px 16px;font-family:Montserrat,system-ui,sans-serif;box-sizing:border-box}}
