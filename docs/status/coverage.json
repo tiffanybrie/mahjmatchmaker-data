@@ -1,23 +1,24 @@
 {
- "at": "2026-12-09T06:55:21",
+ "at": "2026-12-12T06:51:00",
  "fym": "v119",
  "sources": {
   "fym": "site-app/fym-v119/index.html @569598b5 (live /find-your-match)",
-  "gallery": "matgallery-v125.json @7780535b (live /mahjong-mats, data-fym=v125)",
-  "search": "search-index.json @b4c85726 (live search.js pin)"
+  "gallery": "matgallery-v125.json @da42e87e (live /mahjong-mats, data-fym=v125)",
+  "search": "search-index.json @02895a12 (live search.js pin)"
  },
- "net_at": "2026-12-09T06:51:14",
- "summary": "9 OK, 20 GAP, 1 UNKNOWN",
+ "net_at": "2026-12-12T06:51:00",
+ "summary": "8 OK, 21 GAP, 1 UNKNOWN",
  "gaps": [
-  "Live brand pages with a verified line within 9 days: 38 of 48 (target all); as of 2026-12-09T06:51 | missing: averill-mahjong-discount-code (2026-11-19), i-love-mahj-discount-code (2026-11-18), mah-jongg-maven-discount-code (2026-11-19), mahj-pit-discount-code (2026-11-17), mahjong-co-discount-code (2026-11-18), noli-june-discount-code (2026-11-17) +4 more",
-  "Hub brands with their own brand page: 47 of 48 (target all) | missing: Fait à Main",
+  "Live brand pages with a verified line within 9 days: 29 of 47 (target all); as of 2026-12-12T06:51 | missing: anders-ruff-discount-code (2026-12-01), bam-bird-boutique-discount-code (2026-12-01), bird-and-bamboo-discount-code (2026-12-01), britt-mills-discount-code (2026-12-01), charleston-mahjong-club-discount-code (2026-12-01), hip-hip-mahjong-discount-code (2026-12-01) +12 more",
+  "Hub brands with their own brand page: 46 of 47 (target all) | missing: Fait à Main",
   "Live brand pages in the sitemap but not on the codes hub: 1 (target 0) | missing: /sunday-mahjong-discount-code",
-  "Approved/overdue items older than 3 days (OVERDUE + DESK Blocked): 302 (target 0); 25 more carry no date, so they cannot age (give each a date) | missing: OVERDUE Dec 3: since 2026-12-03 | PLANOLY AUDIT (d) Thu Dec 3 ~9:30pm ET: IG workspac, OVERDUE Dec 3: since 2026-12-03 | NEW ALBUM (f) BEAUMONT: live (200), on /mahjong-til, OVERDUE Dec 3: since 2026-12-03 | MATCH-INBOX (rule e) recount Thu Dec 3 9pm: 190 und, OVERDUE Dec 3: since 2026-12-03 | HER 24-HOUR RULE (9:00pm): every hand-off / waiting, OVERDUE Dec 2: since 2026-12-02 | PLANOLY AUDIT (d) Wed Dec 2 9pm ET: IG workspace 0 , OVERDUE Dec 2: since 2026-12-02 | NEW ALBUM (f) hq/indexing: no row for Deco Indigo o +296 more",
+  "Approved/overdue items older than 3 days (OVERDUE + DESK Blocked): 323 (target 0); 24 more carry no date, so they cannot age (give each a date) | missing: OVERDUE Dec 6: since 2026-12-06 | PLANOLY AUDIT (d) Sun Dec 6 ~9:50pm ET (6th night):, OVERDUE Dec 6: since 2026-12-06 | PLANOLY FB TARGETS missing on 10 IG groups (rule d), OVERDUE Dec 6: since 2026-12-06 | NEW ALBUM (f): hq/indexing rows for Beaumont, Deco , OVERDUE Dec 6: since 2026-12-06 | BRAND WATCH REBUILD (Dec 6 12:46pm) built, NOT publ, OVERDUE Dec 6: since 2026-12-06 | FYM 1.25.14 (4 Brand Watch tile sets + 3 Charleston, OVERDUE Dec 6: since 2026-12-06 | CMC CABANA CLUB + APRES-SKI double album: slot Mon  +317 more",
   "ShopMy mats live in FYM: 0 of 0 (target all); shopmy-crosscheck-2026-12-08.json: ? staged, 0 Amazon (her pick), 0 skipped, 0 photo-held; checked against v123, live is v119",
   "Mats with a price (price filter hides the rest): 1451 of 1574 (target all) | missing: Oh My Mahjong 32, Amazon 28, Let's Be Besties 22, Rebecca Illustrated 7, Bespoke Mahjong 5, Tigre de Tartan 5 +13 more",
-  "Visible FYM mats that are in the Mat Gallery: 1502 of 1504 (target all); out on purpose: side B / twin listing 44, duplicate (hidden_oct20.csv) 3, duplicate photo merged into its twin 7, gallery photo hold (with reason) 8, House of Hearts (FYM only, Oct 25) 8, removed brand: her album-matched mats kept in the gallery (Nov 6 1:33pm) 9 | missing: Let's Be Besties: Blue Octagon Pattern no. 53, Let's Be Besties: Navy Green Sky Gator Skin Leatherette",
+  "Visible FYM mats that are in the Mat Gallery: 1490 of 1506 (target all); out on purpose: side B / twin listing 44, duplicate (hidden_oct20.csv) 3, gallery photo hold (with reason) 8, House of Hearts (FYM only, Oct 25) 8, duplicate photo merged into its twin 5, removed brand: her album-matched mats kept in the gallery (Nov 6 1:33pm) 9 | missing: Mahjong Register: Butterfly Belle Premium, Mahjong Register: Pretty in Plum Premium, Mahjong Register: Buttercup Cherie Premium, Mahjong Register: Snowflake Lodge Premium, Mahjong Register: Peppermint Patty Premium, Mahjong Register: Letters to Santa Premium +10 more",
+  "Gallery mats that FYM hides: 1 (target 0); 439 gallery rows not found in FYM at all | missing: Mahj Squad: Pink Floral Chinoiserie",
   "Live gallery built from the live FYM (v119): 0 of 1 (target all); gallery data-fym=v125",
-  "Live album pages wired to an FYM tile set: 38 of 49 (target all) | missing: beaumont, deco-indigo, deco-lagoon, deco-mulberry, lilac-soiree, papaya-spritz +5 more",
+  "Live album pages wired to an FYM tile set: 38 of 50 (target all) | missing: beaumont, deco-indigo, deco-lagoon, deco-mulberry, lilac-soiree, papaya-spritz +6 more",
   "FYM sets with her picks that link to their album: 48 of 53 (target all) | missing: December 1994, Hummingbird, Sunday, Papaya Spritz, Spirit of Christmas",
   "Table view walls (back colour confirmed): 254 of 282 visible tile sets (target all) | missing: Holly Jolly (Rudolph Red), Holly Jolly (Grinch Green), Nutcracker Ballet, Round Top Stamped, White Signature, The Belle +22 more",
   "Racks usable in Table view: 232 of 298 visible racks (target all) | missing: Dark Tortoise and Brass Acrylic Racks, Wood Racks with Classic Pusher, Dark Tortoise Classic Acrylic Racks, Clear Acrylic Racks with Scalloped Pusher, Wavy Mahjong Rack Pusher Set - White, Wavy Mahjong Rack Pusher Set - Light Pink +60 more",
@@ -26,7 +27,7 @@
   "Her FYM picks named on the live album page: 1751 of 1884 (target all); name match, a little noise | missing: Very Merry Wreath Premium (19), Festive Plaid Premium (9), Bespoke x Corey Paige - Holiday Love Mat - Red/Green (Side A: All-Over Hearts) (8), Letters to Santa Premium (7), Paige Spearin “Shell Yeah” (7), Ski Club Mat - Periwinkle Center (7) +4 more",
   "Search entries pointing at hidden/missing holiday sections: 4 (target 0) | missing: hummingbird, nature-walk, sunday, sunday-blues",
   "Holiday sets linking to their own holiday-page section: 0 of 10 (target all) | missing: Dear Santa, Rackin' Rudolph, Holly Jolly (Rudolph Red), Holly Jolly (Grinch Green), Holly Jolly (Sugarplum Pink), Nivalee (Glacier Blue) +4 more",
-  "Gallery mats findable in site search: 1910 of 1925 (target all) | missing: averill-mahjong--monet-s-garden, brewtifully--dear-valentine, brewtifully--flourish, brewtifully--sugar-cookie-valentine, britt-mills--plumage-ii, charleston-mahjong-club--first-blooms-of-spring +9 more",
+  "Live album pages in the site search: 49 of 50 (target all) | missing: /year-of-the-goat-mahjong-tile-matches",
   "Tile sets in a colour group (tile colour filter): 274 of 282 (target all) | missing: The Empress, Art Deco, Hocus Pocus Halloween, Mahj-O-Ween, Celebration, Fire + Fortune (Ember) +2 more",
   "Tile sets with a tagline (\"dating profile\" line): 1 of 282 (target all) | missing: Heritage 1.0, Gatsby, Heritage 2.0, Drake, Lagoon, Seabreeze +41 more"
  ],
@@ -39,7 +40,7 @@
    "area": "Codes",
    "status": "OK",
    "have": 0,
-   "total": 2,
+   "total": 3,
    "target": "0",
    "text": "Removed pages still live or in the sitemap: 0 (target 0)"
   },
@@ -56,35 +57,35 @@
    "id": "truth_brands",
    "area": "Codes",
    "status": "OK",
-   "have": 48,
-   "total": 48,
+   "have": 47,
+   "total": 47,
    "target": "all",
-   "text": "Hub brands with a code-truth entry, pct or terms (live_codes_check can catch a wrong offer): 48 of 48 (target all)"
+   "text": "Hub brands with a code-truth entry, pct or terms (live_codes_check can catch a wrong offer): 47 of 47 (target all)"
   },
   {
    "id": "verified",
    "area": "Codes",
    "status": "GAP",
-   "have": 38,
-   "total": 48,
+   "have": 29,
+   "total": 47,
    "target": "all",
-   "text": "Live brand pages with a verified line within 9 days: 38 of 48 (target all); as of 2026-12-09T06:51 | missing: averill-mahjong-discount-code (2026-11-19), i-love-mahj-discount-code (2026-11-18), mah-jongg-maven-discount-code (2026-11-19), mahj-pit-discount-code (2026-11-17), mahjong-co-discount-code (2026-11-18), noli-june-discount-code (2026-11-17) +4 more"
+   "text": "Live brand pages with a verified line within 9 days: 29 of 47 (target all); as of 2026-12-12T06:51 | missing: anders-ruff-discount-code (2026-12-01), bam-bird-boutique-discount-code (2026-12-01), bird-and-bamboo-discount-code (2026-12-01), britt-mills-discount-code (2026-12-01), charleston-mahjong-club-discount-code (2026-12-01), hip-hip-mahjong-discount-code (2026-12-01) +12 more"
   },
   {
    "id": "hub_pages",
    "area": "Codes",
    "status": "GAP",
-   "have": 47,
-   "total": 48,
+   "have": 46,
+   "total": 47,
    "target": "all",
-   "text": "Hub brands with their own brand page: 47 of 48 (target all) | missing: Fait à Main"
+   "text": "Hub brands with their own brand page: 46 of 47 (target all) | missing: Fait à Main"
   },
   {
    "id": "orphan_brand_pages",
    "area": "Codes",
    "status": "GAP",
    "have": 1,
-   "total": 48,
+   "total": 47,
    "target": "0",
    "text": "Live brand pages in the sitemap but not on the codes hub: 1 (target 0) | missing: /sunday-mahjong-discount-code"
   },
@@ -92,10 +93,10 @@
    "id": "approved_old",
    "area": "Ops",
    "status": "GAP",
-   "have": 302,
-   "total": 369,
+   "have": 323,
+   "total": 374,
    "target": "0",
-   "text": "Approved/overdue items older than 3 days (OVERDUE + DESK Blocked): 302 (target 0); 25 more carry no date, so they cannot age (give each a date) | missing: OVERDUE Dec 3: since 2026-12-03 | PLANOLY AUDIT (d) Thu Dec 3 ~9:30pm ET: IG workspac, OVERDUE Dec 3: since 2026-12-03 | NEW ALBUM (f) BEAUMONT: live (200), on /mahjong-til, OVERDUE Dec 3: since 2026-12-03 | MATCH-INBOX (rule e) recount Thu Dec 3 9pm: 190 und, OVERDUE Dec 3: since 2026-12-03 | HER 24-HOUR RULE (9:00pm): every hand-off / waiting, OVERDUE Dec 2: since 2026-12-02 | PLANOLY AUDIT (d) Wed Dec 2 9pm ET: IG workspace 0 , OVERDUE Dec 2: since 2026-12-02 | NEW ALBUM (f) hq/indexing: no row for Deco Indigo o +296 more"
+   "text": "Approved/overdue items older than 3 days (OVERDUE + DESK Blocked): 323 (target 0); 24 more carry no date, so they cannot age (give each a date) | missing: OVERDUE Dec 6: since 2026-12-06 | PLANOLY AUDIT (d) Sun Dec 6 ~9:50pm ET (6th night):, OVERDUE Dec 6: since 2026-12-06 | PLANOLY FB TARGETS missing on 10 IG groups (rule d), OVERDUE Dec 6: since 2026-12-06 | NEW ALBUM (f): hq/indexing rows for Beaumont, Deco , OVERDUE Dec 6: since 2026-12-06 | BRAND WATCH REBUILD (Dec 6 12:46pm) built, NOT publ, OVERDUE Dec 6: since 2026-12-06 | FYM 1.25.14 (4 Brand Watch tile sets + 3 Charleston, OVERDUE Dec 6: since 2026-12-06 | CMC CABANA CLUB + APRES-SKI double album: slot Mon  +317 more"
   },
   {
    "id": "shopmy_unaccounted",
@@ -128,19 +129,19 @@
    "id": "gallery_has_fym",
    "area": "Gallery",
    "status": "GAP",
-   "have": 1502,
-   "total": 1504,
+   "have": 1490,
+   "total": 1506,
    "target": "all",
-   "text": "Visible FYM mats that are in the Mat Gallery: 1502 of 1504 (target all); out on purpose: side B / twin listing 44, duplicate (hidden_oct20.csv) 3, duplicate photo merged into its twin 7, gallery photo hold (with reason) 8, House of Hearts (FYM only, Oct 25) 8, removed brand: her album-matched mats kept in the gallery (Nov 6 1:33pm) 9 | missing: Let's Be Besties: Blue Octagon Pattern no. 53, Let's Be Besties: Navy Green Sky Gator Skin Leatherette"
+   "text": "Visible FYM mats that are in the Mat Gallery: 1490 of 1506 (target all); out on purpose: side B / twin listing 44, duplicate (hidden_oct20.csv) 3, gallery photo hold (with reason) 8, House of Hearts (FYM only, Oct 25) 8, duplicate photo merged into its twin 5, removed brand: her album-matched mats kept in the gallery (Nov 6 1:33pm) 9 | missing: Mahjong Register: Butterfly Belle Premium, Mahjong Register: Pretty in Plum Premium, Mahjong Register: Buttercup Cherie Premium, Mahjong Register: Snowflake Lodge Premium, Mahjong Register: Peppermint Patty Premium, Mahjong Register: Letters to Santa Premium +10 more"
   },
   {
    "id": "gallery_shows_hidden",
    "area": "Gallery",
-   "status": "OK",
-   "have": 0,
-   "total": 1925,
+   "status": "GAP",
+   "have": 1,
+   "total": 1924,
    "target": "0",
-   "text": "Gallery mats that FYM hides: 0 (target 0); 428 gallery rows not found in FYM at all"
+   "text": "Gallery mats that FYM hides: 1 (target 0); 439 gallery rows not found in FYM at all | missing: Mahj Squad: Pink Floral Chinoiserie"
   },
   {
    "id": "gallery_version",
@@ -156,9 +157,9 @@
    "area": "Albums",
    "status": "GAP",
    "have": 38,
-   "total": 49,
+   "total": 50,
    "target": "all",
-   "text": "Live album pages wired to an FYM tile set: 38 of 49 (target all) | missing: beaumont, deco-indigo, deco-lagoon, deco-mulberry, lilac-soiree, papaya-spritz +5 more"
+   "text": "Live album pages wired to an FYM tile set: 38 of 50 (target all) | missing: beaumont, deco-indigo, deco-lagoon, deco-mulberry, lilac-soiree, papaya-spritz +6 more"
   },
   {
    "id": "fym_album_link",
@@ -253,20 +254,20 @@
   {
    "id": "search_albums",
    "area": "Search",
-   "status": "OK",
+   "status": "GAP",
    "have": 49,
-   "total": 49,
+   "total": 50,
    "target": "all",
-   "text": "Live album pages in the site search: 49 of 49 (target all)"
+   "text": "Live album pages in the site search: 49 of 50 (target all) | missing: /year-of-the-goat-mahjong-tile-matches"
   },
   {
    "id": "search_mats",
    "area": "Search",
-   "status": "GAP",
-   "have": 1910,
-   "total": 1925,
+   "status": "OK",
+   "have": 1924,
+   "total": 1924,
    "target": "all",
-   "text": "Gallery mats findable in site search: 1910 of 1925 (target all) | missing: averill-mahjong--monet-s-garden, brewtifully--dear-valentine, brewtifully--flourish, brewtifully--sugar-cookie-valentine, britt-mills--plumage-ii, charleston-mahjong-club--first-blooms-of-spring +9 more"
+   "text": "Gallery mats findable in site search: 1924 of 1924 (target all)"
   },
   {
    "id": "tile_colours",
@@ -306,19 +307,19 @@
   }
  ],
  "net": {
-  "at": "2026-12-09T06:51:14",
+  "at": "2026-12-12T06:51:00",
   "errors": [],
   "fym_pin": {
    "sha": "569598b526e0b1b0bbd95344d2e8095bd6abbee8",
    "path": "site-app/fym-v119/index.html"
   },
   "gallery_pin": {
-   "sha": "7780535b76475732ae6e43ecf24ae81bd7ed28ef",
+   "sha": "da42e87e4383201f31b3d1e92b897ba64b22292f",
    "path": "site/livepatch/matgallery/data/matgallery-v125.json"
   },
   "gallery_data_fym": "v125",
   "search_pin": {
-   "sha": "b4c85726d8f70deff68d0d9047fcd0058cda3706",
+   "sha": "02895a12b22593561dfd5f9849cfcd8e3475a840",
    "path": "assets/search/search-index.json"
   },
   "sitemap": [
@@ -376,7 +377,6 @@
    "/hip-hip-mahjong-discount-code",
    "/virora-mahjong-discount-code",
    "/yellow-mountain-imports-discount-code",
-   "/mahjong-co-discount-code",
    "/i-love-mahj-discount-code",
    "/heritage-mahjong-tile-matches",
    "/glow-wild-mahjong-tile-matches",
@@ -466,6 +466,7 @@
    "/mahjilune-discount-code",
    "/beaumont-mahjong-tile-matches",
    "/sweet-jojo-mahjong-discount-code",
+   "/year-of-the-goat-mahjong-tile-matches",
    "/mahjong-discount-codes"
   ],
   "hub_brands": [
@@ -568,10 +569,6 @@
    [
     "Yellow Mountain Imports",
     "/yellow-mountain-imports-discount-code"
-   ],
-   [
-    "Mahjong Co.",
-    "/mahjong-co-discount-code"
    ],
    [
     "I Love Mahj",
@@ -706,8 +703,8 @@
    "/averill-mahjong-discount-code": {
     "status": 200,
     "redirected": false,
-    "verified": "2026-11-19",
-    "verified_min": "2026-11-19"
+    "verified": "2026-12-10",
+    "verified_min": "2026-12-10"
    },
    "/bam-bird-boutique-discount-code": {
     "status": 200,
@@ -802,8 +799,8 @@
    "/mah-jongg-maven-discount-code": {
     "status": 200,
     "redirected": false,
-    "verified": "2026-11-19",
-    "verified_min": "2026-11-19"
+    "verified": "2026-12-09",
+    "verified_min": "2026-12-09"
    },
    "/mahj-and-vine-discount-code": {
     "status": 200,
@@ -842,10 +839,10 @@
     "verified_min": "2026-12-04"
    },
    "/mahjong-co-discount-code": {
-    "status": 200,
+    "status": 404,
     "redirected": false,
-    "verified": "2026-11-18",
-    "verified_min": "2026-11-18"
+    "verified": null,
+    "verified_min": null
    },
    "/mahjong-register-discount-code": {
     "status": 200,
@@ -898,8 +895,8 @@
    "/noli-june-discount-code": {
     "status": 200,
     "redirected": false,
-    "verified": "2026-11-17",
-    "verified_min": "2026-11-17"
+    "verified": "2026-12-09",
+    "verified_min": "2026-12-09"
    },
    "/oh-my-mahjong-discount-code": {
     "status": 200,
@@ -952,8 +949,8 @@
    "/the-mahjong-press-discount-code": {
     "status": 200,
     "redirected": false,
-    "verified": "2026-11-17",
-    "verified_min": "2026-11-17"
+    "verified": "2026-12-10",
+    "verified_min": "2026-12-10"
    },
    "/tigre-de-tartan-discount-code": {
     "status": 200,
@@ -1216,6 +1213,10 @@
     "redirected": false
    },
    "/willow-mahjong-tile-matches": {
+    "status": 200,
+    "redirected": false
+   },
+   "/year-of-the-goat-mahjong-tile-matches": {
     "status": 200,
     "redirected": false
    },
