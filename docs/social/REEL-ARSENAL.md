@@ -1,6 +1,6 @@
 # Reel arsenal: approved ways to show our recurring graphics (Tiffany Dec 11 8:21pm)
 "You should have in your arsenal several ways of displaying things that are approved by me... mix and match your reels."
-Every reel is ASSEMBLED from components on this list (her approved work), mixed differently each time. Never one layout for everything, never a fresh basic layout when an approved one exists. Before building: pick components, check the last 3 reels used different ones, and log the picks in the reel's README.
+These are NOT rules and there is no single right way to make an album reel (Tiffany 8:23pm). They are approved building blocks to mix and match. The one thing that's wrong is the same treatment across consecutive reels (12 days of the same mat grid). Vary it. Before building: pick components, check the last 3 reels used different ones, and log the picks in the reel's README.
 Only add a component after she approves it. Mark weak or rejected ones instead of deleting them.
 
 ## A. Album match cards (tiles + mat + racks on the card)
@@ -10,8 +10,8 @@ Only add a component after she approves it. Mark weak or rejected ones instead o
 | A2 | Card spin / deck stack | Dear Santa holiday reel Nov 19, HQ posts/2026-11-19-dear-santa-reel (blob f0bb78dc) | Her open note: needs a cover card intro |
 | A3 | Fill the frame with cards (a wall, not a pile) | holiday intro reel v5 match-card wall (assets/social/holiday-nov1/intro/, approved Nov 3 "we got there") | APPROVED (as part of v5) |
 | A4 | Alternating carousels (rows sliding opposite ways) | her idea Dec 11; the logo-row motion on the Goat carousel end card | To build; show her first |
-| A5 | Small 2x2 / 3x3 grids of cards with a title above | Goat v5-v9 | REJECTED as the main showcase ("small, hard to see, boring text above") |
-| A6 | Mats around the tiles, no cards (12 Days Dec 1 top-8) | assets/social/12-days/ | REJECTED for album reels ("mailing it in") |
+| A5 | Grids of cards (2x2 / 3x3) | Goat v5-v9 | A component, used sometimes. Her Goat v9 notes: cards too small, no animation, weak titles. If used: big enough to read, animated, good type |
+| A6 | Mats around the tiles (top-8 mat grid, no cards) | assets/social/12-days/ | A component, used sometimes: a different way to show an album without the cards, or alongside them. What failed was using it for all 12 days in a row |
 
 ## B. Find Your Mat-ch mock-ups / phone
 | # | Component | Source | Status |

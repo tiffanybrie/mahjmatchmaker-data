@@ -260,7 +260,7 @@ ASK: (1) rebuild every 12 Days reel (Dec 12-23) on this template: cover card int
 Tiffany confirmed assets/social/templates/album-reel-TEMPLATE-rackin-rudolph-album-flip-nov19.mp4. Dear Santa was the card-spin cut and is NOT the template (last FYM-REEL-RULES line). Rebuild the 12 Days reels on the album flip: cover card intro, album cover, big match cards turning like pages, the Find Your Mat-ch part, then the end card with fuller, faster logo rows.
 
 ### Dec 11 8:19pm · add to the 12 Days rebuild (her notes, now FYM-REEL-RULES last 3 lines)
-- Every day's reel must show that album's REAL match cards BIG, not mats around tiles.
+- Mix it across the 12 days: real match cards big on most days, a mat layout on some days, both together on others. Never the same treatment day after day (her 8:23pm).
 - Rotate the showcase across the 12 days: album flip, card stack, fill-the-frame, alternating carousels, plus new ideas. No two neighbouring days get the same one.
 - End card: the Goat carousel end card's motion and rows, with the holiday "Your" in red and the corrected Find Your Mat-ch spacing.
 - Her verdict on the Dec 1 set: "mailing it in." Treat this as the A+ redo.
@@ -269,4 +269,4 @@ Tiffany confirmed assets/social/templates/album-reel-TEMPLATE-rackin-rudolph-alb
 She wants a library of APPROVED components for the graphics we show again and again (album match cards, Find Your Mat-ch mock-ups, phone screens), so reels are mixed and matched, never the same basic layout. Main started the list from her approved work. ASK (after the Sun 10am reset unless it's needed for 12 Days):
 1. Build a visual arsenal page (artifact) with a short clip or still for each component, sourced from the files listed, including her Canva templates.
 2. Make every reel builder log which components it used.
-3. Add a gate that refuses a reel whose match-card showcase is A5 or A6, or that repeats the previous reel's showcase.
+3. Add a variety check only: refuse a reel whose main showcase repeats the previous reel's (or a run of the same treatment). No component is banned; A5/A6 are fine sometimes (her 8:23pm: "they're not rules").
