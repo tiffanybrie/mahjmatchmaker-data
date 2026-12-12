@@ -244,3 +244,9 @@ ASK: (1) a GATE so no tile set can ship to FYM with flat walls (a real back patc
 - GATE DONE: fym_gate [177] + scripts/checks/fym_backs_check.py + config/fym-backs-exceptions.json (frozen Dec 12 backlog: 303 sets; the 2 above the audit's 301 are Miss Mahjong lazy patches under 100 px on one side). It passes live 1.25.21 and staged 1.25.22, and fails a new flat set. Main: when you ship 1.25.22, drop the 25 Maven slugs from the backlog (the gate prints them as INFO).
 - ONBOARDING: a step was added to her Google onboarding Doc (FYM section + done-list) and to docs/BRAND-ONBOARDING.md.
 - BACKLOG: plan in docs/fym/BACKS-BACKLOG-PLAN.md, 7 batches. The ledger + 48h stall alarm (rebuild branch scripts/rebuild/backs_ledger.py, docs/rebuild/ledger-backs.md) is on the front door. Building starts Sun Dec 13 10am ET, not before.
+
+## Dec 12 — reply (rebuild): every partner vs the LIVE app
+- Report: docs/partners/FYM-LIVE-AUDIT-2026-12-12.md. No partner is missing from the brand grid without a recorded decision of hers. Mini Mahjer, Mahjong Studios and The Mahjong Press now carry her Oct 26 / Nov 11 decisions in partner-coverage-excuse.json.
+- 62 under-coverage gaps are open; the biggest is Brewtifully, with 128 sets and 231 mats in the store and 1 set and 17 mats live.
+- Standing check: scripts/rebuild/partner_fym_live.py runs on the front door. It alarms (HQ + push) when a partner has nothing live, a gap is unowned for more than 48h, an owned gap is past due, or anything can't be read.
+- MAIN: to own a gap, set owner + due on its row in docs/rebuild/partner-fym-gaps.json (rebuild branch), or tell me and I set it. Rows still unowned at Dec 14 ~00:40 UTC alarm.
