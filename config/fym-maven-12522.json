@@ -1,0 +1,888 @@
+{
+ "_about": "1.25.22 Maven photo + back-patch sources (builder/fym_fix_dec11/maven12522.py)",
+ "sets": {
+  "maven-teal-blue": {
+   "photo_src": "maven-teal-blue_0.jpg",
+   "photo_mode": "tight",
+   "patch_src": "maven-teal-blue_0.jpg",
+   "patch_boxes": [
+    [
+     313,
+     711,
+     468,
+     878,
+     1
+    ],
+    [
+     326,
+     711,
+     480,
+     878,
+     1
+    ],
+    [
+     339,
+     711,
+     493,
+     878,
+     1
+    ],
+    [
+     351,
+     711,
+     506,
+     878,
+     1
+    ]
+   ],
+   "patch_b": "#005c7e",
+   "patch_bytes": 980
+  },
+  "maven-turquoise": {
+   "photo_src": "maven-turquoise_0.jpg",
+   "photo_mode": "tight",
+   "patch_src": "maven-turquoise_0.jpg",
+   "patch_boxes": [
+    [
+     913,
+     889,
+     1091,
+     1034,
+     1
+    ],
+    [
+     936,
+     889,
+     1115,
+     1034,
+     1
+    ],
+    [
+     960,
+     889,
+     1139,
+     1034,
+     1
+    ],
+    [
+     984,
+     889,
+     1162,
+     1034,
+     1
+    ]
+   ],
+   "patch_b": "#25b5b0",
+   "patch_bytes": 622
+  },
+  "maven-black": {
+   "photo_src": "maven-black_0.jpg",
+   "photo_mode": [
+    "bbox",
+    380,
+    225,
+    900,
+    545
+   ],
+   "patch_src": "maven-black_0.jpg",
+   "patch_boxes": [
+    [
+     431,
+     295,
+     496,
+     396
+    ],
+    [
+     459,
+     295,
+     524,
+     396
+    ],
+    [
+     431,
+     343,
+     496,
+     444
+    ],
+    [
+     459,
+     343,
+     524,
+     444
+    ]
+   ],
+   "patch_b": "#222226",
+   "patch_bytes": 712
+  },
+  "maven-lavender": {
+   "photo_src": "maven-lavender_0.jpg",
+   "photo_mode": "tight",
+   "patch_src": "maven-lavender_0.jpg",
+   "patch_boxes": [
+    [
+     402,
+     845,
+     463,
+     939
+    ],
+    [
+     428,
+     845,
+     489,
+     939
+    ],
+    [
+     402,
+     960,
+     463,
+     1055
+    ],
+    [
+     428,
+     960,
+     489,
+     1055
+    ]
+   ],
+   "patch_b": "#997dcf",
+   "patch_bytes": 586
+  },
+  "maven-light-pink": {
+   "photo_src": "maven-light-pink_0.jpg",
+   "photo_mode": "tight",
+   "patch_src": "maven-light-pink_0.jpg",
+   "patch_boxes": [
+    [
+     380,
+     814,
+     447,
+     917
+    ],
+    [
+     408,
+     814,
+     475,
+     917
+    ],
+    [
+     380,
+     962,
+     447,
+     1066
+    ],
+    [
+     408,
+     962,
+     475,
+     1066
+    ]
+   ],
+   "patch_b": "#f0aab1",
+   "patch_bytes": 702
+  },
+  "maven-mauve": {
+   "photo_src": "maven-mauve_0.jpg",
+   "photo_mode": "tight",
+   "patch_src": "maven-mauve_0.jpg",
+   "patch_boxes": [
+    [
+     387,
+     794,
+     475,
+     931
+    ],
+    [
+     424,
+     794,
+     513,
+     931
+    ],
+    [
+     387,
+     912,
+     475,
+     1049
+    ],
+    [
+     424,
+     912,
+     513,
+     1049
+    ]
+   ],
+   "patch_b": "#b97b81",
+   "patch_bytes": 734
+  },
+  "maven-dark-pink": {
+   "photo_src": "maven-dark-pink_0.jpg",
+   "photo_mode": "tight",
+   "patch_src": "maven-dark-pink_0.jpg",
+   "patch_boxes": [
+    [
+     935,
+     995,
+     1004,
+     1052,
+     1
+    ],
+    [
+     985,
+     995,
+     1055,
+     1052,
+     1
+    ],
+    [
+     1036,
+     995,
+     1106,
+     1052,
+     1
+    ],
+    [
+     1087,
+     995,
+     1156,
+     1052,
+     1
+    ]
+   ],
+   "patch_b": "#e56283",
+   "patch_bytes": 1026
+  },
+  "maven-butterscotch-yellow": {
+   "photo_src": "maven-butterscotch-yellow_0.jpg",
+   "photo_mode": "tight",
+   "patch_src": "maven-butterscotch-yellow_0.jpg",
+   "patch_boxes": [
+    [
+     470,
+     849,
+     545,
+     964
+    ],
+    [
+     502,
+     849,
+     577,
+     964
+    ],
+    [
+     470,
+     943,
+     545,
+     1059
+    ],
+    [
+     502,
+     943,
+     577,
+     1059
+    ]
+   ],
+   "patch_b": "#f5b800",
+   "patch_bytes": 686
+  },
+  "maven-green": {
+   "photo_src": "maven-green_0.jpg",
+   "photo_mode": "tight",
+   "patch_src": "maven-green_0.jpg",
+   "patch_boxes": [
+    [
+     140,
+     260,
+     223,
+     327,
+     1
+    ],
+    [
+     155,
+     260,
+     238,
+     327,
+     1
+    ],
+    [
+     169,
+     260,
+     252,
+     327,
+     1
+    ],
+    [
+     184,
+     260,
+     267,
+     327,
+     1
+    ]
+   ],
+   "patch_b": "#00a24e",
+   "patch_bytes": 704
+  },
+  "maven-light-blue": {
+   "photo_src": "maven-light-blue_0.jpg",
+   "photo_mode": "tight",
+   "patch_src": "maven-light-blue_2.jpg",
+   "patch_boxes": [
+    [
+     486,
+     853,
+     558,
+     965
+    ],
+    [
+     517,
+     853,
+     589,
+     965
+    ],
+    [
+     486,
+     934,
+     558,
+     1046
+    ],
+    [
+     517,
+     934,
+     589,
+     1046
+    ]
+   ],
+   "patch_b": "#01a6de",
+   "patch_bytes": 742
+  },
+  "maven-dark-pink-magenta-sparkle": {
+   "photo_src": "maven-dark-pink-magenta-sparkle_0.jpg",
+   "photo_mode": "tight",
+   "patch_src": "maven-dark-pink-magenta-sparkle_0.jpg",
+   "patch_boxes": [
+    [
+     521,
+     257,
+     624,
+     417
+    ],
+    [
+     565,
+     257,
+     668,
+     417
+    ],
+    [
+     521,
+     297,
+     624,
+     457
+    ],
+    [
+     565,
+     297,
+     668,
+     457
+    ]
+   ],
+   "patch_b": "#d31874",
+   "patch_bytes": 22676
+  },
+  "maven-burgundy-classic": {
+   "photo_src": "maven-burgundy-classic_1.jpg",
+   "photo_mode": "tight",
+   "patch_src": "maven-burgundy-classic_1.jpg",
+   "patch_boxes": [
+    [
+     890,
+     1026,
+     1001,
+     1199
+    ],
+    [
+     938,
+     1026,
+     1049,
+     1199
+    ],
+    [
+     890,
+     1048,
+     1001,
+     1222
+    ],
+    [
+     938,
+     1048,
+     1049,
+     1222
+    ]
+   ],
+   "patch_b": "#632324",
+   "patch_bytes": 994
+  },
+  "maven-green-classic": {
+   "photo_src": "maven-green-classic_1.jpg",
+   "photo_mode": "tight",
+   "patch_src": "maven-green-classic_1.jpg",
+   "patch_boxes": [
+    [
+     889,
+     959,
+     1024,
+     1169
+    ],
+    [
+     947,
+     959,
+     1082,
+     1169
+    ],
+    [
+     889,
+     990,
+     1024,
+     1200
+    ],
+    [
+     947,
+     990,
+     1082,
+     1200
+    ]
+   ],
+   "patch_b": "#17813c",
+   "patch_bytes": 720
+  },
+  "maven-butter-yellow": {
+   "photo_src": "maven-butter-yellow_2.jpg",
+   "photo_mode": "tight",
+   "patch_src": "maven-butter-yellow_2.jpg",
+   "patch_boxes": [
+    [
+     381,
+     871,
+     426,
+     940
+    ],
+    [
+     401,
+     871,
+     446,
+     940
+    ],
+    [
+     381,
+     1039,
+     426,
+     1109
+    ],
+    [
+     401,
+     1039,
+     446,
+     1109
+    ]
+   ],
+   "patch_b": "#f2e385",
+   "patch_bytes": 710
+  },
+  "maven-deep-sky-blue": {
+   "photo_src": "maven-deep-sky-blue_1.jpg",
+   "photo_mode": [
+    "box",
+    0,
+    200,
+    1600,
+    1800
+   ],
+   "patch_src": "maven-deep-sky-blue_0.jpg",
+   "patch_boxes": [
+    [
+     473,
+     846,
+     516,
+     913
+    ],
+    [
+     491,
+     846,
+     534,
+     913
+    ],
+    [
+     473,
+     978,
+     516,
+     1045
+    ],
+    [
+     491,
+     978,
+     534,
+     1045
+    ]
+   ],
+   "patch_b": "#0083e2",
+   "patch_bytes": 620
+  },
+  "maven-mint-green-sparkle": {
+   "photo_src": "maven-mint-green-sparkle_0.jpg",
+   "photo_mode": "tight",
+   "patch_src": "maven-mint-green-sparkle_0.jpg",
+   "patch_boxes": [
+    [
+     456,
+     805,
+     534,
+     926
+    ],
+    [
+     489,
+     805,
+     568,
+     926
+    ],
+    [
+     456,
+     893,
+     534,
+     1015
+    ],
+    [
+     489,
+     893,
+     568,
+     1015
+    ]
+   ],
+   "patch_b": "#01b98e",
+   "patch_bytes": 1904
+  },
+  "maven-light-blue-sparkle": {
+   "photo_src": "maven-light-blue-sparkle_3.jpg",
+   "photo_mode": [
+    "box",
+    0,
+    420,
+    1600,
+    2020
+   ],
+   "patch_src": "maven-light-blue-sparkle_1.jpg",
+   "patch_boxes": [
+    [
+     912,
+     936,
+     1065,
+     1172
+    ],
+    [
+     978,
+     936,
+     1131,
+     1172
+    ],
+    [
+     912,
+     951,
+     1065,
+     1188
+    ],
+    [
+     978,
+     951,
+     1131,
+     1188
+    ]
+   ],
+   "patch_b": "#61a0e4",
+   "patch_bytes": 21136
+  },
+  "maven-mediterranean-blue-sparkle": {
+   "photo_src": "maven-mediterranean-blue-sparkle_1.jpg",
+   "photo_mode": [
+    "bbox",
+    480,
+    730,
+    1180,
+    1245
+   ],
+   "patch_src": "maven-mediterranean-blue-sparkle_1.jpg",
+   "patch_boxes": [
+    [
+     980,
+     1060,
+     1058,
+     1123,
+     1
+    ],
+    [
+     993,
+     1060,
+     1072,
+     1123,
+     1
+    ],
+    [
+     1007,
+     1060,
+     1086,
+     1123,
+     1
+    ],
+    [
+     1021,
+     1060,
+     1099,
+     1123,
+     1
+    ]
+   ],
+   "patch_b": "#0277e2",
+   "patch_bytes": 4206
+  },
+  "maven-black-with-pink-ink": {
+   "photo_src": "maven-black-with-pink-ink_0.jpg",
+   "photo_mode": "tight",
+   "patch_src": "maven-black-with-pink-ink_0.jpg",
+   "patch_boxes": [
+    [
+     776,
+     1261,
+     983,
+     1428,
+     1
+    ],
+    [
+     882,
+     1261,
+     1090,
+     1428,
+     1
+    ],
+    [
+     989,
+     1261,
+     1197,
+     1428,
+     1
+    ],
+    [
+     1096,
+     1261,
+     1304,
+     1428,
+     1
+    ]
+   ],
+   "patch_b": "#1a1b1d",
+   "patch_bytes": 772
+  },
+  "maven-blue-gray": {
+   "photo_src": "maven-blue-gray_0.jpg",
+   "photo_mode": "tight",
+   "patch_src": "maven-blue-gray_0.jpg",
+   "patch_boxes": [
+    [
+     497,
+     840,
+     585,
+     977
+    ],
+    [
+     534,
+     840,
+     623,
+     977
+    ],
+    [
+     497,
+     892,
+     585,
+     1029
+    ],
+    [
+     534,
+     892,
+     623,
+     1029
+    ]
+   ],
+   "patch_b": "#89c1cf",
+   "patch_bytes": 688
+  },
+  "maven-emerald-jade-green": {
+   "photo_src": "maven-emerald-jade-green_0.jpg",
+   "photo_mode": "tight",
+   "patch_src": "maven-emerald-jade-green_0.jpg",
+   "patch_boxes": [
+    [
+     541,
+     894,
+     570,
+     939
+    ],
+    [
+     553,
+     894,
+     583,
+     939
+    ],
+    [
+     541,
+     1028,
+     570,
+     1073
+    ],
+    [
+     553,
+     1028,
+     583,
+     1073
+    ]
+   ],
+   "patch_b": "#0a603c",
+   "patch_bytes": 836
+  },
+  "maven-bubble-gum-pink": {
+   "photo_src": "maven-bubble-gum-pink_0.jpg",
+   "photo_mode": "tight",
+   "patch_src": "maven-bubble-gum-pink_0.jpg",
+   "patch_boxes": [
+    [
+     435,
+     848,
+     497,
+     945
+    ],
+    [
+     462,
+     848,
+     524,
+     945
+    ],
+    [
+     435,
+     958,
+     497,
+     1055
+    ],
+    [
+     462,
+     958,
+     524,
+     1055
+    ]
+   ],
+   "patch_b": "#f2b1bf",
+   "patch_bytes": 786
+  },
+  "maven-tangerine-orange": {
+   "photo_src": "maven-tangerine-orange_0.jpg",
+   "photo_mode": "tight",
+   "patch_src": "maven-tangerine-orange_0.jpg",
+   "patch_boxes": [
+    [
+     430,
+     862,
+     528,
+     1013
+    ],
+    [
+     472,
+     862,
+     570,
+     1013
+    ],
+    [
+     430,
+     906,
+     528,
+     1058
+    ],
+    [
+     472,
+     906,
+     570,
+     1058
+    ]
+   ],
+   "patch_b": "#f57508",
+   "patch_bytes": 736
+  },
+  "maven-royal-blue": {
+   "photo_src": "maven-royal-blue_2.jpg",
+   "photo_mode": [
+    "box",
+    0,
+    150,
+    1600,
+    1750
+   ],
+   "patch_src": "maven-royal-blue_0.jpg",
+   "patch_boxes": [
+    [
+     985,
+     1086,
+     1092,
+     1174,
+     1
+    ],
+    [
+     994,
+     1086,
+     1101,
+     1174,
+     1
+    ],
+    [
+     1002,
+     1086,
+     1109,
+     1174,
+     1
+    ],
+    [
+     1011,
+     1086,
+     1118,
+     1174,
+     1
+    ]
+   ],
+   "patch_b": "#0052a4",
+   "patch_bytes": 818
+  },
+  "maven-red": {
+   "photo_src": "maven-red_0.jpg",
+   "photo_mode": "tight",
+   "patch_src": "maven-red_0.jpg",
+   "patch_boxes": [
+    [
+     431,
+     940,
+     507,
+     1059
+    ],
+    [
+     464,
+     940,
+     540,
+     1059
+    ],
+    [
+     431,
+     1048,
+     507,
+     1167
+    ],
+    [
+     464,
+     1048,
+     540,
+     1167
+    ]
+   ],
+   "patch_b": "#96011b",
+   "patch_bytes": 586
+  }
+ }
+}
