@@ -310,3 +310,7 @@ Money rows with an order but no dollar amount (Mahj Squad, Bam! Let's Mahjong, B
 3. COLOR: body copy, buttons and headings are all navy. Use the brand colors: pink for the "Your", accent underline/rainbow strip on section heads, brand pink or rainbow on secondary buttons and highlights, navy only for main text and the primary button. Use the same palette as the home page / FYM. Audit every album and code page for the same plain-navy look.
 4. LOGO on the album cover image (purple box): it uses the OLD wordmark + pink "Find Your Mat-ch" banner under it. That is not the agreed logo. Use the approved wordmark (assets/brand/mahjmatchmaker-wordmark-notag.png, no pink tagline banner) and remove the banner. Find every cover and social card built from this template and rebuild.
 5. Add checks: no pink-banner wordmark in any album cover; no broken "Mat-ch" at 390px; pill image min size. Gate before publish, log in HQ.
+
+## Brand Watch roll run, Sat Dec 12 12:07am ET (cloud scheduled run, no computer)
+Read PASTE-FOR-MAIN.md: no new rounds after ROUND 12; ROUND 11 (Beaumont) still open.
+BLOCKED: Squarespace paste of the 4 carousel code blocks (Goat, Beaumont, Juniper, Sadie Jane) + live check of "dating profile, slide"; needs Main with Chrome / her computer (this run was cloud-only). Same for the OMM / Mentor news strip paste. Nothing here for Tiffany to relay.
