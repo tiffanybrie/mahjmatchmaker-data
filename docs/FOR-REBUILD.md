@@ -232,3 +232,10 @@ Audit EVERY partner brand against the LIVE app, not against config lists.
 - For each partner on the codes page or in HQ brands: is it in the live FYM brand grid? How many tile sets, mats and racks are live, versus what the brand's store sells (after her rules)? Which platform is the store on, and does any job actually read it?
 - Flag every brand that is missing or under-covered.
 - Then build a standing check that compares live FYM with the partner list and ALARMS (an HQ item plus a push) when a partner is missing or a gap sits unowned for more than 48 hours. A gap file nobody reads is not a check.
+
+## Dec 11 7:30pm — Table view backs were never finished (docs/fym/backs-audit-2026-12-11.md)
+- 301 of 388 visible FYM tile sets still draw flat-colour or one-tiny-crop walls. Only 87 have real back texture.
+- Nov 30 "27 sets" list: about 12 fixed. Dec 1 "Round 2": never built.
+- Every brand onboarded after Dec 2 (except Sweet Jojo Pearl x3) went in with flat colour. Maven was the norm, not a one-off. Maven is fixed in 1.25.22 (QA running).
+ASK: (1) a GATE so no tile set can ship to FYM with flat walls (a real back patch, or an explicit flagged exception with a reason). Make it part of the fym_gate and the onboarding checklist.
+(2) Own the 301-set backlog: batch it by brand revenue (OMM, My Fair, Bam Bird, Bespoke, Mac+Miller, Virora, Sweet Jojo...), with a ledger row per brand and an HQ alarm if a batch stalls more than 48h.
