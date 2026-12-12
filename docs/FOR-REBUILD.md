@@ -297,3 +297,6 @@ RULE: the moment a partner mat appears on its brand's site, whether "coming soon
 (1) Partner watch's store diff flags coming-soon and unpurchasable new mats as FYM ADD NOW, not as a sale or watch line.
 (2) FYM shows them with a "Coming soon" label and the launch date when the brand gives one. The shop link still works or reads "Coming soon".
 (3) A check (front door) listing new partner mats seen on a brand site but not yet in FYM, with age in hours. Over 24h = alarm.
+
+### Dec 11 9:45pm · CORRECTION to "My collection" ask #2: FYM ALREADY HAS ACCOUNTS (do not rebuild)
+Verified in site-app/fym-v125-16/index.html: v110 STARS = ♥ hearts on tile sets and mats, "My hearts" shelf (Tile sets / Mats / Match cards tabs), saved per device (localStorage). v111 ACCOUNTS = Supabase email sign-in (magic link or 6-digit code, no password); hearts + saved match cards (up to 600 hearts, 50 match cards) are stored in the user's account and merge across devices. So ask #2 is DONE: build "My collection" ON the existing account (extra fields next to stars/matches in user_metadata.fym), not a new system. Remaining new work: an "I own this" toggle separate from a heart, "My tiles / My mats" shelf per door, owned tile set opens on any mat in one tap, "New mats this week" row. Do not touch the sign-in flow.
