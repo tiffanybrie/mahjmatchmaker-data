@@ -22,6 +22,11 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from encode_hq import Encoder, W, H, FPS
 
 a = sys.argv
+# rules that landed in the last 48 h are printed first, so a build never runs on an ask the rules file has already corrected (Dec 12 miss)
+_new = subprocess.run(['git', '-C', os.path.dirname(os.path.abspath(__file__)), 'log', '--since=48 hours ago', '-p', '--format=', '--', '../../../docs/FYM-REEL-RULES.md'],
+                      capture_output=True, text=True).stdout
+_new = [l[1:] for l in _new.splitlines() if l.startswith('+') and not l.startswith('+++') and len(l) > 40]
+if _new: print('FYM-REEL-RULES added in the last 48 h (read before trusting the build):\n  ' + '\n  '.join(x[:200] for x in _new[-12:]))
 arg = lambda k, d: float(a[a.index(k) + 1]) if k in a else d
 cover, body, out = a[1], a[2], a[3]
 COVER_S, FADE_S = arg('--cover-s', 1.4), arg('--fade-s', 0.35)

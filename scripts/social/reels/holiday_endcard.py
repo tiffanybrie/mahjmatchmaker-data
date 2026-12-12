@@ -8,7 +8,8 @@ animation (the lockup's pop-in scale and fade are measured from each original fr
      the "d" of Find sat too far from the "Y" of Your), Find / Mat-ch in the brand navy #1d4584.
   2. the set line: "Match <Set> with 2,000+ mats & racks across brands" (2,000+ = mats + racks, live FYM).
   3. the outline pill: "COMMENT <WORD> FOR THE LINK" (12 Days captions say Comment ALBUM).
-Usage: holiday_endcard.py "<Set name>" <outdir> [--word ALBUM] [--num 2,000+]
+  4. (only with --shop TEXT) the pink pill, e.g. "Shop Sunday Mahjong" for a brand with no code (12 Days Day 6: no code anywhere).
+Usage: holiday_endcard.py "<Set name>" <outdir> [--word ALBUM] [--num 2,000+] [--shop "Shop Sunday Mahjong"]
 Writes <outdir>/endcard.mp4 (lossless-ish CRF 10, decoded again into the reel's single encode) + end.png.
 """
 import asyncio, os, subprocess, sys, tempfile
@@ -31,6 +32,7 @@ def args():
     for i, x in enumerate(a):
         if x == '--word': o['word'] = a[i + 1]
         if x == '--num': o['num'] = a[i + 1]
+        if x == '--shop': o['shop'] = a[i + 1]
     return o
 
 
@@ -52,6 +54,8 @@ async def render(o, T):
         'line': (html(f"""<div style="font:italic 700 {fs}px/{fs + 10}px PF;color:{LINE_NAVY};text-align:center">Match {o['name']} with {o['num']} mats<br>&amp; racks across brands</div>""", 1080, 190), 190),
         'cta': (html(f"""<div style="background:#fff;border:3px solid {GREEN};border-radius:99px;width:718px;height:78px;display:flex;align-items:center;justify-content:center;font:700 33px Pop;letter-spacing:.16em;color:{GREEN};box-sizing:border-box;padding-left:.16em">COMMENT {o['word']} FOR THE LINK</div>""", 1080, 97), 97),
     }
+    if o.get('shop'):
+        parts['shop'] = (html(f"""<div style="background:#c8315d;border-radius:99px;height:108px;padding:0 64px;display:flex;align-items:center;font:700 46px Pop;color:#fff;white-space:nowrap">{o['shop']}</div>""", 1080, 123), 123)
     async with async_playwright() as p:
         b = await p.chromium.launch(args=['--no-sandbox'], **({'executable_path': EXE} if os.path.exists(EXE) else {}))
         for k, (h, hh) in parts.items():
@@ -76,7 +80,8 @@ def main():
     last = np.asarray(Image.open(T + '/e/' + fr[-1]).convert('RGB')).astype(float)
     bgrow = np.median(last[:, 5:40], axis=1)  # plain background, per row (keeps any gradient)
     art, ref = {}, {}
-    for k, (y0, y1) in BANDS.items():
+    bands = dict(BANDS, **({'shop': (852, 975)} if o.get('shop') else {}))
+    for k, (y0, y1) in bands.items():
         im = Image.open(f'{T}/{k}.png').convert('RGBA')
         a = np.asarray(im).astype(float); al = a[..., 3] > 20
         ys, xs = np.nonzero(al); art[k] = (im.crop((xs.min(), ys.min(), xs.max() + 1, ys.max() + 1)))
@@ -84,7 +89,7 @@ def main():
         ref[k] = dict(h=yy.max() - yy.min() + 1, cy=y0 + (yy.max() + yy.min()) / 2, n=m.sum())
     for f in fr:
         im = Image.open(T + '/e/' + f).convert('RGB'); a = np.asarray(im).astype(float)
-        for k, (y0, y1) in BANDS.items():
+        for k, (y0, y1) in bands.items():
             band = a[y0:y1]; m = mask(band, bgrow[y0:y1, None, :])
             if m.sum() < 30: continue
             yy, _ = np.nonzero(m)
@@ -104,6 +109,7 @@ def main():
     subprocess.check_call(['ffmpeg', '-v', 'error', '-y', '-framerate', '30', '-i', T + '/e/%04d.png', '-vf', 'format=yuv420p',
                            '-c:v', 'libx264', '-preset', 'slow', '-crf', '10', o['out'] + 'endcard.mp4'])
     Image.open(T + '/e/' + fr[-1]).save(o['out'] + 'end.png')
+    __import__('shutil').rmtree(T, ignore_errors=True)   # 210 PNG frames (~175 MB): never leave them behind (Dec 12: filled the disk)
     print(o['out'] + 'endcard.mp4', len(fr), 'frames')
 
 
