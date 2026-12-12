@@ -937,6 +937,28 @@
   {
    "partner": true,
    "urgency": "NOW",
+   "found": "2026-12-12T09:24",
+   "date": "2026-12-11",
+   "day": "Fri 12/11",
+   "time": "LIVE now",
+   "brand": "Brewtifully",
+   "what": "New mats on their site: Mat Chenille Silken rug or leatherette - year of the fire goat, Mat SleekSurface (Made in USA) year of the fire goat.",
+   "tag": "mat",
+   "new": true,
+   "buy": "https://shop.brewtifully.com/products/mahjong-mat-chenille-silken-rug-or-leatherette-year-of-the-fire-goat",
+   "url": "https://shop.brewtifully.com/products/mahjong-mat-chenille-silken-rug-or-leatherette-year-of-the-fire-goat",
+   "img": "https://cdn.shopify.com/s/files/1/0558/4850/1302/files/53adf231edff7bd90ee940ab39b0fc18.jpg?v=1797035421",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "brand_watch_autoadd (store read, no judgement step)",
+   "handles": [
+    "mahjong-mat-chenille-silken-rug-or-leatherette-year-of-the-fire-goat",
+    "mahjong-mat-sleeksurface-made-in-usa-year-of-the-fire-goat"
+   ]
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
    "found": "2026-12-11T21:35",
    "date": "2026-12-11",
    "day": "Fri 12/11",
@@ -1029,7 +1051,7 @@
    "what": "Social Butterfly tile collection, Bright Colorway ($425) is on their site and available to order. Three colors: Brilliant Blue, Pink Tulip, Garden Green.",
    "buy": "https://www.bamletsmahjong.com/products/social-butterfly-mahjong-tile-collection-bright-colorway",
    "url": "https://www.bamletsmahjong.com/products/social-butterfly-mahjong-tile-collection-bright-colorway",
-   "img": "https://cdn.shopify.com/s/files/1/0689/4377/3854/files/Butterfly_Tiles_Full_Photo_Bright_Color.jpg?v=1797023101",
+   "img": "https://cdn.shopify.com/s/files/1/0689/4377/3854/files/social-butterfly-american-mahjong-tile-set-bright-colorway-mahjong-tiles-bam-lets-mahjong-9297638.jpg?v=1797053178",
    "source": "store",
    "source_kind": "store",
    "history": [
@@ -6955,6 +6977,17 @@
  ],
  "nonpartners": [
   {
+   "date": "2026-12-12",
+   "day": "Sat 12/12",
+   "time": "1pm ET",
+   "brand": "Lucky Bam",
+   "partner": false,
+   "what": "Cabana Lounge Teal Marble tiles open for preorder Sat 12/12 at 1pm ET (corrected from an earlier 1am). Ships January / early February 2027; pairs with The Hills mat. Brand email Sat 12/12.",
+   "urgency": "NOW",
+   "url": "https://luckybam.com",
+   "ends": null
+  },
+  {
    "date": "2026-11-14",
    "day": "Sat 11/14",
    "time": "11am CT",
@@ -7052,7 +7085,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-12T00:06",
+ "updated": "2026-12-12T09:50",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",

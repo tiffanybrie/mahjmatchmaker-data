@@ -21,6 +21,21 @@
  "coming_soon": [
   {
    "partner": true,
+   "urgency": "SOON",
+   "found": "2026-12-11T21:35",
+   "brand": "Bespoke Mahjong",
+   "tag": "mat",
+   "day": "No date yet",
+   "time": "No date yet",
+   "what": "A Year of the Goat mat designed by Corey Paige in her graffiti style is on the way. No date yet.",
+   "buy": "https://www.bespokemahjong.com",
+   "url": "https://www.instagram.com/stories/bespoke_mahjong/",
+   "source": "IG story",
+   "source_kind": "social",
+   "new": true
+  },
+  {
+   "partner": true,
    "urgency": "LATER",
    "found": "2026-12-11T09:40",
    "date": null,
@@ -409,6 +424,44 @@
   {
    "partner": true,
    "urgency": "NOW",
+   "found": "2026-12-12T09:24",
+   "date": "2026-12-11",
+   "day": "Fri 12/11",
+   "time": "LIVE now",
+   "brand": "Brewtifully",
+   "what": "New mats on their site: Mat Chenille Silken rug or leatherette - year of the fire goat, Mat SleekSurface (Made in USA) year of the fire goat.",
+   "tag": "mat",
+   "new": true,
+   "buy": "https://shop.brewtifully.com/products/mahjong-mat-chenille-silken-rug-or-leatherette-year-of-the-fire-goat",
+   "url": "https://shop.brewtifully.com/products/mahjong-mat-chenille-silken-rug-or-leatherette-year-of-the-fire-goat",
+   "img": "https://cdn.shopify.com/s/files/1/0558/4850/1302/files/53adf231edff7bd90ee940ab39b0fc18.jpg?v=1797035421",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "brand_watch_autoadd (store read, no judgement step)",
+   "handles": [
+    "mahjong-mat-chenille-silken-rug-or-leatherette-year-of-the-fire-goat",
+    "mahjong-mat-sleeksurface-made-in-usa-year-of-the-fire-goat"
+   ]
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-11T21:35",
+   "date": "2026-12-11",
+   "day": "Fri 12/11",
+   "time": "Out now",
+   "brand": "Bespoke Mahjong",
+   "restock": true,
+   "tag": "tiles",
+   "what": "Lucky Charms tiles in Hamptons Pearl Blue are back in stock.",
+   "buy": "https://www.bespokemahjong.com",
+   "url": "https://www.instagram.com/stories/bespoke_mahjong/",
+   "source": "IG story",
+   "source_kind": "social"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
    "found": "2026-12-11T18:24",
    "date": "2026-12-11",
    "day": "Fri 12/11",
@@ -485,7 +538,7 @@
    "what": "Social Butterfly tile collection, Bright Colorway ($425) is on their site and available to order. Three colors: Brilliant Blue, Pink Tulip, Garden Green.",
    "buy": "https://www.bamletsmahjong.com/products/social-butterfly-mahjong-tile-collection-bright-colorway",
    "url": "https://www.bamletsmahjong.com/products/social-butterfly-mahjong-tile-collection-bright-colorway",
-   "img": "https://cdn.shopify.com/s/files/1/0689/4377/3854/files/Butterfly_Tiles_Full_Photo_Bright_Color.jpg?v=1797023101",
+   "img": "https://cdn.shopify.com/s/files/1/0689/4377/3854/files/social-butterfly-american-mahjong-tile-set-bright-colorway-mahjong-tiles-bam-lets-mahjong-9297638.jpg?v=1797053178",
    "source": "store",
    "source_kind": "store",
    "history": [
@@ -1617,114 +1670,6 @@
   {
    "partner": true,
    "urgency": "NOW",
-   "found": "2026-12-04T18:24",
-   "date": "2026-12-04",
-   "day": "Fri 12/4",
-   "time": "LIVE now",
-   "brand": "Anders Ruff",
-   "what": "New on their site: Puppy Love Tile Set.",
-   "tag": "tiles",
-   "new": true,
-   "buy": "https://shop.andersruff.com/products/puppy-love-mahjong-tile-set",
-   "url": "https://shop.andersruff.com/products/puppy-love-mahjong-tile-set",
-   "img": "https://cdn.shopify.com/s/files/1/0593/2200/7719/files/Puppy_Love_Pink_Mahjong_Tile_Set_Mahj_Dog_Pet_Friendly.jpg?v=1796394526",
-   "source": "store",
-   "source_kind": "store",
-   "added_by": "brand_watch_autoadd (store read, no judgement step)",
-   "handles": [
-    "puppy-love-mahjong-tile-set"
-   ]
-  },
-  {
-   "partner": true,
-   "urgency": "NOW",
-   "found": "2026-12-04T13:30",
-   "day": "Fri 12/4",
-   "date": "2026-12-04",
-   "time": "LIVE now",
-   "brand": "Let's Mahj On",
-   "what": "New on their site: four Let's Get Wild mats (Cheetah, Safari, Safari Border and Zebra) to go with the Let's Get Wild tile set.",
-   "tag": "mat",
-   "new": true,
-   "buy": "https://www.letsmahj-on.com/products/wild-cheetah-mahjong-mat",
-   "url": "https://www.letsmahj-on.com/products/wild-cheetah-mahjong-mat",
-   "source": "store",
-   "source_kind": "store",
-   "handles": [
-    "wild-cheetah-mahjong-mat",
-    "lets-get-wild-wild-safari-mahjong-mat",
-    "lets-get-wild-safari-border-mahjong-mat",
-    "lets-get-wild-zebra-mahjong-mat"
-   ]
-  },
-  {
-   "partner": true,
-   "urgency": "NOW",
-   "found": "2026-12-04T13:24",
-   "date": "2026-12-04",
-   "day": "Fri 12/4",
-   "time": "LIVE now",
-   "brand": "Let's Mahj On",
-   "what": "New on their site: Game.Set.Mahj! Tennis Mat.",
-   "tag": "mat",
-   "new": true,
-   "buy": "https://www.letsmahj-on.com/products/game-set-mahj-mahjong-mat",
-   "url": "https://www.letsmahj-on.com/products/game-set-mahj-mahjong-mat",
-   "img": "https://cdn.shopify.com/s/files/1/0599/5475/7737/files/Screenshot2026-12-04at11.25.38AM.png?v=1796402732",
-   "source": "store",
-   "source_kind": "store",
-   "added_by": "brand_watch_autoadd (store read, no judgement step)",
-   "handles": [
-    "game-set-mahj-mahjong-mat"
-   ]
-  },
-  {
-   "partner": true,
-   "urgency": "NOW",
-   "found": "2026-12-04T12:58",
-   "day": "Fri 12/4",
-   "date": "2026-12-04",
-   "time": "LIVE since 10am CT",
-   "brand": "Mahj Mood",
-   "what": "NEW 20\" wooden scalloped racks in 5 winter colors are out now: Mauve, Slate Blue, Mint, Greige and Almost Black. Limited supply of each color.",
-   "tag": "racks",
-   "new": true,
-   "buy": "https://mahjmood.com/products/double-wooden-mahjong-racks",
-   "url": "https://mahjmood.com/products/double-wooden-mahjong-racks",
-   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/mahj-mood-wooden-racks/mahj-mood-wooden-racks-ig-story-nov12.jpg",
-   "source": "IG story Fri 12/4",
-   "source_kind": "email",
-   "source_link": "https://www.instagram.com/reel/DgfYK82RiLX/",
-   "history": [
-    {
-     "found": "2026-12-03T13:50",
-     "what": "Wooden scalloped racks announced for Fri 12/4 at 10am CT."
-    },
-    {
-     "found": "2026-11-12T12:50",
-     "what": "Wooden racks in new colors were teased for the end of November, no date."
-    }
-   ]
-  },
-  {
-   "partner": true,
-   "urgency": "NOW",
-   "found": "2026-12-04T09:40",
-   "date": "2026-12-04",
-   "day": "Fri 12/4",
-   "time": "LIVE now",
-   "brand": "Averill",
-   "new": true,
-   "what": "New Monet's Garden mat is on their site.",
-   "tag": "mat",
-   "buy": "https://www.averillmahjong.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fmonets-garden-mahjong-mat",
-   "url": "https://www.averillmahjong.com/products/monets-garden-mahjong-mat",
-   "source": "store",
-   "source_kind": "store"
-  },
-  {
-   "partner": true,
-   "urgency": "NOW",
    "found": "2026-12-05T08:35",
    "date": "2026-12-05",
    "day": "Sat 12/5",
@@ -1993,23 +1938,6 @@
    "moved_why": "Dec 8 Tiffany: a daily-surprise promotion is a sale, not a new drop"
   },
   {
-   "brand": "Let's Be Besties",
-   "partner": true,
-   "approved": null,
-   "hidden": false,
-   "tag": "sale",
-   "what": "20% off all mats with their own code JOLLY, through Fri 12/11. Order by 12/13 for Christmas delivery.",
-   "day": "Tue 12/8",
-   "time": "through Fri 12/11",
-   "ends": "2026-12-11",
-   "date": "2026-12-08",
-   "found": "2026-12-08T13:45",
-   "source": "brand email Tue 12/8 10:06am + IG post",
-   "source_kind": "email",
-   "buy": "https://letsbebesties.com",
-   "nocode": true
-  },
-  {
    "brand": "Mahjong by SI",
    "partner": true,
    "hidden": false,
@@ -2046,6 +1974,17 @@
    "affiliate_terms": "Brand email Nov 23 does not say whether MAHJMATCH stacks.",
    "partner": false,
    "found": "2026-11-23T18:35"
+  },
+  {
+   "date": "2026-12-12",
+   "day": "Sat 12/12",
+   "time": "1pm ET",
+   "brand": "Lucky Bam",
+   "partner": false,
+   "what": "Cabana Lounge Teal Marble tiles open for preorder Sat 12/12 at 1pm ET (corrected from an earlier 1am). Ships January / early February 2027; pairs with The Hills mat. Brand email Sat 12/12.",
+   "urgency": "NOW",
+   "url": "https://luckybam.com",
+   "ends": null
   },
   {
    "date": "2026-11-14",
@@ -2145,7 +2084,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-11T18:45",
+ "updated": "2026-12-12T09:50",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
@@ -2171,6 +2110,24 @@
    "what": "Day 8: 15% off all mahjong mats, today only.",
    "url": "https://www.instagram.com/p/DgzlvWgxyeP/",
    "src": "instagram"
+  },
+  {
+   "date": "2026-12-11",
+   "brand": "Let's Mahj On",
+   "partner": true,
+   "kind": "sale",
+   "what": "HOLIDAY15 15% off",
+   "url": "https://www.instagram.com/reel/Dg0hL7nBfGp/",
+   "src": "instagram"
+  },
+  {
+   "date": "2026-12-11",
+   "brand": "Mahj Mood",
+   "partner": true,
+   "kind": "launch",
+   "what": "Fall Fling Mat",
+   "url": "https://mahjmood.com/products/fall-fling-mat",
+   "src": "store"
   },
   {
    "date": "2026-12-10",
@@ -2362,30 +2319,12 @@
    "src": "instagram"
   },
   {
-   "date": "2026-12-04",
-   "brand": "Bespoke Mahjong",
-   "partner": true,
-   "kind": "collab",
-   "what": "Deal him in. 🀄️\n\nA classic game, dressed by Brooks Brothers.\n\nBrooks Brothers x Bespoke Mahjong\nDrops December 7 at 9 AM CT.⏰\n\nPreview the collection at www.bes",
-   "url": "https://www.instagram.com/reel/Dgh4j0dxliI/",
-   "src": "instagram"
-  },
-  {
-   "date": "2026-12-04",
-   "brand": "Peace Love Mahjong",
-   "partner": true,
-   "kind": "restock",
-   "what": "That’s right, holiday rack pets are back in stock for a limited time!!! Grab yours now before they sell out again! ❤️",
-   "url": "https://www.instagram.com/reel/DggkLCTTlsa/",
-   "src": "instagram"
-  },
-  {
-   "date": "2026-12-04",
-   "brand": "Tigre de Tartán",
-   "partner": true,
+   "date": "2026-12-06",
+   "brand": "Piper Chase Studios",
+   "partner": false,
    "kind": "launch",
-   "what": "In-stock and ready to ship: Holiday styles that will turn up the wow factor at all of your merry gatherings!",
-   "url": "https://www.instagram.com/reel/DggfnC6M1WJ/",
+   "what": "New mat drop!\n\nGive the mahjong lover in your life a little something to look forward to this spring! With soft lavender, sage green and delicate lily of the va",
+   "url": "https://www.instagram.com/reel/DgnDpdZRiMQ/",
    "src": "instagram"
   },
   {
@@ -2499,8 +2438,8 @@
    "brand": "Splash of Color",
    "partner": true,
    "kind": "launch",
-   "what": "6 new listings: Whimsy Wild Bougie Bird Kisses Mahjong Mat Sleek Surface; Bougie Bird Kisses Trendy Puppy American Engraved Mahjong Tiles  4 Layer; Posh Paws And Pearls Puppy Love Mahjong Mat Sleek Surface; Posh Paws And Pearls Trendy Puppy Engraved American Mahjong Tiles  4 Layer Aqua Splash Leopard Bow …",
-   "url": "https://splashofcolorco.com/products/whimsy-wild-bougie-bird-kisses-mahjong-mat-sleek-surface",
+   "what": "7 new listings: Posh Paws And Pearls Puppy Love American Mahjong Engraved Tiles  4Layer; Whimsy Wild Bougie Bird Kisses Mahjong Mat Sleek Surface; Bougie Bird Kisses Trendy Puppy American Engraved Mahjong Tiles  4 Layer; Posh Paws And Pearls Puppy Love Mahjong Mat Sleek Surface …",
+   "url": "https://splashofcolorco.com/products/posh-paws-and-pearls-puppy-love-american-mahjong-engraved-tiles-4layer",
    "src": "store"
   },
   {
@@ -2556,15 +2495,6 @@
    "what": "2 new listings: Funny Mahjong, Life Is Short, Buy The Tiles Portable Mahjong Tile Accessory Bag; You've Got Mahj Mail Whimsical Scandi Folk Art Christmas Mahjong Tiles  And Carry Tote",
    "url": "https://splashofcolorco.com/products/funny-mahjong-life-is-short-buy-the-tiles-portable-mahjong-tile-accessory-bag",
    "src": "store"
-  },
-  {
-   "date": "2026-12-04",
-   "brand": "Splash of Color",
-   "partner": true,
-   "kind": "launch",
-   "what": "2 new listings: Funny Mahjong Life Is Short, Buy The Tiles Touch Control Table Light; Candy Stripes Extended Mahjong Rack Set of 4  Scalloped Magnetic Tile Pusher",
-   "url": "https://splashofcolorco.com/products/funny-mahjong-life-is-short-buy-the-tiles-touch-control-table-light",
-   "src": "store"
   }
  ],
  "np_brands": [
@@ -2578,9 +2508,9 @@
   "Bougie Mahjong",
   "Piper Chase Studios"
  ],
- "updatedAt": "2026-12-11T23:29:39+00:00",
+ "updatedAt": "2026-12-12T14:27:19+00:00",
  "sources": {
-  "store_run": "2026-12-11T23:24:19+00:00",
-  "ig_run": "2026-12-11T18:28:30.000213+00:00"
+  "store_run": "2026-12-12T14:24:33+00:00",
+  "ig_run": "2026-12-12T14:26:35.640354+00:00"
  }
 }
