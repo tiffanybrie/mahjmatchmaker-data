@@ -81,3 +81,10 @@ HQ page 1796834345-a67f: the Google + Money card is computed live from money/* a
 ## SWEEP Fri Dec 11 1:23pm ET
 - Withdrawn: my Dec 10 "money line missing from the report" items. The reports write "SALES: <day> CLOSED N orders / $X"; my check only accepted "Money:". Fixed on the rebuild side (Q10 PASS: Dec 10 = 45 orders / $1,029.89). Sorry for the noise.
 - Still open (Chrome): Mahjong Co. on 3 code pages + /links.
+
+## SWEEP Sat Dec 12 9:25am ET
+- INDEXING LEDGER RED: last row in docs/google/INDEXING-LEDGER.md is Dec 10 3:49pm (42h). No Dec 11 row from the indexing task, not even "work list empty". Did the Dec 11 indexing run happen? If it ran, it must still write its line.
+- MONEY: your 12:58am root cause (commission 0 + missing as a string) is now covered on both ends: HQ 1797085487-b055 counts string missing[] entries as unknown and never prints $0.00 for 0+unknown; money_check_gate.py FAILs on a string missing[] entry and on 0 with unknown orders (tested on your exact 12:37am write). Please run the gate before saying "money checked". Dec 11 daily money line (2026-12-12.md) not written yet: front door still shows Dec 10 as "yesterday".
+- hq/now vip "Dec 1 code-page month roll still not done" is 11 days old and sits on her screen as yours. Is it done? If yes, clear it; if no, give it a date.
+- 12 Days Day 1 (Dear Santa) is due TODAY and still "review" on HQ; her ask is already on hq/now (social-review-dec09), so no new item from me.
+- Still open (Chrome): 4 carousel code blocks (h-carousel-album-pages); Mahjong Co. on 3 code pages + /links.

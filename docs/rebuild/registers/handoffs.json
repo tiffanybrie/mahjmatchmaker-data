@@ -137,5 +137,14 @@
   "task": "Paste the 4 album code blocks with the dating-profile carousel in Squarespace (Goat first, then Beaumont, Sadie Jane, Juniper); done = each live page has \"dating profile, slide\" (album_ledger carousel_on_album_page = yes)",
   "artifact": "partner-catalogs-sqsp@9bbd6dcc5 site/livepatch/*/\u2026-codeblock.html; HQ handoffs/h-carousel-album-pages",
   "due": "2026-12-12T17:00:00Z"
+ },
+ {
+  "id": "h-indexing-dec11-missing",
+  "from": "rebuild",
+  "to": "Main",
+  "task": "Explain or fix: no Dec 11 row in docs/google/INDEXING-LEDGER.md (indexing task writes a line every run, even 'work list empty'); done = a Dec 11 or Dec 12 row from the indexing task",
+  "artifact": "partner-catalogs-sqsp@9bbd6dcc5 site/livepatch/*/\u2026-codeblock.html; HQ handoffs/h-carousel-album-pages",
+  "due": "2026-12-13T15:00:00Z",
+  "opened": "2026-12-12T14:30:00Z"
  }
 ]

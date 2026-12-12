@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12 03:13Z",
+ "generated": "2026-12-12 14:25Z",
  "rule": "true/false = read from the live site just now. unknown = nothing checked it; never read as done.",
  "rows": [
   {
@@ -23,7 +23,7 @@
     "social_drafts_on_review_card": "unknown",
     "social_approved_by_her": false,
     "launch_date_set_by_her": "unknown",
-    "carousel_on_album_page": false,
+    "carousel_on_album_page": true,
     "carousel_posted_planoly": false,
     "carousel_story_posted_planoly": false,
     "middle_card_posted_planoly": false,
@@ -243,7 +243,7 @@
     "social_drafts_on_review_card": "unknown",
     "social_approved_by_her": "unknown",
     "launch_date_set_by_her": "unknown",
-    "carousel_on_album_page": false,
+    "carousel_on_album_page": true,
     "carousel_posted_planoly": "unknown",
     "carousel_story_posted_planoly": "unknown",
     "middle_card_posted_planoly": "unknown",
@@ -393,7 +393,7 @@
     "social_drafts_on_review_card": "unknown",
     "social_approved_by_her": "unknown",
     "launch_date_set_by_her": "unknown",
-    "carousel_on_album_page": false,
+    "carousel_on_album_page": true,
     "carousel_posted_planoly": "unknown",
     "carousel_story_posted_planoly": "unknown",
     "middle_card_posted_planoly": "unknown",
@@ -513,7 +513,7 @@
     "social_drafts_on_review_card": "unknown",
     "social_approved_by_her": "unknown",
     "launch_date_set_by_her": "unknown",
-    "carousel_on_album_page": false,
+    "carousel_on_album_page": true,
     "carousel_posted_planoly": "unknown",
     "carousel_story_posted_planoly": "unknown",
     "middle_card_posted_planoly": "unknown",

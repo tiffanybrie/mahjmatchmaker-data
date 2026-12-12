@@ -52,3 +52,4 @@
 - Dec 12: walls gate [177] live on the gate (303 frozen backlog); backs ledger + 48h stall alarm and every-partner-vs-live-FYM check on the front door; 0 partners missing without her decision, 62 coverage gaps waiting for owners.
 - 2026-12-12T01:47Z SWEEP: front door clean (0 red, 0 partner/backs alarms); new hq_blob_backup.py (Main 8:24pm 'HQ blobs are not storage') PASS on 45 posts; 12 Days Days 1-6 v3 on HQ + review page.
 - 2026-12-12T03:17Z Carousel missing on 4 live album pages (Goat, Beaumont, Juniper, Sadie Jane): blocks fixed on live branch 9bbd6dcc5; ledger now reads it from the live page; front door ALBUM ALARM per album; paste = Main (h-carousel-album-pages).
+- 2026-12-12T14:30Z SWEEP: Money follow-up (string missing[] → '?', gate rejects; HQ 1797085487-b055, live dbc04346c); indexing ledger RED 42h → h-indexing-dec11-missing; blobs PASS; Day 1 still in review (on hq/now).

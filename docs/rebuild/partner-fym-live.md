@@ -1,4 +1,4 @@
-# Partners vs the LIVE Find Your Mat-ch (1.25.21, 2026-12-12 03:13Z; scripts/rebuild/partner_fym_live.py)
+# Partners vs the LIVE Find Your Mat-ch (1.25.21, 2026-12-12 14:26Z; scripts/rebuild/partner_fym_live.py)
 
 Live = visible in the live build. Store = in stock in the store snapshot (tile sets >= $150, mats, racks; no travel). Missing = in the store, not in the live build at all (shown or hidden). Curated brands follow their rules, so a "missing" count there is the ceiling, not the target.
 
