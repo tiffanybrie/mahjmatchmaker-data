@@ -1,0 +1,8 @@
+/* ROUND 3b Community page: Title Case headings (same rule everywhere), pink accent word, real match-card image in place of the plain table photo. Text otherwise untouched. Page-scoped (.mmab). */
+(function(){function tc(s){var small=/^(a|an|and|as|at|but|by|for|in|of|on|or|the|to|up)$/i;var w=s.split(' '),first=true;return w.map(function(x,i){var core=x.replace(/^[^A-Za-z]+/,'');if(!core)return x;var lead=x.slice(0,x.length-core.length);var prev=i>0&&/[.:!?]$/.test(w[i-1]);var lc=core.toLowerCase();var out=(small.test(core.replace(/[^A-Za-z]+$/,''))&&i>0&&!prev)?lc:lc.charAt(0).toUpperCase()+lc.slice(1);return lead+out}).join(' ').replace(/\bIso\b/,'ISO')}
+function go(){try{var m=document.querySelector('.mmab');if(!m||m.getAttribute('data-r3'))return;m.setAttribute('data-r3','1');
+ m.querySelectorAll('h1,h2').forEach(function(h){if(h.children.length)return;var t=tc(h.textContent.replace(/’/g,"'").replace(/'/g,'’'));h.textContent=t;});
+ var h1=m.querySelector('h1');if(h1){h1.innerHTML=h1.textContent.replace('Inspiration','<span class="rb-your">Inspiration</span>')}
+ var im=m.querySelector('img.cimg');if(im&&/Mirage_Emerald/.test(im.getAttribute('src')||'')){im.removeAttribute('srcset');im.src='https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@ff9a989736ab87ae42fbf4b149d088462a2f2ce2/assets/brand/rainbow-dec11/hero-r3/community-cards.jpg';im.alt='Match cards made in Find Your Mat-ch: tiles, mat and racks together';im.classList.add('rb-cards');im.removeAttribute('loading')}
+}catch(e){}}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();})();

@@ -1,0 +1,39 @@
+/* ===== ROUND 3b: Community page (/mahj-matchmaker-community) visual redesign. Scoped to .mmab (that page's one code block); text and links untouched. ===== */
+html body .mmab{--ink:#1f3a6b;--rose:#d6608c;--blush:#fff;--sand:#fff;--line:#e6e0e4;max-width:1060px;background:#fff;padding:20px 28px 40px;border-radius:0;box-shadow:none!important;font-size:18px;line-height:1.7}
+html body .page-section:has(.mmab){background:#fff!important}
+html body .mmab h1,html body .mmab h2{color:#1d4584!important;text-wrap:balance}
+html body .mmab p,html body .mmab li{color:#1f3a6b}
+html body .mmab .hero{background:#fff!important;border-radius:0;padding:34px 0 8px;display:block!important;text-align:center}
+html body .mmab h1{font-size:clamp(34px,4.6vw,56px);line-height:1.1;margin:0 auto 6px;max-width:15em}
+html body .mmab h1 .rb-your,html body .mmab h2 .rb-your{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-weight:500;color:#d6608c}
+html body .mmab .hero::after{content:"";display:block;width:132px;height:5px;border-radius:5px;margin:22px auto 0;background:var(--rb-rule)}
+html body .mmab>section{margin:0;padding:64px 0 0}
+html body .mmab>section:first-of-type{padding-top:30px}
+html body .mmab h2{font-size:clamp(26px,3vw,36px);line-height:1.18;margin:0 0 16px}
+html body .mmab h2::before{content:"";display:block;width:52px;height:4px;border-radius:4px;margin:0 0 14px;background:var(--rb-rule)}
+html body .mmab>section p{max-width:44em}
+html body .mmab>section.split{padding-top:72px}
+html body .mmab>section.split p{max-width:none}
+html body .mmab .cimg{max-height:520px;object-fit:cover;object-position:50% 45%;width:100%;height:auto;border-radius:22px;box-shadow:0 14px 40px -14px rgba(31,58,107,.28);margin:8px auto 30px}
+html body .mmab .cimg.rb-cards{box-shadow:none;border-radius:0;margin:0 auto 22px;max-width:1000px}
+html body .mmab .cap{max-width:none;color:#5f5568;opacity:1;font-size:14px}
+html body .mmab .strip{gap:22px;margin:26px 0 0}
+html body .mmab .strip img{aspect-ratio:4/3;border-radius:20px;box-shadow:0 14px 40px -14px rgba(31,58,107,.28)}
+html body .mmab .split{gap:48px}
+html body .mmab .split img{border-radius:22px;box-shadow:0 14px 40px -14px rgba(31,58,107,.28)}
+html body .mmab .btns{gap:14px;margin-top:24px}
+html body .mmab .btn{background:var(--rb-chips) left bottom/100% 5px no-repeat,#1d4584!important;background-color:#1d4584!important;color:#fff!important;border:0!important;border-radius:9px 999px 999px 9px!important;padding:14px 32px 19px 28px!important;font-size:17px;box-shadow:0 6px 16px rgba(29,69,132,.18)}
+html body .mmab .btn.alt{background:#fff!important;color:#1d4584!important;border:2px solid #1d4584!important;box-shadow:none;padding:12px 30px 12px 26px!important}
+html body .mmab .sig{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-weight:500;color:#d6608c;font-size:1.7em}
+html body .mmab a{color:#1d4584}
+@media(max-width:700px){
+ html body .mmab{padding:8px 18px 30px;font-size:17px}
+ html body .mmab .hero{padding-top:20px}
+ html body .mmab>section{padding-top:46px}
+ html body .mmab .strip{grid-template-columns:1fr!important;gap:14px}
+ html body .mmab .split{gap:22px}
+ html body .mmab .btn{display:inline-flex}
+}
+html body .mmab img.cimg[alt*="original match albums"]{max-height:none;object-fit:contain;box-shadow:0 0 0 1px #e6e0e4,0 14px 40px -14px rgba(31,58,107,.22)}
+html body section.page-section[data-section-theme=""]:has(.mmab) .section-border,html body section.page-section[data-section-theme=""]:has(.mmab) .section-background{background-color:#fff!important}
+html body .mmab{max-width:1000px}
