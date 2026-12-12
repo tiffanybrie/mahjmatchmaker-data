@@ -1,0 +1,10 @@
+{
+ "_about": "HQ posts media blob id -> repo path (branch partner-catalogs-sqsp) for videos uploaded after the Dec 12 hq-blobs copy. Checked by scripts/rebuild/hq_blob_backup.py. Main Dec 11 8:24pm: HQ db blobs are not storage.",
+ "b7b96a0eb163ddfb0857d0a36c1baba9": "assets/social/12-days/day01/v2/day01-dear-santa-reel-v2.mp4",
+ "03390e8fb405f4bab20304b31fa1ae70": "assets/social/12-days/day01/v3/day01-dear-santa-reel-v3.mp4",
+ "42bdd8395b63cdf687b44b6476a9f4e9": "assets/social/12-days/day02/v3/day02-rackin-rudolph-reel-v3.mp4",
+ "8dded97265e2ed1b5c6e03171cd81ca6": "assets/social/12-days/day03/v3/day03-nutcracker-ballet-reel-v3.mp4",
+ "bbdcccd730f6cec7944ea685ca90545e": "assets/social/12-days/day04/v3/day04-holly-jolly-reel-v3.mp4",
+ "378bc1369df95be43d9564d2eb191752": "assets/social/12-days/day05/v3/day05-holly-jolly-pink-reel-v3.mp4",
+ "6fccf3981abf157fafd19a06ecf1c028": "assets/social/12-days/day06/v3/day06-december-1994-reel-v3.mp4"
+}

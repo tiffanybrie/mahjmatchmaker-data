@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11 18:23Z",
+ "generated": "2026-12-12 01:46Z",
  "rule": "true/false = read from the live site just now. unknown = nothing checked it; never read as done.",
  "rows": [
   {
@@ -500,13 +500,13 @@
    "slot": null,
    "record_status": "ALBUM FINAL (her round 2 Done Dec 10 11:24am, applied). Social drafts on the review page (round 3, Dec 10 12:08pm ET) for her OK, for posting Fri Dec 11. Album ",
    "steps": {
-    "album_page_live_200": false,
-    "listed_on_hub": false,
+    "album_page_live_200": true,
+    "listed_on_hub": true,
     "listed_on_brand_page": "exempt (no brand page)",
     "review_on_hq_albums": true,
-    "links_page": false,
+    "links_page": true,
     "fym_wired": "unknown",
-    "album_opens_set_in_fym": "unknown",
+    "album_opens_set_in_fym": false,
     "indexing_requested": "unknown",
     "match_cards_final": "unknown",
     "profile_cards_final": "unknown",

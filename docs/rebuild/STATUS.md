@@ -50,3 +50,4 @@
 - 2026-12-11 9:23am sweep: Main's 7 overnight notes placed in PLAN (owners) + 4 register hand-offs; new screenshot_check on the front door (18 of her shots lacked per-image lines; helper writing them); 10Q Q2+Q10 FAIL; 0 red jobs
 - 2026-12-11 1:23pm sweep: Q10 + the money hand-off were FALSE FAILs (report writes 'SALES: Dec 10 CLOSED 45 orders / $1,029.89', check wanted 'Money:'); fixed: both formats, front door reads the live report (it showed Dec 4). 10Q 9/10 (Q2 Beaumont). 0 red jobs.
 - Dec 12: walls gate [177] live on the gate (303 frozen backlog); backs ledger + 48h stall alarm and every-partner-vs-live-FYM check on the front door; 0 partners missing without her decision, 62 coverage gaps waiting for owners.
+- 2026-12-12T01:47Z SWEEP: front door clean (0 red, 0 partner/backs alarms); new hq_blob_backup.py (Main 8:24pm 'HQ blobs are not storage') PASS on 45 posts; 12 Days Days 1-6 v3 on HQ + review page.
