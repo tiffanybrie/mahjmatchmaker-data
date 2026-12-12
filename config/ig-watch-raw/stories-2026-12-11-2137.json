@@ -1,0 +1,31 @@
+{
+ "handles_checked": [
+  "ohmymahjong",
+  "bambirdboutique",
+  "missmahjongofficial",
+  "myfairmahjong",
+  "bespoke_mahjong"
+ ],
+ "with_stories": 5,
+ "frames_read": "OMM ~30 (one talking-head video), Bam Bird 5, Miss Mahjong 2, My Fair 1, Bespoke ~11",
+ "finds": [
+  {
+   "brand": "Bespoke Mahjong",
+   "what": "Lucky Charms Hamptons Pearl Blue restock"
+  },
+  {
+   "brand": "Bespoke Mahjong",
+   "what": "Corey Paige Year of the Goat mat teaser"
+  }
+ ],
+ "not_checked": [
+  "Anders Ruff",
+  "Peace Love Mahjong",
+  "Bird & Bamboo",
+  "Mahj Mood",
+  "Mini Mahjer",
+  "Charleston Mahjong Club",
+  "Sunday Mahjong"
+ ],
+ "stopped": "Chrome extension disconnected mid-run"
+}
