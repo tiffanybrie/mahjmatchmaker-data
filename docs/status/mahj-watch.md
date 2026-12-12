@@ -1,4 +1,4 @@
-# Mahj Watch: what's new across brands (last 10 days, run Dec 12 18:27 UTC)
+# Mahj Watch: what's new across brands (last 10 days, run Dec 12 23:25 UTC)
 
 Instagram (partner first). Store-watcher lines: docs/status/partner-launches.md.
 
@@ -118,13 +118,7 @@ Instagram (partner first). Store-watcher lines: docs/status/partner-launches.md.
 - **Mahj Squad** [partner] · 2026-12-11 · You’re cordially invited to a Black Tie affair. 🖤🥂  Because every mahjong table deserves a dress code.  Introducing The Black Tie Racks — striking, high-gloss b · https://www.instagram.com/p/Dgz7MSvm073/
 - **Bam! Let's Mahjong** [partner] · 2026-12-11 · Give your mahjong table a little personality!   From timeless gingham and classic florals to bold patterns and beautiful watercolor designs, our luxury mahjong  · https://www.instagram.com/p/Dgz3RSZkUmB/
 - **The Royal Mahjong Society** [partner] · 2026-12-11 · Did you know our Heirloom collection tiles are engraved and painted? Not only does this process make them super durable, but it makes our tiles vibrant and bold · https://www.instagram.com/reel/Dg0mRglB8AY/
-- **Mahj Tile Haus** [non-partner] · 2026-12-02 · All wrapped up in a little Mahj magic! 🩵✨  Discover our Coral & Coast Holiday Supplement, designed to complement your beloved year-round set.  Both available no · https://www.instagram.com/p/Dgdggj3G9pX/
-- **Mahj Tile Haus** [non-partner] · 2026-12-02 · All wrapped up in a little Mahj magic! 🩵✨  Discover our Coral & Coast Holiday Supplement, designed to complement your beloved year-round set.  Both available no · https://www.instagram.com/p/Dgdggj3G9pX/
-- **Mahj Tile Haus** [non-partner] · 2026-12-02 · All wrapped up in a little Mahj magic! 🩵✨  Discover our Coral & Coast Holiday Supplement, designed to complement your beloved year-round set.  Both available no · https://www.instagram.com/p/Dgdggj3G9pX/
-- **Mahj Tile Haus** [non-partner] · 2026-12-02 · All wrapped up in a little Mahj magic! Coral & Coast Holiday Supplement, designed to complement your beloved year-round set. Both available now, just in time fo · https://www.instagram.com/p/Dgdggj3G9pX/
-- **Mahj Tile Haus** [non-partner] · 2026-12-02 · All wrapped up in a little Mahj magic! 🩵✨  Discover our Coral & Coast Holiday Supplement, designed to complement your beloved year-round set.  Both available no · https://www.instagram.com/p/Dgdggj3G9pX/
-- **Mahj Tile Haus** [non-partner] · 2026-12-02 · All wrapped up in a little Mahj magic! 🩵✨  Discover our Coral & Coast Holiday Supplement, designed to complement your beloved year-round set.  Both available no · https://www.instagram.com/p/Dgdggj3G9pX/
-- **Mahj Tile Haus** [non-partner] · 2026-12-02 · All wrapped up in a little Mahj magic! Discover our Coral & Coast Holiday Supplement, designed to complement your beloved year-round set. Both available now, ju · https://www.instagram.com/p/Dgdggj3G9pX/
+- **Tigre de Tartán** [partner] (image-only brand: never type its name) · 2026-12-12 · Chestnut hue and brown stripes. The scalamandre x tigre_de_tartan collection is live now. · https://www.instagram.com/reel/Dg3ZOc_Ps1q/
 - **Mahj Tile Haus** [non-partner] · 2026-12-03 · Coral & Coast Holiday Supplement and Year-Round set available now · https://www.instagram.com/reel/DggSMcUR2zb/
 - **Mahj Tile Haus** [non-partner] · 2026-12-03 · A coastal kind of Christmas. 🌊🎄  A little sunshine, a little sea breeze, and a festive twist on your favorite tiles.  Our Coral & Coast Holiday Supplement bring · https://www.instagram.com/reel/DggSMcUR2zb/
 - **Mahj Tile Haus** [non-partner] · 2026-12-03 · A coastal kind of Christmas. 🌊🎄  A little sunshine, a little sea breeze, and a festive twist on your favorite tiles.  Our Coral & Coast Holiday Supplement bring · https://www.instagram.com/reel/DggSMcUR2zb/
@@ -222,6 +216,7 @@ Instagram (partner first). Store-watcher lines: docs/status/partner-launches.md.
 - **Oh My Mahjong** [partner] · 2026-12-10 · Year of the Goat Collection LIVE for preorder; mat ships now, rest by end of March 2027 · https://www.instagram.com/reel/Dgxi77RR6gs/
 - **Amanda Toppe** [partner] · 2026-12-10 · SHE’S HERE! The Lila shipment arrived and after all the anticipation and waiting, I am SO relieved and excited that these beauties made it here in time for Chri · https://www.instagram.com/p/DgyOFL2N9TW/
 - **Bird Bam Tiles** [partner] · 2026-12-11 · A collection rooted in tradition, rich in symbolism, and designed to tell a story. 💙  Our Heritage Tile Set was designed as a tribute to Mahjong's Chinese origi · https://www.instagram.com/p/DgzkpZWkVsY/
+- **Mahj Squad** [partner] · 2026-12-12 · Black Tie Mahjong racks in stock now. Lux carrier preorder for February delivery. · https://www.instagram.com/reel/Dg2ivbyhjec/
 - **Mahj Squad** [partner] · 2026-12-12 · The Black Tie Mahjong racks in stock now! Their lux carrier available for preorder for February delivery. Comment your NYE plans below and l I’ll send you the l · https://www.instagram.com/reel/Dg2ivbyhjec/
 
 ## Sale
@@ -365,9 +360,10 @@ Instagram (partner first). Store-watcher lines: docs/status/partner-launches.md.
 - **Miss Mahjong** [partner] · 2026-12-09 · Feeling good, calling mahj.  Game night with a holiday twist. Classic Malachite tiles on our Hallmark x Miss Mahjong Joy To Your World mat.   #mahjongnight #chr · https://www.instagram.com/reel/Dgu2piog3iB/
 - **Miss Mahjong** [partner] · 2026-12-09 · Feeling good, calling mahj.  Game night with a holiday twist. Classic Malachite tiles on our Hallmark x Miss Mahjong Joy To Your World mat.   #mahjongnight #chr · https://www.instagram.com/reel/Dgu2piog3iB/
 - **Bespoke Mahjong** [partner] · 2026-12-11 · dates: Dec 16, Dec 18 · Free Brooks Brothers x Bespoke mat ($145) with Brooks Brothers standard tile set; ends Dec 18; order by Dec 16 · https://www.instagram.com/reel/Dg0boG5BDhq/
+- **Bespoke Mahjong** [partner] · 2026-12-11 · dates: Dec 16, Dec 18 · Free Brooks Brothers x Bespoke mat with Brooks Brothers standard tile set purchase. Order by Dec 16 for Christmas delivery. Offer ends Dec 18. · https://www.instagram.com/reel/Dg0boG5BDhq/
 - **Mahjong by SI** [partner] · 2026-12-12 · dates: December 12, December 13 · DAY 01 OF 12 DAYS OF MAHJ 🎁  We're kicking things off with a pretty little table upgrade! Win our Pretty Plates Mahjong Mat in collaboration with Coastal Mahjon · https://www.instagram.com/p/Dg2QiholxkR/
 - **LoveShackFancy** [non-partner] · 2026-12-07 · dates: tomorrow · PLAN YOUR BUY 💗The perfect holiday gift to keep you cool all year round. Stanley 1913 x LoveShackFancy is yours tomorrow 11 AM ET ❄️🎀 Exclusively at LoveShackFa · https://www.instagram.com/p/DgqAscFkZf2/
 - **LoveShackFancy** [non-partner] · 2026-12-08 · The only gift we want to see under the tree this year🎄🤭💖 Our limited- edition Stanley 1913 x LoveShackFancy holiday drop is yours exclusively at LoveShackFancy. · https://www.instagram.com/p/Dgsfos0lrAb/
 - **LoveShackFancy** [non-partner] · 2026-12-08 · The season of cheers is here! Our limited-edition Stanley 1913 x LoveShackFancy holiday drop  is yours exclusively at LoveShackFancy. Gift one to someone you lo · https://www.instagram.com/reel/DgsRnhnC18x/
 
-Store watcher items in window: 509
+Store watcher items in window: 508
