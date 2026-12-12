@@ -488,28 +488,28 @@
    "set": "year-of-the-goat",
    "brand": "Oh My Mahjong",
    "slot": null,
-   "record_status": "ROUND 2 REVIEW SENT Dec 10 2:50am ET (67 cards) https://claude.ai/artifact/VgpzmV33BfyPFPxaNYsvdF; waiting on her Done",
+   "record_status": "LIVE Dec 11 2026 ~7pm ET on her 6:47pm yes; social posted via Planoly; reel, FB group post and email waiting on her",
    "steps": {
-    "album_page_live_200": false,
-    "listed_on_hub": false,
+    "album_page_live_200": true,
+    "listed_on_hub": true,
     "listed_on_brand_page": "exempt (no brand page)",
-    "links_page": false,
-    "fym_wired": false,
-    "album_opens_set_in_fym": false,
-    "indexing_requested": "unknown",
+    "links_page": true,
+    "fym_wired": true,
+    "album_opens_set_in_fym": true,
+    "indexing_requested": "WAITING: on docs/google/INDEXING-RUN.md waiting list (indexing task only)",
     "match_cards_final": true,
     "profile_cards_final": true,
     "ordered_by_her": true,
     "social_drafts_on_review_card": true,
-    "social_approved_by_her": false,
-    "launch_date_set_by_her": false,
-    "carousel_on_album_page": false,
-    "carousel_posted_planoly": "unknown",
-    "carousel_story_posted_planoly": "unknown",
-    "middle_card_posted_planoly": "unknown",
-    "reel_in_hq_social": false,
-    "fb_group_public_post": "unknown",
-    "email_sent": false
+    "social_approved_by_her": true,
+    "launch_date_set_by_her": true,
+    "carousel_on_album_page": "SCHEDULED: not on the page yet; add CAROUSEL() to the block next edit (page is live without it)",
+    "carousel_posted_planoly": "SCHEDULED Dec 11 7:06pm ET, Planoly group 01a2678d-6749-718f-8c5d-3cecaa6d7779 (13 cards, @ohmymahjong)",
+    "carousel_story_posted_planoly": "SCHEDULED Dec 11 7:10-7:22pm ET, 13 story posts (one per frame); link sticker NOT supported by Planoly API: add by hand if she wants",
+    "middle_card_posted_planoly": "SCHEDULED Dec 11 7:30pm ET, Planoly group 01a2678d-6c32-755f-bcd1-95dc2a29e85b",
+    "reel_in_hq_social": "BLOCKED on her review of reel v8 (assets/social/year-of-the-goat-launch/reel/v8/); she posts it with Glamorous",
+    "fb_group_public_post": "BLOCKED on her yes: draft + preview on HQ hq/now item goat-launch-fb-email-dec11 (https://claude.ai/artifact/FQnAWd7igQWFQ2wBntGotB)",
+    "email_sent": "BLOCKED on her yes (same HQ item); use the approved album-launch template, not site/email/templates/new-album-year-of-the-goat.html"
    },
    "notes": {
     "match_cards_final": "FINAL Dec 10 ~12pm ET: her round-2 Done (v577) applied: 64 cards in her order (OMM #1-21, non-OMM #22-59, holiday after), zoomed view on every mat card, YOTD Raspberry whole, no mat racks, material words scrubbed; album_gate PASS, material_words PASS (commit a72f7415)",
@@ -522,7 +522,10 @@
     "fym_wired": "BLOCKED on the rebuild: Find Your Mat-ch 1.25.18 (Goat tile set + Goat mat own listing) is the rebuild's release (Main 11:5x: helper stood down, no FYM build/gate/publish). Notes for it in docs/FOR-REBUILD.md",
     "album_opens_set_in_fym": "after 1.25.18: album page FYM link ?set=year-of-the-goat",
     "reel_in_hq_social": "SCHEDULED: reel + cover + caption + song are in HQ Social (needs-you) for Fri Dec 11; she posts it after her OK",
-    "email_sent": "SCHEDULED for launch day: template new-album-year-of-the-goat (site/email/build.py), Claude sends"
+    "email_sent": "SCHEDULED for launch day: template new-album-year-of-the-goat (site/email/build.py), Claude sends",
+    "album_page_live_200": "https://www.mahjmatchmaker.com/year-of-the-goat-mahjong-tile-matches 200, 59 cards + holiday, mats only (no rack lines; scripts patch_mats_only.py); album_launch_wording PASS (46 pages); 390 + 1280 checked; FYM button -> /find-your-match?set=year-of-the-goat; commit 62ee6541",
+    "links_page": "/links latest-album card + album strip first (Beaumont card replaced); 390 verified",
+    "listed_on_hub": "/mahjong-tile-matches: first in Our Latest Albums + end of Purple grid"
    }
   }
  ]
