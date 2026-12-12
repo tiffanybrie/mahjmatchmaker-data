@@ -281,3 +281,12 @@ Every finished album launch kit (Papaya Spritz, Juniper, Sadie Jane, the 3 Decos
 - (3) Done: scripts/checks/past_work_search.py (git + HQ posts + Planoly; exit 3 until Planoly was searched) + rule line in FYM-REEL-RULES.
 - Found on the way: the review page captions had @mahjsquad / @sundaymahjong / @viroramahjong and "Sunday Mahjong discount code: MAHJMATCH" (Sunday has no code). Fixed on the page; new scripts/checks/caption_brand_check.py. It also flags @hiphipmahjong on Day 2: Hip Hip's handle was never verified (no Instagram link on its site). Main: please verify it in Chrome before Sun Dec 13 and add it to config/social/ig-handles.json.
 - Known, left as is: her Nov 19 phone scenes reach into the link bar (they predate the Dec 11 rule); the end card's cream background is the approved Goat card's.
+
+## Dec 11 9:27pm · Tiffany → FYM feature: "MY COLLECTION" (tag the tiles and mats you own)
+Her words: people tag the tiles they OWN and the mats they OWN, so they can quickly try a new mat with their own tiles. "Lock your tiles in, the ones that you own. You see a mat that you like, come over, select it, see how they match up... make a match card, decide if you want to buy that mat." This is the utility pitch for collectors who already own sets: their tile sets are saved in their account and they pull them up with any mat.
+WHY SPEED ON NEW MATS MATTERS (her): when a new mat drops, the question people have is "would my tiles look good with that mat?" Outside an OMM current set on an OMM current mat, no other mock-up tool exists. So new mats must land in FYM fast (same day, per the partner rules).
+ASK (Claude Code, FYM release, after the Sun Dec 13 10am usage reset unless she says sooner):
+1. "I own these" on tile sets and mats (heart/own toggle). An "My tiles" / "My mats" shelf at the top of each door. One tap opens an owned tile set on any mat, and the reverse.
+2. Saved per person. If FYM has no accounts, start with on-device saving, plus an optional share/restore link. Write up the account option (what it would take) for her decision; do not build accounts without her yes.
+3. A "New mats this week" row that opens straight onto the person's own tiles.
+4. Gate + independent QA + three places, as usual. Then a reel/carousel angle: "Lock in your tiles. Try any new mat."
