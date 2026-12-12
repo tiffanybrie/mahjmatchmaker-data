@@ -1,4 +1,5 @@
-<!-- RAINBOW-DEC11 START: Rainbow World brand layer (Dec 11 2026, styling only; revised 2:48-2:53am: neutral hero, nav, navy #1d4584, no strip over photos). Source + undo: site/livepatch/rainbow-dec11/ in mahjmatchmaker-data. UNDO = delete from this line to RAINBOW-DEC11 END and Save. -->
+<!-- RAINBOW-DEC11 START: Rainbow World brand layer (Dec 11 2026, styling only; revised 2:48-2:53am: neutral hero, nav, navy #1d4584, no strip over photos; Round 3 Dec 11 evening: mobile menu, bar z-order, 3-phone hero). Source + undo: site/livepatch/rainbow-dec11/ in mahjmatchmaker-data. UNDO = delete from this line to RAINBOW-DEC11 END and Save. -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,500&display=swap">
 <style id="rainbow-dec11">
 /* RAINBOW-DEC11 layer (Tiffany Dec 11 1:51am "Rainbow World"). Styling only. Undo = remove the whole RAINBOW-DEC11 block from Code Injection > HEADER. */
 :root{
@@ -110,6 +111,107 @@ html body .mmbg h4{color:#1d4584!important}
 /* 4. TOP BAR (Tiffany-approved hero 6c C3 / Round 8b): 12 solid blocks, red first to pink last, full viewport width along the bottom edge of the header (the line between header and page), every page and width; rides with a sticky header */
 html body .header::after{content:"";position:absolute;bottom:0;top:auto;left:0;right:0;width:100%;height:4px;background:var(--rb-chips);z-index:9;pointer-events:none}
 @media(max-width:640px){html body .header::after{height:3px}}
+/* ===== ROUND 3 (Dec 11 evening, Tiffany 6:56pm: mobile menu + bar z-order + 3-phone hero) ===== */
+/* R3-1 mobile menu: round 1 set folder titles navy for the desktop nav and it leaked into the navy mobile menu. Every menu item white. */
+html body .header-menu .header-nav-folder-title-text,html body .header-menu .header-menu-nav-folder-title,html body .header-menu .header-menu-nav-item a,html body .header-menu .header-menu-nav-item-content,html body .header-menu a,html body .header-menu button,html body .header-menu .header-menu-controls-control{color:#fff!important}
+html body .header-menu .header-menu-nav-folder-content a,html body .header-menu .header-menu-nav-folder-content .header-menu-nav-item-content{color:#fff!important}
+html body .header-menu svg *{stroke:#fff}
+/* open-menu logo: the wordmark image has a white ground; give it a deliberate rounded white tile with air before the search icon */
+html body.header--menu-open .header-mobile-logo img,html body.header--menu-open .header-title-logo img{border-radius:14px!important;width:176px!important;height:auto!important;box-shadow:0 0 0 1px rgba(255,255,255,.55),0 6px 18px rgba(0,0,0,.18)}
+html body.header--menu-open .header-mobile-logo a{gap:8px!important}
+/* R3-2 the rainbow bar sits UNDER every menu, dropdown and overlay */
+/* the old bar was .header::after (z 9, sibling of the header content) so it painted OVER menus and dropdowns. It now lives inside the header content's own stacking context, under the dropdowns. */
+html body .header::after{content:none!important;display:none!important}
+html body .header .header-announcement-bar-wrapper{position:relative}
+html body .header .header-announcement-bar-wrapper::after{content:"";position:absolute;bottom:0;top:auto;left:0;right:0;width:100%;height:4px;background:var(--rb-chips);z-index:0;pointer-events:none}
+@media(max-width:640px){html body .header .header-announcement-bar-wrapper::after{height:3px}}
+html body.header--menu-open .header .header-announcement-bar-wrapper::after{display:none!important}
+html body .header .header-inner{z-index:1}
+/* R3-3 hero: three white phones (Round 9 version A). Built by round3.js into the existing hero code block. No circles, panels or dividers. */
+html body .page-section:has(.rbh){background:#fff!important}
+html body .rbh{--pw:min(196px,29.5vw);max-width:1240px;margin:0 auto;padding:42px 28px 54px;display:grid;grid-template-columns:minmax(0,470px) minmax(0,1fr);gap:24px 28px;align-items:center;overflow-x:clip;color:#1f3a6b;font-family:inherit}
+html body .rbh>*{min-width:0}
+html body .rbh-pill{display:inline-flex;align-items:center;gap:8px;margin:0 0 16px;padding:7px 14px 7px 10px;border-radius:999px;border:1.5px solid var(--rb-line);background:#fff;color:#1d4584!important;font-weight:700;font-size:13px;line-height:1.2;letter-spacing:.16em;text-transform:uppercase;white-space:nowrap}
+html body .rbh-pill::before{content:"";width:13px;height:13px;border-radius:50%;background:var(--rb-pie);flex:none}
+html body .rbh h1{margin:0 0 12px!important;text-align:left!important;white-space:nowrap;font-size:clamp(36px,4.3vw,56px)!important;line-height:1.08!important;color:#1d4584!important}
+html body .rbh h1 .rb-your{font-family:"Playfair Display",Georgia,serif!important;font-style:italic;font-weight:500;color:#d6608c!important;padding:0 .04em}
+html body .rbh h1 sup{font-size:.34em;vertical-align:top;position:relative;top:.5em;font-weight:700}
+html body .rbh-sub{margin:0 0 24px!important;font-size:clamp(18px,1.7vw,22px)!important;line-height:1.3!important;font-weight:700!important;color:#1f3a6b!important}
+html body .rbh-go{display:flex;flex-wrap:wrap;align-items:center;gap:14px 26px;margin:0 0 18px}
+html body .rbh a.rbh-btn{display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;padding:15px 34px 20px 30px!important;font-weight:700;font-size:18px;line-height:1;text-decoration:none!important;white-space:nowrap;color:#fff!important;background:var(--rb-chips) left bottom/100% 5px no-repeat,#1d4584!important;background-color:#1d4584!important;border:0!important;border-bottom:0!important;border-radius:9px 999px 999px 9px!important;box-shadow:0 6px 16px rgba(29,69,132,.18)!important}
+html body .rbh a.rbh-how,html body .rbh a.rbh-col{font-weight:700;font-size:17px;line-height:1.2;color:#1d4584!important;text-decoration:underline!important;text-decoration-thickness:1.5px;text-underline-offset:5px;white-space:nowrap}
+html body .rbh p.rbh-colr{margin:0 0 24px}
+html body .rbh a.rbh-col{color:#1f3a6b!important;text-decoration:none!important;display:inline-block;padding-bottom:4px;background:var(--rb-rule) left bottom/100% 3px no-repeat}
+html body .rbh-code{margin:0;font-size:16px;line-height:1.5;color:#1f3a6b!important}
+html body .rbh-code b{background:#1d4584;color:#fff!important;border-radius:6px;padding:1px 8px;letter-spacing:.06em}
+html body .rbh p.rbh-chipw{margin:24px 0 0}
+html body .rbh a.rbh-chip{display:inline-flex;align-items:center;gap:10px;padding:5px 14px 5px 5px;border-radius:12px;background:#fff;box-shadow:0 0 0 1px #e6e0e4,0 4px 12px -6px rgba(29,43,79,.18);text-decoration:none!important;color:#1f3a6b!important;font-size:14px;line-height:1.2}
+html body .rbh a.rbh-chip img{width:34px;height:42px;object-fit:cover;border-radius:7px;display:block;flex:none}
+html body .rbh a.rbh-chip b{color:#1d4584}
+html body .rbh-phones{display:flex;justify-content:center;align-items:flex-start;gap:calc(var(--pw)*.12);padding:0 0 calc(var(--pw)*.1)}
+html body .rbh-ph{position:relative;flex:none;width:var(--pw);aspect-ratio:238/490;border-radius:calc(var(--pw)*.165);background:linear-gradient(145deg,#fff 0%,#e4e6ea 14%,#fdfdfe 32%,#d5d8dd 54%,#fff 76%,#e2e4e8 100%);box-shadow:0 1px 2px rgba(12,20,40,.22),0 14px 29px -7px rgba(12,20,40,.26),0 40px 70px -26px rgba(12,20,40,.30),0 0 0 1px rgba(20,30,50,.12)}
+html body .rbh-ph:nth-child(2){margin-top:calc(var(--pw)*.12)}
+html body .rbh-scr{position:absolute;inset:4.2%;border-radius:calc(var(--pw)*.128);overflow:hidden;background:#fff;box-shadow:0 0 0 1px rgba(20,30,50,.08)}
+html body .rbh-scr img{position:absolute;left:0;top:5.6%;width:100%;height:94.4%;object-fit:cover;object-position:top;display:block;max-width:none}
+html body .rbh-scr::before{content:"";position:absolute;z-index:2;left:50%;top:1.4%;width:31%;height:4.4%;margin-left:-15.5%;border-radius:999px;background:#000}
+@media(max-width:860px){
+ html body .rbh{--pw:min(150px,28.5vw);grid-template-columns:1fr;gap:6px;padding:20px 16px 30px;text-align:center;overflow-x:clip}
+ html body .rbh-pill{font-size:11px;padding:6px 12px 6px 9px;margin-bottom:10px}
+ html body .rbh h1{text-align:center!important;font-size:clamp(30px,9.2vw,48px)!important}
+ html body .rbh-sub{font-size:clamp(17px,4.6vw,20px)!important;margin-bottom:18px!important}
+ html body .rbh-go{justify-content:center;gap:12px 20px;margin-bottom:14px}
+ html body .rbh a.rbh-btn{padding:14px 30px 19px 26px;font-size:17px}
+ html body .rbh-code{font-size:15px}
+ html body .rbh p.rbh-chipw{margin:18px 0 10px}
+ html body .rbh-phones{margin-top:14px}
+}
+html body .mmh:not(.rbh){visibility:hidden;animation:rb-reveal 0s 2.5s forwards}
+@keyframes rb-reveal{to{visibility:visible}}
+html body .rbh a{border:0!important;border-bottom:0!important}
+html body .rbh a.rbh-how,html body .rbh a.rbh-col{padding:0 0 4px!important;display:inline-block!important}
+html body .rbh a.rbh-chip{padding:5px 14px 5px 5px!important;display:inline-flex!important}
+html body .rbh a.rbh-btn{display:inline-flex!important}
+html body .rbh a.rbh-how{border-bottom:0!important}
+@media(min-width:861px){html body .rbh{grid-template-columns:minmax(0,500px) minmax(0,1fr)}html body .rbh-sub{white-space:nowrap;font-size:clamp(16px,1.62vw,21px)!important}}
+/* ===== ROUND 3b: Community page (/mahj-matchmaker-community) visual redesign. Scoped to .mmab (that page's one code block); text and links untouched. ===== */
+html body .mmab{--ink:#1f3a6b;--rose:#d6608c;--blush:#fff;--sand:#fff;--line:#e6e0e4;max-width:1060px;background:#fff;padding:20px 28px 40px;border-radius:0;box-shadow:none!important;font-size:18px;line-height:1.7}
+html body .page-section:has(.mmab){background:#fff!important}
+html body .mmab h1,html body .mmab h2{color:#1d4584!important;text-wrap:balance}
+html body .mmab p,html body .mmab li{color:#1f3a6b}
+html body .mmab .hero{background:#fff!important;border-radius:0;padding:34px 0 8px;display:block!important;text-align:center}
+html body .mmab h1{font-size:clamp(34px,4.6vw,56px);line-height:1.1;margin:0 auto 6px;max-width:15em}
+html body .mmab h1 .rb-your,html body .mmab h2 .rb-your{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-weight:500;color:#d6608c}
+html body .mmab .hero::after{content:"";display:block;width:132px;height:5px;border-radius:5px;margin:22px auto 0;background:var(--rb-rule)}
+html body .mmab>section{margin:0;padding:64px 0 0}
+html body .mmab>section:first-of-type{padding-top:30px}
+html body .mmab h2{font-size:clamp(26px,3vw,36px);line-height:1.18;margin:0 0 16px}
+html body .mmab h2::before{content:"";display:block;width:52px;height:4px;border-radius:4px;margin:0 0 14px;background:var(--rb-rule)}
+html body .mmab>section p{max-width:44em}
+html body .mmab>section.split{padding-top:72px}
+html body .mmab>section.split p{max-width:none}
+html body .mmab .cimg{max-height:520px;object-fit:cover;object-position:50% 45%;width:100%;height:auto;border-radius:22px;box-shadow:0 14px 40px -14px rgba(31,58,107,.28);margin:8px auto 30px}
+html body .mmab .cimg.rb-cards{box-shadow:none;border-radius:0;margin:0 auto 22px;max-width:1000px}
+html body .mmab .cap{max-width:none;color:#5f5568;opacity:1;font-size:14px}
+html body .mmab .strip{gap:22px;margin:26px 0 0}
+html body .mmab .strip img{aspect-ratio:4/3;border-radius:20px;box-shadow:0 14px 40px -14px rgba(31,58,107,.28)}
+html body .mmab .split{gap:48px}
+html body .mmab .split img{border-radius:22px;box-shadow:0 14px 40px -14px rgba(31,58,107,.28)}
+html body .mmab .btns{gap:14px;margin-top:24px}
+html body .mmab .btn{background:var(--rb-chips) left bottom/100% 5px no-repeat,#1d4584!important;background-color:#1d4584!important;color:#fff!important;border:0!important;border-radius:9px 999px 999px 9px!important;padding:14px 32px 19px 28px!important;font-size:17px;box-shadow:0 6px 16px rgba(29,69,132,.18)}
+html body .mmab .btn.alt{background:#fff!important;color:#1d4584!important;border:2px solid #1d4584!important;box-shadow:none;padding:12px 30px 12px 26px!important}
+html body .mmab .sig{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-weight:500;color:#d6608c;font-size:1.7em}
+html body .mmab a{color:#1d4584}
+@media(max-width:700px){
+ html body .mmab{padding:8px 18px 30px;font-size:17px}
+ html body .mmab .hero{padding-top:20px}
+ html body .mmab>section{padding-top:46px}
+ html body .mmab .strip{grid-template-columns:1fr!important;gap:14px}
+ html body .mmab .split{gap:22px}
+ html body .mmab .btn{display:inline-flex}
+}
+html body .mmab img.cimg[alt*="original match albums"]{max-height:none;object-fit:contain;box-shadow:0 0 0 1px #e6e0e4,0 14px 40px -14px rgba(31,58,107,.22)}
+html body section.page-section[data-section-theme=""]:has(.mmab) .section-border,html body section.page-section[data-section-theme=""]:has(.mmab) .section-background{background-color:#fff!important}
+html body .mmab{max-width:1000px}
 </style>
 <script id="rainbow-dec11-js">
 (function(){function go(){try{
@@ -121,6 +223,24 @@ html body .header::after{content:"";position:absolute;bottom:0;top:auto;left:0;r
  });
  // 7. wording: "or browse my Match Albums" -> "or browse our match albums"
  document.querySelectorAll('a.mmh-alt').forEach(function(a){if(/browse my Match Albums/.test(a.textContent))a.textContent=a.textContent.replace('browse my Match Albums','browse our match albums')});
+}catch(e){}}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();})();
+</script>
+<script id="rainbow-dec11-r3-js">
+/* ROUND 3 hero: replaces ONLY the hero code block's markup (.mmh -> .rbh). Home page only; idempotent. Images: jsDelivr @5e244bcf198c13a4af4bc1d1fc56b5f6f1334aca */
+(function(){var B='https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@5e244bcf198c13a4af4bc1d1fc56b5f6f1334aca/assets/brand/rainbow-dec11/hero-r3/';
+function go(){try{var h=document.querySelector('.mmh');if(!h||h.classList.contains('rbh'))return;
+ var ph=[['daphne','Year of the Goat tiles on the Daphne mat by Britt Mills'],['tiger','Year of the Goat tiles on the Chinoiserie Tiger mat by Let\'s Be Besties'],['goat','Year of the Goat tiles on the Year of the Goat mat by Oh My Mahjong']].map(function(p){return '<div class="rbh-ph"><div class="rbh-scr"><img src="'+B+'screen-'+p[0]+'.jpg" alt="Find Your Mat-ch on a phone: '+p[1]+'" width="520" height="1125" loading="eager" decoding="async"></div></div>'}).join('');
+ h.className='mmh rbh';
+ h.innerHTML='<div class="rbh-copy"><p class="rbh-pill">Free matching tool</p><h1>Find <span class="rb-your">Your</span> Mat‑ch<sup>™</sup></h1><p class="rbh-sub">Match mahjong tiles, mats and racks across brands.</p><p class="rbh-go"><a class="rbh-btn" href="/find-your-match">Start matching</a><a class="rbh-how" href="/find-your-match">How it works</a></p><p class="rbh-colr"><a class="rbh-col" href="/mahjong-tile-matches">or browse match ideas by color</a></p><p class="rbh-code">Code <b>MAHJMATCH</b> saves at <span style="white-space:nowrap">45+ partner brands.</span></p><p class="rbh-chipw"><a class="rbh-chip" href="/year-of-the-goat-mahjong-tile-matches"><img src="'+B+'chip-goat.jpg" alt="" width="34" height="42"><span>Latest album: <b>Year of the Goat</b> →</span></a></p></div><div class="rbh-phones">'+ph+'</div>';
+}catch(e){}}
+go();document.addEventListener('DOMContentLoaded',go);window.addEventListener('load',go);})();
+/* ROUND 3b Community page: Title Case headings (same rule everywhere), pink accent word, real match-card image in place of the plain table photo. Text otherwise untouched. Page-scoped (.mmab). */
+(function(){function tc(s){var small=/^(a|an|and|as|at|but|by|for|in|of|on|or|the|to|up)$/i;var w=s.split(' '),first=true;return w.map(function(x,i){var core=x.replace(/^[^A-Za-z]+/,'');if(!core)return x;var lead=x.slice(0,x.length-core.length);var prev=i>0&&/[.:!?]$/.test(w[i-1]);var lc=core.toLowerCase();var out=(small.test(core.replace(/[^A-Za-z]+$/,''))&&i>0&&!prev)?lc:lc.charAt(0).toUpperCase()+lc.slice(1);return lead+out}).join(' ').replace(/\bIso\b/,'ISO')}
+function go(){try{var m=document.querySelector('.mmab');if(!m||m.getAttribute('data-r3'))return;m.setAttribute('data-r3','1');
+ m.querySelectorAll('h1,h2').forEach(function(h){if(h.children.length)return;var t=tc(h.textContent.replace(/’/g,"'").replace(/'/g,'’'));h.textContent=t;});
+ var h1=m.querySelector('h1');if(h1){h1.innerHTML=h1.textContent.replace('Inspiration','<span class="rb-your">Inspiration</span>')}
+ var im=m.querySelector('img.cimg');if(im&&/Mirage_Emerald/.test(im.getAttribute('src')||'')){im.removeAttribute('srcset');im.src='https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@ff9a989736ab87ae42fbf4b149d088462a2f2ce2/assets/brand/rainbow-dec11/hero-r3/community-cards.jpg';im.alt='Match cards made in Find Your Mat-ch: tiles, mat and racks together';im.classList.add('rb-cards');im.removeAttribute('loading')}
 }catch(e){}}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();})();
 </script>
