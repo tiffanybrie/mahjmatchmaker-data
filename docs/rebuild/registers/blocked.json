@@ -7,5 +7,14 @@
   "who_can": "Tiffany",
   "owner_type": "tiffany",
   "shown": true
+ },
+ {
+  "id": "b-google-task-screens",
+  "what": "Google check task prompt change (screenshots step, her Dec 11 12:03am yes; alert wording 'OMM AI Overview: named in N of M checks', her Dec 10 10:23pm) was due Dec 12 12pm ET; no docs/google/screens/RULE-LIVE yet",
+  "since": "2026-12-12T17:00:00Z",
+  "unblock": "Main drafts the prompt edit on her desktop; she re-approves on the Mac (she already said yes to the content); Main writes RULE-LIVE",
+  "who_can": "Main (drafts on her desktop), then her Mac re-approve",
+  "owner_type": "claude",
+  "cleared": null
  }
 ]

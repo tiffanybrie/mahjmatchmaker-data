@@ -57,7 +57,7 @@ def money():
     t = subprocess.run(["git","-C",str(R),"show","origin/live:"+latest],capture_output=True,text=True).stdout
     # Dec 11: the report writes either "Money: Thu Dec 10 closed 45 orders / $1,030" or "SALES: Dec 10 CLOSED 45 orders / $1,029.89";
     # both answer the question (the strict pattern made Q10 a false FAIL on Dec 11).
-    m = re.search(r"(?:Money|SALES):\s*((?:[A-Za-z]{3} )?[A-Za-z]{3} \d+) closed (\d+) orders / \$([\d,.]+)([^.]*)", t, re.I)
+    m = re.search(r"(?:Money|SALES):\s*((?:[A-Za-z]{3} )?[A-Za-z]{3} \d+) closed (\d+) orders / \$([\d,.]+)([^.]*)", t, re.I) or re.search(r"(?:Money|SALES)\s*\(((?:[A-Za-z]{3} )?[A-Za-z]{3} \d+) (?:closed|reconciled)\):\s*(\d+) orders / \$([\d,.]+)([^.]*)", t, re.I)  # Dec 12: "SALES (Fri Dec 11 reconciled): 37 orders / $873.44"
     if not m: return False, f"no 'Money: <day> closed N orders / $X' line in {latest}"
     unknown = "?" in m[4]
     return True, f"{m[1]}: {m[2]} orders / ${m[3].rstrip(",.")}{' + ?' if unknown else ' (all amounts known)'} (read from {latest.split('/')[-1]}; a daily written line, not yet a ledger with per-brand rows or the '+ ?' split)"

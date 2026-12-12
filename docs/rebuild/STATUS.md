@@ -53,3 +53,4 @@
 - 2026-12-12T01:47Z SWEEP: front door clean (0 red, 0 partner/backs alarms); new hq_blob_backup.py (Main 8:24pm 'HQ blobs are not storage') PASS on 45 posts; 12 Days Days 1-6 v3 on HQ + review page.
 - 2026-12-12T03:17Z Carousel missing on 4 live album pages (Goat, Beaumont, Juniper, Sadie Jane): blocks fixed on live branch 9bbd6dcc5; ledger now reads it from the live page; front door ALBUM ALARM per album; paste = Main (h-carousel-album-pages).
 - 2026-12-12T14:30Z SWEEP: Money follow-up (string missing[] → '?', gate rejects; HQ 1797085487-b055, live dbc04346c); indexing ledger RED 42h → h-indexing-dec11-missing; blobs PASS; Day 1 still in review (on hq/now).
+- 2026-12-12T18:30Z SWEEP: fixed my own registers crash (2 hand-off rows had string artifacts) + money-line regex for 'SALES (<day> reconciled)'; closed h-livecheck-dec11 (ran Dec 11+12); new blocked b-google-task-screens (Main); Day 1 still in review.

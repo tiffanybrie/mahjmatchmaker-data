@@ -65,7 +65,10 @@
    "branch": "origin/live",
    "contains": "\"date\": \"2026-12-11\""
   },
-  "due": "2026-12-11T20:00:00Z"
+  "due": "2026-12-11T20:00:00Z",
+  "received": true,
+  "proof": "origin/live f8ec999d3 (Dec 11 12:17pm) + d503b824b (Dec 12 12:22pm)",
+  "note": "Live codes check wrote live-check.json Dec 11 and Dec 12; the row only went red because the file now says 2026-12-12."
  },
  {
   "id": "h-money-line-dec11",
@@ -135,7 +138,11 @@
   "from": "rebuild",
   "to": "Main",
   "task": "Paste the 4 album code blocks with the dating-profile carousel in Squarespace (Goat first, then Beaumont, Sadie Jane, Juniper); done = each live page has \"dating profile, slide\" (album_ledger carousel_on_album_page = yes)",
-  "artifact": "partner-catalogs-sqsp@9bbd6dcc5 site/livepatch/*/\u2026-codeblock.html; HQ handoffs/h-carousel-album-pages",
+  "artifact": {
+   "kind": "git_file",
+   "ref": "site/livepatch/year-of-the-goat-album-dec10/year-of-the-goat-codeblock.html",
+   "branch": "origin/live"
+  },
   "due": "2026-12-12T17:00:00Z"
  },
  {
@@ -143,7 +150,11 @@
   "from": "rebuild",
   "to": "Main",
   "task": "Explain or fix: no Dec 11 row in docs/google/INDEXING-LEDGER.md (indexing task writes a line every run, even 'work list empty'); done = a Dec 11 or Dec 12 row from the indexing task",
-  "artifact": "partner-catalogs-sqsp:docs/google/INDEXING-LEDGER.md",
+  "artifact": {
+   "kind": "git_file",
+   "ref": "docs/google/INDEXING-LEDGER.md",
+   "branch": "origin/live"
+  },
   "due": "2026-12-13T15:00:00Z",
   "opened": "2026-12-12T14:30:00Z"
  }

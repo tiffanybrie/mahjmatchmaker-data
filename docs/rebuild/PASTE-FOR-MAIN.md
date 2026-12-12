@@ -88,3 +88,9 @@ HQ page 1796834345-a67f: the Google + Money card is computed live from money/* a
 - hq/now vip "Dec 1 code-page month roll still not done" is 11 days old and sits on her screen as yours. Is it done? If yes, clear it; if no, give it a date.
 - 12 Days Day 1 (Dear Santa) is due TODAY and still "review" on HQ; her ask is already on hq/now (social-review-dec09), so no new item from me.
 - Still open (Chrome): 4 carousel code blocks (h-carousel-album-pages); Mahjong Co. on 3 code pages + /links.
+
+## SWEEP Sat Dec 12 1:25pm ET
+- Google check task prompt (screenshots step + "OMM AI Overview: named in N of M checks" wording, both already yes'd by her) was due noon today; no docs/google/screens/RULE-LIVE. Now blocked row b-google-task-screens (owner Main). Please draft it on her desktop so the only thing left for her is the Mac re-approve.
+- Indexing ledger still has no Dec 11 row (46h). h-indexing-dec11-missing still open (due Sun 10am).
+- 12 Days Day 1 (Dear Santa) still "review" at 1:25pm on its post day; her ask is on hq/now (social-review-dec09). If she approves late, it can still go out today.
+- Withdrawn: "Dec 11 money line missing". The morning report writes "SALES (Fri Dec 11 reconciled): 37 orders / $873.44"; my checks now accept that form (Q10 PASS).
