@@ -30,6 +30,7 @@ f"Albums: {len(fails)} launch-gate failure(s)" + (": "+"; ".join(f.strip() for f
 f"Code pages: {len(rows)} live in the partner ledger; {len(nofaq)} without a FAQ date.",
 f"Products: {prod[1] if prod else '?'} unfinished older than 24h (product ledger).",
 slots.replace("Indexing slots at","Indexing:"),
+(lambda o: o[0] + ("\n" + "\n".join(o[1:]) if len(o) > 1 else ""))(run("partner_fym_live.py").stdout.strip().splitlines() or ["PARTNER ALARM: partner_fym_live.py did not run"]),
 (lambda o: o[0] + ("\n" + "\n".join(o[1:]) if len(o) > 1 else ""))(run("backs_ledger.py").stdout.strip().splitlines() or ["BACKS ALARM: backs_ledger.py did not run"]),
 "Google screenshots: " + (run("screenshot_check.py").stdout.strip().splitlines() or ["check did not run"])[0].replace("SCREENSHOTS ",""),
 "Everything else lives in the ledgers, not here."]

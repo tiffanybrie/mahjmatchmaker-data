@@ -93,5 +93,41 @@
    "branch": "origin/live"
   },
   "due": "2026-12-12T17:00:00Z"
+ },
+ {
+  "id": "h-partner-gaps-claim",
+  "from": "rebuild",
+  "to": "Main",
+  "task": "Claim the 62 partner-vs-live-FYM gaps (docs/rebuild/partner-fym-gaps.json: set owner + due per row; biggest: Brewtifully 128 sets / 231 mats, Maven 31 mats / 30 racks, Britt Mills 46 mats). Unowned rows alarm (HQ + push) 48h after first_seen.",
+  "artifact": {
+   "kind": "git_file",
+   "ref": "docs/rebuild/partner-fym-gaps.json",
+   "branch": "origin/rebuild"
+  },
+  "due": "2026-12-14T00:40:00Z"
+ },
+ {
+  "id": "h-backs-batch1",
+  "from": "Tiffany (Dec 11)",
+  "to": "rebuild",
+  "task": "Table view walls backlog batch 0+1 (Maven ships with 1.25.22; OMM 26, My Fair 16, Bam Bird 3): real patches, gate [177], independent QA, three places. START NOT BEFORE Sun Dec 13 10am ET.",
+  "artifact": {
+   "kind": "git_file",
+   "ref": "docs/rebuild/ledger-backs.md",
+   "branch": "origin/rebuild"
+  },
+  "due": "2026-12-15T15:00:00Z"
+ },
+ {
+  "id": "h-maven-backlog-drop",
+  "from": "rebuild",
+  "to": "Main",
+  "task": "When 1.25.22 ships: drop the 25 Maven slugs from config/fym-backs-exceptions.json backlog (gate [177] lists them as INFO).",
+  "artifact": {
+   "kind": "git_file",
+   "ref": "config/fym-backs-exceptions.json",
+   "branch": "origin/live"
+  },
+  "due": "2026-12-13T23:00:00Z"
  }
 ]

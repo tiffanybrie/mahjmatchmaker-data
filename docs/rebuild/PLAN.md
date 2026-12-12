@@ -9,6 +9,7 @@ Rules for this branch:
 - No Squarespace, Gmail, dashboards or scheduled-task prompt edits. Nothing merges until switch-over.
 - Switch-over only after the ten-question test passes, on a day Tiffany picks, with a written undo.
 - One line a day in STATUS.md saying what is now true. A day with nothing built says so.
+- ALARMS (Tiffany Dec 11): a front-door line starting `BACKS ALARM` or `PARTNER ALARM` becomes ONE hq/now item + ONE push in that sweep (same line = no second item while the first is open). These are not questions for her; they say what is stalled and who owns it.
 
 | # | Step | Target date | Status |
 |---|------|-------------|--------|
@@ -44,3 +45,10 @@ Every sweep: `db_get hq/albums as_file` -> `MM_REPO=<live checkout>/ python3 scr
 | Google screenshots are the research record (her Dec 11 12:03am) | her shots: whoever receives them; checker shots: the Google check task | README line per image; checker saves the required screens once its prompt changes | scripts/rebuild/screenshot_check.py (front door line) |
 | FYM portrait-tablet bug (820x1180, left column cut off; Main 1:00am) | rebuild (FYM releases) | fixed in the next FYM release, gate + independent QA, three places | QA at 820px added to the release smoke |
 | FYM: upload your own tiles/mat (her roadmap, her call on timing) | not started; spec first | - | - |
+
+## Added Dec 12
+| Lane | Owner | Status |
+|---|---|---|
+| Table view walls gate [177] + frozen backlog (303) + onboarding Doc step | rebuild | DONE Dec 12 (live f71e256d2) |
+| Walls backlog, 7 batches (docs/fym/BACKS-BACKLOG-PLAN.md), ledger + 48h stall alarm (backs_ledger.py) | rebuild | ledger live; building starts Sun Dec 13 10am ET, not before |
+| Every partner vs LIVE FYM (partner_fym_live.py), gap rows with owner/due, alarm | rebuild (check) / Main (bring-ins) | check live Dec 12; 62 gaps waiting for owners (h-partner-gaps-claim) |
