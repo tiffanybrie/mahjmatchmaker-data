@@ -1,0 +1,703 @@
+[
+{
+"text": "MEET THE",
+"size": 30,
+"align": "center",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+87,
+828,
+993,
+864
+],
+"avail": 906,
+"lines": [
+{
+"box": [
+431,
+828,
+649,
+864
+],
+"words": 2
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0,
+"scene": "open"
+},
+{
+"text": "Year of the Goat",
+"size": 98,
+"align": "center",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+87,
+876,
+993,
+974
+],
+"avail": 906,
+"lines": [
+{
+"box": [
+138,
+869,
+942,
+981
+],
+"words": 4
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0,
+"scene": "open"
+},
+{
+"text": "Mahjong Tiles",
+"size": 60,
+"align": "center",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+87,
+988,
+993,
+1048
+],
+"avail": 906,
+"lines": [
+{
+"box": [
+353,
+978,
+727,
+1058
+],
+"words": 2
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0,
+"scene": "open"
+},
+{
+"text": "MY TYPE",
+"size": 30,
+"align": "center",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+407,
+176,
+673,
+237
+],
+"avail": 265,
+"lines": [
+{
+"box": [
+437,
+189,
+643,
+225
+],
+"words": 2
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0,
+"scene": "faces"
+},
+{
+"text": "Someone who can handle all 52 shades of me.",
+"size": 70,
+"align": "center",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+64,
+259,
+1016,
+407
+],
+"avail": 952,
+"lines": [
+{
+"box": [
+92,
+256,
+988,
+336
+],
+"words": 4
+},
+{
+"box": [
+201,
+330,
+879,
+410
+],
+"words": 5
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 1,
+"scene": "faces"
+},
+{
+"text": "52 Pantone colors, exquisite floral details",
+"size": 44,
+"align": "center",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+64,
+425,
+1016,
+478
+],
+"avail": 952,
+"lines": [
+{
+"box": [
+159,
+421,
+921,
+480
+],
+"words": 6
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0,
+"scene": "faces"
+},
+{
+"text": "Birchwood backs, a dovetail joint",
+"size": 80,
+"align": "center",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+64,
+180,
+1016,
+343
+],
+"avail": 952,
+"lines": [
+{
+"box": [
+176,
+175,
+904,
+266
+],
+"words": 2
+},
+{
+"box": [
+235,
+257,
+845,
+348
+],
+"words": 3
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 1,
+"scene": "backs"
+},
+{
+"text": "These tiles seem to match everything.",
+"size": 46,
+"align": "center",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+64,
+363,
+1016,
+418
+],
+"avail": 952,
+"lines": [
+{
+"box": [
+180,
+359,
+900,
+421
+],
+"words": 6
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0,
+"scene": "backs"
+},
+{
+"text": "super versatile",
+"size": 58,
+"align": "start",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+300,
+1340,
+760,
+1442
+],
+"avail": 460,
+"lines": [
+{
+"box": [
+340,
+1350,
+720,
+1428
+],
+"words": 2
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0,
+"scene": "backs"
+},
+{
+"text": "MOST LIKELY TO",
+"size": 30,
+"align": "center",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+331,
+176,
+749,
+237
+],
+"avail": 418,
+"lines": [
+{
+"box": [
+361,
+189,
+719,
+225
+],
+"words": 3
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0,
+"scene": "chest"
+},
+{
+"text": "Show up with baggage:",
+"size": 74,
+"align": "center",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+64,
+259,
+1016,
+334
+],
+"avail": 952,
+"lines": [
+{
+"box": [
+103,
+254,
+977,
+339
+],
+"words": 4
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0,
+"scene": "chest"
+},
+{
+"text": "a gorgeous lavender and gold lacquered chest",
+"size": 50,
+"align": "center",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+64,
+348,
+1016,
+468
+],
+"avail": 952,
+"lines": [
+{
+"box": [
+218,
+344,
+862,
+411
+],
+"words": 5
+},
+{
+"box": [
+370,
+404,
+710,
+471
+],
+"words": 2
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 1,
+"scene": "chest"
+},
+{
+"text": "RELATIONSHIP STATUS",
+"size": 30,
+"align": "center",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+266,
+176,
+814,
+237
+],
+"avail": 547,
+"lines": [
+{
+"box": [
+296,
+189,
+784,
+225
+],
+"words": 2
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0,
+"scene": "mat"
+},
+{
+"text": "It\u2019s complicated. I came with my own mat\u2026",
+"size": 66,
+"align": "center",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+64,
+259,
+1016,
+402
+],
+"avail": 952,
+"lines": [
+{
+"box": [
+263,
+256,
+817,
+332
+],
+"words": 2
+},
+{
+"box": [
+96,
+327,
+984,
+403
+],
+"words": 6
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 1,
+"scene": "mat"
+},
+{
+"text": "soulmates",
+"size": 58,
+"align": "start",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+610,
+560,
+1004,
+663
+],
+"avail": 394,
+"lines": [
+{
+"box": [
+650,
+570,
+964,
+648
+],
+"words": 1
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0,
+"scene": "mat"
+},
+{
+"text": "\u2026but I like to play the field.",
+"size": 88,
+"align": "center",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+86,
+194,
+994,
+374
+],
+"avail": 908,
+"lines": [
+{
+"box": [
+238,
+188,
+842,
+289
+],
+"words": 4
+},
+{
+"box": [
+232,
+278,
+848,
+379
+],
+"words": 3
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 1,
+"scene": "field"
+},
+{
+"text": "20+ Oh My Mahjong mats, current and retired",
+"size": 44,
+"align": "center",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+86,
+394,
+994,
+499
+],
+"avail": 908,
+"lines": [
+{
+"box": [
+283,
+390,
+797,
+449
+],
+"words": 5
+},
+{
+"box": [
+351,
+442,
+729,
+501
+],
+"words": 3
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 1,
+"scene": "field"
+},
+{
+"text": "Garden Party mat",
+"size": 50,
+"align": "center",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+44,
+1468,
+1036,
+1530
+],
+"avail": 960,
+"lines": [
+{
+"box": [
+333,
+1464,
+747,
+1533
+],
+"words": 3
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0,
+"scene": "match"
+},
+{
+"text": "Now you\u2019re the matchmaker.",
+"size": 68,
+"align": "center",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+64,
+206,
+1016,
+281
+],
+"avail": 952,
+"lines": [
+{
+"box": [
+64,
+204,
+1068,
+282
+],
+"words": 4
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0,
+"scene": "cta"
+},
+{
+"text": "Make stickers & match cards",
+"size": 84,
+"align": "center",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+64,
+226,
+1016,
+412
+],
+"avail": 952,
+"lines": [
+{
+"box": [
+245,
+221,
+835,
+317
+],
+"words": 2
+},
+{
+"box": [
+299,
+313,
+781,
+412
+],
+"words": 3
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 1,
+"scene": "mk"
+},
+{
+"text": "Comment MATCH",
+"size": 17,
+"align": "center",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+287,
+1372,
+793,
+1506
+],
+"avail": 202,
+"lines": [
+{
+"box": [
+357,
+1407,
+713,
+1458
+],
+"words": 2
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0,
+"scene": "mk"
+},
+{
+"text": "we\u2019ll send you the album & Find Your Mat-ch",
+"size": 38,
+"align": "center",
+"mixedAlign": false,
+"fixed": "",
+"box": [
+0,
+1520,
+1080,
+1565
+],
+"avail": 1080,
+"lines": [
+{
+"box": [
+158,
+1517,
+922,
+1568
+],
+"words": 9
+}
+],
+"orphan": false,
+"falseBreak": false,
+"forcedBr": 0,
+"scene": "mk"
+}
+]

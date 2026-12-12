@@ -1,0 +1,172 @@
+{
+ "checked": "2026-12-11T21:35-05:00",
+ "source": "https://www.ohmymahjong.com/products.json?limit=250 (paginated)",
+ "rule": "mat exists in the store with at least one variant available; Grand Bloom, Vivara, Larkspur, Year of the Horse, Vivienne excluded by her",
+ "used_in_reel": [
+  1,
+  2,
+  3,
+  4,
+  7,
+  8,
+  9,
+  10,
+  16
+ ],
+ "omm_album_cards": [
+  {
+   "card": 1,
+   "mat": "Year of the Goat",
+   "handle": "year-of-the-goat-collection",
+   "available": true,
+   "banned_by_her": false
+  },
+  {
+   "card": 2,
+   "mat": "Anastasia",
+   "handle": "anastasia-mat-in-tube",
+   "available": true,
+   "banned_by_her": false
+  },
+  {
+   "card": 3,
+   "mat": "Flor de Oro",
+   "handle": "flor-de-oro-mat-in-tube",
+   "available": true,
+   "banned_by_her": false
+  },
+  {
+   "card": 4,
+   "mat": "Chantilly",
+   "handle": "chantilly-mat",
+   "available": true,
+   "banned_by_her": false
+  },
+  {
+   "card": 5,
+   "mat": "Vivara",
+   "handle": null,
+   "available": false,
+   "banned_by_her": true
+  },
+  {
+   "card": 6,
+   "mat": "Year of the Horse",
+   "handle": null,
+   "available": false,
+   "banned_by_her": true
+  },
+  {
+   "card": 7,
+   "mat": "Capri",
+   "handle": "anthro-capri-mat-w-tube",
+   "available": true,
+   "banned_by_her": false
+  },
+  {
+   "card": 8,
+   "mat": "Alys",
+   "handle": "lily-mat-in-tube-copy",
+   "available": true,
+   "banned_by_her": false
+  },
+  {
+   "card": 9,
+   "mat": "Garden Party",
+   "handle": "garden-party-mat-in-tube",
+   "available": true,
+   "banned_by_her": false
+  },
+  {
+   "card": 10,
+   "mat": "Jade",
+   "handle": "jade-mat-in-tube",
+   "available": true,
+   "banned_by_her": false
+  },
+  {
+   "card": 11,
+   "mat": "Citrus Songbird",
+   "handle": null,
+   "available": false,
+   "banned_by_her": false
+  },
+  {
+   "card": 12,
+   "mat": "Vivienne",
+   "handle": "vivienne-mat-in-tube",
+   "available": false,
+   "banned_by_her": true
+  },
+  {
+   "card": 13,
+   "mat": "Peri-twinkle",
+   "handle": null,
+   "available": false,
+   "banned_by_her": false
+  },
+  {
+   "card": 14,
+   "mat": "Grand Bloom",
+   "handle": null,
+   "available": false,
+   "banned_by_her": true
+  },
+  {
+   "card": 16,
+   "mat": "Lorelei",
+   "handle": "lorelei-mat",
+   "available": true,
+   "banned_by_her": false
+  },
+  {
+   "card": 17,
+   "mat": "Birdie Pink",
+   "handle": null,
+   "available": false,
+   "banned_by_her": false
+  },
+  {
+   "card": 18,
+   "mat": "Goldie",
+   "handle": null,
+   "available": false,
+   "banned_by_her": false
+  },
+  {
+   "card": 19,
+   "mat": "Camellia",
+   "handle": null,
+   "available": false,
+   "banned_by_her": false
+  },
+  {
+   "card": 20,
+   "mat": "Larkspur",
+   "handle": null,
+   "available": false,
+   "banned_by_her": true
+  },
+  {
+   "card": 21,
+   "mat": "Amethyst",
+   "handle": null,
+   "available": false,
+   "banned_by_her": false
+  },
+  {
+   "card": 59,
+   "mat": "Sugarplum",
+   "handle": null,
+   "available": false,
+   "banned_by_her": false
+  },
+  {
+   "card": 62,
+   "mat": "Merriment",
+   "handle": "merriment-mat-in-tube",
+   "available": true,
+   "banned_by_her": false
+  }
+ ]
+}
