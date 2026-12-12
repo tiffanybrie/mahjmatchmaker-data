@@ -160,3 +160,13 @@ STANDING: neutrals (white, off-white/beige, peach) are the default for our posts
 - Album frame line: "Browse 59+ pre-matched Year of the Goat mock-up cards" (no "tiles match").
 - End card unchanged (new branded end pages later). Keep link bar x240-840 y1620-1740 clear, text from y~170, white phone, OMM racks in swipes.
 - Tiffany 3:58am: "maintain that original neutral tone with our new branding": v8 uses v7's original warm neutral ground #fdf8f3 (not v7.1's #f8f7f4), including the new match-card frames, to match the carousel and middle post. (Supersedes the #f8f7f4 in the 3:57 note.)
+
+## Final-build list (Tiffany, Dec 11 7:45-7:52pm), for the ONE careful build. Every item is required.
+1. Restore the chest push-in/zoom camera move (an earlier version had it; v8/v9 lost it).
+2. Restyle the "Our favorite Oh My Mahjong match cards" headline: big display type, not "pedestrian".
+3. The CTA "Comment MATCH, we'll send you 2 links" page: rebuild it from the approved Christmas-style reel's last scene. ONE Comment MATCH button, and it is HER Pair-pill (navy, rainbow strip), never a generic pink pill.
+4. Show the DEPTH of the matches on the CTA/album page: many match cards, big. Never one small shrunk match card.
+5. End card: new branding (the "ribbon becomes tiles" logo, the correct tightened "Find Your Mat-ch" spacing, "Your" in italic pink), keeping its approved motion, speed and length.
+6. Grids: 2x2 of CURRENT OMM mats only, each checked against ohmymahjong.com/products.json. Grand Bloom, Vivara, Larkspur and Year of the Horse are gone; Vivienne is sold out.
+7. Quality: smooth 30fps mat carousels (no chop); every image at native resolution or better (no upscaling).
+8. A locked list of every approved scene, with a side-by-side diff check before she sees anything.
