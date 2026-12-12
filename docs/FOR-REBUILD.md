@@ -290,3 +290,10 @@ ASK (Claude Code, FYM release, after the Sun Dec 13 10am usage reset unless she 
 2. Saved per person. If FYM has no accounts, start with on-device saving, plus an optional share/restore link. Write up the account option (what it would take) for her decision; do not build accounts without her yes.
 3. A "New mats this week" row that opens straight onto the person's own tiles.
 4. Gate + independent QA + three places, as usual. Then a reel/carousel angle: "Lock in your tiles. Try any new mat."
+
+### Dec 11 9:30pm · CORRECTION to the line above: new mats go into FYM BEFORE they go on sale
+Tiffany: "they really need to be in Find Your Match before they drop for sale... They're often already on the websites, and they'll say coming soon... As soon as they get to their sites, they should be brought in."
+RULE: the moment a partner mat appears on its brand's site, whether "coming soon", preorder, a hidden product the store diff finds, or a product page with no buy button, it goes into FYM (and the Mat Gallery) in the next release, not on launch day. ASK:
+(1) Partner watch's store diff flags coming-soon and unpurchasable new mats as FYM ADD NOW, not as a sale or watch line.
+(2) FYM shows them with a "Coming soon" label and the launch date when the brand gives one. The shop link still works or reads "Coming soon".
+(3) A check (front door) listing new partner mats seen on a brand site but not yet in FYM, with age in hours. Over 24h = alarm.
