@@ -37,6 +37,8 @@ Exits non-zero and prints every failure. Checks (add one for each bug type Tiffa
  16 pick order (Oct 21, Tiffany: Papaya Spritz picks started Greenly, Goldie, Preppy Pink; her live album starts Heiress, Press for
     Mahjong, Greenly): D.ao is recomputed from scripts/social/its_a_match/albums-live-oct21.json (builder/fym_fix_oct21/album_order.py)
     and must equal the build's D.ao; the page's own load-time sort, run in node, must put every album set's picks in live album order
+ 177 (Dec 12) Table view walls: no visible tile set with flat / tiny-crop / missing walls unless flagged with a reason or on the frozen
+    Dec 12 backlog (config/fym-backs-exceptions.json; scripts/checks/fym_backs_check.py)
  17 tool name (Oct 21): the start-screen title is "Find <i>Your</i> Mat-ch(TM)", (TM) exactly once in the UI, no "Find Your Match" text,
     and the .ttl headline is not text-transform:uppercase (brand guide: Title Case, never ALL CAPS)
  18 swipe row is X and heart only (Oct 21: an undo/rewind button sat in the row): no data-undo button / rewind glyph in the UI
@@ -2125,6 +2127,18 @@ try:
     F += ['[176] ' + l[5:] for l in _r176.stdout.splitlines() if l.startswith('FAIL ')]
     if _r176.returncode and not any(l.startswith('FAIL ') for l in _r176.stdout.splitlines()): F.append('[176] fym_twin_names did not run: ' + (_r176.stderr or '')[-200:])
 except Exception as _e176: F.append(f'[176] fym_twin_names did not run: {_e176}')
+# [177] Dec 12 2026 (Tiffany Dec 11, docs/fym/backs-audit-2026-12-11.md: 301 of 388 sets had flat / tiny-crop Table view walls; every brand
+# onboarded after Dec 2 went in flat): no visible tile set ships with flat walls. Real patch (>=100 px both sides) or sprite, or an explicit
+# exception with a reason in config/fym-backs-exceptions.json. The Dec 12 backlog there is FROZEN (may only shrink): new sets cannot hide in it.
+try:
+    import importlib.util as _ilu177
+    _sp177 = _ilu177.spec_from_file_location('fym_backs_check', REPO + 'scripts/checks/fym_backs_check.py'); _bk177 = _ilu177.module_from_spec(_sp177); _sp177.loader.exec_module(_bk177)
+    _f177, _i177 = _bk177.check(D)
+    F += ['[177] ' + x for x in _f177]
+    _c177 = _i177['counts']
+    print(f"FYM GATE INFO [177] Table view walls: {_c177.get('real', 0)} real, {_c177.get('backlog', 0)} on the frozen Dec 12 backlog, {_c177.get('exception', 0)} flagged exceptions"
+          + (f"; {len(_i177['backlog_now_real'])} backlog sets now real (drop them from config/fym-backs-exceptions.json)" if _i177['backlog_now_real'] else ''))
+except Exception as _e177: F.append(f'[177] walls check did not run: {_e177}')
 # [175] Dec 7 2026 (Tiffany: Find Your Mat-ch takes too long to load; LOAD-TIME-PLAN-dec07.md step 1): the page must start on its own code plus the
 # first screen's photos. FAIL if the website copy (or the artifact copy) has more than 3 blocking <script src> tags, or its first-screen download
 # (gzipped index + the gzipped first chunks; the rankings and every other chunk load later) is over 2 MB, or a chunk / sidecar file is missing,

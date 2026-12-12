@@ -1,0 +1,1826 @@
+{
+ "_doc": "Table view walls gate (scripts/checks/fym_backs_check.py, fym_gate [177]). exceptions: explicit flagged sets with a reason (e.g. no photo shows the back). backlog: FROZEN Dec 12 2026 baseline of sets already flat/tiny in live 1.25.21; it may only shrink; owned by the rebuild session, plan docs/fym/BACKS-BACKLOG-PLAN.md, ledger docs/fym/backs-ledger.json. No new set may be added to the backlog.",
+ "backlog_frozen": "2026-12-12",
+ "backlog_count_at_freeze": 303,
+ "exceptions": {},
+ "backlog": {
+  "amara": {
+   "brand": "Oh My Mahjong",
+   "name": "Amara",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "gatsby": {
+   "brand": "Oh My Mahjong",
+   "name": "Gatsby",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "drake": {
+   "brand": "Oh My Mahjong",
+   "name": "Drake",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "lagoon": {
+   "brand": "Oh My Mahjong",
+   "name": "Lagoon",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "seabreeze": {
+   "brand": "Oh My Mahjong",
+   "name": "Seabreeze",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "willow": {
+   "brand": "Oh My Mahjong",
+   "name": "Willow",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "solara": {
+   "brand": "Oh My Mahjong",
+   "name": "Solara",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "gemma": {
+   "brand": "Oh My Mahjong",
+   "name": "Gemma",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "jasmine": {
+   "brand": "Oh My Mahjong",
+   "name": "Jasmine",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "la-fete": {
+   "brand": "Oh My Mahjong",
+   "name": "La Fete",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "luminaire": {
+   "brand": "Oh My Mahjong",
+   "name": "Luminaire",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "moonlight": {
+   "brand": "Oh My Mahjong",
+   "name": "Moonlight",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "nantucket": {
+   "brand": "Oh My Mahjong",
+   "name": "Nantucket",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "osler": {
+   "brand": "Oh My Mahjong",
+   "name": "Osler",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "pippa": {
+   "brand": "Oh My Mahjong",
+   "name": "Pippa",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "sierra": {
+   "brand": "Oh My Mahjong",
+   "name": "Sierra",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "birdie": {
+   "brand": "Oh My Mahjong",
+   "name": "Birdie",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "dandy": {
+   "brand": "Oh My Mahjong",
+   "name": "Dandy",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "glitterville": {
+   "brand": "Oh My Mahjong",
+   "name": "Glitterville",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "limoncello": {
+   "brand": "Oh My Mahjong",
+   "name": "Limoncello",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "lola": {
+   "brand": "Oh My Mahjong",
+   "name": "Lola",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "sorbet": {
+   "brand": "Oh My Mahjong",
+   "name": "Sorbet",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "sunset": {
+   "brand": "Oh My Mahjong",
+   "name": "Sunset",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "taylor": {
+   "brand": "Oh My Mahjong",
+   "name": "Taylor",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "dear-santa": {
+   "brand": "Anders Ruff",
+   "name": "Dear Santa",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "rackin-rudolph": {
+   "brand": "Hip Hip Mahjong",
+   "name": "Rackin' Rudolph",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "holly-jolly-red": {
+   "brand": "Bam! Let's Mahjong",
+   "name": "Holly Jolly (Rudolph Red)",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "holly-jolly-green": {
+   "brand": "Bam! Let's Mahjong",
+   "name": "Holly Jolly (Grinch Green)",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "holly-jolly-pink": {
+   "brand": "Bam! Let's Mahjong",
+   "name": "Holly Jolly (Sugarplum Pink)",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "nutcracker-ballet": {
+   "brand": "Mahj Squad",
+   "name": "Nutcracker Ballet",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "cmc-apres-ski": {
+   "brand": "Charleston Mahjong Club",
+   "name": "Après Ski Club",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "amahj-garden-stamped": {
+   "brand": "Amahj",
+   "name": "Garden Stamped",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "amahj-teal-coastal-signature": {
+   "brand": "Amahj",
+   "name": "Teal Coastal Signature",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "amahj-round-top-stamped": {
+   "brand": "Amahj",
+   "name": "Round Top Stamped",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "amahj-pink-coastal-signature": {
+   "brand": "Amahj",
+   "name": "Pink Coastal Signature",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "amahj-foundation-beginner": {
+   "brand": "Amahj",
+   "name": "Foundation Beginner",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "amahj-original-stamped": {
+   "brand": "Amahj",
+   "name": "Original Stamped",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "amahj-white-signature": {
+   "brand": "Amahj",
+   "name": "White Signature",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "amahj-light-blue-signature": {
+   "brand": "Amahj",
+   "name": "Light Blue Signature",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "amahj-lilac-signature": {
+   "brand": "Amahj",
+   "name": "Lilac Signature",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "amahj-navy-signature": {
+   "brand": "Amahj",
+   "name": "Navy Signature",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "bird-bamboo-the-iconic": {
+   "brand": "Bird & Bamboo",
+   "name": "The Iconic",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "bird-bamboo-the-madeira": {
+   "brand": "Bird & Bamboo",
+   "name": "The Madeira",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "bird-bamboo-the-empress": {
+   "brand": "Bird & Bamboo",
+   "name": "The Empress",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "bird-bamboo-the-allure": {
+   "brand": "Bird & Bamboo",
+   "name": "The Allure",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "bird-bamboo-the-belle": {
+   "brand": "Bird & Bamboo",
+   "name": "The Belle",
+   "kind": "none",
+   "since": "2026-12-12"
+  },
+  "bird-bamboo-the-boho-chic": {
+   "brand": "Bird & Bamboo",
+   "name": "The Boho Chic",
+   "kind": "none",
+   "since": "2026-12-12"
+  },
+  "mahj-mood-radiant-mood-collection-white-pearl": {
+   "brand": "Mahj Mood",
+   "name": "Radiant Mood Collection White Pearl",
+   "kind": "tiny 46x36",
+   "since": "2026-12-12"
+  },
+  "mahj-mood-mauve-blush": {
+   "brand": "Mahj Mood",
+   "name": "Mauve-Blush",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "mahj-mood-imperfect-serenity-mood": {
+   "brand": "Mahj Mood",
+   "name": "Imperfect Serenity Mood",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "mahj-mood-ballerina-pink": {
+   "brand": "Mahj Mood",
+   "name": "Ballerina Pink",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "mahj-squad-just-peachy": {
+   "brand": "Mahj Squad",
+   "name": "Just Peachy",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "mahj-squad-parisian-without-acrylic-box": {
+   "brand": "Mahj Squad",
+   "name": "Parisian",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "mahj-squad-blue-chinoiserie": {
+   "brand": "Mahj Squad",
+   "name": "Blue Chinoiserie",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "mahj-squad-palm-springs": {
+   "brand": "Mahj Squad",
+   "name": "Palm Springs",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "miss-mahjong-miss-catrina": {
+   "brand": "Miss Mahjong",
+   "name": "Miss Catrina",
+   "kind": "tiny 140x90",
+   "since": "2026-12-12"
+  },
+  "miss-mahjong-miss-cowgirl": {
+   "brand": "Miss Mahjong",
+   "name": "Miss Cowgirl",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "miss-mahjong-miss-darling-cameo-blue": {
+   "brand": "Miss Mahjong",
+   "name": "Miss Darling Cameo Blue",
+   "kind": "tiny 126x80",
+   "since": "2026-12-12"
+  },
+  "my-fair-mahjong-the-lumera-series": {
+   "brand": "My Fair Mahjong",
+   "name": "The Lumera Series",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "my-fair-mahjong-crystal-confetti": {
+   "brand": "My Fair Mahjong",
+   "name": "Crystal Confetti",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "my-fair-mahjong-the-play-series": {
+   "brand": "My Fair Mahjong",
+   "name": "The Play Series",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "my-fair-mahjong-the-texas-series": {
+   "brand": "My Fair Mahjong",
+   "name": "The Texas Series",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "my-fair-mahjong-the-new-england-series": {
+   "brand": "My Fair Mahjong",
+   "name": "The New England Series",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "my-fair-mahjong-the-scandinavian-folk-art-series": {
+   "brand": "My Fair Mahjong",
+   "name": "The Scandinavian Folk Art Series",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "my-fair-mahjong-the-park-series": {
+   "brand": "My Fair Mahjong",
+   "name": "The Park Series",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "my-fair-mahjong-the-hawaii-series": {
+   "brand": "My Fair Mahjong",
+   "name": "The Hawaii Series",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "my-fair-mahjong-the-california-series": {
+   "brand": "My Fair Mahjong",
+   "name": "The California Series",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "my-fair-mahjong-the-southwest-series": {
+   "brand": "My Fair Mahjong",
+   "name": "The Southwest Series",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "anders-ruff-mahj-in-bloom": {
+   "brand": "Anders Ruff",
+   "name": "Mahj in Bloom",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "anders-ruff-brownstone-bloom": {
+   "brand": "Anders Ruff",
+   "name": "Brownstone Bloom",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "anders-ruff-eau-de-mahj": {
+   "brand": "Anders Ruff",
+   "name": "Eau De Mahj",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "anders-ruff-house-of-hydrangea": {
+   "brand": "Anders Ruff",
+   "name": "House of Hydrangea",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "anders-ruff-bams-bubbly": {
+   "brand": "Anders Ruff",
+   "name": "Bams & Bubbly",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "sunday-mahjong-december-1994": {
+   "brand": "Sunday Mahjong",
+   "name": "December 1994",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "sunday-mahjong-plum-panda": {
+   "brand": "Sunday Mahjong",
+   "name": "Plum Panda",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "sunday-mahjong-hummingbird": {
+   "brand": "Sunday Mahjong",
+   "name": "Hummingbird",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "sunday-mahjong-sunday": {
+   "brand": "Sunday Mahjong",
+   "name": "Sunday",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "sunday-mahjong-nature-walk": {
+   "brand": "Sunday Mahjong",
+   "name": "Nature Walk",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "royal-mahjong-society-heirloom-collection-crown-jewels": {
+   "brand": "Royal Mahjong Society",
+   "name": "Heirloom Collection Crown Jewels",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "royal-mahjong-society-heirloom-collection-shore": {
+   "brand": "Royal Mahjong Society",
+   "name": "Heirloom Collection Shore",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "royal-mahjong-society-heirloom-collection-mahj-royale": {
+   "brand": "Royal Mahjong Society",
+   "name": "Heirloom Collection Mahj Royale",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "royal-mahjong-society-heirloom-collection-cottage": {
+   "brand": "Royal Mahjong Society",
+   "name": "Heirloom Collection Cottage",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "royal-mahjong-society-heirloom-collection-girly": {
+   "brand": "Royal Mahjong Society",
+   "name": "Heirloom Collection Girly",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "royal-mahjong-society-heirloom-collection-island": {
+   "brand": "Royal Mahjong Society",
+   "name": "Heirloom Collection Island",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "royal-mahjong-society-heirloom-collection-newport": {
+   "brand": "Royal Mahjong Society",
+   "name": "Heirloom Collection Newport",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "bam-bird-boutique-boots-bubbles": {
+   "brand": "Bam Bird Boutique",
+   "name": "Boots & Bubbles (Blue Swirl)",
+   "kind": "tiny 92x128",
+   "since": "2026-12-12"
+  },
+  "bam-let-s-mahjong-art-deco": {
+   "brand": "Bam! Let's Mahjong",
+   "name": "Art Deco",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "bam-let-s-mahjong-hocus-pocus-halloween": {
+   "brand": "Bam! Let's Mahjong",
+   "name": "Hocus Pocus Halloween",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "bam-let-s-mahjong-the-nantucket-coastal-blue": {
+   "brand": "Bam! Let's Mahjong",
+   "name": "The Nantucket Coastal Blue",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "bam-let-s-mahjong-the-nantucket-seaside-blue": {
+   "brand": "Bam! Let's Mahjong",
+   "name": "The Nantucket Seaside Blue",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "bam-let-s-mahjong-mint-and-roses": {
+   "brand": "Bam! Let's Mahjong",
+   "name": "Mint and Roses",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "bam-let-s-mahjong-the-palm-royale-lemon-drop": {
+   "brand": "Bam! Let's Mahjong",
+   "name": "The Palm Royale Lemon Drop",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "bam-let-s-mahjong-the-palm-royale-tangerine-twist": {
+   "brand": "Bam! Let's Mahjong",
+   "name": "The Palm Royale Tangerine Twist",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "bam-let-s-mahjong-the-palm-royale-strawberry-sangria": {
+   "brand": "Bam! Let's Mahjong",
+   "name": "The Palm Royale Strawberry Sangria",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "bam-let-s-mahjong-grandmillennial-pink": {
+   "brand": "Bam! Let's Mahjong",
+   "name": "Grandmillennial Pink",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "bam-let-s-mahjong-grandmillennial-green": {
+   "brand": "Bam! Let's Mahjong",
+   "name": "Grandmillennial Green",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "bam-let-s-mahjong-grandmillennial-blue": {
+   "brand": "Bam! Let's Mahjong",
+   "name": "Grandmillennial Blue",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "bam-let-s-mahjong-garden-party-sky-blue": {
+   "brand": "Bam! Let's Mahjong",
+   "name": "Garden Party Sky Blue",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "bam-let-s-mahjong-garden-party-petal-pink": {
+   "brand": "Bam! Let's Mahjong",
+   "name": "Garden Party Petal Pink",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "bam-let-s-mahjong-garden-party-sea-glass-green": {
+   "brand": "Bam! Let's Mahjong",
+   "name": "Garden Party Sea-Glass Green",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "bam-let-s-mahjong-garden-party-lavender-bloom": {
+   "brand": "Bam! Let's Mahjong",
+   "name": "Garden Party Lavender Bloom",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "bespoke-mahjong-bespoke-x-gray-malin-beach-club": {
+   "brand": "Bespoke Mahjong",
+   "name": "Gray Malin Beach Club (Cabana Blue)",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "hip-hip-mahjong-so-bam-grateful": {
+   "brand": "Hip Hip Mahjong",
+   "name": "So Bam Grateful",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "hip-hip-mahjong-hoppy-east-hare": {
+   "brand": "Hip Hip Mahjong",
+   "name": "Hoppy EAST-Hare",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "hip-hip-mahjong-mahj-o-ween": {
+   "brand": "Hip Hip Mahjong",
+   "name": "Mahj-O-Ween",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "hip-hip-mahjong-the-house": {
+   "brand": "Hip Hip Mahjong",
+   "name": "The House",
+   "kind": "tiny 62x56",
+   "since": "2026-12-12"
+  },
+  "hip-hip-mahjong-let-freedom-ring": {
+   "brand": "Hip Hip Mahjong",
+   "name": "Let Freedom Ring",
+   "kind": "tiny 75x74",
+   "since": "2026-12-12"
+  },
+  "hip-hip-mahjong-birthday": {
+   "brand": "Hip Hip Mahjong",
+   "name": "Birthday",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "hip-hip-mahjong-celebration": {
+   "brand": "Hip Hip Mahjong",
+   "name": "Celebration",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "let-s-mahj-on-let-s-wander": {
+   "brand": "Let's Mahj On",
+   "name": "Let's Wander!",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "let-s-mahj-on-let-s-be-iconic-jeweled-purple": {
+   "brand": "Let's Mahj On",
+   "name": "Let's Be Iconic! Jeweled Purple",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "let-s-mahj-on-let-s-garden-party": {
+   "brand": "Let's Mahj On",
+   "name": "Let's Garden Party!",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "let-s-mahj-on-let-s-game-set-mahj": {
+   "brand": "Let's Mahj On",
+   "name": "Let's Game. Set. Mahj!",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "let-s-mahj-on-let-s-be-iconic-brilliant-pink": {
+   "brand": "Let's Mahj On",
+   "name": "Let's Be Iconic! Brilliant Pink",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "let-s-mahj-on-let-s-get-tropical": {
+   "brand": "Let's Mahj On",
+   "name": "Let's Get Tropical!",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "let-s-mahj-on-let-s-be-iconic-jeweled-green": {
+   "brand": "Let's Mahj On",
+   "name": "Let's Be Iconic! Jeweled Green",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "let-s-mahj-on-let-s-get-nautical": {
+   "brand": "Let's Mahj On",
+   "name": "Let's Get Nautical!",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "let-s-mahj-on-let-s-cocktail-party": {
+   "brand": "Let's Mahj On",
+   "name": "Let's Cocktail Party!",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "mac-miller-mahjong-heirloom-collection-fire-fortune-ember-fire": {
+   "brand": "Mac + Miller Mahjong",
+   "name": "Fire + Fortune (Ember)",
+   "kind": "tiny 96x48",
+   "since": "2026-12-12"
+  },
+  "mac-miller-mahjong-heirloom-collection-fire-fortune-verdant-fortune": {
+   "brand": "Mac + Miller Mahjong",
+   "name": "Fire + Fortune (Verdant)",
+   "kind": "tiny 121x67",
+   "since": "2026-12-12"
+  },
+  "mac-miller-mahjong-sweet-dreams-collection": {
+   "brand": "Mac + Miller Mahjong",
+   "name": "Sweet Dreams Collection",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "middle-main-mahjong-peach-pine": {
+   "brand": "Middle & Main Mahjong",
+   "name": "Peach & Pine",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "middle-main-mahjong-barrier-island": {
+   "brand": "Middle & Main Mahjong",
+   "name": "Barrier Island",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "middle-main-mahjong-sunshine": {
+   "brand": "Middle & Main Mahjong",
+   "name": "Sunshine",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "middle-main-mahjong-palmetto": {
+   "brand": "Middle & Main Mahjong",
+   "name": "Palmetto",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "middle-main-mahjong-charleston": {
+   "brand": "Middle & Main Mahjong",
+   "name": "Charleston",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "virora-mahjong-christmas-collection-ii-nivalee-emerald-green": {
+   "brand": "Virora Mahjong",
+   "name": "Nivalee Emerald Green",
+   "kind": "tiny 95x160",
+   "since": "2026-12-12"
+  },
+  "virora-mahjong-sylvaria": {
+   "brand": "Virora Mahjong",
+   "name": "Sylvaria",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "virora-mahjong-aveline": {
+   "brand": "Virora Mahjong",
+   "name": "Aveline",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "virora-mahjong-lilac-e": {
+   "brand": "Virora Mahjong",
+   "name": "Lilacée",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "virora-mahjong-flor-a": {
+   "brand": "Virora Mahjong",
+   "name": "Floréa",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "virora-mahjong-viozelle": {
+   "brand": "Virora Mahjong",
+   "name": "Viozelle",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "virora-mahjong-lanisse": {
+   "brand": "Virora Mahjong",
+   "name": "Élanisse",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "virora-mahjong-rosanelle": {
+   "brand": "Virora Mahjong",
+   "name": "Rosanelle",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "virora-mahjong-marivelle": {
+   "brand": "Virora Mahjong",
+   "name": "Marivelle",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "virora-mahjong-florielle": {
+   "brand": "Virora Mahjong",
+   "name": "Florielle",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "virora-mahjong-am-thisse": {
+   "brand": "Virora Mahjong",
+   "name": "Améthisse",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "virora-mahjong-iriselle": {
+   "brand": "Virora Mahjong",
+   "name": "Iriselle",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "virora-mahjong-petal-e": {
+   "brand": "Virora Mahjong",
+   "name": "Petalée",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "yellow-mountain-imports-easy-reader": {
+   "brand": "Yellow Mountain Imports",
+   "name": "Easy Reader",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "yellow-mountain-imports-the-classic": {
+   "brand": "Yellow Mountain Imports",
+   "name": "The Classic",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "sunday-mahjong-sunday-blues": {
+   "brand": "Sunday Mahjong",
+   "name": "Sunday Blues",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "hip-hip-mahjong-i-mahj": {
+   "brand": "Hip Hip Mahjong",
+   "name": "I ❤️ Mahj",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "yellow-mountain-imports-celestial-harmony": {
+   "brand": "Yellow Mountain Imports",
+   "name": "Celestial Harmony",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "yellow-mountain-imports-classic-luxe": {
+   "brand": "Yellow Mountain Imports",
+   "name": "Classic Luxe",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "yellow-mountain-imports-classic-royale-ii": {
+   "brand": "Yellow Mountain Imports",
+   "name": "Classic Royale II",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "yellow-mountain-imports-harbor-snow": {
+   "brand": "Yellow Mountain Imports",
+   "name": "Harbor Snow",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "yellow-mountain-imports-heather": {
+   "brand": "Yellow Mountain Imports",
+   "name": "Heather",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "yellow-mountain-imports-indigo-tides": {
+   "brand": "Yellow Mountain Imports",
+   "name": "Indigo Tides",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "yellow-mountain-imports-ivory-stripes": {
+   "brand": "Yellow Mountain Imports",
+   "name": "Ivory Stripes",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "yellow-mountain-imports-jade-horizon": {
+   "brand": "Yellow Mountain Imports",
+   "name": "Jade Horizon",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "yellow-mountain-imports-mojave": {
+   "brand": "Yellow Mountain Imports",
+   "name": "Mojave",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "yellow-mountain-imports-peony-blush": {
+   "brand": "Yellow Mountain Imports",
+   "name": "Peony Blush",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "yellow-mountain-imports-sakura-pink": {
+   "brand": "Yellow Mountain Imports",
+   "name": "Sakura Pink",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "yellow-mountain-imports-seabreeze": {
+   "brand": "Yellow Mountain Imports",
+   "name": "Seabreeze",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "yellow-mountain-imports-verdant-spring": {
+   "brand": "Yellow Mountain Imports",
+   "name": "Verdant Spring",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "bam-bird-boutique-origami-timber": {
+   "brand": "Bam Bird Boutique",
+   "name": "Origami (Timber)",
+   "kind": "tiny 91x133",
+   "since": "2026-12-12"
+  },
+  "bam-bird-boutique-boots-and-bubbles-pink-swirl": {
+   "brand": "Bam Bird Boutique",
+   "name": "Boots & Bubbles (Pink Swirl)",
+   "kind": "tiny 94x128",
+   "since": "2026-12-12"
+  },
+  "bespoke-mahjong-lucky-charms-marshmallow-pink": {
+   "brand": "Bespoke Mahjong",
+   "name": "Lucky Charms (Marshmallow Pink)",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "bespoke-mahjong-pop-diva-cotton-candy-pearl": {
+   "brand": "Bespoke Mahjong",
+   "name": "Pop Diva (Cotton Candy Pearl)",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "bespoke-mahjong-pop-diva-bright-white": {
+   "brand": "Bespoke Mahjong",
+   "name": "Pop Diva (Bright White)",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "bespoke-mahjong-springtime-safari-petal-pink": {
+   "brand": "Bespoke Mahjong",
+   "name": "Springtime Safari (Petal Pink)",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "bespoke-mahjong-springtime-safari-sky-blue": {
+   "brand": "Bespoke Mahjong",
+   "name": "Springtime Safari (Sky Blue)",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "bespoke-mahjong-the-chalet-frosty-lilac": {
+   "brand": "Bespoke Mahjong",
+   "name": "The Chalet (Frosty Lilac)",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "bespoke-mahjong-the-chalet-frosty-pearl-white": {
+   "brand": "Bespoke Mahjong",
+   "name": "The Chalet (Frosty Pearl White)",
+   "kind": "tiny 45x23",
+   "since": "2026-12-12"
+  },
+  "bespoke-mahjong-year-of-the-horse-pearl-cream": {
+   "brand": "Bespoke Mahjong",
+   "name": "Year of the Horse (Pearl Cream)",
+   "kind": "tiny 96x36",
+   "since": "2026-12-12"
+  },
+  "bespoke-mahjong-year-of-the-horse-saddle-pink": {
+   "brand": "Bespoke Mahjong",
+   "name": "Year of the Horse (Saddle Pink)",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "bespoke-mahjong-garden-glow-matcha-pearl": {
+   "brand": "Bespoke Mahjong",
+   "name": "Garden Glow (Matcha Pearl)",
+   "kind": "tiny 100x42",
+   "since": "2026-12-12"
+  },
+  "bespoke-mahjong-gray-malin-getaway-dogs-beverly-hills-pink": {
+   "brand": "Bespoke Mahjong",
+   "name": "Gray Malin Getaway Dogs (Beverly Hills Pink)",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "bespoke-mahjong-gray-malin-getaway-dogs-icy-blue": {
+   "brand": "Bespoke Mahjong",
+   "name": "Gray Malin Getaway Dogs (Icy Blue)",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "bespoke-mahjong-gray-malin-getaway-dogs-bright-white": {
+   "brand": "Bespoke Mahjong",
+   "name": "Gray Malin Getaway Dogs (Bright White)",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "bespoke-mahjong-corey-paige-color-crush-pearl-crush": {
+   "brand": "Bespoke Mahjong",
+   "name": "Corey Paige Color Crush (Pearl Crush)",
+   "kind": "tiny 90x30",
+   "since": "2026-12-12"
+  },
+  "bespoke-mahjong-corey-paige-color-crush-bright-white": {
+   "brand": "Bespoke Mahjong",
+   "name": "Corey Paige Color Crush (Bright White)",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "bespoke-mahjong-grateful-dead-sunshine-daydream-tie-dye-pearl": {
+   "brand": "Bespoke Mahjong",
+   "name": "Grateful Dead (Sunshine Daydream Tie Dye Pearl)",
+   "kind": "tiny 93x36",
+   "since": "2026-12-12"
+  },
+  "bespoke-mahjong-grateful-dead-stealie-blue-tie-dye-pearl": {
+   "brand": "Bespoke Mahjong",
+   "name": "Grateful Dead (Stealie Blue Tie Dye Pearl)",
+   "kind": "tiny 96x47",
+   "since": "2026-12-12"
+  },
+  "tala-mahj-tradewind-sage-jade": {
+   "brand": "Tala Mahj",
+   "name": "Tradewind (Sage Jade)",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "tala-mahj-tradewind-emerald-jade": {
+   "brand": "Tala Mahj",
+   "name": "Tradewind (Emerald Jade)",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "tala-mahj-tradewind-tortoise": {
+   "brand": "Tala Mahj",
+   "name": "Tradewind (Tortoise)",
+   "kind": "tiny 23x22",
+   "since": "2026-12-12"
+  },
+  "tala-mahj-tradewind-aqua": {
+   "brand": "Tala Mahj",
+   "name": "Tradewind (Aqua)",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "tala-mahj-tradewind-petal": {
+   "brand": "Tala Mahj",
+   "name": "Tradewind (Petal)",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "my-fair-mahjong-legacy-wave-series-lavender-haze": {
+   "brand": "My Fair Mahjong",
+   "name": "Legacy Wave Series (Lavender Haze)",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "my-fair-mahjong-florida-series": {
+   "brand": "My Fair Mahjong",
+   "name": "Florida Series",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "my-fair-mahjong-motor-city-series": {
+   "brand": "My Fair Mahjong",
+   "name": "Motor City Series",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "my-fair-mahjong-southeast-series": {
+   "brand": "My Fair Mahjong",
+   "name": "Southeast Series",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "my-fair-mahjong-anywhere-series": {
+   "brand": "My Fair Mahjong",
+   "name": "Anywhere Series",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "my-fair-mahjong-nyc-series": {
+   "brand": "My Fair Mahjong",
+   "name": "NYC Series",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "peace-love-mahjong-merry-nutcracker": {
+   "brand": "Peace Love Mahjong",
+   "name": "Merry Nutcracker",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "peace-love-mahjong-og-desert-dreams": {
+   "brand": "Peace Love Mahjong",
+   "name": "OG Desert Dreams",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "peace-love-mahjong-mod-french-blue": {
+   "brand": "Peace Love Mahjong",
+   "name": "Mod French Blue",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "peace-love-mahjong-mod-chartreuse": {
+   "brand": "Peace Love Mahjong",
+   "name": "Mod Chartreuse",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "peace-love-mahjong-og-pretty-in-pink": {
+   "brand": "Peace Love Mahjong",
+   "name": "OG Pretty in Pink",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "peace-love-mahjong-og-vibrant-vibes": {
+   "brand": "Peace Love Mahjong",
+   "name": "OG Vibrant Vibes",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "peace-love-mahjong-taylor-s-tiles": {
+   "brand": "Peace Love Mahjong",
+   "name": "Taylor's Tiles",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "peace-love-mahjong-og-totally-teal": {
+   "brand": "Peace Love Mahjong",
+   "name": "OG Totally Teal",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "charleston-mahjong-club-cocktail-club-2-0-edition": {
+   "brand": "Charleston Mahjong Club",
+   "name": "Cocktail Club 2.0 Edition",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "charleston-mahjong-club-yacht-club-edition": {
+   "brand": "Charleston Mahjong Club",
+   "name": "Yacht Club Edition",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "royal-mahjong-society-studio-series-crown-jewels": {
+   "brand": "Royal Mahjong Society",
+   "name": "Studio Series Crown Jewels",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "royal-mahjong-society-studio-series-cottage": {
+   "brand": "Royal Mahjong Society",
+   "name": "Studio Series Cottage",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "royal-mahjong-society-studio-series-newport": {
+   "brand": "Royal Mahjong Society",
+   "name": "Studio Series Newport",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "royal-mahjong-society-studio-series-island": {
+   "brand": "Royal Mahjong Society",
+   "name": "Studio Series Island",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "royal-mahjong-society-studio-series-girly": {
+   "brand": "Royal Mahjong Society",
+   "name": "Studio Series Girly",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "mahj-mood-the-eloise-collection": {
+   "brand": "Mahj Mood",
+   "name": "The Eloise Collection",
+   "kind": "tiny 60x61",
+   "since": "2026-12-12"
+  },
+  "mahj-mood-the-bow-and-bloom-collection": {
+   "brand": "Mahj Mood",
+   "name": "The Bow and Bloom Collection",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "amahj-on-the-water-signature": {
+   "brand": "Amahj",
+   "name": "On the Water Signature",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "mahjong-co-kaleidoscope": {
+   "brand": "Mahjong Co.",
+   "name": "Kaleidoscope",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "yolo-journey-to-the-west": {
+   "brand": "YOLO Mahjong",
+   "name": "Journey to the West",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "bespoke-mahjong-garden-glow-sunshine-glow": {
+   "brand": "Bespoke Mahjong",
+   "name": "Garden Glow (Sunshine Glow)",
+   "kind": "tiny 96x42",
+   "since": "2026-12-12"
+  },
+  "bespoke-mahjong-its-a-vibe-glitter-glow-green": {
+   "brand": "Bespoke Mahjong",
+   "name": "It's a Vibe (Glitter Glow Green)",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "mahj-pit-martha": {
+   "brand": "Mahj Pit",
+   "name": "The Martha",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "mahj-pit-commuter-skinny-midnights": {
+   "brand": "Mahj Pit",
+   "name": "Commuter Skinny (Midnights)",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "miss-mahjong-miss-darling-lilac": {
+   "brand": "Miss Mahjong",
+   "name": "Miss Darling (Lilac)",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "noli-june-holiday-soiree": {
+   "brand": "Noli June",
+   "name": "Holiday Soirée",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "noli-june-best-in-show-pink": {
+   "brand": "Noli June",
+   "name": "Best In Show (Pink)",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "noli-june-chinoiserie-polished-pink": {
+   "brand": "Noli June",
+   "name": "Chinoiserie Polished Pink",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "noli-june-chinoiserie-breezy-blue": {
+   "brand": "Noli June",
+   "name": "Chinoiserie Breezy Blue",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "mahj-mood-lake-day": {
+   "brand": "Mahj Mood",
+   "name": "Lake Day",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "bespoke-mahjong-springtime-safari-wild-pink": {
+   "brand": "Bespoke Mahjong",
+   "name": "Springtime Safari (Wild Pink)",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "bespoke-mahjong-springtime-safari-wild-pink-pearl": {
+   "brand": "Bespoke Mahjong",
+   "name": "Springtime Safari (Wild Pink Pearl)",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "maison-mahj-house-line-no-1": {
+   "brand": "Maison Mahj",
+   "name": "House Line No. 1",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "maison-mahj-keep-calm-and-mahj-on": {
+   "brand": "Maison Mahj",
+   "name": "Keep Calm and Mahj On",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "maison-mahj-the-baja-mahj": {
+   "brand": "Maison Mahj",
+   "name": "The Baja Mahj",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "maison-mahj-apres-mahj": {
+   "brand": "Maison Mahj",
+   "name": "Après Mahj",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "maison-mahj-empire-state-of-mahj": {
+   "brand": "Maison Mahj",
+   "name": "Empire State of Mahj",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "maison-mahj-la-vie-en-mahj": {
+   "brand": "Maison Mahj",
+   "name": "La Vie en Mahj",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "sadie-jane": {
+   "brand": "Oh My Mahjong",
+   "name": "Sadie Jane",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "averill-charleston-garden-no-8-four-layer": {
+   "brand": "Averill Mahjong",
+   "name": "Charleston Garden No. 8 Four-Layer Edition",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "averill-christmas-gift-edition": {
+   "brand": "Averill Mahjong",
+   "name": "Christmas Gift Edition",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "averill-monets-garden-pearl": {
+   "brand": "Averill Mahjong",
+   "name": "Monet's Garden Pearl Edition",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "averill-charleston-garden-no-8": {
+   "brand": "Averill Mahjong",
+   "name": "Charleston Garden No. 8",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "averill-monets-garden": {
+   "brand": "Averill Mahjong",
+   "name": "Monet's Garden",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "bespoke-mahjong-xl-mega-pop-divas-hottie-pink": {
+   "brand": "Bespoke Mahjong",
+   "name": "XL Mega Pop Divas (Hottie Pink)",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "bespoke-mahjong-xl-mega-springtime-safari-petal-pink": {
+   "brand": "Bespoke Mahjong",
+   "name": "XL Mega Springtime Safari (Petal Pink)",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "bespoke-mahjong-gray-malin-beach-club-ocean-blue": {
+   "brand": "Bespoke Mahjong",
+   "name": "Gray Malin Beach Club (Ocean Blue)",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "bespoke-mahjong-gray-malin-beach-club-xl-mega-cabana-blue": {
+   "brand": "Bespoke Mahjong",
+   "name": "Gray Malin Beach Club XL Mega (Cabana Blue)",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "bespoke-mahjong-xl-mega-springtime-safari-bright-white": {
+   "brand": "Bespoke Mahjong",
+   "name": "XL Mega Springtime Safari (Bright White)",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "bespoke-mahjong-xl-mega-pop-divas-petal-pink": {
+   "brand": "Bespoke Mahjong",
+   "name": "XL Mega Pop Divas (Petal Pink)",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "bespoke-mahjong-xl-mega-pop-divas-baddie-black": {
+   "brand": "Bespoke Mahjong",
+   "name": "XL Mega Pop Divas (Baddie Black)",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "let-s-mahj-on-let-s-get-wild": {
+   "brand": "Let's Mahj On",
+   "name": "Let's Get Wild!",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "let-s-mahj-on-let-s-golf-in-celedon-mist": {
+   "brand": "Let's Mahj On",
+   "name": "Let's Golf! in Celedon Mist",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "let-s-mahj-on-let-s-golf-in-magnolia-blush": {
+   "brand": "Let's Mahj On",
+   "name": "Let's Golf! in Magnolia Blush",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "mahj-pit-the-raven-large": {
+   "brand": "Mahj Pit",
+   "name": "The Raven (Large)",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "middle-main-mahjong-summit-to-sea": {
+   "brand": "Middle & Main Mahjong",
+   "name": "Summit to Sea",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "middle-main-mahjong-clearwater-dockside": {
+   "brand": "Middle & Main Mahjong",
+   "name": "Clearwater Dockside",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "lets-mahj-on-lets-be-merry": {
+   "brand": "Let's Mahj On",
+   "name": "Let's Be Merry!",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "brewtifully-swirl-green-pink": {
+   "brand": "Brewtifully",
+   "name": "Swirl (Green and Pink)",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "ooh-la-la": {
+   "brand": "Lemondrop Mahjong Co.",
+   "name": "Ooh La La!",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "sweet-jojo-blue-tiger": {
+   "brand": "Sweet Jojo Mahjong",
+   "name": "Blue Tiger",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "sweet-jojo-pink-mask": {
+   "brand": "Sweet Jojo Mahjong",
+   "name": "Pink Mask",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "sweet-jojo-green-hat": {
+   "brand": "Sweet Jojo Mahjong",
+   "name": "Green Hat",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "sweet-jojo-blue-art-deco": {
+   "brand": "Sweet Jojo Mahjong",
+   "name": "Blue Art Deco",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "sweet-jojo-blue-coastal-paradise": {
+   "brand": "Sweet Jojo Mahjong",
+   "name": "Blue Coastal Paradise",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "sweet-jojo-mjti-community-blue": {
+   "brand": "Sweet Jojo Mahjong",
+   "name": "MJTI Community Blue",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "sweet-jojo-blue-monkey-melamine": {
+   "brand": "Sweet Jojo Mahjong",
+   "name": "Blue Monkey (Melamine)",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "sweet-jojo-green-classic": {
+   "brand": "Sweet Jojo Mahjong",
+   "name": "Green Classic",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "sweet-jojo-holiday-red-christmas": {
+   "brand": "Sweet Jojo Mahjong",
+   "name": "Holiday Red Christmas",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "sweet-jojo-blue-italian-summer": {
+   "brand": "Sweet Jojo Mahjong",
+   "name": "Blue Italian Summer",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "sweet-jojo-yellow-italian-summer": {
+   "brand": "Sweet Jojo Mahjong",
+   "name": "Yellow Italian Summer",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "sweet-jojo-blue-abstract-melamine": {
+   "brand": "Sweet Jojo Mahjong",
+   "name": "Blue Abstract (Melamine)",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "sweet-jojo-blue-seaside-melamine": {
+   "brand": "Sweet Jojo Mahjong",
+   "name": "Blue Seaside (Melamine)",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "sweet-jojo-mint-green-jester": {
+   "brand": "Sweet Jojo Mahjong",
+   "name": "Mint Green Jester",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "sweet-jojo-mint-green-royal-palm": {
+   "brand": "Sweet Jojo Mahjong",
+   "name": "Mint Green Royal Palm",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "sweet-jojo-navy-blue-folk": {
+   "brand": "Sweet Jojo Mahjong",
+   "name": "Navy Blue Folk",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "sweet-jojo-orange-folk": {
+   "brand": "Sweet Jojo Mahjong",
+   "name": "Orange Folk",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "sweet-jojo-mjti-community-pink": {
+   "brand": "Sweet Jojo Mahjong",
+   "name": "MJTI Community Pink",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "sweet-jojo-pink-pagoda": {
+   "brand": "Sweet Jojo Mahjong",
+   "name": "Pink Pagoda",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "sweet-jojo-pink-shabby-chic": {
+   "brand": "Sweet Jojo Mahjong",
+   "name": "Pink Shabby Chic",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "sweet-jojo-pink-western": {
+   "brand": "Sweet Jojo Mahjong",
+   "name": "Pink Western",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "sweet-jojo-purple-classic": {
+   "brand": "Sweet Jojo Mahjong",
+   "name": "Purple Classic",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "sweet-jojo-purple-secret-garden": {
+   "brand": "Sweet Jojo Mahjong",
+   "name": "Purple Secret Garden",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "sweet-jojo-red-vintage-antique": {
+   "brand": "Sweet Jojo Mahjong",
+   "name": "Red Vintage Antique",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "sweet-jojo-sage-green-vintage-paradise": {
+   "brand": "Sweet Jojo Mahjong",
+   "name": "Sage Green Vintage Paradise",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "sweet-jojo-sage-green-woodland": {
+   "brand": "Sweet Jojo Mahjong",
+   "name": "Sage Green Woodland",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "sweet-jojo-sky-blue-coastal-paradise": {
+   "brand": "Sweet Jojo Mahjong",
+   "name": "Sky Blue Coastal Paradise",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "too-savvy-for-school": {
+   "brand": "Hip Hip Mahjong",
+   "name": "Too Savvy for School",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "pomelia": {
+   "brand": "Virora Mahjong",
+   "name": "Pomélia",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "golden-heirloom": {
+   "brand": "Mac + Miller Mahjong",
+   "name": "Golden Heirloom",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "bespoke-brooks-brothers-oxford-white": {
+   "brand": "Bespoke Mahjong",
+   "name": "Brooks Brothers Oxford White",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "year-of-the-goat": {
+   "brand": "Oh My Mahjong",
+   "name": "Year of the Goat",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "maven-teal-blue": {
+   "brand": "Mah Jongg Maven",
+   "name": "Teal Blue",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "maven-turquoise": {
+   "brand": "Mah Jongg Maven",
+   "name": "Turquoise",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "maven-black": {
+   "brand": "Mah Jongg Maven",
+   "name": "Black",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "maven-lavender": {
+   "brand": "Mah Jongg Maven",
+   "name": "Lavender",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "maven-light-pink": {
+   "brand": "Mah Jongg Maven",
+   "name": "Light Pink",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "maven-mauve": {
+   "brand": "Mah Jongg Maven",
+   "name": "Mauve",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "maven-dark-pink": {
+   "brand": "Mah Jongg Maven",
+   "name": "Dark Pink",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "maven-butterscotch-yellow": {
+   "brand": "Mah Jongg Maven",
+   "name": "Butterscotch Yellow",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "maven-green": {
+   "brand": "Mah Jongg Maven",
+   "name": "Green",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "maven-light-blue": {
+   "brand": "Mah Jongg Maven",
+   "name": "Light Blue",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "maven-dark-pink-magenta-sparkle": {
+   "brand": "Mah Jongg Maven",
+   "name": "Dark Pink Magenta Sparkle",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "maven-burgundy-classic": {
+   "brand": "Mah Jongg Maven",
+   "name": "Burgundy Classic",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "maven-green-classic": {
+   "brand": "Mah Jongg Maven",
+   "name": "Green Classic",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "maven-butter-yellow": {
+   "brand": "Mah Jongg Maven",
+   "name": "Butter Yellow",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "maven-deep-sky-blue": {
+   "brand": "Mah Jongg Maven",
+   "name": "Deep Sky Blue",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "maven-mint-green-sparkle": {
+   "brand": "Mah Jongg Maven",
+   "name": "Mint Green Sparkle",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "maven-light-blue-sparkle": {
+   "brand": "Mah Jongg Maven",
+   "name": "Light Blue Sparkle",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "maven-mediterranean-blue-sparkle": {
+   "brand": "Mah Jongg Maven",
+   "name": "Mediterranean Blue Sparkle",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "maven-black-with-pink-ink": {
+   "brand": "Mah Jongg Maven",
+   "name": "Black with Pink Ink",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "maven-blue-gray": {
+   "brand": "Mah Jongg Maven",
+   "name": "Blue Gray",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "maven-emerald-jade-green": {
+   "brand": "Mah Jongg Maven",
+   "name": "Emerald Jade Green",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "maven-bubble-gum-pink": {
+   "brand": "Mah Jongg Maven",
+   "name": "Bubble Gum Pink",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "maven-tangerine-orange": {
+   "brand": "Mah Jongg Maven",
+   "name": "Tangerine Orange",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "maven-royal-blue": {
+   "brand": "Mah Jongg Maven",
+   "name": "Royal Blue",
+   "kind": "flat",
+   "since": "2026-12-12"
+  },
+  "maven-red": {
+   "brand": "Mah Jongg Maven",
+   "name": "Red",
+   "kind": "flat",
+   "since": "2026-12-12"
+  }
+ }
+}
