@@ -10,7 +10,11 @@ Encoded ONCE with scripts/social/reels/encode_hq.py (the body is decoded and pas
 --cta WORD  swaps the 5-letter keyword on the template end card pill ("COMMENT MATCH FOR THE LINK") for WORD (e.g. ALBUM for the
 12 Days series, whose caption and stories say Comment / Reply ALBUM). Same Bitter 600, same box (x 428-571, y 1012-1037); the pill's
 fade-in is followed frame by frame (opacity measured against the finished card).
-Usage: album_template_reel.py <tall_cover.jpg> <body.mp4> <out.mp4> [--cover-s 1.4] [--fade-s 0.35] [--cta ALBUM]"""
+--endcard MP4  (Dec 12, FYM-REEL-RULES "END CARD, set in stone"): REPLACES the body's old holiday end card (slow rows that don't fill the
+frame) with MP4 (scripts/social/reels/holiday_endcard.py). The cut is found, not guessed: the near-empty moment between the stats and the
+old end card, in the last 5 to 3 s of the body. The new card is scaled to 0.876 and lifted so its content runs y 170-1610: the link bar
+(x 240-840, y 1620-1740) stays clear in every frame (ONE reel file that also works as a story).
+Usage: album_template_reel.py <tall_cover.jpg> <body.mp4> <out.mp4> [--cover-s 1.4] [--fade-s 0.35] [--cta ALBUM | --endcard end.mp4]"""
 import os, subprocess, sys
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
@@ -40,7 +44,6 @@ def push(im, t):  # slow push-in, 1.00 -> 1.04 over the cover hold, centred
 
 
 CTA = a[a.index('--cta') + 1] if '--cta' in a else None
-BOX = (420, 1006, 580, 1044)          # region rewritten (white pill interior around the word)
 FD = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'tileprofile/fonts/')
 
 
@@ -84,6 +87,33 @@ def frames_tail(mp4, secs):
         yield Image.frombytes('RGB', (W, H), b)
 
 
+ENDCARD = a[a.index('--endcard') + 1] if '--endcard' in a else None
+
+
+def find_cut(mp4):
+    """first frame where the OLD end card's logo (top centre, y 180-340) starts to appear, in the last 7 s; the body is cut there so
+    nothing of the old card shows (it fades in over the stats)"""
+    dur = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', mp4], capture_output=True, text=True).stdout)
+    raw = subprocess.run(['ffmpeg', '-v', 'error', '-ss', str(dur - 7), '-i', mp4, '-vf', f'scale=540:960,fps={FPS}',
+                          '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], capture_output=True).stdout
+    fr = np.frombuffer(raw, np.uint8).reshape(-1, 960, 540, 3).astype(int)
+    last = fr[-1]; band = (slice(90, 170), slice(220, 320))
+    ref = np.abs(last[band] - fr[-1][5:15, 5:15].reshape(-1, 3).mean(0)).sum(2) > 60   # logo pixels on the finished card
+    assert ref.sum() > 300, 'old end card logo not found'
+    bgc = np.median(fr[:, 5:15, 5:15].reshape(len(fr), -1, 3), axis=1)
+    on = np.array([(np.abs(f[band] - bgc[i]).sum(2) > 18)[ref].mean() for i, f in enumerate(fr)])   # logo pixels that differ from the background at all
+    j = len(on) - 1
+    while j > 0 and on[j - 1] > 0.10: j -= 1
+    return int(round((dur - 7) * FPS)) + j
+
+
+def fit_end(im):
+    A = np.asarray(im).astype(float); bgrow = np.median(A[:, 5:40], axis=1)
+    k = 0.876; w, h = round(W * k), round(H * k); x0, y0 = (W - w) // 2, round(170 - 254 * k)
+    can = np.empty((H, W, 3)); src_rows = np.clip(((np.arange(H) - y0) / k).astype(int), 0, H - 1); can[:] = bgrow[src_rows][:, None, :]
+    c = Image.fromarray(can.round().astype('uint8')); c.paste(im.resize((w, h), Image.LANCZOS), (x0, y0)); return c
+
+
 fix = cta_fixer(body, CTA) if CTA else None
 cv = Image.open(cover).convert('RGB')
 assert cv.size == (W, H), f'cover must be 1080x1920 (tall reel cover), got {cv.size}'
@@ -91,12 +121,19 @@ enc = Encoder(out)
 nc, nf = int(COVER_S * FPS), int(FADE_S * FPS)
 for i in range(nc): enc.add_image(push(cv, i / (nc + nf)))
 last = push(cv, 1.0)
-bg = bg0 = None
 NB = int(round(float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', body], capture_output=True, text=True).stdout) * FPS))
 END0 = NB - int(5.0 * FPS)            # the end card lives in the last ~4 s of the template; never touch earlier scenes
+CUT = find_cut(body) if ENDCARD else NB
+prev = None
 for i, fr in enumerate(frames(body)):
+    if i >= CUT: break
     if fix and i >= END0:
         fr = fix(fr)
-    enc.add_image(Image.blend(last, fr, (i + 1) / (nf + 1)) if i < nf else fr)
+    enc.add_image(Image.blend(last, fr, (i + 1) / (nf + 1)) if i < nf else fr); prev = fr
+if ENDCARD:
+    for j, fr in enumerate(frames(ENDCARD)):
+        fr = fit_end(fr)
+        enc.add_image(Image.blend(prev, fr, (j + 1) / (nf + 1)) if j < nf else fr)
+    print('old end card cut at', f'{CUT / FPS:.2f}s of the body')
 enc.close()
 print(out, f'{enc.n / FPS:.1f}s')
