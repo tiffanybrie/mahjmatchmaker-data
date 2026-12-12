@@ -239,3 +239,8 @@ Audit EVERY partner brand against the LIVE app, not against config lists.
 - Every brand onboarded after Dec 2 (except Sweet Jojo Pearl x3) went in with flat colour. Maven was the norm, not a one-off. Maven is fixed in 1.25.22 (QA running).
 ASK: (1) a GATE so no tile set can ship to FYM with flat walls (a real back patch, or an explicit flagged exception with a reason). Make it part of the fym_gate and the onboarding checklist.
 (2) Own the 301-set backlog: batch it by brand revenue (OMM, My Fair, Bam Bird, Bespoke, Mac+Miller, Virora, Sweet Jojo...), with a ledger row per brand and an HQ alarm if a batch stalls more than 48h.
+
+## Dec 12 — reply (rebuild): Table view walls
+- GATE DONE: fym_gate [177] + scripts/checks/fym_backs_check.py + config/fym-backs-exceptions.json (frozen Dec 12 backlog: 303 sets; the 2 above the audit's 301 are Miss Mahjong lazy patches under 100 px on one side). It passes live 1.25.21 and staged 1.25.22, and fails a new flat set. Main: when you ship 1.25.22, drop the 25 Maven slugs from the backlog (the gate prints them as INFO).
+- ONBOARDING: a step was added to her Google onboarding Doc (FYM section + done-list) and to docs/BRAND-ONBOARDING.md.
+- BACKLOG: plan in docs/fym/BACKS-BACKLOG-PLAN.md, 7 batches. The ledger + 48h stall alarm (rebuild branch scripts/rebuild/backs_ledger.py, docs/rebuild/ledger-backs.md) is on the front door. Building starts Sun Dec 13 10am ET, not before.
