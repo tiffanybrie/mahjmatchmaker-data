@@ -477,20 +477,26 @@
   {
    "partner": true,
    "urgency": "LATER",
-   "found": "2026-12-07T12:52",
+   "found": "2026-12-12T12:55",
    "date": "",
    "day": "",
-   "time": "No date yet",
+   "time": "Next week, no exact date",
    "brand": "Mahj Mood",
    "new": true,
    "tag": "tiles",
-   "what": "Valentine's tiles are being engraved. No name or date yet.",
+   "what": "Valentine's tiles are due to arrive at Mahj Mood next week (week of 12/14), with only a small handful available. No name or exact date yet.",
    "buy": "https://mahjmood.com",
    "url": "https://mahjmood.com",
    "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/mahj-mood-valentines-tiles-dec7/mahj-mood-valentines-tiles-engraving-ig-story-dec7.jpg",
-   "source": "IG story Mon 12/7",
+   "source": "IG story Fri 12/11 - Sat 12/12",
    "source_kind": "social",
-   "source_link": "https://www.instagram.com/stories/mahj_mood/"
+   "source_link": "https://www.instagram.com/stories/mahj_mood/",
+   "history": [
+    {
+     "found": "2026-12-07T12:52",
+     "what": "Valentine's tiles are being engraved. No name or date yet."
+    }
+   ]
   },
   {
    "partner": true,
@@ -798,17 +804,24 @@
    "date": "",
    "brand": "Mahj Mood",
    "partner": true,
-   "what": "Highly requested restocks are coming: Palm Beach Green and Chocolate Brown wooden racks in 2 to 4 weeks, and Amethyst Luxe racks plus the Spring Fling and Mahj in Bloom mats in 3 to 4 weeks. No exact dates yet.",
+   "what": "Rack restocks are coming: Amethyst Luxe racks should arrive this week or next (shoppers on the notify-me list get first access; no date announced), Chocolate Brown wooden racks are on the way along with new Cardinal Red wooden racks, and Jade racks are being made. Palm Beach Green racks and the Spring Fling and Mahj in Bloom mats are also still coming. No exact dates yet.",
    "tag": "racks + mats",
    "restock": true,
    "urgency": "LATER",
    "url": "https://mahjmood.com",
    "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/mahj-mood-upcoming-restocks-nov24/mahj-mood-upcoming-restocks-ig-story-nov24.jpg",
-   "found": "2026-11-24T20:45",
-   "source": "IG story",
+   "found": "2026-12-12T12:55",
+   "source": "IG story Sat 12/12",
    "source_kind": "social",
    "source_link": "https://www.instagram.com/stories/mahj_mood/",
-   "action": "IG story Tue 11/24 ~4:40pm ET 'Upcoming highly requested restocks' frame (a ton of you have been asking). Watch store for each drop."
+   "action": "IG story Tue 11/24 ~4:40pm ET 'Upcoming highly requested restocks' frame (a ton of you have been asking). Watch store for each drop.",
+   "history": [
+    {
+     "found": "2026-11-24T20:45",
+     "what": "Highly requested restocks are coming: Palm Beach Green and Chocolate Brown wooden racks in 2 to 4 weeks, and Amethyst Luxe racks plus the Spring Fling and Mahj in Bloom mats in 3 to 4 weeks. No exact dates yet."
+    }
+   ],
+   "time": "This week or next, no exact dates"
   },
   {
    "partner": true,
@@ -931,6 +944,24 @@
    "found": "2026-12-08T08:55",
    "source": "IG story",
    "source_kind": "social"
+  },
+  {
+   "partner": true,
+   "urgency": "LATER",
+   "found": "2026-12-12T12:55",
+   "date": "",
+   "day": "",
+   "time": "No date yet",
+   "brand": "Mahj Mood",
+   "new": true,
+   "tag": "tiles",
+   "what": "Mahj Manor tiles and a book-lovers set called Plot Twist were previewed in Mahj Mood's Stories. No dates yet.",
+   "buy": "https://mahjmood.com",
+   "url": "https://mahjmood.com",
+   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/mahj-mood-mahj-manor/story-teaser-2026-12-12.png",
+   "source": "IG story Fri 12/11",
+   "source_kind": "social",
+   "source_link": "https://www.instagram.com/stories/mahj_mood/"
   }
  ],
  "just_dropped": [
@@ -6973,6 +7004,35 @@
    "tag": "sale",
    "brand": "Charleston Mahjong Club",
    "what": "Day 7 of 12 Days of Mahj-mas: 25% off tote bags."
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-12T12:55",
+   "date": "2026-12-12",
+   "day": "Sat 12/12",
+   "brand": "Peace Love Mahjong",
+   "what": "Day 10 of 12 Days of Merry Mahj: 40% off with code HANUKKAH40.",
+   "source": "IG story Sat 12/12",
+   "source_kind": "social",
+   "hidden": true,
+   "approved": null,
+   "tag": "sale",
+   "source_link": "https://www.instagram.com/stories/peacelovemahjong/"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-12T12:55",
+   "date": "2026-12-11",
+   "day": "Fri 12/11",
+   "brand": "Charleston Mahjong Club",
+   "what": "Day 8 of 12 Days of Mahj-mas: 15% off mats (comment-for-link).",
+   "source": "IG story Fri 12/11",
+   "source_kind": "social",
+   "hidden": true,
+   "approved": null,
+   "tag": "sale"
   }
  ],
  "nonpartners": [
@@ -7085,7 +7145,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-12T09:50",
+ "updated": "2026-12-12T12:55",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
