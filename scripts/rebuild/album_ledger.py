@@ -85,7 +85,9 @@ for s in order:
             # docs/rebuild/ALBUM-STEPS.md (Tiffany Dec 9): social is part of album creation; Pinterest paused.
             'match_cards_final': 'unknown', 'profile_cards_final': 'unknown', 'ordered_by_her': 'unknown',
             'social_drafts_on_review_card': 'unknown', 'social_approved_by_her': 'unknown', 'launch_date_set_by_her': 'unknown',
-            'carousel_on_album_page': 'unknown', 'carousel_posted_planoly': 'unknown', 'carousel_story_posted_planoly': 'unknown',
+            # read from the live page (Tiffany Dec 12: Goat launched without it and she had to ask): the carousel block's images carry
+            # alt "<Set> dating profile, slide N" (site/livepatch/*/build_block.py CAROUSEL)
+            'carousel_on_album_page': (len(re.findall(r'dating profile, slide \d', html)) >= 3) if st == 200 else 'unknown', 'carousel_posted_planoly': 'unknown', 'carousel_story_posted_planoly': 'unknown',
             'middle_card_posted_planoly': 'unknown', 'reel_in_hq_social': 'unknown', 'fb_group_public_post': 'unknown', 'email_sent': 'unknown',
         },
     }

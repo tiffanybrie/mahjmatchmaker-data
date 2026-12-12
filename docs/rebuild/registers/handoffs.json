@@ -129,5 +129,13 @@
    "branch": "origin/live"
   },
   "due": "2026-12-13T23:00:00Z"
+ },
+ {
+  "id": "h-carousel-album-pages",
+  "from": "rebuild",
+  "to": "Main",
+  "task": "Paste the 4 album code blocks with the dating-profile carousel in Squarespace (Goat first, then Beaumont, Sadie Jane, Juniper); done = each live page has \"dating profile, slide\" (album_ledger carousel_on_album_page = yes)",
+  "artifact": "partner-catalogs-sqsp@9bbd6dcc5 site/livepatch/*/\u2026-codeblock.html; HQ handoffs/h-carousel-album-pages",
+  "due": "2026-12-12T17:00:00Z"
  }
 ]
