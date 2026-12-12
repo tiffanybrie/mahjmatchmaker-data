@@ -16,6 +16,14 @@ def load(n):
 def t(s): return dt.datetime.fromisoformat(s.replace("Z","+00:00"))
 def alarms(blocked, handoffs, questions, now=now, gates=None):
     A = []
+    # Dec 12 (a sweep wrote string 'artifact' rows and nothing noticed until they fell due): check every row's shape first.
+    for b in blocked:
+        miss = [k for k in ("id","what","since","unblock","owner_type") if not b.get(k)]
+        if miss or b.get("owner_type") not in ("tiffany","claude"): A.append(f"SCHEMA blocked {b.get('id')}: missing/bad {miss or ['owner_type']}")
+    for h in handoffs:
+        a_ = h.get("artifact")
+        if not isinstance(a_, dict) or not a_.get("kind") or not a_.get("ref"): A.append(f"SCHEMA handoff {h.get('id')}: artifact must be {{kind, ref, branch}}, got {type(a_).__name__}")
+    if any(x.startswith("SCHEMA") for x in A): return A
     for b in blocked:
         if b.get("cleared"): continue
         age = (now - t(b["since"])).total_seconds()/3600
