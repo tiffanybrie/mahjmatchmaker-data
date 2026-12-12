@@ -270,3 +270,6 @@ She wants a library of APPROVED components for the graphics we show again and ag
 1. Build a visual arsenal page (artifact) with a short clip or still for each component, sourced from the files listed, including her Canva templates.
 2. Make every reel builder log which components it used.
 3. Add a variety check only: refuse a reel whose main showcase repeats the previous reel's (or a run of the same treatment). No component is banned; A5/A6 are fine sometimes (her 8:23pm: "they're not rules").
+
+### Dec 11 8:24pm · arsenal = TEMPLATE LIBRARIES too (her words)
+Every finished album launch kit (Papaya Spritz, Juniper, Sadie Jane, the 3 Decos, Beaumont, Year of the Goat, the Nov 19 holiday batch) is a full template that went through 10-11 rounds with her. A full template can repeat once it's several albums back, and its components mix and match. The arsenal page must show each template's reel, carousel and middle post side by side, so none gets buried or forgotten again. NEVER archive or remove an approved piece without saving its file in the repo first: HQ db blobs are not storage (the album flip was nearly lost that way).

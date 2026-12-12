@@ -3,6 +3,18 @@
 These are NOT rules and there is no single right way to make an album reel (Tiffany 8:23pm). They are approved building blocks to mix and match. The one thing that's wrong is the same treatment across consecutive reels (12 days of the same mat grid). Vary it. Before building: pick components, check the last 3 reels used different ones, and log the picks in the reel's README.
 Only add a component after she approves it. Mark weak or rejected ones instead of deleting them.
 
+## 0. FULL TEMPLATES: every album launch kit we finished through her rounds (Tiffany 8:24pm)
+Each is a full template library: reel, carousel, stories and middle post. A full template CAN be repeated once it's several albums back; its COMPONENTS can be mixed and matched any time. The VIBE of the approved ones carries across the rest of the albums. Never bury these: they stay in the repo and on this page even after HQ cards are archived.
+| Template | Where it lives | Notes |
+|---|---|---|
+| Papaya Spritz | Oct 21 "hotline" reel (her own style; "in its own league") | Album reels followed HER hotline style (ANSWERS Nov 10) |
+| Juniper | assets/social/juniper-reel/, Canva "Copy of Lagoon Reel" (Juniper pages), launch Nov 11 | Dating profile reel; OMM collab |
+| Sadie Jane | assets/social/sadie-jane-launch/ (profile carousel, Table view carousel, reel v7) | Nov 24-25 |
+| Deco Lagoon / Mulberry / Indigo | assets/social/deco-*-launch/ (profile carousels, middle posts each a different format, reels v2) | Nov 26 triple date |
+| Beaumont | assets/social/beaumont-launch/ (profile carousel, 24 OMM matches middle post, FYM reel) | Dec 5-9 |
+| Year of the Goat | assets/social/year-of-the-goat-launch/ (rounds 1-11) | Dec 10-11; carousel end card = E1 |
+| 12 Days holiday batch | Nov 19 HQ posts (album flip, swipe deck, FYM-first formats) | album flip = A1 |
+
 ## A. Album match cards (tiles + mat + racks on the card)
 | # | Component | Source (look at it first) | Status |
 |---|---|---|---|
