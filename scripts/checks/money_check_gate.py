@@ -11,6 +11,11 @@ import json, sys, datetime as dt
 a = sys.argv; d = json.load(open(a[1])); d = d.get('data', d)
 now = dt.datetime.fromisoformat(a[a.index('--now') + 1].replace('Z', '+00:00')) if '--now' in a else dt.datetime.now(dt.timezone.utc)
 fails = []
+RAW = json.loads(json.dumps(d))  # the render check uses the doc exactly as written
+# Dec 12 (Main's root cause: missing[] written as a string + commission 0): missing[] entries must be {brand, count} objects.
+for m in list(d.get('missing') or []):
+    if not isinstance(m, dict): fails.append(f"missing[] has a string entry {m!r}: write {{'brand': ..., 'count': N}}")
+d['missing'] = [m if isinstance(m, dict) else {'brand': str(m), 'count': 1} for m in (d.get('missing') or [])]
 log = d.get('checkLog') or []
 if not log: fails.append('no checkLog entry at all')
 else:
@@ -27,7 +32,7 @@ rows = {(b.get('brand') or ''): b for b in (d.get('brands') or [])}
 for m in d.get('missing') or []:
     r = rows.get(m.get('brand'))
     if r is None: fails.append(f"{m.get('brand')}: in missing[] but has no brands row")
-    elif r.get('commission') is not None and r.get('commission') != '' and not r.get('unknown'): fails.append(f"{m.get('brand')}: row shows a commission total for {r.get('orders')} orders but unknown is not set (HQ would show a false per-order); set unknown={m.get('orders')}")
+    elif r.get('commission') is not None and r.get('commission') != '' and not r.get('unknown'): fails.append(f"{m.get('brand')}: row shows a commission total for {r.get('orders')} orders but unknown is not set (HQ would show a false per-order); set unknown={m.get('count')} (or unknownOrders, with commission = the known part only)")
 # Dec 7 2026 (Tiffany 1:34am: "I shouldn't have to pull in Mini Mahjer, it is readable thru my ShopMy but this request never seems to take"):
 # brands whose amounts are on shopmy.us/payouts are NEVER left as '?' and never asked of her. Read ShopMy payouts instead.
 SHOPMY_READABLE = ('mini mahjer',)
@@ -38,7 +43,7 @@ for m in d.get('missing') or []:
 # Dec 12 (Tiffany: Mahj Squad showed $0.00 COMMISSION and $0.00 PER ORDER with 1 order amount unknown):
 # an unknown amount is written as unknownOrders=N with commission null (or the known part), NEVER 0.
 def _unk(b):
-    return max(int(b.get('unknownOrders') or 0), int(b.get('unknown') or 0), sum(int(m.get('count') or 1) for m in (d.get('missing') or []) if (m.get('brand') or '') == b.get('brand')))
+    return max(int(b.get('unknownOrders') or 0), int(b.get('unknown') or 0), sum((int(m.get('count') or 1) if isinstance(m, dict) else 1) for m in (d.get('missing') or []) if ((m.get('brand') if isinstance(m, dict) else m) or '') == b.get('brand')))
 for b in d.get('brands') or []:
     u = _unk(b); c = b.get('commission')
     if u and c is not None and c != '' and float(c) == 0: fails.append(f"{b.get('brand')}: {u} order(s) amount unknown but commission is 0. Write commission null (unknownOrders={u}); never 0 for an unknown")
@@ -61,7 +66,7 @@ def render_check():
         kn = c is not None and c != '' and not (float(c) == 0 and u)
         if not kn: u = max(u, int(b.get('orders') or 0) or 1)
         if u: unk[b.get('brand')] = u
-    html = hq.read_text().replace('<head>', '<head><script>window.__MOCK=' + json.dumps({'money/' + d.get('date', 'x'): d}) + ';</script><script>' + MOCK_JS + '</script>', 1)
+    html = hq.read_text().replace('<head>', '<head><script>window.__MOCK=' + json.dumps({'money/' + d.get('date', 'x'): RAW}) + ';</script><script>' + MOCK_JS + '</script>', 1)
     tmp = tempfile.NamedTemporaryFile('w', suffix='.html', delete=False); tmp.write(html); tmp.close()
     from playwright.sync_api import sync_playwright
     out = []
@@ -97,6 +102,6 @@ if '--no-render' not in a:
     except ImportError: fails.append('render check needs playwright (pip install playwright); pass --no-render only for a data-only check')
 if '--closeout' in a:
     if d.get('partial'): fails.append('day still marked partial')
-    if d.get('missing'): fails.append('orders with no amount: ' + ', '.join(f"{m.get('brand')} x{m.get('orders')}" for m in d['missing']))
+    if d.get('missing'): fails.append('orders with no amount: ' + ', '.join(f"{m.get('brand')} x{m.get('count')}" for m in d['missing']))
 print('MONEY CHECK GATE ' + d.get('date', '?') + ': ' + ('PASS' if not fails else 'FAIL\n  ' + '\n  '.join(fails)))
 sys.exit(1 if fails else 0)
