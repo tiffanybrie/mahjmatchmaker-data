@@ -20,6 +20,7 @@ Run this list top to bottom the day an album goes live. Every item is Claude's j
 
 ## 2. Go live (same hour)
 - [ ] Album page published on Squarespace; curl 200; title/SEO set.
+- [ ] **Dating-profile carousel ON the album page (Tiffany Dec 11 10:14pm, Goat launched without it).** When the carousel is approved, the SAME turn runs `python3 scripts/albums/add_carousel.py <codeblock.html> <launch-key> "<Set>" <sha>` and the block is re-pasted. The album ledger reads it from the live page (alt "<Set> dating profile, slide N"); the rebuild front door shows `ALBUM ALARM: <album>: CAROUSEL MISSING` on every message until it is there. A block staged before the carousel was approved is not finished.
 - [ ] /mahjong-tile-matches: album tile added at the top (newest first).
 - [ ] Its color pages (e.g. /brown-mahjong-tile-matches) list it.
 - [ ] **/links "latest album" card:** scripts/covers/holiday/links_build.py → `NEWSET=(slug, name, brand, 'Our latest album, now available · code MAHJMATCH')`, add `assets/links/v2/feature-<slug>.jpg` (896x492) + `album-<slug>.jpg`, put the album first in links_pop.json, rebuild, pin + warm jsDelivr, paste the /links code block (Squarespace page "Mahj Squad Discount Code (Copy)", url /links). Find Your Mat-ch stays FIRST, the album card second. (Tiffany Nov 23 7:45pm: on every album launch day also re-check the IG bio, the homepage FYM showcase and the /links order: FYM > Holiday/seasonal > discount code > partner brands > tile albums > ShopMy last.)
