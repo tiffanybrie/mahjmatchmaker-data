@@ -72,3 +72,5 @@ RULE for every reel/story video:
 ## ONE reel file that also works as a story (Tiffany Dec 11 12:39am; replaces the two-file rule)
 She edits the reel once in Instagram (music etc.) and shares THAT same reel to stories with a link sticker. Never make a separate story version.
 RULE (refined Dec 11 12:49am): every reel keeps ONE thin LINK BAR free of text and key imagery in EVERY frame, just above where the player's play/time bar sits: centered x 240-840, about y 1620-1740 (one sticker high, no more). Everything else may come down to it and be bigger; no extra empty space (the area the reel caption covers in the feed anyway, so nothing is lost in the reel). Background/scene may continue through it (no bands, no boxes, no cue text). Deliver a preview PNG of one frame with a mock link sticker in the zone. layout_lint checks the zone on sampled frames.
+
+- **Match card grids fill the frame (Tiffany Dec 11 7:25pm).** Match card grids fill the frame: 2x2 (4 per frame) as the default; never odd 2+1 arrangements. Counts go in 4s (4, 8, 12).
