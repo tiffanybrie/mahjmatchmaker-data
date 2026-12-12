@@ -327,3 +327,6 @@ Source of truth: Brand Guidelines doc https://claude.ai/artifact/SfdndVhodi7urKf
 5. Dec 11 site fixes still open: latest-album pill thumbnail >=96px, "Mat-ch" never splits (U+2011 + text-wrap: balance), brand colours not all-navy, approved wordmark with no pink banner on every cover/social card.
 6. Gate: scripts/checks/ rainbow_order_check.py (album order matches colour value), album_cover_ratio check (4:5), mat_ch_wrap check at 390px. Failing gate blocks publish.
 Needs from you: nothing.
+
+## CORRECTION (Tiffany Dec 12 12:37am) to "HQ MONEY TAB: unknown amount shows '?'": SUPERSEDES the earlier text. Do NOT push anything to hq/now or ask her for screenshots; the "?" is visible on the Money tab only.
+Still broken as of 12:37am: Mahj Squad row (1 order, amount unknown) renders "$0.00" in COMMISSION and PER ORDER. Fix in the Money tab renderer (HQ index.html): any brand with unknownOrders>0 shows "?" (or "$45.63 + ?" when partly known) in COMMISSION, "?" or "-" in PER ORDER, never "$0.00"; day total shows "$847.79+ (1 order unknown)"; gate scripts/checks/money_check_gate.py fails if a row with unknownOrders>0 has no "?" in the rendered HTML; the sales-check task writes unknownOrders and leaves the amount null. Proof = screenshot of the Money tab showing the "?" on Mahj Squad.
