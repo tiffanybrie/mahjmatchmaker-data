@@ -1,0 +1,48 @@
+{
+ "scenes": {
+  "open": [
+   0.0,
+   2.6
+  ],
+  "faces": [
+   2.6,
+   9.0
+  ],
+  "backs": [
+   9.0,
+   14.2
+  ],
+  "chest": [
+   14.2,
+   20.4
+  ],
+  "mat": [
+   20.4,
+   25.0
+  ],
+  "field": [
+   25.0,
+   29.6
+  ],
+  "match": [
+   29.6,
+   41.1
+  ],
+  "cta": [
+   41.1,
+   49.5
+  ],
+  "mk": [
+   49.5,
+   54.1
+  ]
+ },
+ "body_s": 54.1,
+ "total_s": 61.1,
+ "mbps": 4.11,
+ "encode": "raw RGB -> libx264 High CRF 17 veryfast 30fps, one pass",
+ "match_cards": "album-flip template (cover + 8 pages)",
+ "album_flip_cards": "(1, 4, 3, 10, 2, 8, 16, 62)",
+ "chest_push": "scale 1 -> 1.08 across the hold (v5.2 motion)",
+ "end_card": "reel/v2/endcard.mp4 motion re-applied to the new-brand elements (single encode)"
+}
