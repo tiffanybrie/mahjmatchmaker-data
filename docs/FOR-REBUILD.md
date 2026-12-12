@@ -258,3 +258,9 @@ ASK: (1) rebuild every 12 Days reel (Dec 12-23) on this template: cover card int
 
 ### Dec 11 8:15pm CORRECTION · the template is the Rackin' Rudolph ALBUM FLIP, not Dear Santa
 Tiffany confirmed assets/social/templates/album-reel-TEMPLATE-rackin-rudolph-album-flip-nov19.mp4. Dear Santa was the card-spin cut and is NOT the template (last FYM-REEL-RULES line). Rebuild the 12 Days reels on the album flip: cover card intro, album cover, big match cards turning like pages, the Find Your Mat-ch part, then the end card with fuller, faster logo rows.
+
+### Dec 11 8:19pm · add to the 12 Days rebuild (her notes, now FYM-REEL-RULES last 3 lines)
+- Every day's reel must show that album's REAL match cards BIG, not mats around tiles.
+- Rotate the showcase across the 12 days: album flip, card stack, fill-the-frame, alternating carousels, plus new ideas. No two neighbouring days get the same one.
+- End card: the Goat carousel end card's motion and rows, with the holiday "Your" in red and the corrected Find Your Mat-ch spacing.
+- Her verdict on the Dec 1 set: "mailing it in." Treat this as the A+ redo.
