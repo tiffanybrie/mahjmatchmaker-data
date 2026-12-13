@@ -1,0 +1,82 @@
+{
+ "mode": "wall",
+ "title": "Après Ski Club",
+ "wall_title": "Après Ski Club holiday matches",
+ "wall_s": 7.5,
+ "cover": "assets/social/12-days/day12/cmc-apres-ski-reel-cover.jpg",
+ "cards": [
+  {
+   "img": "git:e52f2827bd652c37df39d9f4905201291486ddc2:assets/cards/holiday-qa-nov09/cmc-apres-ski-mahjong-tiles-splash-of-color-alpine-ski-lodge-winter-mat.jpg",
+   "n": 1,
+   "mat": "Alpine Ski Lodge Winter",
+   "brand": "Splash of Color",
+   "pick": true,
+   "retired": false
+  },
+  {
+   "img": "git:e52f2827bd652c37df39d9f4905201291486ddc2:assets/cards/holiday-qa-nov09/cmc-apres-ski-mahjong-tiles-virora-mahjong-hiverelle-mat.jpg",
+   "n": 2,
+   "mat": "Hiverelle",
+   "brand": "Virora Mahjong",
+   "pick": true,
+   "retired": false
+  },
+  {
+   "img": "git:e52f2827bd652c37df39d9f4905201291486ddc2:assets/cards/holiday-qa-nov09/cmc-apres-ski-mahjong-tiles-charleston-mahjong-club-ski-club-red-sweater-mat.jpg",
+   "n": 3,
+   "mat": "Ski Club Red Sweater",
+   "brand": "Charleston Mahjong Club",
+   "pick": true,
+   "retired": false
+  },
+  {
+   "img": "git:e52f2827bd652c37df39d9f4905201291486ddc2:assets/cards/holiday-qa-nov09/cmc-apres-ski-mahjong-tiles-bespoke-mahjong-the-chalet-mat.jpg",
+   "n": 4,
+   "mat": "The Chalet",
+   "brand": "Bespoke Mahjong",
+   "pick": true,
+   "retired": false
+  },
+  {
+   "img": "git:e52f2827bd652c37df39d9f4905201291486ddc2:assets/cards/holiday-qa-nov09/cmc-apres-ski-mahjong-tiles-oh-my-mahjong-winterberry-mat.jpg",
+   "n": 5,
+   "mat": "Winterberry",
+   "brand": "Oh My Mahjong",
+   "pick": true,
+   "retired": false
+  },
+  {
+   "img": "git:e52f2827bd652c37df39d9f4905201291486ddc2:assets/cards/holiday-qa-nov09/cmc-apres-ski-mahjong-tiles-charleston-mahjong-club-ski-club-periwinkle-mat.jpg",
+   "n": 6,
+   "mat": "Ski Club Periwinkle",
+   "brand": "Charleston Mahjong Club",
+   "pick": false,
+   "retired": false
+  },
+  {
+   "img": "git:e52f2827bd652c37df39d9f4905201291486ddc2:assets/cards/holiday-qa-nov09/cmc-apres-ski-mahjong-tiles-mahjong-register-snowflake-lodge-mat.jpg",
+   "n": 7,
+   "mat": "Snowflake Lodge",
+   "brand": "Mahjong Register",
+   "pick": false,
+   "retired": false
+  },
+  {
+   "img": "git:e52f2827bd652c37df39d9f4905201291486ddc2:assets/cards/holiday-qa-nov09/cmc-apres-ski-mahjong-tiles-maison-mahj-the-chalet-mat.jpg",
+   "n": 8,
+   "mat": "The Chalet",
+   "brand": "Maison Mahj",
+   "pick": false,
+   "retired": false
+  }
+ ],
+ "fym": {
+  "mp4": "assets/social/hq-blobs/2026-12-12-12days-day12-cmc-apres-ski/3a21fe84add2451b74952385948b90b0.mp4",
+  "ref_t": 17.0,
+  "search": [
+   13,
+   23
+  ]
+ },
+ "endcard": "assets/social/12-days/day12/v4/endcard/endcard.mp4"
+}

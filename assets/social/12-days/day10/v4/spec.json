@@ -1,0 +1,97 @@
+{
+ "mode": "flip",
+ "title": "Tinselle Ruby",
+ "count": 26,
+ "cover": "assets/social/12-days/day10/tinselle-ruby-reel-cover.jpg",
+ "cards": [
+  {
+   "img": "git:25ec7f946177a891e3edd989f29132cba181de85:assets/cards/holiday-fix-nov09/tinselle-ruby-mahjong-tiles-sunday-mahjong-festive-plaid-mat.jpg",
+   "n": 1,
+   "mat": "Festive Plaid",
+   "brand": "Sunday Mahjong",
+   "pick": false,
+   "retired": false
+  },
+  {
+   "img": "git:25ec7f946177a891e3edd989f29132cba181de85:assets/cards/holiday-fix-nov09/tinselle-ruby-mahjong-tiles-peace-love-mahjong-candy-cane-lane-mat.jpg",
+   "n": 3,
+   "mat": "Candy Cane Lane",
+   "brand": "Peace Love Mahjong",
+   "pick": false,
+   "retired": false
+  },
+  {
+   "img": "git:25ec7f946177a891e3edd989f29132cba181de85:assets/cards/holiday-fix-nov09/tinselle-ruby-mahjong-tiles-mahjong-register-holly-jolly-double-sided-leatherette-mat.jpg",
+   "n": 6,
+   "mat": "Holly Jolly Leatherette",
+   "brand": "Mahjong Register",
+   "pick": false,
+   "retired": false
+  },
+  {
+   "img": "git:25ec7f946177a891e3edd989f29132cba181de85:assets/cards/holiday-fix-nov09/tinselle-ruby-mahjong-tiles-peace-love-mahjong-merry-mix-mat.jpg",
+   "n": 8,
+   "mat": "Merry Mix",
+   "brand": "Peace Love Mahjong",
+   "pick": false,
+   "retired": false
+  },
+  {
+   "img": "git:25ec7f946177a891e3edd989f29132cba181de85:assets/cards/holiday-fix-nov09/tinselle-ruby-mahjong-tiles-peace-love-mahjong-peace-love-and-mistletoe-mat.jpg",
+   "n": 11,
+   "mat": "Peace Love & Mistletoe",
+   "brand": "Peace Love Mahjong",
+   "pick": false,
+   "retired": false
+  },
+  {
+   "img": "git:25ec7f946177a891e3edd989f29132cba181de85:assets/cards/holiday-fix-nov09/tinselle-ruby-mahjong-tiles-peace-love-mahjong-poinsettia-and-peace-mat.jpg",
+   "n": 13,
+   "mat": "Poinsettia & Peace",
+   "brand": "Peace Love Mahjong",
+   "pick": false,
+   "retired": false
+  },
+  {
+   "img": "git:25ec7f946177a891e3edd989f29132cba181de85:assets/cards/holiday-fix-nov09/tinselle-ruby-mahjong-tiles-charleston-mahjong-club-ski-club-mat-red-sweater-border-mat.jpg",
+   "n": 16,
+   "mat": "Ski Club Red Sweater",
+   "brand": "Charleston Mahjong Club",
+   "pick": false,
+   "retired": false
+  },
+  {
+   "img": "git:25ec7f946177a891e3edd989f29132cba181de85:assets/cards/holiday-fix-nov09/tinselle-ruby-mahjong-tiles-peace-love-mahjong-sugarplum-plaid-mat.jpg",
+   "n": 19,
+   "mat": "Sugarplum Plaid",
+   "brand": "Peace Love Mahjong",
+   "pick": false,
+   "retired": false
+  },
+  {
+   "img": "git:25ec7f946177a891e3edd989f29132cba181de85:assets/cards/holiday-fix-nov09/tinselle-ruby-mahjong-tiles-peace-love-mahjong-vintage-noel-mat.jpg",
+   "n": 22,
+   "mat": "Vintage Noel",
+   "brand": "Peace Love Mahjong",
+   "pick": false,
+   "retired": false
+  },
+  {
+   "img": "git:25ec7f946177a891e3edd989f29132cba181de85:assets/cards/holiday-fix-nov09/tinselle-ruby-mahjong-tiles-oh-my-mahjong-yuletide-mat.jpg",
+   "n": 25,
+   "mat": "Yuletide",
+   "brand": "Oh My Mahjong",
+   "pick": false,
+   "retired": false
+  }
+ ],
+ "fym": {
+  "mp4": "assets/social/hq-blobs/2026-12-10-12days-day10-tinselle-ruby/32b2c88bb5295825f9c0df74b09b6ab9.mp4",
+  "ref_t": 17.0,
+  "search": [
+   13,
+   23
+  ]
+ },
+ "endcard": "assets/social/12-days/day10/v4/endcard/endcard.mp4"
+}

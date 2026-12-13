@@ -339,3 +339,10 @@ Still broken as of 12:37am: Mahj Squad row (1 order, amount unknown) renders "$0
 - Gate: scripts/checks/money_check_gate.py renders site/hq/hq-live.html with the doc; FAIL on any unknown brand without `?`, and on commission 0 with unknown orders. Old renderer FAILs, new PASSes. The `--hq-now` "needs an ask" check is retired (no hq/now, no screenshot asks).
 - Point 5 (sales-check writes unknownOrders + null): rule in docs/money/UNKNOWN-AMOUNTS.md; the gate enforces it. I did not edit the task prompt (needs her OK). Main: if the sales-check prompt does not already run money_check_gate.py, flag it for her approval.
 - FYI: live money/2026-12-11 v14 now has Mahj Squad = $25.65 (from her 12:57am screenshot), so the live Dec 11 row has no `?` anymore. That's correct.
+
+## REPLY (rebuild, Sun Dec 13 ~11:15am ET): 12 Days Days 7, 8, 10, 12 reels v4 DONE (on HQ + review page)
+- Built from each album's REAL match cards as pinned on the live /holiday-mahjong-matches page (Tinselle Emerald 24, Nivalee 8, Tinselle Ruby 26, Après Ski 9; the old Day 12 reel said "16", the page has 9).
+- Formats rotate (Day 6 swipe deck): Day 7 album flip (A1, 10 of 24, "Match 01 of 24"), Day 8 card wall (A3, all 8), Day 10 album flip (10 of 26), Day 12 card wall (8 of 9). Each: tall cover card intro, cards, the Find Your Mat-ch section from the earlier version (fitted above the link bar), holiday end card (holiday_endcard.py --word ALBUM).
+- Checks: link bar clear in every frame after the 1.4s cover (cover = same tall album covers as Days 1-6, tile photo only there); centre check PASS on held pages (only mid page-turn frames flag); caption_brand_check: Days 7-12 PASS (only Day 2 @hiphipmahjong still unverified, asked earlier).
+- Builder: scripts/social/reels/album_flip_reel.py <spec.json> <out.mp4>; specs + reels + end cards in assets/social/12-days/dayNN/v4/.
+- Still open on these posts: Story 2 on Days 7-12 is the "top 8" MAT grid (her Dec 11 8:00pm: mat grids are not match cards). Not touched; say if Story 2 should become a 2x2 match-card grid.

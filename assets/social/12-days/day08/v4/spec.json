@@ -1,0 +1,82 @@
+{
+ "mode": "wall",
+ "title": "Nivalee Blue",
+ "wall_title": "8 holiday matches for Nivalee",
+ "wall_s": 7.5,
+ "cover": "assets/social/12-days/day08/nivalee-blue-reel-cover.jpg",
+ "cards": [
+  {
+   "img": "git:ee24b7ba1223737d925aef3ea5665c5dd418b566:assets/cards/holiday-v4/nivalee-blue-mahjong-tiles-virora-mahjong-hiverelle-mat.jpg",
+   "n": 1,
+   "mat": "Hiverelle",
+   "brand": "Virora Mahjong",
+   "pick": true,
+   "retired": false
+  },
+  {
+   "img": "git:ee24b7ba1223737d925aef3ea5665c5dd418b566:assets/cards/holiday-v4/nivalee-blue-mahjong-tiles-charleston-mahjong-club-ski-club-red-sweater-mat.jpg",
+   "n": 2,
+   "mat": "Ski Club Red Sweater",
+   "brand": "Charleston Mahjong Club",
+   "pick": true,
+   "retired": false
+  },
+  {
+   "img": "git:ee24b7ba1223737d925aef3ea5665c5dd418b566:assets/cards/holiday-v4/nivalee-blue-mahjong-tiles-splash-of-color-alpine-ski-lodge-winter-mat.jpg",
+   "n": 3,
+   "mat": "Alpine Ski Lodge Winter",
+   "brand": "Splash of Color",
+   "pick": false,
+   "retired": false
+  },
+  {
+   "img": "git:ee24b7ba1223737d925aef3ea5665c5dd418b566:assets/cards/holiday-v4/nivalee-blue-mahjong-tiles-oh-my-mahjong-liberty-mat.jpg",
+   "n": 4,
+   "mat": "Liberty",
+   "brand": "Oh My Mahjong",
+   "pick": false,
+   "retired": true
+  },
+  {
+   "img": "git:ee24b7ba1223737d925aef3ea5665c5dd418b566:assets/cards/holiday-v4/nivalee-blue-mahjong-tiles-charleston-mahjong-club-ski-club-periwinkle-mat.jpg",
+   "n": 5,
+   "mat": "Ski Club Periwinkle",
+   "brand": "Charleston Mahjong Club",
+   "pick": false,
+   "retired": false
+  },
+  {
+   "img": "git:ee24b7ba1223737d925aef3ea5665c5dd418b566:assets/cards/holiday-v4/nivalee-blue-mahjong-tiles-bespoke-mahjong-the-chalet-mat.jpg",
+   "n": 6,
+   "mat": "The Chalet",
+   "brand": "Bespoke Mahjong",
+   "pick": false,
+   "retired": false
+  },
+  {
+   "img": "git:ee24b7ba1223737d925aef3ea5665c5dd418b566:assets/cards/holiday-v4/nivalee-blue-mahjong-tiles-oh-my-mahjong-winterberry-mat.jpg",
+   "n": 7,
+   "mat": "Winterberry",
+   "brand": "Oh My Mahjong",
+   "pick": false,
+   "retired": false
+  },
+  {
+   "img": "git:25ec7f946177a891e3edd989f29132cba181de85:assets/cards/holiday-fix-nov09/nivalee-blue-mahjong-tiles-peace-love-mahjong-nutcracker-noel-gold-mat.jpg",
+   "n": 8,
+   "mat": "Nutcracker Noel - Gold",
+   "brand": "Peace Love Mahjong",
+   "pick": false,
+   "retired": false
+  }
+ ],
+ "fym": {
+  "mp4": "assets/social/hq-blobs/2026-12-08-12days-day08-nivalee-blue/bc5034a37a52119ebf7ee51f9501a71a.mp4",
+  "ref_t": 16.5,
+  "search": [
+   13,
+   21
+  ]
+ },
+ "endcard": "assets/social/12-days/day08/v4/endcard/endcard.mp4"
+}

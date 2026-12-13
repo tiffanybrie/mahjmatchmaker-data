@@ -1,0 +1,97 @@
+{
+ "mode": "flip",
+ "title": "Tinselle Emerald",
+ "count": 24,
+ "cover": "assets/social/12-days/day07/tinselle-emerald-reel-cover.jpg",
+ "cards": [
+  {
+   "img": "git:25ec7f946177a891e3edd989f29132cba181de85:assets/cards/holiday-fix-nov09/tinselle-emerald-mahjong-tiles-luxe-mahjong-the-polo-club-mat.jpg",
+   "n": 1,
+   "mat": "The Polo Club",
+   "brand": "Luxe Mahjong",
+   "pick": false,
+   "retired": false
+  },
+  {
+   "img": "git:25ec7f946177a891e3edd989f29132cba181de85:assets/cards/holiday-fix-nov09/tinselle-emerald-mahjong-tiles-bespoke-mahjong-bespoke-x-corey-paige-holiday-love-mat-red-green-side-a-all-over-hearts-mat.jpg",
+   "n": 3,
+   "mat": "Holiday Love Red & Green",
+   "brand": "Bespoke Mahjong",
+   "pick": false,
+   "retired": false
+  },
+  {
+   "img": "git:25ec7f946177a891e3edd989f29132cba181de85:assets/cards/holiday-fix-nov09/tinselle-emerald-mahjong-tiles-peace-love-mahjong-candy-cane-lane-mat.jpg",
+   "n": 5,
+   "mat": "Candy Cane Lane",
+   "brand": "Peace Love Mahjong",
+   "pick": false,
+   "retired": false
+  },
+  {
+   "img": "git:25ec7f946177a891e3edd989f29132cba181de85:assets/cards/holiday-fix-nov09/tinselle-emerald-mahjong-tiles-sunday-mahjong-festive-plaid-mat.jpg",
+   "n": 8,
+   "mat": "Festive Plaid",
+   "brand": "Sunday Mahjong",
+   "pick": false,
+   "retired": false
+  },
+  {
+   "img": "git:25ec7f946177a891e3edd989f29132cba181de85:assets/cards/holiday-fix-nov09/tinselle-emerald-mahjong-tiles-mahjong-register-letters-to-santa-mat.jpg",
+   "n": 10,
+   "mat": "Letters to Santa",
+   "brand": "Mahjong Register",
+   "pick": false,
+   "retired": false
+  },
+  {
+   "img": "git:25ec7f946177a891e3edd989f29132cba181de85:assets/cards/holiday-fix-nov09/tinselle-emerald-mahjong-tiles-peace-love-mahjong-nutcracker-noel-red-and-green-mat.jpg",
+   "n": 13,
+   "mat": "Nutcracker Noel - Red & Green",
+   "brand": "Peace Love Mahjong",
+   "pick": false,
+   "retired": false
+  },
+  {
+   "img": "git:25ec7f946177a891e3edd989f29132cba181de85:assets/cards/holiday-fix-nov09/tinselle-emerald-mahjong-tiles-peace-love-mahjong-poinsettia-and-peace-mat.jpg",
+   "n": 15,
+   "mat": "Poinsettia & Peace",
+   "brand": "Peace Love Mahjong",
+   "pick": false,
+   "retired": false
+  },
+  {
+   "img": "git:25ec7f946177a891e3edd989f29132cba181de85:assets/cards/holiday-fix-nov09/tinselle-emerald-mahjong-tiles-mahj-mood-sleigh-all-day-mat.jpg",
+   "n": 18,
+   "mat": "Sleigh All Day",
+   "brand": "Mahj Mood",
+   "pick": false,
+   "retired": false
+  },
+  {
+   "img": "git:25ec7f946177a891e3edd989f29132cba181de85:assets/cards/holiday-fix-nov09/tinselle-emerald-mahjong-tiles-peace-love-mahjong-sugarplum-plaid-mat.jpg",
+   "n": 20,
+   "mat": "Sugarplum Plaid",
+   "brand": "Peace Love Mahjong",
+   "pick": false,
+   "retired": false
+  },
+  {
+   "img": "git:25ec7f946177a891e3edd989f29132cba181de85:assets/cards/holiday-fix-nov09/tinselle-emerald-mahjong-tiles-oh-my-mahjong-yuletide-mat.jpg",
+   "n": 23,
+   "mat": "Yuletide",
+   "brand": "Oh My Mahjong",
+   "pick": false,
+   "retired": false
+  }
+ ],
+ "fym": {
+  "mp4": "assets/social/hq-blobs/2026-12-07-12days-day07-tinselle-emerald/d0ca5f04f3bf4288551e4bdd9d98908d.mp4",
+  "ref_t": 17.0,
+  "search": [
+   13,
+   23
+  ]
+ },
+ "endcard": "assets/social/12-days/day07/v4/endcard/endcard.mp4"
+}
