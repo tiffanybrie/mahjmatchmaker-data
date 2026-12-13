@@ -3003,6 +3003,76 @@
    "post": "https://www.instagram.com/p/Dg1Nee1tI4Z/",
    "what": "Post",
    "summary": "Favorites feed, 5:23pm run: Table post, comment TABLE"
+  },
+  {
+   "date": "2026-12-13",
+   "brand": "My Fair Mahjong",
+   "post": "https://www.instagram.com/p/Dg5eNXZSwkE/",
+   "what": "Post",
+   "summary": "Favorites feed, 14:23pm run: Keepsake Tile question"
+  },
+  {
+   "date": "2026-12-13",
+   "brand": "Mahjong by SI",
+   "post": "https://www.instagram.com/p/Dg5c7sZRC9o/",
+   "what": "Post",
+   "summary": "Favorites feed, 14:23pm run: Christmas table collab with mistywoodmahj"
+  },
+  {
+   "date": "2026-12-13",
+   "brand": "Bespoke Mahjong",
+   "post": "https://www.instagram.com/p/Dg5ZOEpS-bW/",
+   "what": "Post",
+   "summary": "Favorites feed, 14:23pm run: Giveaway collab with lafco"
+  },
+  {
+   "date": "2026-12-13",
+   "brand": "Mahj Mood",
+   "post": "https://www.instagram.com/p/Dg5Yxr9xacC/",
+   "what": "Post",
+   "summary": "Favorites feed, 14:23pm run: Pearl Radiant tiles giveaway"
+  },
+  {
+   "date": "2026-12-13",
+   "brand": "Oh My Mahjong",
+   "post": "https://www.instagram.com/p/Dg2rysdSWXh/",
+   "what": "Post",
+   "summary": "Favorites feed, 14:23pm run: Play Mahjong by OMM app updates reel"
+  },
+  {
+   "date": "2026-12-13",
+   "brand": "Oh My Mahjong",
+   "post": "https://www.instagram.com/p/DgflLVvNfl1/",
+   "what": "Post",
+   "summary": "Favorites feed, 14:23pm run: Post"
+  },
+  {
+   "date": "2026-12-13",
+   "brand": "Rebecca Illustrated",
+   "post": "https://www.instagram.com/p/Dg5FnvyHaDc/",
+   "what": "Post",
+   "summary": "Favorites feed, 14:23pm run: Post"
+  },
+  {
+   "date": "2026-12-13",
+   "brand": "Mahjong by SI",
+   "post": "https://www.instagram.com/p/Dg41XcNlZuK/",
+   "what": "Post",
+   "summary": "Favorites feed, 14:23pm run: Post"
+  },
+  {
+   "date": "2026-12-13",
+   "brand": "Soiree All Day",
+   "post": "https://www.instagram.com/p/Dg35c2Tt1hC/",
+   "what": "Post",
+   "summary": "Favorites feed, 14:23pm run: Post"
+  },
+  {
+   "date": "2026-12-13",
+   "brand": "Tigre de Tartan",
+   "post": "https://www.instagram.com/p/Dg3ZOc_Ps1q/",
+   "what": "Post",
+   "summary": "Favorites feed, 14:23pm run: Post"
   }
  ],
  "approved": [],
@@ -4162,6 +4232,46 @@
     }
    ],
    "note": "14:23 run was OVERDUE (Chrome not connected); this run caught up."
+  },
+  {
+   "date": "2026-12-13",
+   "time_et": "14:23-14:50",
+   "list_sent": true,
+   "list_items": 4,
+   "format": "one chat message (SendUserMessage), per docs/IG-ENGAGEMENT.md; no Doc",
+   "likes_done": 10,
+   "method": "Favorites feed, JS clicks on Like, each verified Unlike heart; no action block. Covered back to Dec 12 ~17:50 ET. Skipped non-partners (bird_bam_blondes, hostmahj, themahjmagpie, thetableoftheday, mahj.and.more, mahjranch).",
+   "pending_list": [
+    {
+     "n": 1,
+     "brand": "My Fair Mahjong",
+     "post": "https://www.instagram.com/p/Dg5eNXZSwkE/",
+     "action": "comment",
+     "text": "I can't pick just one Keepsake Tile, they're all so sweet!"
+    },
+    {
+     "n": 2,
+     "brand": "Mahj Mood",
+     "post": "https://www.instagram.com/p/Dg5Yxr9xacC/",
+     "action": "comment",
+     "text": "Those Pearl Radiant tiles are dreamy, fingers crossed!"
+    },
+    {
+     "n": 3,
+     "brand": "Mahjong by SI",
+     "post": "https://www.instagram.com/p/Dg5c7sZRC9o/",
+     "action": "comment",
+     "text": "This Christmas table is so pretty, love the festive details!"
+    },
+    {
+     "n": 4,
+     "brand": "Oh My Mahjong",
+     "post": "https://www.instagram.com/p/Dg2rysdSWXh/",
+     "action": "worth a repost (hers)",
+     "bubble": "Fun news for the app, so excited!"
+    }
+   ],
+   "rolled_from_12_12": "5-item list unanswered; dropped as stale."
   }
  ],
  "chrome_closed_notified": "2026-12-12"
