@@ -32,7 +32,7 @@ rows = {(b.get('brand') or ''): b for b in (d.get('brands') or [])}
 for m in d.get('missing') or []:
     r = rows.get(m.get('brand'))
     if r is None: fails.append(f"{m.get('brand')}: in missing[] but has no brands row")
-    elif r.get('commission') is not None and r.get('commission') != '' and not r.get('unknown'): fails.append(f"{m.get('brand')}: row shows a commission total for {r.get('orders')} orders but unknown is not set (HQ would show a false per-order); set unknown={m.get('count')} (or unknownOrders, with commission = the known part only)")
+    # Dec 13: retired the 'set unknown=' rule. HQ (Dec 12) reads missing[] {brand,count} directly, so a partial row already shows '$X + ?'.
 # Dec 7 2026 (Tiffany 1:34am: "I shouldn't have to pull in Mini Mahjer, it is readable thru my ShopMy but this request never seems to take"):
 # brands whose amounts are on shopmy.us/payouts are NEVER left as '?' and never asked of her. Read ShopMy payouts instead.
 SHOPMY_READABLE = ('mini mahjer',)
