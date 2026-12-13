@@ -1,0 +1,59 @@
+{
+ "run": "2026-12-13 12:37 ET",
+ "handles_checked": [
+  "ohmymahjong",
+  "bambirdboutique",
+  "missmahjongofficial",
+  "myfairmahjong",
+  "bespoke_mahjong",
+  "andersruffdesignco",
+  "peacelovemahjong",
+  "bird_and_bamboo",
+  "mahj_mood",
+  "minimahjer",
+  "charlestonmahjongclub",
+  "sunday_mahjong"
+ ],
+ "with_stories": [
+  "ohmymahjong",
+  "bambirdboutique",
+  "missmahjongofficial",
+  "myfairmahjong",
+  "bespoke_mahjong",
+  "andersruffdesignco",
+  "peacelovemahjong",
+  "mahj_mood",
+  "minimahjer",
+  "sunday_mahjong"
+ ],
+ "frames_read": 78,
+ "finds": [
+  {
+   "brand": "Anders Ruff",
+   "type": "launch date (collection)",
+   "item": "Puppy Love goes live Mon 12/14 for insiders (free sign-up); story posted ~9:40am Sun 12/13",
+   "live": "Mon 12/14",
+   "sale": false,
+   "logged": "sheet row 406, curated this_week (moved from coming_soon paw-print item), img assets/launches/anders-ruff-puppy-love/"
+  }
+ ],
+ "sales_pending_her_yes_not_on_page": [
+  "Mahj Mood Flash Free Shipping Sale Mon 12/14 6am-10pm CST, code HOLIDAYSHIP, in-stock items (sheet row 407, curated sales hidden)",
+  "Peace Love Day 11 of 12 Days of Merry Mahj: 40% off acrylic ornaments, ORNAMENTS40 (sheet row 408, curated sales hidden)"
+ ],
+ "already_logged": [
+  "Mahj Mood Cardinal Red racks launching soon (curated coming_soon Dec 12)",
+  "Miss Mahjong Hallmark x Miss Mahjong Miss Heirloom (just_dropped Dec 9/10)",
+  "Sunday Tiles restock Sun 12/13 10am (this_week); OG Sunday Tiles restocks/retirement talking-head video not readable (no audio)"
+ ],
+ "skipped_non_finds": [
+  "OMM: gift guide, 12 Days of Giveaways, Play Mahjong app promo, repost",
+  "Bam Bird: gift guide product frames, bundles, no new item or date",
+  "My Fair: customer reposts",
+  "Bespoke: reposts, automatic table pickup (customer), no dates",
+  "Mahj Mood: giveaway 12/14-12/18, in-stock travel tiles/mats, Golden Girl mat in stock",
+  "Mini Mahjer: customer repost",
+  "Charleston and Bird & Bamboo: no active story"
+ ],
+ "push": "none sent: Nov 12 catalog-only rule (docs/BRAND-WATCH-RULES.md 00000) overrides the NOW push"
+}

@@ -25,6 +25,11 @@
    "until": "2026-12-09",
    "match": "Black Friday Bundles",
    "why": "menu link left up; the bundle product pages return 404 (Dec 3 roll)"
+  },
+  "Brewtifully": {
+   "until": "2026-12-16",
+   "match": "Secret Tile Society Sale thru Dec 12",
+   "why": "Homepage banner left up after the sale ended Sat 12/12 (Dec 13 Stories check: card hidden as ended). Expires Dec 16 so a real new sale is caught again."
   }
  }
 }
