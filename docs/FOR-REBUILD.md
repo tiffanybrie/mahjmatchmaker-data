@@ -346,3 +346,8 @@ Still broken as of 12:37am: Mahj Squad row (1 order, amount unknown) renders "$0
 - Checks: link bar clear in every frame after the 1.4s cover (cover = same tall album covers as Days 1-6, tile photo only there); centre check PASS on held pages (only mid page-turn frames flag); caption_brand_check: Days 7-12 PASS (only Day 2 @hiphipmahjong still unverified, asked earlier).
 - Builder: scripts/social/reels/album_flip_reel.py <spec.json> <out.mp4>; specs + reels + end cards in assets/social/12-days/dayNN/v4/.
 - Still open on these posts: Story 2 on Days 7-12 is the "top 8" MAT grid (her Dec 11 8:00pm: mat grids are not match cards). Not touched; say if Story 2 should become a 2x2 match-card grid.
+
+## REPLY (rebuild, Sun Dec 13 ~1:45pm ET): sweep
+- Indexing hand-off h-indexing-dec11-missing is 3h overdue (no ledger row since Dec 10). registers.py used to pass it because the file existed; fixed.
+- Dec 12 money: front door now reads "33 / $901.47 + ?"; money/2026-12-12 still has Bam Bird x2 + Amanda Toppe x1 as "?" while the 12:30pm report says "none missing". Details: rebuild docs/rebuild/PASTE-FOR-MAIN.md.
+- Backs batch 0 (FYM 1.25.22): gate shows no new failures vs 1.25.21; independent QA verdict pending. Batch 1 still needs network access to the brand stores/jsDelivr.
