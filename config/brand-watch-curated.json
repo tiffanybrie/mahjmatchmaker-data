@@ -976,6 +976,50 @@
   {
    "partner": true,
    "urgency": "NOW",
+   "found": "2026-12-13T18:25",
+   "date": "2026-12-13",
+   "day": "Sun 12/13",
+   "time": "LIVE now",
+   "brand": "Let's Be Besties",
+   "what": "New mat on their site: Cherry Me Away.",
+   "tag": "mat",
+   "new": true,
+   "buy": "https://letsbebesties.com/products/cherry-me-away-mahjong-mat",
+   "url": "https://letsbebesties.com/products/cherry-me-away-mahjong-mat",
+   "img": "https://cdn.shopify.com/s/files/1/0717/6178/9088/files/Cherry_Me_Away_33_small_file.png?v=1797202551",
+   "source": "store",
+   "source_kind": "store",
+   "handles": [
+    "cherry-me-away-mahjong-mat"
+   ]
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-13T18:25",
+   "date": "2026-12-13",
+   "day": "Sun 12/13",
+   "time": "LIVE now",
+   "brand": "Let's Mahj On",
+   "what": "New mats on their site: White Sailboats, Pickle Ball, Pink Gingham and Tennis in Paradise.",
+   "tag": "mat",
+   "new": true,
+   "buy": "https://www.letsmahj-on.com/products/white-sailboats",
+   "url": "https://www.letsmahj-on.com/products/white-sailboats",
+   "img": "https://cdn.shopify.com/s/files/1/0599/5475/7737/files/Screenshot2026-12-03at3.14.25PM.png?v=1796401186",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "brand_watch_autoadd (store read, no judgement step)",
+   "handles": [
+    "white-sailboats",
+    "pickle-ball-mahjong-mat",
+    "pink-gingham-mahjong-mat",
+    "pool-pawty-mahjong-mat-copy"
+   ]
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
    "found": "2026-12-12T09:24",
    "date": "2026-12-11",
    "day": "Fri 12/11",
@@ -7184,7 +7228,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-13T12:45",
+ "updated": "2026-12-13T18:25",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
