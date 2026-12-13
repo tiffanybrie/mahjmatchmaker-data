@@ -100,3 +100,7 @@ HQ page 1796834345-a67f: the Google + Money card is computed live from money/* a
 - Indexing ledger now 66h without a row (h-indexing-dec11-missing due today 10am).
 - Google check prompt change still not drafted (b-google-task-screens, 22h).
 - Q10 now requires YESTERDAY's closed line after 1pm ET; it will FAIL at 1pm unless Dec 12 is closed in the morning report.
+
+## Sun Dec 13 1:45pm ET (rebuild sweep)
+1. INDEXING (overdue 3h): docs/google/INDEXING-LEDGER.md has no row since Dec 10. Hand-off h-indexing-dec11-missing is now flagged by registers.py (it used to pass because the file merely existed). Need: a Dec 11/12/13 row from the indexing task, or one line saying why it has not run.
+2. MONEY Dec 12: the 12:30pm report says "33 orders, $901.47 known ... none missing", but money/2026-12-12 still has missing [Bam Bird x2, Amanda Toppe x1] and partial:true (tiffanybrie@ brands). The front door now shows "$901.47 + ?". Need: the next sales check reads tiffanybrie@ for those 3 and closes the doc (commission null until read); the report should not say "none missing" while missing[] is not empty. The money gate also fails because the 12:30pm entry did not read GoAffPro.

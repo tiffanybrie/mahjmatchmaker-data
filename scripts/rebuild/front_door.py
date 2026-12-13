@@ -19,9 +19,10 @@ def money_line():
         fs = subprocess.run(["git","-C",str(R),"ls-tree","--name-only","origin/live","docs/reports/google-revenue/"],capture_output=True,text=True).stdout.split()
         rep = sorted(f for f in fs if re.search(r"/20\d\d-\d\d-\d\d\.md$", f))[-1]
         t = subprocess.run(["git","-C",str(R),"show","origin/live:"+rep],capture_output=True,text=True).stdout
-        m = re.search(r"(?:Money|SALES):\s*((?:[A-Za-z]{3} )?[A-Za-z]{3} \d+) closed (\d+) orders / \$([\d,.]+)", t, re.I) or re.search(r"(?:Money|SALES)\s*\(((?:[A-Za-z]{3} )?[A-Za-z]{3} \d+) (?:closed|reconciled)\):\s*(\d+) orders / \$([\d,.]+)", t, re.I)  # Dec 12: "SALES (Fri Dec 11 reconciled): 37 orders / $873.44"
+        m = re.search(r"(?:Money|SALES):\s*((?:[A-Za-z]{3} )?[A-Za-z]{3} \d+) closed (\d+) orders(?: /|,) \$([\d,.]+)([^.]*)", t, re.I) or re.search(r"(?:Money|SALES)\s*\(((?:[A-Za-z]{3} )?[A-Za-z]{3} \d+) (?:closed|reconciled)\):\s*(\d+) orders(?: /|,) \$([\d,.]+)([^.]*)", t, re.I)  # Dec 12: "SALES (Fri Dec 11 reconciled): 37 orders / $873.44"
         n = rep.split("/")[-1]
-        return f"Money: {m[1]} closed {m[2]} orders / ${m[3].rstrip(",.")} ({n}); live numbers on HQ Now." if m else f"Money: no closed-day line in {n}; live numbers on HQ Now."
+        part = m and ("?" in m[4] or re.match(r"\s*known\b", m[4]))  # "$901.47 known" = floor, some amounts still "?"
+        return f"Money: {m[1]} closed {m[2]} orders / ${m[3].rstrip(",.")}{' + ? (some amounts unknown)' if part else ''} ({n}); live numbers on HQ Now." if m else f"Money: no closed-day line in {n}; live numbers on HQ Now."
     except Exception: return "Money: report not readable; live numbers on HQ Now."
 L=[f"FRONT DOOR {dt.date.today()} (short; old one: python3 scripts/hooks/front_door_old.py)",
 money_line(),

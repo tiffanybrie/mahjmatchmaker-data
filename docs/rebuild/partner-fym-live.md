@@ -1,4 +1,4 @@
-# Partners vs the LIVE Find Your Mat-ch (1.25.21, 2026-12-13 15:06Z; scripts/rebuild/partner_fym_live.py)
+# Partners vs the LIVE Find Your Mat-ch (1.25.21, 2026-12-13 18:27Z; scripts/rebuild/partner_fym_live.py)
 
 Live = visible in the live build. Store = in stock in the store snapshot (tile sets >= $150, mats, racks; no travel). Missing = in the store, not in the live build at all (shown or hidden). Curated brands follow their rules, so a "missing" count there is the ceiling, not the target.
 
@@ -29,7 +29,7 @@ No alarms.
 | Mahj Squad | 5 / 21 / 0 | 3 / 22 / 3 | 1 / 1 / 2 | Shopify | partner watch (Shopify) | 1 tiles not in FYM; 1 mats not in FYM; 2 racks not in FYM |  |
 | Mahjong Register | 0 / 34 / 17 | 0 / 35 / 11 | 0 / 12 / 10 | Shopify | partner watch (Shopify) | 12 mats not in FYM; 10 racks not in FYM |  |
 | Mahjong Studios | 0 / 0 / 0 | 26 / 0 / 52 | 0 / 0 / 0 | Shopify | partner watch (Shopify) | 13 racks excused: Tiffany Oct 26 9:23am (ANSWERS l.259): Mahjong Studios removed from FY; not in the app, excused: Tiffany Oct 26 9:23am (ANSWERS l.259): Mahjong Studios removed from FYM complete |  |
-| Mahjong by SI | 0 / 24 / 0 | 0 / 1369 / 0 | 0 / 1351 / 0 | Shopify | partner watch (Shopify) | 1351 mats not in FYM (curated: her rules + pace) |  |
+| Mahjong by SI | 0 / 24 / 0 | 0 / 1362 / 0 | 0 / 1344 / 0 | Shopify | partner watch (Shopify) | 1344 mats not in FYM (curated: her rules + pace) |  |
 | Maison Mahj | 6 / 20 / 0 | 1 / 16 / 4 | 0 / 0 / 4 | Shopify | partner watch (Shopify) | 4 racks not in FYM |  |
 | Middle & Main Mahjong | 7 / 10 / 7 | 6 / 9 / 8 | 0 / 0 / 4 | Shopify | partner watch (Shopify) | 4 racks not in FYM |  |
 | Mini Mahjer | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | Shopify | partner watch (Shopify) | not in the app, excused: Tiffany Oct 26 9:13am (ANSWERS l.253): NO, no mini/travel sets in FYM; Mini Mahj |  |
@@ -38,18 +38,18 @@ No alarms.
 | Noli June | 4 / 13 / 0 | 12 / 15 / 3 | 8 / 2 / 3 | Shopify | partner watch (Shopify) | 8 tiles not in FYM; 2 mats not in FYM; 3 racks not in FYM |  |
 | Oh My Mahjong | 38 / 69 / 12 | 27 / 34 / 9 | 1 / 5 / 0 | Shopify | partner watch (Shopify) | 1 tiles not in FYM; 5 mats not in FYM |  |
 | Peace Love Mahjong | 9 / 57 / 28 | 0 / 8 / 2 | 0 / 8 / 1 | Shopify | partner watch (Shopify) | 8 mats not in FYM; 1 racks not in FYM |  |
-| Splash of Color | 0 / 7 / 0 | 71 / 682 / 54 | 0 / 640 / 54 | Shopify | partner watch (Shopify) | 71 tiles excused: Tiffany Nov 11 5:13pm EXECUTIVE DECISION: no Splash of Color tile sets; 640 mats not in FYM (curated: her rules + pace); 54 racks not in FYM (curated: her rules + pace) |  |
+| Splash of Color | 0 / 7 / 0 | 74 / 684 / 54 | 0 / 642 / 54 | Shopify | partner watch (Shopify) | 74 tiles excused: Tiffany Nov 11 5:13pm EXECUTIVE DECISION: no Splash of Color tile sets; 642 mats not in FYM (curated: her rules + pace); 54 racks not in FYM (curated: her rules + pace) |  |
 | Spools | 0 / 5 / 0 | 1 / 19 / 0 | 1 / 15 / 0 | Shopify | partner watch (Shopify) | 1 tiles not in FYM; 15 mats not in FYM |  |
 | Sweet Jojo Mahjong | 30 / 51 / 7 | 27 / 55 / 12 | 0 / 5 / 12 | Shopify | partner watch (Shopify) | 5 mats not in FYM; 12 racks not in FYM |  |
 | The Mahjong Press | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | unknown | NONE: no job reads this store | not in the app, excused: Tiffany Nov 11 1:39pm (ANSWERS l.1390): The Mahjong Press sells mahjong CARDS, n |  |
 | Tigre de Tartan | 3 / 30 / 5 | 4 / 23 / 0 | 0 / 0 / 0 | Shopify | partner watch (Shopify) | 8 mats excused: Dec 5 coverage run: the 4 Scalamandre mats are preorder/coming-soon, f |  |
-| Virora Mahjong | 17 / 12 / 7 | 9 / 10 / 6 | 1 / 0 / 5 | Shopify | partner watch (Shopify) | 1 tiles not in FYM; 5 racks not in FYM |  |
+| Virora Mahjong | 17 / 12 / 7 | 9 / 10 / 7 | 1 / 0 / 5 | Shopify | partner watch (Shopify) | 1 tiles not in FYM; 5 racks not in FYM |  |
 | Wren Mats | 0 / 25 / 0 | 0 / 17 / 0 | 0 / 1 / 0 | Squarespace | nonshopify_watch (squarespace) | 1 mats not in FYM |  |
 | YOLO Mahjong | 1 / 69 / 2 | 1 / 58 / 2 | 0 / 4 / 0 | Shopify | partner watch (Shopify) | 4 mats not in FYM |  |
 | Yellow Mountain Imports | 40 / 0 / 12 | 2 / 0 / 8 | 0 / 0 / 3 | Shopify | partner watch (Shopify) | 3 racks not in FYM |  |
 | Amahj | 11 / 8 / 0 | 8 / 7 / 0 | 0 / 0 / 0 | Shopify | partner watch (Shopify) | ok |  |
 | Mac + Miller Mahjong | 6 / 7 / 0 | 5 / 10 / 0 | 0 / 0 / 0 | Shopify | partner watch (Shopify) | ok |  |
-| Mahj & Vine | 0 / 16 / 0 | 0 / 12 / 0 | 0 / 0 / 0 | Shopify | partner watch (Shopify) | ok |  |
+| Mahj & Vine | 0 / 16 / 0 | 0 / 14 / 0 | 0 / 0 / 0 | Shopify | partner watch (Shopify) | ok |  |
 | Mahjilune | 0 / 11 / 0 | 0 / 11 / 0 | 0 / 0 / 0 | Shopify | partner watch (Shopify) | ok |  |
 | Soirée All Day | 0 / 12 / 0 | 0 / 12 / 0 | 0 / 0 / 0 | Squarespace | nonshopify_watch (squarespace) | ok |  |
 | The Royal Mahjong Society | 12 / 8 / 2 | 6 / 8 / 2 | 0 / 0 / 0 | Shopify | partner watch (Shopify) | ok |  |

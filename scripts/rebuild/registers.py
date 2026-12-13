@@ -35,6 +35,12 @@ def alarms(blocked, handoffs, questions, now=now, gates=None):
         a = h["artifact"]
         if a["kind"] == "git_file":
             r = subprocess.run(["git","-C",str(R),"cat-file","-e",f"{a['branch']}:{a['ref']}"],capture_output=True)
+            if r.returncode == 0 and h.get("opened"):
+                # a file that already existed proves nothing: it must have CHANGED since the hand-off opened
+                lc = subprocess.run(["git","-C",str(R),"log","-1","--format=%cI",a["branch"],"--",a["ref"]],capture_output=True,text=True).stdout.strip()
+                if lc and t(lc) >= t(h["opened"]): continue
+                A.append(f"HANDOFF MISSING: {h['task']} ({h['from']} -> {h['to']}), {a['ref']} on {a['branch']} not changed since {h['opened']} (last change {lc or 'none'}); due {h['due']}.")
+                continue
             if r.returncode == 0: continue
             A.append(f"HANDOFF MISSING: {h['task']} ({h['from']} -> {h['to']}), expected {a['ref']} on {a['branch']} by {h['due']}. Becomes a BLOCKED row for the sender.")
         elif a["kind"] == "git_text":
