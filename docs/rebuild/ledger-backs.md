@@ -4,7 +4,7 @@ Rule: gate [177] (no new flat walls). Plan: docs/fym/BACKS-BACKLOG-PLAN.md on th
 
 No alarms.
 
-Active batch: none (not started yet)
+Active batch: 0
 
 | Batch | Brand | Dec 12 | Live now | Patterned first | Last progress | Staged |
 |---|---|---|---|---|---|---|

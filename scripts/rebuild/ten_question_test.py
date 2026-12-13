@@ -60,6 +60,14 @@ def money():
     m = re.search(r"(?:Money|SALES):\s*((?:[A-Za-z]{3} )?[A-Za-z]{3} \d+) closed (\d+) orders / \$([\d,.]+)([^.]*)", t, re.I) or re.search(r"(?:Money|SALES)\s*\(((?:[A-Za-z]{3} )?[A-Za-z]{3} \d+) (?:closed|reconciled)\):\s*(\d+) orders / \$([\d,.]+)([^.]*)", t, re.I)  # Dec 12: "SALES (Fri Dec 11 reconciled): 37 orders / $873.44"
     if not m: return False, f"no 'Money: <day> closed N orders / $X' line in {latest}"
     unknown = "?" in m[4]
+    # Dec 13: the answer must be about YESTERDAY. The morning report lands ~12:30pm ET, so before 1pm the day before yesterday still counts.
+    import datetime as _dt
+    et = _dt.datetime.now(_dt.timezone.utc) - _dt.timedelta(hours=5)
+    want = (et - _dt.timedelta(days=1 if et.hour >= 13 else 2)).date()
+    try:
+        got = _dt.datetime.strptime(m[1].split()[-2] + ' ' + m[1].split()[-1] + ' ' + str(want.year), '%b %d %Y').date()
+    except Exception: got = None
+    if got is None or got < want: return False, f"stale: newest closed day is {m[1]} but it should be {want:%a %b %d} by now (report {latest.split('/')[-1]})"
     return True, f"{m[1]}: {m[2]} orders / ${m[3].rstrip(",.")}{' + ?' if unknown else ' (all amounts known)'} (read from {latest.split('/')[-1]}; a daily written line, not yet a ledger with per-brand rows or the '+ ?' split)"
 q("Is Averill's code live?", averill)
 q("What is left on Beaumont?", beaumont)

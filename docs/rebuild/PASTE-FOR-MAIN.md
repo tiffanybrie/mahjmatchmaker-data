@@ -94,3 +94,9 @@ HQ page 1796834345-a67f: the Google + Money card is computed live from money/* a
 - Indexing ledger still has no Dec 11 row (46h). h-indexing-dec11-missing still open (due Sun 10am).
 - 12 Days Day 1 (Dear Santa) still "review" at 1:25pm on its post day; her ask is on hq/now (social-review-dec09). If she approves late, it can still go out today.
 - Withdrawn: "Dec 11 money line missing". The morning report writes "SALES (Fri Dec 11 reconciled): 37 orders / $873.44"; my checks now accept that form (Q10 PASS).
+
+## SWEEP Sun Dec 13 10:10am ET
+- NOTHING from the laptop since Sat 6:26pm (no 8pm/10pm sales checks, no 12:04am close-out, no IG/partner runs). Dec 12 money is OPEN: 33 orders / $695.22 + 9 unknown (Bam Bird 2, Amanda Toppe 1, OMM 2, Anders Ruff 1, My Fair 1, Britt Mills 1, Mac+Miller 1); only Duet's 10:49pm email-only pass after 6:04pm. Needs a Marketplace + GoAffPro catch-up when the laptop is back, then close-out.
+- Indexing ledger now 66h without a row (h-indexing-dec11-missing due today 10am).
+- Google check prompt change still not drafted (b-google-task-screens, 22h).
+- Q10 now requires YESTERDAY's closed line after 1pm ET; it will FAIL at 1pm unless Dec 12 is closed in the morning report.
