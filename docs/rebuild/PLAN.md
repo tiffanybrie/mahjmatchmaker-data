@@ -53,4 +53,5 @@ Every sweep: `db_get hq/albums as_file` -> `MM_REPO=<live checkout>/ python3 scr
 | Walls backlog, 7 batches (docs/fym/BACKS-BACKLOG-PLAN.md), ledger + 48h stall alarm (backs_ledger.py) | rebuild | ledger live; building starts Sun Dec 13 10am ET, not before |
 | Every partner vs LIVE FYM (partner_fym_live.py), gap rows with owner/due, alarm | rebuild (check) / Main (bring-ins) | check live Dec 12; 62 gaps waiting for owners (h-partner-gaps-claim) |
 | 12 Days reels Days 1-6 v3 (cover intro + holiday end card), on HQ + review page | rebuild | DONE Dec 12 (live a05c80c41); Days 7-12 builder starts Sun Dec 13 10:35am ET (reminder trig_01QHThviHWhRopok4pXmpcZk), first due Fri Dec 18 |
+| 12 Days reels Days 7, 8, 10, 12 v4 (real album match cards; flip/wall rotate) | rebuild | DONE Dec 13 (live dad8e92e1); on HQ + review page. Days 9 + 11 wait on albums |
 | HQ videos are not storage: every HQ post video has a repo copy (hq_blob_backup.py; sweep: db_list posts as_file, run it; FAIL = copy the blob to assets/social/hq-blobs/<post-id>/ + INDEX.json, or add the repo path to config/hq-blob-files.json) | rebuild sweep | live Dec 12: PASS (45 posts) |

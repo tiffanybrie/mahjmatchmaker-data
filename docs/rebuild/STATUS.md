@@ -55,3 +55,4 @@
 - 2026-12-12T14:30Z SWEEP: Money follow-up (string missing[] → '?', gate rejects; HQ 1797085487-b055, live dbc04346c); indexing ledger RED 42h → h-indexing-dec11-missing; blobs PASS; Day 1 still in review (on hq/now).
 - 2026-12-12T18:30Z SWEEP: fixed my own registers crash (2 hand-off rows had string artifacts) + money-line regex for 'SALES (<day> reconciled)'; closed h-livecheck-dec11 (ran Dec 11+12); new blocked b-google-task-screens (Main); Day 1 still in review.
 - 2026-12-13T15:10Z SWEEP (covers 01:23Z + 14:23Z): laptop silent since Sat 6:26pm, Dec 12 money open (9 unknown); Q10 freshness added; money gate set-unknown rule retired; starting backs batches 0+1.
+- 2026-12-13T16:15Z Days 7/8/10/12 reels v4 on HQ + review page (live dad8e92e1); backs batches 0+1 waiting on network approval for brand stores/jsDelivr.
