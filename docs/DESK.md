@@ -7,6 +7,7 @@
 
 OPS: copy assets/launches/brewtifully-mahjong-mat-sleeksurface-made-in-usa-folkarts-autumn-love/ to Dropbox /Mahj Matchmaker Albums/New releases/Brewtifully/ today (launch watch Nov 19 9:15am)
 OPS: copy assets/launches/oh-my-mahjong-year-of-the-goat-collection/ to Dropbox /Mahj Matchmaker Albums/New releases/Oh My Mahjong/ today (Mahji Mentor check Tue 12/8: Year of the Goat Heirloom, preorder opens Thu 12/10 10am CT; 17 photos, flat renders may be swapped for photoshoot images later)
+- OPS: copy assets/launches/omm-loveshackfancy-restock/ to Dropbox /Mahj Matchmaker Albums/New releases/Oh My Mahjong/ today (LSF x OMM Coquette tiles, Fleur mat, Amour bag; on store as LSF Preorder Dec 14, back Wed Dec 16 10am CT; 14 photos; Mahji Mentor check Dec 14)
 
 Rewritten nightly by the end-of-day desk cleanup (9:23pm ET; last rewritten Sun Dec 13 night (no Sat Dec 12 night rewrite was committed; this one covers Dec 12-13)). The morning HQ cleanup (6:47am ET) reads it. Rules: CLAUDE.md ("THE DESK"), docs/CHATS.md. During the day, when an agent stops, Chrome drops or a QA stalls, add the item here right away with its next step.
 
