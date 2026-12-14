@@ -3,22 +3,74 @@
  "this_week": [
   {
    "partner": true,
-   "found": "2026-12-11T18:45",
-   "date": "2026-12-13",
-   "day": "Sun 12/13",
-   "time": "Sun 12/13 10am",
-   "brand": "Sunday Mahjong",
-   "urgency": "NOW",
+   "urgency": "SOON",
+   "found": "2026-12-14T09:40",
+   "date": "2026-12-16",
+   "day": "Wed 12/16",
+   "time": "Wed 12/16 10am CT",
+   "brand": "Oh My Mahjong",
+   "restock": true,
    "tag": "tiles",
-   "what": "Sunday Tiles restock Sunday 12/13 at 10am: a small restock, aimed to ship by 12/17. Next restock expected late January or early February.",
-   "buy": "https://sundaymahjong.com/products/sunday-tile-set-1",
-   "url": "https://sundaymahjong.com/products/sunday-tile-set-1",
-   "source": "brand email Fri 12/11",
-   "source_kind": "email",
-   "img": "https://cdn.shopify.com/s/files/1/0946/7458/3873/files/Sunday-Mahjong-Sunday-Set-16.jpg?v=1763160080"
+   "what": "The LoveShackFancy x Oh My Mahjong collection is coming back in stock Wednesday 12/16 at 10am CT. Set your alarms!",
+   "buy": "https://www.ohmymahjong.com/collections/loveshackfancy-x-omm",
+   "url": "https://www.ohmymahjong.com/collections/loveshackfancy-x-omm",
+   "source": "IG reel",
+   "source_kind": "social",
+   "source_link": "https://www.instagram.com/reel/Dg7nli2yj83/",
+   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/omm-loveshackfancy-restock/reel-thumb-2026-12-14.jpg"
+  },
+  {
+   "partner": true,
+   "found": "2026-12-14T18:35",
+   "urgency": "NOW",
+   "date": "2026-12-16",
+   "day": "Wed 12/16",
+   "time": "Wed 12/16 10am ET",
+   "brand": "Sunday Mahjong",
+   "tag": "tiles",
+   "restock": true,
+   "what": "Small restock of Sunday Blues tiles Wednesday 12/16 at 10am ET. One more restock is planned for late January, then Sunday Blues retires. Set your alarms!",
+   "buy": "https://sundaymahjong.com/products/sunday-blues-tile-set",
+   "url": "https://sundaymahjong.com/products/sunday-blues-tile-set",
+   "source": "brand email",
+   "source_kind": "email"
   }
  ],
  "coming_soon": [
+  {
+   "partner": true,
+   "urgency": "LATER",
+   "found": "2026-12-14T12:55",
+   "date": "",
+   "day": "",
+   "time": "No date yet",
+   "brand": "Mahj Mood",
+   "new": true,
+   "tag": "tiles",
+   "buy": "https://mahjmood.com",
+   "url": "https://mahjmood.com",
+   "source": "IG story",
+   "source_kind": "social",
+   "source_link": "https://www.instagram.com/stories/mahj_mood/",
+   "what": "Mahj Mood is working on a new set of ivory tiles and asked fans how thick they should be. No name or date yet."
+  },
+  {
+   "partner": true,
+   "urgency": "LATER",
+   "found": "2026-12-14T12:55",
+   "date": "",
+   "day": "",
+   "time": "No date yet",
+   "brand": "Mahj Mood",
+   "new": true,
+   "tag": "collab",
+   "buy": "https://mahjmood.com",
+   "url": "https://mahjmood.com",
+   "source": "IG story",
+   "source_kind": "social",
+   "source_link": "https://www.instagram.com/stories/mahj_mood/",
+   "what": "Mahj Mood teased a collab with Mahjong & Mulligans, a golf-themed design. No name or date yet."
+  },
   {
    "partner": true,
    "urgency": "SOON",
@@ -118,23 +170,6 @@
    "source": "IG reel Wed 12/9",
    "source_kind": "social",
    "source_link": "https://www.instagram.com/reel/DgvKdQMxjjK/"
-  },
-  {
-   "partner": true,
-   "urgency": "LATER",
-   "found": "2026-12-09T18:35",
-   "date": "",
-   "day": "",
-   "time": "No date yet",
-   "brand": "Anders Ruff",
-   "new": true,
-   "tag": "tiles",
-   "what": "A new mahjong collection with a cute paw-print theme is coming. No name or date yet.",
-   "buy": "https://shop.andersruff.com",
-   "url": "https://shop.andersruff.com",
-   "source": "IG reel Mon 12/7",
-   "source_kind": "social",
-   "source_link": "https://www.instagram.com/reel/Dgps5qdsTMD/"
   },
   {
    "partner": true,
@@ -449,9 +484,240 @@
    "source": "IG story Fri 12/11",
    "source_kind": "social",
    "source_link": "https://www.instagram.com/stories/mahj_mood/"
+  },
+  {
+   "partner": true,
+   "found": "2026-12-14T18:35",
+   "urgency": "SOON",
+   "date": "2026-12-18",
+   "day": "Fri 12/18",
+   "time": "Fri 12/18 1:30pm CT (Collector's List early access; reveal Tue 12/15)",
+   "brand": "Maison Mahj",
+   "tag": "tiles",
+   "new": true,
+   "what": "Two Around the World destinations, Paris and New York, are returning in a limited run. Collector's List members get access Fri 12/18 at 1:30pm CT, before the public; the full reveal is Tue 12/15.",
+   "buy": "https://www.maisonmahj.com/collections/maison-mahj",
+   "url": "https://www.instagram.com/p/Dg8nOe8F_yN/",
+   "source": "brand email + IG",
+   "source_kind": "email"
+  },
+  {
+   "partner": true,
+   "found": "2026-12-14T18:35",
+   "urgency": "LATER",
+   "date": null,
+   "day": "",
+   "time": "January",
+   "brand": "Bam Bird Boutique",
+   "tag": "tiles",
+   "new": true,
+   "what": "Bam Bird says a new tile collection and a new table game arrive in January (no names yet). Classic Teal & Lavender, Classic Travel, East Meets West Tortoise and MCM Navy tile sets are due back in January too.",
+   "buy": "https://www.bambirdboutique.com",
+   "url": "https://www.instagram.com/reel/Dg8m87LAdVC/",
+   "source": "IG reel Mon 12/14",
+   "source_kind": "social"
+  },
+  {
+   "partner": true,
+   "found": "2026-12-14T18:35",
+   "urgency": "LATER",
+   "date": null,
+   "day": "",
+   "time": "Hoped first week of January",
+   "brand": "Mac + Miller Mahjong",
+   "tag": "tiles",
+   "new": true,
+   "what": "Golden Heirloom Travel tiles are coming, hoped for the first week of January (in-stock notifications open). Laissez Bon Temps Rouler is being restocked and Ember Fire is back for a second batch, no dates given.",
+   "buy": "https://macandmillermahjong.com",
+   "url": "https://www.instagram.com/p/Dg7wiXeTSNP/",
+   "source": "IG post Mon 12/14",
+   "source_kind": "social"
+  },
+  {
+   "partner": true,
+   "found": "2026-12-14T18:35",
+   "urgency": "LATER",
+   "date": null,
+   "day": "",
+   "time": "No date yet (early 2027)",
+   "brand": "Let's Mahj On",
+   "tag": "mat",
+   "new": true,
+   "what": "Let's Get Sweet is coming in early 2027. No date yet.",
+   "buy": "https://www.letsmahj-on.com",
+   "url": "https://www.instagram.com/reel/Dg8n1NCyqry/",
+   "source": "IG reel Mon 12/14",
+   "source_kind": "social"
   }
  ],
  "just_dropped": [
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-14T18:24",
+   "date": "2026-12-14",
+   "day": "Mon 12/14",
+   "time": "LIVE now",
+   "brand": "Britt Mills",
+   "what": "New mats on their site: Charcoal Blooms Desk Mat, Charcoal Blooms Leatherette Mat, Everly Leatherette Mat, Grace Leatherette Mat.",
+   "tag": "mat",
+   "new": true,
+   "buy": "https://brittmillsdesign.com/products/charcoal-blooms-desk-mat",
+   "url": "https://brittmillsdesign.com/products/charcoal-blooms-desk-mat",
+   "img": "https://cdn.shopify.com/s/files/1/1184/0004/files/8062820673475409350_2048.jpg?v=1797277836",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "brand_watch_autoadd (store read, no judgement step)",
+   "handles": [
+    "charcoal-blooms-desk-mat",
+    "charcoal-blooms-leatherette-mahjong-mat",
+    "everly-leatherette-mahjong-mat",
+    "grace-leatherette-mahjong-mat"
+   ]
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-14T13:25",
+   "date": "2026-12-14",
+   "day": "Mon 12/14",
+   "time": "LIVE now",
+   "brand": "Amahj",
+   "what": "New on their site: Primary Signature Rummy Tile Set.",
+   "tag": "tiles",
+   "new": true,
+   "buy": "https://amahjline.com/products/primary-signature-rummy-tile-set",
+   "url": "https://amahjline.com/products/primary-signature-rummy-tile-set",
+   "img": "https://cdn.shopify.com/s/files/1/0675/3805/9486/files/IMG_2261.jpg?v=1797269740",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "brand_watch_autoadd (store read, no judgement step)",
+   "handles": [
+    "primary-signature-rummy-tile-set"
+   ]
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-14T13:25",
+   "date": "2026-12-14",
+   "day": "Mon 12/14",
+   "time": "Preorder",
+   "brand": "Oh My Mahjong",
+   "what": "New pieces on their site: LSF Coquette Tiles, LSF Fleur Mat.",
+   "tag": "tiles",
+   "new": true,
+   "buy": "https://www.ohmymahjong.com/products/loveshackfancy-coquette-mahjong-tiles",
+   "url": "https://www.ohmymahjong.com/products/loveshackfancy-coquette-mahjong-tiles",
+   "img": "https://cdn.shopify.com/s/files/1/0680/9639/3500/files/lsf-coquette-mahjong-tiles-5550117.jpg?v=1790357592",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "brand_watch_autoadd (store read, no judgement step)",
+   "handles": [
+    "loveshackfancy-coquette-mahjong-tiles",
+    "loveshackfancy-fleur-mahjong-mat"
+   ]
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-14T09:40",
+   "date": "2026-12-14",
+   "day": "Mon 12/14",
+   "time": "Back in stock now",
+   "brand": "Averill",
+   "restock": true,
+   "tag": "tiles",
+   "what": "The Averill Mahjong Set, Monet's Garden is back in stock.",
+   "buy": "https://www.averillmahjong.com/products/monets-garden",
+   "url": "https://www.averillmahjong.com/products/monets-garden",
+   "source": "store",
+   "source_kind": "store"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-13T12:45",
+   "date": "2026-12-14",
+   "day": "Mon 12/14",
+   "time": "Mon 12/14 (insiders)",
+   "brand": "Anders Ruff",
+   "new": true,
+   "tag": "tiles",
+   "what": "Puppy Love, a new collection from Anders Ruff, is open to their insiders as of Mon 12/14 (free sign-up on their site). Public timing not announced.",
+   "buy": "https://shop.andersruff.com",
+   "url": "https://shop.andersruff.com",
+   "source": "IG story",
+   "source_kind": "social",
+   "source_link": "https://www.instagram.com/stories/andersruffdesignco/",
+   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/anders-ruff-puppy-love/story-puppy-love-insiders-2026-12-13.jpg",
+   "history": [
+    {
+     "found": "2026-12-09T18:35",
+     "what": "A new mahjong collection with a cute paw-print theme is coming. No name or date yet."
+    }
+   ]
+  },
+  {
+   "partner": true,
+   "found": "2026-12-11T18:45",
+   "date": "2026-12-13",
+   "day": "Sun 12/13",
+   "time": "LIVE now",
+   "brand": "Sunday Mahjong",
+   "urgency": "NOW",
+   "tag": "tiles",
+   "what": "Sunday Tiles small restock went live Sun 12/13 at 10am, aimed to ship by 12/17. Next restock expected late January or early February.",
+   "buy": "https://sundaymahjong.com/products/sunday-tile-set-1",
+   "url": "https://sundaymahjong.com/products/sunday-tile-set-1",
+   "source": "brand email Fri 12/11",
+   "source_kind": "email",
+   "img": "https://cdn.shopify.com/s/files/1/0946/7458/3873/files/Sunday-Mahjong-Sunday-Set-16.jpg?v=1763160080"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-13T18:25",
+   "date": "2026-12-13",
+   "day": "Sun 12/13",
+   "time": "LIVE now",
+   "brand": "Let's Be Besties",
+   "what": "New mat on their site: Cherry Me Away.",
+   "tag": "mat",
+   "new": true,
+   "buy": "https://letsbebesties.com/products/cherry-me-away-mahjong-mat",
+   "url": "https://letsbebesties.com/products/cherry-me-away-mahjong-mat",
+   "img": "https://cdn.shopify.com/s/files/1/0717/6178/9088/files/Cherry_Me_Away_33_small_file.png?v=1797202551",
+   "source": "store",
+   "source_kind": "store",
+   "handles": [
+    "cherry-me-away-mahjong-mat"
+   ]
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-13T18:25",
+   "date": "2026-12-13",
+   "day": "Sun 12/13",
+   "time": "LIVE now",
+   "brand": "Let's Mahj On",
+   "what": "New mats on their site: White Sailboats, Pickle Ball, Pink Gingham and Tennis in Paradise.",
+   "tag": "mat",
+   "new": true,
+   "buy": "https://www.letsmahj-on.com/products/white-sailboats",
+   "url": "https://www.letsmahj-on.com/products/white-sailboats",
+   "img": "https://cdn.shopify.com/s/files/1/0599/5475/7737/files/Screenshot2026-12-03at3.14.25PM.png?v=1796401186",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "brand_watch_autoadd (store read, no judgement step)",
+   "handles": [
+    "white-sailboats",
+    "pickle-ball-mahjong-mat",
+    "pink-gingham-mahjong-mat",
+    "pool-pawty-mahjong-mat-copy"
+   ]
+  },
   {
    "partner": true,
    "urgency": "NOW",
@@ -1642,153 +1908,6 @@
   {
    "partner": true,
    "urgency": "NOW",
-   "found": "2026-12-05T12:12",
-   "date": "2026-12-05",
-   "day": "Sat 12/5",
-   "time": "LIVE now",
-   "brand": "Brewtifully",
-   "what": "New on their site: Mat SleekSurface (Made in USA) Sugar Cookie Valentine- Mille color ways.",
-   "tag": "mat",
-   "new": true,
-   "buy": "https://shop.brewtifully.com/products/mahjong-mat-sleeksurface-made-in-usa-sugar-cookies-on-pink",
-   "url": "https://shop.brewtifully.com/products/mahjong-mat-sleeksurface-made-in-usa-sugar-cookies-on-pink",
-   "img": "https://cdn.shopify.com/s/files/1/0558/4850/1302/files/4350c00263e0ad29eb58df3f0a62d7d1.jpg?v=1796488386",
-   "source": "store",
-   "source_kind": "store",
-   "added_by": "brand_watch_autoadd (store read, no judgement step)",
-   "handles": [
-    "mahjong-mat-sleeksurface-made-in-usa-sugar-cookies-on-pink"
-   ]
-  },
-  {
-   "partner": true,
-   "urgency": "NOW",
-   "found": "2026-12-05T08:30",
-   "date": "2026-12-05",
-   "day": "Sat 12/5",
-   "time": "LIVE now",
-   "brand": "Brewtifully",
-   "what": "New on their site: Mat Flourish- multiple color-ways and substrates.",
-   "tag": "mat",
-   "new": true,
-   "buy": "https://shop.brewtifully.com/products/mahjong-mat-sleeksurface-made-in-usa-flourish-multiple-colorways",
-   "url": "https://shop.brewtifully.com/products/mahjong-mat-sleeksurface-made-in-usa-flourish-multiple-colorways",
-   "img": "https://cdn.shopify.com/s/files/1/0558/4850/1302/files/63fe49cde40b7722b806a09391ade56a.jpg?v=1796454547",
-   "source": "store",
-   "source_kind": "store",
-   "added_by": "brand_watch_autoadd (store read, no judgement step)",
-   "handles": [
-    "mahjong-mat-sleeksurface-made-in-usa-flourish-multiple-colorways"
-   ]
-  },
-  {
-   "partner": true,
-   "urgency": "NOW",
-   "found": "2026-11-30T12:45",
-   "date": "2026-12-05",
-   "day": "Sat 12/5",
-   "brand": "Maison Mahj",
-   "new": true,
-   "what": "Around the World, a complete travel mahjong collection packed in a tote, is out now. It is a limited drop that went out in stages Sat 12/5 and Sun 12/6, and it is expected to ship in late December.",
-   "tag": "tiles",
-   "buy": "",
-   "url": "https://www.maisonmahj.com/collections/maison-mahj",
-   "source": "Maison Mahj email Mon 11/30",
-   "source_link": "https://www.instagram.com/reel/DgXiuiDBHBM/",
-   "source_kind": "email",
-   "time": "Out now, limited drop"
-  },
-  {
-   "partner": true,
-   "urgency": "NOW",
-   "found": "2026-12-05T08:35",
-   "date": "2026-12-05",
-   "day": "Sat 12/5",
-   "time": "In stock now",
-   "brand": "Charleston Mahjong Club",
-   "what": "The Après Ski Club Travel Bundle ($375) is in stock now.",
-   "tag": "travel set",
-   "new": false,
-   "buy": "https://www.charlestonmahjongclub.com/products/the-apres-ski-club-travel-bundle",
-   "url": "https://www.charlestonmahjongclub.com/products/the-apres-ski-club-travel-bundle",
-   "source": "IG story Sat 12/5 + store",
-   "source_kind": "store",
-   "history": [
-    {
-     "found": "2026-12-01T09:40",
-     "what": "Preorder open: the Après Ski Club travel bundle."
-    }
-   ],
-   "img": "assets/launches/charleston-apres-ski-travel-bundle/story-2026-12-05-0830.png",
-   "restock": true
-  },
-  {
-   "partner": true,
-   "found": "2026-12-05T13:40",
-   "urgency": "NOW",
-   "date": "2026-12-05",
-   "day": "Sat 12/5",
-   "time": "Live now (preorder)",
-   "brand": "YOLO Mahjong",
-   "what": "Journey to the West tiles (second allocation) and the Journey to the West 31.5in mat are open for preorder. Estimated delivery January 2027.",
-   "tag": "tiles",
-   "restock": true,
-   "buy": "https://yolomahjong.com/products/journey-to-the-west-collection-mahjong-tiles",
-   "url": "https://www.instagram.com/reel/DgjI9muzTcs/",
-   "source": "IG reel Fri 12/4 + store",
-   "source_kind": "social"
-  },
-  {
-   "partner": true,
-   "found": "2026-12-05T13:40",
-   "urgency": "NOW",
-   "date": "2026-12-05",
-   "day": "Sat 12/5",
-   "time": "Live now",
-   "brand": "Mini Mahjer",
-   "what": "Complete Travel Bundles are back in stock: Bubbles & Bows, Ski, Beach, Rookie, Woodlands, Rackin' Rosie and OG editions.",
-   "tag": "tiles",
-   "restock": true,
-   "buy": "https://minimahjer.com/products/ski-travel-bundle",
-   "url": "https://minimahjer.com/products/ski-travel-bundle",
-   "source": "store",
-   "source_kind": "store"
-  },
-  {
-   "partner": true,
-   "found": "2026-12-05T13:40",
-   "urgency": "NOW",
-   "date": "2026-12-05",
-   "day": "Sat 12/5",
-   "time": "Live now",
-   "brand": "Let's Be Besties",
-   "what": "New El Tigre Lillian Claire Designs Artist Mahjong Mat is on the store.",
-   "tag": "mat",
-   "new": true,
-   "buy": "https://letsbebesties.com/products/el-tigre-lillian-claire-designs-artist-mahjong-mat",
-   "url": "https://letsbebesties.com/products/el-tigre-lillian-claire-designs-artist-mahjong-mat",
-   "source": "store",
-   "source_kind": "store"
-  },
-  {
-   "partner": true,
-   "found": "2026-12-05T13:40",
-   "urgency": "NOW",
-   "date": "2026-12-05",
-   "day": "Sat 12/5",
-   "time": "Live now",
-   "brand": "Brewtifully",
-   "what": "Five new colorways of the Flourish mat design, in every substrate and size, made to order for Christmas delivery.",
-   "tag": "mat",
-   "new": true,
-   "buy": "https://brewtifully.com",
-   "url": "https://www.instagram.com/reel/DgjxnUFgKxT/",
-   "source": "IG reel Sat 12/5",
-   "source_kind": "social"
-  },
-  {
-   "partner": true,
-   "urgency": "NOW",
    "found": "2026-12-08T18:40",
    "day": "Tue 12/8",
    "date": "2026-12-08",
@@ -1818,9 +1937,60 @@
    "img": "https://cdn.shopify.com/s/files/1/0812/7230/8004/files/Colorful_Wavy_Sunburst_Wheel.png?v=1796761865",
    "source": "store watch",
    "source_kind": "store"
+  },
+  {
+   "partner": true,
+   "found": "2026-12-14T18:35",
+   "urgency": "NOW",
+   "date": "2026-12-14",
+   "day": "Mon 12/14",
+   "time": "Preorder open",
+   "brand": "Sweet Jojo Mahjong",
+   "tag": "rack",
+   "new": true,
+   "what": "(20in.) White Wooden Mahjong Racks with Pushers and Travel Bag, set of 4, is open for preorder.",
+   "buy": "https://sweetjojomahjong.com/products/20in-white-wooden-mahjong-racks-with-pushers-travel-bag-set-of-4",
+   "url": "https://sweetjojomahjong.com/products/20in-white-wooden-mahjong-racks-with-pushers-travel-bag-set-of-4",
+   "img": "https://cdn.shopify.com/s/files/1/0703/0685/7037/files/WH_MahjRack20_MAIN_LARGE_b560cd90-b1b2-4b71-92a4-489115b76148.jpg?v=1781616100",
+   "source": "store",
+   "source_kind": "store"
+  },
+  {
+   "partner": true,
+   "found": "2026-12-14T18:35",
+   "urgency": "NOW",
+   "date": "2026-12-14",
+   "day": "Mon 12/14",
+   "time": "Back in stock",
+   "brand": "Mini Mahjer",
+   "tag": "travel tiles",
+   "restock": true,
+   "what": "The Complete Travel Bundle in the Ski Edition and the Beach Edition are back in stock.",
+   "buy": "https://minimahjer.com/products/ski-travel-bundle",
+   "url": "https://minimahjer.com/products/ski-travel-bundle",
+   "img": "https://cdn.shopify.com/s/files/1/0715/2808/7772/files/mini-mahjer-complete-travel-bundle-ski-edition.png?v=1789532002",
+   "source": "store",
+   "source_kind": "store"
   }
  ],
  "sales": [
+  {
+   "brand": "Sweet Jojo Mahjong",
+   "partner": true,
+   "approved": null,
+   "hidden": false,
+   "tag": "sale",
+   "what": "The Mint Green Royal Palm tile set is $199.99 (regularly $249.99), and code MAHJMATCH takes another 10% off, for $179.99. Orders placed by 12/17 arrive before Christmas.",
+   "day": "Mon 12/14",
+   "time": "Mon 12/14 9am ET through Thu 12/17 9am ET",
+   "ends": "2026-12-17",
+   "date": "2026-12-14",
+   "found": "2026-12-14T09:40",
+   "urgency": "NOW",
+   "source": "brand email Mon 12/14",
+   "source_kind": "email",
+   "buy": "https://sweetjojomahjong.com/products/mint-green-royal-palm-collection-american-mahjong-tile-set-160pc"
+  },
   {
    "brand": "Lemondrop Mahjong Co.",
    "partner": true,
@@ -1836,25 +2006,6 @@
    "source": "brand email Wed 12/9",
    "source_kind": "email",
    "buy": "https://lemondropmahjongco.com/products/merry-magnolia-mat"
-  },
-  {
-   "brand": "Brewtifully",
-   "partner": true,
-   "approved": true,
-   "hidden": false,
-   "bf": false,
-   "tag": "sale",
-   "what": "The Secret Tile Society sale on hand-painted mats, and full-size tiles are on sale (discount shows in the cart).",
-   "day": "Thu 11/26",
-   "time": "through Sat 12/12",
-   "ends": "2026-12-12",
-   "date": "2026-11-30",
-   "found": "2026-11-30T12:44",
-   "source": "store homepage, Main sweep Mon 11/30",
-   "source_kind": "store",
-   "buy": "https://shop.brewtifully.com",
-   "nocode": true,
-   "save_note": "Whether MAHJMATCH works on top of this sale is not confirmed. Shop through our link."
   },
   {
    "tag": "sale",
@@ -1913,26 +2064,6 @@
    "save_note": "ROYAL20 and MAHJMATCH don't both go on one order; use whichever saves more. Shop through our link."
   },
   {
-   "brand": "Sweet Jojo Mahjong",
-   "partner": true,
-   "approved": true,
-   "hidden": false,
-   "tag": "sale",
-   "what": "Holiday sale: 15% off sitewide with Sweet Jojo's code HOLIDAY15, through Sun 12/13 at 9am ET. Guaranteed Christmas delivery applies to in-stock items only, not pre-sale items.",
-   "day": "Mon 12/7",
-   "time": "through Sun 12/13, 9am ET",
-   "ends": "2026-12-13",
-   "date": "2026-12-07",
-   "found": "2026-12-07T13:40",
-   "source": "affiliate email Mon 12/7 9:37am (Riley) + store homepage",
-   "source_kind": "email",
-   "buy": "https://sweetjojomahjong.com/?sca_ref=12665306.DKXh0PCIjG055V",
-   "nocode": true,
-   "url": "https://sweetjojomahjong.com/?sca_ref=12665306.DKXh0PCIjG055V",
-   "order": 95,
-   "affiliate_terms": "HOLIDAY15 does not combine with MAHJMATCH; our affiliate link still earns commission (Riley's email Dec 7)."
-  },
-  {
    "brand": "Let's Mahj On",
    "partner": true,
    "approved": null,
@@ -1967,23 +2098,6 @@
    "approved": true,
    "ends": "2026-12-15",
    "moved_why": "Dec 8 Tiffany: a daily-surprise promotion is a sale, not a new drop"
-  },
-  {
-   "brand": "Mahjong by SI",
-   "partner": true,
-   "hidden": false,
-   "tag": "sale",
-   "what": "A Little Extra Mahj flash sale: 25% off all in-stock mats for 48 hours, applied automatically at checkout. Mats only, can't be combined with other offers.",
-   "day": "Fri 12/11",
-   "time": "Fri 12/11 7am ET to Sun 12/13 7am ET",
-   "ends": "2026-12-13",
-   "date": "2026-12-11",
-   "found": "2026-12-09T13:50",
-   "source": "brand email Fri 12/11",
-   "source_link": "https://www.instagram.com/p/DgvJegIFsha/",
-   "source_kind": "email",
-   "buy": "https://www.mahjongbysi.com",
-   "nocode": true
   }
  ],
  "nonpartners": [
@@ -2115,7 +2229,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-12T12:55",
+ "updated": "2026-12-14T18:35",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
@@ -2133,6 +2247,33 @@
  ],
  "_order_note": "`order` (Nov 22 2026) sorts brand cards inside a section, low first; items without it are 50 and keep the builder's usual order. Black Friday: 11-19 = MAHJMATCH works on top of the sale, 21-29 = not confirmed yet, 31-39 = the brand has no working MAHJMATCH code yet, 90 = the sale does not stack with MAHJMATCH (bottom). Give every new Black Friday item one of these.",
  "auto": [
+  {
+   "date": "2026-12-13",
+   "brand": "Mac + Miller Mahjong",
+   "partner": true,
+   "kind": "collab",
+   "what": "It’s been so much fun spreading holiday cheer, collaborating with affiliates and wholesale partners for their giveaways! At the end of this week, there will be ",
+   "url": "https://www.instagram.com/p/Dg5-YBNTLch/",
+   "src": "instagram"
+  },
+  {
+   "date": "2026-12-13",
+   "brand": "rebecca illustrated",
+   "partner": true,
+   "kind": "sale",
+   "what": "The Fashionably Late Christmas Sale continues 🎨 \n\nDAY TWO IS LIVE: Buy one watercolor paint set, get one FREE, today only. \n\nOne for under the tree, one for you",
+   "url": "https://www.instagram.com/p/Dg5FnvyHaDc/",
+   "src": "instagram"
+  },
+  {
+   "date": "2026-12-12",
+   "brand": "Tigre de Tartán",
+   "partner": true,
+   "kind": "launch",
+   "what": "Chestnut hue and brown stripes. The scalamandre x tigre_de_tartan collection is live now.",
+   "url": "https://www.instagram.com/reel/Dg3ZOc_Ps1q/",
+   "src": "instagram"
+  },
   {
    "date": "2026-12-12",
    "brand": "Mah Jongg Maven",
@@ -2157,6 +2298,33 @@
    "partner": true,
    "kind": "sale",
    "what": "🎁 Our Holiday Sale ends tomorrow morning!\n\nThere's still time to pick out a gift for the Mahjong lover on your list. Shop colorful tile sets, matching mats, and",
+   "url": "https://www.instagram.com/p/Dg21XzRT47H/",
+   "src": "instagram"
+  },
+  {
+   "date": "2026-12-12",
+   "brand": "mah jongg maven",
+   "partner": true,
+   "kind": "drop date",
+   "what": "FINAL CHRISTMAS GIVEAWAY\n\nFor the 12th Day of Christmas, Mah Jongg Maven Gave to Me... Our NEW Pink Leopard Tile Set with Jewel Tone Ink!\n\nTo Enter This Giveawa",
+   "url": "https://www.instagram.com/p/Dga4cN7MXaW/",
+   "src": "instagram"
+  },
+  {
+   "date": "2026-12-12",
+   "brand": "rebecca illustrated",
+   "partner": true,
+   "kind": "sale",
+   "what": "Introducing the Fashionably Late Christmas Sale!\nI was so busy working Black Friday that I forgot to shop myself… anyone else?! In honor of fashionably late sho",
+   "url": "https://www.instagram.com/p/Dg2bu6YndQO/",
+   "src": "instagram"
+  },
+  {
+   "date": "2026-12-12",
+   "brand": "sweet jojo mahjong",
+   "partner": true,
+   "kind": "sale",
+   "what": "Our Holiday Sale ends tomorrow morning! There's still time to pick out a gift for the Mahjong lover on your list. Shop colorful tile sets, matching mats, and ac",
    "url": "https://www.instagram.com/p/Dg21XzRT47H/",
    "src": "instagram"
   },
@@ -2198,12 +2366,12 @@
   },
   {
    "date": "2026-12-11",
-   "brand": "Mahj Mood",
+   "brand": "mah jongg maven",
    "partner": true,
-   "kind": "launch",
-   "what": "Fall Fling Mat",
-   "url": "https://mahjmood.com/products/fall-fling-mat",
-   "src": "store"
+   "kind": "drop date",
+   "what": "12 Days of Christmas Day 11\n\nFor the 11th Day of Christmas, Mah Jongg Maven Gave to Me... The Royal Purple Jelly Tile Set with Jewel Tone Ink!\n\nTo Enter This Gi",
+   "url": "https://www.instagram.com/p/Dga4XKCsUEQ/",
+   "src": "instagram"
   },
   {
    "date": "2026-12-10",
@@ -2217,6 +2385,15 @@
   {
    "date": "2026-12-10",
    "brand": "Rebecca Illustrated",
+   "partner": true,
+   "kind": "sale",
+   "what": "Good taste deserves a little extra. ✨\nFor two days only, enjoy up to $75 extra on us when you purchase a Rebecca Illustrated gift card.\nA gift for them (or your",
+   "url": "https://www.instagram.com/reel/DgxdqQ8B7LI/",
+   "src": "instagram"
+  },
+  {
+   "date": "2026-12-10",
+   "brand": "rebecca illustrated",
    "partner": true,
    "kind": "sale",
    "what": "Good taste deserves a little extra. ✨\nFor two days only, enjoy up to $75 extra on us when you purchase a Rebecca Illustrated gift card.\nA gift for them (or your",
@@ -2269,6 +2446,15 @@
    "src": "instagram"
   },
   {
+   "date": "2026-12-09",
+   "brand": "betty june & jeannette",
+   "partner": true,
+   "kind": "sale",
+   "what": "One last game before these designs retire 🀄️✨ We’re saying goodbye to a few of our mahjong mats and giving them a little send-off with a sale. If you’ve had you",
+   "url": "https://www.instagram.com/reel/DgtQVeexd3s/",
+   "src": "instagram"
+  },
+  {
    "date": "2026-12-08",
    "brand": "The Mahjong House",
    "partner": true,
@@ -2284,78 +2470,6 @@
    "kind": "sale",
    "what": "Too many beauties to choose just one. Buy 2 and get 1 50% off now through 12/31😻#mahjong #mahj #mahjongmat #mahjong🀄️ #mahjonggirls",
    "url": "https://www.instagram.com/reel/Dgst4zay8dy/",
-   "src": "instagram"
-  },
-  {
-   "date": "2026-12-08",
-   "brand": "Brewtifully",
-   "partner": true,
-   "kind": "launch",
-   "what": "Mahjong Mat Woodlands Lore -sleek Neoprene",
-   "url": "https://shop.brewtifully.com/products/mahjong-mat-woodlands-lore-copy",
-   "src": "store"
-  },
-  {
-   "date": "2026-12-07",
-   "brand": "Charleston Mahjong Club",
-   "partner": true,
-   "kind": "sale",
-   "what": "DAY 4 OF MAHJ-MAS (DEC 7th): 15% OFF all tablecloths, December 7th only.",
-   "url": "https://www.instagram.com/p/DgoDJweuHEi/",
-   "src": "instagram"
-  },
-  {
-   "date": "2026-12-07",
-   "brand": "Mah Jongg Maven",
-   "partner": true,
-   "kind": "drop date",
-   "what": "❋ 12 Days of Christmas Day 7 ❋🎄🎁✨☃️🎄🧣\n\nFor the 7th Day of Christmas, Mah Jongg Maven Gave to Me... The NEW Raspberry Sparkle Two Layer! ✨\n\nTo Enter This Giveawa",
-   "url": "https://www.instagram.com/p/Dga34x2smxR/",
-   "src": "instagram"
-  },
-  {
-   "date": "2026-12-07",
-   "brand": "Sweet Jojo Mahjong",
-   "partner": true,
-   "kind": "sale",
-   "what": "Let the holiday festivities begin! ✨🎁\n\nGive the gift of Mahjong this holiday season and enjoy 15% OFF SITEWIDE + GUARANTEED DELIVERY BEFORE CHRISTMAS!\n\n🚨 IMPORT",
-   "url": "https://www.instagram.com/p/DgpoT6zI19n/",
-   "src": "instagram"
-  },
-  {
-   "date": "2026-12-07",
-   "brand": "Middle & Main Mahjong",
-   "partner": true,
-   "kind": "launch",
-   "what": "The holidays are officially here! Our festive cocktail napkins are here to help you celebrate! Happy Hostessing!",
-   "url": "https://www.instagram.com/p/DgpZu_ZMk9j/",
-   "src": "instagram"
-  },
-  {
-   "date": "2026-12-07",
-   "brand": "Let's Mahj On",
-   "partner": true,
-   "kind": "sale",
-   "what": "2026 Mahj Gift Guide; use HOLIDAY15 for 15% off your order.",
-   "url": "https://www.instagram.com/p/Dgp7McKlBse/",
-   "src": "instagram"
-  },
-  {
-   "date": "2026-12-07",
-   "brand": "Lemondrop Mahjong Co.",
-   "partner": true,
-   "kind": "launch",
-   "what": "Merry Magnolia Mat",
-   "url": "https://lemondropmahjongco.com/products/merry-magnolia-mat",
-   "src": "store"
-  },
-  {
-   "date": "2026-12-06",
-   "brand": "Mah Jongg Maven",
-   "partner": true,
-   "kind": "drop date",
-   "what": "❋ 12 Days of Christmas Day 6 ❋🎄🎁✨☃️🎄🧣\n\nFor the 6th Day of Christmas, Mah Jongg Maven Gave to Me... The Brown Leopard Tile Set with Primary Ink!✨\n\nTo Enter This ",
-   "url": "https://www.instagram.com/p/Dga3x6BMUWf/",
    "src": "instagram"
   },
   {
@@ -2465,12 +2579,48 @@
    "kind": "sale"
   },
   {
+   "date": "2026-12-14",
+   "brand": "Mahjong Studios",
+   "partner": true,
+   "kind": "launch",
+   "what": "OPEN BOX - Mahjong Studios – American Mahjong Tile Set",
+   "url": "https://mahjongstudios.com/products/open-box-mahjong-studios-american-mahjong-tile-set",
+   "src": "store"
+  },
+  {
+   "date": "2026-12-14",
+   "brand": "Splash of Color",
+   "partner": true,
+   "kind": "launch",
+   "what": "5 new listings: Drowsy Doxie Tea Time Paws And Posh Mahjong Mat Slee kSurface; Preppy Paws And Tea Time Mahjong Mat Sleek Surface; Posh Pearls And Furry Friends Dog Mahjong Mat Sleek Surface; The Dragon Wears Pearls Posh  Mahjong Mat Sleek Surface …",
+   "url": "https://splashofcolorco.com/products/drowsy-doxie-tea-time-paws-and-posh-mahjong-mat-slee-ksurface",
+   "src": "store"
+  },
+  {
+   "date": "2026-12-13",
+   "brand": "Splash of Color",
+   "partner": true,
+   "kind": "launch",
+   "what": "6 new listings: Paws And Pearls Dog Prints Extended Mahjong Rack Set of 4  Scalloped Magnetic Tile Pusher; Cavalier King Charles Spaniel Posh And Pearls Mahjong Mat Sleek Surface; Cavalier King Charles Spaniel Posh And Pearls Engraved American Mahjong Tiles  4 Layer; Mademoiselle Frenchie Tea And Tiles Mahjong Women's Leather Kiss Lock Coin Purse …",
+   "url": "https://splashofcolorco.com/products/paws-and-pearls-dog-prints-extended-mahjong-rack-set-of-4-scalloped-magnetic-tile-pusher",
+   "src": "store"
+  },
+  {
+   "date": "2026-12-12",
+   "brand": "Mahjong Studios",
+   "partner": true,
+   "kind": "launch",
+   "what": "Christmas Mahjong Set – Christmas Kiss | Mahjong Studios",
+   "url": "https://mahjongstudios.com/products/christmas-kiss-american-mahjong-tile-set-160-tiles-red-bundle",
+   "src": "store"
+  },
+  {
    "date": "2026-12-12",
    "brand": "Splash of Color",
    "partner": true,
    "kind": "launch",
-   "what": "Pardon My French Pastries Square Mahjong Tablecloth Dining Cover",
-   "url": "https://splashofcolorco.com/products/pardon-my-french-pastries-square-mahjong-tablecloth-dining-cover",
+   "what": "3 new listings: The Palm & Vine Winery Club Mahjong Mat Sleek Surface; The Palm & Vine Club Earthy Botanical Engraved American Mahjong Tiles; Pardon My French Pastries Square Mahjong Tablecloth Dining Cover",
+   "url": "https://splashofcolorco.com/products/the-palm-vine-winery-club-mahjong-mat-sleek-surface",
    "src": "store"
   },
   {
@@ -2514,26 +2664,8 @@
    "brand": "Splash of Color",
    "partner": true,
    "kind": "launch",
-   "what": "9 new listings: Americana 4th Of July Round Mahjong Mat; Party In The USA 4th of July Round Mahjong Mat; Irish Cottage Countryside Round Mahjong Mat; Oh Danny Boy Saint Patrick's Day Irish Round Mahjong Mat …",
+   "what": "Americana 4th Of July Round Mahjong Mat",
    "url": "https://splashofcolorco.com/products/americana-4th-of-july-round-mahjong-mat",
-   "src": "store"
-  },
-  {
-   "date": "2026-12-06",
-   "brand": "Splash of Color",
-   "partner": true,
-   "kind": "launch",
-   "what": "3 new listings: Mahjong Camping Glamping Mini Mahjong Travel Set SingleLayer Engraved Tiles; Mahjong Camping Mini Custom Mahjong Mat; RV Camping 4Layer American Engraved Mahjong Tiles  Blue  Green",
-   "url": "https://splashofcolorco.com/products/mahjong-camping-glamping-mini-mahjong-travel-set-singlelayer-engraved-tiles",
-   "src": "store"
-  },
-  {
-   "date": "2026-12-05",
-   "brand": "Splash of Color",
-   "partner": true,
-   "kind": "launch",
-   "what": "2 new listings: Funny Mahjong, Life Is Short, Buy The Tiles Portable Mahjong Tile Accessory Bag; You've Got Mahj Mail Whimsical Scandi Folk Art Christmas Mahjong Tiles  And Carry Tote",
-   "url": "https://splashofcolorco.com/products/funny-mahjong-life-is-short-buy-the-tiles-portable-mahjong-tile-accessory-bag",
    "src": "store"
   }
  ],
@@ -2548,9 +2680,9 @@
   "Bougie Mahjong",
   "Piper Chase Studios"
  ],
- "updatedAt": "2026-12-12T18:27:47+00:00",
+ "updatedAt": "2026-12-14T23:30:42+00:00",
  "sources": {
-  "store_run": "2026-12-12T18:24:30+00:00",
-  "ig_run": "2026-12-12T18:27:46.836748+00:00"
+  "store_run": "2026-12-14T23:24:09+00:00",
+  "ig_run": "2026-12-14T23:30:08.451302+00:00"
  }
 }

@@ -339,6 +339,22 @@
    "img": "https://cdn.shopify.com/s/files/1/0680/9639/3500/files/year-of-the-goat-collection-9280184.jpg?v=1796839935",
    "hidden": true,
    "action": " Dec 9: hidden, duplicate of the coming_soon Year of the Goat row (Tiffany screenshot 11:26am)."
+  },
+  {
+   "partner": true,
+   "found": "2026-12-14T18:35",
+   "urgency": "NOW",
+   "date": "2026-12-16",
+   "day": "Wed 12/16",
+   "time": "Wed 12/16 10am ET",
+   "brand": "Sunday Mahjong",
+   "tag": "tiles",
+   "restock": true,
+   "what": "Small restock of Sunday Blues tiles Wednesday 12/16 at 10am ET. One more restock is planned for late January, then Sunday Blues retires. Set your alarms!",
+   "buy": "https://sundaymahjong.com/products/sunday-blues-tile-set",
+   "url": "https://sundaymahjong.com/products/sunday-blues-tile-set",
+   "source": "brand email",
+   "source_kind": "email"
   }
  ],
  "coming_soon": [
@@ -981,9 +997,97 @@
    "source": "IG story Fri 12/11",
    "source_kind": "social",
    "source_link": "https://www.instagram.com/stories/mahj_mood/"
+  },
+  {
+   "partner": true,
+   "found": "2026-12-14T18:35",
+   "urgency": "SOON",
+   "date": "2026-12-18",
+   "day": "Fri 12/18",
+   "time": "Fri 12/18 1:30pm CT (Collector's List early access; reveal Tue 12/15)",
+   "brand": "Maison Mahj",
+   "tag": "tiles",
+   "new": true,
+   "what": "Two Around the World destinations, Paris and New York, are returning in a limited run. Collector's List members get access Fri 12/18 at 1:30pm CT, before the public; the full reveal is Tue 12/15.",
+   "buy": "https://www.maisonmahj.com/collections/maison-mahj",
+   "url": "https://www.instagram.com/p/Dg8nOe8F_yN/",
+   "source": "brand email + IG",
+   "source_kind": "email"
+  },
+  {
+   "partner": true,
+   "found": "2026-12-14T18:35",
+   "urgency": "LATER",
+   "date": null,
+   "day": "",
+   "time": "January",
+   "brand": "Bam Bird Boutique",
+   "tag": "tiles",
+   "new": true,
+   "what": "Bam Bird says a new tile collection and a new table game arrive in January (no names yet). Classic Teal & Lavender, Classic Travel, East Meets West Tortoise and MCM Navy tile sets are due back in January too.",
+   "buy": "https://www.bambirdboutique.com",
+   "url": "https://www.instagram.com/reel/Dg8m87LAdVC/",
+   "source": "IG reel Mon 12/14",
+   "source_kind": "social"
+  },
+  {
+   "partner": true,
+   "found": "2026-12-14T18:35",
+   "urgency": "LATER",
+   "date": null,
+   "day": "",
+   "time": "Hoped first week of January",
+   "brand": "Mac + Miller Mahjong",
+   "tag": "tiles",
+   "new": true,
+   "what": "Golden Heirloom Travel tiles are coming, hoped for the first week of January (in-stock notifications open). Laissez Bon Temps Rouler is being restocked and Ember Fire is back for a second batch, no dates given.",
+   "buy": "https://macandmillermahjong.com",
+   "url": "https://www.instagram.com/p/Dg7wiXeTSNP/",
+   "source": "IG post Mon 12/14",
+   "source_kind": "social"
+  },
+  {
+   "partner": true,
+   "found": "2026-12-14T18:35",
+   "urgency": "LATER",
+   "date": null,
+   "day": "",
+   "time": "No date yet (early 2027)",
+   "brand": "Let's Mahj On",
+   "tag": "mat",
+   "new": true,
+   "what": "Let's Get Sweet is coming in early 2027. No date yet.",
+   "buy": "https://www.letsmahj-on.com",
+   "url": "https://www.instagram.com/reel/Dg8n1NCyqry/",
+   "source": "IG reel Mon 12/14",
+   "source_kind": "social"
   }
  ],
  "just_dropped": [
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-14T18:24",
+   "date": "2026-12-14",
+   "day": "Mon 12/14",
+   "time": "LIVE now",
+   "brand": "Britt Mills",
+   "what": "New mats on their site: Charcoal Blooms Desk Mat, Charcoal Blooms Leatherette Mat, Everly Leatherette Mat, Grace Leatherette Mat.",
+   "tag": "mat",
+   "new": true,
+   "buy": "https://brittmillsdesign.com/products/charcoal-blooms-desk-mat",
+   "url": "https://brittmillsdesign.com/products/charcoal-blooms-desk-mat",
+   "img": "https://cdn.shopify.com/s/files/1/1184/0004/files/8062820673475409350_2048.jpg?v=1797277836",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "brand_watch_autoadd (store read, no judgement step)",
+   "handles": [
+    "charcoal-blooms-desk-mat",
+    "charcoal-blooms-leatherette-mahjong-mat",
+    "everly-leatherette-mahjong-mat",
+    "grace-leatherette-mahjong-mat"
+   ]
+  },
   {
    "partner": true,
    "urgency": "NOW",
@@ -5931,6 +6035,40 @@
    "img": "https://cdn.shopify.com/s/files/1/0812/7230/8004/files/Colorful_Wavy_Sunburst_Wheel.png?v=1796761865",
    "source": "store watch",
    "source_kind": "store"
+  },
+  {
+   "partner": true,
+   "found": "2026-12-14T18:35",
+   "urgency": "NOW",
+   "date": "2026-12-14",
+   "day": "Mon 12/14",
+   "time": "Preorder open",
+   "brand": "Sweet Jojo Mahjong",
+   "tag": "rack",
+   "new": true,
+   "what": "(20in.) White Wooden Mahjong Racks with Pushers and Travel Bag, set of 4, is open for preorder.",
+   "buy": "https://sweetjojomahjong.com/products/20in-white-wooden-mahjong-racks-with-pushers-travel-bag-set-of-4",
+   "url": "https://sweetjojomahjong.com/products/20in-white-wooden-mahjong-racks-with-pushers-travel-bag-set-of-4",
+   "img": "https://cdn.shopify.com/s/files/1/0703/0685/7037/files/WH_MahjRack20_MAIN_LARGE_b560cd90-b1b2-4b71-92a4-489115b76148.jpg?v=1781616100",
+   "source": "store",
+   "source_kind": "store"
+  },
+  {
+   "partner": true,
+   "found": "2026-12-14T18:35",
+   "urgency": "NOW",
+   "date": "2026-12-14",
+   "day": "Mon 12/14",
+   "time": "Back in stock",
+   "brand": "Mini Mahjer",
+   "tag": "travel tiles",
+   "restock": true,
+   "what": "The Complete Travel Bundle in the Ski Edition and the Beach Edition are back in stock.",
+   "buy": "https://minimahjer.com/products/ski-travel-bundle",
+   "url": "https://minimahjer.com/products/ski-travel-bundle",
+   "img": "https://cdn.shopify.com/s/files/1/0715/2808/7772/files/mini-mahjer-complete-travel-bundle-ski-edition.png?v=1789532002",
+   "source": "store",
+   "source_kind": "store"
   }
  ],
  "sales": [
@@ -7386,7 +7524,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-14T13:30",
+ "updated": "2026-12-14T18:35",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
