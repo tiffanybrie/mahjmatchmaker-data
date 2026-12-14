@@ -39,9 +39,3 @@ read_at,kind,date,payer,amount,fee,period,note
 2026-12-13T23:55:00Z,received,2026-10-13,Middle and Main Mahjong,43.88,,,
 2026-12-13T23:55:00Z,received,2026-10-07,Mahj Squad,86.67,,,
 2026-12-13T23:55:00Z,received,2026-10-06,Middle and Main Mahjong,67.10,,,
-2026-12-13T23:55:00Z,bank_transfer,2026-11-29,PayPal -> bank,3690.17,56.20,,
-2026-12-13T23:55:00Z,bank_transfer,2026-12-09,PayPal -> bank,1400.67,21.33,,
-2026-12-13T23:55:00Z,spending_month,,"merchants (Apple, groceries, shops)",206.02,,2026-09,Sep covers Sep 14 onward only
-2026-12-13T23:55:00Z,spending_month,,"merchants (Apple, groceries, shops)",752.24,,2026-10,
-2026-12-13T23:55:00Z,spending_month,,"merchants (Apple, groceries, shops)",1647.58,,2026-11,
-2026-12-13T23:55:00Z,spending_month,,"merchants (Apple, groceries, shops)",798.76,,2026-12,

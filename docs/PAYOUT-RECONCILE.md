@@ -2,8 +2,9 @@
 
 ## One record (Tiffany Dec 13 7:03pm: "two copies, one stale". STANDING, read first)
 - The ONLY payout record is docs/payouts/*.csv: brands.csv (who owes what), payments.csv (each payout landed),
-  moves.csv (money moved/spent out of PayPal), paypal-reads.csv (every PayPal read: receipts, bank transfers,
-  spending by month). Published to the Payout Tracker https://claude.ai/artifact/Q3r6wMhYLqoyJSYnfKmtH2
+  moves.csv (money moved/spent out of PayPal, by month), paypal-reads.csv (every payout RECEIVED that a PayPal
+  read saw: the gate checks each is in payments.csv), paypal-ledger-<date>.csv (each PayPal read's line-level
+  OUTFLOWS: purchases, transfers, fees; moves.csv is built from it). Published to the Payout Tracker https://claude.ai/artifact/Q3r6wMhYLqoyJSYnfKmtH2
   (slug baa7efe7-9730-4fbe-a016-e5943a8ba34d) as datasets/brands, datasets/payments, datasets/moves.
 - HQ keeps NO payout numbers. HQ Money tab card "Payouts: who owes what" links the tracker and shows the times in
   hq/payoutTracker (times + url only). The old HQ `payouts` collection (asOf Nov 4) + payouts/paypal-2026-12-13
@@ -14,8 +15,8 @@
   from payments.csv, a CSV changed in git after the tracker last published it, or a probe older than 192h.
 
 ### WRITE RECIPE (weekly payout pass AND any "update the payout tracker" ask). Exactly these steps:
-1. `git pull`; edit docs/payouts/<file>.csv only (a PayPal read: append every row to paypal-reads.csv with
-   read_at, kind received|bank_transfer|spending_month; then add each new receipt to payments.csv).
+1. `git pull`; edit docs/payouts/<file>.csv only (a PayPal read: append each receipt to paypal-reads.csv
+   (read_at, kind=received) and to payments.csv; outflows go in paypal-ledger-<date>.csv, then moves.csv).
 2. Commit + push the CSVs.
 3. Copy each changed CSV under /home/user/outbox/ (uploads only work from there), then
    upload_asset(slug baa7efe7-9730-4fbe-a016-e5943a8ba34d, files [{name:<file>.csv, path:...}]) -> new /_blob/ url.
