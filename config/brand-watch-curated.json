@@ -4,22 +4,6 @@
  "this_week": [
   {
    "partner": true,
-   "found": "2026-12-11T18:45",
-   "date": "2026-12-13",
-   "day": "Sun 12/13",
-   "time": "Sun 12/13 10am",
-   "brand": "Sunday Mahjong",
-   "urgency": "NOW",
-   "tag": "tiles",
-   "what": "Sunday Tiles restock Sunday 12/13 at 10am: a small restock, aimed to ship by 12/17. Next restock expected late January or early February.",
-   "buy": "https://sundaymahjong.com/products/sunday-tile-set-1",
-   "url": "https://sundaymahjong.com/products/sunday-tile-set-1",
-   "source": "brand email Fri 12/11",
-   "source_kind": "email",
-   "img": "https://cdn.shopify.com/s/files/1/0946/7458/3873/files/Sunday-Mahjong-Sunday-Set-16.jpg?v=1763160080"
-  },
-  {
-   "partner": true,
    "urgency": "NOW",
    "found": "2026-11-30T13:50",
    "day": "Mon 11/30",
@@ -337,31 +321,6 @@
    "img": "https://cdn.shopify.com/s/files/1/0680/9639/3500/files/year-of-the-goat-collection-9280184.jpg?v=1796839935",
    "hidden": true,
    "action": " Dec 9: hidden, duplicate of the coming_soon Year of the Goat row (Tiffany screenshot 11:26am)."
-  },
-  {
-   "partner": true,
-   "urgency": "NOW",
-   "found": "2026-12-13T12:45",
-   "date": "2026-12-14",
-   "day": "Mon 12/14",
-   "time": "Mon 12/14 (insiders first)",
-   "brand": "Anders Ruff",
-   "new": true,
-   "tag": "tiles",
-   "what": "Puppy Love, a new collection from Anders Ruff, goes live Monday 12/14 for their insiders (free sign-up on their site). Public timing not announced.",
-   "buy": "https://shop.andersruff.com",
-   "url": "https://shop.andersruff.com",
-   "source": "IG story",
-   "source_kind": "social",
-   "source_link": "https://www.instagram.com/stories/andersruffdesignco/",
-   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/anders-ruff-puppy-love/story-puppy-love-insiders-2026-12-13.jpg",
-   "action": "IG story Sun 12/13 ~9:40am ET (repost, link sticker 'Puppy Love goes live tomorrow for insiders - sign up for free here'). Matched to the paw-print collection by inference; photo is the story frame (woman holding mat), replace with product photo when the page exists.",
-   "history": [
-    {
-     "found": "2026-12-09T18:35",
-     "what": "A new mahjong collection with a cute paw-print theme is coming. No name or date yet."
-    }
-   ]
   }
  ],
  "coming_soon": [
@@ -973,6 +932,47 @@
   }
  ],
  "just_dropped": [
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-13T12:45",
+   "date": "2026-12-14",
+   "day": "Mon 12/14",
+   "time": "Mon 12/14 (insiders)",
+   "brand": "Anders Ruff",
+   "new": true,
+   "tag": "tiles",
+   "what": "Puppy Love, a new collection from Anders Ruff, is open to their insiders as of Mon 12/14 (free sign-up on their site). Public timing not announced.",
+   "buy": "https://shop.andersruff.com",
+   "url": "https://shop.andersruff.com",
+   "source": "IG story",
+   "source_kind": "social",
+   "source_link": "https://www.instagram.com/stories/andersruffdesignco/",
+   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/anders-ruff-puppy-love/story-puppy-love-insiders-2026-12-13.jpg",
+   "action": "IG story Sun 12/13 ~9:40am ET (repost, link sticker 'Puppy Love goes live tomorrow for insiders - sign up for free here'). Matched to the paw-print collection by inference; photo is the story frame (woman holding mat), replace with product photo when the page exists.",
+   "history": [
+    {
+     "found": "2026-12-09T18:35",
+     "what": "A new mahjong collection with a cute paw-print theme is coming. No name or date yet."
+    }
+   ]
+  },
+  {
+   "partner": true,
+   "found": "2026-12-11T18:45",
+   "date": "2026-12-13",
+   "day": "Sun 12/13",
+   "time": "LIVE now",
+   "brand": "Sunday Mahjong",
+   "urgency": "NOW",
+   "tag": "tiles",
+   "what": "Sunday Tiles small restock went live Sun 12/13 at 10am, aimed to ship by 12/17. Next restock expected late January or early February.",
+   "buy": "https://sundaymahjong.com/products/sunday-tile-set-1",
+   "url": "https://sundaymahjong.com/products/sunday-tile-set-1",
+   "source": "brand email Fri 12/11",
+   "source_kind": "email",
+   "img": "https://cdn.shopify.com/s/files/1/0946/7458/3873/files/Sunday-Mahjong-Sunday-Set-16.jpg?v=1763160080"
+  },
   {
    "partner": true,
    "urgency": "NOW",
@@ -6940,7 +6940,7 @@
    "brand": "Sweet Jojo Mahjong",
    "partner": true,
    "approved": true,
-   "hidden": false,
+   "hidden": true,
    "tag": "sale",
    "what": "Holiday sale: 15% off sitewide with Sweet Jojo's code HOLIDAY15, through Sun 12/13 at 9am ET. Guaranteed Christmas delivery applies to in-stock items only, not pre-sale items.",
    "day": "Mon 12/7",
@@ -6955,7 +6955,8 @@
    "action": "Tiffany Dec 7 7:10pm: show it, never leading (their code trumps ours); link must be our affiliate link.",
    "url": "https://sweetjojomahjong.com/?sca_ref=12665306.DKXh0PCIjG055V",
    "order": 95,
-   "affiliate_terms": "HOLIDAY15 does not combine with MAHJMATCH; our affiliate link still earns commission (Riley's email Dec 7)."
+   "affiliate_terms": "HOLIDAY15 does not combine with MAHJMATCH; our affiliate link still earns commission (Riley's email Dec 7).",
+   "hidden_reason": "Sale ended 2026-12-13 (daily roll Dec 14)"
   },
   {
    "brand": "Let's Mahj On",
@@ -7015,7 +7016,7 @@
   {
    "brand": "Mahjong by SI",
    "partner": true,
-   "hidden": false,
+   "hidden": true,
    "tag": "sale",
    "what": "A Little Extra Mahj flash sale: 25% off all in-stock mats for 48 hours, applied automatically at checkout. Mats only, can't be combined with other offers.",
    "day": "Fri 12/11",
@@ -7027,7 +7028,8 @@
    "source_link": "https://www.instagram.com/p/DgvJegIFsha/",
    "source_kind": "email",
    "buy": "https://www.mahjongbysi.com",
-   "nocode": true
+   "nocode": true,
+   "hidden_reason": "Sale ended 2026-12-13 (daily roll Dec 14)"
   },
   {
    "partner": true,
@@ -7228,7 +7230,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-13T18:25",
+ "updated": "2026-12-14T00:03",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
