@@ -36,6 +36,7 @@ Do every step that needs no browser. Put ONE item on hq/now `vip` saying exactly
 Test a discount code. Type a password. Solve a CAPTCHA. Make a second request for a page the same day. Edit a page on docs/OVERDUE.md "hand work". Request indexing from any other task or chat.
 
 ## Waiting list (new pages saved, not yet requested)
+- Mon Dec 14 2026 5:55pm ET (Main, from Tiffany's Google-tab question): https://www.mahjmatchmaker.com/averill-mahjong-discount-code has NEVER had a request (live, verified December 10, 2026). First request at the next sitting.
 - Mon Dec 14 2026 ~10:05am ET (Main, Tiffany 9:21am "should be corrected"): https://www.mahjmatchmaker.com/wren-mats-discount-code and https://www.mahjmatchmaker.com/i-love-mahj-discount-code rebuilt to the one standard (pink box, FAQ, FAQPage schema dateModified 2026-12-14, SEO description), verified December 14, 2026, curl-checked, standard check PASS. Saved, NOT requested: one request each at the next sitting (the task, not a chat).
 - Dec 11 2026 ~7:55pm ET (Goat launch lane): https://www.mahjmatchmaker.com/year-of-the-goat-mahjong-tile-matches (new album page, first request; do NOT click from a chat). Also on the list: /mahjong-tile-matches (edited: Goat card added first + Purple grid) and /links (not needed).
 
