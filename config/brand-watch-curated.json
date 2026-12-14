@@ -987,6 +987,49 @@
   {
    "partner": true,
    "urgency": "NOW",
+   "found": "2026-12-14T13:25",
+   "date": "2026-12-14",
+   "day": "Mon 12/14",
+   "time": "LIVE now",
+   "brand": "Amahj",
+   "what": "New on their site: Primary Signature Rummy Tile Set.",
+   "tag": "tiles",
+   "new": true,
+   "buy": "https://amahjline.com/products/primary-signature-rummy-tile-set",
+   "url": "https://amahjline.com/products/primary-signature-rummy-tile-set",
+   "img": "https://cdn.shopify.com/s/files/1/0675/3805/9486/files/IMG_2261.jpg?v=1797269740",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "brand_watch_autoadd (store read, no judgement step)",
+   "handles": [
+    "primary-signature-rummy-tile-set"
+   ]
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-14T13:25",
+   "date": "2026-12-14",
+   "day": "Mon 12/14",
+   "time": "Preorder",
+   "brand": "Oh My Mahjong",
+   "what": "New pieces on their site: LSF Coquette Tiles, LSF Fleur Mat.",
+   "tag": "tiles",
+   "new": true,
+   "buy": "https://www.ohmymahjong.com/products/loveshackfancy-coquette-mahjong-tiles",
+   "url": "https://www.ohmymahjong.com/products/loveshackfancy-coquette-mahjong-tiles",
+   "img": "https://cdn.shopify.com/s/files/1/0680/9639/3500/files/lsf-coquette-mahjong-tiles-5550117.jpg?v=1790357592",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "brand_watch_autoadd (store read, no judgement step)",
+   "handles": [
+    "loveshackfancy-coquette-mahjong-tiles",
+    "loveshackfancy-fleur-mahjong-mat"
+   ]
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
    "found": "2026-12-14T09:40",
    "date": "2026-12-14",
    "day": "Mon 12/14",
@@ -7343,7 +7386,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-14T12:55",
+ "updated": "2026-12-14T13:30",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",

@@ -1,9 +1,29 @@
-# Partner launches & restocks (2026-12-14 14:24 UTC)
+# Partner launches & restocks (2026-12-14 18:24 UTC)
 
-## Since last run: 1 to act on
-- **RESTOCK** Averill · The Averill Mahjong Set — Monet's Garden (tiles) · Default Title · https://www.averillmahjong.com/products/monets-garden
+## Since last run: 14 to act on
+- **RESTOCK** Bird Bam Tiles · Pink & White Striped Racks and Pushers Bag (rack) · Default Title · https://birdbamtiles.com/products/pink-striped-racks-and-pushers-bag
+- **NEW** Oh My Mahjong · LSF Coquette Mahjong Tiles (tiles) · https://www.ohmymahjong.com/products/loveshackfancy-coquette-mahjong-tiles
+- **NEW** Oh My Mahjong · LSF Fleur Mahjong Mat (mat) · https://www.ohmymahjong.com/products/loveshackfancy-fleur-mahjong-mat
+- **NEW** Amahj · Primary Signature Rummy Tile Set (tiles) · https://amahjline.com/products/primary-signature-rummy-tile-set
+- **RESTOCK** Amahj · Solo Amahj Mahjong Practice Mat (travel mat) · Default Title · https://amahjline.com/products/solo-amahj-mini-mat
+- **RESTOCK** Amahj · Pink, Blue + Green Mahjong Game Mat (mat) · Default Title · https://amahjline.com/products/pink-green-amahj-game-mat
+- **NEW VARIANT** Bam Bird Boutique · Travel Racks (set of 4 racks and one pusher) (rack) · Neon · https://www.bambirdboutique.com/products/travel-racks-set-of-4-racks-and-one-pusher
+- **RESTOCK** Britt Mills · Plumage II Neoprene Mahjong Mat [PRE-ORDER] (mat) · 32" x 32" · https://brittmillsdesign.com/products/plumage-ii-neoprene-mahjong-mat
+- **NEW** Mahjong Studios · OPEN BOX - Mahjong Studios – American Mahjong Tile Set (tiles) · https://mahjongstudios.com/products/open-box-mahjong-studios-american-mahjong-tile-set
+- **RESTOCK** Sunday Mahjong · Blue Rattan Premium Mahjong Mat (mat) · Default Title · https://sundaymahjong.com/products/rattan-premium-mahjong-mat-blue
+- **NEW** Splash of Color · Posh Pearls And Furry Friends Dog Mahjong Mat Sleek Surface (mat) · https://splashofcolorco.com/products/posh-pearls-and-furry-friends-dog-mahjong-mat-sleek-surface
+- **NEW** Splash of Color · The Dragon Wears Pearls Posh  Mahjong Mat Sleek Surface (mat) · https://splashofcolorco.com/products/the-dragon-wears-pearls-posh-mahjong-mat-sleek-surface
+- **NEW** Splash of Color · Palm Springs Hotel Key Earthy Botanical Engraved American Mahjong Tiles (tiles) · https://splashofcolorco.com/products/palm-springs-hotel-key-earthy-botanical-engraved-american-mahjong-tiles
+- **NEW VARIANT** Brewtifully · Brewtifully Affiliate Mat Collaboration- Mahjong Mat SleekSurface (Made in USA) - Bird Bam Cheers to the New Year (mat) · 3mm / 31.5" intro leatherette, 3mm / no storage · https://shop.brewtifully.com/products/mahjong-mat-sleeksurface-made-in-usa-img2552
 
 ## Created/published in the last 7 days (tiles, mats, racks)
+- 2026-12-14 · Oh My Mahjong · LSF Coquette Mahjong Tiles (tiles) · NOT available · PREORDER/COMING SOON · https://www.ohmymahjong.com/products/loveshackfancy-coquette-mahjong-tiles
+- 2026-12-14 · Oh My Mahjong · LSF Fleur Mahjong Mat (mat) · NOT available · PREORDER/COMING SOON · https://www.ohmymahjong.com/products/loveshackfancy-fleur-mahjong-mat
+- 2026-12-14 · Amahj · Primary Signature Rummy Tile Set (tiles) · available · https://amahjline.com/products/primary-signature-rummy-tile-set
+- 2026-12-14 · Mahjong Studios · OPEN BOX - Mahjong Studios – American Mahjong Tile Set (tiles) · available · https://mahjongstudios.com/products/open-box-mahjong-studios-american-mahjong-tile-set
+- 2026-12-14 · Splash of Color · Posh Pearls And Furry Friends Dog Mahjong Mat Sleek Surface (mat) · available · https://splashofcolorco.com/products/posh-pearls-and-furry-friends-dog-mahjong-mat-sleek-surface
+- 2026-12-14 · Splash of Color · The Dragon Wears Pearls Posh  Mahjong Mat Sleek Surface (mat) · available · https://splashofcolorco.com/products/the-dragon-wears-pearls-posh-mahjong-mat-sleek-surface
+- 2026-12-14 · Splash of Color · Palm Springs Hotel Key Earthy Botanical Engraved American Mahjong Tiles (tiles) · available · https://splashofcolorco.com/products/palm-springs-hotel-key-earthy-botanical-engraved-american-mahjong-tiles
 - 2026-12-13 · Let's Mahj On · Pink Gingham-Mahjong Mat (mat) · available · https://www.letsmahj-on.com/products/pink-gingham-mahjong-mat
 - 2026-12-13 · Let's Mahj On · White Sailboats Mahjong Mat (mat) · available · https://www.letsmahj-on.com/products/white-sailboats
 - 2026-12-13 · Let's Mahj On · Tennis in Paradise-Mahjong Mat (mat) · available · https://www.letsmahj-on.com/products/pool-pawty-mahjong-mat-copy
@@ -480,18 +500,10 @@
 - 2026-12-08 · Mahjong by SI · Leather and Leopard Mahjong Mat (mat) · available · https://www.mahjongbysi.com/products/leopard-it-to-me
 - 2026-12-08 · Brewtifully · Mahjong Mat Woodlands Lore -sleek Neoprene (mat) · available · https://shop.brewtifully.com/products/mahjong-mat-woodlands-lore-copy
 - 2026-12-07 · Lemondrop Mahjong Co. · Merry Magnolia Mat (mat) · available · https://lemondropmahjongco.com/products/merry-magnolia-mat
-- 2026-12-07 · Oh My Mahjong · Birdie Mahjong Tiles (tiles) · NOT available · https://www.ohmymahjong.com/products/birdie-mahjong-tiles
-- 2026-12-07 · Oh My Mahjong · Birdie Green Mat in Tube (mat) · available · https://www.ohmymahjong.com/products/anthro-birdie-green-mat-w-tube
-- 2026-12-07 · Oh My Mahjong · Emerald Mahjong Tiles (tiles) · available · https://www.ohmymahjong.com/products/emerald-mahjong-tile-set
-- 2026-12-07 · Oh My Mahjong · Sorbet Mahjong Tiles (tiles) · available · https://www.ohmymahjong.com/products/sorbet-tiles
-- 2026-12-07 · Oh My Mahjong · Garden Party Mat in Tube (mat) · NOT available · https://www.ohmymahjong.com/products/garden-party-mat-in-tube
-- 2026-12-07 · Oh My Mahjong · Imperial Mat in Tube (mat) · available · https://www.ohmymahjong.com/products/imperial-mat-w-tube
-- 2026-12-07 · Oh My Mahjong · Capri Mat in Tube (mat) · available · https://www.ohmymahjong.com/products/anthro-capri-mat-w-tube
 - 2026-12-07 · Amahj · Amahj Garden Travel Bundle (travel tiles) · NOT available · https://amahjline.com/products/amahj-garden-travel-bundle
 - 2026-12-07 · Amahj · Amahj Original Travel Bundle (travel tiles) · NOT available · https://amahjline.com/products/amahj-original-travel-bundle
 - 2026-12-07 · Amahj · Amahj Garden Bundle (tiles) · NOT available · https://amahjline.com/products/amahj-garden-bundle
 - 2026-12-07 · Amahj · Amahj Original Bundle (tiles) · NOT available · https://amahjline.com/products/amahj-original-bundle
-- 2026-12-07 · Anders Ruff · Alice Mahjong Tile Set (tiles) · NOT available · PREORDER/COMING SOON · https://shop.andersruff.com/products/alice-mahjong-tile-set
 - 2026-12-07 · Bam Bird Boutique · Boots & Bubbles Neoprene Mahjong Mat (mat) · available · https://www.bambirdboutique.com/products/boots-bubbles-neoprene-mahjong-mat
 - 2026-12-07 · Bam Bird Boutique · Neoprene Umbrella Mahjong Mat (mat) · available · https://www.bambirdboutique.com/products/neoprene-umbrella-mahjong-mat
 - 2026-12-07 · Bam Bird Boutique · Simply Scalloped Neoprene Mahjong Mat (mat) · available · https://www.bambirdboutique.com/products/simply-scalloped-neoprene-mahjong-mat
@@ -505,17 +517,12 @@
 - 2026-12-07 · Splash of Color · Party In The USA 4th of July Round Mahjong Mat (mat) · available · https://splashofcolorco.com/products/party-in-the-usa-4th-of-july-round-mahjong-mat
 - 2026-12-07 · Splash of Color · Irish Cottage Countryside Round Mahjong Mat (mat) · available · https://splashofcolorco.com/products/irish-cottage-countryside-round-mahjong-mat
 - 2026-12-07 · Splash of Color · Oh Danny Boy Saint Patrick's Day Irish Round Mahjong Mat (mat) · available · https://splashofcolorco.com/products/oh-danny-boy-saint-patricks-day-irish-round-mahjong-mat
-- 2026-12-07 · Splash of Color · Funny Mahjong Sorry I Can't Talk Right Now, Nostalgic Valentine Round Mahjong Mat (mat) · available · https://splashofcolorco.com/products/funny-mahjong-sorry-i-cant-talk-right-now-nostalgic-valentine-round-mahjong-mat
-- 2026-12-07 · Splash of Color · My Funny Valentine Nostalgic Round Mahjong Mat (mat) · available · https://splashofcolorco.com/products/my-funny-valentine-nostalgic-round-mahjong-mat
-- 2026-12-07 · Splash of Color · Chickadee Polka Dot Spring Easter Round Mahjong Mat (mat) · available · https://splashofcolorco.com/products/chickadee-polka-dot-spring-easter-round-mahjong-mat
-- 2026-12-07 · Splash of Color · Cupid Draw Back Your Bow, Modcentric Vintage Valentine Round Mahjong Mat (mat) · available · https://splashofcolorco.com/products/cupid-draw-back-your-bow-modcentric-vintage-valentine-round-mahjong-mat
-- 2026-12-07 · Splash of Color · Nativity Mahjong Tablecloth (mat) · available · https://splashofcolorco.com/products/nativity-mahjong-tablecloth
 
 ## Stores
-- amahjline.com: ok 37 products
+- amahjline.com: ok 38 products
 - birdandbamboo.com: ok 65 products
 - birdbamtiles.com: ok 21 products
-- brittmillsdesign.com: ok 775 products
+- brittmillsdesign.com: ok 785 products
 - lemondropmahjongco.com: ok 22 products
 - letsbebesties.com: ok 832 products
 - mahjandvine.com: ok 22 products
@@ -523,7 +530,7 @@
 - mahjmood.com: ok 52 products
 - mahjongco.com: ok 1 products
 - mahjongregister.com: ok 94 products
-- mahjongstudios.com: ok 162 products
+- mahjongstudios.com: ok 163 products
 - mahjpit.co: ok 201 products
 - mahjsquadshop.com: ok 63 products
 - maisonmahj.com: ok 45 products
@@ -536,12 +543,12 @@
 - shop.andersruff.com: ok 172 products
 - shop.brewtifully.com: ok 653 products
 - soireeallday.co: not checkable (not Shopify or blocked)
-- splashofcolorco.com: ok 2217 products
+- splashofcolorco.com: ok 2220 products
 - spools.com: ok 101 products
 - sundaymahjong.com: ok 91 products
 - sweetjojomahjong.com: ok 113 products
 - talamahj.com: ok 38 products
-- themahjonghouse.com: ok 118 products
+- themahjonghouse.com: ok 117 products
 - themahjongpress.com: ok 7 products
 - theroyalmahjongsociety.com: ok 62 products
 - tigredetartan.com: ok 134 products
@@ -550,13 +557,13 @@
 - www.bamletsmahjong.com: ok 70 products
 - www.bespokemahjong.com: ok 327 products
 - www.charlestonmahjongclub.com: ok 75 products
-- www.fait-a-main.com: ok 43 products
+- www.fait-a-main.com: not checkable (not Shopify or blocked)
 - www.hiphipmahjong.com: ok 74 products
 - www.letsmahj-on.com: ok 100 products
 - www.macandmillermahjong.com: ok 42 products
 - www.mahjongbysi.com: ok 2264 products
 - www.middleandmainmahjong.com: ok 109 products
-- www.ohmymahjong.com: ok 244 products
+- www.ohmymahjong.com: ok 246 products
 - www.viroramahjong.com: ok 48 products
 - www.ymimports.com: ok 431 products
 - yolomahjong.com: ok 104 products
