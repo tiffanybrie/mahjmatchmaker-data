@@ -25,6 +25,10 @@ Domino Blonde (TdT) was NOT missed: found Nov 9 1:30pm, on the page since; it la
 
 # Brand watch rules (binding; read FIRST every partner-watch run; overrides the task prompt)
 
+## OMM RED ALERT (Tiffany Dec 14 2026 5:46pm; overrides every 'no push' / 'catalog only' line below)
+Any Oh My Mahjong TILE news: a new tile set, a restock or re-release, a teaser or preorder, an app-only set (e.g. Iris), seen on ohmymahjong.com (products.json new or re-published), the OMM newsletter, OMM Instagram or Mahji Mentor posts. SAME RUN: (1) one item at the TOP of HQ hq/now `vip` (read first, ifVersion, nid omm-red-alert-<slug>-<date>), saying what, when (CT as OMM gives it), and what it means for us: new set = album fast (her OMM streak); restock of a set we have an album for = social post/story; (2) one push (PushNotification). Never bury it in a partner-watch doc or the group-post draft only. Her words: "these are not things that I should be finding out by going to the website or going on Instagram."
+Sales: never state an OMM code or sale (e.g. HOLIDAY15) unless OMM itself shows it (site, email, their own post); a code seen only in Google's AI Overview is Google's wording, said as such.
+
 ## 000. ONE FIND = FOUR WRITES, SAME RUN, NO CHECK-IN NEEDED (Tiffany Nov 10 10:32pm: "you can know a rule, but that doesn't mean that it's going to be followed or acted upon"; the hidden Brand Watch page is her test of whether we can keep up)
 The partner watch runs on its own schedule. A find must NEVER wait for another chat's scheduled check-in. Every partner find, in the run that finds it:
 1. **Sheet**: append a row to "Brand news (live)" (section 00). This is her scoreboard: found time, posted where.
