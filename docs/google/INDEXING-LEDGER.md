@@ -58,3 +58,4 @@ Not yet compiled: Nov 24 to Dec 2. Dec 3 lines marked UNCONFIRMED were logged as
 | 2026-12-10 15:49 | /oh-my-mahjong-discount-code | indexing task | READ ONLY | no request; last crawl STILL Dec 7 4:52pm (before the Dec 7 5:10pm save, 3 days unread); indexed. Work list empty: Averill, i-love-mahj, sunday-mahjong, the-mahjong-press, wren-mats are hand work (docs/OVERDUE.md for Main). |
 | 2026-12-14 15:51 | /wren-mats-discount-code | indexing task | OK | rebuilt to standard Dec 14 (Main), five spots December 14, standard check PASS; last crawl before: Dec 4 6:10am |
 | 2026-12-14 15:53 | /i-love-mahj-discount-code | indexing task | OK | rebuilt to standard Dec 14 (Main), five spots December 14, standard check PASS; last crawl before: Dec 8 10:26am |
+| 2026-12-14 15:56 | /year-of-the-goat-mahjong-tile-matches | indexing task | OK | new album page, first request (Goat launch lane, saved Dec 11); last crawl before: Dec 12 10:15am (already indexed) |
