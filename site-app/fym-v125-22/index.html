@@ -2088,4 +2088,12 @@ let n=0;const t=setInterval(()=>{n++;try{
  if(typeof S==='undefined'||typeof D==='undefined'||!document.querySelector('[data-door]')){if(n>60)clearInterval(t);return}
  if(s){let i=D.sets.findIndex(x=>x&&x.slug===s);if(i<0){const c=D.sets.map((x,j)=>x&&x.slug&&x.slug.endsWith('-'+s)?j:-1).filter(j=>j>=0);if(c.length===1)i=c[0]}if(i>=0){S.doorPicked=true;if(S.door!=='tiles'){S.door='tiles';S.ddeck=false;S.dkeep=null}fake('data-tile',i)}}
  else if(m&&D.mats[m]){S.doorPicked=true;S.door='mat';S.ddeck=false;S.dkeep=null;S.tilesOpen=true;fake('data-dmat',m)}
- clearInterval(t)}catch(e){if(n>60)clearInterval(t)}},300)}catch(e){}})();</script></body></html>
+ clearInterval(t)}catch(e){if(n>60)clearInterval(t)}},300)}catch(e){}})();</script><script>/*1.25.22 freeze guard (Tiffany Dec 14 9:24am: Maven Red froze on Merry by Design, card drawn without its buttons). If the top mat card stays without its yes/no buttons, redraw it; log every page error to the events sheet so the next one shows its cause.*/
+(function(){let last=0,miss=0;
+function rep(m){try{trk('err',{m:String(m).slice(0,200)})}catch(_){}}
+function heal(why){const n=Date.now();if(n-last<4000)return;last=n;rep('heal:'+why);setTimeout(()=>{try{if(S.set!=null&&typeof renderMats==='function')renderMats()}catch(x){rep('heal-fail '+(x&&x.message))}},300)}
+window.addEventListener('error',e=>{rep((e.message||'error')+' @'+(e.lineno||'')+':'+(e.colno||''));if(S&&S.set!=null)heal('error')});
+window.addEventListener('unhandledrejection',e=>rep('rej '+((e.reason&&e.reason.message)||e.reason)));
+setInterval(()=>{try{if(S.set==null||S.peek||(typeof matLocked==='function'&&matLocked())){miss=0;return}const ph=document.querySelector('#s-mats .deck #top-m .ph');if(!ph){miss=0;return}if(ph.querySelector('.r2yn')){miss=0;return}if(++miss>=2){miss=0;heal('no-buttons')}}catch(_){}},1500);
+})();</script>
+</body></html>
