@@ -21,7 +21,7 @@ top = ''.join(im(p, 300) for p in imgs[:2]); bot = ''.join(im(p, 200) for p in i
 more = len(imgs) - 5
 ov = f'<div style="position:absolute;right:0;bottom:0;width:33.3%;height:200px;background:rgba(0,0,0,.5);color:#fff;font:600 40px Arial;display:flex;align-items:center;justify-content:center">+{more}</div>' if more > 0 else ''
 page = f'''<html><body style="margin:0;background:#f0f2f5;font-family:Helvetica,Arial,sans-serif"><div style="width:608px;margin:16px;background:#fff;border-radius:8px;box-shadow:0 1px 2px rgba(0,0,0,.2)">
-<div style="display:flex;padding:12px 16px;align-items:center"><div style="width:40px;height:40px;border-radius:50%;background:#f9c6d4;margin-right:10px"></div><div><div style="font-weight:600;font-size:15px">Tiffany Emery › Mahj Matchmaker</div><div style="color:#65676b;font-size:13px">Admin · draft for your OK · Tue Dec 8</div></div></div>
+<div style="display:flex;padding:12px 16px;align-items:center"><div style="width:40px;height:40px;border-radius:50%;background:#f9c6d4;margin-right:10px"></div><div><div style="font-weight:600;font-size:15px">Tiffany Emery › Mahj Matchmaker</div><div style="color:#65676b;font-size:13px">Admin · draft for your OK · Tue Dec 15</div></div></div>
 <div style="padding:0 16px 12px;font-size:15px;line-height:1.33;white-space:pre-wrap;color:#050505">{txt}</div>
 <div style="display:flex;gap:2px">{top}</div><div style="display:flex;gap:2px;margin-top:2px;position:relative">{bot}{ov}</div>
 <div style="padding:8px 16px;color:#65676b;font-size:13px;border-top:1px solid #ddd;margin-top:8px">👍 Like &nbsp;&nbsp; 💬 Comment &nbsp;&nbsp; ↗ Share</div></div></body></html>'''
