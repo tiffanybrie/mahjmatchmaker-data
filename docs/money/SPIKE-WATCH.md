@@ -14,3 +14,8 @@ Write the finding into money/<date>.spikes[] = {brand, direction, today, avg7, a
 ## Log
 - 2026-12-10 Mac+Miller UP: 7 orders / $176.22 vs 14-day avg ~0.6 orders/day (0,0,1,0,0,0,0,0,0,2,2,0,1,0). Cause (Tiffany 11:11pm, confirmed by Mac+Miller's newsletter "Golden Heirloom is here" in mahjmatchmaker@ Dec 10, and partner watch 82k Dec 8 "Golden Heirloom live"): Mac+Miller launched a tile set. Four $292.50 orders between 11:19am and 11:56am = launch-morning buying. THEIRS, not an SEO change. NOT flagged by any check on the day (no spike check existed): system miss.
 - 2026-12-10 Oh My Mahjong DOWN: 5 UpPromote orders / $136.80 vs Dec 1-9 avg 7.3 orders / $350.62 per day (39% of avg commission). Same day OMM launched the $2,500 Year of the Goat set (her note: not a benchmark). Signed-out checker: MAHJMATCH in the OMM AI Overview 3 of 9 checks (Tiffany's own checks 2 of 2). Open question, being investigated: shoppers' attention on a $2,500 set (few use codes on it?) vs our code showing less. Compare Dec 11-12.
+
+## Holiday stretch (Tiffany Sun Dec 13 2026 10:38pm)
+- Mahj shipping cutoffs may hit around Dec 16 (earlier than the usual ~Dec 20). Expect sales to keep going Dec 16-31 (gift-card shoppers after Christmas).
+- Christmas Eve, Christmas Day and New Year's Eve are expected to be dead days: NOT a drop alarm, not our code slipping.
+- A brand whose own sale beats MAHJMATCH is a temporary dip (note it); never email brands to change a code.
