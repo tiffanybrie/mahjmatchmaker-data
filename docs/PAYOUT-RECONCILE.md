@@ -1,5 +1,35 @@
 # PAYOUT RECONCILE: every tracked dollar is paid, pending, or chased (Tiffany Nov 4 2026, STANDING; Main owns money)
 
+## One record (Tiffany Dec 13 7:03pm: "two copies, one stale". STANDING, read first)
+- The ONLY payout record is docs/payouts/*.csv: brands.csv (who owes what), payments.csv (each payout landed),
+  moves.csv (money moved/spent out of PayPal), paypal-reads.csv (every PayPal read: receipts, bank transfers,
+  spending by month). Published to the Payout Tracker https://claude.ai/artifact/Q3r6wMhYLqoyJSYnfKmtH2
+  (slug baa7efe7-9730-4fbe-a016-e5943a8ba34d) as datasets/brands, datasets/payments, datasets/moves.
+- HQ keeps NO payout numbers. HQ Money tab card "Payouts: who owes what" links the tracker and shows the times in
+  hq/payoutTracker (times + url only). The old HQ `payouts` collection (asOf Nov 4) + payouts/paypal-2026-12-13
+  are in HQ archive/payouts-2026-11-04/docs/* and git docs/payouts/archive/hq-payouts-2026-11-04.json. Never write
+  a doc to any HQ `payouts` collection again: the gate fails it.
+- Gate: `python3 scripts/checks/payout_single_source.py` (front door + before any money write). FAIL = an HQ
+  `payouts` doc, tracker brands/payments updated.at older than 192h, a PayPal receipt in paypal-reads.csv missing
+  from payments.csv, a CSV changed in git after the tracker last published it, or a probe older than 192h.
+
+### WRITE RECIPE (weekly payout pass AND any "update the payout tracker" ask). Exactly these steps:
+1. `git pull`; edit docs/payouts/<file>.csv only (a PayPal read: append every row to paypal-reads.csv with
+   read_at, kind received|bank_transfer|spending_month; then add each new receipt to payments.csv).
+2. Commit + push the CSVs.
+3. Copy each changed CSV under /home/user/outbox/ (uploads only work from there), then
+   upload_asset(slug baa7efe7-9730-4fbe-a016-e5943a8ba34d, files [{name:<file>.csv, path:...}]) -> new /_blob/ url.
+4. db_get datasets/<id> (for its version), then db_write update datasets/<id> with ifVersion:
+   source.url = new url, source.name = <file>.csv, updated = {at: <now Z>, by: "Claude"}, edit = {at: <now Z>, via: "claude"}.
+5. db_write merge HQ hq/payoutTracker: <id>UpdatedAt = the same time (brandsUpdatedAt / paymentsUpdatedAt / movesUpdatedAt).
+6. db_list HQ `payouts` (as_file) + tracker `datasets` (as_file), then
+   `python3 scripts/checks/payout_single_source.py --record <hq file> <datasets file>`: must print PASS.
+   Commit docs/status/payout-source.json. Delete the outbox copies.
+- Amanda Toppe has TWO programs (Dec 13): Peach's (current; support@peachs.co emails carry the commission;
+  dashboard https://peachs.co/console/#!/programs/1854/affiliate-dashboard shows unpaid/paid totals only) and
+  GoAffPro (store 7167869; Oct-Nov balance in "Pending payments"). Every weekly pass reads BOTH; owed = sum.
+  PayPal payer "Amanda Toppe Art".
+
 Her words (Nov 4 2:24pm): "every dollar that we've tracked in the money tab is either just not been paid out yet, or this is
 how much of it has been paid out, this is where it went... nobody just doesn't pay... when should we expect to get paid?"
 
@@ -13,7 +43,7 @@ how much of it has been paid out, this is where it went... nobody just doesn't p
   next maybe). Screenshot the dashboard + earnings history BEFORE any switch request. End state: two dashboards
   (UpPromote Marketplace + GoAffPro).
 
-## The ledger (HQ Money tab, "Payouts" section; ArtifactData collection `payouts`)
+## The ledger (RETIRED Dec 13 as an HQ collection: the fields below now live in docs/payouts/brands.csv; see "One record")
 Per brand: network · account email · payout method (PayPal/Venmo/store credit) · payout schedule + minimum (from the
 program terms) · earned by month (from money docs) · paid (date, amount, method, where it landed: PayPal txn) ·
 approved-unpaid · pending (in hold/refund window) · next expected payout date · status: OK / DUE / OVERDUE / WRONG METHOD.

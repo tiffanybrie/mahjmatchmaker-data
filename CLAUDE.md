@@ -16,6 +16,8 @@ UNDO: restore this file from docs/archive/CLAUDE-md-2026-12-09.md.
 9. Google report missing = first thing she hears; never edit that task's instructions from a chat (L20, 21).
 10. AI Overview is not AI Mode; blocked checker = she is asked the same hour (L43, 39).
 11. Indexing: ONE owner, ONE ledger, count the rolling 24 hours; one submission per page per day (L5, 33). See spec-indexing-ledger.md.
+11a. ONE PAYOUT RECORD (Tiffany Dec 13 7:03pm, after HQ's stale `payouts` copy (asOf Nov 4) was read as the tracker): docs/payouts/*.csv (brands, payments, moves, paypal-reads), published to the Payout Tracker https://claude.ai/artifact/Q3r6wMhYLqoyJSYnfKmtH2, is the ONLY record of who owes her what. HQ keeps no payout numbers: its Money tab links the tracker and shows hq/payoutTracker times only; the old copy is HQ archive/payouts-2026-11-04 (read-only). Every write follows the recipe in docs/PAYOUT-RECONCILE.md "One record"; `python3 scripts/checks/payout_single_source.py` runs on the front door and before any money write.
+11b. ORDER EMAILS ARE MONEY (Tiffany Dec 13 7:05pm): an order email that states a commission gets that amount written (Peach's, GoAffPro carry it); "?" only for emails with no amount. A brand's network = the sender of its latest order email (docs/money/BRAND-NETWORKS.md), never old notes. A dashboard that will not load is retried once, then logged "not read this run" (never "the site is down"), and its order emails are read instead (GoAffPro emails are the full record).
 
 ## Partners and pages
 12. Never drop a partner on your own; partner onboarding is a checklist; code first, then products; her review for new brand pages (L30, 24, 25, 28, 22).

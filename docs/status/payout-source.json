@@ -1,0 +1,28 @@
+{
+ "checked_at": "2026-12-14T00:25:13Z",
+ "hq_payouts_ids": [],
+ "tracker": {
+  "slug": "baa7efe7-9730-4fbe-a016-e5943a8ba34d",
+  "url": "https://claude.ai/artifact/Q3r6wMhYLqoyJSYnfKmtH2",
+  "datasets": {
+   "brands": {
+    "version": 28,
+    "updated_at": "2026-12-14T00:12:00Z",
+    "url": "/_blob/5939d8f95ee5841b14b043b8d6f82d72",
+    "file": "brands.csv"
+   },
+   "moves": {
+    "version": 7,
+    "updated_at": "2026-12-10T06:40:00Z",
+    "url": "/_blob/38102dc87efae8e7450b81cbbb23c66c",
+    "file": "moves.csv"
+   },
+   "payments": {
+    "version": 19,
+    "updated_at": "2026-12-14T00:20:00Z",
+    "url": "/_blob/abce3d3302749cd2354a749d85705a18",
+    "file": "payments.csv"
+   }
+  }
+ }
+}

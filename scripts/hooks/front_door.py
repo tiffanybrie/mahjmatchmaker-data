@@ -36,6 +36,12 @@ try:
     if _l: out.append('TEMPORARY DISCOUNT RATES (config/code-truth.json temporary): revert on time:'); out+=['  - '+x for x in _l]
 except Exception: pass
 try:
+    # Dec 13 (Tiffany 7:03pm): ONE payout record = docs/payouts/*.csv -> Payout Tracker Q3r6wMhYLqoyJSYnfKmtH2; HQ keeps none.
+    _rp=_sp.run(['python3','scripts/checks/payout_single_source.py'],capture_output=True,text=True,timeout=30)
+    _lp=[x.strip() for x in _rp.stdout.splitlines() if x.strip().startswith('FAIL ')]
+    if _lp: out.insert(0,'PAYOUT RECORD NOT SINGLE/CURRENT (docs/PAYOUT-RECONCILE.md "One record"): fix before any money write:'); out[1:1]=['  - '+x for x in _lp]
+except Exception: pass
+try:
     _rw=_sp.run(['python3','scripts/checks/weekly_redate_check.py'],capture_output=True,text=True,timeout=90)
     _lw=[x for x in _rw.stdout.splitlines() if x.startswith(('FAIL ','DUE TODAY '))]
     if _lw: out.insert(0,'WEEKLY TOP-10 CODE PAGE RE-DATE (config/weekly-redate.json; hand edit by Main, no script, no date in the block, one save + one request per page):'); out[1:1]=['  - '+x for x in _lw]

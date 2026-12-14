@@ -276,6 +276,7 @@ nav .xtra{display:none}nav.open .xtra{display:inline-block}#moreBtn{color:var(--
   </section>
 
   <section role="tabpanel" id="p-money" hidden>
+    <div class="card" id="payTrackCard"><p class="eyebrow">Payouts: who owes what</p><p class="small" style="margin:4px 0 6px">The one payout record is the <a id="payTrackLink" href="https://claude.ai/artifact/Q3r6wMhYLqoyJSYnfKmtH2" target="_blank" rel="noopener"><b>Payout Tracker</b></a>. HQ keeps no payout numbers.</p><p class="small muted" id="payTrackWhen" style="margin:0">Updated: reading…</p></div>
     <div class="card" id="todayCard">
       <p class="eyebrow">Today so far</p>
       <div style="display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px"><span class="kpi"><span class="v" id="todayTotal">—</span></span><span class="muted" id="todaySub">Checks run 10:04am, 2:04pm and 12:04am ET.</span></div>
@@ -1140,6 +1141,7 @@ function renderAff(){ const ul=$('#affList'); if(!ul) return; if(typing()){ clea
     const aioR=()=>{ clearTimeout(aioR.t); aioR.t=setTimeout(()=>{ try{renderGAlert();}catch(e){} renderCodeScore(); renderCloudReport(); try{renderGDay();}catch(e){} try{renderGM();}catch(e){} },80); };
     let __lt=0; const __later=f=>{ __lt+=120; setTimeout(()=>{ try{f();}catch(e){} },900+__lt); };
     __later(()=>{ db.doc('hq/applyList').onSnapshot(QS(d=>{state.apply=d.exists?d.data():null; renderApply();}),()=>{}); });
+    __later(()=>{ db.doc('hq/payoutTracker').onSnapshot(QS(d=>{ /* Dec 14: pointer only (times + link), never payout amounts; docs/PAYOUT-RECONCILE.md */ const x=d.exists?d.data():null, w=$('#payTrackWhen'); if(!w) return; if(!x){ w.textContent='Updated: not recorded yet'; return; } if(x.url) $('#payTrackLink').href=x.url; const ts=[['brands',x.brandsUpdatedAt],['payments',x.paymentsUpdatedAt],['moves',x.movesUpdatedAt]].filter(a=>a[1]); const old=ts.length?Math.min(...ts.map(a=>Date.parse(a[1]))):NaN; const stale=!isFinite(old)||(Date.now()-old)>192*3600e3; w.textContent='Updated: '+ts.map(a=>a[0]+' '+new Date(a[1]).toLocaleString('en-US',{timeZone:'America/New_York',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})).join(' · ')+(stale?' · OVER 8 DAYS OLD: the weekly payout pass is late':''); w.style.color=stale?'#c0392b':''; }),()=>{}); });
     __later(()=>{ db.doc('hq/snippets').onSnapshot(QS(d=>{state.snips=d.exists?d.data():null; renderSnips();}),()=>{}); });
     __later(()=>{ db.collection('brands').onSnapshot(QS(s=>{state.brands=docs(s); renderAff(); renderOpp(); renderGoogle(); try{renderShift();}catch(e){}}),()=>{}); });
     db.doc('hq/top').onSnapshot(QS(d=>{state.top=d.exists?d.data():null; renderStart();}),()=>{});
