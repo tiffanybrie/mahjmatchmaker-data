@@ -4,6 +4,24 @@
  "this_week": [
   {
    "partner": true,
+   "urgency": "SOON",
+   "found": "2026-12-14T09:40",
+   "date": "2026-12-16",
+   "day": "Wed 12/16",
+   "time": "Wed 12/16 10am CT",
+   "brand": "Oh My Mahjong",
+   "restock": true,
+   "tag": "tiles",
+   "what": "The LoveShackFancy x Oh My Mahjong collection is coming back in stock Wednesday 12/16 at 10am CT. Set your alarms!",
+   "buy": "https://www.ohmymahjong.com/collections/loveshackfancy-x-omm",
+   "url": "https://www.ohmymahjong.com/collections/loveshackfancy-x-omm",
+   "source": "IG reel",
+   "source_kind": "social",
+   "source_link": "https://www.instagram.com/reel/Dg7nli2yj83/",
+   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/omm-loveshackfancy-restock/reel-thumb-2026-12-14.jpg"
+  },
+  {
+   "partner": true,
    "urgency": "NOW",
    "found": "2026-11-30T13:50",
    "day": "Mon 11/30",
@@ -932,6 +950,22 @@
   }
  ],
  "just_dropped": [
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-14T09:40",
+   "date": "2026-12-14",
+   "day": "Mon 12/14",
+   "time": "Back in stock now",
+   "brand": "Averill",
+   "restock": true,
+   "tag": "tiles",
+   "what": "The Averill Mahjong Set, Monet's Garden is back in stock.",
+   "buy": "https://www.averillmahjong.com/products/monets-garden",
+   "url": "https://www.averillmahjong.com/products/monets-garden",
+   "source": "store",
+   "source_kind": "store"
+  },
   {
    "partner": true,
    "urgency": "NOW",
@@ -5824,6 +5858,37 @@
  ],
  "sales": [
   {
+   "brand": "Sweet Jojo Mahjong",
+   "partner": true,
+   "approved": null,
+   "hidden": false,
+   "tag": "sale",
+   "what": "The Mint Green Royal Palm tile set is $199.99 (regularly $249.99), and code MAHJMATCH takes another 10% off, for $179.99. Orders placed by 12/17 arrive before Christmas.",
+   "day": "Mon 12/14",
+   "time": "Mon 12/14 9am ET through Thu 12/17 9am ET",
+   "ends": "2026-12-17",
+   "date": "2026-12-14",
+   "found": "2026-12-14T09:40",
+   "urgency": "NOW",
+   "source": "brand email Mon 12/14",
+   "source_kind": "email",
+   "buy": "https://sweetjojomahjong.com/products/mint-green-royal-palm-collection-american-mahjong-tile-set-160pc"
+  },
+  {
+   "brand": "Charleston Mahjong Club",
+   "partner": true,
+   "hidden": true,
+   "tag": "sale",
+   "what": "Day 11 of 12 Days of Mahj-mas: a free velvet rack bag with full-size racks, Mon 12/14 only.",
+   "date": "2026-12-14",
+   "day": "Mon 12/14",
+   "urgency": "NOW",
+   "found": "2026-12-14T09:40",
+   "source": "IG post",
+   "source_kind": "social",
+   "ends": "2026-12-14"
+  },
+  {
    "brand": "Lemondrop Mahjong Co.",
    "partner": true,
    "approved": null,
@@ -7230,7 +7295,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-14T00:03",
+ "updated": "2026-12-14T09:45",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
