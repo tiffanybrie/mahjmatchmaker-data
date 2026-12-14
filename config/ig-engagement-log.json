@@ -3073,6 +3073,38 @@
    "post": "https://www.instagram.com/p/Dg3ZOc_Ps1q/",
    "what": "Post",
    "summary": "Favorites feed, 14:23pm run: Post"
+  },
+  {
+   "date": "2026-12-13",
+   "brand": "Ozark Mahjongg",
+   "post": "https://www.instagram.com/p/Dg6OvyXxfap/",
+   "posted": "2026-12-14T01:06Z",
+   "what": "2026 Open House thank-you + needlepoint giveaway",
+   "summary": "Favorites feed, 20:23 run"
+  },
+  {
+   "date": "2026-12-13",
+   "brand": "Let's Mahj On",
+   "post": "https://www.instagram.com/p/Dg6IYb_ToOa/",
+   "posted": "2026-12-14T00:09Z",
+   "what": "Holiday sale 15% through Dec 18",
+   "summary": "Favorites feed, 20:23 run"
+  },
+  {
+   "date": "2026-12-13",
+   "brand": "Mac + Miller Mahjong",
+   "post": "https://www.instagram.com/p/Dg5-YBNTLch/",
+   "posted": "2026-12-13T22:46Z",
+   "what": "Holiday giveaways with affiliates and wholesale partners",
+   "summary": "Favorites feed, 20:23 run"
+  },
+  {
+   "date": "2026-12-13",
+   "brand": "Bam! Let's Mahjong",
+   "post": "https://www.instagram.com/p/Dg5xBniTgvN/",
+   "posted": "2026-12-13T20:45Z",
+   "what": "Palm Royale under the Christmas tree",
+   "summary": "Favorites feed, 20:23 run"
   }
  ],
  "approved": [],
@@ -4272,6 +4304,16 @@
     }
    ],
    "rolled_from_12_12": "5-item list unanswered; dropped as stale."
+  },
+  {
+   "date": "2026-12-13",
+   "time_et": "20:23-20:30",
+   "list_sent": false,
+   "list_items": 0,
+   "format": "no new list; today's list already sent 14:30 ET (unanswered; rolls to tomorrow)",
+   "likes_done": 4,
+   "method": "Favorites feed, JS clicks on Like, each verified Unlike heart; no action block. Covered back to ~14:50 ET. Skipped non-partners (bird_bam_blondes, mahjongandmulligans, hostmahj).",
+   "repo_note": "Sparse recipe worked."
   }
  ],
  "chrome_closed_notified": "2026-12-12"
