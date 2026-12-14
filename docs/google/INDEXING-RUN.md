@@ -19,7 +19,7 @@ e. SAME STEP: append the ledger line (time ET to the minute, page, "indexing tas
 f. REFUSED while the slots check said a slot was free = a contradiction. Stop requesting. Work it out from the ledger (a request missing from it? times marked ~ approximate?). Write what you found in the ledger note. If it cannot be explained, go to step 5 with "unexplained refusal".
 
 ## 2. Hand work
-Pages swap.js cannot do (no pink box or FAQ: wren-mats, i-love-mahj, mahjong-co, the-mahjong-press) and sunday-mahjong (no code) are NOT improvised. They stay on docs/OVERDUE.md for Main.
+Pages swap.js cannot do (no pink box or FAQ: mahjong-co, the-mahjong-press; wren-mats and i-love-mahj were rebuilt to the standard Dec 14 and now take swap.js like every other page) and sunday-mahjong (not a partner, Tiffany Dec 14: left as it is) are NOT improvised. They stay on docs/OVERDUE.md for Main.
 
 ## 3. After the last page
 - Update HQ (artifact 5f9eff6f-cb0b-483a-a292-78d3967a86ef) doc hq/indexing: prepend today's line to the `quota` text (pages, times, refused), and write the same facts wherever docs/google/INDEXING-HQ.md says (if that file exists, it wins).
@@ -36,6 +36,7 @@ Do every step that needs no browser. Put ONE item on hq/now `vip` saying exactly
 Test a discount code. Type a password. Solve a CAPTCHA. Make a second request for a page the same day. Edit a page on docs/OVERDUE.md "hand work". Request indexing from any other task or chat.
 
 ## Waiting list (new pages saved, not yet requested)
+- Mon Dec 14 2026 ~10:05am ET (Main, Tiffany 9:21am "should be corrected"): https://www.mahjmatchmaker.com/wren-mats-discount-code and https://www.mahjmatchmaker.com/i-love-mahj-discount-code rebuilt to the one standard (pink box, FAQ, FAQPage schema dateModified 2026-12-14, SEO description), verified December 14, 2026, curl-checked, standard check PASS. Saved, NOT requested: one request each at the next sitting (the task, not a chat).
 - Dec 11 2026 ~7:55pm ET (Goat launch lane): https://www.mahjmatchmaker.com/year-of-the-goat-mahjong-tile-matches (new album page, first request; do NOT click from a chat). Also on the list: /mahjong-tile-matches (edited: Goat card added first + Purple grid) and /links (not needed).
 
 ## Every sitting (added Dec 9 by Main)
