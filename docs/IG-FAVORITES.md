@@ -83,3 +83,10 @@ Method note: the favorites menu only updates after a reload, so each add was con
 - New partners since Nov 30: Lemondrop (Nov 30), Bird Bam Tiles + Mahjilune (Dec 2) already followed + favorited (see above). No new partner or ShopMy brand this week (ShopMy adds were The Mahjong House mats, brand already in ig-handles.json). Bloomjong is still only APPLIED (GoAffPro pending), nothing to follow yet.
 - @sweetjojomahjong: followed; favorite still not stuck (50 cap). Unchanged: needs the IG app Following > Favorites view to drop one non-partner/ShopMy-only favorite. Stays on OVERDUE.
 - Sunday Mahjong read in Chrome: grid is all reels (small-business reality, nutcracker tiles, tartan racks, mats feature); no dates shown. Non-partner, so not on the reshare list. Reshares list written to hq/social (Dec 7 week).
+
+## Dec 14 (Monday brand watch, Chrome open; Sunday Mahjong grid read, sign-in showed Following)
+- New partners since Dec 7: none (36 code-truth partners checked against ig-handles.json; unchanged). New ShopMy brands: none (shopmy-crosscheck Dec 7 vs Dec 14 has the same brands). Nothing to follow or favorite, no handle added.
+- @sweetjojomahjong: still followed, favorite still not stuck (50 cap). Unchanged: needs the IG app Following > Favorites view to drop one non-partner/ShopMy-only favorite. Stays on OVERDUE.
+- Spools: footer still has no Instagram link; not followed (never guess).
+- Sunday Mahjong read in Chrome (Planoly can't): grid has a luxurious-mats cover, a December nutcracker tiles photo, a small-business reel, tartan-table and mats reels. No dates shown. Non-partner, so not on the reshare list.
+- Reshares written to hq/social (Dec 14 week): OMM Goat reveal reel, Miss Mahjong Heirloom bundle reel, Amanda Toppe Lila post.
