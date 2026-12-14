@@ -60,3 +60,4 @@ Not yet compiled: Nov 24 to Dec 2. Dec 3 lines marked UNCONFIRMED were logged as
 | 2026-12-14 15:51 | /i-love-mahj-discount-code | indexing task | OK | rebuilt to standard Dec 14 (Main), five spots December 14, standard check PASS; last crawl before: Dec 8 10:26am |
 | 2026-12-14 15:52 | /year-of-the-goat-mahjong-tile-matches | indexing task | OK | new album page, first request (Goat launch lane, saved Dec 11); last crawl before: Dec 12 10:15am (already indexed) |
 | 2026-12-14 15:53 | /mahjong-tile-matches | indexing task | OK | edited hub (Goat card added first + Purple grid), Goat card live on page (curl); last crawl before: Dec 6 8:59am. Times of the 4 lines above corrected to the system clock (first draft lines ran 1-3 min ahead). |
+| 2026-12-14 15:58 | /oh-my-mahjong-discount-code | indexing task | READ ONLY | no request; last crawl STILL Dec 7 4:52pm (7 days unread; before the Dec 7 5:10pm save); indexed |
