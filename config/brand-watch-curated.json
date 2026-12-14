@@ -344,6 +344,40 @@
  "coming_soon": [
   {
    "partner": true,
+   "urgency": "LATER",
+   "found": "2026-12-14T12:55",
+   "date": "",
+   "day": "",
+   "time": "No date yet",
+   "brand": "Mahj Mood",
+   "new": true,
+   "tag": "tiles",
+   "buy": "https://mahjmood.com",
+   "url": "https://mahjmood.com",
+   "source": "IG story",
+   "source_kind": "social",
+   "source_link": "https://www.instagram.com/stories/mahj_mood/",
+   "what": "Mahj Mood is working on a new set of ivory tiles and asked fans how thick they should be. No name or date yet."
+  },
+  {
+   "partner": true,
+   "urgency": "LATER",
+   "found": "2026-12-14T12:55",
+   "date": "",
+   "day": "",
+   "time": "No date yet",
+   "brand": "Mahj Mood",
+   "new": true,
+   "tag": "collab",
+   "buy": "https://mahjmood.com",
+   "url": "https://mahjmood.com",
+   "source": "IG story",
+   "source_kind": "social",
+   "source_link": "https://www.instagram.com/stories/mahj_mood/",
+   "what": "Mahj Mood teased a collab with Mahjong & Mulligans, a golf-themed design. No name or date yet."
+  },
+  {
+   "partner": true,
    "urgency": "SOON",
    "found": "2026-12-11T21:35",
    "brand": "Bespoke Mahjong",
@@ -7183,6 +7217,20 @@
    "approved": null,
    "tag": "sale",
    "source_link": "https://www.instagram.com/stories/peacelovemahjong/"
+  },
+  {
+   "brand": "Peace Love Mahjong",
+   "partner": true,
+   "hidden": true,
+   "tag": "sale",
+   "what": "Day 12 of 12 Days of Merry Mahj: 50% off Christmas shufflers and holiday notepads/scorecards with code STOCKINGSTUFFERS50, Mon 12/14.",
+   "date": "2026-12-14",
+   "day": "Mon 12/14",
+   "urgency": "NOW",
+   "found": "2026-12-14T12:55",
+   "source": "IG story",
+   "source_kind": "social",
+   "ends": "2026-12-14"
   }
  ],
  "nonpartners": [
@@ -7295,7 +7343,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-14T09:45",
+ "updated": "2026-12-14T12:55",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
