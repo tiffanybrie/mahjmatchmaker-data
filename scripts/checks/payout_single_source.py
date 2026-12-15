@@ -84,6 +84,10 @@ def check():
             n += 1; a = round(float(r['amount']), 2); d0 = dt.date.fromisoformat(r['date'])
             hit = [p for p in pays if p['amount'] and abs(round(float(p['amount']), 2) - a) < 0.005
                    and p['date'][:10] and abs((dt.date.fromisoformat(p['date'][:10]) - d0).days) <= 3]
+            if not hit:  # a receipt split across rows (Dec 14: ShopMy $340.68 = ShopMy 165.74 + Mini Mahjer 174.94): rows within 3 days whose note cites the receipt sum to it
+                cite = [p for p in pays if p['amount'] and f'${a:.2f}' in (p.get('note') or '') and p['date'][:10]
+                        and abs((dt.date.fromisoformat(p['date'][:10]) - d0).days) <= 3]
+                if cite and abs(sum(float(p['amount']) for p in cite) - a) < 0.005: hit = cite
             if not hit: F.append(f'PayPal read {r["read_at"][:10]} logged {r["date"]} {r["payer"]} ${a:.2f}; payments.csv has no matching row')
     I.append(f'{n} PayPal receipts in paypal-reads.csv checked against payments.csv')
     print('PAYOUT SINGLE SOURCE: ' + ('FAIL' if F else 'PASS'))

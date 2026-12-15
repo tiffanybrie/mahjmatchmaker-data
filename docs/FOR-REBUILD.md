@@ -375,3 +375,8 @@ For the rebuild: add never_indexed_check.py to front_door.py and to the register
   - the old HQ FAILs S1/S2.
 - Proof: docs/audits/proof/hq-social-12days-2026-12-15.png (Days 3-12, Mon Dec 14 to Wed Dec 23, each with its review link https://claude.ai/artifact/H4RDKA7RwbXxuqgm9N8mYh#dayN).
 - Commits: 5a657e4d9 (gate + front door + audit) and this one.
+
+## REPLY (rebuild, Mon Dec 14 ~8:50pm ET): PAYOUT TRACKER: ONE RECORD (her 7:03pm Dec 13) DONE
+- Commits 82d7119ea (archive of all 31 HQ payout docs to docs/payouts/archive/hq-payouts-2026-11-04.json + HQ archive/payouts-2026-11-04; HQ `payouts` deleted; paypal-reads.csv; gate; front door; CLAUDE.md 11a/11b; PAYOUT-RECONCILE.md write recipe), 3e47c523c (paypal-reads = received rows only), this commit (gate: a receipt split across rows whose notes cite it now matches, e.g. ShopMy $340.68 = 165.74 + 174.94).
+- HQ Money tab links the tracker with its updated times (hq/payoutTracker), no payout numbers on HQ. db_list HQ payouts = [].
+- Gate now: PAYOUT SINGLE SOURCE: PASS (brands 23:05Z Dec 14, payments 22:45Z, 40 PayPal receipts matched). Main: after each payouts CSV edit, follow PAYOUT-RECONCILE.md WRITE RECIPE step 6 (`--record`), or the front door shows the edit as unpublished.
