@@ -24,6 +24,17 @@ def money_line():
         part = m and ("?" in m[4] or re.match(r"\s*known\b", m[4]))  # "$901.47 known" = floor, some amounts still "?"
         return f"Money: {m[1]} closed {m[2]} orders / ${m[3].rstrip(",.")}{' + ? (some amounts unknown)' if part else ''} ({n}); live numbers on HQ Now." if m else f"Money: no closed-day line in {n}; live numbers on HQ Now."
     except Exception: return "Money: report not readable; live numbers on HQ Now."
+def approvals_line():
+    # brief 2026-12-15 item 6: the sweep (this session holds the Gmail connector) runs the approval search when the live status is > 8h old
+    try:
+        import json
+        st = json.loads(subprocess.run(["git","-C",str(R),"show","origin/live:docs/status/approval-sweep.json"],capture_output=True,text=True).stdout)
+        age = (dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(st["searched_at"].replace("Z","+00:00"))).total_seconds()/3600
+        head = f"Approvals: searched {age:.0f}h ago, {len(st.get('fails') or [])} not onboarded" + "".join("\n  " + f for f in st.get("fails") or [])
+        if age > 8: head += ("\nAPPROVAL SEARCH DUE: Gmail search_threads (mahjmatchmaker@) query = `python3 scripts/checks/approval_sweep.py --query` on the live"
+                             " branch; save threads to docs/money/approval-emails/<date>.json there, run approval_sweep.py on it, commit + push live.")
+        return head
+    except Exception as e: return f"APPROVAL SEARCH DUE: no readable docs/status/approval-sweep.json on live ({str(e)[:60]})"
 L=[f"FRONT DOOR {dt.date.today()} (short; old one: python3 scripts/hooks/front_door_old.py)",
 money_line(),
 f"Jobs that did not produce output: {red[1]} of {red[2]} red (proof-of-run.md)." if red else "Proof of run: could not read.",
@@ -35,6 +46,7 @@ slots.replace("Indexing slots at","Indexing:"),
 (lambda o: o[0] + ("\n" + "\n".join(o[1:]) if len(o) > 1 else ""))(run("partner_fym_live.py").stdout.strip().splitlines() or ["PARTNER ALARM: partner_fym_live.py did not run"]),
 (lambda o: o[0] + ("\n" + "\n".join(o[1:]) if len(o) > 1 else ""))(run("backs_ledger.py").stdout.strip().splitlines() or ["BACKS ALARM: backs_ledger.py did not run"]),
 "Google screenshots: " + (run("screenshot_check.py").stdout.strip().splitlines() or ["check did not run"])[0].replace("SCREENSHOTS ",""),
+approvals_line(),
 "Everything else lives in the ledgers, not here."]
 if "--no-write" not in sys.argv: (R/"docs/rebuild/front-door-draft.md").write_text("\n".join(L)+"\n")
 print("\n".join(L))
