@@ -1,14 +1,14 @@
 {
- "searched_at": "2026-12-15T19:40:00Z",
+ "searched_at": "2026-12-15T19:12:00Z",
  "query": "newer_than:3d (approved OR accepted) (application OR \"account has been approved\" OR \"affiliate program\") -\"referral order\" -\"new order\" -commission -\"new referral\"",
  "file": "docs/money/approval-emails/2026-12-15.json",
- "checked_at": "2026-12-15T19:11:49+00:00",
+ "checked_at": "2026-12-15T19:16:00+00:00",
  "threads": 3,
  "fails": [
   "NEW PARTNER: Bloomjong approved us (2026-12-14T17:10:01Z, \"Your account has been approved\"), still \"(pending)\" in affiliate-accounts.goaffpro: start onboarding"
  ],
  "ok": [
-  "Mah Jongg Maven Orders: approval 2026-12-14T19:02:47Z for a listed partner (code-truth)"
+  "Mah Jongg Maven Orders: approval 2026-12-14T19:02:47Z for a listed partner (affiliate-accounts.on_neither_shared_dashboard)"
  ],
  "new_partners": [
   {

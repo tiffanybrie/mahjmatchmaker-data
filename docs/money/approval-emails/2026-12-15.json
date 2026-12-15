@@ -1,4 +1,4 @@
-{"searched_at": "2026-12-15T19:40:00Z", "account": "mahjmatchmaker@ (Gmail connector, rebuild session)",
+{"searched_at": "2026-12-15T19:12:00Z", "account": "mahjmatchmaker@ (Gmail connector, rebuild session)",
  "query": "newer_than:3d (approved OR accepted) (application OR \"account has been approved\" OR \"affiliate program\") -\"referral order\" -\"new order\" -commission -\"new referral\"",
  "threads": [
   {"id": "1a275efa4f62e06f", "date": "2026-12-14T19:02:47Z", "sender": "mahjonggmavenorders@mahjonggmaven.com", "display": "Mah Jongg Maven Orders", "subject": "Application Accepted", "snippet": "Application approved — Welcome to our affiliate program Welcome aboard! Your application to sign up as an Affiliate for our company has been accepted!"},

@@ -12,7 +12,8 @@ A script cannot search Gmail, so the run that holds the Gmail connector does the
 Judging: referral/order/commission/payout notices are dropped. Each approval's brand (sender display name; for network senders like
 GoAffPro/UpPromote the display name is the brand) is looked up in the partner register (config/affiliate-accounts.json + config/code-truth.json).
   - not there, or there only as "(pending)"  -> FAIL "NEW PARTNER: start onboarding" + a row in docs/rebuild/registers/blocked.json for Main
-  - there                                      -> ok (an approval for a brand we already list; noted)
+  - there only as a code partner (code-truth) -> FAIL "NEW AFFILIATE ACCOUNT" (money with no reader; Maven Dec 14)
+  - there as an account                        -> ok (an approval for a brand we already list; noted)
 With no file argument it reports docs/status/approval-sweep.json and FAILs when that is missing or older than 26 hours (the search did not run).
 Writes docs/status/approval-sweep.json. Exit 1 on FAIL. Front door: scripts/hooks/front_door.py. Also printed by money_check_gate.py."""
 import json, os, re, sys, glob, datetime as dt
@@ -79,6 +80,10 @@ for t in D.get('threads') or []:
         why = 'not in the partner register' if r is None else f'still "(pending)" in {r["src"]}'
         F.append(f'NEW PARTNER: {b} approved us ({when}, "{t.get("subject")}"), {why}: start onboarding')
         rows.append({'brand': b, 'date': when, 'thread': t.get('id'), 'why': why})
+    elif r['src'] == 'code-truth':   # a code partner that just opened an affiliate account: money with no reader (Maven, Dec 14)
+        F.append(f'NEW AFFILIATE ACCOUNT: {b} approved us ({when}, "{t.get("subject")}"); the brand is a code partner but has no account in '
+                 f'config/affiliate-accounts.json: add it there and to the income readers')
+        rows.append({'brand': b, 'date': when, 'thread': t.get('id'), 'why': 'code partner with a new affiliate account not in config/affiliate-accounts.json'})
     else: OK.append(f'{b}: approval {when} for a listed partner ({r["src"]})')
 st = {'searched_at': D.get('searched_at'), 'query': D.get('query') or QUERY, 'file': os.path.relpath(a[0], ROOT), 'checked_at': now.isoformat(timespec='seconds'),
       'threads': len(D.get('threads') or []), 'fails': F, 'ok': OK, 'new_partners': rows}
