@@ -1,70 +1,70 @@
-# Partners vs the LIVE Find Your Mat-ch (1.25.22, 2026-12-15 01:27Z; scripts/rebuild/partner_fym_live.py)
+# Partners vs the LIVE Find Your Mat-ch (1.25.22, 2026-12-15 14:27Z; scripts/rebuild/partner_fym_live.py)
 
 Live = visible in the live build. Store = in stock in the store snapshot (tile sets >= $150, mats, racks; no travel). Missing = in the store, not in the live build at all (shown or hidden). Curated brands follow their rules, so a "missing" count there is the ceiling, not the target.
 
 ALARMS:
-- PARTNER ALARM: Oh My Mahjong: 1 tiles in the store, not in FYM; unowned for 73h (limit 48h).
-- PARTNER ALARM: Oh My Mahjong: 4 mats in the store, not in FYM; unowned for 73h (limit 48h).
-- PARTNER ALARM: Miss Mahjong: 2 tiles in the store, not in FYM; unowned for 73h (limit 48h).
-- PARTNER ALARM: My Fair Mahjong: 7 tiles in the store, not in FYM; unowned for 73h (limit 48h).
-- PARTNER ALARM: My Fair Mahjong: 5 mats in the store, not in FYM; unowned for 73h (limit 48h).
-- PARTNER ALARM: My Fair Mahjong: 3 racks in the store, not in FYM; unowned for 73h (limit 48h).
-- PARTNER ALARM: Bam Bird Boutique: 1 tiles in the store, not in FYM; unowned for 73h (limit 48h).
-- PARTNER ALARM: Bam Bird Boutique: 9 mats in the store, not in FYM; unowned for 73h (limit 48h).
-- PARTNER ALARM: Bam Bird Boutique: 1 racks in the store, not in FYM; unowned for 73h (limit 48h).
-- PARTNER ALARM: Bespoke Mahjong: 16 tiles in the store, not in FYM; unowned for 73h (limit 48h).
-- PARTNER ALARM: Bespoke Mahjong: 1 mats in the store, not in FYM; unowned for 73h (limit 48h).
-- PARTNER ALARM: Peace Love Mahjong: 8 mats in the store, not in FYM; unowned for 73h (limit 48h).
-- PARTNER ALARM: Peace Love Mahjong: 1 racks in the store, not in FYM; unowned for 73h (limit 48h).
-- PARTNER ALARM: Charleston Mahjong Club: 1 mats in the store, not in FYM; unowned for 73h (limit 48h).
-- PARTNER ALARM: Britt Mills: 50 mats in the store, not in FYM; unowned for 73h (limit 48h).
-- PARTNER ALARM: Amanda Toppe: 9 mats in the store, not in FYM; unowned for 73h (limit 48h).
-- PARTNER ALARM: Middle & Main Mahjong: 4 racks in the store, not in FYM; unowned for 73h (limit 48h).
-- PARTNER ALARM: Mahj Mood: 7 racks in the store, not in FYM; unowned for 73h (limit 48h).
-- PARTNER ALARM: Mahj Squad: 1 tiles in the store, not in FYM; unowned for 73h (limit 48h).
-- PARTNER ALARM: Mahj Squad: 1 mats in the store, not in FYM; unowned for 73h (limit 48h).
-- PARTNER ALARM: Mahj Squad: 2 racks in the store, not in FYM; unowned for 73h (limit 48h).
-- PARTNER ALARM: Bird & Bamboo: 2 racks in the store, not in FYM; unowned for 73h (limit 48h).
-- PARTNER ALARM: Let's Mahj On: 9 mats in the store, not in FYM; unowned for 73h (limit 48h).
-- PARTNER ALARM: Splash of Color: 647 mats in the store, not in FYM; unowned for 73h (limit 48h).
-- PARTNER ALARM: Splash of Color: 55 racks in the store, not in FYM; unowned for 73h (limit 48h).
-- PARTNER ALARM: Bam! Let's Mahjong: 6 tiles in the store, not in FYM; unowned for 73h (limit 48h).
-- PARTNER ALARM: Bam! Let's Mahjong: 1 mats in the store, not in FYM; unowned for 73h (limit 48h).
-- PARTNER ALARM: Wren Mats: 1 mats in the store, not in FYM; unowned for 73h (limit 48h).
-- PARTNER ALARM: Hip Hip Mahjong: 1 tiles in the store, not in FYM; unowned for 73h (limit 48h).
-- PARTNER ALARM: Hip Hip Mahjong: 1 racks in the store, not in FYM; unowned for 73h (limit 48h).
-- PARTNER ALARM: Virora Mahjong: 1 tiles in the store, not in FYM; unowned for 73h (limit 48h).
-- PARTNER ALARM: Virora Mahjong: 4 racks in the store, not in FYM; unowned for 73h (limit 48h).
-- PARTNER ALARM: Yellow Mountain Imports: 3 racks in the store, not in FYM; unowned for 73h (limit 48h).
-- PARTNER ALARM: Anders Ruff: 2 tiles in the store, not in FYM; unowned for 73h (limit 48h).
-- PARTNER ALARM: Anders Ruff: 2 mats in the store, not in FYM; unowned for 73h (limit 48h).
-- PARTNER ALARM: Anders Ruff: 6 racks in the store, not in FYM; unowned for 73h (limit 48h).
-- PARTNER ALARM: Mahjong Register: 12 mats in the store, not in FYM; unowned for 73h (limit 48h).
-- PARTNER ALARM: Mahjong Register: 9 racks in the store, not in FYM; unowned for 73h (limit 48h).
-- PARTNER ALARM: Let's Be Besties: 85 mats in the store, not in FYM; unowned for 73h (limit 48h).
-- PARTNER ALARM: Let's Be Besties: 2 racks in the store, not in FYM; unowned for 73h (limit 48h).
-- PARTNER ALARM: YOLO Mahjong: 4 mats in the store, not in FYM; unowned for 73h (limit 48h).
-- PARTNER ALARM: Maison Mahj: 4 racks in the store, not in FYM; unowned for 73h (limit 48h).
-- PARTNER ALARM: Noli June: 8 tiles in the store, not in FYM; unowned for 73h (limit 48h).
-- PARTNER ALARM: Noli June: 2 mats in the store, not in FYM; unowned for 73h (limit 48h).
-- PARTNER ALARM: Noli June: 3 racks in the store, not in FYM; unowned for 73h (limit 48h).
-- PARTNER ALARM: Mahj Pit: 3 racks in the store, not in FYM; unowned for 73h (limit 48h).
-- PARTNER ALARM: Mah Jongg Maven: 79 tiles in the store, not in FYM; unowned for 73h (limit 48h).
-- PARTNER ALARM: Mah Jongg Maven: 31 mats in the store, not in FYM; unowned for 73h (limit 48h).
-- PARTNER ALARM: Mah Jongg Maven: 30 racks in the store, not in FYM; unowned for 73h (limit 48h).
-- PARTNER ALARM: Mahjong by SI: 1342 mats in the store, not in FYM; unowned for 73h (limit 48h).
-- PARTNER ALARM: Fait à Main: 1 mats in the store, not in FYM; unowned for 73h (limit 48h).
-- PARTNER ALARM: Fait à Main: 1 racks in the store, not in FYM; unowned for 73h (limit 48h).
-- PARTNER ALARM: Averill Mahjong: 1 tiles in the store, not in FYM; unowned for 73h (limit 48h).
-- PARTNER ALARM: Brewtifully: 128 tiles in the store, not in FYM; unowned for 73h (limit 48h).
-- PARTNER ALARM: Brewtifully: 233 mats in the store, not in FYM; unowned for 73h (limit 48h).
-- PARTNER ALARM: Brewtifully: 6 racks in the store, not in FYM; unowned for 73h (limit 48h).
-- PARTNER ALARM: Spools: 1 tiles in the store, not in FYM; unowned for 73h (limit 48h).
-- PARTNER ALARM: Spools: 15 mats in the store, not in FYM; unowned for 73h (limit 48h).
-- PARTNER ALARM: Lemondrop Mahjong Co.: 1 mats in the store, not in FYM; unowned for 73h (limit 48h).
-- PARTNER ALARM: Bird Bam Tiles: 1 racks in the store, not in FYM; unowned for 73h (limit 48h).
-- PARTNER ALARM: Sweet Jojo Mahjong: 5 mats in the store, not in FYM; unowned for 73h (limit 48h).
-- PARTNER ALARM: Sweet Jojo Mahjong: 12 racks in the store, not in FYM; unowned for 73h (limit 48h).
+- PARTNER ALARM: Oh My Mahjong: 1 tiles in the store, not in FYM; unowned for 86h (limit 48h).
+- PARTNER ALARM: Oh My Mahjong: 4 mats in the store, not in FYM; unowned for 86h (limit 48h).
+- PARTNER ALARM: Miss Mahjong: 2 tiles in the store, not in FYM; unowned for 86h (limit 48h).
+- PARTNER ALARM: My Fair Mahjong: 7 tiles in the store, not in FYM; unowned for 86h (limit 48h).
+- PARTNER ALARM: My Fair Mahjong: 5 mats in the store, not in FYM; unowned for 86h (limit 48h).
+- PARTNER ALARM: My Fair Mahjong: 3 racks in the store, not in FYM; unowned for 86h (limit 48h).
+- PARTNER ALARM: Bam Bird Boutique: 1 tiles in the store, not in FYM; unowned for 86h (limit 48h).
+- PARTNER ALARM: Bam Bird Boutique: 9 mats in the store, not in FYM; unowned for 86h (limit 48h).
+- PARTNER ALARM: Bam Bird Boutique: 1 racks in the store, not in FYM; unowned for 86h (limit 48h).
+- PARTNER ALARM: Bespoke Mahjong: 16 tiles in the store, not in FYM; unowned for 86h (limit 48h).
+- PARTNER ALARM: Bespoke Mahjong: 1 mats in the store, not in FYM; unowned for 86h (limit 48h).
+- PARTNER ALARM: Peace Love Mahjong: 8 mats in the store, not in FYM; unowned for 86h (limit 48h).
+- PARTNER ALARM: Peace Love Mahjong: 1 racks in the store, not in FYM; unowned for 86h (limit 48h).
+- PARTNER ALARM: Charleston Mahjong Club: 1 mats in the store, not in FYM; unowned for 86h (limit 48h).
+- PARTNER ALARM: Britt Mills: 50 mats in the store, not in FYM; unowned for 86h (limit 48h).
+- PARTNER ALARM: Amanda Toppe: 9 mats in the store, not in FYM; unowned for 86h (limit 48h).
+- PARTNER ALARM: Middle & Main Mahjong: 4 racks in the store, not in FYM; unowned for 86h (limit 48h).
+- PARTNER ALARM: Mahj Mood: 7 racks in the store, not in FYM; unowned for 86h (limit 48h).
+- PARTNER ALARM: Mahj Squad: 1 tiles in the store, not in FYM; unowned for 86h (limit 48h).
+- PARTNER ALARM: Mahj Squad: 1 mats in the store, not in FYM; unowned for 86h (limit 48h).
+- PARTNER ALARM: Mahj Squad: 2 racks in the store, not in FYM; unowned for 86h (limit 48h).
+- PARTNER ALARM: Bird & Bamboo: 2 racks in the store, not in FYM; unowned for 86h (limit 48h).
+- PARTNER ALARM: Let's Mahj On: 9 mats in the store, not in FYM; unowned for 86h (limit 48h).
+- PARTNER ALARM: Splash of Color: 647 mats in the store, not in FYM; unowned for 86h (limit 48h).
+- PARTNER ALARM: Splash of Color: 55 racks in the store, not in FYM; unowned for 86h (limit 48h).
+- PARTNER ALARM: Bam! Let's Mahjong: 6 tiles in the store, not in FYM; unowned for 86h (limit 48h).
+- PARTNER ALARM: Bam! Let's Mahjong: 1 mats in the store, not in FYM; unowned for 86h (limit 48h).
+- PARTNER ALARM: Wren Mats: 1 mats in the store, not in FYM; unowned for 86h (limit 48h).
+- PARTNER ALARM: Hip Hip Mahjong: 1 tiles in the store, not in FYM; unowned for 86h (limit 48h).
+- PARTNER ALARM: Hip Hip Mahjong: 1 racks in the store, not in FYM; unowned for 86h (limit 48h).
+- PARTNER ALARM: Virora Mahjong: 1 tiles in the store, not in FYM; unowned for 86h (limit 48h).
+- PARTNER ALARM: Virora Mahjong: 4 racks in the store, not in FYM; unowned for 86h (limit 48h).
+- PARTNER ALARM: Yellow Mountain Imports: 3 racks in the store, not in FYM; unowned for 86h (limit 48h).
+- PARTNER ALARM: Anders Ruff: 2 tiles in the store, not in FYM; unowned for 86h (limit 48h).
+- PARTNER ALARM: Anders Ruff: 2 mats in the store, not in FYM; unowned for 86h (limit 48h).
+- PARTNER ALARM: Anders Ruff: 6 racks in the store, not in FYM; unowned for 86h (limit 48h).
+- PARTNER ALARM: Mahjong Register: 12 mats in the store, not in FYM; unowned for 86h (limit 48h).
+- PARTNER ALARM: Mahjong Register: 9 racks in the store, not in FYM; unowned for 86h (limit 48h).
+- PARTNER ALARM: Let's Be Besties: 85 mats in the store, not in FYM; unowned for 86h (limit 48h).
+- PARTNER ALARM: Let's Be Besties: 2 racks in the store, not in FYM; unowned for 86h (limit 48h).
+- PARTNER ALARM: YOLO Mahjong: 4 mats in the store, not in FYM; unowned for 86h (limit 48h).
+- PARTNER ALARM: Maison Mahj: 4 racks in the store, not in FYM; unowned for 86h (limit 48h).
+- PARTNER ALARM: Noli June: 8 tiles in the store, not in FYM; unowned for 86h (limit 48h).
+- PARTNER ALARM: Noli June: 2 mats in the store, not in FYM; unowned for 86h (limit 48h).
+- PARTNER ALARM: Noli June: 3 racks in the store, not in FYM; unowned for 86h (limit 48h).
+- PARTNER ALARM: Mahj Pit: 3 racks in the store, not in FYM; unowned for 86h (limit 48h).
+- PARTNER ALARM: Mah Jongg Maven: 79 tiles in the store, not in FYM; unowned for 86h (limit 48h).
+- PARTNER ALARM: Mah Jongg Maven: 31 mats in the store, not in FYM; unowned for 86h (limit 48h).
+- PARTNER ALARM: Mah Jongg Maven: 30 racks in the store, not in FYM; unowned for 86h (limit 48h).
+- PARTNER ALARM: Mahjong by SI: 1342 mats in the store, not in FYM; unowned for 86h (limit 48h).
+- PARTNER ALARM: Fait à Main: 1 mats in the store, not in FYM; unowned for 86h (limit 48h).
+- PARTNER ALARM: Fait à Main: 1 racks in the store, not in FYM; unowned for 86h (limit 48h).
+- PARTNER ALARM: Averill Mahjong: 1 tiles in the store, not in FYM; unowned for 86h (limit 48h).
+- PARTNER ALARM: Brewtifully: 128 tiles in the store, not in FYM; unowned for 86h (limit 48h).
+- PARTNER ALARM: Brewtifully: 233 mats in the store, not in FYM; unowned for 86h (limit 48h).
+- PARTNER ALARM: Brewtifully: 6 racks in the store, not in FYM; unowned for 86h (limit 48h).
+- PARTNER ALARM: Spools: 1 tiles in the store, not in FYM; unowned for 86h (limit 48h).
+- PARTNER ALARM: Spools: 15 mats in the store, not in FYM; unowned for 86h (limit 48h).
+- PARTNER ALARM: Lemondrop Mahjong Co.: 1 mats in the store, not in FYM; unowned for 86h (limit 48h).
+- PARTNER ALARM: Bird Bam Tiles: 1 racks in the store, not in FYM; unowned for 86h (limit 48h).
+- PARTNER ALARM: Sweet Jojo Mahjong: 5 mats in the store, not in FYM; unowned for 86h (limit 48h).
+- PARTNER ALARM: Sweet Jojo Mahjong: 12 racks in the store, not in FYM; unowned for 86h (limit 48h).
 
 | Brand | Live tiles / mats / racks | Store tiles / mats / racks | Missing | Platform | Store read by | Flags | Rules |
 |---|---|---|---|---|---|---|---|
