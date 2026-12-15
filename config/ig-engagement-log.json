@@ -3308,6 +3308,118 @@
    "post": "https://www.instagram.com/p/Dg8m87LAdVC/",
    "what": "post",
    "summary": "Favorites feed, 20:23 run: out-of-stock favorites back in January"
+  },
+  {
+   "date": "2026-12-15",
+   "brand": "mahjongbysi",
+   "post": "https://www.instagram.com/p/Dg-pE4SG4Mu/",
+   "what": "post",
+   "summary": "Favorites feed, 14:23 run: 12 teams, 12 mats"
+  },
+  {
+   "date": "2026-12-15",
+   "brand": "Bam Bird Boutique",
+   "post": "https://www.instagram.com/p/Dg-l1YvRklr/",
+   "what": "post",
+   "summary": "Favorites feed, 14:23 run: behind the scenes of tiles shipping"
+  },
+  {
+   "date": "2026-12-15",
+   "brand": "Let's Mahj On",
+   "post": "https://www.instagram.com/p/Dg-lVraJ95n/",
+   "what": "post",
+   "summary": "Favorites feed, 14:23 run: nutcracker ballerina sets"
+  },
+  {
+   "date": "2026-12-15",
+   "brand": "Middle & Main Mahjong",
+   "post": "https://www.instagram.com/p/Dg-jZbiMjaJ/",
+   "what": "post",
+   "summary": "Favorites feed, 14:23 run: holiday mystery boxes"
+  },
+  {
+   "date": "2026-12-15",
+   "brand": "Virora Mahjong",
+   "post": "https://www.instagram.com/p/Dg-hCnjCYNQ/",
+   "what": "post",
+   "summary": "Favorites feed, 14:23 run: reel, one more round"
+  },
+  {
+   "date": "2026-12-15",
+   "brand": "Oh My Mahjong",
+   "post": "https://www.instagram.com/p/Dg9-seVyxHK/",
+   "what": "post",
+   "summary": "Favorites feed, 14:23 run: Darling Mahj small business shoutout"
+  },
+  {
+   "date": "2026-12-15",
+   "brand": "My Fair Mahjong",
+   "post": "https://www.instagram.com/p/Dg-cPwchlfm/",
+   "what": "post",
+   "summary": "Favorites feed, 14:23 run: holiday shopping reminder"
+  },
+  {
+   "date": "2026-12-15",
+   "brand": "Tigre de Tartan",
+   "post": "https://www.instagram.com/p/Dg-aTdWgGjy/",
+   "what": "post",
+   "summary": "Favorites feed, 14:23 run: reel"
+  },
+  {
+   "date": "2026-12-15",
+   "brand": "Maison Mahj",
+   "post": "https://www.instagram.com/p/Dg-YtlZTUXq/",
+   "what": "post",
+   "summary": "Favorites feed, 14:23 run: Seine to Fifth Avenue"
+  },
+  {
+   "date": "2026-12-15",
+   "brand": "Fait à Main",
+   "post": "https://www.instagram.com/p/Dg-UraVFrJ8/",
+   "what": "post",
+   "summary": "Favorites feed, 14:23 run: we have been busy"
+  },
+  {
+   "date": "2026-12-15",
+   "brand": "Mahjong by SI",
+   "post": "https://www.instagram.com/p/Dg-TUOFJhIE/",
+   "what": "post",
+   "summary": "Favorites feed, 14:23 run: more time for mahj"
+  },
+  {
+   "date": "2026-12-15",
+   "brand": "The Mahjong House",
+   "post": "https://www.instagram.com/p/Dg-QevpHY3r/",
+   "what": "post",
+   "summary": "Favorites feed, 14:23 run: gift guides"
+  },
+  {
+   "date": "2026-12-15",
+   "brand": "Mahjong by SI",
+   "post": "https://www.instagram.com/p/Dg-M_Sqm-vY/",
+   "what": "post",
+   "summary": "Favorites feed, 14:23 run: Chattanooga tour stop"
+  },
+  {
+   "date": "2026-12-15",
+   "brand": "Let's Be Besties",
+   "post": "https://www.instagram.com/p/Dg-FgfvkvsU/",
+   "what": "post",
+   "summary": "Favorites feed, 14:23 run: post"
+  },
+  {
+   "date": "2026-12-15",
+   "brand": "Charleston Mahjong Club",
+   "post": "https://www.instagram.com/p/Dg9_kU_xtIz/",
+   "what": "post",
+   "summary": "Favorites feed, 14:23 run: post"
+  },
+  {
+   "date": "2026-12-15",
+   "brand": "Mac + Miller Mahjong",
+   "post": "https://www.instagram.com/p/Dg9-sFxzJDb/",
+   "what": "post",
+   "summary": "Favorites feed, 14:23 run: Santa Baby reel"
   }
  ],
  "approved": [],
@@ -4584,6 +4696,60 @@
    "format": "no new list; today's list already sent 14:55 ET (unanswered; rolls to tomorrow)",
    "likes_done": 4,
    "method": "Favorites feed, JS clicks on Like, each verified Unlike heart; no action block. Covered back to ~18:20 ET.",
+   "repo_note": "Sparse recipe worked."
+  },
+  {
+   "date": "2026-12-15",
+   "time_et": "14:23-15:10",
+   "list_sent": true,
+   "list_items": 6,
+   "format": "one chat message (SendUserMessage) per docs/IG-ENGAGEMENT.md (file wins over task prompt's Doc); no Doc",
+   "likes_done": 16,
+   "method": "Favorites feed, JS clicks on Like, each verified Unlike heart; no action block. Covered back to Dec 14 ~20:30 ET. Already liked earlier: Miss Mahjong, Amahj, Anders Ruff, Bam, Mini Mahjer. Skipped non-partner authors (ashleylangerconnects, themahjongwhisperer, always_time_for_mahjong, hold_call_mahj, mistywoodmahj, thetableoftheday) and OMM old-ID giveaway re-surface. mahjongbysi 4th post skipped (max 3). NOT LIKED: Rebecca Illustrated Dg-McS_jf9J (holiday sale day 4, ~9am ET) could not be re-found in feed; next run like it if still visible.",
+   "pending_list": [
+    {
+     "n": 1,
+     "brand": "Miss Mahjong",
+     "action": "worth a repost (hers)",
+     "bubble": "Out Of Office restock is Wednesday at 10 CT!"
+    },
+    {
+     "n": 2,
+     "brand": "Oh My Mahjong",
+     "post": "https://www.instagram.com/p/Dg7nli2yj83/",
+     "action": "worth a repost (hers)",
+     "bubble": "LoveShackFancy is back Wednesday at 10!"
+    },
+    {
+     "n": 3,
+     "brand": "Mini Mahjer",
+     "post": "https://www.instagram.com/p/Dg7gtL5BqB-/",
+     "action": "worth a repost (hers)",
+     "bubble": "Last call for Christmas shipping, Dec 16!"
+    },
+    {
+     "n": 4,
+     "brand": "Anders Ruff",
+     "post": "https://www.instagram.com/p/Dg8CPuez_-i/",
+     "action": "worth a repost (hers)",
+     "bubble": "Puppy love! Preorder is open, so sweet."
+    },
+    {
+     "n": 5,
+     "brand": "Maison Mahj",
+     "post": "https://www.instagram.com/p/Dg-YtlZTUXq/",
+     "action": "comment",
+     "text": "From the Seine to Fifth Avenue, so chic!"
+    },
+    {
+     "n": 6,
+     "brand": "Let's Mahj On",
+     "post": "https://www.instagram.com/p/Dg-lVraJ95n/",
+     "action": "comment",
+     "text": "Nutcracker ballerinas with pink glitter backs, I can't!"
+    }
+   ],
+   "rolled_from_12_14": "items 1-3 and Anders Ruff rolled; Mac + Miller and Maven comments dropped as stale.",
    "repo_note": "Sparse recipe worked."
   }
  ],
