@@ -1,0 +1,25 @@
+# One-off scripts kept only as history (Dec 15 quarantine). They point at covers that now live under assets/_retired and
+# will not run as-is ON PURPOSE: a new piece starts from scripts/lib/current_assets.py (registers/current-assets.json),
+# scripts/social/reels/album_reel.py for reels, and passes scripts/checks/social_preflight.py.
+scripts/fbcover/cover.py
+scripts/fbcover/build_rainbow_v6.py
+scripts/build_rainbow_v6.py
+scripts/social/feedmock/
+scripts/social/week_oct22/
+scripts/social/goat_r2/
+scripts/social/reels/goat_reel_v2.py
+scripts/social/coquette_restock/
+scripts/social/tileprofile/html/
+scripts/covers/uniform_v2.py
+scripts/covers/textured_keep.py
+# Finished launch kits (built and posted Nov 7 - Dec 10); their HTML is a record of what was made, not a template.
+assets/social/beaumont-launch/
+assets/social/deco-indigo-launch/
+assets/social/deco-lagoon-launch/
+assets/social/deco-mulberry-launch/
+assets/social/fym-pinned-nov07/
+assets/social/juniper-launch/
+assets/social/juniper-reel/
+assets/social/papaya-spritz-launch/
+assets/social/sadie-jane-launch/
+assets/social/year-of-the-goat-launch/

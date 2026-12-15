@@ -35,7 +35,8 @@ def doc(body):
     return f'<!doctype html><html><head><meta charset=utf8><style>{css(1080, 1350, "#054689")}html,body{{background:#f6e9df}}</style></head><body>{BG}{body}{FOOT}</body></html>'
 
 PHONE = f'{R}assets/social/{key}-launch/fym-phones/raw/omm-lily.png'   # Beaumont on Lily in Find Your Mat-ch, in the phone (her Dec 8 12:42pm: lead with the phone)
-ALBUM_COVER = f'{R}assets/covers/albums/00-{key}-mahjong-tiles-cover.jpg'
+sys.path.insert(0, next(os.path.join(d, 'scripts/lib') for d in [os.path.dirname(os.path.abspath(__file__))] * 1 + [os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), *['..'] * k)) for k in range(1, 5)] if os.path.exists(os.path.join(d, 'scripts/lib/current_assets.py')))); import current_assets as CA  # Dec 15: covers come from registers/current-assets.json only
+ALBUM_COVER = CA.cover(key)
 CARDS = [f'{R}assets/cards/{key}/{key}-mahjong-tiles-oh-my-mahjong-{m}-mat.jpg' for m in ('hawthorne', 'lily', 'palomino')]
 NCARDS = len(json.load(open(f'{R}assets/cards/{key}/manifest.json'))['cards'])
 ncur = N - nret

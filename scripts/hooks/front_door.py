@@ -11,8 +11,13 @@ os.chdir(R)
 def run(cmd,t):
     try: return subprocess.run(cmd,shell=True,capture_output=True,text=True,timeout=t).stdout
     except Exception: return ''
-run('git pull -q --rebase --autostash',10)
+# Dec 15: never autostash. A 10s-timeout pull killed mid-autostash dropped 236 staged renames into a dangling stash
+# (recovered by hand from git fsck). Pull only on a clean tree; otherwise fetch and say so.
+_dirty=run('git status --porcelain --untracked-files=no',10).strip()
+if _dirty: run('git fetch -q origin',20)
+else: run('git pull -q --rebase',20)
 out=[];_pr=[]
+if _dirty: out.append('NOTE: uncommitted changes here, so the front door fetched but did not pull: commit + push, then the next turn pulls.')
 try:
     pr=json.load(open('config/pause-recovery-2026-11.json'))
     op=[x for x in pr['items'] if not x.get('done')]
@@ -47,6 +52,16 @@ try:
     _ln=[x.strip() for x in _rn.stdout.splitlines() if x.startswith('NEVER SENT TO GOOGLE')]
     if _ln: out.insert(0,'CODE PAGES NEVER SENT TO GOOGLE (indexing sitting clears; scripts/checks/never_indexed_check.py):'); out[1:1]=['  - '+x for x in _ln]
 except Exception: pass
+try:
+    # Dec 15 12:58pm (Tiffany, Coquette reel: old cover + old cards reached her): retired assets quarantined, one current-asset register,
+    # old-style albums listed as Main's work list. docs/rebuild/PASTE-2026-12-15-retired-assets-and-social-gates.md items 1-3.
+    _ra=_sp.run(['python3','scripts/checks/retired_asset_check.py'],capture_output=True,text=True,timeout=60)
+    _rb=_sp.run(['python3','scripts/registers/build_current_assets.py','--check'],capture_output=True,text=True,timeout=120)
+    _la=[x.strip() for x in (_ra.stdout+_rb.stdout).splitlines() if x.strip().startswith('FAIL ')]
+    _cs=json.load(open('docs/status/album-card-style.json'))['albums']; _old=sorted(k for k,v in _cs.items() if v.get('card_style')=='old')
+    if _old: _la.append(f'FAIL {len(_old)} of {len(_cs)} live albums still serve OLD-style match cards (work list: docs/rebuild/ledger-old-style-albums.md; social_preflight refuses them)')
+    if _la: out.insert(0,'OLD ASSETS CAN SURFACE (retired_asset_check / current-assets register / album card styles):'); out[1:1]=['  - '+x for x in _la]
+except Exception as _e: out.insert(0,'OLD ASSETS CHECK DID NOT RUN: '+str(_e)[:120])
 try:
     # Main Dec 15 12:40am + 1:08am: hq/now images are /_blob/ assets; money missing[] is {brand,count} and fits the row.
     _rd=_sp.run(['python3','scripts/checks/hq_data_rules.py'],capture_output=True,text=True,timeout=20)

@@ -10,8 +10,8 @@ R = '/home/claude/mahjmatchmaker-data/'; CV = sys.argv[1].rstrip('/') + '/'; OUT
 NEW = ['pippa', 'smith', 'osler', 'talulah', 'seabreeze', 'coquette', 'cypress-forest', 'sunday-tile-set',
        'shangri-la', 'lilac-soiree', 'preppy-soiree', 'spring-love', 'papaya-spritz']
 # newest file per album (Papaya's committed uniform cover is newer than the batch run)
-OVR = {'papaya-spritz': R + 'assets/covers/albums/v2/00-papaya-spritz-mahjong-tiles-cover-uniform.jpg'}
-def path(k): return OVR.get(k, CV + k + '.jpg')
+sys.path.insert(0, next(os.path.join(d, 'scripts/lib') for d in [os.path.dirname(os.path.abspath(__file__))] * 1 + [os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), *['..'] * k)) for k in range(1, 5)] if os.path.exists(os.path.join(d, 'scripts/lib/current_assets.py')))); import current_assets as CA  # Dec 15: covers come from registers/current-assets.json only
+def path(k): return CA.cover(k)
 keys = sorted(os.path.basename(f)[:-4] for f in glob.glob(CV + '*.jpg'))
 NAVY = (5, 70, 137); PINK = (214, 96, 140); CREAM = (253, 248, 246)
 FONTS = R + 'scripts/social/tileprofile/fonts/'

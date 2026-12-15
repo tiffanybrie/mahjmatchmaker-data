@@ -15,7 +15,7 @@ NAMES = {'sunday-tile-set': 'Sunday', 'glow-wild': 'Glow Wild', 'heritage-2-0': 
 LIFT = {'malachite', 'jade', 'cypress-forest', 'tortoise', 'coquette'}   # keep their own (white) logo + subline
 def src(k):
     if k == 'sunday-tile-set': return R + 'assets/cards/sunday-tile-set/00-sunday-tile-set-mahjong-tiles-cover.jpg'
-    return [f for f in glob.glob(R + 'assets/covers/albums/*.jpg') if os.path.basename(f).split('-', 1)[1].startswith(k + '-mahjong-tiles')][0]
+    return [f for f in glob.glob(R + 'assets/_retired/covers/albums/*.jpg') if os.path.basename(f).split('-', 1)[1].startswith(k + '-mahjong-tiles')][0]
 def title(k):
     n = NAMES.get(k, k.replace('-', ' ').title()); return (n, 'Tiles 2.0') if k == 'heritage-2-0' else ((n, 'Tile Set') if k == 'sunday-tile-set' else (n, 'Tiles'))
 X0, X1, Y0, Y1 = 190, 890, 300, 1075

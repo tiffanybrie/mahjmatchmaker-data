@@ -1,7 +1,7 @@
 """Rainbow album wall (Tiffany Nov 23 8:07pm): every LIVE album cover once, no repeats, no unreleased sets, no
 Cypress/Mahjong Row, real 4:5 proportions (never squashed), sorted into a rainbow; center badge in brand colours.
 Usage: albums_wall.py <out.jpg> [W H]   (renders at 2x then downsamples so it is crisp at its real size)"""
-import os, re, sys, random, colorsys
+import os, re, sys, json, random, colorsys
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 R = '/home/claude/mahjmatchmaker-data/'; F = R + 'scripts/social/tileprofile/fonts/'
 out = sys.argv[1]; OW, OH = (int(sys.argv[2]), int(sys.argv[3])) if len(sys.argv) > 3 else (1200, 628)
@@ -9,10 +9,10 @@ S = 2; W, H = OW * S, OH * S
 live = set(re.findall(r'com/(.+?)-mahjong-tile-matches', open(R + 'config/album-urls.txt').read()))
 live |= {'papaya-spritz', 'spring-love', 'petalee', 'preppy-soiree', 'brownstone-bloom', 'juniper', 'deco-lagoon', 'lilac-soiree'}
 live -= {'cypress-forest'}
-D = R + 'assets/covers/albums/w800/'; covers = []
-for f in sorted(os.listdir(D)):
-    m = re.match(r'\d+-(.+?)-mahjong-tiles', f)
-    if m and m.group(1) in live: covers.append(D + f)
+sys.path.insert(0, next(os.path.join(d, 'scripts/lib') for d in [os.path.dirname(os.path.abspath(__file__))] * 1 + [os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), *['..'] * k)) for k in range(1, 5)] if os.path.exists(os.path.join(d, 'scripts/lib/current_assets.py')))); import current_assets as CA  # Dec 15: covers come from registers/current-assets.json only
+covers = []
+for _s, _e in sorted(json.load(open(os.path.join(CA.ROOT, 'registers/current-assets.json')))['sets'].items()):
+    if _s in live and _e.get('cover'): covers.append(os.path.join(CA.ROOT, _e['cover']))
 def hue(p):
     im = Image.open(p).convert('RGB').resize((40, 50)); px = list(im.getdata()); hs = []
     for r, g, b in px:

@@ -1,0 +1,12 @@
+{
+ "_about": "Eye-verified styles where the tagline matcher is unsure (scripts/lib/asset_style.py). Each entry: path -> {style, why, checked}. Add only after looking at the image.",
+ "covers": {
+  "assets/covers/albums/uniform-v3/year-of-the-goat.jpg": {"style": "current", "why": "Dec 10 rebuild in the standard cover format (Find Your Mat-ch pill, small)", "checked": "2026-12-15 rebuild session"},
+  "assets/covers/albums/reel-tall/year-of-the-goat.jpg": {"style": "current", "why": "Find Your Mat-ch pill (small); used by the approved Goat reel", "checked": "2026-12-15 rebuild session"},
+  "assets/covers/albums/reel-tall/beaumont.jpg": {"style": "current", "why": "Find Your Mat-ch pill (small)", "checked": "2026-12-15 rebuild session"}
+ },
+ "brands": {
+  "coquette": {"brand": "Oh My Mahjong", "collab": "LoveShackFancy x Oh My Mahjong", "code_applies": false, "why": "collab pieces take no codes"},
+  "year-of-the-goat": {"brand": "Oh My Mahjong"}
+ }
+}

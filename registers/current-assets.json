@@ -1,0 +1,1169 @@
+{
+ "_about": "Build registers/current-assets.json: per tile set, the ONE current 4:5 cover, the ONE current tall reel cover, the album",
+ "built_by": "scripts/registers/build_current_assets.py",
+ "card_style_from": "2026-12-15T18:32:59Z",
+ "sets": {
+  "amara": {
+   "slug": "amara",
+   "needs": [
+    "album serves old-style match cards: rebuild them by the album playbook (docs/rebuild/ledger-old-style-albums.md); social_preflight refuses them meanwhile"
+   ],
+   "cover_style": "current",
+   "cover_style_why": "cover-current-find-your-match-spaced.png 0.994",
+   "cover": "assets/covers/albums/uniform-v3/amara.jpg",
+   "reel_cover_tall": null,
+   "album": "amara-mahjong-tile-matches",
+   "album_url": "https://www.mahjmatchmaker.com/amara-mahjong-tile-matches",
+   "card_style": "old",
+   "card_counts": {
+    "old-social-club": 28,
+    "old-matching": 31,
+    "current": 1
+   },
+   "brand": "Oh My Mahjong",
+   "brand_page": "oh-my-mahjong-discount-code",
+   "collab": null,
+   "code_applies": true
+  },
+  "beaumont": {
+   "slug": "beaumont",
+   "needs": [
+    "no uniform 4:5 cover: build one (scripts/covers/uniform_covers.py; old source photo under assets/_retired/covers/albums)"
+   ],
+   "cover": null,
+   "cover_style": "missing",
+   "reel_cover_tall_style": "current",
+   "reel_cover_tall": "assets/covers/albums/reel-tall/beaumont.jpg",
+   "album": "beaumont-mahjong-tile-matches",
+   "album_url": "https://www.mahjmatchmaker.com/beaumont-mahjong-tile-matches",
+   "card_style": "current",
+   "card_counts": {
+    "current": 66
+   },
+   "brand": "Oh My Mahjong",
+   "brand_page": "oh-my-mahjong-discount-code",
+   "collab": null,
+   "code_applies": true
+  },
+  "birdie": {
+   "slug": "birdie",
+   "needs": [
+    "album serves old-style match cards: rebuild them by the album playbook (docs/rebuild/ledger-old-style-albums.md); social_preflight refuses them meanwhile"
+   ],
+   "cover_style": "current",
+   "cover_style_why": "cover-current-find-your-match-spaced.png 0.982",
+   "cover": "assets/covers/albums/uniform-v3/birdie.jpg",
+   "reel_cover_tall": null,
+   "album": "birdie-mahjong-tile-matches",
+   "album_url": "https://www.mahjmatchmaker.com/birdie-mahjong-tile-matches",
+   "card_style": "old",
+   "card_counts": {
+    "old-social-club": 15,
+    "current": 2,
+    "old-matching": 25
+   },
+   "brand": "Oh My Mahjong",
+   "brand_page": "oh-my-mahjong-discount-code",
+   "collab": null,
+   "code_applies": true
+  },
+  "brownstone-bloom": {
+   "slug": "brownstone-bloom",
+   "needs": [
+    "4:5 cover assets/covers/albums/uniform-v3/brownstone-bloom.jpg is unknown-style (cover-old-matching-pill.png 0.423): rebuild it in the uniform format (scripts/covers/uniform_covers.py)",
+    "album serves old-style match cards: rebuild them by the album playbook (docs/rebuild/ledger-old-style-albums.md); social_preflight refuses them meanwhile"
+   ],
+   "cover_style": "unknown",
+   "cover_style_why": "cover-old-matching-pill.png 0.423",
+   "cover": null,
+   "reel_cover_tall": null,
+   "album": "brownstone-bloom-mahjong-tile-matches",
+   "album_url": "https://www.mahjmatchmaker.com/brownstone-bloom-mahjong-tile-matches",
+   "card_style": "old",
+   "card_counts": {
+    "old-matching": 53
+   },
+   "brand": "Anders Ruff",
+   "brand_page": "anders-ruff-discount-code",
+   "collab": null,
+   "code_applies": true
+  },
+  "coquette": {
+   "slug": "coquette",
+   "needs": [
+    "album serves old-style match cards: rebuild them by the album playbook (docs/rebuild/ledger-old-style-albums.md); social_preflight refuses them meanwhile"
+   ],
+   "cover_style": "current",
+   "cover_style_why": "cover-current-find-your-match-spaced.png 0.985",
+   "cover": "assets/covers/albums/uniform-v3/coquette.jpg",
+   "reel_cover_tall": null,
+   "album": "coquette-mahjong-tile-matches",
+   "album_url": "https://www.mahjmatchmaker.com/coquette-mahjong-tile-matches",
+   "card_style": "old",
+   "card_counts": {
+    "old-social-club": 52,
+    "current": 1,
+    "old-matching": 24
+   },
+   "brand": "Oh My Mahjong",
+   "brand_page": "oh-my-mahjong-discount-code",
+   "collab": "LoveShackFancy x Oh My Mahjong",
+   "code_applies": false
+  },
+  "cypress-forest": {
+   "slug": "cypress-forest",
+   "needs": [],
+   "cover_style": "current",
+   "cover_style_why": "cover-current-find-your-match-spaced.png 0.99",
+   "cover": "assets/covers/albums/uniform-v3/cypress-forest.jpg",
+   "reel_cover_tall": null,
+   "album": null,
+   "album_url": null,
+   "card_style": "no-album",
+   "card_counts": {},
+   "brand": null,
+   "brand_page": null,
+   "collab": null,
+   "code_applies": true
+  },
+  "dandy": {
+   "slug": "dandy",
+   "needs": [
+    "album serves old-style match cards: rebuild them by the album playbook (docs/rebuild/ledger-old-style-albums.md); social_preflight refuses them meanwhile"
+   ],
+   "cover_style": "current",
+   "cover_style_why": "cover-current-find-your-match-spaced.png 0.993",
+   "cover": "assets/covers/albums/uniform-v3/dandy.jpg",
+   "reel_cover_tall": null,
+   "album": "dandy-mahjong-tile-matches",
+   "album_url": "https://www.mahjmatchmaker.com/dandy-mahjong-tile-matches",
+   "card_style": "old",
+   "card_counts": {
+    "old-social-club": 17,
+    "current": 1,
+    "old-matching": 19
+   },
+   "brand": "Oh My Mahjong",
+   "brand_page": "oh-my-mahjong-discount-code",
+   "collab": null,
+   "code_applies": true
+  },
+  "deco-indigo": {
+   "slug": "deco-indigo",
+   "needs": [],
+   "cover_style": "current",
+   "cover_style_why": "cover-current-mat-ch-pill.png 0.968",
+   "cover": "assets/covers/albums/uniform-v3/deco-indigo.jpg",
+   "reel_cover_tall_style": "current",
+   "reel_cover_tall": "assets/covers/albums/reel-tall/deco-indigo.jpg",
+   "album": "deco-indigo-mahjong-tile-matches",
+   "album_url": "https://www.mahjmatchmaker.com/deco-indigo-mahjong-tile-matches",
+   "card_style": "current",
+   "card_counts": {
+    "current": 61
+   },
+   "brand": "Bam Bird Boutique",
+   "brand_page": "bam-bird-boutique-discount-code",
+   "collab": null,
+   "code_applies": true
+  },
+  "deco-lagoon": {
+   "slug": "deco-lagoon",
+   "needs": [],
+   "cover_style": "current",
+   "cover_style_why": "cover-current-mat-ch-pill.png 0.968",
+   "cover": "assets/covers/albums/uniform-v3/deco-lagoon.jpg",
+   "reel_cover_tall_style": "current",
+   "reel_cover_tall": "assets/covers/albums/reel-tall/deco-lagoon.jpg",
+   "album": "deco-lagoon-mahjong-tile-matches",
+   "album_url": "https://www.mahjmatchmaker.com/deco-lagoon-mahjong-tile-matches",
+   "card_style": "current",
+   "card_counts": {
+    "current": 64
+   },
+   "brand": "Bam Bird Boutique",
+   "brand_page": "bam-bird-boutique-discount-code",
+   "collab": null,
+   "code_applies": true
+  },
+  "deco-mulberry": {
+   "slug": "deco-mulberry",
+   "needs": [],
+   "cover_style": "current",
+   "cover_style_why": "cover-current-mat-ch-pill.png 0.931",
+   "cover": "assets/covers/albums/uniform-v3/deco-mulberry.jpg",
+   "reel_cover_tall_style": "current",
+   "reel_cover_tall": "assets/covers/albums/reel-tall/deco-mulberry.jpg",
+   "album": "deco-mulberry-mahjong-tile-matches",
+   "album_url": "https://www.mahjmatchmaker.com/deco-mulberry-mahjong-tile-matches",
+   "card_style": "current",
+   "card_counts": {
+    "current": 76
+   },
+   "brand": "Bam Bird Boutique",
+   "brand_page": "bam-bird-boutique-discount-code",
+   "collab": null,
+   "code_applies": true
+  },
+  "drake": {
+   "slug": "drake",
+   "needs": [
+    "album serves old-style match cards: rebuild them by the album playbook (docs/rebuild/ledger-old-style-albums.md); social_preflight refuses them meanwhile"
+   ],
+   "cover_style": "current",
+   "cover_style_why": "cover-current-find-your-match-spaced.png 0.994",
+   "cover": "assets/covers/albums/uniform-v3/drake.jpg",
+   "reel_cover_tall": null,
+   "album": "drake-mahjong-tile-matches",
+   "album_url": "https://www.mahjmatchmaker.com/drake-mahjong-tile-matches",
+   "card_style": "old",
+   "card_counts": {
+    "old-social-club": 33,
+    "old-matching": 14
+   },
+   "brand": "Oh My Mahjong",
+   "brand_page": "oh-my-mahjong-discount-code",
+   "collab": null,
+   "code_applies": true
+  },
+  "emerald": {
+   "slug": "emerald",
+   "needs": [
+    "album serves old-style match cards: rebuild them by the album playbook (docs/rebuild/ledger-old-style-albums.md); social_preflight refuses them meanwhile"
+   ],
+   "cover_style": "current",
+   "cover_style_why": "cover-current-find-your-match-spaced.png 0.991",
+   "cover": "assets/covers/albums/uniform-v3/emerald.jpg",
+   "reel_cover_tall": null,
+   "album": "emerald-mahjong-tile-matches",
+   "album_url": "https://www.mahjmatchmaker.com/emerald-mahjong-tile-matches",
+   "card_style": "old",
+   "card_counts": {
+    "old-social-club": 16,
+    "old-matching": 18
+   },
+   "brand": "Oh My Mahjong",
+   "brand_page": "oh-my-mahjong-discount-code",
+   "collab": null,
+   "code_applies": true
+  },
+  "gatsby": {
+   "slug": "gatsby",
+   "needs": [
+    "album serves old-style match cards: rebuild them by the album playbook (docs/rebuild/ledger-old-style-albums.md); social_preflight refuses them meanwhile"
+   ],
+   "cover_style": "current",
+   "cover_style_why": "cover-current-find-your-match-spaced.png 0.993",
+   "cover": "assets/covers/albums/uniform-v3/gatsby.jpg",
+   "reel_cover_tall": null,
+   "album": "gatsby-mahjong-tile-matches",
+   "album_url": "https://www.mahjmatchmaker.com/gatsby-mahjong-tile-matches",
+   "card_style": "old",
+   "card_counts": {
+    "old-social-club": 17,
+    "old-matching": 31,
+    "current": 1
+   },
+   "brand": "Oh My Mahjong",
+   "brand_page": "oh-my-mahjong-discount-code",
+   "collab": null,
+   "code_applies": true
+  },
+  "gemma": {
+   "slug": "gemma",
+   "needs": [
+    "album serves old-style match cards: rebuild them by the album playbook (docs/rebuild/ledger-old-style-albums.md); social_preflight refuses them meanwhile"
+   ],
+   "cover_style": "current",
+   "cover_style_why": "cover-current-find-your-match-spaced.png 0.992",
+   "cover": "assets/covers/albums/uniform-v3/gemma.jpg",
+   "reel_cover_tall": null,
+   "album": "gemma-mahjong-tile-matches",
+   "album_url": "https://www.mahjmatchmaker.com/gemma-mahjong-tile-matches",
+   "card_style": "old",
+   "card_counts": {
+    "old-social-club": 10,
+    "old-matching": 12
+   },
+   "brand": "Oh My Mahjong",
+   "brand_page": "oh-my-mahjong-discount-code",
+   "collab": null,
+   "code_applies": true
+  },
+  "glitterville": {
+   "slug": "glitterville",
+   "needs": [
+    "album serves old-style match cards: rebuild them by the album playbook (docs/rebuild/ledger-old-style-albums.md); social_preflight refuses them meanwhile"
+   ],
+   "cover_style": "current",
+   "cover_style_why": "cover-current-find-your-match-spaced.png 0.995",
+   "cover": "assets/covers/albums/uniform-v3/glitterville.jpg",
+   "reel_cover_tall": null,
+   "album": "glitterville-mahjong-tile-matches",
+   "album_url": "https://www.mahjmatchmaker.com/glitterville-mahjong-tile-matches",
+   "card_style": "old",
+   "card_counts": {
+    "old-social-club": 13,
+    "old-matching": 15
+   },
+   "brand": "Oh My Mahjong",
+   "brand_page": "oh-my-mahjong-discount-code",
+   "collab": null,
+   "code_applies": true
+  },
+  "glow-wild": {
+   "slug": "glow-wild",
+   "needs": [
+    "album serves old-style match cards: rebuild them by the album playbook (docs/rebuild/ledger-old-style-albums.md); social_preflight refuses them meanwhile"
+   ],
+   "cover_style": "current",
+   "cover_style_why": "cover-current-find-your-match-spaced.png 0.992",
+   "cover": "assets/covers/albums/uniform-v3/glow-wild.jpg",
+   "reel_cover_tall": null,
+   "album": "glow-wild-mahjong-tile-matches",
+   "album_url": "https://www.mahjmatchmaker.com/glow-wild-mahjong-tile-matches",
+   "card_style": "old",
+   "card_counts": {
+    "old-social-club": 34,
+    "old-matching": 12,
+    "current": 1
+   },
+   "brand": "Oh My Mahjong",
+   "brand_page": "oh-my-mahjong-discount-code",
+   "collab": null,
+   "code_applies": true
+  },
+  "heritage": {
+   "slug": "heritage",
+   "needs": [
+    "album serves old-style match cards: rebuild them by the album playbook (docs/rebuild/ledger-old-style-albums.md); social_preflight refuses them meanwhile"
+   ],
+   "cover_style": "current",
+   "cover_style_why": "cover-current-find-your-match-spaced.png 0.994",
+   "cover": "assets/covers/albums/uniform-v3/heritage.jpg",
+   "reel_cover_tall": null,
+   "album": "heritage-mahjong-tile-matches",
+   "album_url": "https://www.mahjmatchmaker.com/heritage-mahjong-tile-matches",
+   "card_style": "old",
+   "card_counts": {
+    "old-social-club": 49,
+    "old-matching": 13
+   },
+   "brand": "Oh My Mahjong",
+   "brand_page": "oh-my-mahjong-discount-code",
+   "collab": null,
+   "code_applies": true
+  },
+  "heritage-2-0": {
+   "slug": "heritage-2-0",
+   "needs": [
+    "album serves old-style match cards: rebuild them by the album playbook (docs/rebuild/ledger-old-style-albums.md); social_preflight refuses them meanwhile"
+   ],
+   "cover_style": "current",
+   "cover_style_why": "cover-current-find-your-match-spaced.png 0.987",
+   "cover": "assets/covers/albums/uniform-v3/heritage-2-0.jpg",
+   "reel_cover_tall": null,
+   "album": "heritage-2-0-mahjong-tile-matches",
+   "album_url": "https://www.mahjmatchmaker.com/heritage-2-0-mahjong-tile-matches",
+   "card_style": "old",
+   "card_counts": {
+    "old-social-club": 48,
+    "old-matching": 35
+   },
+   "brand": "Oh My Mahjong",
+   "brand_page": "oh-my-mahjong-discount-code",
+   "collab": null,
+   "code_applies": true
+  },
+  "jade": {
+   "slug": "jade",
+   "needs": [
+    "album serves old-style match cards: rebuild them by the album playbook (docs/rebuild/ledger-old-style-albums.md); social_preflight refuses them meanwhile"
+   ],
+   "cover_style": "current",
+   "cover_style_why": "cover-current-find-your-match-spaced.png 0.996",
+   "cover": "assets/covers/albums/uniform-v3/jade.jpg",
+   "reel_cover_tall_style": "current",
+   "reel_cover_tall": "assets/covers/albums/reel-tall/jade.jpg",
+   "album": "jade-mahjong-tile-matches",
+   "album_url": "https://www.mahjmatchmaker.com/jade-mahjong-tile-matches",
+   "card_style": "old",
+   "card_counts": {
+    "old-social-club": 33,
+    "old-matching": 39
+   },
+   "brand": "Miss Mahjong",
+   "brand_page": "miss-mahjong-discount-code",
+   "collab": null,
+   "code_applies": true
+  },
+  "jasmine": {
+   "slug": "jasmine",
+   "needs": [
+    "album serves old-style match cards: rebuild them by the album playbook (docs/rebuild/ledger-old-style-albums.md); social_preflight refuses them meanwhile"
+   ],
+   "cover_style": "current",
+   "cover_style_why": "cover-current-find-your-match-spaced.png 0.995",
+   "cover": "assets/covers/albums/uniform-v3/jasmine.jpg",
+   "reel_cover_tall": null,
+   "album": "jasmine-mahjong-tile-matches",
+   "album_url": "https://www.mahjmatchmaker.com/jasmine-mahjong-tile-matches",
+   "card_style": "old",
+   "card_counts": {
+    "old-social-club": 10,
+    "old-matching": 21,
+    "current": 1
+   },
+   "brand": "Oh My Mahjong",
+   "brand_page": "oh-my-mahjong-discount-code",
+   "collab": null,
+   "code_applies": true
+  },
+  "juniper": {
+   "slug": "juniper",
+   "needs": [
+    "4:5 cover assets/covers/albums/uniform-v3/juniper.jpg is old-style (cover-old-matching-pill.png 0.859): rebuild it in the uniform format (scripts/covers/uniform_covers.py)",
+    "tall reel cover assets/covers/albums/reel-tall/juniper.jpg is old-style (cover-old-matching-pill.png 0.862): rebuild from the current 4:5 cover (scripts/social/covers/reel_tall.py)",
+    "album serves old-style match cards: rebuild them by the album playbook (docs/rebuild/ledger-old-style-albums.md); social_preflight refuses them meanwhile"
+   ],
+   "cover_style": "old",
+   "cover_style_why": "cover-old-matching-pill.png 0.859",
+   "cover": null,
+   "reel_cover_tall_style": "old",
+   "reel_cover_tall": null,
+   "album": "juniper-mahjong-tile-matches",
+   "album_url": "https://www.mahjmatchmaker.com/juniper-mahjong-tile-matches",
+   "card_style": "old",
+   "card_counts": {
+    "old-matching": 42
+   },
+   "brand": "Oh My Mahjong",
+   "brand_page": "oh-my-mahjong-discount-code",
+   "collab": null,
+   "code_applies": true
+  },
+  "la-fete": {
+   "slug": "la-fete",
+   "needs": [
+    "album serves old-style match cards: rebuild them by the album playbook (docs/rebuild/ledger-old-style-albums.md); social_preflight refuses them meanwhile"
+   ],
+   "cover_style": "current",
+   "cover_style_why": "cover-current-find-your-match-spaced.png 0.975",
+   "cover": "assets/covers/albums/uniform-v3/la-fete.jpg",
+   "reel_cover_tall": null,
+   "album": "la-fete-mahjong-tile-matches",
+   "album_url": "https://www.mahjmatchmaker.com/la-fete-mahjong-tile-matches",
+   "card_style": "old",
+   "card_counts": {
+    "old-social-club": 9,
+    "current": 2,
+    "old-matching": 36
+   },
+   "brand": "Oh My Mahjong",
+   "brand_page": "oh-my-mahjong-discount-code",
+   "collab": null,
+   "code_applies": true
+  },
+  "lagoon": {
+   "slug": "lagoon",
+   "needs": [
+    "album serves old-style match cards: rebuild them by the album playbook (docs/rebuild/ledger-old-style-albums.md); social_preflight refuses them meanwhile"
+   ],
+   "cover_style": "current",
+   "cover_style_why": "cover-current-find-your-match-spaced.png 0.996",
+   "cover": "assets/covers/albums/uniform-v3/lagoon.jpg",
+   "reel_cover_tall": null,
+   "album": "lagoon-mahjong-tile-matches",
+   "album_url": "https://www.mahjmatchmaker.com/lagoon-mahjong-tile-matches",
+   "card_style": "old",
+   "card_counts": {
+    "old-social-club": 34,
+    "old-matching": 9
+   },
+   "brand": "Oh My Mahjong",
+   "brand_page": "oh-my-mahjong-discount-code",
+   "collab": null,
+   "code_applies": true
+  },
+  "lilac-soiree": {
+   "slug": "lilac-soiree",
+   "needs": [
+    "album serves old-style match cards: rebuild them by the album playbook (docs/rebuild/ledger-old-style-albums.md); social_preflight refuses them meanwhile"
+   ],
+   "cover_style": "current",
+   "cover_style_why": "cover-current-find-your-match-spaced.png 0.994",
+   "cover": "assets/covers/albums/uniform-v3/lilac-soiree.jpg",
+   "reel_cover_tall": null,
+   "album": "lilac-soiree-mahjong-tile-matches",
+   "album_url": "https://www.mahjmatchmaker.com/lilac-soiree-mahjong-tile-matches",
+   "card_style": "old",
+   "card_counts": {
+    "old-matching": 9
+   },
+   "brand": "Oh My Mahjong",
+   "brand_page": "oh-my-mahjong-discount-code",
+   "collab": null,
+   "code_applies": true
+  },
+  "limoncello": {
+   "slug": "limoncello",
+   "needs": [
+    "album serves old-style match cards: rebuild them by the album playbook (docs/rebuild/ledger-old-style-albums.md); social_preflight refuses them meanwhile"
+   ],
+   "cover_style": "current",
+   "cover_style_why": "cover-current-find-your-match-spaced.png 0.988",
+   "cover": "assets/covers/albums/uniform-v3/limoncello.jpg",
+   "reel_cover_tall": null,
+   "album": "limoncello-mahjong-tile-matches",
+   "album_url": "https://www.mahjmatchmaker.com/limoncello-mahjong-tile-matches",
+   "card_style": "old",
+   "card_counts": {
+    "old-social-club": 7,
+    "old-matching": 11,
+    "current": 1
+   },
+   "brand": "Oh My Mahjong",
+   "brand_page": "oh-my-mahjong-discount-code",
+   "collab": null,
+   "code_applies": true
+  },
+  "lola": {
+   "slug": "lola",
+   "needs": [
+    "album serves old-style match cards: rebuild them by the album playbook (docs/rebuild/ledger-old-style-albums.md); social_preflight refuses them meanwhile"
+   ],
+   "cover_style": "current",
+   "cover_style_why": "cover-current-find-your-match-spaced.png 0.995",
+   "cover": "assets/covers/albums/uniform-v3/lola.jpg",
+   "reel_cover_tall": null,
+   "album": "lola-mahjong-tile-matches",
+   "album_url": "https://www.mahjmatchmaker.com/lola-mahjong-tile-matches",
+   "card_style": "old",
+   "card_counts": {
+    "old-social-club": 14,
+    "old-matching": 23,
+    "current": 1
+   },
+   "brand": "Oh My Mahjong",
+   "brand_page": "oh-my-mahjong-discount-code",
+   "collab": null,
+   "code_applies": true
+  },
+  "luminaire": {
+   "slug": "luminaire",
+   "needs": [
+    "album serves old-style match cards: rebuild them by the album playbook (docs/rebuild/ledger-old-style-albums.md); social_preflight refuses them meanwhile"
+   ],
+   "cover_style": "current",
+   "cover_style_why": "cover-current-find-your-match-spaced.png 0.97",
+   "cover": "assets/covers/albums/uniform-v3/luminaire.jpg",
+   "reel_cover_tall": null,
+   "album": "luminaire-mahjong-tile-matches",
+   "album_url": "https://www.mahjmatchmaker.com/luminaire-mahjong-tile-matches",
+   "card_style": "old",
+   "card_counts": {
+    "old-social-club": 13,
+    "current": 2,
+    "old-matching": 14
+   },
+   "brand": "Oh My Mahjong",
+   "brand_page": "oh-my-mahjong-discount-code",
+   "collab": null,
+   "code_applies": true
+  },
+  "mahjpit-merry-merry": {
+   "slug": "mahjpit-merry-merry",
+   "needs": [
+    "no uniform 4:5 cover: build one (scripts/covers/uniform_covers.py; old source photo under assets/_retired/covers/albums)"
+   ],
+   "cover": null,
+   "cover_style": "missing",
+   "reel_cover_tall": null,
+   "album": null,
+   "album_url": null,
+   "card_style": "no-album",
+   "card_counts": {},
+   "brand": null,
+   "brand_page": null,
+   "collab": null,
+   "code_applies": true
+  },
+  "malachite": {
+   "slug": "malachite",
+   "needs": [
+    "album serves old-style match cards: rebuild them by the album playbook (docs/rebuild/ledger-old-style-albums.md); social_preflight refuses them meanwhile"
+   ],
+   "cover_style": "current",
+   "cover_style_why": "cover-current-find-your-match-spaced.png 0.993",
+   "cover": "assets/covers/albums/uniform-v3/malachite.jpg",
+   "reel_cover_tall": null,
+   "album": "malachite-mahjong-tile-matches",
+   "album_url": "https://www.mahjmatchmaker.com/malachite-mahjong-tile-matches",
+   "card_style": "old",
+   "card_counts": {
+    "old-social-club": 30,
+    "old-matching": 36
+   },
+   "brand": "Miss Mahjong",
+   "brand_page": "miss-mahjong-discount-code",
+   "collab": null,
+   "code_applies": true
+  },
+  "moonlight": {
+   "slug": "moonlight",
+   "needs": [
+    "album serves old-style match cards: rebuild them by the album playbook (docs/rebuild/ledger-old-style-albums.md); social_preflight refuses them meanwhile"
+   ],
+   "cover_style": "current",
+   "cover_style_why": "cover-current-find-your-match-spaced.png 0.994",
+   "cover": "assets/covers/albums/uniform-v3/moonlight.jpg",
+   "reel_cover_tall": null,
+   "album": "moonlight-mahjong-tile-matches",
+   "album_url": "https://www.mahjmatchmaker.com/moonlight-mahjong-tile-matches",
+   "card_style": "old",
+   "card_counts": {
+    "old-social-club": 21,
+    "current": 2,
+    "old-matching": 34
+   },
+   "brand": "Oh My Mahjong",
+   "brand_page": "oh-my-mahjong-discount-code",
+   "collab": null,
+   "code_applies": true
+  },
+  "nantucket": {
+   "slug": "nantucket",
+   "needs": [
+    "album serves old-style match cards: rebuild them by the album playbook (docs/rebuild/ledger-old-style-albums.md); social_preflight refuses them meanwhile"
+   ],
+   "cover_style": "current",
+   "cover_style_why": "cover-current-find-your-match-spaced.png 0.995",
+   "cover": "assets/covers/albums/uniform-v3/nantucket.jpg",
+   "reel_cover_tall": null,
+   "album": "nantucket-mahjong-tile-matches",
+   "album_url": "https://www.mahjmatchmaker.com/nantucket-mahjong-tile-matches",
+   "card_style": "old",
+   "card_counts": {
+    "old-social-club": 4,
+    "old-matching": 49
+   },
+   "brand": "Oh My Mahjong",
+   "brand_page": "oh-my-mahjong-discount-code",
+   "collab": null,
+   "code_applies": true
+  },
+  "oasis": {
+   "slug": "oasis",
+   "needs": [
+    "no uniform 4:5 cover: build one (scripts/covers/uniform_covers.py; old source photo under assets/_retired/covers/albums)"
+   ],
+   "cover": null,
+   "cover_style": "missing",
+   "reel_cover_tall": null,
+   "album": null,
+   "album_url": null,
+   "card_style": "no-album",
+   "card_counts": {},
+   "brand": null,
+   "brand_page": null,
+   "collab": null,
+   "code_applies": true
+  },
+  "origami-timber": {
+   "slug": "origami-timber",
+   "needs": [
+    "no uniform 4:5 cover: build one (scripts/covers/uniform_covers.py; old source photo under assets/_retired/covers/albums)"
+   ],
+   "cover": null,
+   "cover_style": "missing",
+   "reel_cover_tall": null,
+   "album": null,
+   "album_url": null,
+   "card_style": "no-album",
+   "card_counts": {},
+   "brand": null,
+   "brand_page": null,
+   "collab": null,
+   "code_applies": true
+  },
+  "osler": {
+   "slug": "osler",
+   "needs": [
+    "album serves old-style match cards: rebuild them by the album playbook (docs/rebuild/ledger-old-style-albums.md); social_preflight refuses them meanwhile"
+   ],
+   "cover_style": "current",
+   "cover_style_why": "cover-current-find-your-match-spaced.png 0.994",
+   "cover": "assets/covers/albums/uniform-v3/osler.jpg",
+   "reel_cover_tall": null,
+   "album": "osler-mahjong-tile-matches",
+   "album_url": "https://www.mahjmatchmaker.com/osler-mahjong-tile-matches",
+   "card_style": "old",
+   "card_counts": {
+    "old-social-club": 12,
+    "old-matching": 28,
+    "fetch-error": 1,
+    "current": 1
+   },
+   "brand": "Oh My Mahjong",
+   "brand_page": "oh-my-mahjong-discount-code",
+   "collab": null,
+   "code_applies": true
+  },
+  "palm-royale": {
+   "slug": "palm-royale",
+   "needs": [
+    "album serves old-style match cards: rebuild them by the album playbook (docs/rebuild/ledger-old-style-albums.md); social_preflight refuses them meanwhile"
+   ],
+   "cover_style": "current",
+   "cover_style_why": "cover-current-find-your-match-spaced.png 0.977",
+   "cover": "assets/covers/albums/uniform-v3/palm-royale.jpg",
+   "reel_cover_tall": null,
+   "album": "palm-royale-mahjong-tile-matches",
+   "album_url": "https://www.mahjmatchmaker.com/palm-royale-mahjong-tile-matches",
+   "card_style": "old",
+   "card_counts": {
+    "old-social-club": 15,
+    "old-matching": 11
+   },
+   "brand": "Oh My Mahjong",
+   "brand_page": "oh-my-mahjong-discount-code",
+   "collab": null,
+   "code_applies": true
+  },
+  "papaya-spritz": {
+   "slug": "papaya-spritz",
+   "needs": [
+    "tall reel cover assets/covers/albums/reel-tall/papaya-spritz.jpg is old-style (cover-old-matching-pill.png 0.86): rebuild from the current 4:5 cover (scripts/social/covers/reel_tall.py)",
+    "album serves old-style match cards: rebuild them by the album playbook (docs/rebuild/ledger-old-style-albums.md); social_preflight refuses them meanwhile"
+   ],
+   "cover_style": "current",
+   "cover_style_why": "cover-current-find-your-match-spaced.png 0.995",
+   "cover": "assets/covers/albums/uniform-v3/papaya-spritz.jpg",
+   "reel_cover_tall_style": "old",
+   "reel_cover_tall": null,
+   "album": "papaya-spritz-mahjong-tile-matches",
+   "album_url": "https://www.mahjmatchmaker.com/papaya-spritz-mahjong-tile-matches",
+   "card_style": "old",
+   "card_counts": {
+    "old-matching": 56
+   },
+   "brand": "Oh My Mahjong",
+   "brand_page": "oh-my-mahjong-discount-code",
+   "collab": null,
+   "code_applies": true
+  },
+  "pearlescent": {
+   "slug": "pearlescent",
+   "needs": [
+    "album serves old-style match cards: rebuild them by the album playbook (docs/rebuild/ledger-old-style-albums.md); social_preflight refuses them meanwhile"
+   ],
+   "cover_style": "current",
+   "cover_style_why": "cover-current-find-your-match-spaced.png 0.977",
+   "cover": "assets/covers/albums/uniform-v3/pearlescent.jpg",
+   "reel_cover_tall": null,
+   "album": "pearlescent-mahjong-tile-matches",
+   "album_url": "https://www.mahjmatchmaker.com/pearlescent-mahjong-tile-matches",
+   "card_style": "old",
+   "card_counts": {
+    "old-social-club": 21,
+    "current": 1,
+    "old-matching": 20
+   },
+   "brand": "Oh My Mahjong",
+   "brand_page": "oh-my-mahjong-discount-code",
+   "collab": null,
+   "code_applies": true
+  },
+  "petalee": {
+   "slug": "petalee",
+   "needs": [
+    "no uniform 4:5 cover: build one (scripts/covers/uniform_covers.py; old source photo under assets/_retired/covers/albums)"
+   ],
+   "cover": null,
+   "cover_style": "missing",
+   "reel_cover_tall": null,
+   "album": null,
+   "album_url": null,
+   "card_style": "no-album",
+   "card_counts": {},
+   "brand": null,
+   "brand_page": null,
+   "collab": null,
+   "code_applies": true
+  },
+  "pippa": {
+   "slug": "pippa",
+   "needs": [
+    "album serves old-style match cards: rebuild them by the album playbook (docs/rebuild/ledger-old-style-albums.md); social_preflight refuses them meanwhile"
+   ],
+   "cover_style": "current",
+   "cover_style_why": "cover-current-find-your-match-spaced.png 0.983",
+   "cover": "assets/covers/albums/uniform-v3/pippa.jpg",
+   "reel_cover_tall": null,
+   "album": "pippa-mahjong-tile-matches",
+   "album_url": "https://www.mahjmatchmaker.com/pippa-mahjong-tile-matches",
+   "card_style": "old",
+   "card_counts": {
+    "old-social-club": 19,
+    "old-matching": 10,
+    "fetch-error": 2
+   },
+   "brand": "Oh My Mahjong",
+   "brand_page": "oh-my-mahjong-discount-code",
+   "collab": null,
+   "code_applies": true
+  },
+  "preppy-soiree": {
+   "slug": "preppy-soiree",
+   "needs": [
+    "album serves old-style match cards: rebuild them by the album playbook (docs/rebuild/ledger-old-style-albums.md); social_preflight refuses them meanwhile"
+   ],
+   "cover_style": "current",
+   "cover_style_why": "cover-current-find-your-match-spaced.png 0.996",
+   "cover": "assets/covers/albums/uniform-v3/preppy-soiree.jpg",
+   "reel_cover_tall": null,
+   "album": "preppy-soiree-mahjong-tile-matches",
+   "album_url": "https://www.mahjmatchmaker.com/preppy-soiree-mahjong-tile-matches",
+   "card_style": "old",
+   "card_counts": {
+    "old-matching": 20
+   },
+   "brand": "Oh My Mahjong",
+   "brand_page": "oh-my-mahjong-discount-code",
+   "collab": null,
+   "code_applies": true
+  },
+  "sadie-jane": {
+   "slug": "sadie-jane",
+   "needs": [
+    "no uniform 4:5 cover: build one (scripts/covers/uniform_covers.py; old source photo under assets/_retired/covers/albums)",
+    "tall reel cover assets/covers/albums/reel-tall/sadie-jane.jpg is old-style (cover-old-matching-pill.png 0.862): rebuild from the current 4:5 cover (scripts/social/covers/reel_tall.py)",
+    "album serves old-style match cards: rebuild them by the album playbook (docs/rebuild/ledger-old-style-albums.md); social_preflight refuses them meanwhile"
+   ],
+   "cover": null,
+   "cover_style": "missing",
+   "reel_cover_tall_style": "old",
+   "reel_cover_tall": null,
+   "album": "sadie-jane-mahjong-tile-matches",
+   "album_url": "https://www.mahjmatchmaker.com/sadie-jane-mahjong-tile-matches",
+   "card_style": "old",
+   "card_counts": {
+    "old-matching": 60
+   },
+   "brand": "Oh My Mahjong",
+   "brand_page": "oh-my-mahjong-discount-code",
+   "collab": null,
+   "code_applies": true
+  },
+  "seabreeze": {
+   "slug": "seabreeze",
+   "needs": [
+    "album serves old-style match cards: rebuild them by the album playbook (docs/rebuild/ledger-old-style-albums.md); social_preflight refuses them meanwhile"
+   ],
+   "cover_style": "current",
+   "cover_style_why": "cover-current-find-your-match-spaced.png 0.995",
+   "cover": "assets/covers/albums/uniform-v3/seabreeze.jpg",
+   "reel_cover_tall": null,
+   "album": "seabreeze-mahjong-tile-matches",
+   "album_url": "https://www.mahjmatchmaker.com/seabreeze-mahjong-tile-matches",
+   "card_style": "old",
+   "card_counts": {
+    "old-matching": 38
+   },
+   "brand": "Oh My Mahjong",
+   "brand_page": "oh-my-mahjong-discount-code",
+   "collab": null,
+   "code_applies": true
+  },
+  "shangri-la": {
+   "slug": "shangri-la",
+   "needs": [
+    "album serves old-style match cards: rebuild them by the album playbook (docs/rebuild/ledger-old-style-albums.md); social_preflight refuses them meanwhile"
+   ],
+   "cover_style": "current",
+   "cover_style_why": "cover-current-find-your-match-spaced.png 0.995",
+   "cover": "assets/covers/albums/uniform-v3/shangri-la.jpg",
+   "reel_cover_tall": null,
+   "album": "shangri-la-mahjong-tile-matches",
+   "album_url": "https://www.mahjmatchmaker.com/shangri-la-mahjong-tile-matches",
+   "card_style": "old",
+   "card_counts": {
+    "old-matching": 29
+   },
+   "brand": "Oh My Mahjong",
+   "brand_page": "oh-my-mahjong-discount-code",
+   "collab": null,
+   "code_applies": true
+  },
+  "sierra": {
+   "slug": "sierra",
+   "needs": [
+    "album serves old-style match cards: rebuild them by the album playbook (docs/rebuild/ledger-old-style-albums.md); social_preflight refuses them meanwhile"
+   ],
+   "cover_style": "current",
+   "cover_style_why": "cover-current-find-your-match-spaced.png 0.996",
+   "cover": "assets/covers/albums/uniform-v3/sierra.jpg",
+   "reel_cover_tall": null,
+   "album": "sierra-mahjong-tile-matches",
+   "album_url": "https://www.mahjmatchmaker.com/sierra-mahjong-tile-matches",
+   "card_style": "old",
+   "card_counts": {
+    "old-social-club": 11,
+    "old-matching": 12
+   },
+   "brand": "Oh My Mahjong",
+   "brand_page": "oh-my-mahjong-discount-code",
+   "collab": null,
+   "code_applies": true
+  },
+  "smith": {
+   "slug": "smith",
+   "needs": [
+    "album serves old-style match cards: rebuild them by the album playbook (docs/rebuild/ledger-old-style-albums.md); social_preflight refuses them meanwhile"
+   ],
+   "cover_style": "current",
+   "cover_style_why": "cover-current-find-your-match-spaced.png 0.994",
+   "cover": "assets/covers/albums/uniform-v3/smith.jpg",
+   "reel_cover_tall": null,
+   "album": "smith-mahjong-tile-matches",
+   "album_url": "https://www.mahjmatchmaker.com/smith-mahjong-tile-matches",
+   "card_style": "old",
+   "card_counts": {
+    "old-social-club": 12,
+    "old-matching": 22
+   },
+   "brand": "Oh My Mahjong",
+   "brand_page": "oh-my-mahjong-discount-code",
+   "collab": null,
+   "code_applies": true
+  },
+  "solara": {
+   "slug": "solara",
+   "needs": [
+    "album serves old-style match cards: rebuild them by the album playbook (docs/rebuild/ledger-old-style-albums.md); social_preflight refuses them meanwhile"
+   ],
+   "cover_style": "current",
+   "cover_style_why": "cover-current-find-your-match-spaced.png 0.986",
+   "cover": "assets/covers/albums/uniform-v3/solara.jpg",
+   "reel_cover_tall": null,
+   "album": "solara-mahjong-tile-matches",
+   "album_url": "https://www.mahjmatchmaker.com/solara-mahjong-tile-matches",
+   "card_style": "old",
+   "card_counts": {
+    "old-social-club": 32,
+    "old-matching": 14
+   },
+   "brand": "Oh My Mahjong",
+   "brand_page": "oh-my-mahjong-discount-code",
+   "collab": null,
+   "code_applies": true
+  },
+  "sorbet": {
+   "slug": "sorbet",
+   "needs": [
+    "album serves old-style match cards: rebuild them by the album playbook (docs/rebuild/ledger-old-style-albums.md); social_preflight refuses them meanwhile"
+   ],
+   "cover_style": "current",
+   "cover_style_why": "cover-current-find-your-match-spaced.png 0.983",
+   "cover": "assets/covers/albums/uniform-v3/sorbet.jpg",
+   "reel_cover_tall": null,
+   "album": "sorbet-mahjong-tile-matches",
+   "album_url": "https://www.mahjmatchmaker.com/sorbet-mahjong-tile-matches",
+   "card_style": "old",
+   "card_counts": {
+    "current": 1,
+    "old-matching": 21,
+    "old-social-club": 4
+   },
+   "brand": "Oh My Mahjong",
+   "brand_page": "oh-my-mahjong-discount-code",
+   "collab": null,
+   "code_applies": true
+  },
+  "spring-love": {
+   "slug": "spring-love",
+   "needs": [
+    "album serves old-style match cards: rebuild them by the album playbook (docs/rebuild/ledger-old-style-albums.md); social_preflight refuses them meanwhile"
+   ],
+   "cover_style": "current",
+   "cover_style_why": "cover-current-find-your-match-spaced.png 0.988",
+   "cover": "assets/covers/albums/uniform-v3/spring-love.jpg",
+   "reel_cover_tall": null,
+   "album": "spring-love-mahjong-tile-matches",
+   "album_url": "https://www.mahjmatchmaker.com/spring-love-mahjong-tile-matches",
+   "card_style": "old",
+   "card_counts": {
+    "old-matching": 19
+   },
+   "brand": "Oh My Mahjong",
+   "brand_page": "oh-my-mahjong-discount-code",
+   "collab": null,
+   "code_applies": true
+  },
+  "style-of-your-life": {
+   "slug": "style-of-your-life",
+   "needs": [
+    "no uniform 4:5 cover: build one (scripts/covers/uniform_covers.py; old source photo under assets/_retired/covers/albums)"
+   ],
+   "cover": null,
+   "cover_style": "missing",
+   "reel_cover_tall": null,
+   "album": null,
+   "album_url": null,
+   "card_style": "no-album",
+   "card_counts": {},
+   "brand": null,
+   "brand_page": null,
+   "collab": null,
+   "code_applies": true
+  },
+  "sunday-tile-set": {
+   "slug": "sunday-tile-set",
+   "needs": [
+    "album serves old-style match cards: rebuild them by the album playbook (docs/rebuild/ledger-old-style-albums.md); social_preflight refuses them meanwhile"
+   ],
+   "cover_style": "current",
+   "cover_style_why": "cover-current-find-your-match-spaced.png 0.993",
+   "cover": "assets/covers/albums/uniform-v3/sunday-tile-set.jpg",
+   "reel_cover_tall": null,
+   "album": "sunday-tile-set-mahjong-tile-matches",
+   "album_url": "https://www.mahjmatchmaker.com/sunday-tile-set-mahjong-tile-matches",
+   "card_style": "old",
+   "card_counts": {
+    "old-matching": 9
+   },
+   "brand": null,
+   "brand_page": null,
+   "collab": null,
+   "code_applies": true
+  },
+  "sunset": {
+   "slug": "sunset",
+   "needs": [
+    "album serves old-style match cards: rebuild them by the album playbook (docs/rebuild/ledger-old-style-albums.md); social_preflight refuses them meanwhile"
+   ],
+   "cover_style": "current",
+   "cover_style_why": "cover-current-find-your-match-spaced.png 0.987",
+   "cover": "assets/covers/albums/uniform-v3/sunset.jpg",
+   "reel_cover_tall": null,
+   "album": "sunset-mahjong-tile-matches",
+   "album_url": "https://www.mahjmatchmaker.com/sunset-mahjong-tile-matches",
+   "card_style": "old",
+   "card_counts": {
+    "old-social-club": 6,
+    "old-matching": 9
+   },
+   "brand": "Oh My Mahjong",
+   "brand_page": "oh-my-mahjong-discount-code",
+   "collab": null,
+   "code_applies": true
+  },
+  "talulah": {
+   "slug": "talulah",
+   "needs": [
+    "album serves old-style match cards: rebuild them by the album playbook (docs/rebuild/ledger-old-style-albums.md); social_preflight refuses them meanwhile"
+   ],
+   "cover_style": "current",
+   "cover_style_why": "cover-current-find-your-match-spaced.png 0.989",
+   "cover": "assets/covers/albums/uniform-v3/talulah.jpg",
+   "reel_cover_tall": null,
+   "album": "talulah-mahjong-tile-matches",
+   "album_url": "https://www.mahjmatchmaker.com/talulah-mahjong-tile-matches",
+   "card_style": "old",
+   "card_counts": {
+    "old-social-club": 21,
+    "current": 1,
+    "old-matching": 18
+   },
+   "brand": "Oh My Mahjong",
+   "brand_page": "oh-my-mahjong-discount-code",
+   "collab": null,
+   "code_applies": true
+  },
+  "taylor": {
+   "slug": "taylor",
+   "needs": [
+    "album serves old-style match cards: rebuild them by the album playbook (docs/rebuild/ledger-old-style-albums.md); social_preflight refuses them meanwhile"
+   ],
+   "cover_style": "current",
+   "cover_style_why": "cover-current-find-your-match-spaced.png 0.972",
+   "cover": "assets/covers/albums/uniform-v3/taylor.jpg",
+   "reel_cover_tall": null,
+   "album": "taylor-mahjong-tile-matches",
+   "album_url": "https://www.mahjmatchmaker.com/taylor-mahjong-tile-matches",
+   "card_style": "old",
+   "card_counts": {
+    "old-social-club": 9,
+    "current": 1,
+    "old-matching": 15
+   },
+   "brand": "Oh My Mahjong",
+   "brand_page": "oh-my-mahjong-discount-code",
+   "collab": null,
+   "code_applies": true
+  },
+  "tortoise": {
+   "slug": "tortoise",
+   "needs": [
+    "album serves old-style match cards: rebuild them by the album playbook (docs/rebuild/ledger-old-style-albums.md); social_preflight refuses them meanwhile"
+   ],
+   "cover_style": "current",
+   "cover_style_why": "cover-current-find-your-match-spaced.png 0.996",
+   "cover": "assets/covers/albums/uniform-v3/tortoise.jpg",
+   "reel_cover_tall_style": "current",
+   "reel_cover_tall": "assets/covers/albums/reel-tall/tortoise.jpg",
+   "album": "tortoise-mahjong-tile-matches",
+   "album_url": "https://www.mahjmatchmaker.com/tortoise-mahjong-tile-matches",
+   "card_style": "old",
+   "card_counts": {
+    "old-social-club": 39,
+    "old-matching": 15
+   },
+   "brand": "Bam Bird Boutique",
+   "brand_page": "bam-bird-boutique-discount-code",
+   "collab": null,
+   "code_applies": true
+  },
+  "willow": {
+   "slug": "willow",
+   "needs": [
+    "album serves old-style match cards: rebuild them by the album playbook (docs/rebuild/ledger-old-style-albums.md); social_preflight refuses them meanwhile"
+   ],
+   "cover_style": "current",
+   "cover_style_why": "cover-current-find-your-match-spaced.png 0.99",
+   "cover": "assets/covers/albums/uniform-v3/willow.jpg",
+   "reel_cover_tall": null,
+   "album": "willow-mahjong-tile-matches",
+   "album_url": "https://www.mahjmatchmaker.com/willow-mahjong-tile-matches",
+   "card_style": "old",
+   "card_counts": {
+    "old-social-club": 40,
+    "current": 1,
+    "old-matching": 9
+   },
+   "brand": "Oh My Mahjong",
+   "brand_page": "oh-my-mahjong-discount-code",
+   "collab": null,
+   "code_applies": true
+  },
+  "year-of-the-goat": {
+   "slug": "year-of-the-goat",
+   "needs": [],
+   "cover_style": "current",
+   "cover_style_why": "override: Dec 10 rebuild in the standard cover format (Find Your Mat-ch pill, small)",
+   "cover": "assets/covers/albums/uniform-v3/year-of-the-goat.jpg",
+   "reel_cover_tall_style": "current",
+   "reel_cover_tall": "assets/covers/albums/reel-tall/year-of-the-goat.jpg",
+   "album": "year-of-the-goat-mahjong-tile-matches",
+   "album_url": "https://www.mahjmatchmaker.com/year-of-the-goat-mahjong-tile-matches",
+   "card_style": "current",
+   "card_counts": {
+    "current": 64
+   },
+   "brand": "Oh My Mahjong",
+   "brand_page": null,
+   "collab": null,
+   "code_applies": true
+  }
+ }
+}

@@ -25,6 +25,7 @@ cv.save(f'{OUT}/1.jpg', quality=93)
 e = __import__('html').escape
 # end slide (Tiffany, Oct 19 night): album cover with her real match cards peeking out behind (homepage holiday style)
 import glob as _g
+sys.path.insert(0, next(os.path.join(d, 'scripts/lib') for d in [os.path.dirname(os.path.abspath(__file__))] * 1 + [os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), *['..'] * k)) for k in range(1, 5)] if os.path.exists(os.path.join(d, 'scripts/lib/current_assets.py')))); import current_assets as CA  # Dec 15: covers come from registers/current-assets.json only
 def _card(slug): 
     f = _g.glob(R + f'assets/cards/{key}/{key}-mahjong-tiles-*{slug}-mat.jpg'); return url(f[0]) if f else None
 _peek = [c for c in (_card(x) for x in P.get('album_peek', [])) if c][:4]
@@ -34,9 +35,9 @@ for (dx, dy, rot, z), c in sorted(zip(_pos, _peek), key=lambda t: t[0][3]):
     fan += (f'<div class="ph" style="position:absolute;left:{450 - 180 + dx}px;top:{dy + 50}px;width:360px;height:450px;border-radius:18px;'
             f'background-image:url({c});box-shadow:0 0 0 8px #fff,0 12px 28px rgba(6,40,90,.18);transform:rotate({rot}deg);z-index:{z}"></div>')
 fan += (f'<div class="ph" style="position:absolute;left:{450 - 220}px;top:10px;width:440px;height:550px;border-radius:22px;z-index:5;'
-        f"background-image:url({url(next((c for c in [f'assets/covers/albums/v2/00-{key}-mahjong-tiles-cover-uniform.jpg'] if os.path.exists(R + c)), f'assets/covers/albums/w800/00-{key}-mahjong-tiles-cover.jpg'))});box-shadow:0 0 0 10px #fff,0 18px 40px rgba(6,40,90,.24)\"></div>")
+        f"background-image:url({url(os.path.relpath(CA.cover(key), R))});box-shadow:0 0 0 10px #fff,0 18px 40px rgba(6,40,90,.24)\"></div>")
 if P.get('end_fan'):   # Tiffany Nov 23 8:23pm: newest match card front and centre, cards fanned wide enough to read
-    _cv = url(f'assets/covers/albums/w800/00-{key}-mahjong-tiles-cover.jpg')
+    _cv = url(os.path.relpath(CA.cover(key), R))
     _items = [(_cv if x == 'cover' else _card(x)) for x in P['end_fan']]
     _L = [(-300, 46, -10, 1), (300, 46, 10, 1), (0, 0, 0, 3)]
     fan = ''.join(f'<div class="ph" style="position:absolute;left:{450 - 200 + dx}px;top:{dy + 20}px;width:400px;height:500px;border-radius:20px;'

@@ -6405,7 +6405,7 @@
    "status": "todo",
    "added": "2026-11-13",
    "name": "Petalée",
-   "image": "assets/covers/albums/00-petalee-mahjong-tiles-cover.jpg",
+   "image": null, "image_needed": "current cover from registers/current-assets.json (Petalee has none yet: old design retired Dec 15)",
    "note": "Our album cover exists, but https://www.mahjmatchmaker.com/petalee-mahjong-tile-matches is 404 as of Nov 13 (album staged, not live). Pin once the album page is live."
   },
   {

@@ -27,6 +27,9 @@ REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 QUEUE = os.path.join(REPO, 'config/pinterest/queue.json')
 OUT = os.path.join(REPO, 'assets/social/pinterest/pins/auto')
 COVERS = os.path.join(REPO, 'assets/covers/albums/uniform-v3')
+def _cover(slug):   # Dec 15: only a CURRENT cover from registers/current-assets.json ('' = none, so no pin)
+    try: return os.path.join(REPO, json.load(open(os.path.join(REPO, 'registers/current-assets.json')))['sets'][slug]['cover'] or '')
+    except Exception: return ''
 HCOVERS = os.path.join(REPO, 'assets/covers/holiday')
 SITE = 'https://www.mahjmatchmaker.com'
 UA = 'Mozilla/5.0 (MahjMatchmaker autopin)'
@@ -157,7 +160,7 @@ def refresh():
         if u in have: continue
         m = re.match(SITE + r'/([a-z0-9-]+)-mahjong-tile-matches$', u)
         if m and m.group(1) not in HUBS and m.group(1) != '':
-            slug = m.group(1); cov = os.path.join(COVERS, slug + '.jpg')
+            slug = m.group(1); cov = _cover(slug)
             page = get(u); t = re.search(r'<title>(.*?)</title>', page, re.S)
             title = clean_title(t.group(1)) if t else slug
             brand = 'Oh My Mahjong'
@@ -357,7 +360,7 @@ def expand(per_album=3):
         cards, guide = scrape_album(slug); N = len(cards)
         cw = ' and '.join(COLOR_WORDS[c] for c in hubs if c not in ('masculine', 'ivory', 'brown'))[:30]
         # cover on every board it belongs to
-        cov = os.path.join(COVERS, slug + '.jpg')
+        cov = _cover(slug)
         on = {i.get('board') for i in items if i.get('url') == url and i['kind'] in ('album', 'cover2', 'oct19')}
         for k, b in enumerate(bl):
             iid = f'cover2-{slug}-{BOARDS[b][-3:]}'

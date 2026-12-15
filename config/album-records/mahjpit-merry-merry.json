@@ -1297,12 +1297,12 @@
  "covers": {
   "options": [
    {
-    "img": "assets/covers/albums/00-mahjpit-merry-merry-mahjong-tiles-cover.jpg",
+    "img": "assets/_retired/covers/albums/00-mahjpit-merry-merry-mahjong-tiles-cover.jpg",
     "label": "Faces + backs",
     "note": "The approved, straightened tile photo as-is (faces row 4-7 between gold confetti backs)."
    },
    {
-    "img": "assets/covers/albums/options/00-mahjpit-merry-merry-mahjong-tiles-cover-B-backs.jpg",
+    "img": "assets/_retired/covers/albums/options/00-mahjpit-merry-merry-mahjong-tiles-cover-B-backs.jpg",
     "label": "Backs only",
     "note": "Gold confetti backs only crop, no faces."
    }

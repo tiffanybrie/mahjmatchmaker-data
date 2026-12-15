@@ -1,0 +1,745 @@
+{
+ "at": "2026-12-15T18:32:59Z",
+ "albums": {
+  "amara": {
+   "cards": 60,
+   "counts": {
+    "old-social-club": 28,
+    "old-matching": 31,
+    "current": 1
+   },
+   "card_style": "old",
+   "old_examples": [
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/8ce51e60-ca62-4b6c-bae3-485145d2931a/15-amara-mahjong-tiles-mahj-and-vine-chinoiserie-songbird-mat.jpg?format=750w",
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/e7e50eec-eee2-4642-8447-2efbebbdd5ff/17-amara-mahjong-tiles-splash-of-color-asian-chinoiserie-mat.jpg?format=750w",
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/b73e1ec9-1b28-430d-aaf5-feba60de230a/19-amara-mahjong-tiles-mahj-squad-palm-springs-mat.jpg?format=750w"
+   ],
+   "fetch_errors": [],
+   "code_note": ""
+  },
+  "beaumont": {
+   "cards": 66,
+   "counts": {
+    "current": 66
+   },
+   "card_style": "current",
+   "old_examples": [],
+   "fetch_errors": [],
+   "code_note": ""
+  },
+  "birdie": {
+   "cards": 42,
+   "counts": {
+    "old-social-club": 15,
+    "current": 2,
+    "old-matching": 25
+   },
+   "card_style": "old",
+   "old_examples": [
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/0244ad9a-a963-44b1-a2a4-f1eaed7809f5/12-birdie-mahjong-tiles-oh-my-mahjong-jade-mat.jpg?format=750w",
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/6635a71f-0fa9-46d2-98d5-7a07ce88e887/06-birdie-mahjong-tiles-oh-my-mahjong-luna-mat.jpg?format=750w",
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/adfbc0cb-a865-4435-95a1-42500b91da61/08-birdie-mahjong-tiles-oh-my-mahjong-heron-mat.jpg?format=750w"
+   ],
+   "fetch_errors": [],
+   "code_note": ""
+  },
+  "brownstone-bloom": {
+   "cards": 53,
+   "counts": {
+    "old-matching": 53
+   },
+   "card_style": "old",
+   "old_examples": [
+    "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@55b9ce20baa66d3d2db213042c2e40acf397ce44/assets/cards/album-fix-nov09/brownstone-bloom-mahjong-tiles-anders-ruff-brownstone-bloom-mat.jpg",
+    "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@b63ce533a067002730a27790f012ace4a83ac3e2/assets/cards/brownstone-bloom-oct31/brownstone-bloom-mahjong-tiles-britt-mills-scarlett-mat.jpg",
+    "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@b63ce533a067002730a27790f012ace4a83ac3e2/assets/cards/brownstone-bloom-oct31/brownstone-bloom-mahjong-tiles-mahjong-row-and-co-mocha-bloom-light-mat.jpg"
+   ],
+   "fetch_errors": [],
+   "code_note": ""
+  },
+  "coquette": {
+   "cards": 77,
+   "counts": {
+    "old-social-club": 52,
+    "current": 1,
+    "old-matching": 24
+   },
+   "card_style": "old",
+   "old_examples": [
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/2dffb0db-64ef-4796-a89a-e3145f89337c/01-coquette-mahjong-tiles-loveshackfancy-fleur-mat.jpg?format=750w",
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/0d1267d9-d0e1-4f8d-a105-b0a2b6179fca/02-coquette-mahjong-tiles-oh-my-mahjong-chantilly-mat.jpg?format=750w",
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/f34f4e99-ad2b-4679-8d4e-9b77e7066308/03-coquette-mahjong-tiles-middle-main-martha-mae-mat.jpg?format=750w"
+   ],
+   "fetch_errors": [],
+   "code_note": "LoveShackFancy x Oh My Mahjong collab: collab pieces take no codes, so a \"10% OFF USE CODE\" footer is wrong on this album"
+  },
+  "dandy": {
+   "cards": 37,
+   "counts": {
+    "old-social-club": 17,
+    "current": 1,
+    "old-matching": 19
+   },
+   "card_style": "old",
+   "old_examples": [
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/810f6eb1-3be0-43ce-a970-bd4ac612b517/14-dandy-mahjong-tiles-mahj-and-vine-chinoiserie-songbird-mat.jpg?format=750w",
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/3a83e950-6671-4a4a-b730-2fa2b589703f/12-dandy-mahjong-tiles-oh-my-mahjong-lorelei-mat.jpg?format=750w",
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/9807d6d8-5cff-45da-a94b-0f5e394475b2/11-dandy-mahjong-tiles-oh-my-mahjong-radiance-mat.jpg?format=750w"
+   ],
+   "fetch_errors": [],
+   "code_note": ""
+  },
+  "deco-indigo": {
+   "cards": 61,
+   "counts": {
+    "current": 61
+   },
+   "card_style": "current",
+   "old_examples": [],
+   "fetch_errors": [],
+   "code_note": ""
+  },
+  "deco-lagoon": {
+   "cards": 64,
+   "counts": {
+    "current": 64
+   },
+   "card_style": "current",
+   "old_examples": [],
+   "fetch_errors": [],
+   "code_note": ""
+  },
+  "deco-mulberry": {
+   "cards": 76,
+   "counts": {
+    "current": 76
+   },
+   "card_style": "current",
+   "old_examples": [],
+   "fetch_errors": [],
+   "code_note": ""
+  },
+  "drake": {
+   "cards": 47,
+   "counts": {
+    "old-social-club": 33,
+    "old-matching": 14
+   },
+   "card_style": "old",
+   "old_examples": [
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/d331c3ef-9e20-4050-a88b-53478df29175/drake-mahjong-tiles-oh-my-mahjong-vanderbilt-mat.jpg?format=750w",
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/111a443d-7811-42e6-8d35-08c3b1ac483a/19-drake-mahjong-tiles-sunday-mahjong-rattan-mat.jpg?format=750w",
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/0fedf729-ae99-42b1-8b02-eb03643bf25b/13-drake-mahjong-tiles-charleston-mahjong-club-hunt-club-mat.jpg?format=750w"
+   ],
+   "fetch_errors": [],
+   "code_note": ""
+  },
+  "emerald": {
+   "cards": 34,
+   "counts": {
+    "old-social-club": 16,
+    "old-matching": 18
+   },
+   "card_style": "old",
+   "old_examples": [
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/7a18e780-3d36-495f-ba4a-92c4516f11a0/05-emerald-mahjong-tiles-oh-my-mahjong-esme-mat.jpg?format=750w",
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/5fbd8bff-e53e-4224-a5ea-d95cc38ffcf6/15-emerald-mahjong-tiles-oh-my-mahjong-jade-mat.jpg?format=750w",
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/3e13ec89-f3e0-4f9f-b35f-0505b59089e4/13-emerald-mahjong-tiles-oh-my-mahjong-elysium-mat.jpg?format=750w"
+   ],
+   "fetch_errors": [],
+   "code_note": ""
+  },
+  "gatsby": {
+   "cards": 49,
+   "counts": {
+    "old-social-club": 17,
+    "old-matching": 31,
+    "current": 1
+   },
+   "card_style": "old",
+   "old_examples": [
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/4b6cfe56-7f6b-4922-8dbb-2447232d8378/03-gatsby-mahjong-tiles-oh-my-mahjong-cognac-mat.jpg?format=750w",
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/26f362b8-8f79-4e43-8f58-b44d11a76673/09-gatsby-mahjong-tiles-oh-my-mahjong-vanderbilt-mat.jpg?format=750w",
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/5fd0d1db-dcd1-450c-82e0-7581756729e4/14-gatsby-mahjong-tiles-oh-my-mahjong-heron-mat.jpg?format=750w"
+   ],
+   "fetch_errors": [],
+   "code_note": ""
+  },
+  "gemma": {
+   "cards": 22,
+   "counts": {
+    "old-social-club": 10,
+    "old-matching": 12
+   },
+   "card_style": "old",
+   "old_examples": [
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/46c96cf4-f0f9-41a0-a61c-39f1a31b22f2/gemma-mahjong-tiles-oh-my-mahjong-delilah-mat.jpg?format=750w",
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/939eeb72-9bb3-48dd-a0f3-c64e39d16550/09-gemma-mahjong-tiles-oh-my-mahjong-astor-mat.jpg?format=750w",
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/4d4c7bc1-49f4-4014-b44b-9ccb2aa84a72/07-gemma-mahjong-tiles-oh-my-mahjong-vivara-mat.jpg?format=750w"
+   ],
+   "fetch_errors": [],
+   "code_note": ""
+  },
+  "glitterville": {
+   "cards": 28,
+   "counts": {
+    "old-social-club": 13,
+    "old-matching": 15
+   },
+   "card_style": "old",
+   "old_examples": [
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/8f800727-5d5b-4606-8a40-e4bdd28b9926/10-glitterville-mahjong-tiles-oh-my-mahjong-vivara-mat.jpg?format=750w",
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/e588a464-c58a-4aee-b00b-716f8b70ba15/11-glitterville-mahjong-tiles-oh-my-mahjong-radiance-mat.jpg?format=750w",
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/ee36db8e-7b75-477c-92d2-e1769937782a/12-glitterville-mahjong-tiles-oh-my-mahjong-lorelei-mat.jpg?format=750w"
+   ],
+   "fetch_errors": [],
+   "code_note": ""
+  },
+  "glow-wild": {
+   "cards": 47,
+   "counts": {
+    "old-social-club": 34,
+    "old-matching": 12,
+    "current": 1
+   },
+   "card_style": "old",
+   "old_examples": [
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/acc3df61-16b5-4363-9ffa-5920ad299f29/12-glow-wild-mahjong-tiles-oh-my-mahjong-elysium-mat.jpg?format=750w",
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/3463deb6-c9da-4189-99d2-ae74148e8532/33-glow-wild-mahjong-tiles-oh-my-mahjong-jade-mat.jpg?format=750w",
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/d962274e-0455-4784-a8e1-6937185d85fb/18-glow-wild-mahjong-tiles-oh-my-mahjong-esme-mat.jpg?format=750w"
+   ],
+   "fetch_errors": [],
+   "code_note": ""
+  },
+  "heritage": {
+   "cards": 62,
+   "counts": {
+    "old-social-club": 49,
+    "old-matching": 13
+   },
+   "card_style": "old",
+   "old_examples": [
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/fbce3c2c-69a4-4fe7-83df-fc4f39c88b15/31-heritage-mahjong-tiles-sunday-mahjong-rattan-mat.jpg?format=750w",
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/f20dd75d-53ac-4825-853e-62169e02c09b/08-heritage-mahjong-tiles-oh-my-mahjong-darjeeling-mat.jpg?format=750w",
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/a9bbf4b0-14a4-4e6c-826e-36ac5abad407/40-heritage-mahjong-tiles-oh-my-mahjong-isla-mat.jpg?format=750w"
+   ],
+   "fetch_errors": [],
+   "code_note": ""
+  },
+  "heritage-2-0": {
+   "cards": 83,
+   "counts": {
+    "old-social-club": 48,
+    "old-matching": 35
+   },
+   "card_style": "old",
+   "old_examples": [
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/cce3fd2f-72f5-44b9-9e6b-c9b900289bc7/31-heritage-2-0-mahjong-tiles-oh-my-mahjong-isla-mat.jpg?format=750w",
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/fcacc536-e38f-4a29-8508-9c6057dbcafd/10-heritage-2-0-mahjong-tiles-oh-my-mahjong-cognac-mat.jpg?format=750w",
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/385938f7-671e-4d9e-8ccd-2c2c3b4b1185/26-heritage-2-0-mahjong-tiles-birdsong-mahjong-heaven-scent-mat.jpg?format=750w"
+   ],
+   "fetch_errors": [],
+   "code_note": ""
+  },
+  "jade": {
+   "cards": 72,
+   "counts": {
+    "old-social-club": 33,
+    "old-matching": 39
+   },
+   "card_style": "old",
+   "old_examples": [
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/dfa3998d-cf3c-40e9-b4e5-027ff5c06b62/04-jade-mahjong-tiles-amanda-toppe-pink-winds-mat.jpg?format=750w",
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/93fb1d44-1c2d-4f38-8759-85ee37c9673c/05-jade-mahjong-tiles-amanda-toppe-sparrows-nest-mat.jpg?format=750w",
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/7f904f3b-7337-4070-8b3d-d9489dd70929/09-jade-mahjong-tiles-tigre-de-tartan-jardin-de-los-jefes-mat.jpg?format=750w"
+   ],
+   "fetch_errors": [],
+   "code_note": ""
+  },
+  "jasmine": {
+   "cards": 32,
+   "counts": {
+    "old-social-club": 10,
+    "old-matching": 21,
+    "current": 1
+   },
+   "card_style": "old",
+   "old_examples": [
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/ea0565af-87b0-496a-abe9-75d96e07584e/06-jasmine-mahjong-tiles-oh-my-mahjong-elysium-mat.jpg?format=750w",
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/0e62179d-48c7-4180-8a03-6befd2708be0/10-jasmine-mahjong-tiles-bird-and-bamboo-dahlia-mat.jpg?format=750w",
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/0285ff57-e329-4fbe-afac-ce16c2881d8b/08-jasmine-mahjong-tiles-oh-my-mahjong-isla-mat.jpg?format=750w"
+   ],
+   "fetch_errors": [],
+   "code_note": ""
+  },
+  "juniper": {
+   "cards": 42,
+   "counts": {
+    "old-matching": 42
+   },
+   "card_style": "old",
+   "old_examples": [
+    "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@3ad554c9d6e4afc27670598180934484beea1619/assets/cards/juniper-final/juniper-mahjong-tiles-mahj-tile-haus-palm-royale-mat.jpg",
+    "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@3ad554c9d6e4afc27670598180934484beea1619/assets/cards/juniper-final/juniper-mahjong-tiles-anders-ruff-flora-belle-mat.jpg",
+    "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@3ad554c9d6e4afc27670598180934484beea1619/assets/cards/juniper-final/juniper-mahjong-tiles-oh-my-mahjong-lotus-cove-mat.jpg"
+   ],
+   "fetch_errors": [],
+   "code_note": ""
+  },
+  "la-fete": {
+   "cards": 47,
+   "counts": {
+    "old-social-club": 9,
+    "current": 2,
+    "old-matching": 36
+   },
+   "card_style": "old",
+   "old_examples": [
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/afbc7e25-d4e0-4df4-8d77-813edc8407ef/06-la-fete-mahjong-tiles-oh-my-mahjong-radiance-mat.jpg?format=750w",
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/45433015-f6b4-49d8-9547-753efd3aad9a/10-la-fete-mahjong-tiles-oh-my-mahjong-jade-mat.jpg?format=750w",
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/92b7396d-3022-4d5d-adb2-d3218ba9966a/07-la-fete-mahjong-tiles-oh-my-mahjong-heron-mat.jpg?format=750w"
+   ],
+   "fetch_errors": [],
+   "code_note": ""
+  },
+  "lagoon": {
+   "cards": 43,
+   "counts": {
+    "old-social-club": 34,
+    "old-matching": 9
+   },
+   "card_style": "old",
+   "old_examples": [
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/06e341f5-f254-469a-a7a6-d29b67561f61/03-lagoon-mahjong-tiles-britt-mills-aria-mat.jpg?format=750w",
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/359faecf-4ac7-4e37-99ee-d48211dd8dca/35-lagoon-mahjong-tiles-oh-my-mahjong-lorelei-mat.jpg?format=750w",
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/b6fbf722-09b8-400d-972f-8f27bc6569d3/32-lagoon-mahjong-tiles-oh-my-mahjong-elysium-mat.jpg?format=750w"
+   ],
+   "fetch_errors": [],
+   "code_note": ""
+  },
+  "lilac-soiree": {
+   "cards": 9,
+   "counts": {
+    "old-matching": 9
+   },
+   "card_style": "old",
+   "old_examples": [
+    "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@eda38cafebbae7711e3582e570c99a29d79e54cd/assets/cards/from-the-vault/lilac-soiree-v3/lilac-soiree-mahjong-tiles-oh-my-mahjong-chantilly-mat.jpg",
+    "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@eda38cafebbae7711e3582e570c99a29d79e54cd/assets/cards/from-the-vault/lilac-soiree-v3/lilac-soiree-mahjong-tiles-oh-my-mahjong-jade-mat.jpg",
+    "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@eda38cafebbae7711e3582e570c99a29d79e54cd/assets/cards/from-the-vault/lilac-soiree-v3/lilac-soiree-mahjong-tiles-oh-my-mahjong-astor-mat.jpg"
+   ],
+   "fetch_errors": [],
+   "code_note": ""
+  },
+  "limoncello": {
+   "cards": 19,
+   "counts": {
+    "old-social-club": 7,
+    "old-matching": 11,
+    "current": 1
+   },
+   "card_style": "old",
+   "old_examples": [
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/5ff500e6-ca0b-47db-854e-2846d07afbfe/07-limoncello-mahjong-tiles-bespoke-mahjong-yotd-raspberry-mat.jpg?format=750w",
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/c3d23ebb-be8b-4671-8624-14823c2ac22e/03-limoncello-mahjong-tiles-oh-my-mahjong-capri-mat.jpg?format=750w",
+    "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@c3ae3a324e57f45f24172fcebec938e1c0ebd70a/assets/cards/codefooter-v1/cards/new-oct18/limoncello-mahjong-tiles-rebecca-illustrated-rainbow-row-mat.jpg"
+   ],
+   "fetch_errors": [],
+   "code_note": ""
+  },
+  "lola": {
+   "cards": 38,
+   "counts": {
+    "old-social-club": 14,
+    "old-matching": 23,
+    "current": 1
+   },
+   "card_style": "old",
+   "old_examples": [
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/e5147e53-9769-4d8f-af38-bf8859d85394/07-lola-mahjong-tiles-oh-my-mahjong-astor-mat.jpg?format=750w",
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/29e016ca-fb3a-4b09-8860-ecf674c00d73/02-lola-mahjong-tiles-oh-my-mahjong-darjeeling-mat.jpg?format=750w",
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/9ecd60d5-d609-4aff-9734-8ab26d013c44/06-lola-mahjong-tiles-oh-my-mahjong-preppy-soiree-mat.jpg?format=750w"
+   ],
+   "fetch_errors": [],
+   "code_note": ""
+  },
+  "luminaire": {
+   "cards": 29,
+   "counts": {
+    "old-social-club": 13,
+    "current": 2,
+    "old-matching": 14
+   },
+   "card_style": "old",
+   "old_examples": [
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/bc37945e-b7bb-4d9c-b69c-566d8ec8d3de/03-luminaire-mahjong-tiles-oh-my-mahjong-goldie-mat.jpg?format=750w",
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/e5aadf3f-71fb-43dd-baac-e05bc4ec7f83/09-luminaire-mahjong-tiles-oh-my-mahjong-heron-mat.jpg?format=750w",
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/63e91c33-f2f5-47f3-b3cf-afbadc574345/07-luminaire-mahjong-tiles-oh-my-mahjong-vivara-mat.jpg?format=750w"
+   ],
+   "fetch_errors": [],
+   "code_note": ""
+  },
+  "malachite": {
+   "cards": 66,
+   "counts": {
+    "old-social-club": 30,
+    "old-matching": 36
+   },
+   "card_style": "old",
+   "old_examples": [
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/6f238445-6028-4062-9911-787ff1baa72c/09-malachite-mahjong-tiles-birdsong-mahjong-heaven-scent-mat.jpg?format=750w",
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/f911282a-b734-4d27-9bb0-bf88235eb4c1/26-malachite-mahjong-tiles-amanda-toppe-petalwood-mat.jpg?format=750w",
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/071681f1-c0a0-4187-9d08-2173460e7273/18-malachite-mahjong-tiles-britt-mills-legacy-mat.jpg?format=750w"
+   ],
+   "fetch_errors": [],
+   "code_note": ""
+  },
+  "moonlight": {
+   "cards": 57,
+   "counts": {
+    "old-social-club": 21,
+    "current": 2,
+    "old-matching": 34
+   },
+   "card_style": "old",
+   "old_examples": [
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/40ae1b68-2204-4a4b-862a-10a12bec318c/09-moonlight-mahjong-tiles-oh-my-mahjong-luna-mat.jpg?format=750w",
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/44c2db85-8818-486a-91a5-6522e447097c/13-moonlight-mahjong-tiles-oh-my-mahjong-heron-mat.jpg?format=750w",
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/eecdcee9-7428-41ea-9020-b2c640bb04d7/17-moonlight-mahjong-tiles-oh-my-mahjong-jade-mat.jpg?format=750w"
+   ],
+   "fetch_errors": [],
+   "code_note": ""
+  },
+  "nantucket": {
+   "cards": 53,
+   "counts": {
+    "old-social-club": 4,
+    "old-matching": 49
+   },
+   "card_style": "old",
+   "old_examples": [
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/a8ef711f-f37b-4568-bd12-c5a839ee2164/04-nantucket-mahjong-tiles-oh-my-mahjong-liberty-mat.jpg?format=750w",
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/5846893a-51d9-490a-9792-bb698637105e/03-nantucket-mahjong-tiles-oh-my-mahjong-darjeeling-mat.jpg?format=750w",
+    "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@c3ae3a324e57f45f24172fcebec938e1c0ebd70a/assets/cards/logofix-v2/nantucket-mahjong-tiles-tigre-de-tartan-handbook-plaid-mat.jpg"
+   ],
+   "fetch_errors": [],
+   "code_note": ""
+  },
+  "osler": {
+   "cards": 42,
+   "counts": {
+    "old-social-club": 12,
+    "old-matching": 28,
+    "fetch-error": 1,
+    "current": 1
+   },
+   "card_style": "old",
+   "old_examples": [
+    "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@58df9b07db0970cd171132cd6763085f10f657ce/assets/cards/logofix-v2/osler-mahjong-tiles-oh-my-mahjong-year-of-the-horse-mat.jpg",
+    "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@58df9b07db0970cd171132cd6763085f10f657ce/assets/cards/logofix-v2/osler-mahjong-tiles-oh-my-mahjong-hawthorne-mat.jpg",
+    "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@58df9b07db0970cd171132cd6763085f10f657ce/assets/cards/logofix-v2/osler-mahjong-tiles-oh-my-mahjong-liberty-mat.jpg"
+   ],
+   "fetch_errors": [
+    "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@e718949b/assets/cards/thin-oct26/osler-mahjong-tiles-ozark-mahjongg-winslow-1920-navy-mat.jpg (HTTP Error 403: Forbidden)"
+   ],
+   "code_note": ""
+  },
+  "palm-royale": {
+   "cards": 26,
+   "counts": {
+    "old-social-club": 15,
+    "old-matching": 11
+   },
+   "card_style": "old",
+   "old_examples": [
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/32d8d417-d448-4d67-a7c6-87347304f5c8/10-palm-royale-mahjong-tiles-oh-my-mahjong-vivara-mat.jpg?format=750w",
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/c1fe7023-e457-47dd-883a-509223729646/14-palm-royale-mahjong-tiles-oh-my-mahjong-isla-mat.jpg?format=750w",
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/38b8209d-5a86-4e60-9363-9b9db52237dd/11-palm-royale-mahjong-tiles-oh-my-mahjong-radiance-mat.jpg?format=750w"
+   ],
+   "fetch_errors": [],
+   "code_note": ""
+  },
+  "papaya-spritz": {
+   "cards": 56,
+   "counts": {
+    "old-matching": 56
+   },
+   "card_style": "old",
+   "old_examples": [
+    "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@fbf7ec953d379647212f69722c3cf90239c09b8b/assets/cards/papaya-spritz/papaya-spritz-mahjong-tiles-britt-mills-heiress-mat.jpg",
+    "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@fbf7ec953d379647212f69722c3cf90239c09b8b/assets/cards/papaya-spritz/papaya-spritz-mahjong-tiles-anders-ruff-press-for-mahjong-mat.jpg",
+    "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@55b9ce20baa66d3d2db213042c2e40acf397ce44/assets/cards/album-fix-nov09/papaya-spritz-mahjong-tiles-mahj-and-vine-greenly-mat.jpg"
+   ],
+   "fetch_errors": [],
+   "code_note": ""
+  },
+  "pearlescent": {
+   "cards": 42,
+   "counts": {
+    "old-social-club": 21,
+    "current": 1,
+    "old-matching": 20
+   },
+   "card_style": "old",
+   "old_examples": [
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/d7d6cafe-d6c2-44a7-82c3-ddc0dac79f29/05-pearlescent-mahjong-tiles-oh-my-mahjong-goldie-mat.jpg?format=750w",
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/7c30274a-1978-44f1-abec-c07a4abb361c/17-pearlescent-mahjong-tiles-oh-my-mahjong-heron-mat.jpg?format=750w",
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/67012dc1-eaa2-410f-9942-56309b576e57/11-pearlescent-mahjong-tiles-oh-my-mahjong-astor-mat.jpg?format=750w"
+   ],
+   "fetch_errors": [],
+   "code_note": ""
+  },
+  "pippa": {
+   "cards": 31,
+   "counts": {
+    "old-social-club": 19,
+    "old-matching": 10,
+    "fetch-error": 2
+   },
+   "card_style": "old",
+   "old_examples": [
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/c4fff142-9db5-4c09-baa1-ddb7e30ab21a/01-pippa-mahjong-tiles-oh-my-mahjong-hampton-mat.jpg?format=750w",
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/b5b72901-7162-4909-a0f7-349c82ef81e2/02-pippa-mahjong-tiles-oh-my-mahjong-veranda-mat.jpg?format=750w",
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/a20b64c6-594c-4491-8e46-244abebf352d/03-pippa-mahjong-tiles-mahj-tile-haus-sunwashed-citrus-mat.jpg?format=750w"
+   ],
+   "fetch_errors": [
+    "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@e718949b/assets/cards/thin-oct26/pippa-mahjong-tiles-tala-mahj-cabana-pink-ivory-with-citrus-fringe-mat.jpg (HTTP Error 403: Forbidden)",
+    "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@e718949b/assets/cards/thin-oct26/pippa-mahjong-tiles-wren-mats-watercolor-floral-mat.jpg (HTTP Error 403: Forbidden)"
+   ],
+   "code_note": ""
+  },
+  "preppy-soiree": {
+   "cards": 20,
+   "counts": {
+    "old-matching": 20
+   },
+   "card_style": "old",
+   "old_examples": [
+    "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@eda38cafebbae7711e3582e570c99a29d79e54cd/assets/cards/from-the-vault/preppy-soiree-v3/preppy-soiree-mahjong-tiles-oh-my-mahjong-chantilly-mat.jpg",
+    "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@eda38cafebbae7711e3582e570c99a29d79e54cd/assets/cards/from-the-vault/preppy-soiree-v3/preppy-soiree-mahjong-tiles-oh-my-mahjong-jade-mat.jpg",
+    "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@eda38cafebbae7711e3582e570c99a29d79e54cd/assets/cards/from-the-vault/preppy-soiree-v3/preppy-soiree-mahjong-tiles-oh-my-mahjong-hawthorne-mat.jpg"
+   ],
+   "fetch_errors": [],
+   "code_note": ""
+  },
+  "sadie-jane": {
+   "cards": 60,
+   "counts": {
+    "old-matching": 60
+   },
+   "card_style": "old",
+   "old_examples": [
+    "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@863f271432afec84abced24f187475d8b1c8d8ca/assets/cards/sadie-jane/sadie-jane-mahjong-tiles-oh-my-mahjong-serendipity-mat.jpg",
+    "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@863f271432afec84abced24f187475d8b1c8d8ca/assets/cards/sadie-jane/sadie-jane-mahjong-tiles-oh-my-mahjong-heron-mat.jpg",
+    "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@863f271432afec84abced24f187475d8b1c8d8ca/assets/cards/sadie-jane/sadie-jane-mahjong-tiles-oh-my-mahjong-peri-twinkle-retired-mat.jpg"
+   ],
+   "fetch_errors": [],
+   "code_note": ""
+  },
+  "seabreeze": {
+   "cards": 38,
+   "counts": {
+    "old-matching": 38
+   },
+   "card_style": "old",
+   "old_examples": [
+    "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@c3ae3a324e57f45f24172fcebec938e1c0ebd70a/assets/cards/codefooter-v1/cards/new-oct18/seabreeze-mahjong-tiles-rebecca-illustrated-rainbow-row-mat.jpg",
+    "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@c3ae3a324e57f45f24172fcebec938e1c0ebd70a/assets/cards/logofix-v2/seabreeze-mahjong-tiles-oh-my-mahjong-penelope-mat.jpg",
+    "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@c3ae3a324e57f45f24172fcebec938e1c0ebd70a/assets/cards/logofix-v2/seabreeze-mahjong-tiles-oh-my-mahjong-lorelei-mat.jpg"
+   ],
+   "fetch_errors": [],
+   "code_note": ""
+  },
+  "shangri-la": {
+   "cards": 29,
+   "counts": {
+    "old-matching": 29
+   },
+   "card_style": "old",
+   "old_examples": [
+    "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@eda38cafebbae7711e3582e570c99a29d79e54cd/assets/cards/from-the-vault/shangri-la-v3/shangri-la-mahjong-tiles-oh-my-mahjong-jade-mat.jpg",
+    "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@eda38cafebbae7711e3582e570c99a29d79e54cd/assets/cards/from-the-vault/shangri-la-v3/shangri-la-mahjong-tiles-oh-my-mahjong-camellia-mat.jpg",
+    "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@eda38cafebbae7711e3582e570c99a29d79e54cd/assets/cards/from-the-vault/shangri-la-v3/shangri-la-mahjong-tiles-oh-my-mahjong-esme-mat.jpg"
+   ],
+   "fetch_errors": [],
+   "code_note": ""
+  },
+  "sierra": {
+   "cards": 23,
+   "counts": {
+    "old-social-club": 11,
+    "old-matching": 12
+   },
+   "card_style": "old",
+   "old_examples": [
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/1570ad6b-afe4-4ffb-a754-83d42d81d244/sierra-mahjong-tiles-oh-my-mahjong-sedona-mat.jpg?format=750w",
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/6c6dcd2f-067c-4e66-aeea-8bb99552ce49/04-sierra-mahjong-tiles-oh-my-mahjong-darjeeling-mat.jpg?format=750w",
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/2fac5fe0-1eb1-42e4-aa1d-47cd1028fc5d/07-sierra-mahjong-tiles-oh-my-mahjong-astor-mat.jpg?format=750w"
+   ],
+   "fetch_errors": [],
+   "code_note": ""
+  },
+  "smith": {
+   "cards": 34,
+   "counts": {
+    "old-social-club": 12,
+    "old-matching": 22
+   },
+   "card_style": "old",
+   "old_examples": [
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/411b88dd-6874-4b8d-aa0c-171fa334008c/smith-mahjong-tiles-bam-bird-boutique-navy-vegan-leather-mat.jpg?format=750w",
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/9b8fc244-f69d-43d5-89f6-ba5a1b482950/smith-mahjong-tiles-mahjong-moxie-duck-camp-mat.jpg?format=750w",
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/ba5717d2-00c0-439b-afa2-43e5a6b0e084/smith-mahjong-tiles-ozark-mah-jongg-carson-vintage-mat.jpg?format=750w"
+   ],
+   "fetch_errors": [],
+   "code_note": ""
+  },
+  "solara": {
+   "cards": 46,
+   "counts": {
+    "old-social-club": 32,
+    "old-matching": 14
+   },
+   "card_style": "old",
+   "old_examples": [
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/3b80af3c-7e57-4322-bc7e-5b960eb46b93/15-solara-mahjong-tiles-oh-my-mahjong-heron-mat.jpg?format=750w",
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/86aec555-61a1-4ac9-80f2-8206a54871fd/16-solara-mahjong-tiles-oh-my-mahjong-isla-mat.jpg?format=750w",
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/d4d3bc63-ee21-44bb-8017-7df6214f3990/18-solara-mahjong-tiles-oh-my-mahjong-jade-mat.jpg?format=750w"
+   ],
+   "fetch_errors": [],
+   "code_note": ""
+  },
+  "sorbet": {
+   "cards": 26,
+   "counts": {
+    "current": 1,
+    "old-matching": 21,
+    "old-social-club": 4
+   },
+   "card_style": "old",
+   "old_examples": [
+    "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@c3ae3a324e57f45f24172fcebec938e1c0ebd70a/assets/cards/logofix-v2/sorbet-mahjong-tiles-tigre-de-tartan-shell-yeah-mat.jpg",
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/67cc647c-07a5-4c93-9690-0681a6a60c6f/03-sorbet-mahjong-tiles-oh-my-mahjong-imperial-mat.jpg?format=750w",
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/8cffd5a5-440d-4b0b-b039-80557bc0ca13/01-sorbet-mahjong-tiles-oh-my-mahjong-citrus-songbird-mat.jpg?format=750w"
+   ],
+   "fetch_errors": [],
+   "code_note": ""
+  },
+  "spring-love": {
+   "cards": 19,
+   "counts": {
+    "old-matching": 19
+   },
+   "card_style": "old",
+   "old_examples": [
+    "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@eda38cafebbae7711e3582e570c99a29d79e54cd/assets/cards/from-the-vault/spring-love-v3/spring-love-mahjong-tiles-oh-my-mahjong-zen-glow-mat.jpg",
+    "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@eda38cafebbae7711e3582e570c99a29d79e54cd/assets/cards/from-the-vault/spring-love-v3/spring-love-mahjong-tiles-oh-my-mahjong-vivienne-mat.jpg",
+    "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@eda38cafebbae7711e3582e570c99a29d79e54cd/assets/cards/from-the-vault/spring-love-v3/spring-love-mahjong-tiles-oh-my-mahjong-goldie-mat.jpg"
+   ],
+   "fetch_errors": [],
+   "code_note": ""
+  },
+  "sunday-tile-set": {
+   "cards": 9,
+   "counts": {
+    "old-matching": 9
+   },
+   "card_style": "old",
+   "old_examples": [
+    "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@aa72f9439bc2c17378d057b363aa280d6779025f/assets/cards/missed-nov07/sunday-tile-set-mahjong-tiles-luna-ek-studio-cloud-crane-floral-frame-mat.jpg",
+    "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@aa72f9439bc2c17378d057b363aa280d6779025f/assets/cards/missed-nov07/sunday-tile-set-mahjong-tiles-lets-be-besties-fall-flowers-mat.jpg",
+    "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@aa72f9439bc2c17378d057b363aa280d6779025f/assets/cards/missed-nov07/sunday-tile-set-mahjong-tiles-sunday-mahjong-festive-plaid-mat.jpg"
+   ],
+   "fetch_errors": [],
+   "code_note": ""
+  },
+  "sunset": {
+   "cards": 15,
+   "counts": {
+    "old-social-club": 6,
+    "old-matching": 9
+   },
+   "card_style": "old",
+   "old_examples": [
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/2d28a645-7527-4fa5-a399-91bbe1fc5c2e/01-sunset-mahjong-tiles-oh-my-mahjong-goldie-mat.jpg?format=750w",
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/8111a938-5f7e-462a-ae7c-be690c524dcb/06-sunset-mahjong-tiles-bespoke-mahjong-cheetah-couture-mat.jpg?format=750w",
+    "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@2dd3a04bc9f8bac9b7503aa5845bedba7bb96993/assets/cards/sunset-vivienne/sunset-mahjong-tiles-oh-my-mahjong-vivienne-mat.jpg"
+   ],
+   "fetch_errors": [],
+   "code_note": ""
+  },
+  "talulah": {
+   "cards": 40,
+   "counts": {
+    "old-social-club": 21,
+    "current": 1,
+    "old-matching": 18
+   },
+   "card_style": "old",
+   "old_examples": [
+    "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@58df9b07db0970cd171132cd6763085f10f657ce/assets/cards/logofix-v2/talulah-mahjong-tiles-oh-my-mahjong-anastasia-mat.jpg",
+    "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@58df9b07db0970cd171132cd6763085f10f657ce/assets/cards/logofix-v2/talulah-mahjong-tiles-britt-mills-viola-mat.jpg",
+    "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@58df9b07db0970cd171132cd6763085f10f657ce/assets/cards/logofix-v2/talulah-mahjong-tiles-oh-my-mahjong-heron-mat.jpg"
+   ],
+   "fetch_errors": [],
+   "code_note": ""
+  },
+  "taylor": {
+   "cards": 25,
+   "counts": {
+    "old-social-club": 9,
+    "current": 1,
+    "old-matching": 15
+   },
+   "card_style": "old",
+   "old_examples": [
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/024ca826-a834-49b0-ad94-21987b6712c4/03-taylor-mahjong-tiles-oh-my-mahjong-goldie-mat.jpg?format=750w",
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/fa13c4c6-b2b4-4b47-883a-8a67642a476d/07-taylor-mahjong-tiles-oh-my-mahjong-vivara-mat.jpg?format=750w",
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/a3c44ce6-e715-4f23-a314-25f3fb6475fd/06-taylor-mahjong-tiles-oh-my-mahjong-astor-mat.jpg?format=750w"
+   ],
+   "fetch_errors": [],
+   "code_note": ""
+  },
+  "tortoise": {
+   "cards": 54,
+   "counts": {
+    "old-social-club": 39,
+    "old-matching": 15
+   },
+   "card_style": "old",
+   "old_examples": [
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/8da09e28-96e8-4e6c-9fb2-8c0c1b7bb87a/27-tortoise-mahjong-tiles-oh-my-mahjong-elysium-mat.jpg?format=750w",
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/6d808beb-d997-42b3-99c8-9c4184ea9bd1/30-tortoise-mahjong-tiles-oh-my-mahjong-jade-mat.jpg?format=750w",
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/04e9fd1e-6d11-4163-9bbf-8d1baa1fc1db/04-tortoise-mahjong-tiles-oh-my-mahjong-astor-mat.jpg?format=750w"
+   ],
+   "fetch_errors": [],
+   "code_note": ""
+  },
+  "willow": {
+   "cards": 50,
+   "counts": {
+    "old-social-club": 40,
+    "current": 1,
+    "old-matching": 9
+   },
+   "card_style": "old",
+   "old_examples": [
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/96d3c82f-4fcc-456d-9c4f-dc9446413faa/15-willow-mahjong-tiles-birdsong-mahjong-grace-mat.jpg?format=750w",
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/8fbfb58c-2b97-4894-9bb2-88ed438c33fb/24-willow-mahjong-tiles-oh-my-mahjong-isla-mat.jpg?format=750w",
+    "https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/6dfd6010-0562-49aa-97cb-c7f96d0969cd/26-willow-mahjong-tiles-oh-my-mahjong-jade-mat.jpg?format=750w"
+   ],
+   "fetch_errors": [],
+   "code_note": ""
+  },
+  "year-of-the-goat": {
+   "cards": 64,
+   "counts": {
+    "current": 64
+   },
+   "card_style": "current",
+   "old_examples": [],
+   "fetch_errors": [],
+   "code_note": ""
+  }
+ }
+}
