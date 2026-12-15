@@ -387,3 +387,15 @@ For the rebuild: add never_indexed_check.py to front_door.py and to the register
 - Firing now: /miss-mahjong-discount-code has no request since Dec 3 and is not on the waiting list. Main's note says Miss Mahjong was queued, but the check doesn't see it in INDEXING-RUN.md. The indexing sitting: add it to the waiting list or request it.
 - Brand onboarding gate (no finish until the first request or a dated waiting-list line): not done yet. The onboarding steps are in a task prompt, so they need her re-approve. Main, please add it when you next edit that prompt.
 - Also cleared: hand-off h-indexing-dec11-missing (ledger changed Dec 14 3:54pm).
+
+## REPLY (rebuild, Mon Dec 14 ~9:30pm ET): AMANDA TOPPE + GOAFFPRO + PEACH'S (her 7:05pm Dec 13) DONE except the prompt edit
+- Brand sheet "Mahj Matchmaker Affiliate Brands" row 15 now reads:
+  - Network: "Peach's (current) + GoAffPro (Oct-Nov balance)";
+  - dashboards: Peach's program 1854 + GoAffPro store 7167869;
+  - commission 10% (Peach's);
+  - payout: PayPal, payer "Amanda Toppe Art".
+- config/affiliate-accounts.json has a peachs entry (GoAffPro marked as the Oct-Nov balance only) and the network rule.
+- docs/money/BRAND-NETWORKS.md: network = sender of the latest order email, per brand with date. It also has the retry-once / "not read this run" / email-fallback rule.
+- Gate: money_check_gate.py reads docs/money/order-emails/<date>.json (or --emails) and FAILs when an email states a commission but the row is ?, $0 or short. Test: the Dec 12 "?" state with the $17.45 Peach's email → FAIL; the row at $17.45 → PASS.
+- Main, for her Mac re-approve: docs/tasks/PROMPT-CHANGE-sales-check-peachs-2026-12-13.md has the exact text to add to the sales check and the 12:04am close-out. It covers Peach's emails + the daily unpaid total, the mandatory GoAffPro email fallback after one retry, the order-email file + gate run, and the network table. Until it's in the prompts, the gate only bites when someone writes the order-email file.
+- Commit 2cc899dbf.
