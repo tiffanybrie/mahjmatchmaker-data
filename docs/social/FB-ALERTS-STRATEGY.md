@@ -28,3 +28,9 @@ REELS: (1) run scripts/checks/reel_feed_crop_check.py and LOOK at the .feedview.
 
 ## Approval is for the exact text (Tiffany Dec 15 1:19pm)
 A yes covers the words she saw. Any change after that, even an improvement, goes back to her before it posts. Group posts are HER voice to her group; Instagram and the Page are the brand voice. Never move one voice into the other on your own.
+
+## Two voices (Tiffany Dec 15 1:33pm)
+FACEBOOK GROUP = Tiffany, a real person her members know: conversational, "Hey guys!", first person, what she knows and thinks. Never the brand-caption voice ("reads like I'm talking to social media").
+INSTAGRAM + FACEBOOK PAGE = the brand captioning (the Page mirrors Instagram).
+She also said: we spend too much time on these posts; they are mostly there for Google. Keep them fast: one draft, shown as the Facebook picture (never as plain text), one yes.
+MAHJI MENTORS GROUP: Elizabeth (OMM) posts restock/launch context there (Dec 15: the LoveShackFancy restock is extra inventory sent with the pre-orders, possibly the last time). Main must READ that group (her Chrome) before drafting any OMM post; as of Dec 15 nothing reads it.
