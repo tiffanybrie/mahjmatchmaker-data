@@ -42,6 +42,13 @@ try:
     if _lp: out.insert(0,'PAYOUT RECORD NOT SINGLE/CURRENT (docs/PAYOUT-RECONCILE.md "One record"): fix before any money write:'); out[1:1]=['  - '+x for x in _lp]
 except Exception: pass
 try:
+    # Dec 14 (Tiffany Dec 13: Social + Albums blank, "I keep finding things in HQ completely empty"): no silent tab.
+    _rt=_sp.run(['python3','scripts/checks/hq_tab_nonempty.py'],capture_output=True,text=True,timeout=30)
+    _lt=[x.strip() for x in _rt.stdout.splitlines() if x.strip().startswith('FAIL ')]
+    _st=json.load(open('docs/status/hq-tabs.json'))
+    if _lt: out.insert(0,'HQ TABS CAN FAIL SILENTLY (scripts/checks/hq_tab_nonempty.py):'); out[1:1]=['  - '+x for x in _lt]
+except Exception: pass
+try:
     _rw=_sp.run(['python3','scripts/checks/weekly_redate_check.py'],capture_output=True,text=True,timeout=90)
     _lw=[x for x in _rw.stdout.splitlines() if x.startswith(('FAIL ','DUE TODAY '))]
     if _lw: out.insert(0,'WEEKLY TOP-10 CODE PAGE RE-DATE (config/weekly-redate.json; hand edit by Main, no script, no date in the block, one save + one request per page):'); out[1:1]=['  - '+x for x in _lw]

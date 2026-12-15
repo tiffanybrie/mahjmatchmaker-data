@@ -1,0 +1,11 @@
+{
+ "at": "2026-12-15T01:24:42Z",
+ "hq_html": "site/hq/hq-live.html",
+ "rendered": false,
+ "fails": [],
+ "ok": [
+  "S1 every listener reports its error",
+  "S2 watchdog + on-tab error line present",
+  "rendered checks skipped (no --dump given)"
+ ]
+}

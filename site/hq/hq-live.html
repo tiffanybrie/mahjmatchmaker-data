@@ -252,7 +252,7 @@ nav .xtra{display:none}nav.open .xtra{display:inline-block}#moreBtn{color:var(--
   <section role="tabpanel" id="p-albums" hidden>
     <div class="card"><p class="muted small">Albums in the works, in order. Each line says what's needed from you (one tap) or that it's Claude's job, and the date.</p><div class="steps" id="albChips" style="margin-top:10px"></div></div>
     <div id="albGroups"></div>
-    <details class="card" id="reqCard" hidden><summary class="eyebrow">Reader album requests</summary><ul class="list small" id="reqList"></ul></details>
+    <details class="card" id="reqCard" hidden open><summary class="eyebrow">Reader album requests</summary><ul class="list small" id="reqList"></ul></details>
   </section>
 
   <section role="tabpanel" id="p-social" hidden>
@@ -1081,10 +1081,21 @@ function renderAff(){ const ul=$('#affList'); if(!ul) return; if(typing()){ clea
   function renderFym(){ const f=state.fym; if(!$('#fymHead')) return; if(!f){ $('#fymHead').textContent='—'; return; } $('#fymHead').textContent=f.head||''; $('#fymSub').textContent=f.sub||''; const b=$('#fymBody'); b.textContent=''; (f.sections||[]).forEach(s=>{ b.append(el('p','eyebrow',s.title||'')); const u=el('ul','list'); (s.items||[]).forEach(it=>{ const li=el('li'); li.append(el('span',null,it.text||'')); if(it.due) li.append(el('span','time',' · '+it.due)); u.append(li); }); b.append(u); }); }
   function renderTalkAll(){ [renderApply,renderAff,renderNeeds,renderWatch,renderTabBoxes].forEach(f=>{ try{f();}catch(e){} }); }
 
+  /* Dec 14 (Tiffany Dec 13: Social and Albums blank, "I keep finding things in HQ completely empty"): no tab may fail silently.
+     A listener or render error, or a tab whose data never arrived, shows a red line on that tab and goes to diag. */
+  const __tabErr={}; window.__hqErrs=[];
+  const __TABNAME={now:'Now',money:'Money',albums:'Albums',social:'Social',launch:'Launch',aff:'Affiliates',watch:'Brand Watch',google:'Google',seo:'SEO',builder:'Find Your Mat-ch',later:'Later',done:'Done',pfb:'Partner FB',notes:'Notes'};
+  function __banner(tab){ try{ const pn=document.getElementById('p-'+tab); if(!pn) return; let b=pn.querySelector(':scope > .tabfail'); const msg=__tabErr[tab]; if(!msg){ if(b) b.remove(); return; } if(!b){ b=document.createElement('div'); b.className='card tabfail'; b.setAttribute('role','alert'); b.style.cssText='border:2px solid #c0392b;color:#c0392b;font-weight:600'; pn.prepend(b); } b.textContent=(__TABNAME[tab]||tab)+' didn’t load: '+msg+'. Claude sees this in diag; pull down or reopen to retry.'; }catch(e){} }
+  function __fail(tab,what){ const m=String(what&&what.message||what||'error').slice(0,160); if(tab){ __tabErr[tab]=m; __banner(tab); } window.__hqErrs.push((tab||'?')+': '+m); try{ window.dispatchEvent(new ErrorEvent('error',{message:'HQ '+(tab||'')+' '+m})); }catch(e){} }
+  const __err=(path,tab)=>e=>__fail(tab||__curP(),path+' listener: '+String(e&&e.message||e||'refused'));
+  /* Tab -> [db path, state key, renderer]: when a tab is open and its data has not arrived in 6s, read it once directly. */
+  const __NEED={albums:[['hq/albums','albums',()=>renderAlbums()],['hq/albumRequests','albReq',()=>renderReq()]],social:[['hq/social','social',()=>renderSocial()]],launch:[['hq/launchPlan','launch',()=>renderLaunch()]],now:[['hq/now','now',()=>{ try{renderNow();}catch(e){} }]]};
+  function __watch(p){ setTimeout(async()=>{ if(__curP()!==p) return; const need=(__NEED[p]||[]).filter(([,k])=>state[k]==null); if(!need.length) return; let db=null; try{ db=await claude.use('db'); }catch(e){} if(!db){ __fail(p,'no connection to HQ’s database (sign in to claude.ai?)'); return; }
+      for(const [path,k,r] of need){ try{ const d=await db.doc(path).get(); if(d&&d.exists){ state[k]=d.data(); try{ r(); }catch(e){ __fail(p,'drawing '+path+': '+(e&&e.message||e)); } } else __fail(p,path+' is missing'); }catch(e){ __fail(p,'reading '+path+': '+(e&&e.message||e)); } } },6000); }
   /* Dec 9 (her phone froze up to 3.7s, taps lost): hidden tabs redraw only when opened, or one at a time when she is not touching the screen. */
   const __dirty={}; let __lastTouch=0; document.addEventListener('touchstart',()=>{__lastTouch=Date.now();},{capture:true,passive:true}); document.addEventListener('pointerdown',()=>{__lastTouch=Date.now();},true);
   const __curP=()=>{ const v=document.querySelector('[role=tabpanel]:not([hidden])'); return v?v.id.slice(2):'now'; };
-  const __lazy=(p,f)=>function(){ if(__curP()===p) return f.apply(this,arguments); (__dirty[p]=__dirty[p]||new Set()).add(f); };
+  const __lazy=(p,f)=>function(){ if(__curP()===p){ try{ const r=f.apply(this,arguments); if(__tabErr[p]&&/^drawing/.test(__tabErr[p])){ delete __tabErr[p]; __banner(p); } return r; }catch(e){ __fail(p,'drawing: '+(e&&e.message||e)); return; } } (__dirty[p]=__dirty[p]||new Set()).add(f); };
   renderAff=__lazy('aff',renderAff);
   renderAlbums=__lazy('albums',renderAlbums);
   renderApplied=__lazy('aff',renderApplied);
@@ -1114,9 +1125,9 @@ function renderAff(){ const ul=$('#affList'); if(!ul) return; if(typing()){ clea
   renderStrat=__lazy('seo',renderStrat);
   renderToday=__lazy('money',renderToday);
   renderWatch=__lazy('watch',renderWatch);
-  const __flush=p=>{ const q=__dirty[p]; if(!q||!q.size) return; const fs=[...q]; q.clear(); let i=0; const step=()=>{ if(i>=fs.length) return; try{fs[i++]();}catch(e){} setTimeout(step,0); }; setTimeout(step,30); };
-  { const __show=show; show=function(p){ __show(p); __flush(p); }; }
-  setInterval(()=>{ if(document.hidden||Date.now()-__lastTouch<1500) return; const cur=__curP(); for(const p in __dirty){ if(p===cur||!__dirty[p].size) continue; const f=__dirty[p].values().next().value; __dirty[p].delete(f); try{f();}catch(e){} return; } },400);
+  const __flush=p=>{ const q=__dirty[p]; if(!q||!q.size) return; const fs=[...q]; q.clear(); let i=0; const step=()=>{ if(i>=fs.length) return; try{fs[i++]();}catch(e){ __fail(p,'drawing: '+(e&&e.message||e)); } setTimeout(step,0); }; setTimeout(step,30); };
+  { const __show=show; show=function(p){ __show(p); __flush(p); __watch(p); }; } __watch(__curP());
+  setInterval(()=>{ if(document.hidden||Date.now()-__lastTouch<1500) return; const cur=__curP(); for(const p in __dirty){ if(p===cur||!__dirty[p].size) continue; const f=__dirty[p].values().next().value; __dirty[p].delete(f); try{f();}catch(e){ __fail(p,'drawing: '+(e&&e.message||e)); } return; } },400);
 
   /* Dec 9: Google red alert computed by HQ itself, so she never has to ask whether the 1pm check ran or what it found. */
   function renderGAlert(){ const box=document.getElementById('gAlert'); if(!box) return; const t=etDate(); const R=aioRuns().filter(x=>!x.quick&&x.dt===t);
@@ -1140,39 +1151,39 @@ function renderAff(){ const ul=$('#affList'); if(!ul) return; if(typing()){ clea
     const docs=s=>s.docs.map(d=>({id:d.id,...d.data()}));
     const aioR=()=>{ clearTimeout(aioR.t); aioR.t=setTimeout(()=>{ try{renderGAlert();}catch(e){} renderCodeScore(); renderCloudReport(); try{renderGDay();}catch(e){} try{renderGM();}catch(e){} },80); };
     let __lt=0; const __later=f=>{ __lt+=120; setTimeout(()=>{ try{f();}catch(e){} },900+__lt); };
-    __later(()=>{ db.doc('hq/applyList').onSnapshot(QS(d=>{state.apply=d.exists?d.data():null; renderApply();}),()=>{}); });
-    __later(()=>{ db.doc('hq/payoutTracker').onSnapshot(QS(d=>{ /* Dec 14: pointer only (times + link), never payout amounts; docs/PAYOUT-RECONCILE.md */ const x=d.exists?d.data():null, w=$('#payTrackWhen'); if(!w) return; if(!x){ w.textContent='Updated: not recorded yet'; return; } if(x.url) $('#payTrackLink').href=x.url; const ts=[['brands',x.brandsUpdatedAt],['payments',x.paymentsUpdatedAt],['moves',x.movesUpdatedAt]].filter(a=>a[1]); const old=ts.length?Math.min(...ts.map(a=>Date.parse(a[1]))):NaN; const stale=!isFinite(old)||(Date.now()-old)>192*3600e3; w.textContent='Updated: '+ts.map(a=>a[0]+' '+new Date(a[1]).toLocaleString('en-US',{timeZone:'America/New_York',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})).join(' · ')+(stale?' · OVER 8 DAYS OLD: the weekly payout pass is late':''); w.style.color=stale?'#c0392b':''; }),()=>{}); });
-    __later(()=>{ db.doc('hq/snippets').onSnapshot(QS(d=>{state.snips=d.exists?d.data():null; renderSnips();}),()=>{}); });
-    __later(()=>{ db.collection('brands').onSnapshot(QS(s=>{state.brands=docs(s); renderAff(); renderOpp(); renderGoogle(); try{renderShift();}catch(e){}}),()=>{}); });
-    db.doc('hq/top').onSnapshot(QS(d=>{state.top=d.exists?d.data():null; renderStart();}),()=>{});
-    db.doc('hq/launches').onSnapshot(QS(d=>{state.launches=d.exists?d.data():null; renderLaunches();}),()=>{});
-    __later(()=>{ db.doc('hq/brandWatch').onSnapshot(QS(d=>{state.bw=d.exists?d.data():null; renderWatch();}),()=>{}); });
-    __later(()=>{ { state.aio={}; const t0=etDate(); state.aioB={}; const subB={}; db.doc('aioCloud/schedule').onSnapshot(QS(x=>{state.aioSched=x.exists?x.data():null; aioR();}),()=>{}); [0,1,2,3,4,5].map(k=>addD(t0,-k)).forEach(d0=>[d0,d0+'-pm',d0+'-q'].forEach(dt=>db.doc('aioCloud/'+dt).onSnapshot(QS(d=>{state.aio[dt]=d.exists?d.data():null; const bl=(d.exists&&Array.isArray(d.data().batches))?d.data().batches:[]; bl.forEach(bk=>{ if(subB[bk]) return; subB[bk]=1; db.doc('aioCloud/'+bk).onSnapshot(QS(x=>{state.aioB[bk]=x.exists?x.data():null; aioR();}),()=>{}); }); aioR();}),()=>{}))); } });
-    __later(()=>{ db.doc('hq/indexing').onSnapshot(QS(d=>{state.gidx=d.exists?d.data():null; renderGoogle();}),()=>{}); });
-    __later(()=>{ db.doc('hq/keywords').onSnapshot(QS(d=>{state.kw=d.exists?d.data():null; renderKw();}),()=>{}); });
-    __later(()=>{ db.collection('strategy').onSnapshot(QS(s=>{state.strat=docs(s); renderStrat();}),()=>{}); });
-    __later(()=>{ db.doc('hq/links').onSnapshot(QS(d=>{state.links=d.exists?d.data():null; renderLinks();}),()=>{}); });
-    __later(()=>{ db.doc('hq/albums').onSnapshot(QS(d=>{state.albums=d.exists?d.data():null; renderAlbums();}),()=>{}); });
-    __later(()=>{ db.doc('hq/launchPlan').onSnapshot(QS(d=>{state.launch=d.exists?d.data():null; renderLaunch();}),()=>{}); });
-    __later(()=>{ db.doc('hq/launchChecks').onSnapshot(QS(d=>{state.lchecks=d.exists?d.data():null; renderLaunch();}),()=>{}); });
-    __later(()=>{ db.doc('hq/albumRequests').onSnapshot(QS(d=>{state.albReq=d.exists?d.data():null; renderReq();}),()=>{}); });
-    __later(()=>{ db.doc('hq/social').onSnapshot(QS(d=>{state.social=d.exists?d.data():null; renderSocial();}),()=>{}); });
-    __later(()=>{ db.doc('hq/albumOrder').onSnapshot(QS(d=>{state.albOrder=d.exists?d.data():null; renderAlbums();}),()=>{}); });
-    __later(()=>{ db.doc('hq/catalog').onSnapshot(QS(d=>{state.catalog=d.exists?d.data():null; renderCatalog();}),()=>{}); });
+    __later(()=>{ db.doc('hq/applyList').onSnapshot(QS(d=>{state.apply=d.exists?d.data():null; renderApply();}),__err('hq/applyList','aff')); });
+    __later(()=>{ db.doc('hq/payoutTracker').get().then(d=>{ /* Dec 14: pointer only (times + link), never payout amounts; docs/PAYOUT-RECONCILE.md */ const x=d.exists?d.data():null, w=$('#payTrackWhen'); if(!w) return; if(!x){ w.textContent='Updated: not recorded yet'; return; } if(x.url) $('#payTrackLink').href=x.url; const ts=[['brands',x.brandsUpdatedAt],['payments',x.paymentsUpdatedAt],['moves',x.movesUpdatedAt]].filter(a=>a[1]); const old=ts.length?Math.min(...ts.map(a=>Date.parse(a[1]))):NaN; const stale=!isFinite(old)||(Date.now()-old)>192*3600e3; w.textContent='Updated: '+ts.map(a=>a[0]+' '+new Date(a[1]).toLocaleString('en-US',{timeZone:'America/New_York',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})).join(' · ')+(stale?' · OVER 8 DAYS OLD: the weekly payout pass is late':''); w.style.color=stale?'#c0392b':''; }).catch(__err('hq/payoutTracker','money')); });
+    __later(()=>{ db.doc('hq/snippets').onSnapshot(QS(d=>{state.snips=d.exists?d.data():null; renderSnips();}),__err('hq/snippets','aff')); });
+    __later(()=>{ db.collection('brands').onSnapshot(QS(s=>{state.brands=docs(s); renderAff(); renderOpp(); renderGoogle(); try{renderShift();}catch(e){}}),__err('brands','aff')); });
+    db.doc('hq/top').onSnapshot(QS(d=>{state.top=d.exists?d.data():null; renderStart();}),__err('hq/top','now'));
+    db.doc('hq/launches').onSnapshot(QS(d=>{state.launches=d.exists?d.data():null; renderLaunches();}),__err('hq/launches','launch'));
+    __later(()=>{ db.doc('hq/brandWatch').onSnapshot(QS(d=>{state.bw=d.exists?d.data():null; renderWatch();}),__err('hq/brandWatch','watch')); });
+    __later(()=>{ { state.aio={}; const t0=etDate(); state.aioB={}; const subB={}; db.doc('aioCloud/schedule').onSnapshot(QS(x=>{state.aioSched=x.exists?x.data():null; aioR();}),()=>{}); [0,1,2,3,4,5].map(k=>addD(t0,-k)).forEach(d0=>[d0,d0+'-pm',d0+'-q'].forEach(dt=>db.doc('aioCloud/'+dt).onSnapshot(QS(d=>{state.aio[dt]=d.exists?d.data():null; const bl=(d.exists&&Array.isArray(d.data().batches))?d.data().batches:[]; bl.forEach(bk=>{ if(subB[bk]) return; subB[bk]=1; db.doc('aioCloud/'+bk).onSnapshot(QS(x=>{state.aioB[bk]=x.exists?x.data():null; aioR();}),__err('aioCloud/schedule','google')); }); aioR();}),()=>{}))); } });
+    __later(()=>{ db.doc('hq/indexing').onSnapshot(QS(d=>{state.gidx=d.exists?d.data():null; renderGoogle();}),__err('hq/indexing','google')); });
+    __later(()=>{ db.doc('hq/keywords').onSnapshot(QS(d=>{state.kw=d.exists?d.data():null; renderKw();}),__err('hq/keywords','google')); });
+    __later(()=>{ db.collection('strategy').onSnapshot(QS(s=>{state.strat=docs(s); renderStrat();}),__err('strategy','seo')); });
+    __later(()=>{ db.doc('hq/links').onSnapshot(QS(d=>{state.links=d.exists?d.data():null; renderLinks();}),__err('hq/links','now')); });
+    __later(()=>{ db.doc('hq/albums').onSnapshot(QS(d=>{state.albums=d.exists?d.data():null; renderAlbums();}),__err('hq/albums','albums')); });
+    __later(()=>{ db.doc('hq/launchPlan').onSnapshot(QS(d=>{state.launch=d.exists?d.data():null; renderLaunch();}),__err('hq/launchPlan','launch')); });
+    __later(()=>{ db.doc('hq/launchChecks').onSnapshot(QS(d=>{state.lchecks=d.exists?d.data():null; renderLaunch();}),__err('hq/launchChecks','launch')); });
+    __later(()=>{ db.doc('hq/albumRequests').onSnapshot(QS(d=>{state.albReq=d.exists?d.data():null; renderReq();}),__err('hq/albumRequests','albums')); });
+    __later(()=>{ db.doc('hq/social').onSnapshot(QS(d=>{state.social=d.exists?d.data():null; renderSocial();}),__err('hq/social','social')); });
+    __later(()=>{ db.doc('hq/albumOrder').onSnapshot(QS(d=>{state.albOrder=d.exists?d.data():null; renderAlbums();}),__err('hq/albumOrder','albums')); });
+    __later(()=>{ db.doc('hq/catalog').onSnapshot(QS(d=>{state.catalog=d.exists?d.data():null; renderCatalog();}),__err('hq/catalog','builder')); });
     db.collection('uptime').orderBy('date','desc').limit(7).onSnapshot(QS(s=>{state.up=docs(s); renderUp();}),()=>{});
-    db.doc('hq/recent').onSnapshot(QS(d=>{ try{ const r=d.exists?d.data():null; const ul=document.getElementById('recentList'); if(!ul) return; ul.textContent=''; const it=(r&&Array.isArray(r.items))?r.items:[]; document.getElementById('recentCt').textContent=it.length?'('+it.length+')':''; if(!it.length){ const li=document.createElement('li'); li.className='muted'; li.textContent='Nothing yet.'; ul.append(li); return; } it.forEach(x=>{ const li=document.createElement('li'); const a=document.createElement('a'); a.href=x.url; a.target='_blank'; a.rel='noopener'; a.textContent=x.title||x.url; li.append(a); const m=document.createElement('span'); m.className='muted'; m.textContent=' · '+[x.kind,x.when].filter(Boolean).join(' · '); li.append(m); ul.append(li); }); }catch(e){} }),()=>{});
-    db.doc('hq/now').onSnapshot(QS(d=>{state.now=d.exists?d.data():null; renderNow(); try{renderGDay();}catch(e){}}),()=>{});
-    db.doc('hq/priorities').onSnapshot(QS(d=>{state.prio=d.exists?d.data():null; renderPrio();}),()=>{});
-    __later(()=>{ db.collection('ideas').onSnapshot(QS(s=>{state.ideas=docs(s); renderIdeas();}),()=>{}); });
-    __later(()=>{ db.doc('hq/builder').onSnapshot(QS(d=>{state.builder=d.exists?d.data():null; renderBuilder();}),()=>{}); });
-    db.doc('hq/bfcm').onSnapshot(QS(d=>{state.bfcm=d.exists?d.data():null; try{renderGDay();}catch(e){}}),()=>{});
-    __later(()=>{ db.doc('hq/fymStatus').onSnapshot(QS(d=>{state.fym=d.exists?d.data():null; try{renderFym();}catch(e){}}),()=>{}); });
-    db.collection('needs').onSnapshot(QS(s=>{state.needs=docs(s); renderNeeds(); renderNow(); renderDoor(); try{renderIdeas()}catch(e){}}),()=>{});
-    __later(()=>{ db.collection('posts').onSnapshot(QS(s=>{state.posts=docs(s); try{renderPosts(); renderSocial();}catch(e){}}),()=>{}); });
+    db.doc('hq/recent').onSnapshot(QS(d=>{ try{ const r=d.exists?d.data():null; const ul=document.getElementById('recentList'); if(!ul) return; ul.textContent=''; const it=(r&&Array.isArray(r.items))?r.items:[]; document.getElementById('recentCt').textContent=it.length?'('+it.length+')':''; if(!it.length){ const li=document.createElement('li'); li.className='muted'; li.textContent='Nothing yet.'; ul.append(li); return; } it.forEach(x=>{ const li=document.createElement('li'); const a=document.createElement('a'); a.href=x.url; a.target='_blank'; a.rel='noopener'; a.textContent=x.title||x.url; li.append(a); const m=document.createElement('span'); m.className='muted'; m.textContent=' · '+[x.kind,x.when].filter(Boolean).join(' · '); li.append(m); ul.append(li); }); }catch(e){} }),__err('hq/recent','now'));
+    db.doc('hq/now').onSnapshot(QS(d=>{state.now=d.exists?d.data():null; renderNow(); try{renderGDay();}catch(e){}}),__err('hq/now','now'));
+    db.doc('hq/priorities').onSnapshot(QS(d=>{state.prio=d.exists?d.data():null; renderPrio();}),__err('hq/priorities','now'));
+    __later(()=>{ db.collection('ideas').onSnapshot(QS(s=>{state.ideas=docs(s); renderIdeas();}),__err('ideas','later')); });
+    __later(()=>{ db.doc('hq/builder').onSnapshot(QS(d=>{state.builder=d.exists?d.data():null; renderBuilder();}),__err('hq/builder','builder')); });
+    db.doc('hq/bfcm').onSnapshot(QS(d=>{state.bfcm=d.exists?d.data():null; try{renderGDay();}catch(e){}}),__err('hq/bfcm','google'));
+    __later(()=>{ db.doc('hq/fymStatus').onSnapshot(QS(d=>{state.fym=d.exists?d.data():null; try{renderFym();}catch(e){}}),__err('hq/fymStatus','builder')); });
+    db.collection('needs').onSnapshot(QS(s=>{state.needs=docs(s); renderNeeds(); renderNow(); renderDoor(); try{renderIdeas()}catch(e){}}),__err('needs','now'));
+    __later(()=>{ db.collection('posts').onSnapshot(QS(s=>{state.posts=docs(s); try{renderPosts(); renderSocial();}catch(e){}}),__err('posts','social')); });
     __later(()=>{ db.collection('log').orderBy('at','desc').limit(200).onSnapshot(QS(s=>{state.log=docs(s); renderLog();}),()=>{}); });
     db.collection('money').orderBy('date','desc').limit(400).onSnapshot(QS(s=>{state.money=docs(s); renderMoney(); renderNow(); try{renderGM();}catch(e){} renderCodeScore();}),()=>{});
     db.collection('talk').orderBy('at','desc').limit(400).onSnapshot(QS(s=>{state.talk=docs(s); renderTalkAll(); try{ if(state.now) renderTen(state.now); }catch(e){} }),()=>{});
-    __later(()=>{ db.collection('partnerfb').onSnapshot(QS(s=>{state.pfb=docs(s); renderPfb();}),()=>{}); });
+    __later(()=>{ db.collection('partnerfb').onSnapshot(QS(s=>{state.pfb=docs(s); renderPfb();}),__err('partnerfb','pfb')); });
     __later(()=>{ db.collection('seo').orderBy('date','desc').limit(30).onSnapshot(QS(s=>{state.seo=docs(s); renderSeo();}),()=>{}); });
   })();
   /* My notes: Tiffany's private brain dump. Claude never reads collection 'mynotes' unless a note has handed:true. */
@@ -1194,7 +1205,7 @@ function renderAff(){ const ul=$('#affList'); if(!ul) return; if(typing()){ clea
         act.append(ed,hd,dl); li.append(body,meta,act); list.append(li); }); }
     async function put(id,patch){ try{ const db=await claude.use('db'); if(db) await db.collection('mynotes').doc(id).update(patch); }catch(e){ msg.textContent='Couldn\u2019t save. Try again.'; } }
     document.getElementById('noteSave').addEventListener('click',async()=>{ const v=ta.value.trim(); if(!v) return; try{ const db=await claude.use('db'); if(!db){ msg.textContent='Sign in to claude.ai to save notes.'; return; } await db.collection('mynotes').doc('n'+Date.now()).set({text:v,at:new Date().toISOString(),handed:false}); ta.value=''; try{ localStorage.removeItem('hq-note-draft'); }catch(e){} msg.textContent='Saved.'; setTimeout(()=>msg.textContent='',2500); }catch(e){ msg.textContent='Couldn\u2019t save. Try again.'; } });
-    (async()=>{ try{ const db=await claude.use('db'); if(!db) return; db.collection('mynotes').onSnapshot(QS(q=>{ notes=q.docs.map(d=>Object.assign({id:d.id},d.data())).sort((a,b)=>(b.at||'').localeCompare(a.at||'')); draw(); }),()=>{}); }catch(e){} })();
+    (async()=>{ try{ const db=await claude.use('db'); if(!db) return; db.collection('mynotes').onSnapshot(QS(q=>{ notes=q.docs.map(d=>Object.assign({id:d.id},d.data())).sort((a,b)=>(b.at||'').localeCompare(a.at||'')); draw(); }),__err('mynotes','notes')); }catch(e){} })();
   })();
 
   /* Talk to Claude: voice or typed notes -> db collection 'talk'. Claude reads these and replies on each one. */
