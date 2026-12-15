@@ -1,11 +1,15 @@
 {
- "at": "2026-12-15T01:24:42Z",
+ "at": "2026-12-15T01:33:03Z",
  "hq_html": "site/hq/hq-live.html",
- "rendered": false,
+ "rendered": true,
  "fails": [],
  "ok": [
   "S1 every listener reports its error",
   "S2 watchdog + on-tab error line present",
-  "rendered checks skipped (no --dump given)"
+  "R1 albums: 1576 chars of content",
+  "R1 money: 208 chars of content",
+  "R1 now: 9658 chars of content",
+  "R1 social: 40580 chars of content",
+  "R3 reader album requests: 16 shown, open"
  ]
 }

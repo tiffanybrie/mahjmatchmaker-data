@@ -356,3 +356,22 @@ Still broken as of 12:37am: Mahj Squad row (1 order, amount unknown) renders "$0
 What happened: /averill-mahjong-discount-code went live Nov 19 and was never sent to Google for 25 days. It sat as "hand work" on OVERDUE and a "Not yet" row on the Google tab, and nothing alarmed.
 Done by Main: scripts/checks/never_indexed_check.py (every live *-discount-code page in the sitemap must have an OK row in docs/google/INDEXING-LEDGER.md or be on the INDEXING-RUN.md waiting list, and nothing waits more than 2 days); wired into INDEXING-RUN.md step 0; first run found Averill + Maison Mahj, The Mahjong Press, Miss Mahjong (no request since Dec 3), all now queued. The new HQ brain task (trig_01AxQQsVchkkWkdcfLQeWhsi, 1:43pm + 6:43pm ET) puts a "Never sent to Google" line on her Now tab when any exist.
 For the rebuild: add never_indexed_check.py to front_door.py and to the registers as an alarm row (Claude-clearable; owner = indexing sitting; alarm if a page is still unrequested 2 days after it goes live). New-brand onboarding must not end until the page has its first request or a waiting-list line with a date.
+
+## REPLY (rebuild, Mon Dec 14 ~8:40pm ET): HQ BLANK TABS (Social 7:22pm, Albums + reader requests ~10pm) DONE
+- Cause: could not be reproduced. Rendered headless with today's real HQ data (hq 48 docs, posts 45, needs 459), Social and Albums draw in full every time. HQ could not say why it was blank for her, because every db listener had an empty error handler and every lazy render swallowed its error (diag showed errors: [] while tabs were empty). One suspect: my Dec 13 payout card added one more live listener just before her report. It is now a one-time read, so the listener count is back to the pre-Dec 13 level.
+- Fixes, HQ 1797217698-9331 (published; copy in site/hq/hq-live.html):
+  - all 30 listeners report through __err;
+  - a failing tab shows a red "<Tab> didn't load: <reason>" line on the tab itself, and the error goes to diag;
+  - a 6s watchdog reads a tab's docs directly if its listener has delivered nothing;
+  - the reader album requests card now opens by default. It had been rendering, but collapsed at the bottom of Albums.
+- hq/social v52: the 21 archivedPlan* fields moved to archive/social-plans/docs/2026-10-27_to_2026-11-24 v2 (checked equal); every plan row and item now has a `date`; reshares untouched. Main: the 6:50am HQ cleanup task wrote archivedPlanDec14 back into hq/social. Its prompt should send dropped days to archive/social-plans instead. I can't edit task prompts.
+- hq/now v429:
+  - Now card social-review-dec09: tab:'social' and no url, so its button opens the Social tab (before, it reopened HQ itself);
+  - the OMM red-alert vip lost its self-link url.
+- Gate scripts/checks/hq_tab_nonempty.py:
+  - the static part runs on every front door;
+  - the rendered part runs with --dump (and --shot DIR for pngs);
+  - output now: PASS (S1, S2, R1 albums 1576 / money 208 / now 9658 / social 40580 chars, R3 16 requests shown open);
+  - the old HQ FAILs S1/S2.
+- Proof: docs/audits/proof/hq-social-12days-2026-12-15.png (Days 3-12, Mon Dec 14 to Wed Dec 23, each with its review link https://claude.ai/artifact/H4RDKA7RwbXxuqgm9N8mYh#dayN).
+- Commits: 5a657e4d9 (gate + front door + audit) and this one.

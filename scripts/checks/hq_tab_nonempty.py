@@ -11,7 +11,7 @@ Rendered (with a data dump: --dump coll=FILE ... = db_list(as_file) outputs, e.g
   R2  a Now card whose button is HQ's own url with no #tab FAILs (it reopens HQ on some other tab)
   R3  Albums shows the reader album requests open, when hq/albumRequests has items
 Writes docs/status/hq-tabs.json. Exit 1 on FAIL.
-Usage: hq_tab_nonempty.py [--hq-html site/hq/hq-live.html] [--dump hq=F posts=F needs=F ...]
+Usage: hq_tab_nonempty.py [--hq-html site/hq/hq-live.html] [--shot DIR (full-page png per tab, real data)] [--dump hq=F posts=F needs=F ...]
 """
 import json, os, re, sys
 
@@ -21,6 +21,8 @@ HQ_URL_ID = 'Cor6pKtesou4mFRQ41P6Ye'
 TABS = ['now', 'launch', 'albums', 'social', 'done', 'later', 'shopmy', 'money', 'aff', 'watch', 'google', 'seo', 'builder', 'pfb', 'notes']
 a = sys.argv[1:]
 hq = a[a.index('--hq-html') + 1] if '--hq-html' in a else os.path.join(ROOT, 'site/hq/hq-live.html')
+shot = a[a.index('--shot') + 1] if '--shot' in a else None
+if shot: del a[a.index('--shot'):a.index('--shot') + 2]
 dumps = a[a.index('--dump') + 1:] if '--dump' in a else []
 html = open(hq).read()
 F, OK = [], []
@@ -74,6 +76,7 @@ if dumps:
                 pg.evaluate(f"(document.getElementById('t-{t}')||{{click(){{}}}}).click()"); pg.wait_for_timeout(7000)
                 out[t] = pg.evaluate(f"""(()=>{{const pn=document.getElementById('p-{t}'); if(!pn) return null; const b=pn.querySelector('.tabfail'); const rc=document.getElementById('reqCard');
                     return {{len:pn.innerText.length, fail:b?b.textContent:null, req:rc?{{hidden:rc.hidden,open:rc.open,n:(document.getElementById('reqList')||{{children:[]}}).children.length}}:null}}}})()""")
+                if shot and data: os.makedirs(shot, exist_ok=True); pg.screenshot(path=os.path.join(shot, f'hq-{t}.png'), full_page=True)
             pg.close(); return out, errs
         base, _ = run({})
         got, errs = run(D)
