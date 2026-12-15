@@ -5,12 +5,14 @@
    "n": 0,
    "start": "2026-12-13T15:00:00+00:00",
    "note": "Maven: real cuts already built in 1.25.22 (staged, QA running); ships with that release",
-   "left": 25
+   "left": 0,
+   "done": "2026-12-15T01:27+00:00"
   },
   {
    "n": 1,
    "start": "2026-12-13T15:00:00+00:00",
-   "note": "clock starts at the later of this time and the previous batch going live; one FYM release per batch (gate, independent QA, three places, warm jsDelivr)"
+   "note": "clock starts at the later of this time and the previous batch going live; one FYM release per batch (gate, independent QA, three places, warm jsDelivr)",
+   "left": 45
   },
   {
    "n": 2,
@@ -43,7 +45,7 @@
    "brand": "Mah Jongg Maven",
    "batch": 0,
    "baseline": 25,
-   "now": 25,
+   "now": 0,
    "patterned": 4,
    "commission_since_oct1": 0,
    "order": [
@@ -99,7 +101,8 @@
     "maven-tangerine-orange": "flat",
     "maven-teal-blue": "flat",
     "maven-turquoise": "flat"
-   }
+   },
+   "last_progress": "2026-12-15T01:27+00:00"
   },
   {
    "brand": "Oh My Mahjong",
@@ -1030,6 +1033,6 @@
    }
   }
  ],
- "checked": "2026-12-13T18:27+00:00",
- "live_version": "1.25.21"
+ "checked": "2026-12-15T01:27+00:00",
+ "live_version": "1.25.22"
 }

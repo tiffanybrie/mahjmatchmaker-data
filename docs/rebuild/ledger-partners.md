@@ -1,6 +1,6 @@
 # Partner ledger (rebuild step 3)
 
-Generated 2026-12-13 18:26Z from the live hub (46 code pages) plus pipeline brands. `?` = not read.
+Generated 2026-12-15 01:27Z from the live hub (46 code pages) plus pipeline brands. `?` = not read.
 
 | Brand | Page | Live | Code on page | Verified line | FAQ date | Agree | Last payout row |
 |---|---|---|---|---|---|---|---|
@@ -17,7 +17,7 @@ Generated 2026-12-13 18:26Z from the live hub (46 code pages) plus pipeline bran
 | Britt Mills | /britt-mills-discount-code | yes | True | December 1, 2026 | Dec 1, 2026 | True | 2026-12-01 |
 | Charleston Mahjong Club | /charleston-mahjong-club-discount-code | yes | True | December 1, 2026 | Dec 1, 2026 | True | 2026-11-09 |
 | Hip Hip Mahjong | /hip-hip-mahjong-discount-code | yes | True | December 1, 2026 | Dec 1, 2026 | True | 2026-11-19 |
-| I Love Mahj | /i-love-mahj-discount-code | yes | True | November 18, 2026 | - | True | none on record |
+| I Love Mahj | /i-love-mahj-discount-code | yes | True | December 14, 2026 | Dec 14, 2026 | True | none on record |
 | Lemondrop Mahjong | /lemondrop-mahjong-discount-code | yes | True | December 3, 2026 | Dec 3, 2026 | True | none on record |
 | Lets Be Besties | /lets-be-besties-discount-code | yes | True | December 7, 2026 | Dec 7, 2026 | True | none on record |
 | Lets Mahj On | /lets-mahj-on-discount-code | yes | True | December 7, 2026 | Dec 7, 2026 | True | none on record |
@@ -33,11 +33,11 @@ Generated 2026-12-13 18:26Z from the live hub (46 code pages) plus pipeline bran
 | Mahjong Studios | /mahjong-studios-discount-code | yes | True | December 4, 2026 | Dec 4, 2026 | True | none on record |
 | Maison Mahj | /maison-mahj-discount-code | yes | True | December 3, 2026 | Dec 3, 2026 | True | 2026-12-03 |
 | Middle And Main Mahjong | /middle-and-main-mahjong-discount-code | yes | True | December 7, 2026 | Dec 7, 2026 | True | none on record |
-| Mini Mahjer | /mini-mahjer-discount-code | yes | True | December 1, 2026 | Dec 1, 2026 | True | 2026-12-01 |
+| Mini Mahjer | /mini-mahjer-discount-code | yes | True | December 1, 2026 | Dec 1, 2026 | True | 2026-12-12 |
 | Miss Mahjong | /miss-mahjong-discount-code | yes | True | December 1, 2026 | December 1, 2026 | True | 2026-12-03 |
 | My Fair Mahjong | /my-fair-mahjong-discount-code | yes | True | December 1, 2026 | Dec 1, 2026 | True | 2026-11-25 |
 | Noli June | /noli-june-discount-code | yes | True | December 9, 2026 | December 9, 2026 | True | none on record |
-| Oh My Mahjong | /oh-my-mahjong-discount-code | yes | True | December 7, 2026 | Dec 7, 2026 | True | 2026-11-13 |
+| Oh My Mahjong | /oh-my-mahjong-discount-code | yes | True | December 14, 2026 | December 14, 2026 | True | 2026-12-10 |
 | Peace Love Mahjong | /peace-love-mahjong-discount-code | yes | True | December 1, 2026 | Dec 1, 2026 | True | 2026-11-03 |
 | Royal Mahjong Society | /royal-mahjong-society-discount-code | yes | True | December 8, 2026 | December 8, 2026 | True | none on record |
 | Soiree All Day | /soiree-all-day-discount-code | yes | True | December 8, 2026 | December 8, 2026 | True | none on record |
@@ -47,7 +47,7 @@ Generated 2026-12-13 18:26Z from the live hub (46 code pages) plus pipeline bran
 | The Mahjong Press | /the-mahjong-press-discount-code | yes | True | December 10, 2026 | December 10, 2026 | True | none on record |
 | Tigre De Tartan | /tigre-de-tartan-discount-code | yes | True | December 1, 2026 | December 1, 2026 | True | none on record |
 | Virora Mahjong | /virora-mahjong-discount-code | yes | True | December 1, 2026 | Dec 1, 2026 | True | 2026-11-29 |
-| Wren Mats | /wren-mats-discount-code | yes | True | NONE | - | - | none on record |
+| Wren Mats | /wren-mats-discount-code | yes | True | December 14, 2026 | Dec 14, 2026 | True | none on record |
 | Yellow Mountain Imports | /yellow-mountain-imports-discount-code | yes | True | December 8, 2026 | December 8, 2026 | True | 2026-12-02 |
 | Yolo Mahjong | /yolo-mahjong-discount-code | yes | True | December 4, 2026 | Dec 4, 2026 | True | none on record |
 | Lemondrop Mahjong Co. | NOT ON HUB | NO | ? | PIPELINE: LIVE Dec 1 2026 12:58am ET: /lemondrop-mahjong-discount-code published by Main (code MAHJMATCH 10%, sca_ref link), codes-page row added (45, | - | - |  |

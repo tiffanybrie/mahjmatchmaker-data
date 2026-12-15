@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13 18:26Z",
+ "generated": "2026-12-15 01:27Z",
  "hub_status": 200,
  "rows": [
   {
@@ -253,13 +253,16 @@
    "page": "/i-love-mahj-discount-code",
    "page_live_200": true,
    "code_named_on_page": true,
-   "verified_line": "November 18, 2026",
-   "faq_verified": null,
+   "verified_line": "December 14, 2026",
+   "faq_verified": "Dec 14, 2026",
    "verified_spots_agree": true,
    "dates_seen_in_text": [
-    "November 18, 2026"
+    "Dec 14, 2026",
+    "December 14, 2026"
    ],
-   "dateModified": [],
+   "dateModified": [
+    "2026-12-14"
+   ],
    "verified_present": true,
    "last_payout_row": "none on record",
    "route": "see link-routes.json (not joined yet)"
@@ -565,7 +568,7 @@
     "2026-12-01"
    ],
    "verified_present": true,
-   "last_payout_row": "2026-12-01",
+   "last_payout_row": "2026-12-12",
    "route": "see link-routes.json (not joined yet)"
   },
   {
@@ -628,18 +631,17 @@
    "page": "/oh-my-mahjong-discount-code",
    "page_live_200": true,
    "code_named_on_page": true,
-   "verified_line": "December 7, 2026",
-   "faq_verified": "Dec 7, 2026",
+   "verified_line": "December 14, 2026",
+   "faq_verified": "December 14, 2026",
    "verified_spots_agree": true,
    "dates_seen_in_text": [
-    "Dec 7, 2026",
-    "December 7, 2026"
+    "December 14, 2026"
    ],
    "dateModified": [
-    "2026-12-07"
+    "2026-12-14"
    ],
    "verified_present": true,
-   "last_payout_row": "2026-11-13",
+   "last_payout_row": "2026-12-10",
    "route": "see link-routes.json (not joined yet)"
   },
   {
@@ -814,14 +816,17 @@
    "page": "/wren-mats-discount-code",
    "page_live_200": true,
    "code_named_on_page": true,
-   "verified_line": null,
-   "faq_verified": null,
-   "verified_spots_agree": null,
+   "verified_line": "December 14, 2026",
+   "faq_verified": "Dec 14, 2026",
+   "verified_spots_agree": true,
    "dates_seen_in_text": [
-    "November 17, 2026"
+    "Dec 14, 2026",
+    "December 14, 2026"
    ],
-   "dateModified": [],
-   "verified_present": false,
+   "dateModified": [
+    "2026-12-14"
+   ],
+   "verified_present": true,
    "last_payout_row": "none on record",
    "route": "see link-routes.json (not joined yet)"
   },

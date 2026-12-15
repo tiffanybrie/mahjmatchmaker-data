@@ -1,14 +1,14 @@
-# Table view walls backlog ledger (auto; scripts/rebuild/backs_ledger.py; live 1.25.21)
+# Table view walls backlog ledger (auto; scripts/rebuild/backs_ledger.py; live 1.25.22)
 
 Rule: gate [177] (no new flat walls). Plan: docs/fym/BACKS-BACKLOG-PLAN.md on the live branch. Work starts Sun Dec 13 10am ET (her call).
 
 No alarms.
 
-Active batch: 0
+Active batch: 1
 
 | Batch | Brand | Dec 12 | Live now | Patterned first | Last progress | Staged |
 |---|---|---|---|---|---|---|
-| 0 | Mah Jongg Maven | 25 | 25 | 4 | - | - |
+| 0 | Mah Jongg Maven | 25 | 0 | 4 | 2026-12-15T01:27+00:00 | - |
 | 1 | Oh My Mahjong | 26 | 26 | 1 | - | - |
 | 1 | My Fair Mahjong | 16 | 16 | 2 | - | - |
 | 1 | Bam Bird Boutique | 3 | 3 | 2 | - | - |
@@ -43,8 +43,8 @@ Active batch: 0
 
 | Batch | Starts (UTC) | Sets left | Done |
 |---|---|---|---|
-| 0 | 2026-12-13T15:00:00+00:00 | 25 | - |
-| 1 | 2026-12-13T15:00:00+00:00 | ? | - |
+| 0 | 2026-12-13T15:00:00+00:00 | 0 | 2026-12-15T01:27+00:00 |
+| 1 | 2026-12-13T15:00:00+00:00 | 45 | - |
 | 2 | 2026-12-13T15:00:00+00:00 | ? | - |
 | 3 | 2026-12-13T15:00:00+00:00 | ? | - |
 | 4 | 2026-12-13T15:00:00+00:00 | ? | - |
