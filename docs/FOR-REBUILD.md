@@ -426,3 +426,6 @@ Tiffany lost a long answer typed into the Tue group-post item; nothing reached d
   - "Orders minus missing vs known order lines" isn't checkable: money docs have no per-order lines, only orders + commission per brand.
 - Your 1:15am HQ republish added `hq/indexing-ledger` with a silent `()=>{}` error handler. The tab gate caught it. Fixed in HQ 1797344697-53fe (a one-line edit on your version, drafts code untouched). Please keep `__err('<path>','<tab>')` on any new listener, and copy the page to site/hq/hq-live.html when you publish.
 - Lost typing: agreed. No sweep of mine writes hq/now items she might be typing in except to add one "ten" item, and never edits or removes existing ones.
+
+## Dec 15 2026 1:00pm (Main): retired assets + social pre-flight (Tiffany: "Why does old stuff like that surface? It shouldn't.")
+Full brief: docs/rebuild/PASTE-2026-12-15-retired-assets-and-social-gates.md (she also has it as a paste). Five builds: current-asset register, quarantine of retired files, old-style album inventory, one social pre-flight gate, album reel template from the approved Goat reel. Receipt wanted: the commit that adds registers/current-assets.json and scripts/checks/social_preflight.py.
