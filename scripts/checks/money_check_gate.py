@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """Money check gate (Dec 5 2026, after Main called a 1-of-3 read a "catch-up" and the Dec 4 close-out ran 14 hours late unseen).
-Usage: money_check_gate.py <money-doc.json> [--now ISO] [--closeout] [--hq-html PATH] [--no-render]
+Usage: money_check_gate.py <money-doc.json> [--now ISO] [--closeout] [--emails order-emails.json] [--hq-html PATH] [--no-render]
 Reads one HQ money/<date> doc (ArtifactData/db export). FAILS (exit 1) when:
   - the newest checkLog entry does not name all three places (Marketplace, GoAffPro, tiffanybrie@ inbox / her screenshots);
   - lastCheck is more than 150 minutes old between 10:04am and 12:30am ET (runs are every 2 hours);
   - --closeout: the day is still partial or has orders with no amount ('missing' not empty).
   - ALWAYS (Dec 5 8:32pm, after HQ showed Bam Bird as 5 orders / $33.30 / $6.66 per order with 4 amounts unknown and no ask for her screenshots): every missing[] brand's row must carry unknown=<orders missing> so HQ shows '+N?' and a true per-order; and (--hq-now retired Dec 12: nothing goes to hq/now). ALWAYS (Dec 12): a brand with unknown orders never has commission 0, and renders '?' in COMMISSION and PER ORDER on the Money tab, with the day total '$X+ (N orders unknown)'.
 A run or chat may say "money checked / closed" only when this prints PASS."""
-import json, sys, datetime as dt
+import json, os, sys, datetime as dt
 a = sys.argv; d = json.load(open(a[1])); d = d.get('data', d)
 now = dt.datetime.fromisoformat(a[a.index('--now') + 1].replace('Z', '+00:00')) if '--now' in a else dt.datetime.now(dt.timezone.utc)
 fails = []
@@ -47,6 +47,22 @@ def _unk(b):
 for b in d.get('brands') or []:
     u = _unk(b); c = b.get('commission')
     if u and c is not None and c != '' and float(c) == 0: fails.append(f"{b.get('brand')}: {u} order(s) amount unknown but commission is 0. Write commission null (unknownOrders={u}); never 0 for an unknown")
+# Dec 13 7:05pm (Tiffany, Amanda Toppe / Peach's): an order email that states a commission gets that amount written; '?' is only for
+# emails with no amount (UpPromote-style). Input: --emails FILE, or docs/money/order-emails/<date>.json when present: a JSON list of
+# {brand, commission, order?, sender?, read_at?} for every order email of the day that states "Commission $X" (Peach's, GoAffPro, ...).
+_ef = a[a.index('--emails') + 1] if '--emails' in a else os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'docs/money/order-emails', f"{d.get('date')}.json")
+if os.path.exists(_ef):
+    _em = json.load(open(_ef)); _by = {}
+    for e in _em:
+        if e.get('commission') not in (None, ''): _by.setdefault(e.get('brand') or '', []).append(float(e['commission']))
+    for br, cs in _by.items():
+        r = rows.get(br) or next((v for k, v in rows.items() if k.lower() == br.lower()), None)
+        tot = round(sum(cs), 2)
+        if r is None: fails.append(f"{br}: {len(cs)} order email(s) state commission ${tot:.2f} but the day has no {br} row"); continue
+        c = r.get('commission'); u = _unk(r)
+        if c in (None, '') or float(c) == 0: fails.append(f"{br}: order email(s) state commission ${tot:.2f} but the row shows {'?' if c in (None, '') else '$0'}. Write the amount from the email")
+        elif u: fails.append(f"{br}: order email(s) state commission ${tot:.2f} but {u} order(s) are still '?'. An email with an amount is never '?'")
+        elif float(c) + 0.005 < tot: fails.append(f"{br}: order emails state ${tot:.2f} commission, row has ${float(c):.2f}")
 # Rendered check: open the HQ page (site/hq/hq-live.html, or --hq-html PATH) with this doc and FAIL if any brand with unknown
 # orders renders without a '?' in COMMISSION (day table + report) and PER ORDER (report), or the day total lacks '+ (N order(s) unknown)'.
 MOCK_JS = r"""(function(){ const D=window.__MOCK; function snap(l){return {docs:l.map(([id,d])=>({id,exists:true,data:()=>d}))};}
