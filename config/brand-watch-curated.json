@@ -1099,6 +1099,25 @@
  "just_dropped": [
   {
    "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-15T13:50",
+   "date": "2026-12-15",
+   "day": "Tue 12/15",
+   "time": "Arrived Tue 12/15",
+   "brand": "Mahj Mood",
+   "new": false,
+   "restock": true,
+   "tag": "tiles",
+   "what": "Full-size Pearl Radiant Mood tiles have arrived and are shipping to preorder customers. Check your email, including spam, if you ordered.",
+   "buy": "https://mahjmood.com",
+   "url": "https://mahjmood.com",
+   "source": "IG story",
+   "source_kind": "social",
+   "source_link": "https://www.instagram.com/stories/mahj_mood/",
+   "action": "IG story Tue 12/15 ~12pm ET; no product page URL confirmed, img to add when found."
+  },
+  {
+   "partner": true,
    "found": "2026-12-15T13:50",
    "urgency": "NOW",
    "date": "2026-12-15",
@@ -1290,22 +1309,26 @@
   {
    "partner": true,
    "urgency": "NOW",
-   "found": "2026-12-13T12:45",
+   "found": "2026-12-15T13:50",
    "date": "2026-12-14",
    "day": "Mon 12/14",
-   "time": "Mon 12/14 (insiders)",
+   "time": "LIVE now",
    "brand": "Anders Ruff",
    "new": true,
    "tag": "tiles",
-   "what": "Puppy Love, a new collection from Anders Ruff, is open to their insiders as of Mon 12/14 (free sign-up on their site). Public timing not announced.",
-   "buy": "https://shop.andersruff.com",
-   "url": "https://shop.andersruff.com",
+   "what": "Puppy Love, the new engraved and painted tile set with dog Jokers, is officially live on the Anders Ruff site.",
+   "buy": "https://shop.andersruff.com/products/puppy-love-mahjong-tile-set",
+   "url": "https://shop.andersruff.com/products/puppy-love-mahjong-tile-set",
    "source": "IG story",
    "source_kind": "social",
    "source_link": "https://www.instagram.com/stories/andersruffdesignco/",
    "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/anders-ruff-puppy-love/story-puppy-love-insiders-2026-12-13.jpg",
    "action": "IG story Sun 12/13 ~9:40am ET (repost, link sticker 'Puppy Love goes live tomorrow for insiders - sign up for free here'). Matched to the paw-print collection by inference; photo is the story frame (woman holding mat), replace with product photo when the page exists.",
    "history": [
+    {
+     "found": "2026-12-13T12:45",
+     "what": "Puppy Love, a new collection from Anders Ruff, is open to their insiders as of Mon 12/14 (free sign-up on their site). Public timing not announced."
+    },
     {
      "found": "2026-12-09T18:35",
      "what": "A new mahjong collection with a cute paw-print theme is coming. No name or date yet."
@@ -2424,13 +2447,13 @@
   {
    "partner": true,
    "urgency": "NOW",
-   "found": "2026-12-08T12:55",
+   "found": "2026-12-15T13:50",
    "date": "2026-12-08",
    "day": "Tue 12/8",
    "source": "IG story Tue 12/8",
    "source_kind": "social",
    "brand": "My Fair Mahjong",
-   "what": "My Fair Mahjong x Panera Bread: The Cafe Series tile set ($375) and the matching Cozy Cafe mat ($65) are out now for preorder. Tile sets are expected to ship late January.",
+   "what": "My Fair Mahjong x Panera Bread: The Cafe Series tile set ($375) is on preorder, with tiles expected to ship late January. The matching Cozy Cafe mat ($65) is now in stock and ready to ship.",
    "tag": "tiles",
    "new": true,
    "hidden": false,
@@ -2438,6 +2461,10 @@
    "img": "https://cdn.shopify.com/s/files/1/0703/3369/4263/files/Temporary_Listing_Main_Photo.png?v=1796732002",
    "action": "IG story Tue 12/8 ~12:40pm ET: The Cafe Series PRE-ORDER NOW. Store product cafe-series $375 (listed 11/27). Sheet row already logged 9:40am.",
    "history": [
+    {
+     "found": "2026-12-08T12:55",
+     "what": "My Fair Mahjong x Panera Bread: The Cafe Series tile set ($375) and the matching Cozy Cafe mat ($65) are out now for preorder. Tile sets are expected to ship late January."
+    },
     {
      "found": "2026-12-07T12:52",
      "what": "My Fair Mahjong x Panera Bread: the collaboration was announced Mon 12/7. The product reveal and preorder are Tue 12/8."
