@@ -55,6 +55,21 @@ def alarms(blocked, handoffs, questions, now=now, gates=None):
     for q in questions:
         if not q.get("answered") and q.get("asked_at") and (now - t(q["asked_at"])).total_seconds() > 86400: A.append(f"QUESTION UNANSWERED >24h: {q['text']} (shown in {q['where_shown']})")
     return A
+def never_indexed(branch="origin/live"):
+    """Main Dec 14 6:05pm (Tiffany 5:44pm: "a page that hasn't been indexed? That should be an alarm somewhere."):
+    every live *-discount-code page needs an indexing request or a waiting-list line within 2 days. Owner: indexing sitting (Claude-clearable)."""
+    import tempfile, os
+    files = ["scripts/checks/never_indexed_check.py", "docs/google/INDEXING-LEDGER.md", "docs/google/INDEXING-RUN.md"]
+    with tempfile.TemporaryDirectory() as td:
+        for f in files:
+            r = subprocess.run(["git","-C",str(R),"show",f"{branch}:{f}"],capture_output=True)
+            if r.returncode: return [f"ALARM never-indexed check could not run: {f} missing on {branch}"]
+            os.makedirs(os.path.join(td, os.path.dirname(f)), exist_ok=True); open(os.path.join(td, f),"wb").write(r.stdout)
+        r = subprocess.run(["python3", os.path.join(td, files[0])],capture_output=True,text=True,timeout=90)
+    out = [x.strip() for x in r.stdout.splitlines() if x.startswith("NEVER SENT TO GOOGLE")]
+    if r.returncode and not out and "alarm" not in r.stdout: return [f"ALARM never-indexed check failed to run: {(r.stderr or r.stdout).strip()[-200:]}"]
+    return [f"ALARM (owner: indexing sitting, Claude-clearable): {x}" for x in out]
+
 def selftest():
     n = dt.datetime(2026,12,8,12,0,tzinfo=dt.timezone.utc)
     bad_b = [{"id":"b1","what":"x","since":"2026-12-08T00:00:00Z","unblock":"y","who_can":"T","owner_type":"tiffany"}]
@@ -66,4 +81,5 @@ if __name__ == "__main__":
     if "selftest" in sys.argv: sys.exit(selftest())
     gates = json.loads((D/"gates.json").read_text()) if (D/"gates.json").exists() else {}
     A = alarms(load("blocked"), load("handoffs"), load("questions"), gates=gates)
+    A += never_indexed()
     print("\n".join(A) if A else "registers clean"); sys.exit(1 if A else 0)
