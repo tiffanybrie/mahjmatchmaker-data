@@ -429,3 +429,10 @@ Tiffany lost a long answer typed into the Tue group-post item; nothing reached d
 
 ## Dec 15 2026 1:00pm (Main): retired assets + social pre-flight (Tiffany: "Why does old stuff like that surface? It shouldn't.")
 Full brief: docs/rebuild/PASTE-2026-12-15-retired-assets-and-social-gates.md (she also has it as a paste). Five builds: current-asset register, quarantine of retired files, old-style album inventory, one social pre-flight gate, album reel template from the approved Goat reel. Receipt wanted: the commit that adds registers/current-assets.json and scripts/checks/social_preflight.py.
+
+## Dec 15 2026 1:20pm (Main): what happened today, for Claude Code (Tiffany: "Make sure Claude Code knows what happened")
+1. NEW PARTNER MISSED 25 HOURS: Bloomjong approved us on GoAffPro Mon Dec 14 12:10pm ET; nothing caught it; Tiffany found it herself Dec 15 1:05pm ("Are you not reading my email?"). The approval sweep has been an OVERDUE line since Dec 4 and was never built. Build it now (item 6 of docs/rebuild/PASTE-2026-12-15-retired-assets-and-social-gates.md). Her call: Bloomjong is announced NEXT week; onboarding continues now (Main).
+2. MAH JONGG MAVEN: Debbie set up a Solid Affiliate account Dec 14 (username mahjmatchmaker, link ?sld=52, coupon "mahjmatchmaker5"); the affiliate portal is https://mahjonggmaven.com/affiliates/ (login at /affiliate/), NOT the my-account-2 customer page the email points to. Add Maven to the affiliate-income readers.
+3. COQUETTE REEL: old cover, old-style album cards, headlines under the feed username, retired mat in the capture, flat caption. See the PASTE file items 1-5.
+4. FACEBOOK: the LoveShackFancy alert went to the Facebook PAGE via Planoly (workspace "Mahj Matchmaker - Instagram", facebook channel) at 1:22pm on her yes. GROUP posts (alert + weekly) are blocked on her laptop Chrome; the group cannot be posted any other way.
+5. INSTAGRAM GRID RULE (her words): 3 posts (profile carousel, middle callout, reel) or 1 (reel alone); NEVER 2; the middle card only goes with a profile carousel.
