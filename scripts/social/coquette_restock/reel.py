@@ -28,7 +28,7 @@ def shadow_paste(base, im, xy, r=28):
     base.paste(im, xy, rounded(im, r))
 L = R + 'assets/launches/omm-loveshackfancy-restock/'
 pile = Image.open(L + 'loveshackfancy-coquette-mahjong-tiles-05.jpg').convert('RGB')
-cover = Image.open(R + 'assets/covers/albums/00-coquette-mahjong-tiles-cover.jpg').convert('RGB')
+cover = Image.open(R + 'assets/covers/albums/uniform-v3/coquette.jpg').convert('RGB')
 NAMES = [('Fleur', 'LoveShackFancy x Oh My Mahjong'), ('Chantilly', 'Oh My Mahjong'), ('Jade', 'Oh My Mahjong'), ('Anastasia', 'Oh My Mahjong'),
          ('Luna', 'Oh My Mahjong'), ('Isla', 'Oh My Mahjong'), ('Capri', 'Oh My Mahjong'), ('Birdie Green', 'Oh My Mahjong')]
 cards = [Image.open(WD + f'cards/{i+1:02d}.jpg').convert('RGB').resize((880, 1100), Image.LANCZOS) for i in range(8)]
