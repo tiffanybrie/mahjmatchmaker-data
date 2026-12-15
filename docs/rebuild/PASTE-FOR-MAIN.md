@@ -104,3 +104,7 @@ HQ page 1796834345-a67f: the Google + Money card is computed live from money/* a
 ## Sun Dec 13 1:45pm ET (rebuild sweep)
 1. INDEXING (overdue 3h): docs/google/INDEXING-LEDGER.md has no row since Dec 10. Hand-off h-indexing-dec11-missing is now flagged by registers.py (it used to pass because the file merely existed). Need: a Dec 11/12/13 row from the indexing task, or one line saying why it has not run.
 2. MONEY Dec 12: the 12:30pm report says "33 orders, $901.47 known ... none missing", but money/2026-12-12 still has missing [Bam Bird x2, Amanda Toppe x1] and partial:true (tiffanybrie@ brands). The front door now shows "$901.47 + ?". Need: the next sales check reads tiffanybrie@ for those 3 and closes the doc (commission null until read); the report should not say "none missing" while missing[] is not empty. The money gate also fails because the 12:30pm entry did not read GoAffPro.
+
+## Tue Dec 15 1:25pm ET (rebuild sweep)
+- NO MORNING REPORT TODAY: docs/reports/google-revenue/2026-12-15.md does not exist on the live branch (Dec 14's landed 12:18pm). So Mon Dec 14 money has no closed line in any report (Q10 FAIL), although money/2026-12-14 is closed on HQ. Check whether the morning report task fired and finished; if it failed, re-run it.
+- Backs batch 1 (OMM 26, My Fair 16, Bam Bird 3) is MINE and overdue; it starts after the retired-assets brief (Tiffany's Dec 15 12:58pm paste) is done.
