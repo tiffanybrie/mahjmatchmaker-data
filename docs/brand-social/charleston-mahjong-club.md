@@ -1,6 +1,7 @@
 # Charleston Mahjong Club (@charlestonmahjongclub): what they're pushing on Instagram
 Newest first. Read before featuring this brand (FYM-REEL-RULES rule 12). Prune items older than ~6 weeks.
 
+- 2026-12-15: email 3:12pm ET: clear acrylic mahjong racks (20 in) officially back in stock.
 - Dec 3 10:24am ET IG post: 12 Days of Mahj-mas at the Club, Dec 4-15, a new daily surprise kept secret (https://www.instagram.com/p/DgfFalFOS8B/).
 - Nov 10 6:55am ET email 'You're Invited! Cabana Club Is Here!': FULL-SIZE Cabana Club tiles ARRIVED, $425; email subscribers get exclusive early access first (product hidden from the public store/products.json as of 9:55am ET); next shipment December. Bonus: 1 free month of Mahj Passport Essentials with code CMCTILES. Nov 9 IG: new store locator + new office/showroom. Group post drafted (docs/social/cmc-cabana-club-2026-11-10.post.txt).
 - Nov 9 4:38pm ET: reel 'Two BIG things': new STORE LOCATOR live (find CMC at retailers near you) + moved into new offices + showroom (visits by appointment) (https://www.instagram.com/reel/DfiTXf8xAYJ/). News, no product.
