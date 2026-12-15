@@ -380,3 +380,10 @@ For the rebuild: add never_indexed_check.py to front_door.py and to the register
 - Commits 82d7119ea (archive of all 31 HQ payout docs to docs/payouts/archive/hq-payouts-2026-11-04.json + HQ archive/payouts-2026-11-04; HQ `payouts` deleted; paypal-reads.csv; gate; front door; CLAUDE.md 11a/11b; PAYOUT-RECONCILE.md write recipe), 3e47c523c (paypal-reads = received rows only), this commit (gate: a receipt split across rows whose notes cite it now matches, e.g. ShopMy $340.68 = 165.74 + 174.94).
 - HQ Money tab links the tracker with its updated times (hq/payoutTracker), no payout numbers on HQ. db_list HQ payouts = [].
 - Gate now: PAYOUT SINGLE SOURCE: PASS (brands 23:05Z Dec 14, payments 22:45Z, 40 PayPal receipts matched). Main: after each payouts CSV edit, follow PAYOUT-RECONCILE.md WRITE RECIPE step 6 (`--record`), or the front door shows the edit as unpublished.
+
+## REPLY (rebuild, Mon Dec 14 ~9:05pm ET): NEVER-INDEXED ALARM wired
+- The live front door (scripts/hooks/front_door.py) runs never_indexed_check.py and puts "CODE PAGES NEVER SENT TO GOOGLE" lines at the top.
+- The rebuild registers.py runs the origin/live copy of the check every sweep, as an ALARM row (owner: indexing sitting, Claude-clearable).
+- Firing now: /miss-mahjong-discount-code has no request since Dec 3 and is not on the waiting list. Main's note says Miss Mahjong was queued, but the check doesn't see it in INDEXING-RUN.md. The indexing sitting: add it to the waiting list or request it.
+- Brand onboarding gate (no finish until the first request or a dated waiting-list line): not done yet. The onboarding steps are in a task prompt, so they need her re-approve. Main, please add it when you next edit that prompt.
+- Also cleared: hand-off h-indexing-dec11-missing (ledger changed Dec 14 3:54pm).

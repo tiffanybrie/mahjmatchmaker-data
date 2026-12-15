@@ -42,6 +42,12 @@ try:
     if _lp: out.insert(0,'PAYOUT RECORD NOT SINGLE/CURRENT (docs/PAYOUT-RECONCILE.md "One record"): fix before any money write:'); out[1:1]=['  - '+x for x in _lp]
 except Exception: pass
 try:
+    # Main Dec 14 6:05pm (Tiffany 5:44pm: "a page that hasn't been indexed? That should be an alarm somewhere.")
+    _rn=_sp.run(['python3','scripts/checks/never_indexed_check.py'],capture_output=True,text=True,timeout=60)
+    _ln=[x.strip() for x in _rn.stdout.splitlines() if x.startswith('NEVER SENT TO GOOGLE')]
+    if _ln: out.insert(0,'CODE PAGES NEVER SENT TO GOOGLE (indexing sitting clears; scripts/checks/never_indexed_check.py):'); out[1:1]=['  - '+x for x in _ln]
+except Exception: pass
+try:
     # Dec 14 (Tiffany Dec 13: Social + Albums blank, "I keep finding things in HQ completely empty"): no silent tab.
     _rt=_sp.run(['python3','scripts/checks/hq_tab_nonempty.py'],capture_output=True,text=True,timeout=30)
     _lt=[x.strip() for x in _rt.stdout.splitlines() if x.strip().startswith('FAIL ')]
