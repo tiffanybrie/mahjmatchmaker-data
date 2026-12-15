@@ -109,3 +109,9 @@ Canvas: https://claude.ai/artifact/7Mw7er5wu6nSKCA1T8JZXB ("making my graphic de
     - Keep a soft shadow on the white phones so their edges still read on white.
     Rejected: C2's small circle ("pathetic"; if a circle is ever used, blow it up past the frame as a curved image edge), 8.4's circle showing its sides, and 8.5b with colour rising too high behind the phone.
 81. (2:48-2:53am) Site tweaks: the hero circles go (all-white hero, no circle or panel); nav bigger (15-16px) and spread across the header; the Find Your Mat-ch navy was too dark, the brighter navy from her approved screenshot is #1d4584 (Find / Mat-ch text and button); no oat, tan, beige or brown anywhere, grounds stay a shade off white (#faf9f7).
+
+## Viewing experience asks (Tiffany, Dec 15 2026 1:24pm, follow-on to the Dec 11 night)
+82. MATCH ALBUMS PAGE: default view = ONE continuous rainbow row of every album (never pre-split into colour sections, which loses the rainbow order). Colour becomes a FILTER (just the reds, just the pinks), not the layout.
+83. MAT GALLERY: must offer "all mats from one brand" as one list with NO repeats (today it always groups by colour, so a pink+blue+green mat repeats). Filters narrow down: brand, colour, or brand + colour. The big picture (all together) must always be available.
+84. ALBUM PAGES, especially mobile: too much text, too long a scroll; not the flip-through "Pinterest" feel her Facebook albums had. She liked the desktop gallery view + shopping panel from Dec 11 (point 24). Wants cards shown sequentially so people can step back and see the whole album.
+85. COMMENTARY ("Tiffany's take"): she no longer writes it; cards without it leave a gap because every card has the same slot. Open to removing it for uniformity (links + info only) but sad to lose the colour-theory teaching; maybe move that into blog articles. Asked for Main's recommendation.
