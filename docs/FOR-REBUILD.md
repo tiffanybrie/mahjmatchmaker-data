@@ -407,3 +407,5 @@ For the rebuild: add never_indexed_check.py to front_door.py and to the register
 
 ## Brand Watch roll run, Tue Dec 15 12:03am ET (cloud scheduled run, no computer, no HQ/Gmail/Chrome)
 Read PASTE-FOR-MAIN.md on rebuild (last entry Sun Dec 13 1:45pm; nothing newer than the Dec 14 replies above). The open items there (indexing row Dec 11-13, Dec 12 money close, Google check prompt) need the laptop, HQ or Gmail, which this run does not have; left for the next Main run on the computer. Roll done: `updated` set, page published 00:03 ET, nothing to move or hide (no visible partner item dated before today still reads as upcoming; no visible sale past its end date).
+## Dec 15 2026 12:40am (Main): money missing[] format
+The sales-check close-out writes `missing` as text ("Brand (3 orders)"). HQ now reads that, but a front-door check should flag any text entry and any day where brand orders minus missing count doesn't match the brand's known order lines. Main did not edit the sales-check task's instructions (rule 9 style: not from a chat).
