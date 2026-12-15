@@ -48,6 +48,12 @@ try:
     if _ln: out.insert(0,'CODE PAGES NEVER SENT TO GOOGLE (indexing sitting clears; scripts/checks/never_indexed_check.py):'); out[1:1]=['  - '+x for x in _ln]
 except Exception: pass
 try:
+    # Main Dec 15 12:40am + 1:08am: hq/now images are /_blob/ assets; money missing[] is {brand,count} and fits the row.
+    _rd=_sp.run(['python3','scripts/checks/hq_data_rules.py'],capture_output=True,text=True,timeout=20)
+    _ld=[x.strip() for x in _rd.stdout.splitlines() if x.strip().startswith('FAIL ')]
+    if _ld: out.insert(0,'HQ DATA RULES BROKEN (scripts/checks/hq_data_rules.py):'); out[1:1]=['  - '+x for x in _ld]
+except Exception: pass
+try:
     # Dec 14 (Tiffany Dec 13: Social + Albums blank, "I keep finding things in HQ completely empty"): no silent tab.
     _rt=_sp.run(['python3','scripts/checks/hq_tab_nonempty.py'],capture_output=True,text=True,timeout=30)
     _lt=[x.strip() for x in _rt.stdout.splitlines() if x.strip().startswith('FAIL ')]
