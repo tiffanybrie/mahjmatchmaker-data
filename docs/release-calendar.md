@@ -1,10 +1,10 @@
 # Mahj Matchmaker release calendar
 
-Updated 2026-12-14T18:40 from brand sites, the Sunday release schedule, brand Instagram feeds (Planoly) and Gmail. Source of truth: `config/release-calendar.json`; regenerate with `python3 scripts/release_calendar/build_md.py`.
+Updated 2026-12-15T13:55 from brand sites, the Sunday release schedule, brand Instagram feeds (Planoly) and Gmail. Source of truth: `config/release-calendar.json`; regenerate with `python3 scripts/release_calendar/build_md.py`.
 
 **Rule (Tiffany, Oct 21):** save restock content for the buying window. Don't spend a set's content before you can buy it; post 1-2 weeks before a dated restock so people pick their mat and have the code ready when it drops.
 
-## Next 8 weeks (Dec 14 - Feb 08)
+## Next 8 weeks (Dec 15 - Feb 09)
 
 | Post window | Brand | Product | Drop date / window | Album | Affiliate | What to post |
 |---|---|---|---|---|---|---|
@@ -141,6 +141,7 @@ Updated 2026-12-14T18:40 from brand sites, the Sunday release schedule, brand In
 | Miss Mahjong | Hope Chest mat ($80) | launch | 2026-12-03 | no | yes | Hold; story on arrival. | [missmahjong.com scan Nov 23](https://missmahjong.com) |
 | Miss Mahjong | Winter Berry mat (Hallmark x Miss Mahjong) | mat | 2026-12-03 | no | yes | record only | [store](https://missmahjong.com/products/winter-berry-mahjong-playing-mat) |
 | Miss Mahjong | Mini Miss Classic (ETA Nov 4) + Mini Miss Out of Office (ETA Nov 28) travel bundles | restock | Miss Classic travel Nov 3 10am CT (IG) / Mini Miss OOO Nov 28 | no | yes | Skip (travel tiles). Travel-tiles blog only. | [Product pages arrivalDate (Mini Miss Classic moved 2026-10-2](https://missmahjong.com/products/mini-miss-classic-travel-mahjong-bundle) |
+| Miss Mahjong | Mini Miss Out Of Office travel bundle | restock | Wed 12/16 10am CT | no | yes | Day of. | [IG Dec 15](https://www.instagram.com/p/Dg-XndUGz9I/) |
 | My Fair Mahjong | Poppy Red Racks (new), shown with their holiday mats | launch | 2026-10-28 | no | yes | Racks: log only; rack-pairing option for red holiday mats. | [Instagram @myfairmahjong](https://www.instagram.com/reel/DfDRlHph5cK/) |
 | My Fair Mahjong | Confetti Racks (purple, pink, blue, green) short preorder | racks | 2026-11-06 | no | yes | Racks: record only. | [IG @myfairmahjong](https://www.instagram.com/p/DfaD7aThh-_/) |
 | My Fair Mahjong | Crystal Confetti tiles, Calm Blue | restock | 2026-11-10 | no | yes |  | [link](https://myfairmahjong.com/products/confetti-calm-blue) |
@@ -216,6 +217,7 @@ Updated 2026-12-14T18:40 from brand sites, the Sunday release schedule, brand In
 | Virora Mahjong | Pomélia tiles (Coming Soon) | launch | no date (IG Dec 1 + Dec 7 reels) | no | yes | Hold until a date is announced. | [virora IG Dec 1/7 + site scan Dec 7](https://www.viroramahjong.com/) |
 | Virora Mahjong | Aperisse, Nacrine, Citrelia mats (Coming Soon) | launch | no date (listed Dec 10) | no | yes | Hold until dated. | [store scan Dec 14](https://www.viroramahjong.com) |
 | Virora Mahjong | Acrylic racks & pushers (first drop) | launch | Wed Dec 9, 5pm PST | no | yes | Catalog only. | [IG Dec 9](https://www.viroramahjong.com) |
+| Virora Mahjong | Aperisse, Nacrine, Citrelia mats | launch | Wed 12/16 5pm PT | no | yes | Day of. | [IG Dec 15](https://www.instagram.com/reel/Dg-hCnjCYNQ/) |
 | Wren Mats | Christmas Village holiday mat (first batch in stock) | restock | LIVE Sun Nov 8 | no | yes | Partner holiday mat, already in FYM: reshare their reel + code MAHJMATCH sticker; HQ needs/launch-wren-christmas-village-nov08. | [Wren IG reel Nov 8 3:31pm ET + store JSON (both sizes availa](https://www.instagram.com/reel/Dffng5YoZQi/) |
 
 ## Content timing rules

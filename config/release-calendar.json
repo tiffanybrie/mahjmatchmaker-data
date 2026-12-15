@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T18:40",
+ "updated": "2026-12-15T13:55",
  "updatedBy": "Weekly release calendar refresh Mon 12/14",
  "rules": {
   "timing": {
@@ -2869,6 +2869,34 @@
    "affiliate": true,
    "priority": 3,
    "contentTiming": "Hold until dated."
+  },
+  {
+   "id": "missmahjong-mini-ooo-restock-dec16",
+   "brand": "Miss Mahjong",
+   "product": "Mini Miss Out Of Office travel bundle",
+   "type": "restock",
+   "window": "Wed 12/16 10am CT",
+   "status": "announced",
+   "source": "IG Dec 15",
+   "sourceUrl": "https://www.instagram.com/p/Dg-XndUGz9I/",
+   "album": false,
+   "affiliate": true,
+   "priority": 2,
+   "contentTiming": "Day of."
+  },
+  {
+   "id": "virora-mats-aperisse-nacrine-citrelia-dec16",
+   "brand": "Virora Mahjong",
+   "product": "Aperisse, Nacrine, Citrelia mats",
+   "type": "launch",
+   "window": "Wed 12/16 5pm PT",
+   "status": "announced",
+   "source": "IG Dec 15",
+   "sourceUrl": "https://www.instagram.com/reel/Dg-hCnjCYNQ/",
+   "album": false,
+   "affiliate": true,
+   "priority": 3,
+   "contentTiming": "Day of."
   }
  ],
  "sources": {
