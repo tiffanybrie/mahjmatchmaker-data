@@ -119,5 +119,12 @@ if '--no-render' not in a:
 if '--closeout' in a:
     if d.get('partial'): fails.append('day still marked partial')
     if d.get('missing'): fails.append('orders with no amount: ' + ', '.join(f"{m.get('brand')} x{m.get('count')}" for m in d['missing']))
+# Brief 2026-12-15 item 6: every money check also shows the approval sweep (new partners approved but not onboarded). Shown, not counted:
+# the money verdict stays about money.
+try:
+    import subprocess as _sp2
+    _ap = _sp2.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'approval_sweep.py')], capture_output=True, text=True, timeout=20).stdout.strip()
+    if _ap: print(_ap)
+except Exception as _e: print('APPROVAL SWEEP DID NOT RUN: ' + str(_e)[:100])
 print('MONEY CHECK GATE ' + d.get('date', '?') + ': ' + ('PASS' if not fails else 'FAIL\n  ' + '\n  '.join(fails)))
 sys.exit(1 if fails else 0)

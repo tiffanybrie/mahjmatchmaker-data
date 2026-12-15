@@ -4,6 +4,9 @@
       broken image on HQ (Tiffany Dec 15: "How it looks on Facebook" was broken).
   D2  money/<date>: every missing[] entry is {brand, count} (never text like "Brand (3 orders)").
   D3  money/<date>: a missing[] brand has a brands row, and its missing count is not more than that row's orders.
+  D4  hq/social: every item dated in the last 7 days that is not posted carries preflight: "assets/social/<folder>", and
+      `social_preflight.py --verify <folder>` says PASS (brief 2026-12-15: the Coquette reel reached HQ with an old cover,
+      old cards, a retired mat and a facts-only caption). HQ Social writers: no preflight PASS, no item.
 Usage: hq_data_rules.py --hq HQ_LIST --money MONEY_LIST   (db_list as_file outputs of collections hq and money)
        hq_data_rules.py            (no data: report the last status file; FAIL when it is missing or > 36h old)
 Writes docs/status/hq-data-rules.json. Exit 1 on FAIL."""
@@ -31,6 +34,18 @@ if '--hq' in a and '--money' in a:
                 u = str(im.get('url') if isinstance(im, dict) else im); n += 1
                 if not u.startswith('/_blob/'): F.append(f"D1 hq/now {k} item {c.get('id') or c.get('nid')}: image url {u[:90]} is not an uploaded HQ asset (/_blob/...): upload_asset to HQ first")
     OK.append(f'D1 {n} hq/now image(s) checked')
+    import subprocess as _sp, re as _re
+    soc = (H.get('social') or {}).get('items') or []; n4 = 0
+    for it in soc:
+        if not isinstance(it, dict): continue
+        try: d0 = dt.date.fromisoformat(str(it.get('date'))[:10])
+        except Exception: continue
+        if (now.date() - d0).days > 7 or _re.search(r'posted|done|archiv', str(it.get('stage') or ''), _re.I): continue
+        n4 += 1; fo = it.get('preflight')
+        if not fo: F.append(f"D4 hq/social item {(it.get('name') or '')[:60]!r}: no preflight folder; run scripts/checks/social_preflight.py assets/social/<folder> and set preflight on the item only after PASS"); continue
+        r = _sp.run(['python3', os.path.join(ROOT, 'scripts/checks/social_preflight.py'), '--verify', os.path.join(ROOT, fo)], capture_output=True, text=True)
+        if r.returncode: F.append(f"D4 hq/social item {(it.get('name') or '')[:60]!r}: {fo} has no current preflight PASS ({r.stdout.strip()[:120]})")
+    OK.append(f'D4 {n4} open hq/social item(s) checked for a preflight PASS')
     days = sorted(M)[-14:]
     for day in days:
         d = M[day]; rows = {(b.get('brand') or '').lower(): b for b in d.get('brands') or []}

@@ -22,7 +22,7 @@ for f in bad[:20]: F.append(f'Q1 retired-pattern file outside assets/_retired: {
 if len(bad) > 20: F.append(f'Q1 ... and {len(bad) - 20} more')
 OK.append(f'Q1 {sum(1 for f in files if f.startswith("assets/covers") or f.startswith("assets/social"))} cover/social files checked')
 hist = [l.strip() for l in open(os.path.join(ROOT, 'config/retired-asset-history.txt')) if l.strip() and not l.startswith('#')]
-ALLOW = ['scripts/covers/uniform_covers.py', 'scripts/checks/retired_asset_check.py', 'scripts/registers/build_current_assets.py', 'config/retired-asset-history.txt',
+ALLOW = ['scripts/covers/uniform_covers.py', 'scripts/checks/social_preflight.py', 'scripts/checks/retired_asset_check.py', 'scripts/registers/build_current_assets.py', 'config/retired-asset-history.txt',
          'registers/current-assets.json']   # its work lines name where the old source photos are
 RECORDS = ('config/album-records/', 'scripts/albumcard/rescued-from-scratchpad-nov19/')   # decision records of past reviews: they point at what she saw, wherever it now lives
 REF = re.compile(r'assets/_retired/|assets/covers/albums/(?:\d\d-[a-z0-9-]+\.jpg|w800/|v2/|options/|reel-tall/_retired)')

@@ -1,8 +1,11 @@
 {
- "at": "2026-12-15T14:25:33Z",
- "fails": [],
+ "at": "2026-12-15T19:07:12Z",
+ "fails": [
+  "D4 hq/social item 'Coquette restock reel + cover + middle card (restock is Wed ': no preflight folder; run scripts/checks/social_preflight.py assets/social/<folder> and set preflight on the item only after PASS"
+ ],
  "ok": [
-  "D1 2 hq/now image(s) checked",
-  "D2/D3 money days checked: 2026-12-01 to 2026-12-14"
+  "D1 0 hq/now image(s) checked",
+  "D4 1 open hq/social item(s) checked for a preflight PASS",
+  "D2/D3 money days checked: 2026-12-02 to 2026-12-15"
  ]
 }

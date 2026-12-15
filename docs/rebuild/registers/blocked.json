@@ -7,5 +7,14 @@
   "who_can": "Tiffany",
   "owner_type": "tiffany",
   "shown": true
+ },
+ {
+  "id": "b-new-partner-bloomjong",
+  "what": "NEW PARTNER: start onboarding. Bloomjong approved us 2026-12-14T17:10:01Z (still \"(pending)\" in affiliate-accounts.goaffpro); found by scripts/checks/approval_sweep.py",
+  "since": "2026-12-14T17:10:01Z",
+  "unblock": "Main runs the new-partner onboarding (register row, code page, hub, logos, FYM) and moves the brand out of pending",
+  "who_can": "Main",
+  "owner_type": "main",
+  "shown": false
  }
 ]

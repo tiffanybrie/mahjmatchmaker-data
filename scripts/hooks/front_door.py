@@ -63,6 +63,12 @@ try:
     if _la: out.insert(0,'OLD ASSETS CAN SURFACE (retired_asset_check / current-assets register / album card styles):'); out[1:1]=['  - '+x for x in _la]
 except Exception as _e: out.insert(0,'OLD ASSETS CHECK DID NOT RUN: '+str(_e)[:120])
 try:
+    # Brief 2026-12-15 item 6 (Bloomjong's approval sat unread 25h): any approval for a brand not in the partner register, or a search older than 26h.
+    _ra=_sp.run(['python3','scripts/checks/approval_sweep.py'],capture_output=True,text=True,timeout=20)
+    _lr=[x.strip() for x in _ra.stdout.splitlines() if x.strip().startswith('FAIL ')]
+    if _lr: out.insert(0,'NEW PARTNER APPROVALS NOT ONBOARDED (scripts/checks/approval_sweep.py; Gmail search + file in docs/money/approval-emails/):'); out[1:1]=['  - '+x for x in _lr]
+except Exception as _e: out.insert(0,'APPROVAL SWEEP DID NOT RUN: '+str(_e)[:120])
+try:
     # Main Dec 15 12:40am + 1:08am: hq/now images are /_blob/ assets; money missing[] is {brand,count} and fits the row.
     _rd=_sp.run(['python3','scripts/checks/hq_data_rules.py'],capture_output=True,text=True,timeout=20)
     _ld=[x.strip() for x in _rd.stdout.splitlines() if x.strip().startswith('FAIL ')]
