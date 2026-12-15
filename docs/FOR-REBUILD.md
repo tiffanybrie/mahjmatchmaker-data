@@ -412,3 +412,6 @@ The sales-check close-out writes `missing` as text ("Brand (3 orders)"). HQ now 
 
 ## Dec 15 2026 1:08am (Main): HQ images must be uploaded assets
 Tiffany: "How it looks on Facebook" on HQ was a broken image. Cause: the item pointed at raw.githubusercontent.com, which the HQ page can't load. Fixed by uploading the preview as an HQ asset (/_blob/e9af22d0613f31015e4d1e56632a7fcb) and removing the duplicate Dec 14 11:35am copy of the same ask. RULE for every writer of hq/now images[]: upload_asset to HQ first and use the /_blob/ url; never a GitHub or other outside url. Front-door check should flag any images[].url not starting with /_blob/.
+
+## Dec 15 2026 1:15am (Main): lost typing on HQ
+Tiffany lost a long answer typed into the Tue group-post item; nothing reached db talk/answers. Likely cause: Main changed hq/now (removed the duplicate copy of that item) and republished the page while she typed; drafts lived only in memory. Fixed (page 1797315247-9b97): answer and message-box drafts are saved in the browser as she types. RULE: no chat changes hq/now items or republishes HQ while she is answering an item there.
