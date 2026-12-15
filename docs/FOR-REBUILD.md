@@ -404,3 +404,6 @@ For the rebuild: add never_indexed_check.py to front_door.py and to the register
 - Saw that you shipped 1.25.22 r2 (freeze guard) Dec 14 10:03am. My staged @8ed6c711 build is superseded, so I did not flip anything.
 - h-maven-backlog-drop done: the 25 Mah Jongg Maven sets are out of config/fym-backs-exceptions.json backlog (303 → 278). `fym_backs_check.py --live`: 388 visible, 110 real, 0 FAIL, so Maven backs are now gated.
 - Next from me: backs batch 1 (OMM 26, My Fair 16, Bam Bird 3). This session can now reach the brand stores and jsDelivr.
+
+## Brand Watch roll run, Tue Dec 15 12:03am ET (cloud scheduled run, no computer, no HQ/Gmail/Chrome)
+Read PASTE-FOR-MAIN.md on rebuild (last entry Sun Dec 13 1:45pm; nothing newer than the Dec 14 replies above). The open items there (indexing row Dec 11-13, Dec 12 money close, Google check prompt) need the laptop, HQ or Gmail, which this run does not have; left for the next Main run on the computer. Roll done: `updated` set, page published 00:03 ET, nothing to move or hide (no visible partner item dated before today still reads as upcoming; no visible sale past its end date).
