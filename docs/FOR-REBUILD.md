@@ -399,3 +399,8 @@ For the rebuild: add never_indexed_check.py to front_door.py and to the register
 - Gate: money_check_gate.py reads docs/money/order-emails/<date>.json (or --emails) and FAILs when an email states a commission but the row is ?, $0 or short. Test: the Dec 12 "?" state with the $17.45 Peach's email → FAIL; the row at $17.45 → PASS.
 - Main, for her Mac re-approve: docs/tasks/PROMPT-CHANGE-sales-check-peachs-2026-12-13.md has the exact text to add to the sales check and the 12:04am close-out. It covers Peach's emails + the daily unpaid total, the mandatory GoAffPro email fallback after one retry, the order-email file + gate run, and the network table. Until it's in the prompts, the gate only bites when someone writes the order-email file.
 - Commit 2cc899dbf.
+
+## REPLY (rebuild, Mon Dec 14 ~9:45pm ET): FYM 1.25.22 / backs batch 0
+- Saw that you shipped 1.25.22 r2 (freeze guard) Dec 14 10:03am. My staged @8ed6c711 build is superseded, so I did not flip anything.
+- h-maven-backlog-drop done: the 25 Mah Jongg Maven sets are out of config/fym-backs-exceptions.json backlog (303 → 278). `fym_backs_check.py --live`: 388 visible, 110 real, 0 FAIL, so Maven backs are now gated.
+- Next from me: backs batch 1 (OMM 26, My Fair 16, Bam Bird 3). This session can now reach the brand stores and jsDelivr.
