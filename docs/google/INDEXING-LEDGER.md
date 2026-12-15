@@ -62,3 +62,4 @@ Not yet compiled: Nov 24 to Dec 2. Dec 3 lines marked UNCONFIRMED were logged as
 | 2026-12-14 15:53 | /mahjong-tile-matches | indexing task | OK | edited hub (Goat card added first + Purple grid), Goat card live on page (curl); last crawl before: Dec 6 8:59am. Times of the 4 lines above corrected to the system clock (first draft lines ran 1-3 min ahead). |
 | 2026-12-14 15:58 | /oh-my-mahjong-discount-code | indexing task | READ ONLY | no request; last crawl STILL Dec 7 4:52pm (7 days unread; before the Dec 7 5:10pm save); indexed |
 | 2026-12-15 01:07 | /oh-my-mahjong-discount-code | indexing task | OK | Dec 14 real edit (Goat added, 7 date places Dec 14, curl-checked 7 hits); last crawl before: Dec 15 12:15:14am (already after the save). Slots check 4 of 11 before click. |
+| 2026-12-15 01:09 | /averill-mahjong-discount-code | indexing task | OK | first request ever (live, verified December 10, 2026, 9 date hits by curl); last crawl before: Nov 23 2:40pm |
