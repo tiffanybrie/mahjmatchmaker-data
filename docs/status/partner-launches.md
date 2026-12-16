@@ -1,17 +1,54 @@
-# Partner launches & restocks (2026-12-16 18:24 UTC)
+# Partner launches & restocks (2026-12-16 23:24 UTC)
 
-## Since last run: 8 to act on
-- **RESTOCK** Oh My Mahjong · LSF Coquette Mahjong Tiles (tiles) · Default Title · https://www.ohmymahjong.com/products/loveshackfancy-coquette-mahjong-tiles
-- **RESTOCK** Oh My Mahjong · LSF Fleur Mahjong Mat (mat) · Default Title · https://www.ohmymahjong.com/products/loveshackfancy-fleur-mahjong-mat
-- **RESTOCK** Bam Bird Boutique · Vegan Leather Mahjong Mat (with plastic storage tube) (mat) · Gold / Without Embroidery, Gold / 3 line 3 letter monogram · https://www.bambirdboutique.com/products/origami-leather-mat
-- **NEW** Britt Mills · Sienna Monogrammed Mahjong Tile Pouch (tiles) · https://brittmillsdesign.com/products/sienna-monogrammed-mahjong-tile-pouch
-- **NEW** Britt Mills · Sienna Square Tablecloth (mat) · https://brittmillsdesign.com/products/sienna-square-tablecloth
-- **RESTOCK** Miss Mahjong · Miss Darling: Mahjong Tile Set - Tortoise (tiles) · Default Title · https://missmahjong.com/products/miss-darling-mahjong-tile-set-tortoise
-- **RESTOCK** Miss Mahjong · Mini Miss Out Of Office: Travel Mahjong Bundle (travel tiles) · Default Title · https://missmahjong.com/products/mini-miss-out-of-office-travel-mahjong-bundle
-- **RESTOCK** Mahj Pit · The Quigley Mat (mat) · Default Title · https://mahjpit.co/products/the-quigley-mat
+## Since last run: 23 to act on
+- **NEW** Sweet Jojo Mahjong · Nature Toile Collection Mahjong Mat for Table - Shipped Rolled (mat) · https://sweetjojomahjong.com/products/mahjmat-naturetoile-tp-gr-mahjong-mat-for-table
+- **NEW** Sweet Jojo Mahjong · Art Deco Leaf Collection Mahjong Mat for Table - Shipped Rolled (mat) · https://sweetjojomahjong.com/products/mahjmat-graphicleaf-mahjong-mat-for-table
+- **RESTOCK** Oh My Mahjong · Capri Mat in Tube (mat) · Default Title · https://www.ohmymahjong.com/products/anthro-capri-mat-w-tube
+- **NEW** Britt Mills · Sienna Desk Mat (mat) · https://brittmillsdesign.com/products/sienna-desk-mat
+- **NEW** Mahj Mood · IMPERFECT Clear Acrylic Racks (Set of 4) NO PUSHERS INCLUDED (rack) · https://mahjmood.com/products/imperfect-clear-acrylic-racks-set-of-4-no-pushers-included
+- **NEW** Let's Be Besties · My Valentine Lillian Claire Designs Artist Mahjong Mat (mat) · https://letsbebesties.com/products/my-valentine-lillian-claire-designs-artist-mahjong-mat
+- **NEW** Splash of Color · Modern Nordic Scandinavian Engraved American Mahjongr Tiles  4 Layer (tiles) · https://splashofcolorco.com/products/modern-nordic-scandinavian-engraved-american-mahjong-tiles-4-layer
+- **NEW** Splash of Color · Mahj’s Greatest Hits Round Mahjong Mat (mat) · https://splashofcolorco.com/products/mahj-s-greatest-hits-round-mahjong-mat
+- **NEW** The Mahjong House · Coral Daisy Chain Double-Sided Mahjong Mat (mat) · https://themahjonghouse.com/products/coral-daisy-chain-double-sided-mahjong-mat
+- **NEW** The Mahjong House · Dusty Blue Daisy Chain Double-Sided Mahjong Mat (mat) · https://themahjonghouse.com/products/dusty-blue-daisy-chain-double-sided-mahjong-mat
+- **NEW** The Mahjong House · Jade Daisy Chain Double-Sided Mahjong Mat (mat) · https://themahjonghouse.com/products/jade-daisy-chain-double-sided-mahjong-mat
+- **NEW** The Mahjong House · Coral Flowers Double-Sided Mahjong Mat (mat) · https://themahjonghouse.com/products/coral-flowers-double-sided-mahjong-mat
+- **NEW** The Mahjong House · Dusty Blue Flowers Double-Sided Mahjong Mat (mat) · https://themahjonghouse.com/products/dusty-blue-flowers-double-sided-mahjong-mat
+- **NEW** The Mahjong House · Red Flowers Double-Sided Mahjong Mat (mat) · https://themahjonghouse.com/products/red-flowers-double-sided-mahjong-mat
+- **NEW** The Mahjong House · Jade Flowers Double-Sided Mahjong Mat (mat) · https://themahjonghouse.com/products/jade-flowers-double-sided-mahjong-mat
+- **NEW** The Mahjong House · Coral Classic Tiles (tiles) · https://themahjonghouse.com/products/coral-classic-tiles
+- **NEW** The Mahjong House · Dusty Blue Classic Tiles (tiles) · https://themahjonghouse.com/products/dusty-blue-classic-tiles
+- **NEW** The Mahjong House · Red Classic Tiles (tiles) · https://themahjonghouse.com/products/red-classic-tiles
+- **NEW** The Mahjong House · Jade Classic Tiles (tiles) · https://themahjonghouse.com/products/jade-classic-tiles
+- **NEW** The Mahjong House · Jewel Block Print & Patterned Peonies Double Sided Mahjong Mat (mat) · https://themahjonghouse.com/products/jewel-block-print-patterned-peonies-double-sided-mahjong-mat
+- **NEW** The Mahjong House · Block Print Peonies & Bamboo Plaid Double Sided Mahjong Mat (mat) · https://themahjonghouse.com/products/block-print-peonies-bamboo-plaid-double-sided-mahjong-mat
+- **NEW** The Mahjong House · Bright Plaid & Patterned Peonies Double Sided Mahjong Mat (mat) · https://themahjonghouse.com/products/bright-plaid-patterned-peonies-double-sided-mahjong-mat
+- **NEW** The Mahjong House · Block Print Peonies & Bamboo Plaid Double Sided Travel Mahjong Mat (travel mat) · https://themahjonghouse.com/products/block-print-peonies-bamboo-plaid-double-sided-travel-mahjong-mat
 
 ## Created/published in the last 7 days (tiles, mats, racks)
+- 2026-12-16 · Sweet Jojo Mahjong · Nature Toile Collection Mahjong Mat for Table - Shipped Rolled (mat) · available · https://sweetjojomahjong.com/products/mahjmat-naturetoile-tp-gr-mahjong-mat-for-table
+- 2026-12-16 · Sweet Jojo Mahjong · Art Deco Leaf Collection Mahjong Mat for Table - Shipped Rolled (mat) · available · https://sweetjojomahjong.com/products/mahjmat-graphicleaf-mahjong-mat-for-table
+- 2026-12-16 · Britt Mills · Sienna Desk Mat (mat) · available · https://brittmillsdesign.com/products/sienna-desk-mat
 - 2026-12-16 · Britt Mills · Sienna Monogrammed Mahjong Tile Pouch (tiles) · available · https://brittmillsdesign.com/products/sienna-monogrammed-mahjong-tile-pouch
+- 2026-12-16 · Mahj Mood · IMPERFECT Clear Acrylic Racks (Set of 4) NO PUSHERS INCLUDED (rack) · available · https://mahjmood.com/products/imperfect-clear-acrylic-racks-set-of-4-no-pushers-included
+- 2026-12-16 · Let's Be Besties · My Valentine Lillian Claire Designs Artist Mahjong Mat (mat) · available · https://letsbebesties.com/products/my-valentine-lillian-claire-designs-artist-mahjong-mat
+- 2026-12-16 · Splash of Color · Modern Nordic Scandinavian Engraved American Mahjongr Tiles  4 Layer (tiles) · available · https://splashofcolorco.com/products/modern-nordic-scandinavian-engraved-american-mahjong-tiles-4-layer
+- 2026-12-16 · Splash of Color · Mahj’s Greatest Hits Round Mahjong Mat (mat) · available · https://splashofcolorco.com/products/mahj-s-greatest-hits-round-mahjong-mat
+- 2026-12-16 · The Mahjong House · Coral Daisy Chain Double-Sided Mahjong Mat (mat) · available · https://themahjonghouse.com/products/coral-daisy-chain-double-sided-mahjong-mat
+- 2026-12-16 · The Mahjong House · Dusty Blue Daisy Chain Double-Sided Mahjong Mat (mat) · available · https://themahjonghouse.com/products/dusty-blue-daisy-chain-double-sided-mahjong-mat
+- 2026-12-16 · The Mahjong House · Jade Daisy Chain Double-Sided Mahjong Mat (mat) · available · https://themahjonghouse.com/products/jade-daisy-chain-double-sided-mahjong-mat
+- 2026-12-16 · The Mahjong House · Coral Flowers Double-Sided Mahjong Mat (mat) · available · https://themahjonghouse.com/products/coral-flowers-double-sided-mahjong-mat
+- 2026-12-16 · The Mahjong House · Dusty Blue Flowers Double-Sided Mahjong Mat (mat) · available · https://themahjonghouse.com/products/dusty-blue-flowers-double-sided-mahjong-mat
+- 2026-12-16 · The Mahjong House · Red Flowers Double-Sided Mahjong Mat (mat) · available · https://themahjonghouse.com/products/red-flowers-double-sided-mahjong-mat
+- 2026-12-16 · The Mahjong House · Jade Flowers Double-Sided Mahjong Mat (mat) · available · https://themahjonghouse.com/products/jade-flowers-double-sided-mahjong-mat
+- 2026-12-16 · The Mahjong House · Coral Classic Tiles (tiles) · NOT available · https://themahjonghouse.com/products/coral-classic-tiles
+- 2026-12-16 · The Mahjong House · Dusty Blue Classic Tiles (tiles) · NOT available · https://themahjonghouse.com/products/dusty-blue-classic-tiles
+- 2026-12-16 · The Mahjong House · Red Classic Tiles (tiles) · NOT available · https://themahjonghouse.com/products/red-classic-tiles
+- 2026-12-16 · The Mahjong House · Jade Classic Tiles (tiles) · NOT available · https://themahjonghouse.com/products/jade-classic-tiles
+- 2026-12-16 · The Mahjong House · Jewel Block Print & Patterned Peonies Double Sided Mahjong Mat (mat) · available · https://themahjonghouse.com/products/jewel-block-print-patterned-peonies-double-sided-mahjong-mat
+- 2026-12-16 · The Mahjong House · Block Print Peonies & Bamboo Plaid Double Sided Mahjong Mat (mat) · available · https://themahjonghouse.com/products/block-print-peonies-bamboo-plaid-double-sided-mahjong-mat
+- 2026-12-16 · The Mahjong House · Bright Plaid & Patterned Peonies Double Sided Mahjong Mat (mat) · available · https://themahjonghouse.com/products/bright-plaid-patterned-peonies-double-sided-mahjong-mat
+- 2026-12-16 · The Mahjong House · Block Print Peonies & Bamboo Plaid Double Sided Travel Mahjong Mat (travel mat) · available · https://themahjonghouse.com/products/block-print-peonies-bamboo-plaid-double-sided-travel-mahjong-mat
 - 2026-12-15 · Miss Mahjong · Miss Darling: Mahjong Tile Set - Tortoise (tiles) · available · PREORDER/COMING SOON · https://missmahjong.com/products/miss-darling-mahjong-tile-set-tortoise
 - 2026-12-15 · Virora Mahjong · Pearl White Magnetic Acrylic Rack & Pusher Set (rack) · NOT available · PREORDER/COMING SOON · https://www.viroramahjong.com/products/pearl-white-magnetic-acrylic-pusher
 - 2026-12-15 · Let's Be Besties · Crimson Crane with Instructions Mahjong Mat (mat) · available · https://letsbebesties.com/products/crimson-crane-with-instructions-mahjong-mat
@@ -463,28 +500,20 @@
 - 2026-12-10 · Mahjong by SI · Mahjong by SI™ Wasatch in Watercolor (mat) · available · https://www.mahjongbysi.com/products/wasatch-in-watercolor-mahjong-mat
 - 2026-12-10 · Mahjong by SI · Mahjong by SI™ High Desert Huddle (mat) · available · https://www.mahjongbysi.com/products/high-desert-huddle-mahjong-mat
 - 2026-12-10 · Rebecca Illustrated · APRÉS-MAHJONG MAT (mat) · available · https://rebeccaillustrated.com/products/apres-mahjong-mat
-- 2026-12-09 · Bespoke Mahjong · IN STOCK - MIDNIGHT GARDEN (tiles) · available · https://www.bespokemahjong.com/products/coming-soon-midnight-garden
-- 2026-12-09 · Bespoke Mahjong · IN STOCK - PREPPY PINK GARDEN (tiles) · available · https://www.bespokemahjong.com/products/coming-soon-preppy-pink-garden-table
 - 2026-12-09 · Let's Be Besties · Folk & Flora Mahjong Mat (mat) · available · https://letsbebesties.com/products/folk-flora-mahjong-mat
 - 2026-12-09 · Splash of Color · Pearlescent Heart American Engraved Mahjong Tiles Mahjong (tiles) · available · https://splashofcolorco.com/products/pearlescent-heart-american-engraved-mahjong-tiles-mahjong
 - 2026-12-09 · Splash of Color · The Galentine Valentine Mahjong Mat Sleek Surface (mat) · available · https://splashofcolorco.com/products/the-galentine-valentine-mahjong-mat-sleek-surface
-- 2026-12-09 · Splash of Color · Art Deco Demask William Morris Inspired Extended Mahjong Rack Set of 4  Scalloped Magnetic Tile Pusher (rack) · available · https://splashofcolorco.com/products/art-deco-demask-william-morris-inspired-extended-mahjong-rack-set-of-4-scalloped-magnetic-tile-pusher
-- 2026-12-09 · Splash of Color · William Morris Inspired Demask Art Deco Earthy Botanical American Engraved Mahjong Tiles (tiles) · available · https://splashofcolorco.com/products/william-morris-inspired-demask-art-deco-earthy-botanical-american-engraved-mahjong-tiles
-- 2026-12-09 · Splash of Color · The Jasmine Hawthorn William Morris Inspired Heritage Mahjong Mat Sleek Surface (mat) · available · https://splashofcolorco.com/products/the-jasmine-hawthorn-william-morris-inspired-heritage-mahjong-mat-sleek-surface
-- 2026-12-09 · Splash of Color · The Hawthorn Jasmine William Morris Inspired Heritage Collection Round Mahjong Mat ( (mat) · available · https://splashofcolorco.com/products/the-hawthorn-jasmine-william-morris-inspired-heritage-collection-round-mahjong-mat
-- 2026-12-09 · Splash of Color · The Hawthorn Jasmine William Morris Inspired Heritage Collection Earthy Botanical Engraved American Mahjong Tiles (tiles) · available · https://splashofcolorco.com/products/the-hawthorn-jasmine-william-morris-inspired-heritage-collection-earthy-botanical-engraved-american-mahjong-tiles
-- 2026-12-09 · Mahjong by SI · Carnival in Bloom (mat) · available · https://www.mahjongbysi.com/products/carnival-in-bloom-mahjong-mat
 
 ## Stores
 - amahjline.com: ok 37 products
 - birdandbamboo.com: ok 65 products
 - birdbamtiles.com: ok 21 products
-- brittmillsdesign.com: ok 802 products
+- brittmillsdesign.com: ok 806 products
 - lemondropmahjongco.com: ok 22 products
-- letsbebesties.com: ok 836 products
+- letsbebesties.com: ok 838 products
 - mahjandvine.com: ok 22 products
 - mahjilune.com: ok 11 products
-- mahjmood.com: ok 51 products
+- mahjmood.com: ok 52 products
 - mahjongco.com: ok 1 products
 - mahjongregister.com: ok 94 products
 - mahjongstudios.com: ok 163 products
@@ -500,12 +529,12 @@
 - shop.andersruff.com: ok 172 products
 - shop.brewtifully.com: ok 653 products
 - soireeallday.co: not checkable (not Shopify or blocked)
-- splashofcolorco.com: ok 2224 products
+- splashofcolorco.com: ok 2226 products
 - spools.com: ok 101 products
 - sundaymahjong.com: ok 88 products
-- sweetjojomahjong.com: ok 113 products
+- sweetjojomahjong.com: ok 115 products
 - talamahj.com: ok 38 products
-- themahjonghouse.com: ok 117 products
+- themahjonghouse.com: ok 131 products
 - themahjongpress.com: ok 7 products
 - theroyalmahjongsociety.com: ok 61 products
 - tigredetartan.com: ok 134 products
@@ -514,7 +543,7 @@
 - www.bamletsmahjong.com: ok 70 products
 - www.bespokemahjong.com: ok 327 products
 - www.charlestonmahjongclub.com: ok 75 products
-- www.fait-a-main.com: ok 43 products
+- www.fait-a-main.com: not checkable (not Shopify or blocked)
 - www.hiphipmahjong.com: ok 74 products
 - www.letsmahj-on.com: ok 100 products
 - www.macandmillermahjong.com: ok 42 products

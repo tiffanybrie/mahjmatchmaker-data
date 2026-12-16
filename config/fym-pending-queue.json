@@ -483,6 +483,46 @@
    "url": "https://mahjonggmaven.com/product/the-artful-trio/",
    "status": "staged in FYM 1.25.21 (fym-site-preview, not live until Main flips live.json after independent QA)",
    "source": "maven release 1.25.21"
+  },
+  {
+   "added": "2026-12-16",
+   "brand": "Sweet Jojo Mahjong",
+   "name": "Nature Toile Collection table mat",
+   "kind": "mat",
+   "holiday": false,
+   "url": "https://sweetjojomahjong.com/products/mahjmat-naturetoile-tp-gr-mahjong-mat-for-table",
+   "status": "queued; visible only after photo flags (CLAUDE.md FYM rules 5-6)",
+   "source": "partner watch Dec 16 6:23pm store diff"
+  },
+  {
+   "added": "2026-12-16",
+   "brand": "Sweet Jojo Mahjong",
+   "name": "Art Deco Leaf Collection table mat",
+   "kind": "mat",
+   "holiday": false,
+   "url": "https://sweetjojomahjong.com/products/mahjmat-graphicleaf-mahjong-mat-for-table",
+   "status": "queued; visible only after photo flags (CLAUDE.md FYM rules 5-6)",
+   "source": "partner watch Dec 16 6:23pm store diff"
+  },
+  {
+   "added": "2026-12-16",
+   "brand": "Anders Ruff",
+   "name": "Tartan Tidings mat",
+   "kind": "mat",
+   "holiday": true,
+   "url": "https://shop.andersruff.com/products/tartan-tidings-mahjong-mat",
+   "status": "queued; visible only after photo flags (CLAUDE.md FYM rules 5-6)",
+   "source": "partner watch Dec 16 6:23pm store diff"
+  },
+  {
+   "added": "2026-12-16",
+   "brand": "Let's Be Besties",
+   "name": "My Valentine, Lillian Claire Designs Artist mat",
+   "kind": "mat",
+   "holiday": true,
+   "url": "https://letsbebesties.com/products/my-valentine-lillian-claire-designs-artist-mahjong-mat",
+   "status": "queued; visible only after photo flags (CLAUDE.md FYM rules 5-6)",
+   "source": "partner watch Dec 16 6:23pm store diff"
   }
  ]
 }

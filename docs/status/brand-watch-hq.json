@@ -86,44 +86,6 @@
   {
    "partner": true,
    "urgency": "NOW",
-   "found": "2026-12-15T18:30",
-   "date": "2026-12-16",
-   "day": "Wed 12/16",
-   "time": "Wed 12/16 9am CT",
-   "brand": "Mahj Pit",
-   "new": false,
-   "restock": true,
-   "tag": "mats",
-   "what": "Mahj Pit's favorite mats are back just in time for the holidays, launching Wednesday 12/16 at 9am CT, with a rattan rack restock too.",
-   "buy": "https://mahjpit.co/collections/mats",
-   "url": "https://mahjpit.co/collections/mats",
-   "source": "IG post",
-   "source_kind": "social",
-   "source_link": "https://www.instagram.com/p/Dg_JXDjj8gC/",
-   "img": "https://cdn.shopify.com/s/files/1/0699/1668/8550/collections/7257B16D-45BB-43CD-9AA4-F5C80B386383_1_201_a.jpg?v=1790192687"
-  },
-  {
-   "partner": true,
-   "urgency": "NOW",
-   "found": "2026-12-16T00:25",
-   "date": "2026-12-16",
-   "day": "Wed 12/16",
-   "time": "Wed 12/16 (day, no time given)",
-   "brand": "Mahj Mood",
-   "new": false,
-   "restock": true,
-   "tag": "mats",
-   "what": "The Mahj in Bloom mat restocks Wednesday 12/16, according to Mahj Mood.",
-   "buy": "https://mahjmood.com/products/mahj-in-bloom-mat",
-   "url": "https://mahjmood.com/products/mahj-in-bloom-mat",
-   "source": "IG story",
-   "source_kind": "social",
-   "source_link": "https://www.instagram.com/stories/mahj_mood/",
-   "img": "https://cdn.shopify.com/s/files/1/0944/7712/3887/files/9FEA95C6-E5DC-47B3-A3CE-7CF590CBC45B.jpg?v=1777567492"
-  },
-  {
-   "partner": true,
-   "urgency": "NOW",
    "found": "2026-12-16T13:45",
    "date": "2026-12-16",
    "day": "Wed 12/16",
@@ -709,6 +671,133 @@
   }
  ],
  "just_dropped": [
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-16T18:27",
+   "date": "2026-12-16",
+   "day": "Wed 12/16",
+   "time": "LIVE now",
+   "brand": "Britt Mills",
+   "what": "New on their site: Sienna Desk Mat.",
+   "tag": "mat",
+   "new": true,
+   "buy": "https://brittmillsdesign.com/products/sienna-desk-mat",
+   "url": "https://brittmillsdesign.com/products/sienna-desk-mat",
+   "img": "https://cdn.shopify.com/s/files/1/1184/0004/files/6759817303499606597_2048.jpg?v=1797450591",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "brand_watch_autoadd (store read, no judgement step)",
+   "handles": [
+    "sienna-desk-mat"
+   ]
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-16T18:35",
+   "date": "2026-12-16",
+   "day": "Wed 12/16",
+   "time": "Live now (since 9am CT)",
+   "brand": "Mahj Pit",
+   "new": false,
+   "restock": true,
+   "tag": "mats",
+   "what": "Mahj Pit's favorite mats are back in stock for the holidays, and the rattan racks are restocked.",
+   "buy": "https://mahjpit.co/collections/mats",
+   "url": "https://mahjpit.co/collections/mats",
+   "source": "store + IG post",
+   "source_kind": "store",
+   "source_link": "https://www.instagram.com/p/Dg_JXDjj8gC/",
+   "img": "https://cdn.shopify.com/s/files/1/0699/1668/8550/collections/7257B16D-45BB-43CD-9AA4-F5C80B386383_1_201_a.jpg?v=1790192687"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-16T18:35",
+   "date": "2026-12-16",
+   "day": "Wed 12/16",
+   "time": "Live now",
+   "brand": "Mahj Mood",
+   "new": false,
+   "restock": true,
+   "tag": "mats",
+   "what": "The Mahj In Bloom mat is back in stock.",
+   "buy": "https://mahjmood.com/products/mahj-in-bloom-mat",
+   "url": "https://mahjmood.com/products/mahj-in-bloom-mat",
+   "source": "store",
+   "source_kind": "store",
+   "source_link": "https://www.instagram.com/stories/mahj_mood/",
+   "img": "https://cdn.shopify.com/s/files/1/0944/7712/3887/files/9FEA95C6-E5DC-47B3-A3CE-7CF590CBC45B.jpg?v=1777567492"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-16T18:35",
+   "date": "2026-12-16",
+   "day": "Wed 12/16",
+   "time": "LIVE now",
+   "brand": "Let's Be Besties",
+   "what": "New on their site: My Valentine, a Lillian Claire Designs artist mat.",
+   "tag": "mat",
+   "buy": "https://letsbebesties.com/products/my-valentine-lillian-claire-designs-artist-mahjong-mat",
+   "url": "https://letsbebesties.com/products/my-valentine-lillian-claire-designs-artist-mahjong-mat",
+   "source": "store",
+   "source_kind": "store",
+   "img": "https://cdn.shopify.com/s/files/1/0717/6178/9088/files/LBB_LC_My_Valentine_web.png?v=1797460526",
+   "new": true
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-16T18:35",
+   "date": "2026-12-16",
+   "day": "Wed 12/16",
+   "time": "LIVE now",
+   "brand": "Sweet Jojo Mahjong",
+   "what": "Two new table mats on their site: Nature Toile and Art Deco Leaf.",
+   "tag": "mat",
+   "buy": "https://sweetjojomahjong.com/products/mahjmat-naturetoile-tp-gr-mahjong-mat-for-table",
+   "url": "https://sweetjojomahjong.com/products/mahjmat-naturetoile-tp-gr-mahjong-mat-for-table",
+   "source": "store",
+   "source_kind": "store",
+   "img": "https://cdn.shopify.com/s/files/1/0703/0685/7037/files/NatureToile-TP-GR_MahjMat_MAIN_LARGE_e0009b48-9720-495e-92f4-5265e6d4f5e6.jpg?v=1797351657",
+   "new": true
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-16T18:35",
+   "date": "2026-12-16",
+   "day": "Wed 12/16",
+   "time": "LIVE now",
+   "brand": "Anders Ruff",
+   "what": "New on their site: the Tartan Tidings mahjong mat.",
+   "tag": "mat",
+   "buy": "https://shop.andersruff.com/products/tartan-tidings-mahjong-mat",
+   "url": "https://shop.andersruff.com/products/tartan-tidings-mahjong-mat",
+   "source": "store",
+   "source_kind": "store",
+   "img": "https://cdn.shopify.com/s/files/1/0593/2200/7719/files/Holiday-Mahjong-Mat-03.png?v=1783372672",
+   "new": true
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-16T18:35",
+   "date": "2026-12-16",
+   "day": "Wed 12/16",
+   "time": "LIVE now",
+   "brand": "Oh My Mahjong",
+   "what": "The Capri Mat in Tube is back in stock.",
+   "tag": "mat",
+   "buy": "https://www.ohmymahjong.com/products/anthro-capri-mat-w-tube",
+   "url": "https://www.ohmymahjong.com/products/anthro-capri-mat-w-tube",
+   "source": "store",
+   "source_kind": "store",
+   "img": "https://cdn.shopify.com/s/files/1/0680/9639/3500/files/capri-mat-352166.jpg?v=1774644537",
+   "restock": true
+  },
   {
    "partner": true,
    "urgency": "NOW",
@@ -2025,6 +2114,24 @@
    "source": "store",
    "source_kind": "store",
    "save_note": "Whether MAHJMATCH works on top of this price is not confirmed. Shop through our link."
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-16T18:35",
+   "date": "2026-12-16",
+   "day": "Wed 12/16",
+   "brand": "Amanda Toppe",
+   "what": "Free shipping on every order today, Wednesday 12/16, applied at checkout. It is the last day for Christmas delivery on in-stock items; orders placed after today ship December 29.",
+   "ends": "2026-12-16",
+   "time": "through tonight",
+   "source": "brand email",
+   "source_kind": "email",
+   "tag": "sale",
+   "nocode": true,
+   "affiliate_terms": "Not stated in the brand email; no code line shown.",
+   "buy": "https://www.amandatoppeart.com/mahjong",
+   "url": "https://www.amandatoppeart.com/mahjong"
   }
  ],
  "nonpartners": [
@@ -2156,7 +2263,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-16T13:45",
+ "updated": "2026-12-16T18:27",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
@@ -2174,6 +2281,51 @@
  ],
  "_order_note": "`order` (Nov 22 2026) sorts brand cards inside a section, low first; items without it are 50 and keep the builder's usual order. Black Friday: 11-19 = MAHJMATCH works on top of the sale, 21-29 = not confirmed yet, 31-39 = the brand has no working MAHJMATCH code yet, 90 = the sale does not stack with MAHJMATCH (bottom). Give every new Black Friday item one of these.",
  "auto": [
+  {
+   "date": "2026-12-16",
+   "brand": "Let's Mahj On",
+   "partner": true,
+   "kind": "sale",
+   "what": "Took a little break but now we're BACK with the most PERFECT holiday What Would You Pass Wednesday!\n\nLet us know in the comments - if you got dealt this hand, w",
+   "url": "https://www.instagram.com/p/DhBvSJiGHHH/",
+   "src": "instagram"
+  },
+  {
+   "date": "2026-12-16",
+   "brand": "Maison Mahj",
+   "partner": true,
+   "kind": "preorder",
+   "what": "A little piece of Paris, wherever you play.\n\nLa Vie en Mahj makes a limited return. An invitation to linger a little longer at the table.\n\nPreorder begins this ",
+   "url": "https://www.instagram.com/p/DhBdhHvl3Rg/",
+   "src": "instagram"
+  },
+  {
+   "date": "2026-12-16",
+   "brand": "Amanda Toppe",
+   "partner": true,
+   "kind": "launch",
+   "what": "ENJOY FREE SHIPPING SITE-WIDE TODAY ONLY!(automatically applied at checkout)\n\nIt’s the perfect time to grab those last-minute gifts or finally snag something yo",
+   "url": "https://www.instagram.com/p/DhA362xBnoX/",
+   "src": "instagram"
+  },
+  {
+   "date": "2026-12-16",
+   "brand": "The Mahjong House",
+   "partner": true,
+   "kind": "launch",
+   "what": "15 new listings: Coral Daisy Chain Double-Sided Mahjong Mat; Dusty Blue Daisy Chain Double-Sided Mahjong Mat; Jade Daisy Chain Double-Sided Mahjong Mat; Coral Flowers Double-Sided Mahjong Mat …",
+   "url": "https://themahjonghouse.com/products/coral-daisy-chain-double-sided-mahjong-mat",
+   "src": "store"
+  },
+  {
+   "date": "2026-12-15",
+   "brand": "Let's Mahj On",
+   "partner": true,
+   "kind": "sale",
+   "what": "Sweet little nutcracker ballerinas and pink glitter backs… these are a few of our favorite things ✨🀄️\n\nThe Let’s Be Merry tiles are dressed for the party. Your ",
+   "url": "https://www.instagram.com/reel/Dg-lVraJ95n/",
+   "src": "instagram"
+  },
   {
    "date": "2026-12-15",
    "brand": "Rebecca Illustrated",
@@ -2355,51 +2507,6 @@
    "src": "store"
   },
   {
-   "date": "2026-12-09",
-   "brand": "Charleston Mahjong Club",
-   "partner": true,
-   "kind": "sale",
-   "what": "Day 6 of the 12 Days of Mahj-mas: 10% OFF Apres Ski Travel Bundles all day on December 9th. One day only.",
-   "url": "https://www.instagram.com/reel/DgtqVajORHX/",
-   "src": "instagram"
-  },
-  {
-   "date": "2026-12-09",
-   "brand": "Let's Mahj On",
-   "partner": true,
-   "kind": "sale",
-   "what": "Deck the halls and set the table, mahj besties! Our holiday sale is going strong - 15% off sitewide. Where are all our sporty girls who are hosting this season?",
-   "url": "https://www.instagram.com/p/DgvIesOlZOE/",
-   "src": "instagram"
-  },
-  {
-   "date": "2026-12-09",
-   "brand": "Betty June & Jeannette",
-   "partner": true,
-   "kind": "sale",
-   "what": "One last game before these designs retire 🀄️✨ We’re saying goodbye to a few of our mahjong mats and giving them a little send-off with a sale. If you’ve had you",
-   "url": "https://www.instagram.com/reel/DgtQVeexd3s/",
-   "src": "instagram"
-  },
-  {
-   "date": "2026-12-09",
-   "brand": "Charleston Mahjong Club",
-   "partner": true,
-   "kind": "sale",
-   "what": "🎄 Day 6 of the 12 Days of Mahj-mas at the Club, DEC 9th 🎄 10% OFF our Après Ski Travel Bundles all day long on December 9th! One day only. Discount automaticall",
-   "url": "https://www.instagram.com/p/DgtAO8lS6S7/",
-   "src": "instagram"
-  },
-  {
-   "date": "2026-12-09",
-   "brand": "betty june & jeannette",
-   "partner": true,
-   "kind": "sale",
-   "what": "One last game before these designs retire 🀄️✨ We’re saying goodbye to a few of our mahjong mats and giving them a little send-off with a sale. If you’ve had you",
-   "url": "https://www.instagram.com/reel/DgtQVeexd3s/",
-   "src": "instagram"
-  },
-  {
    "partner": true,
    "urgency": "NOW",
    "found": "2026-12-10T13:53",
@@ -2506,6 +2613,15 @@
    "kind": "sale"
   },
   {
+   "date": "2026-12-16",
+   "brand": "Splash of Color",
+   "partner": true,
+   "kind": "launch",
+   "what": "2 new listings: Modern Nordic Scandinavian Engraved American Mahjongr Tiles  4 Layer; Mahj’s Greatest Hits Round Mahjong Mat",
+   "url": "https://splashofcolorco.com/products/modern-nordic-scandinavian-engraved-american-mahjong-tiles-4-layer",
+   "src": "store"
+  },
+  {
    "date": "2026-12-14",
    "brand": "Mahjong Studios",
    "partner": true,
@@ -2573,7 +2689,7 @@
    "brand": "Splash of Color",
    "partner": true,
    "kind": "launch",
-   "what": "7 new listings: Pearlescent Heart American Engraved Mahjong Tiles Mahjong; The Galentine Valentine Mahjong Mat Sleek Surface; Art Deco Demask William Morris Inspired Extended Mahjong Rack Set of 4  Scalloped Magnetic Tile Pusher; William Morris Inspired Demask Art Deco Earthy Botanical American Engraved Mahjong Tiles …",
+   "what": "2 new listings: Pearlescent Heart American Engraved Mahjong Tiles Mahjong; The Galentine Valentine Mahjong Mat Sleek Surface",
    "url": "https://splashofcolorco.com/products/pearlescent-heart-american-engraved-mahjong-tiles-mahjong",
    "src": "store"
   }
@@ -2589,9 +2705,9 @@
   "Bougie Mahjong",
   "Piper Chase Studios"
  ],
- "updatedAt": "2026-12-16T18:28:17+00:00",
+ "updatedAt": "2026-12-16T23:28:02+00:00",
  "sources": {
-  "store_run": "2026-12-16T18:24:47+00:00",
-  "ig_run": "2026-12-15T18:27:26.953213+00:00"
+  "store_run": "2026-12-16T23:24:14+00:00",
+  "ig_run": "2026-12-16T23:25:42.502728+00:00"
  }
 }
