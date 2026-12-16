@@ -1,0 +1,62 @@
+{
+ "_about": "FYM auto release rules (scripts/fym/auto/RUNBOOK.md). Sources: CLAUDE.md rules 15-16, 24; docs/FYM-PRODUCT-RULES-HANDOFF.md; What Went Into the App 1.24.8 notes; Tiffany Dec 16 2026 (big brands search only, 2 in every 30; others 6 of the first 30, never two in a row; Mahjong Studios search only; no non-partner brands without her yes; no mini or travel sets).",
+ "first_since": "2026-11-28",
+ "skip_regex": "tablecloth|printable|pillow|placemat|napkin|runner|sweatshirt|\\btee\\b|t-shirt|hoodie|\\btray|coaster|ornament|sticker|candle|scarf|notepad|mouse ?pad|cutting board|apron|\\bmagnets?\\b|gift ?card|\\bsamples?\\b|\\bbundle|keychain|\\bcharms?\\b|shuffler|playing cards|wholesale|personali[sz]|\\bcustom|\\bmug\\b|tumbler|desk mat|card holder|\\bdice\\b|wallet|purse|tote|earring|necklace|bracelet|\\bhat\\b|\\bbook\\b|class\\b|lesson|ticket|gift box|\\bstorage\\b|\\breplacement|joker|blank tiles|single tile|\\bcover\\b|protector|carrier|\\bpouch|\\bmini\\b|petite|travel (?!bag)|\\bcase\\b|cleaner|scoring|score card|cheat sheet|rule ?book|starter kit|pre-?order \\bdeposit|deposit|add[- ]?ons?\\b|pushers? only|^pushers?\\b|tile bag|rack bag|\\bbags?\\b(?!.*racks?)|frame|keepsake|open box|collector mat|mat-terpiece",
+ "big_brands": {
+  "Mahjong by SI": {
+   "per_release": 50
+  },
+  "Let's Be Besties": {
+   "per_release": 50
+  },
+  "Splash of Color": {
+   "per_release": 50,
+   "tiles": false
+  }
+ },
+ "mats_never": [
+  "Mahjong Studios"
+ ],
+ "gate_tolerance": {
+  "_about": "how much a counted failure may grow in one release before it counts as new (gate_delta.py). 'ignore' = re-checked live every run, varies run to run.",
+  "162": "ignore",
+  "162b": "ignore",
+  "100": "ignore",
+  "90": "ignore",
+  "173": "ignore",
+  "175": 0.05,
+  "166": "ignore",
+  "169": "ignore",
+  "138": "ignore"
+ },
+ "_big_note": "per_release 50: Tiffany Nov 12 'take 50 of everything' + Nov 17 'no more than 50 new items from one brand per release, until she says otherwise' (docs/FYM-PHOTO-PROTOCOL.md). Ledger / pending-queue items go first, then newest.",
+ "needs_yes": [
+  "Lemondrop Mahjong Co.",
+  "Dreamframer Art",
+  "The Mahjong Line"
+ ],
+ "same_catalog": {
+  "Mahjong by SI": [
+   "Mahjong Co."
+  ],
+  "Mahjong Co.": [
+   "Mahjong by SI"
+  ]
+ },
+ "priority": [
+  "red rock rally",
+  "clover club",
+  "puppy love",
+  "primary signature",
+  "social butterfly",
+  "flutter & bloom",
+  "unlabeled dragons",
+  "cafe series",
+  "lsf fleur",
+  "cherry me away",
+  "folk & flora",
+  "charcoal blooms",
+  "magnetic acrylic"
+ ],
+ "_priority_note": "Tiffany Dec 16 named these launches as overdue: they go in ahead of the big-brand limit."
+}

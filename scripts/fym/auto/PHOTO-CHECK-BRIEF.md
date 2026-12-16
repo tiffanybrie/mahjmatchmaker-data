@@ -1,0 +1,25 @@
+# FYM photo check brief (one reviewer per batch of sheets)
+
+You decide, by LOOKING, whether each new partner product's store photo is good enough for the Find Your Mat-ch app, and pick which photo to use.
+Inputs per sheet NN: /tmp/fymauto/sheets/NN.jpg (rows "#no KIND · brand · name $price", photos labelled a-e, pixel size under each) and
+/tmp/fymauto/sheets/NN.json (the same rows with id, photos list, store text). Full-size photos: /tmp/fymauto/img/<id>/<n>.jpg (a=0, b=1, ...).
+Open each sheet jpg with the Read tool. Open a full-size photo only when you need it (tile back colour, a mat edge, a watermark).
+
+Write ONE file per sheet: /tmp/fymauto/decisions/sNN.json = {"<id>": {...}, ...} with one entry for EVERY row on that sheet:
+- pass: {"ok": true, "photo": "<letter>", ...}  pick the photo showing the WHOLE product, flat and top-down if one exists
+  - MAT: add "cls": "A" if that photo is a flat, top-down shot of the whole mat (edges visible), else "cls": "C", "why": "<short reason>"
+    (e.g. "no flat, top-down photo of this mat yet."). "hol": true ONLY for Christmas / Hanukkah / snowy-winter designs.
+    For a variant row (name ends "· <colour>"), the chosen photo must show THAT colour.
+  - TILE SET: "back": "#rrggbb" = the colour of the tile BACKS (the plain coloured side; read it from a photo, open full size).
+    If a photo clearly shows a group of tile backs, add "back_photo": "<letter>", "back_box": [x0, y0, x1, y1] as fractions 0-1 of
+    that full-size photo, tightly around backs only (the box must come out at least 100 px each side at full size). Else omit both.
+    "hol": true only for Christmas / Hanukkah / winter sets.
+  - RACK: only a photo of the rack(s) on a plain light background passes (it is cut out automatically). Add "rf" (one of wood, clear,
+    pearl, tortoise, acrylic, black, white, pink, blue, green, purple, red, orange, yellow, neutral, gold, silver), "pq" (racks in the
+    set, usually 4), "len" (inches if stated, else 18).
+- pull: {"ok": false, "why": "<short reason she will read>"} for: no photo of the actual product (coming-soon graphic, logo, text),
+  packaging or box only, a watermark across the product, a personalised / custom / sample piece, an ad graphic, a lifestyle or close-up
+  shot where you cannot see the whole product or its colours (and no other photo does), a card-game or desk mat, a mini or travel
+  product, pushers or accessories sold without racks, tiles too small to see, rummy tiles are FINE (keep them).
+  When in doubt, pull it. Do not judge style or taste: only whether the photo shows the product clearly.
+Rules: valid JSON, ids exactly as in NN.json, no other files touched. Reply with one line per sheet: "sNN: P pass, Q pulled".

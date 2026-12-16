@@ -1,0 +1,68 @@
+# FYM auto release: the one job that keeps Find Your Mat-ch current
+
+Tiffany, Dec 16 2026: "one owner and one scheduled job that does the whole thing on its own: stock check, add new partner products under
+the documented FYM rules, photo checks, build, gate/QA, publish live, and log every product on the What Went Into the App page.
+It ships without asking me. New products and stock never wait on my yes. Only changes to how the app looks or works need my preview.
+If a run can't ship, it says exactly what blocked it, once."
+
+**Owner:** this job (scheduled task "FYM auto release", daily). It only adds products, refreshes stock and fixes data. It never changes
+how the app looks or works. A change to the app's look or behaviour is not this job's work: it goes to Main for her preview.
+
+## Steps (each prints one line; stop at the first step that fails, then go to BLOCKED)
+
+0. `bash scripts/fym/auto/setup.sh` from the repo the session started in. It makes /tmp/fymrepo (partner-catalogs-sqsp, no site-app/assets
+   except assets/tiles) and /tmp/fymfsp (fym-site-preview release folders). Run every later command from /tmp/fymrepo.
+1. `python3 scripts/fym/auto/prep.py`. It reads the live build, re-reads stock from every store, diffs every partner store's catalogue
+   against the app (plus the open rows of config/new-products-ledger.json and config/fym-pending-queue.json), applies the hold rules
+   (rules.json), downloads up to 5 photos per product and draws /tmp/fymauto/sheets/NN.jpg.
+2. PHOTO CHECK, by eye (docs/FYM-PHOTO-PROTOCOL.md). Split /tmp/fymauto/sheets/NN.jpg into groups of about 9 sheets and start one
+   general-purpose subagent per group, all in one message (parallel). Each subagent's prompt: "Read
+   /tmp/fymrepo/scripts/fym/auto/PHOTO-CHECK-BRIEF.md and follow it for sheets NN..MM." Each writes /tmp/fymauto/decisions/sNN.json.
+   Then `python3 scripts/fym/auto/merge_decisions.py` writes /tmp/fymauto/decisions.json and lists any candidate without a decision;
+   check those sheets yourself until it says 0 missing. The rules the brief applies:
+   - pick the photo letter that shows the WHOLE product, flat and top-down if there is one (mats: the whole mat; tile sets: the tiles;
+     racks: the rack on a plain background).
+   - mats: `cls` "A" when that photo is a flat top-down shot of the whole mat, else "C" with `why` (Table view greys it out).
+   - tile sets: `back` = the tile BACK colour as #rrggbb, read by eye; `back_photo` + `back_box` (fractions) around the tile backs when a
+     photo shows them (that becomes the Table view wall patch, at least 100 px each side), else leave them out (a flagged plain wall).
+   - racks: `rf` finish, `pq` racks in the set, `len` inches. Only a rack on a plain background passes (it is cut out automatically).
+   - `hol` true only for Christmas, Hanukkah or snowy winter designs (CLAUDE.md rule 24).
+   - `ok: false` with a short reason for: packaging, watermark across the product, personalised/custom sample, ad graphic, close-up that
+     hides the product, a card-game or desk mat, a duplicate of something already in the app, tile sets whose tiles are too small to see,
+     anything mini or travel. When in doubt, pull it. A pulled product is listed on the page with its reason and is checked again next run.
+3. `python3 scripts/fym/auto/build.py`, then `bash scripts/fym/auto/gate.sh`. The gate rule is NO NEW FAILURE against the live build
+   (gate_delta.py; live itself carries old failures). A NEW or GREW line caused by an added product: set that product `ok: false` with the
+   gate line as the reason, rebuild, re-gate. Any other NEW line: BLOCKED.
+4. INDEPENDENT QA: start a subagent (Agent tool, general-purpose) that did not build it. Prompt: "Independent QA of the FYM auto release in
+   /tmp/fymauto. Run `python3 /tmp/fymrepo/scripts/fym/auto/qa.py /tmp/fymauto/gate-new /tmp/fymauto/gate-live`, then open every PNG in
+   /tmp/fymauto/qa with the Read tool and look: every added product shows a real photo of that product, the start screen and cards look
+   like the live app, no broken image, no overlapping text. Answer SHIP or HOLD with the exact reasons." HOLD: fix what it names (usually
+   pull the product), rebuild, re-gate, QA again (at most 2 rounds), else BLOCKED.
+5. `python3 scripts/fym/auto/publish.py /tmp/fymrepo`. Assets commit, pinned index commit, jsDelivr warm, live.json flip, live verify.
+   Then, same run:
+   - What Went Into the App (artifact 9aa7049a-d58f-4b45-85e8-8b602915d513): publish_files with /tmp/fymauto/page/log-<n>.json staged
+     under /home/user/outbox (as `log-<n>.json`), then edit_version index.html: insert the text of /tmp/fymauto/page/entry.js right after
+     `const RELEASES=[`. Delete the outbox copy.
+   - `python3 scripts/watch/new_product_ledger.py` (rows flip to fym true), then mark config/fym-pending-queue.json items that are now in the
+     app as "in FYM <version> (auto)".
+   - commit the repo records (config/, builder/fym_flags/, docs/FYM-VERSIONS.md, docs/status/fym-auto.json) to partner-catalogs-sqsp.
+6. Write docs/status/fym-auto.json every run, shipped or not: {date, live_before, live_after, added counts, stock counts, held, rejected,
+   blocked: null | "<reason>"}. The rebuild sweep's proof-of-run table goes red when it is older than 30 h.
+
+## Nothing new
+If prep finds no candidate and no stock change: no release. Write docs/status/fym-auto.json with `"nothing new"` and stop.
+
+## BLOCKED (say it once)
+Write docs/status/fym-auto.json with the exact reason (step, command, last lines of its output). Then, only if
+docs/status/fym-auto.json did not already carry the SAME reason yesterday: add ONE item to HQ (artifact 5f9eff6f-cb0b-483a-a292-78d3967a86ef)
+doc hq/now array "fyi" (read it, copy an existing item's shape, write with ifVersion, change nothing else):
+"Find Your Mat-ch did not update today: <reason in plain words>. Nothing is needed from you." unless the fix truly needs her (a password,
+a yes for a new brand); then say exactly what, once. Never ask her to paste anything, never give her homework.
+
+## Rules this job keeps (the gate checks most of them)
+- Partners only (config/code-truth.json). No non-partner brand without her yes. No Mahjong Studios mats. No Splash of Color tile sets.
+- Big brands (Mahjong by SI, Splash of Color, Let's Be Besties): at most 50 new per brand per release (her Nov 12/17 rule; rules.json per_release); in the app they are search-findable and
+  capped at 2 in every 30 suggestions (BCX). Other brands: 6 of the first 30, never two in a row (gate [140]).
+- No mini or travel sets. Racks: the shopper finishes with 1 (app behaviour, unchanged here).
+- Never test a discount code in a cart. Never type a password. Never edit Squarespace or a code page from this job.
+- live = site-app/live.json on fym-site-preview pointing at a pinned jsDelivr build; every file is warmed before the flip.
