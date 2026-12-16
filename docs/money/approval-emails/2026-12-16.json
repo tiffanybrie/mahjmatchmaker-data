@@ -1,0 +1,32 @@
+{
+ "searched_at": "2026-12-16T01:25:00Z",
+ "account": "mahjmatchmaker@ (Gmail connector, rebuild session)",
+ "query": "newer_than:3d (approved OR accepted) (application OR \"account has been approved\" OR \"affiliate program\") -\"referral order\" -\"new order\" -commission -\"new referral\"",
+ "threads": [
+  {
+   "id": "1a275efa4f62e06f",
+   "date": "2026-12-14T19:02:47Z",
+   "sender": "mahjonggmavenorders@mahjonggmaven.com",
+   "display": "Mah Jongg Maven Orders",
+   "subject": "Application Accepted",
+   "snippet": "Application approved \u2014 Welcome to our affiliate program Welcome aboard! Your application to sign up as an Affiliate for our company has been accepted!"
+  },
+  {
+   "id": "1a27588622c20f11",
+   "date": "2026-12-14T17:10:01Z",
+   "sender": "no-reply@goaffpro.com",
+   "display": "Bloomjong",
+   "subject": "Your account has been approved",
+   "snippet": "Your account has been approved for referrals. You can now share referral links and earn commissions on sales Use the link below to get started https://bloomjong.goaffpro.com/"
+  },
+  {
+   "id": "19be374f0891d44c",
+   "date": "2026-12-14T19:05:03Z",
+   "sender": "themaven@mahjonggmaven.com",
+   "display": "The Mah Jongg Maven",
+   "subject": "Re: Affiliate program",
+   "snippet": "HI Tiffany, that is such interesting feedback, I really appreciate that! I manually set you up, so, you should be all set now. I also sent a \"resent password link\"."
+  }
+ ],
+ "note": "Dec 16 01:25Z re-run (rebuild sweep): same 3 threads, no new approval"
+}
