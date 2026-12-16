@@ -88,6 +88,25 @@
    "source_kind": "social",
    "source_link": "https://www.instagram.com/p/Dg_JXDjj8gC/",
    "img": "https://cdn.shopify.com/s/files/1/0699/1668/8550/collections/7257B16D-45BB-43CD-9AA4-F5C80B386383_1_201_a.jpg?v=1790192687"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-16T00:25",
+   "date": "2026-12-16",
+   "day": "Wed 12/16",
+   "time": "Wed 12/16 (day, no time given)",
+   "brand": "Mahj Mood",
+   "new": false,
+   "restock": true,
+   "tag": "mats",
+   "what": "The Mahj in Bloom mat restocks Wednesday 12/16, according to Mahj Mood.",
+   "buy": "https://mahjmood.com/products/mahj-in-bloom-mat",
+   "url": "https://mahjmood.com/products/mahj-in-bloom-mat",
+   "source": "IG story",
+   "source_kind": "social",
+   "source_link": "https://www.instagram.com/stories/mahj_mood/",
+   "img": "https://cdn.shopify.com/s/files/1/0944/7712/3887/files/9FEA95C6-E5DC-47B3-A3CE-7CF590CBC45B.jpg?v=1777567492"
   }
  ],
  "coming_soon": [
@@ -364,17 +383,21 @@
    "date": "",
    "brand": "Mahj Mood",
    "partner": true,
-   "what": "Rack restocks are coming: Amethyst Luxe racks should arrive this week or next (shoppers on the notify-me list get first access; no date announced), Chocolate Brown wooden racks are on the way along with new Cardinal Red wooden racks, and Jade racks are being made. Palm Beach Green racks and the Spring Fling and Mahj in Bloom mats are also still coming. No exact dates yet.",
+   "what": "Mahj Mood says Amethyst Luxe racks are restocked on their site now (a small batch). Navy racks are in packaging with the manufacturer and expected in January. Chocolate Brown and Cardinal Red wooden racks, Jade racks, Palm Beach Green racks and the Spring Fling mat are still coming. No exact dates yet.",
    "tag": "racks + mats",
    "restock": true,
    "urgency": "LATER",
    "url": "https://mahjmood.com",
    "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/mahj-mood-upcoming-restocks-nov24/mahj-mood-upcoming-restocks-ig-story-nov24.jpg",
-   "found": "2026-12-12T12:55",
-   "source": "IG story Sat 12/12",
+   "found": "2026-12-16T00:25",
+   "source": "IG story Tue 12/15",
    "source_kind": "social",
    "source_link": "https://www.instagram.com/stories/mahj_mood/",
    "history": [
+    {
+     "found": "2026-12-12T12:55",
+     "what": "Rack restocks are coming: Amethyst Luxe racks should arrive this week or next (shoppers on the notify-me list get first access; no date announced), Chocolate Brown wooden racks are on the way along with new Cardinal Red wooden racks, and Jade racks are being made. Palm Beach Green racks and the Spring Fling and Mahj in Bloom mats are also still coming. No exact dates yet."
+    },
     {
      "found": "2026-11-24T20:45",
      "what": "Highly requested restocks are coming: Palm Beach Green and Chocolate Brown wooden racks in 2 to 4 weeks, and Amethyst Luxe racks plus the Spring Fling and Mahj in Bloom mats in 3 to 4 weeks. No exact dates yet."
@@ -600,9 +623,48 @@
    "source": "IG carousel",
    "source_kind": "social",
    "url": "https://www.instagram.com/p/Dg8LKcKo13E/"
+  },
+  {
+   "partner": true,
+   "urgency": "LATER",
+   "found": "2026-12-16T00:25",
+   "date": "",
+   "day": "",
+   "time": "Jan/Feb, plus a small April restock",
+   "brand": "Sunday Mahjong",
+   "new": false,
+   "restock": true,
+   "tag": "tiles",
+   "what": "Plum Panda Beauties tiles restock in January or February, with one more tiny restock in April before the set is retired.",
+   "buy": "https://www.sundaymahjong.com",
+   "url": "https://www.sundaymahjong.com",
+   "source": "IG story",
+   "source_kind": "social",
+   "source_link": "https://www.instagram.com/stories/sunday_mahjong/"
   }
  ],
  "just_dropped": [
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-16T09:24",
+   "date": "2026-12-15",
+   "day": "Tue 12/15",
+   "time": "LIVE now",
+   "brand": "Let's Be Besties",
+   "what": "New on their site: Crimson Crane with Instructions Mat.",
+   "tag": "mat",
+   "new": true,
+   "buy": "https://letsbebesties.com/products/crimson-crane-with-instructions-mahjong-mat",
+   "url": "https://letsbebesties.com/products/crimson-crane-with-instructions-mahjong-mat",
+   "img": "https://cdn.shopify.com/s/files/1/0717/6178/9088/files/Crimson_Crane_with_Instructions_33.png?v=1797386270",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "brand_watch_autoadd (store read, no judgement step)",
+   "handles": [
+    "crimson-crane-with-instructions-mahjong-mat"
+   ]
+  },
   {
    "partner": true,
    "urgency": "NOW",
@@ -850,14 +912,14 @@
   {
    "partner": true,
    "urgency": "NOW",
-   "found": "2026-12-15T13:50",
+   "found": "2026-12-16T00:25",
    "date": "2026-12-14",
    "day": "Mon 12/14",
    "time": "LIVE now",
    "brand": "Anders Ruff",
    "new": true,
    "tag": "tiles",
-   "what": "Puppy Love, the new engraved and painted tile set with dog Jokers, is officially live on the Anders Ruff site.",
+   "what": "Puppy Love, the new engraved and painted tile set with dog Jokers, is officially live on the Anders Ruff site. Anders Ruff says Puppy Love ships at the end of January.",
    "buy": "https://shop.andersruff.com/products/puppy-love-mahjong-tile-set",
    "url": "https://shop.andersruff.com/products/puppy-love-mahjong-tile-set",
    "source": "IG story",
@@ -865,6 +927,10 @@
    "source_link": "https://www.instagram.com/stories/andersruffdesignco/",
    "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/anders-ruff-puppy-love/story-puppy-love-insiders-2026-12-13.jpg",
    "history": [
+    {
+     "found": "2026-12-15T13:50",
+     "what": "Puppy Love, the new engraved and painted tile set with dog Jokers, is officially live on the Anders Ruff site."
+    },
     {
      "found": "2026-12-13T12:45",
      "what": "Puppy Love, a new collection from Anders Ruff, is open to their insiders as of Mon 12/14 (free sign-up on their site). Public timing not announced."
@@ -1739,203 +1805,6 @@
   },
   {
    "partner": true,
-   "urgency": "NOW",
-   "found": "2026-12-08T18:24",
-   "date": "2026-12-08",
-   "day": "Tue 12/8",
-   "time": "LIVE now",
-   "brand": "Let's Be Besties",
-   "what": "New on their site: Vibrant Mahj Tab STM Artist Mat.",
-   "tag": "mat",
-   "new": true,
-   "buy": "https://letsbebesties.com/products/vibrant-mahj-tab-stm-artist-mahjong-mat",
-   "url": "https://letsbebesties.com/products/vibrant-mahj-tab-stm-artist-mahjong-mat",
-   "img": "https://cdn.shopify.com/s/files/1/0717/6178/9088/files/STM_Bright_Guest_Check_small_file.png?v=1796770637",
-   "source": "store",
-   "source_kind": "store",
-   "added_by": "brand_watch_autoadd (store read, no judgement step)",
-   "handles": [
-    "vibrant-mahj-tab-stm-artist-mahjong-mat"
-   ]
-  },
-  {
-   "date": "2026-12-08",
-   "day": "Tue 12/8",
-   "time": "LIVE now",
-   "brand": "Tigre de Tartán",
-   "what": "Scalamandré × Tigre de Tartán is out now: Zebras mats in Light Chestnut (with or without rules, $225), the round Chi'en Dragon mat in Persimmon ($250), and the Leopardo mat ($225), plus a leather pouch, snap tray and denim tote. This collection is not eligible for discount codes.",
-   "tag": "mat",
-   "urgency": "NOW",
-   "buy": "https://tigredetartan.com/collections/scalamandre-x-tigre-de-tartan",
-   "url": "https://tigredetartan.com/collections/scalamandre-x-tigre-de-tartan",
-   "source": "email Mon 12/7 (The Tuesday Drop)",
-   "source_kind": "email",
-   "partner": true,
-   "found": "2026-12-08T17:12",
-   "img": "https://cdn.shopify.com/s/files/1/0567/2566/7876/files/IMG_1185.jpg?v=1795482866",
-   "new": true,
-   "hidden": false
-  },
-  {
-   "partner": true,
-   "found": "2026-12-08T13:45",
-   "urgency": "NOW",
-   "date": "2026-12-08",
-   "day": "Tue 12/8",
-   "time": "LIVE now (email Tue 12/8)",
-   "brand": "Tala",
-   "tag": "tiles",
-   "new": true,
-   "what": "Two new Tradewind jade colorways: Emerald Jade and Sage Jade tile sets, $595 each. Free shipping, order by Fri 12/18 for Christmas.",
-   "buy": "https://talamahj.com/products/tradewind-mahjong-tiles-emerald-jade",
-   "url": "https://talamahj.com/products/tradewind-mahjong-tiles-emerald-jade",
-   "source": "brand email Tue 12/8 9:31am",
-   "source_kind": "email"
-  },
-  {
-   "partner": true,
-   "found": "2026-12-08T13:45",
-   "urgency": "NOW",
-   "date": "2026-12-08",
-   "day": "Tue 12/8",
-   "time": "LIVE now",
-   "brand": "Bam Bird Boutique",
-   "tag": "tiles",
-   "what": "Back in stock: Boots & Bubbles tile set (Blue Swirl, Pink Swirl) and the Classic tile set (Rose, Teal).",
-   "buy": "https://www.bambirdboutique.com/products/boots-bubbles-mahjong-tile-set",
-   "url": "https://www.bambirdboutique.com/products/boots-bubbles-mahjong-tile-set",
-   "img": "https://cdn.shopify.com/s/files/1/0783/7237/2789/files/BamBird-_Boots_and_Bubbles_tile_sets-18.jpg?v=1790263924",
-   "source": "store",
-   "source_kind": "store"
-  },
-  {
-   "partner": true,
-   "found": "2026-12-08T13:45",
-   "urgency": "NOW",
-   "date": "2026-12-08",
-   "day": "Tue 12/8",
-   "time": "LIVE now",
-   "brand": "Anders Ruff",
-   "tag": "rack",
-   "what": "Jade Acrylic Mahjong Rack Set (straight pushers) is back and open for preorder.",
-   "buy": "https://shop.andersruff.com/products/jade-acrylic-mahjong-rack-set-straight-pushers",
-   "url": "https://shop.andersruff.com/products/jade-acrylic-mahjong-rack-set-straight-pushers",
-   "img": "https://cdn.shopify.com/s/files/1/0593/2200/7719/files/jade-mahjong-racks-pushers-hardware.png?v=1792024816",
-   "source": "store",
-   "source_kind": "store"
-  },
-  {
-   "partner": true,
-   "found": "2026-12-08T13:45",
-   "urgency": "NOW",
-   "date": "2026-12-08",
-   "day": "Tue 12/8",
-   "time": "LIVE now",
-   "brand": "Let's Be Besties",
-   "tag": "mat",
-   "new": true,
-   "what": "New artist mats on the store: Park Ave, Madison Ave, Fifth Ave and Fleur Sauvage (Lillian Claire Designs), plus Whimsical Hearts and Chinoiserie Leprechaun (Wanda Viola).",
-   "buy": "https://letsbebesties.com/products/park-ave-lillian-claire-designs-artist-mahjong-mat",
-   "url": "https://letsbebesties.com/products/park-ave-lillian-claire-designs-artist-mahjong-mat",
-   "img": "https://cdn.shopify.com/s/files/1/0717/6178/9088/files/LBB_Park_Ave_web.png?v=1796753498",
-   "source": "store",
-   "source_kind": "store"
-  },
-  {
-   "partner": true,
-   "urgency": "NOW",
-   "found": "2026-12-08T13:25",
-   "date": "2026-12-08",
-   "day": "Tue 12/8",
-   "time": "LIVE now",
-   "brand": "Mahjong by SI",
-   "what": "New mats on their site: Ribbons and Lace Mat, Sweet Nothings Mat, French Quarter Fleurs Mat.",
-   "tag": "mat",
-   "new": true,
-   "buy": "https://www.mahjongbysi.com/products/doily-be-mine",
-   "url": "https://www.mahjongbysi.com/products/doily-be-mine",
-   "img": "https://cdn.shopify.com/s/files/1/0688/5182/6771/files/download_8b9d1cd0-0d6a-4e66-b6a4-b011764afe6b.png?v=1796704868",
-   "source": "store",
-   "source_kind": "store",
-   "added_by": "brand_watch_autoadd (store read, no judgement step)",
-   "handles": [
-    "doily-be-mine",
-    "lace-yourself-valentine",
-    "fleur-jeter"
-   ]
-  },
-  {
-   "partner": true,
-   "urgency": "NOW",
-   "found": "2026-12-15T13:50",
-   "date": "2026-12-08",
-   "day": "Tue 12/8",
-   "source": "IG story Tue 12/8",
-   "source_kind": "social",
-   "brand": "My Fair Mahjong",
-   "what": "My Fair Mahjong x Panera Bread: The Cafe Series tile set ($375) is on preorder, with tiles expected to ship late January. The matching Cozy Cafe mat ($65) is now in stock and ready to ship.",
-   "tag": "tiles",
-   "new": true,
-   "hidden": false,
-   "url": "https://myfairmahjong.com/products/cafe-series",
-   "img": "https://cdn.shopify.com/s/files/1/0703/3369/4263/files/Temporary_Listing_Main_Photo.png?v=1796732002",
-   "history": [
-    {
-     "found": "2026-12-08T12:55",
-     "what": "My Fair Mahjong x Panera Bread: The Cafe Series tile set ($375) and the matching Cozy Cafe mat ($65) are out now for preorder. Tile sets are expected to ship late January."
-    },
-    {
-     "found": "2026-12-07T12:52",
-     "what": "My Fair Mahjong x Panera Bread: the collaboration was announced Mon 12/7. The product reveal and preorder are Tue 12/8."
-    },
-    {
-     "found": "2026-11-24T18:35",
-     "what": "My Fair Mahjong has a collaboration coming. Partnership announcement Mon 12/7; product reveal and preorder Tue 12/8."
-    },
-    {
-     "found": "2026-11-24T12:45",
-     "what": "My Fair Mahjong is teasing something new. No name or date yet."
-    }
-   ],
-   "source_link": "https://www.instagram.com/stories/myfairmahjong/",
-   "time": "LIVE now",
-   "buy": "https://myfairmahjong.com/products/cafe-series"
-  },
-  {
-   "partner": true,
-   "urgency": "NOW",
-   "found": "2026-12-08T18:40",
-   "day": "Tue 12/8",
-   "date": "2026-12-08",
-   "time": "LIVE now",
-   "brand": "Miss Mahjong",
-   "what": "Iridescent Opal Scalloped Acrylic Racks are back in stock.",
-   "tag": "rack",
-   "buy": "https://missmahjong.com/products/iridescent-opal-scalloped-acrylic-racks",
-   "url": "https://missmahjong.com/products/iridescent-opal-scalloped-acrylic-racks",
-   "img": "https://cdn.shopify.com/s/files/1/0653/2294/2602/files/IridescentOpalScallop.png?v=1767750744",
-   "source": "store watch",
-   "source_kind": "store"
-  },
-  {
-   "partner": true,
-   "urgency": "NOW",
-   "found": "2026-12-08T18:40",
-   "day": "Tue 12/8",
-   "date": "2026-12-08",
-   "time": "LIVE now",
-   "brand": "Peace Love Mahjong",
-   "new": true,
-   "what": "New on their site: Wavy Mahjong Rack Pusher Sets.",
-   "tag": "rack",
-   "buy": "https://peacelovemahjong.com/products/wavy-mahjong-rack-pusher-set",
-   "url": "https://peacelovemahjong.com/products/wavy-mahjong-rack-pusher-set",
-   "img": "https://cdn.shopify.com/s/files/1/0812/7230/8004/files/Colorful_Wavy_Sunburst_Wheel.png?v=1796761865",
-   "source": "store watch",
-   "source_kind": "store"
-  },
-  {
-   "partner": true,
    "found": "2026-12-14T18:35",
    "urgency": "NOW",
    "date": "2026-12-14",
@@ -1949,6 +1818,38 @@
    "url": "https://sweetjojomahjong.com/products/20in-white-wooden-mahjong-racks-with-pushers-travel-bag-set-of-4",
    "img": "https://cdn.shopify.com/s/files/1/0703/0685/7037/files/WH_MahjRack20_MAIN_LARGE_b560cd90-b1b2-4b71-92a4-489115b76148.jpg?v=1781616100",
    "source": "store",
+   "source_kind": "store"
+  },
+  {
+   "partner": true,
+   "found": "2026-12-16T09:40",
+   "urgency": "NOW",
+   "date": "2026-12-16",
+   "day": "Wed 12/16",
+   "time": "LIVE now",
+   "brand": "Mah Jongg Maven",
+   "tag": "rack",
+   "new": true,
+   "what": "New on their site: Luxury 20 inch Pearl Mahjongg Racks with Straight Edge Magnetic Pushers.",
+   "buy": "https://mahjonggmaven.com/product/luxury-20-inch-pearl-mahjongg-racks-with-straight-edge-magnetic-pushers/",
+   "url": "https://mahjonggmaven.com/product/luxury-20-inch-pearl-mahjongg-racks-with-straight-edge-magnetic-pushers/",
+   "source": "store watch",
+   "source_kind": "store"
+  },
+  {
+   "partner": true,
+   "found": "2026-12-16T09:40",
+   "urgency": "NOW",
+   "date": "2026-12-16",
+   "day": "Wed 12/16",
+   "time": "LIVE now",
+   "brand": "Mah Jongg Maven",
+   "tag": "rack",
+   "new": true,
+   "what": "New on their site: Luxury Acrylic Siamese Mah Jongg Racks.",
+   "buy": "https://mahjonggmaven.com/product/luxury-acrylic-siamese-mah-jongg-racks-sturdy-stylish-fabulous/",
+   "url": "https://mahjonggmaven.com/product/luxury-acrylic-siamese-mah-jongg-racks-sturdy-stylish-fabulous/",
+   "source": "store watch",
    "source_kind": "store"
   }
  ],
@@ -1969,22 +1870,6 @@
    "source": "brand email Mon 12/14",
    "source_kind": "email",
    "buy": "https://sweetjojomahjong.com/products/mint-green-royal-palm-collection-american-mahjong-tile-set-160pc"
-  },
-  {
-   "brand": "Lemondrop Mahjong Co.",
-   "partner": true,
-   "approved": null,
-   "hidden": false,
-   "tag": "sale",
-   "what": "Merry Magnolia Mat is $65 (regularly $80) through Dec 15 at noon MT.",
-   "day": "Wed 12/9",
-   "time": "through Tue 12/15, noon MT",
-   "ends": "2026-12-15",
-   "date": "2026-12-09",
-   "found": "2026-12-10T09:40",
-   "source": "brand email Wed 12/9",
-   "source_kind": "email",
-   "buy": "https://lemondropmahjongco.com/products/merry-magnolia-mat"
   },
   {
    "tag": "sale",
@@ -2058,25 +1943,6 @@
    "source_kind": "email",
    "buy": "https://www.letsmahj-on.com",
    "nocode": true
-  },
-  {
-   "partner": true,
-   "urgency": "NOW",
-   "found": "2026-12-03T13:50",
-   "day": "Fri 12/4",
-   "date": "2026-12-04",
-   "time": "through Tue 12/15",
-   "brand": "Charleston Mahjong Club",
-   "what": "12 Days of Mahj-mas at the Club is on now: a new surprise each day from December 4 to 15. Details are kept secret until each day.",
-   "tag": "sale",
-   "source": "IG post Thu 12/3",
-   "source_kind": "social",
-   "source_link": "https://www.instagram.com/p/DgfFalFOS8B/",
-   "url": "https://www.instagram.com/p/DgfFalFOS8B/",
-   "buy": "https://charlestonmahjongclub.com",
-   "approved": true,
-   "ends": "2026-12-15",
-   "moved_why": "Dec 8 Tiffany: a daily-surprise promotion is a sale, not a new drop"
   },
   {
    "partner": true,
@@ -2225,7 +2091,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-15T18:30",
+ "updated": "2026-12-16T09:40",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
@@ -2645,15 +2511,6 @@
    "what": "7 new listings: Pearlescent Heart American Engraved Mahjong Tiles Mahjong; The Galentine Valentine Mahjong Mat Sleek Surface; Art Deco Demask William Morris Inspired Extended Mahjong Rack Set of 4  Scalloped Magnetic Tile Pusher; William Morris Inspired Demask Art Deco Earthy Botanical American Engraved Mahjong Tiles …",
    "url": "https://splashofcolorco.com/products/pearlescent-heart-american-engraved-mahjong-tiles-mahjong",
    "src": "store"
-  },
-  {
-   "date": "2026-12-08",
-   "brand": "Splash of Color",
-   "partner": true,
-   "kind": "launch",
-   "what": "3 new listings: Wild Thang Floral Chinoiseirie Zebra, Leopard Print Square Mahjong Tablecloth Dining Cover; Mahjong Year Of The Goat Watercolor Mat Sleek Surface; Mahjong Year Of The Goat Chinoiserie Chic American Engraved Mahjong Tiles",
-   "url": "https://splashofcolorco.com/products/wild-thang-floral-chinoiseirie-zebra-leopard-print-square-mahjong-tablecloth-dining-cover",
-   "src": "store"
   }
  ],
  "np_brands": [
@@ -2667,9 +2524,9 @@
   "Bougie Mahjong",
   "Piper Chase Studios"
  ],
- "updatedAt": "2026-12-15T23:29:41+00:00",
+ "updatedAt": "2026-12-16T14:27:49+00:00",
  "sources": {
-  "store_run": "2026-12-15T23:24:22+00:00",
+  "store_run": "2026-12-16T14:24:43+00:00",
   "ig_run": "2026-12-15T18:27:26.953213+00:00"
  }
 }

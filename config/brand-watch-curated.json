@@ -1163,6 +1163,27 @@
   {
    "partner": true,
    "urgency": "NOW",
+   "found": "2026-12-16T09:24",
+   "date": "2026-12-15",
+   "day": "Tue 12/15",
+   "time": "LIVE now",
+   "brand": "Let's Be Besties",
+   "what": "New on their site: Crimson Crane with Instructions Mat.",
+   "tag": "mat",
+   "new": true,
+   "buy": "https://letsbebesties.com/products/crimson-crane-with-instructions-mahjong-mat",
+   "url": "https://letsbebesties.com/products/crimson-crane-with-instructions-mahjong-mat",
+   "img": "https://cdn.shopify.com/s/files/1/0717/6178/9088/files/Crimson_Crane_with_Instructions_33.png?v=1797386270",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "brand_watch_autoadd (store read, no judgement step)",
+   "handles": [
+    "crimson-crane-with-instructions-mahjong-mat"
+   ]
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
    "found": "2026-12-15T18:30",
    "date": "2026-12-15",
    "day": "Tue 12/15",
@@ -6306,6 +6327,38 @@
    "img": "https://cdn.shopify.com/s/files/1/0703/0685/7037/files/WH_MahjRack20_MAIN_LARGE_b560cd90-b1b2-4b71-92a4-489115b76148.jpg?v=1781616100",
    "source": "store",
    "source_kind": "store"
+  },
+  {
+   "partner": true,
+   "found": "2026-12-16T09:40",
+   "urgency": "NOW",
+   "date": "2026-12-16",
+   "day": "Wed 12/16",
+   "time": "LIVE now",
+   "brand": "Mah Jongg Maven",
+   "tag": "rack",
+   "new": true,
+   "what": "New on their site: Luxury 20 inch Pearl Mahjongg Racks with Straight Edge Magnetic Pushers.",
+   "buy": "https://mahjonggmaven.com/product/luxury-20-inch-pearl-mahjongg-racks-with-straight-edge-magnetic-pushers/",
+   "url": "https://mahjonggmaven.com/product/luxury-20-inch-pearl-mahjongg-racks-with-straight-edge-magnetic-pushers/",
+   "source": "store watch",
+   "source_kind": "store"
+  },
+  {
+   "partner": true,
+   "found": "2026-12-16T09:40",
+   "urgency": "NOW",
+   "date": "2026-12-16",
+   "day": "Wed 12/16",
+   "time": "LIVE now",
+   "brand": "Mah Jongg Maven",
+   "tag": "rack",
+   "new": true,
+   "what": "New on their site: Luxury Acrylic Siamese Mah Jongg Racks.",
+   "buy": "https://mahjonggmaven.com/product/luxury-acrylic-siamese-mah-jongg-racks-sturdy-stylish-fabulous/",
+   "url": "https://mahjonggmaven.com/product/luxury-acrylic-siamese-mah-jongg-racks-sturdy-stylish-fabulous/",
+   "source": "store watch",
+   "source_kind": "store"
   }
  ],
  "sales": [
@@ -7779,7 +7832,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-16T00:25",
+ "updated": "2026-12-16T09:40",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",

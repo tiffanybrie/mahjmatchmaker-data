@@ -1,38 +1,13 @@
-# Partner launches & restocks (2026-12-15 23:24 UTC)
+# Partner launches & restocks (2026-12-16 14:24 UTC)
 
-## Since last run: 26 to act on
-- **RESTOCK** Bam Bird Boutique · Wooden Mahjong Rack & Pusher Set (rack) · Mulberry · https://www.bambirdboutique.com/products/wooden-mahjong-rack-pusher-set
-- **RESTOCK** Britt Mills · Huntley Neoprene Mahjong Mat (mat) · 32" x 32" · https://brittmillsdesign.com/products/huntley-neoprene-mahjong-mat-arriving-late-october
-- **RESTOCK** Britt Mills · Ruby Neoprene Mahjong Mat (mat) · 32" x 32" · https://brittmillsdesign.com/products/ruby-neoprene-mahjong-mat
-- **RESTOCK** Britt Mills · Mia Neoprene Mahjong Mat (mat) · 32" x 32" · https://brittmillsdesign.com/products/mia-neoprene-mahjong-mat
-- **RESTOCK** Britt Mills · Tova Neoprene Mahjong Mat (mat) · 32" x 32" · https://brittmillsdesign.com/products/tova-neoprene-mahjong-mat
-- **RESTOCK** Britt Mills · Calista Neoprene Mahjong Mat (mat) · 32" x 32" · https://brittmillsdesign.com/products/lucy-neoprene-mahjong-mat
-- **RESTOCK** Britt Mills · Tilly Neoprene Mahjong Mat (mat) · 32" x 32" · https://brittmillsdesign.com/products/tilly-neoprene-mahjong-mat
-- **RESTOCK** Britt Mills · Reba Neoprene Mahjong Mat (mat) · 32" x 32" · https://brittmillsdesign.com/products/reba-neoprene-mahjong-mat
-- **RESTOCK** Britt Mills · Mabel Neoprene Mahjong Mat (mat) · 32" x 32" · https://brittmillsdesign.com/products/mabel-neoprene-mahjong-mat-1
-- **RESTOCK** Britt Mills · Veranda Neoprene Mahjong Mat (mat) · 32" x 32" · https://brittmillsdesign.com/products/veranda-neoprene-mahjong-mat
-- **RESTOCK** Britt Mills · Rosalie Neoprene Mahjong Mat (mat) · 32" x 32" · https://brittmillsdesign.com/products/rosalie-neoprene-mahjong-mat
-- **RESTOCK** Britt Mills · Soirée Scalloped Neoprene Mahjong Mat (mat) · 32" x 32" · https://brittmillsdesign.com/products/soiree-scalloped-neoprene-mahjong-mat
-- **RESTOCK** Britt Mills · Quinn Neoprene Mahjong Mat (mat) · 32" x 32" · https://brittmillsdesign.com/products/quinn-britt-mills-mahjong-mat
-- **RESTOCK** Britt Mills · Aria Neoprene Mahjong Mat (mat) · 32" x 32" · https://brittmillsdesign.com/products/aria-britt-mills-mahjong-mat
-- **RESTOCK** Britt Mills · Walk in the Park Neoprene Mahjong Mat (mat) · 32" x 32" · https://brittmillsdesign.com/products/walk-in-the-park-britt-mills-mahjong-mat
-- **RESTOCK** Britt Mills · Legacy Neoprene Mahjong Mat (mat) · 32" x 32" · https://brittmillsdesign.com/products/legacy-britt-mills-mahjong-mat
-- **RESTOCK** Britt Mills · Colorful Chinoiserie Neoprene Mahjong Mat (mat) · 32" x 32" · https://brittmillsdesign.com/products/colorful-chinoiserie-britt-mills-mahjong-mat
-- **RESTOCK** Britt Mills · Flourish Neoprene Mahjong Mat (mat) · 32" x 32" · https://brittmillsdesign.com/products/flourish-neoprene-mahjong-mat
-- **RESTOCK** Britt Mills · Glory Neoprene Mahjong Mat (mat) · 32" x 32" · https://brittmillsdesign.com/products/glory-neoprene-mahjong-mat-copy
-- **RESTOCK** Mahj Mood · Luxe Racks: Amethyst Acrylic (4) (rack) · Default Title · https://mahjmood.com/products/luxe-racks-amethyst
-- **RESTOCK** Mahj Mood · Scalloped Tortoise Acrylic Racks and Pushers (rack) · Default Title · https://mahjmood.com/products/scalloped-tortoise-acrylic-racks-and-pushers
-- **RESTOCK** Mahjong Studios · Mahjong Studios - Tile Sets (tiles) · Glitter Sparkle · https://mahjongstudios.com/products/mahjong-studios-tiles-only
-- **NEW** Miss Mahjong · Miss Darling: Mahjong Tile Set - Tortoise (tiles) · https://missmahjong.com/products/miss-darling-mahjong-tile-set-tortoise
-- **RESTOCK** Peace Love Mahjong · Mahjong Racks & Pushers (Set of 4) (rack) · Light Pink · https://peacelovemahjong.com/products/mahjong-racks-racks-pushers-set-of-4
-- **RESTOCK** The Mahjong House · Mod Stripes Double-Sided Mahjong Mat (mat) · Default Title · https://themahjonghouse.com/products/mod-stripes-double-sided-mahjong-mat
-- **RESTOCK** The Mahjong House · Blue Double-Sided Mahjong Mat (mat) · Default Title · https://themahjonghouse.com/products/set-of-4-black-mother-of-pearl-mahjong-racks-copy
+## Since last run: 0 to act on
 
 ## Created/published in the last 7 days (tiles, mats, racks)
 - 2026-12-15 · Miss Mahjong · Miss Darling: Mahjong Tile Set - Tortoise (tiles) · NOT available · PREORDER/COMING SOON · https://missmahjong.com/products/miss-darling-mahjong-tile-set-tortoise
-- 2026-12-15 · Virora Mahjong · Pearl White Magnetic Acrylic Rack & Pusher Set (rack) · NOT available · PREORDER/COMING SOON · https://www.viroramahjong.com/products/pearl-white-magnetic-acrylic-rack-pusher-set
-- 2026-12-14 · Oh My Mahjong · LSF Coquette Mahjong Tiles (tiles) · NOT available · PREORDER/COMING SOON · https://www.ohmymahjong.com/products/loveshackfancy-coquette-mahjong-tiles
-- 2026-12-14 · Oh My Mahjong · LSF Fleur Mahjong Mat (mat) · NOT available · PREORDER/COMING SOON · https://www.ohmymahjong.com/products/loveshackfancy-fleur-mahjong-mat
+- 2026-12-15 · Virora Mahjong · Pearl White Magnetic Acrylic Rack & Pusher Set (rack) · NOT available · PREORDER/COMING SOON · https://www.viroramahjong.com/products/pearl-white-magnetic-acrylic-pusher
+- 2026-12-15 · Let's Be Besties · Crimson Crane with Instructions Mahjong Mat (mat) · available · https://letsbebesties.com/products/crimson-crane-with-instructions-mahjong-mat
+- 2026-12-14 · Oh My Mahjong · LSF Coquette Mahjong Tiles (tiles) · NOT available · https://www.ohmymahjong.com/products/loveshackfancy-coquette-mahjong-tiles
+- 2026-12-14 · Oh My Mahjong · LSF Fleur Mahjong Mat (mat) · NOT available · https://www.ohmymahjong.com/products/loveshackfancy-fleur-mahjong-mat
 - 2026-12-14 · Amahj · Primary Signature Rummy Tile Set (tiles) · available · https://amahjline.com/products/primary-signature-rummy-tile-set
 - 2026-12-14 · Britt Mills · Charcoal Blooms Desk Mat (mat) · available · https://brittmillsdesign.com/products/charcoal-blooms-desk-mat
 - 2026-12-14 · Britt Mills · Charcoal Blooms Leatherette Mahjong Mat (mat) · available · https://brittmillsdesign.com/products/charcoal-blooms-leatherette-mahjong-mat
@@ -483,7 +458,6 @@
 - 2026-12-09 · Sweet Jojo Mahjong · Orange Folk Collection 42in. Round Mahjong Mat for Table - Shipped Rolled (mat) · available · PREORDER/COMING SOON · https://sweetjojomahjong.com/products/mahjrdmat-folk-or-round-mahjong-mat-for-table
 - 2026-12-09 · Sweet Jojo Mahjong · Purple Classic Collection 42in. Round Mahjong Mat for Table - Shipped Rolled (mat) · available · PREORDER/COMING SOON · https://sweetjojomahjong.com/products/mahjrdmat-classic-pu-round-mahjong-mat-for-table
 - 2026-12-09 · Sweet Jojo Mahjong · Blue Coastal Paradise Collection 42in. Round Mahjong Mat for Table - Shipped Rolled (mat) · available · PREORDER/COMING SOON · https://sweetjojomahjong.com/products/mahjrdmat-coastalparadise-bu-round-mahjong-mat-for-table
-- 2026-12-09 · Bam Bird Boutique · Vegan Leather Mahjong Mat (with plastic storage tube) (mat) · available · https://www.bambirdboutique.com/products/origami-leather-mat
 - 2026-12-09 · Bespoke Mahjong · IN STOCK - MIDNIGHT GARDEN (tiles) · available · https://www.bespokemahjong.com/products/coming-soon-midnight-garden
 - 2026-12-09 · Bespoke Mahjong · IN STOCK - PREPPY PINK GARDEN (tiles) · available · https://www.bespokemahjong.com/products/coming-soon-preppy-pink-garden-table
 - 2026-12-09 · Let's Be Besties · Folk & Flora Mahjong Mat (mat) · available · https://letsbebesties.com/products/folk-flora-mahjong-mat
@@ -496,13 +470,6 @@
 - 2026-12-09 · Splash of Color · The Hawthorn Jasmine William Morris Inspired Heritage Collection Round Mahjong Mat ( (mat) · available · https://splashofcolorco.com/products/the-hawthorn-jasmine-william-morris-inspired-heritage-collection-round-mahjong-mat
 - 2026-12-09 · Splash of Color · The Hawthorn Jasmine William Morris Inspired Heritage Collection Earthy Botanical Engraved American Mahjong Tiles (tiles) · available · https://splashofcolorco.com/products/the-hawthorn-jasmine-william-morris-inspired-heritage-collection-earthy-botanical-engraved-american-mahjong-tiles
 - 2026-12-09 · Mahjong by SI · Carnival in Bloom (mat) · available · https://www.mahjongbysi.com/products/carnival-in-bloom-mahjong-mat
-- 2026-12-08 · Noli June · Shirley Always Came Early Tablecloth (mat) · available · https://nolijune.com/products/shirley-always-came-early-tablecloth
-- 2026-12-08 · Noli June · Shirley Never Missed a Tuesday (mat) · available · https://nolijune.com/products/shirley-never-missed-a-tuesday
-- 2026-12-08 · Noli June · Sue Held Court in the Sunroom (mat) · available · https://nolijune.com/products/sue-held-court-in-the-sunroom
-- 2026-12-08 · Noli June · Sue Watered the Ferns Tablecloth (mat) · available · https://nolijune.com/products/sue-watered-the-ferns-tablecloth
-- 2026-12-08 · Splash of Color · Wild Thang Floral Chinoiseirie Zebra, Leopard Print Square Mahjong Tablecloth Dining Cover (mat) · available · https://splashofcolorco.com/products/wild-thang-floral-chinoiseirie-zebra-leopard-print-square-mahjong-tablecloth-dining-cover
-- 2026-12-08 · Splash of Color · Mahjong Year Of The Goat Watercolor Mat Sleek Surface (mat) · available · https://splashofcolorco.com/products/mahjong-year-of-the-goat-watercolor-mat-sleek-surface
-- 2026-12-08 · Splash of Color · Mahjong Year Of The Goat Chinoiserie Chic American Engraved Mahjong Tiles (tiles) · available · https://splashofcolorco.com/products/mahjong-year-of-the-goat-chinoiserie-chic-american-engraved-mahjong-tiles
 
 ## Stores
 - amahjline.com: ok 37 products
@@ -510,7 +477,7 @@
 - birdbamtiles.com: ok 21 products
 - brittmillsdesign.com: ok 793 products
 - lemondropmahjongco.com: ok 22 products
-- letsbebesties.com: ok 834 products
+- letsbebesties.com: ok 836 products
 - mahjandvine.com: ok 22 products
 - mahjilune.com: ok 11 products
 - mahjmood.com: ok 51 products
@@ -531,7 +498,7 @@
 - soireeallday.co: not checkable (not Shopify or blocked)
 - splashofcolorco.com: ok 2223 products
 - spools.com: ok 101 products
-- sundaymahjong.com: ok 91 products
+- sundaymahjong.com: ok 88 products
 - sweetjojomahjong.com: ok 113 products
 - talamahj.com: ok 38 products
 - themahjonghouse.com: ok 117 products
