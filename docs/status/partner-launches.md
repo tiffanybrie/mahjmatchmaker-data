@@ -1,13 +1,22 @@
-# Partner launches & restocks (2026-12-16 14:24 UTC)
+# Partner launches & restocks (2026-12-16 18:24 UTC)
 
-## Since last run: 0 to act on
+## Since last run: 8 to act on
+- **RESTOCK** Oh My Mahjong · LSF Coquette Mahjong Tiles (tiles) · Default Title · https://www.ohmymahjong.com/products/loveshackfancy-coquette-mahjong-tiles
+- **RESTOCK** Oh My Mahjong · LSF Fleur Mahjong Mat (mat) · Default Title · https://www.ohmymahjong.com/products/loveshackfancy-fleur-mahjong-mat
+- **RESTOCK** Bam Bird Boutique · Vegan Leather Mahjong Mat (with plastic storage tube) (mat) · Gold / Without Embroidery, Gold / 3 line 3 letter monogram · https://www.bambirdboutique.com/products/origami-leather-mat
+- **NEW** Britt Mills · Sienna Monogrammed Mahjong Tile Pouch (tiles) · https://brittmillsdesign.com/products/sienna-monogrammed-mahjong-tile-pouch
+- **NEW** Britt Mills · Sienna Square Tablecloth (mat) · https://brittmillsdesign.com/products/sienna-square-tablecloth
+- **RESTOCK** Miss Mahjong · Miss Darling: Mahjong Tile Set - Tortoise (tiles) · Default Title · https://missmahjong.com/products/miss-darling-mahjong-tile-set-tortoise
+- **RESTOCK** Miss Mahjong · Mini Miss Out Of Office: Travel Mahjong Bundle (travel tiles) · Default Title · https://missmahjong.com/products/mini-miss-out-of-office-travel-mahjong-bundle
+- **RESTOCK** Mahj Pit · The Quigley Mat (mat) · Default Title · https://mahjpit.co/products/the-quigley-mat
 
 ## Created/published in the last 7 days (tiles, mats, racks)
-- 2026-12-15 · Miss Mahjong · Miss Darling: Mahjong Tile Set - Tortoise (tiles) · NOT available · PREORDER/COMING SOON · https://missmahjong.com/products/miss-darling-mahjong-tile-set-tortoise
+- 2026-12-16 · Britt Mills · Sienna Monogrammed Mahjong Tile Pouch (tiles) · available · https://brittmillsdesign.com/products/sienna-monogrammed-mahjong-tile-pouch
+- 2026-12-15 · Miss Mahjong · Miss Darling: Mahjong Tile Set - Tortoise (tiles) · available · PREORDER/COMING SOON · https://missmahjong.com/products/miss-darling-mahjong-tile-set-tortoise
 - 2026-12-15 · Virora Mahjong · Pearl White Magnetic Acrylic Rack & Pusher Set (rack) · NOT available · PREORDER/COMING SOON · https://www.viroramahjong.com/products/pearl-white-magnetic-acrylic-pusher
 - 2026-12-15 · Let's Be Besties · Crimson Crane with Instructions Mahjong Mat (mat) · available · https://letsbebesties.com/products/crimson-crane-with-instructions-mahjong-mat
-- 2026-12-14 · Oh My Mahjong · LSF Coquette Mahjong Tiles (tiles) · NOT available · https://www.ohmymahjong.com/products/loveshackfancy-coquette-mahjong-tiles
-- 2026-12-14 · Oh My Mahjong · LSF Fleur Mahjong Mat (mat) · NOT available · https://www.ohmymahjong.com/products/loveshackfancy-fleur-mahjong-mat
+- 2026-12-14 · Oh My Mahjong · LSF Coquette Mahjong Tiles (tiles) · available · https://www.ohmymahjong.com/products/loveshackfancy-coquette-mahjong-tiles
+- 2026-12-14 · Oh My Mahjong · LSF Fleur Mahjong Mat (mat) · available · https://www.ohmymahjong.com/products/loveshackfancy-fleur-mahjong-mat
 - 2026-12-14 · Amahj · Primary Signature Rummy Tile Set (tiles) · available · https://amahjline.com/products/primary-signature-rummy-tile-set
 - 2026-12-14 · Britt Mills · Charcoal Blooms Desk Mat (mat) · available · https://brittmillsdesign.com/products/charcoal-blooms-desk-mat
 - 2026-12-14 · Britt Mills · Charcoal Blooms Leatherette Mahjong Mat (mat) · available · https://brittmillsdesign.com/products/charcoal-blooms-leatherette-mahjong-mat
@@ -454,14 +463,9 @@
 - 2026-12-10 · Mahjong by SI · Mahjong by SI™ Wasatch in Watercolor (mat) · available · https://www.mahjongbysi.com/products/wasatch-in-watercolor-mahjong-mat
 - 2026-12-10 · Mahjong by SI · Mahjong by SI™ High Desert Huddle (mat) · available · https://www.mahjongbysi.com/products/high-desert-huddle-mahjong-mat
 - 2026-12-10 · Rebecca Illustrated · APRÉS-MAHJONG MAT (mat) · available · https://rebeccaillustrated.com/products/apres-mahjong-mat
-- 2026-12-09 · Sweet Jojo Mahjong · Green Classic Collection 42in. Round Mahjong Mat for Table - Shipped Rolled (mat) · available · PREORDER/COMING SOON · https://sweetjojomahjong.com/products/mahjrdmat-classic-gr-round-mahjong-mat-for-table
-- 2026-12-09 · Sweet Jojo Mahjong · Orange Folk Collection 42in. Round Mahjong Mat for Table - Shipped Rolled (mat) · available · PREORDER/COMING SOON · https://sweetjojomahjong.com/products/mahjrdmat-folk-or-round-mahjong-mat-for-table
-- 2026-12-09 · Sweet Jojo Mahjong · Purple Classic Collection 42in. Round Mahjong Mat for Table - Shipped Rolled (mat) · available · PREORDER/COMING SOON · https://sweetjojomahjong.com/products/mahjrdmat-classic-pu-round-mahjong-mat-for-table
-- 2026-12-09 · Sweet Jojo Mahjong · Blue Coastal Paradise Collection 42in. Round Mahjong Mat for Table - Shipped Rolled (mat) · available · PREORDER/COMING SOON · https://sweetjojomahjong.com/products/mahjrdmat-coastalparadise-bu-round-mahjong-mat-for-table
 - 2026-12-09 · Bespoke Mahjong · IN STOCK - MIDNIGHT GARDEN (tiles) · available · https://www.bespokemahjong.com/products/coming-soon-midnight-garden
 - 2026-12-09 · Bespoke Mahjong · IN STOCK - PREPPY PINK GARDEN (tiles) · available · https://www.bespokemahjong.com/products/coming-soon-preppy-pink-garden-table
 - 2026-12-09 · Let's Be Besties · Folk & Flora Mahjong Mat (mat) · available · https://letsbebesties.com/products/folk-flora-mahjong-mat
-- 2026-12-09 · Let's Be Besties · St. Patrick's Day Mahjong Mat (mat) · available · https://letsbebesties.com/products/st-patricks-day-mahjong-mat-mahj-game-tabletop-31-5-inch
 - 2026-12-09 · Splash of Color · Pearlescent Heart American Engraved Mahjong Tiles Mahjong (tiles) · available · https://splashofcolorco.com/products/pearlescent-heart-american-engraved-mahjong-tiles-mahjong
 - 2026-12-09 · Splash of Color · The Galentine Valentine Mahjong Mat Sleek Surface (mat) · available · https://splashofcolorco.com/products/the-galentine-valentine-mahjong-mat-sleek-surface
 - 2026-12-09 · Splash of Color · Art Deco Demask William Morris Inspired Extended Mahjong Rack Set of 4  Scalloped Magnetic Tile Pusher (rack) · available · https://splashofcolorco.com/products/art-deco-demask-william-morris-inspired-extended-mahjong-rack-set-of-4-scalloped-magnetic-tile-pusher
@@ -475,7 +479,7 @@
 - amahjline.com: ok 37 products
 - birdandbamboo.com: ok 65 products
 - birdbamtiles.com: ok 21 products
-- brittmillsdesign.com: ok 793 products
+- brittmillsdesign.com: ok 802 products
 - lemondropmahjongco.com: ok 22 products
 - letsbebesties.com: ok 836 products
 - mahjandvine.com: ok 22 products
@@ -496,7 +500,7 @@
 - shop.andersruff.com: ok 172 products
 - shop.brewtifully.com: ok 653 products
 - soireeallday.co: not checkable (not Shopify or blocked)
-- splashofcolorco.com: ok 2223 products
+- splashofcolorco.com: ok 2224 products
 - spools.com: ok 101 products
 - sundaymahjong.com: ok 88 products
 - sweetjojomahjong.com: ok 113 products

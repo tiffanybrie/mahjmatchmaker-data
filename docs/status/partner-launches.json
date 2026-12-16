@@ -1,9 +1,115 @@
 {
- "run_at": "2026-12-16T14:24:43+00:00",
+ "run_at": "2026-12-16T18:24:47+00:00",
  "first_run": false,
  "days": 7,
- "events": [],
- "recent": [
+ "events": [
+  {
+   "brand": "Oh My Mahjong",
+   "domain": "www.ohmymahjong.com",
+   "handle": "loveshackfancy-coquette-mahjong-tiles",
+   "title": "LSF Coquette Mahjong Tiles",
+   "kind": "tiles",
+   "url": "https://www.ohmymahjong.com/products/loveshackfancy-coquette-mahjong-tiles",
+   "img": "https://cdn.shopify.com/s/files/1/0680/9639/3500/files/lsf-coquette-mahjong-tiles-5550117.jpg?v=1790357592",
+   "album": false,
+   "ev": "restock",
+   "variants": [
+    "Default Title"
+   ],
+   "reshare": "30 sec: open the brand's IG post about LSF Coquette Mahjong Tiles → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (LSF Coquette Mahjong Tiles is back in stock.)"
+  },
+  {
+   "brand": "Oh My Mahjong",
+   "domain": "www.ohmymahjong.com",
+   "handle": "loveshackfancy-fleur-mahjong-mat",
+   "title": "LSF Fleur Mahjong Mat",
+   "kind": "mat",
+   "url": "https://www.ohmymahjong.com/products/loveshackfancy-fleur-mahjong-mat",
+   "img": "https://cdn.shopify.com/s/files/1/0680/9639/3500/files/lsf-fleur-mahjong-mat-1309667.jpg?v=1790357591",
+   "album": false,
+   "ev": "restock",
+   "variants": [
+    "Default Title"
+   ],
+   "reshare": "30 sec: open the brand's IG post about LSF Fleur Mahjong Mat → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (LSF Fleur Mahjong Mat is back in stock.)"
+  },
+  {
+   "brand": "Bam Bird Boutique",
+   "domain": "www.bambirdboutique.com",
+   "handle": "origami-leather-mat",
+   "title": "Vegan Leather Mahjong Mat (with plastic storage tube)",
+   "kind": "mat",
+   "url": "https://www.bambirdboutique.com/products/origami-leather-mat",
+   "img": "https://cdn.shopify.com/s/files/1/0783/7237/2789/files/BamBird_Gold_Mat-8.jpg?v=1768432537",
+   "album": false,
+   "ev": "restock",
+   "variants": [
+    "Gold / Without Embroidery",
+    "Gold / 3 line 3 letter monogram"
+   ],
+   "reshare": "30 sec: open the brand's IG post about Vegan Leather Mahjong Mat (with plastic storage tube) → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (Vegan Leather Mahjong Mat (with plastic storage tube) is back in stock.)"
+  },
+  {
+   "brand": "Britt Mills",
+   "domain": "brittmillsdesign.com",
+   "handle": "sienna-monogrammed-mahjong-tile-pouch",
+   "title": "Sienna Monogrammed Mahjong Tile Pouch",
+   "kind": "tiles",
+   "url": "https://brittmillsdesign.com/products/sienna-monogrammed-mahjong-tile-pouch",
+   "img": "https://cdn.shopify.com/s/files/1/1184/0004/files/4545845947814558697_2048.jpg?v=1797438039",
+   "album": false,
+   "ev": "new",
+   "avail": true,
+   "pre": false,
+   "reshare": "30 sec: open the brand's IG post about Sienna Monogrammed Mahjong Tile Pouch → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (Sienna Monogrammed Mahjong Tile Pouch is new.)"
+  },
+  {
+   "brand": "Britt Mills",
+   "domain": "brittmillsdesign.com",
+   "handle": "sienna-square-tablecloth",
+   "title": "Sienna Square Tablecloth",
+   "kind": "mat",
+   "url": "https://brittmillsdesign.com/products/sienna-square-tablecloth",
+   "img": "https://cdn.shopify.com/s/files/1/1184/0004/files/IMG_1838.heic?v=1796320625",
+   "album": false,
+   "ev": "new",
+   "avail": true,
+   "pre": false,
+   "reshare": "30 sec: open the brand's IG post about Sienna Square Tablecloth → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (Sienna Square Tablecloth is new.)"
+  },
+  {
+   "brand": "Britt Mills",
+   "domain": "brittmillsdesign.com",
+   "handle": "veranda-neoprene-mahjong-mat",
+   "title": "Veranda Neoprene Mahjong Mat",
+   "kind": "mat",
+   "url": "https://brittmillsdesign.com/products/veranda-neoprene-mahjong-mat",
+   "img": "https://cdn.shopify.com/s/files/1/1184/0004/files/VerandaListing.jpg?v=1784511235",
+   "album": false,
+   "ev": "soldout"
+  },
+  {
+   "brand": "Britt Mills",
+   "domain": "brittmillsdesign.com",
+   "handle": "flourish-neoprene-mahjong-mat",
+   "title": "Flourish Neoprene Mahjong Mat",
+   "kind": "mat",
+   "url": "https://brittmillsdesign.com/products/flourish-neoprene-mahjong-mat",
+   "img": "https://cdn.shopify.com/s/files/1/1184/0004/files/FlourishListing.jpg?v=1782741486",
+   "album": false,
+   "ev": "soldout"
+  },
+  {
+   "brand": "Mahj Mood",
+   "domain": "mahjmood.com",
+   "handle": "scalloped-tortoise-acrylic-racks-and-pushers",
+   "title": "Scalloped Tortoise Acrylic Racks and Pushers",
+   "kind": "rack",
+   "url": "https://mahjmood.com/products/scalloped-tortoise-acrylic-racks-and-pushers",
+   "img": "https://cdn.shopify.com/s/files/1/0944/7712/3887/files/tortoise-racks.jpg?v=1781731898",
+   "album": false,
+   "ev": "soldout"
+  },
   {
    "brand": "Miss Mahjong",
    "domain": "missmahjong.com",
@@ -11,11 +117,108 @@
    "title": "Miss Darling: Mahjong Tile Set - Tortoise",
    "kind": "tiles",
    "url": "https://missmahjong.com/products/miss-darling-mahjong-tile-set-tortoise",
-   "img": "https://cdn.shopify.com/s/files/1/0653/2294/2602/files/Darling-Blonde-Tortoise-Mahjong-Tiles-grandmillenial-feminine-girlie-cute-needlepoint-bows-vintage.png?v=1797369964",
+   "img": "https://cdn.shopify.com/s/files/1/0653/2294/2602/files/Darling-Blonde-Tortoise-Mahjong-Tiles-grandmillenial-feminine-girlie-cute-needlepoint-bows-vintage-2.jpg?v=1797438162",
+   "album": false,
+   "ev": "restock",
+   "variants": [
+    "Default Title"
+   ],
+   "reshare": "30 sec: open the brand's IG post about Miss Darling: Mahjong Tile Set - Tortoise → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (Miss Darling: Mahjong Tile Set - Tortoise is back in stock.)"
+  },
+  {
+   "brand": "Miss Mahjong",
+   "domain": "missmahjong.com",
+   "handle": "mini-miss-out-of-office-travel-mahjong-bundle",
+   "title": "Mini Miss Out Of Office: Travel Mahjong Bundle",
+   "kind": "travel tiles",
+   "url": "https://missmahjong.com/products/mini-miss-out-of-office-travel-mahjong-bundle",
+   "img": "https://cdn.shopify.com/s/files/1/0653/2294/2602/files/Cover-OOOTropicsTravel.png?v=1786994287",
+   "album": false,
+   "ev": "restock",
+   "variants": [
+    "Default Title"
+   ],
+   "reshare": "30 sec: open the brand's IG post about Mini Miss Out Of Office: Travel Mahjong Bundle → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (Mini Miss Out Of Office: Travel Mahjong Bundle is back in stock.)"
+  },
+  {
+   "brand": "Virora Mahjong",
+   "domain": "www.viroramahjong.com",
+   "handle": "iriselle",
+   "title": "Iriselle Mahjong Tiles",
+   "kind": "tiles",
+   "url": "https://www.viroramahjong.com/products/iriselle",
+   "img": "https://cdn.shopify.com/s/files/1/0734/6605/2791/files/666.jpg?v=1792658089",
+   "album": false,
+   "ev": "soldout"
+  },
+  {
+   "brand": "Mahj Pit",
+   "domain": "mahjpit.co",
+   "handle": "mat-bag",
+   "title": "Mat Bag",
+   "kind": "mat",
+   "url": "https://mahjpit.co/products/mat-bag",
+   "img": "https://cdn.shopify.com/s/files/1/0699/1668/8550/files/IMG_3744.jpg?v=1795704689",
+   "album": false,
+   "ev": "price",
+   "was": 35.0,
+   "now": 19.0
+  },
+  {
+   "brand": "Mahj Pit",
+   "domain": "mahjpit.co",
+   "handle": "travel-mat-strawberry-shortcake-copy",
+   "title": "Travel Mat: Halftone",
+   "kind": "travel mat",
+   "url": "https://mahjpit.co/products/travel-mat-strawberry-shortcake-copy",
+   "img": "https://cdn.shopify.com/s/files/1/0699/1668/8550/files/IMG_2605.jpg?v=1791325434",
+   "album": false,
+   "ev": "soldout"
+  },
+  {
+   "brand": "Mahj Pit",
+   "domain": "mahjpit.co",
+   "handle": "the-quigley-mat",
+   "title": "The Quigley Mat",
+   "kind": "mat",
+   "url": "https://mahjpit.co/products/the-quigley-mat",
+   "img": "https://cdn.shopify.com/s/files/1/0699/1668/8550/files/DO01030111.jpg?v=1788994625",
+   "album": false,
+   "ev": "restock",
+   "variants": [
+    "Default Title"
+   ],
+   "reshare": "30 sec: open the brand's IG post about The Quigley Mat → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (The Quigley Mat is back in stock.)"
+  }
+ ],
+ "recent": [
+  {
+   "brand": "Britt Mills",
+   "domain": "brittmillsdesign.com",
+   "handle": "sienna-monogrammed-mahjong-tile-pouch",
+   "title": "Sienna Monogrammed Mahjong Tile Pouch",
+   "kind": "tiles",
+   "url": "https://brittmillsdesign.com/products/sienna-monogrammed-mahjong-tile-pouch",
+   "img": "https://cdn.shopify.com/s/files/1/1184/0004/files/4545845947814558697_2048.jpg?v=1797438039",
+   "album": false,
+   "ev": "recent",
+   "when": "2026-12-16",
+   "avail": true,
+   "pre": false,
+   "reshare": "30 sec: open the brand's IG post about Sienna Monogrammed Mahjong Tile Pouch → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (Sienna Monogrammed Mahjong Tile Pouch is new.)"
+  },
+  {
+   "brand": "Miss Mahjong",
+   "domain": "missmahjong.com",
+   "handle": "miss-darling-mahjong-tile-set-tortoise",
+   "title": "Miss Darling: Mahjong Tile Set - Tortoise",
+   "kind": "tiles",
+   "url": "https://missmahjong.com/products/miss-darling-mahjong-tile-set-tortoise",
+   "img": "https://cdn.shopify.com/s/files/1/0653/2294/2602/files/Darling-Blonde-Tortoise-Mahjong-Tiles-grandmillenial-feminine-girlie-cute-needlepoint-bows-vintage-2.jpg?v=1797438162",
    "album": false,
    "ev": "recent",
    "when": "2026-12-15",
-   "avail": false,
+   "avail": true,
    "pre": true,
    "reshare": "30 sec: open the brand's IG post about Miss Darling: Mahjong Tile Set - Tortoise → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (Miss Darling: Mahjong Tile Set - Tortoise is new.)"
   },
@@ -60,7 +263,7 @@
    "album": false,
    "ev": "recent",
    "when": "2026-12-14",
-   "avail": false,
+   "avail": true,
    "pre": false,
    "reshare": "30 sec: open the brand's IG post about LSF Coquette Mahjong Tiles → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (LSF Coquette Mahjong Tiles is new.)"
   },
@@ -75,7 +278,7 @@
    "album": false,
    "ev": "recent",
    "when": "2026-12-14",
-   "avail": false,
+   "avail": true,
    "pre": false,
    "reshare": "30 sec: open the brand's IG post about LSF Fleur Mahjong Mat → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (LSF Fleur Mahjong Mat is new.)"
   },
@@ -6770,66 +6973,6 @@
    "reshare": "30 sec: open the brand's IG post about APRÉS-MAHJONG MAT → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (APRÉS-MAHJONG MAT is new.)"
   },
   {
-   "brand": "Sweet Jojo Mahjong",
-   "domain": "sweetjojomahjong.com",
-   "handle": "mahjrdmat-classic-gr-round-mahjong-mat-for-table",
-   "title": "Green Classic Collection 42in. Round Mahjong Mat for Table - Shipped Rolled",
-   "kind": "mat",
-   "url": "https://sweetjojomahjong.com/products/mahjrdmat-classic-gr-round-mahjong-mat-for-table",
-   "img": "https://cdn.shopify.com/s/files/1/0703/0685/7037/files/Classic-GR_MahjRDMat_MAIN_LARGE_a9126171-660a-42f2-b8c0-c4a7e9e44dae.jpg?v=1796828146",
-   "album": false,
-   "ev": "recent",
-   "when": "2026-12-09",
-   "avail": true,
-   "pre": true,
-   "reshare": "30 sec: open the brand's IG post about Green Classic Collection 42in. Round Mahjong Mat for Table - Shipped Rolled → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (Green Classic Collection 42in. Round Mahjong Mat for Table - Shipped Rolled is new.)"
-  },
-  {
-   "brand": "Sweet Jojo Mahjong",
-   "domain": "sweetjojomahjong.com",
-   "handle": "mahjrdmat-folk-or-round-mahjong-mat-for-table",
-   "title": "Orange Folk Collection 42in. Round Mahjong Mat for Table - Shipped Rolled",
-   "kind": "mat",
-   "url": "https://sweetjojomahjong.com/products/mahjrdmat-folk-or-round-mahjong-mat-for-table",
-   "img": "https://cdn.shopify.com/s/files/1/0703/0685/7037/files/Folk-OR_MahjRDMat_MAIN_LARGE_863a1958-94d1-47e4-8e9d-15fd8a405cbf.jpg?v=1796828143",
-   "album": false,
-   "ev": "recent",
-   "when": "2026-12-09",
-   "avail": true,
-   "pre": true,
-   "reshare": "30 sec: open the brand's IG post about Orange Folk Collection 42in. Round Mahjong Mat for Table - Shipped Rolled → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (Orange Folk Collection 42in. Round Mahjong Mat for Table - Shipped Rolled is new.)"
-  },
-  {
-   "brand": "Sweet Jojo Mahjong",
-   "domain": "sweetjojomahjong.com",
-   "handle": "mahjrdmat-classic-pu-round-mahjong-mat-for-table",
-   "title": "Purple Classic Collection 42in. Round Mahjong Mat for Table - Shipped Rolled",
-   "kind": "mat",
-   "url": "https://sweetjojomahjong.com/products/mahjrdmat-classic-pu-round-mahjong-mat-for-table",
-   "img": "https://cdn.shopify.com/s/files/1/0703/0685/7037/files/Classic-PU_MahjRDMat_MAIN_LARGE_61c887d2-c35f-41ac-a685-10aca24e3120.jpg?v=1796828141",
-   "album": false,
-   "ev": "recent",
-   "when": "2026-12-09",
-   "avail": true,
-   "pre": true,
-   "reshare": "30 sec: open the brand's IG post about Purple Classic Collection 42in. Round Mahjong Mat for Table - Shipped Rolled → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (Purple Classic Collection 42in. Round Mahjong Mat for Table - Shipped Rolled is new.)"
-  },
-  {
-   "brand": "Sweet Jojo Mahjong",
-   "domain": "sweetjojomahjong.com",
-   "handle": "mahjrdmat-coastalparadise-bu-round-mahjong-mat-for-table",
-   "title": "Blue Coastal Paradise Collection 42in. Round Mahjong Mat for Table - Shipped Rolled",
-   "kind": "mat",
-   "url": "https://sweetjojomahjong.com/products/mahjrdmat-coastalparadise-bu-round-mahjong-mat-for-table",
-   "img": "https://cdn.shopify.com/s/files/1/0703/0685/7037/files/CoastalParadise-BU_MahjRDMat_MAIN_LARGE_cce90222-004d-4c31-b698-5de330ee7f7d.jpg?v=1796828136",
-   "album": false,
-   "ev": "recent",
-   "when": "2026-12-09",
-   "avail": true,
-   "pre": true,
-   "reshare": "30 sec: open the brand's IG post about Blue Coastal Paradise Collection 42in. Round Mahjong Mat for Table - Shipped Rolled → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (Blue Coastal Paradise Collection 42in. Round Mahjong Mat for Table - Shipped Rolled is new.)"
-  },
-  {
    "brand": "Bespoke Mahjong",
    "domain": "www.bespokemahjong.com",
    "handle": "coming-soon-midnight-garden",
@@ -6873,21 +7016,6 @@
    "avail": true,
    "pre": false,
    "reshare": "30 sec: open the brand's IG post about Folk & Flora Mahjong Mat → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (Folk & Flora Mahjong Mat is new.)"
-  },
-  {
-   "brand": "Let's Be Besties",
-   "domain": "letsbebesties.com",
-   "handle": "st-patricks-day-mahjong-mat-mahj-game-tabletop-31-5-inch",
-   "title": "St. Patrick's Day Mahjong Mat",
-   "kind": "mat",
-   "url": "https://letsbebesties.com/products/st-patricks-day-mahjong-mat-mahj-game-tabletop-31-5-inch",
-   "img": "https://cdn.shopify.com/s/files/1/0717/6178/9088/files/8895fa81-il_fullxfull.7647262156_ob97.jpg?v=1771299150",
-   "album": false,
-   "ev": "recent",
-   "when": "2026-12-09",
-   "avail": true,
-   "pre": false,
-   "reshare": "30 sec: open the brand's IG post about St. Patrick's Day Mahjong Mat → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (St. Patrick's Day Mahjong Mat is new.)"
   },
   {
    "brand": "Splash of Color",
@@ -7022,7 +7150,7 @@
   "www.bamletsmahjong.com": "ok 70 products",
   "www.bespokemahjong.com": "ok 327 products",
   "birdandbamboo.com": "ok 65 products",
-  "brittmillsdesign.com": "ok 793 products",
+  "brittmillsdesign.com": "ok 802 products",
   "www.charlestonmahjongclub.com": "ok 75 products",
   "www.hiphipmahjong.com": "ok 74 products",
   "www.letsmahj-on.com": "ok 100 products",
@@ -7051,7 +7179,7 @@
   "nolijune.com": "ok 66 products",
   "maisonmahj.com": "ok 45 products",
   "www.middleandmainmahjong.com": "ok 110 products",
-  "splashofcolorco.com": "ok 2223 products",
+  "splashofcolorco.com": "ok 2224 products",
   "www.mahjongbysi.com": "ok 2292 products",
   "rebeccaillustrated.com": "ok 1023 products",
   "talamahj.com": "ok 38 products",

@@ -4,39 +4,52 @@
  "this_week": [
   {
    "partner": true,
-   "urgency": "SOON",
-   "found": "2026-12-14T09:40",
+   "urgency": "NOW",
+   "found": "2026-12-16T13:45",
    "date": "2026-12-16",
    "day": "Wed 12/16",
-   "time": "Wed 12/16 10am CT",
+   "time": "LIVE since 10am CT",
    "brand": "Oh My Mahjong",
    "restock": true,
    "tag": "tiles",
-   "what": "The LoveShackFancy x Oh My Mahjong collection is coming back in stock Wednesday 12/16 at 10am CT. Set your alarms!",
-   "buy": "https://www.ohmymahjong.com/collections/loveshackfancy-x-omm",
+   "what": "The LoveShackFancy x Oh My Mahjong collection is back in stock now: LSF Coquette tiles and the LSF Fleur mat, live since 10am CT Wednesday 12/16.",
+   "buy": "https://www.ohmymahjong.com/products/loveshackfancy-coquette-mahjong-tiles",
    "url": "https://www.ohmymahjong.com/collections/loveshackfancy-x-omm",
-   "source": "IG reel",
-   "source_kind": "social",
+   "source": "store + OMM email 12/16",
+   "source_kind": "store",
    "source_link": "https://www.instagram.com/reel/Dg7nli2yj83/",
-   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/omm-loveshackfancy-restock/reel-thumb-2026-12-14.jpg"
+   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/omm-loveshackfancy-restock/reel-thumb-2026-12-14.jpg",
+   "history": [
+    {
+     "found": "2026-12-14T09:40",
+     "what": "The LoveShackFancy x Oh My Mahjong collection is coming back in stock Wednesday 12/16 at 10am CT. Set your alarms!"
+    }
+   ],
+   "new": false
   },
   {
    "partner": true,
-   "found": "2026-12-15T13:50",
+   "found": "2026-12-16T13:45",
    "urgency": "NOW",
    "date": "2026-12-16",
    "day": "Wed 12/16",
-   "time": "Wed 12/16 10am CT",
+   "time": "LIVE since 10am CT",
    "brand": "Miss Mahjong",
    "tag": "tiles",
    "restock": true,
-   "what": "The Mini Miss Out Of Office travel bundle restocks Wednesday 12/16 at 10am CT. Set your alarms!",
+   "what": "The Mini Miss Out Of Office travel bundle is back in stock now, live since 10am CT Wednesday 12/16.",
    "buy": "https://missmahjong.com/products/mini-miss-out-of-office-travel-mahjong-bundle",
    "url": "https://missmahjong.com/products/mini-miss-out-of-office-travel-mahjong-bundle",
    "img": "https://cdn.shopify.com/s/files/1/0653/2294/2602/files/Cover-OOOTropicsTravel.png?v=1786994287",
-   "source": "IG carousel",
-   "source_kind": "social",
-   "source_link": "https://www.instagram.com/p/Dg-XndUGz9I/"
+   "source": "email + store",
+   "source_kind": "store",
+   "source_link": "https://www.instagram.com/p/Dg-XndUGz9I/",
+   "history": [
+    {
+     "found": "2026-12-15T13:50",
+     "what": "The Mini Miss Out Of Office travel bundle restocks Wednesday 12/16 at 10am CT. Set your alarms!"
+    }
+   ]
   },
   {
    "partner": true,
@@ -430,6 +443,58 @@
    "source_link": "https://www.instagram.com/stories/mahj_mood/",
    "action": "IG story Tue 12/15 evening ET: 'MAHJ IN BLOOM Mat that restocks tomorrow'. No product photo yet; check store for the product page.",
    "img": "https://cdn.shopify.com/s/files/1/0944/7712/3887/files/9FEA95C6-E5DC-47B3-A3CE-7CF590CBC45B.jpg?v=1777567492"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-16T13:45",
+   "date": "2026-12-16",
+   "day": "Wed 12/16",
+   "time": "LIVE now",
+   "brand": "Miss Mahjong",
+   "tag": "tiles",
+   "new": true,
+   "what": "Miss Darling in Tortoise, a new full-size tile set with a blonde tortoise back, is in stock and ready to ship.",
+   "buy": "https://missmahjong.com/products/miss-darling-mahjong-tile-set-tortoise",
+   "url": "https://missmahjong.com/products/miss-darling-mahjong-tile-set-tortoise",
+   "img": "https://cdn.shopify.com/s/files/1/0653/2294/2602/files/Darling-Blonde-Tortoise-Mahjong-Tiles-grandmillenial-feminine-girlie-cute-needlepoint-bows-vintage-2.jpg?v=1797438162",
+   "source": "Miss Mahjong email 12/16",
+   "source_kind": "email"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-16T13:45",
+   "date": "2026-12-16",
+   "day": "Wed 12/16",
+   "time": "LIVE now",
+   "brand": "Bam Bird Boutique",
+   "tag": "mat",
+   "restock": true,
+   "what": "The Vegan Leather Mahjong Mat in Gold (with storage tube) is back in stock.",
+   "buy": "https://www.bambirdboutique.com/products/origami-leather-mat",
+   "url": "https://www.bambirdboutique.com/products/origami-leather-mat",
+   "img": "https://cdn.shopify.com/s/files/1/0783/7237/2789/files/BamBird_Gold_Mat-8.jpg?v=1768432537",
+   "source": "store",
+   "source_kind": "store"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-16T13:45",
+   "date": "2026-12-16",
+   "day": "Wed 12/16",
+   "time": "LIVE now",
+   "brand": "Mahjong by SI",
+   "tag": "mat",
+   "new": true,
+   "what": "The Midweek Drop is seven new mats: Delphine, Cecily, Felicity, Beatrice, Rosalie, Odette and Sylvie, with vintage china florals and scalloped edges, in neoprene or leatherette.",
+   "buy": "https://www.mahjongbysi.com/products/rts-os261211-11076-2",
+   "url": "https://www.instagram.com/p/DhA462_G30r/",
+   "source": "IG post 12/16 10:08am ET",
+   "source_link": "https://www.instagram.com/p/DhA462_G30r/",
+   "source_kind": "social",
+   "img": "https://cdn.shopify.com/s/files/1/0688/5182/6771/files/download_56669e84-dc33-493d-bd26-ccefed81d9c6.png?v=1795675246"
   }
  ],
  "coming_soon": [
@@ -7832,7 +7897,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-16T09:40",
+ "updated": "2026-12-16T13:45",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
