@@ -25,6 +25,16 @@ def run(jobs):
         t = last(ref,p)
         if t is None: rows.append((j,p,"no history","RED (no output ever)")); continue
         age = (now - dt.datetime.fromtimestamp(t,dt.timezone.utc)).total_seconds()/3600
+        if j.startswith("Indexing ledger"):
+            # Dec 16: the indexing sitting runs only on the 1st-10th and Mondays, 3:47pm ET (trig_01SsXN6bb2PkhD2VTYCDTEdL), so a plain 30h
+            # window went RED every Wednesday with nothing due. Window = hours since the latest scheduled sitting + 6h grace.
+            from zoneinfo import ZoneInfo
+            et = now.astimezone(ZoneInfo("America/New_York")); d = et
+            for _ in range(40):
+                slot = d.replace(hour=15, minute=47, second=0, microsecond=0)
+                if slot <= et and (slot.day <= 10 or slot.weekday() == 0): break
+                d -= dt.timedelta(days=1)
+            w = round((et - slot).total_seconds()/3600 + 6)
         rows.append((j,p,f"{age:.0f}h ago", "GREEN" if age<=w else f"RED (window {w}h)"))
     return rows
 if "--selftest" in sys.argv:
