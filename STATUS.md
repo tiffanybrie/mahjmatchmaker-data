@@ -1,0 +1,1 @@
+- 2026-12-16 18:25Z SWEEP (Opus): 7 scripts ran; Red 0/7; ten-q 9/10 (Q10 money stale, laptop); 4 laptop tasks suspended device_absent, Google report Dec 16 missing -> PASTE-FOR-MAIN; Bloomjong still not onboarded.

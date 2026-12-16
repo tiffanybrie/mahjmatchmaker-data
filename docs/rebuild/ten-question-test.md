@@ -1,4 +1,4 @@
-# Ten-question test, 2026-12-16 14:24 UTC: 9 of 10 answered from the ledgers
+# Ten-question test, 2026-12-16 18:25 UTC: 8 of 10 answered from the ledgers
 
 1. PASS: Is Averill's code live?
    page live=True, code on page=True, verified December 10, 2026
@@ -15,10 +15,10 @@
 7. PASS: How many unfinished products are older than 24 hours?
    63 unfinished older than 24h
 8. PASS: Can I request indexing right now, and when is the next slot?
-   Indexing slots at Wed Dec 16 9:24AM ET: 0 of 11 in use, 11 free.
+   Indexing slots at Wed Dec 16 1:25PM ET: 0 of 11 in use, 11 free.
 9. PASS: Which scheduled jobs did not produce output today?
-   1 of 7 tracked jobs red today
-10. PASS: What did we earn yesterday, orders and dollars?
-   Mon Dec 14: 45 orders / $952.93 (all amounts known) (read from 2026-12-15.md; a daily written line, not yet a ledger with per-brand rows or the '+ ?' split)
+   0 of 7 tracked jobs red today
+10. FAIL: What did we earn yesterday, orders and dollars?
+   stale: newest closed day is Mon Dec 14 but it should be Tue Dec 15 by now (report 2026-12-15.md)
 
 Switch-over needs 10 of 10. Each FAIL names the ledger column still to build.
