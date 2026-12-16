@@ -6297,7 +6297,7 @@
    "brand": "Lemondrop Mahjong Co.",
    "partner": true,
    "approved": null,
-   "hidden": false,
+   "hidden": true,
    "tag": "sale",
    "what": "Merry Magnolia Mat is $65 (regularly $80) through Dec 15 at noon MT.",
    "day": "Wed 12/9",
@@ -7463,7 +7463,8 @@
    "buy": "https://charlestonmahjongclub.com",
    "approved": true,
    "ends": "2026-12-15",
-   "moved_why": "Dec 8 Tiffany: a daily-surprise promotion is a sale, not a new drop"
+   "moved_why": "Dec 8 Tiffany: a daily-surprise promotion is a sale, not a new drop",
+   "hidden": true
   },
   {
    "brand": "Let's Be Besties",
@@ -7731,7 +7732,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-15T18:30",
+ "updated": "2026-12-16T00:10",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
