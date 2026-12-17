@@ -53,23 +53,6 @@
   },
   {
    "partner": true,
-   "found": "2026-12-15T13:50",
-   "urgency": "NOW",
-   "date": "2026-12-16",
-   "day": "Wed 12/16",
-   "time": "Wed 12/16 5pm PT",
-   "brand": "Virora Mahjong",
-   "tag": "mat",
-   "new": true,
-   "what": "Three new mats, Aperisse, Nacrine and Citrelia ($45 each), are in stock Wednesday 12/16 at 5pm PT. They are waterproof and non-slip, and join the Pearl White and Jade Green magnetic acrylic racks.",
-   "buy": "https://www.viroramahjong.com/products/aperisse",
-   "url": "https://www.viroramahjong.com/products/aperisse",
-   "source": "IG reel",
-   "source_kind": "social",
-   "source_link": "https://www.instagram.com/reel/Dg-hCnjCYNQ/"
-  },
-  {
-   "partner": true,
    "urgency": "NOW",
    "found": "2026-11-30T13:50",
    "day": "Mon 11/30",
@@ -1186,6 +1169,23 @@
   }
  ],
  "just_dropped": [
+  {
+   "partner": true,
+   "found": "2026-12-16T20:12",
+   "urgency": "NOW",
+   "date": "2026-12-16",
+   "day": "Wed 12/16",
+   "time": "LIVE now (since 5pm PT)",
+   "brand": "Virora Mahjong",
+   "tag": "mat",
+   "new": true,
+   "what": "Three new mats, Aperisse, Nacrine and Citrelia ($45 each), are in stock now. They are waterproof and non-slip.",
+   "buy": "https://www.viroramahjong.com/products/aperisse",
+   "url": "https://www.viroramahjong.com/products/aperisse",
+   "source": "IG reel",
+   "source_kind": "store",
+   "source_link": "https://www.instagram.com/reel/Dg-hCnjCYNQ/"
+  },
   {
    "partner": true,
    "urgency": "NOW",
@@ -8003,7 +8003,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-16T18:27",
+ "updated": "2026-12-16T20:12",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
