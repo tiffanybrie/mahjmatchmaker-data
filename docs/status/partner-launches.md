@@ -1,13 +1,29 @@
-# Partner launches & restocks (2026-12-17 14:24 UTC)
+# Partner launches & restocks (2026-12-17 18:24 UTC)
 
-## Since last run: 4 to act on
-- **RESTOCK** Let's Mahj On · Let's Wander! (tiles) · Default Title · https://www.letsmahj-on.com/products/lets-wander-tile-set
-- **NEW** Noli June · The Country Club Set – Mahjong Tiles: Winning White (tiles) · https://nolijune.com/products/the-country-club-set-mahjong-tiles-winning-white
-- **NEW** Splash of Color · Doxie Cabana Club Snow Bird Beachy Dachshund American Engraved Mahjong Tiles  4 Layer (tiles) · https://splashofcolorco.com/products/doxie-cabana-club-snow-bird-beachy-dachshund-american-engraved-mahjong-tiles-4-layer
-- **NEW** Splash of Color · Doxie Cabana Club Beachy Dachshund American Engraved Mahjong Tiles  4Layer Green Cheetah (tiles) · https://splashofcolorco.com/products/doxie-cabana-club-beachy-dachshund-american-engraved-mahjong-tiles-4layer-green-cheetah
+## Since last run: 13 to act on
+- **RESTOCK** Anders Ruff · Garden Hydrangea Mahjong Mat (mat) · Default Title · https://shop.andersruff.com/products/garden-hydrangea-mahjong-mat
+- **RESTOCK** Anders Ruff · Tartan Tidings Mahjong Mat (mat) · Default Title · https://shop.andersruff.com/products/tartan-tidings-mahjong-mat
+- **NEW** Mac + Miller Mahjong · Ember Fire Mahjong Tile Set: Heirloom Collection | Classic Ivory (tiles) · https://www.macandmillermahjong.com/products/ember-fire-mahjong-tile-set-heirloom-collection-fire-fortune-copy
+- **RESTOCK** Mini Mahjer · The Complete Travel Bundle: Ski Edition (travel tiles) · Floral · https://minimahjer.com/products/ski-travel-bundle
+- **RESTOCK** Mini Mahjer · The Complete Travel Bundle: Beach Edition (travel tiles) · Floral · https://minimahjer.com/products/beach-travel-bundle
+- **RESTOCK** Maison Mahj · Empire State of Mahj Tile Set (tiles) · Default Title · https://maisonmahj.com/products/empire-state-of-mahj-tile-set
+- **RESTOCK** Maison Mahj · La Vie en Mahj Tile Set (tiles) · Default Title · https://maisonmahj.com/products/la-vie-en-mahj-the-complete-paris-mahjong-tile-set
+- **NEW** Splash of Color · Doxie Summer Days Beachy Vibe Mahjong Mat Sleek Surface (mat) · https://splashofcolorco.com/products/doxie-summer-days-beachy-vibe-mahjong-mat-sleek-surface
+- **NEW** Splash of Color · Long Dog The Doxie Days, Beachy Dachshund Mahjong Mat Sleek Surface (mat) · https://splashofcolorco.com/products/long-dog-the-doxie-days-beachy-dachshund-mahjong-mat-sleek-surface
+- **NEW** Splash of Color · Doxie Cabana Club Pink Polka Dot Dachshund Dog Engraved American Mahjong Tiles  4 Layer (tiles) · https://splashofcolorco.com/products/doxie-cabana-club-pink-polka-dot-dachshund-dog-engraved-american-mahjong-tiles-4-layer
+- **NEW** Splash of Color · Doxie Cabana Club Dachshund Dog  Engraved American Mahjong Tiles  4 Layer Ride The Wave (tiles) · https://splashofcolorco.com/products/doxie-cabana-club-dachshund-dog-engraved-american-mahjong-tiles-4-layer-ride-the-wave
+- **NEW** Splash of Color · Doxie Cabana Club Dachshund Dog American Engraved Mahjong Tiles  4 Layer Pink Harlequin (tiles) · https://splashofcolorco.com/products/doxie-cabana-club-dachshund-dog-american-engraved-mahjong-tiles-4-layer-pink-harlequin
+- **NEW** Splash of Color · Doxie Cabana Club Coastal Blue Dachshund Dog American Engraved Mahjong Tiles  4 Layer (tiles) · https://splashofcolorco.com/products/doxie-cabana-club-coastal-blue-dachshund-dog-american-engraved-mahjong-tiles-4-layer
 
 ## Created/published in the last 7 days (tiles, mats, racks)
+- 2026-12-17 · Mac + Miller Mahjong · Ember Fire Mahjong Tile Set: Heirloom Collection | Classic Ivory (tiles) · NOT available · https://www.macandmillermahjong.com/products/ember-fire-mahjong-tile-set-heirloom-collection-fire-fortune-copy
 - 2026-12-17 · Noli June · The Country Club Set – Mahjong Tiles: Winning White (tiles) · available · https://nolijune.com/products/the-country-club-set-mahjong-tiles-winning-white
+- 2026-12-17 · Splash of Color · Doxie Summer Days Beachy Vibe Mahjong Mat Sleek Surface (mat) · available · https://splashofcolorco.com/products/doxie-summer-days-beachy-vibe-mahjong-mat-sleek-surface
+- 2026-12-17 · Splash of Color · Long Dog The Doxie Days, Beachy Dachshund Mahjong Mat Sleek Surface (mat) · available · https://splashofcolorco.com/products/long-dog-the-doxie-days-beachy-dachshund-mahjong-mat-sleek-surface
+- 2026-12-17 · Splash of Color · Doxie Cabana Club Pink Polka Dot Dachshund Dog Engraved American Mahjong Tiles  4 Layer (tiles) · NOT available · https://splashofcolorco.com/products/doxie-cabana-club-pink-polka-dot-dachshund-dog-engraved-american-mahjong-tiles-4-layer
+- 2026-12-17 · Splash of Color · Doxie Cabana Club Dachshund Dog  Engraved American Mahjong Tiles  4 Layer Ride The Wave (tiles) · available · https://splashofcolorco.com/products/doxie-cabana-club-dachshund-dog-engraved-american-mahjong-tiles-4-layer-ride-the-wave
+- 2026-12-17 · Splash of Color · Doxie Cabana Club Dachshund Dog American Engraved Mahjong Tiles  4 Layer Pink Harlequin (tiles) · available · https://splashofcolorco.com/products/doxie-cabana-club-dachshund-dog-american-engraved-mahjong-tiles-4-layer-pink-harlequin
+- 2026-12-17 · Splash of Color · Doxie Cabana Club Coastal Blue Dachshund Dog American Engraved Mahjong Tiles  4 Layer (tiles) · available · https://splashofcolorco.com/products/doxie-cabana-club-coastal-blue-dachshund-dog-american-engraved-mahjong-tiles-4-layer
 - 2026-12-17 · Splash of Color · Doxie Cabana Club Snow Bird Beachy Dachshund American Engraved Mahjong Tiles  4 Layer (tiles) · available · https://splashofcolorco.com/products/doxie-cabana-club-snow-bird-beachy-dachshund-american-engraved-mahjong-tiles-4-layer
 - 2026-12-17 · Splash of Color · Doxie Cabana Club Beachy Dachshund American Engraved Mahjong Tiles  4Layer Green Cheetah (tiles) · available · https://splashofcolorco.com/products/doxie-cabana-club-beachy-dachshund-american-engraved-mahjong-tiles-4layer-green-cheetah
 - 2026-12-16 · Sweet Jojo Mahjong · Nature Toile Collection Mahjong Mat for Table - Shipped Rolled (mat) · available · https://sweetjojomahjong.com/products/mahjmat-naturetoile-tp-gr-mahjong-mat-for-table
@@ -63,7 +79,7 @@
 - 2026-12-13 · Splash of Color · Mademoiselle Frenchie Tea And Tiles Mahjong Women's Leather Kiss Lock Coin Purse (tiles) · available · https://splashofcolorco.com/products/mademoiselle-frenchie-tea-and-tiles-mahjong-womens-leather-kiss-lock-coin-purse
 - 2026-12-13 · Splash of Color · Mademoiselle Frenchie Tea, Tiles & Pearls Mahjong  French Bulldog Engraved American Mahjong Tiles  4 Layer (tiles) · available · https://splashofcolorco.com/products/mademoiselle-frenchie-tea-tiles-pearls-mahjong-french-bulldog-engraved-american-mahjong-tiles-4-layer
 - 2026-12-13 · Splash of Color · Mademoiselle Frenchie Tea, Tiles & Pearls Mahjong Mat Sleek Surface (mat) · available · https://splashofcolorco.com/products/mademoiselle-frenchie-tea-tiles-pearls-mahjong-mat-sleek-surface
-- 2026-12-12 · Mahjong Studios · Christmas Mahjong Set – Christmas Kiss | Mahjong Studios (tiles) · available · https://mahjongstudios.com/products/christmas-kiss-american-mahjong-tile-set-160-tiles-red-bundle
+- 2026-12-12 · Mahjong Studios · Christmas Mahjong Set – Christmas Kiss | Mahjong Studios (tiles) · NOT available · https://mahjongstudios.com/products/christmas-kiss-american-mahjong-tile-set-160-tiles-red-bundle
 - 2026-12-12 · Splash of Color · The Palm & Vine Winery Club Mahjong Mat Sleek Surface (mat) · available · https://splashofcolorco.com/products/the-palm-vine-winery-club-mahjong-mat-sleek-surface
 - 2026-12-12 · Splash of Color · The Palm & Vine Club Earthy Botanical Engraved American Mahjong Tiles (tiles) · available · https://splashofcolorco.com/products/the-palm-vine-club-earthy-botanical-engraved-american-mahjong-tiles
 - 2026-12-12 · Splash of Color · Pardon My French Pastries Square Mahjong Tablecloth Dining Cover (mat) · available · https://splashofcolorco.com/products/pardon-my-french-pastries-square-mahjong-tablecloth-dining-cover
@@ -479,13 +495,12 @@
 - 2026-12-10 · Mahjong by SI · Mahjong by SI™ Red Clay Saturday (mat) · available · https://www.mahjongbysi.com/products/red-clay-saturday-mahjong-mat
 - 2026-12-10 · Mahjong by SI · Mahjong by SI™ Wasatch in Watercolor (mat) · available · https://www.mahjongbysi.com/products/wasatch-in-watercolor-mahjong-mat
 - 2026-12-10 · Mahjong by SI · Mahjong by SI™ High Desert Huddle (mat) · available · https://www.mahjongbysi.com/products/high-desert-huddle-mahjong-mat
-- 2026-12-10 · Rebecca Illustrated · APRÉS-MAHJONG MAT (mat) · available · https://rebeccaillustrated.com/products/apres-mahjong-mat
 
 ## Stores
 - amahjline.com: ok 37 products
 - birdandbamboo.com: ok 65 products
 - birdbamtiles.com: ok 21 products
-- brittmillsdesign.com: ok 806 products
+- brittmillsdesign.com: ok 802 products
 - lemondropmahjongco.com: ok 22 products
 - letsbebesties.com: ok 838 products
 - mahjandvine.com: ok 22 products
@@ -506,7 +521,7 @@
 - shop.andersruff.com: ok 172 products
 - shop.brewtifully.com: ok 653 products
 - soireeallday.co: not checkable (not Shopify or blocked)
-- splashofcolorco.com: ok 2208 products
+- splashofcolorco.com: ok 2218 products
 - spools.com: ok 101 products
 - sundaymahjong.com: ok 88 products
 - sweetjojomahjong.com: ok 115 products
@@ -518,13 +533,13 @@
 - www.averillmahjong.com: ok 7 products
 - www.bambirdboutique.com: ok 117 products
 - www.bamletsmahjong.com: ok 70 products
-- www.bespokemahjong.com: ok 327 products
+- www.bespokemahjong.com: ok 326 products
 - www.charlestonmahjongclub.com: ok 75 products
-- www.fait-a-main.com: not checkable (not Shopify or blocked)
+- www.fait-a-main.com: ok 43 products
 - www.hiphipmahjong.com: ok 74 products
-- www.letsmahj-on.com: ok 100 products
-- www.macandmillermahjong.com: ok 42 products
-- www.mahjongbysi.com: ok 2292 products
+- www.letsmahj-on.com: ok 101 products
+- www.macandmillermahjong.com: ok 43 products
+- www.mahjongbysi.com: ok 2293 products
 - www.middleandmainmahjong.com: ok 110 products
 - www.ohmymahjong.com: ok 246 products
 - www.viroramahjong.com: ok 49 products

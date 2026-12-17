@@ -1,7 +1,89 @@
 {
  "week_label": "Week of Sun Nov 22 – Sat Nov 28",
- "this_week": [],
+ "this_week": [
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-17T13:40",
+   "date": "2026-12-18",
+   "day": "Fri 12/18",
+   "time": "Fri 12/18 (no time given)",
+   "brand": "Britt Mills",
+   "tag": "mat",
+   "restock": true,
+   "what": "Neoprene mat restock Friday 12/18. Britt Mills' email previews which designs are in it.",
+   "buy": "https://brittmillsdesign.com/collections/neoprene-mahjong-mats",
+   "url": "https://brittmillsdesign.com/collections/neoprene-mahjong-mats",
+   "source": "Britt Mills email Thu 12/17 1:45pm ET",
+   "source_kind": "email"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-17T12:55",
+   "date": "2026-12-17",
+   "day": "Thu 12/17",
+   "time": "Tonight 7pm CT / 8pm ET",
+   "brand": "Mahj Mood",
+   "tag": "mat",
+   "new": true,
+   "what": "The Mahj Mood mat collab with Mahjong & Mulligans (golf-themed) drops tonight, Thu 12/17, at 7pm CT / 8pm ET.",
+   "buy": "https://mahjmood.com",
+   "url": "https://mahjmood.com",
+   "source": "IG story",
+   "source_kind": "social",
+   "source_link": "https://www.instagram.com/stories/mahj_mood/",
+   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/mahj-mood-mulligans-collab/story-12-17.png",
+   "history": [
+    {
+     "found": "2026-12-14T12:55",
+     "what": "Mahj Mood teased a collab with Mahjong & Mulligans, a golf-themed design. No name or date yet."
+    }
+   ]
+  }
+ ],
  "coming_soon": [
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-17T12:55",
+   "date": "2026-12-18",
+   "day": "Fri 12/18",
+   "time": "Fri 12/18 10am CT",
+   "brand": "Mahj Mood",
+   "tag": "racks",
+   "new": true,
+   "what": "Luxe Opaline racks, a surprise drop inspired by @themahjere's Opaline tiles, arrive Fri 12/18 at 10am CT.",
+   "buy": "https://mahjmood.com",
+   "url": "https://mahjmood.com",
+   "source": "IG story",
+   "source_kind": "social",
+   "source_link": "https://www.instagram.com/stories/mahj_mood/",
+   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/mahj-mood-opaline-racks/story-12-17.png"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-17T13:40",
+   "date": "2026-12-19",
+   "day": "Sat 12/19",
+   "time": "Sat 12/19 (no time given)",
+   "brand": "Mac + Miller Mahjong",
+   "tag": "tiles",
+   "new": true,
+   "what": "Ember Fire is back with a fresh face: Classic Ivory faces and traditional dragons drop Sat 12/19. The Classic Ivory listing is already on their site (not yet open to order). Mac + Miller also gave a first look at Mardi Gras 2.0.",
+   "buy": "https://www.macandmillermahjong.com/products/ember-fire-mahjong-tile-set-heirloom-collection-fire-fortune-copy",
+   "url": "https://www.macandmillermahjong.com/products/ember-fire-mahjong-tile-set-heirloom-collection-fire-fortune-copy",
+   "source": "Mac + Miller email Thu 12/17 2:04pm ET + store",
+   "source_kind": "email",
+   "img": "https://cdn.shopify.com/s/files/1/0957/7991/4038/files/IMG_2902.heic?v=1797484625",
+   "history": [
+    {
+     "found": "2026-12-17T12:55",
+     "what": "Mac + Miller said a new style, Solid Ivory with Ember Tortoise Traditional Dragons, had arrived. Listing coming soon, no date yet."
+    }
+   ]
+  },
   {
    "partner": true,
    "found": "2026-12-17T09:45",
@@ -36,23 +118,6 @@
    "source_kind": "social",
    "source_link": "https://www.instagram.com/stories/mahj_mood/",
    "what": "Mahj Mood is working on a new set of ivory tiles and asked fans how thick they should be. No name or date yet."
-  },
-  {
-   "partner": true,
-   "urgency": "LATER",
-   "found": "2026-12-14T12:55",
-   "date": "",
-   "day": "",
-   "time": "No date yet",
-   "brand": "Mahj Mood",
-   "new": true,
-   "tag": "collab",
-   "buy": "https://mahjmood.com",
-   "url": "https://mahjmood.com",
-   "source": "IG story",
-   "source_kind": "social",
-   "source_link": "https://www.instagram.com/stories/mahj_mood/",
-   "what": "Mahj Mood teased a collab with Mahjong & Mulligans, a golf-themed design. No name or date yet."
   },
   {
    "partner": true,
@@ -554,6 +619,40 @@
   }
  ],
  "just_dropped": [
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-17T13:40",
+   "date": "2026-12-17",
+   "day": "Thu 12/17",
+   "time": "LIVE now",
+   "brand": "Anders Ruff",
+   "tag": "mat",
+   "restock": true,
+   "what": "The Garden Hydrangea mahjong mat is back in stock.",
+   "buy": "https://shop.andersruff.com/products/garden-hydrangea-mahjong-mat",
+   "url": "https://shop.andersruff.com/products/garden-hydrangea-mahjong-mat",
+   "source": "store",
+   "source_kind": "store",
+   "img": "https://cdn.shopify.com/s/files/1/0593/2200/7719/files/Garden-Hydrangea-Mahjong-Mat.jpg?v=1785524054"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-17T13:40",
+   "date": "2026-12-17",
+   "day": "Thu 12/17",
+   "time": "LIVE now",
+   "brand": "Mini Mahjer",
+   "tag": "tiles",
+   "restock": true,
+   "what": "The Complete Travel Bundles in the Ski Edition and the Beach Edition are back in stock.",
+   "buy": "https://minimahjer.com/products/ski-travel-bundle",
+   "url": "https://minimahjer.com/products/ski-travel-bundle",
+   "source": "store",
+   "source_kind": "store",
+   "img": "https://cdn.shopify.com/s/files/1/0715/2808/7772/files/mini-mahjer-complete-travel-bundle-ski-edition.png?v=1789532002"
+  },
   {
    "partner": true,
    "found": "2026-12-16T20:12",
@@ -1802,7 +1901,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-17T09:45",
+ "updated": "2026-12-17T13:45",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
@@ -1820,6 +1919,15 @@
  ],
  "_order_note": "`order` (Nov 22 2026) sorts brand cards inside a section, low first; items without it are 50 and keep the builder's usual order. Black Friday: 11-19 = MAHJMATCH works on top of the sale, 21-29 = not confirmed yet, 31-39 = the brand has no working MAHJMATCH code yet, 90 = the sale does not stack with MAHJMATCH (bottom). Give every new Black Friday item one of these.",
  "auto": [
+  {
+   "date": "2026-12-17",
+   "brand": "Maison Mahj",
+   "partner": true,
+   "kind": "preorder",
+   "what": "A New York state of mahj.\n\nEmpire State of Mahj makes a limited return. Inspired by the city that never sleeps, made for the tables you never want to leave.\n\nAv",
+   "url": "https://www.instagram.com/p/DhDUPz2j9FP/",
+   "src": "instagram"
+  },
   {
    "date": "2026-12-17",
    "brand": "Noli June",
@@ -1858,6 +1966,15 @@
   },
   {
    "date": "2026-12-16",
+   "brand": "Rebecca Illustrated",
+   "partner": true,
+   "kind": "sale",
+   "what": "Day 5 of our holiday sale is 30% off mahjong mats! This one’s for the friend who’s always texting “Who can play Thursday?” and somehow has the table set and dri",
+   "url": "https://www.instagram.com/p/DhA1PDljc0V/",
+   "src": "instagram"
+  },
+  {
+   "date": "2026-12-16",
    "brand": "The Mahjong House",
    "partner": true,
    "kind": "launch",
@@ -1881,6 +1998,15 @@
    "kind": "sale",
    "what": "Day 4 of our holiday sale is buy one, get one free on watercolor prints! \n\nGive your sister a little piece of the town you grew up in ❤️ send your best friend a",
    "url": "https://www.instagram.com/p/Dg-McS_jf9J/",
+   "src": "instagram"
+  },
+  {
+   "date": "2026-12-15",
+   "brand": "Soirée All Day",
+   "partner": true,
+   "kind": "sale",
+   "what": "A little love for one of my very favorite Lowcountry spots. ❤️\n\nIf you’ve never been to humgrocery in Rockville (on Wadmalaw Island), you’re in for a treat. Thi",
+   "url": "https://www.instagram.com/reel/Dg_FkhuPzNa/",
    "src": "instagram"
   },
   {
@@ -2019,33 +2145,6 @@
    "src": "instagram"
   },
   {
-   "date": "2026-12-10",
-   "brand": "Charleston Mahjong Club",
-   "partner": true,
-   "kind": "sale",
-   "what": "🎄 Day 7 of 12 Days of Mahj-mas at the Club!\n\nThe Hostess with the Mahj-est! 🎀\n\nCarry your mahj in style or gift the hostess who has it all! Enjoy 15% OFF all to",
-   "url": "https://www.instagram.com/p/DgxFvVexAwl/",
-   "src": "instagram"
-  },
-  {
-   "date": "2026-12-10",
-   "brand": "Rebecca Illustrated",
-   "partner": true,
-   "kind": "sale",
-   "what": "Good taste deserves a little extra. ✨\nFor two days only, enjoy up to $75 extra on us when you purchase a Rebecca Illustrated gift card.\nA gift for them (or your",
-   "url": "https://www.instagram.com/reel/DgxdqQ8B7LI/",
-   "src": "instagram"
-  },
-  {
-   "date": "2026-12-10",
-   "brand": "rebecca illustrated",
-   "partner": true,
-   "kind": "sale",
-   "what": "Good taste deserves a little extra. ✨\nFor two days only, enjoy up to $75 extra on us when you purchase a Rebecca Illustrated gift card.\nA gift for them (or your",
-   "url": "https://www.instagram.com/reel/DgxdqQ8B7LI/",
-   "src": "instagram"
-  },
-  {
    "partner": true,
    "urgency": "NOW",
    "found": "2026-12-10T13:53",
@@ -2134,8 +2233,8 @@
    "brand": "Splash of Color",
    "partner": true,
    "kind": "launch",
-   "what": "2 new listings: Doxie Cabana Club Snow Bird Beachy Dachshund American Engraved Mahjong Tiles  4 Layer; Doxie Cabana Club Beachy Dachshund American Engraved Mahjong Tiles  4Layer Green Cheetah",
-   "url": "https://splashofcolorco.com/products/doxie-cabana-club-snow-bird-beachy-dachshund-american-engraved-mahjong-tiles-4-layer",
+   "what": "8 new listings: Doxie Summer Days Beachy Vibe Mahjong Mat Sleek Surface; Long Dog The Doxie Days, Beachy Dachshund Mahjong Mat Sleek Surface; Doxie Cabana Club Pink Polka Dot Dachshund Dog Engraved American Mahjong Tiles  4 Layer; Doxie Cabana Club Dachshund Dog  Engraved American Mahjong Tiles  4 Layer Ride The Wave …",
+   "url": "https://splashofcolorco.com/products/doxie-summer-days-beachy-vibe-mahjong-mat-sleek-surface",
    "src": "store"
   },
   {
@@ -2222,9 +2321,9 @@
   "Bougie Mahjong",
   "Piper Chase Studios"
  ],
- "updatedAt": "2026-12-17T14:28:09+00:00",
+ "updatedAt": "2026-12-17T18:28:40+00:00",
  "sources": {
-  "store_run": "2026-12-17T14:24:29+00:00",
-  "ig_run": "2026-12-17T14:26:48.531154+00:00"
+  "store_run": "2026-12-17T18:24:42+00:00",
+  "ig_run": "2026-12-17T18:27:14.161945+00:00"
  }
 }

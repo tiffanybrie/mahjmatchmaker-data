@@ -2897,6 +2897,34 @@
    "affiliate": true,
    "priority": 3,
    "contentTiming": "Day of."
+  },
+  {
+   "id": "mac-miller-ember-fire-classic-ivory-dec19",
+   "brand": "Mac + Miller Mahjong",
+   "product": "Ember Fire Classic Ivory (ivory faces, traditional dragons) tile set",
+   "type": "launch",
+   "window": "Sat 12/19 (no time given)",
+   "status": "announced",
+   "source": "Brand email Dec 17 2:04pm ET + store listing",
+   "sourceUrl": "https://www.macandmillermahjong.com/products/ember-fire-mahjong-tile-set-heirloom-collection-fire-fortune-copy",
+   "album": false,
+   "affiliate": true,
+   "priority": 2,
+   "contentTiming": "Day of."
+  },
+  {
+   "id": "britt-mills-neoprene-restock-dec18",
+   "brand": "Britt Mills",
+   "product": "Neoprene mat restock",
+   "type": "restock",
+   "window": "Fri 12/18 (no time given)",
+   "status": "announced",
+   "source": "Brand email Dec 17 1:45pm ET",
+   "sourceUrl": "https://brittmillsdesign.com",
+   "album": false,
+   "affiliate": true,
+   "priority": 3,
+   "contentTiming": "Day of."
   }
  ],
  "sources": {

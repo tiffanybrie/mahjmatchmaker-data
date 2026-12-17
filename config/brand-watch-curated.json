@@ -5,6 +5,22 @@
   {
    "partner": true,
    "urgency": "NOW",
+   "found": "2026-12-17T13:40",
+   "date": "2026-12-18",
+   "day": "Fri 12/18",
+   "time": "Fri 12/18 (no time given)",
+   "brand": "Britt Mills",
+   "tag": "mat",
+   "restock": true,
+   "what": "Neoprene mat restock Friday 12/18. Britt Mills' email previews which designs are in it.",
+   "buy": "https://brittmillsdesign.com/collections/neoprene-mahjong-mats",
+   "url": "https://brittmillsdesign.com/collections/neoprene-mahjong-mats",
+   "source": "Britt Mills email Thu 12/17 1:45pm ET",
+   "source_kind": "email"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
    "found": "2026-12-17T12:55",
    "date": "2026-12-17",
    "day": "Thu 12/17",
@@ -486,20 +502,26 @@
   },
   {
    "partner": true,
-   "urgency": "LATER",
-   "found": "2026-12-17T12:55",
-   "date": "",
-   "day": "",
-   "time": "No date yet",
+   "urgency": "NOW",
+   "found": "2026-12-17T13:40",
+   "date": "2026-12-19",
+   "day": "Sat 12/19",
+   "time": "Sat 12/19 (no time given)",
    "brand": "Mac + Miller Mahjong",
    "tag": "tiles",
    "new": true,
-   "what": "A new style, Solid Ivory with Ember Tortoise Traditional Dragons, has arrived. Listing coming soon. No date yet.",
-   "buy": "https://macandmillermahjong.com",
-   "url": "https://macandmillermahjong.com",
-   "source": "IG story",
-   "source_kind": "social",
-   "source_link": "https://www.instagram.com/stories/macmillermahjong/"
+   "what": "Ember Fire is back with a fresh face: Classic Ivory faces and traditional dragons drop Sat 12/19. The Classic Ivory listing is already on their site (not yet open to order). Mac + Miller also gave a first look at Mardi Gras 2.0.",
+   "buy": "https://www.macandmillermahjong.com/products/ember-fire-mahjong-tile-set-heirloom-collection-fire-fortune-copy",
+   "url": "https://www.macandmillermahjong.com/products/ember-fire-mahjong-tile-set-heirloom-collection-fire-fortune-copy",
+   "source": "Mac + Miller email Thu 12/17 2:04pm ET + store",
+   "source_kind": "email",
+   "img": "https://cdn.shopify.com/s/files/1/0957/7991/4038/files/IMG_2902.heic?v=1797484625",
+   "history": [
+    {
+     "found": "2026-12-17T12:55",
+     "what": "Mac + Miller said a new style, Solid Ivory with Ember Tortoise Traditional Dragons, had arrived. Listing coming soon, no date yet."
+    }
+   ]
   },
   {
    "partner": true,
@@ -1229,6 +1251,40 @@
   }
  ],
  "just_dropped": [
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-17T13:40",
+   "date": "2026-12-17",
+   "day": "Thu 12/17",
+   "time": "LIVE now",
+   "brand": "Anders Ruff",
+   "tag": "mat",
+   "restock": true,
+   "what": "The Garden Hydrangea mahjong mat is back in stock.",
+   "buy": "https://shop.andersruff.com/products/garden-hydrangea-mahjong-mat",
+   "url": "https://shop.andersruff.com/products/garden-hydrangea-mahjong-mat",
+   "source": "store",
+   "source_kind": "store",
+   "img": "https://cdn.shopify.com/s/files/1/0593/2200/7719/files/Garden-Hydrangea-Mahjong-Mat.jpg?v=1785524054"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-17T13:40",
+   "date": "2026-12-17",
+   "day": "Thu 12/17",
+   "time": "LIVE now",
+   "brand": "Mini Mahjer",
+   "tag": "tiles",
+   "restock": true,
+   "what": "The Complete Travel Bundles in the Ski Edition and the Beach Edition are back in stock.",
+   "buy": "https://minimahjer.com/products/ski-travel-bundle",
+   "url": "https://minimahjer.com/products/ski-travel-bundle",
+   "source": "store",
+   "source_kind": "store",
+   "img": "https://cdn.shopify.com/s/files/1/0715/2808/7772/files/mini-mahjer-complete-travel-bundle-ski-edition.png?v=1789532002"
+  },
   {
    "partner": true,
    "found": "2026-12-16T20:12",
@@ -8064,7 +8120,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-17T12:55",
+ "updated": "2026-12-17T13:45",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
