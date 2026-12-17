@@ -444,6 +444,24 @@
  "coming_soon": [
   {
    "partner": true,
+   "found": "2026-12-17T09:45",
+   "urgency": "SOON",
+   "date": "2026-12-19",
+   "day": "Sat 12/19",
+   "time": "This weekend (Sat 12/19 or Sun 12/20, no time given)",
+   "brand": "Mac + Miller Mahjong",
+   "tag": "tiles",
+   "new": true,
+   "what": "The Laissez Bon Temps Rouler Refresh Set is unveiled this weekend: refreshed designs with a new soap, fresh color on the winds, one joker and a redesigned crack suit. It mixes into the original set. Only four original sets are left.",
+   "buy": "https://macandmillermahjong.com",
+   "url": "https://www.instagram.com/p/DhCPgzPNwiD/",
+   "source": "IG post Wed 12/16",
+   "source_link": "https://www.instagram.com/p/DhCPgzPNwiD/",
+   "source_kind": "social",
+   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/mac-miller-laissez-refresh-teaser/teaser.jpg"
+  },
+  {
+   "partner": true,
    "urgency": "LATER",
    "found": "2026-12-14T12:55",
    "date": "",
@@ -8004,7 +8022,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-17T00:04",
+ "updated": "2026-12-17T09:45",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
