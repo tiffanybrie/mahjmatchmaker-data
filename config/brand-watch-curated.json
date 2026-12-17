@@ -5,6 +5,30 @@
   {
    "partner": true,
    "urgency": "NOW",
+   "found": "2026-12-17T12:55",
+   "date": "2026-12-17",
+   "day": "Thu 12/17",
+   "time": "Tonight 7pm CT / 8pm ET",
+   "brand": "Mahj Mood",
+   "tag": "mat",
+   "new": true,
+   "what": "The Mahj Mood mat collab with Mahjong & Mulligans (golf-themed) drops tonight, Thu 12/17, at 7pm CT / 8pm ET.",
+   "buy": "https://mahjmood.com",
+   "url": "https://mahjmood.com",
+   "source": "IG story",
+   "source_kind": "social",
+   "source_link": "https://www.instagram.com/stories/mahj_mood/",
+   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/mahj-mood-mulligans-collab/story-12-17.png",
+   "history": [
+    {
+     "found": "2026-12-14T12:55",
+     "what": "Mahj Mood teased a collab with Mahjong & Mulligans, a golf-themed design. No name or date yet."
+    }
+   ]
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
    "found": "2026-12-16T13:45",
    "date": "2026-12-16",
    "day": "Wed 12/16",
@@ -444,6 +468,41 @@
  "coming_soon": [
   {
    "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-17T12:55",
+   "date": "2026-12-18",
+   "day": "Fri 12/18",
+   "time": "Fri 12/18 10am CT",
+   "brand": "Mahj Mood",
+   "tag": "racks",
+   "new": true,
+   "what": "Luxe Opaline racks, a surprise drop inspired by @themahjere's Opaline tiles, arrive Fri 12/18 at 10am CT.",
+   "buy": "https://mahjmood.com",
+   "url": "https://mahjmood.com",
+   "source": "IG story",
+   "source_kind": "social",
+   "source_link": "https://www.instagram.com/stories/mahj_mood/",
+   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/mahj-mood-opaline-racks/story-12-17.png"
+  },
+  {
+   "partner": true,
+   "urgency": "LATER",
+   "found": "2026-12-17T12:55",
+   "date": "",
+   "day": "",
+   "time": "No date yet",
+   "brand": "Mac + Miller Mahjong",
+   "tag": "tiles",
+   "new": true,
+   "what": "A new style, Solid Ivory with Ember Tortoise Traditional Dragons, has arrived. Listing coming soon. No date yet.",
+   "buy": "https://macandmillermahjong.com",
+   "url": "https://macandmillermahjong.com",
+   "source": "IG story",
+   "source_kind": "social",
+   "source_link": "https://www.instagram.com/stories/macmillermahjong/"
+  },
+  {
+   "partner": true,
    "found": "2026-12-17T09:45",
    "urgency": "SOON",
    "date": "2026-12-19",
@@ -476,23 +535,6 @@
    "source_kind": "social",
    "source_link": "https://www.instagram.com/stories/mahj_mood/",
    "what": "Mahj Mood is working on a new set of ivory tiles and asked fans how thick they should be. No name or date yet."
-  },
-  {
-   "partner": true,
-   "urgency": "LATER",
-   "found": "2026-12-14T12:55",
-   "date": "",
-   "day": "",
-   "time": "No date yet",
-   "brand": "Mahj Mood",
-   "new": true,
-   "tag": "collab",
-   "buy": "https://mahjmood.com",
-   "url": "https://mahjmood.com",
-   "source": "IG story",
-   "source_kind": "social",
-   "source_link": "https://www.instagram.com/stories/mahj_mood/",
-   "what": "Mahj Mood teased a collab with Mahjong & Mulligans, a golf-themed design. No name or date yet."
   },
   {
    "partner": true,
@@ -8022,7 +8064,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-17T09:45",
+ "updated": "2026-12-17T12:55",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
