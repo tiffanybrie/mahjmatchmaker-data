@@ -66,3 +66,4 @@ Not yet compiled: Nov 24 to Dec 2. Dec 3 lines marked UNCONFIRMED were logged as
 | 2026-12-15 01:10 | /maison-mahj-discount-code | indexing task | OK | no save (page as is, five spots December 3, 2026); never-indexed gap, no request since Dec 3; last crawl before: Dec 3 2:13pm |
 | 2026-12-15 01:11 | /the-mahjong-press-discount-code | indexing task | OK | no save (live page, December 10, 2026 x7 by curl); no request since Dec 3; last crawl before: Nov 30 6:15pm |
 | 2026-12-15 01:12 | /miss-mahjong-discount-code | indexing task | OK | no save (live page, December 1, 2026 x10 by curl; weekly re-date still due, Main hand edit); never-indexed alarm cleared; last crawl before: Dec 9 4:20am |
+| 2026-12-17 15:44 | /oh-my-mahjong-discount-code | indexing task | OK | Dec 17 3:39pm real edit (Emerald + Sorbet tiles, Birdie Green + Imperial mats, 7 date places December 17, 2026, curl-checked); last crawl before: Dec 15 1:07:31am. Slots check 0 of 11 before click. |
