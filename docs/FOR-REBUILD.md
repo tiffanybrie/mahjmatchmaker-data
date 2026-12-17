@@ -453,3 +453,5 @@ PASTE-FOR-MAIN.md read: last round is ROUND 7, already answered; no new rounds. 
 - BLOCKED: OMM + Mahji Mentors news on hq/now vip (asked Dec 9 11:38). Unblocker: any session with HQ write access (Main).
 - BLOCKED: paste the 4 album carousel code blocks in Squarespace and check "dating profile, slide" on each live page (asked Dec 11 22:14). Unblocker: Main with Chrome on her computer.
 Roll done: config/brand-watch-curated.json rolled to Dec 17, published, commit 1782a37. Tiffany not messaged (task rule).
+
+- 2026-12-17 (Main): money docs now carry `refunds: [{brand, order, amount, sale, at}]` (positive commission amounts, dated by the refund row's day, never subtracted from total/mtd). HQ renders them in renderReport (#repRefunds), renderGM and the day KPIs. Sales check should write this field on every run.

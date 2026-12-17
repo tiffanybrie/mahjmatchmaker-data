@@ -2216,3 +2216,5 @@ Tiffany: tabletop room images look AI, don't want them. Use the clean flat/aeria
 - 2026-12-17 12:50am: her Bam Bird screenshot filled Dec 15 x4 (+$35.10, now $1,263.42; still open: Bam! Let's x2, Mini Mahjer x1, Mahj Squad x1) and Dec 16 x7 (+$141.93, now $925.24 from 39 orders, CLOSED). mtd $14,985.94.
 - 2026-12-17 3:04am: her Bam! Let's screenshot filled Dec 15 x2 (#4706 $42.75, #4709 $13.95; +$56.70). Dec 15 now $1,320.12, open only for Mahj Squad x1 and Mini Mahjer x1 (ShopMy). mtd $15,042.64.
 - 2026-12-17 3:06am: her Mahj Squad screenshot: Dec 15 #4388 $17.55 (Dec 15 now $1,337.67, open only for Mini Mahjer x1 via ShopMy); also a Mahj Squad refund row Dec 14 3:10pm #4288 -$36.00 (noted on Dec 14, not subtracted on money tab; Payout Tracker should subtract). mtd $15,060.19.
+- 2026-12-17 3:12am Tiffany: refunds box next to "brands selling" on the affiliate report, "$X refunded", not in the day's total but prominent; every look (e.g. 30 days) shows sales and refunds side by side. Done 3:15am.
+- 2026-12-17 3:13am Tiffany: Mini Mahjer screenshot -> Dec 15 #27852 $22.14 (7:14pm). Dec 15 closed $1,359.81; mtd re-chained (Dec 16 mtd $15,082.33).
