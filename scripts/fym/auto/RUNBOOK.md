@@ -33,6 +33,10 @@ how the app looks or works. A change to the app's look or behaviour is not this 
 3. `python3 scripts/fym/auto/build.py`, then `bash scripts/fym/auto/gate.sh`. The gate rule is NO NEW FAILURE against the live build
    (gate_delta.py; live itself carries old failures). A NEW or GREW line caused by an added product: set that product `ok: false` with the
    gate line as the reason, rebuild, re-gate. Any other NEW line: BLOCKED.
+3a. RACK CUT-OUTS: if gate.sh stops with "RACK REVIEW" (exit 3), open /tmp/fymauto/racks.jpg with the Read tool. Every rack is drawn on
+   white and on navy: approve only when each cut-out has clean edges, no leftover background box, no missing rack parts. All clean:
+   `python3 builder/fym_rack_images.py /tmp/fymauto/gate-new-full --approve`. Any bad: set that rack `ok: false` ("rack cut-out not clean") in
+   decisions.json, rebuild, then approve the rest the same way. Re-run gate.sh.
 4. INDEPENDENT QA: start a subagent (Agent tool, general-purpose) that did not build it. Prompt: "Independent QA of the FYM auto release in
    /tmp/fymauto. Run `python3 /tmp/fymrepo/scripts/fym/auto/qa.py /tmp/fymauto/gate-new /tmp/fymauto/gate-live`, then open every PNG in
    /tmp/fymauto/qa with the Read tool and look: every added product shows a real photo of that product, the start screen and cards look

@@ -47,8 +47,16 @@ def _url_dims(u):
     return wh
 
 
+BASE = None  # build dir, set by the gate: an unpinned build (V<n>PIN/ placeholders, scripts/fym/auto) has its patches as local files
+
+
 def dims(u):
     if u.startswith('http'): return _url_dims(u)
+    if re.match(r'V\d+PIN/', u):
+        try:
+            from PIL import Image
+            return Image.open(os.path.join(BASE or '.', u)).size
+        except Exception: return (0, 0)
     if u.startswith('data:image/svg'):
         s = urllib.parse.unquote(u)
         m = re.search(r"width=['\"](\d+)['\"]\s+height=['\"](\d+)", s)

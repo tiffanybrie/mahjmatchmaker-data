@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """FYM auto release, step 4 of 4: PUBLISH (scripts/fym/auto/RUNBOOK.md). Only after gate PASS and the independent QA said SHIP.
 On fym-site-preview, through a private git index (no checkout, nothing else on the branch touched):
-  A. the release folder's files (c/rk.json, c/a000.json, <tag>/ photos + wall patches)            -> push
+  A. the release folder's files (c/rk.json, c/a<n>.json, <tag>/ photos + wall patches)            -> push
   B. index.html with V<n>PIN/ and V<n>RAW/ swapped for jsDelivr / raw GitHub @A                     -> push
   C. warm every pinned file on jsDelivr (scripts/fym/warm_pins.py, then the index) until all answer 200
   D. site-app/live.json -> the new index, previous kept                                              -> push
@@ -55,6 +55,9 @@ for root, _, fs in os.walk(OUT):
     for f in fs:
         lp = os.path.join(root, f); rel = os.path.relpath(lp, OUT)
         if rel != 'index.html': files[f'site-app/{FOLD}/{rel}'] = lp
+big = [f'{p} ({os.path.getsize(l) / 1e6:.1f} MB)' for p, l in files.items() if os.path.getsize(l) > 15_000_000]
+if os.path.getsize(OUT + '/index.html') > 15_000_000: big.append('index.html')
+if big: sys.exit('PUBLISH STOPPED: jsDelivr will not serve files this big (its per-file limit is 20 MB): ' + ', '.join(big))
 A = commit(files, f'FYM {NEWV} assets: {FOLD} (auto release: {SUM["counts"]}, stock {SUM.get("stock_counts")})')
 print('A assets', A, len(files), 'files')
 # B

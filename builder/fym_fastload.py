@@ -187,7 +187,7 @@ def rehydrate(fast_dir, out_dir):
     h = open(os.path.join(fast_dir, 'index.html'), encoding='utf-8').read()
     cfg = parse_fast(h)
     allv = {}
-    for nm in cfg['cn']: allv.update(json.load(open(os.path.join(fast_dir, 'c', nm))))
+    for nm in cfg['cn']: allv.update(json.load(open(os.path.join(fast_dir, 'c', nm[1] if isinstance(nm, list) else nm))))
     rk = json.load(open(os.path.join(fast_dir, 'c', cfg['rk'])))
     PF = 'data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20data-fym=%27'
     tokre = re.compile(re.escape(PF) + r"([A-Za-z0-9_.-]+)%27[^\"'\\]*?%3C/svg%3E")
@@ -220,7 +220,7 @@ def selftest(a):
     old = open(a.src, encoding='utf-8').read()
     final = replay(old, a.site_app)
     allv = {}
-    for nm in cfg['cn']: allv.update(json.load(open(os.path.join(fast, 'c', nm))))
+    for nm in cfg['cn']: allv.update(json.load(open(os.path.join(fast, 'c', nm[1] if isinstance(nm, list) else nm))))
     bad = [k for k, v in final.items() if allv.get(k) != v]
     print('photos checked:', len(final), 'lost or changed:', len(bad), bad[:5])
     import tempfile

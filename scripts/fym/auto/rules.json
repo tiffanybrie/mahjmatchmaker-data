@@ -1,7 +1,7 @@
 {
  "_about": "FYM auto release rules (scripts/fym/auto/RUNBOOK.md). Sources: CLAUDE.md rules 15-16, 24; docs/FYM-PRODUCT-RULES-HANDOFF.md; What Went Into the App 1.24.8 notes; Tiffany Dec 16 2026 (big brands search only, 2 in every 30; others 6 of the first 30, never two in a row; Mahjong Studios search only; no non-partner brands without her yes; no mini or travel sets).",
  "first_since": "2026-11-28",
- "skip_regex": "tablecloth|printable|pillow|placemat|napkin|runner|sweatshirt|\\btee\\b|t-shirt|hoodie|\\btray|coaster|ornament|sticker|candle|scarf|notepad|mouse ?pad|cutting board|apron|\\bmagnets?\\b|gift ?card|\\bsamples?\\b|\\bbundle|keychain|\\bcharms?\\b|shuffler|playing cards|wholesale|personali[sz]|\\bcustom|\\bmug\\b|tumbler|desk mat|card holder|\\bdice\\b|wallet|purse|tote|earring|necklace|bracelet|\\bhat\\b|\\bbook\\b|class\\b|lesson|ticket|gift box|\\bstorage\\b|\\breplacement|joker|blank tiles|single tile|\\bcover\\b|protector|carrier|\\bpouch|\\bmini\\b|petite|travel (?!bag)|\\bcase\\b|cleaner|scoring|score card|cheat sheet|rule ?book|starter kit|pre-?order \\bdeposit|deposit|add[- ]?ons?\\b|pushers? only|^pushers?\\b|tile bag|rack bag|\\bbags?\\b(?!.*racks?)|frame|keepsake|open box|collector mat|mat-terpiece",
+ "skip_regex": "tablecloth|printable|pillow|placemat|napkin|runner|sweatshirt|\\btee\\b|t-shirt|hoodie|\\btray|coaster|ornament|sticker|\\bcandles?\\b|scarf|notepad|mouse ?pad|cutting board|apron|\\bmagnets?\\b|gift ?card|\\bsamples?\\b|\\bbundle|keychain|\\bcharms?\\b|shuffler|playing cards|wholesale|personali[sz]|\\bcustom|\\bmug\\b|tumbler|desk mat|card holder|\\bdice\\b|wallet|purse|tote|earring|necklace|bracelet|\\bhat\\b|\\bbook\\b|class\\b|lesson|ticket|gift box|\\bstorage\\b|\\breplacement|\\bjokers?\\b(?!.*\\bmats?\\b)|blank tiles|single tile|\\bcover\\b|protector|carrier|\\bpouch|\\bmini\\b|petite|travel (?!bag)|\\bcase\\b|cleaner|scoring|score card|cheat sheet|rule ?book|starter kit|pre-?order \\bdeposit|deposit|add[- ]?ons?\\b|pushers? only|^pushers?\\b|tile bag|rack bag|\\bbags?\\b(?!.*racks?)|frame|keepsake|open box|collector mat|mat-terpiece",
  "big_brands": {
   "Mahjong by SI": {
    "per_release": 50
@@ -58,5 +58,10 @@
   "charcoal blooms",
   "magnetic acrylic"
  ],
- "_priority_note": "Tiffany Dec 16 named these launches as overdue: they go in ahead of the big-brand limit."
+ "_priority_note": "Tiffany Dec 16 named these launches as overdue: they go in ahead of the big-brand limit.",
+ "search_only_brands": [
+  "Splash of Color",
+  "Mahjong Studios"
+ ],
+ "_search_only_about": "Mats and racks of these brands go in hidden (search only); gate [67]. Splash of Color tile sets are never added."
 }

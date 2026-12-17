@@ -143,6 +143,24 @@ for k, r in LED.items():
 for x in jload(REPO + 'config/fym-pending-queue.json', {'items': []})['items']:
     t = handle_of(x.get('url', ''))
     if t and re.search(r'pending', x.get('status', '')): forced[nohost(t[0])][t[1]] = 'FYM pending queue (added ' + x.get('added', '') + ')'
+# the partner mat sweep (gate [100]): refresh it against the live build, then every full-size partner mat live > 2 days that is not
+# in the app and not on config/partner-mat-sweep-ignore.json is forced in, whatever its launch date (the date window alone missed them)
+if '--no-sweep' not in sys.argv:
+    r_ = subprocess.run([sys.executable, REPO + 'builder/partner_mat_sweep.py', '--fym', B + '/index.html'], capture_output=True, text=True, timeout=900)
+    print('  sweep:', (r_.stdout.strip().splitlines() or [r_.stderr.strip()[-200:]])[-1][:160])
+try:
+    SW = jload(REPO + 'config/partner-mat-sweep.json'); IG = jload(REPO + 'config/partner-mat-sweep-ignore.json'); IG_CH = False
+    for dom, v in SW['stores'].items():
+        sb = (IG.get('stores_before') or {}).get(re.sub(r'^(www\.|shop\.)', '', dom))
+        for pub, t, hd in v.get('mats', []):
+            k_ = re.sub(r'^(www\.|shop\.)', '', dom) + '/' + hd
+            if (nohost(dom), hd.lower()) in HAVE or (k_ in IG['items'] and not str(IG['items'][k_]).startswith('FYM auto photo check')) or (sb and pub[:10] < sb['before']): continue
+            if nrm(v.get('brand', '')) in REMOVED:   # a brand she removed: record it once so gate [100] stops asking for it
+                IG['items'][k_] = 'brand removed from FYM by her decision (config/code-truth.json removed_brands); FYM auto release ' + datetime.date.today().isoformat(); IG_CH = True; continue
+            if (datetime.datetime.now(datetime.timezone.utc) - datetime.datetime.fromisoformat(pub)).days < 2: continue
+            forced[nohost(dom)].setdefault(hd.lower(), 'partner mat sweep: live since ' + pub[:10] + ', not in the app (gate [100])')
+    if IG_CH: jsave(REPO + 'config/partner-mat-sweep-ignore.json', IG)
+except Exception as e_: print('  sweep list not read:', e_)
 def scan(hh):
     tpl = TPL[hh]; ps, err = products(tpl['host'])
     return hh, tpl, ps, err

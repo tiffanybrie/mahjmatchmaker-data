@@ -43,9 +43,10 @@ class FymPhotos:
     def lazy_get(self, f):
         key = self.lazy[f]; ent = self.cfg['idx'].get(key)
         if not ent: return None
-        cn = self.cfg['cn'][ent[0]]
+        cn = self.cfg['cn'][ent[0]]; base0 = self.cfg['bases'][0]
+        if isinstance(cn, list): base0, cn = cn[0][0], cn[1]  # per-release chunk (scripts/fym/auto)
         if cn not in self.chunks:
-            m = re.search(r'@([0-9a-f]{40})/(site-app/[^/]+/c)/', self.cfg['bases'][0])
+            m = re.search(r'@([0-9a-f]{40})/(site-app/[^/]+/c)/', base0)
             try:
                 self.chunks[cn] = json.loads(subprocess.run(['git', '-C', self.repo, 'show', f'{m.group(1)}:{m.group(2)}/{cn}'], capture_output=True, check=True).stdout)
             except Exception:

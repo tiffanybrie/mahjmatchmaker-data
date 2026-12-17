@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """FYM auto release, step 2 of 4: BUILD (scripts/fym/auto/RUNBOOK.md).
 Reads $FYM_AUTO_WORK/{build/index.html, build/c/rk.json, stock.json, candidates.json, decisions.json} and writes the next release folder
-$FYM_AUTO_WORK/out/<fym-vXYY-Z>/ (index.html with V<n>PIN/ placeholders, c/rk.json, c/a000.json new photos, <tag>/ tile photos + wall patches)
+$FYM_AUTO_WORK/out/<fym-vXYY-Z>/ (index.html with V<n>PIN/ placeholders, c/rk.json, c/a<n>.json new photos, e.g. a12523.json, <tag>/ tile photos + wall patches)
 plus summary.json (every change, for the What Went Into the App page and the ledgers).
 
 decisions.json (written by the run after it LOOKS at sheets/*.jpg; one entry per candidate id):
@@ -24,11 +24,13 @@ from families import read_image
 import material_words as MW
 
 W = WORK; B0 = W + '/build'
+RULES = jload(REPO + 'scripts/fym/auto/rules.json')
 CAND = {c['id']: c for c in jload(W + '/candidates.json')['candidates']}
 DEC = jload(W + '/decisions.json', {})
 missing = [i for i, c in CAND.items() if not c['held'] and i not in DEC]
 if missing: sys.exit(f'REFUSE: {len(missing)} candidates have no photo-check decision (decisions.json): ' + ', '.join(missing[:8]))
 h, i, end, D = load(B0 + '/index.html'); OLDV = version(h); NEWV = bump(OLDV); FOLD = folder(NEWV); TAG = tag(NEWV)
+CHN = 'a' + TAG.replace('auto', '') + '.json'   # unique per release: the gate dir merges every release's c/
 NUM = NEWV.replace('.', ''); PIN = f'V{NUM}PIN/'; RAW = f'V{NUM}RAW/'
 OUT = W + '/out/' + FOLD; shutil.rmtree(W + '/out', ignore_errors=True); os.makedirs(OUT + '/c'); os.makedirs(OUT + '/' + TAG)
 T, M, S, TV, R = D['tiles'], D['mats'], D['sets'], D['tv'], D['racks']
@@ -142,6 +144,21 @@ def put(key, uri, w, hh):
 ADD = TAG
 CO_MATS, CO_SETS = {}, {}
 groups = collections.defaultdict(list)
+SEARCH_ONLY = set(RULES.get('search_only_brands', ['Splash of Color', 'Mahjong Studios']))
+STK_NEW = {}
+
+
+def short_set_name(n):
+    # store titles like 'Social Butterfly American Mahjong Tile Set – Bright Colorway · Blue Skies' -> 'Social Butterfly · Blue Skies'
+    base, _, var = n.partition(' · ')
+    base = re.sub(r'\s*\b(american\s+)?mah[- ]?jj?ongg?\s+(tile\s+)?set\b|\s*\btile\s+set\b', '', base, flags=re.I).strip(' -–—|')
+    full = base + (' · ' + var if var else '')
+    if len(full) > 48 and re.search(r'\s[–—-]\s', base): base = re.split(r'\s[–—-]\s', base)[0].strip(); full = base + (' · ' + var if var else '')
+    if full.count('(') != full.count(')'): full = re.sub(r'[()]', '', full)
+    while len(full) > 48 and ' ' in full: full = full.rsplit(' ', 1)[0].rstrip(' -–—·,')
+    return full
+
+
 HOLRX = re.compile(r'christmas|xmas|hanukk?ah|chanukah|santa|reindeer|snow|ski\b|noel|jingle|mistletoe|nutcracker|holly|merry|winter wonderland|gingerbread|candy cane|menorah|dreidel', re.I)
 new_mats, new_sets, new_racks = [], [], []
 for cid, c in CAND.items():
@@ -151,7 +168,9 @@ for cid, c in CAND.items():
     if not d.get('ok'):
         SUM['rejected'].append({'kind': c['kind'], 'brand': c['brand'], 'name': c['name'], 'why': d.get('why', 'photo check'), 'url': f"https://{c['host']}/products/{c['handle']}"}); continue
     L = link(c); name = MW.scrub(d.get('name') or re.sub(r'\s*\((pre-?order)\)\s*|\s*-\s*pre-?order', '', c['name'], flags=re.I).strip())
-    key = c['key']; im = trim(photo(c, d.get('photo', 'a')))
+    key = c['key']; im = photo(c, d.get('photo', 'a'))
+    if d.get('crop'): x0, y0, x1, y1 = d['crop']; im = im.crop((int(x0 * im.width), int(y0 * im.height), int(x1 * im.width), int(y1 * im.height)))   # e.g. ONE rack out of a group shot
+    im = trim(im)
     rec = {'kind': {'mat': 'Mat', 'tiles': 'Tile set', 'rack': 'Rack'}[c['kind']], 'brand': L['bn'], 'name': name, 'key': key, 'url': L['u0'],
            'change': 'Added to the app' + (' (sold out in the shop)' if not c['avail'] else '') + (' (preorder)' if c['pre'] else ''), 'cls': d.get('cls')}
     th = im.copy(); th.thumbnail((240, 240)); rec['img'] = jpg_uri(th, 70)
@@ -167,7 +186,9 @@ for cid, c in CAND.items():
         hol = bool(d.get('hol', bool(HOLRX.search(name))))
         o = dict(n=name, bn=L['bn'], b=L['b'], u=L['u'], dc=L['dc'], pa=L['pa'], nc=L['nc'], rt=False, c=False, ml=False, f=F, th=TK, w=big.width, h=big.height,
                  ms=kmeans(big, 8, .03, (72, 72), .94), src='auto', add=ADD, u0=L['u0'], mf=fams, mt=list(range(len(fams))), sh=[round(sh.get(x, 0), 1) for x in fams], hol=hol)
-        if not c['avail']: o['oos'] = 1
+        if hol: o.update(mf=[], mt=[], sh=[])            # gate [8]: holiday mats are not in the single-colour chips
+        if L['bn'] in SEARCH_ONLY: o['hid'] = True        # gate [67]: search-only brands
+        if not c['avail']: o['oos'] = 1; STK_NEW[f'm:{key}'] = {'in': False, 'how': 'shopify product (auto add)', 'price': c['price']}
         if c['pre']: o['pre'] = 1
         M[key] = o; D['order'].append(key); new_mats.append(len(D['order']) - 1)
         TV['cls'][key] = d.get('cls', 'A')
@@ -176,13 +197,14 @@ for cid, c in CAND.items():
         _, tone, _ = read_image(path); CO_MATS[key] = {'sw': o['ms'], 'tone': tone}; os.remove(path)
     elif c['kind'] == 'tiles':
         assert key not in T, key
+        name = short_set_name(name)                        # gate [47]: card titles fit (<= 48 characters)
         sl = slug(L['bn'].split()[0] + '-' + name)
         while any(s['slug'] == sl for s in S): sl += '-2'
         full = im.copy(); full.thumbnail((1000, 1000), Image.LANCZOS); full.save(f'{OUT}/{TAG}/{sl}.jpg', quality=86)
         S_ = min(full.size); sq = full.crop(((full.width - S_) // 2, (full.height - S_) // 2, (full.width + S_) // 2, (full.height + S_) // 2)).resize((170, 170), Image.LANCZOS)
         PK = 'ap' + key_id(key); put(PK, webp_uri(sq, 60), 170, 170)
         o = dict(full=PIN + f'{TAG}/{sl}.jpg', n=name, bn=L['bn'], u=L['u'], dc=L['dc'], pa=L['pa'], nc=L['nc'], rt=False, pile=PK, cat=True, src='store photo (auto)', add=ADD, u0=L['u0'])
-        if not c['avail']: o.update(oos=1, so=1)
+        if not c['avail']: o.update(oos=1, so=1); STK_NEW[f't:{key}'] = {'in': False, 'how': 'shopify product (auto add)', 'price': c['price']}
         if c['pre']: o['pre'] = 1
         T[key] = o
         tmpl = next(s for s in S if s.get('cat') and not s['m'] and not s.get('hid'))
@@ -195,8 +217,12 @@ for cid, c in CAND.items():
         if d.get('back_box'):
             bp = photo(c, d.get('back_photo', d.get('photo', 'a'))); x0, y0, x1, y1 = d['back_box']
             patch = bp.crop((int(x0 * bp.width), int(y0 * bp.height), int(x1 * bp.width), int(y1 * bp.height)))
+            if patch.width > 3.6 * patch.height: cx = patch.width // 2; hw = int(1.8 * patch.height); patch = patch.crop((cx - hw, 0, cx + hw, patch.height))
+            if patch.height > 3.6 * patch.width: cy = patch.height // 2; hh_ = int(1.8 * patch.width); patch = patch.crop((0, cy - hh_, patch.width, cy + hh_))
             if min(patch.size) >= 100:
-                patch.thumbnail((360, 360)); patch.save(f'{OUT}/{TAG}/patch-{sl}.webp', 'WEBP', quality=80); wall['p'] = PIN + f'{TAG}/patch-{sl}.webp'
+                patch.thumbnail((360, 360))
+            if min(patch.size) >= 100:
+                patch.save(f'{OUT}/{TAG}/patch-{sl}.webp', 'WEBP', quality=80); wall['p'] = PIN + f'{TAG}/patch-{sl}.webp'
         if 'p' not in wall:
             EXC = jload(REPO + 'config/fym-backs-exceptions.json'); EXC['exceptions'][sl] = {'reason': d.get('back_why') or 'no store photo shows the tile backs (auto add ' + NEWV + ')', 'by': 'FYM auto release', 'date': TODAY.isoformat()}
             jsave(REPO + 'config/fym-backs-exceptions.json', EXC)
@@ -213,8 +239,13 @@ for cid, c in CAND.items():
     else:   # rack: cut from a plain background
         assert key not in R, key
         a = np.asarray(im.convert('RGB')).astype(int); bg = np.median(np.concatenate([a[0], a[-1], a[:, 0], a[:, -1]]), axis=0)
-        mask = (np.abs(a - bg).sum(2) > 42).astype('uint8') * 255
+        import scipy.ndimage as ndi
+        mask = ndi.binary_fill_holes(ndi.binary_opening(np.abs(a - bg).sum(2) > 42, iterations=1)).astype('uint8') * 255   # pale racks: no see-through holes
         cut = im.convert('RGBA'); cut.putalpha(Image.fromarray(mask)); bb = cut.getbbox(); cut = cut.crop(bb); cut.thumbnail((360, 360))
+        why_r = ('the photo is not one horizontal rack (rack cards show a horizontal rack; gate [97])' if cut.height > cut.width else
+                 'this brand\'s racks need a checked single-rack photo first (gate [92])' if L['bn'] in ('Mahjong Register', 'Mahjong Row & Co.') else None)
+        if why_r:
+            SUM['rejected'].append({'kind': 'rack', 'brand': L['bn'], 'name': c['name'], 'why': why_r, 'url': f"https://{c['host']}/products/{c['handle']}"}); continue
         b_ = io.BytesIO(); cut.save(b_, 'WEBP', quality=80); IK = 'ar' + key_id(key)
         put(IK, 'data:image/webp;base64,' + base64.b64encode(b_.getvalue()).decode(), cut.width, cut.height)
         px = np.asarray(cut).reshape(-1, 4); px = px[px[:, 3] > 200][:, :3]
@@ -222,10 +253,23 @@ for cid, c in CAND.items():
         m_ = re.search(r'(\d{2})\s*(?:"|in\b|inch)', c['name'])
         o = dict(n=name, bn=L['bn'], b=L['b'], u=L['u'], dc=L['dc'], pa=L['pa'], nc=L['nc'], rt=False, c=False, ml=False, sk=False, hx=d.get('hx') or hx,
                  rf=[d.get('rf') or 'neutral'], im=IK, pq=int(d.get('pq', 4)), len=float(d.get('len') or (m_.group(1) if m_ else 18)), add=ADD, u0=L['u0'])
-        if not c['avail']: o['oos'] = 1
+        if re.search(jload(REPO + 'config/fym-rack-pearl-nov01.json')['words'], name, re.I) and 'pearl' not in o['rf']: o['rf'].append('pearl')   # gate [141]
+        if L['bn'] in SEARCH_ONLY: o['hid'] = True
+        if not c['avail']: o['oos'] = 1; STK_NEW[f'r:{key}'] = {'in': False, 'how': 'shopify product (auto add)', 'price': c['price']}
+        TV.setdefault('rt', {})[key] = o['rf'][0]; TV.setdefault('price', {})[key] = pm(c, c['price'])   # gate [173]: Table view + price
         R[key] = o; new_racks.append(key)
     if L.get('ncn'): (M if c['kind'] == 'mat' else T if c['kind'] == 'tiles' else R)[key]['ncn'] = L['ncn']
     SUM['added'].append(rec)
+
+# gate [100]: sweep mats this run did not add get their reason on config/partner-mat-sweep-ignore.json (pulled ones are re-checked every run)
+IG = jload(REPO + 'config/partner-mat-sweep-ignore.json'); ig_ch = False
+for cid, c in CAND.items():
+    if c['kind'] != 'mat': continue
+    k_ = re.sub(r'^(www\.|shop\.)', '', c['host']) + '/' + c['handle']
+    dup = next((x for x in c['held'] if x.startswith('already in the app')), None)
+    if dup: IG['items'][k_] = 'same product already in FYM: ' + dup; ig_ch = True
+    elif not c['held'] and not DEC.get(cid, {}).get('ok', True): IG['items'][k_] = 'FYM auto photo check ' + TODAY.isoformat() + ': ' + DEC[cid].get('why', 'pulled'); ig_ch = True
+if ig_ch: jsave(REPO + 'config/partner-mat-sweep-ignore.json', IG)
 
 # BACKG groups for the new tile sets
 j = h.index('const BACKG=') + len('const BACKG='); BG, bend = dec.raw_decode(h[j:]); bend += j
@@ -279,6 +323,32 @@ run('builder/fym_fix_nov07/tilerank_v118.py', t)
 h, i, end, D = load(t + '/index.html'); shutil.rmtree(t)
 for s2 in D['sets']:
     for jm in new_mats: assert jm in s2['rank'], ('new mat missing from a set rank', s2['slug'])
+BGH = set(json.loads(re.search(r'BACKG=(\{.*?\});', h).group(1)).get('Holiday', [])); O_ = D['order']; MM = D['mats']
+for s2 in D['sets']:
+    if s2.get('hid') or s2['name'] not in BGH or not s2.get('cr'): continue
+    pk = {e[0] if isinstance(e, list) else e for e in (s2.get('m') or [])}
+    vis = [j for j in s2['cr'] if not MM[O_[j]].get('hid')]
+    if not any(MM[O_[j]].get('pa') and MM[O_[j]].get('hol') for j in vis[:30]): continue
+    am = [j for j in vis[:60] if MM[O_[j]].get('b') == 'Amazon' and O_[j] not in pk]
+    if not am: continue
+    rest = [j for j in s2['cr'] if j not in am]; n6 = 0; at = len(rest)
+    for x, j in enumerate(rest):
+        if not MM[O_[j]].get('hid') and O_[j] not in pk:
+            n6 += 1
+            if n6 == 6: at = x + 1; break
+    s2['cr'] = rest[:at] + am + rest[at:]
+CM = jload(REPO + 'config/fym-colour-oct25.json')['mats']
+def yellow(k):
+    for hx, w in (CM.get(k) or {}).get('sw', []):
+        L_ = rgb2lab(np.array([[[int(hx[q:q + 2], 16) / 255 for q in (1, 3, 5)]]]))[0, 0]
+        if w >= .12 and L_[2] >= 30 and L_[0] >= 60 and abs(L_[1]) < 25: return True
+    return False
+for s2 in D['sets']:
+    if s2['slug'] != 'yellow-mountain-imports-aloha' or s2.get('hid') or s2['m'] or not s2.get('cr'): continue
+    ok_ = [j for j in s2['cr'] if O_[j] in MM and not MM[O_[j]].get('hid') and not MM[O_[j]].get('rt')]
+    if not any(yellow(O_[j]) for j in ok_[:5]):
+        y = next((j for j in ok_ if yellow(O_[j])), None)
+        if y is not None: s2['cr'].remove(y); s2['cr'].insert(s2['cr'].index(ok_[3]) + 1 if ok_[3] != y else 0, y)
 RK = {'rank': [s2.pop('rank') for s2 in D['sets']], 'cr': [s2.pop('cr') for s2 in D['sets']]}
 json.dump(RK, open(OUT + '/c/rk.json', 'w'), separators=(',', ':'))
 h = dump(h, i, end, D)
@@ -286,8 +356,18 @@ h = dump(h, i, end, D)
 # ---------------------------------------------------------------- 4. page: new photo chunk, MC seeds, loader, rankings base, version
 cfg, ci, ce = cfg_span(h)
 if CHUNK:
-    json.dump(CHUNK, open(OUT + '/c/a000.json', 'w'), separators=(',', ':'))
-    cfg['cn'].append([[PIN + 'c/', RAW + 'c/'], 'a000.json']); cfg['idx'].update(IDX)
+    # ~300 KB chunks like the 1.25.16 ones: jsDelivr refuses big files (its per-file limit), and the app only fetches the chunk it needs
+    parts, cur, size = [], {}, 0
+    for k_, v_ in CHUNK.items():
+        if cur and size + len(v_) > 300_000: parts.append(cur); cur, size = {}, 0
+        cur[k_] = v_; size += len(v_)
+    if cur: parts.append(cur)
+    for n_, part in enumerate(parts):
+        nm_ = CHN.replace('.json', f'-{n_:02d}.json'); ci_ = len(cfg['cn'])
+        json.dump(part, open(OUT + '/c/' + nm_, 'w'), separators=(',', ':'))
+        cfg['cn'].append([[PIN + 'c/', RAW + 'c/'], nm_])
+        for k_ in part: IDX[k_][0] = ci_
+    cfg['idx'].update(IDX)
 cfg['rkb'] = [PIN + 'c/', RAW + 'c/']
 h = h[:ci] + json.dumps(cfg, separators=(',', ':'), ensure_ascii=False) + h[ce:]
 # loader: a chunk entry may be [bases, file] (photos added after 1.25.16 live in their own release folder); plain names unchanged
@@ -310,8 +390,8 @@ for r_ in SUM['added']:
         TF[r_['slug']] = {'name': r_['name'], 'maker': r_['brand'], 'flag': 'ok', 'note': f'auto release {NEWV}: store photo', 'photo': PIN + f"{TAG}/{r_['slug']}.jpg"}
         BC[r_['slug']] = {'back': TV['backs'][r_['slug']]['b'], 'src': f'auto release {NEWV}: back colour read from the store photo by the photo check'}
 jsave(REPO + 'builder/fym_flags/mat_photo_flags.json', FL); jsave(REPO + 'builder/fym_flags/tile_photo_flags.json', TF); jsave(REPO + 'config/tableview-back-colors.json', BC)
-if STK:
-    ST_ = jload(REPO + 'config/fym-stock.json'); ST_['checked'] = TODAY.isoformat(); ST_['items'].update(STK['items'])
+if STK or STK_NEW:
+    ST_ = jload(REPO + 'config/fym-stock.json'); ST_['checked'] = TODAY.isoformat(); ST_['items'].update((STK or {}).get('items', {})); ST_['items'].update(STK_NEW)
     ST_['_about'] = 'FYM stock check (In stock only filter). Written by scripts/fym/auto (store read from the cloud, ' + TODAY.isoformat() + ').'
     json.dump(ST_, open(REPO + 'config/fym-stock.json', 'w'), indent=0, ensure_ascii=False)
 SUM['counts'] = dict(collections.Counter(r_['kind'] for r_ in SUM['added']))

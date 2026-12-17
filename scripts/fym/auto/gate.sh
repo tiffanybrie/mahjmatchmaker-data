@@ -14,9 +14,19 @@ python3 "$R/builder/fym_fix_nov30c/gate_dir.py" "$F" "$LIVEF" "$W/gate-live" >/d
 rm -rf "$F/site-app/$NEWF"; cp -r "$W/out/$NEWF" "$F/site-app/$NEWF"
 python3 "$R/builder/fym_fix_nov30c/gate_dir.py" "$F" "$NEWF" "$W/gate-new" >/dev/null
 cd "$R"
+# gate [56]: every rack cut-out shown is reviewed by eye. Unreviewed ones stop here with a contact sheet (white + navy backgrounds).
+# (the gate looks at the expanded build: photos come out of the chunks, so expand it the same way first)
+rm -rf "$W/gate-new-full"; mkdir -p "$W/gate-new-full"
+for x in "$W"/gate-new/*; do n=$(basename "$x"); [ "$n" = index.html ] || [ "$n" = c ] || ln -s "$(readlink -f "$x")" "$W/gate-new-full/$n"; done
+python3 -c "import sys; sys.path.insert(0, 'builder'); import fym_fastload as f; f.rehydrate('$W/gate-new', '$W/gate-new-full')"
+NR=$(python3 builder/fym_rack_images.py "$W/gate-new-full" --sheet "$W/racks.jpg" | tail -1 | awk '{print $1}')
+if [ "${NR:-0}" != "0" ]; then
+  echo "RACK REVIEW: $NR new rack cut-outs to look at: $W/racks.jpg (RUNBOOK step 3a). Clean edges on both backgrounds -> python3 builder/fym_rack_images.py $W/gate-new-full --approve ; else set that rack ok:false in decisions.json, rebuild, re-gate."
+  exit 3
+fi
 if [ ! -s "$W/gate-live-$LIVEV.txt" ] || ! grep -q '^FYM GATE: ' "$W/gate-live-$LIVEV.txt"; then
   timeout 3000 python3 builder/fym_gate.py "$W/gate-live" > "$W/gate-live-$LIVEV.txt" 2>&1 || true
 fi
 timeout 3000 python3 builder/fym_gate.py "$W/gate-new" > "$W/gate-new.txt" 2>&1 || true
-rm -rf "$F/site-app/$NEWF"; git -C "$F" checkout -q -- "site-app/$LIVEF" 2>/dev/null || rm -f "$F/site-app/$LIVEF/index.html"
+# the gate dirs stay in place: QA (step 4) serves them. The next run replaces them.
 python3 "$R/scripts/fym/auto/gate_delta.py" "$W/gate-live-$LIVEV.txt" "$W/gate-new.txt"

@@ -5,7 +5,7 @@ means 'no new failure': every failure line of the new build must already be in t
 count (e.g. '[162] 498 visible shop links are dead') the count may not grow beyond the tolerance in rules.json gate_tolerance.
 A failure line the release REMOVES is reported as fixed.
 Usage: gate_delta.py <live gate output> <new gate output>   -> prints NEW / FIXED / GREW lines; exit 1 on any NEW or GREW."""
-import re, sys, json, os
+import re, sys, json, os, collections
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import REPO, jload
 
@@ -30,8 +30,20 @@ a, b = fails(sys.argv[1]), fails(sys.argv[2])
 if b is None: print('GATE DELTA: the new gate run did not finish (no FAIL/PASS line)'); sys.exit(1)
 if a is None: print('GATE DELTA: the live gate run did not finish'); sys.exit(1)
 new, grew, fixed = [], [], []
+def items(line):  # '[100] 7 things ...: x; y; z' -> prefix, {x, y, z}
+    head, sep, rest = line.partition(': ')
+    return (re.sub(r'\d+', '#', head), {re.sub(r'\s+', ' ', x.strip()) for x in rest.split('; ') if x.strip()}) if sep else (None, set())
+
+
+LIVE_ITEMS = collections.defaultdict(list)
+for _, (cid, line, _) in a.items():
+    p_, s_ = items(line)
+    if p_ and len(s_) > 1: LIVE_ITEMS[p_].append(s_)
 for k, (cid, line, nums) in b.items():
-    if k not in a: new.append(line); continue
+    if k not in a:
+        p_, s_ = items(line)
+        if p_ and len(s_) > 1 and any(s_ <= old_ for old_ in LIVE_ITEMS[p_]): continue   # same list, fewer items: shrank, not new
+        new.append(line); continue
     tol = TOL.get(cid, 0)
     if tol == 'ignore': continue
     old = a[k][2]

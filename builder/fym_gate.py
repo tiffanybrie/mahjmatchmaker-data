@@ -1203,7 +1203,8 @@ if 'function openSheet' in h and ('/*v100c sheet*/' not in h or 'overscroll-beha
 # [98] Tiffany Oct 27 12:37am ("these cards are hideous now... I didn't tell anybody to do anything to the text"): the match-card
 # title keeps the pre-Oct-26 look: solid fill + soft white offset shadow, NO outline (no strokeText on the title), exact s.tc when it
 # reads (contrast >= 2.5), v97 same-hue darkening otherwise (builder/fym_fix_oct25/v100_title.py). Title style changes need HER yes.
-if 'drawCard' in h and ('tcVL' in h or 'tcLow' in h or 'navy outline when very light' in h): F.append('[98] card title has an outline style (v98/v98b) - title must be solid fill + white offset shadow only (her Oct 27 call)')
+_h98 = re.sub(r'data:image/[a-z+]+;base64,[A-Za-z0-9+/=]+', '', h)  # photo data can contain 'tcVL' by chance (auto release 1.25.23)
+if 'drawCard' in h and ('tcVL' in _h98 or 'tcLow' in _h98 or 'navy outline when very light' in _h98): F.append('[98] card title has an outline style (v98/v98b) - title must be solid fill + white offset shadow only (her Oct 27 call)')
 if 'drawCard' in h and '/*v100 title*/' not in h: F.append('[98] card title is not the v100 (pre-Oct-26 look + exact assigned colour) version')
 if os.path.isdir(os.path.join(B, 'r99')):
     # [97] Tiffany Oct 26 10:07pm ("Have all of the vertical racks been rotated to horizontal? Have backgrounds been removed from
@@ -2133,7 +2134,7 @@ except Exception as _e176: F.append(f'[176] fym_twin_names did not run: {_e176}'
 try:
     import importlib.util as _ilu177
     _sp177 = _ilu177.spec_from_file_location('fym_backs_check', REPO + 'scripts/checks/fym_backs_check.py'); _bk177 = _ilu177.module_from_spec(_sp177); _sp177.loader.exec_module(_bk177)
-    _f177, _i177 = _bk177.check(D)
+    _bk177.BASE = B; _f177, _i177 = _bk177.check(D)
     F += ['[177] ' + x for x in _f177]
     _c177 = _i177['counts']
     print(f"FYM GATE INFO [177] Table view walls: {_c177.get('real', 0)} real, {_c177.get('backlog', 0)} on the frozen Dec 12 backlog, {_c177.get('exception', 0)} flagged exceptions"
@@ -2153,6 +2154,10 @@ def _g175(path, where, local_dir):
     gz = lambda b: len(gzip.compress(b, 6))
     first = gz(t.encode('utf-8')); allk = {}
     for ci, nm in enumerate(cfg['cn']):
+        if isinstance(nm, list):  # per-release chunk [bases, name] (scripts/fym/auto): its bases must be pinned too
+            for bs in nm[0]:
+                if 'jsdelivr' in bs and not re.search(r'@[0-9a-f]{40}/', bs) and 'PIN/' not in bs: out.append(f"[175] {where}: chunk base {bs} is not pinned to a commit")
+            nm = nm[1]
         fp = os.path.join(local_dir, 'c', nm)
         if not os.path.exists(fp): out.append(f"[175] {where}: chunk file missing c/{nm}"); continue
         b = open(fp, 'rb').read()

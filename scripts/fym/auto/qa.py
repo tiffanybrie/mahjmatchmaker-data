@@ -41,7 +41,9 @@ async def page(b, url, w):
 
 async def main():
     async with async_playwright() as p:
-        b = await p.chromium.launch(args=['--no-sandbox'])
+        try: b = await p.chromium.launch(args=['--no-sandbox'])
+        except Exception:   # the pip Playwright can expect a newer browser build than the one installed here
+            b = await p.chromium.launch(executable_path='/opt/pw-browsers/chromium', args=['--no-sandbox', '--headless'])
         for w in (390, 1440):
             ctx, pg, errs = await page(b, 'http://127.0.0.1:8801/index.html', w)
             foot = await pg.evaluate("()=>(document.body.innerText.match(/Find Your Mat-ch \\d+\\.\\d+\\.\\d+/g)||[])")

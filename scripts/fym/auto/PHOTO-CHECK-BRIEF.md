@@ -16,7 +16,9 @@ Write ONE file per sheet: /tmp/fymauto/decisions/sNN.json = {"<id>": {...}, ...}
     "hol": true only for Christmas / Hanukkah / winter sets.
   - RACK: only a photo of the rack(s) on a plain light background passes (it is cut out automatically). Add "rf" (one of wood, clear,
     pearl, tortoise, acrylic, black, white, pink, blue, green, purple, red, orange, yellow, neutral, gold, silver), "pq" (racks in the
-    set, usually 4), "len" (inches if stated, else 18).
+    set, usually 4), "len" (inches if stated, else 18). When the photo shows several racks, or racks next to a box or bag, add
+    "crop": [x0, y0, x1, y1] (fractions of that full-size photo) around ONE whole rack with a little plain background round it: the card
+    shows one horizontal rack. Pull white or clear racks on a white background ("white/clear rack on white: no clean cut-out").
 - pull: {"ok": false, "why": "<short reason she will read>"} for: no photo of the actual product (coming-soon graphic, logo, text),
   packaging or box only, a watermark across the product, a personalised / custom / sample piece, an ad graphic, a lifestyle or close-up
   shot where you cannot see the whole product or its colours (and no other photo does), a card-game or desk mat, a mini or travel
