@@ -15,6 +15,7 @@ JOBS = [
  ("Partner launches status", "origin/live", "docs/status/partner-launches.json", 30),
  ("Indexing ledger (Main stopgap)", "origin/live", "docs/google/INDEXING-LEDGER.md", 30),
  ("Her asks list kept current", "origin/live", "docs/HER-ASKS.md", 72),
+ ("FYM auto release (daily)", "origin/live", "docs/status/fym-auto.json", 30),
 ]
 def last(ref, path):
     r = subprocess.run(["git","-C",str(ROOT),"log","-1","--format=%ct",ref,"--",path],capture_output=True,text=True)
