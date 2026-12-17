@@ -1254,6 +1254,23 @@
   {
    "partner": true,
    "urgency": "NOW",
+   "found": "2026-12-17T18:30",
+   "date": "2026-12-17",
+   "day": "Thu 12/17",
+   "time": "LIVE now",
+   "brand": "Let's Be Besties",
+   "tag": "mat",
+   "new": true,
+   "what": "Two new Be Mine Valentine mats are on their site: the Be Mine Valentine mat and the Simple Middle version.",
+   "buy": "https://letsbebesties.com/products/be-mine-valentine-mahjong-mat",
+   "url": "https://letsbebesties.com/products/be-mine-valentine-mahjong-mat",
+   "source": "store",
+   "source_kind": "store",
+   "img": "https://cdn.shopify.com/s/files/1/0717/6178/9088/files/Be_My_Valentine_33_small_file.png?v=1797535297"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
    "found": "2026-12-17T13:40",
    "date": "2026-12-17",
    "day": "Thu 12/17",
@@ -2148,14 +2165,14 @@
   {
    "partner": true,
    "urgency": "NOW",
-   "found": "2026-12-10T13:30",
-   "date": "2026-12-10",
-   "day": "Thu 12/10",
+   "found": "2026-12-17T18:30",
+   "date": "2026-12-17",
+   "day": "Thu 12/17",
    "time": "Out now",
    "brand": "Middle & Main Mahjong",
    "restock": true,
    "tag": "tiles",
-   "what": "The Charleston Tiles, a South Carolina inspired tile set, are back in stock.",
+   "what": "The Charleston Tiles, a South Carolina inspired tile set, are back in stock again.",
    "buy": "https://www.middleandmainmahjong.com/products/charleston-tiles-a-south-carolina-inspired-mahjong-set",
    "url": "https://www.middleandmainmahjong.com/products/charleston-tiles-a-south-carolina-inspired-mahjong-set",
    "source": "store diff",
@@ -8120,7 +8137,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-17T13:45",
+ "updated": "2026-12-17T18:30",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",

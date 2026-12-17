@@ -1,6 +1,7 @@
 # Let's Be Besties (@letsbebestiesmahjong): what they're pushing on Instagram
 Newest first. Read before featuring this brand (FYM-REEL-RULES rule 12). Prune items older than ~6 weeks.
 
+- Dec 17 6:23pm ET (store diff): two new Valentine mats listed, Be Mine Valentine and Be Mine Valentine Simple Middle ($60 min). No IG post seen yet.
 - Nov 9 IG: LBB Artist Collective LIVE reel (DfiVSKTx2FJ); custom mats now designed AND printed in the USA, arrive in under 2 weeks (Dfhqp6zRA0A).
 - Nov 9 4:49pm ET: 'The LBB Artist Collective is officially LIVE!' reel crediting artists ohbonstudios, beachymahj, art.by_ac, wandavioladesigns, spill_the_mahj; shop link in bio (https://www.instagram.com/reel/DfiVSKTx2FJ/). Store: 174 new artist mats Nov 9 (17 holiday). Tone: hype + artist shout-outs.
 - Nov 6 9:21am ET: 'Your mahjong mat says a lot about you' personality carousel (bold one / girly girl / life of the party), shop all mats link in bio (https://www.instagram.com/p/DfZz0-Wkb2u/). No launch.
