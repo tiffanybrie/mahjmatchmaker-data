@@ -4761,7 +4761,17 @@
    "format": "no list: today's list already sent 14:23 ET; Chrome offline so no likes",
    "method": "Chrome extension not connected (tabs_context_mcp error; list_connected_browsers = []). No Instagram action taken.",
    "repo_note": "Sparse recipe worked."
+  },
+  {
+   "date": "2026-12-16",
+   "time_et": "20:23",
+   "list_sent": false,
+   "list_items": 0,
+   "likes_done": 0,
+   "format": "OVERDUE: no list, no likes. Chrome extension not connected (tabs_context_mcp error; list_connected_browsers = []). Dec 15 pending list items still unanswered and roll forward. Dec 16 likes not done.",
+   "method": "No Instagram action taken.",
+   "repo_note": "Sparse recipe worked."
   }
  ],
- "chrome_closed_notified": "2026-12-15"
+ "chrome_closed_notified": "2026-12-16"
 }
