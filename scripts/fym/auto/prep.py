@@ -154,9 +154,11 @@ try:
         sb = (IG.get('stores_before') or {}).get(re.sub(r'^(www\.|shop\.)', '', dom))
         for pub, t, hd in v.get('mats', []):
             k_ = re.sub(r'^(www\.|shop\.)', '', dom) + '/' + hd
-            if (nohost(dom), hd.lower()) in HAVE or (k_ in IG['items'] and not str(IG['items'][k_]).startswith('FYM auto photo check')) or (sb and pub[:10] < sb['before']): continue
-            if nrm(v.get('brand', '')) in REMOVED:   # a brand she removed: record it once so gate [100] stops asking for it
-                IG['items'][k_] = 'brand removed from FYM by her decision (config/code-truth.json removed_brands); FYM auto release ' + datetime.date.today().isoformat(); IG_CH = True; continue
+            if (nohost(dom), hd.lower()) in HAVE or (k_ in IG['items'] and 'FYM auto photo check' not in str(IG['items'][k_])) or (sb and pub[:10] < sb['before']): continue
+            why_ = ('brand removed from FYM by her decision (config/code-truth.json removed_brands)' if nrm(v.get('brand', '')) in REMOVED else
+                    'not an FYM product by the auto rules (custom / personalised / accessory / mini: rules.json skip_regex)' if SKIP.search(t) else None)
+            if why_:   # record it once so gate [100] stops asking for it
+                IG['items'][k_] = {'name': t, 'reason': why_, 'added': datetime.date.today().isoformat(), 'by': 'FYM auto release'}; IG_CH = True; continue
             if (datetime.datetime.now(datetime.timezone.utc) - datetime.datetime.fromisoformat(pub)).days < 2: continue
             forced[nohost(dom)].setdefault(hd.lower(), 'partner mat sweep: live since ' + pub[:10] + ', not in the app (gate [100])')
     if IG_CH: jsave(REPO + 'config/partner-mat-sweep-ignore.json', IG)

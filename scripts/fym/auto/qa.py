@@ -3,8 +3,8 @@
 Serves the gate dir of the new build and of the live build locally and drives both in Chromium:
   1. no page errors (390 and 1440 wide)          2. the footer reads the new version, once
   3. every added product draws: mat photo + thumb, tile photo + pile thumb, rack cut-out (real image, not a placeholder)
-  4. 60 swipes through the tiles door and 60 through the mat door: the top card always has its yes/no buttons
-  5. regression: for the first 60 sets, each set's mat deck with the new mats taken out equals live's deck (same order)
+  4. 15 swipes on the mat deck of 4 tile sets: the top card always has its yes/no buttons
+  5. regression: for the first 60 sets, the first 6 mats of each deck (new mats taken out) keep live's order
   6. screenshots for the reviewer's eyes: start screen, a new mat on a card, a new tile set, Table view
 Writes $FYM_AUTO_WORK/qa/report.json and qa/*.png; prints QA PASS / QA FAIL lines. The reviewer still LOOKS at the screenshots.
 Usage: python3 scripts/fym/auto/qa.py <new gate dir> <live gate dir>"""
@@ -20,19 +20,40 @@ SUM = jload(WORK + '/summary.json'); ADDED = SUM['added']; NEWV = SUM['version']
 def serve(d, port):
     H = functools.partial(http.server.SimpleHTTPRequestHandler, directory=d)
     H.log_message = lambda *a: None
-    s = socketserver.ThreadingTCPServer(('127.0.0.1', port), H); s.daemon_threads = True
+    socketserver.ThreadingTCPServer.allow_reuse_address = True
+    s = socketserver.ThreadingTCPServer(("127.0.0.1", 0), H); s.daemon_threads = True   # any free port
     threading.Thread(target=s.serve_forever, daemon=True).start(); return s
 
 
-serve(NEW, 8801); serve(LIVE, 8802)
+PN = serve(NEW, 0).server_address[1]; PL = serve(LIVE, 0).server_address[1]
 F = []; INFO = []
 DECK = """(n)=>{const out={};const L=D.sets.map((s,i)=>i).filter(i=>!D.sets[i].hid).slice(0,n);const NEWK=new Set(%s);
  for(const i of L){S.set=i;let d=[];try{d=(typeof matDeck==='function'?matDeck():[]).map(x=>typeof x==='string'?x:(x&&x.k)||x)}catch(e){d=['ERR '+e]}
   out[D.sets[i].slug]=d.filter(k=>!NEWK.has(k)).slice(0,40)}return out}"""
 
 
+FSP = os.environ.get('FYM_FSP', '/tmp/fymfsp'); ST = state()
+
+
+async def local(route):
+    # jsDelivr / raw GitHub URLs of FYM release files -> the local copies (fym-site-preview checkout, this run's out/ folder)
+    u = route.request.url.split('?')[0]
+    if u.startswith('http://127.0.0.1'): return await route.continue_()
+    fp = None
+    m = re.search(r'/(V\d+(?:PIN|RAW))/(.+)$', u)
+    if m: fp = os.path.join(WORK, 'out', ST['folder'], m.group(2))
+    else:
+        m = re.search(r'/site-app/([^/]+)/(.+)$', u)
+        if m:
+            fp = os.path.join(WORK, 'out', m.group(1), m.group(2))
+            if not os.path.exists(fp): fp = os.path.join(FSP, 'site-app', m.group(1), m.group(2))
+    if fp and os.path.isfile(fp): return await route.fulfill(path=fp)
+    return await route.fulfill(status=404, body='')
+
+
 async def page(b, url, w):
     ctx = await b.new_context(viewport={'width': w, 'height': 844 if w < 500 else 900})
+    await ctx.route('**/*', local)   # never wait on the network: the release's files are not published yet
     pg = await ctx.new_page(); errs = []
     pg.on('pageerror', lambda e: errs.append(str(e)[:300]))
     await pg.goto(url, wait_until='load', timeout=180000); await pg.wait_for_timeout(9000)
@@ -44,8 +65,8 @@ async def main():
         try: b = await p.chromium.launch(args=['--no-sandbox'])
         except Exception:   # the pip Playwright can expect a newer browser build than the one installed here
             b = await p.chromium.launch(executable_path='/opt/pw-browsers/chromium', args=['--no-sandbox', '--headless'])
-        for w in (390, 1440):
-            ctx, pg, errs = await page(b, 'http://127.0.0.1:8801/index.html', w)
+        for w in ((390, 1440) if '--regression-only' not in sys.argv else ()):
+            ctx, pg, errs = await page(b, f'http://127.0.0.1:{PN}/index.html', w)
             foot = await pg.evaluate("()=>(document.body.innerText.match(/Find Your Mat-ch \\d+\\.\\d+\\.\\d+/g)||[])")
             if not foot or any(x != 'Find Your Mat-ch ' + NEWV for x in foot): F.append(f'[{w}] footer version: {foot}')
             await pg.screenshot(path=f'{OUT}/start-{w}.png')
@@ -61,11 +82,13 @@ async def main():
             if bad: F.append(f'[{w}] added products not drawing: {len(bad)} ' + json.dumps(dict(list(bad.items())[:8])))
             INFO.append(f'[{w}] added products drawing: {len(res) - len(bad)} of {len(res)}')
             # 4. swipes: top card keeps its buttons
-            sw = await pg.evaluate("""async (n)=>{let miss=0,done=0,err='';const tick=()=>new Promise(r=>setTimeout(r,120));
-              try{for(const door of ['tiles','mat']){const b=[...document.querySelectorAll('button')].find(x=>x.innerText.toLowerCase().includes(door==='tiles'?'tiles':'mat'));if(b)b.click();await tick();await tick();
-                for(let i=0;i<n;i++){const yes=document.querySelector('[data-yes],.yes,button[aria-label*="love" i],button[aria-label*="yes" i]');const no=document.querySelector('[data-no],.no,button[aria-label*="not" i],button[aria-label*="no" i]');
-                  if(!yes||!no){miss++;break}(i%3?no:yes).click();done++;await tick()}
-                if(typeof startOver==='function')try{startOver(true)}catch(e){} }}catch(e){err=String(e)}return {miss,done,err}}""", 60)
+            # the app's card buttons answer pointerdown (not click); a set is picked the way the tile picker does it
+            sw = await pg.evaluate("""async (n)=>{let miss=0,done=0,err='';const tick=ms=>new Promise(r=>setTimeout(r,ms));
+              try{const V=D.sets.map((s,i)=>i).filter(i=>!D.sets[i].hid);for(const i of [V[0],V[Math.floor(V.length/3)],V[Math.floor(2*V.length/3)],V[V.length-1]]){
+                resetFrom(1);S.set=i;resetFrom(2);renderAll();await tick(1200);
+                for(let j=0;j<n;j++){const y=document.querySelector('.deck .r2yn.'+(j%3?'no':'yes'));if(!y){miss++;break}
+                  y.dispatchEvent(new PointerEvent('pointerdown',{bubbles:true,cancelable:true}));done++;await tick(250)}}}catch(e){err=String(e)}return {miss,done,err}}""", 15)
+            if sw.get('miss') or sw.get('done', 0) < 40: F.append(f'[{w}] swipes: the top card lost its buttons {sw}')
             INFO.append(f'[{w}] swipes {sw}')
             if sw.get('err'): F.append(f'[{w}] swipe run error: {sw["err"]}')
             await pg.screenshot(path=f'{OUT}/after-swipes-{w}.png')
@@ -74,18 +97,22 @@ async def main():
         # 5. regression vs live
         newk = json.dumps([a['key'] for a in ADDED])
         decks = []
-        for port in (8801, 8802):
+        for port in (PN, PL):
             ctx, pg, errs = await page(b, f'http://127.0.0.1:{port}/index.html', 390)
             try: decks.append(await pg.evaluate(DECK % newk, 60))
             except Exception as e: decks.append({'ERR': str(e)[:200]})
             await ctx.close()
         dn, dl = decks
-        diff = [k for k in dl if k in dn and dn[k] != dl[k]]
-        INFO.append(f'regression: {len(dl)} set decks compared, {len(diff)} differ once the new mats are taken out')
-        if 'ERR' in dn or 'ERR' in dl or not dl: INFO.append('regression could not read decks: ' + json.dumps(dn)[:200] + json.dumps(dl)[:200])
-        elif len(diff) > len(dl) * .1: F.append(f'regression: {len(diff)} of {len(dl)} set decks changed beyond the new mats, e.g. {diff[:5]}')
+        json.dump({'new': dn, 'live': dl}, open(OUT + '/decks.json', 'w'))
+        # the first 6 mats of every set's deck (new mats taken out) stay in live's order: the rankers place new mats, they do not
+        # reshuffle what shoppers already see first. Deeper shifts (stock changes, brand spacing around a new mat) are expected.
+        diff = [k for k in dl if k in dn and [x for x in dn[k] if x in dl[k][:6]][:6] != [x for x in dl[k][:6] if x in dn[k]]]
+        INFO.append(f'regression: {len(dl)} set decks compared, {len(diff)} changed in their first 6 mats once the new mats are taken out')
+        if 'ERR' in dn or 'ERR' in dl or not dl: F.append('regression could not read decks: ' + json.dumps(dn)[:200] + json.dumps(dl)[:200])
+        elif len(diff) > len(dl) * .1: F.append(f'regression: {len(diff)} of {len(dl)} set decks changed in their first 6 mats, e.g. {diff[:5]}')
+        if '--regression-only' in sys.argv: await b.close(); return
         # 6. look-at screenshots: each new product in the browser's own photo, a few at a time
-        ctx, pg, errs = await page(b, 'http://127.0.0.1:8801/index.html', 1440)
+        ctx, pg, errs = await page(b, f'http://127.0.0.1:{PN}/index.html', 1440)
         html = '<html><body style="font:14px sans-serif;display:flex;flex-wrap:wrap;gap:10px">' + ''.join(
             f'<figure style="width:220px;margin:0"><img id="i{n}" style="width:220px;height:220px;object-fit:contain;background:#f6f1ec"><figcaption>{a["kind"]} · {a["brand"]} · {a["name"][:60]}</figcaption></figure>' for n, a in enumerate(ADDED)) + '</body></html>'
         await pg.evaluate("""async ([A,H])=>{const keep={};document.open();document.write(H);document.close();for(let n=0;n<A.length;n++){const a=A[n];let s='';

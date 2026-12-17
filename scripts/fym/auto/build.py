@@ -267,8 +267,8 @@ for cid, c in CAND.items():
     if c['kind'] != 'mat': continue
     k_ = re.sub(r'^(www\.|shop\.)', '', c['host']) + '/' + c['handle']
     dup = next((x for x in c['held'] if x.startswith('already in the app')), None)
-    if dup: IG['items'][k_] = 'same product already in FYM: ' + dup; ig_ch = True
-    elif not c['held'] and not DEC.get(cid, {}).get('ok', True): IG['items'][k_] = 'FYM auto photo check ' + TODAY.isoformat() + ': ' + DEC[cid].get('why', 'pulled'); ig_ch = True
+    if dup: IG['items'][k_] = {'name': c['name'], 'reason': 'same product already in FYM (the store renamed or relisted it): ' + dup, 'added': TODAY.isoformat(), 'by': 'FYM auto release'}; ig_ch = True
+    elif not c['held'] and not DEC.get(cid, {}).get('ok', True): IG['items'][k_] = {'name': c['name'], 'reason': 'FYM auto photo check ' + TODAY.isoformat() + ': ' + DEC[cid].get('why', 'pulled'), 'added': TODAY.isoformat(), 'by': 'FYM auto release'}; ig_ch = True
 if ig_ch: jsave(REPO + 'config/partner-mat-sweep-ignore.json', IG)
 
 # BACKG groups for the new tile sets
