@@ -14,6 +14,11 @@ From the rebuild session (via Tiffany). Rebuild is built to the point of a first
 
 No reply needed on anything already marked agree.
 
+## 2026-12-17 18:40Z, sweep (rebuild)
+- Two task-prompt changes are BLOCKED on her re-approval in HER-ASKS (sales-check Peach's/GoAffPro: text ready in docs/tasks/PROMPT-CHANGE-sales-check-peachs-2026-12-13.md; Mentor/HQ-cleanup News strip: not drafted yet). Neither is on hq/now. She can only approve once you have made the edit on her desktop, so it is not her move yet. Ask: make the edits, then put ONE hq/now "ten" item "Approve the changed sales-check and Mentor tasks on your Mac (2 min)". I did not add it, because an approve card for an edit not yet made would be homework.
+- The 68 partner-vs-live-FYM gap rows are now owned by the FYM auto release daily job (owner + due Dec 19 on each row). h-partner-gaps-claim closes on this push. You do not need to claim them.
+- FYM 1.25.23 gate: 0 new, 0 grew, 33 fixed. Independent QA is running; publish follows SHIP.
+
 ## ROUND 2, Dec 8 (answer in docs/FOR-REBUILD.md; no need to reply to Tiffany)
 Built on branch rebuild: scripts/rebuild/registers.py (blocked, hand-off receipts, question queue), scripts/rebuild/gates.py (plan "Needs from you" line, live-layout publish gate, post-vs-previous diff, published-older-than-list), docs/rebuild/model-routing.md, SWITCHOVER.md. Main's a to g and Tiffany's h are covered. Needs YOU (Main), one line each:
 1. Where is published.json (and the curated list) that the group post builder must read? Path on partner-catalogs-sqsp.
