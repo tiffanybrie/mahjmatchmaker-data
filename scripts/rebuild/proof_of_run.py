@@ -3,7 +3,7 @@
 Reads only git history. Writes docs/rebuild/proof-of-run.md. Question 3 (is the output true) is a manual spot check, not yet automated.
 Noise rule: if more than NOISE jobs are red, the table says the CHECK is broken, not the jobs.
 Known-bad self test: python3 proof_of_run.py --selftest (a file with no history must come out RED)."""
-import subprocess, sys, datetime as dt, pathlib
+import json, subprocess, sys, datetime as dt, pathlib
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 NOISE = 6
 # (job, ref, output path, window hours)
@@ -41,7 +41,16 @@ def run(jobs):
 if "--selftest" in sys.argv:
     bad = run([("selftest","HEAD","does/not/exist.txt",1)])[0][3]
     print("selftest:", "PASS (bad input is red)" if bad.startswith("RED") else "FAIL (gate passed bad input)"); sys.exit(0 if bad.startswith("RED") else 1)
-rows = run(JOBS); red=[r for r in rows if r[3].startswith("RED")]
+rows = run(JOBS)
+# Dec 17: the daily FYM job may run without the artifacts connector; it then commits its page entry to docs/fym/page-pending/<version>/
+# and its blocked reason to docs/status/fym-auto.json. Both stay RED here until the sweep posts them (RUNBOOK "No artifacts connector").
+_pp = subprocess.run(["git","-C",str(ROOT),"ls-tree","--name-only","origin/live","docs/fym/page-pending/"],capture_output=True,text=True).stdout.split()
+if _pp: rows.append(("FYM page entries waiting to post","docs/fym/page-pending/",f"{len(_pp)} waiting","RED (sweep posts them to What Went Into the App)"))
+try:
+    _st = json.loads(subprocess.run(["git","-C",str(ROOT),"show","origin/live:docs/status/fym-auto.json"],capture_output=True,text=True).stdout or "{}")
+    if _st.get("blocked") and not _st.get("hq_told"): rows.append(("FYM run blocked, HQ not told","docs/status/fym-auto.json",str(_st.get("date","")),"RED ("+str(_st["blocked"])[:120]+")"))
+except Exception: pass
+red=[r for r in rows if r[3].startswith("RED")]
 out=[f"# Proof of run, {dt.datetime.now(dt.timezone.utc):%Y-%m-%d %H:%M} UTC","",
 "Q1/Q2 here = the job's output file got a commit inside its window (git history). Q3 (is it true) = manual spot check, not yet automated.","",
 "| job | output | last change | status |","|---|---|---|---|"]+[f"| {a} | {b} | {c} | {d} |" for a,b,c,d in rows]+["",
