@@ -82,12 +82,17 @@ async def main():
             if bad: F.append(f'[{w}] added products not drawing: {len(bad)} ' + json.dumps(dict(list(bad.items())[:8])))
             INFO.append(f'[{w}] added products drawing: {len(res) - len(bad)} of {len(res)}')
             # 4. swipes: top card keeps its buttons
-            # the app's card buttons answer pointerdown (not click); a set is picked the way the tile picker does it
-            sw = await pg.evaluate("""async (n)=>{let miss=0,done=0,err='';const tick=ms=>new Promise(r=>setTimeout(r,ms));
+            # The app's card buttons answer pointerdown (not click); a set is picked the way the tile picker does it.
+            # Swipe X only: a heart on a mat LOCKS it (the app moves on to racks and hides the mat buttons on purpose), so the
+            # Dec 17 version that pressed heart first failed on live too. Each swipe waits up to 4 s for the next card's buttons
+            # (the app adds them on a 1.5 s heal tick). The deck running out is not a miss.
+            sw = await pg.evaluate("""async (n)=>{let miss=0,done=0,end=0,err='',log=[];const tick=ms=>new Promise(r=>setTimeout(r,ms));
+              const btn=async()=>{for(let k=0;k<20;k++){const b=document.querySelector('#s-mats .deck #top-m .r2yn.no');if(b)return b;
+                if(!document.querySelector('#s-mats .deck #top-m'))return 'end';await tick(200)}return null};
               try{const V=D.sets.map((s,i)=>i).filter(i=>!D.sets[i].hid);for(const i of [V[0],V[Math.floor(V.length/3)],V[Math.floor(2*V.length/3)],V[V.length-1]]){
                 resetFrom(1);S.set=i;resetFrom(2);renderAll();await tick(1200);
-                for(let j=0;j<n;j++){const y=document.querySelector('.deck .r2yn.'+(j%3?'no':'yes'));if(!y){miss++;break}
-                  y.dispatchEvent(new PointerEvent('pointerdown',{bubbles:true,cancelable:true}));done++;await tick(250)}}}catch(e){err=String(e)}return {miss,done,err}}""", 15)
+                for(let j=0;j<n;j++){const y=await btn();if(y==='end'){end++;break}if(!y){miss++;log.push([D.sets[i].slug,j]);break}
+                  y.dispatchEvent(new PointerEvent('pointerdown',{bubbles:true,cancelable:true}));done++;await tick(400)}}}catch(e){err=String(e)}return {miss,done,end,err,log}}""", 15)
             if sw.get('miss') or sw.get('done', 0) < 40: F.append(f'[{w}] swipes: the top card lost its buttons {sw}')
             INFO.append(f'[{w}] swipes {sw}')
             if sw.get('err'): F.append(f'[{w}] swipe run error: {sw["err"]}')

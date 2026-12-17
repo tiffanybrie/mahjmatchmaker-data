@@ -287,7 +287,12 @@
    "reason": "same Bella design as the neoprene mat in FYM; shown as \"Also available in leatherette\" like the other Britt Mills leatherettes",
    "added": "2026-10-29"
   },
-  "ohmymahjong.com/test-warehouse-sale-mats-in-canvas-bag": "OMM warehouse/moving sale listing (handle starts 'test-'): a grab-bag of assorted sale mats, not one design to colour-match (Oct 30 v105)",
+  "ohmymahjong.com/test-warehouse-sale-mats-in-canvas-bag": {
+   "name": "test-warehouse-sale-mats-in-canvas-bag",
+   "reason": "OMM warehouse/moving sale listing (handle starts 'test-'): a grab-bag of assorted sale mats, not one design to colour-match (Oct 30 v105)",
+   "added": "2026-12-16",
+   "by": "FYM auto release"
+  },
   "letsbebesties.com/vibrant-vortex-open-middle-mahjong-mat": {
    "name": "Vibrant Vortex Open Middle Mahjong Mat",
    "reason": "same design + the same product photo as Vibrant Vortex Simple Middle (already in FYM since v112); LBB lists it twice (checked by eye Nov 1)",
@@ -317,6 +322,60 @@
    "name": "Plumage II Neoprene Mahjong Mat",
    "reason": "only photo is a launch flyer, not for sale yet; Plumage leatherette is in the app. Remove when it has a real photo and can be bought",
    "added": "2026-11-30"
+  },
+  "letsmahj-on.com/pickle-ball-mahjong-mat": {
+   "name": "Pickle Ball-Mahjong Mat",
+   "reason": "FYM auto photo check 2026-12-17: no clean photo of the whole mat: hands and a shop chat widget cover it (independent QA).",
+   "added": "2026-12-17",
+   "by": "FYM auto release"
+  },
+  "mahjongbysi.com/west-coast-wc261211129": {
+   "name": "Deck the Tiles | Ready to Ship",
+   "reason": "FYM auto photo check 2026-12-17: This is a mat (Christmas Deck the Tiles mat), not a tile set; the photos show no tiles.",
+   "added": "2026-12-17",
+   "by": "FYM auto release"
+  },
+  "splashofcolorco.com/modcentric-bauhaus-mahjong-mat-smooth": {
+   "name": "modcentric-bauhaus-mahjong-mat-smooth",
+   "reason": "FYM auto photo check 2026-12-16: only photo of the flat mat is a size infographic with text over its edges (independent QA).",
+   "added": "2026-12-16",
+   "by": "FYM auto release"
+  },
+  "tigredetartan.com/the-house-of-scalamandre-tigre-de-tartan-chien-dragon-persimmon": {
+   "name": "Scalamandré × Tigre de Tartán · Mahjong Mat ROUND Chi'en Dragon, Persimmon",
+   "reason": "FYM auto photo check 2026-12-17: only close-up shots; no photo shows the whole round mat.",
+   "added": "2026-12-17",
+   "by": "FYM auto release"
+  },
+  "letsbebesties.com/lucky-charm-mahjong-mat": {
+   "name": "Lucky Charm Mahjong Mat",
+   "reason": "not an FYM product by the auto rules (custom / personalised / accessory / mini: rules.json skip_regex)",
+   "added": "2026-12-17",
+   "by": "FYM auto release"
+  },
+  "letsbebesties.com/teacher-tiles-custom-mahjong-mat": {
+   "name": "Teacher's Gift Custom Mahjong Mat",
+   "reason": "not an FYM product by the auto rules (custom / personalised / accessory / mini: rules.json skip_regex)",
+   "added": "2026-12-17",
+   "by": "FYM auto release"
+  },
+  "mahjongrowandco.com/bridlewood-plaid-mahjong-mat": {
+   "name": "Bridlewood Plaid Mahjong Mat",
+   "reason": "brand removed from FYM by her decision (config/code-truth.json removed_brands)",
+   "added": "2026-12-17",
+   "by": "FYM auto release"
+  },
+  "mahjongrowandco.com/poppy-blue-mahjong-mat": {
+   "name": "Poppy Blue Mahjong Mat",
+   "reason": "brand removed from FYM by her decision (config/code-truth.json removed_brands)",
+   "added": "2026-12-17",
+   "by": "FYM auto release"
+  },
+  "letsbebesties.com/tipsy-christmas-mahjong-mat": {
+   "name": "Tipsy Christmas Mahjong Mat",
+   "reason": "same product already in FYM (the store renamed or relisted it): already in the app under another listing (letsbebesties.com/tipsy-cristmas-mahjong-mat)",
+   "added": "2026-12-17",
+   "by": "FYM auto release"
   }
  }
 }

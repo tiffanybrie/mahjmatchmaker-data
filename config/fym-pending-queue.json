@@ -8,7 +8,7 @@
    "kind": "mat",
    "holiday": true,
    "url": "https://letsbebesties.com/products/pink-christmas-mahjong-mat",
-   "status": "pending photo flags",
+   "status": "in FYM (already in the app; confirmed against 1.25.23 Dec 17)",
    "source": "partner_launch_watch"
   },
   {
@@ -17,7 +17,7 @@
    "name": "10 new 'Shipped Rolled' mats (Blue Tiger, Pink Masquerade, Boho Floral x3, Peony Floral x4, Magnolia)",
    "kind": "mat",
    "url": "https://sweetjojomahjong.com/collections/all",
-   "status": "HELD: Sweet Jojo is not on the partner allow list (builder/fym_flags/nonpartner_allow.json); add only if Tiffany says it's a partner",
+   "status": "superseded: the daily FYM job diffs every partner store against the app (scripts/fym/auto/prep.py), Dec 17",
    "source": "partner_launch_watch"
   },
   {
@@ -26,7 +26,7 @@
    "name": "Tidal Glass with Simple Middle Mahjong Mat",
    "kind": "mat",
    "url": "https://letsbebesties.com/products/tidal-glass-with-simple-middle-mahjong-mat",
-   "status": "pending photo flags",
+   "status": "in FYM 1.25.23 (auto)",
    "source": "partner_launch_watch"
   },
   {
@@ -35,7 +35,7 @@
    "name": "Texas Mon Amour Mat Cream (reuses old handle texas-mon-amour-mat; repoint FYM Green card to -green)",
    "kind": "mat",
    "url": "https://www.faitamainstudio.com/products/texas-mon-amour-mat",
-   "status": "pending photo flags",
+   "status": "in FYM (already in the app; confirmed against 1.25.23 Dec 17)",
    "source": "partner_launch_watch"
   },
   {
@@ -44,7 +44,7 @@
    "name": "Nutcracker Christmas (HOLIDAY; travel size = same design, skip)",
    "kind": "mat",
    "url": "https://letsbebesties.com/products/nutcracker-christmas-mahjong-mat",
-   "status": "pending photo flags",
+   "status": "in FYM (already in the app; confirmed against 1.25.23 Dec 17)",
    "source": "partner_launch_watch"
   },
   {
@@ -53,7 +53,7 @@
    "name": "Seasons Mid-Century (travel size = same design, skip)",
    "kind": "mat",
    "url": "https://letsbebesties.com/products/seasons-mid-century-mahjong-mat",
-   "status": "pending photo flags",
+   "status": "in FYM (already in the app; confirmed against 1.25.23 Dec 17)",
    "source": "partner_launch_watch"
   },
   {
@@ -62,7 +62,7 @@
    "name": "Let's Golf! in Celadon Mist",
    "kind": "tiles",
    "url": "https://www.letsmahj-on.com/products/lets-golf-celedon-mist",
-   "status": "pending photo flags",
+   "status": "in FYM (already in the app; confirmed against 1.25.23 Dec 17)",
    "source": "partner_launch_watch",
    "note": "$385, live Nov 9 1:08pm CT; MATCH-INBOX Nov 9 6:15pm line"
   },
@@ -72,7 +72,7 @@
    "name": "Let's Golf! in Magnolia Blush",
    "kind": "tiles",
    "url": "https://www.letsmahj-on.com/products/lets-golf-celedon-mist-copy",
-   "status": "pending photo flags",
+   "status": "in FYM (already in the app; confirmed against 1.25.23 Dec 17)",
    "source": "partner_launch_watch",
    "note": "$385, live Nov 9 1:07pm CT; MATCH-INBOX Nov 9 6:15pm line"
   },
@@ -82,7 +82,7 @@
    "name": "LBB Artist Collective bulk drop (174 mats; 17 holiday)",
    "kind": "mat",
    "url": "https://letsbebesties.com",
-   "status": "pending photo flags",
+   "status": "superseded: the daily FYM job diffs every partner store against the app (scripts/fym/auto/prep.py), Dec 17",
    "source": "partner_launch_watch",
    "note": "full list in docs/status/partner-launches.json + MATCH-INBOX Nov 9 6:15pm line"
   },
@@ -92,7 +92,7 @@
    "name": "House Line No. 1 Tile Set",
    "kind": "tiles",
    "url": "https://maisonmahj.com/products/house-line-no-1-tile-set",
-   "status": "pending tile photo + walls",
+   "status": "in FYM (already in the app; confirmed against 1.25.23 Dec 17)",
    "source": "Tiffany Nov 11 1:30pm: 'Is it in Find Your Mat-ch? Are all their sets?' (none were)",
    "note": "partner; code = free shipping on tile sets; sold-out sets still go in (library)"
   },
@@ -102,7 +102,7 @@
    "name": "Keep Calm and Mahj On Tile Set",
    "kind": "tiles",
    "url": "https://maisonmahj.com/products/keep-calm-and-mahj-on-tile-set",
-   "status": "pending tile photo + walls",
+   "status": "gone from the store (404 Dec 17): nothing to add",
    "source": "Tiffany Nov 11 1:30pm: 'Is it in Find Your Mat-ch? Are all their sets?' (none were)",
    "note": "partner; code = free shipping on tile sets; sold-out sets still go in (library)"
   },
@@ -112,7 +112,7 @@
    "name": "The Baja Mahj Tile Set",
    "kind": "tiles",
    "url": "https://maisonmahj.com/products/the-baja-mahj-tile-set",
-   "status": "pending tile photo + walls",
+   "status": "in FYM (already in the app; confirmed against 1.25.23 Dec 17)",
    "source": "Tiffany Nov 11 1:30pm: 'Is it in Find Your Mat-ch? Are all their sets?' (none were)",
    "note": "partner; code = free shipping on tile sets; sold-out sets still go in (library)"
   },
@@ -122,7 +122,7 @@
    "name": "Apres Mahj Tile Set",
    "kind": "tiles",
    "url": "https://maisonmahj.com/products/apres-mahj-tile-set",
-   "status": "pending tile photo + walls",
+   "status": "in FYM (already in the app; confirmed against 1.25.23 Dec 17)",
    "source": "Tiffany Nov 11 1:30pm: 'Is it in Find Your Mat-ch? Are all their sets?' (none were)",
    "note": "partner; code = free shipping on tile sets; sold-out sets still go in (library)"
   },
@@ -132,7 +132,7 @@
    "name": "Empire State of Mahj Tile Set",
    "kind": "tiles",
    "url": "https://maisonmahj.com/products/empire-state-of-mahj-tile-set",
-   "status": "pending tile photo + walls",
+   "status": "in FYM (already in the app; confirmed against 1.25.23 Dec 17)",
    "source": "Tiffany Nov 11 1:30pm: 'Is it in Find Your Mat-ch? Are all their sets?' (none were)",
    "note": "partner; code = free shipping on tile sets; sold-out sets still go in (library)"
   },
@@ -142,7 +142,7 @@
    "name": "La Vie en Mahj Tile Set",
    "kind": "tiles",
    "url": "https://maisonmahj.com/products/la-vie-en-mahj-tile-set",
-   "status": "pending tile photo + walls",
+   "status": "gone from the store (404 Dec 17): nothing to add",
    "source": "Tiffany Nov 11 1:30pm: 'Is it in Find Your Mat-ch? Are all their sets?' (none were)",
    "note": "partner; code = free shipping on tile sets; sold-out sets still go in (library)"
   },
@@ -151,7 +151,7 @@
    "brand": "(12 partners)",
    "name": "38 partner items (24 mats + 14 tile sets: Noli June 13, Maison Mahj 4, Mahjong Register 4, Mahj Pit 3, YOLO 3, Britt Mills 2, Mahj Mood 2, Wren 2, YMI 2, Middle & Main 1, Miss Mahjong 1, Soirée 1) staged in config/fym-partner-adds-nov12-coverage.json with photo, colours, own-code link; 11 flagged hidden (packaging/close-up/too far/no photo)",
    "kind": "mixed",
-   "status": "staged; tile sets need back colour + walls; ships in next small FYM release",
+   "status": "superseded: the daily FYM job diffs every partner store against the app (scripts/fym/auto/prep.py), Dec 17",
    "source": "partner coverage owner"
   },
   {
@@ -161,7 +161,7 @@
    "kind": "mat",
    "holiday": false,
    "url": "https://letsbebesties.com/products/blue-paint-feathers-with-a-simple-middle-mahjong-mat",
-   "status": "pending photo flags",
+   "status": "in FYM 1.25.23 (auto)",
    "source": "partner_launch_watch"
   },
   {
@@ -171,7 +171,7 @@
    "kind": "mat",
    "holiday": false,
    "url": "https://letsbebesties.com/products/dont-be-koi-stm-artist-mahjong-mat",
-   "status": "pending photo flags",
+   "status": "in FYM 1.25.23 (auto)",
    "source": "partner_launch_watch"
   },
   {
@@ -181,7 +181,7 @@
    "kind": "mat",
    "holiday": false,
    "url": "https://letsbebesties.com/products/year-of-the-g-o-a-t-stm-artist-mahjong-mat",
-   "status": "pending photo flags",
+   "status": "in FYM (already in the app; confirmed against 1.25.23 Dec 17)",
    "source": "partner_launch_watch"
   },
   {
@@ -191,7 +191,7 @@
    "kind": "mat",
    "holiday": false,
    "url": "https://letsbebesties.com/products/ouro4us-stm-artist-mahjong-mat",
-   "status": "pending photo flags",
+   "status": "in FYM (already in the app; confirmed against 1.25.23 Dec 17)",
    "source": "partner_launch_watch"
   },
   {
@@ -201,7 +201,7 @@
    "kind": "mat",
    "holiday": false,
    "url": "https://letsbebesties.com/products/mahj-tab-stm-artist-mahjong-mat",
-   "status": "pending photo flags",
+   "status": "in FYM (already in the app; confirmed against 1.25.23 Dec 17)",
    "source": "partner_launch_watch"
   },
   {
@@ -211,7 +211,7 @@
    "kind": "mat",
    "holiday": false,
    "url": "https://letsbebesties.com/products/electric-avenue-stm-artist-mahjong-mat",
-   "status": "pending photo flags",
+   "status": "in FYM (already in the app; confirmed against 1.25.23 Dec 17)",
    "source": "partner_launch_watch"
   },
   {
@@ -221,7 +221,7 @@
    "kind": "mat",
    "holiday": false,
    "url": "https://letsbebesties.com/products/denim-darling-stm-artist-mahjong-mat",
-   "status": "pending photo flags",
+   "status": "in FYM (already in the app; confirmed against 1.25.23 Dec 17)",
    "source": "partner_launch_watch"
   },
   {
@@ -231,7 +231,7 @@
    "kind": "mat",
    "holiday": false,
    "url": "https://www.bamletsmahjong.com/products/flutter-bloom-watercolor-mahjong-mat-bright-colorway",
-   "status": "pending photo flags",
+   "status": "in FYM 1.25.23 (auto)",
    "source": "partner_launch_watch"
   },
   {
@@ -491,7 +491,7 @@
    "kind": "mat",
    "holiday": false,
    "url": "https://sweetjojomahjong.com/products/mahjmat-naturetoile-tp-gr-mahjong-mat-for-table",
-   "status": "queued; visible only after photo flags (CLAUDE.md FYM rules 5-6)",
+   "status": "in FYM 1.25.23 (auto)",
    "source": "partner watch Dec 16 6:23pm store diff"
   },
   {
@@ -501,7 +501,7 @@
    "kind": "mat",
    "holiday": false,
    "url": "https://sweetjojomahjong.com/products/mahjmat-graphicleaf-mahjong-mat-for-table",
-   "status": "queued; visible only after photo flags (CLAUDE.md FYM rules 5-6)",
+   "status": "in FYM 1.25.23 (auto)",
    "source": "partner watch Dec 16 6:23pm store diff"
   },
   {
@@ -511,7 +511,7 @@
    "kind": "mat",
    "holiday": true,
    "url": "https://shop.andersruff.com/products/tartan-tidings-mahjong-mat",
-   "status": "queued; visible only after photo flags (CLAUDE.md FYM rules 5-6)",
+   "status": "in FYM (already in the app; confirmed against 1.25.23 Dec 17)",
    "source": "partner watch Dec 16 6:23pm store diff"
   },
   {
@@ -521,7 +521,7 @@
    "kind": "mat",
    "holiday": true,
    "url": "https://letsbebesties.com/products/my-valentine-lillian-claire-designs-artist-mahjong-mat",
-   "status": "queued; visible only after photo flags (CLAUDE.md FYM rules 5-6)",
+   "status": "in FYM 1.25.23 (auto)",
    "source": "partner watch Dec 16 6:23pm store diff"
   }
  ]

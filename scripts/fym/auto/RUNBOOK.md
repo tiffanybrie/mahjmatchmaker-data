@@ -14,7 +14,7 @@ how the app looks or works. A change to the app's look or behaviour is not this 
    except assets/tiles) and /tmp/fymfsp (fym-site-preview release folders). Run every later command from /tmp/fymrepo.
 1. `python3 scripts/fym/auto/prep.py`. It reads the live build, re-reads stock from every store, diffs every partner store's catalogue
    against the app (plus the open rows of config/new-products-ledger.json and config/fym-pending-queue.json), applies the hold rules
-   (rules.json), downloads up to 5 photos per product and draws /tmp/fymauto/sheets/NN.jpg.
+   (rules.json), downloads up to 8 photos per product (every photo is looked at before a pull) and draws /tmp/fymauto/sheets/NN.jpg.
 2. PHOTO CHECK, by eye (docs/FYM-PHOTO-PROTOCOL.md). Split /tmp/fymauto/sheets/NN.jpg into groups of about 9 sheets and start one
    general-purpose subagent per group, all in one message (parallel). Each subagent's prompt: "Read
    /tmp/fymrepo/scripts/fym/auto/PHOTO-CHECK-BRIEF.md and follow it for sheets NN..MM." Each writes /tmp/fymauto/decisions/sNN.json.
@@ -56,12 +56,20 @@ how the app looks or works. A change to the app's look or behaviour is not this 
 ## Nothing new
 If prep finds no candidate and no stock change: no release. Write docs/status/fym-auto.json with `"nothing new"` and stop.
 
+
+## No artifacts connector (scheduled sessions may start without claude-artifacts tools)
+Ship anyway. Instead of the two artifact steps in step 5 and the HQ item in BLOCKED:
+- copy /tmp/fymauto/page/log-<n>.json and /tmp/fymauto/page/entry.js to docs/fym/page-pending/<version>/ and commit them with the records;
+- put the blocked reason (if any) in docs/status/fym-auto.json `blocked` as usual.
+The rebuild sweep (it has the connector) posts every docs/fym/page-pending/<version>/ to What Went Into the App, deletes that folder, and
+turns a fym-auto.json `blocked` reason into the one HQ fyi line. proof_of_run.py shows both as RED until done, so nothing waits silently.
+
 ## BLOCKED (say it once)
 Write docs/status/fym-auto.json with the exact reason (step, command, last lines of its output). Then, only if
 docs/status/fym-auto.json did not already carry the SAME reason yesterday: add ONE item to HQ (artifact 5f9eff6f-cb0b-483a-a292-78d3967a86ef)
 doc hq/now array "fyi" (read it, copy an existing item's shape, write with ifVersion, change nothing else):
 "Find Your Mat-ch did not update today: <reason in plain words>. Nothing is needed from you." unless the fix truly needs her (a password,
-a yes for a new brand); then say exactly what, once. Never ask her to paste anything, never give her homework.
+a yes for a new brand); then say exactly what, once. After the HQ item is written, set `"hq_told": true` in docs/status/fym-auto.json (proof_of_run.py shows a blocked run RED until it is). Never ask her to paste anything, never give her homework.
 
 ## Rules this job keeps (the gate checks most of them)
 - Partners only (config/code-truth.json). No non-partner brand without her yes. No Mahjong Studios mats. No Splash of Color tile sets.

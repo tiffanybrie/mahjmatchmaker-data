@@ -2,7 +2,58 @@
  "_doc": "Table view walls gate (scripts/checks/fym_backs_check.py, fym_gate [177]). exceptions: explicit flagged sets with a reason (e.g. no photo shows the back). backlog: FROZEN Dec 12 2026 baseline of sets already flat/tiny in live 1.25.21; it may only shrink; owned by the rebuild session, plan docs/fym/BACKS-BACKLOG-PLAN.md, ledger docs/fym/backs-ledger.json. No new set may be added to the backlog.",
  "backlog_frozen": "2026-12-12",
  "backlog_count_at_freeze": 303,
- "exceptions": {},
+ "exceptions": {
+  "amahj-primary-signature-rummy": {
+   "reason": "no store photo shows the tile backs (auto add 1.25.23)",
+   "by": "FYM auto release",
+   "date": "2026-12-17"
+  },
+  "bam-social-butterfly-bright-colorway-blue-skies": {
+   "reason": "no store photo shows the tile backs (auto add 1.25.23)",
+   "by": "FYM auto release",
+   "date": "2026-12-17"
+  },
+  "bam-social-butterfly-brilliant-blue": {
+   "reason": "no store photo shows the tile backs (auto add 1.25.23)",
+   "by": "FYM auto release",
+   "date": "2026-12-17"
+  },
+  "bam-social-butterfly-garden-green": {
+   "reason": "no store photo shows the tile backs (auto add 1.25.23)",
+   "by": "FYM auto release",
+   "date": "2026-12-17"
+  },
+  "bam-social-butterfly-pink-chiffon": {
+   "reason": "no store photo shows the tile backs (auto add 1.25.23)",
+   "by": "FYM auto release",
+   "date": "2026-12-17"
+  },
+  "bam-social-butterfly-bright-colorway-pink-tulip": {
+   "reason": "no store photo shows the tile backs (auto add 1.25.23)",
+   "by": "FYM auto release",
+   "date": "2026-12-17"
+  },
+  "noli-blue-chinoiserie-mahjong-tiles": {
+   "reason": "no store photo shows the tile backs (auto add 1.25.23)",
+   "by": "FYM auto release",
+   "date": "2026-12-17"
+  },
+  "noli-palm-springs-mahjong-tiles": {
+   "reason": "no store photo shows the tile backs (auto add 1.25.23)",
+   "by": "FYM auto release",
+   "date": "2026-12-17"
+  },
+  "oh-lsf-coquette-mahjong-tiles": {
+   "reason": "no store photo shows the tile backs (auto add 1.25.23)",
+   "by": "FYM auto release",
+   "date": "2026-12-17"
+  },
+  "noli-the-country-club-set": {
+   "reason": "no store photo shows the tile backs (auto add 1.25.23)",
+   "by": "FYM auto release",
+   "date": "2026-12-17"
+  }
+ },
  "backlog": {
   "amara": {
    "brand": "Oh My Mahjong",

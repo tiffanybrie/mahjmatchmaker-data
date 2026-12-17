@@ -129,7 +129,7 @@ def card_rows(hh, tpl, p, why_forced=None):
             rows.append(dict(name=f"{title} · {nm}", vname=nm, variant=v['id'], imgs=[fi] + [i for i in imgs if i != fi][:3], avail=any(x.get('available') for x in vs),
                              price=min(float(x['price']) for x in vs if x.get('price')), key=f"{hh}/{p['handle']}--{slug(nm)}"))
     else:
-        rows.append(dict(name=title, vname='', variant=None, imgs=imgs[:5], avail=avail, price=min(prices), key=f"{hh}/{p['handle']}"))
+        rows.append(dict(name=title, vname='', variant=None, imgs=imgs[:8], avail=avail, price=min(prices), key=f"{hh}/{p['handle']}"))
     for r in rows:
         r.update(kind=k, brand=tpl['bn'], host=tpl['host'], handle=p['handle'], created=(p.get('created_at') or '')[:10], published=(p.get('published_at') or '')[:10],
                  pre=bool(re.search(r'pre-?order|preorder', title + ' ' + p['handle'] + ' ' + ' '.join(p.get('tags') or []), re.I)), held=list(held), forced=why_forced,
@@ -190,7 +190,7 @@ for d in (IMG, SH):
     shutil.rmtree(d, ignore_errors=True); os.makedirs(d)
 def fetch(c):
     os.makedirs(f"{IMG}/{c['id']}", exist_ok=True); got = []
-    for n, u in enumerate(c['imgs'][:5]):
+    for n, u in enumerate(c['imgs'][:8]):
         u = u if u.startswith('http') else 'https:' + u
         try:
             b = get(u + ('&' if '?' in u else '?') + 'width=1600', 60, binary=True)
@@ -207,14 +207,14 @@ order = sorted(todo, key=lambda c: (c['brand'], c['kind'], c['name']))
 for n, c in enumerate(order, 1): c['no'] = n
 PER = 6; T = 260
 for s in range(0, len(order), PER):
-    rows = order[s:s + PER]; sheet = Image.new('RGB', (40 + 5 * (T + 12), len(rows) * (T + 60) + 10), 'white'); d = ImageDraw.Draw(sheet)
+    rows = order[s:s + PER]; sheet = Image.new('RGB', (40 + 8 * (T + 12), len(rows) * (T + 60) + 10), 'white'); d = ImageDraw.Draw(sheet)
     for r, c in enumerate(rows):
         y = 10 + r * (T + 60)
         d.text((10, y), f"#{c['no']}  {c['kind'].upper()} · {c['brand']} · {c['name'][:70]}  ${c['price']:.0f}{'' if c['avail'] else ' · SOLD OUT'}{' · PREORDER' if c['pre'] else ''}", fill='black', font=F)
         for ph in c['photos']:
             if 'error' in ph: continue
             im = Image.open(f"{IMG}/{c['id']}/{ph['n']}.jpg"); im.thumbnail((T, T)); x = 20 + ph['n'] * (T + 12)
-            sheet.paste(im, (x, y + 32)); d.text((x + 4, y + 34), 'abcde'[ph['n']], fill='red', font=F)
+            sheet.paste(im, (x, y + 32)); d.text((x + 4, y + 34), 'abcdefgh'[ph['n']], fill='red', font=F)
             d.text((x + 4, y + 34 + T - 24), f"{ph['w']}x{ph['h']}", fill='blue', font=FS)
     sheet.save(f'{SH}/{s // PER + 1:02d}.jpg', quality=85)
     jsave(f'{SH}/{s // PER + 1:02d}.json', [{k_: c.get(k_) for k_ in ('no', 'id', 'kind', 'brand', 'name', 'price', 'avail', 'pre', 'photos', 'body')} for c in rows])

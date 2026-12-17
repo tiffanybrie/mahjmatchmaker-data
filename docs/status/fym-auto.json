@@ -1,0 +1,33 @@
+{
+ "_about": "FYM auto release (scripts/fym/auto/RUNBOOK.md): one line per run. proof_of_run turns red after 30h without a write.",
+ "date": "2026-12-17T13:50:59-05:00",
+ "result": "shipped",
+ "live_before": "1.25.22",
+ "live_after": "1.25.23",
+ "added": {
+  "Tile set": 13,
+  "Mat": 179,
+  "Rack": 6
+ },
+ "stock": {
+  "Back in stock": 34,
+  "Now sold out": 35
+ },
+ "held": 405,
+ "pulled_by_photo_check": 41,
+ "blocked": null,
+ "last_blocked_said": null,
+ "history": [
+  {
+   "date": "2026-12-17T13:50:59-05:00",
+   "result": "shipped",
+   "live_after": "1.25.23",
+   "added": {
+    "Tile set": 13,
+    "Mat": 179,
+    "Rack": 6
+   },
+   "blocked": null
+  }
+ ]
+}

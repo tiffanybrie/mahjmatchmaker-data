@@ -1,6 +1,6 @@
 {
-"_about": "FYM stock check (In stock only filter). Dec 6: store read from the shell (every visible item /products/<handle>.js), applied by builder/fym_fix_dec05/stock12513.py.",
-"checked": "2026-12-06",
+"_about": "FYM stock check (In stock only filter). Written by scripts/fym/auto (store read from the cloud, 2026-12-17).",
+"checked": "2026-12-17",
 "items": {
 "m:alb2:bespoke-mahjong-cranes-and-clouds": {
 "in": true,
@@ -43,8 +43,8 @@
 "how": "unknown (not a Shopify product link)"
 },
 "m:alb2:ozark-mah-jongg-carson-vintage": {
-"in": false,
-"how": "kept earlier sold-out flag (not a Shopify product link)"
+"in": true,
+"how": "unknown (not a Shopify product link)"
 },
 "m:alb2:splash-of-color-preppy-animal-print": {
 "in": true,
@@ -231,7 +231,7 @@
 "price": 78.0
 },
 "m:amahjline.com/pink-green-amahj-game-mat": {
-"in": false,
+"in": true,
 "how": "shopify product",
 "price": 78.0
 },
@@ -370,13 +370,11 @@
 },
 "m:bougiemahjong.com/amethyst-luxe-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:bougiemahjong.com/aviary-garden-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:bougiemahjong.com/azure-dolphin-cove-mahjong-mat": {
 "in": false,
@@ -384,48 +382,39 @@
 },
 "m:bougiemahjong.com/azure-harbor-regatta-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:bougiemahjong.com/black-tie-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:bougiemahjong.com/blue-hydrangea-terrace-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 85.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:bougiemahjong.com/blue-porcelain-estate-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:bougiemahjong.com/blushing-zebra-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:bougiemahjong.com/buffalo-plaid-snow-day-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:bougiemahjong.com/canine-garden-party-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:bougiemahjong.com/champagne-conservatory-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:bougiemahjong.com/chinoiserie-christmas-conservatory-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:bougiemahjong.com/citrus-veranda-mahjong-mat": {
 "in": false,
@@ -437,18 +426,15 @@
 },
 "m:bougiemahjong.com/cobalt-garden-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:bougiemahjong.com/country-club-christmas-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:bougiemahjong.com/electric-bloom-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 85.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:bougiemahjong.com/electric-citrus-social-mahjong-mat": {
 "in": false,
@@ -456,58 +442,47 @@
 },
 "m:bougiemahjong.com/electric-hibiscus-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:bougiemahjong.com/emerald-society-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:bougiemahjong.com/fiesta-bloom-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:bougiemahjong.com/french-powder-blue-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:bougiemahjong.com/ghouls-night-in-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:bougiemahjong.com/gilded-peacock-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:bougiemahjong.com/grand-prix-estate-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:bougiemahjong.com/grandmillennial-peony-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:bougiemahjong.com/happy-camper-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:bougiemahjong.com/hibiscus-lagoon-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:bougiemahjong.com/hibiscus-palm-club-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:bougiemahjong.com/hibiscus-ribbon-mahjong-mat": {
 "in": false,
@@ -515,88 +490,71 @@
 },
 "m:bougiemahjong.com/imperial-koi-pond-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:bougiemahjong.com/imperial-peacock-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:bougiemahjong.com/indigo-marina-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:bougiemahjong.com/indigo-reef-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:bougiemahjong.com/ivory-pagoda-silhouette-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:bougiemahjong.com/jade-pagoda-chinoiserie-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:bougiemahjong.com/jaguar-royale-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:bougiemahjong.com/lake-house-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:bougiemahjong.com/lemon-chinoiserie-garden-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:bougiemahjong.com/liberty-250-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:bougiemahjong.com/liberty-regatta-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:bougiemahjong.com/limoncello-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:bougiemahjong.com/linen-blossom-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:bougiemahjong.com/lotus-pavilion-mahjong-mat": {
-"in": false,
-"how": "shopify product",
-"price": 80.0
+"in": true,
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:bougiemahjong.com/midnight-hibiscus-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:bougiemahjong.com/midnight-koi-garden-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:bougiemahjong.com/moonlit-crane-garden-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:bougiemahjong.com/nantucket-hydrangea-harbor-mahjong-mat": {
 "in": false,
@@ -604,8 +562,7 @@
 },
 "m:bougiemahjong.com/navy-club-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:bougiemahjong.com/northpoint-club-mahjong-mat": {
 "in": false,
@@ -617,123 +574,99 @@
 },
 "m:bougiemahjong.com/palm-beach-blossom-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:bougiemahjong.com/palm-beach-summerween-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:bougiemahjong.com/palm-blush-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:bougiemahjong.com/palm-court-tennis-club-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:bougiemahjong.com/palm-garden-tropical-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:bougiemahjong.com/palm-grove-links-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:bougiemahjong.com/palm-harbor-club-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:bougiemahjong.com/palm-ribbon-garden-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:bougiemahjong.com/palm-royale-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:bougiemahjong.com/parchment-estate-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:bougiemahjong.com/paris-conservatory-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:bougiemahjong.com/parisian-garden-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:bougiemahjong.com/pastel-opaline-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:bougiemahjong.com/peppermint-chinoiserie-christmas-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:bougiemahjong.com/pink-reef-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:bougiemahjong.com/pink-regatta-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:bougiemahjong.com/porcelain-crane-garden-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:bougiemahjong.com/riviera-leopard-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:bougiemahjong.com/scarlet-sakura-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:bougiemahjong.com/seaside-escape-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:bougiemahjong.com/silk-dragon-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:bougiemahjong.com/strawberry-gingham-garden-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:bougiemahjong.com/tortoiseshell-after-dark-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:bougiemahjong.com/vino-amici-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:brittmillsdesign.com/aria-britt-mills-mahjong-mat": {
 "in": true,
@@ -835,7 +768,7 @@
 "price": 90.0
 },
 "m:brittmillsdesign.com/glory-neoprene-mahjong-mat-copy": {
-"in": false,
+"in": true,
 "how": "shopify product",
 "price": 90.0
 },
@@ -899,7 +832,7 @@
 "price": 90.0
 },
 "m:brittmillsdesign.com/legacy-britt-mills-mahjong-mat": {
-"in": false,
+"in": true,
 "how": "shopify product",
 "price": 90.0
 },
@@ -930,7 +863,8 @@
 },
 "m:brittmillsdesign.com/merrywood-neoprene-mahjong-mat-arriving-late-october": {
 "in": true,
-"how": "preorder (store says unavailable, link says arriving / pre-order)"
+"how": "shopify product",
+"price": 90.0
 },
 "m:brittmillsdesign.com/mia-leatherette-mahjong-mat": {
 "in": true,
@@ -982,9 +916,8 @@
 "price": 180.0
 },
 "m:brittmillsdesign.com/plumage-neoprene-mahjong-mat": {
-"in": false,
-"how": "shopify product",
-"price": 90.0
+"in": true,
+"how": "preorder (store says unavailable, link says arriving / pre-order)"
 },
 "m:brittmillsdesign.com/quinn-britt-mills-mahjong-mat": {
 "in": true,
@@ -1032,7 +965,7 @@
 "price": 90.0
 },
 "m:brittmillsdesign.com/royal-neoprene-mahjong-mat": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 90.0
 },
@@ -1062,7 +995,7 @@
 "price": 180.0
 },
 "m:brittmillsdesign.com/soiree-scalloped-neoprene-mahjong-mat": {
-"in": false,
+"in": true,
 "how": "shopify product",
 "price": 100.0
 },
@@ -1083,8 +1016,7 @@
 },
 "m:brittmillsdesign.com/viola-neoprene-mahjong-mat-arriving-late-october": {
 "in": true,
-"how": "shopify product",
-"price": 90.0
+"how": "preorder (store says unavailable, link says arriving / pre-order)"
 },
 "m:brittmillsdesign.com/walk-in-the-park-britt-mills-mahjong-mat": {
 "in": true,
@@ -1173,19 +1105,20 @@
 },
 "m:faitamainstudio.com/le-madeline": {
 "in": true,
-"how": "unknown (http 404)"
+"how": "unknown (HTTP Error 404: Not Found)"
 },
 "m:faitamainstudio.com/saint-remy-mat": {
-"in": false,
-"how": "kept earlier sold-out flag (http 404)"
+"in": true,
+"how": "unknown (HTTP Error 404: Not Found)"
 },
 "m:faitamainstudio.com/texas-mon-amour-mat": {
-"in": false,
-"how": "kept earlier sold-out flag (http 404)"
+"in": true,
+"how": "unknown (HTTP Error 404: Not Found)"
 },
 "m:faitamainstudio.com/texas-mon-amour-mat-chocolate-blue": {
-"in": true,
-"how": "unknown (http 404)"
+"in": false,
+"how": "shopify product",
+"price": 175.0
 },
 "m:faitamainstudio.com/texas-mon-amour-mat-green": {
 "in": true,
@@ -1194,7 +1127,7 @@
 },
 "m:faitamainstudio.com/texas-mon-amour-mat-peach": {
 "in": true,
-"how": "unknown (http 404)"
+"how": "unknown (HTTP Error 404: Not Found)"
 },
 "m:goldenpond:midori-shadows": {
 "in": true,
@@ -2009,7 +1942,7 @@
 "m:letsbebesties.com/denim-darling-stm-artist-mahjong-mat": {
 "in": true,
 "how": "shopify product",
-"price": 125.0
+"price": 110.0
 },
 "m:letsbebesties.com/diamond-pattern-with-directions-artist-collab-leatherette": {
 "in": false,
@@ -2092,7 +2025,7 @@
 "m:letsbebesties.com/electric-avenue-stm-artist-mahjong-mat": {
 "in": true,
 "how": "shopify product",
-"price": 125.0
+"price": 110.0
 },
 "m:letsbebesties.com/electric-petal-garden-mahjong-mat": {
 "in": true,
@@ -2737,7 +2670,7 @@
 "m:letsbebesties.com/mahj-tab-stm-artist-mahjong-mat": {
 "in": true,
 "how": "shopify product",
-"price": 125.0
+"price": 110.0
 },
 "m:letsbebesties.com/mahjong-dragon-neoprene-mahjong-mat": {
 "in": true,
@@ -3017,7 +2950,7 @@
 "m:letsbebesties.com/ouro4us-stm-artist-mahjong-mat": {
 "in": true,
 "how": "shopify product",
-"price": 125.0
+"price": 110.0
 },
 "m:letsbebesties.com/oysters-wanda-viola-artist-mahjong-mat": {
 "in": true,
@@ -3391,8 +3324,7 @@
 },
 "m:letsbebesties.com/red-and-blue-paisley-bandana-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 60.0
+"how": "unknown (HTTP Error 404: Not Found)"
 },
 "m:letsbebesties.com/red-chartreuse-boho-rug-wanda-viola-artist-mahjong-mat": {
 "in": true,
@@ -3441,7 +3373,7 @@
 },
 "m:letsbebesties.com/rooster-sphere-mahjong-mat": {
 "in": true,
-"how": "unknown (http 404)"
+"how": "unknown (HTTP Error 404: Not Found)"
 },
 "m:letsbebesties.com/rose-bunches-mahjong-mat-mahj-game-tabletop": {
 "in": true,
@@ -3495,7 +3427,7 @@
 },
 "m:letsbebesties.com/save-the-tatas-charity-donation-included-neoprene-mahjong-mat": {
 "in": true,
-"how": "unknown (http 404)"
+"how": "unknown (HTTP Error 404: Not Found)"
 },
 "m:letsbebesties.com/scalloped-striped-bright-wanda-viola-artist-mahjong-mat": {
 "in": true,
@@ -3813,7 +3745,7 @@
 },
 "m:letsbebesties.com/tipsy-cristmas-mahjong-mat": {
 "in": true,
-"how": "unknown (http 404)"
+"how": "unknown (HTTP Error 404: Not Found)"
 },
 "m:letsbebesties.com/tomato-tango-ac-studios-artist-mahjong-mat": {
 "in": true,
@@ -3902,8 +3834,7 @@
 },
 "m:letsbebesties.com/watercolor-lilies-leatherette": {
 "in": true,
-"how": "shopify product",
-"price": 60.0
+"how": "unknown (HTTP Error 404: Not Found)"
 },
 "m:letsbebesties.com/watercolor-pink-blooms-artist-collab-mahjong-mat": {
 "in": true,
@@ -3972,7 +3903,7 @@
 "m:letsbebesties.com/year-of-the-g-o-a-t-stm-artist-mahjong-mat": {
 "in": true,
 "how": "shopify product",
-"price": 125.0
+"price": 110.0
 },
 "m:letsbebesties.com/year-of-the-horse-artist-collab-mahjong-mat": {
 "in": false,
@@ -4551,7 +4482,7 @@
 "price": 70.0
 },
 "m:mahjandvine.com/chinoiserie-song-bird-copy": {
-"in": false,
+"in": true,
 "how": "shopify product",
 "price": 70.0
 },
@@ -4705,7 +4636,7 @@
 "price": 65.0
 },
 "m:mahjmood.com/mahj-in-bloom-mat": {
-"in": false,
+"in": true,
 "how": "shopify product",
 "price": 65.0
 },
@@ -4725,9 +4656,8 @@
 "price": 65.0
 },
 "m:mahjmood.com/rally-in-pink-mat-four-winds-social-collab-mat-benefitting-pink-fund": {
-"in": false,
-"how": "shopify product",
-"price": 70.0
+"in": true,
+"how": "preorder (store says unavailable, link says arriving / pre-order)"
 },
 "m:mahjmood.com/secret-garden-mat": {
 "in": true,
@@ -4740,7 +4670,7 @@
 "price": 65.0
 },
 "m:mahjmood.com/spring-fling-mat": {
-"in": false,
+"in": true,
 "how": "shopify product",
 "price": 65.0
 },
@@ -5039,7 +4969,7 @@
 "price": 80.0
 },
 "m:mahjongrowandco.com/foxhill-plaid-mahjong-mat": {
-"in": false,
+"in": true,
 "how": "shopify product",
 "price": 80.0
 },
@@ -5109,7 +5039,7 @@
 "price": 98.0
 },
 "m:mahjpit.co/evergreen-mat": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 98.0
 },
@@ -5154,7 +5084,7 @@
 "price": 98.0
 },
 "m:mahjpit.co/pixel-pusher-mat": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 98.0
 },
@@ -5194,12 +5124,12 @@
 "price": 98.0
 },
 "m:mahjpit.co/the-line-mat-copy": {
-"in": false,
+"in": true,
 "how": "shopify product",
 "price": 98.0
 },
 "m:mahjpit.co/the-quigley-mat": {
-"in": false,
+"in": true,
 "how": "shopify product",
 "price": 98.0
 },
@@ -5299,7 +5229,7 @@
 "price": 90.0
 },
 "m:mahjsquadshop.com/the-study-mat": {
-"in": false,
+"in": true,
 "how": "shopify product",
 "price": 90.0
 },
@@ -5324,109 +5254,89 @@
 "price": 120.0
 },
 "m:mahjtilehaus.com/white-lotus-mat": {
-"in": false,
+"in": true,
 "how": "shopify product",
 "price": 145.0
 },
 "m:maisonmahj.com/the-afternoon-tea-mat": {
 "in": true,
-"how": "shopify product",
-"price": 95.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:maisonmahj.com/the-alpine-mat": {
 "in": true,
-"how": "shopify product",
-"price": 95.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:maisonmahj.com/the-archway-mat": {
-"in": false,
-"how": "shopify product",
-"price": 95.0
+"in": true,
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:maisonmahj.com/the-chalet-mat": {
 "in": true,
-"how": "shopify product",
-"price": 95.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:maisonmahj.com/the-downtown-martini-mat-espresso": {
 "in": true,
-"how": "shopify product",
-"price": 95.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:maisonmahj.com/the-emerald-martini-nyc-mat": {
 "in": true,
-"how": "shopify product",
-"price": 95.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:maisonmahj.com/the-evergreen-mat": {
 "in": true,
-"how": "shopify product",
-"price": 95.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:maisonmahj.com/the-flower-market-mat": {
-"in": false,
-"how": "shopify product",
-"price": 95.0
+"in": true,
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:maisonmahj.com/the-house-mat-checkmate-edition": {
 "in": true,
-"how": "shopify product",
-"price": 95.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:maisonmahj.com/the-house-mat-monogram-edition": {
 "in": true,
-"how": "shopify product",
-"price": 95.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:maisonmahj.com/the-house-mat-stripe-edition": {
 "in": true,
-"how": "shopify product",
-"price": 95.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:maisonmahj.com/the-house-mat-tile-edition": {
 "in": true,
-"how": "shopify product",
-"price": 95.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:maisonmahj.com/the-london-icons-mat": {
 "in": true,
-"how": "shopify product",
-"price": 95.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:maisonmahj.com/the-maison-ribbon-mat": {
 "in": true,
-"how": "shopify product",
-"price": 95.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:maisonmahj.com/the-mayfair-stripe-mat": {
 "in": true,
-"how": "shopify product",
-"price": 95.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:maisonmahj.com/the-palm-mat": {
 "in": true,
-"how": "shopify product",
-"price": 95.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:maisonmahj.com/the-paris-mat-la-vie-en-mahj-edition": {
 "in": true,
-"how": "shopify product",
-"price": 95.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:maisonmahj.com/the-paris-mat-rue-de-paris-edition": {
-"in": false,
-"how": "shopify product",
-"price": 95.0
+"in": true,
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:maisonmahj.com/the-snowfall-mat": {
 "in": true,
-"how": "shopify product",
-"price": 95.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:maisonmahj.com/the-winter-garland-mat": {
 "in": true,
-"how": "shopify product",
-"price": 95.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:missmahjong.com/after-party-mahjong-playing-mat": {
 "in": true,
@@ -5504,7 +5414,7 @@
 "price": 80.0
 },
 "m:missmahjong.com/hope-chest-mahjong-playing-mat": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 80.0
 },
@@ -5534,7 +5444,7 @@
 "price": 80.0
 },
 "m:missmahjong.com/miss-cowgirl-lasso-mahjong-mat": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 70.0
 },
@@ -5629,7 +5539,7 @@
 "price": 65.0
 },
 "m:myfairmahjong.com/mat-garden-party-meadow": {
-"in": false,
+"in": true,
 "how": "shopify product",
 "price": 65.0
 },
@@ -5749,8 +5659,8 @@
 "price": 90.0
 },
 "m:ozarkmahjong.com/baker-traditional-mat": {
-"in": false,
-"how": "kept earlier sold-out flag (not a Shopify product link)"
+"in": true,
+"how": "unknown (not a Shopify product link)"
 },
 "m:ozarkmahjong.com/trent-celadon-mahjong-mat": {
 "in": true,
@@ -5761,29 +5671,29 @@
 "how": "unknown (not a Shopify product link)"
 },
 "m:ozarkmahjong.com/winslow-1920-noir-mat": {
-"in": false,
-"how": "kept earlier sold-out flag (not a Shopify product link)"
+"in": true,
+"how": "unknown (not a Shopify product link)"
 },
 "m:ozarkmahjong.com/winslow-1920-original-navy-blue-mat": {
-"in": false,
-"how": "kept earlier sold-out flag (not a Shopify product link)"
+"in": true,
+"how": "unknown (not a Shopify product link)"
 },
 "m:ozarkmahjong.com/winslow-1920-rouge-mat": {
-"in": false,
-"how": "kept earlier sold-out flag (not a Shopify product link)"
+"in": true,
+"how": "unknown (not a Shopify product link)"
 },
 "m:peacelovemahjong.com/leather-mat-with-mat-tube?v=67801473679652": {
-"in": false,
+"in": true,
 "how": "shopify variant",
 "price": 100.0
 },
 "m:peacelovemahjong.com/leather-mat-with-mat-tube?v=67801473745188": {
-"in": false,
+"in": true,
 "how": "shopify variant",
 "price": 100.0
 },
 "m:peacelovemahjong.com/leather-mat-with-mat-tube?v=67801473777956": {
-"in": false,
+"in": true,
 "how": "shopify variant",
 "price": 100.0
 },
@@ -5893,7 +5803,7 @@
 "price": 70.0
 },
 "m:peacelovemahjong.com/mahjong-mats-holiday?v=67570521571620": {
-"in": true,
+"in": false,
 "how": "shopify variant",
 "price": 70.0
 },
@@ -6261,7 +6171,7 @@
 "price": 96.0
 },
 "m:shop.andersruff.com/mahj-the-city-mahjong-mat": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 96.0
 },
@@ -6301,7 +6211,7 @@
 "price": 96.0
 },
 "m:shop.andersruff.com/palm-springs-mahjong-mat": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 96.0
 },
@@ -6366,7 +6276,7 @@
 "price": 106.0
 },
 "m:shop.andersruff.com/van-gogh-starry-night-wheat-field-with-cypresses-reversible-mahjong-mat": {
-"in": false,
+"in": true,
 "how": "shopify product",
 "price": 106.0
 },
@@ -6462,35 +6372,35 @@
 },
 "m:silkmahjong.com/mahjong-mat-2993989": {
 "in": true,
-"how": "unknown (http 404)"
+"how": "unknown (HTTP Error 404: Not Found)"
 },
 "m:silkmahjong.com/mahjong-mat-2994000": {
 "in": true,
-"how": "unknown (http 404)"
+"how": "unknown (HTTP Error 404: Not Found)"
 },
 "m:silkmahjong.com/mahjong-mat-2994005": {
 "in": true,
-"how": "unknown (http 404)"
+"how": "unknown (HTTP Error 404: Not Found)"
 },
 "m:silkmahjong.com/mahjong-mat-2994012": {
 "in": true,
-"how": "unknown (http 404)"
+"how": "unknown (HTTP Error 404: Not Found)"
 },
 "m:silkmahjong.com/mahjong-mat-2994018": {
 "in": true,
-"how": "unknown (http 404)"
+"how": "unknown (HTTP Error 404: Not Found)"
 },
 "m:silkmahjong.com/mahjong-mat-3105516": {
 "in": true,
-"how": "unknown (http 404)"
+"how": "unknown (HTTP Error 404: Not Found)"
 },
 "m:silkmahjong.com/mahjong-mat-3105518": {
 "in": true,
-"how": "unknown (http 404)"
+"how": "unknown (HTTP Error 404: Not Found)"
 },
 "m:silkmahjong.com/mahjong-mat-3105519": {
 "in": true,
-"how": "unknown (http 404)"
+"how": "unknown (HTTP Error 404: Not Found)"
 },
 "m:soireeallday.co/bird-bam-cheers-mahjong-mat": {
 "in": true,
@@ -6562,7 +6472,7 @@
 "m:splashofcolorco.com/purple-and-pink-hydrangea-blooms-mahjong-mat-33x33": {
 "in": true,
 "how": "shopify product",
-"price": 80.0
+"price": 82.0
 },
 "m:splashofcolorco.com/santa-baby-s-cocktail-hour-mahjong-mat-sleek-surface": {
 "in": true,
@@ -6659,12 +6569,12 @@
 "price": 89.0
 },
 "m:sundaymahjong.com/sunday-premium-mahjong-mat": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 89.0
 },
 "m:sundaymahjong.com/vegan-leather-premium-mahjong-mat": {
-"in": true,
+"in": false,
 "how": "shopify variant",
 "price": 149.0
 },
@@ -6674,7 +6584,7 @@
 "price": 149.0
 },
 "m:sundaymahjong.com/vegan-leather-premium-mahjong-mat?v=ruby": {
-"in": true,
+"in": false,
 "how": "shopify variant",
 "price": 149.0
 },
@@ -6871,7 +6781,7 @@
 "m:sweetjojomahjong.com/peony-floral-garden-lavender-purple-ivory-collection-mahjong-mat-for-table-shipped-rolled": {
 "in": true,
 "how": "shopify product",
-"price": 59.99
+"price": 49.99
 },
 "m:sweetjojomahjong.com/peony-floral-garden-lavender-purple-ivory-collection-mahjong-mat-for-table-with-rules-shipped-rolled": {
 "in": true,
@@ -6929,16 +6839,16 @@
 "price": 59.99
 },
 "m:talamahj.com/cabana-mahjong-mat-eucalyptus-ivory-with-soft-coral-fringe": {
-"in": false,
-"how": "kept earlier sold-out flag (not a Shopify product link)"
+"in": true,
+"how": "unknown (not a Shopify product link)"
 },
 "m:talamahj.com/cabana-mahjong-mat-lagoon-blue-ivory-with-citrus-fringe": {
 "in": true,
 "how": "unknown (not a Shopify product link)"
 },
 "m:talamahj.com/cabana-mahjong-mat-pink-ivory-with-citrus-fringe": {
-"in": false,
-"how": "kept earlier sold-out flag (not a Shopify product link)"
+"in": true,
+"how": "unknown (not a Shopify product link)"
 },
 "m:talamahj.com/cabana-mahjong-mat-pink-ivory-with-citrus-fringe-copy": {
 "in": true,
@@ -6953,24 +6863,24 @@
 "how": "unknown (not a Shopify product link)"
 },
 "m:talamahj.com/the-california-ranch-mahjong-mat-wildflowers-with-suede-fringe": {
-"in": false,
-"how": "kept earlier sold-out flag (not a Shopify product link)"
+"in": true,
+"how": "unknown (not a Shopify product link)"
 },
 "m:talamahj.com/the-pavilio-mahjong-mat-bamboo-neutral-with-blue-fringe": {
-"in": false,
-"how": "kept earlier sold-out flag (not a Shopify product link)"
+"in": true,
+"how": "unknown (not a Shopify product link)"
 },
 "m:talamahj.com/the-promenade-mat": {
 "in": true,
 "how": "unknown (not a Shopify product link)"
 },
 "m:talamahj.com/the-sonoma-mahjong-mat-wildflowers-with-suede-fringe-copy": {
-"in": false,
-"how": "kept earlier sold-out flag (not a Shopify product link)"
+"in": true,
+"how": "unknown (not a Shopify product link)"
 },
 "m:talamahj.com/the-veranda-mahjong-mat-bamboo-neutral-with-rattan-fringe": {
-"in": false,
-"how": "kept earlier sold-out flag (not a Shopify product link)"
+"in": true,
+"how": "unknown (not a Shopify product link)"
 },
 "m:themahjonghouse.com/ruby-table-double-sided-mahjong-mat": {
 "in": true,
@@ -7278,17 +7188,17 @@
 },
 "m:www.bambirdboutique.com/bandana-neoprene-mahjong-mat?v=53345465172277": {
 "in": true,
-"how": "shopify variant",
+"how": "shopify product",
 "price": 80.0
 },
 "m:www.bambirdboutique.com/bandana-neoprene-mahjong-mat?v=53345465205045": {
 "in": true,
-"how": "shopify variant",
+"how": "shopify product",
 "price": 80.0
 },
 "m:www.bambirdboutique.com/bandana-neoprene-mahjong-mat?v=53345465237813": {
 "in": true,
-"how": "shopify variant",
+"how": "shopify product",
 "price": 80.0
 },
 "m:www.bambirdboutique.com/blue-abstract-neoprene-mahjong-mat": {
@@ -7303,12 +7213,12 @@
 },
 "m:www.bambirdboutique.com/boots-bubbles-neoprene-mahjong-mat?v=52766508056885": {
 "in": true,
-"how": "shopify variant",
+"how": "shopify product",
 "price": 80.0
 },
 "m:www.bambirdboutique.com/boots-bubbles-neoprene-mahjong-mat?v=67615057051957": {
 "in": true,
-"how": "shopify variant",
+"how": "shopify product",
 "price": 80.0
 },
 "m:www.bambirdboutique.com/bright-abstract-neoprene-mahjong-mat": {
@@ -7318,7 +7228,7 @@
 },
 "m:www.bambirdboutique.com/classic-neoprene-mahjong-mat-copy": {
 "in": true,
-"how": "unknown (http 404)"
+"how": "unknown (HTTP Error 404: Not Found)"
 },
 "m:www.bambirdboutique.com/deco-neoprene-mahjong-mat": {
 "in": true,
@@ -7342,43 +7252,35 @@
 },
 "m:www.bambirdboutique.com/deco-neoprene-mahjong-mat-copy?v=53324522881333": {
 "in": true,
-"how": "shopify variant",
-"price": 80.0
+"how": "unknown (HTTP Error 404: Not Found)"
 },
 "m:www.bambirdboutique.com/deco-neoprene-mahjong-mat-copy?v=53324522914101": {
 "in": true,
-"how": "shopify variant",
-"price": 80.0
+"how": "unknown (HTTP Error 404: Not Found)"
 },
 "m:www.bambirdboutique.com/deco-neoprene-mahjong-mat-copy?v=53324522946869": {
 "in": true,
-"how": "shopify variant",
-"price": 80.0
+"how": "unknown (HTTP Error 404: Not Found)"
 },
 "m:www.bambirdboutique.com/deco-neoprene-mahjong-mat-copy?v=53324522979637": {
-"in": false,
-"how": "shopify variant",
-"price": 80.0
+"in": true,
+"how": "unknown (HTTP Error 404: Not Found)"
 },
 "m:www.bambirdboutique.com/deco-neoprene-mahjong-mat-copy?v=53324523012405": {
 "in": true,
-"how": "shopify variant",
-"price": 80.0
+"how": "unknown (HTTP Error 404: Not Found)"
 },
 "m:www.bambirdboutique.com/east-meets-west-neoprene-mat?v=49857170669877": {
 "in": true,
-"how": "shopify variant",
-"price": 70.0
+"how": "unknown (HTTP Error 404: Not Found)"
 },
 "m:www.bambirdboutique.com/east-meets-west-neoprene-mat?v=49857170702645": {
 "in": true,
-"how": "shopify variant",
-"price": 70.0
+"how": "unknown (HTTP Error 404: Not Found)"
 },
 "m:www.bambirdboutique.com/east-meets-west-neoprene-mat?v=49857170735413": {
 "in": true,
-"how": "shopify variant",
-"price": 70.0
+"how": "unknown (HTTP Error 404: Not Found)"
 },
 "m:www.bambirdboutique.com/fall-simply-scalloped-neoprene-mahjong-mat-copy": {
 "in": true,
@@ -7401,23 +7303,23 @@
 "price": 70.0
 },
 "m:www.bambirdboutique.com/origami-leather-mat?v=51114566746421": {
-"in": false,
-"how": "shopify variant",
+"in": true,
+"how": "shopify product",
 "price": 100.0
 },
 "m:www.bambirdboutique.com/origami-leather-mat?v=51114566779189": {
-"in": false,
-"how": "shopify variant",
+"in": true,
+"how": "shopify product",
 "price": 100.0
 },
 "m:www.bambirdboutique.com/origami-leather-mat?v=51358452613429": {
 "in": true,
-"how": "shopify variant",
+"how": "shopify product",
 "price": 100.0
 },
 "m:www.bambirdboutique.com/origami-leather-mat?v=52200887910709": {
 "in": true,
-"how": "shopify variant",
+"how": "shopify product",
 "price": 100.0
 },
 "m:www.bambirdboutique.com/plaid-neoprene-mahjong-mat?v=67963728199989": {
@@ -7453,7 +7355,7 @@
 "m:www.bamletsmahjong.com/birdsong-mahjong-mat": {
 "in": true,
 "how": "shopify product",
-"price": 120.0
+"price": 95.0
 },
 "m:www.bamletsmahjong.com/black-white-gingham-mahjong-mat-32-5-x-32-5-thick-neoprene-playing-mat": {
 "in": true,
@@ -7468,7 +7370,7 @@
 "m:www.bamletsmahjong.com/cottage-bloom-mahjong-mat-blue-floral-american-mahjong-mat": {
 "in": true,
 "how": "shopify product",
-"price": 120.0
+"price": 95.0
 },
 "m:www.bamletsmahjong.com/garden-party-mahjong-mat": {
 "in": true,
@@ -7503,27 +7405,27 @@
 "m:www.bamletsmahjong.com/posy-pop-watercolor-floral-mahjong-mat": {
 "in": true,
 "how": "shopify product",
-"price": 120.0
+"price": 95.0
 },
 "m:www.bamletsmahjong.com/pumpkin-patch-mahjong-mat": {
 "in": true,
 "how": "shopify product",
-"price": 120.0
+"price": 95.0
 },
 "m:www.bamletsmahjong.com/secret-garden-mahjong-mat-watercolor-floral-mahjong-mat": {
 "in": true,
 "how": "shopify product",
-"price": 120.0
+"price": 95.0
 },
 "m:www.bespokemahjong.com/a-very-merry-getaway-double-sided-mat": {
 "in": true,
 "how": "shopify product",
-"price": 115.0
+"price": 80.0
 },
 "m:www.bespokemahjong.com/a-very-merry-getaway-double-sided-mat#side-b": {
 "in": true,
 "how": "shopify product",
-"price": 115.0
+"price": 80.0
 },
 "m:www.bespokemahjong.com/argyle-girl": {
 "in": true,
@@ -7546,8 +7448,8 @@
 "price": 90.0
 },
 "m:www.bespokemahjong.com/cheetah-couture-instructional-mat-copy": {
-"in": false,
-"how": "kept earlier sold-out flag (http 404)"
+"in": true,
+"how": "unknown (HTTP Error 404: Not Found)"
 },
 "m:www.bespokemahjong.com/cobalt-blue-leopard-game-mat": {
 "in": true,
@@ -7725,22 +7627,22 @@
 "m:www.bespokemahjong.com/holidayloveblue": {
 "in": true,
 "how": "shopify product",
-"price": 108.0
+"price": 80.0
 },
 "m:www.bespokemahjong.com/holidayloveblue#side-b": {
 "in": true,
 "how": "shopify product",
-"price": 108.0
+"price": 80.0
 },
 "m:www.bespokemahjong.com/holidayloveredgreen": {
 "in": true,
 "how": "shopify product",
-"price": 108.0
+"price": 80.0
 },
 "m:www.bespokemahjong.com/holidayloveredgreen#side-b": {
 "in": true,
 "how": "shopify product",
-"price": 108.0
+"price": 80.0
 },
 "m:www.bespokemahjong.com/lucky-charms-mat": {
 "in": true,
@@ -7913,8 +7815,8 @@
 "how": "unknown (not a Shopify product link)"
 },
 "m:www.charlestonmahjongclub.com/vegan-leather-reversible-game-mat?v=50377156329777": {
-"in": false,
-"how": "kept earlier sold-out flag (not a Shopify product link)"
+"in": true,
+"how": "unknown (not a Shopify product link)"
 },
 "m:www.charlestonmahjongclub.com/vegan-leather-reversible-game-mat?v=50377156362545": {
 "in": true,
@@ -8744,8 +8646,8 @@
 "price": 60.0
 },
 "m:www.loveshackfancy.com/pink-floral-designer-mahjong-mat": {
-"in": false,
-"how": "kept earlier sold-out flag (not a Shopify product link)"
+"in": true,
+"how": "unknown (not a Shopify product link)"
 },
 "m:www.macandmillermahjong.com/heirloom-collection-chinoiserie-scalloped-mahjong-mat-copy": {
 "in": true,
@@ -8784,8 +8686,7 @@
 },
 "m:www.mahjong-moxie.com/heron-landing-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "m:www.mahjongbysi.com/apricot-hour-mahjong-mat": {
 "in": true,
@@ -9007,9 +8908,8 @@
 "price": 90.0
 },
 "m:www.ohmymahjong.com/larkspur-mat-in-tube": {
-"in": false,
-"how": "shopify product",
-"price": 90.0
+"in": true,
+"how": "unknown (HTTP Error 404: Not Found)"
 },
 "m:www.ohmymahjong.com/liberty-mat-w-tube": {
 "in": false,
@@ -9091,7 +8991,7 @@
 "price": 90.0
 },
 "m:www.ohmymahjong.com/starling-mat-in-tube": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 90.0
 },
@@ -9467,7 +9367,7 @@
 },
 "m:www.yolomahjong.com/pastel-chinese-garden-mahjong-mat": {
 "in": true,
-"how": "unknown (http 404)"
+"how": "unknown (HTTP Error 404: Not Found)"
 },
 "m:www.yolomahjong.com/pastel-coastal-beach-mahjong-mat": {
 "in": true,
@@ -9506,7 +9406,7 @@
 },
 "m:www.yolomahjong.com/pastel-rainbow-round-mahjong-mat": {
 "in": true,
-"how": "unknown (http 404)"
+"how": "unknown (HTTP Error 404: Not Found)"
 },
 "m:www.yolomahjong.com/peacock-round-mahjong-mat-ship-folded": {
 "in": true,
@@ -9689,7 +9589,7 @@
 "price": 135.0
 },
 "r:bb:Clear": {
-"in": true,
+"in": false,
 "how": "shopify variant",
 "price": 135.0
 },
@@ -9724,7 +9624,7 @@
 "price": 135.0
 },
 "r:bb:Dark Walnut": {
-"in": true,
+"in": false,
 "how": "shopify variant",
 "price": 135.0
 },
@@ -9969,7 +9869,7 @@
 "price": 135.0
 },
 "r:bb:Provincial": {
-"in": true,
+"in": false,
 "how": "shopify variant",
 "price": 135.0
 },
@@ -9989,7 +9889,7 @@
 "price": 135.0
 },
 "r:bb:Red Mahogany": {
-"in": true,
+"in": false,
 "how": "shopify variant",
 "price": 135.0
 },
@@ -10054,7 +9954,7 @@
 "price": 135.0
 },
 "r:bb:Weathered Oak": {
-"in": true,
+"in": false,
 "how": "shopify variant",
 "price": 135.0
 },
@@ -10069,7 +9969,7 @@
 "price": 135.0
 },
 "r:bb:White Wood Stain": {
-"in": true,
+"in": false,
 "how": "shopify variant",
 "price": 135.0
 },
@@ -10109,12 +10009,12 @@
 "price": 140.0
 },
 "r:mahjmood.com/luxe-racks-amethyst": {
-"in": false,
+"in": true,
 "how": "shopify product",
 "price": 130.0
 },
 "r:mahjmood.com/luxe-racks-grey-marble-acrylic-4": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 130.0
 },
@@ -10126,7 +10026,7 @@
 "r:mahjmood.com/navy-blue-acrylic-rack-and-pusher-set-of-4": {
 "in": false,
 "how": "shopify product",
-"price": 89.0
+"price": 98.0
 },
 "r:mahjmood.com/pure-white-acrylic-racks-and-pushers": {
 "in": true,
@@ -10223,7 +10123,7 @@
 "price": 145.0
 },
 "r:mahjongregister.com/signature-collection-acrylic-mahjong-racks-set-of-4-20-luxury-tile-holders?v=53017141281080": {
-"in": true,
+"in": false,
 "how": "shopify variant",
 "price": 135.0
 },
@@ -10283,7 +10183,7 @@
 "price": 150.0
 },
 "r:missmahjong.com/jade-and-brass-acrylic-racks": {
-"in": false,
+"in": true,
 "how": "shopify product",
 "price": 175.0
 },
@@ -10373,7 +10273,7 @@
 "price": 125.0
 },
 "r:myfairmahjong.com/wooden-painted-mahjong-racks-20-set-of-4-blue-and-pink-sets-magnetic-attached-pusher?v=51249730847031": {
-"in": true,
+"in": false,
 "how": "shopify variant",
 "price": 125.0
 },
@@ -10383,7 +10283,7 @@
 "price": 125.0
 },
 "r:peacelovemahjong.com/acrylic-burlwood-mahjong-racks-pushers-set-of-4": {
-"in": false,
+"in": true,
 "how": "shopify product",
 "price": 160.0
 },
@@ -10394,68 +10294,55 @@
 },
 "r:peacelovemahjong.com/wavy-mahjong-rack-pusher-set-aqua": {
 "in": true,
-"how": "shopify product",
-"price": 40.0
+"how": "unknown (HTTP Error 404: Not Found)"
 },
 "r:peacelovemahjong.com/wavy-mahjong-rack-pusher-set-chartrusse": {
 "in": true,
-"how": "shopify product",
-"price": 40.0
+"how": "unknown (HTTP Error 404: Not Found)"
 },
 "r:peacelovemahjong.com/wavy-mahjong-rack-pusher-set-cobalt-blue": {
 "in": true,
-"how": "shopify product",
-"price": 40.0
+"how": "unknown (HTTP Error 404: Not Found)"
 },
 "r:peacelovemahjong.com/wavy-mahjong-rack-pusher-set-dark-green": {
 "in": true,
-"how": "shopify product",
-"price": 40.0
+"how": "unknown (HTTP Error 404: Not Found)"
 },
 "r:peacelovemahjong.com/wavy-mahjong-rack-pusher-set-french-blue": {
 "in": true,
-"how": "shopify product",
-"price": 40.0
+"how": "unknown (HTTP Error 404: Not Found)"
 },
 "r:peacelovemahjong.com/wavy-mahjong-rack-pusher-set-light-pink": {
 "in": true,
-"how": "shopify product",
-"price": 40.0
+"how": "unknown (HTTP Error 404: Not Found)"
 },
 "r:peacelovemahjong.com/wavy-mahjong-rack-pusher-set-lilac": {
 "in": true,
-"how": "shopify product",
-"price": 40.0
+"how": "unknown (HTTP Error 404: Not Found)"
 },
 "r:peacelovemahjong.com/wavy-mahjong-rack-pusher-set-mint": {
 "in": true,
-"how": "shopify product",
-"price": 40.0
+"how": "unknown (HTTP Error 404: Not Found)"
 },
 "r:peacelovemahjong.com/wavy-mahjong-rack-pusher-set-navy": {
 "in": true,
-"how": "shopify product",
-"price": 40.0
+"how": "unknown (HTTP Error 404: Not Found)"
 },
 "r:peacelovemahjong.com/wavy-mahjong-rack-pusher-set-pink": {
 "in": true,
-"how": "shopify product",
-"price": 40.0
+"how": "unknown (HTTP Error 404: Not Found)"
 },
 "r:peacelovemahjong.com/wavy-mahjong-rack-pusher-set-purple": {
 "in": true,
-"how": "shopify product",
-"price": 40.0
+"how": "unknown (HTTP Error 404: Not Found)"
 },
 "r:peacelovemahjong.com/wavy-mahjong-rack-pusher-set-red": {
 "in": true,
-"how": "shopify product",
-"price": 40.0
+"how": "unknown (HTTP Error 404: Not Found)"
 },
 "r:peacelovemahjong.com/wavy-mahjong-rack-pusher-set-white": {
 "in": true,
-"how": "shopify product",
-"price": 40.0
+"how": "unknown (HTTP Error 404: Not Found)"
 },
 "r:plm:Aqua": {
 "in": true,
@@ -10533,7 +10420,7 @@
 "price": 195.0
 },
 "r:shop.andersruff.com/jade-acrylic-mahjong-rack-set-straight-pushers": {
-"in": false,
+"in": true,
 "how": "shopify product",
 "price": 205.0
 },
@@ -10626,12 +10513,12 @@
 "how": "unknown (not a Shopify product link)"
 },
 "r:theroyalmahjongsociety.com/mahjong-rack-clear": {
-"in": false,
+"in": true,
 "how": "shopify product",
 "price": 52.0
 },
 "r:theroyalmahjongsociety.com/mahjong-rack-white": {
-"in": false,
+"in": true,
 "how": "shopify product",
 "price": 52.0
 },
@@ -10741,7 +10628,7 @@
 "price": 225.0
 },
 "r:www.bambirdboutique.com/lucite-rack-and-pusher-set-set-include-4-racks-and-4-pushers?v=51322611466549": {
-"in": true,
+"in": false,
 "how": "shopify variant",
 "price": 225.0
 },
@@ -10776,7 +10663,7 @@
 "price": 90.0
 },
 "r:www.bambirdboutique.com/wooden-mahjong-rack-pusher-set?v=52307844202805": {
-"in": true,
+"in": false,
 "how": "shopify variant",
 "price": 90.0
 },
@@ -10860,7 +10747,7 @@
 "price": 250.0
 },
 "r:www.bespokemahjong.com/the-ultimate-rack-clear": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 250.0
 },
@@ -10890,8 +10777,8 @@
 "price": 250.0
 },
 "r:www.charlestonmahjongclub.com/clear-acrylic-mahjong-racks-with-magnetic-pushers-set-of-4-20-long": {
-"in": false,
-"how": "kept earlier sold-out flag (not a Shopify product link)"
+"in": true,
+"how": "unknown (not a Shopify product link)"
 },
 "r:www.charlestonmahjongclub.com/new-20-wooden-mahjong-racks-w-strong-magnetic-pusher-admiral-blue": {
 "in": true,
@@ -10956,7 +10843,7 @@
 "price": 98.0
 },
 "r:www.middleandmainmahjong.com/la-vie-en-rose-mahjong-rack-and-pusher-set-of-4": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 88.0
 },
@@ -10967,12 +10854,11 @@
 },
 "r:www.ohmymahjong.com/acrylic-rack-and-pusher-set": {
 "in": true,
-"how": "shopify product",
-"price": 60.0
+"how": "unknown (HTTP Error 404: Not Found)"
 },
 "r:www.ohmymahjong.com/agate-rack-and-pusher-set": {
 "in": true,
-"how": "unknown (http 404)"
+"how": "unknown (HTTP Error 404: Not Found)"
 },
 "r:www.ohmymahjong.com/blond-tortoise-rack-and-pusher-set": {
 "in": true,
@@ -10991,7 +10877,7 @@
 },
 "r:www.ohmymahjong.com/carrara-rack-pusher-set": {
 "in": true,
-"how": "unknown (http 404)"
+"how": "unknown (HTTP Error 404: Not Found)"
 },
 "r:www.ohmymahjong.com/clear-acrylic-rack-and-pusher-set": {
 "in": true,
@@ -11144,7 +11030,7 @@
 "price": 180.6
 },
 "t:amahjline.com/coastal-set-green": {
-"in": false,
+"in": true,
 "how": "shopify product",
 "price": 258.0
 },
@@ -11179,8 +11065,7 @@
 },
 "t:amahjline.com/signature-set-white": {
 "in": true,
-"how": "shopify product",
-"price": 258.0
+"how": "unknown (HTTP Error 404: Not Found)"
 },
 "t:birdandbamboo.com/the-allure-mahjong-tile-set": {
 "in": true,
@@ -11223,7 +11108,7 @@
 "price": 450.0
 },
 "t:birdbamtiles.com/the-heritage-collection-mahjong-tile-set": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 450.0
 },
@@ -11256,7 +11141,7 @@
 "price": 450.0
 },
 "t:hol:nivalee-blue": {
-"in": false,
+"in": true,
 "how": "shopify product",
 "price": 299.0
 },
@@ -11281,7 +11166,7 @@
 "price": 299.0
 },
 "t:hol:tinselle-ruby": {
-"in": false,
+"in": true,
 "how": "shopify product",
 "price": 299.0
 },
@@ -11316,7 +11201,7 @@
 "price": 390.0
 },
 "t:mahjmood.com/mauve-blush-tiles": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 390.0
 },
@@ -11401,7 +11286,8 @@
 },
 "t:mahjongstudios.com/christmas-kiss-american-mahjong-tile-set-160-tiles-red-bundle": {
 "in": true,
-"how": "unknown (http 404)"
+"how": "shopify product",
+"price": 155.0
 },
 "t:mahjongstudios.com/essential-mahjong-tiles": {
 "in": true,
@@ -11414,7 +11300,7 @@
 "price": 225.0
 },
 "t:mahjongstudios.com/lavender-sparkle": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 225.0
 },
@@ -11573,34 +11459,28 @@
 "price": 400.0
 },
 "t:maisonmahj.com/apres-mahj-tile-set": {
-"in": false,
-"how": "shopify product",
-"price": 595.0
+"in": true,
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "t:maisonmahj.com/empire-state-of-mahj-tile-set": {
-"in": false,
-"how": "shopify product",
-"price": 595.0
+"in": true,
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "t:maisonmahj.com/house-line-no-1-tile-set": {
 "in": true,
-"how": "shopify product",
-"price": 595.0
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "t:maisonmahj.com/keep-calm-and-mahj-on": {
-"in": false,
-"how": "shopify product",
-"price": 595.0
+"in": true,
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "t:maisonmahj.com/la-vie-en-mahj-the-complete-paris-mahjong-tile-set": {
-"in": false,
-"how": "shopify product",
-"price": 595.0
+"in": true,
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "t:maisonmahj.com/the-baja-mahj-tile-set": {
-"in": false,
-"how": "shopify product",
-"price": 595.0
+"in": true,
+"how": "unknown (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or )"
 },
 "t:missmahjong.com/classic-jade-numbered-flower-tiles": {
 "in": false,
@@ -11893,8 +11773,7 @@
 },
 "t:sundaymahjong.com/december-1994-tile-set-preorder-est-nov-27": {
 "in": true,
-"how": "shopify product",
-"price": 549.0
+"how": "unknown (HTTP Error 404: Not Found)"
 },
 "t:sundaymahjong.com/hummingbird-tile-set-1": {
 "in": false,
@@ -11907,9 +11786,8 @@
 "price": 495.0
 },
 "t:sundaymahjong.com/plum-panda-tile-set-1": {
-"in": false,
-"how": "shopify product",
-"price": 495.0
+"in": true,
+"how": "unknown (HTTP Error 404: Not Found)"
 },
 "t:sundaymahjong.com/sunday-blues-tile-set": {
 "in": false,
@@ -11924,12 +11802,12 @@
 "t:sweetjojomahjong.com/american-mahjong-tile-set-160pc-blue": {
 "in": true,
 "how": "shopify product",
-"price": 159.99
+"price": 179.99
 },
 "t:sweetjojomahjong.com/american-mahjong-tile-set-160pc-green": {
 "in": true,
 "how": "shopify product",
-"price": 159.99
+"price": 179.99
 },
 "t:sweetjojomahjong.com/american-mahjong-tile-set-160pc-pink": {
 "in": true,
@@ -11979,7 +11857,7 @@
 "t:sweetjojomahjong.com/judaica-pearl-collection-american-mahjong-tile-set-160pc": {
 "in": true,
 "how": "shopify product",
-"price": 269.99
+"price": 299.99
 },
 "t:sweetjojomahjong.com/mahj-italiansummer-bu-american-mahjong-tile-set": {
 "in": true,
@@ -12004,12 +11882,12 @@
 "t:sweetjojomahjong.com/mint-green-jester-collection-american-mahjong-tile-set-160pc": {
 "in": true,
 "how": "shopify product",
-"price": 179.99
+"price": 199.99
 },
 "t:sweetjojomahjong.com/mint-green-royal-palm-collection-american-mahjong-tile-set-160pc": {
 "in": true,
 "how": "shopify product",
-"price": 219.99
+"price": 199.99
 },
 "t:sweetjojomahjong.com/navy-blue-folk-collection-american-mahjong-tile-set-160pc": {
 "in": true,
@@ -12029,12 +11907,12 @@
 "t:sweetjojomahjong.com/pink-pagoda-collection-american-mahjong-tile-set-160pc-1": {
 "in": true,
 "how": "shopify product",
-"price": 219.99
+"price": 249.99
 },
 "t:sweetjojomahjong.com/pink-shabby-chic-collection-american-mahjong-tile-set-160pc": {
 "in": true,
 "how": "shopify product",
-"price": 219.99
+"price": 249.99
 },
 "t:sweetjojomahjong.com/pink-western-collection-american-mahjong-tile-set-160pc": {
 "in": true,
@@ -12059,17 +11937,17 @@
 "t:sweetjojomahjong.com/sage-green-vintage-paradise-collection-american-mahjong-tile-set-160pc": {
 "in": true,
 "how": "shopify product",
-"price": 219.99
+"price": 249.99
 },
 "t:sweetjojomahjong.com/sage-green-woodland-collection-american-mahjong-tile-set-160pc": {
 "in": true,
 "how": "shopify product",
-"price": 219.99
+"price": 249.99
 },
 "t:sweetjojomahjong.com/sky-blue-coastal-paradise-collection-american-mahjong-tile-set-160pc": {
 "in": true,
 "how": "shopify product",
-"price": 219.99
+"price": 249.99
 },
 "t:talamahj.com/tradewind-mahjong-tiles-aqua": {
 "in": true,
@@ -12188,7 +12066,7 @@
 },
 "t:www.averillmahjong.com/monets-garden-pearl-christmas-gift-edition": {
 "in": true,
-"how": "unknown (http 404)"
+"how": "unknown (HTTP Error 404: Not Found)"
 },
 "t:www.averillmahjong.com/monets-garden-pearl-edition": {
 "in": true,
@@ -12261,7 +12139,7 @@
 "price": 315.0
 },
 "t:www.bambirdboutique.com/tiles-box-die": {
-"in": false,
+"in": true,
 "how": "shopify variant",
 "price": 315.0
 },
@@ -12426,7 +12304,7 @@
 "price": 495.0
 },
 "t:www.bespokemahjong.com/gray-malin-beach-club-set-cabana-blue": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 545.0
 },
@@ -12451,8 +12329,8 @@
 "price": 525.0
 },
 "t:www.bespokemahjong.com/pearlcream": {
-"in": false,
-"how": "kept earlier sold-out flag (http 404)"
+"in": true,
+"how": "unknown (HTTP Error 404: Not Found)"
 },
 "t:www.bespokemahjong.com/pop-diva": {
 "in": false,
@@ -12523,9 +12401,8 @@
 "how": "unknown (not a Shopify product link)"
 },
 "t:www.charlestonmahjongclub.com/the-hunt-club-edition™-copy": {
-"in": false,
-"how": "shopify product",
-"price": 425.0
+"in": true,
+"how": "unknown (not a Shopify product link)"
 },
 "t:www.charlestonmahjongclub.com/the-yacht-club-edition": {
 "in": true,
@@ -12642,13 +12519,13 @@
 "price": 385.0
 },
 "t:www.letsmahj-on.com/lets-wander-tile-set": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 385.0
 },
 "t:www.loveshackfancy.com/pink-floral-mahjong-tile-set": {
-"in": false,
-"how": "kept earlier sold-out flag (not a Shopify product link)"
+"in": true,
+"how": "unknown (not a Shopify product link)"
 },
 "t:www.macandmillermahjong.com/coming-soon-red-white-blues-collection": {
 "in": true,
@@ -12680,7 +12557,7 @@
 "price": 325.0
 },
 "t:www.middleandmainmahjong.com/charleston-tiles-a-south-carolina-inspired-mahjong-set": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 325.0
 },
@@ -12730,8 +12607,8 @@
 "price": 400.0
 },
 "t:www.ohmymahjong.com/emerald-mahjong-tile-set": {
-"in": false,
-"how": "kept earlier sold-out flag (not a Shopify product link)"
+"in": true,
+"how": "unknown (not a Shopify product link)"
 },
 "t:www.ohmymahjong.com/gatsby-tile-set": {
 "in": true,
@@ -12759,12 +12636,12 @@
 "price": 325.0
 },
 "t:www.ohmymahjong.com/jasmine-tile-set": {
-"in": false,
-"how": "kept earlier sold-out flag (http 404)"
+"in": true,
+"how": "unknown (HTTP Error 404: Not Found)"
 },
 "t:www.ohmymahjong.com/jubilee-mahjong-tiles": {
 "in": true,
-"how": "unknown (http 404)"
+"how": "unknown (HTTP Error 404: Not Found)"
 },
 "t:www.ohmymahjong.com/juniper-mahjong-tiles": {
 "in": true,
@@ -12782,9 +12659,8 @@
 "price": 400.0
 },
 "t:www.ohmymahjong.com/luminaire-tiles": {
-"in": false,
-"how": "shopify product",
-"price": 400.0
+"in": true,
+"how": "unknown (HTTP Error 404: Not Found)"
 },
 "t:www.ohmymahjong.com/moonlight-mahjong-tiles": {
 "in": true,
@@ -12812,12 +12688,12 @@
 "price": 475.0
 },
 "t:www.ohmymahjong.com/pearlescent-tile-set": {
-"in": false,
-"how": "kept earlier sold-out flag (http 404)"
+"in": true,
+"how": "unknown (HTTP Error 404: Not Found)"
 },
 "t:www.ohmymahjong.com/pippa-mahjong-tiles": {
 "in": true,
-"how": "unknown (http 404)"
+"how": "unknown (HTTP Error 404: Not Found)"
 },
 "t:www.ohmymahjong.com/poppy-debutant-tile-set": {
 "in": true,
@@ -12831,7 +12707,7 @@
 },
 "t:www.ohmymahjong.com/seabreeze-mahjong-tiles": {
 "in": true,
-"how": "unknown (http 404)"
+"how": "unknown (HTTP Error 404: Not Found)"
 },
 "t:www.ohmymahjong.com/sierra-tile-set": {
 "in": true,
@@ -12874,7 +12750,7 @@
 "price": 229.0
 },
 "t:www.viroramahjong.com/christmas-collection-ii-nivalee": {
-"in": false,
+"in": true,
 "how": "shopify product",
 "price": 299.0
 },
@@ -12894,7 +12770,7 @@
 "price": 229.0
 },
 "t:www.viroramahjong.com/iriselle": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 229.0
 },
@@ -12978,7 +12854,7 @@
 "price": 163.99
 },
 "t:www.ymimports.com/fx-am020-a": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 149.99
 },
@@ -13023,7 +12899,7 @@
 "price": 180.0
 },
 "t:www.ymimports.com/tc-af009-a": {
-"in": false,
+"in": true,
 "how": "shopify product",
 "price": 248.99
 },
@@ -13068,7 +12944,7 @@
 "price": 63.89
 },
 "t:www.ymimports.com/us-af032-a": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 238.99
 },
@@ -13083,7 +12959,7 @@
 "price": 208.99
 },
 "t:www.ymimports.com/us-am001-h": {
-"in": false,
+"in": true,
 "how": "shopify product",
 "price": 186.99
 },
@@ -13154,63 +13030,62 @@
 },
 "m:www.letsmahj-on.com/wild-cheetah-mahjong-mat": {
 "in": true,
-"how": "store read from the shell Dec 6 (config/fym-adds-dec06-v12513.json)",
+"how": "shopify product",
 "price": 60.0
 },
 "m:www.letsmahj-on.com/lets-get-wild-wild-safari-mahjong-mat": {
 "in": true,
-"how": "store read from the shell Dec 6 (config/fym-adds-dec06-v12513.json)",
+"how": "shopify product",
 "price": 60.0
 },
 "m:www.letsmahj-on.com/lets-get-wild-safari-border-mahjong-mat": {
 "in": true,
-"how": "store read from the shell Dec 6 (config/fym-adds-dec06-v12513.json)",
+"how": "shopify product",
 "price": 60.0
 },
 "m:www.letsmahj-on.com/lets-get-wild-zebra-mahjong-mat": {
 "in": true,
-"how": "store read from the shell Dec 6 (config/fym-adds-dec06-v12513.json)",
+"how": "shopify product",
 "price": 60.0
 },
 "m:shop.brewtifully.com/mahjong-mat-sleeksurface-made-in-usa-flourish-multiple-colorways": {
 "in": true,
-"how": "store read from the shell Dec 6 (config/fym-adds-dec06-v12513.json)",
-"price": 95.0
+"how": "shopify product",
+"price": 55.0
 },
 "m:shop.brewtifully.com/mahjong-mat-sleeksurface-made-in-usa-dear-valentine-multiple-colorways": {
 "in": true,
-"how": "store read from the shell Dec 6 (config/fym-adds-dec06-v12513.json)",
-"price": 95.0
+"how": "shopify product",
+"price": 65.0
 },
 "m:shop.brewtifully.com/mahjong-mat-sleeksurface-made-in-usa-sugar-cookies-on-pink": {
 "in": true,
-"how": "store read from the shell Dec 6 (config/fym-adds-dec06-v12513.json)",
-"price": 95.0
+"how": "shopify product",
+"price": 65.0
 },
 "m:www.averillmahjong.com/monets-garden-mahjong-mat": {
 "in": true,
-"how": "store read from the shell Dec 6 (config/fym-adds-dec06-v12513.json)",
+"how": "shopify product",
 "price": 39.99
 },
 "m:brittmillsdesign.com/plumage-ii-neoprene-mahjong-mat": {
 "in": true,
-"how": "store read from the shell Dec 6 (config/fym-adds-dec06-v12513.json)",
-"price": 90.0
+"how": "preorder (store says unavailable, link says arriving / pre-order)"
 },
 "m:letsbebesties.com/the-fuchsia-affair-mahjong-mat": {
 "in": true,
-"how": "store read from the shell Dec 6 (config/fym-adds-dec06-v12513.json)",
-"price": 85.0
+"how": "shopify product",
+"price": 60.0
 },
 "m:www.mahjongbysi.com/mardi-gras-belle-mahjong-mat": {
 "in": true,
-"how": "store read from the shell Dec 6 (config/fym-adds-dec06-v12513.json)",
-"price": 110.0
+"how": "shopify product",
+"price": 70.0
 },
 "m:www.mahjongbysi.com/abstract-gallery-mahjong-mat": {
 "in": true,
-"how": "store read from the shell Dec 6 (config/fym-adds-dec06-v12513.json)",
-"price": 110.0
+"how": "shopify product",
+"price": 70.0
 },
 "t:missmahjong.com/miss-classic-mahjong-tile-set-jade": {
 "in": true,
@@ -13219,173 +13094,390 @@
 },
 "t:www.hiphipmahjong.com/too-savvy-for-school-mahjong-tiles": {
 "in": true,
-"how": "store read from the shell Dec 6 (config/fym-adds-dec06-v12514.json)",
+"how": "shopify product",
 "price": 375.0
 },
 "t:www.viroramahjong.com/pomelia-mahjong-tiles": {
 "in": false,
-"how": "store read from the shell Dec 6 (config/fym-adds-dec06-v12514.json)",
+"how": "shopify product",
 "price": 229.0
 },
 "t:www.macandmillermahjong.com/golden-heirloom-tile-set-full-size": {
-"in": false,
-"how": "store read from the shell Dec 6 (config/fym-adds-dec06-v12514.json)",
+"in": true,
+"how": "shopify product",
 "price": 325.0
 },
 "t:www.bespokemahjong.com/bespoke-x-brooks-brothers-mahjong-tiles-bright-white": {
-"in": false,
-"how": "store read from the shell Dec 6 (config/fym-adds-dec06-v12514.json)",
+"in": true,
+"how": "shopify product",
 "price": 535.0
 },
 "m:charlestonmahjongclub.com/collab-mat-first-blooms-of-spring": {
-"in": false,
-"how": "store read from the shell Dec 6 (config/fym-adds-dec06-v12514.json)",
-"price": 85.0
+"in": true,
+"how": "unknown (not a Shopify product link)"
 },
 "m:charlestonmahjongclub.com/collab-mat-the-green-in-between": {
-"in": false,
-"how": "store read from the shell Dec 6 (config/fym-adds-dec06-v12514.json)",
-"price": 85.0
+"in": true,
+"how": "unknown (not a Shopify product link)"
 },
 "m:charlestonmahjongclub.com/collab-mat-joy-bomb": {
-"in": false,
-"how": "store read from the shell Dec 6 (config/fym-adds-dec06-v12514.json)",
-"price": 85.0
+"in": true,
+"how": "unknown (not a Shopify product link)"
 },
 "m:www.ohmymahjong.com/year-of-the-goat-mat": {
 "in": true,
-"how": "NOT read from the store (ohmymahjong.com blocked from the shell Dec 10): preorder opened Dec 10 10am CT (config/brand-watch-curated.json); config/fym-adds-dec10-v12518.json",
+"how": "shopify product",
 "price": 2500.0
 },
 "t:www.ohmymahjong.com/year-of-the-goat-collection": {
 "in": true,
-"how": "NOT read from the store (ohmymahjong.com blocked from the shell Dec 10): preorder opened Dec 10 10am CT (config/brand-watch-curated.json); config/fym-adds-dec10-v12518.json",
+"how": "shopify product",
 "price": 2500.0
 },
 "t:mahjonggmaven.com/3-layer-tiel-blue-with-light-pastel-ink-turquoise-pink-blue-engraved-and-hand-painted": {
 "in": true,
-"how": "Maven WooCommerce Store API read Dec 11 2026 (is_in_stock)",
-"price": 250.0
+"how": "unknown (not a Shopify product link)"
 },
 "t:mahjonggmaven.com/3-layer-turquoise-engraved-hand-painted-american-mah-jongg-tile-set": {
 "in": true,
-"how": "Maven WooCommerce Store API read Dec 11 2026 (is_in_stock)",
-"price": 250.0
+"how": "unknown (not a Shopify product link)"
 },
 "t:mahjonggmaven.com/3-layer-black-engraved-hand-painted-american-mah-jongg-tile-set": {
 "in": true,
-"how": "Maven WooCommerce Store API read Dec 11 2026 (is_in_stock)",
-"price": 250.0
+"how": "unknown (not a Shopify product link)"
 },
 "t:mahjonggmaven.com/3-layer-lavender-engraved-hand-painted-american-mah-jongg-tile-set": {
 "in": true,
-"how": "Maven WooCommerce Store API read Dec 11 2026 (is_in_stock)",
-"price": 275.0
+"how": "unknown (not a Shopify product link)"
 },
 "t:mahjonggmaven.com/3-layer-light-pink-engraved-hand-painted-american-mah-jongg-tile-set": {
 "in": true,
-"how": "Maven WooCommerce Store API read Dec 11 2026 (is_in_stock)",
-"price": 250.0
+"how": "unknown (not a Shopify product link)"
 },
 "t:mahjonggmaven.com/3-layer-mauve-engraved-hand-painted-american-mah-jongg-tile-set": {
 "in": true,
-"how": "Maven WooCommerce Store API read Dec 11 2026 (is_in_stock)",
-"price": 250.0
+"how": "unknown (not a Shopify product link)"
 },
 "t:mahjonggmaven.com/3-layer-dark-pink-engraved-handpainted-american-mah-jongg-tile-set": {
 "in": true,
-"how": "Maven WooCommerce Store API read Dec 11 2026 (is_in_stock)",
-"price": 275.0
+"how": "unknown (not a Shopify product link)"
 },
 "t:mahjonggmaven.com/2-layer-butterscotch-yellow-engraved-and-handpainted-american-mah-jongg-set": {
 "in": true,
-"how": "Maven WooCommerce Store API read Dec 11 2026 (is_in_stock)",
-"price": 225.0
+"how": "unknown (not a Shopify product link)"
 },
 "t:mahjonggmaven.com/2-layer-green-engraved-hand-painted-american-mah-jongg-tile-set": {
 "in": true,
-"how": "Maven WooCommerce Store API read Dec 11 2026 (is_in_stock)",
-"price": 225.0
+"how": "unknown (not a Shopify product link)"
 },
 "t:mahjonggmaven.com/2-layer-light-blue-engraved-hand-painted-american-mahjongg-tile-set": {
 "in": true,
-"how": "Maven WooCommerce Store API read Dec 11 2026 (is_in_stock)",
-"price": 250.0
+"how": "unknown (not a Shopify product link)"
 },
 "t:mahjonggmaven.com/3-layer-dark-pink-magenta-sparkle-tile-set": {
 "in": true,
-"how": "Maven WooCommerce Store API read Dec 11 2026 (is_in_stock)",
-"price": 250.0
+"how": "unknown (not a Shopify product link)"
 },
 "t:mahjonggmaven.com/2-layer-burgandy-american-mah-jongg-tile-set-classic-traditional": {
 "in": true,
-"how": "Maven WooCommerce Store API read Dec 11 2026 (is_in_stock)",
-"price": 85.0
+"how": "unknown (not a Shopify product link)"
 },
 "t:mahjonggmaven.com/2-layer-green-mah-jongg-traditional-classic-tiles": {
 "in": true,
-"how": "Maven WooCommerce Store API read Dec 11 2026 (is_in_stock)",
-"price": 85.0
+"how": "unknown (not a Shopify product link)"
 },
 "t:mahjonggmaven.com/lemoncello-engraved-hand-painted-american-mahjong-tile-set": {
 "in": true,
-"how": "Maven WooCommerce Store API read Dec 11 2026 (is_in_stock)",
-"price": 250.0
+"how": "unknown (not a Shopify product link)"
 },
 "t:mahjonggmaven.com/deep-sky-blue-mahjong-tile-set-engraved-hand-painted": {
 "in": true,
-"how": "Maven WooCommerce Store API read Dec 11 2026 (is_in_stock)",
-"price": 250.0
+"how": "unknown (not a Shopify product link)"
 },
 "t:mahjonggmaven.com/2-layer-mint-green-sparkle-mahjong-tile-set-engraved-hand-painted": {
 "in": true,
-"how": "Maven WooCommerce Store API read Dec 11 2026 (is_in_stock)",
-"price": 175.0
+"how": "unknown (not a Shopify product link)"
 },
 "t:mahjonggmaven.com/2-layer-light-blue-sparkle-mahjong-tile-set-engraved-hand-painted": {
 "in": true,
-"how": "Maven WooCommerce Store API read Dec 11 2026 (is_in_stock)",
-"price": 195.0
+"how": "unknown (not a Shopify product link)"
 },
 "t:mahjonggmaven.com/2-layer-mediterranean-blue-sparkle-mahjong-tile-set": {
 "in": true,
-"how": "Maven WooCommerce Store API read Dec 11 2026 (is_in_stock)",
-"price": 195.0
+"how": "unknown (not a Shopify product link)"
 },
 "t:mahjonggmaven.com/black-solids-dp-ink": {
 "in": true,
-"how": "Maven WooCommerce Store API read Dec 11 2026 (is_in_stock)",
-"price": 250.0
+"how": "unknown (not a Shopify product link)"
 },
 "t:mahjonggmaven.com/hand-painted-blue-grey-tiles": {
 "in": true,
-"how": "Maven WooCommerce Store API read Dec 11 2026 (is_in_stock)",
-"price": 250.0
+"how": "unknown (not a Shopify product link)"
 },
 "t:mahjonggmaven.com/emerald-green-engraved-hand-painted-mah-jongg-set": {
 "in": true,
-"how": "Maven WooCommerce Store API read Dec 11 2026 (is_in_stock)",
-"price": 250.0
+"how": "unknown (not a Shopify product link)"
 },
 "t:mahjonggmaven.com/bubble-gum-solids": {
 "in": true,
-"how": "Maven WooCommerce Store API read Dec 11 2026 (is_in_stock)",
-"price": 250.0
+"how": "unknown (not a Shopify product link)"
 },
 "t:mahjonggmaven.com/hand-painted-tangerine-orange-mahjong-tiles": {
 "in": true,
-"how": "Maven WooCommerce Store API read Dec 11 2026 (is_in_stock)",
-"price": 250.0
+"how": "unknown (not a Shopify product link)"
 },
 "t:mahjonggmaven.com/royal-blue-solids": {
 "in": true,
-"how": "Maven WooCommerce Store API read Dec 11 2026 (is_in_stock)",
-"price": 250.0
+"how": "unknown (not a Shopify product link)"
 },
 "t:mahjonggmaven.com/the-artful-trio": {
 "in": true,
-"how": "Maven WooCommerce Store API read Dec 11 2026 (is_in_stock)",
-"price": 250.0
+"how": "unknown (not a Shopify product link)"
+},
+"m:mahjsquadshop.com/pink-chinoiserie-mahjong-mat-pink-floral-neoprene-mahjongg-mat-pink-chintz-mahj-mat-colorful-floral-mahj-ongg-mat-spring-1": {
+"in": true,
+"how": "shopify product",
+"price": 90.0
+},
+"m:mahjongbysi.com/west-coast-wc261211061": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 110.0
+},
+"m:mahjongbysi.com/west-coast-wc261211135": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 100.0
+},
+"m:mahjongbysi.com/west-coast-wc261211013": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 110.0
+},
+"m:mahjongbysi.com/west-coast-wc261211110": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 110.0
+},
+"m:mahjongbysi.com/wc261211-fnd4": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 110.0
+},
+"m:mahjongbysi.com/west-coast-wc261211032": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 100.0
+},
+"m:mahjongbysi.com/west-coast-wc261211005": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 110.0
+},
+"m:mahjongbysi.com/west-coast-wc261211262": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 90.0
+},
+"m:mahjongbysi.com/west-coast-wc261211097": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 100.0
+},
+"m:mahjongbysi.com/west-coast-wc261211120": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 90.0
+},
+"m:mahjongbysi.com/west-coast-wc261211270": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 90.0
+},
+"m:mahjongbysi.com/west-coast-wc261211-11076-2": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 90.0
+},
+"m:mahjongbysi.com/west-coast-wc261211-11076-5": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 90.0
+},
+"m:mahjongbysi.com/west-coast-wc261211028": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 90.0
+},
+"m:mahjongbysi.com/west-coast-wc261211179": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 90.0
+},
+"m:mahjongbysi.com/west-coast-wc261211176": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 90.0
+},
+"m:mahjongbysi.com/west-coast-wc261211157": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 130.0
+},
+"m:mahjongbysi.com/west-coast-wc261211137": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 90.0
+},
+"m:mahjongbysi.com/wc261211-fnd5": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 90.0
+},
+"m:mahjongbysi.com/west-coast-wc261211-11076-1": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 90.0
+},
+"m:mahjongbysi.com/west-coast-wc261211-11076-4": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 90.0
+},
+"m:mahjongbysi.com/west-coast-wc261211-11076-7": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 90.0
+},
+"m:mahjongbysi.com/west-coast-wc261211174": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 90.0
+},
+"m:mahjongbysi.com/west-coast-wc261211241": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 90.0
+},
+"m:mahjongbysi.com/west-coast-wc261211-11076-3": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 90.0
+},
+"m:mahjongbysi.com/west-coast-wc261211213": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 90.0
+},
+"m:mahjongbysi.com/west-coast-wc261211-11076-6": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 90.0
+},
+"m:mahjongbysi.com/west-coast-wc261211177": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 110.0
+},
+"m:mahjongbysi.com/west-coast-wc261211127": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 110.0
+},
+"m:mahjongbysi.com/west-coast-wc261211188": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 110.0
+},
+"m:mahjongbysi.com/west-coast-wc261211060": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 100.0
+},
+"m:mahjongbysi.com/west-coast-wc261211096": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 110.0
+},
+"m:mahjongbysi.com/west-coast-wc261211109": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 110.0
+},
+"m:mahjongbysi.com/west-coast-wc261211259": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 110.0
+},
+"m:mahjongbysi.com/wc261211-fnd11": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 110.0
+},
+"m:mahjongbysi.com/west-coast-wc261211004": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 100.0
+},
+"m:mahjongbysi.com/wc261211-fnd7": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 110.0
+},
+"m:mahjongbysi.com/west-coast-wc261211197": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 110.0
+},
+"m:mahjongbysi.com/wc261211-fnd3": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 110.0
+},
+"m:mahjongbysi.com/west-coast-wc261211094": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 110.0
+},
+"m:ohmymahjong.com/anthro-capri-mat-w-tube": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 90.0
+},
+"m:ohmymahjong.com/garden-party-mat-in-tube": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 90.0
+},
+"t:sundaymahjong.com/sunday-tile-set-unlabeled-dragons": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 475.0
+},
+"m:viroramahjong.com/aperisse": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 45.0
+},
+"m:viroramahjong.com/citrelia": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 45.0
+},
+"m:viroramahjong.com/nacrine": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 45.0
+},
+"r:viroramahjong.com/jade-green-magnetic-acrylic-pusher": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 109.0
+},
+"r:viroramahjong.com/peacock-blue-magnetic-acrylic-pusher": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 109.0
 }
 }
 }

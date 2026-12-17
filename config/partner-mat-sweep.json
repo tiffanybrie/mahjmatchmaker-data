@@ -1,13 +1,63 @@
 {
  "_about": "Partner store mat sweep (Tiffany Oct 27 2:21am: \"This is going to get very old, me chasing down mats\"). Written by builder/partner_mat_sweep.py; read by builder/fym_gate.py [100].",
- "swept_at": "2026-12-01T20:51:40+00:00",
- "fym_ref": "live.json 1.25.2 site-app/fym-v125-2",
+ "swept_at": "2026-12-17T14:27:18+00:00",
+ "fym_ref": "/tmp/fymauto/build/index.html",
  "stores": {
   "ohmymahjong.com": {
    "brand": "Oh My Mahjong",
    "status": "ok",
    "products": 246,
    "mats": [
+    [
+     "2026-12-14T08:32:18-06:00",
+     "LSF Fleur Mahjong Mat",
+     "loveshackfancy-fleur-mahjong-mat"
+    ],
+    [
+     "2026-12-07T09:59:13-06:00",
+     "Birdie Green Mat in Tube",
+     "anthro-birdie-green-mat-w-tube"
+    ],
+    [
+     "2026-12-07T09:59:11-06:00",
+     "Imperial Mat in Tube",
+     "imperial-mat-w-tube"
+    ],
+    [
+     "2026-12-07T09:59:11-06:00",
+     "Garden Party Mat in Tube",
+     "garden-party-mat-in-tube"
+    ],
+    [
+     "2026-12-07T09:59:11-06:00",
+     "Capri Mat in Tube",
+     "anthro-capri-mat-w-tube"
+    ],
+    [
+     "2026-12-02T16:15:25-06:00",
+     "Plume and Bloom Mat in Tube",
+     "plume-and-bloom-mat-in-tube"
+    ],
+    [
+     "2026-12-02T16:15:25-06:00",
+     "Flor de Oro Mat in Tube",
+     "flor-de-oro-mat-in-tube"
+    ],
+    [
+     "2026-12-02T16:15:25-06:00",
+     "Envolée Mat in Tube",
+     "envolee-mat-in-tube"
+    ],
+    [
+     "2026-12-02T16:15:25-06:00",
+     "Alys Mat in Tube",
+     "lily-mat-in-tube-copy"
+    ],
+    [
+     "2026-12-02T15:33:50-06:00",
+     "Eloise Mat in Tube",
+     "eloise-mat-in-tube"
+    ],
     [
      "2026-11-23T12:01:59-06:00",
      "Starling Mat in Tube",
@@ -42,11 +92,6 @@
      "2026-10-13T10:12:58-05:00",
      "Vivienne Mat in Tube",
      "vivienne-mat-in-tube"
-    ],
-    [
-     "2026-10-07T09:04:01-05:00",
-     "Larkspur Mat in Tube",
-     "larkspur-mat-in-tube"
     ],
     [
      "2026-09-01T10:00:31-05:00",
@@ -159,12 +204,38 @@
      "luna-w-tube"
     ]
    ],
-   "missing": []
+   "missing": [
+    [
+     "2026-12-14T08:32:18-06:00",
+     "LSF Fleur Mahjong Mat",
+     "loveshackfancy-fleur-mahjong-mat"
+    ],
+    [
+     "2026-12-07T09:59:13-06:00",
+     "Birdie Green Mat in Tube",
+     "anthro-birdie-green-mat-w-tube"
+    ],
+    [
+     "2026-12-07T09:59:11-06:00",
+     "Imperial Mat in Tube",
+     "imperial-mat-w-tube"
+    ],
+    [
+     "2026-12-07T09:59:11-06:00",
+     "Garden Party Mat in Tube",
+     "garden-party-mat-in-tube"
+    ],
+    [
+     "2026-12-07T09:59:11-06:00",
+     "Capri Mat in Tube",
+     "anthro-capri-mat-w-tube"
+    ]
+   ]
   },
   "amahjline.com": {
    "brand": "Amahj",
    "status": "ok",
-   "products": 33,
+   "products": 37,
    "mats": [
     [
      "2026-10-16T11:03:53-04:00",
@@ -212,7 +283,7 @@
   "shop.andersruff.com": {
    "brand": "Anders Ruff",
    "status": "ok",
-   "products": 170,
+   "products": 172,
    "mats": [
     [
      "2026-11-23T22:14:01-05:00",
@@ -516,7 +587,7 @@
     ],
     [
      "2026-07-14T15:00:51-04:00",
-     "Bams & Bubbly Mahjong Mat",
+     "Bams & Bubbly™️ Mahjong Mat",
      "bams-bubbly-mahjong-mat"
     ]
    ],
@@ -525,8 +596,43 @@
   "bambirdboutique.com": {
    "brand": "Bam Bird Boutique",
    "status": "ok",
-   "products": 118,
+   "products": 117,
    "mats": [
+    [
+     "2026-12-07T21:49:53-06:00",
+     "Boots & Bubbles Neoprene Mahjong Mat",
+     "boots-bubbles-neoprene-mahjong-mat"
+    ],
+    [
+     "2026-12-07T21:42:36-06:00",
+     "Simply Scalloped Neoprene Mahjong Mat",
+     "simply-scalloped-neoprene-mahjong-mat"
+    ],
+    [
+     "2026-12-07T21:38:02-06:00",
+     "Bandana Neoprene Mahjong Mat",
+     "bandana-neoprene-mahjong-mat"
+    ],
+    [
+     "2026-12-07T21:34:59-06:00",
+     "Holiday Neoprene Mahjong Mat",
+     "holiday-neoprene-mahjong-mat"
+    ],
+    [
+     "2026-12-07T21:28:50-06:00",
+     "MCM Neoprene Mahjong Mats",
+     "mcm-neoprene-mahjong-mats"
+    ],
+    [
+     "2026-12-07T21:26:08-06:00",
+     "Deco Neoprene Mahjong Mat",
+     "deco-neoprene-mahjong-mat"
+    ],
+    [
+     "2026-12-07T20:22:14-06:00",
+     "East Meets West Neoprene Mahjong Mat",
+     "east-meets-west-neoprene-mahjong-mat"
+    ],
     [
      "2026-10-27T13:47:10-05:00",
      "Plaid Neoprene Mahjong Mat",
@@ -538,49 +644,14 @@
      "deco-neoprene-mahjong-mat-copy-2"
     ],
     [
-     "2026-10-09T11:59:55-05:00",
-     "The Pink Classic Neoprene Mahjong Mat",
-     "classic-neoprene-mahjong-mat-copy"
-    ],
-    [
-     "2026-08-18T18:58:01-05:00",
-     "MCM Neoprene Mahjong Mats",
-     "deco-neoprene-mahjong-mat-copy"
-    ],
-    [
-     "2026-07-23T11:32:02-05:00",
-     "Holiday Neoprene Mahjong Mat",
-     "holiday-neoprene-mahjong-mat"
-    ],
-    [
-     "2026-07-21T16:56:03-05:00",
-     "Bandana Neoprene Mahjong Mat",
-     "bandana-neoprene-mahjong-mat"
-    ],
-    [
      "2026-07-21T16:48:17-05:00",
      "Fall Simply Scalloped Neoprene Mahjong Mat",
      "fall-simply-scalloped-neoprene-mahjong-mat-copy"
     ],
     [
-     "2026-06-26T10:30:12-05:00",
-     "Simply Scalloped Neoprene Mahjong Mat",
-     "simply-scalloped-neoprene-mahjong-mat"
-    ],
-    [
-     "2026-05-07T19:50:02-05:00",
-     "Boots & Bubbles Neoprene Mahjong Mat",
-     "boots-bubbles-neoprene-mahjong-mat"
-    ],
-    [
      "2026-04-08T09:53:41-05:00",
      "Bright Abstract Neoprene Mahjong Mat",
      "bright-abstract-neoprene-mahjong-mat"
-    ],
-    [
-     "2026-01-14T11:36:59-06:00",
-     "Deco Neoprene Mahjong Mat",
-     "deco-neoprene-mahjong-mat"
     ],
     [
      "2025-09-29T13:04:44-05:00",
@@ -593,11 +664,6 @@
      "vintage-plum-neoprene-mahjong-mat"
     ],
     [
-     "2024-08-19T13:40:02-05:00",
-     "East Meets West Neoprene Mahjong Mat",
-     "east-meets-west-neoprene-mat"
-    ],
-    [
      "2024-02-23T14:03:32-06:00",
      "Origami Neoprene Mahjong Mat",
      "origami-neoprene-mat"
@@ -608,13 +674,29 @@
      "neoprene-mat"
     ]
    ],
-   "missing": []
+   "missing": [
+    [
+     "2026-12-07T21:28:50-06:00",
+     "MCM Neoprene Mahjong Mats",
+     "mcm-neoprene-mahjong-mats"
+    ],
+    [
+     "2026-12-07T20:22:14-06:00",
+     "East Meets West Neoprene Mahjong Mat",
+     "east-meets-west-neoprene-mahjong-mat"
+    ]
+   ]
   },
   "bamletsmahjong.com": {
    "brand": "Bam! Let's Mahjong",
    "status": "ok",
-   "products": 68,
+   "products": 70,
    "mats": [
+    [
+     "2026-12-10T08:04:21-06:00",
+     "Flutter & Bloom Watercolor Mahjong Mat – Bright Colorway",
+     "flutter-bloom-watercolor-mahjong-mat-bright-colorway"
+    ],
     [
      "2026-09-24T14:57:54-05:00",
      "Posy Pop Watercolor Floral Mahjong Mat",
@@ -686,13 +768,24 @@
      "holly-jolly-mahjong-mat"
     ]
    ],
-   "missing": []
+   "missing": [
+    [
+     "2026-12-10T08:04:21-06:00",
+     "Flutter & Bloom Watercolor Mahjong Mat – Bright Colorway",
+     "flutter-bloom-watercolor-mahjong-mat-bright-colorway"
+    ]
+   ]
   },
   "bespokemahjong.com": {
    "brand": "Bespoke Mahjong",
    "status": "ok",
-   "products": 322,
+   "products": 327,
    "mats": [
+    [
+     "2026-12-04T07:49:29-06:00",
+     "DOUBLE-SIDED MAT | Double the Fun/Bespoke x Brooks Brothers - OXFORD CLASSIC",
+     "double-sided-mat-double-the-fun-bespoke-x-brooks-brothers-oxford-classic"
+    ],
     [
      "2026-10-22T12:17:12-05:00",
      "DOUBLE-SIDED MAT | Double the Fun/Bespoke x Gray Malin - A Very Merry Getaway Double-Sided Mat",
@@ -1007,16 +1100,36 @@
   "brittmillsdesign.com": {
    "brand": "Britt Mills",
    "status": "ok",
-   "products": 771,
+   "products": 806,
    "mats": [
     [
+     "2026-12-14T14:23:21-05:00",
+     "Charcoal Blooms Leatherette Mahjong Mat",
+     "charcoal-blooms-leatherette-mahjong-mat"
+    ],
+    [
+     "2026-12-14T14:21:15-05:00",
+     "Everly Leatherette Mahjong Mat",
+     "everly-leatherette-mahjong-mat"
+    ],
+    [
+     "2026-12-14T14:10:53-05:00",
+     "Grace Leatherette Mahjong Mat",
+     "grace-leatherette-mahjong-mat"
+    ],
+    [
+     "2026-12-03T12:23:51-05:00",
+     "House Print Neoprene Mahjong Mat",
+     "house-print-neoprene-mahjong-mat"
+    ],
+    [
      "2026-11-23T13:00:11-05:00",
-     "Plumage II Neoprene Mahjong Mat",
+     "Plumage II Neoprene Mahjong Mat [PRE-ORDER]",
      "plumage-ii-neoprene-mahjong-mat"
     ],
     [
      "2026-11-16T14:57:08-05:00",
-     "Plumage Neoprene Mahjong Mat",
+     "Plumage Neoprene Mahjong Mat [PRE-ORDER]",
      "plumage-neoprene-mahjong-mat"
     ],
     [
@@ -1156,7 +1269,7 @@
     ],
     [
      "2026-10-12T16:07:55-04:00",
-     "Regal Bloom Neoprene Mahjong Mat",
+     "Regal Bloom Scalloped Neoprene Mahjong Mat",
      "regal-bloom-neoprene-mahjong-mat"
     ],
     [
@@ -1402,16 +1515,26 @@
    ],
    "missing": [
     [
-     "2026-11-23T13:00:11-05:00",
-     "Plumage II Neoprene Mahjong Mat",
-     "plumage-ii-neoprene-mahjong-mat"
+     "2026-12-14T14:23:21-05:00",
+     "Charcoal Blooms Leatherette Mahjong Mat",
+     "charcoal-blooms-leatherette-mahjong-mat"
+    ],
+    [
+     "2026-12-14T14:21:15-05:00",
+     "Everly Leatherette Mahjong Mat",
+     "everly-leatherette-mahjong-mat"
+    ],
+    [
+     "2026-12-14T14:10:53-05:00",
+     "Grace Leatherette Mahjong Mat",
+     "grace-leatherette-mahjong-mat"
     ]
    ]
   },
   "charlestonmahjongclub.com": {
    "brand": "Charleston Mahjong Club",
    "status": "ok",
-   "products": 73,
+   "products": 75,
    "mats": [
     [
      "2026-12-01T08:44:00-05:00",
@@ -1479,28 +1602,12 @@
      "vegan-leather-reversible-game-mat"
     ]
    ],
-   "missing": [
-    [
-     "2026-12-01T08:44:00-05:00",
-     "Collab Mat: First Blooms of Spring",
-     "collab-mat-first-blooms-of-spring"
-    ],
-    [
-     "2026-12-01T08:41:35-05:00",
-     "Collab Mat: The Green In Between",
-     "collab-mat-the-green-in-between"
-    ],
-    [
-     "2026-12-01T08:40:26-05:00",
-     "Collab Mat: Joy Bomb",
-     "collab-mat-joy-bomb"
-    ]
-   ]
+   "missing": []
   },
   "hiphipmahjong.com": {
    "brand": "Hip Hip Mahjong",
    "status": "ok",
-   "products": 73,
+   "products": 74,
    "mats": [
     [
      "2026-11-29T17:32:10-06:00",
@@ -1583,19 +1690,58 @@
      "hip-hip-hanukkah-mahjong-mat"
     ]
    ],
-   "missing": [
-    [
-     "2026-11-29T17:32:10-06:00",
-     "Too Savvy for School Mahjong Mat",
-     "too-savvy-for-school-mahjong-mat"
-    ]
-   ]
+   "missing": []
   },
   "letsmahj-on.com": {
    "brand": "Let's Mahj On",
    "status": "ok",
-   "products": 90,
+   "products": 100,
    "mats": [
+    [
+     "2026-12-13T14:33:23-05:00",
+     "Pink Gingham-Mahjong Mat",
+     "pink-gingham-mahjong-mat"
+    ],
+    [
+     "2026-12-13T14:33:22-05:00",
+     "White Sailboats Mahjong Mat",
+     "white-sailboats"
+    ],
+    [
+     "2026-12-13T14:33:22-05:00",
+     "Tennis in Paradise-Mahjong Mat",
+     "pool-pawty-mahjong-mat-copy"
+    ],
+    [
+     "2026-12-13T14:33:22-05:00",
+     "Pickle Ball-Mahjong Mat",
+     "pickle-ball-mahjong-mat"
+    ],
+    [
+     "2026-12-04T12:23:09-05:00",
+     "Game.Set.Mahj! Tennis Mahjong Mat",
+     "game-set-mahj-mahjong-mat"
+    ],
+    [
+     "2026-12-04T12:23:00-05:00",
+     "Let's Get Wild! Cheetah Mahjong Mat",
+     "wild-cheetah-mahjong-mat"
+    ],
+    [
+     "2026-12-04T12:22:51-05:00",
+     "Let's Get Wild! Safari Mahjong Mat",
+     "lets-get-wild-wild-safari-mahjong-mat"
+    ],
+    [
+     "2026-12-04T12:22:42-05:00",
+     "Let's Get Wild! Safari Border Mahjong Mat",
+     "lets-get-wild-safari-border-mahjong-mat"
+    ],
+    [
+     "2026-12-04T12:22:35-05:00",
+     "Let's Get Wild! Zebra Mahjong Mat",
+     "lets-get-wild-zebra-mahjong-mat"
+    ],
     [
      "2026-09-20T12:00:24-04:00",
      "Signature Logo Mats",
@@ -1608,12 +1754,12 @@
     ],
     [
      "2026-08-31T15:14:00-04:00",
-     "LMO Floral Border Mat - Petal",
+     "LMO Garden Party Floral Border Mat",
      "lmo-floral-border-mats-copy"
     ],
     [
      "2025-11-24T16:56:49-05:00",
-     "Let’s Mahj-On! Floral Mat",
+     "Let’s Mahj-On! Garden Party Floral Mat",
      "let-s-mahj-on-full-floral-mat"
     ],
     [
@@ -1632,12 +1778,33 @@
      "signature-dragon-mat"
     ]
    ],
-   "missing": []
+   "missing": [
+    [
+     "2026-12-13T14:33:23-05:00",
+     "Pink Gingham-Mahjong Mat",
+     "pink-gingham-mahjong-mat"
+    ],
+    [
+     "2026-12-13T14:33:22-05:00",
+     "White Sailboats Mahjong Mat",
+     "white-sailboats"
+    ],
+    [
+     "2026-12-13T14:33:22-05:00",
+     "Tennis in Paradise-Mahjong Mat",
+     "pool-pawty-mahjong-mat-copy"
+    ],
+    [
+     "2026-12-13T14:33:22-05:00",
+     "Pickle Ball-Mahjong Mat",
+     "pickle-ball-mahjong-mat"
+    ]
+   ]
   },
   "macandmillermahjong.com": {
    "brand": "Mac + Miller Mahjong",
    "status": "ok",
-   "products": 39,
+   "products": 42,
    "mats": [
     [
      "2026-11-15T22:12:41-06:00",
@@ -1671,7 +1838,7 @@
     ],
     [
      "2026-05-08T01:44:46-05:00",
-     "Heirloom Collection: Chinoiserie Classic Mahjong Mat",
+     "Heirloom Collection: Navy Chinoiserie Classic Mahjong Mat",
      "heirloom-collection-navy-chinoiserie-mahjong-mat"
     ],
     [
@@ -1716,15 +1883,20 @@
   "mahjandvine.com": {
    "brand": "Mahj & Vine",
    "status": "ok",
-   "products": 21,
+   "products": 22,
    "mats": [],
    "missing": []
   },
   "mahjmood.com": {
    "brand": "Mahj Mood",
    "status": "ok",
-   "products": 50,
+   "products": 52,
    "mats": [
+    [
+     "2026-12-10T05:36:06-06:00",
+     "The Eloise Collection Mat: Collab with Four Winds Social",
+     "the-eloise-collection-mat-collab-with-four-winds-social-pre-order-estimated-delivery"
+    ],
     [
      "2026-11-20T09:57:19-06:00",
      "Lake Day Mahjong Mat | Pre-Order, Ships January",
@@ -1739,11 +1911,6 @@
      "2026-09-18T09:57:41-05:00",
      "Emerald Cove Mat",
      "emerald-cove-mat"
-    ],
-    [
-     "2026-09-18T09:57:33-05:00",
-     "Fall Fling Mat",
-     "fall-fling-mat"
     ],
     [
      "2026-09-18T09:57:24-05:00",
@@ -1796,7 +1963,7 @@
   "mahjsquadshop.com": {
    "brand": "Mahj Squad",
    "status": "ok",
-   "products": 61,
+   "products": 63,
    "mats": [
     [
      "2026-10-03T09:03:08-04:00",
@@ -1924,16 +2091,33 @@
   },
   "minimahjer.com": {
    "brand": "Mini Mahjer",
-   "status": "ok",
-   "products": 33,
-   "mats": [],
-   "missing": []
+   "status": "error (not a Shopify store / no products.json?): <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
   },
   "missmahjong.com": {
    "brand": "Miss Mahjong",
    "status": "ok",
-   "products": 109,
+   "products": 114,
    "mats": [
+    [
+     "2026-12-03T14:34:01-06:00",
+     "Bow Tied Mahjong Playing Mat",
+     "bow-tied-mahjong-playing-mat"
+    ],
+    [
+     "2026-12-03T12:52:29-06:00",
+     "Joy To Your World Mahjong Playing Mat",
+     "joy-to-your-world-mahjong-playing-mat"
+    ],
+    [
+     "2026-12-03T12:23:32-06:00",
+     "Winter Berry Mahjong Playing Mat",
+     "winter-berry-mahjong-playing-mat"
+    ],
+    [
+     "2026-12-02T17:18:53-06:00",
+     "Blackwatch Plaid Mahjong Playing Mat",
+     "blackwatch-plaid-mahjong-playing-mat"
+    ],
     [
      "2026-11-24T12:38:04-06:00",
      "Marigold Mahjong Playing Mat",
@@ -2075,8 +2259,13 @@
   "myfairmahjong.com": {
    "brand": "My Fair Mahjong",
    "status": "ok",
-   "products": 112,
+   "products": 111,
    "mats": [
+    [
+     "2026-12-08T06:39:50-06:00",
+     "MAHJONG MAT  |  Cozy Cafe  |  31\" x 31\"",
+     "mahjong-mat-cozy-cafe"
+    ],
     [
      "2026-11-18T16:01:47-06:00",
      "THREE-TILE FRAME  |  4 Mat Color Options  |  Keepsake Collection",
@@ -2155,6 +2344,11 @@
    ],
    "missing": [
     [
+     "2026-12-08T06:39:50-06:00",
+     "MAHJONG MAT  |  Cozy Cafe  |  31\" x 31\"",
+     "mahjong-mat-cozy-cafe"
+    ],
+    [
      "2026-11-18T16:01:47-06:00",
      "THREE-TILE FRAME  |  4 Mat Color Options  |  Keepsake Collection",
      "keepsake-triple-frame"
@@ -2164,7 +2358,7 @@
   "peacelovemahjong.com": {
    "brand": "Peace Love Mahjong",
    "status": "ok",
-   "products": 102,
+   "products": 96,
    "mats": [
     [
      "2026-09-30T06:45:19-05:00",
@@ -2206,16 +2400,33 @@
   },
   "themahjongpress.com": {
    "brand": "The Mahjong Press",
-   "status": "ok",
-   "products": 7,
-   "mats": [],
-   "missing": []
+   "status": "error (not a Shopify store / no products.json?): <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
   },
   "tigredetartan.com": {
    "brand": "Tigre de Tartan",
    "status": "ok",
-   "products": 142,
+   "products": 134,
    "mats": [
+    [
+     "2026-11-23T00:51:42-06:00",
+     "Scalamandré × Tigre de Tartán · Mahjong Mat Leopardo",
+     "the-house-of-scalamandre-tigre-de-tartan-leopardo"
+    ],
+    [
+     "2026-11-23T00:23:33-06:00",
+     "Scalamandré × Tigre de Tartán · Mahjong Mat ROUND Chi'en Dragon, Persimmon",
+     "the-house-of-scalamandre-tigre-de-tartan-chien-dragon-persimmon"
+    ],
+    [
+     "2026-11-22T23:55:49-06:00",
+     "Scalamandré × Tigre de Tartán Mahjong Mat · Zebras, Light Chestnut [W/ RULES]",
+     "the-house-of-scalamandre-tigre-de-tartan-zebras-chestnut-with-rules"
+    ],
+    [
+     "2026-11-22T23:50:09-06:00",
+     "Scalamandré × Tigre de Tartán · Mahjong Mat Zebras, Light Chestnut",
+     "the-house-of-scalamandre-tigre-de-tartan-zebras-chestnut"
+    ],
     [
      "2026-10-22T15:40:28-05:00",
      "Mahjong Mat, DOMINO BLONDE",
@@ -2319,6 +2530,26 @@
    ],
    "missing": [
     [
+     "2026-11-23T00:51:42-06:00",
+     "Scalamandré × Tigre de Tartán · Mahjong Mat Leopardo",
+     "the-house-of-scalamandre-tigre-de-tartan-leopardo"
+    ],
+    [
+     "2026-11-23T00:23:33-06:00",
+     "Scalamandré × Tigre de Tartán · Mahjong Mat ROUND Chi'en Dragon, Persimmon",
+     "the-house-of-scalamandre-tigre-de-tartan-chien-dragon-persimmon"
+    ],
+    [
+     "2026-11-22T23:55:49-06:00",
+     "Scalamandré × Tigre de Tartán Mahjong Mat · Zebras, Light Chestnut [W/ RULES]",
+     "the-house-of-scalamandre-tigre-de-tartan-zebras-chestnut-with-rules"
+    ],
+    [
+     "2026-11-22T23:50:09-06:00",
+     "Scalamandré × Tigre de Tartán · Mahjong Mat Zebras, Light Chestnut",
+     "the-house-of-scalamandre-tigre-de-tartan-zebras-chestnut"
+    ],
+    [
      "2026-10-22T13:34:12-05:00",
      "Paige Spearin Mahjong Mat, Après Mahj, ROUND",
      "paige-spearin-mahjong-mat"
@@ -2333,8 +2564,23 @@
   "viroramahjong.com": {
    "brand": "Virora Mahjong",
    "status": "ok",
-   "products": 39,
+   "products": 49,
    "mats": [
+    [
+     "2026-12-10T22:03:10-08:00",
+     "Aperisse Mahjong Mat",
+     "aperisse"
+    ],
+    [
+     "2026-12-10T22:02:49-08:00",
+     "Nacrine Mahjong Mat",
+     "nacrine"
+    ],
+    [
+     "2026-12-10T22:02:38-08:00",
+     "Citrelia Mahjong Mat",
+     "citrelia"
+    ],
     [
      "2026-09-03T01:46:11-07:00",
      "Hiverelle Mahjong Mat",
@@ -2396,7 +2642,23 @@
      "liliora"
     ]
    ],
-   "missing": []
+   "missing": [
+    [
+     "2026-12-10T22:03:10-08:00",
+     "Aperisse Mahjong Mat",
+     "aperisse"
+    ],
+    [
+     "2026-12-10T22:02:49-08:00",
+     "Nacrine Mahjong Mat",
+     "nacrine"
+    ],
+    [
+     "2026-12-10T22:02:38-08:00",
+     "Citrelia Mahjong Mat",
+     "citrelia"
+    ]
+   ]
   },
   "ymimports.com": {
    "brand": "Yellow Mountain Imports",
@@ -2408,7 +2670,7 @@
   "mahjongregister.com": {
    "brand": "Mahjong Register",
    "status": "ok",
-   "products": 95,
+   "products": 94,
    "mats": [
     [
      "2026-11-10T18:34:11-06:00",
@@ -2601,7 +2863,7 @@
   "theroyalmahjongsociety.com": {
    "brand": "The Royal Mahjong Society",
    "status": "ok",
-   "products": 59,
+   "products": 61,
    "mats": [
     [
      "2026-09-21T16:30:46-04:00",
@@ -2653,8 +2915,203 @@
   "letsbebesties.com": {
    "brand": "Let's Be Besties",
    "status": "ok",
-   "products": 803,
+   "products": 838,
    "mats": [
+    [
+     "2026-12-16T17:35:07-05:00",
+     "My Valentine Lillian Claire Designs Artist Mahjong Mat",
+     "my-valentine-lillian-claire-designs-artist-mahjong-mat"
+    ],
+    [
+     "2026-12-15T20:56:53-05:00",
+     "Crimson Crane with Instructions Mahjong Mat",
+     "crimson-crane-with-instructions-mahjong-mat"
+    ],
+    [
+     "2026-12-15T20:27:03-05:00",
+     "Lucky Charm Mahjong Mat",
+     "lucky-charm-mahjong-mat"
+    ],
+    [
+     "2026-12-14T20:03:13-05:00",
+     "Teacher's Love Crayons Mahjong Mat",
+     "teacher-crayons-mahjong-mat"
+    ],
+    [
+     "2026-12-14T19:59:05-05:00",
+     "Teacher's Gift Custom Mahjong Mat",
+     "teacher-tiles-custom-mahjong-mat"
+    ],
+    [
+     "2026-12-13T17:54:55-05:00",
+     "Cherry Me Away Mahjong Mat",
+     "cherry-me-away-mahjong-mat"
+    ],
+    [
+     "2026-12-11T18:04:17-05:00",
+     "Soap Mod Mood Mahjong Mat",
+     "soap-mod-mood-mahjong-mat"
+    ],
+    [
+     "2026-12-11T16:30:51-05:00",
+     "Oyster Cult Mahjong Mat",
+     "oyster-cult-mahjong-mat"
+    ],
+    [
+     "2026-12-11T15:18:24-05:00",
+     "Palm Royale Mahjong Mat",
+     "palm-royale-mahjong-mat"
+    ],
+    [
+     "2026-12-09T21:34:13-05:00",
+     "Folk & Flora Mahjong Mat",
+     "folk-flora-mahjong-mat"
+    ],
+    [
+     "2026-12-09T09:45:33-05:00",
+     "St. Patrick's Day Mahjong Mat",
+     "st-patricks-day-mahjong-mat-mahj-game-tabletop-31-5-inch"
+    ],
+    [
+     "2026-12-08T17:56:47-05:00",
+     "Vibrant Mahj Tab STM Artist Mahjong Mat",
+     "vibrant-mahj-tab-stm-artist-mahjong-mat"
+    ],
+    [
+     "2026-12-08T14:17:20-05:00",
+     "Deco Darling Mahjong Mat",
+     "deco-darling-mahjong-mat"
+    ],
+    [
+     "2026-12-08T13:16:50-05:00",
+     "Whimsical Hearts Wanda Viola Artist Mahjong Mat - Leatherette",
+     "whimsical-hearts-wanda-viola-artist-mahjong-mat-leatherette"
+    ],
+    [
+     "2026-12-08T13:11:17-05:00",
+     "Park Ave Lillian Claire Designs Artist Mahjong Mat",
+     "park-ave-lillian-claire-designs-artist-mahjong-mat"
+    ],
+    [
+     "2026-12-08T13:09:04-05:00",
+     "Madison Ave Lillian Claire Designs Artist Mahjong Mat",
+     "madison-ave-lillian-claire-designs-artist-mahjong-mat"
+    ],
+    [
+     "2026-12-08T13:06:24-05:00",
+     "Fifth Ave Floral Lillian Claire Designs Artist Mahjong Mat",
+     "fifth-ave-lillian-claire-designs-artist-mahjong-mat-1"
+    ],
+    [
+     "2026-12-08T12:56:43-05:00",
+     "Fleur Sauvage Lillian Claire Designs Artist Mahjong Mat",
+     "fleur-sauvage-lillian-claire-designs-artist-mahjong-mat"
+    ],
+    [
+     "2026-12-08T12:28:22-05:00",
+     "Chinoiserie Leprechaun Wanda Viola Artist Mahjong Mat - Leatherette",
+     "chinoiserie-leprechaun-wanda-viola-artist-mahjong-mat-leatherette"
+    ],
+    [
+     "2026-12-06T17:36:30-05:00",
+     "Blue Paint Feathers with a Simple Middle Mahjong Mat",
+     "blue-paint-feathers-with-a-simple-middle-mahjong-mat"
+    ],
+    [
+     "2026-12-06T10:39:32-05:00",
+     "Whimsical Swan Wanda Viola Artist Mahjong Mat - Leatherette",
+     "whimsical-swan-wanda-viola-artist-mahjong-mat-leatherette"
+    ],
+    [
+     "2026-12-06T10:36:09-05:00",
+     "Whimsical Peonies in Vase Wanda Viola Artist Mahjong Mat - Leatherette",
+     "whimsical-peonies-in-vase-wanda-viola-artist-mahjong-mat-leatherette"
+    ],
+    [
+     "2026-12-06T10:32:07-05:00",
+     "Scarab Beetle Wanda Viola Artist Mahjong Mat - Leatherette",
+     "scarab-beetle-wanda-viola-artist-mahjong-mat-leatherette"
+    ],
+    [
+     "2026-12-06T10:29:30-05:00",
+     "Golf Wanda Viola Artist Mahjong Mat - Leatherette",
+     "golf-wanda-viola-artist-mahjong-mat-leatherette"
+    ],
+    [
+     "2026-12-06T10:24:21-05:00",
+     "Dragon Wanda Viola Artist Mahjong Mat - Leatherette",
+     "dragon-wanda-viola-artist-mahjong-mat-leatherette"
+    ],
+    [
+     "2026-12-06T10:22:31-05:00",
+     "Blue Italiano Rug Wanda Viola Artist Mahjong Mat - Leatherette",
+     "blue-italiano-rug-wanda-viola-artist-mahjong-mat-leatherette"
+    ],
+    [
+     "2026-12-06T10:20:19-05:00",
+     "Whimsical Italiano Rug Wanda Viola Artist Mahjong Mat - Leatherette",
+     "whimsical-italiano-rug-wanda-viola-artist-mahjong-mat-leatherette"
+    ],
+    [
+     "2026-12-06T10:16:41-05:00",
+     "Blue and Chartreuse Italiano Rug Wanda Viola Artist Mahjong Mat - Leatherette",
+     "blue-and-chartreuse-italiano-rug-wanda-viola-artist-mahjong-mat-leatherette"
+    ],
+    [
+     "2026-12-05T12:21:53-05:00",
+     "Fiesta Flora Lillian Claire Designs Artist Mahjong Mat",
+     "lillian-claire-designs-artist-mahjong-mat-1"
+    ],
+    [
+     "2026-12-05T12:16:07-05:00",
+     "El Tigre Lillian Claire Designs Artist Mahjong Mat",
+     "el-tigre-lillian-claire-designs-artist-mahjong-mat"
+    ],
+    [
+     "2026-12-05T12:10:18-05:00",
+     "Candlelight Lillian Claire Designs Artist Mahjong Mat",
+     "candlelight-lillian-claire-designs-artist-mahjong-mat"
+    ],
+    [
+     "2026-12-03T18:00:19-05:00",
+     "Nordic Feathered Paper Mahjong Mat",
+     "nordic-feathered-paper-mahjong-mat"
+    ],
+    [
+     "2026-12-03T10:56:28-05:00",
+     "The Art of Color Simple Middle Mahjong Mat",
+     "the-art-of-color-simple-middle-mahjong-mat"
+    ],
+    [
+     "2026-12-03T10:53:23-05:00",
+     "The Art of Color Mahjong Mat",
+     "the-art-of-color-mahjong-mat"
+    ],
+    [
+     "2026-12-02T16:04:07-05:00",
+     "Jade Dynasty Mahjong Mat",
+     "jade-dynasty-mahjong-mat"
+    ],
+    [
+     "2026-12-01T21:13:33-05:00",
+     "Gilded Garden Mahjong Mat",
+     "gilded-garden-mahjong-mat"
+    ],
+    [
+     "2026-12-01T20:52:20-05:00",
+     "The Ruby Dragon Mahjong Mat",
+     "the-ruby-dragon-mahjong-mat"
+    ],
+    [
+     "2026-12-01T19:25:29-05:00",
+     "Leopard Andy Albert Photography Artist Collective Mahjong Mat",
+     "leopard-andy-albert-artist-collective-mahjong-mat"
+    ],
+    [
+     "2026-12-01T17:55:09-05:00",
+     "Catalina Lillian Claire Designs Artist Mahjong Mat",
+     "catalina-lillian-claire-designs-artist-mahjong-mat"
+    ],
     [
      "2026-11-30T14:21:35-05:00",
      "Storytime Mahjong Mat",
@@ -2752,8 +3209,8 @@
     ],
     [
      "2026-11-24T12:14:42-05:00",
-     "Tipsy Cristmas Mahjong Mat",
-     "tipsy-cristmas-mahjong-mat"
+     "Tipsy Christmas Mahjong Mat",
+     "tipsy-christmas-mahjong-mat"
     ],
     [
      "2026-11-24T10:44:40-05:00",
@@ -2827,12 +3284,12 @@
     ],
     [
      "2026-11-14T11:41:31-05:00",
-     "Snowy Egret Bam Bird Andy Albert Artist Collective Mahjong Mat",
+     "Snowy Egret Bam Bird Andy Albert Photography Artist Collective Mahjong Mat",
      "egret-bam-bird-andy-albert-artist-collective-mahjong-mat"
     ],
     [
      "2026-11-12T21:59:13-05:00",
-     "Colorado River Andy Albert Artist Collective Mahjong Mat",
+     "Colorado River Andy Albert Photography Artist Collective Mahjong Mat",
      "colorado-river-aa-artist-collective-mahjong-mat"
     ],
     [
@@ -3987,8 +4444,8 @@
     ],
     [
      "2026-10-04T16:28:24-04:00",
-     "Save the TaTas Mahjong Mat",
-     "save-the-tatas-mahjong-mat"
+     "The Fuchsia Affair Mahjong Mat",
+     "the-fuchsia-affair-mahjong-mat"
     ],
     [
      "2026-10-01T16:26:53-04:00",
@@ -4791,11 +5248,6 @@
      "pineapple-pattern-ohbon-studios-artist-mahjong-mat"
     ],
     [
-     "2026-07-07T09:18:32-04:00",
-     "Watercolor Lilies Mahjong Mat",
-     "watercolor-lilies-leatherette"
-    ],
-    [
      "2026-07-04T17:11:27-04:00",
      "Starfish Mahjong Mat",
      "starfish-neoprene-mahjong-mat"
@@ -5247,7 +5699,7 @@
     ],
     [
      "2026-02-18T15:32:08-05:00",
-     "Tripoley Game Mat Tabletop (31.5-inch)",
+     "Tripoley Game Mat – 31.5\" Square",
      "tripoley-game-mat-tabletop-31-5-inch"
     ],
     [
@@ -5342,11 +5794,6 @@
     ],
     [
      "2026-02-18T15:31:25-05:00",
-     "Red & Blue Paisley Bandana Mahjong Mat",
-     "red-and-blue-paisley-bandana-mahjong-mat"
-    ],
-    [
-     "2026-02-18T15:31:25-05:00",
      "Pink Blooms Mahjong Mat",
      "pink-blooms-mahjong-mat-neoprene"
     ],
@@ -5376,18 +5823,13 @@
      "honeybees-and-hydrangeas-mahjong-mat"
     ],
     [
-     "2026-02-18T15:31:21-05:00",
-     "Rooster Sphere Mahjong Mat",
-     "rooster-sphere-mahjong-mat"
-    ],
-    [
      "2026-02-18T15:31:20-05:00",
      "Olive Plaid Mahjong Mat",
      "olive-plaid-mahjong-mat"
     ],
     [
      "2026-02-18T15:31:20-05:00",
-     "Canasta Suits Game Mat Tabletop",
+     "Canasta Suits Game Mat",
      "canasta-suits-game-mat-tabletop-31-5-inch"
     ],
     [
@@ -5593,9 +6035,154 @@
    ],
    "missing": [
     [
-     "2026-11-30T14:21:35-05:00",
-     "Storytime Mahjong Mat",
-     "storytime-mahjong-mat"
+     "2026-12-16T17:35:07-05:00",
+     "My Valentine Lillian Claire Designs Artist Mahjong Mat",
+     "my-valentine-lillian-claire-designs-artist-mahjong-mat"
+    ],
+    [
+     "2026-12-15T20:56:53-05:00",
+     "Crimson Crane with Instructions Mahjong Mat",
+     "crimson-crane-with-instructions-mahjong-mat"
+    ],
+    [
+     "2026-12-15T20:27:03-05:00",
+     "Lucky Charm Mahjong Mat",
+     "lucky-charm-mahjong-mat"
+    ],
+    [
+     "2026-12-14T20:03:13-05:00",
+     "Teacher's Love Crayons Mahjong Mat",
+     "teacher-crayons-mahjong-mat"
+    ],
+    [
+     "2026-12-14T19:59:05-05:00",
+     "Teacher's Gift Custom Mahjong Mat",
+     "teacher-tiles-custom-mahjong-mat"
+    ],
+    [
+     "2026-12-13T17:54:55-05:00",
+     "Cherry Me Away Mahjong Mat",
+     "cherry-me-away-mahjong-mat"
+    ],
+    [
+     "2026-12-11T18:04:17-05:00",
+     "Soap Mod Mood Mahjong Mat",
+     "soap-mod-mood-mahjong-mat"
+    ],
+    [
+     "2026-12-11T16:30:51-05:00",
+     "Oyster Cult Mahjong Mat",
+     "oyster-cult-mahjong-mat"
+    ],
+    [
+     "2026-12-11T15:18:24-05:00",
+     "Palm Royale Mahjong Mat",
+     "palm-royale-mahjong-mat"
+    ],
+    [
+     "2026-12-09T21:34:13-05:00",
+     "Folk & Flora Mahjong Mat",
+     "folk-flora-mahjong-mat"
+    ],
+    [
+     "2026-12-09T09:45:33-05:00",
+     "St. Patrick's Day Mahjong Mat",
+     "st-patricks-day-mahjong-mat-mahj-game-tabletop-31-5-inch"
+    ],
+    [
+     "2026-12-08T17:56:47-05:00",
+     "Vibrant Mahj Tab STM Artist Mahjong Mat",
+     "vibrant-mahj-tab-stm-artist-mahjong-mat"
+    ],
+    [
+     "2026-12-08T14:17:20-05:00",
+     "Deco Darling Mahjong Mat",
+     "deco-darling-mahjong-mat"
+    ],
+    [
+     "2026-12-08T13:16:50-05:00",
+     "Whimsical Hearts Wanda Viola Artist Mahjong Mat - Leatherette",
+     "whimsical-hearts-wanda-viola-artist-mahjong-mat-leatherette"
+    ],
+    [
+     "2026-12-08T13:11:17-05:00",
+     "Park Ave Lillian Claire Designs Artist Mahjong Mat",
+     "park-ave-lillian-claire-designs-artist-mahjong-mat"
+    ],
+    [
+     "2026-12-08T13:09:04-05:00",
+     "Madison Ave Lillian Claire Designs Artist Mahjong Mat",
+     "madison-ave-lillian-claire-designs-artist-mahjong-mat"
+    ],
+    [
+     "2026-12-08T13:06:24-05:00",
+     "Fifth Ave Floral Lillian Claire Designs Artist Mahjong Mat",
+     "fifth-ave-lillian-claire-designs-artist-mahjong-mat-1"
+    ],
+    [
+     "2026-12-08T12:56:43-05:00",
+     "Fleur Sauvage Lillian Claire Designs Artist Mahjong Mat",
+     "fleur-sauvage-lillian-claire-designs-artist-mahjong-mat"
+    ],
+    [
+     "2026-12-08T12:28:22-05:00",
+     "Chinoiserie Leprechaun Wanda Viola Artist Mahjong Mat - Leatherette",
+     "chinoiserie-leprechaun-wanda-viola-artist-mahjong-mat-leatherette"
+    ],
+    [
+     "2026-12-06T17:36:30-05:00",
+     "Blue Paint Feathers with a Simple Middle Mahjong Mat",
+     "blue-paint-feathers-with-a-simple-middle-mahjong-mat"
+    ],
+    [
+     "2026-12-06T10:39:32-05:00",
+     "Whimsical Swan Wanda Viola Artist Mahjong Mat - Leatherette",
+     "whimsical-swan-wanda-viola-artist-mahjong-mat-leatherette"
+    ],
+    [
+     "2026-12-06T10:36:09-05:00",
+     "Whimsical Peonies in Vase Wanda Viola Artist Mahjong Mat - Leatherette",
+     "whimsical-peonies-in-vase-wanda-viola-artist-mahjong-mat-leatherette"
+    ],
+    [
+     "2026-12-06T10:32:07-05:00",
+     "Scarab Beetle Wanda Viola Artist Mahjong Mat - Leatherette",
+     "scarab-beetle-wanda-viola-artist-mahjong-mat-leatherette"
+    ],
+    [
+     "2026-12-06T10:29:30-05:00",
+     "Golf Wanda Viola Artist Mahjong Mat - Leatherette",
+     "golf-wanda-viola-artist-mahjong-mat-leatherette"
+    ],
+    [
+     "2026-12-06T10:24:21-05:00",
+     "Dragon Wanda Viola Artist Mahjong Mat - Leatherette",
+     "dragon-wanda-viola-artist-mahjong-mat-leatherette"
+    ],
+    [
+     "2026-12-06T10:22:31-05:00",
+     "Blue Italiano Rug Wanda Viola Artist Mahjong Mat - Leatherette",
+     "blue-italiano-rug-wanda-viola-artist-mahjong-mat-leatherette"
+    ],
+    [
+     "2026-12-06T10:20:19-05:00",
+     "Whimsical Italiano Rug Wanda Viola Artist Mahjong Mat - Leatherette",
+     "whimsical-italiano-rug-wanda-viola-artist-mahjong-mat-leatherette"
+    ],
+    [
+     "2026-12-06T10:16:41-05:00",
+     "Blue and Chartreuse Italiano Rug Wanda Viola Artist Mahjong Mat - Leatherette",
+     "blue-and-chartreuse-italiano-rug-wanda-viola-artist-mahjong-mat-leatherette"
+    ],
+    [
+     "2026-12-05T12:21:53-05:00",
+     "Fiesta Flora Lillian Claire Designs Artist Mahjong Mat",
+     "lillian-claire-designs-artist-mahjong-mat-1"
+    ],
+    [
+     "2026-12-05T12:10:18-05:00",
+     "Candlelight Lillian Claire Designs Artist Mahjong Mat",
+     "candlelight-lillian-claire-designs-artist-mahjong-mat"
     ],
     [
      "2026-11-27T14:34:45-05:00",
@@ -5606,6 +6193,11 @@
      "2026-11-25T17:56:17-05:00",
      "Don't Be Koi STM Artist Mahjong Mat",
      "dont-be-koi-stm-artist-mahjong-mat"
+    ],
+    [
+     "2026-11-24T12:14:42-05:00",
+     "Tipsy Christmas Mahjong Mat",
+     "tipsy-christmas-mahjong-mat"
     ],
     [
      "2026-11-22T12:49:56-05:00",
@@ -5744,7 +6336,7 @@
     ],
     [
      "2026-02-18T15:32:08-05:00",
-     "Tripoley Game Mat Tabletop (31.5-inch)",
+     "Tripoley Game Mat – 31.5\" Square",
      "tripoley-game-mat-tabletop-31-5-inch"
     ],
     [
@@ -5759,7 +6351,7 @@
     ],
     [
      "2026-02-18T15:31:20-05:00",
-     "Canasta Suits Game Mat Tabletop",
+     "Canasta Suits Game Mat",
      "canasta-suits-game-mat-tabletop-31-5-inch"
     ],
     [
@@ -5816,7 +6408,7 @@
   "middleandmainmahjong.com": {
    "brand": "Middle & Main Mahjong",
    "status": "ok",
-   "products": 109,
+   "products": 110,
    "mats": [
     [
      "2026-07-02T17:05:30-04:00",
@@ -5921,7 +6513,7 @@
   },
   "ilovemahj.com": {
    "brand": "I Love Mahj",
-   "status": "error (not a Shopify store / no products.json?): HTTP Error 404: Not Found"
+   "status": "error (not a Shopify store / no products.json?): <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
   },
   "mahjongrowandco.com": {
    "brand": "Mahjong Row & Co.",
@@ -5937,11 +6529,6 @@
      "2026-11-26T08:43:39-06:00",
      "Poppy Blue Mahjong Mat",
      "poppy-blue-mahjong-mat"
-    ],
-    [
-     "2026-11-26T08:40:58-06:00",
-     "Evergreen Plaid Mahjong Mat",
-     "evergreen-plaid-mahjong-mat"
     ],
     [
      "2026-11-13T17:48:59-06:00",
@@ -6014,11 +6601,6 @@
      "2026-11-26T08:43:39-06:00",
      "Poppy Blue Mahjong Mat",
      "poppy-blue-mahjong-mat"
-    ],
-    [
-     "2026-11-26T08:40:58-06:00",
-     "Evergreen Plaid Mahjong Mat",
-     "evergreen-plaid-mahjong-mat"
     ]
    ]
   },

@@ -1,7 +1,7 @@
 # FYM photo check brief (one reviewer per batch of sheets)
 
 You decide, by LOOKING, whether each new partner product's store photo is good enough for the Find Your Mat-ch app, and pick which photo to use.
-Inputs per sheet NN: /tmp/fymauto/sheets/NN.jpg (rows "#no KIND · brand · name $price", photos labelled a-e, pixel size under each) and
+Inputs per sheet NN: /tmp/fymauto/sheets/NN.jpg (rows "#no KIND · brand · name $price", photos labelled a-h, pixel size under each) and
 /tmp/fymauto/sheets/NN.json (the same rows with id, photos list, store text). Full-size photos: /tmp/fymauto/img/<id>/<n>.jpg (a=0, b=1, ...).
 Open each sheet jpg with the Read tool. Open a full-size photo only when you need it (tile back colour, a mat edge, a watermark).
 
@@ -23,5 +23,9 @@ Write ONE file per sheet: /tmp/fymauto/decisions/sNN.json = {"<id>": {...}, ...}
   packaging or box only, a watermark across the product, a personalised / custom / sample piece, an ad graphic, a lifestyle or close-up
   shot where you cannot see the whole product or its colours (and no other photo does), a card-game or desk mat, a mini or travel
   product, pushers or accessories sold without racks, tiles too small to see, rummy tiles are FINE (keep them).
+  TILE SETS (her bar, CLAUDE.md FYM rule 6: "tiles must show tiles"; the photo bar is LOW): a tile set PASSES when any photo shows its
+  tiles' faces and colours clearly, even a lifestyle shot with people, a dog or a table. A laid-out whole set is NOT required. Pick
+  the photo where the tiles are biggest and sharpest. Pull only when no photo shows the tiles themselves (Dec 17: Anders Ruff Puppy
+  Love was wrongly pulled for "only lifestyle shots" although 3 of its photos show the pink tiles clearly).
   When in doubt, pull it. Do not judge style or taste: only whether the photo shows the product clearly.
 Rules: valid JSON, ids exactly as in NN.json, no other files touched. Reply with one line per sheet: "sNN: P pass, Q pulled".

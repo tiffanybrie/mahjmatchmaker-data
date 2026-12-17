@@ -70,7 +70,7 @@ def trim(im, tol=14):
 
 
 def photo(c, letter):
-    n = 'abcde'.index(letter); p = f"{W}/img/{c['id']}/{n}.jpg"; assert os.path.exists(p), (c['id'], letter); return Image.open(p).convert('RGB')
+    n = 'abcdefgh'.index(letter); p = f"{W}/img/{c['id']}/{n}.jpg"; assert os.path.exists(p), (c['id'], letter); return Image.open(p).convert('RGB')
 
 
 def pm(c, price):

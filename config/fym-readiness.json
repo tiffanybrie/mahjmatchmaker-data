@@ -1,8 +1,8 @@
 {
  "_about": "Written by scripts/checks/fym_all_or_nothing.py on every FYM build. Per brand: visible items missing a view/filter.",
  "fym_version": "",
- "total_gaps": 29,
- "new_gaps": 11,
+ "total_gaps": 18,
+ "new_gaps": 0,
  "brands": {
   "Bespoke Mahjong": {
    "mat price (or mark retired)": 5
@@ -18,9 +18,6 @@
   },
   "Mahj & Moon": {
    "mat price (or mark retired)": 5
-  },
-  "Maison Mahj": {
-   "mat table-view class": 11
   },
   "Southern Living": {
    "mat price (or mark retired)": 3
@@ -82,105 +79,6 @@
    "name": "Year of the Dragon - Periwinkle",
    "missing": [
     "price (or mark retired)"
-   ]
-  },
-  {
-   "kind": "mat",
-   "key": "maisonmahj.com/the-downtown-martini-mat-espresso",
-   "brand": "Maison Mahj",
-   "name": "The Espresso City",
-   "missing": [
-    "table-view class"
-   ]
-  },
-  {
-   "kind": "mat",
-   "key": "maisonmahj.com/the-emerald-martini-nyc-mat",
-   "brand": "Maison Mahj",
-   "name": "The Olive City",
-   "missing": [
-    "table-view class"
-   ]
-  },
-  {
-   "kind": "mat",
-   "key": "maisonmahj.com/the-paris-mat-rue-de-paris-edition",
-   "brand": "Maison Mahj",
-   "name": "The Rue de Paris",
-   "missing": [
-    "table-view class"
-   ]
-  },
-  {
-   "kind": "mat",
-   "key": "maisonmahj.com/the-paris-mat-la-vie-en-mahj-edition",
-   "brand": "Maison Mahj",
-   "name": "The Signature House",
-   "missing": [
-    "table-view class"
-   ]
-  },
-  {
-   "kind": "mat",
-   "key": "maisonmahj.com/the-london-icons-mat",
-   "brand": "Maison Mahj",
-   "name": "The London Icons",
-   "missing": [
-    "table-view class"
-   ]
-  },
-  {
-   "kind": "mat",
-   "key": "maisonmahj.com/the-afternoon-tea-mat",
-   "brand": "Maison Mahj",
-   "name": "The Afternoon Tea",
-   "missing": [
-    "table-view class"
-   ]
-  },
-  {
-   "kind": "mat",
-   "key": "maisonmahj.com/the-mayfair-stripe-mat",
-   "brand": "Maison Mahj",
-   "name": "The Mayfair Stripe",
-   "missing": [
-    "table-view class"
-   ]
-  },
-  {
-   "kind": "mat",
-   "key": "maisonmahj.com/the-flower-market-mat",
-   "brand": "Maison Mahj",
-   "name": "The Flower Market",
-   "missing": [
-    "table-view class"
-   ]
-  },
-  {
-   "kind": "mat",
-   "key": "maisonmahj.com/the-house-mat-tile-edition",
-   "brand": "Maison Mahj",
-   "name": "The Tile House",
-   "missing": [
-    "table-view class"
-   ]
-  },
-  {
-   "kind": "mat",
-   "key": "maisonmahj.com/the-house-mat-stripe-edition",
-   "brand": "Maison Mahj",
-   "name": "The Stripe House",
-   "missing": [
-    "table-view class"
-   ]
-  },
-  {
-   "kind": "mat",
-   "key": "maisonmahj.com/the-house-mat-checkmate-edition",
-   "brand": "Maison Mahj",
-   "name": "The Checkmate House",
-   "missing": [
-    "table-view class"
    ]
   },
   {
