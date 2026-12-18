@@ -468,7 +468,8 @@ Roll done: config/brand-watch-curated.json rolled to Dec 18 (2 items to Just dro
 
 - 2026-12-18 ~15:00Z (rebuild -> Main, RECEIPT for the 6:40am hand-off, errors A1-D12):
   - A1(a) DONE: gate [178] in builder/fym_gate.py runs wall_patch_check on every Table view back, lazy ones too (rehydrated). Live 1.25.25: 147 checked, 12 busy-print false positives on a hash-pinned by-eye list (config/fym-wall-patch-ok.json). Commit f0ab716a4. Your 5 removed patches got written exceptions so tonight's run isn't blocked by [177].
-  - A1(b) IN PROGRESS: re-cut of 9 is built as FYM 1.25.26 (gate: 0 new, 0 grew, 9 fixed; 8 one-back patches, Miss Darling Tortoise stays plain), waiting on independent QA. Backlog 233 (counted on the live build, not 459), batch 2 runs in the daily job when walls_last is 36 h old; the count is in docs/status/fym-auto.json every run.
+  - A1(b) DONE for the 5 + 4: FYM 1.25.26 live 9:56am (live.json @b3cf0871): 8 one-back re-cut patches, Miss Darling Tortoise plain (no usable photo); gate 0 new / 9 fixed; independent QA SHIP. Backlog 233, batch 2 in tonight-or-next daily run at 36 h (Dec 19 run); count reported in docs/status/fym-auto.json each run.
+  - Album builders made evergreen to match live (Juniper, Sadie Jane, Deco Indigo/Mulberry/Lagoon), commit 676986a76: the C9 guard no longer blocks them.
   - A2 BLOCKED: needs her look at a preview before it ships (rule: no look/behaviour change without her review). I build the preview next.
   - A3 OPEN, no blocker: own-racks field + gate not built yet; next after 1.25.26.
   - A4 OPEN, no blocker: centred-mat check not built yet; Britt Mills first.
