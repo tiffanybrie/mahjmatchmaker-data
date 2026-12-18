@@ -4,4 +4,6 @@ html body .header-title-logo a::before,html body .header-mobile-logo a::before{d
 html body .header-title-logo img{content:url("https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@155ade682f3c1845e778b02a6e7b85f003735da7/assets/brand/lockups-dec18/horizontal-with-wheel.png")!important;height:58px!important;width:338px!important;max-height:none!important;max-width:none!important;object-fit:contain}
 html body .header-mobile-logo img{content:url("https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@155ade682f3c1845e778b02a6e7b85f003735da7/assets/brand/lockups-dec18/horizontal-with-wheel.png")!important;height:40px!important;width:233px!important;max-height:none!important;max-width:none!important;object-fit:contain}
 </style>
+<script id="header-b-dec18-h1">/* home page: the hidden old headline block ("Find Your Mat-ch is here", display:none) was a second h1; turn hidden h1s into divs so the page has one h1 */
+document.addEventListener('DOMContentLoaded',function(){var hs=document.querySelectorAll('h1');if(hs.length<2)return;hs.forEach(function(h){var b=h.closest('.fe-block');if(b&&getComputedStyle(b).display==='none'){var d=document.createElement('div');d.className=h.className;d.innerHTML=h.innerHTML;h.replaceWith(d);}});});</script>
 <!-- HEADER-B-DEC18 END -->
