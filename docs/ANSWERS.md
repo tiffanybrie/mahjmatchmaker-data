@@ -2227,3 +2227,4 @@ Tiffany: tabletop room images look AI, don't want them. Use the clean flat/aeria
 - 2026-12-18 1:10am Tiffany: laptop battery failing, Apple store this weekend, may be without it for days; considering an always-on desktop. Wants brand-by-brand review of why most brands sell <1/week (benchmark 4-5 sales/week), shopping cutoffs for important brands, and tags on money for competing sales / NEC periods.
 - 2026-12-18 1:12am Tiffany: OMM = every 2 days + immediate refresh on any missed check; no yes; must confirm Chrome + request slots before starting; 'Smart Claudes only'.
 - 2026-12-18 1:14am Tiffany: a failed OMM refresh = page untouched + push notification to her + retry later or on her yes once connected. Never silent.
+- 2026-12-18 1:16am Tiffany: anything that stops for her approval and does not get it goes on HQ as a red alert 'Approval needed'.
