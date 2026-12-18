@@ -64,6 +64,10 @@ docs/status/fym-auto.json `blocked` so Main hears it.
 - builder/fym_fix_dec18/tilerack12526.py (Tiffany Dec 18 5:47am): Classic Tortoise and East Meets West Tortoise Shell (Bam Bird Boutique)
   suggest Bam Bird Boutique Lucite - Tortoise racks first on every mat ("it should be our first pick. And it is my pick").
   QA: on either tile set, the first card's racks are the Bam Bird tortoise racks.
+- builder/fym_fix_dec18/badpatches12526.py (Tiffany Dec 18 6:27am): removes five wall patches that show several tiles (Miss Darling
+  Tortoise, My Fair Cafe Series, Sunday Unlabeled Dragons, Averill Christmas Gift, Mac + Miller Ember Fire Ivory); plain back colour
+  until the backs job cuts a one-back patch. From now on build.py and backs_build.py refuse such a patch by machine
+  (scripts/checks/wall_patch_check.py), whatever the by-eye check said.
 
 ## Nothing new
 If prep finds no candidate and no stock change: no release. Write docs/status/fym-auto.json with `"nothing new"` and stop.

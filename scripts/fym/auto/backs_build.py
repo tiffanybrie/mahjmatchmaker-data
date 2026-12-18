@@ -41,6 +41,8 @@ for f in sorted(glob.glob(BK + '/decisions/*.json')):
         if p.width > 3.6 * p.height: cx = p.width // 2; hw = int(1.8 * p.height); p = p.crop((cx - hw, 0, cx + hw, p.height))
         if p.height > 3.6 * p.width: cy = p.height // 2; hh = int(1.8 * p.width); p = p.crop((0, cy - hh, p.width, cy + hh))
         if min(p.size) < 100: refused.append(f'{sl}: crop {p.size} under 100 px'); continue
+        sys.path.insert(0, REPO + 'scripts/checks'); import wall_patch_check as _wpc; _why = _wpc.bad(p)   # Dec 18 (Tiffany 6:27am): ONE tile back, machine-checked
+        if _why: refused.append(f'{sl}: {_why}'); continue
         k = min(1.0, 400 / max(p.size)); k = min(1.0, max(k, 120 / min(p.size)))   # longest side 400, shortest never under 120
         if k < 1: p = p.resize((round(p.width * k), round(p.height * k)), Image.LANCZOS)
         p.save(f'{OUT}/{TAG}/patch-{sl}.webp', 'WEBP', quality=82); B[sl]['p'] = PIN + f'{TAG}/patch-{sl}.webp'

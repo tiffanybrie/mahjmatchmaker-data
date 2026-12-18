@@ -221,7 +221,11 @@ for cid, c in CAND.items():
             if patch.height > 3.6 * patch.width: cy = patch.height // 2; hh_ = int(1.8 * patch.width); patch = patch.crop((0, cy - hh_, patch.width, cy + hh_))
             if min(patch.size) >= 100:
                 patch.thumbnail((360, 360))
-            if min(patch.size) >= 100:
+            # Dec 18 2026 (Tiffany 6:27am): machine check, ONE tile back only. A crop showing several tiles is dropped (plain colour) and listed.
+            sys.path.insert(0, REPO + 'scripts/checks'); import wall_patch_check as _wpc
+            _why = _wpc.bad(patch) if min(patch.size) >= 100 else ''
+            if _why: SUM['notes'].append(f"{name}: back patch refused ({_why}); plain back colour until a one-back patch is cut"); d['back_why'] = 'patch refused by wall_patch_check: ' + _why
+            if min(patch.size) >= 100 and not _why:
                 patch.save(f'{OUT}/{TAG}/patch-{sl}.webp', 'WEBP', quality=80); wall['p'] = PIN + f'{TAG}/patch-{sl}.webp'
         if 'p' not in wall:
             EXC = jload(REPO + 'config/fym-backs-exceptions.json'); EXC['exceptions'][sl] = {'reason': d.get('back_why') or 'no store photo shows the tile backs (auto add ' + NEWV + ')', 'by': 'FYM auto release', 'date': TODAY.isoformat()}
@@ -289,7 +293,7 @@ P = OUT + '/index.html'
 # HER FIXES THAT RIDE THE NEXT RELEASE (each is her own words, tested by Main, idempotent; listed in RUNBOOK.md "Her fixes").
 # A fix that cannot apply never blocks the products: it prints one loud line and the release goes on without it.
 import subprocess as _sp
-for _fx in ('builder/fym_fix_dec18/tilerack12526.py',):
+for _fx in ('builder/fym_fix_dec18/tilerack12526.py', 'builder/fym_fix_dec18/badpatches12526.py'):
     _r = _sp.run([sys.executable, os.path.join(REPO, _fx), P], capture_output=True, text=True)
     print(('HER FIX ' + _fx + ': ' + (_r.stdout.strip() or 'ok')) if _r.returncode == 0 else ('HER FIX NOT APPLIED (tell Main): ' + _fx + ': ' + (_r.stderr.strip()[-300:] or _r.stdout.strip()[-300:])))
 
