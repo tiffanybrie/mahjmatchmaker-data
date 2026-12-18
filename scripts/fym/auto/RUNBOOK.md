@@ -68,6 +68,18 @@ Ship anyway. Instead of the two artifact steps in step 5 and the HQ item in BLOC
 The rebuild sweep (it has the connector) posts every docs/fym/page-pending/<version>/ to What Went Into the App, deletes that folder, and
 turns a fym-auto.json `blocked` reason into the one HQ fyi line. proof_of_run.py shows both as RED until done, so nothing waits silently.
 
+## Table view walls batch (docs/fym/BACKS-BACKLOG-PLAN.md; added Dec 18 after batch 1 stalled 72 h with no job to run it)
+After this run's own release has shipped (or there was nothing new), if config/fym-backs-exceptions.json `backlog` is not empty and the
+last walls batch shipped 48 h or more ago (docs/status/fym-auto.json `walls_last`), run the next batch from the plan's table the same run:
+1. `cp -r $W/build $W/build-prev; cp <live index> $W/build/index.html` (the index live.json names now), then
+   `python3 scripts/fym/auto/backs_prep.py $W/build/index.html "<Brand>" ...` (every listing photo, album page photos for retired sets).
+2. Back check: subagents with scripts/fym/auto/BACKS-CHECK-BRIEF.md, about 8 sets each, write $W/backs/decisions/<slug>.json.
+3. `python3 scripts/fym/auto/backs_build.py "batch <n> (<brands>)"`, then LOOK at a contact sheet of every patch (real backs only, no faces,
+   no edges; a patch far from the app's old colour: open the source photo). A doubtful patch becomes a written "none".
+   Never enlarge a crop under 100 px to pass gate [177].
+4. gate.sh, QA (qa.py plus Table view at 390 px and desktop with every new wall on a contact sheet), publish.py, page entry, records,
+   `walls_last` in fym-auto.json. A blocked batch follows BLOCKED like any run.
+
 ## BLOCKED (say it once)
 Write docs/status/fym-auto.json with the exact reason (step, command, last lines of its output). Then, only if
 docs/status/fym-auto.json did not already carry the SAME reason yesterday: add ONE item to HQ (artifact 5f9eff6f-cb0b-483a-a292-78d3967a86ef)

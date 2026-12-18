@@ -1,0 +1,62 @@
+#!/usr/bin/env python3
+"""TABLE VIEW WALLS BACKLOG, step 2 (docs/fym/BACKS-BACKLOG-PLAN.md): cut the wall patches and build the release.
+Reads the live index ($WORK/build/index.html, which must be the version live.json names) and $WORK/backs/decisions/<slug>.json
+(BACKS-CHECK-BRIEF.md). For a "found" set: crops the marked box from the full-size photo (real pixels only, nothing recoloured),
+saves <tag>/patch-<slug>.webp in the next release folder and points D.tv.backs[slug].p at it (V<n>PIN/ placeholder).
+For a "none" set: an exception with the written reason in config/fym-backs-exceptions.json.
+Either way the set leaves the frozen backlog (it may only shrink). Writes summary.json + state.json like build.py, so gate.sh,
+qa.py and publish.py run unchanged. Usage: python3 scripts/fym/auto/backs_build.py "<batch label>" """
+import os, sys, json, glob, shutil, datetime
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from common import *
+from PIL import Image
+
+LABEL = sys.argv[1] if len(sys.argv) > 1 else 'Table view walls'
+W = WORK; BK = W + '/backs'
+h, i, end, D = load(W + '/build/index.html'); OLDV = version(h); NEWV = bump(OLDV); FOLD = folder(NEWV); TAG = tag(NEWV)
+NUM = NEWV.replace('.', ''); PIN = f'V{NUM}PIN/'; RAW = f'V{NUM}RAW/'
+OUT = W + '/out/' + FOLD; shutil.rmtree(W + '/out', ignore_errors=True); os.makedirs(OUT + '/' + TAG)
+EXC = jload(REPO + 'config/fym-backs-exceptions.json'); TODAY = now().date().isoformat()
+CANDS = {r['slug']: r for r in jload(BK + '/cands.json')}
+B = D['tv']['backs']; done, excs, refused = [], [], []
+for f in sorted(glob.glob(BK + '/decisions/*.json')):
+    d = jload(f); sl = d['slug']; r = CANDS.get(sl)
+    if sl not in EXC['backlog'] or sl not in B or not r: refused.append(f'{sl}: not a backlog set in this build'); continue
+    name = f"{r['brand']} {r['name']}"
+    if d.get('none'):
+        why = d.get('why') or ''
+        if len(why) < 12: refused.append(f'{sl}: none without a reason'); continue
+        EXC['exceptions'][sl] = {'reason': why, 'by': 'Table view walls backlog ' + LABEL, 'date': TODAY}
+        excs.append({'slug': sl, 'name': name, 'why': why})
+    elif d.get('boxes'):   # four single backs -> 2x2 feathered sheet (the Nov 20 method), 300x400
+        sys.path.insert(0, REPO + 'builder/table_view'); from patch_sheet_nov20 import sheet
+        ph = f"{BK}/img/{sl}/{d['photo']}.jpg"; W_, H_ = Image.open(ph).size
+        bx = [[int(b[0] * W_), int(b[1] * H_), int(b[2] * W_), int(b[3] * H_)] for b in d['boxes']]
+        if len(bx) != 4 or min(min(b[2] - b[0], b[3] - b[1]) for b in bx) < 80: refused.append(f'{sl}: boxes must be 4, each 80 px+'); continue
+        p = sheet(ph, bx); p.save(f'{OUT}/{TAG}/patch-{sl}.webp', 'WEBP', quality=82); B[sl]['p'] = PIN + f'{TAG}/patch-{sl}.webp'
+        done.append({'slug': sl, 'name': name, 'photo': d['photo'], 'size': list(p.size), 'look': d.get('look', ''), 'src': r['photos'][ord(d['photo']) - 97]['src']})
+    else:
+        im = Image.open(f"{BK}/img/{sl}/{d['photo']}.jpg").convert('RGB'); x0, y0, x1, y1 = d['box']
+        p = im.crop((int(x0 * im.width), int(y0 * im.height), int(x1 * im.width), int(y1 * im.height)))
+        if p.width > 3.6 * p.height: cx = p.width // 2; hw = int(1.8 * p.height); p = p.crop((cx - hw, 0, cx + hw, p.height))
+        if p.height > 3.6 * p.width: cy = p.height // 2; hh = int(1.8 * p.width); p = p.crop((0, cy - hh, p.width, cy + hh))
+        if min(p.size) < 100: refused.append(f'{sl}: crop {p.size} under 100 px'); continue
+        k = min(1.0, 400 / max(p.size)); k = min(1.0, max(k, 120 / min(p.size)))   # longest side 400, shortest never under 120
+        if k < 1: p = p.resize((round(p.width * k), round(p.height * k)), Image.LANCZOS)
+        p.save(f'{OUT}/{TAG}/patch-{sl}.webp', 'WEBP', quality=82); B[sl]['p'] = PIN + f'{TAG}/patch-{sl}.webp'
+        done.append({'slug': sl, 'name': name, 'photo': d['photo'], 'size': list(p.size), 'look': d.get('look', ''), 'src': r['photos'][ord(d['photo']) - 97]['src']})
+    EXC['backlog'].pop(sl)
+if refused: sys.exit('BACKS BUILD REFUSED (nothing written):\n  ' + '\n  '.join(refused))
+h = h.replace(f'Find Your Mat-ch {OLDV}', f'Find Your Mat-ch {NEWV}')
+open(OUT + '/index.html', 'w', encoding='utf-8').write(dump(h, i, end, D))
+jsave(REPO + 'config/fym-backs-exceptions.json', EXC)
+notes = [f"Table view walls ({LABEL}): {len(done)} tile sets now draw their walls from a real photo of their own tile backs"]
+notes += [f"{x['name']}: no real back photo, plain colour kept ({x['why']})" for x in excs]
+SUM = dict(version=NEWV, previous=OLDV, date=TODAY, kind='backs', label=LABEL, added=[], stock=[], held=[], rejected=[], counts={},
+           backs=done, backs_exceptions=excs, notes=notes,
+           row=f"TABLE VIEW WALLS {LABEL}: {len(done)} sets get real back patches, {len(excs)} written exceptions; frozen backlog now {len(EXC['backlog'])}.")
+jsave(W + '/summary.json', SUM)
+s_ = state(); s_.update(live=OLDV, built=NEWV, folder=FOLD, tag=TAG, pin=PIN, raw=RAW, built_at=now().isoformat(timespec='seconds'))
+for k in ('shipped', 'shipped_at', 'index', 'commits', 'verified'): s_.pop(k, None)
+save_state(s_)
+print(f'BUILT {NEWV} ({FOLD}): {len(done)} patches, {len(excs)} exceptions, backlog {len(EXC["backlog"])} left')

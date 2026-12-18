@@ -15,7 +15,9 @@ o = {'_about': 'FYM auto release (scripts/fym/auto/RUNBOOK.md): one line per run
      'live_after': st.get('shipped') if mode == 'shipped' else st.get('live'),
      'added': SUM.get('counts'), 'stock': SUM.get('stock_counts'), 'held': len(SUM.get('held', [])), 'pulled_by_photo_check': len(SUM.get('rejected', [])),
      'blocked': sys.argv[2] if mode == 'blocked' else None,
-     'last_blocked_said': old.get('last_blocked_said')}
+     'last_blocked_said': old.get('last_blocked_said'),
+     # RUNBOOK "Table view walls batch": the daily run starts the next batch when this is 48 h old
+     'walls_last': (now().isoformat(timespec='seconds') + ' ' + SUM.get('label', '')) if (mode == 'shipped' and SUM.get('kind') == 'backs') else old.get('walls_last')}
 if mode == 'blocked':
     if (old.get('last_blocked_said') or '') != sys.argv[2]: o['last_blocked_said'] = sys.argv[2]; o['hq_told'] = False; print('SAY-IT (then set hq_told true once the HQ item is written)')
     else: o['hq_told'] = old.get('hq_told', False); print('QUIET (same reason already said)')

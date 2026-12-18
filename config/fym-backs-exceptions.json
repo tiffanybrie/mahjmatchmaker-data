@@ -62,153 +62,69 @@
    "reason": "no store photo shows the tile backs (auto add 1.25.24)",
    "by": "FYM auto release",
    "date": "2026-12-18"
+  },
+  "bam-bird-boutique-boots-and-bubbles-pink-swirl": {
+   "reason": "checked 26 listing photos: the sharp ones show the pink swirl backs only as a whole tray (seams) or a blurred oversized close-up; keeps its live single-back patch (under 100 px)",
+   "by": "Table view walls backlog batch 1 (Oh My Mahjong, My Fair, Bam Bird)",
+   "date": "2026-12-18"
+  },
+  "dandy": {
+   "reason": "checked 21 photos: magenta backs show only in the small tile-pile collage (a, b, d-s, u); the largest clean magenta back (photo a, around x 650-745, y 665-797) is about 95x130 px, under the 100 px minimum; the real-life photo t shows tiles only a few px big; others are mats/racks/graphics",
+   "by": "Table view walls backlog batch 1 (Oh My Mahjong, My Fair, Bam Bird)",
+   "date": "2026-12-18"
+  },
+  "glitterville": {
+   "reason": "checked 21 photos: raspberry backs only appear as single face-down tiles in the tile-pile circle (a, u and the mat insets d-r); the biggest clean back in a (1500x2250) is about 80-110 x 75-105 px, under 100 px on one side; s/t show only faces and a pink rack",
+   "by": "Table view walls backlog batch 1 (Oh My Mahjong, My Fair, Bam Bird)",
+   "date": "2026-12-18"
+  },
+  "limoncello": {
+   "reason": "checked 17 photos (n, o, p are other products): chartreuse backs only show as single tilted tiles in the round tile photo (a, q) and the small insets in d-m; the largest clean axis-aligned patch is ~85-97 px, under 100 px",
+   "by": "Table view walls backlog batch 1 (Oh My Mahjong, My Fair, Bam Bird)",
+   "date": "2026-12-18"
+  },
+  "lola": {
+   "reason": "checked 21 photos: a-s are graphics/mat collages whose only tile photo is a small inset pile (single cobalt backs ~80x60 px, mixed with faces); u is the same pile at 405 px; t (real table) shows cobalt backs only as a diagonal wall-top band ~80 px wide and a front row ~45 px tall, never a 100x100 clean area",
+   "by": "Table view walls backlog batch 1 (Oh My Mahjong, My Fair, Bam Bird)",
+   "date": "2026-12-18"
+  },
+  "luminaire": {
+   "reason": "checked 21 album-page photos (store listing gone): the periwinkle backs only show in a wall, no clean back reaches 100 px without tile-edge slivers",
+   "by": "Table view walls backlog batch 1 (Oh My Mahjong, My Fair, Bam Bird)",
+   "date": "2026-12-18"
+  },
+  "my-fair-mahjong-florida-series": {
+   "reason": "checked 14 photos: the only back is one tilted face-down pale-pink tile with the green mustache logo in d (1080x1080); its clean axis-aligned area is about 80-90 px wide and it touches a same-colour blank face; other photos show faces only or tiny tiles in the bag pile (c)",
+   "by": "Table view walls backlog batch 1 (Oh My Mahjong, My Fair, Bam Bird)",
+   "date": "2026-12-18"
+  },
+  "pippa": {
+   "reason": "checked 21 photos: only u (560x560 pile) shows real face-down sunshine-yellow backs, but each clean back area is about 80-90 px wide, under the 100 px minimum; a/b show only flat graphic colour swatches, d/e are rack renders, rest are faces/mats",
+   "by": "Table view walls backlog batch 1 (Oh My Mahjong, My Fair, Bam Bird)",
+   "date": "2026-12-18"
+  },
+  "seabreeze": {
+   "reason": "checked 8 photos: turquoise backs only appear as single face-down tiles in the tile-pile circle (a, b, d, h); the biggest one in a (1500x2250) is about 99 px wide edge to edge and about 90-97 px clean, under 100 px; e and f show other sets (emerald and Darjeeling backs), g is racks",
+   "by": "Table view walls backlog batch 1 (Oh My Mahjong, My Fair, Bam Bird)",
+   "date": "2026-12-18"
+  },
+  "sunset": {
+   "reason": "checked 16 photos: tangerine backs appear only in the small tile-pile collage (a, b, d-k, p), tilted, with the largest clean axis-aligned tangerine patch under 100 px (photo a, about 60-95 px); in the real-life photo l the walls show only ~20 px tangerine tops and striped sides that include the white face layer; m, n, o are other sets/racks",
+   "by": "Table view walls backlog batch 1 (Oh My Mahjong, My Fair, Bam Bird)",
+   "date": "2026-12-18"
+  },
+  "taylor": {
+   "reason": "checked 18 photos: lilac backs are clear only in the circular pile inset (a, d-m, r); largest single back in a (1500px) gives a clean axis-aligned area of only ~78x100 px because tiles are tilted, others smaller; n (real table) shows backs only as thin wall tops; o/p/q show other sets/racks; no clean 100x100 px back area",
+   "by": "Table view walls backlog batch 1 (Oh My Mahjong, My Fair, Bam Bird)",
+   "date": "2026-12-18"
+  },
+  "year-of-the-goat": {
+   "reason": "checked 17 photos: backs are natural beech wood; the one face-down tile in i is tilted so its largest clean axis-aligned square is about 82 px, the wood side of the loose tile in k is only about 87 px tall, and the wall in l shows wood strips about 50 px wide; nothing reaches 100x100 px of wood only",
+   "by": "Table view walls backlog batch 1 (Oh My Mahjong, My Fair, Bam Bird)",
+   "date": "2026-12-18"
   }
  },
  "backlog": {
-  "amara": {
-   "brand": "Oh My Mahjong",
-   "name": "Amara",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "gatsby": {
-   "brand": "Oh My Mahjong",
-   "name": "Gatsby",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "drake": {
-   "brand": "Oh My Mahjong",
-   "name": "Drake",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "lagoon": {
-   "brand": "Oh My Mahjong",
-   "name": "Lagoon",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "seabreeze": {
-   "brand": "Oh My Mahjong",
-   "name": "Seabreeze",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "willow": {
-   "brand": "Oh My Mahjong",
-   "name": "Willow",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "solara": {
-   "brand": "Oh My Mahjong",
-   "name": "Solara",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "gemma": {
-   "brand": "Oh My Mahjong",
-   "name": "Gemma",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "jasmine": {
-   "brand": "Oh My Mahjong",
-   "name": "Jasmine",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "la-fete": {
-   "brand": "Oh My Mahjong",
-   "name": "La Fete",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "luminaire": {
-   "brand": "Oh My Mahjong",
-   "name": "Luminaire",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "moonlight": {
-   "brand": "Oh My Mahjong",
-   "name": "Moonlight",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "nantucket": {
-   "brand": "Oh My Mahjong",
-   "name": "Nantucket",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "osler": {
-   "brand": "Oh My Mahjong",
-   "name": "Osler",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "pippa": {
-   "brand": "Oh My Mahjong",
-   "name": "Pippa",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "sierra": {
-   "brand": "Oh My Mahjong",
-   "name": "Sierra",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "birdie": {
-   "brand": "Oh My Mahjong",
-   "name": "Birdie",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "dandy": {
-   "brand": "Oh My Mahjong",
-   "name": "Dandy",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "glitterville": {
-   "brand": "Oh My Mahjong",
-   "name": "Glitterville",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "limoncello": {
-   "brand": "Oh My Mahjong",
-   "name": "Limoncello",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "lola": {
-   "brand": "Oh My Mahjong",
-   "name": "Lola",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "sorbet": {
-   "brand": "Oh My Mahjong",
-   "name": "Sorbet",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "sunset": {
-   "brand": "Oh My Mahjong",
-   "name": "Sunset",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "taylor": {
-   "brand": "Oh My Mahjong",
-   "name": "Taylor",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
   "dear-santa": {
    "brand": "Anders Ruff",
    "name": "Dear Santa",
@@ -413,66 +329,6 @@
    "kind": "tiny 126x80",
    "since": "2026-12-12"
   },
-  "my-fair-mahjong-the-lumera-series": {
-   "brand": "My Fair Mahjong",
-   "name": "The Lumera Series",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "my-fair-mahjong-crystal-confetti": {
-   "brand": "My Fair Mahjong",
-   "name": "Crystal Confetti",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "my-fair-mahjong-the-play-series": {
-   "brand": "My Fair Mahjong",
-   "name": "The Play Series",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "my-fair-mahjong-the-texas-series": {
-   "brand": "My Fair Mahjong",
-   "name": "The Texas Series",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "my-fair-mahjong-the-new-england-series": {
-   "brand": "My Fair Mahjong",
-   "name": "The New England Series",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "my-fair-mahjong-the-scandinavian-folk-art-series": {
-   "brand": "My Fair Mahjong",
-   "name": "The Scandinavian Folk Art Series",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "my-fair-mahjong-the-park-series": {
-   "brand": "My Fair Mahjong",
-   "name": "The Park Series",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "my-fair-mahjong-the-hawaii-series": {
-   "brand": "My Fair Mahjong",
-   "name": "The Hawaii Series",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "my-fair-mahjong-the-california-series": {
-   "brand": "My Fair Mahjong",
-   "name": "The California Series",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "my-fair-mahjong-the-southwest-series": {
-   "brand": "My Fair Mahjong",
-   "name": "The Southwest Series",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
   "anders-ruff-mahj-in-bloom": {
    "brand": "Anders Ruff",
    "name": "Mahj in Bloom",
@@ -573,12 +429,6 @@
    "brand": "Royal Mahjong Society",
    "name": "Heirloom Collection Newport",
    "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "bam-bird-boutique-boots-bubbles": {
-   "brand": "Bam Bird Boutique",
-   "name": "Boots & Bubbles (Blue Swirl)",
-   "kind": "tiny 92x128",
    "since": "2026-12-12"
   },
   "bam-let-s-mahjong-art-deco": {
@@ -1001,18 +851,6 @@
    "kind": "flat",
    "since": "2026-12-12"
   },
-  "bam-bird-boutique-origami-timber": {
-   "brand": "Bam Bird Boutique",
-   "name": "Origami (Timber)",
-   "kind": "tiny 91x133",
-   "since": "2026-12-12"
-  },
-  "bam-bird-boutique-boots-and-bubbles-pink-swirl": {
-   "brand": "Bam Bird Boutique",
-   "name": "Boots & Bubbles (Pink Swirl)",
-   "kind": "tiny 94x128",
-   "since": "2026-12-12"
-  },
   "bespoke-mahjong-lucky-charms-marshmallow-pink": {
    "brand": "Bespoke Mahjong",
    "name": "Lucky Charms (Marshmallow Pink)",
@@ -1142,42 +980,6 @@
   "tala-mahj-tradewind-petal": {
    "brand": "Tala Mahj",
    "name": "Tradewind (Petal)",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "my-fair-mahjong-legacy-wave-series-lavender-haze": {
-   "brand": "My Fair Mahjong",
-   "name": "Legacy Wave Series (Lavender Haze)",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "my-fair-mahjong-florida-series": {
-   "brand": "My Fair Mahjong",
-   "name": "Florida Series",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "my-fair-mahjong-motor-city-series": {
-   "brand": "My Fair Mahjong",
-   "name": "Motor City Series",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "my-fair-mahjong-southeast-series": {
-   "brand": "My Fair Mahjong",
-   "name": "Southeast Series",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "my-fair-mahjong-anywhere-series": {
-   "brand": "My Fair Mahjong",
-   "name": "Anywhere Series",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "my-fair-mahjong-nyc-series": {
-   "brand": "My Fair Mahjong",
-   "name": "NYC Series",
    "kind": "flat",
    "since": "2026-12-12"
   },
@@ -1406,12 +1208,6 @@
   "maison-mahj-la-vie-en-mahj": {
    "brand": "Maison Mahj",
    "name": "La Vie en Mahj",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "sadie-jane": {
-   "brand": "Oh My Mahjong",
-   "name": "Sadie Jane",
    "kind": "flat",
    "since": "2026-12-12"
   },
@@ -1724,12 +1520,6 @@
   "bespoke-brooks-brothers-oxford-white": {
    "brand": "Bespoke Mahjong",
    "name": "Brooks Brothers Oxford White",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "year-of-the-goat": {
-   "brand": "Oh My Mahjong",
-   "name": "Year of the Goat",
    "kind": "flat",
    "since": "2026-12-12"
   }

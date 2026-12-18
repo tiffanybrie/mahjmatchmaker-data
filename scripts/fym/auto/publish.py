@@ -62,7 +62,7 @@ A = commit(files, f'FYM {NEWV} assets: {FOLD} (auto release: {SUM["counts"]}, st
 print('A assets', A, len(files), 'files')
 # B
 h = open(OUT + '/index.html', encoding='utf-8').read()
-assert h.count(PIN) > 0 and h.count(RAWP) > 0
+assert h.count(PIN) > 0 and (h.count(RAWP) > 0 or SUM.get('kind') == 'backs'), 'pin placeholders missing'   # a walls-only build adds no photo chunks, so it has no RAW placeholder
 h = h.replace(PIN, f'{JSD}{A}/site-app/{FOLD}/').replace(RAWP, f'{RAWB}{A}/site-app/{FOLD}/')
 assert not re.search(r'V\d+(PIN|RAW)/', h), 'placeholder left in the page'
 open(WORK + '/index.pinned.html', 'w', encoding='utf-8').write(h)
@@ -107,13 +107,14 @@ cnt += [[str(v), k.lower()] for k, v in (SUM.get('stock_counts') or {}).items()]
 held = [f"{x['brand']} {x['name']}: {x['why']}" for x in SUM['held']] + [f"{x['brand']} {x['name']}: {x['why']}" for x in SUM['rejected']]
 d_ = datetime.datetime.fromisoformat(n['shipped'])
 when = 'Live ' + d_.strftime('%a %b ') + str(d_.day) + ', ' + d_.strftime('%I:%M %p').lstrip('0')
-what = ['Same look. Added by the scheduled FYM release (store read, photo check, gate, independent QA) with no hand steps.',
+what = [f"Same look. Table view walls: {SUM['label']}. Each set below now draws its walls from a real photo of its own tile backs (the store's or the album page's photo), checked by eye, gate [177] and an independent QA."] + [f"{b['name']}" for b in SUM['backs']] if SUM.get('kind') == 'backs' else ['Same look. Added by the scheduled FYM release (store read, photo check, gate, independent QA) with no hand steps.',
         f"Stock re-read from every partner shop: the app now says \"Stock checked {SUM.get('stock_checked', '')}\"." if SUM.get('stock_checked') else 'Stock was not re-read this time.']
+if SUM.get('kind') == 'backs': cnt = [[str(len(SUM['backs'])), 'tile sets with real walls'], [str(len(SUM.get('backs_exceptions', []))), 'no back photo (plain kept)']]
 what += [f"{k}: " + ', '.join(f"{a['name']} ({a['brand']})" for a in SUM['added'] if a['kind'] == k) for k in ('Mat', 'Tile set', 'Rack') if any(a['kind'] == k for a in SUM['added'])]
 what += SUM['notes'][:10]
 entry = {'v': NEWV, 'when': when, 'counts': cnt, 'notes': [['What changed', what]] + ([['Held, and why', held[:40]]] if held else []), 'data': f'log-{NUM}.json'}
 open(WORK + '/page/entry.js', 'w').write(' ' + json.dumps(entry, ensure_ascii=False) + ',\n')
-row = f"| {NEWV} | {n['shipped'][:16].replace('T', ' ')} ET LIVE (live.json @{Cc[:8]} -> {FOLD} index @{Bc[:8]}; assets @{A[:8]}) | fym-site-preview | AUTO RELEASE (scripts/fym/auto): added {SUM['counts']}; stock {SUM.get('stock_counts')}; held {len(SUM['held'])}, photo-check rejects {len(SUM['rejected'])}. Gate PASS, independent QA SHIP. |\n"
+row = f"| {NEWV} | {n['shipped'][:16].replace('T', ' ')} ET LIVE (live.json @{Cc[:8]} -> {FOLD} index @{Bc[:8]}; assets @{A[:8]}) | fym-site-preview | {SUM['row'] if SUM.get('row') else f"AUTO RELEASE (scripts/fym/auto): added {SUM['counts']}; stock {SUM.get('stock_counts')}; held {len(SUM['held'])}, photo-check rejects {len(SUM['rejected'])}."} Gate PASS, independent QA SHIP. |\n"
 FV = open(REPO + 'docs/FYM-VERSIONS.md', encoding='utf-8').read().split('\n')
 last = max(k for k, l in enumerate(FV) if re.match(r'\| 1\.\d+', l)); FV.insert(last + 1, row.rstrip('\n'))
 open(REPO + 'docs/FYM-VERSIONS.md', 'w', encoding='utf-8').write('\n'.join(FV))
