@@ -33,6 +33,7 @@ var all=chip('','All');all.addEventListener('click',function(e){e.stopImmediateP
 ORDER.forEach(function(o){if(secs[o[0]])chips.appendChild(chip(o[0],o[1],o[2]))});
 [['/holiday-mahjong-matches','Holiday \u203a'],['/masculine-mahjong-tile-matches','Masculine Matches \u203a']].forEach(function(l){var a=document.createElement('a');a.className='mmrr-chip mmrr-link';a.href=l[0];a.textContent=l[1];chips.appendChild(a)});
 var after=(sub&&sub.classList.contains('mmalb-sub'))?sub:h2;after.insertAdjacentElement('afterend',chips);chips.insertAdjacentElement('afterend',count);count.insertAdjacentElement('afterend',grid);
+var lt=root.querySelector('.mmalb-latest');if(lt&&lt.parentNode===root)grid.insertAdjacentElement('afterend',lt);
 root.classList.add('mmrr-on');cur='x';apply('x');cur='';apply('');
 var hs=(location.hash||'').replace(/\s+/g,'').replace('#color-','');if(location.hash.indexOf('#color-')===0&&secs[hs]){apply(hs);setTimeout(function(){h2.scrollIntoView()},50)}
 }catch(e){}}
