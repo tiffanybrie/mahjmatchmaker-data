@@ -311,6 +311,17 @@ out = out.replace("+shop+'</div></li>'", "+shop+(x[15]&&!x[4]?x[15].map(function
 assert 'mmg-shop2' in out, 'card end markup changed'
 CSS6 = '.mmg-also{display:block;font-size:.82em;color:#6f655d;font-style:italic;margin-top:.15em}.mmg-shop2{margin-top:2px!important;padding-top:2px!important;font-size:.78em!important}.mmg-img{position:relative}.mmg-pill{position:absolute;top:8px;left:8px;z-index:2;background:#9a8f86;color:#fff;font-style:normal;font-weight:700;font-size:10px;line-height:1;letter-spacing:.12em;text-transform:uppercase;padding:5px 9px;border-radius:10px;box-shadow:0 1px 4px rgba(0,0,0,.18);pointer-events:none}.mmg-card.is-sold .mmg-img img{opacity:.82}\n'
 out = out.replace('</style>', CSS6 + '</style>', 1)
+# Dec 18 2026 (plan E of docs/brand/BUILD-PLAN-DEC15.md; her point 83: 'all mats from one brand as one list with NO repeats ... the big picture
+# must always be available'): with no colour chip on, the gallery is ONE list, each mat once, ordered by its main colour in section order
+# (then the section sort rule, then name). Brand alone = that brand's mats once. One colour chip = that section as before; two or more =
+# the combined list as before. Holiday stays its own chip; holiday-only mats sit at the end of the one list. Tested on the live page copy
+# at 390 and 1280 (5,655 cards before, 1,864 after, 0 repeats). UNDO: delete this block.
+ONE_OLD = "cmb.hidden=true;cmb.querySelector('.mmg-grid').innerHTML='';\nr.querySelectorAll('.mmg-sec').forEach(function(s){var c=s.dataset.c,on=f==='all'||c===f,n=0;"
+ONE_NEW = "if(!S.length){r.querySelectorAll('.mmg-sec').forEach(function(s){s.hidden=true});cmb.hidden=false;var m=one();tot.textContent=m+(m===1?' mat':' mats');return}\ncmb.hidden=true;cmb.querySelector('.mmg-grid').innerHTML='';\nr.querySelectorAll('.mmg-sec').forEach(function(s){var c=s.dataset.c,on=f==='all'||c===f,n=0;"
+ONE_OLD2 = 'function go(){var seen={},all=0,'
+ONE_NEW2 = "var ORD=[].map.call(r.querySelectorAll('.mmg-sec'),function(s){return s.dataset.c}).filter(function(c){return c!=='retired'});function home(x){var p=x[5][0];if(p&&ORD.indexOf(p)>-1)return p;for(var i=0;i<ORD.length;i++)if(has(x,ORD[i]))return ORD[i];return ''}function one(){var L=[],h='',H={};R.forEach(function(x,i){if((!br||x[2]===br)&&!(hr&&x[4])){H[i]=home(x);L.push(i)}});L.sort(function(a,b){function o(i){var k=ORD.indexOf(H[i]);return k<0?99:k}return o(a)-o(b)||(H[a]?sk(R[a],H[a])-sk(R[b],H[b]):0)||R[a][1].toLowerCase().localeCompare(R[b][1].toLowerCase())||a-b});L.forEach(function(i){h+=card(R[i],i)});cmb.querySelector('.mmg-h').textContent=br?'All '+br+' mats':'All mats';cmb.querySelector('.mmg-grid').innerHTML=h;cmb.querySelector('.mmg-empty').style.display=L.length?'none':'block';return L.length}function go(){var seen={},all=0,"
+assert out.count(ONE_OLD) == 1 and out.count(ONE_OLD2) == 1, 'go() changed in build_v5.py: update the one-list patch in build_v6.py'
+out = out.replace(ONE_OLD, ONE_NEW, 1).replace(ONE_OLD2, ONE_NEW2, 1)
 out = out.replace('<div class="mmg">', f'<div class="mmg" data-fym="{VER}" data-fym-build="{BUILD}">', 1)
 out = f'<!--mmg-fym:{VER} built by site/livepatch/matgallery/build_v6.py from Find Your Mat-ch {BUILD}{" (STAGE build: new card images PENDING, not for paste)" if STAGE else ""}; gate [159b]-->\n' + out
 sys.stdout.write(out)
