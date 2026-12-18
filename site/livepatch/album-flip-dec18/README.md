@@ -11,3 +11,7 @@ Tiffany Dec 18: "Sounds good on Solara" (6:08am, phone mock-up) and "Yes to the 
 Live on: /solara-mahjong-tile-matches (first, as the test). Roll out to other albums only after she has used it.
 UNDO: delete the block between the two comments in the page's code block and save.
 Note: Squarespace's editor and preview do not run scripts, so the old layout shows there. Check the public page.
+
+## Roll-out (Dec 18)
+Live: Solara, Juniper, Sadie Jane, Deco (Lagoon), Deco Indigo, Deco Mulberry, Beaumont, Year of the Goat. Held: Tortoise (rack rebuild first). Test before paste: tmp script injects the layer into a copy of the live page with playwright page.route and checks card count, Browse button, card buttons and script errors at 390 and 1512; all 50 sitemap albums passed on Dec 18.
+Paste batch (one per album, same tab, pages panel searched for "Matches"): click the `<p>` whose text starts with the album name and ends "Tile Matches" (must be exactly one, else throw) -> check document.title starts with the album name (else throw) -> Edit -> double-click the code block twice -> append the jsDelivr copy after sha-256 check, only if the block has `mm3-grid` and no ALBUM-FLIP-DEC18 marker (else throw) -> Escape -> Save -> Exit. A throw stops the batch before Save.
