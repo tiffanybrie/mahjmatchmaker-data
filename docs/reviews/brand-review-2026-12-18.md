@@ -2,6 +2,8 @@
 
 Tiffany asked on Dec 18 why so many partners have no sales, with a benchmark of 4 to 5 sales a week per brand. This is the first pass. Sales are Dec 11 to 17 against Dec 4 to 10, from the HQ money records. Page dates were read from the live site on Dec 18.
 
+> **Correction, Dec 18 1:50am (Tiffany):** her standing rule is that every brand is checked on Google, the top 10 often and the rest less often. That was not being carried out: the weekly list held only 7 brands and about 25 partners had no check since early December. The list now holds all 35 other partners and make-up checks are running. **Until those results are in, nothing below is a reason to change any page.** Earlier checks (Nov 30 to Dec 9) found MAHJMATCH named for most small brands whenever they were checked.
+
 ## The short version
 
 - **14 brands hit the benchmark** (4 or more orders in 7 days). **14 sold 1 to 3. 20 sold nothing.**

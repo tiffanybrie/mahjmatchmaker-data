@@ -2228,3 +2228,4 @@ Tiffany: tabletop room images look AI, don't want them. Use the clean flat/aeria
 - 2026-12-18 1:12am Tiffany: OMM = every 2 days + immediate refresh on any missed check; no yes; must confirm Chrome + request slots before starting; 'Smart Claudes only'.
 - 2026-12-18 1:14am Tiffany: a failed OMM refresh = page untouched + push notification to her + retry later or on her yes once connected. Never silent.
 - 2026-12-18 1:16am Tiffany: anything that stops for her approval and does not get it goes on HQ as a red alert 'Approval needed'.
+- 2026-12-18 1:43-1:44am Tiffany: she has asked multiple times that ALL brands be checked on Google, just less often than the top 10; 'we only check 10 brands' is not what she asked. Without checks, no page conclusions: stop there.
