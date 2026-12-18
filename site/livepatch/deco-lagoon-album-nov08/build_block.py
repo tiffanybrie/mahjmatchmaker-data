@@ -69,19 +69,18 @@ css = tpl[tpl.index('</style>') + 8:tpl.index('<div class="mm3" id="juniper-albu
 lb = tpl[tpl.index('<div class="mm3-lb"'):]
 HOLCSS = open(R + 'site/livepatch/missed-album-picks-nov07/holcss.html').read().strip()
 CC = CDN + 'assets/colorcards/deco-lagoon/00-deco-lagoon-mahjong-tiles-'
-BG = ('<style id="mmdecobg">.mm3-launch{display:inline-block;background:#0a4a56;color:#fff;font-size:12px;font-weight:700;letter-spacing:.12em;'
-      'text-transform:uppercase;padding:4px 12px;border-radius:12px;margin:0 0 10px}</style>')
+BG = ('<style id="mmdecobg"></style>')
 body = (
  f'<div class="mm3" id="deco-lagoon-album"><header class="mm3-hero mm3-hero-2"><div class="mm3-hero-img"><img src="{CDN}assets/covers/albums/00-deco-lagoon-mahjong-tiles-cover.jpg" data-lb="" alt="Bam Bird Boutique Deco Lagoon mahjong tiles" fetchpriority="high"></div>'
- '<div class="mm3-hero-t"><p class="mm3-kicker">Bam Bird Boutique</p><span class="mm3-launch">Available now</span><h1>Deco (Lagoon) Mahjong Tile Matches</h1><div class="mm3-intro">'
+ '<div class="mm3-hero-t"><p class="mm3-kicker">Bam Bird Boutique</p><h1>Deco (Lagoon) Mahjong Tile Matches</h1><div class="mm3-intro">'
  "<p>Bam Bird Boutique's Deco tiles in Lagoon: deep teal backs with a gold-foil deco palm, and ivory faces in mulberry, rose, gold, teal and navy, "
- 'matched to mats from across my favorite brands. Deco (Lagoon) is available now. My top picks come first. Tap any photo to see it bigger, and use code MAHJMATCH to save at our partner brands.</p></div>'
+ 'matched to mats from across my favorite brands. My top picks come first. Tap any photo to see it bigger, and use code MAHJMATCH to save at our partner brands.</p></div>'
  f'<p class="mm3-cta"><a class="mm3-btn mm3-btn-l" href="{e(TILE_URL)}" target="_blank" rel="sponsored noopener">Shop Deco (Lagoon) at Bam Bird Boutique</a>'
  '<span>Save with <a href="/bam-bird-boutique-discount-code">Bam Bird Boutique discount code</a> <strong>MAHJMATCH</strong></span></p></div></header>'
  '<section class="mm3-faq" style="max-width:860px;margin:28px auto 8px;padding:0 20px;text-align:center"><h2>What mats match Deco (Lagoon) mahjong tiles?</h2>'
  f'<p>{e(top)} Below are {len(man)} Deco (Lagoon) mat matches from {nb} brands, and counting, including {len(hol)} holiday matches, each with rack picks and a link to shop.</p></section>'
  '<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What mats match Deco (Lagoon) mahjong tiles?",
-   "acceptedAnswer": {"@type": "Answer", "text": top + " Deco (Lagoon) by Bam Bird Boutique is available now. Save at partner brands with code MAHJMATCH."}}]}) + '</script>'
+   "acceptedAnswer": {"@type": "Answer", "text": top + " Save at partner brands with code MAHJMATCH."}}]}) + '</script>'
  '<section class="mm3-guides"><h2>Colors &amp; racks</h2><div class="mm3-gg">'
  f'<figure class="mm3-g"><picture><source media="(max-width: 640px)" srcset="{CC}color-guide-mobile.jpg"><img src="{CC}tile-edit-moodboard.jpg" data-lb="" '
  'alt="Bam Bird Boutique Deco Lagoon mahjong tiles color card: deep teal backs with a gold-foil palm, ivory faces in mulberry, rose, gold, teal, navy and periwinkle, rack and mat matches" loading="lazy"></picture>'
@@ -105,7 +104,7 @@ body = (
  f'{HOLCSS}<section class="mm3-hol" id="holiday-matches"><h2>Holiday matches for Deco (Lagoon)</h2><p class="mm3-sub">Christmas mats for Deco (Lagoon), with rack picks. '
  'See more holiday matches on the <a href="/holiday-mahjong-matches">Holiday Matches</a> page.</p>'
  f'<div class="mm3-grid">{hfigs}</div></section>'
- '<p class="mm3-foot">Deco (Lagoon) is available now at Bam Bird Boutique. Save with code <strong>MAHJMATCH</strong>. Browse more <a href="/mahjong-tile-matches">tile match albums</a> or see our <a href="/mahjong-discount-codes">mahjong discount codes</a>.</p></div>')
+ '<p class="mm3-foot">Shop Deco (Lagoon) at Bam Bird Boutique. Save with code <strong>MAHJMATCH</strong>. Browse more <a href="/mahjong-tile-matches">tile match albums</a> or see our <a href="/mahjong-discount-codes">mahjong discount codes</a>.</p></div>')
 out = BG + css + body + lb
 bad = [m.start() for m in re.finditer(r'(?i)juniper', out)]
 assert not bad, out[bad[0] - 80:bad[0] + 80]

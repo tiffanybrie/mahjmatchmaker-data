@@ -66,7 +66,7 @@ def figure(n, s, hol):
     if not partner: code = f'<span class="mm3-code" style="color:#8a8a8a">No code for {e(brand)}</span>'
     elif brand == 'Mahjong Register': code = '<span class="mm3-code">10% off at Mahjong Register with MAHJMATCH (excludes racks and other brands\' products)</span>'
     else: code = '<span class="mm3-code">code MAHJMATCH</span>'
-    take = ('<div class="mm3-take"><p>Pair mat: Oh My Mahjong made Serendipity to go with Sadie Jane. Both drop Wed 11/25 at 11am ET.</p></div>'
+    take = ('<div class="mm3-take"><p>Pair mat: Oh My Mahjong made Serendipity to go with Sadie Jane.</p></div>'
             if mat == 'Serendipity' else '')
     cap = 'Match the tiles: ' + ' · '.join(rack(x) for x in c['racks'])
     if c.get('mat_racks'): cap += '<br>Match the mat: ' + ' · '.join(rack(x) for x in c['mat_racks'])
@@ -91,20 +91,19 @@ css = tpl[tpl.index('</style>') + 8:tpl.index('<div class="mm3" id="juniper-albu
 lb = tpl[tpl.index('<div class="mm3-lb"'):]
 HOLCSS = open(R + 'site/livepatch/missed-album-picks-nov07/holcss.html').read().strip()
 CC = CDN + 'assets/colorcards/sadie-jane/00-sadie-jane-mahjong-tiles-'
-BG = ('<style id="mmsjbg">.mm3-launch{display:inline-block;background:#37709a;color:#fff;font-size:12px;font-weight:700;letter-spacing:.12em;'
-      'text-transform:uppercase;padding:4px 12px;border-radius:12px;margin:0 0 10px}</style>')
+BG = ('<style id="mmsjbg"></style>')
 body = (
  f'<div class="mm3" id="sadie-jane-album"><header class="mm3-hero mm3-hero-2"><div class="mm3-hero-img"><img src="{CDN}assets/covers/albums/00-sadie-jane-mahjong-tiles-cover.jpg" data-lb="" alt="Oh My Mahjong Sadie Jane mahjong tiles" fetchpriority="high"></div>'
- '<div class="mm3-hero-t"><p class="mm3-kicker">Oh My Mahjong</p><span class="mm3-launch">Launches Wed 11/25 · 11am ET</span><h1>Sadie Jane Mahjong Tile Matches</h1><div class="mm3-intro">'
+ '<div class="mm3-hero-t"><p class="mm3-kicker">Oh My Mahjong</p><h1>Sadie Jane Mahjong Tile Matches</h1><div class="mm3-intro">'
  "<p>Oh My Mahjong's Sadie Jane tiles: blush-pink backs layered with denim blue and white, and faces of peonies, cranes, bamboo and panda jokers in pink, cornflower blue and green. "
- 'Sadie Jane and its pair mat, Serendipity, drop Wednesday 11/25 at 11am ET, so plan your mat now. My top Oh My Mahjong matches come first, then matches from more brands. '
+ 'My top Oh My Mahjong matches come first, then matches from more brands. '
  'Tap any photo to see it bigger, and use code MAHJMATCH to save at our partner brands.</p></div>'
  f'<p class="mm3-cta"><a class="mm3-btn mm3-btn-l" href="{e(TILE_URL)}" target="_blank" rel="sponsored noopener">See Sadie Jane at Oh My Mahjong</a>'
  '<span>Save with <a href="/oh-my-mahjong-discount-code">Oh My Mahjong discount code</a> <strong>MAHJMATCH</strong></span></p></div></header>'
  '<section class="mm3-faq" style="max-width:860px;margin:28px auto 8px;padding:0 20px;text-align:center"><h2>What mats match Sadie Jane mahjong tiles?</h2>'
  f'<p>{e(top)} Below are {len(spec)} Sadie Jane mat matches from {nb} brands, and counting: {len(omm)} from Oh My Mahjong, {len(cross)} from other brands and {len(hol)} for the holidays, each with rack picks and a link to shop.</p></section>'
  '<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What mats match Sadie Jane mahjong tiles?",
-   "acceptedAnswer": {"@type": "Answer", "text": top + " Sadie Jane by Oh My Mahjong launches Wednesday, November 25 at 11am ET. Save at partner brands with code MAHJMATCH."}}]}) + '</script>'
+   "acceptedAnswer": {"@type": "Answer", "text": top + " Save at partner brands with code MAHJMATCH."}}]}) + '</script>'
  '<section class="mm3-guides"><h2>Colors &amp; racks</h2><div class="mm3-gg">'
  f'<figure class="mm3-g"><picture><source media="(max-width: 640px)" srcset="{CC}color-guide-mobile.jpg"><img src="{CC}tile-edit-moodboard.jpg" data-lb="" '
  'alt="Oh My Mahjong Sadie Jane mahjong tiles color card: blush-pink backs with denim blue and white layers, faces in pink, cornflower blue and green, with rack and mat matches" loading="lazy"></picture>'
@@ -121,7 +120,7 @@ body = (
  f'{HOLCSS}<section class="mm3-hol" id="holiday-matches"><h2>Holiday matches for Sadie Jane</h2><p class="mm3-sub">Christmas mats for Sadie Jane, with rack picks. '
  'See more holiday matches on the <a href="/holiday-mahjong-matches">Holiday Matches</a> page.</p>'
  f'<div class="mm3-grid">{hfigs}</div></section>'
- '<p class="mm3-foot">Sadie Jane launches Wednesday 11/25 at 11am ET at Oh My Mahjong. Save with code <strong>MAHJMATCH</strong>. Try it in <a href="/find-your-match">Find Your Mat-ch</a>, browse more <a href="/mahjong-tile-matches">tile match albums</a> or see our <a href="/mahjong-discount-codes">mahjong discount codes</a>.</p></div>')
+ '<p class="mm3-foot">Find Sadie Jane at Oh My Mahjong. Save with code <strong>MAHJMATCH</strong>. Try it in <a href="/find-your-match">Find Your Mat-ch</a>, browse more <a href="/mahjong-tile-matches">tile match albums</a> or see our <a href="/mahjong-discount-codes">mahjong discount codes</a>.</p></div>')
 out = BG + css + body + lb
 bad = [m.start() for m in re.finditer(r'(?i)juniper', out)]
 assert not bad, out[bad[0] - 80:bad[0] + 80]

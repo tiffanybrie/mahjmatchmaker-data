@@ -110,11 +110,10 @@ css = tpl[tpl.index('</style>') + 8:tpl.index('<div class="mm3" id="juniper-albu
 lb = tpl[tpl.index('<div class="mm3-lb"'):]
 HOLCSS = open(R + 'site/livepatch/missed-album-picks-nov07/holcss.html').read().strip()
 CC = CDN + 'assets/colorcards/deco-mulberry/00-deco-mulberry-mahjong-tiles-'
-BG = ('<style id="mmdibg">.mm3-launch{display:inline-block;background:#263a63;color:#fff;font-size:12px;font-weight:700;letter-spacing:.12em;'
-      'text-transform:uppercase;padding:4px 12px;border-radius:12px;margin:0 0 10px}</style>')
+BG = ('<style id="mmdibg"></style>')
 body = (
  f'<div class="mm3" id="deco-mulberry-album"><header class="mm3-hero mm3-hero-2"><div class="mm3-hero-img"><img src="{CDN}assets/covers/albums/00-deco-mulberry-mahjong-tiles-cover.jpg" data-lb="" alt="Bam Bird Boutique Deco Mulberry mahjong tiles" fetchpriority="high"></div>'
- '<div class="mm3-hero-t"><p class="mm3-kicker">Bam Bird Boutique</p><span class="mm3-launch">New album</span><h1>Deco Mulberry Mahjong Tile Matches</h1><div class="mm3-intro">'
+ '<div class="mm3-hero-t"><p class="mm3-kicker">Bam Bird Boutique</p><h1>Deco Mulberry Mahjong Tile Matches</h1><div class="mm3-intro">'
  "<p>Bam Bird Boutique's Deco tiles in Mulberry: rich mulberry backs with a gold-foil palm under an ivory face, and faces in teal, rose, navy and gold. "
  'My top Bam Bird Boutique matches come first, then matches from more brands and a holiday section. '
  'Tap any photo to see it bigger, and use code MAHJMATCH to save at our partner brands.</p></div>'

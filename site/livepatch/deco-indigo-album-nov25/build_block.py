@@ -110,11 +110,10 @@ css = tpl[tpl.index('</style>') + 8:tpl.index('<div class="mm3" id="juniper-albu
 lb = tpl[tpl.index('<div class="mm3-lb"'):]
 HOLCSS = open(R + 'site/livepatch/missed-album-picks-nov07/holcss.html').read().strip()
 CC = CDN + 'assets/colorcards/deco-indigo/00-deco-indigo-mahjong-tiles-'
-BG = ('<style id="mmdibg">.mm3-launch{display:inline-block;background:#263a63;color:#fff;font-size:12px;font-weight:700;letter-spacing:.12em;'
-      'text-transform:uppercase;padding:4px 12px;border-radius:12px;margin:0 0 10px}</style>')
+BG = ('<style id="mmdibg"></style>')
 body = (
  f'<div class="mm3" id="deco-indigo-album"><header class="mm3-hero mm3-hero-2"><div class="mm3-hero-img"><img src="{CDN}assets/covers/albums/00-deco-indigo-mahjong-tiles-cover.jpg" data-lb="" alt="Bam Bird Boutique Deco Indigo mahjong tiles" fetchpriority="high"></div>'
- '<div class="mm3-hero-t"><p class="mm3-kicker">Bam Bird Boutique</p><span class="mm3-launch">Preorder opens Thu 11/26</span><h1>Deco Indigo Mahjong Tile Matches</h1><div class="mm3-intro">'
+ '<div class="mm3-hero-t"><p class="mm3-kicker">Bam Bird Boutique</p><h1>Deco Indigo Mahjong Tile Matches</h1><div class="mm3-intro">'
  "<p>Bam Bird Boutique's Deco tiles in Indigo: deep navy-blue backs with a gold-foil palm under an ivory face, and faces in mulberry, teal, rose and gold. "
  'My top Bam Bird Boutique matches come first, then matches from more brands and a holiday section. '
  'Tap any photo to see it bigger, and use code MAHJMATCH to save at our partner brands.</p></div>'
@@ -140,7 +139,7 @@ body = (
  f'{HOLCSS}<section class="mm3-hol" id="holiday-matches"><h2>Holiday matches for Deco Indigo</h2><p class="mm3-sub">Christmas and Hanukkah mats for Deco Indigo, with rack picks. '
  'See more holiday matches on the <a href="/holiday-mahjong-matches">Holiday Matches</a> page.</p>'
  f'<div class="mm3-grid">{hfigs}</div></section>'
- '<p class="mm3-foot">Deco Indigo opens for preorder Thursday 11/26 at Bam Bird Boutique. Save with code <strong>MAHJMATCH</strong>. Try it in <a href="/find-your-match">Find Your Mat-ch</a>, browse more <a href="/mahjong-tile-matches">tile match albums</a> or see our <a href="/mahjong-discount-codes">mahjong discount codes</a>.</p></div>')
+ '<p class="mm3-foot">Shop Deco Indigo at Bam Bird Boutique. Save with code <strong>MAHJMATCH</strong>. Try it in <a href="/find-your-match">Find Your Mat-ch</a>, browse more <a href="/mahjong-tile-matches">tile match albums</a> or see our <a href="/mahjong-discount-codes">mahjong discount codes</a>.</p></div>')
 out = BG + css + body + lb
 bad = [m.start() for m in re.finditer(r'(?i)juniper', out)]
 assert not bad, out[bad[0] - 80:bad[0] + 80]
