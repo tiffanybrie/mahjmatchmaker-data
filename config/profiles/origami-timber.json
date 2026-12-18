@@ -1,0 +1,143 @@
+{
+ "_note": "DRAFT (Main Dec 18, for her review): Origami Timber profile built from the Deco (Lagoon) template for the Jan 4 re-run. Mats = her album order top 3. Racks = her Nov 17 pick (Walnut + Lagoon Wood). Every text line is a draft until she reviews it.",
+ "key": "origami-timber",
+ "name": "Origami Timber",
+ "brand": "Bam Bird Boutique",
+ "status": "The cabin-weekend girl",
+ "launch_line": "Bam Bird Boutique",
+ "rack_natural": true,
+ "racks_hand": "both Bam Bird Boutique wood, picked for her",
+ "launch_photos": {
+  "hero": "assets/tiles/album/inset/origami-timber-cranes.jpg",
+  "single": "assets/tiles/v92/bam-bird-origami-timber-split.jpg",
+  "all": "assets/tiles/album/inset/origami-timber-center.jpg"
+ },
+ "matches": 81,
+ "album": "https://www.mahjmatchmaker.com/origami-timber-mahjong-tile-matches",
+ "profile_line": [
+  "Seeking: deep teal, copper or forest green.",
+  "Must love a warm wood table."
+ ],
+ "her_colors": {
+  "backs": [
+   [
+    "TIMBER",
+    "#8c4329",
+    "warm wood back"
+   ],
+   [
+    "IVORY",
+    "#f4efe6",
+    "face layer"
+   ]
+  ],
+  "faces": [
+   [
+    "Deep teal",
+    "#1d5f6b"
+   ],
+   [
+    "Copper",
+    "#c47a45"
+   ],
+   [
+    "Green",
+    "#2e7a52"
+   ],
+   [
+    "Plum",
+    "#5b2c40"
+   ],
+   [
+    "Seafoam",
+    "#87bec2"
+   ]
+  ],
+  "tone": "Warm wood with jewel tones: earthy, not dusty.",
+  "supporting": [
+   [
+    "Deep teal",
+    "#1d5f6b"
+   ],
+   [
+    "Copper",
+    "#c47a45"
+   ],
+   [
+    "Green",
+    "#2e7a52"
+   ],
+   [
+    "Plum",
+    "#5b2c40"
+   ],
+   [
+    "Seafoam",
+    "#87bec2"
+   ]
+  ]
+ },
+ "colors_line": "Timber wood-look backs with an etched origami crane, on an ivory face. Teal, copper, green and plum faces.",
+ "her_type": [
+  {
+   "label": "Deep green + chocolate",
+   "mat": "Marigold",
+   "brand": "Mahjong Row & Co.",
+   "chips": [
+    "#2c4a3c",
+    "#5a2e22"
+   ],
+   "why": "A deep green border around a chocolate center: her green faces on the outside, her Timber backs in the middle."
+  },
+  {
+   "label": "Her sister mat",
+   "mat": "Origami Neoprene – Midnight Gray",
+   "brand": "Bam Bird Boutique",
+   "chips": [
+    "#1c2431",
+    "#c47a45"
+   ],
+   "why": "Bam Bird Boutique's own Origami mat, with the same folded crane in the corner. A dark, quiet ground that lets the wood backs glow."
+  },
+  {
+   "label": "Teal, copper + green",
+   "mat": "Duck Camp",
+   "brand": "Mahjong Moxie",
+   "chips": [
+    "#2e7a52",
+    "#e3a26b"
+   ],
+   "why": "Teal, copper and green in one mat, with a flying mallard to go with her cranes and koi."
+  }
+ ],
+ "dealbreaker": "Pastels and baby pink. Next to warm wood and deep teal they look washed out. Keep it deep, earthy or rich.",
+ "racks": [
+  {
+   "name": "Bam Bird Boutique Walnut",
+   "why": "Warm walnut wood, the same family as her Timber backs.",
+   "group": "color"
+  },
+  {
+   "name": "Bam Bird Boutique Lagoon Wood",
+   "why": "The deep teal from her North wind and dragons, in Bam Bird's own wood rack.",
+   "group": "color"
+  }
+ ],
+ "first_dates": [
+  "Marigold",
+  "Origami Neoprene – Midnight Gray",
+  "Duck Camp"
+ ],
+ "bio": "Folded cranes, copper koi and a tiger on the joker. Warm wood that feels like a cabin weekend.",
+ "layers_hand": "see the layers?<br>an ivory face on a Timber back, a crane etched in.",
+ "faces_dir": "assets/tiles/faces/origami/clean/",
+ "racks_sub": "Walnut or deep teal, both in Bam Bird's own wood.",
+ "rack_gap": 30,
+ "racks_hand_framed": "both Bam Bird Boutique, picked for her",
+ "end_cta_html": "<div class=\"pill\" style=\"margin-top:22px;background:var(--pink)\">Comment ALBUM</div><div class=\"pf\" style=\"font-size:32px;margin-top:16px;color:#3c4f73\">or match her up yourself in Find <i>Your</i> Mat-ch&trade;</div>",
+ "open_questions": [
+  "Marigold (#1 in her album order) is Mahjong Row & Co., on hold since Nov 6: keep it as the first mat?",
+  "Duck Camp (Mahjong Moxie): partner and code status to confirm before launch.",
+  "Status/bio/dealbreaker lines are drafts."
+ ]
+}

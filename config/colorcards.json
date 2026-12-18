@@ -1817,15 +1817,24 @@
    ],
    "rack_imgs": {
     "Bam Bird Boutique Walnut": "assets/racks/card/bam-bird-boutique-walnut.png",
-    "Bam Bird Boutique Olive": "assets/racks/card/bam-bird-boutique-olive.png"
+    "Bam Bird Boutique Olive": "assets/racks/card/bam-bird-boutique-olive.png",
+    "Bam Bird Boutique Lagoon Wood": "assets/racks/card/bam-bird-boutique-lagoon-wood.png"
    },
    "tile": "assets/tiles/v92/bam-bird-origami-timber-split.jpg",
    "tag": [
     "Warm wood + jewel tones",
     "teal, copper & green faces"
    ],
-   "mats": [],
-   "mat_imgs": {},
+   "mats": [
+    "Marigold",
+    "Origami Neoprene – Midnight Gray",
+    "Duck Camp"
+   ],
+   "mat_imgs": {
+    "Marigold": "assets/colorcards/origami/mats/mahjong-row-and-co-marigold.jpg",
+    "Origami Neoprene – Midnight Gray": "assets/colorcards/origami/mats/bam-bird-boutique-origami-neoprene.jpg",
+    "Duck Camp": "assets/colorcards/origami/mats/mahjong-moxie-duck-camp.jpg"
+   },
    "shop": "Shop Origami · Bam Bird Boutique",
    "shop_m": "Shop Origami · Bam Bird Boutique",
    "profile_line": [
@@ -1833,7 +1842,11 @@
     "Must love a warm wood table."
    ],
    "_measured": "Nov 16 2026: back median rgb(140,67,41) from the FYM split photo right half; faces k-means on the left half (teal #0e525e 31%, copper #bf7c54 18%, seafoam-teal #3e8486 17%, copper-brown 17%); plum + green read by eye from winds/bams.",
-   "racks_note": "Tiffany Nov 17 1:28am: Walnut + Lagoon Wood (Olive 'isn't it'). B&B Forest Green is a very good green for these tiles (use for mat racks); Mahjong Register Navy looks good; wood tones (PLM Acrylic Burl, PLM Oak, OMM Burl) beat one-off mustard; no tortoise, no Peacock Teal, no Miss Mahjong Jade & Brass, PLM Dark Green is the wrong (too deep) green."
+   "racks_note": "Tiffany Nov 17 1:28am: Walnut + Lagoon Wood (Olive 'isn't it'). B&B Forest Green is a very good green for these tiles (use for mat racks); Mahjong Register Navy looks good; wood tones (PLM Acrylic Burl, PLM Oak, OMM Burl) beat one-off mustard; no tortoise, no Peacock Teal, no Miss Mahjong Jade & Brass, PLM Dark Green is the wrong (too deep) green.",
+   "mat_labels": {
+    "Origami Neoprene – Midnight Gray": "Origami Midnight Gray"
+   },
+   "_dec18": "Main Dec 18: top 3 mats = her album order (assets/cards/origami-timber/manifest.json), for the Jan 4 re-run. Marigold is Mahjong Row & Co. (on hold since Nov 6; she brought them back in for this album Nov 17): QUESTION for her before launch."
   },
   "sadie-jane": {
    "name": "Sadie Jane",
