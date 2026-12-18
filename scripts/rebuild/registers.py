@@ -29,8 +29,16 @@ def alarms(blocked, handoffs, questions, now=now, gates=None):
         age = (now - t(b["since"])).total_seconds()/3600
         if b["owner_type"] == "claude": A.append(f"BLOCKED (Claude can clear, line 1 next turn, {age:.0f}h old): {b['what']} | unblock: {b['unblock']}")
         elif age > 3 and not b.get("shown"): A.append(f"BLOCKED (only Tiffany can clear, {age:.0f}h old, NOT on hq/now): {b['what']} | unblock: {b['unblock']}")
+    # Dec 18: this checkout had no origin/rebuild ref, so every hand-off expected on that branch read "HANDOFF MISSING" (a false alarm
+    # for h-partner-gaps-claim, whose 68 rows were all owned). Fetch the refs first; a ref that still does not resolve is UNCHECKED, not MISSING.
+    for _b in ("rebuild", "partner-catalogs-sqsp"):
+        _dst = "origin/rebuild" if _b == "rebuild" else "origin/live"
+        subprocess.run(["git","-C",str(R),"fetch","-q","origin",f"{_b}:refs/remotes/{_dst}"],capture_output=True)
+    def _ref_ok(b): return subprocess.run(["git","-C",str(R),"rev-parse","--verify","-q",b],capture_output=True).returncode == 0
     for h in handoffs:
         if h.get("received"): continue
+        if h["artifact"].get("branch") and h["artifact"]["kind"].startswith("git") and not _ref_ok(h["artifact"]["branch"]):
+            A.append(f"HANDOFF UNCHECKED: {h['task'][:80]}: branch {h['artifact']['branch']} does not resolve here (fetch failed)."); continue
         if now < t(h["due"]): continue
         a = h["artifact"]
         if a["kind"] == "git_file":

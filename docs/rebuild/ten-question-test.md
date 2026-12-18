@@ -1,4 +1,4 @@
-# Ten-question test, 2026-12-17 18:25 UTC: 8 of 10 answered from the ledgers
+# Ten-question test, 2026-12-18 01:24 UTC: 8 of 10 answered from the ledgers
 
 1. PASS: Is Averill's code live?
    page live=True, code on page=True, verified December 10, 2026
@@ -7,7 +7,7 @@
 3. PASS: Who has not been paid for October?
    Not paid for October by the numbers: My Fair Mahjong (oct $580.27, paid since Sep1 $191.65, owed $1,159.73); Bird & Bamboo (oct $362.70, paid since Sep1 $240.30, owed $810.10); Mahj Mood (oct $222.66, paid since Sep1 $0.00, owed $567.63); Virora Mahjong (oct $210.78, paid since Sep1 $0.00, owed $381.47); Charleston Mahjong Club (oct $48.60, paid since Sep1 $47.70, owed $118.59); Mahj & Vine (oct $18.90, paid since Sep1 $0.00, owed $74.45); Amahj (oct $11.61, paid since Sep1 $0.00, owed $11.61); The Mahjong Press (oct $4.32, paid since Sep1 $0.00, owed $4.32). Paid-since-Sep-1 covers all months, so check each by month: Mahjong Row & Co. (oct $2,198.45, paid since Sep1 $2,589.65, owed $0.00); Miss Mahjong (oct $943.74, paid since Sep1 $1,301.04, owed $398.43); Mini Mahjer (oct $196.94, paid since Sep1 $489.19, owed $55.74); Tigre de Tartán (oct $103.83, paid since Sep1 $179.83, owed $177.15); Amanda Toppe Living (oct $63.80, paid since Sep1 $102.95, owed $109.75); The Royal Mahjong Society (oct $19.72, paid since Sep1 $19.72, owed $70.13); Splash of Color (oct $6.40, paid since Sep1 $39.97, owed $0.00); ShopMy (oct $15.99, paid since Sep1 $165.74, owed $0.00). Source: docs/payouts/brands.csv (hand-kept, not yet a ledger column; month split is only in payments.csv notes).
 4. PASS: Which code pages were last verified more than 7 days ago?
-   32 pages verified more than 7 days ago: Amahj, Amanda Toppe, Bam Lets Mahjong, Bespoke Mahjong, Bird And Bamboo, Bird Bam Tiles, Brewtifully, Britt Mills...
+   34 pages verified more than 7 days ago: Amahj, Amanda Toppe, Averill Mahjong, Bam Lets Mahjong, Bespoke Mahjong, Bird And Bamboo, Bird Bam Tiles, Brewtifully...
 5. PASS: Which live code pages are missing the FAQ date?
    0 live pages without a FAQ date: 
 6. PASS: Which albums are due or live but failing the launch gate?
@@ -15,9 +15,9 @@
 7. PASS: How many unfinished products are older than 24 hours?
    63 unfinished older than 24h
 8. PASS: Can I request indexing right now, and when is the next slot?
-   Indexing slots at Thu Dec 17 1:25PM ET: 0 of 11 in use, 11 free.
+   Indexing slots at Thu Dec 17 8:24PM ET: 10 of 11 in use, 1 free.
 9. PASS: Which scheduled jobs did not produce output today?
-   1 of 8 tracked jobs red today
+   0 of 8 tracked jobs red today
 10. FAIL: What did we earn yesterday, orders and dollars?
    no 'Money: <day> closed N orders / $X' line in docs/reports/google-revenue/2026-12-17.md
 

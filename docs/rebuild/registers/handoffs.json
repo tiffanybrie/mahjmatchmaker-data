@@ -107,7 +107,8 @@
    "ref": "docs/rebuild/partner-fym-gaps.json",
    "branch": "origin/rebuild"
   },
-  "due": "2026-12-14T00:40:00Z"
+  "due": "2026-12-14T00:40:00Z",
+  "received": "2026-12-17T18:26Z: all 68 rows of docs/rebuild/partner-fym-gaps.json carry owner \"FYM auto release (daily)\" + due 2026-12-19 (commit 0be4799b8)"
  },
  {
   "id": "h-backs-batch1",
@@ -115,11 +116,13 @@
   "to": "rebuild",
   "task": "Table view walls backlog batch 0+1 (Maven ships with 1.25.22; OMM 26, My Fair 16, Bam Bird 3): real patches, gate [177], independent QA, three places. START NOT BEFORE Sun Dec 13 10am ET.",
   "artifact": {
-   "kind": "git_file",
+   "kind": "git_text",
    "ref": "docs/rebuild/ledger-backs.md",
-   "branch": "origin/rebuild"
+   "branch": "origin/rebuild",
+   "contains": "Active batch: 2"
   },
-  "due": "2026-12-15T15:00:00Z"
+  "due": "2026-12-15T15:00:00Z",
+  "note": "Dec 18: proof was \"ledger file exists\" (always true, so the hand-off went quiet with 45 flat walls left). Now: the ledger must show batch 2 active, i.e. batch 1 shipped."
  },
  {
   "id": "h-maven-backlog-drop",
