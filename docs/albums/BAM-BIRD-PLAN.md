@@ -23,7 +23,7 @@ Tiffany, Dec 18 2:48am: Bam Bird asked for all of their tile sets to be made int
 | MCM | Olive/Pink | yes | not started |
 | MCM | Navy/Olive | sold out | not started |
 
-16 colourways: 4 live, 1 built, 11 to make (4 of those sold out today). Travel sets are not albums (her rule: travel sets live in the blog).
+16 colourways: 4 live, 1 built, 11 to make (4 of those sold out today). Travel sets are left out here, the same as in Find Your Mat-ch.
 
 ## Calendar (one album a week; in-stock sets first; a sold-out set waits for its restock)
 
@@ -31,7 +31,7 @@ Tiffany, Dec 18 2:48am: Bam Bird asked for all of their tile sets to be made int
 |---|---|---|
 | Jan 4 | Origami Timber | Already built. Re-run through the album steps; it also feeds the men's article. |
 | Jan 11 | Origami Azure | Same faces as Timber, so the profile and layout carry over. |
-| Jan 18 | East Meets West Emerald | In stock; green is our strongest colour group. |
+| Jan 18 | East Meets West Emerald | In stock. |
 | Jan 25 | East Meets West Periwinkle | Same faces as Emerald. |
 | Feb 1 | Boots & Bubbles Pink Swirl | Opens the pink run. |
 | Feb 8 | Virora Petalée | Her pick for February. Album exists (40 card files); page not live; back through the current steps. |
