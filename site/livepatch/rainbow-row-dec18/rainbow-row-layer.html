@@ -1,0 +1,39 @@
+<!-- RAINBOW-ROW-DEC18 START: Match albums page = one Rainbow Row of every album + colour chips that filter it (Tiffany Dec 15 plan D; built Dec 18 2026). Reversible: delete from this line to RAINBOW-ROW-DEC18 END; the colour sections above are untouched and show again. Source site/livepatch/rainbow-row-dec18/ -->
+<style>
+.mmalb.mmrr-on h3.mmalb-ch,.mmalb.mmrr-on h3.mmalb-ch+.mmalb-g,.mmalb.mmrr-on h3.mmalb-ch+.mmalb-sub,.mmalb.mmrr-on .mmalb-colors{display:none!important}
+.mmalb.mmrr-on .mmalb-latest .mmalb-g>a:nth-child(n+5){display:none}
+.mmrr-chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:0 0 22px}
+.mmrr-chip{display:inline-flex;align-items:center;gap:7px;padding:7px 14px;border-radius:999px;border:2px solid #d9dfea;background:#fff;color:#1f3a6b!important;font:700 14px/1.1 inherit;font-family:inherit;cursor:pointer;text-decoration:none!important;-webkit-tap-highlight-color:transparent}
+.mmrr-chip i{width:14px;height:14px;border-radius:50%;flex:none;box-shadow:inset 0 0 0 1px rgba(0,0,0,.08)}
+.mmrr-chip[aria-pressed=true]{background:#1d4584;border-color:#1d4584;color:#fff!important}
+.mmrr-chip.mmrr-link{border-style:dashed}
+.mmrr-count{text-align:center;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#1f3a6b;opacity:.7;margin:-8px 0 16px}
+.mmrr-g{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px 18px}
+.mmrr-g .mmalb-c img{aspect-ratio:4/5}
+.mmrr-g .mmalb-c[hidden]{display:none!important}
+@media(max-width:1023px){.mmrr-g{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px 12px}}
+@media(max-width:767px){.mmrr-g{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 12px}.mmrr-chips{gap:6px}.mmrr-chip{padding:6px 11px;font-size:13px}}
+</style>
+<script>(function(){function go(){try{
+var root=document.querySelector('.mmalb');if(!root||root.classList.contains('mmrr-on'))return;
+var ORDER=[['red','Red','#c8343c'],['yellow-orange','Yellow & Orange','#e9a23b'],['green','Green','#3d8a57'],['blue','Blue','#3f6fb5'],['purple','Purple','#7a5bb5'],['pink','Pink','#d6568a'],['brown','Brown','#7a4a2a'],['ivory','Ivory','#e9dfc7'],['neutral','Natural Patterns','#9a6a3f']];
+var secs={};root.querySelectorAll('h3.mmalb-ch').forEach(function(h){var g=h.nextElementSibling;if(!g||!g.classList.contains('mmalb-g'))return;var k=(h.id||'').replace(/\s+/g,'').replace('color-','');secs[k]=g});
+var seen={},cards=[];ORDER.forEach(function(o){var g=secs[o[0]];if(!g)return;g.querySelectorAll('a.mmalb-c').forEach(function(a){var u=a.getAttribute('href');if(seen[u]){seen[u].c.push(o[0]);return}var n=a.cloneNode(true);seen[u]={n:n,c:[o[0]]};cards.push(seen[u])})});
+if(cards.length<20)return;
+var h2=null;root.querySelectorAll('h2.mmalb-h').forEach(function(x){if(/All Albums/i.test(x.textContent))h2=x});if(!h2)return;
+var sub=h2.nextElementSibling;h2.textContent='All Albums';h2.id='all-albums';if(sub&&sub.classList.contains('mmalb-sub'))sub.textContent='Every tile set I\u2019ve matched, in rainbow order. Tap a color to see just that color.';
+var chips=document.createElement('div');chips.className='mmrr-chips';chips.setAttribute('role','group');chips.setAttribute('aria-label','Filter albums by tile color');
+var count=document.createElement('p');count.className='mmrr-count';
+var grid=document.createElement('div');grid.className='mmrr-g';
+cards.forEach(function(c){c.n.setAttribute('data-c',c.c.join(' '));grid.appendChild(c.n)});
+var cur='';function apply(k){cur=(k===cur)?'':k;var n=0;cards.forEach(function(c){var on=!cur||c.c.indexOf(cur)>=0;c.n.hidden=!on;if(on)n++});chips.querySelectorAll('button').forEach(function(b){b.setAttribute('aria-pressed',String(b.getAttribute('data-k')===cur))});var nm='';ORDER.forEach(function(o){if(o[0]===cur)nm=o[1]});count.textContent=cur?(n+' '+nm+' album'+(n===1?'':'s')):(n+' albums');}
+function chip(k,label,col){var b=document.createElement('button');b.type='button';b.className='mmrr-chip';b.setAttribute('data-k',k);b.setAttribute('aria-pressed','false');if(col){var i=document.createElement('i');i.style.background=col;b.appendChild(i)}b.appendChild(document.createTextNode(label));b.addEventListener('click',function(){apply(k)});return b}
+var all=chip('','All');all.addEventListener('click',function(e){e.stopImmediatePropagation();cur='x';apply('x');cur='';apply('')},true);chips.appendChild(all);
+ORDER.forEach(function(o){if(secs[o[0]])chips.appendChild(chip(o[0],o[1],o[2]))});
+[['/holiday-mahjong-matches','Holiday \u203a'],['/masculine-mahjong-tile-matches','Masculine Matches \u203a']].forEach(function(l){var a=document.createElement('a');a.className='mmrr-chip mmrr-link';a.href=l[0];a.textContent=l[1];chips.appendChild(a)});
+var after=(sub&&sub.classList.contains('mmalb-sub'))?sub:h2;after.insertAdjacentElement('afterend',chips);chips.insertAdjacentElement('afterend',count);count.insertAdjacentElement('afterend',grid);
+root.classList.add('mmrr-on');cur='x';apply('x');cur='';apply('');
+var hs=(location.hash||'').replace(/\s+/g,'').replace('#color-','');if(location.hash.indexOf('#color-')===0&&secs[hs]){apply(hs);setTimeout(function(){h2.scrollIntoView()},50)}
+}catch(e){}}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();window.addEventListener('mercury:load',go);})();</script>
+<!-- RAINBOW-ROW-DEC18 END -->
