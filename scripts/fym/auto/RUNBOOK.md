@@ -41,7 +41,10 @@ how the app looks or works. A change to the app's look or behaviour is not this 
    /tmp/fymauto. Run `python3 /tmp/fymrepo/scripts/fym/auto/qa.py /tmp/fymauto/gate-new /tmp/fymauto/gate-live`, then open every PNG in
    /tmp/fymauto/qa with the Read tool and look: every added product shows a real photo of that product, the start screen and cards look
    like the live app, no broken image, no overlapping text. Answer SHIP or HOLD with the exact reasons." HOLD: fix what it names (usually
-   pull the product), rebuild, re-gate, QA again (at most 2 rounds), else BLOCKED.
+   pull the product), rebuild, re-gate, QA again (at most 2 rounds), else BLOCKED. A round whose ONLY change is pulling products QA
+   named does not count against the 2 (Dec 18: three QA rounds that each found a few more duplicate mats blocked a whole release of
+   87 products); up to 5 such pull-only rounds, then ship what is left. Tell the QA agent: do not pip install anything (Dec 18 a QA
+   agent installed Playwright into the system Python and 8 gate checks changed their error text); qa.py already has a browser.
 5. `python3 scripts/fym/auto/publish.py /tmp/fymrepo`. Assets commit, pinned index commit, jsDelivr warm, live.json flip, live verify.
    Then, same run:
    - What Went Into the App (artifact 9aa7049a-d58f-4b45-85e8-8b602915d513): publish_files with /tmp/fymauto/page/log-<n>.json staged

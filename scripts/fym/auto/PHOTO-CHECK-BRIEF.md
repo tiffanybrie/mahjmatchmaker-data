@@ -27,5 +27,8 @@ Write ONE file per sheet: /tmp/fymauto/decisions/sNN.json = {"<id>": {...}, ...}
   tiles' faces and colours clearly, even a lifestyle shot with people, a dog or a table. A laid-out whole set is NOT required. Pick
   the photo where the tiles are biggest and sharpest. Pull only when no photo shows the tiles themselves (Dec 17: Anders Ruff Puppy
   Love was wrongly pulled for "only lifestyle shots" although 3 of its photos show the pink tiles clearly).
+  If the tiles sit small in a wide photo (a row of tiles on white, a set in a big room), add "crop": [x0, y0, x1, y1] to a roughly
+  SQUARE box around the tiles, so they fill the round card. Never pull a tile set because its photo is wide: crop it (Dec 18: My Fair
+  Cafe Series was pulled for "doesn't fill the card circle" while photo f is the whole set on white).
   When in doubt, pull it. Do not judge style or taste: only whether the photo shows the product clearly.
 Rules: valid JSON, ids exactly as in NN.json, no other files touched. Reply with one line per sheet: "sNN: P pass, Q pulled".

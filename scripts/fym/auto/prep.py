@@ -87,7 +87,16 @@ def products(hostname):
     return out, None
 CANDS, HELD, STORES = {}, [], {}
 STOPW = r'\b(mahjong|mahj|mat|mats|tiles?|tile set|set|racks?|pushers?|with|the|and|of|in|leatherette|neoprene|sleek ?surface|vegan leather|american|engraved|collection|edition|pre-?order|in stock|coming soon)\b'
-nname = lambda s: re.sub(r'[^a-z0-9]', '', re.sub(STOPW, '', (s or '').lower()))
+# Dec 18: the scheduled run's QA held 14 mats that were the same design as one already in the app under a longer store title
+# ("Mahjong by SI(TM) X Mahjong Mat | 33" Neoprene | Ready to Ship" vs "X"; Splash square vs round of one design). Strip the brand
+# prefix, everything after the first "|", sizes, shape and "ready to ship" before comparing.
+def nname(s):
+    s = (s or '').lower().replace('\u2122', '').replace('\u00ae', '')
+    s = s.split('|')[0]
+    s = re.sub(r'^\s*mahjong by si\b', '', s)
+    s = re.sub(r'\d+(\.\d+)?\s*(\u2033|"|in\b|inch(es)?\b|\'\')', ' ', s)
+    s = re.sub(r'\b(ready to ship|round|square|faux leather|large|small)\b', ' ', s)
+    return re.sub(r'[^a-z0-9]', '', re.sub(STOPW, '', s))
 NAMES = collections.defaultdict(dict)   # brand -> normalized name -> key (visible or hidden): renamed listings come back under a new handle
 for coll in ('mats', 'racks', 'tiles'):
     for k, o in D[coll].items():
