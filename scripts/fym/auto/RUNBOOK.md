@@ -70,7 +70,7 @@ turns a fym-auto.json `blocked` reason into the one HQ fyi line. proof_of_run.py
 
 ## Table view walls batch (docs/fym/BACKS-BACKLOG-PLAN.md; added Dec 18 after batch 1 stalled 72 h with no job to run it)
 After this run's own release has shipped (or there was nothing new), if config/fym-backs-exceptions.json `backlog` is not empty and the
-last walls batch shipped 48 h or more ago (docs/status/fym-auto.json `walls_last`), run the next batch from the plan's table the same run:
+last walls batch shipped 36 h or more ago (docs/status/fym-auto.json `walls_last`; 36 not 48, so a daily run at 02:13Z starts it before the 48 h stall alarm), run the next batch from the plan's table the same run:
 1. `cp -r $W/build $W/build-prev; cp <live index> $W/build/index.html` (the index live.json names now), then
    `python3 scripts/fym/auto/backs_prep.py $W/build/index.html "<Brand>" ...` (every listing photo, album page photos for retired sets).
 2. Back check: subagents with scripts/fym/auto/BACKS-CHECK-BRIEF.md, about 8 sets each, write $W/backs/decisions/<slug>.json.
