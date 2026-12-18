@@ -69,7 +69,7 @@ try:
     _fb = _re.sub(r'<div class="bw-week">[^<]*</div>\s*|<p class="bw-updated">[^<]*</p>\s*', '', open(B).read().rstrip('\n'))
     open(_L, 'w').write('<div id="bw-root" data-bw-ver="%s-pasted">\n' % j['version'] + _fb + '\n</div>\n' + _l[_si:])
     _o = open('docs/OVERDUE.md').read()
-    if 'BRAND WATCH FALLBACK PASTE' not in _o:
+    if 'BRAND WATCH FALLBACK PASTE' not in _o and now.weekday() == 0:   # Dec 18: the pasted copy has no dates now, so one paste a week (Monday) is enough
         open('docs/OVERDUE.md', 'a').write(f"- since {now.strftime('%Y-%m-%d')} | BRAND WATCH FALLBACK PASTE: site/livepatch/brand-watch/page-block-loader.html was rebuilt by the publish; paste it over the /brand-watch code block in Squarespace (needs Chrome), then delete this line. | first chat with Chrome\n")
     run('git', 'add', _L, 'docs/OVERDUE.md'); run('git', 'commit', '-q', '-m', 'Brand Watch fallback loader rebuilt from the published block')
     subprocess.run('git push -q origin HEAD:partner-catalogs-sqsp', shell=True)
