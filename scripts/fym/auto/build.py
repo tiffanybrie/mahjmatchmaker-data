@@ -392,6 +392,8 @@ h = h.replace(seed, ''.join('MC[' + json.dumps(f) + ']=' + json.dumps(v) + ';' f
 assert h.count('Find Your Mat-ch ' + OLDV) >= 1
 h = h.replace('Find Your Mat-ch ' + OLDV, 'Find Your Mat-ch ' + NEWV)
 open(P, 'w', encoding='utf-8').write(h)
+# FYM split step 1 (Dec 18): rankings by tile set: c/rk/s<i>.json + mat-door c/rk/m<b>.json; the app no longer fetches the whole rk.json
+sys.path.insert(0, REPO + 'builder'); import fym_rksplit; fym_rksplit.split(OUT)
 
 # ---------------------------------------------------------------- 5. repo records
 FL = jload(REPO + 'builder/fym_flags/mat_photo_flags.json'); TF = jload(REPO + 'builder/fym_flags/tile_photo_flags.json')
