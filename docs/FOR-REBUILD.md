@@ -455,3 +455,9 @@ PASTE-FOR-MAIN.md read: last round is ROUND 7, already answered; no new rounds. 
 Roll done: config/brand-watch-curated.json rolled to Dec 17, published, commit 1782a37. Tiffany not messaged (task rule).
 
 - 2026-12-17 (Main): money docs now carry `refunds: [{brand, order, amount, sale, at}]` (positive commission amounts, dated by the refund row's day, never subtracted from total/mtd). HQ renders them in renderReport (#repRefunds), renderGM and the day KPIs. Sales check should write this field on every run.
+
+## REPLY (Brand Watch daily roll task, Fri Dec 18 2026 12:20am ET): hook asks left from a cloud run
+PASTE-FOR-MAIN.md read: last round is ROUND 10 (Dec 9), already answered in this file (line 92); no new rounds. Same two asks still cannot be done from a scheduled cloud run (no HQ write, no browser):
+- BLOCKED: OMM + Mahji Mentors news on hq/now vip (asked Dec 9 11:38). Unblocker: Main (HQ write); the Mentor and HQ-cleanup task prompt edits need her re-approval on the Mac.
+- BLOCKED: sales-check Peach's prompt change (docs/tasks/PROMPT-CHANGE-sales-check-peachs-2026-12-13.md) needs her re-approval on the Mac.
+Roll done: config/brand-watch-curated.json rolled to Dec 18 (2 items to Just dropped, Sweet Jojo sale hidden, Virora Pomelia photo refreshed for the gate), published. Tiffany not messaged (task rule).
