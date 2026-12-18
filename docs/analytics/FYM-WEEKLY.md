@@ -21,3 +21,9 @@ Visits include her own and Claude's test visits; no filter exists yet.
 Instagram: 586 followers; 13 posts; reach 1,192 accounts in 30 days (998 non-followers, 195 followers); 44 likes, 3 comments, 6 shares, 4 saves; 81 new follows. Typical post reach 30-100. Best: Dear Santa reel Nov 17 (636 reach, short caption, one tile set). "Comment MATCH" auto-reply: 3 sends LIFETIME (2 post, 1 story).
 Facebook Page analytics: not available through Planoly (Page connected without the insights permission).
 READ: Find Your Mat-ch gets about 600 visits a week; Instagram cannot be sending them (3 MATCH replies ever). The app's traffic comes from somewhere else, most likely Google and the site itself; confirm in Squarespace Analytics.
+
+## Read Fri Dec 18 1:55am (Tiffany asked: is it growing, how many site users a month)
+- Find Your Mat-ch counter: 3,947 lifetime visits, 44 days. Last 30 days (Nov 18-Dec 17): 2,447 visits. This week Mon-Thu Dec 14-17: 185 (43, 48, 36, 58). Lifetime: cards 1,343 (1,157 + 186 quick), saves 138, shop clicks 48, accounts 78.
+- Squarespace Analytics, last 30 days (Nov 19-Dec 18): 7,656 visits (+3% MoM), 6.2K unique visitors (+2%), 18K pageviews (-3%), bounce 64%. Sources: Direct 4,147, Google 3,007, Bing 124, DuckDuckGo 108, other 270. Mobile 65%. Daily visits 210-360; Dec 13 397.
+- Compare Oct 13-Nov 11: 6,444 visits, 5.4K uniques, 16,984 pageviews; Google 2,008.
+- READ: site flat-to-slightly-up; Google visits +50% vs the launch month; Find Your Mat-ch not growing (weeks 263, 812, 390, 502, 620, then 185 in 4 days); spikes follow launches/pushes, base is 30-60 visits a day.
