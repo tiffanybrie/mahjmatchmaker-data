@@ -13,5 +13,6 @@ UNDO: delete the block between the two comments in the page's code block and sav
 Note: Squarespace's editor and preview do not run scripts, so the old layout shows there. Check the public page.
 
 ## Roll-out (Dec 18)
-Live: Solara, Juniper, Sadie Jane, Deco (Lagoon), Deco Indigo, Deco Mulberry, Beaumont, Year of the Goat. Held: Tortoise (rack rebuild first). Test before paste: tmp script injects the layer into a copy of the live page with playwright page.route and checks card count, Browse button, card buttons and script errors at 390 and 1512; all 50 sitemap albums passed on Dec 18.
+Live (Dec 18 ~8:30am): 32 of 50; left list in docs/ANSWERS.md (Dec 18 sitting 2). Held: Tortoise (rack rebuild first).
 Paste batch (one per album, same tab, pages panel searched for "Matches"): click the `<p>` whose text starts with the album name and ends "Tile Matches" (must be exactly one, else throw) -> check document.title starts with the album name (else throw) -> Edit -> double-click the code block twice -> append the jsDelivr copy after sha-256 check, only if the block has `mm3-grid` and no ALBUM-FLIP-DEC18 marker (else throw) -> Escape -> Save -> Exit. A throw stops the batch before Save.
+Batch size: ONE album per browser_batch (two time out the tool, though the batch still finishes in Chrome; check the public page before retrying). Page-name quirks: "Deco (Lagoon) Tile Matches", "Sunday Tile Set Mahjong Tile Matches | Sunday Mahjong" (title starts "Sunday Mahjong"), "Heritage" vs "Heritage 2.0" (pick exact "<name> Tile Matches" first).
