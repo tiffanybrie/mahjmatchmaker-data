@@ -8,11 +8,11 @@
    "found": "2026-12-18T00:58",
    "date": "2026-12-18",
    "day": "Fri 12/18",
-   "time": "Fri 12/18 10am ET",
+   "time": "Fri 12/18 10am ET (restocked)",
    "brand": "Britt Mills",
    "tag": "mat",
    "restock": true,
-   "what": "The Lola neoprene mat restocks Friday 12/18 at 10am ET. Britt Mills' email previews which other designs are in the restock.",
+   "what": "The Lola neoprene mat and many other designs restocked Fri 12/18 at 10am ET, including limited quantities of Haven, Winter Berry and Willow.",
    "buy": "https://brittmillsdesign.com/collections/neoprene-mahjong-mats",
    "url": "https://brittmillsdesign.com/collections/neoprene-mahjong-mats",
    "source": "IG story Thu 12/17 (+ email)",
@@ -21,6 +21,10 @@
     {
      "found": "2026-12-17T13:40",
      "what": "Neoprene mat restock Friday 12/18. Britt Mills' email previews which designs are in it."
+    },
+    {
+     "found": "2026-12-18T12:45",
+     "what": "Britt Mills IG story Fri 12/18: so many designs restocked."
     }
    ],
    "source_link": "https://www.instagram.com/stories/brittmillsdesign/"
@@ -510,11 +514,11 @@
    "found": "2026-12-17T13:40",
    "date": "2026-12-19",
    "day": "Sat 12/19",
-   "time": "Sat 12/19 (no time given)",
+   "time": "Sat 12/19 at 10am (time zone not stated)",
    "brand": "Mac + Miller Mahjong",
    "tag": "tiles",
    "new": true,
-   "what": "Ember Fire is back with a fresh face: Classic Ivory faces and traditional dragons drop Sat 12/19. The Classic Ivory listing is already on their site (not yet open to order). Mac + Miller also gave a first look at Mardi Gras 2.0.",
+   "what": "Ember Fire is back with a fresh face: Classic Ivory faces and traditional dragons drop Sat 12/19 at 10am. The Classic Ivory listing is already on their site (not yet open to order). Mac + Miller also gave a first look at Mardi Gras 2.0.",
    "buy": "https://www.macandmillermahjong.com/products/ember-fire-mahjong-tile-set-heirloom-collection-fire-fortune-copy",
    "url": "https://www.macandmillermahjong.com/products/ember-fire-mahjong-tile-set-heirloom-collection-fire-fortune-copy",
    "source": "Mac + Miller email Thu 12/17 2:04pm ET + store",
@@ -524,6 +528,10 @@
     {
      "found": "2026-12-17T12:55",
      "what": "Mac + Miller said a new style, Solid Ivory with Ember Tortoise Traditional Dragons, had arrived. Listing coming soon, no date yet."
+    },
+    {
+     "found": "2026-12-18T12:45",
+     "what": "Mac + Miller's IG story Fri 12/18 gives the drop time: Sat 12/19 at 10am."
     }
    ],
    "new_proof": {
@@ -1364,6 +1372,38 @@
   }
  ],
  "just_dropped": [
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-18T12:45",
+   "date": "2026-12-18",
+   "day": "Fri 12/18",
+   "time": "Back in stock",
+   "brand": "Oh My Mahjong",
+   "tag": "mat",
+   "restock": true,
+   "what": "The Lotus Cove and Vivienne mats are back in stock.",
+   "buy": "https://www.ohmymahjong.com",
+   "url": "https://www.instagram.com/stories/ohmymahjong/",
+   "source": "IG story",
+   "source_kind": "social"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-18T12:45",
+   "date": "2026-12-18",
+   "day": "Fri 12/18",
+   "time": "Back in stock",
+   "brand": "Bespoke Mahjong",
+   "tag": "tiles",
+   "restock": true,
+   "what": "The Bespoke x Corey Paige Color Crush tile set in Powder Pink is back in stock.",
+   "buy": "https://www.bespokemahjong.com",
+   "url": "https://www.instagram.com/stories/bespoke_mahjong/",
+   "source": "IG story",
+   "source_kind": "social"
+  },
   {
    "partner": true,
    "urgency": "NOW",
@@ -9430,7 +9470,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-18T09:45",
+ "updated": "2026-12-18T12:45",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
