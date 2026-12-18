@@ -58,3 +58,10 @@ What this changes for her: about one 15-minute sitting per album (rank + X + any
 ## Open
 - Bam Bird's January tile release (seen in Brand Watch Dec 14): when it is named, it takes the nearest open week and the list shifts down.
 - Needs from her: nothing to start. Origami Timber's review card is the first thing she will see.
+
+## Origami Timber re-run: where it stands (Main, Dec 18 ~10:30am)
+Read from config/album-records/origami-timber.json, assets/cards/origami-timber/manifest.json and the album ledger.
+- DONE: match cards (her review rounds Nov 17, record "rounds"; she called it finished Dec 18 2:48am); tile photo; colour card + colour wheel; faces; cover (her pick: tile pile).
+- CHECK BEFORE REUSE (rules made since Nov 17): rack rules (Bam Bird racks first where they match; her Nov 17 rack notes: not Bam Bird Olive, maybe Peace Love Dark Green wavy, "DON'T CHANGE until she finishes the album"), card logo box v4, sharpness gate, evergreen wording, flip-through page layout.
+- NOT DONE: profile cards (step 2, Bam Bird template = config/profiles/deco-lagoon.json), her ranking confirmed (step 3), Find Your Mat-ch wiring (4-5), social drafts (6), album page, launch date (her).
+- NEXT (needs no one): build config/profiles/origami-timber.json from the Deco Lagoon profile and render the profile cards; then the social drafts onto a review card for her.
