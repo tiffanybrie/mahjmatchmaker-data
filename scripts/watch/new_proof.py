@@ -10,7 +10,7 @@ An item may render in a New section of Brand Watch (Today / New this week / Just
 This only RECORDS proof where the store, the email or the post proves it; it never marks a restock (OLDLISTING in
 site_brand_watch.py decides that). An item that cannot be proven keeps no proof and site_brand_watch.py leaves it out of the New sections.
 usage: new_proof.py [--dry]      (scripts/checks/brand_watch_gate.py [13] fails a New-section item with no proof)"""
-import json, re, sys, os, datetime, urllib.request, concurrent.futures as cf
+import json, re, sys, os, datetime, urllib.request, urllib.parse, concurrent.futures as cf
 R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))) + '/'
 F = R + 'config/brand-watch-curated.json'; WINDOW = 21   # same 21 days as site_brand_watch.py OLDLISTING
 NEWISH = lambda x: bool(x.get('new') or re.search(r'\bnew\b', x.get('what', ''), re.I))
@@ -18,17 +18,19 @@ NEWISH = lambda x: bool(x.get('new') or re.search(r'\bnew\b', x.get('what', ''),
 
 def store_dates(url):
     """{handle: earliest created/published date} for a Shopify product URL, or None when the store cannot be read"""
-    m = re.search(r'https?://([^/?]+)/(?:[^?#]*?/)?products/([^/?#&]+)', (url or '').replace('%2F', '/'))
-    if not m: return None
-    h = m.group(1); alt = h[4:] if h.startswith('www.') else 'www.' + h
+    import urllib.parse as up
+    u = up.unquote(url or ''); q = up.urlparse(u); path = up.parse_qs(q.query).get('redirect', [q.path])[0]
+    m = re.search(r'/products/([^/?#&]+)', path)
+    if not q.netloc or not m: return None
+    h = q.netloc; hd = m.group(1); alt = h[4:] if h.startswith('www.') else 'www.' + h
     for H in (h, alt):
         try:
-            p = json.loads(urllib.request.urlopen(urllib.request.Request(f'https://{H}/products/{m.group(2)}.json', headers={'User-Agent': 'Mozilla/5.0'}), timeout=20).read())['product']
+            p = json.loads(urllib.request.urlopen(urllib.request.Request(f'https://{H}/products/{hd}.json', headers={'User-Agent': 'Mozilla/5.0'}), timeout=20).read())['product']
             # published_at = when shoppers could first see it (a listing drafted weeks before launch is still new at launch);
             # a relisted / restocked product keeps its old published_at. created_at only when published_at is missing.
             v = p.get('published_at') or p.get('created_at')
             nv = max([x.get('created_at') or '' for x in p.get('variants', [])] or [''])
-            return {m.group(2): v[:10], '_newest_variant': nv[:10]} if v else None
+            return {hd: v[:10], '_newest_variant': nv[:10]} if v else None
         except Exception: continue
     return None
 
@@ -43,7 +45,7 @@ def proof_for(x):
     if re.search(r'instagram\.com/stories/', link) and re.search(r'/assets/launches/', x.get('img') or ''):
         return {'kind': 'story', 'link': link, 'screenshot': x['img']}, None
     if 'email' in sk and re.search(r'\d{1,2}/\d{1,2}|\d{4}-\d\d-\d\d', src): return {'kind': 'email', 'ref': src}, None
-    if 'store' in sk or x.get('handles') or '/products/' in (x.get('buy') or x.get('url') or ''):
+    if 'store' in sk or x.get('handles') or '/products/' in urllib.parse.unquote(x.get('buy') or x.get('url') or ''):
         day = (x.get('date') or x.get('found') or '')[:10]
         urls = [x.get('buy') or x.get('url')]
         if x.get('handles') and urls[0]:

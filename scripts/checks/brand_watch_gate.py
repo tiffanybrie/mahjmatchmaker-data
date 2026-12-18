@@ -191,6 +191,21 @@ for _sec in ('this_week', 'just_dropped'):
         if ((_x.get('date') or _x.get('found') or '')[:10]) < _c13: continue
         if re.search(r'back in stock|\brestock', _x.get('what', ''), re.I): continue
         warns.append(f'[13] {_x["brand"]}: "{_x.get("what","")[:70]}" says new with no new_proof: the page leaves it out of New until scripts/watch/new_proof.py proves it')
+# [15] Dec 18 2026 (errors B8: Maison Mahj launch with no photo; Mahj Mood racks shown with a photo that was mostly a mat): every LAUNCH
+# row (calendar + New this week) in the built block has a photo; a photo cut from a story screenshot is flagged for a by-eye look
+# until the item carries img_checked ("<who> <date>: shows <what>").
+try:
+    _B15 = open(R + 'site/livepatch/brand-watch/block.html').read()
+    for _id in ('calendar', 'new-this-week'):
+        _m = re.search(r'<section[^>]*id="%s"[^>]*>(.*?)</section>' % _id, _B15, re.S)
+        for _a in re.findall(r'<article.*?</article>', _m.group(1) if _m else '', re.S):
+            if '<img' not in _a: fails.append(f'[15] {_id}: launch row with no photo: "{" ".join(re.sub(r"<[^>]+>", " ", _a).split())[:90]}"')
+except Exception as _e: fails.append(f'[15] could not read the built block: {_e}')
+for _sec in ('this_week', 'just_dropped', 'coming_soon'):
+    for _x in d[_sec]:
+        if _x.get('hidden') or _x.get('img_checked'): continue
+        if re.search(r'/assets/launches/.*(story|screenshot|ig-)', _x.get('img') or '', re.I):
+            warns.append(f'[15] {_x["brand"]}: photo is a story screenshot, look at it once and set img_checked: {_x.get("img")}')
 if '--front' in sys.argv:
     if fails: print(f'BRAND WATCH GATE FAILS ({len(fails)}): fix in config/brand-watch-curated.json, rebuild, publish:'); [print('  - ' + f) for f in fails[:10]]
     sys.exit(0)
@@ -224,5 +239,6 @@ for _sec in ('this_week', 'just_dropped', 'coming_soon', 'sales'):
             if _w and _w == _o[1]: fails.append(f'[13] {_x["brand"]} {_k[1]}: same item twice ({_o[0]} and {_sec}): "{(_x.get("what") or "")[:60]}"')
         _seen.setdefault(_k, []).append((_sec, _w))
 for f in fails: print('FAIL ' + f)
+for _w in warns: print('WARN ' + _w)
 print('BRAND WATCH GATE: ' + ('PASS' if not fails else f'{len(fails)} FAIL'))
 sys.exit(1 if fails else 0)

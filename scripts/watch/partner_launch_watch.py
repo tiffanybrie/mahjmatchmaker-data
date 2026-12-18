@@ -102,6 +102,11 @@ def fetch(domain):
 BAG = re.compile(r"\bbags?\b|clutch|pool mat|floating|pool float", re.I)
 
 
+NONMAHJ_TYPE = re.compile(r"desk ?(mat|pad)|mouse ?pad|yoga|bath|door ?mat|placemat|table ?cloth|runner|apparel|shirt|sweat|hoodie|hat\b|cap\b|"
+                          r"candle|ornament|sticker|card(s)?\b|stationery|notebook|pillow|towel|napkin|coaster|tumbler|mug|jewel|earring|gift card|"
+                          r"poster|print\b|art\b|wall|puzzle|blanket|bag|pouch|tote|accessor", re.I)
+
+
 def kind_of(p):
     # Dec 5 2026: Sweet Jojo's 21 tile sets ("... American Mahjong Tile Set (160pc) ... with Travel Bag") and 7 rack sets
     # ("Racks with Pushers & Travel Bag") were dropped here as bags, and "Green Hat Collection" tiles/mat by SKIP 'hat'.
@@ -111,6 +116,17 @@ def kind_of(p):
         return None
     if re.search(r"\bpool\b|floating", p.get('title') or '', re.I):
         return None
+    # Dec 18 2026 (errors B6, Britt Mills desk mat shown as a new mahjong mat): the store's OWN product_type decides first.
+    # A type that names something else (Desk Mat, Mouse Pad, Apparel...) is not a mahjong product, whatever the title says; a type
+    # that names a mahjong product (Leatherette Mahjong Mat, Mahjong Tiles, Racks) sets the kind. No type: the title rules below.
+    _pt = (p.get('product_type') or '').strip()
+    if _pt and NONMAHJ_TYPE.search(_pt) and not re.search(r'mah ?j', _pt, re.I):
+        return None
+    if _pt and re.search(r'mah ?j|tile|rack|pusher', _pt, re.I):
+        _tr = re.sub(r"(with|&|and)\s+travel\s+(bag|case)", '', p.get('title') or '', flags=re.I)
+        if K_RACK.search(_pt): return 'rack'
+        if K_MAT.search(_pt): return 'travel mat' if TRAVEL.search(_tr) else 'mat'
+        if K_TILE.search(_pt): return 'travel tiles' if TRAVEL.search(_tr) else 'tiles'
     t = (p.get('title') or '') + ' ' + (p.get('product_type') or '') + ' ' + ' '.join(p.get('tags') or [])
     title = p.get('title') or ''
     if SKIP.search(title) and not (_core and re.search(r"\bhat\b|\bcap\b", title, re.I) and not SKIP.search(re.sub(r"\b(hat|cap)\b", '', title, flags=re.I))):

@@ -3853,7 +3853,13 @@
    "buy": "https://www.averillmahjong.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fmonets-garden-mahjong-mat",
    "url": "https://www.averillmahjong.com/products/monets-garden-mahjong-mat",
    "source": "store",
-   "source_kind": "store"
+   "source_kind": "store",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "monets-garden-mahjong-mat": "2026-12-03"
+    }
+   }
   },
   {
    "partner": true,
@@ -4523,7 +4529,13 @@
    "buy": "https://shop.andersruff.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fsomething-blue-mahjong-tile-set",
    "url": "https://shop.andersruff.com/products/something-blue-mahjong-tile-set",
    "img": "https://cdn.shopify.com/s/files/1/0593/2200/7719/files/Wedding_Mahjong_Tiles_-_Bridal_Mahjong_-_Trista_Sutter_-_The_Bachelorette_15.jpg?v=1796165786",
-   "action": "In FYM 1.25.5 (Dec 2)."
+   "action": "In FYM 1.25.5 (Dec 2).",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "something-blue-mahjong-tile-set": "2026-11-19"
+    }
+   }
   },
   {
    "partner": true,
@@ -5685,7 +5697,13 @@
    "buy": "https://ohmymahjong.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fbeaumont-mahjong-tiles",
    "url": "https://www.ohmymahjong.com/products/beaumont-mahjong-tiles",
    "img": "https://cdn.shopify.com/s/files/1/0680/9639/3500/files/beaumont-mahjong-tiles-8492408.jpg?v=1795512429",
-   "time": "Out now"
+   "time": "Out now",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "beaumont-mahjong-tiles": "2026-11-23"
+    }
+   }
   },
   {
    "partner": true,
@@ -5702,7 +5720,13 @@
    "buy": "https://ohmymahjong.com/discount/MAHJMATCH?redirect=%2Fproducts%2Flily-mat-in-tube",
    "url": "https://www.ohmymahjong.com/products/lily-mat-in-tube",
    "img": "https://cdn.shopify.com/s/files/1/0680/9639/3500/files/beaumont-ultimate-starter-kit-6430028.jpg?v=1795512431",
-   "time": "Out now"
+   "time": "Out now",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "lily-mat-in-tube": "2026-11-23"
+    }
+   }
   },
   {
    "partner": true,
@@ -5719,7 +5743,13 @@
    "new": true,
    "buy": "https://ohmymahjong.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fsadie-jane-mahjong-tiles",
    "url": "https://www.ohmymahjong.com/products/sadie-jane-mahjong-tiles",
-   "img": "https://cdn.shopify.com/s/files/1/0680/9639/3500/files/sadie-jane-mahjong-tiles-5846734.jpg?v=1795098315"
+   "img": "https://cdn.shopify.com/s/files/1/0680/9639/3500/files/sadie-jane-mahjong-tiles-5846734.jpg?v=1795098315",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "sadie-jane-mahjong-tiles": "2026-11-18"
+    }
+   }
   },
   {
    "partner": true,
@@ -5736,7 +5766,13 @@
    "new": true,
    "buy": "https://ohmymahjong.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fserendipity-mat-in-tube",
    "url": "https://www.ohmymahjong.com/products/serendipity-mat-in-tube",
-   "img": "https://cdn.shopify.com/s/files/1/0680/9639/3500/files/serendipity-mat-in-tube-7756305.jpg?v=1795098311"
+   "img": "https://cdn.shopify.com/s/files/1/0680/9639/3500/files/serendipity-mat-in-tube-7756305.jpg?v=1795098311",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "serendipity-mat-in-tube": "2026-11-18"
+    }
+   }
   },
   {
    "partner": true,
@@ -7121,7 +7157,13 @@
    "buy": "https://mahjpit.co/discount/MAHJMATCH?redirect=%2Fproducts%2Fthe-raven-tiles-large",
    "url": "https://mahjpit.co/products/the-raven-tiles-large",
    "found": "2026-11-11T18:05",
-   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/mahjpit-the-raven-tiles-large/01.jpg"
+   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/mahjpit-the-raven-tiles-large/01.jpg",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "the-raven-tiles-large": "2026-11-11"
+    }
+   }
   },
   {
    "date": "2026-11-11",
