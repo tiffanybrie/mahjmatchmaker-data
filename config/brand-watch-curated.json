@@ -446,6 +446,23 @@
    "source_link": "https://www.instagram.com/p/DhA462_G30r/",
    "source_kind": "social",
    "img": "https://cdn.shopify.com/s/files/1/0688/5182/6771/files/download_56669e84-dc33-493d-bd26-ccefed81d9c6.png?v=1795675246"
+  },
+  {
+   "partner": true,
+   "urgency": "SOON",
+   "found": "2026-12-18T09:40",
+   "brand": "Virora Mahjong",
+   "tag": "tiles",
+   "new": true,
+   "what": "Pomélia, a new orchard-inspired tile set ($229, coral-red backs with two blue layers), launches in stock Sun 12/20 at 5pm PST / 8pm ET. It is listed on their site now and not yet open to order.",
+   "buy": "https://www.viroramahjong.com/products/pomelia-mahjong-tiles",
+   "url": "https://www.instagram.com/reel/DhEicEZnP5R/",
+   "img": "https://cdn.shopify.com/s/files/1/0734/6605/2791/files/1_e34fd61e-fef6-4648-ac11-9377fa5043f6.jpg?v=1797557118",
+   "source": "IG reel Thu 12/17 (Virora)",
+   "source_kind": "social",
+   "date": "2026-12-20",
+   "day": "Sun 12/20",
+   "time": "Sun 12/20 at 5pm PST (8pm ET)"
   }
  ],
  "coming_soon": [
@@ -1028,20 +1045,6 @@
    "partner": true,
    "urgency": "LATER",
    "found": "2026-12-02T09:50",
-   "brand": "Virora Mahjong",
-   "tag": "tiles",
-   "new": true,
-   "what": "Pomélia, a new orchard-inspired tile set ($229), is listed on their site and not yet available to order. Coral-red backs with two blue layers. No date yet.",
-   "buy": "https://www.viroramahjong.com/products/pomelia-mahjong-tiles",
-   "url": "https://www.instagram.com/reel/DgbkwT1iStF/",
-   "img": "https://cdn.shopify.com/s/files/1/0734/6605/2791/files/1_e34fd61e-fef6-4648-ac11-9377fa5043f6.jpg?v=1797557118",
-   "source": "store + IG reel Tue 12/1",
-   "source_kind": "store"
-  },
-  {
-   "partner": true,
-   "urgency": "LATER",
-   "found": "2026-12-02T09:50",
    "brand": "The Royal Mahjong Society",
    "tag": "tiles",
    "new": true,
@@ -1226,6 +1229,57 @@
   }
  ],
  "just_dropped": [
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "date": "2026-12-18",
+   "time": "Live now",
+   "found": "2026-12-18T09:40",
+   "new": null,
+   "restock": true,
+   "brand": "Virora Mahjong",
+   "what": "The Tinselle Emerald Green Christmas tile set ($299, 4 layers) is back in stock.",
+   "tag": "tiles",
+   "buy": "https://www.viroramahjong.com/products/tinselle-emerald-green",
+   "url": "https://www.viroramahjong.com/products/tinselle-emerald-green",
+   "source": "https://www.viroramahjong.com/products/tinselle-emerald-green",
+   "source_kind": "store",
+   "img": "https://cdn.shopify.com/s/files/1/0734/6605/2791/files/20260929150507_10530_242.jpg?v=1790668270"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "date": "2026-12-18",
+   "time": "Live now",
+   "found": "2026-12-18T09:40",
+   "new": null,
+   "restock": true,
+   "brand": "Virora Mahjong",
+   "what": "The Jade Green magnetic acrylic rack and pusher set is back in stock.",
+   "tag": "racks",
+   "buy": "https://www.viroramahjong.com/products/jade-green-magnetic-acrylic-pusher",
+   "url": "https://www.viroramahjong.com/products/jade-green-magnetic-acrylic-pusher",
+   "source": "https://www.viroramahjong.com/products/jade-green-magnetic-acrylic-pusher",
+   "source_kind": "store",
+   "img": "https://cdn.shopify.com/s/files/1/0734/6605/2791/files/2_4_4b7da67a-e217-484d-b1ae-e8ab96e0ca50.jpg?v=1796106065"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "date": "2026-12-18",
+   "time": "Live now",
+   "found": "2026-12-18T09:40",
+   "new": null,
+   "restock": true,
+   "brand": "Mahjong Register",
+   "what": "The Cane Cabana real rattan acrylic racks (set of 4) are back in stock.",
+   "tag": "racks",
+   "buy": "https://mahjongregister.com/products/cane-cabana-rattan-acrylic-mahjong-racks-set-of-4",
+   "url": "https://mahjongregister.com/products/cane-cabana-rattan-acrylic-mahjong-racks-set-of-4",
+   "source": "https://mahjongregister.com/products/cane-cabana-rattan-acrylic-mahjong-racks-set-of-4",
+   "source_kind": "store",
+   "img": "https://cdn.shopify.com/s/files/1/0877/7039/9032/files/rattan_mahjong_racks.jpg?v=1793155661"
+  },
   {
    "partner": true,
    "urgency": "NOW",
@@ -8175,7 +8229,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-18T00:58",
+ "updated": "2026-12-18T09:45",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",

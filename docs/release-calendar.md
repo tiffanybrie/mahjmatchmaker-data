@@ -1,10 +1,10 @@
 # Mahj Matchmaker release calendar
 
-Updated 2026-12-15T13:55 from brand sites, the Sunday release schedule, brand Instagram feeds (Planoly) and Gmail. Source of truth: `config/release-calendar.json`; regenerate with `python3 scripts/release_calendar/build_md.py`.
+Updated 2026-12-18T09:45 from brand sites, the Sunday release schedule, brand Instagram feeds (Planoly) and Gmail. Source of truth: `config/release-calendar.json`; regenerate with `python3 scripts/release_calendar/build_md.py`.
 
 **Rule (Tiffany, Oct 21):** save restock content for the buying window. Don't spend a set's content before you can buy it; post 1-2 weeks before a dated restock so people pick their mat and have the code ready when it drops.
 
-## Next 8 weeks (Dec 17 - Feb 11)
+## Next 8 weeks (Dec 18 - Feb 12)
 
 | Post window | Brand | Product | Drop date / window | Album | Affiliate | What to post |
 |---|---|---|---|---|---|---|
@@ -215,7 +215,7 @@ Updated 2026-12-15T13:55 from brand sites, the Sunday release schedule, brand In
 | Virora Mahjong | Black Friday 20% off sitewide (see note) | sale |  | no | yes | Affiliate links stay active; MAHJMATCH will not stack. Four new bags launched Nov 17. | [Virora affiliate email + IG](https://www.viroramahjong.com) |
 | Virora Mahjong | Lilacée Yellow back + 20% off | restock | 2026-11-25 | no | yes | record only | [Virora email](https://www.viroramahjong.com) |
 | Virora Mahjong | Nivalee Glacier Blue (Christmas II) preorder | preorder | ships from Nov 15 | no | yes | Holiday tile set; holiday mats only. | [Virora IG Oct 14 + Oct 20](https://www.instagram.com/reel/DesfzYXCEEQ/) |
-| Virora Mahjong | Pomélia tiles (Coming Soon) | launch | no date (IG Dec 1 + Dec 7 reels) | no | yes | Hold until a date is announced. | [virora IG Dec 1/7 + site scan Dec 7](https://www.viroramahjong.com/) |
+| Virora Mahjong | Pomélia tiles (Coming Soon) | launch | Sun 12/20 5pm PST (8pm ET) | no | yes | Day before and day of. | [Virora IG reel Thu 12/17](https://www.instagram.com/reel/DhEicEZnP5R/) |
 | Virora Mahjong | Aperisse, Nacrine, Citrelia mats (Coming Soon) | launch | no date (listed Dec 10) | no | yes | Hold until dated. | [store scan Dec 14](https://www.viroramahjong.com) |
 | Virora Mahjong | Acrylic racks & pushers (first drop) | launch | Wed Dec 9, 5pm PST | no | yes | Catalog only. | [IG Dec 9](https://www.viroramahjong.com) |
 | Virora Mahjong | Aperisse, Nacrine, Citrelia mats | launch | Wed 12/16 5pm PT | no | yes | Day of. | [IG Dec 15](https://www.instagram.com/reel/Dg-hCnjCYNQ/) |
