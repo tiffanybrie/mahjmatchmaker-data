@@ -514,14 +514,14 @@
    "found": "2026-12-17T13:40",
    "date": "2026-12-19",
    "day": "Sat 12/19",
-   "time": "Sat 12/19 at 10am (time zone not stated)",
+   "time": "Sat 12/19 at 10am CT",
    "brand": "Mac + Miller Mahjong",
    "tag": "tiles",
    "new": true,
    "what": "Ember Fire is back with a fresh face: Classic Ivory faces and traditional dragons drop Sat 12/19 at 10am. The Classic Ivory listing is already on their site (not yet open to order). Mac + Miller also gave a first look at Mardi Gras 2.0.",
    "buy": "https://www.macandmillermahjong.com/products/ember-fire-mahjong-tile-set-heirloom-collection-fire-fortune-copy",
    "url": "https://www.macandmillermahjong.com/products/ember-fire-mahjong-tile-set-heirloom-collection-fire-fortune-copy",
-   "source": "Mac + Miller email Thu 12/17 2:04pm ET + store",
+   "source": "Mac + Miller emails Thu 12/17 and Fri 12/18 + store",
    "source_kind": "email",
    "img": "https://cdn.shopify.com/s/files/1/0957/7991/4038/files/IMG_2902.heic?v=1797484625",
    "history": [
@@ -532,6 +532,10 @@
     {
      "found": "2026-12-18T12:45",
      "what": "Mac + Miller's IG story Fri 12/18 gives the drop time: Sat 12/19 at 10am."
+    },
+    {
+     "found": "2026-12-18T13:35",
+     "what": "Mac + Miller's email Fri 12/18 confirms the drop time: Sat 12/19 at 10 AM CT. Orders placed this weekend ship before their holiday break."
     }
    ],
    "new_proof": {
@@ -1298,19 +1302,25 @@
    "urgency": "LATER",
    "date": null,
    "day": "",
-   "time": "Hoped first week of January",
+   "time": "Sat 12/19 at 10am CT",
    "brand": "Mac + Miller Mahjong",
    "tag": "tiles",
    "new": true,
    "what": "Golden Heirloom Travel tiles are coming, hoped for the first week of January (in-stock notifications open). Laissez Bon Temps Rouler is being restocked and Ember Fire is back for a second batch, no dates given.",
    "buy": "https://macandmillermahjong.com",
    "url": "https://www.instagram.com/p/Dg7wiXeTSNP/",
-   "source": "IG post Mon 12/14",
+   "source": "Mac + Miller emails Thu 12/17 and Fri 12/18 + store",
    "source_kind": "social",
    "new_proof": {
     "kind": "post",
     "link": "https://www.instagram.com/p/Dg7wiXeTSNP/"
-   }
+   },
+   "history": [
+    {
+     "found": "2026-12-18T13:35",
+     "what": "Mac + Miller's email Fri 12/18 confirms the drop time: Sat 12/19 at 10 AM CT. Orders placed this weekend ship before their holiday break."
+    }
+   ]
   },
   {
    "partner": true,
@@ -1372,6 +1382,43 @@
   }
  ],
  "just_dropped": [
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-18T13:35",
+   "date": "2026-12-17",
+   "day": "Thu 12/17",
+   "time": "Shown Thu 12/17",
+   "brand": "Mah Jongg Maven",
+   "tag": "tiles",
+   "new": true,
+   "what": "Raspberry Sparkle, a new two-layer engraved and hand-painted tile set in raspberry pink with sparkle, was shown on their Instagram. No price or date was given in the post.",
+   "buy": "https://mahjonggmaven.com",
+   "url": "https://www.instagram.com/reel/DhD9FQ6M94Y/",
+   "source": "IG reel Thu 12/17 (Mah Jongg Maven)",
+   "source_kind": "social",
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/reel/DhD9FQ6M94Y/"
+   },
+   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/mah-jongg-maven-raspberry-sparkle/reel-cover-2026-12-17.jpg"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-18T13:35",
+   "date": "2026-12-18",
+   "day": "Fri 12/18",
+   "time": "Back in stock",
+   "brand": "Virora Mahjong",
+   "tag": "tiles",
+   "restock": true,
+   "what": "The Floréa tile set in Purple (4 layers) is back in stock.",
+   "buy": "https://www.viroramahjong.com/products/florea",
+   "url": "https://www.viroramahjong.com/products/florea",
+   "source": "store check Fri 12/18",
+   "source_kind": "store"
+  },
   {
    "partner": true,
    "urgency": "NOW",
@@ -9470,7 +9517,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-18T12:45",
+ "updated": "2026-12-18T13:40",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",

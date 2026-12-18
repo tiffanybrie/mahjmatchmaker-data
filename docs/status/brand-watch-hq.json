@@ -7,11 +7,11 @@
    "found": "2026-12-18T00:58",
    "date": "2026-12-18",
    "day": "Fri 12/18",
-   "time": "Fri 12/18 10am ET",
+   "time": "Fri 12/18 10am ET (restocked)",
    "brand": "Britt Mills",
    "tag": "mat",
    "restock": true,
-   "what": "The Lola neoprene mat restocks Friday 12/18 at 10am ET. Britt Mills' email previews which other designs are in the restock.",
+   "what": "The Lola neoprene mat and many other designs restocked Fri 12/18 at 10am ET, including limited quantities of Haven, Winter Berry and Willow.",
    "buy": "https://brittmillsdesign.com/collections/neoprene-mahjong-mats",
    "url": "https://brittmillsdesign.com/collections/neoprene-mahjong-mats",
    "source": "IG story Thu 12/17 (+ email)",
@@ -20,6 +20,10 @@
     {
      "found": "2026-12-17T13:40",
      "what": "Neoprene mat restock Friday 12/18. Britt Mills' email previews which designs are in it."
+    },
+    {
+     "found": "2026-12-18T12:45",
+     "what": "Britt Mills IG story Fri 12/18: so many designs restocked."
     }
    ],
    "source_link": "https://www.instagram.com/stories/brittmillsdesign/"
@@ -39,50 +43,48 @@
    "source_kind": "social",
    "date": "2026-12-20",
    "day": "Sun 12/20",
-   "time": "Sun 12/20 at 5pm PST (8pm ET)"
+   "time": "Sun 12/20 at 5pm PST (8pm ET)",
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/reel/DhEicEZnP5R/"
+   }
   }
  ],
  "coming_soon": [
   {
    "partner": true,
    "urgency": "NOW",
-   "found": "2026-12-17T12:55",
-   "date": "2026-12-18",
-   "day": "Fri 12/18",
-   "time": "Fri 12/18 10am CT",
-   "brand": "Mahj Mood",
-   "tag": "racks",
-   "new": true,
-   "what": "Luxe Opaline racks, a surprise drop inspired by @themahjere's Opaline tiles, arrive Fri 12/18 at 10am CT.",
-   "buy": "https://mahjmood.com",
-   "url": "https://mahjmood.com",
-   "source": "IG story",
-   "source_kind": "social",
-   "source_link": "https://www.instagram.com/stories/mahj_mood/",
-   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/mahj-mood-opaline-racks/opaline-rack-crop.jpg"
-  },
-  {
-   "partner": true,
-   "urgency": "NOW",
    "found": "2026-12-17T13:40",
    "date": "2026-12-19",
    "day": "Sat 12/19",
-   "time": "Sat 12/19 (no time given)",
+   "time": "Sat 12/19 at 10am CT",
    "brand": "Mac + Miller Mahjong",
    "tag": "tiles",
    "new": true,
-   "what": "Ember Fire is back with a fresh face: Classic Ivory faces and traditional dragons drop Sat 12/19. The Classic Ivory listing is already on their site (not yet open to order). Mac + Miller also gave a first look at Mardi Gras 2.0.",
+   "what": "Ember Fire is back with a fresh face: Classic Ivory faces and traditional dragons drop Sat 12/19 at 10am. The Classic Ivory listing is already on their site (not yet open to order). Mac + Miller also gave a first look at Mardi Gras 2.0.",
    "buy": "https://www.macandmillermahjong.com/products/ember-fire-mahjong-tile-set-heirloom-collection-fire-fortune-copy",
    "url": "https://www.macandmillermahjong.com/products/ember-fire-mahjong-tile-set-heirloom-collection-fire-fortune-copy",
-   "source": "Mac + Miller email Thu 12/17 2:04pm ET + store",
+   "source": "Mac + Miller emails Thu 12/17 and Fri 12/18 + store",
    "source_kind": "email",
    "img": "https://cdn.shopify.com/s/files/1/0957/7991/4038/files/IMG_2902.heic?v=1797484625",
    "history": [
     {
      "found": "2026-12-17T12:55",
      "what": "Mac + Miller said a new style, Solid Ivory with Ember Tortoise Traditional Dragons, had arrived. Listing coming soon, no date yet."
+    },
+    {
+     "found": "2026-12-18T12:45",
+     "what": "Mac + Miller's IG story Fri 12/18 gives the drop time: Sat 12/19 at 10am."
+    },
+    {
+     "found": "2026-12-18T13:35",
+     "what": "Mac + Miller's email Fri 12/18 confirms the drop time: Sat 12/19 at 10 AM CT. Orders placed this weekend ship before their holiday break."
     }
-   ]
+   ],
+   "new_proof": {
+    "kind": "email",
+    "ref": "Mac + Miller email Thu 12/17 2:04pm ET + store"
+   }
   },
   {
    "partner": true,
@@ -100,7 +102,11 @@
    "source": "IG post Wed 12/16",
    "source_link": "https://www.instagram.com/p/DhCPgzPNwiD/",
    "source_kind": "social",
-   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/mac-miller-laissez-refresh-teaser/teaser.jpg"
+   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/mac-miller-laissez-refresh-teaser/teaser.jpg",
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/p/DhCPgzPNwiD/"
+   }
   },
   {
    "partner": true,
@@ -149,7 +155,11 @@
    "url": "https://www.mahjonggmaven.com",
    "source": "IG reel Thu 12/10 12:41pm ET",
    "source_kind": "social",
-   "source_link": "https://www.instagram.com/reel/DgxtWDWxQUh/"
+   "source_link": "https://www.instagram.com/reel/DgxtWDWxQUh/",
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/reel/DgxtWDWxQUh/"
+   }
   },
   {
    "urgency": "LATER",
@@ -166,7 +176,11 @@
    "source_kind": "social",
    "source_link": "https://www.instagram.com/reel/DgwPz6CxIhk/",
    "partner": true,
-   "found": "2026-12-10T09:40"
+   "found": "2026-12-10T09:40",
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/reel/DgwPz6CxIhk/"
+   }
   },
   {
    "urgency": "SOON",
@@ -183,7 +197,13 @@
    "source": "store",
    "partner": true,
    "found": "2026-12-10T09:40",
-   "source_kind": "store"
+   "source_kind": "store",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "the-eloise-collection-mat-collab-with-four-winds-social-pre-order-estimated-delivery": "2026-12-10"
+    }
+   }
   },
   {
    "partner": true,
@@ -200,7 +220,11 @@
    "url": "https://www.charlestonmahjongclub.com",
    "source": "IG reel Wed 12/9",
    "source_kind": "social",
-   "source_link": "https://www.instagram.com/reel/DgvKdQMxjjK/"
+   "source_link": "https://www.instagram.com/reel/DgvKdQMxjjK/",
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/reel/DgvKdQMxjjK/"
+   }
   },
   {
    "partner": true,
@@ -217,7 +241,11 @@
    "url": "https://mahjonggmaven.com",
    "source": "IG reel Mon 12/7",
    "source_kind": "social",
-   "source_link": "https://www.instagram.com/reel/Dgp8T3gxUB-/"
+   "source_link": "https://www.instagram.com/reel/Dgp8T3gxUB-/",
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/reel/Dgp8T3gxUB-/"
+   }
   },
   {
    "partner": true,
@@ -241,7 +269,12 @@
      "found": "2026-12-07T12:52",
      "what": "Valentine's tiles are being engraved. No name or date yet."
     }
-   ]
+   ],
+   "new_proof": {
+    "kind": "story",
+    "link": "https://www.instagram.com/stories/mahj_mood/",
+    "screenshot": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/mahj-mood-valentines-tiles-dec7/mahj-mood-valentines-tiles-engraving-ig-story-dec7.jpg"
+   }
   },
   {
    "partner": true,
@@ -259,7 +292,12 @@
    "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/tigre-de-tartan-storage-box/story-teaser-2026-12-05.png",
    "source": "IG story",
    "source_kind": "social",
-   "source_link": "https://www.instagram.com/stories/tigre_de_tartan/"
+   "source_link": "https://www.instagram.com/stories/tigre_de_tartan/",
+   "new_proof": {
+    "kind": "story",
+    "link": "https://www.instagram.com/stories/tigre_de_tartan/",
+    "screenshot": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/tigre-de-tartan-storage-box/story-teaser-2026-12-05.png"
+   }
   },
   {
    "partner": true,
@@ -274,7 +312,11 @@
    "source": "IG post Thu 12/3",
    "source_kind": "social",
    "source_link": "https://www.instagram.com/p/Dgf1JY8jYJ4/",
-   "url": "https://www.instagram.com/p/Dgf1JY8jYJ4/"
+   "url": "https://www.instagram.com/p/Dgf1JY8jYJ4/",
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/p/Dgf1JY8jYJ4/"
+   }
   },
   {
    "partner": true,
@@ -291,7 +333,12 @@
    "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/miss-mahjong-heirloom/story-truck-2026-12-04.jpg",
    "source": "IG story",
    "source_kind": "social",
-   "source_link": "https://www.instagram.com/stories/missmahjongofficial/"
+   "source_link": "https://www.instagram.com/stories/missmahjongofficial/",
+   "new_proof": {
+    "kind": "story",
+    "link": "https://www.instagram.com/stories/missmahjongofficial/",
+    "screenshot": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/miss-mahjong-heirloom/story-truck-2026-12-04.jpg"
+   }
   },
   {
    "date": "",
@@ -305,7 +352,12 @@
    "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/mahj-mood-new-tiles-sneak-nov21/mahj-mood-new-tiles-sneak-ig-story-nov21.jpg",
    "found": "2026-11-21T21:44",
    "source": "IG story",
-   "source_link": "https://www.instagram.com/stories/mahj_mood/"
+   "source_link": "https://www.instagram.com/stories/mahj_mood/",
+   "new_proof": {
+    "kind": "story",
+    "link": "https://www.instagram.com/stories/mahj_mood/",
+    "screenshot": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/mahj-mood-new-tiles-sneak-nov21/mahj-mood-new-tiles-sneak-ig-story-nov21.jpg"
+   }
   },
   {
    "partner": true,
@@ -359,7 +411,11 @@
      "what": "The Clubhouse, a new travel tile set, is aiming for February 2027."
     }
    ],
-   "source_link": "https://www.instagram.com/stories/macmillermahjong/"
+   "source_link": "https://www.instagram.com/stories/macmillermahjong/",
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/reel/Df4iOFxTk85/"
+   }
   },
   {
    "date": "",
@@ -409,7 +465,15 @@
     "collab-mat-the-green-in-between",
     "collab-mat-joy-bomb"
    ],
-   "listed": "2026-12-01"
+   "listed": "2026-12-01",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "collab-mat-first-blooms-of-spring": "2026-12-01",
+     "collab-mat-the-green-in-between": "2026-12-01",
+     "collab-mat-joy-bomb": "2026-12-01"
+    }
+   }
   },
   {
    "date": "",
@@ -450,7 +514,11 @@
    "what": "Evergreen, a new mountain-inspired tile set, is on the way. Not released yet. No date yet.",
    "url": "https://www.instagram.com/p/DgbmQiVtEgV/",
    "source": "IG post Tue 12/1 (giveaway caption)",
-   "source_kind": "social"
+   "source_kind": "social",
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/p/DgbmQiVtEgV/"
+   }
   },
   {
    "partner": true,
@@ -478,7 +546,11 @@
    "source": "IG post Wed 12/2",
    "source_kind": "social",
    "source_link": "https://www.instagram.com/p/DgdQVycGLS5/",
-   "url": "https://www.instagram.com/p/DgdQVycGLS5/"
+   "url": "https://www.instagram.com/p/DgdQVycGLS5/",
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/p/DgdQVycGLS5/"
+   }
   },
   {
    "date": null,
@@ -511,7 +583,12 @@
    "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/mahj-mood-mahj-manor/story-teaser-2026-12-12.png",
    "source": "IG story Fri 12/11",
    "source_kind": "social",
-   "source_link": "https://www.instagram.com/stories/mahj_mood/"
+   "source_link": "https://www.instagram.com/stories/mahj_mood/",
+   "new_proof": {
+    "kind": "story",
+    "link": "https://www.instagram.com/stories/mahj_mood/",
+    "screenshot": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/mahj-mood-mahj-manor/story-teaser-2026-12-12.png"
+   }
   },
   {
    "partner": true,
@@ -528,7 +605,11 @@
    "url": "https://www.instagram.com/reel/Dg-YtlZTUXq/",
    "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/maison-mahj-paris-nyc/paris-and-new-york.jpg",
    "source": "brand email + IG",
-   "source_kind": "email"
+   "source_kind": "email",
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/reel/Dg-YtlZTUXq/"
+   }
   },
   {
    "partner": true,
@@ -544,7 +625,11 @@
    "buy": "https://www.bambirdboutique.com",
    "url": "https://www.instagram.com/reel/Dg8m87LAdVC/",
    "source": "IG reel Mon 12/14",
-   "source_kind": "social"
+   "source_kind": "social",
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/reel/Dg8m87LAdVC/"
+   }
   },
   {
    "partner": true,
@@ -552,15 +637,25 @@
    "urgency": "LATER",
    "date": null,
    "day": "",
-   "time": "Hoped first week of January",
+   "time": "Sat 12/19 at 10am CT",
    "brand": "Mac + Miller Mahjong",
    "tag": "tiles",
    "new": true,
    "what": "Golden Heirloom Travel tiles are coming, hoped for the first week of January (in-stock notifications open). Laissez Bon Temps Rouler is being restocked and Ember Fire is back for a second batch, no dates given.",
    "buy": "https://macandmillermahjong.com",
    "url": "https://www.instagram.com/p/Dg7wiXeTSNP/",
-   "source": "IG post Mon 12/14",
-   "source_kind": "social"
+   "source": "Mac + Miller emails Thu 12/17 and Fri 12/18 + store",
+   "source_kind": "social",
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/p/Dg7wiXeTSNP/"
+   },
+   "history": [
+    {
+     "found": "2026-12-18T13:35",
+     "what": "Mac + Miller's email Fri 12/18 confirms the drop time: Sat 12/19 at 10 AM CT. Orders placed this weekend ship before their holiday break."
+    }
+   ]
   },
   {
    "partner": true,
@@ -576,7 +671,11 @@
    "buy": "https://www.letsmahj-on.com",
    "url": "https://www.instagram.com/reel/Dg8n1NCyqry/",
    "source": "IG reel Mon 12/14",
-   "source_kind": "social"
+   "source_kind": "social",
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/reel/Dg8n1NCyqry/"
+   }
   },
   {
    "partner": true,
@@ -591,7 +690,11 @@
    "what": "New Taller Gold Sparkle tiles (hand-painted and engraved) are coming. No price yet. No date yet.",
    "source": "IG carousel",
    "source_kind": "social",
-   "url": "https://www.instagram.com/p/Dg8LKcKo13E/"
+   "url": "https://www.instagram.com/p/Dg8LKcKo13E/",
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/p/Dg8LKcKo13E/"
+   }
   },
   {
    "partner": true,
@@ -613,6 +716,99 @@
   }
  ],
  "just_dropped": [
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-18T13:35",
+   "date": "2026-12-17",
+   "day": "Thu 12/17",
+   "time": "Shown Thu 12/17",
+   "brand": "Mah Jongg Maven",
+   "tag": "tiles",
+   "new": true,
+   "what": "Raspberry Sparkle, a new two-layer engraved and hand-painted tile set in raspberry pink with sparkle, was shown on their Instagram. No price or date was given in the post.",
+   "buy": "https://mahjonggmaven.com",
+   "url": "https://www.instagram.com/reel/DhD9FQ6M94Y/",
+   "source": "IG reel Thu 12/17 (Mah Jongg Maven)",
+   "source_kind": "social",
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/reel/DhD9FQ6M94Y/"
+   }
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-18T13:35",
+   "date": "2026-12-18",
+   "day": "Fri 12/18",
+   "time": "Back in stock",
+   "brand": "Virora Mahjong",
+   "tag": "tiles",
+   "restock": true,
+   "what": "The Floréa tile set in Purple (4 layers) is back in stock.",
+   "buy": "https://www.viroramahjong.com/products/florea",
+   "url": "https://www.viroramahjong.com/products/florea",
+   "source": "store check Fri 12/18",
+   "source_kind": "store"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-18T12:45",
+   "date": "2026-12-18",
+   "day": "Fri 12/18",
+   "time": "Back in stock",
+   "brand": "Oh My Mahjong",
+   "tag": "mat",
+   "restock": true,
+   "what": "The Lotus Cove and Vivienne mats are back in stock.",
+   "buy": "https://www.ohmymahjong.com",
+   "url": "https://www.instagram.com/stories/ohmymahjong/",
+   "source": "IG story",
+   "source_kind": "social"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-18T12:45",
+   "date": "2026-12-18",
+   "day": "Fri 12/18",
+   "time": "Back in stock",
+   "brand": "Bespoke Mahjong",
+   "tag": "tiles",
+   "restock": true,
+   "what": "The Bespoke x Corey Paige Color Crush tile set in Powder Pink is back in stock.",
+   "buy": "https://www.bespokemahjong.com",
+   "url": "https://www.instagram.com/stories/bespoke_mahjong/",
+   "source": "IG story",
+   "source_kind": "social"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-17T12:55",
+   "date": "2026-12-18",
+   "day": "Fri 12/18",
+   "time": "Live now",
+   "brand": "Mahj Mood",
+   "tag": "racks",
+   "new": true,
+   "what": "Luxe Opaline racks, a new set inspired by @themahjere's Opaline tiles, are live now.",
+   "buy": "https://mahjmood.com/products/luxe-racks-opaline-4",
+   "url": "https://mahjmood.com/products/luxe-racks-opaline-4",
+   "source": "https://mahjmood.com/products/luxe-racks-opaline-4",
+   "source_kind": "store",
+   "source_link": "https://www.instagram.com/stories/mahj_mood/",
+   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/mahj-mood-opaline-racks/opaline-rack-crop.jpg",
+   "new_proof": {
+    "kind": "store",
+    "link": "https://mahjmood.com/products/luxe-racks-opaline-4",
+    "created": "2026-12-17T09:07-06:00",
+    "published": "2026-12-18T09:55-06:00"
+   },
+   "restock": null
+  },
   {
    "partner": true,
    "urgency": "NOW",
@@ -686,7 +882,12 @@
      "found": "2026-12-14T12:55",
      "what": "Mahj Mood teased a collab with Mahjong & Mulligans, a golf-themed design. No name or date yet."
     }
-   ]
+   ],
+   "new_proof": {
+    "kind": "story",
+    "link": "https://www.instagram.com/stories/mahj_mood/",
+    "screenshot": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/mahj-mood-mulligans-collab/story-12-17.png"
+   }
   },
   {
    "partner": true,
@@ -719,7 +920,13 @@
    "url": "https://letsbebesties.com/products/be-mine-valentine-mahjong-mat",
    "source": "store",
    "source_kind": "store",
-   "img": "https://cdn.shopify.com/s/files/1/0717/6178/9088/files/Be_My_Valentine_33_small_file.png?v=1797535297"
+   "img": "https://cdn.shopify.com/s/files/1/0717/6178/9088/files/Be_My_Valentine_33_small_file.png?v=1797535297",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "be-mine-valentine-mahjong-mat": "2026-12-17"
+    }
+   }
   },
   {
    "partner": true,
@@ -770,7 +977,11 @@
    "url": "https://www.viroramahjong.com/products/aperisse",
    "source": "IG reel",
    "source_kind": "store",
-   "source_link": "https://www.instagram.com/reel/Dg-hCnjCYNQ/"
+   "source_link": "https://www.instagram.com/reel/Dg-hCnjCYNQ/",
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/reel/Dg-hCnjCYNQ/"
+   }
   },
   {
    "partner": true,
@@ -825,7 +1036,13 @@
    "source": "store",
    "source_kind": "store",
    "img": "https://cdn.shopify.com/s/files/1/0717/6178/9088/files/LBB_LC_My_Valentine_web.png?v=1797460526",
-   "new": true
+   "new": true,
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "my-valentine-lillian-claire-designs-artist-mahjong-mat": "2026-12-16"
+    }
+   }
   },
   {
    "partner": true,
@@ -842,7 +1059,13 @@
    "source": "store",
    "source_kind": "store",
    "img": "https://cdn.shopify.com/s/files/1/0703/0685/7037/files/NatureToile-TP-GR_MahjMat_MAIN_LARGE_e0009b48-9720-495e-92f4-5265e6d4f5e6.jpg?v=1797351657",
-   "new": true
+   "new": true,
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "mahjmat-naturetoile-tp-gr-mahjong-mat-for-table": "2026-12-16"
+    }
+   }
   },
   {
    "partner": true,
@@ -897,7 +1120,13 @@
    "added_by": "brand_watch_autoadd (store read, no judgement step)",
    "handles": [
     "crimson-crane-with-instructions-mahjong-mat"
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "crimson-crane-with-instructions-mahjong-mat": "2026-12-15"
+    }
+   }
   },
   {
    "partner": true,
@@ -1058,7 +1287,14 @@
    "handles": [
     "teacher-crayons-mahjong-mat",
     "teacher-tiles-custom-mahjong-mat"
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "teacher-crayons-mahjong-mat": "2026-12-14",
+     "teacher-tiles-custom-mahjong-mat": "2026-12-14"
+    }
+   }
   },
   {
    "partner": true,
@@ -1081,7 +1317,15 @@
     "charcoal-blooms-leatherette-mahjong-mat",
     "everly-leatherette-mahjong-mat",
     "grace-leatherette-mahjong-mat"
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "charcoal-blooms-leatherette-mahjong-mat": "2026-12-14",
+     "everly-leatherette-mahjong-mat": "2026-12-14",
+     "grace-leatherette-mahjong-mat": "2026-12-14"
+    }
+   }
   },
   {
    "partner": true,
@@ -1102,7 +1346,13 @@
    "added_by": "brand_watch_autoadd (store read, no judgement step)",
    "handles": [
     "primary-signature-rummy-tile-set"
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "primary-signature-rummy-tile-set": "2026-12-14"
+    }
+   }
   },
   {
    "partner": true,
@@ -1124,7 +1374,14 @@
    "handles": [
     "loveshackfancy-coquette-mahjong-tiles",
     "loveshackfancy-fleur-mahjong-mat"
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "loveshackfancy-coquette-mahjong-tiles": "2026-12-14",
+     "loveshackfancy-fleur-mahjong-mat": "2026-12-14"
+    }
+   }
   },
   {
    "partner": true,
@@ -1172,7 +1429,13 @@
      "found": "2026-12-09T18:35",
      "what": "A new mahjong collection with a cute paw-print theme is coming. No name or date yet."
     }
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "puppy-love-mahjong-tile-set": "2026-12-04"
+    }
+   }
   },
   {
    "partner": true,
@@ -1208,7 +1471,13 @@
    "source_kind": "store",
    "handles": [
     "cherry-me-away-mahjong-mat"
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "cherry-me-away-mahjong-mat": "2026-12-13"
+    }
+   }
   },
   {
    "partner": true,
@@ -1232,7 +1501,16 @@
     "pickle-ball-mahjong-mat",
     "pink-gingham-mahjong-mat",
     "pool-pawty-mahjong-mat-copy"
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "white-sailboats": "2026-12-13",
+     "pickle-ball-mahjong-mat": "2026-12-13",
+     "pink-gingham-mahjong-mat": "2026-12-13",
+     "pool-pawty-mahjong-mat-copy": "2026-12-13"
+    }
+   }
   },
   {
    "partner": true,
@@ -1254,7 +1532,14 @@
    "handles": [
     "mahjong-mat-chenille-silken-rug-or-leatherette-year-of-the-fire-goat",
     "mahjong-mat-sleeksurface-made-in-usa-year-of-the-fire-goat"
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "mahjong-mat-chenille-silken-rug-or-leatherette-year-of-the-fire-goat": "2026-12-11",
+     "mahjong-mat-sleeksurface-made-in-usa-year-of-the-fire-goat": "2026-12-11"
+    }
+   }
   },
   {
    "partner": true,
@@ -1293,7 +1578,15 @@
     "the-clover-club-mahjong-mat",
     "colors-of-courage-mahjong-mat",
     "the-hare-society-mahjong-mat"
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "the-clover-club-mahjong-mat": "2026-12-11",
+     "colors-of-courage-mahjong-mat": "2026-12-11",
+     "the-hare-society-mahjong-mat": "2026-12-11"
+    }
+   }
   },
   {
    "partner": true,
@@ -1315,7 +1608,14 @@
    "handles": [
     "soap-mod-mood-mahjong-mat",
     "oyster-cult-mahjong-mat"
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "soap-mod-mood-mahjong-mat": "2026-12-11",
+     "oyster-cult-mahjong-mat": "2026-12-11"
+    }
+   }
   },
   {
    "partner": true,
@@ -1336,7 +1636,13 @@
    "added_by": "brand_watch_autoadd (store read, no judgement step)",
    "handles": [
     "mat-terpiece-collection"
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "mat-terpiece-collection": "2026-12-11"
+    }
+   }
   },
   {
    "partner": true,
@@ -1359,7 +1665,13 @@
      "found": "2026-12-04T18:30",
      "what": "Previewed as Butterfly Garden tiles on Instagram, pre-orders to open the following week."
     }
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "social-butterfly-mahjong-tile-collection-bright-colorway": "2026-12-11"
+    }
+   }
   },
   {
    "partner": true,
@@ -1377,7 +1689,11 @@
    "img": "https://cdn.shopify.com/s/files/1/0659/3200/1489/files/the-black-tie-mahjong-racks-in-stock-to-ship-now-588.webp?v=1797001445",
    "source": "store + IG Fri 12/11 10:17am ET",
    "source_link": "https://www.instagram.com/p/Dgz7MSvm073/",
-   "source_kind": "store"
+   "source_kind": "store",
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/p/Dgz7MSvm073/"
+   }
   },
   {
    "partner": true,
@@ -1684,7 +2000,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-18T09:45",
+ "updated": "2026-12-18T13:40",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
@@ -2061,9 +2377,9 @@
   "Bougie Mahjong",
   "Piper Chase Studios"
  ],
- "updatedAt": "2026-12-18T14:27:45+00:00",
+ "updatedAt": "2026-12-18T18:29:26+00:00",
  "sources": {
-  "store_run": "2026-12-18T14:24:27+00:00",
+  "store_run": "2026-12-18T18:24:21+00:00",
   "ig_run": "2026-12-18T14:26:27.575258+00:00"
  }
 }
