@@ -62,6 +62,7 @@ for coll in ('mats', 'tiles', 'racks'):
         hh = nohost(t[0]); TPL.setdefault(hh, dict(bn=o['bn'], b=o.get('b', o['bn']), u=o['u'], u0=o.get('u0') or '', handle=t[1], dc=o.get('dc', ''), pa=o['pa'], nc=o.get('nc', False), host=t[0], ncn=o.get('ncn')))
 RULES = jload(REPO + 'scripts/fym/auto/rules.json')
 SKIP = re.compile(RULES['skip_regex'], re.I)
+CARRY = jload(REPO + 'config/fym-auto-carry.json', {}) or {}
 since = sys.argv[sys.argv.index('--since') + 1] if '--since' in sys.argv else ST.get('next_since') or RULES['first_since']
 def kind_of(title, ptype, tags):
     t = (title + ' | ' + (ptype or '')).lower()
@@ -183,7 +184,7 @@ with ThreadPoolExecutor(8) as ex:
             if (hh, hd) in HAVE: continue
             fw = forced[hh].get(hd)
             when = max((p.get('created_at') or '')[:10], (p.get('published_at') or '')[:10])
-            if not fw and when < since: continue
+            if not fw and when < since and f'{hh}/{hd}' not in CARRY: continue   # carry: held by cap or pulled last run (build.py)
             card_rows(hh, tpl, p, fw)
 # big-brand cap per release (newest first); the rest are held with the reason, and come next run
 per = collections.Counter()

@@ -14,7 +14,8 @@ how the app looks or works. A change to the app's look or behaviour is not this 
    except assets/tiles) and /tmp/fymfsp (fym-site-preview release folders). Run every later command from /tmp/fymrepo.
 1. `python3 scripts/fym/auto/prep.py`. It reads the live build, re-reads stock from every store, diffs every partner store's catalogue
    against the app (plus the open rows of config/new-products-ledger.json and config/fym-pending-queue.json), applies the hold rules
-   (rules.json), downloads up to 8 photos per product (every photo is looked at before a pull) and draws /tmp/fymauto/sheets/NN.jpg.
+   (rules.json; products held by the big-brand cap or pulled last run come back from config/fym-auto-carry.json, which build.py
+   keeps), downloads up to 8 photos per product (every photo is looked at before a pull) and draws /tmp/fymauto/sheets/NN.jpg.
 2. PHOTO CHECK, by eye (docs/FYM-PHOTO-PROTOCOL.md). Split /tmp/fymauto/sheets/NN.jpg into groups of about 9 sheets and start one
    general-purpose subagent per group, all in one message (parallel). Each subagent's prompt: "Read
    /tmp/fymrepo/scripts/fym/auto/PHOTO-CHECK-BRIEF.md and follow it for sheets NN..MM." Each writes /tmp/fymauto/decisions/sNN.json.

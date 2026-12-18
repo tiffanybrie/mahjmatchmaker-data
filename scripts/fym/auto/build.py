@@ -396,5 +396,18 @@ if STK or STK_NEW:
     json.dump(ST_, open(REPO + 'config/fym-stock.json', 'w'), indent=0, ensure_ascii=False)
 SUM['counts'] = dict(collections.Counter(r_['kind'] for r_ in SUM['added']))
 jsave(W + '/summary.json', SUM)
+# Dec 18: products held by the big-brand cap or pulled by the photo check must come back next run. prep only scans store products
+# from the last 3 days, so without this list they dropped out for good (337 Mahjong by SI mats, Puppy Love tiles). prep re-reads
+# every row here whatever its date; a row leaves once the product is in the app (prep skips products already in the app).
+CARRY = REPO + 'config/fym-auto-carry.json'
+carry = jload(CARRY, {}) or {}
+for grp in ('held', 'rejected'):
+    for h in SUM[grp]:
+        if grp == 'held' and 'big-brand limit' not in h['why']: continue
+        m = re.match(r'https?://(?:www\.)?([^/]+)/products/([^/?#]+)', h['url'])
+        if m: carry[f"{m.group(1)}/{m.group(2).lower()}"] = {'why': h['why'][:120], 'since': SUM.get('date') or NEWV}
+for a in SUM['added']:
+    carry.pop(re.sub(r'^www\.', '', a['key']).lower(), None)
+jsave(CARRY, carry)
 s_ = state(); s_.update(built=NEWV, folder=FOLD, tag=TAG, pin=PIN, raw=RAW, built_at=now().isoformat(timespec='seconds')); save_state(s_)
 print(f"BUILT {NEWV} ({FOLD}): added {SUM['counts']}, rejected {len(SUM['rejected'])}, held {len(SUM['held'])}, stock {SUM.get('stock_counts')}, new photos {len(CHUNK)}")
