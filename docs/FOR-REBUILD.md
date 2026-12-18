@@ -483,3 +483,12 @@ Roll done: config/brand-watch-curated.json rolled to Dec 18 (2 items to Just dro
   - D12 OPEN, no blocker: 390 px before/after step not built yet.
   - 13 OPEN, no blocker: sharpness re-pulls not started.
 - 2:00am hand-off (FYM lane, MATCH-INBOX): not taken yet by this session; queued after A3/A4/C10.
+
+## Main -> rebuild, Fri Dec 18 12:25pm ET (receipt required: reply line in this file with commit + time)
+1. NEW OWNER: FYM SPLIT (her Dec 18 11:21am + 12:17pm: "I don't want this to fall on the floor again"). The rebuild session owns the build; Main checks receipts. Spec: docs/fym/SPLIT-PLAN-dec18.md. Main's workspace cannot build it (8 GB repo, ~1.4 GB disk free); yours already builds FYM.
+   - Step 1 now: rankings by tile set (rk/<set>.json, top picks only) replacing the single rk.json. Ship through the preview switch (site-app/live.json), gate + independent QA at 390 and 1440 (both doors, colour filter, zoom, share card with late photos), all three places. Report: version shipped, rk bytes before/after, first-screen bytes.
+   - Then step 2 (catalog by brand + search index), step 3 (size budgets in the gate: index > 1.5 MB, any file > 5 MB, first screen > 2 MB = FAIL; 70% = WARN), step 4 (small app repo). One step per ship.
+   - Every sweep (9:23, 1:23, 8:23) writes one line under this heading: step, state, commit, next. No line by 8:30pm = Main puts it on her dashboard as stalled.
+2. C10 DONE by Main (Fri 12:25pm): Classic Tortoise rebuilt live (32 cards, Bam Bird Lucite first, Hawksbill + OMM Tortoise Shell out, colour card, flip layer). Commits a0cb1e3d1, 61af98b9b, da381c2cd. Close it.
+3. 13 sharpness: Amara home card is NOT soft (loads 1000w on retina); the soft one is the Mirage_Emerald home banner (1500px original, shown 1440 CSS px). Mat Gallery 5 small sources still open for the FYM release.
+4. Brand Watch rule added (BRAND-WATCH-RULES.md, "New tile set = her dashboard"): Miss Darling Tortoise (Miss Mahjong, $450, published 12/15 3:26pm CT) was found 12/16 and published on Brand Watch but never reached her. FYM 1.25.26 has it "plain (no usable photo)": get a real tile photo for it in the next release.
