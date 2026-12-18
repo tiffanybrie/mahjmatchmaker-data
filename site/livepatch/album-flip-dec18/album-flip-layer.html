@@ -22,12 +22,20 @@
 .afx-ar{position:absolute;top:45%;width:38px;height:38px;border-radius:50%;border:0;background:rgba(255,255,255,.92);box-shadow:0 2px 8px rgba(0,0,0,.25);font:700 24px/34px Bitter,Georgia,serif;color:#1f3b6b;cursor:pointer;padding:0}
 .afx-ar.l{left:8px}.afx-ar.r{right:8px}
 .afx-hint{display:none}
-@media(max-width:760px){.afx-hint{display:block}}
+@media(max-width:760px){.afx-hint{display:flex}}
 .afx-v h3{font-family:Caprasimo,"Abril Fatface",Georgia,serif;font-weight:400;font-size:22px;line-height:1.15;margin:12px 0 0;color:#1f3b6b}
 .afx-by{margin:3px 0 10px;font-size:14px;color:#5a6a8a}.afx-by a{color:inherit}
-.afx-rk{font-size:13px;line-height:1.5;margin:10px 0 0;color:#3d4f73}.afx-rk a{color:#1f3b6b}
-.afx-rk.cl{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.afx-more{background:none;border:0;padding:2px 0;font:700 12.5px Bitter,Georgia,serif;color:#1f3b6b;text-decoration:underline;cursor:pointer}
+.afx-code{margin:0 0 4px;padding:9px 12px;border:1.5px dashed #c2547a;border-radius:12px;background:#fff7fa;font-size:13.5px;line-height:1.3;color:#1f3b6b;text-align:center}
+.afx-code b{letter-spacing:.06em}
+.afx-lab{font:700 11.5px/1 Bitter,Georgia,serif;letter-spacing:.1em;text-transform:uppercase;color:#5a6a8a;margin:14px 0 6px}
+.afx-shop.afx-o,.afx-rk a{display:block;background:#fff;color:#1f3b6b!important;border:2px solid #1f3b6b;border-radius:999px;padding:10px 18px;font:700 14.5px/1.2 Bitter,Georgia,serif;text-align:center;text-decoration:none!important;margin:0 0 8px}
+.afx-shop.afx-o:hover,.afx-rk a:hover{background:#1f3b6b;color:#fff!important}
+.afx-rk{font:700 11.5px/1.2 Bitter,Georgia,serif;letter-spacing:.04em;color:#5a6a8a;margin:0}
+.afx-rk a{letter-spacing:0;margin-top:6px}
+.afx-rk a:after{content:' \203A'}
+.afx-rk br{display:none}
+.afx-more{display:none!important}
+.afx-more-x{background:none;border:0;padding:2px 0;font:700 12.5px Bitter,Georgia,serif;color:#1f3b6b;text-decoration:underline;cursor:pointer}
 .afx-why{margin-top:10px;border-top:1px solid #e6e0d6;padding-top:8px}
 .afx-why button{background:none;border:0;padding:4px 0;font:700 12px Bitter,Georgia,serif;letter-spacing:.08em;text-transform:uppercase;color:#c2547a;cursor:pointer}
 .afx-why div{display:none;font-size:14px;line-height:1.5;color:#2c3e63;margin-top:4px}
@@ -50,10 +58,12 @@
 .afx-v{left:0;top:0;right:0;bottom:0}
 html.afx-lock,html.afx-lock body{overflow:hidden!important}
 .afx-ar{display:none!important}
-.afx-hint{position:absolute;left:50%;bottom:12px;transform:translateX(-50%);background:rgba(31,59,107,.9);color:#fff;border-radius:999px;padding:7px 14px;font:700 12.5px/1 Bitter,Georgia,serif;white-space:nowrap;pointer-events:none;opacity:0;transition:opacity .5s}
+.afx-hint{position:absolute;left:0;top:0;right:0;bottom:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;background:rgba(20,30,60,.30);border-radius:14px;pointer-events:none;opacity:0;transition:opacity .45s}
 .afx-hint.on{opacity:1}
-.afx-big.afx-nudge img{animation:afxn 1.1s ease-in-out .35s 1}
-@keyframes afxn{0%,100%{transform:translateX(0)}40%{transform:translateX(-26px)}70%{transform:translateX(6px)}}
+.afx-hint i{font-style:normal;font-size:58px;line-height:1;filter:drop-shadow(0 3px 8px rgba(0,0,0,.45))}
+.afx-hint.on i{animation:afxf 1.5s ease-in-out 3}
+.afx-hint span{background:#1f3b6b;color:#fff;border-radius:999px;padding:9px 18px;font:700 14.5px/1 Bitter,Georgia,serif;white-space:nowrap}
+@keyframes afxf{0%,100%{transform:translateX(72px)}55%{transform:translateX(-72px)}}
 }
 @media(min-width:761px){
 .afx-v{top:0;right:0;bottom:0;width:440px;border-left:1px solid #e6e0d6;box-shadow:-10px 0 30px rgba(0,0,0,.10)}
@@ -66,9 +76,9 @@ html.afx-lock,html.afx-lock body{overflow:hidden!important}
 .afx-v{width:min(1080px,70vw)}
 .afx-open .mm3{margin-right:min(1080px,70vw)!important}
 .afx-open .mm3-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
-.afx-body{display:grid;grid-template-columns:minmax(0,1fr) 320px;column-gap:24px;align-content:start;padding:16px 22px}
+.afx-body{display:grid;grid-template-columns:minmax(0,1fr) 320px;grid-template-rows:repeat(13,min-content) 1fr;column-gap:24px;align-content:start;padding:16px 22px}
 .afx-body>*{grid-column:2}
-.afx-body>.afx-big{grid-column:1;grid-row:1/span 9;align-self:start}
+.afx-body>.afx-big{grid-column:1;grid-row:1/15;align-self:start}
 .afx-big img{max-height:calc(100vh - 92px);width:auto;max-width:100%;margin:0 auto}
 .afx-v h3{margin-top:4px;font-size:26px}
 }
@@ -78,22 +88,22 @@ var root=document.querySelector('.mm3');if(!root||root.classList.contains('afx-o
 var figs=[].slice.call(root.querySelectorAll('.mm3-grid figure.mm3-c'));if(figs.length<6)return;
 var C=figs.map(function(f,i){var im=f.querySelector('.mm3-im img'),q=function(s){return f.querySelector(s)};
  var b=document.createElement('i');b.className='afx-num';b.textContent=i+1;f.insertBefore(b,f.firstChild);
- return{f:f,src:im?(im.currentSrc||im.src||im.getAttribute('data-src')):'',alt:im?im.alt:'',h:q('h3')?q('h3').textContent:'',by:q('.mm3-by')?q('.mm3-by').innerHTML:'',btn:q('.mm3-btn'),rk:q('.mm3-rk')?q('.mm3-rk').innerHTML:'',take:q('.mm3-take')?q('.mm3-take').innerHTML:''}});
+ return{f:f,src:im?(im.currentSrc||im.src||im.getAttribute('data-src')):'',alt:im?im.alt:'',h:q('h3')?q('h3').textContent:'',by:q('.mm3-by')?q('.mm3-by').innerHTML:'',btn:q('.mm3-btn'),code:!!q('.mm3-l .mm3-code'),rk:q('.mm3-rk')?q('.mm3-rk').innerHTML.replace(/\s*\u00b7\s*/g,' '):'',take:q('.mm3-take')?q('.mm3-take').innerHTML:''}});
 var HF='';try{var hh=root.querySelector('h1,h2');if(hh)HF=getComputedStyle(hh).fontFamily}catch(e){}
 var N=C.length,cur=-1,ph=function(){return window.matchMedia('(max-width:760px)').matches};
 var v=document.createElement('div');v.className='afx-v';v.setAttribute('role','dialog');v.setAttribute('aria-label','Album card');
-v.innerHTML='<div class="afx-bar"><button type="button" class="afx-all">\u2039 All '+N+'</button><button type="button" class="afx-p">\u2039 Prev</button><b></b><button type="button" class="afx-n">Next \u203a</button><button type="button" class="afx-x" aria-label="Close">\u2715</button></div><div class="afx-body"><div class="afx-big"><img alt=""><button type="button" class="afx-ar l" aria-label="Previous card">\u2039</button><button type="button" class="afx-ar r" aria-label="Next card">\u203a</button></div><h3></h3><p class="afx-by"></p><a class="afx-shop" target="_blank" rel="sponsored noopener"></a><div class="afx-rk cl"></div><button type="button" class="afx-more">See all racks</button><div class="afx-why"><button type="button">Why it matches \u25be</button><div></div></div></div><div class="afx-strip"></div>';
-document.body.appendChild(v);var hint=document.createElement('span');hint.className='afx-hint';hint.textContent='Swipe for the next match \u203a';v.querySelector('.afx-big').appendChild(hint);var hinted=false;if(HF)v.querySelector('h3').style.fontFamily=HF;
+v.innerHTML='<div class="afx-bar"><button type="button" class="afx-all">\u2039 All '+N+'</button><button type="button" class="afx-p">\u2039 Prev</button><b></b><button type="button" class="afx-n">Next \u203a</button><button type="button" class="afx-x" aria-label="Close">\u2715</button></div><div class="afx-body"><div class="afx-big"><img alt=""><button type="button" class="afx-ar l" aria-label="Previous card">\u2039</button><button type="button" class="afx-ar r" aria-label="Next card">\u203a</button></div><h3></h3><p class="afx-by"></p><p class="afx-code">Use code <b>MAHJMATCH</b> to save at our partner brands</p><div class="afx-lab afx-tl">The tiles</div><a class="afx-shop afx-o afx-tile" target="_blank" rel="sponsored noopener"></a><div class="afx-lab">The mat</div><a class="afx-shop afx-mat" target="_blank" rel="sponsored noopener"></a><div class="afx-lab afx-rl">The racks</div><div class="afx-rk"></div><button type="button" class="afx-more">See all racks</button><div class="afx-why"><button type="button">Why it matches \u25be</button><div></div></div></div><div class="afx-strip"></div>';
+document.body.appendChild(v);var TL=null;[].forEach.call(root.querySelectorAll('.mm3-hero .mm3-cta a.mm3-btn'),function(x){var h=x.getAttribute('href')||'';if(!TL&&h.length>1&&h.indexOf('find-your-match')<0&&h.charAt(0)!=='#')TL=x});var te=v.querySelector('.afx-tile');if(TL){te.href=TL.href;te.rel=TL.rel||'noopener';te.textContent=TL.textContent.replace(/\s+/g,' ').trim()+' \u203a'}else{te.style.display='none';v.querySelector('.afx-tl').style.display='none'}var hint=document.createElement('span');hint.className='afx-hint';hint.innerHTML='<i aria-hidden="true">\ud83d\udc46</i><span>Swipe to see the next match</span>';v.querySelector('.afx-big').appendChild(hint);var hinted=false;if(HF)v.querySelector('h3').style.fontFamily=HF;
 var $=function(s){return v.querySelector(s)},strip=$('.afx-strip');
 C.forEach(function(c,i){var t=document.createElement('img');t.loading='lazy';t.src=c.src;t.alt='';t.addEventListener('click',function(){show(i)});strip.appendChild(t)});
 function show(i){i=(i+N)%N;if(cur>=0)C[cur].f.classList.remove('afx-cur');cur=i;var c=C[i];c.f.classList.add('afx-cur');
  $('.afx-big img').src=c.src;$('.afx-big img').alt=c.alt;$('.afx-bar b').textContent=(i+1)+' of '+N;$('h3').textContent=c.h;$('.afx-by').innerHTML=c.by;
- var s=$('.afx-shop');if(c.btn){s.style.display='';s.href=c.btn.href;s.textContent=c.btn.textContent.replace(/\s+/g,' ').trim()+' \u00b7 code MAHJMATCH'}else s.style.display='none';
- var rk=$('.afx-rk');rk.innerHTML=c.rk;rk.classList.add('cl');rk.style.display=c.rk?'':'none';var more=$('.afx-more');more.style.display='none';
+ var s=$('.afx-mat');if(c.btn){s.style.display='';s.href=c.btn.href;s.rel=c.btn.rel||'noopener';s.textContent=c.btn.textContent.replace(/\s+/g,' ').trim()+' \u203a'}else s.style.display='none';s.previousElementSibling.style.display=c.btn?'':'none';$('.afx-rl').style.display=c.rk?'':'none';
+ var rk=$('.afx-rk');rk.innerHTML=c.rk;rk.style.display=c.rk?'':'none';var more=$('.afx-more');more.style.display='none';
  if(c.rk)setTimeout(function(){more.style.display=rk.scrollHeight>rk.clientHeight+4?'':'none'},0);
  var w=$('.afx-why');w.classList.remove('open');w.style.display=c.take?'':'none';w.querySelector('div').innerHTML=c.take;w.querySelector('button').textContent='Why it matches \u25be';
  [].forEach.call(strip.children,function(t,k){t.classList.toggle('on',k===i)});var on=strip.children[i];if(on&&strip.offsetParent)strip.scrollLeft=on.offsetLeft-strip.clientWidth/2+24;
- $('.afx-body').scrollTop=0;v.classList.add('on');if(!hinted&&ph()){hinted=true;var bg=$('.afx-big');bg.classList.add('afx-nudge');hint.classList.add('on');setTimeout(function(){hint.classList.remove('on');bg.classList.remove('afx-nudge')},3200)}document.documentElement.classList.add('afx-open');if(ph())document.documentElement.classList.add('afx-lock');
+ $('.afx-body').scrollTop=0;v.classList.add('on');if(!hinted&&ph()){hinted=true;var bi=$('.afx-big img'),go1=function(){if(hint.getAttribute('data-go'))return;hint.setAttribute('data-go','1');hint.classList.add('on');setTimeout(function(){hint.classList.remove('on')},4700)};if(bi.complete&&bi.naturalWidth)setTimeout(go1,250);else{bi.addEventListener('load',function(){setTimeout(go1,150)},{once:true});setTimeout(go1,2500)}}document.documentElement.classList.add('afx-open');if(ph())document.documentElement.classList.add('afx-lock');
  else if(c.f.scrollIntoView){var r=c.f.getBoundingClientRect();if(r.top<0||r.bottom>window.innerHeight)c.f.scrollIntoView({block:'center'})}}
 function close(){v.classList.remove('on');document.documentElement.classList.remove('afx-open','afx-lock');if(cur>=0){var f=C[cur].f;f.classList.remove('afx-cur');if(f.scrollIntoView)f.scrollIntoView({block:'center'})}cur=-1}
 $('.afx-more').addEventListener('click',function(){$('.afx-rk').classList.remove('cl');this.style.display='none'});
