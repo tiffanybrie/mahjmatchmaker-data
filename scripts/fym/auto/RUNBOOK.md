@@ -69,6 +69,9 @@ docs/status/fym-auto.json `blocked` so Main hears it.
   until the backs job cuts a one-back patch. From now on build.py and backs_build.py refuse such a patch by machine
   (scripts/checks/wall_patch_check.py), whatever the by-eye check said.
 
+- builder/fym_fix_dec18/plumage_photo12526.py (Tiffany Dec 18 6:21am): the Britt Mills Plumage neoprene mat uses the correctly
+  centred Plumage photo (its own crop cut the mat's left side off).
+
 ## Nothing new
 If prep finds no candidate and no stock change: no release. Write docs/status/fym-auto.json with `"nothing new"` and stop.
 
