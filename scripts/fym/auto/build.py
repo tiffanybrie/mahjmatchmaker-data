@@ -224,6 +224,8 @@ for cid, c in CAND.items():
             # Dec 18 2026 (Tiffany 6:27am): machine check, ONE tile back only. A crop showing several tiles is dropped (plain colour) and listed.
             sys.path.insert(0, REPO + 'scripts/checks'); import wall_patch_check as _wpc
             _why = _wpc.bad(patch) if min(patch.size) >= 100 else ''
+            if _why:   # a busy ONE-tile print passes only with a by-eye record for this exact patch (config/fym-wall-patch-ok.json)
+                import io as _io; _b = _io.BytesIO(); patch.save(_b, 'WEBP', quality=80); _why = '' if _wpc.passed_by_eye(sl, _b.getvalue()) else _why
             if _why: SUM['notes'].append(f"{name}: back patch refused ({_why}); plain back colour until a one-back patch is cut"); d['back_why'] = 'patch refused by wall_patch_check: ' + _why
             if min(patch.size) >= 100 and not _why:
                 patch.save(f'{OUT}/{TAG}/patch-{sl}.webp', 'WEBP', quality=80); wall['p'] = PIN + f'{TAG}/patch-{sl}.webp'

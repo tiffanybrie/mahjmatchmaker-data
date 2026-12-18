@@ -19,6 +19,19 @@ def bad(path_or_img):
     e = cv2.Canny(cv2.GaussianBlur(cv2.cvtColor(im, cv2.COLOR_BGR2GRAY), (5, 5), 0), 60, 140)
     share = float(e.mean()) / 255
     return ('shows more than one tile back (edge share %.3f)' % share) if share > 0.08 else ''
+OK_FILE = __file__.rsplit('/scripts/', 1)[0] + '/config/fym-wall-patch-ok.json'
+
+
+def passed_by_eye(slug, data):
+    """A busy ONE-tile print (florals, glitter, confetti, wood) can trip the edge test. It passes only when a person or the by-eye
+    check looked at THIS exact patch: config/fym-wall-patch-ok.json {slug: {sha256 of the patch bytes, why, by, date}}. A changed
+    patch has a new sha and is checked again."""
+    import json, hashlib, os
+    if not data or not os.path.exists(OK_FILE): return ''
+    e = json.load(open(OK_FILE)).get('ok', {}).get(slug)
+    return e['why'] if e and e.get('sha256') == hashlib.sha256(data).hexdigest() else ''
+
+
 if __name__ == '__main__':
     rc = 0
     for f in sys.argv[1:]:

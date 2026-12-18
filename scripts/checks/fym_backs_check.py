@@ -68,6 +68,30 @@ def dims(u):
         return (0, 0)
 
 
+def raw(u):
+    """the patch file's bytes, or None (a lazy svg placeholder or an unreadable file); for gate [178] (wall_patch_check)"""
+    try:
+        if u.startswith('http'):
+            m = re.search(r'@([0-9a-f]{40})/(.+?)(?:\?.*)?$', u)
+            if not m: return None
+            g = lambda: subprocess.run(['git', '-C', R, 'show', f'{m.group(1)}:{m.group(2)}'], capture_output=True, timeout=120)
+            r = g()
+            if r.returncode:
+                subprocess.run(['git', '-C', R, 'fetch', '-q', '--depth', '1', '--filter=blob:none', 'origin', m.group(1)], capture_output=True, timeout=240); r = g()
+            return r.stdout if not r.returncode else None
+        if re.match(r'V\d+PIN/', u): return open(os.path.join(BASE or '.', u), 'rb').read()
+        if u.startswith('data:image/svg'): return None
+        return base64.b64decode(u.split(',', 1)[1])
+    except Exception: return None
+
+
+def image(u):
+    from PIL import Image
+    b = raw(u)
+    try: return Image.open(io.BytesIO(b)) if b else None
+    except Exception: return None
+
+
 def kind(e):
     """('real'|'tiny'|'flat'|'none', 'WxH' or '')"""
     if not e: return 'none', ''

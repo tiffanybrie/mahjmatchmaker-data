@@ -1,0 +1,77 @@
+{
+ "_doc": "Wall patches that FAIL scripts/checks/wall_patch_check.py only because ONE tile back carries a busy print (florals, glitter, confetti, wood). Each was looked at by eye; the sha256 is of the exact patch bytes, so a changed patch is checked again. Read by gate [178], build.py and backs_build.py. Never list a patch that shows a seam, a gap, a face or a second tile.",
+ "ok": {
+  "mahjong-studios-glitter-sparkle-pink": {
+   "sha256": "51cd2dc29fc4b4a9ed02039fa3bca5c7ccb97df3550b3df5cb4863a9fe370c61",
+   "why": "one pink glitter tile back: busy print trips the edge test (checked by eye on a contact sheet)",
+   "by": "rebuild session sweep",
+   "date": "2026-12-18"
+  },
+  "charleston-mahjong-club-hunt-club-edition": {
+   "sha256": "c341f287c70fedd76ef3c3e17a3e61323771d9a12ddc88a444ec0a28ad3e680e",
+   "why": "one tile back with a fibrous wood/tweed print: busy print trips the edge test (checked by eye on a contact sheet)",
+   "by": "rebuild session sweep",
+   "date": "2026-12-18"
+  },
+  "yellow-mountain-imports-oceana": {
+   "sha256": "8982f6e8696f1e895e3713419b334a61034f3491e139e9f67764109a5b0585ad",
+   "why": "one printed scallop-pattern tile back: busy print trips the edge test (checked by eye on a contact sheet)",
+   "by": "rebuild session sweep",
+   "date": "2026-12-18"
+  },
+  "yellow-mountain-imports-chinoise": {
+   "sha256": "48d9bbb492a8519ebf2a428c7af4ae38df802a6f75446245404831538d89f22f",
+   "why": "one blue-and-white floral printed tile back: busy print trips the edge test (checked by eye on a contact sheet)",
+   "by": "rebuild session sweep",
+   "date": "2026-12-18"
+  },
+  "yellow-mountain-imports-papillon": {
+   "sha256": "c31238fdb8e1318dfe0c4ce56b4a8de59e0dbd6cf792d9ae9f74cffbde9725cf",
+   "why": "one butterfly-print tile back: busy print trips the edge test (checked by eye on a contact sheet)",
+   "by": "rebuild session sweep",
+   "date": "2026-12-18"
+  },
+  "yellow-mountain-imports-little-bird": {
+   "sha256": "7107877652025b5eabed1ce7244e4b439c6df4ed8d2da16ea882f104dca257df",
+   "why": "one bird-print tile back: busy print trips the edge test (checked by eye on a contact sheet)",
+   "by": "rebuild session sweep",
+   "date": "2026-12-18"
+  },
+  "yellow-mountain-imports-atlantica": {
+   "sha256": "c410cadd3e7882080abea878d08340c1f274346edf88bf4af0596b5a9a411fbc",
+   "why": "one printed scallop-pattern tile back: busy print trips the edge test (checked by eye on a contact sheet)",
+   "by": "rebuild session sweep",
+   "date": "2026-12-18"
+  },
+  "yellow-mountain-imports-chinoise-ii": {
+   "sha256": "486bb217943df3b72d4acc6f9ca0dcf3efacd66ae7993ed953cdd83e39c985cd",
+   "why": "one blue-and-white floral printed tile back: busy print trips the edge test (checked by eye on a contact sheet)",
+   "by": "rebuild session sweep",
+   "date": "2026-12-18"
+  },
+  "oh-my-mahjong-sunburst-debutante": {
+   "sha256": "1b6e96ffbff53014b32365cfafca3db827e7a8db2f1deeac0d8c015bf24b8ab8",
+   "why": "one cane-weave printed tile back: busy print trips the edge test (checked by eye on a contact sheet)",
+   "by": "rebuild session sweep",
+   "date": "2026-12-18"
+  },
+  "oh-my-mahjong-cadet-debutante": {
+   "sha256": "bcd2abba24fd6472938b635b8a168beaffffbe3e595e331742ee9bf5a3a15f11",
+   "why": "one cane-weave printed tile back: busy print trips the edge test (checked by eye on a contact sheet)",
+   "by": "rebuild session sweep",
+   "date": "2026-12-18"
+  },
+  "let-s-mahj-on-let-s-stir-things-up": {
+   "sha256": "47ca8fb10fd4ff676dac1cfc64f7e5424a39884fa6ff7cb3c40f44ca9d17fdcb",
+   "why": "one copper glitter tile back: busy print trips the edge test (checked by eye on a contact sheet)",
+   "by": "rebuild session sweep",
+   "date": "2026-12-18"
+  },
+  "mahj-pit-merry-merry": {
+   "sha256": "df025cd58d7b5cc1500df48aa722453135625d6614f166d3839e2499fb397e91",
+   "why": "one confetti-foil tile back: busy print trips the edge test (checked by eye on a contact sheet)",
+   "by": "rebuild session sweep",
+   "date": "2026-12-18"
+  }
+ }
+}

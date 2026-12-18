@@ -37,6 +37,7 @@ Exits non-zero and prints every failure. Checks (add one for each bug type Tiffa
  16 pick order (Oct 21, Tiffany: Papaya Spritz picks started Greenly, Goldie, Preppy Pink; her live album starts Heiress, Press for
     Mahjong, Greenly): D.ao is recomputed from scripts/social/its_a_match/albums-live-oct21.json (builder/fym_fix_oct21/album_order.py)
     and must equal the build's D.ao; the page's own load-time sort, run in node, must put every album set's picks in live album order
+ 178 (Dec 18) every Table view wall patch is ONE clean tile back (scripts/checks/wall_patch_check.py), by any path.
  177 (Dec 12) Table view walls: no visible tile set with flat / tiny-crop / missing walls unless flagged with a reason or on the frozen
     Dec 12 backlog (config/fym-backs-exceptions.json; scripts/checks/fym_backs_check.py)
  17 tool name (Oct 21): the start-screen title is "Find <i>Your</i> Mat-ch(TM)", (TM) exactly once in the UI, no "Find Your Match" text,
@@ -2140,6 +2141,35 @@ try:
     print(f"FYM GATE INFO [177] Table view walls: {_c177.get('real', 0)} real, {_c177.get('backlog', 0)} on the frozen Dec 12 backlog, {_c177.get('exception', 0)} flagged exceptions"
           + (f"; {len(_i177['backlog_now_real'])} backlog sets now real (drop them from config/fym-backs-exceptions.json)" if _i177['backlog_now_real'] else ''))
 except Exception as _e177: F.append(f'[177] walls check did not run: {_e177}')
+# [178] Dec 18 2026 (Tiffany 6:27am, Miss Darling Tortoise walls drawn as a lattice of tiny tiles: "How did this get past the checker?").
+# Every wall patch in the build must be ONE clean tile back: scripts/checks/wall_patch_check.py (edge share, strip test) on every
+# D.tv.backs[].p that can be read, by any path (auto build, walls batch, hand fix). Lazy placeholders are counted, not skipped silently.
+try:
+    import importlib.util as _ilu178
+    _sp178 = _ilu178.spec_from_file_location('wall_patch_check', REPO + 'scripts/checks/wall_patch_check.py'); _wp178 = _ilu178.module_from_spec(_sp178); _sp178.loader.exec_module(_wp178)
+    _n178 = _u178 = _ok178 = 0; _full178 = {}
+    if any(str(_e.get('p', '')).startswith('data:image/svg') for _e in D.get('tv', {}).get('backs', {}).values()):
+        # lazy placeholders: read the real patches from the expanded build (same rehydrate gate.sh uses for racks)
+        import tempfile as _tf178, json as _js178, shutil as _sh178, os as _os178
+        _t178 = _tf178.mkdtemp()
+        try:
+            for _x in _os178.listdir(B):
+                if _x not in ('index.html', 'c'): _os178.symlink(_os178.path.realpath(_os178.path.join(B, _x)), _os178.path.join(_t178, _x))
+            sys.path.insert(0, REPO + 'builder'); import fym_fastload as _ff178; _ff178.rehydrate(B, _t178)
+            _h178 = open(_t178 + '/index.html', encoding='utf-8').read(); _i178 = _h178.index('const D=') + 8
+            _full178 = _js178.JSONDecoder().raw_decode(_h178[_i178:])[0].get('tv', {}).get('backs', {})
+        except Exception as _x178: print(f'FYM GATE INFO [178] could not expand the build ({_x178}); lazy patches counted as unread')
+        finally: _sh178.rmtree(_t178, ignore_errors=True)
+    for _sl178, _e178 in sorted(D.get('tv', {}).get('backs', {}).items()):
+        if not _e178.get('p'): continue
+        _p178 = _e178['p'] if not str(_e178['p']).startswith('data:image/svg') else (_full178.get(_sl178) or {}).get('p', _e178['p'])
+        _raw178 = _bk177.raw(_p178); _im178 = _bk177.image(_p178)
+        if _im178 is None: _u178 += 1; continue
+        _n178 += 1; _r178 = _wp178.bad(_im178)
+        if _r178 and _wp178.passed_by_eye(_sl178, _raw178): _ok178 += 1; continue
+        if _r178: F.append(f'[178] wall patch for {_sl178} {_r178}: re-cut ONE tile back (scripts/fym/auto/BACKS-CHECK-BRIEF.md) or drop the patch')
+    print(f"FYM GATE INFO [178] wall patches checked: {_n178} (passed by eye, config/fym-wall-patch-ok.json: {_ok178}); not readable: {_u178}")
+except Exception as _e178: F.append(f'[178] wall patch check did not run: {_e178}')
 # [175] Dec 7 2026 (Tiffany: Find Your Mat-ch takes too long to load; LOAD-TIME-PLAN-dec07.md step 1): the page must start on its own code plus the
 # first screen's photos. FAIL if the website copy (or the artifact copy) has more than 3 blocking <script src> tags, or its first-screen download
 # (gzipped index + the gzipped first chunks; the rankings and every other chunk load later) is over 2 MB, or a chunk / sidecar file is missing,

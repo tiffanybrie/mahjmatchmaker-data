@@ -122,6 +122,31 @@
    "reason": "checked 17 photos: backs are natural beech wood; the one face-down tile in i is tilted so its largest clean axis-aligned square is about 82 px, the wood side of the loose tile in k is only about 87 px tall, and the wall in l shows wood strips about 50 px wide; nothing reaches 100x100 px of wood only",
    "by": "Table view walls backlog batch 1 (Oh My Mahjong, My Fair, Bam Bird)",
    "date": "2026-12-18"
+  },
+  "miss-miss-darling-tortoise": {
+   "reason": "wall patch removed Dec 18 (builder/fym_fix_dec18/badpatches12526.py): it showed several tiles, not one back; plain back colour until a one-back patch is re-cut (walls job)",
+   "by": "rebuild session (Dec 18 errors A1)",
+   "date": "2026-12-18"
+  },
+  "my-the-cafe-series-where-every-tile-is-a-treat": {
+   "reason": "wall patch removed Dec 18 (builder/fym_fix_dec18/badpatches12526.py): it showed several tiles, not one back; plain back colour until a one-back patch is re-cut (walls job)",
+   "by": "rebuild session (Dec 18 errors A1)",
+   "date": "2026-12-18"
+  },
+  "sunday-sunday-unlabeled-dragons": {
+   "reason": "wall patch removed Dec 18 (builder/fym_fix_dec18/badpatches12526.py): it showed several tiles, not one back; plain back colour until a one-back patch is re-cut (walls job)",
+   "by": "rebuild session (Dec 18 errors A1)",
+   "date": "2026-12-18"
+  },
+  "averill-the-averill-christmas-gift-edition": {
+   "reason": "wall patch removed Dec 18 (builder/fym_fix_dec18/badpatches12526.py): it showed several tiles, not one back; plain back colour until a one-back patch is re-cut (walls job)",
+   "by": "rebuild session (Dec 18 errors A1)",
+   "date": "2026-12-18"
+  },
+  "mac-ember-fire-heirloom-collection-classic-ivory": {
+   "reason": "wall patch removed Dec 18 (builder/fym_fix_dec18/badpatches12526.py): it showed several tiles, not one back; plain back colour until a one-back patch is re-cut (walls job)",
+   "by": "rebuild session (Dec 18 errors A1)",
+   "date": "2026-12-18"
   }
  },
  "backlog": {
