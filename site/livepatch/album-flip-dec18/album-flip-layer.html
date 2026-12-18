@@ -7,6 +7,7 @@
 .afx-on .mm3-grid .mm3-im img{width:100%!important;height:auto!important;aspect-ratio:4/5;object-fit:cover;border-radius:10px;display:block}
 .afx-on .mm3-grid .mm3-c.afx-cur img{outline:4px solid #1f3b6b;outline-offset:-1px}
 .afx-num{position:absolute;left:7px;top:7px;background:rgba(255,255,255,.88);border-radius:999px;font:700 11px/1 Bitter,Georgia,serif;padding:4px 7px;color:#1f3b6b;z-index:1}
+.afx-bw{margin-bottom:10px!important}
 .afx-go{display:flex;justify-content:center;margin:6px 0 14px}
 .afx-go button,.afx-shop{background:#1f3b6b;color:#fff!important;border:0;border-radius:999px;padding:12px 22px;font:700 15px/1.2 Bitter,Georgia,serif;cursor:pointer;text-decoration:none!important;display:block;text-align:center}
 .afx-v{position:fixed;z-index:99990;background:#fff;color:#1f3b6b;font-family:Bitter,Georgia,serif;display:none;flex-direction:column}
@@ -97,6 +98,7 @@ var x0=null,y0=0,big=$('.afx-body');big.addEventListener('touchstart',function(e
 big.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0,dy=e.changedTouches[0].clientY-y0;x0=null;if(Math.abs(dx)>50&&Math.abs(dx)>1.5*Math.abs(dy))show(cur+(dx<0?1:-1))},{passive:true});
 C.forEach(function(c,i){c.f.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();show(i)},true)});
 var g=root.querySelector('.mm3-grid'),btn=document.createElement('div');btn.className='afx-go';btn.innerHTML='<button type="button">Flip through all '+N+' \u203a</button>';btn.firstChild.addEventListener('click',function(){show(0)});g.parentNode.insertBefore(btn,g);
+var ht=root.querySelector('.mm3-hero-t'),c1=ht&&ht.querySelector('.mm3-cta');if(c1){var bw=document.createElement('p');bw.className='mm3-cta afx-bw';bw.innerHTML='<a class="mm3-btn mm3-btn-l" href="#">Browse the '+N+' matches \u2193</a>';c1.parentNode.insertBefore(bw,c1);bw.firstChild.addEventListener('click',function(e){e.preventDefault();var t=g.parentNode.querySelector('h2')||btn;t.style.scrollMarginTop='96px';t.scrollIntoView({behavior:'smooth',block:'start'})})}
 root.classList.add('afx-on');
 }catch(e){}}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();window.addEventListener('mercury:load',go);})();</script>
