@@ -13,6 +13,7 @@ part = (R/"docs/rebuild/ledger-partners.md").read_text()
 rows = [l for l in part.splitlines() if l.startswith("| ") and "/" in l and "Brand" not in l]
 nofaq = [l for l in rows if re.search(r"\|\s*-\s*\|\s*\w+\s*\|[^|]*\|$", l)]
 slots = run("indexing_slots.py").stdout.splitlines()[0]
+hub = (subprocess.run([sys.executable,str(R/"scripts/checks/hub_no_dates.py")],capture_output=True,text=True,cwd=R).stdout.strip().splitlines() or ["hub_no_dates: no output"])[0]
 def money_line():
     try:
         rep = sorted((R/"docs/reports/google-revenue").glob("20*.md"))[-1]
@@ -26,6 +27,7 @@ f"Albums: {len(fails)} launch-gate failure(s)" + (": "+"; ".join(f.strip() for f
 f"Code pages: {len(rows)} live in the partner ledger; {len(nofaq)} without a FAQ date.",
 f"Products: {prod[1] if prod else '?'} unfinished older than 24h (product ledger).",
 slots.replace("Indexing slots at","Indexing:"),
+"Codes list page: " + hub.replace("hub_no_dates: ",""),
 "Everything else lives in the ledgers, not here."]
 if "--no-write" not in sys.argv: (R/"docs/rebuild/front-door-draft.md").write_text("\n".join(L)+"\n")
 print("\n".join(L))
