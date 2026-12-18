@@ -160,5 +160,18 @@
   },
   "due": "2026-12-13T15:00:00Z",
   "opened": "2026-12-12T14:30:00Z"
+ },
+ {
+  "id": "h-dec18-errors-receipt",
+  "from": "Main",
+  "to": "rebuild",
+  "task": "Dec 18 errors A1-D12 (docs/claude-code/PASTE-2026-12-18-errors-found-this-morning.md): receipt line per item in FOR-REBUILD; done = every item DONE with proof",
+  "artifact": {
+   "kind": "git_file",
+   "ref": "docs/FOR-REBUILD.md",
+   "branch": "origin/live"
+  },
+  "due": "2026-12-19T15:00:00Z",
+  "opened": "2026-12-18T11:40:00Z"
  }
 ]
