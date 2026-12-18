@@ -21,30 +21,6 @@
   {
    "partner": true,
    "urgency": "NOW",
-   "found": "2026-12-17T12:55",
-   "date": "2026-12-17",
-   "day": "Thu 12/17",
-   "time": "Tonight 7pm CT / 8pm ET",
-   "brand": "Mahj Mood",
-   "tag": "mat",
-   "new": true,
-   "what": "The Mahj Mood mat collab with Mahjong & Mulligans (golf-themed) drops tonight, Thu 12/17, at 7pm CT / 8pm ET.",
-   "buy": "https://mahjmood.com",
-   "url": "https://mahjmood.com",
-   "source": "IG story",
-   "source_kind": "social",
-   "source_link": "https://www.instagram.com/stories/mahj_mood/",
-   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/mahj-mood-mulligans-collab/story-12-17.png",
-   "history": [
-    {
-     "found": "2026-12-14T12:55",
-     "what": "Mahj Mood teased a collab with Mahjong & Mulligans, a golf-themed design. No name or date yet."
-    }
-   ]
-  },
-  {
-   "partner": true,
-   "urgency": "NOW",
    "found": "2026-12-16T13:45",
    "date": "2026-12-16",
    "day": "Wed 12/16",
@@ -411,22 +387,6 @@
    "img": "https://cdn.shopify.com/s/files/1/0680/9639/3500/files/year-of-the-goat-collection-9280184.jpg?v=1796839935",
    "hidden": true,
    "action": " Dec 9: hidden, duplicate of the coming_soon Year of the Goat row (Tiffany screenshot 11:26am)."
-  },
-  {
-   "partner": true,
-   "found": "2026-12-14T18:35",
-   "urgency": "NOW",
-   "date": "2026-12-16",
-   "day": "Wed 12/16",
-   "time": "Wed 12/16 10am ET",
-   "brand": "Sunday Mahjong",
-   "tag": "tiles",
-   "restock": true,
-   "what": "Small restock of Sunday Blues tiles Wednesday 12/16 at 10am ET. One more restock is planned for late January, then Sunday Blues retires. Set your alarms!",
-   "buy": "https://sundaymahjong.com/products/sunday-blues-tile-set",
-   "url": "https://sundaymahjong.com/products/sunday-blues-tile-set",
-   "source": "brand email",
-   "source_kind": "email"
   },
   {
    "partner": true,
@@ -1060,7 +1020,7 @@
    "what": "Pomélia, a new orchard-inspired tile set ($229), is listed on their site and not yet available to order. Coral-red backs with two blue layers. No date yet.",
    "buy": "https://www.viroramahjong.com/products/pomelia-mahjong-tiles",
    "url": "https://www.instagram.com/reel/DgbkwT1iStF/",
-   "img": "https://cdn.shopify.com/s/files/1/0734/6605/2791/files/20261202104513_11332_242.jpg?v=1796179600",
+   "img": "https://cdn.shopify.com/s/files/1/0734/6605/2791/files/1_e34fd61e-fef6-4648-ac11-9377fa5043f6.jpg?v=1797557118",
    "source": "store + IG reel Tue 12/1",
    "source_kind": "store"
   },
@@ -1251,6 +1211,46 @@
   }
  ],
  "just_dropped": [
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-17T12:55",
+   "date": "2026-12-17",
+   "day": "Thu 12/17",
+   "time": "Out now (dropped Thu 12/17 7pm CT)",
+   "brand": "Mahj Mood",
+   "tag": "mat",
+   "new": true,
+   "what": "The Mahj Mood mat collab with Mahjong & Mulligans (golf-themed) dropped Thu 12/17 at 7pm CT / 8pm ET and is out now.",
+   "buy": "https://mahjmood.com",
+   "url": "https://mahjmood.com",
+   "source": "IG story",
+   "source_kind": "social",
+   "source_link": "https://www.instagram.com/stories/mahj_mood/",
+   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/mahj-mood-mulligans-collab/story-12-17.png",
+   "history": [
+    {
+     "found": "2026-12-14T12:55",
+     "what": "Mahj Mood teased a collab with Mahjong & Mulligans, a golf-themed design. No name or date yet."
+    }
+   ]
+  },
+  {
+   "partner": true,
+   "found": "2026-12-14T18:35",
+   "urgency": "NOW",
+   "date": "2026-12-16",
+   "day": "Wed 12/16",
+   "time": "Restocked Wed 12/16 10am ET",
+   "brand": "Sunday Mahjong",
+   "tag": "tiles",
+   "restock": true,
+   "what": "Sunday Blues tiles restocked Wednesday 12/16 at 10am ET (a small restock). One more restock is planned for late January, then Sunday Blues retires.",
+   "buy": "https://sundaymahjong.com/products/sunday-blues-tile-set",
+   "url": "https://sundaymahjong.com/products/sunday-blues-tile-set",
+   "source": "brand email",
+   "source_kind": "email"
+  },
   {
    "partner": true,
    "urgency": "NOW",
@@ -6652,7 +6652,7 @@
    "brand": "Sweet Jojo Mahjong",
    "partner": true,
    "approved": null,
-   "hidden": false,
+   "hidden": true,
    "tag": "sale",
    "what": "The Mint Green Royal Palm tile set is $199.99 (regularly $249.99), and code MAHJMATCH takes another 10% off, for $179.99. Orders placed by 12/17 arrive before Christmas.",
    "day": "Mon 12/14",
@@ -8137,7 +8137,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-17T18:30",
+ "updated": "2026-12-18T00:10",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
