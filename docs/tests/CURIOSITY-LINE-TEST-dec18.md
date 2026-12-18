@@ -17,3 +17,8 @@ Google baseline: signed-out checks for these 3 from aioCloud (Charleston is in t
 3. Find Your Mat-ch visits (config/fym-tracking.json counter sheet) and Search Console searches for "mahj matchmaker".
 Hold rule: if a brand's rank or AI Overview naming drops and stays down 3 checks in a row with no brand-side cause, undo that page the same day and tell her.
 Never Oh My Mahjong in this test.
+
+## Her guard (Fri Dec 18 12:27pm): the verified line comes first
+"The verified line is the most powerful thing that we have ... we would definitely still prioritize the verified ... the hottest, most direct line to the cart." The test passes ONLY if the code keeps being named (and "verified" keeps being what Google reads); app visits are a bonus, never a trade. The verified sentence was left exactly as it was and still comes first; the new sentence follows it.
+Tightened undo: if MAHJMATCH is named in a brand's AI Overview and then missing in 2 checks in a row (was 3) with no brand-side cause, the old sentence goes back that day.
+Known gaps: (1) the signed-out checks save the Overview's wording only for Oh My Mahjong, so for these 3 we see named / place / rank, not whether Google still says "verified"; (2) Charleston was not named in the AI Overview in any Dec 17 check, so it can show a gain but not a loss there; Mahj Mood + Mac + Miller are checked Wednesdays only.
