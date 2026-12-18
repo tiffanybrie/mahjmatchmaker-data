@@ -26,3 +26,14 @@ Each row: what she saw, why it happened, what Main already did, and what is stil
 
 ## Files
 scripts/checks/wall_patch_check.py, album_no_dates_live.py, hub_no_dates.py; builder/fym_fix_dec18/; scripts/fym/auto/build.py + backs_build.py + RUNBOOK.md ("Her fixes"); scripts/watch/brand_watch_autoadd.py, new_product_ledger.py; scripts/site_brand_watch.py; docs/BRAND-WATCH-RULES.md; site/livepatch/album-flip-dec18/, rainbow-row-dec18/; docs/ANSWERS.md (Dec 18 entries have her words).
+
+## 13. Image sharpness check (Tiffany 6:55am Dec 18: "make sure that our images are sharp")
+Measured with playwright at 2x pixel density, phone 390 and desktop 1512, then looked at by eye. "Soft" = the file has fewer than 1.5 pixels per displayed pixel.
+- **Find Your Mat-ch list thumbnails (mats and tiles): SOFT on desktop.** Stored at about 140 px, shown at 128 px (a 2x screen needs 256). All 36 measured were soft (1.06x). On a phone they show at 90 px (1.5x, borderline). BUILD: store list thumbnails at 280 px or more.
+- **Find Your Mat-ch "Up close" tile photos: soft by measure** (405 to 560 px files shown about 460 px wide; 0.85x to 1.24x). Not yet confirmed by eye. BUILD: use the largest tile photo the store has for this view.
+- Find Your Mat-ch Table view: fine (1000 px shown at about 490).
+- **Mat Gallery: fine.** 1,351 images on desktop; photos are 640 px shown at 278 (2.3x). Only 5 mats have small source photos: Anders Ruff Flora Belle and Floral Trellis Pink (360 px), Amahj Pink Blue + Green and Pink Amahj (640x400 wide shots), Mahj & Moon Lobster Coastal and Palm Tree Retro Tropical (about 530x396). BUILD: re-pull these from the stores at full size.
+- Album pages (Solara, Juniper, Tortoise): grid cards fine. Solara's opened card was loading the 750 px file; Main fixed it (layer @899520dd loads the 1080 px original). Colour-card/moodboard banners are 1500 px shown at 1361 on desktop (1.1x): ask for format=2500w where the original is bigger (Juniper's is 2000).
+- **Home page: the "Discover Top Matches" Amara card is a 362 px file shown 503 px wide: visibly blurry.** The Amara tile pile photo is 617 px shown 618. Both need the full-size originals uploaded.
+- Site-wide banner photo (Mirage_Emerald.webp) is 907 px stretched across 1512: soft, but it sits faded behind text. Low priority; needs a bigger source.
+- Brand Watch and the Match Albums list: no soft images.
