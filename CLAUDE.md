@@ -21,7 +21,7 @@ UNDO: restore this file from docs/archive/CLAUDE-md-2026-12-09.md.
 
 ## Partners and pages
 12. Never drop a partner on your own; partner onboarding is a checklist; code first, then products; her review for new brand pages (L30, 24, 25, 28, 22).
-13. Dates: seven places; no dates outside code pages; sale-time changes always get a revert row (L7, 9, 10). ALBUM PAGES: NO DATES EVER (Tiffany Dec 9 3:10pm, "permanently"): no launch date, year, "available now"/"new album" pill on any album page, SEO or schema; gate scripts/checks/album_launch_wording.py.
+13. Dates: seven places; no dates outside code pages; sale-time changes always get a revert row (L7, 9, 10). ALBUM PAGES: NO DATES EVER (Tiffany Dec 9 3:10pm, "permanently"): no launch date, year, "available now"/"new album" pill on any album page, SEO or schema; gate scripts/checks/album_launch_wording.py. ALBUM PAGES ARE WRITTEN EVERGREEN FROM THE FIRST DRAFT (Tiffany Dec 18 5:45am: "they need to be evergreen. You don't write them with launch notes because you're not going to remember to go back and change them"): no launch note of any kind in the pill, intro, takes, FAQ data or footer (launches, drops, pre-order, sneak peek, coming soon, "plan her table now"). Launch timing lives in Brand Watch and the social posts, never on the album page. Live gate on the front door: scripts/checks/album_no_dates_live.py (reads all live album pages). Her own takes are never reworded.
 14. Brand emails go out from Gmail web only; affiliate outreach has one copy in HQ (L44, 45).
 15. Non-partner brands locked out of Mat Gallery and FYM; no Mahjong Studios mats (L106 to 110).
 

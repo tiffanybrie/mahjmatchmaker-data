@@ -12,7 +12,11 @@ M = r'Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|June?|July?|Aug(?:ust
 PATS = [re.compile(r'\b(?:' + M + r')\.? \d{1,2}(?:st|nd|rd|th)?\b'),
         re.compile(r'(?i)\b(?:launch(?:es|ed|ing)?|drops?|arriv\w+|pre-?orders?|restock\w*|available|coming|live)\b[^<>]{0,40}\b\d{1,2}/\d{1,2}\b'),
         re.compile(r'\b(?:Mon|Tue|Tues|Wed|Thu|Thur|Fri|Sat|Sun)[a-z]*\.?,? \d{1,2}/\d{1,2}\b'),
-        re.compile(r'mm3-launch">[^<]+<'), re.compile(r'\b20(?:2[5-9]|3\d)\b')]
+        re.compile(r'mm3-launch">[^<]+<'), re.compile(r'\b20(?:2[5-9]|3\d)\b'),
+        # EVERGREEN (Tiffany Dec 18 5:45am: "they need to be evergreen. You don't write them with launch notes because
+        # you're not going to remember to go back and change them"): no launch / drop / pre-order / restock timing words at all.
+        re.compile(r'(?i)\b(?:launch(?:es|ed|ing)?|pre-?orders?|preorder\w*|sneak peek|coming soon|(?:drops?|dropping|arriv(?:es|ing)|restocks?|restocking) (?:on |this |next )?(?:mon|tue|wed|thu|fri|sat|sun|\d)\w*|plan (?:her|his|your|their) (?:table|mat) now)\b')]
+# Her own takes are left alone ("latest mat drop", "releasing again soon" are her words, not launch notes).
 def get(path):
     try:
         return urllib.request.urlopen(urllib.request.Request(SITE + path + "?nd=" + str(random.randint(1, 10**9)), headers={"User-Agent": "Mozilla/5.0"}), timeout=40).read().decode("utf-8", "ignore")
@@ -33,7 +37,7 @@ def scan(p):
 with ThreadPoolExecutor(8) as ex: res = list(ex.map(scan, pages))
 unread = [p for p, h in res if h is None]; bad = [(p, h) for p, h in res if h]
 if bad:
-    print("album_no_dates_live: FAIL, %d album page(s) carry a date:" % len(bad))
+    print("album_no_dates_live: FAIL, %d album page(s) carry a date or launch note:" % len(bad))
     for p, h in bad[:12]: print("  %s: %s" % (p, " | ".join(h[:3])[:260]))
     print("  Fix: remove it in the page's code block (Main, her Chrome). Album pages never carry dates."); sys.exit(1)
 if unread: print("album_no_dates_live: NOT READ (%d of %d pages: %s). Not a pass." % (len(unread), len(pages), ", ".join(unread[:4]))); sys.exit(2)
