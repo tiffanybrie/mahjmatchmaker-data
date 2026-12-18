@@ -62,7 +62,7 @@ Tiffany asked on Dec 18 why so many partners have no sales, with a benchmark of 
 | Bird Bam Tiles | 0 | $0.00 | 0 | December 3 | 10% | yes | not checked yet |
 | I Love Mahj | 0 | $0.00 | 0 | December 14 | ? | no | not checked yet |
 | Let's Mahj On | 0 | $0.00 | 0 | December 7 | 10% | no | not checked yet |
-| Mah Jongg Maven | 0 | $0.00 | 0 | December 9 | 5% | no | not checked yet |
+| Mah Jongg Maven | ? (no dashboard to read; she has told us there are sales) | ? | ? | December 9 | 5% | no | not checked yet |
 | Mahjilune | 0 | $0.00 | 0 | December 4 | 10% | no | not checked yet |
 | Mahjong Studios | 0 | $0.00 | 0 | December 4 | 10% | no | not checked yet |
 | Mahjong by SI | 0 | $0.00 | 0 | December 4 | 10% | no | not checked yet |
