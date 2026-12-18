@@ -734,7 +734,8 @@
    "new_proof": {
     "kind": "post",
     "link": "https://www.instagram.com/reel/DhD9FQ6M94Y/"
-   }
+   },
+   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/mah-jongg-maven-raspberry-sparkle/reel-cover-2026-12-17.jpg"
   },
   {
    "partner": true,
@@ -2019,6 +2020,51 @@
  "_order_note": "`order` (Nov 22 2026) sorts brand cards inside a section, low first; items without it are 50 and keep the builder's usual order. Black Friday: 11-19 = MAHJMATCH works on top of the sale, 21-29 = not confirmed yet, 31-39 = the brand has no working MAHJMATCH code yet, 90 = the sale does not stack with MAHJMATCH (bottom). Give every new Black Friday item one of these.",
  "auto": [
   {
+   "date": "2026-12-18",
+   "brand": "Mahjong by SI",
+   "partner": true,
+   "kind": "sale",
+   "what": "We love collaborating with artists and seeing their work become part of your mahjong nights. This Mahjong Monday, we’re celebrating Courtney Malone, a Chattanoo",
+   "url": "https://www.instagram.com/reel/DhGJz6zxaD6/",
+   "src": "instagram"
+  },
+  {
+   "date": "2026-12-18",
+   "brand": "Maison Mahj",
+   "partner": true,
+   "kind": "preorder",
+   "what": "From Parisian afternoons to New York evenings, there is always a seat at our table.\n\nLa Vie en Mahj and Empire State of Mahj make their limited return.\n\nJoin ou",
+   "url": "https://www.instagram.com/p/DhGJr_2j04x/",
+   "src": "instagram"
+  },
+  {
+   "date": "2026-12-18",
+   "brand": "Mac + Miller Mahjong",
+   "partner": true,
+   "kind": "drop date",
+   "what": "A little more fire for your holiday season. 🐉✨\n\nOur beloved Ember Fire is making her return in a beautiful new colorway, Classic Ivory! Featuring a warm ivory f",
+   "url": "https://www.instagram.com/p/DhF_t08T-OK/",
+   "src": "instagram"
+  },
+  {
+   "date": "2026-12-18",
+   "brand": "Sweet Jojo Mahjong",
+   "partner": true,
+   "kind": "preorder",
+   "what": "Still looking for a Christmas gift for your favorite Mahjong player? 🎁 \n\n🎄Order by December 21 at 12 PM EST and select 3-day shipping at checkout for guaranteed",
+   "url": "https://www.instagram.com/p/DhFwBgZIdRo/",
+   "src": "instagram"
+  },
+  {
+   "date": "2026-12-18",
+   "brand": "Mac + Miller Mahjong",
+   "partner": true,
+   "kind": "launch",
+   "what": "2 new listings: Laissez Les Bons Temps Rouler Collection Mahjong Tile Set 2.0; Laissez Les Bons Temps Rouler | Refresh Set",
+   "url": "https://www.macandmillermahjong.com/products/laissez-les-bons-temps-rouler-collection-mahjong-tile-set-copy",
+   "src": "store"
+  },
+  {
    "date": "2026-12-17",
    "brand": "Noli June",
    "partner": true,
@@ -2061,6 +2107,15 @@
    "kind": "launch",
    "what": "The Clubhouse Collection Travel Mahjong Set",
    "url": "https://www.macandmillermahjong.com/products/clubhouse-collection-golf-travel-set",
+   "src": "store"
+  },
+  {
+   "date": "2026-12-17",
+   "brand": "Fait à Main",
+   "partner": true,
+   "kind": "launch",
+   "what": "White Couch Design x Tigre de Tartán Mahjong Mat — Artwork by Luisa Rangel de Alba",
+   "url": "https://www.fait-a-main.com/products/white-couch-design-x-tigre-de-tartan-mahjong-mat-artwork-by-luisa-rangel-de-alba",
    "src": "store"
   },
   {
@@ -2128,20 +2183,20 @@
   },
   {
    "date": "2026-12-15",
-   "brand": "Rebecca Illustrated",
-   "partner": true,
-   "kind": "sale",
-   "what": "Day 4 of our holiday sale is buy one, get one free on watercolor prints! \n\nGive your sister a little piece of the town you grew up in ❤️ send your best friend a",
-   "url": "https://www.instagram.com/p/Dg-McS_jf9J/",
-   "src": "instagram"
-  },
-  {
-   "date": "2026-12-15",
    "brand": "Soirée All Day",
    "partner": true,
    "kind": "sale",
    "what": "A little love for one of my very favorite Lowcountry spots. ❤️\n\nIf you’ve never been to humgrocery in Rockville (on Wadmalaw Island), you’re in for a treat. Thi",
    "url": "https://www.instagram.com/reel/Dg_FkhuPzNa/",
+   "src": "instagram"
+  },
+  {
+   "date": "2026-12-15",
+   "brand": "Rebecca Illustrated",
+   "partner": true,
+   "kind": "sale",
+   "what": "Day 4 of our holiday sale is buy one, get one free on watercolor prints! \n\nGive your sister a little piece of the town you grew up in ❤️ send your best friend a",
+   "url": "https://www.instagram.com/p/Dg-McS_jf9J/",
    "src": "instagram"
   },
   {
@@ -2187,60 +2242,6 @@
    "kind": "drop date",
    "what": "FINAL CHRISTMAS GIVEAWAY ❋💕🧣🎄✨☃️\n\nFor the 12th Day of Christmas, Mah Jongg Maven Gave to Me... Our NEW Pink Leopard Tile Set with Jewel Tone Ink! ✨\n\nTo Enter Th",
    "url": "https://www.instagram.com/p/Dga4cN7MXaW/",
-   "src": "instagram"
-  },
-  {
-   "date": "2026-12-12",
-   "brand": "Rebecca Illustrated",
-   "partner": true,
-   "kind": "sale",
-   "what": "Introducing the Fashionably Late Christmas Sale!\nI was so busy working Black Friday that I forgot to shop myself… anyone else?! In honor of us fashionably late ",
-   "url": "https://www.instagram.com/p/Dg2bu6YndQO/",
-   "src": "instagram"
-  },
-  {
-   "date": "2026-12-12",
-   "brand": "Sweet Jojo Mahjong",
-   "partner": true,
-   "kind": "sale",
-   "what": "🎁 Our Holiday Sale ends tomorrow morning!\n\nThere's still time to pick out a gift for the Mahjong lover on your list. Shop colorful tile sets, matching mats, and",
-   "url": "https://www.instagram.com/p/Dg21XzRT47H/",
-   "src": "instagram"
-  },
-  {
-   "date": "2026-12-12",
-   "brand": "mah jongg maven",
-   "partner": true,
-   "kind": "drop date",
-   "what": "FINAL CHRISTMAS GIVEAWAY\n\nFor the 12th Day of Christmas, Mah Jongg Maven Gave to Me... Our NEW Pink Leopard Tile Set with Jewel Tone Ink!\n\nTo Enter This Giveawa",
-   "url": "https://www.instagram.com/p/Dga4cN7MXaW/",
-   "src": "instagram"
-  },
-  {
-   "date": "2026-12-12",
-   "brand": "rebecca illustrated",
-   "partner": true,
-   "kind": "sale",
-   "what": "Introducing the Fashionably Late Christmas Sale!\nI was so busy working Black Friday that I forgot to shop myself… anyone else?! In honor of fashionably late sho",
-   "url": "https://www.instagram.com/p/Dg2bu6YndQO/",
-   "src": "instagram"
-  },
-  {
-   "date": "2026-12-12",
-   "brand": "sweet jojo mahjong",
-   "partner": true,
-   "kind": "sale",
-   "what": "Our Holiday Sale ends tomorrow morning! There's still time to pick out a gift for the Mahjong lover on your list. Shop colorful tile sets, matching mats, and ac",
-   "url": "https://www.instagram.com/p/Dg21XzRT47H/",
-   "src": "instagram"
-  },
-  {
-   "date": "2026-12-11",
-   "brand": "Charleston Mahjong Club",
-   "partner": true,
-   "kind": "sale",
-   "what": "Day 8: 15% off all mahjong mats, today only.",
-   "url": "https://www.instagram.com/p/DgzlvWgxyeP/",
    "src": "instagram"
   },
   {
@@ -2303,6 +2304,15 @@
    "kind": "sale"
   },
   {
+   "date": "2026-12-18",
+   "brand": "Splash of Color",
+   "partner": true,
+   "kind": "launch",
+   "what": "2 new listings: Posh Poodle Mahjong Mat Sleek Surface; Posh Paws And Pearls Pink Zebra Print American Mahjong Engraved Dog Tiles",
+   "url": "https://splashofcolorco.com/products/posh-poodle-mahjong-mat-sleek-surface",
+   "src": "store"
+  },
+  {
    "date": "2026-12-17",
    "brand": "Splash of Color",
    "partner": true,
@@ -2343,7 +2353,7 @@
    "brand": "Splash of Color",
    "partner": true,
    "kind": "launch",
-   "what": "6 new listings: Paws And Pearls Dog Prints Extended Mahjong Rack Set of 4  Scalloped Magnetic Tile Pusher; Cavalier King Charles Spaniel Posh And Pearls Mahjong Mat Sleek Surface; Cavalier King Charles Spaniel Posh And Pearls Engraved American Mahjong Tiles  4 Layer; Mademoiselle Frenchie Tea And Tiles Mahjong Women's Leather Kiss Lock Coin Purse …",
+   "what": "5 new listings: Paws And Pearls Dog Prints Extended Mahjong Rack Set of 4  Scalloped Magnetic Tile Pusher; Cavalier King Charles Spaniel Posh And Pearls Mahjong Mat Sleek Surface; Cavalier King Charles Spaniel Posh And Pearls Engraved American Mahjong Tiles  4 Layer; Mademoiselle Frenchie Tea, Tiles & Pearls Mahjong  French Bulldog Engraved American Mahjong Tiles  4 Layer …",
    "url": "https://splashofcolorco.com/products/paws-and-pearls-dog-prints-extended-mahjong-rack-set-of-4-scalloped-magnetic-tile-pusher",
    "src": "store"
   },
@@ -2352,7 +2362,7 @@
    "brand": "Splash of Color",
    "partner": true,
    "kind": "launch",
-   "what": "3 new listings: The Palm & Vine Winery Club Mahjong Mat Sleek Surface; The Palm & Vine Club Earthy Botanical Engraved American Mahjong Tiles; Pardon My French Pastries Square Mahjong Tablecloth Dining Cover",
+   "what": "2 new listings: The Palm & Vine Winery Club Mahjong Mat Sleek Surface; The Palm & Vine Club Earthy Botanical Engraved American Mahjong Tiles",
    "url": "https://splashofcolorco.com/products/the-palm-vine-winery-club-mahjong-mat-sleek-surface",
    "src": "store"
   },
@@ -2361,7 +2371,7 @@
    "brand": "Splash of Color",
    "partner": true,
    "kind": "launch",
-   "what": "7 new listings: Posh Paws And Pearls Puppy Love American Mahjong Engraved Tiles  4Layer; Whimsy Wild Bougie Bird Kisses Mahjong Mat Sleek Surface; Bougie Bird Kisses Trendy Puppy American Engraved Mahjong Tiles  4 Layer; Posh Paws And Pearls Puppy Love Mahjong Mat Sleek Surface …",
+   "what": "Posh Paws And Pearls Puppy Love American Mahjong Engraved Tiles  4Layer",
    "url": "https://splashofcolorco.com/products/posh-paws-and-pearls-puppy-love-american-mahjong-engraved-tiles-4layer",
    "src": "store"
   }
@@ -2377,9 +2387,9 @@
   "Bougie Mahjong",
   "Piper Chase Studios"
  ],
- "updatedAt": "2026-12-18T18:29:26+00:00",
+ "updatedAt": "2026-12-18T18:31:59+00:00",
  "sources": {
   "store_run": "2026-12-18T18:24:21+00:00",
-  "ig_run": "2026-12-18T14:26:27.575258+00:00"
+  "ig_run": "2026-12-18T18:29:26.058396+00:00"
  }
 }

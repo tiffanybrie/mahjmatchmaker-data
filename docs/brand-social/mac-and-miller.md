@@ -1,6 +1,7 @@
 # Mac + Miller Mahjong (@macmillermahjong): what they're pushing on Instagram
 Newest first. Read before featuring this brand (FYM-REEL-RULES rule 12). Prune items older than ~6 weeks.
 
+- 2026-12-18: email confirms Ember Fire Classic Ivory drops Sat 12/19 at 10 AM CT; orders this weekend ship before holiday break. IG post also gives Dec 22 and Jan 3 dates (holiday break / Golden Heirloom travel hope).
 - 2026-12-17: Brand email: Ember Fire is back with a fresh face, Classic Ivory faces + traditional dragons drop Sat 12/19; first look at Mardi Gras 2.0. Classic Ivory listing already on store (not yet available).
 - Nov 8: holiday styling reel; Red, White & Blues + Verdant Fortune tile sets in stock (https://www.instagram.com/reel/DffHl5sRLzd/). Nothing new; Golden Heirloom still waiting on tiles + racks.
 - Nov 7 12:05pm ET (email): 'The Dreamer's Holiday Gift Guide is here' newsletter (HTML-only; no new product named in the text).

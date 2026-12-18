@@ -1,6 +1,7 @@
 # Virora Mahjong (@viroramahjongofficial): what they're pushing on Instagram
 Newest first. Read before featuring this brand (FYM-REEL-RULES rule 12). Prune items older than ~6 weeks.
 
+- 2026-12-18: Floréa tiles (Purple, 4 layers) back in stock (store diff). Pomélia launch Sun 12/20 5pm PST unchanged.
 - 2026-12-18: IG reel Thu 12/17: Pomélia tiles launch in stock Sun 12/20 at 5pm PST (comment 'Pomélia' for the link) https://www.instagram.com/reel/DhEicEZnP5R/. Store 12/18: Jade Green racks + Tinselle Emerald Green back in stock; Pomélia still 'Coming Soon'.
 - 2026-12-15: IG reel: Aperisse, Nacrine, Citrelia mats in stock Wed 12/16 5pm PT, alongside Pearl White + Jade Green magnetic racks. https://www.instagram.com/reel/Dg-hCnjCYNQ/
 - Nov 10 8:00pm ET: 'Lilacée - Yellow is back in stock!' (in stock & ready to ship; comment 'Lilacée' for the link) (https://www.instagram.com/p/DflQEDBD3je/). Store Nov 11 9:40am ET: yellow-lilacee in stock; Tinselle Emerald in stock; Nivalee Emerald pre-order SOLD OUT; Nivalee Glacier Blue available; Ruby still sold out.
