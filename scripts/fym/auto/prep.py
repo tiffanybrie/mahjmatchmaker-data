@@ -63,6 +63,7 @@ for coll in ('mats', 'tiles', 'racks'):
 RULES = jload(REPO + 'scripts/fym/auto/rules.json')
 SKIP = re.compile(RULES['skip_regex'], re.I)
 CARRY = jload(REPO + 'config/fym-auto-carry.json', {}) or {}
+DUPES = jload(REPO + 'config/fym-auto-dupes.json', {}) or {}   # QA-found same-design duplicates (build.py)
 since = sys.argv[sys.argv.index('--since') + 1] if '--since' in sys.argv else ST.get('next_since') or RULES['first_since']
 def kind_of(title, ptype, tags):
     t = (title + ' | ' + (ptype or '')).lower()
@@ -123,6 +124,7 @@ def card_rows(hh, tpl, p, why_forced=None):
     if re.search(r'coming[ -]soon', title + ' ' + p['handle'], re.I) and not avail: held.append('not on sale yet (coming soon)')
     if not imgs: held.append('no product photo in the store')
     dup = next((NAMES[bb].get(nname(title)) for bb in [tpl['bn']] + RULES.get('same_catalog', {}).get(tpl['bn'], []) if NAMES[bb].get(nname(title))), None)
+    if f"{hh}/{p['handle'].lower()}" in DUPES: held.append('already in the app (same design, ' + DUPES[f"{hh}/{p['handle'].lower()}"][:60] + ')')
     if dup and len(nname(title)) > 3: held.append('already in the app under another listing (' + dup + ')')
     opt = next((o for o in p.get('options') or [] if re.search(r'colou?r|design|pattern|style|print|theme', o.get('name', ''), re.I)), None)
     vimgs = {}

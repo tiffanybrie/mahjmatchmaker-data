@@ -401,13 +401,18 @@ jsave(W + '/summary.json', SUM)
 # every row here whatever its date; a row leaves once the product is in the app (prep skips products already in the app).
 CARRY = REPO + 'config/fym-auto-carry.json'
 carry = jload(CARRY, {}) or {}
+DUPES = REPO + 'config/fym-auto-dupes.json'; dupes = jload(DUPES, {}) or {}
 for grp in ('held', 'rejected'):
     for h in SUM[grp]:
         if grp == 'held' and 'big-brand limit' not in h['why']: continue
         m = re.match(r'https?://(?:www\.)?([^/]+)/products/([^/?#]+)', h['url'])
-        if m: carry[f"{m.group(1)}/{m.group(2).lower()}"] = {'why': h['why'][:120], 'since': SUM.get('date') or NEWV}
+        if not m: continue
+        k_ = f"{m.group(1)}/{m.group(2).lower()}"
+        if grp == 'rejected' and re.search(r'same artwork|same design|already in the app|version of', h['why'], re.I):
+            dupes[k_] = h['why'][:160]; carry.pop(k_, None); continue   # a duplicate never comes back (Dec 18)
+        carry[k_] = {'why': h['why'][:120], 'since': SUM.get('date') or NEWV}
 for a in SUM['added']:
     carry.pop(re.sub(r'^www\.', '', a['key']).lower(), None)
-jsave(CARRY, carry)
+jsave(CARRY, carry); jsave(DUPES, dupes)
 s_ = state(); s_.update(built=NEWV, folder=FOLD, tag=TAG, pin=PIN, raw=RAW, built_at=now().isoformat(timespec='seconds')); save_state(s_)
 print(f"BUILT {NEWV} ({FOLD}): added {SUM['counts']}, rejected {len(SUM['rejected'])}, held {len(SUM['held'])}, stock {SUM.get('stock_counts')}, new photos {len(CHUNK)}")
