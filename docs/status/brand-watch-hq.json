@@ -580,7 +580,6 @@
    "what": "Mahj Manor tiles and a book-lovers set called Plot Twist were previewed in Mahj Mood's Stories. No dates yet.",
    "buy": "https://mahjmood.com",
    "url": "https://mahjmood.com",
-   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/mahj-mood-mahj-manor/story-teaser-2026-12-12.png",
    "source": "IG story Fri 12/11",
    "source_kind": "social",
    "source_link": "https://www.instagram.com/stories/mahj_mood/",
@@ -588,28 +587,8 @@
     "kind": "story",
     "link": "https://www.instagram.com/stories/mahj_mood/",
     "screenshot": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/mahj-mood-mahj-manor/story-teaser-2026-12-12.png"
-   }
-  },
-  {
-   "partner": true,
-   "found": "2026-12-14T18:35",
-   "urgency": "SOON",
-   "date": "2026-12-18",
-   "day": "Fri 12/18",
-   "time": "Fri 12/18 1:30pm CT (Collector's List access)",
-   "brand": "Maison Mahj",
-   "tag": "tiles",
-   "new": true,
-   "what": "Two Around the World destinations, Paris (La Vie en Mahj) and New York (Empire State of Mahj), are returning together in a limited Collector Event. Collector's List access opens Fri 12/18 at 1:30pm CT, then public access. New York is expected to ship in February 2027 and Paris in March 2027.",
-   "buy": "https://www.maisonmahj.com/collections/maison-mahj",
-   "url": "https://www.instagram.com/reel/Dg-YtlZTUXq/",
-   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/maison-mahj-paris-nyc/paris-and-new-york.jpg",
-   "source": "brand email + IG",
-   "source_kind": "email",
-   "new_proof": {
-    "kind": "post",
-    "link": "https://www.instagram.com/reel/Dg-YtlZTUXq/"
-   }
+   },
+   "img_note": "story screenshot showed Instagram UI; text-only until a clean photo"
   },
   {
    "partner": true,
@@ -713,9 +692,90 @@
    "source": "IG story",
    "source_kind": "social",
    "source_link": "https://www.instagram.com/stories/sunday_mahjong/"
+  },
+  {
+   "partner": true,
+   "urgency": "LATER",
+   "found": "2026-12-18T18:30",
+   "brand": "Mac + Miller Mahjong",
+   "what": "The Moonstone tile set is on its way. No date or price yet.",
+   "tag": "tiles",
+   "date": null,
+   "day": "No date yet",
+   "time": "",
+   "url": "https://www.instagram.com/p/DhF_t08T-OK/",
+   "source": "https://www.instagram.com/p/DhF_t08T-OK/",
+   "source_kind": "social",
+   "new": true,
+   "buy": "https://www.macandmillermahjong.com"
   }
  ],
  "just_dropped": [
+  {
+   "partner": true,
+   "found": "2026-12-14T18:35",
+   "urgency": "NOW",
+   "date": "2026-12-18",
+   "day": "Fri 12/18",
+   "time": "Out now",
+   "brand": "Maison Mahj",
+   "tag": "tiles",
+   "new": true,
+   "what": "Collector's List early preorder access for La Vie en Mahj (Paris) and Empire State of Mahj (New York) is out now, opened Fri 12/18 at 1:30pm CT. Public access follows. New York is expected to ship in February 2027 and Paris in March 2027.",
+   "buy": "https://www.maisonmahj.com/collections/maison-mahj",
+   "url": "https://www.instagram.com/reel/Dg-YtlZTUXq/",
+   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/maison-mahj-paris-nyc/paris-and-new-york.jpg",
+   "source": "brand email + IG",
+   "source_kind": "email",
+   "new_proof": {
+    "kind": "brand post/email",
+    "dates": {
+     "x": "2026-12-18"
+    }
+   },
+   "restock": false,
+   "history": [
+    {
+     "found": "2026-12-18T09:40",
+     "what": "Collector's List access opens Fri 12/18 at 1:30pm CT."
+    },
+    {
+     "found": "2026-12-18T09:40",
+     "what": "Collector's List access opens Fri 12/18 at 1:30pm CT."
+    }
+   ]
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-18T18:24",
+   "date": "2026-12-18",
+   "day": "Fri 12/18",
+   "time": "LIVE now",
+   "brand": "Noli June",
+   "what": "New tile sets on their site: The Paris Jet Set in Ladurée Green and French Lavender, plus the Limited Edition Chinoiserie Set in Blue Jadeite ($479).",
+   "tag": "tiles",
+   "new": true,
+   "buy": "https://nolijune.com/products/the-paris-jet-set-mahjong-tiles-laduree-green",
+   "url": "https://nolijune.com/products/the-paris-jet-set-mahjong-tiles-laduree-green",
+   "img": "https://cdn.shopify.com/s/files/1/1035/9898/1201/files/Southern_Sparrow-Paris_Safari_Sets-7.jpg?v=1797632111",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "brand_watch_autoadd (store read, no judgement step)",
+   "handles": [
+    "the-paris-jet-set-mahjong-tiles-laduree-green",
+    "the-paris-jet-set-mahjong-tiles-french-lavender",
+    "limited-edition-the-chinoiserie-set-mahjong-tiles-blue-jadeite"
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "the-paris-jet-set-mahjong-tiles-laduree-green": "2026-12-18",
+     "the-paris-jet-set-mahjong-tiles-french-lavender": "2026-12-18",
+     "limited-edition-the-chinoiserie-set-mahjong-tiles-blue-jadeite": "2026-12-18"
+    }
+   }
+  },
   {
    "partner": true,
    "urgency": "NOW",
@@ -2001,7 +2061,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-18T13:40",
+ "updated": "2026-12-18T18:40",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
@@ -2030,24 +2090,6 @@
   },
   {
    "date": "2026-12-18",
-   "brand": "Maison Mahj",
-   "partner": true,
-   "kind": "preorder",
-   "what": "From Parisian afternoons to New York evenings, there is always a seat at our table.\n\nLa Vie en Mahj and Empire State of Mahj make their limited return.\n\nJoin ou",
-   "url": "https://www.instagram.com/p/DhGJr_2j04x/",
-   "src": "instagram"
-  },
-  {
-   "date": "2026-12-18",
-   "brand": "Mac + Miller Mahjong",
-   "partner": true,
-   "kind": "drop date",
-   "what": "A little more fire for your holiday season. 🐉✨\n\nOur beloved Ember Fire is making her return in a beautiful new colorway, Classic Ivory! Featuring a warm ivory f",
-   "url": "https://www.instagram.com/p/DhF_t08T-OK/",
-   "src": "instagram"
-  },
-  {
-   "date": "2026-12-18",
    "brand": "Sweet Jojo Mahjong",
    "partner": true,
    "kind": "preorder",
@@ -2063,24 +2105,6 @@
    "what": "2 new listings: Laissez Les Bons Temps Rouler Collection Mahjong Tile Set 2.0; Laissez Les Bons Temps Rouler | Refresh Set",
    "url": "https://www.macandmillermahjong.com/products/laissez-les-bons-temps-rouler-collection-mahjong-tile-set-copy",
    "src": "store"
-  },
-  {
-   "date": "2026-12-17",
-   "brand": "Noli June",
-   "partner": true,
-   "kind": "sale",
-   "what": "Mat: Sue Held Court in the Sunroom🀄️\nComment “39” and I’ll send you a special promo code treat for our newest collection 🔗 \n\nTiles: tylermahjclub 😍\n.\n.\n.\n\n#mahj",
-   "url": "https://www.instagram.com/reel/DhDg5b_zLtk/",
-   "src": "instagram"
-  },
-  {
-   "date": "2026-12-17",
-   "brand": "Maison Mahj",
-   "partner": true,
-   "kind": "preorder",
-   "what": "A New York state of mahj.\n\nEmpire State of Mahj makes a limited return. Inspired by the city that never sleeps, made for the tables you never want to leave.\n\nAv",
-   "url": "https://www.instagram.com/p/DhDUPz2j9FP/",
-   "src": "instagram"
   },
   {
    "date": "2026-12-17",
@@ -2116,15 +2140,6 @@
    "kind": "launch",
    "what": "White Couch Design x Tigre de Tartán Mahjong Mat — Artwork by Luisa Rangel de Alba",
    "url": "https://www.fait-a-main.com/products/white-couch-design-x-tigre-de-tartan-mahjong-mat-artwork-by-luisa-rangel-de-alba",
-   "src": "store"
-  },
-  {
-   "date": "2026-12-17",
-   "brand": "Noli June",
-   "partner": true,
-   "kind": "launch",
-   "what": "The Country Club Set – Mahjong Tiles: Winning White",
-   "url": "https://nolijune.com/products/the-country-club-set-mahjong-tiles-winning-white",
    "src": "store"
   },
   {
@@ -2242,6 +2257,51 @@
    "kind": "drop date",
    "what": "FINAL CHRISTMAS GIVEAWAY ❋💕🧣🎄✨☃️\n\nFor the 12th Day of Christmas, Mah Jongg Maven Gave to Me... Our NEW Pink Leopard Tile Set with Jewel Tone Ink! ✨\n\nTo Enter Th",
    "url": "https://www.instagram.com/p/Dga4cN7MXaW/",
+   "src": "instagram"
+  },
+  {
+   "date": "2026-12-12",
+   "brand": "Rebecca Illustrated",
+   "partner": true,
+   "kind": "sale",
+   "what": "Introducing the Fashionably Late Christmas Sale!\nI was so busy working Black Friday that I forgot to shop myself… anyone else?! In honor of us fashionably late ",
+   "url": "https://www.instagram.com/p/Dg2bu6YndQO/",
+   "src": "instagram"
+  },
+  {
+   "date": "2026-12-12",
+   "brand": "Sweet Jojo Mahjong",
+   "partner": true,
+   "kind": "sale",
+   "what": "🎁 Our Holiday Sale ends tomorrow morning!\n\nThere's still time to pick out a gift for the Mahjong lover on your list. Shop colorful tile sets, matching mats, and",
+   "url": "https://www.instagram.com/p/Dg21XzRT47H/",
+   "src": "instagram"
+  },
+  {
+   "date": "2026-12-12",
+   "brand": "mah jongg maven",
+   "partner": true,
+   "kind": "drop date",
+   "what": "FINAL CHRISTMAS GIVEAWAY\n\nFor the 12th Day of Christmas, Mah Jongg Maven Gave to Me... Our NEW Pink Leopard Tile Set with Jewel Tone Ink!\n\nTo Enter This Giveawa",
+   "url": "https://www.instagram.com/p/Dga4cN7MXaW/",
+   "src": "instagram"
+  },
+  {
+   "date": "2026-12-12",
+   "brand": "rebecca illustrated",
+   "partner": true,
+   "kind": "sale",
+   "what": "Introducing the Fashionably Late Christmas Sale!\nI was so busy working Black Friday that I forgot to shop myself… anyone else?! In honor of fashionably late sho",
+   "url": "https://www.instagram.com/p/Dg2bu6YndQO/",
+   "src": "instagram"
+  },
+  {
+   "date": "2026-12-12",
+   "brand": "sweet jojo mahjong",
+   "partner": true,
+   "kind": "sale",
+   "what": "Our Holiday Sale ends tomorrow morning! There's still time to pick out a gift for the Mahjong lover on your list. Shop colorful tile sets, matching mats, and ac",
+   "url": "https://www.instagram.com/p/Dg21XzRT47H/",
    "src": "instagram"
   },
   {
@@ -2365,15 +2425,6 @@
    "what": "2 new listings: The Palm & Vine Winery Club Mahjong Mat Sleek Surface; The Palm & Vine Club Earthy Botanical Engraved American Mahjong Tiles",
    "url": "https://splashofcolorco.com/products/the-palm-vine-winery-club-mahjong-mat-sleek-surface",
    "src": "store"
-  },
-  {
-   "date": "2026-12-11",
-   "brand": "Splash of Color",
-   "partner": true,
-   "kind": "launch",
-   "what": "Posh Paws And Pearls Puppy Love American Mahjong Engraved Tiles  4Layer",
-   "url": "https://splashofcolorco.com/products/posh-paws-and-pearls-puppy-love-american-mahjong-engraved-tiles-4layer",
-   "src": "store"
   }
  ],
  "np_brands": [
@@ -2387,9 +2438,9 @@
   "Bougie Mahjong",
   "Piper Chase Studios"
  ],
- "updatedAt": "2026-12-18T18:31:59+00:00",
+ "updatedAt": "2026-12-18T23:28:27+00:00",
  "sources": {
-  "store_run": "2026-12-18T18:24:21+00:00",
-  "ig_run": "2026-12-18T18:29:26.058396+00:00"
+  "store_run": "2026-12-18T23:24:23+00:00",
+  "ig_run": "2026-12-18T23:25:44.135198+00:00"
  }
 }

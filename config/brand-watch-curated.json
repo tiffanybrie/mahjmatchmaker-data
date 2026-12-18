@@ -1245,7 +1245,6 @@
    "what": "Mahj Manor tiles and a book-lovers set called Plot Twist were previewed in Mahj Mood's Stories. No dates yet.",
    "buy": "https://mahjmood.com",
    "url": "https://mahjmood.com",
-   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/mahj-mood-mahj-manor/story-teaser-2026-12-12.png",
    "source": "IG story Fri 12/11",
    "source_kind": "social",
    "source_link": "https://www.instagram.com/stories/mahj_mood/",
@@ -1253,28 +1252,8 @@
     "kind": "story",
     "link": "https://www.instagram.com/stories/mahj_mood/",
     "screenshot": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/mahj-mood-mahj-manor/story-teaser-2026-12-12.png"
-   }
-  },
-  {
-   "partner": true,
-   "found": "2026-12-14T18:35",
-   "urgency": "SOON",
-   "date": "2026-12-18",
-   "day": "Fri 12/18",
-   "time": "Fri 12/18 1:30pm CT (Collector's List access)",
-   "brand": "Maison Mahj",
-   "tag": "tiles",
-   "new": true,
-   "what": "Two Around the World destinations, Paris (La Vie en Mahj) and New York (Empire State of Mahj), are returning together in a limited Collector Event. Collector's List access opens Fri 12/18 at 1:30pm CT, then public access. New York is expected to ship in February 2027 and Paris in March 2027.",
-   "buy": "https://www.maisonmahj.com/collections/maison-mahj",
-   "url": "https://www.instagram.com/reel/Dg-YtlZTUXq/",
-   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/maison-mahj-paris-nyc/paris-and-new-york.jpg",
-   "source": "brand email + IG",
-   "source_kind": "email",
-   "new_proof": {
-    "kind": "post",
-    "link": "https://www.instagram.com/reel/Dg-YtlZTUXq/"
-   }
+   },
+   "img_note": "story screenshot showed Instagram UI; text-only until a clean photo"
   },
   {
    "partner": true,
@@ -1379,9 +1358,90 @@
    "source_kind": "social",
    "source_link": "https://www.instagram.com/stories/sunday_mahjong/",
    "action": "IG story Tue 12/15 ~6pm ET (repost of too_many_tiles)."
+  },
+  {
+   "partner": true,
+   "urgency": "LATER",
+   "found": "2026-12-18T18:30",
+   "brand": "Mac + Miller Mahjong",
+   "what": "The Moonstone tile set is on its way. No date or price yet.",
+   "tag": "tiles",
+   "date": null,
+   "day": "No date yet",
+   "time": "",
+   "url": "https://www.instagram.com/p/DhF_t08T-OK/",
+   "source": "https://www.instagram.com/p/DhF_t08T-OK/",
+   "source_kind": "social",
+   "new": true,
+   "buy": "https://www.macandmillermahjong.com"
   }
  ],
  "just_dropped": [
+  {
+   "partner": true,
+   "found": "2026-12-14T18:35",
+   "urgency": "NOW",
+   "date": "2026-12-18",
+   "day": "Fri 12/18",
+   "time": "Out now",
+   "brand": "Maison Mahj",
+   "tag": "tiles",
+   "new": true,
+   "what": "Collector's List early preorder access for La Vie en Mahj (Paris) and Empire State of Mahj (New York) is out now, opened Fri 12/18 at 1:30pm CT. Public access follows. New York is expected to ship in February 2027 and Paris in March 2027.",
+   "buy": "https://www.maisonmahj.com/collections/maison-mahj",
+   "url": "https://www.instagram.com/reel/Dg-YtlZTUXq/",
+   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/maison-mahj-paris-nyc/paris-and-new-york.jpg",
+   "source": "brand email + IG",
+   "source_kind": "email",
+   "new_proof": {
+    "kind": "brand post/email",
+    "dates": {
+     "x": "2026-12-18"
+    }
+   },
+   "restock": false,
+   "history": [
+    {
+     "found": "2026-12-18T09:40",
+     "what": "Collector's List access opens Fri 12/18 at 1:30pm CT."
+    },
+    {
+     "found": "2026-12-18T09:40",
+     "what": "Collector's List access opens Fri 12/18 at 1:30pm CT."
+    }
+   ]
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-18T18:24",
+   "date": "2026-12-18",
+   "day": "Fri 12/18",
+   "time": "LIVE now",
+   "brand": "Noli June",
+   "what": "New tile sets on their site: The Paris Jet Set in Ladurée Green and French Lavender, plus the Limited Edition Chinoiserie Set in Blue Jadeite ($479).",
+   "tag": "tiles",
+   "new": true,
+   "buy": "https://nolijune.com/products/the-paris-jet-set-mahjong-tiles-laduree-green",
+   "url": "https://nolijune.com/products/the-paris-jet-set-mahjong-tiles-laduree-green",
+   "img": "https://cdn.shopify.com/s/files/1/1035/9898/1201/files/Southern_Sparrow-Paris_Safari_Sets-7.jpg?v=1797632111",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "brand_watch_autoadd (store read, no judgement step)",
+   "handles": [
+    "the-paris-jet-set-mahjong-tiles-laduree-green",
+    "the-paris-jet-set-mahjong-tiles-french-lavender",
+    "limited-edition-the-chinoiserie-set-mahjong-tiles-blue-jadeite"
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "the-paris-jet-set-mahjong-tiles-laduree-green": "2026-12-18",
+     "the-paris-jet-set-mahjong-tiles-french-lavender": "2026-12-18",
+     "limited-edition-the-chinoiserie-set-mahjong-tiles-blue-jadeite": "2026-12-18"
+    }
+   }
+  },
   {
    "partner": true,
    "urgency": "NOW",
@@ -9517,7 +9577,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-18T13:40",
+ "updated": "2026-12-18T18:40",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
