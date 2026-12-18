@@ -151,6 +151,7 @@ class _P(_HP):
     def handle_starttag(s,t,a): s.n += t=='div'
     def handle_endtag(s,t): s.n -= t=='div'
 _p=_P(); _p.feed(out); assert _p.n == 0, ('unbalanced divs', _p.n)  # Nov 23: a missing </div> swallowed the page's button block and hid the whole album
+import sys as _s_eg; _s_eg.path.insert(0, R + 'scripts/albums'); import evergreen as _eg; _eg.guard(out, ())   # Dec 18: album pages are evergreen, refused at build time
 open(HERE + 'deco-indigo-codeblock.html', 'w').write(out)
 urls = sorted(set(re.findall(r'https://cdn\.jsdelivr\.net/gh/[^"\s)]+', out)))
 open(HERE + 'urls.txt', 'w').write('\n'.join(urls) + '\n')

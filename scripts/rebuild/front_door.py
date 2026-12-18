@@ -15,6 +15,7 @@ nofaq = [l for l in rows if re.search(r"\|\s*-\s*\|\s*\w+\s*\|[^|]*\|$", l)]
 slots = run("indexing_slots.py").stdout.splitlines()[0]
 hub = (subprocess.run([sys.executable,str(R/"scripts/checks/hub_no_dates.py")],capture_output=True,text=True,cwd=R).stdout.strip().splitlines() or ["hub_no_dates: no output"])[0]
 alb = (subprocess.run([sys.executable,str(R/"scripts/checks/album_no_dates_live.py")],capture_output=True,text=True,cwd=R).stdout.strip().splitlines() or ["album_no_dates_live: no output"])[0]
+albg = (subprocess.run([sys.executable,str(R/"scripts/checks/album_builders_guarded.py")],capture_output=True,text=True,cwd=R).stdout.strip().splitlines() or ["ALBUM BUILDERS: no output"])[0]
 def money_line():
     try:
         rep = sorted((R/"docs/reports/google-revenue").glob("20*.md"))[-1]
@@ -29,7 +30,7 @@ f"Code pages: {len(rows)} live in the partner ledger; {len(nofaq)} without a FAQ
 f"Products: {prod[1] if prod else '?'} unfinished older than 24h (product ledger).",
 slots.replace("Indexing slots at","Indexing:"),
 "Codes list page: " + hub.replace("hub_no_dates: ",""),
-"Album pages: " + alb.replace("album_no_dates_live: ",""),
+"Album pages: " + alb.replace("album_no_dates_live: ","") + " | " + albg,
 "Everything else lives in the ledgers, not here."]
 if "--no-write" not in sys.argv: (R/"docs/rebuild/front-door-draft.md").write_text("\n".join(L)+"\n")
 print("\n".join(L))

@@ -4,16 +4,18 @@ For every frozen-backlog set of the named brands (config/fym-backs-exceptions.js
 own product (/products/<handle>.json) and draws one contact sheet per set: $WORK/backs/sheets/<slug>.jpg, photos labelled a, b, c ...
 Full-size photos: $WORK/backs/img/<slug>/<letter>.jpg. List: $WORK/backs/cands.json.
 The photo check (subagents, BACKS-CHECK-BRIEF.md) then writes $WORK/backs/decisions/<slug>.json; backs_build.py cuts the patches.
-Usage: python3 scripts/fym/auto/backs_prep.py <live index.html> "Brand A" "Brand B" ..."""
+Usage: python3 scripts/fym/auto/backs_prep.py <live index.html> "Brand A" "Brand B" ...   |   <live index.html> slug:<slug> slug:<slug> ... (re-cut)"""
 import os, sys, json, io, string
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import *
 from PIL import Image, ImageDraw
 
 idx, brands = sys.argv[1], set(sys.argv[2:])
+RECUT = [x for x in sys.argv[2:] if x.startswith('slug:')]   # re-cut named sets (bad patches), backlog or not: slug:<slug> ...
 B = WORK + '/backs'; os.makedirs(B + '/sheets', exist_ok=True); os.makedirs(B + '/decisions', exist_ok=True)
 EXC = jload(REPO + 'config/fym-backs-exceptions.json'); BL = EXC['backlog']
 h, i, end, D = load(idx); SETS = {s['slug']: s for s in D['sets']}
+if RECUT: BL = {x[5:]: {'brand': SETS[x[5:]]['maker'], 'name': SETS[x[5:]]['name']} for x in RECUT}; brands = {v['brand'] for v in BL.values()}
 LET = string.ascii_lowercase
 out = []
 for slug, b in BL.items():

@@ -173,6 +173,7 @@ _txt = ' '.join(_H.unescape(re.sub(r'<[^>]+>', ' ', re.sub(r'<style.*?</style>',
 _hit = next((m for m in _ns['PAT'].finditer(_txt)), None)
 assert not _hit, ('DATE / LAUNCH WORDING on the album page (Tiffany Dec 9: never)', _txt[max(0, _hit.start() - 60):_hit.end() + 30])
 assert 'mm3-launch' not in out
+import sys as _s_eg; _s_eg.path.insert(0, R + 'scripts/albums'); import evergreen as _eg; _eg.guard(out, ('December 1994',))   # Dec 18: album pages are evergreen, refused at build time
 open(HERE + 'year-of-the-goat-codeblock.html', 'w').write(out)
 urls = sorted(set(re.findall(r'https://cdn\.jsdelivr\.net/gh/[^"\s)]+', out)))
 open(HERE + 'urls.txt', 'w').write('\n'.join(urls) + '\n')

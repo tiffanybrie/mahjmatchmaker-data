@@ -28,6 +28,9 @@ For each set:
 3. CHECK YOUR CROP before you write it:
    `python3 -I -c "import sys;from PIL import Image;p,l,s=sys.argv[1:4];b=[float(x) for x in s.split(',')];im=Image.open(f'/tmp/fymauto/backs/img/{p}/{l}.jpg');W,H=im.size;c=im.crop((int(b[0]*W),int(b[1]*H),int(b[2]*W),int(b[3]*H)));c.save(f'/tmp/fymauto/backs/preview-{p}.png');print(c.size)" <slug> <letter> x0,y0,x1,y1`
    then open `/tmp/fymauto/backs/preview-<slug>.png` with Read. It must show only tile backs. Fix and re-check until it does.
+   Then run the machine check the build uses: `python3 /tmp/sw2/scripts/checks/wall_patch_check.py /tmp/fymauto/backs/preview-<slug>.png`.
+   BAD on a crop with a seam, gap, face or second tile: fix the box. BAD only because one back carries a busy print (florals,
+   glitter, confetti): keep the box and say "busy print, one back" in "note" (the run looks and records it by eye).
 4. If no photo shows the backs well enough (none at all, too small, blurred, or always mixed with faces), write the "none" form
    with the honest reason. Never guess, never pick a similar colour from a mat or box.
 

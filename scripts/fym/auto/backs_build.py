@@ -21,12 +21,15 @@ CANDS = {r['slug']: r for r in jload(BK + '/cands.json')}
 B = D['tv']['backs']; done, excs, refused = [], [], []
 for f in sorted(glob.glob(BK + '/decisions/*.json')):
     d = jload(f); sl = d['slug']; r = CANDS.get(sl)
-    if sl not in EXC['backlog'] or sl not in B or not r: refused.append(f'{sl}: not a backlog set in this build'); continue
+    recut = sl not in EXC['backlog']   # a re-cut of a bad patch (Dec 18): file gets a new name so old removal scripts cannot match it
+    if sl not in B or not r: refused.append(f'{sl}: not a tile set in this build'); continue
+    fn = f'patch-{sl}-r{NUM}.webp' if recut else f'patch-{sl}.webp'
     name = f"{r['brand']} {r['name']}"
     if d.get('none'):
         why = d.get('why') or ''
         if len(why) < 12: refused.append(f'{sl}: none without a reason'); continue
         EXC['exceptions'][sl] = {'reason': why, 'by': 'Table view walls backlog ' + LABEL, 'date': TODAY}
+        if recut: B[sl].pop('p', None)   # a bad patch with no clean replacement goes back to the plain colour
         excs.append({'slug': sl, 'name': name, 'why': why})
     elif d.get('boxes'):   # four single backs -> 2x2 feathered sheet (the Nov 20 method), 300x400
         sys.path.insert(0, REPO + 'builder/table_view'); from patch_sheet_nov20 import sheet
@@ -38,7 +41,7 @@ for f in sorted(glob.glob(BK + '/decisions/*.json')):
         if _why:
             import io as _io; _b = _io.BytesIO(); p.save(_b, 'WEBP', quality=82)
             if not _wpc.passed_by_eye(sl, _b.getvalue()): refused.append(f'{sl}: sheet {_why}'); continue
-        p.save(f'{OUT}/{TAG}/patch-{sl}.webp', 'WEBP', quality=82); B[sl]['p'] = PIN + f'{TAG}/patch-{sl}.webp'
+        p.save(f'{OUT}/{TAG}/{fn}', 'WEBP', quality=82); B[sl]['p'] = PIN + f'{TAG}/{fn}'
         done.append({'slug': sl, 'name': name, 'photo': d['photo'], 'size': list(p.size), 'look': d.get('look', ''), 'src': r['photos'][ord(d['photo']) - 97]['src']})
     else:
         im = Image.open(f"{BK}/img/{sl}/{d['photo']}.jpg").convert('RGB'); x0, y0, x1, y1 = d['box']
@@ -52,9 +55,10 @@ for f in sorted(glob.glob(BK + '/decisions/*.json')):
             if not _wpc.passed_by_eye(sl, _b.getvalue()): refused.append(f'{sl}: {_why} (if it IS one busy tile back, look and record it in config/fym-wall-patch-ok.json)'); continue
         k = min(1.0, 400 / max(p.size)); k = min(1.0, max(k, 120 / min(p.size)))   # longest side 400, shortest never under 120
         if k < 1: p = p.resize((round(p.width * k), round(p.height * k)), Image.LANCZOS)
-        p.save(f'{OUT}/{TAG}/patch-{sl}.webp', 'WEBP', quality=82); B[sl]['p'] = PIN + f'{TAG}/patch-{sl}.webp'
+        p.save(f'{OUT}/{TAG}/{fn}', 'WEBP', quality=82); B[sl]['p'] = PIN + f'{TAG}/{fn}'
         done.append({'slug': sl, 'name': name, 'photo': d['photo'], 'size': list(p.size), 'look': d.get('look', ''), 'src': r['photos'][ord(d['photo']) - 97]['src']})
-    EXC['backlog'].pop(sl)
+    EXC['backlog'].pop(sl, None)
+    if recut and not d.get('none'): EXC['exceptions'].pop(sl, None)   # re-cut: the 'patch removed' exception is no longer needed
 if refused: sys.exit('BACKS BUILD REFUSED (nothing written):\n  ' + '\n  '.join(refused))
 h = h.replace(f'Find Your Mat-ch {OLDV}', f'Find Your Mat-ch {NEWV}')
 open(OUT + '/index.html', 'w', encoding='utf-8').write(dump(h, i, end, D))

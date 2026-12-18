@@ -109,6 +109,7 @@ body = (
 out = BG + css + body + lb
 bad = [m.start() for m in re.finditer(r'(?i)juniper', out)]
 assert not bad, out[bad[0] - 80:bad[0] + 80]
+import sys as _s_eg; _s_eg.path.insert(0, R + 'scripts/albums'); import evergreen as _eg; _eg.guard(out, ())   # Dec 18: album pages are evergreen, refused at build time
 open(HERE + 'deco-lagoon-codeblock.html', 'w').write(out)
 urls = sorted(set(re.findall(r'https://cdn\.jsdelivr\.net/gh/[^"\s)]+', out)))
 open(HERE + 'urls.txt', 'w').write('\n'.join(urls) + '\n')

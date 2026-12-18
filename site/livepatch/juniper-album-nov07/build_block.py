@@ -105,6 +105,7 @@ body = (
  '<p class="mm3-foot">Juniper launches November 11 at Oh My Mahjong. Save with code <strong>MAHJMATCH</strong>. Browse more <a href="/mahjong-tile-matches">tile match albums</a> or see our <a href="/mahjong-discount-codes">mahjong discount codes</a>.</p></div>')
 out = BG + css + body + lb
 assert 'papaya' not in out.lower().replace('papaya-spritz-album', ''), [m.start() for m in re.finditer('apaya', out)][:5]
+import sys as _s_eg; _s_eg.path.insert(0, R + 'scripts/albums'); import evergreen as _eg; _eg.guard(out, ())   # Dec 18: album pages are evergreen, refused at build time
 open(HERE + 'juniper-codeblock.html', 'w').write(out)
 urls = sorted(set(re.findall(r'https://cdn\.jsdelivr\.net/gh/[^"\s)]+', out)))
 open(HERE + 'urls.txt', 'w').write('\n'.join(urls) + '\n')
