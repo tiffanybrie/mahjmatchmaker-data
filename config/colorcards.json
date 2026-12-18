@@ -2287,6 +2287,80 @@
    "shop_m": "Shop Year of the Goat · Oh My Mahjong",
    "draft": "Dec 9 2026 10:55pm (Main): faces by k-means on OMM's Tile_Yoga_a layout shot (nothing recoloured); oak back measured on OMM's single wood tile. Tiffany Dec 9: reads like Love Shack Fancy pinks/purples + Taylor, Luminaire, Lilac Soiree, Gemma; oak pulls goldenrod. Dec 10 (round 1 review): tile racks MFM Macaron Purple + Miss Mahjong Cornflower Blue Scalloped; green re-measured from the green dragon (#879b65).",
    "mats_note": "Dec 10: her first 3 (final order, review v577): Year of the Goat, Anastasia, Flor de Oro (her_order_check)"
+  },
+  "tortoise": {
+   "name": "Tortoise",
+   "col": "#a6531c",
+   "brand": "Bam Bird Boutique",
+   "sub": "The Classic set · tortoiseshell backs",
+   "backs": [
+    [
+     "TORTOISE",
+     "#7a3410",
+     "solid back"
+    ],
+    [
+     "WHITE",
+     "#f4f2ec",
+     "face"
+    ]
+   ],
+   "faces": [
+    [
+     "MAGENTA",
+     "#c2185b"
+    ],
+    [
+     "OLIVE",
+     "#4a6b2a"
+    ],
+    [
+     "CHARTREUSE",
+     "#c4cc1f"
+    ],
+    [
+     "PURPLE",
+     "#5e3a87"
+    ],
+    [
+     "CORNFLOWER",
+     "#5b8ac9"
+    ],
+    [
+     "SKY BLUE",
+     "#a9cbe6"
+    ],
+    [
+     "PINK",
+     "#f0b2d4"
+    ]
+   ],
+   "racks": [
+    "Bam Bird Boutique Lucite Tortoise",
+    "Peace Love Mahjong Oak"
+   ],
+   "rack_imgs": {
+    "Bam Bird Boutique Lucite Tortoise": "assets/racks/card/bam-bird-boutique-lucite-tortoise.png",
+    "Peace Love Mahjong Oak": "assets/racks/card/peace-love-mahjong-oak.png"
+   },
+   "tile": "assets/tiles/v94/bam-bird-classic-tortoise-split.jpg",
+   "tag": [
+    "Classic tortoise backs meet",
+    "lanterns, fans & lotus blooms."
+   ],
+   "mats": [
+    "Elysium",
+    "Jade",
+    "Astor"
+   ],
+   "mat_imgs": {
+    "Elysium": "assets/colorcards/deco/mats/oh-my-mahjong-elysium.jpg",
+    "Jade": "assets/colorcards/deco/mats/oh-my-mahjong-jade.jpg",
+    "Astor": "assets/colorcards/deco/mats/oh-my-mahjong-astor.jpg"
+   },
+   "shop": "Shop Tortoise · Bam Bird Boutique",
+   "shop_m": "Shop Tortoise · Bam Bird Boutique",
+   "racks_note": "Tiffany Dec 18 5:47/5:58/5:59am + 11:09am: Bam Bird Lucite Tortoise racks are the first pick for Classic Tortoise; drop Oh My Mahjong Tortoise Shell; Middle & Main Hawksbill out. Faces, backs and top mats carried from the approved v4 card."
   }
  },
  "_note_oct19_catchup": "Oct 19 catch-up: shangri-la, lilac-soiree, preppy-soiree, spring-love, sunday-tile-set got mat_imgs/rack_imgs and were rendered with the existing style. They use 'tag' (factual). When Tiffany approves the Papaya profile_line style, add profile_line to each set and re-run build.py <key>; nothing else changes."
