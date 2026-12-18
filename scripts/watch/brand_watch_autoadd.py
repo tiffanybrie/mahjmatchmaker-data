@@ -40,8 +40,17 @@ for r in L.get('recent', []) + [e for e in L.get('events', []) if e.get('ev') ==
     # Dec 5 2026: a handle the watcher sees for the first time is NOT a new product when the store published it long ago
     # (the Dec 5 classifier fix made 20+ old 'Classic' / 'with bag' listings visible and autoadd wrote 6 false 'New on their site' rows).
     _pub = next((v.get(r.get('handle'), {}) for v in _SNAP.values() if isinstance(v, dict) and r.get('handle') in v), {})
-    _pd = (_pub.get('published') or _pub.get('created') or '')[:10]
-    if _pd and _pd < cut: continue
+    # Dec 18 2026 (Tiffany 6:10am: "You've got to be able to understand the difference between something that's new and something that's a
+    # restock"): NEW must be proven. Take the EARLIEST of the store's created / published dates; if the snapshot has neither, ask the store.
+    # Old or still undated = not written as new (a restock line is the partner watch's own judgement step, with the word restock in it).
+    _ds = [x[:10] for x in (_pub.get('published'), _pub.get('created')) if x]
+    if not _ds:
+        try:
+            import urllib.request as _ur
+            _pj = json.loads(_ur.urlopen(_ur.Request(r['url'].split('?')[0].rstrip('/') + '.json', headers={'User-Agent': 'Mozilla/5.0'}), timeout=20).read())['product']
+            _ds = [x[:10] for x in (_pj.get('published_at'), _pj.get('created_at')) if x]
+        except Exception: _ds = []
+    if not _ds or min(_ds) < cut: continue
     if any(x['handle'] == r['handle'] for x in by.get(r['brand'], [])): continue
     by.setdefault(r['brand'], []).append(r)
 added = []

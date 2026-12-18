@@ -189,6 +189,9 @@ def OLDLISTING(x):   # Dec 5 (Tiffany 4:31pm): OMM's Clear Acrylic racks (listed
     c, pub = _dates(x); f = (x.get('found') or x.get('date') or '')[:10]
     if not f: return False
     age = lambda t: (datetime.date.fromisoformat(f) - datetime.date.fromisoformat(t)).days if t else -1
+    # Dec 18 (Tiffany 6:10am, Bespoke Dragon Periwinkle: "You've got to stop putting restocks into the new section. That kills us."):
+    # a store-watcher line we CANNOT date (no created / published date in the snapshot) is never called new. New has to be proven.
+    if _AUTO.search(x['what']) and not c and not pub: return True
     return bool(_AUTO.search(x['what'])) and (age(pub) > 21 or age(c) > 21)   # hand-written lines carry `restock` themselves
 RESTOCK = lambda x: not x.get('force_new') and (bool(x.get('restock')) or OLDLISTING(x) or bool(re.search(r'back in stock|\brestock', x['what'], re.I)) or (not x.get('new') and bool(re.search(r'\bback\b|coming back', x['what'], re.I))))   # Dec 8: 'back in stock' in the words is a restock even if the watcher flagged it new
 # Dec 8 (Tiffany 12:46pm: "Stop saying new when it's not new. New is new... A restock is a restock"): an item the page treats as a
