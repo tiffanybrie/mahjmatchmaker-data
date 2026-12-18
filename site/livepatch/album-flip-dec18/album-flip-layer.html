@@ -1,0 +1,93 @@
+<!-- ALBUM-FLIP-DEC18 START: album page = a gallery of cards you flip through (Tiffany Dec 18 2026 6:08am + 6:10am, phone and desktop). One appended layer; every card, link and take stays in the page HTML. UNDO: delete from this line to ALBUM-FLIP-DEC18 END. -->
+<style>
+.afx-on .mm3-grid{display:grid!important;grid-template-columns:repeat(5,minmax(0,1fr))!important;gap:12px!important}
+.afx-on .mm3-grid .mm3-c{margin:0!important;padding:0!important;border:0!important;background:none!important;box-shadow:none!important;cursor:pointer;position:relative;min-width:0}
+.afx-on .mm3-grid .mm3-c figcaption,.afx-on .mm3-grid .mm3-pin{display:none!important}
+.afx-on .mm3-grid .mm3-im{margin:0!important}
+.afx-on .mm3-grid .mm3-im img{width:100%!important;height:auto!important;aspect-ratio:4/5;object-fit:cover;border-radius:10px;display:block}
+.afx-on .mm3-grid .mm3-c.afx-cur img{outline:4px solid #1f3b6b;outline-offset:-1px}
+.afx-num{position:absolute;left:7px;top:7px;background:rgba(255,255,255,.88);border-radius:999px;font:700 11px/1 Bitter,Georgia,serif;padding:4px 7px;color:#1f3b6b;z-index:1}
+.afx-go{display:flex;justify-content:center;margin:6px 0 14px}
+.afx-go button,.afx-shop{background:#1f3b6b;color:#fff!important;border:0;border-radius:999px;padding:12px 22px;font:700 15px/1.2 Bitter,Georgia,serif;cursor:pointer;text-decoration:none!important;display:block;text-align:center}
+.afx-v{position:fixed;z-index:99990;background:#fff;color:#1f3b6b;font-family:Bitter,Georgia,serif;display:none;flex-direction:column}
+.afx-v.on{display:flex}
+.afx-bar{display:flex;align-items:center;gap:10px;padding:10px 14px;font-size:14px;border-bottom:1px solid #eee7dc;flex:0 0 auto}
+.afx-bar b{flex:1;text-align:center}
+.afx-bar button{background:none;border:0;font:400 14px Bitter,Georgia,serif;color:#1f3b6b;cursor:pointer;padding:6px 4px}
+.afx-bar .afx-x{font-size:20px;line-height:1}
+.afx-body{flex:1 1 auto;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:10px 14px 16px}
+.afx-big{position:relative}
+.afx-big img{width:100%;height:auto;border-radius:14px;display:block}
+.afx-ar{position:absolute;top:45%;width:38px;height:38px;border-radius:50%;border:0;background:rgba(255,255,255,.92);box-shadow:0 2px 8px rgba(0,0,0,.25);font:700 24px/34px Bitter,Georgia,serif;color:#1f3b6b;cursor:pointer;padding:0}
+.afx-ar.l{left:8px}.afx-ar.r{right:8px}
+.afx-v h3{font-family:Caprasimo,"Abril Fatface",Georgia,serif;font-weight:400;font-size:22px;line-height:1.15;margin:12px 0 0;color:#1f3b6b}
+.afx-by{margin:3px 0 10px;font-size:14px;color:#5a6a8a}.afx-by a{color:inherit}
+.afx-rk{font-size:13px;line-height:1.5;margin:10px 0 0;color:#3d4f73}.afx-rk a{color:#1f3b6b}
+.afx-rk.cl{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.afx-more{background:none;border:0;padding:2px 0;font:700 12.5px Bitter,Georgia,serif;color:#1f3b6b;text-decoration:underline;cursor:pointer}
+.afx-why{margin-top:10px;border-top:1px solid #e6e0d6;padding-top:8px}
+.afx-why button{background:none;border:0;padding:4px 0;font:700 12px Bitter,Georgia,serif;letter-spacing:.08em;text-transform:uppercase;color:#c2547a;cursor:pointer}
+.afx-why div{display:none;font-size:14px;line-height:1.5;color:#2c3e63;margin-top:4px}
+.afx-why.open div{display:block}.afx-why div p{margin:0 0 8px}
+.afx-strip{flex:0 0 auto;display:flex;gap:6px;overflow-x:auto;padding:8px 10px calc(10px + env(safe-area-inset-bottom));border-top:1px solid #eee7dc;background:#fff}
+.afx-strip img{width:46px;height:58px;object-fit:cover;border-radius:6px;opacity:.5;flex:0 0 auto;cursor:pointer}
+.afx-strip img.on{opacity:1;outline:2.5px solid #1f3b6b}
+@media(max-width:760px){
+.afx-on .mm3-hero{display:grid!important;grid-template-columns:108px minmax(0,1fr)!important;gap:14px!important;align-items:start!important;text-align:left!important;padding-top:14px!important;padding-bottom:6px!important}
+.afx-on .mm3-hero-img{margin:0!important;width:108px!important;max-width:none!important}
+.afx-on .mm3-hero-img img{width:108px!important;height:135px!important;object-fit:cover!important;border-radius:12px!important;box-shadow:none!important}
+.afx-on .mm3-hero-t{text-align:left!important;padding:0!important}
+.afx-on .mm3-hero h1{font-size:25px!important;line-height:1.08!important;text-align:left!important;margin:2px 0 6px!important}
+.afx-on .mm3-hero .mm3-kicker{text-align:left!important;margin:0!important}
+.afx-on .mm3-hero .mm3-intro{grid-column:1/-1}
+.afx-on .mm3-hero .mm3-intro p{font-size:14.5px!important;line-height:1.4!important;text-align:left!important;margin:0 0 8px!important}
+.afx-on .mm3-hero .mm3-cta{text-align:left!important}
+.afx-on .mm3-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:6px!important}
+.afx-on .mm3-grid .mm3-im img{border-radius:8px}
+.afx-v{left:0;top:0;right:0;bottom:0}
+html.afx-lock,html.afx-lock body{overflow:hidden!important}
+}
+@media(min-width:761px){
+.afx-v{top:0;right:0;bottom:0;width:440px;border-left:1px solid #e6e0d6;box-shadow:-10px 0 30px rgba(0,0,0,.10)}
+.afx-strip{display:none}
+.afx-open .mm3{margin-right:440px!important;max-width:none!important}
+.afx-open .mm3-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+.afx-big img{max-height:46vh;width:auto;max-width:100%;margin:0 auto}
+}
+</style>
+<script>(function(){function go(){try{
+var root=document.querySelector('.mm3');if(!root||root.classList.contains('afx-on'))return;
+var figs=[].slice.call(root.querySelectorAll('.mm3-grid figure.mm3-c'));if(figs.length<6)return;
+var C=figs.map(function(f,i){var im=f.querySelector('.mm3-im img'),q=function(s){return f.querySelector(s)};
+ var b=document.createElement('i');b.className='afx-num';b.textContent=i+1;f.insertBefore(b,f.firstChild);
+ return{f:f,src:im?(im.currentSrc||im.src||im.getAttribute('data-src')):'',alt:im?im.alt:'',h:q('h3')?q('h3').textContent:'',by:q('.mm3-by')?q('.mm3-by').innerHTML:'',btn:q('.mm3-btn'),rk:q('.mm3-rk')?q('.mm3-rk').innerHTML:'',take:q('.mm3-take')?q('.mm3-take').innerHTML:''}});
+var HF='';try{var hh=root.querySelector('h1,h2');if(hh)HF=getComputedStyle(hh).fontFamily}catch(e){}
+var N=C.length,cur=-1,ph=function(){return window.matchMedia('(max-width:760px)').matches};
+var v=document.createElement('div');v.className='afx-v';v.setAttribute('role','dialog');v.setAttribute('aria-label','Album card');
+v.innerHTML='<div class="afx-bar"><button type="button" class="afx-all">\u2039 All '+N+'</button><button type="button" class="afx-p">\u2039 Prev</button><b></b><button type="button" class="afx-n">Next \u203a</button><button type="button" class="afx-x" aria-label="Close">\u2715</button></div><div class="afx-body"><div class="afx-big"><img alt=""><button type="button" class="afx-ar l" aria-label="Previous card">\u2039</button><button type="button" class="afx-ar r" aria-label="Next card">\u203a</button></div><h3></h3><p class="afx-by"></p><a class="afx-shop" target="_blank" rel="sponsored noopener"></a><div class="afx-rk cl"></div><button type="button" class="afx-more">See all racks</button><div class="afx-why"><button type="button">Why it matches \u25be</button><div></div></div></div><div class="afx-strip"></div>';
+document.body.appendChild(v);if(HF)v.querySelector('h3').style.fontFamily=HF;
+var $=function(s){return v.querySelector(s)},strip=$('.afx-strip');
+C.forEach(function(c,i){var t=document.createElement('img');t.loading='lazy';t.src=c.src;t.alt='';t.addEventListener('click',function(){show(i)});strip.appendChild(t)});
+function show(i){i=(i+N)%N;if(cur>=0)C[cur].f.classList.remove('afx-cur');cur=i;var c=C[i];c.f.classList.add('afx-cur');
+ $('.afx-big img').src=c.src;$('.afx-big img').alt=c.alt;$('.afx-bar b').textContent=(i+1)+' of '+N;$('h3').textContent=c.h;$('.afx-by').innerHTML=c.by;
+ var s=$('.afx-shop');if(c.btn){s.style.display='';s.href=c.btn.href;s.textContent=c.btn.textContent.replace(/\s+/g,' ').trim()+' \u00b7 code MAHJMATCH'}else s.style.display='none';
+ var rk=$('.afx-rk');rk.innerHTML=c.rk;rk.classList.add('cl');rk.style.display=c.rk?'':'none';var more=$('.afx-more');more.style.display='none';
+ if(c.rk)setTimeout(function(){more.style.display=rk.scrollHeight>rk.clientHeight+4?'':'none'},0);
+ var w=$('.afx-why');w.classList.remove('open');w.style.display=c.take?'':'none';w.querySelector('div').innerHTML=c.take;w.querySelector('button').textContent='Why it matches \u25be';
+ [].forEach.call(strip.children,function(t,k){t.classList.toggle('on',k===i)});var on=strip.children[i];if(on&&strip.offsetParent)strip.scrollLeft=on.offsetLeft-strip.clientWidth/2+24;
+ $('.afx-body').scrollTop=0;v.classList.add('on');document.documentElement.classList.add('afx-open');if(ph())document.documentElement.classList.add('afx-lock');
+ else if(c.f.scrollIntoView){var r=c.f.getBoundingClientRect();if(r.top<0||r.bottom>window.innerHeight)c.f.scrollIntoView({block:'center'})}}
+function close(){v.classList.remove('on');document.documentElement.classList.remove('afx-open','afx-lock');if(cur>=0){var f=C[cur].f;f.classList.remove('afx-cur');if(f.scrollIntoView)f.scrollIntoView({block:'center'})}cur=-1}
+$('.afx-more').addEventListener('click',function(){$('.afx-rk').classList.remove('cl');this.style.display='none'});
+$('.afx-why button').addEventListener('click',function(){var w=$('.afx-why'),o=w.classList.toggle('open');this.textContent='Why it matches '+(o?'\u25b4':'\u25be');if(o)w.scrollIntoView({block:'nearest'})});
+$('.afx-x').addEventListener('click',close);$('.afx-all').addEventListener('click',close);
+[['.afx-p',-1],['.afx-n',1],['.afx-ar.l',-1],['.afx-ar.r',1]].forEach(function(a){$(a[0]).addEventListener('click',function(){show(cur+a[1])})});
+document.addEventListener('keydown',function(e){if(cur<0)return;if(e.key==='ArrowRight')show(cur+1);else if(e.key==='ArrowLeft')show(cur-1);else if(e.key==='Escape')close()});
+var x0=null,y0=0,big=$('.afx-body');big.addEventListener('touchstart',function(e){x0=e.touches[0].clientX;y0=e.touches[0].clientY},{passive:true});
+big.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0,dy=e.changedTouches[0].clientY-y0;x0=null;if(Math.abs(dx)>50&&Math.abs(dx)>1.5*Math.abs(dy))show(cur+(dx<0?1:-1))},{passive:true});
+C.forEach(function(c,i){c.f.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();show(i)},true)});
+var g=root.querySelector('.mm3-grid'),btn=document.createElement('div');btn.className='afx-go';btn.innerHTML='<button type="button">Flip through all '+N+' \u203a</button>';btn.firstChild.addEventListener('click',function(){show(0)});g.parentNode.insertBefore(btn,g);
+root.classList.add('afx-on');
+}catch(e){}}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();window.addEventListener('mercury:load',go);})();</script>
+<!-- ALBUM-FLIP-DEC18 END -->
