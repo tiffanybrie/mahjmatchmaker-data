@@ -1,0 +1,68 @@
+{
+ "run": "stories 2026-12-18 ~12:50am ET (scheduled 8:37pm ET Thu 12/17, fired late)",
+ "handles_checked": 14,
+ "brands": [
+  "Oh My Mahjong",
+  "Bam Bird Boutique",
+  "Miss Mahjong",
+  "My Fair Mahjong",
+  "Bespoke Mahjong",
+  "Anders Ruff",
+  "Peace Love Mahjong",
+  "Bird & Bamboo",
+  "Mahj Mood",
+  "Mini Mahjer",
+  "Charleston Mahjong Club",
+  "Britt Mills",
+  "Mac + Miller Mahjong",
+  "Maison Mahj"
+ ],
+ "with_stories": [
+  "ohmymahjong",
+  "bambirdboutique",
+  "missmahjongofficial",
+  "myfairmahjong",
+  "bespoke_mahjong",
+  "andersruffdesignco",
+  "peacelovemahjong",
+  "bird_and_bamboo",
+  "mahj_mood",
+  "brittmillsdesign",
+  "macmillermahjong",
+  "maisonmahj"
+ ],
+ "no_story": [
+  "minimahjer",
+  "charlestonmahjongclub"
+ ],
+ "frames_read": 58,
+ "finds": [
+  {
+   "brand": "Bam Bird Boutique",
+   "what": "Wooden Mahjong Rack & Pusher Set in 10 colors incl. Periwinkle ($90); Periwinkle racks in story",
+   "type": "new item",
+   "stock": "not confirmed"
+  },
+  {
+   "brand": "Britt Mills",
+   "what": "Lola neoprene mat restock Fri 12/18 10am ET",
+   "type": "update of existing item (added time)"
+  },
+  {
+   "brand": "Mac + Miller Mahjong",
+   "what": "Clubhouse travel tiles: page live, sign-ups open",
+   "type": "update of existing item"
+  }
+ ],
+ "already_logged": [
+  "Mahj Mood Opaline racks Fri 12/18 10am CT",
+  "Mahj Mood x Mulligans mat (name Hydrangea Harbor $70 added to text)",
+  "Maison Mahj NYC/Paris Collector's List",
+  "Mahj Mood ivory tiles poll"
+ ],
+ "unclear_not_logged": [
+  "Oh My Mahjong 'SHOP NEW MATS' frame with no names/dates; OMM app 'Download' frames"
+ ],
+ "skipped": "customer reposts, BTS, gift guide (Bam Bird travel items), Peace Love dark green racks repost, B&B repost with another account's code",
+ "notes": "No NOW push sent: rules 00000 (Nov 12, binding) bar per-item NOW pushes; finds are in Brand Watch + sheet. No screenshots saved (Bam Bird uses store product photo; Clubhouse update has no photo). Viewing stories marks them seen by the brands as @mahjmatchmaker (unavoidable)."
+}

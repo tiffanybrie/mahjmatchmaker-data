@@ -5,18 +5,25 @@
   {
    "partner": true,
    "urgency": "NOW",
-   "found": "2026-12-17T13:40",
+   "found": "2026-12-18T00:58",
    "date": "2026-12-18",
    "day": "Fri 12/18",
-   "time": "Fri 12/18 (no time given)",
+   "time": "Fri 12/18 10am ET",
    "brand": "Britt Mills",
    "tag": "mat",
    "restock": true,
-   "what": "Neoprene mat restock Friday 12/18. Britt Mills' email previews which designs are in it.",
+   "what": "The Lola neoprene mat restocks Friday 12/18 at 10am ET. Britt Mills' email previews which other designs are in the restock.",
    "buy": "https://brittmillsdesign.com/collections/neoprene-mahjong-mats",
    "url": "https://brittmillsdesign.com/collections/neoprene-mahjong-mats",
-   "source": "Britt Mills email Thu 12/17 1:45pm ET",
-   "source_kind": "email"
+   "source": "IG story Thu 12/17 (+ email)",
+   "source_kind": "social",
+   "history": [
+    {
+     "found": "2026-12-17T13:40",
+     "what": "Neoprene mat restock Friday 12/18. Britt Mills' email previews which designs are in it."
+    }
+   ],
+   "source_link": "https://www.instagram.com/stories/brittmillsdesign/"
   },
   {
    "partner": true,
@@ -934,15 +941,22 @@
    "date": null,
    "brand": "Mac + Miller Mahjong",
    "partner": true,
-   "what": "The Clubhouse, a new travel tile set, is aiming for February 2027.",
+   "what": "The Clubhouse, a new travel tile set, now has its page live with sign-ups open (Mac + Miller posted it Thu 12/17 night). Still aiming for February 2027.",
    "tag": "tiles",
    "new": true,
    "urgency": "LATER",
    "buy": "https://www.macandmillermahjong.com",
    "url": "https://www.instagram.com/reel/Df4iOFxTk85/",
-   "found": "2026-11-19T13:40",
-   "source": "IG reel Wed 11/18",
-   "source_kind": "social"
+   "found": "2026-12-18T00:58",
+   "source": "IG story Thu 12/17",
+   "source_kind": "social",
+   "history": [
+    {
+     "found": "2026-11-19T13:40",
+     "what": "The Clubhouse, a new travel tile set, is aiming for February 2027."
+    }
+   ],
+   "source_link": "https://www.instagram.com/stories/macmillermahjong/"
   },
   {
    "date": "",
@@ -1214,6 +1228,24 @@
   {
    "partner": true,
    "urgency": "NOW",
+   "found": "2026-12-18T00:58",
+   "date": "2026-12-17",
+   "day": "Thu 12/17",
+   "time": "Listed Thu 12/17 (late evening CT)",
+   "brand": "Bam Bird Boutique",
+   "tag": "racks",
+   "new": true,
+   "what": "The Wooden Mahjong Rack & Pusher Set is listed in 10 colors, including Periwinkle, Lagoon, Dusty Lilac and Indigo ($90). Bam Bird featured the Periwinkle racks in their Thursday story.",
+   "buy": "https://bambirdboutique.com/products/wooden-mahjong-rack-pusher-set",
+   "url": "https://bambirdboutique.com/products/wooden-mahjong-rack-pusher-set",
+   "img": "https://cdn.shopify.com/s/files/1/0783/7237/2789/files/Untitled_design_5_bcefc1ad-6ba1-4999-9405-53d12ee6efe5.png?v=1791555508",
+   "source": "IG story Thu 12/17 + store check",
+   "source_kind": "social",
+   "source_link": "https://www.instagram.com/stories/bambirdboutique/"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
    "found": "2026-12-17T12:55",
    "date": "2026-12-17",
    "day": "Thu 12/17",
@@ -1221,7 +1253,7 @@
    "brand": "Mahj Mood",
    "tag": "mat",
    "new": true,
-   "what": "The Mahj Mood mat collab with Mahjong & Mulligans (golf-themed) dropped Thu 12/17 at 7pm CT / 8pm ET and is out now.",
+   "what": "The Hydrangea Harbor mat ($70), Mahj Mood's collab with Mahjong & Mulligans, dropped Thu 12/17 at 7pm CT / 8pm ET and is out now.",
    "buy": "https://mahjmood.com",
    "url": "https://mahjmood.com",
    "source": "IG story",
@@ -8137,7 +8169,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-18T00:10",
+ "updated": "2026-12-18T00:58",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
