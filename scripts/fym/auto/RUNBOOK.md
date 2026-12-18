@@ -57,6 +57,14 @@ how the app looks or works. A change to the app's look or behaviour is not this 
 6. Write docs/status/fym-auto.json every run, shipped or not: {date, live_before, live_after, added counts, stock counts, held, rejected,
    blocked: null | "<reason>"}. The rebuild sweep's proof-of-run table goes red when it is older than 30 h.
 
+## Her fixes (ride the next release; this job does not write them)
+build.py applies each script listed in its "HER FIXES" block to the new index before the gate. Each is something Tiffany asked for in her own
+words, written and tested by Main, idempotent. A line "HER FIX NOT APPLIED" never blocks the release: ship the products and put that line in
+docs/status/fym-auto.json `blocked` so Main hears it.
+- builder/fym_fix_dec18/tilerack12526.py (Tiffany Dec 18 5:47am): Classic Tortoise and East Meets West Tortoise Shell (Bam Bird Boutique)
+  suggest Bam Bird Boutique Lucite - Tortoise racks first on every mat ("it should be our first pick. And it is my pick").
+  QA: on either tile set, the first card's racks are the Bam Bird tortoise racks.
+
 ## Nothing new
 If prep finds no candidate and no stock change: no release. Write docs/status/fym-auto.json with `"nothing new"` and stop.
 
