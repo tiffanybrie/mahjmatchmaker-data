@@ -108,3 +108,8 @@ Test a discount code. Type a password. Solve a CAPTCHA. Make a second request fo
 - WAITING (Main, Fri Dec 18 2026 ~11:30am ET, her Chrome): /glitterville-mahjong-tile-matches. REAL EDIT saved: album flip-through layout layer (@899520dd). Saved, NOT requested.
 - WAITING (Main, Fri Dec 18 2026 11:35am ET, her Chrome): /deco-lagoon-mahjong-tile-matches. REAL EDIT saved: colour card repinned to 8125ef12a (her mat order). Saved, NOT requested (one submission per page per day: merge with its earlier waiting line).
 - WAITING (Main, Fri Dec 18 2026 12:25pm ET, her Chrome): /tortoise-mahjong-tile-matches. REAL EDIT saved: 32 cards rebuilt with Bam Bird Lucite Tortoise racks, rack captions (Hawksbill out, OMM Tortoise Shell off 13 cards), new colour card, album flip-through layer. Saved, NOT requested.
+- WAITING (Main, Fri Dec 18 2026 1:20pm ET, her Chrome): /willow-mahjong-tile-matches. REAL EDIT saved: OMM lookbook table photo added to At The Table. Saved, NOT requested.
+- WAITING (Main, Fri Dec 18 2026 1:20pm ET, her Chrome): /jasmine-mahjong-tile-matches. REAL EDIT saved: OMM lookbook table photo added to At The Table. Saved, NOT requested.
+- WAITING (Main, Fri Dec 18 2026 1:20pm ET, her Chrome): /glow-wild-mahjong-tile-matches. REAL EDIT saved: OMM lookbook table photo added to At The Table. Saved, NOT requested.
+- WAITING (Main, Fri Dec 18 2026 1:20pm ET, her Chrome): /solara-mahjong-tile-matches. REAL EDIT saved: OMM lookbook table photo added to At The Table. Saved, NOT requested.
+- WAITING (Main, Fri Dec 18 2026 1:20pm ET, her Chrome): /moonlight-mahjong-tile-matches. REAL EDIT saved: OMM lookbook table photo added to At The Table. Saved, NOT requested.
