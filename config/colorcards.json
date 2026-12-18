@@ -1111,8 +1111,8 @@
    ],
    "mats": [
     "Gilded Peacock",
-    "Deco Dragon (Mulberry)",
-    "Crane Cloud"
+    "Deco Deep & Gold (Pattern Side)",
+    "Deco Dragon (Mulberry)"
    ],
    "mat_imgs": {
     "Gilded Peacock": "assets/colorcards/deco/mats/bougie-mahjong-gilded-peacock.jpg",
@@ -1228,7 +1228,8 @@
     "Blue Blooms": "assets/albums/deco-indigo/adds/peace-love-mahjong-blue-blooms.jpg",
     "Blue Stripes": "assets/albums/deco-indigo/adds/peace-love-mahjong-blue-stripes.jpg",
     "Snowflake Reindeer Lodge Double-Sided Leatherette": "assets/colorcards/deco/mats/mahjong-register-snowflake-reindeer-lodge-double-sided-leatherette.jpg",
-    "Love & Light": "assets/colorcards/deco/mats/peace-love-mahjong-love-and-light.jpg"
+    "Love & Light": "assets/colorcards/deco/mats/peace-love-mahjong-love-and-light.jpg",
+    "Deco Deep & Gold (Pattern Side)": "assets/colorcards/deco/mats/the-mahjong-house-deco-deep-gold-pattern.jpg"
    },
    "shop": "Shop Deco · Bam Bird Boutique",
    "shop_m": "Shop Deco · Bam Bird Boutique",
@@ -1256,7 +1257,10 @@
    "_photos": "Nov 7 late (Tiffany 11:47pm 'find the correct shot', never recolour): tile photo = the FYM faces|backs split (approved Oct 25). Cover = backs-only shot: listing img 7 BamBird_40K_and_Christmas_-102.jpg (variant Lagoon / Lucite Display Box)",
    "_nov08": "Tiffany Nov 8 review: top 3 = Reba, Viola (moved up at her ask), Deco Dragon (Mulberry); TNT recs lead the album itself.",
    "_nov26": "Tiffany Nov 26: the Colors and Racks (tile edit) card shows 4 racks: Lagoon Wood, Mulberry Wood, Indigo, Walnut. Per-card MATCH THE TILES stays Lagoon + Mulberry (deco_build TRACKS = first 2).",
-   "_nov26b": "Tiffany round 3: top 3 = Gilded Peacock, Deco Dragon (Mulberry), Crane Cloud"
+   "_nov26b": "Tiffany round 3: top 3 = Gilded Peacock, Deco Dragon (Mulberry), Crane Cloud",
+   "mat_labels": {
+    "Deco Deep & Gold (Pattern Side)": "Deco Deep & Gold"
+   }
   },
   "deco-mulberry": {
    "name": "Deco Mulberry",

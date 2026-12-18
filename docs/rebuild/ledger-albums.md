@@ -6,7 +6,7 @@ Generated 2026-12-10 17:12Z. Beaumont is row 1. `yes/no` = read from the live si
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Beaumont | 2026-12-03 | yes | yes | yes | yes | yes | no | yes | ? | ? | ? | ? | no | ? | no | no | ? | ? | no | no | no |
 | Cabana Club |  | no | no | exempt (no brand page) | no | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
-| cmc-cabana-apres-ski | 2026-12-07 | no | no | exempt (no brand page) | no | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
+| cmc-cabana-apres-ski | 2026-12-28 (moved Dec 18 from Dec 7; not started) | no | no | exempt (no brand page) | no | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
 | Deco (Indigo) | 2026-11-26 | yes | yes | yes | yes | ? | no | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
 | Deco (Lagoon) | 2026-11-08 | yes | yes | yes | yes | ? | no | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
 | Deco (Mulberry) | 2026-11-26 | yes | yes | yes | yes | ? | no | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |

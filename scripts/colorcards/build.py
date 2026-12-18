@@ -156,6 +156,7 @@ def mats_row(c, S, x0, y, n, gap, fs):
     for i, name in enumerate(S['mats'][:3]):
         im = sq(Image.open(R + S['mat_imgs'][name]), n); X = x0 + i * (n + gap)
         c.paste(im, (X, y), rmask(n, 14)); d = ImageDraw.Draw(c); f = fs
+        name = S.get('mat_labels', {}).get(name, name)  # Dec 18: optional short caption, so long names never overlap
         while d.textlength(name, font=P('Poppins-Regular.ttf', f)) > n + gap - 6 and f > 14: f -= 1
         d.text((X + n / 2, y + n + 22), name, font=P('Poppins-Regular.ttf', f), fill=NAVY, anchor='mm')
 
