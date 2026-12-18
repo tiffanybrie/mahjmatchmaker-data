@@ -52,7 +52,17 @@ html.afx-lock,html.afx-lock body{overflow:hidden!important}
 .afx-strip{display:none}
 .afx-open .mm3{margin-right:440px!important;max-width:none!important}
 .afx-open .mm3-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important}
-.afx-big img{max-height:46vh;width:auto;max-width:100%;margin:0 auto}
+.afx-big img{max-height:60vh;width:auto;max-width:100%;margin:0 auto}
+}
+@media(min-width:1100px){
+.afx-v{width:min(1080px,70vw)}
+.afx-open .mm3{margin-right:min(1080px,70vw)!important}
+.afx-open .mm3-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+.afx-body{display:grid;grid-template-columns:minmax(0,1fr) 320px;column-gap:24px;align-content:start;padding:16px 22px}
+.afx-body>*{grid-column:2}
+.afx-body>.afx-big{grid-column:1;grid-row:1/span 9;align-self:start}
+.afx-big img{max-height:calc(100vh - 92px);width:auto;max-width:100%;margin:0 auto}
+.afx-v h3{margin-top:4px;font-size:26px}
 }
 </style>
 <script>(function(){function go(){try{
