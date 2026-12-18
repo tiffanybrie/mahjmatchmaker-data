@@ -36,12 +36,11 @@ for f in sorted(glob.glob(BK + '/decisions/*.json')):
         ph = f"{BK}/img/{sl}/{d['photo']}.jpg"; W_, H_ = Image.open(ph).size
         bx = [[int(b[0] * W_), int(b[1] * H_), int(b[2] * W_), int(b[3] * H_)] for b in d['boxes']]
         if len(bx) != 4 or min(min(b[2] - b[0], b[3] - b[1]) for b in bx) < 80: refused.append(f'{sl}: boxes must be 4, each 80 px+'); continue
-        p = sheet(ph, bx)
+        p = sheet(ph, bx); import io as _io; _b = _io.BytesIO(); p.save(_b, 'WEBP', quality=82); _bytes = _b.getvalue()
         sys.path.insert(0, REPO + 'scripts/checks'); import wall_patch_check as _wpc; _why = _wpc.bad(p)   # sheets are machine-checked too
-        if _why:
-            import io as _io; _b = _io.BytesIO(); p.save(_b, 'WEBP', quality=82)
-            if not _wpc.passed_by_eye(sl, _b.getvalue()): refused.append(f'{sl}: sheet {_why}'); continue
-        p.save(f'{OUT}/{TAG}/{fn}', 'WEBP', quality=82); B[sl]['p'] = PIN + f'{TAG}/{fn}'
+        open(f'{OUT}/{TAG}/{fn}', 'wb').write(_bytes)
+        if _why and not _wpc.passed_by_eye(sl, _bytes): refused.append(f'{sl}: sheet {_why} (look at {OUT}/{TAG}/{fn})'); continue
+        B[sl]['p'] = PIN + f'{TAG}/{fn}'
         done.append({'slug': sl, 'name': name, 'photo': d['photo'], 'size': list(p.size), 'look': d.get('look', ''), 'src': r['photos'][ord(d['photo']) - 97]['src']})
     else:
         im = Image.open(f"{BK}/img/{sl}/{d['photo']}.jpg").convert('RGB'); x0, y0, x1, y1 = d['box']
@@ -49,13 +48,12 @@ for f in sorted(glob.glob(BK + '/decisions/*.json')):
         if p.width > 3.6 * p.height: cx = p.width // 2; hw = int(1.8 * p.height); p = p.crop((cx - hw, 0, cx + hw, p.height))
         if p.height > 3.6 * p.width: cy = p.height // 2; hh = int(1.8 * p.width); p = p.crop((0, cy - hh, p.width, cy + hh))
         if min(p.size) < 100: refused.append(f'{sl}: crop {p.size} under 100 px'); continue
-        sys.path.insert(0, REPO + 'scripts/checks'); import wall_patch_check as _wpc; _why = _wpc.bad(p)   # Dec 18 (Tiffany 6:27am): ONE tile back, machine-checked
-        if _why:
-            import io as _io; _b = _io.BytesIO(); p.save(_b, 'WEBP', quality=82)
-            if not _wpc.passed_by_eye(sl, _b.getvalue()): refused.append(f'{sl}: {_why} (if it IS one busy tile back, look and record it in config/fym-wall-patch-ok.json)'); continue
         k = min(1.0, 400 / max(p.size)); k = min(1.0, max(k, 120 / min(p.size)))   # longest side 400, shortest never under 120
         if k < 1: p = p.resize((round(p.width * k), round(p.height * k)), Image.LANCZOS)
-        p.save(f'{OUT}/{TAG}/{fn}', 'WEBP', quality=82); B[sl]['p'] = PIN + f'{TAG}/{fn}'
+        import io as _io; _b = _io.BytesIO(); p.save(_b, 'WEBP', quality=82); _bytes = _b.getvalue()   # the exact bytes that ship
+        sys.path.insert(0, REPO + 'scripts/checks'); import wall_patch_check as _wpc; _why = _wpc.bad(p)   # Dec 18 (Tiffany 6:27am): ONE tile back, machine-checked
+        if _why and not _wpc.passed_by_eye(sl, _bytes): refused.append(f'{sl}: {_why} (if it IS one busy tile back: look at {OUT}/{TAG}/{fn} and record its sha256 in config/fym-wall-patch-ok.json)'); open(f'{OUT}/{TAG}/{fn}', 'wb').write(_bytes); continue
+        open(f'{OUT}/{TAG}/{fn}', 'wb').write(_bytes); B[sl]['p'] = PIN + f'{TAG}/{fn}'
         done.append({'slug': sl, 'name': name, 'photo': d['photo'], 'size': list(p.size), 'look': d.get('look', ''), 'src': r['photos'][ord(d['photo']) - 97]['src']})
     EXC['backlog'].pop(sl, None)
     if recut and not d.get('none'): EXC['exceptions'].pop(sl, None)   # re-cut: the 'patch removed' exception is no longer needed

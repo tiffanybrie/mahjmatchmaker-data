@@ -51,6 +51,7 @@ for r in L.get('recent', []) + [e for e in L.get('events', []) if e.get('ev') ==
             _ds = [x[:10] for x in (_pj.get('published_at'), _pj.get('created_at')) if x]
         except Exception: _ds = []
     if not _ds or min(_ds) < cut: continue
+    r['_proof'] = min(_ds)
     if any(x['handle'] == r['handle'] for x in by.get(r['brand'], [])): continue
     by.setdefault(r['brand'], []).append(r)
 added = []
@@ -65,7 +66,8 @@ for b, rs in by.items():
     item = {'partner': True, 'urgency': 'NOW', 'found': now.strftime('%Y-%m-%dT%H:%M'), 'date': date, 'day': datetime.date.fromisoformat(date).strftime('%a %-m/%-d'),
             'time': 'Preorder' if pre else 'LIVE now', 'brand': b, 'what': what, 'tag': {'tiles': 'tiles', 'travel tiles': 'tiles', 'mat': 'mat', 'rack': 'racks'}[rs[0]['kind']],
             'new': True, 'buy': rs[0]['url'], 'url': rs[0]['url'], 'img': rs[0].get('img'), 'source': 'store', 'source_kind': 'store',
-            'added_by': 'brand_watch_autoadd (store read, no judgement step)', 'handles': [r['handle'] for r in rs]}
+            'added_by': 'brand_watch_autoadd (store read, no judgement step)', 'handles': [r['handle'] for r in rs],
+            'new_proof': {'kind': 'store', 'dates': {r['handle']: r['_proof'] for r in rs}}}   # Dec 18 (B5): the proof the page requires
     d['just_dropped'].insert(0, item); added.append(f'{b}: {what}')
 if added and '--dry' not in sys.argv:
     d['updated'] = now.strftime('%Y-%m-%dT%H:%M')

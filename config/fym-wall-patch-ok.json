@@ -72,6 +72,30 @@
    "why": "one confetti-foil tile back: busy print trips the edge test (checked by eye on a contact sheet)",
    "by": "rebuild session sweep",
    "date": "2026-12-18"
+  },
+  "oh-my-mahjong-poppy-debutante": {
+   "sha256": "6ffcd5c59f703e89eceed8c5d28f188c5658db33d4ab583d5e1142e816196c0e",
+   "why": "one pink cane-lattice printed tile back: busy print trips the edge test (re-cut Dec 18, checked by eye on a contact sheet)",
+   "by": "rebuild session (Dec 18 errors A1)",
+   "date": "2026-12-18"
+  },
+  "yellow-mountain-imports-golden-fortune": {
+   "sha256": "7753b2b4ab1c6db793f6dc1ff9107c59cad6f11955683944c64d22ef57637c39",
+   "why": "one gold glitter tile back: busy print trips the edge test (re-cut Dec 18, checked by eye on a contact sheet)",
+   "by": "rebuild session (Dec 18 errors A1)",
+   "date": "2026-12-18"
+  },
+  "yellow-mountain-imports-jet-set": {
+   "sha256": "4cc8abe03a2950343b93c0977d2fb06966d8820c5f701371d3ecd1d258f768e3",
+   "why": "one black tile back with silver fan lines: busy print trips the edge test (re-cut Dec 18, checked by eye on a contact sheet)",
+   "by": "rebuild session (Dec 18 errors A1)",
+   "date": "2026-12-18"
+  },
+  "yellow-mountain-imports-pink-sparkles": {
+   "sha256": "163c64fb4234797975f34fd7f656b963e395792b292846fbd73942930cf756a8",
+   "why": "one pink glitter tile back: busy print trips the edge test (re-cut Dec 18, checked by eye on a contact sheet)",
+   "by": "rebuild session (Dec 18 errors A1)",
+   "date": "2026-12-18"
   }
  }
 }

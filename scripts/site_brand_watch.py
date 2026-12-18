@@ -322,13 +322,20 @@ DATED = lambda x: TODAY <= (x.get('date') or '')[:10] <= _wk and not RESTOCK(x) 
 CAL = [x for x in d['coming_soon'] + d['this_week'] if DATED(x)]
 HASIMG = lambda x: 0 if (x.get('img') or (not NOPHOTO(x) and (x.get('buy') or x.get('url') or x.get('handles')))) else 1
 IMPORTANCE = lambda x: (HASIMG(x), KIND(x) if KIND(x) != 1 else 2.5, TIER(x))   # tiles 0, mats 2, racks 2.5, other 3
+# Dec 18 2026 (Tiffany 6:10am; errors B5): NEW MUST BE PROVEN. An item renders in Today / New this week / Just dropped only with a
+# recorded new_proof (store published date, the brand's own launch email, or its own post: scripts/watch/new_proof.py fills it).
+# Unproven items stay off the New sections and are printed here so the watch run proves them; brand_watch_gate.py [13] checks it.
+PROVEN = lambda x: bool(x.get('new_proof') or x.get('force_new'))
+for _x in d['this_week'] + d['just_dropped']:
+    if not _x.get('hidden') and not RESTOCK(_x) and not PROVEN(_x) and (_x.get('new') or re.search(r'\bnew\b', _x['what'], re.I)) and AGE(_x) >= _cut3:
+        print('BRAND WATCH: not shown as new, no new_proof (run scripts/watch/new_proof.py): ' + _x['brand'] + ' | ' + _x['what'][:70], file=sys.stderr)
 sec = [('On the calendar', uniq(P(sorted(CAL, key=lambda x: ((x.get('date') or '')[:10], TKEY(x)))))),
-       ('Today', uniq(P(sorted([x for x in TDY if not RESTOCK(x)], key=lambda x: (BIG(x), 0 if x.get('_sec') != 'sales' else 1, IMPORTANCE(x)))))),
-       ('New this week', uniq(P(sorted([x for x in d['just_dropped'] + d['this_week'] if NEW3(x)], key=lambda x: (BIG(x), IMPORTANCE(x), ''.join(chr(255 - ord(c)) for c in (x.get('found') or x.get('date') or ''))))))),
+       ('Today', uniq(P(sorted([x for x in TDY if not RESTOCK(x) and (x.get('_sec') == 'sales' or PROVEN(x))], key=lambda x: (BIG(x), 0 if x.get('_sec') != 'sales' else 1, IMPORTANCE(x)))))),
+       ('New this week', uniq(P(sorted([x for x in d['just_dropped'] + d['this_week'] if NEW3(x) and PROVEN(x)], key=lambda x: (BIG(x), IMPORTANCE(x), ''.join(chr(255 - ord(c)) for c in (x.get('found') or x.get('date') or ''))))))),
        ('Black Friday + Cyber Monday deals still on', uniq(P(BF))),
        ('Big sale', uniq(P(newest([x for x in SALE if x.get('big')])))),
        ('Coming this week', uniq(P(sorted(launch, key=lambda x: (BIG(x), x.get('date') or '', TKEY(x)))))),
-       ('Just dropped', uniq(P(sorted([x for x in dropped if not x.get('bf') and not RESTOCK(x) and AGE(x) >= cut], key=lambda x: (IMPORTANCE(x)[:2], ''.join(chr(255 - ord(c)) for c in (x.get('found') or x.get('date') or ''))))))),
+       ('Just dropped', uniq(P(sorted([x for x in dropped if not x.get('bf') and not RESTOCK(x) and PROVEN(x) and AGE(x) >= cut], key=lambda x: (IMPORTANCE(x)[:2], ''.join(chr(255 - ord(c)) for c in (x.get('found') or x.get('date') or ''))))))),
        ('Sale', uniq(P(newest([x for x in SALE if not x.get('big')])))),
        ('Coming soon', uniq(P(sorted([x for x in d['coming_soon'] if not x.get('bf') and not RESTOCK(x) and not ((x.get('date') or '9999') < TODAY and print('BRAND WATCH: past-dated Coming soon item skipped (move it to Just dropped): ' + x['brand'] + ' | ' + x['what'][:60], file=sys.stderr) is None)], key=lambda x: ((x.get('date') or '9999')[:10], 0 if re.search(r'this week|next week|tomorrow|early access|pre-?order', (x.get('time') or '') + ' ' + x['what'], re.I) else 1, HASIMG(x), KIND(x)))))),
        ('Back in stock', uniq(P(newest([x for x in d['this_week'] + d['just_dropped'] + d['coming_soon'] if RESTOCK(x) and not x.get('bf') and AGE(x) >= cut]))))]
@@ -507,6 +514,8 @@ for t, L in sec:
     for x in [x for g in grouped(L, keep=(t in KEEP)) for x in g]:
         k = _KINDOF[t]
         if t == 'Today' and x.get('_sec') == 'sales': k = 'sale'
+        if t in ('Today', 'New this week', 'Just dropped') and k == 'new' and not PROVEN(x):   # Dec 18 (B5): never render unproven as new
+            sys.exit(f"BRAND WATCH REFUSED: {x['brand']} '{x['what'][:60]}' would show in {t} with no new_proof (scripts/watch/new_proof.py)")
         _items[k].append(idata(x, t))
 # --- every image must load: fetch each URL now; a bad one drops that item to a text-only row ---
 def _imgok(u):

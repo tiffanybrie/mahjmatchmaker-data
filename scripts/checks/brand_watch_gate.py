@@ -181,6 +181,16 @@ for _sec in ('this_week', 'coming_soon'):
         _u = (_x.get('buy') or _x.get('url') or '')
         if re.fullmatch(r'https?://[^/]+/?', _u):
             fails.append(f'[11] {_x["brand"]} ({_x.get("date")}): calendar card has no photo and links only to the homepage {_u}: find the product/collection page on their store and use its photo')
+# [13] Dec 18 2026 (Tiffany 6:10am, Bespoke Dragon Periwinkle shown as NEW; errors B5): no item may sit in a New section without a
+# recorded new_proof (store published date / the brand's own launch email / its own post), whoever wrote the line.
+_c13 = (datetime.date.fromisoformat(TODAY.isoformat()) - datetime.timedelta(days=21)).isoformat()
+for _sec in ('this_week', 'just_dropped'):
+    for _x in d[_sec]:
+        if _x.get('hidden') or _x.get('restock') or _x.get('force_new') or _x.get('new_proof'): continue
+        if not (_x.get('new') or re.search(r'\bnew\b', _x.get('what', ''), re.I)): continue
+        if ((_x.get('date') or _x.get('found') or '')[:10]) < _c13: continue
+        if re.search(r'back in stock|\brestock', _x.get('what', ''), re.I): continue
+        warns.append(f'[13] {_x["brand"]}: "{_x.get("what","")[:70]}" says new with no new_proof: the page leaves it out of New until scripts/watch/new_proof.py proves it')
 if '--front' in sys.argv:
     if fails: print(f'BRAND WATCH GATE FAILS ({len(fails)}): fix in config/brand-watch-curated.json, rebuild, publish:'); [print('  - ' + f) for f in fails[:10]]
     sys.exit(0)

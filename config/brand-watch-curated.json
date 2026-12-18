@@ -89,7 +89,11 @@
    "source": "IG reel Tue 11/24 7:09pm ET",
    "source_link": "https://www.instagram.com/reel/DgX6SocRjjx/",
    "source_kind": "social",
-   "time": "LIVE now (preorder)"
+   "time": "LIVE now (preorder)",
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/reel/DgX6SocRjjx/"
+   }
   },
   {
    "date": "2026-11-18",
@@ -137,7 +141,13 @@
    "source": "store",
    "action": "Group post draft docs/social/noli-june-margo-rebecca-tiles-2026-11-12.post.txt; confirm code eligibility (10% off $100+, eligible collections).",
    "found": "2026-11-12T09:45",
-   "img": "https://cdn.shopify.com/s/files/1/1035/9898/1201/files/2026_MRD_AshleyBenhamPhotography-7902copy_5b2b098a-2ab2-41b5-aa9d-1fce118a8dec.jpg?v=1794456342"
+   "img": "https://cdn.shopify.com/s/files/1/1035/9898/1201/files/2026_MRD_AshleyBenhamPhotography-7902copy_5b2b098a-2ab2-41b5-aa9d-1fce118a8dec.jpg?v=1794456342",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "martini-mahjong-tile-set": "2026-11-11"
+    }
+   }
   },
   {
    "date": "2026-11-12",
@@ -154,7 +164,13 @@
    "source": "store",
    "action": "New in Find Your Mat-ch (queue for photo flags).",
    "found": "2026-11-12T09:45",
-   "img": "https://cdn.shopify.com/s/files/1/0742/9613/1723/files/Mahjong_Mat_-_2026-11-12T151318.381.png?v=1794467632"
+   "img": "https://cdn.shopify.com/s/files/1/0742/9613/1723/files/Mahjong_Mat_-_2026-11-12T151318.381.png?v=1794467632",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "sage-green-crocodile-print-mahjong-mat-shipped-rolled-up": "2026-11-12"
+    }
+   }
   },
   {
    "date": "2026-11-12",
@@ -317,7 +333,13 @@
    "source": "PLM affiliate email Nov 10 9:36am ET (keep off social until Wed 8am)",
    "action": "Listed + sheet; no group draft (accessory). Not before Wed 8am.",
    "url": "https://peacelovemahjong.com/products/cane-tile-clutch",
-   "found": "2026-11-10T13:40"
+   "found": "2026-11-10T13:40",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "cane-tile-clutch": "2026-11-11"
+    }
+   }
   },
   {
    "partner": true,
@@ -350,7 +372,11 @@
    "url": "https://sweetjojomahjong.com/products/mahj-italiansummer-bu-american-mahjong-tile-set",
    "img": "https://cdn.shopify.com/s/files/1/0703/0685/7037/files/ItalianSummer-BU_Mahjong_Main_LARGE_TEMP_e6e8fb20-c233-45a0-85fa-a245a447e7b6.jpg?v=1794514697",
    "source": "brand email Fri 11/20 10:58am ET + store",
-   "source_kind": "email"
+   "source_kind": "email",
+   "new_proof": {
+    "kind": "email",
+    "ref": "brand email Fri 11/20 10:58am ET + store"
+   }
   },
   {
    "date": "2026-11-24",
@@ -410,7 +436,11 @@
    "url": "https://missmahjong.com/products/miss-darling-mahjong-tile-set-tortoise",
    "img": "https://cdn.shopify.com/s/files/1/0653/2294/2602/files/Darling-Blonde-Tortoise-Mahjong-Tiles-grandmillenial-feminine-girlie-cute-needlepoint-bows-vintage-2.jpg?v=1797438162",
    "source": "Miss Mahjong email 12/16",
-   "source_kind": "email"
+   "source_kind": "email",
+   "new_proof": {
+    "kind": "email",
+    "ref": "Miss Mahjong email 12/16"
+   }
   },
   {
    "partner": true,
@@ -445,7 +475,11 @@
    "source": "IG post 12/16 10:08am ET",
    "source_link": "https://www.instagram.com/p/DhA462_G30r/",
    "source_kind": "social",
-   "img": "https://cdn.shopify.com/s/files/1/0688/5182/6771/files/download_56669e84-dc33-493d-bd26-ccefed81d9c6.png?v=1795675246"
+   "img": "https://cdn.shopify.com/s/files/1/0688/5182/6771/files/download_56669e84-dc33-493d-bd26-ccefed81d9c6.png?v=1795675246",
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/p/DhA462_G30r/"
+   }
   },
   {
    "partner": true,
@@ -462,7 +496,11 @@
    "source_kind": "social",
    "date": "2026-12-20",
    "day": "Sun 12/20",
-   "time": "Sun 12/20 at 5pm PST (8pm ET)"
+   "time": "Sun 12/20 at 5pm PST (8pm ET)",
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/reel/DhEicEZnP5R/"
+   }
   }
  ],
  "coming_soon": [
@@ -482,7 +520,12 @@
    "source": "IG story",
    "source_kind": "social",
    "source_link": "https://www.instagram.com/stories/mahj_mood/",
-   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/mahj-mood-opaline-racks/opaline-rack-crop.jpg"
+   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/mahj-mood-opaline-racks/opaline-rack-crop.jpg",
+   "new_proof": {
+    "kind": "story",
+    "link": "https://www.instagram.com/stories/mahj_mood/",
+    "screenshot": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/mahj-mood-opaline-racks/opaline-rack-crop.jpg"
+   }
   },
   {
    "partner": true,
@@ -505,7 +548,11 @@
      "found": "2026-12-17T12:55",
      "what": "Mac + Miller said a new style, Solid Ivory with Ember Tortoise Traditional Dragons, had arrived. Listing coming soon, no date yet."
     }
-   ]
+   ],
+   "new_proof": {
+    "kind": "email",
+    "ref": "Mac + Miller email Thu 12/17 2:04pm ET + store"
+   }
   },
   {
    "partner": true,
@@ -523,7 +570,11 @@
    "source": "IG post Wed 12/16",
    "source_link": "https://www.instagram.com/p/DhCPgzPNwiD/",
    "source_kind": "social",
-   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/mac-miller-laissez-refresh-teaser/teaser.jpg"
+   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/mac-miller-laissez-refresh-teaser/teaser.jpg",
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/p/DhCPgzPNwiD/"
+   }
   },
   {
    "partner": true,
@@ -572,7 +623,11 @@
    "url": "https://www.mahjonggmaven.com",
    "source": "IG reel Thu 12/10 12:41pm ET",
    "source_kind": "social",
-   "source_link": "https://www.instagram.com/reel/DgxtWDWxQUh/"
+   "source_link": "https://www.instagram.com/reel/DgxtWDWxQUh/",
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/reel/DgxtWDWxQUh/"
+   }
   },
   {
    "urgency": "LATER",
@@ -589,7 +644,11 @@
    "source_kind": "social",
    "source_link": "https://www.instagram.com/reel/DgwPz6CxIhk/",
    "partner": true,
-   "found": "2026-12-10T09:40"
+   "found": "2026-12-10T09:40",
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/reel/DgwPz6CxIhk/"
+   }
   },
   {
    "urgency": "SOON",
@@ -606,7 +665,13 @@
    "source": "store",
    "partner": true,
    "found": "2026-12-10T09:40",
-   "source_kind": "store"
+   "source_kind": "store",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "the-eloise-collection-mat-collab-with-four-winds-social-pre-order-estimated-delivery": "2026-12-10"
+    }
+   }
   },
   {
    "partner": true,
@@ -623,7 +688,11 @@
    "url": "https://www.charlestonmahjongclub.com",
    "source": "IG reel Wed 12/9",
    "source_kind": "social",
-   "source_link": "https://www.instagram.com/reel/DgvKdQMxjjK/"
+   "source_link": "https://www.instagram.com/reel/DgvKdQMxjjK/",
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/reel/DgvKdQMxjjK/"
+   }
   },
   {
    "partner": true,
@@ -640,7 +709,11 @@
    "url": "https://mahjonggmaven.com",
    "source": "IG reel Mon 12/7",
    "source_kind": "social",
-   "source_link": "https://www.instagram.com/reel/Dgp8T3gxUB-/"
+   "source_link": "https://www.instagram.com/reel/Dgp8T3gxUB-/",
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/reel/Dgp8T3gxUB-/"
+   }
   },
   {
    "partner": true,
@@ -664,7 +737,12 @@
      "found": "2026-12-07T12:52",
      "what": "Valentine's tiles are being engraved. No name or date yet."
     }
-   ]
+   ],
+   "new_proof": {
+    "kind": "story",
+    "link": "https://www.instagram.com/stories/mahj_mood/",
+    "screenshot": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/mahj-mood-valentines-tiles-dec7/mahj-mood-valentines-tiles-engraving-ig-story-dec7.jpg"
+   }
   },
   {
    "partner": true,
@@ -683,7 +761,12 @@
    "source": "IG story",
    "source_kind": "social",
    "source_link": "https://www.instagram.com/stories/tigre_de_tartan/",
-   "action": "IG story Sat 12/5 ~8:40pm ET: 'Sign up for emails about our new storage box with needlepoint canvas lid' (email-list link sticker). Stories check 8:37pm."
+   "action": "IG story Sat 12/5 ~8:40pm ET: 'Sign up for emails about our new storage box with needlepoint canvas lid' (email-list link sticker). Stories check 8:37pm.",
+   "new_proof": {
+    "kind": "story",
+    "link": "https://www.instagram.com/stories/tigre_de_tartan/",
+    "screenshot": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/tigre-de-tartan-storage-box/story-teaser-2026-12-05.png"
+   }
   },
   {
    "partner": true,
@@ -698,7 +781,11 @@
    "source": "IG post Thu 12/3",
    "source_kind": "social",
    "source_link": "https://www.instagram.com/p/Dgf1JY8jYJ4/",
-   "url": "https://www.instagram.com/p/Dgf1JY8jYJ4/"
+   "url": "https://www.instagram.com/p/Dgf1JY8jYJ4/",
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/p/Dgf1JY8jYJ4/"
+   }
   },
   {
    "partner": true,
@@ -716,7 +803,12 @@
    "source": "IG story",
    "source_kind": "social",
    "source_link": "https://www.instagram.com/stories/missmahjongofficial/",
-   "action": "IG story Fri 12/4 ~12:30pm ET 'Heirloom is FINALLY here! guess what's on this truck?' (forklift, delivery truck). Product type not named; 'tiles' tag is a guess, confirm on the store listing. Stories check 12:37pm slot. Watch store for the Heirloom listing."
+   "action": "IG story Fri 12/4 ~12:30pm ET 'Heirloom is FINALLY here! guess what's on this truck?' (forklift, delivery truck). Product type not named; 'tiles' tag is a guess, confirm on the store listing. Stories check 12:37pm slot. Watch store for the Heirloom listing.",
+   "new_proof": {
+    "kind": "story",
+    "link": "https://www.instagram.com/stories/missmahjongofficial/",
+    "screenshot": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/miss-mahjong-heirloom/story-truck-2026-12-04.jpg"
+   }
   },
   {
    "date": "",
@@ -731,7 +823,12 @@
    "found": "2026-11-21T21:44",
    "source": "IG story",
    "source_link": "https://www.instagram.com/stories/mahj_mood/",
-   "action": "IG story Sat 11/21 ~9:30am ET: 'A couple of new SNEAKS on this @brittmillsdesign stunner' + question box. Stories check 8:37pm slot. Watch store for names/date."
+   "action": "IG story Sat 11/21 ~9:30am ET: 'A couple of new SNEAKS on this @brittmillsdesign stunner' + question box. Stories check 8:37pm slot. Watch store for names/date.",
+   "new_proof": {
+    "kind": "story",
+    "link": "https://www.instagram.com/stories/mahj_mood/",
+    "screenshot": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/mahj-mood-new-tiles-sneak-nov21/mahj-mood-new-tiles-sneak-ig-story-nov21.jpg"
+   }
   },
   {
    "partner": true,
@@ -800,7 +897,11 @@
    "url": "https://www.instagram.com/reel/DfQNG0Ejejh/",
    "urgency": "LATER",
    "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/089662ddfcef7047f14e756a4469e59fa87ab2d4/assets/launches/letsmahj-on-lets-golf-celedon-mist/01.jpg",
-   "hidden": true
+   "hidden": true,
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/reel/DfQNG0Ejejh/"
+   }
   },
   {
    "brand": "Bam! Let's Mahjong",
@@ -811,7 +912,11 @@
    "url": "https://www.instagram.com/p/DfZ5W0yEXtG/",
    "urgency": "LATER",
    "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/089662ddfcef7047f14e756a4469e59fa87ab2d4/assets/launches/bamlets-new-mat-teaser/01.jpg",
-   "hidden": true
+   "hidden": true,
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/p/DfZ5W0yEXtG/"
+   }
   },
   {
    "brand": "Amahj",
@@ -910,7 +1015,11 @@
    "source": "https://www.instagram.com/p/Dfp0FbLlKU3/",
    "found": "2026-11-13T13:40",
    "hidden": true,
-   "action": "HIDDEN Nov 23 11pm (Main review of Duet): stale teaser, Nov 13"
+   "action": "HIDDEN Nov 23 11pm (Main review of Duet): stale teaser, Nov 13",
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/p/Dfp0FbLlKU3/"
+   }
   },
   {
    "brand": "Mahjong by SI",
@@ -936,7 +1045,11 @@
    "source_kind": "social",
    "partner": true,
    "hidden": true,
-   "action": "HIDDEN Nov 23 11pm (Main review of Duet): vague teaser"
+   "action": "HIDDEN Nov 23 11pm (Main review of Duet): vague teaser",
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/reel/Dfw51HVyZBR/"
+   }
   },
   {
    "date": null,
@@ -973,7 +1086,11 @@
      "what": "The Clubhouse, a new travel tile set, is aiming for February 2027."
     }
    ],
-   "source_link": "https://www.instagram.com/stories/macmillermahjong/"
+   "source_link": "https://www.instagram.com/stories/macmillermahjong/",
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/reel/Df4iOFxTk85/"
+   }
   },
   {
    "date": "",
@@ -1024,7 +1141,15 @@
     "collab-mat-the-green-in-between",
     "collab-mat-joy-bomb"
    ],
-   "listed": "2026-12-01"
+   "listed": "2026-12-01",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "collab-mat-first-blooms-of-spring": "2026-12-01",
+     "collab-mat-the-green-in-between": "2026-12-01",
+     "collab-mat-joy-bomb": "2026-12-01"
+    }
+   }
   },
   {
    "date": "",
@@ -1065,7 +1190,11 @@
    "what": "Evergreen, a new mountain-inspired tile set, is on the way. Not released yet. No date yet.",
    "url": "https://www.instagram.com/p/DgbmQiVtEgV/",
    "source": "IG post Tue 12/1 (giveaway caption)",
-   "source_kind": "social"
+   "source_kind": "social",
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/p/DgbmQiVtEgV/"
+   }
   },
   {
    "partner": true,
@@ -1093,7 +1222,11 @@
    "source": "IG post Wed 12/2",
    "source_kind": "social",
    "source_link": "https://www.instagram.com/p/DgdQVycGLS5/",
-   "url": "https://www.instagram.com/p/DgdQVycGLS5/"
+   "url": "https://www.instagram.com/p/DgdQVycGLS5/",
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/p/DgdQVycGLS5/"
+   }
   },
   {
    "date": null,
@@ -1126,7 +1259,12 @@
    "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/mahj-mood-mahj-manor/story-teaser-2026-12-12.png",
    "source": "IG story Fri 12/11",
    "source_kind": "social",
-   "source_link": "https://www.instagram.com/stories/mahj_mood/"
+   "source_link": "https://www.instagram.com/stories/mahj_mood/",
+   "new_proof": {
+    "kind": "story",
+    "link": "https://www.instagram.com/stories/mahj_mood/",
+    "screenshot": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/mahj-mood-mahj-manor/story-teaser-2026-12-12.png"
+   }
   },
   {
    "partner": true,
@@ -1143,7 +1281,11 @@
    "url": "https://www.instagram.com/reel/Dg-YtlZTUXq/",
    "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/maison-mahj-paris-nyc/paris-and-new-york.jpg",
    "source": "brand email + IG",
-   "source_kind": "email"
+   "source_kind": "email",
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/reel/Dg-YtlZTUXq/"
+   }
   },
   {
    "partner": true,
@@ -1159,7 +1301,11 @@
    "buy": "https://www.bambirdboutique.com",
    "url": "https://www.instagram.com/reel/Dg8m87LAdVC/",
    "source": "IG reel Mon 12/14",
-   "source_kind": "social"
+   "source_kind": "social",
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/reel/Dg8m87LAdVC/"
+   }
   },
   {
    "partner": true,
@@ -1175,7 +1321,11 @@
    "buy": "https://macandmillermahjong.com",
    "url": "https://www.instagram.com/p/Dg7wiXeTSNP/",
    "source": "IG post Mon 12/14",
-   "source_kind": "social"
+   "source_kind": "social",
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/p/Dg7wiXeTSNP/"
+   }
   },
   {
    "partner": true,
@@ -1191,7 +1341,11 @@
    "buy": "https://www.letsmahj-on.com",
    "url": "https://www.instagram.com/reel/Dg8n1NCyqry/",
    "source": "IG reel Mon 12/14",
-   "source_kind": "social"
+   "source_kind": "social",
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/reel/Dg8n1NCyqry/"
+   }
   },
   {
    "partner": true,
@@ -1206,7 +1360,11 @@
    "what": "New Taller Gold Sparkle tiles (hand-painted and engraved) are coming. No price yet. No date yet.",
    "source": "IG carousel",
    "source_kind": "social",
-   "url": "https://www.instagram.com/p/Dg8LKcKo13E/"
+   "url": "https://www.instagram.com/p/Dg8LKcKo13E/",
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/p/Dg8LKcKo13E/"
+   }
   },
   {
    "partner": true,
@@ -1322,7 +1480,12 @@
      "found": "2026-12-14T12:55",
      "what": "Mahj Mood teased a collab with Mahjong & Mulligans, a golf-themed design. No name or date yet."
     }
-   ]
+   ],
+   "new_proof": {
+    "kind": "story",
+    "link": "https://www.instagram.com/stories/mahj_mood/",
+    "screenshot": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/mahj-mood-mulligans-collab/story-12-17.png"
+   }
   },
   {
    "partner": true,
@@ -1355,7 +1518,13 @@
    "url": "https://letsbebesties.com/products/be-mine-valentine-mahjong-mat",
    "source": "store",
    "source_kind": "store",
-   "img": "https://cdn.shopify.com/s/files/1/0717/6178/9088/files/Be_My_Valentine_33_small_file.png?v=1797535297"
+   "img": "https://cdn.shopify.com/s/files/1/0717/6178/9088/files/Be_My_Valentine_33_small_file.png?v=1797535297",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "be-mine-valentine-mahjong-mat": "2026-12-17"
+    }
+   }
   },
   {
    "partner": true,
@@ -1406,7 +1575,11 @@
    "url": "https://www.viroramahjong.com/products/aperisse",
    "source": "IG reel",
    "source_kind": "store",
-   "source_link": "https://www.instagram.com/reel/Dg-hCnjCYNQ/"
+   "source_link": "https://www.instagram.com/reel/Dg-hCnjCYNQ/",
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/reel/Dg-hCnjCYNQ/"
+   }
   },
   {
    "partner": true,
@@ -1429,7 +1602,13 @@
     "sienna-desk-mat"
    ],
    "hidden": true,
-   "hidden_why": "A desk mat is not a mahjong mat (Tiffany Dec 18 6:12am)."
+   "hidden_why": "A desk mat is not a mahjong mat (Tiffany Dec 18 6:12am).",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "sienna-desk-mat": "2026-12-16"
+    }
+   }
   },
   {
    "partner": true,
@@ -1484,7 +1663,13 @@
    "source": "store",
    "source_kind": "store",
    "img": "https://cdn.shopify.com/s/files/1/0717/6178/9088/files/LBB_LC_My_Valentine_web.png?v=1797460526",
-   "new": true
+   "new": true,
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "my-valentine-lillian-claire-designs-artist-mahjong-mat": "2026-12-16"
+    }
+   }
   },
   {
    "partner": true,
@@ -1501,7 +1686,13 @@
    "source": "store",
    "source_kind": "store",
    "img": "https://cdn.shopify.com/s/files/1/0703/0685/7037/files/NatureToile-TP-GR_MahjMat_MAIN_LARGE_e0009b48-9720-495e-92f4-5265e6d4f5e6.jpg?v=1797351657",
-   "new": true
+   "new": true,
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "mahjmat-naturetoile-tp-gr-mahjong-mat-for-table": "2026-12-16"
+    }
+   }
   },
   {
    "partner": true,
@@ -1556,7 +1747,13 @@
    "added_by": "brand_watch_autoadd (store read, no judgement step)",
    "handles": [
     "crimson-crane-with-instructions-mahjong-mat"
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "crimson-crane-with-instructions-mahjong-mat": "2026-12-15"
+    }
+   }
   },
   {
    "partner": true,
@@ -1718,7 +1915,14 @@
    "handles": [
     "teacher-crayons-mahjong-mat",
     "teacher-tiles-custom-mahjong-mat"
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "teacher-crayons-mahjong-mat": "2026-12-14",
+     "teacher-tiles-custom-mahjong-mat": "2026-12-14"
+    }
+   }
   },
   {
    "partner": true,
@@ -1741,7 +1945,15 @@
     "charcoal-blooms-leatherette-mahjong-mat",
     "everly-leatherette-mahjong-mat",
     "grace-leatherette-mahjong-mat"
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "charcoal-blooms-leatherette-mahjong-mat": "2026-12-14",
+     "everly-leatherette-mahjong-mat": "2026-12-14",
+     "grace-leatherette-mahjong-mat": "2026-12-14"
+    }
+   }
   },
   {
    "partner": true,
@@ -1762,7 +1974,13 @@
    "added_by": "brand_watch_autoadd (store read, no judgement step)",
    "handles": [
     "primary-signature-rummy-tile-set"
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "primary-signature-rummy-tile-set": "2026-12-14"
+    }
+   }
   },
   {
    "partner": true,
@@ -1784,7 +2002,14 @@
    "handles": [
     "loveshackfancy-coquette-mahjong-tiles",
     "loveshackfancy-fleur-mahjong-mat"
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "loveshackfancy-coquette-mahjong-tiles": "2026-12-14",
+     "loveshackfancy-fleur-mahjong-mat": "2026-12-14"
+    }
+   }
   },
   {
    "partner": true,
@@ -1833,7 +2058,13 @@
      "found": "2026-12-09T18:35",
      "what": "A new mahjong collection with a cute paw-print theme is coming. No name or date yet."
     }
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "puppy-love-mahjong-tile-set": "2026-12-04"
+    }
+   }
   },
   {
    "partner": true,
@@ -1869,7 +2100,13 @@
    "source_kind": "store",
    "handles": [
     "cherry-me-away-mahjong-mat"
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "cherry-me-away-mahjong-mat": "2026-12-13"
+    }
+   }
   },
   {
    "partner": true,
@@ -1893,7 +2130,16 @@
     "pickle-ball-mahjong-mat",
     "pink-gingham-mahjong-mat",
     "pool-pawty-mahjong-mat-copy"
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "white-sailboats": "2026-12-13",
+     "pickle-ball-mahjong-mat": "2026-12-13",
+     "pink-gingham-mahjong-mat": "2026-12-13",
+     "pool-pawty-mahjong-mat-copy": "2026-12-13"
+    }
+   }
   },
   {
    "partner": true,
@@ -1915,7 +2161,14 @@
    "handles": [
     "mahjong-mat-chenille-silken-rug-or-leatherette-year-of-the-fire-goat",
     "mahjong-mat-sleeksurface-made-in-usa-year-of-the-fire-goat"
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "mahjong-mat-chenille-silken-rug-or-leatherette-year-of-the-fire-goat": "2026-12-11",
+     "mahjong-mat-sleeksurface-made-in-usa-year-of-the-fire-goat": "2026-12-11"
+    }
+   }
   },
   {
    "partner": true,
@@ -1954,7 +2207,15 @@
     "the-clover-club-mahjong-mat",
     "colors-of-courage-mahjong-mat",
     "the-hare-society-mahjong-mat"
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "the-clover-club-mahjong-mat": "2026-12-11",
+     "colors-of-courage-mahjong-mat": "2026-12-11",
+     "the-hare-society-mahjong-mat": "2026-12-11"
+    }
+   }
   },
   {
    "partner": true,
@@ -1976,7 +2237,14 @@
    "handles": [
     "soap-mod-mood-mahjong-mat",
     "oyster-cult-mahjong-mat"
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "soap-mod-mood-mahjong-mat": "2026-12-11",
+     "oyster-cult-mahjong-mat": "2026-12-11"
+    }
+   }
   },
   {
    "partner": true,
@@ -1997,7 +2265,13 @@
    "added_by": "brand_watch_autoadd (store read, no judgement step)",
    "handles": [
     "mat-terpiece-collection"
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "mat-terpiece-collection": "2026-12-11"
+    }
+   }
   },
   {
    "partner": true,
@@ -2020,7 +2294,13 @@
      "found": "2026-12-04T18:30",
      "what": "Previewed as Butterfly Garden tiles on Instagram, pre-orders to open the following week."
     }
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "social-butterfly-mahjong-tile-collection-bright-colorway": "2026-12-11"
+    }
+   }
   },
   {
    "partner": true,
@@ -2038,7 +2318,11 @@
    "img": "https://cdn.shopify.com/s/files/1/0659/3200/1489/files/the-black-tie-mahjong-racks-in-stock-to-ship-now-588.webp?v=1797001445",
    "source": "store + IG Fri 12/11 10:17am ET",
    "source_link": "https://www.instagram.com/p/Dgz7MSvm073/",
-   "source_kind": "store"
+   "source_kind": "store",
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/p/Dgz7MSvm073/"
+   }
   },
   {
    "partner": true,
@@ -2104,7 +2388,23 @@
     "red-clay-saturday-mahjong-mat",
     "wasatch-in-watercolor-mahjong-mat",
     "high-desert-huddle-mahjong-mat"
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "red-rock-rally-mahjong-mat": "2026-12-10",
+     "red-dirt-rivalry-mahjong-mat": "2026-12-10",
+     "tangerine-in-the-foothills-mahjong-mat": "2026-12-10",
+     "gold-on-the-bend-mahjong-mat": "2026-12-10",
+     "palms-at-the-fifty-mahjong-mat": "2026-12-10",
+     "burnt-orange-sundown-mahjong-mat": "2026-12-10",
+     "heartland-gold-rush-mahjong-mat": "2026-12-10",
+     "crimson-on-kirkwood-mahjong-mat": "2026-12-10",
+     "red-clay-saturday-mahjong-mat": "2026-12-10",
+     "wasatch-in-watercolor-mahjong-mat": "2026-12-10",
+     "high-desert-huddle-mahjong-mat": "2026-12-10"
+    }
+   }
   },
   {
    "partner": true,
@@ -2121,7 +2421,11 @@
    "source": "ig",
    "source_kind": "ig",
    "img": "https://cdn.shopify.com/s/files/1/0680/9639/3500/files/year-of-the-goat-collection-9280184.jpg?v=1796839935",
-   "new": true
+   "new": true,
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/reel/Dgxi77RR6gs/"
+   }
   },
   {
    "partner": true,
@@ -2205,7 +2509,13 @@
    "source": "store",
    "source_kind": "store",
    "new": true,
-   "img": "https://cdn.shopify.com/s/files/1/0703/0685/7037/files/CLEAR_MahjRack20-ACSC_MAIN_LARGE_c11bd526-fa59-41c2-8deb-2221a5d45513.jpg?v=1796931882"
+   "img": "https://cdn.shopify.com/s/files/1/0703/0685/7037/files/CLEAR_MahjRack20-ACSC_MAIN_LARGE_c11bd526-fa59-41c2-8deb-2221a5d45513.jpg?v=1796931882",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "mahjrack20-acsc-clear-acrylic-mahjong-racks-with-pushers": "2026-12-10"
+    }
+   }
   },
   {
    "partner": true,
@@ -2226,7 +2536,13 @@
    "added_by": "brand_watch_autoadd (store read, no judgement step)",
    "handles": [
     "sunday-tile-set-unlabeled-dragons"
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "sunday-tile-set-unlabeled-dragons": "2026-12-10"
+    }
+   }
   },
   {
    "partner": true,
@@ -2250,7 +2566,16 @@
     "20-wooden-mahjong-rack-solid-pink-scalloped",
     "20-wooden-mahjong-rack-solid-purple-scalloped",
     "20-wooden-mahjong-rack-solid-white"
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "20-wooden-mahjong-rack-solid-red-scalloped": "2026-12-10",
+     "20-wooden-mahjong-rack-solid-pink-scalloped": "2026-12-10",
+     "20-wooden-mahjong-rack-solid-purple-scalloped": "2026-12-10",
+     "20-wooden-mahjong-rack-solid-white": "2026-12-10"
+    }
+   }
   },
   {
    "partner": true,
@@ -2359,7 +2684,11 @@
      "found": "2026-12-08T12:40",
      "what": "Year of the Goat Heirloom Edition ($2,500) opens for preorder Thu 12/10: 168 birchwood-and-acrylic tiles, a lavender lacquered chest, a coordinating mat, fan shufflers and more. The mat ships right away; the rest by end of March 2027. Preorders are final sale. Preorder opens at 10am CT."
     }
-   ]
+   ],
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/reel/DgshJPtNg-t/"
+   }
   },
   {
    "urgency": "NOW",
@@ -2377,7 +2706,11 @@
    "source_link": "https://www.instagram.com/p/Dgv7Q3UJGYd/",
    "partner": true,
    "found": "2026-12-10T09:40",
-   "source_kind": "store"
+   "source_kind": "store",
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/p/Dgv7Q3UJGYd/"
+   }
   },
   {
    "urgency": "NOW",
@@ -2394,7 +2727,13 @@
    "source": "store",
    "partner": true,
    "found": "2026-12-10T09:40",
-   "source_kind": "store"
+   "source_kind": "store",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "flutter-bloom-watercolor-mahjong-mat-bright-colorway": "2026-12-10"
+    }
+   }
   },
   {
    "partner": true,
@@ -2415,7 +2754,13 @@
    "added_by": "brand_watch_autoadd (store read, no judgement step)",
    "handles": [
     "folk-flora-mahjong-mat"
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "folk-flora-mahjong-mat": "2026-12-09"
+    }
+   }
   },
   {
    "partner": true,
@@ -2455,7 +2800,11 @@
    "source_kind": "social",
    "source_link": "https://www.instagram.com/p/Dgq9AyoJpGy/",
    "img": "https://cdn.shopify.com/s/files/1/0734/6605/2791/files/2_2_f7ffefd6-9be2-43a2-ad46-24e4eb56c6e7.jpg?v=1796110524",
-   "action": " Dec 10 roll: was upcoming, moved to just_dropped."
+   "action": " Dec 10 roll: was upcoming, moved to just_dropped.",
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/p/Dgq9AyoJpGy/"
+   }
   },
   {
    "partner": true,
@@ -2513,7 +2862,13 @@
    "added_by": "brand_watch_autoadd (store read, no judgement step)",
    "handles": [
     "carnival-in-bloom-mahjong-mat"
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "carnival-in-bloom-mahjong-mat": "2026-12-09"
+    }
+   }
   },
   {
    "partner": true,
@@ -2570,7 +2925,11 @@
    "source_link": "https://www.instagram.com/reel/DgtcbLoT2Ne/",
    "source_kind": "social",
    "new": true,
-   "img": "https://cdn.shopify.com/s/files/1/0742/9613/1723/files/Mahjong_Mat_77.png?v=1794373364"
+   "img": "https://cdn.shopify.com/s/files/1/0742/9613/1723/files/Mahjong_Mat_77.png?v=1794373364",
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/reel/DgtcbLoT2Ne/"
+   }
   },
   {
    "partner": true,
@@ -2627,7 +2986,13 @@
    "added_by": "brand_watch_autoadd (store read, no judgement step)",
    "handles": [
     "st-patricks-day-mahjong-mat-mahj-game-tabletop-31-5-inch"
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "st-patricks-day-mahjong-mat-mahj-game-tabletop-31-5-inch": "2026-12-09"
+    }
+   }
   },
   {
    "partner": true,
@@ -2651,7 +3016,16 @@
     "mahjrdmat-folk-or-round-mahjong-mat-for-table",
     "mahjrdmat-classic-pu-round-mahjong-mat-for-table",
     "mahjrdmat-coastalparadise-bu-round-mahjong-mat-for-table"
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "mahjrdmat-classic-gr-round-mahjong-mat-for-table": "2026-12-09",
+     "mahjrdmat-folk-or-round-mahjong-mat-for-table": "2026-12-09",
+     "mahjrdmat-classic-pu-round-mahjong-mat-for-table": "2026-12-09",
+     "mahjrdmat-coastalparadise-bu-round-mahjong-mat-for-table": "2026-12-09"
+    }
+   }
   },
   {
    "partner": true,
@@ -2724,7 +3098,11 @@
      "found": "2026-12-06T13:45",
      "what": "Early access started Sun 12/6; public list from Tue 12/8."
     }
-   ]
+   ],
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/reel/DgfpldCTL8Q/"
+   }
   },
   {
    "partner": true,
@@ -2745,7 +3123,13 @@
    "added_by": "brand_watch_autoadd (store read, no judgement step)",
    "handles": [
     "origami-leather-mat"
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "origami-leather-mat": "2026-12-09"
+    }
+   }
   },
   {
    "partner": true,
@@ -2766,7 +3150,13 @@
    "added_by": "brand_watch_autoadd (store read, no judgement step)",
    "handles": [
     "vibrant-mahj-tab-stm-artist-mahjong-mat"
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "vibrant-mahj-tab-stm-artist-mahjong-mat": "2026-12-08"
+    }
+   }
   },
   {
    "date": "2026-12-08",
@@ -2785,7 +3175,11 @@
    "img": "https://cdn.shopify.com/s/files/1/0567/2566/7876/files/IMG_1185.jpg?v=1795482866",
    "new": true,
    "hidden": false,
-   "action": "Dec 8 4pm CT drop confirmed live: store products.json shows all 7 pieces available."
+   "action": "Dec 8 4pm CT drop confirmed live: store products.json shows all 7 pieces available.",
+   "new_proof": {
+    "kind": "email",
+    "ref": "email Mon 12/7 (The Tuesday Drop)"
+   }
   },
   {
    "partner": true,
@@ -2801,7 +3195,11 @@
    "buy": "https://talamahj.com/products/tradewind-mahjong-tiles-emerald-jade",
    "url": "https://talamahj.com/products/tradewind-mahjong-tiles-emerald-jade",
    "source": "brand email Tue 12/8 9:31am",
-   "source_kind": "email"
+   "source_kind": "email",
+   "new_proof": {
+    "kind": "email",
+    "ref": "brand email Tue 12/8 9:31am"
+   }
   },
   {
    "partner": true,
@@ -2850,7 +3248,13 @@
    "url": "https://letsbebesties.com/products/park-ave-lillian-claire-designs-artist-mahjong-mat",
    "img": "https://cdn.shopify.com/s/files/1/0717/6178/9088/files/LBB_Park_Ave_web.png?v=1796753498",
    "source": "store",
-   "source_kind": "store"
+   "source_kind": "store",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "park-ave-lillian-claire-designs-artist-mahjong-mat": "2026-12-08"
+    }
+   }
   },
   {
    "partner": true,
@@ -2873,7 +3277,15 @@
     "doily-be-mine",
     "lace-yourself-valentine",
     "fleur-jeter"
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "doily-be-mine": "2026-12-08",
+     "lace-yourself-valentine": "2026-12-08",
+     "fleur-jeter": "2026-12-08"
+    }
+   }
   },
   {
    "partner": true,
@@ -2897,7 +3309,11 @@
      "found": "2026-11-24T13:35",
      "what": "Listed on the store, no date yet."
     }
-   ]
+   ],
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/p/Dgqvayyjdf4/"
+   }
   },
   {
    "partner": true,
@@ -2944,7 +3360,13 @@
     "mahjong-mat-cozy-cafe"
    ],
    "hidden": true,
-   "hidden_why": "Dec 8: merged into the MFM x Panera card (Cozy Cafe mat is part of it)"
+   "hidden_why": "Dec 8: merged into the MFM x Panera card (Cozy Cafe mat is part of it)",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "mahjong-mat-cozy-cafe": "2026-12-08"
+    }
+   }
   },
   {
    "partner": true,
@@ -2982,7 +3404,13 @@
    ],
    "source_link": "https://www.instagram.com/stories/myfairmahjong/",
    "time": "LIVE now",
-   "buy": "https://myfairmahjong.com/products/cafe-series"
+   "buy": "https://myfairmahjong.com/products/cafe-series",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "cafe-series": "2026-12-08"
+    }
+   }
   },
   {
    "partner": true,
@@ -3023,7 +3451,16 @@
     "amahj-original-travel-bundle",
     "amahj-garden-bundle",
     "amahj-original-bundle"
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "amahj-garden-travel-bundle": "2026-12-07",
+     "amahj-original-travel-bundle": "2026-12-07",
+     "amahj-garden-bundle": "2026-12-07",
+     "amahj-original-bundle": "2026-12-07"
+    }
+   }
   },
   {
    "partner": true,
@@ -3040,7 +3477,11 @@
    "url": "https://birdbamtiles.com",
    "source": "IG post Mon 12/7",
    "source_kind": "social",
-   "source_link": "https://www.instagram.com/p/DgbCPtfzAfr/"
+   "source_link": "https://www.instagram.com/p/DgbCPtfzAfr/",
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/p/DgbCPtfzAfr/"
+   }
   },
   {
    "partner": true,
@@ -3061,7 +3502,13 @@
    "added_by": "brand_watch_autoadd (store read, no judgement step)",
    "handles": [
     "alice-mahjong-tile-set"
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "alice-mahjong-tile-set": "2026-12-07"
+    }
+   }
   },
   {
    "partner": true,
@@ -3119,7 +3566,11 @@
      "found": "2026-12-04T09:40",
      "what": "Brooks Brothers x Bespoke Mahjong drops Monday Dec 7 at 9 AM CT. Oxford White tiles and an Oxford White travel tiles kit are already listed on their site but can't be ordered yet."
     }
-   ]
+   ],
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/reel/Dgh4j0dxliI/"
+   }
   },
   {
    "partner": true,
@@ -3142,7 +3593,13 @@
     "perfectly-imperfect-red-white-blues-collection-tile-set-shoreline-blue"
    ],
    "force_new": true,
-   "note": "Tiffany Dec 8 12:38pm: new set (store created Jul 15, published Dec 7)"
+   "note": "Tiffany Dec 8 12:38pm: new set (store created Jul 15, published Dec 7)",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "perfectly-imperfect-red-white-blues-collection-tile-set-shoreline-blue": "2026-12-07"
+    }
+   }
   },
   {
    "partner": true,
@@ -3180,7 +3637,13 @@
    "added_by": "brand_watch_autoadd (store read, no judgement step)",
    "handles": [
     "mahjong-mat-sleeksurface-made-in-usa-sugar-cookies-on-pink"
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "mahjong-mat-sleeksurface-made-in-usa-sugar-cookies-on-pink": "2026-12-05"
+    }
+   }
   },
   {
    "partner": true,
@@ -3201,7 +3664,13 @@
    "added_by": "brand_watch_autoadd (store read, no judgement step)",
    "handles": [
     "mahjong-mat-sleeksurface-made-in-usa-flourish-multiple-colorways"
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "mahjong-mat-sleeksurface-made-in-usa-flourish-multiple-colorways": "2026-12-05"
+    }
+   }
   },
   {
    "partner": true,
@@ -3218,7 +3687,11 @@
    "source": "Maison Mahj email Mon 11/30",
    "source_link": "https://www.instagram.com/reel/DgXiuiDBHBM/",
    "source_kind": "email",
-   "time": "Out now, limited drop"
+   "time": "Out now, limited drop",
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/reel/DgXiuiDBHBM/"
+   }
   },
   {
    "partner": true,
@@ -3239,7 +3712,13 @@
    "added_by": "brand_watch_autoadd (store read, no judgement step)",
    "handles": [
     "puppy-love-mahjong-tile-set"
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "puppy-love-mahjong-tile-set": "2026-12-04"
+    }
+   }
   },
   {
    "partner": true,
@@ -3261,7 +3740,16 @@
     "lets-get-wild-wild-safari-mahjong-mat",
     "lets-get-wild-safari-border-mahjong-mat",
     "lets-get-wild-zebra-mahjong-mat"
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "wild-cheetah-mahjong-mat": "2026-12-04",
+     "lets-get-wild-wild-safari-mahjong-mat": "2026-12-04",
+     "lets-get-wild-safari-border-mahjong-mat": "2026-12-04",
+     "lets-get-wild-zebra-mahjong-mat": "2026-12-04"
+    }
+   }
   },
   {
    "partner": true,
@@ -3284,7 +3772,13 @@
      "what": "Hallmark x Miss Mahjong holiday mat Joy To Your World is arriving any day. No exact date yet."
     }
    ],
-   "img": "https://cdn.shopify.com/s/files/1/0653/2294/2602/files/Joy-To-Your-World-Christmas-Neoprene-Mahjong-Playing-Mat-Hallmark.png?v=1796323909"
+   "img": "https://cdn.shopify.com/s/files/1/0653/2294/2602/files/Joy-To-Your-World-Christmas-Neoprene-Mahjong-Playing-Mat-Hallmark.png?v=1796323909",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "joy-to-your-world-mahjong-playing-mat": "2026-12-03"
+    }
+   }
   },
   {
    "partner": true,
@@ -3305,7 +3799,13 @@
    "added_by": "brand_watch_autoadd (store read, no judgement step)",
    "handles": [
     "game-set-mahj-mahjong-mat"
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "game-set-mahj-mahjong-mat": "2026-12-04"
+    }
+   }
   },
   {
    "partner": true,
@@ -3333,7 +3833,11 @@
      "found": "2026-11-12T12:50",
      "what": "Wooden racks in new colors were teased for the end of November, no date."
     }
-   ]
+   ],
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/reel/DgfYK82RiLX/"
+   }
   },
   {
    "partner": true,
@@ -3387,7 +3891,13 @@
    "added_by": "brand_watch_autoadd (store read, no judgement step)",
    "handles": [
     "nordic-feathered-paper-mahjong-mat"
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "nordic-feathered-paper-mahjong-mat": "2026-12-03"
+    }
+   }
   },
   {
    "partner": true,
@@ -3408,7 +3918,13 @@
    "added_by": "brand_watch_autoadd (store read, no judgement step)",
    "handles": [
     "bow-tied-mahjong-playing-mat"
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "bow-tied-mahjong-playing-mat": "2026-12-03"
+    }
+   }
   },
   {
    "partner": true,
@@ -3445,7 +3961,13 @@
    "url": "https://missmahjong.com/products/winter-berry-mahjong-playing-mat",
    "source": "store",
    "source_kind": "store",
-   "new": true
+   "new": true,
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "winter-berry-mahjong-playing-mat": "2026-12-03"
+    }
+   }
   },
   {
    "partner": true,
@@ -3461,7 +3983,13 @@
    "url": "https://www.hiphipmahjong.com/products/too-savvy-for-school-mahjong-tiles",
    "source": "store",
    "source_kind": "store",
-   "new": true
+   "new": true,
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "too-savvy-for-school-mahjong-tiles": "2026-11-29"
+    }
+   }
   },
   {
    "partner": true,
@@ -3536,7 +4064,11 @@
    "url": "https://peacelovemahjong.com",
    "source": "Peace Love Mahjong affiliate email Tue 12/1",
    "source_kind": "email",
-   "force_new": true
+   "force_new": true,
+   "new_proof": {
+    "kind": "email",
+    "ref": "Peace Love Mahjong affiliate email Tue 12/1"
+   }
   },
   {
    "partner": true,
@@ -3578,7 +4110,13 @@
    "added_by": "brand_watch_autoadd (store read, no judgement step)",
    "handles": [
     "jade-dynasty-mahjong-mat"
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "jade-dynasty-mahjong-mat": "2026-12-02"
+    }
+   }
   },
   {
    "partner": true,
@@ -3599,7 +4137,13 @@
    "added_by": "brand_watch_autoadd (store read, no judgement step)",
    "handles": [
     "rattan-premium-mahjong-mat-blue"
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "rattan-premium-mahjong-mat-blue": "2026-12-02"
+    }
+   }
   },
   {
    "partner": true,
@@ -3620,7 +4164,13 @@
    "added_by": "brand_watch_autoadd (store read, no judgement step)",
    "handles": [
     "blackwatch-plaid-mahjong-playing-mat"
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "blackwatch-plaid-mahjong-playing-mat": "2026-12-02"
+    }
+   }
   },
   {
    "partner": true,
@@ -3638,7 +4188,13 @@
    "img": "https://cdn.shopify.com/s/files/1/0680/9639/3500/files/envolee-mat-in-tube-3317458.jpg?v=1796340967",
    "source": "store",
    "source_kind": "store",
-   "added_by": "Main Dec 3 2:20pm: split the Dec 2 combined OMM card into one card per mat (Tiffany 2:11pm)"
+   "added_by": "Main Dec 3 2:20pm: split the Dec 2 combined OMM card into one card per mat (Tiffany 2:11pm)",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "envolee-mat-in-tube": "2026-12-02"
+    }
+   }
   },
   {
    "partner": true,
@@ -3656,7 +4212,13 @@
    "img": "https://cdn.shopify.com/s/files/1/0680/9639/3500/files/plume-and-bloom-mat-in-tube-9197486.jpg?v=1796340967",
    "source": "store",
    "source_kind": "store",
-   "added_by": "Main Dec 3 2:20pm: split the Dec 2 combined OMM card into one card per mat (Tiffany 2:11pm)"
+   "added_by": "Main Dec 3 2:20pm: split the Dec 2 combined OMM card into one card per mat (Tiffany 2:11pm)",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "plume-and-bloom-mat-in-tube": "2026-12-02"
+    }
+   }
   },
   {
    "partner": true,
@@ -3674,7 +4236,13 @@
    "img": "https://cdn.shopify.com/s/files/1/0680/9639/3500/files/flor-de-oro-mat-in-tube-9376078.jpg?v=1796340968",
    "source": "store",
    "source_kind": "store",
-   "added_by": "Main Dec 3 2:20pm: split the Dec 2 combined OMM card into one card per mat (Tiffany 2:11pm)"
+   "added_by": "Main Dec 3 2:20pm: split the Dec 2 combined OMM card into one card per mat (Tiffany 2:11pm)",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "flor-de-oro-mat-in-tube": "2026-12-02"
+    }
+   }
   },
   {
    "partner": true,
@@ -3692,7 +4260,13 @@
    "img": "https://cdn.shopify.com/s/files/1/0680/9639/3500/files/alys-mat-in-tube-6608413.jpg?v=1796340967",
    "source": "store",
    "source_kind": "store",
-   "added_by": "Main Dec 3 2:20pm: split the Dec 2 combined OMM card into one card per mat (Tiffany 2:11pm)"
+   "added_by": "Main Dec 3 2:20pm: split the Dec 2 combined OMM card into one card per mat (Tiffany 2:11pm)",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "lily-mat-in-tube-copy": "2026-12-02"
+    }
+   }
   },
   {
    "partner": true,
@@ -3710,7 +4284,13 @@
    "img": "https://cdn.shopify.com/s/files/1/0680/9639/3500/files/eloise-mat-in-tube-3166432.jpg?v=1796340968",
    "source": "store",
    "source_kind": "store",
-   "added_by": "Main Dec 3 2:20pm: split the Dec 2 combined OMM card into one card per mat (Tiffany 2:11pm)"
+   "added_by": "Main Dec 3 2:20pm: split the Dec 2 combined OMM card into one card per mat (Tiffany 2:11pm)",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "eloise-mat-in-tube": "2026-12-02"
+    }
+   }
   },
   {
    "partner": true,
@@ -3733,7 +4313,13 @@
      "found": "2026-11-18T13:10",
      "what": "Hope Chest, a new mat with a hexagon quilt print ($80), made to go with Miss Darling Lilac, drops in about 1-2 weeks. No exact date yet."
     }
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "hope-chest-mahjong-playing-mat": "2026-11-17"
+    }
+   }
   },
   {
    "partner": true,
@@ -3787,7 +4373,14 @@
    "handles": [
     "the-basics-bundle",
     "copy-of-the-basics-bundle-1"
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "the-basics-bundle": "2026-12-02",
+     "copy-of-the-basics-bundle-1": "2026-12-02"
+    }
+   }
   },
   {
    "partner": true,
@@ -3809,7 +4402,14 @@
    "handles": [
     "cheers",
     "snow-day"
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "cheers": "2026-11-23",
+     "snow-day": "2026-11-23"
+    }
+   }
   },
   {
    "date": "2026-12-02",
@@ -3834,7 +4434,11 @@
    "time": "LIVE now",
    "source_kind": "store",
    "found_note": "Mahj Mood email Tue 12/1 10am ET",
-   "buy": "https://mahjmood.com/products/transparent-acrylic-racks-and-pushers"
+   "buy": "https://mahjmood.com/products/transparent-acrylic-racks-and-pushers",
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/reel/DgcqVKvxDD_/"
+   }
   },
   {
    "partner": true,
@@ -3855,7 +4459,13 @@
    "added_by": "brand_watch_autoadd (store read, no judgement step)",
    "handles": [
     "leopard-andy-albert-artist-collective-mahjong-mat"
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "leopard-andy-albert-artist-collective-mahjong-mat": "2026-12-01"
+    }
+   }
   },
   {
    "partner": true,
@@ -3877,7 +4487,14 @@
    "handles": [
     "basic-mats-how-to-print-your-own-mahjong-mat",
     "procreate-draw-along-design-your-mahjong-mat"
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "basic-mats-how-to-print-your-own-mahjong-mat": "2026-12-02",
+     "procreate-draw-along-design-your-mahjong-mat": "2026-12-02"
+    }
+   }
   },
   {
    "partner": true,
@@ -3982,7 +4599,11 @@
    "url": "https://tigredetartan.com/products/the-ndlpt-bag-faux-suede-needlepoint-clutch",
    "source": "Tigre de Tartán IG reel Mon 11/30 4:48pm ET",
    "source_link": "https://www.instagram.com/reel/DgYZWXSOtEF/",
-   "source_kind": "social"
+   "source_kind": "social",
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/reel/DgYZWXSOtEF/"
+   }
   },
   {
    "partner": true,
@@ -4017,7 +4638,13 @@
    "source_kind": "store",
    "handles": [
     "catalina-lillian-claire-designs-artist-mahjong-mat"
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "catalina-lillian-claire-designs-artist-mahjong-mat": "2026-12-01"
+    }
+   }
   },
   {
    "partner": true,
@@ -4040,7 +4667,15 @@
     "the-instructor-bundle-ultimate",
     "the-instructor-bundle-plus",
     "the-instructor-bundle-starter"
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "the-instructor-bundle-ultimate": "2026-12-01",
+     "the-instructor-bundle-plus": "2026-12-01",
+     "the-instructor-bundle-starter": "2026-12-01"
+    }
+   }
   },
   {
    "partner": true,
@@ -4096,7 +4731,31 @@
     "once-in-a-plum-moon-mahjong-mat",
     "lucky-little-goat-mahjong-mat",
     "year-of-the-golden-goat-mahjong-mat"
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "abstract-gallery-mahjong-mat": "2026-12-01",
+     "daydream-symphony-mahjong-mat": "2026-12-01",
+     "daisy-dance-mahjong-mat": "2026-12-01",
+     "monet-soiree-mahjong-mat": "2026-12-01",
+     "electric-meadow-mahjong-mat": "2026-12-01",
+     "neon-nectar-mahjong-mat": "2026-12-01",
+     "sorbet-bouquet-mahjong-mat": "2026-12-01",
+     "twilight-irises-mahjong-mat": "2026-12-01",
+     "tropic-tempo-mahjong-mat": "2026-12-01",
+     "wildflower-reverie-mahjong-mat": "2026-12-01",
+     "emerald-ridge-mahjong-mat": "2026-12-01",
+     "champ-de-lavande-mahjong-mat": "2026-12-01",
+     "marshland-melody-mahjong-mat": "2026-12-01",
+     "indigo-tides-mahjong-mat": "2026-12-01",
+     "the-path-to-you-mahjong-mat": "2026-12-01",
+     "colette-mahjong-mat": "2026-12-01",
+     "once-in-a-plum-moon-mahjong-mat": "2026-12-01",
+     "lucky-little-goat-mahjong-mat": "2026-12-01",
+     "year-of-the-golden-goat-mahjong-mat": "2026-12-01"
+    }
+   }
   },
   {
    "partner": true,
@@ -4142,7 +4801,14 @@
    "handles": [
     "peacock-round-mahjong-mat-ship-folded",
     "pastel-hydrangea-custom-round-mahjong-mat-ship-folded"
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "peacock-round-mahjong-mat-ship-folded": "2026-12-01",
+     "pastel-hydrangea-custom-round-mahjong-mat-ship-folded": "2026-12-01"
+    }
+   }
   },
   {
    "date": "2026-11-10",
@@ -4157,7 +4823,11 @@
    "urgency": "NOW",
    "buy": "https://missmahjong.com/collections/mahjong-racks?ref=mahjmatch",
    "source": "https://www.instagram.com/reel/DfXaYEaR791/",
-   "found": "2026-11-10T09:50"
+   "found": "2026-11-10T09:50",
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/reel/DfXaYEaR791/"
+   }
   },
   {
    "partner": true,
@@ -4178,7 +4848,13 @@
    "added_by": "brand_watch_autoadd (store read, no judgement step)",
    "handles": [
     "storytime-mahjong-mat"
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "storytime-mahjong-mat": "2026-11-30"
+    }
+   }
   },
   {
    "partner": true,
@@ -4200,7 +4876,14 @@
    "handles": [
     "keepsake-tile-box-builder-ynfptay",
     "new-box-occyaag"
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "keepsake-tile-box-builder-ynfptay": "2026-11-20",
+     "new-box-occyaag": "2026-11-20"
+    }
+   }
   },
   {
    "partner": true,
@@ -4222,7 +4905,14 @@
    "handles": [
     "beads-and-brass-mahjong-mat",
     "seven-lights-mahjong-mat"
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "beads-and-brass-mahjong-mat": "2026-11-21",
+     "seven-lights-mahjong-mat": "2026-11-20"
+    }
+   }
   },
   {
    "partner": true,
@@ -4244,7 +4934,14 @@
    "handles": [
     "electric-petal-garden-mahjong-mat",
     "bamboo-butterfly-garden-mahjong-mat"
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "electric-petal-garden-mahjong-mat": "2026-11-22",
+     "bamboo-butterfly-garden-mahjong-mat": "2026-11-21"
+    }
+   }
   },
   {
    "partner": true,
@@ -4270,7 +4967,16 @@
     "the-house-of-scalamandre-tigre-de-tartan-zebras-chestnut"
    ],
    "hidden": true,
-   "hidden_why": "Dec 8 Tiffany: old store listing; the Dec 8 4pm drop card replaces it"
+   "hidden_why": "Dec 8 Tiffany: old store listing; the Dec 8 4pm drop card replaces it",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "the-house-of-scalamandre-tigre-de-tartan-leopardo": "2026-11-23",
+     "the-house-of-scalamandre-tigre-de-tartan-chien-dragon-persimmon": "2026-11-23",
+     "the-house-of-scalamandre-tigre-de-tartan-zebras-chestnut-with-rules": "2026-11-22",
+     "the-house-of-scalamandre-tigre-de-tartan-zebras-chestnut": "2026-11-22"
+    }
+   }
   },
   {
    "partner": true,
@@ -4291,7 +4997,13 @@
    "added_by": "brand_watch_autoadd (store read, no judgement step)",
    "handles": [
     "mahjong-mat-sleeksurface-made-in-usa-grandma-s-treasure"
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "mahjong-mat-sleeksurface-made-in-usa-grandma-s-treasure": "2026-11-30"
+    }
+   }
   },
   {
    "partner": true,
@@ -4329,7 +5041,13 @@
    "added_by": "brand_watch_autoadd (store read, no judgement step)",
    "handles": [
     "blooming-besties-mahjong-mat"
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "blooming-besties-mahjong-mat": "2026-11-28"
+    }
+   }
   },
   {
    "partner": true,
@@ -4401,7 +5119,19 @@
     "brewtifully-affiliate-mahj-mat-collaboration-smallman-shuffle",
     "mahjong-mat-sleeksurface-made-in-usa-img2552",
     "brewtifully-affiliate-mahj-mat-collaboration-mahjong-mat-chenille-rug-one-more-hand"
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "mahjong-mat-sleeksurface-made-in-usa-img2565": "2026-11-25",
+     "mahjong-mat-sleeksurface-made-in-usa-mahj-oh-peace-love-mod": "2026-11-25",
+     "brewtifully-affiliate-mahj-mat-collaboration-bigskymahj": "2026-11-25",
+     "brewtifully-affiliate-mahj-mat-collaboration-beesandbows": "2026-11-25",
+     "brewtifully-affiliate-mahj-mat-collaboration-smallman-shuffle": "2026-11-25",
+     "mahjong-mat-sleeksurface-made-in-usa-img2552": "2026-11-25",
+     "brewtifully-affiliate-mahj-mat-collaboration-mahjong-mat-chenille-rug-one-more-hand": "2026-11-25"
+    }
+   }
   },
   {
    "partner": true,
@@ -4423,7 +5153,14 @@
    "handles": [
     "peony-please-mahjong-mat",
     "bam-in-bloom-mahjong-mat"
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "peony-please-mahjong-mat": "2026-11-25",
+     "bam-in-bloom-mahjong-mat": "2026-11-25"
+    }
+   }
   },
   {
    "partner": true,
@@ -4449,7 +5186,18 @@
     "dont-be-koi-stm-artist-mahjong-mat",
     "merlot-stained-glass-mahjong-mat",
     "blue-and-cranberry-tie-dye-mahjong-mat"
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "mahj-in-motion-designs-by-kate-artist-mahjong-mat": "2026-11-27",
+     "silly-goose-society-designs-by-kate-artist-mahjong-mat": "2026-11-27",
+     "porcelain-posies-ac-studios-artist-mahjong-mat": "2026-11-25",
+     "dont-be-koi-stm-artist-mahjong-mat": "2026-11-25",
+     "merlot-stained-glass-mahjong-mat": "2026-11-24",
+     "blue-and-cranberry-tie-dye-mahjong-mat": "2026-11-24"
+    }
+   }
   },
   {
    "partner": true,
@@ -4493,7 +5241,13 @@
    "added_by": "brand_watch_autoadd (store read, no judgement step)",
    "handles": [
     "coming-soon-flirty-leopards"
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "coming-soon-flirty-leopards": "2026-11-29"
+    }
+   }
   },
   {
    "brand": "Miss Mahjong",
@@ -4510,7 +5264,13 @@
    "img": "https://cdn.shopify.com/s/files/1/0653/2294/2602/files/Marigold-Mat-hand-painted-mahjong-neoprene-mat.png?v=1795545239",
    "found": "2026-11-30T12:46",
    "source": "store, Main sweep Mon 11/30",
-   "source_kind": "store"
+   "source_kind": "store",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "marigold-mahjong-playing-mat": "2026-11-24"
+    }
+   }
   },
   {
    "brand": "Miss Mahjong",
@@ -4548,7 +5308,13 @@
    "img": "https://cdn.shopify.com/s/files/1/0653/2294/2602/files/PressedFlowersMat.png?v=1794957701",
    "found": "2026-11-30T12:46",
    "source": "store, Main sweep Mon 11/30",
-   "source_kind": "store"
+   "source_kind": "store",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "pressed-flowers-mahjong-playing-mat": "2026-11-17"
+    }
+   }
   },
   {
    "brand": "Noli June",
@@ -4565,7 +5331,13 @@
    "img": "https://cdn.shopify.com/s/files/1/1035/9898/1201/files/palm-springs-mahjong-tiles-224.webp?v=1795567706",
    "found": "2026-11-30T12:46",
    "source": "store, Main sweep Mon 11/30",
-   "source_kind": "store"
+   "source_kind": "store",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "palm-springs-mahjong-tiles": "2026-11-24"
+    }
+   }
   },
   {
    "brand": "Noli June",
@@ -4582,7 +5354,13 @@
    "img": "https://cdn.shopify.com/s/files/1/1035/9898/1201/files/2026_MRD_AshleyBenhamPhotography-7905copy.jpg?v=1794456336",
    "found": "2026-11-30T12:46",
    "source": "store, Main sweep Mon 11/30",
-   "source_kind": "store"
+   "source_kind": "store",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "sweetheart-mahjong-tile-set": "2026-11-11"
+    }
+   }
   },
   {
    "brand": "Mahj Mood",
@@ -4599,7 +5377,13 @@
    "img": "https://cdn.shopify.com/s/files/1/0944/7712/3887/files/1FFC4296-E9BA-4A1F-AF25-6BCD0209F2A2.jpg?v=1781836783",
    "found": "2026-11-30T12:46",
    "source": "store, Main sweep Mon 11/30",
-   "source_kind": "store"
+   "source_kind": "store",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "secret-garden-travel-mat": "2026-11-29"
+    }
+   }
   },
   {
    "brand": "Mahj Mood",
@@ -4616,7 +5400,13 @@
    "img": "https://cdn.shopify.com/s/files/1/0944/7712/3887/files/FullSizeRender_cdc7e864-cbd4-426c-bb47-5dfcd283322e.jpg?v=1795101988",
    "found": "2026-11-30T12:46",
    "source": "store, Main sweep Mon 11/30",
-   "source_kind": "store"
+   "source_kind": "store",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "lake-day-mahjong-mat-pre-order-ships-january": "2026-11-20"
+    }
+   }
   },
   {
    "brand": "Brewtifully",
@@ -4633,7 +5423,13 @@
    "img": "https://cdn.shopify.com/s/files/1/0558/4850/1302/files/b2cd010e6592ef7862791a150ebceade.jpg?v=1795989979",
    "found": "2026-11-30T12:46",
    "source": "store, Main sweep Mon 11/30",
-   "source_kind": "store"
+   "source_kind": "store",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "4layer-american-mahjong-tiles-set-swirl-green-and-pink": "2026-11-29"
+    }
+   }
   },
   {
    "brand": "Brewtifully",
@@ -4651,7 +5447,13 @@
    "found": "2026-11-30T12:46",
    "source": "store, Main sweep Mon 11/30",
    "source_kind": "store",
-   "hidden": true
+   "hidden": true,
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "mahjong-mat-sleeksurface-made-in-usa-peach-palm-mahjong": "2026-11-25"
+    }
+   }
   },
   {
    "brand": "Britt Mills",
@@ -4670,7 +5472,13 @@
    "source": "store, Main sweep Mon 11/30",
    "source_kind": "store",
    "hidden": true,
-   "hidden_why": "Dec 8 Tiffany: one Plumage card (neoprene + leatherette), and Nov 12 is old"
+   "hidden_why": "Dec 8 Tiffany: one Plumage card (neoprene + leatherette), and Nov 12 is old",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "plumage-leatherette-mahjong-mat": "2026-11-12"
+    }
+   }
   },
   {
    "brand": "Mac + Miller Mahjong",
@@ -4687,7 +5495,13 @@
    "img": "https://cdn.shopify.com/s/files/1/0957/7991/4038/files/4a4dafcb-e3e8-462d-9358-15bec23cb993.png?v=1794937885",
    "found": "2026-11-30T12:46",
    "source": "store, Main sweep Mon 11/30",
-   "source_kind": "store"
+   "source_kind": "store",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "heirloom-collection-gilded-ginkgo-classic-mahjong-mat": "2026-11-15"
+    }
+   }
   },
   {
    "brand": "Maison Mahj",
@@ -4706,7 +5520,13 @@
    "source": "store, Main sweep Mon 11/30",
    "source_kind": "store",
    "hidden": true,
-   "hidden_why": "Dec 8 Tiffany: Nov 14 news, no longer new"
+   "hidden_why": "Dec 8 Tiffany: Nov 14 news, no longer new",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "the-snowfall-mat": "2026-11-14"
+    }
+   }
   },
   {
    "brand": "Spools",
@@ -4723,7 +5543,13 @@
    "img": "https://cdn.shopify.com/s/files/1/0635/1323/1443/files/Purple_Peacock_Circle_31_small_file_63e43729-337c-4865-b19c-178f24d0030d.png?v=1794776747",
    "found": "2026-11-30T12:46",
    "source": "store, Main sweep Mon 11/30",
-   "source_kind": "store"
+   "source_kind": "store",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "purple-peacock-circle-mahjong-mat": "2026-11-15"
+    }
+   }
   },
   {
    "brand": "Sweet Jojo Designs",
@@ -4757,7 +5583,13 @@
    "img": "https://cdn.shopify.com/s/files/1/0742/9613/1723/files/Mahjong_Mat_71.png?v=1794467520",
    "found": "2026-11-30T12:46",
    "source": "store, Main sweep Mon 11/30",
-   "source_kind": "store"
+   "source_kind": "store",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "ivory-crocodile-print-mahjong-mat-shipped-rolled-up": "2026-11-12"
+    }
+   }
   },
   {
    "brand": "Anders Ruff",
@@ -4774,7 +5606,13 @@
    "img": "https://cdn.shopify.com/s/files/1/0593/2200/7719/files/Rack-Caddy-01.jpg?v=1795660282",
    "found": "2026-11-30T12:46",
    "source": "store, Main sweep Mon 11/30",
-   "source_kind": "store"
+   "source_kind": "store",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "the-rack-caddy-regatta-navy": "2026-11-25"
+    }
+   }
   },
   {
    "partner": true,
@@ -4798,7 +5636,11 @@
      "found": "2026-11-23T12:01",
      "what": "Launching Monday 11/30."
     }
-   ]
+   ],
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/reel/DgXWygbSHuq/"
+   }
   },
   {
    "partner": true,
@@ -4822,7 +5664,11 @@
      "found": "2026-11-23T12:01",
      "what": "Launching Monday 11/30."
     }
-   ]
+   ],
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/reel/DgXWygbSHuq/"
+   }
   },
   {
    "partner": true,
@@ -4913,7 +5759,11 @@
      "found": "2026-11-23T18:35",
      "what": "Next tile set announced, no date."
     }
-   ]
+   ],
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/reel/DgVR0JrAz2H/"
+   }
   },
   {
    "partner": true,
@@ -4934,7 +5784,13 @@
    "added_by": "brand_watch_autoadd (store read, no judgement step)",
    "handles": [
     "the-rack-caddy-champagne-toast"
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "the-rack-caddy-champagne-toast": "2026-11-25"
+    }
+   }
   },
   {
    "partner": true,
@@ -4980,7 +5836,15 @@
     "i-have-a-type-mahjong-magnet-1"
    ],
    "hidden": true,
-   "hidden_why": "Dec 8 Tiffany: magnets are not mahjong news; not a tile set"
+   "hidden_why": "Dec 8 Tiffany: magnets are not mahjong news; not a tile set",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "good-taste-better-tiles-mahjong-magnet": "2026-11-26",
+     "i-have-a-type-mahjong-magnet-2": "2026-11-26",
+     "i-have-a-type-mahjong-magnet-1": "2026-11-26"
+    }
+   }
   },
   {
    "partner": true,
@@ -5008,7 +5872,20 @@
     "odette-mahjong-mat",
     "delphine-mahjong-mat",
     "sylvie-mahjong-mat"
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "blushing-pines-mahjong-mat": "2026-11-27",
+     "cecily-mahjong-mat": "2026-11-26",
+     "rosalie-mahjong-mat": "2026-11-26",
+     "beatrice-mahjong-mat": "2026-11-26",
+     "felicity-mahjong-mat": "2026-11-26",
+     "odette-mahjong-mat": "2026-11-26",
+     "delphine-mahjong-mat": "2026-11-26",
+     "sylvie-mahjong-mat": "2026-11-26"
+    }
+   }
   },
   {
    "partner": true,
@@ -5029,7 +5906,13 @@
    "added_by": "brand_watch_autoadd (store read, no judgement step)",
    "handles": [
     "blooming-fabulous-mahjong-mat"
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "blooming-fabulous-mahjong-mat": "2026-11-28"
+    }
+   }
   },
   {
    "partner": true,
@@ -5053,7 +5936,16 @@
     "raspberry-quartz-20-premium-acrylic-magnetic-mahjong-racks-set-of-4-copy",
     "midnight-moss-20-premium-acrylic-magnetic-mahjong-racks-set-of-4-copy",
     "midnight-moss-20-premium-acrylic-magnetic-mahjong-racks-set-of-4"
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "raspberry-quartz-20-premium-acrylic-magnetic-mahjong-racks-set-of-4-copy-1": "2026-11-29",
+     "raspberry-quartz-20-premium-acrylic-magnetic-mahjong-racks-set-of-4-copy": "2026-11-27",
+     "midnight-moss-20-premium-acrylic-magnetic-mahjong-racks-set-of-4-copy": "2026-11-27",
+     "midnight-moss-20-premium-acrylic-magnetic-mahjong-racks-set-of-4": "2026-11-27"
+    }
+   }
   },
   {
    "partner": true,
@@ -5074,7 +5966,13 @@
    "added_by": "brand_watch_autoadd (store read, no judgement step)",
    "handles": [
     "the-starter-kit"
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "the-starter-kit": "2026-12-01"
+    }
+   }
   },
   {
    "partner": true,
@@ -5095,7 +5993,13 @@
    "added_by": "brand_watch_autoadd (store read, no judgement step)",
    "handles": [
     "parisian-mahjong-tile-set"
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "parisian-mahjong-tile-set": "2026-11-24"
+    }
+   }
   },
   {
    "partner": true,
@@ -5116,7 +6020,13 @@
    "added_by": "brand_watch_autoadd (store read, no judgement step)",
    "handles": [
     "brewtifully-affiliate-mahj-mat-collaboration-island-breeze"
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "brewtifully-affiliate-mahj-mat-collaboration-island-breeze": "2026-11-25"
+    }
+   }
   },
   {
    "partner": true,
@@ -5141,7 +6051,17 @@
     "coastal-craks-mahjong-mat",
     "dear-dot-mahjong-mat",
     "lemon-grove-social-mahjong-mat"
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "apricot-hour-mahjong-mat": "2026-11-25",
+     "the-posy-parlor-mahjong-mat": "2026-11-25",
+     "coastal-craks-mahjong-mat": "2026-11-25",
+     "dear-dot-mahjong-mat": "2026-11-25",
+     "lemon-grove-social-mahjong-mat": "2026-11-25"
+    }
+   }
   },
   {
    "partner": true,
@@ -5176,7 +6096,13 @@
    "source_kind": "store",
    "handles": [
     "pink-paloma-mahjong-mat"
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "pink-paloma-mahjong-mat": "2026-11-24"
+    }
+   }
   },
   {
    "partner": true,
@@ -5200,7 +6126,16 @@
     "the-heiress-mahjong-mat",
     "flutter-mahjong-mat",
     "the-sanctuary-mahjong-mat"
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "pretty-plume-mahjong-mat": "2026-11-14",
+     "the-heiress-mahjong-mat": "2026-11-14",
+     "flutter-mahjong-mat": "2026-11-14",
+     "the-sanctuary-mahjong-mat": "2026-11-14"
+    }
+   }
   },
   {
    "partner": true,
@@ -5221,7 +6156,13 @@
    "added_by": "brand_watch_autoadd (store read, no judgement step)",
    "handles": [
     "china-cabinet-mahjong-playing-mat"
-   ]
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "china-cabinet-mahjong-playing-mat": "2026-11-24"
+    }
+   }
   },
   {
    "partner": true,
@@ -5374,7 +6315,13 @@
    "img": "https://cdn.shopify.com/s/files/1/0593/2200/7719/files/PistachioPlaid-mat.jpg?v=1794337303",
    "source": "store",
    "source_kind": "store",
-   "added_by": "Main audit Nov 23 11pm"
+   "added_by": "Main audit Nov 23 11pm",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "ivy-league-pistachio-plaid-mahjong-ma": "2026-11-23"
+    }
+   }
   },
   {
    "partner": true,
@@ -5392,7 +6339,13 @@
    "img": "https://cdn.shopify.com/s/files/1/0717/6178/9088/files/PrismaticPetalssmallfile.png?v=1795400163",
    "source": "store",
    "source_kind": "store",
-   "added_by": "Main audit Nov 23 11pm"
+   "added_by": "Main audit Nov 23 11pm",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "prismatic-petals-mahjong-mat": "2026-11-22"
+    }
+   }
   },
   {
    "partner": true,
@@ -5410,7 +6363,13 @@
    "img": "https://cdn.shopify.com/s/files/1/0635/1323/1443/files/Willow_Wings_31_small_file.png?v=1794776722",
    "source": "store",
    "source_kind": "store",
-   "added_by": "Main audit Nov 23 11pm"
+   "added_by": "Main audit Nov 23 11pm",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "willow-wings-mahjong-mat": "2026-11-15"
+    }
+   }
   },
   {
    "partner": true,
@@ -5428,7 +6387,13 @@
    "img": "https://cdn.shopify.com/s/files/1/0558/4850/1302/files/940e36528fe6d7295ba56fb120b0f224.jpg?v=1795071067",
    "source": "store",
    "source_kind": "store",
-   "added_by": "Main audit Nov 23 11pm"
+   "added_by": "Main audit Nov 23 11pm",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "mahjong-mat-sleeksurface-made-in-usa-folkarts-autumn-love": "2026-11-19"
+    }
+   }
   },
   {
    "partner": true,
@@ -5446,7 +6411,13 @@
    "img": "https://cdn.shopify.com/s/files/1/0688/5182/6771/files/download_3d3138c5-411f-4a8e-8472-77e09b75dd4f.png?v=1795229972",
    "source": "store",
    "source_kind": "store",
-   "added_by": "Main audit Nov 23 11pm"
+   "added_by": "Main audit Nov 23 11pm",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "midnight-masquerade-mahjong-mat": "2026-11-21"
+    }
+   }
   },
   {
    "date": "2026-11-23",
@@ -5462,7 +6433,11 @@
    "url": "https://www.instagram.com/reel/DgGMEppy1z-/",
    "found": "2026-11-23T18:35",
    "source": "IG",
-   "source_kind": "social"
+   "source_kind": "social",
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/reel/DgGMEppy1z-/"
+   }
   },
   {
    "date": "2026-11-22",
@@ -5494,7 +6469,13 @@
    "url": "https://sundaymahjong.com/products/georgia-mahjong-rack-set",
    "found": "2026-11-22T18:40",
    "source": "store",
-   "source_kind": "store"
+   "source_kind": "store",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "georgia-mahjong-rack-set": "2026-11-22"
+    }
+   }
   },
   {
    "date": "2026-11-20",
@@ -5510,7 +6491,11 @@
    "source": "social",
    "source_kind": "social",
    "partner": true,
-   "found": "2026-11-21T13:40"
+   "found": "2026-11-21T13:40",
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/p/Df-d9qUo5WF/"
+   }
   },
   {
    "date": "2026-11-21",
@@ -5560,7 +6545,13 @@
    "source": "store",
    "source_kind": "store",
    "partner": true,
-   "found": "2026-11-21T13:40"
+   "found": "2026-11-21T13:40",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "lets-get-wild": "2026-11-18"
+    }
+   }
   },
   {
    "date": "2026-11-20",
@@ -5608,7 +6599,13 @@
     }
    ],
    "time": "10am CT",
-   "buy": "https://mahjmood.com/products/lake-day-pre-order-ships-february"
+   "buy": "https://mahjmood.com/products/lake-day-pre-order-ships-february",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "lake-day-pre-order-ships-february": "2026-11-20"
+    }
+   }
   },
   {
    "date": "2026-11-18",
@@ -5625,7 +6622,13 @@
    "source": "IG story",
    "source_kind": "social",
    "source_link": "https://www.instagram.com/stories/ohmymahjong/",
-   "action": "IG story 11/18 ~1:30pm ET 'NEW Shufflers have entered the chat' (Tennis + Football, link stickers). Store: both published 11/18 12:09pm CT, $20, available. Football: /products/football-shufflers. Story frame saved assets/launches/oh-my-mahjong-shufflers/."
+   "action": "IG story 11/18 ~1:30pm ET 'NEW Shufflers have entered the chat' (Tennis + Football, link stickers). Store: both published 11/18 12:09pm CT, $20, available. Football: /products/football-shufflers. Story frame saved assets/launches/oh-my-mahjong-shufflers/.",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "tennis-shufflers": "2026-11-18"
+    }
+   }
   },
   {
    "date": "2026-11-18",
@@ -5657,7 +6660,11 @@
    "buy": "https://www.bambirdboutique.com",
    "url": "https://www.bambirdboutique.com",
    "source": "brand email Tue 11/17 11:06am ET",
-   "source_kind": "email"
+   "source_kind": "email",
+   "new_proof": {
+    "kind": "email",
+    "ref": "brand email Tue 11/17 11:06am ET"
+   }
   },
   {
    "partner": true,
@@ -5717,7 +6724,11 @@
    "buy": "https://www.mahjongbysi.com",
    "url": "https://www.instagram.com/p/Df2hkM2jtGi/",
    "source": "IG post Tue 11/17 1pm ET",
-   "source_kind": "social"
+   "source_kind": "social",
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/p/Df2hkM2jtGi/"
+   }
   },
   {
    "date": "2026-11-16",
@@ -5802,7 +6813,11 @@
    "source": "IG + store",
    "source_kind": "store",
    "partner": true,
-   "urgency": "NOW"
+   "urgency": "NOW",
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/p/DftNraqFUq7/"
+   }
   },
   {
    "date": "2026-11-14",
@@ -5818,7 +6833,13 @@
    "source": "store",
    "source_kind": "store",
    "partner": true,
-   "urgency": "NOW"
+   "urgency": "NOW",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "be-mine-mahjong-mat": "2026-11-14"
+    }
+   }
   },
   {
    "date": "2026-11-14",
@@ -5836,7 +6857,13 @@
    "partner": true,
    "urgency": "NOW",
    "hidden": true,
-   "hidden_why": "Dec 8 Tiffany: Nov 14 news, no longer new"
+   "hidden_why": "Dec 8 Tiffany: Nov 14 news, no longer new",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "the-winter-garland-mat": "2026-11-14"
+    }
+   }
   },
   {
    "date": "2026-11-15",
@@ -5852,7 +6879,11 @@
    "source": "brand email Sun 11/15 8:29am ET",
    "source_kind": "email",
    "partner": true,
-   "urgency": "NOW"
+   "urgency": "NOW",
+   "new_proof": {
+    "kind": "email",
+    "ref": "brand email Sun 11/15 8:29am ET"
+   }
   },
   {
    "date": "2026-11-14",
@@ -5874,7 +6905,11 @@
    "history": [],
    "nocode": true,
    "source_kind": "store",
-   "updated": "2026-12-04T00:08"
+   "updated": "2026-12-04T00:08",
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/reel/DfqFMexpF1k/"
+   }
   },
   {
    "date": "2026-11-13",
@@ -5925,7 +6960,13 @@
    "source_kind": "store",
    "new": true,
    "hidden": true,
-   "hidden_why": "Dec 8: old (Nov 13), Plumage is one card"
+   "hidden_why": "Dec 8: old (Nov 13), Plumage is one card",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "plumage-ii-leatherette-mahjong-mat": "2026-11-13"
+    }
+   }
   },
   {
    "date": "2026-11-13",
@@ -5959,7 +7000,13 @@
    "found": "2026-11-13T12:05",
    "source": "store",
    "source_kind": "store",
-   "note": "Missed Nov 9-13: ShopMy brands' stores were not in the store watch (added Nov 13). Link is the plain product page until a ShopMy link is made (OVERDUE)."
+   "note": "Missed Nov 9-13: ShopMy brands' stores were not in the store watch (added Nov 13). Link is the plain product page until a ShopMy link is made (OVERDUE).",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "apres-mahjong-mat": "2026-12-10"
+    }
+   }
   },
   {
    "date": "2026-11-12",
@@ -6053,7 +7100,13 @@
    "buy": "https://letsbebesties.com/products/confetti-kaleidoscope-ohbon-studios-artist-mahjong-ma",
    "url": "https://letsbebesties.com/products/confetti-kaleidoscope-ohbon-studios-artist-mahjong-ma",
    "found": "2026-11-11T18:05",
-   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/letsbebesties-confetti-kaleidoscope-ohbon-studios-artist-mahjong-ma/01.png"
+   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/letsbebesties-confetti-kaleidoscope-ohbon-studios-artist-mahjong-ma/01.png",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "confetti-kaleidoscope-ohbon-studios-artist-mahjong-ma": "2026-11-11"
+    }
+   }
   },
   {
    "date": "2026-11-11",
@@ -6120,7 +7173,13 @@
    "new": true,
    "buy": "https://letsbebesties.com/products/cajun-christmas-lillian-claire-designs-artist-mahjong-mat",
    "url": "https://letsbebesties.com/products/cajun-christmas-lillian-claire-designs-artist-mahjong-mat",
-   "found": "2026-11-11T13:55"
+   "found": "2026-11-11T13:55",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "cajun-christmas-lillian-claire-designs-artist-mahjong-mat": "2026-11-11"
+    }
+   }
   },
   {
    "date": "2026-11-10",
@@ -6133,7 +7192,13 @@
    "url": "https://letsbebesties.com/products/chinoiserie-cabbage-plates-wanda-viola-artist-mahjong-mat",
    "day": "Tue 11/10",
    "time": "Tue 11/10 8:07pm ET",
-   "found": "2026-11-10T20:07"
+   "found": "2026-11-10T20:07",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "chinoiserie-cabbage-plates-wanda-viola-artist-mahjong-mat": "2026-11-10"
+    }
+   }
   },
   {
    "date": "2026-11-10",
@@ -6146,7 +7211,13 @@
    "url": "https://letsbebesties.com/products/sleeping-tiger-wanda-viola-artist-mahjong-mat",
    "day": "Tue 11/10",
    "time": "Tue 11/10 8:10pm ET",
-   "found": "2026-11-10T20:10"
+   "found": "2026-11-10T20:10",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "sleeping-tiger-wanda-viola-artist-mahjong-mat": "2026-11-10"
+    }
+   }
   },
   {
    "date": "2026-11-10",
@@ -6159,7 +7230,13 @@
    "url": "https://mahjongregister.com/products/rosewater-wine-double-sided-neoprene-mahjong-mat",
    "day": "Tue 11/10",
    "time": "Tue 11/10 7:30pm ET",
-   "found": "2026-11-10T19:30"
+   "found": "2026-11-10T19:30",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "rosewater-wine-double-sided-neoprene-mahjong-mat": "2026-11-10"
+    }
+   }
   },
   {
    "date": "2026-11-10",
@@ -6172,7 +7249,13 @@
    "url": "https://mahjongregister.com/products/blaire-briar-double-sided-neoprene-mahjong-mat",
    "day": "Tue 11/10",
    "time": "Tue 11/10 7:33pm ET",
-   "found": "2026-11-10T19:33"
+   "found": "2026-11-10T19:33",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "blaire-briar-double-sided-neoprene-mahjong-mat": "2026-11-10"
+    }
+   }
   },
   {
    "date": "2026-11-10",
@@ -6185,7 +7268,13 @@
    "url": "https://mahjongregister.com/products/tangerine-twist-double-sided-neoprene-mahjong-mat",
    "day": "Tue 11/10",
    "time": "Tue 11/10 7:34pm ET",
-   "found": "2026-11-10T19:34"
+   "found": "2026-11-10T19:34",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "tangerine-twist-double-sided-neoprene-mahjong-mat": "2026-11-10"
+    }
+   }
   },
   {
    "date": "2026-11-10",
@@ -6198,7 +7287,13 @@
    "url": "https://mahjongregister.com/products/poppy-prep-double-sided-neoprene-mahjong-mat",
    "day": "Tue 11/10",
    "time": "Tue 11/10 7:34pm ET",
-   "found": "2026-11-10T19:34"
+   "found": "2026-11-10T19:34",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "poppy-prep-double-sided-neoprene-mahjong-mat": "2026-11-10"
+    }
+   }
   },
   {
    "brand": "Noli June",
@@ -6246,7 +7341,13 @@
    "action": "Reshare their post + code MAHJMATCH sticker; new in Find Your Mat-ch after photo flags",
    "url": "https://www.letsmahj-on.com/products/lets-golf-celedon-mist",
    "found": "2026-11-09",
-   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/089662ddfcef7047f14e756a4469e59fa87ab2d4/assets/launches/letsmahj-on-lets-golf-celedon-mist/01.jpg"
+   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/089662ddfcef7047f14e756a4469e59fa87ab2d4/assets/launches/letsmahj-on-lets-golf-celedon-mist/01.jpg",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "lets-golf-celedon-mist": "2026-11-09"
+    }
+   }
   },
   {
    "date": "2026-11-09",
@@ -6256,7 +7357,11 @@
    "tag": "mat",
    "action": "Reshare their launch reel + code MAHJMATCH sticker",
    "url": "https://www.instagram.com/reel/DfiVSKTx2FJ/",
-   "found": "2026-11-09"
+   "found": "2026-11-09",
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/reel/DfiVSKTx2FJ/"
+   }
   },
   {
    "date": "2026-11-09",
@@ -6318,7 +7423,13 @@
    "tag": "mat",
    "action": "New in Find Your Mat-ch (queued for photo flags)",
    "url": "https://letsbebesties.com/products/nutcracker-christmas-mahjong-mat",
-   "found": "2026-11-08"
+   "found": "2026-11-08",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "nutcracker-christmas-mahjong-mat": "2026-11-08"
+    }
+   }
   },
   {
    "date": "2026-11-08",
@@ -6399,7 +7510,13 @@
    "tag": "mats",
    "action": "New in Find Your Mat-ch (holiday)",
    "url": "https://letsbebesties.com/products/pink-christmas-mahjong-mat",
-   "found": "2026-11-06"
+   "found": "2026-11-06",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "pink-christmas-mahjong-mat": "2026-11-06"
+    }
+   }
   },
   {
    "date": "2026-11-06",
@@ -6465,7 +7582,13 @@
    "url": "https://missmahjong.com/products/mini-miss-classic-travel-mahjong-bundle",
    "found": "2026-11-03",
    "img": "https://cdn.shopify.com/s/files/1/0653/2294/2602/files/Cover-ClassicTravel.png?v=1792428199",
-   "new": true
+   "new": true,
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "mini-miss-classic-travel-mahjong-bundle": "2026-10-19"
+    }
+   }
   },
   {
    "date": "2026-11-03",
@@ -6535,7 +7658,13 @@
    "source_kind": "store",
    "noimg": true,
    "order": 99,
-   "action": "Text-only card (no photo for Splash of Color: no_photo_brands). order 99 keeps Splash at the bottom of the section."
+   "action": "Text-only card (no photo for Splash of Color: no_photo_brands). order 99 keeps Splash at the bottom of the section.",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "cherry-baby-4-layer-american-mahjong-tiles-set": "2026-11-20"
+    }
+   }
   },
   {
    "date": "2026-11-22",
@@ -6553,7 +7682,11 @@
    "day": "Sun 11/22",
    "time": "LIVE now",
    "history": [],
-   "img": "https://cdn.shopify.com/s/files/1/0659/3200/1489/files/mint-white-nutcracker-mahjong-tile-set-with-bag-tiles-277.webp?v=1795662246"
+   "img": "https://cdn.shopify.com/s/files/1/0659/3200/1489/files/mint-white-nutcracker-mahjong-tile-set-with-bag-tiles-277.webp?v=1795662246",
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/reel/Df7fG1Sp97V/"
+   }
   },
   {
    "brand": "Middle & Main",
@@ -6566,7 +7699,11 @@
    "img": "https://www.middleandmainmahjong.com/cdn/shop/files/Untitled_design_1.png?v=1736279896&width=1200",
    "date": "2026-11-17",
    "day": "Tue 11/17",
-   "found": "2026-11-17T12:00"
+   "found": "2026-11-17T12:00",
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/reel/DfcJsTxyEiw/"
+   }
   },
   {
    "date": "2026-11-21",
@@ -6591,7 +7728,11 @@
    "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/faitamain-fleurs-de-fete-minuit/story-1120.jpg",
    "source_link": "https://www.instagram.com/stories/fait.a.main/",
    "hidden": true,
-   "action": "HIDDEN Nov 22: the Sat 11/21 date has passed and there is no public product page. Bring it back under Just dropped when a product page is live."
+   "action": "HIDDEN Nov 22: the Sat 11/21 date has passed and there is no public product page. Bring it back under Just dropped when a product page is live.",
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/reel/Df6Q8O2MZeG/"
+   }
   },
   {
    "partner": true,
@@ -6623,7 +7764,13 @@
    "buy": "https://letsbebesties.com/products/el-tigre-lillian-claire-designs-artist-mahjong-mat",
    "url": "https://letsbebesties.com/products/el-tigre-lillian-claire-designs-artist-mahjong-mat",
    "source": "store",
-   "source_kind": "store"
+   "source_kind": "store",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "el-tigre-lillian-claire-designs-artist-mahjong-mat": "2026-12-05"
+    }
+   }
   },
   {
    "partner": true,
@@ -6639,7 +7786,11 @@
    "buy": "https://brewtifully.com",
    "url": "https://www.instagram.com/reel/DgjxnUFgKxT/",
    "source": "IG reel Sat 12/5",
-   "source_kind": "social"
+   "source_kind": "social",
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/reel/DgjxnUFgKxT/"
+   }
   },
   {
    "partner": true,
@@ -6687,7 +7838,13 @@
    "url": "https://peacelovemahjong.com/products/wavy-mahjong-rack-pusher-set",
    "img": "https://cdn.shopify.com/s/files/1/0812/7230/8004/files/Colorful_Wavy_Sunburst_Wheel.png?v=1796761865",
    "source": "store watch",
-   "source_kind": "store"
+   "source_kind": "store",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "wavy-mahjong-rack-pusher-set": "2026-12-08"
+    }
+   }
   },
   {
    "partner": true,
