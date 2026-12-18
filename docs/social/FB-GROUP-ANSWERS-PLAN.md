@@ -39,10 +39,10 @@ Still to join (her Nov 12 yes to "join every substantial mahj group, a few a day
 ## How we will know it works
 The weekly Find Your Mat-ch number (docs/analytics/FYM-WEEKLY.md) already counts visits. Group answers get their own count: answers posted, replies and reactions, and visits on the days answers went out. Four weeks, then keep, change or stop.
 
-## The one decision that is hers
-Her rule is that nothing is posted under her name without her seeing the exact words. Answers lose their value after a few hours, so two ways to run it:
-- **A. She approves each one.** Up to 3 drafts a day on one HQ card, picture and words shown as they will appear; she taps yes. Slower, and it is daily work for her.
-- **B. She approves the pattern once.** She sees 5 real example answers, approves the shape (picture + two lines + link rule), and Claude posts answers of that shape without asking each time. Anything outside the shape still goes to her.
-Main's recommendation: B, after she has seen the 5 examples.
+## Decided (Tiffany, Dec 18 5:55am)
+- **B.** She approves the pattern once, after seeing 5 real example answers. Never one-by-one approval.
+- **One-week trial**, then count what it brought and keep or stop.
+- **Usage:** this is the first job switched off when usage is scarce. One short sitting in her Chrome a day, at most 3 answers; no sitting on a day with nothing new to answer.
+- **Intro posts count for more than comments** (a comment reaches one person; a post reaches the group). Where a group allows it, one intro post, with text she approves once.
 
-Needs from her: look at the 5 example answers when they are on HQ, then A or B.
+Needs from her: look at the 5 example answers and the intro post text when they arrive in the main chat.
