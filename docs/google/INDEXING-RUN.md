@@ -113,3 +113,6 @@ Test a discount code. Type a password. Solve a CAPTCHA. Make a second request fo
 - WAITING (Main, Fri Dec 18 2026 1:20pm ET, her Chrome): /glow-wild-mahjong-tile-matches. REAL EDIT saved: OMM lookbook table photo added to At The Table. Saved, NOT requested.
 - WAITING (Main, Fri Dec 18 2026 1:20pm ET, her Chrome): /solara-mahjong-tile-matches. REAL EDIT saved: OMM lookbook table photo added to At The Table. Saved, NOT requested.
 - WAITING (Main, Fri Dec 18 2026 1:20pm ET, her Chrome): /moonlight-mahjong-tile-matches. REAL EDIT saved: OMM lookbook table photo added to At The Table. Saved, NOT requested.
+- WAITING (Main, Fri Dec 18 2026 12:35pm ET, her Chrome): /mahj-mood-discount-code. REAL EDIT saved: curiosity-line test sentence (docs/tests/CURIOSITY-LINE-TEST-dec18.md); date untouched. Saved, NOT requested.
+- WAITING (Main, Fri Dec 18 2026 12:35pm ET, her Chrome): /mac-and-miller-mahjong-discount-code. REAL EDIT saved: curiosity-line test sentence (docs/tests/CURIOSITY-LINE-TEST-dec18.md); date untouched. Saved, NOT requested.
+- WAITING (Main, Fri Dec 18 2026 12:35pm ET, her Chrome): /charleston-mahjong-club-discount-code. REAL EDIT saved: curiosity-line test sentence (docs/tests/CURIOSITY-LINE-TEST-dec18.md); date untouched. Saved, NOT requested.
