@@ -12,12 +12,14 @@
    "n": 1,
    "start": "2026-12-13T15:00:00+00:00",
    "note": "clock starts at the later of this time and the previous batch going live; one FYM release per batch (gate, independent QA, three places, warm jsDelivr)",
-   "left": 45
+   "left": 0,
+   "done": "2026-12-18T06:52+00:00"
   },
   {
    "n": 2,
    "start": "2026-12-13T15:00:00+00:00",
-   "note": "clock starts at the later of this time and the previous batch going live; one FYM release per batch (gate, independent QA, three places, warm jsDelivr)"
+   "note": "clock starts at the later of this time and the previous batch going live; one FYM release per batch (gate, independent QA, three places, warm jsDelivr)",
+   "left": 48
   },
   {
    "n": 3,
@@ -108,7 +110,7 @@
    "brand": "Oh My Mahjong",
    "batch": 1,
    "baseline": 26,
-   "now": 26,
+   "now": 0,
    "patterned": 1,
    "commission_since_oct1": 7468,
    "order": [
@@ -166,13 +168,14 @@
     "taylor": "flat",
     "willow": "flat",
     "year-of-the-goat": "flat"
-   }
+   },
+   "last_progress": "2026-12-18T06:52+00:00"
   },
   {
    "brand": "My Fair Mahjong",
    "batch": 1,
    "baseline": 16,
-   "now": 16,
+   "now": 0,
    "patterned": 2,
    "commission_since_oct1": 2096,
    "order": [
@@ -210,13 +213,14 @@
     "my-fair-mahjong-the-scandinavian-folk-art-series": "flat",
     "my-fair-mahjong-the-southwest-series": "flat",
     "my-fair-mahjong-the-texas-series": "flat"
-   }
+   },
+   "last_progress": "2026-12-18T06:52+00:00"
   },
   {
    "brand": "Bam Bird Boutique",
    "batch": 1,
    "baseline": 3,
-   "now": 3,
+   "now": 0,
    "patterned": 2,
    "commission_since_oct1": 3456,
    "order": [
@@ -228,7 +232,8 @@
     "bam-bird-boutique-boots-bubbles": "tiny 92x128",
     "bam-bird-boutique-boots-and-bubbles-pink-swirl": "tiny 94x128",
     "bam-bird-boutique-origami-timber": "tiny 91x133"
-   }
+   },
+   "last_progress": "2026-12-18T06:52+00:00"
   },
   {
    "brand": "Bespoke Mahjong",
@@ -1033,6 +1038,6 @@
    }
   }
  ],
- "checked": "2026-12-18T01:24+00:00",
- "live_version": "1.25.23"
+ "checked": "2026-12-18T06:52+00:00",
+ "live_version": "1.25.25"
 }

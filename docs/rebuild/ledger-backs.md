@@ -1,18 +1,17 @@
-# Table view walls backlog ledger (auto; scripts/rebuild/backs_ledger.py; live 1.25.23)
+# Table view walls backlog ledger (auto; scripts/rebuild/backs_ledger.py; live 1.25.25)
 
 Rule: gate [177] (no new flat walls). Plan: docs/fym/BACKS-BACKLOG-PLAN.md on the live branch. Work starts Sun Dec 13 10am ET (her call).
 
-ALARMS:
-- BACKS ALARM: batch 1 (Oh My Mahjong, My Fair Mahjong, Bam Bird Boutique) has 45 sets with flat walls and no progress for 72h (limit 48h). Owner: rebuild session. Next: cut patches (builder/table_view/patch_sheet_nov20.py), gate, independent QA, ship.
+No alarms.
 
-Active batch: 1
+Active batch: 2
 
 | Batch | Brand | Dec 12 | Live now | Patterned first | Last progress | Staged |
 |---|---|---|---|---|---|---|
 | 0 | Mah Jongg Maven | 25 | 0 | 4 | 2026-12-15T01:27+00:00 | - |
-| 1 | Oh My Mahjong | 26 | 26 | 1 | - | - |
-| 1 | My Fair Mahjong | 16 | 16 | 2 | - | - |
-| 1 | Bam Bird Boutique | 3 | 3 | 2 | - | - |
+| 1 | Oh My Mahjong | 26 | 0 | 1 | 2026-12-18T06:52+00:00 | - |
+| 1 | My Fair Mahjong | 16 | 0 | 2 | 2026-12-18T06:52+00:00 | - |
+| 1 | Bam Bird Boutique | 3 | 0 | 2 | 2026-12-18T06:52+00:00 | - |
 | 2 | Bespoke Mahjong | 30 | 30 | 10 | - | - |
 | 2 | Mac + Miller Mahjong | 4 | 4 | 0 | - | - |
 | 2 | Virora Mahjong | 14 | 14 | 0 | - | - |
@@ -45,8 +44,8 @@ Active batch: 1
 | Batch | Starts (UTC) | Sets left | Done |
 |---|---|---|---|
 | 0 | 2026-12-13T15:00:00+00:00 | 0 | 2026-12-15T01:27+00:00 |
-| 1 | 2026-12-13T15:00:00+00:00 | 45 | - |
-| 2 | 2026-12-13T15:00:00+00:00 | ? | - |
+| 1 | 2026-12-13T15:00:00+00:00 | 0 | 2026-12-18T06:52+00:00 |
+| 2 | 2026-12-13T15:00:00+00:00 | 48 | - |
 | 3 | 2026-12-13T15:00:00+00:00 | ? | - |
 | 4 | 2026-12-13T15:00:00+00:00 | ? | - |
 | 5 | 2026-12-13T15:00:00+00:00 | ? | - |
