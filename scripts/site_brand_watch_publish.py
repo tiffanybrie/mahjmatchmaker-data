@@ -64,10 +64,10 @@ try:
     _L = 'site/livepatch/brand-watch/page-block-loader.html'; _l = open(_L).read()
     _si = _l.rfind('<script', 0, _l.find("live.json'"))
     # Dec 18 2026 (Tiffany 3:02am yes): the pasted copy is what Google reads and only changes when a chat pastes it, so it carries
-    # NO date lines: the "Week of" label and the "Last updated" line are cut here. Visitors still see both (the live block has them).
+    # NO date lines: the "Week of" label and the "Last updated" line are cut here. Visitors still see both: the pasted copy's version ends in -pasted so the loader always swaps the live block in.
     import re as _re
     _fb = _re.sub(r'<div class="bw-week">[^<]*</div>\s*|<p class="bw-updated">[^<]*</p>\s*', '', open(B).read().rstrip('\n'))
-    open(_L, 'w').write('<div id="bw-root" data-bw-ver="%s">\n' % j['version'] + _fb + '\n</div>\n' + _l[_si:])
+    open(_L, 'w').write('<div id="bw-root" data-bw-ver="%s-pasted">\n' % j['version'] + _fb + '\n</div>\n' + _l[_si:])
     _o = open('docs/OVERDUE.md').read()
     if 'BRAND WATCH FALLBACK PASTE' not in _o:
         open('docs/OVERDUE.md', 'a').write(f"- since {now.strftime('%Y-%m-%d')} | BRAND WATCH FALLBACK PASTE: site/livepatch/brand-watch/page-block-loader.html was rebuilt by the publish; paste it over the /brand-watch code block in Squarespace (needs Chrome), then delete this line. | first chat with Chrome\n")
