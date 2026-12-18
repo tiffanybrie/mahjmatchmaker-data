@@ -507,29 +507,6 @@
   {
    "partner": true,
    "urgency": "NOW",
-   "found": "2026-12-17T12:55",
-   "date": "2026-12-18",
-   "day": "Fri 12/18",
-   "time": "Fri 12/18 10am CT",
-   "brand": "Mahj Mood",
-   "tag": "racks",
-   "new": true,
-   "what": "Luxe Opaline racks, a surprise drop inspired by @themahjere's Opaline tiles, arrive Fri 12/18 at 10am CT.",
-   "buy": "https://mahjmood.com",
-   "url": "https://mahjmood.com",
-   "source": "IG story",
-   "source_kind": "social",
-   "source_link": "https://www.instagram.com/stories/mahj_mood/",
-   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/mahj-mood-opaline-racks/opaline-rack-crop.jpg",
-   "new_proof": {
-    "kind": "story",
-    "link": "https://www.instagram.com/stories/mahj_mood/",
-    "screenshot": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/mahj-mood-opaline-racks/opaline-rack-crop.jpg"
-   }
-  },
-  {
-   "partner": true,
-   "urgency": "NOW",
    "found": "2026-12-17T13:40",
    "date": "2026-12-19",
    "day": "Sat 12/19",
@@ -1387,6 +1364,31 @@
   }
  ],
  "just_dropped": [
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-17T12:55",
+   "date": "2026-12-18",
+   "day": "Fri 12/18",
+   "time": "Live now",
+   "brand": "Mahj Mood",
+   "tag": "racks",
+   "new": true,
+   "what": "Luxe Opaline racks, a new set inspired by @themahjere's Opaline tiles, are live now.",
+   "buy": "https://mahjmood.com/products/luxe-racks-opaline-4",
+   "url": "https://mahjmood.com/products/luxe-racks-opaline-4",
+   "source": "https://mahjmood.com/products/luxe-racks-opaline-4",
+   "source_kind": "store",
+   "source_link": "https://www.instagram.com/stories/mahj_mood/",
+   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/mahj-mood-opaline-racks/opaline-rack-crop.jpg",
+   "new_proof": {
+    "kind": "store",
+    "link": "https://mahjmood.com/products/luxe-racks-opaline-4",
+    "created": "2026-12-17T09:07-06:00",
+    "published": "2026-12-18T09:55-06:00"
+   },
+   "restock": null
+  },
   {
    "partner": true,
    "urgency": "NOW",
