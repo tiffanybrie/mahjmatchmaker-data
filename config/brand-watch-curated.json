@@ -1373,7 +1373,9 @@
    "added_by": "brand_watch_autoadd (store read, no judgement step)",
    "handles": [
     "sienna-desk-mat"
-   ]
+   ],
+   "hidden": true,
+   "hidden_why": "A desk mat is not a mahjong mat (Tiffany Dec 18 6:12am)."
   },
   {
    "partner": true,
@@ -1672,17 +1674,16 @@
    "day": "Mon 12/14",
    "time": "LIVE now",
    "brand": "Britt Mills",
-   "what": "New mats on their site: Charcoal Blooms Desk Mat, Charcoal Blooms Leatherette Mat, Everly Leatherette Mat, Grace Leatherette Mat.",
+   "what": "New leatherette mahjong mats on their site: Charcoal Blooms, Everly and Grace.",
    "tag": "mat",
    "new": true,
-   "buy": "https://brittmillsdesign.com/products/charcoal-blooms-desk-mat",
-   "url": "https://brittmillsdesign.com/products/charcoal-blooms-desk-mat",
-   "img": "https://cdn.shopify.com/s/files/1/1184/0004/files/8062820673475409350_2048.jpg?v=1797277836",
+   "buy": "https://brittmillsdesign.com/products/charcoal-blooms-leatherette-mahjong-mat",
+   "url": "https://brittmillsdesign.com/products/charcoal-blooms-leatherette-mahjong-mat",
+   "img": "https://cdn.shopify.com/s/files/1/1184/0004/files/CharcoalBloomsLeatherette.jpg?v=1797275993",
    "source": "store",
    "source_kind": "store",
    "added_by": "brand_watch_autoadd (store read, no judgement step)",
    "handles": [
-    "charcoal-blooms-desk-mat",
     "charcoal-blooms-leatherette-mahjong-mat",
     "everly-leatherette-mahjong-mat",
     "grace-leatherette-mahjong-mat"

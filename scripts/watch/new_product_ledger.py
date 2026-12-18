@@ -26,7 +26,7 @@ def partner(b): k = n(b); return k not in removed and any(p and (p == k or p.sta
 def code_ok(b):
     k = n(b); t = next((v for kk, v in terms.items() if kk and (kk == k or kk.startswith(k) or k.startswith(kk))), {})
     return 'coming soon' not in str(t.get('status', '')).lower()
-SKIP = re.compile(r'tablecloth|printable|pillow|placemat|napkin|runner|sweatshirt|tee\b|bag|pouch|tray|coaster|ornament|sticker|candle|scarf|notepad|mouse|cutting board|apron|magnet|gift card|sample|freegift|100% off|bundle|builder|keychain|charm|shuffler|card\b|wholesale|custom|personaliz|mug|tumbler|t-shirt|hoodie', re.I)
+SKIP = re.compile(r'desk mat|desk pad|mouse ?pad|yoga mat|bath mat|door ?mat|play ?mat|tablecloth|printable|pillow|placemat|napkin|runner|sweatshirt|tee\b|bag|pouch|tray|coaster|ornament|sticker|candle|scarf|notepad|mouse|cutting board|apron|magnet|gift card|sample|freegift|100% off|bundle|builder|keychain|charm|shuffler|card\b|wholesale|custom|personaliz|mug|tumbler|t-shirt|hoodie', re.I)
 def fym_keys():
     try:
         lj = json.loads(urllib.request.urlopen('https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/fym-site-preview/site-app/live.json', timeout=20).read())
