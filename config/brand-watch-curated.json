@@ -641,26 +641,32 @@
   },
   {
    "urgency": "SOON",
-   "date": "",
-   "day": "",
-   "time": "Preorder, estimated delivery on page",
+   "date": "2026-12-21",
+   "day": "Mon 12/21",
+   "time": "Arrives Mon 12/21, ships after",
    "brand": "Mahj Mood",
    "tag": "mat",
    "new": true,
-   "what": "The Eloise Collection Mat, a collab with Four Winds Social ($70), is listed as a preorder.",
+   "what": "The Eloise Collection Mat, a collab with Four Winds Social ($70), arrives at Mahj Mood on Monday 12/21 and ships out right after. It is on preorder now.",
    "buy": "https://mahjmood.com/products/the-eloise-collection-mat-collab-with-four-winds-social-pre-order-estimated-delivery",
    "url": "https://mahjmood.com/products/the-eloise-collection-mat-collab-with-four-winds-social-pre-order-estimated-delivery",
    "img": "https://cdn.shopify.com/s/files/1/0944/7712/3887/files/E330D0F1-8C5D-4801-AD54-CF4E03AB1690.jpg?v=1784563405",
-   "source": "store",
+   "source": "IG story",
    "partner": true,
-   "found": "2026-12-10T09:40",
-   "source_kind": "store",
+   "found": "2026-12-18T20:42",
+   "source_kind": "social",
    "new_proof": {
     "kind": "store",
     "dates": {
      "the-eloise-collection-mat-collab-with-four-winds-social-pre-order-estimated-delivery": "2026-12-10"
     }
-   }
+   },
+   "history": [
+    {
+     "found": "2026-12-10T09:40",
+     "what": "The Eloise Collection Mat, a collab with Four Winds Social ($70), is listed as a preorder."
+    }
+   ]
   },
   {
    "partner": true,
@@ -9577,7 +9583,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-18T18:40",
+ "updated": "2026-12-18T20:42",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
