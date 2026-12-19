@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19 01:24Z",
+ "generated": "2026-12-19 20:19Z",
  "hub_status": 200,
  "rows": [
   {
@@ -55,7 +55,7 @@
     "2026-12-15"
    ],
    "verified_present": true,
-   "last_payout_row": "2026-12-10",
+   "last_payout_row": "2026-12-15",
    "route": "see link-routes.json (not joined yet)"
   },
   {
@@ -224,7 +224,7 @@
     "2026-12-01"
    ],
    "verified_present": true,
-   "last_payout_row": "2026-11-09",
+   "last_payout_row": "2026-12-14",
    "route": "see link-routes.json (not joined yet)"
   },
   {
@@ -599,7 +599,7 @@
     "2026-12-15"
    ],
    "verified_present": true,
-   "last_payout_row": "2026-11-25",
+   "last_payout_row": "2026-12-15",
    "route": "see link-routes.json (not joined yet)"
   },
   {
@@ -625,14 +625,14 @@
    "page": "/oh-my-mahjong-discount-code",
    "page_live_200": true,
    "code_named_on_page": true,
-   "verified_line": "December 17, 2026",
-   "faq_verified": "December 17, 2026",
+   "verified_line": "December 19, 2026",
+   "faq_verified": "December 19, 2026",
    "verified_spots_agree": true,
    "dates_seen_in_text": [
-    "December 17, 2026"
+    "December 19, 2026"
    ],
    "dateModified": [
-    "2026-12-17"
+    "2026-12-19"
    ],
    "verified_present": true,
    "last_payout_row": "2026-12-10",
@@ -746,7 +746,7 @@
     "2026-12-04"
    ],
    "verified_present": true,
-   "last_payout_row": "none on record",
+   "last_payout_row": "2026-12-15",
    "route": "see link-routes.json (not joined yet)"
   },
   {
@@ -800,7 +800,7 @@
     "2026-12-15"
    ],
    "verified_present": true,
-   "last_payout_row": "2026-11-29",
+   "last_payout_row": "2026-12-17",
    "route": "see link-routes.json (not joined yet)"
   },
   {
