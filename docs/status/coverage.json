@@ -1,18 +1,18 @@
 {
- "at": "2026-12-18T06:51:01",
+ "at": "2026-12-19T06:52:13",
  "fym": "v119",
  "sources": {
   "fym": "site-app/fym-v119/index.html @569598b5 (live /find-your-match)",
   "gallery": "matgallery-v125.json @da42e87e (live /mahjong-mats, data-fym=v125)",
   "search": "search-index.json @02895a12 (live search.js pin)"
  },
- "net_at": "2026-12-18T06:51:01",
+ "net_at": "2026-12-19T06:52:13",
  "summary": "8 OK, 21 GAP, 1 UNKNOWN",
  "gaps": [
-  "Live brand pages with a verified line within 9 days: 16 of 47 (target all); as of 2026-12-18T06:51 | missing: amahj-discount-code (2026-12-04), amanda-toppe-discount-code (2026-12-04), bam-lets-mahjong-discount-code (2026-12-07), bespoke-mahjong-discount-code (2026-12-07), bird-and-bamboo-discount-code (2026-12-01), bird-bam-tiles-discount-code (2026-12-03) +25 more",
+  "Live brand pages with a verified line within 9 days: 14 of 47 (target all); as of 2026-12-19T06:52 | missing: amahj-discount-code (2026-12-04), amanda-toppe-discount-code (2026-12-04), bam-lets-mahjong-discount-code (2026-12-07), bespoke-mahjong-discount-code (2026-12-07), bird-and-bamboo-discount-code (2026-12-01), bird-bam-tiles-discount-code (2026-12-03) +27 more",
   "Hub brands with their own brand page: 46 of 47 (target all) | missing: Fait à Main",
   "Live brand pages in the sitemap but not on the codes hub: 1 (target 0) | missing: /sunday-mahjong-discount-code",
-  "Approved/overdue items older than 3 days (OVERDUE + DESK Blocked): 361 (target 0); 25 more carry no date, so they cannot age (give each a date) | missing: OVERDUE Dec 6: since 2026-12-06 | PLANOLY AUDIT (d) Sun Dec 6 ~9:50pm ET (6th night):, OVERDUE Dec 6: since 2026-12-06 | PLANOLY FB TARGETS missing on 10 IG groups (rule d), OVERDUE Dec 6: since 2026-12-06 | NEW ALBUM (f): hq/indexing rows for Beaumont, Deco , OVERDUE Dec 6: since 2026-12-06 | BRAND WATCH REBUILD (Dec 6 12:46pm) built, NOT publ, OVERDUE Dec 6: since 2026-12-06 | FYM 1.25.14 (4 Brand Watch tile sets + 3 Charleston, OVERDUE Dec 6: since 2026-12-06 | CMC CABANA CLUB + APRES-SKI double album: slot Mon  +355 more",
+  "Approved/overdue items older than 3 days (OVERDUE + DESK Blocked): 374 (target 0); 25 more carry no date, so they cannot age (give each a date) | missing: OVERDUE Dec 6: since 2026-12-06 | PLANOLY AUDIT (d) Sun Dec 6 ~9:50pm ET (6th night):, OVERDUE Dec 6: since 2026-12-06 | PLANOLY FB TARGETS missing on 10 IG groups (rule d), OVERDUE Dec 6: since 2026-12-06 | NEW ALBUM (f): hq/indexing rows for Beaumont, Deco , OVERDUE Dec 6: since 2026-12-06 | BRAND WATCH REBUILD (Dec 6 12:46pm) built, NOT publ, OVERDUE Dec 6: since 2026-12-06 | FYM 1.25.14 (4 Brand Watch tile sets + 3 Charleston, OVERDUE Dec 6: since 2026-12-06 | CMC CABANA CLUB + APRES-SKI double album: slot Mon  +368 more",
   "ShopMy mats live in FYM: 0 of 0 (target all); shopmy-crosscheck-2026-12-17.json: ? staged, 0 Amazon (her pick), 0 skipped, 0 photo-held; checked against v123, live is v119",
   "Mats with a price (price filter hides the rest): 1451 of 1574 (target all) | missing: Oh My Mahjong 32, Amazon 28, Let's Be Besties 22, Rebecca Illustrated 7, Bespoke Mahjong 5, Tigre de Tartan 5 +13 more",
   "Visible FYM mats that are in the Mat Gallery: 1490 of 1506 (target all); out on purpose: side B / twin listing 44, duplicate (hidden_oct20.csv) 3, gallery photo hold (with reason) 8, House of Hearts (FYM only, Oct 25) 8, duplicate photo merged into its twin 5, removed brand: her album-matched mats kept in the gallery (Nov 6 1:33pm) 9 | missing: Mahjong Register: Butterfly Belle Premium, Mahjong Register: Pretty in Plum Premium, Mahjong Register: Buttercup Cherie Premium, Mahjong Register: Snowflake Lodge Premium, Mahjong Register: Peppermint Patty Premium, Mahjong Register: Letters to Santa Premium +10 more",
@@ -66,10 +66,10 @@
    "id": "verified",
    "area": "Codes",
    "status": "GAP",
-   "have": 16,
+   "have": 14,
    "total": 47,
    "target": "all",
-   "text": "Live brand pages with a verified line within 9 days: 16 of 47 (target all); as of 2026-12-18T06:51 | missing: amahj-discount-code (2026-12-04), amanda-toppe-discount-code (2026-12-04), bam-lets-mahjong-discount-code (2026-12-07), bespoke-mahjong-discount-code (2026-12-07), bird-and-bamboo-discount-code (2026-12-01), bird-bam-tiles-discount-code (2026-12-03) +25 more"
+   "text": "Live brand pages with a verified line within 9 days: 14 of 47 (target all); as of 2026-12-19T06:52 | missing: amahj-discount-code (2026-12-04), amanda-toppe-discount-code (2026-12-04), bam-lets-mahjong-discount-code (2026-12-07), bespoke-mahjong-discount-code (2026-12-07), bird-and-bamboo-discount-code (2026-12-01), bird-bam-tiles-discount-code (2026-12-03) +27 more"
   },
   {
    "id": "hub_pages",
@@ -93,10 +93,10 @@
    "id": "approved_old",
    "area": "Ops",
    "status": "GAP",
-   "have": 361,
-   "total": 422,
+   "have": 374,
+   "total": 428,
    "target": "0",
-   "text": "Approved/overdue items older than 3 days (OVERDUE + DESK Blocked): 361 (target 0); 25 more carry no date, so they cannot age (give each a date) | missing: OVERDUE Dec 6: since 2026-12-06 | PLANOLY AUDIT (d) Sun Dec 6 ~9:50pm ET (6th night):, OVERDUE Dec 6: since 2026-12-06 | PLANOLY FB TARGETS missing on 10 IG groups (rule d), OVERDUE Dec 6: since 2026-12-06 | NEW ALBUM (f): hq/indexing rows for Beaumont, Deco , OVERDUE Dec 6: since 2026-12-06 | BRAND WATCH REBUILD (Dec 6 12:46pm) built, NOT publ, OVERDUE Dec 6: since 2026-12-06 | FYM 1.25.14 (4 Brand Watch tile sets + 3 Charleston, OVERDUE Dec 6: since 2026-12-06 | CMC CABANA CLUB + APRES-SKI double album: slot Mon  +355 more"
+   "text": "Approved/overdue items older than 3 days (OVERDUE + DESK Blocked): 374 (target 0); 25 more carry no date, so they cannot age (give each a date) | missing: OVERDUE Dec 6: since 2026-12-06 | PLANOLY AUDIT (d) Sun Dec 6 ~9:50pm ET (6th night):, OVERDUE Dec 6: since 2026-12-06 | PLANOLY FB TARGETS missing on 10 IG groups (rule d), OVERDUE Dec 6: since 2026-12-06 | NEW ALBUM (f): hq/indexing rows for Beaumont, Deco , OVERDUE Dec 6: since 2026-12-06 | BRAND WATCH REBUILD (Dec 6 12:46pm) built, NOT publ, OVERDUE Dec 6: since 2026-12-06 | FYM 1.25.14 (4 Brand Watch tile sets + 3 Charleston, OVERDUE Dec 6: since 2026-12-06 | CMC CABANA CLUB + APRES-SKI double album: slot Mon  +368 more"
   },
   {
    "id": "shopmy_unaccounted",
@@ -307,7 +307,7 @@
   }
  ],
  "net": {
-  "at": "2026-12-18T06:51:01",
+  "at": "2026-12-19T06:52:13",
   "errors": [],
   "fym_pin": {
    "sha": "569598b526e0b1b0bbd95344d2e8095bd6abbee8",
