@@ -1,0 +1,6 @@
+{
+ "searched_at": "2026-12-19T20:25:00Z",
+ "account": "mahjmatchmaker@ (Gmail connector, rebuild session)",
+ "query": "newer_than:3d (approved OR accepted) (application OR \"account has been approved\" OR \"affiliate program\") -\"referral order\" -\"new order\" -commission -\"new referral\"",
+ "threads": []
+}
