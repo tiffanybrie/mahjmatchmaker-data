@@ -86,3 +86,4 @@ Not yet compiled: Nov 24 to Dec 2. Dec 3 lines marked UNCONFIRMED were logged as
 | 2026-12-19 12:56 | /mahj-mood-discount-code | indexing task | OK | Dec 18 12:35pm real edit (curiosity-line test sentence); date untouched; last crawl before: Dec 17 3:53:45pm. Slots 4 of 11 before click. |
 | 2026-12-19 12:57 | /mac-and-miller-mahjong-discount-code | indexing task | OK | Dec 18 12:35pm real edit (curiosity-line test sentence); date untouched; last crawl before: Dec 18 12:10:16pm. Slots 5 of 11 before click. |
 | 2026-12-19 12:59 | /charleston-mahjong-club-discount-code | indexing task | OK | Dec 18 12:40pm real edit (curiosity test, old sentence restored); date untouched; last crawl before: Dec 7 3:23:27pm. Slots 6 of 11 before click. |
+| 2026-12-19 13:00 | /bird-and-bamboo-discount-code | indexing task | OK | Dec 18 12:40pm real edit (curiosity test, sentence added); date untouched; last crawl before: Dec 16 1:43:58am. Slots 7 of 11 before click. |
