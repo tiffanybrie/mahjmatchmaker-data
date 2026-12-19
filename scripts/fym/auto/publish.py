@@ -143,7 +143,8 @@ when = 'Live ' + d_.strftime('%a %b ') + str(d_.day) + ', ' + d_.strftime('%I:%M
 what = [f"Same look. Table view walls: {SUM['label']}. Each set below now draws its walls from a real photo of its own tile backs (the store's or the album page's photo), checked by eye, gate [177] and an independent QA."] + [f"{b['name']}" for b in SUM['backs']] if SUM.get('kind') == 'backs' else ['Same look. Added by the scheduled FYM release (store read, photo check, gate, independent QA) with no hand steps.',
         f"Stock re-read from every partner shop: the app now says \"Stock checked {SUM.get('stock_checked', '')}\"." if SUM.get('stock_checked') else 'Stock was not re-read this time.']
 if SUM.get('kind') == 'backs': cnt = [[str(len(SUM['backs'])), 'tile sets with real walls'], [str(len(SUM.get('backs_exceptions', []))), 'no back photo (plain kept)']]
-if SUM.get('kind') == 'split': what = [f"Same look, same app. {SUM.get('label', '')}."]   # not an auto release: no 'scheduled release' / stock lines (Dec 19)
+if SUM.get('kind') == 'split': what = [f"Same look, same app. {SUM.get('label', '')}."]
+if SUM.get('kind') == 'feature': what = [f"{SUM.get('label', '')}. Same catalog."]   # not an auto release: no 'scheduled release' / stock lines (Dec 19)
 what += [f"{k}: " + ', '.join(f"{a['name']} ({a['brand']})" for a in SUM['added'] if a['kind'] == k) for k in ('Mat', 'Tile set', 'Rack') if any(a['kind'] == k for a in SUM['added'])]
 what += SUM['notes'][:10]
 entry = {'v': NEWV, 'when': when, 'counts': cnt, 'notes': [['What changed', what]] + ([['Held, and why', held[:40]]] if held else []), 'data': f'log-{NUM}.json'}

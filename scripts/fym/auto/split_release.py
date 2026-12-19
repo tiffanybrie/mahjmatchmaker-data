@@ -6,12 +6,14 @@ publish.py take it from there.
 usage: python3 scripts/fym/auto/split_release.py step1      (rankings by tile set: builder/fym_rksplit.py)
        python3 scripts/fym/auto/split_release.py step2      (catalog by brand + search index: builder/fym_dsplit.py)
        python3 scripts/fym/auto/split_release.py step4      (same app, its files in the small home: publish with FYM_HOME=fym-app)
+       python3 scripts/fym/auto/split_release.py coll1      (My collection slice 1: builder/fym_collection/patch.py slice1; a code release, same catalog)
+       python3 scripts/fym/auto/split_release.py coll2      (My collection slice 2, add your own: patch.py slice2, which re-applies slice1 only if live lacks it)
 """
 import os, sys, json, re, shutil, datetime
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import *
 
-step = sys.argv[1]; assert step in ('step1', 'step2', 'step4'), 'unknown step'
+step = sys.argv[1]; assert step in ('step1', 'step2', 'step4', 'coll1', 'coll2'), 'unknown step'
 LJ = getjson(RAW_LIVE); LIVEV = LJ['version']
 h = get(LJ['index'], 180)
 sys.path.insert(0, REPO + 'builder'); import fym_dsplit; h = fym_dsplit.full_html(h)   # a split live page -> its full form
@@ -29,16 +31,20 @@ open(OUT + '/c/rk.json', 'w').write(rk); open(WORK + '/build/c/rk.json', 'w').wr
 cfg['rkb'] = [PIN + 'c/', RAW + 'c/']
 h = h[:m.start(1)] + json.dumps(cfg, separators=(',', ':'), ensure_ascii=False) + h[m.end(1):]
 h = h.replace('Find Your Mat-ch ' + LIVEV, 'Find Your Mat-ch ' + NEWV)
+if step == 'coll1':
+    from fym_collection.patch import slice1; h = slice1(h)
+if step == 'coll2':
+    from fym_collection.patch import slice2; h = slice2(h)
 open(OUT + '/index.html', 'w', encoding='utf-8').write(h)
 sys.path.insert(0, REPO + 'builder'); import fym_rksplit
 fym_rksplit.split(OUT)
 assert fym_rksplit.check(OUT)
-if step in ('step2', 'step4'):
+if step in ('step2', 'step4', 'coll1', 'coll2'):
     fym_dsplit.split(OUT); assert fym_dsplit.check(OUT)
 st = state(); st.update(live=LIVEV, live_index=LJ['index'], built=NEWV, folder=FOLD, tag=TAG, pin=PIN, raw=RAW,
                         built_at=now().isoformat(timespec='seconds'))
 save_state(st)
-LBL = {'step1': 'split step 1: rankings by tile set', 'step2': 'split step 2: catalog by brand + search index', 'step4': 'split step 4: its own small home'}[step]
+LBL = {'step1': 'split step 1: rankings by tile set', 'step2': 'split step 2: catalog by brand + search index', 'step4': 'split step 4: its own small home', 'coll1': 'My collection, slice 1: I own this', 'coll2': 'My collection, slice 2: add your own'}[step]
 SUM1 = {'version': NEWV, 'previous': LIVEV, 'date': now().date().isoformat(), 'kind': 'split', 'label': 'split step 1: rankings by tile set',
        'added': [], 'stock': [], 'held': [], 'rejected': [], 'counts': {},
        'notes': ['Loads faster: picking a tile set now downloads that set\'s mat order only (about 6 KB) instead of every set\'s (1.9 MB); picking a mat downloads one small file (about 20 KB).'],
@@ -53,5 +59,20 @@ if step == 'step4':
     SUM1.update(label=LBL, notes=['Same app as the last release. Its files now come from their own small home (branch fym-app: each release is one small '
                                   'commit holding only its own folder), so jsDelivr serves a ~15 MB package instead of the 8 GB repository.'],
                 row='SPLIT STEP 4 (docs/fym/SPLIT-PLAN-dec18.md): its own small home: release files published to branch fym-app, one commit per release holding only its folder (scripts/fym/auto/publish.py commit_home); live.json stays on fym-site-preview. Same app.')
+if step == 'coll1':
+    SUM1.update(kind='feature', label='My collection, slice 1: I own this', notes=[
+        '"+ Mine" on every tile set, mat and rack (deck cards, grids, search results, My hearts, the match card): one tap puts it in My collection. Hearts stay separate (a heart = I like it; Mine = I have it).',
+        'My collection shelf (Tiles / Mats / Racks) from the top bar, the My hearts sheet and the brand bar; saved on the device and to the account like hearts.',
+        'Add something you own: searches the whole catalog by name or brand first.',
+        'Every picker (tiles, mat door, mat deck, racks, Table view) shows "From my collection" beside the catalog, and a "My collection only" switch shows nothing but what you own.',
+        'On the match card a piece you own says "In my collection" instead of Shop, and the text/email list notes it.'],
+        row='MY COLLECTION SLICE 1 (FOR-REBUILD Dec 19 5:26pm/5:32pm): builder/fym_collection/patch.py slice1 (coll1.js/css): OWN store fym_own_v1 + account user_metadata.fym.own, + Mine pill (STB), shelf, search-first add, OWNSTRIP in INSB/TINS/tile filters, My collection only via INSF/INSG/TGF/TGON/OWNTV, match card In my collection. Same catalog.')
+if step == 'coll2':
+    SUM1.update(kind='feature', label='My collection, slice 2: add your own', notes=[
+        '"Not in our catalog? Add your own" in My collection: take or choose a photo of your tiles, mat or racks, drag a box to crop, name it, and the app reads its colours the way it reads the catalog\'s.',
+        'Your photo stays on your device (it is shrunk before saving, never uploaded): only you see it. Nothing public, nothing to review.',
+        'Your own piece works everywhere a catalog piece does: Table view, Up close, Aerial, the match card, and matching (your mat ranks tile sets by colour; your tiles rank mats).',
+        'On the match card your own piece says "In my collection", never Shop.'],
+        row='MY COLLECTION SLICE 2 (FOR-REBUILD Dec 19 5:26pm/5:32pm): builder/fym_collection/coll2.js/css via patch.py slice2: IndexedDB fym_mine (photos on device only), crop + client downscale (1200/320 px, 30 MB cap), palette with the catalog colour code (tilerank_v118 family/score_set port), items injected as u:<id> mats/racks and u-<id> tile sets so every view, the card and matching use them. Account photo sync not in this slice.')
 jsave(WORK + '/summary.json', SUM1, indent=1)
 print(f'SPLIT BUILT {NEWV} in {OUT} (live {LIVEV}); next: gate.sh, qa.py, independent QA, publish.py')
