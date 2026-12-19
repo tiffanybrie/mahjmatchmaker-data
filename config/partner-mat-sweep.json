@@ -1,6 +1,6 @@
 {
  "_about": "Partner store mat sweep (Tiffany Oct 27 2:21am: \"This is going to get very old, me chasing down mats\"). Written by builder/partner_mat_sweep.py; read by builder/fym_gate.py [100].",
- "swept_at": "2026-12-18T04:55:55+00:00",
+ "swept_at": "2026-12-19T02:22:46+00:00",
  "fym_ref": "/tmp/fymauto/build/index.html",
  "stores": {
   "ohmymahjong.com": {
@@ -731,7 +731,7 @@
   "bespokemahjong.com": {
    "brand": "Bespoke Mahjong",
    "status": "ok",
-   "products": 326,
+   "products": 325,
    "mats": [
     [
      "2026-12-04T07:49:29-06:00",
@@ -1052,7 +1052,7 @@
   "brittmillsdesign.com": {
    "brand": "Britt Mills",
    "status": "ok",
-   "products": 804,
+   "products": 803,
    "mats": [
     [
      "2026-12-14T14:23:21-05:00",
@@ -1725,7 +1725,7 @@
   "macandmillermahjong.com": {
    "brand": "Mac + Miller Mahjong",
    "status": "ok",
-   "products": 44,
+   "products": 46,
    "mats": [
     [
      "2026-11-15T22:12:41-06:00",
@@ -1811,7 +1811,7 @@
   "mahjmood.com": {
    "brand": "Mahj Mood",
    "status": "ok",
-   "products": 53,
+   "products": 54,
    "mats": [
     [
      "2026-12-17T18:51:30-06:00",
@@ -1884,13 +1884,7 @@
      "90s-girl-mat"
     ]
    ],
-   "missing": [
-    [
-     "2026-12-17T18:51:30-06:00",
-     "Hydrangea Harbor: MahjongandMulligans Collab Mat",
-     "mahjongandmulligans-collab-mat"
-    ]
-   ]
+   "missing": []
   },
   "mahjsquadshop.com": {
    "brand": "Mahj Squad",
@@ -2338,7 +2332,7 @@
   "tigredetartan.com": {
    "brand": "Tigre de Tartan",
    "status": "ok",
-   "products": 134,
+   "products": 133,
    "mats": [
     [
      "2026-11-23T00:51:42-06:00",
@@ -5946,16 +5940,6 @@
     ]
    ],
    "missing": [
-    [
-     "2026-12-17T14:25:33-05:00",
-     "Be Mine Valentine Simple Middle Mahjong Mat",
-     "be-mine-valentine-simple-middle-mahjong-mat"
-    ],
-    [
-     "2026-12-17T14:21:16-05:00",
-     "Be Mine Valentine Mahjong Mat",
-     "be-mine-valentine-mahjong-mat"
-    ],
     [
      "2026-12-15T20:27:03-05:00",
      "Lucky Charm Mahjong Mat",

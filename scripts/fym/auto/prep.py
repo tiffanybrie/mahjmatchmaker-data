@@ -198,7 +198,8 @@ for c in sorted(CANDS.values(), key=lambda c: (bool(c.get('forced')) or bool(PRI
         if per[c['brand']] > big['per_release']: c['held'].append(f"big-brand limit: {big['per_release']} per release, comes in a later run")
 # ---------- 4. photos + sheets
 IMG = W + '/img'; SH = W + '/sheets'
-for d in (IMG, SH):
+# Dec 19: last run's photo-check answers (decisions/sNN.json, sextra.json) must not be merged into this run's (stale s17-s23 were left over)
+for d in (IMG, SH, W + '/decisions'):
     shutil.rmtree(d, ignore_errors=True); os.makedirs(d)
 def fetch(c):
     os.makedirs(f"{IMG}/{c['id']}", exist_ok=True); got = []

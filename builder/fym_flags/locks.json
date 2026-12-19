@@ -43082,8 +43082,8 @@
   "brittmillsdesign.com/plumage-neoprene-mahjong-mat": {
    "n": "Plumage",
    "bn": "Britt Mills",
-   "f": "m/3311.webp",
-   "th": "m12337733e27",
+   "f": "m/3292.webp",
+   "th": "m12386e4478d",
    "rt": false,
    "mf": [
     "dark",
@@ -47224,7 +47224,8 @@
   "2026-11-06 v116 Mahjong Row & Co. OUT of FYM (Tiffany Nov 6 1:19pm + 1:33pm scope, docs/ANSWERS.md): locked hid -> true for 9 items (builder/fym_fix_nov06/mr_out.py)",
   "2026-10-26: 41 thin-album hearts appended to sets m (gemma, jasmine, limoncello, nantucket, osler, pippa, sorbet, sunset, taylor); Tiffany's hearts in the thin-album review Oct 23-24 = her real picks (config/fym-thin-picks-oct26.json)",
   "2026-11-08 FYM 1.18 QA F1: letsbebesties.com/paint-feathers-neoprene-mahjong-mat hid lock removed: clean photo found (brand IMG-3212 cropped to the mat, builder/fym_fix_nov07/qafix118.py); Tiffany's Juniper final 42 (her yes Nov 7 11:21pm)",
-  "2026-12-10 FYM 1.25.17: mahjsquadshop.com/pink-chinoiserie-mahjong-mat-pink-floral-neoprene-mahjongg-mat-pink-chintz-mahj-mat-colorful-floral-mahj-ongg-mat-spring-1 hid lock removed: Tiffany added Pink Floral Chinoiserie to the Year of the Goat album (Main relay Dec 10 ~3am); in stock on mahjsquadshop.com Dec 10; Table view C (corner-crop photo only)"
+  "2026-12-10 FYM 1.25.17: mahjsquadshop.com/pink-chinoiserie-mahjong-mat-pink-floral-neoprene-mahjongg-mat-pink-chintz-mahj-mat-colorful-floral-mahj-ongg-mat-spring-1 hid lock removed: Tiffany added Pink Floral Chinoiserie to the Year of the Goat album (Main relay Dec 10 ~3am); in stock on mahjsquadshop.com Dec 10; Table view C (corner-crop photo only)",
+  "2026-12-18 FYM 1.25.28: brittmillsdesign.com/plumage-neoprene-mahjong-mat photo lock moved to m/3292.webp / m12386e4478d: her fix plumage_photo12526.py (Tiffany Dec 18 6:21am, off-centre crop), applied by build.py"
  ],
  "racks": {
   "mahjongrowandco.com/scalloped-deluxe-tortoise-rack": {

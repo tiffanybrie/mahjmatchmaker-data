@@ -325,7 +325,7 @@
   },
   "letsmahj-on.com/pickle-ball-mahjong-mat": {
    "name": "Pickle Ball-Mahjong Mat",
-   "reason": "FYM auto photo check 2026-12-18: same Rebecca Illustrated artwork as a mat already in the app (independent QA, Dec 18)",
+   "reason": "same product already in FYM (the store renamed or relisted it): already in the app (same design, same Rebecca Illustrated artwork as a mat already in the app)",
    "added": "2026-12-18",
    "by": "FYM auto release"
   },
@@ -343,7 +343,7 @@
   },
   "tigredetartan.com/the-house-of-scalamandre-tigre-de-tartan-chien-dragon-persimmon": {
    "name": "Scalamandré × Tigre de Tartán · Mahjong Mat ROUND Chi'en Dragon, Persimmon",
-   "reason": "FYM auto photo check 2026-12-18: only close-up and lifestyle shots; no photo shows the whole round mat.",
+   "reason": "FYM auto photo check 2026-12-18: only close-up/lifestyle shots; no photo shows the whole round mat",
    "added": "2026-12-18",
    "by": "FYM auto release"
   },
@@ -379,7 +379,7 @@
   },
   "mahjongbysi.com/west-coast-wc261211142": {
    "name": "Mahjong by SI™ Solo Practice Makes Perfect Mahjong Mat | Ready to Ship",
-   "reason": "FYM auto photo check 2026-12-18: 20-inch mini mat (mini products are not listed).",
+   "reason": "same product already in FYM (the store renamed or relisted it): already in the app under another listing (mahjongbysi.com/west-coast-wc261211075)",
    "added": "2026-12-18",
    "by": "FYM auto release"
   },
@@ -697,19 +697,163 @@
   },
   "splashofcolorco.com/ireland-cottage-and-clover-mahjong-mat-sleek-surface": {
    "name": "Ireland Cottage And Clover Mahjong Mat Sleek Surface · 3mm",
-   "reason": "FYM auto photo check 2026-12-18: square version of a Splash of Color round mat already in the app (same artwork; independent QA Dec 18)",
+   "reason": "same product already in FYM (the store renamed or relisted it): already in the app (same design, square version of a Splash of Color round mat already in the)",
    "added": "2026-12-18",
    "by": "FYM auto release"
   },
   "splashofcolorco.com/sorry-i-cant-talk-right-now-valentine-love-mahjong-mat-sleek-surface": {
    "name": "Sorry I Can't Talk Right Now, Valentine Love Mahjong Mat Sleek Surface · 3mm",
-   "reason": "FYM auto photo check 2026-12-18: square version of a Splash of Color round mat already in the app (same artwork; independent QA Dec 18)",
+   "reason": "same product already in FYM (the store renamed or relisted it): already in the app (same design, square version of a Splash of Color round mat already in the)",
    "added": "2026-12-18",
    "by": "FYM auto release"
   },
   "splashofcolorco.com/when-irish-eyes-are-smiling-saint-patricks-mahjong-mat-sleek-surface": {
    "name": "When Irish Eyes Are Smiling Saint Patrick's Mahjong Mat Sleek Surface · 3mm",
-   "reason": "FYM auto photo check 2026-12-18: square version of a Splash of Color round mat already in the app (same artwork; independent QA Dec 18)",
+   "reason": "same product already in FYM (the store renamed or relisted it): already in the app (same design, square version of a Splash of Color round mat already in the)",
+   "added": "2026-12-18",
+   "by": "FYM auto release"
+  },
+  "mahjongbysi.com/rts-261211-243": {
+   "name": "Mahjong by SI™ Bone to Be Wild Mahjong Mat | Ready to Ship",
+   "reason": "same product already in FYM (the store renamed or relisted it): already in the app under another listing (mahjongbysi.com/west-coast-wc261211187)",
+   "added": "2026-12-18",
+   "by": "FYM auto release"
+  },
+  "mahjongbysi.com/rts-261211-220": {
+   "name": "Mahjong by SI™ Tartan Classic Mahjong Mat | Ready to Ship",
+   "reason": "same product already in FYM (the store renamed or relisted it): already in the app under another listing (mahjongbysi.com/rts-261211-271)",
+   "added": "2026-12-18",
+   "by": "FYM auto release"
+  },
+  "mahjongbysi.com/rts-261211-199": {
+   "name": "Fall on the Wild Side | Ready to Ship",
+   "reason": "same product already in FYM (the store renamed or relisted it): already in the app under another listing (mahjongbysi.com/os261211-fnd1)",
+   "added": "2026-12-18",
+   "by": "FYM auto release"
+  },
+  "mahjongbysi.com/rts-261211-189": {
+   "name": "Mahjong by SI™ Día Viva Mahjong Mat | 33″ Neoprene | Ready to Ship",
+   "reason": "same product already in FYM (the store renamed or relisted it): already in the app under another listing (mahjongbysi.com/west-coast-wc261211018)",
+   "added": "2026-12-18",
+   "by": "FYM auto release"
+  },
+  "mahjongbysi.com/rts-261211-187": {
+   "name": "Mahjong by SI™ Bone to Be Wild Mahjong Mat | 31″ Neoprene | Ready to Ship",
+   "reason": "same product already in FYM (the store renamed or relisted it): already in the app under another listing (mahjongbysi.com/west-coast-wc261211187)",
+   "added": "2026-12-18",
+   "by": "FYM auto release"
+  },
+  "mahjongbysi.com/rts-261211-142": {
+   "name": "Mahjong by SI™ Solo Practice Makes Perfect Mahjong Mat | Ready to Ship",
+   "reason": "same product already in FYM (the store renamed or relisted it): already in the app under another listing (mahjongbysi.com/west-coast-wc261211075)",
+   "added": "2026-12-18",
+   "by": "FYM auto release"
+  },
+  "mahjongbysi.com/rts-261211-129": {
+   "name": "Deck the Tiles | 31″ Neoprene | Ready to Ship",
+   "reason": "same product already in FYM (the store renamed or relisted it): already in the app under another listing (mahjongbysi.com/west-coast-wc261211129)",
+   "added": "2026-12-18",
+   "by": "FYM auto release"
+  },
+  "mahjongbysi.com/rts-261211-123": {
+   "name": "Mahjong by SI™ Woodland Wonderland Mahjong Mat | Ready to Ship",
+   "reason": "same product already in FYM (the store renamed or relisted it): already in the app under another listing (mahjongbysi.com/west-coast-wc261211022)",
+   "added": "2026-12-18",
+   "by": "FYM auto release"
+  },
+  "mahjongbysi.com/rts-261211-118": {
+   "name": "Fall on the Wild Side | Ready to Ship",
+   "reason": "same product already in FYM (the store renamed or relisted it): already in the app under another listing (mahjongbysi.com/os261211-fnd1)",
+   "added": "2026-12-18",
+   "by": "FYM auto release"
+  },
+  "mahjongbysi.com/rts-261211-115": {
+   "name": "Mahjong by SI™ Timeless Taupe Mahjong Mat | 31″ Neoprene | Ready to Ship",
+   "reason": "same product already in FYM (the store renamed or relisted it): already in the app under another listing (mahjongbysi.com/west-coast-wc261211115)",
+   "added": "2026-12-18",
+   "by": "FYM auto release"
+  },
+  "mahjongbysi.com/rts-261211-113": {
+   "name": "Mahjong by SI™ Bough and Berry Mahjong Mat | Ready to Ship",
+   "reason": "same product already in FYM (the store renamed or relisted it): already in the app under another listing (mahjongbysi.com/west-coast-wc261211113)",
+   "added": "2026-12-18",
+   "by": "FYM auto release"
+  },
+  "mahjongbysi.com/rts-261211-86": {
+   "name": "Mahjong by SI™ Game Day Glam Mahjong Mat | 31″ Neoprene | Ready to Ship",
+   "reason": "same product already in FYM (the store renamed or relisted it): already in the app under another listing (mahjongbysi.com/west-coast-wc261211086)",
+   "added": "2026-12-18",
+   "by": "FYM auto release"
+  },
+  "mahjongbysi.com/rts-261211-75": {
+   "name": "Mahjong by SI™ Solo Practice Makes Perfect Mahjong Mat | 31″ Neoprene | Ready to Ship",
+   "reason": "same product already in FYM (the store renamed or relisted it): already in the app under another listing (mahjongbysi.com/west-coast-wc261211075)",
+   "added": "2026-12-18",
+   "by": "FYM auto release"
+  },
+  "mahjongbysi.com/rts-261211-59": {
+   "name": "Mahjong by SI™ Porcelain Princess Mahjong Mat | 31″ Neoprene | Ready to Ship",
+   "reason": "same product already in FYM (the store renamed or relisted it): already in the app under another listing (mahjongbysi.com/west-coast-wc261211059)",
+   "added": "2026-12-18",
+   "by": "FYM auto release"
+  },
+  "mahjongbysi.com/rts-261211-51": {
+   "name": "Mahjong by SI™ Sweet Scallop Serenade Mahjong Mat | 31″ Neoprene | Ready to Ship",
+   "reason": "same product already in FYM (the store renamed or relisted it): already in the app under another listing (mahjongbysi.com/west-coast-wc261211051)",
+   "added": "2026-12-18",
+   "by": "FYM auto release"
+  },
+  "mahjongbysi.com/rts-261211-43": {
+   "name": "Mahjong by SI™ Pumpkin Posy Mahjong Mat | 31″ Neoprene | Ready to Ship",
+   "reason": "same product already in FYM (the store renamed or relisted it): already in the app under another listing (mahjongbysi.com/west-coast-wc261211043)",
+   "added": "2026-12-18",
+   "by": "FYM auto release"
+  },
+  "mahjongbysi.com/rts-261211-41": {
+   "name": "Mahjong by SI™ Cafe au Lait Tile Mahjong Mat | 31″ Neoprene | Ready to Ship",
+   "reason": "same product already in FYM (the store renamed or relisted it): already in the app under another listing (mahjongbysi.com/west-coast-wc261211041)",
+   "added": "2026-12-18",
+   "by": "FYM auto release"
+  },
+  "mahjongbysi.com/rts-261211-24": {
+   "name": "Mahjong by SI™ Gator Play Mahjong Mat | 31″ Neoprene | Ready to Ship",
+   "reason": "same product already in FYM (the store renamed or relisted it): already in the app under another listing (mahjongbysi.com/west-coast-wc261211024)",
+   "added": "2026-12-18",
+   "by": "FYM auto release"
+  },
+  "mahjongbysi.com/rts-261211-22": {
+   "name": "Mahjong by SI™ Woodland Wonderland Mahjong Mat | 33″ Neoprene | Ready to Ship",
+   "reason": "same product already in FYM (the store renamed or relisted it): already in the app under another listing (mahjongbysi.com/west-coast-wc261211022)",
+   "added": "2026-12-18",
+   "by": "FYM auto release"
+  },
+  "mahjongbysi.com/rts-261211-19": {
+   "name": "Mahjong by SI™ Boo-tiful Blooms Mahjong Mat | 33″ Neoprene | Ready to Ship",
+   "reason": "same product already in FYM (the store renamed or relisted it): already in the app under another listing (mahjongbysi.com/west-coast-wc261211019)",
+   "added": "2026-12-18",
+   "by": "FYM auto release"
+  },
+  "mahjongbysi.com/rts-261211-18": {
+   "name": "Mahjong by SI™ Día Viva Mahjong Mat | 31″ Neoprene | Ready to Ship",
+   "reason": "same product already in FYM (the store renamed or relisted it): already in the app under another listing (mahjongbysi.com/west-coast-wc261211018)",
+   "added": "2026-12-18",
+   "by": "FYM auto release"
+  },
+  "mahjongbysi.com/rts-261211-2": {
+   "name": "Mahjong by SI™ Tropical Jingle Mahjong Mat | 33″ Neoprene | Ready to Ship",
+   "reason": "same product already in FYM (the store renamed or relisted it): already in the app under another listing (mahjongbysi.com/west-coast-wc261211002)",
+   "added": "2026-12-18",
+   "by": "FYM auto release"
+  },
+  "mahjongbysi.com/rts-261211-202": {
+   "name": "Mahjong by SI™ Ocean Veil Mahjong Mat | Ready to Ship",
+   "reason": "FYM auto photo check 2026-12-18: duplicate of Mahjong by SI Ocean Veil (rts-261211-206): same name, gate [176]",
+   "added": "2026-12-18",
+   "by": "FYM auto release"
+  },
+  "mahjongbysi.com/rts-261211-229": {
+   "name": "Mahjong by SI™ Eternal Mandala | Blue Mahjong Mat | 31″ Neoprene | Ready to Ship",
+   "reason": "FYM auto photo check 2026-12-18: same artwork as Eternal Mandala | Blue 33″ (rts-261211-230): size variant, independent QA Dec 18",
    "added": "2026-12-18",
    "by": "FYM auto release"
   }

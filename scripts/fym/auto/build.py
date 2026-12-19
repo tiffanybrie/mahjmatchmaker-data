@@ -161,6 +161,11 @@ def short_set_name(n):
 
 HOLRX = re.compile(r'christmas|xmas|hanukk?ah|chanukah|santa|reindeer|snow|ski\b|noel|jingle|mistletoe|nutcracker|holly|merry|winter wonderland|gingerbread|candy cane|menorah|dreidel', re.I)
 new_mats, new_sets, new_racks = [], [], []
+# Dec 19: two listings of the same artwork (size variants, e.g. SI Eternal Mandala 31" + 33") passed the photo check one by one and
+# reached QA. A visible mat whose photo matches one already added in this run (dHash, <= 6 bits of 64) is pulled here, by machine.
+def _dh(im_):
+    g = np.asarray(im_.convert('L').resize((9, 8), Image.LANCZOS), dtype=np.int16); return (g[:, 1:] > g[:, :-1]).flatten()
+_seen_art = []
 for cid, c in CAND.items():
     if c['held']:
         SUM['held'].append({'kind': c['kind'], 'brand': c['brand'], 'name': c['name'], 'why': '; '.join(c['held']), 'url': f"https://{c['host']}/products/{c['handle']}"}); continue
@@ -176,6 +181,11 @@ for cid, c in CAND.items():
     th = im.copy(); th.thumbnail((240, 240)); rec['img'] = jpg_uri(th, 70)
     if c['kind'] == 'mat':
         assert key not in M, key
+        if L['bn'] not in SEARCH_ONLY:
+            _h = _dh(im); _dup = next((nm for hh, nm in _seen_art if int((hh != _h).sum()) <= 6), None)
+            if _dup:
+                SUM['rejected'].append({'kind': c['kind'], 'brand': c['brand'], 'name': c['name'], 'why': f'same artwork as {_dup} (added in this run): one listing per design', 'url': f"https://{c['host']}/products/{c['handle']}"}); continue
+            _seen_art.append((_h, name))
         big = im.copy(); big.thumbnail((900, 900), Image.LANCZOS); t150 = big.copy(); t150.thumbnail((150, 150), Image.LANCZOS)
         mcmax += 1; F = f'm/{mcmax}.webp'; FK = 'af' + key_id(key); TK = 'at' + key_id(key)
         put(FK, webp_uri(big, 80), big.width, big.height); put(TK, webp_uri(t150, 74), t150.width, t150.height)
