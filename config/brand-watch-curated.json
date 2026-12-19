@@ -1055,7 +1055,8 @@
      "what": "Highly requested restocks are coming: Palm Beach Green and Chocolate Brown wooden racks in 2 to 4 weeks, and Amethyst Luxe racks plus the Spring Fling and Mahj in Bloom mats in 3 to 4 weeks. No exact dates yet."
     }
    ],
-   "time": "This week or next, no exact dates"
+   "time": "This week or next, no exact dates",
+   "img_checked": true
   },
   {
    "partner": true,
@@ -1329,6 +1330,50 @@
   {
    "partner": true,
    "urgency": "NOW",
+   "found": "2026-12-19T18:30",
+   "date": "2026-12-19",
+   "day": "Sat 12/19",
+   "time": "LIVE now",
+   "brand": "Bam Bird Boutique",
+   "tag": "tiles",
+   "restock": true,
+   "what": "The MCM Mahjong Tile Set (navy and olive) is back in stock, with a lucite display box or a velvet tile bag.",
+   "buy": "https://www.bambirdboutique.com/products/mcm-mahjong-tile-set",
+   "url": "https://www.bambirdboutique.com/products/mcm-mahjong-tile-set",
+   "img": "https://cdn.shopify.com/s/files/1/0783/7237/2789/files/BamBirdMCM-287.jpg?v=1787087498",
+   "source": "store",
+   "source_kind": "store"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-19T18:24",
+   "date": "2026-12-19",
+   "day": "Sat 12/19",
+   "time": "LIVE now",
+   "brand": "Let's Mahj On",
+   "what": "New on their site: Girly Bar Cart- Mat.",
+   "tag": "mat",
+   "new": true,
+   "buy": "https://www.letsmahj-on.com/products/girly-bar-cart-mahjong-mat",
+   "url": "https://www.letsmahj-on.com/products/girly-bar-cart-mahjong-mat",
+   "img": "https://cdn.shopify.com/s/files/1/0599/5475/7737/files/Screenshot_2026-12-13_at_2.36.23_PM.png?v=1797190785",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "brand_watch_autoadd (store read, no judgement step)",
+   "handles": [
+    "girly-bar-cart-mahjong-mat"
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "girly-bar-cart-mahjong-mat": "2026-12-13"
+    }
+   }
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
    "found": "2026-12-19T13:30",
    "date": "2026-12-19",
    "day": "Sat 12/19",
@@ -1341,7 +1386,7 @@
    "url": "https://www.macandmillermahjong.com/products/ember-fire-mahjong-tile-set-heirloom-collection-fire-fortune-copy",
    "source": "Mac + Miller emails Thu 12/17 and Fri 12/18 + store",
    "source_kind": "email",
-   "img": "https://cdn.shopify.com/s/files/1/0957/7991/4038/files/IMG_2902.heic?v=1797484625",
+   "img": "https://cdn.shopify.com/s/files/1/0957/7991/4038/files/IMG_3011.jpg?v=1797721291",
    "history": [
     {
      "found": "2026-12-17T12:55",
@@ -1363,7 +1408,8 @@
    "new_proof": {
     "kind": "email",
     "ref": "Mac + Miller email Thu 12/17 2:04pm ET + store"
-   }
+   },
+   "img_checked": "Claude Dec 19: shows Classic Ivory Ember Fire tiles (ivory faces, tortoise backs)"
   },
   {
    "partner": true,
@@ -9600,7 +9646,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-19T13:30",
+ "updated": "2026-12-19T18:40",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
