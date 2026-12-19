@@ -3,7 +3,7 @@
  "set": "oasis",
  "name": "Oasis",
  "brand": "Oh My Mahjong",
- "status": "ROUND 2 REVIEW SENT Dec 10 ~3:30am ET (32 cards) https://claude.ai/artifact/P4kGbWbP8yx4BdtfMGLgyk; waiting on her Done",
+ "status": "REVIEW PAGE UPDATED Sat Dec 19 ~1:55pm ET (45 cards: 32 + 13 NEW added after her review; Pink Quartz racks; Dahlia mat-only) https://claude.ai/artifact/P4kGbWbP8yx4BdtfMGLgyk; her round-2 doc still open (done:false, order + 3 put-ins kept); waiting on her Done",
  "slot_hint": "OMM drop Mon Nov 30 2026 10am CT (with the Starling mat); album staged hidden before then",
  "pair_mat": "Starling (Oh My Mahjong, launches with Oasis)",
  "tile_photo": {
@@ -1202,7 +1202,8 @@
   "slug": "b2aef27d-479b-43ec-8c4c-206306b6e3bf",
   "sent": "2026-11-24T08:31:00-05:00",
   "round2_sent": "2026-12-10T03:15:00-05:00",
-  "version": "1796890314-9d59"
+  "version": "1796890314-9d59",
+  "dec19_update": "2026-12-19T13:55:00-05:00"
  },
  "rounds": [
   {
@@ -1380,9 +1381,9 @@
   "Her round-1 side notes for OTHER albums (Dec 10): (a) Coquette: if Mahj & Moon Pink Bow Garden is not in the Coquette album it should be; (b) Year of the Goat: 'let me see Zesty Plum' = Mahj & Vine Zesty Plume (FYM key mahjandvine.com/pre-order-chinoiserie-elephant-copy) as a Goat card next round. Not done in the Oasis run (Goat round 2 is out for her review; never republish while she may be in it)."
  ],
  "hq_albums": {
-  "at": "2026-12-10T15:58:49Z",
+  "at": "2026-12-19T18:54:04Z",
   "round": 2,
   "url": "https://claude.ai/artifact/P4kGbWbP8yx4BdtfMGLgyk",
-  "version": 121
+  "version": 132
  }
 }

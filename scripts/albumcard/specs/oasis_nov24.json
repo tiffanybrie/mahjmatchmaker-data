@@ -343,7 +343,7 @@
   },
   {
    "group": "yours",
-   "name": "Emerald Mirage Neoprene",
+   "name": "Emerald Mirage",
    "brand": "Britt Mills",
    "img": "assets/colorcards/juniper/mats/emerald-mirage-britt-mills.jpg",
    "why": "Your add from the catalog search (round 1).",
@@ -474,6 +474,240 @@
    "lowres": false,
    "holiday": false,
    "her_pick": true
+  },
+  {
+   "group": "picks",
+   "name": "Envolée",
+   "brand": "Oh My Mahjong",
+   "img": "assets/albums/oasis/adds/oh-my-mahjong-envolee.jpg",
+   "box": [
+    0,
+    0,
+    640,
+    618
+   ],
+   "why": "Orchid pink cranes and clouds with a jade border.",
+   "retired": false,
+   "fym": "www.ohmymahjong.com/envolee-mat-in-tube",
+   "lowres": true,
+   "holiday": false,
+   "added_after_review": "Dec 19: found in the full-catalog re-check she asked for (missed + new matches)."
+  },
+  {
+   "group": "picks",
+   "name": "Mahj In Bloom Mat",
+   "brand": "Mahj Mood",
+   "img": "assets/albums/oasis/adds/mahj-mood-mahj-in-bloom-mat.jpg",
+   "box": [
+    0,
+    0,
+    1200,
+    1187
+   ],
+   "why": "Deep teal ground with orchid blooms; new since the album was drafted.",
+   "retired": false,
+   "fym": "mahjmood.com/mahj-in-bloom-mat",
+   "lowres": false,
+   "holiday": false,
+   "added_after_review": "Dec 19: found in the full-catalog re-check she asked for (missed + new matches)."
+  },
+  {
+   "group": "picks",
+   "name": "Peony Sociale Premium",
+   "brand": "Mahjong Register",
+   "img": "assets/albums/oasis/adds/mahjong-register-peony-sociale-premium.jpg",
+   "box": [
+    0,
+    0,
+    1181,
+    1178
+   ],
+   "why": "Teal and hot pink peony medallion.",
+   "retired": false,
+   "fym": "mahjongregister.com/paisley-jubilee-premium-mahjong-mat-33-copy",
+   "lowres": false,
+   "holiday": false,
+   "added_after_review": "Dec 19: found in the full-catalog re-check she asked for (missed + new matches)."
+  },
+  {
+   "group": "picks",
+   "name": "Midnight Blooms",
+   "brand": "Let's Be Besties",
+   "img": "assets/albums/oasis/adds/lets-be-besties-midnight-blooms.jpg",
+   "box": [
+    0,
+    0,
+    640,
+    640
+   ],
+   "why": "Pink dahlias on deep teal.",
+   "retired": false,
+   "fym": "letsbebesties.com/midnight-blooms-lillian-claire-designs-artist-mahjong-mat",
+   "lowres": true,
+   "holiday": false,
+   "added_after_review": "Dec 19: found in the full-catalog re-check she asked for (missed + new matches)."
+  },
+  {
+   "group": "picks",
+   "name": "Year of the Snake",
+   "brand": "Wren Mats",
+   "img": "assets/albums/oasis/adds/wren-mats-year-of-the-snake.jpg",
+   "box": [
+    0,
+    0,
+    640,
+    640
+   ],
+   "why": "Teal ground with a pink border.",
+   "retired": false,
+   "fym": "www.wrenmats.com/year-of-the-snake-mat",
+   "lowres": true,
+   "holiday": false,
+   "added_after_review": "Dec 19: found in the full-catalog re-check she asked for (missed + new matches)."
+  },
+  {
+   "group": "picks",
+   "name": "Flora",
+   "brand": "Britt Mills",
+   "img": "assets/albums/oasis/adds/britt-mills-flora.jpg",
+   "box": [
+    0,
+    0,
+    1200,
+    1200
+   ],
+   "why": "Pink blooms with teal leaves and corners.",
+   "retired": false,
+   "fym": "brittmillsdesign.com/flora-neoprene-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "added_after_review": "Dec 19: found in the full-catalog re-check she asked for (missed + new matches)."
+  },
+  {
+   "group": "picks",
+   "name": "Reba",
+   "brand": "Britt Mills",
+   "img": "assets/albums/oasis/adds/britt-mills-reba.jpg",
+   "box": [
+    0,
+    0,
+    1199,
+    1200
+   ],
+   "why": "Deep teal centre, pink scalloped border.",
+   "retired": false,
+   "fym": "brittmillsdesign.com/reba-neoprene-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "added_after_review": "Dec 19: found in the full-catalog re-check she asked for (missed + new matches)."
+  },
+  {
+   "group": "picks",
+   "name": "Wren",
+   "brand": "Britt Mills",
+   "img": "assets/albums/oasis/adds/britt-mills-wren.jpg",
+   "box": [
+    0,
+    0,
+    1200,
+    1162
+   ],
+   "why": "Deep teal with an orchid wave frame.",
+   "retired": false,
+   "fym": "brittmillsdesign.com/wren-neoprene-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "added_after_review": "Dec 19: found in the full-catalog re-check she asked for (missed + new matches)."
+  },
+  {
+   "group": "picks",
+   "name": "Rosalie",
+   "brand": "Britt Mills",
+   "img": "assets/albums/oasis/adds/britt-mills-rosalie.jpg",
+   "box": [
+    0,
+    0,
+    640,
+    640
+   ],
+   "why": "Orchid watercolour bloom with green leaves.",
+   "retired": false,
+   "fym": "brittmillsdesign.com/rosalie-leatherette-mahjong-mat",
+   "lowres": true,
+   "holiday": false,
+   "added_after_review": "Dec 19: found in the full-catalog re-check she asked for (missed + new matches)."
+  },
+  {
+   "group": "picks",
+   "name": "Monet's Garden",
+   "brand": "Averill Mahjong",
+   "img": "assets/albums/oasis/adds/averill-mahjong-monets-garden.jpg",
+   "box": [
+    0,
+    0,
+    640,
+    633
+   ],
+   "why": "Deep teal with hummingbirds, like the Oasis bam.",
+   "retired": false,
+   "fym": "www.averillmahjong.com/monets-garden-mahjong-mat",
+   "lowres": true,
+   "holiday": false,
+   "added_after_review": "Dec 19: found in the full-catalog re-check she asked for (missed + new matches)."
+  },
+  {
+   "group": "picks",
+   "name": "Jade Dynasty",
+   "brand": "Let's Be Besties",
+   "img": "assets/albums/oasis/adds/lets-be-besties-jade-dynasty.jpg",
+   "box": [
+    0,
+    0,
+    640,
+    640
+   ],
+   "why": "Jade dragons with pink peonies.",
+   "retired": false,
+   "fym": "letsbebesties.com/jade-dynasty-mahjong-mat",
+   "lowres": true,
+   "holiday": false,
+   "added_after_review": "Dec 19: found in the full-catalog re-check she asked for (missed + new matches)."
+  },
+  {
+   "group": "picks",
+   "name": "Mandala Peonies Burst",
+   "brand": "Let's Be Besties",
+   "img": "assets/albums/oasis/adds/lets-be-besties-mandala-peonies-burst.jpg",
+   "box": [
+    0,
+    0,
+    640,
+    640
+   ],
+   "why": "Pink peonies around a teal mandala.",
+   "retired": false,
+   "fym": "letsbebesties.com/mandala-peonies-burst-neoprene-mahjong-mat",
+   "lowres": true,
+   "holiday": false,
+   "added_after_review": "Dec 19: found in the full-catalog re-check she asked for (missed + new matches)."
+  },
+  {
+   "group": "picks",
+   "name": "Lovely Lavender Double-Sided",
+   "brand": "Mahjong Register",
+   "img": "assets/albums/oasis/adds/mahjong-register-lovely-lavender-double-sided.jpg",
+   "box": [
+    0,
+    0,
+    1143,
+    1136
+   ],
+   "why": "Teal and pink floral medallion.",
+   "retired": false,
+   "fym": "mahjongregister.com/colette-s-kaleidoscope-double-sided-leatherette-mahjong-mat-31-5-x-31-5-copy",
+   "lowres": false,
+   "holiday": false,
+   "added_after_review": "Dec 19: found in the full-catalog re-check she asked for (missed + new matches)."
   }
  ]
 }
