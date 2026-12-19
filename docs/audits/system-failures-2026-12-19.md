@@ -1,0 +1,3 @@
+# System failures Dec 19 2026
+- Indexing ended short (sitting 12:50-1:08pm ET by system clock): 9 requests accepted, then /tortoise-mahjong-tile-matches got "Oops! Something went wrong" twice (3 min apart). Slots script showed 9 of 11 used and the ledger explains all 9 (none older than 24h), so Google's refusal is unexplained (an outside request, or Google's real limit below 11). Requesting stopped per INDEXING-RUN 1f. Waiting: tortoise, solara, ~60 album pages. Next sitting Mon Dec 21 3:47pm ET.
+- Also: never_indexed_check.py hit HTTP 429 from the live site on first run (passed on retry); code_page_standard_check showed 3 pages NOT READ on first run (same cause, 46/46 on retry).
