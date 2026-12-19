@@ -1,10 +1,13 @@
-# Partner launches & restocks (2026-12-19 14:24 UTC)
+# Partner launches & restocks (2026-12-19 18:24 UTC)
 
-## Since last run: 2 to act on
-- **RESTOCK** Mahjong Studios · 20" Luxury Handmade Tortoise Shell Acrylic Mahjong Racks and Pusher Set (rack) · 20" Tortoise Shell Scalloped Pusher · https://mahjongstudios.com/products/20-luxury-handmade-tortoise-shell-acrylic-mahjong-racks-and-pusher-set
-- **RESTOCK** Yellow Mountain Imports · Dark Camphor Wooden Mahjong Game Racks with Pushers, 18" - Set of 4 (rack) · Default Title · https://www.ymimports.com/products/us-rl026-a
+## Since last run: 3 to act on
+- **RESTOCK** Mac + Miller Mahjong · Ember Fire Mahjong Tile Set: Heirloom Collection | Classic Ivory (tiles) · Default Title · https://www.macandmillermahjong.com/products/ember-fire-mahjong-tile-set-heirloom-collection-fire-fortune-copy
+- **NEW** Splash of Color · The Regal Bird Bam Chinoiserie Mini Travel Mahjong Mat (travel mat) · https://splashofcolorco.com/products/the-regal-bird-bam-chinoiserie-mini-travel-mahjong-mat
+- **NEW** Splash of Color · Mahj On The Run Mini Mahjong Travel Set Single Layer Tiles (travel tiles) · https://splashofcolorco.com/products/mahj-on-the-run-mini-mahjong-travel-set-single-layer-tiles
 
 ## Created/published in the last 7 days (tiles, mats, racks)
+- 2026-12-19 · Splash of Color · The Regal Bird Bam Chinoiserie Mini Travel Mahjong Mat (travel mat) · available · https://splashofcolorco.com/products/the-regal-bird-bam-chinoiserie-mini-travel-mahjong-mat
+- 2026-12-19 · Splash of Color · Mahj On The Run Mini Mahjong Travel Set Single Layer Tiles (travel tiles) · available · https://splashofcolorco.com/products/mahj-on-the-run-mini-mahjong-travel-set-single-layer-tiles
 - 2026-12-18 · Mac + Miller Mahjong · Laissez Les Bons Temps Rouler Collection Mahjong Tile Set 2.0 (tiles) · NOT available · https://www.macandmillermahjong.com/products/laissez-les-bons-temps-rouler-collection-mahjong-tile-set-copy
 - 2026-12-18 · Mac + Miller Mahjong · Laissez Les Bons Temps Rouler | Refresh Set (tiles) · NOT available · https://www.macandmillermahjong.com/products/laissez-les-bons-temps-rouler-refresh-set
 - 2026-12-18 · Mahj Mood · Luxe Racks: Opaline (4) (rack) · available · https://mahjmood.com/products/luxe-racks-opaline-4
@@ -14,11 +17,10 @@
 - 2026-12-18 · Splash of Color · Posh Poodle Mahjong Mat Sleek Surface (mat) · available · https://splashofcolorco.com/products/posh-poodle-mahjong-mat-sleek-surface
 - 2026-12-18 · Splash of Color · Posh Paws And Pearls Pink Zebra Print American Mahjong Engraved Dog Tiles (tiles) · available · https://splashofcolorco.com/products/posh-paws-and-pearls-pink-zebra-print-american-mahjong-engraved-dog-tiles
 - 2026-12-17 · Mac + Miller Mahjong · The Clubhouse Collection Travel Mahjong Set (travel tiles) · NOT available · https://www.macandmillermahjong.com/products/clubhouse-collection-golf-travel-set
-- 2026-12-17 · Mac + Miller Mahjong · Ember Fire Mahjong Tile Set: Heirloom Collection | Classic Ivory (tiles) · NOT available · https://www.macandmillermahjong.com/products/ember-fire-mahjong-tile-set-heirloom-collection-fire-fortune-copy
+- 2026-12-17 · Mac + Miller Mahjong · Ember Fire Mahjong Tile Set: Heirloom Collection | Classic Ivory (tiles) · available · https://www.macandmillermahjong.com/products/ember-fire-mahjong-tile-set-heirloom-collection-fire-fortune-copy
 - 2026-12-17 · Mahj Mood · Hydrangea Harbor: MahjongandMulligans Collab Mat (mat) · available · https://mahjmood.com/products/mahjongandmulligans-collab-mat
 - 2026-12-17 · Let's Be Besties · Be Mine Valentine Simple Middle Mahjong Mat (mat) · available · https://letsbebesties.com/products/be-mine-valentine-simple-middle-mahjong-mat
 - 2026-12-17 · Let's Be Besties · Be Mine Valentine Mahjong Mat (mat) · available · https://letsbebesties.com/products/be-mine-valentine-mahjong-mat
-- 2026-12-17 · Fait à Main · White Couch Design x Tigre de Tartán Mahjong Mat — Artwork by Luisa Rangel de Alba (mat) · available · https://www.fait-a-main.com/products/white-couch-design-x-tigre-de-tartan-mahjong-mat-artwork-by-luisa-rangel-de-alba
 - 2026-12-17 · Noli June · The Country Club Set – Mahjong Tiles: Winning White (tiles) · available · https://nolijune.com/products/the-country-club-set-mahjong-tiles-winning-white
 - 2026-12-17 · Splash of Color · Modern Scandinavian Pastel Pink And Mind Posh Paws And Pearls Engraved Dog Mahjong Tiles (tiles) · available · https://splashofcolorco.com/products/modern-scandinavian-pastel-pink-and-mind-posh-paws-and-pearls-engraved-dog-mahjong-tiles
 - 2026-12-17 · Splash of Color · Limoncello Cheetah Print Engraved Dog Themed Posh Paws And Pearls Mahjong Tiles (tiles) · available · https://splashofcolorco.com/products/limoncello-cheetah-print-engraved-dog-themed-posh-paws-and-pearls-mahjong-tiles
@@ -110,7 +112,7 @@
 - shop.andersruff.com: ok 172 products
 - shop.brewtifully.com: ok 653 products
 - soireeallday.co: not checkable (not Shopify or blocked)
-- splashofcolorco.com: ok 2225 products
+- splashofcolorco.com: ok 2230 products
 - spools.com: ok 101 products
 - sundaymahjong.com: ok 88 products
 - sweetjojomahjong.com: ok 115 products
@@ -124,7 +126,7 @@
 - www.bamletsmahjong.com: ok 70 products
 - www.bespokemahjong.com: ok 325 products
 - www.charlestonmahjongclub.com: ok 75 products
-- www.fait-a-main.com: ok 44 products
+- www.fait-a-main.com: not checkable (not Shopify or blocked)
 - www.hiphipmahjong.com: ok 74 products
 - www.letsmahj-on.com: ok 101 products
 - www.macandmillermahjong.com: ok 46 products

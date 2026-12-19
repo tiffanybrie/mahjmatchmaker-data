@@ -26,41 +26,6 @@
  "coming_soon": [
   {
    "partner": true,
-   "urgency": "NOW",
-   "found": "2026-12-17T13:40",
-   "date": "2026-12-19",
-   "day": "Sat 12/19",
-   "time": "Sat 12/19 at 10am CT",
-   "brand": "Mac + Miller Mahjong",
-   "tag": "tiles",
-   "new": true,
-   "what": "Ember Fire is back with a fresh face: Classic Ivory faces and traditional dragons drop Sat 12/19 at 10am. The Classic Ivory listing is already on their site (not yet open to order). Mac + Miller also gave a first look at Mardi Gras 2.0.",
-   "buy": "https://www.macandmillermahjong.com/products/ember-fire-mahjong-tile-set-heirloom-collection-fire-fortune-copy",
-   "url": "https://www.macandmillermahjong.com/products/ember-fire-mahjong-tile-set-heirloom-collection-fire-fortune-copy",
-   "source": "Mac + Miller emails Thu 12/17 and Fri 12/18 + store",
-   "source_kind": "email",
-   "img": "https://cdn.shopify.com/s/files/1/0957/7991/4038/files/IMG_2902.heic?v=1797484625",
-   "history": [
-    {
-     "found": "2026-12-17T12:55",
-     "what": "Mac + Miller said a new style, Solid Ivory with Ember Tortoise Traditional Dragons, had arrived. Listing coming soon, no date yet."
-    },
-    {
-     "found": "2026-12-18T12:45",
-     "what": "Mac + Miller's IG story Fri 12/18 gives the drop time: Sat 12/19 at 10am."
-    },
-    {
-     "found": "2026-12-18T13:35",
-     "what": "Mac + Miller's email Fri 12/18 confirms the drop time: Sat 12/19 at 10 AM CT. Orders placed this weekend ship before their holiday break."
-    }
-   ],
-   "new_proof": {
-    "kind": "email",
-    "ref": "Mac + Miller email Thu 12/17 2:04pm ET + store"
-   }
-  },
-  {
-   "partner": true,
    "urgency": "LATER",
    "found": "2026-12-14T12:55",
    "date": "",
@@ -668,6 +633,45 @@
   }
  ],
  "just_dropped": [
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-19T13:30",
+   "date": "2026-12-19",
+   "day": "Sat 12/19",
+   "time": "Out now",
+   "brand": "Mac + Miller Mahjong",
+   "tag": "tiles",
+   "new": true,
+   "what": "Ember Fire in Classic Ivory is out now: Classic Ivory faces with traditional dragons, listed at $425 and available to order on the Mac + Miller site.",
+   "buy": "https://www.macandmillermahjong.com/products/ember-fire-mahjong-tile-set-heirloom-collection-fire-fortune-copy",
+   "url": "https://www.macandmillermahjong.com/products/ember-fire-mahjong-tile-set-heirloom-collection-fire-fortune-copy",
+   "source": "Mac + Miller emails Thu 12/17 and Fri 12/18 + store",
+   "source_kind": "email",
+   "img": "https://cdn.shopify.com/s/files/1/0957/7991/4038/files/IMG_2902.heic?v=1797484625",
+   "history": [
+    {
+     "found": "2026-12-17T12:55",
+     "what": "Mac + Miller said a new style, Solid Ivory with Ember Tortoise Traditional Dragons, had arrived. Listing coming soon, no date yet."
+    },
+    {
+     "found": "2026-12-18T12:45",
+     "what": "Mac + Miller's IG story Fri 12/18 gives the drop time: Sat 12/19 at 10am."
+    },
+    {
+     "found": "2026-12-18T13:35",
+     "what": "Mac + Miller's email Fri 12/18 confirms the drop time: Sat 12/19 at 10 AM CT. Orders placed this weekend ship before their holiday break."
+    },
+    {
+     "found": "2026-12-17T13:40",
+     "what": "Drop set for Sat 12/19 at 10am CT; Classic Ivory listing on the site, not yet open to order."
+    }
+   ],
+   "new_proof": {
+    "kind": "email",
+    "ref": "Mac + Miller email Thu 12/17 2:04pm ET + store"
+   }
+  },
   {
    "partner": true,
    "found": "2026-12-17T09:45",
@@ -1835,7 +1839,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-19T09:35",
+ "updated": "2026-12-19T13:30",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
@@ -1860,6 +1864,15 @@
    "kind": "sale",
    "what": "Today is your LAST CHANCE for 15% off! If your tile bag needs a refresh, now's the time. Grab your favorites before the Holiday Sale wraps for good.\n\nUse the co",
    "url": "https://www.instagram.com/p/DhG_o18mKWW/",
+   "src": "instagram"
+  },
+  {
+   "date": "2026-12-19",
+   "brand": "Mahjong by SI",
+   "partner": true,
+   "kind": "sale",
+   "what": "Make Chattanooga your Sunday road trip! 🚗🀄 Whether you’re local, driving up from Atlanta, or coming from somewhere in between, everyone’s welcome! Bring a frien",
+   "url": "https://www.instagram.com/reel/DhImwofqH-n/",
    "src": "instagram"
   },
   {
@@ -1905,15 +1918,6 @@
    "kind": "launch",
    "what": "The Clubhouse Collection Travel Mahjong Set",
    "url": "https://www.macandmillermahjong.com/products/clubhouse-collection-golf-travel-set",
-   "src": "store"
-  },
-  {
-   "date": "2026-12-17",
-   "brand": "Fait à Main",
-   "partner": true,
-   "kind": "launch",
-   "what": "White Couch Design x Tigre de Tartán Mahjong Mat — Artwork by Luisa Rangel de Alba",
-   "url": "https://www.fait-a-main.com/products/white-couch-design-x-tigre-de-tartan-mahjong-mat-artwork-by-luisa-rangel-de-alba",
    "src": "store"
   },
   {
@@ -2138,6 +2142,15 @@
    "kind": "sale"
   },
   {
+   "date": "2026-12-19",
+   "brand": "Splash of Color",
+   "partner": true,
+   "kind": "launch",
+   "what": "2 new listings: The Regal Bird Bam Chinoiserie Mini Travel Mahjong Mat; Mahj On The Run Mini Mahjong Travel Set Single Layer Tiles",
+   "url": "https://splashofcolorco.com/products/the-regal-bird-bam-chinoiserie-mini-travel-mahjong-mat",
+   "src": "store"
+  },
+  {
    "date": "2026-12-18",
    "brand": "Splash of Color",
    "partner": true,
@@ -2212,9 +2225,9 @@
   "Bougie Mahjong",
   "Piper Chase Studios"
  ],
- "updatedAt": "2026-12-19T14:26:12+00:00",
+ "updatedAt": "2026-12-19T18:28:03+00:00",
  "sources": {
-  "store_run": "2026-12-19T14:24:08+00:00",
-  "ig_run": "2026-12-19T14:26:00.605117+00:00"
+  "store_run": "2026-12-19T18:24:32+00:00",
+  "ig_run": "2026-12-19T18:26:42.985984+00:00"
  }
 }
