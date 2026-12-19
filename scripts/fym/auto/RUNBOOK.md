@@ -117,6 +117,8 @@ a yes for a new brand); then say exactly what, once. After the HQ item is writte
   proves unsplit(split) is byte-identical. prep.py writes the FULL (unsplit) page to $W/build/index.html, so every step works on the
   same page form as before; tools read any page through fym_dsplit.full_html (never parse a split page's `const D=` by hand: it is
   `const D=FYMLAZY.dfull(` + the start-screen part only, and fails loudly).
+- Every release also runs `python3 scripts/fym/auto/qa_slowstart.py $W/gate-new` before publish (Dec 19, split step 2 QA HOLD: a first tap on a
+  slow phone froze 8.8 s while 80 catalog files loaded one by one). FAIL (> 1.5 s) = BLOCKED.
 - Step 3 (size budgets): gate [179]: FAIL index.html > 1.5 MB raw, any app file > 5 MB, first screen > 2 MB gz; WARN at 70%.
   A product that would break a budget is not a reason to unsplit: it is a BLOCKED run with the [179] line.
 - Step 4 (its own small home): publish.py puts the release files on branch fym-app (config/fym-home.json), one commit per release whose
