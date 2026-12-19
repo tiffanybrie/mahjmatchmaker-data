@@ -213,7 +213,7 @@ def fym_items(build_dir, guard=False):
     jubilee-mahjong-tiles IS Papaya Spritz) = the canonical album photo named in .src, else the tile's display name.
     guard=True also returns failures where the tile's NAME is a canonical set but .src points at another set's photo."""
     html = open(os.path.join(build_dir, 'index.html')).read()
-    i = html.find('const D='); D, _ = json.JSONDecoder().raw_decode(html, i + 8)
+    i = (html:=__import__('sys').path.insert(0, __import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), '.')) or __import__('fym_dsplit').full_html(html)).find('const D='); D, _ = json.JSONDecoder().raw_decode(html, i + 8)
     IMG = {}
     for js in glob.glob(os.path.join(build_dir, 'b*.js')):
         for k, v in re.findall(r'"([0-9a-f]{10})":"(data:image/[^"]+)"', open(js).read()): IMG[k] = v

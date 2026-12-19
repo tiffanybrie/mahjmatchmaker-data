@@ -8,7 +8,7 @@ Usage: python3 builder/fym_tile_audit.py <build_dir> <feeds_dir> [report.md]
  feeds_dir holds <domain>.p1, .p2 ... (raw products.json pages). Exit 0 always; read the report."""
 import sys, os, re, json, glob, collections
 B, FD = sys.argv[1], sys.argv[2]; OUT = sys.argv[3] if len(sys.argv) > 3 else None
-h = open(B + '/index.html').read(); i = h.index('const D=') + 8; D, _ = json.JSONDecoder().raw_decode(h[i:])
+h = open(B + '/index.html').read(); i = (h:=__import__('sys').path.insert(0, __import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), '.')) or __import__('fym_dsplit').full_html(h)).index('const D=') + 8; D, _ = json.JSONDecoder().raw_decode(h[i:])
 T = D['tiles']; S = {s['tile']: s for s in D['sets']}
 nd = lambda d: d.replace('www.', '')
 app = collections.defaultdict(dict)  # domain -> handle -> [(key, visible)]

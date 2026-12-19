@@ -123,7 +123,7 @@ def load_build(arg):
     else:
         p = os.path.join(arg, 'index.html') if os.path.isdir(arg) else arg
         h, label = open(p, encoding='utf-8').read(), p
-    i = h.find('const D=') + 8
+    i = (h:=__import__('sys').path.insert(0, __import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), '../../builder')) or __import__('fym_dsplit').full_html(h)).find('const D=') + 8
     return json.JSONDecoder().raw_decode(h, i)[0], label
 
 

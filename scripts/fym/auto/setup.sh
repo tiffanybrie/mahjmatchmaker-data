@@ -20,5 +20,14 @@ if [ ! -d "$FYM_FSP/.git" ]; then
 else
   git -C "$FYM_FSP" fetch -q origin fym-site-preview && git -C "$FYM_FSP" reset -q --hard origin/fym-site-preview
 fi
+# FYM split step 4 (Dec 19): releases published to the small home (branch fym-app: each commit holds one release folder) are laid into the
+# fym-site-preview working tree, so the gate and QA find every release folder in one place (scripts/fym/auto/publish.py commit_home).
+if git -C "$FYM_FSP" fetch -q --filter=blob:none origin fym-app 2>/dev/null; then
+  for c in $(git -C "$FYM_FSP" rev-list FETCH_HEAD); do
+    d=$(git -C "$FYM_FSP" ls-tree --name-only "$c" site-app/ | head -1)
+    [ -n "$d" ] && [ -f "$FYM_FSP/$d/.home-$c" ] && continue
+    git -C "$FYM_FSP" archive "$c" | tar -x -C "$FYM_FSP" && [ -n "$d" ] && touch "$FYM_FSP/$d/.home-$c"
+  done
+fi
 pip list 2>/dev/null | grep -qi '^scikit-learn ' || pip install -q scikit-learn scikit-image opencv-python-headless >/dev/null
 echo "FYM_REPO=$FYM_REPO"; echo "FYM_FSP=$FYM_FSP"

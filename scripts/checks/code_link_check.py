@@ -17,7 +17,7 @@ src = sys.argv[1]
 if src.endswith('.js'):
     D = json.loads(subprocess.run(['node', '-e', f'process.stdout.write(JSON.stringify(require({json.dumps(os.path.abspath(src))})))'], capture_output=True, text=True).stdout)
 else:
-    h = open(src).read(); i = h.index('const D={') + 8; D, _ = json.JSONDecoder().raw_decode(h[i:])
+    h = open(src).read(); i = (h:=__import__('sys').path.insert(0, __import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), '../../builder')) or __import__('fym_dsplit').full_html(h)).index('const D={') + 8; D, _ = json.JSONDecoder().raw_decode(h[i:])
 routes = json.load(open(R + 'config/link-routes.json'))['brands']
 auto = json.load(open(R + 'config/autoapply-hosts.json'))
 ok_hosts = {h.replace('www.', '') for h in auto.get('hosts', [])}

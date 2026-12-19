@@ -31,7 +31,7 @@ def fym_keys():
     try:
         lj = json.loads(urllib.request.urlopen('https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/fym-site-preview/site-app/live.json', timeout=20).read())
         s = urllib.request.urlopen(urllib.request.Request(lj['index'].replace('https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@', 'https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/').replace('/site-app/', '/site-app/', 1), headers={'User-Agent': 'curl/8'}), timeout=60).read().decode()
-        i = s.find('const D='); D = json.loads(s[i + 8:s.find('\n', i)].rstrip(';'))
+        i = (s:=__import__('sys').path.insert(0, __import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), '../../builder')) or __import__('fym_dsplit').full_html(s)).find('const D='); D = json.loads(s[i + 8:s.find('\n', i)].rstrip(';'))
         keys = {k.replace('www.', '') for k in D['mats']} | {k.replace('www.', '') for k in D.get('racks', {})} | {(x.get('tile') or '').replace('www.', '') for x in D['sets']}
         hid = {k.replace('www.', '') for k, v in D['mats'].items() if v.get('hid')}
         return lj['version'], keys, hid

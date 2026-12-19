@@ -156,7 +156,7 @@ def main(adir, fym_html, out, N=12):
     T = json.load(open(os.path.join(R, 'config/tile-tones.json')))['sets']
     CC = json.load(open(os.path.join(R, 'config/colorcards.json')))['sets']
     IDX = json.load(open(os.path.join(R, 'assets/tiles/album/index.json')))
-    s = open(fym_html).read(); i = s.find('const D='); D, _ = json.JSONDecoder().raw_decode(s[i + 8:])
+    s = open(fym_html).read(); i = (s:=__import__('sys').path.insert(0, __import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), '../../builder')) or __import__('fym_dsplit').full_html(s)).find('const D='); D, _ = json.JSONDecoder().raw_decode(s[i + 8:])
     M = D['mats']; SETS = {x['slug']: x for x in D['sets']}
     fym_dir = os.path.dirname(fym_html)
     cands = []

@@ -9,7 +9,7 @@ import sys, json, io, struct, glob, os, pathlib, numpy as np
 from PIL import Image
 from scipy.cluster.vq import kmeans2
 R = pathlib.Path(__file__).resolve().parents[2]; B = sys.argv[1]
-h = open(B + '/index.html').read(); i = h.index('const D=') + 8; D, _ = json.JSONDecoder().raw_decode(h[i:])
+h = open(B + '/index.html').read(); i = (h:=__import__('sys').path.insert(0, __import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), '..')) or __import__('fym_dsplit').full_html(h)).index('const D=') + 8; D, _ = json.JSONDecoder().raw_decode(h[i:])
 MC = {}
 for f in glob.glob(B + '/mc/*.webp'):
     ab = open(f, 'rb').read(); n = struct.unpack('<I', ab[-4:])[0]

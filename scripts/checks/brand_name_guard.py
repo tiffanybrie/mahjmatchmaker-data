@@ -13,7 +13,7 @@ for f in ['config/link-routes.json','config/partners-pipeline.json']:
     for it in items:
         if isinstance(it,dict): chk(f,it.get('brand',''),json.dumps(it).split('"stage"')[0] if f.endswith('pipeline.json') else json.dumps(it))
 for p in sys.argv[1:]:
-    h=open(p).read();i=h.index('const D=')+8;D=json.JSONDecoder().raw_decode(h[i:])[0]
+    h=open(p).read();i=(h:=__import__('sys').path.insert(0, __import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), '../../builder')) or __import__('fym_dsplit').full_html(h)).index('const D=')+8;D=json.JSONDecoder().raw_decode(h[i:])[0]
     for col in ('mats','tiles','racks'):
         for k,o in D.get(col,{}).items(): chk(f'{p} {col} {o.get("n","")}',o.get('bn',''),' '.join(str(o.get(x,'')) for x in ('u','u0','dc'))+' '+k)
 print('PASS' if not bad else '\n'.join(bad));sys.exit(1 if bad else 0)

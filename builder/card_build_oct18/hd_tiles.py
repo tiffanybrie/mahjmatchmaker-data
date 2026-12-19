@@ -9,7 +9,7 @@ from PIL import Image
 SP='/tmp/claude-0/-home-claude/801d31e6-4a74-59be-8637-eb67bfa0e99e/scratchpad'
 BUILD=SP+'/fymfix2/build';REPO='/home/claude/mahjmatchmaker-data/'
 OUT=SP+'/hd_tiles';os.makedirs(OUT,exist_ok=True);CACHE=SP+'/hd_cache';os.makedirs(CACHE,exist_ok=True)
-s=open(BUILD+'/index.html').read();i=s.index('const D=')+8;j=s.index('\n',i);D=json.loads(s[i:j].rstrip()[:-1])
+s=open(BUILD+'/index.html').read();i=(s:=__import__('sys').path.insert(0, __import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), '..')) or __import__('fym_dsplit').full_html(s)).index('const D=')+8;j=s.index('\n',i);D=json.loads(s[i:j].rstrip()[:-1])
 # bundled images live in the b*.js bundles as window.IMG entries
 IMG={}
 for f in glob.glob(REPO+'builder/card_redesign_oct18/serve/b*.js'):

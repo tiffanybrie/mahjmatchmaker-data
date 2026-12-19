@@ -340,7 +340,7 @@ def fym_retired():
     """(norm name, brand key) of every mat FYM marks retired (rt flag or '(retired)' in the name). Empty if missing."""
     try:
         h = open(FYM_HTML, encoding='utf-8').read()
-        D, _ = json.JSONDecoder().raw_decode(h, h.index('const D=') + 8)  # Dec 10: the old regex no longer matched the 1.25.16+ fast-load page
+        D, _ = json.JSONDecoder().raw_decode(h, (h:=__import__('sys').path.insert(0, __import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), '../../builder')) or __import__('fym_dsplit').full_html(h)).index('const D=') + 8)  # Dec 10: the old regex no longer matched the 1.25.16+ fast-load page
     except Exception as e:
         print('WARN FYM retired list not read (%s): %s' % (FYM_HTML, str(e)[:80]), file=sys.stderr)
         return set()
@@ -545,7 +545,7 @@ def main():
     _tp = os.path.join(ROOT, 'config', 'fym-twins-dec10-v12519.json')
     if os.path.exists(_tp):
         try:
-            _h = open(FYM_HTML, encoding='utf-8').read(); _FM = json.JSONDecoder().raw_decode(_h, _h.index('const D=') + 8)[0]['mats']
+            _h = open(FYM_HTML, encoding='utf-8').read(); _FM = json.JSONDecoder().raw_decode(_h, (_h:=__import__('sys').path.insert(0, __import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), '../../builder')) or __import__('fym_dsplit').full_html(_h)).index('const D=') + 8)[0]['mats']
         except Exception:
             _FM = {}
         _olds = {}

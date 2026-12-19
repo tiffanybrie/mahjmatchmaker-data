@@ -6,7 +6,7 @@ Usage: python3 scripts/checks/tableview_mats_check.py <build dir | index.html>""
 import sys, os, json, pathlib
 R = pathlib.Path(__file__).resolve().parents[2]
 A = sys.argv[1]; P = A if A.endswith('.html') else os.path.join(A, 'index.html')
-h = open(P).read(); i = h.index('const D=') + 8; D, _ = json.JSONDecoder().raw_decode(h[i:])
+h = open(P).read(); i = (h:=__import__('sys').path.insert(0, __import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), '../../builder')) or __import__('fym_dsplit').full_html(h)).index('const D=') + 8; D, _ = json.JSONDecoder().raw_decode(h[i:])
 M = D['mats']; TV = D['tv']; cls = TV.get('cls', {}); C = json.load(open(R / 'config/tableview-mats-nov07.json'))
 vis = [k for k, m in M.items() if not m.get('hid')]
 F = [f"[tv-mats] no Table view class: {M[k]['bn']} | {M[k]['n']} (classify it: builder/table_view/vendor_cands_nov07.py + apply_picks_nov07.py)" for k in vis if k not in cls]

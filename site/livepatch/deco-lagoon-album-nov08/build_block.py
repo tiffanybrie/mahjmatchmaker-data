@@ -11,7 +11,7 @@ import json, sys, re, html as H, urllib.parse as U
 R = '/home/claude/mahjmatchmaker-data/'; HERE = R + 'site/livepatch/deco-lagoon-album-nov08/'
 SHA = sys.argv[1]
 FYM = sys.argv[2] if len(sys.argv) > 2 else '/tmp/claude-0/-home-claude/05549d34-8fe3-5ca9-a6a5-308991cb9a78/scratchpad/fym/b118/index.html'
-h = open(FYM).read(); i = h.index('const D=') + 8; D, _ = json.JSONDecoder().raw_decode(h[i:])
+h = open(FYM).read(); i = (h:=__import__('sys').path.insert(0, __import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), '../../../builder')) or __import__('fym_dsplit').full_html(h)).index('const D=') + 8; D, _ = json.JSONDecoder().raw_decode(h[i:])
 CDN = f'https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@{SHA}/'
 e = lambda s: H.escape(s, quote=True)
 man = json.load(open(R + 'assets/cards/deco-lagoon/manifest.json'))['cards']

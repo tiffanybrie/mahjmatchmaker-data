@@ -98,7 +98,7 @@ def website_build():
 
 
 def load_D(html):
-    i = html.find('const D=') + 8
+    i = (html:=__import__('sys').path.insert(0, __import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), '../../builder')) or __import__('fym_dsplit').full_html(html)).find('const D=') + 8
     D, _ = json.JSONDecoder().raw_decode(html, i)
     return D
 

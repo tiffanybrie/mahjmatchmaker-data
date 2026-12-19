@@ -24,7 +24,7 @@ PRUNE = json.load(open(os.path.join(R, 'docs/audits/album-missed-nov07-data/ozar
 
 
 def main(adir, build, out_sheets):
-    s = open(os.path.join(build, 'index.html')).read(); i = s.find('const D='); D, _ = json.JSONDecoder().raw_decode(s[i + 8:])
+    s = open(os.path.join(build, 'index.html')).read(); i = (s:=__import__('sys').path.insert(0, __import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), '../../builder')) or __import__('fym_dsplit').full_html(s)).find('const D='); D, _ = json.JSONDecoder().raw_decode(s[i + 8:])
     SP = json.load(open(os.path.join(R, 'config/fym-ozark-nov07.json')))
     keys = [m['key'] for m in SP['mats'] if not m['hid']] + list(SP['existing'])
     img = {m['key']: os.path.join(R, m['img']) for m in SP['mats']}

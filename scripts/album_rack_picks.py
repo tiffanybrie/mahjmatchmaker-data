@@ -11,7 +11,7 @@ import sys, os, re, json, html, subprocess, unicodedata
 from urllib.parse import urlparse, parse_qs, unquote
 REPO = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')) + '/'
 B = sys.argv[1]; CACHE = sys.argv[2] if len(sys.argv) > 2 and not sys.argv[2].startswith('--') else '/tmp/album_cache'; os.makedirs(CACHE, exist_ok=True)
-h = open(B + '/index.html').read(); i = h.index('const D=') + 8; D, _ = json.JSONDecoder().raw_decode(h[i:]); M, R = D['mats'], D['racks']
+h = open(B + '/index.html').read(); i = (h:=__import__('sys').path.insert(0, __import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), '../builder')) or __import__('fym_dsplit').full_html(h)).index('const D=') + 8; D, _ = json.JSONDecoder().raw_decode(h[i:]); M, R = D['mats'], D['racks']
 def nm(x): x = unicodedata.normalize('NFKD', html.unescape(x or '')).encode('ascii', 'ignore').decode().lower(); return re.sub(r'[^a-z0-9]+', ' ', x).strip()
 def ukey(u):
     u = html.unescape(u or '')

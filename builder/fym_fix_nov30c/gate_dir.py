@@ -27,6 +27,8 @@ pin = re.findall(r'"(V\d+PIN)/', open(os.path.join(out, 'index.html')).read())
 for p in set(pin):
     if not os.path.lexists(os.path.join(out, p)): os.symlink('.', os.path.join(out, p))
 txt = open(os.path.join(out, 'index.html')).read() + ''.join(open(f).read() for f in glob.glob(os.path.join(out, 'hd', '*.json')))
+# FYM split step 2 (Dec 19): the catalog (and the pinned photo URLs in it) moved from index.html to c/d/*.json
+txt += ''.join(open(f, encoding='utf-8').read() for f in glob.glob(os.path.join(out, 'c', 'd', '*.json')))
 n = 0
 for sha, d in set(re.findall(r'cdn\.jsdelivr\.net/gh/tiffanybrie/mahjmatchmaker-data@([0-9a-f]+)/site-app/(fym-v[0-9-]+)', txt)):
     tgt = os.path.join(out, 'https:', 'cdn.jsdelivr.net', 'gh', 'tiffanybrie', 'mahjmatchmaker-data@' + sha, 'site-app')

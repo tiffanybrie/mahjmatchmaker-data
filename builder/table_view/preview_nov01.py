@@ -15,7 +15,7 @@ R = pathlib.Path(__file__).resolve().parents[2]
 SRC, OUT = sys.argv[1], pathlib.Path(sys.argv[2]); OUT.mkdir(parents=True, exist_ok=True)
 REL = sys.argv[sys.argv.index('--release') + 1] if '--release' in sys.argv else None  # e.g. 1.14: a real build (v114), not the preview overlay
 h = open(SRC).read()
-i = h.index('const D=') + 8; D, _ = json.JSONDecoder().raw_decode(h[i:])
+i = (h:=__import__('sys').path.insert(0, __import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), '..')) or __import__('fym_dsplit').full_html(h)).index('const D=') + 8; D, _ = json.JSONDecoder().raw_decode(h[i:])
 COV = json.load(open(R / 'config/tableview-photo-class-nov01.json'))
 BACK = json.load(open(R / 'config/tableview-back-colors.json'))
 STK = json.load(open(R / 'config/fym-stock.json'))['items']
@@ -186,7 +186,7 @@ sub1('const f=S.tfront;if(f!=null&&S.tfmat===S.dmat&&D.sets[f]&&!S.tseen[f]){', 
 sub1("function matDeck(){return INSF('m',matDeck0());}", "function matDeck(){return INSF('m',matDeck0());}matDeck=(o=>function(){const d=o();const f=S.tvforce;return f&&f===S.mfront&&S.mfset===S.set&&M[f]&&!S.seen[f]?[f,...d.filter(x=>x!==f)]:d;})(matDeck);")
 sub1("function rackDeck(){return INSF('r',rackDeck0());}", "function rackDeck(){return INSF('r',rackDeck0());}rackDeck=(o=>function(){const d=o();const f=S.tvrf;return f&&R[f]&&!R[f].hid&&!S.rseen[f]?[f,...d.filter(x=>x!==f)]:d;})(rackDeck);")
 
-assert h.count('const D={') == 1 and '"tv":{' not in h[:h.index('const D={') + 20]
+assert h.count('const D={') == 1 and '"tv":{' not in h[:(h:=__import__('sys').path.insert(0, __import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), '..')) or __import__('fym_dsplit').full_html(h)).index('const D={') + 20]
 h = h.replace('const D={', 'const D={"tv":' + json.dumps(TVD, separators=(',', ':')) + ',', 1)
 j = h.rindex('</body>') if '</body>' in h else len(h)
 h = h[:j] + inj + h[j:]

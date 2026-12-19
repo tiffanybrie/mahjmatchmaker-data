@@ -3,7 +3,7 @@ import json, io, os, struct, base64
 from PIL import Image
 _cache = {}
 def load_D(B):
-    h = open(os.path.join(B, 'index.html')).read(); i = h.index('const D=') + 8; return json.JSONDecoder().raw_decode(h[i:])[0]
+    h = open(os.path.join(B, 'index.html')).read(); i = (h:=__import__('sys').path.insert(0, __import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), '..')) or __import__('fym_dsplit').full_html(h)).index('const D=') + 8; return json.JSONDecoder().raw_decode(h[i:])[0]
 def mat_full(B, f, MCN=12):
     c = int(f.split('/')[1].split('.')[0]) // MCN
     if (B, c) not in _cache:

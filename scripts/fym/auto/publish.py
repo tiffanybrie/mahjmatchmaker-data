@@ -26,8 +26,38 @@ def git(*a, inp=None, ok=False, e=None):
     return r.stdout.strip()
 
 
-def tip():
-    git('fetch', '-q', '--depth', '2', '--filter=blob:none', 'origin', 'fym-site-preview'); return git('rev-parse', 'FETCH_HEAD')
+def tip(branch='fym-site-preview'):
+    r = subprocess.run(['git', '-C', G, 'fetch', '-q', '--depth', '2', '--filter=blob:none', 'origin', branch], capture_output=True, text=True)
+    if r.returncode:
+        if branch != 'fym-site-preview' and "couldn't find remote ref" in r.stderr: return None   # the small home's first release
+        sys.exit(f'PUBLISH STOPPED: git fetch {branch}: {r.stderr[-400:]}')
+    return git('rev-parse', 'FETCH_HEAD')
+
+
+# FYM split step 4 (Dec 19, docs/fym/SPLIT-PLAN-dec18.md "its own small home"): release files go to branch HOME, one commit per release whose
+# tree holds ONLY that release folder (no history of other files in it), so the jsDelivr package for a pinned URL is one release (~15 MB),
+# not the 8 GB tree. live.json stays on fym-site-preview (the page block reads it there). config/fym-home.json names the branch;
+# without it (or with FYM_HOME=fym-site-preview) releases go to fym-site-preview as before.
+HOME = os.environ.get('FYM_HOME') or (jload(REPO + 'config/fym-home.json', {}) or {}).get('branch') or 'fym-site-preview'
+
+
+def commit_home(files, msg, on=None):
+    """one commit on HOME: tree = `on`'s tree (or empty) + files; parent = HOME's tip (history only)"""
+    if HOME == 'fym-site-preview': return commit(files, msg)
+    for attempt in range(4):
+        parent = tip(HOME)
+        if os.path.exists(env['GIT_INDEX_FILE']): os.remove(env['GIT_INDEX_FILE'])
+        if on: git('read-tree', on, e=env)
+        else: git('read-tree', '--empty', e=env)
+        for rp, lp in files.items():
+            bl = git('hash-object', '-w', lp); git('update-index', '--add', '--cacheinfo', f'100644,{bl},{rp}', e=env)
+        tr = git('write-tree', e=env)
+        c = git('commit-tree', tr, *(['-p', parent] if parent else []), inp=msg + TRAILER)
+        if DRY: print('DRY commit', HOME, c, len(files), 'files:', msg.splitlines()[0]); return c
+        r = subprocess.run(['git', '-C', G, 'push', '-q', 'origin', f'{c}:refs/heads/{HOME}'], capture_output=True, text=True)
+        if not r.returncode: return c
+        time.sleep(5 * (attempt + 1))
+    sys.exit(f'PUBLISH STOPPED: push to {HOME} refused 4 times: ' + r.stderr[-400:])
 
 
 def commit(files, msg):
@@ -58,15 +88,15 @@ for root, _, fs in os.walk(OUT):
 big = [f'{p} ({os.path.getsize(l) / 1e6:.1f} MB)' for p, l in files.items() if os.path.getsize(l) > 15_000_000]
 if os.path.getsize(OUT + '/index.html') > 15_000_000: big.append('index.html')
 if big: sys.exit('PUBLISH STOPPED: jsDelivr will not serve files this big (its per-file limit is 20 MB): ' + ', '.join(big))
-A = commit(files, f'FYM {NEWV} assets: {FOLD} (auto release: {SUM["counts"]}, stock {SUM.get("stock_counts")})')
-print('A assets', A, len(files), 'files')
+A = commit_home(files, f'FYM {NEWV} assets: {FOLD} (auto release: {SUM["counts"]}, stock {SUM.get("stock_counts")})')
+print('A assets', A, len(files), 'files on', HOME)
 # B
 h = open(OUT + '/index.html', encoding='utf-8').read()
 assert h.count(PIN) > 0 and (h.count(RAWP) > 0 or SUM.get('kind') == 'backs'), 'pin placeholders missing'   # a walls-only build adds no photo chunks, so it has no RAW placeholder
 h = h.replace(PIN, f'{JSD}{A}/site-app/{FOLD}/').replace(RAWP, f'{RAWB}{A}/site-app/{FOLD}/')
 assert not re.search(r'V\d+(PIN|RAW)/', h), 'placeholder left in the page'
 open(WORK + '/index.pinned.html', 'w', encoding='utf-8').write(h)
-Bc = commit({f'site-app/{FOLD}/index.html': WORK + '/index.pinned.html'}, f'FYM {NEWV} staged: {FOLD}/index.html pinned to assets @{A[:8]} (auto release; gate PASS, independent QA SHIP)')
+Bc = commit_home({f'site-app/{FOLD}/index.html': WORK + '/index.pinned.html'}, on=A, msg=f'FYM {NEWV} staged: {FOLD}/index.html pinned to assets @{A[:8]} (auto release; gate PASS, independent QA SHIP)')
 IDXURL = f'{JSD}{Bc}/site-app/{FOLD}/index.html'
 print('B index', Bc)
 if DRY: print('DRY: stop before warm + flip'); sys.exit(0)
@@ -95,7 +125,7 @@ for t in range(20):
     except Exception: ok = False
     if ok: break
     time.sleep(15)
-st.update(shipped=NEWV, shipped_at=n['shipped'], index=IDXURL, commits={'assets': A, 'index': Bc, 'live': Cc}, verified=ok,
+st.update(home=HOME, shipped=NEWV, shipped_at=n['shipped'], index=IDXURL, commits={'assets': A, 'index': Bc, 'live': Cc}, verified=ok,
           next_since=(now().date() - datetime.timedelta(days=3)).isoformat()); save_state(st)
 # page log + versions row (the run publishes page/* to the artifact and commits the repo records)
 os.makedirs(WORK + '/page', exist_ok=True); NUM = NEWV.replace('.', '')
@@ -114,7 +144,7 @@ what += [f"{k}: " + ', '.join(f"{a['name']} ({a['brand']})" for a in SUM['added'
 what += SUM['notes'][:10]
 entry = {'v': NEWV, 'when': when, 'counts': cnt, 'notes': [['What changed', what]] + ([['Held, and why', held[:40]]] if held else []), 'data': f'log-{NUM}.json'}
 open(WORK + '/page/entry.js', 'w').write(' ' + json.dumps(entry, ensure_ascii=False) + ',\n')
-row = f"| {NEWV} | {n['shipped'][:16].replace('T', ' ')} ET LIVE (live.json @{Cc[:8]} -> {FOLD} index @{Bc[:8]}; assets @{A[:8]}) | fym-site-preview | {SUM['row'] if SUM.get('row') else f"AUTO RELEASE (scripts/fym/auto): added {SUM['counts']}; stock {SUM.get('stock_counts')}; held {len(SUM['held'])}, photo-check rejects {len(SUM['rejected'])}."} Gate PASS, independent QA SHIP. |\n"
+row = f"| {NEWV} | {n['shipped'][:16].replace('T', ' ')} ET LIVE (live.json @{Cc[:8]} -> {FOLD} index @{Bc[:8]}; assets @{A[:8]}) | {HOME} | {SUM['row'] if SUM.get('row') else f"AUTO RELEASE (scripts/fym/auto): added {SUM['counts']}; stock {SUM.get('stock_counts')}; held {len(SUM['held'])}, photo-check rejects {len(SUM['rejected'])}."} Gate PASS, independent QA SHIP. |\n"
 FV = open(REPO + 'docs/FYM-VERSIONS.md', encoding='utf-8').read().split('\n')
 last = max(k for k, l in enumerate(FV) if re.match(r'\| 1\.\d+', l)); FV.insert(last + 1, row.rstrip('\n'))
 open(REPO + 'docs/FYM-VERSIONS.md', 'w', encoding='utf-8').write('\n'.join(FV))

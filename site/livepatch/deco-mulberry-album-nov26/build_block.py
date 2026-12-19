@@ -12,7 +12,7 @@ Usage: python3 build_block.py <image sha> <fym index.html>  -> deco-mulberry-cod
 import json, sys, re, html as H, urllib.parse as U
 R = '/home/claude/mahjmatchmaker-data/'; HERE = R + 'site/livepatch/deco-mulberry-album-nov26/'
 SHA, FYM = sys.argv[1], sys.argv[2]
-h = open(FYM, encoding='utf-8').read(); i = h.index('const D=') + 8; D, _ = json.JSONDecoder().raw_decode(h[i:])
+h = open(FYM, encoding='utf-8').read(); i = (h:=__import__('sys').path.insert(0, __import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), '../../../builder')) or __import__('fym_dsplit').full_html(h)).index('const D=') + 8; D, _ = json.JSONDecoder().raw_decode(h[i:])
 CDN = f'https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@{SHA}/'
 e = lambda s: H.escape(s, quote=True)
 man = {c['mat']: c for c in json.load(open(R + 'assets/cards/deco-mulberry/manifest.json'))['cards']}

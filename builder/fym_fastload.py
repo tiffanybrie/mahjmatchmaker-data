@@ -185,6 +185,7 @@ def parse_fast(h):
 
 def rehydrate(fast_dir, out_dir):
     h = open(os.path.join(fast_dir, 'index.html'), encoding='utf-8').read()
+    import fym_dsplit; h = fym_dsplit.full_html(h, fast_dir)   # split step 2: catalog back inline first
     cfg = parse_fast(h)
     allv = {}
     for nm in cfg['cn']: allv.update(json.load(open(os.path.join(fast_dir, 'c', nm[1] if isinstance(nm, list) else nm))))

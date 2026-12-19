@@ -109,3 +109,15 @@ a yes for a new brand); then say exactly what, once. After the HQ item is writte
 - No mini or travel sets. Racks: the shopper finishes with 1 (app behaviour, unchanged here).
 - Never test a discount code in a cart. Never type a password. Never edit Squarespace or a code page from this job.
 - live = site-app/live.json on fym-site-preview pointing at a pinned jsDelivr build; every file is warmed before the flip.
+
+## The split layout (docs/fym/SPLIT-PLAN-dec18.md; steps 1-4 Dec 18-19)
+- Step 1 (rankings by tile set): build.py runs builder/fym_rksplit.py: c/rk/s<i>.json + c/rk/m<b>.json; c/rk.json stays for tools.
+- Step 2 (catalog by brand + search index): build.py and backs_build.py run builder/fym_dsplit.py after it: c/d/m-<brand>.json, c/d/mx.json
+  (search index), c/d/{racks,order,tso,tv,setf,tilef}.json; index.html keeps what the start screen reads. `fym_dsplit.py --check <dir>`
+  proves unsplit(split) is byte-identical. prep.py writes the FULL (unsplit) page to $W/build/index.html, so every step works on the
+  same page form as before; tools read any page through fym_dsplit.full_html (never parse a split page's `const D=` by hand: it is
+  `const D=FYMLAZY.dfull(` + the start-screen part only, and fails loudly).
+- Step 3 (size budgets): gate [179]: FAIL index.html > 1.5 MB raw, any app file > 5 MB, first screen > 2 MB gz; WARN at 70%.
+  A product that would break a budget is not a reason to unsplit: it is a BLOCKED run with the [179] line.
+- Step 4 (its own small home): publish.py puts the release files on branch fym-app (config/fym-home.json), one commit per release whose
+  tree is only that release folder; live.json stays on fym-site-preview. setup.sh lays the fym-app folders into $FYM_FSP for the gate.

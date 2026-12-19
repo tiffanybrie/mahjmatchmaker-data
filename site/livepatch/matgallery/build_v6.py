@@ -39,7 +39,7 @@ BUILD = re.search(r'fym-(v\d+(?:-\d+)?)', os.path.abspath(IDX)).group(1)  # Nov 
 STAGE = '--stage' in sys.argv  # Nov 22: staging build BEFORE the webps are committed: new rows keep img_commit PENDING (their card images do not load); never with --data-commit
 if STAGE and DATA_COMMIT: sys.exit('build_v6: --stage is a local staging build; a pinned (--data-commit) build needs the webps committed')
 log = lambda *a: print(*a, file=sys.stderr)
-h = open(IDX).read(); i = h.index('const D=') + 8; D, _ = json.JSONDecoder().raw_decode(h, i); M = D['mats']
+h = open(IDX).read(); i = (h:=__import__('sys').path.insert(0, __import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), '../../../builder')) or __import__('fym_dsplit').full_html(h)).index('const D=') + 8; D, _ = json.JSONDecoder().raw_decode(h, i); M = D['mats']
 
 # --- 0. extra rows: fill img_commit PENDING from git (the last commit that changed assets/mats/gallery/<img>.webp) ---
 XP = REPO + 'config/mat-gallery-extra-rows.json'

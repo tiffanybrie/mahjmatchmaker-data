@@ -7,7 +7,7 @@ import numpy as np
 from PIL import Image
 sys.argv=['x','__none__']
 import hd_tiles as H
-s=open(H.BUILD+'/index.html').read();i=s.index('const D=')+8;j=s.index('\n',i);D=json.loads(s[i:j].rstrip()[:-1])
+s=open(H.BUILD+'/index.html').read();i=(s:=__import__('sys').path.insert(0, __import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), '..')) or __import__('fym_dsplit').full_html(s)).index('const D=')+8;j=s.index('\n',i);D=json.loads(s[i:j].rstrip()[:-1])
 # bundles may have changed (b14): reload IMG from the build too
 import re,glob
 for f in [H.BUILD+'/b13v1.js',H.BUILD+'/b14v1.js']:

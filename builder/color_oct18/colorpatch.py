@@ -6,7 +6,7 @@ OLD=json.load(open(REPO+'config/tile-back-colors.json'))
 Dc=json.load(open(SP+'fymaudit/D_cur.json'));S0=Dc['sets']
 TGT=sys.argv[1] if len(sys.argv)>1 else SP+'fymaudit/index.html'
 html=open(TGT).read()
-i=html.find('const D=')+8;D,j=json.JSONDecoder().raw_decode(html,i);S=D['sets']
+i=(html:=__import__('sys').path.insert(0, __import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), '..')) or __import__('fym_dsplit').full_html(html)).find('const D=')+8;D,j=json.JSONDecoder().raw_decode(html,i);S=D['sets']
 key=lambda s:(s['name'],s['maker'])
 cur={key(s):s for s in S}
 WEB=['Holiday','Pink','Red','Blue','Green','Purple','Yellow & Orange','Brown','Ivory','Natural Patterns']

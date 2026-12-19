@@ -294,7 +294,7 @@ for g, names in groups.items():
     for n in names:
         if n not in BG[g]: BG[g].append(n)
 h = h[:j] + json.dumps(BG, ensure_ascii=False) + h[bend:]
-i = h.index('const D=') + 8; _, e2 = dec.raw_decode(h[i:]); end = i + e2
+i = (h:=__import__('sys').path.insert(0, __import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), '../../../builder')) or __import__('fym_dsplit').full_html(h)).index('const D=') + 8; _, e2 = dec.raw_decode(h[i:]); end = i + e2
 C = jload(REPO + 'config/fym-colour-oct25.json'); C['sets'].update(CO_SETS); C['mats'].update(CO_MATS)
 json.dump(C, open(REPO + 'config/fym-colour-oct25.json', 'w'), indent=0, ensure_ascii=False)
 for s2 in S:
@@ -404,6 +404,8 @@ h = h.replace('Find Your Mat-ch ' + OLDV, 'Find Your Mat-ch ' + NEWV)
 open(P, 'w', encoding='utf-8').write(h)
 # FYM split step 1 (Dec 18): rankings by tile set: c/rk/s<i>.json + mat-door c/rk/m<b>.json; the app no longer fetches the whole rk.json
 sys.path.insert(0, REPO + 'builder'); import fym_rksplit; fym_rksplit.split(OUT)
+# FYM split step 2 (Dec 19): catalog by brand + search index: c/d/ files; index.html keeps what the start screen reads (builder/fym_dsplit.py)
+import fym_dsplit; fym_dsplit.split(OUT)
 
 # ---------------------------------------------------------------- 5. repo records
 FL = jload(REPO + 'builder/fym_flags/mat_photo_flags.json'); TF = jload(REPO + 'builder/fym_flags/tile_photo_flags.json')

@@ -11,7 +11,7 @@ REPO = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), 
 REV = REPO + 'builder/fym_flags/rack_image_review.json'
 
 def shown(B):
-    s = open(B + '/index.html').read(); i = s.index('const D=') + 8; D, _ = json.JSONDecoder().raw_decode(s[i:])
+    s = open(B + '/index.html').read(); i = (s:=__import__('sys').path.insert(0, __import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), '.')) or __import__('fym_dsplit').full_html(s)).index('const D=') + 8; D, _ = json.JSONDecoder().raw_decode(s[i:])
     want = {r['im'] for r in D['racks'].values() if not r.get('hid')}; IMG = {}
     for f in sorted(glob.glob(B + '/b*.js')) + [B + '/index.html']:
         for m in re.finditer(r'"([A-Za-z0-9_]+)":"data:image/[a-z]+;base64,([^"]+)"', open(f, errors='ignore').read()):

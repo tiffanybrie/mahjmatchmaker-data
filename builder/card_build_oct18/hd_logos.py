@@ -5,7 +5,7 @@ import numpy as np
 from PIL import Image
 SP='/tmp/claude-0/-home-claude/801d31e6-4a74-59be-8637-eb67bfa0e99e/scratchpad';REPO='/home/claude/mahjmatchmaker-data/'
 OUT=SP+'/hd_logos';os.makedirs(OUT,exist_ok=True)
-s=open(SP+'/fymfix2/build/index.html').read();i=s.index('const D=')+8;j=s.index('\n',i);D=json.loads(s[i:j].rstrip()[:-1])
+s=open(SP+'/fymfix2/build/index.html').read();i=(s:=__import__('sys').path.insert(0, __import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), '..')) or __import__('fym_dsplit').full_html(s)).index('const D=')+8;j=s.index('\n',i);D=json.loads(s[i:j].rstrip()[:-1])
 norm=lambda t:re.sub(r'[^a-z0-9]','',unicodedata.normalize('NFKD',t).encode('ascii','ignore').decode().lower())
 brands=set(D['logos'])|{x['bn'] for k in ('tiles','mats','racks') for x in D[k].values() if x.get('bn')}
 ALIAS={'Anders Ruff':['partner-logos/ar.png'],"Bam! Let's Mahjong":['partner-logos/bam.png'],'Charleston Mahjong Club':['partner-logos/cmc.png'],

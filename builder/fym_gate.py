@@ -2217,6 +2217,47 @@ try:
         F += _g175(_site175, 'website copy', os.path.dirname(os.path.abspath(_site175)))
     else: print('FYM GATE WARNING [175]: no --site given, website copy not checked for blocking scripts / first-screen size')
 except Exception as _e175: F.append(f"[175] fast-load check did not run: {_e175}")
+# [179] Dec 19 2026 (FYM split step 3, docs/fym/SPLIT-PLAN-dec18.md, Tiffany Dec 18: "it basically needs to be divided so that it will load
+# correctly as we get more catalogs in"): size budgets. FAIL if index.html is over 1.5 MB (raw), any file the app downloads is over 5 MB (raw),
+# or the first screen downloads over 2 MB (gzipped index + first photo chunks, as [175]); WARN at 70% of each. Files only tools read
+# (c/rk.json once rankings are per set) are listed, not budgeted. The old 15 MB page limit stays as a backstop.
+def _g179(local_dir, where):
+    out, warn = [], []
+    P = os.path.join(local_dir, 'index.html'); t = open(P, encoding='utf-8').read(); raw = len(t.encode('utf-8'))
+    if '<script>/*FYMLAZY*/' not in t: return [f"[179] {where}: not a fast-load page, budgets not measurable"], []
+    cfg = json.JSONDecoder().raw_decode(t[t.index('CFG=') + 4:])[0]
+    gz = lambda b: len(gzip.compress(b, 6))
+    first = gz(t.encode('utf-8'))
+    app_files = []
+    for ci, nm in enumerate(cfg['cn']):
+        nm = nm[1] if isinstance(nm, list) else nm; fp = os.path.join(local_dir, 'c', nm)
+        if os.path.exists(fp):
+            app_files.append(fp)
+            if ci in cfg['first']: first += gz(open(fp, 'rb').read())
+    tools_only = set()
+    if cfg.get('rks'): tools_only.add(os.path.realpath(os.path.join(local_dir, 'c', cfg['rk'])))
+    else: app_files.append(os.path.join(local_dir, 'c', cfg['rk']))
+    for sub in ('rk', 'd'):
+        for fp in glob.glob(os.path.join(local_dir, 'c', sub, '*.json')): app_files.append(fp)
+    big = sorted(((os.path.getsize(f), f) for f in app_files if os.path.exists(f) and os.path.realpath(f) not in tools_only), reverse=True)
+    for lim, name, val, unit in ((1_500_000, 'index.html (raw)', raw, ''), (2_000_000, 'first-screen download (gzipped)', first, '')):
+        if val > lim: out.append(f"[179] {where}: {name} is {val / 1e6:.2f} MB, budget {lim / 1e6:.1f} MB")
+        elif val > 0.7 * lim: warn.append(f"[179] {where}: {name} is {val / 1e6:.2f} MB, over 70% of its {lim / 1e6:.1f} MB budget")
+    for sz, f in big:
+        if sz > 5_000_000: out.append(f"[179] {where}: {os.path.relpath(f, local_dir)} is {sz / 1e6:.2f} MB, budget 5 MB per file")
+        elif sz > 3_500_000: warn.append(f"[179] {where}: {os.path.relpath(f, local_dir)} is {sz / 1e6:.2f} MB, over 70% of the 5 MB per-file budget")
+    print(f"FYM GATE INFO [179] {where}: index.html {raw / 1e6:.2f} MB raw (budget 1.5), first screen {first / 1e6:.2f} MB gz (budget 2.0), "
+          f"biggest app file {(big[0][0] / 1e6 if big else 0):.2f} MB {os.path.relpath(big[0][1], local_dir) if big else ''} (budget 5.0); tools-only: "
+          + ', '.join(f"{os.path.relpath(x, os.path.realpath(local_dir)) if x.startswith(os.path.realpath(local_dir)) else os.path.basename(x)} {os.path.getsize(x) / 1e6:.2f} MB" for x in sorted(tools_only) if os.path.exists(x)))
+    return out, warn
+try:
+    import glob as _gl179  # noqa
+    _o, _w = _g179(B0, 'artifact copy'); F += _o
+    for _x in _w: print('FYM GATE WARNING ' + _x)
+    if '--site' in sys.argv:
+        _s179 = sys.argv[sys.argv.index('--site') + 1]; _o, _w = _g179(os.path.dirname(os.path.abspath(_s179)), 'website copy'); F += _o
+        for _x in _w: print('FYM GATE WARNING ' + _x)
+except Exception as _e179: F.append(f"[179] size budgets did not run: {_e179}")
 if F:
     print(f"FYM GATE: FAIL ({len(F)} problems)")
     for f in F: print('  ' + f)

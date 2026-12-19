@@ -23,7 +23,7 @@ def getjson(url, timeout=40): return json.loads(get(url, timeout))
 
 
 def load(p):
-    h = open(p, encoding='utf-8').read(); i = h.index('const D=') + 8; D, e = dec.raw_decode(h[i:]); return h, i, e + i, D
+    h = open(p, encoding='utf-8').read(); i = (h:=__import__('sys').path.insert(0, __import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), '../../../builder')) or __import__('fym_dsplit').full_html(h)).index('const D=') + 8; D, e = dec.raw_decode(h[i:]); return h, i, e + i, D
 
 
 def dump(h, i, end, D): return h[:i] + json.dumps(D, ensure_ascii=False, separators=(',', ':')) + h[end:]

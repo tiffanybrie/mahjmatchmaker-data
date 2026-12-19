@@ -11,7 +11,7 @@ args = [a for a in sys.argv[1:] if a != '--version' and a != VER]
 src = args[0]; out = args[1] if len(args) > 1 else os.path.join(os.path.dirname(__file__), '..', '..', 'config', 'fym-mats-snapshot.json')
 if not VER:
     _m = re.search(r'fym-(v\d+)', os.path.abspath(src)); VER = _m.group(1) if _m else None
-h = open(src).read(); i = h.index('const D={') + 8
+h = open(src).read(); i = (h:=__import__('sys').path.insert(0, __import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), '../../builder')) or __import__('fym_dsplit').full_html(h)).index('const D={') + 8
 D, _ = json.JSONDecoder().raw_decode(h[i:])
 M = {k: {'n': m.get('n'), 'bn': m.get('bn'), 'hol': bool(m.get('hol')), 'hid': bool(m.get('hid')), 'pa': bool(m.get('pa')),
          'nc': bool(m.get('nc')), 'f': m.get('f'), 'mf': m.get('mf') or []} for k, m in D['mats'].items()}

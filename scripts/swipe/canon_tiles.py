@@ -62,7 +62,7 @@ def size_of_data_uri(uri):
 
 def fix_book(path):
     s = open(path).read()
-    i = s.find('const D=')
+    i = (s:=__import__('sys').path.insert(0, __import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), '../../builder')) or __import__('fym_dsplit').full_html(s)).find('const D=')
     if i < 0:
         print(path, ': no D, skipped'); return 0
     j = i + len('const D=')

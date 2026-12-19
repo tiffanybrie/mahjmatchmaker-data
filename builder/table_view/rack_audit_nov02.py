@@ -25,7 +25,7 @@ import hashlib
 safe = lambda k: re.sub(r'[^A-Za-z0-9]+', '_', k).strip('_')[-60:] + '_' + hashlib.md5(k.encode()).hexdigest()[:8]
 
 def load_build(B):
-    h = open(os.path.join(B, 'index.html')).read(); i = h.index('const D=') + 8; D, _ = json.JSONDecoder().raw_decode(h[i:])
+    h = open(os.path.join(B, 'index.html')).read(); i = (h:=__import__('sys').path.insert(0, __import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), '..')) or __import__('fym_dsplit').full_html(h)).index('const D=') + 8; D, _ = json.JSONDecoder().raw_decode(h[i:])
     IMG = {}
     for src in [h] + [open(f).read() for f in sorted(glob.glob(os.path.join(B, 'b*.js')))]:
         for m in re.finditer(r'window\.IMG=Object\.assign\(window\.IMG\|\|\{\},', src):
@@ -160,7 +160,7 @@ if __name__ == '__main__':
             print(D['racks'][k]['n'], 'rows', int(y0) - 3, int(y1) - 3, 'of', im.height, 'now', m2['why'])
         aud['fixed'].update(done); json.dump(aud, open(AUD, 'w'), indent=1)
     elif mode == 'check':
-        h = open(os.path.join(B, 'index.html')).read(); i = h.index('const D=') + 8; D2, _ = json.JSONDecoder().raw_decode(h[i:]); tv = D2.get('tv') or {}
+        h = open(os.path.join(B, 'index.html')).read(); i = (h:=__import__('sys').path.insert(0, __import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), '..')) or __import__('fym_dsplit').full_html(h)).index('const D=') + 8; D2, _ = json.JSONDecoder().raw_decode(h[i:]); tv = D2.get('tv') or {}
         rk, ro = tv.get('rk', {}), tv.get('ro', {})
         bad = 0; A2 = json.load(open(AUD)); ok_eye = A2.get('by_eye_ok', {})
         for k in A2.get('fixed', {}):  # every re-cut rack (incl. QA Nov 2: pusher sticks removed, see-through clear racks) must ship in the build

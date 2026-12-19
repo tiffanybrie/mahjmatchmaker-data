@@ -166,7 +166,7 @@ def score(prof, pal):
 
 
 def candidates(fym_html, staged_pc):
-    s = open(fym_html).read(); i = s.find('const D='); D, _ = json.JSONDecoder().raw_decode(s[i + 8:])
+    s = open(fym_html).read(); i = (s:=__import__('sys').path.insert(0, __import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), '../../builder')) or __import__('fym_dsplit').full_html(s)).find('const D='); D, _ = json.JSONDecoder().raw_decode(s[i + 8:])
     fym_dir = os.path.dirname(fym_html); out = []
     for k, m in D['mats'].items():
         ad = add_date(m.get('add'))

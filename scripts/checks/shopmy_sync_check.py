@@ -127,7 +127,7 @@ def main():
         vs = sorted((int(re.search(r'fym-v(\d+)', x).group(1)), x) for x in ls if re.search(r'fym-v\d+$', x))
         fver = 'v%d' % vs[-1][0]
         fh = subprocess.run(['git', '-C', REPO, 'show', f'origin/fym-site-preview:{vs[-1][1]}/index.html'], capture_output=True, text=True).stdout
-    i = fh.index('const D={') + 8; D, _ = json.JSONDecoder().raw_decode(fh[i:]); FM = D['mats']
+    i = (fh:=__import__('sys').path.insert(0, __import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), '../../builder')) or __import__('fym_dsplit').full_html(fh)).index('const D={') + 8; D, _ = json.JSONDecoder().raw_decode(fh[i:]); FM = D['mats']
     fidx, fname = {}, {}
     for k, m in FM.items():
         for x in ids(k, m.get('u'), m.get('u0')) | {'key:' + k}: fidx[x] = (k, m)

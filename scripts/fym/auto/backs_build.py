@@ -59,7 +59,15 @@ for f in sorted(glob.glob(BK + '/decisions/*.json')):
     if recut and not d.get('none'): EXC['exceptions'].pop(sl, None)   # re-cut: the 'patch removed' exception is no longer needed
 if refused: sys.exit('BACKS BUILD REFUSED (nothing written):\n  ' + '\n  '.join(refused))
 h = h.replace(f'Find Your Mat-ch {OLDV}', f'Find Your Mat-ch {NEWV}')
-open(OUT + '/index.html', 'w', encoding='utf-8').write(dump(h, i, end, D))
+h = dump(h, i, end, D)
+# FYM split (Dec 19): a walls release ships in the split form too (rankings per set, catalog by brand), with its own c/rk + c/d files:
+# the page's sidecar base moves to this release folder, so its changed tables are the ones it loads.
+_m = re.search(r'/\*FYMLAZY\*/.*?var W=window,CFG=(\{.*?\});\n', h, re.S); _cfg = json.loads(_m.group(1)); _cfg['rkb'] = [PIN + 'c/', RAW + 'c/']
+h = h[:_m.start(1)] + json.dumps(_cfg, separators=(',', ':'), ensure_ascii=False) + h[_m.end(1):]
+os.makedirs(OUT + '/c', exist_ok=True); shutil.copy(W + '/build/c/rk.json', OUT + '/c/rk.json')
+open(OUT + '/index.html', 'w', encoding='utf-8').write(h)
+sys.path.insert(0, REPO + 'builder'); import fym_rksplit, fym_dsplit
+fym_rksplit.split(OUT); assert fym_rksplit.check(OUT); fym_dsplit.split(OUT); assert fym_dsplit.check(OUT)
 jsave(REPO + 'config/fym-backs-exceptions.json', EXC)
 notes = [f"Table view walls ({LABEL}): {len(done)} tile sets now draw their walls from a real photo of their own tile backs"]
 notes += [f"{x['name']}: no real back photo, plain colour kept ({x['why']})" for x in excs]

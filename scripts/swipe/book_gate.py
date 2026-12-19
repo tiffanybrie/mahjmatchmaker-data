@@ -64,7 +64,7 @@ def _newest_fym():
 
 def load_D(path):
     h = open(path).read()
-    i = h.index('const D=') + 8
+    i = (h:=__import__('sys').path.insert(0, __import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), '../../builder')) or __import__('fym_dsplit').full_html(h)).index('const D=') + 8
     return json.JSONDecoder().raw_decode(h[i:])[0]
 
 

@@ -11,7 +11,7 @@ src = open(D + '/build.py').read()
 exec(src[:src.index('\ndef card(')])  # P, PHOTO, RETIRED, COGNAC_CARD, MATS, SECT, sets()
 
 FYM = open('/home/claude/fymlive/index.html').read()
-DD, _ = json.JSONDecoder().raw_decode(FYM[FYM.index('const D=') + 8:])
+DD, _ = json.JSONDecoder().raw_decode(FYM[(FYM:=__import__('sys').path.insert(0, __import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), '../../../builder')) or __import__('fym_dsplit').full_html(FYM)).index('const D=') + 8:])
 ALB = {st['name']: st.get('album') for st in DD['sets']}
 
 

@@ -14,7 +14,7 @@ REPO = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), 
 
 
 def check(path):
-    h = open(path, encoding='utf-8').read(); i = h.index('const D=') + 8; D, e = json.JSONDecoder().raw_decode(h[i:]); M = D['mats']
+    h = open(path, encoding='utf-8').read(); i = (h:=__import__('sys').path.insert(0, __import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), '../../builder')) or __import__('fym_dsplit').full_html(h)).index('const D=') + 8; D, e = json.JSONDecoder().raw_decode(h[i:]); M = D['mats']
     ui = h[:i] + h[i + e:]
     F = []
     g = collections.defaultdict(list)

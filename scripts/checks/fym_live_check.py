@@ -58,7 +58,7 @@ def live(refresh=False):
             h = r2.stdout.decode('utf8', 'replace')
         else:
             h = r.stdout.decode('utf8', 'replace')
-        i = h.find('const D=')
+        i = (h:=__import__('sys').path.insert(0, __import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), '../../builder')) or __import__('fym_dsplit').full_html(h)).find('const D=')
         if i < 0: raise RuntimeError('live build has no const D=')
         D, _ = json.JSONDecoder().raw_decode(h[i + 8:])
         out = {'version': lj.get('version'), 'index': lj['index'], 'sets': {s.get('slug') for s in D.get('sets', [])}, 'mats': set(D.get('mats', {}))}

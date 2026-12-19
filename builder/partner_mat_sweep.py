@@ -102,7 +102,7 @@ def load_fym(path):
         if not h:
             v = max((x for x in ls if re.search(r'fym-v\d+$', x)), key=lambda x: int(re.search(r'(\d+)$', x).group(1)))
             h = subprocess.run(['git', '-C', REPO, 'show', f'origin/fym-site-preview:{v}/index.html'], capture_output=True, text=True).stdout; ref = 'origin/fym-site-preview:' + v
-    i = h.index('const D=') + 8; D, _ = json.JSONDecoder().raw_decode(h[i:]); return D, ref
+    i = (h:=__import__('sys').path.insert(0, __import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), '.')) or __import__('fym_dsplit').full_html(h)).index('const D=') + 8; D, _ = json.JSONDecoder().raw_decode(h[i:]); return D, ref
 
 
 def main():

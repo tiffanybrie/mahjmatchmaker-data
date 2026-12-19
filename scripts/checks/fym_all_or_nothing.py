@@ -28,7 +28,7 @@ Usage: fym_all_or_nothing.py <build dir | index.html> [--write-baseline]
 import sys, os, json, collections, pathlib
 R = pathlib.Path(__file__).resolve().parents[2]
 A = sys.argv[1]; P = A if A.endswith('.html') else os.path.join(A, 'index.html')
-h = open(P).read(); i = h.index('const D=') + 8; D, _ = json.JSONDecoder().raw_decode(h[i:])
+h = open(P).read(); i = (h:=__import__('sys').path.insert(0, __import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), '../../builder')) or __import__('fym_dsplit').full_html(h)).index('const D=') + 8; D, _ = json.JSONDecoder().raw_decode(h[i:])
 TV = D.get('tv', {}); T = D['tiles']
 gaps = []  # (kind, key, brand, name, missing)
 # Tiffany Nov 11 7:50pm: retired / sold-out pieces stay in FYM on purpose (people own them and match new sets to them;

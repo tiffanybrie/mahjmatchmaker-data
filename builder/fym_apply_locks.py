@@ -8,7 +8,7 @@ REPO = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), 
 
 def load(path):
     p = os.path.join(path, 'index.html') if os.path.isdir(path) else path
-    h = open(p).read(); i = h.find('const D=') + 8
+    h = open(p).read(); i = (h:=__import__('sys').path.insert(0, __import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), '.')) or __import__('fym_dsplit').full_html(h)).find('const D=') + 8
     D, end = json.JSONDecoder().raw_decode(h, i)
     return p, h, i, end, D
 

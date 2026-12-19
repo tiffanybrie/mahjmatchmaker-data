@@ -160,7 +160,7 @@ else:  # fall back to the newest preview build in the website worktree
     vs = sorted((int(d[5:]), d) for d in os.listdir(FYM_WORKTREE + '/site-app') if re.fullmatch(r'fym-v\d+', d))
     p = f'{FYM_WORKTREE}/site-app/{vs[-1][1]}/index.html'
     fym_html = open(p).read(); src['fym'] = f'{p} (NEWEST PREVIEW, live pin unreadable)'
-i = fym_html.index('const D=') + 8
+i = (fym_html:=__import__('sys').path.insert(0, __import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), '../../builder')) or __import__('fym_dsplit').full_html(fym_html)).index('const D=') + 8
 D, _ = json.JSONDecoder().raw_decode(fym_html, i)
 try:
     j = fym_html.index('BACKG=') + 6; BACKG, _ = json.JSONDecoder().raw_decode(fym_html, j)

@@ -37,7 +37,7 @@ def read_live():
         import fym_live_check as _C; ptr = _C._live_json()
     h = _get(ptr['index'], 120)
     if 'const D=' not in h: h = _read_git(ptr)
-    i = h.index('const D=') + 8
+    i = (h:=__import__('sys').path.insert(0, __import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), '../../builder')) or __import__('fym_dsplit').full_html(h)).index('const D=') + 8
     D, _ = json.JSONDecoder().raw_decode(h[i:])
     T = D.get('tiles', {})
     sets = sorted(s['slug'] for s in D['sets'] if s.get('slug') and not s.get('hid') and not (T.get(s.get('tile')) or {}).get('hid'))
