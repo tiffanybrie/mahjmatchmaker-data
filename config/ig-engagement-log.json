@@ -5061,6 +5061,16 @@
    "format": "stopped quietly per docs/IG-ENGAGEMENT.md: today's list (4 items) already sent at 14:23 ET and still unanswered, rolls forward. Today's likes still 0 (14:23 run's like script was blocked by auto mode; not retried another way).",
    "method": "No Chrome or Instagram action taken.",
    "repo_note": "Sparse recipe worked."
+  },
+  {
+   "date": "2026-12-18",
+   "time_et": "20:23",
+   "list_sent": false,
+   "list_items": 0,
+   "likes_done": 0,
+   "format": "stopped quietly per docs/IG-ENGAGEMENT.md: today's list (4 items) already sent at 14:23 ET and still unanswered, rolls forward. Today's likes still 0 (14:23 like script was blocked by auto mode; not retried another way).",
+   "method": "No Chrome or Instagram action taken.",
+   "repo_note": "Sparse recipe worked."
   }
  ],
  "chrome_closed_notified": "2026-12-16"
