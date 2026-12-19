@@ -70,3 +70,4 @@
 - 2026-12-18 15:00Z: FYM 1.25.26 SHIPPED (re-cut of 9 bad wall patches; QA SHIP; live.json @b3cf0871); album builders evergreen (live 676986a76); audit + receipt updated (live bc8d821ed). Next: A4 centred-mat check, A3 own-racks field, C10 Tortoise, then C11, D12, 13.
 - 2026-12-18 19:05Z sweep: new from Main: FYM split owned here. Step 1 (rankings by tile set) built as FYM 1.25.27: gate 0 new, qa.py PASS, independent QA running; split line written in FOR-REBUILD (live 8b7986bc1). C10 closed by Main. Nothing new owed to her.
 - 2026-12-18 19:16Z: FYM 1.25.27 SHIPPED = split step 1 (rankings by tile set): independent QA SHIP, rk download 1.9 MB -> ~6 KB per set; split line on live (cf0a08b36). Next: split step 2.
+- 2026-12-19 01:30Z sweep: caught live code check silent 32h (RED) -> asked Main in PASTE-FOR-MAIN; FYM split step 1 live (1.25.27), step 2 next; daily FYM run 02:13Z.

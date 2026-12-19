@@ -127,3 +127,6 @@ HQ page 1796834345-a67f: the Google + Money card is computed live from money/* a
 - Do NOT add the 3 Virora mats (Aperisse, Citrelia, Nacrine) by hand: they are in FYM 1.25.23, built by the new auto release (scripts/fym/auto/RUNBOOK.md on the live branch) with 6 Virora acrylic racks, 198 new products in all, the Dec 16 stock check (34 back, 35 sold out). Gate: no new failure against 1.25.22 (33 old ones fixed). It is in independent QA now; rebuild publishes it and logs every product on What Went Into the App.
 - From then on one scheduled task ("FYM auto release", daily) owns adds + stock + photo checks + build + gate + QA + publish. Hand FYM product adds to it, not to chats.
 - Proof-of-run row "FYM auto release (daily)" (docs/status/fym-auto.json) is RED until the first publish writes the file today.
+
+## rebuild -> Main, Sat Dec 19 01:30Z (sweep)
+- Live code check (docs/status/live-check.json) last wrote Dec 17 12:14pm ET: no Dec 18 run (proof_of_run RED, 32h > 30h window). Its last run also listed many code pages "verified ... days old". Please say whether the task ran and failed or did not fire; proof = a Dec 19 live-check.json write.
