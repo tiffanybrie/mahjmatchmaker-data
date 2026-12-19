@@ -3,33 +3,6 @@
  "this_week": [
   {
    "partner": true,
-   "urgency": "NOW",
-   "found": "2026-12-18T00:58",
-   "date": "2026-12-18",
-   "day": "Fri 12/18",
-   "time": "Fri 12/18 10am ET (restocked)",
-   "brand": "Britt Mills",
-   "tag": "mat",
-   "restock": true,
-   "what": "The Lola neoprene mat and many other designs restocked Fri 12/18 at 10am ET, including limited quantities of Haven, Winter Berry and Willow.",
-   "buy": "https://brittmillsdesign.com/collections/neoprene-mahjong-mats",
-   "url": "https://brittmillsdesign.com/collections/neoprene-mahjong-mats",
-   "source": "IG story Thu 12/17 (+ email)",
-   "source_kind": "social",
-   "history": [
-    {
-     "found": "2026-12-17T13:40",
-     "what": "Neoprene mat restock Friday 12/18. Britt Mills' email previews which designs are in it."
-    },
-    {
-     "found": "2026-12-18T12:45",
-     "what": "Britt Mills IG story Fri 12/18: so many designs restocked."
-    }
-   ],
-   "source_link": "https://www.instagram.com/stories/brittmillsdesign/"
-  },
-  {
-   "partner": true,
    "urgency": "SOON",
    "found": "2026-12-18T09:40",
    "brand": "Virora Mahjong",
@@ -84,28 +57,6 @@
    "new_proof": {
     "kind": "email",
     "ref": "Mac + Miller email Thu 12/17 2:04pm ET + store"
-   }
-  },
-  {
-   "partner": true,
-   "found": "2026-12-17T09:45",
-   "urgency": "SOON",
-   "date": "2026-12-19",
-   "day": "Sat 12/19",
-   "time": "This weekend (Sat 12/19 or Sun 12/20, no time given)",
-   "brand": "Mac + Miller Mahjong",
-   "tag": "tiles",
-   "new": true,
-   "what": "The Laissez Bon Temps Rouler Refresh Set is unveiled this weekend: refreshed designs with a new soap, fresh color on the winds, one joker and a redesigned crack suit. It mixes into the original set. Only four original sets are left.",
-   "buy": "https://macandmillermahjong.com",
-   "url": "https://www.instagram.com/p/DhCPgzPNwiD/",
-   "source": "IG post Wed 12/16",
-   "source_link": "https://www.instagram.com/p/DhCPgzPNwiD/",
-   "source_kind": "social",
-   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/mac-miller-laissez-refresh-teaser/teaser.jpg",
-   "new_proof": {
-    "kind": "post",
-    "link": "https://www.instagram.com/p/DhCPgzPNwiD/"
    }
   },
   {
@@ -184,26 +135,32 @@
   },
   {
    "urgency": "SOON",
-   "date": "",
-   "day": "",
-   "time": "Preorder, estimated delivery on page",
+   "date": "2026-12-21",
+   "day": "Mon 12/21",
+   "time": "Arrives Mon 12/21, ships after",
    "brand": "Mahj Mood",
    "tag": "mat",
    "new": true,
-   "what": "The Eloise Collection Mat, a collab with Four Winds Social ($70), is listed as a preorder.",
+   "what": "The Eloise Collection Mat, a collab with Four Winds Social ($70), arrives at Mahj Mood on Monday 12/21 and ships out right after. It is on preorder now.",
    "buy": "https://mahjmood.com/products/the-eloise-collection-mat-collab-with-four-winds-social-pre-order-estimated-delivery",
    "url": "https://mahjmood.com/products/the-eloise-collection-mat-collab-with-four-winds-social-pre-order-estimated-delivery",
    "img": "https://cdn.shopify.com/s/files/1/0944/7712/3887/files/E330D0F1-8C5D-4801-AD54-CF4E03AB1690.jpg?v=1784563405",
-   "source": "store",
+   "source": "IG story",
    "partner": true,
-   "found": "2026-12-10T09:40",
-   "source_kind": "store",
+   "found": "2026-12-18T20:42",
+   "source_kind": "social",
    "new_proof": {
     "kind": "store",
     "dates": {
      "the-eloise-collection-mat-collab-with-four-winds-social-pre-order-estimated-delivery": "2026-12-10"
     }
-   }
+   },
+   "history": [
+    {
+     "found": "2026-12-10T09:40",
+     "what": "The Eloise Collection Mat, a collab with Four Winds Social ($70), is listed as a preorder."
+    }
+   ]
   },
   {
    "partner": true,
@@ -711,6 +668,28 @@
   }
  ],
  "just_dropped": [
+  {
+   "partner": true,
+   "found": "2026-12-17T09:45",
+   "urgency": "NOW",
+   "date": "2026-12-19",
+   "day": "Sat 12/19",
+   "time": "Out now",
+   "brand": "Mac + Miller Mahjong",
+   "tag": "tiles",
+   "new": true,
+   "what": "The Laissez Bon Temps Rouler Refresh Set is out now: refreshed designs with a new soap, fresh color on the winds, one joker and a redesigned crack suit. It mixes into the original set. Only four original sets are left.",
+   "buy": "https://macandmillermahjong.com",
+   "url": "https://www.instagram.com/p/DhCPgzPNwiD/",
+   "source": "IG post Wed 12/16",
+   "source_link": "https://www.instagram.com/p/DhCPgzPNwiD/",
+   "source_kind": "social",
+   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/mac-miller-laissez-refresh-teaser/teaser.jpg",
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/p/DhCPgzPNwiD/"
+   }
+  },
   {
    "partner": true,
    "found": "2026-12-14T18:35",
@@ -1576,206 +1555,6 @@
   {
    "partner": true,
    "urgency": "NOW",
-   "found": "2026-12-12T09:24",
-   "date": "2026-12-11",
-   "day": "Fri 12/11",
-   "time": "LIVE now",
-   "brand": "Brewtifully",
-   "what": "New mats on their site: Mat Chenille Silken rug or leatherette - year of the fire goat, Mat SleekSurface (Made in USA) year of the fire goat.",
-   "tag": "mat",
-   "new": true,
-   "buy": "https://shop.brewtifully.com/products/mahjong-mat-chenille-silken-rug-or-leatherette-year-of-the-fire-goat",
-   "url": "https://shop.brewtifully.com/products/mahjong-mat-chenille-silken-rug-or-leatherette-year-of-the-fire-goat",
-   "img": "https://cdn.shopify.com/s/files/1/0558/4850/1302/files/53adf231edff7bd90ee940ab39b0fc18.jpg?v=1797035421",
-   "source": "store",
-   "source_kind": "store",
-   "added_by": "brand_watch_autoadd (store read, no judgement step)",
-   "handles": [
-    "mahjong-mat-chenille-silken-rug-or-leatherette-year-of-the-fire-goat",
-    "mahjong-mat-sleeksurface-made-in-usa-year-of-the-fire-goat"
-   ],
-   "new_proof": {
-    "kind": "store",
-    "dates": {
-     "mahjong-mat-chenille-silken-rug-or-leatherette-year-of-the-fire-goat": "2026-12-11",
-     "mahjong-mat-sleeksurface-made-in-usa-year-of-the-fire-goat": "2026-12-11"
-    }
-   }
-  },
-  {
-   "partner": true,
-   "urgency": "NOW",
-   "found": "2026-12-11T21:35",
-   "date": "2026-12-11",
-   "day": "Fri 12/11",
-   "time": "Out now",
-   "brand": "Bespoke Mahjong",
-   "restock": true,
-   "tag": "tiles",
-   "what": "Lucky Charms tiles in Hamptons Pearl Blue are back in stock.",
-   "buy": "https://www.bespokemahjong.com",
-   "url": "https://www.instagram.com/stories/bespoke_mahjong/",
-   "source": "IG story",
-   "source_kind": "social"
-  },
-  {
-   "partner": true,
-   "urgency": "NOW",
-   "found": "2026-12-11T18:24",
-   "date": "2026-12-11",
-   "day": "Fri 12/11",
-   "time": "LIVE now",
-   "brand": "Mahjong by SI",
-   "what": "New mats on their site: The Clover Club, Colors of Courage, The Hare Society.",
-   "tag": "mat",
-   "new": true,
-   "buy": "https://www.mahjongbysi.com/products/the-clover-club-mahjong-mat",
-   "url": "https://www.mahjongbysi.com/products/the-clover-club-mahjong-mat",
-   "img": "https://cdn.shopify.com/s/files/1/0688/5182/6771/files/download_450abf24-57a0-4043-9692-a15e8bb463c8.png?v=1796972807",
-   "source": "store",
-   "source_kind": "store",
-   "added_by": "brand_watch_autoadd (store read, no judgement step)",
-   "handles": [
-    "the-clover-club-mahjong-mat",
-    "colors-of-courage-mahjong-mat",
-    "the-hare-society-mahjong-mat"
-   ],
-   "new_proof": {
-    "kind": "store",
-    "dates": {
-     "the-clover-club-mahjong-mat": "2026-12-11",
-     "colors-of-courage-mahjong-mat": "2026-12-11",
-     "the-hare-society-mahjong-mat": "2026-12-11"
-    }
-   }
-  },
-  {
-   "partner": true,
-   "urgency": "NOW",
-   "found": "2026-12-11T18:24",
-   "date": "2026-12-11",
-   "day": "Fri 12/11",
-   "time": "LIVE now",
-   "brand": "Let's Be Besties",
-   "what": "New mats on their site: Soap Mod Mood Mat, Oyster Cult Mat.",
-   "tag": "mat",
-   "new": true,
-   "buy": "https://letsbebesties.com/products/soap-mod-mood-mahjong-mat",
-   "url": "https://letsbebesties.com/products/soap-mod-mood-mahjong-mat",
-   "img": "https://cdn.shopify.com/s/files/1/0717/6178/9088/files/Soap_MOD_Mood_small_file.png?v=1797030273",
-   "source": "store",
-   "source_kind": "store",
-   "added_by": "brand_watch_autoadd (store read, no judgement step)",
-   "handles": [
-    "soap-mod-mood-mahjong-mat",
-    "oyster-cult-mahjong-mat"
-   ],
-   "new_proof": {
-    "kind": "store",
-    "dates": {
-     "soap-mod-mood-mahjong-mat": "2026-12-11",
-     "oyster-cult-mahjong-mat": "2026-12-11"
-    }
-   }
-  },
-  {
-   "partner": true,
-   "urgency": "NOW",
-   "found": "2026-12-11T13:24",
-   "date": "2026-12-11",
-   "day": "Fri 12/11",
-   "time": "LIVE now",
-   "brand": "Brewtifully",
-   "what": "New on their site: Mat-terpiece Collection-December 2026.",
-   "tag": "mat",
-   "new": true,
-   "buy": "https://shop.brewtifully.com/products/mat-terpiece-collection",
-   "url": "https://shop.brewtifully.com/products/mat-terpiece-collection",
-   "img": "https://cdn.shopify.com/s/files/1/0558/4850/1302/files/IMG_2461.jpg?v=1793549951",
-   "source": "store",
-   "source_kind": "store",
-   "added_by": "brand_watch_autoadd (store read, no judgement step)",
-   "handles": [
-    "mat-terpiece-collection"
-   ],
-   "new_proof": {
-    "kind": "store",
-    "dates": {
-     "mat-terpiece-collection": "2026-12-11"
-    }
-   }
-  },
-  {
-   "partner": true,
-   "urgency": "NOW",
-   "found": "2026-12-11T09:40",
-   "date": "2026-12-11",
-   "day": "Fri 12/11",
-   "time": "Live now",
-   "brand": "Bam! Let's Mahjong",
-   "tag": "tiles",
-   "new": true,
-   "what": "Social Butterfly tile collection, Bright Colorway ($425) is on their site and available to order. Three colors: Brilliant Blue, Pink Tulip, Garden Green.",
-   "buy": "https://www.bamletsmahjong.com/products/social-butterfly-mahjong-tile-collection-bright-colorway",
-   "url": "https://www.bamletsmahjong.com/products/social-butterfly-mahjong-tile-collection-bright-colorway",
-   "img": "https://cdn.shopify.com/s/files/1/0689/4377/3854/files/social-butterfly-american-mahjong-tile-set-bright-colorway-mahjong-tiles-bam-lets-mahjong-9297638.jpg?v=1797053178",
-   "source": "store",
-   "source_kind": "store",
-   "history": [
-    {
-     "found": "2026-12-04T18:30",
-     "what": "Previewed as Butterfly Garden tiles on Instagram, pre-orders to open the following week."
-    }
-   ],
-   "new_proof": {
-    "kind": "store",
-    "dates": {
-     "social-butterfly-mahjong-tile-collection-bright-colorway": "2026-12-11"
-    }
-   }
-  },
-  {
-   "partner": true,
-   "urgency": "NOW",
-   "found": "2026-12-11T09:40",
-   "date": "2026-12-11",
-   "day": "Fri 12/11",
-   "time": "Live now",
-   "brand": "Mahj Squad",
-   "tag": "rack",
-   "new": true,
-   "what": "The Black Tie racks (set of four, 20 inch, $195) and a vegan leather rack carrier ($75, presale) are on their site and available.",
-   "buy": "https://mahjsquadshop.com/products/black-gold-mahjong-racks-set-of-4",
-   "url": "https://mahjsquadshop.com/products/black-gold-mahjong-racks-set-of-4",
-   "img": "https://cdn.shopify.com/s/files/1/0659/3200/1489/files/the-black-tie-mahjong-racks-in-stock-to-ship-now-588.webp?v=1797001445",
-   "source": "store + IG Fri 12/11 10:17am ET",
-   "source_link": "https://www.instagram.com/p/Dgz7MSvm073/",
-   "source_kind": "store",
-   "new_proof": {
-    "kind": "post",
-    "link": "https://www.instagram.com/p/Dgz7MSvm073/"
-   }
-  },
-  {
-   "partner": true,
-   "urgency": "NOW",
-   "found": "2026-12-11T09:40",
-   "date": "2026-12-11",
-   "day": "Fri 12/11",
-   "time": "Back in stock",
-   "brand": "Peace Love Mahjong",
-   "tag": "mat",
-   "restock": true,
-   "what": "Vegan Leather Mahjong Mats with Mat Tube ($100) are back in stock.",
-   "buy": "https://www.peacelovemahjong.com/products/leather-mat-with-mat-tube",
-   "url": "https://www.peacelovemahjong.com/products/leather-mat-with-mat-tube",
-   "img": "https://cdn.shopify.com/s/files/1/0812/7230/8004/files/IMG_1175.jpg?v=1792442532",
-   "source": "store",
-   "source_kind": "store"
-  },
-  {
-   "partner": true,
-   "urgency": "NOW",
    "found": "2026-12-17T18:30",
    "date": "2026-12-17",
    "day": "Thu 12/17",
@@ -1898,23 +1677,6 @@
    "save_note": "ROYAL20 and MAHJMATCH don't both go on one order; use whichever saves more. Shop through our link."
   },
   {
-   "brand": "Let's Mahj On",
-   "partner": true,
-   "approved": null,
-   "hidden": false,
-   "tag": "sale",
-   "what": "15% off with their own code HOLIDAY15, through Dec 18.",
-   "day": "Tue 12/8",
-   "time": "through Fri 12/18",
-   "ends": "2026-12-18",
-   "date": "2026-12-08",
-   "found": "2026-12-08T09:40",
-   "source": "brand email Mon 12/7",
-   "source_kind": "email",
-   "buy": "https://www.letsmahj-on.com",
-   "nocode": true
-  },
-  {
    "partner": true,
    "found": "2026-12-15T13:50",
    "urgency": "NOW",
@@ -1951,6 +1713,18 @@
    "affiliate_terms": "Brand email Nov 23 does not say whether MAHJMATCH stacks.",
    "partner": false,
    "found": "2026-11-23T18:35"
+  },
+  {
+   "date": "2026-12-18",
+   "day": "Fri 12/18",
+   "time": "Out now",
+   "brand": "Lucky Bam",
+   "partner": false,
+   "what": "Three new premium mats are in stock: The Golden Palm, The Regency and The Tropic Hibiscus (brand email Fri 12/18; all three listed on their store).",
+   "tag": "mat",
+   "urgency": "NOW",
+   "url": "https://luckybam.com",
+   "ends": null
   },
   {
    "date": "2026-12-12",
@@ -2061,7 +1835,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-18T18:40",
+ "updated": "2026-12-19T09:35",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
@@ -2080,6 +1854,15 @@
  "_order_note": "`order` (Nov 22 2026) sorts brand cards inside a section, low first; items without it are 50 and keep the builder's usual order. Black Friday: 11-19 = MAHJMATCH works on top of the sale, 21-29 = not confirmed yet, 31-39 = the brand has no working MAHJMATCH code yet, 90 = the sale does not stack with MAHJMATCH (bottom). Give every new Black Friday item one of these.",
  "auto": [
   {
+   "date": "2026-12-19",
+   "brand": "Let's Mahj On",
+   "partner": true,
+   "kind": "sale",
+   "what": "Today is your LAST CHANCE for 15% off! If your tile bag needs a refresh, now's the time. Grab your favorites before the Holiday Sale wraps for good.\n\nUse the co",
+   "url": "https://www.instagram.com/p/DhG_o18mKWW/",
+   "src": "instagram"
+  },
+  {
    "date": "2026-12-18",
    "brand": "Mahjong by SI",
    "partner": true,
@@ -2096,15 +1879,6 @@
    "what": "Still looking for a Christmas gift for your favorite Mahjong player? 🎁 \n\n🎄Order by December 21 at 12 PM EST and select 3-day shipping at checkout for guaranteed",
    "url": "https://www.instagram.com/p/DhFwBgZIdRo/",
    "src": "instagram"
-  },
-  {
-   "date": "2026-12-18",
-   "brand": "Mac + Miller Mahjong",
-   "partner": true,
-   "kind": "launch",
-   "what": "2 new listings: Laissez Les Bons Temps Rouler Collection Mahjong Tile Set 2.0; Laissez Les Bons Temps Rouler | Refresh Set",
-   "url": "https://www.macandmillermahjong.com/products/laissez-les-bons-temps-rouler-collection-mahjong-tile-set-copy",
-   "src": "store"
   },
   {
    "date": "2026-12-17",
@@ -2438,9 +2212,9 @@
   "Bougie Mahjong",
   "Piper Chase Studios"
  ],
- "updatedAt": "2026-12-18T23:28:27+00:00",
+ "updatedAt": "2026-12-19T14:26:12+00:00",
  "sources": {
-  "store_run": "2026-12-18T23:24:23+00:00",
-  "ig_run": "2026-12-18T23:25:44.135198+00:00"
+  "store_run": "2026-12-19T14:24:08+00:00",
+  "ig_run": "2026-12-19T14:26:00.605117+00:00"
  }
 }

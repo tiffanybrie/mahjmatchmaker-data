@@ -1,11 +1,8 @@
-# Partner launches & restocks (2026-12-18 23:24 UTC)
+# Partner launches & restocks (2026-12-19 14:24 UTC)
 
-## Since last run: 5 to act on
-- **RESTOCK** Bam Bird Boutique · Mahjong Line Finder (tiles) · Classic single line finder, Origami single line finder, Origami set of 2, Origami set of 4 · https://www.bambirdboutique.com/products/mahjong-line-finder
-- **RESTOCK** Mahj Mood · Scalloped Tortoise Acrylic Racks and Pushers (rack) · Default Title · https://mahjmood.com/products/scalloped-tortoise-acrylic-racks-and-pushers
-- **NEW** Noli June · Limited Edition: The Chinoiserie Set – Mahjong Tiles: Blue Jadeite (tiles) · https://nolijune.com/products/limited-edition-the-chinoiserie-set-mahjong-tiles-blue-jadeite
-- **NEW** Noli June · The Paris Jet Set – Mahjong Tiles: Ladurée Green (tiles) · https://nolijune.com/products/the-paris-jet-set-mahjong-tiles-laduree-green
-- **NEW** Noli June · The Paris Jet Set – Mahjong Tiles: French Lavender (tiles) · https://nolijune.com/products/the-paris-jet-set-mahjong-tiles-french-lavender
+## Since last run: 2 to act on
+- **RESTOCK** Mahjong Studios · 20" Luxury Handmade Tortoise Shell Acrylic Mahjong Racks and Pusher Set (rack) · 20" Tortoise Shell Scalloped Pusher · https://mahjongstudios.com/products/20-luxury-handmade-tortoise-shell-acrylic-mahjong-racks-and-pusher-set
+- **RESTOCK** Yellow Mountain Imports · Dark Camphor Wooden Mahjong Game Racks with Pushers, 18" - Set of 4 (rack) · Default Title · https://www.ymimports.com/products/us-rl026-a
 
 ## Created/published in the last 7 days (tiles, mats, racks)
 - 2026-12-18 · Mac + Miller Mahjong · Laissez Les Bons Temps Rouler Collection Mahjong Tile Set 2.0 (tiles) · NOT available · https://www.macandmillermahjong.com/products/laissez-les-bons-temps-rouler-collection-mahjong-tile-set-copy
@@ -87,8 +84,6 @@
 - 2026-12-13 · Splash of Color · Mademoiselle Frenchie Tea, Tiles & Pearls Mahjong Mat Sleek Surface (mat) · available · https://splashofcolorco.com/products/mademoiselle-frenchie-tea-tiles-pearls-mahjong-mat-sleek-surface
 - 2026-12-12 · Splash of Color · The Palm & Vine Winery Club Mahjong Mat Sleek Surface (mat) · available · https://splashofcolorco.com/products/the-palm-vine-winery-club-mahjong-mat-sleek-surface
 - 2026-12-12 · Splash of Color · The Palm & Vine Club Earthy Botanical Engraved American Mahjong Tiles (tiles) · available · https://splashofcolorco.com/products/the-palm-vine-club-earthy-botanical-engraved-american-mahjong-tiles
-- 2026-12-11 · Brewtifully · Mahjong Mat Chenille Silken rug or leatherette - year of the fire goat (mat) · available · https://shop.brewtifully.com/products/mahjong-mat-chenille-silken-rug-or-leatherette-year-of-the-fire-goat
-- 2026-12-11 · Brewtifully · Mahjong Mat SleekSurface (Made in USA) year of the fire goat (mat) · available · https://shop.brewtifully.com/products/mahjong-mat-sleeksurface-made-in-usa-year-of-the-fire-goat
 
 ## Stores
 - amahjline.com: ok 37 products
@@ -102,7 +97,7 @@
 - mahjmood.com: ok 54 products
 - mahjongco.com: ok 1 products
 - mahjongregister.com: ok 94 products
-- mahjongstudios.com: ok 162 products
+- mahjongstudios.com: ok 161 products
 - mahjpit.co: ok 201 products
 - mahjsquadshop.com: ok 63 products
 - maisonmahj.com: ok 45 products
