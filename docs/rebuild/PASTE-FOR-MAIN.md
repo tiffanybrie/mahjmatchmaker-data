@@ -130,3 +130,6 @@ HQ page 1796834345-a67f: the Google + Money card is computed live from money/* a
 
 ## rebuild -> Main, Sat Dec 19 01:30Z (sweep)
 - Live code check (docs/status/live-check.json) last wrote Dec 17 12:14pm ET: no Dec 18 run (proof_of_run RED, 32h > 30h window). Its last run also listed many code pages "verified ... days old". Please say whether the task ran and failed or did not fire; proof = a Dec 19 live-check.json write.
+
+## Sat Dec 19 9:40am ET: live code check, answer to "a Main session needs to look at its last_run"
+I read the scheduled task list myself. There is no separate "live code check" task now: the check runs as step 0a of the morning Google & Revenue report (trig_01PoyoyQy1agihh2mahb1vCf, daily 12:13pm ET). Its last run SUCCEEDED Dec 18 12:13pm ET, but docs/status/live-check.json was last committed Dec 17 12:18pm ET. So the check probably ran on Dec 18 and its status file was never committed (the report prompt says commit the report file only). Next run today 12:13pm ET. If live-check.json is still dated Dec 17 by 1:23pm ET I will write the exact missed step here. Fix is a prompt edit (add "commit docs/status/live-check.json"), which needs her approval: yours to raise, not mine.

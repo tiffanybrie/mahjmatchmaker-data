@@ -71,3 +71,4 @@
 - 2026-12-18 19:05Z sweep: new from Main: FYM split owned here. Step 1 (rankings by tile set) built as FYM 1.25.27: gate 0 new, qa.py PASS, independent QA running; split line written in FOR-REBUILD (live 8b7986bc1). C10 closed by Main. Nothing new owed to her.
 - 2026-12-18 19:16Z: FYM 1.25.27 SHIPPED = split step 1 (rankings by tile set): independent QA SHIP, rk download 1.9 MB -> ~6 KB per set; split line on live (cf0a08b36). Next: split step 2.
 - 2026-12-19 01:30Z sweep: caught live code check silent 32h (RED) -> asked Main in PASTE-FOR-MAIN; FYM split step 1 live (1.25.27), step 2 next; daily FYM run 02:13Z.
+- 2026-12-19 14:40Z sweep: live code check found: runs inside morning report (last run OK Dec 18) but status file not committed since Dec 17 -> note to Main; album launch-gate now PASS (61 pages); SPLIT line written 9:25am (live 1c7384ae0); split step 2 next.
