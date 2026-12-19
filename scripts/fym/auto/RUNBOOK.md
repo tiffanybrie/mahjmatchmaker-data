@@ -123,3 +123,5 @@ a yes for a new brand); then say exactly what, once. After the HQ item is writte
   A product that would break a budget is not a reason to unsplit: it is a BLOCKED run with the [179] line.
 - Step 4 (its own small home): publish.py puts the release files on branch fym-app (config/fym-home.json), one commit per release whose
   tree is only that release folder; live.json stays on fym-site-preview. setup.sh lays the fym-app folders into $FYM_FSP for the gate.
+
+- A publish that stops at warm (jsDelivr 429/403) leaves live untouched. Resume it without re-pushing: `FYM_RESUME_A=<assets sha> FYM_RESUME_B=<index sha> python3 scripts/fym/auto/publish.py <repo>` (the shas are the 'A assets' / 'B index' lines of the stopped run). publish.py refuses a home branch that holds anything outside site-app/fym-v*/.

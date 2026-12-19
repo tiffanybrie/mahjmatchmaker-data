@@ -15,8 +15,19 @@ def now(): return datetime.datetime.now(ET)
 
 
 def get(url, timeout=40, binary=False):
-    r = urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=timeout).read()
-    return r if binary else r.decode('utf-8', 'replace')
+    # Dec 19: jsDelivr answered our own burst with 429 once; the same pinned file is on raw GitHub, so retry there, then back off
+    import re as _re, time as _t
+    urls = [url]; m = _re.match(r'https://cdn\.jsdelivr\.net/gh/tiffanybrie/mahjmatchmaker-data@([0-9a-f]{40})/(.+)$', url)
+    if m: urls.append(f'https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/{m.group(1)}/{m.group(2)}')
+    err = None
+    for k in range(3):
+        for u in urls:
+            try:
+                r = urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=timeout).read()
+                return r if binary else r.decode('utf-8', 'replace')
+            except Exception as e: err = e
+        _t.sleep(5 * (k + 1))
+    raise err
 
 
 def getjson(url, timeout=40): return json.loads(get(url, timeout))

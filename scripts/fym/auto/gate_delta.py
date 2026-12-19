@@ -40,6 +40,7 @@ for _, (cid, line, _) in a.items():
     p_, s_ = items(line)
     if p_ and len(s_) > 1: LIVE_ITEMS[p_].append(s_)
 for k, (cid, line, nums) in b.items():
+    if TOL.get(cid, 0) == 'ignore' and k not in a: continue   # re-checked live every run (text varies run to run): never 'new'
     if k not in a:
         p_, s_ = items(line)
         if p_ and len(s_) > 1 and any(s_ <= old_ for old_ in LIVE_ITEMS[p_]): continue   # same list, fewer items: shrank, not new

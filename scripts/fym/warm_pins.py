@@ -17,10 +17,10 @@ def code(p):
     try: return urllib.request.urlopen(f'https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@{sha}/site-app/{name}/{p}', timeout=40).status
     except urllib.error.HTTPError as e: return e.code
     except Exception: return 0
-left = files
+left = files; last = {}
 for t in range(tries):
-    left = [p for p in left if code(p) != 200]
+    last = {p: code(p) for p in left}; left = [p for p in left if last[p] != 200]
     print(f'try {t + 1}: {len(files) - len(left)}/{len(files)} at 200' + (f'; waiting on {left[:4]}' if left else ''), flush=True)
     if not left: break
-    time.sleep(20)
+    time.sleep(90 if left and all(last[p] == 429 for p in left) else 20)   # 429 = jsDelivr rate-limits us: back off, do not hammer (Dec 19)
 print('WARM PASS' if not left else 'WARM FAIL: ' + ', '.join(left)); sys.exit(1 if left else 0)
