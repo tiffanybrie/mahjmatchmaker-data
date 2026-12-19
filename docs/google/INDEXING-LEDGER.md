@@ -81,3 +81,4 @@ Not yet compiled: Nov 24 to Dec 2. Dec 3 lines marked UNCONFIRMED were logged as
 | 2026-12-17 15:56 | Manual actions | indexing task | READ ONLY | no request; No issues detected. |
 | 2026-12-19 12:53 | /oh-my-mahjong-discount-code | indexing task | OK | Dec 19 real edit (Juniper + Lotus Cove added, 7 date places December 19, 2026, curl-checked, standard 46/46); last crawl before: Dec 17 3:44:45pm. Slots 0 of 11 before click. Sitting started 12:5x ET by system clock. |
 | 2026-12-19 12:54 | /maison-mahj-discount-code | indexing task | OK | Dec 19 9:05am real edit (Dark Wood Racks photo, Empire State of Mahj featured card); no date change; last crawl before: Dec 15 1:10:08am. Slots 1 of 11 before click. |
+| 2026-12-19 12:55 | /mah-jongg-maven-discount-code | indexing task | OK | Dec 19 12:30am real edit (FAQ line with the real discount, visible FAQ + FAQ data); dates untouched; last crawl before: Dec 9 3:56:28pm. Slots 2 of 11 before click. |
