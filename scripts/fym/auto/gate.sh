@@ -29,4 +29,7 @@ if [ ! -s "$W/gate-live-$LIVEV.txt" ] || ! grep -q '^FYM GATE: ' "$W/gate-live-$
 fi
 timeout 3000 python3 builder/fym_gate.py "$W/gate-new" > "$W/gate-new.txt" 2>&1 || true
 # the gate dirs stay in place: QA (step 4) serves them. The next run replaces them.
+# Dec 20: a real "Make it official" tap (1.25.32 froze there; the gate never makes a card). Runs after the delta so its report still prints.
 python3 "$R/scripts/fym/auto/gate_delta.py" "$W/gate-live-$LIVEV.txt" "$W/gate-new.txt"
+MC=$(timeout 900 python3 "$R/scripts/fym/auto/qa_makecard.py" "$W/out/$NEWF" "$F" 2>&1 | grep MAKECARD || true); echo "${MC:0:600}"
+case "$MC" in "MAKECARD PASS"*) ;; *) echo "GATE STOP: making a match card failed (scripts/fym/auto/qa_makecard.py)"; exit 1;; esac
