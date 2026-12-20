@@ -8,51 +8,75 @@
  "mats": [
   {
    "group": "picks",
-   "name": "MCM – Mod Geo- Blue/Pink",
-   "brand": "Bam Bird Boutique",
-   "img": "assets/albums/mcm-navy-olive/mats/bam-bird-boutique-mcm-mod-geo-blue-pink.jpg",
-   "why": "Bam Bird's own MCM mat, Mod Geo with a cobalt centre: the same mid-century leaf as the tiles, and a blue to go with the navy backs.",
+   "name": "Evergreen",
+   "brand": "That Mahjong Moment",
+   "img": "assets/albums/mcm-navy-olive/mats/that-mahjong-moment-evergreen.jpg",
+   "why": "Recommended in Tiles & Tablescapes for the MCM navy tiles (Ali Elner Romero).",
    "retired": false,
-   "fym": "www.bambirdboutique.com/deco-neoprene-mahjong-mat-copy?v=53324523012405",
-   "lowres": true,
+   "fym": "alb2:that-mahjong-moment-evergreen",
+   "lowres": false,
    "holiday": false,
-   "partner": true,
+   "partner": false,
    "px": [
-    363,
-    362
-   ]
+    1146,
+    1146
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight",
+   "tnt": true
   },
   {
    "group": "picks",
-   "name": "MCM – Geo Bloom- Blue",
-   "brand": "Bam Bird Boutique",
-   "img": "assets/albums/mcm-navy-olive/mats/bam-bird-boutique-mcm-geo-bloom-blue.jpg",
-   "why": "Bam Bird's MCM Geo Bloom in blue: navy and teal in the tiles' own pattern.",
+   "name": "Bold Blooms Premium",
+   "brand": "Sunday Mahjong",
+   "img": "assets/albums/mcm-navy-olive/mats/sunday-mahjong-bold-blooms-premium.jpg",
+   "why": "Recommended in Tiles & Tablescapes for the MCM navy tiles (\"is perfect\").",
    "retired": false,
-   "fym": "www.bambirdboutique.com/deco-neoprene-mahjong-mat-copy?v=53324522946869",
-   "lowres": true,
+   "fym": "sundaymahjong.com/bold-blooms-premium-mahjong-mat",
+   "lowres": false,
    "holiday": false,
-   "partner": true,
+   "partner": false,
    "px": [
-    339,
-    341
-   ]
+    1122,
+    1105
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight",
+   "tnt": true
   },
   {
    "group": "picks",
-   "name": "MCM – Mod Geo- Blue/Orange",
-   "brand": "Bam Bird Boutique",
-   "img": "assets/albums/mcm-navy-olive/mats/bam-bird-boutique-mcm-mod-geo-blue-orange.jpg",
-   "why": "Bam Bird's MCM Mod Geo in teal and orange: the faces' teal with the orange in the back motif.",
+   "name": "Mid Century Pop",
+   "brand": "Let's Be Besties",
+   "img": "assets/albums/mcm-navy-olive/mats/let-s-be-besties-mid-century-pop.jpg",
+   "why": "From Tiles & Tablescapes: Beth Podlipny Heideman plays her MCM Navy on it (40 likes).",
    "retired": false,
-   "fym": "www.bambirdboutique.com/deco-neoprene-mahjong-mat-copy?v=53324522979637",
+   "fym": "letsbebesties.com/mid-century-pop-neoprene-mahjong-mat",
    "lowres": true,
    "holiday": false,
    "partner": true,
    "px": [
-    368,
-    366
-   ]
+    640,
+    640
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight",
+   "tnt": true
+  },
+  {
+   "group": "picks",
+   "name": "Summer Bloom",
+   "brand": "Mahj & Moon",
+   "img": "assets/albums/mcm-navy-olive/mats/mahj-moon-summer-bloom.jpg",
+   "why": "Recommended in Tiles & Tablescapes (Fait A Main Summer Bloom Flowers, tried with the MCM tiles).",
+   "retired": false,
+   "fym": "mahjandmoon.com/summer-bloom-mahjong-mat",
+   "lowres": true,
+   "holiday": false,
+   "partner": false,
+   "px": [
+    640,
+    640
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight",
+   "tnt": true
   },
   {
    "group": "picks",
@@ -86,22 +110,6 @@
    "px": [
     1199,
     1200
-   ]
-  },
-  {
-   "group": "picks",
-   "name": "MCM – Geo Bloom- Green",
-   "brand": "Bam Bird Boutique",
-   "img": "assets/albums/mcm-navy-olive/mats/bam-bird-boutique-mcm-geo-bloom-green.jpg",
-   "why": "Bam Bird's MCM Geo Bloom in green: the olive on the faces, with pink leaf accents.",
-   "retired": false,
-   "fym": "www.bambirdboutique.com/deco-neoprene-mahjong-mat-copy?v=53324522914101",
-   "lowres": true,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    363,
-    362
    ]
   },
   {
@@ -200,22 +208,6 @@
    "px": [
     747,
     748
-   ]
-  },
-  {
-   "group": "picks",
-   "name": "Crane & Moon",
-   "brand": "YOLO Mahjong",
-   "img": "assets/albums/mcm-navy-olive/mats/yolo-mahjong-crane-moon.jpg",
-   "why": "Cranes on deep green with blush and gold: a dark ground for dark backs.",
-   "retired": false,
-   "fym": "www.yolomahjong.com/crane-moon-mahjong-mat-floral-chinese-mahjong-table-mat-for-mahjong-set-31-5-x-31-5-inch",
-   "lowres": true,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    640,
-    633
    ]
   },
   {
@@ -352,22 +344,6 @@
    "px": [
     1200,
     1195
-   ]
-  },
-  {
-   "group": "picks",
-   "name": "Prism Pink",
-   "brand": "My Fair Mahjong",
-   "img": "assets/albums/mcm-navy-olive/mats/my-fair-mahjong-prism-pink.jpg",
-   "why": "Pink centre in a hot pink geometric border: clean and graphic.",
-   "retired": false,
-   "fym": "myfairmahjong.com/mahjong-mat-prism-33-x-33?v=50899700351287",
-   "lowres": true,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    512,
-    511
    ]
   },
   {
@@ -523,54 +499,38 @@
    ]
   },
   {
-   "group": "holiday",
-   "name": "Tied With A Bow",
-   "brand": "Peace Love Mahjong",
-   "img": "assets/albums/mcm-navy-olive/mats/peace-love-mahjong-tied-with-a-bow.jpg",
-   "why": "Pink with a red and green ribbon: a present in the set's pink.",
+   "group": "picks",
+   "name": "Cheers",
+   "brand": "Mahjilune",
+   "img": "assets/albums/mcm-navy-olive/mats/mahjilune-cheers.jpg",
+   "why": "Navy ground with pink bows and gold stars: the navy backs with the pink and olive accents.",
    "retired": false,
-   "fym": "peacelovemahjong.com/mahjong-mats-holiday?v=67570778439972",
+   "fym": "mahjilune.com/cheers",
    "lowres": true,
-   "holiday": true,
+   "holiday": false,
    "partner": true,
    "px": [
-    484,
-    497
-   ]
-  },
-  {
-   "group": "holiday",
-   "name": "Sugarplum Plaid",
-   "brand": "Peace Love Mahjong",
-   "img": "assets/albums/mcm-navy-olive/mats/peace-love-mahjong-sugarplum-plaid.jpg",
-   "why": "Pink, red and green plaid on white: a light holiday plaid.",
-   "retired": false,
-   "fym": "peacelovemahjong.com/mahjong-mats-holiday?v=67570557321508",
-   "lowres": true,
-   "holiday": true,
-   "partner": true,
-   "px": [
-    706,
-    722
-   ]
-  },
-  {
-   "group": "holiday",
-   "name": "Christmas Party",
-   "brand": "Let's Be Besties",
-   "img": "assets/albums/mcm-navy-olive/mats/let-s-be-besties-christmas-party.jpg",
-   "why": "Chartreuse centre in a red and green paisley: the olive family, dressed for Christmas.",
-   "retired": false,
-   "fym": "letsbebesties.com/christmas-party-lillian-claire-designs-artist-mahjong-mat",
-   "lowres": false,
-   "holiday": true,
-   "partner": true,
-   "px": [
-    2000,
-    2000
+    640,
+    640
    ],
-   "photo_src": "https://cdn.shopify.com/s/files/1/0717/6178/9088/files/LBBCHRISTMASPARTYWEB.png",
-   "photo_match_d": 1.1
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
+  },
+  {
+   "group": "picks",
+   "name": "Floral Kaleidoscope",
+   "brand": "Let's Be Besties",
+   "img": "assets/albums/mcm-navy-olive/mats/let-s-be-besties-floral-kaleidoscope.jpg",
+   "why": "Navy with a bold red, olive and gold floral.",
+   "retired": false,
+   "fym": "letsbebesties.com/floral-kaleidoscope-leatherette-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1200,
+    1200
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
   },
   {
    "group": "holiday",
@@ -586,22 +546,6 @@
    "px": [
     1138,
     1200
-   ]
-  },
-  {
-   "group": "holiday",
-   "name": "Peace Love & Mistletoe",
-   "brand": "Peace Love Mahjong",
-   "img": "assets/albums/mcm-navy-olive/mats/peace-love-mahjong-peace-love-mistletoe.jpg",
-   "why": "Bold cut-out botanicals in pink, red and teal on deep green: mid-century shapes, holiday colors.",
-   "retired": false,
-   "fym": "peacelovemahjong.com/mahjong-mats-holiday?v=67570521571620",
-   "lowres": true,
-   "holiday": true,
-   "partner": true,
-   "px": [
-    472,
-    484
    ]
   },
   {
@@ -635,24 +579,6 @@
     629,
     630
    ]
-  },
-  {
-   "group": "holiday",
-   "name": "Winter Wonderland",
-   "brand": "Let's Be Besties",
-   "img": "assets/albums/mcm-navy-olive/mats/let-s-be-besties-winter-wonderland.jpg",
-   "why": "A jewel-tone snowflake on navy: winter in the back color.",
-   "retired": false,
-   "fym": "letsbebesties.com/winter-wonderland-leatherette",
-   "lowres": false,
-   "holiday": true,
-   "partner": true,
-   "px": [
-    2400,
-    2400
-   ],
-   "photo_src": "https://cdn.shopify.com/s/files/1/0717/6178/9088/files/Winter_Wonderland_31_small_file.png",
-   "photo_match_d": 0.7
   }
  ]
 }

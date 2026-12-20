@@ -1,0 +1,864 @@
+{
+ "set": "MCM Navy/Olive",
+ "status": "DRAFT: Claude's own picks, pending Tiffany's review",
+ "groups": {
+  "picks": "Mat matches for MCM Navy/Olive",
+  "holiday": "Holiday",
+  "yours": "Your adds"
+ },
+ "cards": [
+  {
+   "order": 1,
+   "group": "picks",
+   "mat": "Evergreen",
+   "brand": "That Mahjong Moment",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": false,
+   "file": "mcm-navy-olive-mahjong-tiles-that-mahjong-moment-evergreen-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/mcm-navy-olive/mats/that-mahjong-moment-evergreen.jpg",
+   "racks": [
+    "Bam Bird Boutique Indigo",
+    "Bam Bird Boutique Olive"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Teal",
+    "Peace Love Mahjong Oak"
+   ],
+   "why": "Recommended in Tiles & Tablescapes for the MCM navy tiles (Ali Elner Romero).",
+   "fym": "alb2:that-mahjong-moment-evergreen",
+   "lowres": false,
+   "caption_note": "TNT rec",
+   "rack_notes": []
+  },
+  {
+   "order": 2,
+   "group": "picks",
+   "mat": "Bold Blooms Premium",
+   "brand": "Sunday Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": false,
+   "file": "mcm-navy-olive-mahjong-tiles-sunday-mahjong-bold-blooms-premium-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/mcm-navy-olive/mats/sunday-mahjong-bold-blooms-premium.jpg",
+   "racks": [
+    "Bam Bird Boutique Indigo",
+    "Bam Bird Boutique Olive"
+   ],
+   "mat_racks": [
+    "Bam Bird Boutique Mulberry Wood",
+    "Mahjong Register Admiral Navy"
+   ],
+   "why": "Recommended in Tiles & Tablescapes for the MCM navy tiles (\"is perfect\").",
+   "fym": "sundaymahjong.com/bold-blooms-premium-mahjong-mat",
+   "lowres": false,
+   "caption_note": "TNT rec",
+   "rack_notes": []
+  },
+  {
+   "order": 3,
+   "group": "picks",
+   "mat": "Mid Century Pop",
+   "brand": "Let's Be Besties",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "mcm-navy-olive-mahjong-tiles-lets-be-besties-mid-century-pop-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mcm-navy-olive/mats/let-s-be-besties-mid-century-pop.jpg",
+   "racks": [
+    "Bam Bird Boutique Indigo",
+    "Bam Bird Boutique Olive"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Macaron Blue",
+    "Mahjong Register Cane Cabana"
+   ],
+   "why": "From Tiles & Tablescapes: Beth Podlipny Heideman plays her MCM Navy on it (40 likes).",
+   "fym": "letsbebesties.com/mid-century-pop-neoprene-mahjong-mat",
+   "lowres": true,
+   "caption_note": "TNT rec",
+   "rack_notes": []
+  },
+  {
+   "order": 4,
+   "group": "picks",
+   "mat": "Summer Bloom",
+   "brand": "Mahj & Moon",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": false,
+   "file": "mcm-navy-olive-mahjong-tiles-mahj-and-moon-summer-bloom-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/mcm-navy-olive/mats/mahj-moon-summer-bloom.jpg",
+   "racks": [
+    "Bam Bird Boutique Indigo",
+    "Bam Bird Boutique Olive"
+   ],
+   "mat_racks": [
+    "Virora Purple",
+    "Anders Ruff MAHJenta Pink Scalloped"
+   ],
+   "why": "Recommended in Tiles & Tablescapes (Fait A Main Summer Bloom Flowers, tried with the MCM tiles).",
+   "fym": "mahjandmoon.com/summer-bloom-mahjong-mat",
+   "lowres": true,
+   "caption_note": "TNT rec",
+   "rack_notes": []
+  },
+  {
+   "order": 5,
+   "group": "picks",
+   "mat": "Midnight Mosaic",
+   "brand": "Let's Be Besties",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "mcm-navy-olive-mahjong-tiles-lets-be-besties-midnight-mosaic-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mcm-navy-olive/mats/let-s-be-besties-midnight-mosaic.jpg",
+   "racks": [
+    "Bam Bird Boutique Indigo",
+    "Bam Bird Boutique Olive"
+   ],
+   "mat_racks": [
+    "Mahjong Register Admiral Navy",
+    "Bird & Bamboo Dark Navy"
+   ],
+   "why": "Navy mid-century mosaic: the back color, in the set's own era.",
+   "fym": "letsbebesties.com/midnight-mosaic-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 6,
+   "group": "picks",
+   "mat": "MCM – Geo Bloom- Pink",
+   "brand": "Bam Bird Boutique",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "mcm-navy-olive-mahjong-tiles-bam-bird-boutique-mcm-geo-bloom-pink-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mcm-navy-olive/mats/bam-bird-boutique-mcm-geo-bloom-pink.jpg",
+   "racks": [
+    "Bam Bird Boutique Indigo",
+    "Bam Bird Boutique Olive"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Macaron Purple",
+    "Bird & Bamboo Avocado"
+   ],
+   "why": "Bam Bird's MCM Geo Bloom in pink: olive border and a pink centre, both in the back motif.",
+   "fym": "www.bambirdboutique.com/deco-neoprene-mahjong-mat-copy?v=53324522881333",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 7,
+   "group": "picks",
+   "mat": "Fall Simply Scalloped",
+   "brand": "Bam Bird Boutique",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "mcm-navy-olive-mahjong-tiles-bam-bird-boutique-fall-simply-scalloped-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mcm-navy-olive/mats/bam-bird-boutique-fall-simply-scalloped.jpg",
+   "racks": [
+    "Bam Bird Boutique Indigo",
+    "Bam Bird Boutique Olive"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Matcha",
+    "Bird & Bamboo Seafoam"
+   ],
+   "why": "Bam Bird's olive pinstripe: the olive bams, as the whole table.",
+   "fym": "www.bambirdboutique.com/fall-simply-scalloped-neoprene-mahjong-mat-copy",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 8,
+   "group": "picks",
+   "mat": "Mid Century Floral",
+   "brand": "Let's Be Besties",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "mcm-navy-olive-mahjong-tiles-lets-be-besties-mid-century-floral-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mcm-navy-olive/mats/let-s-be-besties-mid-century-floral.jpg",
+   "racks": [
+    "Bam Bird Boutique Indigo",
+    "Bam Bird Boutique Olive"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Kelly Green",
+    "Bird & Bamboo Persimmon"
+   ],
+   "why": "Mid-century floral in green, orange, pink and navy: the same era, the same colors.",
+   "fym": "letsbebesties.com/mid-century-floral-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 9,
+   "group": "picks",
+   "mat": "Tova",
+   "brand": "Britt Mills",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "mcm-navy-olive-mahjong-tiles-britt-mills-tova-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mcm-navy-olive/mats/britt-mills-tova.jpg",
+   "racks": [
+    "Bam Bird Boutique Indigo",
+    "Bam Bird Boutique Olive"
+   ],
+   "mat_racks": [
+    "Virora Pink",
+    "Peace Love Mahjong Pink"
+   ],
+   "why": "Painted pink centre with a navy floral border: the backs' navy with the pink from the motif.",
+   "fym": "brittmillsdesign.com/tova-neoprene-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 10,
+   "group": "picks",
+   "mat": "Wren",
+   "brand": "Britt Mills",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "mcm-navy-olive-mahjong-tiles-britt-mills-wren-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mcm-navy-olive/mats/britt-mills-wren.jpg",
+   "racks": [
+    "Bam Bird Boutique Indigo",
+    "Bam Bird Boutique Olive"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Mulberry",
+    "Bird & Bamboo Evergreen"
+   ],
+   "why": "Deep teal centre with a pink and green scalloped border: dark like the backs, pink trim.",
+   "fym": "brittmillsdesign.com/wren-neoprene-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 11,
+   "group": "picks",
+   "mat": "Pink Pagoda",
+   "brand": "Sweet Jojo Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "mcm-navy-olive-mahjong-tiles-sweet-jojo-mahjong-pink-pagoda-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mcm-navy-olive/mats/sweet-jojo-mahjong-pink-pagoda.jpg",
+   "racks": [
+    "Bam Bird Boutique Indigo",
+    "Bam Bird Boutique Olive"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Pistachio",
+    "Bird & Bamboo Dark Teal"
+   ],
+   "why": "A pagoda on dusty blue with pink and olive borders: the faces' blue with both back colors.",
+   "fym": "sweetjojomahjong.com/pink-pagoda-collection-mahjong-mat-for-table-shipped-rolled",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 12,
+   "group": "picks",
+   "mat": "Midnight Peacock",
+   "brand": "Anders Ruff",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "mcm-navy-olive-mahjong-tiles-anders-ruff-midnight-peacock-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/mcm-navy-olive/mats/anders-ruff-midnight-peacock.jpg",
+   "racks": [
+    "Bam Bird Boutique Indigo",
+    "Bam Bird Boutique Olive"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Evergreen",
+    "Bird & Bamboo Jade"
+   ],
+   "why": "Dark green with gold palms around a sage centre: as deep as the backs.",
+   "fym": "shop.andersruff.com/midnight-peacock-mahjong-mat",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 13,
+   "group": "picks",
+   "mat": "Peony Floral Garden Black and Pink",
+   "brand": "Sweet Jojo Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "mcm-navy-olive-mahjong-tiles-sweet-jojo-mahjong-peony-floral-garden-black-and-pink-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mcm-navy-olive/mats/sweet-jojo-mahjong-peony-floral-garden-black-and-pink.jpg",
+   "racks": [
+    "Bam Bird Boutique Indigo",
+    "Bam Bird Boutique Olive"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Mauve",
+    "Bird & Bamboo Radish"
+   ],
+   "why": "Pink peonies on black: dramatic, and close to the navy backs in depth.",
+   "fym": "sweetjojomahjong.com/mahjmat-peony-bk-pk-mahjong-mat-for-table",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 14,
+   "group": "picks",
+   "mat": "Plumage",
+   "brand": "Britt Mills",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "mcm-navy-olive-mahjong-tiles-britt-mills-plumage-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mcm-navy-olive/mats/britt-mills-plumage.jpg",
+   "racks": [
+    "Bam Bird Boutique Indigo",
+    "Bam Bird Boutique Olive"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Matcha",
+    "My Fair Mahjong Macaron Pink"
+   ],
+   "why": "Olive centre framed in marbled pink and green: the olive on the faces and the motif's pink.",
+   "fym": "brittmillsdesign.com/plumage-neoprene-mahjong-mat",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 15,
+   "group": "picks",
+   "mat": "Heirloom Collection: Gilded Ginkgo Classic",
+   "brand": "Mac + Miller Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "mcm-navy-olive-mahjong-tiles-mac-miller-mahjong-heirloom-collection-gilded-ginkgo-classic-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mcm-navy-olive/mats/mac-miller-mahjong-heirloom-collection-gilded-ginkgo-classic.jpg",
+   "racks": [
+    "Bam Bird Boutique Indigo",
+    "Bam Bird Boutique Olive"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Moss",
+    "Bird & Bamboo Evergreen"
+   ],
+   "why": "Olive and gold botanical with a pagoda: the faces' olive, rich under navy.",
+   "fym": "www.macandmillermahjong.com/heirloom-collection-gilded-ginkgo-classic-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 16,
+   "group": "picks",
+   "mat": "Peony Estate",
+   "brand": "Mahjong by SI",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "mcm-navy-olive-mahjong-tiles-mahjong-by-si-peony-estate-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mcm-navy-olive/mats/mahjong-by-si-peony-estate.jpg",
+   "racks": [
+    "Bam Bird Boutique Indigo",
+    "Bam Bird Boutique Olive"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Evergreen",
+    "Bird & Bamboo Pistachio"
+   ],
+   "why": "Dark olive with gold line peonies: moody, like the backs.",
+   "fym": "www.mahjongbysi.com/peony-salon-estate-mahjong-mat",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 17,
+   "group": "picks",
+   "mat": "Green Dragons",
+   "brand": "Let's Be Besties",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "mcm-navy-olive-mahjong-tiles-lets-be-besties-green-dragons-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mcm-navy-olive/mats/let-s-be-besties-green-dragons.jpg",
+   "racks": [
+    "Bam Bird Boutique Indigo",
+    "Bam Bird Boutique Olive"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Matcha",
+    "Peace Love Mahjong Chartreuse"
+   ],
+   "why": "Olive green crackle: the olive bams, all over.",
+   "fym": "letsbebesties.com/green-dragons-lillian-claire-designs-artist-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 18,
+   "group": "picks",
+   "mat": "Mountain Green",
+   "brand": "Let's Be Besties",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "mcm-navy-olive-mahjong-tiles-lets-be-besties-mountain-green-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mcm-navy-olive/mats/let-s-be-besties-mountain-green.jpg",
+   "racks": [
+    "Bam Bird Boutique Indigo",
+    "Bam Bird Boutique Olive"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Moss",
+    "Bird & Bamboo Blackboard Black"
+   ],
+   "why": "Olive stripe with a navy and pink frame: the backs' navy as the frame.",
+   "fym": "letsbebesties.com/mountain-green-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 19,
+   "group": "picks",
+   "mat": "Heritage Tartan",
+   "brand": "Anders Ruff",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "mcm-navy-olive-mahjong-tiles-anders-ruff-heritage-tartan-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/mcm-navy-olive/mats/anders-ruff-heritage-tartan.jpg",
+   "racks": [
+    "Bam Bird Boutique Indigo",
+    "Bam Bird Boutique Olive"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Graphite",
+    "Peace Love Mahjong Acrylic Burl"
+   ],
+   "why": "Olive and brown tartan: menswear for a navy set.",
+   "fym": "shop.andersruff.com/heritage-tartan-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 20,
+   "group": "picks",
+   "mat": "Vintage Plum",
+   "brand": "Bam Bird Boutique",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "mcm-navy-olive-mahjong-tiles-bam-bird-boutique-vintage-plum-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mcm-navy-olive/mats/bam-bird-boutique-vintage-plum.jpg",
+   "racks": [
+    "Bam Bird Boutique Indigo",
+    "Bam Bird Boutique Olive"
+   ],
+   "mat_racks": [
+    "Virora Pink",
+    "Bird & Bamboo Light Pink"
+   ],
+   "why": "Bam Bird's soft pink: the pink in the back motif, light under navy.",
+   "fym": "www.bambirdboutique.com/vintage-plum-neoprene-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 21,
+   "group": "picks",
+   "mat": "Parquet Petal",
+   "brand": "My Fair Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "mcm-navy-olive-mahjong-tiles-my-fair-mahjong-parquet-petal-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mcm-navy-olive/mats/my-fair-mahjong-parquet-petal.jpg",
+   "racks": [
+    "Bam Bird Boutique Indigo",
+    "Bam Bird Boutique Olive"
+   ],
+   "mat_racks": [
+    "Virora Pink",
+    "Oh My Mahjong Tortoise Shell"
+   ],
+   "why": "Pink centre in a multicolor parquet border: pink with a retro pattern.",
+   "fym": "myfairmahjong.com/mahjong-mat-parquet-petal-31-x-31",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 22,
+   "group": "picks",
+   "mat": "Playing For Keeps",
+   "brand": "Mahj Mood",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "mcm-navy-olive-mahjong-tiles-mahj-mood-playing-for-keeps-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mcm-navy-olive/mats/mahj-mood-playing-for-keeps.jpg",
+   "racks": [
+    "Bam Bird Boutique Indigo",
+    "Bam Bird Boutique Olive"
+   ],
+   "mat_racks": [
+    "Peace Love Mahjong Pink",
+    "Anders Ruff MAHJenta Pink Scalloped"
+   ],
+   "why": "Pink retro ogee: pink on pink with a mid-century feel.",
+   "fym": "mahjmood.com/playing-for-keeps-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 23,
+   "group": "picks",
+   "mat": "Pink Black Polka Dot",
+   "brand": "YOLO Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "mcm-navy-olive-mahjong-tiles-yolo-mahjong-pink-black-polka-dot-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mcm-navy-olive/mats/yolo-mahjong-pink-black-polka-dot.jpg",
+   "racks": [
+    "Bam Bird Boutique Indigo",
+    "Bam Bird Boutique Olive"
+   ],
+   "mat_racks": [
+    "Virora Pink",
+    "Bird & Bamboo Light Pink"
+   ],
+   "why": "Pink with black dots: mid-century playful, like the dot tiles.",
+   "fym": "www.yolomahjong.com/pink-black-polka-dot-square-mahjong-mat-ship-rolled-up",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 24,
+   "group": "picks",
+   "mat": "Mallard Manor",
+   "brand": "Britt Mills",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "mcm-navy-olive-mahjong-tiles-britt-mills-mallard-manor-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mcm-navy-olive/mats/britt-mills-mallard-manor.jpg",
+   "racks": [
+    "Bam Bird Boutique Indigo",
+    "Bam Bird Boutique Olive"
+   ],
+   "mat_racks": [
+    "Peace Love Mahjong Pink",
+    "Bird & Bamboo Magenta"
+   ],
+   "why": "A mallard on blush with a green floral border: pink and green with some wit.",
+   "fym": "brittmillsdesign.com/mallard-manor-leatherette-mahjong-mat",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 25,
+   "group": "picks",
+   "mat": "Novella",
+   "brand": "Britt Mills",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "mcm-navy-olive-mahjong-tiles-britt-mills-novella-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mcm-navy-olive/mats/britt-mills-novella.jpg",
+   "racks": [
+    "Bam Bird Boutique Indigo",
+    "Bam Bird Boutique Olive"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Macaron Pink",
+    "Bird & Bamboo Red"
+   ],
+   "why": "Peach and green botanical with a butterfly: warm pinks and leafy greens.",
+   "fym": "brittmillsdesign.com/novella-neoprene-mahjong-mat-arriving-late-november",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 26,
+   "group": "picks",
+   "mat": "Zinnia Jockeys",
+   "brand": "Mahj Pit",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "mcm-navy-olive-mahjong-tiles-mahj-pit-zinnia-jockeys-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mcm-navy-olive/mats/mahj-pit-zinnia-jockeys.jpg",
+   "racks": [
+    "Bam Bird Boutique Indigo",
+    "Bam Bird Boutique Olive"
+   ],
+   "mat_racks": [
+    "Mahjong Register Cane Cabana",
+    "Peace Love Mahjong Pink"
+   ],
+   "why": "Zinnias over a racetrack in pink, orange and yellow: the colors of the back motif.",
+   "fym": "mahjpit.co/primary-on-broughton-game-mat-copy",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 27,
+   "group": "picks",
+   "mat": "19th Hole",
+   "brand": "Mahjilune",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "mcm-navy-olive-mahjong-tiles-mahjilune-19th-hole-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mcm-navy-olive/mats/mahjilune-19th-hole.jpg",
+   "racks": [
+    "Bam Bird Boutique Indigo",
+    "Bam Bird Boutique Olive"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Avocado",
+    "Bird & Bamboo Matcha"
+   ],
+   "why": "A putting green with pink chairs: green and pink, with a sense of humor.",
+   "fym": "mahjilune.com/19th-hole",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 28,
+   "group": "picks",
+   "mat": "Garden Party – Meadow",
+   "brand": "My Fair Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "mcm-navy-olive-mahjong-tiles-my-fair-mahjong-garden-party-meadow-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mcm-navy-olive/mats/my-fair-mahjong-garden-party-meadow.jpg",
+   "racks": [
+    "Bam Bird Boutique Indigo",
+    "Bam Bird Boutique Olive"
+   ],
+   "mat_racks": [
+    "Peace Love Mahjong Pink",
+    "Bird & Bamboo Avocado"
+   ],
+   "why": "Bright pink centre with a green scallop: pink and green, turned up.",
+   "fym": "myfairmahjong.com/mat-garden-party-meadow",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 29,
+   "group": "picks",
+   "mat": "Hot Tips – Cabana Crush",
+   "brand": "Peace Love Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "mcm-navy-olive-mahjong-tiles-peace-love-mahjong-hot-tips-cabana-crush-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mcm-navy-olive/mats/peace-love-mahjong-hot-tips-cabana-crush.jpg",
+   "racks": [
+    "Bam Bird Boutique Indigo",
+    "Bam Bird Boutique Olive"
+   ],
+   "mat_racks": [
+    "Virora Pink",
+    "Mahjong Register Peacock Teal"
+   ],
+   "why": "Pink with green and coral blooms: the pink and green pairing, playful.",
+   "fym": "peacelovemahjong.com/mahjong-mats-hot-tips?v=52799151079716",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 30,
+   "group": "picks",
+   "mat": "Cheers",
+   "brand": "Mahjilune",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "mcm-navy-olive-mahjong-tiles-mahjilune-cheers-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mcm-navy-olive/mats/mahjilune-cheers.jpg",
+   "racks": [
+    "Bam Bird Boutique Indigo",
+    "Bam Bird Boutique Olive"
+   ],
+   "mat_racks": [
+    "Mahjong Register Admiral Navy",
+    "Bird & Bamboo Pink Coral"
+   ],
+   "why": "Navy ground with pink bows and gold stars: the navy backs with the pink and olive accents.",
+   "fym": "mahjilune.com/cheers",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 31,
+   "group": "picks",
+   "mat": "Floral Kaleidoscope",
+   "brand": "Let's Be Besties",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "mcm-navy-olive-mahjong-tiles-lets-be-besties-floral-kaleidoscope-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mcm-navy-olive/mats/let-s-be-besties-floral-kaleidoscope.jpg",
+   "racks": [
+    "Bam Bird Boutique Indigo",
+    "Bam Bird Boutique Olive"
+   ],
+   "mat_racks": [
+    "Mahjong Register Admiral Navy",
+    "Bird & Bamboo Brick Red"
+   ],
+   "why": "Navy with a bold red, olive and gold floral.",
+   "fym": "letsbebesties.com/floral-kaleidoscope-leatherette-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 32,
+   "group": "holiday",
+   "mat": "Love & Light",
+   "brand": "Peace Love Mahjong",
+   "retired_mat": false,
+   "holiday": true,
+   "partner": true,
+   "file": "mcm-navy-olive-mahjong-tiles-peace-love-mahjong-love-and-light-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mcm-navy-olive/mats/peace-love-mahjong-love-light.jpg",
+   "racks": [
+    "Bam Bird Boutique Indigo",
+    "Bam Bird Boutique Olive"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Macaron Blue",
+    "Bird & Bamboo Gold Metallic"
+   ],
+   "why": "Navy with a blue and gold menorah and leaves: a Hanukkah mat in the exact back color.",
+   "fym": "peacelovemahjong.com/mahjong-mats-hanukkah?v=67570489524516",
+   "lowres": false,
+   "caption_note": "Holiday match",
+   "rack_notes": []
+  },
+  {
+   "order": 33,
+   "group": "holiday",
+   "mat": "Rackin' Rudolph !",
+   "brand": "Hip Hip Mahjong",
+   "retired_mat": false,
+   "holiday": true,
+   "partner": true,
+   "file": "mcm-navy-olive-mahjong-tiles-hip-hip-mahjong-rackin-rudolph-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mcm-navy-olive/mats/hip-hip-mahjong-rackin-rudolph.jpg",
+   "racks": [
+    "Bam Bird Boutique Indigo",
+    "Bam Bird Boutique Olive"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Brick Red",
+    "Middle & Main Milk Glass Scalloped Acrylic"
+   ],
+   "why": "Navy plaid with red bows around a fawn print: the backs' navy, dressed for Christmas.",
+   "fym": "www.hiphipmahjong.com/rackin-rudolph-mahjong-mat",
+   "lowres": false,
+   "caption_note": "Holiday match",
+   "rack_notes": []
+  },
+  {
+   "order": 34,
+   "group": "holiday",
+   "mat": "Poinsettia Party",
+   "brand": "Soirée All Day",
+   "retired_mat": false,
+   "holiday": true,
+   "partner": true,
+   "file": "mcm-navy-olive-mahjong-tiles-soir-e-all-day-poinsettia-party-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mcm-navy-olive/mats/soir-e-all-day-poinsettia-party.jpg",
+   "racks": [
+    "Bam Bird Boutique Indigo",
+    "Bam Bird Boutique Olive"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Avocado",
+    "Bird & Bamboo Mulberry"
+   ],
+   "why": "Olive centre with a plum scalloped border and poinsettias: the olive on the faces.",
+   "fym": "soireeallday.co/poinsettia-party-mahjong-mat",
+   "lowres": true,
+   "caption_note": "Holiday match",
+   "rack_notes": []
+  }
+ ],
+ "title_color": "#1f2a5a",
+ "tile": "assets/tiles/album/mcm-navy-olive-split.jpg",
+ "racks_note": "tile racks = Bam Bird Boutique Indigo + Bam Bird Boutique Olive; mat racks = partner racks first, picked from each mat's own colours (accent, not tonal), else nearest Bird & Bamboo"
+}
