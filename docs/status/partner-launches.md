@@ -1,8 +1,70 @@
-# Partner launches & restocks (2026-12-20 14:24 UTC)
+# Partner launches & restocks (2026-12-20 18:24 UTC)
 
-## Since last run: 2 to act on
-- **NEW VARIANT** Mac + Miller Mahjong · Replacement Tiles (tiles) · Golden Heirloom · https://www.macandmillermahjong.com/products/replacement-tiles
-- **RESTOCK** Mahj Mood · Mauve-Blush Tiles – Radiant Mood Collection (tiles) · Default Title · https://mahjmood.com/products/mauve-blush-tiles
+## Since last run: 64 to act on
+- **RESTOCK** Hip Hip Mahjong · Hoppy EAST-Hare Mahjong Mat (mat) · Default Title · https://www.hiphipmahjong.com/products/hoppy-east-hare-mahjong-mat
+- **RESTOCK** Hip Hip Mahjong · Lucite Mahjong Tile Box (tiles) · Default Title · https://www.hiphipmahjong.com/products/acrylic-box
+- **NEW VARIANT** Let's Be Besties · Whimsical Hearts Wanda Viola Artist Mahjong Mat (mat) · Neoprene (31.5"), Neoprene (33.5") · https://letsbebesties.com/products/whimsical-hearts-wanda-viola-artist-mahjong-mat-leatherette
+- **NEW VARIANT** Let's Be Besties · Chinoiserie Leprechaun Wanda Viola Artist Mahjong Mat (mat) · Neoprene (31.5"), Neoprene (33.5") · https://letsbebesties.com/products/chinoiserie-leprechaun-wanda-viola-artist-mahjong-mat-leatherette
+- **NEW VARIANT** Let's Be Besties · Whimsical Swan Wanda Viola Artist Mahjong Mat (mat) · Neoprene (31.5"), Neoprene (33.5") · https://letsbebesties.com/products/whimsical-swan-wanda-viola-artist-mahjong-mat-leatherette
+- **NEW VARIANT** Let's Be Besties · Whimsical Peonies in Vase Wanda Viola Artist Mahjong Mat (mat) · Neoprene (31.5"), Neoprene (33.5") · https://letsbebesties.com/products/whimsical-peonies-in-vase-wanda-viola-artist-mahjong-mat-leatherette
+- **NEW VARIANT** Let's Be Besties · Scarab Beetle Wanda Viola Artist Mahjong Mat (mat) · Neoprene (31.5"), Neoprene (33.5") · https://letsbebesties.com/products/scarab-beetle-wanda-viola-artist-mahjong-mat-leatherette
+- **NEW VARIANT** Let's Be Besties · Golf Wanda Viola Artist Mahjong Mat (mat) · Neoprene (31.5"), Neoprene (33.5") · https://letsbebesties.com/products/golf-wanda-viola-artist-mahjong-mat-leatherette
+- **NEW VARIANT** Let's Be Besties · Dragon Wanda Viola Artist Mahjong Mat (mat) · Neoprene (31.5"), Neoprene (33.5") · https://letsbebesties.com/products/dragon-wanda-viola-artist-mahjong-mat-leatherette
+- **NEW VARIANT** Let's Be Besties · Blue Italiano Rug Wanda Viola Artist Mahjong Mat (mat) · Neoprene (31.5"), Neoprene (33.5") · https://letsbebesties.com/products/blue-italiano-rug-wanda-viola-artist-mahjong-mat-leatherette
+- **NEW VARIANT** Let's Be Besties · Whimsical Italiano Rug Wanda Viola Artist Mahjong Mat (mat) · Neoprene (31.5"), Neoprene (33.5") · https://letsbebesties.com/products/whimsical-italiano-rug-wanda-viola-artist-mahjong-mat-leatherette
+- **NEW VARIANT** Let's Be Besties · Blue and Chartreuse Italiano Rug Wanda Viola Artist Mahjong Mat (mat) · Neoprene (31.5"), Neoprene (33.5") · https://letsbebesties.com/products/blue-and-chartreuse-italiano-rug-wanda-viola-artist-mahjong-mat-leatherette
+- **NEW VARIANT** Let's Be Besties · Sleeping Tiger Wanda Viola Artist Mahjong Mat (mat) · Neoprene (31.5"), Neoprene (33.5") · https://letsbebesties.com/products/sleeping-tiger-wanda-viola-artist-mahjong-mat
+- **NEW VARIANT** Let's Be Besties · Chinoiserie Cabbage Plates Wanda Viola Artist Mahjong Mat (mat) · Neoprene (31.5"), Neoprene (33.5") · https://letsbebesties.com/products/chinoiserie-cabbage-plates-wanda-viola-artist-mahjong-mat
+- **NEW VARIANT** Let's Be Besties · Whimsical Rug with a Simple Middle Wanda Viola Artist Mahjong Mat (mat) · Neoprene (31.5"), Neoprene (33.5") · https://letsbebesties.com/products/whimsical-rug-with-a-simple-middle-wanda-viola-artist-mahjong-mat
+- **NEW VARIANT** Let's Be Besties · Whimsical Rug Wanda Viola Artist Mahjong Mat (mat) · Neoprene (31.5"), Neoprene (33.5") · https://letsbebesties.com/products/whimsical-rug-wanda-viola-artist-mahjong-mat-1
+- **NEW VARIANT** Let's Be Besties · Blue Heron Striped Wanda Viola Artist Mahjong Mat (mat) · Neoprene (31.5"), Neoprene (33.5") · https://letsbebesties.com/products/blue-heron-striped-wanda-viola-artist-mahjong-mat
+- **NEW VARIANT** Let's Be Besties · Red-Crowned Crane Red-Striped Wanda Viola Artist Mahjong Mat (mat) · Neoprene (31.5"), Neoprene (33.5") · https://letsbebesties.com/products/red-crowned-crane-red-striped-wanda-viola-artist-mahjong-mat
+- **NEW VARIANT** Let's Be Besties · Purple Boho Rug Wanda Viola Artist Mahjong Mat (mat) · Neoprene (31.5"), Neoprene (33.5") · https://letsbebesties.com/products/purple-boho-rug-wanda-viola-artist-mahjong-mat
+- **NEW VARIANT** Let's Be Besties · Pink & Red Cheetahs Wanda Viola Artist Mahjong Mat (mat) · Neoprene (31.5"), Neoprene (33.5") · https://letsbebesties.com/products/pink-red-cheetahs-wanda-viola-artist-mahjong-mat
+- **NEW VARIANT** Let's Be Besties · Oysters Wanda Viola Artist Mahjong Mat (mat) · Neoprene (31.5"), Neoprene (33.5") · https://letsbebesties.com/products/oysters-wanda-viola-artist-mahjong-mat
+- **NEW VARIANT** Let's Be Besties · Multi-Color Boho Rug Wanda Viola Artist Mahjong Mat (mat) · Neoprene (31.5"), Neoprene (33.5") · https://letsbebesties.com/products/multi-color-boho-rug-wanda-viola-artist-mahjong-mat
+- **NEW VARIANT** Let's Be Besties · Luna Moth Wanda Viola Artist Mahjong Mat (mat) · Neoprene (31.5"), Neoprene (33.5") · https://letsbebesties.com/products/luna-moth-wanda-viola-artist-mahjong-mat
+- **NEW VARIANT** Let's Be Besties · Golf Cart Wanda Viola Artist Mahjong Mat (mat) · Neoprene (31.5"), Neoprene (33.5") · https://letsbebesties.com/products/golf-cart-wanda-viola-artist-mahjong-mat
+- **NEW VARIANT** Let's Be Besties · Dark Red & Cheetah Boho Rug Wanda Viola Artist Mahjong Mat (mat) · Neoprene (31.5"), Neoprene (33.5") · https://letsbebesties.com/products/dark-red-cheetah-boho-rug-wanda-viola-artist-mahjong-mat
+- **NEW VARIANT** Let's Be Besties · Dachshund Wanda Viola Artist Mahjong Mat (mat) · Neoprene (31.5"), Neoprene (33.5") · https://letsbebesties.com/products/dachshund-wanda-viola-artist-mahjong-mat
+- **NEW VARIANT** Let's Be Besties · Coastal Wanda Viola Artist Mahjong Mat (mat) · Neoprene (31.5"), Neoprene (33.5") · https://letsbebesties.com/products/coastal-wanda-viola-artist-mahjong-mat
+- **NEW VARIANT** Let's Be Besties · Christmas Nutcracker Wanda Viola Artist Mahjong Mat (mat) · Neoprene (31.5"), Neoprene (33.5") · https://letsbebesties.com/products/christmas-nutcracker-wanda-viola-artist-mahjong-mat
+- **NEW VARIANT** Let's Be Besties · Christmas Chinoiserie Plates Wanda Viola Artist Mahjong Mat (mat) · Neoprene (31.5"), Neoprene (33.5") · https://letsbebesties.com/products/christmas-chinoiserie-plates-wanda-viola-artist-mahjong-mat
+- **NEW VARIANT** Let's Be Besties · Cheetah and Cockatoos Wanda Viola Artist Mahjong Mats (mat) · Neoprene (31.5"), Neoprene (33.5") · https://letsbebesties.com/products/cheetah-and-cockatoos-wanda-viola
+- **NEW VARIANT** Let's Be Besties · Book Lover Wanda Viola Artist Mahjong Mat (mat) · Neoprene (31.5"), Neoprene (33.5") · https://letsbebesties.com/products/book-lover-wanda-viola-artist-mahjong-mat
+- **NEW VARIANT** Let's Be Besties · Blue Peacock Wanda Viola Artist Mahjong Mat (mat) · Neoprene (31.5"), Neoprene (33.5") · https://letsbebesties.com/products/blue-peacock-wanda-viola
+- **NEW VARIANT** Let's Be Besties · Blue Heron Wanda Viola Artist Mahjong Mat (mat) · Neoprene (31.5"), Neoprene (33.5") · https://letsbebesties.com/products/blue-heron-wanda-viola-artist-mahjong-mat
+- **NEW VARIANT** Let's Be Besties · Year of the Horse Wanda Viola Artist Mahjong Mat (mat) · Neoprene (31.5"), Neoprene (33.5") · https://letsbebesties.com/products/year-of-the-horse-wanda-viola-artist-mahjong-mat
+- **NEW VARIANT** Let's Be Besties · Scalloped & Striped Bright Wanda Viola Artist Mahjong Mat (mat) · Neoprene (31.5"), Neoprene (33.5") · https://letsbebesties.com/products/scalloped-striped-bright-wanda-viola-artist-mahjong-mat
+- **NEW VARIANT** Let's Be Besties · Red & Chartreuse Boho Rug Wanda Viola Artist Mahjong Mat (mat) · Neoprene (31.5"), Neoprene (33.5") · https://letsbebesties.com/products/red-chartreuse-boho-rug-wanda-viola-artist-mahjong-mat
+- **NEW VARIANT** Let's Be Besties · Rainbow Row Wanda Viola Artist Mahjong Mat (mat) · Neoprene (31.5"), Neoprene (33.5") · https://letsbebesties.com/products/rainbow-row-wanda-viola-artist-mahjong-mat
+- **NEW VARIANT** Let's Be Besties · Manatee Wanda Viola Artist Mahjong Mat (mat) · Neoprene (31.5"), Neoprene (33.5") · https://letsbebesties.com/products/manatee-wanda-viola-artist-mahjong-mat
+- **NEW VARIANT** Let's Be Besties · French Bulldog Wanda Viola Artist Mahjong Mat (mat) · Neoprene (31.5"), Neoprene (33.5") · https://letsbebesties.com/products/french-bulldog-wanda-viola-artist-mahjong-mat
+- **NEW VARIANT** Let's Be Besties · Folk Art Floral Rug Wanda Viola Artist Mahjong Mat (mat) · Neoprene (31.5"), Neoprene (33.5") · https://letsbebesties.com/products/folk-art-floral-rug-wanda-viola
+- **NEW VARIANT** Let's Be Besties · Dopamine Tiger Wanda Viola Artist Mahjong Mat (mat) · Neoprene (31.5"), Neoprene (33.5") · https://letsbebesties.com/products/dopamine-tiger-wanda-viola-artist-mahjong-mat
+- **NEW VARIANT** Let's Be Besties · Chartreuse Boho Rug Wanda Viola Artist Mahjong Mat (mat) · Neoprene (31.5"), Neoprene (33.5") · https://letsbebesties.com/products/chartreuse-boho-rug-wanda-viola-artist-mahjong-mat
+- **NEW VARIANT** Let's Be Besties · Butter Your Pancakes Wanda Viola Artist Mahjong Mat (mat) · Neoprene (31.5"), Neoprene (33.5") · https://letsbebesties.com/products/butter-your-pancakes-wanda-viola-artist-mahjong-mat
+- **NEW VARIANT** Let's Be Besties · Red-Crowned Crane Wanda Viola Artist Mahjong Mat (mat) · Neoprene (31.5"), Neoprene (33.5") · https://letsbebesties.com/products/red-crowned-crane-wanda-viola-artist-mahjong-mat
+- **NEW VARIANT** Let's Be Besties · Jewel Tone Western Rug Wanda Viola Artist Mahjong Mat (mat) · Neoprene (31.5"), Neoprene (33.5") · https://letsbebesties.com/products/jewel-tone-western-rug-wanda-viola-artist-mahjong-mat
+- **NEW VARIANT** Let's Be Besties · Jewel Tone Rug Wanda Viola Artist Mahjong Mat (mat) · Neoprene (31.5"), Neoprene (33.5") · https://letsbebesties.com/products/jewel-tone-rug-wanda-viola-artist-mahjong-mat
+- **NEW VARIANT** Let's Be Besties · Koi Fish Wanda Viola Artist Mahjong Mat (mat) · Neoprene (31.5"), Neoprene (33.5") · https://letsbebesties.com/products/koi-fish-wanda-viola-artist-mahjong-mat
+- **NEW VARIANT** Let's Be Besties · Pickleball Wanda Viola Artist Mahjong Mat (mat) · Neoprene (31.5"), Neoprene (33.5") · https://letsbebesties.com/products/pickleball-wanda-viola-artist-mahjong-mat
+- **NEW VARIANT** Let's Be Besties · Octopus Wanda Viola Artist Mahjong Mat (mat) · Neoprene (31.5"), Neoprene (33.5") · https://letsbebesties.com/products/octopus-wanda-viola-artist-mahjong-mat
+- **NEW VARIANT** Let's Be Besties · Eiffel Tower Wanda Viola Artist Mahjong Mat (mat) · Neoprene (31.5"), Neoprene (33.5") · https://letsbebesties.com/products/eiffel-tower-wanda-viola-artist-mahjong-mat
+- **NEW VARIANT** Let's Be Besties · Chinoiserie Plates Wanda Viola Artist Mahjong Mat (mat) · Neoprene (31.5"), Neoprene (33.5") · https://letsbebesties.com/products/chinoiserie-plates-wanda-viola-artist-mahjong-mat
+- **NEW VARIANT** Let's Be Besties · Fall Pheasant Wanda Viola Artist Mahjong Mat (mat) · Neoprene (31.5"), Neoprene (33.5") · https://letsbebesties.com/products/fall-pheasant-wanda-viola-artist-mahjong-mat
+- **NEW VARIANT** Let's Be Besties · Dopamine Rug Simple Center Wanda Viola Artist Mahjong Mat (mat) · Neoprene (31.5"), Neoprene (33.5") · https://letsbebesties.com/products/dopamine-rug-simple-center-wanda-viola-artist-mahjong-mat
+- **NEW VARIANT** Let's Be Besties · Chinoiserie Peacock Wanda Viola Artist Mahjong Mat (mat) · Neoprene (31.5"), Neoprene (33.5") · https://letsbebesties.com/products/chinoiserie-peacock-wanda-viola-artist-mahjong-mat
+- **NEW VARIANT** Let's Be Besties · Christmas Leopard Wanda Viola Artist Mahjong Mat (mat) · Neoprene (31.5"), Neoprene (33.5") · https://letsbebesties.com/products/christmas-leopard-wanda-viola-artist-mahjong-mat
+- **NEW VARIANT** Let's Be Besties · Chinoiserie Pagoda Wanda Viola Artist Mahjong Mat (mat) · Neoprene (31.5"), Neoprene (33.5") · https://letsbebesties.com/products/chinoiserie-pagoda-wanda-viola-artist-mahjong-mat
+- **NEW VARIANT** Let's Be Besties · Chinoiserie Tiger Wanda Viola Artist Mahjong Mat (mat) · Neoprene (31.5"), Neoprene (33.5") · https://letsbebesties.com/products/chinoiserie-tiger-wanda-viola-artist-mahjong-mat
+- **NEW VARIANT** Let's Be Besties · Boho Rug Wanda Viola  Artist Mahjong Mat (mat) · Neoprene (31.5"), Neoprene (33.5") · https://letsbebesties.com/products/boho-rug-wanda-viola-artist-mahjong-mat
+- **NEW VARIANT** Let's Be Besties · Chinoiserie Dragonfly Wanda Viola Artist Mahjong Mat (mat) · Neoprene (31.5"), Neoprene (33.5") · https://letsbebesties.com/products/chinoiserie-dragonfly-wanda-viola
+- **NEW VARIANT** Let's Be Besties · Chinoiserie Christmas Tree Wanda Viola Artist Mahjong Mat (mat) · Neoprene (31.5"), Neoprene (33.5") · https://letsbebesties.com/products/chinoiserie-christmas-tree-wanda-viola
+- **NEW VARIANT** Let's Be Besties · Tennis Raquets Wanda Viola Artist Mahjong Mat (mat) · Neoprene (31.5"), Neoprene (33.5") · https://letsbebesties.com/products/tennis-raquets-wanda-viola-artist-mahjong-mat
+- **NEW VARIANT** Let's Be Besties · Cavalier King Charles Spaniel Wanda Viola Artist Mahjong Mat (mat) · Neoprene (31.5"), Neoprene (33.5") · https://letsbebesties.com/products/cavalier-king-charles-spaniel-wanda-viola-artist-mahjong-mat
+- **NEW VARIANT** Let's Be Besties · Barn Owl Wanda Viola Artist Mahjong Mat (mat) · Neoprene (31.5"), Neoprene (33.5") · https://letsbebesties.com/products/barn-owl-wanda-viola-mahjong-mat
+- **NEW VARIANT** Let's Be Besties · Dopamine Rug Wanda Viola Artist Mahjong Mat (mat) · Neoprene (31.5"), Neoprene (33.5") · https://letsbebesties.com/products/dopamine-rug-wanda-viola-artist-mahjong-mat
 
 ## Created/published in the last 7 days (tiles, mats, racks)
 - 2026-12-19 · Let's Mahj On · Girly Bar Cart-Mahjong Mat (mat) · available · https://www.letsmahj-on.com/products/girly-bar-cart-mahjong-mat
@@ -84,14 +146,12 @@
 - 2026-12-13 · Splash of Color · Paws And Pearls Dog Prints Extended Mahjong Rack Set of 4  Scalloped Magnetic Tile Pusher (rack) · available · https://splashofcolorco.com/products/paws-and-pearls-dog-prints-extended-mahjong-rack-set-of-4-scalloped-magnetic-tile-pusher
 - 2026-12-13 · Splash of Color · Cavalier King Charles Spaniel Posh And Pearls Mahjong Mat Sleek Surface (mat) · available · https://splashofcolorco.com/products/cavalier-king-charles-spaniel-posh-and-pearls-mahjong-mat-sleek-surface
 - 2026-12-13 · Splash of Color · Cavalier King Charles Spaniel Posh And Pearls Engraved American Mahjong Tiles  4 Layer (tiles) · available · https://splashofcolorco.com/products/cavalier-king-charles-spaniel-posh-and-pearls-engraved-american-mahjong-tiles-4-layer
-- 2026-12-13 · Splash of Color · Mademoiselle Frenchie Tea, Tiles & Pearls Mahjong  French Bulldog Engraved American Mahjong Tiles  4 Layer (tiles) · available · https://splashofcolorco.com/products/mademoiselle-frenchie-tea-tiles-pearls-mahjong-french-bulldog-engraved-american-mahjong-tiles-4-layer
-- 2026-12-13 · Splash of Color · Mademoiselle Frenchie Tea, Tiles & Pearls Mahjong Mat Sleek Surface (mat) · available · https://splashofcolorco.com/products/mademoiselle-frenchie-tea-tiles-pearls-mahjong-mat-sleek-surface
 
 ## Stores
 - amahjline.com: ok 37 products
 - birdandbamboo.com: ok 65 products
 - birdbamtiles.com: ok 21 products
-- brittmillsdesign.com: ok 808 products
+- brittmillsdesign.com: ok 810 products
 - lemondropmahjongco.com: ok 22 products
 - letsbebesties.com: ok 843 products
 - mahjandvine.com: ok 22 products

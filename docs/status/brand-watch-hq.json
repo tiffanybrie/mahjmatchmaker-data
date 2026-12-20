@@ -637,14 +637,14 @@
   {
    "partner": true,
    "urgency": "NOW",
-   "found": "2026-12-20T09:35",
+   "found": "2026-12-20T13:30",
    "date": "2026-12-20",
    "day": "Sun 12/20",
-   "time": "LIVE now (back in stock Sun 12/20 morning)",
+   "time": "Back in stock Sun 12/20 morning; sold out again by 1:30pm ET",
    "brand": "Mahj Mood",
    "tag": "tiles",
    "restock": true,
-   "what": "The Mauve-Blush tile set from the Radiant Mood collection ($390) is back in stock.",
+   "what": "The Mauve-Blush tile set from the Radiant Mood collection ($390) came back in stock Sunday morning and is sold out again as of 1:30pm ET.",
    "buy": "https://mahjmood.com/products/mauve-blush-tiles",
    "url": "https://mahjmood.com/products/mauve-blush-tiles",
    "img": "https://cdn.shopify.com/s/files/1/0944/7712/3887/files/4E22BD7B-32E4-43AB-A666-52BC4EB366BD.jpg?v=1779842815",
@@ -1692,7 +1692,24 @@
    "partner": true,
    "approved": null,
    "tag": "sale",
-   "what": "Three Grateful Dead x Bespoke double-sided mats (We Are Everywhere, Tie Dye Dream, Sunshine to Starlight) are marked down to $65, were $80.",
+   "what": "Three Double the Fun double-sided mats (Table Talk, Floral and Year of the Horse Bubblegum) are marked down to $90, were $130.",
+   "day": "Sun 12/20",
+   "time": "On the store now",
+   "date": "2026-12-20",
+   "found": "2026-12-20T13:35",
+   "urgency": "NOW",
+   "source": "store price drop",
+   "source_kind": "store",
+   "nocode": true,
+   "buy": "https://www.bespokemahjong.com/products/double-sided-mat-double-the-fun-girl-talk-mat-copy",
+   "img": "https://cdn.shopify.com/s/files/1/0837/2142/1083/files/Untitled_1500x1500px_69.png?v=1781558822"
+  },
+  {
+   "brand": "Bespoke Mahjong",
+   "partner": true,
+   "approved": null,
+   "tag": "sale",
+   "what": "Three Grateful Dead x Bespoke double-sided mats (Skull, Tie Dye Dream and Sunshine to Starlight) are marked down to $65, were $80.",
    "day": "Sun 12/20",
    "time": "On the store now",
    "date": "2026-12-20",
@@ -1919,7 +1936,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-20T09:36",
+ "updated": "2026-12-20T13:40",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
@@ -1937,6 +1954,15 @@
  ],
  "_order_note": "`order` (Nov 22 2026) sorts brand cards inside a section, low first; items without it are 50 and keep the builder's usual order. Black Friday: 11-19 = MAHJMATCH works on top of the sale, 21-29 = not confirmed yet, 31-39 = the brand has no working MAHJMATCH code yet, 90 = the sale does not stack with MAHJMATCH (bottom). Give every new Black Friday item one of these.",
  "auto": [
+  {
+   "date": "2026-12-20",
+   "brand": "Averill",
+   "partner": true,
+   "kind": "sale",
+   "what": "🎄 30% off our Christmas Mahjong Gift Set! Now $133, down from $189.99.\n\nOn our tiles, a drum major and a drummer in feathered hats lead the Christmas parade dow",
+   "url": "https://www.instagram.com/p/DhLTTQtlKSb/",
+   "src": "instagram"
+  },
   {
    "date": "2026-12-19",
    "brand": "Mahjong by SI",
@@ -2235,7 +2261,7 @@
    "brand": "Splash of Color",
    "partner": true,
    "kind": "launch",
-   "what": "5 new listings: Paws And Pearls Dog Prints Extended Mahjong Rack Set of 4  Scalloped Magnetic Tile Pusher; Cavalier King Charles Spaniel Posh And Pearls Mahjong Mat Sleek Surface; Cavalier King Charles Spaniel Posh And Pearls Engraved American Mahjong Tiles  4 Layer; Mademoiselle Frenchie Tea, Tiles & Pearls Mahjong  French Bulldog Engraved American Mahjong Tiles  4 Layer …",
+   "what": "3 new listings: Paws And Pearls Dog Prints Extended Mahjong Rack Set of 4  Scalloped Magnetic Tile Pusher; Cavalier King Charles Spaniel Posh And Pearls Mahjong Mat Sleek Surface; Cavalier King Charles Spaniel Posh And Pearls Engraved American Mahjong Tiles  4 Layer",
    "url": "https://splashofcolorco.com/products/paws-and-pearls-dog-prints-extended-mahjong-rack-set-of-4-scalloped-magnetic-tile-pusher",
    "src": "store"
   }
@@ -2251,9 +2277,9 @@
   "Bougie Mahjong",
   "Piper Chase Studios"
  ],
- "updatedAt": "2026-12-20T14:26:18+00:00",
+ "updatedAt": "2026-12-20T18:27:38+00:00",
  "sources": {
-  "store_run": "2026-12-20T14:24:28+00:00",
-  "ig_run": "2026-12-20T14:26:17.427888+00:00"
+  "store_run": "2026-12-20T18:24:29+00:00",
+  "ig_run": "2026-12-20T18:27:36.000898+00:00"
  }
 }
