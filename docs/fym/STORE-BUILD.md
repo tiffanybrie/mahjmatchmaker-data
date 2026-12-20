@@ -55,3 +55,10 @@ Design: docs/fym/MY-COLLECTION-SPEC.md section 7, plus Main's Dec 19 9:20pm hard
 - With dl.google.com allowed in this environment's network: install the Android SDK, `npx cap add android`, and build a signed-debug APK to test on an emulator.
 - Write the iOS project files (`npx cap add ios`) for the Mac/cloud build.
 - Write the Play and App Store listing text and the screenshots.
+
+## Status Dec 20 2026 5:10am ET (rebuild)
+- Slices 1 and 2 are live (1.25.32, 1.25.33; current web app 1.25.35), so slice 3 started.
+- Android: built here. `app/store/android` (Capacitor 7, compileSdk 35, JDK 21) -> app-debug.apk, 4.0 MB, package com.mahjmatchmaker.findyourmatch, label "Find Your Mat-ch", permission INTERNET only. Inside: assets/public/index.html (4.4 KB shell) and nothing product-related; the catalog comes from live.json at every open and is cached for offline (Main 9:20pm requirement). Rebuild: `cd app/store && npm ci && echo sdk.dir=$ANDROID_HOME > android/local.properties && npx cap sync android && (cd android && ./gradlew assembleDebug)`.
+- Not run on a device or emulator: this cloud machine has no hardware acceleration for the emulator. The same shell was tested in Chromium online, and offline with the catalog hosts blocked: it opens the cached app, 0 errors.
+- iOS: `app/store/ios` generated, with the camera and photo-library strings in Info.plist. Building needs a Mac with Xcode (or a cloud Mac build) and an Apple Developer membership.
+- Still needed before a store listing (the only things left; none is code): Apple Developer membership ($99/yr), Google Play developer account ($25 once), a Mac or a cloud iOS build service, a release signing key for Play (generated at listing time), and running app/store/supabase/delete_my_account.sql once in Supabase (or a Supabase token for this session) so "Delete my account and photos" also deletes the account (Apple 5.1.1(v)). Until then the app's delete removes the collection, photos and saved data and signs out.
