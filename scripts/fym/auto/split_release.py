@@ -15,7 +15,7 @@ import os, sys, json, re, shutil, datetime
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import *
 
-step = sys.argv[1]; assert step in ('step1', 'step2', 'step4', 'coll1', 'coll1b', 'coll2', 'ux1', 'r35', 'ack'), 'unknown step'
+step = sys.argv[1]; assert step in ('step1', 'step2', 'step4', 'coll1', 'coll1b', 'coll2', 'ux1', 'r35', 'lock', 'ack'), 'unknown step'
 # A collection build stops when Main's design or a newer FOR-REBUILD section arrived since the builder last read them
 # (Dec 19: the 5:40pm spec was missed and 1.25.31 shipped without its slice-1 parts). config/fym-collection-ack.json
 import hashlib
@@ -66,6 +66,9 @@ if step == 'r35':
     if _twm: print('TILE WIDTHS MISSING (own brand sells short racks):', _twm); sys.exit(6)
     h, OASIS, _om = oasis_album.apply(h); oasis_album.lock(_om, OASIS.get('tile_lock')); print('OASIS', json.dumps(OASIS, ensure_ascii=False))
     from fym_ux.patch import ux1; h = ux1(h)   # keeps the UX1 block last, as in 1.25.34
+if step == 'lock':
+    # RACK LOCK (Tiffany Dec 20 11:07am + 11:15am via Main, FOR-REBUILD 11:10am/11:16am): fym_ux/patch.py LOCK + ux1.js lock line
+    from fym_ux.patch import ux1; h = ux1(h)
 if step == 'ux1':
     # Main Dec 19 9:55pm (Oasis album live -> FYM) + 10:45pm (UX list items 1 and 3)
     # Dec 20: FYM_NO_OASIS=1 builds UX 1+3 alone (1.25.34: the Oasis wiring grew gate [60] by 30 picks-off rack-order lines; it waits
@@ -78,12 +81,12 @@ open(OUT + '/index.html', 'w', encoding='utf-8').write(h)
 sys.path.insert(0, REPO + 'builder'); import fym_rksplit
 fym_rksplit.split(OUT)
 assert fym_rksplit.check(OUT)
-if step in ('step2', 'step4', 'coll1', 'coll1b', 'coll2', 'ux1', 'r35'):
+if step in ('step2', 'step4', 'coll1', 'coll1b', 'coll2', 'ux1', 'r35', 'lock'):
     fym_dsplit.split(OUT); assert fym_dsplit.check(OUT)
 st = state(); st.update(live=LIVEV, live_index=LJ['index'], built=NEWV, folder=FOLD, tag=TAG, pin=PIN, raw=RAW,
                         built_at=now().isoformat(timespec='seconds'))
 save_state(st)
-LBL = {'step1': 'split step 1: rankings by tile set', 'step2': 'split step 2: catalog by brand + search index', 'step4': 'split step 4: its own small home', 'coll1': 'My collection, slice 1: I own this', 'coll1b': 'My collection, slice 1 part 2: three positions, Got it!, New for my tiles', 'coll2': 'My collection, slice 2: add your own', 'ux1': 'Racks named on the table, one name per action' + ('' if os.environ.get('FYM_NO_OASIS') == '1' else ', Oasis album'), 'r35': 'Oasis album, every brand\u2019s own racks back near the top'}[step]
+LBL = {'step1': 'split step 1: rankings by tile set', 'step2': 'split step 2: catalog by brand + search index', 'step4': 'split step 4: its own small home', 'coll1': 'My collection, slice 1: I own this', 'coll1b': 'My collection, slice 1 part 2: three positions, Got it!, New for my tiles', 'coll2': 'My collection, slice 2: add your own', 'ux1': 'Racks named on the table, one name per action' + ('' if os.environ.get('FYM_NO_OASIS') == '1' else ', Oasis album'), 'r35': 'Oasis album, every brand\u2019s own racks back near the top', 'lock': 'Rack lock: the rack you pick stays on every mat'}[step]
 SUM1 = {'version': NEWV, 'previous': LIVEV, 'date': now().date().isoformat(), 'kind': 'split', 'label': 'split step 1: rankings by tile set',
        'added': [], 'stock': [], 'held': [], 'rejected': [], 'counts': {},
        'notes': ['Loads faster: picking a tile set now downloads that set\'s mat order only (about 6 KB) instead of every set\'s (1.9 MB); picking a mat downloads one small file (about 20 KB).'],
@@ -121,7 +124,7 @@ if step == 'coll2':
         'Your own piece works everywhere a catalog piece does: Table view, Up close, Aerial, the match card, and matching (your mat ranks tile sets by colour; your tiles rank mats).',
         'On the match card your own piece says "In my collection", never Shop.'],
         row='MY COLLECTION SLICE 2 (FOR-REBUILD Dec 19 5:26pm/5:32pm): builder/fym_collection/coll2.js/css via patch.py slice2: IndexedDB fym_mine (photos on device only), crop + client downscale (1200/320 px, 30 MB cap), palette with the catalog colour code (tilerank_v118 family/score_set port), items injected as u:<id> mats/racks and u-<id> tile sets so every view, the card and matching use them. Account photo sync not in this slice.')
-if step.startswith('coll') or step in ('ux1', 'r35'):
+if step.startswith('coll') or step in ('ux1', 'r35', 'lock'):
     # Dec 20 (audit: twice the gate's node checks crashed on browser-only code in the collection block): run the gate's node
     # page check on this build now, so a load-time crash stops here instead of at the gate.
     import tempfile, subprocess, shutil, fym_fastload
@@ -144,6 +147,12 @@ if step.startswith('coll') or step in ('ux1', 'r35'):
     _ml = [x for x in _mc.stdout.splitlines() if x.startswith('MAKECARD')]
     print(_ml[-1][:600] if _ml else 'MAKECARD no output: ' + _mc.stderr[-300:])
     if _mc.returncode != 0: sys.exit(5)
+    # Dec 20 rack lock (Tiffany 11:07am): every build that carries it really locks, swipes, unlocks and uses Use my racks
+    if 'R2LOCKINFO' in open(OUT + '/index.html', encoding='utf-8').read():
+        _rl = subprocess.run(['python3', REPO + 'scripts/fym/auto/qa_racklock.py', OUT, os.environ.get('FYM_FSP', '/tmp/fymfsp')], capture_output=True, text=True, timeout=900)
+        _rll = [x for x in _rl.stdout.splitlines() if x.startswith('RACKLOCK')]
+        print(_rll[-1][:600] if _rll else 'RACKLOCK no output: ' + _rl.stderr[-300:])
+        if _rl.returncode != 0: sys.exit(7)
 if step == 'ux1':
     SUM1.update(kind='feature', label=LBL, notes=[
         'Table view names the racks it draws, brand and all, right under the mat: "Racks shown: Oh My Mahjong Pink Quartz · Change". The Racks step says the brand too.',
@@ -156,5 +165,11 @@ if step == 'r35':
         f'Every tile set now knows its tile size ({(TW or {}).get("set", 0)} sets added from each maker\u2019s product page): Oh My Mahjong, Sweet Jojo, Bam! Let\u2019s Mahjong, Virora and Yellow Mountain sets no longer push their own racks to the back as \u201ctoo short\u201d.',
         'Adding your own photo to My collection now turns My collection On the first time, the same as tapping + Mine.'],
         row='OASIS ALBUM (Main Dec 19 9:55pm, held out of 1.25.34) via builder/fym_fix_dec20/oasis_album.py (manifest order, hidden listings -> their design card, locks sets.oasis.m + tiles album photo); TILE WIDTHS via builder/fym_fix_dec20/tile_widths.py from config/fym-rack-fit-nov01.json (42 rows from product pages Dec 20; gate [180]); COLL2 re-applied (own piece -> On; app mode; delete account rpc).')
+if step == 'lock':
+    SUM1.update(kind='feature', label=LBL, notes=[
+        'Pick a rack with Change and it stays on every next mat in the swipe: the line under the mat reads "Rack locked" with an Unlock tap. Unlock and each mat gets its own best rack again (Tiffany Dec 20).',
+        'Use my racks opens every rack in your My collection, with photos; tap one to lock it. It never picks among your racks for you.',
+        'A locked rack that is too short for the tile set stays on the table and the card says "Too short for this tile set". Changing tile sets clears the lock.'],
+        row='RACK LOCK (Tiffany Dec 20 11:07am + 11:15am via Main FOR-REBUILD): builder/fym_ux/patch.py LOCK (pickRack returns S.rlock for its tile set; swapRack sets it; R2LOCKINFO/R2UNLOCK/R2LOCK) + ux1.js (Rack locked line, Unlock, Use my racks sheet from OWN r: items, too-short note, cleared on tile set change).')
 jsave(WORK + '/summary.json', SUM1, indent=1)
 print(f'SPLIT BUILT {NEWV} in {OUT} (live {LIVEV}); next: gate.sh, qa.py, independent QA, publish.py')

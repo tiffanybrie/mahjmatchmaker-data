@@ -1,3 +1,15 @@
 .scard .meta .tx small.rksh{display:block;margin-top:3px;font:600 12px/1.35 var(--body);color:var(--mute);white-space:normal;overflow:visible;text-overflow:clip}
 .scard .meta .tx small.rksh .rkn{color:var(--ink,#1f2a44);font-weight:700;white-space:normal}
 .scard .meta .tx small.rksh .rkchg{border:0;background:none;padding:0 0 0 4px;font:700 12px var(--body);color:#2f7f7a;text-decoration:underline;cursor:pointer;white-space:nowrap}
+.scard .meta .tx small.rksh .rklk{color:var(--ink,#1f2a44);font-weight:700}
+.scard .meta .tx small.rksh .rkshort{display:block;color:#b4232a;font-weight:700;white-space:normal;overflow:visible;text-overflow:clip}
+#rkmine{position:fixed;inset:0;z-index:2147483000;background:rgba(20,24,40,.45);display:flex;align-items:flex-end;justify-content:center}
+#rkmine .rkmb{background:#fff;width:100%;max-width:560px;max-height:80vh;overflow:auto;border-radius:16px 16px 0 0;padding:14px 14px 22px}
+#rkmine .rkmh{display:flex;align-items:baseline;gap:8px;margin-bottom:10px;font:600 13px/1.3 var(--body);color:var(--mute)}
+#rkmine .rkmh b{font-size:16px;color:var(--ink,#1f2a44)}
+#rkmine .rkmh button{margin-left:auto;border:0;background:none;font-size:18px;cursor:pointer;min-width:44px;min-height:44px}
+#rkmine .rkml{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px}
+#rkmine .rkmi{display:flex;flex-direction:column;gap:6px;border:1px solid #e3e0d8;border-radius:10px;background:#fff;padding:8px;cursor:pointer;text-align:left;font:600 12px/1.3 var(--body);color:var(--ink,#1f2a44);min-height:44px}
+#rkmine .rkmi img{width:100%;height:56px;object-fit:contain}
+#rkmine .rkmi.off{opacity:.55;cursor:default}
+#rkmine .rkmi.off em{font-style:normal;font-weight:600;color:var(--mute)}

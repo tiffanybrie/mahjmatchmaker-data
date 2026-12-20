@@ -35,8 +35,21 @@ TEXT = [
 ]
 
 
+# RACK LOCK (Tiffany Dec 20 11:07am + 11:15am via Main, FOR-REBUILD): a Change pick locks the rack for the rest of the swipe on that
+# tile set until Unlock; too short stays and says so; Use my racks (ux1.js) locks any rack in My collection.
+LOCK = [
+    ("function pickRack(s,mat){if(S.rstage&&mat===S.fav){",
+     "function pickRack(s,mat){if(S.rstage&&mat===S.fav){const p=(S.rpick||[]).find(k=>rackTV(k,s));if(p)return p}/*RLOCK (QA HOLD 1.25.37: the Racks-step pick on the chosen mat wins over the lock)*/if(S.rlock&&s&&S.rlock.t===s.slug&&R[S.rlock.k]&&rackTV(S.rlock.k,s))return S.rlock.k;if(S.rstage&&mat===S.fav){"),
+    ("TV.rack=k;TV.rackKey=(s?s.slug:'')+'|'+(S.fav||window.R2SHOWNMAT&&window.R2SHOWNMAT()||S.dmat||'');",
+     "TV.rack=k;S.rlock=s?{t:s.slug,k:k}:null;/*RLOCK*/TV.rackKey=(s?s.slug:'')+'|'+(S.fav||window.R2SHOWNMAT&&window.R2SHOWNMAT()||S.dmat||'');"),
+    ("window.R2AUTORACK=(slug,mat)=>{",
+     "window.R2LOCKINFO=()=>{const s=curSet(),L=S.rlock;if(!L||!s||L.t!==s.slug||!R[L.k])return null;return {k:L.k,short:!fits(L.k,s)}};window.R2UNLOCK=()=>{S.rlock=null;TV.rack=null;TV.rackKey='';pass(true);try{syncAdj()}catch(e){}};window.R2LOCK=k=>{if(!swapRack(k))return false;save();pass(true);try{syncAdj()}catch(e){}return true};window.R2AUTORACK=(slug,mat)=>{"),
+]
+
+
 def ux1(h):
     for a, b in TEXT: h = once(h, a, b)
+    for a, b in LOCK: h = once(h, a, b)
     r = lambda n: open(os.path.join(HERE, n), encoding='utf-8').read()
     return block(h, 'UX1', r('ux1.css'), r('ux1.js'))
 
