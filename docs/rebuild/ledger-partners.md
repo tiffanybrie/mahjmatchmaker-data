@@ -1,6 +1,6 @@
 # Partner ledger (rebuild step 3)
 
-Generated 2026-12-20 10:09Z from the live hub (46 code pages) plus pipeline brands. `?` = not read.
+Generated 2026-12-20 14:24Z from the live hub (46 code pages) plus pipeline brands. `?` = not read.
 
 | Brand | Page | Live | Code on page | Verified line | FAQ date | Agree | Last payout row |
 |---|---|---|---|---|---|---|---|
