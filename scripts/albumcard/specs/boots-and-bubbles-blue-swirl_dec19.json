@@ -8,19 +8,21 @@
  "mats": [
   {
    "group": "picks",
-   "name": "Boots & Bubbles – Soft Blue",
-   "brand": "Bam Bird Boutique",
-   "img": "assets/albums/boots-and-bubbles-blue-swirl/mats/bam-bird-boutique-boots-bubbles-soft-blue.jpg",
-   "why": "Bam Bird's own Boots & Bubbles mat in soft blue: the same boots and blossoms, in the same periwinkle as the swirl backs.",
+   "name": "Quinn",
+   "brand": "Britt Mills",
+   "img": "assets/albums/boots-and-bubbles-blue-swirl/mats/britt-mills-quinn.jpg",
+   "why": "From Tiles & Tablescapes: suggested for Boots & Bubbles (colour not stated).",
    "retired": false,
-   "fym": "www.bambirdboutique.com/boots-bubbles-neoprene-mahjong-mat?v=52766508056885",
-   "lowres": true,
+   "fym": "brittmillsdesign.com/quinn-britt-mills-mahjong-mat",
+   "lowres": false,
    "holiday": false,
    "partner": true,
    "px": [
-    320,
-    318
-   ]
+    1200,
+    1200
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight",
+   "tnt": true
   },
   {
    "group": "picks",
@@ -348,22 +350,6 @@
   },
   {
    "group": "picks",
-   "name": "Seabee Avenue Monstera Plant Mat",
-   "brand": "Middle & Main Mahjong",
-   "img": "assets/albums/boots-and-bubbles-blue-swirl/mats/middle-main-mahjong-seabee-avenue-monstera-plant-mat.jpg",
-   "why": "Mint monstera leaves: the green of the bams, cool beside the blue.",
-   "retired": false,
-   "fym": "www.middleandmainmahjong.com/martha-mae-vintage-quilt-pattern-mat-copy",
-   "lowres": false,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    1197,
-    1200
-   ]
-  },
-  {
-   "group": "picks",
    "name": "Sage Green Crocodile Print",
    "brand": "YOLO Mahjong",
    "img": "assets/albums/boots-and-bubbles-blue-swirl/mats/yolo-mahjong-sage-green-crocodile-print.jpg",
@@ -466,22 +452,6 @@
   },
   {
    "group": "picks",
-   "name": "Prism Pink",
-   "brand": "My Fair Mahjong",
-   "img": "assets/albums/boots-and-bubbles-blue-swirl/mats/my-fair-mahjong-prism-pink.jpg",
-   "why": "Pink centre in a hot pink geometric border: all pink, so the blue backs stand out.",
-   "retired": false,
-   "fym": "myfairmahjong.com/mahjong-mat-prism-33-x-33?v=50899700351287",
-   "lowres": true,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    512,
-    511
-   ]
-  },
-  {
-   "group": "picks",
    "name": "Playing For Keeps",
    "brand": "Mahj Mood",
    "img": "assets/albums/boots-and-bubbles-blue-swirl/mats/mahj-mood-playing-for-keeps.jpg",
@@ -529,6 +499,91 @@
     1128,
     1128
    ]
+  },
+  {
+   "group": "picks",
+   "name": "Garden Party – Bluebell",
+   "brand": "My Fair Mahjong",
+   "img": "assets/albums/boots-and-bubbles-blue-swirl/mats/my-fair-mahjong-garden-party-bluebell.jpg",
+   "why": "Periwinkle scallop frame with an aqua centre: the blue swirl colours.",
+   "retired": false,
+   "fym": "myfairmahjong.com/mat-garden-party-bluebell",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    864,
+    864
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
+  },
+  {
+   "group": "picks",
+   "name": "Darjeeling",
+   "brand": "Oh My Mahjong",
+   "img": "assets/albums/boots-and-bubbles-blue-swirl/mats/oh-my-mahjong-darjeeling.jpg",
+   "why": "Periwinkle and green chinoiserie with pink accents.",
+   "retired": true,
+   "fym": "www.ohmymahjong.com/darjeeling-mat-w-tube",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1191,
+    1200
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
+  },
+  {
+   "group": "picks",
+   "name": "Flirty Leopards Mat - Cobalt Blue",
+   "brand": "Bespoke Mahjong",
+   "img": "assets/albums/boots-and-bubbles-blue-swirl/mats/bespoke-mahjong-flirty-leopards-mat-cobalt-blue.jpg",
+   "why": "Periwinkle-blue ground with pink leopards.",
+   "retired": false,
+   "fym": "www.bespokemahjong.com/cobalt-blue-leopard-game-mat",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    640,
+    638
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
+  },
+  {
+   "group": "picks",
+   "name": "Alys",
+   "brand": "Oh My Mahjong",
+   "img": "assets/albums/boots-and-bubbles-blue-swirl/mats/oh-my-mahjong-alys.jpg",
+   "why": "Sky blue and green with pink florals.",
+   "retired": false,
+   "fym": "www.ohmymahjong.com/lily-mat-in-tube-copy",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    640,
+    631
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
+  },
+  {
+   "group": "picks",
+   "name": "Bandana – Holiday Green/Pink accents",
+   "brand": "Bam Bird Boutique",
+   "img": "assets/albums/boots-and-bubbles-blue-swirl/mats/bam-bird-boutique-bandana-holiday-green-pink-accents.jpg",
+   "why": "Holiday: Bam Bird green bandana with pink accents.",
+   "retired": false,
+   "fym": "www.bambirdboutique.com/bandana-neoprene-mahjong-mat?v=53345465237813",
+   "lowres": false,
+   "holiday": true,
+   "partner": true,
+   "px": [
+    1196,
+    1200
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
   },
   {
    "group": "holiday",
