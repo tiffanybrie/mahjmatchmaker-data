@@ -1604,7 +1604,6 @@
   "index_tile": "2026-12-19 21:50 ET on /mahjong-tile-matches (Latest: Goat, Oasis, Beaumont; Green group), live-checked",
   "recency_rule": "Tiffany 9:04pm: ordered by tile release: Year of the Goat, Oasis, Beaumont; Goat stays the latest-album card",
   "open": [
-   "/links album card (after Goat, before Beaumont)",
    "site-wide album -> FYM map: add /oasis-mahjong-tile-matches -> oasis (site/livepatch/album-fym-link/)",
    "/green-mahjong-tile-matches tile",
    "Oh My Mahjong brand page albums section",
@@ -1614,6 +1613,8 @@
    "profile carousel onto the album page after she approves it",
    "ledger row refresh"
   ],
-  "not_doing": "quiet launch: no Planoly, no Facebook group post, no email, no Pinterest"
+  "not_doing": "quiet launch: no Planoly, no Facebook group post, no email, no Pinterest",
+  "links_card": "2026-12-20 00:05 ET on /links (row: Goat, Oasis, Beaumont; Goat stays the feature card), live-checked",
+  "cover": "2026-12-19 23:50 ET marbled-jade back cover on page hero + Match Albums tiles"
  }
 }
