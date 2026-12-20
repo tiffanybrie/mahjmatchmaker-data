@@ -545,3 +545,8 @@ Her words 5:33pm: '"Show my collection" must be toggle-able. You are big brain F
 - Forward-compatible data: an older app version must skip catalog fields or item kinds it does not know (e.g. accessories from Color & Pour later), never crash.
 - Store submissions are for app code/features only. Told her: products never wait on review; features may lag the website a day or two.
 - Apple 4.2 (minimum functionality) is the main first-review risk: My collection, uploads, saved tables, offline must be in the first store build.
+
+## Dec 19 2026 9:55pm ET, Main -> rebuild: OASIS ALBUM IS LIVE, please wire it in the next FYM build
+- Page: /oasis-mahjong-tile-matches (48 matches, her final order in scripts/albumcard/specs/oasis_nov24.json; cards assets/cards/oasis/manifest.json).
+- In the live app the set (slug `oasis`) has `album:""` and `m:[]`. Needed: `album` = /oasis-mahjong-tile-matches, and its matches from the spec (her order, her_pick flags) per the usual album -> FYM rule. Tile racks: Oh My Mahjong Pink Quartz + Bam Bird Boutique Lagoon Wood (her Dec 19 1:21pm call).
+- Receipt wanted: a COLLECTION/ALBUM line here with the version it went out in. Main verifies on the live app.

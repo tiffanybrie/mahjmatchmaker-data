@@ -3,7 +3,7 @@
  "set": "oasis",
  "name": "Oasis",
  "brand": "Oh My Mahjong",
- "status": "REVIEW PAGE ROUND 4 SENT Sat Dec 19 8:47pm ET (48 cards: 6 holiday adds mocked up, Prism Pink back, 2 out) https://claude.ai/artifact/P4kGbWbP8yx4BdtfMGLgyk; waiting on her Done",
+ "status": "LIVE (quiet launch) Sat Dec 19 2026 9:34pm ET: https://www.mahjmatchmaker.com/oasis-mahjong-tile-matches (48 matches, 19 brands, block @d0a72268, builder site/livepatch/oasis-album-dec19/build_block.py). Her 8:55pm: final, quiet launch, she posts all social herself from the HQ Social tab.",
  "slot_hint": "OMM drop Mon Nov 30 2026 10am CT (with the Starling mat); album staged hidden before then",
  "pair_mat": "Starling (Oh My Mahjong, launches with Oasis)",
  "tile_photo": {
@@ -1598,5 +1598,22 @@
   "round": 4,
   "url": "https://claude.ai/artifact/P4kGbWbP8yx4BdtfMGLgyk",
   "version": 134
+ },
+ "launch": {
+  "page_live": "2026-12-19 21:34 ET, live-checked at phone width (56 images, 0 errors, flip opens)",
+  "index_tile": "2026-12-19 21:50 ET on /mahjong-tile-matches (Latest: Goat, Oasis, Beaumont; Green group), live-checked",
+  "recency_rule": "Tiffany 9:04pm: ordered by tile release: Year of the Goat, Oasis, Beaumont; Goat stays the latest-album card",
+  "open": [
+   "/links album card (after Goat, before Beaumont)",
+   "site-wide album -> FYM map: add /oasis-mahjong-tile-matches -> oasis (site/livepatch/album-fym-link/)",
+   "/green-mahjong-tile-matches tile",
+   "Oh My Mahjong brand page albums section",
+   "FYM: set oasis album link + its matches (rebuild owns FYM builds; asked in docs/FOR-REBUILD.md)",
+   "indexing: on the waiting list",
+   "dating-profile carousel + story + middle card + reel: BLOCKED on her dating-profile wording (draft on HQ Social)",
+   "profile carousel onto the album page after she approves it",
+   "ledger row refresh"
+  ],
+  "not_doing": "quiet launch: no Planoly, no Facebook group post, no email, no Pinterest"
  }
 }
