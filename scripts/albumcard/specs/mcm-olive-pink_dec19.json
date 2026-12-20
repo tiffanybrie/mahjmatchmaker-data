@@ -24,70 +24,6 @@
   },
   {
    "group": "picks",
-   "name": "MCM – Geo Bloom- Green",
-   "brand": "Bam Bird Boutique",
-   "img": "assets/albums/mcm-olive-pink/mats/bam-bird-boutique-mcm-geo-bloom-green.jpg",
-   "why": "Bam Bird's MCM Geo Bloom in green: olive on olive, with the pink leaf accents.",
-   "retired": false,
-   "fym": "www.bambirdboutique.com/deco-neoprene-mahjong-mat-copy?v=53324522914101",
-   "lowres": true,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    363,
-    362
-   ]
-  },
-  {
-   "group": "picks",
-   "name": "MCM – Mod Geo- Blue/Pink",
-   "brand": "Bam Bird Boutique",
-   "img": "assets/albums/mcm-olive-pink/mats/bam-bird-boutique-mcm-mod-geo-blue-pink.jpg",
-   "why": "Bam Bird's MCM Mod Geo with a cobalt centre: the olive border, plus the navy from the dot tiles.",
-   "retired": false,
-   "fym": "www.bambirdboutique.com/deco-neoprene-mahjong-mat-copy?v=53324523012405",
-   "lowres": true,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    363,
-    362
-   ]
-  },
-  {
-   "group": "picks",
-   "name": "MCM – Geo Bloom- Blue",
-   "brand": "Bam Bird Boutique",
-   "img": "assets/albums/mcm-olive-pink/mats/bam-bird-boutique-mcm-geo-bloom-blue.jpg",
-   "why": "Bam Bird's MCM Geo Bloom in blue: the teal and navy on the faces, same mid-century pattern.",
-   "retired": false,
-   "fym": "www.bambirdboutique.com/deco-neoprene-mahjong-mat-copy?v=53324522946869",
-   "lowres": true,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    339,
-    341
-   ]
-  },
-  {
-   "group": "picks",
-   "name": "MCM – Mod Geo- Blue/Orange",
-   "brand": "Bam Bird Boutique",
-   "img": "assets/albums/mcm-olive-pink/mats/bam-bird-boutique-mcm-mod-geo-blue-orange.jpg",
-   "why": "Bam Bird's MCM Mod Geo in teal and orange: the faces' teal with the orange in the back motif.",
-   "retired": false,
-   "fym": "www.bambirdboutique.com/deco-neoprene-mahjong-mat-copy?v=53324522979637",
-   "lowres": true,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    368,
-    366
-   ]
-  },
-  {
-   "group": "picks",
    "name": "Fall Simply Scalloped",
    "brand": "Bam Bird Boutique",
    "img": "assets/albums/mcm-olive-pink/mats/bam-bird-boutique-fall-simply-scalloped.jpg",
@@ -320,22 +256,6 @@
   },
   {
    "group": "picks",
-   "name": "Prism Pink",
-   "brand": "My Fair Mahjong",
-   "img": "assets/albums/mcm-olive-pink/mats/my-fair-mahjong-prism-pink.jpg",
-   "why": "Pink centre in a hot pink geometric border: clean and graphic.",
-   "retired": false,
-   "fym": "myfairmahjong.com/mahjong-mat-prism-33-x-33?v=50899700351287",
-   "lowres": true,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    512,
-    511
-   ]
-  },
-  {
-   "group": "picks",
    "name": "Parquet Petal",
    "brand": "My Fair Mahjong",
    "img": "assets/albums/mcm-olive-pink/mats/my-fair-mahjong-parquet-petal.jpg",
@@ -446,22 +366,6 @@
    "px": [
     745,
     744
-   ]
-  },
-  {
-   "group": "picks",
-   "name": "Crane & Moon",
-   "brand": "YOLO Mahjong",
-   "img": "assets/albums/mcm-olive-pink/mats/yolo-mahjong-crane-moon.jpg",
-   "why": "Cranes on deep green with blush and gold: dark ground, pink and olive details.",
-   "retired": false,
-   "fym": "www.yolomahjong.com/crane-moon-mahjong-mat-floral-chinese-mahjong-table-mat-for-mahjong-set-31-5-x-31-5-inch",
-   "lowres": true,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    640,
-    633
    ]
   },
   {
@@ -607,54 +511,89 @@
    ]
   },
   {
-   "group": "holiday",
-   "name": "Tied With A Bow",
-   "brand": "Peace Love Mahjong",
-   "img": "assets/albums/mcm-olive-pink/mats/peace-love-mahjong-tied-with-a-bow.jpg",
-   "why": "Pink with a red and green ribbon: a present in the set's pink.",
+   "group": "picks",
+   "name": "Bams & Bees",
+   "brand": "Anders Ruff",
+   "img": "assets/albums/mcm-olive-pink/mats/anders-ruff-bams-bees.jpg",
+   "why": "Olive centre framed in periwinkle with small pink flowers.",
    "retired": false,
-   "fym": "peacelovemahjong.com/mahjong-mats-holiday?v=67570778439972",
+   "fym": "shop.andersruff.com/bams-bees-mahjong-mat",
    "lowres": true,
-   "holiday": true,
+   "holiday": false,
    "partner": true,
    "px": [
-    484,
-    497
-   ]
-  },
-  {
-   "group": "holiday",
-   "name": "Sugarplum Plaid",
-   "brand": "Peace Love Mahjong",
-   "img": "assets/albums/mcm-olive-pink/mats/peace-love-mahjong-sugarplum-plaid.jpg",
-   "why": "Pink, red and green plaid on white: a light holiday plaid.",
-   "retired": false,
-   "fym": "peacelovemahjong.com/mahjong-mats-holiday?v=67570557321508",
-   "lowres": true,
-   "holiday": true,
-   "partner": true,
-   "px": [
-    706,
-    722
-   ]
-  },
-  {
-   "group": "holiday",
-   "name": "Christmas Party",
-   "brand": "Let's Be Besties",
-   "img": "assets/albums/mcm-olive-pink/mats/let-s-be-besties-christmas-party.jpg",
-   "why": "Chartreuse centre in a red and green paisley: the olive family, dressed for Christmas.",
-   "retired": false,
-   "fym": "letsbebesties.com/christmas-party-lillian-claire-designs-artist-mahjong-mat",
-   "lowres": false,
-   "holiday": true,
-   "partner": true,
-   "px": [
-    2000,
-    2000
+    745,
+    747
    ],
-   "photo_src": "https://cdn.shopify.com/s/files/1/0717/6178/9088/files/LBBCHRISTMASPARTYWEB.png",
-   "photo_match_d": 1.1
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
+  },
+  {
+   "group": "picks",
+   "name": "Day Dreamer (Pink and Green)",
+   "brand": "Betty June & Jeannette",
+   "img": "assets/albums/mcm-olive-pink/mats/betty-june-jeannette-day-dreamer-pink-and-green.jpg",
+   "why": "Hot pink and olive-green kaleidoscope: both tile colours.",
+   "retired": false,
+   "fym": "www.etsy.com/listing/4568403327/day-dreamer-pink-and-green",
+   "lowres": true,
+   "holiday": false,
+   "partner": false,
+   "px": [
+    567,
+    640
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
+  },
+  {
+   "group": "picks",
+   "name": "Flower Power",
+   "brand": "Let's Be Besties",
+   "img": "assets/albums/mcm-olive-pink/mats/let-s-be-besties-flower-power.jpg",
+   "why": "Pink and olive retro flowers, mid-century like the tiles.",
+   "retired": false,
+   "fym": "letsbebesties.com/flower-power-lillian-claire-designs-artist-mahjong-mat",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    640,
+    640
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
+  },
+  {
+   "group": "picks",
+   "name": "Flower Paper",
+   "brand": "Let's Be Besties",
+   "img": "assets/albums/mcm-olive-pink/mats/let-s-be-besties-flower-paper.jpg",
+   "why": "Plum and olive folk flowers.",
+   "retired": false,
+   "fym": "letsbebesties.com/flower-paper-mahjong-mat",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    640,
+    640
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
+  },
+  {
+   "group": "picks",
+   "name": "Poinsettia Party",
+   "brand": "Soirée All Day",
+   "img": "assets/albums/mcm-olive-pink/mats/soir-e-all-day-poinsettia-party.jpg",
+   "why": "Holiday: olive-green centre with magenta poinsettias, the two tile colours.",
+   "retired": false,
+   "fym": "soireeallday.co/poinsettia-party-mahjong-mat",
+   "lowres": true,
+   "holiday": true,
+   "partner": true,
+   "px": [
+    629,
+    630
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
   }
  ]
 }
