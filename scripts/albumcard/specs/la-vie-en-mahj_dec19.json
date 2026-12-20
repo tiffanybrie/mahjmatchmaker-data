@@ -14,13 +14,14 @@
    "why": "Maison Mahj's burgundy house mat: the mat they show this set on, and the stripe colour of the tiles.",
    "retired": false,
    "fym": "maisonmahj.com/the-paris-mat-la-vie-en-mahj-edition",
-   "lowres": true,
+   "lowres": false,
    "holiday": false,
    "partner": false,
    "px": [
-    138,
-    140
-   ]
+    2043,
+    2270
+   ],
+   "photo_src": "https://cdn.shopify.com/s/files/1/0703/8513/9889/files/Untitled_design_5_bd930728-c09d-470e-bc98-8f7bff9e19fb.png"
   },
   {
    "group": "picks",
@@ -90,22 +91,6 @@
   },
   {
    "group": "picks",
-   "name": "The Monogram House Mat",
-   "brand": "Maison Mahj",
-   "img": "assets/albums/la-vie-en-mahj/mats/maison-mahj-the-monogram-house-mat.jpg",
-   "why": "Cream monogram with a gold frame.",
-   "retired": false,
-   "fym": "maisonmahj.com/the-house-mat-monogram-edition",
-   "lowres": true,
-   "holiday": false,
-   "partner": false,
-   "px": [
-    640,
-    640
-   ]
-  },
-  {
-   "group": "picks",
    "name": "Blue Monkey",
    "brand": "Sweet Jojo Mahjong",
    "img": "assets/albums/la-vie-en-mahj/mats/sweet-jojo-mahjong-blue-monkey.jpg",
@@ -128,13 +113,14 @@
    "why": "Sunflower yellow from a French museum poster.",
    "retired": false,
    "fym": "shop.andersruff.com/van-gogh-sunflowers-irises-reversible-mahjong-mat",
-   "lowres": true,
+   "lowres": false,
    "holiday": false,
    "partner": true,
    "px": [
-    309,
-    309
-   ]
+    1250,
+    1250
+   ],
+   "photo_src": "https://cdn.shopify.com/s/files/1/0593/2200/7719/files/Mahjong-Mat-09.jpg"
   },
   {
    "group": "picks",
@@ -162,13 +148,14 @@
    "why": "Mulberry deco dragons for the stripe colour.",
    "retired": false,
    "fym": "www.bambirdboutique.com/deco-neoprene-mahjong-mat-copy-2?v=67663098347829",
-   "lowres": true,
+   "lowres": false,
    "holiday": false,
    "partner": true,
    "px": [
-    405,
-    406
-   ]
+    2268,
+    2271
+   ],
+   "photo_src": "https://cdn.shopify.com/s/files/1/0783/7237/2789/files/BamBirdOrigamiandothers-184.jpg"
   },
   {
    "group": "picks",
@@ -218,22 +205,6 @@
    "px": [
     1200,
     1184
-   ]
-  },
-  {
-   "group": "picks",
-   "name": "Yellow Umbrella",
-   "brand": "Wren Mats",
-   "img": "assets/albums/la-vie-en-mahj/mats/wren-mats-yellow-umbrella.jpg",
-   "why": "Soft yellow gingham.",
-   "retired": false,
-   "fym": "www.wrenmats.com/qomxa24nlmlftgx6yaprq4x3orqj8i",
-   "lowres": true,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    540,
-    539
    ]
   },
   {
@@ -306,24 +277,6 @@
   },
   {
    "group": "picks",
-   "name": "Limoncello",
-   "brand": "Bougie Mahjong",
-   "img": "assets/albums/la-vie-en-mahj/mats/bougie-mahjong-limoncello.jpg",
-   "why": "Lemons on yellow stripes.",
-   "retired": false,
-   "fym": "bougiemahjong.com/limoncello-mahjong-mat",
-   "lowres": false,
-   "holiday": false,
-   "partner": false,
-   "px": [
-    2400,
-    2400
-   ],
-   "photo_src": "https://cdn.shopify.com/s/files/1/0699/9326/7370/files/front-mat-limoncello.png",
-   "photo_match_d": 0.7
-  },
-  {
-   "group": "picks",
    "name": "Vintage Oxblood Leather",
    "brand": "Mahjong by SI",
    "img": "assets/albums/la-vie-en-mahj/mats/mahjong-by-si-vintage-oxblood-leather.jpg",
@@ -337,24 +290,6 @@
     898,
     899
    ]
-  },
-  {
-   "group": "picks",
-   "name": "Vegan Leather (Ruby)",
-   "brand": "Sunday Mahjong",
-   "img": "assets/albums/la-vie-en-mahj/mats/sunday-mahjong-vegan-leather-ruby.jpg",
-   "why": "Plain ruby.",
-   "retired": false,
-   "fym": "sundaymahjong.com/vegan-leather-premium-mahjong-mat?v=ruby",
-   "lowres": true,
-   "holiday": false,
-   "partner": false,
-   "px": [
-    888,
-    893
-   ],
-   "photo_src": "https://cdn.shopify.com/s/files/1/0946/7458/3873/files/Mini-Leather-3.jpg",
-   "photo_match_d": 0.7
   },
   {
    "group": "picks",
@@ -458,38 +393,6 @@
   },
   {
    "group": "picks",
-   "name": "Le Drip Summer Colors",
-   "brand": "Fait à Main",
-   "img": "assets/albums/la-vie-en-mahj/mats/fait-main-le-drip-summer-colors.jpg",
-   "why": "Painted stripes in the face colours.",
-   "retired": true,
-   "fym": "faitamainstudio.com/le-drip-mat-summer-colors",
-   "lowres": true,
-   "holiday": false,
-   "partner": false,
-   "px": [
-    150,
-    150
-   ]
-  },
-  {
-   "group": "picks",
-   "name": "Citrus Veranda",
-   "brand": "Bougie Mahjong",
-   "img": "assets/albums/la-vie-en-mahj/mats/bougie-mahjong-citrus-veranda.jpg",
-   "why": "Citrus border in yellow, green and pink.",
-   "retired": true,
-   "fym": "bougiemahjong.com/citrus-veranda-mahjong-mat",
-   "lowres": true,
-   "holiday": false,
-   "partner": false,
-   "px": [
-    640,
-    640
-   ]
-  },
-  {
-   "group": "picks",
    "name": "Apricot Hour",
    "brand": "Mahjong by SI",
    "img": "assets/albums/la-vie-en-mahj/mats/mahjong-by-si-apricot-hour.jpg",
@@ -512,13 +415,14 @@
    "why": "Red gingham, like a bistro cloth.",
    "retired": false,
    "fym": "peacelovemahjong.com/mahjong-mats-plaid-striped?v=54791990968612",
-   "lowres": true,
+   "lowres": false,
    "holiday": false,
    "partner": true,
    "px": [
-    486,
-    487
-   ]
+    1812,
+    1810
+   ],
+   "photo_src": "https://cdn.shopify.com/s/files/1/0812/7230/8004/files/RedGinghamMat_1_1a73d0cf-5aba-43a0-8e06-bd5d10c5779f.jpg"
   },
   {
    "group": "picks",
@@ -538,22 +442,6 @@
   },
   {
    "group": "picks",
-   "name": "Nantucket Basket",
-   "brand": "Tigre de Tartan",
-   "img": "assets/albums/la-vie-en-mahj/mats/tigre-de-tartan-nantucket-basket.jpg",
-   "why": "Woven gold.",
-   "retired": true,
-   "fym": "tigredetartan.com/mahjong-mat-no-cut-out-nantucket-basket-tdt-for-center-and-spring",
-   "lowres": true,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    516,
-    520
-   ]
-  },
-  {
-   "group": "picks",
    "name": "Color Wave – Orange Center- Pink Scallop",
    "brand": "My Fair Mahjong",
    "img": "assets/albums/la-vie-en-mahj/mats/my-fair-mahjong-color-wave-orange-center-pink-scallop.jpg",
@@ -564,9 +452,10 @@
    "holiday": false,
    "partner": true,
    "px": [
-    498,
-    497
-   ]
+    831,
+    830
+   ],
+   "photo_src": "https://cdn.shopify.com/s/files/1/0703/3369/4263/files/MahjongMatsScallopEdgeBrightColorsMahjonggTablecoverOrangewithPinkScallop_a60b11bf-7a19-49c9-89a3-fd3b596f964d.png"
   },
   {
    "group": "picks",
@@ -601,6 +490,110 @@
    ],
    "photo_src": "https://cdn.shopify.com/s/files/1/0717/6178/9088/files/PinkPizzazz33smallfile.png",
    "photo_match_d": 0.8
+  },
+  {
+   "group": "picks",
+   "name": "Hydrangea",
+   "brand": "Royal Mahjong Society",
+   "img": "assets/albums/la-vie-en-mahj/mats/royal-mahjong-society-hydrangea.jpg",
+   "why": "French blue stripe with hydrangeas: the blue on the faces.",
+   "retired": false,
+   "fym": "theroyalmahjongsociety.com/hydrangea-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1080,
+    1080
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
+  },
+  {
+   "group": "picks",
+   "name": "Nantucket Manor",
+   "brand": "Anders Ruff",
+   "img": "assets/albums/la-vie-en-mahj/mats/anders-ruff-nantucket-manor.jpg",
+   "why": "French blue with a cane border in cream and gold: the blue faces with the gold.",
+   "retired": false,
+   "fym": "shop.andersruff.com/nantucket-manor-mahjong-mat",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    747,
+    747
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
+  },
+  {
+   "group": "picks",
+   "name": "Good Vibrations",
+   "brand": "Let's Be Besties",
+   "img": "assets/albums/la-vie-en-mahj/mats/let-s-be-besties-good-vibrations.jpg",
+   "why": "Soft waves of yellow, blue and blush: the face colours, quietly.",
+   "retired": false,
+   "fym": "letsbebesties.com/good-vibrations-lillian-claire-designs-artist-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    2268,
+    2268
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight",
+   "photo_src": "https://cdn.shopify.com/s/files/1/0717/6178/9088/files/LBBGoodVibrationsweb.png",
+   "photo_match_d": 1.1
+  },
+  {
+   "group": "picks",
+   "name": "Van Gogh Starry Night & Wheat Field with Cypresses Reversible",
+   "brand": "Anders Ruff",
+   "img": "assets/albums/la-vie-en-mahj/mats/anders-ruff-van-gogh-starry-night-wheat-field-with-cypresses-reversible.jpg",
+   "why": "Wheat-field gold under a blue sky: the marigold backs and the French blue on the faces, with a painter for a Paris set.",
+   "retired": false,
+   "fym": "shop.andersruff.com/van-gogh-starry-night-wheat-field-with-cypresses-reversible-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1200,
+    1199
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
+  },
+  {
+   "group": "picks",
+   "name": "The Sun Tarot",
+   "brand": "Mahj & Moon",
+   "img": "assets/albums/la-vie-en-mahj/mats/mahj-moon-the-sun-tarot.jpg",
+   "why": "A golden sun on cream: the marigold of the backs.",
+   "retired": false,
+   "fym": "mahjandmoon.com/the-sun-tarot-mahjong-mat",
+   "lowres": true,
+   "holiday": false,
+   "partner": false,
+   "px": [
+    759,
+    760
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
+  },
+  {
+   "group": "picks",
+   "name": "Cabana - Seafoam Blue & Ivory with Citrus Fringe",
+   "brand": "Tala Mahj",
+   "img": "assets/albums/la-vie-en-mahj/mats/tala-mahj-cabana-seafoam-blue-ivory-with-citrus-fringe.jpg",
+   "why": "Pale blue awning stripes edged in yellow: a Paris cafe stripe with the marigold.",
+   "retired": false,
+   "fym": "talamahj.com/cabana-mahjong-mat-lagoon-blue-ivory-with-citrus-fringe",
+   "lowres": true,
+   "holiday": false,
+   "partner": false,
+   "px": [
+    640,
+    640
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
   },
   {
    "group": "holiday",
@@ -642,13 +635,14 @@
    "why": "Holiday pick in the set's green, red or gold.",
    "retired": false,
    "fym": "peacelovemahjong.com/mahjong-mats-holiday?v=67570521342244",
-   "lowres": true,
+   "lowres": false,
    "holiday": true,
    "partner": true,
    "px": [
-    477,
-    477
-   ]
+    1441,
+    1455
+   ],
+   "photo_src": "https://cdn.shopify.com/s/files/1/0812/7230/8004/files/NutcrackerMat-GoldNew8.10.png"
   }
  ]
 }

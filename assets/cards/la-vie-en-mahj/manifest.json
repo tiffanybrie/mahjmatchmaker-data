@@ -1,0 +1,964 @@
+{
+ "set": "La Vie en Mahj",
+ "status": "DRAFT: Claude's own picks, pending Tiffany's review",
+ "groups": {
+  "picks": "Mat matches for La Vie en Mahj",
+  "holiday": "Holiday",
+  "yours": "Your adds"
+ },
+ "cards": [
+  {
+   "order": 1,
+   "group": "picks",
+   "mat": "The Signature House",
+   "brand": "Maison Mahj",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": false,
+   "file": "la-vie-en-mahj-mahjong-tiles-maison-mahj-the-signature-house-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/la-vie-en-mahj/mats/maison-mahj-the-signature-house.jpg",
+   "racks": [
+    "Bam Bird Boutique Mulberry Wood",
+    "Peace Love Mahjong Oak"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Eggplant",
+    "Bird & Bamboo Wine"
+   ],
+   "why": "Maison Mahj's burgundy house mat: the mat they show this set on, and the stripe colour of the tiles.",
+   "fym": "maisonmahj.com/the-paris-mat-la-vie-en-mahj-edition",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 2,
+   "group": "picks",
+   "mat": "The Rue de Paris",
+   "brand": "Maison Mahj",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": false,
+   "file": "la-vie-en-mahj-mahjong-tiles-maison-mahj-the-rue-de-paris-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/la-vie-en-mahj/mats/maison-mahj-the-rue-de-paris.jpg",
+   "racks": [
+    "Bam Bird Boutique Mulberry Wood",
+    "Peace Love Mahjong Oak"
+   ],
+   "mat_racks": [
+    "Oh My Mahjong Tortoise Shell",
+    "Bird & Bamboo Wine"
+   ],
+   "why": "Burgundy with the Eiffel Tower and the Maison Mahj name.",
+   "fym": "maisonmahj.com/the-paris-mat-rue-de-paris-edition",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 3,
+   "group": "picks",
+   "mat": "The Stripe House",
+   "brand": "Maison Mahj",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": false,
+   "file": "la-vie-en-mahj-mahjong-tiles-maison-mahj-the-stripe-house-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/la-vie-en-mahj/mats/maison-mahj-the-stripe-house.jpg",
+   "racks": [
+    "Bam Bird Boutique Mulberry Wood",
+    "Peace Love Mahjong Oak"
+   ],
+   "mat_racks": [
+    "Oh My Mahjong Tortoise Shell",
+    "Bam Bird Boutique Dusty Lilac Wood"
+   ],
+   "why": "Burgundy and lilac stripes.",
+   "fym": "maisonmahj.com/the-house-mat-stripe-edition",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 4,
+   "group": "picks",
+   "mat": "Yellow and Bird Bam",
+   "brand": "Wren Mats",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "la-vie-en-mahj-mahjong-tiles-wren-mats-yellow-and-bird-bam-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/la-vie-en-mahj/mats/wren-mats-yellow-and-bird-bam.jpg",
+   "racks": [
+    "Bam Bird Boutique Mulberry Wood",
+    "Peace Love Mahjong Oak"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Butter",
+    "Bird & Bamboo Periwinkle Blue"
+   ],
+   "why": "Yellow with blue bamboo and birds: the back and the blue in the faces.",
+   "fym": "www.wrenmats.com/yellow-and-blue-mat",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 5,
+   "group": "picks",
+   "mat": "Walking on Sunshine",
+   "brand": "Let's Be Besties",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "la-vie-en-mahj-mahjong-tiles-lets-be-besties-walking-on-sunshine-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/la-vie-en-mahj/mats/let-s-be-besties-walking-on-sunshine.jpg",
+   "racks": [
+    "Bam Bird Boutique Mulberry Wood",
+    "Peace Love Mahjong Oak"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Dijon",
+    "Bird & Bamboo True Black"
+   ],
+   "why": "Marigold florals around a navy stripe centre.",
+   "fym": "letsbebesties.com/walking-on-sunshine-neoprene-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 6,
+   "group": "picks",
+   "mat": "Blue Monkey",
+   "brand": "Sweet Jojo Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "la-vie-en-mahj-mahjong-tiles-sweet-jojo-mahjong-blue-monkey-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/la-vie-en-mahj/mats/sweet-jojo-mahjong-blue-monkey.jpg",
+   "racks": [
+    "Bam Bird Boutique Mulberry Wood",
+    "Peace Love Mahjong Oak"
+   ],
+   "mat_racks": [
+    "Miss Mahjong Cornflower Blue Scalloped",
+    "Bird & Bamboo Eggplant"
+   ],
+   "why": "Blue border with a burgundy centre.",
+   "fym": "sweetjojomahjong.com/mahjmat-monkey-bu-mahjong-mat-for-table",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 7,
+   "group": "picks",
+   "mat": "Van Gogh Sunflowers & Irises Reversible",
+   "brand": "Anders Ruff",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "la-vie-en-mahj-mahjong-tiles-anders-ruff-van-gogh-sunflowers-and-irises-reversible-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/la-vie-en-mahj/mats/anders-ruff-van-gogh-sunflowers-irises-reversible.jpg",
+   "racks": [
+    "Bam Bird Boutique Mulberry Wood",
+    "Peace Love Mahjong Oak"
+   ],
+   "mat_racks": [
+    "Mahjong Register Cane Cabana",
+    "Oh My Mahjong Tortoise Shell"
+   ],
+   "why": "Sunflower yellow from a French museum poster.",
+   "fym": "shop.andersruff.com/van-gogh-sunflowers-irises-reversible-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 8,
+   "group": "picks",
+   "mat": "Queen Bee",
+   "brand": "Let's Be Besties",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "la-vie-en-mahj-mahjong-tiles-lets-be-besties-queen-bee-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/la-vie-en-mahj/mats/let-s-be-besties-queen-bee.jpg",
+   "racks": [
+    "Bam Bird Boutique Mulberry Wood",
+    "Peace Love Mahjong Oak"
+   ],
+   "mat_racks": [
+    "Mahjong Register Cane Cabana",
+    "Bird & Bamboo Butter"
+   ],
+   "why": "Marigold honeycomb.",
+   "fym": "letsbebesties.com/queen-bee-lillian-claire-designs-artist-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 9,
+   "group": "picks",
+   "mat": "Deco Dragon (Mulberry)",
+   "brand": "Bam Bird Boutique",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "la-vie-en-mahj-mahjong-tiles-bam-bird-boutique-deco-dragon-mulberry-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/la-vie-en-mahj/mats/bam-bird-boutique-deco-dragon-mulberry.jpg",
+   "racks": [
+    "Bam Bird Boutique Mulberry Wood",
+    "Peace Love Mahjong Oak"
+   ],
+   "mat_racks": [
+    "Oh My Mahjong Tortoise Shell",
+    "Bird & Bamboo Mulberry"
+   ],
+   "why": "Mulberry deco dragons for the stripe colour.",
+   "fym": "www.bambirdboutique.com/deco-neoprene-mahjong-mat-copy-2?v=67663098347829",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 10,
+   "group": "picks",
+   "mat": "The Maison Ribbon",
+   "brand": "Maison Mahj",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": false,
+   "file": "la-vie-en-mahj-mahjong-tiles-maison-mahj-the-maison-ribbon-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/la-vie-en-mahj/mats/maison-mahj-the-maison-ribbon.jpg",
+   "racks": [
+    "Bam Bird Boutique Mulberry Wood",
+    "Peace Love Mahjong Oak"
+   ],
+   "mat_racks": [
+    "Peace Love Mahjong White",
+    "Bird & Bamboo White"
+   ],
+   "why": "Cream with a burgundy ribbon.",
+   "fym": "maisonmahj.com/the-maison-ribbon-mat",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 11,
+   "group": "picks",
+   "mat": "The Afternoon Tea",
+   "brand": "Maison Mahj",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": false,
+   "file": "la-vie-en-mahj-mahjong-tiles-maison-mahj-the-afternoon-tea-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/la-vie-en-mahj/mats/maison-mahj-the-afternoon-tea.jpg",
+   "racks": [
+    "Bam Bird Boutique Mulberry Wood",
+    "Peace Love Mahjong Oak"
+   ],
+   "mat_racks": [
+    "Virora Pink",
+    "Miss Mahjong Cornflower Blue Scalloped"
+   ],
+   "why": "Blue and pink tea table.",
+   "fym": "maisonmahj.com/the-afternoon-tea-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 12,
+   "group": "picks",
+   "mat": "The Tile House",
+   "brand": "Maison Mahj",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": false,
+   "file": "la-vie-en-mahj-mahjong-tiles-maison-mahj-the-tile-house-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/la-vie-en-mahj/mats/maison-mahj-the-tile-house.jpg",
+   "racks": [
+    "Bam Bird Boutique Mulberry Wood",
+    "Peace Love Mahjong Oak"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Purple",
+    "Bam Bird Boutique Dusty Lilac Wood"
+   ],
+   "why": "Purple grid with the Maison Mahj mark.",
+   "fym": "maisonmahj.com/the-house-mat-tile-edition",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 13,
+   "group": "picks",
+   "mat": "Spring Fling (retired)",
+   "brand": "Oh My Mahjong",
+   "retired_mat": true,
+   "holiday": false,
+   "partner": false,
+   "file": "la-vie-en-mahj-mahjong-tiles-oh-my-mahjong-spring-fling-retired-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/la-vie-en-mahj/mats/oh-my-mahjong-spring-fling-retired.jpg",
+   "racks": [
+    "Bam Bird Boutique Mulberry Wood",
+    "Peace Love Mahjong Oak"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Dijon",
+    "My Fair Mahjong Macaron Blue"
+   ],
+   "why": "Yellow, pink and blue (retired).",
+   "fym": "alb:amara:Spring Fling",
+   "lowres": false,
+   "caption_note": "Retired",
+   "rack_notes": []
+  },
+  {
+   "order": 14,
+   "group": "picks",
+   "mat": "Le Madeline",
+   "brand": "Fait à Main",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": false,
+   "file": "la-vie-en-mahj-mahjong-tiles-fait-main-le-madeline-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/la-vie-en-mahj/mats/fait-main-le-madeline.jpg",
+   "racks": [
+    "Bam Bird Boutique Mulberry Wood",
+    "Peace Love Mahjong Oak"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Dijon",
+    "Bird & Bamboo Pistachio"
+   ],
+   "why": "Gold ground with a small repeat and shell corners.",
+   "fym": "faitamainstudio.com/le-madeline",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 15,
+   "group": "picks",
+   "mat": "Golden Gingham Premium",
+   "brand": "Sunday Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": false,
+   "file": "la-vie-en-mahj-mahjong-tiles-sunday-mahjong-golden-gingham-premium-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/la-vie-en-mahj/mats/sunday-mahjong-golden-gingham-premium.jpg",
+   "racks": [
+    "Bam Bird Boutique Mulberry Wood",
+    "Peace Love Mahjong Oak"
+   ],
+   "mat_racks": [
+    "Mahjong Register Cane Cabana",
+    "Bird & Bamboo Cream"
+   ],
+   "why": "Golden gingham with a tan frame.",
+   "fym": "sundaymahjong.com/golden-gingham-premium-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 16,
+   "group": "picks",
+   "mat": "Golden Hour Ripple",
+   "brand": "YOLO Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "la-vie-en-mahj-mahjong-tiles-yolo-mahjong-golden-hour-ripple-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/la-vie-en-mahj/mats/yolo-mahjong-golden-hour-ripple.jpg",
+   "racks": [
+    "Bam Bird Boutique Mulberry Wood",
+    "Peace Love Mahjong Oak"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Butter",
+    "Mahjong Register Cane Cabana"
+   ],
+   "why": "Golden yellow with a cream ripple.",
+   "fym": "www.yolomahjong.com/golden-hour-ripple-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 17,
+   "group": "picks",
+   "mat": "Vintage Oxblood Leather",
+   "brand": "Mahjong by SI",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "la-vie-en-mahj-mahjong-tiles-mahjong-by-si-vintage-oxblood-leather-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/la-vie-en-mahj/mats/mahjong-by-si-vintage-oxblood-leather.jpg",
+   "racks": [
+    "Bam Bird Boutique Mulberry Wood",
+    "Peace Love Mahjong Oak"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Wine",
+    "Oh My Mahjong Tortoise Shell"
+   ],
+   "why": "Oxblood leather for the stripe colour.",
+   "fym": "mahjongco.com/mahjong-mat-vintage-oxblood-leather-sclp",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 18,
+   "group": "picks",
+   "mat": "Bandit - Butter Yellow",
+   "brand": "Miss Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "la-vie-en-mahj-mahjong-tiles-miss-mahjong-bandit-butter-yellow-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/la-vie-en-mahj/mats/miss-mahjong-bandit-butter-yellow.jpg",
+   "racks": [
+    "Bam Bird Boutique Mulberry Wood",
+    "Peace Love Mahjong Oak"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Sunshine",
+    "Bird & Bamboo Glowstick"
+   ],
+   "why": "Butter yellow bandana.",
+   "fym": "missmahjong.com/bandit-mahjong-playing-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 19,
+   "group": "picks",
+   "mat": "Classic Ballet Pink",
+   "brand": "Case-Mate",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": false,
+   "file": "la-vie-en-mahj-mahjong-tiles-case-mate-classic-ballet-pink-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/la-vie-en-mahj/mats/case-mate-classic-ballet-pink.jpg",
+   "racks": [
+    "Bam Bird Boutique Mulberry Wood",
+    "Peace Love Mahjong Oak"
+   ],
+   "mat_racks": [
+    "Oh My Mahjong Tortoise Shell",
+    "Bird & Bamboo Wine"
+   ],
+   "why": "Blush with a burgundy line frame.",
+   "fym": "case-mate.com/mahjong-mats?v=67665869275272",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 20,
+   "group": "picks",
+   "mat": "Novella",
+   "brand": "Britt Mills",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "la-vie-en-mahj-mahjong-tiles-britt-mills-novella-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/la-vie-en-mahj/mats/britt-mills-novella.jpg",
+   "racks": [
+    "Bam Bird Boutique Mulberry Wood",
+    "Peace Love Mahjong Oak"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Macaron Pink",
+    "Bird & Bamboo Red"
+   ],
+   "why": "Tan field, green vines and a red border.",
+   "fym": "brittmillsdesign.com/novella-neoprene-mahjong-mat-arriving-late-november",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 21,
+   "group": "picks",
+   "mat": "Peony Paradise",
+   "brand": "Silk Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": false,
+   "file": "la-vie-en-mahj-mahjong-tiles-silk-mahjong-peony-paradise-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/la-vie-en-mahj/mats/silk-mahjong-peony-paradise.jpg",
+   "racks": [
+    "Bam Bird Boutique Mulberry Wood",
+    "Peace Love Mahjong Oak"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Radish",
+    "Bird & Bamboo Evergreen"
+   ],
+   "why": "Red peonies on green.",
+   "fym": "silkmahjong.com/mahjong-mat-2994005",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 22,
+   "group": "picks",
+   "mat": "Dark Red & Cheetah Boho Rug",
+   "brand": "Let's Be Besties",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "la-vie-en-mahj-mahjong-tiles-lets-be-besties-dark-red-and-cheetah-boho-rug-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/la-vie-en-mahj/mats/let-s-be-besties-dark-red-cheetah-boho-rug.jpg",
+   "racks": [
+    "Bam Bird Boutique Mulberry Wood",
+    "Peace Love Mahjong Oak"
+   ],
+   "mat_racks": [
+    "Oh My Mahjong Tortoise Shell",
+    "Bird & Bamboo Radish"
+   ],
+   "why": "Dark red medallion.",
+   "fym": "letsbebesties.com/dark-red-cheetah-boho-rug-wanda-viola-artist-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 23,
+   "group": "picks",
+   "mat": "Crimson & Black Paisley",
+   "brand": "Let's Be Besties",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "la-vie-en-mahj-mahjong-tiles-lets-be-besties-crimson-and-black-paisley-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/la-vie-en-mahj/mats/let-s-be-besties-crimson-black-paisley.jpg",
+   "racks": [
+    "Bam Bird Boutique Mulberry Wood",
+    "Peace Love Mahjong Oak"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Red",
+    "Bird & Bamboo Mulberry"
+   ],
+   "why": "Crimson paisley with black lines.",
+   "fym": "letsbebesties.com/crimson-black-paisley-neoprene-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 24,
+   "group": "picks",
+   "mat": "Apricot Hour",
+   "brand": "Mahjong by SI",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "la-vie-en-mahj-mahjong-tiles-mahjong-by-si-apricot-hour-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/la-vie-en-mahj/mats/mahjong-by-si-apricot-hour.jpg",
+   "racks": [
+    "Bam Bird Boutique Mulberry Wood",
+    "Peace Love Mahjong Oak"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Butter",
+    "Bird & Bamboo Orange"
+   ],
+   "why": "Apricot centre with soft florals.",
+   "fym": "www.mahjongbysi.com/apricot-hour-mahjong-mat",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 25,
+   "group": "picks",
+   "mat": "Gingham - Red",
+   "brand": "Peace Love Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "la-vie-en-mahj-mahjong-tiles-peace-love-mahjong-gingham-red-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/la-vie-en-mahj/mats/peace-love-mahjong-gingham-red.jpg",
+   "racks": [
+    "Bam Bird Boutique Mulberry Wood",
+    "Peace Love Mahjong Oak"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Brick Red",
+    "Bird & Bamboo Pink Coral"
+   ],
+   "why": "Red gingham, like a bistro cloth.",
+   "fym": "peacelovemahjong.com/mahjong-mats-plaid-striped?v=54791990968612",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 26,
+   "group": "picks",
+   "mat": "Pink Peonies",
+   "brand": "Sophie Clima",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": false,
+   "file": "la-vie-en-mahj-mahjong-tiles-sophie-clima-pink-peonies-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/la-vie-en-mahj/mats/sophie-clima-pink-peonies.jpg",
+   "racks": [
+    "Bam Bird Boutique Mulberry Wood",
+    "Peace Love Mahjong Oak"
+   ],
+   "mat_racks": [
+    "Peace Love Mahjong Pink",
+    "Bird & Bamboo Moss"
+   ],
+   "why": "Pink peonies in a blue and white jar.",
+   "fym": "www.etsy.com/listing/4520479826/preppy-mahjong-mat-with-white-bag-pink",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 27,
+   "group": "picks",
+   "mat": "Color Wave – Orange Center- Pink Scallop",
+   "brand": "My Fair Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "la-vie-en-mahj-mahjong-tiles-my-fair-mahjong-color-wave-orange-center-pink-scallop-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/la-vie-en-mahj/mats/my-fair-mahjong-color-wave-orange-center-pink-scallop.jpg",
+   "racks": [
+    "Bam Bird Boutique Mulberry Wood",
+    "Peace Love Mahjong Oak"
+   ],
+   "mat_racks": [
+    "Mahjong Register Cane Cabana",
+    "Anders Ruff MAHJenta Pink Scalloped"
+   ],
+   "why": "Marigold with a hot pink wave edge.",
+   "fym": "myfairmahjong.com/standard-mahjong-mats?v=48312719802679",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 28,
+   "group": "picks",
+   "mat": "Jade Butterfly",
+   "brand": "Silk Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": false,
+   "file": "la-vie-en-mahj-mahjong-tiles-silk-mahjong-jade-butterfly-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/la-vie-en-mahj/mats/silk-mahjong-jade-butterfly.jpg",
+   "racks": [
+    "Bam Bird Boutique Mulberry Wood",
+    "Peace Love Mahjong Oak"
+   ],
+   "mat_racks": [
+    "Mahjong Register Cane Cabana",
+    "Bird & Bamboo Yellow"
+   ],
+   "why": "Cream and green with coral blooms.",
+   "fym": "silkmahjong.com/mahjong-mat-2994018",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 29,
+   "group": "picks",
+   "mat": "Pink Pizzazz",
+   "brand": "Let's Be Besties",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "la-vie-en-mahj-mahjong-tiles-lets-be-besties-pink-pizzazz-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/la-vie-en-mahj/mats/let-s-be-besties-pink-pizzazz.jpg",
+   "racks": [
+    "Bam Bird Boutique Mulberry Wood",
+    "Peace Love Mahjong Oak"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Magenta",
+    "Peace Love Mahjong Pink"
+   ],
+   "why": "Pink swirls around a burgundy centre.",
+   "fym": "letsbebesties.com/pink-pizzazz-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 30,
+   "group": "picks",
+   "mat": "Hydrangea",
+   "brand": "Royal Mahjong Society",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "la-vie-en-mahj-mahjong-tiles-royal-mahjong-society-hydrangea-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/la-vie-en-mahj/mats/royal-mahjong-society-hydrangea.jpg",
+   "racks": [
+    "Bam Bird Boutique Mulberry Wood",
+    "Peace Love Mahjong Oak"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Moss",
+    "Bird & Bamboo Ocean Slate"
+   ],
+   "why": "French blue stripe with hydrangeas: the blue on the faces.",
+   "fym": "theroyalmahjongsociety.com/hydrangea-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 31,
+   "group": "picks",
+   "mat": "Nantucket Manor",
+   "brand": "Anders Ruff",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "la-vie-en-mahj-mahjong-tiles-anders-ruff-nantucket-manor-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/la-vie-en-mahj/mats/anders-ruff-nantucket-manor.jpg",
+   "racks": [
+    "Bam Bird Boutique Mulberry Wood",
+    "Peace Love Mahjong Oak"
+   ],
+   "mat_racks": [
+    "Miss Mahjong Cornflower Blue Scalloped",
+    "Bird & Bamboo Cream"
+   ],
+   "why": "French blue with a cane border in cream and gold: the blue faces with the gold.",
+   "fym": "shop.andersruff.com/nantucket-manor-mahjong-mat",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 32,
+   "group": "picks",
+   "mat": "Good Vibrations",
+   "brand": "Let's Be Besties",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "la-vie-en-mahj-mahjong-tiles-lets-be-besties-good-vibrations-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/la-vie-en-mahj/mats/let-s-be-besties-good-vibrations.jpg",
+   "racks": [
+    "Bam Bird Boutique Mulberry Wood",
+    "Peace Love Mahjong Oak"
+   ],
+   "mat_racks": [
+    "Miss Mahjong Cornflower Blue Scalloped",
+    "Bird & Bamboo Dijon"
+   ],
+   "why": "Soft waves of yellow, blue and blush: the face colours, quietly.",
+   "fym": "letsbebesties.com/good-vibrations-lillian-claire-designs-artist-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 33,
+   "group": "picks",
+   "mat": "Van Gogh Starry Night & Wheat Field with Cypresses Reversible",
+   "brand": "Anders Ruff",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "la-vie-en-mahj-mahjong-tiles-anders-ruff-van-gogh-starry-night-and-wheat-field-with-cypresses-reversible-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/la-vie-en-mahj/mats/anders-ruff-van-gogh-starry-night-wheat-field-with-cypresses-reversible.jpg",
+   "racks": [
+    "Bam Bird Boutique Mulberry Wood",
+    "Peace Love Mahjong Oak"
+   ],
+   "mat_racks": [
+    "Miss Mahjong Cornflower Blue Scalloped",
+    "Bird & Bamboo Pistachio"
+   ],
+   "why": "Wheat-field gold under a blue sky: the marigold backs and the French blue on the faces, with a painter for a Paris set.",
+   "fym": "shop.andersruff.com/van-gogh-starry-night-wheat-field-with-cypresses-reversible-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 34,
+   "group": "picks",
+   "mat": "The Sun Tarot",
+   "brand": "Mahj & Moon",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": false,
+   "file": "la-vie-en-mahj-mahjong-tiles-mahj-and-moon-the-sun-tarot-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/la-vie-en-mahj/mats/mahj-moon-the-sun-tarot.jpg",
+   "racks": [
+    "Bam Bird Boutique Mulberry Wood",
+    "Peace Love Mahjong Oak"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Dijon",
+    "Mahjong Register Cane Cabana"
+   ],
+   "why": "A golden sun on cream: the marigold of the backs.",
+   "fym": "mahjandmoon.com/the-sun-tarot-mahjong-mat",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 35,
+   "group": "picks",
+   "mat": "Cabana - Seafoam Blue & Ivory with Citrus Fringe",
+   "brand": "Tala Mahj",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": false,
+   "file": "la-vie-en-mahj-mahjong-tiles-tala-mahj-cabana-seafoam-blue-and-ivory-with-citrus-fringe-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/la-vie-en-mahj/mats/tala-mahj-cabana-seafoam-blue-ivory-with-citrus-fringe.jpg",
+   "racks": [
+    "Bam Bird Boutique Mulberry Wood",
+    "Peace Love Mahjong Oak"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Dijon",
+    "Bird & Bamboo Sunshine"
+   ],
+   "why": "Pale blue awning stripes edged in yellow: a Paris cafe stripe with the marigold.",
+   "fym": "talamahj.com/cabana-mahjong-mat-lagoon-blue-ivory-with-citrus-fringe",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 36,
+   "group": "holiday",
+   "mat": "The Winter Garland",
+   "brand": "Maison Mahj",
+   "retired_mat": false,
+   "holiday": true,
+   "partner": false,
+   "file": "la-vie-en-mahj-mahjong-tiles-maison-mahj-the-winter-garland-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/la-vie-en-mahj/mats/maison-mahj-the-winter-garland.jpg",
+   "racks": [
+    "Bam Bird Boutique Mulberry Wood",
+    "Peace Love Mahjong Oak"
+   ],
+   "mat_racks": [
+    "Oh My Mahjong Tortoise Shell",
+    "Bird & Bamboo Eggplant"
+   ],
+   "why": "Holiday pick in the set's green, red or gold.",
+   "fym": "maisonmahj.com/the-winter-garland-mat",
+   "lowres": true,
+   "caption_note": "Holiday match",
+   "rack_notes": []
+  },
+  {
+   "order": 37,
+   "group": "holiday",
+   "mat": "The Snowfall",
+   "brand": "Maison Mahj",
+   "retired_mat": false,
+   "holiday": true,
+   "partner": false,
+   "file": "la-vie-en-mahj-mahjong-tiles-maison-mahj-the-snowfall-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/la-vie-en-mahj/mats/maison-mahj-the-snowfall.jpg",
+   "racks": [
+    "Bam Bird Boutique Mulberry Wood",
+    "Peace Love Mahjong Oak"
+   ],
+   "mat_racks": [
+    "Oh My Mahjong Tortoise Shell",
+    "Bird & Bamboo Eggplant"
+   ],
+   "why": "Holiday pick in the set's green, red or gold.",
+   "fym": "maisonmahj.com/the-snowfall-mat",
+   "lowres": true,
+   "caption_note": "Holiday match",
+   "rack_notes": []
+  },
+  {
+   "order": 38,
+   "group": "holiday",
+   "mat": "Nutcracker Noel - Gold",
+   "brand": "Peace Love Mahjong",
+   "retired_mat": false,
+   "holiday": true,
+   "partner": true,
+   "file": "la-vie-en-mahj-mahjong-tiles-peace-love-mahjong-nutcracker-noel-gold-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/la-vie-en-mahj/mats/peace-love-mahjong-nutcracker-noel-gold.jpg",
+   "racks": [
+    "Bam Bird Boutique Mulberry Wood",
+    "Peace Love Mahjong Oak"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Pistachio",
+    "Bird & Bamboo Moss"
+   ],
+   "why": "Holiday pick in the set's green, red or gold.",
+   "fym": "peacelovemahjong.com/mahjong-mats-holiday?v=67570521342244",
+   "lowres": false,
+   "caption_note": "Holiday match",
+   "rack_notes": []
+  }
+ ],
+ "title_color": "#7b2136",
+ "tile": "assets/tiles/album/la-vie-en-mahj.jpg",
+ "racks_note": "tile racks = Bam Bird Boutique Mulberry Wood + Peace Love Mahjong Oak; mat racks = partner racks first, picked from each mat's own colours (accent, not tonal), else nearest Bird & Bamboo"
+}
