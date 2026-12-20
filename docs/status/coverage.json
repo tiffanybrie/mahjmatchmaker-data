@@ -1,15 +1,15 @@
 {
- "at": "2026-12-20T06:52:30",
+ "at": "2026-12-20T18:22:09",
  "fym": "v119",
  "sources": {
   "fym": "site-app/fym-v119/index.html @569598b5 (live /find-your-match)",
   "gallery": "matgallery-v125.json @da42e87e (live /mahjong-mats, data-fym=v125)",
   "search": "search-index.json @02895a12 (live search.js pin)"
  },
- "net_at": "2026-12-20T06:52:30",
+ "net_at": "2026-12-20T18:22:09",
  "summary": "8 OK, 21 GAP, 1 UNKNOWN",
  "gaps": [
-  "Live brand pages with a verified line within 9 days: 12 of 47 (target all); as of 2026-12-20T06:52 | missing: amahj-discount-code (2026-12-04), amanda-toppe-discount-code (2026-12-04), averill-mahjong-discount-code (2026-12-10), bam-lets-mahjong-discount-code (2026-12-07), bespoke-mahjong-discount-code (2026-12-07), bird-and-bamboo-discount-code (2026-12-01) +29 more",
+  "Live brand pages with a verified line within 9 days: 12 of 47 (target all); as of 2026-12-20T18:22 | missing: amahj-discount-code (2026-12-04), amanda-toppe-discount-code (2026-12-04), averill-mahjong-discount-code (2026-12-10), bam-lets-mahjong-discount-code (2026-12-07), bespoke-mahjong-discount-code (2026-12-07), bird-and-bamboo-discount-code (2026-12-01) +29 more",
   "Hub brands with their own brand page: 46 of 47 (target all) | missing: Fait à Main",
   "Live brand pages in the sitemap but not on the codes hub: 1 (target 0) | missing: /sunday-mahjong-discount-code",
   "Approved/overdue items older than 3 days (OVERDUE + DESK Blocked): 383 (target 0); 25 more carry no date, so they cannot age (give each a date) | missing: OVERDUE Dec 6: since 2026-12-06 | PLANOLY AUDIT (d) Sun Dec 6 ~9:50pm ET (6th night):, OVERDUE Dec 6: since 2026-12-06 | PLANOLY FB TARGETS missing on 10 IG groups (rule d), OVERDUE Dec 6: since 2026-12-06 | NEW ALBUM (f): hq/indexing rows for Beaumont, Deco , OVERDUE Dec 6: since 2026-12-06 | BRAND WATCH REBUILD (Dec 6 12:46pm) built, NOT publ, OVERDUE Dec 6: since 2026-12-06 | FYM 1.25.14 (4 Brand Watch tile sets + 3 Charleston, OVERDUE Dec 6: since 2026-12-06 | CMC CABANA CLUB + APRES-SKI double album: slot Mon  +377 more",
@@ -69,7 +69,7 @@
    "have": 12,
    "total": 47,
    "target": "all",
-   "text": "Live brand pages with a verified line within 9 days: 12 of 47 (target all); as of 2026-12-20T06:52 | missing: amahj-discount-code (2026-12-04), amanda-toppe-discount-code (2026-12-04), averill-mahjong-discount-code (2026-12-10), bam-lets-mahjong-discount-code (2026-12-07), bespoke-mahjong-discount-code (2026-12-07), bird-and-bamboo-discount-code (2026-12-01) +29 more"
+   "text": "Live brand pages with a verified line within 9 days: 12 of 47 (target all); as of 2026-12-20T18:22 | missing: amahj-discount-code (2026-12-04), amanda-toppe-discount-code (2026-12-04), averill-mahjong-discount-code (2026-12-10), bam-lets-mahjong-discount-code (2026-12-07), bespoke-mahjong-discount-code (2026-12-07), bird-and-bamboo-discount-code (2026-12-01) +29 more"
   },
   {
    "id": "hub_pages",
@@ -307,7 +307,7 @@
   }
  ],
  "net": {
-  "at": "2026-12-20T06:52:30",
+  "at": "2026-12-20T18:22:09",
   "errors": [],
   "fym_pin": {
    "sha": "569598b526e0b1b0bbd95344d2e8095bd6abbee8",
