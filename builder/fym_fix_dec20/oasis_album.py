@@ -7,6 +7,7 @@ import sys, os, json, re
 R = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')) + '/'
 ALBUM = 'https://www.mahjmatchmaker.com/oasis-mahjong-tile-matches'
 nz = lambda s: re.sub(r'[^a-z0-9]', '', (s or '').lower().replace('&', 'and'))
+ALBUM_PHOTO = 'assets/tiles/album/oasis.jpg'
 BBR = {'Bam Bird Boutique Lagoon Wood': 'www.bambirdboutique.com/wooden-mahjong-rack-pusher-set?v=53275469938997'}
 
 
@@ -49,15 +50,20 @@ def apply(h):
         m.append([k, rk]); rep['added'] += 1
     rep['racks_missing'] = sorted(set(rep['racks_missing']))
     s['m'] = m; s['album'] = ALBUM; s['cat'] = False
+    # gate [1]: an album set's tile photo is its album photo, locked. assets/tiles/album/oasis.jpg is byte-identical to the
+    # live FYM photo (assets/tiles/v1233/oasis.jpg), so full/pile stay; only src names the album copy.
+    t = D['tiles'][s['tile']]; t['src'] = ALBUM_PHOTO
+    rep['tile_lock'] = {'set': s['name'], 'src': ALBUM_PHOTO, 'full': t['full'], 'pile': t.get('pile'), '_key': s['tile']}
     return h[:i] + json.dumps(D, separators=(',', ':'), ensure_ascii=False) + h[e:], rep, m
 
 
-def lock(m):
+def lock(m, tl=None):
     L = json.load(open(R + 'builder/fym_flags/locks.json')); L.setdefault('sets', {}).setdefault('oasis', {})['m'] = m
+    if tl: tl = dict(tl); L['tiles'][tl.pop('_key')] = tl
     json.dump(L, open(R + 'builder/fym_flags/locks.json', 'w'), indent=1, ensure_ascii=False)
 
 
 if __name__ == '__main__':
     h, rep, m = apply(open(sys.argv[1]).read()); open(sys.argv[2], 'w').write(h)
-    if '--locks' in sys.argv: lock(m)
+    if '--locks' in sys.argv: lock(m, rep.get('tile_lock'))
     print(json.dumps(rep, indent=1, ensure_ascii=False))

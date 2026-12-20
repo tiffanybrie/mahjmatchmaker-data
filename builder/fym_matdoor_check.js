@@ -55,7 +55,7 @@ function lockedChecks(label) {
   if (SW.test(m.replace(/<[^>]+>/g, ' '))) fail(`${label}: "swipe" copy on the locked single card`);
   if (/data-her=/.test(m)) fail(`${label}: Tiffany's picks toggle shown on a locked single card (it changes nothing)`);
   if (!/data-ddeck/.test(m) || !/See other mats for/.test(m)) fail(`${label}: no "See other mats for <set>" button`);
-  if (/Make it official|Mock up/i.test(m)) fail(`${label}: mock-up CTA shown in the mats step (must follow racks)`);
+  if (/Make it official|Make my match card|Mock up/i.test(m)) fail(`${label}: mock-up CTA shown in the mats step (must follow racks)`);
   if (!/Mat ✓/.test(t) || !/Tiles ✓/.test(t) || !/Racks/.test(t) || !/Mock up/.test(t)) fail(`${label}: step indicator Mat ✓ > Tiles ✓ > Racks > Mock up missing`);
   if (!/data-startover/.test(t)) fail(`${label}: no Start over link near the top`);
 }
@@ -133,7 +133,7 @@ run('Tiles door', () => {
   X.doStartOver();
   const os = setIx('Osler'); click({ 'data-tile': String(os) });
   toggleChecks('Osler');
-  if (/Make it official|Mock up this/i.test(H('s-mats'))) fail('Osler: mock-up CTA in the mats step');
+  if (/Make it official|Make my match card|Mock up this/i.test(H('s-mats'))) fail('Osler: mock-up CTA in the mats step');
   const q0 = deckIds().slice(0, 6), pat = [true, false, true, true, false];
   pat.forEach(y => X.decide('m', y));
   if (S.liked.length !== 3) fail(`Osler: 3 hearts expected in the shortlist, got ${S.liked.length}`);
@@ -169,7 +169,7 @@ run('Tiles door', () => {
   const rt = H('s-mats');
   if (S.rpick.length !== 2) fail(`Osler: racks hold ${S.rpick.length} (max 2)`);
   if (!/2 of 2/.test(rt) || (rt.match(/data-rx=/g) || []).length !== 2) fail('Osler: 2 picked racks lack "2 of 2" / two ✓ (data-rx) buttons');
-  if (!buttons(rt).some(b => 'data-make' in b.a && !('aria-disabled' in b.a) && /Make it official/.test(b.text))) fail('Osler: finish button not ready ("Make it official") with 2 racks');
+  if (!buttons(rt).some(b => 'data-make' in b.a && !('aria-disabled' in b.a) && /Make it official|Make my match card/.test(b.text))) fail('Osler: finish button not ready ("Make my match card" / "Make it official") with 2 racks');  // Dec 20 UX item 3 renamed the button
   const sug = buttons(rt).find(b => 'data-rp' in b.a);
   if (!sug) fail('Osler: no other rack to swap in');
   else { const older = S.rpick[0], newer = S.rpick[1]; click(sug.a);   // v91: a 3rd pick swaps out the OLDER pick

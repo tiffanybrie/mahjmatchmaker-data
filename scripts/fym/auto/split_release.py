@@ -58,8 +58,11 @@ if step == 'coll2':
 OASIS = None
 if step == 'ux1':
     # Main Dec 19 9:55pm (Oasis album live -> FYM) + 10:45pm (UX list items 1 and 3)
-    sys.path.insert(0, REPO + 'builder/fym_fix_dec20'); import oasis_album
-    h, OASIS, _om = oasis_album.apply(h); oasis_album.lock(_om); print('OASIS', json.dumps(OASIS, ensure_ascii=False))
+    # Dec 20: FYM_NO_OASIS=1 builds UX 1+3 alone (1.25.34: the Oasis wiring grew gate [60] by 30 picks-off rack-order lines; it waits
+    # until that passes on its own, it does not ride on an exception)
+    if os.environ.get('FYM_NO_OASIS') != '1':
+        sys.path.insert(0, REPO + 'builder/fym_fix_dec20'); import oasis_album
+        h, OASIS, _om = oasis_album.apply(h); oasis_album.lock(_om, OASIS.get('tile_lock')); print('OASIS', json.dumps(OASIS, ensure_ascii=False))
     from fym_ux.patch import ux1; h = ux1(h)
 open(OUT + '/index.html', 'w', encoding='utf-8').write(h)
 sys.path.insert(0, REPO + 'builder'); import fym_rksplit
@@ -70,7 +73,7 @@ if step in ('step2', 'step4', 'coll1', 'coll1b', 'coll2', 'ux1'):
 st = state(); st.update(live=LIVEV, live_index=LJ['index'], built=NEWV, folder=FOLD, tag=TAG, pin=PIN, raw=RAW,
                         built_at=now().isoformat(timespec='seconds'))
 save_state(st)
-LBL = {'step1': 'split step 1: rankings by tile set', 'step2': 'split step 2: catalog by brand + search index', 'step4': 'split step 4: its own small home', 'coll1': 'My collection, slice 1: I own this', 'coll1b': 'My collection, slice 1 part 2: three positions, Got it!, New for my tiles', 'coll2': 'My collection, slice 2: add your own', 'ux1': 'Racks named on the table, one name per action, Oasis album'}[step]
+LBL = {'step1': 'split step 1: rankings by tile set', 'step2': 'split step 2: catalog by brand + search index', 'step4': 'split step 4: its own small home', 'coll1': 'My collection, slice 1: I own this', 'coll1b': 'My collection, slice 1 part 2: three positions, Got it!, New for my tiles', 'coll2': 'My collection, slice 2: add your own', 'ux1': 'Racks named on the table, one name per action' + ('' if os.environ.get('FYM_NO_OASIS') == '1' else ', Oasis album')}[step]
 SUM1 = {'version': NEWV, 'previous': LIVEV, 'date': now().date().isoformat(), 'kind': 'split', 'label': 'split step 1: rankings by tile set',
        'added': [], 'stock': [], 'held': [], 'rejected': [], 'counts': {},
        'notes': ['Loads faster: picking a tile set now downloads that set\'s mat order only (about 6 KB) instead of every set\'s (1.9 MB); picking a mat downloads one small file (about 20 KB).'],
@@ -135,7 +138,7 @@ if step == 'ux1':
     SUM1.update(kind='feature', label=LBL, notes=[
         'Table view names the racks it draws, brand and all, right under the mat: "Racks shown: Oh My Mahjong Pink Quartz · Change". The Racks step says the brand too.',
         'One name per action: the card button is "Make my match card" everywhere (it was also "Make it official" and "Shop + make my match card"); racks are "Choose your racks" / "Change your racks"; the card screen says "It\u2019s a mat-ch!".',
-        f'Oasis: Tiffany\u2019s matches now follow her live Oasis album ({(OASIS or {}).get("added", 0)} mats, her order, with Pink Quartz + Lagoon Wood racks), and the set links to the album.'],
-        row='UX LIST ITEMS 1 + 3 (docs/fym/AUDIT-AND-LAUNCH-PITCH-2026-12-19.md, Main Dec 19 10:45pm) via builder/fym_ux/patch.py ux1 (text patches + UX1 block: .rksh line from R2CTX(card).rack, RACKFULL brand + rackLabel); OASIS ALBUM (Main 9:55pm) via builder/fym_fix_dec20/oasis_album.py (manifest order, hidden listings -> their design card, locks.json sets.oasis.m).')
+        f'Oasis: Tiffany\u2019s matches now follow her live Oasis album ({(OASIS or {}).get("added", 0)} mats, her order, with Pink Quartz + Lagoon Wood racks), and the set links to the album.'][:3 if OASIS else 2],
+        row='UX LIST ITEMS 1 + 3 (docs/fym/AUDIT-AND-LAUNCH-PITCH-2026-12-19.md, Main Dec 19 10:45pm) via builder/fym_ux/patch.py ux1 (text patches + UX1 block: .rksh line from R2CTX(card).rack, RACKFULL brand + rackLabel)' + ('; OASIS ALBUM (Main 9:55pm) via builder/fym_fix_dec20/oasis_album.py (manifest order, hidden listings -> their design card, locks.json sets.oasis.m + tiles album photo).' if OASIS else '.'))
 jsave(WORK + '/summary.json', SUM1, indent=1)
 print(f'SPLIT BUILT {NEWV} in {OUT} (live {LIVEV}); next: gate.sh, qa.py, independent QA, publish.py')

@@ -26,11 +26,14 @@ if [ "${NR:-0}" != "0" ]; then
 fi
 # Dec 20: the gate also reads repo files (config/, assets/, site/livepatch/): the cached live result is keyed on the repo commit too,
 # so a repo change between runs (1.25.33: new colour cards / albums from Main) is not blamed on the new build.
-GK=$(git -C "$R" rev-parse --short HEAD 2>/dev/null || echo x); LIVEV="$LIVEV-$GK"
+GK=$(git -C "$R" rev-parse --short HEAD 2>/dev/null || echo x); GD=$(git -C "$R" diff HEAD -- builder scripts config assets 2>/dev/null | md5sum | cut -c1-8); LIVEV="$LIVEV-$GK-$GD"  # Dec 20: uncommitted check edits change the live result too
 if [ ! -s "$W/gate-live-$LIVEV.txt" ] || ! grep -q '^FYM GATE: ' "$W/gate-live-$LIVEV.txt"; then
   timeout 3000 python3 builder/fym_gate.py "$W/gate-live" > "$W/gate-live-$LIVEV.txt" 2>&1 || true
 fi
 timeout 3000 python3 builder/fym_gate.py "$W/gate-new" > "$W/gate-new.txt" 2>&1 || true
+# Dec 20: a pull during the run mixed two repo states into one comparison (12 NEW on 1.25.34 were repo drift). Same snapshot or no verdict.
+GK2=$(git -C "$R" rev-parse --short HEAD 2>/dev/null || echo x); GD2=$(git -C "$R" diff HEAD -- builder scripts config assets 2>/dev/null | md5sum | cut -c1-8)
+if [ "$GK2-$GD2" != "$GK-$GD" ]; then echo "GATE VOID: the repo changed during the gate run ($GK-$GD -> $GK2-$GD2); re-run without pulling"; exit 3; fi
 # the gate dirs stay in place: QA (step 4) serves them. The next run replaces them.
 # Dec 20: a real "Make it official" tap (1.25.32 froze there; the gate never makes a card). Runs after the delta so its report still prints.
 python3 "$R/scripts/fym/auto/gate_delta.py" "$W/gate-live-$LIVEV.txt" "$W/gate-new.txt"

@@ -1034,7 +1034,7 @@ if not _pre97:
     except Exception as _e: F.append(f"[83] accent search check did not run: {_e}")
 # [84] Oct 26: mat door parity: 'Add racks ›' right under the chosen suitor tile set + tapping the chosen tile set = Add racks
 if not _pre97:
-    if 'class="go pkgo" data-tadd="${pk.i}">Add racks ›</button>' not in UI: F.append("[84] mat door: no 'Add racks' button under the chosen tile set")
+    if not any(f'class="go pkgo" data-tadd="${{pk.i}}">{_l} ›</button>' in UI for _l in ('Add racks', 'Choose your racks')): F.append("[84] mat door: no 'Add racks' button under the chosen tile set")
     if '/*v97 tap chosen tiles = Add racks*/' not in UI: F.append("[84] mat door: tapping the chosen tile set does not go to racks")
 # [85] Oct 26 5:45pm: 5 My Fair Mahjong sets stayed hidden by the no_tiles flag of their OLD photo after the Oct 21 audit gave them a
 # good photo. A set whose photo upgrade is ok/upgrade may not stay hidden behind a no_tiles flag, unless the flag note records a
