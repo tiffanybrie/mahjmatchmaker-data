@@ -2423,3 +2423,4 @@ Tiffany: tabletop room images look AI, don't want them. Use the clean flat/aeria
 - Dec 20 8:59AM Main: Boots & Bubbles Blue Swirl album review page round 1 sent (38 cards; Preppy Soiree dropped: photo shows cards on the mat). HQ hq/albums v153, hq/now v535.
 - Dec 20 9:07AM Main: East Meets West Tortoise Shell album review page round 1 sent (43 cards; 12 faces cut from the Bam Bird listing photo; 5 mats dropped, photos too small). HQ hq/albums v154, hq/now v536.
 - Dec 20 9:16AM Main: East Meets West Emerald album review page round 1 sent (45 cards; LBB cut to 6; tile photo path fixed from site-app to assets/tiles/v92). HQ hq/albums v155, hq/now v537.
+- Dec 20 9:23AM Main: East Meets West Periwinkle album review page round 1 sent (42 cards; no TNT recs yet, re-scan Jan 3). HQ hq/albums v156, hq/now v538.

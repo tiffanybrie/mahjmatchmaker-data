@@ -72,22 +72,6 @@
   },
   {
    "group": "picks",
-   "name": "Prism Blue",
-   "brand": "My Fair Mahjong",
-   "img": "assets/albums/east-meets-west-periwinkle/mats/my-fair-mahjong-prism-blue.jpg",
-   "why": "Sky blue centre in a cobalt geometric border: two shades of the backs.",
-   "retired": false,
-   "fym": "myfairmahjong.com/mahjong-mat-prism-33-x-33?v=50899700384055",
-   "lowres": true,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    512,
-    511
-   ]
-  },
-  {
-   "group": "picks",
    "name": "Lasso",
    "brand": "Miss Mahjong",
    "img": "assets/albums/east-meets-west-periwinkle/mats/miss-mahjong-lasso.jpg",
@@ -372,22 +356,6 @@
   },
   {
    "group": "picks",
-   "name": "Border – Mango",
-   "brand": "Peace Love Mahjong",
-   "img": "assets/albums/east-meets-west-emerald/mats/peace-love-mahjong-border-mango.jpg",
-   "why": "Soft orange with a teal border: the orange stars, and orange is blue's opposite, so the backs pop.",
-   "retired": false,
-   "fym": "peacelovemahjong.com/mahjong-mats-solid-borders?v=52799171592484",
-   "lowres": true,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    501,
-    515
-   ]
-  },
-  {
-   "group": "picks",
    "name": "Border – Violet",
    "brand": "Peace Love Mahjong",
    "img": "assets/albums/east-meets-west-emerald/mats/peace-love-mahjong-border-violet.jpg",
@@ -597,6 +565,57 @@
    ]
   },
   {
+   "group": "picks",
+   "name": "Mabel",
+   "brand": "Britt Mills",
+   "img": "assets/albums/east-meets-west-periwinkle/mats/britt-mills-mabel.jpg",
+   "why": "Lilac-purple centre in a dense floral border: picks up the periwinkle back and the purple faces.",
+   "retired": false,
+   "fym": "brittmillsdesign.com/mabel-neoprene-mahjong-mat-1",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1200,
+    1200
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
+  },
+  {
+   "group": "picks",
+   "name": "The Flower Market",
+   "brand": "Maison Mahj",
+   "img": "assets/albums/east-meets-west-periwinkle/mats/maison-mahj-the-flower-market.jpg",
+   "why": "Cobalt diamond check with a bright bouquet; the blue sits right next to the periwinkle back.",
+   "retired": false,
+   "fym": "maisonmahj.com/the-flower-market-mat",
+   "lowres": false,
+   "holiday": false,
+   "partner": false,
+   "px": [
+    1188,
+    1165
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
+  },
+  {
+   "group": "picks",
+   "name": "Lridoria",
+   "brand": "Virora Mahjong",
+   "img": "assets/albums/east-meets-west-periwinkle/mats/virora-mahjong-lridoria.jpg",
+   "why": "Blue and periwinkle lattice with turquoise; a tonal match for the back.",
+   "retired": false,
+   "fym": "www.viroramahjong.com/lridoria",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1200,
+    1198
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
+  },
+  {
    "group": "holiday",
    "name": "Winter Jewel",
    "brand": "Let's Be Besties",
@@ -674,22 +693,6 @@
    "px": [
     1200,
     1197
-   ]
-  },
-  {
-   "group": "holiday",
-   "name": "Blue Stripes",
-   "brand": "Peace Love Mahjong",
-   "img": "assets/albums/east-meets-west-periwinkle/mats/peace-love-mahjong-blue-stripes.jpg",
-   "why": "Blue and white stripes with a wavy frame: a Hanukkah mat in the backs' blues.",
-   "retired": false,
-   "fym": "peacelovemahjong.com/mahjong-mats-hanukkah?v=67570489458980",
-   "lowres": true,
-   "holiday": true,
-   "partner": true,
-   "px": [
-    468,
-    472
    ]
   }
  ]
