@@ -60,7 +60,9 @@ def figure(n, s, hol):
     pg = brandpg(m) if (m and partner) else None
     by = f'<a href="{pg}">{e(brand)}</a>' if pg else e(brand)
     ret = '<span class="mm3-ret">Retired</span>' if retired else ''
-    label = mat if mat.lower().endswith(' mat') else mat + ' Mat'
+    _n = s.get('short') or mat
+    _n = re.sub(r'(?i)^the\s+', '', _n); _n = re.sub(r'(?i)\s+mat\b(?=\s*-)', '', _n)
+    label = _n if _n.lower().endswith(' mat') else _n + ' Mat'
     if brand == 'Mahjong Register': u = plain(u)
     if retired and brand == 'Oh My Mahjong':
         btn = f'<a class="mm3-btn" href="{e(D["mats"]["www.ohmymahjong.com/serendipity-mat-in-tube"]["u"].split("?")[0])}?redirect=%2Fcollections%2Fmats" target="_blank" rel="sponsored noopener">Shop Current OMM Mats</a>'
