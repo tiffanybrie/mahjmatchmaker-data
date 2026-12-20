@@ -120,24 +120,6 @@
   },
   {
    "group": "picks",
-   "name": "Emerald Society",
-   "brand": "Bougie Mahjong",
-   "img": "assets/albums/east-meets-west-emerald/mats/bougie-mahjong-emerald-society.jpg",
-   "why": "Solid emerald with a white line: the back color, plain and strong.",
-   "retired": false,
-   "fym": "bougiemahjong.com/emerald-society-mahjong-mat",
-   "lowres": false,
-   "holiday": false,
-   "partner": false,
-   "px": [
-    2400,
-    2400
-   ],
-   "photo_src": "https://cdn.shopify.com/s/files/1/0699/9326/7370/files/front-mat-emerald-society.png",
-   "photo_match_d": 0.4
-  },
-  {
-   "group": "picks",
    "name": "Cherry Blossom Malachite",
    "brand": "Miss Mahjong",
    "img": "assets/albums/east-meets-west-emerald/mats/miss-mahjong-cherry-blossom-malachite.jpg",
@@ -199,24 +181,6 @@
     639,
     640
    ]
-  },
-  {
-   "group": "picks",
-   "name": "Pop Bloom with Instructions",
-   "brand": "Let's Be Besties",
-   "img": "assets/albums/east-meets-west-emerald/mats/let-s-be-besties-pop-bloom-with-instructions.jpg",
-   "why": "Teal centre ringed with bright painted flowers: every face color around the back color.",
-   "retired": false,
-   "fym": "letsbebesties.com/pop-bloom-with-directions-mahjong-mat",
-   "lowres": false,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    2400,
-    2400
-   ],
-   "photo_src": "https://cdn.shopify.com/s/files/1/0717/6178/9088/files/PopBloomwithinstructions31smallfile_0b6f08b5-37a1-4103-af3a-8fae86227d4a.png",
-   "photo_match_d": 0.9
   },
   {
    "group": "picks",
@@ -422,24 +386,6 @@
   },
   {
    "group": "picks",
-   "name": "Morocco",
-   "brand": "Let's Be Besties",
-   "img": "assets/albums/east-meets-west-emerald/mats/let-s-be-besties-morocco.jpg",
-   "why": "Purple, coral and teal tile pattern on cream: three face colors, neatly.",
-   "retired": false,
-   "fym": "letsbebesties.com/morocco-lillian-claire-designs-artist-mahjong-mat",
-   "lowres": false,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    1463,
-    1463
-   ],
-   "photo_src": "https://cdn.shopify.com/s/files/1/0717/6178/9088/files/LBBMOROCCOWEB.png",
-   "photo_match_d": 0.6
-  },
-  {
-   "group": "picks",
    "name": "Butterfly",
    "brand": "Wren Mats",
    "img": "assets/albums/east-meets-west-emerald/mats/wren-mats-butterfly.jpg",
@@ -452,22 +398,6 @@
    "px": [
     640,
     640
-   ]
-  },
-  {
-   "group": "picks",
-   "name": "Border – Mango",
-   "brand": "Peace Love Mahjong",
-   "img": "assets/albums/east-meets-west-emerald/mats/peace-love-mahjong-border-mango.jpg",
-   "why": "Soft orange with a teal border: the orange stars with a line of the back color.",
-   "retired": false,
-   "fym": "peacelovemahjong.com/mahjong-mats-solid-borders?v=52799171592484",
-   "lowres": true,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    501,
-    515
    ]
   },
   {
@@ -649,6 +579,91 @@
     744,
     746
    ]
+  },
+  {
+   "group": "picks",
+   "name": "Caroline in Peacock",
+   "brand": "Mahj & Vine",
+   "img": "assets/albums/east-meets-west-emerald/mats/mahj-vine-caroline-in-peacock.jpg",
+   "why": "Teal centre with a jewel-tone floral border: the emerald back, matched.",
+   "retired": false,
+   "fym": "mahjandvine.com/caroline-in-peacock",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1200,
+    1200
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
+  },
+  {
+   "group": "picks",
+   "name": "Sunday Premium",
+   "brand": "Sunday Mahjong",
+   "img": "assets/albums/east-meets-west-emerald/mats/sunday-mahjong-sunday-premium.jpg",
+   "why": "Teal mat with a crane medallion and orange trim that picks up the orange faces.",
+   "retired": false,
+   "fym": "sundaymahjong.com/sunday-premium-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "partner": false,
+   "px": [
+    1118,
+    1119
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
+  },
+  {
+   "group": "picks",
+   "name": "Green Octopus (Beachy Mahj)",
+   "brand": "Spools",
+   "img": "assets/albums/east-meets-west-emerald/mats/spools-green-octopus-beachy-mahj.jpg",
+   "why": "Emerald-teal ground with a multicolour octopus in the faces' colours.",
+   "retired": false,
+   "fym": "spools.com/mahjong-mat-green-octopus-by-beachy-mahj",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    640,
+    640
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
+  },
+  {
+   "group": "picks",
+   "name": "Plum Panda Premium",
+   "brand": "Sunday Mahjong",
+   "img": "assets/albums/east-meets-west-emerald/mats/sunday-mahjong-plum-panda-premium.jpg",
+   "why": "Deep green with a coral and lilac border; echoes the panda jokers.",
+   "retired": false,
+   "fym": "sundaymahjong.com/plum-panda-premium-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "partner": false,
+   "px": [
+    1200,
+    1194
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
+  },
+  {
+   "group": "picks",
+   "name": "Flirty Leopards Mint Julep",
+   "brand": "Bespoke Mahjong",
+   "img": "assets/albums/east-meets-west-emerald/mats/bespoke-mahjong-flirty-leopards-mint-julep.jpg",
+   "why": "Mint with pink leopards: the mint faces and the pink, together.",
+   "retired": false,
+   "fym": "www.bespokemahjong.com/flirtyleopardsmintjulep",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    798,
+    802
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
   },
   {
    "group": "holiday",

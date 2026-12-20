@@ -1,0 +1,1139 @@
+{
+ "set": "East Meets West Emerald",
+ "status": "DRAFT: Claude's own picks, pending Tiffany's review",
+ "groups": {
+  "picks": "Mat matches for East Meets West Emerald",
+  "holiday": "Holiday",
+  "yours": "Your adds"
+ },
+ "cards": [
+  {
+   "order": 1,
+   "group": "picks",
+   "mat": "East Meets West – Magenta",
+   "brand": "Bam Bird Boutique",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "east-meets-west-emerald-mahjong-tiles-bam-bird-boutique-east-meets-west-magenta-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/east-meets-west-emerald/mats/bam-bird-boutique-east-meets-west-magenta.jpg",
+   "racks": [
+    "Bam Bird Boutique Teal Wood",
+    "Bam Bird Boutique Walnut"
+   ],
+   "mat_racks": [
+    "Bam Bird Boutique Dusty Lilac Wood",
+    "Bird & Bamboo Gold Metallic"
+   ],
+   "why": "Bam Bird's own East Meets West mat in magenta: made for this set, and the pink on the faces against emerald backs.",
+   "fym": "www.bambirdboutique.com/east-meets-west-neoprene-mat?v=49857170735413",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 2,
+   "group": "picks",
+   "mat": "East Meets West – Purple",
+   "brand": "Bam Bird Boutique",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "east-meets-west-emerald-mahjong-tiles-bam-bird-boutique-east-meets-west-purple-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/east-meets-west-emerald/mats/bam-bird-boutique-east-meets-west-purple.jpg",
+   "racks": [
+    "Bam Bird Boutique Teal Wood",
+    "Bam Bird Boutique Walnut"
+   ],
+   "mat_racks": [
+    "Bam Bird Boutique Dusty Lilac Wood",
+    "Bird & Bamboo Berry Purple"
+   ],
+   "why": "Bam Bird's East Meets West mat in purple: the purple from the pagodas and pandas.",
+   "fym": "www.bambirdboutique.com/east-meets-west-neoprene-mat?v=49857170702645",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 3,
+   "group": "picks",
+   "mat": "East Meets West – Sky blue",
+   "brand": "Bam Bird Boutique",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "east-meets-west-emerald-mahjong-tiles-bam-bird-boutique-east-meets-west-sky-blue-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/east-meets-west-emerald/mats/bam-bird-boutique-east-meets-west-sky-blue.jpg",
+   "racks": [
+    "Bam Bird Boutique Teal Wood",
+    "Bam Bird Boutique Walnut"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Macaron Blue",
+    "Bird & Bamboo Light Blue"
+   ],
+   "why": "Bam Bird's East Meets West mat in sky blue: the blue of the dot tiles, light under the deep green.",
+   "fym": "www.bambirdboutique.com/east-meets-west-neoprene-mat?v=49857170669877",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 4,
+   "group": "picks",
+   "mat": "Boots & Bubbles – Green",
+   "brand": "Bam Bird Boutique",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "east-meets-west-emerald-mahjong-tiles-bam-bird-boutique-boots-and-bubbles-green-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/east-meets-west-emerald/mats/bam-bird-boutique-boots-bubbles-green.jpg",
+   "racks": [
+    "Bam Bird Boutique Teal Wood",
+    "Bam Bird Boutique Walnut"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Macaron Green",
+    "Bird & Bamboo Teal"
+   ],
+   "why": "Bam Bird's bright green with white blossom corners: a livelier shade of the backs.",
+   "fym": "www.bambirdboutique.com/boots-bubbles-neoprene-mahjong-mat?v=67615057051957",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 5,
+   "group": "picks",
+   "mat": "Plaid – Green with Pink",
+   "brand": "Bam Bird Boutique",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "east-meets-west-emerald-mahjong-tiles-bam-bird-boutique-plaid-green-with-pink-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/east-meets-west-emerald/mats/bam-bird-boutique-plaid-green-with-pink.jpg",
+   "racks": [
+    "Bam Bird Boutique Teal Wood",
+    "Bam Bird Boutique Walnut"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Teal",
+    "Bird & Bamboo Evergreen"
+   ],
+   "why": "Bam Bird's green plaid with a pink line: tonal with the backs.",
+   "fym": "www.bambirdboutique.com/plaid-neoprene-mahjong-mat?v=67963852194101",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 6,
+   "group": "picks",
+   "mat": "Plaid – Green and Blue",
+   "brand": "Bam Bird Boutique",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "east-meets-west-emerald-mahjong-tiles-bam-bird-boutique-plaid-green-and-blue-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/east-meets-west-emerald/mats/bam-bird-boutique-plaid-green-and-blue.jpg",
+   "racks": [
+    "Bam Bird Boutique Teal Wood",
+    "Bam Bird Boutique Walnut"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Evergreen",
+    "Bird & Bamboo Harbor Blue"
+   ],
+   "why": "Bam Bird's dark green and blue plaid: the backs and the blue dots, quietly.",
+   "fym": "www.bambirdboutique.com/plaid-neoprene-mahjong-mat?v=67963728232757",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 7,
+   "group": "picks",
+   "mat": "Dark Teal Cocktail Hour",
+   "brand": "Peace Love Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "east-meets-west-emerald-mahjong-tiles-peace-love-mahjong-dark-teal-cocktail-hour-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/east-meets-west-emerald/mats/peace-love-mahjong-dark-teal-cocktail-hour.jpg",
+   "racks": [
+    "Bam Bird Boutique Teal Wood",
+    "Bam Bird Boutique Walnut"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Forest Green",
+    "Bird & Bamboo Misty Spruce"
+   ],
+   "why": "Emerald teal with a gold border: almost the exact back color.",
+   "fym": "peacelovemahjong.com/mahjong-mats-patterns?v=52799368134948",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 8,
+   "group": "picks",
+   "mat": "Cherry Blossom Malachite",
+   "brand": "Miss Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "east-meets-west-emerald-mahjong-tiles-miss-mahjong-cherry-blossom-malachite-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/east-meets-west-emerald/mats/miss-mahjong-cherry-blossom-malachite.jpg",
+   "racks": [
+    "Bam Bird Boutique Teal Wood",
+    "Bam Bird Boutique Walnut"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Mauve",
+    "Bird & Bamboo Forest Green"
+   ],
+   "why": "Teal and malachite with lilac blossoms: the backs, with the purple from the faces.",
+   "fym": "missmahjong.com/cherry-blossom-mahjong-playing-mat-malachite",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 9,
+   "group": "picks",
+   "mat": "Midnight Peacock",
+   "brand": "Anders Ruff",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "east-meets-west-emerald-mahjong-tiles-anders-ruff-midnight-peacock-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/east-meets-west-emerald/mats/anders-ruff-midnight-peacock.jpg",
+   "racks": [
+    "Bam Bird Boutique Teal Wood",
+    "Bam Bird Boutique Walnut"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Evergreen",
+    "Bird & Bamboo Jade"
+   ],
+   "why": "Dark green with gold palms around a sage centre: deeper than the backs, same family.",
+   "fym": "shop.andersruff.com/midnight-peacock-mahjong-mat",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 10,
+   "group": "picks",
+   "mat": "Emerald Lace",
+   "brand": "Let's Be Besties",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "east-meets-west-emerald-mahjong-tiles-lets-be-besties-emerald-lace-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/east-meets-west-emerald/mats/let-s-be-besties-emerald-lace.jpg",
+   "racks": [
+    "Bam Bird Boutique Teal Wood",
+    "Bam Bird Boutique Walnut"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Matcha",
+    "Bird & Bamboo Forest Green"
+   ],
+   "why": "Emerald and cobalt lace: the backs and the blue star tiles.",
+   "fym": "letsbebesties.com/emerald-lace-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 11,
+   "group": "picks",
+   "mat": "Mint Green Royal Palm",
+   "brand": "Sweet Jojo Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "east-meets-west-emerald-mahjong-tiles-sweet-jojo-mahjong-mint-green-royal-palm-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/east-meets-west-emerald/mats/sweet-jojo-mahjong-mint-green-royal-palm.jpg",
+   "racks": [
+    "Bam Bird Boutique Teal Wood",
+    "Bam Bird Boutique Walnut"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Pink Coral",
+    "Mahjong Register Peacock Teal"
+   ],
+   "why": "Teal centre framed in coral and mint: the back color plus the orange and mint on the faces.",
+   "fym": "sweetjojomahjong.com/mint-green-royal-palm-collection-mahjong-mat-for-table-shipped-rolled-copy",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 12,
+   "group": "picks",
+   "mat": "Chinoiserie Pagoda",
+   "brand": "Let's Be Besties",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "east-meets-west-emerald-mahjong-tiles-lets-be-besties-chinoiserie-pagoda-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/east-meets-west-emerald/mats/let-s-be-besties-chinoiserie-pagoda.jpg",
+   "racks": [
+    "Bam Bird Boutique Teal Wood",
+    "Bam Bird Boutique Walnut"
+   ],
+   "mat_racks": [
+    "Peace Love Mahjong Pink",
+    "My Fair Mahjong Indigo Blue"
+   ],
+   "why": "A pagoda in pink, teal and coral: the pagoda craks, as a mat.",
+   "fym": "letsbebesties.com/chinoiserie-pagoda-wanda-viola-artist-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 13,
+   "group": "picks",
+   "mat": "Tropicana",
+   "brand": "Let's Be Besties",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "east-meets-west-emerald-mahjong-tiles-lets-be-besties-tropicana-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/east-meets-west-emerald/mats/let-s-be-besties-tropicana.jpg",
+   "racks": [
+    "Bam Bird Boutique Teal Wood",
+    "Bam Bird Boutique Walnut"
+   ],
+   "mat_racks": [
+    "Peace Love Mahjong Chartreuse",
+    "Bird & Bamboo Persimmon"
+   ],
+   "why": "Lime, orange, teal and pink geometry: as bright as the faces.",
+   "fym": "letsbebesties.com/tropicana-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 14,
+   "group": "picks",
+   "mat": "Wildest Blooms",
+   "brand": "Peace Love Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "east-meets-west-emerald-mahjong-tiles-peace-love-mahjong-wildest-blooms-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/east-meets-west-emerald/mats/peace-love-mahjong-wildest-blooms.jpg",
+   "racks": [
+    "Bam Bird Boutique Teal Wood",
+    "Bam Bird Boutique Walnut"
+   ],
+   "mat_racks": [
+    "Anders Ruff MAHJenta Pink Scalloped",
+    "Bird & Bamboo Purple"
+   ],
+   "why": "Cut-out flowers in purple, pink and teal: the faces' purple and pink with a green close to the backs.",
+   "fym": "peacelovemahjong.com/mahjong-mats-flowers?v=52799162319140",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 15,
+   "group": "picks",
+   "mat": "Chinoiserie Songbird",
+   "brand": "Mahj & Vine",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "east-meets-west-emerald-mahjong-tiles-mahj-and-vine-chinoiserie-songbird-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/east-meets-west-emerald/mats/mahj-vine-chinoiserie-songbird.jpg",
+   "racks": [
+    "Bam Bird Boutique Teal Wood",
+    "Bam Bird Boutique Walnut"
+   ],
+   "mat_racks": [
+    "Peace Love Mahjong Pink",
+    "Bird & Bamboo Avocado"
+   ],
+   "why": "Hot pink and green chinoiserie: pink faces, green backs.",
+   "fym": "mahjandvine.com/chinoiserie-song-bird",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 16,
+   "group": "picks",
+   "mat": "Hampton",
+   "brand": "Oh My Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "east-meets-west-emerald-mahjong-tiles-oh-my-mahjong-hampton-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/east-meets-west-emerald/mats/oh-my-mahjong-hampton.jpg",
+   "racks": [
+    "Bam Bird Boutique Teal Wood",
+    "Bam Bird Boutique Walnut"
+   ],
+   "mat_racks": [
+    "Peace Love Mahjong Chartreuse",
+    "My Fair Mahjong Macaron Blue"
+   ],
+   "why": "Chartreuse and aqua with coral accents: the yellow-green of the stars on the backs.",
+   "fym": "www.ohmymahjong.com/hampton-mat-in-tube",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 17,
+   "group": "picks",
+   "mat": "Flora Belle",
+   "brand": "Anders Ruff",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "east-meets-west-emerald-mahjong-tiles-anders-ruff-flora-belle-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/east-meets-west-emerald/mats/anders-ruff-flora-belle.jpg",
+   "racks": [
+    "Bam Bird Boutique Teal Wood",
+    "Bam Bird Boutique Walnut"
+   ],
+   "mat_racks": [
+    "Bam Bird Boutique Dusty Lilac Wood",
+    "Virora Maldives Green"
+   ],
+   "why": "Pink florals around an aqua centre: soft pink and green with a teal nod to the backs.",
+   "fym": "shop.andersruff.com/flora-belle-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 18,
+   "group": "picks",
+   "mat": "Paisley Jubilee",
+   "brand": "Mahjong Register",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "east-meets-west-emerald-mahjong-tiles-mahjong-register-paisley-jubilee-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/east-meets-west-emerald/mats/mahjong-register-paisley-jubilee.jpg",
+   "racks": [
+    "Bam Bird Boutique Teal Wood",
+    "Bam Bird Boutique Walnut"
+   ],
+   "mat_racks": [
+    "Peace Love Mahjong Pink",
+    "Bird & Bamboo Glowstick"
+   ],
+   "why": "Yellow, pink and aqua paisley: the faces' brights on a light ground.",
+   "fym": "mahjongregister.com/paisley-jubilee-neoprene-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 19,
+   "group": "picks",
+   "mat": "Chartreuse Garden",
+   "brand": "Bespoke Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "east-meets-west-emerald-mahjong-tiles-bespoke-mahjong-chartreuse-garden-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/east-meets-west-emerald/mats/bespoke-mahjong-chartreuse-garden.jpg",
+   "racks": [
+    "Bam Bird Boutique Teal Wood",
+    "Bam Bird Boutique Walnut"
+   ],
+   "mat_racks": [
+    "Miss Mahjong Iridescent Opal Scalloped",
+    "Bird & Bamboo Basil"
+   ],
+   "why": "Chartreuse with a border of bright flowers: the yellow star on the backs, with every face color.",
+   "fym": "www.bespokemahjong.com/preorder-sapphire-blue-garden-mat-copy",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 20,
+   "group": "picks",
+   "mat": "Border – Lemon",
+   "brand": "Peace Love Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "east-meets-west-emerald-mahjong-tiles-peace-love-mahjong-border-lemon-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/east-meets-west-emerald/mats/peace-love-mahjong-border-lemon.jpg",
+   "racks": [
+    "Bam Bird Boutique Teal Wood",
+    "Bam Bird Boutique Walnut"
+   ],
+   "mat_racks": [
+    "Peace Love Mahjong Chartreuse",
+    "Bird & Bamboo Glowstick"
+   ],
+   "why": "Chartreuse yellow: the yellow star on every back, pulled out as the whole mat.",
+   "fym": "peacelovemahjong.com/mahjong-mats-solid-borders?v=52799171559716",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 21,
+   "group": "picks",
+   "mat": "Chartreuse Cherries",
+   "brand": "Peace Love Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "east-meets-west-emerald-mahjong-tiles-peace-love-mahjong-chartreuse-cherries-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/east-meets-west-emerald/mats/peace-love-mahjong-chartreuse-cherries.jpg",
+   "racks": [
+    "Bam Bird Boutique Teal Wood",
+    "Bam Bird Boutique Walnut"
+   ],
+   "mat_racks": [
+    "Peace Love Mahjong Chartreuse",
+    "Bird & Bamboo Glowstick"
+   ],
+   "why": "Chartreuse with a red dotted border: yellow-green and a pop of red.",
+   "fym": "peacelovemahjong.com/mahjong-mats-patterns?v=52799193973028",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 22,
+   "group": "picks",
+   "mat": "Palm Beach Punch",
+   "brand": "Peace Love Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "east-meets-west-emerald-mahjong-tiles-peace-love-mahjong-palm-beach-punch-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/east-meets-west-emerald/mats/peace-love-mahjong-palm-beach-punch.jpg",
+   "racks": [
+    "Bam Bird Boutique Teal Wood",
+    "Bam Bird Boutique Walnut"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Macaron Green",
+    "Virora Pink"
+   ],
+   "why": "Coral, mint and lilac swirl: the peach, mint and purple on the faces.",
+   "fym": "peacelovemahjong.com/mahjong-mats-flowers?v=52799162417444",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 23,
+   "group": "picks",
+   "mat": "Poppies in Lime",
+   "brand": "Let's Be Besties",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "east-meets-west-emerald-mahjong-tiles-lets-be-besties-poppies-in-lime-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/east-meets-west-emerald/mats/let-s-be-besties-poppies-in-lime.jpg",
+   "racks": [
+    "Bam Bird Boutique Teal Wood",
+    "Bam Bird Boutique Walnut"
+   ],
+   "mat_racks": [
+    "Peace Love Mahjong Chartreuse",
+    "Peace Love Mahjong Pink"
+   ],
+   "why": "Lime border with pink and orange poppies: bright and floral like the flower tiles.",
+   "fym": "letsbebesties.com/poppies-in-lime-lillian-claire-designs-artist-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 24,
+   "group": "picks",
+   "mat": "Butterfly",
+   "brand": "Wren Mats",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "east-meets-west-emerald-mahjong-tiles-wren-mats-butterfly-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/east-meets-west-emerald/mats/wren-mats-butterfly.jpg",
+   "racks": [
+    "Bam Bird Boutique Teal Wood",
+    "Bam Bird Boutique Walnut"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Macaron Pink",
+    "Bird & Bamboo Forest Green"
+   ],
+   "why": "Pastel butterflies on peach: the peach and mint of the faces.",
+   "fym": "www.wrenmats.com/watercolor-floral-wz34m",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 25,
+   "group": "picks",
+   "mat": "Border – Violet",
+   "brand": "Peace Love Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "east-meets-west-emerald-mahjong-tiles-peace-love-mahjong-border-violet-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/east-meets-west-emerald/mats/peace-love-mahjong-border-violet.jpg",
+   "racks": [
+    "Bam Bird Boutique Teal Wood",
+    "Bam Bird Boutique Walnut"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Purple",
+    "Bird & Bamboo Periwinkle Blue"
+   ],
+   "why": "Violet with a pink border: purple and pink from the faces.",
+   "fym": "peacelovemahjong.com/mahjong-mats-solid-borders?v=52799171494180",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 26,
+   "group": "picks",
+   "mat": "Midnight Mahj – Purple",
+   "brand": "Peace Love Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "east-meets-west-emerald-mahjong-tiles-peace-love-mahjong-midnight-mahj-purple-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/east-meets-west-emerald/mats/peace-love-mahjong-midnight-mahj-purple.jpg",
+   "racks": [
+    "Bam Bird Boutique Teal Wood",
+    "Bam Bird Boutique Walnut"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Purple",
+    "Bird & Bamboo Periwinkle Blue"
+   ],
+   "why": "Purple with a pink and teal disco ball: the purple pandas, plus teal.",
+   "fym": "peacelovemahjong.com/mahjong-mats-patterns?v=52799194038564",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 27,
+   "group": "picks",
+   "mat": "Plaid – Pink on Pink",
+   "brand": "Bam Bird Boutique",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "east-meets-west-emerald-mahjong-tiles-bam-bird-boutique-plaid-pink-on-pink-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/east-meets-west-emerald/mats/bam-bird-boutique-plaid-pink-on-pink.jpg",
+   "racks": [
+    "Bam Bird Boutique Teal Wood",
+    "Bam Bird Boutique Walnut"
+   ],
+   "mat_racks": [
+    "Anders Ruff MAHJenta Pink Scalloped",
+    "Peace Love Mahjong Pink"
+   ],
+   "why": "Bam Bird's pink plaid: pink under emerald is a classic.",
+   "fym": "www.bambirdboutique.com/plaid-neoprene-mahjong-mat?v=67963728199989",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 28,
+   "group": "picks",
+   "mat": "Simply Scalloped",
+   "brand": "Bam Bird Boutique",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "east-meets-west-emerald-mahjong-tiles-bam-bird-boutique-simply-scalloped-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/east-meets-west-emerald/mats/bam-bird-boutique-simply-scalloped.jpg",
+   "racks": [
+    "Bam Bird Boutique Teal Wood",
+    "Bam Bird Boutique Walnut"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Purple",
+    "Virora Purple"
+   ],
+   "why": "Bam Bird's lavender pinstripe: the purple from the faces, kept soft.",
+   "fym": "www.bambirdboutique.com/simply-scalloped-neoprene-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 29,
+   "group": "picks",
+   "mat": "Hot Pink Crocodile",
+   "brand": "YOLO Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "east-meets-west-emerald-mahjong-tiles-yolo-mahjong-hot-pink-crocodile-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/east-meets-west-emerald/mats/yolo-mahjong-hot-pink-crocodile.jpg",
+   "racks": [
+    "Bam Bird Boutique Teal Wood",
+    "Bam Bird Boutique Walnut"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Magenta",
+    "Bird & Bamboo Magenta"
+   ],
+   "why": "Hot pink croc print: the loudest pink against the green backs.",
+   "fym": "www.yolomahjong.com/mahjong-mat-31-5x31-5-ship-folded-4",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 30,
+   "group": "picks",
+   "mat": "Border – Dark Green",
+   "brand": "Peace Love Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "east-meets-west-emerald-mahjong-tiles-peace-love-mahjong-border-dark-green-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/east-meets-west-emerald/mats/peace-love-mahjong-border-dark-green.jpg",
+   "racks": [
+    "Bam Bird Boutique Teal Wood",
+    "Bam Bird Boutique Walnut"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Evergreen",
+    "Bird & Bamboo Basil"
+   ],
+   "why": "Muted dark green with a pink line: tonal with the backs.",
+   "fym": "peacelovemahjong.com/mahjong-mats-solid-borders?v=52799171395876",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 31,
+   "group": "picks",
+   "mat": "Green Gingham",
+   "brand": "Wren Mats",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "east-meets-west-emerald-mahjong-tiles-wren-mats-green-gingham-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/east-meets-west-emerald/mats/wren-mats-green-gingham.jpg",
+   "racks": [
+    "Bam Bird Boutique Teal Wood",
+    "Bam Bird Boutique Walnut"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Seafoam",
+    "Bird & Bamboo Jade"
+   ],
+   "why": "Sage gingham: a softer green that lets the emerald backs lead.",
+   "fym": "www.wrenmats.com/the-pink-mat-rye8z",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 32,
+   "group": "picks",
+   "mat": "Sage Green Crocodile Print",
+   "brand": "YOLO Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "east-meets-west-emerald-mahjong-tiles-yolo-mahjong-sage-green-crocodile-print-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/east-meets-west-emerald/mats/yolo-mahjong-sage-green-crocodile-print.jpg",
+   "racks": [
+    "Bam Bird Boutique Teal Wood",
+    "Bam Bird Boutique Walnut"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Seafoam",
+    "Bird & Bamboo Jade"
+   ],
+   "why": "Pale mint croc print: the mint on the faces.",
+   "fym": "yolomahjong.com/sage-green-crocodile-print-mahjong-mat-shipped-rolled-up",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 33,
+   "group": "picks",
+   "mat": "Botanic Blush",
+   "brand": "Mahj & Vine",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "east-meets-west-emerald-mahjong-tiles-mahj-and-vine-botanic-blush-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/east-meets-west-emerald/mats/mahj-vine-botanic-blush.jpg",
+   "racks": [
+    "Bam Bird Boutique Teal Wood",
+    "Bam Bird Boutique Walnut"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Macaron Pink",
+    "Bird & Bamboo Coral"
+   ],
+   "why": "Peach and pink trellis: the peach on the faces, warm against emerald.",
+   "fym": "mahjandvine.com/pre-order-botanic-blush",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 34,
+   "group": "picks",
+   "mat": "Petal Parade",
+   "brand": "Mahj & Vine",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "east-meets-west-emerald-mahjong-tiles-mahj-and-vine-petal-parade-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/east-meets-west-emerald/mats/mahj-vine-petal-parade.jpg",
+   "racks": [
+    "Bam Bird Boutique Teal Wood",
+    "Bam Bird Boutique Walnut"
+   ],
+   "mat_racks": [
+    "Peace Love Mahjong Pink",
+    "Bird & Bamboo Peony"
+   ],
+   "why": "Pink with a yellow and aqua frame: pink, yellow and aqua, all on the faces.",
+   "fym": "mahjandvine.com/pre-order-sapphire-soiree-copy",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 35,
+   "group": "picks",
+   "mat": "Limoncello Tile",
+   "brand": "Anders Ruff",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "east-meets-west-emerald-mahjong-tiles-anders-ruff-limoncello-tile-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/east-meets-west-emerald/mats/anders-ruff-limoncello-tile.jpg",
+   "racks": [
+    "Bam Bird Boutique Teal Wood",
+    "Bam Bird Boutique Walnut"
+   ],
+   "mat_racks": [
+    "Bam Bird Boutique Indigo",
+    "Bird & Bamboo Cornflower Blue"
+   ],
+   "why": "Blue and white tile with lemons: the blue star tiles and the yellow.",
+   "fym": "shop.andersruff.com/limoncello-tile-mahjong-mat",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 36,
+   "group": "picks",
+   "mat": "Caroline in Peacock",
+   "brand": "Mahj & Vine",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "east-meets-west-emerald-mahjong-tiles-mahj-and-vine-caroline-in-peacock-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/east-meets-west-emerald/mats/mahj-vine-caroline-in-peacock.jpg",
+   "racks": [
+    "Bam Bird Boutique Teal Wood",
+    "Bam Bird Boutique Walnut"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Hot Pink",
+    "Bird & Bamboo Dark Navy"
+   ],
+   "why": "Teal centre with a jewel-tone floral border: the emerald back, matched.",
+   "fym": "mahjandvine.com/caroline-in-peacock",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 37,
+   "group": "picks",
+   "mat": "Sunday Premium",
+   "brand": "Sunday Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": false,
+   "file": "east-meets-west-emerald-mahjong-tiles-sunday-mahjong-sunday-premium-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/east-meets-west-emerald/mats/sunday-mahjong-sunday-premium.jpg",
+   "racks": [
+    "Bam Bird Boutique Teal Wood",
+    "Bam Bird Boutique Walnut"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Teal",
+    "Bird & Bamboo Pistachio"
+   ],
+   "why": "Teal mat with a crane medallion and orange trim that picks up the orange faces.",
+   "fym": "sundaymahjong.com/sunday-premium-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 38,
+   "group": "picks",
+   "mat": "Green Octopus (Beachy Mahj)",
+   "brand": "Spools",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "east-meets-west-emerald-mahjong-tiles-spools-green-octopus-beachy-mahj-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/east-meets-west-emerald/mats/spools-green-octopus-beachy-mahj.jpg",
+   "racks": [
+    "Bam Bird Boutique Teal Wood",
+    "Bam Bird Boutique Walnut"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Forest Green",
+    "Bird & Bamboo Radish"
+   ],
+   "why": "Emerald-teal ground with a multicolour octopus in the faces' colours.",
+   "fym": "spools.com/mahjong-mat-green-octopus-by-beachy-mahj",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 39,
+   "group": "picks",
+   "mat": "Plum Panda Premium",
+   "brand": "Sunday Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": false,
+   "file": "east-meets-west-emerald-mahjong-tiles-sunday-mahjong-plum-panda-premium-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/east-meets-west-emerald/mats/sunday-mahjong-plum-panda-premium.jpg",
+   "racks": [
+    "Bam Bird Boutique Teal Wood",
+    "Bam Bird Boutique Walnut"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Forest Green",
+    "Bird & Bamboo Eggplant"
+   ],
+   "why": "Deep green with a coral and lilac border; echoes the panda jokers.",
+   "fym": "sundaymahjong.com/plum-panda-premium-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 40,
+   "group": "picks",
+   "mat": "Flirty Leopards Mint Julep",
+   "brand": "Bespoke Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "east-meets-west-emerald-mahjong-tiles-bespoke-mahjong-flirty-leopards-mint-julep-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/east-meets-west-emerald/mats/bespoke-mahjong-flirty-leopards-mint-julep.jpg",
+   "racks": [
+    "Bam Bird Boutique Teal Wood",
+    "Bam Bird Boutique Walnut"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Seafoam",
+    "Peace Love Mahjong Pink"
+   ],
+   "why": "Mint with pink leopards: the mint faces and the pink, together.",
+   "fym": "www.bespokemahjong.com/flirtyleopardsmintjulep",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 41,
+   "group": "holiday",
+   "mat": "Bandana – Holiday Green/Pink accents",
+   "brand": "Bam Bird Boutique",
+   "retired_mat": false,
+   "holiday": true,
+   "partner": true,
+   "file": "east-meets-west-emerald-mahjong-tiles-bam-bird-boutique-bandana-holiday-green-pink-accents-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/east-meets-west-emerald/mats/bam-bird-boutique-bandana-holiday-green-pink-accents.jpg",
+   "racks": [
+    "Bam Bird Boutique Teal Wood",
+    "Bam Bird Boutique Walnut"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Forest Green",
+    "Bird & Bamboo Magenta"
+   ],
+   "why": "Bam Bird's green holiday bandana: the back color, festive.",
+   "fym": "www.bambirdboutique.com/bandana-neoprene-mahjong-mat?v=53345465237813",
+   "lowres": false,
+   "caption_note": "Holiday match",
+   "rack_notes": []
+  },
+  {
+   "order": 42,
+   "group": "holiday",
+   "mat": "Festive Frost",
+   "brand": "Let's Be Besties",
+   "retired_mat": false,
+   "holiday": true,
+   "partner": true,
+   "file": "east-meets-west-emerald-mahjong-tiles-lets-be-besties-festive-frost-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/east-meets-west-emerald/mats/let-s-be-besties-festive-frost.jpg",
+   "racks": [
+    "Bam Bird Boutique Teal Wood",
+    "Bam Bird Boutique Walnut"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Forest Green",
+    "Bird & Bamboo Teal"
+   ],
+   "why": "A pink and white snowflake on bright green: Christmas in emerald and pink.",
+   "fym": "letsbebesties.com/festive-frost-neoprene-mahjong-mat",
+   "lowres": false,
+   "caption_note": "Holiday match",
+   "rack_notes": []
+  },
+  {
+   "order": 43,
+   "group": "holiday",
+   "mat": "Winter Jewel",
+   "brand": "Let's Be Besties",
+   "retired_mat": false,
+   "holiday": true,
+   "partner": true,
+   "file": "east-meets-west-emerald-mahjong-tiles-lets-be-besties-winter-jewel-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/east-meets-west-emerald/mats/let-s-be-besties-winter-jewel.jpg",
+   "racks": [
+    "Bam Bird Boutique Teal Wood",
+    "Bam Bird Boutique Walnut"
+   ],
+   "mat_racks": [
+    "Miss Mahjong Scalloped Iridescent Opal",
+    "Bird & Bamboo Ballet Pink"
+   ],
+   "why": "A jewel-tone snowflake on teal: winter in the backs' color.",
+   "fym": "letsbebesties.com/winter-jewel-neoprene-mahjong-mat",
+   "lowres": false,
+   "caption_note": "Holiday match",
+   "rack_notes": []
+  },
+  {
+   "order": 44,
+   "group": "holiday",
+   "mat": "Watercolor Christmas Tree",
+   "brand": "Anders Ruff",
+   "retired_mat": false,
+   "holiday": true,
+   "partner": true,
+   "file": "east-meets-west-emerald-mahjong-tiles-anders-ruff-watercolor-christmas-tree-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/east-meets-west-emerald/mats/anders-ruff-watercolor-christmas-tree.jpg",
+   "racks": [
+    "Bam Bird Boutique Teal Wood",
+    "Bam Bird Boutique Walnut"
+   ],
+   "mat_racks": [
+    "Peace Love Mahjong Chartreuse",
+    "Bird & Bamboo Red"
+   ],
+   "why": "Lime centre with a red and green border: bright, like the faces.",
+   "fym": "shop.andersruff.com/watercolor-christmas-tree-mahjong-mat",
+   "lowres": false,
+   "caption_note": "Holiday match",
+   "rack_notes": []
+  },
+  {
+   "order": 45,
+   "group": "holiday",
+   "mat": "Winter Berry",
+   "brand": "Miss Mahjong",
+   "retired_mat": false,
+   "holiday": true,
+   "partner": true,
+   "file": "east-meets-west-emerald-mahjong-tiles-miss-mahjong-winter-berry-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/east-meets-west-emerald/mats/miss-mahjong-winter-berry.jpg",
+   "racks": [
+    "Bam Bird Boutique Teal Wood",
+    "Bam Bird Boutique Walnut"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Jade",
+    "Bird & Bamboo Basil"
+   ],
+   "why": "Sage green with a berry wreath: a quiet holiday green.",
+   "fym": "missmahjong.com/winter-berry-mahjong-playing-mat",
+   "lowres": true,
+   "caption_note": "Holiday match",
+   "rack_notes": []
+  }
+ ],
+ "title_color": "#097870",
+ "tile": "assets/tiles/album/east-meets-west-emerald-split.jpg",
+ "racks_note": "tile racks = Bam Bird Boutique Teal Wood + Bam Bird Boutique Walnut; mat racks = partner racks first, picked from each mat's own colours (accent, not tonal), else nearest Bird & Bamboo"
+}
