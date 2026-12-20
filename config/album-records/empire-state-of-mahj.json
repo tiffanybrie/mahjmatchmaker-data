@@ -1,0 +1,35 @@
+{
+ "_about": "Album record (Album Playbook). Started Sat Dec 19 2026 ~10:30pm ET by Main (night queue).",
+ "set": "empire-state-of-mahj",
+ "name": "Empire State of Mahj",
+ "brand": "Maison Mahj",
+ "fym_slug": "maison-mahj-empire-state-of-mahj",
+ "status": "DRAFT SPEC Dec 19 2026: brand photos saved, tile photo candidate, colour shortlist looked at by sight. Next: her tile-photo yes, colour card, whys, widen to about 40 incl. Etsy/Amazon, Facebook research, full-size photos, cards, review page + HQ Albums.",
+ "product": {
+  "url": "https://maisonmahj.com/products/empire-state-of-mahj-tile-set",
+  "read": "2026-12-19",
+  "brand_words": "An ode to New York... uptown elegance meets downtown energy"
+ },
+ "pair_mat": "The Olive City (the martini mat Maison Mahj shows the set on); The Espresso City is its brown twin",
+ "her_note": "Tiffany Dec 19 8:46am: Empire State of Mahj is her favorite Maison Mahj set",
+ "tile_photo": {
+  "file": "assets/tiles/album/empire-state-of-mahj.jpg",
+  "source": "assets/launches/maison-mahj-empire-state-of-mahj/05.jpg (Maison Mahj listing photo; no packaging)",
+  "asked_at": null,
+  "approved_at": null,
+  "candidates": "all 8 listing photos are in the launch folder; 07 is the full face layout"
+ },
+ "colours_by_sight": "forest green back with the Maison Mahj mark, cream face",
+ "spec": "scripts/albumcard/specs/empire-state-of-mahj_dec19.json",
+ "leftout_file": "scripts/albumcard/specs/empire-state-of-mahj_leftout.json",
+ "catalog_note": "Maison Mahj's own mats carry pa:false (shown as non-partner) in the live app data even though Maison Mahj is a partner (store credit). Check before the album: should they be partner-linked?",
+ "owed": [
+  "[0] her yes on the tile photo",
+  "[2] colour card (back + layers measured, racks: her call; Maison Mahj's own dark wood racks noted Dec 19)",
+  "[3] Facebook research",
+  "[3b] Etsy + Amazon",
+  "whys",
+  "full-size photos",
+  "cards, review page, HQ Albums"
+ ]
+}

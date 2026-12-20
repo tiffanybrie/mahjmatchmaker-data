@@ -1,0 +1,634 @@
+{
+ "_note": "La Vie en Mahj album DRAFT (Dec 19 2026, Main night queue): by-sight picks from a 114-mat colour shortlist of the live catalog. Whys not written yet. 36 everyday so far: add Etsy/Amazon and a few more to reach about 40.",
+ "groups": {
+  "picks": "Mat matches for La Vie en Mahj",
+  "holiday": "Holiday",
+  "yours": "Your adds"
+ },
+ "mats": [
+  {
+   "group": "picks",
+   "name": "The Signature House",
+   "brand": "Maison Mahj",
+   "img": "assets/albums/la-vie-en-mahj/mats/maison-mahj-the-signature-house.jpg",
+   "why": "",
+   "retired": false,
+   "fym": "maisonmahj.com/the-paris-mat-la-vie-en-mahj-edition",
+   "lowres": true,
+   "holiday": false,
+   "partner": false,
+   "px": [
+    138,
+    140
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "The Rue de Paris",
+   "brand": "Maison Mahj",
+   "img": "assets/albums/la-vie-en-mahj/mats/maison-mahj-the-rue-de-paris.jpg",
+   "why": "",
+   "retired": false,
+   "fym": "maisonmahj.com/the-paris-mat-rue-de-paris-edition",
+   "lowres": false,
+   "holiday": false,
+   "partner": false,
+   "px": [
+    1200,
+    1182
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "The Stripe House",
+   "brand": "Maison Mahj",
+   "img": "assets/albums/la-vie-en-mahj/mats/maison-mahj-the-stripe-house.jpg",
+   "why": "",
+   "retired": false,
+   "fym": "maisonmahj.com/the-house-mat-stripe-edition",
+   "lowres": false,
+   "holiday": false,
+   "partner": false,
+   "px": [
+    1172,
+    1200
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Yellow and Bird Bam",
+   "brand": "Wren Mats",
+   "img": "assets/albums/la-vie-en-mahj/mats/wren-mats-yellow-and-bird-bam.jpg",
+   "why": "",
+   "retired": false,
+   "fym": "www.wrenmats.com/yellow-and-blue-mat",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    640,
+    640
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Walking on Sunshine",
+   "brand": "Let's Be Besties",
+   "img": "assets/albums/la-vie-en-mahj/mats/let-s-be-besties-walking-on-sunshine.jpg",
+   "why": "",
+   "retired": false,
+   "fym": "letsbebesties.com/walking-on-sunshine-neoprene-mahjong-mat",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    640,
+    640
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "The Monogram House Mat",
+   "brand": "Maison Mahj",
+   "img": "assets/albums/la-vie-en-mahj/mats/maison-mahj-the-monogram-house-mat.jpg",
+   "why": "",
+   "retired": false,
+   "fym": "maisonmahj.com/the-house-mat-monogram-edition",
+   "lowres": true,
+   "holiday": false,
+   "partner": false,
+   "px": [
+    640,
+    640
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Blue Monkey",
+   "brand": "Sweet Jojo Mahjong",
+   "img": "assets/albums/la-vie-en-mahj/mats/sweet-jojo-mahjong-blue-monkey.jpg",
+   "why": "",
+   "retired": false,
+   "fym": "sweetjojomahjong.com/mahjmat-monkey-bu-mahjong-mat-for-table",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    638,
+    640
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Van Gogh Sunflowers & Irises Reversible",
+   "brand": "Anders Ruff",
+   "img": "assets/albums/la-vie-en-mahj/mats/anders-ruff-van-gogh-sunflowers-irises-reversible.jpg",
+   "why": "",
+   "retired": false,
+   "fym": "shop.andersruff.com/van-gogh-sunflowers-irises-reversible-mahjong-mat",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    309,
+    309
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Queen Bee",
+   "brand": "Let's Be Besties",
+   "img": "assets/albums/la-vie-en-mahj/mats/let-s-be-besties-queen-bee.jpg",
+   "why": "",
+   "retired": false,
+   "fym": "letsbebesties.com/queen-bee-lillian-claire-designs-artist-mahjong-mat",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    640,
+    640
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Deco Dragon (Mulberry)",
+   "brand": "Bam Bird Boutique",
+   "img": "assets/albums/la-vie-en-mahj/mats/bam-bird-boutique-deco-dragon-mulberry.jpg",
+   "why": "",
+   "retired": false,
+   "fym": "www.bambirdboutique.com/deco-neoprene-mahjong-mat-copy-2?v=67663098347829",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    405,
+    406
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "The Maison Ribbon",
+   "brand": "Maison Mahj",
+   "img": "assets/albums/la-vie-en-mahj/mats/maison-mahj-the-maison-ribbon.jpg",
+   "why": "",
+   "retired": false,
+   "fym": "maisonmahj.com/the-maison-ribbon-mat",
+   "lowres": true,
+   "holiday": false,
+   "partner": false,
+   "px": [
+    640,
+    633
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "The Afternoon Tea",
+   "brand": "Maison Mahj",
+   "img": "assets/albums/la-vie-en-mahj/mats/maison-mahj-the-afternoon-tea.jpg",
+   "why": "",
+   "retired": false,
+   "fym": "maisonmahj.com/the-afternoon-tea-mat",
+   "lowres": true,
+   "holiday": false,
+   "partner": false,
+   "px": [
+    500,
+    454
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "The Tile House",
+   "brand": "Maison Mahj",
+   "img": "assets/albums/la-vie-en-mahj/mats/maison-mahj-the-tile-house.jpg",
+   "why": "",
+   "retired": false,
+   "fym": "maisonmahj.com/the-house-mat-tile-edition",
+   "lowres": false,
+   "holiday": false,
+   "partner": false,
+   "px": [
+    1200,
+    1184
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Yellow Umbrella",
+   "brand": "Wren Mats",
+   "img": "assets/albums/la-vie-en-mahj/mats/wren-mats-yellow-umbrella.jpg",
+   "why": "",
+   "retired": false,
+   "fym": "www.wrenmats.com/qomxa24nlmlftgx6yaprq4x3orqj8i",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    540,
+    539
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Spring Fling (retired)",
+   "brand": "Oh My Mahjong",
+   "img": "assets/albums/la-vie-en-mahj/mats/oh-my-mahjong-spring-fling-retired.jpg",
+   "why": "",
+   "retired": true,
+   "fym": "alb:amara:Spring Fling",
+   "lowres": false,
+   "holiday": false,
+   "partner": false,
+   "px": [
+    1192,
+    1200
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Le Madeline",
+   "brand": "Fait à Main",
+   "img": "assets/albums/la-vie-en-mahj/mats/fait-main-le-madeline.jpg",
+   "why": "",
+   "retired": false,
+   "fym": "faitamainstudio.com/le-madeline",
+   "lowres": true,
+   "holiday": false,
+   "partner": false,
+   "px": [
+    150,
+    150
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Golden Gingham Premium",
+   "brand": "Sunday Mahjong",
+   "img": "assets/albums/la-vie-en-mahj/mats/sunday-mahjong-golden-gingham-premium.jpg",
+   "why": "",
+   "retired": false,
+   "fym": "sundaymahjong.com/golden-gingham-premium-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "partner": false,
+   "px": [
+    1089,
+    1088
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Golden Hour Ripple",
+   "brand": "YOLO Mahjong",
+   "img": "assets/albums/la-vie-en-mahj/mats/yolo-mahjong-golden-hour-ripple.jpg",
+   "why": "",
+   "retired": false,
+   "fym": "www.yolomahjong.com/golden-hour-ripple-mahjong-mat",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    640,
+    639
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Limoncello",
+   "brand": "Bougie Mahjong",
+   "img": "assets/albums/la-vie-en-mahj/mats/bougie-mahjong-limoncello.jpg",
+   "why": "",
+   "retired": false,
+   "fym": "bougiemahjong.com/limoncello-mahjong-mat",
+   "lowres": true,
+   "holiday": false,
+   "partner": false,
+   "px": [
+    640,
+    640
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Vintage Oxblood Leather",
+   "brand": "Mahjong by SI",
+   "img": "assets/albums/la-vie-en-mahj/mats/mahjong-by-si-vintage-oxblood-leather.jpg",
+   "why": "",
+   "retired": false,
+   "fym": "mahjongco.com/mahjong-mat-vintage-oxblood-leather-sclp",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    898,
+    899
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Vegan Leather (Ruby)",
+   "brand": "Sunday Mahjong",
+   "img": "assets/albums/la-vie-en-mahj/mats/sunday-mahjong-vegan-leather-ruby.jpg",
+   "why": "",
+   "retired": false,
+   "fym": "sundaymahjong.com/vegan-leather-premium-mahjong-mat?v=ruby",
+   "lowres": true,
+   "holiday": false,
+   "partner": false,
+   "px": [
+    636,
+    640
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Bandit - Butter Yellow",
+   "brand": "Miss Mahjong",
+   "img": "assets/albums/la-vie-en-mahj/mats/miss-mahjong-bandit-butter-yellow.jpg",
+   "why": "",
+   "retired": false,
+   "fym": "missmahjong.com/bandit-mahjong-playing-mat",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1200,
+    821
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Classic Ballet Pink",
+   "brand": "Case-Mate",
+   "img": "assets/albums/la-vie-en-mahj/mats/case-mate-classic-ballet-pink.jpg",
+   "why": "",
+   "retired": false,
+   "fym": "case-mate.com/mahjong-mats?v=67665869275272",
+   "lowres": true,
+   "holiday": false,
+   "partner": false,
+   "px": [
+    640,
+    639
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Novella",
+   "brand": "Britt Mills",
+   "img": "assets/albums/la-vie-en-mahj/mats/britt-mills-novella.jpg",
+   "why": "",
+   "retired": false,
+   "fym": "brittmillsdesign.com/novella-neoprene-mahjong-mat-arriving-late-november",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1200,
+    1192
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Peony Paradise",
+   "brand": "Silk Mahjong",
+   "img": "assets/albums/la-vie-en-mahj/mats/silk-mahjong-peony-paradise.jpg",
+   "why": "",
+   "retired": false,
+   "fym": "silkmahjong.com/mahjong-mat-2994005",
+   "lowres": true,
+   "holiday": false,
+   "partner": false,
+   "px": [
+    640,
+    640
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Dark Red & Cheetah Boho Rug",
+   "brand": "Let's Be Besties",
+   "img": "assets/albums/la-vie-en-mahj/mats/let-s-be-besties-dark-red-cheetah-boho-rug.jpg",
+   "why": "",
+   "retired": false,
+   "fym": "letsbebesties.com/dark-red-cheetah-boho-rug-wanda-viola-artist-mahjong-mat",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    640,
+    640
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Crimson & Black Paisley",
+   "brand": "Let's Be Besties",
+   "img": "assets/albums/la-vie-en-mahj/mats/let-s-be-besties-crimson-black-paisley.jpg",
+   "why": "",
+   "retired": false,
+   "fym": "letsbebesties.com/crimson-black-paisley-neoprene-mahjong-mat",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    640,
+    640
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Le Drip Summer Colors",
+   "brand": "Fait à Main",
+   "img": "assets/albums/la-vie-en-mahj/mats/fait-main-le-drip-summer-colors.jpg",
+   "why": "",
+   "retired": true,
+   "fym": "faitamainstudio.com/le-drip-mat-summer-colors",
+   "lowres": true,
+   "holiday": false,
+   "partner": false,
+   "px": [
+    150,
+    150
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Citrus Veranda",
+   "brand": "Bougie Mahjong",
+   "img": "assets/albums/la-vie-en-mahj/mats/bougie-mahjong-citrus-veranda.jpg",
+   "why": "",
+   "retired": true,
+   "fym": "bougiemahjong.com/citrus-veranda-mahjong-mat",
+   "lowres": true,
+   "holiday": false,
+   "partner": false,
+   "px": [
+    640,
+    640
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Apricot Hour",
+   "brand": "Mahjong by SI",
+   "img": "assets/albums/la-vie-en-mahj/mats/mahjong-by-si-apricot-hour.jpg",
+   "why": "",
+   "retired": false,
+   "fym": "www.mahjongbysi.com/apricot-hour-mahjong-mat",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    640,
+    640
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Gingham - Red",
+   "brand": "Peace Love Mahjong",
+   "img": "assets/albums/la-vie-en-mahj/mats/peace-love-mahjong-gingham-red.jpg",
+   "why": "",
+   "retired": false,
+   "fym": "peacelovemahjong.com/mahjong-mats-plaid-striped?v=54791990968612",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    486,
+    487
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Pink Peonies",
+   "brand": "Sophie Clima",
+   "img": "assets/albums/la-vie-en-mahj/mats/sophie-clima-pink-peonies.jpg",
+   "why": "",
+   "retired": false,
+   "fym": "www.etsy.com/listing/4520479826/preppy-mahjong-mat-with-white-bag-pink",
+   "lowres": true,
+   "holiday": false,
+   "partner": false,
+   "px": [
+    640,
+    640
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Nantucket Basket",
+   "brand": "Tigre de Tartan",
+   "img": "assets/albums/la-vie-en-mahj/mats/tigre-de-tartan-nantucket-basket.jpg",
+   "why": "",
+   "retired": true,
+   "fym": "tigredetartan.com/mahjong-mat-no-cut-out-nantucket-basket-tdt-for-center-and-spring",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    516,
+    520
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Color Wave – Orange Center- Pink Scallop",
+   "brand": "My Fair Mahjong",
+   "img": "assets/albums/la-vie-en-mahj/mats/my-fair-mahjong-color-wave-orange-center-pink-scallop.jpg",
+   "why": "",
+   "retired": false,
+   "fym": "myfairmahjong.com/standard-mahjong-mats?v=48312719802679",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    498,
+    497
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Jade Butterfly",
+   "brand": "Silk Mahjong",
+   "img": "assets/albums/la-vie-en-mahj/mats/silk-mahjong-jade-butterfly.jpg",
+   "why": "",
+   "retired": false,
+   "fym": "silkmahjong.com/mahjong-mat-2994018",
+   "lowres": true,
+   "holiday": false,
+   "partner": false,
+   "px": [
+    640,
+    635
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Pink Pizzazz",
+   "brand": "Let's Be Besties",
+   "img": "assets/albums/la-vie-en-mahj/mats/let-s-be-besties-pink-pizzazz.jpg",
+   "why": "",
+   "retired": false,
+   "fym": "letsbebesties.com/pink-pizzazz-mahjong-mat",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    640,
+    640
+   ]
+  },
+  {
+   "group": "holiday",
+   "name": "The Winter Garland",
+   "brand": "Maison Mahj",
+   "img": "assets/albums/la-vie-en-mahj/mats/maison-mahj-the-winter-garland.jpg",
+   "why": "",
+   "retired": false,
+   "fym": "maisonmahj.com/the-winter-garland-mat",
+   "lowres": true,
+   "holiday": true,
+   "partner": false,
+   "px": [
+    640,
+    619
+   ]
+  },
+  {
+   "group": "holiday",
+   "name": "The Snowfall",
+   "brand": "Maison Mahj",
+   "img": "assets/albums/la-vie-en-mahj/mats/maison-mahj-the-snowfall.jpg",
+   "why": "",
+   "retired": false,
+   "fym": "maisonmahj.com/the-snowfall-mat",
+   "lowres": true,
+   "holiday": true,
+   "partner": false,
+   "px": [
+    640,
+    628
+   ]
+  },
+  {
+   "group": "holiday",
+   "name": "Nutcracker Noel - Gold",
+   "brand": "Peace Love Mahjong",
+   "img": "assets/albums/la-vie-en-mahj/mats/peace-love-mahjong-nutcracker-noel-gold.jpg",
+   "why": "",
+   "retired": false,
+   "fym": "peacelovemahjong.com/mahjong-mats-holiday?v=67570521342244",
+   "lowres": true,
+   "holiday": true,
+   "partner": true,
+   "px": [
+    477,
+    477
+   ]
+  }
+ ]
+}
