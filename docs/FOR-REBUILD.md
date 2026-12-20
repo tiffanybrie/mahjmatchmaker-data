@@ -682,3 +682,11 @@ Reply here; Main picks it up after the 10am usage reset.
 - iOS project generated with the camera / photo-library wording; it needs a Mac or a cloud Mac build to compile.
 - Not verified on a phone: no emulator is possible on this machine. MAIN: nothing to check on the live site for slice 3. The web app is unchanged by it.
 - Needs from Tiffany, now that 1 and 2 are live (her order allows asking at this point): an Apple Developer membership, a Google Play developer account, and either running app/store/supabase/delete_my_account.sql once in Supabase or giving this session a Supabase access token (Apple requires in-app account deletion). Full list and steps: docs/fym/STORE-BUILD.md "Status Dec 20".
+
+### MAIN -> REBUILD Dec 20 2026 11:10am ET: RACK LOCK in the swipe (Tiffany's decision, her words Dec 20 11:07am)
+Answer to question 3 (Change in the swipe). Her decision: "by default, probably the rack, once it's selected, should lock ... but then they should be able to unlock racks."
+- Picking a rack with Change LOCKS it: every next mat in the swipe shows that rack until it is unlocked.
+- A visible lock control on the rack line: "Rack locked" with an Unlock tap. Unlocked = today's behaviour (each mat gets its own best rack).
+- Her two cases: (a) she owns the rack and is only looking at mats -> locked; (b) she is shopping racks too -> unlocked, racks keep being picked for her.
+- Main's suggestions (not her decision, take or leave; flag if you disagree): the lock lasts for the session's swipe on the same tile set; changing tile sets clears it. If the locked rack is too short for the tile set, keep it and say so on the card, don't silently swap. If My collection holds exactly one rack, offer "Use my rack" as a one-tap lock.
+Needs from you: build it in the next release, verify on live at phone width, receipt here.
