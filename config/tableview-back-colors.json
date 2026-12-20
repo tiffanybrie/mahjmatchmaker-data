@@ -2077,5 +2077,15 @@
  "noli-the-paris-jet-set-mahjong-tiles-ladur-e-green": {
   "back": "#a3d4bc",
   "src": "auto release 1.25.28: back colour read from the store photo by the photo check"
+ },
+ "maison-mahj-la-vie-en-mahj": {
+  "back": "#d9aa0b",
+  "type": "solid",
+  "src": "back photo measured (Dec 20 2026, rebuild for Main: median of the two back tiles, cream logo excluded, FYM tile photo site-app/fym-v122-6/t1226; matches the app photo-check back within 1 shade)"
+ },
+ "maison-mahj-empire-state-of-mahj": {
+  "back": "#32462d",
+  "type": "solid",
+  "src": "back photo measured (Dec 20 2026, rebuild for Main: median of the two back tiles, cream logo excluded, FYM tile photo site-app/fym-v122-6/t1226; matches the app photo-check back within 1 shade)"
  }
 }
