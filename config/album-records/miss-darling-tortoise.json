@@ -42,7 +42,7 @@
   "note": "Back = blonde tortoise (clipped from photo 1); middle layer soft blue-grey; faces red, cobalt blue, green, blush peach, sage grey, brown."
  },
  "racks_draft": [
-  "Miss Mahjong Blonde Tortoise and Brass Acrylic",
+  "Miss Mahjong Blonde Tortoise & Brass",
   "Miss Mahjong Cornflower Blue Scalloped"
  ],
  "racks_note": "Miss Mahjong tiles are large: 20in racks only (her rule). Both drafts are Miss Mahjong's own.",
@@ -78,5 +78,9 @@
  "facebook": {
   "done": "2026-12-19",
   "file": "config/tnt-recs.json"
+ },
+ "cards_dry_run": {
+  "at": "2026-12-19",
+  "note": "scripts/albumcard/specs/album_build.py + gen2 dry run of 3 cards into a scratch folder: renders clean with the candidate tile photo. Cards are NOT built into assets/cards until her tile-photo yes."
  }
 }

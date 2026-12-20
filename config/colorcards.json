@@ -2413,11 +2413,11 @@
     ]
    ],
    "racks": [
-    "Miss Mahjong Blonde Tortoise and Brass Acrylic",
+    "Miss Mahjong Blonde Tortoise & Brass",
     "Miss Mahjong Cornflower Blue Scalloped"
    ],
    "rack_imgs": {
-    "Miss Mahjong Blonde Tortoise and Brass Acrylic": "assets/racks/card/miss-mahjong-blonde-tortoise--brass.png",
+    "Miss Mahjong Blonde Tortoise & Brass": "assets/racks/card/miss-mahjong-blonde-tortoise--brass.png",
     "Miss Mahjong Cornflower Blue Scalloped": "assets/racks/card/miss-mahjong-cornflower-blue-scalloped.png"
    },
    "tile": "assets/tiles/album/miss-darling-tortoise.jpg",
@@ -2439,10 +2439,7 @@
    "shop_m": "Shop Miss Darling Tortoise · Miss Mahjong",
    "draft": "Dec 19 2026 (Main, night queue): colours read from Miss Mahjong's own listing photos (assets/launches/miss-mahjong-miss-darling-tortoise/, 5 photos); back + layer named in the brand's words ('blonde tortoise backs', 'soft blue-grey middle layer'). Face colours by sight + sampled. Top 3 = the first three of the brand's own 'Looks lovely with' list, a placeholder until the by-sight pass.",
    "racks_note": "Dec 19 draft: Miss Mahjong tiles are large (20in racks), so both tile racks are Miss Mahjong's own: Blonde Tortoise and Brass (the back) + Cornflower Blue Scalloped (the cobalt in the faces). Her call.",
-   "title_min": 40,
-   "rack_labels": {
-    "Miss Mahjong Blonde Tortoise and Brass Acrylic": "Blonde Tortoise & Brass"
-   }
+   "title_min": 40
   },
   "la-vie-en-mahj": {
    "name": "La Vie en Mahj",
