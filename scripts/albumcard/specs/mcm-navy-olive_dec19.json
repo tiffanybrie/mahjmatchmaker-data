@@ -549,6 +549,86 @@
     640,
     640
    ]
+  },
+  {
+   "group": "holiday",
+   "name": "Love & Light",
+   "brand": "Peace Love Mahjong",
+   "img": "assets/albums/mcm-navy-olive/mats/peace-love-mahjong-love-light.jpg",
+   "why": "Navy with a blue and gold menorah and leaves: a Hanukkah mat in the exact back color.",
+   "retired": false,
+   "fym": "peacelovemahjong.com/mahjong-mats-hanukkah?v=67570489524516",
+   "lowres": false,
+   "holiday": true,
+   "partner": true,
+   "px": [
+    1138,
+    1200
+   ]
+  },
+  {
+   "group": "holiday",
+   "name": "Peace Love & Mistletoe",
+   "brand": "Peace Love Mahjong",
+   "img": "assets/albums/mcm-navy-olive/mats/peace-love-mahjong-peace-love-mistletoe.jpg",
+   "why": "Bold cut-out botanicals in pink, red and teal on deep green: mid-century shapes, holiday colors.",
+   "retired": false,
+   "fym": "peacelovemahjong.com/mahjong-mats-holiday?v=67570521571620",
+   "lowres": true,
+   "holiday": true,
+   "partner": true,
+   "px": [
+    472,
+    484
+   ]
+  },
+  {
+   "group": "holiday",
+   "name": "Rackin' Rudolph !",
+   "brand": "Hip Hip Mahjong",
+   "img": "assets/albums/mcm-navy-olive/mats/hip-hip-mahjong-rackin-rudolph.jpg",
+   "why": "Navy plaid with red bows around a fawn print: the backs' navy, dressed for Christmas.",
+   "retired": false,
+   "fym": "www.hiphipmahjong.com/rackin-rudolph-mahjong-mat",
+   "lowres": false,
+   "holiday": true,
+   "partner": true,
+   "px": [
+    1185,
+    1200
+   ]
+  },
+  {
+   "group": "holiday",
+   "name": "Poinsettia Party",
+   "brand": "Soirée All Day",
+   "img": "assets/albums/mcm-navy-olive/mats/soir-e-all-day-poinsettia-party.jpg",
+   "why": "Olive centre with a plum scalloped border and poinsettias: the olive on the faces.",
+   "retired": false,
+   "fym": "soireeallday.co/poinsettia-party-mahjong-mat",
+   "lowres": true,
+   "holiday": true,
+   "partner": true,
+   "px": [
+    629,
+    630
+   ]
+  },
+  {
+   "group": "holiday",
+   "name": "Winter Wonderland",
+   "brand": "Let's Be Besties",
+   "img": "assets/albums/mcm-navy-olive/mats/let-s-be-besties-winter-wonderland.jpg",
+   "why": "A jewel-tone snowflake on navy: winter in the back color.",
+   "retired": false,
+   "fym": "letsbebesties.com/winter-wonderland-leatherette",
+   "lowres": true,
+   "holiday": true,
+   "partner": true,
+   "px": [
+    640,
+    640
+   ]
   }
  ]
 }

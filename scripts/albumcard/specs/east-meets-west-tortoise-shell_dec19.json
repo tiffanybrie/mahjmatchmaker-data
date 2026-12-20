@@ -645,6 +645,86 @@
     640,
     640
    ]
+  },
+  {
+   "group": "holiday",
+   "name": "Evergreen & Tartan",
+   "brand": "Anders Ruff",
+   "img": "assets/albums/east-meets-west-tortoise-shell/mats/anders-ruff-evergreen-tartan.jpg",
+   "why": "Dark green and red tartan around a wreath: green and tortoise, a classic holiday pair.",
+   "retired": false,
+   "fym": "shop.andersruff.com/evergreen-tartan-mahjong-mat",
+   "lowres": false,
+   "holiday": true,
+   "partner": true,
+   "px": [
+    1200,
+    1198
+   ]
+  },
+  {
+   "group": "holiday",
+   "name": "Merrywood",
+   "brand": "Britt Mills",
+   "img": "assets/albums/east-meets-west-tortoise-shell/mats/britt-mills-merrywood.jpg",
+   "why": "Sage centre in a blue and green floral border with red corners: soft greens beside warm backs.",
+   "retired": false,
+   "fym": "brittmillsdesign.com/merrywood-neoprene-mahjong-mat-arriving-late-october",
+   "lowres": false,
+   "holiday": true,
+   "partner": true,
+   "px": [
+    1200,
+    1193
+   ]
+  },
+  {
+   "group": "holiday",
+   "name": "Sleigh All Day Mat",
+   "brand": "Mahj Mood",
+   "img": "assets/albums/east-meets-west-tortoise-shell/mats/mahj-mood-sleigh-all-day-mat.jpg",
+   "why": "Burgundy and cream plaid: warm reds that sit well with amber tortoise.",
+   "retired": false,
+   "fym": "mahjmood.com/sleigh-all-day-mat",
+   "lowres": false,
+   "holiday": true,
+   "partner": true,
+   "px": [
+    1200,
+    1191
+   ]
+  },
+  {
+   "group": "holiday",
+   "name": "Spirit of Christmas",
+   "brand": "Peace Love Mahjong",
+   "img": "assets/albums/east-meets-west-tortoise-shell/mats/peace-love-mahjong-spirit-of-christmas.jpg",
+   "why": "Green with a wreath of colored lights: the faces' brights on a holiday green.",
+   "retired": false,
+   "fym": "peacelovemahjong.com/mahjong-mats-holiday?v=67570521473316",
+   "lowres": true,
+   "holiday": true,
+   "partner": true,
+   "px": [
+    496,
+    507
+   ]
+  },
+  {
+   "group": "holiday",
+   "name": "Plaid Tidings",
+   "brand": "My Fair Mahjong",
+   "img": "assets/albums/east-meets-west-tortoise-shell/mats/my-fair-mahjong-plaid-tidings.jpg",
+   "why": "Deep green centre in a red, green and cream plaid scallop: traditional, and good with brown.",
+   "retired": false,
+   "fym": "myfairmahjong.com/mahjong-mat-plaid-tidings",
+   "lowres": true,
+   "holiday": true,
+   "partner": true,
+   "px": [
+    511,
+    513
+   ]
   }
  ]
 }

@@ -4,7 +4,7 @@
  "name": "East Meets West Tortoise Shell",
  "brand": "Bam Bird Boutique",
  "fym_slug": "bam-bird-boutique-east-meets-west-tortoise-shell",
- "status": "DRAFT SPEC Dec 19 2026: 38 everyday + 2 holiday by sight from a colour shortlist of 88. Waiting: her tile-photo yes, racks, discovery (TNT, Etsy, Amazon), then cards + review page + HQ Albums.",
+ "status": "DRAFT SPEC Dec 19 2026: 38 everyday + 7 holiday by sight from a colour shortlist of 88. Waiting: her tile-photo yes, racks, discovery (TNT, Etsy, Amazon), then cards + review page + HQ Albums.",
  "spec": "scripts/albumcard/specs/east-meets-west-tortoise-shell_dec19.json",
  "leftout": "scripts/albumcard/specs/east-meets-west-tortoise-shell_leftout.json",
  "tile_photo": {
@@ -39,7 +39,6 @@
  "owed": [
   "her yes on the tile photo",
   "racks",
-  "holiday mats (only 2)",
   "discovery",
   "cards, review page, HQ Albums"
  ]

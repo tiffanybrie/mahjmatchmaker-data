@@ -4,7 +4,7 @@
  "name": "MCM Navy/Olive",
  "brand": "Bam Bird Boutique",
  "fym_slug": "bam-bird-boutique-mcm",
- "status": "DRAFT SPEC Dec 19 2026: 31 everyday + 3 holiday by sight from a colour shortlist of 102. Waiting: her tile-photo yes, racks, discovery (TNT, Etsy, Amazon), then cards + review page + HQ Albums.",
+ "status": "DRAFT SPEC Dec 19 2026: 31 everyday + 8 holiday by sight from a colour shortlist of 102. Waiting: her tile-photo yes, racks, discovery (TNT, Etsy, Amazon), then cards + review page + HQ Albums.",
  "spec": "scripts/albumcard/specs/mcm-navy-olive_dec19.json",
  "leftout": "scripts/albumcard/specs/mcm-navy-olive_leftout.json",
  "tile_photo": {
@@ -35,7 +35,6 @@
  "owed": [
   "her yes on the tile photo",
   "racks",
-  "holiday mats that suit navy",
   "discovery",
   "cards, review page, HQ Albums"
  ]
