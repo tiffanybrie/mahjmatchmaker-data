@@ -40,3 +40,10 @@
 .mcx .mnmi{width:100%;max-width:220px;padding:6px 8px;border:2px solid #bfe0dc;border-radius:10px;font:600 13px var(--body)}
 .cdel{text-align:center;margin:18px 0 4px}
 .cdel .alnk{border:0;background:none;color:#8a7a92;text-decoration:underline;font:600 12.5px var(--body);cursor:pointer}
+
+/* QA HOLD Dec 20: suggestions in the add sheet (#mineov sits on body, the coll1 .cqi rules are scoped to #starsov) */
+#mineov .cqi{display:flex;align-items:center;gap:10px;border:1px solid #e6ecea;background:#fff;border-radius:10px;padding:5px 8px;text-align:left;cursor:pointer;font:400 13px var(--body);color:#283445;width:100%}
+#mineov .cqi img{width:44px;height:44px;object-fit:cover;border-radius:8px;flex:none}
+#mineov .cqi span{flex:1;min-width:0;display:flex;flex-direction:column}
+#mineov .cqi small{color:#6b6070}
+#mineov .cqi em{flex:none;font:700 12px var(--body);font-style:normal;color:#2f7f7a}

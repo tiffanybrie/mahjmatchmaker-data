@@ -94,7 +94,7 @@ function sheet(){return `<div class="sbox mbox" role="dialog" aria-label="Add yo
 <div class="msw" id="msw">${swHTML()}</div>
 <p class="aerr" id="merr" ${AD.err?'':'hidden'}>${esc(AD.err||'')}</p>
 <button type="button" class="abtn" data-minesave ${AD.img&&!AD.busy?'':'disabled'}>${AD.busy?'Saving…':'Add to My collection'}</button></div>`;}
-function openAdd(k){AD.k=k||AD.k;AD.err='';let ov=document.getElementById('mineov');if(!ov){ov=document.createElement('div');ov.id='mineov';document.body.appendChild(ov);}ov.innerHTML=sheet();if(AD.img)drawCrop();trk('own',{x:'addown:'+AD.k});}
+function openAdd(k){AD.k=k||AD.k;let ov=document.getElementById('mineov');if(!ov){ov=document.createElement('div');ov.id='mineov';document.body.appendChild(ov);}ov.innerHTML=sheet();if(AD.img)drawCrop();trk('own',{x:'addown:'+AD.k});}
 function closeAdd(){const ov=document.getElementById('mineov');if(ov)ov.remove();}
 function keepForm(){const n=document.getElementById('mname'),b=document.getElementById('mbrand');if(n)AD.n=n.value;if(b)AD.b=b.value;}
 function defRect(w,h,k){if(k==='r')return {x:w*.04,y:h*.33,w:w*.92,h:h*.34};const s=Math.min(w,h)*.9;return k==='m'?{x:(w-s)/2,y:(h-s)/2,w:s,h:s}:{x:w*.05,y:h*.05,w:w*.9,h:h*.9};}
@@ -145,15 +145,15 @@ function save(){keepForm();const n=String(AD.n||'').trim();if(Object.keys(MINE.i
   const fullU=k==='r'?full.toDataURL('image/png'):full.toDataURL('image/jpeg',q),thU=k==='r'?thc.toDataURL('image/png'):thc.toDataURL('image/jpeg',.82);
   const ms=AD.ms||[['#cccccc',1]],mf=fams(ms),rf=[...new Set(mf.map(f=>f==='dark'?'black':f))];
   const o={id,k,n,b:String(AD.b||'').trim(),full:fullU,th:thU,w:full.width,h:full.height,ms,mf,rf,at:Date.now(),v:1};
-  idbPut(o).then(()=>{inject(o);AD.busy=false;AD.img=null;AD.ms=null;AD.n='';AD.b='';closeAdd();if(typeof toast==='function')toast(window.MINE_MEM?'Added. (This browser won’t keep photos after you close it.)':'Added to My collection');try{renderAll();}catch(e){}if(window.openColl)openColl(k);trk('own',{x:'saved:'+k});trk('upload',{k,n:n.slice(0,60),b:String(o.b||'').slice(0,40)});});/* demand signal: names and brands only, never photos (spec 4) */
+  idbPut(o).then(()=>{inject(o);AD.busy=false;AD.img=null;AD.ms=null;AD.n='';AD.b='';closeAdd();if(typeof toast==='function')toast(window.MINE_MEM?'Added. (This browser won’t keep photos after you close it.)':'Added to My collection');try{renderAll();}catch(e){}if(window.openColl)openColl(k);trk('own',{x:'saved:'+k});trk('upload',{x:k+':'+n.slice(0,60)+'|'+String(o.b||'').slice(0,40)});});/* demand signal: names and brands only, never photos (spec 4) */
  }catch(e){AD.busy=false;AD.err='Something went wrong saving that photo. Please try again.';openAdd();}}
-function removeMine(rid){const o=MINE.items[rid];if(!o)return;const id='u:'+rid;idbDel(rid);delete MINE.items[rid];const a=OWN.get(),i=a.indexOf(okey(o));if(i>=0){a.splice(i,1);LS.set(OWN.k,JSON.stringify(a));}
+function removeMine(rid){const o=MINE.items[rid];if(!o)return;const id='u:'+rid;try{if(S.rpick&&S.rpick.includes(id))S.rpick=S.rpick.filter(x=>x!==id);}catch(e){}idbDel(rid);delete MINE.items[rid];const a=OWN.get(),i=a.indexOf(okey(o));if(i>=0){a.splice(i,1);LS.set(OWN.k,JSON.stringify(a));}
  if(o.k==='m'){delete M[id];}else if(o.k==='r'){try{delete R[id];}catch(e){}}else{const s=D.sets.find(x=>x.slug==='u-'+rid);if(s)s.hid=true;}
  if(S.fav===id||(S.set!=null&&set()&&set().slug==='u-'+rid)){try{doStartOver();}catch(e){}}try{renderAll();}catch(e){}}
 document.addEventListener('click',e=>{const q=s=>e.target.closest&&e.target.closest(s);let b;
- if(q('[data-mineadd]')){e.preventDefault();e.stopImmediatePropagation();const t=(document.querySelector('#starsov [data-ctab][aria-pressed="true"]')||{}).dataset;openAdd(t&&t.ctab||AD.k);return;}
+ if(q('[data-mineadd]')){e.preventDefault();e.stopImmediatePropagation();AD.err='';const t=(document.querySelector('#starsov [data-ctab][aria-pressed="true"]')||{}).dataset;openAdd(t&&t.ctab||AD.k);return;}
  if(q('[data-minex]')||(e.target&&e.target.id==='mineov')){e.preventDefault();e.stopImmediatePropagation();closeAdd();return;}
- if(b=q('[data-minek]')){e.preventDefault();e.stopImmediatePropagation();keepForm();AD.k=b.dataset.minek;if(AD.img){AD.rect=defRect(AD.img.width,AD.img.height,AD.k);AD.q=quadOf(AD.rect);AD.fix=0;}openAdd();if(AD.img)readColors();return;}
+ if(b=q('[data-minek]')){e.preventDefault();e.stopImmediatePropagation();keepForm();AD.err='';AD.k=b.dataset.minek;if(AD.img){AD.rect=defRect(AD.img.width,AD.img.height,AD.k);AD.q=quadOf(AD.rect);AD.fix=0;}openAdd();if(AD.img)readColors();return;}
  if(q('[data-minesave]')){e.preventDefault();e.stopImmediatePropagation();save();return;}
  if(b=q('[data-minerm]')){e.preventDefault();e.stopImmediatePropagation();const o=MINE.items[b.dataset.minerm];if(o){const keep=Object.assign({},o);removeMine(b.dataset.minerm);if(window.openColl)openColl();const un=()=>idbPut(keep).then(()=>{inject(keep);try{renderAll();}catch(x){}if(window.openColl)openColl(keep.k);});if(window.utoast)utoast('Removed “'+o.n+'”','Undo',un);}return;}
 },true);
@@ -162,7 +162,9 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')closeAdd();});
 /* shelf: own items get a Remove button */
 {const _o=window.openColl;window.openColl=function(t){_o(t);mark();};}
 function mark(){document.querySelectorAll('#starsov .cit').forEach(c=>{const b=c.querySelector('[data-ownt],[data-ownm],[data-ownr]');if(!b||c.querySelector('[data-minerm]'))return;const v=b.dataset.ownm||b.dataset.ownr||(b.dataset.ownt!=null&&D.sets[+b.dataset.ownt]?D.sets[+b.dataset.ownt].slug:'');const m=String(v).match(/^u[:-](.+)$/);if(m)c.insertAdjacentHTML('beforeend',`<button type="button" class="crm" data-minerm="${esc(m[1])}">Remove</button>`);});}
-{const ov=()=>document.getElementById('starsov');document.addEventListener('click',()=>setTimeout(()=>{if(ov()&&ov().dataset.k==='coll')mark();},0));}
+/* QA HOLD Dec 20: coll1 and the account sheet stop propagation on document, so this runs from a window capture listener (fires first; the work waits for their render) */
+function collPost(){try{const ov=document.getElementById('starsov');if(ov)mark();const out=document.querySelector('[data-acct-out]');if(out&&!out.parentElement.querySelector('[data-delall]'))out.insertAdjacentHTML('afterend','<button type="button" class="agh" data-delall>Delete my data</button>');const bx=document.querySelector('#starsov .cbox');if(bx&&!bx.querySelector('[data-delall]'))bx.insertAdjacentHTML('beforeend','<p class="cdel"><button type="button" class="alnk" data-delall>Delete my collection, photos and saved data</button></p>');}catch(e){}}
+window.COLLPOST=collPost;window.addEventListener('click',()=>{setTimeout(collPost,0);setTimeout(collPost,250);},true);
 /* "Is it this one?": while they type a name, suggest catalog pieces so nobody uploads what we already have (spec 3.4) */
 function sugg(){const box=document.getElementById('msug'),inp=document.getElementById('mname');if(!box||!inp)return;const v=NRM((inp.value+' '+((document.getElementById('mbrand')||{}).value||'')).trim());
  if(v.length<3){box.innerHTML='';return;}const toks=v.split(/\s+/).filter(t=>t.length>1);const hit=t=>{const h=NRM(t);return toks.filter(k=>h.includes(k)).length>=Math.min(2,toks.length);};let L=[];
@@ -197,9 +199,9 @@ function delAll(){if(!confirm('Delete everything Find Your Mat-ch keeps for you:
 window.FYMDELALL=delAll;
 document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-delall]');if(!b)return;e.preventDefault();e.stopImmediatePropagation();delAll();},true);
 {const _o=window.openColl;window.openColl=function(t){_o(t);try{const bx=document.querySelector('#starsov .cbox');if(bx&&!bx.querySelector('[data-delall]'))bx.insertAdjacentHTML('beforeend','<p class="cdel"><button type="button" class="alnk" data-delall>Delete my collection, photos and saved data</button></p>');}catch(e){}};}
-document.addEventListener('click',()=>setTimeout(()=>{try{const out=document.querySelector('[data-acct-out]');if(out&&!out.parentElement.querySelector('[data-delall]'))out.insertAdjacentHTML('afterend','<button type="button" class="agh" data-delall>Delete my data</button>');const bx=document.querySelector('#starsov .cbox');if(bx&&!bx.querySelector('[data-delall]'))bx.insertAdjacentHTML('beforeend','<p class="cdel"><button type="button" class="alnk" data-delall>Delete my collection, photos and saved data</button></p>');}catch(e){}},0));
+/* (delete links: collPost above) */
 /* the shopping list: the user's own pieces are noted, not linked */
-{const _t=shopText;shopText=function(){let t=_t();try{const mine=[];pieces().forEach(id=>{const o=M[id]||R[id]||T[id];if(o&&o.mine){mine.push(o.n);t=t.replace('Link coming soon','In my collection');}});t=t.split(' by My own\n').join(' (my own)\n');t=t.replace(/\n\nAlready in my collection: (.*)$/,(a,l)=>{const r=l.split(', ').filter(n=>!mine.some(m=>m&&n&&m.indexOf(n)===0));return r.length?'\n\nAlready in my collection: '+r.join(', '):'';});}catch(e){}return t;};}
+{const _t=shopText;shopText=function(){let t=_t();try{const mine=[];pieces().forEach(id=>{const o=M[id]||R[id]||T[id];if(o&&o.mine){mine.push(o.n);t=t.replace('Link coming soon','In my collection');}});t=t.split(' by My own\n').join(' (my own)\n');t=t.replace(/\n\nAlready in my collection: (.*)$/,(a,l)=>'\n\nAlready in my collection: '+l.split(', ').map(n=>mine.some(m=>m&&n&&m.indexOf(n)===0)?n+' (my own)':n).join(', '));}catch(e){}return t;};}
 /* boot: load the user's items, then redraw */
 idbAll().then(L=>{(L||[]).sort((a,b)=>(a.at||0)-(b.at||0)).forEach(o=>{try{inject(o);}catch(e){}});MINE.ready=true;if((L||[]).length){try{if(window.__imgsReady)renderAll();}catch(e){}if(window.ownSync)ownSync('',false);}}).catch(()=>{MINE.ready=true;});
 })();
