@@ -57,13 +57,6 @@
    "img": "assets/albums/leftout/oasis/anders-ruff-charming-blooms.jpg"
   },
   {
-   "name": "Prism Pink",
-   "brand": "My Fair Mahjong",
-   "fym": "myfairmahjong.com/mahjong-mat-prism-33-x-33?v=50899700351287",
-   "why": "All pink, magenta or plum with no green: matches the stripe but loses the jade backs",
-   "img": "assets/albums/leftout/oasis/my-fair-mahjong-prism-pink.jpg"
-  },
-  {
    "name": "Color Wave – Pink Center- Blue Scallop",
    "brand": "My Fair Mahjong",
    "fym": "myfairmahjong.com/standard-mahjong-mats?v=48312719769911",
@@ -718,6 +711,26 @@
    "holiday": false,
    "fym": "letsbebesties.com/midnight-blooms-lillian-claire-designs-artist-mahjong-mat",
    "removed_by_her": 2
+  },
+  {
+   "name": "Year of the Dragon - Periwinkle",
+   "brand": "Bespoke Mahjong",
+   "img": "assets/albums/oasis/adds/bespoke-mahjong-year-of-the-dragon-periwinkle.jpg",
+   "why": "You took it out (round 3).",
+   "retired": false,
+   "holiday": false,
+   "fym": "www.bespokemahjong.com/year-of-the-dragon-periwinkle",
+   "removed_by_her": 3
+  },
+  {
+   "name": "Lemon Lime Floral",
+   "brand": "Etsy",
+   "img": "assets/albums/oasis/adds/etsy-lemon-lime-floral.jpg",
+   "why": "You took it out (round 3).",
+   "retired": false,
+   "holiday": false,
+   "fym": "www.etsy.com/listing/4466728401/mahjong-mat-lemon-lime-floral-custom",
+   "removed_by_her": 3
   }
  ]
 }

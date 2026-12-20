@@ -210,6 +210,30 @@
    "added_after_review": "Dec 19: found in the full-catalog re-check she asked for (missed + new matches)."
   },
   {
+   "group": "yours",
+   "name": "Bougie Dragons",
+   "brand": "Let's Be Besties",
+   "img": "assets/albums/catalog-new/lets-be-besties--bougie-dragons-lillian-claire-designs-artist-mahjong-mat.jpg",
+   "why": "Your add from the catalog search (round 1).",
+   "retired": false,
+   "fym": "letsbebesties.com/bougie-dragons-lillian-claire-designs-artist-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "her_pick": true
+  },
+  {
+   "group": "yours",
+   "name": "Scarlett",
+   "brand": "Britt Mills",
+   "img": "assets/albums/leftout/oasis/britt-mills-scarlett-neoprene.jpg",
+   "why": "Your pick from Left out (round 2). Claude had said: All pink, magenta or plum with no green: matches the stripe but loses the jade backs",
+   "retired": false,
+   "fym": "brittmillsdesign.com/scarlett-neoprene-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "her_pick": true
+  },
+  {
    "group": "pair",
    "name": "Starling",
    "brand": "Oh My Mahjong",
@@ -247,18 +271,6 @@
   },
   {
    "group": "yours",
-   "name": "Bougie Dragons",
-   "brand": "Let's Be Besties",
-   "img": "assets/albums/catalog-new/lets-be-besties--bougie-dragons-lillian-claire-designs-artist-mahjong-mat.jpg",
-   "why": "Your add from the catalog search (round 1).",
-   "retired": false,
-   "fym": "letsbebesties.com/bougie-dragons-lillian-claire-designs-artist-mahjong-mat",
-   "lowres": false,
-   "holiday": false,
-   "her_pick": true
-  },
-  {
-   "group": "yours",
    "name": "Emerald Mirage",
    "brand": "Britt Mills",
    "img": "assets/colorcards/juniper/mats/emerald-mirage-britt-mills.jpg",
@@ -289,6 +301,18 @@
   },
   {
    "group": "yours",
+   "name": "Pink Amahj",
+   "brand": "Amahj",
+   "img": "assets/albums/leftout/oasis/amahj-pink-amahj.jpg",
+   "why": "Your pick from Left out (round 2). Claude had said: All pink, magenta or plum with no green: matches the stripe but loses the jade backs",
+   "retired": false,
+   "fym": "amahjline.com/pink-amahj-game-mat-copy",
+   "lowres": false,
+   "holiday": false,
+   "her_pick": true
+  },
+  {
+   "group": "yours",
    "name": "Year of the Dragon Mat - Amped-Up Pink",
    "brand": "Bespoke Mahjong",
    "img": "assets/albums/oasis/adds/bespoke-mahjong-year-of-the-dragon-mat-amped-up-pink.jpg",
@@ -299,24 +323,6 @@
    "holiday": false,
    "her_pick": true,
    "short": "Amped-Up Pink Dragon"
-  },
-  {
-   "group": "picks",
-   "name": "Lovely Lavender Double-Sided",
-   "brand": "Mahjong Register",
-   "img": "assets/albums/oasis/adds/mahjong-register-lovely-lavender-double-sided.jpg",
-   "box": [
-    0,
-    0,
-    1143,
-    1136
-   ],
-   "why": "Teal and pink floral medallion.",
-   "retired": false,
-   "fym": "mahjongregister.com/colette-s-kaleidoscope-double-sided-leatherette-mahjong-mat-31-5-x-31-5-copy",
-   "lowres": false,
-   "holiday": false,
-   "added_after_review": "Dec 19: found in the full-catalog re-check she asked for (missed + new matches)."
   },
   {
    "group": "yours",
@@ -348,6 +354,36 @@
    "lowres": false
   },
   {
+   "group": "yours",
+   "name": "YOTD Raspberry",
+   "brand": "Bespoke Mahjong",
+   "img": "assets/albums/leftout/oasis/bespoke-mahjong-yotd-raspberry.jpg",
+   "why": "Your pick from Left out (round 2). Claude had said: All pink, magenta or plum with no green: matches the stripe but loses the jade backs",
+   "retired": false,
+   "fym": "www.bespokemahjong.com/year-of-the-dragon-mat-white-copy",
+   "lowres": false,
+   "holiday": false,
+   "her_pick": true
+  },
+  {
+   "group": "picks",
+   "name": "Envolée",
+   "brand": "Oh My Mahjong",
+   "img": "assets/albums/oasis/adds/oh-my-mahjong-envolee.jpg",
+   "box": [
+    0,
+    0,
+    640,
+    618
+   ],
+   "why": "Orchid pink cranes and clouds with a jade border.",
+   "retired": false,
+   "fym": "www.ohmymahjong.com/envolee-mat-in-tube",
+   "lowres": true,
+   "holiday": false,
+   "added_after_review": "Dec 19: found in the full-catalog re-check she asked for (missed + new matches)."
+  },
+  {
    "group": "picks",
    "name": "Green Bamboo Blossoms",
    "brand": "Let's Be Besties",
@@ -357,6 +393,24 @@
    "holiday": false,
    "img": "assets/albums/oasis/mats/lets-be-besties-green-bamboo-blossoms.jpg",
    "lowres": false
+  },
+  {
+   "group": "picks",
+   "name": "Lovely Lavender Double-Sided",
+   "brand": "Mahjong Register",
+   "img": "assets/albums/oasis/adds/mahjong-register-lovely-lavender-double-sided.jpg",
+   "box": [
+    0,
+    0,
+    1143,
+    1136
+   ],
+   "why": "Teal and pink floral medallion.",
+   "retired": false,
+   "fym": "mahjongregister.com/colette-s-kaleidoscope-double-sided-leatherette-mahjong-mat-31-5-x-31-5-copy",
+   "lowres": false,
+   "holiday": false,
+   "added_after_review": "Dec 19: found in the full-catalog re-check she asked for (missed + new matches)."
   },
   {
    "group": "picks",
@@ -395,24 +449,6 @@
    "her_pick": true
   },
   {
-   "group": "picks",
-   "name": "Envolée",
-   "brand": "Oh My Mahjong",
-   "img": "assets/albums/oasis/adds/oh-my-mahjong-envolee.jpg",
-   "box": [
-    0,
-    0,
-    640,
-    618
-   ],
-   "why": "Orchid pink cranes and clouds with a jade border.",
-   "retired": false,
-   "fym": "www.ohmymahjong.com/envolee-mat-in-tube",
-   "lowres": true,
-   "holiday": false,
-   "added_after_review": "Dec 19: found in the full-catalog re-check she asked for (missed + new matches)."
-  },
-  {
    "group": "omm",
    "name": "Jade",
    "brand": "Oh My Mahjong",
@@ -445,6 +481,18 @@
     1382
    ],
    "lowres": false
+  },
+  {
+   "group": "yours",
+   "name": "Chinoiserie Scalloped",
+   "brand": "Betty June & Jeannette",
+   "img": "assets/albums/oasis/adds/betty-june-and-jeannette-chinoiserie-scalloped.jpg",
+   "why": "Your add from the catalog search (round 1).",
+   "retired": false,
+   "fym": "www.etsy.com/listing/4450567960/chinoiserie-scalloped",
+   "lowres": true,
+   "holiday": false,
+   "her_pick": true
   },
   {
    "group": "picks",
@@ -483,23 +531,6 @@
    "retired": true,
    "holiday": false,
    "img": "assets/mats/omm-retired/birdie-green.jpg",
-   "lowres": false
-  },
-  {
-   "group": "omm",
-   "name": "Heron",
-   "brand": "Oh My Mahjong",
-   "fym": "www.ohmymahjong.com/heron-mat-in-tube",
-   "why": "pink cranes: the orchid pink side",
-   "retired": false,
-   "holiday": false,
-   "img": "assets/albums/oasis/mats/oh-my-mahjong-heron.jpg",
-   "box": [
-    130,
-    380,
-    1874,
-    2104
-   ],
    "lowres": false
   },
   {
@@ -547,28 +578,21 @@
    "short": "Pink Blue Green"
   },
   {
-   "group": "yours",
-   "name": "Chinoiserie Scalloped",
-   "brand": "Betty June & Jeannette",
-   "img": "assets/albums/oasis/adds/betty-june-and-jeannette-chinoiserie-scalloped.jpg",
-   "why": "Your add from the catalog search (round 1).",
+   "group": "omm",
+   "name": "Heron",
+   "brand": "Oh My Mahjong",
+   "fym": "www.ohmymahjong.com/heron-mat-in-tube",
+   "why": "pink cranes: the orchid pink side",
    "retired": false,
-   "fym": "www.etsy.com/listing/4450567960/chinoiserie-scalloped",
-   "lowres": true,
    "holiday": false,
-   "her_pick": true
-  },
-  {
-   "group": "yours",
-   "name": "Lemon Lime Floral",
-   "brand": "Etsy",
-   "img": "assets/albums/oasis/adds/etsy-lemon-lime-floral.jpg",
-   "why": "Your add from the catalog search (round 1).",
-   "retired": false,
-   "fym": "www.etsy.com/listing/4466728401/mahjong-mat-lemon-lime-floral-custom",
-   "lowres": true,
-   "holiday": false,
-   "her_pick": true
+   "img": "assets/albums/oasis/mats/oh-my-mahjong-heron.jpg",
+   "box": [
+    130,
+    380,
+    1874,
+    2104
+   ],
+   "lowres": false
   },
   {
    "group": "yours",
@@ -608,51 +632,86 @@
   },
   {
    "group": "yours",
-   "name": "Year of the Dragon - Periwinkle",
-   "brand": "Bespoke Mahjong",
-   "img": "assets/albums/oasis/adds/bespoke-mahjong-year-of-the-dragon-periwinkle.jpg",
-   "why": "Your add from the catalog search (round 1).",
+   "name": "Prism Pink",
+   "brand": "My Fair Mahjong",
+   "img": "assets/albums/oasis/adds/my-fair-mahjong-prism-pink.jpg",
+   "why": "Your pick from Left out (round 3). Claude had said: All pink, magenta or plum with no green: matches the stripe but loses the jade backs",
    "retired": false,
-   "fym": "www.bespokemahjong.com/year-of-the-dragon-periwinkle",
-   "lowres": false,
-   "holiday": false,
-   "her_pick": true,
-   "short": "Periwinkle Dragon"
-  },
-  {
-   "group": "yours",
-   "name": "YOTD Raspberry",
-   "brand": "Bespoke Mahjong",
-   "img": "assets/albums/leftout/oasis/bespoke-mahjong-yotd-raspberry.jpg",
-   "why": "Your pick from Left out (round 2). Claude had said: All pink, magenta or plum with no green: matches the stripe but loses the jade backs",
-   "retired": false,
-   "fym": "www.bespokemahjong.com/year-of-the-dragon-mat-white-copy",
+   "fym": "myfairmahjong.com/mahjong-mat-prism-33-x-33?v=50899700351287",
    "lowres": false,
    "holiday": false,
    "her_pick": true
   },
   {
-   "group": "yours",
-   "name": "Scarlett",
-   "brand": "Britt Mills",
-   "img": "assets/albums/leftout/oasis/britt-mills-scarlett-neoprene.jpg",
-   "why": "Your pick from Left out (round 2). Claude had said: All pink, magenta or plum with no green: matches the stripe but loses the jade backs",
+   "group": "holiday",
+   "name": "Holly Jolly Christmas",
+   "brand": "Mahjong Register",
+   "img": "assets/albums/oasis/adds/mahjong-register-holly-jolly-christmas.jpg",
+   "why": "Your add from the catalog search (round 3).",
    "retired": false,
-   "fym": "brittmillsdesign.com/scarlett-neoprene-mahjong-mat",
+   "fym": "mahjongregister.com/preorder-holly-jolly-christams-mahjong-mat-33-estimated-ship-oct-1st-2026",
    "lowres": false,
-   "holiday": false,
+   "holiday": true,
    "her_pick": true
   },
   {
-   "group": "yours",
-   "name": "Pink Amahj",
-   "brand": "Amahj",
-   "img": "assets/albums/leftout/oasis/amahj-pink-amahj.jpg",
-   "why": "Your pick from Left out (round 2). Claude had said: All pink, magenta or plum with no green: matches the stripe but loses the jade backs",
+   "group": "holiday",
+   "name": "Peppermint Patty",
+   "brand": "Mahjong Register",
+   "img": "assets/albums/oasis/adds/mahjong-register-peppermint-patty-neoprene.jpg",
+   "why": "Your add from the catalog search (round 3).",
    "retired": false,
-   "fym": "amahjline.com/pink-amahj-game-mat-copy",
+   "fym": "mahjongregister.com/peppermint-patty-neoprene-mahjong-mat",
+   "lowres": true,
+   "holiday": true,
+   "her_pick": true
+  },
+  {
+   "group": "holiday",
+   "name": "Bandana – Holiday Green/Pink accents",
+   "brand": "Bam Bird Boutique",
+   "img": "assets/albums/oasis/adds/bam-bird-boutique-bandana-holiday-green-pink-accents.jpg",
+   "why": "Your add from the catalog search (round 3).",
+   "retired": false,
+   "fym": "www.bambirdboutique.com/bandana-neoprene-mahjong-mat?v=53345465237813",
    "lowres": false,
-   "holiday": false,
+   "holiday": true,
+   "her_pick": true
+  },
+  {
+   "group": "holiday",
+   "name": "Whimsical Holiday",
+   "brand": "Etsy",
+   "img": "assets/albums/oasis/adds/etsy-whimsical-holiday.jpg",
+   "why": "Your add from the catalog search (round 3).",
+   "retired": false,
+   "fym": "www.etsy.com/listing/4570897065/christmas-mahjong-mat-whimsical-holiday",
+   "lowres": true,
+   "holiday": true,
+   "her_pick": true
+  },
+  {
+   "group": "holiday",
+   "name": "Hippie Holiday",
+   "brand": "Betty June & Jeannette",
+   "img": "assets/albums/oasis/adds/betty-june-and-jeannette-hippie-holiday.jpg",
+   "why": "Your add from the catalog search (round 3).",
+   "retired": false,
+   "fym": "www.etsy.com/listing/4574264430/hippie-holiday-colorful-ornaments",
+   "lowres": true,
+   "holiday": true,
+   "her_pick": true
+  },
+  {
+   "group": "holiday",
+   "name": "Merry & Bright, Holiday Prism",
+   "brand": "Let's Be Besties",
+   "img": "assets/albums/oasis/adds/lets-be-besties-merry-and-bright-holiday-prism.jpg",
+   "why": "Your add from the catalog search (round 3).",
+   "retired": false,
+   "fym": "letsbebesties.com/merry-bright-holiday-prism-artist-collab-neoprene-mahjong-mat",
+   "lowres": false,
+   "holiday": true,
    "her_pick": true
   }
  ]

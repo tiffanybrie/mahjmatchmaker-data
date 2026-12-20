@@ -3,7 +3,7 @@
  "set": "oasis",
  "name": "Oasis",
  "brand": "Oh My Mahjong",
- "status": "REVIEW PAGE ROUND 3 SENT Sat Dec 19 7:58pm ET (43 cards: her round-2 order, 5 out, 3 put-backs with cards) https://claude.ai/artifact/P4kGbWbP8yx4BdtfMGLgyk; waiting on her final order + Done",
+ "status": "REVIEW PAGE ROUND 4 SENT Sat Dec 19 8:47pm ET (48 cards: 6 holiday adds mocked up, Prism Pink back, 2 out) https://claude.ai/artifact/P4kGbWbP8yx4BdtfMGLgyk; waiting on her Done",
  "slot_hint": "OMM drop Mon Nov 30 2026 10am CT (with the Starling mat); album staged hidden before then",
  "pair_mat": "Starling (Oh My Mahjong, launches with Oasis)",
  "tile_photo": {
@@ -1204,7 +1204,8 @@
   "round2_sent": "2026-12-10T03:15:00-05:00",
   "version": "1796890314-9d59",
   "dec19_update": "2026-12-19T13:55:00-05:00",
-  "round3_sent": "2026-12-19T19:58:00-05:00"
+  "round3_sent": "2026-12-19T19:58:00-05:00",
+  "round4_sent": "2026-12-19T20:47:00-05:00"
  },
  "rounds": [
   {
@@ -1434,6 +1435,124 @@
      "lets-be-besties-midnight-blooms": "remove"
     }
    }
+  },
+  {
+   "round": 3,
+   "applied_at": "2026-12-19T20:43:25-05:00",
+   "changes": [
+    "Order updated (30 positions changed); new top 3: Rosalie, Reba, The Dahlia",
+    "Taken out: Year of the Dragon - Periwinkle, Lemon Lime Floral",
+    "Put back in: Prism Pink",
+    "Added from the catalog: Holly Jolly Christmas, Peppermint Patty Neoprene, Bandana – Holiday Green/Pink accents, Whimsical Holiday, Hippie Holiday, Merry & Bright, Holiday Prism"
+   ],
+   "anything": "",
+   "done": true,
+   "answers": {
+    "adds": [
+     {
+      "b": "Mahjong Register",
+      "k": "mahjongregister.com/preorder-holly-jolly-christams-mahjong-mat-33-estimated-ship-oct-1st-2026",
+      "n": "Holly Jolly Christmas"
+     },
+     {
+      "b": "Mahjong Register",
+      "k": "mahjongregister.com/peppermint-patty-neoprene-mahjong-mat",
+      "n": "Peppermint Patty Neoprene"
+     },
+     {
+      "b": "Bam Bird Boutique",
+      "k": "www.bambirdboutique.com/bandana-neoprene-mahjong-mat?v=53345465237813",
+      "n": "Bandana – Holiday Green/Pink accents"
+     },
+     {
+      "b": "Etsy",
+      "k": "www.etsy.com/listing/4570897065/christmas-mahjong-mat-whimsical-holiday",
+      "n": "Whimsical Holiday"
+     },
+     {
+      "b": "Betty June & Jeannette",
+      "k": "www.etsy.com/listing/4574264430/hippie-holiday-colorful-ornaments",
+      "n": "Hippie Holiday"
+     },
+     {
+      "b": "Let's Be Besties",
+      "k": "letsbebesties.com/merry-bright-holiday-prism-artist-collab-neoprene-mahjong-mat",
+      "n": "Merry & Bright, Holiday Prism"
+     }
+    ],
+    "anything": "",
+    "cover": 0,
+    "done": true,
+    "faces": [
+     "flower-orchid",
+     "joker-koi",
+     "bam-1-hummingbird",
+     "crak-5-lantern",
+     "dragon-red"
+    ],
+    "finds": {},
+    "notes": {},
+    "order": {
+     "hol": [],
+     "main": [
+      "britt-mills-rosalie",
+      "britt-mills-reba",
+      "bird-and-bamboo-the-dahlia",
+      "wren-mats-year-of-the-snake",
+      "britt-mills-wren",
+      "mahj-and-moon-pastel-garden-landscape",
+      "soir-e-all-day-petal-party",
+      "oh-my-mahjong-serengeti",
+      "oh-my-mahjong-lotus-cove",
+      "bam-bird-boutique-vintage-plum",
+      "mahj-mood-playing-for-keeps",
+      "fait-main-texas-mon-amour-green",
+      "mahj-mood-mahj-in-bloom-mat",
+      "lets-be-besties-bougie-dragons",
+      "britt-mills-scarlett",
+      "oh-my-mahjong-starling",
+      "oh-my-mahjong-lorelei",
+      "britt-mills-emerald-mirage",
+      "peace-love-mahjong-border-dark-pink",
+      "amahj-pink-amahj",
+      "bespoke-mahjong-year-of-the-dragon-mat-amped-up-pink",
+      "bespoke-mahjong-jungle-hot-pink",
+      "oh-my-mahjong-elysium",
+      "bespoke-mahjong-yotd-raspberry",
+      "oh-my-mahjong-envol-e",
+      "lets-be-besties-green-bamboo-blossoms",
+      "mahjong-register-lovely-lavender-double-sided",
+      "mahjong-register-peony-sociale-premium",
+      "oh-my-mahjong-flor-de-oro",
+      "oh-my-mahjong-jade",
+      "peace-love-mahjong-border-dark-green",
+      "betty-june-and-jeannette-chinoiserie-scalloped",
+      "my-fair-mahjong-garden-party-mulberry",
+      "lets-be-besties-evergreen-medallion",
+      "oh-my-mahjong-birdie-green",
+      "virora-mahjong-liliora",
+      "bird-and-bamboo-the-paradise-passion-pink",
+      "amahj-pink-blue-green",
+      "oh-my-mahjong-heron",
+      "etsy-lemon-lime-floral",
+      "mahj-and-moon-chinoiserie-bird-and-floral",
+      "sophie-clima-whimsical-chinoiserie-meeting-in-the-pavilion",
+      "bespoke-mahjong-year-of-the-dragon-periwinkle"
+     ]
+    },
+    "ordering_off": false,
+    "putin": [
+     "lo-my-fair-mahjong-prism-pink"
+    ],
+    "round": 3,
+    "set": "oasis",
+    "social": {},
+    "updated": "2026-12-20T01:42:02.681Z",
+    "v": {
+     "bespoke-mahjong-year-of-the-dragon-periwinkle": "remove",
+     "etsy-lemon-lime-floral": "remove"
+    }
+   }
   }
  ],
  "rack_suggestions": {
@@ -1475,9 +1594,9 @@
   "Her round-1 side notes for OTHER albums (Dec 10): (a) Coquette: if Mahj & Moon Pink Bow Garden is not in the Coquette album it should be; (b) Year of the Goat: 'let me see Zesty Plum' = Mahj & Vine Zesty Plume (FYM key mahjandvine.com/pre-order-chinoiserie-elephant-copy) as a Goat card next round. Not done in the Oasis run (Goat round 2 is out for her review; never republish while she may be in it)."
  ],
  "hq_albums": {
-  "at": "2026-12-20T00:58:03Z",
-  "round": 3,
+  "at": "2026-12-20T01:46:33Z",
+  "round": 4,
   "url": "https://claude.ai/artifact/P4kGbWbP8yx4BdtfMGLgyk",
-  "version": 133
+  "version": 134
  }
 }
