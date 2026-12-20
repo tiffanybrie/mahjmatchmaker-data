@@ -98,3 +98,5 @@
 body.collonly .r2make{font-size:0!important}
 body.collonly .r2make::after{content:'Make my match card \2665';font:700 16px/1 var(--body)}
 body.collonly .tvit .pr,body.collonly #tvprices,body.collonly .prsel,body.collonly .bnote,body.collonly .prw,body.collonly .prn{display:none!important}
+
+.si:has(span.go.own) a.dc,.si:has(span.go.own) em.alt{display:none!important}

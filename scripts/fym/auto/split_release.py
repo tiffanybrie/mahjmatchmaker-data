@@ -102,5 +102,23 @@ if step == 'coll2':
         'Your own piece works everywhere a catalog piece does: Table view, Up close, Aerial, the match card, and matching (your mat ranks tile sets by colour; your tiles rank mats).',
         'On the match card your own piece says "In my collection", never Shop.'],
         row='MY COLLECTION SLICE 2 (FOR-REBUILD Dec 19 5:26pm/5:32pm): builder/fym_collection/coll2.js/css via patch.py slice2: IndexedDB fym_mine (photos on device only), crop + client downscale (1200/320 px, 30 MB cap), palette with the catalog colour code (tilerank_v118 family/score_set port), items injected as u:<id> mats/racks and u-<id> tile sets so every view, the card and matching use them. Account photo sync not in this slice.')
+if step.startswith('coll'):
+    # Dec 20 (audit: twice the gate's node checks crashed on browser-only code in the collection block): run the gate's node
+    # page check on this build now, so a load-time crash stops here instead of at the gate.
+    import tempfile, subprocess, shutil, fym_fastload
+    _F = os.environ.get('FYM_FSP', '/tmp/fymfsp'); _NF = FOLD; _G = tempfile.mkdtemp(prefix='collgate_'); _R = tempfile.mkdtemp(prefix='collnode_')
+    try:
+        shutil.rmtree(_F + '/site-app/' + _NF, ignore_errors=True); shutil.copytree(OUT, _F + '/site-app/' + _NF)
+        shutil.rmtree(_G); subprocess.run(['python3', REPO + 'builder/fym_fix_nov30c/gate_dir.py', _F, _NF, _G], check=True, capture_output=True)
+        for _f in os.listdir(_G):
+            if _f not in ('index.html', 'c'): os.symlink(os.path.realpath(os.path.join(_G, _f)), os.path.join(_R, _f))
+        fym_fastload.rehydrate(_G, _R)
+        _r = subprocess.run(['node', REPO + 'builder/fym_matdoor_check.js', _R], capture_output=True, text=True, timeout=300)
+        _bad = [x for x in (json.loads(_r.stdout.strip().splitlines()[-1]).get('fails', []) if _r.stdout.strip() else ['no output: ' + _r.stderr[-300:]])
+                if 'failed to run in node' in x or 'could not run' in x or 'no output' in x]
+    finally:
+        for _d in (_R, _G, _F + '/site-app/' + _NF): shutil.rmtree(_d, ignore_errors=True)
+    if _bad: print('COLL NODE CHECK FAIL (the gate would fail [22]/[60]/[166b]):', _bad[:3]); sys.exit(4)
+    print('COLL NODE CHECK PASS (page runs in the gate\'s node stub)')
 jsave(WORK + '/summary.json', SUM1, indent=1)
 print(f'SPLIT BUILT {NEWV} in {OUT} (live {LIVEV}); next: gate.sh, qa.py, independent QA, publish.py')
