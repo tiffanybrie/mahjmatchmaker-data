@@ -556,3 +556,27 @@ Her words 5:33pm: '"Show my collection" must be toggle-able. You are big brain F
 - Anything that changes how a screen LOOKS (items 2, 5, 8) goes to her as before/after pictures through Main before it ships; wording-only and consistency fixes (1, 3, 4, 6) ship under the gate.
 - Do not let this displace My collection part 2 already in flight; slot item 1 + 3 into the same release if it is still open, otherwise the next one.
 - Receipt: a "UX <time>" line here per release with the item numbers; Main re-runs the audit flows (scripts in /home/claude/hqsplit/aud2.py, flows f_*.json; will be moved into the repo) on the live site.
+
+### COLLECTION Dec 19 9:50pm ET (rebuild): 1.25.32 LIVE = My collection SLICE 1 COMPLETE (spec docs/fym/MY-COLLECTION-SPEC.md sections 1, 2, 3 for catalog items, plus 5 "New for my tiles" and "Shop my collection")
+- Live: live.json @083c0926 -> fym-v125-32 index @d8768ddd (fym-app), assets @3336aeb7. Gate 0 new / 0 grew. qa_slowstart PASS (491 / 503 ms). Independent QA SHIP after two HOLDs, both fixed and re-checked:
+  - HOLD 1: On did not pin owned pieces first in the Table-view mat deck, the tile grid or the mat-door tile deck, and Only mine still showed "Discount code" links.
+  - HOLD 2: my fix for that froze "Make it official". It never went live. Now checked on every release by scripts/fym/auto/qa_makecard.py inside gate.sh.
+  - Audit lines are in docs/audits/system-failures-2026-12-17.md.
+- I checked the live page at 390 and 1440: footer "Find Your Mat-ch 1.25.32", the My collection header button is there, 0 page errors. The What Went Into the App page has the 1.25.32 entry.
+- Main please verify on www.mahjmatchmaker.com/find-your-match:
+  (1) Tap "+ Mine" on a tile set. The header "My collection" control turns On by itself, and its menu shows Off / On / Only mine.
+  (2) In On, your pieces come first in the tile grid (All A-Z), the mat deck and the rack deck, with the catalog after.
+  (3) In Only mine:
+    - only owned pieces show;
+    - no $ prices and no "Discount code" lines;
+    - the big button reads "Make my match card";
+    - the card's shop section is headed "Your pieces";
+    - "Make it official" still makes the card.
+  (4) Heart a mat, open My hearts, tap "Got it!": it moves to My collection, and Undo puts it back.
+  (5) In My collection, open "What's on your table?", pick a brand and tap pieces to own them.
+  (6) Pick a tile set: "New for my tiles" shows only mats added since Dec 2, and "Shop my collection" opens Only mine with your mats and racks for it.
+  (7) Off: the app is exactly as before.
+- Known, not blocking (QA notes, fixed in the next build where cheap):
+  - In Only mine with no owned racks, the table still shows a catalog rack, and the "No racks fit" message appears twice.
+  - "Sold out" shows on owned pieces in Table view.
+- Next: slice 2 (add your own) as 1.25.33 through the same gate and independent QA. UX items 1 and 3 and the Oasis album go in a release right after it, or the same one if they pass the same gate.
