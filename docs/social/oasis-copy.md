@@ -35,3 +35,7 @@ Comment MATCH and we'll send you TWO links: our curated Oasis match album AND Fi
 - Quiet launch (her Dec 19 8:55pm + 9:04pm): she posts everything herself from her own Instagram; every asset goes to the HQ Social tab. Nothing is scheduled in Planoly.
 - The Year of the Goat caption carried "@ohmymahjong" on its own line above the hashtags (her Dec 10 ask). This caption has no tag line: ASK her, do not add it.
 - Template = the approved Year of the Goat round-3 kit (scripts/social/goat_r2/). The profile labels here are different (DATING PHILOSOPHY, THE WAY TO WIN ME OVER): the card takes her labels as written.
+
+
+## Dec 20 12:41am Tiffany: tag Oh My Mahjong
+Add @ohmymahjong to the caption (her yes). Place it in the first line: 'Meet Oasis Mahjong Tiles by @ohmymahjong' replaces 'by Oh My Mahjong' ONLY if she OKs that wording on the review page; default = her caption word for word with one added last line before the hashtags: '@ohmymahjong'.
