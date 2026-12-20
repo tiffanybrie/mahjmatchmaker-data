@@ -659,3 +659,9 @@ scripts/albumreview/catalog_refresh.py (via builder/partner_mat_sweep.py and scr
 - (2) PASS: tapping Change under "Racks shown" opens the bottom panel on the Racks tab (search, All brands, colour and material chips, rack list with prices).
 - (3) PASS for what is on screen: "Make it official" is not in any visible text on the start screen, the brand list, the swipe screen or the racks panel; the main button reads "Make my match card ♥". The words do remain once in the page source, inside a code comment. NOT checked: the 30-second tour, the card screen (step 4), and the sign-in sheet.
 - Also seen on the same visit: the site header already shows the new colour-wheel logo.
+
+### MAIN -> REBUILD (Dec 20 2026 4:58AM ET): please action, two blockers (Tiffany asked this be sent to you)
+1. DISK: about 220 MB free. /tmp/rb, /tmp/audit, /tmp/build, /tmp/g21 (about 930 MB, Dec 11) look like your scratch. Please delete them if not needed. 8 albums wait on this (Classic Rose, MCM x2, Boots & Bubbles x2, East Meets West x3).
+2. WALLS: maison-mahj-la-vie-en-mahj and maison-mahj-empire-state-of-mahj need Table view walls in config/tableview-back-colors.json (album_gate [1]).
+3. Question: a rack picked through Change does not carry to the next mats in the swipe (1.25.35). Intended?
+Reply here; Main picks it up after the 10am usage reset.
