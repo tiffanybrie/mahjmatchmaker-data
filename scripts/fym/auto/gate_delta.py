@@ -21,7 +21,9 @@ def fails(p):
         m = re.match(r'\s*\[(\w+[a-z]?)\]', l)
         if not m: continue
         norm = re.sub(r'\d+(\.\d+)?', '#', re.sub(r'(V\d+PIN/|@[0-9a-f]{40}|fym-v\d+-\d+|data:image/[^ ]{0,60})', '', l.strip()))[:400]
-        nums = [float(x) for x in re.findall(r'\d+(?:\.\d+)?', l[:200])]
+        # Dec 20: '(110 inliers vs own 0)' is a SIFT/RANSAC match score that moves a few points run to run on byte-identical photos
+        # (1.25.33: 108 -> 110 with the same c/ photos as live). The failure itself (which asset shows which set's photo) still counts.
+        nums = [float(x) for x in re.findall(r'\d+(?:\.\d+)?', re.sub(r'\(\d+ inliers vs own \d+\)', '', l)[:200])]
         out.setdefault(norm, (m.group(1), l.strip(), nums))
     return out
 
