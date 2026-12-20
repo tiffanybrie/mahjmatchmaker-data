@@ -1,0 +1,47 @@
+{
+ "_about": "Album record (Album Playbook). Started 2026-12-19T23:21-05:00 by Main (night queue).",
+ "set": "mcm-olive-pink",
+ "name": "MCM Olive/Pink",
+ "brand": "Bam Bird Boutique",
+ "fym_slug": "bam-bird-boutique-mcm-olive-pink",
+ "status": "DRAFT SPEC Dec 19 2026: 36 everyday + 3 holiday by sight from a colour shortlist of 102. Waiting: her tile-photo yes, racks, discovery (TNT, Etsy, Amazon), then cards + review page + HQ Albums.",
+ "spec": "scripts/albumcard/specs/mcm-olive-pink_dec19.json",
+ "leftout": "scripts/albumcard/specs/mcm-olive-pink_leftout.json",
+ "tile_photo": {
+  "file": "assets/tiles/album/mcm-olive-pink-split.jpg",
+  "source": "The FYM photo (faces | backs split). Never recoloured.",
+  "asked_at": "2026-12-19T23:21-05:00"
+ },
+ "colours_by_sight": {
+  "back": [
+   "#7a7a2f",
+   "translucent olive with a pink, orange and yellow mid-century motif"
+  ],
+  "faces": [
+   "teal",
+   "navy",
+   "olive",
+   "pink",
+   "rust"
+  ]
+ },
+ "racks_draft": [
+  "Bam Bird Boutique Olive",
+  "Bam Bird Boutique Walnut"
+ ],
+ "racks_note": "Bam Bird's own racks (her Nov 26 rule). Draft only.",
+ "cover": {
+  "rule": "back colour (Tiffany Dec 19 9:31pm)",
+  "colour": "#7a7a2f",
+  "files_in": "green group of the rainbow row",
+  "draft": "assets/covers/drafts-dec19/mcm-olive-pink-cover.jpg"
+ },
+ "sister": "mcm-navy-olive",
+ "owed": [
+  "her yes on the tile photo",
+  "racks",
+  "discovery",
+  "cards, review page, HQ Albums"
+ ],
+ "colorcard_img": "assets/colorcards/mcm-olive-pink/00-mcm-olive-pink-mahjong-tiles-color-guide-mobile.jpg"
+}

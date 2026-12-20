@@ -1,0 +1,40 @@
+{
+ "_about": "Album record (Album Playbook). Started 2026-12-19T23:22-05:00 by Main (night queue).",
+ "set": "boots-and-bubbles-blue-swirl",
+ "name": "Boots & Bubbles Blue Swirl",
+ "brand": "Bam Bird Boutique",
+ "fym_slug": "bam-bird-boutique-boots-bubbles",
+ "status": "DRAFT SPEC Dec 19 2026: 32 everyday + 3 holiday by sight from a colour shortlist of 96. Waiting: her tile-photo yes, racks, discovery (TNT, Etsy, Amazon), then cards + review page + HQ Albums.",
+ "spec": "scripts/albumcard/specs/boots-and-bubbles-blue-swirl_dec19.json",
+ "leftout": "scripts/albumcard/specs/boots-and-bubbles-blue-swirl_leftout.json",
+ "tile_photo": {
+  "file": "assets/tiles/album/boots-and-bubbles-blue-swirl-split.jpg",
+  "source": "The FYM photo (faces | backs split). Never recoloured. Not looked at tonight beyond app data: check before her yes.",
+  "asked_at": "2026-12-19T23:22-05:00"
+ },
+ "colours": {
+  "back": [
+   "#7294ec",
+   "periwinkle blue marbled swirl (app data)"
+  ],
+  "faces": "same as Pink Swirl"
+ },
+ "racks_draft": [
+  "Bam Bird Boutique Slate Blue",
+  "Bam Bird Boutique Indigo"
+ ],
+ "racks_note": "Bam Bird's own racks (her Nov 26 rule). Draft only.",
+ "cover": {
+  "rule": "textured back: clip the swirl itself from the tile photo",
+  "files_in": "blue group of the rainbow row",
+  "draft": "assets/covers/drafts-dec19/boots-and-bubbles-blue-swirl-cover.jpg"
+ },
+ "sister": "boots-and-bubbles-pink-swirl",
+ "owed": [
+  "her yes on the tile photo",
+  "racks",
+  "discovery",
+  "cards, review page, HQ Albums"
+ ],
+ "colorcard_img": "assets/colorcards/boots-and-bubbles-blue-swirl/00-boots-and-bubbles-blue-swirl-mahjong-tiles-color-guide-mobile.jpg"
+}

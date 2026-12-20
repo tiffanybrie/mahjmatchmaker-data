@@ -3091,6 +3091,152 @@
    "shop": "Shop Classic · Bam Bird Boutique",
    "shop_m": "Shop Classic · Bam Bird Boutique",
    "_draft": "Dec 19 2026 draft (Main). Racks shown are a draft; hers to pick."
+  },
+  "mcm-olive-pink": {
+   "name": "MCM Olive/Pink",
+   "col": "#6f7026",
+   "brand": "Bam Bird Boutique",
+   "sub": "Olive backs with a mid-century motif",
+   "backs": [
+    [
+     "OLIVE",
+     "#7a7a2f",
+     "translucent back"
+    ],
+    [
+     "PINK",
+     "#e9a9c0",
+     "motif accent"
+    ],
+    [
+     "IVORY",
+     "#f4efe6",
+     "face layer"
+    ]
+   ],
+   "faces": [
+    [
+     "TEAL",
+     "#2f8f8f"
+    ],
+    [
+     "NAVY",
+     "#2f3b4a"
+    ],
+    [
+     "OLIVE",
+     "#8a8a35"
+    ],
+    [
+     "PINK",
+     "#e58fb0"
+    ],
+    [
+     "RUST",
+     "#aa5b46"
+    ]
+   ],
+   "racks": [
+    "Bam Bird Boutique Olive",
+    "Bam Bird Boutique Walnut"
+   ],
+   "rack_imgs": {
+    "Bam Bird Boutique Olive": "assets/racks/card/bam-bird-boutique-olive.png",
+    "Bam Bird Boutique Walnut": "assets/racks/card/bam-bird-boutique-walnut.png"
+   },
+   "tile": "assets/tiles/album/mcm-olive-pink-split.jpg",
+   "tag": [
+    "Mid-century olive + pink",
+    "teal, navy & rust faces"
+   ],
+   "mats": [
+    "MCM – Geo Bloom- Pink",
+    "Plumage",
+    "Mid Century Floral"
+   ],
+   "mat_imgs": {
+    "MCM – Geo Bloom- Pink": "assets/albums/mcm-olive-pink/mats/bam-bird-boutique-mcm-geo-bloom-pink.jpg",
+    "Plumage": "assets/albums/mcm-olive-pink/mats/britt-mills-plumage.jpg",
+    "Mid Century Floral": "assets/albums/mcm-olive-pink/mats/let-s-be-besties-mid-century-floral.jpg"
+   },
+   "mat_labels": {
+    "MCM – Geo Bloom- Pink": "MCM Geo Bloom Pink",
+    "Mid Century Floral": "Mid Century Floral"
+   },
+   "shop": "Shop MCM · Bam Bird Boutique",
+   "shop_m": "Shop MCM · Bam Bird Boutique",
+   "_draft": "Dec 19 2026 draft (Main). Racks are a draft; hers to pick."
+  },
+  "boots-and-bubbles-blue-swirl": {
+   "name": "Boots & Bubbles Blue Swirl",
+   "col": "#4f6fd0",
+   "brand": "Bam Bird Boutique",
+   "sub": "Periwinkle swirl backs, boots on the jokers",
+   "title_min": 36,
+   "backs": [
+    [
+     "BLUE SWIRL",
+     "#7294ec",
+     "marbled back",
+     "assets/covers/backs/boots-bubbles-blue-swirl.jpg"
+    ],
+    [
+     "IVORY",
+     "#f4efe6",
+     "face layer"
+    ]
+   ],
+   "faces": [
+    [
+     "COBALT",
+     "#3f5fc4"
+    ],
+    [
+     "GREEN",
+     "#4f8a70"
+    ],
+    [
+     "PINK",
+     "#d9569c"
+    ],
+    [
+     "TEAL",
+     "#3b9b94"
+    ],
+    [
+     "LAVENDER",
+     "#a79bd6"
+    ]
+   ],
+   "racks": [
+    "Bam Bird Boutique Slate Blue",
+    "Bam Bird Boutique Indigo"
+   ],
+   "rack_imgs": {
+    "Bam Bird Boutique Slate Blue": "assets/racks/card/bam-bird-boutique-slate-blue.png",
+    "Bam Bird Boutique Indigo": "assets/racks/card/bam-bird-boutique-indigo.png"
+   },
+   "tile": "assets/tiles/album/boots-and-bubbles-blue-swirl-split.jpg",
+   "tag": [
+    "Periwinkle swirl + pinks",
+    "blue, green & pink faces"
+   ],
+   "mats": [
+    "Boots & Bubbles – Soft Blue",
+    "Lasso",
+    "Pressed Flowers"
+   ],
+   "mat_imgs": {
+    "Boots & Bubbles – Soft Blue": "assets/albums/boots-and-bubbles-blue-swirl/mats/bam-bird-boutique-boots-bubbles-soft-blue.jpg",
+    "Lasso": "assets/albums/boots-and-bubbles-blue-swirl/mats/miss-mahjong-lasso.jpg",
+    "Pressed Flowers": "assets/albums/boots-and-bubbles-blue-swirl/mats/miss-mahjong-pressed-flowers.jpg"
+   },
+   "mat_labels": {
+    "Boots & Bubbles – Soft Blue": "Boots & Bubbles Blue"
+   },
+   "shop": "Shop Boots & Bubbles · Bam Bird Boutique",
+   "shop_m": "Shop Boots & Bubbles · Bam Bird Boutique",
+   "_draft": "Dec 19 2026 draft (Main). Racks are a draft; hers to pick."
   }
  },
  "_note_oct19_catchup": "Oct 19 catch-up: shangri-la, lilac-soiree, preppy-soiree, spring-love, sunday-tile-set got mat_imgs/rack_imgs and were rendered with the existing style. They use 'tag' (factual). When Tiffany approves the Papaya profile_line style, add profile_line to each set and re-run build.py <key>; nothing else changes."
