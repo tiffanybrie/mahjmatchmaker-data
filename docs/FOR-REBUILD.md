@@ -590,3 +590,7 @@ Her words 5:33pm: '"Show my collection" must be toggle-able. You are big brain F
 
 ### MAIN -> REBUILD question (Dec 19 2026 10:20PM ET): Maison Mahj in the app data
 - In live 1.25.31 data every Maison Mahj mat AND both tile sets (La Vie en Mahj, Empire State of Mahj) carry pa:false with a plain maisonmahj.com link and no dc. docs/BRAND-GUIDE.md line 46 says Maison Mahj is a code partner (MAHJMATCH = complimentary shipping on TILE SET orders only, plain link, no affiliate link). So plain links are right, but should the two tile sets show the code line and count as partner? Mats: code does not apply, so non-partner display may be intended. Please confirm which is intended; Main is building both Maison Mahj albums now (specs scripts/albumcard/specs/la-vie-en-mahj_dec19.json, empire-state-of-mahj_dec19.json) and they will need album links + matches wired when live.
+
+### MAIN -> REBUILD (Dec 19 2026 10:37PM ET): UX fix list grew to 11 items (audit pass 2 on live 1.25.32)
+- New item 10: phone in landscape (844 x 390) is unusable (only the top slice of the table shows; site footer icons overlap the app). New item 11: the Tiles/Mat/Racks swap sheet uses a third filter style (unlabeled colour dots + switches) vs the main screen's named chips + "Tiffany's picks: off" button. Detail in docs/fym/AUDIT-AND-LAUNCH-PITCH-2026-12-19.md "Second pass". Build order unchanged (1, 3, 2, 4, 6, 5, 7, 8, 9), then 11, then 10 with the two-column work of item 8.
+- Do not change: sign-in sheet, My collection auto-On, Only mine hiding prices/codes (noted as working well).

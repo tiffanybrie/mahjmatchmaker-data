@@ -37,6 +37,19 @@ Fix: two columns from 900 px: table on the left, controls on the right.
 
 **Not tested yet (next pass):** real finger swipes on a real iPhone and Android, sign-in, mats with no Table view, landscape, slow connection, large text and screen-reader use, My collection part 2 (not live yet).
 
+### Second pass (later the same night, live 1.25.32)
+**10. A phone turned sideways is unusable.** At 844 x 390 only the top slice of the table shows, the site's footer icons sit over the app, and no control can be reached.
+Fix: either a proper sideways layout (table left, controls right, the same two columns as item 8) or a clear "turn your phone upright" card. For the store build, lock iPhone to upright and support sideways on iPad only.
+
+**11. The swap sheet is a third filter style.** Tap Tiles / Mat / Racks in Table view and the sheet that opens filters with unlabeled color dots and on/off switches ("In stock only", "Tiffany's picks"), while the main screen uses named chips and a button that reads "Tiffany's picks: off".
+Fix: one filter component used in both places: named color chips (or dots with names on first use) and the same control for In stock and Tiffany's picks.
+
+**What works well and should not change:** the sign-in sheet (one field, "No password needed", plain privacy line); the My collection control turning on by itself when you mark your first piece; Only mine hiding prices and code lines.
+
+**Checked, nothing to fix:** 129 visible mats have no Table photo; they stay pickable in Up close and Aerial.
+
+**Still not tested:** real finger swipes on real phones, slow connection, large text and screen readers, "Got it!" with Undo, owned-first order in the mat and rack decks.
+
 ## Part 2. The pitch
 
 **What it is, in one line:** "See your mahjong table before you buy it." Pick your tiles, try any mat and racks on them, save the look, shop it with a code.
