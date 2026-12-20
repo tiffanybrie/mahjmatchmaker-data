@@ -613,6 +613,70 @@
     1200,
     1200
    ]
+  },
+  {
+   "group": "holiday",
+   "name": "The Ornamental",
+   "brand": "Bird & Bamboo",
+   "img": "assets/albums/east-meets-west-periwinkle/mats/bird-bamboo-the-ornamental.jpg",
+   "why": "Cobalt with pale blue scrollwork: the exact back color, dressed for the holidays.",
+   "retired": false,
+   "fym": "birdandbamboo.com/the-ornamental-mahjong-mat",
+   "lowres": false,
+   "holiday": true,
+   "partner": true,
+   "px": [
+    1200,
+    1200
+   ]
+  },
+  {
+   "group": "holiday",
+   "name": "Ski Club Mat - Periwinkle Center",
+   "brand": "Charleston Mahjong Club",
+   "img": "assets/albums/east-meets-west-periwinkle/mats/charleston-mahjong-club-ski-club-mat-periwinkle-center.jpg",
+   "why": "Periwinkle centre in a ski toile border: the set's own color, on the slopes.",
+   "retired": false,
+   "fym": "www.charlestonmahjongclub.com/the-ski-club-mat-in-toile-w-matching-bag",
+   "lowres": false,
+   "holiday": true,
+   "partner": true,
+   "px": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "group": "holiday",
+   "name": "Clara",
+   "brand": "Oh My Mahjong",
+   "img": "assets/albums/east-meets-west-periwinkle/mats/oh-my-mahjong-clara.jpg",
+   "why": "Nutcracker ballet in bright blue and pink: the backs' blue with the faces' pink.",
+   "retired": false,
+   "fym": "www.ohmymahjong.com/clara-mat-in-tube",
+   "lowres": false,
+   "holiday": true,
+   "partner": true,
+   "px": [
+    1200,
+    1197
+   ]
+  },
+  {
+   "group": "holiday",
+   "name": "Blue Stripes",
+   "brand": "Peace Love Mahjong",
+   "img": "assets/albums/east-meets-west-periwinkle/mats/peace-love-mahjong-blue-stripes.jpg",
+   "why": "Blue and white stripes with a wavy frame: a Hanukkah mat in the backs' blues.",
+   "retired": false,
+   "fym": "peacelovemahjong.com/mahjong-mats-hanukkah?v=67570489458980",
+   "lowres": true,
+   "holiday": true,
+   "partner": true,
+   "px": [
+    468,
+    472
+   ]
   }
  ]
 }

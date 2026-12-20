@@ -4,13 +4,13 @@
  "name": "East Meets West Periwinkle",
  "brand": "Bam Bird Boutique",
  "fym_slug": "bam-bird-boutique-east-meets-west-periwinkle",
- "status": "DRAFT SPEC Dec 19 2026: 36 everyday + 2 holiday. Sister of East Meets West Emerald. Waiting: her tile-photo yes, racks, colour card, discovery, more holiday mats, then cards + review page + HQ Albums.",
+ "status": "DRAFT SPEC Dec 19 2026: 36 everyday + 6 holiday. Sister of East Meets West Emerald. Waiting: her tile-photo yes, racks, discovery, then cards + review page + HQ Albums.",
  "spec": "scripts/albumcard/specs/east-meets-west-periwinkle_dec19.json",
  "leftout": "scripts/albumcard/specs/east-meets-west-periwinkle_leftout.json",
  "tile_photo": {
-  "file": "site-app/fym-v92/t92/bam-bird-emw-periwinkle-split.jpg",
-  "source": "The FYM photo (faces | backs split). Not looked at tonight: the download failed in the sandbox; check before asking her.",
-  "asked_at": null,
+  "file": "assets/tiles/album/east-meets-west-periwinkle-split.jpg",
+  "source": "The FYM photo (faces | backs split), looked at Dec 19: cobalt backs with the starburst. Never recoloured.",
+  "asked_at": "2026-12-19T23:10:00-05:00",
   "approved_at": null
  },
  "colours": {
@@ -20,19 +20,22 @@
   ],
   "faces": "same as Emerald"
  },
- "racks_draft": [],
+ "racks_draft": [
+  "Bam Bird Boutique Indigo",
+  "Bam Bird Boutique Slate Blue"
+ ],
  "cover": {
   "rule": "back colour",
   "colour": "#0644d1",
-  "files_in": "blue group of the rainbow row"
+  "files_in": "blue group of the rainbow row",
+  "draft": "assets/covers/drafts-dec19/east-meets-west-periwinkle-cover.jpg"
  },
  "sister": "east-meets-west-emerald",
  "owed": [
-  "look at the tile photo, then her yes",
+  "her yes on the tile photo",
   "racks",
-  "colour card",
-  "holiday mats (only 2)",
   "discovery",
   "cards, review page, HQ Albums"
- ]
+ ],
+ "colorcard_img": "assets/colorcards/east-meets-west-periwinkle/00-east-meets-west-periwinkle-mahjong-tiles-color-guide-mobile.jpg"
 }

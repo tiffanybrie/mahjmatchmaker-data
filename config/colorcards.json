@@ -2872,6 +2872,91 @@
    "shop": "Shop East Meets West · Bam Bird Boutique",
    "shop_m": "Shop East Meets West · Bam Bird Boutique",
    "_draft": "Dec 19 2026 draft (Main). Face colours by sight from the FYM split photo. Racks shown are the two Bam Bird racks that have card photos (Teal Wood, Walnut); the record's draft is Lucite Emerald + Pink Wood, which have no card photo yet. Hers to pick."
+  },
+  "east-meets-west-periwinkle": {
+   "name": "East Meets West Periwinkle",
+   "col": "#0644d1",
+   "brand": "Bam Bird Boutique",
+   "sub": "Periwinkle backs with a starburst",
+   "title_min": 36,
+   "backs": [
+    [
+     "PERIWINKLE",
+     "#0644d1",
+     "cobalt blue back"
+    ],
+    [
+     "STARBURST",
+     "#e3f06d",
+     "etched stars"
+    ],
+    [
+     "IVORY",
+     "#f4efe6",
+     "face layer"
+    ]
+   ],
+   "faces": [
+    [
+     "ORANGE",
+     "#f08a2e"
+    ],
+    [
+     "COBALT",
+     "#2f55d4"
+    ],
+    [
+     "MINT",
+     "#9fd9c4"
+    ],
+    [
+     "YELLOW",
+     "#e9e04a"
+    ],
+    [
+     "PURPLE",
+     "#7f659a"
+    ],
+    [
+     "PINK",
+     "#d94f8a"
+    ],
+    [
+     "PEACH",
+     "#e8a279"
+    ]
+   ],
+   "racks": [
+    "Bam Bird Boutique Indigo",
+    "Bam Bird Boutique Slate Blue"
+   ],
+   "rack_imgs": {
+    "Bam Bird Boutique Indigo": "assets/racks/card/bam-bird-boutique-indigo.png",
+    "Bam Bird Boutique Slate Blue": "assets/racks/card/bam-bird-boutique-slate-blue.png"
+   },
+   "tile": "assets/tiles/album/east-meets-west-periwinkle-split.jpg",
+   "tag": [
+    "Cobalt blue + brights",
+    "orange, green, pink & purple faces"
+   ],
+   "mats": [
+    "East Meets West – Sky blue",
+    "The Paradise - Blue Bliss",
+    "East Meets West – Magenta"
+   ],
+   "mat_imgs": {
+    "East Meets West – Sky blue": "assets/albums/east-meets-west-emerald/mats/bam-bird-boutique-east-meets-west-sky-blue.jpg",
+    "The Paradise - Blue Bliss": "assets/albums/east-meets-west-periwinkle/mats/bird-bamboo-the-paradise-blue-bliss.jpg",
+    "East Meets West – Magenta": "assets/albums/east-meets-west-emerald/mats/bam-bird-boutique-east-meets-west-magenta.jpg"
+   },
+   "mat_labels": {
+    "East Meets West – Sky blue": "EMW Sky",
+    "The Paradise - Blue Bliss": "Paradise Blue",
+    "East Meets West – Magenta": "EMW Magenta"
+   },
+   "shop": "Shop East Meets West · Bam Bird Boutique",
+   "shop_m": "Shop East Meets West · Bam Bird Boutique",
+   "_draft": "Dec 19 2026 draft (Main). Racks shown: Bam Bird Indigo + Slate Blue wood (have card photos). Hers to pick."
   }
  },
  "_note_oct19_catchup": "Oct 19 catch-up: shangri-la, lilac-soiree, preppy-soiree, spring-love, sunday-tile-set got mat_imgs/rack_imgs and were rendered with the existing style. They use 'tag' (factual). When Tiffany approves the Papaya profile_line style, add profile_line to each set and re-run build.py <key>; nothing else changes."
