@@ -114,7 +114,7 @@ body = (
  '<div class="mm3-hero-t"><p class="mm3-kicker">Oh My Mahjong</p><h1>Oasis Mahjong Tile Matches</h1><div class="mm3-intro">'
  "<p>Oh My Mahjong's Oasis tiles have marbled jade backs with deep teal and orchid pink stripe layers. The white faces carry orchids, bamboo, lanterns and a koi joker in pink, jade green and teal. "
  'My top matches come first, then a holiday section. Tap any photo to see it bigger, and use code MAHJMATCH to save at our partner brands.</p></div>'
- f'<p class="mm3-cta"><a class="mm3-btn mm3-btn-l" href="#mat-matches">Browse the matches</a><a class="mm3-btn mm3-btn-l" href="{e(TILE_URL)}" target="_blank" rel="sponsored noopener">See Oasis at Oh My Mahjong</a>'
+ f'<p class="mm3-cta"><a class="mm3-btn mm3-btn-l" href="{e(TILE_URL)}" target="_blank" rel="sponsored noopener">See Oasis at Oh My Mahjong</a>'
  '<span>Save with <a href="/oh-my-mahjong-discount-code">Oh My Mahjong discount code</a> <strong>MAHJMATCH</strong></span></p></div></header>'
  '<section class="mm3-faq" style="max-width:860px;margin:28px auto 8px;padding:0 20px;text-align:center"><h2>What mats match Oasis mahjong tiles?</h2>'
  f'<p>{e(top)} Below are {len(spec)} Oasis mat matches from {nb} brands, and counting: {len(main)} everyday matches and {len(hol)} for the holidays, each with rack picks and a link to shop.</p></section>'
