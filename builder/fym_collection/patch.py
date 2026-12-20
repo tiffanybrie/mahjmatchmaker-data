@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """My collection (Tiffany Dec 19 5:26pm/5:32pm, docs/FOR-REBUILD.md BUILD ORDER): code patches on the FYM page.
 slice1(h) -> h with "I own this" + My collection shelf + picker source + "My collection only" (coll1.js / coll1.css).
-Idempotent (marker /*COLL1*/), works on the full page and on a split page (dsplit). Every later release built from the live
+Idempotent (each text anchor applied once; the COLL1/COLL2 blocks are replaced with the current files), works on the full page and on a split page (dsplit). Every later release built from the live
 page carries it. usage: patch.py <in.html> <out.html> [slice1]"""
 import os, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -27,36 +27,59 @@ TVPOOL_OLD = "for(const k of [...ord,...Object.keys(M)])"
 TVPOOL_NEW = "for(const k of [...ord,...Object.keys(M),...(window.MINEM?MINEM():[])])"
 
 
+SAVE_NEW2 = "data:{fym:{stars:STAR.get().slice(0,600),own:(window.OWN?OWN.get().slice(0,600):[]),cmode:(window.S&&S.cmode)||'',"
+CODE_OLD = "function codeLine(){const ps0=[T[set().tile],M[S.fav],...S.rpick.map(r=>R[r])].filter(o=>o&&o.pa&&!o.nc)"
+CODE_NEW = "function codeLine(){const ps0=[T[set().tile],M[S.fav],...S.rpick.map(r=>R[r])].filter(o=>o&&o.pa&&!o.nc&&!(typeof OWNO==='function'&&OWNO(o)))"
+
+
 def rep(h, a, b, n=1):
     c = h.count(a)
     assert c == n, f'COLL patch anchor found {c}x (want {n}): {a[:80]}'
     return h.replace(a, b)
 
 
-def slice1(h):
-    if '/*COLL1*/' in h: return h
-    h = rep(h, STB_OLD, STB_NEW)
-    h = rep(h, SAVE_OLD, SAVE_NEW)
-    h = rep(h, SHOP_OLD, SHOP_NEW)
-    h = rep(h, TV_OLD, TV_NEW)
-    h = rep(h, TVIT_OLD, TVIT_NEW)
-    h = rep(h, RGC_OLD, RGC_NEW)   # rack picker cards get + Mine (QA Dec 19)
-    h = rep(h, TD_OLD, TD_NEW)
-    css = open(os.path.join(HERE, 'coll1.css'), encoding='utf-8').read() + '.tvit .tvown{position:absolute;left:4px;bottom:4px;background:#2f7f7a;color:#fff;border-radius:999px;padding:1px 6px;font:700 10.5px var(--body)}\n'
-    js = open(os.path.join(HERE, 'coll1.js'), encoding='utf-8').read()
+def once(h, a, b):
+    """text patch, idempotent: skip when already applied, else the anchor must be there exactly once"""
+    return h if b in h else rep(h, a, b)
+
+
+def block(h, name, css, js):
+    """put (or replace) the <style>+<script> block of one slice before the last </body>.
+    New pages carry <!--NAME-->...<!--/NAME-->; 1.25.31 carried an unmarked block starting <script>/*NAME ."""
+    s0, s1 = f'<!--{name}-->', f'<!--/{name}-->'
+    if s0 in h:
+        a = h.index(s0); b = h.index(s1, a) + len(s1); h = h[:a] + h[b:]
+    elif f'<script>/*{name} ' in h:
+        j = h.index(f'<script>/*{name} '); a = h.rfind('<style>', 0, j)
+        assert a > 0 and h[a:j].endswith('</style>') and h[a:j].count('<style>') == 1, 'COLL legacy block not found whole'
+        b = h.index('</script>', j) + len('</script>'); h = h[:a] + h[b:]
     i = h.rfind('</body>'); assert i > 0
-    return h[:i] + '<style>' + css + '</style><script>' + js + '</script>' + h[i:]
+    return h[:i] + s0 + '<style>' + css + '</style><script>' + js + '</script>' + s1 + h[i:]
+
+
+def rd(f): return open(os.path.join(HERE, f), encoding='utf-8').read()
+
+
+def slice1(h):
+    """My collection (spec sections 1, 2, 3, 5): text anchors once each, then the COLL1 block (replaced if present)."""
+    h = once(h, STB_OLD, STB_NEW)
+    if SAVE_NEW2 not in h: h = rep(h, SAVE_NEW, SAVE_NEW2) if SAVE_NEW in h else rep(h, SAVE_OLD, SAVE_NEW2)
+    h = once(h, SHOP_OLD, SHOP_NEW)
+    h = once(h, TV_OLD, TV_NEW)
+    h = once(h, TVIT_OLD, TVIT_NEW)
+    h = once(h, RGC_OLD, RGC_NEW)   # rack picker cards get + Mine (QA Dec 19)
+    h = once(h, TD_OLD, TD_NEW)
+    h = once(h, CODE_OLD, CODE_NEW)  # no code line for pieces you own
+    sys.path.insert(0, HERE); import newmats
+    css = rd('coll1.css') + '.tvit .tvown{position:absolute;left:4px;bottom:4px;background:#2f7f7a;color:#fff;border-radius:999px;padding:1px 6px;font:700 10.5px var(--body)}\n'
+    return block(h, 'COLL1', css, newmats.js() + '\n' + rd('coll1.js'))
 
 
 def slice2(h):
-    """Add your own (coll2.js/css). Needs slice 1 in the page (the live page from 1.25.31 on)."""
+    """Add your own (spec section 4 + slice 2 items): needs slice 1; COLL2 block (replaced if present)."""
     h = slice1(h)
-    if '/*COLL2*/' in h: return h
-    h = rep(h, TVPOOL_OLD, TVPOOL_NEW)
-    css = open(os.path.join(HERE, 'coll2.css'), encoding='utf-8').read()
-    js = open(os.path.join(HERE, 'coll2.js'), encoding='utf-8').read()
-    i = h.rfind('</body>'); assert i > 0
-    return h[:i] + '<style>' + css + '</style><script>' + js + '</script>' + h[i:]
+    h = once(h, TVPOOL_OLD, TVPOOL_NEW)
+    return block(h, 'COLL2', rd('coll2.css'), rd('coll2.js'))
 
 
 if __name__ == '__main__':

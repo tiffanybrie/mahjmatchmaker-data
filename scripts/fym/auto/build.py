@@ -302,6 +302,15 @@ for s2 in S:
         if jm not in s2['rank']: s2['rank'].append(jm)
 open(OUT + '/index.html', 'w', encoding='utf-8').write(dump(h, i, end, D))
 P = OUT + '/index.html'
+# My collection "New for my tiles" (docs/fym/MY-COLLECTION-SPEC.md 5): mats this run added are new as of today (builder/fym_collection/newmats.py)
+try:
+    _pg = open(P, encoding='utf-8').read()
+    if 'window.COLLNEW=' in _pg:
+        sys.path.insert(0, REPO + 'builder'); from fym_collection import newmats as _nm
+        _nm.add_today([D['order'][j] for j in new_mats], TODAY.isoformat())
+        _pg = re.sub(r'window\.COLLNEW=.*?;window\.COLLNEWS=.*?;', lambda _m: _nm.js(), _pg, count=1, flags=re.S)
+        open(P, 'w', encoding='utf-8').write(_pg)
+except Exception as _e: SUM['notes'].append('New for my tiles list not updated: ' + str(_e)[:200])
 # HER FIXES THAT RIDE THE NEXT RELEASE (each is her own words, tested by Main, idempotent; listed in RUNBOOK.md "Her fixes").
 # A fix that cannot apply never blocks the products: it prints one loud line and the release goes on without it.
 import subprocess as _sp

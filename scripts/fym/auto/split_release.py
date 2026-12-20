@@ -7,13 +7,33 @@ usage: python3 scripts/fym/auto/split_release.py step1      (rankings by tile se
        python3 scripts/fym/auto/split_release.py step2      (catalog by brand + search index: builder/fym_dsplit.py)
        python3 scripts/fym/auto/split_release.py step4      (same app, its files in the small home: publish with FYM_HOME=fym-app)
        python3 scripts/fym/auto/split_release.py coll1      (My collection slice 1: builder/fym_collection/patch.py slice1; a code release, same catalog)
+       python3 scripts/fym/auto/split_release.py coll1b     (My collection slice 1 part 2: spec sections 1, 2, 3, 5; replaces the COLL1 block)
+       python3 scripts/fym/auto/split_release.py ack        (after READING docs/fym/MY-COLLECTION-SPEC.md and the newest docs/FOR-REBUILD.md sections)
        python3 scripts/fym/auto/split_release.py coll2      (My collection slice 2, add your own: patch.py slice2, which re-applies slice1 only if live lacks it)
 """
 import os, sys, json, re, shutil, datetime
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import *
 
-step = sys.argv[1]; assert step in ('step1', 'step2', 'step4', 'coll1', 'coll2'), 'unknown step'
+step = sys.argv[1]; assert step in ('step1', 'step2', 'step4', 'coll1', 'coll1b', 'coll2', 'ack'), 'unknown step'
+# A collection build stops when Main's design or a newer FOR-REBUILD section arrived since the builder last read them
+# (Dec 19: the 5:40pm spec was missed and 1.25.31 shipped without its slice-1 parts). config/fym-collection-ack.json
+import hashlib
+def _cur():
+    sp = open(REPO + 'docs/fym/MY-COLLECTION-SPEC.md', 'rb').read()
+    hd = [l.strip() for l in open(REPO + 'docs/FOR-REBUILD.md', encoding='utf-8') if l.startswith('## ') or l.startswith('### ')]
+    return {'spec_sha': hashlib.sha256(sp).hexdigest(), 'headings': len(hd), 'last': hd[-1] if hd else ''}
+ACKF = REPO + 'config/fym-collection-ack.json'
+if step == 'ack':
+    c = _cur(); c['at'] = datetime.datetime.now().isoformat(timespec='seconds'); json.dump(c, open(ACKF, 'w'), indent=1); print('ACK', c); sys.exit(0)
+if step.startswith('coll'):
+    c = _cur()
+    try: a = json.load(open(ACKF))
+    except Exception: a = {}
+    if a.get('spec_sha') != c['spec_sha'] or a.get('headings') != c['headings']:
+        hd = [l.rstrip() for l in open(REPO + 'docs/FOR-REBUILD.md', encoding='utf-8') if l.startswith('## ') or l.startswith('### ')]
+        print('COLLECTION BUILD STOPPED: docs/fym/MY-COLLECTION-SPEC.md or docs/FOR-REBUILD.md changed since the last ack. Read them, then: split_release.py ack')
+        print('\n'.join(hd[(a.get('headings') or len(hd) - 3):])); sys.exit(2)
 LJ = getjson(RAW_LIVE); LIVEV = LJ['version']
 h = get(LJ['index'], 180)
 sys.path.insert(0, REPO + 'builder'); import fym_dsplit; h = fym_dsplit.full_html(h)   # a split live page -> its full form
@@ -31,7 +51,7 @@ open(OUT + '/c/rk.json', 'w').write(rk); open(WORK + '/build/c/rk.json', 'w').wr
 cfg['rkb'] = [PIN + 'c/', RAW + 'c/']
 h = h[:m.start(1)] + json.dumps(cfg, separators=(',', ':'), ensure_ascii=False) + h[m.end(1):]
 h = h.replace('Find Your Mat-ch ' + LIVEV, 'Find Your Mat-ch ' + NEWV)
-if step == 'coll1':
+if step in ('coll1', 'coll1b'):
     from fym_collection.patch import slice1; h = slice1(h)
 if step == 'coll2':
     from fym_collection.patch import slice2; h = slice2(h)
@@ -39,12 +59,12 @@ open(OUT + '/index.html', 'w', encoding='utf-8').write(h)
 sys.path.insert(0, REPO + 'builder'); import fym_rksplit
 fym_rksplit.split(OUT)
 assert fym_rksplit.check(OUT)
-if step in ('step2', 'step4', 'coll1', 'coll2'):
+if step in ('step2', 'step4', 'coll1', 'coll1b', 'coll2'):
     fym_dsplit.split(OUT); assert fym_dsplit.check(OUT)
 st = state(); st.update(live=LIVEV, live_index=LJ['index'], built=NEWV, folder=FOLD, tag=TAG, pin=PIN, raw=RAW,
                         built_at=now().isoformat(timespec='seconds'))
 save_state(st)
-LBL = {'step1': 'split step 1: rankings by tile set', 'step2': 'split step 2: catalog by brand + search index', 'step4': 'split step 4: its own small home', 'coll1': 'My collection, slice 1: I own this', 'coll2': 'My collection, slice 2: add your own'}[step]
+LBL = {'step1': 'split step 1: rankings by tile set', 'step2': 'split step 2: catalog by brand + search index', 'step4': 'split step 4: its own small home', 'coll1': 'My collection, slice 1: I own this', 'coll1b': 'My collection, slice 1 part 2: three positions, Got it!, New for my tiles', 'coll2': 'My collection, slice 2: add your own'}[step]
 SUM1 = {'version': NEWV, 'previous': LIVEV, 'date': now().date().isoformat(), 'kind': 'split', 'label': 'split step 1: rankings by tile set',
        'added': [], 'stock': [], 'held': [], 'rejected': [], 'counts': {},
        'notes': ['Loads faster: picking a tile set now downloads that set\'s mat order only (about 6 KB) instead of every set\'s (1.9 MB); picking a mat downloads one small file (about 20 KB).'],
@@ -67,6 +87,14 @@ if step == 'coll1':
         'Every picker (tiles, mat door, mat deck, racks, Table view) shows "From my collection" beside the catalog, and a "My collection only" switch shows nothing but what you own.',
         'On the match card a piece you own says "In my collection" instead of Shop, and the text/email list notes it.'],
         row='MY COLLECTION SLICE 1 (FOR-REBUILD Dec 19 5:26pm/5:32pm): builder/fym_collection/patch.py slice1 (coll1.js/css): OWN store fym_own_v1 + account user_metadata.fym.own, + Mine pill (STB), shelf, search-first add, OWNSTRIP in INSB/TINS/tile filters, My collection only via INSF/INSG/TGF/TGON/OWNTV, match card In my collection. Same catalog.')
+if step == 'coll1b':
+    SUM1.update(kind='feature', label=LBL, notes=[
+        'One "My collection" control in the header with three positions: Off (the app as before), On (your pieces first in every list, then the catalog; turns on by itself with your first piece) and Only mine (nothing but what you own: no prices, no code lines, "Make my match card"). The same control sits in every picker.',
+        '"Got it!" on My hearts moves a piece you wanted into My collection (with Undo).',
+        '"What\'s on your table?": pick a brand and tap everything you own, retired pieces included.',
+        '"New for my tiles": mats added since Dec 2, best match for your tiles first (from the shelf or the mat step). "Shop my collection": your own mats and racks ranked for your tiles.',
+        'Taking something out can be undone; signed out, the app offers to save your collection after 3 pieces; pieces you own carry no discount-code line on the match card.'],
+        row='MY COLLECTION SLICE 1 PART 2 (docs/fym/MY-COLLECTION-SPEC.md 1, 2, 3, 5): coll1.js S.cmode off/on/only (fym_coll_mode + account fym.cmode), header menu #cmenu, pinning in INSF/INSG/TGF/OWNTV, Only mine hides PRC/bnote/.prw and adds every owned piece to decks, Got it! (window capture), utoast undo, brand helper, COLLNEW (builder/fym_collection/newmats.py; build.py adds daily adds), codeLine skips owned pieces. patch.py replaces the COLL1 block.')
 if step == 'coll2':
     SUM1.update(kind='feature', label='My collection, slice 2: add your own', notes=[
         '"Not in our catalog? Add your own" in My collection: take or choose a photo of your tiles, mat or racks, drag a box to crop, name it, and the app reads its colours the way it reads the catalog\'s.',
