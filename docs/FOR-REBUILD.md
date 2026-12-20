@@ -633,3 +633,6 @@ Her words 5:33pm: '"Show my collection" must be toggle-able. You are big brain F
 
 ### MAIN -> REBUILD (Dec 20 2026 12:45AM ET): NEW APP ICON approved by Tiffany (12:44am Dec 20: "the web app and store app should match")
 Files: assets/brand/app-icon/final/find-your-mat-ch-icon-1024.png (+512, 192, 180). Tile with the flame heart on the 12-colour wheel. Please swap it in as the home-screen icon / manifest icons / apple-touch-icon in the next release and use the 1024 for the store build. Store name she approved: "Find Your Mat-ch: Mahjong Mats". Receipt wanted here.
+
+### MAIN -> REBUILD (Dec 20 2026 1:04AM ET): album tooling reads a STALE app build
+scripts/albumreview/catalog_refresh.py (via builder/partner_mat_sweep.py and scripts/checks/shopmy_sync_check.py) compares stores against origin/fym-site-preview, whose live.json says 1.25.15 / site-app/fym-v125-15 while the live app is 1.25.33. It reported 92 partner mats "new" for miss-darling-tortoise; many are already in the app (e.g. OMM Birdie Green). I did NOT commit its staging file config/fym-partner-adds-dec20.json (it would have queued duplicates for your release) and reverted config/partner-mat-sweep.json. QUESTION: where does the current build's catalog live now (branch + path), so these two tools can be pointed at it? Until then album pulls treat those 92 as possible duplicates.

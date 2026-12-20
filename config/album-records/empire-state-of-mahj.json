@@ -19,7 +19,8 @@
   "approved_at": "2026-12-20T00:34:00-05:00",
   "candidates": "all 8 listing photos are in the launch folder; 07 is the full face layout",
   "approved_words": "'1. yes' to the same faces-layout cut (two green backs); pile shot kept as backup",
-  "sent_as": "4 sheets in the Main chat Dec 20 12:24am (tile photo + colour card with racks)"
+  "sent_as": "4 sheets in the Main chat Dec 20 12:24am (tile photo + colour card with racks)",
+  "inset": "assets/tiles/album/empire-state-of-mahj.jpg"
  },
  "colours_by_sight": "forest green back with the Maison Mahj mark, cream face",
  "spec": "scripts/albumcard/specs/empire-state-of-mahj_dec19.json",

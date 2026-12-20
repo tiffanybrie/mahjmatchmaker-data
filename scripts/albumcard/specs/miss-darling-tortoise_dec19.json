@@ -588,6 +588,146 @@
    ]
   },
   {
+   "group": "picks",
+   "name": "Hamptons Hydrangea",
+   "brand": "Anders Ruff",
+   "img": "assets/albums/miss-darling-tortoise/mats/anders-ruff-hamptons-hydrangea.jpg",
+   "why": "Soft blue hydrangeas around a tan centre: the blue-grey layer with the blonde of the tortoise.",
+   "retired": false,
+   "fym": "shop.andersruff.com/hamptons-hydrangea-mahjong-mat",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    743,
+    743
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
+  },
+  {
+   "group": "picks",
+   "name": "Vegan Leather – Cognac",
+   "brand": "Peace Love Mahjong",
+   "img": "assets/albums/miss-darling-tortoise/mats/peace-love-mahjong-vegan-leather-cognac.jpg",
+   "why": "Plain cognac: a quiet tonal ground that lets the tortoise backs lead.",
+   "retired": false,
+   "fym": "peacelovemahjong.com/leather-mat-with-mat-tube?v=67801473679652",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    621,
+    640
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
+  },
+  {
+   "group": "picks",
+   "name": "Year of the Horse Mat - Harlequin",
+   "brand": "Bespoke Mahjong",
+   "img": "assets/albums/miss-darling-tortoise/mats/bespoke-mahjong-year-of-the-horse-mat-harlequin.jpg",
+   "why": "Brown ground with gold bridles and tassels: tortoise brown with brass.",
+   "retired": false,
+   "fym": "www.bespokemahjong.com/year-of-the-dragon-mat-plum-copy#side-b",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    2400,
+    2400
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight",
+   "photo_src": "https://cdn.shopify.com/s/files/1/0837/2142/1083/files/yearofthehorsemats12.2_1_-01.png",
+   "photo_match_d": 0.5
+  },
+  {
+   "group": "picks",
+   "name": "L'Été Indien Studio Print No. 1",
+   "brand": "Fait à Main",
+   "img": "assets/albums/miss-darling-tortoise/mats/fait-main-l-t-indien-studio-print-no-1.jpg",
+   "why": "Brown and cream check: tortoise tones in a tidy small pattern.",
+   "retired": false,
+   "fym": "faitamainstudio.com/le-ete-indien-studio-print-no-1",
+   "lowres": false,
+   "holiday": false,
+   "partner": false,
+   "px": [
+    1921,
+    1921
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight",
+   "photo_src": "https://cdn.shopify.com/s/files/1/0716/1724/9593/files/PATTERN_A-1_2982ff9c-84a6-4da1-9200-7483d54c4166.png",
+   "photo_match_d": 0.6
+  },
+  {
+   "group": "picks",
+   "name": "Gingham Cornflower",
+   "brand": "Miss Mahjong",
+   "img": "assets/albums/miss-darling-tortoise/mats/miss-mahjong-gingham-cornflower.jpg",
+   "why": "Miss Mahjong's own cornflower gingham: the blue of the scalloped racks and the layer.",
+   "retired": false,
+   "fym": "missmahjong.com/cowgirl-gingham-mahjong-playing-mat",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1200,
+    846
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
+  },
+  {
+   "group": "picks",
+   "name": "The Hunt Club",
+   "brand": "Mahjong by SI",
+   "img": "assets/albums/miss-darling-tortoise/mats/mahjong-by-si-the-hunt-club.jpg",
+   "why": "Saddle leather and dark tartan: the tortoise browns with a clubby plaid.",
+   "retired": false,
+   "fym": "mahjongco.com/mahjong-by-si-the-hunt-club-mahjong-mat",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    899,
+    899
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
+  },
+  {
+   "group": "picks",
+   "name": "Hydrangea",
+   "brand": "Royal Mahjong Society",
+   "img": "assets/albums/miss-darling-tortoise/mats/royal-mahjong-society-hydrangea.jpg",
+   "why": "Blue hydrangeas and a pale stripe: the hydrangea tiles and the blue-grey layer.",
+   "retired": false,
+   "fym": "theroyalmahjongsociety.com/hydrangea-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1080,
+    1080
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
+  },
+  {
+   "group": "picks",
+   "name": "Boho Western Cowgirl",
+   "brand": "Sweet Jojo Mahjong",
+   "img": "assets/albums/miss-darling-tortoise/mats/sweet-jojo-mahjong-boho-western-cowgirl.jpg",
+   "why": "Brown paisley around a pale wood centre: tortoise browns with a soft pink edge.",
+   "retired": false,
+   "fym": "sweetjojomahjong.com/boho-western-cowgirl-collection-mahjong-mat-for-table-shipped-rolled",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    639,
+    640
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
+  },
+  {
    "group": "holiday",
    "name": "Christmas Tree Trellis",
    "brand": "Piper Chase Studios",

@@ -19,7 +19,8 @@
   "approved_at": "2026-12-20T00:34:00-05:00",
   "candidates": "all 8 listing photos are in the launch folder; 07 is the full face layout",
   "approved_words": "'1. yes' to the recut from Maison Mahj's flat faces layout (two yellow backs showing); the shadow shot was NOT approved",
-  "sent_as": "4 sheets in the Main chat Dec 20 12:24am (tile photo + colour card with racks)"
+  "sent_as": "4 sheets in the Main chat Dec 20 12:24am (tile photo + colour card with racks)",
+  "inset": "assets/tiles/album/la-vie-en-mahj.jpg"
  },
  "colours_by_sight": "marigold yellow back with the Maison Mahj mark, burgundy stripe layer, cream face",
  "spec": "scripts/albumcard/specs/la-vie-en-mahj_dec19.json",
