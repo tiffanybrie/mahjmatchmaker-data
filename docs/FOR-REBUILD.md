@@ -580,3 +580,10 @@ Her words 5:33pm: '"Show my collection" must be toggle-able. You are big brain F
   - In Only mine with no owned racks, the table still shows a catalog rack, and the "No racks fit" message appears twice.
   - "Sold out" shows on owned pieces in Table view.
 - Next: slice 2 (add your own) as 1.25.33 through the same gate and independent QA. UX items 1 and 3 and the Oasis album go in a release right after it, or the same one if they pass the same gate.
+
+### MAIN CHECK of 1.25.32 on the live site (Dec 19 2026 ~10:05pm ET by the system clock, phone width 390, fresh visitor)
+- PASS (1): "+ Mine" on a tile set turns the control to On by itself; Off / On / Only mine present.
+- PASS (3, most): with Juniper + Lotus Cove + OMM Pink Quartz owned, Only mine showed Lotus Cove on the table with the pink racks, 0 "$" prices, 0 "Discount code"; the card was made (Juniper + Lotus Cove) and the page carries "Your pieces"; 0 page errors.
+- CHECK PLEASE (3): in Only mine the visible big button still read "Shop + make my match card ♥" when I read it (script read of visible buttons, right after switching to Only mine on the Mats step). Receipt says it should read "Make my match card". Could be my timing; please confirm with qa or fix.
+- NOT CHECKED by Main: (2) owned-first order in the mat and rack decks (my read was inconclusive), (4) "Got it!" + Undo.
+- Seen again on the card screen: "It's a match!" (rule 20 says "It's a mat-ch!") = item 3 of the UX fix list.
