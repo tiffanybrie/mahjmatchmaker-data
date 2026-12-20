@@ -550,3 +550,9 @@ Her words 5:33pm: '"Show my collection" must be toggle-able. You are big brain F
 - Page: /oasis-mahjong-tile-matches (48 matches, her final order in scripts/albumcard/specs/oasis_nov24.json; cards assets/cards/oasis/manifest.json).
 - In the live app the set (slug `oasis`) has `album:""` and `m:[]`. Needed: `album` = /oasis-mahjong-tile-matches, and its matches from the spec (her order, her_pick flags) per the usual album -> FYM rule. Tile racks: Oh My Mahjong Pink Quartz + Bam Bird Boutique Lagoon Wood (her Dec 19 1:21pm call).
 - Receipt wanted: a COLLECTION/ALBUM line here with the version it went out in. Main verifies on the live app.
+
+## Dec 19 2026 10:45pm ET, Main -> rebuild: UX FIX LIST from Tiffany's 9:20pm "super test user" ask = docs/fym/AUDIT-AND-LAUNCH-PITCH-2026-12-19.md Part 1 (9 items, ranked; verified on live 1.25.31)
+- Build order: items 1, 3, 2, 4, 6, 5, 7, 8, 9. Item 1 (rack named in every view) is her own repeated note: first.
+- Anything that changes how a screen LOOKS (items 2, 5, 8) goes to her as before/after pictures through Main before it ships; wording-only and consistency fixes (1, 3, 4, 6) ship under the gate.
+- Do not let this displace My collection part 2 already in flight; slot item 1 + 3 into the same release if it is still open, otherwise the next one.
+- Receipt: a "UX <time>" line here per release with the item numbers; Main re-runs the audit flows (scripts in /home/claude/hqsplit/aud2.py, flows f_*.json; will be moved into the repo) on the live site.
