@@ -1,0 +1,51 @@
+{
+ "_about": "Album record (Album Playbook). Started 2026-12-19T22:55-05:00 by Main (night queue). Bam Bird album plan, Project doc 87a (calendar: week of Jan 18).",
+ "set": "east-meets-west-emerald",
+ "name": "East Meets West Emerald",
+ "brand": "Bam Bird Boutique",
+ "fym_slug": "bam-bird-boutique-east-meets-west-emerald",
+ "status": "DRAFT SPEC Dec 19 2026: 39 everyday + 5 holiday by sight. Waiting: her tile-photo yes, racks, colour card, discovery, then cards + review page + HQ Albums.",
+ "spec": "scripts/albumcard/specs/east-meets-west-emerald_dec19.json",
+ "leftout": "scripts/albumcard/specs/east-meets-west-emerald_leftout.json",
+ "tile_photo": {
+  "file": "site-app/fym-v92/t92/bam-bird-emw-emerald-split.jpg",
+  "source": "The FYM photo (faces | backs split), same treatment she approved for Deco and Origami Timber. Never recoloured.",
+  "asked_at": "2026-12-19T22:55-05:00",
+  "approved_at": null
+ },
+ "colours_by_sight": {
+  "back": [
+   "#097870",
+   "translucent emerald with a white, yellow and pink starburst"
+  ],
+  "faces": [
+   "orange",
+   "mint",
+   "cobalt blue",
+   "yellow",
+   "green",
+   "purple",
+   "pink",
+   "peach"
+  ]
+ },
+ "racks_draft": [
+  "Bam Bird Boutique Lucite – Emerald",
+  "Bam Bird Boutique Pink Wood"
+ ],
+ "racks_note": "Bam Bird's own racks (her Nov 26 rule). Draft only; no card photos for these two yet.",
+ "cover": {
+  "rule": "back colour (Tiffany Dec 19 9:31pm)",
+  "colour": "#097870",
+  "files_in": "green group of the rainbow row"
+ },
+ "sister": "east-meets-west-periwinkle (same faces; reuse this spec's face-led mats)",
+ "owed": [
+  "her yes on the tile photo",
+  "racks",
+  "colour card",
+  "discovery (TNT, Etsy, Amazon)",
+  "full-size photos",
+  "cards, review page, HQ Albums"
+ ]
+}
