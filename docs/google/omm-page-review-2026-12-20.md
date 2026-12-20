@@ -33,3 +33,9 @@ Cause: not proven. The two things that are true: the drop followed a re-read, an
 - Google's stored copy was not opened (View crawled page); the 9:28pm Overview quoting Dec 19 is the evidence it has the new version.
 - Where exactly the page sits now (9th? 12th?): the checker reads page 1 only.
 - AI Mode, Gemini and ChatGPT were not part of this review.
+
+## APPROVED by Tiffany Dec 20 12:38am: do at the Mon Dec 21 9:30am refresh (ONE save)
+1. Album count 41 -> 43 in the three places (top line, H2, FAQ "41 so far"); add Year of the Goat and Oasis tiles to the album grid (covers @8099728b / Oasis @ba1ef672, w800); add "(see the matches)" to Oasis in New or restocked.
+2. Flowers-as-dots sentence: add Year of the Goat ONLY (her words: "Oasis does not have flower dots. Fine to add Year of the Goat"). Becomes: "... Oh My Mahjong has made four: Nantucket, Taylor (retired), Sunset (retired) and Year of the Goat". Nothing else in that sentence changes.
+3. In the same save: swap the Beaumont and Sadie Jane grid covers to @8099728b (her cover yes 12:24am).
+4. Told her 12:36am (no objection needed, not visible): JSON-LD WebPage name "Oh My Mahjong Brand Guide" -> match the title; strip dated code comments (site-wide injection). If the comments live in site-wide code injection, that is a separate site-wide change: log it, do not improvise.
