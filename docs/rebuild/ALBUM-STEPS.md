@@ -48,3 +48,6 @@ The album's row in the album ledger is the list (rule 28: keep working; done / b
 - "WHEN THERE'S NO TASK ... Pinterest: are the boards full, 2+ weeks queued?" and "pins auto-post": PAUSED until the Pinterest overhaul.
 - "SHE REVIEWS SOCIAL IN PLANOLY, NOT HQ" (Nov 3) and "Planoly carries every post": REPLACED by her Dec 8-9 flow: review on the album review card; reel to HQ Social; Claude posts carousel, story and middle card via Planoly.
 - "ALBUM LAUNCH = ANNOUNCED" and "ONE ALBUM A WEEK": kept; ALBUM-STEPS.md is the step list.
+
+## Review page rule added Dec 19 2026 (Tiffany 7:54pm: "you didn't give me cards for the ones that I had told you I wanted in so I couldn't finalize the order. Correct this for next time.")
+Whenever a review page is rebuilt or updated for ANY reason while her saved answers hold put-backs ("putin") or "Missed one?" adds, those items get real cards in that same rebuild, placed at the end of her saved order and marked NEW, so she can drag them into place. Check before publishing: every id in review/<set> putin + adds has a card file in the page. A page that shows a put-back only as a Left-out thumbnail is not ready to send. (Dec 19 miss: Main added 13 new cards mid-round to Oasis and kept her 3 put-backs as flags only.)

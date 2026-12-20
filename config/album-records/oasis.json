@@ -3,7 +3,7 @@
  "set": "oasis",
  "name": "Oasis",
  "brand": "Oh My Mahjong",
- "status": "REVIEW PAGE UPDATED Sat Dec 19 ~1:55pm ET (45 cards: 32 + 13 NEW added after her review; Pink Quartz racks; Dahlia mat-only) https://claude.ai/artifact/P4kGbWbP8yx4BdtfMGLgyk; her round-2 doc still open (done:false, order + 3 put-ins kept); waiting on her Done",
+ "status": "REVIEW PAGE ROUND 3 SENT Sat Dec 19 7:58pm ET (43 cards: her round-2 order, 5 out, 3 put-backs with cards) https://claude.ai/artifact/P4kGbWbP8yx4BdtfMGLgyk; waiting on her final order + Done",
  "slot_hint": "OMM drop Mon Nov 30 2026 10am CT (with the Starling mat); album staged hidden before then",
  "pair_mat": "Starling (Oh My Mahjong, launches with Oasis)",
  "tile_photo": {
@@ -1203,7 +1203,8 @@
   "sent": "2026-11-24T08:31:00-05:00",
   "round2_sent": "2026-12-10T03:15:00-05:00",
   "version": "1796890314-9d59",
-  "dec19_update": "2026-12-19T13:55:00-05:00"
+  "dec19_update": "2026-12-19T13:55:00-05:00",
+  "round3_sent": "2026-12-19T19:58:00-05:00"
  },
  "rounds": [
   {
@@ -1340,6 +1341,99 @@
     }
    },
    "applied_by": "subagent (Dec 10 ~3:10am ET): read_review.py + by-hand photo fixes"
+  },
+  {
+   "round": 2,
+   "applied_at": "2026-12-19T19:55:04-05:00",
+   "changes": [
+    "Order updated (44 positions changed); new top 3: Rosalie, Reba, The Dahlia",
+    "Taken out: Monet's Garden, Flora, Jade Dynasty, Mandala Peonies Burst, Midnight Blooms",
+    "Put back in: YOTD Raspberry, Scarlett Neoprene, Pink Amahj"
+   ],
+   "anything": "",
+   "done": true,
+   "answers": {
+    "adds": [],
+    "anything": "",
+    "cover": 0,
+    "done": true,
+    "faces": [
+     "flower-orchid",
+     "joker-koi",
+     "bam-1-hummingbird",
+     "crak-5-lantern",
+     "dragon-red"
+    ],
+    "finds": {},
+    "notes": {},
+    "order": {
+     "hol": [],
+     "main": [
+      "britt-mills-rosalie",
+      "britt-mills-reba",
+      "bird-and-bamboo-the-dahlia",
+      "wren-mats-year-of-the-snake",
+      "britt-mills-wren",
+      "mahj-and-moon-pastel-garden-landscape",
+      "soir-e-all-day-petal-party",
+      "oh-my-mahjong-serengeti",
+      "oh-my-mahjong-lotus-cove",
+      "bam-bird-boutique-vintage-plum",
+      "mahj-mood-playing-for-keeps",
+      "fait-main-texas-mon-amour-green",
+      "mahj-mood-mahj-in-bloom-mat",
+      "oh-my-mahjong-starling",
+      "oh-my-mahjong-lorelei",
+      "lets-be-besties-bougie-dragons",
+      "britt-mills-emerald-mirage",
+      "lets-be-besties-mandala-peonies-burst",
+      "peace-love-mahjong-border-dark-pink",
+      "bespoke-mahjong-year-of-the-dragon-mat-amped-up-pink",
+      "mahjong-register-lovely-lavender-double-sided",
+      "bespoke-mahjong-jungle-hot-pink",
+      "oh-my-mahjong-elysium",
+      "lets-be-besties-green-bamboo-blossoms",
+      "mahjong-register-peony-sociale-premium",
+      "oh-my-mahjong-flor-de-oro",
+      "oh-my-mahjong-envol-e",
+      "oh-my-mahjong-jade",
+      "peace-love-mahjong-border-dark-green",
+      "my-fair-mahjong-garden-party-mulberry",
+      "lets-be-besties-evergreen-medallion",
+      "oh-my-mahjong-birdie-green",
+      "oh-my-mahjong-heron",
+      "virora-mahjong-liliora",
+      "bird-and-bamboo-the-paradise-passion-pink",
+      "amahj-pink-blue-green",
+      "betty-june-and-jeannette-chinoiserie-scalloped",
+      "etsy-lemon-lime-floral",
+      "mahj-and-moon-chinoiserie-bird-and-floral",
+      "sophie-clima-whimsical-chinoiserie-meeting-in-the-pavilion",
+      "bespoke-mahjong-year-of-the-dragon-periwinkle",
+      "lets-be-besties-midnight-blooms",
+      "britt-mills-flora",
+      "averill-mahjong-monets-garden",
+      "lets-be-besties-jade-dynasty"
+     ]
+    },
+    "ordering_off": false,
+    "putin": [
+     "lo-bespoke-mahjong-yotd-raspberry",
+     "lo-britt-mills-scarlett-neoprene",
+     "lo-amahj-pink-amahj"
+    ],
+    "round": 2,
+    "set": "oasis",
+    "social": {},
+    "updated": "2026-12-20T00:54:22.298Z",
+    "v": {
+     "averill-mahjong-monets-garden": "remove",
+     "britt-mills-flora": "remove",
+     "lets-be-besties-jade-dynasty": "remove",
+     "lets-be-besties-mandala-peonies-burst": "remove",
+     "lets-be-besties-midnight-blooms": "remove"
+    }
+   }
   }
  ],
  "rack_suggestions": {
@@ -1381,9 +1475,9 @@
   "Her round-1 side notes for OTHER albums (Dec 10): (a) Coquette: if Mahj & Moon Pink Bow Garden is not in the Coquette album it should be; (b) Year of the Goat: 'let me see Zesty Plum' = Mahj & Vine Zesty Plume (FYM key mahjandvine.com/pre-order-chinoiserie-elephant-copy) as a Goat card next round. Not done in the Oasis run (Goat round 2 is out for her review; never republish while she may be in it)."
  ],
  "hq_albums": {
-  "at": "2026-12-19T18:54:04Z",
-  "round": 2,
+  "at": "2026-12-20T00:58:03Z",
+  "round": 3,
   "url": "https://claude.ai/artifact/P4kGbWbP8yx4BdtfMGLgyk",
-  "version": 132
+  "version": 133
  }
 }

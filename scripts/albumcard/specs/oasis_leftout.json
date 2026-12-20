@@ -36,32 +36,11 @@
    "img": "assets/albums/leftout/oasis/let-s-be-besties-flutter-for-a-cause.jpg"
   },
   {
-   "name": "YOTD Raspberry",
-   "brand": "Bespoke Mahjong",
-   "fym": "www.bespokemahjong.com/year-of-the-dragon-mat-white-copy",
-   "why": "All pink, magenta or plum with no green: matches the stripe but loses the jade backs",
-   "img": "assets/albums/leftout/oasis/bespoke-mahjong-yotd-raspberry.jpg"
-  },
-  {
-   "name": "Scarlett Neoprene",
-   "brand": "Britt Mills",
-   "fym": "brittmillsdesign.com/scarlett-neoprene-mahjong-mat",
-   "why": "All pink, magenta or plum with no green: matches the stripe but loses the jade backs",
-   "img": "assets/albums/leftout/oasis/britt-mills-scarlett-neoprene.jpg"
-  },
-  {
    "name": "Neon Daze Queen",
    "brand": "Let's Be Besties",
    "fym": "letsbebesties.com/neon-daze-queen-neoprene-mahjong-mat",
    "why": "All pink, magenta or plum with no green: matches the stripe but loses the jade backs",
    "img": "assets/albums/leftout/oasis/let-s-be-besties-neon-daze-queen.jpg"
-  },
-  {
-   "name": "Pink Amahj",
-   "brand": "Amahj",
-   "fym": "amahjline.com/pink-amahj-game-mat-copy",
-   "why": "All pink, magenta or plum with no green: matches the stripe but loses the jade backs",
-   "img": "assets/albums/leftout/oasis/amahj-pink-amahj.jpg"
   },
   {
    "name": "The Pastel Deco",
@@ -689,6 +668,56 @@
    "holiday": false,
    "fym": "www.wrenmats.com/3amygp8zy5kl2w9em6hb14uo0mkes6",
    "removed_by_her": 1
+  },
+  {
+   "name": "Monet's Garden",
+   "brand": "Averill Mahjong",
+   "img": "assets/albums/oasis/adds/averill-mahjong-monets-garden.jpg",
+   "why": "You took it out (round 2).",
+   "retired": false,
+   "holiday": false,
+   "fym": "www.averillmahjong.com/monets-garden-mahjong-mat",
+   "removed_by_her": 2
+  },
+  {
+   "name": "Flora",
+   "brand": "Britt Mills",
+   "img": "assets/albums/oasis/adds/britt-mills-flora.jpg",
+   "why": "You took it out (round 2).",
+   "retired": false,
+   "holiday": false,
+   "fym": "brittmillsdesign.com/flora-neoprene-mahjong-mat",
+   "removed_by_her": 2
+  },
+  {
+   "name": "Jade Dynasty",
+   "brand": "Let's Be Besties",
+   "img": "assets/albums/oasis/adds/lets-be-besties-jade-dynasty.jpg",
+   "why": "You took it out (round 2).",
+   "retired": false,
+   "holiday": false,
+   "fym": "letsbebesties.com/jade-dynasty-mahjong-mat",
+   "removed_by_her": 2
+  },
+  {
+   "name": "Mandala Peonies Burst",
+   "brand": "Let's Be Besties",
+   "img": "assets/albums/oasis/adds/lets-be-besties-mandala-peonies-burst.jpg",
+   "why": "You took it out (round 2).",
+   "retired": false,
+   "holiday": false,
+   "fym": "letsbebesties.com/mandala-peonies-burst-neoprene-mahjong-mat",
+   "removed_by_her": 2
+  },
+  {
+   "name": "Midnight Blooms",
+   "brand": "Let's Be Besties",
+   "img": "assets/albums/oasis/adds/lets-be-besties-midnight-blooms.jpg",
+   "why": "You took it out (round 2).",
+   "retired": false,
+   "holiday": false,
+   "fym": "letsbebesties.com/midnight-blooms-lillian-claire-designs-artist-mahjong-mat",
+   "removed_by_her": 2
   }
  ]
 }
