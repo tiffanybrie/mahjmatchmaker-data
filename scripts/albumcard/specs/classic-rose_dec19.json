@@ -106,54 +106,6 @@
   },
   {
    "group": "picks",
-   "name": "Pink Lemonade",
-   "brand": "Mahj Mood",
-   "img": "assets/albums/classic-rose/mats/mahj-mood-pink-lemonade.jpg",
-   "why": "Pink and cream gingham: sweet and simple under blush tiles.",
-   "retired": false,
-   "fym": "mahjmood.com/pink-lemonade-mat",
-   "lowres": false,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    1200,
-    1200
-   ]
-  },
-  {
-   "group": "picks",
-   "name": "Vintage Rose",
-   "brand": "Mahj Squad",
-   "img": "assets/albums/classic-rose/mats/mahj-squad-vintage-rose.jpg",
-   "why": "Pale pink with a rose lattice: a vintage pink for a classic set.",
-   "retired": false,
-   "fym": "mahjsquadshop.com/vintage-rose-mahjong-mat-pink-mahj-mat-floral-neoprene-mahjongg-mat",
-   "lowres": false,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    1000,
-    1000
-   ]
-  },
-  {
-   "group": "picks",
-   "name": "Pink Umbrella",
-   "brand": "Wren Mats",
-   "img": "assets/albums/classic-rose/mats/wren-mats-pink-umbrella.jpg",
-   "why": "Rose gingham: a deeper pink check.",
-   "retired": false,
-   "fym": "www.wrenmats.com/p9ob8cc76b42z6nqkxq8rutq17mu42",
-   "lowres": true,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    540,
-    539
-   ]
-  },
-  {
-   "group": "picks",
    "name": "Girly",
    "brand": "Royal Mahjong Society",
    "img": "assets/albums/classic-rose/mats/royal-mahjong-society-girly.jpg",
@@ -317,22 +269,6 @@
   },
   {
    "group": "picks",
-   "name": "Boots & Bubbles – Soft Blue",
-   "brand": "Bam Bird Boutique",
-   "img": "assets/albums/classic-rose/mats/bam-bird-boutique-boots-bubbles-soft-blue.jpg",
-   "why": "Bam Bird's soft blue with white blossom corners: the faces' periwinkle.",
-   "retired": false,
-   "fym": "www.bambirdboutique.com/boots-bubbles-neoprene-mahjong-mat?v=52766508056885",
-   "lowres": true,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    320,
-    318
-   ]
-  },
-  {
-   "group": "picks",
    "name": "Bandana – Blue/Pink accents",
    "brand": "Bam Bird Boutique",
    "img": "assets/albums/classic-rose/mats/bam-bird-boutique-bandana-blue-pink-accents.jpg",
@@ -345,22 +281,6 @@
    "px": [
     1200,
     1192
-   ]
-  },
-  {
-   "group": "picks",
-   "name": "Seabee Avenue Monstera Plant Mat",
-   "brand": "Middle & Main Mahjong",
-   "img": "assets/albums/classic-rose/mats/middle-main-mahjong-seabee-avenue-monstera-plant-mat.jpg",
-   "why": "Mint monstera leaves: the aqua on the faces, in a tropical print.",
-   "retired": false,
-   "fym": "www.middleandmainmahjong.com/martha-mae-vintage-quilt-pattern-mat-copy",
-   "lowres": false,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    1197,
-    1200
    ]
   },
   {
@@ -395,22 +315,6 @@
    "px": [
     778,
     778
-   ]
-  },
-  {
-   "group": "picks",
-   "name": "Blue Gingham",
-   "brand": "Wren Mats",
-   "img": "assets/albums/classic-rose/mats/wren-mats-blue-gingham.jpg",
-   "why": "Tan and white gingham: neutral, lets the pink backs lead.",
-   "retired": false,
-   "fym": "www.wrenmats.com/blue-gingham-mat",
-   "lowres": true,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    512,
-    512
    ]
   },
   {
@@ -617,21 +521,71 @@
   },
   {
    "group": "picks",
-   "name": "Sea Glass",
-   "brand": "Let's Be Besties",
-   "img": "assets/albums/classic-rose/mats/let-s-be-besties-sea-glass.jpg",
-   "why": "Sea glass in lavender, blue and aqua: three face colors, softly.",
-   "retired": false,
-   "fym": "letsbebesties.com/sea-glass-mahjong-mat-mahj-game-tabletop",
+   "name": "Year of the Horse",
+   "brand": "Oh My Mahjong",
+   "img": "assets/albums/classic-rose/mats/oh-my-mahjong-year-of-the-horse.jpg",
+   "why": "Pink and periwinkle with a rose medallion: the back colour and the blue on the faces.",
+   "retired": true,
+   "fym": "www.ohmymahjong.com/year-of-the-horse-mat",
    "lowres": false,
    "holiday": false,
    "partner": true,
    "px": [
-    2400,
-    2400
+    1200,
+    1199
    ],
-   "photo_src": "https://cdn.shopify.com/s/files/1/0717/6178/9088/files/6c876eaa-il_fullxfull.7656285316_k46j.jpg",
-   "photo_match_d": 0.5
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
+  },
+  {
+   "group": "picks",
+   "name": "Eloise",
+   "brand": "Oh My Mahjong",
+   "img": "assets/albums/classic-rose/mats/oh-my-mahjong-eloise.jpg",
+   "why": "Soft pink centre framed in blue chinoiserie.",
+   "retired": false,
+   "fym": "www.ohmymahjong.com/eloise-mat-in-tube",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    635,
+    640
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
+  },
+  {
+   "group": "picks",
+   "name": "Blueberry Hill",
+   "brand": "Let's Be Besties",
+   "img": "assets/albums/classic-rose/mats/let-s-be-besties-blueberry-hill.jpg",
+   "why": "Pink centre with blue berries: the back colour and the blue on the faces.",
+   "retired": false,
+   "fym": "letsbebesties.com/blueberry-hill-lillian-claire-designs-artist-mahjong-mat",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    640,
+    640
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
+  },
+  {
+   "group": "picks",
+   "name": "Vegan Leather – Dusty Rose",
+   "brand": "Peace Love Mahjong",
+   "img": "assets/albums/classic-rose/mats/peace-love-mahjong-vegan-leather-dusty-rose.jpg",
+   "why": "Plain dusty rose, tonal with the backs.",
+   "retired": false,
+   "fym": "peacelovemahjong.com/leather-mat-with-mat-tube?v=67801473745188",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    619,
+    640
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
   },
   {
    "group": "holiday",
