@@ -1,0 +1,58 @@
+{
+ "_about": "Album record (Album Playbook). Started 2026-12-19T22:47-05:00 by Main (night queue): new tile set seen by Brand Watch Dec 18.",
+ "set": "paris-jet-set-laduree-green",
+ "name": "The Paris Jet Set Ladurée Green",
+ "brand": "Noli June",
+ "fym_slug": "noli-the-paris-jet-set-mahjong-tiles-ladur-e-green",
+ "status": "DRAFT SPEC Dec 19 2026: 38 everyday + 6 holiday picked by sight. Waiting: her tile-photo yes, racks, colour card, TNT + Etsy/Amazon discovery, full-size photos for low-res picks, then cards + review page + HQ Albums.",
+ "product": {
+  "url": "https://nolijune.com/products/the-paris-jet-set-mahjong-tiles-laduree-green",
+  "read": "2026-12-19",
+  "price": "479.00",
+  "published": "2026-12-18",
+  "brand_words": "Paris: cafes, the Tuileries, the Seine; macarons, street lamps, landmarks, Parisiennes. Two colorways: Ladurée Green and French Lavender."
+ },
+ "partner_note": "Noli June is a partner: MAHJMATCH = 10% off eligible collections, $100 minimum; always say the minimum (BRAND-GUIDE line 47).",
+ "spec": "scripts/albumcard/specs/paris-jet-set-laduree-green_dec19.json",
+ "leftout": "scripts/albumcard/specs/paris-jet-set-laduree-green_leftout.json",
+ "tile_photo": {
+  "file": null,
+  "candidates": [
+   "assets/launches/noli-june-paris-jet-set/grn/02.jpg (all faces flat in the brand's acrylic case; needs a clean crop to the tiles)",
+   "assets/launches/noli-june-paris-jet-set/grn/01.jpg (lifestyle)"
+  ],
+  "note": "The listing has only lifestyle photos; photo 02 is the one that shows every face. The app's own tile photo is site-app auto12528. No pile shot.",
+  "asked_at": "2026-12-19T22:47-05:00",
+  "approved_at": null
+ },
+ "colours_by_sight": {
+  "back": [
+   "#a2d1ba",
+   "solid pastel mint green"
+  ],
+  "faces": [
+   "hot pink",
+   "red",
+   "green",
+   "yellow",
+   "purple",
+   "pastel macaron blue"
+  ]
+ },
+ "racks_draft": [],
+ "racks_note": "not drafted: hers to pick (Noli June's own racks first if the app has them).",
+ "cover": {
+  "rule": "back colour (Tiffany Dec 19 9:31pm)",
+  "colour": "#a2d1ba",
+  "files_in": "green group of the rainbow row"
+ },
+ "sister": "paris-jet-set-french-lavender",
+ "owed": [
+  "her yes on the tile photo",
+  "racks",
+  "colour card",
+  "discovery (TNT, Etsy, Amazon)",
+  "full-size photos",
+  "cards, review page, HQ Albums"
+ ]
+}
