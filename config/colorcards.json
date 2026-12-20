@@ -2065,19 +2065,20 @@
     "marbled jade backs, teal + pink stripes"
    ],
    "mats": [
-    "Texas Mon Amour Green",
-    "Serengeti",
-    "Starling"
+    "Rosalie",
+    "Reba",
+    "The Dahlia"
    ],
    "mat_imgs": {
-    "Texas Mon Amour Green": "assets/albums/oasis/mats/fait-main-texas-mon-amour-green.jpg",
-    "Serengeti": "assets/mats/omm-retired/serengeti.jpg",
-    "Starling": "assets/albums/oasis/adds/oh-my-mahjong-starling-2400.jpg"
+    "Rosalie": "assets/albums/oasis/adds/britt-mills-rosalie.jpg",
+    "Reba": "assets/albums/oasis/adds/britt-mills-reba.jpg",
+    "The Dahlia": "assets/albums/oasis/adds/bird-and-bamboo-the-dahlia-mat.jpg"
    },
    "shop": "Shop Oasis · Oh My Mahjong",
    "shop_m": "Shop Oasis · Oh My Mahjong",
    "draft": "Nov 24 2026 (Main, scheduled run): backs measured by k-means on the OMM pile shot; magenta + teal faces read by sight (small on the pile). Racks + top 3 after the by-sight pass.",
-   "racks_note": "Dec 10 round 2 (Claude's suggestion, her call): OMM Hot Pink (orchid/magenta faces + pink stripe; OMM's own, in stock) + Bam Bird Lagoon Wood (the deep teal stripe, measured dE 2.5; in stock). Was Pink Quartz + Virora Spring Jade: Spring Jade measures light aqua #93e8f4, not jade; Pink Quartz swirl is out (Nov 23). No OMM Agate: no agate with green tiles (Nov 30) and it is no longer on OMM's site."
+   "racks_note": "Dec 19 2026 (Tiffany 1:21pm): 'I think we should do the Pink Quartz racks instead of hot pink OMM racks' = OMM Pink Quartz + Bam Bird Lagoon Wood. Her call replaces the Nov 23 / Dec 10 notes.",
+   "mats_note": "Dec 19 2026: top 3 = her final album order (Rosalie, Reba by Britt Mills; The Dahlia by Bird & Bamboo)."
   },
   "plm-merry-nutcracker": {
    "name": "Merry Nutcracker",
