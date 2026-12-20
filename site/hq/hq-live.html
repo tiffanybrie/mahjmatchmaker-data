@@ -193,6 +193,7 @@ nav .xtra{display:none}nav.open .xtra{display:inline-block}#moreBtn{color:var(--
     <button role="tab" class="xtra" id="t-builder" aria-selected="false" data-p="builder">Find Your Match</button>
     <button role="tab" class="xtra" id="t-shopmy" aria-selected="false" data-p="shopmy">ShopMy<span class="ct" id="smct" hidden>0</span></button>
     <button role="tab" class="xtra" id="t-seo" aria-selected="false" data-p="seo">SEO</button>
+    <button role="tab" class="xtra" id="t-brand" aria-selected="false" data-p="brand">Brand</button>
     <button role="tab" class="xtra" id="t-launch" aria-selected="false" data-p="launch">Launch</button>
     <button role="tab" class="xtra" id="t-pfb" aria-selected="false" data-p="pfb">Partner brand feedback<span class="ct" id="pfbct" hidden>0</span></button>
     <button role="tab" class="xtra" id="t-notes" aria-selected="false" data-p="notes">My notes</button>
@@ -351,6 +352,13 @@ nav .xtra{display:none}nav.open .xtra{display:inline-block}#moreBtn{color:var(--
     <details class="card" id="gRulesCard"><summary class="small"><b>How the queue is ordered</b></summary><ol class="list small" id="gRules" style="margin-top:10px;padding-left:18px"></ol></details>
   </section>
 
+  <section role="tabpanel" id="p-brand" hidden>
+    <div class="card"><div style="height:8px;border-radius:99px;background:linear-gradient(90deg,#e5534b,#f28a6a,#f5a03d,#f4cd4b,#b9cf5c,#57b06f,#2fb0a2,#5fb4e6,#2f6fc4,#7f6bcb,#c67cc4,#f56c8c);margin-bottom:14px"></div>
+      <h2 style="margin:0 0 6px">Brand suite</h2>
+      <p style="margin:0 0 12px">Your logos, the colour wheel, the Find Your Mat-ch icon, the palette and the brand rules you set, on one page. Updated Dec 20, 2026.</p>
+      <p style="margin:0"><a href="https://claude.ai/artifact/3Ctr5nAytnEDFaVAxQ3dA6" target="_blank" rel="noopener" style="display:inline-block;font-weight:700;padding:10px 18px;border-radius:99px;background:#1d4584;color:#fff;text-decoration:none">Open the brand suite</a></p>
+      <p style="margin:12px 0 0;font-size:13.5px;opacity:.75">What is in it: main logo and approved specialty logos, flame heart, tile wheel, Instagram seal, app icon, the 12 wheel colours with their codes, rainbow rules, album cover rule, names and wording, and what is still open.</p></div>
+  </section>
   <section role="tabpanel" id="p-seo" hidden>
     <div class="kpis" id="seoKpis"></div>
     <div class="card">
@@ -401,7 +409,7 @@ var QS=(function(){ var _q=[], _run=false, _slow=window.__hqSlow=[]; function _p
     nv.addEventListener('touchend',e=>{ const t=e.changedTouches[0]; if(!tb||Math.abs(t.clientX-sx)>12||Math.abs(t.clientY-sy)>12||Date.now()-st0>700) return; const b=tb; tb=null; e.preventDefault(); window.__hqTap=(window.__hqTap||0)+1; b.click(); window.scrollTo(0,0); });
     const setH=()=>{ try{ document.documentElement.style.setProperty('--navh',nv.getBoundingClientRect().height+'px'); }catch(e){} }; setH(); window.addEventListener('resize',setH); nv.addEventListener('click',()=>setTimeout(setH,50)); } }
   { const nv=document.querySelector('nav'), mb=document.getElementById('moreBtn'); if(nv&&mb){ mb.addEventListener('click',()=>{ const o=nv.classList.toggle('open'); mb.setAttribute('aria-expanded',o?'true':'false'); mb.textContent=o?'Less ▴':'More ▾'; }); } }
-  let start='now'; const h=(location.hash||'').slice(1); if(['now','launch','albums','social','done','later','shopmy','money','aff','watch','google','seo','builder','pfb','notes'].includes(h)) start=h; if(h==='needs') start='now'; show(start);
+  let start='now'; const h=(location.hash||'').slice(1); if(['now','launch','albums','social','done','later','shopmy','money','aff','watch','google','seo','builder','pfb','notes','brand'].includes(h)) start=h; if(h==='needs') start='now'; show(start);
 
   const state={prio:null,ideas:[],now:null,builder:null,needs:[],log:[],money:[],seo:[],talk:[],brands:[]};
   /* Dec 19 (Tiffany: 'Maison Mahj is store credit, as is Peace Love Mahjong until I meet their threshold'; 'let me see a view of HQ with the cash and store credit broken out'): every money total shows cash and store credit as two numbers under it. Store-credit brands live in SC_RE only. */
