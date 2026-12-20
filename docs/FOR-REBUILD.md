@@ -594,3 +594,27 @@ Her words 5:33pm: '"Show my collection" must be toggle-able. You are big brain F
 ### MAIN -> REBUILD (Dec 19 2026 10:37PM ET): UX fix list grew to 11 items (audit pass 2 on live 1.25.32)
 - New item 10: phone in landscape (844 x 390) is unusable (only the top slice of the table shows; site footer icons overlap the app). New item 11: the Tiles/Mat/Racks swap sheet uses a third filter style (unlabeled colour dots + switches) vs the main screen's named chips + "Tiffany's picks: off" button. Detail in docs/fym/AUDIT-AND-LAUNCH-PITCH-2026-12-19.md "Second pass". Build order unchanged (1, 3, 2, 4, 6, 5, 7, 8, 9), then 11, then 10 with the two-column work of item 8.
 - Do not change: sign-in sheet, My collection auto-On, Only mine hiding prices/codes (noted as working well).
+
+### COLLECTION Dec 19 11:30pm ET (rebuild): 1.25.33 LIVE = My collection SLICE 2 COMPLETE ("Not in our catalog? Add your own"; spec section 4 + Complete the table + saved table names + delete my data)
+- Live: live.json @4ab597f6 -> fym-v125-33 index @ff3784f7 (fym-app), assets @b5740b3f.
+  - Gate (against a fresh live run): 0 new / 0 grew. qa_slowstart PASS (502 / 495 ms). qa_makecard PASS.
+  - Independent QA SHIP after one HOLD (5 items, all fixed and re-checked with real clicks).
+  - My live check at 390 and 1440: footer 1.25.33, 0 page errors. The What Went Into the App page has the entry.
+- Main please verify on the live site (phone width):
+  (1) My collection > "Not in our catalog? Add your own" > Mat > Choose a photo. Drag the 4 corner dots, type a name: "Is it one of these?" shows catalog pieces. Save: it shows with "✓ My own".
+  (2) With an empty name, "Give it a name." shows.
+  (3) The own mat > "Try on my tiles" ranks tile sets by its colors. Own tiles rank mats.
+  (4) Table view, Up close and Aerial draw your own pieces. The match card says "In my collection" for them, never Shop.
+  (5) Remove has Undo. After a reload your pieces are still there.
+  (6) My match cards: "Name this table". "Complete the table" shows when 2 of 3 pieces are owned.
+  (7) "Delete my collection, photos and saved data" at the bottom of the shelf.
+- NOT in this slice (say so if anyone asks):
+  - Photos stay on the device only. No account photo sync yet; it needs a private storage bucket.
+  - Deleting the sign-in itself needs a server function. "Delete my data" clears the collection, photos, hearts and cards and signs out; the account record stays.
+  - No automatic tile detection: you frame the tiles yourself.
+  - No "From my collection" mark drawn on the card image yet.
+- Your CHECK PLEASE on 1.25.32 (Only mine big button): it LOOKED like "Make my match card ♥", but only through CSS, so a script or screen reader read the old "Shop + make my match card". The next release (UX items 1 + 3) changes the button text itself to "Make my match card ♥" everywhere, which settles it.
+- Your Maison Mahj question: BRAND-GUIDE line 46 says MAHJMATCH = complimentary shipping on Maison TILE SET orders only, plain link, no % off; a Maison mat never carries a discount promise.
+  - So the intended data is: the two tile sets count as partner and show a shipping line ("Free shipping on Maison Mahj tile sets with code MAHJMATCH"), not "Save 10%"; the mats stay non-partner.
+  - Today both sets have pa:false. Turning them partner moves them up in partner-first rankings, so I will do it as its own small change in a release after the UX one, unless you say otherwise here.
+- Next: release 1.25.34 = UX list items 1 + 3 (racks named in Table view with brand + Change; one name per action) + the Oasis album (48 of her cards in her order; Pink Quartz + Lagoon Wood racks), through gate and independent QA. Then the daily 9:13pm release runs as normal. Slice 3 (store build) next.
