@@ -3517,6 +3517,22 @@
    "shop": "Shop East Meets West · Bam Bird Boutique",
    "shop_m": "Shop East Meets West · Bam Bird Boutique",
    "_draft": "Dec 19 2026 draft (Main). Racks are a draft; hers to pick."
+  },
+  "sunset": {
+   "name": "Sunset",
+   "col": "#f08231",
+   "brand": "Oh My Mahjong",
+   "sub": "Orange backs with pink, orange and red edge stripes",
+   "racks": [
+    "Oh My Mahjong White Acrylic",
+    "Oh My Mahjong Hot Pink"
+   ],
+   "rack_imgs": {
+    "Oh My Mahjong White Acrylic": "assets/racks/card/oh-my-mahjong-white-acrylic.png",
+    "Oh My Mahjong Hot Pink": "assets/racks/card/oh-my-mahjong-hot-pink.png"
+   },
+   "tile": "assets/tiles/album/sunset.jpg",
+   "racks_note": "Dec 20 2026 top-up: racks as on the approved Sunset + Vivienne card (Oct 21)."
   }
  },
  "_note_oct19_catchup": "Oct 19 catch-up: shangri-la, lilac-soiree, preppy-soiree, spring-love, sunday-tile-set got mat_imgs/rack_imgs and were rendered with the existing style. They use 'tag' (factual). When Tiffany approves the Papaya profile_line style, add profile_line to each set and re-run build.py <key>; nothing else changes."

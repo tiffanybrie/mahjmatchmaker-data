@@ -1,0 +1,18 @@
+{
+ "set": "sunset",
+ "name": "Sunset",
+ "brand": "Oh My Mahjong",
+ "status": "TOP-UP CARDS Dec 20 2026: mats 1-12 she approved Dec 20 12:38am (13, 14 omitted) + 1 TNT rec; live album page untouched",
+ "tile_photo": {
+  "file": "assets/tiles/album/sunset.jpg",
+  "inset": "assets/tiles/album/sunset.jpg",
+  "source": "the tile photo already on the live Sunset album cards (OMM pile shot)",
+  "pile_shot": true,
+  "basis": "Tile pile rule (Nov 19) + Tiffany Nov 24: OMM albums need no tile pick",
+  "asked_at": null,
+  "approved_at": "2026-12-20T12:10:00-05:00"
+ },
+ "spec": "scripts/albumcard/specs/sunset_dec20.json",
+ "cards_dir": "assets/cards/sunset-topup",
+ "pending_her_picks": "mats 15-33 on the Sunset page (artifact 9Dy6J7MqT9NYByd1LFFJCp)"
+}

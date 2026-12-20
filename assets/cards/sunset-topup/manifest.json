@@ -1,0 +1,315 @@
+{
+ "set": "Sunset",
+ "status": "DRAFT: Claude's own picks, pending Tiffany's review",
+ "groups": [
+  {
+   "id": "picks",
+   "title": "Sunset top-up"
+  }
+ ],
+ "cards": [
+  {
+   "order": 1,
+   "group": "picks",
+   "mat": "Pumpkin Patch",
+   "brand": "Bam! Let's Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "sunset-mahjong-tiles-bam-lets-mahjong-pumpkin-patch-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/sunset/mats/bam-lets-mahjong-pumpkin-patch.jpg",
+   "racks": [
+    "Oh My Mahjong White Acrylic",
+    "Oh My Mahjong Hot Pink"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Macaron Pink",
+    "Bird & Bamboo Butter"
+   ],
+   "why": "TNT rec: Briana Davis Warner, Oct 7, Sunset tiles on this mat with Bam Bird Walnut racks.",
+   "fym": "www.bamletsmahjong.com/pumpkin-patch-mahjong-mat",
+   "lowres": false,
+   "caption_note": "TNT rec",
+   "rack_notes": []
+  },
+  {
+   "order": 2,
+   "group": "picks",
+   "mat": "Color Wave – Orange Center- Pink Scallop",
+   "brand": "My Fair Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "sunset-mahjong-tiles-my-fair-mahjong-color-wave-orange-center-pink-scallop-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/sunset/mats/my-fair-mahjong-color-wave-orange-center-pink-scallop.jpg",
+   "racks": [
+    "Oh My Mahjong White Acrylic",
+    "Oh My Mahjong Hot Pink"
+   ],
+   "mat_racks": [
+    "Mahjong Register Cane Cabana",
+    "Anders Ruff MAHJenta Pink Scalloped"
+   ],
+   "why": "Approved by Tiffany Dec 20 12:38am (Sunset top-up #1).",
+   "fym": "myfairmahjong.com/standard-mahjong-mats?v=48312719802679",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 3,
+   "group": "picks",
+   "mat": "Tropical Palm",
+   "brand": "My Fair Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "sunset-mahjong-tiles-my-fair-mahjong-tropical-palm-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/sunset/mats/my-fair-mahjong-tropical-palm.jpg",
+   "racks": [
+    "Oh My Mahjong White Acrylic",
+    "Oh My Mahjong Hot Pink"
+   ],
+   "mat_racks": [
+    "Peace Love Mahjong Pink",
+    "Bird & Bamboo Sunshine"
+   ],
+   "why": "Approved by Tiffany Dec 20 12:38am (Sunset top-up #2).",
+   "fym": "myfairmahjong.com/mat-tropical-palm",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 4,
+   "group": "picks",
+   "mat": "Border – Mango",
+   "brand": "Peace Love Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "sunset-mahjong-tiles-peace-love-mahjong-border-mango-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/sunset/mats/peace-love-mahjong-border-mango.jpg",
+   "racks": [
+    "Oh My Mahjong White Acrylic",
+    "Oh My Mahjong Hot Pink"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Macaron Pink",
+    "Bird & Bamboo Coral"
+   ],
+   "why": "Approved by Tiffany Dec 20 12:38am (Sunset top-up #3).",
+   "fym": "peacelovemahjong.com/mahjong-mats-solid-borders?v=52799171592484",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 5,
+   "group": "picks",
+   "mat": "Palm Beach Punch",
+   "brand": "Peace Love Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "sunset-mahjong-tiles-peace-love-mahjong-palm-beach-punch-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/sunset/mats/peace-love-mahjong-palm-beach-punch.jpg",
+   "racks": [
+    "Oh My Mahjong White Acrylic",
+    "Oh My Mahjong Hot Pink"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Macaron Green",
+    "Virora Pink"
+   ],
+   "why": "Approved by Tiffany Dec 20 12:38am (Sunset top-up #4).",
+   "fym": "peacelovemahjong.com/mahjong-mats-flowers?v=52799162417444",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 6,
+   "group": "picks",
+   "mat": "The Cocktail Club Mat",
+   "brand": "Charleston Mahjong Club",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "sunset-mahjong-tiles-charleston-mahjong-club-the-cocktail-club-mat-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/sunset/mats/charleston-mahjong-club-the-cocktail-club-mat.jpg",
+   "racks": [
+    "Oh My Mahjong White Acrylic",
+    "Oh My Mahjong Hot Pink"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Magenta",
+    "My Fair Mahjong Macaron Purple"
+   ],
+   "why": "Approved by Tiffany Dec 20 12:38am (Sunset top-up #5).",
+   "fym": "www.charlestonmahjongclub.com/cocktail-club-neoprene-mat-w-carrying-bag",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 7,
+   "group": "picks",
+   "mat": "Pink Voltage",
+   "brand": "Let's Be Besties",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "sunset-mahjong-tiles-lets-be-besties-pink-voltage-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/sunset/mats/let-s-be-besties-pink-voltage.jpg",
+   "racks": [
+    "Oh My Mahjong White Acrylic",
+    "Oh My Mahjong Hot Pink"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Persimmon",
+    "My Fair Mahjong Macaron Pink"
+   ],
+   "why": "Approved by Tiffany Dec 20 12:38am (Sunset top-up #6).",
+   "fym": "letsbebesties.com/pink-voltage-neoprene-mahjong-mat",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 8,
+   "group": "picks",
+   "mat": "Chinoiserie Garden",
+   "brand": "Let's Be Besties",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "sunset-mahjong-tiles-lets-be-besties-chinoiserie-garden-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/sunset/mats/let-s-be-besties-chinoiserie-garden.jpg",
+   "racks": [
+    "Oh My Mahjong White Acrylic",
+    "Oh My Mahjong Hot Pink"
+   ],
+   "mat_racks": [
+    "Bam Bird Boutique Indigo",
+    "Peace Love Mahjong Pink"
+   ],
+   "why": "Approved by Tiffany Dec 20 12:38am (Sunset top-up #7).",
+   "fym": "letsbebesties.com/chinoiserie-garden-lillian-claire-designs-artist-mahjong-mat",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 9,
+   "group": "picks",
+   "mat": "Coastal",
+   "brand": "Let's Be Besties",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "sunset-mahjong-tiles-lets-be-besties-coastal-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/sunset/mats/let-s-be-besties-coastal.jpg",
+   "racks": [
+    "Oh My Mahjong White Acrylic",
+    "Oh My Mahjong Hot Pink"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Jade",
+    "Peace Love Mahjong Light Pink"
+   ],
+   "why": "Approved by Tiffany Dec 20 12:38am (Sunset top-up #8).",
+   "fym": "letsbebesties.com/coastal-wanda-viola-artist-mahjong-mat",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 10,
+   "group": "picks",
+   "mat": "Border – Red",
+   "brand": "Peace Love Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "sunset-mahjong-tiles-peace-love-mahjong-border-red-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/sunset/mats/peace-love-mahjong-border-red.jpg",
+   "racks": [
+    "Oh My Mahjong White Acrylic",
+    "Oh My Mahjong Hot Pink"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Brick Red",
+    "Bird & Bamboo Cherry Red"
+   ],
+   "why": "Approved by Tiffany Dec 20 12:38am (Sunset top-up #10).",
+   "fym": "peacelovemahjong.com/mahjong-mats-solid-borders?v=52799171625252",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 11,
+   "group": "picks",
+   "mat": "Cherry Bloom",
+   "brand": "Peace Love Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "sunset-mahjong-tiles-peace-love-mahjong-cherry-bloom-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/sunset/mats/peace-love-mahjong-cherry-bloom.jpg",
+   "racks": [
+    "Oh My Mahjong White Acrylic",
+    "Oh My Mahjong Hot Pink"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Brick Red",
+    "Virora Pink"
+   ],
+   "why": "Approved by Tiffany Dec 20 12:38am (Sunset top-up #11).",
+   "fym": "peacelovemahjong.com/mahjong-mats-flowers?v=52799189975332",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 12,
+   "group": "picks",
+   "mat": "Lover Era – Pink",
+   "brand": "Peace Love Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "sunset-mahjong-tiles-peace-love-mahjong-lover-era-pink-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/sunset/mats/peace-love-mahjong-lover-era-pink.jpg",
+   "racks": [
+    "Oh My Mahjong White Acrylic",
+    "Oh My Mahjong Hot Pink"
+   ],
+   "mat_racks": [
+    "Peace Love Mahjong Pink",
+    "Bird & Bamboo Brick Red"
+   ],
+   "why": "Approved by Tiffany Dec 20 12:38am (Sunset top-up #12).",
+   "fym": "peacelovemahjong.com/mahjong-mats-patterns?v=52799194005796",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  }
+ ],
+ "title_color": "#f08231",
+ "tile": "assets/tiles/album/sunset.jpg",
+ "racks_note": "Dec 20 2026 top-up: racks as on the approved Sunset + Vivienne card (Oct 21).; mat racks = partner racks first, picked from each mat's own colours (accent, not tonal), else nearest Bird & Bamboo"
+}
