@@ -1604,17 +1604,18 @@
   "index_tile": "2026-12-19 21:50 ET on /mahjong-tile-matches (Latest: Goat, Oasis, Beaumont; Green group), live-checked",
   "recency_rule": "Tiffany 9:04pm: ordered by tile release: Year of the Goat, Oasis, Beaumont; Goat stays the latest-album card",
   "open": [
-   "site-wide album -> FYM map: add /oasis-mahjong-tile-matches -> oasis (site/livepatch/album-fym-link/)",
-   "/green-mahjong-tile-matches tile",
-   "Oh My Mahjong brand page albums section",
-   "FYM: set oasis album link + its matches (rebuild owns FYM builds; asked in docs/FOR-REBUILD.md)",
+   "Oh My Mahjong brand page: add \"(see the matches)\" after Oasis in the New or restocked list, at the Mon Dec 21 9:30am refresh (one edit, one request)",
+   "site-wide album -> FYM map + FYM album link/matches: rebuild (asked in docs/FOR-REBUILD.md)",
    "indexing: on the waiting list",
-   "dating-profile carousel + story + middle card + reel: BLOCKED on her dating-profile wording (draft on HQ Social)",
+   "carousel + story + middle post + reel: BLOCKED on her wording (HQ Social item)",
    "profile carousel onto the album page after she approves it",
-   "ledger row refresh"
+   "docs/rebuild/ledger-albums.json Oasis row refresh"
   ],
   "not_doing": "quiet launch: no Planoly, no Facebook group post, no email, no Pinterest",
   "links_card": "2026-12-20 00:05 ET on /links (row: Goat, Oasis, Beaumont; Goat stays the feature card), live-checked",
-  "cover": "2026-12-19 23:50 ET marbled-jade back cover on page hero + Match Albums tiles"
+  "cover": "2026-12-19 23:50 ET marbled-jade back cover on page hero + Match Albums tiles",
+  "green_page": "2026-12-19 ~10:10pm ET: Oasis card first on /green-mahjong-tile-matches, live read-back",
+  "social": "2026-12-19 ~10:00pm ET: dating-profile wording DRAFT on HQ Social (posts/2026-12-19-oasis-profile-wording, status review); kit is built after she edits or OKs it",
+  "hq_albums": "row + item already show stage live (hq/albums v135, written by the sweep)"
  }
 }
