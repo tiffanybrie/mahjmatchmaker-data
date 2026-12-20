@@ -1,374 +1,1496 @@
-[
- {
-  "name": "Blue Hydrangea",
-  "brand": "Betty June & Jeannette",
-  "fym": "www.etsy.com/listing/4375633047/blue-hydrangea",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles"
- },
- {
-  "name": "Green Ikat",
-  "brand": "Southern Living",
-  "fym": "dillards.com/southern-living-mahjong-green-ikat-mat",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles"
- },
- {
-  "name": "Gatsby's Feathered Affair",
-  "brand": "Anders Ruff",
-  "fym": "shop.andersruff.com/gatsbys-feathered-affair-mahjong-mat",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles"
- },
- {
-  "name": "Let Freedom Ring",
-  "brand": "Hip Hip Mahjong",
-  "fym": "www.hiphipmahjong.com/let-freedom-ring-mahjong-mat",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles"
- },
- {
-  "name": "Songbird Bloom",
-  "brand": "Hutch & Nook",
-  "fym": "hutchandnook.com/mahjong-mat-moody-mat-songbird-bloom",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles"
- },
- {
-  "name": "LMO Floral Border – Pastel Sea",
-  "brand": "Let's Mahj On",
-  "fym": "www.letsmahj-on.com/lmo-floral-border-mat?v=42705467342953",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles"
- },
- {
-  "name": "Mahjong by SI™ Coastal Cottage Mahjong Mat | Ready to Ship",
-  "brand": "Mahjong by SI",
-  "fym": "mahjongbysi.com/west-coast-wc261211097",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles"
- },
- {
-  "name": "Mediterranean Fishes",
-  "brand": "Let's Be Besties",
-  "fym": "letsbebesties.com/mediterranean-fishes-neoprene-mahjong-mat",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles"
- },
- {
-  "name": "Peacock Garden",
-  "brand": "Hutch & Nook",
-  "fym": "hutchandnook.com/mahjong-mat-peacock-garden",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles"
- },
- {
-  "name": "Dos Aves | 33″ | Ready to Ship",
-  "brand": "Mahjong by SI",
-  "fym": "mahjongbysi.com/rts-261211-240",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles"
- },
- {
-  "name": "Pastel Grey",
-  "brand": "YOLO Mahjong",
-  "fym": "www.yolomahjong.com/pastel-grey-mahjong-mat-shipped-rolled",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles"
- },
- {
-  "name": "Canto Salvia | Ready to Ship",
-  "brand": "Mahjong by SI",
-  "fym": "mahjongbysi.com/west-coast-wc261211013",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles"
- },
- {
-  "name": "Peony Keepsake",
-  "brand": "Mahjong by SI",
-  "fym": "www.mahjongbysi.com/peony-salon-keepsake-mahjong-mat",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles"
- },
- {
-  "name": "Seafoam Scallops",
-  "brand": "Piper Chase Studios",
-  "fym": "www.etsy.com/listing/4553271877/seafoam-scallops",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles"
- },
- {
-  "name": "Blue Diamond Trellis",
-  "brand": "Piper Chase Studios",
-  "fym": "www.etsy.com/listing/4543175782/blue-diamond-trellis",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles"
- },
- {
-  "name": "Mahjong by SI™ Arctic Alpenglow Mahjong Mat | 33″ | Ready to Ship",
-  "brand": "Mahjong by SI",
-  "fym": "mahjongbysi.com/rts-261211-193",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles"
- },
- {
-  "name": "Mahjong by SI™ Timeless Taupe Mahjong Mat | Ready to Ship",
-  "brand": "Mahjong by SI",
-  "fym": "mahjongbysi.com/west-coast-wc261211115",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles"
- },
- {
-  "name": "Green Menagerie Toile",
-  "brand": "Mahj & Moon",
-  "fym": "mahjandmoon.com/green-menagerie-toile-mahjong-mat",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles"
- },
- {
-  "name": "Green Folk Diamond",
-  "brand": "Piper Chase Studios",
-  "fym": "www.etsy.com/listing/4542461531/green-folk-diamond",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles"
- },
- {
-  "name": "Monogram Crest",
-  "brand": "Piper Chase Studios",
-  "fym": "www.etsy.com/listing/4569362054/monogram-crest",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles"
- },
- {
-  "name": "Blue Floral Bird American",
-  "brand": "Mahj & Moon",
-  "fym": "mahjandmoon.com/blue-floral-bird-american-mahjong-mat",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles"
- },
- {
-  "name": "In Full Bloom (Oh My Mahjong x Tuckernuck)",
-  "brand": "Tuckernuck",
-  "fym": "tnuck.com/in-full-bloom-mat-in-tube",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles"
- },
- {
-  "name": "Pink Winter Village",
-  "brand": "Amazon",
-  "fym": "www.amazon.com/dp/B0H82R6CKQ",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles"
- },
- {
-  "name": "Palm Beach",
-  "brand": "Wren Mats",
-  "fym": "alb2:wren-mats-palm-beach",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles"
- },
- {
-  "name": "Pretty Plates | Ready to Ship",
-  "brand": "Mahjong by SI",
-  "fym": "mahjongbysi.com/rts-261211-283",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles"
- },
- {
-  "name": "The Maison Ribbon",
-  "brand": "Maison Mahj",
-  "fym": "maisonmahj.com/the-maison-ribbon-mat",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles"
- },
- {
-  "name": "Stamps",
-  "brand": "Let's Be Besties",
-  "fym": "letsbebesties.com/travel-stamps-mahjong-mat",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles"
- },
- {
-  "name": "Garden Glow Mat - Turquoise",
-  "brand": "Bespoke Mahjong",
-  "fym": "www.bespokemahjong.com/preorder-garden-glow-mat-turquoise",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles"
- },
- {
-  "name": "Vintage Floral Gingham",
-  "brand": "Mahj & Moon",
-  "fym": "mahjandmoon.com/vintage-floral-gingham-mahjong-mat",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles"
- },
- {
-  "name": "Mahjong by SI™ Bandana Social Sunday Morning Mahjong Mat | Ready to Ship",
-  "brand": "Mahjong by SI",
-  "fym": "mahjongbysi.com/west-coast-wc261211262",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles"
- },
- {
-  "name": "Vintage Garden Floral",
-  "brand": "Mahj & Moon",
-  "fym": "mahjandmoon.com/vintage-garden-floral-mahjong-mat",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles"
- },
- {
-  "name": "Day Dreamer (Blue and Green)",
-  "brand": "Betty June & Jeannette",
-  "fym": "www.etsy.com/listing/4568403187/day-dreamer-blue-and-green",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles"
- },
- {
-  "name": "Poppy (Green)",
-  "brand": "Betty June & Jeannette",
-  "fym": "www.etsy.com/listing/4485280508/poppy-green",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles"
- },
- {
-  "name": "Red Vintage Antique · Floral Print",
-  "brand": "Sweet Jojo Mahjong",
-  "fym": "sweetjojomahjong.com/red-vintage-antique-collection-floral-print-mahjong-mat-for-table-shipped-rolled",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles"
- },
- {
-  "name": "Pondside Bloom Ripple",
-  "brand": "Luna EK Studio",
-  "fym": "www.etsy.com/listing/4530808773/mahjong-mat-non-slip-tabletop-mat",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles"
- },
- {
-  "name": "Mahjong by SI™ The Marquee Mahjong Mat | Ready to Ship",
-  "brand": "Mahjong by SI",
-  "fym": "mahjongbysi.com/rts-261211-258",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles"
- },
- {
-  "name": "Benjamin",
-  "brand": "Betty June & Jeannette",
-  "fym": "www.etsy.com/listing/4527676776/the-benjamin-mahjong-mat",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles"
- },
- {
-  "name": "Spring Pond Dream",
-  "brand": "Luna EK Studio",
-  "fym": "www.etsy.com/listing/4557223507/mahjong-mat-non-slip-tabletop-mat-home",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles"
- },
- {
-  "name": "Azulejo Celeste | Ready to Ship",
-  "brand": "Mahjong by SI",
-  "fym": "mahjongbysi.com/rts-261211-204",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles"
- },
- {
-  "name": "Mahjong by SI™ Victorian Tea Party Mahjong Mat | Ready to Ship",
-  "brand": "Mahjong by SI",
-  "fym": "mahjongbysi.com/rts-261211-207",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles"
- },
- {
-  "name": "Vintage Floral Pink",
-  "brand": "Mahj & Moon",
-  "fym": "www.etsy.com/listing/4575845329/vintage-floral-pink-mahjong-mat",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles"
- },
- {
-  "name": "Shady Lady Umbrella Mat - Cabana Stripe Ocean",
-  "brand": "Mahj & Vine",
-  "fym": "mahjandvine.com/pre-order-chinoiserie-elephant",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles"
- },
- {
-  "name": "Navy Sky Mint Gator Skin",
-  "brand": "Let's Be Besties",
-  "fym": "letsbebesties.com/navy-sky-mint-gator-skin-neoprene-mahjong-mat",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles"
- },
- {
-  "name": "Carson Vintage",
-  "brand": "Ozark Mahjongg",
-  "fym": "alb2:ozark-mah-jongg-carson-vintage",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles"
- },
- {
-  "name": "LSF Fleur Mahjong Mat",
-  "brand": "Oh My Mahjong",
-  "fym": "ohmymahjong.com/loveshackfancy-fleur-mahjong-mat",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles"
- },
- {
-  "name": "The Chalet",
-  "brand": "Maison Mahj",
-  "fym": "maisonmahj.com/the-chalet-mat",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles"
- },
- {
-  "name": "Pink Damask American",
-  "brand": "Mahj & Moon",
-  "fym": "mahjandmoon.com/pink-damask-american-mahjong-mat",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles"
- },
- {
-  "name": "Taupe Vintage Paradise",
-  "brand": "Sweet Jojo Mahjong",
-  "fym": "sweetjojomahjong.com/taupe-vintage-paradise-collection-mahjong-mat-for-table-shipped-rolled",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles"
- },
- {
-  "name": "Red Vintage Antique",
-  "brand": "Sweet Jojo Mahjong",
-  "fym": "sweetjojomahjong.com/red-vintage-antique-collection-mahjong-mat-for-table-shipped-rolled",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles"
- },
- {
-  "name": "Trent Celadon",
-  "brand": "Ozark Mahjongg",
-  "fym": "ozarkmahjong.com/trent-celadon-mahjong-mat",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles"
- },
- {
-  "name": "Vintage Twinkle Double Sided",
-  "brand": "Waiting On Martha",
-  "fym": "waitingonmarthahome.com/vintage-twinkle-double-sided-mahjong-mat-pre-order",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles"
- },
- {
-  "name": "Pink and Green",
-  "brand": "Betty June & Jeannette",
-  "fym": "www.etsy.com/listing/4383698440/pink-and-green",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles"
- },
- {
-  "name": "Hot Tips – Vintage Blooms",
-  "brand": "Peace Love Mahjong",
-  "fym": "peacelovemahjong.com/mahjong-mats-hot-tips?v=52799151112484",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles"
- },
- {
-  "name": "Italian Piazza",
-  "brand": "Let's Be Besties",
-  "fym": "letsbebesties.com/italian-piazza-lillian-claire-designs-artist-mahjong-mat",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles"
- },
- {
-  "name": "Vintage Noel",
-  "brand": "Let's Be Besties",
-  "fym": "letsbebesties.com/vintage-noel-leatherette-mahjong-mat",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles"
- },
- {
-  "name": "Pink Hummingbird",
-  "brand": "AussieHannaGift",
-  "fym": "www.etsy.com/listing/4541531978/pink-hummingbird-mahjong-mat-with",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles"
- },
- {
-  "name": "Pink Calico",
-  "brand": "Let's Be Besties",
-  "fym": "letsbebesties.com/pink-calico-lillian-claire-designs-artist-mahjong-mat",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles"
- },
- {
-  "name": "Fifth Ave",
-  "brand": "Let's Be Besties",
-  "fym": "letsbebesties.com/fifth-ave-lillian-claire-designs-artist-mahjong-mat",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles"
- },
- {
-  "name": "Vintage Floral Mat",
-  "brand": "Bespoke Mahjong",
-  "fym": "www.bespokemahjong.com/cheetah-couture-instructional-mat-copy",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles"
- },
- {
-  "name": "Gold",
-  "brand": "Mahjong Register",
-  "fym": "mahjongregister.com/pre-order-gold-leatherette-mahjong-mat-33-x-33-estimated-ship-oct-9th-copy",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles"
- },
- {
-  "name": "Vintage Boho Reindeer",
-  "brand": "Amazon",
-  "fym": "www.amazon.com/dp/B0HG532FPS",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles"
- },
- {
-  "name": "Vintage Oxblood Leather",
-  "brand": "Mahjong by SI",
-  "fym": "mahjongco.com/mahjong-mat-vintage-oxblood-leather-sclp",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles"
- }
-]
+{
+ "classic-teal": [
+  {
+   "name": "Capri Mat in Tube",
+   "brand": "Oh My Mahjong",
+   "fym": "ohmymahjong.com/anthro-capri-mat-w-tube",
+   "why": "Recommended in Tiles & Tablescapes for the Classic teal (Laura Gioia Ward, Michelle Carlisle-Fink), but no photo could be fetched for it tonight and its product page did not load. Check whether Oh My Mahjong still sells it."
+  },
+  {
+   "name": "Year of the Dragon",
+   "brand": "Bespoke Mahjong",
+   "fym": "www.bespokemahjong.com/year-of-the-dragon-periwinkle",
+   "why": "Recommended in Tiles & Tablescapes (Krista Kelley Fortenberry: \"It's perfect!\"), but she did not say which colour of the mat (Periwinkle, Amped-Up Pink or Amped-Up Grey), so it is not in this round.",
+   "img": "assets/albums/leftout/classic-teal/bespoke-mahjong-year-of-the-dragon.jpg"
+  },
+  {
+   "name": "Boots & Bubbles – Soft Blue",
+   "brand": "Bam Bird Boutique",
+   "fym": "www.bambirdboutique.com/boots-bubbles-neoprene-mahjong-mat?v=52766508056885",
+   "img": "assets/albums/classic-teal/mats/bam-bird-boutique-boots-bubbles-soft-blue.jpg",
+   "why": "The largest flat photo of this Bam Bird mat is 442 px across, too small for a sharp card. Soft blue with boots and blossoms."
+  },
+  {
+   "name": "Brightside",
+   "brand": "My Fair Mahjong",
+   "fym": "myfairmahjong.com/mahjong-mat-brightside-33-x-33",
+   "img": "assets/albums/classic-teal/mats/my-fair-mahjong-brightside.jpg",
+   "why": "Only a small photo is on file (520 px) and the brand page has no flat photo of the aqua colour, so a sharp card cannot be made yet."
+  },
+  {
+   "name": "Pink Umbrella",
+   "brand": "Wren Mats",
+   "fym": "www.wrenmats.com/p9ob8cc76b42z6nqkxq8rutq17mu42",
+   "img": "assets/albums/classic-teal/mats/wren-mats-pink-umbrella.jpg",
+   "why": "Only a small photo is on file (539 px) and the Wren Mats page gave no larger one, so a sharp card cannot be made yet."
+  },
+  {
+   "name": "Blue Gingham",
+   "brand": "Wren Mats",
+   "fym": "www.wrenmats.com/blue-gingham-mat",
+   "img": "assets/albums/classic-teal/mats/wren-mats-blue-gingham.jpg",
+   "why": "Only a small photo is on file (512 px) and the Wren Mats page gave no larger one, so a sharp card cannot be made yet."
+  },
+  {
+   "name": "Vintage Rose",
+   "brand": "Mahj Squad",
+   "fym": "mahjsquadshop.com/vintage-rose-mahjong-mat-pink-mahj-mat-floral-neoprene-mahjongg-mat",
+   "img": "assets/albums/classic-teal/mats/mahj-squad-vintage-rose.jpg",
+   "why": "The photo on file renders soft on the card (the sharpness check refused it); needs the brand's full-size photo before it can go in."
+  },
+  {
+   "name": "Pink Lemonade",
+   "brand": "Mahj Mood",
+   "fym": "mahjmood.com/pink-lemonade-mat",
+   "img": "assets/albums/classic-teal/mats/mahj-mood-pink-lemonade.jpg",
+   "why": "The photo on file renders soft on the card (the sharpness check refused it); needs the brand's full-size photo before it can go in."
+  },
+  {
+   "name": "Sea Glass",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/sea-glass-mahjong-mat-mahj-game-tabletop",
+   "img": "assets/albums/classic-teal/mats/let-s-be-besties-sea-glass.jpg",
+   "why": "The photo on file renders soft on the card (the sharpness check refused it); needs the brand's full-size photo before it can go in."
+  },
+  {
+   "name": "Seabee Avenue Monstera Plant Mat",
+   "brand": "Middle & Main Mahjong",
+   "fym": "www.middleandmainmahjong.com/martha-mae-vintage-quilt-pattern-mat-copy",
+   "img": "assets/albums/classic-teal/mats/middle-main-mahjong-seabee-avenue-monstera-plant-mat.jpg",
+   "why": "The photo on file renders soft on the card (the sharpness check refused it); needs the brand's full-size photo before it can go in."
+  },
+  {
+   "name": "Blue Hydrangea",
+   "brand": "Betty June & Jeannette",
+   "fym": "www.etsy.com/listing/4375633047/blue-hydrangea",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "img": "assets/albums/leftout/classic-teal/betty-june-jeannette-blue-hydrangea.jpg"
+  },
+  {
+   "name": "Green Ikat",
+   "brand": "Southern Living",
+   "fym": "dillards.com/southern-living-mahjong-green-ikat-mat",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "img": "assets/albums/leftout/classic-teal/southern-living-green-ikat.jpg"
+  },
+  {
+   "name": "Gatsby's Feathered Affair",
+   "brand": "Anders Ruff",
+   "fym": "shop.andersruff.com/gatsbys-feathered-affair-mahjong-mat",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "img": "assets/albums/leftout/classic-teal/anders-ruff-gatsby-s-feathered-affair.jpg"
+  },
+  {
+   "name": "Let Freedom Ring",
+   "brand": "Hip Hip Mahjong",
+   "fym": "www.hiphipmahjong.com/let-freedom-ring-mahjong-mat",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "img": "assets/albums/leftout/classic-teal/hip-hip-mahjong-let-freedom-ring.jpg"
+  },
+  {
+   "name": "Songbird Bloom",
+   "brand": "Hutch & Nook",
+   "fym": "hutchandnook.com/mahjong-mat-moody-mat-songbird-bloom",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "img": "assets/albums/leftout/classic-teal/hutch-nook-songbird-bloom.jpg"
+  },
+  {
+   "name": "LMO Floral Border – Pastel Sea",
+   "brand": "Let's Mahj On",
+   "fym": "www.letsmahj-on.com/lmo-floral-border-mat?v=42705467342953",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "img": "assets/albums/leftout/classic-teal/let-s-mahj-on-lmo-floral-border-pastel-sea.jpg"
+  },
+  {
+   "name": "Mahjong by SI™ Coastal Cottage Mahjong Mat | Ready to Ship",
+   "brand": "Mahjong by SI",
+   "fym": "mahjongbysi.com/west-coast-wc261211097",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles"
+  },
+  {
+   "name": "Mediterranean Fishes",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/mediterranean-fishes-neoprene-mahjong-mat",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "img": "assets/albums/leftout/classic-teal/let-s-be-besties-mediterranean-fishes.jpg"
+  },
+  {
+   "name": "Peacock Garden",
+   "brand": "Hutch & Nook",
+   "fym": "hutchandnook.com/mahjong-mat-peacock-garden",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "img": "assets/albums/leftout/classic-teal/hutch-nook-peacock-garden.jpg"
+  },
+  {
+   "name": "Dos Aves | 33″ | Ready to Ship",
+   "brand": "Mahjong by SI",
+   "fym": "mahjongbysi.com/rts-261211-240",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles"
+  },
+  {
+   "name": "Pastel Grey",
+   "brand": "YOLO Mahjong",
+   "fym": "www.yolomahjong.com/pastel-grey-mahjong-mat-shipped-rolled",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "img": "assets/albums/leftout/classic-teal/yolo-mahjong-pastel-grey.jpg"
+  },
+  {
+   "name": "Canto Salvia | Ready to Ship",
+   "brand": "Mahjong by SI",
+   "fym": "mahjongbysi.com/west-coast-wc261211013",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles"
+  },
+  {
+   "name": "Peony Keepsake",
+   "brand": "Mahjong by SI",
+   "fym": "www.mahjongbysi.com/peony-salon-keepsake-mahjong-mat",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "img": "assets/albums/leftout/classic-teal/mahjong-by-si-peony-keepsake.jpg"
+  },
+  {
+   "name": "Seafoam Scallops",
+   "brand": "Piper Chase Studios",
+   "fym": "www.etsy.com/listing/4553271877/seafoam-scallops",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "img": "assets/albums/leftout/classic-teal/piper-chase-studios-seafoam-scallops.jpg"
+  },
+  {
+   "name": "Blue Diamond Trellis",
+   "brand": "Piper Chase Studios",
+   "fym": "www.etsy.com/listing/4543175782/blue-diamond-trellis",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "img": "assets/albums/leftout/classic-teal/piper-chase-studios-blue-diamond-trellis.jpg"
+  },
+  {
+   "name": "Mahjong by SI™ Arctic Alpenglow Mahjong Mat | 33″ | Ready to Ship",
+   "brand": "Mahjong by SI",
+   "fym": "mahjongbysi.com/rts-261211-193",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles"
+  },
+  {
+   "name": "Mahjong by SI™ Timeless Taupe Mahjong Mat | Ready to Ship",
+   "brand": "Mahjong by SI",
+   "fym": "mahjongbysi.com/west-coast-wc261211115",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles"
+  },
+  {
+   "name": "Green Menagerie Toile",
+   "brand": "Mahj & Moon",
+   "fym": "mahjandmoon.com/green-menagerie-toile-mahjong-mat",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "img": "assets/albums/leftout/classic-teal/mahj-moon-green-menagerie-toile.jpg"
+  },
+  {
+   "name": "Green Folk Diamond",
+   "brand": "Piper Chase Studios",
+   "fym": "www.etsy.com/listing/4542461531/green-folk-diamond",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "img": "assets/albums/leftout/classic-teal/piper-chase-studios-green-folk-diamond.jpg"
+  },
+  {
+   "name": "Monogram Crest",
+   "brand": "Piper Chase Studios",
+   "fym": "www.etsy.com/listing/4569362054/monogram-crest",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "img": "assets/albums/leftout/classic-teal/piper-chase-studios-monogram-crest.jpg"
+  },
+  {
+   "name": "Blue Floral Bird American",
+   "brand": "Mahj & Moon",
+   "fym": "mahjandmoon.com/blue-floral-bird-american-mahjong-mat",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "img": "assets/albums/leftout/classic-teal/mahj-moon-blue-floral-bird-american.jpg"
+  },
+  {
+   "name": "In Full Bloom (Oh My Mahjong x Tuckernuck)",
+   "brand": "Tuckernuck",
+   "fym": "tnuck.com/in-full-bloom-mat-in-tube",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "img": "assets/albums/leftout/classic-teal/tuckernuck-in-full-bloom-oh-my-mahjong-x-tuckernuck.jpg"
+  },
+  {
+   "name": "Pink Winter Village",
+   "brand": "Amazon",
+   "fym": "www.amazon.com/dp/B0H82R6CKQ",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "img": "assets/albums/leftout/classic-teal/amazon-pink-winter-village.jpg"
+  },
+  {
+   "name": "Palm Beach",
+   "brand": "Wren Mats",
+   "fym": "alb2:wren-mats-palm-beach",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "img": "assets/albums/leftout/classic-teal/wren-mats-palm-beach.jpg"
+  },
+  {
+   "name": "Pretty Plates | Ready to Ship",
+   "brand": "Mahjong by SI",
+   "fym": "mahjongbysi.com/rts-261211-283",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles"
+  },
+  {
+   "name": "The Maison Ribbon",
+   "brand": "Maison Mahj",
+   "fym": "maisonmahj.com/the-maison-ribbon-mat",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "img": "assets/albums/leftout/classic-teal/maison-mahj-the-maison-ribbon.jpg"
+  },
+  {
+   "name": "Stamps",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/travel-stamps-mahjong-mat",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "img": "assets/albums/leftout/classic-teal/let-s-be-besties-stamps.jpg"
+  },
+  {
+   "name": "Garden Glow Mat - Turquoise",
+   "brand": "Bespoke Mahjong",
+   "fym": "www.bespokemahjong.com/preorder-garden-glow-mat-turquoise",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "img": "assets/albums/leftout/classic-teal/bespoke-mahjong-garden-glow-mat-turquoise.jpg"
+  },
+  {
+   "name": "Vintage Floral Gingham",
+   "brand": "Mahj & Moon",
+   "fym": "mahjandmoon.com/vintage-floral-gingham-mahjong-mat",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "img": "assets/albums/leftout/classic-teal/mahj-moon-vintage-floral-gingham.jpg"
+  },
+  {
+   "name": "Mahjong by SI™ Bandana Social Sunday Morning Mahjong Mat | Ready to Ship",
+   "brand": "Mahjong by SI",
+   "fym": "mahjongbysi.com/west-coast-wc261211262",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles"
+  },
+  {
+   "name": "Vintage Garden Floral",
+   "brand": "Mahj & Moon",
+   "fym": "mahjandmoon.com/vintage-garden-floral-mahjong-mat",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "img": "assets/albums/leftout/classic-teal/mahj-moon-vintage-garden-floral.jpg"
+  },
+  {
+   "name": "Day Dreamer (Blue and Green)",
+   "brand": "Betty June & Jeannette",
+   "fym": "www.etsy.com/listing/4568403187/day-dreamer-blue-and-green",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "img": "assets/albums/leftout/classic-teal/betty-june-jeannette-day-dreamer-blue-and-green.jpg"
+  },
+  {
+   "name": "Poppy (Green)",
+   "brand": "Betty June & Jeannette",
+   "fym": "www.etsy.com/listing/4485280508/poppy-green",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "img": "assets/albums/leftout/classic-teal/betty-june-jeannette-poppy-green.jpg"
+  },
+  {
+   "name": "Red Vintage Antique · Floral Print",
+   "brand": "Sweet Jojo Mahjong",
+   "fym": "sweetjojomahjong.com/red-vintage-antique-collection-floral-print-mahjong-mat-for-table-shipped-rolled",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "img": "assets/albums/leftout/classic-teal/sweet-jojo-mahjong-red-vintage-antique-floral-print.jpg"
+  },
+  {
+   "name": "Pondside Bloom Ripple",
+   "brand": "Luna EK Studio",
+   "fym": "www.etsy.com/listing/4530808773/mahjong-mat-non-slip-tabletop-mat",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "img": "assets/albums/leftout/classic-teal/luna-ek-studio-pondside-bloom-ripple.jpg"
+  },
+  {
+   "name": "Mahjong by SI™ The Marquee Mahjong Mat | Ready to Ship",
+   "brand": "Mahjong by SI",
+   "fym": "mahjongbysi.com/rts-261211-258",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles"
+  },
+  {
+   "name": "Benjamin",
+   "brand": "Betty June & Jeannette",
+   "fym": "www.etsy.com/listing/4527676776/the-benjamin-mahjong-mat",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "img": "assets/albums/leftout/classic-teal/betty-june-jeannette-benjamin.jpg"
+  },
+  {
+   "name": "Spring Pond Dream",
+   "brand": "Luna EK Studio",
+   "fym": "www.etsy.com/listing/4557223507/mahjong-mat-non-slip-tabletop-mat-home",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "img": "assets/albums/leftout/classic-teal/luna-ek-studio-spring-pond-dream.jpg"
+  },
+  {
+   "name": "Azulejo Celeste | Ready to Ship",
+   "brand": "Mahjong by SI",
+   "fym": "mahjongbysi.com/rts-261211-204",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles"
+  },
+  {
+   "name": "Mahjong by SI™ Victorian Tea Party Mahjong Mat | Ready to Ship",
+   "brand": "Mahjong by SI",
+   "fym": "mahjongbysi.com/rts-261211-207",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles"
+  },
+  {
+   "name": "Vintage Floral Pink",
+   "brand": "Mahj & Moon",
+   "fym": "www.etsy.com/listing/4575845329/vintage-floral-pink-mahjong-mat",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "img": "assets/albums/leftout/classic-teal/mahj-moon-vintage-floral-pink.jpg"
+  },
+  {
+   "name": "Shady Lady Umbrella Mat - Cabana Stripe Ocean",
+   "brand": "Mahj & Vine",
+   "fym": "mahjandvine.com/pre-order-chinoiserie-elephant",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "img": "assets/albums/leftout/classic-teal/mahj-vine-shady-lady-umbrella-mat-cabana-stripe-ocean.jpg"
+  },
+  {
+   "name": "Navy Sky Mint Gator Skin",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/navy-sky-mint-gator-skin-neoprene-mahjong-mat",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "img": "assets/albums/leftout/classic-teal/let-s-be-besties-navy-sky-mint-gator-skin.jpg"
+  },
+  {
+   "name": "Carson Vintage",
+   "brand": "Ozark Mahjongg",
+   "fym": "alb2:ozark-mah-jongg-carson-vintage",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "img": "assets/albums/leftout/classic-teal/ozark-mahjongg-carson-vintage.jpg"
+  },
+  {
+   "name": "LSF Fleur Mahjong Mat",
+   "brand": "Oh My Mahjong",
+   "fym": "ohmymahjong.com/loveshackfancy-fleur-mahjong-mat",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles"
+  },
+  {
+   "name": "The Chalet",
+   "brand": "Maison Mahj",
+   "fym": "maisonmahj.com/the-chalet-mat",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "img": "assets/albums/leftout/classic-teal/maison-mahj-the-chalet.jpg"
+  },
+  {
+   "name": "Pink Damask American",
+   "brand": "Mahj & Moon",
+   "fym": "mahjandmoon.com/pink-damask-american-mahjong-mat",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "img": "assets/albums/leftout/classic-teal/mahj-moon-pink-damask-american.jpg"
+  },
+  {
+   "name": "Taupe Vintage Paradise",
+   "brand": "Sweet Jojo Mahjong",
+   "fym": "sweetjojomahjong.com/taupe-vintage-paradise-collection-mahjong-mat-for-table-shipped-rolled",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "img": "assets/albums/leftout/classic-teal/sweet-jojo-mahjong-taupe-vintage-paradise.jpg"
+  },
+  {
+   "name": "Red Vintage Antique",
+   "brand": "Sweet Jojo Mahjong",
+   "fym": "sweetjojomahjong.com/red-vintage-antique-collection-mahjong-mat-for-table-shipped-rolled",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "img": "assets/albums/leftout/classic-teal/sweet-jojo-mahjong-red-vintage-antique.jpg"
+  },
+  {
+   "name": "Trent Celadon",
+   "brand": "Ozark Mahjongg",
+   "fym": "ozarkmahjong.com/trent-celadon-mahjong-mat",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "img": "assets/albums/leftout/classic-teal/ozark-mahjongg-trent-celadon.jpg"
+  },
+  {
+   "name": "Vintage Twinkle Double Sided",
+   "brand": "Waiting On Martha",
+   "fym": "waitingonmarthahome.com/vintage-twinkle-double-sided-mahjong-mat-pre-order",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "img": "assets/albums/leftout/classic-teal/waiting-on-martha-vintage-twinkle-double-sided.jpg"
+  },
+  {
+   "name": "Pink and Green",
+   "brand": "Betty June & Jeannette",
+   "fym": "www.etsy.com/listing/4383698440/pink-and-green",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "img": "assets/albums/leftout/classic-teal/betty-june-jeannette-pink-and-green.jpg"
+  },
+  {
+   "name": "Hot Tips – Vintage Blooms",
+   "brand": "Peace Love Mahjong",
+   "fym": "peacelovemahjong.com/mahjong-mats-hot-tips?v=52799151112484",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "img": "assets/albums/leftout/classic-teal/peace-love-mahjong-hot-tips-vintage-blooms.jpg"
+  },
+  {
+   "name": "Italian Piazza",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/italian-piazza-lillian-claire-designs-artist-mahjong-mat",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "img": "assets/albums/leftout/classic-teal/let-s-be-besties-italian-piazza.jpg"
+  },
+  {
+   "name": "Vintage Noel",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/vintage-noel-leatherette-mahjong-mat",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "img": "assets/albums/leftout/classic-teal/let-s-be-besties-vintage-noel.jpg"
+  },
+  {
+   "name": "Pink Hummingbird",
+   "brand": "AussieHannaGift",
+   "fym": "www.etsy.com/listing/4541531978/pink-hummingbird-mahjong-mat-with",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "img": "assets/albums/leftout/classic-teal/aussiehannagift-pink-hummingbird.jpg"
+  },
+  {
+   "name": "Pink Calico",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/pink-calico-lillian-claire-designs-artist-mahjong-mat",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "img": "assets/albums/leftout/classic-teal/let-s-be-besties-pink-calico.jpg"
+  },
+  {
+   "name": "Fifth Ave",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/fifth-ave-lillian-claire-designs-artist-mahjong-mat",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "img": "assets/albums/leftout/classic-teal/let-s-be-besties-fifth-ave.jpg"
+  },
+  {
+   "name": "Vintage Floral Mat",
+   "brand": "Bespoke Mahjong",
+   "fym": "www.bespokemahjong.com/cheetah-couture-instructional-mat-copy",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "img": "assets/albums/leftout/classic-teal/bespoke-mahjong-vintage-floral-mat.jpg"
+  },
+  {
+   "name": "Gold",
+   "brand": "Mahjong Register",
+   "fym": "mahjongregister.com/pre-order-gold-leatherette-mahjong-mat-33-x-33-estimated-ship-oct-9th-copy",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "img": "assets/albums/leftout/classic-teal/mahjong-register-gold.jpg"
+  },
+  {
+   "name": "Vintage Boho Reindeer",
+   "brand": "Amazon",
+   "fym": "www.amazon.com/dp/B0HG532FPS",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "img": "assets/albums/leftout/classic-teal/amazon-vintage-boho-reindeer.jpg"
+  },
+  {
+   "name": "Vintage Oxblood Leather",
+   "brand": "Mahjong by SI",
+   "fym": "mahjongco.com/mahjong-mat-vintage-oxblood-leather-sclp",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or the colours fight the tiles",
+   "img": "assets/albums/leftout/classic-teal/mahjong-by-si-vintage-oxblood-leather.jpg"
+  },
+  {
+   "name": "Color Wave – Pink Center- Blue Scallop",
+   "brand": "My Fair Mahjong",
+   "fym": "myfairmahjong.com/standard-mahjong-mats?v=48312719769911",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/my-fair-mahjong-color-wave-pink-center-blue-scallop.jpg"
+  },
+  {
+   "name": "Coral Stripe",
+   "brand": "Wren Mats",
+   "fym": "www.wrenmats.com/i18cdm49yz6l87cyxjoqfcwilfjn8o",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/wren-mats-coral-stripe.jpg"
+  },
+  {
+   "name": "Merriment",
+   "brand": "Oh My Mahjong",
+   "fym": "www.ohmymahjong.com/merriment-mat-in-tube",
+   "why": "Holiday mat that does not suit this set.",
+   "img": "assets/albums/leftout/classic-teal/oh-my-mahjong-merriment.jpg"
+  },
+  {
+   "name": "Birthday",
+   "brand": "Hip Hip Mahjong",
+   "fym": "www.hiphipmahjong.com/birthday-mahjong-mat",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/hip-hip-mahjong-birthday.jpg"
+  },
+  {
+   "name": "Penelope",
+   "brand": "Oh My Mahjong",
+   "fym": "www.ohmymahjong.com/penelope-mat-in-tube",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/oh-my-mahjong-penelope.jpg"
+  },
+  {
+   "name": "Blooming Besties",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/blooming-besties-mahjong-mat",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/let-s-be-besties-blooming-besties.jpg"
+  },
+  {
+   "name": "Turtles in Paradise Pink",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/pink-turtles-in-paradise-beachymahj-artist-mahjong-mat",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/let-s-be-besties-turtles-in-paradise-pink.jpg"
+  },
+  {
+   "name": "Palm Beach Pink Cabana Blue",
+   "brand": "Anders Ruff",
+   "fym": "shop.andersruff.com/palm-beach-pink-cabana-blue-mahjong-mat",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/anders-ruff-palm-beach-pink-cabana-blue.jpg"
+  },
+  {
+   "name": "Candy Crackers",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/lillian-claire-designs-10",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/let-s-be-besties-candy-crackers.jpg"
+  },
+  {
+   "name": "Citrus Sherbet",
+   "brand": "Peace Love Mahjong",
+   "fym": "peacelovemahjong.com/mahjong-mats-flowers?v=52799162384676",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/peace-love-mahjong-citrus-sherbet.jpg"
+  },
+  {
+   "name": "Tropical Hibiscus",
+   "brand": "Mahj & Moon",
+   "fym": "mahjandmoon.com/tropical-hibiscus-mahjong-mat-pink-blue-palm-print-mahjong-mat",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/mahj-moon-tropical-hibiscus.jpg"
+  },
+  {
+   "name": "Electric Bloom",
+   "brand": "Bougie Mahjong",
+   "fym": "bougiemahjong.com/electric-bloom-mahjong-mat",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/bougie-mahjong-electric-bloom.jpg"
+  },
+  {
+   "name": "Oopsy Daisy",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/oopsy-daisy-lillian-claire-designs-mahjong-mat",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/let-s-be-besties-oopsy-daisy.jpg"
+  },
+  {
+   "name": "Electric ZigZag",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/electric-zigzag-mahjong-mat",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/let-s-be-besties-electric-zigzag.jpg"
+  },
+  {
+   "name": "Tropical Travels",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/tropical-travels-neoprene-mahjong-mat",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/let-s-be-besties-tropical-travels.jpg"
+  },
+  {
+   "name": "Chinoiserie Elephant with Pagodas",
+   "brand": "Sophie Clima",
+   "fym": "www.etsy.com/listing/4530894010/preppy-chinoiserie-elephant-mahjong-mat",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/sophie-clima-chinoiserie-elephant-with-pagodas.jpg"
+  },
+  {
+   "name": "Plaid - Pink Cabana",
+   "brand": "Peace Love Mahjong",
+   "fym": "peacelovemahjong.com/mahjong-mats-plaid-striped?v=52798578950436",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/peace-love-mahjong-plaid-pink-cabana.jpg"
+  },
+  {
+   "name": "Reversible Vegan Leather – Bight Pink & Purple",
+   "brand": "Charleston Mahjong Club",
+   "fym": "www.charlestonmahjongclub.com/vegan-leather-reversible-game-mat?v=50377156297009",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/charleston-mahjong-club-reversible-vegan-leather-bight-pink-purple.jpg"
+  },
+  {
+   "name": "Playing For Keeps",
+   "brand": "Mahj Mood",
+   "fym": "mahjmood.com/playing-for-keeps-mat",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/mahj-mood-playing-for-keeps.jpg"
+  },
+  {
+   "name": "Merlot Stained Glass",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/merlot-stained-glass-mahjong-mat",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/let-s-be-besties-merlot-stained-glass.jpg"
+  },
+  {
+   "name": "Vibrant Symphony",
+   "brand": "House of Hearts Studio",
+   "fym": "houseofheartsstudio.com/vibrant-symphony-mahjong-mat-full-table-size",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/house-of-hearts-studio-vibrant-symphony.jpg"
+  },
+  {
+   "name": "Festival Bloom",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/festival-bloom-neoprene-mahjong-mat",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/let-s-be-besties-festival-bloom.jpg"
+  },
+  {
+   "name": "Sweet Marie (retired)",
+   "brand": "Oh My Mahjong",
+   "fym": "alb:glitterville:Sweet Marie",
+   "why": "Retired mat.",
+   "img": "assets/albums/leftout/classic-teal/oh-my-mahjong-sweet-marie-retired.jpg"
+  },
+  {
+   "name": "Ski Club Mat- Red Sweater Border",
+   "brand": "Charleston Mahjong Club",
+   "fym": "www.charlestonmahjongclub.com/new-ski-mat-with-red-sweater-border-and-toilet-pattern",
+   "why": "Holiday mat that does not suit this set.",
+   "img": "assets/albums/leftout/classic-teal/charleston-mahjong-club-ski-club-mat-red-sweater-border.jpg"
+  },
+  {
+   "name": "Deco Dragon (Mulberry)",
+   "brand": "Bam Bird Boutique",
+   "fym": "www.bambirdboutique.com/deco-neoprene-mahjong-mat-copy-2?v=67663098347829",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/bam-bird-boutique-deco-dragon-mulberry.jpg"
+  },
+  {
+   "name": "Pink Paloma",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/pink-paloma-mahjong-mat",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/let-s-be-besties-pink-paloma.jpg"
+  },
+  {
+   "name": "Plaid Neoprene – Pink on Pink",
+   "brand": "Bam Bird Boutique",
+   "fym": "www.bambirdboutique.com/plaid-neoprene-mahjong-mat?v=67963728199989",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/bam-bird-boutique-plaid-neoprene-pink-on-pink.jpg"
+  },
+  {
+   "name": "Envolée",
+   "brand": "Oh My Mahjong",
+   "fym": "www.ohmymahjong.com/envolee-mat-in-tube",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/oh-my-mahjong-envol-e.jpg"
+  },
+  {
+   "name": "Prism Pink",
+   "brand": "My Fair Mahjong",
+   "fym": "myfairmahjong.com/mahjong-mat-prism-33-x-33?v=50899700351287",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/my-fair-mahjong-prism-pink.jpg"
+  },
+  {
+   "name": "Scandinavian Floral",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/scandinavian-floral-neoprene-mahjong-mat",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/let-s-be-besties-scandinavian-floral.jpg"
+  },
+  {
+   "name": "The Rue de Paris",
+   "brand": "Maison Mahj",
+   "fym": "maisonmahj.com/the-paris-mat-rue-de-paris-edition",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/maison-mahj-the-rue-de-paris.jpg"
+  },
+  {
+   "name": "East Meets West – Magenta",
+   "brand": "Bam Bird Boutique",
+   "fym": "www.bambirdboutique.com/east-meets-west-neoprene-mat?v=49857170735413",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/bam-bird-boutique-east-meets-west-magenta.jpg"
+  },
+  {
+   "name": "East Meets West – Sky blue",
+   "brand": "Bam Bird Boutique",
+   "fym": "www.bambirdboutique.com/east-meets-west-neoprene-mat?v=49857170669877",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/bam-bird-boutique-east-meets-west-sky-blue.jpg"
+  },
+  {
+   "name": "Let's Be Refined! – Soft Blue",
+   "brand": "Let's Mahj On",
+   "fym": "www.letsmahj-on.com/lets-be-refined-mahjong-mats?v=47969268465769",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/let-s-mahj-on-let-s-be-refined-soft-blue.jpg"
+  },
+  {
+   "name": "Pink Amahj",
+   "brand": "Amahj",
+   "fym": "amahjline.com/pink-amahj-game-mat-copy",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/amahj-pink-amahj.jpg"
+  },
+  {
+   "name": "Rainbow Border",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/rainbow-border-neoprene-mahjong-mat",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/let-s-be-besties-rainbow-border.jpg"
+  },
+  {
+   "name": "Custom Monogrammed Preppy",
+   "brand": "Sophie Clima",
+   "fym": "www.etsy.com/listing/4596818529/custom-monogrammed-mahjong-mat-preppy",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/sophie-clima-custom-monogrammed-preppy.jpg"
+  },
+  {
+   "name": "Pink Reef",
+   "brand": "Bougie Mahjong",
+   "fym": "bougiemahjong.com/pink-reef-mahjong-mat",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/bougie-mahjong-pink-reef.jpg"
+  },
+  {
+   "name": "Aloha",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/aloha-neoprene-mahjong-mat",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/let-s-be-besties-aloha.jpg"
+  },
+  {
+   "name": "La Fete (retired)",
+   "brand": "Oh My Mahjong",
+   "fym": "alb:la-fete:La Fete",
+   "why": "Retired mat.",
+   "img": "assets/albums/leftout/classic-teal/oh-my-mahjong-la-fete-retired.jpg"
+  },
+  {
+   "name": "Bejeweled Blooms",
+   "brand": "Peace Love Mahjong",
+   "fym": "peacelovemahjong.com/mahjong-mats-flowers?v=52799162351908",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/peace-love-mahjong-bejeweled-blooms.jpg"
+  },
+  {
+   "name": "Hot Pink Crocodile",
+   "brand": "YOLO Mahjong",
+   "fym": "www.yolomahjong.com/mahjong-mat-31-5x31-5-ship-folded-4",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/yolo-mahjong-hot-pink-crocodile.jpg"
+  },
+  {
+   "name": "Wildly Starstruck",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/wildly-starstruck-mahjong-mat",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/let-s-be-besties-wildly-starstruck.jpg"
+  },
+  {
+   "name": "Tropical Pop",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/tropical-pop-neoprene-mahjong-mat",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/let-s-be-besties-tropical-pop.jpg"
+  },
+  {
+   "name": "Serengeti (retired)",
+   "brand": "Oh My Mahjong",
+   "fym": "alb:amara:Serengeti",
+   "why": "Retired mat.",
+   "img": "assets/albums/leftout/classic-teal/oh-my-mahjong-serengeti-retired.jpg"
+  },
+  {
+   "name": "Palm Blush",
+   "brand": "Bougie Mahjong",
+   "fym": "bougiemahjong.com/palm-blush-mahjong-mat",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/bougie-mahjong-palm-blush.jpg"
+  },
+  {
+   "name": "Zen Glow (retired)",
+   "brand": "Oh My Mahjong",
+   "fym": "alb:amara:Zen Glow",
+   "why": "Retired mat.",
+   "img": "assets/albums/leftout/classic-teal/oh-my-mahjong-zen-glow-retired.jpg"
+  },
+  {
+   "name": "Fair Isle Pink Snowflakes",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/fair-isle-pink-snowflakes-mahjong-mat",
+   "why": "Holiday mat that does not suit this set.",
+   "img": "assets/albums/leftout/classic-teal/let-s-be-besties-fair-isle-pink-snowflakes.jpg"
+  },
+  {
+   "name": "French Blue Cherries",
+   "brand": "Peace Love Mahjong",
+   "fym": "peacelovemahjong.com/mahjong-mats-patterns?v=52799368167716",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/peace-love-mahjong-french-blue-cherries.jpg"
+  },
+  {
+   "name": "Paisley Jubilee Premium",
+   "brand": "Mahjong Register",
+   "fym": "mahjongregister.com/peach-spotted-cheetah-in-bloom-premium-mahjong-mat-33-copy",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/mahjong-register-paisley-jubilee-premium.jpg"
+  },
+  {
+   "name": "Coastal Charm",
+   "brand": "Anders Ruff",
+   "fym": "shop.andersruff.com/coastal-charm-mahjong-mat",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/anders-ruff-coastal-charm.jpg"
+  },
+  {
+   "name": "Hot Tips – Cabana Crush",
+   "brand": "Peace Love Mahjong",
+   "fym": "peacelovemahjong.com/mahjong-mats-hot-tips?v=52799151079716",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/peace-love-mahjong-hot-tips-cabana-crush.jpg"
+  },
+  {
+   "name": "Folk Garden",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/folk-garden-neoprene-mahjong-mat",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/let-s-be-besties-folk-garden.jpg"
+  },
+  {
+   "name": "Green and Blue",
+   "brand": "Wren Mats",
+   "fym": "www.wrenmats.com/o38vd0wgy28795bx3627e56suycza9",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/wren-mats-green-and-blue.jpg"
+  },
+  {
+   "name": "Sugarplum",
+   "brand": "Oh My Mahjong",
+   "fym": "www.ohmymahjong.com/sugarplum-mat",
+   "why": "Holiday mat that does not suit this set.",
+   "img": "assets/albums/leftout/classic-teal/oh-my-mahjong-sugarplum.jpg"
+  },
+  {
+   "name": "Signature Logo Mat – Bright Pink",
+   "brand": "Let's Mahj On",
+   "fym": "www.letsmahj-on.com/signature-logo-mat?v=42014260985961",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/let-s-mahj-on-signature-logo-mat-bright-pink.jpg"
+  },
+  {
+   "name": "Border – Dark Pink",
+   "brand": "Peace Love Mahjong",
+   "fym": "peacelovemahjong.com/mahjong-mats-solid-borders?v=52799717769508",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/peace-love-mahjong-border-dark-pink.jpg"
+  },
+  {
+   "name": "Lover Era – Pink",
+   "brand": "Peace Love Mahjong",
+   "fym": "peacelovemahjong.com/mahjong-mats-patterns?v=52799194005796",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/peace-love-mahjong-lover-era-pink.jpg"
+  },
+  {
+   "name": "Cheyenne's Web",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/cheyennes-web-lillian-claire-designs-artist-mahjong-mat",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/let-s-be-besties-cheyenne-s-web.jpg"
+  },
+  {
+   "name": "Scalloped Blue and Green",
+   "brand": "YOLO Mahjong",
+   "fym": "www.yolomahjong.com/scalloped-blue-green-mahjong-mat",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/yolo-mahjong-scalloped-blue-and-green.jpg"
+  },
+  {
+   "name": "Border – Aqua",
+   "brand": "Peace Love Mahjong",
+   "fym": "peacelovemahjong.com/mahjong-mats-solid-borders?v=52799717736740",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/peace-love-mahjong-border-aqua.jpg"
+  },
+  {
+   "name": "Winter Berry Evergreen",
+   "brand": "Amazon",
+   "fym": "www.amazon.com/dp/B0FQJBYPDZ",
+   "why": "Holiday mat that does not suit this set.",
+   "img": "assets/albums/leftout/classic-teal/amazon-winter-berry-evergreen.jpg"
+  },
+  {
+   "name": "Apres Skiing in Teal with Skiers",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/apres-skiing-in-teal-with-skiers-mahjong-mat",
+   "why": "Holiday mat that does not suit this set.",
+   "img": "assets/albums/leftout/classic-teal/let-s-be-besties-apres-skiing-in-teal-with-skiers.jpg"
+  },
+  {
+   "name": "Bandit - Poppy Red",
+   "brand": "Miss Mahjong",
+   "fym": "missmahjong.com/bandit-mahjong-playing-mat-poppy-red",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/miss-mahjong-bandit-poppy-red.jpg"
+  },
+  {
+   "name": "Apres Skiing in Teal",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/apres-skiing-in-teal-mahjong-mat",
+   "why": "Holiday mat that does not suit this set.",
+   "img": "assets/albums/leftout/classic-teal/let-s-be-besties-apres-skiing-in-teal.jpg"
+  },
+  {
+   "name": "Zodiac Sagittarius",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/zodiac-sagittarius-lillian-claire-designs-artist-mahjong-mat",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/let-s-be-besties-zodiac-sagittarius.jpg"
+  },
+  {
+   "name": "Crimson & Black Paisley",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/crimson-black-paisley-neoprene-mahjong-mat",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/let-s-be-besties-crimson-black-paisley.jpg"
+  },
+  {
+   "name": "Zodiac Taurus",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/zodiac-taurus-lillian-claire-designs-artist-mahjong-mat",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/let-s-be-besties-zodiac-taurus.jpg"
+  },
+  {
+   "name": "Zodiac Pisces",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/zodiac-pisces-lillian-claire-designs",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/let-s-be-besties-zodiac-pisces.jpg"
+  },
+  {
+   "name": "Zodiac Cancer",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/zodiac-cancer-lillian-claire-designs-artist-mahjong-mat",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/let-s-be-besties-zodiac-cancer.jpg"
+  },
+  {
+   "name": "Zodiac Aries",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/zodiac-aries-lillian-claire-designs-artist-mahjong-mat",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/let-s-be-besties-zodiac-aries.jpg"
+  },
+  {
+   "name": "Zodiac Capricorn",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/zodiac-capricorn-lillian-claire-designs-artist-mahjong-mat",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/let-s-be-besties-zodiac-capricorn.jpg"
+  },
+  {
+   "name": "Zodiac Leo",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/zodiac-leo-lillian-claire-designs-artist-mahjong-mat",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/let-s-be-besties-zodiac-leo.jpg"
+  },
+  {
+   "name": "Zodiac Virgo",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/zodiac-virgo-lillian-claire-designs-artist-mahjong-mat",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/let-s-be-besties-zodiac-virgo.jpg"
+  },
+  {
+   "name": "Zodiac Aquarius",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/zodiac-aquarius-lillian-claire-designs-mahjong-mat",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/let-s-be-besties-zodiac-aquarius.jpg"
+  },
+  {
+   "name": "Girl Talk (Side B: Starburst)",
+   "brand": "Bespoke Mahjong",
+   "fym": "www.bespokemahjong.com/double-the-fun-pop-art-mat#side-b",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/bespoke-mahjong-girl-talk-side-b-starburst.jpg"
+  },
+  {
+   "name": "Zodiac Scorpio",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/zodiac-scorpio-lillian-claire-designs",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/let-s-be-besties-zodiac-scorpio.jpg"
+  },
+  {
+   "name": "Zodiac Libra",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/zodiac-libra-lillian-claire-designs-artist-mahjong-mat",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/let-s-be-besties-zodiac-libra.jpg"
+  },
+  {
+   "name": "Zodiac Gemini",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/zodiac-gemini-lillian-claire-designs-mahjong-mat",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/let-s-be-besties-zodiac-gemini.jpg"
+  },
+  {
+   "name": "Gingham - Americana",
+   "brand": "Miss Mahjong",
+   "fym": "missmahjong.com/gingham-americana-mahjong-playing-mat",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/miss-mahjong-gingham-americana.jpg"
+  },
+  {
+   "name": "Year of the Horse Mat - Bubblegum (Side A: Pink)",
+   "brand": "Bespoke Mahjong",
+   "fym": "www.bespokemahjong.com/preorder-double-sided-mat-double-the-fun-year-of-the-horse-mat-harlequin-copy",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/bespoke-mahjong-year-of-the-horse-mat-bubblegum-side-a-pink.jpg"
+  },
+  {
+   "name": "Green Apres Skiing with Skiers",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/green-apres-skiing-in-teal-with-skiers-mahjong-mat",
+   "why": "Holiday mat that does not suit this set.",
+   "img": "assets/albums/leftout/classic-teal/let-s-be-besties-green-apres-skiing-with-skiers.jpg"
+  },
+  {
+   "name": "Light Blue Hanukkah Star",
+   "brand": "Amazon",
+   "fym": "www.amazon.com/dp/B0G1LV2VZ9",
+   "why": "Holiday mat that does not suit this set.",
+   "img": "assets/albums/leftout/classic-teal/amazon-light-blue-hanukkah-star.jpg"
+  },
+  {
+   "name": "Grateful Dead x Bespoke Mahjong Dancing Bears (Side B: Pink)",
+   "brand": "Bespoke Mahjong",
+   "fym": "www.bespokemahjong.com/double-sided-mat-double-the-fun-bespoke-x-corey-paige-electric-love-mat-copy#side-b",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/bespoke-mahjong-grateful-dead-x-bespoke-mahjong-dancing-bears-side-b-pink.jpg"
+  },
+  {
+   "name": "Signature Dragon Mat – Hot Pink",
+   "brand": "Let's Mahj On",
+   "fym": "www.letsmahj-on.com/signature-dragon-mat?v=42014242865257",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/let-s-mahj-on-signature-dragon-mat-hot-pink.jpg"
+  },
+  {
+   "name": "Flutter for a Cause",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/flutter-for-a-cause-mahjong-mat-charity-donation-included",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/let-s-be-besties-flutter-for-a-cause.jpg"
+  },
+  {
+   "name": "Peppermint Wishes",
+   "brand": "My Fair Mahjong",
+   "fym": "myfairmahjong.com/mahjong-mat-peppermint-wishes",
+   "why": "Holiday mat that does not suit this set.",
+   "img": "assets/albums/leftout/classic-teal/my-fair-mahjong-peppermint-wishes.jpg"
+  },
+  {
+   "name": "Multi Hearts",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/multi-hearts-mahjong-mat",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/let-s-be-besties-multi-hearts.jpg"
+  },
+  {
+   "name": "Island",
+   "brand": "Royal Mahjong Society",
+   "fym": "theroyalmahjongsociety.com/island-mahjong-mat",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/royal-mahjong-society-island.jpg"
+  },
+  {
+   "name": "Tied With A Bow",
+   "brand": "Peace Love Mahjong",
+   "fym": "peacelovemahjong.com/mahjong-mats-holiday?v=67570778439972",
+   "why": "Holiday mat that does not suit this set.",
+   "img": "assets/albums/leftout/classic-teal/peace-love-mahjong-tied-with-a-bow.jpg"
+  },
+  {
+   "name": "Scarlett Neoprene",
+   "brand": "Britt Mills",
+   "fym": "brittmillsdesign.com/scarlett-neoprene-mahjong-mat",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/britt-mills-scarlett-neoprene.jpg"
+  },
+  {
+   "name": "Color Wave – Blue Center- Green Scallop",
+   "brand": "My Fair Mahjong",
+   "fym": "myfairmahjong.com/standard-mahjong-mats?v=48312719868215",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/my-fair-mahjong-color-wave-blue-center-green-scallop.jpg"
+  },
+  {
+   "name": "Pink, Blue + Green",
+   "brand": "Amahj",
+   "fym": "amahjline.com/pink-green-amahj-game-mat",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/amahj-pink-blue-green.jpg"
+  },
+  {
+   "name": "The Snowfall",
+   "brand": "Maison Mahj",
+   "fym": "maisonmahj.com/the-snowfall-mat",
+   "why": "Holiday mat that does not suit this set.",
+   "img": "assets/albums/leftout/classic-teal/maison-mahj-the-snowfall.jpg"
+  },
+  {
+   "name": "Signature Dragon Mat – Light Pink",
+   "brand": "Let's Mahj On",
+   "fym": "www.letsmahj-on.com/signature-dragon-mat?v=42014242963561",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/let-s-mahj-on-signature-dragon-mat-light-pink.jpg"
+  },
+  {
+   "name": "Dusty Rose Peonies",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/dusty-rose-peonies-mahjong-mat",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/let-s-be-besties-dusty-rose-peonies.jpg"
+  },
+  {
+   "name": "Parquet Petal",
+   "brand": "My Fair Mahjong",
+   "fym": "myfairmahjong.com/mahjong-mat-parquet-petal-31-x-31",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/my-fair-mahjong-parquet-petal.jpg"
+  },
+  {
+   "name": "Neon Daze Queen",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/neon-daze-queen-neoprene-mahjong-mat",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/let-s-be-besties-neon-daze-queen.jpg"
+  },
+  {
+   "name": "Pink Christmas",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/pink-christmas-mahjong-mat",
+   "why": "Holiday mat that does not suit this set.",
+   "img": "assets/albums/leftout/classic-teal/let-s-be-besties-pink-christmas.jpg"
+  },
+  {
+   "name": "Peppermint Patty",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/peppermint-patty-lillian-claire-designs-artist-mahjong-mat",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/let-s-be-besties-peppermint-patty.jpg"
+  },
+  {
+   "name": "Mirage (retired)",
+   "brand": "Oh My Mahjong",
+   "fym": "alb:amara:Mirage",
+   "why": "Retired mat.",
+   "img": "assets/albums/leftout/classic-teal/oh-my-mahjong-mirage-retired.jpg"
+  },
+  {
+   "name": "Charming Blooms",
+   "brand": "Anders Ruff",
+   "fym": "shop.andersruff.com/charming-blooms-mahjong-mat",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/anders-ruff-charming-blooms.jpg"
+  },
+  {
+   "name": "Willow & Wings",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/willow-wings-neoprene-mahjong-mat",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/let-s-be-besties-willow-wings.jpg"
+  },
+  {
+   "name": "The Signature House",
+   "brand": "Maison Mahj",
+   "fym": "maisonmahj.com/the-paris-mat-la-vie-en-mahj-edition",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/maison-mahj-the-signature-house.jpg"
+  },
+  {
+   "name": "Morning Meadow",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/morning-meadow-neoprene-mahjong-mat",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/let-s-be-besties-morning-meadow.jpg"
+  },
+  {
+   "name": "Gatsby Glow",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/gatsby-glow-mahjong-mat",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/let-s-be-besties-gatsby-glow.jpg"
+  },
+  {
+   "name": "Elephant Paisley",
+   "brand": "Mahj & Moon",
+   "fym": "mahjandmoon.com/elephant-paisley-mahjong-mat",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/mahj-moon-elephant-paisley.jpg"
+  },
+  {
+   "name": "Jungle Hot Pink",
+   "brand": "Bespoke Mahjong",
+   "fym": "alb2:bespoke-mahjong-jungle-hot-pink",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/bespoke-mahjong-jungle-hot-pink.jpg"
+  },
+  {
+   "name": "Pink Pizzazz",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/pink-pizzazz-mahjong-mat",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/let-s-be-besties-pink-pizzazz.jpg"
+  },
+  {
+   "name": "Cherry Blossom Malachite",
+   "brand": "Miss Mahjong",
+   "fym": "missmahjong.com/cherry-blossom-mahjong-playing-mat-malachite",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/miss-mahjong-cherry-blossom-malachite.jpg"
+  },
+  {
+   "name": "Tasslin' Double Sided",
+   "brand": "Waiting On Martha",
+   "fym": "waitingonmarthahome.com/tasslin-double-sided-mahjong-mat-pre-order",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/waiting-on-martha-tasslin-double-sided.jpg"
+  },
+  {
+   "name": "I ❤️ Mahj Mat",
+   "brand": "Hip Hip Mahjong",
+   "fym": "www.hiphipmahjong.com/i-love-mahj-mat",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/hip-hip-mahjong-i-mahj-mat.jpg"
+  },
+  {
+   "name": "Pretty Little Christmas",
+   "brand": "Peace Love Mahjong",
+   "fym": "peacelovemahjong.com/mahjong-mats-holiday?v=67570521375012",
+   "why": "Holiday mat that does not suit this set.",
+   "img": "assets/albums/leftout/classic-teal/peace-love-mahjong-pretty-little-christmas.jpg"
+  },
+  {
+   "name": "Wild West - Americana",
+   "brand": "Miss Mahjong",
+   "fym": "missmahjong.com/wild-west-americana-mahjong-playing-mat",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/miss-mahjong-wild-west-americana.jpg"
+  },
+  {
+   "name": "Pink Black Polka Dot",
+   "brand": "YOLO Mahjong",
+   "fym": "www.yolomahjong.com/pink-black-polka-dot-square-mahjong-mat-ship-rolled-up",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/yolo-mahjong-pink-black-polka-dot.jpg"
+  },
+  {
+   "name": "Seasons Mid-Century",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/seasons-mid-century-mahjong-mat",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/let-s-be-besties-seasons-mid-century.jpg"
+  },
+  {
+   "name": "White Sailboats",
+   "brand": "Rebecca Illustrated",
+   "fym": "rebeccaillustrated.com/white-sailboats-mahjong-mat-preorder",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/rebecca-illustrated-white-sailboats.jpg"
+  },
+  {
+   "name": "Valentine Hearts American",
+   "brand": "Mahj & Moon",
+   "fym": "mahjandmoon.com/valentine-hearts-american-mahjong-mat",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/mahj-moon-valentine-hearts-american.jpg"
+  },
+  {
+   "name": "Pink Leopard",
+   "brand": "Mahj & Moon",
+   "fym": "mahjandmoon.com/pink-leopard-mahjong-mat",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/mahj-moon-pink-leopard.jpg"
+  },
+  {
+   "name": "Coastal Aqua Marble",
+   "brand": "Anders Ruff",
+   "fym": "shop.andersruff.com/coastal-aqua-marble-mahjong-mat",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/anders-ruff-coastal-aqua-marble.jpg"
+  },
+  {
+   "name": "Tropical Palm",
+   "brand": "My Fair Mahjong",
+   "fym": "myfairmahjong.com/mat-tropical-palm",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/my-fair-mahjong-tropical-palm.jpg"
+  },
+  {
+   "name": "Mid Century Pop",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/mid-century-pop-neoprene-mahjong-mat",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/let-s-be-besties-mid-century-pop.jpg"
+  },
+  {
+   "name": "Hanukkah Glow",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/hanukkah-glow-mahjong-mat",
+   "why": "Holiday mat that does not suit this set.",
+   "img": "assets/albums/leftout/classic-teal/let-s-be-besties-hanukkah-glow.jpg"
+  },
+  {
+   "name": "Signature Logo Mat – Light Blue",
+   "brand": "Let's Mahj On",
+   "fym": "www.letsmahj-on.com/signature-logo-mats?v=48095523504233",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/let-s-mahj-on-signature-logo-mat-light-blue.jpg"
+  },
+  {
+   "name": "Grateful Dead x Bespoke Mahjong Dancing Bears (Side A: Tie-Dye Swirl)",
+   "brand": "Bespoke Mahjong",
+   "fym": "www.bespokemahjong.com/double-sided-mat-double-the-fun-bespoke-x-corey-paige-electric-love-mat-copy",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/bespoke-mahjong-grateful-dead-x-bespoke-mahjong-dancing-bears-side-a-tie-dye-swirl.jpg"
+  },
+  {
+   "name": "The Cocktail Club Mat",
+   "brand": "Charleston Mahjong Club",
+   "fym": "www.charlestonmahjongclub.com/cocktail-club-neoprene-mat-w-carrying-bag",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/charleston-mahjong-club-the-cocktail-club-mat.jpg"
+  },
+  {
+   "name": "Magic Castle",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/magic-castle-mahjong-mat",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/let-s-be-besties-magic-castle.jpg"
+  },
+  {
+   "name": "Blush Burst",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/blush-burst-ohbon-studios-artist-mahjong-mat",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/let-s-be-besties-blush-burst.jpg"
+  },
+  {
+   "name": "Dopamine Rug Simple Center",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/dopamine-rug-simple-center-wanda-viola-artist-mahjong-mat",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/let-s-be-besties-dopamine-rug-simple-center.jpg"
+  },
+  {
+   "name": "Reversible Vegan Leather – Sea Foam Green & Dusty Blue",
+   "brand": "Charleston Mahjong Club",
+   "fym": "www.charlestonmahjongclub.com/vegan-leather-reversible-game-mat?v=50377156362545",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/charleston-mahjong-club-reversible-vegan-leather-sea-foam-green-dusty-blue.jpg"
+  },
+  {
+   "name": "YOTD Raspberry",
+   "brand": "Bespoke Mahjong",
+   "fym": "www.bespokemahjong.com/year-of-the-dragon-mat-white-copy",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/bespoke-mahjong-yotd-raspberry.jpg"
+  },
+  {
+   "name": "Rally in Pink",
+   "brand": "Mahj Mood",
+   "fym": "mahjmood.com/rally-in-pink-mat-four-winds-social-collab-mat-benefitting-pink-fund",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/mahj-mood-rally-in-pink.jpg"
+  },
+  {
+   "name": "Pink & Orange Tie Dye",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/pink-and-orange-tie-dye-mahjong-mat",
+   "why": "Pulled by colour; by sight the pink is too hot or the blue too different from the soft teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/classic-teal/let-s-be-besties-pink-orange-tie-dye.jpg"
+  },
+  {
+   "name": "Candy Cane Lane",
+   "brand": "Peace Love Mahjong",
+   "fym": "peacelovemahjong.com/mahjong-mats-holiday?v=67570557354276",
+   "why": "Holiday mat that does not suit this set.",
+   "img": "assets/albums/leftout/classic-teal/peace-love-mahjong-candy-cane-lane.jpg"
+  }
+ ]
+}

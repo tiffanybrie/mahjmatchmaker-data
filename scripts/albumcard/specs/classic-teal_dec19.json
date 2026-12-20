@@ -8,6 +8,42 @@
  "mats": [
   {
    "group": "picks",
+   "name": "Pink Winds",
+   "brand": "Amanda Toppe",
+   "img": "assets/albums/classic-teal/mats/amanda-toppe-pink-winds.jpg",
+   "why": "Recommended in Tiles & Tablescapes: Jessica LoPilato calls it her favourite with the Classic teal tiles.",
+   "retired": false,
+   "fym": "alb:coquette:Pink Winds",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    615,
+    616
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight",
+   "tnt": true
+  },
+  {
+   "group": "picks",
+   "name": "Pool Pawty",
+   "brand": "Let's Mahj On",
+   "img": "assets/albums/classic-teal/mats/lets-mahj-on-pool-pawty.jpg",
+   "why": "Recommended in Tiles & Tablescapes: the Rebecca Illustrated Pool Pawty design, seconded there for the teal tiles.",
+   "retired": false,
+   "fym": "letsmahj-on.com/pool-pawty-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1472,
+    1482
+   ],
+   "added": "Dec 20: Tiles & Tablescapes rec; photo from the Let's Mahj On product page (image 1), edges trimmed",
+   "tnt": true
+  },
+  {
+   "group": "picks",
    "name": "Classic – Teal",
    "brand": "Bam Bird Boutique",
    "img": "assets/albums/classic-teal/mats/bam-bird-boutique-classic-teal.jpg",
@@ -53,40 +89,6 @@
     1200,
     1197
    ]
-  },
-  {
-   "group": "picks",
-   "name": "Seabee Avenue Monstera Plant Mat",
-   "brand": "Middle & Main Mahjong",
-   "img": "assets/albums/classic-teal/mats/middle-main-mahjong-seabee-avenue-monstera-plant-mat.jpg",
-   "why": "Mint monstera leaves: a lighter shade of the backs.",
-   "retired": false,
-   "fym": "www.middleandmainmahjong.com/martha-mae-vintage-quilt-pattern-mat-copy",
-   "lowres": false,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    1197,
-    1200
-   ]
-  },
-  {
-   "group": "picks",
-   "name": "Sea Glass",
-   "brand": "Let's Be Besties",
-   "img": "assets/albums/classic-teal/mats/let-s-be-besties-sea-glass.jpg",
-   "why": "Sea glass in lavender, blue and aqua: tonal with the backs, plus the faces' lavender.",
-   "retired": false,
-   "fym": "letsbebesties.com/sea-glass-mahjong-mat-mahj-game-tabletop",
-   "lowres": false,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    2400,
-    2400
-   ],
-   "photo_src": "https://cdn.shopify.com/s/files/1/0717/6178/9088/files/6c876eaa-il_fullxfull.7656285316_k46j.jpg",
-   "photo_match_d": 0.5
   },
   {
    "group": "picks",
@@ -200,22 +202,6 @@
    "px": [
     1140,
     1167
-   ]
-  },
-  {
-   "group": "picks",
-   "name": "Boots & Bubbles – Soft Blue",
-   "brand": "Bam Bird Boutique",
-   "img": "assets/albums/classic-teal/mats/bam-bird-boutique-boots-bubbles-soft-blue.jpg",
-   "why": "Bam Bird's soft blue with white blossom corners: the faces' periwinkle.",
-   "retired": false,
-   "fym": "www.bambirdboutique.com/boots-bubbles-neoprene-mahjong-mat?v=52766508056885",
-   "lowres": true,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    320,
-    318
    ]
   },
   {
@@ -401,38 +387,6 @@
   },
   {
    "group": "picks",
-   "name": "Pink Lemonade",
-   "brand": "Mahj Mood",
-   "img": "assets/albums/classic-teal/mats/mahj-mood-pink-lemonade.jpg",
-   "why": "Pink and cream gingham: sweet and simple.",
-   "retired": false,
-   "fym": "mahjmood.com/pink-lemonade-mat",
-   "lowres": false,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    1200,
-    1200
-   ]
-  },
-  {
-   "group": "picks",
-   "name": "Vintage Rose",
-   "brand": "Mahj Squad",
-   "img": "assets/albums/classic-teal/mats/mahj-squad-vintage-rose.jpg",
-   "why": "Pale pink with a rose lattice: a vintage pink for a classic set.",
-   "retired": false,
-   "fym": "mahjsquadshop.com/vintage-rose-mahjong-mat-pink-mahj-mat-floral-neoprene-mahjongg-mat",
-   "lowres": false,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    1000,
-    1000
-   ]
-  },
-  {
-   "group": "picks",
    "name": "Sage Green Crocodile Print",
    "brand": "YOLO Mahjong",
    "img": "assets/albums/classic-teal/mats/yolo-mahjong-sage-green-crocodile-print.jpg",
@@ -533,35 +487,208 @@
   },
   {
    "group": "picks",
-   "name": "Pink Umbrella",
-   "brand": "Wren Mats",
-   "img": "assets/albums/classic-teal/mats/wren-mats-pink-umbrella.jpg",
-   "why": "Rose gingham: a warm pink check for contrast.",
+   "name": "Lovely Lavender Double-Sided",
+   "brand": "Mahjong Register",
+   "img": "assets/albums/classic-teal/mats/mahjong-register-lovely-lavender-double-sided.jpg",
+   "why": "Teal pattern with a pink centre: the back colour and the pink on the faces.",
    "retired": false,
-   "fym": "www.wrenmats.com/p9ob8cc76b42z6nqkxq8rutq17mu42",
-   "lowres": true,
+   "fym": "mahjongregister.com/colette-s-kaleidoscope-double-sided-leatherette-mahjong-mat-31-5-x-31-5-copy",
+   "lowres": false,
    "holiday": false,
    "partner": true,
    "px": [
-    540,
-    539
-   ]
+    1143,
+    1136
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
   },
   {
    "group": "picks",
-   "name": "Blue Gingham",
-   "brand": "Wren Mats",
-   "img": "assets/albums/classic-teal/mats/wren-mats-blue-gingham.jpg",
-   "why": "Tan and white gingham: neutral, lets the tiles lead.",
+   "name": "Mint Green Royal Palm",
+   "brand": "Sweet Jojo Mahjong",
+   "img": "assets/albums/classic-teal/mats/sweet-jojo-mahjong-mint-green-royal-palm.jpg",
+   "why": "Solid teal centre close to the backs, framed in soft pink.",
    "retired": false,
-   "fym": "www.wrenmats.com/blue-gingham-mat",
+   "fym": "sweetjojomahjong.com/mint-green-royal-palm-collection-mahjong-mat-for-table-shipped-rolled-copy",
    "lowres": true,
    "holiday": false,
    "partner": true,
    "px": [
-    512,
-    512
-   ]
+    639,
+    640
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
+  },
+  {
+   "group": "picks",
+   "name": "Maxine",
+   "brand": "Rebecca Illustrated",
+   "img": "assets/albums/classic-teal/mats/rebecca-illustrated-maxine.jpg",
+   "why": "Pink and teal pool scene by Rebecca Illustrated.",
+   "retired": false,
+   "fym": "rebeccaillustrated.com/maxine-mahjong-mat-preorder",
+   "lowres": true,
+   "holiday": false,
+   "partner": false,
+   "px": [
+    640,
+    617
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
+  },
+  {
+   "group": "picks",
+   "name": "Plume and Bloom",
+   "brand": "Oh My Mahjong",
+   "img": "assets/albums/classic-teal/mats/oh-my-mahjong-plume-and-bloom.jpg",
+   "why": "Pink ground with an aqua centre and birds.",
+   "retired": false,
+   "fym": "www.ohmymahjong.com/plume-and-bloom-mat-in-tube",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    636,
+    640
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
+  },
+  {
+   "group": "picks",
+   "name": "Flora Belle",
+   "brand": "Anders Ruff",
+   "img": "assets/albums/classic-teal/mats/anders-ruff-flora-belle.jpg",
+   "why": "Pink florals around a pale aqua centre.",
+   "retired": false,
+   "fym": "shop.andersruff.com/flora-belle-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1250,
+    1250
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight",
+   "photo_src": "https://cdn.shopify.com/s/files/1/0593/2200/7719/files/Mahjong-Mat-22_82a29ab6-bf0f-4d39-82fc-a08fbf211194.jpg"
+  },
+  {
+   "group": "picks",
+   "name": "Camellia Kaleidoscope",
+   "brand": "Let's Be Besties",
+   "img": "assets/albums/classic-teal/mats/let-s-be-besties-camellia-kaleidoscope.jpg",
+   "why": "Pink camellias with mint: soft and close to the tile faces.",
+   "retired": false,
+   "fym": "letsbebesties.com/camellia-kaleidoscope-ohbon-studios-artist-mahjong-mat",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    640,
+    640
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
+  },
+  {
+   "group": "picks",
+   "name": "The Pastel Deco",
+   "brand": "Bird & Bamboo",
+   "img": "assets/albums/classic-teal/mats/bird-bamboo-the-pastel-deco.jpg",
+   "why": "Pale pink with small blue deco corners: quiet, lets the teal backs stand out.",
+   "retired": false,
+   "fym": "birdandbamboo.com/the-pastel-deco-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1068,
+    999
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
+  },
+  {
+   "group": "picks",
+   "name": "Floral Scrolls",
+   "brand": "Let's Be Besties",
+   "img": "assets/albums/classic-teal/mats/let-s-be-besties-floral-scrolls.jpg",
+   "why": "Sky blue scrolls with teal line work.",
+   "retired": false,
+   "fym": "letsbebesties.com/floral-scrolls-mahjong-mat",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    640,
+    640
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
+  },
+  {
+   "group": "picks",
+   "name": "Isla",
+   "brand": "Oh My Mahjong",
+   "img": "assets/albums/classic-teal/mats/oh-my-mahjong-isla.jpg",
+   "why": "Soft blue-green peacock print, tonal with the backs.",
+   "retired": false,
+   "fym": "www.ohmymahjong.com/isla-mat-in-tube",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1200,
+    1199
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
+  },
+  {
+   "group": "picks",
+   "name": "Gingham - Teal Bloom",
+   "brand": "Peace Love Mahjong",
+   "img": "assets/albums/classic-teal/mats/peace-love-mahjong-gingham-teal-bloom.jpg",
+   "why": "Teal gingham with a pink medallion: both tile colours, kept simple.",
+   "retired": false,
+   "fym": "peacelovemahjong.com/mahjong-mats-plaid-striped?v=52798578917668",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1114,
+    1143
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
+  },
+  {
+   "group": "picks",
+   "name": "Veranda",
+   "brand": "Oh My Mahjong",
+   "img": "assets/albums/classic-teal/mats/oh-my-mahjong-veranda.jpg",
+   "why": "Aqua ground with blue fans, tonal with the backs.",
+   "retired": false,
+   "fym": "www.ohmymahjong.com/veranda-mat-in-tube",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1185,
+    1200
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
+  },
+  {
+   "group": "picks",
+   "name": "Plaid - Spring Breeze",
+   "brand": "Peace Love Mahjong",
+   "img": "assets/albums/classic-teal/mats/peace-love-mahjong-plaid-spring-breeze.jpg",
+   "why": "Pastel plaid on a teal ground the colour of the backs.",
+   "retired": false,
+   "fym": "peacelovemahjong.com/mahjong-mats-plaid-striped?v=52798578786596",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1129,
+    1156
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
   },
   {
    "group": "holiday",
