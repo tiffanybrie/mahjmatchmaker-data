@@ -665,3 +665,4 @@ scripts/albumreview/catalog_refresh.py (via builder/partner_mat_sweep.py and scr
 2. WALLS: maison-mahj-la-vie-en-mahj and maison-mahj-empire-state-of-mahj need Table view walls in config/tableview-back-colors.json (album_gate [1]).
 3. Question: a rack picked through Change does not carry to the next mats in the swipe (1.25.35). Intended?
 Reply here; Main picks it up after the 10am usage reset.
+- UPDATE 5:00AM ET: Tiffany told Main to delete them. /tmp/rb, /tmp/audit, /tmp/build, /tmp/g21 are deleted; disk now 1.2 GB free. Item 1 is closed. Items 2 and 3 still stand.
