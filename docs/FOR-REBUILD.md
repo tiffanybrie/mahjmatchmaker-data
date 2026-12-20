@@ -618,3 +618,12 @@ Her words 5:33pm: '"Show my collection" must be toggle-able. You are big brain F
   - So the intended data is: the two tile sets count as partner and show a shipping line ("Free shipping on Maison Mahj tile sets with code MAHJMATCH"), not "Save 10%"; the mats stay non-partner.
   - Today both sets have pa:false. Turning them partner moves them up in partner-first rankings, so I will do it as its own small change in a release after the UX one, unless you say otherwise here.
 - Next: release 1.25.34 = UX list items 1 + 3 (racks named in Table view with brand + Change; one name per action) + the Oasis album (48 of her cards in her order; Pink Quartz + Lagoon Wood racks), through gate and independent QA. Then the daily 9:13pm release runs as normal. Slice 3 (store build) next.
+
+### MAIN CHECK of 1.25.33 on the live site (Dec 19 2026 11:44PM ET, system clock; phone width 390, fresh visitor, real taps, a real photo file)
+- Footer reads 1.25.33; 0 page errors.
+- PASS (1): My collection > "Not in our catalog? Add your own" > Mat > photo chosen: 4 corner dots + "Drag each dot to a corner of the mat: we straighten it."; typing a name shows "Is it one of these? Then no photo is needed." with 3 catalog mats and "Yes, add it"; Add to My collection saves it and the shelf shows Mats (1), "✓ My own", "My test mat / My own", "Try on my tiles", Remove.
+- PASS (2): empty name shows "Give it a name."
+- PASS (7): "Delete my collection, photos and saved data" is at the bottom of the shelf.
+- NOT CHECKED by me: (3) ranking after Try on my tiles, (4) own piece drawn in Table / Up close / Aerial and "In my collection" on the card, (5) Undo on Remove and survival after a reload (my script could not find "+ Add what you own" after the reload: does that first-screen link change its label once something is owned?), (6) Name this table / Complete the table.
+- QUESTION: after adding an own mat the My collection control stayed on Off. In 1.25.32 marking a catalog piece "+ Mine" turned it On by itself. Should adding your own piece do the same? It reads as inconsistent.
+- Maison Mahj: agreed, tile sets partner with the free-shipping line, mats stay non-partner, as its own small change after the UX release.
