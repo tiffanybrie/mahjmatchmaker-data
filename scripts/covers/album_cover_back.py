@@ -1,10 +1,11 @@
 """Album cover with the tile BACK as the panel (Tiffany Dec 19 2026 9:31pm, standing rule): the cover square always uses the
 tile back colour; a textured back (marble, tortoise, wood, animal) is CLIPPED from a photo and used as the panel itself, like
 Heritage and Emerald. Same layout as album_cover_omm.py (frame3, white OMM logo, Caprasimo title, wordmark, Find Your Mat-ch bar).
-Usage: python3 album_cover_back.py <bg photo> <logo png> <logo h> "<Title<br>Tiles>" <panel: r,g,b | texture image path> <out.jpg> [bg pos] [text colour] [shade 0-1]"""
+Usage: python3 album_cover_back.py <bg photo> <logo png> <logo h> "<Title<br>Tiles>" <panel: r,g,b | texture image path> <out.jpg> [bg pos] [text colour] [shade 0-1] [dark]"""
 import sys, os, subprocess, tempfile
 HERE = os.path.dirname(os.path.abspath(__file__)); H = os.path.join(HERE, 'holiday')
 a = sys.argv[1:]; bg, logo, lh, title, panel, out = a[:6]; pos = a[6] if len(a) > 6 else '50% 50%'; ink = a[7] if len(a) > 7 else '#fbf6ee'; shade = a[8] if len(a) > 8 else '0'
+dark = len(a) > 9 and a[9] == 'dark'  # Dec 19: light backs (ivory, cream): frame + wordmark drawn in the ink colour instead of white
 tex = os.path.exists(panel)
 pcss = f'background:linear-gradient(rgba(0,0,0,{shade}),rgba(0,0,0,{shade})),url("{os.path.abspath(panel)}") center/cover' if tex else f'background:rgba({panel},.9)'
 fs = (96 if max(len(x) for x in title.split('<br>')) > 10 else 112) if '<br>' in title else 124
@@ -18,7 +19,7 @@ body{{margin:0;width:1080px;height:1350px;overflow:hidden;background:#000;positi
 h1{{font:400 {fs}px/1.0 Caprasimo;margin:14px 0 0;text-shadow:0 2px 10px rgba(0,0,0,.35)}}
 .our{{position:absolute;left:50%;transform:translateX(-50%);top:915px;width:560px}}
 .bar{{position:absolute;left:50%;transform:translateX(-50%);top:1010px;width:380px}}
-.p,.f,.c,.our,.bar{{z-index:1}}</style></head><body><div class="bg"></div><div class="p"></div><div class="f"></div>
+.p,.f,.c,.our,.bar{{z-index:1}}{'.f,.our{filter:brightness(0) invert(16%) sepia(52%) saturate(2400%) hue-rotate(317deg)}h1{text-shadow:none}' if dark else ''}</style></head><body><div class="bg"></div><div class="p"></div><div class="f"></div>
 <div class="c"><img class="lg" src="{os.path.abspath(logo)}"><h1>{title}</h1></div>
 <img class="our" src="{H}/ourlogo.png"><img class="bar" src="{os.path.join(HERE, 'tagbar_fym.png')}"></body></html>'''
 d = tempfile.mkdtemp(); hf = os.path.join(d, 'cover.html'); open(hf, 'w').write(html)
