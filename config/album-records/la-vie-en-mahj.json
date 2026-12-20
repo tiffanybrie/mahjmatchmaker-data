@@ -26,7 +26,6 @@
  "owed": [
   "[0] her yes on the tile photo",
   "[2] colour card (back + layers measured, racks: her call; Maison Mahj's own dark wood racks noted Dec 19)",
-  "[3] Facebook research",
   "[3b] Etsy + Amazon",
   "whys",
   "full-size photos",
@@ -35,5 +34,9 @@
  "bysight": {
   "done": "2026-12-19",
   "note": "colour shortlist(s) looked at on contact sheets next to the brand's tile photos; whys written"
+ },
+ "facebook": {
+  "done": "2026-12-19",
+  "file": "config/tnt-recs.json"
  }
 }

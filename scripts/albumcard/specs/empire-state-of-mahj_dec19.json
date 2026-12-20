@@ -56,6 +56,23 @@
   },
   {
    "group": "picks",
+   "name": "Jardín de Los Jefes",
+   "brand": "Tigre de Tartan",
+   "img": "assets/albums/empire-state-of-mahj/mats/tigre-de-tartan-jardin-de-los-jefes.jpg",
+   "why": "Recommended in Tiles & Tablescapes with these tiles: bold florals and a tiger on cream.",
+   "retired": false,
+   "fym": "tigredetartan.com/third-shipment-mahjong-mat-jardin-de-los-jefes",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    900,
+    900
+   ],
+   "tnt": true
+  },
+  {
+   "group": "picks",
    "name": "Speakeasy (Lillian Claire Designs)",
    "brand": "Let's Be Besties",
    "img": "assets/albums/empire-state-of-mahj/mats/let-s-be-besties-speakeasy-lillian-claire-designs.jpg",
@@ -136,6 +153,23 @@
   },
   {
    "group": "picks",
+   "name": "The Polo Club",
+   "brand": "Luxe Mahjong",
+   "img": "assets/albums/empire-state-of-mahj/mats/luxe-mahjong-the-polo-club.jpg",
+   "why": "Recommended in Tiles & Tablescapes for these tiles.",
+   "retired": false,
+   "fym": "luxemahjong.com/coming-soon-the-polo-club-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "partner": false,
+   "px": [
+    1170,
+    1162
+   ],
+   "tnt": true
+  },
+  {
+   "group": "picks",
    "name": "Bespoke x Brooks Brothers Oxford Classic (Side B: Navy)",
    "brand": "Bespoke Mahjong",
    "img": "assets/albums/empire-state-of-mahj/mats/bespoke-mahjong-bespoke-x-brooks-brothers-oxford-classic-side-b-navy.jpg",
@@ -197,6 +231,23 @@
     640,
     640
    ]
+  },
+  {
+   "group": "picks",
+   "name": "Strawberry (retired)",
+   "brand": "Tigre de Tartan",
+   "img": "assets/albums/empire-state-of-mahj/mats/tigre-de-tartan-strawberry-(retired).jpg",
+   "why": "Recommended in Tiles & Tablescapes with these tiles (retired mat).",
+   "retired": true,
+   "fym": "alb2:tigre-de-tartan-strawberry",
+   "lowres": true,
+   "holiday": false,
+   "partner": false,
+   "px": [
+    764,
+    764
+   ],
+   "tnt": true
   },
   {
    "group": "picks",

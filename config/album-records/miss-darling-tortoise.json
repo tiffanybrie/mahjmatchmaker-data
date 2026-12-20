@@ -54,7 +54,6 @@
  "owed": [
   "[0] her yes on the tile photo",
   "[1] FYM walls check (set is in the app as miss-miss-darling-tortoise; the Dec 18 wall patch for this set was one of the 5 bad ones: confirm it was fixed)",
-  "[3] Facebook research (her Chrome)",
   "[3b] discovery incl. Etsy + Amazon",
   "[4] catalog_refresh + pull",
   "[5] by-sight, about 40",
@@ -75,5 +74,9 @@
  "holiday": {
   "considered": "2026-12-19",
   "note": "21 holiday mats in the shortlist; 5 kept (tree trellis, two ginghams, nutcracker red, Christmas Tradition). YOLO Christmas Cat excluded (never show)."
+ },
+ "facebook": {
+  "done": "2026-12-19",
+  "file": "config/tnt-recs.json"
  }
 }
