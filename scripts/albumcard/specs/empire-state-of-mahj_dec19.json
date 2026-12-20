@@ -62,23 +62,6 @@
   },
   {
    "group": "picks",
-   "name": "Jardín de Los Jefes",
-   "brand": "Tigre de Tartan",
-   "img": "assets/albums/empire-state-of-mahj/mats/tigre-de-tartan-jardin-de-los-jefes.jpg",
-   "why": "Recommended in Tiles & Tablescapes with these tiles: bold florals and a tiger on cream.",
-   "retired": false,
-   "fym": "tigredetartan.com/third-shipment-mahjong-mat-jardin-de-los-jefes",
-   "lowres": true,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    900,
-    900
-   ],
-   "tnt": true
-  },
-  {
-   "group": "picks",
    "name": "Speakeasy (Lillian Claire Designs)",
    "brand": "Let's Be Besties",
    "img": "assets/albums/empire-state-of-mahj/mats/let-s-be-besties-speakeasy-lillian-claire-designs.jpg",
@@ -163,23 +146,6 @@
   },
   {
    "group": "picks",
-   "name": "The Polo Club",
-   "brand": "Luxe Mahjong",
-   "img": "assets/albums/empire-state-of-mahj/mats/luxe-mahjong-the-polo-club.jpg",
-   "why": "Recommended in Tiles & Tablescapes for these tiles.",
-   "retired": false,
-   "fym": "luxemahjong.com/coming-soon-the-polo-club-mahjong-mat",
-   "lowres": false,
-   "holiday": false,
-   "partner": false,
-   "px": [
-    1170,
-    1162
-   ],
-   "tnt": true
-  },
-  {
-   "group": "picks",
    "name": "Bespoke x Brooks Brothers Oxford Classic (Side B: Navy)",
    "brand": "Bespoke Mahjong",
    "img": "assets/albums/empire-state-of-mahj/mats/bespoke-mahjong-bespoke-x-brooks-brothers-oxford-classic-side-b-navy.jpg",
@@ -258,24 +224,6 @@
     764
    ],
    "tnt": true
-  },
-  {
-   "group": "picks",
-   "name": "Emerald Society",
-   "brand": "Bougie Mahjong",
-   "img": "assets/albums/empire-state-of-mahj/mats/bougie-mahjong-emerald-society.jpg",
-   "why": "Solid emerald with a cream frame.",
-   "retired": false,
-   "fym": "bougiemahjong.com/emerald-society-mahjong-mat",
-   "lowres": false,
-   "holiday": false,
-   "partner": false,
-   "px": [
-    2400,
-    2400
-   ],
-   "photo_src": "https://cdn.shopify.com/s/files/1/0699/9326/7370/files/front-mat-emerald-society.png",
-   "photo_match_d": 0.4
   },
   {
    "group": "picks",
@@ -413,40 +361,6 @@
   },
   {
    "group": "picks",
-   "name": "Osmanthus Grove",
-   "brand": "Mahjong Row & Co.",
-   "img": "assets/albums/empire-state-of-mahj/mats/mahjong-row-co-osmanthus-grove.jpg",
-   "why": "Dark green with a gold chain border.",
-   "retired": false,
-   "fym": "mahjongrowandco.com/osmanthus-grove-mat",
-   "lowres": false,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    1185,
-    1200
-   ]
-  },
-  {
-   "group": "picks",
-   "name": "Navy Club",
-   "brand": "Bougie Mahjong",
-   "img": "assets/albums/empire-state-of-mahj/mats/bougie-mahjong-navy-club.jpg",
-   "why": "Navy with a gold line, for the navy shaker and awnings.",
-   "retired": false,
-   "fym": "bougiemahjong.com/navy-club-mahjong-mat",
-   "lowres": false,
-   "holiday": false,
-   "partner": false,
-   "px": [
-    2400,
-    2400
-   ],
-   "photo_src": "https://cdn.shopify.com/s/files/1/0699/9326/7370/files/front-mat-navy-club.png",
-   "photo_match_d": 0.7
-  },
-  {
-   "group": "picks",
    "name": "Vegan Leather – Navy",
    "brand": "Bam Bird Boutique",
    "img": "assets/albums/empire-state-of-mahj/mats/bam-bird-boutique-vegan-leather-navy.jpg",
@@ -459,22 +373,6 @@
    "px": [
     1200,
     1197
-   ]
-  },
-  {
-   "group": "picks",
-   "name": "Deco Dragon (Indigo)",
-   "brand": "Bam Bird Boutique",
-   "img": "assets/albums/empire-state-of-mahj/mats/bam-bird-boutique-deco-dragon-indigo.jpg",
-   "why": "Navy deco dragons.",
-   "retired": false,
-   "fym": "www.bambirdboutique.com/deco-neoprene-mahjong-mat-copy-2?v=67663098282293",
-   "lowres": true,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    353,
-    353
    ]
   },
   {
@@ -529,22 +427,6 @@
    ],
    "photo_src": "https://cdn.shopify.com/s/files/1/0699/1668/8550/files/DO01031013.jpg",
    "photo_match_d": 1.4
-  },
-  {
-   "group": "picks",
-   "name": "Border – Red",
-   "brand": "Peace Love Mahjong",
-   "img": "assets/albums/empire-state-of-mahj/mats/peace-love-mahjong-border-red.jpg",
-   "why": "Red with a cream border for the brownstone reds.",
-   "retired": false,
-   "fym": "peacelovemahjong.com/mahjong-mats-solid-borders?v=52799171625252",
-   "lowres": true,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    499,
-    512
-   ]
   },
   {
    "group": "picks",
@@ -680,24 +562,6 @@
   },
   {
    "group": "picks",
-   "name": "Liberty Regatta",
-   "brand": "Bougie Mahjong",
-   "img": "assets/albums/empire-state-of-mahj/mats/bougie-mahjong-liberty-regatta.jpg",
-   "why": "Red, white and navy stripes.",
-   "retired": false,
-   "fym": "bougiemahjong.com/liberty-regatta-mahjong-mat",
-   "lowres": false,
-   "holiday": false,
-   "partner": false,
-   "px": [
-    2400,
-    2400
-   ],
-   "photo_src": "https://cdn.shopify.com/s/files/1/0699/9326/7370/files/front-mat-liberty-regatta.png",
-   "photo_match_d": 1.3
-  },
-  {
-   "group": "picks",
    "name": "Alex (Americana)",
    "brand": "Betty June & Jeannette",
    "img": "assets/albums/empire-state-of-mahj/mats/betty-june-jeannette-alex-americana.jpg",
@@ -726,22 +590,6 @@
    "px": [
     640,
     639
-   ]
-  },
-  {
-   "group": "picks",
-   "name": "Deco Dragon (Mulberry)",
-   "brand": "Bam Bird Boutique",
-   "img": "assets/albums/empire-state-of-mahj/mats/bam-bird-boutique-deco-dragon-mulberry.jpg",
-   "why": "Mulberry deco dragons.",
-   "retired": false,
-   "fym": "www.bambirdboutique.com/deco-neoprene-mahjong-mat-copy-2?v=67663098347829",
-   "lowres": true,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    405,
-    406
    ]
   },
   {
@@ -890,22 +738,6 @@
    "px": [
     640,
     636
-   ]
-  },
-  {
-   "group": "holiday",
-   "name": "Spirit of Christmas",
-   "brand": "Peace Love Mahjong",
-   "img": "assets/albums/empire-state-of-mahj/mats/peace-love-mahjong-spirit-of-christmas.jpg",
-   "why": "Holiday pick in the set's green, red or gold.",
-   "retired": false,
-   "fym": "peacelovemahjong.com/mahjong-mats-holiday?v=67570521473316",
-   "lowres": true,
-   "holiday": true,
-   "partner": true,
-   "px": [
-    496,
-    507
    ]
   },
   {
