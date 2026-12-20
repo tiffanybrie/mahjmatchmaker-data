@@ -8,6 +8,42 @@
  "mats": [
   {
    "group": "picks",
+   "name": "Quinn",
+   "brand": "Britt Mills",
+   "img": "assets/albums/boots-and-bubbles-pink-swirl/mats/britt-mills-quinn.jpg",
+   "why": "From Tiles & Tablescapes: suggested for Boots & Bubbles because its pink looks like the tile backs.",
+   "retired": false,
+   "fym": "brittmillsdesign.com/quinn-britt-mills-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1200,
+    1200
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight",
+   "tnt": true
+  },
+  {
+   "group": "picks",
+   "name": "Royal Peacock",
+   "brand": "Let's Be Besties",
+   "img": "assets/albums/boots-and-bubbles-pink-swirl/mats/let-s-be-besties-royal-peacock.jpg",
+   "why": "Recommended in Tiles & Tablescapes for the Boots & Bubbles Pink Swirl (Laurie Warschoff Goldstein).",
+   "retired": false,
+   "fym": "letsbebesties.com/royal-peacock-mahjong-mat-2",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    640,
+    640
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight",
+   "tnt": true
+  },
+  {
+   "group": "picks",
    "name": "Boots & Bubbles – Green",
    "brand": "Bam Bird Boutique",
    "img": "assets/albums/boots-and-bubbles-pink-swirl/mats/bam-bird-boutique-boots-bubbles-green.jpg",
@@ -20,22 +56,6 @@
    "px": [
     634,
     630
-   ]
-  },
-  {
-   "group": "picks",
-   "name": "Boots & Bubbles – Soft Blue",
-   "brand": "Bam Bird Boutique",
-   "img": "assets/albums/boots-and-bubbles-pink-swirl/mats/bam-bird-boutique-boots-bubbles-soft-blue.jpg",
-   "why": "Bam Bird's Boots & Bubbles mat in soft blue: the same boots and blossoms, in the blue of the dot tiles.",
-   "retired": false,
-   "fym": "www.bambirdboutique.com/boots-bubbles-neoprene-mahjong-mat?v=52766508056885",
-   "lowres": true,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    320,
-    318
    ]
   },
   {
@@ -122,22 +142,6 @@
   },
   {
    "group": "picks",
-   "name": "Border – Dark Pink",
-   "brand": "Peace Love Mahjong",
-   "img": "assets/albums/boots-and-bubbles-pink-swirl/mats/peace-love-mahjong-border-dark-pink.jpg",
-   "why": "Deep pink with a fine yellow border: tonal with the backs.",
-   "retired": false,
-   "fym": "peacelovemahjong.com/mahjong-mats-solid-borders?v=52799717769508",
-   "lowres": false,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    1054,
-    1077
-   ]
-  },
-  {
-   "group": "picks",
    "name": "Lover Era – Pink",
    "brand": "Peace Love Mahjong",
    "img": "assets/albums/boots-and-bubbles-pink-swirl/mats/peace-love-mahjong-lover-era-pink.jpg",
@@ -150,22 +154,6 @@
    "px": [
     1053,
     1077
-   ]
-  },
-  {
-   "group": "picks",
-   "name": "Prism Pink",
-   "brand": "My Fair Mahjong",
-   "img": "assets/albums/boots-and-bubbles-pink-swirl/mats/my-fair-mahjong-prism-pink.jpg",
-   "why": "Pink centre in a hot pink geometric border: light and dark pink, like the swirl.",
-   "retired": false,
-   "fym": "myfairmahjong.com/mahjong-mat-prism-33-x-33?v=50899700351287",
-   "lowres": true,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    512,
-    511
    ]
   },
   {
@@ -430,22 +418,6 @@
   },
   {
    "group": "picks",
-   "name": "Seabee Avenue Monstera Plant Mat",
-   "brand": "Middle & Main Mahjong",
-   "img": "assets/albums/boots-and-bubbles-pink-swirl/mats/middle-main-mahjong-seabee-avenue-monstera-plant-mat.jpg",
-   "why": "Mint monstera leaves: the green of the bams, pale enough to let the backs shine.",
-   "retired": false,
-   "fym": "www.middleandmainmahjong.com/martha-mae-vintage-quilt-pattern-mat-copy",
-   "lowres": false,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    1197,
-    1200
-   ]
-  },
-  {
-   "group": "picks",
    "name": "Sage Green Crocodile Print",
    "brand": "YOLO Mahjong",
    "img": "assets/albums/boots-and-bubbles-pink-swirl/mats/yolo-mahjong-sage-green-crocodile-print.jpg",
@@ -581,6 +553,57 @@
    ],
    "photo_src": "https://cdn.shopify.com/s/files/1/0717/6178/9088/files/LBBCHINOISERIEGARDENWEB.png",
    "photo_match_d": 1.3
+  },
+  {
+   "group": "picks",
+   "name": "Palm Beach Tropical Pink Lime",
+   "brand": "Anders Ruff",
+   "img": "assets/albums/boots-and-bubbles-pink-swirl/mats/anders-ruff-palm-beach-tropical-pink-lime.jpg",
+   "why": "Hot pink and lime palms around a lime centre: the swirl colours.",
+   "retired": false,
+   "fym": "shop.andersruff.com/palm-beach-tropical-pink-lime-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1200,
+    1200
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
+  },
+  {
+   "group": "picks",
+   "name": "Flirty Leopards Mint Julep",
+   "brand": "Bespoke Mahjong",
+   "img": "assets/albums/boots-and-bubbles-pink-swirl/mats/bespoke-mahjong-flirty-leopards-mint-julep.jpg",
+   "why": "Mint ground with hot pink leopards.",
+   "retired": false,
+   "fym": "www.bespokemahjong.com/flirtyleopardsmintjulep",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    798,
+    802
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
+  },
+  {
+   "group": "picks",
+   "name": "Bandana – Holiday Green/Pink accents",
+   "brand": "Bam Bird Boutique",
+   "img": "assets/albums/boots-and-bubbles-pink-swirl/mats/bam-bird-boutique-bandana-holiday-green-pink-accents.jpg",
+   "why": "Holiday: Bam Bird green bandana with pink accents.",
+   "retired": false,
+   "fym": "www.bambirdboutique.com/bandana-neoprene-mahjong-mat?v=53345465237813",
+   "lowres": false,
+   "holiday": true,
+   "partner": true,
+   "px": [
+    1196,
+    1200
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
   },
   {
    "group": "holiday",
