@@ -101,6 +101,7 @@ def _is_fast(path): return '<script>/*FYMLAZY*/' in open(path, encoding='utf-8')
 if _is_fast(os.path.join(B, 'index.html')):
     import fym_fastload as _ffl
     _R = tempfile.mkdtemp(prefix='fymgate_')
+    import atexit, shutil as _sh; atexit.register(_sh.rmtree, _R, True)   # Dec 20: 20 left-behind copies (3.7 GB) filled the session disk
     for _f in os.listdir(B):
         if _f not in ('index.html', 'c'): os.symlink(os.path.abspath(os.path.join(B, _f)), os.path.join(_R, _f))
     _ffl.rehydrate(B, _R); B = _R

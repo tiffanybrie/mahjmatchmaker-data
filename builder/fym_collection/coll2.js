@@ -163,7 +163,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')closeAdd();});
 {const _o=window.openColl;window.openColl=function(t){_o(t);mark();};}
 function mark(){document.querySelectorAll('#starsov .cit').forEach(c=>{const b=c.querySelector('[data-ownt],[data-ownm],[data-ownr]');if(!b||c.querySelector('[data-minerm]'))return;const v=b.dataset.ownm||b.dataset.ownr||(b.dataset.ownt!=null&&D.sets[+b.dataset.ownt]?D.sets[+b.dataset.ownt].slug:'');const m=String(v).match(/^u[:-](.+)$/);if(m)c.insertAdjacentHTML('beforeend',`<button type="button" class="crm" data-minerm="${esc(m[1])}">Remove</button>`);});}
 /* QA HOLD Dec 20: coll1 and the account sheet stop propagation on document, so this runs from a window capture listener (fires first; the work waits for their render) */
-function collPost(){try{const ov=document.getElementById('starsov');if(ov)mark();const out=document.querySelector('[data-acct-out]');if(out&&!out.parentElement.querySelector('[data-delall]'))out.insertAdjacentHTML('afterend','<button type="button" class="agh" data-delall>Delete my data</button>');const bx=document.querySelector('#starsov .cbox');if(bx&&!bx.querySelector('[data-delall]'))bx.insertAdjacentHTML('beforeend','<p class="cdel"><button type="button" class="alnk" data-delall>Delete my collection, photos and saved data</button></p>');}catch(e){}}
+function collPost(){try{const ov=document.getElementById('starsov');if(ov)mark();const out=document.querySelector('[data-acct-out]');if(out&&!out.parentElement.querySelector('[data-delall]'))out.insertAdjacentHTML('afterend','<button type="button" class="agh" data-delall>'+(window.FYM_APP?'Delete my account and photos':'Delete my data')+'</button>');const bx=document.querySelector('#starsov .cbox');if(bx&&!bx.querySelector('[data-delall]'))bx.insertAdjacentHTML('beforeend','<p class="cdel"><button type="button" class="alnk" data-delall>Delete my collection, photos and saved data</button></p>');}catch(e){}}
 window.COLLPOST=collPost;window.addEventListener('click',()=>{setTimeout(collPost,0);setTimeout(collPost,250);},true);
 /* "Is it this one?": while they type a name, suggest catalog pieces so nobody uploads what we already have (spec 3.4) */
 function sugg(){const box=document.getElementById('msug'),inp=document.getElementById('mname');if(!box||!inp)return;const v=NRM((inp.value+' '+((document.getElementById('mbrand')||{}).value||'')).trim());
@@ -194,8 +194,9 @@ function delAll(){if(!confirm('Delete everything Find Your Mat-ch keeps for you:
  try{indexedDB.deleteDatabase('fym_mine');}catch(e){}Object.keys(MINE.items).forEach(rid=>{try{removeMine(rid);}catch(e){}});
  try{['fym_own_v1','fym_coll_mode','fym_own_only','fym_own_saveask','fym_stars_v1','fym_matches_v1'].forEach(k=>localStorage.removeItem(k));}catch(e){}
  try{OWN.mem=[];STAR.mem=[];MCH.mem=[];}catch(e){}
- const done=()=>{trk('own',{x:'deleteall'});alert('Done. Your collection, photos, hearts and match cards are deleted.');location.reload();};
- try{if(ACCT.user&&ACCT.sb){ACCT.sb.auth.updateUser({data:{fym:{stars:[],matches:[],own:[],cmode:'',deleted:Date.now()}}}).then(()=>ACCT.sb.auth.signOut()).catch(()=>{}).finally(done);return;}}catch(e){}done();}
+ let gone=false;const done=()=>{trk('own',{x:'deleteall'+(gone?':acct':'')});alert(gone?'Done. Your account, collection, photos, hearts and match cards are deleted.':'Done. Your collection, photos, hearts and match cards are deleted.');location.reload();};
+ /* slice 3 (Apple 5.1.1(v)): the sign-in itself goes too, through app/store/supabase/delete_my_account.sql (deletes only the caller). Until that function exists the call fails quietly and the message does not claim it. */
+ try{if(ACCT.user&&ACCT.sb){ACCT.sb.auth.updateUser({data:{fym:{stars:[],matches:[],own:[],cmode:'',deleted:Date.now()}}}).then(()=>ACCT.sb.rpc?ACCT.sb.rpc('delete_my_account').then(r=>{gone=!!(r&&!r.error);}).catch(()=>{}):null).then(()=>ACCT.sb.auth.signOut()).catch(()=>{}).finally(done);return;}}catch(e){}done();}
 window.FYMDELALL=delAll;
 document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-delall]');if(!b)return;e.preventDefault();e.stopImmediatePropagation();delAll();},true);
 {const _o=window.openColl;window.openColl=function(t){_o(t);try{const bx=document.querySelector('#starsov .cbox');if(bx&&!bx.querySelector('[data-delall]'))bx.insertAdjacentHTML('beforeend','<p class="cdel"><button type="button" class="alnk" data-delall>Delete my collection, photos and saved data</button></p>');}catch(e){}};}
@@ -205,3 +206,5 @@ document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest
 /* boot: load the user's items, then redraw */
 idbAll().then(L=>{(L||[]).sort((a,b)=>(a.at||0)-(b.at||0)).forEach(o=>{try{inject(o);}catch(e){}});MINE.ready=true;if((L||[]).length){try{if(window.__imgsReady)renderAll();}catch(e){}if(window.ownSync)ownSync('',false);}}).catch(()=>{MINE.ready=true;});
 })();
+/* slice 3: the store app (window.FYM_APP, set by app/store/www/index.html) opens on My collection when you own something (spec 7) */
+if(window.FYM_APP){let n=0;const t=setInterval(()=>{n++;try{if(window.__imgsReady&&window.OWN&&window.openColl){clearInterval(t);if(OWN.get().length)openColl();}}catch(e){clearInterval(t);}if(n>60)clearInterval(t);},250);}

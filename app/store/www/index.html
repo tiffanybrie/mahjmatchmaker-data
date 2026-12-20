@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Find Your Mat-ch</title>
+<style>html,body{margin:0;height:100%;background:#fff8fb;font:600 16px/1.4 Georgia,serif;color:#054689}#ld{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center;padding:24px}#ld b{font-size:22px}#ld small{color:#6b6070;font-weight:400}#ld button{font:700 15px Georgia,serif;border:0;border-radius:999px;background:#c8345a;color:#fff;padding:12px 22px}</style>
+</head><body><div id="ld"><b>Find Your <i>Mat-ch</i></b><small id="lds">Loading the newest catalog…</small></div>
+<script>
+/* Find Your Mat-ch store app shell (slice 3, docs/fym/STORE-BUILD.md).
+   NOTHING product-related lives in this binary (Main Dec 19 9:20pm): every open reads the same live.json pointer the website reads,
+   loads that pinned build and its catalog files, and keeps a copy for no-signal use. A Brand Watch / FYM release reaches the phone
+   with no store submission. Store updates are for app code only. */
+(function(){
+var PTR='https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/fym-site-preview/site-app/live.json';
+var OKU=/^https:\/\/cdn\.jsdelivr\.net\/gh\/tiffanybrie\/mahjmatchmaker-data@[0-9a-f]{40}\/site-app\/fym-v\d+[a-z0-9-]*\/(index\.html)?$/;
+var CACHE='fym-store-v1', LS=window.localStorage;
+function say(t){var s=document.getElementById('lds');if(s)s.textContent=t;}
+function tmo(ms){var c=window.AbortController?new AbortController():null;return {c:c,t:setTimeout(function(){if(c)c.abort();},ms)};}
+function ptr(){var x=tmo(5000);return fetch(PTR+'?t='+Math.floor(Date.now()/300000),x.c?{signal:x.c.signal,cache:'no-store'}:{cache:'no-store'})
+  .then(function(r){clearTimeout(x.t);if(!r.ok)throw r.status;return r.json();})
+  .then(function(j){if(j&&OKU.test(j.index||'')&&/index\.html$/.test(j.index)&&OKU.test(j.base||'')&&/\/$/.test(j.base)){LS.setItem('fym_store_ptr',JSON.stringify({index:j.index,base:j.base,version:j.version}));return j;}throw 'bad pointer';});}
+function last(){try{return JSON.parse(LS.getItem('fym_store_ptr')||'null');}catch(e){return null;}}
+/* every GET to jsDelivr (pinned, immutable) is kept in the Cache API, so the last catalog works with no signal */
+function cachedFetch(u){var C=window.caches;if(!C)return fetch(u);return C.open(CACHE).then(function(c){return c.match(u).then(function(hit){
+  if(hit)return hit;return fetch(u).then(function(r){if(r&&r.ok)c.put(u,r.clone());return r;});});});}
+function wrapFetch(w){var f=w.fetch;if(!f||f.__fym)return;var g=function(input,init){var u=typeof input==='string'?input:(input&&input.url);
+  if(u&&/^https:\/\/cdn\.jsdelivr\.net\/gh\/tiffanybrie\/mahjmatchmaker-data@[0-9a-f]{40}\//.test(u)&&(!init||!init.method||init.method==='GET'))return cachedFetch(u);
+  return f.apply(this,arguments);};g.__fym=1;w.fetch=g;}
+function prune(keep){var C=window.caches;if(!C)return;C.open(CACHE).then(function(c){c.keys().then(function(ks){ks.forEach(function(k){
+  var m=k.url.match(/mahjmatchmaker-data@([0-9a-f]{40})\//);if(m&&keep.indexOf(m[1])<0&&!/\/fym-v72\//.test(k.url))c.delete(k);});});});}
+function boot(p){say('Opening '+(p.version?'version '+p.version:'the app')+'…');
+  return cachedFetch(p.index).then(function(r){if(!r.ok)throw r.status;return r.text();}).then(function(t){
+    var pins=[p.index,p.base].map(function(u){return (u.match(/@([0-9a-f]{40})\//)||[])[1];});
+    /* the app reads this to open on My collection and to show "Delete my account" (docs/fym/MY-COLLECTION-SPEC.md 7) */
+    t=t.replace(/<head>/i,'<head><base href="'+p.base+'"><script>window.FYM_APP={store:1,version:'+JSON.stringify(p.version||'')+'};<\/script>');
+    wrapFetch(window);document.open();document.write(t);document.close();wrapFetch(window);
+    setTimeout(function(){prune(pins.filter(Boolean));},30000);});}
+ptr().then(boot,function(){var p=last();if(p)return boot(p);throw 'offline first run';}).catch(function(){
+  var p=last();if(p)return boot(p).catch(fail);fail();});
+function fail(){say('No connection. Find Your Mat-ch needs the internet the first time it opens.');var b=document.createElement('button');b.textContent='Try again';b.onclick=function(){location.reload();};document.getElementById('ld').appendChild(b);}
+})();
+</script></body></html>

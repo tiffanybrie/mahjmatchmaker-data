@@ -1,0 +1,8 @@
+{
+  "appId": "com.mahjmatchmaker.findyourmatch",
+  "appName": "Find Your Mat-ch",
+  "webDir": "www",
+  "ios": { "contentInset": "always", "limitsNavigationsToAppBoundDomains": false },
+  "android": { "allowMixedContent": false },
+  "server": { "androidScheme": "https", "iosScheme": "capacitor" }
+}
