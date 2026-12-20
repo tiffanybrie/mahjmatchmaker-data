@@ -4,7 +4,7 @@
  "name": "La Vie en Mahj",
  "brand": "Maison Mahj",
  "fym_slug": "maison-mahj-la-vie-en-mahj",
- "status": "TILE PHOTO APPROVED Dec 20 2026; cards being built",
+ "status": "REVIEW PAGE SENT round 1 (Dec 20 2026 8:20am ET): 38 cards",
  "product": {
   "url": "https://maisonmahj.com/products/la-vie-en-mahj-the-complete-paris-mahjong-tile-set",
   "read": "2026-12-19",
@@ -970,5 +970,18 @@
   "default": 0,
   "chosen": null
  },
- "colorcard_img": "assets/colorcards/la-vie-en-mahj/00-la-vie-en-mahj-mahjong-tiles-color-guide-mobile.jpg"
+ "colorcard_img": "assets/colorcards/la-vie-en-mahj/00-la-vie-en-mahj-mahjong-tiles-color-guide-mobile.jpg",
+ "review": {
+  "url": "https://claude.ai/artifact/Rm2KaXcRtWuzo8xAFUaUxC",
+  "slug": "c880de0d-4f31-4577-b75a-b16cfc47fea5",
+  "sent": "2026-12-20T08:20-05:00",
+  "round": 1,
+  "version": "1797772836-1549"
+ },
+ "hq_albums": {
+  "at": "2026-12-20T13:21:10Z",
+  "round": 1,
+  "url": "https://claude.ai/artifact/Rm2KaXcRtWuzo8xAFUaUxC",
+  "version": 148
+ }
 }
