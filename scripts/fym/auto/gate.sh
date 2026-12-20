@@ -24,6 +24,9 @@ if [ "${NR:-0}" != "0" ]; then
   echo "RACK REVIEW: $NR new rack cut-outs to look at: $W/racks.jpg (RUNBOOK step 3a). Clean edges on both backgrounds -> python3 builder/fym_rack_images.py $W/gate-new-full --approve ; else set that rack ok:false in decisions.json, rebuild, re-gate."
   exit 3
 fi
+# Dec 20: the gate also reads repo files (config/, assets/, site/livepatch/): the cached live result is keyed on the repo commit too,
+# so a repo change between runs (1.25.33: new colour cards / albums from Main) is not blamed on the new build.
+GK=$(git -C "$R" rev-parse --short HEAD 2>/dev/null || echo x); LIVEV="$LIVEV-$GK"
 if [ ! -s "$W/gate-live-$LIVEV.txt" ] || ! grep -q '^FYM GATE: ' "$W/gate-live-$LIVEV.txt"; then
   timeout 3000 python3 builder/fym_gate.py "$W/gate-live" > "$W/gate-live-$LIVEV.txt" 2>&1 || true
 fi
