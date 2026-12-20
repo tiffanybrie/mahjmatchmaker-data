@@ -120,5 +120,10 @@ if step.startswith('coll'):
         for _d in (_R, _G, _F + '/site-app/' + _NF): shutil.rmtree(_d, ignore_errors=True)
     if _bad: print('COLL NODE CHECK FAIL (the gate would fail [22]/[60]/[166b]):', _bad[:3]); sys.exit(4)
     print('COLL NODE CHECK PASS (page runs in the gate\'s node stub)')
+    # Dec 20 (1.25.32 QA: "Make it official" froze the page; the gate and qa_slowstart never make a card): really make a match card
+    _mc = subprocess.run(['python3', REPO + 'scripts/fym/auto/qa_makecard.py', OUT, os.environ.get('FYM_FSP', '/tmp/fymfsp')], capture_output=True, text=True, timeout=900)
+    _ml = [x for x in _mc.stdout.splitlines() if x.startswith('MAKECARD')]
+    print(_ml[-1][:600] if _ml else 'MAKECARD no output: ' + _mc.stderr[-300:])
+    if _mc.returncode != 0: sys.exit(5)
 jsave(WORK + '/summary.json', SUM1, indent=1)
 print(f'SPLIT BUILT {NEWV} in {OUT} (live {LIVEV}); next: gate.sh, qa.py, independent QA, publish.py')
