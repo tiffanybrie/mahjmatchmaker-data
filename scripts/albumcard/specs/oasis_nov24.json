@@ -662,7 +662,7 @@
    "why": "Your add from the catalog search (round 3).",
    "retired": false,
    "fym": "mahjongregister.com/peppermint-patty-neoprene-mahjong-mat",
-   "lowres": true,
+   "lowres": false,
    "holiday": true,
    "her_pick": true
   },
@@ -676,7 +676,8 @@
    "fym": "www.bambirdboutique.com/bandana-neoprene-mahjong-mat?v=53345465237813",
    "lowres": false,
    "holiday": true,
-   "her_pick": true
+   "her_pick": true,
+   "short": "Bandana Holiday"
   },
   {
    "group": "holiday",
@@ -686,7 +687,7 @@
    "why": "Your add from the catalog search (round 3).",
    "retired": false,
    "fym": "www.etsy.com/listing/4570897065/christmas-mahjong-mat-whimsical-holiday",
-   "lowres": true,
+   "lowres": false,
    "holiday": true,
    "her_pick": true
   },
@@ -698,7 +699,7 @@
    "why": "Your add from the catalog search (round 3).",
    "retired": false,
    "fym": "www.etsy.com/listing/4574264430/hippie-holiday-colorful-ornaments",
-   "lowres": true,
+   "lowres": false,
    "holiday": true,
    "her_pick": true
   },
@@ -712,7 +713,8 @@
    "fym": "letsbebesties.com/merry-bright-holiday-prism-artist-collab-neoprene-mahjong-mat",
    "lowres": false,
    "holiday": true,
-   "her_pick": true
+   "her_pick": true,
+   "short": "Merry & Bright"
   }
  ]
 }
