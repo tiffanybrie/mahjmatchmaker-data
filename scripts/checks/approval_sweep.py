@@ -23,6 +23,9 @@ QUERY = ('newer_than:3d (approved OR accepted) (application OR "account has been
          '-"referral order" -"new order" -commission -"new referral"')
 NOT_APPROVAL = re.compile(r'referral order|new order|order #|commission|payout|paid you|payment sent|new referral', re.I)
 IS_APPROVAL = re.compile(r'approved|accepted|welcome (aboard|to)', re.I)
+# Dec 20: The Daily Cheer's "Your affiliate account is being reviewed ... When your registration gets approved, we" counted as an
+# approval and raised a false NEW PARTNER. A review / pending notice is not an approval.
+UNDER_REVIEW = re.compile(r'being reviewed|under review|reviewing your|is pending|pending (review|approval)|when your (registration|application|account) (gets|is) approved', re.I)
 NETWORK = re.compile(r'^(goaffpro|uppromote|secomapp|refersion|shopmy|impact|awin|shareasale|no-?reply)$', re.I)
 now = dt.datetime.now(dt.timezone.utc)
 norm = lambda s: re.sub(r'[^a-z0-9]', '', re.sub(r'\(.*?\)|\b(the|mahjong|mahj|mah jongg|co|llc|inc|living|orders?)\b', '', s.lower()))
@@ -74,7 +77,7 @@ if a[0] == '--query': print(QUERY); sys.exit(0)
 D = json.load(open(a[0])); reg = register(); F, OK, rows = [], [], []
 for t in D.get('threads') or []:
     txt = f"{t.get('subject', '')} {t.get('snippet', '')}"
-    if NOT_APPROVAL.search(t.get('subject') or '') or not IS_APPROVAL.search(txt): continue
+    if NOT_APPROVAL.search(t.get('subject') or '') or not IS_APPROVAL.search(txt) or UNDER_REVIEW.search(txt): continue
     b = brand_of(t); r = lookup(reg, b); when = t.get('date')
     if r is None or r['pending']:
         why = 'not in the partner register' if r is None else f'still "(pending)" in {r["src"]}'

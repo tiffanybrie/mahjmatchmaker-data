@@ -1,0 +1,14 @@
+{
+ "searched_at": "2026-12-20T10:22:00Z",
+ "query": "newer_than:3d (approved OR accepted) (application OR \"account has been approved\" OR \"affiliate program\") -\"referral order\" -\"new order\" -commission -\"new referral\"",
+ "threads": [
+  {
+   "id": "1a29105c9396abbe",
+   "date": "2026-12-20T01:16:44Z",
+   "sender": "no-reply@secomapp.com",
+   "display": "The Daily Cheer",
+   "subject": "Your affiliate account is being reviewed",
+   "snippet": "The Daily Cheer Hello TIffany, Thank you for registering for our affiliate program. We are currently reviewing your information and will get back to you soon. When your registration gets approved, we"
+  }
+ ]
+}
