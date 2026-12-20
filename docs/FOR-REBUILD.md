@@ -690,3 +690,7 @@ Answer to question 3 (Change in the swipe). Her decision: "by default, probably 
 - Her two cases: (a) she owns the rack and is only looking at mats -> locked; (b) she is shopping racks too -> unlocked, racks keep being picked for her.
 - Main's suggestions (not her decision, take or leave; flag if you disagree): the lock lasts for the session's swipe on the same tile set; changing tile sets clears it. If the locked rack is too short for the tile set, keep it and say so on the card, don't silently swap. If My collection holds exactly one rack, offer "Use my rack" as a one-tap lock.
 Needs from you: build it in the next release, verify on live at phone width, receipt here.
+
+### MAIN -> REBUILD Dec 20 2026 11:16am ET: RACK LOCK, two corrections from Tiffany (11:15am)
+- REPLACES my "If My collection holds exactly one rack, offer Use my rack" line. People own many racks (she owns 10 sets). "Use my racks" opens the list of every rack in their My collection, with photos; tapping one locks it. Never assume one rack, never auto-pick among owned racks.
+- Too-short locked rack: she agreed. Keep the rack, say on the card that it is too short for this tile set.
