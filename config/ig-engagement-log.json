@@ -5262,7 +5262,17 @@
    "method": "No Chrome or Instagram action taken.",
    "carry_over": "Dec 17 (6), Dec 18 (4) and Dec 19 (5) lists still unanswered",
    "repo_note": "Sparse recipe worked."
+  },
+  {
+   "date": "2026-12-20",
+   "time_et": "17:23",
+   "list_sent": false,
+   "list_items": 0,
+   "likes_done": 0,
+   "format": "OVERDUE: Chrome not connected (tabs_context_mcp timed out, then extension disconnected; list_connected_browsers returned none). No Instagram action taken. No list sent today yet; Dec 17 (6), Dec 18 (4), Dec 19 (5) lists still unanswered.",
+   "method": "No Chrome or Instagram action taken.",
+   "repo_note": "Sparse recipe worked."
   }
  ],
- "chrome_closed_notified": "2026-12-16"
+ "chrome_closed_notified": "2026-12-20"
 }
