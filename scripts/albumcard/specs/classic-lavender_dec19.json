@@ -8,6 +8,96 @@
  "mats": [
   {
    "group": "picks",
+   "name": "Lavender",
+   "brand": "Hutch & Nook",
+   "img": "assets/albums/classic-lavender/mats/hutch-nook-lavender.jpg",
+   "why": "Recommended in Tiles & Tablescapes for the Classic lavender (Toby Bananas). Lavender centre with a small floral border.",
+   "retired": false,
+   "fym": "hutchandnook.com/mahjong-mat-lavender",
+   "lowres": false,
+   "holiday": false,
+   "partner": false,
+   "px": [
+    1006,
+    1007
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight",
+   "tnt": true
+  },
+  {
+   "group": "picks",
+   "name": "Regency Scalloped",
+   "brand": "Britt Mills",
+   "img": "assets/albums/classic-lavender/mats/britt-mills-regency-scalloped.jpg",
+   "why": "Recommended in Tiles & Tablescapes for the Classic lavender (Bird Bam Cheer).",
+   "retired": false,
+   "fym": "brittmillsdesign.com/regency-scalloped-neoprene-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1200,
+    1200
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight",
+   "tnt": true
+  },
+  {
+   "group": "picks",
+   "name": "Sapphire Soirée",
+   "brand": "Mahj & Vine",
+   "img": "assets/albums/classic-lavender/mats/mahj-vine-sapphire-soir-e.jpg",
+   "why": "Recommended in Tiles & Tablescapes for the Classic lavender (Bird Bam Cheer, Devine Mahjong).",
+   "retired": false,
+   "fym": "mahjandvine.com/pre-order-coral-orchard-copy",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1160,
+    1200
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight",
+   "tnt": true
+  },
+  {
+   "group": "picks",
+   "name": "Pink Winds",
+   "brand": "Amanda Toppe",
+   "img": "assets/albums/classic-lavender/mats/amanda-toppe-pink-winds.jpg",
+   "why": "Recommended in Tiles & Tablescapes for the Classic lavender (Melanie Maldonado, Devine Mahjong).",
+   "retired": false,
+   "fym": "alb:coquette:Pink Winds",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    615,
+    616
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight",
+   "tnt": true
+  },
+  {
+   "group": "picks",
+   "name": "Butterfly",
+   "brand": "Wren Mats",
+   "img": "assets/albums/classic-lavender/mats/wren-mats-butterfly.jpg",
+   "why": "Recommended in Tiles & Tablescapes for the Classic lavender (Catherine Glenn Kinderknecht, Devine Mahjong).",
+   "retired": false,
+   "fym": "www.wrenmats.com/watercolor-floral-wz34m",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    640,
+    640
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight",
+   "tnt": true
+  },
+  {
+   "group": "picks",
    "name": "Classic Lavender",
    "brand": "Bam Bird Boutique",
    "img": "assets/albums/classic-lavender/mats/bam-bird-boutique-classic-lavender.jpg",
@@ -104,24 +194,6 @@
   },
   {
    "group": "picks",
-   "name": "Sea Glass",
-   "brand": "Let's Be Besties",
-   "img": "assets/albums/classic-lavender/mats/let-s-be-besties-sea-glass.jpg",
-   "why": "Sea glass in lavender, blue and aqua: the backs and two face colors.",
-   "retired": false,
-   "fym": "letsbebesties.com/sea-glass-mahjong-mat-mahj-game-tabletop",
-   "lowres": false,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    2400,
-    2400
-   ],
-   "photo_src": "https://cdn.shopify.com/s/files/1/0717/6178/9088/files/6c876eaa-il_fullxfull.7656285316_k46j.jpg",
-   "photo_match_d": 0.5
-  },
-  {
-   "group": "picks",
    "name": "Peony Reverie",
    "brand": "Mahjong by SI",
    "img": "assets/albums/classic-lavender/mats/mahjong-by-si-peony-reverie.jpg",
@@ -203,22 +275,6 @@
   },
   {
    "group": "picks",
-   "name": "Boots & Bubbles – Soft Blue",
-   "brand": "Bam Bird Boutique",
-   "img": "assets/albums/classic-lavender/mats/bam-bird-boutique-boots-bubbles-soft-blue.jpg",
-   "why": "Bam Bird's soft blue with white blossom corners: the faces' periwinkle.",
-   "retired": false,
-   "fym": "www.bambirdboutique.com/boots-bubbles-neoprene-mahjong-mat?v=52766508056885",
-   "lowres": true,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    320,
-    318
-   ]
-  },
-  {
-   "group": "picks",
    "name": "Bandana – Blue/Pink accents",
    "brand": "Bam Bird Boutique",
    "img": "assets/albums/classic-lavender/mats/bam-bird-boutique-bandana-blue-pink-accents.jpg",
@@ -283,54 +339,6 @@
    "px": [
     745,
     744
-   ]
-  },
-  {
-   "group": "picks",
-   "name": "Pink Lemonade",
-   "brand": "Mahj Mood",
-   "img": "assets/albums/classic-lavender/mats/mahj-mood-pink-lemonade.jpg",
-   "why": "Pink and cream gingham: sweet and simple.",
-   "retired": false,
-   "fym": "mahjmood.com/pink-lemonade-mat",
-   "lowres": false,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    1200,
-    1200
-   ]
-  },
-  {
-   "group": "picks",
-   "name": "Vintage Rose",
-   "brand": "Mahj Squad",
-   "img": "assets/albums/classic-lavender/mats/mahj-squad-vintage-rose.jpg",
-   "why": "Pale pink with a rose lattice: a vintage pink for a classic set.",
-   "retired": false,
-   "fym": "mahjsquadshop.com/vintage-rose-mahjong-mat-pink-mahj-mat-floral-neoprene-mahjongg-mat",
-   "lowres": false,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    1000,
-    1000
-   ]
-  },
-  {
-   "group": "picks",
-   "name": "Seabee Avenue Monstera Plant Mat",
-   "brand": "Middle & Main Mahjong",
-   "img": "assets/albums/classic-lavender/mats/middle-main-mahjong-seabee-avenue-monstera-plant-mat.jpg",
-   "why": "Mint monstera leaves: the aqua on the faces, in a tropical print.",
-   "retired": false,
-   "fym": "www.middleandmainmahjong.com/martha-mae-vintage-quilt-pattern-mat-copy",
-   "lowres": false,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    1197,
-    1200
    ]
   },
   {
@@ -551,19 +559,241 @@
   },
   {
    "group": "picks",
-   "name": "Blue Gingham",
-   "brand": "Wren Mats",
-   "img": "assets/albums/classic-lavender/mats/wren-mats-blue-gingham.jpg",
-   "why": "Tan and white gingham: neutral, lets the tiles lead.",
+   "name": "Bejeweled Blooms",
+   "brand": "Peace Love Mahjong",
+   "img": "assets/albums/classic-lavender/mats/peace-love-mahjong-bejeweled-blooms.jpg",
+   "why": "Purple, pink and teal petals: the lavender backs with the face colours.",
    "retired": false,
-   "fym": "www.wrenmats.com/blue-gingham-mat",
+   "fym": "peacelovemahjong.com/mahjong-mats-flowers?v=52799162351908",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1134,
+    1160
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
+  },
+  {
+   "group": "picks",
+   "name": "Simply Scalloped",
+   "brand": "Bam Bird Boutique",
+   "img": "assets/albums/classic-lavender/mats/bam-bird-boutique-simply-scalloped.jpg",
+   "why": "Bam Bird purple stripe mat, tonal with the backs.",
+   "retired": false,
+   "fym": "www.bambirdboutique.com/simply-scalloped-neoprene-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1200,
+    1198
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
+  },
+  {
+   "group": "picks",
+   "name": "East Meets West – Purple",
+   "brand": "Bam Bird Boutique",
+   "img": "assets/albums/classic-lavender/mats/bam-bird-boutique-east-meets-west-purple.jpg",
+   "why": "Bam Bird plain purple mat, a deeper shade of the backs.",
+   "retired": false,
+   "fym": "www.bambirdboutique.com/east-meets-west-neoprene-mat?v=49857170702645",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1186,
+    1200
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
+  },
+  {
+   "group": "picks",
+   "name": "The Paradise - Lovely Lavender",
+   "brand": "Bird & Bamboo",
+   "img": "assets/albums/classic-lavender/mats/bird-bamboo-the-paradise-lovely-lavender.jpg",
+   "why": "Tonal lavender leaf print, close to the backs.",
+   "retired": false,
+   "fym": "birdandbamboo.com/the-paradise-mahjong-mat-blue-bliss-copy",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1200,
+    1200
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
+  },
+  {
+   "group": "picks",
+   "name": "Retro Waves",
+   "brand": "Mahj & Moon",
+   "img": "assets/albums/classic-lavender/mats/mahj-moon-retro-waves.jpg",
+   "why": "Lavender wave pattern, tonal with the backs.",
+   "retired": false,
+   "fym": "mahjandmoon.com/retro-waves-mahjong-mat-purple",
+   "lowres": true,
+   "holiday": false,
+   "partner": false,
+   "px": [
+    778,
+    780
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
+  },
+  {
+   "group": "picks",
+   "name": "Midnight Mahj – Purple",
+   "brand": "Peace Love Mahjong",
+   "img": "assets/albums/classic-lavender/mats/peace-love-mahjong-midnight-mahj-purple.jpg",
+   "why": "Solid purple with a small pink and teal medallion.",
+   "retired": false,
+   "fym": "peacelovemahjong.com/mahjong-mats-patterns?v=52799194038564",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1055,
+    1079
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
+  },
+  {
+   "group": "picks",
+   "name": "Prism Petals",
+   "brand": "Let's Be Besties",
+   "img": "assets/albums/classic-lavender/mats/let-s-be-besties-prism-petals.jpg",
+   "why": "Lavender, pink and aqua petals: the back colour and the face colours.",
+   "retired": false,
+   "fym": "letsbebesties.com/prismatic-petals-mahjong-mat",
    "lowres": true,
    "holiday": false,
    "partner": true,
    "px": [
-    512,
-    512
-   ]
+    640,
+    640
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
+  },
+  {
+   "group": "picks",
+   "name": "Chantilly",
+   "brand": "Oh My Mahjong",
+   "img": "assets/albums/classic-lavender/mats/oh-my-mahjong-chantilly.jpg",
+   "why": "Periwinkle and lavender with a teal medallion.",
+   "retired": false,
+   "fym": "www.ohmymahjong.com/chantilly-mat",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1200,
+    1197
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
+  },
+  {
+   "group": "picks",
+   "name": "Border – Lavender",
+   "brand": "Peace Love Mahjong",
+   "img": "assets/albums/classic-lavender/mats/peace-love-mahjong-border-lavender.jpg",
+   "why": "Plain lavender close to the backs, with a thin border.",
+   "retired": false,
+   "fym": "peacelovemahjong.com/mahjong-mats-solid-borders?v=52799171526948",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1057,
+    1082
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
+  },
+  {
+   "group": "picks",
+   "name": "Danay",
+   "brand": "Bird & Bamboo",
+   "img": "assets/albums/classic-lavender/mats/bird-bamboo-danay.jpg",
+   "why": "Pale lavender with fine white line work: quiet and tonal.",
+   "retired": false,
+   "fym": "birdandbamboo.com/the-danay-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1200,
+    1200
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
+  },
+  {
+   "group": "picks",
+   "name": "Jubilee Bloom",
+   "brand": "Bird & Bamboo",
+   "img": "assets/albums/classic-lavender/mats/bird-bamboo-jubilee-bloom.jpg",
+   "why": "Lavender centre with a soft green and pink border.",
+   "retired": false,
+   "fym": "birdandbamboo.com/the-jubilee-bloom-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1080,
+    1080
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
+  },
+  {
+   "group": "picks",
+   "name": "Purple English Garden",
+   "brand": "Let's Be Besties",
+   "img": "assets/albums/classic-lavender/mats/let-s-be-besties-purple-english-garden.jpg",
+   "why": "Lavender centre framed in blue and white jars and purple hydrangeas.",
+   "retired": false,
+   "fym": "letsbebesties.com/purple-english-garden-lillian-claire-designs-artist-mahjong-mat",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    640,
+    640
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
+  },
+  {
+   "group": "picks",
+   "name": "Vivara",
+   "brand": "Oh My Mahjong",
+   "img": "assets/albums/classic-lavender/mats/oh-my-mahjong-vivara.jpg",
+   "why": "Periwinkle with pink and lavender florals.",
+   "retired": true,
+   "fym": "www.ohmymahjong.com/vivara-mat-w-tube",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1196,
+    1200
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
+  },
+  {
+   "group": "picks",
+   "name": "James (Pastel Floral)",
+   "brand": "Betty June & Jeannette",
+   "img": "assets/albums/classic-lavender/mats/betty-june-jeannette-james-pastel-floral.jpg",
+   "why": "Pastel aqua and pink tile pattern: picks up the aqua on the faces.",
+   "retired": false,
+   "fym": "www.etsy.com/listing/4483587170/james-pastel-floral",
+   "lowres": true,
+   "holiday": false,
+   "partner": false,
+   "px": [
+    638,
+    640
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
   },
   {
    "group": "holiday",

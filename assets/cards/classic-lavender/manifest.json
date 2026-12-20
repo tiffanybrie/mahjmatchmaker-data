@@ -1,0 +1,1289 @@
+{
+ "set": "Classic Lavender",
+ "status": "DRAFT: Claude's own picks, pending Tiffany's review",
+ "groups": {
+  "picks": "Mat matches for Classic Lavender",
+  "holiday": "Holiday",
+  "yours": "Your adds"
+ },
+ "cards": [
+  {
+   "order": 1,
+   "group": "picks",
+   "mat": "Lavender",
+   "brand": "Hutch & Nook",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": false,
+   "file": "classic-lavender-mahjong-tiles-hutch-and-nook-lavender-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/classic-lavender/mats/hutch-nook-lavender.jpg",
+   "racks": [
+    "Bam Bird Boutique Dusty Lilac Wood",
+    "Bam Bird Boutique Slate Blue"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Macaron Purple",
+    "Virora Purple"
+   ],
+   "why": "Recommended in Tiles & Tablescapes for the Classic lavender (Toby Bananas). Lavender centre with a small floral border.",
+   "fym": "hutchandnook.com/mahjong-mat-lavender",
+   "lowres": false,
+   "caption_note": "TNT rec",
+   "rack_notes": []
+  },
+  {
+   "order": 2,
+   "group": "picks",
+   "mat": "Regency Scalloped",
+   "brand": "Britt Mills",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "classic-lavender-mahjong-tiles-britt-mills-regency-scalloped-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/classic-lavender/mats/britt-mills-regency-scalloped.jpg",
+   "racks": [
+    "Bam Bird Boutique Dusty Lilac Wood",
+    "Bam Bird Boutique Slate Blue"
+   ],
+   "mat_racks": [
+    "Virora Pink",
+    "Bird & Bamboo Pistachio"
+   ],
+   "why": "Recommended in Tiles & Tablescapes for the Classic lavender (Bird Bam Cheer).",
+   "fym": "brittmillsdesign.com/regency-scalloped-neoprene-mahjong-mat",
+   "lowres": false,
+   "caption_note": "TNT rec",
+   "rack_notes": []
+  },
+  {
+   "order": 3,
+   "group": "picks",
+   "mat": "Sapphire Soirée",
+   "brand": "Mahj & Vine",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "classic-lavender-mahjong-tiles-mahj-and-vine-sapphire-soir-e-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/classic-lavender/mats/mahj-vine-sapphire-soir-e.jpg",
+   "racks": [
+    "Bam Bird Boutique Dusty Lilac Wood",
+    "Bam Bird Boutique Slate Blue"
+   ],
+   "mat_racks": [
+    "Miss Mahjong Cornflower Blue Scalloped",
+    "Bird & Bamboo Lavender"
+   ],
+   "why": "Recommended in Tiles & Tablescapes for the Classic lavender (Bird Bam Cheer, Devine Mahjong).",
+   "fym": "mahjandvine.com/pre-order-coral-orchard-copy",
+   "lowres": false,
+   "caption_note": "TNT rec",
+   "rack_notes": []
+  },
+  {
+   "order": 4,
+   "group": "picks",
+   "mat": "Pink Winds",
+   "brand": "Amanda Toppe",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "classic-lavender-mahjong-tiles-amanda-toppe-pink-winds-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/classic-lavender/mats/amanda-toppe-pink-winds.jpg",
+   "racks": [
+    "Bam Bird Boutique Dusty Lilac Wood",
+    "Bam Bird Boutique Slate Blue"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Powder Blue",
+    "Bird & Bamboo Basil"
+   ],
+   "why": "Recommended in Tiles & Tablescapes for the Classic lavender (Melanie Maldonado, Devine Mahjong).",
+   "fym": "alb:coquette:Pink Winds",
+   "lowres": true,
+   "caption_note": "TNT rec",
+   "rack_notes": []
+  },
+  {
+   "order": 5,
+   "group": "picks",
+   "mat": "Butterfly",
+   "brand": "Wren Mats",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "classic-lavender-mahjong-tiles-wren-mats-butterfly-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/classic-lavender/mats/wren-mats-butterfly.jpg",
+   "racks": [
+    "Bam Bird Boutique Dusty Lilac Wood",
+    "Bam Bird Boutique Slate Blue"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Macaron Pink",
+    "Bird & Bamboo Forest Green"
+   ],
+   "why": "Recommended in Tiles & Tablescapes for the Classic lavender (Catherine Glenn Kinderknecht, Devine Mahjong).",
+   "fym": "www.wrenmats.com/watercolor-floral-wz34m",
+   "lowres": true,
+   "caption_note": "TNT rec",
+   "rack_notes": []
+  },
+  {
+   "order": 6,
+   "group": "picks",
+   "mat": "Classic Lavender",
+   "brand": "Bam Bird Boutique",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "classic-lavender-mahjong-tiles-bam-bird-boutique-classic-lavender-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/classic-lavender/mats/bam-bird-boutique-classic-lavender.jpg",
+   "racks": [
+    "Bam Bird Boutique Dusty Lilac Wood",
+    "Bam Bird Boutique Slate Blue"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Macaron Purple",
+    "Bird & Bamboo Lilac"
+   ],
+   "why": "Bam Bird's own Classic Lavender mat: the same lavender as the backs, made to go with this set.",
+   "fym": "www.bambirdboutique.com/neoprene-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 7,
+   "group": "picks",
+   "mat": "The Pink Classic",
+   "brand": "Bam Bird Boutique",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "classic-lavender-mahjong-tiles-bam-bird-boutique-the-pink-classic-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/classic-lavender/mats/bam-bird-boutique-the-pink-classic.jpg",
+   "racks": [
+    "Bam Bird Boutique Dusty Lilac Wood",
+    "Bam Bird Boutique Slate Blue"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Macaron Pink",
+    "Peace Love Mahjong Light Pink"
+   ],
+   "why": "Bam Bird's Pink Classic mat: blush under lavender tiles, soft on soft.",
+   "fym": "www.bambirdboutique.com/classic-neoprene-mahjong-mat-copy",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 8,
+   "group": "picks",
+   "mat": "Classic – Teal",
+   "brand": "Bam Bird Boutique",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "classic-lavender-mahjong-tiles-bam-bird-boutique-classic-teal-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/classic-lavender/mats/bam-bird-boutique-classic-teal.jpg",
+   "racks": [
+    "Bam Bird Boutique Dusty Lilac Wood",
+    "Bam Bird Boutique Slate Blue"
+   ],
+   "mat_racks": [
+    "Virora Spring Jade",
+    "Bird & Bamboo Turks Blue"
+   ],
+   "why": "Bam Bird's Classic Teal mat: clear aqua, plain and bright.",
+   "fym": "www.bambirdboutique.com/neoprene-mat?v=47539954024757",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 9,
+   "group": "picks",
+   "mat": "Lavender Garden Party",
+   "brand": "Miss Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "classic-lavender-mahjong-tiles-miss-mahjong-lavender-garden-party-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/classic-lavender/mats/miss-mahjong-lavender-garden-party.jpg",
+   "racks": [
+    "Bam Bird Boutique Dusty Lilac Wood",
+    "Bam Bird Boutique Slate Blue"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Kelly Green",
+    "Bird & Bamboo Butter"
+   ],
+   "why": "Lavender with blue hydrangeas and green: the back color, in a garden.",
+   "fym": "missmahjong.com/lavender-garden-party-mahjong-playing-mat",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 10,
+   "group": "picks",
+   "mat": "Petalwood",
+   "brand": "Amanda Toppe",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "classic-lavender-mahjong-tiles-amanda-toppe-petalwood-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/classic-lavender/mats/amanda-toppe-petalwood.jpg",
+   "racks": [
+    "Bam Bird Boutique Dusty Lilac Wood",
+    "Bam Bird Boutique Slate Blue"
+   ],
+   "mat_racks": [
+    "Virora Purple",
+    "Bird & Bamboo Lavender"
+   ],
+   "why": "Lilac border with white blossoms around a blush centre: tonal with the backs.",
+   "fym": "alb:coquette:Petalwood",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 11,
+   "group": "picks",
+   "mat": "Girly",
+   "brand": "Royal Mahjong Society",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "classic-lavender-mahjong-tiles-royal-mahjong-society-girly-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/classic-lavender/mats/royal-mahjong-society-girly.jpg",
+   "racks": [
+    "Bam Bird Boutique Dusty Lilac Wood",
+    "Bam Bird Boutique Slate Blue"
+   ],
+   "mat_racks": [
+    "Virora Maldives Green",
+    "Bird & Bamboo White"
+   ],
+   "why": "Pink and lavender stripes with a pastel floral frame: the backs' lavender with every face pastel.",
+   "fym": "theroyalmahjongsociety.com/girly-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 12,
+   "group": "picks",
+   "mat": "Peony Reverie",
+   "brand": "Mahjong by SI",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "classic-lavender-mahjong-tiles-mahjong-by-si-peony-reverie-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/classic-lavender/mats/mahjong-by-si-peony-reverie.jpg",
+   "racks": [
+    "Bam Bird Boutique Dusty Lilac Wood",
+    "Bam Bird Boutique Slate Blue"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Periwinkle Blue",
+    "Bird & Bamboo Cadet"
+   ],
+   "why": "Periwinkle peony line drawing: the faces' blue, in a soft floral.",
+   "fym": "www.mahjongbysi.com/peony-salon-reverie-mahjong-mat",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 13,
+   "group": "picks",
+   "mat": "Martha & Mae Vintage Quilt",
+   "brand": "Middle & Main Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "classic-lavender-mahjong-tiles-middle-and-main-mahjong-martha-and-mae-vintage-quilt-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/classic-lavender/mats/middle-main-mahjong-martha-mae-vintage-quilt.jpg",
+   "racks": [
+    "Bam Bird Boutique Dusty Lilac Wood",
+    "Bam Bird Boutique Slate Blue"
+   ],
+   "mat_racks": [
+    "Miss Mahjong Cornflower Blue Scalloped",
+    "My Fair Mahjong Macaron Purple"
+   ],
+   "why": "Tiny blue vintage floral: the periwinkle on the faces, delicate.",
+   "fym": "www.middleandmainmahjong.com/martha-mae-vintage-quilt-pattern-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 14,
+   "group": "picks",
+   "mat": "Bluebonnet Trails Boots",
+   "brand": "Anders Ruff",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "classic-lavender-mahjong-tiles-anders-ruff-bluebonnet-trails-boots-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/classic-lavender/mats/anders-ruff-bluebonnet-trails-boots.jpg",
+   "racks": [
+    "Bam Bird Boutique Dusty Lilac Wood",
+    "Bam Bird Boutique Slate Blue"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Pebble",
+    "Peace Love Mahjong White"
+   ],
+   "why": "Pale blue quatrefoil with wildflowers: the aqua and periwinkle of the faces.",
+   "fym": "shop.andersruff.com/bluebonnet-trails-boots-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 15,
+   "group": "picks",
+   "mat": "Hydrangea Bliss",
+   "brand": "Amanda Toppe",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "classic-lavender-mahjong-tiles-amanda-toppe-hydrangea-bliss-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/classic-lavender/mats/amanda-toppe-hydrangea-bliss.jpg",
+   "racks": [
+    "Bam Bird Boutique Dusty Lilac Wood",
+    "Bam Bird Boutique Slate Blue"
+   ],
+   "mat_racks": [
+    "Miss Mahjong Cornflower Blue Scalloped",
+    "Bird & Bamboo Moss"
+   ],
+   "why": "Blue and green hydrangea trellis: cool pastels all round.",
+   "fym": "alb:coquette:Hydrangea Bliss",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 16,
+   "group": "picks",
+   "mat": "June Bride",
+   "brand": "Middle & Main Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "classic-lavender-mahjong-tiles-middle-and-main-mahjong-june-bride-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/classic-lavender/mats/middle-main-mahjong-june-bride.jpg",
+   "racks": [
+    "Bam Bird Boutique Dusty Lilac Wood",
+    "Bam Bird Boutique Slate Blue"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Seafoam",
+    "My Fair Mahjong Macaron Blue"
+   ],
+   "why": "White with a fine blue and green floral frame: light and bridal.",
+   "fym": "www.middleandmainmahjong.com/june-bride-bouquet-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 17,
+   "group": "picks",
+   "mat": "Bandana – Blue/Pink accents",
+   "brand": "Bam Bird Boutique",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "classic-lavender-mahjong-tiles-bam-bird-boutique-bandana-blue-pink-accents-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/classic-lavender/mats/bam-bird-boutique-bandana-blue-pink-accents.jpg",
+   "racks": [
+    "Bam Bird Boutique Dusty Lilac Wood",
+    "Bam Bird Boutique Slate Blue"
+   ],
+   "mat_racks": [
+    "Miss Mahjong Cornflower Blue Scalloped",
+    "Bird & Bamboo Ocean Slate"
+   ],
+   "why": "Bam Bird's pale blue bandana with pink accents: blue with a little of the faces' pink.",
+   "fym": "www.bambirdboutique.com/bandana-neoprene-mahjong-mat?v=53345465205045",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 18,
+   "group": "picks",
+   "mat": "Cecily",
+   "brand": "Mahjong by SI",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "classic-lavender-mahjong-tiles-mahjong-by-si-cecily-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/classic-lavender/mats/mahjong-by-si-cecily.jpg",
+   "racks": [
+    "Bam Bird Boutique Dusty Lilac Wood",
+    "Bam Bird Boutique Slate Blue"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Flamingo",
+    "Bird & Bamboo Seafoam"
+   ],
+   "why": "A pastel floral medallion on ivory: pink, aqua and lavender, like the faces.",
+   "fym": "www.mahjongbysi.com/cecily-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 19,
+   "group": "picks",
+   "mat": "Mahj Ever After",
+   "brand": "Anders Ruff",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "classic-lavender-mahjong-tiles-anders-ruff-mahj-ever-after-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/classic-lavender/mats/anders-ruff-mahj-ever-after.jpg",
+   "racks": [
+    "Bam Bird Boutique Dusty Lilac Wood",
+    "Bam Bird Boutique Slate Blue"
+   ],
+   "mat_racks": [
+    "Peace Love Mahjong White",
+    "Bird & Bamboo Shell Pink"
+   ],
+   "why": "Blush with a pale blue toile frame: the faces' pink and blue, both soft.",
+   "fym": "shop.andersruff.com/mahj-ever-after-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 20,
+   "group": "picks",
+   "mat": "Botanical Garden",
+   "brand": "Anders Ruff",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "classic-lavender-mahjong-tiles-anders-ruff-botanical-garden-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/classic-lavender/mats/anders-ruff-botanical-garden.jpg",
+   "racks": [
+    "Bam Bird Boutique Dusty Lilac Wood",
+    "Bam Bird Boutique Slate Blue"
+   ],
+   "mat_racks": [
+    "Middle & Main Milk Glass Scalloped Acrylic",
+    "Peace Love Mahjong Light Pink"
+   ],
+   "why": "Pink damask: the pink on the faces, a little dressed up.",
+   "fym": "shop.andersruff.com/botanical-garden-mahjong-mat",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 21,
+   "group": "picks",
+   "mat": "Sage Green Crocodile Print",
+   "brand": "YOLO Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "classic-lavender-mahjong-tiles-yolo-mahjong-sage-green-crocodile-print-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/classic-lavender/mats/yolo-mahjong-sage-green-crocodile-print.jpg",
+   "racks": [
+    "Bam Bird Boutique Dusty Lilac Wood",
+    "Bam Bird Boutique Slate Blue"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Seafoam",
+    "Bird & Bamboo Jade"
+   ],
+   "why": "Pale mint croc print: a cool, quiet pastel.",
+   "fym": "yolomahjong.com/sage-green-crocodile-print-mahjong-mat-shipped-rolled-up",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 22,
+   "group": "picks",
+   "mat": "Green Gingham",
+   "brand": "Wren Mats",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "classic-lavender-mahjong-tiles-wren-mats-green-gingham-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/classic-lavender/mats/wren-mats-green-gingham.jpg",
+   "racks": [
+    "Bam Bird Boutique Dusty Lilac Wood",
+    "Bam Bird Boutique Slate Blue"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Seafoam",
+    "Bird & Bamboo Jade"
+   ],
+   "why": "Sage green gingham: a soft green that suits every pastel here.",
+   "fym": "www.wrenmats.com/the-pink-mat-rye8z",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 23,
+   "group": "picks",
+   "mat": "Ivory Crocodile Print",
+   "brand": "YOLO Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "classic-lavender-mahjong-tiles-yolo-mahjong-ivory-crocodile-print-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/classic-lavender/mats/yolo-mahjong-ivory-crocodile-print.jpg",
+   "racks": [
+    "Bam Bird Boutique Dusty Lilac Wood",
+    "Bam Bird Boutique Slate Blue"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Yellow",
+    "Bird & Bamboo Butter"
+   ],
+   "why": "Ivory croc print: a quiet neutral with texture.",
+   "fym": "yolomahjong.com/ivory-crocodile-print-mahjong-mat-shipped-rolled-up",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 24,
+   "group": "picks",
+   "mat": "Vegan Leather – Cream",
+   "brand": "Bam Bird Boutique",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "classic-lavender-mahjong-tiles-bam-bird-boutique-vegan-leather-cream-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/classic-lavender/mats/bam-bird-boutique-vegan-leather-cream.jpg",
+   "racks": [
+    "Bam Bird Boutique Dusty Lilac Wood",
+    "Bam Bird Boutique Slate Blue"
+   ],
+   "mat_racks": [
+    "Peace Love Mahjong White",
+    "Bird & Bamboo Cream"
+   ],
+   "why": "Bam Bird's cream: the face layer's ivory, as a plain ground.",
+   "fym": "www.bambirdboutique.com/origami-leather-mat?v=51114566779189",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 25,
+   "group": "picks",
+   "mat": "Gingham - Blue Bird",
+   "brand": "Peace Love Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "classic-lavender-mahjong-tiles-peace-love-mahjong-gingham-blue-bird-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/classic-lavender/mats/peace-love-mahjong-gingham-blue-bird.jpg",
+   "racks": [
+    "Bam Bird Boutique Dusty Lilac Wood",
+    "Bam Bird Boutique Slate Blue"
+   ],
+   "mat_racks": [
+    "Miss Mahjong Cornflower Blue Scalloped",
+    "My Fair Mahjong Macaron Blue"
+   ],
+   "why": "Blue gingham with a green border: the faces' blue, picnic style.",
+   "fym": "peacelovemahjong.com/mahjong-mats-plaid-striped?v=52798578852132",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 26,
+   "group": "picks",
+   "mat": "Mint Green Jester",
+   "brand": "Sweet Jojo Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "classic-lavender-mahjong-tiles-sweet-jojo-mahjong-mint-green-jester-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/classic-lavender/mats/sweet-jojo-mahjong-mint-green-jester.jpg",
+   "racks": [
+    "Bam Bird Boutique Dusty Lilac Wood",
+    "Bam Bird Boutique Slate Blue"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Harbor Blue",
+    "Bird & Bamboo Jade"
+   ],
+   "why": "Pink and green florals around a blue frame: the faces' pink and blue.",
+   "fym": "sweetjojomahjong.com/mint-green-jester-collection-mahjong-mat-for-table-shipped-rolled",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 27,
+   "group": "picks",
+   "mat": "Secret Garden",
+   "brand": "Anders Ruff",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "classic-lavender-mahjong-tiles-anders-ruff-secret-garden-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/classic-lavender/mats/anders-ruff-secret-garden.jpg",
+   "racks": [
+    "Bam Bird Boutique Dusty Lilac Wood",
+    "Bam Bird Boutique Slate Blue"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Seafoam",
+    "Bird & Bamboo Forest Green"
+   ],
+   "why": "Green garden trellis around a pale blue centre: green with the faces' blue.",
+   "fym": "shop.andersruff.com/secret-garden-mahjong-mat",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 28,
+   "group": "picks",
+   "mat": "Oushak",
+   "brand": "Mahj Squad",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "classic-lavender-mahjong-tiles-mahj-squad-oushak-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/classic-lavender/mats/mahj-squad-oushak.jpg",
+   "racks": [
+    "Bam Bird Boutique Dusty Lilac Wood",
+    "Bam Bird Boutique Slate Blue"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Seafoam",
+    "Bird & Bamboo Turks Blue"
+   ],
+   "why": "Pastel rug pattern in aqua, pink and green: the faces' whole palette.",
+   "fym": "mahjsquadshop.com/oushak-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 29,
+   "group": "picks",
+   "mat": "Hey Baby",
+   "brand": "Hip Hip Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "classic-lavender-mahjong-tiles-hip-hip-mahjong-hey-baby-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/classic-lavender/mats/hip-hip-mahjong-hey-baby.jpg",
+   "racks": [
+    "Bam Bird Boutique Dusty Lilac Wood",
+    "Bam Bird Boutique Slate Blue"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Macaron Purple",
+    "Bird & Bamboo Tiffany Dusk"
+   ],
+   "why": "Pastel balloons in lavender, mint and pink: baby pastels for a pastel set.",
+   "fym": "www.hiphipmahjong.com/hey-baby-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 30,
+   "group": "picks",
+   "mat": "Paisley Petals",
+   "brand": "Let's Be Besties",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "classic-lavender-mahjong-tiles-lets-be-besties-paisley-petals-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/classic-lavender/mats/let-s-be-besties-paisley-petals.jpg",
+   "racks": [
+    "Bam Bird Boutique Dusty Lilac Wood",
+    "Bam Bird Boutique Slate Blue"
+   ],
+   "mat_racks": [
+    "Virora Maldives Green",
+    "Bird & Bamboo Jade"
+   ],
+   "why": "Aqua and blue paisley with a coral bloom: the faces' aqua with a pop.",
+   "fym": "letsbebesties.com/paisley-petals-neoprene-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 31,
+   "group": "picks",
+   "mat": "Vintage Plum",
+   "brand": "Bam Bird Boutique",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "classic-lavender-mahjong-tiles-bam-bird-boutique-vintage-plum-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/classic-lavender/mats/bam-bird-boutique-vintage-plum.jpg",
+   "racks": [
+    "Bam Bird Boutique Dusty Lilac Wood",
+    "Bam Bird Boutique Slate Blue"
+   ],
+   "mat_racks": [
+    "Virora Pink",
+    "Bird & Bamboo Light Pink"
+   ],
+   "why": "Bam Bird's Vintage Plum: a deeper pink for contrast.",
+   "fym": "www.bambirdboutique.com/vintage-plum-neoprene-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 32,
+   "group": "picks",
+   "mat": "Rebekah’s Wedding Pattern Mat",
+   "brand": "Middle & Main Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "classic-lavender-mahjong-tiles-middle-and-main-mahjong-rebekah-s-wedding-pattern-mat-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/classic-lavender/mats/middle-main-mahjong-rebekah-s-wedding-pattern-mat.jpg",
+   "racks": [
+    "Bam Bird Boutique Dusty Lilac Wood",
+    "Bam Bird Boutique Slate Blue"
+   ],
+   "mat_racks": [
+    "Miss Mahjong Cornflower Blue Scalloped",
+    "My Fair Mahjong Macaron Blue"
+   ],
+   "why": "Blue and white lattice: crisp and cool.",
+   "fym": "www.middleandmainmahjong.com/rebekah-s-wedding-pattern-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 33,
+   "group": "picks",
+   "mat": "Fifth Ave",
+   "brand": "Let's Be Besties",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "classic-lavender-mahjong-tiles-lets-be-besties-fifth-ave-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/classic-lavender/mats/let-s-be-besties-fifth-ave.jpg",
+   "racks": [
+    "Bam Bird Boutique Dusty Lilac Wood",
+    "Bam Bird Boutique Slate Blue"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Mauve",
+    "Bird & Bamboo Peachy"
+   ],
+   "why": "Blush damask around a pale pink centre: the faces' pink, softly.",
+   "fym": "letsbebesties.com/fifth-ave-lillian-claire-designs-artist-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 34,
+   "group": "picks",
+   "mat": "Bejeweled Blooms",
+   "brand": "Peace Love Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "classic-lavender-mahjong-tiles-peace-love-mahjong-bejeweled-blooms-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/classic-lavender/mats/peace-love-mahjong-bejeweled-blooms.jpg",
+   "racks": [
+    "Bam Bird Boutique Dusty Lilac Wood",
+    "Bam Bird Boutique Slate Blue"
+   ],
+   "mat_racks": [
+    "Anders Ruff MAHJenta Pink Scalloped",
+    "My Fair Mahjong Macaron Purple"
+   ],
+   "why": "Purple, pink and teal petals: the lavender backs with the face colours.",
+   "fym": "peacelovemahjong.com/mahjong-mats-flowers?v=52799162351908",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 35,
+   "group": "picks",
+   "mat": "Simply Scalloped",
+   "brand": "Bam Bird Boutique",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "classic-lavender-mahjong-tiles-bam-bird-boutique-simply-scalloped-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/classic-lavender/mats/bam-bird-boutique-simply-scalloped.jpg",
+   "racks": [
+    "Bam Bird Boutique Dusty Lilac Wood",
+    "Bam Bird Boutique Slate Blue"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Purple",
+    "Virora Purple"
+   ],
+   "why": "Bam Bird purple stripe mat, tonal with the backs.",
+   "fym": "www.bambirdboutique.com/simply-scalloped-neoprene-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 36,
+   "group": "picks",
+   "mat": "East Meets West – Purple",
+   "brand": "Bam Bird Boutique",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "classic-lavender-mahjong-tiles-bam-bird-boutique-east-meets-west-purple-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/classic-lavender/mats/bam-bird-boutique-east-meets-west-purple.jpg",
+   "racks": [
+    "Bam Bird Boutique Dusty Lilac Wood",
+    "Bam Bird Boutique Slate Blue"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Berry Purple",
+    "Bird & Bamboo Petal Purple"
+   ],
+   "why": "Bam Bird plain purple mat, a deeper shade of the backs.",
+   "fym": "www.bambirdboutique.com/east-meets-west-neoprene-mat?v=49857170702645",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 37,
+   "group": "picks",
+   "mat": "The Paradise - Lovely Lavender",
+   "brand": "Bird & Bamboo",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "classic-lavender-mahjong-tiles-bird-and-bamboo-the-paradise-lovely-lavender-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/classic-lavender/mats/bird-bamboo-the-paradise-lovely-lavender.jpg",
+   "racks": [
+    "Bam Bird Boutique Dusty Lilac Wood",
+    "Bam Bird Boutique Slate Blue"
+   ],
+   "mat_racks": [
+    "Virora Purple",
+    "Bird & Bamboo Cornflower Blue"
+   ],
+   "why": "Tonal lavender leaf print, close to the backs.",
+   "fym": "birdandbamboo.com/the-paradise-mahjong-mat-blue-bliss-copy",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 38,
+   "group": "picks",
+   "mat": "Retro Waves",
+   "brand": "Mahj & Moon",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": false,
+   "file": "classic-lavender-mahjong-tiles-mahj-and-moon-retro-waves-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/classic-lavender/mats/mahj-moon-retro-waves.jpg",
+   "racks": [
+    "Bam Bird Boutique Dusty Lilac Wood",
+    "Bam Bird Boutique Slate Blue"
+   ],
+   "mat_racks": [
+    "Virora Purple",
+    "Bird & Bamboo Lavender"
+   ],
+   "why": "Lavender wave pattern, tonal with the backs.",
+   "fym": "mahjandmoon.com/retro-waves-mahjong-mat-purple",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 39,
+   "group": "picks",
+   "mat": "Midnight Mahj – Purple",
+   "brand": "Peace Love Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "classic-lavender-mahjong-tiles-peace-love-mahjong-midnight-mahj-purple-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/classic-lavender/mats/peace-love-mahjong-midnight-mahj-purple.jpg",
+   "racks": [
+    "Bam Bird Boutique Dusty Lilac Wood",
+    "Bam Bird Boutique Slate Blue"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Purple",
+    "Bird & Bamboo Periwinkle Blue"
+   ],
+   "why": "Solid purple with a small pink and teal medallion.",
+   "fym": "peacelovemahjong.com/mahjong-mats-patterns?v=52799194038564",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 40,
+   "group": "picks",
+   "mat": "Prism Petals",
+   "brand": "Let's Be Besties",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "classic-lavender-mahjong-tiles-lets-be-besties-prism-petals-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/classic-lavender/mats/let-s-be-besties-prism-petals.jpg",
+   "racks": [
+    "Bam Bird Boutique Dusty Lilac Wood",
+    "Bam Bird Boutique Slate Blue"
+   ],
+   "mat_racks": [
+    "Virora Purple",
+    "My Fair Mahjong Macaron Purple"
+   ],
+   "why": "Lavender, pink and aqua petals: the back colour and the face colours.",
+   "fym": "letsbebesties.com/prismatic-petals-mahjong-mat",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 41,
+   "group": "picks",
+   "mat": "Chantilly",
+   "brand": "Oh My Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "classic-lavender-mahjong-tiles-oh-my-mahjong-chantilly-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/classic-lavender/mats/oh-my-mahjong-chantilly.jpg",
+   "racks": [
+    "Bam Bird Boutique Dusty Lilac Wood",
+    "Bam Bird Boutique Slate Blue"
+   ],
+   "mat_racks": [
+    "Middle & Main White Lace Acrylic",
+    "Mahjong Register Peacock Teal"
+   ],
+   "why": "Periwinkle and lavender with a teal medallion.",
+   "fym": "www.ohmymahjong.com/chantilly-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 42,
+   "group": "picks",
+   "mat": "Border – Lavender",
+   "brand": "Peace Love Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "classic-lavender-mahjong-tiles-peace-love-mahjong-border-lavender-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/classic-lavender/mats/peace-love-mahjong-border-lavender.jpg",
+   "racks": [
+    "Bam Bird Boutique Dusty Lilac Wood",
+    "Bam Bird Boutique Slate Blue"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Macaron Purple",
+    "Bird & Bamboo Petal Purple"
+   ],
+   "why": "Plain lavender close to the backs, with a thin border.",
+   "fym": "peacelovemahjong.com/mahjong-mats-solid-borders?v=52799171526948",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 43,
+   "group": "picks",
+   "mat": "Danay",
+   "brand": "Bird & Bamboo",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "classic-lavender-mahjong-tiles-bird-and-bamboo-danay-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/classic-lavender/mats/bird-bamboo-danay.jpg",
+   "racks": [
+    "Bam Bird Boutique Dusty Lilac Wood",
+    "Bam Bird Boutique Slate Blue"
+   ],
+   "mat_racks": [
+    "Virora Purple",
+    "My Fair Mahjong Macaron Purple"
+   ],
+   "why": "Pale lavender with fine white line work: quiet and tonal.",
+   "fym": "birdandbamboo.com/the-danay-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 44,
+   "group": "picks",
+   "mat": "Jubilee Bloom",
+   "brand": "Bird & Bamboo",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "classic-lavender-mahjong-tiles-bird-and-bamboo-jubilee-bloom-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/classic-lavender/mats/bird-bamboo-jubilee-bloom.jpg",
+   "racks": [
+    "Bam Bird Boutique Dusty Lilac Wood",
+    "Bam Bird Boutique Slate Blue"
+   ],
+   "mat_racks": [
+    "Virora Purple",
+    "Bird & Bamboo Pistachio"
+   ],
+   "why": "Lavender centre with a soft green and pink border.",
+   "fym": "birdandbamboo.com/the-jubilee-bloom-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 45,
+   "group": "picks",
+   "mat": "Purple English Garden",
+   "brand": "Let's Be Besties",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "classic-lavender-mahjong-tiles-lets-be-besties-purple-english-garden-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/classic-lavender/mats/let-s-be-besties-purple-english-garden.jpg",
+   "racks": [
+    "Bam Bird Boutique Dusty Lilac Wood",
+    "Bam Bird Boutique Slate Blue"
+   ],
+   "mat_racks": [
+    "Virora Purple",
+    "Bird & Bamboo Periwinkle Blue"
+   ],
+   "why": "Lavender centre framed in blue and white jars and purple hydrangeas.",
+   "fym": "letsbebesties.com/purple-english-garden-lillian-claire-designs-artist-mahjong-mat",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 46,
+   "group": "picks",
+   "mat": "Vivara",
+   "brand": "Oh My Mahjong",
+   "retired_mat": true,
+   "holiday": false,
+   "partner": true,
+   "file": "classic-lavender-mahjong-tiles-oh-my-mahjong-vivara-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/classic-lavender/mats/oh-my-mahjong-vivara.jpg",
+   "racks": [
+    "Bam Bird Boutique Dusty Lilac Wood",
+    "Bam Bird Boutique Slate Blue"
+   ],
+   "mat_racks": [
+    "Oh My Mahjong Hot Pink",
+    "Oh My Mahjong White Acrylic"
+   ],
+   "why": "Periwinkle with pink and lavender florals.",
+   "fym": "www.ohmymahjong.com/vivara-mat-w-tube",
+   "lowres": false,
+   "caption_note": "Retired",
+   "rack_notes": []
+  },
+  {
+   "order": 47,
+   "group": "picks",
+   "mat": "James (Pastel Floral)",
+   "brand": "Betty June & Jeannette",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": false,
+   "file": "classic-lavender-mahjong-tiles-betty-june-and-jeannette-james-pastel-floral-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/classic-lavender/mats/betty-june-jeannette-james-pastel-floral.jpg",
+   "racks": [
+    "Bam Bird Boutique Dusty Lilac Wood",
+    "Bam Bird Boutique Slate Blue"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Macaron Green",
+    "Peace Love Mahjong Pink"
+   ],
+   "why": "Pastel aqua and pink tile pattern: picks up the aqua on the faces.",
+   "fym": "www.etsy.com/listing/4483587170/james-pastel-floral",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 48,
+   "group": "holiday",
+   "mat": "Blue Christmas",
+   "brand": "Mahj Squad",
+   "retired_mat": false,
+   "holiday": true,
+   "partner": true,
+   "file": "classic-lavender-mahjong-tiles-mahj-squad-blue-christmas-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/classic-lavender/mats/mahj-squad-blue-christmas.jpg",
+   "racks": [
+    "Bam Bird Boutique Dusty Lilac Wood",
+    "Bam Bird Boutique Slate Blue"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Seafoam",
+    "Peace Love Mahjong Light Pink"
+   ],
+   "why": "Pale blue with a green and pink trellis and a holly bouquet: a pastel Christmas.",
+   "fym": "mahjsquadshop.com/blue-christmas-mahjong-mat",
+   "lowres": false,
+   "caption_note": "Holiday match",
+   "rack_notes": []
+  },
+  {
+   "order": 49,
+   "group": "holiday",
+   "mat": "Hiverelle",
+   "brand": "Virora Mahjong",
+   "retired_mat": false,
+   "holiday": true,
+   "partner": true,
+   "file": "classic-lavender-mahjong-tiles-virora-mahjong-hiverelle-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/classic-lavender/mats/virora-mahjong-hiverelle.jpg",
+   "racks": [
+    "Bam Bird Boutique Dusty Lilac Wood",
+    "Bam Bird Boutique Slate Blue"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Macaron Blue",
+    "Bird & Bamboo Light Blue"
+   ],
+   "why": "Icy blue stripes with tiny skaters: winter in the faces' blues.",
+   "fym": "www.viroramahjong.com/hiverelle",
+   "lowres": false,
+   "caption_note": "Holiday match",
+   "rack_notes": []
+  },
+  {
+   "order": 50,
+   "group": "holiday",
+   "mat": "Joy To Your World",
+   "brand": "Miss Mahjong",
+   "retired_mat": false,
+   "holiday": true,
+   "partner": true,
+   "file": "classic-lavender-mahjong-tiles-miss-mahjong-joy-to-your-world-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/classic-lavender/mats/miss-mahjong-joy-to-your-world.jpg",
+   "racks": [
+    "Bam Bird Boutique Dusty Lilac Wood",
+    "Bam Bird Boutique Slate Blue"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Jade",
+    "Bird & Bamboo Cream"
+   ],
+   "why": "A taupe winter village with pink and green: soft, not loud.",
+   "fym": "missmahjong.com/joy-to-your-world-mahjong-playing-mat",
+   "lowres": true,
+   "caption_note": "Holiday match",
+   "rack_notes": []
+  },
+  {
+   "order": 51,
+   "group": "holiday",
+   "mat": "Vintage Noel",
+   "brand": "Peace Love Mahjong",
+   "retired_mat": false,
+   "holiday": true,
+   "partner": true,
+   "file": "classic-lavender-mahjong-tiles-peace-love-mahjong-vintage-noel-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/classic-lavender/mats/peace-love-mahjong-vintage-noel.jpg",
+   "racks": [
+    "Bam Bird Boutique Dusty Lilac Wood",
+    "Bam Bird Boutique Slate Blue"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Teal",
+    "Bird & Bamboo Dijon"
+   ],
+   "why": "A pink and gold ornament on cream with green: a gentle holiday mat.",
+   "fym": "peacelovemahjong.com/mahjong-mats-holiday?v=67570521407780",
+   "lowres": false,
+   "caption_note": "Holiday match",
+   "rack_notes": []
+  }
+ ],
+ "title_color": "#7d6bb5",
+ "tile": "assets/tiles/album/classic-lavender-split.jpg",
+ "racks_note": "tile racks = Bam Bird Boutique Dusty Lilac Wood + Bam Bird Boutique Slate Blue; mat racks = partner racks first, picked from each mat's own colours (accent, not tonal), else nearest Bird & Bamboo"
+}
