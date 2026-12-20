@@ -2443,6 +2443,155 @@
    "rack_labels": {
     "Miss Mahjong Blonde Tortoise and Brass Acrylic": "Blonde Tortoise & Brass"
    }
+  },
+  "la-vie-en-mahj": {
+   "name": "La Vie en Mahj",
+   "col": "#7b2136",
+   "brand": "Maison Mahj",
+   "sub": "Marigold backs with a burgundy stripe layer",
+   "backs": [
+    [
+     "MARIGOLD",
+     "#d9ab0b",
+     "back"
+    ],
+    [
+     "BURGUNDY",
+     "#7b2136",
+     "stripe layer"
+    ],
+    [
+     "CREAM",
+     "#f3ead2",
+     "face layer"
+    ]
+   ],
+   "faces": [
+    [
+     "GOLD",
+     "#c79a3a"
+    ],
+    [
+     "FRENCH BLUE",
+     "#4f8fd0"
+    ],
+    [
+     "GREEN",
+     "#2f8f5a"
+    ],
+    [
+     "RED",
+     "#c8323c"
+    ],
+    [
+     "PINK",
+     "#e58fa8"
+    ]
+   ],
+   "racks": [
+    "Bam Bird Boutique Mulberry Wood",
+    "Peace Love Mahjong Oak"
+   ],
+   "rack_imgs": {
+    "Bam Bird Boutique Mulberry Wood": "assets/racks/card/bam-bird-boutique-mulberry-wood.png",
+    "Peace Love Mahjong Oak": "assets/racks/card/peace-love-mahjong-oak.png"
+   },
+   "tile": "assets/tiles/album/la-vie-en-mahj.jpg",
+   "tag": [
+    "Eiffel Towers, macarons and carousels",
+    "marigold backs, burgundy stripe"
+   ],
+   "mats": [
+    "The Signature House",
+    "The Rue de Paris",
+    "Yellow and Bird Bam"
+   ],
+   "mat_imgs": {
+    "The Signature House": "assets/albums/la-vie-en-mahj/mats/maison-mahj-the-signature-house.jpg",
+    "The Rue de Paris": "assets/albums/la-vie-en-mahj/mats/maison-mahj-the-rue-de-paris.jpg",
+    "Yellow and Bird Bam": "assets/albums/la-vie-en-mahj/mats/wren-mats-yellow-and-bird-bam.jpg"
+   },
+   "mat_labels": {
+    "The Signature House": "The Signature House",
+    "The Rue de Paris": "The Rue de Paris",
+    "Yellow and Bird Bam": "Yellow & Bird Bamboo"
+   },
+   "title_min": 44,
+   "shop": "Shop La Vie en Mahj · Maison Mahj",
+   "shop_m": "Shop La Vie en Mahj · Maison Mahj",
+   "draft": "Dec 19 2026 (Main, night queue): colours BY SIGHT from Maison Mahj's listing photos (not measured yet: the listing photos are moody, lit shots); back hex from the app's own set colour. Racks are placeholders for her call; Maison Mahj's own racks are not in the rack catalog."
+  },
+  "empire-state-of-mahj": {
+   "name": "Empire State of Mahj",
+   "col": "#1f4a2e",
+   "brand": "Maison Mahj",
+   "sub": "Forest green backs with cream faces",
+   "backs": [
+    [
+     "FOREST GREEN",
+     "#1f4a2e",
+     "back"
+    ],
+    [
+     "CREAM",
+     "#f1ecd9",
+     "face layer"
+    ]
+   ],
+   "faces": [
+    [
+     "RED",
+     "#c8323c"
+    ],
+    [
+     "NAVY",
+     "#1f3a7a"
+    ],
+    [
+     "GOLD",
+     "#c9a23a"
+    ],
+    [
+     "GREEN",
+     "#2f6a3c"
+    ],
+    [
+     "PINK",
+     "#e58fa8"
+    ]
+   ],
+   "racks": [
+    "Bam Bird Boutique Walnut",
+    "Peace Love Mahjong Oak"
+   ],
+   "rack_imgs": {
+    "Bam Bird Boutique Walnut": "assets/racks/card/bam-bird-boutique-walnut.png",
+    "Peace Love Mahjong Oak": "assets/racks/card/peace-love-mahjong-oak.png"
+   },
+   "tile": "assets/tiles/album/empire-state-of-mahj.jpg",
+   "tag": [
+    "Martinis, brownstones and the skyline",
+    "forest green backs, cream faces"
+   ],
+   "mats": [
+    "The Olive City",
+    "Speakeasy (Lillian Claire Designs)",
+    "Plaid – Green and Blue"
+   ],
+   "mat_imgs": {
+    "The Olive City": "assets/albums/empire-state-of-mahj/mats/maison-mahj-the-olive-city.jpg",
+    "Speakeasy (Lillian Claire Designs)": "assets/albums/empire-state-of-mahj/mats/let-s-be-besties-speakeasy-lillian-claire-designs.jpg",
+    "Plaid – Green and Blue": "assets/albums/empire-state-of-mahj/mats/bam-bird-boutique-plaid-green-and-blue.jpg"
+   },
+   "mat_labels": {
+    "The Olive City": "The Olive City",
+    "Speakeasy (Lillian Claire Designs)": "Speakeasy",
+    "Plaid – Green and Blue": "Green & Blue Plaid"
+   },
+   "title_min": 44,
+   "shop": "Shop Empire State of Mahj · Maison Mahj",
+   "shop_m": "Shop Empire State of Mahj · Maison Mahj",
+   "draft": "Dec 19 2026 (Main, night queue): colours BY SIGHT from Maison Mahj's listing photos (not measured yet: the listing photos are moody, lit shots); back hex from the app's own set colour. Racks are placeholders for her call; Maison Mahj's own racks are not in the rack catalog."
   }
  },
  "_note_oct19_catchup": "Oct 19 catch-up: shangri-la, lilac-soiree, preppy-soiree, spring-love, sunday-tile-set got mat_imgs/rack_imgs and were rendered with the existing style. They use 'tag' (factual). When Tiffany approves the Papaya profile_line style, add profile_line to each set and re-run build.py <key>; nothing else changes."
