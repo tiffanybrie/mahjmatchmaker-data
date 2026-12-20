@@ -3237,6 +3237,205 @@
    "shop": "Shop Boots & Bubbles · Bam Bird Boutique",
    "shop_m": "Shop Boots & Bubbles · Bam Bird Boutique",
    "_draft": "Dec 19 2026 draft (Main). Racks are a draft; hers to pick."
+  },
+  "classic-lavender": {
+   "name": "Classic Lavender",
+   "col": "#7d6bb5",
+   "brand": "Bam Bird Boutique",
+   "sub": "Lavender backs with an etched flower",
+   "backs": [
+    [
+     "LAVENDER",
+     "#aea3cd",
+     "lavender back"
+    ],
+    [
+     "IVORY",
+     "#f4efe6",
+     "face layer"
+    ]
+   ],
+   "faces": [
+    [
+     "LAVENDER",
+     "#9c8fd0"
+    ],
+    [
+     "AQUA",
+     "#9fd0d6"
+    ],
+    [
+     "PINK",
+     "#d35780"
+    ],
+    [
+     "PERIWINKLE",
+     "#a5b4d9"
+    ]
+   ],
+   "racks": [
+    "Bam Bird Boutique Dusty Lilac Wood",
+    "Bam Bird Boutique Slate Blue"
+   ],
+   "rack_imgs": {
+    "Bam Bird Boutique Dusty Lilac Wood": "assets/racks/card/bam-bird-boutique-dusty-lilac-wood.png",
+    "Bam Bird Boutique Slate Blue": "assets/racks/card/bam-bird-boutique-slate-blue.png"
+   },
+   "tile": "assets/tiles/album/classic-lavender-split.jpg",
+   "tag": [
+    "Lavender + soft pastels",
+    "lavender, aqua & pink faces"
+   ],
+   "mats": [
+    "Classic Lavender",
+    "The Pink Classic",
+    "Classic – Teal"
+   ],
+   "mat_imgs": {
+    "Classic Lavender": "assets/albums/classic-lavender/mats/bam-bird-boutique-classic-lavender.jpg",
+    "The Pink Classic": "assets/albums/classic-lavender/mats/bam-bird-boutique-the-pink-classic.jpg",
+    "Classic – Teal": "assets/albums/classic-lavender/mats/bam-bird-boutique-classic-teal.jpg"
+   },
+   "shop": "Shop Classic · Bam Bird Boutique",
+   "shop_m": "Shop Classic · Bam Bird Boutique",
+   "_draft": "Dec 19 2026 draft (Main). Racks are a draft; hers to pick."
+  },
+  "classic-teal": {
+   "name": "Classic Teal",
+   "col": "#3f8591",
+   "brand": "Bam Bird Boutique",
+   "sub": "Teal backs with an etched flower",
+   "backs": [
+    [
+     "TEAL",
+     "#67a2ac",
+     "teal back"
+    ],
+    [
+     "IVORY",
+     "#f4efe6",
+     "face layer"
+    ]
+   ],
+   "faces": [
+    [
+     "LAVENDER",
+     "#9c8fd0"
+    ],
+    [
+     "AQUA",
+     "#9fd0d6"
+    ],
+    [
+     "PINK",
+     "#d35780"
+    ],
+    [
+     "PERIWINKLE",
+     "#a5b4d9"
+    ]
+   ],
+   "racks": [
+    "Bam Bird Boutique Teal Wood",
+    "Bam Bird Boutique Slate Blue"
+   ],
+   "rack_imgs": {
+    "Bam Bird Boutique Teal Wood": "assets/racks/card/bam-bird-boutique-teal-wood.png",
+    "Bam Bird Boutique Slate Blue": "assets/racks/card/bam-bird-boutique-slate-blue.png"
+   },
+   "tile": "assets/tiles/album/classic-teal-split.jpg",
+   "tag": [
+    "Teal + soft pastels",
+    "lavender, aqua & pink faces"
+   ],
+   "mats": [
+    "Classic – Teal",
+    "The Pink Classic",
+    "Classic Lavender"
+   ],
+   "mat_imgs": {
+    "Classic – Teal": "assets/albums/classic-teal/mats/bam-bird-boutique-classic-teal.jpg",
+    "The Pink Classic": "assets/albums/classic-teal/mats/bam-bird-boutique-the-pink-classic.jpg",
+    "Classic Lavender": "assets/albums/classic-teal/mats/bam-bird-boutique-classic-lavender.jpg"
+   },
+   "shop": "Shop Classic · Bam Bird Boutique",
+   "shop_m": "Shop Classic · Bam Bird Boutique",
+   "_draft": "Dec 19 2026 draft (Main). Racks are a draft; hers to pick."
+  },
+  "mcm-navy-olive": {
+   "name": "MCM Navy/Olive",
+   "col": "#1f2a5a",
+   "brand": "Bam Bird Boutique",
+   "sub": "Navy backs with a mid-century motif",
+   "backs": [
+    [
+     "NAVY",
+     "#1b2038",
+     "deep blue back"
+    ],
+    [
+     "TEAL",
+     "#3fa7a0",
+     "motif accent"
+    ],
+    [
+     "IVORY",
+     "#f4efe6",
+     "face layer"
+    ]
+   ],
+   "faces": [
+    [
+     "TEAL",
+     "#2f8f8f"
+    ],
+    [
+     "NAVY",
+     "#2f3b4a"
+    ],
+    [
+     "OLIVE",
+     "#8a8a35"
+    ],
+    [
+     "PINK",
+     "#e58fb0"
+    ],
+    [
+     "RUST",
+     "#aa5b46"
+    ]
+   ],
+   "racks": [
+    "Bam Bird Boutique Indigo",
+    "Bam Bird Boutique Olive"
+   ],
+   "rack_imgs": {
+    "Bam Bird Boutique Indigo": "assets/racks/card/bam-bird-boutique-indigo.png",
+    "Bam Bird Boutique Olive": "assets/racks/card/bam-bird-boutique-olive.png"
+   },
+   "tile": "assets/tiles/album/mcm-navy-olive-split.jpg",
+   "tag": [
+    "Mid-century navy + olive",
+    "teal, pink & rust faces"
+   ],
+   "mats": [
+    "MCM – Mod Geo- Blue/Pink",
+    "Midnight Mosaic",
+    "Mid Century Floral"
+   ],
+   "mat_imgs": {
+    "MCM – Mod Geo- Blue/Pink": "assets/albums/mcm-navy-olive/mats/bam-bird-boutique-mcm-mod-geo-blue-pink.jpg",
+    "Midnight Mosaic": "assets/albums/mcm-navy-olive/mats/let-s-be-besties-midnight-mosaic.jpg",
+    "Mid Century Floral": "assets/albums/mcm-navy-olive/mats/let-s-be-besties-mid-century-floral.jpg"
+   },
+   "mat_labels": {
+    "MCM – Mod Geo- Blue/Pink": "MCM Mod Geo Blue",
+    "Mid Century Floral": "Mid Century Floral"
+   },
+   "shop": "Shop MCM · Bam Bird Boutique",
+   "shop_m": "Shop MCM · Bam Bird Boutique",
+   "_draft": "Dec 19 2026 draft (Main). Racks are a draft; hers to pick."
   }
  },
  "_note_oct19_catchup": "Oct 19 catch-up: shangri-la, lilac-soiree, preppy-soiree, spring-love, sunday-tile-set got mat_imgs/rack_imgs and were rendered with the existing style. They use 'tag' (factual). When Tiffany approves the Papaya profile_line style, add profile_line to each set and re-run build.py <key>; nothing else changes."

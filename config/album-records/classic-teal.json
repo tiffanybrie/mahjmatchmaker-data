@@ -1,0 +1,41 @@
+{
+ "_about": "Album record (Album Playbook). Started 2026-12-19T23:28-05:00 by Main (night queue).",
+ "set": "classic-teal",
+ "name": "Classic Teal",
+ "brand": "Bam Bird Boutique",
+ "fym_slug": "bam-bird-boutique-classic-teal",
+ "status": "DRAFT SPEC Dec 19 2026: 34 everyday + 4 holiday by sight from a colour shortlist of 100. Waiting: her tile-photo yes, racks, discovery (TNT, Etsy, Amazon), then cards + review page + HQ Albums.",
+ "spec": "scripts/albumcard/specs/classic-teal_dec19.json",
+ "leftout": "scripts/albumcard/specs/classic-teal_leftout.json",
+ "tile_photo": {
+  "file": "assets/tiles/album/classic-teal-split.jpg",
+  "source": "The FYM photo (faces | backs split). Never recoloured.",
+  "asked_at": "2026-12-19T23:28-05:00"
+ },
+ "colours": {
+  "back": [
+   "#67a2ac",
+   "teal (app data)"
+  ],
+  "faces": "same as Classic Rose"
+ },
+ "racks_draft": [
+  "Bam Bird Boutique Teal Wood",
+  "Bam Bird Boutique Slate Blue"
+ ],
+ "cover": {
+  "rule": "back colour (Tiffany Dec 19 9:31pm)",
+  "colour": "#67a2ac",
+  "files_in": "green group of the rainbow row",
+  "draft": "assets/covers/drafts-dec19/classic-teal-cover.jpg"
+ },
+ "sister": "classic-rose",
+ "stock_note": "Sold out on Dec 18 (doc 87a): the album waits for the restock.",
+ "colorcard_img": "assets/colorcards/classic-teal/00-classic-teal-mahjong-tiles-color-guide-mobile.jpg",
+ "owed": [
+  "her yes on the tile photo",
+  "racks",
+  "discovery",
+  "cards, review page, HQ Albums"
+ ]
+}

@@ -1,0 +1,618 @@
+{
+ "_note": "Classic Teal draft Dec 19 2026 (Main, night queue): sister of Classic Rose (same faces), picked by sight from the same colour shortlist of 100, teal tonals first.",
+ "groups": {
+  "picks": "Mat matches for Classic Teal",
+  "holiday": "Holiday",
+  "yours": "Your adds"
+ },
+ "mats": [
+  {
+   "group": "picks",
+   "name": "Classic – Teal",
+   "brand": "Bam Bird Boutique",
+   "img": "assets/albums/classic-teal/mats/bam-bird-boutique-classic-teal.jpg",
+   "why": "Bam Bird's own Classic Teal mat: the same aqua-teal family as the backs, made to go with this set.",
+   "retired": false,
+   "fym": "www.bambirdboutique.com/neoprene-mat?v=47539954024757",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1200,
+    1198
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "The Pink Classic",
+   "brand": "Bam Bird Boutique",
+   "img": "assets/albums/classic-teal/mats/bam-bird-boutique-the-pink-classic.jpg",
+   "why": "Bam Bird's Pink Classic mat: blush under teal tiles, a pretty contrast.",
+   "retired": false,
+   "fym": "www.bambirdboutique.com/classic-neoprene-mahjong-mat-copy",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1186,
+    1200
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Classic Lavender",
+   "brand": "Bam Bird Boutique",
+   "img": "assets/albums/classic-teal/mats/bam-bird-boutique-classic-lavender.jpg",
+   "why": "Bam Bird's Classic Lavender mat: pale lavender, plain and soft.",
+   "retired": false,
+   "fym": "www.bambirdboutique.com/neoprene-mat",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1200,
+    1197
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Seabee Avenue Monstera Plant Mat",
+   "brand": "Middle & Main Mahjong",
+   "img": "assets/albums/classic-teal/mats/middle-main-mahjong-seabee-avenue-monstera-plant-mat.jpg",
+   "why": "Mint monstera leaves: a lighter shade of the backs.",
+   "retired": false,
+   "fym": "www.middleandmainmahjong.com/martha-mae-vintage-quilt-pattern-mat-copy",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1197,
+    1200
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Sea Glass",
+   "brand": "Let's Be Besties",
+   "img": "assets/albums/classic-teal/mats/let-s-be-besties-sea-glass.jpg",
+   "why": "Sea glass in lavender, blue and aqua: tonal with the backs, plus the faces' lavender.",
+   "retired": false,
+   "fym": "letsbebesties.com/sea-glass-mahjong-mat-mahj-game-tabletop",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    640,
+    640
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Paisley Petals",
+   "brand": "Let's Be Besties",
+   "img": "assets/albums/classic-teal/mats/let-s-be-besties-paisley-petals.jpg",
+   "why": "Aqua and blue paisley with a coral bloom: the backs' color with a pop.",
+   "retired": false,
+   "fym": "letsbebesties.com/paisley-petals-neoprene-mahjong-mat",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    640,
+    640
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Bluebonnet Trails Boots",
+   "brand": "Anders Ruff",
+   "img": "assets/albums/classic-teal/mats/anders-ruff-bluebonnet-trails-boots.jpg",
+   "why": "Pale blue quatrefoil with wildflowers: the aqua and periwinkle of the faces.",
+   "retired": false,
+   "fym": "shop.andersruff.com/bluebonnet-trails-boots-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1200,
+    1200
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Hydrangea Bliss",
+   "brand": "Amanda Toppe",
+   "img": "assets/albums/classic-teal/mats/amanda-toppe-hydrangea-bliss.jpg",
+   "why": "Blue and green hydrangea trellis: cool pastels all round.",
+   "retired": false,
+   "fym": "alb:coquette:Hydrangea Bliss",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    602,
+    603
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Oushak",
+   "brand": "Mahj Squad",
+   "img": "assets/albums/classic-teal/mats/mahj-squad-oushak.jpg",
+   "why": "Pastel rug pattern in aqua, pink and green: the backs' aqua with the faces' pink.",
+   "retired": false,
+   "fym": "mahjsquadshop.com/oushak-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1000,
+    971
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Mint Green Jester",
+   "brand": "Sweet Jojo Mahjong",
+   "img": "assets/albums/classic-teal/mats/sweet-jojo-mahjong-mint-green-jester.jpg",
+   "why": "Pink and green florals around a blue frame: the faces' pink and blue.",
+   "retired": false,
+   "fym": "sweetjojomahjong.com/mint-green-jester-collection-mahjong-mat-for-table-shipped-rolled",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    640,
+    613
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Secret Garden",
+   "brand": "Anders Ruff",
+   "img": "assets/albums/classic-teal/mats/anders-ruff-secret-garden.jpg",
+   "why": "Green garden trellis around a pale blue centre: green with the faces' blue.",
+   "retired": false,
+   "fym": "shop.andersruff.com/secret-garden-mahjong-mat",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    743,
+    743
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Gingham - Blue Bird",
+   "brand": "Peace Love Mahjong",
+   "img": "assets/albums/classic-teal/mats/peace-love-mahjong-gingham-blue-bird.jpg",
+   "why": "Blue gingham with a green border: the faces' blue, picnic style.",
+   "retired": false,
+   "fym": "peacelovemahjong.com/mahjong-mats-plaid-striped?v=52798578852132",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1140,
+    1167
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Boots & Bubbles – Soft Blue",
+   "brand": "Bam Bird Boutique",
+   "img": "assets/albums/classic-teal/mats/bam-bird-boutique-boots-bubbles-soft-blue.jpg",
+   "why": "Bam Bird's soft blue with white blossom corners: the faces' periwinkle.",
+   "retired": false,
+   "fym": "www.bambirdboutique.com/boots-bubbles-neoprene-mahjong-mat?v=52766508056885",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    320,
+    318
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Bandana – Blue/Pink accents",
+   "brand": "Bam Bird Boutique",
+   "img": "assets/albums/classic-teal/mats/bam-bird-boutique-bandana-blue-pink-accents.jpg",
+   "why": "Bam Bird's pale blue bandana with pink accents: blue with a little of the faces' pink.",
+   "retired": false,
+   "fym": "www.bambirdboutique.com/bandana-neoprene-mahjong-mat?v=53345465205045",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1200,
+    1192
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Rebekah’s Wedding Pattern Mat",
+   "brand": "Middle & Main Mahjong",
+   "img": "assets/albums/classic-teal/mats/middle-main-mahjong-rebekah-s-wedding-pattern-mat.jpg",
+   "why": "Blue and white lattice: crisp and cool.",
+   "retired": false,
+   "fym": "www.middleandmainmahjong.com/rebekah-s-wedding-pattern-mat",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1200,
+    1181
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "June Bride",
+   "brand": "Middle & Main Mahjong",
+   "img": "assets/albums/classic-teal/mats/middle-main-mahjong-june-bride.jpg",
+   "why": "White with a fine blue and green floral frame: light and bridal.",
+   "retired": false,
+   "fym": "www.middleandmainmahjong.com/june-bride-bouquet-mat",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1199,
+    1200
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Martha & Mae Vintage Quilt",
+   "brand": "Middle & Main Mahjong",
+   "img": "assets/albums/classic-teal/mats/middle-main-mahjong-martha-mae-vintage-quilt.jpg",
+   "why": "Tiny blue vintage floral: the periwinkle on the faces, delicate.",
+   "retired": false,
+   "fym": "www.middleandmainmahjong.com/martha-mae-vintage-quilt-pattern-mat",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1188,
+    1200
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Peony Reverie",
+   "brand": "Mahjong by SI",
+   "img": "assets/albums/classic-teal/mats/mahjong-by-si-peony-reverie.jpg",
+   "why": "Periwinkle peony line drawing: the faces' blue, in a soft floral.",
+   "retired": false,
+   "fym": "www.mahjongbysi.com/peony-salon-reverie-mahjong-mat",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    639,
+    640
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Lavender Garden Party",
+   "brand": "Miss Mahjong",
+   "img": "assets/albums/classic-teal/mats/miss-mahjong-lavender-garden-party.jpg",
+   "why": "Lavender with blue hydrangeas and green: the lavender and periwinkle on the faces.",
+   "retired": false,
+   "fym": "missmahjong.com/lavender-garden-party-mahjong-playing-mat",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    900,
+    900
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Petalwood",
+   "brand": "Amanda Toppe",
+   "img": "assets/albums/classic-teal/mats/amanda-toppe-petalwood.jpg",
+   "why": "Lilac border with white blossoms around a blush centre: lavender with a touch of pink.",
+   "retired": false,
+   "fym": "alb:coquette:Petalwood",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    622,
+    622
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Girly",
+   "brand": "Royal Mahjong Society",
+   "img": "assets/albums/classic-teal/mats/royal-mahjong-society-girly.jpg",
+   "why": "Pink and lavender stripes with a pastel floral frame: every pastel on the faces.",
+   "retired": false,
+   "fym": "theroyalmahjongsociety.com/girly-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1200,
+    1193
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Cecily",
+   "brand": "Mahjong by SI",
+   "img": "assets/albums/classic-teal/mats/mahjong-by-si-cecily.jpg",
+   "why": "A pastel floral medallion on ivory: pink, aqua and lavender, like the faces.",
+   "retired": false,
+   "fym": "www.mahjongbysi.com/cecily-mahjong-mat",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    640,
+    640
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Mahj Ever After",
+   "brand": "Anders Ruff",
+   "img": "assets/albums/classic-teal/mats/anders-ruff-mahj-ever-after.jpg",
+   "why": "Blush with a pale blue toile frame: the faces' pink and blue, both soft.",
+   "retired": false,
+   "fym": "shop.andersruff.com/mahj-ever-after-mahjong-mat",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    639,
+    640
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Botanical Garden",
+   "brand": "Anders Ruff",
+   "img": "assets/albums/classic-teal/mats/anders-ruff-botanical-garden.jpg",
+   "why": "Pink damask: the pink on the faces, a little dressed up.",
+   "retired": false,
+   "fym": "shop.andersruff.com/botanical-garden-mahjong-mat",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    745,
+    744
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Pink Lemonade",
+   "brand": "Mahj Mood",
+   "img": "assets/albums/classic-teal/mats/mahj-mood-pink-lemonade.jpg",
+   "why": "Pink and cream gingham: sweet and simple.",
+   "retired": false,
+   "fym": "mahjmood.com/pink-lemonade-mat",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1200,
+    1200
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Vintage Rose",
+   "brand": "Mahj Squad",
+   "img": "assets/albums/classic-teal/mats/mahj-squad-vintage-rose.jpg",
+   "why": "Pale pink with a rose lattice: a vintage pink for a classic set.",
+   "retired": false,
+   "fym": "mahjsquadshop.com/vintage-rose-mahjong-mat-pink-mahj-mat-floral-neoprene-mahjongg-mat",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Sage Green Crocodile Print",
+   "brand": "YOLO Mahjong",
+   "img": "assets/albums/classic-teal/mats/yolo-mahjong-sage-green-crocodile-print.jpg",
+   "why": "Pale mint croc print: a cool, quiet pastel.",
+   "retired": false,
+   "fym": "yolomahjong.com/sage-green-crocodile-print-mahjong-mat-shipped-rolled-up",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    640,
+    640
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Green Gingham",
+   "brand": "Wren Mats",
+   "img": "assets/albums/classic-teal/mats/wren-mats-green-gingham.jpg",
+   "why": "Sage green gingham: a soft green that suits every pastel here.",
+   "retired": false,
+   "fym": "www.wrenmats.com/the-pink-mat-rye8z",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    778,
+    778
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Ivory Crocodile Print",
+   "brand": "YOLO Mahjong",
+   "img": "assets/albums/classic-teal/mats/yolo-mahjong-ivory-crocodile-print.jpg",
+   "why": "Ivory croc print: a quiet neutral with texture.",
+   "retired": false,
+   "fym": "yolomahjong.com/ivory-crocodile-print-mahjong-mat-shipped-rolled-up",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    640,
+    640
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Vegan Leather – Cream",
+   "brand": "Bam Bird Boutique",
+   "img": "assets/albums/classic-teal/mats/bam-bird-boutique-vegan-leather-cream.jpg",
+   "why": "Bam Bird's cream: the face layer's ivory, as a plain ground.",
+   "retired": false,
+   "fym": "www.bambirdboutique.com/origami-leather-mat?v=51114566779189",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1191,
+    1200
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Hey Baby",
+   "brand": "Hip Hip Mahjong",
+   "img": "assets/albums/classic-teal/mats/hip-hip-mahjong-hey-baby.jpg",
+   "why": "Pastel balloons in lavender, mint and pink: baby pastels for a pastel set.",
+   "retired": false,
+   "fym": "www.hiphipmahjong.com/hey-baby-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1200,
+    1172
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Vintage Plum",
+   "brand": "Bam Bird Boutique",
+   "img": "assets/albums/classic-teal/mats/bam-bird-boutique-vintage-plum.jpg",
+   "why": "Bam Bird's Vintage Plum: a deeper pink for contrast.",
+   "retired": false,
+   "fym": "www.bambirdboutique.com/vintage-plum-neoprene-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1200,
+    1195
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Pink Umbrella",
+   "brand": "Wren Mats",
+   "img": "assets/albums/classic-teal/mats/wren-mats-pink-umbrella.jpg",
+   "why": "Rose gingham: a warm pink check for contrast.",
+   "retired": false,
+   "fym": "www.wrenmats.com/p9ob8cc76b42z6nqkxq8rutq17mu42",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    540,
+    539
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Blue Gingham",
+   "brand": "Wren Mats",
+   "img": "assets/albums/classic-teal/mats/wren-mats-blue-gingham.jpg",
+   "why": "Tan and white gingham: neutral, lets the tiles lead.",
+   "retired": false,
+   "fym": "www.wrenmats.com/blue-gingham-mat",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    512,
+    512
+   ]
+  },
+  {
+   "group": "holiday",
+   "name": "Blue Christmas",
+   "brand": "Mahj Squad",
+   "img": "assets/albums/classic-teal/mats/mahj-squad-blue-christmas.jpg",
+   "why": "Pale blue with a green and pink trellis and a holly bouquet: a pastel Christmas.",
+   "retired": false,
+   "fym": "mahjsquadshop.com/blue-christmas-mahjong-mat",
+   "lowres": false,
+   "holiday": true,
+   "partner": true,
+   "px": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "group": "holiday",
+   "name": "Hiverelle",
+   "brand": "Virora Mahjong",
+   "img": "assets/albums/classic-teal/mats/virora-mahjong-hiverelle.jpg",
+   "why": "Icy blue stripes with tiny skaters: winter in the faces' blues.",
+   "retired": false,
+   "fym": "www.viroramahjong.com/hiverelle",
+   "lowres": false,
+   "holiday": true,
+   "partner": true,
+   "px": [
+    1200,
+    1195
+   ]
+  },
+  {
+   "group": "holiday",
+   "name": "Joy To Your World",
+   "brand": "Miss Mahjong",
+   "img": "assets/albums/classic-teal/mats/miss-mahjong-joy-to-your-world.jpg",
+   "why": "A taupe winter village with pink and green: soft, not loud.",
+   "retired": false,
+   "fym": "missmahjong.com/joy-to-your-world-mahjong-playing-mat",
+   "lowres": true,
+   "holiday": true,
+   "partner": true,
+   "px": [
+    640,
+    632
+   ]
+  },
+  {
+   "group": "holiday",
+   "name": "Vintage Noel",
+   "brand": "Peace Love Mahjong",
+   "img": "assets/albums/classic-teal/mats/peace-love-mahjong-vintage-noel.jpg",
+   "why": "A pink and gold ornament on cream with green: a gentle holiday mat.",
+   "retired": false,
+   "fym": "peacelovemahjong.com/mahjong-mats-holiday?v=67570521407780",
+   "lowres": false,
+   "holiday": true,
+   "partner": true,
+   "px": [
+    982,
+    1132
+   ]
+  }
+ ]
+}

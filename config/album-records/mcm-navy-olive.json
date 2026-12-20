@@ -1,0 +1,42 @@
+{
+ "_about": "Album record (Album Playbook). Started 2026-12-19T23:28-05:00 by Main (night queue).",
+ "set": "mcm-navy-olive",
+ "name": "MCM Navy/Olive",
+ "brand": "Bam Bird Boutique",
+ "fym_slug": "bam-bird-boutique-mcm",
+ "status": "DRAFT SPEC Dec 19 2026: 31 everyday + 3 holiday by sight from a colour shortlist of 102. Waiting: her tile-photo yes, racks, discovery (TNT, Etsy, Amazon), then cards + review page + HQ Albums.",
+ "spec": "scripts/albumcard/specs/mcm-navy-olive_dec19.json",
+ "leftout": "scripts/albumcard/specs/mcm-navy-olive_leftout.json",
+ "tile_photo": {
+  "file": "assets/tiles/album/mcm-navy-olive-split.jpg",
+  "source": "The FYM photo (faces | backs split). Never recoloured.",
+  "asked_at": "2026-12-19T23:28-05:00"
+ },
+ "colours_by_sight": {
+  "back": [
+   "#1b2038",
+   "navy with a teal, orange and yellow mid-century motif"
+  ],
+  "faces": "same as MCM Olive/Pink"
+ },
+ "racks_draft": [
+  "Bam Bird Boutique Indigo",
+  "Bam Bird Boutique Olive"
+ ],
+ "cover": {
+  "rule": "back colour",
+  "colour": "#1b2038",
+  "files_in": "blue group of the rainbow row",
+  "draft": "assets/covers/drafts-dec19/mcm-navy-olive-cover.jpg"
+ },
+ "sister": "mcm-olive-pink",
+ "stock_note": "Sold out on Dec 18 (doc 87a): the album waits for the restock.",
+ "colorcard_img": "assets/colorcards/mcm-navy-olive/00-mcm-navy-olive-mahjong-tiles-color-guide-mobile.jpg",
+ "owed": [
+  "her yes on the tile photo",
+  "racks",
+  "holiday mats that suit navy",
+  "discovery",
+  "cards, review page, HQ Albums"
+ ]
+}
