@@ -1,0 +1,1239 @@
+{
+ "set": "Origami Azure",
+ "status": "DRAFT: Claude's own picks, pending Tiffany's review",
+ "groups": {
+  "picks": "Mat matches for Origami Azure",
+  "holiday": "Holiday",
+  "yours": "Your adds"
+ },
+ "cards": [
+  {
+   "order": 1,
+   "group": "picks",
+   "mat": "Deco",
+   "brand": "Bam Bird Boutique",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "origami-azure-mahjong-tiles-bam-bird-boutique-deco-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/origami-azure/mats/bam-bird-boutique-deco.jpg",
+   "racks": [
+    "Bam Bird Boutique Walnut",
+    "Bam Bird Boutique Teal Wood"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Harbor Blue",
+    "Bird & Bamboo Dark Teal"
+   ],
+   "why": "Bam Bird's Deco mat in deep teal with a gold line: almost the exact back color, with the gold of the crane.",
+   "fym": "www.bambirdboutique.com/deco-neoprene-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 2,
+   "group": "picks",
+   "mat": "Crane Cloud",
+   "brand": "Silk Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": false,
+   "file": "origami-azure-mahjong-tiles-silk-mahjong-crane-cloud-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/origami-azure/mats/silk-mahjong-crane-cloud.jpg",
+   "racks": [
+    "Bam Bird Boutique Walnut",
+    "Bam Bird Boutique Teal Wood"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Cream",
+    "Bird & Bamboo Gold Metallic"
+   ],
+   "why": "White cranes on teal with a gold sun: the crane, the back color and the gold etching together.",
+   "fym": "silkmahjong.com/mahjong-mat-2994012",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 3,
+   "group": "picks",
+   "mat": "Sparrow in Azure",
+   "brand": "Let's Be Besties",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "origami-azure-mahjong-tiles-lets-be-besties-sparrow-in-azure-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/origami-azure/mats/let-s-be-besties-sparrow-in-azure.jpg",
+   "racks": [
+    "Bam Bird Boutique Walnut",
+    "Bam Bird Boutique Teal Wood"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Harbor Blue",
+    "Bird & Bamboo Dark Blue"
+   ],
+   "why": "A single bird on deep azure: the back of an Origami tile, as a mat.",
+   "fym": "letsbebesties.com/sparrow-in-azure-lillian-claire-designs-artist-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 4,
+   "group": "picks",
+   "mat": "Duck Camp",
+   "brand": "Mahjong Moxie",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": false,
+   "file": "origami-azure-mahjong-tiles-mahjong-moxie-duck-camp-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/colorcards/origami/mats/mahjong-moxie-duck-camp.jpg",
+   "racks": [
+    "Bam Bird Boutique Walnut",
+    "Bam Bird Boutique Teal Wood"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Kelly Green",
+    "Bird & Bamboo Light Blue"
+   ],
+   "why": "The mallard's teal head and the copper diamond are the two strongest face colors, with a blue border for the backs.",
+   "fym": "alb2:mahjong-moxie-duck-camp",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 5,
+   "group": "picks",
+   "mat": "Crane Lantern Pattern",
+   "brand": "Luna EK Studio",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": false,
+   "file": "origami-azure-mahjong-tiles-luna-ek-studio-crane-lantern-pattern-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/colorcards/origami/mats/luna-ek-studio-crane-lantern-pattern.jpg",
+   "racks": [
+    "Bam Bird Boutique Walnut",
+    "Bam Bird Boutique Teal Wood"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Moss",
+    "Peace Love Mahjong Acrylic Burl"
+   ],
+   "why": "Cranes, lanterns and teal waves on cream: the faces' whole palette, and the crane again.",
+   "fym": "www.etsy.com/listing/4571747551/mahjong-mat-non-slip-tabletop-mat-home",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 6,
+   "group": "picks",
+   "mat": "Lotus Breeze Koi",
+   "brand": "Luna EK Studio",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": false,
+   "file": "origami-azure-mahjong-tiles-luna-ek-studio-lotus-breeze-koi-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/colorcards/origami/mats/luna-ek-studio-lotus-breeze-koi.jpg",
+   "racks": [
+    "Bam Bird Boutique Walnut",
+    "Bam Bird Boutique Teal Wood"
+   ],
+   "mat_racks": [
+    "Peace Love Mahjong Acrylic Burl",
+    "Bird & Bamboo Seafoam"
+   ],
+   "why": "Soft koi pond in misty blue-green: quiet, and the koi tiles read as part of the scene.",
+   "fym": "www.etsy.com/listing/4549519810/mahjong-mat-non-slip-tabletop-mat-home",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 7,
+   "group": "picks",
+   "mat": "Lotus Garden Koi",
+   "brand": "Luna EK Studio",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": false,
+   "file": "origami-azure-mahjong-tiles-luna-ek-studio-lotus-garden-koi-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/colorcards/origami/mats/luna-ek-studio-lotus-garden-koi.jpg",
+   "racks": [
+    "Bam Bird Boutique Walnut",
+    "Bam Bird Boutique Teal Wood"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Seafoam",
+    "Peace Love Mahjong Oak"
+   ],
+   "why": "Koi and lotus pads in sage: the lotus flower tile and the koi craks both show up here.",
+   "fym": "www.etsy.com/listing/4545375717/mahjong-mat-non-slip-tabletop-mat-home",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 8,
+   "group": "picks",
+   "mat": "Umbrella Koi Pond",
+   "brand": "Luna EK Studio",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": false,
+   "file": "origami-azure-mahjong-tiles-luna-ek-studio-umbrella-koi-pond-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/colorcards/origami/mats/luna-ek-studio-umbrella-koi-pond.jpg",
+   "racks": [
+    "Bam Bird Boutique Walnut",
+    "Bam Bird Boutique Teal Wood"
+   ],
+   "mat_racks": [
+    "Bam Bird Boutique Indigo",
+    "Peace Love Mahjong Acrylic Burl"
+   ],
+   "why": "Paper umbrellas and koi in celadon with copper touches: calm, and very origami.",
+   "fym": "www.etsy.com/listing/4547279166/mahjong-mat-non-slip-tabletop-mat-home",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 9,
+   "group": "picks",
+   "mat": "Dark Teal Cocktail Hour",
+   "brand": "Peace Love Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "origami-azure-mahjong-tiles-peace-love-mahjong-dark-teal-cocktail-hour-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/colorcards/origami/mats/peace-love-mahjong-dark-teal-cocktail-hour.jpg",
+   "racks": [
+    "Bam Bird Boutique Walnut",
+    "Bam Bird Boutique Teal Wood"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Forest Green",
+    "Bird & Bamboo Misty Spruce"
+   ],
+   "why": "Solid dark teal with a fine border: one step greener than the backs, so the azure stands out.",
+   "fym": "peacelovemahjong.com/mahjong-mats-patterns?v=52799368134948",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 10,
+   "group": "picks",
+   "mat": "Emerald Teal & Celedon Green Double-Sided",
+   "brand": "Mahjong Register",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "origami-azure-mahjong-tiles-mahjong-register-emerald-teal-and-celedon-green-double-sided-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/colorcards/origami/leftout/mahjong-register-emerald-teal-and-celedon-green-double-sided-leatherette-nowhite.jpg",
+   "racks": [
+    "Bam Bird Boutique Walnut",
+    "Bam Bird Boutique Teal Wood"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Forest Green",
+    "Bird & Bamboo Seafoam"
+   ],
+   "why": "Emerald teal on one side, celadon on the other: two tonal grounds for one set.",
+   "fym": "mahjongregister.com/pre-order-coral-aqua-double-sided-leatherette-mahjong-mat-33-x-33-estimated-ship-oct-9th-copy-1",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 11,
+   "group": "picks",
+   "mat": "Blue Abstract",
+   "brand": "Bam Bird Boutique",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "origami-azure-mahjong-tiles-bam-bird-boutique-blue-abstract-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/colorcards/origami/leftout/bam-bird-boutique-blue-abstract-neoprene.jpg",
+   "racks": [
+    "Bam Bird Boutique Walnut",
+    "Bam Bird Boutique Teal Wood"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Electric Blue",
+    "Bird & Bamboo Harbor Blue"
+   ],
+   "why": "Bam Bird's blue abstract: every blue in the backs, in brushstrokes.",
+   "fym": "www.bambirdboutique.com/blue-abstract-neoprene-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 12,
+   "group": "picks",
+   "mat": "Isla",
+   "brand": "Oh My Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "origami-azure-mahjong-tiles-oh-my-mahjong-isla-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/colorcards/origami/mats/oh-my-mahjong-isla.jpg",
+   "racks": [
+    "Bam Bird Boutique Walnut",
+    "Bam Bird Boutique Teal Wood"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Powder Blue",
+    "Bird & Bamboo Seafoam"
+   ],
+   "why": "Pale aqua dragons with a teal fretwork border: light and airy against the deep azure backs.",
+   "fym": "www.ohmymahjong.com/isla-mat-in-tube",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 13,
+   "group": "picks",
+   "mat": "Jade",
+   "brand": "Oh My Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "origami-azure-mahjong-tiles-oh-my-mahjong-jade-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/colorcards/origami/mats/oh-my-mahjong-jade.jpg",
+   "racks": [
+    "Bam Bird Boutique Walnut",
+    "Bam Bird Boutique Teal Wood"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Forest Green",
+    "Bird & Bamboo Harbor Blue"
+   ],
+   "why": "Navy, green and white fans: the back color and the bam green in one mat.",
+   "fym": "www.ohmymahjong.com/jade-mat-in-tube",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 14,
+   "group": "picks",
+   "mat": "Veranda",
+   "brand": "Oh My Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "origami-azure-mahjong-tiles-oh-my-mahjong-veranda-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/colorcards/origami/mats/oh-my-mahjong-veranda.jpg",
+   "racks": [
+    "Bam Bird Boutique Walnut",
+    "Bam Bird Boutique Teal Wood"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Seafoam",
+    "Bird & Bamboo Ocean Slate"
+   ],
+   "why": "Aqua ground with fine blue line work: a lighter shade of the backs.",
+   "fym": "www.ohmymahjong.com/veranda-mat-in-tube",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 15,
+   "group": "picks",
+   "mat": "Caroline in Peacock",
+   "brand": "Mahj & Vine",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "origami-azure-mahjong-tiles-mahj-and-vine-caroline-in-peacock-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/colorcards/origami/mats/mahj-and-vine-caroline-in-peacock.jpg",
+   "racks": [
+    "Bam Bird Boutique Walnut",
+    "Bam Bird Boutique Teal Wood"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Hot Pink",
+    "Bird & Bamboo Dark Navy"
+   ],
+   "why": "Solid teal centre framed in plum and magenta florals: the back color with the plum from the dot tiles.",
+   "fym": "mahjandvine.com/caroline-in-peacock",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 16,
+   "group": "picks",
+   "mat": "Jungle Turquoise",
+   "brand": "Bespoke Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "origami-azure-mahjong-tiles-bespoke-mahjong-jungle-turquoise-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/colorcards/origami/mats/bespoke-mahjong-jungle-turquoise.jpg",
+   "racks": [
+    "Bam Bird Boutique Walnut",
+    "Bam Bird Boutique Teal Wood"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Evergreen",
+    "Bird & Bamboo Wine"
+   ],
+   "why": "Dusty blue jungle with a toucan and palms: blue ground, green and copper accents like the faces.",
+   "fym": "www.bespokemahjong.com/double-the-fun-dhonkcollabmat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 17,
+   "group": "picks",
+   "mat": "Cherry Blossom Malachite",
+   "brand": "Miss Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "origami-azure-mahjong-tiles-miss-mahjong-cherry-blossom-malachite-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/colorcards/origami/leftout/miss-mahjong-cherry-blossom-malachite.jpg",
+   "racks": [
+    "Bam Bird Boutique Walnut",
+    "Bam Bird Boutique Teal Wood"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Mauve",
+    "Bird & Bamboo Forest Green"
+   ],
+   "why": "Teal and malachite green with soft cherry blossom: tonal with the backs, pretty with the lotus tile.",
+   "fym": "missmahjong.com/cherry-blossom-mahjong-playing-mat-malachite",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 18,
+   "group": "picks",
+   "mat": "Heron Landing",
+   "brand": "Mahjong Moxie",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": false,
+   "file": "origami-azure-mahjong-tiles-mahjong-moxie-heron-landing-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/colorcards/origami/mats/mahjong-moxie-heron-landing.jpg",
+   "racks": [
+    "Bam Bird Boutique Walnut",
+    "Bam Bird Boutique Teal Wood"
+   ],
+   "mat_racks": [
+    "Bam Bird Boutique Indigo",
+    "Peace Love Mahjong Oak"
+   ],
+   "why": "A heron in a navy and aqua trellis: bird, blue and green, with tan lines for the copper.",
+   "fym": "www.mahjong-moxie.com/heron-landing-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 19,
+   "group": "picks",
+   "mat": "Peacock Garden",
+   "brand": "Britt Mills",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "origami-azure-mahjong-tiles-britt-mills-peacock-garden-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/colorcards/origami/mats/britt-mills-peacock-garden-leatherette.jpg",
+   "racks": [
+    "Bam Bird Boutique Walnut",
+    "Bam Bird Boutique Teal Wood"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Avocado",
+    "Bird & Bamboo Blackboard Black"
+   ],
+   "why": "Navy centre, olive band, blue floral border: deep blue for the backs, green for the bams.",
+   "fym": "brittmillsdesign.com/peacock-garden-neoprene-mahjong-mat-arriving-late-october",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 20,
+   "group": "picks",
+   "mat": "Eden",
+   "brand": "Britt Mills",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "origami-azure-mahjong-tiles-britt-mills-eden-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/colorcards/origami/mats/britt-mills-eden-leatherette.jpg",
+   "racks": [
+    "Bam Bird Boutique Walnut",
+    "Bam Bird Boutique Teal Wood"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Matcha",
+    "Bird & Bamboo Flamingo"
+   ],
+   "why": "Teal garden border around a pale blue centre: the backs and the seafoam on the faces.",
+   "fym": "brittmillsdesign.com/eden-neoprene-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 21,
+   "group": "picks",
+   "mat": "Enchanted",
+   "brand": "Britt Mills",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "origami-azure-mahjong-tiles-britt-mills-enchanted-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/colorcards/origami/mats/britt-mills-enchanted-leatherette.jpg",
+   "racks": [
+    "Bam Bird Boutique Walnut",
+    "Bam Bird Boutique Teal Wood"
+   ],
+   "mat_racks": [
+    "Bam Bird Boutique Indigo",
+    "Peace Love Mahjong Acrylic Burl"
+   ],
+   "why": "Slate blue with plum, copper and green florals: every face color on a blue ground.",
+   "fym": "brittmillsdesign.com/enchanted-neoprene-mahjong-mat-arriving-late-november",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 22,
+   "group": "picks",
+   "mat": "Wren",
+   "brand": "Britt Mills",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "origami-azure-mahjong-tiles-britt-mills-wren-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/colorcards/origami/mats/britt-mills-wren.jpg",
+   "racks": [
+    "Bam Bird Boutique Walnut",
+    "Bam Bird Boutique Teal Wood"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Mulberry",
+    "Bird & Bamboo Blackboard Black"
+   ],
+   "why": "Deep teal centre with a scalloped pink and green border: tonal with the backs, a little dressed up.",
+   "fym": "brittmillsdesign.com/wren-neoprene-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 23,
+   "group": "picks",
+   "mat": "Savannah",
+   "brand": "Britt Mills",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "origami-azure-mahjong-tiles-britt-mills-savannah-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/colorcards/origami/mats/britt-mills-savannah-leatherette.jpg",
+   "racks": [
+    "Bam Bird Boutique Walnut",
+    "Bam Bird Boutique Teal Wood"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Basil",
+    "Peace Love Mahjong Acrylic Burl"
+   ],
+   "why": "Dark green with a soft floral wreath: the bam green, with a darker ground to set off the azure.",
+   "fym": "brittmillsdesign.com/savannah-neoprene-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 24,
+   "group": "picks",
+   "mat": "Trent Midnight",
+   "brand": "Ozark Mahjongg",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": false,
+   "file": "origami-azure-mahjong-tiles-ozark-mahjongg-trent-midnight-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/colorcards/origami/mats/ozark-mahjongg-trent-midnight.jpg",
+   "racks": [
+    "Bam Bird Boutique Walnut",
+    "Bam Bird Boutique Teal Wood"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Dark Blue",
+    "Bird & Bamboo Moss"
+   ],
+   "why": "Navy with jewel-tone florals: deep blue backs, plum and green faces.",
+   "fym": "www.ozarkmahjongg.com/product-page/trent-midnight-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 25,
+   "group": "picks",
+   "mat": "Winslow 1920 Navy",
+   "brand": "Ozark Mahjongg",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": false,
+   "file": "origami-azure-mahjong-tiles-ozark-mahjongg-winslow-1920-navy-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/colorcards/origami/mats/ozark-mahjongg-winslow-1920-navy.jpg",
+   "racks": [
+    "Bam Bird Boutique Walnut",
+    "Bam Bird Boutique Teal Wood"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Pebble",
+    "Peace Love Mahjong Oak"
+   ],
+   "why": "Navy with white cranes and blossoms: the crane on the backs, in the backs' own depth.",
+   "fym": "ozarkmahjong.com/winslow-1920-original-navy-blue-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 26,
+   "group": "picks",
+   "mat": "Trent Celadon",
+   "brand": "Ozark Mahjongg",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": false,
+   "file": "origami-azure-mahjong-tiles-ozark-mahjongg-trent-celadon-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/colorcards/origami/mats/ozark-mahjongg-trent-celadon.jpg",
+   "racks": [
+    "Bam Bird Boutique Walnut",
+    "Bam Bird Boutique Teal Wood"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Matcha",
+    "Bird & Bamboo Red"
+   ],
+   "why": "Celadon and plum florals: a softer green with the plum from the dot tiles.",
+   "fym": "www.ozarkmahjongg.com/product-page/trent-celadon-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 27,
+   "group": "picks",
+   "mat": "Huntley",
+   "brand": "Britt Mills",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "origami-azure-mahjong-tiles-britt-mills-huntley-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/colorcards/origami/mats/britt-mills-huntley-leatherette.jpg",
+   "racks": [
+    "Bam Bird Boutique Walnut",
+    "Bam Bird Boutique Teal Wood"
+   ],
+   "mat_racks": [
+    "Bam Bird Boutique Indigo",
+    "Bird & Bamboo Coral"
+   ],
+   "why": "Navy centre with a songbird border: blue for the backs, copper and green in the birds.",
+   "fym": "brittmillsdesign.com/huntley-neoprene-mahjong-mat-arriving-late-october",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 28,
+   "group": "picks",
+   "mat": "Dabney",
+   "brand": "Britt Mills",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "origami-azure-mahjong-tiles-britt-mills-dabney-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/colorcards/origami/mats/britt-mills-dabney-leatherette.jpg",
+   "racks": [
+    "Bam Bird Boutique Walnut",
+    "Bam Bird Boutique Teal Wood"
+   ],
+   "mat_racks": [
+    "Bam Bird Boutique Indigo",
+    "Peace Love Mahjong Acrylic Burl"
+   ],
+   "why": "Navy centre with a dark floral border: lets the azure backs be the bright thing on the table.",
+   "fym": "brittmillsdesign.com/dabney-neoprene-mahjong-mat-arriving-late-october",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 29,
+   "group": "picks",
+   "mat": "Ralph",
+   "brand": "Mahjong by SI",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "origami-azure-mahjong-tiles-mahjong-by-si-ralph-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/colorcards/origami/mats/mahjong-by-si-ralph.jpg",
+   "racks": [
+    "Bam Bird Boutique Walnut",
+    "Bam Bird Boutique Teal Wood"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Basil",
+    "Bird & Bamboo Dark Navy"
+   ],
+   "why": "Navy and green plaid around a green trellis centre: the backs and the bams, in menswear.",
+   "fym": "www.mahjongbysi.com/ralph-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 30,
+   "group": "picks",
+   "mat": "Ruby",
+   "brand": "Britt Mills",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "origami-azure-mahjong-tiles-britt-mills-ruby-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/colorcards/origami/mats/britt-mills-ruby.jpg",
+   "racks": [
+    "Bam Bird Boutique Walnut",
+    "Bam Bird Boutique Teal Wood"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Misty Spruce",
+    "Bird & Bamboo Evergreen"
+   ],
+   "why": "Sage centre with a dark floral border: a quiet green that keeps the faces in front.",
+   "fym": "brittmillsdesign.com/ruby-neoprene-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 31,
+   "group": "picks",
+   "mat": "Floral Scrolls",
+   "brand": "Let's Be Besties",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "origami-azure-mahjong-tiles-lets-be-besties-floral-scrolls-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/colorcards/origami/leftout/lets-be-besties-floral-scrolls.jpg",
+   "racks": [
+    "Bam Bird Boutique Walnut",
+    "Bam Bird Boutique Teal Wood"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Teal",
+    "Bird & Bamboo Wine"
+   ],
+   "why": "Sky blue scrolls with teal and coral: a light, cheerful ground for the deep blue backs.",
+   "fym": "letsbebesties.com/floral-scrolls-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 32,
+   "group": "picks",
+   "mat": "Astor",
+   "brand": "Oh My Mahjong",
+   "retired_mat": true,
+   "holiday": false,
+   "partner": true,
+   "file": "origami-azure-mahjong-tiles-oh-my-mahjong-astor-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/colorcards/origami/mats/oh-my-mahjong-astor.jpg",
+   "racks": [
+    "Bam Bird Boutique Walnut",
+    "Bam Bird Boutique Teal Wood"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Champagne Metallic",
+    "Bird & Bamboo Dark Navy"
+   ],
+   "why": "Royal blue florals in a plaid frame: all blue, a shade brighter than the backs.",
+   "fym": "www.ohmymahjong.com/astor-mat-w-tube",
+   "lowres": false,
+   "caption_note": "TNT rec",
+   "rack_notes": []
+  },
+  {
+   "order": 33,
+   "group": "picks",
+   "mat": "Deco Dragon (Lagoon)",
+   "brand": "Bam Bird Boutique",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "origami-azure-mahjong-tiles-bam-bird-boutique-deco-dragon-lagoon-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/origami-azure/mats/bam-bird-boutique-deco-dragon-lagoon.jpg",
+   "racks": [
+    "Bam Bird Boutique Walnut",
+    "Bam Bird Boutique Teal Wood"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Harbor Blue",
+    "My Fair Mahjong Teal"
+   ],
+   "why": "Bam Bird's Deco Dragon in Lagoon: teal on teal, tonal with the backs.",
+   "fym": "www.bambirdboutique.com/deco-neoprene-mahjong-mat-copy-2?v=67663098315061",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 34,
+   "group": "picks",
+   "mat": "Teal Dots and Stripes with Instructions",
+   "brand": "Let's Be Besties",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "origami-azure-mahjong-tiles-lets-be-besties-teal-dots-and-stripes-with-instructions-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/origami-azure/mats/let-s-be-besties-teal-dots-and-stripes-with-instructions.jpg",
+   "racks": [
+    "Bam Bird Boutique Walnut",
+    "Bam Bird Boutique Teal Wood"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Teal",
+    "Bird & Bamboo Dark Teal"
+   ],
+   "why": "Solid teal centre with a thin stripe border: the back color, kept simple.",
+   "fym": "letsbebesties.com/teal-dots-and-stripes-with-directions-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 35,
+   "group": "picks",
+   "mat": "The Sanctuary",
+   "brand": "Mahjong by SI",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "origami-azure-mahjong-tiles-mahjong-by-si-the-sanctuary-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/origami-azure/mats/mahjong-by-si-the-sanctuary.jpg",
+   "racks": [
+    "Bam Bird Boutique Walnut",
+    "Bam Bird Boutique Teal Wood"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Teal",
+    "Bird & Bamboo Avocado"
+   ],
+   "why": "Teal, green and pink landscape in a round frame: the backs and the bam green, with a soft floral lift.",
+   "fym": "www.mahjongbysi.com/the-sanctuary-mahjong-mat",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 36,
+   "group": "picks",
+   "mat": "Turtles in Paradise Green",
+   "brand": "Let's Be Besties",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "origami-azure-mahjong-tiles-lets-be-besties-turtles-in-paradise-green-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/origami-azure/mats/let-s-be-besties-turtles-in-paradise-green.jpg",
+   "racks": [
+    "Bam Bird Boutique Walnut",
+    "Bam Bird Boutique Teal Wood"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Kelly Green",
+    "Bird & Bamboo Turks Blue"
+   ],
+   "why": "Sea turtle in turquoise and green: the brightest version of the back color.",
+   "fym": "letsbebesties.com/green-turtles-in-paradise-beachymahj-artist-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 37,
+   "group": "picks",
+   "mat": "Moody",
+   "brand": "Hutch & Nook",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": false,
+   "file": "origami-azure-mahjong-tiles-hutch-and-nook-moody-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/origami-azure/mats/hutch-nook-moody.jpg",
+   "racks": [
+    "Bam Bird Boutique Walnut",
+    "Bam Bird Boutique Teal Wood"
+   ],
+   "mat_racks": [
+    "Bam Bird Boutique Indigo",
+    "Mahjong Register Peacock Teal"
+   ],
+   "why": "Deep teal centre the colour of the tile backs, with a small floral border.",
+   "fym": "hutchandnook.com/mahjong-mat-moody-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 38,
+   "group": "picks",
+   "mat": "Blue Abstract · Floral Print",
+   "brand": "Sweet Jojo Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "origami-azure-mahjong-tiles-sweet-jojo-mahjong-blue-abstract-floral-print-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/origami-azure/mats/sweet-jojo-mahjong-blue-abstract-floral-print.jpg",
+   "racks": [
+    "Bam Bird Boutique Walnut",
+    "Bam Bird Boutique Teal Wood"
+   ],
+   "mat_racks": [
+    "Bam Bird Boutique Indigo",
+    "Bird & Bamboo Butter"
+   ],
+   "why": "Blue, coral and cream folk floral: the back colour and the copper accents together.",
+   "fym": "sweetjojomahjong.com/mahjmat-abstract-bu-elephant-mahjong-mat-for-table",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 39,
+   "group": "picks",
+   "mat": "Blue Rattan Premium",
+   "brand": "Sunday Mahjong",
+   "retired_mat": true,
+   "holiday": false,
+   "partner": false,
+   "file": "origami-azure-mahjong-tiles-sunday-mahjong-blue-rattan-premium-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/origami-azure/mats/sunday-mahjong-blue-rattan-premium.jpg",
+   "racks": [
+    "Bam Bird Boutique Walnut",
+    "Bam Bird Boutique Teal Wood"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Persimmon",
+    "Peace Love Mahjong Acrylic Burl"
+   ],
+   "why": "Blue rattan field with an orange frame: picks up the copper on the tile faces.",
+   "fym": "sundaymahjong.com/rattan-premium-mahjong-mat-blue",
+   "lowres": true,
+   "caption_note": "Retired",
+   "rack_notes": []
+  },
+  {
+   "order": 40,
+   "group": "picks",
+   "mat": "Man of the House",
+   "brand": "Hip Hip Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "origami-azure-mahjong-tiles-hip-hip-mahjong-man-of-the-house-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/origami-azure/mats/hip-hip-mahjong-man-of-the-house.jpg",
+   "racks": [
+    "Bam Bird Boutique Walnut",
+    "Bam Bird Boutique Teal Wood"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Harbor Blue",
+    "Bird & Bamboo Radish"
+   ],
+   "why": "Teal with copper and rust: the tile colours in an abstract print.",
+   "fym": "www.hiphipmahjong.com/man-of-the-house-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 41,
+   "group": "picks",
+   "mat": "Blue Abstract",
+   "brand": "Sweet Jojo Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "origami-azure-mahjong-tiles-sweet-jojo-mahjong-blue-abstract-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/origami-azure/mats/sweet-jojo-mahjong-blue-abstract.jpg",
+   "racks": [
+    "Bam Bird Boutique Walnut",
+    "Bam Bird Boutique Teal Wood"
+   ],
+   "mat_racks": [
+    "Bam Bird Boutique Indigo",
+    "Bird & Bamboo Red"
+   ],
+   "why": "Mid-century shapes in the same blue, rust and cream as the tiles.",
+   "fym": "sweetjojomahjong.com/mahjmat-abstract-bu-geo-mahjong-mat-for-table",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 42,
+   "group": "picks",
+   "mat": "Year of the Snake",
+   "brand": "Wren Mats",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "origami-azure-mahjong-tiles-wren-mats-year-of-the-snake-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/origami-azure/mats/wren-mats-year-of-the-snake.jpg",
+   "racks": [
+    "Bam Bird Boutique Walnut",
+    "Bam Bird Boutique Teal Wood"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Dark Teal",
+    "Bird & Bamboo Seafoam"
+   ],
+   "why": "Teal border the colour of the backs around a soft sage centre.",
+   "fym": "www.wrenmats.com/year-of-the-snake-mat",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 43,
+   "group": "picks",
+   "mat": "Lady Luck's Teal Lounge",
+   "brand": "Splash of Color",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "origami-azure-mahjong-tiles-splash-of-color-lady-lucks-teal-lounge-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/origami-azure/mats/splash-of-color-lady-luck-s-teal-lounge.jpg",
+   "racks": [
+    "Bam Bird Boutique Walnut",
+    "Bam Bird Boutique Teal Wood"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Gold Metallic",
+    "Bird & Bamboo Dark Teal"
+   ],
+   "why": "Teal and gold art deco fans in the back colour.",
+   "fym": "splashofcolorco.com/art-deco-mahjong-mat-lady-luck-s-teal-lounge",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 44,
+   "group": "picks",
+   "mat": "Heirloom Collection: Chinoiserie Classic Mahjong Mat",
+   "brand": "Mac + Miller Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "origami-azure-mahjong-tiles-mac-miller-mahjong-heirloom-collection-chinoiserie-classic-mahjong-mat-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/origami-azure/mats/mac-miller-mahjong-heirloom-collection-chinoiserie-classic-mahjong-mat.jpg",
+   "racks": [
+    "Bam Bird Boutique Walnut",
+    "Bam Bird Boutique Teal Wood"
+   ],
+   "mat_racks": [
+    "Mahjong Register Admiral Navy",
+    "Bird & Bamboo Dark Teal"
+   ],
+   "why": "Deep blue chinoiserie with a pale centre that lets the tile faces show.",
+   "fym": "www.macandmillermahjong.com/heirloom-collection-navy-chinoiserie-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 45,
+   "group": "holiday",
+   "mat": "Winterberry",
+   "brand": "Oh My Mahjong",
+   "retired_mat": false,
+   "holiday": true,
+   "partner": true,
+   "file": "origami-azure-mahjong-tiles-oh-my-mahjong-winterberry-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/colorcards/origami/mats/oh-my-mahjong-winterberry.jpg",
+   "racks": [
+    "Bam Bird Boutique Walnut",
+    "Bam Bird Boutique Teal Wood"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Red",
+    "Middle & Main Milk Glass Scalloped Acrylic"
+   ],
+   "why": "Aqua and navy with red berries: a holiday mat already in the backs' blues.",
+   "fym": "www.ohmymahjong.com/winterberry-mat-in-tube",
+   "lowres": false,
+   "caption_note": "Holiday match",
+   "rack_notes": []
+  },
+  {
+   "order": 46,
+   "group": "holiday",
+   "mat": "Holiday",
+   "brand": "Bam Bird Boutique",
+   "retired_mat": false,
+   "holiday": true,
+   "partner": true,
+   "file": "origami-azure-mahjong-tiles-bam-bird-boutique-holiday-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/colorcards/origami/mats/bam-bird-boutique-holiday-neoprene.jpg",
+   "racks": [
+    "Bam Bird Boutique Walnut",
+    "Bam Bird Boutique Teal Wood"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Brick Red",
+    "Bird & Bamboo Evergreen"
+   ],
+   "why": "Bam Bird's own holiday mat: pale blue with greenery and red ribbon.",
+   "fym": "www.bambirdboutique.com/holiday-neoprene-mahjong-mat",
+   "lowres": false,
+   "caption_note": "Holiday match",
+   "rack_notes": []
+  },
+  {
+   "order": 47,
+   "group": "holiday",
+   "mat": "Yuletide",
+   "brand": "Oh My Mahjong",
+   "retired_mat": false,
+   "holiday": true,
+   "partner": true,
+   "file": "origami-azure-mahjong-tiles-oh-my-mahjong-yuletide-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/colorcards/origami/mats/oh-my-mahjong-yuletide.jpg",
+   "racks": [
+    "Bam Bird Boutique Walnut",
+    "Bam Bird Boutique Teal Wood"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Forest Green",
+    "Bird & Bamboo Red"
+   ],
+   "why": "Teal ground with green plaid and red ornaments: the back color, dressed for Christmas.",
+   "fym": "www.ohmymahjong.com/yuletide-mat-in-tube",
+   "lowres": false,
+   "caption_note": "Holiday match",
+   "rack_notes": []
+  },
+  {
+   "order": 48,
+   "group": "holiday",
+   "mat": "Winter Jewel",
+   "brand": "Let's Be Besties",
+   "retired_mat": false,
+   "holiday": true,
+   "partner": true,
+   "file": "origami-azure-mahjong-tiles-lets-be-besties-winter-jewel-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/colorcards/origami/leftout/lets-be-besties-winter-jewel.jpg",
+   "racks": [
+    "Bam Bird Boutique Walnut",
+    "Bam Bird Boutique Teal Wood"
+   ],
+   "mat_racks": [
+    "Miss Mahjong Scalloped Iridescent Opal",
+    "Bird & Bamboo Ballet Pink"
+   ],
+   "why": "A white snowflake on teal: winter in the exact back color.",
+   "fym": "letsbebesties.com/winter-jewel-neoprene-mahjong-mat",
+   "lowres": false,
+   "caption_note": "Holiday match",
+   "rack_notes": []
+  },
+  {
+   "order": 49,
+   "group": "holiday",
+   "mat": "Bandana – Holiday Green/Pink accents",
+   "brand": "Bam Bird Boutique",
+   "retired_mat": false,
+   "holiday": true,
+   "partner": true,
+   "file": "origami-azure-mahjong-tiles-bam-bird-boutique-bandana-holiday-green-pink-accents-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/colorcards/origami/mats/bam-bird-boutique-bandana-holiday-green-pink-accents.jpg",
+   "racks": [
+    "Bam Bird Boutique Walnut",
+    "Bam Bird Boutique Teal Wood"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Forest Green",
+    "Bird & Bamboo Magenta"
+   ],
+   "why": "Bam Bird's green holiday bandana: the bam green, festive without red everywhere.",
+   "fym": "www.bambirdboutique.com/bandana-neoprene-mahjong-mat?v=53345465237813",
+   "lowres": false,
+   "caption_note": "Holiday match",
+   "rack_notes": []
+  }
+ ],
+ "title_color": "#0a658a",
+ "tile": "assets/tiles/v92/bam-bird-origami-azure-split.jpg",
+ "racks_note": "tile racks = Bam Bird Boutique Walnut + Bam Bird Boutique Teal Wood; mat racks = partner racks first, picked from each mat's own colours (accent, not tonal), else nearest Bird & Bamboo"
+}

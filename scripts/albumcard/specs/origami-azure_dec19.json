@@ -76,25 +76,6 @@
   },
   {
    "group": "picks",
-   "name": "Crane & Moon",
-   "brand": "YOLO Mahjong",
-   "img": "assets/colorcards/origami/mats/yolo-mahjong-crane-and-moon.jpg",
-   "why": "Cranes on a deep green ground with copper blooms: the crane on the backs, the koi copper on the faces.",
-   "retired": false,
-   "fym": "www.yolomahjong.com/crane-moon-mahjong-mat-floral-chinese-mahjong-table-mat-for-mahjong-set-31-5-x-31-5-inch",
-   "lowres": true,
-   "discovery": true,
-   "mat_racks": [
-    "Bird & Bamboo Evergreen",
-    "Peace Love Mahjong Acrylic Burl"
-   ],
-   "racks_note": "Tiffany Nov 17 10:52am",
-   "holiday": false,
-   "from_timber": true,
-   "partner": true
-  },
-  {
-   "group": "picks",
    "name": "Crane Lantern Pattern",
    "brand": "Luna EK Studio",
    "img": "assets/colorcards/origami/mats/luna-ek-studio-crane-lantern-pattern.jpg",
@@ -110,25 +91,6 @@
    ],
    "racks_note": "Tiffany Nov 17 10:52am",
    "holiday": false,
-   "from_timber": true,
-   "partner": false
-  },
-  {
-   "group": "picks",
-   "name": "Imperial Koi Pond",
-   "brand": "Bougie Mahjong",
-   "img": "assets/colorcards/origami/leftout/bougie-mahjong-imperial-koi-pond.jpg",
-   "why": "Copper koi circling a pale aqua centre on navy: the koi craks, swimming.",
-   "retired": false,
-   "fym": "bougiemahjong.com/imperial-koi-pond-mahjong-mat",
-   "lowres": false,
-   "holiday": false,
-   "her_pick": true,
-   "mat_racks": [
-    "Peace Love Mahjong Acrylic Burl",
-    "Bird & Bamboo Tiffany Dusk"
-   ],
-   "racks_note": "Tiffany Nov 17 10:52am",
    "from_timber": true,
    "partner": false
   },
@@ -197,7 +159,8 @@
    "racks_note": "Tiffany Nov 17 9:02am",
    "holiday": false,
    "from_timber": true,
-   "partner": false
+   "partner": false,
+   "mat_racks_by": "Tiffany Nov 17 (her rack ruling for this mat on the Origami Timber album, carried with the mat; see racks_note)"
   },
   {
    "group": "picks",
@@ -299,7 +262,8 @@
    ],
    "holiday": false,
    "from_timber": true,
-   "partner": true
+   "partner": true,
+   "mat_racks_by": "Tiffany Nov 17 (her rack ruling for this mat on the Origami Timber album, carried with the mat; see racks_note)"
   },
   {
    "group": "picks",
@@ -335,7 +299,8 @@
    "racks_note": "Tiffany Nov 17 10:52am",
    "holiday": false,
    "from_timber": true,
-   "partner": true
+   "partner": true,
+   "mat_racks_by": "Tiffany Nov 17 (her rack ruling for this mat on the Origami Timber album, carried with the mat; see racks_note)"
   },
   {
    "group": "picks",
@@ -601,25 +566,6 @@
   },
   {
    "group": "picks",
-   "name": "Emerald Society",
-   "brand": "Bougie Mahjong",
-   "img": "assets/colorcards/origami/leftout/bougie-mahjong-emerald-society.jpg",
-   "why": "Solid emerald with a white line: the bam green, plain and strong.",
-   "retired": false,
-   "fym": "bougiemahjong.com/emerald-society-mahjong-mat",
-   "lowres": false,
-   "holiday": false,
-   "her_pick": true,
-   "mat_racks": [
-    "Oh My Mahjong Burl",
-    "Bam Bird Boutique Indigo"
-   ],
-   "racks_note": "Tiffany Nov 17 9:02am",
-   "from_timber": true,
-   "partner": false
-  },
-  {
-   "group": "picks",
    "name": "Ralph",
    "brand": "Mahjong by SI",
    "img": "assets/colorcards/origami/mats/mahjong-by-si-ralph.jpg",
@@ -679,7 +625,8 @@
    ],
    "racks_note": "Tiffany Nov 17 10:52am",
    "from_timber": true,
-   "partner": true
+   "partner": true,
+   "mat_racks_by": "Tiffany Nov 17 (her rack ruling for this mat on the Origami Timber album, carried with the mat; see racks_note)"
   },
   {
    "group": "picks",
@@ -708,29 +655,14 @@
    "why": "Bam Bird's Deco Dragon in Lagoon: teal on teal, tonal with the backs.",
    "retired": false,
    "fym": "www.bambirdboutique.com/deco-neoprene-mahjong-mat-copy-2?v=67663098315061",
-   "lowres": true,
+   "lowres": false,
    "holiday": false,
    "partner": true,
    "px": [
-    420,
-    415
-   ]
-  },
-  {
-   "group": "picks",
-   "name": "MCM – Mod Geo- Blue/Orange",
-   "brand": "Bam Bird Boutique",
-   "img": "assets/albums/origami-azure/mats/bam-bird-boutique-mcm-mod-geo-blue-orange.jpg",
-   "why": "Bam Bird's mid-century teal and orange geo around a pale aqua centre: back color plus the copper of the koi.",
-   "retired": false,
-   "fym": "www.bambirdboutique.com/deco-neoprene-mahjong-mat-copy?v=53324522979637",
-   "lowres": true,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    368,
-    366
-   ]
+    2327,
+    2312
+   ],
+   "photo_src": "https://cdn.shopify.com/s/files/1/0783/7237/2789/files/BamBird_Deco-198.jpg"
   },
   {
    "group": "picks",
@@ -768,24 +700,6 @@
   },
   {
    "group": "picks",
-   "name": "Indigo Reef",
-   "brand": "Bougie Mahjong",
-   "img": "assets/albums/origami-azure/mats/bougie-mahjong-indigo-reef.jpg",
-   "why": "Sea turtles on navy around a sand centre: blue and green with a warm centre for the copper faces.",
-   "retired": false,
-   "fym": "bougiemahjong.com/indigo-reef-mahjong-mat",
-   "lowres": false,
-   "holiday": false,
-   "partner": false,
-   "px": [
-    2400,
-    2400
-   ],
-   "photo_src": "https://cdn.shopify.com/s/files/1/0699/9326/7370/files/front-mat-indigo-reef_ed8a7bd9-cdc5-40f6-9b44-6b910692a0bc.png",
-   "photo_match_d": 1.6
-  },
-  {
-   "group": "picks",
    "name": "Turtles in Paradise Green",
    "brand": "Let's Be Besties",
    "img": "assets/albums/origami-azure/mats/let-s-be-besties-turtles-in-paradise-green.jpg",
@@ -801,6 +715,145 @@
    ],
    "photo_src": "https://cdn.shopify.com/s/files/1/0717/6178/9088/files/TurtlesinParadiseGreen.png",
    "photo_match_d": 0.6
+  },
+  {
+   "group": "picks",
+   "name": "Moody",
+   "brand": "Hutch & Nook",
+   "img": "assets/albums/origami-azure/mats/hutch-nook-moody.jpg",
+   "why": "Deep teal centre the colour of the tile backs, with a small floral border.",
+   "retired": false,
+   "fym": "hutchandnook.com/mahjong-mat-moody-mat",
+   "lowres": false,
+   "holiday": false,
+   "partner": false,
+   "px": [
+    1047,
+    1046
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
+  },
+  {
+   "group": "picks",
+   "name": "Blue Abstract · Floral Print",
+   "brand": "Sweet Jojo Mahjong",
+   "img": "assets/albums/origami-azure/mats/sweet-jojo-mahjong-blue-abstract-floral-print.jpg",
+   "why": "Blue, coral and cream folk floral: the back colour and the copper accents together.",
+   "retired": false,
+   "fym": "sweetjojomahjong.com/mahjmat-abstract-bu-elephant-mahjong-mat-for-table",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    636,
+    640
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
+  },
+  {
+   "group": "picks",
+   "name": "Blue Rattan Premium",
+   "brand": "Sunday Mahjong",
+   "img": "assets/albums/origami-azure/mats/sunday-mahjong-blue-rattan-premium.jpg",
+   "why": "Blue rattan field with an orange frame: picks up the copper on the tile faces.",
+   "retired": true,
+   "fym": "sundaymahjong.com/rattan-premium-mahjong-mat-blue",
+   "lowres": true,
+   "holiday": false,
+   "partner": false,
+   "px": [
+    627,
+    640
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
+  },
+  {
+   "group": "picks",
+   "name": "Man of the House",
+   "brand": "Hip Hip Mahjong",
+   "img": "assets/albums/origami-azure/mats/hip-hip-mahjong-man-of-the-house.jpg",
+   "why": "Teal with copper and rust: the tile colours in an abstract print.",
+   "retired": false,
+   "fym": "www.hiphipmahjong.com/man-of-the-house-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1718,
+    1700
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight",
+   "photo_src": "https://cdn.shopify.com/s/files/1/0708/4222/0785/files/MATS_MEN.jpg"
+  },
+  {
+   "group": "picks",
+   "name": "Blue Abstract",
+   "brand": "Sweet Jojo Mahjong",
+   "img": "assets/albums/origami-azure/mats/sweet-jojo-mahjong-blue-abstract.jpg",
+   "why": "Mid-century shapes in the same blue, rust and cream as the tiles.",
+   "retired": false,
+   "fym": "sweetjojomahjong.com/mahjmat-abstract-bu-geo-mahjong-mat-for-table",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    638,
+    640
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
+  },
+  {
+   "group": "picks",
+   "name": "Year of the Snake",
+   "brand": "Wren Mats",
+   "img": "assets/albums/origami-azure/mats/wren-mats-year-of-the-snake.jpg",
+   "why": "Teal border the colour of the backs around a soft sage centre.",
+   "retired": false,
+   "fym": "www.wrenmats.com/year-of-the-snake-mat",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    640,
+    640
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
+  },
+  {
+   "group": "picks",
+   "name": "Lady Luck's Teal Lounge",
+   "brand": "Splash of Color",
+   "img": "assets/albums/origami-azure/mats/splash-of-color-lady-luck-s-teal-lounge.jpg",
+   "why": "Teal and gold art deco fans in the back colour.",
+   "retired": false,
+   "fym": "splashofcolorco.com/art-deco-mahjong-mat-lady-luck-s-teal-lounge",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    633,
+    640
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
+  },
+  {
+   "group": "picks",
+   "name": "Heirloom Collection: Chinoiserie Classic Mahjong Mat",
+   "brand": "Mac + Miller Mahjong",
+   "img": "assets/albums/origami-azure/mats/mac-miller-mahjong-heirloom-collection-chinoiserie-classic-mahjong-mat.jpg",
+   "why": "Deep blue chinoiserie with a pale centre that lets the tile faces show.",
+   "retired": false,
+   "fym": "www.macandmillermahjong.com/heirloom-collection-navy-chinoiserie-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    2371,
+    2366
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight",
+   "photo_src": "https://cdn.shopify.com/s/files/1/0957/7991/4038/files/Mac-and-Miller-Mahjong-Heirloom-Square-Navy-Chinoiserie-Mahjong-mat.jpg",
+   "short": "Chinoiserie Classic"
   },
   {
    "group": "holiday",

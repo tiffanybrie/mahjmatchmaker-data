@@ -1,884 +1,1766 @@
-[
- {
-  "name": "Plum Panda Premium",
-  "brand": "Sunday Mahjong",
-  "fym": "sundaymahjong.com/plum-panda-premium-mahjong-mat",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Green Octopus (Beachy Mahj)",
-  "brand": "Spools",
-  "fym": "spools.com/mahjong-mat-green-octopus-by-beachy-mahj",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Papel Picado",
-  "brand": "Miss Mahjong",
-  "fym": "missmahjong.com/papel-picado-mahjong-playing-mat",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Hot Tips – Vintage Blooms",
-  "brand": "Peace Love Mahjong",
-  "fym": "peacelovemahjong.com/mahjong-mats-hot-tips?v=52799151112484",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Texas Mon Amour Green",
-  "brand": "Fait à Main",
-  "fym": "faitamainstudio.com/texas-mon-amour-mat-green",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Sunday Premium",
-  "brand": "Sunday Mahjong",
-  "fym": "sundaymahjong.com/sunday-premium-mahjong-mat",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Mahjong by SI™ Woodland Wonderland Mahjong Mat | Ready to Ship",
-  "brand": "Mahjong by SI",
-  "fym": "mahjongbysi.com/west-coast-wc261211022",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Plaid Tidings",
-  "brand": "My Fair Mahjong",
-  "fym": "myfairmahjong.com/mahjong-mat-plaid-tidings",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Emerald Lace",
-  "brand": "Let's Be Besties",
-  "fym": "letsbebesties.com/emerald-lace-mahjong-mat",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Evergreen",
-  "brand": "That Mahjong Moment",
-  "fym": "alb2:that-mahjong-moment-evergreen",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Eastern Blooms",
-  "brand": "Let's Be Besties",
-  "fym": "letsbebesties.com/eastern-blooms-lillian-claire-designs-artist-mahjong-mat",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Mahjong by SI™ Folklore on the Floor Mahjong Mat | 33″ | Ready to Ship",
-  "brand": "Mahjong by SI",
-  "fym": "mahjongbysi.com/rts-261211-folklore-on-the-floor-33",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Ducking Away AC Studios",
-  "brand": "Let's Be Besties",
-  "fym": "letsbebesties.com/ducking-away-ac-studios-artist-mahjong-mat",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Tangerine Tango | Ready to Ship",
-  "brand": "Mahjong by SI",
-  "fym": "mahjongbysi.com/wc261211-fnd11",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Spring Blooms Premium",
-  "brand": "Sunday Mahjong",
-  "fym": "sundaymahjong.com/spring-blooms-premium-mahjong-mat",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Winter Berry",
-  "brand": "Miss Mahjong",
-  "fym": "missmahjong.com/winter-berry-mahjong-playing-mat",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "MAHJONG MAT | Cozy Cafe | 31\" x 31\"",
-  "brand": "My Fair Mahjong",
-  "fym": "myfairmahjong.com/mahjong-mat-cozy-cafe",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Mahjong by SI™ The Sanctuary Mahjong Mat | Ready to Ship",
-  "brand": "Mahjong by SI",
-  "fym": "mahjongbysi.com/west-coast-wc261211213",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Cheetah and Cockatoos",
-  "brand": "Let's Be Besties",
-  "fym": "letsbebesties.com/cheetah-and-cockatoos-wanda-viola",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Sea Garden Party",
-  "brand": "Let's Be Besties",
-  "fym": "letsbebesties.com/sea-garden-party-beachymahj-artist-mahjong-mat",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Rackin' Rudolph !",
-  "brand": "Hip Hip Mahjong",
-  "fym": "www.hiphipmahjong.com/rackin-rudolph-mahjong-mat",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Blue Seaside · Port Print",
-  "brand": "Sweet Jojo Mahjong",
-  "fym": "sweetjojomahjong.com/mahjmat-seaside-bu-port-mahjong-mat-for-table",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Coastal American",
-  "brand": "Mahj & Moon",
-  "fym": "mahjandmoon.com/ocean-coastal-american-mahjong-mat",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Eden",
-  "brand": "Britt Mills",
-  "fym": "brittmillsdesign.com/eden-neoprene-mahjong-mat",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Seahorse",
-  "brand": "Mahjilune",
-  "fym": "mahjilune.com/seahorse",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "The Ruby Dragon",
-  "brand": "Let's Be Besties",
-  "fym": "letsbebesties.com/the-ruby-dragon-mahjong-mat",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Big Sky Mahj",
-  "brand": "Brewtifully",
-  "fym": "shop.brewtifully.com/brewtifully-affiliate-mahj-mat-collaboration-bigskymahj",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Mahjong by SI™ Tropical Jingle Mahjong Mat | Ready to Ship",
-  "brand": "Mahjong by SI",
-  "fym": "mahjongbysi.com/west-coast-wc261211002",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Vegan Leather – Caramel",
-  "brand": "Bam Bird Boutique",
-  "fym": "www.bambirdboutique.com/origami-leather-mat?v=51114566746421",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Plaid – Green with Pink",
-  "brand": "Bam Bird Boutique",
-  "fym": "www.bambirdboutique.com/plaid-neoprene-mahjong-mat?v=67963852194101",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Electric Citrus Social",
-  "brand": "Bougie Mahjong",
-  "fym": "bougiemahjong.com/electric-citrus-social-mahjong-mat",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Florence",
-  "brand": "Let's Be Besties",
-  "fym": "letsbebesties.com/florence-lillian-claire-designs-artist-mahjong-mat",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Year of the Horse (Wanda Viola)",
-  "brand": "Let's Be Besties",
-  "fym": "letsbebesties.com/year-of-the-horse-wanda-viola-artist-mahjong-mat",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Brown Vegan Leather",
-  "brand": "Charleston Mahjong Club",
-  "fym": "charlestonmahjongclub.com/new-brown-vegan-leather-mahjong-mat-w-carrying-bag-copy",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Zinnia Jockeys",
-  "brand": "Mahj Pit",
-  "fym": "mahjpit.co/primary-on-broughton-game-mat-copy",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Green Malachite",
-  "brand": "Mahj Squad",
-  "fym": "mahjsquadshop.com/green-malachite-mahjong-mat-emerald-green-and-jewel-neoprene-mahjongg-mat-jewel-tone-mahj-mat-malachite-stone-mahj-ongg-mat-1",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Joy Bomb",
-  "brand": "Charleston Mahjong Club",
-  "fym": "charlestonmahjongclub.com/collab-mat-joy-bomb",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Nantucket Basket, Round",
-  "brand": "Tigre de Tartan",
-  "fym": "tigredetartan.com/mahjong-mat-nantucket-basket-rules-edition-round",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Giverny",
-  "brand": "Miss Mahjong",
-  "fym": "missmahjong.com/giverny-mahjong-playing-mat",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Mahjong Mat Chenille Silken rug or - year of the fire goat",
-  "brand": "Brewtifully",
-  "fym": "shop.brewtifully.com/mahjong-mat-chenille-silken-rug-or-leatherette-year-of-the-fire-goat",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Mahjong Mat SleekSurface (Made in USA) year of the fire goat · 2mm",
-  "brand": "Brewtifully",
-  "fym": "shop.brewtifully.com/mahjong-mat-sleeksurface-made-in-usa-year-of-the-fire-goat--2mm",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Mahjong Mat SleekSurface (Made in USA) year of the fire goat · 3mm",
-  "brand": "Brewtifully",
-  "fym": "shop.brewtifully.com/mahjong-mat-sleeksurface-made-in-usa-year-of-the-fire-goat--3mm",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Mermaid Cove",
-  "brand": "Let's Be Besties",
-  "fym": "letsbebesties.com/mermaid-cove-beachymahj-artist-mahjong-mat",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Enchanted",
-  "brand": "Britt Mills",
-  "fym": "brittmillsdesign.com/enchanted-neoprene-mahjong-mat-arriving-late-november",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Nantucket Basket, Rope",
-  "brand": "Tigre de Tartan",
-  "fym": "tigredetartan.com/mahjong-mat-nantucket-basket-1",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Vegan Leather – Cognac",
-  "brand": "Peace Love Mahjong",
-  "fym": "peacelovemahjong.com/leather-mat-with-mat-tube?v=67801473679652",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Palomino",
-  "brand": "Oh My Mahjong",
-  "fym": "www.ohmymahjong.com/palomino-mat-in-tube",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Texas Mon Amour Peach",
-  "brand": "Fait à Main",
-  "fym": "faitamainstudio.com/texas-mon-amour-mat-peach",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Nantucket Basket",
-  "brand": "Tigre de Tartan",
-  "fym": "tigredetartan.com/mahjong-mat-no-cut-out-nantucket-basket-tdt-for-center-and-spring",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Border – Mango",
-  "brand": "Peace Love Mahjong",
-  "fym": "peacelovemahjong.com/mahjong-mats-solid-borders?v=52799171592484",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Gilded Pearl",
-  "brand": "Let's Be Besties",
-  "fym": "letsbebesties.com/gilded-pearl-stm-artist-mahjong-mat",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Palm Beach Summerween",
-  "brand": "Bougie Mahjong",
-  "fym": "bougiemahjong.com/palm-beach-summerween-mahjong-mat",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Silk Tassel",
-  "brand": "Silk Mahjong",
-  "fym": "silkmahjong.com/mahjong-mat-2993989",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Retro Waves",
-  "brand": "Mahj & Moon",
-  "fym": "mahjandmoon.com/retro-waves-mahjong-mat",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Retro Plaid Premium",
-  "brand": "Sunday Mahjong",
-  "fym": "sundaymahjong.com/retro-plaid",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Cognac",
-  "brand": "Oh My Mahjong",
-  "fym": "www.ohmymahjong.com/cognac-mat",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Botanical Garden",
-  "brand": "Let's Be Besties",
-  "fym": "letsbebesties.com/botanical-garden-neoprene-mahjong-mat",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Golden Gingham Premium",
-  "brand": "Sunday Mahjong",
-  "fym": "sundaymahjong.com/golden-gingham-premium-mahjong-mat",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Serengeti",
-  "brand": "Let's Be Besties",
-  "fym": "letsbebesties.com/serengeti-lillian-claire-designs-artist-mahjong-mat",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Floral Embers",
-  "brand": "Let's Be Besties",
-  "fym": "letsbebesties.com/floral-embers-ac-studios-artist-mahjong-mat",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Zodiac Taurus",
-  "brand": "Let's Be Besties",
-  "fym": "letsbebesties.com/zodiac-taurus-lillian-claire-designs-artist-mahjong-mat",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Round Leopard Print",
-  "brand": "Mahj & Moon",
-  "fym": "mahjandmoon.com/round-leopard-print-mahjong-mat",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Zodiac Aries",
-  "brand": "Let's Be Besties",
-  "fym": "letsbebesties.com/zodiac-aries-lillian-claire-designs-artist-mahjong-mat",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Zodiac Gemini",
-  "brand": "Let's Be Besties",
-  "fym": "letsbebesties.com/zodiac-gemini-lillian-claire-designs-mahjong-mat",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "American West",
-  "brand": "Let's Be Besties",
-  "fym": "letsbebesties.com/american-west-lillian-claire-designs-artist-mahjong-mat",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Zodiac Scorpio",
-  "brand": "Let's Be Besties",
-  "fym": "letsbebesties.com/zodiac-scorpio-lillian-claire-designs",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Zodiac Cancer",
-  "brand": "Let's Be Besties",
-  "fym": "letsbebesties.com/zodiac-cancer-lillian-claire-designs-artist-mahjong-mat",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Zodiac Virgo",
-  "brand": "Let's Be Besties",
-  "fym": "letsbebesties.com/zodiac-virgo-lillian-claire-designs-artist-mahjong-mat",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Zodiac Leo",
-  "brand": "Let's Be Besties",
-  "fym": "letsbebesties.com/zodiac-leo-lillian-claire-designs-artist-mahjong-mat",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Zodiac Sagittarius",
-  "brand": "Let's Be Besties",
-  "fym": "letsbebesties.com/zodiac-sagittarius-lillian-claire-designs-artist-mahjong-mat",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Zodiac Capricorn",
-  "brand": "Let's Be Besties",
-  "fym": "letsbebesties.com/zodiac-capricorn-lillian-claire-designs-artist-mahjong-mat",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Zodiac Pisces",
-  "brand": "Let's Be Besties",
-  "fym": "letsbebesties.com/zodiac-pisces-lillian-claire-designs",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Zodiac Libra",
-  "brand": "Let's Be Besties",
-  "fym": "letsbebesties.com/zodiac-libra-lillian-claire-designs-artist-mahjong-mat",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Zodiac Aquarius",
-  "brand": "Let's Be Besties",
-  "fym": "letsbebesties.com/zodiac-aquarius-lillian-claire-designs-mahjong-mat",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Bandana – Olive Green/Dusty Lilac accents",
-  "brand": "Bam Bird Boutique",
-  "fym": "www.bambirdboutique.com/bandana-neoprene-mahjong-mat?v=53345465172277",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Deco Dragon (Mulberry)",
-  "brand": "Bam Bird Boutique",
-  "fym": "www.bambirdboutique.com/deco-neoprene-mahjong-mat-copy-2?v=67663098347829",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Tidal Glass",
-  "brand": "Let's Be Besties",
-  "fym": "letsbebesties.com/tidal-glass-mahjong-mat",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Umbrella Mahjong Mat · Olive Green/Dusty Lilac accents",
-  "brand": "Bam Bird Boutique",
-  "fym": "bambirdboutique.com/neoprene-umbrella-mahjong-mat--olive-green-dusty-lilac-accents",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Border – Dark Green",
-  "brand": "Peace Love Mahjong",
-  "fym": "peacelovemahjong.com/mahjong-mats-solid-borders?v=52799171395876",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Benjamin",
-  "brand": "Betty June & Jeannette",
-  "fym": "www.etsy.com/listing/4527676776/the-benjamin-mahjong-mat",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Deco Dragon (Indigo)",
-  "brand": "Bam Bird Boutique",
-  "fym": "www.bambirdboutique.com/deco-neoprene-mahjong-mat-copy-2?v=67663098282293",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Seabee Avenue Monstera Plant Mat",
-  "brand": "Middle & Main Mahjong",
-  "fym": "www.middleandmainmahjong.com/martha-mae-vintage-quilt-pattern-mat-copy",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Sage Green Crocodile Print",
-  "brand": "YOLO Mahjong",
-  "fym": "yolomahjong.com/sage-green-crocodile-print-mahjong-mat-shipped-rolled-up",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Plaid – Green and Blue",
-  "brand": "Bam Bird Boutique",
-  "fym": "www.bambirdboutique.com/plaid-neoprene-mahjong-mat?v=67963728232757",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "East Meets West – Sky blue",
-  "brand": "Bam Bird Boutique",
-  "fym": "www.bambirdboutique.com/east-meets-west-neoprene-mat?v=49857170669877",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "East Meets West Mahjong Mat · Sky blue",
-  "brand": "Bam Bird Boutique",
-  "fym": "bambirdboutique.com/east-meets-west-neoprene-mahjong-mat--sky-blue",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Classic – Teal",
-  "brand": "Bam Bird Boutique",
-  "fym": "www.bambirdboutique.com/neoprene-mat?v=47539954024757",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Let's Be Refined! – Refined Blue",
-  "brand": "Let's Mahj On",
-  "fym": "www.letsmahj-on.com/lets-be-refined-mahjong-mats?v=47969268498537",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Umbrella Mahjong Mat · Sky blue",
-  "brand": "Bam Bird Boutique",
-  "fym": "bambirdboutique.com/neoprene-umbrella-mahjong-mat--sky-blue",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Blue Diamond Premium",
-  "brand": "Sunday Mahjong",
-  "fym": "sundaymahjong.com/blue-diamond-premium-mahjong-mat",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Pastel Blue",
-  "brand": "YOLO Mahjong",
-  "fym": "www.yolomahjong.com/pastel-blue-mahjong-mat-shipped-rolled",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "MCM Mahjong Mats · Geo Bloom- Blue",
-  "brand": "Bam Bird Boutique",
-  "fym": "bambirdboutique.com/mcm-neoprene-mahjong-mats--geo-bloom-blue",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "MCM – Geo Bloom- Blue",
-  "brand": "Bam Bird Boutique",
-  "fym": "www.bambirdboutique.com/deco-neoprene-mahjong-mat-copy?v=53324522946869",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Plum Lotus",
-  "brand": "Let's Be Besties",
-  "fym": "letsbebesties.com/plum-lotus-mahjong-mat",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "French Powder Blue",
-  "brand": "Bougie Mahjong",
-  "fym": "bougiemahjong.com/french-powder-blue-mahjong-mat",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Snake Skin",
-  "brand": "Let's Be Besties",
-  "fym": "letsbebesties.com/snake-skin-leatherette",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "MCM Mahjong Mats · Mod Geo- Blue/Orange",
-  "brand": "Bam Bird Boutique",
-  "fym": "bambirdboutique.com/mcm-neoprene-mahjong-mats--mod-geo-blue-orange",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Seafoam Green & Slate Blue Double-Sided",
-  "brand": "Mahjong Register",
-  "fym": "mahjongregister.com/pre-order-emerald-teal-celedon-green-double-sided-leatherette-mahjong-mat-33-x-33-estimated-ship-oct-9th-copy",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Border – French Blue",
-  "brand": "Peace Love Mahjong",
-  "fym": "peacelovemahjong.com/mahjong-mats-solid-borders?v=52799171461412",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Vegan Leather – Gold",
-  "brand": "Bam Bird Boutique",
-  "fym": "www.bambirdboutique.com/origami-leather-mat?v=52200887910709",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "MCM Mahjong Mats · Mod Geo- Blue/Pink",
-  "brand": "Bam Bird Boutique",
-  "fym": "bambirdboutique.com/mcm-neoprene-mahjong-mats--mod-geo-blue-pink",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "MCM – Mod Geo- Blue/Pink",
-  "brand": "Bam Bird Boutique",
-  "fym": "www.bambirdboutique.com/deco-neoprene-mahjong-mat-copy?v=53324523012405",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "MCM – Geo Bloom- Pink",
-  "brand": "Bam Bird Boutique",
-  "fym": "www.bambirdboutique.com/deco-neoprene-mahjong-mat-copy?v=53324522881333",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Floral Bam Bird",
-  "brand": "Let's Be Besties",
-  "fym": "letsbebesties.com/floral-bam-bird-mahjong-mat-mahj-game-tabletop-31-5-inch",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "MCM Mahjong Mats · Geo Bloom- Pink",
-  "brand": "Bam Bird Boutique",
-  "fym": "bambirdboutique.com/mcm-neoprene-mahjong-mats--geo-bloom-pink",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Boots & Bubbles – Soft Blue",
-  "brand": "Bam Bird Boutique",
-  "fym": "www.bambirdboutique.com/boots-bubbles-neoprene-mahjong-mat?v=52766508056885",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Boots & Bubbles in Periwinkle",
-  "brand": "Bam Bird Boutique",
-  "fym": "www.bambirdboutique.com/boots-bubbles-neoprene-mahjong-mat",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Bright Abstract",
-  "brand": "Bam Bird Boutique",
-  "fym": "www.bambirdboutique.com/bright-abstract-neoprene-mahjong-mat",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Umbrella Mahjong Mat · Purple",
-  "brand": "Bam Bird Boutique",
-  "fym": "bambirdboutique.com/neoprene-umbrella-mahjong-mat--purple",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Bandana – Blue/Pink accents",
-  "brand": "Bam Bird Boutique",
-  "fym": "www.bambirdboutique.com/bandana-neoprene-mahjong-mat?v=53345465205045",
-  "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
- },
- {
-  "name": "Marigold",
-  "brand": "Mahjong Row & Co.",
-  "fym": "mahjongrowandco.com/marigold-mahjong-mat",
-  "reason": "in the Timber album for its wood and leather browns; not carried to Azure"
- },
- {
-  "name": "Boho Wildflower",
-  "brand": "Sweet Jojo Designs",
-  "fym": "alb2:sweet-jojo-designs-boho-wildflower",
-  "reason": "in the Timber album for its wood and leather browns; not carried to Azure"
- },
- {
-  "name": "The Hunt Club",
-  "brand": "Charleston Mahjong Club",
-  "fym": "charlestonmahjongclub.com/the-hunt-club-neoprene-mat-toile-w-carrying-bag",
-  "reason": "in the Timber album for its wood and leather browns; not carried to Azure"
- },
- {
-  "name": "Novella Leatherette",
-  "brand": "Britt Mills",
-  "fym": "brittmillsdesign.com/novella-leatherette-mahjong-mat",
-  "reason": "in the Timber album for its wood and leather browns; not carried to Azure"
- },
- {
-  "name": "Vegan Leather – Hunter Green",
-  "brand": "Bam Bird Boutique",
-  "fym": "www.bambirdboutique.com/origami-leather-mat?v=67732658880821",
-  "reason": "in the Timber album for its wood and leather browns; not carried to Azure"
- },
- {
-  "name": "Baker Traditional",
-  "brand": "Ozark Mahjongg",
-  "fym": "www.ozarkmahjongg.com/product-page/baker-traditional-mat",
-  "reason": "in the Timber album for its wood and leather browns; not carried to Azure"
- },
- {
-  "name": "Foxhill Plaid",
-  "brand": "Mahjong Row & Co.",
-  "fym": "mahjongrowandco.com/foxhill-plaid-mahjong-mat",
-  "reason": "in the Timber album for its wood and leather browns; not carried to Azure"
- },
- {
-  "name": "Rattan",
-  "brand": "Sunday Mahjong",
-  "fym": "sundaymahjong.com/rattan-premium-mahjong-mat",
-  "reason": "in the Timber album for its wood and leather browns; not carried to Azure"
- },
- {
-  "name": "The Polo Club",
-  "brand": "Luxe Mahjong",
-  "fym": "luxemahjong.com/coming-soon-the-polo-club-mahjong-mat",
-  "reason": "in the Timber album for its wood and leather browns; not carried to Azure"
- },
- {
-  "name": "Carson Vintage",
-  "brand": "Ozark Mahjongg",
-  "fym": "alb2:ozark-mah-jongg-carson-vintage",
-  "reason": "in the Timber album for its wood and leather browns; not carried to Azure"
- },
- {
-  "name": "Winslow 1920 Rouge",
-  "brand": "Ozark Mahjongg",
-  "fym": "ozarkmahjong.com/winslow-1920-rouge-mat",
-  "reason": "in the Timber album for its wood and leather browns; not carried to Azure"
- },
- {
-  "name": "L'Été Indien Studio Print No. 1",
-  "brand": "Fait à Main",
-  "fym": "faitamainstudio.com/le-ete-indien-studio-print-no-1",
-  "reason": "in the Timber album for its wood and leather browns; not carried to Azure"
- },
- {
-  "name": "Golden Gingham Premium",
-  "brand": "Sunday Mahjong",
-  "fym": "sundaymahjong.com/golden-gingham-premium-mahjong-mat",
-  "reason": "in the Timber album for its wood and leather browns; not carried to Azure"
- },
- {
-  "name": "Palomino",
-  "brand": "Oh My Mahjong",
-  "fym": "www.ohmymahjong.com/palomino-mat-in-tube",
-  "reason": "in the Timber album for its wood and leather browns; not carried to Azure"
- },
- {
-  "name": "Retro Plaid Premium",
-  "brand": "Sunday Mahjong",
-  "fym": "sundaymahjong.com/retro-plaid",
-  "reason": "in the Timber album for its wood and leather browns; not carried to Azure"
- },
- {
-  "name": "Cloud Crane Floral Frame",
-  "brand": "Luna EK Studio",
-  "fym": "www.etsy.com/listing/4548889339/mahjong-mat-non-slip-tabletop-mat-home",
-  "reason": "in the Timber album for its wood and leather browns; not carried to Azure"
- },
- {
-  "name": "Vegan Leather – Cognac",
-  "brand": "Peace Love Mahjong",
-  "fym": "peacelovemahjong.com/leather-mat-with-mat-tube?v=67801473679652",
-  "reason": "in the Timber album for its wood and leather browns; not carried to Azure"
- },
- {
-  "name": "Vegan Leather – Caramel",
-  "brand": "Bam Bird Boutique",
-  "fym": "www.bambirdboutique.com/origami-leather-mat?v=51114566746421",
-  "reason": "in the Timber album for its wood and leather browns; not carried to Azure"
- },
- {
-  "name": "Brown Vegan Leather",
-  "brand": "Charleston Mahjong Club",
-  "fym": "charlestonmahjongclub.com/new-brown-vegan-leather-mahjong-mat-w-carrying-bag-copy",
-  "reason": "in the Timber album for its wood and leather browns; not carried to Azure"
- },
- {
-  "name": "SOIRÉE Leatherette",
-  "brand": "Britt Mills",
-  "fym": "brittmillsdesign.com/soiree-leatherette-mahjong-mat",
-  "reason": "in the Timber album for its wood and leather browns; not carried to Azure"
- },
- {
-  "name": "Marlowe Green",
-  "brand": "Mahjong Row & Co.",
-  "fym": "mahjongrowandco.com/marlowe-green-mahjong-mat",
-  "reason": "in the Timber album for its wood and leather browns; not carried to Azure"
- },
- {
-  "name": "Autumn Saffron",
-  "brand": "Mahjong Row & Co.",
-  "fym": "mahjongrowandco.com/autumn-saffron-mat",
-  "reason": "in the Timber album for its wood and leather browns; not carried to Azure"
- },
- {
-  "name": "Winslow 1920 Noir",
-  "brand": "Ozark Mahjongg",
-  "fym": "www.ozarkmahjongg.com/product-page/winslow-1920-noir-mat",
-  "reason": "in the Timber album for its wood and leather browns; not carried to Azure"
- },
- {
-  "name": "Nantucket Basket, Round",
-  "brand": "Tigre de Tartan",
-  "fym": "tigredetartan.com/mahjong-mat-nantucket-basket-rules-edition-round",
-  "reason": "in the Timber album for its wood and leather browns; not carried to Azure"
- },
- {
-  "name": "Cottage Core",
-  "brand": "Wren Mats",
-  "fym": "www.wrenmats.com/t4eyv0rb7euouw482trf20qmrqtpw7-krskj",
-  "reason": "in the Timber album for its wood and leather browns; not carried to Azure"
- },
- {
-  "name": "Nantucket Basket, Rope",
-  "brand": "Tigre de Tartan",
-  "fym": "tigredetartan.com/mahjong-mat-nantucket-basket-1",
-  "reason": "in the Timber album for its wood and leather browns; not carried to Azure"
- },
- {
-  "name": "Tartan Tweed",
-  "brand": "Let's Be Besties",
-  "fym": "letsbebesties.com/tartan-tweed-mahjong-mat",
-  "reason": "in the Timber album for its wood and leather browns; not carried to Azure"
- },
- {
-  "name": "Terracotta Floral Tapestry",
-  "brand": "Luna EK Studio",
-  "fym": "www.etsy.com/listing/4581591001/mahjong-mat-non-slip-tabletop-mat-home",
-  "reason": "in the Timber album for its wood and leather browns; not carried to Azure"
- },
- {
-  "name": "Hawthorne",
-  "brand": "Oh My Mahjong",
-  "fym": "www.ohmymahjong.com/hawthorne-mat-in-tube",
-  "reason": "in the Timber album for its wood and leather browns; not carried to Azure"
- },
- {
-  "name": "Plaid Neoprene – Green with Pink",
-  "brand": "Bam Bird Boutique",
-  "fym": "www.bambirdboutique.com/plaid-neoprene-mahjong-mat?v=67963852194101",
-  "reason": "in the Timber album for its wood and leather browns; not carried to Azure"
- },
- {
-  "name": "Plaid Neoprene – Green and Blue",
-  "brand": "Bam Bird Boutique",
-  "fym": "www.bambirdboutique.com/plaid-neoprene-mahjong-mat?v=67963728232757",
-  "reason": "in the Timber album for its wood and leather browns; not carried to Azure"
- },
- {
-  "name": "Rackin' Rudolph !",
-  "brand": "Hip Hip Mahjong",
-  "fym": "www.hiphipmahjong.com/rackin-rudolph-mahjong-mat",
-  "reason": "in the Timber album for its wood and leather browns; not carried to Azure"
- },
- {
-  "name": "Merrywood",
-  "brand": "Britt Mills",
-  "fym": "brittmillsdesign.com/merrywood-neoprene-mahjong-mat-arriving-late-october",
-  "reason": "in the Timber album for its wood and leather browns; not carried to Azure"
- },
- {
-  "name": "Evergreen & Tartan",
-  "brand": "Anders Ruff",
-  "fym": "shop.andersruff.com/evergreen-tartan-mahjong-mat",
-  "reason": "in the Timber album for its wood and leather browns; not carried to Azure"
- },
- {
-  "name": "Festive Plaid Premium",
-  "brand": "Sunday Mahjong",
-  "fym": "sundaymahjong.com/festive-plaid-premium-mahjong-mat",
-  "reason": "in the Timber album for its wood and leather browns; not carried to Azure"
- },
- {
-  "name": "Tartan Tidings",
-  "brand": "Anders Ruff",
-  "fym": "shop.andersruff.com/tartan-tidings-mahjong-mat",
-  "reason": "in the Timber album for its wood and leather browns; not carried to Azure"
- },
- {
-  "name": "Winter Berry Leatherette",
-  "brand": "Britt Mills",
-  "fym": "brittmillsdesign.com/winter-berry-leatherette-mahjong-mat",
-  "reason": "in the Timber album for its wood and leather browns; not carried to Azure"
- }
-]
+{
+ "origami-azure": [
+  {
+   "name": "Liberty",
+   "brand": "Oh My Mahjong",
+   "fym": "www.ohmymahjong.com/liberty-mat-w-tube",
+   "img": "assets/albums/origami-azure/mats/oh-my-mahjong-liberty.jpg",
+   "why": "Retired mat. It is recommended in Tiles & Tablescapes for these tiles (Tanya Southfield), but it can no longer be bought."
+  },
+  {
+   "name": "SoHo (retired)",
+   "brand": "Oh My Mahjong",
+   "fym": "alb:drake:SoHo",
+   "why": "Retired mat. It is recommended in Tiles & Tablescapes for these tiles (April Isbell Lewis), but it can no longer be bought.",
+   "img": "assets/albums/leftout/origami-azure/oh-my-mahjong-soho-retired.jpg"
+  },
+  {
+   "name": "Sapphire Blooms",
+   "brand": "Lemondrop Mahjong Co.",
+   "fym": "lemondropmahjongco.com/sapphire-blooms-mahjong-mat",
+   "img": "assets/albums/origami-azure/mats/lemondrop-mahjong-co-sapphire-blooms.jpg",
+   "why": "Every photo the brand has of this mat carries a large Lemondrop watermark across the centre, so no clean card can be made. Teal centre with plum flowers: a good match by colour."
+  },
+  {
+   "name": "MCM – Mod Geo- Blue/Orange",
+   "brand": "Bam Bird Boutique",
+   "fym": "www.bambirdboutique.com/deco-neoprene-mahjong-mat-copy?v=53324522979637",
+   "img": "assets/albums/origami-azure/mats/bam-bird-boutique-mcm-mod-geo-blue-orange.jpg",
+   "why": "Only a small photo of this Bam Bird mat is on file (366 px) and the product page gave no larger one, so a sharp card cannot be made yet. Teal and orange geo: a likely match once a full-size photo is found."
+  },
+  {
+   "name": "Vibrant Symphony",
+   "brand": "House of Hearts Studio",
+   "fym": "houseofheartsstudio.com/vibrant-symphony-mahjong-mat-full-table-size",
+   "img": "assets/albums/origami-azure/mats/house-of-hearts-studio-vibrant-symphony.jpg",
+   "why": "The only photo has a name label printed over the mat, so no clean card can be made."
+  },
+  {
+   "name": "Crane & Moon",
+   "brand": "YOLO Mahjong",
+   "fym": "www.yolomahjong.com/crane-moon-mahjong-mat-floral-chinese-mahjong-table-mat-for-mahjong-set-31-5-x-31-5-inch",
+   "img": "assets/colorcards/origami/mats/yolo-mahjong-crane-and-moon.jpg",
+   "why": "The only photo of this mat has a large folded corner that cannot be repaired cleanly (the art is not symmetric), so no card. Deep green ground, closer to the Timber set than to the azure backs."
+  },
+  {
+   "name": "Plum Panda Premium",
+   "brand": "Sunday Mahjong",
+   "fym": "sundaymahjong.com/plum-panda-premium-mahjong-mat",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/sunday-mahjong-plum-panda-premium.jpg"
+  },
+  {
+   "name": "Green Octopus (Beachy Mahj)",
+   "brand": "Spools",
+   "fym": "spools.com/mahjong-mat-green-octopus-by-beachy-mahj",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/spools-green-octopus-beachy-mahj.jpg"
+  },
+  {
+   "name": "Papel Picado",
+   "brand": "Miss Mahjong",
+   "fym": "missmahjong.com/papel-picado-mahjong-playing-mat",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/miss-mahjong-papel-picado.jpg"
+  },
+  {
+   "name": "Hot Tips – Vintage Blooms",
+   "brand": "Peace Love Mahjong",
+   "fym": "peacelovemahjong.com/mahjong-mats-hot-tips?v=52799151112484",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/peace-love-mahjong-hot-tips-vintage-blooms.jpg"
+  },
+  {
+   "name": "Texas Mon Amour Green",
+   "brand": "Fait à Main",
+   "fym": "faitamainstudio.com/texas-mon-amour-mat-green",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/fait-main-texas-mon-amour-green.jpg"
+  },
+  {
+   "name": "Sunday Premium",
+   "brand": "Sunday Mahjong",
+   "fym": "sundaymahjong.com/sunday-premium-mahjong-mat",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/sunday-mahjong-sunday-premium.jpg"
+  },
+  {
+   "name": "Mahjong by SI™ Woodland Wonderland Mahjong Mat | Ready to Ship",
+   "brand": "Mahjong by SI",
+   "fym": "mahjongbysi.com/west-coast-wc261211022",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
+  },
+  {
+   "name": "Plaid Tidings",
+   "brand": "My Fair Mahjong",
+   "fym": "myfairmahjong.com/mahjong-mat-plaid-tidings",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/my-fair-mahjong-plaid-tidings.jpg"
+  },
+  {
+   "name": "Emerald Lace",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/emerald-lace-mahjong-mat",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/let-s-be-besties-emerald-lace.jpg"
+  },
+  {
+   "name": "Evergreen",
+   "brand": "That Mahjong Moment",
+   "fym": "alb2:that-mahjong-moment-evergreen",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/that-mahjong-moment-evergreen.jpg"
+  },
+  {
+   "name": "Eastern Blooms",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/eastern-blooms-lillian-claire-designs-artist-mahjong-mat",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/let-s-be-besties-eastern-blooms.jpg"
+  },
+  {
+   "name": "Mahjong by SI™ Folklore on the Floor Mahjong Mat | 33″ | Ready to Ship",
+   "brand": "Mahjong by SI",
+   "fym": "mahjongbysi.com/rts-261211-folklore-on-the-floor-33",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
+  },
+  {
+   "name": "Ducking Away AC Studios",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/ducking-away-ac-studios-artist-mahjong-mat",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/let-s-be-besties-ducking-away-ac-studios.jpg"
+  },
+  {
+   "name": "Tangerine Tango | Ready to Ship",
+   "brand": "Mahjong by SI",
+   "fym": "mahjongbysi.com/wc261211-fnd11",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
+  },
+  {
+   "name": "Spring Blooms Premium",
+   "brand": "Sunday Mahjong",
+   "fym": "sundaymahjong.com/spring-blooms-premium-mahjong-mat",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/sunday-mahjong-spring-blooms-premium.jpg"
+  },
+  {
+   "name": "Winter Berry",
+   "brand": "Miss Mahjong",
+   "fym": "missmahjong.com/winter-berry-mahjong-playing-mat",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/miss-mahjong-winter-berry.jpg"
+  },
+  {
+   "name": "MAHJONG MAT | Cozy Cafe | 31\" x 31\"",
+   "brand": "My Fair Mahjong",
+   "fym": "myfairmahjong.com/mahjong-mat-cozy-cafe",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
+  },
+  {
+   "name": "Mahjong by SI™ The Sanctuary Mahjong Mat | Ready to Ship",
+   "brand": "Mahjong by SI",
+   "fym": "mahjongbysi.com/west-coast-wc261211213",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
+  },
+  {
+   "name": "Cheetah and Cockatoos",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/cheetah-and-cockatoos-wanda-viola",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/let-s-be-besties-cheetah-and-cockatoos.jpg"
+  },
+  {
+   "name": "Sea Garden Party",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/sea-garden-party-beachymahj-artist-mahjong-mat",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/let-s-be-besties-sea-garden-party.jpg"
+  },
+  {
+   "name": "Rackin' Rudolph !",
+   "brand": "Hip Hip Mahjong",
+   "fym": "www.hiphipmahjong.com/rackin-rudolph-mahjong-mat",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/hip-hip-mahjong-rackin-rudolph.jpg"
+  },
+  {
+   "name": "Blue Seaside · Port Print",
+   "brand": "Sweet Jojo Mahjong",
+   "fym": "sweetjojomahjong.com/mahjmat-seaside-bu-port-mahjong-mat-for-table",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/sweet-jojo-mahjong-blue-seaside-port-print.jpg"
+  },
+  {
+   "name": "Coastal American",
+   "brand": "Mahj & Moon",
+   "fym": "mahjandmoon.com/ocean-coastal-american-mahjong-mat",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/mahj-moon-coastal-american.jpg"
+  },
+  {
+   "name": "Seahorse",
+   "brand": "Mahjilune",
+   "fym": "mahjilune.com/seahorse",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/mahjilune-seahorse.jpg"
+  },
+  {
+   "name": "The Ruby Dragon",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/the-ruby-dragon-mahjong-mat",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/let-s-be-besties-the-ruby-dragon.jpg"
+  },
+  {
+   "name": "Big Sky Mahj",
+   "brand": "Brewtifully",
+   "fym": "shop.brewtifully.com/brewtifully-affiliate-mahj-mat-collaboration-bigskymahj",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/brewtifully-big-sky-mahj.jpg"
+  },
+  {
+   "name": "Mahjong by SI™ Tropical Jingle Mahjong Mat | Ready to Ship",
+   "brand": "Mahjong by SI",
+   "fym": "mahjongbysi.com/west-coast-wc261211002",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
+  },
+  {
+   "name": "Vegan Leather – Caramel",
+   "brand": "Bam Bird Boutique",
+   "fym": "www.bambirdboutique.com/origami-leather-mat?v=51114566746421",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/bam-bird-boutique-vegan-leather-caramel.jpg"
+  },
+  {
+   "name": "Plaid – Green with Pink",
+   "brand": "Bam Bird Boutique",
+   "fym": "www.bambirdboutique.com/plaid-neoprene-mahjong-mat?v=67963852194101",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/bam-bird-boutique-plaid-green-with-pink.jpg"
+  },
+  {
+   "name": "Electric Citrus Social",
+   "brand": "Bougie Mahjong",
+   "fym": "bougiemahjong.com/electric-citrus-social-mahjong-mat",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/bougie-mahjong-electric-citrus-social.jpg"
+  },
+  {
+   "name": "Florence",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/florence-lillian-claire-designs-artist-mahjong-mat",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/let-s-be-besties-florence.jpg"
+  },
+  {
+   "name": "Year of the Horse (Wanda Viola)",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/year-of-the-horse-wanda-viola-artist-mahjong-mat",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/let-s-be-besties-year-of-the-horse-wanda-viola.jpg"
+  },
+  {
+   "name": "Brown Vegan Leather",
+   "brand": "Charleston Mahjong Club",
+   "fym": "charlestonmahjongclub.com/new-brown-vegan-leather-mahjong-mat-w-carrying-bag-copy",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/charleston-mahjong-club-brown-vegan-leather.jpg"
+  },
+  {
+   "name": "Zinnia Jockeys",
+   "brand": "Mahj Pit",
+   "fym": "mahjpit.co/primary-on-broughton-game-mat-copy",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/mahj-pit-zinnia-jockeys.jpg"
+  },
+  {
+   "name": "Green Malachite",
+   "brand": "Mahj Squad",
+   "fym": "mahjsquadshop.com/green-malachite-mahjong-mat-emerald-green-and-jewel-neoprene-mahjongg-mat-jewel-tone-mahj-mat-malachite-stone-mahj-ongg-mat-1",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/mahj-squad-green-malachite.jpg"
+  },
+  {
+   "name": "Joy Bomb",
+   "brand": "Charleston Mahjong Club",
+   "fym": "charlestonmahjongclub.com/collab-mat-joy-bomb",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/charleston-mahjong-club-joy-bomb.jpg"
+  },
+  {
+   "name": "Nantucket Basket, Round",
+   "brand": "Tigre de Tartan",
+   "fym": "tigredetartan.com/mahjong-mat-nantucket-basket-rules-edition-round",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/tigre-de-tartan-nantucket-basket-round.jpg"
+  },
+  {
+   "name": "Giverny",
+   "brand": "Miss Mahjong",
+   "fym": "missmahjong.com/giverny-mahjong-playing-mat",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/miss-mahjong-giverny.jpg"
+  },
+  {
+   "name": "Mahjong Mat Chenille Silken rug or - year of the fire goat",
+   "brand": "Brewtifully",
+   "fym": "shop.brewtifully.com/mahjong-mat-chenille-silken-rug-or-leatherette-year-of-the-fire-goat",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
+  },
+  {
+   "name": "Mahjong Mat SleekSurface (Made in USA) year of the fire goat · 2mm",
+   "brand": "Brewtifully",
+   "fym": "shop.brewtifully.com/mahjong-mat-sleeksurface-made-in-usa-year-of-the-fire-goat--2mm",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
+  },
+  {
+   "name": "Mahjong Mat SleekSurface (Made in USA) year of the fire goat · 3mm",
+   "brand": "Brewtifully",
+   "fym": "shop.brewtifully.com/mahjong-mat-sleeksurface-made-in-usa-year-of-the-fire-goat--3mm",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
+  },
+  {
+   "name": "Mermaid Cove",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/mermaid-cove-beachymahj-artist-mahjong-mat",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/let-s-be-besties-mermaid-cove.jpg"
+  },
+  {
+   "name": "Nantucket Basket, Rope",
+   "brand": "Tigre de Tartan",
+   "fym": "tigredetartan.com/mahjong-mat-nantucket-basket-1",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/tigre-de-tartan-nantucket-basket-rope.jpg"
+  },
+  {
+   "name": "Vegan Leather – Cognac",
+   "brand": "Peace Love Mahjong",
+   "fym": "peacelovemahjong.com/leather-mat-with-mat-tube?v=67801473679652",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/peace-love-mahjong-vegan-leather-cognac.jpg"
+  },
+  {
+   "name": "Palomino",
+   "brand": "Oh My Mahjong",
+   "fym": "www.ohmymahjong.com/palomino-mat-in-tube",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/oh-my-mahjong-palomino.jpg"
+  },
+  {
+   "name": "Texas Mon Amour Peach",
+   "brand": "Fait à Main",
+   "fym": "faitamainstudio.com/texas-mon-amour-mat-peach",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/fait-main-texas-mon-amour-peach.jpg"
+  },
+  {
+   "name": "Nantucket Basket",
+   "brand": "Tigre de Tartan",
+   "fym": "tigredetartan.com/mahjong-mat-no-cut-out-nantucket-basket-tdt-for-center-and-spring",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/tigre-de-tartan-nantucket-basket.jpg"
+  },
+  {
+   "name": "Border – Mango",
+   "brand": "Peace Love Mahjong",
+   "fym": "peacelovemahjong.com/mahjong-mats-solid-borders?v=52799171592484",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/peace-love-mahjong-border-mango.jpg"
+  },
+  {
+   "name": "Gilded Pearl",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/gilded-pearl-stm-artist-mahjong-mat",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/let-s-be-besties-gilded-pearl.jpg"
+  },
+  {
+   "name": "Palm Beach Summerween",
+   "brand": "Bougie Mahjong",
+   "fym": "bougiemahjong.com/palm-beach-summerween-mahjong-mat",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/bougie-mahjong-palm-beach-summerween.jpg"
+  },
+  {
+   "name": "Silk Tassel",
+   "brand": "Silk Mahjong",
+   "fym": "silkmahjong.com/mahjong-mat-2993989",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/silk-mahjong-silk-tassel.jpg"
+  },
+  {
+   "name": "Retro Waves",
+   "brand": "Mahj & Moon",
+   "fym": "mahjandmoon.com/retro-waves-mahjong-mat",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/mahj-moon-retro-waves.jpg"
+  },
+  {
+   "name": "Retro Plaid Premium",
+   "brand": "Sunday Mahjong",
+   "fym": "sundaymahjong.com/retro-plaid",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/sunday-mahjong-retro-plaid-premium.jpg"
+  },
+  {
+   "name": "Cognac",
+   "brand": "Oh My Mahjong",
+   "fym": "www.ohmymahjong.com/cognac-mat",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/oh-my-mahjong-cognac.jpg"
+  },
+  {
+   "name": "Botanical Garden",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/botanical-garden-neoprene-mahjong-mat",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/let-s-be-besties-botanical-garden.jpg"
+  },
+  {
+   "name": "Golden Gingham Premium",
+   "brand": "Sunday Mahjong",
+   "fym": "sundaymahjong.com/golden-gingham-premium-mahjong-mat",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/sunday-mahjong-golden-gingham-premium.jpg"
+  },
+  {
+   "name": "Serengeti",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/serengeti-lillian-claire-designs-artist-mahjong-mat",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/let-s-be-besties-serengeti.jpg"
+  },
+  {
+   "name": "Floral Embers",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/floral-embers-ac-studios-artist-mahjong-mat",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/let-s-be-besties-floral-embers.jpg"
+  },
+  {
+   "name": "Zodiac Taurus",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/zodiac-taurus-lillian-claire-designs-artist-mahjong-mat",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/let-s-be-besties-zodiac-taurus.jpg"
+  },
+  {
+   "name": "Round Leopard Print",
+   "brand": "Mahj & Moon",
+   "fym": "mahjandmoon.com/round-leopard-print-mahjong-mat",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/mahj-moon-round-leopard-print.jpg"
+  },
+  {
+   "name": "Zodiac Aries",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/zodiac-aries-lillian-claire-designs-artist-mahjong-mat",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/let-s-be-besties-zodiac-aries.jpg"
+  },
+  {
+   "name": "Zodiac Gemini",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/zodiac-gemini-lillian-claire-designs-mahjong-mat",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/let-s-be-besties-zodiac-gemini.jpg"
+  },
+  {
+   "name": "American West",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/american-west-lillian-claire-designs-artist-mahjong-mat",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/let-s-be-besties-american-west.jpg"
+  },
+  {
+   "name": "Zodiac Scorpio",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/zodiac-scorpio-lillian-claire-designs",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/let-s-be-besties-zodiac-scorpio.jpg"
+  },
+  {
+   "name": "Zodiac Cancer",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/zodiac-cancer-lillian-claire-designs-artist-mahjong-mat",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/let-s-be-besties-zodiac-cancer.jpg"
+  },
+  {
+   "name": "Zodiac Virgo",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/zodiac-virgo-lillian-claire-designs-artist-mahjong-mat",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/let-s-be-besties-zodiac-virgo.jpg"
+  },
+  {
+   "name": "Zodiac Leo",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/zodiac-leo-lillian-claire-designs-artist-mahjong-mat",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/let-s-be-besties-zodiac-leo.jpg"
+  },
+  {
+   "name": "Zodiac Sagittarius",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/zodiac-sagittarius-lillian-claire-designs-artist-mahjong-mat",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/let-s-be-besties-zodiac-sagittarius.jpg"
+  },
+  {
+   "name": "Zodiac Capricorn",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/zodiac-capricorn-lillian-claire-designs-artist-mahjong-mat",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/let-s-be-besties-zodiac-capricorn.jpg"
+  },
+  {
+   "name": "Zodiac Pisces",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/zodiac-pisces-lillian-claire-designs",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/let-s-be-besties-zodiac-pisces.jpg"
+  },
+  {
+   "name": "Zodiac Libra",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/zodiac-libra-lillian-claire-designs-artist-mahjong-mat",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/let-s-be-besties-zodiac-libra.jpg"
+  },
+  {
+   "name": "Zodiac Aquarius",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/zodiac-aquarius-lillian-claire-designs-mahjong-mat",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/let-s-be-besties-zodiac-aquarius.jpg"
+  },
+  {
+   "name": "Bandana – Olive Green/Dusty Lilac accents",
+   "brand": "Bam Bird Boutique",
+   "fym": "www.bambirdboutique.com/bandana-neoprene-mahjong-mat?v=53345465172277",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/bam-bird-boutique-bandana-olive-green-dusty-lilac-accents.jpg"
+  },
+  {
+   "name": "Deco Dragon (Mulberry)",
+   "brand": "Bam Bird Boutique",
+   "fym": "www.bambirdboutique.com/deco-neoprene-mahjong-mat-copy-2?v=67663098347829",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/bam-bird-boutique-deco-dragon-mulberry.jpg"
+  },
+  {
+   "name": "Tidal Glass",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/tidal-glass-mahjong-mat",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/let-s-be-besties-tidal-glass.jpg"
+  },
+  {
+   "name": "Umbrella Mahjong Mat · Olive Green/Dusty Lilac accents",
+   "brand": "Bam Bird Boutique",
+   "fym": "bambirdboutique.com/neoprene-umbrella-mahjong-mat--olive-green-dusty-lilac-accents",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
+  },
+  {
+   "name": "Border – Dark Green",
+   "brand": "Peace Love Mahjong",
+   "fym": "peacelovemahjong.com/mahjong-mats-solid-borders?v=52799171395876",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/peace-love-mahjong-border-dark-green.jpg"
+  },
+  {
+   "name": "Benjamin",
+   "brand": "Betty June & Jeannette",
+   "fym": "www.etsy.com/listing/4527676776/the-benjamin-mahjong-mat",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/betty-june-jeannette-benjamin.jpg"
+  },
+  {
+   "name": "Deco Dragon (Indigo)",
+   "brand": "Bam Bird Boutique",
+   "fym": "www.bambirdboutique.com/deco-neoprene-mahjong-mat-copy-2?v=67663098282293",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/bam-bird-boutique-deco-dragon-indigo.jpg"
+  },
+  {
+   "name": "Seabee Avenue Monstera Plant Mat",
+   "brand": "Middle & Main Mahjong",
+   "fym": "www.middleandmainmahjong.com/martha-mae-vintage-quilt-pattern-mat-copy",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/middle-main-mahjong-seabee-avenue-monstera-plant-mat.jpg"
+  },
+  {
+   "name": "Sage Green Crocodile Print",
+   "brand": "YOLO Mahjong",
+   "fym": "yolomahjong.com/sage-green-crocodile-print-mahjong-mat-shipped-rolled-up",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/yolo-mahjong-sage-green-crocodile-print.jpg"
+  },
+  {
+   "name": "Plaid – Green and Blue",
+   "brand": "Bam Bird Boutique",
+   "fym": "www.bambirdboutique.com/plaid-neoprene-mahjong-mat?v=67963728232757",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/bam-bird-boutique-plaid-green-and-blue.jpg"
+  },
+  {
+   "name": "East Meets West – Sky blue",
+   "brand": "Bam Bird Boutique",
+   "fym": "www.bambirdboutique.com/east-meets-west-neoprene-mat?v=49857170669877",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/bam-bird-boutique-east-meets-west-sky-blue.jpg"
+  },
+  {
+   "name": "East Meets West Mahjong Mat · Sky blue",
+   "brand": "Bam Bird Boutique",
+   "fym": "bambirdboutique.com/east-meets-west-neoprene-mahjong-mat--sky-blue",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
+  },
+  {
+   "name": "Classic – Teal",
+   "brand": "Bam Bird Boutique",
+   "fym": "www.bambirdboutique.com/neoprene-mat?v=47539954024757",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/bam-bird-boutique-classic-teal.jpg"
+  },
+  {
+   "name": "Let's Be Refined! – Refined Blue",
+   "brand": "Let's Mahj On",
+   "fym": "www.letsmahj-on.com/lets-be-refined-mahjong-mats?v=47969268498537",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/let-s-mahj-on-let-s-be-refined-refined-blue.jpg"
+  },
+  {
+   "name": "Umbrella Mahjong Mat · Sky blue",
+   "brand": "Bam Bird Boutique",
+   "fym": "bambirdboutique.com/neoprene-umbrella-mahjong-mat--sky-blue",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
+  },
+  {
+   "name": "Blue Diamond Premium",
+   "brand": "Sunday Mahjong",
+   "fym": "sundaymahjong.com/blue-diamond-premium-mahjong-mat",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/sunday-mahjong-blue-diamond-premium.jpg"
+  },
+  {
+   "name": "Pastel Blue",
+   "brand": "YOLO Mahjong",
+   "fym": "www.yolomahjong.com/pastel-blue-mahjong-mat-shipped-rolled",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/yolo-mahjong-pastel-blue.jpg"
+  },
+  {
+   "name": "MCM Mahjong Mats · Geo Bloom- Blue",
+   "brand": "Bam Bird Boutique",
+   "fym": "bambirdboutique.com/mcm-neoprene-mahjong-mats--geo-bloom-blue",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
+  },
+  {
+   "name": "MCM – Geo Bloom- Blue",
+   "brand": "Bam Bird Boutique",
+   "fym": "www.bambirdboutique.com/deco-neoprene-mahjong-mat-copy?v=53324522946869",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/bam-bird-boutique-mcm-geo-bloom-blue.jpg"
+  },
+  {
+   "name": "Plum Lotus",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/plum-lotus-mahjong-mat",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/let-s-be-besties-plum-lotus.jpg"
+  },
+  {
+   "name": "French Powder Blue",
+   "brand": "Bougie Mahjong",
+   "fym": "bougiemahjong.com/french-powder-blue-mahjong-mat",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/bougie-mahjong-french-powder-blue.jpg"
+  },
+  {
+   "name": "Snake Skin",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/snake-skin-leatherette",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/let-s-be-besties-snake-skin.jpg"
+  },
+  {
+   "name": "MCM Mahjong Mats · Mod Geo- Blue/Orange",
+   "brand": "Bam Bird Boutique",
+   "fym": "bambirdboutique.com/mcm-neoprene-mahjong-mats--mod-geo-blue-orange",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
+  },
+  {
+   "name": "Seafoam Green & Slate Blue Double-Sided",
+   "brand": "Mahjong Register",
+   "fym": "mahjongregister.com/pre-order-emerald-teal-celedon-green-double-sided-leatherette-mahjong-mat-33-x-33-estimated-ship-oct-9th-copy",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/mahjong-register-seafoam-green-slate-blue-double-sided.jpg"
+  },
+  {
+   "name": "Border – French Blue",
+   "brand": "Peace Love Mahjong",
+   "fym": "peacelovemahjong.com/mahjong-mats-solid-borders?v=52799171461412",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/peace-love-mahjong-border-french-blue.jpg"
+  },
+  {
+   "name": "Vegan Leather – Gold",
+   "brand": "Bam Bird Boutique",
+   "fym": "www.bambirdboutique.com/origami-leather-mat?v=52200887910709",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/bam-bird-boutique-vegan-leather-gold.jpg"
+  },
+  {
+   "name": "MCM Mahjong Mats · Mod Geo- Blue/Pink",
+   "brand": "Bam Bird Boutique",
+   "fym": "bambirdboutique.com/mcm-neoprene-mahjong-mats--mod-geo-blue-pink",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
+  },
+  {
+   "name": "MCM – Mod Geo- Blue/Pink",
+   "brand": "Bam Bird Boutique",
+   "fym": "www.bambirdboutique.com/deco-neoprene-mahjong-mat-copy?v=53324523012405",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/bam-bird-boutique-mcm-mod-geo-blue-pink.jpg"
+  },
+  {
+   "name": "MCM – Geo Bloom- Pink",
+   "brand": "Bam Bird Boutique",
+   "fym": "www.bambirdboutique.com/deco-neoprene-mahjong-mat-copy?v=53324522881333",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/bam-bird-boutique-mcm-geo-bloom-pink.jpg"
+  },
+  {
+   "name": "Floral Bam Bird",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/floral-bam-bird-mahjong-mat-mahj-game-tabletop-31-5-inch",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/let-s-be-besties-floral-bam-bird.jpg"
+  },
+  {
+   "name": "MCM Mahjong Mats · Geo Bloom- Pink",
+   "brand": "Bam Bird Boutique",
+   "fym": "bambirdboutique.com/mcm-neoprene-mahjong-mats--geo-bloom-pink",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
+  },
+  {
+   "name": "Boots & Bubbles – Soft Blue",
+   "brand": "Bam Bird Boutique",
+   "fym": "www.bambirdboutique.com/boots-bubbles-neoprene-mahjong-mat?v=52766508056885",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/bam-bird-boutique-boots-bubbles-soft-blue.jpg"
+  },
+  {
+   "name": "Boots & Bubbles in Periwinkle",
+   "brand": "Bam Bird Boutique",
+   "fym": "www.bambirdboutique.com/boots-bubbles-neoprene-mahjong-mat",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/bam-bird-boutique-boots-bubbles-in-periwinkle.jpg"
+  },
+  {
+   "name": "Bright Abstract",
+   "brand": "Bam Bird Boutique",
+   "fym": "www.bambirdboutique.com/bright-abstract-neoprene-mahjong-mat",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/bam-bird-boutique-bright-abstract.jpg"
+  },
+  {
+   "name": "Umbrella Mahjong Mat · Purple",
+   "brand": "Bam Bird Boutique",
+   "fym": "bambirdboutique.com/neoprene-umbrella-mahjong-mat--purple",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure"
+  },
+  {
+   "name": "Bandana – Blue/Pink accents",
+   "brand": "Bam Bird Boutique",
+   "fym": "www.bambirdboutique.com/bandana-neoprene-mahjong-mat?v=53345465205045",
+   "reason": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "why": "shortlisted by colour; by sight a stronger mat of the same kind is in, or it reads green or orange more than azure",
+   "img": "assets/albums/leftout/origami-azure/bam-bird-boutique-bandana-blue-pink-accents.jpg"
+  },
+  {
+   "name": "Marigold",
+   "brand": "Mahjong Row & Co.",
+   "fym": "mahjongrowandco.com/marigold-mahjong-mat",
+   "reason": "in the Timber album for its wood and leather browns; not carried to Azure",
+   "why": "in the Timber album for its wood and leather browns; not carried to Azure",
+   "img": "assets/albums/leftout/origami-azure/mahjong-row-co-marigold.jpg"
+  },
+  {
+   "name": "Boho Wildflower",
+   "brand": "Sweet Jojo Designs",
+   "fym": "alb2:sweet-jojo-designs-boho-wildflower",
+   "reason": "in the Timber album for its wood and leather browns; not carried to Azure",
+   "why": "in the Timber album for its wood and leather browns; not carried to Azure",
+   "img": "assets/albums/leftout/origami-azure/sweet-jojo-designs-boho-wildflower.jpg"
+  },
+  {
+   "name": "The Hunt Club",
+   "brand": "Charleston Mahjong Club",
+   "fym": "charlestonmahjongclub.com/the-hunt-club-neoprene-mat-toile-w-carrying-bag",
+   "reason": "in the Timber album for its wood and leather browns; not carried to Azure",
+   "why": "in the Timber album for its wood and leather browns; not carried to Azure",
+   "img": "assets/albums/leftout/origami-azure/charleston-mahjong-club-the-hunt-club.jpg"
+  },
+  {
+   "name": "Novella Leatherette",
+   "brand": "Britt Mills",
+   "fym": "brittmillsdesign.com/novella-leatherette-mahjong-mat",
+   "reason": "in the Timber album for its wood and leather browns; not carried to Azure",
+   "why": "in the Timber album for its wood and leather browns; not carried to Azure",
+   "img": "assets/albums/leftout/origami-azure/britt-mills-novella-leatherette.jpg"
+  },
+  {
+   "name": "Vegan Leather – Hunter Green",
+   "brand": "Bam Bird Boutique",
+   "fym": "www.bambirdboutique.com/origami-leather-mat?v=67732658880821",
+   "reason": "in the Timber album for its wood and leather browns; not carried to Azure",
+   "why": "in the Timber album for its wood and leather browns; not carried to Azure"
+  },
+  {
+   "name": "Baker Traditional",
+   "brand": "Ozark Mahjongg",
+   "fym": "www.ozarkmahjongg.com/product-page/baker-traditional-mat",
+   "reason": "in the Timber album for its wood and leather browns; not carried to Azure",
+   "why": "in the Timber album for its wood and leather browns; not carried to Azure"
+  },
+  {
+   "name": "Foxhill Plaid",
+   "brand": "Mahjong Row & Co.",
+   "fym": "mahjongrowandco.com/foxhill-plaid-mahjong-mat",
+   "reason": "in the Timber album for its wood and leather browns; not carried to Azure",
+   "why": "in the Timber album for its wood and leather browns; not carried to Azure",
+   "img": "assets/albums/leftout/origami-azure/mahjong-row-co-foxhill-plaid.jpg"
+  },
+  {
+   "name": "Rattan",
+   "brand": "Sunday Mahjong",
+   "fym": "sundaymahjong.com/rattan-premium-mahjong-mat",
+   "reason": "in the Timber album for its wood and leather browns; not carried to Azure",
+   "why": "in the Timber album for its wood and leather browns; not carried to Azure",
+   "img": "assets/albums/leftout/origami-azure/sunday-mahjong-rattan.jpg"
+  },
+  {
+   "name": "The Polo Club",
+   "brand": "Luxe Mahjong",
+   "fym": "luxemahjong.com/coming-soon-the-polo-club-mahjong-mat",
+   "reason": "in the Timber album for its wood and leather browns; not carried to Azure",
+   "why": "in the Timber album for its wood and leather browns; not carried to Azure",
+   "img": "assets/albums/leftout/origami-azure/luxe-mahjong-the-polo-club.jpg"
+  },
+  {
+   "name": "Carson Vintage",
+   "brand": "Ozark Mahjongg",
+   "fym": "alb2:ozark-mah-jongg-carson-vintage",
+   "reason": "in the Timber album for its wood and leather browns; not carried to Azure",
+   "why": "in the Timber album for its wood and leather browns; not carried to Azure",
+   "img": "assets/albums/leftout/origami-azure/ozark-mahjongg-carson-vintage.jpg"
+  },
+  {
+   "name": "Winslow 1920 Rouge",
+   "brand": "Ozark Mahjongg",
+   "fym": "ozarkmahjong.com/winslow-1920-rouge-mat",
+   "reason": "in the Timber album for its wood and leather browns; not carried to Azure",
+   "why": "in the Timber album for its wood and leather browns; not carried to Azure",
+   "img": "assets/albums/leftout/origami-azure/ozark-mahjongg-winslow-1920-rouge.jpg"
+  },
+  {
+   "name": "L'Été Indien Studio Print No. 1",
+   "brand": "Fait à Main",
+   "fym": "faitamainstudio.com/le-ete-indien-studio-print-no-1",
+   "reason": "in the Timber album for its wood and leather browns; not carried to Azure",
+   "why": "in the Timber album for its wood and leather browns; not carried to Azure",
+   "img": "assets/albums/leftout/origami-azure/fait-main-l-t-indien-studio-print-no-1.jpg"
+  },
+  {
+   "name": "Golden Gingham Premium",
+   "brand": "Sunday Mahjong",
+   "fym": "sundaymahjong.com/golden-gingham-premium-mahjong-mat",
+   "reason": "in the Timber album for its wood and leather browns; not carried to Azure",
+   "why": "in the Timber album for its wood and leather browns; not carried to Azure",
+   "img": "assets/albums/leftout/origami-azure/sunday-mahjong-golden-gingham-premium.jpg"
+  },
+  {
+   "name": "Palomino",
+   "brand": "Oh My Mahjong",
+   "fym": "www.ohmymahjong.com/palomino-mat-in-tube",
+   "reason": "in the Timber album for its wood and leather browns; not carried to Azure",
+   "why": "in the Timber album for its wood and leather browns; not carried to Azure",
+   "img": "assets/albums/leftout/origami-azure/oh-my-mahjong-palomino.jpg"
+  },
+  {
+   "name": "Retro Plaid Premium",
+   "brand": "Sunday Mahjong",
+   "fym": "sundaymahjong.com/retro-plaid",
+   "reason": "in the Timber album for its wood and leather browns; not carried to Azure",
+   "why": "in the Timber album for its wood and leather browns; not carried to Azure",
+   "img": "assets/albums/leftout/origami-azure/sunday-mahjong-retro-plaid-premium.jpg"
+  },
+  {
+   "name": "Cloud Crane Floral Frame",
+   "brand": "Luna EK Studio",
+   "fym": "www.etsy.com/listing/4548889339/mahjong-mat-non-slip-tabletop-mat-home",
+   "reason": "in the Timber album for its wood and leather browns; not carried to Azure",
+   "why": "in the Timber album for its wood and leather browns; not carried to Azure",
+   "img": "assets/albums/leftout/origami-azure/luna-ek-studio-cloud-crane-floral-frame.jpg"
+  },
+  {
+   "name": "Vegan Leather – Cognac",
+   "brand": "Peace Love Mahjong",
+   "fym": "peacelovemahjong.com/leather-mat-with-mat-tube?v=67801473679652",
+   "reason": "in the Timber album for its wood and leather browns; not carried to Azure",
+   "why": "in the Timber album for its wood and leather browns; not carried to Azure",
+   "img": "assets/albums/leftout/origami-azure/peace-love-mahjong-vegan-leather-cognac.jpg"
+  },
+  {
+   "name": "Vegan Leather – Caramel",
+   "brand": "Bam Bird Boutique",
+   "fym": "www.bambirdboutique.com/origami-leather-mat?v=51114566746421",
+   "reason": "in the Timber album for its wood and leather browns; not carried to Azure",
+   "why": "in the Timber album for its wood and leather browns; not carried to Azure",
+   "img": "assets/albums/leftout/origami-azure/bam-bird-boutique-vegan-leather-caramel.jpg"
+  },
+  {
+   "name": "Brown Vegan Leather",
+   "brand": "Charleston Mahjong Club",
+   "fym": "charlestonmahjongclub.com/new-brown-vegan-leather-mahjong-mat-w-carrying-bag-copy",
+   "reason": "in the Timber album for its wood and leather browns; not carried to Azure",
+   "why": "in the Timber album for its wood and leather browns; not carried to Azure",
+   "img": "assets/albums/leftout/origami-azure/charleston-mahjong-club-brown-vegan-leather.jpg"
+  },
+  {
+   "name": "SOIRÉE Leatherette",
+   "brand": "Britt Mills",
+   "fym": "brittmillsdesign.com/soiree-leatherette-mahjong-mat",
+   "reason": "in the Timber album for its wood and leather browns; not carried to Azure",
+   "why": "in the Timber album for its wood and leather browns; not carried to Azure",
+   "img": "assets/albums/leftout/origami-azure/britt-mills-soir-e-leatherette.jpg"
+  },
+  {
+   "name": "Marlowe Green",
+   "brand": "Mahjong Row & Co.",
+   "fym": "mahjongrowandco.com/marlowe-green-mahjong-mat",
+   "reason": "in the Timber album for its wood and leather browns; not carried to Azure",
+   "why": "in the Timber album for its wood and leather browns; not carried to Azure",
+   "img": "assets/albums/leftout/origami-azure/mahjong-row-co-marlowe-green.jpg"
+  },
+  {
+   "name": "Autumn Saffron",
+   "brand": "Mahjong Row & Co.",
+   "fym": "mahjongrowandco.com/autumn-saffron-mat",
+   "reason": "in the Timber album for its wood and leather browns; not carried to Azure",
+   "why": "in the Timber album for its wood and leather browns; not carried to Azure",
+   "img": "assets/albums/leftout/origami-azure/mahjong-row-co-autumn-saffron.jpg"
+  },
+  {
+   "name": "Winslow 1920 Noir",
+   "brand": "Ozark Mahjongg",
+   "fym": "www.ozarkmahjongg.com/product-page/winslow-1920-noir-mat",
+   "reason": "in the Timber album for its wood and leather browns; not carried to Azure",
+   "why": "in the Timber album for its wood and leather browns; not carried to Azure"
+  },
+  {
+   "name": "Nantucket Basket, Round",
+   "brand": "Tigre de Tartan",
+   "fym": "tigredetartan.com/mahjong-mat-nantucket-basket-rules-edition-round",
+   "reason": "in the Timber album for its wood and leather browns; not carried to Azure",
+   "why": "in the Timber album for its wood and leather browns; not carried to Azure",
+   "img": "assets/albums/leftout/origami-azure/tigre-de-tartan-nantucket-basket-round.jpg"
+  },
+  {
+   "name": "Cottage Core",
+   "brand": "Wren Mats",
+   "fym": "www.wrenmats.com/t4eyv0rb7euouw482trf20qmrqtpw7-krskj",
+   "reason": "in the Timber album for its wood and leather browns; not carried to Azure",
+   "why": "in the Timber album for its wood and leather browns; not carried to Azure",
+   "img": "assets/albums/leftout/origami-azure/wren-mats-cottage-core.jpg"
+  },
+  {
+   "name": "Nantucket Basket, Rope",
+   "brand": "Tigre de Tartan",
+   "fym": "tigredetartan.com/mahjong-mat-nantucket-basket-1",
+   "reason": "in the Timber album for its wood and leather browns; not carried to Azure",
+   "why": "in the Timber album for its wood and leather browns; not carried to Azure",
+   "img": "assets/albums/leftout/origami-azure/tigre-de-tartan-nantucket-basket-rope.jpg"
+  },
+  {
+   "name": "Tartan Tweed",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/tartan-tweed-mahjong-mat",
+   "reason": "in the Timber album for its wood and leather browns; not carried to Azure",
+   "why": "in the Timber album for its wood and leather browns; not carried to Azure",
+   "img": "assets/albums/leftout/origami-azure/let-s-be-besties-tartan-tweed.jpg"
+  },
+  {
+   "name": "Terracotta Floral Tapestry",
+   "brand": "Luna EK Studio",
+   "fym": "www.etsy.com/listing/4581591001/mahjong-mat-non-slip-tabletop-mat-home",
+   "reason": "in the Timber album for its wood and leather browns; not carried to Azure",
+   "why": "in the Timber album for its wood and leather browns; not carried to Azure",
+   "img": "assets/albums/leftout/origami-azure/luna-ek-studio-terracotta-floral-tapestry.jpg"
+  },
+  {
+   "name": "Hawthorne",
+   "brand": "Oh My Mahjong",
+   "fym": "www.ohmymahjong.com/hawthorne-mat-in-tube",
+   "reason": "in the Timber album for its wood and leather browns; not carried to Azure",
+   "why": "in the Timber album for its wood and leather browns; not carried to Azure",
+   "img": "assets/albums/leftout/origami-azure/oh-my-mahjong-hawthorne.jpg"
+  },
+  {
+   "name": "Plaid Neoprene – Green with Pink",
+   "brand": "Bam Bird Boutique",
+   "fym": "www.bambirdboutique.com/plaid-neoprene-mahjong-mat?v=67963852194101",
+   "reason": "in the Timber album for its wood and leather browns; not carried to Azure",
+   "why": "in the Timber album for its wood and leather browns; not carried to Azure",
+   "img": "assets/albums/leftout/origami-azure/bam-bird-boutique-plaid-neoprene-green-with-pink.jpg"
+  },
+  {
+   "name": "Plaid Neoprene – Green and Blue",
+   "brand": "Bam Bird Boutique",
+   "fym": "www.bambirdboutique.com/plaid-neoprene-mahjong-mat?v=67963728232757",
+   "reason": "in the Timber album for its wood and leather browns; not carried to Azure",
+   "why": "in the Timber album for its wood and leather browns; not carried to Azure",
+   "img": "assets/albums/leftout/origami-azure/bam-bird-boutique-plaid-neoprene-green-and-blue.jpg"
+  },
+  {
+   "name": "Rackin' Rudolph !",
+   "brand": "Hip Hip Mahjong",
+   "fym": "www.hiphipmahjong.com/rackin-rudolph-mahjong-mat",
+   "reason": "in the Timber album for its wood and leather browns; not carried to Azure",
+   "why": "in the Timber album for its wood and leather browns; not carried to Azure",
+   "img": "assets/albums/leftout/origami-azure/hip-hip-mahjong-rackin-rudolph.jpg"
+  },
+  {
+   "name": "Merrywood",
+   "brand": "Britt Mills",
+   "fym": "brittmillsdesign.com/merrywood-neoprene-mahjong-mat-arriving-late-october",
+   "reason": "in the Timber album for its wood and leather browns; not carried to Azure",
+   "why": "in the Timber album for its wood and leather browns; not carried to Azure",
+   "img": "assets/albums/leftout/origami-azure/britt-mills-merrywood.jpg"
+  },
+  {
+   "name": "Evergreen & Tartan",
+   "brand": "Anders Ruff",
+   "fym": "shop.andersruff.com/evergreen-tartan-mahjong-mat",
+   "reason": "in the Timber album for its wood and leather browns; not carried to Azure",
+   "why": "in the Timber album for its wood and leather browns; not carried to Azure",
+   "img": "assets/albums/leftout/origami-azure/anders-ruff-evergreen-tartan.jpg"
+  },
+  {
+   "name": "Festive Plaid Premium",
+   "brand": "Sunday Mahjong",
+   "fym": "sundaymahjong.com/festive-plaid-premium-mahjong-mat",
+   "reason": "in the Timber album for its wood and leather browns; not carried to Azure",
+   "why": "in the Timber album for its wood and leather browns; not carried to Azure",
+   "img": "assets/albums/leftout/origami-azure/sunday-mahjong-festive-plaid-premium.jpg"
+  },
+  {
+   "name": "Tartan Tidings",
+   "brand": "Anders Ruff",
+   "fym": "shop.andersruff.com/tartan-tidings-mahjong-mat",
+   "reason": "in the Timber album for its wood and leather browns; not carried to Azure",
+   "why": "in the Timber album for its wood and leather browns; not carried to Azure",
+   "img": "assets/albums/leftout/origami-azure/anders-ruff-tartan-tidings.jpg"
+  },
+  {
+   "name": "Winter Berry Leatherette",
+   "brand": "Britt Mills",
+   "fym": "brittmillsdesign.com/winter-berry-leatherette-mahjong-mat",
+   "reason": "in the Timber album for its wood and leather browns; not carried to Azure",
+   "why": "in the Timber album for its wood and leather browns; not carried to Azure",
+   "img": "assets/albums/leftout/origami-azure/britt-mills-winter-berry-leatherette.jpg"
+  },
+  {
+   "name": "Imperial Koi Pond",
+   "brand": "Bougie Mahjong",
+   "fym": "bougiemahjong.com/imperial-koi-pond-mahjong-mat",
+   "img": "assets/colorcards/origami/leftout/bougie-mahjong-imperial-koi-pond.jpg",
+   "why": "Bougie Mahjong goes in only through your own picks."
+  },
+  {
+   "name": "Emerald Society",
+   "brand": "Bougie Mahjong",
+   "fym": "bougiemahjong.com/emerald-society-mahjong-mat",
+   "img": "assets/colorcards/origami/leftout/bougie-mahjong-emerald-society.jpg",
+   "why": "Bougie Mahjong goes in only through your own picks."
+  },
+  {
+   "name": "Indigo Reef",
+   "brand": "Bougie Mahjong",
+   "fym": "bougiemahjong.com/indigo-reef-mahjong-mat",
+   "img": "assets/albums/origami-azure/mats/bougie-mahjong-indigo-reef.jpg",
+   "why": "Bougie Mahjong goes in only through your own picks."
+  },
+  {
+   "name": "Community Joy",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/community-joy-neoprene-mahjong-mat",
+   "why": "Pulled by colour; by sight the blue is a different blue from the teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/origami-azure/let-s-be-besties-community-joy.jpg"
+  },
+  {
+   "name": "Peony Sociale Neoprene",
+   "brand": "Mahjong Register",
+   "fym": "mahjongregister.com/peony-sociale-neoprene-mahjong-mat",
+   "why": "Pulled by colour; by sight the blue is a different blue from the teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/origami-azure/mahjong-register-peony-sociale-neoprene.jpg"
+  },
+  {
+   "name": "Pop of Spring",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/pop-of-spring-mahjong-mat",
+   "why": "Pulled by colour; by sight the blue is a different blue from the teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/origami-azure/let-s-be-besties-pop-of-spring.jpg"
+  },
+  {
+   "name": "Peony Sociale Premium",
+   "brand": "Mahjong Register",
+   "fym": "mahjongregister.com/paisley-jubilee-premium-mahjong-mat-33-copy",
+   "why": "Pulled by colour; by sight the blue is a different blue from the teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/origami-azure/mahjong-register-peony-sociale-premium.jpg"
+  },
+  {
+   "name": "Blue and Cranberry Tie Dye",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/blue-and-cranberry-tie-dye-mahjong-mat",
+   "why": "Pulled by colour; by sight the blue is a different blue from the teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/origami-azure/let-s-be-besties-blue-and-cranberry-tie-dye.jpg"
+  },
+  {
+   "name": "Red Dragon",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/red-dragon-lillian-claire-designs-artist-mahjong-mat",
+   "why": "Pulled by colour; by sight the blue is a different blue from the teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/origami-azure/let-s-be-besties-red-dragon.jpg"
+  },
+  {
+   "name": "Lucky Lantern",
+   "brand": "Mahjilune",
+   "fym": "mahjilune.com/lucky-lantern",
+   "why": "Pulled by colour; by sight the blue is a different blue from the teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/origami-azure/mahjilune-lucky-lantern.jpg"
+  },
+  {
+   "name": "Texas Horns",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/texas-horns-neoprene-mahjong-mat",
+   "why": "Pulled by colour; by sight the blue is a different blue from the teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/origami-azure/let-s-be-besties-texas-horns.jpg"
+  },
+  {
+   "name": "Pop Bloom with Instructions",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/pop-bloom-with-directions-mahjong-mat",
+   "why": "Pulled by colour; by sight the blue is a different blue from the teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/origami-azure/let-s-be-besties-pop-bloom-with-instructions.jpg"
+  },
+  {
+   "name": "Color Wave – Orange Center- Pink Scallop",
+   "brand": "My Fair Mahjong",
+   "fym": "myfairmahjong.com/standard-mahjong-mats?v=48312719802679",
+   "why": "Pulled by colour; by sight the blue is a different blue from the teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/origami-azure/my-fair-mahjong-color-wave-orange-center-pink-scallop.jpg"
+  },
+  {
+   "name": "Lucky Hand",
+   "brand": "Soirée All Day",
+   "fym": "soireeallday.co/lucky-hand-mahjong-mat",
+   "why": "Pulled by colour; by sight the blue is a different blue from the teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/origami-azure/soir-e-all-day-lucky-hand.jpg"
+  },
+  {
+   "name": "Merlot Stained Glass",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/merlot-stained-glass-mahjong-mat",
+   "why": "Pulled by colour; by sight the blue is a different blue from the teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/origami-azure/let-s-be-besties-merlot-stained-glass.jpg"
+  },
+  {
+   "name": "Border – Red",
+   "brand": "Peace Love Mahjong",
+   "fym": "peacelovemahjong.com/mahjong-mats-solid-borders?v=52799171625252",
+   "why": "Pulled by colour; by sight the blue is a different blue from the teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/origami-azure/peace-love-mahjong-border-red.jpg"
+  },
+  {
+   "name": "Book Lover",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/book-lover-wanda-viola-artist-mahjong-mat",
+   "why": "Pulled by colour; by sight the blue is a different blue from the teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/origami-azure/let-s-be-besties-book-lover.jpg"
+  },
+  {
+   "name": "Red & Blue Paisley Bandana",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/red-and-blue-paisley-bandana-mahjong-mat",
+   "why": "Pulled by colour; by sight the blue is a different blue from the teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/origami-azure/let-s-be-besties-red-blue-paisley-bandana.jpg"
+  },
+  {
+   "name": "Heirloom Collection: Fire + Fortune Year of the Horse Mahjong Mat",
+   "brand": "Mac + Miller Mahjong",
+   "fym": "www.macandmillermahjong.com/heirloom-fire-fortune-mahjong-mat",
+   "why": "Pulled by colour; by sight the blue is a different blue from the teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/origami-azure/mac-miller-mahjong-heirloom-collection-fire-fortune-year-of-the-horse-mahjong-mat.jpg"
+  },
+  {
+   "name": "Darjeeling Peacock Mat (Side A: Blue Scales)",
+   "brand": "Bespoke Mahjong",
+   "fym": "www.bespokemahjong.com/double-the-fun-darjeeling-peacock-mat",
+   "why": "Pulled by colour; by sight the blue is a different blue from the teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/origami-azure/bespoke-mahjong-darjeeling-peacock-mat-side-a-blue-scales.jpg"
+  },
+  {
+   "name": "Oopsy Daisy",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/oopsy-daisy-lillian-claire-designs-mahjong-mat",
+   "why": "Pulled by colour; by sight the blue is a different blue from the teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/origami-azure/let-s-be-besties-oopsy-daisy.jpg"
+  },
+  {
+   "name": "Celestial Bloom",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/celestial-bloom-by-charmaine-j-w-artist-mahjong-mat",
+   "why": "Pulled by colour; by sight the blue is a different blue from the teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/origami-azure/let-s-be-besties-celestial-bloom.jpg"
+  },
+  {
+   "name": "Retro Riviera Simple Middle",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/retro-riviera-simple-middle-mahjong-mat",
+   "why": "Pulled by colour; by sight the blue is a different blue from the teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/origami-azure/let-s-be-besties-retro-riviera-simple-middle.jpg"
+  },
+  {
+   "name": "Palm Fronds",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/palm-fronds-neoprene-mahjong-mat",
+   "why": "Pulled by colour; by sight the blue is a different blue from the teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/origami-azure/let-s-be-besties-palm-fronds.jpg"
+  },
+  {
+   "name": "Let's Be Refined! – Refined Blue/Soft Blue Border",
+   "brand": "Let's Mahj On",
+   "fym": "www.letsmahj-on.com/lets-be-refined-mahjong-mats?v=47969268531305",
+   "why": "Pulled by colour; by sight the blue is a different blue from the teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/origami-azure/let-s-mahj-on-let-s-be-refined-refined-blue-soft-blue-border.jpg"
+  },
+  {
+   "name": "Electric Hibiscus",
+   "brand": "Bougie Mahjong",
+   "fym": "bougiemahjong.com/electric-hibiscus-mahjong-mat",
+   "why": "Pulled by colour; by sight the blue is a different blue from the teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/origami-azure/bougie-mahjong-electric-hibiscus.jpg"
+  },
+  {
+   "name": "Elysium",
+   "brand": "Oh My Mahjong",
+   "fym": "www.ohmymahjong.com/elysium-mat-in-tube",
+   "why": "Pulled by colour; by sight the blue is a different blue from the teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/origami-azure/oh-my-mahjong-elysium.jpg"
+  },
+  {
+   "name": "Tossing Tiles",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/tossing-tiles-ohbon-studios-artist-mahjong-mat",
+   "why": "Pulled by colour; by sight the blue is a different blue from the teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/origami-azure/let-s-be-besties-tossing-tiles.jpg"
+  },
+  {
+   "name": "Crab Cabana",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/crab-cabana-beachymahj-artist-mahjong-mat",
+   "why": "Pulled by colour; by sight the blue is a different blue from the teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/origami-azure/let-s-be-besties-crab-cabana.jpg"
+  },
+  {
+   "name": "Bamboo Lotus",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/bamboo-lotus-neoprene-mahjong-mat",
+   "why": "Pulled by colour; by sight the blue is a different blue from the teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/origami-azure/let-s-be-besties-bamboo-lotus.jpg"
+  },
+  {
+   "name": "Basketball Custom Game Day",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/basketball-neoprene-mahjong-mat",
+   "why": "Pulled by colour; by sight the blue is a different blue from the teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/origami-azure/let-s-be-besties-basketball-custom-game-day.jpg"
+  },
+  {
+   "name": "Blue Gingham Premium",
+   "brand": "Sunday Mahjong",
+   "fym": "sundaymahjong.com/blue-gingham-premium-mahjong-mat",
+   "why": "Pulled by colour; by sight the blue is a different blue from the teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/origami-azure/sunday-mahjong-blue-gingham-premium.jpg"
+  },
+  {
+   "name": "Go Gators! Game Day",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/go-gators-artist-collab-mahjong-mat",
+   "why": "Pulled by colour; by sight the blue is a different blue from the teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/origami-azure/let-s-be-besties-go-gators-game-day.jpg"
+  },
+  {
+   "name": "Golden Hour Ripple",
+   "brand": "YOLO Mahjong",
+   "fym": "www.yolomahjong.com/golden-hour-ripple-mahjong-mat",
+   "why": "Pulled by colour; by sight the blue is a different blue from the teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/origami-azure/yolo-mahjong-golden-hour-ripple.jpg"
+  },
+  {
+   "name": "Christmas Bows",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/christmas-bows-neoprene-mahjong-mat",
+   "why": "Holiday mat that does not suit this set.",
+   "img": "assets/albums/leftout/origami-azure/let-s-be-besties-christmas-bows.jpg"
+  },
+  {
+   "name": "Palm Beach Ocean Blue Green",
+   "brand": "Anders Ruff",
+   "fym": "shop.andersruff.com/palm-beach-ocean-blue-green-mahjong-mat",
+   "why": "Pulled by colour; by sight the blue is a different blue from the teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/origami-azure/anders-ruff-palm-beach-ocean-blue-green.jpg"
+  },
+  {
+   "name": "Giraffe Pattern",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/giraffe-pattern-mahjong-mat",
+   "why": "Pulled by colour; by sight the blue is a different blue from the teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/origami-azure/let-s-be-besties-giraffe-pattern.jpg"
+  },
+  {
+   "name": "Riviera",
+   "brand": "Mahjilune",
+   "fym": "mahjilune.com/riviera",
+   "why": "Pulled by colour; by sight the blue is a different blue from the teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/origami-azure/mahjilune-riviera.jpg"
+  },
+  {
+   "name": "Great Frontier",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/great-frontier-lillian-claire-designs-artist-mahjong-mat",
+   "why": "Pulled by colour; by sight the blue is a different blue from the teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/origami-azure/let-s-be-besties-great-frontier.jpg"
+  },
+  {
+   "name": "Halloween Mandala",
+   "brand": "YOLO Mahjong",
+   "fym": "www.yolomahjong.com/halloween-mandala-mahjong-mat",
+   "why": "Pulled by colour; by sight the blue is a different blue from the teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/origami-azure/yolo-mahjong-halloween-mandala.jpg"
+  },
+  {
+   "name": "Fall Pop Garden",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/fall-pop-garden-neoprene-mahjong-mat",
+   "why": "Pulled by colour; by sight the blue is a different blue from the teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/origami-azure/let-s-be-besties-fall-pop-garden.jpg"
+  },
+  {
+   "name": "Midnight Blooms",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/midnight-blooms-lillian-claire-designs-artist-mahjong-mat",
+   "why": "Pulled by colour; by sight the blue is a different blue from the teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/origami-azure/let-s-be-besties-midnight-blooms.jpg"
+  },
+  {
+   "name": "Retro Riviera",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/retro-riviera-mahjong-mat",
+   "why": "Pulled by colour; by sight the blue is a different blue from the teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/origami-azure/let-s-be-besties-retro-riviera.jpg"
+  },
+  {
+   "name": "Blue Shark",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/blue-shark-beachymahj-artist-mahjong-mat",
+   "why": "Pulled by colour; by sight the blue is a different blue from the teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/origami-azure/let-s-be-besties-blue-shark.jpg"
+  },
+  {
+   "name": "Fall Pop Garden with Instructions Mahjong Mat",
+   "brand": "Let's Be Besties",
+   "fym": "new:Let's Be Besties|Fall Pop Garden with Instructions Mahjong Mat",
+   "why": "Pulled by colour; by sight the blue is a different blue from the teal backs, or the pattern fights the tiles."
+  },
+  {
+   "name": "The Hunt Club",
+   "brand": "Mahjong by SI",
+   "fym": "mahjongco.com/mahjong-by-si-the-hunt-club-mahjong-mat",
+   "why": "Pulled by colour; by sight the blue is a different blue from the teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/origami-azure/mahjong-by-si-the-hunt-club.jpg"
+  },
+  {
+   "name": "Blue & White Snowflake",
+   "brand": "Amazon",
+   "fym": "www.amazon.com/dp/B0HB314FBP",
+   "why": "Holiday mat that does not suit this set.",
+   "img": "assets/albums/leftout/origami-azure/amazon-blue-white-snowflake.jpg"
+  },
+  {
+   "name": "Red Tartan Scalloped (Lewtemi)",
+   "brand": "Amazon",
+   "fym": "www.amazon.com/dp/B0HGB77679",
+   "why": "Holiday mat that does not suit this set.",
+   "img": "assets/albums/leftout/origami-azure/amazon-red-tartan-scalloped-lewtemi.jpg"
+  },
+  {
+   "name": "Tropical Palm",
+   "brand": "My Fair Mahjong",
+   "fym": "myfairmahjong.com/mat-tropical-palm",
+   "why": "Pulled by colour; by sight the blue is a different blue from the teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/origami-azure/my-fair-mahjong-tropical-palm.jpg"
+  },
+  {
+   "name": "The Nutcracker",
+   "brand": "Wren Mats",
+   "fym": "www.wrenmats.com/7jyl017326ffcjt7c2oo44pgt4u5p5-a4wz3-6r2y3",
+   "why": "Holiday mat that does not suit this set.",
+   "img": "assets/albums/leftout/origami-azure/wren-mats-the-nutcracker.jpg"
+  },
+  {
+   "name": "Coral & Aqua Double-Sided Leatherette",
+   "brand": "Mahjong Register",
+   "fym": "mahjongregister.com/preorder-butterfly-belle-premium-mahjong-mat-33-estimated-ship-oct-30th-copy",
+   "why": "Pulled by colour; by sight the blue is a different blue from the teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/origami-azure/mahjong-register-coral-aqua-double-sided-leatherette.jpg"
+  },
+  {
+   "name": "Auburn Eagle Game Day",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/auburn-eagle-mahjong-mat",
+   "why": "Pulled by colour; by sight the blue is a different blue from the teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/origami-azure/let-s-be-besties-auburn-eagle-game-day.jpg"
+  },
+  {
+   "name": "Tipsy Christmas",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/tipsy-cristmas-mahjong-mat",
+   "why": "Holiday mat that does not suit this set.",
+   "img": "assets/albums/leftout/origami-azure/let-s-be-besties-tipsy-christmas.jpg"
+  },
+  {
+   "name": "Candy Cane Christmas",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/candy-cane-christmas-neoprene-mahjong-mat",
+   "why": "Holiday mat that does not suit this set.",
+   "img": "assets/albums/leftout/origami-azure/let-s-be-besties-candy-cane-christmas.jpg"
+  },
+  {
+   "name": "Pink & Orange Tie Dye",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/pink-and-orange-tie-dye-mahjong-mat",
+   "why": "Pulled by colour; by sight the blue is a different blue from the teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/origami-azure/let-s-be-besties-pink-orange-tie-dye.jpg"
+  },
+  {
+   "name": "Orange Gingham",
+   "brand": "Mahj & Moon",
+   "fym": "mahjandmoon.com/orange-gingham-mahjong-mat",
+   "why": "Pulled by colour; by sight the blue is a different blue from the teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/origami-azure/mahj-moon-orange-gingham.jpg"
+  },
+  {
+   "name": "Tiger Stripes",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/tiger-stripes-ohbon-studios-artist-mahjong-mat",
+   "why": "Pulled by colour; by sight the blue is a different blue from the teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/origami-azure/let-s-be-besties-tiger-stripes.jpg"
+  },
+  {
+   "name": "Ocean Jewel",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/ocean-jewel-ohbon-studios-artist-mahjong-mat",
+   "why": "Pulled by colour; by sight the blue is a different blue from the teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/origami-azure/let-s-be-besties-ocean-jewel.jpg"
+  },
+  {
+   "name": "Royal Peacock",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/royal-peacock-mahjong-mat-2",
+   "why": "Pulled by colour; by sight the blue is a different blue from the teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/origami-azure/let-s-be-besties-royal-peacock.jpg"
+  },
+  {
+   "name": "Le Madeline",
+   "brand": "Fait à Main",
+   "fym": "faitamainstudio.com/le-madeline",
+   "why": "Pulled by colour; by sight the blue is a different blue from the teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/origami-azure/fait-main-le-madeline.jpg"
+  },
+  {
+   "name": "Classic Red Tartan",
+   "brand": "YOLO Mahjong",
+   "fym": "www.yolomahjong.com/classic-red-tartan-mahjong-mat-ship-rolled-up",
+   "why": "Pulled by colour; by sight the blue is a different blue from the teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/origami-azure/yolo-mahjong-classic-red-tartan.jpg"
+  },
+  {
+   "name": "Cherry Bloom",
+   "brand": "Peace Love Mahjong",
+   "fym": "peacelovemahjong.com/mahjong-mats-flowers?v=52799189975332",
+   "why": "Pulled by colour; by sight the blue is a different blue from the teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/origami-azure/peace-love-mahjong-cherry-bloom.jpg"
+  },
+  {
+   "name": "Studio 54",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/studio-54-lillian-claire-designs-artist-mahjong-mat",
+   "why": "Pulled by colour; by sight the blue is a different blue from the teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/origami-azure/let-s-be-besties-studio-54.jpg"
+  },
+  {
+   "name": "Leopard Print",
+   "brand": "YOLO Mahjong",
+   "fym": "www.yolomahjong.com/mahjong-mat-31-5x31-5-ship-folded-3",
+   "why": "Pulled by colour; by sight the blue is a different blue from the teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/origami-azure/yolo-mahjong-leopard-print.jpg"
+  },
+  {
+   "name": "Bird & Pear Blossom",
+   "brand": "Mahj & Moon",
+   "fym": "mahjandmoon.com/bird-pear-blossom-mahjong-mat",
+   "why": "Pulled by colour; by sight the blue is a different blue from the teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/origami-azure/mahj-moon-bird-pear-blossom.jpg"
+  },
+  {
+   "name": "Pink Voltage",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/pink-voltage-neoprene-mahjong-mat",
+   "why": "Pulled by colour; by sight the blue is a different blue from the teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/origami-azure/let-s-be-besties-pink-voltage.jpg"
+  },
+  {
+   "name": "FolkArts Autumn Love",
+   "brand": "Brewtifully",
+   "fym": "shop.brewtifully.com/mahjong-mat-sleeksurface-made-in-usa-folkarts-autumn-love",
+   "why": "Pulled by colour; by sight the blue is a different blue from the teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/origami-azure/brewtifully-folkarts-autumn-love.jpg"
+  },
+  {
+   "name": "Year of the Horse Mat - Bubblegum (Side A: Pink)",
+   "brand": "Bespoke Mahjong",
+   "fym": "www.bespokemahjong.com/preorder-double-sided-mat-double-the-fun-year-of-the-horse-mat-harlequin-copy",
+   "why": "Pulled by colour; by sight the blue is a different blue from the teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/origami-azure/bespoke-mahjong-year-of-the-horse-mat-bubblegum-side-a-pink.jpg"
+  },
+  {
+   "name": "Tiger Print",
+   "brand": "YOLO Mahjong",
+   "fym": "www.yolomahjong.com/mahjong-mat-31-5x31-5-ship-folded-2",
+   "why": "Pulled by colour; by sight the blue is a different blue from the teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/origami-azure/yolo-mahjong-tiger-print.jpg"
+  },
+  {
+   "name": "Queen Bee with Instructions",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/queen-bee-with-instructions-artist-mahjong-mat",
+   "why": "Pulled by colour; by sight the blue is a different blue from the teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/origami-azure/let-s-be-besties-queen-bee-with-instructions.jpg"
+  },
+  {
+   "name": "Pumpkin Spice Latte",
+   "brand": "Betty June & Jeannette",
+   "fym": "www.etsy.com/listing/4567320674/pumpkin-spice-latte",
+   "why": "Pulled by colour; by sight the blue is a different blue from the teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/origami-azure/betty-june-jeannette-pumpkin-spice-latte.jpg"
+  },
+  {
+   "name": "Peppermint Wishes",
+   "brand": "My Fair Mahjong",
+   "fym": "myfairmahjong.com/mahjong-mat-peppermint-wishes",
+   "why": "Holiday mat that does not suit this set.",
+   "img": "assets/albums/leftout/origami-azure/my-fair-mahjong-peppermint-wishes.jpg"
+  },
+  {
+   "name": "Sapphire Leaves",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/sapphire-leaves-mahjong-mat",
+   "why": "Pulled by colour; by sight the blue is a different blue from the teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/origami-azure/let-s-be-besties-sapphire-leaves.jpg"
+  },
+  {
+   "name": "Mandala",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/mandala-mahjong-mat",
+   "why": "Pulled by colour; by sight the blue is a different blue from the teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/origami-azure/let-s-be-besties-mandala.jpg"
+  },
+  {
+   "name": "Esme (retired)",
+   "brand": "Oh My Mahjong",
+   "fym": "www.ohmymahjong.com/esme-mat-w-tube",
+   "why": "Retired mat.",
+   "img": "assets/albums/leftout/origami-azure/oh-my-mahjong-esme-retired.jpg"
+  },
+  {
+   "name": "Watercolor Lilies",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/watercolor-lilies-leatherette",
+   "why": "Pulled by colour; by sight the blue is a different blue from the teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/origami-azure/let-s-be-besties-watercolor-lilies.jpg"
+  },
+  {
+   "name": "City Queen",
+   "brand": "Amanda Toppe",
+   "fym": "amandatoppeart.com/city-queen",
+   "why": "Pulled by colour; by sight the blue is a different blue from the teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/origami-azure/amanda-toppe-city-queen.jpg"
+  },
+  {
+   "name": "Spring Awakening – Porcelain Blue",
+   "brand": "Mahjong Row & Co.",
+   "fym": "mahjongrowandco.com/spring-awakening-porcelain-blue-mat",
+   "why": "Pulled by colour; by sight the blue is a different blue from the teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/origami-azure/mahjong-row-co-spring-awakening-porcelain-blue.jpg"
+  },
+  {
+   "name": "Blue Heritage Toile",
+   "brand": "Mahj & Moon",
+   "fym": "mahjandmoon.com/blue-heritage-toile-mahjong-mat",
+   "why": "Pulled by colour; by sight the blue is a different blue from the teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/origami-azure/mahj-moon-blue-heritage-toile.jpg"
+  },
+  {
+   "name": "Blue White Bird",
+   "brand": "Hutch & Nook",
+   "fym": "hutchandnook.com/mahjong-mat-blue-white-bird",
+   "why": "Pulled by colour; by sight the blue is a different blue from the teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/origami-azure/hutch-nook-blue-white-bird.jpg"
+  },
+  {
+   "name": "Buttercup Cherie Neoprene",
+   "brand": "Mahjong Register",
+   "fym": "mahjongregister.com/buttercup-cherie-neoprene-mahjong-mat",
+   "why": "Pulled by colour; by sight the blue is a different blue from the teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/origami-azure/mahjong-register-buttercup-cherie-neoprene.jpg"
+  },
+  {
+   "name": "Buttercup Cherie Premium",
+   "brand": "Mahjong Register",
+   "fym": "mahjongregister.com/preorder-moonlit-crane-premium-mahjong-mat-33-estimated-ship-oct-30th",
+   "why": "Pulled by colour; by sight the blue is a different blue from the teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/origami-azure/mahjong-register-buttercup-cherie-premium.jpg"
+  },
+  {
+   "name": "The Blue Hole",
+   "brand": "Mahj Pit",
+   "fym": "mahjpit.co/inky-mat",
+   "why": "Pulled by colour; by sight the blue is a different blue from the teal backs, or the pattern fights the tiles.",
+   "img": "assets/albums/leftout/origami-azure/mahj-pit-the-blue-hole.jpg"
+  }
+ ]
+}
