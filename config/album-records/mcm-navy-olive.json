@@ -4,13 +4,16 @@
  "name": "MCM Navy/Olive",
  "brand": "Bam Bird Boutique",
  "fym_slug": "bam-bird-boutique-mcm",
- "status": "DRAFT SPEC Dec 19 2026: 31 everyday + 8 holiday by sight from a colour shortlist of 102. Waiting: her tile-photo yes, racks, discovery (TNT, Etsy, Amazon), then cards + review page + HQ Albums.",
+ "status": "TILE PHOTO APPROVED Dec 20 2026; cards being built",
  "spec": "scripts/albumcard/specs/mcm-navy-olive_dec19.json",
  "leftout": "scripts/albumcard/specs/mcm-navy-olive_leftout.json",
  "tile_photo": {
   "file": "assets/tiles/album/mcm-navy-olive-split.jpg",
   "source": "The FYM photo (faces | backs split). Never recoloured.",
-  "asked_at": "2026-12-19T23:28-05:00"
+  "asked_at": "2026-12-19T23:28-05:00",
+  "approved_at": "2026-12-20T00:29:00-05:00",
+  "approved_words": "'8, 9, 10, 11, 12. 13, 14, 15 16 - all approved.'",
+  "sent_as": "4 sheets in the Main chat Dec 20 12:24am (tile photo + colour card with racks)"
  },
  "colours_by_sight": {
   "back": [
@@ -37,5 +40,9 @@
   "racks",
   "discovery",
   "cards, review page, HQ Albums"
- ]
+ ],
+ "racks_approved": {
+  "at": "2026-12-20T00:29:00-05:00",
+  "note": "She approved the sheet showing the tile photo beside the colour card with these racks; cards go to her review page with them."
+ }
 }

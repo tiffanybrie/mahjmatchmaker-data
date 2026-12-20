@@ -4,7 +4,7 @@
  "name": "Miss Darling Tortoise",
  "brand": "Miss Mahjong",
  "fym_slug": "miss-miss-darling-tortoise",
- "status": "DRAFT SPEC Dec 19 2026: 42 everyday + 5 holiday picked by sight. Waiting: her tile-photo yes, Facebook research (her Chrome), wider Etsy/Amazon search, full-size photos for low-res picks, then cards + review page + HQ Albums.",
+ "status": "TILE PHOTO APPROVED Dec 20 2026; cards being built",
  "product": {
   "url": "https://missmahjong.com/products/miss-darling-mahjong-tile-set-tortoise",
   "title": "Miss Darling: Mahjong Tile Set - Tortoise",
@@ -25,14 +25,16 @@
   "source": "assets/launches/miss-mahjong-miss-darling-tortoise/01.jpg (Miss Mahjong listing photo 1: faces and backs laid flat; no packaging)",
   "pile_shot": false,
   "basis": "The listing has no pile shot; photo 1 shows faces, backs and the layer together. Nothing recoloured.",
-  "asked_at": null,
-  "approved_at": null,
+  "asked_at": "2026-12-20T00:24:00-05:00",
+  "approved_at": "2026-12-20T00:25:00-05:00",
   "candidates": [
    "01.jpg faces + backs flat lay",
    "02.png stacked on blocks",
    "04.png on Pistachio racks",
    "05.png on Peony racks"
-  ]
+  ],
+  "approved_words": "'Miss Mahjong tortoise tile shot is approved'",
+  "sent_as": "4 sheets in the Main chat Dec 20 12:24am (tile photo + colour card with racks)"
  },
  "colorcard_img": "assets/colorcards/miss-darling-tortoise/00-miss-darling-tortoise-mahjong-tiles-color-guide-mobile.jpg",
  "colorcard_draft": {
@@ -82,5 +84,9 @@
  "cards_dry_run": {
   "at": "2026-12-19",
   "note": "scripts/albumcard/specs/album_build.py + gen2 dry run of 3 cards into a scratch folder: renders clean with the candidate tile photo. Cards are NOT built into assets/cards until her tile-photo yes."
+ },
+ "racks_approved": {
+  "at": "2026-12-20T00:25:00-05:00",
+  "note": "She approved the sheet showing the tile photo beside the colour card with these racks; cards go to her review page with them."
  }
 }

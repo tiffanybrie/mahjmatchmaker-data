@@ -4,13 +4,16 @@
  "name": "Boots & Bubbles Pink Swirl",
  "brand": "Bam Bird Boutique",
  "fym_slug": "bam-bird-boutique-boots-and-bubbles-pink-swirl",
- "status": "DRAFT SPEC Dec 19 2026: 35 everyday + 3 holiday by sight from a colour shortlist of 96. Waiting: her tile-photo yes, racks, discovery (TNT, Etsy, Amazon), then cards + review page + HQ Albums.",
+ "status": "TILE PHOTO APPROVED Dec 20 2026; cards being built",
  "spec": "scripts/albumcard/specs/boots-and-bubbles-pink-swirl_dec19.json",
  "leftout": "scripts/albumcard/specs/boots-and-bubbles-pink-swirl_leftout.json",
  "tile_photo": {
   "file": "assets/tiles/album/boots-and-bubbles-pink-swirl-split.jpg",
   "source": "The FYM photo (faces | backs split). Never recoloured.",
-  "asked_at": "2026-12-19T23:14-05:00"
+  "asked_at": "2026-12-19T23:14-05:00",
+  "approved_at": "2026-12-20T00:29:00-05:00",
+  "approved_words": "'8, 9, 10, 11, 12. 13, 14, 15 16 - all approved.'",
+  "sent_as": "4 sheets in the Main chat Dec 20 12:24am (tile photo + colour card with racks)"
  },
  "colours_by_sight": {
   "back": [
@@ -42,5 +45,9 @@
   "discovery",
   "cards, review page, HQ Albums"
  ],
- "colorcard_img": "assets/colorcards/boots-and-bubbles-pink-swirl/00-boots-and-bubbles-pink-swirl-mahjong-tiles-color-guide-mobile.jpg"
+ "colorcard_img": "assets/colorcards/boots-and-bubbles-pink-swirl/00-boots-and-bubbles-pink-swirl-mahjong-tiles-color-guide-mobile.jpg",
+ "racks_approved": {
+  "at": "2026-12-20T00:29:00-05:00",
+  "note": "She approved the sheet showing the tile photo beside the colour card with these racks; cards go to her review page with them."
+ }
 }

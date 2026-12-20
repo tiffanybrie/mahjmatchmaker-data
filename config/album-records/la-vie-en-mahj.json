@@ -4,7 +4,7 @@
  "name": "La Vie en Mahj",
  "brand": "Maison Mahj",
  "fym_slug": "maison-mahj-la-vie-en-mahj",
- "status": "DRAFT SPEC Dec 19 2026: brand photos saved, tile photo candidate, colour shortlist looked at by sight. Next: her tile-photo yes, colour card, whys, widen to about 40 incl. Etsy/Amazon, Facebook research, full-size photos, cards, review page + HQ Albums.",
+ "status": "TILE PHOTO APPROVED Dec 20 2026; cards being built",
  "product": {
   "url": "https://maisonmahj.com/products/la-vie-en-mahj-the-complete-paris-mahjong-tile-set",
   "read": "2026-12-19",
@@ -15,9 +15,11 @@
  "tile_photo": {
   "file": "assets/tiles/album/la-vie-en-mahj.jpg",
   "source": "assets/launches/maison-mahj-la-vie-en-mahj/01.jpg (Maison Mahj listing photo; no packaging)",
-  "asked_at": null,
-  "approved_at": null,
-  "candidates": "all 8 listing photos are in the launch folder; 07 is the full face layout"
+  "asked_at": "2026-12-20T00:24:00-05:00",
+  "approved_at": "2026-12-20T00:34:00-05:00",
+  "candidates": "all 8 listing photos are in the launch folder; 07 is the full face layout",
+  "approved_words": "'1. yes' to the recut from Maison Mahj's flat faces layout (two yellow backs showing); the shadow shot was NOT approved",
+  "sent_as": "4 sheets in the Main chat Dec 20 12:24am (tile photo + colour card with racks)"
  },
  "colours_by_sight": "marigold yellow back with the Maison Mahj mark, burgundy stripe layer, cream face",
  "spec": "scripts/albumcard/specs/la-vie-en-mahj_dec19.json",
@@ -38,5 +40,9 @@
  "facebook": {
   "done": "2026-12-19",
   "file": "config/tnt-recs.json"
+ },
+ "racks_approved": {
+  "at": "2026-12-20T00:34:00-05:00",
+  "note": "She approved the sheet showing the tile photo beside the colour card with these racks; cards go to her review page with them."
  }
 }

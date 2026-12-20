@@ -110,23 +110,6 @@
   },
   {
    "group": "picks",
-   "name": "The Lodge",
-   "brand": "Mahjong by SI",
-   "img": "assets/albums/miss-darling-tortoise/mats/mahjong-by-si-the-lodge.jpg",
-   "why": "Brown and navy lodge frame with a spotted tan field.",
-   "retired": false,
-   "fym": "mahjongco.com/the-lodge-mahjong-mat",
-   "lowres": false,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    2400,
-    2400
-   ],
-   "photo_note": "brand full-size photo is angled or has props; needs a hand-picked flat photo"
-  },
-  {
-   "group": "picks",
    "name": "Blackwatch Plaid",
    "brand": "Miss Mahjong",
    "img": "assets/albums/miss-darling-tortoise/mats/miss-mahjong-blackwatch-plaid.jpg",
@@ -211,22 +194,6 @@
   },
   {
    "group": "picks",
-   "name": "Umbrella Koi Pond",
-   "brand": "Luna EK Studio",
-   "img": "assets/albums/miss-darling-tortoise/mats/luna-ek-studio-umbrella-koi-pond.jpg",
-   "why": "Blue-grey pond, tan field and red parasols.",
-   "retired": false,
-   "fym": "www.etsy.com/listing/4547279166/mahjong-mat-non-slip-tabletop-mat-home",
-   "lowres": true,
-   "holiday": false,
-   "partner": false,
-   "px": [
-    450,
-    386
-   ]
-  },
-  {
-   "group": "picks",
    "name": "Novella",
    "brand": "Britt Mills",
    "img": "assets/albums/miss-darling-tortoise/mats/britt-mills-novella.jpg",
@@ -260,24 +227,6 @@
   },
   {
    "group": "picks",
-   "name": "Foxhill Plaid",
-   "brand": "Mahjong Row & Co.",
-   "img": "assets/albums/miss-darling-tortoise/mats/mahjong-row-co-foxhill-plaid.jpg",
-   "why": "Brown houndstooth and plaid.",
-   "retired": false,
-   "fym": "mahjongrowandco.com/foxhill-plaid-mahjong-mat",
-   "lowres": false,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    2400,
-    2400
-   ],
-   "photo_src": "https://cdn.shopify.com/s/files/1/0729/6784/8124/files/foxhill-plaid-mahjong-mat-fall26-01.jpg",
-   "photo_match_d": 0.6
-  },
-  {
-   "group": "picks",
    "name": "Wicker Frame Plaid",
    "brand": "Etsy",
    "img": "assets/albums/miss-darling-tortoise/mats/etsy-wicker-frame-plaid.jpg",
@@ -291,23 +240,6 @@
     640,
     640
    ]
-  },
-  {
-   "group": "picks",
-   "name": "Grandma's Treasure",
-   "brand": "Brewtifully",
-   "img": "assets/albums/miss-darling-tortoise/mats/brewtifully-grandma-s-treasure.jpg",
-   "why": "Brown lace medallion, for the china-cabinet mood.",
-   "retired": false,
-   "fym": "shop.brewtifully.com/mahjong-mat-sleeksurface-made-in-usa-grandma-s-treasure",
-   "lowres": true,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    431,
-    429
-   ],
-   "photo_note": "brand feed had no larger copy of the flat photo (first images are angled or lifestyle shots); needs a hand-picked full-size flat photo"
   },
   {
    "group": "picks",
@@ -539,24 +471,6 @@
   },
   {
    "group": "picks",
-   "name": "Marlowe Green",
-   "brand": "Mahjong Row & Co.",
-   "img": "assets/albums/miss-darling-tortoise/mats/mahjong-row-co-marlowe-green.jpg",
-   "why": "Deep green with a brown plaid centre.",
-   "retired": false,
-   "fym": "mahjongrowandco.com/marlowe-green-mahjong-mat",
-   "lowres": false,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    2400,
-    2400
-   ],
-   "photo_src": "https://cdn.shopify.com/s/files/1/0729/6784/8124/files/marlowe-green-mahjong-mat-fall26-01.jpg",
-   "photo_match_d": 0.8
-  },
-  {
-   "group": "picks",
    "name": "Let's Be Refined! – Refined Blue",
    "brand": "Let's Mahj On",
    "img": "assets/albums/miss-darling-tortoise/mats/let-s-mahj-on-let-s-be-refined-refined-blue.jpg",
@@ -619,38 +533,6 @@
    "px": [
     1195,
     1200
-   ]
-  },
-  {
-   "group": "picks",
-   "name": "Terracotta Floral Tapestry",
-   "brand": "Luna EK Studio",
-   "img": "assets/albums/miss-darling-tortoise/mats/luna-ek-studio-terracotta-floral-tapestry.jpg",
-   "why": "Terracotta and brown tapestry.",
-   "retired": false,
-   "fym": "www.etsy.com/listing/4581591001/mahjong-mat-non-slip-tabletop-mat-home",
-   "lowres": true,
-   "holiday": false,
-   "partner": false,
-   "px": [
-    150,
-    129
-   ]
-  },
-  {
-   "group": "picks",
-   "name": "Herbal Drawing Butterfly Border",
-   "brand": "Luna EK Studio",
-   "img": "assets/albums/miss-darling-tortoise/mats/luna-ek-studio-herbal-drawing-butterfly-border.jpg",
-   "why": "Cream botanical drawing with greens.",
-   "retired": false,
-   "fym": "www.etsy.com/listing/4529665568/mahjong-mat-non-slip-tabletop-mat-herbal",
-   "lowres": true,
-   "holiday": false,
-   "partner": false,
-   "px": [
-    450,
-    386
    ]
   },
   {
@@ -761,14 +643,15 @@
    "why": "Holiday pick: carries the red, green or blush of the faces.",
    "retired": false,
    "fym": "peacelovemahjong.com/mahjong-mats-holiday?v=67570521309476",
-   "lowres": true,
+   "lowres": false,
    "holiday": true,
    "partner": true,
    "px": [
-    504,
-    510
+    1128,
+    1153
    ],
-   "photo_note": "brand feed had no larger copy of the flat photo (first images are angled or lifestyle shots); needs a hand-picked full-size flat photo"
+   "photo_note": "brand feed had no larger copy of the flat photo (first images are angled or lifestyle shots); needs a hand-picked full-size flat photo",
+   "photo_src": "peacelovemahjong.com rednutcracker_1.jpg, cropped to the mat"
   },
   {
    "group": "holiday",

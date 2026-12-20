@@ -4,7 +4,7 @@
  "name": "Origami Azure",
  "brand": "Bam Bird Boutique",
  "fym_slug": "bam-bird-boutique-origami",
- "status": "DRAFT SPEC Dec 19 2026: 41 everyday + 5 holiday. 37 carried from the Origami Timber spec (same faces; her Nov 17 mat-rack rulings follow the mat), 9 azure/teal mats added by sight from a colour shortlist of 130. Waiting: her tile-photo yes and racks yes, then cards + review page + HQ Albums. Calendar slot in doc 87a: week of Jan 11.",
+ "status": "TILE PHOTO APPROVED Dec 20 2026; cards being built",
  "product": {
   "url": "https://www.bambirdboutique.com/origami-tile-set",
   "read": "app data 1.25.31 (brand page not re-read tonight)"
@@ -15,8 +15,10 @@
   "file": "assets/tiles/v92/bam-bird-origami-azure-split.jpg",
   "source": "The FYM photo (faces | backs split from Bam Bird listing images), same treatment she approved for Timber Nov 16 ('Yes, it's the right photo for the app and it will get the center crop for the card') and the winds-row inset she approved Nov 21. Never recoloured.",
   "asked_at": "2026-12-19T22:45-05:00",
-  "approved_at": null,
-  "inset": "assets/tiles/album/inset/origami-azure-winds-2col.jpg"
+  "approved_at": "2026-12-20T00:27:00-05:00",
+  "inset": "assets/tiles/album/inset/origami-azure-winds-2col.jpg",
+  "approved_words": "'Origami Azure - approved'",
+  "sent_as": "4 sheets in the Main chat Dec 20 12:24am (tile photo + colour card with racks)"
  },
  "colorcard_img": "assets/colorcards/origami-azure/00-origami-azure-mahjong-tiles-color-guide-mobile.jpg",
  "racks_draft": [
@@ -48,5 +50,9 @@
   "TNT + Etsy/Amazon discovery",
   "cards, review page, HQ Albums",
   "dating-profile wording"
- ]
+ ],
+ "racks_approved": {
+  "at": "2026-12-20T00:27:00-05:00",
+  "note": "She approved the sheet showing the tile photo beside the colour card with these racks; cards go to her review page with them."
+ }
 }

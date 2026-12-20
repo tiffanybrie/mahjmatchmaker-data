@@ -4,14 +4,16 @@
  "name": "East Meets West Emerald",
  "brand": "Bam Bird Boutique",
  "fym_slug": "bam-bird-boutique-east-meets-west-emerald",
- "status": "DRAFT SPEC Dec 19 2026: 39 everyday + 5 holiday by sight. Waiting: her tile-photo yes, racks, colour card, discovery, then cards + review page + HQ Albums.",
+ "status": "TILE PHOTO APPROVED Dec 20 2026; cards being built",
  "spec": "scripts/albumcard/specs/east-meets-west-emerald_dec19.json",
  "leftout": "scripts/albumcard/specs/east-meets-west-emerald_leftout.json",
  "tile_photo": {
   "file": "site-app/fym-v92/t92/bam-bird-emw-emerald-split.jpg",
   "source": "The FYM photo (faces | backs split), same treatment she approved for Deco and Origami Timber. Never recoloured.",
   "asked_at": "2026-12-19T22:55-05:00",
-  "approved_at": null
+  "approved_at": "2026-12-20T00:27:00-05:00",
+  "approved_words": "'7. East meets west emerald - approved'",
+  "sent_as": "4 sheets in the Main chat Dec 20 12:24am (tile photo + colour card with racks)"
  },
  "colours_by_sight": {
   "back": [
@@ -48,5 +50,9 @@
   "full-size photos",
   "cards, review page, HQ Albums"
  ],
- "colorcard_img": "assets/colorcards/east-meets-west-emerald/00-east-meets-west-emerald-mahjong-tiles-color-guide-mobile.jpg"
+ "colorcard_img": "assets/colorcards/east-meets-west-emerald/00-east-meets-west-emerald-mahjong-tiles-color-guide-mobile.jpg",
+ "racks_approved": {
+  "at": "2026-12-20T00:27:00-05:00",
+  "note": "She approved the sheet showing the tile photo beside the colour card with these racks; cards go to her review page with them."
+ }
 }

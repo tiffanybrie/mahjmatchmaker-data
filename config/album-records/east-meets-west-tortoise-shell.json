@@ -4,13 +4,16 @@
  "name": "East Meets West Tortoise Shell",
  "brand": "Bam Bird Boutique",
  "fym_slug": "bam-bird-boutique-east-meets-west-tortoise-shell",
- "status": "DRAFT SPEC Dec 19 2026: 38 everyday + 7 holiday by sight from a colour shortlist of 88. Waiting: her tile-photo yes, racks, discovery (TNT, Etsy, Amazon), then cards + review page + HQ Albums.",
+ "status": "TILE PHOTO APPROVED Dec 20 2026; cards being built",
  "spec": "scripts/albumcard/specs/east-meets-west-tortoise-shell_dec19.json",
  "leftout": "scripts/albumcard/specs/east-meets-west-tortoise-shell_leftout.json",
  "tile_photo": {
   "file": "assets/tiles/album/east-meets-west-tortoise-shell-scatter.jpg",
   "source": "The FYM photo (scatter of faces and backs on white). Never recoloured. A faces | backs split also exists: assets/tiles/v94/bam-bird-emw-tortoise-split.jpg.",
-  "asked_at": "2026-12-19T23:34-05:00"
+  "asked_at": "2026-12-19T23:34-05:00",
+  "approved_at": "2026-12-20T00:29:00-05:00",
+  "approved_words": "'8, 9, 10, 11, 12. 13, 14, 15 16 - all approved.'",
+  "sent_as": "4 sheets in the Main chat Dec 20 12:24am (tile photo + colour card with racks)"
  },
  "colours_by_sight": {
   "back": [
@@ -41,5 +44,9 @@
   "racks",
   "discovery",
   "cards, review page, HQ Albums"
- ]
+ ],
+ "racks_approved": {
+  "at": "2026-12-20T00:29:00-05:00",
+  "note": "She approved the sheet showing the tile photo beside the colour card with these racks; cards go to her review page with them."
+ }
 }
