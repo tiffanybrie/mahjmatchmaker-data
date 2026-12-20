@@ -1,0 +1,892 @@
+{
+ "_note": "Origami Azure draft Dec 19 2026 (Main, night queue). Sister of Origami Timber: 40 mats carried from the Timber spec with their rack rulings (her Nov 17 rulings follow the mat), wood-led mats dropped, 9 azure/teal mats added by sight from a colour shortlist of 130. Whys rewritten for the azure back. Dropped after the app check: Origami Neoprene – Midnight Gray, Midnight Garden, Ellington Navy (hidden in the app or a brand on hold).",
+ "groups": {
+  "picks": "Mat matches for Origami Azure",
+  "holiday": "Holiday",
+  "yours": "Your adds"
+ },
+ "mats": [
+  {
+   "group": "picks",
+   "name": "Deco",
+   "brand": "Bam Bird Boutique",
+   "img": "assets/albums/origami-azure/mats/bam-bird-boutique-deco.jpg",
+   "why": "Bam Bird's Deco mat in deep teal with a gold line: almost the exact back color, with the gold of the crane.",
+   "retired": false,
+   "fym": "www.bambirdboutique.com/deco-neoprene-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1200,
+    1190
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Crane Cloud",
+   "brand": "Silk Mahjong",
+   "img": "assets/albums/origami-azure/mats/silk-mahjong-crane-cloud.jpg",
+   "why": "White cranes on teal with a gold sun: the crane, the back color and the gold etching together.",
+   "retired": false,
+   "fym": "silkmahjong.com/mahjong-mat-2994012",
+   "lowres": true,
+   "holiday": false,
+   "partner": false,
+   "px": [
+    640,
+    633
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Sparrow in Azure",
+   "brand": "Let's Be Besties",
+   "img": "assets/albums/origami-azure/mats/let-s-be-besties-sparrow-in-azure.jpg",
+   "why": "A single bird on deep azure: the back of an Origami tile, as a mat.",
+   "retired": false,
+   "fym": "letsbebesties.com/sparrow-in-azure-lillian-claire-designs-artist-mahjong-mat",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    640,
+    640
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Duck Camp",
+   "brand": "Mahjong Moxie",
+   "img": "assets/colorcards/origami/mats/mahjong-moxie-duck-camp.jpg",
+   "why": "The mallard's teal head and the copper diamond are the two strongest face colors, with a blue border for the backs.",
+   "retired": false,
+   "fym": "alb2:mahjong-moxie-duck-camp",
+   "lowres": true,
+   "mat_racks": [
+    "Bird & Bamboo Kelly Green",
+    "Bird & Bamboo Light Blue"
+   ],
+   "racks_note": "kept from the round she reviewed (Nov 17 9:07am rules: no black, Indigo for MR Navy)",
+   "holiday": false,
+   "from_timber": true,
+   "partner": false
+  },
+  {
+   "group": "picks",
+   "name": "Crane & Moon",
+   "brand": "YOLO Mahjong",
+   "img": "assets/colorcards/origami/mats/yolo-mahjong-crane-and-moon.jpg",
+   "why": "Cranes on a deep green ground with copper blooms: the crane on the backs, the koi copper on the faces.",
+   "retired": false,
+   "fym": "www.yolomahjong.com/crane-moon-mahjong-mat-floral-chinese-mahjong-table-mat-for-mahjong-set-31-5-x-31-5-inch",
+   "lowres": true,
+   "discovery": true,
+   "mat_racks": [
+    "Bird & Bamboo Evergreen",
+    "Peace Love Mahjong Acrylic Burl"
+   ],
+   "racks_note": "Tiffany Nov 17 10:52am",
+   "holiday": false,
+   "from_timber": true,
+   "partner": true
+  },
+  {
+   "group": "picks",
+   "name": "Crane Lantern Pattern",
+   "brand": "Luna EK Studio",
+   "img": "assets/colorcards/origami/mats/luna-ek-studio-crane-lantern-pattern.jpg",
+   "why": "Cranes, lanterns and teal waves on cream: the faces' whole palette, and the crane again.",
+   "retired": false,
+   "fym": "www.etsy.com/listing/4571747551/mahjong-mat-non-slip-tabletop-mat-home",
+   "lowres": false,
+   "discovery": true,
+   "photo_note": "Nov 16: full-size brand photo (Etsy il_fullxfull cropped to the mat)",
+   "mat_racks": [
+    "Bird & Bamboo Moss",
+    "Peace Love Mahjong Acrylic Burl"
+   ],
+   "racks_note": "Tiffany Nov 17 10:52am",
+   "holiday": false,
+   "from_timber": true,
+   "partner": false
+  },
+  {
+   "group": "picks",
+   "name": "Imperial Koi Pond",
+   "brand": "Bougie Mahjong",
+   "img": "assets/colorcards/origami/leftout/bougie-mahjong-imperial-koi-pond.jpg",
+   "why": "Copper koi circling a pale aqua centre on navy: the koi craks, swimming.",
+   "retired": false,
+   "fym": "bougiemahjong.com/imperial-koi-pond-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "her_pick": true,
+   "mat_racks": [
+    "Peace Love Mahjong Acrylic Burl",
+    "Bird & Bamboo Tiffany Dusk"
+   ],
+   "racks_note": "Tiffany Nov 17 10:52am",
+   "from_timber": true,
+   "partner": false
+  },
+  {
+   "group": "picks",
+   "name": "Lotus Breeze Koi",
+   "brand": "Luna EK Studio",
+   "img": "assets/colorcards/origami/mats/luna-ek-studio-lotus-breeze-koi.jpg",
+   "why": "Soft koi pond in misty blue-green: quiet, and the koi tiles read as part of the scene.",
+   "retired": false,
+   "fym": "www.etsy.com/listing/4549519810/mahjong-mat-non-slip-tabletop-mat-home",
+   "lowres": false,
+   "her_pick": true,
+   "photo_note": "Nov 17: Etsy 2000px, cropped in until no table shows (Tiffany 1:36am)",
+   "mat_racks": [
+    "Peace Love Mahjong Acrylic Burl",
+    "Bird & Bamboo Seafoam"
+   ],
+   "racks_note": "Tiffany Nov 17 9:02am",
+   "holiday": false,
+   "from_timber": true,
+   "partner": false
+  },
+  {
+   "group": "picks",
+   "name": "Lotus Garden Koi",
+   "brand": "Luna EK Studio",
+   "img": "assets/colorcards/origami/mats/luna-ek-studio-lotus-garden-koi.jpg",
+   "why": "Koi and lotus pads in sage: the lotus flower tile and the koi craks both show up here.",
+   "retired": false,
+   "fym": "www.etsy.com/listing/4545375717/mahjong-mat-non-slip-tabletop-mat-home",
+   "lowres": false,
+   "her_pick": true,
+   "photo_note": "Nov 17: Etsy 2000px, cropped in until no table shows (Tiffany 1:36am)",
+   "mat_racks": [
+    "Bird & Bamboo Seafoam",
+    "Peace Love Mahjong Oak"
+   ],
+   "racks_note": "Tiffany Nov 17 9:07am",
+   "holiday": false,
+   "from_timber": true,
+   "partner": false
+  },
+  {
+   "group": "picks",
+   "name": "Umbrella Koi Pond",
+   "brand": "Luna EK Studio",
+   "img": "assets/colorcards/origami/mats/luna-ek-studio-umbrella-koi-pond.jpg",
+   "why": "Paper umbrellas and koi in celadon with copper touches: calm, and very origami.",
+   "retired": false,
+   "fym": "www.etsy.com/listing/4547279166/mahjong-mat-non-slip-tabletop-mat-home",
+   "lowres": false,
+   "her_pick": true,
+   "photo_note": "Nov 17: Etsy 2000px, cropped in until no table shows (Tiffany 1:36am)",
+   "box": [
+    220,
+    0,
+    1348,
+    1160
+   ],
+   "her_note": "Tiffany 1:33am: crop to the upper-right umbrella that picks up the tile back colour",
+   "mat_racks": [
+    "Bam Bird Boutique Indigo",
+    "Peace Love Mahjong Acrylic Burl"
+   ],
+   "racks_note": "Tiffany Nov 17 9:02am",
+   "holiday": false,
+   "from_timber": true,
+   "partner": false
+  },
+  {
+   "group": "picks",
+   "name": "Dark Teal Cocktail Hour",
+   "brand": "Peace Love Mahjong",
+   "img": "assets/colorcards/origami/mats/peace-love-mahjong-dark-teal-cocktail-hour.jpg",
+   "why": "Solid dark teal with a fine border: one step greener than the backs, so the azure stands out.",
+   "retired": false,
+   "fym": "peacelovemahjong.com/mahjong-mats-patterns?v=52799368134948",
+   "lowres": false,
+   "mat_racks": [
+    "Bird & Bamboo Forest Green",
+    "Bird & Bamboo Misty Spruce"
+   ],
+   "racks_note": "kept from the round she reviewed (Nov 17 9:07am rules: no black, Indigo for MR Navy)",
+   "holiday": false,
+   "from_timber": true,
+   "partner": true
+  },
+  {
+   "group": "picks",
+   "name": "Emerald Teal & Celedon Green Double-Sided",
+   "brand": "Mahjong Register",
+   "img": "assets/colorcards/origami/leftout/mahjong-register-emerald-teal-and-celedon-green-double-sided-leatherette-nowhite.jpg",
+   "why": "Emerald teal on one side, celadon on the other: two tonal grounds for one set.",
+   "retired": false,
+   "fym": "mahjongregister.com/pre-order-coral-aqua-double-sided-leatherette-mahjong-mat-33-x-33-estimated-ship-oct-9th-copy-1",
+   "lowres": false,
+   "holiday": false,
+   "her_pick": true,
+   "photo_note": "Nov 17: white border trimmed; turned so the folded corner (white behind it) sits under the tile box (Tiffany 2:26am: no white around the mat)",
+   "short": "Emerald Teal & Celadon",
+   "mat_racks": [
+    "Bird & Bamboo Forest Green",
+    "Bird & Bamboo Seafoam"
+   ],
+   "racks_note": "kept from the round she reviewed (Nov 17 9:07am rules: no black, Indigo for MR Navy)",
+   "from_timber": true,
+   "partner": true
+  },
+  {
+   "group": "picks",
+   "name": "Blue Abstract",
+   "brand": "Bam Bird Boutique",
+   "img": "assets/colorcards/origami/leftout/bam-bird-boutique-blue-abstract-neoprene.jpg",
+   "why": "Bam Bird's blue abstract: every blue in the backs, in brushstrokes.",
+   "retired": false,
+   "fym": "www.bambirdboutique.com/blue-abstract-neoprene-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "her_pick": true,
+   "mat_racks": [
+    "Bird & Bamboo Electric Blue",
+    "Bird & Bamboo Harbor Blue"
+   ],
+   "racks_note": "kept from the round she reviewed (Nov 17 9:07am rules: no black, Indigo for MR Navy)",
+   "from_timber": true,
+   "partner": true
+  },
+  {
+   "group": "picks",
+   "name": "Isla",
+   "brand": "Oh My Mahjong",
+   "img": "assets/colorcards/origami/mats/oh-my-mahjong-isla.jpg",
+   "why": "Pale aqua dragons with a teal fretwork border: light and airy against the deep azure backs.",
+   "retired": false,
+   "fym": "www.ohmymahjong.com/isla-mat-in-tube",
+   "lowres": false,
+   "mat_racks": [
+    "Bird & Bamboo Powder Blue",
+    "Bird & Bamboo Seafoam"
+   ],
+   "racks_note": "kept from the round she reviewed (Nov 17 9:07am rules: no black, Indigo for MR Navy)",
+   "holiday": false,
+   "from_timber": true,
+   "partner": true
+  },
+  {
+   "group": "picks",
+   "name": "Jade",
+   "brand": "Oh My Mahjong",
+   "img": "assets/colorcards/origami/mats/oh-my-mahjong-jade.jpg",
+   "why": "Navy, green and white fans: the back color and the bam green in one mat.",
+   "retired": false,
+   "fym": "www.ohmymahjong.com/jade-mat-in-tube",
+   "lowres": false,
+   "discovery": true,
+   "photo_note": "Nov 17: brand listing photo, cropped to the mat",
+   "mat_racks": [
+    "Bird & Bamboo Forest Green",
+    "Bird & Bamboo Harbor Blue"
+   ],
+   "racks_note": "Tiffany Nov 17 10:52am",
+   "box": [
+    152,
+    684,
+    1095,
+    1653
+   ],
+   "holiday": false,
+   "from_timber": true,
+   "partner": true
+  },
+  {
+   "group": "picks",
+   "name": "Veranda",
+   "brand": "Oh My Mahjong",
+   "img": "assets/colorcards/origami/mats/oh-my-mahjong-veranda.jpg",
+   "why": "Aqua ground with fine blue line work: a lighter shade of the backs.",
+   "retired": false,
+   "fym": "www.ohmymahjong.com/veranda-mat-in-tube",
+   "lowres": false,
+   "mat_racks": [
+    "Bird & Bamboo Seafoam",
+    "Bird & Bamboo Ocean Slate"
+   ],
+   "racks_note": "kept from the round she reviewed (Nov 17 9:07am rules: no black, Indigo for MR Navy)",
+   "holiday": false,
+   "from_timber": true,
+   "partner": true
+  },
+  {
+   "group": "picks",
+   "name": "Caroline in Peacock",
+   "brand": "Mahj & Vine",
+   "img": "assets/colorcards/origami/mats/mahj-and-vine-caroline-in-peacock.jpg",
+   "why": "Solid teal centre framed in plum and magenta florals: the back color with the plum from the dot tiles.",
+   "retired": false,
+   "fym": "mahjandvine.com/caroline-in-peacock",
+   "lowres": false,
+   "mat_racks": [
+    "Bird & Bamboo Hot Pink",
+    "Bird & Bamboo Dark Navy"
+   ],
+   "racks_note": "Tiffany Nov 17 10:52am",
+   "holiday": false,
+   "from_timber": true,
+   "partner": true
+  },
+  {
+   "group": "picks",
+   "name": "Jungle Turquoise",
+   "brand": "Bespoke Mahjong",
+   "img": "assets/colorcards/origami/mats/bespoke-mahjong-jungle-turquoise.jpg",
+   "why": "Dusty blue jungle with a toucan and palms: blue ground, green and copper accents like the faces.",
+   "retired": false,
+   "fym": "www.bespokemahjong.com/double-the-fun-dhonkcollabmat",
+   "lowres": false,
+   "discovery": true,
+   "photo_note": "Nov 17: brand listing photo, cropped to the mat",
+   "mat_racks": [
+    "Bird & Bamboo Evergreen",
+    "Bird & Bamboo Wine"
+   ],
+   "racks_note": "kept from the round she reviewed (Nov 17 9:07am rules: no black, Indigo for MR Navy)",
+   "holiday": false,
+   "from_timber": true,
+   "partner": true
+  },
+  {
+   "group": "picks",
+   "name": "Cherry Blossom Malachite",
+   "brand": "Miss Mahjong",
+   "img": "assets/colorcards/origami/leftout/miss-mahjong-cherry-blossom-malachite.jpg",
+   "why": "Teal and malachite green with soft cherry blossom: tonal with the backs, pretty with the lotus tile.",
+   "retired": false,
+   "fym": "missmahjong.com/cherry-blossom-mahjong-playing-mat-malachite",
+   "lowres": false,
+   "holiday": false,
+   "her_pick": true,
+   "mat_racks": [
+    "Bird & Bamboo Mauve",
+    "Bird & Bamboo Forest Green"
+   ],
+   "racks_note": "Tiffany Nov 17 10:52am",
+   "from_timber": true,
+   "partner": true
+  },
+  {
+   "group": "picks",
+   "name": "Heron Landing",
+   "brand": "Mahjong Moxie",
+   "img": "assets/colorcards/origami/mats/mahjong-moxie-heron-landing.jpg",
+   "why": "A heron in a navy and aqua trellis: bird, blue and green, with tan lines for the copper.",
+   "retired": false,
+   "fym": "www.mahjong-moxie.com/heron-landing-mat",
+   "lowres": false,
+   "discovery": true,
+   "photo_note": "Nov 17: brand listing photo, cropped to the mat",
+   "partner": false,
+   "mat_racks": [
+    "Bam Bird Boutique Indigo",
+    "Peace Love Mahjong Oak"
+   ],
+   "racks_note": "kept from the round she reviewed (Nov 17 9:07am rules: no black, Indigo for MR Navy)",
+   "holiday": false,
+   "from_timber": true
+  },
+  {
+   "group": "picks",
+   "name": "Peacock Garden",
+   "brand": "Britt Mills",
+   "img": "assets/colorcards/origami/mats/britt-mills-peacock-garden-leatherette.jpg",
+   "why": "Navy centre, olive band, blue floral border: deep blue for the backs, green for the bams.",
+   "retired": false,
+   "fym": "brittmillsdesign.com/peacock-garden-neoprene-mahjong-mat-arriving-late-october",
+   "lowres": false,
+   "her_pick": true,
+   "photo_note": "Nov 17: Britt Mills listing image, cropped to the mat",
+   "mat_racks": [
+    "Bird & Bamboo Avocado"
+   ],
+   "racks_note": "kept from the round she reviewed (Nov 17 9:07am rules: no black, Indigo for MR Navy)",
+   "short": "Peacock Garden",
+   "holiday": false,
+   "from_timber": true,
+   "partner": true,
+   "fym_old": "brittmillsdesign.com/peacock-garden-leatherette-mahjong-mat"
+  },
+  {
+   "group": "picks",
+   "name": "Eden",
+   "brand": "Britt Mills",
+   "img": "assets/colorcards/origami/mats/britt-mills-eden-leatherette.jpg",
+   "why": "Teal garden border around a pale blue centre: the backs and the seafoam on the faces.",
+   "retired": false,
+   "fym": "brittmillsdesign.com/eden-neoprene-mahjong-mat",
+   "lowres": false,
+   "her_pick": true,
+   "photo_note": "Nov 17: Britt Mills listing image, cropped to the mat",
+   "mat_racks": [
+    "Bird & Bamboo Matcha",
+    "Bird & Bamboo Flamingo"
+   ],
+   "racks_note": "kept from the round she reviewed (Nov 17 9:07am rules: no black, Indigo for MR Navy)",
+   "holiday": false,
+   "from_timber": true,
+   "partner": true,
+   "fym_old": "brittmillsdesign.com/eden-leatherette-mahjong-mat"
+  },
+  {
+   "group": "picks",
+   "name": "Enchanted",
+   "brand": "Britt Mills",
+   "img": "assets/colorcards/origami/mats/britt-mills-enchanted-leatherette.jpg",
+   "why": "Slate blue with plum, copper and green florals: every face color on a blue ground.",
+   "retired": false,
+   "fym": "brittmillsdesign.com/enchanted-neoprene-mahjong-mat-arriving-late-november",
+   "lowres": false,
+   "her_pick": true,
+   "photo_note": "Nov 17: Britt Mills listing image, cropped to the mat",
+   "mat_racks": [
+    "Bam Bird Boutique Indigo",
+    "Peace Love Mahjong Acrylic Burl"
+   ],
+   "racks_note": "Tiffany Nov 17 9:07am",
+   "holiday": false,
+   "from_timber": true,
+   "partner": true,
+   "fym_old": "brittmillsdesign.com/enchanted-leatherette-mahjong-mat"
+  },
+  {
+   "group": "picks",
+   "name": "Wren",
+   "brand": "Britt Mills",
+   "img": "assets/colorcards/origami/mats/britt-mills-wren.jpg",
+   "why": "Deep teal centre with a scalloped pink and green border: tonal with the backs, a little dressed up.",
+   "retired": false,
+   "fym": "brittmillsdesign.com/wren-neoprene-mahjong-mat",
+   "lowres": false,
+   "her_pick": true,
+   "photo_note": "Nov 17: Britt Mills listing image, cropped to the mat",
+   "mat_racks": [
+    "Bird & Bamboo Mulberry"
+   ],
+   "racks_note": "kept from the round she reviewed (Nov 17 9:07am rules: no black, Indigo for MR Navy)",
+   "holiday": false,
+   "from_timber": true,
+   "partner": true
+  },
+  {
+   "group": "picks",
+   "name": "Savannah",
+   "brand": "Britt Mills",
+   "img": "assets/colorcards/origami/mats/britt-mills-savannah-leatherette.jpg",
+   "why": "Dark green with a soft floral wreath: the bam green, with a darker ground to set off the azure.",
+   "retired": false,
+   "fym": "brittmillsdesign.com/savannah-neoprene-mahjong-mat",
+   "lowres": false,
+   "her_pick": true,
+   "photo_note": "Nov 17: Britt Mills listing image, cropped to the mat",
+   "mat_racks": [
+    "Bird & Bamboo Basil",
+    "Peace Love Mahjong Acrylic Burl"
+   ],
+   "racks_note": "Tiffany Nov 17 10:52am",
+   "holiday": false,
+   "from_timber": true,
+   "partner": true,
+   "fym_old": "brittmillsdesign.com/savannah-leatherette-mahjong-mat"
+  },
+  {
+   "group": "picks",
+   "name": "Trent Midnight",
+   "brand": "Ozark Mahjongg",
+   "img": "assets/colorcards/origami/mats/ozark-mahjongg-trent-midnight.jpg",
+   "why": "Navy with jewel-tone florals: deep blue backs, plum and green faces.",
+   "retired": false,
+   "fym": "www.ozarkmahjongg.com/product-page/trent-midnight-mahjong-mat",
+   "lowres": false,
+   "discovery": true,
+   "photo_note": "Nov 17: brand listing photo, cropped to the mat",
+   "partner": false,
+   "mat_racks": [
+    "Bird & Bamboo Dark Blue",
+    "Bird & Bamboo Moss"
+   ],
+   "racks_note": "kept from the round she reviewed (Nov 17 9:07am rules: no black, Indigo for MR Navy)",
+   "holiday": false,
+   "from_timber": true
+  },
+  {
+   "group": "picks",
+   "name": "Winslow 1920 Navy",
+   "brand": "Ozark Mahjongg",
+   "img": "assets/colorcards/origami/mats/ozark-mahjongg-winslow-1920-navy.jpg",
+   "why": "Navy with white cranes and blossoms: the crane on the backs, in the backs' own depth.",
+   "retired": false,
+   "fym": "ozarkmahjong.com/winslow-1920-original-navy-blue-mat",
+   "lowres": false,
+   "mat_racks": [
+    "Bird & Bamboo Pebble",
+    "Peace Love Mahjong Oak"
+   ],
+   "racks_note": "Tiffany Nov 17 10:52am",
+   "holiday": false,
+   "from_timber": true,
+   "partner": false
+  },
+  {
+   "group": "picks",
+   "name": "Trent Celadon",
+   "brand": "Ozark Mahjongg",
+   "img": "assets/colorcards/origami/mats/ozark-mahjongg-trent-celadon.jpg",
+   "why": "Celadon and plum florals: a softer green with the plum from the dot tiles.",
+   "retired": false,
+   "fym": "www.ozarkmahjongg.com/product-page/trent-celadon-mahjong-mat",
+   "lowres": false,
+   "discovery": true,
+   "photo_note": "Nov 17: brand listing photo, cropped to the mat",
+   "partner": false,
+   "mat_racks": [
+    "Bird & Bamboo Matcha",
+    "Bird & Bamboo Red"
+   ],
+   "racks_note": "kept from the round she reviewed (Nov 17 9:07am rules: no black, Indigo for MR Navy)",
+   "holiday": false,
+   "from_timber": true
+  },
+  {
+   "group": "picks",
+   "name": "Huntley",
+   "brand": "Britt Mills",
+   "img": "assets/colorcards/origami/mats/britt-mills-huntley-leatherette.jpg",
+   "why": "Navy centre with a songbird border: blue for the backs, copper and green in the birds.",
+   "retired": false,
+   "fym": "brittmillsdesign.com/huntley-neoprene-mahjong-mat-arriving-late-october",
+   "lowres": false,
+   "her_pick": true,
+   "photo_note": "Nov 17: Britt Mills listing image, cropped to the mat",
+   "mat_racks": [
+    "Bam Bird Boutique Indigo",
+    "Bird & Bamboo Coral"
+   ],
+   "racks_note": "kept from the round she reviewed (Nov 17 9:07am rules: no black, Indigo for MR Navy)",
+   "holiday": false,
+   "from_timber": true,
+   "partner": true,
+   "fym_old": "brittmillsdesign.com/huntley-leatherette-mahjong-mat"
+  },
+  {
+   "group": "picks",
+   "name": "Dabney",
+   "brand": "Britt Mills",
+   "img": "assets/colorcards/origami/mats/britt-mills-dabney-leatherette.jpg",
+   "why": "Navy centre with a dark floral border: lets the azure backs be the bright thing on the table.",
+   "retired": false,
+   "fym": "brittmillsdesign.com/dabney-neoprene-mahjong-mat-arriving-late-october",
+   "lowres": false,
+   "her_pick": true,
+   "photo_note": "Nov 17: Britt Mills listing image, cropped to the mat",
+   "mat_racks": [
+    "Bam Bird Boutique Indigo",
+    "Peace Love Mahjong Acrylic Burl"
+   ],
+   "racks_note": "Tiffany 9:02am: good job (MR Navy -> Indigo)",
+   "holiday": false,
+   "from_timber": true,
+   "partner": true,
+   "fym_old": "brittmillsdesign.com/dabney-leatherette-mahjong-mat"
+  },
+  {
+   "group": "picks",
+   "name": "Emerald Society",
+   "brand": "Bougie Mahjong",
+   "img": "assets/colorcards/origami/leftout/bougie-mahjong-emerald-society.jpg",
+   "why": "Solid emerald with a white line: the bam green, plain and strong.",
+   "retired": false,
+   "fym": "bougiemahjong.com/emerald-society-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "her_pick": true,
+   "mat_racks": [
+    "Oh My Mahjong Burl",
+    "Bam Bird Boutique Indigo"
+   ],
+   "racks_note": "Tiffany Nov 17 9:02am",
+   "from_timber": true,
+   "partner": false
+  },
+  {
+   "group": "picks",
+   "name": "Ralph",
+   "brand": "Mahjong by SI",
+   "img": "assets/colorcards/origami/mats/mahjong-by-si-ralph.jpg",
+   "why": "Navy and green plaid around a green trellis centre: the backs and the bams, in menswear.",
+   "retired": false,
+   "fym": "www.mahjongbysi.com/ralph-mahjong-mat",
+   "lowres": false,
+   "partner": true,
+   "photo_note": "Nov 17: Mahjong by SI listing image 1",
+   "mat_racks": [
+    "Bird & Bamboo Basil",
+    "Bird & Bamboo Dark Navy"
+   ],
+   "racks_note": "Tiffany Nov 17 9:07am",
+   "box": [
+    95,
+    361,
+    823,
+    1109
+   ],
+   "holiday": false,
+   "from_timber": true
+  },
+  {
+   "group": "picks",
+   "name": "Ruby",
+   "brand": "Britt Mills",
+   "img": "assets/colorcards/origami/mats/britt-mills-ruby.jpg",
+   "why": "Sage centre with a dark floral border: a quiet green that keeps the faces in front.",
+   "retired": false,
+   "fym": "brittmillsdesign.com/ruby-neoprene-mahjong-mat",
+   "lowres": false,
+   "her_pick": true,
+   "photo_note": "Nov 17: Britt Mills listing image, cropped to the mat",
+   "mat_racks": [
+    "Bird & Bamboo Misty Spruce"
+   ],
+   "racks_note": "Tiffany Nov 17 9:07am",
+   "holiday": false,
+   "from_timber": true,
+   "partner": true
+  },
+  {
+   "group": "picks",
+   "name": "Floral Scrolls",
+   "brand": "Let's Be Besties",
+   "img": "assets/colorcards/origami/leftout/lets-be-besties-floral-scrolls.jpg",
+   "why": "Sky blue scrolls with teal and coral: a light, cheerful ground for the deep blue backs.",
+   "retired": false,
+   "fym": "letsbebesties.com/floral-scrolls-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "her_pick": true,
+   "mat_racks": [
+    "Bird & Bamboo Teal",
+    "Bird & Bamboo Wine"
+   ],
+   "racks_note": "Tiffany Nov 17 10:52am",
+   "from_timber": true,
+   "partner": true
+  },
+  {
+   "group": "picks",
+   "name": "Astor",
+   "brand": "Oh My Mahjong",
+   "img": "assets/colorcards/origami/mats/oh-my-mahjong-astor.jpg",
+   "why": "Royal blue florals in a plaid frame: all blue, a shade brighter than the backs.",
+   "retired": true,
+   "fym": "www.ohmymahjong.com/astor-mat-w-tube",
+   "lowres": false,
+   "tnt": true,
+   "mat_racks": [
+    "Bird & Bamboo Champagne Metallic",
+    "Bird & Bamboo Dark Navy"
+   ],
+   "racks_note": "Tiffany Nov 17 10:52am",
+   "holiday": false,
+   "from_timber": true,
+   "partner": true
+  },
+  {
+   "group": "picks",
+   "name": "Deco Dragon (Lagoon)",
+   "brand": "Bam Bird Boutique",
+   "img": "assets/albums/origami-azure/mats/bam-bird-boutique-deco-dragon-lagoon.jpg",
+   "why": "Bam Bird's Deco Dragon in Lagoon: teal on teal, tonal with the backs.",
+   "retired": false,
+   "fym": "www.bambirdboutique.com/deco-neoprene-mahjong-mat-copy-2?v=67663098315061",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    420,
+    415
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "MCM – Mod Geo- Blue/Orange",
+   "brand": "Bam Bird Boutique",
+   "img": "assets/albums/origami-azure/mats/bam-bird-boutique-mcm-mod-geo-blue-orange.jpg",
+   "why": "Bam Bird's mid-century teal and orange geo around a pale aqua centre: back color plus the copper of the koi.",
+   "retired": false,
+   "fym": "www.bambirdboutique.com/deco-neoprene-mahjong-mat-copy?v=53324522979637",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    368,
+    366
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Teal Dots and Stripes with Instructions",
+   "brand": "Let's Be Besties",
+   "img": "assets/albums/origami-azure/mats/let-s-be-besties-teal-dots-and-stripes-with-instructions.jpg",
+   "why": "Solid teal centre with a thin stripe border: the back color, kept simple.",
+   "retired": false,
+   "fym": "letsbebesties.com/teal-dots-and-stripes-with-directions-mahjong-mat",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    640,
+    640
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "The Sanctuary",
+   "brand": "Mahjong by SI",
+   "img": "assets/albums/origami-azure/mats/mahjong-by-si-the-sanctuary.jpg",
+   "why": "Teal, green and pink landscape in a round frame: the backs and the bam green, with a soft floral lift.",
+   "retired": false,
+   "fym": "www.mahjongbysi.com/the-sanctuary-mahjong-mat",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    640,
+    640
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Indigo Reef",
+   "brand": "Bougie Mahjong",
+   "img": "assets/albums/origami-azure/mats/bougie-mahjong-indigo-reef.jpg",
+   "why": "Sea turtles on navy around a sand centre: blue and green with a warm centre for the copper faces.",
+   "retired": false,
+   "fym": "bougiemahjong.com/indigo-reef-mahjong-mat",
+   "lowres": true,
+   "holiday": false,
+   "partner": false,
+   "px": [
+    640,
+    640
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Turtles in Paradise Green",
+   "brand": "Let's Be Besties",
+   "img": "assets/albums/origami-azure/mats/let-s-be-besties-turtles-in-paradise-green.jpg",
+   "why": "Sea turtle in turquoise and green: the brightest version of the back color.",
+   "retired": false,
+   "fym": "letsbebesties.com/green-turtles-in-paradise-beachymahj-artist-mahjong-mat",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    640,
+    640
+   ]
+  },
+  {
+   "group": "holiday",
+   "name": "Winterberry",
+   "brand": "Oh My Mahjong",
+   "img": "assets/colorcards/origami/mats/oh-my-mahjong-winterberry.jpg",
+   "why": "Aqua and navy with red berries: a holiday mat already in the backs' blues.",
+   "retired": false,
+   "fym": "www.ohmymahjong.com/winterberry-mat-in-tube",
+   "lowres": false,
+   "holiday": true,
+   "mat_racks": [
+    "Bird & Bamboo Red",
+    "Middle & Main Milk Glass Scalloped Acrylic"
+   ],
+   "racks_note": "Tiffany Nov 17 10:52am",
+   "from_timber": true,
+   "partner": true
+  },
+  {
+   "group": "holiday",
+   "name": "Holiday",
+   "brand": "Bam Bird Boutique",
+   "img": "assets/colorcards/origami/mats/bam-bird-boutique-holiday-neoprene.jpg",
+   "why": "Bam Bird's own holiday mat: pale blue with greenery and red ribbon.",
+   "retired": false,
+   "fym": "www.bambirdboutique.com/holiday-neoprene-mahjong-mat",
+   "lowres": false,
+   "holiday": true,
+   "her_pick": true,
+   "photo_note": "Nov 17: Bam Bird listing image, full size, cropped to the mat",
+   "mat_racks": [
+    "Bird & Bamboo Brick Red",
+    "Bird & Bamboo Evergreen"
+   ],
+   "racks_note": "Tiffany Nov 17 10:52am",
+   "from_timber": true,
+   "partner": true
+  },
+  {
+   "group": "holiday",
+   "name": "Yuletide",
+   "brand": "Oh My Mahjong",
+   "img": "assets/colorcards/origami/mats/oh-my-mahjong-yuletide.jpg",
+   "why": "Teal ground with green plaid and red ornaments: the back color, dressed for Christmas.",
+   "retired": false,
+   "fym": "www.ohmymahjong.com/yuletide-mat-in-tube",
+   "lowres": false,
+   "holiday": true,
+   "mat_racks": [
+    "Bird & Bamboo Forest Green",
+    "Bird & Bamboo Red"
+   ],
+   "racks_note": "Tiffany Nov 17 10:52am",
+   "from_timber": true,
+   "partner": true
+  },
+  {
+   "group": "holiday",
+   "name": "Winter Jewel",
+   "brand": "Let's Be Besties",
+   "img": "assets/colorcards/origami/leftout/lets-be-besties-winter-jewel.jpg",
+   "why": "A white snowflake on teal: winter in the exact back color.",
+   "retired": false,
+   "fym": "letsbebesties.com/winter-jewel-neoprene-mahjong-mat",
+   "lowres": false,
+   "holiday": true,
+   "her_pick": true,
+   "mat_racks": [
+    "Miss Mahjong Scalloped Iridescent Opal",
+    "Bird & Bamboo Ballet Pink"
+   ],
+   "racks_note": "Tiffany Nov 17 10:52am",
+   "from_timber": true,
+   "partner": true
+  },
+  {
+   "group": "holiday",
+   "name": "Bandana – Holiday Green/Pink accents",
+   "brand": "Bam Bird Boutique",
+   "img": "assets/colorcards/origami/mats/bam-bird-boutique-bandana-holiday-green-pink-accents.jpg",
+   "why": "Bam Bird's green holiday bandana: the bam green, festive without red everywhere.",
+   "retired": false,
+   "fym": "www.bambirdboutique.com/bandana-neoprene-mahjong-mat?v=53345465237813",
+   "lowres": false,
+   "holiday": true,
+   "mat_racks": [
+    "Bird & Bamboo Forest Green",
+    "Bird & Bamboo Magenta"
+   ],
+   "racks_note": "Tiffany Nov 17 10:52am",
+   "short": "Holiday Bandana",
+   "from_timber": true,
+   "partner": true
+  }
+ ]
+}

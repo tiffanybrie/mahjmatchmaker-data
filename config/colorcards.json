@@ -2589,6 +2589,78 @@
    "shop": "Shop Empire State of Mahj · Maison Mahj",
    "shop_m": "Shop Empire State of Mahj · Maison Mahj",
    "draft": "Dec 19 2026 (Main, night queue): colours BY SIGHT from Maison Mahj's listing photos (not measured yet: the listing photos are moody, lit shots); back hex from the app's own set colour. Racks are placeholders for her call; Maison Mahj's own racks are not in the rack catalog."
+  },
+  "origami-azure": {
+   "name": "Origami Azure",
+   "col": "#0a658a",
+   "brand": "Bam Bird Boutique",
+   "sub": "Azure backs with an etched origami crane",
+   "backs": [
+    [
+     "AZURE",
+     "#0a658a",
+     "translucent blue back"
+    ],
+    [
+     "GOLD",
+     "#c9a24a",
+     "etched crane"
+    ],
+    [
+     "IVORY",
+     "#f4efe6",
+     "face layer"
+    ]
+   ],
+   "faces": [
+    [
+     "DEEP TEAL",
+     "#1d5f6b"
+    ],
+    [
+     "COPPER",
+     "#c47a45"
+    ],
+    [
+     "GREEN",
+     "#2e7a52"
+    ],
+    [
+     "PLUM",
+     "#5b2c40"
+    ],
+    [
+     "SEAFOAM",
+     "#87bec2"
+    ]
+   ],
+   "racks": [
+    "Bam Bird Boutique Walnut",
+    "Bam Bird Boutique Teal Wood"
+   ],
+   "rack_imgs": {
+    "Bam Bird Boutique Walnut": "assets/racks/card/bam-bird-boutique-walnut.png",
+    "Bam Bird Boutique Teal Wood": "assets/racks/card/bam-bird-boutique-teal-wood.png"
+   },
+   "tile": "assets/tiles/v92/bam-bird-origami-azure-split.jpg",
+   "tag": [
+    "Deep water + jewel tones",
+    "teal, copper & green faces"
+   ],
+   "mats": [
+    "Deco",
+    "Sparrow in Azure",
+    "Crane & Moon"
+   ],
+   "mat_imgs": {
+    "Deco": "assets/albums/origami-azure/mats/bam-bird-boutique-deco.jpg",
+    "Sparrow in Azure": "assets/albums/origami-azure/mats/let-s-be-besties-sparrow-in-azure.jpg",
+    "Crane & Moon": "assets/colorcards/origami/mats/yolo-mahjong-crane-and-moon.jpg"
+   },
+   "shop": "Shop Origami · Bam Bird Boutique",
+   "shop_m": "Shop Origami · Bam Bird Boutique",
+   "_measured": "Dec 19 2026 (Main): back median rgb(3,96,132) from the FYM split photo right half, shown as the app's #0a658a; faces carried from Origami Timber (same faces).",
+   "_draft": "Dec 19 2026 draft. Racks are a draft (Bam Bird's own, her Nov 26 rule): Walnut for the copper faces + Teal Wood for the backs; Bam Bird also sells a Lucite Azure rack (no card photo yet). No profile_line: hers to approve."
   }
  },
  "_note_oct19_catchup": "Oct 19 catch-up: shangri-la, lilac-soiree, preppy-soiree, spring-love, sunday-tile-set got mat_imgs/rack_imgs and were rendered with the existing style. They use 'tag' (factual). When Tiffany approves the Papaya profile_line style, add profile_line to each set and re-run build.py <key>; nothing else changes."

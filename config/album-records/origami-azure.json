@@ -1,0 +1,52 @@
+{
+ "_about": "Album record (Album Playbook). Started 2026-12-19T22:45-05:00 by Main (night queue). Bam Bird album plan, Project doc 87a: sister of Origami Timber.",
+ "set": "origami-azure",
+ "name": "Origami Azure",
+ "brand": "Bam Bird Boutique",
+ "fym_slug": "bam-bird-boutique-origami",
+ "status": "DRAFT SPEC Dec 19 2026: 41 everyday + 5 holiday. 37 carried from the Origami Timber spec (same faces; her Nov 17 mat-rack rulings follow the mat), 9 azure/teal mats added by sight from a colour shortlist of 130. Waiting: her tile-photo yes and racks yes, then cards + review page + HQ Albums. Calendar slot in doc 87a: week of Jan 11.",
+ "product": {
+  "url": "https://www.bambirdboutique.com/origami-tile-set",
+  "read": "app data 1.25.31 (brand page not re-read tonight)"
+ },
+ "spec": "scripts/albumcard/specs/origami-azure_dec19.json",
+ "leftout": "scripts/albumcard/specs/origami-azure_leftout.json",
+ "tile_photo": {
+  "file": "assets/tiles/v92/bam-bird-origami-azure-split.jpg",
+  "source": "The FYM photo (faces | backs split from Bam Bird listing images), same treatment she approved for Timber Nov 16 ('Yes, it's the right photo for the app and it will get the center crop for the card') and the winds-row inset she approved Nov 21. Never recoloured.",
+  "asked_at": "2026-12-19T22:45-05:00",
+  "approved_at": null,
+  "inset_todo": "cut the Azure inset the same way as assets/tiles/album/inset/origami-timber-winds-2col.jpg"
+ },
+ "colorcard_img": "assets/colorcards/origami-azure/00-origami-azure-mahjong-tiles-color-guide-mobile.jpg",
+ "racks_draft": [
+  "Bam Bird Boutique Walnut",
+  "Bam Bird Boutique Teal Wood"
+ ],
+ "racks_note": "Bam Bird's own racks on a Bam Bird album (her Nov 26 rule). Draft only. Bam Bird also sells Lucite Azure; no card photo yet.",
+ "cover": {
+  "rule": "back colour (Tiffany Dec 19 9:31pm)",
+  "colour": "#0a658a",
+  "files_in": "blue group of the rainbow row"
+ },
+ "discovery": {
+  "shortlist": "colour shortlist of 130 from app data (teal/azure tonal + copper/green/plum faces), judged by sight on contact sheets",
+  "tnt": "not searched yet (Facebook, her Chrome)",
+  "etsy_amazon": "not searched yet"
+ },
+ "dropped_from_timber": [
+  "Origami Midnight Gray (Bam Bird's own Origami mat is hidden in the app now: check stock before launch, it should lead if it is back)",
+  "Mahjong Row & Co. mats (brand on hold)",
+  "wood, rattan and leather browns chosen for the Timber back"
+ ],
+ "owed": [
+  "her yes on the tile photo",
+  "her yes on racks",
+  "Azure inset crop",
+  "mat racks for the 9 new mats (no ruling saved yet)",
+  "full-size photos for low-res picks",
+  "TNT + Etsy/Amazon discovery",
+  "cards, review page, HQ Albums",
+  "dating-profile wording"
+ ]
+}
