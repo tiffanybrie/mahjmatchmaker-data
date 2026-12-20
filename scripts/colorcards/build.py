@@ -131,7 +131,7 @@ def pile_circle(c, S, cx, cy, R0):
 
 def title(d, S, x, y, maxw, start, center=False):
     t = S['name'].upper(); size = start
-    while d.textlength(t, font=alfa(size)) > maxw and size > 60: size -= 2
+    while d.textlength(t, font=alfa(size)) > maxw and size > S.get('title_min', 60): size -= 2  # Dec 19: long set names (Miss Darling Tortoise) may go smaller via title_min
     f = alfa(size); tw = d.textlength(t, font=f); x0 = x - tw / 2 if center else x
     d.text((x0 + 6, y + 6), t, font=f, fill=(255, 255, 255), stroke_width=7, stroke_fill=(255, 255, 255))
     d.text((x0, y), t, font=f, fill=hx(S['col']))
@@ -143,7 +143,7 @@ def rack_panel(c, S, x0, x1, y, rowh=150, fs=20):
     """Rack rows: small brand · colour label, then the rack. Returns y after the last row."""
     d = ImageDraw.Draw(c); w = x1 - x0
     for n in S['racks']:
-        b, col = rack_label(n)
+        b, col = rack_label(n); col = S.get('rack_labels', {}).get(n, col)  # Dec 19: optional short rack caption so a long name stays inside the panel
         d.text((x0 + 2, y), (b.upper() + '  ·  ' if b else ''), font=P('Poppins-Bold.ttf', fs * .8), fill=(160, 120, 140))
         bw = d.textlength((b.upper() + '  ·  ' if b else ''), font=P('Poppins-Bold.ttf', fs * .8))
         d.text((x0 + 2 + bw, y - 3), col, font=P('Poppins-Medium.ttf', fs * 1.15), fill=NAVY)

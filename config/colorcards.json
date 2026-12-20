@@ -2362,6 +2362,87 @@
    "shop": "Shop Tortoise · Bam Bird Boutique",
    "shop_m": "Shop Tortoise · Bam Bird Boutique",
    "racks_note": "Tiffany Dec 18 5:47/5:58/5:59am + 11:09am: Bam Bird Lucite Tortoise racks are the first pick for Classic Tortoise; drop Oh My Mahjong Tortoise Shell; Middle & Main Hawksbill out. Faces, backs and top mats carried from the approved v4 card."
+  },
+  "miss-darling-tortoise": {
+   "name": "Miss Darling Tortoise",
+   "col": "#6b4a38",
+   "brand": "Miss Mahjong",
+   "sub": "Blonde tortoise backs, soft blue-grey layer",
+   "backs": [
+    [
+     "BLONDE TORTOISE",
+     "#8a6f58",
+     "back",
+     "assets/colorcards/miss-darling-tortoise/back-tortoise.jpg"
+    ],
+    [
+     "BLUE-GREY",
+     "#cddbe4",
+     "middle layer"
+    ],
+    [
+     "WHITE",
+     "#f3f3f4",
+     "face layer"
+    ]
+   ],
+   "faces": [
+    [
+     "RED",
+     "#b5393b"
+    ],
+    [
+     "COBALT BLUE",
+     "#3f66a6"
+    ],
+    [
+     "GREEN",
+     "#3f8a52"
+    ],
+    [
+     "BLUSH PEACH",
+     "#f2b29c"
+    ],
+    [
+     "SAGE GREY",
+     "#9bafb2"
+    ],
+    [
+     "BROWN",
+     "#7d5843"
+    ]
+   ],
+   "racks": [
+    "Miss Mahjong Blonde Tortoise and Brass Acrylic",
+    "Miss Mahjong Cornflower Blue Scalloped"
+   ],
+   "rack_imgs": {
+    "Miss Mahjong Blonde Tortoise and Brass Acrylic": "assets/racks/card/miss-mahjong-blonde-tortoise--brass.png",
+    "Miss Mahjong Cornflower Blue Scalloped": "assets/racks/card/miss-mahjong-cornflower-blue-scalloped.png"
+   },
+   "tile": "assets/tiles/album/miss-darling-tortoise.jpg",
+   "tag": [
+    "Bows, ginger jars and a joker in sunglasses",
+    "blonde tortoise backs, blue-grey layer"
+   ],
+   "mats": [
+    "China Cabinet",
+    "Bow Tied",
+    "Blackwatch Plaid"
+   ],
+   "mat_imgs": {
+    "China Cabinet": "assets/mats/gallery/miss-mahjong--china-cabinet.webp",
+    "Bow Tied": "assets/mats/gallery/miss-mahjong--bow-tied.webp",
+    "Blackwatch Plaid": "assets/mats/gallery/miss-mahjong--blackwatch-plaid.webp"
+   },
+   "shop": "Shop Miss Darling Tortoise · Miss Mahjong",
+   "shop_m": "Shop Miss Darling Tortoise · Miss Mahjong",
+   "draft": "Dec 19 2026 (Main, night queue): colours read from Miss Mahjong's own listing photos (assets/launches/miss-mahjong-miss-darling-tortoise/, 5 photos); back + layer named in the brand's words ('blonde tortoise backs', 'soft blue-grey middle layer'). Face colours by sight + sampled. Top 3 = the first three of the brand's own 'Looks lovely with' list, a placeholder until the by-sight pass.",
+   "racks_note": "Dec 19 draft: Miss Mahjong tiles are large (20in racks), so both tile racks are Miss Mahjong's own: Blonde Tortoise and Brass (the back) + Cornflower Blue Scalloped (the cobalt in the faces). Her call.",
+   "title_min": 40,
+   "rack_labels": {
+    "Miss Mahjong Blonde Tortoise and Brass Acrylic": "Blonde Tortoise & Brass"
+   }
   }
  },
  "_note_oct19_catchup": "Oct 19 catch-up: shangri-la, lilac-soiree, preppy-soiree, spring-love, sunday-tile-set got mat_imgs/rack_imgs and were rendered with the existing style. They use 'tag' (factual). When Tiffany approves the Papaya profile_line style, add profile_line to each set and re-run build.py <key>; nothing else changes."

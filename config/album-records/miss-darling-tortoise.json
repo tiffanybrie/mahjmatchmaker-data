@@ -1,0 +1,63 @@
+{
+ "_about": "Album record (Album Playbook). Started Sat Dec 19 2026 ~10:20pm ET by Main (night queue), steps 0-2.",
+ "set": "miss-darling-tortoise",
+ "name": "Miss Darling Tortoise",
+ "brand": "Miss Mahjong",
+ "fym_slug": "miss-miss-darling-tortoise",
+ "status": "STARTED Dec 19 2026: record, tile photo candidate, colour card draft. Next: her yes on the tile photo, catalog refresh + pull, by-sight, about 40 matches (Etsy and Amazon considered), cards, review page + HQ Albums.",
+ "product": {
+  "url": "https://missmahjong.com/products/miss-darling-mahjong-tile-set-tortoise",
+  "title": "Miss Darling: Mahjong Tile Set - Tortoise",
+  "read": "2026-12-19",
+  "brand_words": "Miss Darling, warmed up... every face design just as it was, now painted in rich, warm colors. A soft blue-grey middle layer... The blonde tortoise backs",
+  "brand_looks_lovely_with": [
+   "China Cabinet",
+   "Bow Tied",
+   "Blackwatch Plaid",
+   "Deep Green Garden Party",
+   "Powder Blue Garden Party",
+   "Giverny"
+  ]
+ },
+ "pair_mat": null,
+ "tile_photo": {
+  "file": "assets/tiles/album/miss-darling-tortoise.jpg",
+  "source": "assets/launches/miss-mahjong-miss-darling-tortoise/01.jpg (Miss Mahjong listing photo 1: faces and backs laid flat; no packaging)",
+  "pile_shot": false,
+  "basis": "The listing has no pile shot; photo 1 shows faces, backs and the layer together. Nothing recoloured.",
+  "asked_at": null,
+  "approved_at": null,
+  "candidates": [
+   "01.jpg faces + backs flat lay",
+   "02.png stacked on blocks",
+   "04.png on Pistachio racks",
+   "05.png on Peony racks"
+  ]
+ },
+ "colorcard_img": "assets/colorcards/miss-darling-tortoise/00-miss-darling-tortoise-mahjong-tiles-color-guide-mobile.jpg",
+ "colorcard_draft": {
+  "at": "2026-12-19T22:25:00-05:00",
+  "by": "Main",
+  "source": "brand listing photos + brand wording; faces sampled and by sight",
+  "note": "Back = blonde tortoise (clipped from photo 1); middle layer soft blue-grey; faces red, cobalt blue, green, blush peach, sage grey, brown."
+ },
+ "racks_draft": [
+  "Miss Mahjong Blonde Tortoise and Brass Acrylic",
+  "Miss Mahjong Cornflower Blue Scalloped"
+ ],
+ "racks_note": "Miss Mahjong tiles are large: 20in racks only (her rule). Both drafts are Miss Mahjong's own.",
+ "cover": {
+  "rule": "back colour / clipped back texture (Tiffany Dec 19 9:31pm)",
+  "texture": "assets/covers/backs/miss-darling-blonde-tortoise.jpg",
+  "files_in": "brown group of the rainbow row"
+ },
+ "owed": [
+  "[0] her yes on the tile photo",
+  "[1] FYM walls check (set is in the app as miss-miss-darling-tortoise; the Dec 18 wall patch for this set was one of the 5 bad ones: confirm it was fixed)",
+  "[3] Facebook research (her Chrome)",
+  "[3b] discovery incl. Etsy + Amazon",
+  "[4] catalog_refresh + pull",
+  "[5] by-sight, about 40",
+  "cards, review page, HQ Albums"
+ ]
+}
