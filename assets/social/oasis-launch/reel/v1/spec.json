@@ -1,0 +1,30 @@
+{
+ "set": "oasis",
+ "out": "assets/social/oasis-launch/reel/v1/",
+ "bpm": 80,
+ "title": "Oasis",
+ "photos": [
+  {
+   "img": "assets/launches/oasis-tiles/05-Tile_Oasis_f.jpg",
+   "label": "Meet Oasis",
+   "headline": "A rare gem",
+   "line": "Swirled jade backs with teal and pink layers",
+   "band": "#6ec29e",
+   "ink": "#104344",
+   "d": 4.0
+  },
+  {
+   "img": "assets/launches/oasis-tiles/03-Tile_Oasis_c.jpg",
+   "label": "Her type",
+   "headline": "Greens and blushing pinks",
+   "line": "Plenty of fish in the pond",
+   "band": "#de98b8",
+   "ink": "#104344",
+   "d": 4.0
+  }
+ ],
+ "fym": [
+  "assets/social/oasis-launch/r1/fym-starling-pink-quartz.png"
+ ],
+ "page_top": 345
+}

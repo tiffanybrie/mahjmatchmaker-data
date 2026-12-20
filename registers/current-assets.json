@@ -654,20 +654,22 @@
   },
   "oasis": {
    "slug": "oasis",
-   "needs": [
-    "no uniform 4:5 cover: build one (scripts/covers/uniform_covers.py; old source photo under assets/_retired/covers/albums)"
-   ],
-   "cover": null,
-   "cover_style": "missing",
-   "reel_cover_tall": null,
-   "album": null,
-   "album_url": null,
-   "card_style": "no-album",
-   "card_counts": {},
-   "brand": null,
+   "needs": [],
+   "cover": "assets/covers/albums/00-oasis-mahjong-tiles-cover.jpg",
+   "cover_style": "current",
+   "reel_cover_tall": "assets/social/oasis-launch/reel/cover.jpg",
+   "album": "oasis-mahjong-tile-matches",
+   "album_url": "https://www.mahjmatchmaker.com/oasis-mahjong-tile-matches",
+   "card_style": "current",
+   "card_counts": {
+    "current": 48
+   },
+   "brand": "Oh My Mahjong",
    "brand_page": null,
    "collab": null,
-   "code_applies": true
+   "code_applies": true,
+   "cover_style_why": "override Dec 20 (Main): album live Dec 19 9:34pm with this cover; the tall reel cover is the Oasis launch kit cover",
+   "reel_cover_tall_style": "current"
   },
   "origami-timber": {
    "slug": "origami-timber",

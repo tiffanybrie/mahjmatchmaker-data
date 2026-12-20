@@ -97,7 +97,7 @@ for i, p in enumerate(PH):
 <div style="position:absolute;left:0;right:0;top:0;height:556px;background:{band}"></div>
 <div class="tx" style="top:176px">{label(p['label'], ink) if p.get('label') else ''}<div class="h a" style="color:{ink};font-size:70px;line-height:1.06;margin-top:22px">{p['headline']}</div>
 <div class="q a" style="color:{ink};margin-top:18px;font-size:44px">{p.get('line', '')}</div></div></div>''')
-PGW, PGH, PGX, PGY = 960, 1240, 60, 300
+PGW, PGH, PGX, PGY = 960, 1240, 60, int(SPEC.get("page_top", 300))   # page_top: Dec 20 preflight feed-crop fix (keep the page below y320)
 def page(img, cap, i):
     return (f'<div class="pg" style="position:absolute;left:0;top:0;width:{PGW}px;height:{PGH}px;border-radius:26px;background:#fff;transform-origin:0 50%;backface-visibility:hidden;'
             f'box-shadow:0 26px 60px rgba(40,50,80,.20),0 4px 12px rgba(40,50,80,.10);z-index:{100 - i}">'
