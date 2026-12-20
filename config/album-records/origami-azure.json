@@ -16,7 +16,7 @@
   "source": "The FYM photo (faces | backs split from Bam Bird listing images), same treatment she approved for Timber Nov 16 ('Yes, it's the right photo for the app and it will get the center crop for the card') and the winds-row inset she approved Nov 21. Never recoloured.",
   "asked_at": "2026-12-19T22:45-05:00",
   "approved_at": null,
-  "inset_todo": "cut the Azure inset the same way as assets/tiles/album/inset/origami-timber-winds-2col.jpg"
+  "inset": "assets/tiles/album/inset/origami-azure-winds-2col.jpg"
  },
  "colorcard_img": "assets/colorcards/origami-azure/00-origami-azure-mahjong-tiles-color-guide-mobile.jpg",
  "racks_draft": [
@@ -27,7 +27,8 @@
  "cover": {
   "rule": "back colour (Tiffany Dec 19 9:31pm)",
   "colour": "#0a658a",
-  "files_in": "blue group of the rainbow row"
+  "files_in": "blue group of the rainbow row",
+  "draft": "assets/covers/drafts-dec19/origami-azure-cover.jpg"
  },
  "discovery": {
   "shortlist": "colour shortlist of 130 from app data (teal/azure tonal + copper/green/plum faces), judged by sight on contact sheets",
@@ -42,7 +43,6 @@
  "owed": [
   "her yes on the tile photo",
   "her yes on racks",
-  "Azure inset crop",
   "mat racks for the 9 new mats (no ruling saved yet)",
   "full-size photos for low-res picks",
   "TNT + Etsy/Amazon discovery",

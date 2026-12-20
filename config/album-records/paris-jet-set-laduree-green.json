@@ -16,14 +16,15 @@
  "spec": "scripts/albumcard/specs/paris-jet-set-laduree-green_dec19.json",
  "leftout": "scripts/albumcard/specs/paris-jet-set-laduree-green_leftout.json",
  "tile_photo": {
-  "file": null,
+  "file": "assets/tiles/album/paris-jet-set-laduree-green.jpg",
   "candidates": [
    "assets/launches/noli-june-paris-jet-set/grn/02.jpg (all faces flat in the brand's acrylic case; needs a clean crop to the tiles)",
    "assets/launches/noli-june-paris-jet-set/grn/01.jpg (lifestyle)"
   ],
   "note": "The listing has only lifestyle photos; photo 02 is the one that shows every face. The app's own tile photo is site-app auto12528. No pile shot.",
   "asked_at": "2026-12-19T22:47-05:00",
-  "approved_at": null
+  "approved_at": null,
+  "candidate_cut": "Dec 19: listing photo 02 cropped to the tiles inside the case (green one straightened); nothing recoloured"
  },
  "colours_by_sight": {
   "back": [
@@ -50,9 +51,10 @@
  "owed": [
   "her yes on the tile photo",
   "racks",
-  "colour card",
   "discovery (TNT, Etsy, Amazon)",
   "full-size photos",
-  "cards, review page, HQ Albums"
- ]
+  "cards, review page, HQ Albums",
+  "racks on the colour card (panel is empty until she picks)"
+ ],
+ "colorcard_img": "assets/colorcards/paris-jet-set-laduree-green/00-paris-jet-set-laduree-green-mahjong-tiles-color-guide-mobile.jpg"
 }

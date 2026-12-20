@@ -2661,6 +2661,132 @@
    "shop_m": "Shop Origami · Bam Bird Boutique",
    "_measured": "Dec 19 2026 (Main): back median rgb(3,96,132) from the FYM split photo right half, shown as the app's #0a658a; faces carried from Origami Timber (same faces).",
    "_draft": "Dec 19 2026 draft. Racks are a draft (Bam Bird's own, her Nov 26 rule): Walnut for the copper faces + Teal Wood for the backs; Bam Bird also sells a Lucite Azure rack (no card photo yet). No profile_line: hers to approve."
+  },
+  "paris-jet-set-french-lavender": {
+   "name": "Paris Jet Set French Lavender",
+   "col": "#6a4fa8",
+   "brand": "Noli June",
+   "sub": "Paris in pastel: lamp posts, macarons and tulips",
+   "backs": [
+    [
+     "FRENCH LAVENDER",
+     "#d2c7f0",
+     "solid pastel tile"
+    ]
+   ],
+   "faces": [
+    [
+     "HOT PINK",
+     "#d83690"
+    ],
+    [
+     "RED",
+     "#c50b2c"
+    ],
+    [
+     "GREEN",
+     "#267574"
+    ],
+    [
+     "YELLOW",
+     "#e7db6a"
+    ],
+    [
+     "PURPLE",
+     "#552d85"
+    ],
+    [
+     "MACARON BLUE",
+     "#9fc4e8"
+    ]
+   ],
+   "racks": [],
+   "rack_imgs": {},
+   "tile": "assets/tiles/album/paris-jet-set-french-lavender.jpg",
+   "tag": [
+    "Pastel Paris",
+    "pink, red, green & yellow faces"
+   ],
+   "mats": [
+    "Soirée at Sue's",
+    "Peony Floral Garden Lavender Purple and Ivory",
+    "Danay"
+   ],
+   "mat_imgs": {
+    "Soirée at Sue's": "assets/albums/paris-jet-set-french-lavender/mats/noli-june-soir-e-at-sue-s.jpg",
+    "Peony Floral Garden Lavender Purple and Ivory": "assets/albums/paris-jet-set-french-lavender/mats/sweet-jojo-mahjong-peony-floral-garden-lavender-purple-and-ivory.jpg",
+    "Danay": "assets/albums/paris-jet-set-french-lavender/mats/bird-bamboo-danay.jpg"
+   },
+   "mat_labels": {
+    "Peony Floral Garden Lavender Purple and Ivory": "Peony Floral Garden"
+   },
+   "title_min": 36,
+   "shop": "Shop Paris Jet Set · Noli June",
+   "shop_m": "Shop Paris Jet Set · Noli June",
+   "_draft": "Dec 19 2026 draft (Main). Colours measured from the cropped listing photo 02. No racks: Noli June has none in the app; hers to pick. Tile photo not yet approved."
+  },
+  "paris-jet-set-laduree-green": {
+   "name": "Paris Jet Set Ladurée Green",
+   "col": "#2f7d68",
+   "brand": "Noli June",
+   "sub": "Paris in pastel: lamp posts, macarons and tulips",
+   "backs": [
+    [
+     "LADURÉE GREEN",
+     "#a5d2bc",
+     "solid pastel tile"
+    ]
+   ],
+   "faces": [
+    [
+     "HOT PINK",
+     "#d83690"
+    ],
+    [
+     "RED",
+     "#c50b2c"
+    ],
+    [
+     "GREEN",
+     "#267574"
+    ],
+    [
+     "YELLOW",
+     "#e7db6a"
+    ],
+    [
+     "PURPLE",
+     "#552d85"
+    ],
+    [
+     "MACARON BLUE",
+     "#9fc4e8"
+    ]
+   ],
+   "racks": [],
+   "rack_imgs": {},
+   "tile": "assets/tiles/album/paris-jet-set-laduree-green.jpg",
+   "tag": [
+    "Pastel Paris",
+    "pink, red, green & yellow faces"
+   ],
+   "mats": [
+    "Soirée at Sue's",
+    "Sage Green Crocodile Print",
+    "Chinoiserie Songbird"
+   ],
+   "mat_imgs": {
+    "Soirée at Sue's": "assets/albums/paris-jet-set-laduree-green/mats/noli-june-soir-e-at-sue-s.jpg",
+    "Sage Green Crocodile Print": "assets/albums/paris-jet-set-laduree-green/mats/yolo-mahjong-sage-green-crocodile-print.jpg",
+    "Chinoiserie Songbird": "assets/albums/paris-jet-set-laduree-green/mats/mahj-vine-chinoiserie-songbird.jpg"
+   },
+   "mat_labels": {
+    "Sage Green Crocodile Print": "Sage Green Crocodile"
+   },
+   "title_min": 36,
+   "shop": "Shop Paris Jet Set · Noli June",
+   "shop_m": "Shop Paris Jet Set · Noli June",
+   "_draft": "Dec 19 2026 draft (Main). Colours measured from the cropped listing photo 02. No racks: Noli June has none in the app; hers to pick. Tile photo not yet approved."
   }
  },
  "_note_oct19_catchup": "Oct 19 catch-up: shangri-la, lilac-soiree, preppy-soiree, spring-love, sunday-tile-set got mat_imgs/rack_imgs and were rendered with the existing style. They use 'tag' (factual). When Tiffany approves the Papaya profile_line style, add profile_line to each set and re-run build.py <key>; nothing else changes."
