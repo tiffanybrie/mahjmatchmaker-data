@@ -2957,6 +2957,140 @@
    "shop": "Shop East Meets West · Bam Bird Boutique",
    "shop_m": "Shop East Meets West · Bam Bird Boutique",
    "_draft": "Dec 19 2026 draft (Main). Racks shown: Bam Bird Indigo + Slate Blue wood (have card photos). Hers to pick."
+  },
+  "boots-and-bubbles-pink-swirl": {
+   "name": "Boots & Bubbles Pink Swirl",
+   "col": "#b0126f",
+   "brand": "Bam Bird Boutique",
+   "sub": "Magenta swirl backs, boots on the jokers",
+   "title_min": 36,
+   "backs": [
+    [
+     "PINK SWIRL",
+     "#a60a6a",
+     "marbled back",
+     "assets/covers/backs/boots-bubbles-pink-swirl.jpg"
+    ],
+    [
+     "IVORY",
+     "#f4efe6",
+     "face layer"
+    ]
+   ],
+   "faces": [
+    [
+     "COBALT",
+     "#3f5fc4"
+    ],
+    [
+     "GREEN",
+     "#4f8a70"
+    ],
+    [
+     "PINK",
+     "#d9569c"
+    ],
+    [
+     "TEAL",
+     "#3b9b94"
+    ],
+    [
+     "LAVENDER",
+     "#a79bd6"
+    ]
+   ],
+   "racks": [
+    "Bam Bird Boutique Mulberry Wood",
+    "Bam Bird Boutique Teal Wood"
+   ],
+   "rack_imgs": {
+    "Bam Bird Boutique Mulberry Wood": "assets/racks/card/bam-bird-boutique-mulberry-wood.png",
+    "Bam Bird Boutique Teal Wood": "assets/racks/card/bam-bird-boutique-teal-wood.png"
+   },
+   "tile": "assets/tiles/album/boots-and-bubbles-pink-swirl-split.jpg",
+   "tag": [
+    "Hot pink swirl + cool brights",
+    "blue, green & pink faces"
+   ],
+   "mats": [
+    "Boots & Bubbles – Green",
+    "The Paradise - Passion Pink",
+    "Peony Sociale"
+   ],
+   "mat_imgs": {
+    "Boots & Bubbles – Green": "assets/albums/boots-and-bubbles-pink-swirl/mats/bam-bird-boutique-boots-bubbles-green.jpg",
+    "The Paradise - Passion Pink": "assets/albums/boots-and-bubbles-pink-swirl/mats/bird-bamboo-the-paradise-passion-pink.jpg",
+    "Peony Sociale": "assets/albums/boots-and-bubbles-pink-swirl/mats/mahjong-register-peony-sociale.jpg"
+   },
+   "mat_labels": {
+    "Boots & Bubbles – Green": "Boots & Bubbles Green",
+    "The Paradise - Passion Pink": "Paradise Passion"
+   },
+   "shop": "Shop Boots & Bubbles · Bam Bird Boutique",
+   "shop_m": "Shop Boots & Bubbles · Bam Bird Boutique",
+   "_draft": "Dec 19 2026 draft (Main). Racks shown: Mulberry Wood + Teal Wood (have card photos); Pink Wood has none yet. Hers to pick."
+  },
+  "classic-rose": {
+   "name": "Classic Rose",
+   "col": "#c96a78",
+   "brand": "Bam Bird Boutique",
+   "sub": "Blush rose backs with an etched flower",
+   "backs": [
+    [
+     "ROSE",
+     "#efcbc2",
+     "blush back"
+    ],
+    [
+     "IVORY",
+     "#f4efe6",
+     "face layer"
+    ]
+   ],
+   "faces": [
+    [
+     "LAVENDER",
+     "#9c8fd0"
+    ],
+    [
+     "AQUA",
+     "#9fd0d6"
+    ],
+    [
+     "PINK",
+     "#d35780"
+    ],
+    [
+     "PERIWINKLE",
+     "#a5b4d9"
+    ]
+   ],
+   "racks": [
+    "Bam Bird Boutique Dusty Lilac Wood",
+    "Bam Bird Boutique Slate Blue"
+   ],
+   "rack_imgs": {
+    "Bam Bird Boutique Dusty Lilac Wood": "assets/racks/card/bam-bird-boutique-dusty-lilac-wood.png",
+    "Bam Bird Boutique Slate Blue": "assets/racks/card/bam-bird-boutique-slate-blue.png"
+   },
+   "tile": "assets/tiles/album/classic-rose-split.jpg",
+   "tag": [
+    "Blush + soft pastels",
+    "lavender, aqua & pink faces"
+   ],
+   "mats": [
+    "The Pink Classic",
+    "Classic Lavender",
+    "Mahj Ever After"
+   ],
+   "mat_imgs": {
+    "The Pink Classic": "assets/albums/classic-rose/mats/bam-bird-boutique-the-pink-classic.jpg",
+    "Classic Lavender": "assets/albums/classic-rose/mats/bam-bird-boutique-classic-lavender.jpg",
+    "Mahj Ever After": "assets/albums/classic-rose/mats/anders-ruff-mahj-ever-after.jpg"
+   },
+   "shop": "Shop Classic · Bam Bird Boutique",
+   "shop_m": "Shop Classic · Bam Bird Boutique",
+   "_draft": "Dec 19 2026 draft (Main). Racks shown are a draft; hers to pick."
   }
  },
  "_note_oct19_catchup": "Oct 19 catch-up: shangri-la, lilac-soiree, preppy-soiree, spring-love, sunday-tile-set got mat_imgs/rack_imgs and were rendered with the existing style. They use 'tag' (factual). When Tiffany approves the Papaya profile_line style, add profile_line to each set and re-run build.py <key>; nothing else changes."

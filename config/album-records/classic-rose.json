@@ -1,0 +1,49 @@
+{
+ "_about": "Album record (Album Playbook). Started 2026-12-19T23:15-05:00 by Main (night queue).",
+ "set": "classic-rose",
+ "name": "Classic Rose",
+ "brand": "Bam Bird Boutique",
+ "fym_slug": "bam-bird-boutique-classic-mahjong-tile-set",
+ "status": "DRAFT SPEC Dec 19 2026: 38 everyday + 4 holiday by sight from a colour shortlist of 100. Waiting: her tile-photo yes, racks, discovery (TNT, Etsy, Amazon), then cards + review page + HQ Albums.",
+ "spec": "scripts/albumcard/specs/classic-rose_dec19.json",
+ "leftout": "scripts/albumcard/specs/classic-rose_leftout.json",
+ "tile_photo": {
+  "file": "assets/tiles/album/classic-rose-split.jpg",
+  "source": "The FYM photo (faces | backs split). Never recoloured.",
+  "asked_at": "2026-12-19T23:15-05:00"
+ },
+ "colours_by_sight": {
+  "back": [
+   "#efcbc2",
+   "blush rose with a small etched flower"
+  ],
+  "faces": [
+   "lavender",
+   "aqua",
+   "pink red",
+   "periwinkle"
+  ]
+ },
+ "racks_draft": [
+  "Bam Bird Boutique Dusty Lilac Wood",
+  "Bam Bird Boutique Slate Blue"
+ ],
+ "racks_note": "Bam Bird's own racks (her Nov 26 rule). Draft only.",
+ "cover": {
+  "rule": "back colour (Tiffany Dec 19 9:31pm); light back, so dark ink",
+  "colour": "#efcbc2",
+  "files_in": "pink group of the rainbow row",
+  "draft": "assets/covers/drafts-dec19/classic-rose-cover.jpg"
+ },
+ "sisters": [
+  "classic-lavender",
+  "classic-teal"
+ ],
+ "owed": [
+  "her yes on the tile photo",
+  "racks",
+  "discovery",
+  "cards, review page, HQ Albums"
+ ],
+ "colorcard_img": "assets/colorcards/classic-rose/00-classic-rose-mahjong-tiles-color-guide-mobile.jpg"
+}

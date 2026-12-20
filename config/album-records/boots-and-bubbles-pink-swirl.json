@@ -1,0 +1,46 @@
+{
+ "_about": "Album record (Album Playbook). Started 2026-12-19T23:14-05:00 by Main (night queue).",
+ "set": "boots-and-bubbles-pink-swirl",
+ "name": "Boots & Bubbles Pink Swirl",
+ "brand": "Bam Bird Boutique",
+ "fym_slug": "bam-bird-boutique-boots-and-bubbles-pink-swirl",
+ "status": "DRAFT SPEC Dec 19 2026: 35 everyday + 3 holiday by sight from a colour shortlist of 96. Waiting: her tile-photo yes, racks, discovery (TNT, Etsy, Amazon), then cards + review page + HQ Albums.",
+ "spec": "scripts/albumcard/specs/boots-and-bubbles-pink-swirl_dec19.json",
+ "leftout": "scripts/albumcard/specs/boots-and-bubbles-pink-swirl_leftout.json",
+ "tile_photo": {
+  "file": "assets/tiles/album/boots-and-bubbles-pink-swirl-split.jpg",
+  "source": "The FYM photo (faces | backs split). Never recoloured.",
+  "asked_at": "2026-12-19T23:14-05:00"
+ },
+ "colours_by_sight": {
+  "back": [
+   "#a60a6a",
+   "magenta and white marbled swirl"
+  ],
+  "faces": [
+   "cobalt blue",
+   "green",
+   "pink",
+   "teal",
+   "lavender"
+  ]
+ },
+ "racks_draft": [
+  "Bam Bird Boutique Mulberry Wood",
+  "Bam Bird Boutique Teal Wood"
+ ],
+ "racks_note": "Bam Bird's own racks (her Nov 26 rule). Draft only.",
+ "cover": {
+  "rule": "textured back: clip the swirl itself from the tile photo (Tiffany Dec 19 9:31pm)",
+  "files_in": "pink group of the rainbow row",
+  "draft": "assets/covers/drafts-dec19/boots-and-bubbles-pink-swirl-cover.jpg"
+ },
+ "sister": "boots-and-bubbles-blue-swirl",
+ "owed": [
+  "her yes on the tile photo",
+  "racks",
+  "discovery",
+  "cards, review page, HQ Albums"
+ ],
+ "colorcard_img": "assets/colorcards/boots-and-bubbles-pink-swirl/00-boots-and-bubbles-pink-swirl-mahjong-tiles-color-guide-mobile.jpg"
+}
