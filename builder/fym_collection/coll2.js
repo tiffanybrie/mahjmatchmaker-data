@@ -1,5 +1,5 @@
 /*COLL2 My collection slice 2 (Tiffany Dec 19 5:26pm, docs/FOR-REBUILD.md): "Not in our catalog? Add your own." Photo (camera or
-  library), crop, name, category, optional brand; colours read from the photo with the catalog's colour families (port of
+  library), crop, name, category, optional brand; colors read from the photo with the catalog's color families (port of
   builder/fym_fix_nov07/tilerank_v118.py family() + score); the item then joins the app's own tables (M / R / D.sets + T, IMG, MC,
   Table view) so every view and the matching treat it like a catalog item. Private: photos live in this browser (IndexedDB),
   nothing is uploaded, no moderation queue.*/
@@ -13,7 +13,7 @@ const tx=(mode,f)=>db().then(d=>new Promise((res,rej)=>{const t=d.transaction(ST
 const idbAll=()=>tx('readonly',s=>s.getAll()).catch(()=>Object.values(MEMDB));
 const idbPut=o=>tx('readwrite',s=>s.put(o)).catch(()=>{MEMDB[o.id]=o;window.MINE_MEM=1;});
 const idbDel=id=>tx('readwrite',s=>s.delete(id)).catch(()=>{delete MEMDB[id];});
-/* ---------- colour: the catalog's families + swatches ---------- */
+/* ---------- color: the catalog's families + swatches ---------- */
 function lab3(r,g,b){[r,g,b]=[r,g,b].map(v=>{v/=255;return v>.04045?Math.pow((v+.055)/1.055,2.4):v/12.92;});let x=(r*.4124+g*.3576+b*.1805)/.95047,y=r*.2126+g*.7152+b*.0722,z=(r*.0193+g*.1192+b*.9505)/1.08883;const f=t=>t>.008856?Math.cbrt(t):7.787*t+16/116;x=f(x);y=f(y);z=f(z);return [116*y-16,500*(x-y),200*(y-z)];}
 const hexL=h=>lab3(parseInt(h.slice(1,3),16),parseInt(h.slice(3,5),16),parseInt(h.slice(5,7),16));
 const ceff=L=>Math.hypot(L[1],L[2])*(1+Math.min(1,Math.max(0,(45-L[0])/45))*.6);
@@ -70,7 +70,7 @@ function rankFor(s){/* mats for the user's tiles: every catalog mat scored like 
  const st=setM(s),O=D.order,out=[];for(let i=0;i<O.length;i++){const m=matM(O[i]);if(!m)continue;out.push([score(st,m),i]);}out.sort((a,b)=>b[0]-a[0]);return out.map(x=>x[1]);}
 const mineMats=()=>Object.values(MINE.items).filter(o=>o.k==='m'&&M['u:'+o.id]).map(o=>'u:'+o.id);
 window.MINEM=mineMats;
-/* catalog mat decks: the user's own mats join where they fit (front when the colour score is good, else after 30) */
+/* catalog mat decks: the user's own mats join where they fit (front when the color score is good, else after 30) */
 function withMine(L,s){const mm=mineMats();if(!mm.length||!s)return L;const sc=mm.map(id=>[id,score(setM(s),matM(id))]);const top=sc.filter(x=>x[1]>=.4).sort((a,b)=>b[1]-a[1]).map(x=>x[0]),rest=sc.filter(x=>x[1]<.4).map(x=>x[0]);const b=L.filter(id=>!mm.includes(id));return [...top,...b.slice(0,30),...rest,...b.slice(30)];}
 {const _p=matPool;matPool=function(){return withMine(_p(),set());};}
 {const _c=colorPool;colorPool=function(){return withMine(_c(),set());};}
@@ -118,11 +118,11 @@ function warp(max){const q=AD.q,src=AD.img,W=src.width,H=src.height;const sd=src
   for(let k=0;k<3;k++)od[o+k]=(sd[p+k]*(1-fx)+sd[p+4+k]*fx)*(1-fy)+(sd[p2+k]*(1-fx)+sd[p2+4+k]*fx)*fy;od[o+3]=255;}}
  cx.putImageData(out,0,0);return c;}
 function cropCanvas(max){if(AD.k==='m'&&AD.q)return warp(max);const r=AD.rect,s=Math.min(1,max/Math.max(r.w,r.h)),c=document.createElement('canvas');c.width=Math.max(1,Math.round(r.w*s));c.height=Math.max(1,Math.round(r.h*s));c.getContext('2d').drawImage(AD.img,r.x,r.y,r.w,r.h,0,0,c.width,c.height);return c;}
-function swHTML(){return AD.ms?`<small>${AD.fix?'Your colours':'Look right? Tap a colour to fix it.'}</small><span>${AD.ms.slice(0,6).map((z,i)=>`<label class="mswb" title="${z[0]}"><i style="background:${z[0]}"></i><input type="color" value="${z[0]}" data-msw="${i}" aria-label="Colour ${i+1}"></label>`).join('')}</span>`:'';}
-function readColours(){if(AD.fix&&AD.ms){const sw=document.getElementById('msw');if(sw)sw.innerHTML=swHTML();return;}try{AD.ms=palette(cropCanvas(240));}catch(e){AD.ms=null;}const sw=document.getElementById('msw');if(sw&&AD.ms)sw.innerHTML=swHTML();}
+function swHTML(){return AD.ms?`<small>${AD.fix?'Your colors':'Look right? Tap a color to fix it.'}</small><span>${AD.ms.slice(0,6).map((z,i)=>`<label class="mswb" title="${z[0]}"><i style="background:${z[0]}"></i><input type="color" value="${z[0]}" data-msw="${i}" aria-label="Color ${i+1}"></label>`).join('')}</span>`:'';}
+function readColors(){if(AD.fix&&AD.ms){const sw=document.getElementById('msw');if(sw)sw.innerHTML=swHTML();return;}try{AD.ms=palette(cropCanvas(240));}catch(e){AD.ms=null;}const sw=document.getElementById('msw');if(sw&&AD.ms)sw.innerHTML=swHTML();}
 function loadFile(f){AD.err='';if(!f)return;if(!/^image\//.test(f.type||'image/')){AD.err='That file isn’t a photo.';openAdd();return;}if(f.size>30e6){AD.err='That photo is too big (over 30 MB). Try a smaller one.';openAdd();return;}
  const u=URL.createObjectURL(f),im=new Image();im.onload=()=>{const big=Math.max(im.width,im.height),s=Math.min(1,2000/big),c=document.createElement('canvas');c.width=Math.round(im.width*s);c.height=Math.round(im.height*s);c.getContext('2d').drawImage(im,0,0,c.width,c.height);URL.revokeObjectURL(u);
-  AD.img=c;AD.rect=defRect(c.width,c.height,AD.k);AD.q=quadOf(AD.rect);AD.fix=0;keepForm();openAdd();readColours();};im.onerror=()=>{URL.revokeObjectURL(u);AD.err='We couldn’t open that photo. Try a JPG or PNG.';openAdd();};im.src=u;}
+  AD.img=c;AD.rect=defRect(c.width,c.height,AD.k);AD.q=quadOf(AD.rect);AD.fix=0;keepForm();openAdd();readColors();};im.onerror=()=>{URL.revokeObjectURL(u);AD.err='We couldn’t open that photo. Try a JPG or PNG.';openAdd();};im.src=u;}
 /* crop drag */
 let drag=null;const ptr=e=>{const cv=document.getElementById('mcv'),b=cv.getBoundingClientRect(),t=e.touches?e.touches[0]:e;return [(t.clientX-b.left)*(cv.width/b.width)/AD.sc,(t.clientY-b.top)*(cv.height/b.height)/AD.sc];};
 document.addEventListener('pointerdown',e=>{if(!(e.target&&e.target.id==='mcv'))return;e.preventDefault();const [x,y]=ptr(e),r=AD.rect,tol=22/AD.sc;
@@ -134,12 +134,12 @@ document.addEventListener('pointermove',e=>{if(!drag)return;e.preventDefault();c
  if(drag.m==='move'){r.x=Math.max(0,Math.min(W-o.w,o.x+dx));r.y=Math.max(0,Math.min(H-o.h,o.y+dy));}
  else{if(drag.m.includes('w')){r.x=Math.max(0,Math.min(o.x+o.w-mn,o.x+dx));r.w=o.x+o.w-r.x;}if(drag.m.includes('e')){r.w=Math.max(mn,Math.min(W-o.x,o.w+dx));}if(drag.m.includes('n')){r.y=Math.max(0,Math.min(o.y+o.h-mn,o.y+dy));r.h=o.y+o.h-r.y;}if(drag.m.includes('s')){r.h=Math.max(mn,Math.min(H-o.y,o.h+dy));}}
  AD.rect=r;drawCrop();},true);
-document.addEventListener('pointerup',()=>{if(drag){drag=null;AD.fix=0;readColours();}},true);
+document.addEventListener('pointerup',()=>{if(drag){drag=null;AD.fix=0;readColors();}},true);
 function inQuad(q,x,y){let c=false;for(let i=0,j=3;i<4;j=i++){const [xi,yi]=q[i],[xj,yj]=q[j];if((yi>y)!==(yj>y)&&x<(xj-xi)*(y-yi)/(yj-yi)+xi)c=!c;}return c;}
 /* save */
 const CAP=60;
 function save(){keepForm();const n=String(AD.n||'').trim();if(Object.keys(MINE.items).length>=CAP){AD.err=`You can keep up to ${CAP} of your own photos. Remove one to add another.`;openAdd();return;}if(!n){AD.err='Give it a name.';openAdd();setTimeout(()=>{const e=document.getElementById('mname');if(e)e.focus();},50);return;}if(!AD.img)return;
- AD.busy=true;openAdd();try{if(!AD.ms)readColours();const k=AD.k,id=Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+ AD.busy=true;openAdd();try{if(!AD.ms)readColors();const k=AD.k,id=Date.now().toString(36)+Math.random().toString(36).slice(2,6);
   const full=cropCanvas(k==='m'?1200:k==='t'?1000:900),q=k==='t'?.86:.84;
   let thc;if(k==='r'){thc=cropCanvas(480);}else{const s=Math.min(full.width,full.height);thc=document.createElement('canvas');thc.width=thc.height=320;thc.getContext('2d').drawImage(full,(full.width-s)/2,(full.height-s)/2,s,s,0,0,320,320);}
   const fullU=k==='r'?full.toDataURL('image/png'):full.toDataURL('image/jpeg',q),thU=k==='r'?thc.toDataURL('image/png'):thc.toDataURL('image/jpeg',.82);
@@ -153,7 +153,7 @@ function removeMine(rid){const o=MINE.items[rid];if(!o)return;const id='u:'+rid;
 document.addEventListener('click',e=>{const q=s=>e.target.closest&&e.target.closest(s);let b;
  if(q('[data-mineadd]')){e.preventDefault();e.stopImmediatePropagation();const t=(document.querySelector('#starsov [data-ctab][aria-pressed="true"]')||{}).dataset;openAdd(t&&t.ctab||AD.k);return;}
  if(q('[data-minex]')||(e.target&&e.target.id==='mineov')){e.preventDefault();e.stopImmediatePropagation();closeAdd();return;}
- if(b=q('[data-minek]')){e.preventDefault();e.stopImmediatePropagation();keepForm();AD.k=b.dataset.minek;if(AD.img){AD.rect=defRect(AD.img.width,AD.img.height,AD.k);AD.q=quadOf(AD.rect);AD.fix=0;}openAdd();if(AD.img)readColours();return;}
+ if(b=q('[data-minek]')){e.preventDefault();e.stopImmediatePropagation();keepForm();AD.k=b.dataset.minek;if(AD.img){AD.rect=defRect(AD.img.width,AD.img.height,AD.k);AD.q=quadOf(AD.rect);AD.fix=0;}openAdd();if(AD.img)readColors();return;}
  if(q('[data-minesave]')){e.preventDefault();e.stopImmediatePropagation();save();return;}
  if(b=q('[data-minerm]')){e.preventDefault();e.stopImmediatePropagation();const o=MINE.items[b.dataset.minerm];if(o){const keep=Object.assign({},o);removeMine(b.dataset.minerm);if(window.openColl)openColl();const un=()=>idbPut(keep).then(()=>{inject(keep);try{renderAll();}catch(x){}if(window.openColl)openColl(keep.k);});if(window.utoast)utoast('Removed “'+o.n+'”','Undo',un);}return;}
 },true);

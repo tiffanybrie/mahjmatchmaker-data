@@ -46,6 +46,8 @@ def once(h, a, b):
 def block(h, name, css, js):
     """put (or replace) the <style>+<script> block of one slice before the last </body>.
     New pages carry <!--NAME-->...<!--/NAME-->; 1.25.31 carried an unmarked block starting <script>/*NAME ."""
+    # Dec 20 (gate [111] on 1.25.33): US spelling everywhere a shopper could read it; stop the build, not the gate
+    assert 'olour' not in css + js, f'{name}: British "colour" in the collection code (use "color")'
     s0, s1 = f'<!--{name}-->', f'<!--/{name}-->'
     if s0 in h:
         a = h.index(s0); b = h.index(s1, a) + len(s1); h = h[:a] + h[b:]
