@@ -1,6 +1,6 @@
 {
-"_about": "FYM stock check (In stock only filter). Written by scripts/fym/auto (store read from the cloud, 2026-12-18).",
-"checked": "2026-12-18",
+"_about": "FYM stock check (In stock only filter). Written by scripts/fym/auto (store read from the cloud, 2026-12-20).",
+"checked": "2026-12-20",
 "items": {
 "m:alb2:bespoke-mahjong-cranes-and-clouds": {
 "in": true,
@@ -5196,7 +5196,7 @@
 "price": 98.0
 },
 "m:mahjpit.co/the-line-mat-copy": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 98.0
 },
@@ -7584,32 +7584,32 @@
 "m:www.bespokemahjong.com/double-sided-mat-double-the-fun-bespoke-x-grateful-dead-dancing-bears-copy": {
 "in": true,
 "how": "shopify product",
-"price": 80.0
+"price": 65.0
 },
 "m:www.bespokemahjong.com/double-sided-mat-double-the-fun-bespoke-x-grateful-dead-dancing-bears-copy#side-b": {
 "in": true,
 "how": "shopify product",
-"price": 80.0
+"price": 65.0
 },
 "m:www.bespokemahjong.com/double-sided-mat-double-the-fun-bespoke-x-grateful-dead-skull": {
 "in": true,
 "how": "shopify product",
-"price": 80.0
+"price": 65.0
 },
 "m:www.bespokemahjong.com/double-sided-mat-double-the-fun-bespoke-x-grateful-dead-skull#side-b": {
 "in": true,
 "how": "shopify product",
-"price": 80.0
+"price": 65.0
 },
 "m:www.bespokemahjong.com/double-sided-mat-double-the-fun-bespoke-x-grateful-dead-sunshine-galaxy-copy": {
 "in": true,
 "how": "shopify product",
-"price": 80.0
+"price": 65.0
 },
 "m:www.bespokemahjong.com/double-sided-mat-double-the-fun-bespoke-x-grateful-dead-sunshine-galaxy-copy#side-b": {
 "in": true,
 "how": "shopify product",
-"price": 80.0
+"price": 65.0
 },
 "m:www.bespokemahjong.com/double-sided-mat-double-the-fun-girl-talk-mat-copy": {
 "in": true,
@@ -10306,7 +10306,7 @@
 "price": 150.0
 },
 "r:missmahjong.com/wood-racks-with-classic-pusher": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 90.0
 },
@@ -11294,7 +11294,7 @@
 "price": 390.0
 },
 "t:mahjmood.com/mauve-blush-tiles": {
-"in": false,
+"in": true,
 "how": "shopify product",
 "price": 390.0
 },
@@ -11488,8 +11488,7 @@
 },
 "t:mahjongstudios.com/royal-sparkle-mahjong-tiles-american-mahjong-tile-set-166-tiles-royal-blue-sparkle": {
 "in": true,
-"how": "shopify product",
-"price": 225.0
+"how": "unknown (HTTP Error 404: Not Found)"
 },
 "t:mahjongstudios.com/ruby-sparkle": {
 "in": true,
@@ -11571,7 +11570,7 @@
 "price": 595.0
 },
 "t:maisonmahj.com/la-vie-en-mahj-the-complete-paris-mahjong-tile-set": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 595.0
 },
@@ -12217,7 +12216,7 @@
 "price": 350.0
 },
 "t:www.bambirdboutique.com/mcm-mahjong-tile-set": {
-"in": false,
+"in": true,
 "how": "shopify variant",
 "price": 370.0
 },
@@ -12641,8 +12640,7 @@
 },
 "t:www.macandmillermahjong.com/laissez-les-bons-temps-rouler-tile-set-pre-order-ships-march-2026": {
 "in": true,
-"how": "shopify product",
-"price": 395.0
+"how": "unknown (HTTP Error 404: Not Found)"
 },
 "t:www.macandmillermahjong.com/sweet-dreams-collection-tile-set": {
 "in": true,
@@ -12888,7 +12886,7 @@
 "price": 199.0
 },
 "t:www.viroramahjong.com/sylvaria": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 229.0
 },
@@ -12942,7 +12940,7 @@
 "price": 192.99
 },
 "t:www.ymimports.com/fx-am018-a": {
-"in": false,
+"in": true,
 "how": "shopify product",
 "price": 149.99
 },
@@ -13567,7 +13565,7 @@
 "price": 45.0
 },
 "r:viroramahjong.com/jade-green-magnetic-acrylic-pusher": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 109.0
 },
@@ -14077,7 +14075,7 @@
 "price": 550.0
 },
 "t:macandmillermahjong.com/ember-fire-mahjong-tile-set-heirloom-collection-fire-fortune-copy": {
-"in": false,
+"in": true,
 "how": "shopify product",
 "price": 425.0
 },
@@ -14353,92 +14351,92 @@
 },
 "t:macandmillermahjong.com/laissez-les-bons-temps-rouler-collection-mahjong-tile-set-copy": {
 "in": false,
-"how": "shopify product (auto add)",
+"how": "shopify product",
 "price": 425.0
 },
 "m:mahjongbysi.com/rts-261211-238": {
 "in": false,
-"how": "shopify product (auto add)",
+"how": "shopify product",
 "price": 110.0
 },
 "m:mahjongbysi.com/rts-261211-233": {
 "in": false,
-"how": "shopify product (auto add)",
+"how": "shopify product",
 "price": 110.0
 },
 "m:mahjongbysi.com/rts-261211-204": {
 "in": false,
-"how": "shopify product (auto add)",
+"how": "shopify product",
 "price": 110.0
 },
 "m:mahjongbysi.com/rts-261211-190": {
 "in": false,
-"how": "shopify product (auto add)",
+"how": "shopify product",
 "price": 100.0
 },
 "m:mahjongbysi.com/rts-261211-205": {
 "in": false,
-"how": "shopify product (auto add)",
+"how": "shopify product",
 "price": 100.0
 },
 "m:mahjongbysi.com/rts-261211-232": {
 "in": false,
-"how": "shopify product (auto add)",
+"how": "shopify product",
 "price": 110.0
 },
 "m:mahjongbysi.com/rts-261211-235": {
 "in": false,
-"how": "shopify product (auto add)",
+"how": "shopify product",
 "price": 110.0
 },
 "m:mahjongbysi.com/rts-261211-246": {
 "in": false,
-"how": "shopify product (auto add)",
+"how": "shopify product",
 "price": 130.0
 },
 "m:mahjongbysi.com/rts-261211-216": {
 "in": false,
-"how": "shopify product (auto add)",
+"how": "shopify product",
 "price": 110.0
 },
 "m:mahjongbysi.com/rts-261211-203": {
 "in": false,
-"how": "shopify product (auto add)",
+"how": "shopify product",
 "price": 110.0
 },
 "m:mahjongbysi.com/rts-261211-244": {
 "in": false,
-"how": "shopify product (auto add)",
+"how": "shopify product",
 "price": 90.0
 },
 "m:mahjongbysi.com/rts-261211-225": {
 "in": false,
-"how": "shopify product (auto add)",
+"how": "shopify product",
 "price": 90.0
 },
 "m:mahjongbysi.com/rts-261211-212": {
 "in": false,
-"how": "shopify product (auto add)",
+"how": "shopify product",
 "price": 90.0
 },
 "m:mahjongbysi.com/rts-261211-247": {
 "in": false,
-"how": "shopify product (auto add)",
+"how": "shopify product",
 "price": 120.0
 },
 "m:mahjongbysi.com/rts-261211-222": {
 "in": false,
-"how": "shopify product (auto add)",
+"how": "shopify product",
 "price": 90.0
 },
 "m:mahjongbysi.com/rts-261211-250": {
 "in": false,
-"how": "shopify product (auto add)",
+"how": "shopify product",
 "price": 90.0
 },
 "m:mahjongbysi.com/rts-261211-206": {
 "in": false,
-"how": "shopify product (auto add)",
+"how": "shopify product",
 "price": 90.0
 },
 "m:mahjongbysi.com/rts-261211-202": {
@@ -14448,58 +14446,383 @@
 },
 "m:mahjongbysi.com/rts-261211-211": {
 "in": false,
-"how": "shopify product (auto add)",
+"how": "shopify product",
 "price": 90.0
 },
 "m:mahjongbysi.com/rts-261211-231": {
 "in": false,
-"how": "shopify product (auto add)",
+"how": "shopify product",
 "price": 80.0
 },
 "m:mahjongbysi.com/rts-261211-192": {
 "in": false,
-"how": "shopify product (auto add)",
+"how": "shopify product",
 "price": 90.0
 },
 "m:mahjongbysi.com/rts-261211-226": {
 "in": false,
-"how": "shopify product (auto add)",
+"how": "shopify product",
 "price": 90.0
 },
 "m:mahjongbysi.com/rts-261211-207": {
 "in": false,
-"how": "shopify product (auto add)",
+"how": "shopify product",
 "price": 90.0
 },
 "m:mahjongbysi.com/rts-261211-214": {
 "in": false,
-"how": "shopify product (auto add)",
+"how": "shopify product",
 "price": 50.0
 },
 "m:mahjongbysi.com/rts-261211-245": {
 "in": false,
-"how": "shopify product (auto add)",
+"how": "shopify product",
 "price": 70.0
 },
 "m:mahjongbysi.com/rts-261211-224": {
 "in": false,
-"how": "shopify product (auto add)",
+"how": "shopify product",
 "price": 110.0
 },
 "m:mahjongbysi.com/rts-261211-194": {
 "in": false,
-"how": "shopify product (auto add)",
+"how": "shopify product",
 "price": 110.0
 },
 "m:mahjongbysi.com/west-coast-wc261211154": {
 "in": false,
-"how": "shopify product (auto add)",
+"how": "shopify product",
 "price": 70.0
 },
 "m:mahjongbysi.com/rts-261211-210": {
 "in": false,
+"how": "shopify product",
+"price": 70.0
+},
+"m:mahjongbysi.com/rts-261211-191": {
+"in": true,
+"how": "shopify product",
+"price": 90.0
+},
+"m:mahjongbysi.com/rts-261211-193": {
+"in": true,
+"how": "shopify product",
+"price": 90.0
+},
+"m:mahjongbysi.com/rts-261211-196": {
+"in": true,
+"how": "shopify product",
+"price": 110.0
+},
+"m:mahjongbysi.com/rts-261211-198": {
+"in": true,
+"how": "shopify product",
+"price": 110.0
+},
+"m:mahjongbysi.com/rts-261211-200": {
+"in": true,
+"how": "shopify product",
+"price": 110.0
+},
+"m:mahjongbysi.com/rts-261211-201": {
+"in": true,
+"how": "shopify product",
+"price": 90.0
+},
+"m:mahjongbysi.com/rts-261211-208": {
+"in": true,
+"how": "shopify product",
+"price": 80.0
+},
+"m:mahjongbysi.com/rts-261211-209": {
+"in": true,
+"how": "shopify product",
+"price": 90.0
+},
+"m:mahjongbysi.com/rts-261211-215": {
+"in": true,
+"how": "shopify product",
+"price": 80.0
+},
+"m:mahjongbysi.com/rts-261211-218": {
+"in": true,
+"how": "shopify product",
+"price": 80.0
+},
+"m:mahjongbysi.com/rts-261211-219": {
+"in": true,
+"how": "shopify product",
+"price": 90.0
+},
+"m:mahjongbysi.com/rts-261211-221": {
+"in": true,
+"how": "shopify product",
+"price": 90.0
+},
+"m:mahjongbysi.com/rts-261211-223": {
+"in": true,
+"how": "shopify product",
+"price": 90.0
+},
+"m:mahjongbysi.com/rts-261211-227": {
+"in": true,
+"how": "shopify product",
+"price": 110.0
+},
+"m:mahjongbysi.com/rts-261211-228": {
+"in": true,
+"how": "shopify product",
+"price": 90.0
+},
+"m:mahjongbysi.com/rts-261211-230": {
+"in": true,
+"how": "shopify product",
+"price": 90.0
+},
+"m:mahjongbysi.com/rts-261211-236": {
+"in": true,
+"how": "shopify product",
+"price": 90.0
+},
+"m:mahjongbysi.com/rts-261211-237": {
+"in": true,
+"how": "shopify product",
+"price": 110.0
+},
+"m:mahjongbysi.com/rts-261211-240": {
+"in": true,
+"how": "shopify product",
+"price": 110.0
+},
+"m:mahjongbysi.com/rts-261211-242": {
+"in": true,
+"how": "shopify product",
+"price": 110.0
+},
+"m:shop.brewtifully.com/brewtifully-affiliate-mahj-mat-collaboration-what-holds-us": {
+"in": true,
+"how": "shopify product",
+"price": 150.0
+},
+"m:shop.brewtifully.com/mahjong-mat-sleeksurface-made-in-usa-poppin-pagodas--black": {
+"in": true,
+"how": "shopify variant",
+"price": 85.0
+},
+"m:shop.brewtifully.com/mahjong-mat-sleeksurface-made-in-usa-poppin-pagodas--dark-green": {
+"in": true,
+"how": "shopify variant",
+"price": 85.0
+},
+"m:shop.brewtifully.com/mahjong-mat-sleeksurface-made-in-usa-poppin-pagodas--green": {
+"in": true,
+"how": "shopify variant",
+"price": 85.0
+},
+"m:shop.brewtifully.com/mahjong-mat-sleeksurface-made-in-usa-poppin-pagodas--pink": {
+"in": true,
+"how": "shopify variant",
+"price": 85.0
+},
+"t:myfairmahjong.com/legacy-wave-blue-mist": {
+"in": true,
+"how": "shopify product",
+"price": 380.0
+},
+"t:nolijune.com/limited-edition-the-chinoiserie-set-mahjong-tiles-blue-jadeite": {
+"in": true,
+"how": "shopify product",
+"price": 479.0
+},
+"t:nolijune.com/the-paris-jet-set-mahjong-tiles-french-lavender": {
+"in": true,
+"how": "shopify product",
+"price": 479.0
+},
+"t:nolijune.com/the-paris-jet-set-mahjong-tiles-laduree-green": {
+"in": true,
+"how": "shopify product",
+"price": 479.0
+},
+"m:mahjongbysi.com/rts-261211-145": {
+"in": false,
 "how": "shopify product (auto add)",
 "price": 70.0
+},
+"m:mahjongbysi.com/rts-261211-147": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 70.0
+},
+"m:mahjongbysi.com/rts-261211-101": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 110.0
+},
+"m:mahjongbysi.com/rts-261211-167": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 140.0
+},
+"m:mahjongbysi.com/rts-261211-178": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 110.0
+},
+"m:mahjongbysi.com/rts-261211-136": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 110.0
+},
+"m:mahjongbysi.com/rts-261211-184": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 100.0
+},
+"m:mahjongbysi.com/rts-261211-112": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 100.0
+},
+"m:mahjongbysi.com/rts-261211-116": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 110.0
+},
+"m:mahjongbysi.com/rts-261211-131": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 110.0
+},
+"m:mahjongbysi.com/rts-261211-171": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 100.0
+},
+"m:mahjongbysi.com/rts-261211-173": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 80.0
+},
+"m:mahjongbysi.com/rts-261211-133": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 90.0
+},
+"m:mahjongbysi.com/rts-261211-111": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 80.0
+},
+"m:mahjongbysi.com/rts-261211-150": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 50.0
+},
+"m:mahjongbysi.com/rts-261211-172": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 80.0
+},
+"m:mahjongbysi.com/rts-261211-162": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 130.0
+},
+"m:mahjongbysi.com/rts-261211-132": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 90.0
+},
+"m:mahjongbysi.com/rts-261211-104": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 90.0
+},
+"m:mahjongbysi.com/rts-261211-180": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 90.0
+},
+"m:mahjongbysi.com/rts-261211-134": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 90.0
+},
+"m:mahjongbysi.com/rts-261211-169": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 130.0
+},
+"m:mahjongbysi.com/rts-261211-128": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 90.0
+},
+"m:mahjongbysi.com/rts-261211-105": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 80.0
+},
+"m:mahjongbysi.com/rts-261211-153": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 50.0
+},
+"m:mahjongbysi.com/rts-261211-126": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 90.0
+},
+"m:mahjongbysi.com/rts-261211-139": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 70.0
+},
+"m:mahjongbysi.com/rts-261211-140": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 70.0
+},
+"m:mahjongbysi.com/rts-261211-144": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 70.0
+},
+"m:mahjongbysi.com/rts-261211-165": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 140.0
+},
+"m:mahjongbysi.com/rts-261211-124": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 110.0
+},
+"m:mahjongbysi.com/rts-261211-149": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 70.0
+},
+"m:mahjongbysi.com/rts-261211-182": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 110.0
+},
+"m:mahjongbysi.com/rts-261211-107": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 100.0
+},
+"m:mahjongbysi.com/rts-261211-125": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 110.0
+},
+"m:mahjongbysi.com/rts-261211-158": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 140.0
 }
 }
 }

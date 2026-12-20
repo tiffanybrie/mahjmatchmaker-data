@@ -1,6 +1,6 @@
 {
  "_about": "Partner store mat sweep (Tiffany Oct 27 2:21am: \"This is going to get very old, me chasing down mats\"). Written by builder/partner_mat_sweep.py; read by builder/fym_gate.py [100].",
- "swept_at": "2026-12-19T02:22:46+00:00",
+ "swept_at": "2026-12-20T10:17:50+00:00",
  "fym_ref": "/tmp/fymauto/build/index.html",
  "stores": {
   "ohmymahjong.com": {
@@ -1052,7 +1052,7 @@
   "brittmillsdesign.com": {
    "brand": "Britt Mills",
    "status": "ok",
-   "products": 803,
+   "products": 808,
    "mats": [
     [
      "2026-12-14T14:23:21-05:00",
@@ -1631,8 +1631,13 @@
   "letsmahj-on.com": {
    "brand": "Let's Mahj On",
    "status": "ok",
-   "products": 101,
+   "products": 102,
    "mats": [
+    [
+     "2026-12-19T16:35:31-05:00",
+     "Girly Bar Cart-Mahjong Mat",
+     "girly-bar-cart-mahjong-mat"
+    ],
     [
      "2026-12-13T14:33:23-05:00",
      "Pink Gingham-Mahjong Mat",
@@ -1716,6 +1721,11 @@
    ],
    "missing": [
     [
+     "2026-12-19T16:35:31-05:00",
+     "Girly Bar Cart-Mahjong Mat",
+     "girly-bar-cart-mahjong-mat"
+    ],
+    [
      "2026-12-13T14:33:22-05:00",
      "Pickle Ball-Mahjong Mat",
      "pickle-ball-mahjong-mat"
@@ -1725,7 +1735,7 @@
   "macandmillermahjong.com": {
    "brand": "Mac + Miller Mahjong",
    "status": "ok",
-   "products": 46,
+   "products": 45,
    "mats": [
     [
      "2026-11-15T22:12:41-06:00",
@@ -2811,8 +2821,13 @@
   "letsbebesties.com": {
    "brand": "Let's Be Besties",
    "status": "ok",
-   "products": 840,
+   "products": 843,
    "mats": [
+    [
+     "2026-12-19T13:44:50-05:00",
+     "Blown Glass OHBoN Studios Artist Mahjong Mat",
+     "blown-glass-ohbon-studios-artist-mahjong-mat"
+    ],
     [
      "2026-12-17T14:25:33-05:00",
      "Be Mine Valentine Simple Middle Mahjong Mat",
@@ -5940,6 +5955,11 @@
     ]
    ],
    "missing": [
+    [
+     "2026-12-19T13:44:50-05:00",
+     "Blown Glass OHBoN Studios Artist Mahjong Mat",
+     "blown-glass-ohbon-studios-artist-mahjong-mat"
+    ],
     [
      "2026-12-15T20:27:03-05:00",
      "Lucky Charm Mahjong Mat",
