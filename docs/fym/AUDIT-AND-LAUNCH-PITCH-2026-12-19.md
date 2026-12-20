@@ -74,11 +74,10 @@ Apple gives 30 characters for the name, 30 for the subtitle and a hidden 100-cha
 5. "Save and share your match card."
 Plus a 20-second video: pick tiles, swipe three mats, add racks, card.
 
-### Icon (pictures to follow for your pick)
-- A. The two-tile heart from the brand mark on navy.
-- B. One tile on a mat corner with a rack edge: says what the app does at a glance.
-- C. The pink heart-drop already in the app header.
-My pick: B for the store (it explains itself in a list of games), A stays the brand mark.
+### Icon
+Correction to my first draft: we already have an icon. The flame-heart on navy (option B from Nov 11) has been the home-screen icon on /find-your-match since Nov 12, and it matches the mark in the app header. Pictures: icon-options-existing.jpg.
+- Keep it as the app icon. It is the brand, people who saved the web app already have it, and navy stands out in a list of bright game icons.
+- One thing to test before the store: a flame with a heart can read as a dating app at thumbnail size. That suits the "Find Your Mat-ch" joke, but a stranger searching "mahjong" needs one mahjong cue. I will mock one variant with the flame-heart sitting on a tile, and you pick between the two from pictures.
 
 ### Lead page on our site (built for Google)
 - Address: /find-your-match-app (the tool itself stays where it is).
@@ -99,4 +98,4 @@ My pick: B for the store (it explains itself in a list of games), A stays the br
 
 ## Needs from you
 - Nothing tonight. When the fixes in Part 1 are built, you get before/after pictures.
-- Later: pick the icon from pictures; say yes or no to the name "Find Your Mat-ch: Mahjong Mats".
+- Later: pick between the current icon and the tile variant from pictures; say yes or no to the name "Find Your Mat-ch: Mahjong Mats".
