@@ -1,8 +1,8 @@
-# Partner launches & restocks (2026-12-19 23:24 UTC)
+# Partner launches & restocks (2026-12-20 14:24 UTC)
 
 ## Since last run: 2 to act on
-- **RESTOCK** Bam Bird Boutique · MCM Mahjong Tile Set (tiles) · Navy/Olive / Lucite Display Box, Navy/Olive / Velvet Tile Bag- Navy/Turquoise, Navy/Olive / Velvet Tile Bag- Olive/Pink, Navy/Olive / Velvet Tile Bag- Sky Blue, Navy/Olive / Velvet Tile Bag- Plum/Magenta, Navy/Olive / Velvet Tile Bag- Pink/Pink, Navy/Olive / Velvet Tile Bag- Pink/Lavender, Navy/Olive / Velvet Tile Bag- Pink/Teal · https://www.bambirdboutique.com/products/mcm-mahjong-tile-set
-- **NEW** Let's Mahj On · Girly Bar Cart-Mahjong Mat (mat) · https://www.letsmahj-on.com/products/girly-bar-cart-mahjong-mat
+- **NEW VARIANT** Mac + Miller Mahjong · Replacement Tiles (tiles) · Golden Heirloom · https://www.macandmillermahjong.com/products/replacement-tiles
+- **RESTOCK** Mahj Mood · Mauve-Blush Tiles – Radiant Mood Collection (tiles) · Default Title · https://mahjmood.com/products/mauve-blush-tiles
 
 ## Created/published in the last 7 days (tiles, mats, racks)
 - 2026-12-19 · Let's Mahj On · Girly Bar Cart-Mahjong Mat (mat) · available · https://www.letsmahj-on.com/products/girly-bar-cart-mahjong-mat
@@ -22,6 +22,7 @@
 - 2026-12-17 · Mahj Mood · Hydrangea Harbor: MahjongandMulligans Collab Mat (mat) · available · https://mahjmood.com/products/mahjongandmulligans-collab-mat
 - 2026-12-17 · Let's Be Besties · Be Mine Valentine Simple Middle Mahjong Mat (mat) · available · https://letsbebesties.com/products/be-mine-valentine-simple-middle-mahjong-mat
 - 2026-12-17 · Let's Be Besties · Be Mine Valentine Mahjong Mat (mat) · available · https://letsbebesties.com/products/be-mine-valentine-mahjong-mat
+- 2026-12-17 · Fait à Main · White Couch Design x Tigre de Tartán Mahjong Mat — Artwork by Luisa Rangel de Alba (mat) · available · https://www.fait-a-main.com/products/white-couch-design-x-tigre-de-tartan-mahjong-mat-artwork-by-luisa-rangel-de-alba
 - 2026-12-17 · Noli June · The Country Club Set – Mahjong Tiles: Winning White (tiles) · available · https://nolijune.com/products/the-country-club-set-mahjong-tiles-winning-white
 - 2026-12-17 · Splash of Color · Modern Scandinavian Pastel Pink And Mind Posh Paws And Pearls Engraved Dog Mahjong Tiles (tiles) · available · https://splashofcolorco.com/products/modern-scandinavian-pastel-pink-and-mind-posh-paws-and-pearls-engraved-dog-mahjong-tiles
 - 2026-12-17 · Splash of Color · Limoncello Cheetah Print Engraved Dog Themed Posh Paws And Pearls Mahjong Tiles (tiles) · available · https://splashofcolorco.com/products/limoncello-cheetah-print-engraved-dog-themed-posh-paws-and-pearls-mahjong-tiles
@@ -85,14 +86,12 @@
 - 2026-12-13 · Splash of Color · Cavalier King Charles Spaniel Posh And Pearls Engraved American Mahjong Tiles  4 Layer (tiles) · available · https://splashofcolorco.com/products/cavalier-king-charles-spaniel-posh-and-pearls-engraved-american-mahjong-tiles-4-layer
 - 2026-12-13 · Splash of Color · Mademoiselle Frenchie Tea, Tiles & Pearls Mahjong  French Bulldog Engraved American Mahjong Tiles  4 Layer (tiles) · available · https://splashofcolorco.com/products/mademoiselle-frenchie-tea-tiles-pearls-mahjong-french-bulldog-engraved-american-mahjong-tiles-4-layer
 - 2026-12-13 · Splash of Color · Mademoiselle Frenchie Tea, Tiles & Pearls Mahjong Mat Sleek Surface (mat) · available · https://splashofcolorco.com/products/mademoiselle-frenchie-tea-tiles-pearls-mahjong-mat-sleek-surface
-- 2026-12-12 · Splash of Color · The Palm & Vine Winery Club Mahjong Mat Sleek Surface (mat) · available · https://splashofcolorco.com/products/the-palm-vine-winery-club-mahjong-mat-sleek-surface
-- 2026-12-12 · Splash of Color · The Palm & Vine Club Earthy Botanical Engraved American Mahjong Tiles (tiles) · available · https://splashofcolorco.com/products/the-palm-vine-club-earthy-botanical-engraved-american-mahjong-tiles
 
 ## Stores
 - amahjline.com: ok 37 products
 - birdandbamboo.com: ok 65 products
 - birdbamtiles.com: ok 21 products
-- brittmillsdesign.com: ok 803 products
+- brittmillsdesign.com: ok 808 products
 - lemondropmahjongco.com: ok 22 products
 - letsbebesties.com: ok 843 products
 - mahjandvine.com: ok 22 products
@@ -127,7 +126,7 @@
 - www.bamletsmahjong.com: ok 70 products
 - www.bespokemahjong.com: ok 325 products
 - www.charlestonmahjongclub.com: ok 75 products
-- www.fait-a-main.com: not checkable (not Shopify or blocked)
+- www.fait-a-main.com: ok 44 products
 - www.hiphipmahjong.com: ok 74 products
 - www.letsmahj-on.com: ok 102 products
 - www.macandmillermahjong.com: ok 45 products
