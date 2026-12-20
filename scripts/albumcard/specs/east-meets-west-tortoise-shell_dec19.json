@@ -72,24 +72,6 @@
   },
   {
    "group": "picks",
-   "name": "Tortoiseshell After Dark",
-   "brand": "Bougie Mahjong",
-   "img": "assets/albums/east-meets-west-tortoise-shell/mats/bougie-mahjong-tortoiseshell-after-dark.jpg",
-   "why": "A tortoiseshell deco frame around a cream centre: the backs' own pattern as the border.",
-   "retired": false,
-   "fym": "bougiemahjong.com/tortoiseshell-after-dark-mahjong-mat",
-   "lowres": false,
-   "holiday": false,
-   "partner": false,
-   "px": [
-    2400,
-    2400
-   ],
-   "photo_src": "https://cdn.shopify.com/s/files/1/0699/9326/7370/files/front-mat-tortoiseshell-after-dark.png",
-   "photo_match_d": 0.5
-  },
-  {
-   "group": "picks",
    "name": "Classic Tortoiseshell",
    "brand": "Case-Mate",
    "img": "assets/albums/east-meets-west-tortoise-shell/mats/case-mate-classic-tortoiseshell.jpg",
@@ -118,22 +100,6 @@
    "px": [
     621,
     640
-   ]
-  },
-  {
-   "group": "picks",
-   "name": "Brown Vegan Leather",
-   "brand": "Charleston Mahjong Club",
-   "img": "assets/albums/east-meets-west-tortoise-shell/mats/charleston-mahjong-club-brown-vegan-leather.jpg",
-   "why": "Mottled brown: close to the tortoise itself.",
-   "retired": false,
-   "fym": "charlestonmahjongclub.com/new-brown-vegan-leather-mahjong-mat-w-carrying-bag-copy",
-   "lowres": true,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    460,
-    588
    ]
   },
   {
@@ -292,22 +258,6 @@
   },
   {
    "group": "picks",
-   "name": "Border – Mango",
-   "brand": "Peace Love Mahjong",
-   "img": "assets/albums/east-meets-west-tortoise-shell/mats/peace-love-mahjong-border-mango.jpg",
-   "why": "Soft orange with a teal border: the amber in the backs, lighter.",
-   "retired": false,
-   "fym": "peacelovemahjong.com/mahjong-mats-solid-borders?v=52799171592484",
-   "lowres": true,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    501,
-    515
-   ]
-  },
-  {
-   "group": "picks",
    "name": "Pink Tiger",
    "brand": "YOLO Mahjong",
    "img": "assets/albums/east-meets-west-tortoise-shell/mats/yolo-mahjong-pink-tiger.jpg",
@@ -320,22 +270,6 @@
    "px": [
     1197,
     1200
-   ]
-  },
-  {
-   "group": "picks",
-   "name": "FolkArts Autumn Love",
-   "brand": "Brewtifully",
-   "img": "assets/albums/east-meets-west-tortoise-shell/mats/brewtifully-folkarts-autumn-love.jpg",
-   "why": "Folk florals on brown: warm browns with the faces' orange and blue.",
-   "retired": false,
-   "fym": "shop.brewtifully.com/mahjong-mat-sleeksurface-made-in-usa-folkarts-autumn-love",
-   "lowres": true,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    432,
-    430
    ]
   },
   {
@@ -631,6 +565,74 @@
    ]
   },
   {
+   "group": "picks",
+   "name": "Blue Seaside · Floral Print",
+   "brand": "Sweet Jojo Mahjong",
+   "img": "assets/albums/east-meets-west-tortoise-shell/mats/sweet-jojo-mahjong-blue-seaside-floral-print.jpg",
+   "why": "Blue and orange florals pick up the warm tortoise backs; a Tiles & Tablescapes member with this set asked for orange + blue.",
+   "retired": false,
+   "fym": "sweetjojomahjong.com/mahjmat-seaside-bu-floral-mahjong-mat-for-table",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    639,
+    640
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
+  },
+  {
+   "group": "picks",
+   "name": "Flirty Leopards Mat - Cobalt Blue",
+   "brand": "Bespoke Mahjong",
+   "img": "assets/albums/east-meets-west-tortoise-shell/mats/bespoke-mahjong-flirty-leopards-mat-cobalt-blue.jpg",
+   "why": "Cobalt with pink leopards: a bold contrast to the warm tortoise backs.",
+   "retired": false,
+   "fym": "www.bespokemahjong.com/cobalt-blue-leopard-game-mat",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    640,
+    638
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
+  },
+  {
+   "group": "picks",
+   "name": "Carnival in Bloom Mahjong Mat",
+   "brand": "Mac + Miller Mahjong",
+   "img": "assets/albums/east-meets-west-tortoise-shell/mats/mac-miller-mahjong-carnival-in-bloom-mahjong-mat.jpg",
+   "why": "Deep navy and violet with a gold frame that echoes the amber tortoise.",
+   "retired": false,
+   "fym": "www.macandmillermahjong.com/mg-flower-mat-name-tbd",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1200,
+    1196
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
+  },
+  {
+   "group": "picks",
+   "name": "The Flower Market",
+   "brand": "Maison Mahj",
+   "img": "assets/albums/east-meets-west-tortoise-shell/mats/maison-mahj-the-flower-market.jpg",
+   "why": "Cobalt diamond check with a bright bouquet; contrast colour for the tortoise backs.",
+   "retired": false,
+   "fym": "maisonmahj.com/the-flower-market-mat",
+   "lowres": false,
+   "holiday": false,
+   "partner": false,
+   "px": [
+    1188,
+    1165
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
+  },
+  {
    "group": "holiday",
    "name": "Winter Berry",
    "brand": "Miss Mahjong",
@@ -710,38 +712,6 @@
    "px": [
     1200,
     1191
-   ]
-  },
-  {
-   "group": "holiday",
-   "name": "Spirit of Christmas",
-   "brand": "Peace Love Mahjong",
-   "img": "assets/albums/east-meets-west-tortoise-shell/mats/peace-love-mahjong-spirit-of-christmas.jpg",
-   "why": "Green with a wreath of colored lights: the faces' brights on a holiday green.",
-   "retired": false,
-   "fym": "peacelovemahjong.com/mahjong-mats-holiday?v=67570521473316",
-   "lowres": true,
-   "holiday": true,
-   "partner": true,
-   "px": [
-    496,
-    507
-   ]
-  },
-  {
-   "group": "holiday",
-   "name": "Plaid Tidings",
-   "brand": "My Fair Mahjong",
-   "img": "assets/albums/east-meets-west-tortoise-shell/mats/my-fair-mahjong-plaid-tidings.jpg",
-   "why": "Deep green centre in a red, green and cream plaid scallop: traditional, and good with brown.",
-   "retired": false,
-   "fym": "myfairmahjong.com/mahjong-mat-plaid-tidings",
-   "lowres": true,
-   "holiday": true,
-   "partner": true,
-   "px": [
-    511,
-    513
    ]
   }
  ]
