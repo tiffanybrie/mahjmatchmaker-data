@@ -37,15 +37,16 @@
  "cover": {
   "rule": "back colour (Tiffany Dec 19 9:31pm)",
   "colour": "#097870",
-  "files_in": "green group of the rainbow row"
+  "files_in": "green group of the rainbow row",
+  "draft": "assets/covers/drafts-dec19/east-meets-west-emerald-cover.jpg"
  },
  "sister": "east-meets-west-periwinkle (same faces; reuse this spec's face-led mats)",
  "owed": [
   "her yes on the tile photo",
   "racks",
-  "colour card",
   "discovery (TNT, Etsy, Amazon)",
   "full-size photos",
   "cards, review page, HQ Albums"
- ]
+ ],
+ "colorcard_img": "assets/colorcards/east-meets-west-emerald/00-east-meets-west-emerald-mahjong-tiles-color-guide-mobile.jpg"
 }

@@ -1,0 +1,618 @@
+{
+ "_note": "East Meets West Periwinkle draft Dec 19 2026 (Main, night queue): sister of Emerald. Face-led mats carried from the Emerald spec, emerald tonals dropped, 9 blue tonals added by sight from a colour shortlist of 69.",
+ "groups": {
+  "picks": "Mat matches for East Meets West Periwinkle",
+  "holiday": "Holiday",
+  "yours": "Your adds"
+ },
+ "mats": [
+  {
+   "group": "picks",
+   "name": "East Meets West – Magenta",
+   "brand": "Bam Bird Boutique",
+   "img": "assets/albums/east-meets-west-emerald/mats/bam-bird-boutique-east-meets-west-magenta.jpg",
+   "why": "Bam Bird's own East Meets West mat in magenta: made for this set, and the pink on the faces against cobalt backs.",
+   "retired": false,
+   "fym": "www.bambirdboutique.com/east-meets-west-neoprene-mat?v=49857170735413",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1200,
+    1192
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "East Meets West – Purple",
+   "brand": "Bam Bird Boutique",
+   "img": "assets/albums/east-meets-west-emerald/mats/bam-bird-boutique-east-meets-west-purple.jpg",
+   "why": "Bam Bird's East Meets West mat in purple: the purple from the pagodas and pandas, close kin to the periwinkle backs.",
+   "retired": false,
+   "fym": "www.bambirdboutique.com/east-meets-west-neoprene-mat?v=49857170702645",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1186,
+    1200
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "East Meets West – Sky blue",
+   "brand": "Bam Bird Boutique",
+   "img": "assets/albums/east-meets-west-emerald/mats/bam-bird-boutique-east-meets-west-sky-blue.jpg",
+   "why": "Bam Bird's East Meets West mat in sky blue: a pale version of the backs.",
+   "retired": false,
+   "fym": "www.bambirdboutique.com/east-meets-west-neoprene-mat?v=49857170669877",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1200,
+    1187
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "The Paradise - Blue Bliss",
+   "brand": "Bird & Bamboo",
+   "img": "assets/albums/east-meets-west-periwinkle/mats/bird-bamboo-the-paradise-blue-bliss.jpg",
+   "why": "Cobalt palm leaves on blue: the back color, all over.",
+   "retired": false,
+   "fym": "birdandbamboo.com/the-paradise-mahjong-mat-blue-bliss",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1200,
+    1200
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Prism Blue",
+   "brand": "My Fair Mahjong",
+   "img": "assets/albums/east-meets-west-periwinkle/mats/my-fair-mahjong-prism-blue.jpg",
+   "why": "Sky blue centre in a cobalt geometric border: two shades of the backs.",
+   "retired": false,
+   "fym": "myfairmahjong.com/mahjong-mat-prism-33-x-33?v=50899700384055",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    512,
+    511
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Lasso",
+   "brand": "Miss Mahjong",
+   "img": "assets/albums/east-meets-west-periwinkle/mats/miss-mahjong-lasso.jpg",
+   "why": "Cornflower blue with a white lasso line: a softer shade of the backs.",
+   "retired": false,
+   "fym": "missmahjong.com/miss-cowgirl-lasso-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1199,
+    1200
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Let's Be Refined! – Refined Blue/Soft Blue Border",
+   "brand": "Let's Mahj On",
+   "img": "assets/albums/east-meets-west-periwinkle/mats/let-s-mahj-on-let-s-be-refined-refined-blue-soft-blue-border.jpg",
+   "why": "Denim blue with a white border: tonal with the backs, calm.",
+   "retired": false,
+   "fym": "www.letsmahj-on.com/lets-be-refined-mahjong-mats?v=47969268531305",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1200,
+    1199
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Plaid – Green and Blue",
+   "brand": "Bam Bird Boutique",
+   "img": "assets/albums/east-meets-west-emerald/mats/bam-bird-boutique-plaid-green-and-blue.jpg",
+   "why": "Bam Bird's dark green and blue plaid: the backs and the bam green, quietly.",
+   "retired": false,
+   "fym": "www.bambirdboutique.com/plaid-neoprene-mahjong-mat?v=67963728232757",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    637,
+    640
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Pop Bloom with Instructions",
+   "brand": "Let's Be Besties",
+   "img": "assets/albums/east-meets-west-emerald/mats/let-s-be-besties-pop-bloom-with-instructions.jpg",
+   "why": "Teal centre ringed with bright painted flowers: every face color in one mat.",
+   "retired": false,
+   "fym": "letsbebesties.com/pop-bloom-with-directions-mahjong-mat",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    640,
+    640
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Chinoiserie Pagoda",
+   "brand": "Let's Be Besties",
+   "img": "assets/albums/east-meets-west-emerald/mats/let-s-be-besties-chinoiserie-pagoda.jpg",
+   "why": "A pagoda in pink, teal and coral: the pagoda craks, as a mat.",
+   "retired": false,
+   "fym": "letsbebesties.com/chinoiserie-pagoda-wanda-viola-artist-mahjong-mat",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    640,
+    640
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Tropicana",
+   "brand": "Let's Be Besties",
+   "img": "assets/albums/east-meets-west-emerald/mats/let-s-be-besties-tropicana.jpg",
+   "why": "Lime, orange, teal and pink geometry: as bright as the faces.",
+   "retired": false,
+   "fym": "letsbebesties.com/tropicana-mahjong-mat",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    640,
+    640
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Wildest Blooms",
+   "brand": "Peace Love Mahjong",
+   "img": "assets/albums/east-meets-west-emerald/mats/peace-love-mahjong-wildest-blooms.jpg",
+   "why": "Cut-out flowers in purple, pink and teal: the faces' purple and pink, with the backs' blue undertone.",
+   "retired": false,
+   "fym": "peacelovemahjong.com/mahjong-mats-flowers?v=52799162319140",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1139,
+    1166
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Chinoiserie Songbird",
+   "brand": "Mahj & Vine",
+   "img": "assets/albums/east-meets-west-emerald/mats/mahj-vine-chinoiserie-songbird.jpg",
+   "why": "Hot pink and green chinoiserie: the pink and green on the faces, bright against blue.",
+   "retired": false,
+   "fym": "mahjandvine.com/chinoiserie-song-bird",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1200,
+    1200
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Hampton",
+   "brand": "Oh My Mahjong",
+   "img": "assets/albums/east-meets-west-emerald/mats/oh-my-mahjong-hampton.jpg",
+   "why": "Chartreuse and aqua with coral accents: the yellow-green of the stars on the backs.",
+   "retired": false,
+   "fym": "www.ohmymahjong.com/hampton-mat-in-tube",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    888,
+    885
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Flora Belle",
+   "brand": "Anders Ruff",
+   "img": "assets/albums/east-meets-west-emerald/mats/anders-ruff-flora-belle.jpg",
+   "why": "Pink florals around an aqua centre: soft pink and green from the faces.",
+   "retired": false,
+   "fym": "shop.andersruff.com/flora-belle-mahjong-mat",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    360,
+    360
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Paisley Jubilee",
+   "brand": "Mahjong Register",
+   "img": "assets/albums/east-meets-west-emerald/mats/mahjong-register-paisley-jubilee.jpg",
+   "why": "Yellow, pink and aqua paisley: the faces' brights on a light ground.",
+   "retired": false,
+   "fym": "mahjongregister.com/paisley-jubilee-neoprene-mahjong-mat",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    640,
+    640
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Chartreuse Garden",
+   "brand": "Bespoke Mahjong",
+   "img": "assets/albums/east-meets-west-emerald/mats/bespoke-mahjong-chartreuse-garden.jpg",
+   "why": "Chartreuse with a border of bright flowers: the yellow star on the backs, with every face color.",
+   "retired": false,
+   "fym": "www.bespokemahjong.com/preorder-sapphire-blue-garden-mat-copy",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1128,
+    1126
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Border – Lemon",
+   "brand": "Peace Love Mahjong",
+   "img": "assets/albums/east-meets-west-emerald/mats/peace-love-mahjong-border-lemon.jpg",
+   "why": "Chartreuse yellow: the yellow star on every back, pulled out as the whole mat.",
+   "retired": false,
+   "fym": "peacelovemahjong.com/mahjong-mats-solid-borders?v=52799171559716",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1051,
+    1077
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Chartreuse Cherries",
+   "brand": "Peace Love Mahjong",
+   "img": "assets/albums/east-meets-west-emerald/mats/peace-love-mahjong-chartreuse-cherries.jpg",
+   "why": "Chartreuse with a red dotted border: yellow-green and a pop of red.",
+   "retired": false,
+   "fym": "peacelovemahjong.com/mahjong-mats-patterns?v=52799193973028",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1053,
+    1077
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Palm Beach Punch",
+   "brand": "Peace Love Mahjong",
+   "img": "assets/albums/east-meets-west-emerald/mats/peace-love-mahjong-palm-beach-punch.jpg",
+   "why": "Coral, mint and lilac swirl: the peach, mint and purple on the faces.",
+   "retired": false,
+   "fym": "peacelovemahjong.com/mahjong-mats-flowers?v=52799162417444",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1140,
+    1165
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Poppies in Lime",
+   "brand": "Let's Be Besties",
+   "img": "assets/albums/east-meets-west-emerald/mats/let-s-be-besties-poppies-in-lime.jpg",
+   "why": "Lime border with pink and orange poppies: bright and floral like the flower tiles.",
+   "retired": false,
+   "fym": "letsbebesties.com/poppies-in-lime-lillian-claire-designs-artist-mahjong-mat",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    640,
+    640
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Butterfly",
+   "brand": "Wren Mats",
+   "img": "assets/albums/east-meets-west-emerald/mats/wren-mats-butterfly.jpg",
+   "why": "Pastel butterflies on peach: the peach and mint of the faces.",
+   "retired": false,
+   "fym": "www.wrenmats.com/watercolor-floral-wz34m",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    640,
+    640
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Border – Mango",
+   "brand": "Peace Love Mahjong",
+   "img": "assets/albums/east-meets-west-emerald/mats/peace-love-mahjong-border-mango.jpg",
+   "why": "Soft orange with a teal border: the orange stars, and orange is blue's opposite, so the backs pop.",
+   "retired": false,
+   "fym": "peacelovemahjong.com/mahjong-mats-solid-borders?v=52799171592484",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    501,
+    515
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Border – Violet",
+   "brand": "Peace Love Mahjong",
+   "img": "assets/albums/east-meets-west-emerald/mats/peace-love-mahjong-border-violet.jpg",
+   "why": "Violet with a pink border: purple and pink from the faces.",
+   "retired": false,
+   "fym": "peacelovemahjong.com/mahjong-mats-solid-borders?v=52799171494180",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1041,
+    1068
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Midnight Mahj – Purple",
+   "brand": "Peace Love Mahjong",
+   "img": "assets/albums/east-meets-west-emerald/mats/peace-love-mahjong-midnight-mahj-purple.jpg",
+   "why": "Purple with a pink and teal disco ball: the purple pandas, plus teal.",
+   "retired": false,
+   "fym": "peacelovemahjong.com/mahjong-mats-patterns?v=52799194038564",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1055,
+    1079
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Plaid – Pink on Pink",
+   "brand": "Bam Bird Boutique",
+   "img": "assets/albums/east-meets-west-emerald/mats/bam-bird-boutique-plaid-pink-on-pink.jpg",
+   "why": "Bam Bird's pink plaid: pink under cobalt blue.",
+   "retired": false,
+   "fym": "www.bambirdboutique.com/plaid-neoprene-mahjong-mat?v=67963728199989",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    635,
+    640
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Simply Scalloped",
+   "brand": "Bam Bird Boutique",
+   "img": "assets/albums/east-meets-west-emerald/mats/bam-bird-boutique-simply-scalloped.jpg",
+   "why": "Bam Bird's lavender pinstripe: the purple from the faces, kept soft.",
+   "retired": false,
+   "fym": "www.bambirdboutique.com/simply-scalloped-neoprene-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1200,
+    1198
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Hot Pink Crocodile",
+   "brand": "YOLO Mahjong",
+   "img": "assets/albums/east-meets-west-emerald/mats/yolo-mahjong-hot-pink-crocodile.jpg",
+   "why": "Hot pink croc print: the loudest pink against the blue backs.",
+   "retired": false,
+   "fym": "www.yolomahjong.com/mahjong-mat-31-5x31-5-ship-folded-4",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    638,
+    640
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Botanic Blush",
+   "brand": "Mahj & Vine",
+   "img": "assets/albums/east-meets-west-emerald/mats/mahj-vine-botanic-blush.jpg",
+   "why": "Peach and pink trellis: the peach on the faces, warm against cobalt.",
+   "retired": false,
+   "fym": "mahjandvine.com/pre-order-botanic-blush",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1160,
+    1200
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Petal Parade",
+   "brand": "Mahj & Vine",
+   "img": "assets/albums/east-meets-west-emerald/mats/mahj-vine-petal-parade.jpg",
+   "why": "Pink with a yellow and aqua frame: pink, yellow and aqua, all on the faces.",
+   "retired": false,
+   "fym": "mahjandvine.com/pre-order-sapphire-soiree-copy",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1160,
+    1200
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Limoncello Tile",
+   "brand": "Anders Ruff",
+   "img": "assets/albums/east-meets-west-emerald/mats/anders-ruff-limoncello-tile.jpg",
+   "why": "Blue and white tile with lemons: the backs' blue and the yellow star.",
+   "retired": false,
+   "fym": "shop.andersruff.com/limoncello-tile-mahjong-mat",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    744,
+    746
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Bandana – Blue/Pink accents",
+   "brand": "Bam Bird Boutique",
+   "img": "assets/albums/east-meets-west-periwinkle/mats/bam-bird-boutique-bandana-blue-pink-accents.jpg",
+   "why": "Bam Bird's pale blue bandana with pink accents: light blue under cobalt, with the faces' pink.",
+   "retired": false,
+   "fym": "www.bambirdboutique.com/bandana-neoprene-mahjong-mat?v=53345465205045",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1200,
+    1192
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "City Queen",
+   "brand": "Amanda Toppe",
+   "img": "assets/albums/east-meets-west-periwinkle/mats/amanda-toppe-city-queen.jpg",
+   "why": "Blue centre with a lilac and green floral border: the backs, plus the purple and green on the faces.",
+   "retired": false,
+   "fym": "amandatoppeart.com/city-queen",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    620,
+    620
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Pressed Flowers",
+   "brand": "Miss Mahjong",
+   "img": "assets/albums/east-meets-west-periwinkle/mats/miss-mahjong-pressed-flowers.jpg",
+   "why": "Periwinkle pressed flowers: the set's own name color.",
+   "retired": false,
+   "fym": "missmahjong.com/pressed-flowers-mahjong-playing-mat",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    640,
+    639
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Vegan Leather – Slate Blue",
+   "brand": "Peace Love Mahjong",
+   "img": "assets/albums/east-meets-west-periwinkle/mats/peace-love-mahjong-vegan-leather-slate-blue.jpg",
+   "why": "Soft slate blue: a quiet tonal ground.",
+   "retired": false,
+   "fym": "peacelovemahjong.com/leather-mat-with-mat-tube?v=67801473777956",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    621,
+    640
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Watercolor Lilies",
+   "brand": "Let's Be Besties",
+   "img": "assets/albums/east-meets-west-periwinkle/mats/let-s-be-besties-watercolor-lilies.jpg",
+   "why": "Water lilies on deep blue: the backs' blue with lilac and green from the faces.",
+   "retired": false,
+   "fym": "letsbebesties.com/watercolor-lilies-leatherette",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    640,
+    640
+   ]
+  },
+  {
+   "group": "holiday",
+   "name": "Winter Jewel",
+   "brand": "Let's Be Besties",
+   "img": "assets/albums/east-meets-west-emerald/mats/let-s-be-besties-winter-jewel.jpg",
+   "why": "A jewel-tone snowflake on teal: a winter mat in cool blues and greens.",
+   "retired": false,
+   "fym": "letsbebesties.com/winter-jewel-neoprene-mahjong-mat",
+   "lowres": false,
+   "holiday": true,
+   "partner": true,
+   "px": [
+    1200,
+    1200
+   ]
+  },
+  {
+   "group": "holiday",
+   "name": "Watercolor Christmas Tree",
+   "brand": "Anders Ruff",
+   "img": "assets/albums/east-meets-west-emerald/mats/anders-ruff-watercolor-christmas-tree.jpg",
+   "why": "Lime centre with a red and green border: bright, like the faces.",
+   "retired": false,
+   "fym": "shop.andersruff.com/watercolor-christmas-tree-mahjong-mat",
+   "lowres": false,
+   "holiday": true,
+   "partner": true,
+   "px": [
+    1200,
+    1200
+   ]
+  }
+ ]
+}

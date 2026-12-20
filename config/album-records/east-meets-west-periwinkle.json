@@ -1,0 +1,38 @@
+{
+ "_about": "Album record (Album Playbook). Started 2026-12-19T23:02-05:00 by Main (night queue). Bam Bird album plan, doc 87a (calendar: week of Jan 25).",
+ "set": "east-meets-west-periwinkle",
+ "name": "East Meets West Periwinkle",
+ "brand": "Bam Bird Boutique",
+ "fym_slug": "bam-bird-boutique-east-meets-west-periwinkle",
+ "status": "DRAFT SPEC Dec 19 2026: 36 everyday + 2 holiday. Sister of East Meets West Emerald. Waiting: her tile-photo yes, racks, colour card, discovery, more holiday mats, then cards + review page + HQ Albums.",
+ "spec": "scripts/albumcard/specs/east-meets-west-periwinkle_dec19.json",
+ "leftout": "scripts/albumcard/specs/east-meets-west-periwinkle_leftout.json",
+ "tile_photo": {
+  "file": "site-app/fym-v92/t92/bam-bird-emw-periwinkle-split.jpg",
+  "source": "The FYM photo (faces | backs split). Not looked at tonight: the download failed in the sandbox; check before asking her.",
+  "asked_at": null,
+  "approved_at": null
+ },
+ "colours": {
+  "back": [
+   "#0644d1",
+   "cobalt / periwinkle blue (app data)"
+  ],
+  "faces": "same as Emerald"
+ },
+ "racks_draft": [],
+ "cover": {
+  "rule": "back colour",
+  "colour": "#0644d1",
+  "files_in": "blue group of the rainbow row"
+ },
+ "sister": "east-meets-west-emerald",
+ "owed": [
+  "look at the tile photo, then her yes",
+  "racks",
+  "colour card",
+  "holiday mats (only 2)",
+  "discovery",
+  "cards, review page, HQ Albums"
+ ]
+}
