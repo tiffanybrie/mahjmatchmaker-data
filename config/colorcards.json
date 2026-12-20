@@ -3436,6 +3436,87 @@
    "shop": "Shop MCM · Bam Bird Boutique",
    "shop_m": "Shop MCM · Bam Bird Boutique",
    "_draft": "Dec 19 2026 draft (Main). Racks are a draft; hers to pick."
+  },
+  "east-meets-west-tortoise-shell": {
+   "name": "East Meets West Tortoise Shell",
+   "col": "#7a3f1a",
+   "brand": "Bam Bird Boutique",
+   "sub": "Tortoise shell backs, bright faces",
+   "title_min": 32,
+   "backs": [
+    [
+     "TORTOISE",
+     "#7a3f1a",
+     "amber & brown back",
+     "assets/covers/backs/emw-tortoise.jpg"
+    ],
+    [
+     "IVORY",
+     "#f4efe6",
+     "face layer"
+    ]
+   ],
+   "faces": [
+    [
+     "ORANGE",
+     "#f08a2e"
+    ],
+    [
+     "COBALT",
+     "#2f55d4"
+    ],
+    [
+     "MINT",
+     "#9fd9c4"
+    ],
+    [
+     "YELLOW",
+     "#e9e04a"
+    ],
+    [
+     "PURPLE",
+     "#7f659a"
+    ],
+    [
+     "PINK",
+     "#d94f8a"
+    ],
+    [
+     "PEACH",
+     "#e8a279"
+    ]
+   ],
+   "racks": [
+    "Bam Bird Boutique Lucite – Tortoise",
+    "Bam Bird Boutique Walnut"
+   ],
+   "rack_imgs": {
+    "Bam Bird Boutique Lucite – Tortoise": "assets/racks/card/bam-bird-boutique-lucite-tortoise.png",
+    "Bam Bird Boutique Walnut": "assets/racks/card/bam-bird-boutique-walnut.png"
+   },
+   "tile": "assets/tiles/album/east-meets-west-tortoise-shell-split.jpg",
+   "tag": [
+    "Tortoise + brights",
+    "orange, blue, pink & purple faces"
+   ],
+   "mats": [
+    "East Meets West – Magenta",
+    "Tortoiseshell After Dark",
+    "Vegan Leather – Caramel"
+   ],
+   "mat_imgs": {
+    "East Meets West – Magenta": "assets/albums/east-meets-west-tortoise-shell/mats/bam-bird-boutique-east-meets-west-magenta.jpg",
+    "Tortoiseshell After Dark": "assets/albums/east-meets-west-tortoise-shell/mats/bougie-mahjong-tortoiseshell-after-dark.jpg",
+    "Vegan Leather – Caramel": "assets/albums/east-meets-west-tortoise-shell/mats/bam-bird-boutique-vegan-leather-caramel.jpg"
+   },
+   "mat_labels": {
+    "East Meets West – Magenta": "EMW Magenta",
+    "Tortoiseshell After Dark": "Tortoiseshell After Dark",
+    "Vegan Leather – Caramel": "Caramel"
+   },
+   "shop": "Shop East Meets West · Bam Bird Boutique",
+   "shop_m": "Shop East Meets West · Bam Bird Boutique",
+   "_draft": "Dec 19 2026 draft (Main). Racks are a draft; hers to pick."
   }
  },
  "_note_oct19_catchup": "Oct 19 catch-up: shangri-la, lilac-soiree, preppy-soiree, spring-love, sunday-tile-set got mat_imgs/rack_imgs and were rendered with the existing style. They use 'tag' (factual). When Tiffany approves the Papaya profile_line style, add profile_line to each set and re-run build.py <key>; nothing else changes."

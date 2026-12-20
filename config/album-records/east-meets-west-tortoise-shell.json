@@ -1,0 +1,46 @@
+{
+ "_about": "Album record (Album Playbook). Started 2026-12-19T23:34-05:00 by Main (night queue).",
+ "set": "east-meets-west-tortoise-shell",
+ "name": "East Meets West Tortoise Shell",
+ "brand": "Bam Bird Boutique",
+ "fym_slug": "bam-bird-boutique-east-meets-west-tortoise-shell",
+ "status": "DRAFT SPEC Dec 19 2026: 38 everyday + 2 holiday by sight from a colour shortlist of 88. Waiting: her tile-photo yes, racks, discovery (TNT, Etsy, Amazon), then cards + review page + HQ Albums.",
+ "spec": "scripts/albumcard/specs/east-meets-west-tortoise-shell_dec19.json",
+ "leftout": "scripts/albumcard/specs/east-meets-west-tortoise-shell_leftout.json",
+ "tile_photo": {
+  "file": "assets/tiles/album/east-meets-west-tortoise-shell-scatter.jpg",
+  "source": "The FYM photo (scatter of faces and backs on white). Never recoloured. A faces | backs split also exists: assets/tiles/v94/bam-bird-emw-tortoise-split.jpg.",
+  "asked_at": "2026-12-19T23:34-05:00"
+ },
+ "colours_by_sight": {
+  "back": [
+   "#7a3f1a",
+   "amber and dark brown tortoise shell"
+  ],
+  "faces": "same as East Meets West Emerald"
+ },
+ "racks_draft": [
+  "Bam Bird Boutique Lucite – Tortoise",
+  "Bam Bird Boutique Walnut"
+ ],
+ "racks_note": "Bam Bird's own racks (her Nov 26 rule; the live Classic Tortoise album leads with Lucite Tortoise). Draft only.",
+ "cover": {
+  "rule": "textured back: clip the tortoise itself (Tiffany Dec 19 9:31pm)",
+  "texture": "assets/covers/backs/emw-tortoise.jpg",
+  "files_in": "brown group of the rainbow row",
+  "draft": "assets/covers/drafts-dec19/east-meets-west-tortoise-shell-cover.jpg"
+ },
+ "sisters": [
+  "east-meets-west-emerald",
+  "east-meets-west-periwinkle"
+ ],
+ "stock_note": "Sold out on Dec 18 (doc 87a): the album waits for the restock.",
+ "colorcard_img": "assets/colorcards/east-meets-west-tortoise-shell/00-east-meets-west-tortoise-shell-mahjong-tiles-color-guide-mobile.jpg",
+ "owed": [
+  "her yes on the tile photo",
+  "racks",
+  "holiday mats (only 2)",
+  "discovery",
+  "cards, review page, HQ Albums"
+ ]
+}
