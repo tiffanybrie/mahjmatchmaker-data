@@ -123,3 +123,5 @@ Test a discount code. Type a password. Solve a CAPTCHA. Make a second request fo
 - WAITING (Main, Sat Dec 19 2026 12:30am ET, her Chrome): /mah-jongg-maven-discount-code. REAL EDIT saved: one FAQ line with the real discount (visible FAQ + FAQ data), her yes Dec 19 12:21am; dates untouched. Saved, NOT requested.
 - WAITING (Main, Sat Dec 19 2026 12:30am ET, her Chrome): /splash-of-color-discount-code. REAL EDIT saved: one FAQ line with the real discount (visible FAQ + FAQ data), her yes Dec 19 12:21am; dates untouched. Saved, NOT requested.
 - WAITING (Main, Sat Dec 19 2026 9:05am ET, her Chrome): /maison-mahj-discount-code. REAL EDIT saved: Dark Wood Racks card now shows the dark wood racks photo (was the ombre acrylic racks photo); featured tile set card changed from House Line No. 1 to Empire State of Mahj, her favourite (her words 8:46am). Title, dates, verified line, FAQ untouched. Saved, NOT requested.
+
+- WAITING (added by Main Dec 20 12:08AM ET): https://www.mahjmatchmaker.com/mahjong-tile-matches (Newest first sort added Dec 20; saved code block)

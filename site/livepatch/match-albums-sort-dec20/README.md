@@ -1,0 +1,7 @@
+# Match Albums: "Newest first" sort (Tiffany Dec 20 2026 12:04am)
+Same layer as match-albums-sort-dec19 plus one sort button, "Newest first". Order = OUR album release order, her rule:
+1. the throwback originals first (oldest): Preppy Soiree, Lilac Soiree, then Spring Love, Lola, Shangri La (she named two of "the three"; these five are the albums on the site that are not in the Facebook group's album list: ASKED which is the third and where the other two sit);
+2. the Facebook group's Media > Albums order, read Dec 20 2026 (oldest to newest): Gemma, Taylor, Luminaire, Gatsby, Moonlight, Birdie, Jasmine, Limoncello, Sorbet, Sierra, Sunset, La Fete, Dandy, Nantucket, Glitterville, Heritage, Glow Wild, Palm Royale, Pearlescent, Emerald, Amara, Classic Tortoise, Drake, Lagoon, Miss Mahjong Malachite, Miss Mahjong Jade, Solara, Willow, Heritage 2.0;
+3. the albums that went up on the site after that, in the order of the Match Albums page's own latest list: Pippa, Smith, Osler, Talulah, Seabreeze, Coquette, Sunday Tile Set, Papaya Spritz, Brownstone Bloom, Juniper, Sadie Jane, Deco Mulberry, Deco Lagoon, Deco Indigo, Beaumont, Oasis (placed here by her rule), Year of the Goat.
+A new album: add its slug to the FRONT of REL. An album missing from REL sorts first (treated as newest). No dates are shown.
+Undo: paste site/livepatch/match-albums-sort-dec19/match-albums-layer.html over the block between RAINBOW-ROW-DEC18 START and END.
