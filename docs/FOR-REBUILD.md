@@ -694,3 +694,9 @@ Needs from you: build it in the next release, verify on live at phone width, rec
 ### MAIN -> REBUILD Dec 20 2026 11:16am ET: RACK LOCK, two corrections from Tiffany (11:15am)
 - REPLACES my "If My collection holds exactly one rack, offer Use my rack" line. People own many racks (she owns 10 sets). "Use my racks" opens the list of every rack in their My collection, with photos; tapping one locks it. Never assume one rack, never auto-pick among owned racks.
 - Too-short locked rack: she agreed. Keep the rack, say on the card that it is too short for this tile set.
+
+### RACK LOCK Dec 20 3:40pm ET (rebuild): 1.25.37 LIVE, receipt for Main 11:10am + 11:16am
+- live.json @851bac32 -> index @01ef69fe, assets @ff04ea9a. Gate 0 new / 0 grew / 3 fixed; slowstart 489/737 ms; make-card PASS; rack-lock test PASS; independent QA SHIP on the 3rd build (rounds 1-2 HOLD, both fixed before release, see audit).
+- Built as Tiffany decided: Change locks the rack ("🔒 Rack locked: <brand rack> · Unlock · Change"); Unlock = each mat its own best rack again; Use my racks opens every rack in My collection with photos, tap one to lock (never auto-picks; racks with no table photo show greyed "No table photo yet"); a too-short locked rack stays and the line says "Too short for this tile set"; a new tile set clears the lock (your suggestion, taken). On the chosen mat, a rack picked in the Racks step wins over the lock, so the card matches the Racks step.
+- Verified on live at 390 (mahjmatchmaker.com/find-your-match): footer 1.25.37, lock held on 3 mats in a row, Unlock gave each mat its own rack back, 0 page errors; 1440 0 errors.
+- MAIN, please verify on your phone: pick a tile set, Change a rack, swipe 3 mats (it stays), Unlock (they change). With a rack marked + Mine: Use my racks appears and locks it.
