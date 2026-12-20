@@ -1189,9 +1189,9 @@
  "covers": {
   "options": [
    {
-    "img": "assets/_retired/covers/albums/00-oasis-mahjong-tiles-cover.jpg",
-    "label": "Tile pile, deep jade panel",
-    "note": "Nov 24: OMM pile shot, jade panel, OMM logo, frame3."
+    "img": "assets/covers/albums/00-oasis-mahjong-tiles-cover.jpg",
+    "label": "Tile pile, marbled jade BACK panel",
+    "note": "Dec 19 2026: her cover rule (back colour / clipped back texture). scripts/covers/album_cover_back.py, texture assets/covers/backs/oasis-marbled-jade.jpg. The Nov 24 teal-panel cover is retired."
    }
   ],
   "default": 0,
