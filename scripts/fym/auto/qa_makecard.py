@@ -41,6 +41,16 @@ async def one(p, port, mode):
         if mode == 'only':
             await pg.evaluate("([t,m,r])=>{[t,m,r].filter(Boolean).forEach(x=>{if(!OWN.has(x))OWN.tog(x)});collMode('only','smoke',true);}",
                               ['t:' + await pg.evaluate("i=>D.sets[i].slug", i), 'm:' + mat, ('r:' + rk) if rk else None]); await pg.wait_for_timeout(1500)
+        # Dec 20 (QA HOLD on 1.25.34): with racks picked, every "Racks shown" line names the rack its card draws, nothing else
+        rk0 = await pg.evaluate("()=>{if(!window.UX1PUT)return null;try{if(S.mode!=='table')return {n:0,skip:'not table'};UX1PUT();}catch(e){return {err:String(e)}}const bad=[];let n=0;document.querySelectorAll('.scard[id=\"top-m\"]').forEach(c=>{const el=c.querySelector('.rksh .rkn');if(!el)return;n++;let rk=null;try{rk=R2CTX(c).rack}catch(e){}const want=rk?RACKFULL(rk):'';if(el.textContent!==want)bad.push(el.textContent+' != '+want)});return {n,bad}}")
+        if mode == 'off' and rk:   # QA's repro: racks picked, then back to swiping mats: lines must follow the drawn rack
+            await pg.evaluate(TAP, {'data-unpeek': ''}); await pg.wait_for_timeout(1200)
+            sw = await pg.evaluate("()=>{if(!window.UX1PUT)return null;try{if(S.mode!=='table')return {n:0,skip:'not table'};UX1PUT();}catch(e){return {err:String(e)}}const bad=[];let n=0;document.querySelectorAll('.scard[id=\"top-m\"]').forEach(c=>{const el=c.querySelector('.rksh .rkn');if(!el)return;n++;let rk=null;try{rk=R2CTX(c).rack}catch(e){}const want=rk?RACKFULL(rk):'';if(el.textContent!==want)bad.push(el.textContent+' != '+want)});return {n,bad}}")
+            await pg.evaluate("()=>{const d=matDeck();if(d[1]){S.peek=d[1];}try{renderAll()}catch(e){}}"); await pg.wait_for_timeout(1200)
+            sw2 = await pg.evaluate("()=>{if(!window.UX1PUT)return null;try{if(S.mode!=='table')return {n:0,skip:'not table'};UX1PUT();}catch(e){return {err:String(e)}}const bad=[];let n=0;document.querySelectorAll('.scard[id=\"top-m\"]').forEach(c=>{const el=c.querySelector('.rksh .rkn');if(!el)return;n++;let rk=null;try{rk=R2CTX(c).rack}catch(e){}const want=rk?RACKFULL(rk):'';if(el.textContent!==want)bad.push(el.textContent+' != '+want)});return {n,bad}}")
+            out['rksh_swipe'] = [sw, sw2]
+            await pg.evaluate(TAP, {'data-mock': mat}); await pg.wait_for_timeout(1200)
+        out['rksh'] = rk0
         btn = pg.locator('button.uxfin:visible').first; out['btn'] = await btn.inner_text(timeout=10000)
         await btn.click(timeout=10000); await asyncio.sleep(4)
         out['card'] = await asyncio.wait_for(pg.evaluate("()=>{const h=document.querySelector('.shop>h3');return h?h.textContent:null}"), 15)
@@ -55,6 +65,6 @@ async def main():
     modes = ['off'] + (['only'] if 'window.collMode' in h else [])
     async with async_playwright() as p:
         res = [await one(p, port, m) for m in modes]
-    ok = all(r.get('card') and not r.get('errs') and not r.get('exc') for r in res)
+    ok = all(r.get('card') and not r.get('errs') and not r.get('exc') and not any((x or {}).get('bad') or (x or {}).get('err') for x in [r.get('rksh')] + list(r.get('rksh_swipe') or [])) for r in res)
     print(('MAKECARD PASS ' if ok else 'MAKECARD FAIL ') + json.dumps(res)); return 0 if ok else 1
 sys.exit(asyncio.run(main()))

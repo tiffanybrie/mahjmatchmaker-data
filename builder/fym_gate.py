@@ -2259,6 +2259,15 @@ try:
         _s179 = sys.argv[sys.argv.index('--site') + 1]; _o, _w = _g179(os.path.dirname(os.path.abspath(_s179)), 'website copy'); F += _o
         for _x in _w: print('FYM GATE WARNING ' + _x)
 except Exception as _e179: F.append(f"[179] size budgets did not run: {_e179}")
+# [180] Dec 20 2026: a tile set with no tile width (T.tw) counts as LARGE tiles (RFIT), so its own brand's 18 / 18.5-inch racks sink
+# behind every other brand (Juniper, Sadie Jane, Beaumont, Oasis: gate [60] 116 lines). Every visible set whose maker sells racks that
+# short needs its width (config/fym-rack-fit-nov01.json sets, from the product page; builder/fym_fix_dec20/tile_widths.py).
+try:
+    _sh180 = {r.get('bn') for r in D['racks'].values() if not r.get('hid') and r.get('len') and r['len'] <= 18.5}
+    _m180 = sorted(s['slug'] for s in D['sets'] if vis(s) and (T.get(s['tile']) or {}).get('tw') is None
+                   and (s.get('maker') in _sh180 or (T.get(s['tile']) or {}).get('bn') in _sh180))
+    if _m180: F.append(f"[180] {len(_m180)} tile sets have no tile width although their brand's own racks are short: " + '; '.join(_m180))
+except Exception as _e180: F.append(f"[180] tile width check did not run: {_e180}")
 if F:
     print(f"FYM GATE: FAIL ({len(F)} problems)")
     for f in F: print('  ' + f)

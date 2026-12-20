@@ -6,7 +6,7 @@ let last='';
 function put(){try{
  if(S.mode!=='table'||!document.body.classList.contains('tvmode')){document.querySelectorAll('.rksh').forEach(x=>x.remove());last='';return;}
  document.querySelectorAll('[id^="s-"] .scard[id="top-m"]').forEach(c=>{const tx=c.querySelector('.meta .tx');if(!tx)return;let rk=null;try{const x=window.R2CTX&&R2CTX(c);rk=x&&x.rack;}catch(e){}
-  const P=(S.rpick||[]).filter(r=>R[r]);const L=P.length?P:(rk&&R[rk]?[rk]:[]);
+  /*QA 1.25.34 HOLD: name only the rack this card draws (the table draws one rack; picks show only on the chosen mat)*/const L=rk&&R[rk]?[rk]:[];
   const want=L.length?`Racks shown: <span class="rkn">${L.map(r=>esc(RF(r))).join(' + ')}</span> <button type="button" class="rkchg" data-r2open="racks">Change</button>`:'';
   let el=tx.querySelector('.rksh');
   if(!want){if(el)el.remove();return;}
