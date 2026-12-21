@@ -100,3 +100,4 @@ Not yet compiled: Nov 24 to Dec 2. Dec 3 lines marked UNCONFIRMED were logged as
 | 2026-12-20 23:13 | /mahjong-tile-matches | indexing task | OK | Dec 19-20 real edits (Oasis tile, recents-on-top + Sort row, Newest first sort, cover swap); last crawl before: Dec 14 3:53:35pm. Slots 4 of 11 before click. |
 | 2026-12-20 23:14 | /beaumont-mahjong-tile-matches | indexing task | OK | Dec 18 flip-through layer + Dec 20 cover swap by back-colour rule (real edits); last crawl before: Dec 11 1:14:46pm. Slots 5 of 11 before click. |
 | 2026-12-20 23:15 | /year-of-the-goat-mahjong-tile-matches | indexing task | OK | Dec 18 flip-through layer + Dec 20 cover swap (real edits); last crawl before: Dec 14 3:54:18pm. Slots 6 of 11 before click. |
+| 2026-12-20 23:17 | /sadie-jane-mahjong-tile-matches | indexing task | OK | Dec 18 flip-through layer + Dec 20 cover swap (real edits); last crawl before: Dec 12 1:57:46pm. Slots 7 of 11 before click. |
