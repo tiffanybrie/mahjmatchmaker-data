@@ -586,6 +586,23 @@
   {
    "partner": true,
    "urgency": "NOW",
+   "found": "2026-12-21T13:30",
+   "date": "2026-12-21",
+   "day": "Mon 12/21",
+   "time": "In stock now",
+   "brand": "Charleston Mahjong Club",
+   "tag": "tiles",
+   "restock": true,
+   "source": "store",
+   "source_kind": "store",
+   "what": "The Après Ski Club Edition full-size tile set ($400) is back in stock on their website.",
+   "buy": "https://www.charlestonmahjongclub.com/products/apres-ski-edition-tile-set",
+   "url": "https://www.charlestonmahjongclub.com/products/apres-ski-edition-tile-set",
+   "img": "https://cdn.shopify.com/s/files/1/0880/7160/2481/files/Apres_Ski_Intro_White.jpg?v=1737324126"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
    "found": "2026-12-21T09:30",
    "date": "2026-12-20",
    "day": "Sun 12/20",
@@ -1906,7 +1923,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-21T09:35",
+ "updated": "2026-12-21T13:32",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
@@ -1934,6 +1951,24 @@
    "src": "instagram"
   },
   {
+   "date": "2026-12-21",
+   "brand": "Sweet Jojo Mahjong",
+   "partner": true,
+   "kind": "launch",
+   "what": "A little color goes a long way at the Mahjong table! 🎨💙\n\nMeet our TWO NEW Blue Abstract Collection Mahjong Mats, designed to pair with our Blue Abstract Melamin",
+   "url": "https://www.instagram.com/p/DhNqQGvCN2J/",
+   "src": "instagram"
+  },
+  {
+   "date": "2026-12-21",
+   "brand": "Mahjong by SI",
+   "partner": true,
+   "kind": "sale",
+   "what": "Game day looks good on the mahjong table. 🏈🀄 Ready to play The Mahj Bowl?\n\nThis Mahjong Monday, swipe to see the bracket and pick one team you think will win it",
+   "url": "https://www.instagram.com/p/DhNwpAvlFU0/",
+   "src": "instagram"
+  },
+  {
    "date": "2026-12-20",
    "brand": "Averill",
    "partner": true,
@@ -1944,11 +1979,11 @@
   },
   {
    "date": "2026-12-20",
-   "brand": "Charleston Mahjong Club",
+   "brand": "Mahjong by SI",
    "partner": true,
-   "kind": "collab",
-   "what": "From game night to date night, we’ve got you covered. 💕\n\nThe OTG x CMC #5 Clutch & Card Bag is the perfect accessory for an afternoon of mahj or an evening of m",
-   "url": "https://www.instagram.com/p/DhL96yfRJ8d/",
+   "kind": "sale",
+   "what": "🏈 Eight teams left. Who’s your pick? 🀄\n\nThe Mahj Bowl quarterfinals are open! Pick one team to win its game. If you’re right, we’ll email you 20% off any full-p",
+   "url": "https://www.instagram.com/p/DhLy3uMiX9s/",
    "src": "instagram"
   },
   {
@@ -2219,19 +2254,10 @@
   },
   {
    "date": "2026-12-14",
-   "brand": "Mahjong Studios",
-   "partner": true,
-   "kind": "launch",
-   "what": "OPEN BOX - Mahjong Studios – American Mahjong Tile Set",
-   "url": "https://mahjongstudios.com/products/open-box-mahjong-studios-american-mahjong-tile-set",
-   "src": "store"
-  },
-  {
-   "date": "2026-12-14",
    "brand": "Splash of Color",
    "partner": true,
    "kind": "launch",
-   "what": "4 new listings: Drowsy Doxie Tea Time Paws And Posh Mahjong Mat Slee kSurface; Preppy Paws And Tea Time Mahjong Mat Sleek Surface; Posh Pearls And Furry Friends Dog Mahjong Mat Sleek Surface; The Dragon Wears Pearls Posh  Mahjong Mat Sleek Surface",
+   "what": "2 new listings: Drowsy Doxie Tea Time Paws And Posh Mahjong Mat Slee kSurface; Preppy Paws And Tea Time Mahjong Mat Sleek Surface",
    "url": "https://splashofcolorco.com/products/drowsy-doxie-tea-time-paws-and-posh-mahjong-mat-slee-ksurface",
    "src": "store"
   }
@@ -2247,9 +2273,9 @@
   "Bougie Mahjong",
   "Piper Chase Studios"
  ],
- "updatedAt": "2026-12-21T14:27:43+00:00",
+ "updatedAt": "2026-12-21T18:27:33+00:00",
  "sources": {
-  "store_run": "2026-12-21T14:24:29+00:00",
-  "ig_run": "2026-12-21T14:27:41.126032+00:00"
+  "store_run": "2026-12-21T18:24:37+00:00",
+  "ig_run": "2026-12-21T18:27:31.947818+00:00"
  }
 }
