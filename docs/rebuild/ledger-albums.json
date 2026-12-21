@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20 14:24Z",
+ "generated": "2026-12-21 01:24Z",
  "rule": "true/false = read from the live site just now. unknown = nothing checked it; never read as done.",
  "rows": [
   {
@@ -437,12 +437,12 @@
    "set": "empire-state-of-mahj",
    "brand": "Maison Mahj",
    "slot": null,
-   "record_status": "TILE PHOTO APPROVED Dec 20 2026; cards being built",
+   "record_status": "REVIEW PAGE ROUND 1 SENT Dec 20 2026",
    "steps": {
     "album_page_live_200": false,
     "listed_on_hub": false,
     "listed_on_brand_page": "exempt (no brand page)",
-    "review_on_hq_albums": "no review sent",
+    "review_on_hq_albums": true,
     "links_page": false,
     "fym_wired": "unknown",
     "album_opens_set_in_fym": "unknown",
@@ -934,6 +934,36 @@
     "social_approved_by_her": "unknown",
     "launch_date_set_by_her": "unknown",
     "carousel_on_album_page": "unknown",
+    "carousel_posted_planoly": "unknown",
+    "carousel_story_posted_planoly": "unknown",
+    "middle_card_posted_planoly": "unknown",
+    "reel_in_hq_social": "unknown",
+    "fb_group_public_post": "unknown",
+    "email_sent": "unknown"
+   }
+  },
+  {
+   "album": "Sunset",
+   "set": "sunset",
+   "brand": "Oh My Mahjong",
+   "slot": null,
+   "record_status": "TOP-UP CARDS Dec 20 2026: mats 1-12 she approved Dec 20 12:38am (13, 14 omitted) + 1 TNT rec; live album page untouched",
+   "steps": {
+    "album_page_live_200": true,
+    "listed_on_hub": true,
+    "listed_on_brand_page": true,
+    "review_on_hq_albums": "no review sent",
+    "links_page": true,
+    "fym_wired": "no FYM set mapped",
+    "album_opens_set_in_fym": false,
+    "indexing_requested": "unknown",
+    "match_cards_final": "unknown",
+    "profile_cards_final": "unknown",
+    "ordered_by_her": "unknown",
+    "social_drafts_on_review_card": "unknown",
+    "social_approved_by_her": "unknown",
+    "launch_date_set_by_her": "unknown",
+    "carousel_on_album_page": false,
     "carousel_posted_planoly": "unknown",
     "carousel_story_posted_planoly": "unknown",
     "middle_card_posted_planoly": "unknown",
