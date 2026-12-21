@@ -1278,6 +1278,50 @@
  ],
  "just_dropped": [
   {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-21T09:30",
+   "date": "2026-12-20",
+   "day": "Sun 12/20",
+   "time": "Out since Sun 12/20 8pm ET",
+   "brand": "Miss Mahjong",
+   "tag": "tiles",
+   "new": true,
+   "source": "store",
+   "source_kind": "store",
+   "new_proof": {
+    "kind": "store",
+    "created": "2026-12-20",
+    "published": "2026-12-20"
+   },
+   "what": "Miss Classic Jade American Mahjong Starter Set ($595, a $718 value) is new and in stock: Miss Classic in Jade tiles, a set of Jade and Brass acrylic racks, the Cherry Blossom mat and a Mahjong Press card for every player.",
+   "buy": "https://missmahjong.com/products/miss-classic-jade-american-mahjong-starter-set",
+   "url": "https://missmahjong.com/products/miss-classic-jade-american-mahjong-starter-set",
+   "img": "https://cdn.shopify.com/s/files/1/0653/2294/2602/files/Miss-Classic-Jade-American-Mahjong-Starter-Set.jpg?v=1797814042"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-21T09:30",
+   "date": "2026-12-20",
+   "day": "Sun 12/20",
+   "time": "Out since Sun 12/20 8pm ET",
+   "brand": "Miss Mahjong",
+   "tag": "tiles",
+   "new": true,
+   "source": "store",
+   "source_kind": "store",
+   "new_proof": {
+    "kind": "store",
+    "created": "2026-12-20",
+    "published": "2026-12-20"
+   },
+   "what": "Miss Heirloom American Mahjong Starter Set with Racks ($425, a $548 value) is new and in stock: the Hallmark x Miss Mahjong Miss Heirloom bundle (tiles, mat, display box) with a set of clear scalloped racks and a Mahjong Press card for every player.",
+   "buy": "https://missmahjong.com/products/miss-heirloom-american-mahjong-starter-set-with-racks",
+   "url": "https://missmahjong.com/products/miss-heirloom-american-mahjong-starter-set-with-racks",
+   "img": "https://cdn.shopify.com/s/files/1/0653/2294/2602/files/Miss-Heirloom-American-Mahjong-Starter-Set_ee135e63-c639-4ddc-8d2a-10f5dfb5615c.jpg?v=1797816077"
+  },
+  {
    "urgency": "NOW",
    "date": "2026-12-21",
    "day": "Mon 12/21",
@@ -9699,7 +9743,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-21T00:10",
+ "updated": "2026-12-21T09:35",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",

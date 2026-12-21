@@ -1,17 +1,19 @@
-# Partner launches & restocks (2026-12-20 23:24 UTC)
+# Partner launches & restocks (2026-12-21 14:24 UTC)
 
-## Since last run: 9 to act on
-- **NEW VARIANT** Let's Be Besties · Porcelain & Posies AC Studios Artist Mahjong Mat (mat) · Neoprene (31.5") · https://letsbebesties.com/products/porcelain-posies-ac-studios-artist-mahjong-mat
-- **NEW VARIANT** Let's Be Besties · Ducking Away AC Studios Artist Mahjong Mat (mat) · Neoprene (31.5") · https://letsbebesties.com/products/ducking-away-ac-studios-artist-mahjong-mat
-- **NEW VARIANT** Let's Be Besties · Tomato Tango AC Studios Artist Mahjong Mat (mat) · Neoprene (31.5") · https://letsbebesties.com/products/tomato-tango-ac-studios-artist-mahjong-mat
-- **NEW VARIANT** Let's Be Besties · Swimming Tigers AC Studios Artist Mahjong Mat (mat) · Neoprene (31.5") · https://letsbebesties.com/products/swimming-tigers-ac-studios-artist-mahjong-mat
-- **NEW VARIANT** Let's Be Besties · Rosy Posy AC Studios Artist Mahjong Mat (mat) · Neoprene (31.5") · https://letsbebesties.com/products/rosy-posy-ac-studios-artist-mahjong-mat
-- **NEW VARIANT** Let's Be Besties · Pink Panther Party AC Studios Artist Mahjong Mat (mat) · Neoprene (31.5") · https://letsbebesties.com/products/pink-panther-party-ac-studios-artist-mahjong-mat
-- **NEW VARIANT** Let's Be Besties · Koi After Dark AC Studios Artist Mahjong Mat (mat) · Neoprene (31.5") · https://letsbebesties.com/products/koi-after-dark-ac-studios-artist-mahjong-mat
-- **NEW VARIANT** Let's Be Besties · Garden Etchings AC Studios Artist Mahjong Mat (mat) · Neoprene (31.5") · https://letsbebesties.com/products/garden-etchings-ac-studios-artist-mahjong-mat
-- **NEW VARIANT** Let's Be Besties · Floral Embers AC Studios Artist Mahjong Mat (mat) · Neoprene (31.5") · https://letsbebesties.com/products/floral-embers-ac-studios-artist-mahjong-mat
+## Since last run: 8 to act on
+- **NEW** Miss Mahjong · Miss Classic Jade American Mahjong Starter Set (tiles) · https://missmahjong.com/products/miss-classic-jade-american-mahjong-starter-set
+- **NEW** Miss Mahjong · Miss Heirloom American Mahjong Starter Set with Racks (tiles) · https://missmahjong.com/products/miss-heirloom-american-mahjong-starter-set-with-racks
+- **RESTOCK** Virora Mahjong · Pomélia Mahjong Tiles (tiles) · https://www.viroramahjong.com/products/pomelia-mahjong-tiles
+- **NEW VARIANT** Virora Mahjong · Pomélia Mahjong Tiles (tiles) · Tangerine · https://www.viroramahjong.com/products/pomelia-mahjong-tiles
+- **RESTOCK** Virora Mahjong · Peacock Blue Magnetic Acrylic Rack & Pusher Set (rack) · Peacock Blue · https://www.viroramahjong.com/products/peacock-blue-magnetic-acrylic-pusher
+- **NEW** Splash of Color · Posh Poodle  American Engraved Dog Themed Mahjong Tiles  4 Layer (tiles) · https://splashofcolorco.com/products/posh-poodle-american-engraved-dog-themed-mahjong-tiles-4-layer
+- **RESTOCK** Spools · Hanukkah Glow Mahjong Mat (mat) · Travel Neoprene (20.9") · https://spools.com/products/hanukkah-glow-mahjong-mat
+- **RESTOCK** Spools · Winter Jewel Mahjong Mat (mat) · Travel Neoprene (20.9") · https://spools.com/products/winter-jewel-mahjong-mat
 
 ## Created/published in the last 7 days (tiles, mats, racks)
+- 2026-12-20 · Miss Mahjong · Miss Classic Jade American Mahjong Starter Set (tiles) · available · https://missmahjong.com/products/miss-classic-jade-american-mahjong-starter-set
+- 2026-12-20 · Miss Mahjong · Miss Heirloom American Mahjong Starter Set with Racks (tiles) · available · https://missmahjong.com/products/miss-heirloom-american-mahjong-starter-set-with-racks
+- 2026-12-20 · Splash of Color · Posh Poodle  American Engraved Dog Themed Mahjong Tiles  4 Layer (tiles) · available · https://splashofcolorco.com/products/posh-poodle-american-engraved-dog-themed-mahjong-tiles-4-layer
 - 2026-12-19 · Let's Mahj On · Girly Bar Cart-Mahjong Mat (mat) · available · https://www.letsmahj-on.com/products/girly-bar-cart-mahjong-mat
 - 2026-12-19 · Let's Be Besties · Blown Glass OHBoN Studios Artist Mahjong Mat (mat) · available · https://letsbebesties.com/products/blown-glass-ohbon-studios-artist-mahjong-mat
 - 2026-12-19 · Splash of Color · The Regal Bird Bam Chinoiserie Mini Travel Mahjong Mat (travel mat) · available · https://splashofcolorco.com/products/the-regal-bird-bam-chinoiserie-mini-travel-mahjong-mat
@@ -29,6 +31,7 @@
 - 2026-12-17 · Mahj Mood · Hydrangea Harbor: MahjongandMulligans Collab Mat (mat) · available · https://mahjmood.com/products/mahjongandmulligans-collab-mat
 - 2026-12-17 · Let's Be Besties · Be Mine Valentine Simple Middle Mahjong Mat (mat) · available · https://letsbebesties.com/products/be-mine-valentine-simple-middle-mahjong-mat
 - 2026-12-17 · Let's Be Besties · Be Mine Valentine Mahjong Mat (mat) · available · https://letsbebesties.com/products/be-mine-valentine-mahjong-mat
+- 2026-12-17 · Fait à Main · White Couch Design x Tigre de Tartán Mahjong Mat — Artwork by Luisa Rangel de Alba (mat) · available · https://www.fait-a-main.com/products/white-couch-design-x-tigre-de-tartan-mahjong-mat-artwork-by-luisa-rangel-de-alba
 - 2026-12-17 · Noli June · The Country Club Set – Mahjong Tiles: Winning White (tiles) · available · https://nolijune.com/products/the-country-club-set-mahjong-tiles-winning-white
 - 2026-12-17 · Splash of Color · Modern Scandinavian Pastel Pink And Mind Posh Paws And Pearls Engraved Dog Mahjong Tiles (tiles) · available · https://splashofcolorco.com/products/modern-scandinavian-pastel-pink-and-mind-posh-paws-and-pearls-engraved-dog-mahjong-tiles
 - 2026-12-17 · Splash of Color · Limoncello Cheetah Print Engraved Dog Themed Posh Paws And Pearls Mahjong Tiles (tiles) · available · https://splashofcolorco.com/products/limoncello-cheetah-print-engraved-dog-themed-posh-paws-and-pearls-mahjong-tiles
@@ -100,15 +103,15 @@
 - mahjsquadshop.com: ok 63 products
 - maisonmahj.com: ok 45 products
 - minimahjer.com: ok 33 products
-- missmahjong.com: ok 114 products
+- missmahjong.com: ok 116 products
 - myfairmahjong.com: ok 111 products
-- nolijune.com: ok 71 products
+- nolijune.com: ok 82 products
 - peacelovemahjong.com: ok 96 products
 - rebeccaillustrated.com: ok 1023 products
 - shop.andersruff.com: ok 172 products
 - shop.brewtifully.com: ok 653 products
 - soireeallday.co: not checkable (not Shopify or blocked)
-- splashofcolorco.com: ok 2230 products
+- splashofcolorco.com: ok 2231 products
 - spools.com: ok 101 products
 - sundaymahjong.com: ok 88 products
 - sweetjojomahjong.com: ok 115 products
@@ -122,7 +125,7 @@
 - www.bamletsmahjong.com: ok 70 products
 - www.bespokemahjong.com: ok 325 products
 - www.charlestonmahjongclub.com: ok 75 products
-- www.fait-a-main.com: not checkable (not Shopify or blocked)
+- www.fait-a-main.com: ok 44 products
 - www.hiphipmahjong.com: ok 74 products
 - www.letsmahj-on.com: ok 102 products
 - www.macandmillermahjong.com: ok 45 products

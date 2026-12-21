@@ -1,28 +1,6 @@
 {
  "week_label": "Week of Sun Nov 22 – Sat Nov 28",
- "this_week": [
-  {
-   "partner": true,
-   "urgency": "SOON",
-   "found": "2026-12-18T09:40",
-   "brand": "Virora Mahjong",
-   "tag": "tiles",
-   "new": true,
-   "what": "Pomélia, a new orchard-inspired tile set ($229, coral-red backs with two blue layers), launches in stock Sun 12/20 at 5pm PST / 8pm ET. It is listed on their site now and not yet open to order.",
-   "buy": "https://www.viroramahjong.com/products/pomelia-mahjong-tiles",
-   "url": "https://www.instagram.com/reel/DhEicEZnP5R/",
-   "img": "https://cdn.shopify.com/s/files/1/0734/6605/2791/files/1_e34fd61e-fef6-4648-ac11-9377fa5043f6.jpg?v=1797557118",
-   "source": "IG reel Thu 12/17 (Virora)",
-   "source_kind": "social",
-   "date": "2026-12-20",
-   "day": "Sun 12/20",
-   "time": "Sun 12/20 at 5pm PST (8pm ET)",
-   "new_proof": {
-    "kind": "post",
-    "link": "https://www.instagram.com/reel/DhEicEZnP5R/"
-   }
-  }
- ],
+ "this_week": [],
  "coming_soon": [
   {
    "partner": true,
@@ -97,35 +75,6 @@
     "kind": "post",
     "link": "https://www.instagram.com/reel/DgwPz6CxIhk/"
    }
-  },
-  {
-   "urgency": "SOON",
-   "date": "2026-12-21",
-   "day": "Mon 12/21",
-   "time": "Arrives Mon 12/21, ships after",
-   "brand": "Mahj Mood",
-   "tag": "mat",
-   "new": true,
-   "what": "The Eloise Collection Mat, a collab with Four Winds Social ($70), arrives at Mahj Mood on Monday 12/21 and ships out right after. It is on preorder now.",
-   "buy": "https://mahjmood.com/products/the-eloise-collection-mat-collab-with-four-winds-social-pre-order-estimated-delivery",
-   "url": "https://mahjmood.com/products/the-eloise-collection-mat-collab-with-four-winds-social-pre-order-estimated-delivery",
-   "img": "https://cdn.shopify.com/s/files/1/0944/7712/3887/files/E330D0F1-8C5D-4801-AD54-CF4E03AB1690.jpg?v=1784563405",
-   "source": "IG story",
-   "partner": true,
-   "found": "2026-12-18T20:42",
-   "source_kind": "social",
-   "new_proof": {
-    "kind": "store",
-    "dates": {
-     "the-eloise-collection-mat-collab-with-four-winds-social-pre-order-estimated-delivery": "2026-12-10"
-    }
-   },
-   "history": [
-    {
-     "found": "2026-12-10T09:40",
-     "what": "The Eloise Collection Mat, a collab with Four Winds Social ($70), is listed as a preorder."
-    }
-   ]
   },
   {
    "partner": true,
@@ -634,6 +583,102 @@
   }
  ],
  "just_dropped": [
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-21T09:30",
+   "date": "2026-12-20",
+   "day": "Sun 12/20",
+   "time": "Out since Sun 12/20 8pm ET",
+   "brand": "Miss Mahjong",
+   "tag": "tiles",
+   "new": true,
+   "source": "store",
+   "source_kind": "store",
+   "new_proof": {
+    "kind": "store",
+    "created": "2026-12-20",
+    "published": "2026-12-20"
+   },
+   "what": "Miss Classic Jade American Mahjong Starter Set ($595, a $718 value) is new and in stock: Miss Classic in Jade tiles, a set of Jade and Brass acrylic racks, the Cherry Blossom mat and a Mahjong Press card for every player.",
+   "buy": "https://missmahjong.com/products/miss-classic-jade-american-mahjong-starter-set",
+   "url": "https://missmahjong.com/products/miss-classic-jade-american-mahjong-starter-set",
+   "img": "https://cdn.shopify.com/s/files/1/0653/2294/2602/files/Miss-Classic-Jade-American-Mahjong-Starter-Set.jpg?v=1797814042"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-21T09:30",
+   "date": "2026-12-20",
+   "day": "Sun 12/20",
+   "time": "Out since Sun 12/20 8pm ET",
+   "brand": "Miss Mahjong",
+   "tag": "tiles",
+   "new": true,
+   "source": "store",
+   "source_kind": "store",
+   "new_proof": {
+    "kind": "store",
+    "created": "2026-12-20",
+    "published": "2026-12-20"
+   },
+   "what": "Miss Heirloom American Mahjong Starter Set with Racks ($425, a $548 value) is new and in stock: the Hallmark x Miss Mahjong Miss Heirloom bundle (tiles, mat, display box) with a set of clear scalloped racks and a Mahjong Press card for every player.",
+   "buy": "https://missmahjong.com/products/miss-heirloom-american-mahjong-starter-set-with-racks",
+   "url": "https://missmahjong.com/products/miss-heirloom-american-mahjong-starter-set-with-racks",
+   "img": "https://cdn.shopify.com/s/files/1/0653/2294/2602/files/Miss-Heirloom-American-Mahjong-Starter-Set_ee135e63-c639-4ddc-8d2a-10f5dfb5615c.jpg?v=1797816077"
+  },
+  {
+   "urgency": "NOW",
+   "date": "2026-12-21",
+   "day": "Mon 12/21",
+   "time": "Out Mon 12/21 (preorder, ships from 12/21)",
+   "brand": "Mahj Mood",
+   "tag": "mat",
+   "new": true,
+   "what": "The Eloise Collection Mat, a collab with Four Winds Social ($70), is on preorder at Mahj Mood now and ships out starting Mon 12/21.",
+   "buy": "https://mahjmood.com/products/the-eloise-collection-mat-collab-with-four-winds-social-pre-order-estimated-delivery",
+   "url": "https://mahjmood.com/products/the-eloise-collection-mat-collab-with-four-winds-social-pre-order-estimated-delivery",
+   "img": "https://cdn.shopify.com/s/files/1/0944/7712/3887/files/E330D0F1-8C5D-4801-AD54-CF4E03AB1690.jpg?v=1784563405",
+   "source": "IG story",
+   "partner": true,
+   "found": "2026-12-18T20:42",
+   "source_kind": "social",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "the-eloise-collection-mat-collab-with-four-winds-social-pre-order-estimated-delivery": "2026-12-10"
+    }
+   },
+   "history": [
+    {
+     "found": "2026-12-10T09:40",
+     "what": "The Eloise Collection Mat, a collab with Four Winds Social ($70), is listed as a preorder."
+    }
+   ],
+   "moved_why": "Daily roll Dec 21: dated today, so out now (gate 2b)"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-18T09:40",
+   "brand": "Virora Mahjong",
+   "tag": "tiles",
+   "new": true,
+   "what": "Pomélia, a new orchard-inspired tile set ($229, coral-red backs with two blue layers), launched Sun 12/20 at 5pm PST / 8pm ET and is on their site now.",
+   "buy": "https://www.viroramahjong.com/products/pomelia-mahjong-tiles",
+   "url": "https://www.instagram.com/reel/DhEicEZnP5R/",
+   "img": "https://cdn.shopify.com/s/files/1/0734/6605/2791/files/1_e34fd61e-fef6-4648-ac11-9377fa5043f6.jpg?v=1797557118",
+   "source": "IG reel Thu 12/17 (Virora)",
+   "source_kind": "social",
+   "date": "2026-12-20",
+   "day": "Sun 12/20",
+   "time": "Out since Sun 12/20 5pm PST (8pm ET)",
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/reel/DhEicEZnP5R/"
+   },
+   "moved_why": "Daily roll Dec 21: launch date passed, reworded as out now"
+  },
   {
    "partner": true,
    "urgency": "NOW",
@@ -1546,81 +1591,6 @@
   },
   {
    "partner": true,
-   "found": "2026-12-11T18:45",
-   "date": "2026-12-13",
-   "day": "Sun 12/13",
-   "time": "LIVE now",
-   "brand": "Sunday Mahjong",
-   "urgency": "NOW",
-   "tag": "tiles",
-   "what": "Sunday Tiles small restock went live Sun 12/13 at 10am, aimed to ship by 12/17. Next restock expected late January or early February.",
-   "buy": "https://sundaymahjong.com/products/sunday-tile-set-1",
-   "url": "https://sundaymahjong.com/products/sunday-tile-set-1",
-   "source": "brand email Fri 12/11",
-   "source_kind": "email",
-   "img": "https://cdn.shopify.com/s/files/1/0946/7458/3873/files/Sunday-Mahjong-Sunday-Set-16.jpg?v=1763160080"
-  },
-  {
-   "partner": true,
-   "urgency": "NOW",
-   "found": "2026-12-13T18:25",
-   "date": "2026-12-13",
-   "day": "Sun 12/13",
-   "time": "LIVE now",
-   "brand": "Let's Be Besties",
-   "what": "New mat on their site: Cherry Me Away.",
-   "tag": "mat",
-   "new": true,
-   "buy": "https://letsbebesties.com/products/cherry-me-away-mahjong-mat",
-   "url": "https://letsbebesties.com/products/cherry-me-away-mahjong-mat",
-   "img": "https://cdn.shopify.com/s/files/1/0717/6178/9088/files/Cherry_Me_Away_33_small_file.png?v=1797202551",
-   "source": "store",
-   "source_kind": "store",
-   "handles": [
-    "cherry-me-away-mahjong-mat"
-   ],
-   "new_proof": {
-    "kind": "store",
-    "dates": {
-     "cherry-me-away-mahjong-mat": "2026-12-13"
-    }
-   }
-  },
-  {
-   "partner": true,
-   "urgency": "NOW",
-   "found": "2026-12-13T18:25",
-   "date": "2026-12-13",
-   "day": "Sun 12/13",
-   "time": "LIVE now",
-   "brand": "Let's Mahj On",
-   "what": "New mats on their site: White Sailboats, Pickle Ball, Pink Gingham and Tennis in Paradise.",
-   "tag": "mat",
-   "new": true,
-   "buy": "https://www.letsmahj-on.com/products/white-sailboats",
-   "url": "https://www.letsmahj-on.com/products/white-sailboats",
-   "img": "https://cdn.shopify.com/s/files/1/0599/5475/7737/files/Screenshot2026-12-03at3.14.25PM.png?v=1796401186",
-   "source": "store",
-   "source_kind": "store",
-   "added_by": "brand_watch_autoadd (store read, no judgement step)",
-   "handles": [
-    "white-sailboats",
-    "pickle-ball-mahjong-mat",
-    "pink-gingham-mahjong-mat",
-    "pool-pawty-mahjong-mat-copy"
-   ],
-   "new_proof": {
-    "kind": "store",
-    "dates": {
-     "white-sailboats": "2026-12-13",
-     "pickle-ball-mahjong-mat": "2026-12-13",
-     "pink-gingham-mahjong-mat": "2026-12-13",
-     "pool-pawty-mahjong-mat-copy": "2026-12-13"
-    }
-   }
-  },
-  {
-   "partner": true,
    "urgency": "NOW",
    "found": "2026-12-17T18:30",
    "date": "2026-12-17",
@@ -1753,12 +1723,12 @@
    "found": "2026-12-02T09:30",
    "nocode": true,
    "brand": "Peace Love Mahjong",
-   "what": "12 Days of Ma(hj)ical Christmas: a different item gets 20% to 30% off each day with its own code, shown on their homepage.",
-   "time": "Through mid-December",
+   "what": "Peace Love Mahjong's homepage shows a sale on now: their biggest sale, with more off the more you add to your cart, and the Lilac Splash Mat at a special price until midnight.",
+   "time": "Live now, no end date given",
    "buy": "https://peacelovemahjong.com",
    "url": "https://peacelovemahjong.com",
-   "source": "Peace Love Mahjong homepage Wed 12/2",
-   "save_note": "Each day's code is on their homepage. Whether MAHJMATCH works on top is not confirmed. Shop through our link."
+   "source": "Peace Love Mahjong homepage Mon 12/21",
+   "save_note": "Whether MAHJMATCH works on top is not confirmed. Shop through our link."
   },
   {
    "date": "2026-12-02",
@@ -1936,7 +1906,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-20T13:40",
+ "updated": "2026-12-21T09:35",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
@@ -1955,12 +1925,30 @@
  "_order_note": "`order` (Nov 22 2026) sorts brand cards inside a section, low first; items without it are 50 and keep the builder's usual order. Black Friday: 11-19 = MAHJMATCH works on top of the sale, 21-29 = not confirmed yet, 31-39 = the brand has no working MAHJMATCH code yet, 90 = the sale does not stack with MAHJMATCH (bottom). Give every new Black Friday item one of these.",
  "auto": [
   {
+   "date": "2026-12-21",
+   "brand": "Oh My Mahjong",
+   "partner": true,
+   "kind": "collab",
+   "what": "LoveShackFancy x Oh My Mahjong, IRL. 🎀 A little romance, a little whimsy and a whole lot of mahjong.\n\nMake this dreamy collaboration yours while you can! Limite",
+   "url": "https://www.instagram.com/p/DhNv_m-kQVD/",
+   "src": "instagram"
+  },
+  {
    "date": "2026-12-20",
    "brand": "Averill",
    "partner": true,
    "kind": "sale",
    "what": "🎄 30% off our Christmas Mahjong Gift Set! Now $133, down from $189.99.\n\nOn our tiles, a drum major and a drummer in feathered hats lead the Christmas parade dow",
    "url": "https://www.instagram.com/p/DhLTTQtlKSb/",
+   "src": "instagram"
+  },
+  {
+   "date": "2026-12-20",
+   "brand": "Charleston Mahjong Club",
+   "partner": true,
+   "kind": "collab",
+   "what": "From game night to date night, we’ve got you covered. 💕\n\nThe OTG x CMC #5 Clutch & Card Bag is the perfect accessory for an afternoon of mahj or an evening of m",
+   "url": "https://www.instagram.com/p/DhL96yfRJ8d/",
    "src": "instagram"
   },
   {
@@ -2126,24 +2114,6 @@
    "src": "instagram"
   },
   {
-   "date": "2026-12-13",
-   "brand": "Mac + Miller Mahjong",
-   "partner": true,
-   "kind": "collab",
-   "what": "It’s been so much fun spreading holiday cheer, collaborating with affiliates and wholesale partners for their giveaways! At the end of this week, there will be ",
-   "url": "https://www.instagram.com/p/Dg5-YBNTLch/",
-   "src": "instagram"
-  },
-  {
-   "date": "2026-12-13",
-   "brand": "rebecca illustrated",
-   "partner": true,
-   "kind": "sale",
-   "what": "The Fashionably Late Christmas Sale continues 🎨 \n\nDAY TWO IS LIVE: Buy one watercolor paint set, get one FREE, today only. \n\nOne for under the tree, one for you",
-   "url": "https://www.instagram.com/p/Dg5FnvyHaDc/",
-   "src": "instagram"
-  },
-  {
    "brand": "Mahjong Studios",
    "what": "Black Friday: 30% off with Mahjong Studios' own Black Friday code, shown on their site now, plus free US shipping over $49.",
    "partner": true,
@@ -2203,6 +2173,15 @@
    "kind": "sale"
   },
   {
+   "date": "2026-12-20",
+   "brand": "Splash of Color",
+   "partner": true,
+   "kind": "launch",
+   "what": "Posh Poodle  American Engraved Dog Themed Mahjong Tiles  4 Layer",
+   "url": "https://splashofcolorco.com/products/posh-poodle-american-engraved-dog-themed-mahjong-tiles-4-layer",
+   "src": "store"
+  },
+  {
    "date": "2026-12-19",
    "brand": "Splash of Color",
    "partner": true,
@@ -2255,15 +2234,6 @@
    "what": "4 new listings: Drowsy Doxie Tea Time Paws And Posh Mahjong Mat Slee kSurface; Preppy Paws And Tea Time Mahjong Mat Sleek Surface; Posh Pearls And Furry Friends Dog Mahjong Mat Sleek Surface; The Dragon Wears Pearls Posh  Mahjong Mat Sleek Surface",
    "url": "https://splashofcolorco.com/products/drowsy-doxie-tea-time-paws-and-posh-mahjong-mat-slee-ksurface",
    "src": "store"
-  },
-  {
-   "date": "2026-12-13",
-   "brand": "Splash of Color",
-   "partner": true,
-   "kind": "launch",
-   "what": "3 new listings: Paws And Pearls Dog Prints Extended Mahjong Rack Set of 4  Scalloped Magnetic Tile Pusher; Cavalier King Charles Spaniel Posh And Pearls Mahjong Mat Sleek Surface; Cavalier King Charles Spaniel Posh And Pearls Engraved American Mahjong Tiles  4 Layer",
-   "url": "https://splashofcolorco.com/products/paws-and-pearls-dog-prints-extended-mahjong-rack-set-of-4-scalloped-magnetic-tile-pusher",
-   "src": "store"
   }
  ],
  "np_brands": [
@@ -2277,9 +2247,9 @@
   "Bougie Mahjong",
   "Piper Chase Studios"
  ],
- "updatedAt": "2026-12-20T18:27:38+00:00",
+ "updatedAt": "2026-12-21T14:27:43+00:00",
  "sources": {
-  "store_run": "2026-12-20T18:24:29+00:00",
-  "ig_run": "2026-12-20T18:27:36.000898+00:00"
+  "store_run": "2026-12-21T14:24:29+00:00",
+  "ig_run": "2026-12-21T14:27:41.126032+00:00"
  }
 }
