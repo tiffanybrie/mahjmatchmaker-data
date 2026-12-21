@@ -37,7 +37,8 @@ Do every step that needs no browser. Put ONE item on hq/now `vip` saying exactly
 Test a discount code. Type a password. Solve a CAPTCHA. Make a second request for a page the same day. Edit a page on docs/OVERDUE.md "hand work". Request indexing from any other task or chat.
 
 ## RESERVE SLOT, ALWAYS (Tiffany Mon Dec 21 2026 1:55pm: "as a rule, I need you to always leave a check open for us. You can't run the checks to just be gone. Like when we need to make an adjustment, we need to be able to make an adjustment")
-- No sitting, task or chat ever uses the LAST of the ~11 requests in any rolling 24 hours for routine work. A sitting stops at 10 in use.
+- No sitting, task or chat ever uses the LAST TWO of the ~11 requests in any rolling 24 hours for routine work. A sitting stops at 9 in use. (Raised from one to two Dec 21 4:36pm, Tiffany "tell me how this will never happen again": after an urgent fix uses one, one is still open.)
+- ORDER: the Oh My Mahjong code page is always the FIRST request of a sitting when it is on the waiting list. A sitting never spends more than 9 in one go.
 - The reserve is only for an urgent adjustment: a fix Tiffany asks for, or the Oh My Mahjong code page when it has not been requested that ET day (her 8:07am: "you didn't hold back a slot for Oh My Mahjong"). Use `--urgent` only then.
 - Run `python3 scripts/checks/indexing_slots.py --page <url>` before EVERY request; exit 2 = RESERVE SLOT: stop, the rest waits.
 - No sitting is fired while an Oh My Mahjong page edit waits on her answer: finish the edit first. (Dec 20: the 11:05pm sitting used all 11; her 11:06pm 'c take it out' then waited ~24h.)

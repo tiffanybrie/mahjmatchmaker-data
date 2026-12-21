@@ -25,8 +25,9 @@ OMM = "oh-my-mahjong-discount-code"
 page = sys.argv[sys.argv.index("--page") + 1] if "--page" in sys.argv else ""
 omm_today = any(OMM in r[1] and r[0].date() == now.date() for r in rows if r[3] == "OK")
 urgent = "--urgent" in sys.argv or (OMM in page and not omm_today)
-if free == 1 and not urgent:
-    print("RESERVE SLOT: the last slot stays open for an urgent adjustment (Tiffany Dec 21). Stop here; the rest waits for the next sitting.")
+RESERVE = 2  # Dec 21 4:36pm: two held back, so one is still open after an urgent fix uses one
+if 0 < free <= RESERVE and not urgent:
+    print("RESERVE SLOT: the last 2 slots stay open for an urgent adjustment (Tiffany Dec 21). Stop here; the rest waits for the next sitting.")
     sys.exit(2)
 if free <= 0:
     t = live[0][0] + dt.timedelta(hours=24, minutes=5 if live[0][4] else 1)
