@@ -90,3 +90,9 @@ Method note: the favorites menu only updates after a reload, so each add was con
 - Spools: footer still has no Instagram link; not followed (never guess).
 - Sunday Mahjong read in Chrome (Planoly can't): grid has a luxurious-mats cover, a December nutcracker tiles photo, a small-business reel, tartan-table and mats reels. No dates shown. Non-partner, so not on the reshare list.
 - Reshares written to hq/social (Dec 14 week): OMM Goat reveal reel, Miss Mahjong Heirloom bundle reel, Amanda Toppe Lila post.
+
+## Dec 21 (Monday brand watch, Chrome signed in as @mahjmatchmaker, Following shown)
+- New partners since Dec 14: none (partner checklist: 48 partners, 47 live + Bloomjong still only applied, no handle yet). New ShopMy brands: none (ShopMy check Dec 21: nothing new). Nothing to follow or favorite, no handle added.
+- @sweetjojomahjong: still followed, favorite still not stuck (50 cap); unchanged, stays on OVERDUE. Spools: footer still has no Instagram link; not followed (never guess).
+- Sunday Mahjong read in Chrome (Planoly can't): grid shows a luxurious-mats cover, tiles, a tartan Christmas table and the small-business reel; no dates shown. Non-partner, so not on the reshare list.
+- Reshares written to hq/social (Dec 21 week): Miss Mahjong Darling Tortoise reel, Mac + Miller Ember Fire Classic Ivory carousel (warehouse closed Dec 22-Jan 3), Virora mats + racks reel, Mah Jongg Maven Raspberry Sparkle reel.
