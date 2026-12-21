@@ -36,9 +36,11 @@ Do every step that needs no browser. Put ONE item on hq/now `vip` saying exactly
 ## Never
 Test a discount code. Type a password. Solve a CAPTCHA. Make a second request for a page the same day. Edit a page on docs/OVERDUE.md "hand work". Request indexing from any other task or chat.
 
-## OMM SLOT HOLD (Tiffany Mon Dec 21 2026 8:07am: "That was stupid that you didn't hold back a slot for Oh My Mahjong. You should have known better.")
-- The LAST slot of any rolling 24 hours is held for https://www.mahjmatchmaker.com/oh-my-mahjong-discount-code until that page has been requested that ET day. Run `python3 scripts/checks/indexing_slots.py --page <url>` before EVERY request; exit 2 = 'LAST SLOT HELD': skip that page, it waits for the next sitting.
-- No sitting is fired (by any chat) while an Oh My Mahjong code page edit is waiting on an answer from Tiffany: finish the edit first, then fire. (Dec 20: Main fired the sitting at 11:05pm while the LoveShackFancy question was open; the sitting used all 11 slots, her 'c take it out' at 11:06pm then waited ~24h.)
+## RESERVE SLOT, ALWAYS (Tiffany Mon Dec 21 2026 1:55pm: "as a rule, I need you to always leave a check open for us. You can't run the checks to just be gone. Like when we need to make an adjustment, we need to be able to make an adjustment")
+- No sitting, task or chat ever uses the LAST of the ~11 requests in any rolling 24 hours for routine work. A sitting stops at 10 in use.
+- The reserve is only for an urgent adjustment: a fix Tiffany asks for, or the Oh My Mahjong code page when it has not been requested that ET day (her 8:07am: "you didn't hold back a slot for Oh My Mahjong"). Use `--urgent` only then.
+- Run `python3 scripts/checks/indexing_slots.py --page <url>` before EVERY request; exit 2 = RESERVE SLOT: stop, the rest waits.
+- No sitting is fired while an Oh My Mahjong page edit waits on her answer: finish the edit first. (Dec 20: the 11:05pm sitting used all 11; her 11:06pm 'c take it out' then waited ~24h.)
 
 ## Waiting list (new pages saved, not yet requested)
 - WAITING, REQUEST FIRST on Mon Dec 21 (Main, Sun Dec 20 2026 ~11:35pm ET, her Chrome, Tiffany 11:06pm "c take it out"): https://www.mahjmatchmaker.com/oh-my-mahjong-discount-code REAL EDIT saved AFTER tonight's 11:08pm request: the LoveShackFancy note removed (the only LoveShackFancy mention on the page). Dates stay December 20, 2026 x7 (curl-checked: 0 LoveShack, 7 dates, 43 album tiles). Today's request for this page is used, so it goes in at the Mon Dec 21 sitting.

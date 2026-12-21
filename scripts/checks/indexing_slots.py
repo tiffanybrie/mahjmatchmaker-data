@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """How many indexing requests are inside the rolling 24 hours, and when the next slot frees.
-Reads docs/google/INDEXING-LEDGER.md. Usage: indexing_slots.py [--at 'YYYY-MM-DD HH:MM'] (ET) [--page <url about to be requested>]. Exit 2 = last slot held for the OMM code page."""
+Reads docs/google/INDEXING-LEDGER.md. Usage: indexing_slots.py [--at 'YYYY-MM-DD HH:MM'] (ET) [--page <url about to be requested>]. Exit 2 = the last slot is the reserve; only --urgent (or OMM not yet requested today) may use it."""
 import re, sys, datetime as dt, zoneinfo, pathlib
 LIMIT = 11
 ET = zoneinfo.ZoneInfo("America/New_York")
@@ -18,13 +18,15 @@ print(f"Indexing slots at {now:%a %b %-d %-I:%M%p} ET: {len(live)} of {LIMIT} in
 for i, r in enumerate(live):
     t = r[0] + dt.timedelta(hours=24, minutes=5 if r[4] else 1)
     print(f"  frees {t:%a %-I:%M%p}{' (approx)' if r[4] else ''}: {r[1]} ({r[2]})")
-# Dec 21 2026 (Tiffany 8:07am, "you didn't hold back a slot for Oh My Mahjong"): the LAST slot in any rolling 24h is held for the
-# Oh My Mahjong code page until it has been requested that ET day. Pass --page <url> for the request you are about to make.
+# Dec 21 2026 RESERVE SLOT (Tiffany 1:55pm: "always leave a check open for us ... when we need to make an adjustment, we need to
+# be able to"): the LAST slot of any rolling 24h is NEVER used by a sitting or routine work. Only an urgent fix she asks for (or the
+# OMM code page when it has not been requested that ET day) may take it: pass --urgent. Pass --page <url> for every request.
 OMM = "oh-my-mahjong-discount-code"
 page = sys.argv[sys.argv.index("--page") + 1] if "--page" in sys.argv else ""
 omm_today = any(OMM in r[1] and r[0].date() == now.date() for r in rows if r[3] == "OK")
-if free == 1 and not omm_today and OMM not in page:
-    print("LAST SLOT HELD for https://www.mahjmatchmaker.com/oh-my-mahjong-discount-code (not requested today). Request only that page with it.")
+urgent = "--urgent" in sys.argv or (OMM in page and not omm_today)
+if free == 1 and not urgent:
+    print("RESERVE SLOT: the last slot stays open for an urgent adjustment (Tiffany Dec 21). Stop here; the rest waits for the next sitting.")
     sys.exit(2)
 if free <= 0:
     t = live[0][0] + dt.timedelta(hours=24, minutes=5 if live[0][4] else 1)
