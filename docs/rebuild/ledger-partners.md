@@ -1,6 +1,6 @@
 # Partner ledger (rebuild step 3)
 
-Generated 2026-12-21 01:24Z from the live hub (46 code pages) plus pipeline brands. `?` = not read.
+Generated 2026-12-21 14:24Z from the live hub (46 code pages) plus pipeline brands. `?` = not read.
 
 | Brand | Page | Live | Code on page | Verified line | FAQ date | Agree | Last payout row |
 |---|---|---|---|---|---|---|---|
@@ -37,7 +37,7 @@ Generated 2026-12-21 01:24Z from the live hub (46 code pages) plus pipeline bran
 | Miss Mahjong | /miss-mahjong-discount-code | yes | True | December 15, 2026 | December 15, 2026 | True | 2026-12-03 |
 | My Fair Mahjong | /my-fair-mahjong-discount-code | yes | True | December 15, 2026 | December 15, 2026 | True | 2026-12-15 |
 | Noli June | /noli-june-discount-code | yes | True | December 9, 2026 | December 9, 2026 | True | none on record |
-| Oh My Mahjong | /oh-my-mahjong-discount-code | yes | True | December 19, 2026 | December 19, 2026 | True | 2026-12-10 |
+| Oh My Mahjong | /oh-my-mahjong-discount-code | yes | True | December 20, 2026 | December 20, 2026 | True | 2026-12-10 |
 | Peace Love Mahjong | /peace-love-mahjong-discount-code | yes | True | December 15, 2026 | December 15, 2026 | True | 2026-11-03 |
 | Royal Mahjong Society | /royal-mahjong-society-discount-code | yes | True | December 8, 2026 | December 8, 2026 | True | none on record |
 | Soiree All Day | /soiree-all-day-discount-code | yes | True | December 8, 2026 | December 8, 2026 | True | none on record |
