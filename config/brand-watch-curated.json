@@ -484,27 +484,6 @@
     "kind": "post",
     "link": "https://www.instagram.com/p/DhA462_G30r/"
    }
-  },
-  {
-   "partner": true,
-   "urgency": "SOON",
-   "found": "2026-12-18T09:40",
-   "brand": "Virora Mahjong",
-   "tag": "tiles",
-   "new": true,
-   "what": "Pomélia, a new orchard-inspired tile set ($229, coral-red backs with two blue layers), launches in stock Sun 12/20 at 5pm PST / 8pm ET. It is listed on their site now and not yet open to order.",
-   "buy": "https://www.viroramahjong.com/products/pomelia-mahjong-tiles",
-   "url": "https://www.instagram.com/reel/DhEicEZnP5R/",
-   "img": "https://cdn.shopify.com/s/files/1/0734/6605/2791/files/1_e34fd61e-fef6-4648-ac11-9377fa5043f6.jpg?v=1797557118",
-   "source": "IG reel Thu 12/17 (Virora)",
-   "source_kind": "social",
-   "date": "2026-12-20",
-   "day": "Sun 12/20",
-   "time": "Sun 12/20 at 5pm PST (8pm ET)",
-   "new_proof": {
-    "kind": "post",
-    "link": "https://www.instagram.com/reel/DhEicEZnP5R/"
-   }
   }
  ],
  "coming_soon": [
@@ -581,35 +560,6 @@
     "kind": "post",
     "link": "https://www.instagram.com/reel/DgwPz6CxIhk/"
    }
-  },
-  {
-   "urgency": "SOON",
-   "date": "2026-12-21",
-   "day": "Mon 12/21",
-   "time": "Arrives Mon 12/21, ships after",
-   "brand": "Mahj Mood",
-   "tag": "mat",
-   "new": true,
-   "what": "The Eloise Collection Mat, a collab with Four Winds Social ($70), arrives at Mahj Mood on Monday 12/21 and ships out right after. It is on preorder now.",
-   "buy": "https://mahjmood.com/products/the-eloise-collection-mat-collab-with-four-winds-social-pre-order-estimated-delivery",
-   "url": "https://mahjmood.com/products/the-eloise-collection-mat-collab-with-four-winds-social-pre-order-estimated-delivery",
-   "img": "https://cdn.shopify.com/s/files/1/0944/7712/3887/files/E330D0F1-8C5D-4801-AD54-CF4E03AB1690.jpg?v=1784563405",
-   "source": "IG story",
-   "partner": true,
-   "found": "2026-12-18T20:42",
-   "source_kind": "social",
-   "new_proof": {
-    "kind": "store",
-    "dates": {
-     "the-eloise-collection-mat-collab-with-four-winds-social-pre-order-estimated-delivery": "2026-12-10"
-    }
-   },
-   "history": [
-    {
-     "found": "2026-12-10T09:40",
-     "what": "The Eloise Collection Mat, a collab with Four Winds Social ($70), is listed as a preorder."
-    }
-   ]
   },
   {
    "partner": true,
@@ -1327,6 +1277,58 @@
   }
  ],
  "just_dropped": [
+  {
+   "urgency": "NOW",
+   "date": "2026-12-21",
+   "day": "Mon 12/21",
+   "time": "Out Mon 12/21 (preorder, ships from 12/21)",
+   "brand": "Mahj Mood",
+   "tag": "mat",
+   "new": true,
+   "what": "The Eloise Collection Mat, a collab with Four Winds Social ($70), is on preorder at Mahj Mood now and ships out starting Mon 12/21.",
+   "buy": "https://mahjmood.com/products/the-eloise-collection-mat-collab-with-four-winds-social-pre-order-estimated-delivery",
+   "url": "https://mahjmood.com/products/the-eloise-collection-mat-collab-with-four-winds-social-pre-order-estimated-delivery",
+   "img": "https://cdn.shopify.com/s/files/1/0944/7712/3887/files/E330D0F1-8C5D-4801-AD54-CF4E03AB1690.jpg?v=1784563405",
+   "source": "IG story",
+   "partner": true,
+   "found": "2026-12-18T20:42",
+   "source_kind": "social",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "the-eloise-collection-mat-collab-with-four-winds-social-pre-order-estimated-delivery": "2026-12-10"
+    }
+   },
+   "history": [
+    {
+     "found": "2026-12-10T09:40",
+     "what": "The Eloise Collection Mat, a collab with Four Winds Social ($70), is listed as a preorder."
+    }
+   ],
+   "moved_why": "Daily roll Dec 21: dated today, so out now (gate 2b)"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-18T09:40",
+   "brand": "Virora Mahjong",
+   "tag": "tiles",
+   "new": true,
+   "what": "Pomélia, a new orchard-inspired tile set ($229, coral-red backs with two blue layers), launched Sun 12/20 at 5pm PST / 8pm ET and is on their site now.",
+   "buy": "https://www.viroramahjong.com/products/pomelia-mahjong-tiles",
+   "url": "https://www.instagram.com/reel/DhEicEZnP5R/",
+   "img": "https://cdn.shopify.com/s/files/1/0734/6605/2791/files/1_e34fd61e-fef6-4648-ac11-9377fa5043f6.jpg?v=1797557118",
+   "source": "IG reel Thu 12/17 (Virora)",
+   "source_kind": "social",
+   "date": "2026-12-20",
+   "day": "Sun 12/20",
+   "time": "Out since Sun 12/20 5pm PST (8pm ET)",
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/reel/DhEicEZnP5R/"
+   },
+   "moved_why": "Daily roll Dec 21: launch date passed, reworded as out now"
+  },
   {
    "partner": true,
    "urgency": "NOW",
@@ -9173,12 +9175,12 @@
    "found": "2026-12-02T09:30",
    "nocode": true,
    "brand": "Peace Love Mahjong",
-   "what": "12 Days of Ma(hj)ical Christmas: a different item gets 20% to 30% off each day with its own code, shown on their homepage.",
-   "time": "Through mid-December",
+   "what": "Peace Love Mahjong's homepage shows a sale on now: their biggest sale, with more off the more you add to your cart, and the Lilac Splash Mat at a special price until midnight.",
+   "time": "Live now, no end date given",
    "buy": "https://peacelovemahjong.com",
    "url": "https://peacelovemahjong.com",
-   "source": "Peace Love Mahjong homepage Wed 12/2",
-   "save_note": "Each day's code is on their homepage. Whether MAHJMATCH works on top is not confirmed. Shop through our link."
+   "source": "Peace Love Mahjong homepage Mon 12/21",
+   "save_note": "Whether MAHJMATCH works on top is not confirmed. Shop through our link."
   },
   {
    "date": "2026-12-02",
@@ -9697,7 +9699,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-20T13:40",
+ "updated": "2026-12-21T00:10",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
