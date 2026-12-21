@@ -2087,5 +2087,13 @@
   "back": "#32462d",
   "type": "solid",
   "src": "back photo measured (Dec 20 2026, rebuild for Main: median of the two back tiles, cream logo excluded, FYM tile photo site-app/fym-v122-6/t1226; matches the app photo-check back within 1 shade)"
+ },
+ "miss-miss-classic-jade-american-mahjong-starter-set": {
+  "back": "#629a6a",
+  "src": "auto release 1.25.38: back colour read from the store photo by the photo check"
+ },
+ "miss-miss-heirloom-american-mahjong-starter-set-with": {
+  "back": "#823762",
+  "src": "auto release 1.25.38: back colour read from the store photo by the photo check"
  }
 }
