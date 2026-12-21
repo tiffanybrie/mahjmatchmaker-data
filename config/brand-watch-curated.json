@@ -9619,6 +9619,24 @@
    "buy": "https://www.amandatoppeart.com/mahjong",
    "url": "https://www.amandatoppeart.com/mahjong",
    "hidden": true
+  },
+  {
+   "brand": "Bespoke Mahjong",
+   "partner": true,
+   "approved": null,
+   "hidden": true,
+   "tag": "sale",
+   "what": "Sale on Sale: an extra 10% off already discounted items at Bespoke Mahjong, no code needed, for a limited time (no end date given).",
+   "day": "Mon 12/21",
+   "time": "Mon 12/21, limited time, no end date",
+   "date": "2026-12-21",
+   "urgency": "NOW",
+   "found": "2026-12-21T12:55",
+   "source": "IG story",
+   "source_kind": "social",
+   "buy": "https://bespokemahjong.com/collections/sale",
+   "nocode": true,
+   "action": "Story-sourced sale: pending Tiffany's yes, never shown from a story. Terms unknown: sale items earned no commission and the code did not stack on the Dec 20 markdowns."
   }
  ],
  "nonpartners": [
@@ -9743,7 +9761,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-21T09:35",
+ "updated": "2026-12-21T12:55",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
