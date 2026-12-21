@@ -16,11 +16,13 @@ Visits include her own and Claude's test visits; no filter exists yet.
 | Nov 30-Dec 6 | 502 | Mon 11/30 175 | | | | |
 | Dec 7-13 | 620 | Fri 12/11 149 | | | | Year of the Goat week |
 | BASELINE read Tue Dec 15 1:45pm | 3,828 lifetime (41 days) | | 1,282 (1,108 card + 174 quickcard) | 135 | 47 | accounts 72; top sets lifetime: Amara 835, Papaya Spritz 215, Glow Wild 129, Juniper 95, Year of the Goat 86 |
+| Dec 14-20 | 361 (43, 48, 36, 58, 47, 75, 54; down 42% from 620) | Sat 12/19 75 | 1,438 (1,242 card + 196 quickcard); week +156 | 147; week +12 | 49; week +2 | read Mon Dec 21 2:18pm ET, 4,139 lifetime visits, 47 days, accounts 80. Week figures for cards, saves and shop clicks run from the Tue Dec 15 1:45pm baseline to this read (includes part of Mon Dec 21, 20 visits so far). Top 3 tile sets picked this week (lifetime now minus baseline): Glow Wild +11 (140), Amara +10 (845), Juniper +9 (104); Sadie Jane is at 89 but had no baseline figure (was under 86), so its week is at least +3 and not ranked. Lifetime top 8 for next week's subtraction: Amara 845, Papaya Spritz 216, Glow Wild 140, Juniper 104, Sadie Jane 89, Year of the Goat 86, Beaumont 65, Gatsby 54. |
 
 ## Social next to it (same read, Planoly, Nov 15-Dec 15)
 Instagram: 586 followers; 13 posts; reach 1,192 accounts in 30 days (998 non-followers, 195 followers); 44 likes, 3 comments, 6 shares, 4 saves; 81 new follows. Typical post reach 30-100. Best: Dear Santa reel Nov 17 (636 reach, short caption, one tile set). "Comment MATCH" auto-reply: 3 sends LIFETIME (2 post, 1 story).
 Facebook Page analytics: not available through Planoly (Page connected without the insights permission).
 READ: Find Your Mat-ch gets about 600 visits a week; Instagram cannot be sending them (3 MATCH replies ever). The app's traffic comes from somewhere else, most likely Google and the site itself; confirm in Squarespace Analytics.
+Mon Dec 21 (Planoly, Dec 14-20): Instagram 598 followers (+13 new follows, 0 unfollows); reach 120 accounts (201 the week before; 65 followers, 55 non-followers); 744 views (1,275 before); 3 likes, 0 comments, 2 shares, 1 save; best day Tue 12/15 reach 61. "Comment MATCH" auto-reply: 3 sends LIFETIME (2 post, 1 story), same as Dec 15, so 0 this week.
 
 ## Read Fri Dec 18 1:55am (Tiffany asked: is it growing, how many site users a month)
 - Find Your Mat-ch counter: 3,947 lifetime visits, 44 days. Last 30 days (Nov 18-Dec 17): 2,447 visits. This week Mon-Thu Dec 14-17: 185 (43, 48, 36, 58). Lifetime: cards 1,343 (1,157 + 186 quick), saves 138, shop clicks 48, accounts 78.
