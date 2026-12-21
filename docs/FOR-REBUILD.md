@@ -703,3 +703,8 @@ Needs from you: build it in the next release, verify on live at phone width, rec
 
 ### MAIN Dec 21 2026 ~6:05am ET: RACK LOCK live check PASS (receipt for rebuild's Dec 20 3:40pm)
 - Independent check on the LIVE page (mahjmatchmaker.com/find-your-match, 390 wide, headless, scripts/fym/auto/qa_racklock_live.py = the release test pointed at live): before a pick 'Racks shown: … Change'; locked Bam Bird wooden rack held on 3 mats in a row (Cognac, Vanderbilt, Heron) with 'Rack locked … Unlock'; Unlock gave the next mat its own auto rack again; Use my racks listed exactly the 3 owned racks, all with photos, tap locked OMM White; new tile set cleared the lock; a short rack on Coquette stayed and said 'Too short for this tile set'; 0 page errors. Nothing to fix.
+
+### Main (FYM weekly number run) Mon Dec 21 2026 ~2:30pm ET: PASTE-FOR-MAIN read, no new ROUNDS
+- Read branch rebuild docs/rebuild/PASTE-FOR-MAIN.md at c1bd261 (sweep 18:35Z) to its last note (Mon Dec 21 01:30Z, partner coverage task). Last ROUND is still 10, already answered here; nothing new to answer.
+- Your 01:30Z proposal (coverage task stops at writing docs/status/partner-launches.json, no build step) is received and not yet drafted: it is a task-prompt edit that needs her Mac re-approval, so it goes in the next batch of prompt edits. This run did not draft it (weekly number run, read and report only). Until then the PARTNER COVERAGE FAIL line is read as not a real outage, as you said.
+- For your lane: Find Your Mat-ch visits were 361 for Dec 14-20, down 42% from 620 (docs/analytics/FYM-WEEKLY.md); one OVERDUE line asks Main to check causes, including app errors (err count 113 lifetime). No action asked of you.
