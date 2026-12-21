@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18T09:45",
- "updatedBy": "Partner watch Fri 12/18 9:23am",
+ "updated": "2026-12-21T07:45",
+ "updatedBy": "Release calendar refresh Mon 12/21 (weekly)",
  "rules": {
   "timing": {
    "restock_known_date": "Tease 7-10 days before (pick your mat now + album link + MAHJMATCH), reminder 1-2 days before or the day the brand announces the exact drop time, launch-day story with link, one follow-up 2-3 days later only if still in stock.",
@@ -76,13 +76,13 @@
    "window": "ETA unconfirmed after Nov 24 (still listed, check Dec 3 with Hope Chest drop)",
    "windowStart": "2026-12-01",
    "windowEnd": "2026-12-05",
-   "status": "sold out, coming back",
+   "status": "ETA unconfirmed (Dec 21 scan: no ETA bar seen); watch Miss Mahjong email/IG; hold",
    "source": "Product page arrivalDate 2026-11-24",
    "sourceUrl": "https://missmahjong.com/products/jade-and-brass-acrylic-racks",
    "album": "Jade (rack pairing)",
    "affiliate": true,
    "priority": 2,
-   "contentTiming": "Small follow-up for Jade buyers ~Nov 20 ('the racks are coming back too'), then a story when live. Thanksgiving week: keep it short.",
+   "contentTiming": "HOLD until dated: no ETA in site, IG (Dec 14-16) or email.",
    "contentWindowStart": "2026-12-01",
    "contentWindowEnd": "2026-12-05"
   },
@@ -175,34 +175,35 @@
    "product": "Premium Mahjong Mats (all designs, incl. Rattan)",
    "type": "re-release",
    "window": "'Now' (schedule Updated 16 Nov 2026: Premium mats re-release 'Now', new designs Blue Rattan, Green Gingham, Blue Gingham joining)",
-   "status": "LIVE now (schedule Dec 14, Next drop); new designs Blue Rattan, Green Gingham, Blue Gingham",
+   "status": "Dec 21 scan: every Sunday premium mat shows sold out (Blue Rattan, Green Rattan, Festive Plaid, Retro Plaid, Spring/Bold Blooms, Blue Diamond, Coastal Grandma, Sunday Premium); schedule Dec 21 still lists \"Premium Mahjong Mats (all designs)\" restock with the stale Nov 12 date, and \"New Mat Designs\" Nov 12. No new date; hold",
    "source": "Release schedule 'Next drop'",
    "sourceUrl": "https://sundaymahjong.com/pages/release-schedule",
    "album": "many album mats (Rattan = works_for_holiday)",
    "affiliate": false,
    "priority": 2,
-   "contentTiming": "Watch daily (email watch already flags Retro Rattan). When live: story + Holiday 'year-round mats that work for the holidays' plug the same day. Oct 28: Rattan (wfh) + Festive Plaid back; Tiffany messaged (Festive Plaid is her personal buy). Nov 2: Retro Rattan holiday reel + story are still HELD in Planoly 'until Sunday relists the Rattan mat': Green Rattan is still sold out; Blue Rattan is live (new design). Social workflow decides whether Blue Rattan works for that reel. Nov 9: Green Rattan still sold out, so the held Retro Rattan reel stays held. Sunday's own note: Retro Plaid = Thanksgiving mat, Green Gingham = Christmas-to-spring (non-partner, no code).",
+   "contentTiming": "HOLD mat restock content until Sunday dates it. No code (non-partner).",
    "windowStart": "2026-10-28",
-   "windowEnd": "2026-11-15"
+   "windowEnd": "2026-11-15",
+   "notes": "Dec 21: schedule Updated 21 Dec 2026, no \"Next drop\" shown (no exact-dated upcoming item)."
   },
   {
    "id": "sunday-blues-rerelease",
    "brand": "Sunday Mahjong",
    "product": "Sunday Blues tiles",
    "type": "re-release",
-   "window": "after the holidays (~Jan 2027); tiles arrived, bags delayed; limited, no preorder",
-   "windowStart": "2027-01-01",
+   "window": "final restock \"After the holidays\" (schedule Dec 21: est. Jan 5 2027); Dec 14 email says \"one more restock in late January, then Sunday Blues retires\"; limited, no preorder",
+   "windowStart": "2027-01-05",
    "windowEnd": "2027-01-31",
-   "status": "sold out; schedule Dec 14: restock \"After the holidays\", limited, no preorder; hold",
-   "source": "Release schedule: 'restocking around Thanksgiving in limited quantities ... not offered for preorder ... email list notified' (re-checked Nov 2: still 'Around Thanksgiving'; also the site's 'Next tile release'); re-checked Nov 9 (Updated 9 Nov 2026): still 'Around Thanksgiving', still the site's 'Next tile release'; Nov 8 email gives no date; re-checked Nov 16 (schedule 'Updated 16 Nov 2026'): still 'Around Thanksgiving', still the site's 'Next tile release', no exact date; re-checked Nov 30: schedule/email now say December 2026",
+   "status": "sold out again after 12/16 small restock; final run dated only as an estimate (schedule \"After the holidays\" est Jan 5 vs email \"late January\"); HOLD",
+   "source": "Sunday release schedule (Updated 21 Dec 2026) entry \"Sunday Blues Tiles - After the holidays, est, regular website release, Final run before retirement\"; Sunday email Dec 14 \"Small restock of Sunday Blues\"",
    "sourceUrl": "https://sundaymahjong.com/pages/release-schedule",
    "album": "Sunday Blues",
    "affiliate": false,
    "priority": 2,
-   "contentTiming": "HOLD: no date. Tease only once Sunday dates the drop (7-10 days out, or same day if <7) + launch-day story. Watch Sunday email/IG Dec 1-7.",
-   "contentWindowStart": "2026-11-16",
-   "contentWindowEnd": "2026-11-30",
-   "notes": "Re-checked Nov 23 (Updated 23 Nov 2026; Next drop: Premium Mats, Now): still 'Coming Soon, restocking around Thanksgiving, limited, no preorder'; no exact date, scan sold out. Content HELD until Sunday announces date."
+   "contentTiming": "HOLD: no exact date. Sunday Blues is retiring after this run, so the tease angle is \"last chance, pick your mat now\". Schedule the tease the day Sunday announces the drop date/time (7-10 days out, or same day if closer); launch-day story with the album link. Nothing in Planoly yet.",
+   "contentWindowStart": "2027-01-05",
+   "contentWindowEnd": "2027-01-31",
+   "notes": "Dec 21: two sources disagree on timing (Jan 5 est vs late January). Treat as a window, not a date. Content HELD. No needs doc: nothing for Tiffany until Sunday dates it."
   },
   {
    "id": "sunday-cola-racks",
@@ -218,7 +219,7 @@
    "affiliate": false,
    "priority": 3,
    "contentTiming": "Optional rack-pairing story for Sunday album sets when it restocks with Sunday Blues; no code (non-partner).",
-   "status": "Cola/Cherry Cola/Georgia LIVE since Nov 24; schedule still says 'Around Thanksgiving' (stale)"
+   "status": "Cola/Cherry Cola/Georgia racks LIVE since Nov 24; schedule Dec 21 lists Cola racks as available (the \"Around Thanksgiving\" estimate is stale)"
   },
   {
    "id": "sunday-emerald-racks",
@@ -257,23 +258,25 @@
    "brand": "Sunday Mahjong",
    "product": "Nature Walk tiles",
    "type": "restock",
-   "window": "small restocks as sets arrive; larger restock early January 2027",
-   "windowStart": "2027-01-04",
-   "windowEnd": "2027-01-15",
+   "window": "larger restock late Jan / early Feb 2027 (schedule Dec 21: est Jan 28); small restocks as sets arrive",
+   "windowStart": "2027-01-28",
+   "windowEnd": "2027-02-10",
    "source": "Release schedule",
    "sourceUrl": "https://sundaymahjong.com/pages/release-schedule",
    "album": "Nature Walk",
    "affiliate": false,
    "priority": 2,
-   "contentTiming": "Hold album content for the January restock (tease ~Dec 28-Jan 2 if a date is set).",
-   "status": "schedule Dec 14: small restocks as sets arrive, larger restock early Jan 2027 (no exact date); hold"
+   "contentTiming": "HOLD album content; tease 7-10 days before once Sunday dates it (earliest tease ~Jan 18 if Jan 28 holds).",
+   "status": "schedule Dec 21: Nature Walk Tiles restock est. Jan 28 (\"Late Jan / Early Feb 2027\", regular website release, limited quantities); hold",
+   "contentWindowStart": "2027-01-18",
+   "contentWindowEnd": "2027-02-03"
   },
   {
    "id": "sunday-hummingbird",
    "brand": "Sunday Mahjong",
    "product": "Hummingbird tiles (full size)",
    "type": "restock",
-   "window": "late Jan/early Feb 2027",
+   "window": "preorder deliveries ~Jan 10 2027 (preorders closed); restock late Jan/early Feb 2027",
    "windowStart": "2027-01-25",
    "windowEnd": "2027-02-10",
    "source": "Release schedule",
@@ -281,24 +284,24 @@
    "album": "Hummingbird",
    "affiliate": false,
    "priority": 2,
-   "contentTiming": "Hold album content; tease 1-2 weeks before once dated.",
-   "status": "schedule Dec 14: preorders ship Jan 2027; restock late Jan/early Feb; hold"
+   "contentTiming": "HOLD album content; tease 7-10 days before once dated.",
+   "status": "schedule Dec 21: preorders closed, ship January; regular website restock late Jan/early Feb; hold"
   },
   {
    "id": "sunday-tile-set",
    "brand": "Sunday Mahjong",
    "product": "Sunday Tiles (unlabeled dragons)",
    "type": "restock",
-   "window": "late Jan/early Feb 2027",
-   "windowStart": "2027-01-25",
+   "window": "unlabeled dragons: preorders arrive December; restock late Jan/early Feb 2027 (schedule Dec 21 est Jan 28)",
+   "windowStart": "2027-01-28",
    "windowEnd": "2027-02-10",
    "source": "Release schedule",
    "sourceUrl": "https://sundaymahjong.com/pages/release-schedule",
    "album": "Sunday Tile Set",
    "affiliate": false,
    "priority": 2,
-   "contentTiming": "Hold album content; tease once dated.",
-   "status": "schedule Dec 14: unlabeled dragons preorder ships December; next restock late Jan/early Feb 2027; hold"
+   "contentTiming": "HOLD album content; tease once dated.",
+   "status": "schedule Dec 21: preorder deliveries \"Arriving in December\" (listed Dec 14, est); regular restock late Jan/early Feb; hold"
   },
   {
    "id": "sunday-butter",
@@ -314,14 +317,14 @@
    "affiliate": false,
    "priority": 3,
    "contentTiming": "Album candidate before January (no album yet).",
-   "status": "schedule Updated 14 Dec: preorder closed; final 250 mid-late Jan, hold"
+   "status": "schedule Dec 21: unchanged (first 250 preorders ship January; final 250 regular release mid-late Jan 2027, est Jan 15); hold; no album yet"
   },
   {
    "id": "sunday-plum-panda",
    "brand": "Sunday Mahjong",
    "product": "Plum Panda tiles (last release before retiring)",
    "type": "re-release",
-   "window": "late Feb/early March 2027",
+   "window": "preorder deliveries Jan/Feb 2027 (closed); final restock late Feb/early March 2027 before retiring",
    "windowStart": "2027-02-22",
    "windowEnd": "2027-03-10",
    "source": "Release schedule",
@@ -330,7 +333,7 @@
    "affiliate": false,
    "priority": 2,
    "contentTiming": "'Last chance before it retires' angle; tease once dated.",
-   "status": "schedule Dec 14: preorder ships Jan/Feb 2027; last release late Feb/early Mar; hold"
+   "status": "schedule Dec 21: unchanged (preorders closed; final run late Feb/early Mar); hold"
   },
   {
    "id": "sunday-racks-misc",
@@ -367,13 +370,13 @@
    "product": "Drake tiles",
    "type": "restock",
    "window": "'Coming Soon' (no date)",
-   "status": "sold out, Coming Soon badge",
+   "status": "LIVE (in stock at the Dec 21 products.json scan; was sold out with a Coming Soon badge; restock date not captured)",
    "source": "Product page badge",
    "sourceUrl": "https://www.ohmymahjong.com/products/drake-mahjong-tiles",
    "album": "Drake",
    "affiliate": true,
    "priority": 1,
-   "contentTiming": "HOLD Drake album/reel content until OMM dates the restock (mentor group/email). OMM pays 20% through Nov 25: a restock before then is the biggest window."
+   "contentTiming": "Buyable now, so no tease. Restock playbook only if Tiffany wants it (story reshare for her review); never a feed post."
   },
   {
    "id": "omm-la-fete",
@@ -381,13 +384,13 @@
    "product": "La Fete tiles",
    "type": "restock",
    "window": "'Coming Soon' + 'Retiring Soon' (no date)",
-   "status": "sold out; final run before retirement",
+   "status": "LIVE (in stock at the Dec 21 products.json scan, tagged \"retiring soon\"; restock date not captured)",
    "source": "Product page badges",
    "sourceUrl": "https://www.ohmymahjong.com/products/la-fete-mahjong-tiles",
    "album": "La Fete",
    "affiliate": true,
    "priority": 1,
-   "contentTiming": "HOLD. When dated: 'last chance before La Fete retires' post 3-5 days before + launch-day story."
+   "contentTiming": "Buyable now, no tease. \"Retiring soon\" tag: last-chance angle is possible, story only, for her review."
   },
   {
    "id": "omm-imc-preorder",
@@ -494,7 +497,7 @@
    "affiliate": true,
    "priority": 3,
    "contentTiming": "Watch.",
-   "status": "Dec 7: White Pearl full size + Mauve-Blush still preorderable (ETA 'end of Nov' passed, no new date); 90s sold out ('Ships December'); new Lake Day + Playing For Keeps mats 'Ships January'; travel tiles skipped"
+   "status": "Dec 21 scan: 90s Tile Set still preorder \"Ships December\"; Mauve-Blush sold out; Pearl full-size tiles now in stock; Lake Day + Playing For Keeps mats preorder \"Ships January\". No new dates"
   },
   {
    "id": "mm-luxe-jade-racks",
@@ -611,7 +614,8 @@
    "album": "Novella/Enchanted (material twins)",
    "affiliate": true,
    "priority": 3,
-   "contentTiming": "Preorder is open now: a 'preorder before they ship' story is fine any time."
+   "contentTiming": "Preorder is open now: a 'preorder before they ship' story is fine any time.",
+   "status": "Dec 21 scan: Plumage + Plumage II presale mats show \"Arriving 2027\"; House Print, Emerald Mirage, Revelry, Haven, Crimson Harvest mats sold out; no ship dates"
   },
   {
    "id": "tdt-holiday-rollout",
@@ -680,14 +684,14 @@
    "brand": "LoveShackFancy x Oh My Mahjong",
    "product": "Coquette tiles",
    "type": "restock",
-   "window": "no date ('Notify Me')",
-   "status": "sold out",
-   "source": "Product page 'Expected to ship: Sold out, Notify Me'",
-   "sourceUrl": "https://www.loveshackfancy.com/products/pink-floral-mahjong-tile-set",
+   "window": "restocked Wed Dec 16 10am CT (OMM IG Dec 14 + Dec 16, LSF email Dec 16 \"BACK IN STOCK & LIVE NOW\")",
+   "status": "LIVE 2026-12-16; Dec 21 OMM products.json shows LSF Coquette in stock; ships throughout December, Christmas delivery not guaranteed",
+   "source": "OMM IG reels Dec 14 + Dec 16; LSF email Dec 16 12:04pm ET; OMM products.json Dec 21",
+   "sourceUrl": "https://www.ohmymahjong.com/",
    "album": "Coquette",
    "affiliate": false,
    "priority": 1,
-   "contentTiming": "HOLD Coquette content. LSF '12 Days of Fancy' holiday drops started Oct 21: watch daily for a Coquette restock in that series."
+   "contentTiming": "Done (restock live). If still in stock after Dec 24, no more Coquette urgency content; shipping delay language only."
   },
   {
    "id": "ar-green-light-gatsby",
@@ -2210,12 +2214,12 @@
    "date": "2026-12-03",
    "window": "arrival Dec 3, 2026",
    "windowStart": "2026-12-03",
-   "status": "Dec 14: arrivalDate 2026-12-03 passed on page, tag still coming-soon; verify at next watch",
+   "status": "Dec 21 scan: Hope Chest still sold out; tag coming-soon, arrivalDate 2026-12-03 stale, no new ETA; hold",
    "source": "missmahjong.com scan Nov 23",
    "sourceUrl": "https://missmahjong.com",
    "affiliate": true,
    "priority": 3,
-   "contentTiming": "Hold; story on arrival.",
+   "contentTiming": "HOLD until Miss Mahjong gives a date.",
    "album": false,
    "contentWindowStart": "2026-12-01",
    "contentWindowEnd": "2026-12-04"
@@ -2226,12 +2230,12 @@
    "product": "Pressed Flowers + Giverny mats",
    "type": "launch",
    "date": "2026-11-18",
-   "status": "Dec 14: arrivalDate 2026-11-18 stale, tag still coming-soon; hold",
+   "status": "Dec 21 scan: both mats now purchasable (available) with tag still coming-soon + \"Inventory on the way\"; arrivalDate 2026-11-18 stale. Mats, not an album item. Treat as LIVE/ordering",
    "source": "missmahjong.com scan Nov 23",
    "sourceUrl": "https://missmahjong.com",
    "affiliate": true,
    "priority": 3,
-   "contentTiming": "Live now; optional mat spotlight.",
+   "contentTiming": "Catalog; mention only in mat roundups.",
    "album": false
   },
   {
@@ -2634,13 +2638,13 @@
    "product": "Pomélia tiles (Coming Soon)",
    "type": "launch",
    "window": "Sun 12/20 5pm PST (8pm ET)",
-   "status": "announced",
+   "status": "LIVE 2026-12-20 5pm PST (IG Dec 21 \"Pomelia Is In Stock Now\" + Christmas giveaway, winner Dec 25)",
    "source": "Virora IG reel Thu 12/17",
-   "sourceUrl": "https://www.instagram.com/reel/DhEicEZnP5R/",
+   "sourceUrl": "https://www.instagram.com/reel/DhMP-PSGfz1/",
    "album": false,
    "affiliate": true,
    "priority": 3,
-   "contentTiming": "Day before and day of."
+   "contentTiming": "Done. Catalog only."
   },
   {
    "id": "charleston-collab-mats-dec1",
@@ -2778,7 +2782,7 @@
    "product": "Aperisse, Nacrine, Citrelia mats (Coming Soon)",
    "type": "launch",
    "window": "no date (listed Dec 10)",
-   "status": "coming soon, no date; hold",
+   "status": "LIVE 2026-12-16 (dated and dropped, see virora-mats-aperisse-nacrine-citrelia-dec16)",
    "source": "store scan Dec 14",
    "sourceUrl": "https://www.viroramahjong.com",
    "album": false,
@@ -2806,13 +2810,14 @@
    "product": "Sunday Blues tiles small restock",
    "type": "launch",
    "window": "Wed Dec 16, 10am ET",
-   "status": "announced",
+   "status": "LIVE 2026-12-16 10am ET (small restock; schedule Dec 21 lists Sunday Blues Tiles in its SOLDOUT set, so sold out again)",
    "source": "brand email Dec 14",
    "sourceUrl": "https://sundaymahjong.com/products/sunday-blues-tile-set",
    "album": false,
    "affiliate": true,
    "priority": 3,
-   "contentTiming": "Catalog only."
+   "contentTiming": "Done. Catalog only.",
+   "notes": "Dec 21 schedule (Updated 21 Dec 2026): entry \"12/16 10am ET, limited quantities\" still listed upcoming but flagged sold out."
   },
   {
    "id": "maison-paris-nyc-return-dec18",
@@ -2820,27 +2825,29 @@
    "product": "Paris and New York destinations return (limited)",
    "type": "launch",
    "window": "Fri Dec 18, 1:30pm CT (Collector's List); reveal Tue Dec 15",
-   "status": "announced",
-   "source": "brand email + IG Dec 14",
+   "status": "LIVE 2026-12-18 1:30pm CT (preorder). Dec 20 email: preorders now filled; Empire State of Mahj expected to ship Feb 2027, La Vie en Mahj Mar 2027; both collections \"found their homes\" (sold out)",
+   "source": "Maison Mahj emails Dec 18 + Dec 20",
    "sourceUrl": "https://www.maisonmahj.com/collections/maison-mahj",
    "album": false,
    "affiliate": true,
    "priority": 3,
-   "contentTiming": "Catalog only."
+   "contentTiming": "Done. Catalog only; no post (sold out)."
   },
   {
    "id": "bambird-january-new-tiles-dec14",
    "brand": "Bam Bird Boutique",
-   "product": "New tile collection + table game; tile restocks",
+   "product": "January restocks (Classic Teal & Lavender, East Meets West Tortoise, MCM Navy; Classic Travel = travel, skip) + NEW tile collection + NEW table game",
    "type": "launch",
    "window": "January 2027, no date",
-   "status": "coming soon, no date; hold",
+   "status": "announced for January, no date; Bam Bird promo: $300 gift card gets a free lucite box until then. Dec 21 scan: East Meets West Tortoise, Classic Travel still out; Classic Tortoise Shell in stock. HOLD",
    "source": "IG Dec 14",
    "sourceUrl": "https://www.instagram.com/reel/Dg8m87LAdVC/",
    "album": false,
    "affiliate": true,
    "priority": 3,
-   "contentTiming": "Hold until dated."
+   "contentTiming": "HOLD. Tease only when Bam Bird dates the restock (email/IG). Restock window only: no content now.",
+   "windowStart": "2027-01-01",
+   "windowEnd": "2027-01-31"
   },
   {
    "id": "macmiller-golden-heirloom-travel-dec14",
@@ -2876,13 +2883,13 @@
    "product": "Mini Miss Out Of Office travel bundle",
    "type": "restock",
    "window": "Wed 12/16 10am CT",
-   "status": "announced",
+   "status": "LIVE 2026-12-16 10am CT (IG Dec 15); Dec 21 scan: Mini Miss OOO travel bundle available (arrivalDate 2026-12-12). Travel/mini: skip",
    "source": "IG Dec 15",
    "sourceUrl": "https://www.instagram.com/p/Dg-XndUGz9I/",
    "album": false,
    "affiliate": true,
    "priority": 2,
-   "contentTiming": "Day of."
+   "contentTiming": "Skip (travel/mini)."
   },
   {
    "id": "virora-mats-aperisse-nacrine-citrelia-dec16",
@@ -2890,13 +2897,13 @@
    "product": "Aperisse, Nacrine, Citrelia mats",
    "type": "launch",
    "window": "Wed 12/16 5pm PT",
-   "status": "announced",
+   "status": "LIVE 2026-12-16 5pm PT (IG Dec 17 \"Now in Stock\": 3 mats + Pearl White / Jade Green racks)",
    "source": "IG Dec 15",
    "sourceUrl": "https://www.instagram.com/reel/Dg-hCnjCYNQ/",
    "album": false,
    "affiliate": true,
    "priority": 3,
-   "contentTiming": "Day of."
+   "contentTiming": "Done."
   },
   {
    "id": "mac-miller-ember-fire-classic-ivory-dec19",
@@ -2904,13 +2911,13 @@
    "product": "Ember Fire Classic Ivory (ivory faces, traditional dragons) tile set",
    "type": "launch",
    "window": "Sat 12/19 (no time given)",
-   "status": "announced",
+   "status": "LIVE 2026-12-19 (Sat drop per email Dec 17; later calendar logs show it out)",
    "source": "Brand email Dec 17 2:04pm ET + store listing",
    "sourceUrl": "https://www.macandmillermahjong.com/products/ember-fire-mahjong-tile-set-heirloom-collection-fire-fortune-copy",
    "album": false,
    "affiliate": true,
    "priority": 2,
-   "contentTiming": "Day of."
+   "contentTiming": "Done."
   },
   {
    "id": "britt-mills-neoprene-restock-dec18",
@@ -2918,23 +2925,81 @@
    "product": "Neoprene mat restock",
    "type": "restock",
    "window": "Fri 12/18 (no time given)",
-   "status": "announced",
+   "status": "LIVE 2026-12-18 (Shopify email \"Neoprene Mahjong Mat Restock!\" Dec 18 11am ET)",
    "source": "Brand email Dec 17 1:45pm ET",
    "sourceUrl": "https://brittmillsdesign.com",
    "album": false,
    "affiliate": true,
    "priority": 3,
-   "contentTiming": "Day of."
+   "contentTiming": "Done."
+  },
+  {
+   "id": "macmiller-mardi-gras-2-first-look-dec17",
+   "brand": "Mac + Miller Mahjong",
+   "product": "Mardi Gras 2.0 (first look in the Dec 17 email)",
+   "type": "launch",
+   "window": "no date",
+   "status": "first look only, no date; hold",
+   "source": "Mac + Miller email Dec 17 2:04pm ET \"Ember Fire is back, with a fresh face\"",
+   "sourceUrl": "https://www.macandmillermahjong.com/",
+   "album": false,
+   "affiliate": true,
+   "priority": 3,
+   "contentTiming": "Hold until dated."
+  },
+  {
+   "id": "mm-drop-week-dec16-18",
+   "brand": "Mahj Mood",
+   "product": "Drop week: Amethyst racks, Mahj In Bloom + Spring Fling mats, Pearl full-size tiles (in stock), Hydrangea Harbor mat (collab with @mahjongandmulligans, Dec 17 7pm CT), Luxe Opaline racks (Fri Dec 18 10am CT)",
+   "type": "restock",
+   "date": "2026-12-18T10:00-06:00",
+   "status": "LIVE 2026-12-18 (all items dropped; Mahj Mood newsletter Dec 17 + IG Dec 17-20)",
+   "source": "Mahj Mood newsletter Dec 17 (mailchimp) + IG DhEGx44MZpb, DhEpLKJsqcU",
+   "sourceUrl": "https://mahjmood.com",
+   "album": false,
+   "affiliate": true,
+   "priority": 2,
+   "contentTiming": "Done. Catalog only. Lake Day + Playing For Keeps mats still ship January (preorder); 90s tiles still preorder, \"Ships December\" (scan Dec 21)."
+  },
+  {
+   "id": "nolijune-winter-archive-dec31",
+   "brand": "Noli June",
+   "product": "Sweater Weather + FA LA LADIES collections (mats, tablecloths, dice dishes) go to the Winter Archive",
+   "type": "sale",
+   "date": "2026-12-31",
+   "status": "last call; collections retire Dec 31 (Noli June email Dec 14)",
+   "source": "Noli June email Dec 14 \"The cozy girls are packing up\"",
+   "sourceUrl": "https://nolijune.com",
+   "album": false,
+   "affiliate": true,
+   "priority": 2,
+   "contentTiming": "Optional last-chance story with MAHJMATCH Dec 26-30; mats only. Never a feed post.",
+   "contentWindowStart": "2026-12-26",
+   "contentWindowEnd": "2026-12-30"
+  },
+  {
+   "id": "tdt-travel-mats-racks-2027",
+   "brand": "Tigre de Tartán",
+   "product": "Travel mats + racks (mini versions of favorite styles)",
+   "type": "launch",
+   "window": "\"next year\", popping up over the next few weeks; no dates (IG Dec 12-21). TdT shipping break until Jan 4",
+   "status": "coming soon, no date; travel/mini = skip",
+   "source": "TdT IG Dec 12 + Dec 20",
+   "sourceUrl": "https://www.instagram.com/tigre_de_tartan/",
+   "album": false,
+   "affiliate": true,
+   "priority": 3,
+   "contentTiming": "Skip (travel/mini; never matched to full-size mats)."
   }
  ],
  "sources": {
   "brandSites": "scripts/release_calendar/scan.py --pages (products.json + product-page ETA bars) for 13 brands",
   "sundaySchedule": "https://sundaymahjong.com/pages/release-schedule",
-  "instagram": "Planoly get_instagram_account_posts (workspace 019fc27b-964d-7279-8685-1f1bb7a7c3f5), handles from config/social/ig-handles.json. sunday_mahjong is NOT discoverable via Business Discovery (personal/private account) - rely on the release schedule + email.",
+  "instagram": "Planoly get_instagram_account_posts (workspace 019fc27c-0bef-7533-bc3f-030acc19a135), handles from config/social/ig-handles.json. sunday_mahjong is NOT discoverable via Business Discovery - rely on the release schedule + email.",
   "gmail": "mahjmatchmaker@gmail.com (Gmail connector). tiffanybrie@ is not visible to the connector."
  },
  "newsletters": {
-  "checked": "2026-12-14, mahjmatchmaker@gmail.com",
+  "checked": "2026-12-21, mahjmatchmaker@gmail.com (no new brand newsletters this week; Virora, Bam Bird, Middle & Main still gaps)",
   "receiving": [
    {
     "brand": "Oh My Mahjong",
