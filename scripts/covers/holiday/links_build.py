@@ -12,7 +12,7 @@ S='https://www.mahjmatchmaker.com'
 FYM=S+'/find-your-match'  # planned page: goes live on launch day (Nov 3 proposed, doc 54)
 FAN=['talulah','gatsby','emerald']
 FYM_LIVE=False  # flip to True on 10/27 when /find-your-match goes live (then the card links)
-NEWSET=('beaumont','Beaumont','Oh My Mahjong','Our latest album, now available · code MAHJMATCH')  # Dec 3 2026; was sadie-jane  # Nov 25 2026 11:45am: the live block had drifted to Juniper (older than even the prior Brownstone Bloom builder value -- this had not been rebuilt+pasted in a while, see docs/audits/system-failures-2026-11-25.md). Swap this tuple on every new album (docs/NEW-ALBUM-CHECKLIST.md).
+NEWSET=('oasis','Oasis','Oh My Mahjong','Our latest album · code MAHJMATCH')  # Dec 20 2026 weekly refresh: live block was patched in place (Oasis card + strip first); rebuild from the live block, not this builder, see docs
 # NOTE Nov 1: the LIVE /links block has drifted from this builder (Oct 31 hand edits: FYM trio phones, no 'Coming 10.27' card). Nov 1 Brownstone swap was done IN PLACE on the live block (nw card + strip first item, images @54e2fb68). Diff the live block before rebuilding from here.
 # was: ('papaya-spritz','Papaya Spritz','Oh My Mahjong','Our latest album, now available · code MAHJMATCH')  # launch-week feature card (doc 86 step 11)  # album covers fanned on the Find Your Match card (left, right, center)
 def build(img,tgt):
