@@ -1,1 +1,2 @@
 - Mon Dec 21 2026 3:49pm ET: Indexing sitting ended short: 0 requested, 11 of 11 slots in use until 11:09pm ET; OMM code page + waiting album pages not requested.
+- Mon Dec 21 2026 11:52pm-12:11am ET: Indexing sitting ended short on the weekly re-date: 7 requested (OMM + 6 album pages), the 8 top money brand re-dates not done (8 saves need 8 requests, over the 9-in-use cap with the 2-slot reserve). Waiting album pages all requested or already crawled.
