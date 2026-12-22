@@ -50,6 +50,14 @@ try:
     _st = json.loads(subprocess.run(["git","-C",str(ROOT),"show","origin/live:docs/status/fym-auto.json"],capture_output=True,text=True).stdout or "{}")
     if _st.get("blocked") and not _st.get("hq_told"): rows.append(("FYM run blocked, HQ not told","docs/status/fym-auto.json",str(_st.get("date","")),"RED ("+str(_st["blocked"])[:120]+")"))
 except Exception: pass
+# Dec 22: the walls backlog stalled 104h while backs_ledger printed "BACKS ALARM: cannot read the live build" into the front door
+# for 3 days; no check counted it red. A watcher that cannot read, or that raises its stall alarm, is RED here.
+for _nm, _sc in (("Walls backlog (Table view backs)", "backs_ledger.py"), ("Partners vs live app", "partner_fym_live.py")):
+    try:
+        _o = subprocess.run([sys.executable, str(ROOT/"scripts/rebuild"/_sc), "--no-write"], capture_output=True, text=True, timeout=900).stdout
+    except Exception as _e: _o = f"ALARM: {_sc} did not run ({_e})"
+    _al = [l for l in _o.splitlines() if "ALARM" in l]
+    rows.append((_nm, "scripts/rebuild/" + _sc, f"{len(_al)} alarm(s)", ("RED (" + _al[0][:140] + ")") if _al else "GREEN"))
 red=[r for r in rows if r[3].startswith("RED")]
 out=[f"# Proof of run, {dt.datetime.now(dt.timezone.utc):%Y-%m-%d %H:%M} UTC","",
 "Q1/Q2 here = the job's output file got a commit inside its window (git history). Q3 (is it true) = manual spot check, not yet automated.","",
