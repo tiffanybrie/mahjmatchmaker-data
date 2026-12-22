@@ -1,0 +1,26 @@
+<!-- mm3 profile slider v2 (Dec 22 2026; Tiffany 1:00am: "get that image a whole lot bigger", "not immediately apparent that this is a slider"). Appended to an album block; upgrades the existing #dating-profile .mm3-car in place. -->
+<style>
+#dating-profile{max-width:1500px!important;padding:0 10px!important;position:relative}
+#dating-profile .mm3-car{display:flex!important;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px 4px 16px;-webkit-overflow-scrolling:touch;scrollbar-width:thin;scrollbar-color:#1d4584 #e6ebf3;grid-template-columns:none!important}
+#dating-profile .mm3-car::-webkit-scrollbar{height:10px}
+#dating-profile .mm3-car::-webkit-scrollbar-track{background:#e6ebf3;border-radius:10px}
+#dating-profile .mm3-car::-webkit-scrollbar-thumb{background:#1d4584;border-radius:10px}
+#dating-profile .mm3-car img{flex:0 0 min(86vw,560px)!important;width:min(86vw,560px)!important;height:auto;border-radius:16px;scroll-snap-align:center;box-shadow:0 8px 22px rgba(6,40,90,.14);cursor:zoom-in}
+.mm3-swipe{display:flex;align-items:center;justify-content:center;gap:14px;margin:2px 0 8px;font:600 15px/1.2 Bitter,Georgia,serif;color:#1d4584}
+.mm3-swipe button{width:44px;height:44px;border-radius:50%;border:2px solid #1d4584;background:#fff;color:#1d4584;font-size:22px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0}
+.mm3-swipe button:disabled{opacity:.3;cursor:default}
+.mm3-swipe .mm3-hint{letter-spacing:.02em}
+@media(max-width:640px){#dating-profile{padding:0 4px!important}#dating-profile .mm3-car{gap:10px}}
+</style>
+<script>
+(function(){function go(){var s=document.getElementById('dating-profile');if(!s||s.dataset.v2)return;var car=s.querySelector('.mm3-car');if(!car)return;s.dataset.v2='1';
+var n=car.querySelectorAll('img').length;var bar=document.createElement('div');bar.className='mm3-swipe';
+bar.innerHTML='<button type="button" aria-label="Previous card">\u2039</button><span class="mm3-hint">Swipe through \u00b7 <span class="mm3-n">1</span> of '+n+'</span><button type="button" aria-label="Next card">\u203a</button>';
+car.parentNode.insertBefore(bar,car);var b=bar.querySelectorAll('button'),num=bar.querySelector('.mm3-n');
+function step(){var i=car.querySelector('img');return i?i.getBoundingClientRect().width+16:300}
+function cur(){return Math.min(n,Math.max(1,Math.round(car.scrollLeft/step())+1))}
+function upd(){var c=cur();num.textContent=c;b[0].disabled=car.scrollLeft<8;b[1].disabled=car.scrollLeft+car.clientWidth>=car.scrollWidth-8}
+b[0].onclick=function(){car.scrollBy({left:-step(),behavior:'smooth'})};b[1].onclick=function(){car.scrollBy({left:step(),behavior:'smooth'})};
+car.addEventListener('scroll',function(){window.requestAnimationFrame(upd)},{passive:true});upd()}
+if(document.readyState!=='loading')go();else document.addEventListener('DOMContentLoaded',go);window.addEventListener('load',go)})();
+</script>
