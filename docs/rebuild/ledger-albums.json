@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22 14:25Z",
+ "generated": "2026-12-22 18:25Z",
  "rule": "true/false = read from the live site just now. unknown = nothing checked it; never read as done.",
  "rows": [
   {
@@ -739,7 +739,7 @@
    "slot": null,
    "record_status": "",
    "steps": {
-    "album_page_live_200": false,
+    "album_page_live_200": "unknown (rate-limited 429)",
     "listed_on_hub": false,
     "listed_on_brand_page": "exempt (no brand page)",
     "review_on_hq_albums": "unknown",
@@ -859,13 +859,13 @@
    "slot": "2026-11-24",
    "record_status": "REVIEW PAGE SENT Sat Nov 21 ~6:50pm (43 cards). Owed: FB/TNT research + discovery as add-on (Chrome).",
    "steps": {
-    "album_page_live_200": "unknown (rate-limited 429)",
+    "album_page_live_200": true,
     "listed_on_hub": true,
     "listed_on_brand_page": true,
     "review_on_hq_albums": "unknown",
     "links_page": true,
     "fym_wired": "unknown",
-    "album_opens_set_in_fym": "unknown",
+    "album_opens_set_in_fym": false,
     "indexing_requested": "unknown",
     "match_cards_final": "unknown",
     "profile_cards_final": "unknown",
@@ -873,7 +873,7 @@
     "social_drafts_on_review_card": "unknown",
     "social_approved_by_her": "unknown",
     "launch_date_set_by_her": "unknown",
-    "carousel_on_album_page": "unknown",
+    "carousel_on_album_page": true,
     "carousel_posted_planoly": "unknown",
     "carousel_story_posted_planoly": "unknown",
     "middle_card_posted_planoly": "unknown",

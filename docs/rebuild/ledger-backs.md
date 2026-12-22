@@ -3,7 +3,7 @@
 Rule: gate [177] (no new flat walls). Plan: docs/fym/BACKS-BACKLOG-PLAN.md on the live branch. Work starts Sun Dec 13 10am ET (her call).
 
 ALARMS:
-- BACKS ALARM: batch 2 (Bespoke Mahjong, Mac + Miller Mahjong, Virora Mahjong) has 48 sets with flat walls and no progress for 104h (limit 48h). Owner: rebuild session. Next: cut patches (builder/table_view/patch_sheet_nov20.py), gate, independent QA, ship.
+- BACKS ALARM: batch 2 (Bespoke Mahjong, Mac + Miller Mahjong, Virora Mahjong) has 48 sets with flat walls and no progress for 108h (limit 48h). Owner: rebuild session. Next: cut patches (builder/table_view/patch_sheet_nov20.py), gate, independent QA, ship.
 
 Active batch: 2
 

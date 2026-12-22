@@ -1,6 +1,6 @@
 # Album ledger (rebuild step 2)
 
-Generated 2026-12-22 14:25Z. Beaumont is row 1. `yes/no` = read from the live site; `?` = nothing verifies it yet (not done).
+Generated 2026-12-22 18:25Z. Beaumont is row 1. `yes/no` = read from the live site; `?` = nothing verifies it yet (not done).
 
 | Album | Slot | album_page_live_200 | listed_on_hub | listed_on_brand_page | review_on_hq_albums | links_page | fym_wired | album_opens_set_in_fym | indexing_requested | match_cards_final | profile_cards_final | ordered_by_her | social_drafts_on_review_card | social_approved_by_her | launch_date_set_by_her | carousel_on_album_page | carousel_posted_planoly | carousel_story_posted_planoly | middle_card_posted_planoly | reel_in_hq_social | fb_group_public_post | email_sent |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -28,11 +28,11 @@ Generated 2026-12-22 14:25Z. Beaumont is row 1. `yes/no` = read from the live si
 | Miss Darling Tortoise |  | no | no | exempt (no brand page) | yes | no | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
 | Oasis |  | yes | yes | exempt (no brand page) | no | yes | ? | no | ? | ? | ? | ? | ? | ? | ? | yes | ? | ? | ? | ? | ? | ? |
 | Origami Azure |  | no | no | exempt (no brand page) | yes | no | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
-| Origami Timber |  | no | no | exempt (no brand page) | ? | no | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
+| Origami Timber |  | unknown (rate-limited 429) | no | exempt (no brand page) | ? | no | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
 | The Paris Jet Set French Lavender |  | no | no | exempt (no brand page) | no review sent | no | no FYM set mapped | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
 | The Paris Jet Set Ladurée Green |  | no | no | exempt (no brand page) | no review sent | no | no FYM set mapped | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
 | Merry Nutcracker |  | no | no | exempt (no brand page) | no review sent | no | no FYM set mapped | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
-| Sadie Jane | 2026-11-24 | unknown (rate-limited 429) | yes | yes | ? | yes | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
+| Sadie Jane | 2026-11-24 | yes | yes | yes | ? | yes | ? | no | ? | ? | ? | ? | ? | ? | ? | yes | ? | ? | ? | ? | ? | ? |
 | Spirit of Christmas |  | no | no | exempt (no brand page) | yes | no | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
 | Sunday Blues |  | no | no | exempt (no brand page) | no review sent | no | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
 | Sunset |  | yes | yes | yes | no review sent | yes | no FYM set mapped | no | ? | ? | ? | ? | ? | ? | ? | no | ? | ? | ? | ? | ? | ? |
