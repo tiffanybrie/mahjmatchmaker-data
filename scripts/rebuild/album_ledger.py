@@ -10,12 +10,14 @@ SITE = 'https://www.mahjmatchmaker.com'
 def show(p):
     r = subprocess.run(['git', 'show', f'{BR}:{p}'], capture_output=True, text=True)
     return r.stdout if r.returncode == 0 else ''
-def get(path):
+def get(path, _try=0):
     u = f'{SITE}{path}?cb={random.randint(1,10**9)}'
     try:
         with urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'ledger-check'}), timeout=25) as r:
             return r.status, r.read().decode('utf-8', 'ignore')
     except urllib.error.HTTPError as e:
+        if e.code == 429 and _try < 2:   # Dec 21: Squarespace rate-limits the burst of page reads; wait and retry
+            import time; time.sleep(8 * (_try + 1)); return get(path, _try + 1)
         return e.code, ''
     except Exception as e:
         return 0, ''
@@ -77,7 +79,7 @@ for s in order:
         'album': r.get('name') or s, 'set': s, 'brand': r.get('brand'),
         'slot': slots.get(s), 'record_status': (r.get('status') or '')[:160],
         'steps': {
-            'album_page_live_200': st == 200,
+            'album_page_live_200': True if st == 200 else ('unknown (rate-limited 429)' if st == 429 else False),  # Dec 21: Squarespace 429 read as 'not live'
             'listed_on_hub': (slug in hub) if hub_status == 200 else 'unknown',
             'listed_on_brand_page': (slug in bhtml) if brand and bhtml else ('exempt (no brand page)' if brand is None else 'unknown'),
             'review_on_hq_albums': _hq_albums(r),
@@ -104,4 +106,4 @@ for r in rows:
     f = lambda v: 'yes' if v is True else ('no' if v is False else ('?' if v == 'unknown' else str(v)))
     md.append(f"| {r['album']} | {r['slot'] or ''} | " + ' | '.join(f(r['steps'][c]) for c in cols) + ' |')
 open('docs/rebuild/ledger-albums.md', 'w').write('\n'.join(md) + '\n')
-print(len(rows), 'rows;', sum(1 for r in rows if r['steps']['album_page_live_200']), 'live pages')
+print(len(rows), 'rows;', sum(1 for r in rows if r['steps']['album_page_live_200'] is True), 'live pages;', sum(1 for r in rows if str(r['steps']['album_page_live_200']).startswith('unknown')), 'unknown (429)')
