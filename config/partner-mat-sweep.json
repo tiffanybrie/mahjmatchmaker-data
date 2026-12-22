@@ -1,6 +1,6 @@
 {
  "_about": "Partner store mat sweep (Tiffany Oct 27 2:21am: \"This is going to get very old, me chasing down mats\"). Written by builder/partner_mat_sweep.py; read by builder/fym_gate.py [100].",
- "swept_at": "2026-12-21T02:23:15+00:00",
+ "swept_at": "2026-12-22T02:22:24+00:00",
  "fym_ref": "/tmp/fymauto/build/index.html",
  "stores": {
   "ohmymahjong.com": {
@@ -9,24 +9,24 @@
    "products": 246,
    "mats": [
     [
+     "2026-12-21T17:05:32-06:00",
+     "Garden Party Mat in Tube",
+     "garden-party-mat-in-tube"
+    ],
+    [
+     "2026-12-21T17:04:26-06:00",
+     "Birdie Green Mat in Tube",
+     "anthro-birdie-green-mat-w-tube"
+    ],
+    [
      "2026-12-14T08:32:18-06:00",
      "LSF Fleur Mahjong Mat",
      "loveshackfancy-fleur-mahjong-mat"
     ],
     [
-     "2026-12-07T09:59:13-06:00",
-     "Birdie Green Mat in Tube",
-     "anthro-birdie-green-mat-w-tube"
-    ],
-    [
      "2026-12-07T09:59:11-06:00",
      "Imperial Mat in Tube",
      "imperial-mat-w-tube"
-    ],
-    [
-     "2026-12-07T09:59:11-06:00",
-     "Garden Party Mat in Tube",
-     "garden-party-mat-in-tube"
     ],
     [
      "2026-12-02T16:15:25-06:00",
@@ -6264,8 +6264,13 @@
   "mahjongrowandco.com": {
    "brand": "Mahjong Row & Co.",
    "status": "ok",
-   "products": 40,
+   "products": 41,
    "mats": [
+    [
+     "2026-12-21T16:12:23-06:00",
+     "Winslow Paisley Mahjong Mat",
+     "winslow-paisley-mahjong-mat"
+    ],
     [
      "2026-11-26T08:44:01-06:00",
      "Bridlewood Plaid Mahjong Mat",
@@ -6338,6 +6343,11 @@
     ]
    ],
    "missing": [
+    [
+     "2026-12-21T16:12:23-06:00",
+     "Winslow Paisley Mahjong Mat",
+     "winslow-paisley-mahjong-mat"
+    ],
     [
      "2026-11-26T08:44:01-06:00",
      "Bridlewood Plaid Mahjong Mat",

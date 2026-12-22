@@ -415,6 +415,34 @@ open(P, 'w', encoding='utf-8').write(h)
 sys.path.insert(0, REPO + 'builder'); import fym_rksplit; fym_rksplit.split(OUT)
 # FYM split step 2 (Dec 19): catalog by brand + search index: c/d/ files; index.html keeps what the start screen reads (builder/fym_dsplit.py)
 import fym_dsplit; fym_dsplit.split(OUT)
+# Dec 21 (1.25.39 gate): an earlier release's placeholder (V12538PIN/...) carried forward from its local, unpinned copy into this
+# build's c/d/ data. Resolve every placeholder that is not this release's to that release's published assets commit
+# (docs/FYM-VERSIONS.md 'assets @<sha>'); stop if one cannot be resolved, so nothing ships pointing at a placeholder.
+def _old_pins():
+    import subprocess as _sp
+    V = open(REPO + 'docs/FYM-VERSIONS.md', encoding='utf-8').read(); out = {}
+    for row in V.splitlines():
+        m = re.match(r'\|\s*(\d+)\.(\d+)\.(\d+)\s*\|.*?assets @([0-9a-f]{7,40})', row)
+        if not m: continue
+        n = ''.join(m.group(1, 2, 3)); fold = f'fym-v{m.group(1)}{m.group(2)}-{m.group(3)}'
+        r = _sp.run(['git', '-C', REPO, 'rev-parse', m.group(4)], capture_output=True, text=True)
+        if r.returncode == 0: out[n] = (r.stdout.strip(), fold)
+    return out
+_op = None
+for root_, _, fs_ in os.walk(OUT):
+    for f_ in fs_:
+        if not f_.endswith(('.json', '.js', '.html')): continue
+        fp_ = os.path.join(root_, f_)
+        if os.path.islink(fp_): continue
+        t_ = open(fp_, encoding='utf-8', errors='ignore').read()
+        olds = {m.group(1) for m in re.finditer(r'V(\d+)(?:PIN|RAW)/', t_)} - {NUM}
+        if not olds: continue
+        if _op is None: _op = _old_pins()
+        for n in olds:
+            if n not in _op: sys.exit(f'BUILD STOPPED: {os.path.relpath(fp_, OUT)} carries placeholder V{n}PIN/ and no published assets commit for it is in docs/FYM-VERSIONS.md')
+            A_, fold_ = _op[n]
+            t_ = t_.replace(f'V{n}PIN/', f'{JSD}{A_}/site-app/{fold_}/').replace(f'V{n}RAW/', f'{RAWB}{A_}/site-app/{fold_}/')
+        open(fp_, 'w', encoding='utf-8').write(t_); print('old placeholders pinned in', os.path.relpath(fp_, OUT), sorted(olds))
 
 # ---------------------------------------------------------------- 5. repo records
 FL = jload(REPO + 'builder/fym_flags/mat_photo_flags.json'); TF = jload(REPO + 'builder/fym_flags/tile_photo_flags.json')
