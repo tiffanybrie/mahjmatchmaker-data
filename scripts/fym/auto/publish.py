@@ -91,8 +91,31 @@ for root, _, fs in os.walk(OUT):
 big = [f'{p} ({os.path.getsize(l) / 1e6:.1f} MB)' for p, l in files.items() if os.path.getsize(l) > 15_000_000]
 if os.path.getsize(OUT + '/index.html') > 15_000_000: big.append('index.html')
 if big: sys.exit('PUBLISH STOPPED: jsDelivr will not serve files this big (its per-file limit is 20 MB): ' + ', '.join(big))
-A = os.environ.get('FYM_RESUME_A') or commit_home(files, f'FYM {NEWV} assets: {FOLD} (auto release: {SUM["counts"]}, stock {SUM.get("stock_counts")})')
+# Dec 21 (1.25.38 shipped two Miss Mahjong tile photos as "V12538PIN/..." links): since the data split, tile/wall data lives in
+# c/d/*.json, which this step used to publish as built, placeholders and all; only index.html was swapped. Now: commit the assets
+# without those data files (A1), swap the placeholders in them for @A1 links, and commit them on top (A2 = A). Nothing may be
+# published with a placeholder left in ANY text file.
+_ph = re.compile(r'V\d+(PIN|RAW)/')
+_dfix = {rp: lp for rp, lp in files.items() if lp.endswith('.json') and _ph.search(open(lp, encoding='utf-8', errors='ignore').read())}
+A = os.environ.get('FYM_RESUME_A')
+if not A:
+    _base = {rp: lp for rp, lp in files.items() if rp not in _dfix}
+    A = commit_home(_base, f'FYM {NEWV} assets: {FOLD} (auto release: {SUM["counts"]}, stock {SUM.get("stock_counts")})')
+    if _dfix:
+        os.makedirs(WORK + '/dfix', exist_ok=True); _fx = {}
+        for rp, lp in _dfix.items():
+            t = open(lp, encoding='utf-8').read().replace(PIN, f'{JSD}{A}/site-app/{FOLD}/').replace(RAWP, f'{RAWB}{A}/site-app/{FOLD}/')
+            if _ph.search(t): sys.exit(f'PUBLISH STOPPED (live untouched): {rp} still has a placeholder from another release: ' + _ph.search(t).group(0))
+            q = WORK + '/dfix/' + rp.replace('/', '__'); open(q, 'w', encoding='utf-8').write(t); _fx[rp] = q
+        A = commit_home(_fx, on=A, msg=f'FYM {NEWV} data files: placeholders pinned to assets @{A[:8]} ({len(_fx)} files)')
+        print('A2 data files pinned', A, len(_fx))
 print('A assets', A, len(files), 'files on', HOME)
+# Dec 21: the photo records name this release's photos by placeholder too (build.py TF[...]['photo']); pin them to @A so the next
+# build's gate [3c] compares like with like (1.25.39 gate: the two 1.25.38 Miss Mahjong tile sets)
+_tpf = REPO + 'builder/fym_flags/tile_photo_flags.json'
+if not DRY and os.path.exists(_tpf):
+    _t = open(_tpf, encoding='utf-8').read()
+    if PIN in _t: open(_tpf, 'w', encoding='utf-8').write(_t.replace(PIN, f'{JSD}{A}/site-app/{FOLD}/')); print('A photo records pinned:', _t.count(PIN))
 # B
 h = open(OUT + '/index.html', encoding='utf-8').read()
 assert h.count(PIN) > 0 and (h.count(RAWP) > 0 or SUM.get('kind') == 'backs'), 'pin placeholders missing'   # a walls-only build adds no photo chunks, so it has no RAW placeholder
