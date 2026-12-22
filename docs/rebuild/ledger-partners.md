@@ -1,6 +1,6 @@
 # Partner ledger (rebuild step 3)
 
-Generated 2026-12-22 01:24Z from the live hub (46 code pages) plus pipeline brands. `?` = not read.
+Generated 2026-12-22 14:32Z from the live hub (47 code pages) plus pipeline brands. `?` = not read.
 
 | Brand | Page | Live | Code on page | Verified line | FAQ date | Agree | Last payout row |
 |---|---|---|---|---|---|---|---|
@@ -13,6 +13,7 @@ Generated 2026-12-22 01:24Z from the live hub (46 code pages) plus pipeline bran
 | Bespoke Mahjong | /bespoke-mahjong-discount-code | yes | True | December 7, 2026 | Dec 7, 2026 | True | none on record |
 | Bird And Bamboo | /bird-and-bamboo-discount-code | yes | True | December 1, 2026 | Dec 1, 2026 | True | none on record |
 | Bird Bam Tiles | /bird-bam-tiles-discount-code | yes | True | December 3, 2026 | Dec 3, 2026 | True | none on record |
+| Bloomjong | /bloomjong-discount-code | yes | True | December 22, 2026 | December 22, 2026 | True | none on record |
 | Brewtifully | /brewtifully-discount-code | yes | True | December 3, 2026 | Dec 3, 2026 | True | none on record |
 | Britt Mills | /britt-mills-discount-code | yes | True | December 1, 2026 | Dec 1, 2026 | True | 2026-12-01 |
 | Charleston Mahjong Club | /charleston-mahjong-club-discount-code | yes | True | December 1, 2026 | Dec 1, 2026 | True | 2026-12-14 |
@@ -51,4 +52,3 @@ Generated 2026-12-22 01:24Z from the live hub (46 code pages) plus pipeline bran
 | Yellow Mountain Imports | /yellow-mountain-imports-discount-code | yes | True | December 8, 2026 | December 8, 2026 | True | 2026-12-02 |
 | Yolo Mahjong | /yolo-mahjong-discount-code | yes | True | December 4, 2026 | Dec 4, 2026 | True | none on record |
 | Lemondrop Mahjong Co. | NOT ON HUB | NO | ? | PIPELINE: LIVE Dec 1 2026 12:58am ET: /lemondrop-mahjong-discount-code published by Main (code MAHJMATCH 10%, sca_ref link), codes-page row added (45, | - | - |  |
-| Bloomjong | NOT ON HUB | NO | ? | PIPELINE: APPLIED (seen PENDING on GoAffPro My Stores, ID 7194637, Dec 1 2:32am ET; was not in this file). Watch with Mahjilune: approval = same-turn  | - | - |  |

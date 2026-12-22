@@ -30,6 +30,15 @@ def live_D():
         r = git('show', f'{m.group(1)}:{m.group(2)}')
     if r.returncode: raise RuntimeError('cannot read the live build ' + lj['index'])
     h = r.stdout.decode('utf8', 'replace')
+    # Dec 22: since the data split (1.25.30, Dec 19) the page holds only the start-screen part of D (`const D=FYMLAZY.dfull(...`);
+    # the rest lives in c/d/*.json. Reading it by hand failed with a JSON error and the backs stall alarm went blind for 3 days.
+    # Read every page through the live branch's own builder/fym_dsplit.full_html, as the RUNBOOK says every tool must.
+    if 'FYMLAZY.dfull(' in h:
+        ds = live_branch_module('builder/fym_dsplit.py', 'fym_dsplit_live')
+        for c in set(re.findall(r'mahjmatchmaker-data@([0-9a-f]{40})/', h)):
+            if git('cat-file', '-e', c).returncode: git('fetch', '-q', '--depth', '1', '--filter=blob:none', 'origin', c, timeout=240)
+        h = ds.full_html(h)
+        if 'FYMLAZY.dfull(' in h: raise RuntimeError('live build is split and could not be joined (builder/fym_dsplit.full_html)')
     i = h.find('const D=')
     if i < 0: raise RuntimeError('live build has no const D=')
     return json.JSONDecoder().raw_decode(h, i + 8)[0], lj

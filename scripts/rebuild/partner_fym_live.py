@@ -33,6 +33,7 @@ NOW = dt.datetime.now(dt.timezone.utc)
 norm0 = lambda t: re.sub(r'[^a-z0-9]', '', unicodedata.normalize('NFKD', t or '').encode('ascii', 'ignore').decode().lower()
                          .replace('&', 'and').replace('+', 'and').replace('mahjongg', 'mj').replace('mahjong', 'mj').replace('the', '').replace('co', ''))
 UNOWNED_H = 48
+_aw = lambda t: (lambda d: d if d.tzinfo else d.replace(tzinfo=dt.timezone.utc))(dt.datetime.fromisoformat(t.replace('Z', '+00:00')))   # Dec 22: rows mix naive and aware dates
 # same product filter as scripts/checks/partner_coverage.py (accessories, minis, bundles are not FYM products)
 BAD = re.compile(r'travel|mini|solo|sample|gift card|e-?gift|bundle|replacement|single tile|blank|bag|case|pouch|sticker|preorder deposit|table ?cloth|table cover|tote|wall art|framed|kids|little mahj|odd lots|less than perfect|seconds|imperfect|rummi|rummy|book|tile pack|special order - the \w+ table', re.I)
 _pkg = lambda t: re.sub(r"(with|&|and)\s+(a\s+)?(travel|carrying|storage)\s+(bag|case|pouch)", '', t, flags=re.I)
@@ -138,12 +139,12 @@ def main(a):
             gid = f'{k}:{g[0]}'; seen.add(gid)
             row = gaps['gaps'].setdefault(gid, {'brand': p['brand'], 'first_seen': NOW.isoformat(timespec='minutes')})
             row['what'] = g[1]; row['last_seen'] = NOW.isoformat(timespec='minutes')
-            age = (NOW - dt.datetime.fromisoformat(row['first_seen'])).total_seconds() / 3600
+            age = (NOW - _aw(row['first_seen'])).total_seconds() / 3600
             if g[0] == 'missing' and not row.get('owner'):
                 A.append(f"PARTNER ALARM: {p['brand']} is a partner and has NOTHING in the live Find Your Mat-ch ({plat}; {reader}). No owner yet.")
             elif not row.get('owner') and age > UNOWNED_H:
                 A.append(f"PARTNER ALARM: {p['brand']}: {g[1]}; unowned for {age:.0f}h (limit {UNOWNED_H}h).")
-            elif row.get('due') and NOW > dt.datetime.fromisoformat(row['due']):
+            elif row.get('due') and NOW > _aw(row['due']):
                 A.append(f"PARTNER ALARM: {p['brand']}: {g[1]}; owner {row['owner']} is past due ({row['due']}).")
     for gid in list(gaps['gaps']):
         if gid not in seen: gaps['gaps'][gid]['closed'] = gaps['gaps'][gid].get('closed') or NOW.isoformat(timespec='minutes')

@@ -3,17 +3,21 @@
 Read from the live site and the live-branch config via `git show`. Fields it cannot read are 'unknown'.
 Run: python3 scripts/rebuild/partner_ledger.py -> docs/rebuild/ledger-partners.{json,md}
 """
-import json, re, datetime as _dt, subprocess, urllib.request, random, datetime, csv, io
+import json, re, sys, datetime as _dt, subprocess, urllib.request, random, datetime, csv, io
 BR = 'origin/partner-catalogs-sqsp'; SITE = 'https://www.mahjmatchmaker.com'
 def show(p):
     r = subprocess.run(['git', 'show', f'{BR}:{p}'], capture_output=True, text=True); return r.stdout if r.returncode == 0 else ''
-def get(path):
+def get(path, _try=0):
     try:
         with urllib.request.urlopen(urllib.request.Request(f'{SITE}{path}?cb={random.randint(1,10**9)}', headers={'User-Agent': 'ledger-check'}), timeout=25) as r:
             return r.status, r.read().decode('utf-8', 'ignore')
-    except urllib.error.HTTPError as e: return e.code, ''
+    except urllib.error.HTTPError as e:
+        if e.code == 429 and _try < 3:   # Dec 22: Squarespace rate-limits the burst of page reads (a sweep read 0 live of 48); wait, retry
+            import time; time.sleep(10 * (_try + 1)); return get(path, _try + 1)
+        return e.code, ''
     except Exception: return 0, ''
 st, hub = get('/mahjong-discount-codes')
+if st != 200: sys.exit(f'PARTNER LEDGER NOT RUN: the codes page answered {st} (rate-limited or down); the previous ledger stands, nothing rewritten')
 slugs = sorted(set(re.findall(r'href="/([a-z0-9\-]+-discount-code(?:-\d+)?)"', hub)))
 routes = json.loads(show('config/link-routes.json') or '{}')
 rt = {}
