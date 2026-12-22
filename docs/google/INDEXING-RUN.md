@@ -43,6 +43,13 @@ Test a discount code. Type a password. Solve a CAPTCHA. Make a second request fo
 - Run `python3 scripts/checks/indexing_slots.py --page <url>` before EVERY request; exit 2 = RESERVE SLOT: stop, the rest waits.
 - No sitting is fired while an Oh My Mahjong page edit waits on her answer: finish the edit first. (Dec 20: the 11:05pm sitting used all 11; her 11:06pm 'c take it out' then waited ~24h.)
 
+## SECOND REQUEST INSIDE 24 HOURS (Tiffany Dec 22 2026 6:40pm)
+Her words: "from our experience, it doesn't often read it right away if it's within 24 hours. If you've submitted twice in 24 hours, that should be in your notes."
+- Count a page's requests by ROLLING 24 hours, not by calendar day. Before requesting a page, read its last request time in the ledger.
+- If the last request for that page is less than 24 hours old: say so in the ledger row ("2nd request inside 24h, last was <time>") and tell Main, who tells her in the same message that Google may not re-read it right away.
+- Case on file: OMM requested Mon Dec 21 11:55pm (read 11:53pm) and again Tue Dec 22 6:06pm (18h 11m later); not re-read as of 6:38pm.
+- Lesson for Main: an urgent page fix should not be preceded by a routine request for the same page inside the previous 24 hours.
+
 ## Waiting list (new pages saved, not yet requested)
 - WAITING, FIRST, URGENT (Main, Tue Dec 22 2026 ~11:58am ET, her Chrome; Tiffany 11:54am 'Yes restore'): https://www.mahjmatchmaker.com/oh-my-mahjong-discount-code RESTORED to the exact Dec 18 page (site/livepatch/omm-dec18-restore/restore-dec22-with-lsf.html @c2714f66, 70,895 chars, FNV 2408965731, byte for byte on the live page), all 7 dates December 22, 2026 (+2 machine dates, SEO description). Saved and live-checked, NOT requested. Request this one first; then Bloomjong, then album pages only up to the reserve (stop at 9 in use).
 - WAITING (Main, Tue Dec 22 2026 9:20-9:36am ET, her Chrome): 8 album pages REAL EDIT saved (dating-profile slider v2 layer @1f7099e14; Oasis also got its 11-card profile section). No dates. Oasis first: https://www.mahjmatchmaker.com/oasis-mahjong-tile-matches https://www.mahjmatchmaker.com/year-of-the-goat-mahjong-tile-matches https://www.mahjmatchmaker.com/beaumont-mahjong-tile-matches https://www.mahjmatchmaker.com/juniper-mahjong-tile-matches https://www.mahjmatchmaker.com/sadie-jane-mahjong-tile-matches https://www.mahjmatchmaker.com/deco-indigo-mahjong-tile-matches https://www.mahjmatchmaker.com/deco-lagoon-mahjong-tile-matches https://www.mahjmatchmaker.com/deco-mulberry-mahjong-tile-matches
