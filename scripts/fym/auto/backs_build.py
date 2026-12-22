@@ -14,6 +14,8 @@ from PIL import Image
 LABEL = sys.argv[1] if len(sys.argv) > 1 else 'Table view walls'
 W = WORK; BK = W + '/backs'
 h, i, end, D = load(W + '/build/index.html'); OLDV = version(h); NEWV = bump(OLDV); FOLD = folder(NEWV); TAG = tag(NEWV)
+_cfg, _, _ = cfg_span(h); _rk = get(_cfg['rkb'][0] + _cfg['rk'], 120)   # the live page's own rankings (Dec 22, see below)
+_RK = json.loads(_rk); assert len(_RK['rank']) == len(D['sets']), ('rk.json does not match the page', len(_RK['rank']), len(D['sets']))
 NUM = NEWV.replace('.', ''); PIN = f'V{NUM}PIN/'; RAW = f'V{NUM}RAW/'
 OUT = W + '/out/' + FOLD; shutil.rmtree(W + '/out', ignore_errors=True); os.makedirs(OUT + '/' + TAG)
 EXC = jload(REPO + 'config/fym-backs-exceptions.json'); TODAY = now().date().isoformat()
@@ -64,7 +66,9 @@ h = dump(h, i, end, D)
 # the page's sidecar base moves to this release folder, so its changed tables are the ones it loads.
 _m = re.search(r'/\*FYMLAZY\*/.*?var W=window,CFG=(\{.*?\});\n', h, re.S); _cfg = json.loads(_m.group(1)); _cfg['rkb'] = [PIN + 'c/', RAW + 'c/']
 h = h[:_m.start(1)] + json.dumps(_cfg, separators=(',', ':'), ensure_ascii=False) + h[_m.end(1):]
-os.makedirs(OUT + '/c', exist_ok=True); shutil.copy(W + '/build/c/rk.json', OUT + '/c/rk.json')
+os.makedirs(OUT + '/c', exist_ok=True); # Dec 22 (1.25.40 gate [107]): the workspace rk.json was a day older than the page (1.25.38 rankings under the 1.25.39 page; the
+# 46 mats added in 1.25.39 would have lost their mat-door order). Read the rankings the page itself names, as prep does.
+open(OUT + '/c/rk.json', 'w').write(_rk); open(W + '/build/c/rk.json', 'w').write(_rk)
 open(OUT + '/index.html', 'w', encoding='utf-8').write(h)
 sys.path.insert(0, REPO + 'builder'); import fym_rksplit, fym_dsplit
 fym_rksplit.split(OUT); assert fym_rksplit.check(OUT); fym_dsplit.split(OUT); assert fym_dsplit.check(OUT)
