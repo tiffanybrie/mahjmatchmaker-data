@@ -855,6 +855,16 @@
         "on_approval": "route -> code-site; links -> https://lemondropmahjongco.com/discount/MAHJMATCH?redirect=/products/<handle> (+ her ref param if UpPromote gives one); add to partners list + brand page; rebuild the Lagoon block and re-render the 2 cards with the 10% band if the % is known"
       },
       "rate_compare": "code"
+    },
+    "Bloomjong": {
+      "route": "code-site",
+      "store_hosts": [
+        "bloomjong.com"
+      ],
+      "commission_pct": null,
+      "notes": "GoAffPro (hub goaffpro.com/affiliate/stores), approved Dec 14 2026, coupon MAHJMATCH since Dec 21 (percent not known); referral link https://bloomjong.com/?ref=TIFFANYEMERY. Shopify store: product links use /discount/MAHJMATCH?redirect=... plus ref=TIFFANYEMERY.",
+      "source": "config/code-truth.json terms.Bloomjong",
+      "rate_compare": "code"
     }
   }
 }
