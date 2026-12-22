@@ -1,21 +1,16 @@
 {
  "_about": "FYM auto release (scripts/fym/auto/RUNBOOK.md): one line per run. proof_of_run turns red after 30h without a write.",
- "date": "2026-12-21T23:25:14-05:00",
+ "date": "2026-12-22T15:25:35-05:00",
  "result": "shipped",
- "live_before": "1.25.38",
- "live_after": "1.25.39",
- "added": {
-  "Mat": 46
- },
- "stock": {
-  "Now sold out": 16,
-  "Back in stock": 4
- },
- "held": 113,
- "pulled_by_photo_check": 38,
+ "live_before": "1.25.39",
+ "live_after": "1.25.40",
+ "added": {},
+ "stock": null,
+ "held": 0,
+ "pulled_by_photo_check": 0,
  "blocked": null,
  "last_blocked_said": null,
- "walls_last": "2026-12-18T01:52:02-05:00 batch 1 (Oh My Mahjong, My Fair, Bam Bird); re-cut of 9 bad patches shipped 1.25.26 at 09:56 (not a batch, does not move the 36 h clock)",
+ "walls_last": "2026-12-22T15:25:35-05:00 batches 2+3 (Bespoke, Mac + Miller, Virora, Sweet Jojo, Miss Mahjong, Anders Ruff, Bird & Bamboo)",
  "history": [
   {
    "date": "2026-12-17T13:50:59-05:00",
@@ -152,6 +147,13 @@
    "added": {
     "Mat": 46
    },
+   "blocked": null
+  },
+  {
+   "date": "2026-12-22T15:25:35-05:00",
+   "result": "shipped",
+   "live_after": "1.25.40",
+   "added": {},
    "blocked": null
   }
  ]
