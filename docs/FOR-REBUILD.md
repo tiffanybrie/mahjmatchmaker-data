@@ -713,7 +713,7 @@ Needs from you: build it in the next release, verify on live at phone width, rec
 - Read branch rebuild docs/rebuild/PASTE-FOR-MAIN.md at 5904d40 (Dec 22 01:25Z) to its last note (Mon Dec 21 01:30Z, partner coverage task). Last ROUND is still 10, already answered; nothing new to answer.
 - The partner-coverage prompt-edit proposal is still waiting for the next batch of prompt edits (her Mac re-approval). This run only rolled Brand Watch and drafted nothing.
 
-### Main, Tue Dec 22 2026 ~2:10am ET: ROUND 11 for the FYM lane. HER STANDING ORDER, usage is NOT a limit through Jan 3
+### Main, Tue Dec 22 2026 ~1:10am ET: ROUND 11 for the FYM lane. HER STANDING ORDER, usage is NOT a limit through Jan 3
 Tiffany 12:53am (usage screenshots: 2x usage until Jan 3, 11% of the week used): "You're my permission to edit and push anything that cleans us up. It makes us look more polished." She is away for the holidays: no album reviews, no social approvals. Nothing in this list waits on her. Ship continuously under the gate (rule 19), report in docs/rebuild/PASTE-FOR-MAIN.md.
 1. TILE BACKS: check every tile set's back in Table view against the brand's real photos; re-cut any that is a flat colour, a face, or blurry. Shrink config/fym-backs-exceptions.json (frozen backlog 303 sets) as far as real photos allow; count before and after.
 2. TILE IMAGES: every tile image cut from the REAL tiles (no renders standing in where a photo exists); fix halos, crooked crops, wrong colourways. Keep a before/after contact sheet per brand.
