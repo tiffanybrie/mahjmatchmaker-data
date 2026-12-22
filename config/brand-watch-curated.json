@@ -1279,6 +1279,45 @@
  "just_dropped": [
   {
    "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-22T18:30",
+   "date": "2026-12-22",
+   "day": "Tue 12/22",
+   "source": "store",
+   "source_kind": "store",
+   "tag": "mat",
+   "brand": "Let's Be Besties",
+   "time": "LIVE now",
+   "new": true,
+   "what": "Two new mats are on their site: Teal Butterscotch Floral Simple Middle and the Book Lover Storybook Edition Wanda Viola artist mat.",
+   "buy": "https://letsbebesties.com/products/teal-butterscotch-floral-simple-middle-mahjong-mat",
+   "url": "https://letsbebesties.com/products/teal-butterscotch-floral-simple-middle-mahjong-mat",
+   "img": "https://cdn.shopify.com/s/files/1/0717/6178/9088/files/Teal_Butterscotch_Floral_Simple_Middle_small_file.png?v=1797978099",
+   "new_proof": {
+    "kind": "store",
+    "created": "2026-12-22",
+    "published": "2026-12-22"
+   }
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-22T18:30",
+   "date": "2026-12-22",
+   "day": "Tue 12/22",
+   "source": "store",
+   "source_kind": "store",
+   "tag": "mat",
+   "brand": "Peace Love Mahjong",
+   "time": "Back in stock",
+   "restock": true,
+   "what": "Hot Tips mats are back in stock in Bejeweled, Cabana Crush and Vintage Blooms ($70), and the Plaid & Stripes mat is back in Gingham Blue Bird.",
+   "buy": "https://peacelovemahjong.com/products/mahjong-mats-hot-tips",
+   "url": "https://peacelovemahjong.com/products/mahjong-mats-hot-tips",
+   "img": "https://cdn.shopify.com/s/files/1/0812/7230/8004/files/HotTipsMats-FirstImage_ec3274b9-aff3-49aa-9d4b-b9d4aa689e23.jpg?v=1776007822"
+  },
+  {
+   "partner": true,
    "found": "2026-12-22T13:30",
    "urgency": "NOW",
    "date": "2026-12-22",
@@ -9799,7 +9838,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-22T13:35",
+ "updated": "2026-12-22T18:30",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",

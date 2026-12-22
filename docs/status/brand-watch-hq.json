@@ -585,6 +585,45 @@
  "just_dropped": [
   {
    "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-22T18:30",
+   "date": "2026-12-22",
+   "day": "Tue 12/22",
+   "source": "store",
+   "source_kind": "store",
+   "tag": "mat",
+   "brand": "Let's Be Besties",
+   "time": "LIVE now",
+   "new": true,
+   "what": "Two new mats are on their site: Teal Butterscotch Floral Simple Middle and the Book Lover Storybook Edition Wanda Viola artist mat.",
+   "buy": "https://letsbebesties.com/products/teal-butterscotch-floral-simple-middle-mahjong-mat",
+   "url": "https://letsbebesties.com/products/teal-butterscotch-floral-simple-middle-mahjong-mat",
+   "img": "https://cdn.shopify.com/s/files/1/0717/6178/9088/files/Teal_Butterscotch_Floral_Simple_Middle_small_file.png?v=1797978099",
+   "new_proof": {
+    "kind": "store",
+    "created": "2026-12-22",
+    "published": "2026-12-22"
+   }
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-22T18:30",
+   "date": "2026-12-22",
+   "day": "Tue 12/22",
+   "source": "store",
+   "source_kind": "store",
+   "tag": "mat",
+   "brand": "Peace Love Mahjong",
+   "time": "Back in stock",
+   "restock": true,
+   "what": "Hot Tips mats are back in stock in Bejeweled, Cabana Crush and Vintage Blooms ($70), and the Plaid & Stripes mat is back in Gingham Blue Bird.",
+   "buy": "https://peacelovemahjong.com/products/mahjong-mats-hot-tips",
+   "url": "https://peacelovemahjong.com/products/mahjong-mats-hot-tips",
+   "img": "https://cdn.shopify.com/s/files/1/0812/7230/8004/files/HotTipsMats-FirstImage_ec3274b9-aff3-49aa-9d4b-b9d4aa689e23.jpg?v=1776007822"
+  },
+  {
+   "partner": true,
    "found": "2026-12-22T13:30",
    "urgency": "NOW",
    "date": "2026-12-22",
@@ -1769,7 +1808,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-22T13:35",
+ "updated": "2026-12-22T18:30",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
@@ -1787,6 +1826,42 @@
  ],
  "_order_note": "`order` (Nov 22 2026) sorts brand cards inside a section, low first; items without it are 50 and keep the builder's usual order. Black Friday: 11-19 = MAHJMATCH works on top of the sale, 21-29 = not confirmed yet, 31-39 = the brand has no working MAHJMATCH code yet, 90 = the sale does not stack with MAHJMATCH (bottom). Give every new Black Friday item one of these.",
  "auto": [
+  {
+   "date": "2026-12-22",
+   "brand": "Sweet Jojo Mahjong",
+   "partner": true,
+   "kind": "launch",
+   "what": "Meet our two newest Mahjong mats, Nature Toile and Art Deco Leaf! ✨\n\n🌿 Nature Toile features a soft, muted botanical print.\n🍑 Art Deco Leaf brings warm peach to",
+   "url": "https://www.instagram.com/p/DhQNbolCOWU/",
+   "src": "instagram"
+  },
+  {
+   "date": "2026-12-22",
+   "brand": "Rebecca Illustrated",
+   "partner": true,
+   "kind": "launch",
+   "what": "We’ve officially entered our staying-in era, and we have just the hobby for it. 🪡\nIntroducing our new needlepoint kits! Think cozy afternoons, pajamas all day, ",
+   "url": "https://www.instagram.com/reel/DhQW008sXZg/",
+   "src": "instagram"
+  },
+  {
+   "date": "2026-12-22",
+   "brand": "Oh My Mahjong",
+   "partner": true,
+   "kind": "preorder",
+   "what": "The 2026 vs. 2027 International Mahjong Card — take a closer look at what’s new and get ready to switch up your game in the new year.\n\nPreorder your 2027 IMC to",
+   "url": "https://www.instagram.com/reel/DhQAP8eyBBF/",
+   "src": "instagram"
+  },
+  {
+   "date": "2026-12-22",
+   "brand": "Mahjong by SI",
+   "partner": true,
+   "kind": "launch",
+   "what": "79 new listings: Mahjong by SI™ Flight of the Morning Mahjong Mat | 33″ neoprene | Ready to Ship; Happy Holly Days Mahjong Mat | 33″ neoprene | Ready to Ship; Mahjong by SI™ Cafe au Lait Tile Mahjong Mat | 33″ neoprene | Ready to Ship; Lavender Luck | 33″ neoprene | Ready to Ship …",
+   "url": "https://www.mahjongbysi.com/products/rts-261222-024",
+   "src": "store"
+  },
   {
    "date": "2026-12-21",
    "brand": "Oh My Mahjong",
@@ -1842,6 +1917,15 @@
    "src": "instagram"
   },
   {
+   "date": "2026-12-19",
+   "brand": "Let's Be Besties",
+   "partner": true,
+   "kind": "launch",
+   "what": "Blown Glass OHBoN Studios Artist Mahjong Mat",
+   "url": "https://letsbebesties.com/products/blown-glass-ohbon-studios-artist-mahjong-mat",
+   "src": "store"
+  },
+  {
    "date": "2026-12-18",
    "brand": "Mahjong by SI",
    "partner": true,
@@ -1876,6 +1960,24 @@
    "what": "Calling all the very best gift-givers (that's you, if you are gifting these tiles!)! \n\nToday is the LAST DAY to order for by-Christmas shipping (and tomorrow is",
    "url": "https://www.instagram.com/p/DhEUI7FH6uc/",
    "src": "instagram"
+  },
+  {
+   "date": "2026-12-17",
+   "brand": "Mac + Miller Mahjong",
+   "partner": true,
+   "kind": "launch",
+   "what": "The Clubhouse Collection Travel Mahjong Set",
+   "url": "https://www.macandmillermahjong.com/products/clubhouse-collection-golf-travel-set",
+   "src": "store"
+  },
+  {
+   "date": "2026-12-17",
+   "brand": "Fait à Main",
+   "partner": true,
+   "kind": "launch",
+   "what": "White Couch Design x Tigre de Tartán Mahjong Mat — Artwork by Luisa Rangel de Alba",
+   "url": "https://www.fait-a-main.com/products/white-couch-design-x-tigre-de-tartan-mahjong-mat-artwork-by-luisa-rangel-de-alba",
+   "src": "store"
   },
   {
    "date": "2026-12-16",
@@ -1923,6 +2025,15 @@
    "src": "instagram"
   },
   {
+   "date": "2026-12-16",
+   "brand": "The Mahjong House",
+   "partner": true,
+   "kind": "launch",
+   "what": "15 new listings: Coral Daisy Chain Double-Sided Mahjong Mat; Dusty Blue Daisy Chain Double-Sided Mahjong Mat; Jade Daisy Chain Double-Sided Mahjong Mat; Coral Flowers Double-Sided Mahjong Mat …",
+   "url": "https://themahjonghouse.com/products/coral-daisy-chain-double-sided-mahjong-mat",
+   "src": "store"
+  },
+  {
    "date": "2026-12-15",
    "brand": "Let's Mahj On",
    "partner": true,
@@ -1938,15 +2049,6 @@
    "kind": "sale",
    "what": "A little love for one of my very favorite Lowcountry spots. ❤️\n\nIf you’ve never been to humgrocery in Rockville (on Wadmalaw Island), you’re in for a treat. Thi",
    "url": "https://www.instagram.com/reel/Dg_FkhuPzNa/",
-   "src": "instagram"
-  },
-  {
-   "date": "2026-12-15",
-   "brand": "Rebecca Illustrated",
-   "partner": true,
-   "kind": "sale",
-   "what": "Day 4 of our holiday sale is buy one, get one free on watercolor prints! \n\nGive your sister a little piece of the town you grew up in ❤️ send your best friend a",
-   "url": "https://www.instagram.com/p/Dg-McS_jf9J/",
    "src": "instagram"
   },
   {
@@ -2007,6 +2109,69 @@
    "save_note": "Whether MAHJMATCH works on top of this sale is not confirmed. Shop through our link.",
    "hidden": false,
    "kind": "sale"
+  },
+  {
+   "date": "2026-12-22",
+   "brand": "Mahjong Studios",
+   "partner": true,
+   "kind": "launch",
+   "what": "Royal Sparkle - Mahjong Tiles – American Mahjong Tile Set (166 Tiles) Royal Blue Sparkle",
+   "url": "https://mahjongstudios.com/products/royal-sparkle-mahjong-tiles-american-mahjong-tile-set-166-tiles-royal-blue-sparkle",
+   "src": "store"
+  },
+  {
+   "date": "2026-12-21",
+   "brand": "Splash of Color",
+   "partner": true,
+   "kind": "launch",
+   "what": "Miami Mahj On Ocean Drive Mahjong Mat Sleek Surface",
+   "url": "https://splashofcolorco.com/products/miami-mahj-on-ocean-drive-mahjong-mat-sleek-surface",
+   "src": "store"
+  },
+  {
+   "date": "2026-12-20",
+   "brand": "Splash of Color",
+   "partner": true,
+   "kind": "launch",
+   "what": "Posh Poodle  American Engraved Dog Themed Mahjong Tiles  4 Layer",
+   "url": "https://splashofcolorco.com/products/posh-poodle-american-engraved-dog-themed-mahjong-tiles-4-layer",
+   "src": "store"
+  },
+  {
+   "date": "2026-12-19",
+   "brand": "Splash of Color",
+   "partner": true,
+   "kind": "launch",
+   "what": "2 new listings: The Regal Bird Bam Chinoiserie Mini Travel Mahjong Mat; Mahj On The Run Mini Mahjong Travel Set Single Layer Tiles",
+   "url": "https://splashofcolorco.com/products/the-regal-bird-bam-chinoiserie-mini-travel-mahjong-mat",
+   "src": "store"
+  },
+  {
+   "date": "2026-12-18",
+   "brand": "Splash of Color",
+   "partner": true,
+   "kind": "launch",
+   "what": "2 new listings: Posh Poodle Mahjong Mat Sleek Surface; Posh Paws And Pearls Pink Zebra Print American Mahjong Engraved Dog Tiles",
+   "url": "https://splashofcolorco.com/products/posh-poodle-mahjong-mat-sleek-surface",
+   "src": "store"
+  },
+  {
+   "date": "2026-12-17",
+   "brand": "Splash of Color",
+   "partner": true,
+   "kind": "launch",
+   "what": "12 new listings: Modern Scandinavian Pastel Pink And Mind Posh Paws And Pearls Engraved Dog Mahjong Tiles; Limoncello Cheetah Print Engraved Dog Themed Posh Paws And Pearls Mahjong Tiles; Poppy in Paradise Chinoiserie Chic American Mahjong Tile Set; Splash Of Poppies With Panache Floral Watercolor Mahjong Mat Sleek Surface …",
+   "url": "https://splashofcolorco.com/products/modern-scandinavian-pastel-pink-and-mind-posh-paws-and-pearls-engraved-dog-mahjong-tiles",
+   "src": "store"
+  },
+  {
+   "date": "2026-12-16",
+   "brand": "Splash of Color",
+   "partner": true,
+   "kind": "launch",
+   "what": "4 new listings: Aqua Splash Posh Paws And Pearls Mahjong Mat Sleek Surface; Aqua Splash Posh Paws And Pearls Dog Themed American Engraved Mahjong Tiles And Carry Case; Modern Nordic Scandinavian Engraved American Mahjong Tiles  4 Layer; Mahj’s Greatest Hits Round Mahjong Mat",
+   "url": "https://splashofcolorco.com/products/aqua-splash-posh-paws-and-pearls-mahjong-mat-sleek-surface",
+   "src": "store"
   }
  ],
  "np_brands": [
@@ -2020,9 +2185,9 @@
   "Bougie Mahjong",
   "Piper Chase Studios"
  ],
- "updatedAt": "2026-12-22T18:30:08+00:00",
+ "updatedAt": "2026-12-22T23:27:07+00:00",
  "sources": {
-  "store_run": "2026-12-22T18:25:16+00:00",
-  "ig_run": "2026-12-22T14:28:17.282766+00:00"
+  "store_run": "2026-12-22T23:24:51+00:00",
+  "ig_run": "2026-12-22T23:26:59.916583+00:00"
  }
 }
