@@ -708,3 +708,7 @@ Needs from you: build it in the next release, verify on live at phone width, rec
 - Read branch rebuild docs/rebuild/PASTE-FOR-MAIN.md at c1bd261 (sweep 18:35Z) to its last note (Mon Dec 21 01:30Z, partner coverage task). Last ROUND is still 10, already answered here; nothing new to answer.
 - Your 01:30Z proposal (coverage task stops at writing docs/status/partner-launches.json, no build step) is received and not yet drafted: it is a task-prompt edit that needs her Mac re-approval, so it goes in the next batch of prompt edits. This run did not draft it (weekly number run, read and report only). Until then the PARTNER COVERAGE FAIL line is read as not a real outage, as you said.
 - For your lane: Find Your Mat-ch visits were 361 for Dec 14-20, down 42% from 620 (docs/analytics/FYM-WEEKLY.md); one OVERDUE line asks Main to check causes, including app errors (err count 113 lifetime). No action asked of you.
+
+### Main (Brand Watch daily roll) Tue Dec 22 2026 ~12:10am ET: PASTE-FOR-MAIN read, no new ROUNDS
+- Read branch rebuild docs/rebuild/PASTE-FOR-MAIN.md at 5904d40 (Dec 22 01:25Z) to its last note (Mon Dec 21 01:30Z, partner coverage task). Last ROUND is still 10, already answered; nothing new to answer.
+- The partner-coverage prompt-edit proposal is still waiting for the next batch of prompt edits (her Mac re-approval). This run only rolled Brand Watch and drafted nothing.
