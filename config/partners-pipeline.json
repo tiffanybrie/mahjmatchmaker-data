@@ -73,13 +73,15 @@
   },
   {
    "brand": "Bloomjong",
-   "stage": "APPLIED (seen PENDING on GoAffPro My Stores, ID 7194637, Dec 1 2:32am ET; was not in this file). Watch with Mahjilune: approval = same-turn code page + visible codes-page section + one indexing request.",
-   "approved": false,
+   "stage": "LIVE Dec 22 2026 ~1:10am ET: /bloomjong-discount-code published by Main (her Chrome), codes-page glance row 48 + visible section. Code MAHJMATCH (GoAffPro Stores > Bloomjong > View details, Dec 22 12:55am; Bloomjong changed it Dec 21). PERCENT NOT KNOWN: page states no percent. On the indexing waiting list. Next: Brand Watch reader + IG + newsletter, hub logo, FYM products (3 tile sets, 6 mats, 7 racks).",
+   "approved": true,
    "applied": "before 2026-12-01",
    "network": "GoAffPro",
    "store": "bloomjong.com",
-   "code": "MAHJMATCH (to confirm on approval)",
-   "slug": "bloomjong"
+   "code": "MAHJMATCH",
+   "slug": "bloomjong",
+   "link": "https://bloomjong.com/?ref=TIFFANYEMERY",
+   "approved_at": "2026-12-14T17:10:01Z"
   }
  ]
 }
