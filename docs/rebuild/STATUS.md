@@ -82,3 +82,4 @@
 - 2026-12-22 01:35Z sweep (01:23Z run): scripts all ran, proof-of-run 0 red; approval search -> PASS (Daily Cheer still under review); CAUGHT album ledger reading Oasis + Sadie Jane as 'not live' (Squarespace 429, pages are 200) -> album_ledger.py retries 429 and shows 'unknown (rate-limited 429)' instead of no; rerun 9 live pages; no hq/now write.
 - 2026-12-22 14:32Z SWEEP: ROUND 11 received; live_fym joins split pages (backs + partner audits were blind since Dec 19); partner_ledger 429-safe (47 live); proof 0 red; approval search PASS. Next: walls batches 2+3, Bloomjong.
 - 2026-12-22 18:54Z SWEEP: proof 2 red (walls, partners: both being worked); Sunset carousel missing -> Main; 1.25.40 walls build 78 patches, gate running.
+- 2026-12-23 01:26Z SWEEP: partner audit honors release reasons (56->50 real gaps: pre-release backfill, mine); Splash question to Main; walls 4+5 prepping.

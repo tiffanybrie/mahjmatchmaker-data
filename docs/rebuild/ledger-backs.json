@@ -19,12 +19,14 @@
    "n": 2,
    "start": "2026-12-13T15:00:00+00:00",
    "note": "clock starts at the later of this time and the previous batch going live; one FYM release per batch (gate, independent QA, three places, warm jsDelivr)",
-   "left": 48
+   "left": 0,
+   "done": "2026-12-23T01:24+00:00"
   },
   {
    "n": 3,
    "start": "2026-12-13T15:00:00+00:00",
-   "note": "clock starts at the later of this time and the previous batch going live; one FYM release per batch (gate, independent QA, three places, warm jsDelivr)"
+   "note": "clock starts at the later of this time and the previous batch going live; one FYM release per batch (gate, independent QA, three places, warm jsDelivr)",
+   "left": 2
   },
   {
    "n": 4,
@@ -239,7 +241,7 @@
    "brand": "Bespoke Mahjong",
    "batch": 2,
    "baseline": 30,
-   "now": 30,
+   "now": 0,
    "patterned": 10,
    "commission_since_oct1": 0,
    "order": [
@@ -305,13 +307,14 @@
     "bespoke-mahjong-xl-mega-springtime-safari-bright-white": "flat",
     "bespoke-mahjong-xl-mega-springtime-safari-petal-pink": "flat",
     "bespoke-mahjong-year-of-the-horse-saddle-pink": "flat"
-   }
+   },
+   "last_progress": "2026-12-23T01:24+00:00"
   },
   {
    "brand": "Mac + Miller Mahjong",
    "batch": 2,
    "baseline": 4,
-   "now": 4,
+   "now": 0,
    "patterned": 0,
    "commission_since_oct1": 555,
    "order": [
@@ -325,13 +328,14 @@
     "mac-miller-mahjong-heirloom-collection-fire-fortune-verdant-fortune": "tiny 121x67",
     "golden-heirloom": "flat",
     "mac-miller-mahjong-sweet-dreams-collection": "flat"
-   }
+   },
+   "last_progress": "2026-12-23T01:24+00:00"
   },
   {
    "brand": "Virora Mahjong",
    "batch": 2,
    "baseline": 14,
-   "now": 14,
+   "now": 0,
    "patterned": 0,
    "commission_since_oct1": 632,
    "order": [
@@ -365,13 +369,14 @@
     "virora-mahjong-sylvaria": "flat",
     "virora-mahjong-viozelle": "flat",
     "virora-mahjong-lanisse": "flat"
-   }
+   },
+   "last_progress": "2026-12-23T01:24+00:00"
   },
   {
    "brand": "Sweet Jojo Mahjong",
    "batch": 3,
    "baseline": 27,
-   "now": 27,
+   "now": 0,
    "patterned": 4,
    "commission_since_oct1": 41,
    "order": [
@@ -431,13 +436,14 @@
     "sweet-jojo-sage-green-woodland": "flat",
     "sweet-jojo-sky-blue-coastal-paradise": "flat",
     "sweet-jojo-yellow-italian-summer": "flat"
-   }
+   },
+   "last_progress": "2026-12-23T01:24+00:00"
   },
   {
    "brand": "Miss Mahjong",
    "batch": 3,
    "baseline": 4,
-   "now": 4,
+   "now": 0,
    "patterned": 1,
    "commission_since_oct1": 2048,
    "order": [
@@ -451,13 +457,14 @@
     "miss-mahjong-miss-catrina": "tiny 140x90",
     "miss-mahjong-miss-cowgirl": "flat",
     "miss-mahjong-miss-darling-lilac": "flat"
-   }
+   },
+   "last_progress": "2026-12-23T01:24+00:00"
   },
   {
    "brand": "Anders Ruff",
    "batch": 3,
    "baseline": 6,
-   "now": 6,
+   "now": 0,
    "patterned": 0,
    "commission_since_oct1": 1255,
    "order": [
@@ -475,13 +482,14 @@
     "anders-ruff-eau-de-mahj": "flat",
     "anders-ruff-house-of-hydrangea": "flat",
     "anders-ruff-mahj-in-bloom": "flat"
-   }
+   },
+   "last_progress": "2026-12-23T01:24+00:00"
   },
   {
    "brand": "Bird & Bamboo",
    "batch": 3,
    "baseline": 6,
-   "now": 6,
+   "now": 2,
    "patterned": 0,
    "commission_since_oct1": 912,
    "order": [
@@ -499,7 +507,8 @@
     "bird-bamboo-the-empress": "flat",
     "bird-bamboo-the-iconic": "flat",
     "bird-bamboo-the-madeira": "flat"
-   }
+   },
+   "last_progress": "2026-12-23T01:24+00:00"
   },
   {
    "brand": "Yellow Mountain Imports",
@@ -1038,6 +1047,6 @@
    }
   }
  ],
- "checked": "2026-12-22T18:33+00:00",
- "live_version": "1.25.39"
+ "checked": "2026-12-23T01:24+00:00",
+ "live_version": "1.25.40"
 }

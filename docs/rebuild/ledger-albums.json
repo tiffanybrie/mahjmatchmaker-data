@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22 18:25Z",
+ "generated": "2026-12-23 01:24Z",
  "rule": "true/false = read from the live site just now. unknown = nothing checked it; never read as done.",
  "rows": [
   {
@@ -739,7 +739,7 @@
    "slot": null,
    "record_status": "",
    "steps": {
-    "album_page_live_200": "unknown (rate-limited 429)",
+    "album_page_live_200": false,
     "listed_on_hub": false,
     "listed_on_brand_page": "exempt (no brand page)",
     "review_on_hq_albums": "unknown",

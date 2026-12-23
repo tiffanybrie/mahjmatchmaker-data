@@ -59,6 +59,19 @@ def main(a):
         extra = json.loads(live_fym.live_branch_file('config/fym_extra_brands.json'))
         exc = json.loads(live_fym.live_branch_file('config/partner-coverage-excuse.json')).get('brands', {})
         D, lj = live_fym.live_D()
+        # Dec 23: products the daily release held or rejected carry a written reason in these two files; they are accounted for,
+        # not gaps (without this, 56 alarms were mostly 'pushers only' / 'no clean photo' / duplicates the release had already judged)
+        _carry = json.loads(live_fym.live_branch_file('config/fym-auto-carry.json'))
+        _dupes = json.loads(live_fym.live_branch_file('config/fym-auto-dupes.json'))
+        _ig = json.loads(live_fym.live_branch_file('config/partner-mat-sweep-ignore.json'))
+        _ex = {k.replace('www.', '', 1).lower() for k in list(_carry) + list(_dupes) + list(_ig.get('items', {})) if not k.startswith('_')}
+        _sb = {re.sub(r'^(www\.|shop\.)', '', k): v.get('before', '') for k, v in (_ig.get('stores_before') or {}).items()}
+        def _exc(d, h, x=None):
+            dd = re.sub(r'^(www\.|shop\.)', '', d)
+            if f"{dd}/{h}".lower() in _ex: return True
+            # a store-wide cutoff in the sweep ignore list (her rule for that store): older products are out by rule
+            return bool(_sb.get(dd)) and str((x or {}).get('published') or (x or {}).get('created') or '9999')[:10] < _sb[dd]
+        globals()['_excused'] = _exc
     except Exception as e:
         print(f'PARTNER ALARM: the live partner audit could not run ({e}); partners vs Find Your Mat-ch is NOT being watched'); return 1
     al = {}
@@ -111,14 +124,16 @@ def main(a):
         lv = live[k]
         d = dom_of.get(k)
         items = snap.get(d, {}) if d else {}
-        st, miss = collections.Counter(), collections.Counter()
+        st, miss, skipped = collections.Counter(), collections.Counter(), collections.Counter()
         for h, x in items.items():
             kd = {'tiles': 'tiles', 'mat': 'mats', 'rack': 'racks'}.get(x.get('kind'))
             if not kd or not x.get('avail') or BAD.search(_pkg(x.get('title', '') + ' ' + h.replace('-', ' '))): continue
             if kd == 'tiles' and (x.get('min') or 0) < 150: continue
             if kd == 'mats' and k == N('Mahjong Studios'): continue
             st[kd] += 1
-            if hn(f'{d}/{h}') not in keys: miss[kd] += 1
+            if hn(f'{d}/{h}') not in keys:
+                if _excused(d, h, x): skipped[kd] += 1   # Dec 23: held/rejected by the release with a written reason (carry/dupes)
+                else: miss[kd] += 1
         plat = nonshop[d]['platform'] if d in nonshop else ('Shopify' if d else (xplat.get(k, (None, None))[1] or 'unknown'))
         reader = ('nonshopify_watch (' + nonshop[d]['method'] + ')') if d in nonshop else ('partner watch (Shopify)' if d else 'NONE: no job reads this store')
         rule = curated.get(k, {}).get('tile_rules') or curated.get(k, {}).get('rule') or ''

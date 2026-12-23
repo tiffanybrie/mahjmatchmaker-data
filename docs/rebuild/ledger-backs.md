@@ -1,11 +1,10 @@
-# Table view walls backlog ledger (auto; scripts/rebuild/backs_ledger.py; live 1.25.39)
+# Table view walls backlog ledger (auto; scripts/rebuild/backs_ledger.py; live 1.25.40)
 
 Rule: gate [177] (no new flat walls). Plan: docs/fym/BACKS-BACKLOG-PLAN.md on the live branch. Work starts Sun Dec 13 10am ET (her call).
 
-ALARMS:
-- BACKS ALARM: batch 2 (Bespoke Mahjong, Mac + Miller Mahjong, Virora Mahjong) has 48 sets with flat walls and no progress for 108h (limit 48h). Owner: rebuild session. Next: cut patches (builder/table_view/patch_sheet_nov20.py), gate, independent QA, ship.
+No alarms.
 
-Active batch: 2
+Active batch: 3
 
 | Batch | Brand | Dec 12 | Live now | Patterned first | Last progress | Staged |
 |---|---|---|---|---|---|---|
@@ -13,13 +12,13 @@ Active batch: 2
 | 1 | Oh My Mahjong | 26 | 0 | 1 | 2026-12-18T06:52+00:00 | - |
 | 1 | My Fair Mahjong | 16 | 0 | 2 | 2026-12-18T06:52+00:00 | - |
 | 1 | Bam Bird Boutique | 3 | 0 | 2 | 2026-12-18T06:52+00:00 | - |
-| 2 | Bespoke Mahjong | 30 | 30 | 10 | - | - |
-| 2 | Mac + Miller Mahjong | 4 | 4 | 0 | - | - |
-| 2 | Virora Mahjong | 14 | 14 | 0 | - | - |
-| 3 | Sweet Jojo Mahjong | 27 | 27 | 4 | - | - |
-| 3 | Miss Mahjong | 4 | 4 | 1 | - | - |
-| 3 | Anders Ruff | 6 | 6 | 0 | - | - |
-| 3 | Bird & Bamboo | 6 | 6 | 0 | - | - |
+| 2 | Bespoke Mahjong | 30 | 0 | 10 | 2026-12-23T01:24+00:00 | - |
+| 2 | Mac + Miller Mahjong | 4 | 0 | 0 | 2026-12-23T01:24+00:00 | - |
+| 2 | Virora Mahjong | 14 | 0 | 0 | 2026-12-23T01:24+00:00 | - |
+| 3 | Sweet Jojo Mahjong | 27 | 0 | 4 | 2026-12-23T01:24+00:00 | - |
+| 3 | Miss Mahjong | 4 | 0 | 1 | 2026-12-23T01:24+00:00 | - |
+| 3 | Anders Ruff | 6 | 0 | 0 | 2026-12-23T01:24+00:00 | - |
+| 3 | Bird & Bamboo | 6 | 2 | 0 | 2026-12-23T01:24+00:00 | - |
 | 4 | Yellow Mountain Imports | 15 | 15 | 1 | - | - |
 | 4 | Peace Love Mahjong | 8 | 8 | 0 | - | - |
 | 4 | Mahj Mood | 7 | 7 | 1 | - | - |
@@ -46,8 +45,8 @@ Active batch: 2
 |---|---|---|---|
 | 0 | 2026-12-13T15:00:00+00:00 | 0 | 2026-12-15T01:27+00:00 |
 | 1 | 2026-12-13T15:00:00+00:00 | 0 | 2026-12-18T06:52+00:00 |
-| 2 | 2026-12-13T15:00:00+00:00 | 48 | - |
-| 3 | 2026-12-13T15:00:00+00:00 | ? | - |
+| 2 | 2026-12-13T15:00:00+00:00 | 0 | 2026-12-23T01:24+00:00 |
+| 3 | 2026-12-13T15:00:00+00:00 | 2 | - |
 | 4 | 2026-12-13T15:00:00+00:00 | ? | - |
 | 5 | 2026-12-13T15:00:00+00:00 | ? | - |
 | 6 | 2026-12-13T15:00:00+00:00 | ? | - |
