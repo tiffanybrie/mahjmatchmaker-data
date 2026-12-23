@@ -490,6 +490,46 @@
   {
    "partner": true,
    "urgency": "LATER",
+   "found": "2026-12-23T09:35",
+   "date": "",
+   "day": "",
+   "time": "January, no exact date",
+   "brand": "Virora Mahjong",
+   "new": true,
+   "tag": "tiles",
+   "source": "Virora affiliate email Tue 12/22",
+   "source_kind": "email",
+   "what": "Two new tile sets arrive in January: one on a special tile base with a short preorder, and one on their standard base, in stock at launch. No names or exact dates yet.",
+   "buy": "https://www.viroramahjong.com",
+   "url": "https://www.viroramahjong.com",
+   "new_proof": {
+    "kind": "email",
+    "link": "Virora affiliate email Tue 12/22 9:03 PM ET"
+   }
+  },
+  {
+   "partner": true,
+   "urgency": "LATER",
+   "found": "2026-12-23T09:35",
+   "date": "",
+   "day": "",
+   "time": "No date yet",
+   "brand": "Virora Mahjong",
+   "new": true,
+   "tag": "rack",
+   "source": "Virora affiliate email Tue 12/22",
+   "source_kind": "email",
+   "what": "Shell Blue, a light blue magnetic acrylic rack and pusher set, is coming soon. Large-scallop racks in their current colors are also on the way. No dates yet.",
+   "buy": "https://www.viroramahjong.com",
+   "url": "https://www.viroramahjong.com",
+   "new_proof": {
+    "kind": "email",
+    "link": "Virora affiliate email Tue 12/22 9:03 PM ET"
+   }
+  },
+  {
+   "partner": true,
+   "urgency": "LATER",
    "found": "2026-12-14T12:55",
    "date": "",
    "day": "",
@@ -1277,6 +1317,41 @@
   }
  ],
  "just_dropped": [
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-23T09:35",
+   "date": "2026-12-23",
+   "day": "Wed 12/23",
+   "time": "In stock now",
+   "brand": "Anders Ruff",
+   "tag": "mat",
+   "restock": true,
+   "source": "store",
+   "source_kind": "store",
+   "what": "Ten mats are back in stock: Butterflies & Blooms, Blushing Blooms, Limoncello Tile, Hamptons Hydrangea, Garden Hydrangea, A Mahjong Soirée, Moss Grove, Coastal Aqua Marble, and the Van Gogh Sunflowers & Irises and Rozen & Roses reversibles.",
+   "buy": "https://shop.andersruff.com/collections/mahjong-mats",
+   "url": "https://shop.andersruff.com/products/hamptons-hydrangea-mahjong-mat",
+   "img": "https://cdn.shopify.com/s/files/1/0593/2200/7719/files/Hamptons-Hydrangea-Mahjong-Mat.jpg?v=1785524560"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-23T09:35",
+   "date": "2026-12-22",
+   "day": "Tue 12/22",
+   "time": "In stock now",
+   "brand": "Charleston Mahjong Club",
+   "tag": "tiles",
+   "restock": true,
+   "source": "email",
+   "source_kind": "email",
+   "what": "The Cabana Club Edition full-size tile set and the 20-inch clear acrylic racks are back in stock (emailed Tue 12/22).",
+   "buy": "https://www.charlestonmahjongclub.com/products/the-hunt-club-edition%E2%84%A2-copy",
+   "url": "https://www.charlestonmahjongclub.com/products/the-hunt-club-edition%E2%84%A2-copy",
+   "source_link": "https://www.instagram.com/reel/DhRANmGxX5k/",
+   "img": "https://cdn.shopify.com/s/files/1/0880/7160/2481/files/HuntClubFieldGuideSquare-02.jpg?v=1759153021"
+  },
   {
    "partner": true,
    "urgency": "NOW",
@@ -9838,7 +9913,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-23T00:08",
+ "updated": "2026-12-23T09:40",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
