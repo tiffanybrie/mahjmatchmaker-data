@@ -1,13 +1,18 @@
 {
  "_about": "FYM auto release (scripts/fym/auto/RUNBOOK.md): one line per run. proof_of_run turns red after 30h without a write.",
- "date": "2026-12-22T21:52:34-05:00",
+ "date": "2026-12-22T23:57:51-05:00",
  "result": "shipped",
- "live_before": "1.25.40",
- "live_after": "1.25.41",
- "added": {},
- "stock": null,
- "held": 0,
- "pulled_by_photo_check": 0,
+ "live_before": "1.25.41",
+ "live_after": "1.25.42",
+ "added": {
+  "Mat": 36
+ },
+ "stock": {
+  "Back in stock": 22,
+  "Now sold out": 3
+ },
+ "held": 119,
+ "pulled_by_photo_check": 46,
  "blocked": null,
  "last_blocked_said": null,
  "walls_last": "2026-12-22T21:52:34-05:00 batches 4+5 (Yellow Mountain, Peace Love, Mahj Mood, Mahj Squad, Hip Hip, Middle & Main, Maison Mahj, Charleston, Bam!, Mahj Pit, Royal)",
@@ -161,6 +166,15 @@
    "result": "shipped",
    "live_after": "1.25.41",
    "added": {},
+   "blocked": null
+  },
+  {
+   "date": "2026-12-22T23:57:51-05:00",
+   "result": "shipped",
+   "live_after": "1.25.42",
+   "added": {
+    "Mat": 36
+   },
    "blocked": null
   }
  ]

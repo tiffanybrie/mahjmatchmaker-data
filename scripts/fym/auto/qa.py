@@ -48,6 +48,9 @@ async def local(route):
             fp = os.path.join(WORK, 'out', m.group(1), m.group(2))
             if not os.path.exists(fp): fp = os.path.join(FSP, 'site-app', m.group(1), m.group(2))
     if fp and os.path.isfile(fp): return await route.fulfill(path=fp)
+    # Dec 23: the live page's split files (rk/s0.json ...) are only on jsDelivr; answering 404 made every live deck fail and the
+    # regression step compare nothing while reporting "0 changed". A file pinned to a full commit is published and immutable: fetch it.
+    if re.search(r'(?:@|/)[0-9a-f]{40}/site-app/', u): return await route.continue_()
     return await route.fulfill(status=404, body='')
 
 
@@ -113,6 +116,8 @@ async def main():
         # reshuffle what shoppers already see first. Deeper shifts (stock changes, brand spacing around a new mat) are expected.
         diff = [k for k in dl if k in dn and [x for x in dn[k] if x in dl[k][:6]][:6] != [x for x in dl[k][:6] if x in dn[k]]]
         INFO.append(f'regression: {len(dl)} set decks compared, {len(diff)} changed in their first 6 mats once the new mats are taken out')
+        bad = [k for side in (dn, dl) for k, v in (side.items() if isinstance(side, dict) else []) if not v or any(str(x).startswith('ERR') for x in v)]
+        if bad: F.append(f'regression: {len(bad)} decks did not load (e.g. {bad[:3]}: ' + json.dumps(dl.get(bad[0]) if isinstance(dl, dict) else dl)[:160] + ')')
         if 'ERR' in dn or 'ERR' in dl or not dl: F.append('regression could not read decks: ' + json.dumps(dn)[:200] + json.dumps(dl)[:200])
         elif len(diff) > len(dl) * .1: F.append(f'regression: {len(diff)} of {len(dl)} set decks changed in their first 6 mats, e.g. {diff[:5]}')
         if '--regression-only' in sys.argv: await b.close(); return

@@ -72,6 +72,10 @@ def kind_of(title, ptype, tags):
     t = (title + ' | ' + (ptype or '')).lower()
     if SKIP.search(t): return None
     pt = (ptype or '').lower()
+    # Dec 23: a mat under 25 inches is a mini (her rule: no mini products); the size sits in the title as 20″ / 20" / 20-inch.
+    # Mats only: racks are 18-24 inches long and must not be caught by a size.
+    _mini = re.search(r'\b(?:1\d|2[0-4])(?:\.\d+)?\s*(?:″|"|”|-?\s?inch|in\b)', title, re.I)
+    if _mini and (re.search(r'\bmats?\b', pt) or re.search(r'\bmats?\b', t)) and not re.search(r'tile', pt): return None
     if re.search(r'\bmats?\b', pt) and not re.search(r'tile', pt): return 'mat'
     if re.search(r'\bracks?\b', pt): return 'rack'
     if re.search(r'\btiles?\b|tile set', pt) and not re.search(r'\bmat', pt): return 'tiles'

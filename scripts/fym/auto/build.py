@@ -172,7 +172,12 @@ for cid, c in CAND.items():
     d = DEC[cid]
     if not d.get('ok'):
         SUM['rejected'].append({'kind': c['kind'], 'brand': c['brand'], 'name': c['name'], 'why': d.get('why', 'photo check'), 'url': f"https://{c['host']}/products/{c['handle']}"}); continue
-    L = link(c); name = MW.scrub(d.get('name') or re.sub(r'\s*\((pre-?order)\)\s*|\s*-\s*pre-?order', '', c['name'], flags=re.I).strip())
+    # Dec 23: a store whose links are per-product short links (Tala: ShopMy pins she makes) has no link form to copy; that
+    # crashed 1.25.42's build. Such a product is held with a written reason until its own link exists.
+    try: L = link(c)
+    except (AssertionError, StopIteration) as _le:
+        SUM['held'].append({'kind': c['kind'], 'brand': c['brand'], 'name': c['name'], 'why': 'no affiliate link form for this store (needs its own link): ' + str(_le)[:80], 'url': f"https://{c['host']}/products/{c['handle']}"}); continue
+    name = MW.scrub(d.get('name') or re.sub(r'\s*\((pre-?order)\)\s*|\s*-\s*pre-?order', '', c['name'], flags=re.I).strip())
     key = c['key']; im = photo(c, d.get('photo', 'a'))
     if d.get('crop'): x0, y0, x1, y1 = d['crop']; im = im.crop((int(x0 * im.width), int(y0 * im.height), int(x1 * im.width), int(y1 * im.height)))   # e.g. ONE rack out of a group shot
     im = trim(im)
@@ -182,10 +187,13 @@ for cid, c in CAND.items():
     if c['kind'] == 'mat':
         assert key not in M, key
         if L['bn'] not in SEARCH_ONLY:
-            _h = _dh(im); _dup = next((nm for hh, nm in _seen_art if int((hh != _h).sum()) <= 6), None)
+            # Dec 23: the 9x8 grey hash alone pulled Canto Lila (purple) as Canto Esmeralda (red) and Lucky Dumpling as Apres All Day:
+            # centre-square mats share a layout. Same artwork must also match in colour (16x16 RGB mean difference < 8; true dup measured 0.0, false 22 and 43).
+            _h = _dh(im); _cl = np.asarray(im.convert('RGB').resize((16, 16), Image.LANCZOS), dtype=np.float32)
+            _dup = next((nm for hh, cc, nm in _seen_art if int((hh != _h).sum()) <= 6 and float(np.abs(cc - _cl).mean()) < 8), None)
             if _dup:
                 SUM['rejected'].append({'kind': c['kind'], 'brand': c['brand'], 'name': c['name'], 'why': f'same artwork as {_dup} (added in this run): one listing per design', 'url': f"https://{c['host']}/products/{c['handle']}"}); continue
-            _seen_art.append((_h, name))
+            _seen_art.append((_h, _cl, name))
         big = im.copy(); big.thumbnail((900, 900), Image.LANCZOS); t150 = big.copy(); t150.thumbnail((150, 150), Image.LANCZOS)
         mcmax += 1; F = f'm/{mcmax}.webp'; FK = 'af' + key_id(key); TK = 'at' + key_id(key)
         put(FK, webp_uri(big, 80), big.width, big.height); put(TK, webp_uri(t150, 74), t150.width, t150.height)

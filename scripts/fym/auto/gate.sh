@@ -38,5 +38,9 @@ if [ "$GK2-$GD2" != "$GK-$GD" ]; then echo "GATE VOID: the repo changed during t
 # the gate dirs stay in place: QA (step 4) serves them. The next run replaces them.
 # Dec 20: a real "Make it official" tap (1.25.32 froze there; the gate never makes a card). Runs after the delta so its report still prints.
 python3 "$R/scripts/fym/auto/gate_delta.py" "$W/gate-live-$LIVEV.txt" "$W/gate-new.txt"
+# Dec 23: same artwork as a mat ALREADY in the app (build.py only compares mats added in the same run). On a twin it writes the pull
+# into decisions.json and stops: rebuild. Near misses are printed for QA.
+DA=$(timeout 900 python3 "$R/scripts/fym/auto/dup_art.py" "$W/gate-new" "$W" 2>&1 || true); echo "${DA:0:1800}"
+case "$DA" in *"DUPART PASS"*) ;; *) echo "GATE STOP: same-artwork twin of an app mat (scripts/fym/auto/dup_art.py); pull written, rebuild"; exit 1;; esac
 MC=$(timeout 900 python3 "$R/scripts/fym/auto/qa_makecard.py" "$W/out/$NEWF" "$F" 2>&1 | grep MAKECARD || true); echo "${MC:0:600}"
 case "$MC" in "MAKECARD PASS"*) ;; *) echo "GATE STOP: making a match card failed (scripts/fym/auto/qa_makecard.py)"; exit 1;; esac

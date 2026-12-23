@@ -1,32 +1,17 @@
 {
  "_about": "Partner store mat sweep (Tiffany Oct 27 2:21am: \"This is going to get very old, me chasing down mats\"). Written by builder/partner_mat_sweep.py; read by builder/fym_gate.py [100].",
- "swept_at": "2026-12-22T02:22:24+00:00",
+ "swept_at": "2026-12-23T03:05:53+00:00",
  "fym_ref": "/tmp/fymauto/build/index.html",
  "stores": {
   "ohmymahjong.com": {
    "brand": "Oh My Mahjong",
    "status": "ok",
-   "products": 246,
+   "products": 243,
    "mats": [
-    [
-     "2026-12-21T17:05:32-06:00",
-     "Garden Party Mat in Tube",
-     "garden-party-mat-in-tube"
-    ],
-    [
-     "2026-12-21T17:04:26-06:00",
-     "Birdie Green Mat in Tube",
-     "anthro-birdie-green-mat-w-tube"
-    ],
     [
      "2026-12-14T08:32:18-06:00",
      "LSF Fleur Mahjong Mat",
      "loveshackfancy-fleur-mahjong-mat"
-    ],
-    [
-     "2026-12-07T09:59:11-06:00",
-     "Imperial Mat in Tube",
-     "imperial-mat-w-tube"
     ],
     [
      "2026-12-02T16:15:25-06:00",
@@ -1730,7 +1715,7 @@
   "macandmillermahjong.com": {
    "brand": "Mac + Miller Mahjong",
    "status": "ok",
-   "products": 45,
+   "products": 46,
    "mats": [
     [
      "2026-11-15T22:12:41-06:00",
@@ -2816,8 +2801,18 @@
   "letsbebesties.com": {
    "brand": "Let's Be Besties",
    "status": "ok",
-   "products": 843,
+   "products": 845,
    "mats": [
+    [
+     "2026-12-22T17:21:06-05:00",
+     "Teal Butterscotch Floral Simple Middle Mahjong Mat",
+     "teal-butterscotch-floral-simple-middle-mahjong-mat"
+    ],
+    [
+     "2026-12-22T14:20:36-05:00",
+     "Book Lover Storybook Edition Wanda Viola Artist Mahjong Mat",
+     "book-lover-storybook-edition-wanda-viola-artist-mahjong-mat"
+    ],
     [
      "2026-12-19T13:44:50-05:00",
      "Blown Glass OHBoN Studios Artist Mahjong Mat",
@@ -5951,6 +5946,16 @@
    ],
    "missing": [
     [
+     "2026-12-22T17:21:06-05:00",
+     "Teal Butterscotch Floral Simple Middle Mahjong Mat",
+     "teal-butterscotch-floral-simple-middle-mahjong-mat"
+    ],
+    [
+     "2026-12-22T14:20:36-05:00",
+     "Book Lover Storybook Edition Wanda Viola Artist Mahjong Mat",
+     "book-lover-storybook-edition-wanda-viola-artist-mahjong-mat"
+    ],
+    [
      "2026-12-15T20:27:03-05:00",
      "Lucky Charm Mahjong Mat",
      "lucky-charm-mahjong-mat"
@@ -6362,7 +6367,7 @@
   },
   "wrenmats.com": {
    "brand": "Wren Mats",
-   "status": "error (not a Shopify store / no products.json?): HTTP Error 404: Not Found"
+   "status": "error (not a Shopify store / no products.json?): HTTP Error 429: Too Many Requests"
   },
   "faitamainstudio.com": {
    "brand": "Fait à Main",
