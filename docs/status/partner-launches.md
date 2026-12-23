@@ -1,26 +1,8 @@
-# Partner launches & restocks (2026-12-23 14:24 UTC)
+# Partner launches & restocks (2026-12-23 18:24 UTC)
 
-## Since last run: 10 to act on
-- **RESTOCK** Anders Ruff · Butterflies & Blooms Mahjong Mat (mat) · Default Title · https://shop.andersruff.com/products/butterflies-blooms-mahjong-mat
-- **RESTOCK** Anders Ruff · Blushing Blooms Mahjong Mat (mat) · Default Title · https://shop.andersruff.com/products/blushing-blooms-mahjong-mat
-- **RESTOCK** Anders Ruff · Limoncello Tile Mahjong Mat (mat) · Default Title · https://shop.andersruff.com/products/limoncello-tile-mahjong-mat
-- **RESTOCK** Anders Ruff · Hamptons Hydrangea Mahjong Mat (mat) · Default Title · https://shop.andersruff.com/products/hamptons-hydrangea-mahjong-mat
-- **RESTOCK** Anders Ruff · Garden Hydrangea Mahjong Mat (mat) · Default Title · https://shop.andersruff.com/products/garden-hydrangea-mahjong-mat
-- **RESTOCK** Anders Ruff · A Mahjong Soirée Mahjong Mat (mat) · Default Title · https://shop.andersruff.com/products/a-mahjong-soiree-mahjong-mat
-- **RESTOCK** Anders Ruff · Moss Grove Mahjong Mat (mat) · Default Title · https://shop.andersruff.com/products/moss-grove-mahjong-mat
-- **RESTOCK** Anders Ruff · Coastal Aqua Marble Mahjong Mat (mat) · Default Title · https://shop.andersruff.com/products/coastal-aqua-marble-mahjong-mat
-- **RESTOCK** Anders Ruff · Van Gogh Sunflowers & Irises Reversible Mahjong Mat (mat) · Default Title · https://shop.andersruff.com/products/van-gogh-sunflowers-irises-reversible-mahjong-mat
-- **RESTOCK** Anders Ruff · Van Gogh Rozen & Roses Reversible Mahjong Mat (mat) · Default Title · https://shop.andersruff.com/products/van-gogh-rozen-roses-reversible-mahjong-mat
+## Since last run: 0 to act on
 
 ## Created/published in the last 7 days (tiles, mats, racks)
-- 2026-12-18 · Mac + Miller Mahjong · Laissez Les Bons Temps Rouler Collection 2.0 Mahjong Tile Set (tiles) · available · https://www.macandmillermahjong.com/products/laissez-les-bons-temps-rouler-collection-mahjong-tile-set-copy
-- 2026-12-18 · Mac + Miller Mahjong · Laissez Les Bons Temps Rouler | Refresh Set (tiles) · available · https://www.macandmillermahjong.com/products/laissez-les-bons-temps-rouler-refresh-set
-- 2026-12-18 · Noli June · Limited Edition: The Chinoiserie Set – Mahjong Tiles: Blue Jadeite (tiles) · available · https://nolijune.com/products/limited-edition-the-chinoiserie-set-mahjong-tiles-blue-jadeite
-- 2026-12-18 · Noli June · The Paris Jet Set – Mahjong Tiles: Ladurée Green (tiles) · available · https://nolijune.com/products/the-paris-jet-set-mahjong-tiles-laduree-green
-- 2026-12-18 · Noli June · The Paris Jet Set – Mahjong Tiles: French Lavender (tiles) · available · https://nolijune.com/products/the-paris-jet-set-mahjong-tiles-french-lavender
-- 2026-12-17 · Mac + Miller Mahjong · The Clubhouse Collection Travel Mahjong Set (travel tiles) · NOT available · https://www.macandmillermahjong.com/products/clubhouse-collection-golf-travel-set
-- 2026-12-17 · Mac + Miller Mahjong · Ember Fire Mahjong Tile Set: Heirloom Collection | Classic Ivory (tiles) · available · https://www.macandmillermahjong.com/products/ember-fire-mahjong-tile-set-heirloom-collection-fire-fortune-copy
-- 2026-12-17 · Noli June · The Country Club Set – Mahjong Tiles: Winning White (tiles) · available · https://nolijune.com/products/the-country-club-set-mahjong-tiles-winning-white
 
 ## Stores
 - amahjline.com: not checkable (not Shopify or blocked)
@@ -36,15 +18,15 @@
 - mahjongregister.com: not checkable (not Shopify or blocked)
 - mahjongstudios.com: not checkable (not Shopify or blocked)
 - mahjpit.co: not checkable (not Shopify or blocked)
-- mahjsquadshop.com: not checkable (not Shopify or blocked)
+- mahjsquadshop.com: ok 63 products
 - maisonmahj.com: not checkable (not Shopify or blocked)
 - minimahjer.com: not checkable (not Shopify or blocked)
 - missmahjong.com: not checkable (not Shopify or blocked)
 - myfairmahjong.com: not checkable (not Shopify or blocked)
-- nolijune.com: ok 82 products
-- peacelovemahjong.com: not checkable (not Shopify or blocked)
+- nolijune.com: not checkable (not Shopify or blocked)
+- peacelovemahjong.com: ok 96 products
 - rebeccaillustrated.com: not checkable (not Shopify or blocked)
-- shop.andersruff.com: ok 172 products
+- shop.andersruff.com: not checkable (not Shopify or blocked)
 - shop.brewtifully.com: not checkable (not Shopify or blocked)
 - soireeallday.co: not checkable (not Shopify or blocked)
 - splashofcolorco.com: not checkable (not Shopify or blocked)
@@ -53,18 +35,18 @@
 - sweetjojomahjong.com: not checkable (not Shopify or blocked)
 - talamahj.com: not checkable (not Shopify or blocked)
 - themahjonghouse.com: not checkable (not Shopify or blocked)
-- themahjongpress.com: not checkable (not Shopify or blocked)
-- theroyalmahjongsociety.com: ok 61 products
-- tigredetartan.com: not checkable (not Shopify or blocked)
+- themahjongpress.com: ok 7 products
+- theroyalmahjongsociety.com: not checkable (not Shopify or blocked)
+- tigredetartan.com: ok 133 products
 - www.averillmahjong.com: not checkable (not Shopify or blocked)
 - www.bambirdboutique.com: not checkable (not Shopify or blocked)
 - www.bamletsmahjong.com: not checkable (not Shopify or blocked)
 - www.bespokemahjong.com: not checkable (not Shopify or blocked)
-- www.charlestonmahjongclub.com: not checkable (not Shopify or blocked)
+- www.charlestonmahjongclub.com: ok 75 products
 - www.fait-a-main.com: not checkable (not Shopify or blocked)
 - www.hiphipmahjong.com: not checkable (not Shopify or blocked)
 - www.letsmahj-on.com: not checkable (not Shopify or blocked)
-- www.macandmillermahjong.com: ok 46 products
+- www.macandmillermahjong.com: not checkable (not Shopify or blocked)
 - www.mahjongbysi.com: not checkable (not Shopify or blocked)
 - www.middleandmainmahjong.com: not checkable (not Shopify or blocked)
 - www.ohmymahjong.com: not checkable (not Shopify or blocked)
