@@ -227,45 +227,264 @@
    "reason": "QA 1.25.40: the only back crop is an upscaled blurry close-up (photo e)",
    "by": "Table view walls backlog batches 2+3 (Bespoke, Mac + Miller, Virora, Sweet Jojo, Miss Mahjong, Anders Ruff, Bird & Bamboo)",
    "date": "2026-12-22"
+  },
+  "bam-let-s-mahjong-art-deco": {
+   "reason": "checked 7 photos: black glossy backs only in g (a tilted row of backs about 90 px wide with gloss streaks) and a sliver at the edge of a under a strong reflection; no clean 100 px single-back box",
+   "by": "Table view walls backlog batches 4+5 (Yellow Mountain, Peace Love, Mahj Mood, Mahj Squad, Hip Hip, Middle & Main, Maison Mahj, Charleston, Bam!, Mahj Pit, Royal)",
+   "date": "2026-12-22"
+  },
+  "bam-let-s-mahjong-garden-party-sea-glass-green": {
+   "reason": "checked 10 photos: sea-glass green backs appear in a, b, d, e but each translucent back's flat area is under 100 px wide inside its bevels (about 95 px in b, tilted ~110x78 in e); f-i show pink/lavender colourways",
+   "by": "Table view walls backlog batches 4+5 (Yellow Mountain, Peace Love, Mahj Mood, Mahj Squad, Hip Hip, Middle & Main, Maison Mahj, Charleston, Bam!, Mahj Pit, Royal)",
+   "date": "2026-12-22"
+  },
+  "bam-let-s-mahjong-garden-party-sky-blue": {
+   "reason": "checked 10 photos: most show other colourways (green, pink, lavender backs); sky-blue backs only in j as a row of translucent face-down tiles about 90 px wide with bevel highlights, leaving about 60 px of clean back",
+   "by": "Table view walls backlog batches 4+5 (Yellow Mountain, Peace Love, Mahj Mood, Mahj Squad, Hip Hip, Middle & Main, Maison Mahj, Charleston, Bam!, Mahj Pit, Royal)",
+   "date": "2026-12-22"
+  },
+  "bam-let-s-mahjong-grandmillennial-blue": {
+   "reason": "checked 10 listing photos: blue translucent backs show face-down only in d (and tiny in a/f); in d every back is tilted and glossy, and no 100x100 box fits inside one back without catching the bevel highlight, edge or a reflection",
+   "by": "Table view walls backlog batches 4+5 (Yellow Mountain, Peace Love, Mahj Mood, Mahj Squad, Hip Hip, Middle & Main, Maison Mahj, Charleston, Bam!, Mahj Pit, Royal)",
+   "date": "2026-12-22"
+  },
+  "bam-let-s-mahjong-grandmillennial-green": {
+   "reason": "checked 10 photos (900x1200): green face-down backs only in b, each clean flat area under 100 px (~90-97 px) before bevel/gloss or a neighbouring tile enters; other photos show the pink/blue colourways or green only as thin edges",
+   "by": "Table view walls backlog batches 4+5 (Yellow Mountain, Peace Love, Mahj Mood, Mahj Squad, Hip Hip, Middle & Main, Maison Mahj, Charleston, Bam!, Mahj Pit, Royal)",
+   "date": "2026-12-22"
+  },
+  "bam-let-s-mahjong-grandmillennial-pink": {
+   "reason": "checked 10 photos: translucent pink backs in c/h are about 90 px wide of clean back with bevel glow around, i shows a row of ~80 px backs with seams; b/d show green and blue backs of other colourways; no 100 px single-back box",
+   "by": "Table view walls backlog batches 4+5 (Yellow Mountain, Peace Love, Mahj Mood, Mahj Squad, Hip Hip, Middle & Main, Maison Mahj, Charleston, Bam!, Mahj Pit, Royal)",
+   "date": "2026-12-22"
+  },
+  "bam-let-s-mahjong-hocus-pocus-halloween": {
+   "reason": "checked 6 photos (900x1200): all faces up; only black back seen is a face-down tile at the layout corners in a/c/d, at most ~80 px wide (under 100 px), rest only thin black edges",
+   "by": "Table view walls backlog batches 4+5 (Yellow Mountain, Peace Love, Mahj Mood, Mahj Squad, Hip Hip, Middle & Main, Maison Mahj, Charleston, Bam!, Mahj Pit, Royal)",
+   "date": "2026-12-22"
+  },
+  "bam-let-s-mahjong-the-nantucket-coastal-blue": {
+   "reason": "checked 14 listing photos: translucent blue backs show face-down only in k/n (same shot) and l/m/a (smaller); in n the flat area inside the glossy bevel of each back is at most ~110x70-95 px, so no 100x100 box without bevel or gloss band",
+   "by": "Table view walls backlog batches 4+5 (Yellow Mountain, Peace Love, Mahj Mood, Mahj Squad, Hip Hip, Middle & Main, Maison Mahj, Charleston, Bam!, Mahj Pit, Royal)",
+   "date": "2026-12-22"
+  },
+  "bam-let-s-mahjong-the-nantucket-seaside-blue": {
+   "reason": "checked 14 photos: translucent glossy blue backs show face down in k, l, m, n, but every back has inner bevel/gloss bands, leaving at most about 60-110 x 70-85 px of clean back; no 100x100 px single-back box",
+   "by": "Table view walls backlog batches 4+5 (Yellow Mountain, Peace Love, Mahj Mood, Mahj Squad, Hip Hip, Middle & Main, Maison Mahj, Charleston, Bam!, Mahj Pit, Royal)",
+   "date": "2026-12-22"
+  },
+  "bam-let-s-mahjong-the-palm-royale-lemon-drop": {
+   "reason": "checked 10 photos: yellow face-down backs appear in b and g but each clean flat area is under 100 px (about 95x80 at best) and tilted with gloss bevels; the rest show faces or other colourways",
+   "by": "Table view walls backlog batches 4+5 (Yellow Mountain, Peace Love, Mahj Mood, Mahj Squad, Hip Hip, Middle & Main, Maison Mahj, Charleston, Bam!, Mahj Pit, Royal)",
+   "date": "2026-12-22"
+  },
+  "bam-let-s-mahjong-the-palm-royale-strawberry-sangria": {
+   "reason": "checked 10 photos: pink face-down backs in d, g, h, j are only about 120 px tiles with glossy translucent highlights and bevels; the largest clean patch inside one back is about 75 px; b, c show other colourways; the rest are faces",
+   "by": "Table view walls backlog batches 4+5 (Yellow Mountain, Peace Love, Mahj Mood, Mahj Squad, Hip Hip, Middle & Main, Maison Mahj, Charleston, Bam!, Mahj Pit, Royal)",
+   "date": "2026-12-22"
+  },
+  "bam-let-s-mahjong-the-palm-royale-tangerine-twist": {
+   "reason": "checked 10 photos: orange backs only tiny in c and in the mixed yellow/orange/pink pile g, where every orange back is tilted or overlapped and its clean area is under 100 px",
+   "by": "Table view walls backlog batches 4+5 (Yellow Mountain, Peace Love, Mahj Mood, Mahj Squad, Hip Hip, Middle & Main, Maison Mahj, Charleston, Bam!, Mahj Pit, Royal)",
+   "date": "2026-12-22"
+  },
+  "cmc-apres-ski": {
+   "reason": "checked 3 photos: a is face-up tiles on a mat (backs only as thin coloured edges), b is racks/pushers, c is teal faces laid out; no back shown",
+   "by": "Table view walls backlog batches 4+5 (Yellow Mountain, Peace Love, Mahj Mood, Mahj Squad, Hip Hip, Middle & Main, Maison Mahj, Charleston, Bam!, Mahj Pit, Royal)",
+   "date": "2026-12-22"
+  },
+  "hip-hip-mahjong-birthday": {
+   "reason": "only 1 photo: overhead shot of many yellow face-down backs, but each back is only about 80-95 px on its short side at full size, so no 100 px box fits inside one back",
+   "by": "Table view walls backlog batches 4+5 (Yellow Mountain, Peace Love, Mahj Mood, Mahj Squad, Hip Hip, Middle & Main, Maison Mahj, Charleston, Bam!, Mahj Pit, Royal)",
+   "date": "2026-12-22"
+  },
+  "hip-hip-mahjong-celebration": {
+   "reason": "checked 1 photo: many face-down black marble backs, but each tile is only about 80x115 px at full size, so the clean area inside the bevel is under 80 px on the short side",
+   "by": "Table view walls backlog batches 4+5 (Yellow Mountain, Peace Love, Mahj Mood, Mahj Squad, Hip Hip, Middle & Main, Maison Mahj, Charleston, Bam!, Mahj Pit, Royal)",
+   "date": "2026-12-22"
+  },
+  "hip-hip-mahjong-hoppy-east-hare": {
+   "reason": "checked 1 photo: orange pearl face-down backs are visible but each is only about 80 px on its short side at full size; no 100 px box fits inside one back",
+   "by": "Table view walls backlog batches 4+5 (Yellow Mountain, Peace Love, Mahj Mood, Mahj Squad, Hip Hip, Middle & Main, Maison Mahj, Charleston, Bam!, Mahj Pit, Royal)",
+   "date": "2026-12-22"
+  },
+  "hip-hip-mahjong-i-mahj": {
+   "reason": "checked 1 photo: many face-down frosted pink backs, but each tile is only about 88x115 px at full size, so no back gives a clean 100 px box on both sides",
+   "by": "Table view walls backlog batches 4+5 (Yellow Mountain, Peace Love, Mahj Mood, Mahj Squad, Hip Hip, Middle & Main, Maison Mahj, Charleston, Bam!, Mahj Pit, Royal)",
+   "date": "2026-12-22"
+  },
+  "hip-hip-mahjong-let-freedom-ring": {
+   "reason": "checked 1 photo: many face-down red glitter backs, but each back is only about 80x115 px at full size (short side under 100 px) and most are tilted, so no 100x100 single-back box and not even 80 px clean boxes in four upright backs",
+   "by": "Table view walls backlog batches 4+5 (Yellow Mountain, Peace Love, Mahj Mood, Mahj Squad, Hip Hip, Middle & Main, Maison Mahj, Charleston, Bam!, Mahj Pit, Royal)",
+   "date": "2026-12-22"
+  },
+  "hip-hip-mahjong-mahj-o-ween": {
+   "reason": "checked 1 photo (1600x1600): many face-down black glitter backs, but each tile is only ~80x120 px with bevels; clean flat area of any one back is under 100 px on its short side",
+   "by": "Table view walls backlog batches 4+5 (Yellow Mountain, Peace Love, Mahj Mood, Mahj Squad, Hip Hip, Middle & Main, Maison Mahj, Charleston, Bam!, Mahj Pit, Royal)",
+   "date": "2026-12-22"
+  },
+  "hip-hip-mahjong-so-bam-grateful": {
+   "reason": "checked 1 photo: red face-down backs in a are whole tiles of only about 95-130 px with bevels and gloss; no clean patch of 100 px a side fits inside one back",
+   "by": "Table view walls backlog batches 4+5 (Yellow Mountain, Peace Love, Mahj Mood, Mahj Squad, Hip Hip, Middle & Main, Maison Mahj, Charleston, Bam!, Mahj Pit, Royal)",
+   "date": "2026-12-22"
+  },
+  "hip-hip-mahjong-the-house": {
+   "reason": "checked the only listing photo: gold glitter backs are face down in a pile but each back is only ~100-120 px including its bevel, many tilted, so no 100x100 box fits inside one back",
+   "by": "Table view walls backlog batches 4+5 (Yellow Mountain, Peace Love, Mahj Mood, Mahj Squad, Hip Hip, Middle & Main, Maison Mahj, Charleston, Bam!, Mahj Pit, Royal)",
+   "date": "2026-12-22"
+  },
+  "holly-jolly-green": {
+   "reason": "checked 3 photos: a is a different set (Darjeeling), b shows green marbled racks/pushers, c shows the green face-down border tiles but each back is only about 63 px wide with gloss bands",
+   "by": "Table view walls backlog batches 4+5 (Yellow Mountain, Peace Love, Mahj Mood, Mahj Squad, Hip Hip, Middle & Main, Maison Mahj, Charleston, Bam!, Mahj Pit, Royal)",
+   "date": "2026-12-22"
+  },
+  "mahj-mood-imperfect-serenity-mood": {
+   "reason": "checked 5 photos: teal face-down backs appear in d and e, but the sharp ones are tilted with at most about 76-90 px of clean back, and the larger ones in e's foreground are out of focus (soft); no sharp single back gives a 100x100 px box",
+   "by": "Table view walls backlog batches 4+5 (Yellow Mountain, Peace Love, Mahj Mood, Mahj Squad, Hip Hip, Middle & Main, Maison Mahj, Charleston, Bam!, Mahj Pit, Royal)",
+   "date": "2026-12-22"
+  },
+  "mahj-pit-commuter-skinny-midnights": {
+   "reason": "checked 9 photos: only i shows a few face-down plain black backs beside the box, but they are soft/compressed, tilted and split by a strong gloss gradient, with no sharp clean 100 px area; the rest show faces only",
+   "by": "Table view walls backlog batches 4+5 (Yellow Mountain, Peace Love, Mahj Mood, Mahj Squad, Hip Hip, Middle & Main, Maison Mahj, Charleston, Bam!, Mahj Pit, Royal)",
+   "date": "2026-12-22"
+  },
+  "mahj-pit-martha": {
+   "reason": "the only plain-white candidate may be a blank tile, not a back (no photo shows a tile face down); doubtful, written as none",
+   "by": "Table view walls backlog batches 4+5 (Yellow Mountain, Peace Love, Mahj Mood, Mahj Squad, Hip Hip, Middle & Main, Maison Mahj, Charleston, Bam!, Mahj Pit, Royal)",
+   "date": "2026-12-22"
+  },
+  "mahj-pit-the-raven-large": {
+   "reason": "checked 6 photos: a is a pile of glossy black tiles almost all face-up; the few blank backs are steeply foreshortened slivers under 100 px tall with gloss reflections; b-f show faces only",
+   "by": "Table view walls backlog batches 4+5 (Yellow Mountain, Peace Love, Mahj Mood, Mahj Squad, Hip Hip, Middle & Main, Maison Mahj, Charleston, Bam!, Mahj Pit, Royal)",
+   "date": "2026-12-22"
+  },
+  "mahj-squad-blue-chinoiserie": {
+   "reason": "checked 24 photos: periwinkle face-down backs appear in a, i, n, r, u but every one is small and tilted, with a gloss band or watermark; the largest clean axis-aligned patch inside one back is about 90 px on its short side",
+   "by": "Table view walls backlog batches 4+5 (Yellow Mountain, Peace Love, Mahj Mood, Mahj Squad, Hip Hip, Middle & Main, Maison Mahj, Charleston, Bam!, Mahj Pit, Royal)",
+   "date": "2026-12-22"
+  },
+  "mahj-squad-parisian-without-acrylic-box": {
+   "reason": "checked 26 photos: lavender backs show only in walls (c,d,f,l,u,x,y) where every back is crossed by the pink MAHJ SQUAD watermark or is out of focus; the clean area of any single back is under 100 px",
+   "by": "Table view walls backlog batches 4+5 (Yellow Mountain, Peace Love, Mahj Mood, Mahj Squad, Hip Hip, Middle & Main, Maison Mahj, Charleston, Bam!, Mahj Pit, Royal)",
+   "date": "2026-12-22"
+  },
+  "middle-main-mahjong-barrier-island": {
+   "reason": "checked 9 photos: mint star-emblem backs only in h (and tiny in a), each face-down tile about 140x110 px and soft; the clean top inside one back is about 135x82 px, under 100 px",
+   "by": "Table view walls backlog batches 4+5 (Yellow Mountain, Peace Love, Mahj Mood, Mahj Squad, Hip Hip, Middle & Main, Maison Mahj, Charleston, Bam!, Mahj Pit, Royal)",
+   "date": "2026-12-22"
+  },
+  "middle-main-mahjong-palmetto": {
+   "reason": "checked 7 photos: every tile is face up (layouts, scatter, hand, card); the white back only shows as thin side edges, never a face-down back",
+   "by": "Table view walls backlog batches 4+5 (Yellow Mountain, Peace Love, Mahj Mood, Mahj Squad, Hip Hip, Middle & Main, Maison Mahj, Charleston, Bam!, Mahj Pit, Royal)",
+   "date": "2026-12-22"
+  },
+  "middle-main-mahjong-peach-pine": {
+   "reason": "checked 13 photos: star-emblem backs only in a, g, l; in a and g each back's flat top is under 100 px tall, in l the star back is out of focus and foreshortened to a strip",
+   "by": "Table view walls backlog batches 4+5 (Yellow Mountain, Peace Love, Mahj Mood, Mahj Squad, Hip Hip, Middle & Main, Maison Mahj, Charleston, Bam!, Mahj Pit, Royal)",
+   "date": "2026-12-22"
+  },
+  "middle-main-mahjong-summit-to-sea": {
+   "reason": "checked 13 photos: star-emblem backs in a (flat top under 100 px tall, soft) and d (single back crossed by gloss streaks); others show faces or blurred walls",
+   "by": "Table view walls backlog batches 4+5 (Yellow Mountain, Peace Love, Mahj Mood, Mahj Squad, Hip Hip, Middle & Main, Maison Mahj, Charleston, Bam!, Mahj Pit, Royal)",
+   "date": "2026-12-22"
+  },
+  "middle-main-mahjong-sunshine": {
+   "reason": "checked 8 photos: the only clear back is one white face-down tile in d, tilted and soft, giving at most about 180 x 76 px of clean back; other photos show faces or tiny tiles",
+   "by": "Table view walls backlog batches 4+5 (Yellow Mountain, Peace Love, Mahj Mood, Mahj Squad, Hip Hip, Middle & Main, Maison Mahj, Charleston, Bam!, Mahj Pit, Royal)",
+   "date": "2026-12-22"
+  },
+  "nutcracker-ballet": {
+   "reason": "checked 3 photos: all tiles face up (a, c) or racks only (b); backs only visible as thin side edges",
+   "by": "Table view walls backlog batches 4+5 (Yellow Mountain, Peace Love, Mahj Mood, Mahj Squad, Hip Hip, Middle & Main, Maison Mahj, Charleston, Bam!, Mahj Pit, Royal)",
+   "date": "2026-12-22"
+  },
+  "peace-love-mahjong-mod-chartreuse": {
+   "reason": "checked 7 photos: only plain chartreuse tiles are in b and g, about 80-100 px with edges and they may be blank tiles not backs; other photos show faces, box or bag",
+   "by": "Table view walls backlog batches 4+5 (Yellow Mountain, Peace Love, Mahj Mood, Mahj Squad, Hip Hip, Middle & Main, Maison Mahj, Charleston, Bam!, Mahj Pit, Royal)",
+   "date": "2026-12-22"
+  },
+  "peace-love-mahjong-mod-french-blue": {
+   "reason": "checked 8 photos: the only clear back (blue with the peace-heart emblem) is one tilted tile in c about 110x135 px, so no straight box of 100 px fits inside it; blank blue tiles in b/c are faces, h bag-spill backs are tiny",
+   "by": "Table view walls backlog batches 4+5 (Yellow Mountain, Peace Love, Mahj Mood, Mahj Squad, Hip Hip, Middle & Main, Maison Mahj, Charleston, Bam!, Mahj Pit, Royal)",
+   "date": "2026-12-22"
+  },
+  "peace-love-mahjong-og-desert-dreams": {
+   "reason": "checked 7 photos: all tiles face up (layouts, box, pouch); no face-down tile or back view; the plain white tiles in the layouts are blank tiles, not shown as backs",
+   "by": "Table view walls backlog batches 4+5 (Yellow Mountain, Peace Love, Mahj Mood, Mahj Squad, Hip Hip, Middle & Main, Maison Mahj, Charleston, Bam!, Mahj Pit, Royal)",
+   "date": "2026-12-22"
+  },
+  "peace-love-mahjong-og-pretty-in-pink": {
+   "reason": "checked 8 photos: no tile is shown face down; the plain pink tiles in the b and c layouts sit in the face-up arrangement and look like blank spare tiles, so they cannot be confirmed as backs; h shows only small tiles spilling from a bag",
+   "by": "Table view walls backlog batches 4+5 (Yellow Mountain, Peace Love, Mahj Mood, Mahj Squad, Hip Hip, Middle & Main, Maison Mahj, Charleston, Bam!, Mahj Pit, Royal)",
+   "date": "2026-12-22"
+  },
+  "peace-love-mahjong-og-totally-teal": {
+   "reason": "the only plain teal tile may be a blank face, not a back (no tile shown face down); doubtful, written as none",
+   "by": "Table view walls backlog batches 4+5 (Yellow Mountain, Peace Love, Mahj Mood, Mahj Squad, Hip Hip, Middle & Main, Maison Mahj, Charleston, Bam!, Mahj Pit, Royal)",
+   "date": "2026-12-22"
+  },
+  "peace-love-mahjong-og-vibrant-vibes": {
+   "reason": "checked 10 photos: all tiles shown face up (faces, blanks in the tray, product graphics); no photo clearly shows a tile back",
+   "by": "Table view walls backlog batches 4+5 (Yellow Mountain, Peace Love, Mahj Mood, Mahj Squad, Hip Hip, Middle & Main, Maison Mahj, Charleston, Bam!, Mahj Pit, Royal)",
+   "date": "2026-12-22"
+  },
+  "peace-love-mahjong-taylor-s-tiles": {
+   "reason": "checked 7 photos: all tiles face up (layouts, scatter, stack); others are box/card/pouch; back only shows as thin lilac edges",
+   "by": "Table view walls backlog batches 4+5 (Yellow Mountain, Peace Love, Mahj Mood, Mahj Squad, Hip Hip, Middle & Main, Maison Mahj, Charleston, Bam!, Mahj Pit, Royal)",
+   "date": "2026-12-22"
+  },
+  "rackin-rudolph": {
+   "reason": "checked 3 photos: a shows faces of another set on a mat, b shows acrylic racks only, c shows one face-down red back but it is tilted and only about 75x95 px of clean back at full size (under 100 px); the other tiles show green/red layers only on edge",
+   "by": "Table view walls backlog batches 4+5 (Yellow Mountain, Peace Love, Mahj Mood, Mahj Squad, Hip Hip, Middle & Main, Maison Mahj, Charleston, Bam!, Mahj Pit, Royal)",
+   "date": "2026-12-22"
+  },
+  "royal-mahjong-society-heirloom-collection-newport": {
+   "reason": "checked 12 photos: blue backs only as foreshortened face-down tops in d and wall tops in h, about 50-65 px tall between bevel and striped side; elsewhere too small or inside a bag",
+   "by": "Table view walls backlog batches 4+5 (Yellow Mountain, Peace Love, Mahj Mood, Mahj Squad, Hip Hip, Middle & Main, Maison Mahj, Charleston, Bam!, Mahj Pit, Royal)",
+   "date": "2026-12-22"
+  },
+  "royal-mahjong-society-studio-series-crown-jewels": {
+   "reason": "checked 5 photos: hot-pink face-down backs in a and wall backs in e/d, but every back is tilted or foreshortened and soft, so any 100 px box catches a bevel edge (clean area about 90-100 px at best)",
+   "by": "Table view walls backlog batches 4+5 (Yellow Mountain, Peace Love, Mahj Mood, Mahj Squad, Hip Hip, Middle & Main, Maison Mahj, Charleston, Bam!, Mahj Pit, Royal)",
+   "date": "2026-12-22"
+  },
+  "royal-mahjong-society-studio-series-island": {
+   "reason": "checked 3 photos: turquoise face-down backs in a are tilted and only about 80 px clean on the short side, soft; b is tiles piled in a bag, c is a comparison graphic of faces",
+   "by": "Table view walls backlog batches 4+5 (Yellow Mountain, Peace Love, Mahj Mood, Mahj Squad, Hip Hip, Middle & Main, Maison Mahj, Charleston, Bam!, Mahj Pit, Royal)",
+   "date": "2026-12-22"
+  },
+  "too-savvy-for-school": {
+   "reason": "checked 1 photo: green face-down backs are visible but each is only about 85 x 95 px of clean back at full size, and soft; no 100 px box fits inside one back",
+   "by": "Table view walls backlog batches 4+5 (Yellow Mountain, Peace Love, Mahj Mood, Mahj Squad, Hip Hip, Middle & Main, Maison Mahj, Charleston, Bam!, Mahj Pit, Royal)",
+   "date": "2026-12-22"
+  },
+  "bam-let-s-mahjong-garden-party-lavender-bloom": {
+   "reason": "doubtful patch on the contact-sheet review: diagonal gloss bands across the only crop",
+   "by": "Table view walls backlog batches 4+5 (Yellow Mountain, Peace Love, Mahj Mood, Mahj Squad, Hip Hip, Middle & Main, Maison Mahj, Charleston, Bam!, Mahj Pit, Royal)",
+   "date": "2026-12-22"
+  },
+  "mahj-mood-mauve-blush": {
+   "reason": "doubtful patch on the contact-sheet review: crop takes in a dark tile edge in the corner",
+   "by": "Table view walls backlog batches 4+5 (Yellow Mountain, Peace Love, Mahj Mood, Mahj Squad, Hip Hip, Middle & Main, Maison Mahj, Charleston, Bam!, Mahj Pit, Royal)",
+   "date": "2026-12-22"
+  },
+  "mahj-mood-the-eloise-collection": {
+   "reason": "doubtful patch on the contact-sheet review: crop reads as a dark blur, tortoise pattern not legible",
+   "by": "Table view walls backlog batches 4+5 (Yellow Mountain, Peace Love, Mahj Mood, Mahj Squad, Hip Hip, Middle & Main, Maison Mahj, Charleston, Bam!, Mahj Pit, Royal)",
+   "date": "2026-12-22"
+  },
+  "maison-mahj-apres-mahj": {
+   "reason": "doubtful patch on the contact-sheet review: crop takes in the curved tile edge at the bottom left",
+   "by": "Table view walls backlog batches 4+5 (Yellow Mountain, Peace Love, Mahj Mood, Mahj Squad, Hip Hip, Middle & Main, Maison Mahj, Charleston, Bam!, Mahj Pit, Royal)",
+   "date": "2026-12-22"
+  },
+  "royal-mahjong-society-studio-series-cottage": {
+   "reason": "doubtful patch on the contact-sheet review: crop (101 px, cannot be tightened) takes in a tile edge on the left",
+   "by": "Table view walls backlog batches 4+5 (Yellow Mountain, Peace Love, Mahj Mood, Mahj Squad, Hip Hip, Middle & Main, Maison Mahj, Charleston, Bam!, Mahj Pit, Royal)",
+   "date": "2026-12-22"
   }
  },
  "backlog": {
-  "rackin-rudolph": {
-   "brand": "Hip Hip Mahjong",
-   "name": "Rackin' Rudolph",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "holly-jolly-red": {
-   "brand": "Bam! Let's Mahjong",
-   "name": "Holly Jolly (Rudolph Red)",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "holly-jolly-green": {
-   "brand": "Bam! Let's Mahjong",
-   "name": "Holly Jolly (Grinch Green)",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "holly-jolly-pink": {
-   "brand": "Bam! Let's Mahjong",
-   "name": "Holly Jolly (Sugarplum Pink)",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "nutcracker-ballet": {
-   "brand": "Mahj Squad",
-   "name": "Nutcracker Ballet",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "cmc-apres-ski": {
-   "brand": "Charleston Mahjong Club",
-   "name": "Après Ski Club",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
   "amahj-garden-stamped": {
    "brand": "Amahj",
    "name": "Garden Stamped",
@@ -338,54 +557,6 @@
    "kind": "none",
    "since": "2026-12-12"
   },
-  "mahj-mood-radiant-mood-collection-white-pearl": {
-   "brand": "Mahj Mood",
-   "name": "Radiant Mood Collection White Pearl",
-   "kind": "tiny 46x36",
-   "since": "2026-12-12"
-  },
-  "mahj-mood-mauve-blush": {
-   "brand": "Mahj Mood",
-   "name": "Mauve-Blush",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "mahj-mood-imperfect-serenity-mood": {
-   "brand": "Mahj Mood",
-   "name": "Imperfect Serenity Mood",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "mahj-mood-ballerina-pink": {
-   "brand": "Mahj Mood",
-   "name": "Ballerina Pink",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "mahj-squad-just-peachy": {
-   "brand": "Mahj Squad",
-   "name": "Just Peachy",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "mahj-squad-parisian-without-acrylic-box": {
-   "brand": "Mahj Squad",
-   "name": "Parisian",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "mahj-squad-blue-chinoiserie": {
-   "brand": "Mahj Squad",
-   "name": "Blue Chinoiserie",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "mahj-squad-palm-springs": {
-   "brand": "Mahj Squad",
-   "name": "Palm Springs",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
   "sunday-mahjong-december-1994": {
    "brand": "Sunday Mahjong",
    "name": "December 1994",
@@ -413,180 +584,6 @@
   "sunday-mahjong-nature-walk": {
    "brand": "Sunday Mahjong",
    "name": "Nature Walk",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "royal-mahjong-society-heirloom-collection-crown-jewels": {
-   "brand": "Royal Mahjong Society",
-   "name": "Heirloom Collection Crown Jewels",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "royal-mahjong-society-heirloom-collection-shore": {
-   "brand": "Royal Mahjong Society",
-   "name": "Heirloom Collection Shore",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "royal-mahjong-society-heirloom-collection-mahj-royale": {
-   "brand": "Royal Mahjong Society",
-   "name": "Heirloom Collection Mahj Royale",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "royal-mahjong-society-heirloom-collection-cottage": {
-   "brand": "Royal Mahjong Society",
-   "name": "Heirloom Collection Cottage",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "royal-mahjong-society-heirloom-collection-girly": {
-   "brand": "Royal Mahjong Society",
-   "name": "Heirloom Collection Girly",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "royal-mahjong-society-heirloom-collection-island": {
-   "brand": "Royal Mahjong Society",
-   "name": "Heirloom Collection Island",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "royal-mahjong-society-heirloom-collection-newport": {
-   "brand": "Royal Mahjong Society",
-   "name": "Heirloom Collection Newport",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "bam-let-s-mahjong-art-deco": {
-   "brand": "Bam! Let's Mahjong",
-   "name": "Art Deco",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "bam-let-s-mahjong-hocus-pocus-halloween": {
-   "brand": "Bam! Let's Mahjong",
-   "name": "Hocus Pocus Halloween",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "bam-let-s-mahjong-the-nantucket-coastal-blue": {
-   "brand": "Bam! Let's Mahjong",
-   "name": "The Nantucket Coastal Blue",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "bam-let-s-mahjong-the-nantucket-seaside-blue": {
-   "brand": "Bam! Let's Mahjong",
-   "name": "The Nantucket Seaside Blue",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "bam-let-s-mahjong-mint-and-roses": {
-   "brand": "Bam! Let's Mahjong",
-   "name": "Mint and Roses",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "bam-let-s-mahjong-the-palm-royale-lemon-drop": {
-   "brand": "Bam! Let's Mahjong",
-   "name": "The Palm Royale Lemon Drop",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "bam-let-s-mahjong-the-palm-royale-tangerine-twist": {
-   "brand": "Bam! Let's Mahjong",
-   "name": "The Palm Royale Tangerine Twist",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "bam-let-s-mahjong-the-palm-royale-strawberry-sangria": {
-   "brand": "Bam! Let's Mahjong",
-   "name": "The Palm Royale Strawberry Sangria",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "bam-let-s-mahjong-grandmillennial-pink": {
-   "brand": "Bam! Let's Mahjong",
-   "name": "Grandmillennial Pink",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "bam-let-s-mahjong-grandmillennial-green": {
-   "brand": "Bam! Let's Mahjong",
-   "name": "Grandmillennial Green",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "bam-let-s-mahjong-grandmillennial-blue": {
-   "brand": "Bam! Let's Mahjong",
-   "name": "Grandmillennial Blue",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "bam-let-s-mahjong-garden-party-sky-blue": {
-   "brand": "Bam! Let's Mahjong",
-   "name": "Garden Party Sky Blue",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "bam-let-s-mahjong-garden-party-petal-pink": {
-   "brand": "Bam! Let's Mahjong",
-   "name": "Garden Party Petal Pink",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "bam-let-s-mahjong-garden-party-sea-glass-green": {
-   "brand": "Bam! Let's Mahjong",
-   "name": "Garden Party Sea-Glass Green",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "bam-let-s-mahjong-garden-party-lavender-bloom": {
-   "brand": "Bam! Let's Mahjong",
-   "name": "Garden Party Lavender Bloom",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "hip-hip-mahjong-so-bam-grateful": {
-   "brand": "Hip Hip Mahjong",
-   "name": "So Bam Grateful",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "hip-hip-mahjong-hoppy-east-hare": {
-   "brand": "Hip Hip Mahjong",
-   "name": "Hoppy EAST-Hare",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "hip-hip-mahjong-mahj-o-ween": {
-   "brand": "Hip Hip Mahjong",
-   "name": "Mahj-O-Ween",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "hip-hip-mahjong-the-house": {
-   "brand": "Hip Hip Mahjong",
-   "name": "The House",
-   "kind": "tiny 62x56",
-   "since": "2026-12-12"
-  },
-  "hip-hip-mahjong-let-freedom-ring": {
-   "brand": "Hip Hip Mahjong",
-   "name": "Let Freedom Ring",
-   "kind": "tiny 75x74",
-   "since": "2026-12-12"
-  },
-  "hip-hip-mahjong-birthday": {
-   "brand": "Hip Hip Mahjong",
-   "name": "Birthday",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "hip-hip-mahjong-celebration": {
-   "brand": "Hip Hip Mahjong",
-   "name": "Celebration",
    "kind": "flat",
    "since": "2026-12-12"
   },
@@ -644,135 +641,9 @@
    "kind": "flat",
    "since": "2026-12-12"
   },
-  "middle-main-mahjong-peach-pine": {
-   "brand": "Middle & Main Mahjong",
-   "name": "Peach & Pine",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "middle-main-mahjong-barrier-island": {
-   "brand": "Middle & Main Mahjong",
-   "name": "Barrier Island",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "middle-main-mahjong-sunshine": {
-   "brand": "Middle & Main Mahjong",
-   "name": "Sunshine",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "middle-main-mahjong-palmetto": {
-   "brand": "Middle & Main Mahjong",
-   "name": "Palmetto",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "middle-main-mahjong-charleston": {
-   "brand": "Middle & Main Mahjong",
-   "name": "Charleston",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "yellow-mountain-imports-easy-reader": {
-   "brand": "Yellow Mountain Imports",
-   "name": "Easy Reader",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "yellow-mountain-imports-the-classic": {
-   "brand": "Yellow Mountain Imports",
-   "name": "The Classic",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
   "sunday-mahjong-sunday-blues": {
    "brand": "Sunday Mahjong",
    "name": "Sunday Blues",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "hip-hip-mahjong-i-mahj": {
-   "brand": "Hip Hip Mahjong",
-   "name": "I ❤️ Mahj",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "yellow-mountain-imports-celestial-harmony": {
-   "brand": "Yellow Mountain Imports",
-   "name": "Celestial Harmony",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "yellow-mountain-imports-classic-luxe": {
-   "brand": "Yellow Mountain Imports",
-   "name": "Classic Luxe",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "yellow-mountain-imports-classic-royale-ii": {
-   "brand": "Yellow Mountain Imports",
-   "name": "Classic Royale II",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "yellow-mountain-imports-harbor-snow": {
-   "brand": "Yellow Mountain Imports",
-   "name": "Harbor Snow",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "yellow-mountain-imports-heather": {
-   "brand": "Yellow Mountain Imports",
-   "name": "Heather",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "yellow-mountain-imports-indigo-tides": {
-   "brand": "Yellow Mountain Imports",
-   "name": "Indigo Tides",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "yellow-mountain-imports-ivory-stripes": {
-   "brand": "Yellow Mountain Imports",
-   "name": "Ivory Stripes",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "yellow-mountain-imports-jade-horizon": {
-   "brand": "Yellow Mountain Imports",
-   "name": "Jade Horizon",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "yellow-mountain-imports-mojave": {
-   "brand": "Yellow Mountain Imports",
-   "name": "Mojave",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "yellow-mountain-imports-peony-blush": {
-   "brand": "Yellow Mountain Imports",
-   "name": "Peony Blush",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "yellow-mountain-imports-sakura-pink": {
-   "brand": "Yellow Mountain Imports",
-   "name": "Sakura Pink",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "yellow-mountain-imports-seabreeze": {
-   "brand": "Yellow Mountain Imports",
-   "name": "Seabreeze",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "yellow-mountain-imports-verdant-spring": {
-   "brand": "Yellow Mountain Imports",
-   "name": "Verdant Spring",
    "kind": "flat",
    "since": "2026-12-12"
   },
@@ -806,108 +677,6 @@
    "kind": "flat",
    "since": "2026-12-12"
   },
-  "peace-love-mahjong-merry-nutcracker": {
-   "brand": "Peace Love Mahjong",
-   "name": "Merry Nutcracker",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "peace-love-mahjong-og-desert-dreams": {
-   "brand": "Peace Love Mahjong",
-   "name": "OG Desert Dreams",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "peace-love-mahjong-mod-french-blue": {
-   "brand": "Peace Love Mahjong",
-   "name": "Mod French Blue",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "peace-love-mahjong-mod-chartreuse": {
-   "brand": "Peace Love Mahjong",
-   "name": "Mod Chartreuse",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "peace-love-mahjong-og-pretty-in-pink": {
-   "brand": "Peace Love Mahjong",
-   "name": "OG Pretty in Pink",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "peace-love-mahjong-og-vibrant-vibes": {
-   "brand": "Peace Love Mahjong",
-   "name": "OG Vibrant Vibes",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "peace-love-mahjong-taylor-s-tiles": {
-   "brand": "Peace Love Mahjong",
-   "name": "Taylor's Tiles",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "peace-love-mahjong-og-totally-teal": {
-   "brand": "Peace Love Mahjong",
-   "name": "OG Totally Teal",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "charleston-mahjong-club-cocktail-club-2-0-edition": {
-   "brand": "Charleston Mahjong Club",
-   "name": "Cocktail Club 2.0 Edition",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "charleston-mahjong-club-yacht-club-edition": {
-   "brand": "Charleston Mahjong Club",
-   "name": "Yacht Club Edition",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "royal-mahjong-society-studio-series-crown-jewels": {
-   "brand": "Royal Mahjong Society",
-   "name": "Studio Series Crown Jewels",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "royal-mahjong-society-studio-series-cottage": {
-   "brand": "Royal Mahjong Society",
-   "name": "Studio Series Cottage",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "royal-mahjong-society-studio-series-newport": {
-   "brand": "Royal Mahjong Society",
-   "name": "Studio Series Newport",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "royal-mahjong-society-studio-series-island": {
-   "brand": "Royal Mahjong Society",
-   "name": "Studio Series Island",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "royal-mahjong-society-studio-series-girly": {
-   "brand": "Royal Mahjong Society",
-   "name": "Studio Series Girly",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "mahj-mood-the-eloise-collection": {
-   "brand": "Mahj Mood",
-   "name": "The Eloise Collection",
-   "kind": "tiny 60x61",
-   "since": "2026-12-12"
-  },
-  "mahj-mood-the-bow-and-bloom-collection": {
-   "brand": "Mahj Mood",
-   "name": "The Bow and Bloom Collection",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
   "amahj-on-the-water-signature": {
    "brand": "Amahj",
    "name": "On the Water Signature",
@@ -923,18 +692,6 @@
   "yolo-journey-to-the-west": {
    "brand": "YOLO Mahjong",
    "name": "Journey to the West",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "mahj-pit-martha": {
-   "brand": "Mahj Pit",
-   "name": "The Martha",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "mahj-pit-commuter-skinny-midnights": {
-   "brand": "Mahj Pit",
-   "name": "Commuter Skinny (Midnights)",
    "kind": "flat",
    "since": "2026-12-12"
   },
@@ -959,48 +716,6 @@
   "noli-june-chinoiserie-breezy-blue": {
    "brand": "Noli June",
    "name": "Chinoiserie Breezy Blue",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "mahj-mood-lake-day": {
-   "brand": "Mahj Mood",
-   "name": "Lake Day",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "maison-mahj-house-line-no-1": {
-   "brand": "Maison Mahj",
-   "name": "House Line No. 1",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "maison-mahj-keep-calm-and-mahj-on": {
-   "brand": "Maison Mahj",
-   "name": "Keep Calm and Mahj On",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "maison-mahj-the-baja-mahj": {
-   "brand": "Maison Mahj",
-   "name": "The Baja Mahj",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "maison-mahj-apres-mahj": {
-   "brand": "Maison Mahj",
-   "name": "Après Mahj",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "maison-mahj-empire-state-of-mahj": {
-   "brand": "Maison Mahj",
-   "name": "Empire State of Mahj",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "maison-mahj-la-vie-en-mahj": {
-   "brand": "Maison Mahj",
-   "name": "La Vie en Mahj",
    "kind": "flat",
    "since": "2026-12-12"
   },
@@ -1052,24 +767,6 @@
    "kind": "flat",
    "since": "2026-12-12"
   },
-  "mahj-pit-the-raven-large": {
-   "brand": "Mahj Pit",
-   "name": "The Raven (Large)",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "middle-main-mahjong-summit-to-sea": {
-   "brand": "Middle & Main Mahjong",
-   "name": "Summit to Sea",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "middle-main-mahjong-clearwater-dockside": {
-   "brand": "Middle & Main Mahjong",
-   "name": "Clearwater Dockside",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
   "lets-mahj-on-lets-be-merry": {
    "brand": "Let's Mahj On",
    "name": "Let's Be Merry!",
@@ -1085,12 +782,6 @@
   "ooh-la-la": {
    "brand": "Lemondrop Mahjong Co.",
    "name": "Ooh La La!",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "too-savvy-for-school": {
-   "brand": "Hip Hip Mahjong",
-   "name": "Too Savvy for School",
    "kind": "flat",
    "since": "2026-12-12"
   }
