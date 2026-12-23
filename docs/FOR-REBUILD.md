@@ -723,3 +723,5 @@ Tiffany 12:53am (usage screenshots: 2x usage until Jan 3, 11% of the week used):
 6. IDEAS (design on the big model): closet mode ("someone just has their stuff that they own"), and other directions for the app. ONE page of ideas with mock-ups for her to read later; build nothing that changes what a visitor sees without the gate.
 7. NEW PARTNER: Bloomjong is confirmed (config/code-truth.json terms.Bloomjong, MAHJMATCH, link-routes added). Its store is Shopify (bloomjong.com/products.json, 20 products): bring in 3 tile sets, 6 mats, 7 racks under the documented rules (titles: no "neoprene"/"leatherette"), with Table view backs in the same run.
 RECEIPT asked: a first line in PASTE-FOR-MAIN.md with counts (backs checked / re-cut, images re-cut, exceptions left) by the Tue Dec 22 evening sweep.
+
+- Dec 23 12:10am ET (Brand Watch daily roll run): PASTE-FOR-MAIN read at 6a1e4e2 through ROUND 10 (Dec 9); no new rounds.
