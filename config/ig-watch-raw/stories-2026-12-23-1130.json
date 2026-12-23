@@ -1,0 +1,55 @@
+{
+ "handles_checked": [
+  "ohmymahjong",
+  "bambirdboutique",
+  "missmahjongofficial",
+  "myfairmahjong",
+  "bespoke_mahjong",
+  "andersruffdesignco",
+  "peacelovemahjong",
+  "bird_and_bamboo",
+  "mahj_mood",
+  "minimahjer",
+  "charlestonmahjongclub"
+ ],
+ "with_stories": [
+  "ohmymahjong",
+  "bambirdboutique",
+  "missmahjongofficial",
+  "myfairmahjong",
+  "bespoke_mahjong",
+  "andersruffdesignco",
+  "peacelovemahjong",
+  "bird_and_bamboo",
+  "mahj_mood",
+  "charlestonmahjongclub"
+ ],
+ "frames_read": {
+  "ohmymahjong": 10,
+  "bambirdboutique": 2,
+  "missmahjongofficial": 1,
+  "myfairmahjong": 4,
+  "bespoke_mahjong": 5,
+  "andersruffdesignco": 16,
+  "peacelovemahjong": 1,
+  "bird_and_bamboo": 1,
+  "mahj_mood": 5,
+  "charlestonmahjongclub": 3,
+  "total": 48
+ },
+ "finds": [
+  {
+   "brand": "Bird & Bamboo",
+   "what": "New Oxblood color, 20 inch wooden rack and pusher set ($135/$150), in stock now (store variant confirmed 11:33am ET)",
+   "img": "assets/launches/bird-and-bamboo-oxblood-rack/oxblood-rack-story.jpg"
+  }
+ ],
+ "skipped": [
+  "OMM: Teach/Play Mahjong app + Oh My Madness contest (Iris not for sale) + Year of the Goat preorder already logged",
+  "Mahj Mood: 'tiles and racks coming soon' vague teaser, already covered by existing Coming soon lines",
+  "Anders Ruff: Bridal Guide feature of existing Something Blue set, gift certificate, reposts",
+  "Mini Mahjer: no active story",
+  "reposts only: Miss Mahjong, Bespoke, Peace Love, Charleston, Bam Bird, My Fair (store hours, parking)"
+ ],
+ "run": "2026-12-23 ~11:30am-11:45am ET"
+}

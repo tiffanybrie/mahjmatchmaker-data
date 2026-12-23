@@ -1320,6 +1320,28 @@
   {
    "partner": true,
    "urgency": "NOW",
+   "found": "2026-12-23T11:40",
+   "date": "2026-12-23",
+   "day": "Wed 12/23",
+   "time": "In stock now",
+   "brand": "Bird & Bamboo",
+   "tag": "racks",
+   "new": true,
+   "what": "A new Oxblood color is available now on the 20 inch wooden rack and pusher set with rack bag ($135 standard, $150 scalloped).",
+   "buy": "https://birdandbamboo.com/products/20-inch-wooden-mahjong-rack-pusher-set-w-rack-bag",
+   "url": "https://birdandbamboo.com/products/20-inch-wooden-mahjong-rack-pusher-set-w-rack-bag",
+   "img": "assets/launches/bird-and-bamboo-oxblood-rack/oxblood-rack-story.jpg",
+   "source": "IG story",
+   "source_kind": "social",
+   "new_proof": {
+    "kind": "story",
+    "link": "https://www.instagram.com/stories/bird_and_bamboo/",
+    "screenshot": "assets/launches/bird-and-bamboo-oxblood-rack/oxblood-rack-story.jpg"
+   }
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
    "found": "2026-12-23T09:35",
    "date": "2026-12-23",
    "day": "Wed 12/23",
@@ -9913,7 +9935,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-23T09:40",
+ "updated": "2026-12-23T11:40",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
