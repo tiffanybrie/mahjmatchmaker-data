@@ -490,6 +490,30 @@
   {
    "partner": true,
    "urgency": "LATER",
+   "found": "2026-12-23T12:45",
+   "date": "",
+   "day": "",
+   "time": "No date yet",
+   "brand": "Mahj Mood",
+   "new": true,
+   "tag": "tiles",
+   "what": "Mahj Mood posted a Stories teaser that new tiles and racks are coming soon. No names or dates yet.",
+   "buy": "https://mahjmood.com",
+   "url": "https://mahjmood.com",
+   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/mahj-mood-tiles-racks-coming-soon-dec23/mahj-mood-tiles-racks-coming-soon-ig-story-dec23.jpg",
+   "source": "IG story Wed 12/23",
+   "source_kind": "social",
+   "source_link": "https://www.instagram.com/stories/mahj_mood/",
+   "new_proof": {
+    "kind": "story",
+    "link": "https://www.instagram.com/stories/mahj_mood/",
+    "screenshot": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/mahj-mood-tiles-racks-coming-soon-dec23/mahj-mood-tiles-racks-coming-soon-ig-story-dec23.jpg"
+   },
+   "img_note": "story frame shows the tiles; swap for a store photo when the listing goes live"
+  },
+  {
+   "partner": true,
+   "urgency": "LATER",
    "found": "2026-12-23T09:35",
    "date": "",
    "day": "",
@@ -9935,7 +9959,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-23T11:40",
+ "updated": "2026-12-23T12:45",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
