@@ -1344,6 +1344,38 @@
   {
    "partner": true,
    "urgency": "NOW",
+   "found": "2026-12-23T18:35",
+   "date": "2026-12-23",
+   "day": "Wed 12/23",
+   "time": "In stock now",
+   "brand": "Anders Ruff",
+   "tag": "mats",
+   "new": true,
+   "what": "The Bams & Barrels and Harbor House mats are back in stock ($96 each).",
+   "buy": "https://shop.andersruff.com/products/bams-barrels-mahjong-mat",
+   "url": "https://shop.andersruff.com/products/bams-barrels-mahjong-mat",
+   "source": "store",
+   "source_kind": "store"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-23T18:35",
+   "date": "2026-12-23",
+   "day": "Wed 12/23",
+   "time": "In stock now",
+   "brand": "Maison Mahj",
+   "tag": "tiles",
+   "new": true,
+   "what": "The La Vie en Mahj tile set ($595) and The Paris Mat, La Vie en Mahj Edition ($95) are back in stock in a limited return.",
+   "buy": "https://maisonmahj.com/products/la-vie-en-mahj-the-complete-paris-mahjong-tile-set",
+   "url": "https://maisonmahj.com/products/la-vie-en-mahj-the-complete-paris-mahjong-tile-set",
+   "source": "store",
+   "source_kind": "store"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
    "found": "2026-12-23T11:40",
    "date": "2026-12-23",
    "day": "Wed 12/23",
@@ -9959,7 +9991,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-23T12:45",
+ "updated": "2026-12-23T18:35",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
