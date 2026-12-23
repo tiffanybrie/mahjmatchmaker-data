@@ -1,9 +1,9 @@
 {
- "searched_at": "2026-12-22T14:25:58Z",
+ "searched_at": "2026-12-23T14:33:44+00:00",
  "query": "newer_than:3d (approved OR accepted) (application OR \"account has been approved\" OR \"affiliate program\") -\"referral order\" -\"new order\" -commission -\"new referral\"",
- "file": "docs/money/approval-emails/2026-12-22.json",
- "checked_at": "2026-12-22T14:25:58+00:00",
- "threads": 1,
+ "file": "docs/money/approval-emails/2026-12-23.json",
+ "checked_at": "2026-12-23T14:34:04+00:00",
+ "threads": 0,
  "fails": [],
  "ok": [],
  "new_partners": []
