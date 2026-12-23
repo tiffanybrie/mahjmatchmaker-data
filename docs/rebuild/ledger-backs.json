@@ -514,7 +514,7 @@
    "brand": "Yellow Mountain Imports",
    "batch": 4,
    "baseline": 15,
-   "now": 15,
+   "now": 0,
    "patterned": 1,
    "commission_since_oct1": 537,
    "order": [
@@ -550,13 +550,14 @@
     "yellow-mountain-imports-seabreeze": "flat",
     "yellow-mountain-imports-the-classic": "flat",
     "yellow-mountain-imports-verdant-spring": "flat"
-   }
+   },
+   "last_progress": "2026-12-23T14:26+00:00"
   },
   {
    "brand": "Peace Love Mahjong",
    "batch": 4,
    "baseline": 8,
-   "now": 8,
+   "now": 0,
    "patterned": 0,
    "commission_since_oct1": 525,
    "order": [
@@ -578,13 +579,14 @@
     "peace-love-mahjong-og-totally-teal": "flat",
     "peace-love-mahjong-og-vibrant-vibes": "flat",
     "peace-love-mahjong-taylor-s-tiles": "flat"
-   }
+   },
+   "last_progress": "2026-12-23T14:26+00:00"
   },
   {
    "brand": "Mahj Mood",
    "batch": 4,
    "baseline": 7,
-   "now": 7,
+   "now": 0,
    "patterned": 1,
    "commission_since_oct1": 520,
    "order": [
@@ -604,13 +606,14 @@
     "mahj-mood-mauve-blush": "flat",
     "mahj-mood-the-bow-and-bloom-collection": "flat",
     "mahj-mood-the-eloise-collection": "tiny 60x61"
-   }
+   },
+   "last_progress": "2026-12-23T14:26+00:00"
   },
   {
    "brand": "Mahj Squad",
    "batch": 4,
    "baseline": 5,
-   "now": 5,
+   "now": 0,
    "patterned": 1,
    "commission_since_oct1": 375,
    "order": [
@@ -626,13 +629,14 @@
     "nutcracker-ballet": "flat",
     "mahj-squad-palm-springs": "flat",
     "mahj-squad-parisian-without-acrylic-box": "flat"
-   }
+   },
+   "last_progress": "2026-12-23T14:26+00:00"
   },
   {
    "brand": "Hip Hip Mahjong",
    "batch": 4,
    "baseline": 10,
-   "now": 10,
+   "now": 0,
    "patterned": 0,
    "commission_since_oct1": 408,
    "order": [
@@ -658,13 +662,14 @@
     "hip-hip-mahjong-so-bam-grateful": "flat",
     "hip-hip-mahjong-the-house": "tiny 62x56",
     "too-savvy-for-school": "flat"
-   }
+   },
+   "last_progress": "2026-12-23T14:26+00:00"
   },
   {
    "brand": "Middle & Main Mahjong",
    "batch": 5,
    "baseline": 7,
-   "now": 7,
+   "now": 0,
    "patterned": 0,
    "commission_since_oct1": 651,
    "order": [
@@ -684,13 +689,14 @@
     "middle-main-mahjong-peach-pine": "flat",
     "middle-main-mahjong-summit-to-sea": "flat",
     "middle-main-mahjong-sunshine": "flat"
-   }
+   },
+   "last_progress": "2026-12-23T14:26+00:00"
   },
   {
    "brand": "Maison Mahj",
    "batch": 5,
    "baseline": 6,
-   "now": 6,
+   "now": 0,
    "patterned": 0,
    "commission_since_oct1": 333,
    "order": [
@@ -708,13 +714,14 @@
     "maison-mahj-keep-calm-and-mahj-on": "flat",
     "maison-mahj-la-vie-en-mahj": "flat",
     "maison-mahj-the-baja-mahj": "flat"
-   }
+   },
+   "last_progress": "2026-12-23T14:26+00:00"
   },
   {
    "brand": "Charleston Mahjong Club",
    "batch": 5,
    "baseline": 3,
-   "now": 3,
+   "now": 0,
    "patterned": 0,
    "commission_since_oct1": 325,
    "order": [
@@ -726,13 +733,14 @@
     "cmc-apres-ski": "flat",
     "charleston-mahjong-club-cocktail-club-2-0-edition": "flat",
     "charleston-mahjong-club-yacht-club-edition": "flat"
-   }
+   },
+   "last_progress": "2026-12-23T14:26+00:00"
   },
   {
    "brand": "Bam! Let's Mahjong",
    "batch": 5,
    "baseline": 18,
-   "now": 18,
+   "now": 0,
    "patterned": 1,
    "commission_since_oct1": 239,
    "order": [
@@ -774,13 +782,14 @@
     "bam-let-s-mahjong-the-palm-royale-lemon-drop": "flat",
     "bam-let-s-mahjong-the-palm-royale-strawberry-sangria": "flat",
     "bam-let-s-mahjong-the-palm-royale-tangerine-twist": "flat"
-   }
+   },
+   "last_progress": "2026-12-23T14:26+00:00"
   },
   {
    "brand": "Mahj Pit",
    "batch": 5,
    "baseline": 3,
-   "now": 3,
+   "now": 0,
    "patterned": 0,
    "commission_since_oct1": 189,
    "order": [
@@ -792,13 +801,14 @@
     "mahj-pit-commuter-skinny-midnights": "flat",
     "mahj-pit-martha": "flat",
     "mahj-pit-the-raven-large": "flat"
-   }
+   },
+   "last_progress": "2026-12-23T14:26+00:00"
   },
   {
    "brand": "Royal Mahjong Society",
    "batch": 5,
    "baseline": 12,
-   "now": 12,
+   "now": 0,
    "patterned": 2,
    "commission_since_oct1": 90,
    "order": [
@@ -828,7 +838,8 @@
     "royal-mahjong-society-studio-series-girly": "flat",
     "royal-mahjong-society-studio-series-island": "flat",
     "royal-mahjong-society-studio-series-newport": "flat"
-   }
+   },
+   "last_progress": "2026-12-23T14:26+00:00"
   },
   {
    "brand": "Amahj",
@@ -1047,6 +1058,6 @@
    }
   }
  ],
- "checked": "2026-12-23T01:24+00:00",
- "live_version": "1.25.40"
+ "checked": "2026-12-23T18:26+00:00",
+ "live_version": "1.25.42"
 }

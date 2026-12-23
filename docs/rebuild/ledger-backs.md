@@ -1,4 +1,4 @@
-# Table view walls backlog ledger (auto; scripts/rebuild/backs_ledger.py; live 1.25.40)
+# Table view walls backlog ledger (auto; scripts/rebuild/backs_ledger.py; live 1.25.42)
 
 Rule: gate [177] (no new flat walls). Plan: docs/fym/BACKS-BACKLOG-PLAN.md on the live branch. Work starts Sun Dec 13 10am ET (her call).
 
@@ -19,17 +19,17 @@ Active batch: 3
 | 3 | Miss Mahjong | 4 | 0 | 1 | 2026-12-23T01:24+00:00 | - |
 | 3 | Anders Ruff | 6 | 0 | 0 | 2026-12-23T01:24+00:00 | - |
 | 3 | Bird & Bamboo | 6 | 2 | 0 | 2026-12-23T01:24+00:00 | - |
-| 4 | Yellow Mountain Imports | 15 | 15 | 1 | - | - |
-| 4 | Peace Love Mahjong | 8 | 8 | 0 | - | - |
-| 4 | Mahj Mood | 7 | 7 | 1 | - | - |
-| 4 | Mahj Squad | 5 | 5 | 1 | - | - |
-| 4 | Hip Hip Mahjong | 10 | 10 | 0 | - | - |
-| 5 | Middle & Main Mahjong | 7 | 7 | 0 | - | - |
-| 5 | Maison Mahj | 6 | 6 | 0 | - | - |
-| 5 | Charleston Mahjong Club | 3 | 3 | 0 | - | - |
-| 5 | Bam! Let's Mahjong | 18 | 18 | 1 | - | - |
-| 5 | Mahj Pit | 3 | 3 | 0 | - | - |
-| 5 | Royal Mahjong Society | 12 | 12 | 2 | - | - |
+| 4 | Yellow Mountain Imports | 15 | 0 | 1 | 2026-12-23T14:26+00:00 | - |
+| 4 | Peace Love Mahjong | 8 | 0 | 0 | 2026-12-23T14:26+00:00 | - |
+| 4 | Mahj Mood | 7 | 0 | 1 | 2026-12-23T14:26+00:00 | - |
+| 4 | Mahj Squad | 5 | 0 | 1 | 2026-12-23T14:26+00:00 | - |
+| 4 | Hip Hip Mahjong | 10 | 0 | 0 | 2026-12-23T14:26+00:00 | - |
+| 5 | Middle & Main Mahjong | 7 | 0 | 0 | 2026-12-23T14:26+00:00 | - |
+| 5 | Maison Mahj | 6 | 0 | 0 | 2026-12-23T14:26+00:00 | - |
+| 5 | Charleston Mahjong Club | 3 | 0 | 0 | 2026-12-23T14:26+00:00 | - |
+| 5 | Bam! Let's Mahjong | 18 | 0 | 1 | 2026-12-23T14:26+00:00 | - |
+| 5 | Mahj Pit | 3 | 0 | 0 | 2026-12-23T14:26+00:00 | - |
+| 5 | Royal Mahjong Society | 12 | 0 | 2 | 2026-12-23T14:26+00:00 | - |
 | 6 | Amahj | 11 | 11 | 3 | - | - |
 | 6 | Let's Mahj On | 13 | 13 | 2 | - | - |
 | 6 | Sunday Mahjong | 6 | 6 | 0 | - | - |
