@@ -50,6 +50,22 @@ for f in sorted(glob.glob(BK + '/decisions/*.json')):
         if p.width > 3.6 * p.height: cx = p.width // 2; hw = int(1.8 * p.height); p = p.crop((cx - hw, 0, cx + hw, p.height))
         if p.height > 3.6 * p.width: cy = p.height // 2; hh = int(1.8 * p.width); p = p.crop((0, cy - hh, p.width, cy + hh))
         if min(p.size) < 100: refused.append(f'{sl}: crop {p.size} under 100 px'); continue
+        # Dec 24 (QA HOLD 1.25.43, YOLO Journey to the West): a crop of a tile in shadow came out grey-olive on a cream set and
+        # passed every check. A shadowed crop is much darker AND much less colourful than the set's recorded back colour.
+        # Calibrated on 70 shipped patches: the shadowed one was L -27 with 54% of the chroma; no good patch was below L -18 with
+        # under 75% chroma (Jeweled Purple is L -26 but MORE colourful). Override only with a written "colour_ok" in the decision.
+        _rc = B[sl].get('b') if isinstance(B[sl].get('b'), str) else None
+        if _rc and not d.get('colour_ok'):
+            def _lab(rgb):
+                import numpy as _n
+                c = _n.array(rgb, dtype=float) / 255; c = _n.where(c > 0.04045, ((c + 0.055) / 1.055) ** 2.4, c / 12.92)
+                x, y, z = _n.array([[0.4124, 0.3576, 0.1805], [0.2126, 0.7152, 0.0722], [0.0193, 0.1192, 0.9505]]) @ c / _n.array([0.95047, 1, 1.08883])
+                f = lambda t: t ** (1 / 3) if t > 0.008856 else 7.787 * t + 16 / 116
+                return 116 * f(y) - 16, 500 * (f(x) - f(y)), 200 * (f(y) - f(z))
+            import numpy as _n
+            _pl = _lab(_n.asarray(p, dtype=float).reshape(-1, 3).mean(0)); _bl = _lab([int(_rc.lstrip('#')[k:k + 2], 16) for k in (0, 2, 4)])
+            _dl = _pl[0] - _bl[0]; _cr = (_n.hypot(*_pl[1:]) + 1) / (_n.hypot(*_bl[1:]) + 1)
+            if _dl < -18 and _cr < 0.75: refused.append(f'{sl}: crop looks shadowed (L {_dl:.0f}, {_cr:.0%} of the colour of {_rc}): pick a lit back, or write "colour_ok" with why'); continue
         k = min(1.0, 400 / max(p.size)); k = min(1.0, max(k, 120 / min(p.size)))   # longest side 400, shortest never under 120
         if k < 1: p = p.resize((round(p.width * k), round(p.height * k)), Image.LANCZOS)
         import io as _io; _b = _io.BytesIO(); p.save(_b, 'WEBP', quality=82); _bytes = _b.getvalue()   # the exact bytes that ship

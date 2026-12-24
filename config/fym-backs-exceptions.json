@@ -482,69 +482,154 @@
    "reason": "doubtful patch on the contact-sheet review: crop (101 px, cannot be tightened) takes in a tile edge on the left",
    "by": "Table view walls backlog batches 4+5 (Yellow Mountain, Peace Love, Mahj Mood, Mahj Squad, Hip Hip, Middle & Main, Maison Mahj, Charleston, Bam!, Mahj Pit, Royal)",
    "date": "2026-12-22"
+  },
+  "amahj-foundation-beginner": {
+   "reason": "checked 10 photos: back is white with green M logo and lilac corner marks; in pile b the large backs are tilted 10-18 degrees or cut by the frame, the upright sample in layout a is only ~105 px wide, and the wall backs in i are ~65 px and behind the acrylic rack",
+   "by": "Table view walls backlog batch 6 (Amahj, Sunday, Let's Mahj On, Tala, Mahjong Co., YOLO, Noli June, Averill, Brewtifully, Lemondrop)",
+   "date": "2026-12-23"
+  },
+  "amahj-on-the-water-signature": {
+   "reason": "checked 7 photos: a-f are face layouts; g shows the backs (white with a red M logo and blue corner marks) only as a wall on a rack, each back about 125 px wide with logo and corner marks leaving no 100 px clean area, partly behind acrylic",
+   "by": "Table view walls backlog batch 6 (Amahj, Sunday, Let's Mahj On, Tala, Mahjong Co., YOLO, Noli June, Averill, Brewtifully, Lemondrop)",
+   "date": "2026-12-23"
+  },
+  "amahj-original-stamped": {
+   "reason": "checked 10 photos: back (white, green M logo, pink corner marks) shows only as the ~110 px layout sample in a and ~80 px wall tiles in j, interior under 100 px; other photos are faces or tiny pile tiles",
+   "by": "Table view walls backlog batch 6 (Amahj, Sunday, Let's Mahj On, Tala, Mahjong Co., YOLO, Noli June, Averill, Brewtifully, Lemondrop)",
+   "date": "2026-12-23"
+  },
+  "amahj-round-top-stamped": {
+   "reason": "checked 8 photos: backs (white with small green logo and corner marks) only appear in the overhead table shot h, about 70x45 px per tile, too small; all other photos are faces",
+   "by": "Table view walls backlog batch 6 (Amahj, Sunday, Let's Mahj On, Tala, Mahjong Co., YOLO, Noli June, Averill, Brewtifully, Lemondrop)",
+   "date": "2026-12-23"
+  },
+  "averill-christmas-gift-edition": {
+   "reason": "only 1 photo (listing gone); bottom row shows pearl backs with a red/green wreath emblem but each back is only ~100 px wide at full size, so no 100 px box fits inside one back without touching its edges",
+   "by": "Table view walls backlog batch 6 (Amahj, Sunday, Let's Mahj On, Tala, Mahjong Co., YOLO, Noli June, Averill, Brewtifully, Lemondrop)",
+   "date": "2026-12-23"
+  },
+  "lets-mahj-on-lets-be-merry": {
+   "reason": "the only crop takes in more than one tile back (backs_build edge check 0.148); no single clean back",
+   "by": "Table view walls backlog batch 6 (Amahj, Sunday, Let's Mahj On, Tala, Mahjong Co., YOLO, Noli June, Averill, Brewtifully, Lemondrop)",
+   "date": "2026-12-23"
+  },
+  "noli-june-chinoiserie-breezy-blue": {
+   "reason": "checked 10 listing photos: every tile is face up (pale blue body); spilled pile in f shows only faces and thin side edges, no tile clearly face down or seen from behind",
+   "by": "Table view walls backlog batch 6 (Amahj, Sunday, Let's Mahj On, Tala, Mahjong Co., YOLO, Noli June, Averill, Brewtifully, Lemondrop)",
+   "date": "2026-12-23"
+  },
+  "noli-june-chinoiserie-polished-pink": {
+   "reason": "checked 11 photos: no tile is shown face down; the only plain pale-pink tiles (standing in the rack in a and j) are the same colour as the faces and the set has blank tiles (b, i), so they may be blank faces; j is also shallow-focus; b, d-f, i are face layouts; c, g are distant table shots; h, k show faces and sides only",
+   "by": "Table view walls backlog batch 6 (Amahj, Sunday, Let's Mahj On, Tala, Mahjong Co., YOLO, Noli June, Averill, Brewtifully, Lemondrop)",
+   "date": "2026-12-23"
+  },
+  "noli-june-holiday-soiree": {
+   "reason": "checked 4 photos: red backs show face down only in c, on a rack wall tilted about 40 degrees and partly behind the acrylic lip, so no 100 px square fits inside one back without a seam or rim; b has one red back cut off by the top edge; a and d show faces and red sides only",
+   "by": "Table view walls backlog batch 6 (Amahj, Sunday, Let's Mahj On, Tala, Mahjong Co., YOLO, Noli June, Averill, Brewtifully, Lemondrop)",
+   "date": "2026-12-23"
+  },
+  "ooh-la-la": {
+   "reason": "checked 4 listing photos: the only face-down back (solid pink, photo a bottom right) is ~80 px wide at full size, under the 100 px minimum; c shows only layered side edges of a wall, b and d too small",
+   "by": "Table view walls backlog batch 6 (Amahj, Sunday, Let's Mahj On, Tala, Mahjong Co., YOLO, Noli June, Averill, Brewtifully, Lemondrop)",
+   "date": "2026-12-23"
+  },
+  "sunday-mahjong-december-1994": {
+   "reason": "checked the 1 photo: face-down plain cream backs are visible, but every one is tilted in perspective with glossy bevels, and the clean flat area inside one back is under 100 px or runs into the photo edge",
+   "by": "Table view walls backlog batch 6 (Amahj, Sunday, Let's Mahj On, Tala, Mahjong Co., YOLO, Noli June, Averill, Brewtifully, Lemondrop)",
+   "date": "2026-12-23"
+  },
+  "sunday-mahjong-hummingbird": {
+   "reason": "checked 6 photos: only e shows face-down (plain cream) tiles, all tilted/overlapping in a pile; no single back holds a clean 100 px box without an edge or seam",
+   "by": "Table view walls backlog batch 6 (Amahj, Sunday, Let's Mahj On, Tala, Mahjong Co., YOLO, Noli June, Averill, Brewtifully, Lemondrop)",
+   "date": "2026-12-23"
+  },
+  "sunday-mahjong-plum-panda": {
+   "reason": "checked 6 photos: many face-down plum backs (c, d, e, f) but all are steep-perspective, glossy with highlight bands or fingerprints and bevels; no clean flat area of one back reaches 100 px a side",
+   "by": "Table view walls backlog batch 6 (Amahj, Sunday, Let's Mahj On, Tala, Mahjong Co., YOLO, Noli June, Averill, Brewtifully, Lemondrop)",
+   "date": "2026-12-23"
+  },
+  "sunday-mahjong-sunday-blues": {
+   "reason": "checked 4 photos: navy backs show face down in all, but each is glossy and partly covered: the flat part of the clearest back (d centre) is about 200x85 px, the one in a is rotated about 40 degrees with a watermark over it (no 100 px square fits), the top back in d has diagonal gloss bands, and those in b and c are about 100x70 px",
+   "by": "Table view walls backlog batch 6 (Amahj, Sunday, Let's Mahj On, Tala, Mahjong Co., YOLO, Noli June, Averill, Brewtifully, Lemondrop)",
+   "date": "2026-12-23"
+  },
+  "sunday-mahjong-sunday": {
+   "reason": "checked 1 listing photo: all tiles face up, the gold back layer shows only as thin side edges",
+   "by": "Table view walls backlog batch 6 (Amahj, Sunday, Let's Mahj On, Tala, Mahjong Co., YOLO, Noli June, Averill, Brewtifully, Lemondrop)",
+   "date": "2026-12-23"
+  },
+  "tala-mahj-tradewind-aqua": {
+   "reason": "checked 8 photos: backs (gold emblem) only in d as small face-down tiles about 150x220 px, tilted, with the emblem in the middle; the clean area beside the emblem is about 110x50 px; a and b are distant table scenes, c is a face layout, h a drawn chart, e-g box, trays, dice bag",
+   "by": "Table view walls backlog batch 6 (Amahj, Sunday, Let's Mahj On, Tala, Mahjong Co., YOLO, Noli June, Averill, Brewtifully, Lemondrop)",
+   "date": "2026-12-23"
+  },
+  "tala-mahj-tradewind-petal": {
+   "reason": "checked 11 photos: backs (gold emblem) only in d as small face-down tiles about 200x150 px with the emblem in the middle, leaving no 100 px clean box; i shows tiles only through an acrylic case; e/f are faces and sides; a/b distant table scenes; c face layout; g/h/j/k box, trays, dice bag",
+   "by": "Table view walls backlog batch 6 (Amahj, Sunday, Let's Mahj On, Tala, Mahjong Co., YOLO, Noli June, Averill, Brewtifully, Lemondrop)",
+   "date": "2026-12-23"
+  },
+  "tala-mahj-tradewind-tortoise": {
+   "reason": "checked 6 photos: backs (gold emblem) only in c as tilted, glossy face-down tiles about 170 px across; the emblem sits in the middle so no 100 px clean box fits beside it; b shows one emblem tile too small; a is a distant wall; d-f are box, trays and dice bag",
+   "by": "Table view walls backlog batch 6 (Amahj, Sunday, Let's Mahj On, Tala, Mahjong Co., YOLO, Noli June, Averill, Brewtifully, Lemondrop)",
+   "date": "2026-12-23"
+  },
+  "amahj-navy-signature": {
+   "reason": "doubtful patch on the contact-sheet review: yellow edges of neighbouring tiles cross the crop",
+   "by": "Table view walls backlog batch 6 (Amahj, Sunday, Let's Mahj On, Tala, Mahjong Co., YOLO, Noli June, Averill, Brewtifully, Lemondrop)",
+   "date": "2026-12-23"
+  },
+  "amahj-pink-coastal-signature": {
+   "reason": "doubtful patch on the contact-sheet review: a green line from a neighbouring tile in the corner",
+   "by": "Table view walls backlog batch 6 (Amahj, Sunday, Let's Mahj On, Tala, Mahjong Co., YOLO, Noli June, Averill, Brewtifully, Lemondrop)",
+   "date": "2026-12-23"
+  },
+  "amahj-white-signature": {
+   "reason": "doubtful patch on the contact-sheet review: a pink line from a neighbouring tile in the corner",
+   "by": "Table view walls backlog batch 6 (Amahj, Sunday, Let's Mahj On, Tala, Mahjong Co., YOLO, Noli June, Averill, Brewtifully, Lemondrop)",
+   "date": "2026-12-23"
+  },
+  "let-s-mahj-on-let-s-be-iconic-brilliant-pink": {
+   "reason": "doubtful patch on the contact-sheet review: dark gloss band along the bottom",
+   "by": "Table view walls backlog batch 6 (Amahj, Sunday, Let's Mahj On, Tala, Mahjong Co., YOLO, Noli June, Averill, Brewtifully, Lemondrop)",
+   "date": "2026-12-23"
+  },
+  "let-s-mahj-on-let-s-garden-party": {
+   "reason": "doubtful patch on the contact-sheet review: heavy gloss shading across the crop",
+   "by": "Table view walls backlog batch 6 (Amahj, Sunday, Let's Mahj On, Tala, Mahjong Co., YOLO, Noli June, Averill, Brewtifully, Lemondrop)",
+   "date": "2026-12-23"
+  },
+  "let-s-mahj-on-let-s-get-wild": {
+   "reason": "doubtful patch on the contact-sheet review: gloss streak across the crop",
+   "by": "Table view walls backlog batch 6 (Amahj, Sunday, Let's Mahj On, Tala, Mahjong Co., YOLO, Noli June, Averill, Brewtifully, Lemondrop)",
+   "date": "2026-12-23"
+  },
+  "let-s-mahj-on-let-s-wander": {
+   "reason": "doubtful patch on the contact-sheet review: heavy gloss shading across the crop",
+   "by": "Table view walls backlog batch 6 (Amahj, Sunday, Let's Mahj On, Tala, Mahjong Co., YOLO, Noli June, Averill, Brewtifully, Lemondrop)",
+   "date": "2026-12-23"
+  },
+  "tala-mahj-tradewind-emerald-jade": {
+   "reason": "doubtful patch on the contact-sheet review: dark streak/edge through the crop",
+   "by": "Table view walls backlog batch 6 (Amahj, Sunday, Let's Mahj On, Tala, Mahjong Co., YOLO, Noli June, Averill, Brewtifully, Lemondrop)",
+   "date": "2026-12-23"
+  },
+  "averill-charleston-garden-no-8": {
+   "reason": "bevel rolls into the corner (QA 1.25.43)",
+   "by": "Table view walls backlog batch 6 (Amahj, Sunday, Let's Mahj On, Tala, Mahjong Co., YOLO, Noli June, Averill, Brewtifully, Lemondrop)",
+   "date": "2026-12-23"
+  },
+  "let-s-mahj-on-let-s-golf-in-celedon-mist": {
+   "reason": "bevel band in the top-left corner (QA 1.25.43)",
+   "by": "Table view walls backlog batch 6 (Amahj, Sunday, Let's Mahj On, Tala, Mahjong Co., YOLO, Noli June, Averill, Brewtifully, Lemondrop)",
+   "date": "2026-12-23"
+  },
+  "yolo-journey-to-the-west": {
+   "reason": "crop is a tile in shadow: grey-olive instead of the cream back (QA 1.25.43); photos n, o, e may give a lit cream back later",
+   "by": "Table view walls backlog batch 6 (Amahj, Sunday, Let's Mahj On, Tala, Mahjong Co., YOLO, Noli June, Averill, Brewtifully, Lemondrop)",
+   "date": "2026-12-23"
   }
  },
  "backlog": {
-  "amahj-garden-stamped": {
-   "brand": "Amahj",
-   "name": "Garden Stamped",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "amahj-teal-coastal-signature": {
-   "brand": "Amahj",
-   "name": "Teal Coastal Signature",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "amahj-round-top-stamped": {
-   "brand": "Amahj",
-   "name": "Round Top Stamped",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "amahj-pink-coastal-signature": {
-   "brand": "Amahj",
-   "name": "Pink Coastal Signature",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "amahj-foundation-beginner": {
-   "brand": "Amahj",
-   "name": "Foundation Beginner",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "amahj-original-stamped": {
-   "brand": "Amahj",
-   "name": "Original Stamped",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "amahj-white-signature": {
-   "brand": "Amahj",
-   "name": "White Signature",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "amahj-light-blue-signature": {
-   "brand": "Amahj",
-   "name": "Light Blue Signature",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "amahj-lilac-signature": {
-   "brand": "Amahj",
-   "name": "Lilac Signature",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "amahj-navy-signature": {
-   "brand": "Amahj",
-   "name": "Navy Signature",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
   "bird-bamboo-the-belle": {
    "brand": "Bird & Bamboo",
    "name": "The Belle",
@@ -555,234 +640,6 @@
    "brand": "Bird & Bamboo",
    "name": "The Boho Chic",
    "kind": "none",
-   "since": "2026-12-12"
-  },
-  "sunday-mahjong-december-1994": {
-   "brand": "Sunday Mahjong",
-   "name": "December 1994",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "sunday-mahjong-plum-panda": {
-   "brand": "Sunday Mahjong",
-   "name": "Plum Panda",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "sunday-mahjong-hummingbird": {
-   "brand": "Sunday Mahjong",
-   "name": "Hummingbird",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "sunday-mahjong-sunday": {
-   "brand": "Sunday Mahjong",
-   "name": "Sunday",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "sunday-mahjong-nature-walk": {
-   "brand": "Sunday Mahjong",
-   "name": "Nature Walk",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "let-s-mahj-on-let-s-wander": {
-   "brand": "Let's Mahj On",
-   "name": "Let's Wander!",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "let-s-mahj-on-let-s-be-iconic-jeweled-purple": {
-   "brand": "Let's Mahj On",
-   "name": "Let's Be Iconic! Jeweled Purple",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "let-s-mahj-on-let-s-garden-party": {
-   "brand": "Let's Mahj On",
-   "name": "Let's Garden Party!",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "let-s-mahj-on-let-s-game-set-mahj": {
-   "brand": "Let's Mahj On",
-   "name": "Let's Game. Set. Mahj!",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "let-s-mahj-on-let-s-be-iconic-brilliant-pink": {
-   "brand": "Let's Mahj On",
-   "name": "Let's Be Iconic! Brilliant Pink",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "let-s-mahj-on-let-s-get-tropical": {
-   "brand": "Let's Mahj On",
-   "name": "Let's Get Tropical!",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "let-s-mahj-on-let-s-be-iconic-jeweled-green": {
-   "brand": "Let's Mahj On",
-   "name": "Let's Be Iconic! Jeweled Green",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "let-s-mahj-on-let-s-get-nautical": {
-   "brand": "Let's Mahj On",
-   "name": "Let's Get Nautical!",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "let-s-mahj-on-let-s-cocktail-party": {
-   "brand": "Let's Mahj On",
-   "name": "Let's Cocktail Party!",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "sunday-mahjong-sunday-blues": {
-   "brand": "Sunday Mahjong",
-   "name": "Sunday Blues",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "tala-mahj-tradewind-sage-jade": {
-   "brand": "Tala Mahj",
-   "name": "Tradewind (Sage Jade)",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "tala-mahj-tradewind-emerald-jade": {
-   "brand": "Tala Mahj",
-   "name": "Tradewind (Emerald Jade)",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "tala-mahj-tradewind-tortoise": {
-   "brand": "Tala Mahj",
-   "name": "Tradewind (Tortoise)",
-   "kind": "tiny 23x22",
-   "since": "2026-12-12"
-  },
-  "tala-mahj-tradewind-aqua": {
-   "brand": "Tala Mahj",
-   "name": "Tradewind (Aqua)",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "tala-mahj-tradewind-petal": {
-   "brand": "Tala Mahj",
-   "name": "Tradewind (Petal)",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "amahj-on-the-water-signature": {
-   "brand": "Amahj",
-   "name": "On the Water Signature",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "mahjong-co-kaleidoscope": {
-   "brand": "Mahjong Co.",
-   "name": "Kaleidoscope",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "yolo-journey-to-the-west": {
-   "brand": "YOLO Mahjong",
-   "name": "Journey to the West",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "noli-june-holiday-soiree": {
-   "brand": "Noli June",
-   "name": "Holiday Soirée",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "noli-june-best-in-show-pink": {
-   "brand": "Noli June",
-   "name": "Best In Show (Pink)",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "noli-june-chinoiserie-polished-pink": {
-   "brand": "Noli June",
-   "name": "Chinoiserie Polished Pink",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "noli-june-chinoiserie-breezy-blue": {
-   "brand": "Noli June",
-   "name": "Chinoiserie Breezy Blue",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "averill-charleston-garden-no-8-four-layer": {
-   "brand": "Averill Mahjong",
-   "name": "Charleston Garden No. 8 Four-Layer Edition",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "averill-christmas-gift-edition": {
-   "brand": "Averill Mahjong",
-   "name": "Christmas Gift Edition",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "averill-monets-garden-pearl": {
-   "brand": "Averill Mahjong",
-   "name": "Monet's Garden Pearl Edition",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "averill-charleston-garden-no-8": {
-   "brand": "Averill Mahjong",
-   "name": "Charleston Garden No. 8",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "averill-monets-garden": {
-   "brand": "Averill Mahjong",
-   "name": "Monet's Garden",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "let-s-mahj-on-let-s-get-wild": {
-   "brand": "Let's Mahj On",
-   "name": "Let's Get Wild!",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "let-s-mahj-on-let-s-golf-in-celedon-mist": {
-   "brand": "Let's Mahj On",
-   "name": "Let's Golf! in Celedon Mist",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "let-s-mahj-on-let-s-golf-in-magnolia-blush": {
-   "brand": "Let's Mahj On",
-   "name": "Let's Golf! in Magnolia Blush",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "lets-mahj-on-lets-be-merry": {
-   "brand": "Let's Mahj On",
-   "name": "Let's Be Merry!",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "brewtifully-swirl-green-pink": {
-   "brand": "Brewtifully",
-   "name": "Swirl (Green and Pink)",
-   "kind": "flat",
-   "since": "2026-12-12"
-  },
-  "ooh-la-la": {
-   "brand": "Lemondrop Mahjong Co.",
-   "name": "Ooh La La!",
-   "kind": "flat",
    "since": "2026-12-12"
   }
  },
