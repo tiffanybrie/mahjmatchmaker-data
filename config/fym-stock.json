@@ -1,6 +1,6 @@
 {
-"_about": "FYM stock check (In stock only filter). Written by scripts/fym/auto (store read from the cloud, 2026-12-22).",
-"checked": "2026-12-22",
+"_about": "FYM stock check (In stock only filter). Written by scripts/fym/auto (store read from the cloud, 2026-12-23).",
+"checked": "2026-12-23",
 "items": {
 "m:alb2:bespoke-mahjong-cranes-and-clouds": {
 "in": true,
@@ -36,7 +36,8 @@
 },
 "m:alb2:mary-benson-mary-benson": {
 "in": true,
-"how": "preorder (store says unavailable, link says arriving / pre-order)"
+"how": "shopify product",
+"price": 87.0
 },
 "m:alb2:my-fair-mahjong-confetti-lemon-lime": {
 "in": true,
@@ -6217,7 +6218,7 @@
 "price": 96.0
 },
 "m:shop.andersruff.com/harbor-house-mahjong-mat": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 96.0
 },
@@ -11041,7 +11042,7 @@
 "price": 27.98
 },
 "r:www.ymimports.com/nb-mp005-a": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 25.98
 },
@@ -11199,7 +11200,7 @@
 "price": 450.0
 },
 "t:birdbamtiles.com/the-heritage-collection-mahjong-tile-set": {
-"in": false,
+"in": true,
 "how": "shopify product",
 "price": 450.0
 },
@@ -11385,7 +11386,7 @@
 "price": 145.0
 },
 "t:mahjongstudios.com/glitter-sparkle-mahjong-tiles-american-mahjong-tile-set-166-tiles-pink": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 225.0
 },
@@ -11569,7 +11570,7 @@
 "price": 595.0
 },
 "t:maisonmahj.com/la-vie-en-mahj-the-complete-paris-mahjong-tile-set": {
-"in": false,
+"in": true,
 "how": "shopify product",
 "price": 595.0
 },
@@ -15379,6 +15380,201 @@
 "in": true,
 "how": "shopify product",
 "price": 70.0
+},
+"m:letsbebesties.com/teal-butterscotch-floral-simple-middle-mahjong-mat": {
+"in": true,
+"how": "shopify product",
+"price": 60.0
+},
+"m:mahjongbysi.com/autumn-play-mahjong-mat": {
+"in": true,
+"how": "shopify product",
+"price": 70.0
+},
+"m:mahjongbysi.com/azul-vivo-mahjong-mat": {
+"in": true,
+"how": "shopify product",
+"price": 70.0
+},
+"m:mahjongbysi.com/barney-chic-mahjong-mat": {
+"in": true,
+"how": "shopify product",
+"price": 70.0
+},
+"m:mahjongbysi.com/blue-harvest-mahjong-mat": {
+"in": true,
+"how": "shopify product",
+"price": 70.0
+},
+"m:mahjongbysi.com/cabin-fever-mahjong-mat": {
+"in": true,
+"how": "shopify product",
+"price": 70.0
+},
+"m:mahjongbysi.com/canto-esmeralda-mahjong-mat": {
+"in": true,
+"how": "shopify product",
+"price": 70.0
+},
+"m:mahjongbysi.com/canto-lila-mahjong-mat": {
+"in": true,
+"how": "shopify product",
+"price": 70.0
+},
+"m:mahjongbysi.com/cobalto-mahjong-mat": {
+"in": true,
+"how": "shopify product",
+"price": 70.0
+},
+"m:mahjongbysi.com/colors-of-unity-mahjong-mat": {
+"in": true,
+"how": "shopify product",
+"price": 50.0
+},
+"m:mahjongbysi.com/dragon-in-bloom-mahjong-mat": {
+"in": true,
+"how": "shopify product",
+"price": 70.0
+},
+"m:mahjongbysi.com/eight-crazy-nights-mahjong-mat": {
+"in": true,
+"how": "shopify product",
+"price": 70.0
+},
+"m:mahjongbysi.com/last-call-at-the-lodge-mahjong-mat": {
+"in": true,
+"how": "shopify product",
+"price": 70.0
+},
+"m:mahjongbysi.com/little-chickadee-mahjong-mat": {
+"in": true,
+"how": "shopify product",
+"price": 70.0
+},
+"m:mahjongbysi.com/mahjong-by-si-friendsgiving-mahjong-mat": {
+"in": true,
+"how": "shopify product",
+"price": 50.0
+},
+"m:mahjongbysi.com/mahjong-by-si-peace-and-light-mahjong-mat": {
+"in": true,
+"how": "shopify product",
+"price": 50.0
+},
+"m:mahjongbysi.com/mahjong-by-si-the-harvest-mahjong-mat": {
+"in": true,
+"how": "shopify product",
+"price": 50.0
+},
+"m:mahjongbysi.com/porcelain-and-peach-mahjong-mat": {
+"in": true,
+"how": "shopify product",
+"price": 50.0
+},
+"m:mahjongbysi.com/rts-261222-004": {
+"in": true,
+"how": "shopify product",
+"price": 110.0
+},
+"m:mahjongbysi.com/rts-261222-006": {
+"in": true,
+"how": "shopify product",
+"price": 90.0
+},
+"m:mahjongbysi.com/rts-261222-007": {
+"in": true,
+"how": "shopify product",
+"price": 90.0
+},
+"m:mahjongbysi.com/rts-261222-010": {
+"in": true,
+"how": "shopify product",
+"price": 110.0
+},
+"m:mahjongbysi.com/rts-261222-011": {
+"in": true,
+"how": "shopify product",
+"price": 90.0
+},
+"m:mahjongbysi.com/rts-261222-015": {
+"in": true,
+"how": "shopify product",
+"price": 90.0
+},
+"m:mahjongbysi.com/rts-261222-016": {
+"in": true,
+"how": "shopify product",
+"price": 90.0
+},
+"m:mahjongbysi.com/rts-261222-017": {
+"in": true,
+"how": "shopify product",
+"price": 110.0
+},
+"m:mahjongbysi.com/rts-261222-018": {
+"in": true,
+"how": "shopify product",
+"price": 110.0
+},
+"m:mahjongbysi.com/rts-261222-019": {
+"in": true,
+"how": "shopify product",
+"price": 110.0
+},
+"m:mahjongbysi.com/rts-261222-021": {
+"in": true,
+"how": "shopify product",
+"price": 110.0
+},
+"m:mahjongbysi.com/rts-261222-023": {
+"in": true,
+"how": "shopify product",
+"price": 110.0
+},
+"m:mahjongbysi.com/rts-261222-024": {
+"in": true,
+"how": "shopify product",
+"price": 90.0
+},
+"m:mahjongbysi.com/rugido-azul-mahjong-mat": {
+"in": true,
+"how": "shopify product",
+"price": 70.0
+},
+"m:mahjongbysi.com/snowday-cowgirl-mahjong-mat": {
+"in": true,
+"how": "shopify product",
+"price": 70.0
+},
+"m:mahjongbysi.com/sylvie-mahjong-mat": {
+"in": true,
+"how": "shopify product",
+"price": 50.0
+},
+"m:mahjongbysi.com/the-arrangement-mauve-mahjong-mat": {
+"in": true,
+"how": "shopify product",
+"price": 70.0
+},
+"m:mahjongbysi.com/year-of-the-golden-goat-mahjong-mat": {
+"in": true,
+"how": "shopify product",
+"price": 50.0
+},
+"r:shop.andersruff.com/cherry-lacquer-acrylic-mahjong-rack-set-scalloped-pushers": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 170.0
+},
+"r:shop.andersruff.com/regatta-navy-acrylic-mahjong-rack-set-scalloped-pushers": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 170.0
+},
+"r:viroramahjong.com/shell-blue-magnetic-acrylic-pusher": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 109.0
 }
 }
 }

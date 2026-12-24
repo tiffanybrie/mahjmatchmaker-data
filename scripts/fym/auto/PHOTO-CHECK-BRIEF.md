@@ -30,5 +30,11 @@ Write ONE file per sheet: /tmp/fymauto/decisions/sNN.json = {"<id>": {...}, ...}
   If the tiles sit small in a wide photo (a row of tiles on white, a set in a big room), add "crop": [x0, y0, x1, y1] to a roughly
   SQUARE box INSIDE the tiles (no white margin at all: gate [66] fails at ~20% white at the circle edge), so they fill the round card. Never pull a tile set because its photo is wide: crop it (Dec 18: My Fair
   Cafe Series was pulled for "doesn't fill the card circle" while photo f is the whole set on white).
+  MATS (Dec 23-24 QA holds, so a run cannot miss them): a mat 24 inches or smaller, in any form (20″, 20", 20-inch, 24 in), is a
+  mini: pull it. A mat whose only photos are angled table / lifestyle shots (no flat top-down view of the whole mat) is pulled
+  ("lifestyle shot only; no flat top-down photo"); pass with "cls" "C" only when the mat is flat and whole but small in the frame.
+  SAME ARTWORK: two listings of one design (two sizes, two thicknesses, square vs round, two names) pass ONCE: the earlier listing
+  passes, the other is pulled with "same artwork as <name>". A different COLOURWAY of a design is NOT the same artwork: both pass.
+  A tile set whose only real photo is a single tile, or a "coming soon" graphic, is pulled.
   When in doubt, pull it. Do not judge style or taste: only whether the photo shows the product clearly.
 Rules: valid JSON, ids exactly as in NN.json, no other files touched. Reply with one line per sheet: "sNN: P pass, Q pulled".

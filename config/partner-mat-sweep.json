@@ -1,6 +1,6 @@
 {
  "_about": "Partner store mat sweep (Tiffany Oct 27 2:21am: \"This is going to get very old, me chasing down mats\"). Written by builder/partner_mat_sweep.py; read by builder/fym_gate.py [100].",
- "swept_at": "2026-12-23T03:05:53+00:00",
+ "swept_at": "2026-12-24T02:39:45+00:00",
  "fym_ref": "/tmp/fymauto/build/index.html",
  "stores": {
   "ohmymahjong.com": {
@@ -237,7 +237,7 @@
   "shop.andersruff.com": {
    "brand": "Anders Ruff",
    "status": "ok",
-   "products": 172,
+   "products": 200,
    "mats": [
     [
      "2026-11-23T22:14:01-05:00",
@@ -1037,7 +1037,7 @@
   "brittmillsdesign.com": {
    "brand": "Britt Mills",
    "status": "ok",
-   "products": 810,
+   "products": 809,
    "mats": [
     [
      "2026-12-14T14:23:21-05:00",
@@ -2466,7 +2466,7 @@
   "viroramahjong.com": {
    "brand": "Virora Mahjong",
    "status": "ok",
-   "products": 49,
+   "products": 50,
    "mats": [
     [
      "2026-12-10T22:03:10-08:00",
@@ -2549,7 +2549,7 @@
   "ymimports.com": {
    "brand": "Yellow Mountain Imports",
    "status": "ok",
-   "products": 433,
+   "products": 434,
    "mats": [],
    "missing": []
   },
@@ -5946,11 +5946,6 @@
    ],
    "missing": [
     [
-     "2026-12-22T17:21:06-05:00",
-     "Teal Butterscotch Floral Simple Middle Mahjong Mat",
-     "teal-butterscotch-floral-simple-middle-mahjong-mat"
-    ],
-    [
      "2026-12-22T14:20:36-05:00",
      "Book Lover Storybook Edition Wanda Viola Artist Mahjong Mat",
      "book-lover-storybook-edition-wanda-viola-artist-mahjong-mat"
@@ -6138,7 +6133,7 @@
   },
   "soireeallday.co": {
    "brand": "Soirée All Day",
-   "status": "error (not a Shopify store / no products.json?): HTTP Error 404: Not Found"
+   "status": "error (not a Shopify store / no products.json?): HTTP Error 429: Too Many Requests"
   },
   "mahjpit.co": {
    "brand": "mahjpit.co",
@@ -6260,7 +6255,7 @@
   },
   "amandatoppeart.com": {
    "brand": "Amanda Toppe",
-   "status": "error (not a Shopify store / no products.json?): HTTP Error 404: Not Found"
+   "status": "error (not a Shopify store / no products.json?): HTTP Error 429: Too Many Requests"
   },
   "ilovemahj.com": {
    "brand": "I Love Mahj",

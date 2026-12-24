@@ -262,11 +262,18 @@ for cid, c in CAND.items():
         rec['slug'] = sl
     else:   # rack: cut from a plain background
         assert key not in R, key
+        # Dec 24 (QA 1.25.44): a rack added here gets a card image but no Table view drawing (TVD.rk), so the app greys it out in the
+        # rack picker ("Only a group or angled photo"). Until build.py writes that drawing, a new rack is HELD with a written reason
+        # (kept in config/fym-auto-carry.json, so it comes back the day the drawing exists). Set FYM_RACK_TVD=1 once it does.
+        if os.environ.get('FYM_RACK_TVD') != '1':
+            SUM['held'].append({'kind': 'rack', 'brand': L['bn'], 'name': c['name'], 'why': 'new racks wait for their Table view drawing (build.py, rebuild task #20)', 'url': f"https://{c['host']}/products/{c['handle']}"}); continue
         a = np.asarray(im.convert('RGB')).astype(int); bg = np.median(np.concatenate([a[0], a[-1], a[:, 0], a[:, -1]]), axis=0)
         import scipy.ndimage as ndi
         mask = ndi.binary_fill_holes(ndi.binary_opening(np.abs(a - bg).sum(2) > 42, iterations=1)).astype('uint8') * 255   # pale racks: no see-through holes
         cut = im.convert('RGBA'); cut.putalpha(Image.fromarray(mask)); bb = cut.getbbox(); cut = cut.crop(bb); cut.thumbnail((360, 360))
-        why_r = ('the photo is not one horizontal rack (rack cards show a horizontal rack; gate [97])' if cut.height > cut.width else
+        # Dec 24: a rack shot on the diagonal has a box only a little wider than tall and passed "height > width" (Anders Ruff Cherry
+        # Lacquer, Regatta Navy). A horizontal rack is 5-10x wider than tall: require at least 2.5x.
+        why_r = ('the photo is not one horizontal rack (rack cards show a horizontal rack; gate [97])' if cut.width < 2.5 * cut.height else
                  'this brand\'s racks need a checked single-rack photo first (gate [92])' if L['bn'] in ('Mahjong Register', 'Mahjong Row & Co.') else None)
         if why_r:
             SUM['rejected'].append({'kind': 'rack', 'brand': L['bn'], 'name': c['name'], 'why': why_r, 'url': f"https://{c['host']}/products/{c['handle']}"}); continue
@@ -475,11 +482,11 @@ carry = jload(CARRY, {}) or {}
 DUPES = REPO + 'config/fym-auto-dupes.json'; dupes = jload(DUPES, {}) or {}
 for grp in ('held', 'rejected'):
     for h in SUM[grp]:
-        if grp == 'held' and 'big-brand limit' not in h['why']: continue
+        if grp == 'held' and 'big-brand limit' not in h['why'] and 'Table view drawing' not in h['why']: continue
         m = re.match(r'https?://(?:www\.)?([^/]+)/products/([^/?#]+)', h['url'])
         if not m: continue
         k_ = f"{m.group(1)}/{m.group(2).lower()}"
-        if grp == 'rejected' and re.search(r'same artwork|same design|already in the app|version of', h['why'], re.I):
+        if grp == 'rejected' and re.search(r'same artwork|same design|already in the app|version of|pushers? (?:sold )?without racks|accessory, not a|not a tile set|20-inch mini|mini mat', h['why'], re.I):   # Dec 24: things that never become a product either
             dupes[k_] = h['why'][:160]; carry.pop(k_, None); continue   # a duplicate never comes back (Dec 18)
         carry[k_] = {'why': h['why'][:120], 'since': SUM.get('date') or NEWV}
 for a in SUM['added']:
