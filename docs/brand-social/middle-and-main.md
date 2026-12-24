@@ -1,6 +1,7 @@
 # Middle & Main Mahjong (@middleandmainmahjong): what they're pushing on Instagram
 Newest first. Read before featuring this brand (FYM-REEL-RULES rule 12). Prune items older than ~6 weeks.
 
+- 2026-12-24: IG: Evergreen (mountain-inspired tile set) has arrived at the shop, debuts next month; shop open 10-1 today. https://www.instagram.com/p/DhU97GHROsj/
 - Nov 8 8:24am ET: reel, Wanderlust + Odyssey travel tile sets 'available now' (https://www.instagram.com/reel/Dfe2zLcR4Nw/). Travel sets: skip. Unannounced new full-size set still not online.
 - Nov 7 7:14am ET: grand-opening recap reel (https://www.instagram.com/reel/DfcJsTxyEiw/): Summit to Sea (NC) set on IN-PERSON PREVIEW at the flagship, special edition Clearwater Dockside tiles in store, and 'our upcoming set, which hasn't been announced' waiting for its online debut. Raffle/gift/Fix-It give-back through Nov 7.
 - Nov 6 12:12pm ET: flagship boutique grand opening weekend (raffle of Wanderlust/Odyssey travel sets, gift with purchase, 10% to Fix-It) (https://www.instagram.com/p/DfaHV8JFqva/). Store event; travel sets: skip.

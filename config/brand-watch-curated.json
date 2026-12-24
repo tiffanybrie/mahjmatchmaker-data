@@ -780,7 +780,8 @@
     "kind": "story",
     "link": "https://www.instagram.com/stories/mahj_mood/",
     "screenshot": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/mahj-mood-new-tiles-sneak-nov21/mahj-mood-new-tiles-sneak-ig-story-nov21.jpg"
-   }
+   },
+   "img_checked": true
   },
   {
    "partner": true,
@@ -1136,17 +1137,17 @@
   {
    "partner": true,
    "urgency": "LATER",
-   "found": "2026-12-02T09:50",
+   "found": "2026-12-24T09:35",
    "brand": "Middle & Main Mahjong",
    "tag": "tiles",
    "new": true,
-   "what": "Evergreen, a new mountain-inspired tile set, is on the way. Not released yet. No date yet.",
-   "url": "https://www.instagram.com/p/DgbmQiVtEgV/",
-   "source": "IG post Tue 12/1 (giveaway caption)",
+   "what": "Evergreen, a mountain-inspired tile set, has arrived at their shop and debuts next month. No day yet.",
+   "url": "https://www.instagram.com/p/DhU97GHROsj/",
+   "source": "IG post Thu 12/24",
    "source_kind": "social",
    "new_proof": {
     "kind": "post",
-    "link": "https://www.instagram.com/p/DgbmQiVtEgV/"
+    "link": "https://www.instagram.com/p/DhU97GHROsj/"
    }
   },
   {
@@ -1386,7 +1387,7 @@
    "what": "A new Oxblood color is available now on the 20 inch wooden rack and pusher set with rack bag ($135 standard, $150 scalloped).",
    "buy": "https://birdandbamboo.com/products/20-inch-wooden-mahjong-rack-pusher-set-w-rack-bag",
    "url": "https://birdandbamboo.com/products/20-inch-wooden-mahjong-rack-pusher-set-w-rack-bag",
-   "img": "assets/launches/bird-and-bamboo-oxblood-rack/oxblood-rack-story.jpg",
+   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/bird-and-bamboo-oxblood-rack/oxblood-rack-story.jpg",
    "source": "IG story",
    "source_kind": "social",
    "new_proof": {
@@ -9867,6 +9868,26 @@
    "buy": "https://bespokemahjong.com/collections/sale",
    "nocode": true,
    "action": "Story-sourced sale: pending Tiffany's yes, never shown from a story. Terms unknown: sale items earned no commission and the code did not stack on the Dec 20 markdowns."
+  },
+  {
+   "brand": "Sweet Jojo Mahjong",
+   "partner": true,
+   "approved": null,
+   "tag": "sale",
+   "nocode": true,
+   "what": "20% off the Holiday Red Christmas tile set with Sweet Jojo's code MERRYMAHJ20, Thu 12/24 9am ET through Fri 12/25 11:59pm ET. Their code does not combine with other codes.",
+   "day": "Thu 12/24",
+   "date": "2026-12-24",
+   "time": "Thu 12/24 9am ET through Fri 12/25 11:59pm ET",
+   "ends": "2026-12-25",
+   "found": "2026-12-24T09:35",
+   "urgency": "NOW",
+   "source": "brand email Thu 12/24",
+   "source_kind": "email",
+   "buy": "https://sweetjojomahjong.com/products/holiday-red-christmas-collection-american-mahjong-tile-set-160pc?sca_ref=12665306.DKXh0PCIjG055V",
+   "url": "https://sweetjojomahjong.com/products/holiday-red-christmas-collection-american-mahjong-tile-set-160pc",
+   "img": "https://cdn.shopify.com/s/files/1/0703/0685/7037/files/red-christmas-collection-tile-set-travel-bag.jpg?v=1797240506",
+   "affiliate_terms": "Not stackable with MAHJMATCH; commission paid via affiliate link."
   }
  ],
  "nonpartners": [
@@ -9991,7 +10012,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-24T00:10",
+ "updated": "2026-12-24T09:40",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
