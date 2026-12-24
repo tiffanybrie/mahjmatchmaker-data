@@ -725,3 +725,4 @@ Tiffany 12:53am (usage screenshots: 2x usage until Jan 3, 11% of the week used):
 RECEIPT asked: a first line in PASTE-FOR-MAIN.md with counts (backs checked / re-cut, images re-cut, exceptions left) by the Tue Dec 22 evening sweep.
 
 - Dec 23 12:10am ET (Brand Watch daily roll run): PASTE-FOR-MAIN read at 6a1e4e2 through ROUND 10 (Dec 9); no new rounds.
+- Dec 24 12:15am ET (Brand Watch daily roll run): PASTE-FOR-MAIN read at 6a9ef7c through ROUND 10 (Dec 9); no new rounds.
