@@ -125,3 +125,5 @@ Not yet compiled: Nov 24 to Dec 2. Dec 3 lines marked UNCONFIRMED were logged as
 | 2026-12-24 02:35 | /mahjong-discount-codes | indexing task | OK | Dec 22 real edit (Bloomjong glance row + visible section); last crawl before: Dec 19 1:01:48pm. Slots 1 of 11 before click. |
 | 2026-12-24 02:36 | /oasis-mahjong-tile-matches | indexing task | OK | Dec 22 dating-profile slider v2 layer + 11-card profile section (real edit); last crawl before: Dec 20 11:09:05pm. Slots 2 of 11 before click. |
 | 2026-12-24 02:37 | /year-of-the-goat-mahjong-tile-matches | indexing task | OK | Dec 22 dating-profile slider v2 layer (real edit); last crawl before: Dec 20 11:15:29pm. Slots 3 of 11 before click. |
+| 2026-12-24 02:39 | /sadie-jane-mahjong-tile-matches | indexing task | OK | Dec 22 dating-profile slider v2 layer (real edit); last crawl before: Dec 20 11:16:32pm. Slots 4 of 11 before click. |
+| 2026-12-24 02:39 | (note) | indexing task | READ ONLY | Crawled AFTER the Dec 22 edit, no request needed: beaumont Dec 23 1:48:48pm; juniper Dec 23 4:31:24pm. |
