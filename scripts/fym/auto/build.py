@@ -141,6 +141,10 @@ def put(key, uri, w, hh):
     CHUNK[key] = uri; IDX[key] = [CI, w, hh, 1]
 
 
+# Dec 24: Table view drawings for racks that earlier daily releases added without one (checked list; see the file's "why").
+for _k, (_im, _w, _h) in jload(REPO + 'config/fym-rack-tvd-backfill.json', {}).get('racks', {}).items():
+    if _k in R and not TV.get('rk', {}).get(_k) and R[_k].get('im') == _im:
+        TV.setdefault('rk', {})[_k] = 1; TV.setdefault('ro', {})[_k] = tok(_im, _w, _h); TV.setdefault('fin', {}).setdefault(_k, [R[_k].get('rf', ['wood'])[0]])
 ADD = TAG
 CO_MATS, CO_SETS = {}, {}
 groups = collections.defaultdict(list)
@@ -262,11 +266,6 @@ for cid, c in CAND.items():
         rec['slug'] = sl
     else:   # rack: cut from a plain background
         assert key not in R, key
-        # Dec 24 (QA 1.25.44): a rack added here gets a card image but no Table view drawing (TVD.rk), so the app greys it out in the
-        # rack picker ("Only a group or angled photo"). Until build.py writes that drawing, a new rack is HELD with a written reason
-        # (kept in config/fym-auto-carry.json, so it comes back the day the drawing exists). Set FYM_RACK_TVD=1 once it does.
-        if os.environ.get('FYM_RACK_TVD') != '1':
-            SUM['held'].append({'kind': 'rack', 'brand': L['bn'], 'name': c['name'], 'why': 'new racks wait for their Table view drawing (build.py, rebuild task #20)', 'url': f"https://{c['host']}/products/{c['handle']}"}); continue
         a = np.asarray(im.convert('RGB')).astype(int); bg = np.median(np.concatenate([a[0], a[-1], a[:, 0], a[:, -1]]), axis=0)
         import scipy.ndimage as ndi
         mask = ndi.binary_fill_holes(ndi.binary_opening(np.abs(a - bg).sum(2) > 42, iterations=1)).astype('uint8') * 255   # pale racks: no see-through holes
@@ -288,6 +287,11 @@ for cid, c in CAND.items():
         if L['bn'] in SEARCH_ONLY: o['hid'] = True
         if not c['avail']: o['oos'] = 1; STK_NEW[f'r:{key}'] = {'in': False, 'how': 'shopify product (auto add)', 'price': c['price']}
         TV.setdefault('rt', {})[key] = o['rf'][0]; TV.setdefault('price', {})[key] = pm(c, c['price'])   # gate [173]: Table view + price
+        # Dec 24 (QA 1.25.44): without TVD.rk + TVD.ro the app greys a new rack out in the picker ("Only a group or angled photo")
+        # and never puts it on the table. The checked horizontal cut-out above IS the Table view drawing (same token form as the
+        # Nov 07 Table view racks: an alpha strip, ~360 px wide).
+        TV.setdefault('rk', {})[key] = 1; TV.setdefault('ro', {})[key] = tok(IK, cut.width, cut.height); TV.setdefault('fin', {})[key] = [o['rf'][0]]
+        TV.get('rkw', {}).pop(key, None)
         R[key] = o; new_racks.append(key)
     if L.get('ncn'): (M if c['kind'] == 'mat' else T if c['kind'] == 'tiles' else R)[key]['ncn'] = L['ncn']
     SUM['added'].append(rec)

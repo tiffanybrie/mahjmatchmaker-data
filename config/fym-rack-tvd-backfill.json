@@ -1,0 +1,40 @@
+{
+ "why": "Dec 24 (QA 1.25.44): racks added by the daily release before build.py wrote Table view drawings. Each cut-out checked by eye on white and navy (scratchpad rk13.jpg). The 6 Virora acrylic sets are NOT here: white halo / sliver on dark, they need a re-cut first.",
+ "racks": {
+  "mahjongstudios.com/20-wooden-mahjong-rack-solid-blue-scalloped": [
+   "ar4cd53d0eb6",
+   360,
+   49
+  ],
+  "mahjongstudios.com/20-wooden-mahjong-rack-solid-forest-green-scalloped": [
+   "ar3ad225bdd5",
+   360,
+   48
+  ],
+  "mahjongstudios.com/20-wooden-mahjong-rack-solid-hot-pink-scalloped": [
+   "ar1f8678431a",
+   360,
+   49
+  ],
+  "mahjongstudios.com/20-wooden-mahjong-rack-solid-pink-scalloped": [
+   "ar85cab0b8df",
+   360,
+   48
+  ],
+  "mahjongstudios.com/20-wooden-mahjong-rack-solid-purple-scalloped": [
+   "arc3ad214bb6",
+   360,
+   48
+  ],
+  "mahjongstudios.com/20-wooden-mahjong-rack-solid-red-scalloped": [
+   "arefa85b6646",
+   360,
+   49
+  ],
+  "mahjongstudios.com/20-wooden-mahjong-rack-solid-sage-green-scalloped": [
+   "ar3bb674a66e",
+   360,
+   48
+  ]
+ }
+}
