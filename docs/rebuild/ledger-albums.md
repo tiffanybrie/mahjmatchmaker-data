@@ -1,6 +1,6 @@
 # Album ledger (rebuild step 2)
 
-Generated 2026-12-24 01:25Z. Beaumont is row 1. `yes/no` = read from the live site; `?` = nothing verifies it yet (not done).
+Generated 2026-12-24 14:24Z. Beaumont is row 1. `yes/no` = read from the live site; `?` = nothing verifies it yet (not done).
 
 | Album | Slot | album_page_live_200 | listed_on_hub | listed_on_brand_page | review_on_hq_albums | links_page | fym_wired | album_opens_set_in_fym | indexing_requested | match_cards_final | profile_cards_final | ordered_by_her | social_drafts_on_review_card | social_approved_by_her | launch_date_set_by_her | carousel_on_album_page | carousel_posted_planoly | carousel_story_posted_planoly | middle_card_posted_planoly | reel_in_hq_social | fb_group_public_post | email_sent |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -22,7 +22,7 @@ Generated 2026-12-24 01:25Z. Beaumont is row 1. `yes/no` = read from the live si
 | holiday-nov18-picks |  | no | no | exempt (no brand page) | no review sent | no | no FYM set mapped | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
 | juniper | 2026-11-09 | yes | yes | yes | no review sent | yes | ? | no | ? | ? | ? | ? | ? | ? | ? | yes | ? | ? | ? | ? | ? | ? |
 | La Vie en Mahj |  | no | no | exempt (no brand page) | yes | no | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
-| Merry Merry |  | unknown (rate-limited 429) | no | exempt (no brand page) | n/a (live or cancelled) | no | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
+| Merry Merry |  | no | no | exempt (no brand page) | n/a (live or cancelled) | no | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
 | MCM Navy/Olive |  | no | no | exempt (no brand page) | yes | no | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
 | MCM Olive/Pink |  | no | no | exempt (no brand page) | no | no | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
 | Miss Darling Tortoise |  | no | no | exempt (no brand page) | yes | no | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |

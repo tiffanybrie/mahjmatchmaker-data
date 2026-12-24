@@ -1,4 +1,4 @@
-# Table view walls backlog ledger (auto; scripts/rebuild/backs_ledger.py; live 1.25.42)
+# Table view walls backlog ledger (auto; scripts/rebuild/backs_ledger.py; live 1.25.44)
 
 Rule: gate [177] (no new flat walls). Plan: docs/fym/BACKS-BACKLOG-PLAN.md on the live branch. Work starts Sun Dec 13 10am ET (her call).
 
@@ -30,16 +30,16 @@ Active batch: 3
 | 5 | Bam! Let's Mahjong | 18 | 0 | 1 | 2026-12-23T14:26+00:00 | - |
 | 5 | Mahj Pit | 3 | 0 | 0 | 2026-12-23T14:26+00:00 | - |
 | 5 | Royal Mahjong Society | 12 | 0 | 2 | 2026-12-23T14:26+00:00 | - |
-| 6 | Amahj | 11 | 11 | 3 | - | - |
-| 6 | Let's Mahj On | 13 | 13 | 2 | - | - |
-| 6 | Sunday Mahjong | 6 | 6 | 0 | - | - |
-| 6 | Tala Mahj | 5 | 5 | 1 | - | - |
-| 6 | Averill Mahjong | 5 | 5 | 1 | - | - |
-| 6 | Noli June | 4 | 4 | 2 | - | - |
-| 6 | Mahjong Co. | 1 | 1 | 0 | - | - |
-| 6 | YOLO Mahjong | 1 | 1 | 0 | - | - |
-| 6 | Brewtifully | 1 | 1 | 1 | - | - |
-| 6 | Lemondrop Mahjong Co. | 1 | 1 | 0 | - | - |
+| 6 | Amahj | 11 | 0 | 3 | 2026-12-24T14:26+00:00 | - |
+| 6 | Let's Mahj On | 13 | 0 | 2 | 2026-12-24T14:26+00:00 | - |
+| 6 | Sunday Mahjong | 6 | 0 | 0 | 2026-12-24T14:26+00:00 | - |
+| 6 | Tala Mahj | 5 | 0 | 1 | 2026-12-24T14:26+00:00 | - |
+| 6 | Averill Mahjong | 5 | 0 | 1 | 2026-12-24T14:26+00:00 | - |
+| 6 | Noli June | 4 | 0 | 2 | 2026-12-24T14:26+00:00 | - |
+| 6 | Mahjong Co. | 1 | 0 | 0 | 2026-12-24T14:26+00:00 | - |
+| 6 | YOLO Mahjong | 1 | 0 | 0 | 2026-12-24T14:26+00:00 | - |
+| 6 | Brewtifully | 1 | 0 | 1 | 2026-12-24T14:26+00:00 | - |
+| 6 | Lemondrop Mahjong Co. | 1 | 0 | 0 | 2026-12-24T14:26+00:00 | - |
 
 | Batch | Starts (UTC) | Sets left | Done |
 |---|---|---|---|

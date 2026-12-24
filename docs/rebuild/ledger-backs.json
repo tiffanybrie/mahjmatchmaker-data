@@ -845,7 +845,7 @@
    "brand": "Amahj",
    "batch": 6,
    "baseline": 11,
-   "now": 11,
+   "now": 0,
    "patterned": 3,
    "commission_since_oct1": 50,
    "order": [
@@ -873,13 +873,14 @@
     "amahj-pink-coastal-signature": "flat",
     "amahj-teal-coastal-signature": "flat",
     "amahj-white-signature": "flat"
-   }
+   },
+   "last_progress": "2026-12-24T14:26+00:00"
   },
   {
    "brand": "Let's Mahj On",
    "batch": 6,
    "baseline": 13,
-   "now": 13,
+   "now": 0,
    "patterned": 2,
    "commission_since_oct1": 0,
    "order": [
@@ -911,13 +912,14 @@
     "let-s-mahj-on-let-s-golf-in-celedon-mist": "flat",
     "let-s-mahj-on-let-s-golf-in-magnolia-blush": "flat",
     "let-s-mahj-on-let-s-wander": "flat"
-   }
+   },
+   "last_progress": "2026-12-24T14:26+00:00"
   },
   {
    "brand": "Sunday Mahjong",
    "batch": 6,
    "baseline": 6,
-   "now": 6,
+   "now": 0,
    "patterned": 0,
    "commission_since_oct1": 0,
    "order": [
@@ -935,13 +937,14 @@
     "sunday-mahjong-plum-panda": "flat",
     "sunday-mahjong-sunday": "flat",
     "sunday-mahjong-sunday-blues": "flat"
-   }
+   },
+   "last_progress": "2026-12-24T14:26+00:00"
   },
   {
    "brand": "Tala Mahj",
    "batch": 6,
    "baseline": 5,
-   "now": 5,
+   "now": 0,
    "patterned": 1,
    "commission_since_oct1": 0,
    "order": [
@@ -957,13 +960,14 @@
     "tala-mahj-tradewind-emerald-jade": "flat",
     "tala-mahj-tradewind-petal": "flat",
     "tala-mahj-tradewind-sage-jade": "flat"
-   }
+   },
+   "last_progress": "2026-12-24T14:26+00:00"
   },
   {
    "brand": "Averill Mahjong",
    "batch": 6,
    "baseline": 5,
-   "now": 5,
+   "now": 0,
    "patterned": 1,
    "commission_since_oct1": 0,
    "order": [
@@ -979,13 +983,14 @@
     "averill-charleston-garden-no-8-four-layer": "flat",
     "averill-christmas-gift-edition": "flat",
     "averill-monets-garden": "flat"
-   }
+   },
+   "last_progress": "2026-12-24T14:26+00:00"
   },
   {
    "brand": "Noli June",
    "batch": 6,
    "baseline": 4,
-   "now": 4,
+   "now": 0,
    "patterned": 2,
    "commission_since_oct1": 0,
    "order": [
@@ -999,13 +1004,14 @@
     "noli-june-chinoiserie-polished-pink": "flat",
     "noli-june-best-in-show-pink": "flat",
     "noli-june-holiday-soiree": "flat"
-   }
+   },
+   "last_progress": "2026-12-24T14:26+00:00"
   },
   {
    "brand": "Mahjong Co.",
    "batch": 6,
    "baseline": 1,
-   "now": 1,
+   "now": 0,
    "patterned": 0,
    "commission_since_oct1": 396,
    "order": [
@@ -1013,13 +1019,14 @@
    ],
    "kinds": {
     "mahjong-co-kaleidoscope": "flat"
-   }
+   },
+   "last_progress": "2026-12-24T14:26+00:00"
   },
   {
    "brand": "YOLO Mahjong",
    "batch": 6,
    "baseline": 1,
-   "now": 1,
+   "now": 0,
    "patterned": 0,
    "commission_since_oct1": 0,
    "order": [
@@ -1027,13 +1034,14 @@
    ],
    "kinds": {
     "yolo-journey-to-the-west": "flat"
-   }
+   },
+   "last_progress": "2026-12-24T14:26+00:00"
   },
   {
    "brand": "Brewtifully",
    "batch": 6,
    "baseline": 1,
-   "now": 1,
+   "now": 0,
    "patterned": 1,
    "commission_since_oct1": 0,
    "order": [
@@ -1041,13 +1049,14 @@
    ],
    "kinds": {
     "brewtifully-swirl-green-pink": "flat"
-   }
+   },
+   "last_progress": "2026-12-24T14:26+00:00"
   },
   {
    "brand": "Lemondrop Mahjong Co.",
    "batch": 6,
    "baseline": 1,
-   "now": 1,
+   "now": 0,
    "patterned": 0,
    "commission_since_oct1": 0,
    "order": [
@@ -1055,9 +1064,10 @@
    ],
    "kinds": {
     "ooh-la-la": "flat"
-   }
+   },
+   "last_progress": "2026-12-24T14:26+00:00"
   }
  ],
- "checked": "2026-12-24T01:27+00:00",
- "live_version": "1.25.42"
+ "checked": "2026-12-24T14:26+00:00",
+ "live_version": "1.25.44"
 }
