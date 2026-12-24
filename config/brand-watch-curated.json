@@ -1345,6 +1345,59 @@
   {
    "partner": true,
    "urgency": "NOW",
+   "found": "2026-12-24T18:30",
+   "date": "2026-12-24",
+   "day": "Thu 12/24",
+   "time": "LIVE now",
+   "brand": "Mac + Miller Mahjong",
+   "what": "New on their site: the Perfectly Imperfect Sweet Dreams Collection tile set ($297.50), a tribute to healthcare providers. Listed Thu 12/24 around 1:24pm CT.",
+   "tag": "tiles",
+   "new": true,
+   "buy": "https://www.macandmillermahjong.com/products/sweet-dreams-collection-mahjong-tile-set-copy",
+   "url": "https://www.macandmillermahjong.com/products/sweet-dreams-collection-mahjong-tile-set-copy",
+   "img": "https://cdn.shopify.com/s/files/1/0957/7991/4038/files/IMG_3542.jpg?v=1794937072",
+   "source": "store",
+   "source_kind": "store",
+   "handles": [
+    "sweet-dreams-collection-mahjong-tile-set-copy"
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "sweet-dreams-collection-mahjong-tile-set-copy": "2026-12-24"
+    }
+   }
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-24T18:25",
+   "date": "2026-12-24",
+   "day": "Thu 12/24",
+   "time": "LIVE now",
+   "brand": "Let's Be Besties",
+   "what": "New on their site: Liquid Jewels Mat.",
+   "tag": "mat",
+   "new": true,
+   "buy": "https://letsbebesties.com/products/liquid-jewels-mahjong-mat",
+   "url": "https://letsbebesties.com/products/liquid-jewels-mahjong-mat",
+   "img": "https://cdn.shopify.com/s/files/1/0717/6178/9088/files/Liquid_Jewels_small_file.png?v=1798154262",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "brand_watch_autoadd (store read, no judgement step)",
+   "handles": [
+    "liquid-jewels-mahjong-mat"
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "liquid-jewels-mahjong-mat": "2026-12-24"
+    }
+   }
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
    "found": "2026-12-23T18:35",
    "date": "2026-12-23",
    "day": "Wed 12/23",
@@ -10012,7 +10065,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-24T09:40",
+ "updated": "2026-12-24T18:30",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
