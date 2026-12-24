@@ -1,10 +1,10 @@
-# Partner launches & restocks (2026-12-24 14:24 UTC)
+# Partner launches & restocks (2026-12-24 18:24 UTC)
 
-## Since last run: 2 to act on
-- **NEW** Virora Mahjong · Shell Blue Magnetic Acrylic Rack & Pusher Set (rack) · https://www.viroramahjong.com/products/shell-blue-magnetic-acrylic-pusher
-- **NEW** Splash of Color · Down On Bourbon Street Mardi Gras Mahjong Mat Sleek Surface (mat) · https://splashofcolorco.com/products/down-on-bourbon-street-mardi-gras-mahjong-mat-sleek-surface
+## Since last run: 1 to act on
+- **NEW** Splash of Color · Pink Opal Paws And Pearls Dog Lover Engraved Mahjong Tiles  4 Layer (tiles) · https://splashofcolorco.com/products/pink-opal-paws-and-pearls-dog-lover-engraved-mahjong-tiles-4-layer
 
 ## Created/published in the last 7 days (tiles, mats, racks)
+- 2026-12-24 · Splash of Color · Pink Opal Paws And Pearls Dog Lover Engraved Mahjong Tiles  4 Layer (tiles) · available · https://splashofcolorco.com/products/pink-opal-paws-and-pearls-dog-lover-engraved-mahjong-tiles-4-layer
 - 2026-12-23 · Anders Ruff · Mother of Pearl Acrylic Mahjong Rack Set — Straight Pushers (rack) · NOT available · https://shop.andersruff.com/products/mother-of-pearl-acrylic-mahjong-rack-set-straight-pushers
 - 2026-12-23 · Anders Ruff · Cherry Lacquer Acrylic Mahjong Rack Set — Scalloped Pushers (rack) · NOT available · https://shop.andersruff.com/products/cherry-lacquer-acrylic-mahjong-rack-set-scalloped-pushers
 - 2026-12-23 · Anders Ruff · Regatta Navy Acrylic Mahjong Rack Set — Scalloped Pushers (rack) · NOT available · https://shop.andersruff.com/products/regatta-navy-acrylic-mahjong-rack-set-scalloped-pushers
@@ -121,7 +121,6 @@
 - 2026-12-18 · Splash of Color · Posh Poodle Mahjong Mat Sleek Surface (mat) · available · https://splashofcolorco.com/products/posh-poodle-mahjong-mat-sleek-surface
 - 2026-12-18 · Splash of Color · Posh Paws And Pearls Pink Zebra Print American Mahjong Engraved Dog Tiles (tiles) · available · https://splashofcolorco.com/products/posh-paws-and-pearls-pink-zebra-print-american-mahjong-engraved-dog-tiles
 - 2026-12-17 · Mac + Miller Mahjong · The Clubhouse Collection Travel Mahjong Set (travel tiles) · NOT available · https://www.macandmillermahjong.com/products/clubhouse-collection-golf-travel-set
-- 2026-12-17 · Mac + Miller Mahjong · Ember Fire Mahjong Tile Set: Heirloom Collection | Classic Ivory (tiles) · available · https://www.macandmillermahjong.com/products/ember-fire-mahjong-tile-set-heirloom-collection-fire-fortune-copy
 - 2026-12-17 · Mahj Mood · Hydrangea Harbor: MahjongandMulligans Collab Mat (mat) · available · https://mahjmood.com/products/mahjongandmulligans-collab-mat
 - 2026-12-17 · Let's Be Besties · Be Mine Valentine Simple Middle Mahjong Mat (mat) · available · https://letsbebesties.com/products/be-mine-valentine-simple-middle-mahjong-mat
 - 2026-12-17 · Let's Be Besties · Be Mine Valentine Mahjong Mat (mat) · available · https://letsbebesties.com/products/be-mine-valentine-mahjong-mat
@@ -130,12 +129,6 @@
 - 2026-12-17 · Splash of Color · Limoncello Cheetah Print Engraved Dog Themed Posh Paws And Pearls Mahjong Tiles (tiles) · available · https://splashofcolorco.com/products/limoncello-cheetah-print-engraved-dog-themed-posh-paws-and-pearls-mahjong-tiles
 - 2026-12-17 · Splash of Color · Poppy in Paradise Chinoiserie Chic American Mahjong Tile Set (tiles) · available · https://splashofcolorco.com/products/poppy-in-paradise-chinoiserie-chic-american-engraved-chic-mahjong-tiles
 - 2026-12-17 · Splash of Color · Splash Of Poppies With Panache Floral Watercolor Mahjong Mat Sleek Surface (mat) · available · https://splashofcolorco.com/products/splash-of-poppies-with-panache-floral-watercolor-mahjong-mat-sleek-surface
-- 2026-12-17 · Splash of Color · Doxie Summer Days Beachy Vibe Mahjong Mat Sleek Surface (mat) · available · https://splashofcolorco.com/products/doxie-summer-days-beachy-vibe-mahjong-mat-sleek-surface
-- 2026-12-17 · Splash of Color · Long Dog The Doxie Days, Beachy Dachshund Mahjong Mat Sleek Surface (mat) · available · https://splashofcolorco.com/products/long-dog-the-doxie-days-beachy-dachshund-mahjong-mat-sleek-surface
-- 2026-12-17 · Splash of Color · Doxie Cabana Club Pink Polka Dot Dachshund Dog Engraved American Mahjong Tiles  4 Layer (tiles) · NOT available · https://splashofcolorco.com/products/doxie-cabana-club-pink-polka-dot-dachshund-dog-engraved-american-mahjong-tiles-4-layer
-- 2026-12-17 · Splash of Color · Doxie Cabana Club Dachshund Dog  Engraved American Mahjong Tiles  4 Layer Ride The Wave (tiles) · available · https://splashofcolorco.com/products/doxie-cabana-club-dachshund-dog-engraved-american-mahjong-tiles-4-layer-ride-the-wave
-- 2026-12-17 · Splash of Color · Doxie Cabana Club Dachshund Dog American Engraved Mahjong Tiles  4 Layer Pink Harlequin (tiles) · available · https://splashofcolorco.com/products/doxie-cabana-club-dachshund-dog-american-engraved-mahjong-tiles-4-layer-pink-harlequin
-- 2026-12-17 · Splash of Color · Doxie Cabana Club Coastal Blue Dachshund Dog American Engraved Mahjong Tiles  4 Layer (tiles) · available · https://splashofcolorco.com/products/doxie-cabana-club-coastal-blue-dachshund-dog-american-engraved-mahjong-tiles-4-layer
 
 ## Stores
 - amahjline.com: ok 37 products
@@ -162,7 +155,7 @@
 - shop.andersruff.com: ok 200 products
 - shop.brewtifully.com: ok 654 products
 - soireeallday.co: not checkable (not Shopify or blocked)
-- splashofcolorco.com: ok 2238 products
+- splashofcolorco.com: ok 2239 products
 - spools.com: ok 101 products
 - sundaymahjong.com: ok 88 products
 - sweetjojomahjong.com: ok 114 products
@@ -182,7 +175,7 @@
 - www.macandmillermahjong.com: ok 46 products
 - www.mahjongbysi.com: ok 1912 products
 - www.middleandmainmahjong.com: ok 110 products
-- www.ohmymahjong.com: ok 243 products
+- www.ohmymahjong.com: ok 242 products
 - www.viroramahjong.com: ok 50 products
 - www.ymimports.com: ok 434 products
 - yolomahjong.com: ok 104 products
