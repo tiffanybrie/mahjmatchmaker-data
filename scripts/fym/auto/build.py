@@ -142,9 +142,12 @@ def put(key, uri, w, hh):
 
 
 # Dec 24: Table view drawings for racks that earlier daily releases added without one (checked list; see the file's "why").
-for _k, (_im, _w, _h) in jload(REPO + 'config/fym-rack-tvd-backfill.json', {}).get('racks', {}).items():
+for _k, _v in jload(REPO + 'config/fym-rack-tvd-backfill.json', {}).get('racks', {}).items():
+    _im, _w, _h = _v[:3]
     if _k in R and not TV.get('rk', {}).get(_k) and R[_k].get('im') == _im:
-        TV.setdefault('rk', {})[_k] = 1; TV.setdefault('ro', {})[_k] = tok(_im, _w, _h); TV.setdefault('fin', {}).setdefault(_k, [R[_k].get('rf', ['wood'])[0]])
+        _tk = _im
+        if len(_v) > 3: _tk = 'tv' + _im; put(_tk, _v[3], _w, _h)   # a re-cut used for Table view only
+        TV.setdefault('rk', {})[_k] = 1; TV.setdefault('ro', {})[_k] = tok(_tk, _w, _h); TV.setdefault('fin', {}).setdefault(_k, [R[_k].get('rf', ['wood'])[0]])
 ADD = TAG
 CO_MATS, CO_SETS = {}, {}
 groups = collections.defaultdict(list)
