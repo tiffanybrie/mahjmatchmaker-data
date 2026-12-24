@@ -127,3 +127,4 @@ Not yet compiled: Nov 24 to Dec 2. Dec 3 lines marked UNCONFIRMED were logged as
 | 2026-12-24 02:37 | /year-of-the-goat-mahjong-tile-matches | indexing task | OK | Dec 22 dating-profile slider v2 layer (real edit); last crawl before: Dec 20 11:15:29pm. Slots 3 of 11 before click. |
 | 2026-12-24 02:39 | /sadie-jane-mahjong-tile-matches | indexing task | OK | Dec 22 dating-profile slider v2 layer (real edit); last crawl before: Dec 20 11:16:32pm. Slots 4 of 11 before click. |
 | 2026-12-24 02:39 | (note) | indexing task | READ ONLY | Crawled AFTER the Dec 22 edit, no request needed: beaumont Dec 23 1:48:48pm; juniper Dec 23 4:31:24pm. |
+| 2026-12-24 02:40 | /deco-indigo-mahjong-tile-matches | indexing task | OK | Dec 22 dating-profile slider v2 layer (real edit); last crawl before: Dec 21 6:39:11pm. Slots 5 of 11 before click. |
