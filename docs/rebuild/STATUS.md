@@ -84,3 +84,4 @@
 - 2026-12-22 18:54Z SWEEP: proof 2 red (walls, partners: both being worked); Sunset carousel missing -> Main; 1.25.40 walls build 78 patches, gate running.
 - 2026-12-23 01:26Z SWEEP: partner audit honors release reasons (56->50 real gaps: pre-release backfill, mine); Splash question to Main; walls 4+5 prepping.
 - 2026-12-23 18:50Z sweep: proof_of_run 1 red of 10 (partners vs live app: Bloomjong blocked on network approval, card re-asked; older partner gaps = rebuild backfill). Walls batch 6 built as 1.25.43 (22 patches), in gate. Approval search ran 14:33Z, 0 threads. Registers: Google check prompt change 265h, Main's lane (her Mac re-approval).
+- 2026-12-24 01:40Z sweep: proof_of_run 1 red of 10 (partners vs live app; Bloomjong network card cut off twice more by worker restarts). Walls 1.25.43 (22 patches, backlog 50 -> 2 non-tile rows) gated clean, in independent QA. Approval search 01:35Z: 0 threads.
