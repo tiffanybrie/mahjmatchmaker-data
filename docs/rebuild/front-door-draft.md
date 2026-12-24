@@ -1,12 +1,12 @@
 FRONT DOOR 2026-12-24 (short; old one: python3 scripts/hooks/front_door_old.py)
-Money: no closed-day line in 2026-12-23.md; live numbers on HQ Now.
+Money: no closed-day line in 2026-12-24.md; live numbers on HQ Now.
 Jobs that did not produce output: 1 of 10 red (proof-of-run.md).
 ALBUM ALARM: Sunset: CAROUSEL MISSING, album page is live without her dating-profile carousel
 Albums: 36 launch-gate failure(s) across 9 album(s): Beaumont; Deco (Indigo); Deco (Lagoon); Deco (Mulberry); Oasis; Sadie Jane; Sunset; Year of the Goat; juniper; 20 steps unverified.
 Code pages: 48 live in the partner ledger; 0 without a FAQ date.
 Products: 63 unfinished older than 24h (product ledger).
-Indexing: Thu Dec 24 9:26AM ET: 8 of 11 in use, 3 free.
-PARTNERS vs LIVE FYM 1.25.44: 48 partners; 1 not in the app; 52 open gaps (4 unowned); 49 alarm(s)
+Indexing: Thu Dec 24 1:26PM ET: 8 of 11 in use, 3 free.
+PARTNERS vs LIVE FYM 1.25.44: 48 partners; 1 not in the app; 52 open gaps (4 unowned); 52 alarm(s)
 PARTNER ALARM: Oh My Mahjong: 1 tiles in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
 PARTNER ALARM: Miss Mahjong: 2 tiles in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
 PARTNER ALARM: My Fair Mahjong: 6 tiles in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
@@ -14,9 +14,11 @@ PARTNER ALARM: My Fair Mahjong: 1 racks in the store, not in FYM; owner FYM auto
 PARTNER ALARM: Bam Bird Boutique: 1 tiles in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
 PARTNER ALARM: Bam Bird Boutique: 7 mats in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
 PARTNER ALARM: Bam Bird Boutique: 1 racks in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
-PARTNER ALARM: Bespoke Mahjong: 15 tiles in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
+PARTNER ALARM: Bespoke Mahjong: 14 tiles in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
 PARTNER ALARM: Peace Love Mahjong: 7 mats in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
+PARTNER ALARM: Charleston Mahjong Club: 1 tiles in the store, not in FYM; unowned for 52h (limit 48h).
 PARTNER ALARM: Charleston Mahjong Club: 1 mats in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
+PARTNER ALARM: Tigre de Tartan: 2 mats in the store, not in FYM; unowned for 52h (limit 48h).
 PARTNER ALARM: Britt Mills: 2 mats in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
 PARTNER ALARM: Amanda Toppe: 9 mats in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
 PARTNER ALARM: Mahj Mood: 5 racks in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
@@ -56,8 +58,8 @@ PARTNER ALARM: Bird Bam Tiles: 2 racks in the store, not in FYM; owner FYM auto 
 PARTNER ALARM: Sweet Jojo Mahjong: 1 mats in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
 PARTNER ALARM: Sweet Jojo Mahjong: 12 racks in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
 PARTNER ALARM: Bloomjong is a partner and has NOTHING in the live Find Your Mat-ch (shopify; NONE: no job reads this store). No owner yet.
+PARTNER ALARM: Bloomjong: no job reads the store; unowned for 52h (limit 48h).
 BACKS: 2 live sets still on flat walls (Dec 12: 303); active batch 3; 0 alarm(s)
 Google screenshots: PASS: 3 day(s) of her checks, every README image present; checker screenshots: not required yet (Google check task prompt not yet changed; docs/google/screens/RULE-LIVE absent)
-Approvals: searched 13h ago, 0 not onboarded
-APPROVAL SEARCH DUE: Gmail search_threads (mahjmatchmaker@) query = `python3 scripts/checks/approval_sweep.py --query` on the live branch; save threads to docs/money/approval-emails/<date>.json there, run approval_sweep.py on it, commit + push live.
+Approvals: searched 4h ago, 0 not onboarded
 Everything else lives in the ledgers, not here.
