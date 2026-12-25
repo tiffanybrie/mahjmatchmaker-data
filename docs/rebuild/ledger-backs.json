@@ -26,22 +26,29 @@
    "n": 3,
    "start": "2026-12-13T15:00:00+00:00",
    "note": "clock starts at the later of this time and the previous batch going live; one FYM release per batch (gate, independent QA, three places, warm jsDelivr)",
-   "left": 2
+   "left": 0,
+   "done": "2026-12-25T01:27+00:00"
   },
   {
    "n": 4,
    "start": "2026-12-13T15:00:00+00:00",
-   "note": "clock starts at the later of this time and the previous batch going live; one FYM release per batch (gate, independent QA, three places, warm jsDelivr)"
+   "note": "clock starts at the later of this time and the previous batch going live; one FYM release per batch (gate, independent QA, three places, warm jsDelivr)",
+   "left": 0,
+   "done": "2026-12-25T01:27+00:00"
   },
   {
    "n": 5,
    "start": "2026-12-13T15:00:00+00:00",
-   "note": "clock starts at the later of this time and the previous batch going live; one FYM release per batch (gate, independent QA, three places, warm jsDelivr)"
+   "note": "clock starts at the later of this time and the previous batch going live; one FYM release per batch (gate, independent QA, three places, warm jsDelivr)",
+   "left": 0,
+   "done": "2026-12-25T01:27+00:00"
   },
   {
    "n": 6,
    "start": "2026-12-13T15:00:00+00:00",
-   "note": "clock starts at the later of this time and the previous batch going live; one FYM release per batch (gate, independent QA, three places, warm jsDelivr)"
+   "note": "clock starts at the later of this time and the previous batch going live; one FYM release per batch (gate, independent QA, three places, warm jsDelivr)",
+   "left": 0,
+   "done": "2026-12-25T01:27+00:00"
   }
  ],
  "brands": [
@@ -489,7 +496,7 @@
    "brand": "Bird & Bamboo",
    "batch": 3,
    "baseline": 6,
-   "now": 2,
+   "now": 0,
    "patterned": 0,
    "commission_since_oct1": 912,
    "order": [
@@ -508,7 +515,7 @@
     "bird-bamboo-the-iconic": "flat",
     "bird-bamboo-the-madeira": "flat"
    },
-   "last_progress": "2026-12-23T01:24+00:00"
+   "last_progress": "2026-12-25T01:27+00:00"
   },
   {
    "brand": "Yellow Mountain Imports",
@@ -1068,6 +1075,6 @@
    "last_progress": "2026-12-24T14:26+00:00"
   }
  ],
- "checked": "2026-12-24T18:26+00:00",
+ "checked": "2026-12-25T01:27+00:00",
  "live_version": "1.25.44"
 }
