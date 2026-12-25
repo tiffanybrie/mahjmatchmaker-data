@@ -94320,6 +94320,117 @@
 ]
 ],
 "tone": "muted"
+},
+"letsbebesties.com/liquid-jewels-mahjong-mat": {
+"sw": [
+[
+"#b7c1c9",
+0.209
+],
+[
+"#44a7b7",
+0.204
+],
+[
+"#507482",
+0.183
+],
+[
+"#3a3a38",
+0.108
+],
+[
+"#464b83",
+0.101
+],
+[
+"#c589aa",
+0.084
+],
+[
+"#7e7b4d",
+0.06
+],
+[
+"#7d2932",
+0.051
+]
+],
+"tone": "muted"
+},
+"letsbebesties.com/liquid-jewels-with-simple-middle-mahjong-mat": {
+"sw": [
+[
+"#434e83",
+0.374
+],
+[
+"#bec3ca",
+0.142
+],
+[
+"#43abbd",
+0.14
+],
+[
+"#577988",
+0.134
+],
+[
+"#363637",
+0.072
+],
+[
+"#c488a9",
+0.068
+],
+[
+"#792833",
+0.038
+],
+[
+"#8e875a",
+0.031
+]
+],
+"tone": "muted"
+},
+"letsbebesties.com/tri-color-cavalier-king-charles-spaniel-wanda-viola-artist-mahjong-mat": {
+"sw": [
+[
+"#658aad",
+0.291
+],
+[
+"#b5c1ba",
+0.18
+],
+[
+"#e5cbbb",
+0.178
+],
+[
+"#83711d",
+0.103
+],
+[
+"#697c6d",
+0.073
+],
+[
+"#20427c",
+0.071
+],
+[
+"#22281c",
+0.064
+],
+[
+"#93ab7d",
+0.04
+]
+],
+"tone": "muted"
 }
 },
 "sets": {
@@ -108200,6 +108311,25 @@
 "tone": null,
 "src": "store photo (auto 1.25.38)",
 "back": "#823762"
+},
+"mac-perfectly-imperfect-sweet-dreams-collection": {
+"sw": [
+[
+"#c6c3c1",
+0.709
+],
+[
+"#709290",
+0.1
+],
+[
+"#af9598",
+0.1
+]
+],
+"tone": null,
+"src": "store photo (auto 1.25.45)",
+"back": "#8ab5a8"
 }
 }
 }

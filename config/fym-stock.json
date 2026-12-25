@@ -1,6 +1,6 @@
 {
-"_about": "FYM stock check (In stock only filter). Written by scripts/fym/auto (store read from the cloud, 2026-12-23).",
-"checked": "2026-12-23",
+"_about": "FYM stock check (In stock only filter). Written by scripts/fym/auto (store read from the cloud, 2026-12-25).",
+"checked": "2026-12-25",
 "items": {
 "m:alb2:bespoke-mahjong-cranes-and-clouds": {
 "in": true,
@@ -712,7 +712,7 @@
 "price": 80.0
 },
 "m:bougiemahjong.com/seaside-escape-mahjong-mat": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 80.0
 },
@@ -2582,8 +2582,7 @@
 },
 "m:letsbebesties.com/jade-dynasty-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 60.0
+"how": "unknown (HTTP Error 404: Not Found)"
 },
 "m:letsbebesties.com/jemma-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
@@ -3798,8 +3797,7 @@
 },
 "m:letsbebesties.com/the-ruby-dragon-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 60.0
+"how": "unknown (HTTP Error 404: Not Found)"
 },
 "m:letsbebesties.com/the-speakeasy-mahjong-mat": {
 "in": true,
@@ -4057,7 +4055,7 @@
 "price": 110.0
 },
 "m:luckydaughters.com/astor-place-mat": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 88.0
 },
@@ -7004,7 +7002,7 @@
 "price": 75.0
 },
 "m:theroyalmahjongsociety.com/hydrangea-mahjong-mat": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 75.0
 },
@@ -11233,7 +11231,7 @@
 "price": 450.0
 },
 "t:hol:nivalee-blue": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 299.0
 },
@@ -11293,7 +11291,7 @@
 "price": 390.0
 },
 "t:mahjmood.com/mauve-blush-tiles": {
-"in": false,
+"in": true,
 "how": "shopify product",
 "price": 390.0
 },
@@ -11570,7 +11568,7 @@
 "price": 595.0
 },
 "t:maisonmahj.com/la-vie-en-mahj-the-complete-paris-mahjong-tile-set": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 595.0
 },
@@ -11590,7 +11588,7 @@
 "price": 20.0
 },
 "t:missmahjong.com/cowgirl-americana-numbered-flower-tiles": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 20.0
 },
@@ -12636,7 +12634,7 @@
 "t:www.macandmillermahjong.com/heirloom-collection-fire-fortune-verdant-fortune-coming-soon": {
 "in": true,
 "how": "shopify product",
-"price": 350.0
+"price": 425.0
 },
 "t:www.macandmillermahjong.com/laissez-les-bons-temps-rouler-tile-set-pre-order-ships-march-2026": {
 "in": true,
@@ -13569,7 +13567,7 @@
 "price": 109.0
 },
 "r:viroramahjong.com/peacock-blue-magnetic-acrylic-pusher": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 109.0
 },

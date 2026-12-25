@@ -637,6 +637,11 @@
    "reason": "not a tile set with a back to show: the listing is not a tile set (found in the Dec 22-23 backs batches); nothing to cut",
    "by": "rebuild sweep Dec 25 01:30Z (backs alarm: no progress 48h)",
    "date": "2026-12-25"
+  },
+  "mac-perfectly-imperfect-sweet-dreams-collection": {
+   "reason": "no store photo shows the tile backs (auto add 1.25.45)",
+   "by": "FYM auto release",
+   "date": "2026-12-25"
   }
  },
  "backlog": {

@@ -271,7 +271,12 @@ for cid, c in CAND.items():
         assert key not in R, key
         a = np.asarray(im.convert('RGB')).astype(int); bg = np.median(np.concatenate([a[0], a[-1], a[:, 0], a[:, -1]]), axis=0)
         import scipy.ndimage as ndi
-        mask = ndi.binary_fill_holes(ndi.binary_opening(np.abs(a - bg).sum(2) > 42, iterations=1)).astype('uint8') * 255   # pale racks: no see-through holes
+        m0 = ndi.binary_fill_holes(ndi.binary_opening(np.abs(a - bg).sum(2) > 42, iterations=1))   # pale racks: no see-through holes
+        # Dec 25 (QA 1.25.44 Shell Blue sliver; Virora white halos): keep only the largest piece and shave the light fringe.
+        lab_, n_ = ndi.label(m0)
+        if n_ > 1: m0 = lab_ == (1 + int(np.argmax(ndi.sum(m0, lab_, range(1, n_ + 1)))))
+        m0 = ndi.binary_erosion(m0, iterations=max(2, round(a.shape[1] / 360 * 1.5)))
+        mask = m0.astype('uint8') * 255
         cut = im.convert('RGBA'); cut.putalpha(Image.fromarray(mask)); bb = cut.getbbox(); cut = cut.crop(bb); cut.thumbnail((360, 360))
         # Dec 24: a rack shot on the diagonal has a box only a little wider than tall and passed "height > width" (Anders Ruff Cherry
         # Lacquer, Regatta Navy). A horizontal rack is 5-10x wider than tall: require at least 2.5x.

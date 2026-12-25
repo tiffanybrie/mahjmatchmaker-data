@@ -1,12 +1,12 @@
 {
  "_about": "Partner store mat sweep (Tiffany Oct 27 2:21am: \"This is going to get very old, me chasing down mats\"). Written by builder/partner_mat_sweep.py; read by builder/fym_gate.py [100].",
- "swept_at": "2026-12-24T02:39:45+00:00",
+ "swept_at": "2026-12-25T14:33:25+00:00",
  "fym_ref": "/tmp/fymauto/build/index.html",
  "stores": {
   "ohmymahjong.com": {
    "brand": "Oh My Mahjong",
    "status": "ok",
-   "products": 243,
+   "products": 242,
    "mats": [
     [
      "2026-12-14T08:32:18-06:00",
@@ -633,7 +633,7 @@
   "bamletsmahjong.com": {
    "brand": "Bam! Let's Mahjong",
    "status": "ok",
-   "products": 70,
+   "products": 69,
    "mats": [
     [
      "2026-12-10T08:04:21-06:00",
@@ -1715,7 +1715,7 @@
   "macandmillermahjong.com": {
    "brand": "Mac + Miller Mahjong",
    "status": "ok",
-   "products": 46,
+   "products": 48,
    "mats": [
     [
      "2026-11-15T22:12:41-06:00",
@@ -2801,8 +2801,23 @@
   "letsbebesties.com": {
    "brand": "Let's Be Besties",
    "status": "ok",
-   "products": 845,
+   "products": 846,
    "mats": [
+    [
+     "2026-12-24T18:21:21-05:00",
+     "Liquid Jewels with Simple Middle Mahjong Mat",
+     "liquid-jewels-with-simple-middle-mahjong-mat"
+    ],
+    [
+     "2026-12-24T18:17:00-05:00",
+     "Liquid Jewels Mahjong Mat",
+     "liquid-jewels-mahjong-mat"
+    ],
+    [
+     "2026-12-24T15:20:35-05:00",
+     "Tri-Color Cavalier King Charles Spaniel Wanda Viola Artist Mahjong Mat",
+     "tri-color-cavalier-king-charles-spaniel-wanda-viola-artist-mahjong-mat"
+    ],
     [
      "2026-12-22T17:21:06-05:00",
      "Teal Butterscotch Floral Simple Middle Mahjong Mat",
@@ -2999,19 +3014,9 @@
      "the-art-of-color-mahjong-mat"
     ],
     [
-     "2026-12-02T16:04:07-05:00",
-     "Jade Dynasty Mahjong Mat",
-     "jade-dynasty-mahjong-mat"
-    ],
-    [
      "2026-12-01T21:13:33-05:00",
      "Gilded Garden Mahjong Mat",
      "gilded-garden-mahjong-mat"
-    ],
-    [
-     "2026-12-01T20:52:20-05:00",
-     "The Ruby Dragon Mahjong Mat",
-     "the-ruby-dragon-mahjong-mat"
     ],
     [
      "2026-12-01T19:25:29-05:00",
@@ -5946,6 +5951,21 @@
    ],
    "missing": [
     [
+     "2026-12-24T18:21:21-05:00",
+     "Liquid Jewels with Simple Middle Mahjong Mat",
+     "liquid-jewels-with-simple-middle-mahjong-mat"
+    ],
+    [
+     "2026-12-24T18:17:00-05:00",
+     "Liquid Jewels Mahjong Mat",
+     "liquid-jewels-mahjong-mat"
+    ],
+    [
+     "2026-12-24T15:20:35-05:00",
+     "Tri-Color Cavalier King Charles Spaniel Wanda Viola Artist Mahjong Mat",
+     "tri-color-cavalier-king-charles-spaniel-wanda-viola-artist-mahjong-mat"
+    ],
+    [
      "2026-12-22T14:20:36-05:00",
      "Book Lover Storybook Edition Wanda Viola Artist Mahjong Mat",
      "book-lover-storybook-edition-wanda-viola-artist-mahjong-mat"
@@ -6133,7 +6153,7 @@
   },
   "soireeallday.co": {
    "brand": "Soirée All Day",
-   "status": "error (not a Shopify store / no products.json?): HTTP Error 429: Too Many Requests"
+   "status": "error (not a Shopify store / no products.json?): HTTP Error 404: Not Found"
   },
   "mahjpit.co": {
    "brand": "mahjpit.co",
@@ -6255,7 +6275,7 @@
   },
   "amandatoppeart.com": {
    "brand": "Amanda Toppe",
-   "status": "error (not a Shopify store / no products.json?): HTTP Error 429: Too Many Requests"
+   "status": "error (not a Shopify store / no products.json?): HTTP Error 404: Not Found"
   },
   "ilovemahj.com": {
    "brand": "I Love Mahj",
@@ -6362,7 +6382,7 @@
   },
   "wrenmats.com": {
    "brand": "Wren Mats",
-   "status": "error (not a Shopify store / no products.json?): HTTP Error 429: Too Many Requests"
+   "status": "error (not a Shopify store / no products.json?): HTTP Error 404: Not Found"
   },
   "faitamainstudio.com": {
    "brand": "Fait à Main",

@@ -1,16 +1,19 @@
 {
  "_about": "FYM auto release (scripts/fym/auto/RUNBOOK.md): one line per run. proof_of_run turns red after 30h without a write.",
- "date": "2026-12-23T23:01:54-05:00",
+ "date": "2026-12-25T11:21:56-05:00",
  "result": "shipped",
- "live_before": "1.25.43",
- "live_after": "1.25.44",
- "added": {},
- "stock": {
-  "Now sold out": 3,
-  "Back in stock": 2
+ "live_before": "1.25.44",
+ "live_after": "1.25.45",
+ "added": {
+  "Mat": 3,
+  "Rack": 1
  },
- "held": 122,
- "pulled_by_photo_check": 50,
+ "stock": {
+  "Now sold out": 7,
+  "Back in stock": 1
+ },
+ "held": 149,
+ "pulled_by_photo_check": 26,
  "blocked": null,
  "last_blocked_said": null,
  "walls_last": "2026-12-23T21:24:13-05:00 batch 6 (Amahj, Sunday, Let's Mahj On, Tala, Mahjong Co., YOLO, Noli June, Averill, Brewtifully, Lemondrop)",
@@ -187,6 +190,16 @@
    "result": "shipped",
    "live_after": "1.25.44",
    "added": {},
+   "blocked": null
+  },
+  {
+   "date": "2026-12-25T11:21:56-05:00",
+   "result": "shipped",
+   "live_after": "1.25.45",
+   "added": {
+    "Mat": 3,
+    "Rack": 1
+   },
    "blocked": null
   }
  ]
