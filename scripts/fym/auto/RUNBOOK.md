@@ -41,7 +41,9 @@ how the app looks or works. A change to the app's look or behaviour is not this 
 4. INDEPENDENT QA: start a subagent (Agent tool, general-purpose) that did not build it. Prompt: "Independent QA of the FYM auto release in
    /tmp/fymauto. Run `python3 /tmp/fymrepo/scripts/fym/auto/qa.py /tmp/fymauto/gate-new /tmp/fymauto/gate-live`, then open every PNG in
    /tmp/fymauto/qa with the Read tool and look: every added product shows a real photo of that product, the start screen and cards look
-   like the live app, no broken image, no overlapping text. Answer SHIP or HOLD with the exact reasons." HOLD: fix what it names (usually
+   like the live app, no broken image, no overlapping text. Judge every 'near (for QA)' and 'tile set near (for QA)' line the gate's
+   DUPART step printed (copy them into the prompt): same artwork as the app's product = pull. Answer SHIP or HOLD with the exact
+   reasons." (Dec 25: dup_art pulls mat twins itself but only LISTS tile-set look-alikes; QA decides those.) HOLD: fix what it names (usually
    pull the product), rebuild, re-gate, QA again (at most 2 rounds), else BLOCKED. A round whose ONLY change is pulling products QA
    named does not count against the 2 (Dec 18: three QA rounds that each found a few more duplicate mats blocked a whole release of
    87 products); up to 5 such pull-only rounds, then ship what is left. Tell the QA agent: do not pip install anything (Dec 18 a QA

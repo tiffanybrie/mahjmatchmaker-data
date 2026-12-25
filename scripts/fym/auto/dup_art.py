@@ -56,6 +56,33 @@ for k, (n, dh, c, hh, sf) in NEW.items():
     if best: twins.append((k, n) + best)
 print(f'DUPART: {len(NEW)} added mats compared with {len(OLD)} app mats; twins {len(twins)}; near misses {len(near)}')
 for cd, b, n, n2 in sorted(near)[:12]: print(f'  near (for QA): {n[:50]} ~ {n2[:50]} (colour {cd}, hash {b})')
+# Dec 25 (QA 1.25.45: a "seconds" listing of a tile set already in the app reached QA): added TILE SETS are compared too, on
+# the app's tile piles, but only LISTED for QA, never pulled: classic designs share one look (Classic Luxe ~ Classic Royale II
+# hash 5, colour 4.7), so the numbers cannot tell a twin from a sister design. QA judges the listed pairs.
+tadd = [a for a in S['added'] if a.get('kind') == 'Tile set']
+if tadd:
+    try:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from common import load
+        _h, _i, _e, DD = load(G + '-full/index.html'); TT = DD['tiles']
+        pw = {v['pile']: k for k, v in TT.items() if v.get('pile')}; PU = {}
+        for f in glob.glob(G + '/c/*.json'):
+            try: j = json.load(open(f))
+            except Exception: continue
+            if isinstance(j, dict):
+                for kk, u in j.items():
+                    if kk in pw and isinstance(u, str) and u.startswith('data:'): PU[pw[kk]] = u
+        def tfeat(u):
+            im = Image.open(io.BytesIO(base64.b64decode(u.split(',', 1)[1]))).convert('RGBA'); bg = Image.new('RGBA', im.size, (255, 255, 255, 255))
+            im = Image.alpha_composite(bg, im).convert('RGB'); g = np.asarray(im.convert('L').resize((17, 16), Image.LANCZOS), dtype=np.int16)
+            return (g[:, 1:] > g[:, :-1]).flatten(), np.asarray(im.resize((24, 24), Image.LANCZOS), dtype=np.float32)
+        TF = {k: tfeat(u) for k, u in PU.items()}
+        for a in tadd:
+            ka = next((k for k in TF if mkey(k) == mkey(a['key'])), None)
+            if not ka: print(f"  tile set (for QA): {a['name'][:50]}: no pile image to compare"); continue
+            cl = sorted((int((TF[ka][0] != TF[k][0]).sum()), float(np.abs(TF[ka][1] - TF[k][1]).mean()), TT[k]['n'], TT[k]['bn']) for k in TF if k != ka)
+            for b, cd, n2, bn2 in [c for c in cl if c[0] <= 16 or c[1] < 10][:3]:
+                print(f"  tile set near (for QA): {a['name'][:45]} ~ {n2[:45]} ({bn2}; hash {b}, colour {cd:.1f}): same artwork? pull if so")
+    except Exception as e: print(f'  tile set check (for QA) could not run: {e}')
 if not twins: print('DUPART PASS'); sys.exit(0)
 CAND = {c['id']: c for c in json.load(open(W + '/candidates.json'))['candidates']}
 DEC = json.load(open(W + '/decisions.json'))
