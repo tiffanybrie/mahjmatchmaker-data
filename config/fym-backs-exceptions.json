@@ -627,6 +627,16 @@
    "reason": "crop is a tile in shadow: grey-olive instead of the cream back (QA 1.25.43); photos n, o, e may give a lit cream back later",
    "by": "Table view walls backlog batch 6 (Amahj, Sunday, Let's Mahj On, Tala, Mahjong Co., YOLO, Noli June, Averill, Brewtifully, Lemondrop)",
    "date": "2026-12-23"
+  },
+  "bird-bamboo-the-belle": {
+   "reason": "not a tile set with a back to show: the listing is not a tile set (found in the Dec 22-23 backs batches); nothing to cut",
+   "by": "rebuild sweep Dec 25 01:30Z (backs alarm: no progress 48h)",
+   "date": "2026-12-25"
+  },
+  "bird-bamboo-the-boho-chic": {
+   "reason": "not a tile set with a back to show: the listing is not a tile set (found in the Dec 22-23 backs batches); nothing to cut",
+   "by": "rebuild sweep Dec 25 01:30Z (backs alarm: no progress 48h)",
+   "date": "2026-12-25"
   }
  },
  "backlog": {
