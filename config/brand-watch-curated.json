@@ -490,6 +490,26 @@
   {
    "partner": true,
    "urgency": "LATER",
+   "found": "2026-12-25T09:40",
+   "date": "",
+   "day": "",
+   "time": "No date yet",
+   "brand": "Virora Mahjong",
+   "tag": "tiles",
+   "what": "Virora teased a reveal: a surprise inside a pink gift box. No name or date yet.",
+   "buy": "https://www.viroramahjong.com",
+   "url": "https://www.viroramahjong.com",
+   "source": "IG reel Thu 12/24",
+   "source_kind": "social",
+   "source_link": "https://www.instagram.com/reel/DhWjI5Yinwg/",
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/reel/DhWjI5Yinwg/"
+   }
+  },
+  {
+   "partner": true,
+   "urgency": "LATER",
    "found": "2026-12-23T12:45",
    "date": "",
    "day": "",
@@ -1345,6 +1365,32 @@
   {
    "partner": true,
    "urgency": "NOW",
+   "found": "2026-12-25T09:40",
+   "date": "2026-12-25",
+   "day": "Fri 12/25",
+   "time": "In stock now",
+   "brand": "Virora Mahjong",
+   "what": "The Shell Blue magnetic acrylic rack and pusher set ($109) is in stock now.",
+   "tag": "racks",
+   "new": true,
+   "buy": "https://www.viroramahjong.com/products/shell-blue-magnetic-acrylic-pusher",
+   "url": "https://www.viroramahjong.com/products/shell-blue-magnetic-acrylic-pusher",
+   "img": "https://cdn.shopify.com/s/files/1/0734/6605/2791/files/20261223090448_11887_242.jpg?v=1798003975",
+   "source": "store",
+   "source_kind": "store",
+   "handles": [
+    "shell-blue-magnetic-acrylic-pusher"
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "shell-blue-magnetic-acrylic-pusher": "2026-12-23"
+    }
+   }
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
    "found": "2026-12-24T18:30",
    "date": "2026-12-24",
    "day": "Thu 12/24",
@@ -1660,19 +1706,25 @@
   {
    "partner": true,
    "urgency": "NOW",
-   "found": "2026-12-20T13:30",
-   "date": "2026-12-20",
-   "day": "Sun 12/20",
-   "time": "Back in stock Sun 12/20 morning; sold out again by 1:30pm ET",
+   "found": "2026-12-25T09:40",
+   "date": "2026-12-25",
+   "day": "Fri 12/25",
+   "time": "Back in stock Fri 12/25 morning",
    "brand": "Mahj Mood",
    "tag": "tiles",
    "restock": true,
-   "what": "The Mauve-Blush tile set from the Radiant Mood collection ($390) came back in stock Sunday morning and is sold out again as of 1:30pm ET.",
+   "what": "The Mauve-Blush tile set from the Radiant Mood collection ($390) is back in stock again Friday morning. The Sunday 12/20 restock sold out the same day.",
    "buy": "https://mahjmood.com/products/mauve-blush-tiles",
    "url": "https://mahjmood.com/products/mauve-blush-tiles",
    "img": "https://cdn.shopify.com/s/files/1/0944/7712/3887/files/4E22BD7B-32E4-43AB-A666-52BC4EB366BD.jpg?v=1779842815",
    "source": "store",
-   "source_kind": "store"
+   "source_kind": "store",
+   "history": [
+    {
+     "found": "2026-12-20T13:30",
+     "what": "Back in stock Sun 12/20 morning; sold out again by 1:30pm ET."
+    }
+   ]
   },
   {
    "partner": true,
@@ -8492,6 +8544,26 @@
  ],
  "sales": [
   {
+   "brand": "Let's Be Besties",
+   "partner": true,
+   "approved": null,
+   "tag": "sale",
+   "nocode": true,
+   "what": "20% off all mahjong mats with Let's Be Besties' own code GiftForMe, good through the end of 2026.",
+   "day": "Fri 12/25",
+   "date": "2026-12-25",
+   "time": "Fri 12/25 through Thu 12/31",
+   "ends": "2026-12-31",
+   "found": "2026-12-25T09:40",
+   "urgency": "NOW",
+   "source": "brand email Fri 12/25",
+   "source_kind": "email",
+   "buy": "https://letsbebesties.com/collections/mahjong-mats",
+   "url": "https://letsbebesties.com",
+   "affiliate_terms": "Brand's own code GiftForMe; stacking with MAHJMATCH not stated, so no code line.",
+   "img": "https://cdn.shopify.com/s/files/1/0717/6178/9088/files/Liquid_Jewels_small_file.png?v=1798154262"
+  },
+  {
    "brand": "Bespoke Mahjong",
    "partner": true,
    "approved": null,
@@ -10065,7 +10137,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-24T18:30",
+ "updated": "2026-12-25T09:45",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",

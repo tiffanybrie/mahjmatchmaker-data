@@ -1,15 +1,14 @@
-# Partner launches & restocks (2026-12-24 23:25 UTC)
+# Partner launches & restocks (2026-12-25 14:24 UTC)
 
-## Since last run: 7 to act on
-- **NEW** Mac + Miller Mahjong · Perfectly Imperfect Sweet Dreams Collection Mahjong Tile Set (tiles) · https://www.macandmillermahjong.com/products/sweet-dreams-collection-mahjong-tile-set-copy
-- **NEW** Mac + Miller Mahjong · Heirloom Collection: Verdant Fortune | Bam Replacement Tile Set (12 Tiles) (tiles) · https://www.macandmillermahjong.com/products/heirloom-collection-verdant-fortune-bam-replacement-tile-set
-- **RESTOCK** Mac + Miller Mahjong · Perfectly Imperfect Red, White, & Blues Collection Tile Set | Shoreline Blue (tiles) · Default Title · https://www.macandmillermahjong.com/products/perfectly-imperfect-red-white-blues-collection-tile-set-shoreline-blue
-- **NEW** Let's Be Besties · Liquid Jewels with Simple Middle Mahjong Mat (mat) · https://letsbebesties.com/products/liquid-jewels-with-simple-middle-mahjong-mat
-- **NEW** Let's Be Besties · Liquid Jewels Mahjong Mat (mat) · https://letsbebesties.com/products/liquid-jewels-mahjong-mat
-- **NEW** Let's Be Besties · Tri-Color Cavalier King Charles Spaniel Wanda Viola Artist Mahjong Mat (mat) · https://letsbebesties.com/products/tri-color-cavalier-king-charles-spaniel-wanda-viola-artist-mahjong-mat
-- **NEW VARIANT** Brewtifully · Various Designs Silken Rug- Style Mahjong Mat- shipped rolled- Travel Size (travel mat) · Plum · https://shop.brewtifully.com/products/summer-design-silken-rug-style-mahjong-mat-shipped-rolled-travel-size
+## Since last run: 4 to act on
+- **RESTOCK** Mahj Mood · Mauve-Blush Tiles – Radiant Mood Collection (tiles) · Default Title · https://mahjmood.com/products/mauve-blush-tiles
+- **RESTOCK** Virora Mahjong · Shell Blue Magnetic Acrylic Rack & Pusher Set (rack) · Shell Blue · https://www.viroramahjong.com/products/shell-blue-magnetic-acrylic-pusher
+- **NEW** Splash of Color · Green Cheetah Club Golf Argyle American Engraved  Mahjong Tiles  4 Layer (tiles) · https://splashofcolorco.com/products/green-cheetah-club-golf-argyle-american-engraved-mahjong-tiles-4-layer
+- **NEW** Splash of Color · Pink Harlequin Golf Argyle American Engraved Mahjong Tiles  4 Layer (tiles) · https://splashofcolorco.com/products/pink-harlequin-golf-argyle-american-engraved-mahjong-tiles-4-layer
 
 ## Created/published in the last 7 days (tiles, mats, racks)
+- 2026-12-25 · Splash of Color · Green Cheetah Club Golf Argyle American Engraved  Mahjong Tiles  4 Layer (tiles) · available · https://splashofcolorco.com/products/green-cheetah-club-golf-argyle-american-engraved-mahjong-tiles-4-layer
+- 2026-12-25 · Splash of Color · Pink Harlequin Golf Argyle American Engraved Mahjong Tiles  4 Layer (tiles) · available · https://splashofcolorco.com/products/pink-harlequin-golf-argyle-american-engraved-mahjong-tiles-4-layer
 - 2026-12-24 · Mac + Miller Mahjong · Perfectly Imperfect Sweet Dreams Collection Mahjong Tile Set (tiles) · available · https://www.macandmillermahjong.com/products/sweet-dreams-collection-mahjong-tile-set-copy
 - 2026-12-24 · Mac + Miller Mahjong · Heirloom Collection: Verdant Fortune | Bam Replacement Tile Set (12 Tiles) (tiles) · available · https://www.macandmillermahjong.com/products/heirloom-collection-verdant-fortune-bam-replacement-tile-set
 - 2026-12-24 · Let's Be Besties · Liquid Jewels with Simple Middle Mahjong Mat (mat) · available · https://letsbebesties.com/products/liquid-jewels-with-simple-middle-mahjong-mat
@@ -22,7 +21,7 @@
 - 2026-12-23 · Anders Ruff · Capri Blue Acrylic Mahjong Rack Set — Scalloped Pushers (rack) · NOT available · https://shop.andersruff.com/products/capri-blue-acrylic-mahjong-rack-set-scalloped-pushers
 - 2026-12-23 · Anders Ruff · Himalayan Salt Pink Acrylic Mahjong Rack Set — Straight Pushers (rack) · NOT available · https://shop.andersruff.com/products/himalayan-salt-pink-acrylic-mahjong-rack-set-straight-pushers
 - 2026-12-23 · Anders Ruff · Classic Tortoise Acrylic Mahjong Rack Set — Straight Pushers (rack) · NOT available · https://shop.andersruff.com/products/classic-tortoise-acrylic-mahjong-rack-set-straight-pushers
-- 2026-12-23 · Virora Mahjong · Shell Blue Magnetic Acrylic Rack & Pusher Set (rack) · NOT available · PREORDER/COMING SOON · https://www.viroramahjong.com/products/shell-blue-magnetic-acrylic-pusher
+- 2026-12-23 · Virora Mahjong · Shell Blue Magnetic Acrylic Rack & Pusher Set (rack) · available · https://www.viroramahjong.com/products/shell-blue-magnetic-acrylic-pusher
 - 2026-12-23 · Splash of Color · Down On Bourbon Street Mardi Gras Mahjong Mat Sleek Surface (mat) · available · https://splashofcolorco.com/products/down-on-bourbon-street-mardi-gras-mahjong-mat-sleek-surface
 - 2026-12-22 · Mahjong Studios · Easter Morning - Christian Mahjong Tile Set (tiles) · available · https://mahjongstudios.com/products/easter-morning-christian-mahjong-tile-set
 - 2026-12-22 · Mahjong Studios · Some Bunny - Easter Mahjong Tile Set (tiles) · available · https://mahjongstudios.com/products/some-bunny-easter-mahjong-tile-set
@@ -131,12 +130,6 @@
 - 2026-12-18 · Noli June · The Paris Jet Set – Mahjong Tiles: French Lavender (tiles) · available · https://nolijune.com/products/the-paris-jet-set-mahjong-tiles-french-lavender
 - 2026-12-18 · Splash of Color · Posh Poodle Mahjong Mat Sleek Surface (mat) · available · https://splashofcolorco.com/products/posh-poodle-mahjong-mat-sleek-surface
 - 2026-12-18 · Splash of Color · Posh Paws And Pearls Pink Zebra Print American Mahjong Engraved Dog Tiles (tiles) · available · https://splashofcolorco.com/products/posh-paws-and-pearls-pink-zebra-print-american-mahjong-engraved-dog-tiles
-- 2026-12-17 · Mac + Miller Mahjong · The Clubhouse Collection Travel Mahjong Set (travel tiles) · NOT available · https://www.macandmillermahjong.com/products/clubhouse-collection-golf-travel-set
-- 2026-12-17 · Mahj Mood · Hydrangea Harbor: MahjongandMulligans Collab Mat (mat) · available · https://mahjmood.com/products/mahjongandmulligans-collab-mat
-- 2026-12-17 · Splash of Color · Modern Scandinavian Pastel Pink And Mind Posh Paws And Pearls Engraved Dog Mahjong Tiles (tiles) · available · https://splashofcolorco.com/products/modern-scandinavian-pastel-pink-and-mind-posh-paws-and-pearls-engraved-dog-mahjong-tiles
-- 2026-12-17 · Splash of Color · Limoncello Cheetah Print Engraved Dog Themed Posh Paws And Pearls Mahjong Tiles (tiles) · available · https://splashofcolorco.com/products/limoncello-cheetah-print-engraved-dog-themed-posh-paws-and-pearls-mahjong-tiles
-- 2026-12-17 · Splash of Color · Poppy in Paradise Chinoiserie Chic American Mahjong Tile Set (tiles) · available · https://splashofcolorco.com/products/poppy-in-paradise-chinoiserie-chic-american-engraved-chic-mahjong-tiles
-- 2026-12-17 · Splash of Color · Splash Of Poppies With Panache Floral Watercolor Mahjong Mat Sleek Surface (mat) · available · https://splashofcolorco.com/products/splash-of-poppies-with-panache-floral-watercolor-mahjong-mat-sleek-surface
 
 ## Stores
 - amahjline.com: ok 37 products
@@ -163,7 +156,7 @@
 - shop.andersruff.com: ok 200 products
 - shop.brewtifully.com: ok 654 products
 - soireeallday.co: not checkable (not Shopify or blocked)
-- splashofcolorco.com: ok 2240 products
+- splashofcolorco.com: ok 2242 products
 - spools.com: ok 101 products
 - sundaymahjong.com: ok 88 products
 - sweetjojomahjong.com: ok 114 products
@@ -174,7 +167,7 @@
 - tigredetartan.com: ok 133 products
 - www.averillmahjong.com: ok 7 products
 - www.bambirdboutique.com: ok 117 products
-- www.bamletsmahjong.com: ok 70 products
+- www.bamletsmahjong.com: ok 69 products
 - www.bespokemahjong.com: ok 325 products
 - www.charlestonmahjongclub.com: ok 75 products
 - www.fait-a-main.com: ok 44 products
