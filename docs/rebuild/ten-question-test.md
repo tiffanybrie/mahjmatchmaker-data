@@ -1,4 +1,4 @@
-# Ten-question test, 2026-12-25 01:26 UTC: 8 of 10 answered from the ledgers
+# Ten-question test, 2026-12-25 14:25 UTC: 8 of 10 answered from the ledgers
 
 1. PASS: Is Averill's code live?
    page live=True, code on page=True, verified December 10, 2026
@@ -15,7 +15,7 @@
 7. PASS: How many unfinished products are older than 24 hours?
    63 unfinished older than 24h
 8. PASS: Can I request indexing right now, and when is the next slot?
-   Indexing slots at Thu Dec 24 8:26PM ET: 10 of 11 in use, 1 free.
+   Indexing slots at Fri Dec 25 9:25AM ET: 2 of 11 in use, 9 free.
 9. PASS: Which scheduled jobs did not produce output today?
    4 of 10 tracked jobs red today
 10. FAIL: What did we earn yesterday, orders and dollars?
