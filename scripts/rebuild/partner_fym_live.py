@@ -22,7 +22,7 @@ ALARM (exit 1; front door line; the sweep makes ONE hq/now item + ONE push, per 
   - the live build, the codes page or the snapshot cannot be read                          -> at once (never a silent pass)
 Owners: set "owner" + "due" on a row of partner-fym-gaps.json (the rebuild session or Main), never in a doc nobody reads.
 Usage: partner_fym_live.py [--no-write] [--html codes.html]"""
-import collections, datetime as dt, html, json, re, subprocess, sys, unicodedata
+import time, collections, datetime as dt, html, json, re, subprocess, sys, unicodedata
 sys.path.insert(0, __import__('os').path.dirname(__import__('os').path.abspath(__file__)))
 import live_fym
 
@@ -40,9 +40,14 @@ _pkg = lambda t: re.sub(r"(with|&|and)\s+(a\s+)?(travel|carrying|storage)\s+(bag
 
 
 def codes_page(a):
-    src = open(a[a.index('--html') + 1]).read() if '--html' in a else subprocess.run(
-        ['curl', '-s', '--max-time', '30', 'https://www.mahjmatchmaker.com/mahjong-discount-codes'], capture_output=True, text=True).stdout
-    m = re.search(r'"@type": "ItemList".*?"itemListElement": (\[.*?\])\}', src, re.S)
+    # Dec 25: one 30 s fetch failed twice in a day ("page not read") while the page was fine: 3 tries, 60 s each.
+    m = None
+    for _try in range(1 if '--html' in a else 3):
+        src = open(a[a.index('--html') + 1]).read() if '--html' in a else subprocess.run(
+            ['curl', '-s', '--max-time', '60', 'https://www.mahjmatchmaker.com/mahjong-discount-codes'], capture_output=True, text=True).stdout
+        m = re.search(r'"@type": "ItemList".*?"itemListElement": (\[.*?\])\}', src, re.S)
+        if m: break
+        time.sleep(10)
     if not m: raise RuntimeError('codes page: no ItemList (page not read)')
     return [x['name'].split(':')[0].strip() for x in json.loads(html.unescape(m.group(1)))]
 
