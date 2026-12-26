@@ -4817,6 +4817,46 @@
    "posted": "2026-12-25",
    "what": "post",
    "summary": "Favorites feed, verified liked"
+  },
+  {
+   "date": "2026-12-26",
+   "brand": "rebecca.illustrated",
+   "post": "https://www.instagram.com/p/DhbABr0pLZx/",
+   "posted": "2026-12-26",
+   "what": "post",
+   "summary": "Favorites feed 2:23pm run, verified liked"
+  },
+  {
+   "date": "2026-12-26",
+   "brand": "nolijunemahjong",
+   "post": "https://www.instagram.com/p/DhaybRNOpgS/",
+   "posted": "2026-12-26",
+   "what": "post",
+   "summary": "Favorites feed 2:23pm run, verified liked"
+  },
+  {
+   "date": "2026-12-26",
+   "brand": "andersruffdesignco",
+   "post": "https://www.instagram.com/p/DhayWieSxFc/",
+   "posted": "2026-12-26",
+   "what": "post",
+   "summary": "Favorites feed 2:23pm run, verified liked"
+  },
+  {
+   "date": "2026-12-26",
+   "brand": "mahjpit.co",
+   "post": "https://www.instagram.com/p/DhavKrSIhnj/",
+   "posted": "2026-12-26",
+   "what": "post",
+   "summary": "Favorites feed 2:23pm run, verified liked"
+  },
+  {
+   "date": "2026-12-26",
+   "brand": "peacelovemahjong",
+   "post": "https://www.instagram.com/p/Dhar4yVTHO3/",
+   "posted": "2026-12-26",
+   "what": "post",
+   "summary": "Favorites feed 2:23pm run, verified liked"
   }
  ],
  "approved": [],
@@ -6638,6 +6678,19 @@
    "method": "Favorites feed, each like verified. No action block (one like needed a retry).",
    "incomplete": "Chrome extension disconnected mid-run (about 10:25 ET) before the Dec 24 afternoon to Dec 25 morning posts and the top two Dec 26 posts (Peace Love Mahjong, I Love Mahj) were confirmed; the tab opened could not be closed. Next run should recheck those.",
    "carry_over": "Dec 17-24 lists still unanswered; Dec 25 runs missing"
+  },
+  {
+   "date": "2026-12-26",
+   "time_et": "14:23",
+   "list_sent": false,
+   "list_items": 0,
+   "likes_done": 5,
+   "format": "Today's list already sent 10:46; no new list (docs/IG-ENGAGEMENT.md). Likes recheck only.",
+   "method": "Favorites feed, each like verified. No action block.",
+   "rechecked": "All Dec 26 posts down to Ohmymahjong 07:00 ET are liked, incl. Peace Love Mahjong and I Love Mahj from the 10:46 gap.",
+   "incomplete": "Dec 25 3:18pm ET and older gap posts still NOT liked: brewtifully (DhYnm5vSnUd), bamletsmahjong (DhYlgZ6TJQq), fait.a.main (DhYiAUWGPLr), maybe more below. Chrome feed stopped loading further and the renderer froze on scripted scrolling, so not pursued. Next run can open those brand profiles directly. Tab closed.",
+   "carry_over": "Dec 17-24 lists still unanswered; Dec 25 runs missing",
+   "new_worth_a_look_not_listed": "Noli June Aquarius Collection reel (opens Jan 20), Mahjong by SI 25% mat sale today 11-11 ET, Peace Love Mahjong After Christmas sale, I Love Mahj final 2026 tournament Sun 12/27"
   }
  ],
  "chrome_closed_notified": "2026-12-20"
