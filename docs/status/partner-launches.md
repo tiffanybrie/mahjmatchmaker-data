@@ -1,12 +1,17 @@
-# Partner launches & restocks (2026-12-25 23:24 UTC)
+# Partner launches & restocks (2026-12-26 14:24 UTC)
 
-## Since last run: 4 to act on
-- **NEW** Splash of Color · Argyle Golf Lover Extended Mahjong Rack Set of 4  Scalloped Magnetic Tile Pushers (rack) · https://splashofcolorco.com/products/argyle-golf-lover-extended-mahjong-rack-set-of-4-scalloped-magnetic-tile-pushers
-- **NEW** Splash of Color · On The Tee Green Argyle Golf Engraved Mahjong Tiles  4 Layer (tiles) · https://splashofcolorco.com/products/on-the-tee-green-argyle-golf-engraved-mahjong-tiles-4-layer
-- **NEW** Splash of Color · The Fairway Social Club Golfer Mahjong Mat Sleek Surface (mat) · https://splashofcolorco.com/products/the-fairway-social-club-golfer-mahjong-mat-sleek-surface
-- **NEW** Splash of Color · Birdie Bam on the Green Golfer Mahjong Mat Sleek Surface (mat) · https://splashofcolorco.com/products/birdie-bam-on-the-green-golfer-mahjong-mat-sleek-surface
+## Since last run: 5 to act on
+- **NEW** YOLO Mahjong · PRE-ORDER : PRISM Collection | 20" Scalloped Acrylic Mahjong Racks – Set of 4 (rack) · https://yolomahjong.com/products/prism-collection-20-scalloped-acrylic-mahjong-racks-set-of-4
+- **NEW** Brewtifully · After Christmas Sale - Suede / Felt texture MAHJ Mat, Made in USA: Holiday & Seasonal Designs (2mm, 31.5" with Black Bag) (mat) · https://shop.brewtifully.com/products/after-christmas-sale-mahj-mat-made-in-usa-holiday-seasonal-designs-2mm-31-5-with-black-bag
+- **NEW** Brewtifully · After Christmas Sale - Suede / Felt texture MAHJ Mat, Made in USA (2mm, 31.5" with Black Bag) (mat) · https://shop.brewtifully.com/products/after-christmas-sale-mahj-mat-made-in-usa-2mm-31-5-with-black-bag
+- **NEW** Brewtifully · After Christmas Sale - Suede / Felt texture MAHJ Mat, Made in USA: Everyday Designs (2mm, 31.5" with Black Bag) (mat) · https://shop.brewtifully.com/products/after-christmas-sale-mahj-mat-made-in-usa-everyday-designs-2mm-31-5-with-black-bag
+- **NEW VARIANT** Brewtifully · Various Designs Silken Rug- Style Mahjong Mat- shipped rolled- Travel Size (travel mat) · Heron on Navy, Heron on Green and Navy · https://shop.brewtifully.com/products/summer-design-silken-rug-style-mahjong-mat-shipped-rolled-travel-size
 
 ## Created/published in the last 7 days (tiles, mats, racks)
+- 2026-12-26 · YOLO Mahjong · PRE-ORDER : PRISM Collection | 20" Scalloped Acrylic Mahjong Racks – Set of 4 (rack) · available · PREORDER/COMING SOON · https://yolomahjong.com/products/prism-collection-20-scalloped-acrylic-mahjong-racks-set-of-4
+- 2026-12-26 · Brewtifully · After Christmas Sale - Suede / Felt texture MAHJ Mat, Made in USA: Holiday & Seasonal Designs (2mm, 31.5" with Black Bag) (mat) · available · https://shop.brewtifully.com/products/after-christmas-sale-mahj-mat-made-in-usa-holiday-seasonal-designs-2mm-31-5-with-black-bag
+- 2026-12-26 · Brewtifully · After Christmas Sale - Suede / Felt texture MAHJ Mat, Made in USA (2mm, 31.5" with Black Bag) (mat) · available · https://shop.brewtifully.com/products/after-christmas-sale-mahj-mat-made-in-usa-2mm-31-5-with-black-bag
+- 2026-12-26 · Brewtifully · After Christmas Sale - Suede / Felt texture MAHJ Mat, Made in USA: Everyday Designs (2mm, 31.5" with Black Bag) (mat) · available · https://shop.brewtifully.com/products/after-christmas-sale-mahj-mat-made-in-usa-everyday-designs-2mm-31-5-with-black-bag
 - 2026-12-25 · Splash of Color · Argyle Golf Lover Extended Mahjong Rack Set of 4  Scalloped Magnetic Tile Pushers (rack) · available · https://splashofcolorco.com/products/argyle-golf-lover-extended-mahjong-rack-set-of-4-scalloped-magnetic-tile-pushers
 - 2026-12-25 · Splash of Color · On The Tee Green Argyle Golf Engraved Mahjong Tiles  4 Layer (tiles) · available · https://splashofcolorco.com/products/on-the-tee-green-argyle-golf-engraved-mahjong-tiles-4-layer
 - 2026-12-25 · Splash of Color · The Fairway Social Club Golfer Mahjong Mat Sleek Surface (mat) · available · https://splashofcolorco.com/products/the-fairway-social-club-golfer-mahjong-mat-sleek-surface
@@ -37,30 +42,30 @@
 - 2026-12-22 · Splash of Color · Opalescent Dreams  Ivory and Gold Stained Glass Chinoiserie Chic Engraved American Mahjong Tiles (tiles) · available · https://splashofcolorco.com/products/opalescent-dreams-ivory-and-gold-stained-glass-chinoiserie-chic-engraved-american-mahjong-tiles
 - 2026-12-22 · Splash of Color · Edgar Allen Poe Gothic Raven Stained Glass 4 Layer Engraved American Mahjong Tiles  Blue  Green (tiles) · available · https://splashofcolorco.com/products/edgar-allen-poe-gothic-raven-stained-glass-4-layer-engraved-american-mahjong-tiles-blue-green
 - 2026-12-22 · Splash of Color · Edgar Allen Poe Gothic Raven Stained Glass Mahjong Mat Sleek Surface (mat) · available · https://splashofcolorco.com/products/edgar-allen-poe-gothic-raven-stained-glass-mahjong-mat-sleek-surface
-- 2026-12-22 · Mahjong by SI · Mahjong by SI™ Flight of the Morning Mahjong Mat | 33″ neoprene | Ready to Ship (mat) · available · https://www.mahjongbysi.com/products/rts-261222-024
-- 2026-12-22 · Mahjong by SI · Happy Holly Days Mahjong Mat | 33″ neoprene | Ready to Ship (mat) · available · https://www.mahjongbysi.com/products/rts-261222-023
-- 2026-12-22 · Mahjong by SI · Mahjong by SI™ Cafe au Lait Tile Mahjong Mat | 33″ neoprene | Ready to Ship (mat) · available · https://www.mahjongbysi.com/products/rts-261222-022
-- 2026-12-22 · Mahjong by SI · Lavender Luck | 33″ neoprene | Ready to Ship (mat) · available · https://www.mahjongbysi.com/products/rts-261222-021
-- 2026-12-22 · Mahjong by SI · Gatsby | 33″ neoprene | Ready to Ship (mat) · available · https://www.mahjongbysi.com/products/rts-261222-020
-- 2026-12-22 · Mahjong by SI · Lucky Dumpling | 33″ neoprene | Ready to Ship (mat) · available · https://www.mahjongbysi.com/products/rts-261222-019
-- 2026-12-22 · Mahjong by SI · Green Bamboo Gardenni | 33″ neoprene | Ready to Ship (mat) · available · https://www.mahjongbysi.com/products/rts-261222-018
-- 2026-12-22 · Mahjong by SI · Apres All Day | 33″ neoprene | Ready to Ship (mat) · available · https://www.mahjongbysi.com/products/rts-261222-017
-- 2026-12-22 · Mahjong by SI · Mahjong by SI™ Wedgwood Whimsy Mahjong Mat | 33″ neoprene | Ready to Ship (mat) · available · https://www.mahjongbysi.com/products/rts-261222-016
-- 2026-12-22 · Mahjong by SI · Mahjong by SI™ Wildflower Waltz Mahjong Mat | 33″ neoprene | Ready to Ship (mat) · available · https://www.mahjongbysi.com/products/rts-261222-015
-- 2026-12-22 · Mahjong by SI · Mahjong by SI™ Imperial Jewel Box Mahjong Mat | 33″ neoprene | Ready to Ship (mat) · available · https://www.mahjongbysi.com/products/rts-261222-014
-- 2026-12-22 · Mahjong by SI · Mahjong by SI™ Wedgwood Whimsy Mahjong Mat | 20″ neoprene | Ready to Ship (mat) · available · https://www.mahjongbysi.com/products/rts-261222-013
-- 2026-12-22 · Mahjong by SI · Mahjong by SI™ Porcelain Princess Mahjong Mat | 33″ faux leather | Ready to Ship (mat) · available · https://www.mahjongbysi.com/products/rts-261222-012
-- 2026-12-22 · Mahjong by SI · Mahjong by SI™ Holiday House Mahjong Mat | 33″ neoprene | Ready to Ship (mat) · available · https://www.mahjongbysi.com/products/rts-261222-011
-- 2026-12-22 · Mahjong by SI · Berry and Bright Mahjong Mat | 33″ neoprene | Ready to Ship (mat) · available · https://www.mahjongbysi.com/products/rts-261222-010
-- 2026-12-22 · Mahjong by SI · Mahjong by SI™ Pretty in Pink Bows Mahjong Mat | 33″ neoprene | Ready to Ship (mat) · available · https://www.mahjongbysi.com/products/rts-261222-009
-- 2026-12-22 · Mahjong by SI · Mahjong by SI™ Leopard Chic Mahjong Mat | 33″ neoprene | Ready to Ship (mat) · available · https://www.mahjongbysi.com/products/rts-261222-008
-- 2026-12-22 · Mahjong by SI · Mahjong by SI™ Seigai Classic Mahjong Mat | 33″ neoprene | Ready to Ship (mat) · available · https://www.mahjongbysi.com/products/rts-261222-007
-- 2026-12-22 · Mahjong by SI · Mahjong by SI™ Safari Social Mahjong Mat | 33″ neoprene | Ready to Ship (mat) · available · https://www.mahjongbysi.com/products/rts-261222-006
-- 2026-12-22 · Mahjong by SI · Mahjong by SI™ The Drawing Room Mahjong Mat | 20″ neoprene | Ready to Ship (mat) · available · https://www.mahjongbysi.com/products/rts-261222-005
-- 2026-12-22 · Mahjong by SI · Dawg Days | 33″ neoprene | Ready to Ship (mat) · available · https://www.mahjongbysi.com/products/rts-261222-004
-- 2026-12-22 · Mahjong by SI · Champ de Lavande | 33″ neoprene | Ready to Ship (mat) · available · https://www.mahjongbysi.com/products/rts-261222-003
-- 2026-12-22 · Mahjong by SI · Electric Meadow | 33″ neoprene | Ready to Ship (mat) · available · https://www.mahjongbysi.com/products/rts-261222-002
-- 2026-12-22 · Mahjong by SI · Petal Party | 33″ neoprene | Ready to Ship (mat) · available · https://www.mahjongbysi.com/products/rts-261222-001
+- 2026-12-22 · Mahjong by SI · Mahjong by SI™ Flight of the Morning Mahjong Mat | 33″ Neoprene | Ready to Ship (mat) · available · https://www.mahjongbysi.com/products/rts-261222-024
+- 2026-12-22 · Mahjong by SI · Happy Holly Days Mahjong Mat | 33″ Neoprene | Ready to Ship (mat) · available · https://www.mahjongbysi.com/products/rts-261222-023
+- 2026-12-22 · Mahjong by SI · Mahjong by SI™ Cafe au Lait Tile Mahjong Mat | 33″ Neoprene | Ready to Ship (mat) · available · https://www.mahjongbysi.com/products/rts-261222-022
+- 2026-12-22 · Mahjong by SI · Lavender Luck Mahjong Mat | 33″ Neoprene | Ready to Ship (mat) · available · https://www.mahjongbysi.com/products/rts-261222-021
+- 2026-12-22 · Mahjong by SI · Gatsby Mahjong Mat | 33″ Neoprene | Ready to Ship (mat) · available · https://www.mahjongbysi.com/products/rts-261222-020
+- 2026-12-22 · Mahjong by SI · Lucky Dumpling Mahjong Mat | 33″ Neoprene | Ready to Ship (mat) · available · https://www.mahjongbysi.com/products/rts-261222-019
+- 2026-12-22 · Mahjong by SI · Green Bamboo Gardenni Mahjong Mat | 33″ Neoprene | Ready to Ship (mat) · available · https://www.mahjongbysi.com/products/rts-261222-018
+- 2026-12-22 · Mahjong by SI · Apres All Day Mahjong Mat | 33″ Neoprene | Ready to Ship (mat) · available · https://www.mahjongbysi.com/products/rts-261222-017
+- 2026-12-22 · Mahjong by SI · Mahjong by SI™ Wedgwood Whimsy Mahjong Mat | 33″ Neoprene | Ready to Ship (mat) · available · https://www.mahjongbysi.com/products/rts-261222-016
+- 2026-12-22 · Mahjong by SI · Mahjong by SI™ Wildflower Waltz Mahjong Mat | 33″ Neoprene | Ready to Ship (mat) · available · https://www.mahjongbysi.com/products/rts-261222-015
+- 2026-12-22 · Mahjong by SI · Mahjong by SI™ Imperial Jewel Box Mahjong Mat | 33″ Neoprene | Ready to Ship (mat) · available · https://www.mahjongbysi.com/products/rts-261222-014
+- 2026-12-22 · Mahjong by SI · Mahjong by SI™ Wedgwood Whimsy Mahjong Mat | 20″ Travel Size Neoprene | Ready to Ship (travel mat) · available · https://www.mahjongbysi.com/products/rts-261222-013
+- 2026-12-22 · Mahjong by SI · Mahjong by SI™ Porcelain Princess Mahjong Mat | 33″ Faux Leather | Ready to Ship (mat) · available · https://www.mahjongbysi.com/products/rts-261222-012
+- 2026-12-22 · Mahjong by SI · Mahjong by SI™ Holiday House Mahjong Mat | 33″ Neoprene | Ready to Ship (mat) · available · https://www.mahjongbysi.com/products/rts-261222-011
+- 2026-12-22 · Mahjong by SI · Berry and Bright Mahjong Mat | 33″ Neoprene | Ready to Ship (mat) · available · https://www.mahjongbysi.com/products/rts-261222-010
+- 2026-12-22 · Mahjong by SI · Mahjong by SI™ Pretty in Pink Bows Mahjong Mat | 33″ Neoprene | Ready to Ship (mat) · available · https://www.mahjongbysi.com/products/rts-261222-009
+- 2026-12-22 · Mahjong by SI · Mahjong by SI™ Leopard Chic Mahjong Mat | 33″ Neoprene | Ready to Ship (mat) · available · https://www.mahjongbysi.com/products/rts-261222-008
+- 2026-12-22 · Mahjong by SI · Mahjong by SI™ Seigai Classic Mahjong Mat | 33″ Neoprene | Ready to Ship (mat) · available · https://www.mahjongbysi.com/products/rts-261222-007
+- 2026-12-22 · Mahjong by SI · Mahjong by SI™ Safari Social Mahjong Mat | 33″ Neoprene | Ready to Ship (mat) · available · https://www.mahjongbysi.com/products/rts-261222-006
+- 2026-12-22 · Mahjong by SI · Mahjong by SI™ The Drawing Room Mahjong Mat | 20″ Travel Size Neoprene | Ready to Ship (travel mat) · available · https://www.mahjongbysi.com/products/rts-261222-005
+- 2026-12-22 · Mahjong by SI · Dawg Days Mahjong Mat | 33″ Neoprene | Ready to Ship (mat) · available · https://www.mahjongbysi.com/products/rts-261222-004
+- 2026-12-22 · Mahjong by SI · Champ de Lavande Mahjong Mat | 33″ Neoprene | Ready to Ship (mat) · available · https://www.mahjongbysi.com/products/rts-261222-003
+- 2026-12-22 · Mahjong by SI · Electric Meadow Mahjong Mat | 33″ Neoprene | Ready to Ship (mat) · available · https://www.mahjongbysi.com/products/rts-261222-002
+- 2026-12-22 · Mahjong by SI · Petal Party Mahjong Mat | 33″ Neoprene | Ready to Ship (mat) · NOT available · https://www.mahjongbysi.com/products/rts-261222-001
 - 2026-12-22 · Mahjong by SI · Year of the Fire Goat (mat) · available · https://www.mahjongbysi.com/products/year-of-the-fire-goat-mahjong-mat
 - 2026-12-22 · Mahjong by SI · Woven Legacy (mat) · available · https://www.mahjongbysi.com/products/woven-legacy-mahjong-mat
 - 2026-12-22 · Mahjong by SI · The Hare Society (mat) · available · https://www.mahjongbysi.com/products/the-hare-society-mahjong-mat
@@ -121,7 +126,7 @@
 - 2026-12-22 · Tala Mahj · Cabana Mahjong Mat - French Blue & Ivory (mat) · available · https://talamahj.com/products/cabana-mahjong-mat-french-blue-ivory
 - 2026-12-21 · Splash of Color · Miami Mahj On Ocean Drive Mahjong Mat Sleek Surface (mat) · available · https://splashofcolorco.com/products/miami-mahj-on-ocean-drive-mahjong-mat-sleek-surface
 - 2026-12-20 · Miss Mahjong · Miss Classic Jade American Mahjong Starter Set (tiles) · available · https://missmahjong.com/products/miss-classic-jade-american-mahjong-starter-set
-- 2026-12-20 · Miss Mahjong · Miss Heirloom American Mahjong Starter Set with Racks (tiles) · available · https://missmahjong.com/products/miss-heirloom-american-mahjong-starter-set-with-racks
+- 2026-12-20 · Miss Mahjong · Miss Heirloom American Mahjong Starter Set with Racks (tiles) · NOT available · https://missmahjong.com/products/miss-heirloom-american-mahjong-starter-set-with-racks
 - 2026-12-20 · Splash of Color · Posh Poodle  American Engraved Dog Themed Mahjong Tiles  4 Layer (tiles) · available · https://splashofcolorco.com/products/posh-poodle-american-engraved-dog-themed-mahjong-tiles-4-layer
 - 2026-12-19 · Let's Mahj On · Girly Bar Cart-Mahjong Mat (mat) · available · https://www.letsmahj-on.com/products/girly-bar-cart-mahjong-mat
 - 2026-12-19 · Let's Be Besties · Blown Glass OHBoN Studios Artist Mahjong Mat (mat) · available · https://letsbebesties.com/products/blown-glass-ohbon-studios-artist-mahjong-mat
@@ -151,7 +156,7 @@
 - peacelovemahjong.com: ok 96 products
 - rebeccaillustrated.com: ok 1031 products
 - shop.andersruff.com: ok 200 products
-- shop.brewtifully.com: ok 654 products
+- shop.brewtifully.com: ok 656 products
 - soireeallday.co: not checkable (not Shopify or blocked)
 - splashofcolorco.com: ok 2250 products
 - spools.com: ok 101 products
@@ -176,4 +181,4 @@
 - www.ohmymahjong.com: ok 242 products
 - www.viroramahjong.com: ok 50 products
 - www.ymimports.com: ok 434 products
-- yolomahjong.com: ok 104 products
+- yolomahjong.com: ok 105 products

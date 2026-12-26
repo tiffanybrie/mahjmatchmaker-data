@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T07:45",
+ "updated": "2026-12-26T09:35",
  "updatedBy": "Release calendar refresh Mon 12/21 (weekly)",
  "rules": {
   "timing": {
@@ -2990,6 +2990,34 @@
    "affiliate": true,
    "priority": 3,
    "contentTiming": "Skip (travel/mini; never matched to full-size mats)."
+  },
+  {
+   "id": "mahjpit-little-weirds-tiles",
+   "brand": "Mahj Pit",
+   "product": "Little Weirds tile set (swirled brown-cream tiles, cactus + vase bams)",
+   "type": "launch",
+   "window": "coming soon, no date; Mahj Pit: more updates in the coming weeks",
+   "status": "coming soon, no date (IG Dec 25 7:26pm ET)",
+   "source": "Mahj Pit IG carousel",
+   "sourceUrl": "https://www.instagram.com/p/DhZEA4klqGD/",
+   "album": false,
+   "affiliate": true,
+   "priority": 2,
+   "contentTiming": "Watch for a date; photos in assets/launches/mahjpit-little-weirds-teaser/."
+  },
+  {
+   "id": "yolo-prism-racks-preorder",
+   "brand": "YOLO Mahjong",
+   "product": "PRISM 20in scalloped acrylic racks (Clear, Azure, Jade), preorder $128, 30% off first 50 sets with PRISM30OFF",
+   "type": "launch",
+   "date": "2026-12-26",
+   "status": "preorder live; ships Feb-Mar 2027",
+   "source": "YOLO store + email Dec 26",
+   "sourceUrl": "https://yolomahjong.com/products/prism-collection-20-scalloped-acrylic-mahjong-racks-set-of-4",
+   "album": false,
+   "affiliate": true,
+   "priority": 3,
+   "contentTiming": "List only."
   }
  ],
  "sources": {

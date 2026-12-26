@@ -488,6 +488,21 @@
  ],
  "coming_soon": [
   {
+   "brand": "Mahj Pit",
+   "partner": true,
+   "new": true,
+   "tag": "tiles",
+   "urgency": "LATER",
+   "found": "2026-12-26T09:30",
+   "what": "A first look at a new tile set, \"Little Weirds\": swirled brown-and-cream tiles with cactus and bamboo-in-a-vase designs. No date yet; Mahj Pit says more updates are coming in the next few weeks.",
+   "url": "https://www.instagram.com/p/DhZEA4klqGD/",
+   "source": "IG carousel Fri 12/25 7:26pm ET",
+   "source_kind": "social",
+   "buy": "https://mahjpit.co",
+   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/mahjpit-little-weirds-teaser/02.jpg",
+   "action": "Teaser images saved to assets/launches/mahjpit-little-weirds-teaser/"
+  },
+  {
    "partner": true,
    "urgency": "LATER",
    "found": "2026-12-25T09:40",
@@ -1362,6 +1377,29 @@
   }
  ],
  "just_dropped": [
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-26T09:30",
+   "date": "2026-12-26",
+   "day": "Sat 12/26",
+   "time": "Preorder open now",
+   "brand": "YOLO Mahjong",
+   "new": true,
+   "tag": "rack",
+   "what": "New PRISM racks: 20in scalloped acrylic, set of 4 with matching pushers and a velvet storage bag, in Clear, Azure and Jade ($128). Preorder open, estimated shipping February to March 2027.",
+   "buy": "https://yolomahjong.com/products/prism-collection-20-scalloped-acrylic-mahjong-racks-set-of-4",
+   "url": "https://yolomahjong.com/products/prism-collection-20-scalloped-acrylic-mahjong-racks-set-of-4",
+   "img": "https://cdn.shopify.com/s/files/1/0742/9613/1723/files/WhatsApp_Image_2026-12-26_at_15.12.16.jpg?v=1798269191",
+   "source": "store + brand email",
+   "source_kind": "store",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "prism-collection-20-scalloped-acrylic-mahjong-racks-set-of-4": "2026-12-26"
+    }
+   }
+  },
   {
    "partner": true,
    "urgency": "NOW",
@@ -8544,6 +8582,44 @@
  ],
  "sales": [
   {
+   "brand": "YOLO Mahjong",
+   "partner": true,
+   "approved": null,
+   "tag": "sale",
+   "nocode": true,
+   "what": "30% off the new PRISM racks with YOLO's own code PRISM30OFF ($89.60 instead of $128), for the first 50 sets across all three colors.",
+   "day": "Sat 12/26",
+   "date": "2026-12-26",
+   "time": "until the first 50 sets are claimed",
+   "found": "2026-12-26T09:30",
+   "urgency": "NOW",
+   "source": "brand email Sat 12/26",
+   "source_kind": "email",
+   "buy": "https://yolomahjong.com/products/prism-collection-20-scalloped-acrylic-mahjong-racks-set-of-4",
+   "url": "https://yolomahjong.com/products/prism-collection-20-scalloped-acrylic-mahjong-racks-set-of-4",
+   "img": "https://cdn.shopify.com/s/files/1/0742/9613/1723/files/WhatsApp_Image_2026-12-26_at_15.12.16.jpg?v=1798269191",
+   "affiliate_terms": "Their own code; stacking with MAHJMATCH not confirmed. Shop through our link."
+  },
+  {
+   "brand": "Brewtifully",
+   "partner": true,
+   "approved": null,
+   "tag": "sale",
+   "nocode": true,
+   "what": "After Christmas Sale: suede-felt mats (31.5in, made in the USA, black bag included) are $50 instead of $85, plus $5 shipping.",
+   "day": "Sat 12/26",
+   "date": "2026-12-26",
+   "time": "now, end date not stated",
+   "found": "2026-12-26T09:30",
+   "urgency": "NOW",
+   "source": "store listings",
+   "source_kind": "store",
+   "buy": "https://shop.brewtifully.com/products/after-christmas-sale-mahj-mat-made-in-usa-2mm-31-5-with-black-bag",
+   "url": "https://shop.brewtifully.com/products/after-christmas-sale-mahj-mat-made-in-usa-2mm-31-5-with-black-bag",
+   "img": "https://cdn.shopify.com/s/files/1/0558/4850/1302/files/6455bb73134074ffb28a746885870687.jpg?v=1788043686",
+   "save_note": "Whether MAHJMATCH works on top of this sale is not confirmed. Shop through our link."
+  },
+  {
    "brand": "Let's Be Besties",
    "partner": true,
    "approved": null,
@@ -10138,7 +10214,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-25T09:45",
+ "updated": "2026-12-26T09:35",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",

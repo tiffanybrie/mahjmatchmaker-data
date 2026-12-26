@@ -1,15 +1,16 @@
 # Mahj Matchmaker release calendar
 
-Updated 2026-12-21T07:45 from brand sites, the Sunday release schedule, brand Instagram feeds (Planoly) and Gmail. Source of truth: `config/release-calendar.json`; regenerate with `python3 scripts/release_calendar/build_md.py`.
+Updated 2026-12-26T09:35 from brand sites, the Sunday release schedule, brand Instagram feeds (Planoly) and Gmail. Source of truth: `config/release-calendar.json`; regenerate with `python3 scripts/release_calendar/build_md.py`.
 
 **Rule (Tiffany, Oct 21):** save restock content for the buying window. Don't spend a set's content before you can buy it; post 1-2 weeks before a dated restock so people pick their mat and have the code ready when it drops.
 
-## Next 8 weeks (Dec 24 - Feb 18)
+## Next 8 weeks (Dec 26 - Feb 20)
 
 | Post window | Brand | Product | Drop date / window | Album | Affiliate | What to post |
 |---|---|---|---|---|---|---|
 | 2026-11-03 | Noli June | FA LA LADIES winter collection: 4 mats (Marlene, Shirley, Ruth, Rochelle; $215) + 4 tablecloths + 4 dice dishes | 2026-11-03 06:00 | no | yes | Partner (Shopify Collabs, MAHJMATCH 10% off $100+). Noli emails creator links 5am CT Tue. Add the 4 mats to FYM/gallery when public (MATCH-INBOX). Swipe book the day listings go public (check config/swipe-books.json first). Sweater Weather $197 -> $215 Tue. |
 | 2026-12-26 to 2026-12-30 | Noli June | Sweater Weather + FA LA LADIES collections (mats, tablecloths, dice dishes) go to the Winter Archive | 2026-12-31 | no | yes | Optional last-chance story with MAHJMATCH Dec 26-30; mats only. Never a feed post. |
+| 2026-12-26 | YOLO Mahjong | PRISM 20in scalloped acrylic racks (Clear, Azure, Jade), preorder $128, 30% off first 50 sets with PRISM30OFF | 2026-12-26 | no | yes | List only. |
 | 2027-01-01 | Bam Bird Boutique | January restocks (Classic Teal & Lavender, East Meets West Tortoise, MCM Navy; Classic Travel = travel, skip) + NEW tile collection + NEW table game | January 2027, no date | no | yes | HOLD. Tease only when Bam Bird dates the restock (email/IG). Restock window only: no content now. |
 | 2027-01-05 to 2027-01-31 | Sunday Mahjong | Sunday Blues tiles | final restock "After the holidays" (schedule Dec 21: est. Jan 5 2027); Dec 14 email says "one more restock in late January, then Sunday Blues retires"; limited, no preorder | Sunday Blues | no | HOLD: no exact date. Sunday Blues is retiring after this run, so the tease angle is "last chance, pick your mat now". Schedule the tease the day Sunday announces the drop date/time (7-10 days out, or same day if closer); launch-day story with the album link. Nothing in Planoly yet. |
 | 2027-01-07 | Peace Love Mahjong | Happy Hour tiles (two colorways) launch party | Thu Jan 7 2027, 6-8pm, The Charleston Club Dallas (members exclusive) | no | yes | DO NOT POST. Hold until PLM announces publicly. |
@@ -111,6 +112,7 @@ Updated 2026-12-21T07:45 from brand sites, the Sunday release schedule, brand In
 | Mahj Pit | Christmas tiles launch (red backs with folk-floral faces + gold-glitter confetti tiles; looks like the Merry Merry Holiday Tiles Limited Edition design, currently sold out on the store) | launch | 2026-11-11 | no | yes | Check store Nov 11; if it's a NEW design (not Merry Merry relisted) treat as a partner launch. Photo: assets/launches/mahjpit-christmas-tiles-teaser/. | [IG @mahjpit.co Oct 30 4:43pm ET (found Nov 5; Mahj Pit affil](https://www.instagram.com/p/DfId2tWPVhq/) |
 | Mahj Pit | Original Confetti tiles restock (Small $395 / Large $495) | restock | 2026-11-11 | no | yes | Restock of existing set; check store Nov 11. | [IG @mahjpit.co Oct 30](https://www.instagram.com/p/DfIeMuMPHrL/) |
 | Mahj Pit | Merry, Merry tiles small restock | tiles | 2026-12-03 | no | yes | record only | [IG post](https://www.instagram.com/p/DggYdEehUVP/) |
+| Mahj Pit | Little Weirds tile set (swirled brown-cream tiles, cactus + vase bams) | launch | coming soon, no date; Mahj Pit: more updates in the coming weeks | no | yes | Watch for a date; photos in assets/launches/mahjpit-little-weirds-teaser/. | [Mahj Pit IG carousel](https://www.instagram.com/p/DhZEA4klqGD/) |
 | Mahj Pit x Tigre de Tartán | Merry Merry Holiday Travel Tiles (very small allotment) | launch | 2026-12-01 | no | yes | record only | [TdT email Mon 11/30](https://tigredetartan.com/products/merry-merry-holiday-travel-tiles-mahj-pit-for-tigre) |
 | Mahj Squad | Mint Nutcracker tile set | tiles | Sun 11/22 3pm ET | no | yes |  | [Mahj Squad IG reel Nov 19](https://www.instagram.com/reel/Df7fG1Sp97V/) |
 | Mahj Tile Haus | Rosemary Beach Tiles + Mat bundle; Coral & Coast Holiday Bundle | launch |  | no | yes | Record only. | [Tile Haus email](https://www.mahjtilehaus.com) |
@@ -227,6 +229,7 @@ Updated 2026-12-21T07:45 from brand sites, the Sunday release schedule, brand In
 | Virora Mahjong | Acrylic racks & pushers (first drop) | launch | Wed Dec 9, 5pm PST | no | yes | Catalog only. | [IG Dec 9](https://www.viroramahjong.com) |
 | Virora Mahjong | Aperisse, Nacrine, Citrelia mats | launch | Wed 12/16 5pm PT | no | yes | Done. | [IG Dec 15](https://www.instagram.com/reel/Dg-hCnjCYNQ/) |
 | Wren Mats | Christmas Village holiday mat (first batch in stock) | restock | LIVE Sun Nov 8 | no | yes | Partner holiday mat, already in FYM: reshare their reel + code MAHJMATCH sticker; HQ needs/launch-wren-christmas-village-nov08. | [Wren IG reel Nov 8 3:31pm ET + store JSON (both sizes availa](https://www.instagram.com/reel/Dffng5YoZQi/) |
+| YOLO Mahjong | PRISM 20in scalloped acrylic racks (Clear, Azure, Jade), preorder $128, 30% off first 50 sets with PRISM30OFF | launch | 2026-12-26 | no | yes | List only. | [YOLO store + email Dec 26](https://yolomahjong.com/products/prism-collection-20-scalloped-acrylic-mahjong-racks-set-of-4) |
 
 ## Content timing rules
 

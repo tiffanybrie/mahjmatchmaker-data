@@ -1,85 +1,194 @@
 {
- "run_at": "2026-12-25T23:24:14+00:00",
+ "run_at": "2026-12-26T14:24:17+00:00",
  "first_run": false,
  "days": 7,
  "events": [
   {
-   "brand": "Splash of Color",
-   "domain": "splashofcolorco.com",
-   "handle": "argyle-golf-lover-extended-mahjong-rack-set-of-4-scalloped-magnetic-tile-pushers",
-   "title": "Argyle Golf Lover Extended Mahjong Rack Set of 4  Scalloped Magnetic Tile Pushers",
-   "kind": "rack",
-   "url": "https://splashofcolorco.com/products/argyle-golf-lover-extended-mahjong-rack-set-of-4-scalloped-magnetic-tile-pushers",
-   "img": "https://cdn.shopify.com/s/files/1/0766/9478/2170/files/1805ec05aac94d43a51b97a9c4f9fec1.jpg?v=1798227005",
-   "album": false,
-   "ev": "new",
-   "avail": true,
-   "pre": false,
-   "reshare": "30 sec: open the brand's IG post about Argyle Golf Lover Extended Mahjong Rack Set of 4  Scalloped Magnetic Tile Pushers → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (Argyle Golf Lover Extended Mahjong Rack Set of 4  Scalloped Magnetic Tile Pushers is new.)"
-  },
-  {
-   "brand": "Splash of Color",
-   "domain": "splashofcolorco.com",
-   "handle": "on-the-tee-green-argyle-golf-engraved-mahjong-tiles-4-layer",
-   "title": "On The Tee Green Argyle Golf Engraved Mahjong Tiles  4 Layer",
+   "brand": "Miss Mahjong",
+   "domain": "missmahjong.com",
+   "handle": "miss-heirloom-american-mahjong-starter-set-with-racks",
+   "title": "Miss Heirloom American Mahjong Starter Set with Racks",
    "kind": "tiles",
-   "url": "https://splashofcolorco.com/products/on-the-tee-green-argyle-golf-engraved-mahjong-tiles-4-layer",
-   "img": "https://cdn.shopify.com/s/files/1/0766/9478/2170/files/1b619a39afb84fc0a2f719be154d1fa2.jpg?v=1798225481",
-   "album": false,
-   "ev": "new",
-   "avail": true,
-   "pre": false,
-   "reshare": "30 sec: open the brand's IG post about On The Tee Green Argyle Golf Engraved Mahjong Tiles  4 Layer → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (On The Tee Green Argyle Golf Engraved Mahjong Tiles  4 Layer is new.)"
-  },
-  {
-   "brand": "Splash of Color",
-   "domain": "splashofcolorco.com",
-   "handle": "the-fairway-social-club-golfer-mahjong-mat-sleek-surface",
-   "title": "The Fairway Social Club Golfer Mahjong Mat Sleek Surface",
-   "kind": "mat",
-   "url": "https://splashofcolorco.com/products/the-fairway-social-club-golfer-mahjong-mat-sleek-surface",
-   "img": "https://cdn.shopify.com/s/files/1/0766/9478/2170/files/Vibrant_Pink_Golf_Mahjong_Tabletop.png?v=1798224898",
-   "album": false,
-   "ev": "new",
-   "avail": true,
-   "pre": false,
-   "reshare": "Log only (this brand's mats are out of FYM)."
-  },
-  {
-   "brand": "Splash of Color",
-   "domain": "splashofcolorco.com",
-   "handle": "birdie-bam-on-the-green-golfer-mahjong-mat-sleek-surface",
-   "title": "Birdie Bam on the Green Golfer Mahjong Mat Sleek Surface",
-   "kind": "mat",
-   "url": "https://splashofcolorco.com/products/birdie-bam-on-the-green-golfer-mahjong-mat-sleek-surface",
-   "img": "https://cdn.shopify.com/s/files/1/0766/9478/2170/files/Preppy_Golf_Bird_Mahjong_Table_Setting.png?v=1798224696",
-   "album": false,
-   "ev": "new",
-   "avail": true,
-   "pre": false,
-   "reshare": "Log only (this brand's mats are out of FYM)."
-  },
-  {
-   "brand": "The Mahjong House",
-   "domain": "themahjonghouse.com",
-   "handle": "deco-olive-red-double-sided-mahjong-mat",
-   "title": "Deco Olive & Red Double-Sided Mahjong Mat",
-   "kind": "mat",
-   "url": "https://themahjonghouse.com/products/deco-olive-red-double-sided-mahjong-mat",
-   "img": "https://cdn.shopify.com/s/files/1/0711/9247/7915/files/DecoOlive_RedDouble-SidedMahjongMat.jpg?v=1771221002",
+   "url": "https://missmahjong.com/products/miss-heirloom-american-mahjong-starter-set-with-racks",
+   "img": "https://cdn.shopify.com/s/files/1/0653/2294/2602/files/Miss-Heirloom-American-Mahjong-Starter-Set_ee135e63-c639-4ddc-8d2a-10f5dfb5615c.jpg?v=1797816077",
    "album": false,
    "ev": "soldout"
+  },
+  {
+   "brand": "Miss Mahjong",
+   "domain": "missmahjong.com",
+   "handle": "scalloped-acrylic-racks",
+   "title": "Clear Acrylic Racks with Scalloped Pusher",
+   "kind": "rack",
+   "url": "https://missmahjong.com/products/scalloped-acrylic-racks",
+   "img": "https://cdn.shopify.com/s/files/1/0653/2294/2602/files/ScallopedAcrylicRacks.png?v=1762451712",
+   "album": false,
+   "ev": "soldout"
+  },
+  {
+   "brand": "Virora Mahjong",
+   "domain": "www.viroramahjong.com",
+   "handle": "yellow-lilacee",
+   "title": "Lilacée Mahjong Tiles",
+   "kind": "tiles",
+   "url": "https://www.viroramahjong.com/products/yellow-lilacee",
+   "img": "https://cdn.shopify.com/s/files/1/0734/6605/2791/files/20260722161042_6228_87.jpg?v=1784707873",
+   "album": false,
+   "ev": "soldout"
+  },
+  {
+   "brand": "YOLO Mahjong",
+   "domain": "yolomahjong.com",
+   "handle": "prism-collection-20-scalloped-acrylic-mahjong-racks-set-of-4",
+   "title": "PRE-ORDER : PRISM Collection | 20\" Scalloped Acrylic Mahjong Racks – Set of 4",
+   "kind": "rack",
+   "url": "https://yolomahjong.com/products/prism-collection-20-scalloped-acrylic-mahjong-racks-set-of-4",
+   "img": "https://cdn.shopify.com/s/files/1/0742/9613/1723/files/WhatsApp_Image_2026-12-26_at_15.12.16.jpg?v=1798269191",
+   "album": false,
+   "ev": "new",
+   "avail": true,
+   "pre": true,
+   "reshare": "30 sec: open the brand's IG post about PRE-ORDER : PRISM Collection | 20\" Scalloped Acrylic Mahjong Racks – Set of 4 → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (PRE-ORDER : PRISM Collection | 20\" Scalloped Acrylic Mahjong Racks – Set of 4 is new.)"
+  },
+  {
+   "brand": "Mahjong by SI",
+   "domain": "www.mahjongbysi.com",
+   "handle": "rts-261222-001",
+   "title": "Petal Party Mahjong Mat | 33″ Neoprene | Ready to Ship",
+   "kind": "mat",
+   "url": "https://www.mahjongbysi.com/products/rts-261222-001",
+   "img": "https://cdn.shopify.com/s/files/1/0688/5182/6771/files/download_28aac0a2-6d50-4f3f-a25b-30e48c6bcc5c.png?v=1796104633",
+   "album": false,
+   "ev": "soldout"
+  },
+  {
+   "brand": "Brewtifully",
+   "domain": "shop.brewtifully.com",
+   "handle": "after-christmas-sale-mahj-mat-made-in-usa-holiday-seasonal-designs-2mm-31-5-with-black-bag",
+   "title": "After Christmas Sale - Suede / Felt texture MAHJ Mat, Made in USA: Holiday & Seasonal Designs (2mm, 31.5\" with Black Bag)",
+   "kind": "mat",
+   "url": "https://shop.brewtifully.com/products/after-christmas-sale-mahj-mat-made-in-usa-holiday-seasonal-designs-2mm-31-5-with-black-bag",
+   "img": "https://cdn.shopify.com/s/files/1/0558/4850/1302/files/432db4e03685eebaab97a20ca22cdc10.jpg?v=1786549517",
+   "album": false,
+   "ev": "new",
+   "avail": true,
+   "pre": false,
+   "reshare": "30 sec: open the brand's IG post about After Christmas Sale - Suede / Felt texture MAHJ Mat, Made in USA: Holiday & Seasonal Designs (2mm, 31.5\" with Black Bag) → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (After Christmas Sale - Suede / Felt texture MAHJ Mat, Made in USA: Holiday & Seasonal Designs (2mm, 31.5\" with Black Bag) is new.)"
+  },
+  {
+   "brand": "Brewtifully",
+   "domain": "shop.brewtifully.com",
+   "handle": "after-christmas-sale-mahj-mat-made-in-usa-2mm-31-5-with-black-bag",
+   "title": "After Christmas Sale - Suede / Felt texture MAHJ Mat, Made in USA (2mm, 31.5\" with Black Bag)",
+   "kind": "mat",
+   "url": "https://shop.brewtifully.com/products/after-christmas-sale-mahj-mat-made-in-usa-2mm-31-5-with-black-bag",
+   "img": "https://cdn.shopify.com/s/files/1/0558/4850/1302/files/6455bb73134074ffb28a746885870687.jpg?v=1788043686",
+   "album": false,
+   "ev": "new",
+   "avail": true,
+   "pre": false,
+   "reshare": "30 sec: open the brand's IG post about After Christmas Sale - Suede / Felt texture MAHJ Mat, Made in USA (2mm, 31.5\" with Black Bag) → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (After Christmas Sale - Suede / Felt texture MAHJ Mat, Made in USA (2mm, 31.5\" with Black Bag) is new.)"
+  },
+  {
+   "brand": "Brewtifully",
+   "domain": "shop.brewtifully.com",
+   "handle": "after-christmas-sale-mahj-mat-made-in-usa-everyday-designs-2mm-31-5-with-black-bag",
+   "title": "After Christmas Sale - Suede / Felt texture MAHJ Mat, Made in USA: Everyday Designs (2mm, 31.5\" with Black Bag)",
+   "kind": "mat",
+   "url": "https://shop.brewtifully.com/products/after-christmas-sale-mahj-mat-made-in-usa-everyday-designs-2mm-31-5-with-black-bag",
+   "img": "https://cdn.shopify.com/s/files/1/0558/4850/1302/files/IMG_1115.jpg?v=1787929473",
+   "album": false,
+   "ev": "new",
+   "avail": true,
+   "pre": false,
+   "reshare": "30 sec: open the brand's IG post about After Christmas Sale - Suede / Felt texture MAHJ Mat, Made in USA: Everyday Designs (2mm, 31.5\" with Black Bag) → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (After Christmas Sale - Suede / Felt texture MAHJ Mat, Made in USA: Everyday Designs (2mm, 31.5\" with Black Bag) is new.)"
+  },
+  {
+   "brand": "Brewtifully",
+   "domain": "shop.brewtifully.com",
+   "handle": "summer-design-silken-rug-style-mahjong-mat-shipped-rolled-travel-size",
+   "title": "Various Designs Silken Rug- Style Mahjong Mat- shipped rolled- Travel Size",
+   "kind": "travel mat",
+   "url": "https://shop.brewtifully.com/products/summer-design-silken-rug-style-mahjong-mat-shipped-rolled-travel-size",
+   "img": "https://cdn.shopify.com/s/files/1/0558/4850/1302/files/IMG_8270_b605fa8c-6dc7-4ee4-9f42-6a9867c3d3ff.png?v=1773431564",
+   "album": false,
+   "ev": "new variant",
+   "variants": [
+    "Heron on Navy",
+    "Heron on Green and Navy"
+   ],
+   "reshare": "30 sec: open the brand's IG post about Various Designs Silken Rug- Style Mahjong Mat- shipped rolled- Travel Size → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (Various Designs Silken Rug- Style Mahjong Mat- shipped rolled- Travel Size is new.)"
   }
  ],
  "recent": [
   {
+   "brand": "YOLO Mahjong",
+   "domain": "yolomahjong.com",
+   "handle": "prism-collection-20-scalloped-acrylic-mahjong-racks-set-of-4",
+   "title": "PRE-ORDER : PRISM Collection | 20\" Scalloped Acrylic Mahjong Racks – Set of 4",
+   "kind": "rack",
+   "url": "https://yolomahjong.com/products/prism-collection-20-scalloped-acrylic-mahjong-racks-set-of-4",
+   "img": "https://cdn.shopify.com/s/files/1/0742/9613/1723/files/WhatsApp_Image_2026-12-26_at_15.12.16.jpg?v=1798269191",
+   "album": false,
+   "ev": "recent",
+   "when": "2026-12-26",
+   "avail": true,
+   "pre": true,
+   "reshare": "30 sec: open the brand's IG post about PRE-ORDER : PRISM Collection | 20\" Scalloped Acrylic Mahjong Racks – Set of 4 → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (PRE-ORDER : PRISM Collection | 20\" Scalloped Acrylic Mahjong Racks – Set of 4 is new.)"
+  },
+  {
+   "brand": "Brewtifully",
+   "domain": "shop.brewtifully.com",
+   "handle": "after-christmas-sale-mahj-mat-made-in-usa-holiday-seasonal-designs-2mm-31-5-with-black-bag",
+   "title": "After Christmas Sale - Suede / Felt texture MAHJ Mat, Made in USA: Holiday & Seasonal Designs (2mm, 31.5\" with Black Bag)",
+   "kind": "mat",
+   "url": "https://shop.brewtifully.com/products/after-christmas-sale-mahj-mat-made-in-usa-holiday-seasonal-designs-2mm-31-5-with-black-bag",
+   "img": "https://cdn.shopify.com/s/files/1/0558/4850/1302/files/432db4e03685eebaab97a20ca22cdc10.jpg?v=1786549517",
+   "album": false,
+   "ev": "recent",
+   "when": "2026-12-26",
+   "avail": true,
+   "pre": false,
+   "reshare": "30 sec: open the brand's IG post about After Christmas Sale - Suede / Felt texture MAHJ Mat, Made in USA: Holiday & Seasonal Designs (2mm, 31.5\" with Black Bag) → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (After Christmas Sale - Suede / Felt texture MAHJ Mat, Made in USA: Holiday & Seasonal Designs (2mm, 31.5\" with Black Bag) is new.)"
+  },
+  {
+   "brand": "Brewtifully",
+   "domain": "shop.brewtifully.com",
+   "handle": "after-christmas-sale-mahj-mat-made-in-usa-2mm-31-5-with-black-bag",
+   "title": "After Christmas Sale - Suede / Felt texture MAHJ Mat, Made in USA (2mm, 31.5\" with Black Bag)",
+   "kind": "mat",
+   "url": "https://shop.brewtifully.com/products/after-christmas-sale-mahj-mat-made-in-usa-2mm-31-5-with-black-bag",
+   "img": "https://cdn.shopify.com/s/files/1/0558/4850/1302/files/6455bb73134074ffb28a746885870687.jpg?v=1788043686",
+   "album": false,
+   "ev": "recent",
+   "when": "2026-12-26",
+   "avail": true,
+   "pre": false,
+   "reshare": "30 sec: open the brand's IG post about After Christmas Sale - Suede / Felt texture MAHJ Mat, Made in USA (2mm, 31.5\" with Black Bag) → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (After Christmas Sale - Suede / Felt texture MAHJ Mat, Made in USA (2mm, 31.5\" with Black Bag) is new.)"
+  },
+  {
+   "brand": "Brewtifully",
+   "domain": "shop.brewtifully.com",
+   "handle": "after-christmas-sale-mahj-mat-made-in-usa-everyday-designs-2mm-31-5-with-black-bag",
+   "title": "After Christmas Sale - Suede / Felt texture MAHJ Mat, Made in USA: Everyday Designs (2mm, 31.5\" with Black Bag)",
+   "kind": "mat",
+   "url": "https://shop.brewtifully.com/products/after-christmas-sale-mahj-mat-made-in-usa-everyday-designs-2mm-31-5-with-black-bag",
+   "img": "https://cdn.shopify.com/s/files/1/0558/4850/1302/files/IMG_1115.jpg?v=1787929473",
+   "album": false,
+   "ev": "recent",
+   "when": "2026-12-26",
+   "avail": true,
+   "pre": false,
+   "reshare": "30 sec: open the brand's IG post about After Christmas Sale - Suede / Felt texture MAHJ Mat, Made in USA: Everyday Designs (2mm, 31.5\" with Black Bag) → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (After Christmas Sale - Suede / Felt texture MAHJ Mat, Made in USA: Everyday Designs (2mm, 31.5\" with Black Bag) is new.)"
+  },
+  {
    "brand": "Splash of Color",
    "domain": "splashofcolorco.com",
    "handle": "argyle-golf-lover-extended-mahjong-rack-set-of-4-scalloped-magnetic-tile-pushers",
    "title": "Argyle Golf Lover Extended Mahjong Rack Set of 4  Scalloped Magnetic Tile Pushers",
    "kind": "rack",
    "url": "https://splashofcolorco.com/products/argyle-golf-lover-extended-mahjong-rack-set-of-4-scalloped-magnetic-tile-pushers",
-   "img": "https://cdn.shopify.com/s/files/1/0766/9478/2170/files/1805ec05aac94d43a51b97a9c4f9fec1.jpg?v=1798227005",
+   "img": "https://cdn.shopify.com/s/files/1/0766/9478/2170/files/1805ec05aac94d43a51b97a9c4f9fec1.jpg?v=1798252446",
    "album": false,
    "ev": "recent",
    "when": "2026-12-25",
@@ -94,7 +203,7 @@
    "title": "On The Tee Green Argyle Golf Engraved Mahjong Tiles  4 Layer",
    "kind": "tiles",
    "url": "https://splashofcolorco.com/products/on-the-tee-green-argyle-golf-engraved-mahjong-tiles-4-layer",
-   "img": "https://cdn.shopify.com/s/files/1/0766/9478/2170/files/1b619a39afb84fc0a2f719be154d1fa2.jpg?v=1798225481",
+   "img": "https://cdn.shopify.com/s/files/1/0766/9478/2170/files/1b619a39afb84fc0a2f719be154d1fa2.jpg?v=1798252445",
    "album": false,
    "ev": "recent",
    "when": "2026-12-25",
@@ -139,7 +248,7 @@
    "title": "Mahjong Golf Tiles, Green Argyle Engraved American Mahjong Tiles  4 Layer",
    "kind": "tiles",
    "url": "https://splashofcolorco.com/products/mahjong-golf-tiles-green-argyle-engraved-american-mahjong-tiles-4-layer",
-   "img": "https://cdn.shopify.com/s/files/1/0766/9478/2170/files/37b7f07444d8a59d5a6d70747659e384.jpg?v=1798208297",
+   "img": "https://cdn.shopify.com/s/files/1/0766/9478/2170/files/37b7f07444d8a59d5a6d70747659e384.jpg?v=1798252445",
    "album": false,
    "ev": "recent",
    "when": "2026-12-25",
@@ -154,7 +263,7 @@
    "title": "Green Cheetah Club Golf Argyle American Engraved  Mahjong Tiles  4 Layer",
    "kind": "tiles",
    "url": "https://splashofcolorco.com/products/green-cheetah-club-golf-argyle-american-engraved-mahjong-tiles-4-layer",
-   "img": "https://cdn.shopify.com/s/files/1/0766/9478/2170/files/f5e297d9e350b7d2f34f73aa9d79d93a.jpg?v=1798206130",
+   "img": "https://cdn.shopify.com/s/files/1/0766/9478/2170/files/f5e297d9e350b7d2f34f73aa9d79d93a.jpg?v=1798252445",
    "album": false,
    "ev": "recent",
    "when": "2026-12-25",
@@ -169,7 +278,7 @@
    "title": "Pink Harlequin Golf Argyle American Engraved Mahjong Tiles  4 Layer",
    "kind": "tiles",
    "url": "https://splashofcolorco.com/products/pink-harlequin-golf-argyle-american-engraved-mahjong-tiles-4-layer",
-   "img": "https://cdn.shopify.com/s/files/1/0766/9478/2170/files/8df8838a62430d1f0b12927c901f026d.jpg?v=1798205590",
+   "img": "https://cdn.shopify.com/s/files/1/0766/9478/2170/files/8df8838a62430d1f0b12927c901f026d.jpg?v=1798252445",
    "album": false,
    "ev": "recent",
    "when": "2026-12-25",
@@ -526,7 +635,7 @@
    "brand": "Mahjong by SI",
    "domain": "www.mahjongbysi.com",
    "handle": "rts-261222-024",
-   "title": "Mahjong by SI™ Flight of the Morning Mahjong Mat | 33″ neoprene | Ready to Ship",
+   "title": "Mahjong by SI™ Flight of the Morning Mahjong Mat | 33″ Neoprene | Ready to Ship",
    "kind": "mat",
    "url": "https://www.mahjongbysi.com/products/rts-261222-024",
    "img": "https://cdn.shopify.com/s/files/1/0688/5182/6771/files/download_3cc9e15b-1ee0-4c8f-a2ac-e80e230b0805.png?v=1788884554",
@@ -535,13 +644,13 @@
    "when": "2026-12-22",
    "avail": true,
    "pre": false,
-   "reshare": "30 sec: open the brand's IG post about Mahjong by SI™ Flight of the Morning Mahjong Mat | 33″ neoprene | Ready to Ship → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (Mahjong by SI™ Flight of the Morning Mahjong Mat | 33″ neoprene | Ready to Ship is new.)"
+   "reshare": "30 sec: open the brand's IG post about Mahjong by SI™ Flight of the Morning Mahjong Mat | 33″ Neoprene | Ready to Ship → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (Mahjong by SI™ Flight of the Morning Mahjong Mat | 33″ Neoprene | Ready to Ship is new.)"
   },
   {
    "brand": "Mahjong by SI",
    "domain": "www.mahjongbysi.com",
    "handle": "rts-261222-023",
-   "title": "Happy Holly Days Mahjong Mat | 33″ neoprene | Ready to Ship",
+   "title": "Happy Holly Days Mahjong Mat | 33″ Neoprene | Ready to Ship",
    "kind": "mat",
    "url": "https://www.mahjongbysi.com/products/rts-261222-023",
    "img": "https://cdn.shopify.com/s/files/1/0688/5182/6771/files/download_9677be00-8910-42d9-934a-779b7ac81b4d.png?v=1792771522",
@@ -550,13 +659,13 @@
    "when": "2026-12-22",
    "avail": true,
    "pre": false,
-   "reshare": "30 sec: open the brand's IG post about Happy Holly Days Mahjong Mat | 33″ neoprene | Ready to Ship → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (Happy Holly Days Mahjong Mat | 33″ neoprene | Ready to Ship is new.)"
+   "reshare": "30 sec: open the brand's IG post about Happy Holly Days Mahjong Mat | 33″ Neoprene | Ready to Ship → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (Happy Holly Days Mahjong Mat | 33″ Neoprene | Ready to Ship is new.)"
   },
   {
    "brand": "Mahjong by SI",
    "domain": "www.mahjongbysi.com",
    "handle": "rts-261222-022",
-   "title": "Mahjong by SI™ Cafe au Lait Tile Mahjong Mat | 33″ neoprene | Ready to Ship",
+   "title": "Mahjong by SI™ Cafe au Lait Tile Mahjong Mat | 33″ Neoprene | Ready to Ship",
    "kind": "mat",
    "url": "https://www.mahjongbysi.com/products/rts-261222-022",
    "img": "https://cdn.shopify.com/s/files/1/0688/5182/6771/files/download_3ab95533-0a97-4fae-a032-e455e16391dd.png?v=1782709482",
@@ -565,13 +674,13 @@
    "when": "2026-12-22",
    "avail": true,
    "pre": false,
-   "reshare": "30 sec: open the brand's IG post about Mahjong by SI™ Cafe au Lait Tile Mahjong Mat | 33″ neoprene | Ready to Ship → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (Mahjong by SI™ Cafe au Lait Tile Mahjong Mat | 33″ neoprene | Ready to Ship is new.)"
+   "reshare": "30 sec: open the brand's IG post about Mahjong by SI™ Cafe au Lait Tile Mahjong Mat | 33″ Neoprene | Ready to Ship → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (Mahjong by SI™ Cafe au Lait Tile Mahjong Mat | 33″ Neoprene | Ready to Ship is new.)"
   },
   {
    "brand": "Mahjong by SI",
    "domain": "www.mahjongbysi.com",
    "handle": "rts-261222-021",
-   "title": "Lavender Luck | 33″ neoprene | Ready to Ship",
+   "title": "Lavender Luck Mahjong Mat | 33″ Neoprene | Ready to Ship",
    "kind": "mat",
    "url": "https://www.mahjongbysi.com/products/rts-261222-021",
    "img": "https://cdn.shopify.com/s/files/1/0688/5182/6771/files/download_f5c0bda1-ae50-49c3-b124-716f4eb7277e.png?v=1791844658",
@@ -580,13 +689,13 @@
    "when": "2026-12-22",
    "avail": true,
    "pre": false,
-   "reshare": "30 sec: open the brand's IG post about Lavender Luck | 33″ neoprene | Ready to Ship → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (Lavender Luck | 33″ neoprene | Ready to Ship is new.)"
+   "reshare": "30 sec: open the brand's IG post about Lavender Luck Mahjong Mat | 33″ Neoprene | Ready to Ship → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (Lavender Luck Mahjong Mat | 33″ Neoprene | Ready to Ship is new.)"
   },
   {
    "brand": "Mahjong by SI",
    "domain": "www.mahjongbysi.com",
    "handle": "rts-261222-020",
-   "title": "Gatsby | 33″ neoprene | Ready to Ship",
+   "title": "Gatsby Mahjong Mat | 33″ Neoprene | Ready to Ship",
    "kind": "mat",
    "url": "https://www.mahjongbysi.com/products/rts-261222-020",
    "img": "https://cdn.shopify.com/s/files/1/0688/5182/6771/files/download_23a09e35-d91d-4977-a186-c6bee5253a29.png?v=1786573720",
@@ -595,13 +704,13 @@
    "when": "2026-12-22",
    "avail": true,
    "pre": false,
-   "reshare": "30 sec: open the brand's IG post about Gatsby | 33″ neoprene | Ready to Ship → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (Gatsby | 33″ neoprene | Ready to Ship is new.)"
+   "reshare": "30 sec: open the brand's IG post about Gatsby Mahjong Mat | 33″ Neoprene | Ready to Ship → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (Gatsby Mahjong Mat | 33″ Neoprene | Ready to Ship is new.)"
   },
   {
    "brand": "Mahjong by SI",
    "domain": "www.mahjongbysi.com",
    "handle": "rts-261222-019",
-   "title": "Lucky Dumpling | 33″ neoprene | Ready to Ship",
+   "title": "Lucky Dumpling Mahjong Mat | 33″ Neoprene | Ready to Ship",
    "kind": "mat",
    "url": "https://www.mahjongbysi.com/products/rts-261222-019",
    "img": "https://cdn.shopify.com/s/files/1/0688/5182/6771/files/download_63a00fa7-448e-47a7-ab55-7d00ea3d851c.png?v=1787590672",
@@ -610,13 +719,13 @@
    "when": "2026-12-22",
    "avail": true,
    "pre": false,
-   "reshare": "30 sec: open the brand's IG post about Lucky Dumpling | 33″ neoprene | Ready to Ship → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (Lucky Dumpling | 33″ neoprene | Ready to Ship is new.)"
+   "reshare": "30 sec: open the brand's IG post about Lucky Dumpling Mahjong Mat | 33″ Neoprene | Ready to Ship → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (Lucky Dumpling Mahjong Mat | 33″ Neoprene | Ready to Ship is new.)"
   },
   {
    "brand": "Mahjong by SI",
    "domain": "www.mahjongbysi.com",
    "handle": "rts-261222-018",
-   "title": "Green Bamboo Gardenni | 33″ neoprene | Ready to Ship",
+   "title": "Green Bamboo Gardenni Mahjong Mat | 33″ Neoprene | Ready to Ship",
    "kind": "mat",
    "url": "https://www.mahjongbysi.com/products/rts-261222-018",
    "img": "https://cdn.shopify.com/s/files/1/0688/5182/6771/files/download_86426252-9f48-41df-88e5-4383f2138c7b.png?v=1786573713",
@@ -625,13 +734,13 @@
    "when": "2026-12-22",
    "avail": true,
    "pre": false,
-   "reshare": "30 sec: open the brand's IG post about Green Bamboo Gardenni | 33″ neoprene | Ready to Ship → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (Green Bamboo Gardenni | 33″ neoprene | Ready to Ship is new.)"
+   "reshare": "30 sec: open the brand's IG post about Green Bamboo Gardenni Mahjong Mat | 33″ Neoprene | Ready to Ship → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (Green Bamboo Gardenni Mahjong Mat | 33″ Neoprene | Ready to Ship is new.)"
   },
   {
    "brand": "Mahjong by SI",
    "domain": "www.mahjongbysi.com",
    "handle": "rts-261222-017",
-   "title": "Apres All Day | 33″ neoprene | Ready to Ship",
+   "title": "Apres All Day Mahjong Mat | 33″ Neoprene | Ready to Ship",
    "kind": "mat",
    "url": "https://www.mahjongbysi.com/products/rts-261222-017",
    "img": "https://cdn.shopify.com/s/files/1/0688/5182/6771/files/download_f65c1aff-0b16-4c0f-a362-d21031d38c7c.png?v=1786945852",
@@ -640,13 +749,13 @@
    "when": "2026-12-22",
    "avail": true,
    "pre": false,
-   "reshare": "30 sec: open the brand's IG post about Apres All Day | 33″ neoprene | Ready to Ship → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (Apres All Day | 33″ neoprene | Ready to Ship is new.)"
+   "reshare": "30 sec: open the brand's IG post about Apres All Day Mahjong Mat | 33″ Neoprene | Ready to Ship → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (Apres All Day Mahjong Mat | 33″ Neoprene | Ready to Ship is new.)"
   },
   {
    "brand": "Mahjong by SI",
    "domain": "www.mahjongbysi.com",
    "handle": "rts-261222-016",
-   "title": "Mahjong by SI™ Wedgwood Whimsy Mahjong Mat | 33″ neoprene | Ready to Ship",
+   "title": "Mahjong by SI™ Wedgwood Whimsy Mahjong Mat | 33″ Neoprene | Ready to Ship",
    "kind": "mat",
    "url": "https://www.mahjongbysi.com/products/rts-261222-016",
    "img": "https://cdn.shopify.com/s/files/1/0688/5182/6771/files/download_619710d2-15af-47da-9718-1f6b6c6e5154.png?v=1782709484",
@@ -655,13 +764,13 @@
    "when": "2026-12-22",
    "avail": true,
    "pre": false,
-   "reshare": "30 sec: open the brand's IG post about Mahjong by SI™ Wedgwood Whimsy Mahjong Mat | 33″ neoprene | Ready to Ship → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (Mahjong by SI™ Wedgwood Whimsy Mahjong Mat | 33″ neoprene | Ready to Ship is new.)"
+   "reshare": "30 sec: open the brand's IG post about Mahjong by SI™ Wedgwood Whimsy Mahjong Mat | 33″ Neoprene | Ready to Ship → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (Mahjong by SI™ Wedgwood Whimsy Mahjong Mat | 33″ Neoprene | Ready to Ship is new.)"
   },
   {
    "brand": "Mahjong by SI",
    "domain": "www.mahjongbysi.com",
    "handle": "rts-261222-015",
-   "title": "Mahjong by SI™ Wildflower Waltz Mahjong Mat | 33″ neoprene | Ready to Ship",
+   "title": "Mahjong by SI™ Wildflower Waltz Mahjong Mat | 33″ Neoprene | Ready to Ship",
    "kind": "mat",
    "url": "https://www.mahjongbysi.com/products/rts-261222-015",
    "img": "https://cdn.shopify.com/s/files/1/0688/5182/6771/files/download_8f526fd0-698d-4b38-b7d9-c2d5b4ca5d32.png?v=1795153431",
@@ -670,13 +779,13 @@
    "when": "2026-12-22",
    "avail": true,
    "pre": false,
-   "reshare": "30 sec: open the brand's IG post about Mahjong by SI™ Wildflower Waltz Mahjong Mat | 33″ neoprene | Ready to Ship → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (Mahjong by SI™ Wildflower Waltz Mahjong Mat | 33″ neoprene | Ready to Ship is new.)"
+   "reshare": "30 sec: open the brand's IG post about Mahjong by SI™ Wildflower Waltz Mahjong Mat | 33″ Neoprene | Ready to Ship → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (Mahjong by SI™ Wildflower Waltz Mahjong Mat | 33″ Neoprene | Ready to Ship is new.)"
   },
   {
    "brand": "Mahjong by SI",
    "domain": "www.mahjongbysi.com",
    "handle": "rts-261222-014",
-   "title": "Mahjong by SI™ Imperial Jewel Box Mahjong Mat | 33″ neoprene | Ready to Ship",
+   "title": "Mahjong by SI™ Imperial Jewel Box Mahjong Mat | 33″ Neoprene | Ready to Ship",
    "kind": "mat",
    "url": "https://www.mahjongbysi.com/products/rts-261222-014",
    "img": "https://cdn.shopify.com/s/files/1/0688/5182/6771/files/download_fa344d77-81df-43d7-9e46-7f7f00e08ab8.png?v=1785517110",
@@ -685,14 +794,14 @@
    "when": "2026-12-22",
    "avail": true,
    "pre": false,
-   "reshare": "30 sec: open the brand's IG post about Mahjong by SI™ Imperial Jewel Box Mahjong Mat | 33″ neoprene | Ready to Ship → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (Mahjong by SI™ Imperial Jewel Box Mahjong Mat | 33″ neoprene | Ready to Ship is new.)"
+   "reshare": "30 sec: open the brand's IG post about Mahjong by SI™ Imperial Jewel Box Mahjong Mat | 33″ Neoprene | Ready to Ship → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (Mahjong by SI™ Imperial Jewel Box Mahjong Mat | 33″ Neoprene | Ready to Ship is new.)"
   },
   {
    "brand": "Mahjong by SI",
    "domain": "www.mahjongbysi.com",
    "handle": "rts-261222-013",
-   "title": "Mahjong by SI™ Wedgwood Whimsy Mahjong Mat | 20″ neoprene | Ready to Ship",
-   "kind": "mat",
+   "title": "Mahjong by SI™ Wedgwood Whimsy Mahjong Mat | 20″ Travel Size Neoprene | Ready to Ship",
+   "kind": "travel mat",
    "url": "https://www.mahjongbysi.com/products/rts-261222-013",
    "img": "https://cdn.shopify.com/s/files/1/0688/5182/6771/files/download_619710d2-15af-47da-9718-1f6b6c6e5154.png?v=1782709484",
    "album": false,
@@ -700,13 +809,13 @@
    "when": "2026-12-22",
    "avail": true,
    "pre": false,
-   "reshare": "30 sec: open the brand's IG post about Mahjong by SI™ Wedgwood Whimsy Mahjong Mat | 20″ neoprene | Ready to Ship → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (Mahjong by SI™ Wedgwood Whimsy Mahjong Mat | 20″ neoprene | Ready to Ship is new.)"
+   "reshare": "30 sec: open the brand's IG post about Mahjong by SI™ Wedgwood Whimsy Mahjong Mat | 20″ Travel Size Neoprene | Ready to Ship → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (Mahjong by SI™ Wedgwood Whimsy Mahjong Mat | 20″ Travel Size Neoprene | Ready to Ship is new.)"
   },
   {
    "brand": "Mahjong by SI",
    "domain": "www.mahjongbysi.com",
    "handle": "rts-261222-012",
-   "title": "Mahjong by SI™ Porcelain Princess Mahjong Mat | 33″ faux leather | Ready to Ship",
+   "title": "Mahjong by SI™ Porcelain Princess Mahjong Mat | 33″ Faux Leather | Ready to Ship",
    "kind": "mat",
    "url": "https://www.mahjongbysi.com/products/rts-261222-012",
    "img": "https://cdn.shopify.com/s/files/1/0688/5182/6771/files/mahjong-mat-porcelain-princess-blue-mahjong-by-si.png?v=1777692294",
@@ -715,13 +824,13 @@
    "when": "2026-12-22",
    "avail": true,
    "pre": false,
-   "reshare": "30 sec: open the brand's IG post about Mahjong by SI™ Porcelain Princess Mahjong Mat | 33″ faux leather | Ready to Ship → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (Mahjong by SI™ Porcelain Princess Mahjong Mat | 33″ faux leather | Ready to Ship is new.)"
+   "reshare": "30 sec: open the brand's IG post about Mahjong by SI™ Porcelain Princess Mahjong Mat | 33″ Faux Leather | Ready to Ship → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (Mahjong by SI™ Porcelain Princess Mahjong Mat | 33″ Faux Leather | Ready to Ship is new.)"
   },
   {
    "brand": "Mahjong by SI",
    "domain": "www.mahjongbysi.com",
    "handle": "rts-261222-011",
-   "title": "Mahjong by SI™ Holiday House Mahjong Mat | 33″ neoprene | Ready to Ship",
+   "title": "Mahjong by SI™ Holiday House Mahjong Mat | 33″ Neoprene | Ready to Ship",
    "kind": "mat",
    "url": "https://www.mahjongbysi.com/products/rts-261222-011",
    "img": "https://cdn.shopify.com/s/files/1/0688/5182/6771/files/download_4bfc7b57-e1cc-4184-bedc-2823c57cb3ca.png?v=1791482527",
@@ -730,13 +839,13 @@
    "when": "2026-12-22",
    "avail": true,
    "pre": false,
-   "reshare": "30 sec: open the brand's IG post about Mahjong by SI™ Holiday House Mahjong Mat | 33″ neoprene | Ready to Ship → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (Mahjong by SI™ Holiday House Mahjong Mat | 33″ neoprene | Ready to Ship is new.)"
+   "reshare": "30 sec: open the brand's IG post about Mahjong by SI™ Holiday House Mahjong Mat | 33″ Neoprene | Ready to Ship → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (Mahjong by SI™ Holiday House Mahjong Mat | 33″ Neoprene | Ready to Ship is new.)"
   },
   {
    "brand": "Mahjong by SI",
    "domain": "www.mahjongbysi.com",
    "handle": "rts-261222-010",
-   "title": "Berry and Bright Mahjong Mat | 33″ neoprene | Ready to Ship",
+   "title": "Berry and Bright Mahjong Mat | 33″ Neoprene | Ready to Ship",
    "kind": "mat",
    "url": "https://www.mahjongbysi.com/products/rts-261222-010",
    "img": "https://cdn.shopify.com/s/files/1/0688/5182/6771/files/download_09c5c1d4-de84-40a0-8d05-f8cd47795213.png?v=1792430388",
@@ -745,13 +854,13 @@
    "when": "2026-12-22",
    "avail": true,
    "pre": false,
-   "reshare": "30 sec: open the brand's IG post about Berry and Bright Mahjong Mat | 33″ neoprene | Ready to Ship → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (Berry and Bright Mahjong Mat | 33″ neoprene | Ready to Ship is new.)"
+   "reshare": "30 sec: open the brand's IG post about Berry and Bright Mahjong Mat | 33″ Neoprene | Ready to Ship → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (Berry and Bright Mahjong Mat | 33″ Neoprene | Ready to Ship is new.)"
   },
   {
    "brand": "Mahjong by SI",
    "domain": "www.mahjongbysi.com",
    "handle": "rts-261222-009",
-   "title": "Mahjong by SI™ Pretty in Pink Bows Mahjong Mat | 33″ neoprene | Ready to Ship",
+   "title": "Mahjong by SI™ Pretty in Pink Bows Mahjong Mat | 33″ Neoprene | Ready to Ship",
    "kind": "mat",
    "url": "https://www.mahjongbysi.com/products/rts-261222-009",
    "img": "https://cdn.shopify.com/s/files/1/0688/5182/6771/files/download_f278f989-d21c-4d35-a9a0-b627f101cf42.png?v=1779767070",
@@ -760,13 +869,13 @@
    "when": "2026-12-22",
    "avail": true,
    "pre": false,
-   "reshare": "30 sec: open the brand's IG post about Mahjong by SI™ Pretty in Pink Bows Mahjong Mat | 33″ neoprene | Ready to Ship → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (Mahjong by SI™ Pretty in Pink Bows Mahjong Mat | 33″ neoprene | Ready to Ship is new.)"
+   "reshare": "30 sec: open the brand's IG post about Mahjong by SI™ Pretty in Pink Bows Mahjong Mat | 33″ Neoprene | Ready to Ship → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (Mahjong by SI™ Pretty in Pink Bows Mahjong Mat | 33″ Neoprene | Ready to Ship is new.)"
   },
   {
    "brand": "Mahjong by SI",
    "domain": "www.mahjongbysi.com",
    "handle": "rts-261222-008",
-   "title": "Mahjong by SI™ Leopard Chic Mahjong Mat | 33″ neoprene | Ready to Ship",
+   "title": "Mahjong by SI™ Leopard Chic Mahjong Mat | 33″ Neoprene | Ready to Ship",
    "kind": "mat",
    "url": "https://www.mahjongbysi.com/products/rts-261222-008",
    "img": "https://cdn.shopify.com/s/files/1/0688/5182/6771/files/mahjong-mat-leopard-chic-red-multi-mahjong-by-si.png?v=1777511140",
@@ -775,13 +884,13 @@
    "when": "2026-12-22",
    "avail": true,
    "pre": false,
-   "reshare": "30 sec: open the brand's IG post about Mahjong by SI™ Leopard Chic Mahjong Mat | 33″ neoprene | Ready to Ship → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (Mahjong by SI™ Leopard Chic Mahjong Mat | 33″ neoprene | Ready to Ship is new.)"
+   "reshare": "30 sec: open the brand's IG post about Mahjong by SI™ Leopard Chic Mahjong Mat | 33″ Neoprene | Ready to Ship → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (Mahjong by SI™ Leopard Chic Mahjong Mat | 33″ Neoprene | Ready to Ship is new.)"
   },
   {
    "brand": "Mahjong by SI",
    "domain": "www.mahjongbysi.com",
    "handle": "rts-261222-007",
-   "title": "Mahjong by SI™ Seigai Classic Mahjong Mat | 33″ neoprene | Ready to Ship",
+   "title": "Mahjong by SI™ Seigai Classic Mahjong Mat | 33″ Neoprene | Ready to Ship",
    "kind": "mat",
    "url": "https://www.mahjongbysi.com/products/rts-261222-007",
    "img": "https://cdn.shopify.com/s/files/1/0688/5182/6771/files/mahjong-mat-seigai-classic-blue-mahjong-by-si.png?v=1778105885",
@@ -790,13 +899,13 @@
    "when": "2026-12-22",
    "avail": true,
    "pre": false,
-   "reshare": "30 sec: open the brand's IG post about Mahjong by SI™ Seigai Classic Mahjong Mat | 33″ neoprene | Ready to Ship → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (Mahjong by SI™ Seigai Classic Mahjong Mat | 33″ neoprene | Ready to Ship is new.)"
+   "reshare": "30 sec: open the brand's IG post about Mahjong by SI™ Seigai Classic Mahjong Mat | 33″ Neoprene | Ready to Ship → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (Mahjong by SI™ Seigai Classic Mahjong Mat | 33″ Neoprene | Ready to Ship is new.)"
   },
   {
    "brand": "Mahjong by SI",
    "domain": "www.mahjongbysi.com",
    "handle": "rts-261222-006",
-   "title": "Mahjong by SI™ Safari Social Mahjong Mat | 33″ neoprene | Ready to Ship",
+   "title": "Mahjong by SI™ Safari Social Mahjong Mat | 33″ Neoprene | Ready to Ship",
    "kind": "mat",
    "url": "https://www.mahjongbysi.com/products/rts-261222-006",
    "img": "https://cdn.shopify.com/s/files/1/0688/5182/6771/files/download_a2b7ec4c-7098-4b00-99aa-39de2d1f1c7c.png?v=1794343350",
@@ -805,14 +914,14 @@
    "when": "2026-12-22",
    "avail": true,
    "pre": false,
-   "reshare": "30 sec: open the brand's IG post about Mahjong by SI™ Safari Social Mahjong Mat | 33″ neoprene | Ready to Ship → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (Mahjong by SI™ Safari Social Mahjong Mat | 33″ neoprene | Ready to Ship is new.)"
+   "reshare": "30 sec: open the brand's IG post about Mahjong by SI™ Safari Social Mahjong Mat | 33″ Neoprene | Ready to Ship → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (Mahjong by SI™ Safari Social Mahjong Mat | 33″ Neoprene | Ready to Ship is new.)"
   },
   {
    "brand": "Mahjong by SI",
    "domain": "www.mahjongbysi.com",
    "handle": "rts-261222-005",
-   "title": "Mahjong by SI™ The Drawing Room Mahjong Mat | 20″ neoprene | Ready to Ship",
-   "kind": "mat",
+   "title": "Mahjong by SI™ The Drawing Room Mahjong Mat | 20″ Travel Size Neoprene | Ready to Ship",
+   "kind": "travel mat",
    "url": "https://www.mahjongbysi.com/products/rts-261222-005",
    "img": "https://cdn.shopify.com/s/files/1/0688/5182/6771/files/download_71f3d97e-a3b6-4b21-875d-0781a3832b06.png?v=1791867143",
    "album": false,
@@ -820,13 +929,13 @@
    "when": "2026-12-22",
    "avail": true,
    "pre": false,
-   "reshare": "30 sec: open the brand's IG post about Mahjong by SI™ The Drawing Room Mahjong Mat | 20″ neoprene | Ready to Ship → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (Mahjong by SI™ The Drawing Room Mahjong Mat | 20″ neoprene | Ready to Ship is new.)"
+   "reshare": "30 sec: open the brand's IG post about Mahjong by SI™ The Drawing Room Mahjong Mat | 20″ Travel Size Neoprene | Ready to Ship → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (Mahjong by SI™ The Drawing Room Mahjong Mat | 20″ Travel Size Neoprene | Ready to Ship is new.)"
   },
   {
    "brand": "Mahjong by SI",
    "domain": "www.mahjongbysi.com",
    "handle": "rts-261222-004",
-   "title": "Dawg Days | 33″ neoprene | Ready to Ship",
+   "title": "Dawg Days Mahjong Mat | 33″ Neoprene | Ready to Ship",
    "kind": "mat",
    "url": "https://www.mahjongbysi.com/products/rts-261222-004",
    "img": "https://cdn.shopify.com/s/files/1/0688/5182/6771/files/download_751cc906-10b0-4018-a106-fcc60cc1b607.png?v=1786722955",
@@ -835,13 +944,13 @@
    "when": "2026-12-22",
    "avail": true,
    "pre": false,
-   "reshare": "30 sec: open the brand's IG post about Dawg Days | 33″ neoprene | Ready to Ship → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (Dawg Days | 33″ neoprene | Ready to Ship is new.)"
+   "reshare": "30 sec: open the brand's IG post about Dawg Days Mahjong Mat | 33″ Neoprene | Ready to Ship → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (Dawg Days Mahjong Mat | 33″ Neoprene | Ready to Ship is new.)"
   },
   {
    "brand": "Mahjong by SI",
    "domain": "www.mahjongbysi.com",
    "handle": "rts-261222-003",
-   "title": "Champ de Lavande | 33″ neoprene | Ready to Ship",
+   "title": "Champ de Lavande Mahjong Mat | 33″ Neoprene | Ready to Ship",
    "kind": "mat",
    "url": "https://www.mahjongbysi.com/products/rts-261222-003",
    "img": "https://cdn.shopify.com/s/files/1/0688/5182/6771/files/download_a1b1cc2c-3a1f-4143-a420-24af24e14252.png?v=1796106356",
@@ -850,13 +959,13 @@
    "when": "2026-12-22",
    "avail": true,
    "pre": false,
-   "reshare": "30 sec: open the brand's IG post about Champ de Lavande | 33″ neoprene | Ready to Ship → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (Champ de Lavande | 33″ neoprene | Ready to Ship is new.)"
+   "reshare": "30 sec: open the brand's IG post about Champ de Lavande Mahjong Mat | 33″ Neoprene | Ready to Ship → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (Champ de Lavande Mahjong Mat | 33″ Neoprene | Ready to Ship is new.)"
   },
   {
    "brand": "Mahjong by SI",
    "domain": "www.mahjongbysi.com",
    "handle": "rts-261222-002",
-   "title": "Electric Meadow | 33″ neoprene | Ready to Ship",
+   "title": "Electric Meadow Mahjong Mat | 33″ Neoprene | Ready to Ship",
    "kind": "mat",
    "url": "https://www.mahjongbysi.com/products/rts-261222-002",
    "img": "https://cdn.shopify.com/s/files/1/0688/5182/6771/files/download_048bfee8-a5e0-4a86-bccb-9ccc8ebd4bec.png?v=1796104629",
@@ -865,22 +974,22 @@
    "when": "2026-12-22",
    "avail": true,
    "pre": false,
-   "reshare": "30 sec: open the brand's IG post about Electric Meadow | 33″ neoprene | Ready to Ship → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (Electric Meadow | 33″ neoprene | Ready to Ship is new.)"
+   "reshare": "30 sec: open the brand's IG post about Electric Meadow Mahjong Mat | 33″ Neoprene | Ready to Ship → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (Electric Meadow Mahjong Mat | 33″ Neoprene | Ready to Ship is new.)"
   },
   {
    "brand": "Mahjong by SI",
    "domain": "www.mahjongbysi.com",
    "handle": "rts-261222-001",
-   "title": "Petal Party | 33″ neoprene | Ready to Ship",
+   "title": "Petal Party Mahjong Mat | 33″ Neoprene | Ready to Ship",
    "kind": "mat",
    "url": "https://www.mahjongbysi.com/products/rts-261222-001",
    "img": "https://cdn.shopify.com/s/files/1/0688/5182/6771/files/download_28aac0a2-6d50-4f3f-a25b-30e48c6bcc5c.png?v=1796104633",
    "album": false,
    "ev": "recent",
    "when": "2026-12-22",
-   "avail": true,
+   "avail": false,
    "pre": false,
-   "reshare": "30 sec: open the brand's IG post about Petal Party | 33″ neoprene | Ready to Ship → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (Petal Party | 33″ neoprene | Ready to Ship is new.)"
+   "reshare": "30 sec: open the brand's IG post about Petal Party Mahjong Mat | 33″ Neoprene | Ready to Ship → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (Petal Party Mahjong Mat | 33″ Neoprene | Ready to Ship is new.)"
   },
   {
    "brand": "Mahjong by SI",
@@ -1793,7 +1902,7 @@
    "album": false,
    "ev": "recent",
    "when": "2026-12-20",
-   "avail": true,
+   "avail": false,
    "pre": false,
    "reshare": "30 sec: open the brand's IG post about Miss Heirloom American Mahjong Starter Set with Racks → paper-plane → Add to story → add @-mention + 'code MAHJMATCH' text + link sticker to the product. (Miss Heirloom American Mahjong Starter Set with Racks is new.)"
   },
@@ -1910,7 +2019,7 @@
   "www.fait-a-main.com": "ok 44 products",
   "soireeallday.co": "not checkable (not Shopify or blocked)",
   "mahjpit.co": "ok 201 products",
-  "yolomahjong.com": "ok 104 products",
+  "yolomahjong.com": "ok 105 products",
   "nolijune.com": "ok 82 products",
   "maisonmahj.com": "ok 45 products",
   "www.middleandmainmahjong.com": "ok 110 products",
@@ -1919,7 +2028,7 @@
   "rebeccaillustrated.com": "ok 1031 products",
   "talamahj.com": "ok 39 products",
   "themahjonghouse.com": "ok 131 products",
-  "shop.brewtifully.com": "ok 654 products",
+  "shop.brewtifully.com": "ok 656 products",
   "spools.com": "ok 101 products",
   "www.averillmahjong.com": "ok 7 products"
  }

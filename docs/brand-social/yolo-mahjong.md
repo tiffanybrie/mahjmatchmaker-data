@@ -1,6 +1,7 @@
 # YOLO Mahjong (@yolomahjong): what they're pushing on Instagram
 Newest first. Read before featuring this brand (FYM-REEL-RULES rule 12). Prune items older than ~6 weeks.
 
+- 2026-12-26: store + email: new PRISM 20in scalloped acrylic racks (Clear/Azure/Jade, $128), preorder, 30% off first 50 sets with their code PRISM30OFF, ships Feb-Mar 2027 (https://yolomahjong.com/products/prism-collection-20-scalloped-acrylic-mahjong-racks-set-of-4).
 - Nov 7 4:59pm ET: reel pairing their Golden Mahjong Racks (champagne gold, scalloped) with a pink crocodile-texture mat, 'A Little Gold, A Pop of Pink' (https://www.instagram.com/reel/DfdM0YYTkJ1/). No new product.
 - Nov 6 6:33pm ET: Journey to the West first allocation FULLY RESERVED; second allocation open for reservations, delivery January 2027 (https://www.instagram.com/p/DfaykcRzwQq/). Also 'Decidophobia' humor reel (DfatZXyzQOi).
 - Nov 5 9:10pm ET: styling reel, Golden Rack + Coastal Pastel Mat with a found vintage set (amber faces, green backs), asks followers to date it (https://www.instagram.com/reel/DfYgFvjzBB8/). #VintageMahjong. No launch.
