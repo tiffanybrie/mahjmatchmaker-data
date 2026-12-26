@@ -3,7 +3,7 @@
 Read from the live site and the live-branch config via `git show`. Fields it cannot read are 'unknown'.
 Run: python3 scripts/rebuild/partner_ledger.py -> docs/rebuild/ledger-partners.{json,md}
 """
-import json, re, sys, datetime as _dt, subprocess, urllib.request, random, datetime, csv, io
+import os, json, re, sys, datetime as _dt, subprocess, urllib.request, random, datetime, csv, io
 BR = 'origin/partner-catalogs-sqsp'; SITE = 'https://www.mahjmatchmaker.com'
 def show(p):
     r = subprocess.run(['git', 'show', f'{BR}:{p}'], capture_output=True, text=True); return r.stdout if r.returncode == 0 else ''
@@ -31,9 +31,7 @@ def norm(s):
     m = re.match(r'([A-Za-z]{3})[a-z]*\.? (\d{1,2}), (20\d\d)', s)
     return _dt.datetime.strptime(f'{m.group(1)} {m.group(2)} {m.group(3)}', '%b %d %Y').date().isoformat() if m else s
 MONTH = r'(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.? \d{1,2}, 20\d\d'
-rows = []
-for s in slugs:
-    code, html = get('/' + s)
+def _late_one(s, code, html):
     name = s.replace('-discount-code', '').replace('-', ' ').title()
     vis = re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', re.sub(r'<script.*?</script>|<style.*?</style>', '', html, flags=re.S)))
     vs = re.findall(r'verified,? (' + MONTH + ')', vis)
@@ -47,6 +45,26 @@ for s in slugs:
                  'verified_present': bool(verified),
                  'last_payout_row': pay.get(name.lower(), 'none on record'),
                  'route': 'see link-routes.json (not joined yet)'})
+rows = []
+# Dec 26: Averill read as "NO" (not live) after three 429s while the page was fine. Pages still rate-limited go to the end of
+# the run for one more try after a pause; if still unread, the previous ledger row is kept, marked as carried.
+_prev = {}
+try: _prev = {r['page']: r for r in (lambda d: d if isinstance(d, list) else d.get('rows', []))(json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '../../docs/rebuild/ledger-partners.json'))))}
+except Exception: pass
+_late = []
+for s in slugs + ['\x00LATE']:
+    if s == '\x00LATE':
+        if not _late: break
+        import time as _t; _t.sleep(45); slugs_late = _late; _late = None
+        for s2 in slugs_late:
+            code, html = get('/' + s2)
+            if code != 200 and ('/' + s2) in _prev:
+                r0 = dict(_prev['/' + s2]); r0['carried'] = f'page answered {code} twice (rate limit); previous reading kept'; rows.append(r0); continue
+            _late_one(s2, code, html)
+        break
+    code, html = get('/' + s)
+    if code in (0, 429) and _late is not None: _late.append(s); continue
+    _late_one(s, code, html)
 for b in pipe:
     if b.get('brand', '').lower() not in [r['brand'].lower() for r in rows]:
         rows.append({'brand': b['brand'], 'page': None, 'page_live_200': False, 'stage': b.get('stage', '')[:140], 'in_pipeline_not_on_hub': True})

@@ -1,4 +1,4 @@
-# Partners vs the LIVE Find Your Mat-ch (1.25.45, 2026-12-25 18:26Z; scripts/rebuild/partner_fym_live.py)
+# Partners vs the LIVE Find Your Mat-ch (1.25.45, 2026-12-26 01:27Z; scripts/rebuild/partner_fym_live.py)
 
 Live = visible in the live build. Store = in stock in the store snapshot (tile sets >= $150, mats, racks; no travel). Missing = in the store, not in the live build at all (shown or hidden). Curated brands follow their rules, so a "missing" count there is the ceiling, not the target.
 
@@ -12,9 +12,9 @@ ALARMS:
 - PARTNER ALARM: Bam Bird Boutique: 1 racks in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
 - PARTNER ALARM: Bespoke Mahjong: 14 tiles in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
 - PARTNER ALARM: Peace Love Mahjong: 7 mats in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
-- PARTNER ALARM: Charleston Mahjong Club: 1 tiles in the store, not in FYM; unowned for 76h (limit 48h).
+- PARTNER ALARM: Charleston Mahjong Club: 1 tiles in the store, not in FYM; unowned for 83h (limit 48h).
 - PARTNER ALARM: Charleston Mahjong Club: 1 mats in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
-- PARTNER ALARM: Tigre de Tartan: 2 mats in the store, not in FYM; unowned for 76h (limit 48h).
+- PARTNER ALARM: Tigre de Tartan: 2 mats in the store, not in FYM; unowned for 83h (limit 48h).
 - PARTNER ALARM: Britt Mills: 2 mats in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
 - PARTNER ALARM: Amanda Toppe: 9 mats in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
 - PARTNER ALARM: Mahj Mood: 5 racks in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
@@ -22,8 +22,8 @@ ALARMS:
 - PARTNER ALARM: Mahj Squad: 1 racks in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
 - PARTNER ALARM: Bird & Bamboo: 2 racks in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
 - PARTNER ALARM: Let's Mahj On: 5 mats in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
-- PARTNER ALARM: Splash of Color: 514 mats in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
-- PARTNER ALARM: Splash of Color: 42 racks in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
+- PARTNER ALARM: Splash of Color: 516 mats in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
+- PARTNER ALARM: Splash of Color: 43 racks in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
 - PARTNER ALARM: Bam! Let's Mahjong: 6 tiles in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
 - PARTNER ALARM: Wren Mats: 1 mats in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
 - PARTNER ALARM: Hip Hip Mahjong: 1 tiles in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
@@ -54,7 +54,7 @@ ALARMS:
 - PARTNER ALARM: Sweet Jojo Mahjong: 1 mats in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
 - PARTNER ALARM: Sweet Jojo Mahjong: 12 racks in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
 - PARTNER ALARM: Bloomjong is a partner and has NOTHING in the live Find Your Mat-ch (shopify; NONE: no job reads this store). No owner yet.
-- PARTNER ALARM: Bloomjong: no job reads the store; unowned for 76h (limit 48h).
+- PARTNER ALARM: Bloomjong: no job reads the store; unowned for 83h (limit 48h).
 
 | Brand | Live tiles / mats / racks | Store tiles / mats / racks | Missing | Platform | Store read by | Flags | Rules |
 |---|---|---|---|---|---|---|---|
@@ -88,7 +88,7 @@ ALARMS:
 | Noli June | 11 / 15 / 0 | 16 / 15 / 3 | 5 / 0 / 3 | Shopify | partner watch (Shopify) | 5 tiles not in FYM; 3 racks not in FYM |  |
 | Oh My Mahjong | 39 / 74 / 12 | 27 / 33 / 9 | 1 / 0 / 0 | Shopify | partner watch (Shopify) | 1 tiles not in FYM |  |
 | Peace Love Mahjong | 9 / 57 / 28 | 0 / 10 / 3 | 0 / 7 / 0 | Shopify | partner watch (Shopify) | 7 mats not in FYM |  |
-| Splash of Color | 0 / 7 / 0 | 92 / 581 / 46 | 0 / 514 / 42 | Shopify | partner watch (Shopify) | 92 tiles excused: Tiffany Nov 11 5:13pm EXECUTIVE DECISION: no Splash of Color tile sets; 514 mats not in FYM (curated: her rules + pace); 42 racks not in FYM (curated: her rules + pace) |  |
+| Splash of Color | 0 / 7 / 0 | 94 / 583 / 47 | 0 / 516 / 43 | Shopify | partner watch (Shopify) | 94 tiles excused: Tiffany Nov 11 5:13pm EXECUTIVE DECISION: no Splash of Color tile sets; 516 mats not in FYM (curated: her rules + pace); 43 racks not in FYM (curated: her rules + pace) |  |
 | Spools | 0 / 5 / 0 | 1 / 19 / 0 | 1 / 15 / 0 | Shopify | partner watch (Shopify) | 1 tiles not in FYM; 15 mats not in FYM |  |
 | Sweet Jojo Mahjong | 30 / 57 / 7 | 27 / 57 / 12 | 0 / 1 / 12 | Shopify | partner watch (Shopify) | 1 mats not in FYM; 12 racks not in FYM |  |
 | The Mahjong Press | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | unknown | NONE: no job reads this store | not in the app, excused: Tiffany Nov 11 1:39pm (ANSWERS l.1390): The Mahjong Press sells mahjong CARDS, n |  |
