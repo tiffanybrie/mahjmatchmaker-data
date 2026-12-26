@@ -1,6 +1,6 @@
 # Mahj Matchmaker release calendar
 
-Updated 2026-12-26T09:35 from brand sites, the Sunday release schedule, brand Instagram feeds (Planoly) and Gmail. Source of truth: `config/release-calendar.json`; regenerate with `python3 scripts/release_calendar/build_md.py`.
+Updated 2026-12-26T13:30 from brand sites, the Sunday release schedule, brand Instagram feeds (Planoly) and Gmail. Source of truth: `config/release-calendar.json`; regenerate with `python3 scripts/release_calendar/build_md.py`.
 
 **Rule (Tiffany, Oct 21):** save restock content for the buying window. Don't spend a set's content before you can buy it; post 1-2 weeks before a dated restock so people pick their mat and have the code ready when it drops.
 
@@ -16,6 +16,7 @@ Updated 2026-12-26T09:35 from brand sites, the Sunday release schedule, brand In
 | 2027-01-07 | Peace Love Mahjong | Happy Hour tiles (two colorways) launch party | Thu Jan 7 2027, 6-8pm, The Charleston Club Dallas (members exclusive) | no | yes | DO NOT POST. Hold until PLM announces publicly. |
 | 2027-01-15 | Sunday Mahjong | Butter tiles (final 250 of 500) | preorder (first 250) closed, ships late Dec/early Jan; final 250 regular release mid to late Jan 2027, no restock | no | no | Album candidate before January (no album yet). |
 | 2027-01-18 to 2027-02-03 | Sunday Mahjong | Nature Walk tiles | larger restock late Jan / early Feb 2027 (schedule Dec 21: est Jan 28); small restocks as sets arrive | Nature Walk | no | HOLD album content; tease 7-10 days before once Sunday dates it (earliest tease ~Jan 18 if Jan 28 holds). |
+| 2027-01-20 | Noli June | Aquarius Collection: 4 new mats + matching tablecloths | 2027-01-20 | no | yes | List only. |
 | 2027-01-25 | Sunday Mahjong | Hummingbird tiles (full size) | preorder deliveries ~Jan 10 2027 (preorders closed); restock late Jan/early Feb 2027 | Hummingbird | no | HOLD album content; tease 7-10 days before once dated. |
 | 2027-01-28 | Sunday Mahjong | Sunday Tiles (unlabeled dragons) | unlabeled dragons: preorders arrive December; restock late Jan/early Feb 2027 (schedule Dec 21 est Jan 28) | Sunday Tile Set | no | HOLD album content; tease once dated. |
 | 2027-02-01 | Mac + Miller Mahjong | The Clubhouse travel tile set | Feb 2027 | no | yes |  |
@@ -158,6 +159,7 @@ Updated 2026-12-26T09:35 from brand sites, the Sunday release schedule, brand In
 | Noli June | Black Friday mat bundles (2 mats $329 to 5 mats $699; free shipping 3+; Postcard Collection out of the Summer Archive until Dec 1) | sale | Sat Nov 21 - Mon Nov 30 | no | yes | HOLD until Sat Nov 21 (brand embargo). Black Friday roundup slot Nov 21-30. | [Noli June affiliate email Nov 15](https://mail.google.com/mail/?authuser=mahjmatchmaker@gmail.com#all/1a1dff6f6c608b9f) |
 | Noli June | 39th Collection: 2 mats + 2 tablecloths | mat | 2026-12-07 | no | yes | record only | [IG reel Dec 3](https://www.instagram.com/reel/DgfpldCTL8Q/) |
 | Noli June | Sweater Weather + FA LA LADIES collections (mats, tablecloths, dice dishes) go to the Winter Archive | sale | 2026-12-31 | no | yes | Optional last-chance story with MAHJMATCH Dec 26-30; mats only. Never a feed post. | [Noli June email Dec 14 "The cozy girls are packing up"](https://nolijune.com) |
+| Noli June | Aquarius Collection: 4 new mats + matching tablecloths | launch | 2027-01-20 | no | yes | List only. | [Noli June affiliate email Dec 26](https://nolijune.com) |
 | Oh My Mahjong | Southern Sparrow Shufflers (restock) | restock | 2026-10-20 | no | yes | Accessory: optional story mention with MAHJMATCH through Planoly. | [OMM customer email](https://ohmymahjong.com/products/southern-sparrow-shufflers) |
 | Oh My Mahjong | Papaya Spritz tiles + Vivienne mat | launch | 2026-10-21 10:00 | Papaya Spritz (live) | yes | In progress (launch-papaya-spritz needs doc). Follow-up 'still in stock' post Oct 23-24. | [OMM IG Oct 21 + email Oct 20](https://www.instagram.com/p/DewQIDREXg1/) |
 | Oh My Mahjong | Moving sale | sale | Mentors Oct 27; public Wed Oct 28 10am CT; ends Sun Nov 1 | no | yes | Good window to push OMM album sets that are in stock (20% commission ends Nov 25). | HQ (mentor group) |

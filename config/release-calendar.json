@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T09:35",
+ "updated": "2026-12-26T13:30",
  "updatedBy": "Release calendar refresh Mon 12/21 (weekly)",
  "rules": {
   "timing": {
@@ -3014,6 +3014,20 @@
    "status": "preorder live; ships Feb-Mar 2027",
    "source": "YOLO store + email Dec 26",
    "sourceUrl": "https://yolomahjong.com/products/prism-collection-20-scalloped-acrylic-mahjong-racks-set-of-4",
+   "album": false,
+   "affiliate": true,
+   "priority": 3,
+   "contentTiming": "List only."
+  },
+  {
+   "id": "noli-june-aquarius-collection",
+   "brand": "Noli June",
+   "product": "Aquarius Collection: 4 new mats + matching tablecloths",
+   "type": "launch",
+   "date": "2027-01-20",
+   "status": "coming soon; affiliates early access Tue 1/5, early access list Tue 1/19, everyone Wed 1/20 6am CT",
+   "source": "Noli June affiliate email Dec 26",
+   "sourceUrl": "https://nolijune.com",
    "album": false,
    "affiliate": true,
    "priority": 3,

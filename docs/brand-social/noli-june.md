@@ -1,6 +1,7 @@
 # Noli June (@nolijunemahjong): what they're pushing on Instagram
 Newest first. Read before featuring this brand (FYM-REEL-RULES rule 12). Prune items older than ~6 weeks. Partner since Oct 30 (Shopify Collabs; MAHJMATCH = 10% off "Affiliate Eligible" collections, $100 minimum).
 
+- 2026-12-26 (1:23pm watch): affiliate email 'Buckle up. It's coming.': the Aquarius Collection is four new mats, each with a matching tablecloth. Affiliates early access Tue 1/5 (private page + code by email), early access list shops Tue 1/19, opens to everyone Wed 1/20 6am CT. Designs not shown yet (one mat is named for a woman who wore feathers to the supermarket).
 - 2026-12-04 (6:30pm watch): affiliate email 'Something is coming': the 39th Collection (two new mats, each with a coordinating tablecloth) drops this week. Early access link, passcode and a 25% affiliate code arrive Sunday morning 12/6; comment 39 on a post to join the list. Photo embargoed until launch. https://www.instagram.com/reel/DgfpldCTL8Q/
 - 2026-11-10 (6:35pm watch): Sue Adores a Scallop table now taking orders; Fa La Ladies winter mats pushed as gifts https://www.instagram.com/reel/DfkkSTiTCNW/
 - Nov 9 7:59pm ET IG carousel: Nine Pines mahjong retreat recap (Tiles & Tonic, Ordinary Hero charity); 'Drop TUESDAY below for 10% off' (same as our code; minor, not listed).
