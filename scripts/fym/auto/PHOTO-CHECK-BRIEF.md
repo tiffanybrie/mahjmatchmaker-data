@@ -33,6 +33,9 @@ Write ONE file per sheet: /tmp/fymauto/decisions/sNN.json = {"<id>": {...}, ...}
   MATS (Dec 23-24 QA holds, so a run cannot miss them): a mat 24 inches or smaller, in any form (20″, 20", 20-inch, 24 in), is a
   mini: pull it. A mat whose only photos are angled table / lifestyle shots (no flat top-down view of the whole mat) is pulled
   ("lifestyle shot only; no flat top-down photo"); pass with "cls" "C" only when the mat is flat and whole but small in the frame.
+  "Slightly angled" is angled: a mat filling the frame at any visible angle on a styled table is a pull, not C (Dec 26 QA hold:
+  two Splash of Color golf mats passed as "C, slight angle"; that store shoots every mat this way, and QA 1.25.42 pulled four).
+  A top-down mat inside an ad graphic with text around it is not a flat photo either.
   SAME ARTWORK: two listings of one design (two sizes, two thicknesses, square vs round, two names) pass ONCE: the earlier listing
   passes, the other is pulled with "same artwork as <name>". A different COLOURWAY of a design is NOT the same artwork: both pass.
   A tile set whose only real photo is a single tile, or a "coming soon" graphic, is pulled.

@@ -16,7 +16,9 @@ how the app looks or works. A change to the app's look or behaviour is not this 
    against the app (plus the open rows of config/new-products-ledger.json and config/fym-pending-queue.json), applies the hold rules
    (rules.json; products held by the big-brand cap or pulled last run come back from config/fym-auto-carry.json, which build.py
    keeps), downloads up to 8 photos per product (every photo is looked at before a pull) and draws /tmp/fymauto/sheets/NN.jpg.
-2. PHOTO CHECK, by eye (docs/FYM-PHOTO-PROTOCOL.md). Split /tmp/fymauto/sheets/NN.jpg into groups of about 9 sheets and start one
+2. PHOTO CHECK, by eye (docs/FYM-PHOTO-PROTOCOL.md). FIRST run `python3 scripts/fym/auto/merge_decisions.py --need`: products whose
+   photos are unchanged since an earlier check get that decision from config/fym-auto-decision-cache.json (Dec 26: the same ~26
+   held-back products were re-checked daily); give checkers only the ids it lists, by sheet. Split those sheets into groups of about 9 and start one
    general-purpose subagent per group, all in one message (parallel). Each subagent's prompt: "Read
    /tmp/fymrepo/scripts/fym/auto/PHOTO-CHECK-BRIEF.md and follow it for sheets NN..MM." Each writes /tmp/fymauto/decisions/sNN.json.
    Then `python3 scripts/fym/auto/merge_decisions.py` writes /tmp/fymauto/decisions.json and lists any candidate without a decision;
