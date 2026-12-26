@@ -73,7 +73,11 @@ def never_indexed(branch="origin/live"):
             r = subprocess.run(["git","-C",str(R),"show",f"{branch}:{f}"],capture_output=True)
             if r.returncode: return [f"ALARM never-indexed check could not run: {f} missing on {branch}"]
             os.makedirs(os.path.join(td, os.path.dirname(f)), exist_ok=True); open(os.path.join(td, f),"wb").write(r.stdout)
-        r = subprocess.run(["python3", os.path.join(td, files[0])],capture_output=True,text=True,timeout=90)
+        for _try in range(3):   # Dec 26: the sitemap read hit 429 (Squarespace rate limit) and the sweep reported a crash; wait and retry
+            r = subprocess.run(["python3", os.path.join(td, files[0])],capture_output=True,text=True,timeout=90)
+            if "429" not in (r.stderr or "") + r.stdout[-300:]: break
+            import time; time.sleep(30 * (_try + 1))
+        if "429" in (r.stderr or "") + r.stdout[-300:]: return ["never-indexed check not run: the site rate-limited it (429) three times; next sweep retries (not an alarm)"]
     out = [x.strip() for x in r.stdout.splitlines() if x.startswith("NEVER SENT TO GOOGLE")]
     if r.returncode and not out and "alarm" not in r.stdout: return [f"ALARM never-indexed check failed to run: {(r.stderr or r.stdout).strip()[-200:]}"]
     return [f"ALARM (owner: indexing sitting, Claude-clearable): {x}" for x in out]

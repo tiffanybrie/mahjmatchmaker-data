@@ -1,7 +1,7 @@
-# Ten-question test, 2026-12-26 01:27 UTC: 8 of 10 answered from the ledgers
+# Ten-question test, 2026-12-26 14:28 UTC: 8 of 10 answered from the ledgers
 
 1. PASS: Is Averill's code live?
-   page live=False, code on page=unknown, verified None
+   page live=True, code on page=True, verified December 10, 2026
 2. FAIL: What is left on Beaumont?
    not done: album_opens_set_in_fym, social_approved_by_her, carousel_posted_planoly, carousel_story_posted_planoly, middle_card_posted_planoly, reel_in_hq_social, fb_group_public_post, email_sent | NOT VERIFIED (no reader, ask Main): match_cards_final, profile_cards_final, ordered_by_her, social_drafts_on_review_card, launch_date_set_by_her
 3. PASS: Who has not been paid for October?
@@ -9,13 +9,13 @@
 4. PASS: Which code pages were last verified more than 7 days ago?
    45 pages verified more than 7 days ago: Amahj, Amanda Toppe, Anders Ruff, Averill Mahjong, Bam Bird Boutique, Bam Lets Mahjong, Bespoke Mahjong, Bird And Bamboo...
 5. PASS: Which live code pages are missing the FAQ date?
-   1 live pages without a FAQ date: Averill Mahjong
+   0 live pages without a FAQ date: 
 6. PASS: Which albums are due or live but failing the launch gate?
    FAIL Beaumont: LAUNCHED SILENTLY, page live but launch_date_set_by_her not done (ALBUM-STEPS.md); FAIL Beaumont: LAUNCHED SILENTLY, page live but social_approved_by_her not done (ALBUM-STEPS.md); FAIL Beaumont: album_opens_set_in_fym = NO; FAIL Beaumont: social_approved_by_her = NO; FAIL Beaumont: carousel_posted_planoly = NO; FAIL Beaumont: carousel_story_posted_planoly = NO; FAIL Beaumont: middle_card_posted_planoly = NO; FAIL Beaumont: reel_in_hq_social = NO; FAIL Beaumont: fb_group_public_post = NO; FAIL Beaumont: email_sent = NO; FAIL Deco (Indigo): LAUNCHED SILENTLY, page live but launch_date_set_by_her not done (ALBUM-STEPS.md); FAIL Deco (Indigo): LAUNCHED SILENTLY, page live but social_approved_by_her not done (ALBUM-STEPS.md); FAIL Deco (Indigo): album_opens_set_in_fym = NO; FAIL Deco (Lagoon): LAUNCHED SILENTLY, page live but launch_date_set_by_her not done (ALBUM-STEPS.md); FAIL Deco (Lagoon): LAUNCHED SILENTLY, page live but social_approved_by_her not done (ALBUM-STEPS.md); FAIL Deco (Lagoon): album_opens_set_in_fym = NO; FAIL Deco (Mulberry): LAUNCHED SILENTLY, page live but launch_date_set_by_her not done (ALBUM-STEPS.md); FAIL Deco (Mulberry): LAUNCHED SILENTLY, page live but social_approved_by_her not done (ALBUM-STEPS.md); FAIL Deco (Mulberry): album_opens_set_in_fym = NO; FAIL juniper: LAUNCHED SILENTLY, page live but launch_date_set_by_her not done (ALBUM-STEPS.md); FAIL juniper: LAUNCHED SILENTLY, page live but social_approved_by_her not done (ALBUM-STEPS.md); FAIL juniper: album_opens_set_in_fym = NO; FAIL Oasis: LAUNCHED SILENTLY, page live but launch_date_set_by_her not done (ALBUM-STEPS.md); FAIL Oasis: LAUNCHED SILENTLY, page live but social_approved_by_her not done (ALBUM-STEPS.md); FAIL Oasis: review_on_hq_albums = NO; FAIL Oasis: album_opens_set_in_fym = NO; FAIL Sadie Jane: LAUNCHED SILENTLY, page live but launch_date_set_by_her not done (ALBUM-STEPS.md); FAIL Sadie Jane: LAUNCHED SILENTLY, page live but social_approved_by_her not done (ALBUM-STEPS.md); FAIL Sadie Jane: album_opens_set_in_fym = NO; FAIL Sunset: CAROUSEL MISSING, album page is live without her dating-profile carousel; FAIL Sunset: LAUNCHED SILENTLY, page live but launch_date_set_by_her not done (ALBUM-STEPS.md); FAIL Sunset: LAUNCHED SILENTLY, page live but social_approved_by_her not done (ALBUM-STEPS.md); FAIL Sunset: album_opens_set_in_fym = NO; FAIL Year of the Goat: LAUNCHED SILENTLY, page live but launch_date_set_by_her not done (ALBUM-STEPS.md); FAIL Year of the Goat: LAUNCHED SILENTLY, page live but social_approved_by_her not done (ALBUM-STEPS.md); FAIL Year of the Goat: album_opens_set_in_fym = NO
 7. PASS: How many unfinished products are older than 24 hours?
    63 unfinished older than 24h
 8. PASS: Can I request indexing right now, and when is the next slot?
-   Indexing slots at Fri Dec 25 8:26PM ET: 0 of 11 in use, 11 free.
+   Indexing slots at Sat Dec 26 9:28AM ET: 0 of 11 in use, 11 free.
 9. PASS: Which scheduled jobs did not produce output today?
    3 of 10 tracked jobs red today
 10. FAIL: What did we earn yesterday, orders and dollars?
