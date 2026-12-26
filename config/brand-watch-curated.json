@@ -1397,6 +1397,65 @@
   {
    "partner": true,
    "urgency": "NOW",
+   "found": "2026-12-26T18:24",
+   "date": "2026-12-26",
+   "day": "Sat 12/26",
+   "time": "LIVE now",
+   "brand": "Let's Be Besties",
+   "what": "New on their site: Painted Plumes Mat.",
+   "tag": "mat",
+   "new": true,
+   "buy": "https://letsbebesties.com/products/painted-plumes-mahjong-mat",
+   "url": "https://letsbebesties.com/products/painted-plumes-mahjong-mat",
+   "img": "https://cdn.shopify.com/s/files/1/0717/6178/9088/files/Painted_Plumes_small_file.png?v=1798325182",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "brand_watch_autoadd (store read, no judgement step)",
+   "handles": [
+    "painted-plumes-mahjong-mat"
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "painted-plumes-mahjong-mat": "2026-12-26"
+    }
+   }
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-26T18:30",
+   "date": "2026-12-26",
+   "day": "Sat 12/26",
+   "time": "LIVE now",
+   "brand": "Brewtifully",
+   "what": "Six new mats are on their site: Sweet Valentine, Dear Valentine, Sugar Cookie Valentine, Flourish, Year of the Fire Goat and Woodlands Lore. Listed Sat 12/26 between 1:39 and 2:21 PM ET.",
+   "tag": "mat",
+   "new": true,
+   "buy": "https://shop.brewtifully.com/products/sweet-valentine-mahjong-mat",
+   "url": "https://shop.brewtifully.com/products/sweet-valentine-mahjong-mat",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "partner watch Sat 12/26 6:23pm (created/published dates checked on store JSON)",
+   "handles": [
+    "sweet-valentine-mahjong-mat",
+    "dear-valentine-mahjong-mat",
+    "sugar-cookie-valentine-mahjong-mat",
+    "flourish-mahjong-mat",
+    "year-of-the-fire-goat-mahjong-mat",
+    "woodlands-lore-mahjong-mat"
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "sweet-valentine-mahjong-mat": "2026-12-26",
+     "woodlands-lore-mahjong-mat": "2026-12-26"
+    }
+   }
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
    "found": "2026-12-26T09:30",
    "date": "2026-12-26",
    "day": "Sat 12/26",
@@ -10265,7 +10324,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-26T13:30",
+ "updated": "2026-12-26T18:30",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
