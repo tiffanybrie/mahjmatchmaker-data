@@ -98,7 +98,7 @@ Sources: HQ aioCloud saved checks Dec 10-27 (121 "oh my mahjong discount code" c
 | Dec 22 6:48pm (Dec 18 page restored) | 0 of 5 next day |
 | Dec 24 2:45am (short page) | 0 of 6 that day |
 | Dec 24 4:06pm (long page) | 4 of 4 that evening, 2 of 2 Dec 26 morning, then 0 of 3 |
-| Dec 27 11:02am (served from about 1:34pm) | 0 of 1 so far (2:28pm) |
+| Dec 27 11:02am (served from about 1:34pm) | 0 of 2 (2:28pm, 3:28pm); the 5:28pm check DID NOT RUN (her laptop asleep: not checked, not a miss) |
 - So a same-day date has been followed by 4 of 4 and by 0 of 9: the date alone does not decide it. TONIGHT'S COMPARISON (6:40pm wake): the 3:28, 5:28 and 6:28pm checks against the Dec 17 and Dec 24 first evenings.
 
 ## Added 2:53-3:01pm: her question "why don't I show up for MY pages and posts???", her SimplyCodes choice, Wethrift's own words
@@ -124,3 +124,22 @@ Sources: HQ aioCloud saved checks Dec 10-27 (121 "oh my mahjong discount code" c
 - What verifies a code now (their Help Center): automated cart checks, shopper feedback on shown codes, and real checkouts seen by their desktop extension. Submissions: public multi-use codes only, no login. A code in the queue waits on its first cart check.
 - The door that is open: the Help Center feedback form ("routes your note directly to our product and verification team"): a topic choice and a details box are required, the email box is optional, no account. A second box on that page is a support chat behind a Cloudflare robot check: not touched.
 - PROPOSED TO HER (needs her yes on the exact words; nothing sent): one note through that form, no email address, asking them to run the cart check on MAHJMATCH and naming what the code does not cover so their test picks an eligible item.
+
+## Added 6:00-6:10pm: every stretch between Google's reads, counted (saved checks, "oh my mahjong discount code" only)
+| stretch | page Google held | checks | named | on page 1 |
+|---|---|---|---|---|
+| Dec 10 - Dec 14 11am | read Dec 7 | 32 | 24 | 18 |
+| Dec 14 11am - Dec 17 3:44pm | Dec 14 edit | 22 | 5 | 2 |
+| Dec 17 3:44pm - Dec 19 12:52pm | Dec 17 page | 17 | 17 | 17 |
+| Dec 19 12:52pm - Dec 20 11:07pm | Dec 19 edit | 13 | 9 | 0 |
+| Dec 20 11:07pm - Dec 21 11:53pm | Dec 20 edit | 9 | 0 | 0 |
+| Dec 21 11:53pm - Dec 22 6:48pm | Dec 21 edit | 8 | 0 | 0 |
+| Dec 22 6:48pm - Dec 24 2:45am | Dec 18 page restored | 5 | 0 | 0 |
+| Dec 24 2:45am - Dec 24 4:06pm | Dec 7 page restored | 6 | 0 | 0 |
+| Dec 24 4:06pm - Dec 26 1pm | "Thursday version" (Dec 24 afternoon), date 0-2 days old | 6 | 6 | 0 |
+| Dec 26 1pm - Dec 27 1:34pm | same page, date 2-3 days old (the Dec 26 re-date was missed: laptop at the Apple store) | 7 | 0 | 0 |
+| Dec 27 1:34pm - 6pm | today's new layout, same-day date | 2 | 0 | 0 |
+- Since Dec 20 the Thursday version with a date under two days old is the ONLY state in which the checker named MAHJMATCH (6 of 6). It lapsed when the date passed two days. Today the page got a new design instead of a new date; the new design is 0 of 2 in the checker and 1 of about 10 in her own looks, against 5 of 13 this morning on the Thursday version with a three-day-old date.
+- The Dec 7 page, which was named in 24 of 32 checks Dec 10-14, scored 0 of 6 when restored on Dec 24: the same page stopped working after Google's mid-December change.
+- MAIN'S RECOMMENDATION TO HER (6:10pm, needs her yes and her laptop): put the Thursday version back with today's date (file site/livepatch/omm-dec17-fresh/apply-dec24-v2.html), then freeze the design and re-date every two days per her Dec 18 rule. Stop rule: if it is not named by midday the day after Google reads it, the page is not the problem and the page is left alone.
+- 3:28pm check (aioCloud/2026-12-27-b6): not named; "MOTM10 (recently surfaced)" first of 14; sources Oh My Mahjong +5, Simply Mahj +4; our listing 3rd on page 2 with the December 27 preview. 5:28pm: no batch saved by 6:00pm; Claude in Chrome answered "not connected" at 5:59pm and her 5:56pm message came from her phone.
