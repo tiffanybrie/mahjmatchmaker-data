@@ -10253,6 +10253,41 @@
    "nocode": true,
    "hidden": true,
    "hidden_reason": "ended Sat 12/26 11pm ET (daily roll 2026-12-27)"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-27T13:30",
+   "date": "2026-12-27",
+   "day": "Sun 12/27",
+   "time": "Live now; end date not stated",
+   "brand": "Britt Mills",
+   "tag": "sale",
+   "what": "40% off select neoprene mahjong mats. The brand's email does not say which designs or when it ends.",
+   "source": "brand email Sun 12/27",
+   "source_kind": "email",
+   "source_link": "https://brittmillsdesign.com/collections/mahjong-mats",
+   "buy": "https://brittmillsdesign.com/collections/mahjong-mats",
+   "nocode": true,
+   "approved": null
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-27T13:30",
+   "date": "2026-12-27",
+   "day": "Sun 12/27",
+   "time": "Through Thu 12/31",
+   "ends": "2026-12-31",
+   "brand": "Bam! Let's Mahjong",
+   "tag": "sale",
+   "what": "15% off Social Butterfly Bright tile pre-orders through Dec 31. Tiles expected mid-January 2027 or sooner. Applies to those tiles only and can't be combined with other discounts.",
+   "source": "brand email Sun 12/27",
+   "source_kind": "email",
+   "source_link": "https://www.bamletsmahjong.com/products/social-butterfly-mahjong-tile-collection-bright-colorway",
+   "buy": "https://www.bamletsmahjong.com/products/social-butterfly-mahjong-tile-collection-bright-colorway",
+   "nocode": true,
+   "approved": null
   }
  ],
  "nonpartners": [
@@ -10377,7 +10412,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-27T09:35",
+ "updated": "2026-12-27T13:35",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
