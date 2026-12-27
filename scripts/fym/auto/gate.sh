@@ -8,7 +8,11 @@ LIVEV=$(python3 -c "import json;print(json.load(open('$W/state.json'))['live'])"
 NEWF=$(python3 -c "import json;print(json.load(open('$W/state.json'))['folder'])")
 LIVEF=fym-v$(echo $LIVEV | awk -F. '{print $1$2"-"$3}')
 # live gate dir: the live index in its own folder (its other files are already in the checkout)
-mkdir -p "$F/site-app/$LIVEF"; cp "$W/build/index.html" "$F/site-app/$LIVEF/index.html"
+mkdir -p "$F/site-app/$LIVEF"
+# Dec 27: gate live on the page as served (fast-load index + its c/d files), like the new build. Gating the expanded workspace copy
+# (5.9 MB) made [179] read "live 5.89 MB, new 1.55 MB", so index.html could grow past its 1.5 MB budget without ever showing as GREW.
+if [ -s "$W/build/index-live.html" ] && [ -s "$F/site-app/$LIVEF/c/d/m-all.json" ]; then cp "$W/build/index-live.html" "$F/site-app/$LIVEF/index.html"; echo "GATE LIVE BASELINE: served page"
+else cp "$W/build/index.html" "$F/site-app/$LIVEF/index.html"; echo "GATE LIVE BASELINE: expanded copy (served page or its c/d files missing); [179] numbers for live are not comparable"; fi
 python3 "$R/builder/fym_fix_nov30c/gate_dir.py" "$F" "$LIVEF" "$W/gate-live" >/dev/null
 # new gate dir: the new release folder copied in
 rm -rf "$F/site-app/$NEWF"; cp -r "$W/out/$NEWF" "$F/site-app/$NEWF"

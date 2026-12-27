@@ -19,6 +19,7 @@ ST = state()
 try:
     LJ = getjson(RAW_LIVE)
     h = get(LJ['index'], 120)
+    open(B + '/index-live.html', 'w', encoding='utf-8').write(h)   # Dec 27: the page exactly as served; gate.sh measures live on this (gate [179] budgets)
     # FYM split step 2 (Dec 19): the live page keeps its catalog in c/d/ files; the workspace copy is the full (step-1) page
     sys.path.insert(0, REPO + 'builder'); import fym_dsplit; h = fym_dsplit.full_html(h)
     open(B + '/index.html', 'w', encoding='utf-8').write(h)
