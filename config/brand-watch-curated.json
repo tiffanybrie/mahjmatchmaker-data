@@ -1397,6 +1397,39 @@
   {
    "partner": true,
    "urgency": "NOW",
+   "found": "2026-12-27T09:24",
+   "date": "2026-12-26",
+   "day": "Sat 12/26",
+   "time": "LIVE now",
+   "brand": "Let's Be Besties",
+   "what": "New mats on their site: Red, White & Rolled MPress Art • Design • Craft Artist Mat, Heart of Bling MPress Art • Design • Craft Artist Mat, Sunshine in Full Bloom MPress Art • Design • Craft Artist Mat, Tulip Temptation MPress Art • Design • Craft Artist Mat.",
+   "tag": "mat",
+   "new": true,
+   "buy": "https://letsbebesties.com/products/red-white-rolled-mpress-art-design-craft-artist-mahjong-mat",
+   "url": "https://letsbebesties.com/products/red-white-rolled-mpress-art-design-craft-artist-mahjong-mat",
+   "img": "https://cdn.shopify.com/s/files/1/0717/6178/9088/files/Red_White_Rolled_small_file.png?v=1798334905",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "brand_watch_autoadd (store read, no judgement step)",
+   "handles": [
+    "red-white-rolled-mpress-art-design-craft-artist-mahjong-mat",
+    "heart-of-bling-mpress-art-design-craft-artist-mahjong-mat",
+    "sunshine-in-full-bloom-mpress-art-design-craft-artist-mahjong-mat",
+    "tulip-temptation-mpress-art-design-craft-artist-mahjong-mat"
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "red-white-rolled-mpress-art-design-craft-artist-mahjong-mat": "2026-12-26",
+     "heart-of-bling-mpress-art-design-craft-artist-mahjong-mat": "2026-12-26",
+     "sunshine-in-full-bloom-mpress-art-design-craft-artist-mahjong-mat": "2026-12-26",
+     "tulip-temptation-mpress-art-design-craft-artist-mahjong-mat": "2026-12-26"
+    }
+   }
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
    "found": "2026-12-26T18:24",
    "date": "2026-12-26",
    "day": "Sat 12/26",
@@ -8658,6 +8691,24 @@
  ],
  "sales": [
   {
+   "brand": "Sweet Jojo Mahjong",
+   "partner": true,
+   "approved": null,
+   "tag": "sale",
+   "urgency": "NOW",
+   "found": "2026-12-27T09:30",
+   "date": "2026-12-27",
+   "day": "Sun 12/27",
+   "time": "Pink Pagoda and Shabby Pink: Sun 12/27 9am ET to Mon 12/28 9am ET",
+   "ends": "2026-12-28",
+   "what": "24-hour tile set price drops, one set at a time. Sun 12/27 9am ET to Mon 12/28 9am ET: Pink Pagoda and Shabby Pink are $209.99 each (regularly $249.99). Mon 12/28: Mint Green Royal Palm $209.99. Tue 12/29: Judaica Pearl $269.99. Wed 12/30: Sage Green Vintage Paradise and Sage Green Woodland $209.99 each. Code MAHJMATCH stacks with every price drop.",
+   "source": "brand email Sun 12/27",
+   "source_kind": "email",
+   "buy": "https://sweetjojomahjong.com/products/pink-pagoda-collection-american-mahjong-tile-set-160pc-1",
+   "url": "https://sweetjojomahjong.com/products/pink-pagoda-collection-american-mahjong-tile-set-160pc-1",
+   "img": "https://cdn.shopify.com/s/files/1/0703/0685/7037/files/Pagoda-PK_Mahj_MAIN_LARGE_2_84e8639a-d7ed-4804-9ff6-bd771f8871fe.jpg?v=1794060653"
+  },
+  {
    "brand": "YOLO Mahjong",
    "partner": true,
    "approved": null,
@@ -10326,7 +10377,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-27T00:05",
+ "updated": "2026-12-27T09:35",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
