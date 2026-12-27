@@ -1,6 +1,6 @@
 # From Google's read to Google's results: how long (Oh My Mahjong code page)
 
-Started Dec 27 2026 (INDEXING-RUN d4). One row per save. "Read" = Search Console 'Last crawl'. "First seen" = the first signed-out search on record that showed the NEW date or the new preview text. A search that still shows the old date is logged too (it is a lower bound).
+Started Dec 27 2026 (INDEXING-RUN d4: the read and the results are two facts, both reported to her). One row per save. "Read" = Search Console 'Last crawl'. "First seen" = the first signed-out search on record that showed the NEW date or the new preview text. A search that still shows the old date is logged too (it is a lower bound).
 
 | save | read (Search Console) | still old at | first seen new | minutes read -> new | where seen |
 |---|---|---|---|---|---|
