@@ -500,7 +500,11 @@
    "source_kind": "social",
    "buy": "https://mahjpit.co",
    "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/mahjpit-little-weirds-teaser/02.jpg",
-   "action": "Teaser images saved to assets/launches/mahjpit-little-weirds-teaser/"
+   "action": "Teaser images saved to assets/launches/mahjpit-little-weirds-teaser/",
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/p/DhZEA4klqGD/"
+   }
   },
   {
    "partner": true,
@@ -1373,7 +1377,11 @@
    "source": "https://www.instagram.com/p/DhF_t08T-OK/",
    "source_kind": "social",
    "new": true,
-   "buy": "https://www.macandmillermahjong.com"
+   "buy": "https://www.macandmillermahjong.com",
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/p/DhF_t08T-OK/"
+   }
   },
   {
    "partner": true,
@@ -1390,10 +1398,56 @@
    "source_kind": "email",
    "new": true,
    "buy": "https://nolijune.com/collections/mahjong-mats",
-   "img": "https://cdn.shopify.com/s/files/1/1035/9898/1201/collections/soiree_main_2000.jpg?v=1784747495"
+   "img": "https://cdn.shopify.com/s/files/1/1035/9898/1201/collections/soiree_main_2000.jpg?v=1784747495",
+   "new_proof": {
+    "kind": "email",
+    "ref": "brand email Sat 12/26"
+   }
   }
  ],
  "just_dropped": [
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-27T18:30",
+   "date": "2026-12-27",
+   "day": "Sun 12/27",
+   "time": "LIVE now",
+   "brand": "Mahj Mood",
+   "what": "Two new Four Winds Social collab mats benefitting the PINK FUND: Rally in Pink is in stock, and Beyond the Ribbon is on pre-order, shipping end of December.",
+   "tag": "mat",
+   "new": true,
+   "buy": "https://mahjmood.com/products/rally-in-pink-mat-four-winds-social-collab-mat-benefitting-pink-fund",
+   "url": "https://mahjmood.com/products/rally-in-pink-mat-four-winds-social-collab-mat-benefitting-pink-fund",
+   "img": "https://cdn.shopify.com/s/files/1/0944/7712/3887/files/ADE9DB3E-D1C1-486D-84C6-9A7111EF40CE.jpg?v=1790959524",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "partner watch Sun 12/27 6:23pm",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "rally-in-pink-mat-four-winds-social-collab-mat-benefitting-pink-fund": "2026-12-27"
+    }
+   }
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-27T18:30",
+   "date": "2026-12-27",
+   "day": "Sun 12/27",
+   "time": "LIVE now",
+   "brand": "Miss Mahjong",
+   "what": "The Miss Heirloom American Mahjong Starter Set with Racks ($425) is back in stock: the Hallmark x Miss Mahjong Miss Heirloom bundle with clear scalloped racks.",
+   "tag": "tiles",
+   "restock": true,
+   "buy": "https://missmahjong.com/products/miss-heirloom-american-mahjong-starter-set-with-racks",
+   "url": "https://missmahjong.com/products/miss-heirloom-american-mahjong-starter-set-with-racks",
+   "img": "https://cdn.shopify.com/s/files/1/0653/2294/2602/files/miss-heirloom-american-mahjong-starter-set-pistachio-racks.jpg?v=1798404816",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "partner watch Sun 12/27 6:23pm"
+  },
   {
    "partner": true,
    "urgency": "NOW",
@@ -1796,7 +1850,7 @@
    "what": "Miss Heirloom American Mahjong Starter Set with Racks ($425, a $548 value) is new and in stock: the Hallmark x Miss Mahjong Miss Heirloom bundle (tiles, mat, display box) with a set of clear scalloped racks and a Mahjong Press card for every player.",
    "buy": "https://missmahjong.com/products/miss-heirloom-american-mahjong-starter-set-with-racks",
    "url": "https://missmahjong.com/products/miss-heirloom-american-mahjong-starter-set-with-racks",
-   "img": "https://cdn.shopify.com/s/files/1/0653/2294/2602/files/Miss-Heirloom-American-Mahjong-Starter-Set_ee135e63-c639-4ddc-8d2a-10f5dfb5615c.jpg?v=1797816077"
+   "img": "https://cdn.shopify.com/s/files/1/0653/2294/2602/files/miss-heirloom-american-mahjong-starter-set-pistachio-racks.jpg?v=1798404816"
   },
   {
    "urgency": "NOW",
@@ -6329,7 +6383,13 @@
    "img": "https://cdn.shopify.com/s/files/1/0703/0685/7037/files/Seaside-BU-PORT_MahjMat_MAIN_LARGE_2ab6f64a-ecb8-4870-9d6d-2cc8b02c62a3.jpg?v=1794335650",
    "found": "2026-11-30T12:46",
    "source": "store, Main sweep Mon 11/30",
-   "source_kind": "store"
+   "source_kind": "store",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "mahjmat-seaside-bu-port-mahjong-mat-for-table": "2026-11-11"
+    }
+   }
   },
   {
    "brand": "YOLO Mahjong",
@@ -7825,7 +7885,13 @@
    "img": "https://cdn.shopify.com/s/files/1/0772/7706/9549/files/Websitephoto_43.png?v=1794455561",
    "found": "2026-11-12T09:05",
    "source": "store",
-   "action": "Easter (holiday) tile set, preorder"
+   "action": "Easter (holiday) tile set, preorder",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "some-bunny-easter-mahjong-tile-set": "2026-12-22"
+    }
+   }
   },
   {
    "date": "2026-11-11",
@@ -7842,7 +7908,13 @@
    "img": "https://cdn.shopify.com/s/files/1/0772/7706/9549/files/Website_photo_42.png?v=1794447513",
    "found": "2026-11-12T09:05",
    "source": "store",
-   "action": "Easter (holiday) tile set, preorder"
+   "action": "Easter (holiday) tile set, preorder",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "easter-morning-christian-mahjong-tile-set": "2026-12-22"
+    }
+   }
   },
   {
    "date": "2026-11-11",
@@ -10412,7 +10484,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-27T13:35",
+ "updated": "2026-12-27T18:30",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
