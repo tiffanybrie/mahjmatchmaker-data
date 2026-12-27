@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Sitemap vs page date check (Tiffany Dec 3 2026 5:04am: the sitemap mismatch was found Nov 18-19 and then forgotten).
 For every *-discount-code page in the live sitemap: compare the sitemap <lastmod> with the page's own JSON-LD dateModified.
-FAIL lines = pages whose sitemap date is OLDER than the page's own date by more than 1 day.
+FAIL lines = pages whose sitemap date is OLDER than the page's own date by more than 1 day,
+OR NEWER by more than 1 day (added Dec 26 2026: a save that leaves the page's dates alone moves the sitemap ahead of the
+page, the mismatch Tiffany caught Dec 3; the old check let that direction through).
 Usage: sitemap_date_check.py [--top]   (--top = only the 10 money brands + hub)"""
 import re, sys, urllib.request, datetime
 UA = {"User-Agent": "Mozilla/5.0 (Macintosh) Chrome/131"}
@@ -17,11 +19,12 @@ for x in re.findall(r"<url>(.*?)</url>", sm, re.S):
     lm = re.search(r"<lastmod>(.*?)</lastmod>", x)
     rows.append((loc, lm.group(1) if lm else None))
 bad = 0
+notread = 0
 for loc, lm in rows:
     try:
         page = get(loc)
     except Exception as e:
-        print("NOT READ", loc, e); continue
+        print("NOT READ", loc, e); notread += 1; continue
     m = re.search(r'"dateModified"\s*:\s*"(\d{4}-\d\d-\d\d)', page)
     dm = m.group(1) if m else None
     if lm and dm:
@@ -29,5 +32,8 @@ for loc, lm in rows:
         if gap > 1:
             bad += 1
             print(f"FAIL sitemap {lm[:10]} is {gap} days behind page {dm}: {loc.split('.com')[1]}")
-print(f"sitemap_date_check: {len(rows)} code pages, {bad} with a sitemap date behind the page date")
-sys.exit(1 if bad else 0)
+        elif gap < -1:
+            bad += 1
+            print(f"FAIL sitemap {lm[:10]} is {-gap} days AHEAD of page {dm}: {loc.split('.com')[1]}")
+print(f"sitemap_date_check: {len(rows)} code pages, {bad} with a sitemap date more than 1 day off the page date (either direction), {notread} NOT READ (a page not read is not a pass)")
+sys.exit(1 if (bad or notread) else 0)
