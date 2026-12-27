@@ -14,3 +14,10 @@ SAVE RULE: four steps in one sitting (dates = save day, sitemap resubmit, indexi
 - Third identical box after the article, above "More brands I love" (her idea; in the preview for her to judge).
 - 20% answer rewritten (opens "No."), no teacher code anywhere (her word 9:53am).
 - DATES ARE NOW NINE PLACES, not seven: 3 box time tags (datetime + visible each count as one place), FAQ first answer, the two JSON-LD dates, plus the SEO description. On save: update docs/google/INDEXING-RUN.md and the OMM refresh steps to say so.
+
+## Dec 27 10:10am: Main's pre-save review (told to Tiffany; two open proposals)
+- Audit clean: 13 visible questions = 13 schema questions (only curly/straight apostrophes differ, as on live), JSON-LD parses, 9 date tokens all Dec 27, no missing anchors, no duplicate ids, tags balanced. /brand-watch 200. Slots 0 of 11 in use at 10:03am. Live page still Dec 24.
+- 9:28am check (aioCloud/2026-12-27-b2): not named; page 2, 2nd result; listing snippet = live Shop box + the FAQ heading that follows it ("...Visit Oh My Mahjong. Questions about Oh My Mahjong."). AI Overview says "occasionally up to 20% off through group codes or seasonal promos" and MJTI 20%.
+- Proposal 1: drop the percent tiers (15/20/25/28%) from the 20% answer; keep "No", the MJTI/MONROE20 line, 10%, and "four sales in 2026, a few days or less each, none a group or creator code". Draft has 6 "20%" vs 4 live.
+- Proposal 2: put the FAQ right after "The latest" section and her story after the FAQ, so the text around the FAQ heading is code text, not the end of her story.
+- Test discipline: after this save, wording frozen; the every-2-days real change = the "latest items" line only; nine dates each time.
