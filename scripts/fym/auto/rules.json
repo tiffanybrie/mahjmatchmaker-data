@@ -4,13 +4,13 @@
  "skip_regex": "tablecloth|printable|pillow|placemat|napkin|runner|sweatshirt|\\btee\\b|t-shirt|hoodie|\\btray|coaster|ornament|sticker|\\bcandles?\\b|scarf|notepad|mouse ?pad|cutting board|apron|\\bmagnets?\\b|gift ?card|\\bsamples?\\b|\\bbundle|keychain|\\bcharms?\\b|shuffler|playing cards|wholesale|personali[sz]|\\bcustom|\\bmug\\b|tumbler|desk mat|card holder|\\bdice\\b|wallet|purse|tote|earring|necklace|bracelet|\\bhat\\b|\\bbook\\b|class\\b|lesson|ticket|gift box|\\bstorage\\b|\\breplacement|\\bjokers?\\b(?!.*\\bmats?\\b)|blank tiles|single tile|\\bcover\\b|protector|carrier|\\bpouch|\\bmini\\b|petite|travel (?!bag)|\\bcase\\b|cleaner|scoring|score card|cheat sheet|rule ?book|starter kit|pre-?order \\bdeposit|deposit|add[- ]?ons?\\b|pushers? only|^pushers?\\b|tile bag|rack bag|\\bbags?\\b(?!.*racks?)|frame|keepsake|open box|collector mat|mat-terpiece",
  "big_brands": {
   "Mahjong by SI": {
-   "per_release": 50
+   "per_release": 0
   },
   "Let's Be Besties": {
-   "per_release": 50
+   "per_release": 0
   },
   "Splash of Color": {
-   "per_release": 50,
+   "per_release": 0,
    "tiles": false
   }
  },
@@ -29,7 +29,7 @@
   "169": "ignore",
   "138": "ignore"
  },
- "_big_note": "per_release 50: Tiffany Nov 12 'take 50 of everything' + Nov 17 'no more than 50 new items from one brand per release, until she says otherwise' (docs/FYM-PHOTO-PROTOCOL.md). Ledger / pending-queue items go first, then newest.",
+ "_big_note": "PAUSED Dec 26 2026 9:08pm ET (Tiffany: \"wherever you are in that needs to be paused and we need to have a discussion about it\"; covers Splash of Color, Mahjong by SI, Let's Be Besties): per_release is 0 for all three, so every new item from them is held. Do NOT raise it without her word. Was 50. Earlier note: per_release 50: Tiffany Nov 12 'take 50 of everything' + Nov 17 'no more than 50 new items from one brand per release, until she says otherwise' (docs/FYM-PHOTO-PROTOCOL.md). Ledger / pending-queue items go first, then newest.",
  "needs_yes": [
   "Lemondrop Mahjong Co.",
   "Dreamframer Art",
