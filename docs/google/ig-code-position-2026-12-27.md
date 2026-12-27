@@ -58,3 +58,10 @@ Source: Planoly (Instagram public data): @mahjmatchmaker all 66 posts; @mahjongg
 | 2026-08-11 | reel | 4 | 2 | - | Mahjong is definitely a mood booster!  Great friends, great times!  Tiles at the table from ohmymahj |
 | 2026-07-29 | reel | 1 | 0 | 100 | ohmymahjong Vault Sale!  Retired items automatically 20% off at checkout. Full price items use code  |
 | 2026-07-29 | reel | 0 | 0 | 120 | ohmymahjong Vault Sale!  Retired items automatically 20% off at checkout. Will supplies last. Full p |
+
+## Added 11:26am: Google's copy of our Heritage post is the caption from BEFORE Dec 7 (her incognito screenshot 11:24:51am)
+- Search (no quote marks): I have a match album for every Oh My Mahjong set ever made. Result 3 = "Instagram · mahjmatchmaker · 2 months ago", title "🤎 Heritage Tiles by Oh My Mahjong Every mat and rack I've ...", preview "Every mat and rack I've matched with him is in his album. Find your match → link in bio Code MAHJMATCH saves at our partner brands #mahjong ...".
+- That is the ORIGINAL Oct 20 caption. On Instagram the post has read "🤎 Oh My Mahjong Heritage Tiles: discount code MAHJMATCH for 10% off ..." since Dec 7 12:35am (Planoly read today: code at character 46).
+- So Google has not re-read this post in three weeks. (Two other album posts did show the new line in the Dec 27 ~1:10am site: search, so re-reads are slow and uneven, not absent.)
+- What it means: the 33 code-first captions exist on Instagram, but Google's copy of at least some is still the old caption (no code in the first line, "saves at our partner brands", no tie to the brand). Mah Jongg Mommas' cited posts had the code line from the day they were posted. An edit is a slow lever; a post that starts code-first is read that way the first time. The four-reel caption edit would be just as slow, so it is NOT proposed as the test any more.
+
