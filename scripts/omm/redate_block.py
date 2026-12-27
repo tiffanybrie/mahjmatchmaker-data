@@ -17,11 +17,13 @@ d = datetime.date.fromisoformat(day); long = "%s %d, %d" % (MON[d.month - 1], d.
 s = open(src, encoding="utf-8").read()
 l0, i0 = LONG.findall(s), ISO.findall(s)
 if len(set(l0)) > 1 or len(set(i0)) > 1: sys.exit("REFUSED: block holds more than one day: %s / %s" % (sorted(set(l0)), sorted(set(i0))))
-if len(l0) != 5 or len(i0) != 4: sys.exit("REFUSED: expected 5 long dates + 4 machine dates (nine places), found %d + %d" % (len(l0), len(i0)))
+# Two layouts are known: the Thursday version (live again from Dec 27 2026 evening): 3 long + 2 machine dates;
+# the Dec 27 morning layout (three verified boxes): 5 long + 4 machine dates. Anything else is refused.
+if (len(l0), len(i0)) not in ((3, 2), (5, 4)): sys.exit("REFUSED: expected 3 long + 2 machine dates (Thursday version) or 5 + 4 (three-box layout), found %d + %d" % (len(l0), len(i0)))
 t = ISO.sub(day, LONG.sub(long, s))
-assert len(LONG.findall(t)) == 5 and len(ISO.findall(t)) == 4 and set(LONG.findall(t)) == {long} and set(ISO.findall(t)) == {day}
+assert len(LONG.findall(t)) == len(l0) and len(ISO.findall(t)) == len(i0) and set(LONG.findall(t)) == {long} and set(ISO.findall(t)) == {day}
 open(out, "w", encoding="utf-8").write(t)
-print("re-dated %s -> %s: long x5, machine x4 (was %s / %s)" % (src, out, l0[0], i0[0]))
+print("re-dated %s -> %s: long x%d, machine x%d (was %s / %s)" % (src, out, len(l0), len(i0), l0[0], i0[0]))
 print("new block: %d chars, FNV %d" % (len(t), fnv(t)))
 print("SEO description, same sitting: Oh My Mahjong discount code: MAHJMATCH for 10%% off, verified %s. From a certified Oh My Mahjong instructor, with 1,500+ mat matches across 40+ OMM tile albums." % long)
 print("after the save: python3 scripts/checks/omm_dates_live.py")

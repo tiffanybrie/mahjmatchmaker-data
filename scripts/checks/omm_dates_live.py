@@ -9,6 +9,11 @@ One fetch of the live page, signed out. Exit 1 on any mismatch or when the page 
 Usage: omm_dates_live.py [--file saved.html]"""
 import re, sys, json, html, time, urllib.request, urllib.error
 URL = "https://www.mahjmatchmaker.com/oh-my-mahjong-discount-code"
+# LAYOUT NOW LIVE (change this line in the same commit as any layout change): 1 = the "Thursday version"
+# (site/livepatch/omm-dec27-thursday-back, put back Sun Dec 27 2026 evening on Tiffany's 6:19pm yes: one verified box,
+# five date tokens in the block: box visible + machine date, first FAQ answer, FAQ data, dateModified; plus the SEO
+# description). 3 = the Dec 27 morning layout (site/livepatch/omm-dec27-faq-up, nine tokens).
+EXPECT_BOXES = 1
 MON = "January February March April May June July August September October November December".split()
 LONG = re.compile(r"(?:%s) \d{1,2}, 20\d\d" % "|".join(MON))
 def iso_of(long):
@@ -50,7 +55,7 @@ for blob in re.findall(r'<script[^>]*ld\+json[^>]*>(.*?)</script>', s, re.S):
         elif isinstance(o, list): stack.extend(o)
 if len(days) != 1: bad.append("page carries %d different days: %s" % (len(days), ", ".join(days) or "none"))
 day = max(days, key=longs.count) if days else None  # the day most places carry; the odd ones out are what gets reported
-if len(boxes) < 3: bad.append("only %d verified box(es) found, 3 expected" % len(boxes))
+if len(boxes) != EXPECT_BOXES: bad.append("%d verified box(es) found, %d expected for the layout now live" % (len(boxes), EXPECT_BOXES))
 if len(times) != len(boxes): bad.append("%d <time> tags vs %d verified boxes" % (len(times), len(boxes)))
 if day:
     want = iso_of(day)
