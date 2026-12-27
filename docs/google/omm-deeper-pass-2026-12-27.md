@@ -70,3 +70,36 @@ Source: the saved checks, all Oh My Mahjong "discount code" rows Nov 23 to Dec 2
 - NEW FACT from the task's read: Search Console's 'Last crawl' BEFORE the request was Sat Dec 26 7:37:47am. By that record Google's indexed copy never held the Dec 26 8:53pm short page (live 47 minutes) or the 9:40pm revert save, and the checks from Dec 24 4:07pm to Dec 27 11:02am ran against the Dec 24 long page with a December 24 date (so finding 3's "eight versions" is seven in the index). CAVEAT: this field has lagged before (Dec 7 save: the AI Overview quoted "as of December 7, 2026" by Dec 8 6:01pm while 'Last crawl' still showed an older time, ANSWERS), so it proves what the index held, not that no Google system fetched the short page. Read with that caveat, the Saturday afternoon and Sunday morning misses are "date 2 to 3 days old" cases, the pattern in finding 6.
 - GOOGLE'S READ OF THE NEW PAGE: 'Last crawl' Dec 27, 2026, 11:02:52 AM (Googlebot smartphone, fetch successful), read at 11:07am; 'View crawled page' (Google's stored HTML, 283,415 chars): December 27, 2026 x9, 2026-12-27 x4, no December 24, three verified boxes, 'The latest at Oh My Mahjong', the new 20% answer in the page and in the FAQ data. sitemap_date_check --top re-run 11:09am: 11 pages, 0 off, 0 not read.
 
+## Facebook side, read signed out Sun Dec 27 12:05-12:12pm (desktop app browser; read only; no robot check, no login)
+
+Source for every line here: the pages themselves, opened signed out by Main. Nothing below is proven as a cause.
+
+### A. Facebook's "Summarized by Meta AI" pages (facebook.com/fb-answers/<search words>/)
+Google lists these on page 1 for Oh My Mahjong code questions (five of them on Main's exact-sentence searches at 11:37am, 11:53am and 12:01pm). Six read:
+
+| page | people talking | what its top summary says | MAHJMATCH | Mahj Matchmaker |
+|---|---|---|---|---|
+| oh-my-mahjong-discount-code | 61 | SAVE10 and JAMI10 most common, 10% sitewide | no | no |
+| oh-my-mahjong-discount-codes | 63 | "main group discount code ... MJTI for 20% off almost everything, though it's dropping to 10% after the 17th" | no | no |
+| oh-my-mahjong-coupon-code | 63 | JAMI10, SAVE10, MAHJWITHMELANIE 10%; MJTI "up to 25% off across 45+ brands" | no | no |
+| oh-my-mahjong-coupon-code-first-order | 62 | "best first-order discount ... MJTI for 20% off almost everything" | no | no |
+| mahjong-discount-codes | 56 | MJTI "20% off at Oh My Mahjong and many other brands" | no | no |
+| oh-my-mahjong-20-off | 63 | "doesn't have a flat 20% off code right now"; 10% with JAMI10 or SAVE10 | no | no |
+| oh-my-mahjong-discount-code-20-first-order | 60 | no official 20% first-order code; JAMI10, SAVE10, COASTAL 10% | no | no |
+
+- Their sources are PUBLIC FACEBOOK POSTS, shown as cards with like/comment counts: posts in public groups ("Posted in Mah Jongg, That's It!", "The Mahjong Table - buy, sell, share", "Mahj On Texas", "Mahjong Daily Deals") and posts by people and Pages (Jami Carter Brannon / Mahjong with Jami = JAMI10, Coastal Mahjong = COASTAL, Tara Ferrelli = MJTARA, Melanie Adams Pluznyk = MAHJWITHMELANIE, Old Dominion Mahjong = ODMMahj, Set The Mahj, Natasha Johnson, Johni Levene, Bird Bam Beth, Oh My Mahjong's own Page). No websites.
+- Size is not the filter: source cards on the main page include posts with 1 like/1 comment, 2/1, 6/1, 4/1.
+- The wording that gets picked up is short and plain, one brand and the code in the post itself: "Don't forget to use code JAMI10 for a discount on all purchases!", "OMM Willow just dropped! Use group code JAMI10 for a discount!", "Use code COASTAL to save 10%.", "use code ODMMahj for 10% off Oh My Mahjong products". The first source on the main page is a member's QUESTION in a public group: "Is there a current discount code for online Oh My Mahjong purchases?"
+- Meta's pages contradict each other on MJTI (20% on three pages, "no flat 20% code right now" on the 20-off page). The 20% lines come from the Sept 2025 "last call for 20% off" group post. These pages are one origin of Google's MJTI 20% lines.
+
+### B. What our own Facebook presence shows a signed-out reader (which is all Google can read)
+- PAGE: https://www.facebook.com/people/Mahj-Matchmaker/61595649176717/ (no short name; 29 followers). Signed out it shows the Intro and almost nothing else (863 characters in all). MAHJMATCH appears once, in the Intro: "Matching mahjong tiles, mats & racks 40+ tile set albums, Find Your Match (coming 10.27) and code MAHJMATCH at 35+ partner brands." STALE: "coming 10.27" (Find Your Mat-ch launched Oct 27), "Find Your Match" (name rule: Find Your Mat-ch), "35+ partner brands" (48 live). Google's own listing of the Page quotes this Intro. The Page's Google result links to an album address that sends a signed-out visitor to the login screen.
+- GROUP: https://www.facebook.com/groups/mahjmatchmaker = "Mahj Matchmaker: Mahjong Inspo + Buy, Sell, Trade", Public group, 2.5K members. Signed out, the group's own address shows the header and NO posts (no MAHJMATCH, no brand names), so a signed-out reader cannot get from the group to its posts.
+- ONE GROUP POST BY ITS OWN ADDRESS is readable signed out: /groups/mahjmatchmaker/posts/1513779707268232/ (Tue Dec 15 1:40pm weekly post). Meta gives every group post an AI title ("Titles are generated by AI from Meta"). Ours: "Weekly Mahjong Partner Discount Codes and Brand Watch Updates". Post text: "our discount code MAHJMATCH saves you 10% or more at our partner brands. Every brand is typed out in the first comment". No brand is named in the post text or the title; MAHJMATCH appears 6 times (post + first comment).
+- COMPARE, same check on a Mah Jongg, That's It! post (/groups/MahJonggThatsIt/posts/26671309205820573, Mar 15 2026, 1 reaction, 5 comments): Meta's AI title = "What is the discount code for Bam Bird Boutique?" Post: "Is there a discount code for Bam Bird Boutique? I look but haven't found one". Comments: "Our Bam Bird Boutique code is: SAVE", "Try MJTI." A one-brand question whose title reads like the Google search, answered with the code in the comments.
+
+### C. Reading (Main's, not proven)
+- Our public Facebook posts that carry MAHJMATCH and that Main could read signed out tie the code to "our partner brands", with the brand names in a comment. The posts Google and Meta cite tie ONE brand to a code in the post text, and Meta titles them like the search.
+- This is the same shape Tiffany chose on Dec 7 7:07pm (single-news posts in the now-public group: brand + product + code MAHJMATCH; members asking and answering are the third-party voices). Today's read is first-hand support for that decision. It is not a new ask: social is paused on her Dec 22 word.
+- NOT YET KNOWN: which single-brand Oh My Mahjong posts already exist in our group (Juniper Nov 9-11, the Nov 12 VIP post and others were posted while the group was private), what AI title each got, and whether Google has any of them. The group feed cannot be listed signed out.
+
