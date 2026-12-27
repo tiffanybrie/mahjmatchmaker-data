@@ -6,3 +6,11 @@ CHANGES: (1) "New or restocked" = two lines: "MAHJMATCH takes 10% off in-stock O
 UNTOUCHED: headline, title, SEO description wording, the verified line, her instructor story, the 20% answer (names MONROE20 + MJTI), every other FAQ answer, the article's words.
 FAQ sentence position: about word 293 of 3,117 (was about word 2,500).
 SAVE RULE: four steps in one sitting (dates = save day, sitemap resubmit, indexing task, sitemap check). Nothing saved or requested until her yes on the preview.
+
+## Dec 27, 9:53am edits (Tiffany)
+- "The latest new and restocked items from Oh My Mahjong:" (Vivienne is a restock, not new).
+- Her sentence added after "...nearly every page of this site.": "I have a match album for every Oh My Mahjong set ever made and continue to add to this collection monthly."
+- Shop box now mirrors the top verified box exactly (check mark, code, "for 10% off, verified <date>", thank-you, button).
+- Third identical box after the article, above "More brands I love" (her idea; in the preview for her to judge).
+- 20% answer rewritten (opens "No."), no teacher code anywhere (her word 9:53am).
+- DATES ARE NOW NINE PLACES, not seven: 3 box time tags (datetime + visible each count as one place), FAQ first answer, the two JSON-LD dates, plus the SEO description. On save: update docs/google/INDEXING-RUN.md and the OMM refresh steps to say so.
