@@ -1,0 +1,7 @@
+# Tiffany's signed-out check, Sun Dec 13 2026, 6:35-6:37pm ET (8 screenshots, sent to Main Dec 27 12:04am)
+Chrome Incognito, desktop, "Sign in" visible, Crestwood KY. Query: oh my mahjong discount code. Google's copy of our page then = the short page dated Dec 7 (last crawl Dec 7 4:52pm).
+- AI OVERVIEW opening: "You can try codes like MAHJMATCH, missymahjong, MAHJONGMONKEY, or TM10 for 10% off at Oh My Mahjong." MAHJMATCH first.
+- List "Promo Codes to Try": "MAHJMATCH - 10% off (recently verified in December 2026 via Mahj Matchmaker)" with Mahj Matchmaker as a LINK in the line; missymahjong (listed via Missy Mahjong, coverage on starter sets); MAHJONGMONKEY, THEMAHJONGGUILD, TM10; MOCKINGBIRD10 (excludes monograms, NMJL cards, starter kits, sample tile packs, mat booklets); MAJMOM; MONROE20. Chip: www.mockingbirdm... +6.
+- Side panel: Facebook Mah Jongg That's It; Oh My Rewards; SimplyCodes (Dec 11). Mahj Matchmaker not in the three visible cards.
+- REGULAR RESULTS in order: SimplyCodes ("3 days ago"), Instagram "Oh My Mahjong Discount Code 20", TenereTeam, [People also ask], Oh My Rewards, Facebook Mah Jongg That's It, Missy Mahjong, [Videos], mockingbirdmagnolia.com, MAHJ MATCHMAKER (8th, last on page 1).
+- OUR LISTING: title "Oh My Mahjong Discount Code: 10% Off with MAHJMATCH"; PREVIEW TEXT: "The Oh My Mahjong discount code is MAHJMATCH, verified Dec 7, 2026. It saves 10% on eligible Oh My Mahjong products. It works on tile sets, mats, racks and ..." (= the FAQ answer; Google bolded "Oh My Mahjong discount code"). No date label on our result.
