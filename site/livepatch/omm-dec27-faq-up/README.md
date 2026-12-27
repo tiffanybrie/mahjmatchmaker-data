@@ -15,13 +15,13 @@ SAVE RULE: four steps in one sitting (dates = save day, sitemap resubmit, indexi
 - 20% answer rewritten (opens "No."), no teacher code anywhere (her word 9:53am).
 - DATES ARE NOW NINE PLACES, not seven: 3 box time tags (datetime + visible each count as one place), FAQ first answer, the two JSON-LD dates, plus the SEO description. On save: update docs/google/INDEXING-RUN.md and the OMM refresh steps to say so.
 
-## Dec 27 10:10am: Main's pre-save review (told to Tiffany; two open proposals)
+## Dec 27 10:03am: Main's pre-save review (told to Tiffany; two open proposals)
 - Audit clean: 13 visible questions = 13 schema questions (only curly/straight apostrophes differ, as on live), JSON-LD parses, 9 date tokens all Dec 27, no missing anchors, no duplicate ids, tags balanced. /brand-watch 200. Slots 0 of 11 in use at 10:03am. Live page still Dec 24.
 - 9:28am check (aioCloud/2026-12-27-b2): not named; page 2, 2nd result; listing snippet = live Shop box + the FAQ heading that follows it ("...Visit Oh My Mahjong. Questions about Oh My Mahjong."). AI Overview says "occasionally up to 20% off through group codes or seasonal promos" and MJTI 20%.
 - Proposal 1: drop the percent tiers (15/20/25/28%) from the 20% answer; keep "No", the MJTI/MONROE20 line, 10%, and "four sales in 2026, a few days or less each, none a group or creator code". Draft has 6 "20%" vs 4 live.
 - Proposal 2: put the FAQ right after "The latest" section and her story after the FAQ, so the text around the FAQ heading is code text, not the end of her story.
 - Test discipline: after this save, wording frozen; the every-2-days real change = the "latest items" line only; nine dates each time.
 
-## Dec 27 11:25am: after the deeper pass (docs/google/omm-deeper-pass-2026-12-27.md)
+## Dec 27 10:30am: after the deeper pass (docs/google/omm-deeper-pass-2026-12-27.md)
 Applied to the draft, NOT live, each waits on her yes: (1) 20% question back to the exact original "Is there a 20% off code for Oh My Mahjong?" (Google's People-also-ask box shows that question word for word); (2) 20% answer: "No. No Facebook group or creator has a 20% Oh My Mahjong discount code." + MJTI dated facts (20% until September 2025, lowered to 10%, removed January 2026; her Dec 7 12:59am statement, publishing them needs her yes) + MONROE20 + 10% + "four sales in 2026, a few days or less each, none a group or creator code"; no percent tiers; (3) MJTI question gets the same dated facts; (4) first two FAQ answers open by default. Page now has "20%" 5 times (live 4), no 15/25/28%. Order unchanged from her approved draft. Main's "FAQ above the story" proposal withdrawn.
 Fallback if she declines the MJTI dates: "That includes MJTI and MONROE20, which show up in searches and do not work: I tested MONROE20 at checkout myself, and MJTI was discontinued."
