@@ -14,6 +14,19 @@ Started Dec 27 2026 (INDEXING-RUN d4: the read and the results are two facts, bo
 
 Reading: before Dec 27 nobody looked sooner than 82 minutes after a read except Dec 3 (24 minutes after the save, new line already quoted). So the true lag is somewhere under 24 minutes on a good day and was between 105 and 152 minutes on Dec 27 (old at 12:48pm, new at 1:34pm), slower than Dec 17 (at most 104). Not enough rows to call anything normal.
 
+AFTER THE SWITCH, Dec 27 (the new copy is being served; what is left is rank and being named). Looks on record since 1:34pm:
+| time | who | MAHJMATCH named | our listing | preview |
+|---|---|---|---|---|
+| 1:34:27pm | her incognito screenshot | yes, first, "reported verified as of December 27, 2026" | - | - |
+| 1:34:49-1:35:14pm | her incognito screenshots | no (one led with MJTI 20%) | - | - |
+| 1:36:05pm | her incognito screenshot | - | page 1, last regular result | NEW ("Yes. The Oh My Mahjong discount code is MAHJMATCH, verified December 27, 2026...") |
+| 1:38pm | her incognito screenshot | yes (she thinks this one was a repeat of the 1:34pm look) | - | - |
+| 1:56:57pm, 1:57:16pm and one more | her incognito screenshots | no, no, no (coupon-list version) | - | - |
+| 2:00pm | Main, desktop app browser, signed out | no ("Try MOTM10, MOCKINGBIRD10, or MAJMOM") | not on page 1 | - |
+| 2:28pm (about 2:28:40) | scheduled check, batch aioCloud/2026-12-27-b5 | no (14 codes, MOTM10 first; MJTI "20%") | not page 1; 3rd on page 2 (after stylinbrunette.com and an Instagram result; reddit after us) | NEW: "Yes. The Oh My Mahjong discount code is MAHJMATCH, verified December 27, 2026. It saves 10% on eligible Oh My Mahjong products. It works on tile sets, mats, ..." with no day label |
+The scheduled checker has not named Oh My Mahjong once today (0 of 5: 8:28am, 9:28am slot, 11:28am, 12:28pm, 2:28pm) and has had our listing on page 2 every time (2nd, then 3rd).
+2:37pm wake, step (2) exact-sentence search: NOT RUN on purpose. It tests whether the new copy is served; that was answered at 1:34pm and again by the 2:28pm preview, and her 1:59pm note says Google is asking her if she is a robot, so Main makes no Google searches that a saved check already answers.
+
 EXACT-PHRASE TEST (use it every save): search, WITH the quote marks, a sentence that exists only on the new version. "No results found for" = the new copy is not being served yet. The AI Overview above the results is no evidence either way.
 
 PREVIEW-TEXT TEST (added Dec 27 11:57am; needs no search of our own, works on any screenshot of our listing): read the grey preview under the listing and find that run of words in the saved blocks. Dec 27 example: "A thank-you for Mahj Matchmaker readers: use code MAHJMATCH for 10% off at Oh My Mahjong." (the old Shop box) is on every block before Dec 27 and NOT on the Dec 27 block, so a preview that shows it is being served from a copy older than the Dec 27 read. The day label ("3 days ago") and the preview change together when Google's results switch copies.
@@ -22,3 +35,4 @@ TWO SYSTEMS (what the Dec 27 record shows, not a Google statement): Search Conso
 
 GOOGLE'S OWN STATUS PAGE (status.search.google.com/summary, read 12:49pm Dec 27 from a copy stored 2:06am ET that day): Crawling and Indexing "No recent incidents reported"; Serving: last incident 24 Feb 2026; Ranking: December 2026 core update (24 Nov, 23 days 19 hours = ended about Dec 18), December 2026 spam update (8 Dec, 1 day 4 hours), and an entry "January 2027 core update" dated 16 Dec 2026 whose duration reads "Information" (no end shown). News search the same minute: no report of a Search indexing or serving outage on Dec 27; several reports that Search Console's Page indexing REPORT has been running late since November (reporting only), which fits the "Indexed pages" list showing Dec 21-22.
 
+HER SCREENSHOTS, WHAT TO LOG (added Dec 27 after her 1:59pm note that she is only ever named on the first search of a fresh incognito window): for each screenshot record the time, named or not, AND the tab's place in the tab strip (single tab / leftmost of N / later tab). Today's so far are in docs/google/omm-coupon-version-sources-2026-12-27.md ("Her observation 1:59pm").
