@@ -10,12 +10,21 @@ Reads every *-discount-code page in the live sitemap and FAILS a page when any o
   schema   JSON-LD dateModified + FAQPage
   agree    every date found in those spots is the same day
 Usage: code_page_standard_check.py [--json out.json]   exit 1 if any page fails."""
-import re, sys, json, html, urllib.request, datetime
+import re, sys, json, html, time, urllib.request, urllib.error, datetime
 UA={"User-Agent":"Mozilla/5.0 (Macintosh) Chrome/131"}
 NO_VISIBLE_CODE=()   # TdT shows the code as text from Dec 3 2026 (Tiffany 5:57am)
 SKIP=("mahjong-discount-codes","sunday-mahjong-discount-code")  # the hub has its own check; Sunday is not a partner (Tiffany Dec 14 9:21am), its page stays as it is
 MON="January February March April May June July August September October November December".split()
-def get(u): return urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=30).read().decode("utf8","ignore")
+def get(u, tries=3):
+    """Paced, and retried on HTTP 429 (Dec 27 2026: bursts of page reads got rate-limited and came back NOT READ)."""
+    for k in range(tries):
+        try:
+            time.sleep(1.2)
+            return urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=30).read().decode("utf8", "ignore")
+        except urllib.error.HTTPError as e:
+            if e.code == 429 and k < tries - 1:
+                time.sleep(25 * (k + 1)); continue
+            raise
 def day(s):
     m=re.search(r"(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.? (\d{1,2}), (\d{4})",s)
     if not m: return None

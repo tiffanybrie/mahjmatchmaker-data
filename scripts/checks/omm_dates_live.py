@@ -7,7 +7,7 @@ data, and dateModified; plus the SEO description. swap.js (the month roll) only 
 exists to catch a save that leaves a lower box, the FAQ or the description on an older day.
 One fetch of the live page, signed out. Exit 1 on any mismatch or when the page was not read (not read is not a pass).
 Usage: omm_dates_live.py [--file saved.html]"""
-import re, sys, json, html, urllib.request
+import re, sys, json, html, time, urllib.request, urllib.error
 URL = "https://www.mahjmatchmaker.com/oh-my-mahjong-discount-code"
 MON = "January February March April May June July August September October November December".split()
 LONG = re.compile(r"(?:%s) \d{1,2}, 20\d\d" % "|".join(MON))
@@ -18,7 +18,12 @@ try:
     if "--file" in sys.argv:
         s = open(sys.argv[sys.argv.index("--file") + 1], encoding="utf-8", errors="replace").read()
     else:
-        s = urllib.request.urlopen(urllib.request.Request(URL, headers={"User-Agent": "Mozilla/5.0 (Macintosh) Chrome/131"}), timeout=30).read().decode("utf8", "ignore")
+        for k in range(3):  # retried on HTTP 429: a rate limit is not a failed page
+            try:
+                s = urllib.request.urlopen(urllib.request.Request(URL, headers={"User-Agent": "Mozilla/5.0 (Macintosh) Chrome/131"}), timeout=30).read().decode("utf8", "ignore"); break
+            except urllib.error.HTTPError as e:
+                if e.code == 429 and k < 2: time.sleep(25 * (k + 1)); continue
+                raise
 except Exception as e:
     print("omm_dates_live: NOT READ (%s): a page not read is not a pass" % str(e)[:80]); sys.exit(1)
 bad = []
