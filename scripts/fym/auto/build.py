@@ -410,6 +410,17 @@ for s2 in D['sets']:
 RK = {'rank': [s2.pop('rank') for s2 in D['sets']], 'cr': [s2.pop('cr') for s2 in D['sets']]}
 json.dump(RK, open(OUT + '/c/rk.json', 'w'), separators=(',', ':'))
 h = dump(h, i, end, D)
+# Dec 27: photos that old one-off releases wrote straight into the page (<script>/*addsNNNNN*/window.IMG["k"]="data:..."</script>,
+# 1.25.18 and 1.25.21: 61 KB) move into this release's photo chunk, like every other photo, so index.html stays under its 1.5 MB
+# budget (gate [179]). The app's IMG lookup is the same for both (store or chunk index). A key nothing else in the page uses is dropped.
+for _m in list(re.finditer(r'<script>/\*adds\d+\*/((?:window\.IMG\["[^"]+"\]="data:image/[^"]+";?)+)</script>', h)):
+    _blk = _m.group(0); _rest = h.replace(_blk, '', 1); _moved = 0
+    for _k, _u in re.findall(r'window\.IMG\["([^"]+)"\]="(data:image/[^"]+)"', _m.group(1)):
+        if _k in IDX or _k in idx_cfg.get('idx', {}): continue
+        if _k not in _rest: SUM['notes'].append(f'inline photo {_k} dropped: nothing in the page uses it'); continue
+        _w, _h = Image.open(io.BytesIO(base64.b64decode(_u.split(',', 1)[1]))).size; put(_k, _u, _w, _h); IDX[_k][3] = 0; _moved += 1   # 0: the same loading placeholder as every other chunk photo
+    if all(_k in IDX or _k not in _rest for _k in re.findall(r'window\.IMG\["([^"]+)"\]=', _m.group(1))):
+        h = _rest; SUM['notes'].append(f'{re.match(r"<script>/\\*(adds\\d+)", _blk).group(1)}: {_moved} inline photos moved into the photo chunk')
 
 # ---------------------------------------------------------------- 4. page: new photo chunk, MC seeds, loader, rankings base, version
 cfg, ci, ce = cfg_span(h)

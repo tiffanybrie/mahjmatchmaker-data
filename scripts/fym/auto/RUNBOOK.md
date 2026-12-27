@@ -45,7 +45,9 @@ how the app looks or works. A change to the app's look or behaviour is not this 
    /tmp/fymauto/qa with the Read tool and look: every added product shows a real photo of that product, the start screen and cards look
    like the live app, no broken image, no overlapping text. Judge every 'near (for QA)' and 'tile set near (for QA)' line the gate's
    DUPART step printed (copy them into the prompt): same artwork as the app's product = pull. Answer SHIP or HOLD with the exact
-   reasons." (Dec 25: dup_art pulls mat twins itself but only LISTS tile-set look-alikes; QA decides those.) HOLD: fix what it names (usually
+   reasons." (Dec 25: dup_art pulls mat twins itself but only LISTS tile-set look-alikes; QA decides those.) (Dec 27: when summary.json notes say 'inline photos moved into the photo chunk', the prompt also asks QA
+   to open 5 of those tile sets (Mah Jongg Maven sets added Dec 11, Oh My Mahjong Year of the Goat) and see their tile pile draw, and
+   that index.html is smaller than live by about 60 KB.) HOLD: fix what it names (usually
    pull the product), rebuild, re-gate, QA again (at most 2 rounds), else BLOCKED. A round whose ONLY change is pulling products QA
    named does not count against the 2 (Dec 18: three QA rounds that each found a few more duplicate mats blocked a whole release of
    87 products); up to 5 such pull-only rounds, then ship what is left. Tell the QA agent: do not pip install anything (Dec 18 a QA
