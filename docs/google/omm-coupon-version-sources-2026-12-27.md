@@ -101,7 +101,7 @@ Sources: HQ aioCloud saved checks Dec 10-27 (121 "oh my mahjong discount code" c
 | Dec 27 11:02am (served from about 1:34pm) | 0 of 1 so far (2:28pm) |
 - So a same-day date has been followed by 4 of 4 and by 0 of 9: the date alone does not decide it. TONIGHT'S COMPARISON (6:40pm wake): the 3:28, 5:28 and 6:28pm checks against the Dec 17 and Dec 24 first evenings.
 
-## Added 2:53-3:02pm: her question "why don't I show up for MY pages and posts???", her SimplyCodes choice, Wethrift's own words
+## Added 2:53-3:01pm: her question "why don't I show up for MY pages and posts???", her SimplyCodes choice, Wethrift's own words
 (All read signed out in the desktop app browser, read only, nothing typed into any form, no robot check, no Google search. Tabs closed.)
 
 ### Her phone looks 2:56pm and 2:57pm (incognito, signed out, tabs 2 and 3): NOT named, twice
@@ -113,13 +113,13 @@ Sources: HQ aioCloud saved checks Dec 10-27 (121 "oh my mahjong discount code" c
 - @mahjmatchmaker's first three grid posts are pinned (out of date order): Oct 20 "Hi, I'm Tiffany" intro (8 likes; no code in the first 500 characters), Nov 3 holiday reel ("Code MAHJMATCH", 4 likes), Nov 11 reel ("Code MAHJMATCH at our partner brands", 6 likes). None puts a brand's name beside the code. Her all-brands code list (Nov 7 still, "Oh My Mahjong discount code: MAHJMATCH (10% off) ...") is not pinned.
 - @mahjongonthemountain's first pinned post IS its all-brands code list, with "Ohmymahjong.com" under MOTM10. One account, one traced case: an observation, not a cause (Mah Jongg Mommas' used reels are not pinned).
 
-### Wethrift, in its own words (wethrift.com/how-we-find-coupons and /about, read 2:58-2:59pm)
+### Wethrift, in its own words (wethrift.com/how-we-find-coupons and /about, read 2:55-2:56pm)
 - Where its codes come from: (1) "The web, social media and search" (it scans for newly published codes); (2) store marketing emails; (3) affiliate and partner feeds sent by stores and their networks. Its About page names "the crawlers that discover codes" and a filter after them.
 - No submit form anywhere. The one way to reach it: email hello@wethrift.com ("A real person reads everything"), which it offers for feedback, a broken code, a store enquiry or a partnership.
 - Her rule (Dec 3 3:21am): NO emailing Wethrift or any coupon site from her address; Dec 6: never the mahjmatchmaker@gmail.com address, she would give another email if one is required. Her 2:55pm words today: "it sounds like wethrift is the one we need anyway". Put back to her once as a question; nothing sent.
 - It says it scans the web, yet it has never listed MAHJMATCH although our code pages are 1st to 5th on Google for several brands. Why is not knowable from outside.
 
-### SimplyCodes: MAIN'S OPTION 1 WAS WRONG (simplycodes.com/help and /communities, read 3:00-3:02pm)
+### SimplyCodes: MAIN'S OPTION 1 WAS WRONG (simplycodes.com/help and /communities, read 2:56-2:58pm)
 - Main offered her "verify it yourself with a free account" at 2:10pm and she chose it at 2:55pm. That route does not exist: SimplyCodes "closed Tokens and Karma reward cashouts on July 31, 2026" and its help page says no account is ever needed to submit a code or use the extension. This is why every verification on its Oh My Mahjong page is a user report dated Feb to Jul 2026.
 - What verifies a code now (their Help Center): automated cart checks, shopper feedback on shown codes, and real checkouts seen by their desktop extension. Submissions: public multi-use codes only, no login. A code in the queue waits on its first cart check.
 - The door that is open: the Help Center feedback form ("routes your note directly to our product and verification team"): a topic choice and a details box are required, the email box is optional, no account. A second box on that page is a support chat behind a Cloudflare robot check: not touched.
