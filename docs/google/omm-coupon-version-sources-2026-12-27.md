@@ -98,7 +98,7 @@ Sources: HQ aioCloud saved checks Dec 10-27 (121 "oh my mahjong discount code" c
 | Dec 22 6:48pm (Dec 18 page restored) | 0 of 5 next day |
 | Dec 24 2:45am (short page) | 0 of 6 that day |
 | Dec 24 4:06pm (long page) | 4 of 4 that evening, 2 of 2 Dec 26 morning, then 0 of 3 |
-| Dec 27 11:02am (served from about 1:34pm) | 0 of 2 (2:28pm, 3:28pm); the 5:28pm check DID NOT RUN (her laptop asleep: not checked, not a miss) |
+| Dec 27 11:02am (served from about 1:34pm) | 1 of 3: 2:28pm no, 3:28pm no, 6:28pm YES (named first); the 5:28pm check DID NOT RUN (her laptop asleep: not checked, not a miss) |
 - So a same-day date has been followed by 4 of 4 and by 0 of 9: the date alone does not decide it. TONIGHT'S COMPARISON (6:40pm wake): the 3:28, 5:28 and 6:28pm checks against the Dec 17 and Dec 24 first evenings.
 
 ## Added 2:53-3:01pm: her question "why don't I show up for MY pages and posts???", her SimplyCodes choice, Wethrift's own words
@@ -143,3 +143,9 @@ Sources: HQ aioCloud saved checks Dec 10-27 (121 "oh my mahjong discount code" c
 - The Dec 7 page, which was named in 24 of 32 checks Dec 10-14, scored 0 of 6 when restored on Dec 24: the same page stopped working after Google's mid-December change.
 - MAIN'S RECOMMENDATION TO HER (6:10pm, needs her yes and her laptop): put the Thursday version back with today's date (file site/livepatch/omm-dec17-fresh/apply-dec24-v2.html), then freeze the design and re-date every two days per her Dec 18 rule. Stop rule: if it is not named by midday the day after Google reads it, the page is not the problem and the page is left alone.
 - 3:28pm check (aioCloud/2026-12-27-b6): not named; "MOTM10 (recently surfaced)" first of 14; sources Oh My Mahjong +5, Simply Mahj +4; our listing 3rd on page 2 with the December 27 preview. 5:28pm: no batch saved by 6:00pm; Claude in Chrome answered "not connected" at 5:59pm and her 5:56pm message came from her phone.
+
+## 6:28pm check (aioCloud/2026-12-27-b7, written 6:32pm): NAMED FIRST, on this morning's design
+- "Try MAHJMATCH for 10% off eligible Oh My Mahjong orders, which can also be paired with the Oh My Rewards loyalty program." Then LGM10, RITTER10, NICETILES ("reported working in December 2026 checks"), TM10, MAJMOM, MOCKINGBIRD10, simplymahj; the Facebook thread's 3dotanna, 10YALL, MAHJCLASS, socalmahjong; and "Expect 10% as the ceiling for codes: older 20% creator/group codes (like MJTI) have been scaled back or retired". MOTM10 is gone from the list. Sources: Oh My Mahjong +1, Simply Mahj +5, +6.
+- Our listing: not page 1; FIRST on page 2 (it was 3rd at 2:28pm and 3:28pm); preview "verified December 27, 2026".
+- THIS IS THE MORNING DESIGN'S RESULT: Google's stored copy at 6:28pm was still the 11:02am read (the Thursday version went live at 6:29pm and no indexing request has been made). The "scaled back or retired" line is this morning's new 20% answer coming through.
+- WHAT IT CHANGES: Main's 6:10pm case for putting the Thursday version back rested on the new design being 0 of 2 in the checker. It is now 1 of 3, and the one is the latest. The Thursday version's first evening was 4 of 4, so the comparison still leans Thursday, but on thinner ground than Main told her.
