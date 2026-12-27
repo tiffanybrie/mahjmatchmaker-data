@@ -1,0 +1,15 @@
+# From Google's read to Google's results: how long (Oh My Mahjong code page)
+
+Started Dec 27 2026 (INDEXING-RUN d4). One row per save. "Read" = Search Console 'Last crawl'. "First seen" = the first signed-out search on record that showed the NEW date or the new preview text. A search that still shows the old date is logged too (it is a lower bound).
+
+| save | read (Search Console) | still old at | first seen new | minutes read -> new | where seen |
+|---|---|---|---|---|---|
+| Dec 3 5:10am (verified line merged) | not recorded | - | 5:34am AI Overview "verified in December 2026" | at most 24 from the save | Main's check (ANSWERS) |
+| Dec 17 3:41pm | about 3:44pm (request accepted) | - | 5:28pm check, named first | at most 104 | saved check; no earlier look |
+| Dec 19 refresh | 12:52pm | - | 9:28pm check quotes "December 19, 2026" | at most 516 | saved check; 2:28pm check named us without a day |
+| Dec 22 restore | 6:48:50pm | 6:28pm check (before the read) | not recorded that evening | - | - |
+| Dec 24 restore | 2:45:21am | - | 8:29am check (not named) | - | no look before 8:29am |
+| Dec 24 long page | 4:06:47pm | - | 8:29pm check quotes "Dec 24, 2026" | at most 263 | saved check; date was already Dec 24 from the 2:45am read, so this proves little |
+| Dec 27 10:57am (questions up, 3 boxes) | 11:02:52am | 11:15:45am AI Overview "verified Dec 24, 2026"; 11:17:49am listing "3 days ago" + old Shop-box preview (her incognito screenshots) | PENDING | at least 15 | - |
+
+Reading: before Dec 27 nobody looked sooner than 82 minutes after a read except Dec 3 (24 minutes after the save, new line already quoted). So the true lag is somewhere under 24 minutes on a good day and was over 15 minutes on Dec 27. Not enough rows to call anything normal.
