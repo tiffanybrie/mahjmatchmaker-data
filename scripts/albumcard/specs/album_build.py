@@ -51,6 +51,12 @@ for _n in ['Peace Love Mahjong Chartreuse', 'Peace Love Mahjong Navy', 'Peace Lo
         _a = _np.asarray(Image.open(R + 'assets/racks/card/' + os.path.basename(_f)).convert('RGBA')).reshape(-1, 4)
         _a = _a[_a[:, 3] > 200][:, :3]; _c = _np.median(_a, 0).astype(int); PREF[_n] = '#%02x%02x%02x' % tuple(_c)
     except Exception: pass
+RLAB = {'Bird & Bamboo ' + _k: _v for _k, _v in _MP.BBL.items()}   # every rack we can draw, by its real colour
+for _n, _e in _IDX.items():
+    _f = R + 'assets/racks/card/' + os.path.basename((_e.get('file') if isinstance(_e, dict) else _e) or 'x')
+    if not os.path.exists(_f): continue
+    _a = _np.asarray(Image.open(_f).convert('RGBA')).reshape(-1, 4); _a = _a[_a[:, 3] > 200][:, :3]
+    if len(_a): RLAB[_n] = _MP._lab('#%02x%02x%02x' % tuple(_np.median(_a, 0).astype(int)))
 SISTER = set(A.get('sister', []))
 def flat(im):
     if im.mode in ('RGBA', 'LA', 'P'):
@@ -119,6 +125,16 @@ for c in A['mats']:
         for l in pick(m, exclude=list(TRACKS) + _over + mr, k=8, maxn=2):
             if l not in mr: mr.append(l); break
     if all(l in SOLDOUT for l in mr): mr = mr + ['Bird & Bamboo Light Pink']  # never only out-of-stock racks
+    # THE MAT'S OWN BRAND WINS A TIE (Tiffany Dec 28 2026 3:40pm: "there's no reason for us to be recommending a bird and bamboo pistachio rack when
+    # they make a pistachio rack and it's their mat ... where two things are equal, you should definitely use it"). Never over a rack she picked.
+    if 'Tiffany' not in str(c.get('mat_racks_by', '')) or 'own-brand' in str(c.get('mat_racks_by', '')):
+        for j, l in enumerate(mr):
+            if l.startswith(brand + ' ') or (l not in RLAB): continue
+            _own = [k for k in RLAB if k.startswith(brand + ' ') and k not in mr and k not in TRACKS and RLEN.get(k, 99) >= FIT.get('min_len', 0)
+                    and brand not in FIT.get('no_rack_brands', []) and is_partner(c) and (('Tortoise' in k) == ('Tortoise' in l))]   # a solid is never traded for a tortoise
+            if not _own: continue
+            _k = min(_own, key=lambda k: _dE(RLAB[l], RLAB[k]))
+            if _dE(RLAB[l], RLAB[_k]) < 12: print(f'own-brand rack: {brand} {nm}: {l} -> {_k}'); mr[j] = _k
     _bad = [l for l in mr if any(l.startswith(b + ' ') for b in FIT.get('no_rack_brands', [])) or RLEN.get(l, 99) < FIT.get('min_len', 0)]
     if _bad: FITBAD.append(f'{brand} {nm}: {_bad}')
     rnotes = [f'{l}: {SOLDOUT[l]}' for l in mr if l in SOLDOUT]

@@ -93,6 +93,32 @@ if refused: sys.exit('BACKS BUILD REFUSED (nothing written):\n  ' + '\n  '.join(
 _fixn = 0
 for _a, _b in (('class="onmat" src="${pile(set())}"', 'class="onmat" src="${tileFull(set())||pile(set())}"'), ('class="onmat" src="${pile(s)}"', 'class="onmat" src="${tileFull(s)||pile(s)}"')):
     _fixn += h.count(_a); h = h.replace(_a, _b)
+# Dec 28 2026 (Tiffany 3:40pm, Miss Mahjong racks): $WORK/backs/racks.json {rack key: {"cut": single-rack png, "hx": colour, "n": name}} ->
+# TVD.rk + TVD.ro (one clean horizontal rack, usable in Table view), corrected colour and name.
+_rj = jload(BK + '/racks.json', {}) or {}; _rn = []
+for _k, _r in _rj.items():
+    assert _k in D['racks'], _k
+    if _r.get('hx'): D['racks'][_k]['hx'] = _r['hx']
+    if _r.get('n'): D['racks'][_k]['n'] = _r['n']
+    if _r.get('rf'): D['racks'][_k]['rf'] = _r['rf']
+    if _r.get('cut'):
+        _im = Image.open(_r['cut']).convert('RGBA'); _im.thumbnail((900, 900), Image.LANCZOS); _f = 'rack-' + re.sub(r'[^a-z0-9]+', '-', _k.lower()) + '.webp'
+        _im.save(f'{OUT}/{TAG}/{_f}', 'WEBP', quality=88); D['tv']['ro'][_k] = PIN + f'{TAG}/{_f}'; D['tv']['rk'][_k] = 1; D['tv']['rkw'].pop(_k, None)
+    _rn.append(D['racks'][_k]['n'])
+# same day, her rule: when the mat's own brand makes a rack that fits the mat as well as the best one, use the brand's rack
+_a = "const top=all.filter(x=>x[0]<=all[0][0]+6).slice(0,3);"; _b = "const own=all.find(x=>x[0]<=all[0][0]+8&&R[x[1]].bn===M[mat].bn&&!OOS('r',x[1]));if(own)return own[1];/*Dec 28: equal fit = the mat brand's own rack*/"
+if _b not in h: assert h.count(_a) == 1, 'pickRack changed'; h = h.replace(_a, _b + _a)
+# Dec 28 2026 (Tiffany 3:54pm: "this is a blonde tortoise. It should be bringing in blonde tortoise racks ... amber or classic tortoise racks, and that's not a
+# good look"): a BLONDE tortoise tile set opens Table view on her brand's blonde tortoise racks, and never auto-picks an amber/dark tortoise rack (brand lock included).
+_blsets = {'miss-miss-darling-tortoise': ['missmahjong.com/blonde-tortoise-and-brass-acrylic-racks', 'missmahjong.com/blonde-tortoise-classic-acrylic-racks']}
+_blsets = {s_: k_ for s_, k_ in _blsets.items() if any(x['slug'] == s_ for x in D['sets'])}
+for _v in _blsets.values():
+    for _k in _v: assert _k in D['tv']['rk'], ('blonde rack cannot be drawn', _k)
+_dark = [k for k, r in D['racks'].items() if not r.get('hid') and not re.search(r'blond', r['n'], re.I) and (re.search(r'tortoise|hawksbill', r['n'], re.I) or 'tortoise' in (r.get('rf') or []))]
+if _blsets and 'const BLT=' not in h:
+    assert h.count('const TFR={') == 1 and h.count('function rkScore(k,s,mat){') == 1, 'pickRack changed (TFR/rkScore)'
+    h = h.replace('const TFR={', 'const TFR={' + ''.join(json.dumps(k) + ':' + json.dumps(v) + ',' for k, v in _blsets.items()))
+    h = h.replace('function rkScore(k,s,mat){', 'const BLT=' + json.dumps(list(_blsets)) + ',DKT=' + json.dumps(_dark) + ';/*Dec 28: blonde tortoise tiles never auto-pick an amber or dark tortoise rack*/\nfunction rkScore(k,s,mat){if(s&&BLT.includes(s.slug)&&DKT.includes(k))return 200;')
 # sharper tile photos: $WORK/backs/photos.json {slug: local file} -> the set's main photo, longest side up to 1600 px
 _ph = jload(BK + '/photos.json', {}) or {}; _phn = []
 for _sl, _f in _ph.items():
@@ -116,6 +142,7 @@ jsave(REPO + 'config/fym-backs-exceptions.json', EXC)
 notes = [f"Table view walls ({LABEL}): {len(done)} tile sets now draw their walls from a real photo of their own tile backs"]
 notes += [f"{x['name']}: no real back photo, plain colour kept ({x['why']})" for x in excs]
 if _fixn: notes.append('Aerial view: the tile circle now uses the full-size tile photo instead of a 170 px thumbnail')
+if _rn: notes.append('Racks now shown as one clean rack in Table view, or with corrected colour: ' + ', '.join(_rn))
 if _phn: notes.append(f'{len(_phn)} tile sets have a sharper main photo')
 SUM = dict(version=NEWV, previous=OLDV, date=TODAY, kind='backs', label=LABEL, added=[], stock=[], held=[], rejected=[], counts={},
            backs=done, backs_exceptions=excs, notes=notes,

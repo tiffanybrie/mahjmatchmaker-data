@@ -25,9 +25,9 @@
    "her_note": "Remove OMM tortoise, those racks are too small for these tiles.  Replace with Bam Bird Boutique walnut",
    "mat_racks": [
     "Bam Bird Boutique Walnut",
-    "Bird & Bamboo Wine"
+    "Miss Mahjong Jade & Brass"
    ],
-   "mat_racks_by": "Tiffany Dec 27 2026 round 1 note"
+   "mat_racks_by": "Tiffany Dec 27 2026 (Walnut); second = Miss Mahjong Jade & Brass (the green plaid line), Dec 28: no amber/dark tortoise next to blonde tortoise tiles"
   },
   {
    "group": "picks",
@@ -46,9 +46,9 @@
    ],
    "mat_racks": [
     "Bam Bird Boutique Slate Blue",
-    "Bird & Bamboo Champagne Metallic"
+    "Bird & Bamboo Bronze Metallic"
    ],
-   "mat_racks_by": "Tiffany Dec 28 2026 2:37pm (Checkers)"
+   "mat_racks_by": "Tiffany Dec 28: slate + the darker taupe of the checkers"
   },
   {
    "group": "picks",
@@ -67,9 +67,10 @@
    ],
    "photo_note": "brand feed had no larger copy of the flat photo (first images are angled or lifestyle shots); needs a hand-picked full-size flat photo",
    "mat_racks": [
-    "Bird & Bamboo Moss",
-    "Bird & Bamboo Orange"
-   ]
+    "Miss Mahjong Jade & Brass",
+    "Miss Mahjong Peach Sorbet Scalloped"
+   ],
+   "mat_racks_by": "Main Dec 28 2026: own-brand racks first (Tiffany 3:40pm)"
   },
   {
    "group": "picks",
@@ -87,10 +88,10 @@
     1200
    ],
    "mat_racks": [
-    "Bird & Bamboo Champagne Metallic",
-    "Bird & Bamboo Tudor"
+    "Mahj Mood Greige",
+    "Mahj Mood Almost Black"
    ],
-   "mat_racks_by": "Main Dec 28 2026, re-picked from the mat colours by eye"
+   "mat_racks_by": "Tiffany round 2 note Dec 28: tan ground + charcoal toile, Mahj Mood own"
   },
   {
    "group": "picks",
@@ -109,9 +110,10 @@
    ],
    "photo_note": "brand feed had no larger copy of the flat photo (first images are angled or lifestyle shots); needs a hand-picked full-size flat photo",
    "mat_racks": [
-    "Bird & Bamboo Seafoam",
-    "Bam Bird Boutique Slate Blue"
-   ]
+    "Miss Mahjong Pistachio Scalloped",
+    "Miss Mahjong Peony Scalloped"
+   ],
+   "mat_racks_by": "Tiffany Dec 28 round 2 note (Peony + Pistachio)"
   },
   {
    "group": "picks",
@@ -195,10 +197,10 @@
     1200
    ],
    "mat_racks": [
-    "Bird & Bamboo Powder Blue",
-    "Bird & Bamboo Pistachio"
+    "Miss Mahjong Cornflower Blue Scalloped",
+    "Miss Mahjong Pistachio Scalloped"
    ],
-   "mat_racks_by": "Main Dec 28 2026, re-picked from the mat colours by eye"
+   "mat_racks_by": "Tiffany Dec 28 round 2 note"
   },
   {
    "group": "picks",
@@ -216,9 +218,10 @@
     1185
    ],
    "mat_racks": [
-    "My Fair Mahjong Macaron Pink",
-    "Bird & Bamboo Flamingo"
-   ]
+    "Peace Love Mahjong Light Pink",
+    "Bam Bird Boutique Slate Blue"
+   ],
+   "mat_racks_by": "Main Dec 28 2026: own-brand racks first (Tiffany 3:40pm)"
   },
   {
    "group": "picks",
@@ -260,9 +263,10 @@
    ],
    "photo_note": "brand feed had no larger copy of the flat photo (first images are angled or lifestyle shots); needs a hand-picked full-size flat photo",
    "mat_racks": [
-    "Bird & Bamboo Kelly Green",
-    "Bam Bird Boutique Slate Blue"
-   ]
+    "Miss Mahjong Cornflower Blue Scalloped",
+    "Miss Mahjong Butter Yellow Scalloped"
+   ],
+   "mat_racks_by": "Main Dec 28 2026: own-brand racks first (Tiffany 3:40pm)"
   },
   {
    "group": "picks",
@@ -301,9 +305,10 @@
    ],
    "photo_note": "brand feed had no larger copy of the flat photo (first images are angled or lifestyle shots); needs a hand-picked full-size flat photo",
    "mat_racks": [
-    "Bird & Bamboo Basil",
-    "Bird & Bamboo Cornflower Blue"
-   ]
+    "Miss Mahjong Jade & Brass",
+    "Miss Mahjong Butter Yellow Scalloped"
+   ],
+   "mat_racks_by": "Main Dec 28 2026: own-brand racks first (Tiffany 3:40pm)"
   },
   {
    "group": "picks",
@@ -495,9 +500,10 @@
     1200
    ],
    "mat_racks": [
-    "Bird & Bamboo Cornflower Blue",
+    "Miss Mahjong Cornflower Blue Scalloped",
     "Bird & Bamboo French Blue"
-   ]
+   ],
+   "mat_racks_by": "Main Dec 28 2026: own-brand racks first (Tiffany 3:40pm)"
   },
   {
    "group": "picks",
@@ -774,9 +780,10 @@
    ],
    "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight",
    "mat_racks": [
-    "Bird & Bamboo Cornflower Blue",
-    "My Fair Mahjong Macaron Blue"
-   ]
+    "Miss Mahjong Cornflower Blue Scalloped",
+    "Peace Love Mahjong White"
+   ],
+   "mat_racks_by": "Main Dec 28 2026: own-brand racks first (Tiffany 3:40pm)"
   },
   {
    "group": "picks",
@@ -842,30 +849,6 @@
    "mat_racks": [
     "Bird & Bamboo Champagne Metallic",
     "Bird & Bamboo French Blue"
-   ],
-   "mat_racks_by": "Main Dec 28 2026, re-picked from the mat colours by eye"
-  },
-  {
-   "group": "picks",
-   "name": "Chinoiserie Tiger",
-   "brand": "Let's Be Besties",
-   "img": "assets/albums/miss-darling-tortoise/mats/let-s-be-besties-chinoiserie-tiger.jpg",
-   "why": "Blue ginger jars, a tiger and pink peonies.",
-   "retired": false,
-   "fym": "letsbebesties.com/chinoiserie-tiger-wanda-viola-artist-mahjong-mat",
-   "lowres": false,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    2097,
-    2097
-   ],
-   "photo_src": "https://cdn.shopify.com/s/files/1/0717/6178/9088/files/Shopify-WVChinoiserieTigerpng.png",
-   "photo_match_d": 0.6,
-   "her_keep": true,
-   "mat_racks": [
-    "Virora Pink",
-    "Bam Bird Boutique Indigo"
    ],
    "mat_racks_by": "Main Dec 28 2026, re-picked from the mat colours by eye"
   },
@@ -1116,51 +1099,6 @@
    "mat_racks": [
     "Bam Bird Boutique Walnut",
     "Bird & Bamboo Wine"
-   ],
-   "added_by": "Tiffany Dec 28 2026 2:17-2:30pm, from Find Your Mat-ch",
-   "added_after_review": "2026-12-28 (your add, 2:17-2:30pm)"
-  },
-  {
-   "group": "picks",
-   "name": "Plum Peony",
-   "brand": "Tigre de Tartan",
-   "img": "assets/albums/miss-darling-tortoise/mats/tigre-de-tartan-plum-peony.jpg",
-   "why": "Dark plum ground with gray-white peonies: the gray layer against a deep brown-purple.",
-   "retired": false,
-   "fym": "tigredetartan.com/mahjong-mat-plum-peony-rules-edition",
-   "lowres": false,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    1995,
-    1995
-   ],
-   "mat_racks": [
-    "Bird & Bamboo Eggplant",
-    "Bird & Bamboo Pebble"
-   ],
-   "added_by": "Tiffany Dec 28 2026 2:17-2:30pm, from Find Your Mat-ch",
-   "added_after_review": "2026-12-28 (your add, 2:17-2:30pm)",
-   "mat_racks_by": "Main Dec 28 2026, re-picked from the mat colours by eye"
-  },
-  {
-   "group": "picks",
-   "name": "Saddles & Silk",
-   "brand": "Anders Ruff",
-   "img": "assets/albums/miss-darling-tortoise/mats/anders-ruff-saddles-silk.jpg",
-   "why": "Bridle leather, cream and espresso, with a soft plaid border.",
-   "retired": false,
-   "fym": "shop.andersruff.com/saddles-silk-mahjong-mat",
-   "lowres": false,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    1245,
-    1245
-   ],
-   "mat_racks": [
-    "Bam Bird Boutique Walnut",
-    "Bird & Bamboo Cream"
    ],
    "added_by": "Tiffany Dec 28 2026 2:17-2:30pm, from Find Your Mat-ch",
    "added_after_review": "2026-12-28 (your add, 2:17-2:30pm)"
