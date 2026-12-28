@@ -735,3 +735,5 @@ RECEIPT asked: a first line in PASTE-FOR-MAIN.md with counts (backs checked / re
 - Dec 28 12:10am ET (Brand Watch daily roll run): PASTE-FOR-MAIN read at 6dcaa74 through ROUND 10 (Dec 9); no new rounds.
 
 - Dec 28 12:35pm ET (weekly FB group post draft run): PASTE-FOR-MAIN read at 380b565 through ROUND 10 (Dec 9); no new rounds. Group post draft for Tue Dec 29 is on hq/now ten (nid group-post-approve-2026-12-29), docs/social/group-post-2026-12-29-*.
+
+- Dec 28 2:35pm ET (FYM weekly run): PASTE-FOR-MAIN read at 8590941 to the Dec 23 05:10Z note, through ROUND 10 (Dec 9); no new rounds, no open question for Main (Splash question answered Dec 26 9:25pm). FYM weekly row Dec 21-27 is in docs/analytics/FYM-WEEKLY.md (233 visits, down 35%; OVERDUE line for Main).
