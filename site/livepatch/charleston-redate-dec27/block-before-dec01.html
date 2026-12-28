@@ -1,0 +1,111 @@
+<style>
+.mmbg{--ink:#1e3a5f;--rose:#c8456f;--blush:#fdf2f5;--sand:#faf7f2;--line:#ead9df;max-width:880px;margin:0 auto;background:#fff;padding:36px 40px;border-radius:18px;color:var(--ink);line-height:1.65;font-size:17px}
+.mmbg *{box-sizing:border-box}
+.mmbg h1,.mmbg h2,.mmbg h3,.mmbg p,.mmbg li{color:var(--ink)}
+.mmbg a{color:var(--rose)}
+.mmbg .hero{position:relative;border-radius:20px;overflow:hidden;background:var(--sand)}
+.mmbg .hero img{display:block;width:100%;height:360px;object-fit:cover}
+.mmbg .hero-txt{padding:28px 36px 30px;background:#fff;margin:-70px 24px 0;position:relative;border-radius:16px;box-shadow:0 8px 30px rgba(30,58,95,.10)}
+.mmbg .eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:.72em;font-weight:700;color:var(--rose);margin:0 0 6px}
+.mmbg h1{font-size:2.3em;line-height:1.15;margin:0 0 10px}
+.mmbg .dek{font-size:1.08em;margin:0;opacity:.9}
+.mmbg section{margin:46px 0}
+.mmbg h2{font-size:1.55em;margin:0 0 14px;line-height:1.25}
+.mmbg .note{background:var(--sand);border-left:4px solid var(--rose);border-radius:0 14px 14px 0;padding:22px 26px}
+.mmbg .note p{margin:0 0 12px}.mmbg .note p:last-child{margin:0}
+.mmbg .sig{font-style:italic;font-weight:600}
+.mmbg .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.mmbg .card{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.mmbg .card img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;background:var(--sand)}
+.mmbg .card .in{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.mmbg .card h3{font-size:1.08em;margin:0}
+.mmbg .card p{margin:0;font-size:.95em}
+.mmbg .card .go{margin-top:auto;font-weight:700;text-decoration:none;font-size:.92em}
+.mmbg .tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.mmbg .tiles a{text-decoration:none;color:var(--ink)}
+.mmbg .tiles img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:12px;display:block}
+.mmbg .tiles span{display:block;font-weight:600;font-size:.92em;margin-top:6px}
+.mmbg .feat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;list-style:none;padding:0;margin:0}
+.mmbg .feat li{margin:0}
+.mmbg .feat a{display:block;padding:14px 16px;border:1px solid var(--line);border-radius:12px;text-decoration:none;color:var(--ink);background:#fff}
+.mmbg .feat a b{display:block;color:var(--rose);font-size:.75em;text-transform:uppercase;letter-spacing:.1em}
+.mmbg .perk{display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:var(--blush);border-radius:16px;padding:20px 24px}
+.mmbg .perk p{margin:0}
+.mmbg .perk .code{font-weight:800;letter-spacing:.08em;color:var(--rose)}
+.mmbg .btn{display:inline-block;background:var(--rose);color:#fff!important;padding:11px 22px;border-radius:999px;text-decoration:none;font-weight:700;font-size:.95em}
+.mmbg details{border-bottom:1px solid var(--line);padding:12px 0}
+.mmbg summary{cursor:pointer;font-weight:700}
+.mmbg details p{margin:8px 0 0}
+.mmbg .more{display:flex;flex-wrap:wrap;gap:8px}
+.mmbg .more a{border:1px solid var(--line);border-radius:999px;padding:6px 14px;text-decoration:none;font-size:.88em;color:var(--ink);background:#fff}
+.mmbg .small{font-size:.82em;opacity:.75}
+@media(max-width:700px){.mmbg{font-size:16px;padding:22px 16px}.mmbg .hero img{height:230px}.mmbg .hero-txt{margin:-40px 12px 0;padding:20px}.mmbg h1{font-size:1.8em}.mmbg .grid,.mmbg .feat{grid-template-columns:1fr}.mmbg .tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.mmbg .me{display:flex;gap:16px;align-items:center;margin:0 0 16px}.mmbg .me img{width:76px;height:76px;border-radius:50%;object-fit:cover;flex:0 0 76px;border:3px solid #fff;box-shadow:0 2px 10px rgba(30,58,95,.15)}.mmbg .me strong{display:block;font-size:1.05em}.mmbg .me span{display:block;font-size:.88em;opacity:.8}
+.mmbg h1,.mmbg h2,.mmbg h3{font-style:normal}
+</style><style>
+.mmbg .tiles.four{grid-template-columns:repeat(4,minmax(0,1fr))}
+.mmbg .tiles small{display:block;font-size:.8em;margin-top:2px}
+.mmbg .tiles small a{color:var(--rose);font-weight:600}
+@media(max-width:700px){.mmbg .tiles.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+
+<div class="mmbg">
+<div class="hero"><img src="https://cdn.shopify.com/s/files/1/0880/7160/2481/files/IMG_6656.jpg?width=1400" alt="Charleston Mahjong Club Hunt Club Edition mahjong tiles"><div class="hero-txt"><p class="eyebrow">Brand guide</p><h1>Charleston Mahjong Club</h1><p class="dek">Themed tile sets for every season and mood, from Hunt Club for the guys to Country Club by the pool. Plus, my Charleston Mahjong Club discount code for readers.</p></div></div><div class="perk perk-top" style="margin:22px 0 4px">
+<p style="margin-bottom:14px">&#10003; <strong>Charleston Mahjong Club discount code:</strong> <span class="code">MAHJMATCH</span> for 10% off, verified <time datetime="2026-12-01">December 1, 2026</time>. A thank-you for Mahj Matchmaker readers.</p>
+<a class="btn" href="https://www.charlestonmahjongclub.com/discount/MAHJMATCH?redirect=%2F%3Fsca_ref%3D10024640.r4MqWQJxOaKK" target="_blank" rel="sponsored noopener">Visit Charleston Mahjong Club</a></div>
+<section><h2>Why I love Charleston Mahjong Club</h2><div class="note"><div class="me"><img src="https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@efde3ef88b70a8797d97bdcdb8409faafe6bd62c/assets/brand/headshot/tiffany-chambray-headshot-square.jpg" style="object-position:50% 50%" alt="Tiffany Emery, founder of Mahj Matchmaker" loading="lazy"><div><strong>Hi, I&rsquo;m Tiffany.</strong><span>Oh My Mahjong Mahji Mentor instructor and the matchmaker behind Mahj Matchmaker.</span></div></div><p>Charleston Mahjong Club makes themed sets, and each edition has its own personality, so there&rsquo;s one for every season, mood and group. Their mascot is the roseate spoonbill, and you&rsquo;ll spot that Lowcountry charm all through their designs.</p><p>Hunt Club is one of my favorite sets for men. Its warm, classic sporting look is perfect for the guys at your table, and it&rsquo;s a standout in my <a href="/blog/best-mahjong-sets-for-men">best mahjong sets for men</a>.</p><p>Country Club is a great set for summer by the pool, Apr&egrave;s Ski is made for chasing away those winter blues, and who doesn&rsquo;t love a cocktail? Cocktail Club brings the party. Cabana Club and Yacht Club round out the lineup.</p><p>Tip: pick the edition that matches your group&rsquo;s personality or the season, then add a coordinating neoprene mat so your whole table matches.</p><p class="sig">&mdash; Tiffany, Mahj Matchmaker</p></div></section>
+<section><h2>My Charleston Mahjong Club favorites</h2>
+<div class="grid">
+<div class="card"><img src="https://cdn.shopify.com/s/files/1/0880/7160/2481/files/IMG_6922.jpg?width=700" alt="Charleston Mahjong Club Hunt Club sporting toile mahjong mat" loading="lazy"><div class="in"><h3>The Hunt Club Mat</h3><p>A sporting toile with a carrying bag. I match it with <a href="/drake-mahjong-tile-matches">Drake</a>, <a href="/heritage-2-0-mahjong-tile-matches">Heritage 2.0</a> and <a href="/willow-mahjong-tile-matches">Willow</a>.</p><a class="go" href="https://www.charlestonmahjongclub.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fthe-hunt-club-neoprene-mat-toile-w-carrying-bag%3Fsca_ref%3D10024640.r4MqWQJxOaKK" target="_blank" rel="sponsored noopener">Shop the Hunt Club mat &rarr;</a></div></div>
+<div class="card"><img src="https://cdn.shopify.com/s/files/1/0880/7160/2481/files/IMG_6663.jpg?width=700" alt="Charleston Mahjong Club Hunt Club Edition mahjong tiles in an acrylic box" loading="lazy"><div class="in"><h3>The Hunt Club Edition Tiles</h3><p>Sporting-life artwork, and a fun all-in theme with the matching mat. Currently on pre-order.</p><a class="go" href="https://www.charlestonmahjongclub.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fthe-hunt-club-edition%3Fsca_ref%3D10024640.r4MqWQJxOaKK" target="_blank" rel="sponsored noopener">Shop Hunt Club tiles &rarr;</a></div></div>
+<div class="card"><img src="https://cdn.shopify.com/s/files/1/0880/7160/2481/files/IMG_2231.jpg?width=700" alt="Charleston Mahjong Club Country Club Edition mahjong tiles" loading="lazy"><div class="in"><h3>The Country Club Edition Tiles</h3><p>A preppy club-themed set.</p><a class="go" href="https://www.charlestonmahjongclub.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fthe-country-club-edition%3Fsca_ref%3D10024640.r4MqWQJxOaKK" target="_blank" rel="sponsored noopener">Shop Country Club tiles &rarr;</a></div></div>
+<div class="card"><img src="https://cdn.shopify.com/s/files/1/0880/7160/2481/files/IMG_6845.jpg?width=700" alt="Charleston Mahjong Club dark green canvas mahjong tile bag" loading="lazy"><div class="in"><h3>Dark Green Canvas Tile Bag</h3><p>Canvas with a gingham liner, made to go with the Hunt Club set.</p><a class="go" href="https://www.charlestonmahjongclub.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fgreen-canvas-tile-bag-gingham-liner%3Fsca_ref%3D10024640.r4MqWQJxOaKK" target="_blank" rel="sponsored noopener">Shop the tile bag &rarr;</a></div></div>
+</div>
+</section>
+<section><h2>My favorite Charleston Mahjong Club matches</h2>
+<p>Six favorite pairings from the albums. Tap a mat to shop it, or see the full album.</p>
+<div class="tiles">
+<div><a href="https://www.charlestonmahjongclub.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fthe-hunt-club-neoprene-mat-toile-w-carrying-bag%3Fsca_ref%3D10024640.r4MqWQJxOaKK" target="_blank" rel="sponsored noopener"><img src="https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/0fedf729-ae99-42b1-8b02-eb03643bf25b/13-drake-mahjong-tiles-charleston-mahjong-club-hunt-club-mat.jpg?format=500w" alt="Drake mahjong tiles on the Hunt Club mat" loading="lazy"><span>Drake + Hunt Club</span></a><small><a href="/drake-mahjong-tile-matches">See the matches</a></small></div>
+<div><a href="https://www.charlestonmahjongclub.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fthe-hunt-club-neoprene-mat-toile-w-carrying-bag%3Fsca_ref%3D10024640.r4MqWQJxOaKK" target="_blank" rel="sponsored noopener"><img src="https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/2db523f0-2564-4dae-962f-b99bb110bbc5/27-heritage-2-0-mahjong-tiles-charleston-mahjong-club-hunt-club-mat.jpg?format=500w" alt="Heritage 2.0 mahjong tiles on the Hunt Club mat" loading="lazy"><span>Heritage 2.0 + Hunt Club</span></a><small><a href="/heritage-2-0-mahjong-tile-matches">See the matches</a></small></div>
+<div><a href="https://www.charlestonmahjongclub.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fthe-hunt-club-neoprene-mat-toile-w-carrying-bag%3Fsca_ref%3D10024640.r4MqWQJxOaKK" target="_blank" rel="sponsored noopener"><img src="https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/8db93dcc-216b-4ad5-9631-da6559bbf4a2/19-willow-mahjong-tiles-charleston-mahjong-club-hunt-club-mat.jpg?format=500w" alt="Willow mahjong tiles on the Hunt Club mat" loading="lazy"><span>Willow + Hunt Club</span></a><small><a href="/willow-mahjong-tile-matches">See the matches</a></small></div>
+<div><a href="https://www.charlestonmahjongclub.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fneoprene-club-mat-w-matching-bag-2-color-options%3Fsca_ref%3D10024640.r4MqWQJxOaKK" target="_blank" rel="sponsored noopener"><img src="https://images.squarespace-cdn.com/content/69b1d01289d0f8016ee3d508/85b2e77d-89b7-469c-ae00-6fe891f16cd0/20-amara-mahjong-tiles-charleston-mahjong-club-club-mat-mat.jpg?format=500w" alt="Amara mahjong tiles on The Club Mat" loading="lazy"><span>Amara + The Club Mat</span></a><small><a href="/amara-mahjong-tile-matches">See the matches</a></small></div>
+<div><a href="https://www.charlestonmahjongclub.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fthe-club-mat-2-color-options-copy%3Fsca_ref%3D10024640.r4MqWQJxOaKK" target="_blank" rel="sponsored noopener"><img src="https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@58df9b07db0970cd171132cd6763085f10f657ce/assets/cards/logofix-v2/seabreeze-mahjong-tiles-charleston-mahjong-club-the-club-blue-green-stripe-mat.jpg?format=500w" alt="Seabreeze mahjong tiles on The Club Mat in blue and green stripe" loading="lazy"><span>Seabreeze + The Club Blue/Green Stripe</span></a><small><a href="/seabreeze-mahjong-tile-matches">See the matches</a></small></div>
+</div>
+</section>
+<section><h2>More tile editions</h2>
+<div class="tiles">
+<div><a href="https://www.charlestonmahjongclub.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fapres-ski-edition-tile-set%3Fsca_ref%3D10024640.r4MqWQJxOaKK" target="_blank" rel="sponsored noopener"><img src="https://cdn.shopify.com/s/files/1/0880/7160/2481/files/IMG_8045.jpg?width=700" alt="Charleston Mahjong Club Après Ski Club Edition mahjong tiles" loading="lazy"><span>Après Ski Club</span></a></div>
+<div><a href="https://www.charlestonmahjongclub.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fcocktail-club-2-0%3Fsca_ref%3D10024640.r4MqWQJxOaKK" target="_blank" rel="sponsored noopener"><img src="https://cdn.shopify.com/s/files/1/0880/7160/2481/files/IMG_7256.jpg?width=700" alt="Charleston Mahjong Club Cocktail Club 2.0 Edition mahjong tiles" loading="lazy"><span>Cocktail Club 2.0</span></a></div>
+<div><a href="https://www.charlestonmahjongclub.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fthe-yacht-club-edition%3Fsca_ref%3D10024640.r4MqWQJxOaKK" target="_blank" rel="sponsored noopener"><img src="https://cdn.shopify.com/s/files/1/0880/7160/2481/files/IMG_2469.jpg?width=700" alt="Charleston Mahjong Club Yacht Club Edition mahjong tiles" loading="lazy"><span>Yacht Club</span></a></div>
+</div>
+</section>
+<section><h2>Mats &amp; racks</h2>
+<div class="tiles">
+<div><a href="https://www.charlestonmahjongclub.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fneoprene-club-mat-w-matching-bag-2-color-options%3Fsca_ref%3D10024640.r4MqWQJxOaKK" target="_blank" rel="sponsored noopener"><img src="https://cdn.shopify.com/s/files/1/0880/7160/2481/files/IMG_6928_0ebe8d6f-4111-4d9a-b494-67bd431e3eb7.jpg?width=700" alt="Charleston Mahjong Club Club Mat in pink and white stripe" loading="lazy"><span>The Club Mat, Pink/White Stripe</span></a><small><a href="/amara-mahjong-tile-matches">See the matches</a></small></div>
+<div><a href="https://www.charlestonmahjongclub.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fthe-club-mat-2-color-options-copy%3Fsca_ref%3D10024640.r4MqWQJxOaKK" target="_blank" rel="sponsored noopener"><img src="https://cdn.shopify.com/s/files/1/0880/7160/2481/files/IMG_6926.jpg?width=700" alt="Charleston Mahjong Club Club Mat in blue and green stripe" loading="lazy"><span>The Club Mat, Blue/Green Stripe</span></a><small><a href="/seabreeze-mahjong-tile-matches">See the matches</a></small></div>
+<div><a href="https://www.charlestonmahjongclub.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fcabana-club-neoprene-mat%3Fsca_ref%3D10024640.r4MqWQJxOaKK" target="_blank" rel="sponsored noopener"><img src="https://cdn.shopify.com/s/files/1/0880/7160/2481/files/IMG_1350.jpg?width=700" alt="Charleston Mahjong Club Cabana Club mahjong mat" loading="lazy"><span>Cabana Club Mat</span></a></div>
+<div><a href="https://www.charlestonmahjongclub.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fcocktail-club-neoprene-mat-w-carrying-bag%3Fsca_ref%3D10024640.r4MqWQJxOaKK" target="_blank" rel="sponsored noopener"><img src="https://cdn.shopify.com/s/files/1/0880/7160/2481/files/IMG_6925.jpg?width=700" alt="Charleston Mahjong Club Cocktail Club mahjong mat" loading="lazy"><span>Cocktail Club Mat</span></a></div>
+<div><a href="https://www.charlestonmahjongclub.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fthe-migration-mat-2-color-options-copy%3Fsca_ref%3D10024640.r4MqWQJxOaKK" target="_blank" rel="sponsored noopener"><img src="https://cdn.shopify.com/s/files/1/0880/7160/2481/files/IMG_2493.jpg?width=700" alt="Charleston Mahjong Club Migration mahjong mat in teal and periwinkle" loading="lazy"><span>Migration Mat, Teal &amp; Periwinkle</span></a></div>
+<div><a href="https://www.charlestonmahjongclub.com/discount/MAHJMATCH?redirect=%2Fproducts%2Fnew-20-wooden-mahjong-racks-w-strong-magnetic-pusher-admiral-blue%3Fsca_ref%3D10024640.r4MqWQJxOaKK" target="_blank" rel="sponsored noopener"><img src="https://cdn.shopify.com/s/files/1/0880/7160/2481/files/IMG_8508.jpg?width=700" alt="Charleston Mahjong Club 20 inch wooden mahjong racks in four colors" loading="lazy"><span>20&quot; Wooden Racks</span></a></div>
+</div>
+</section>
+<section><h2>Where Charleston Mahjong Club shows up on Mahj Matchmaker</h2><ul class="feat">
+<li><a href="/drake-mahjong-tile-matches"><b>Album</b>Drake Tile Matches</a></li>
+<li><a href="/heritage-2-0-mahjong-tile-matches"><b>Album</b>Heritage 2.0 Tile Matches</a></li>
+<li><a href="/willow-mahjong-tile-matches"><b>Album</b>Willow Tile Matches</a></li>
+<li><a href="/amara-mahjong-tile-matches"><b>Album</b>Amara Tile Matches</a></li>
+<li><a href="/seabreeze-mahjong-tile-matches"><b>Album</b>Seabreeze Tile Matches</a></li>
+<li><a href="/heritage-mahjong-tile-matches"><b>Album</b>Heritage Tile Matches</a></li>
+<li><a href="/malachite-mahjong-tile-matches"><b>Album</b>Malachite Tile Matches</a></li>
+<li><a href="/smith-mahjong-tile-matches"><b>Album</b>Smith Tile Matches</a></li>
+</ul></section>
+<section><h2>Charleston Mahjong Club Discount Code</h2><div class="perk"><p><strong>A thank-you for Mahj Matchmaker readers:</strong> use code <span class="code">MAHJMATCH</span> for 10% off at Charleston Mahjong Club checkout.</p><a class="btn" href="https://www.charlestonmahjongclub.com/discount/MAHJMATCH?redirect=%2F%3Fsca_ref%3D10024640.r4MqWQJxOaKK" target="_blank" rel="sponsored noopener">Visit Charleston Mahjong Club</a></div></section>
+<section><h2>Questions about Charleston Mahjong Club</h2>
+<details><summary>Is there a Charleston Mahjong Club discount code?</summary><p>Yes. The Charleston Mahjong Club discount code is MAHJMATCH, verified Dec 1, 2026. It saves 10% on eligible Charleston Mahjong Club products. Enter it in the discount code box at checkout on CharlestonMahjongClub.com. Verified December 1, 2026.</p></details>
+<details><summary>Which Charleston Mahjong Club mat is the most versatile?</summary><p>The Hunt Club mat. Its sporting toile works with warm, earthy tiles like <a href="/drake-mahjong-tile-matches">Drake</a>, <a href="/willow-mahjong-tile-matches">Willow</a> and <a href="/heritage-2-0-mahjong-tile-matches">Heritage 2.0</a>.</p></details>
+<details><summary>Do their mats come with a bag?</summary><p>Yes. Their neoprene mats come with a carrying bag.</p></details>
+<details><summary>Can I combine the code with other offers?</summary><p>Most shops allow one discount code per order, so MAHJMATCH usually can&rsquo;t be combined with another code. It typically works on full-price items.</p></details>
+</section>
+<section><h2>More brands I love</h2><div class="more"><a href="/oh-my-mahjong-discount-code">Oh My Mahjong</a><a href="/miss-mahjong-discount-code">Miss Mahjong</a><a href="/my-fair-mahjong-discount-code">My Fair Mahjong</a><a href="/peace-love-mahjong-discount-code">Peace Love Mahjong</a><a href="/bird-and-bamboo-discount-code">Bird &amp; Bamboo</a><a href="/mahj-mood-discount-code">Mahj Mood</a><a href="/bam-bird-boutique-discount-code">Bam Bird Boutique</a><a href="/mahjong-discount-codes">All brands &rarr;</a></div></section>
+<p class="small">Mahj Matchmaker may earn a commission when you shop through these links, at no extra cost to you. Thank you for supporting the tile match mock-ups and inspiration I share with the community.</p></div>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "dateModified": "2026-12-01", "mainEntity": [{"@type": "Question", "name": "Is there a Charleston Mahjong Club discount code?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The Charleston Mahjong Club discount code is MAHJMATCH, verified Dec 1, 2026. It saves 10% on eligible Charleston Mahjong Club products. Enter it in the discount code box at checkout on CharlestonMahjongClub.com. Verified December 1, 2026."}}, {"@type": "Question", "name": "Which Charleston Mahjong Club mat is the most versatile?", "acceptedAnswer": {"@type": "Answer", "text": "The Hunt Club mat. Its sporting toile works with warm, earthy tiles like Drake, Willow and Heritage 2.0."}}, {"@type": "Question", "name": "Do their mats come with a bag?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Their neoprene mats come with a carrying bag."}}, {"@type": "Question", "name": "Can I combine the code with other offers?", "acceptedAnswer": {"@type": "Answer", "text": "Most shops allow one discount code per order, so MAHJMATCH usually can’t be combined with another code. It typically works on full-price items."}}]}</script>
