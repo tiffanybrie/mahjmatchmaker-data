@@ -59,3 +59,11 @@ Whenever a review page is rebuilt or updated for ANY reason while her saved answ
 4. ONE VIEW. Cards / Grid switches the whole page, holiday included.
 5. NO HOLIDAY MATS on new albums from now until October 2027 (they may not be for sale). Miss Darling keeps the ones she picked. Holiday matches get added in October. Archive: https://claude.ai/artifact/9HA3zd2FfSAnVm7RAym7Cw
 6. RACK LENGTH. config/tile-rack-fit.json: no Oh My Mahjong or 18.5" racks with Miss Mahjong tiles; album_build.py refuses the card.
+
+## Dec 28 2026, 2:17 to 2:35pm (Tiffany, Miss Darling Tortoise round 2)
+- **The app and the album must agree.** Every mat in Find Your Mat-ch's first 60 for the set is looked at: in the album, or in Left out with a reason. `scripts/checks/album_fym_top.py <set>`; build_review.py refuses the page until it passes.
+- **Best match wins, wherever it comes from** ("It doesn't matter where they come from"): partners first, then Etsy, Amazon, the wider web. Not being a partner (Mahjong Row & Co.) is never a reason to leave a mat out of an ALBUM. (Social posts keep the partner rules.)
+- **No fonts, no cards.** gen2.py refuses when assets/fonts is not checked out (cards had come out in Times).
+- Greys count as a match: pull.py's score ignores greys and creams, so a gray toile scored zero. The app check above covers it.
+- Racks: neutral that works with every mat leads; the brand's own styled pairing (e.g. Pistachio, Peony) is for social posts so the brand will share.
+- Read her page's `anything` box and `putin` before every rebuild, even when Done is not tapped.

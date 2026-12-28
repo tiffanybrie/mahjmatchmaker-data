@@ -25,6 +25,10 @@ from PIL import Image
 R = '/home/claude/mahjmatchmaker-data/'
 sys.path.insert(0, R + 'scripts/checks'); sys.path.insert(0, R + 'scripts/albumreview')
 import album_gate
+import subprocess as _sp   # Dec 28 2026: the app's own top matches must have been looked at (scripts/checks/album_fym_top.py)
+if not os.environ.get('SKIP_FYM_TOP'):
+    _r = _sp.run([sys.executable, R + 'scripts/checks/album_fym_top.py', sys.argv[1]], capture_output=True, text=True)
+    if _r.returncode and 'not in the live app' not in _r.stdout + _r.stderr: sys.exit('REFUSED (the app suggests mats this album never looked at): look at each, then add it or leave it out with a reason\n' + (_r.stdout or _r.stderr)[-3500:])
 SET = sys.argv[1]
 SCR = os.environ.get('CLAUDE_SCRATCH') or '/tmp/claude-0/-home-claude/05549d34-8fe3-5ca9-a6a5-308991cb9a78/scratchpad'
 OUT = sys.argv[2] if len(sys.argv) > 2 else os.path.join(SCR if os.path.isdir(SCR) else '/tmp', 'albumreview', SET)

@@ -33,6 +33,19 @@ for f in sorted(glob.glob(BK + '/decisions/*.json')):
         EXC['exceptions'][sl] = {'reason': why, 'by': 'Table view walls backlog ' + LABEL, 'date': TODAY}
         if recut: B[sl].pop('p', None)   # a bad patch with no clean replacement goes back to the plain colour
         excs.append({'slug': sl, 'name': name, 'why': why})
+    elif d.get('quads') or d.get('sprite'):   # Dec 28 2026: TILTED backs, straightened (scripts/fym/auto/back_warp.py). Small is fine: a wall tile is
+        # about 40 px on a phone, so a real back of 55 px+ always beats flat colour. sprite = one whole back with a logo in the middle.
+        import back_warp as _bw, io as _io
+        ph = f"{BK}/img/{sl}/{d['photo']}.jpg"; ins = d.get('inset', .12); qs = d.get('quads') or [d['sprite']]
+        small = min(_bw.px_short(Image.open(ph).size, q, ins) for q in qs)
+        if small < 55: refused.append(f'{sl}: straightened back only {small:.0f} px wide (55 is the floor)'); continue
+        p = _bw.sheet(ph, qs, ins); _b = _io.BytesIO(); p.save(_b, 'WEBP', quality=86); _bytes = _b.getvalue()
+        if not d.get('looked'): refused.append(f'{sl}: no "looked" note: open the cut back AND a Table view render first'); continue
+        open(f'{OUT}/{TAG}/{fn}', 'wb').write(_bytes); B[sl].pop('s', None); B[sl].pop('p', None)
+        B[sl]['s' if d.get('sprite') else 'p'] = PIN + f'{TAG}/{fn}'
+        import hashlib as _hl; _okp = REPO + 'config/fym-wall-patch-ok.json'; _ok = jload(_okp); _ok.setdefault('ok', {})[sl] = {'sha256': _hl.sha256(_bytes).hexdigest(), 'why': d['looked'], 'by': 'Main, by eye', 'date': TODAY}; jsave(_okp, _ok)
+        if d.get('b'): B[sl]['b'] = d['b']
+        done.append({'slug': sl, 'name': name, 'photo': d['photo'], 'size': list(p.size), 'look': d.get('look', ''), 'src': r['photos'][ord(d['photo']) - 97]['src']})
     elif d.get('boxes'):   # four single backs -> 2x2 feathered sheet (the Nov 20 method), 300x400
         sys.path.insert(0, REPO + 'builder/table_view'); from patch_sheet_nov20 import sheet
         ph = f"{BK}/img/{sl}/{d['photo']}.jpg"; W_, H_ = Image.open(ph).size
@@ -76,6 +89,17 @@ for f in sorted(glob.glob(BK + '/decisions/*.json')):
     EXC['backlog'].pop(sl, None)
     if recut and not d.get('none'): EXC['exceptions'].pop(sl, None)   # re-cut: the 'patch removed' exception is no longer needed
 if refused: sys.exit('BACKS BUILD REFUSED (nothing written):\n  ' + '\n  '.join(refused))
+# Dec 28 2026 (Tiffany 2:28pm "Low resolution tile photos too"): the Aerial view's tile circle drew the 170 px pile thumbnail; now the full photo.
+_fixn = 0
+for _a, _b in (('class="onmat" src="${pile(set())}"', 'class="onmat" src="${tileFull(set())||pile(set())}"'), ('class="onmat" src="${pile(s)}"', 'class="onmat" src="${tileFull(s)||pile(s)}"')):
+    _fixn += h.count(_a); h = h.replace(_a, _b)
+# sharper tile photos: $WORK/backs/photos.json {slug: local file} -> the set's main photo, longest side up to 1600 px
+_ph = jload(BK + '/photos.json', {}) or {}; _phn = []
+for _sl, _f in _ph.items():
+    _s = next((x for x in D['sets'] if x['slug'] == _sl), None)
+    if not _s: continue
+    _im = Image.open(_f).convert('RGB'); _im.thumbnail((1600, 1600), Image.LANCZOS); _im.save(f'{OUT}/{TAG}/full-{_sl}.jpg', quality=88)
+    D['tiles'][_s['tile']]['full'] = PIN + f'{TAG}/full-{_sl}.jpg'; _phn.append(_sl)
 h = h.replace(f'Find Your Mat-ch {OLDV}', f'Find Your Mat-ch {NEWV}')
 h = dump(h, i, end, D)
 # FYM split (Dec 19): a walls release ships in the split form too (rankings per set, catalog by brand), with its own c/rk + c/d files:
@@ -91,6 +115,8 @@ fym_rksplit.split(OUT); assert fym_rksplit.check(OUT); fym_dsplit.split(OUT); as
 jsave(REPO + 'config/fym-backs-exceptions.json', EXC)
 notes = [f"Table view walls ({LABEL}): {len(done)} tile sets now draw their walls from a real photo of their own tile backs"]
 notes += [f"{x['name']}: no real back photo, plain colour kept ({x['why']})" for x in excs]
+if _fixn: notes.append('Aerial view: the tile circle now uses the full-size tile photo instead of a 170 px thumbnail')
+if _phn: notes.append(f'{len(_phn)} tile sets have a sharper main photo')
 SUM = dict(version=NEWV, previous=OLDV, date=TODAY, kind='backs', label=LABEL, added=[], stock=[], held=[], rejected=[], counts={},
            backs=done, backs_exceptions=excs, notes=notes,
            row=f"TABLE VIEW WALLS {LABEL}: {len(done)} sets get real back patches, {len(excs)} written exceptions; frozen backlog now {len(EXC['backlog'])}.")

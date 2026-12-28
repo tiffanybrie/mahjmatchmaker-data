@@ -272,14 +272,6 @@
    "img": "assets/albums/leftout/miss-darling-tortoise/let-s-be-besties-giraffe-pattern.jpg"
   },
   {
-   "name": "Kristen (Sweater Weather)",
-   "brand": "Betty June & Jeannette",
-   "fym": "www.etsy.com/listing/4415039691/the-kristen-sweater-weather-mahjong-mat",
-   "reason": "shortlisted by colour; by sight it is too bright, too pink or too busy for blonde tortoise and blue-grey, or a stronger mat of the same kind is in",
-   "why": "shortlisted by colour; by sight it is too bright, too pink or too busy for blonde tortoise and blue-grey, or a stronger mat of the same kind is in",
-   "img": "assets/albums/leftout/miss-darling-tortoise/betty-june-jeannette-kristen-sweater-weather.jpg"
-  },
-  {
    "name": "Nutcracker",
    "brand": "Mahjilune",
    "fym": "mahjilune.com/nutcracker",
@@ -708,15 +700,6 @@
    "img": "assets/albums/leftout/miss-darling-tortoise/let-s-be-besties-gray-dragon.jpg"
   },
   {
-   "name": "Boho Floral Wildflower Burgundy Red and Orange",
-   "brand": "Sweet Jojo Mahjong",
-   "fym": "sweetjojomahjong.com/mahjmat-wildfloral-bur-mahjong-mat-for-table",
-   "reason": "shortlisted by colour; by sight it is too bright, too pink or too busy for blonde tortoise and blue-grey, or a stronger mat of the same kind is in",
-   "why": "Close: the wine floral picks up the bows. Out because Wicker Frame Plaid already covers burgundy.",
-   "img": "assets/albums/leftout/miss-darling-tortoise/sweet-jojo-mahjong-boho-floral-wildflower-burgundy-red-and-orange.jpg",
-   "borderline": true
-  },
-  {
    "name": "Brontë Collection: Wuthering Heights",
    "brand": "Mahj Squad",
    "fym": "mahjsquadshop.com/bronte-collection-wuthering-heights",
@@ -822,22 +805,6 @@
    "img": "assets/albums/leftout/miss-darling-tortoise/luna-ek-studio-herbal-drawing-butterfly-border.jpg"
   },
   {
-   "brand": "Mahjong by SI",
-   "name": "The Lodge",
-   "fym": "mahjongco.com/the-lodge-mahjong-mat",
-   "why_out": "Dec 20: the only photo has tiles and racks on the mat; needs a clean flat photo.",
-   "why": "Dec 20: the only photo has tiles and racks on the mat; needs a clean flat photo.",
-   "img": "assets/albums/leftout/miss-darling-tortoise/mahjong-by-si-the-lodge.jpg"
-  },
-  {
-   "brand": "Mahjong Row & Co.",
-   "name": "Foxhill Plaid",
-   "fym": "mahjongrowandco.com/foxhill-plaid-mahjong-mat",
-   "why_out": "Dec 20: Mahjong Row & Co. is on hold (her Nov 23 rule: no Mahjong Row in any graphic).",
-   "why": "Dec 20: Mahjong Row & Co. is on hold (her Nov 23 rule: no Mahjong Row in any graphic).",
-   "img": "assets/albums/leftout/miss-darling-tortoise/mahjong-row-co-foxhill-plaid.jpg"
-  },
-  {
    "brand": "Mahjong Row & Co.",
    "name": "Marlowe Green",
    "fym": "mahjongrowandco.com/marlowe-green-mahjong-mat",
@@ -868,15 +835,6 @@
    "why": "Pulled for its cobalt blue; by sight too saturated or too busy next to blonde tortoise and the soft blue-grey layer.",
    "reason": "Pulled for its cobalt blue; by sight too saturated or too busy next to blonde tortoise and the soft blue-grey layer.",
    "img": "assets/albums/leftout/miss-darling-tortoise/let-s-be-besties-bloom-blessings.jpg"
-  },
-  {
-   "name": "Hawthorne",
-   "brand": "Oh My Mahjong",
-   "fym": "www.ohmymahjong.com/hawthorne-mat-in-tube",
-   "why": "Close: navy, plum and brown together. Out because the cobalt is stronger than the soft blue in this set.",
-   "reason": "Pulled for its cobalt blue; by sight too saturated or too busy next to blonde tortoise and the soft blue-grey layer.",
-   "img": "assets/albums/leftout/miss-darling-tortoise/oh-my-mahjong-hawthorne.jpg",
-   "borderline": true
   },
   {
    "name": "City Lights Octagon",
@@ -1655,6 +1613,350 @@
    "holiday": false,
    "fym": "silkmahjong.com/mahjong-mat-2994005",
    "removed_by_her": 1
+  },
+  {
+   "name": "Rooster Sphere",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/rooster-sphere-mahjong-mat",
+   "why_out": "Dark ground with bright accents that are not on the tiles.",
+   "why": "Dark ground with bright accents that are not on the tiles.",
+   "added": "2026-12-28 app top 60 check"
+  },
+  {
+   "name": "Western Luxe",
+   "brand": "Anders Ruff",
+   "fym": "shop.andersruff.com/western-luxe-mahjong-mat",
+   "why_out": "Cowhide print: brown is right, too western next to the needlepoint faces.",
+   "why": "Cowhide print: brown is right, too western next to the needlepoint faces.",
+   "added": "2026-12-28 app top 60 check"
+  },
+  {
+   "name": "Art Deco",
+   "brand": "Bam! Let's Mahjong",
+   "fym": "www.bamletsmahjong.com/art-deco-mahjong-mat",
+   "why_out": "Stark black and white: no brown, no gray layer, too hard for this set.",
+   "why": "Stark black and white: no brown, no gray layer, too hard for this set.",
+   "added": "2026-12-28 app top 60 check"
+  },
+  {
+   "name": "Mahjong by SI™ Hunting Season Mahjong Mat | Ready to Ship",
+   "brand": "Mahjong by SI",
+   "fym": "mahjongbysi.com/west-coast-wc261211179",
+   "why_out": "Sold out and no clean photo on file.",
+   "why": "Sold out and no clean photo on file.",
+   "added": "2026-12-28 app top 60 check"
+  },
+  {
+   "name": "Black & White Gingham",
+   "brand": "Bam! Let's Mahjong",
+   "fym": "www.bamletsmahjong.com/black-white-gingham-mahjong-mat-32-5-x-32-5-thick-neoprene-playing-mat",
+   "why_out": "Stark black and white: no brown, no gray layer, too hard for this set.",
+   "why": "Stark black and white: no brown, no gray layer, too hard for this set.",
+   "added": "2026-12-28 app top 60 check"
+  },
+  {
+   "name": "El Tigre",
+   "brand": "Tigre de Tartan",
+   "fym": "tigredetartan.com/mahjong-mat-el-tigre-new-edition",
+   "why_out": "Animal print beside tortoise backs competes with them.",
+   "why": "Animal print beside tortoise backs competes with them.",
+   "added": "2026-12-28 app top 60 check"
+  },
+  {
+   "name": "Chinoiserie Garden",
+   "brand": "Mahj & Moon",
+   "fym": "mahjandmoon.com/chinoiserie-garden-mahjong-mat",
+   "why_out": "Dark ground with bright accents that are not on the tiles.",
+   "why": "Dark ground with bright accents that are not on the tiles.",
+   "added": "2026-12-28 app top 60 check"
+  },
+  {
+   "name": "Zebra Pattern",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/zebra-leatherette-pattern",
+   "why_out": "Black and white animal print: too graphic for these soft faces.",
+   "why": "Black and white animal print: too graphic for these soft faces.",
+   "added": "2026-12-28 app top 60 check"
+  },
+  {
+   "name": "French Mural",
+   "brand": "Tigre de Tartan",
+   "fym": "tigredetartan.com/mahjong-mat-french-mural",
+   "why_out": "The only photo is styled with racks and tiles over the print.",
+   "why": "The only photo is styled with racks and tiles over the print.",
+   "added": "2026-12-28 app top 60 check"
+  },
+  {
+   "name": "Harriet Got Lost in the Corn Maze",
+   "brand": "Noli June",
+   "fym": "nolijune.com/harriet-got-lost-in-the-corn-maze",
+   "why_out": "Themed or novelty print that fights the faces.",
+   "why": "Themed or novelty print that fights the faces.",
+   "added": "2026-12-28 app top 60 check"
+  },
+  {
+   "name": "The Quigley",
+   "brand": "Mahj Pit",
+   "fym": "mahjpit.co/the-quigley-mat",
+   "why_out": "Close: taupe, gray and brown marble, with a green streak running through it.",
+   "why": "Close: taupe, gray and brown marble, with a green streak running through it.",
+   "added": "2026-12-28 app top 60 check",
+   "borderline": true,
+   "img": "assets/albums/leftout/miss-darling-tortoise/mahj-pit-the-quigley.jpg"
+  },
+  {
+   "name": "Mahjong by SI™ Safari Social Mahjong Mat | 33″ | Ready to Ship",
+   "brand": "Mahjong by SI",
+   "fym": "mahjongbysi.com/rts-261222-006",
+   "why_out": "Dark game-room or novelty print; its photo could not be read here, so it was judged from the listing name and colors only.",
+   "why": "Dark game-room or novelty print; its photo could not be read here, so it was judged from the listing name and colors only.",
+   "added": "2026-12-28 app top 60 check"
+  },
+  {
+   "name": "Zebra Noir Safari Club Collection",
+   "brand": "Mahjong Register",
+   "fym": "mahjongregister.com/zebra-noir-safari-club-collection-33-mahjong-mat",
+   "why_out": "Black and white animal print: too graphic for these soft faces.",
+   "why": "Black and white animal print: too graphic for these soft faces.",
+   "added": "2026-12-28 app top 60 check"
+  },
+  {
+   "name": "Leopard Toile",
+   "brand": "Piper Chase Studios",
+   "fym": "www.etsy.com/listing/4554145440/leopard-toile",
+   "why_out": "Close: tan centre with a blue and rust leopard toile border.",
+   "why": "Close: tan centre with a blue and rust leopard toile border.",
+   "added": "2026-12-28 app top 60 check",
+   "borderline": true,
+   "img": "assets/albums/leftout/miss-darling-tortoise/piper-chase-studios-leopard-toile.jpg"
+  },
+  {
+   "name": "Boho Wildflower",
+   "brand": "Sweet Jojo Mahjong",
+   "fym": "alb2:sweet-jojo-designs-boho-wildflower",
+   "why_out": "Dark ground with bright accents that are not on the tiles.",
+   "why": "Dark ground with bright accents that are not on the tiles.",
+   "added": "2026-12-28 app top 60 check"
+  },
+  {
+   "name": "Winslow 1920 Noir",
+   "brand": "Ozark Mahjongg",
+   "fym": "ozarkmahjong.com/winslow-1920-noir-mat",
+   "why_out": "Sold out and no clean photo on file.",
+   "why": "Sold out and no clean photo on file.",
+   "added": "2026-12-28 app top 60 check"
+  },
+  {
+   "name": "French Mural",
+   "brand": "Mahj Pit",
+   "fym": "mahjpit.co/mahjong-mat-french-mural",
+   "why_out": "The only photo is styled with racks and tiles over the print.",
+   "why": "The only photo is styled with racks and tiles over the print.",
+   "added": "2026-12-28 app top 60 check"
+  },
+  {
+   "name": "La La Flamingo Garden",
+   "brand": "Betty June & Jeannette",
+   "fym": "www.etsy.com/listing/4489102372/la-la-flamingo-garden",
+   "why_out": "Themed or novelty print that fights the faces.",
+   "why": "Themed or novelty print that fights the faces.",
+   "added": "2026-12-28 app top 60 check"
+  },
+  {
+   "name": "Bams & Barrels",
+   "brand": "Anders Ruff",
+   "fym": "shop.andersruff.com/bams-barrels-mahjong-mat",
+   "why_out": "Themed or novelty print that fights the faces.",
+   "why": "Themed or novelty print that fights the faces.",
+   "added": "2026-12-28 app top 60 check"
+  },
+  {
+   "name": "El Tigre (Rules Edition)",
+   "brand": "Mahj Pit",
+   "fym": "mahjpit.co/mahjong-gaming-mat-el-tigre-rules-edition",
+   "why_out": "Animal print beside tortoise backs competes with them.",
+   "why": "Animal print beside tortoise backs competes with them.",
+   "added": "2026-12-28 app top 60 check"
+  },
+  {
+   "name": "Black & White Abstract",
+   "brand": "YOLO Mahjong",
+   "fym": "www.yolomahjong.com/black-white-abstract-square-mahjong-mat-ship-rolled-up",
+   "why_out": "Stark black and white: no brown, no gray layer, too hard for this set.",
+   "why": "Stark black and white: no brown, no gray layer, too hard for this set.",
+   "added": "2026-12-28 app top 60 check"
+  },
+  {
+   "name": "Eau de Mahj",
+   "brand": "Anders Ruff",
+   "fym": "shop.andersruff.com/eau-de-mahj-mahjong-mat",
+   "why_out": "Themed or novelty print that fights the faces.",
+   "why": "Themed or novelty print that fights the faces.",
+   "added": "2026-12-28 app top 60 check"
+  },
+  {
+   "name": "Mocha Kaleidoscope",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/mocha-kaleidoscope-artist-collab-leatherette-mahjong-mat",
+   "why_out": "Busy kaleidoscope: reads as noise behind the tiles.",
+   "why": "Busy kaleidoscope: reads as noise behind the tiles.",
+   "added": "2026-12-28 app top 60 check"
+  },
+  {
+   "name": "Fort Worth",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/fort-worth-lillian-claire-designs-artist-mahjong-mat",
+   "why_out": "Cowhide print: brown is right, too western next to the needlepoint faces.",
+   "why": "Cowhide print: brown is right, too western next to the needlepoint faces.",
+   "added": "2026-12-28 app top 60 check"
+  },
+  {
+   "name": "The Lodge | Ready to Ship",
+   "brand": "Mahjong by SI",
+   "fym": "mahjongbysi.com/west-coast-wc261211197",
+   "why_out": "Sold out and no clean photo on file.",
+   "why": "Sold out and no clean photo on file.",
+   "added": "2026-12-28 app top 60 check"
+  },
+  {
+   "name": "Saint-Rémy",
+   "brand": "Fait à Main",
+   "fym": "faitamainstudio.com/saint-remy-mat",
+   "why_out": "Sold out and no clean photo on file.",
+   "why": "Sold out and no clean photo on file.",
+   "added": "2026-12-28 app top 60 check"
+  },
+  {
+   "name": "Mahjong by SI™ Bamboo Society Mahjong Mat | Ready to Ship",
+   "brand": "Mahjong by SI",
+   "fym": "mahjongbysi.com/rts-261211-267",
+   "why_out": "Sold out and no clean photo on file.",
+   "why": "Sold out and no clean photo on file.",
+   "added": "2026-12-28 app top 60 check"
+  },
+  {
+   "name": "Winslow 1920 Navy",
+   "brand": "Ozark Mahjongg",
+   "fym": "ozarkmahjong.com/winslow-1920-original-navy-blue-mat",
+   "why_out": "Sold out and no clean photo on file.",
+   "why": "Sold out and no clean photo on file.",
+   "added": "2026-12-28 app top 60 check"
+  },
+  {
+   "name": "Leather and Leopard Mahjong Mat",
+   "brand": "Mahjong by SI",
+   "fym": "mahjongbysi.com/leopard-it-to-me",
+   "why_out": "Animal print beside tortoise backs competes with them.",
+   "why": "Animal print beside tortoise backs competes with them.",
+   "added": "2026-12-28 app top 60 check"
+  },
+  {
+   "name": "Hearts & Horseshoes",
+   "brand": "Tigre de Tartan",
+   "fym": "tigredetartan.com/mahjong-mat-hearts-horseshoes-2",
+   "why_out": "The only photo is styled with racks and tiles over the print.",
+   "why": "The only photo is styled with racks and tiles over the print.",
+   "added": "2026-12-28 app top 60 check"
+  },
+  {
+   "name": "Ramblin' Wreck Game Day",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/ramblin-wreck-artist-collab-mahjong-mat",
+   "why_out": "Themed or novelty print that fights the faces.",
+   "why": "Themed or novelty print that fights the faces.",
+   "added": "2026-12-28 app top 60 check"
+  },
+  {
+   "name": "Orange Folk Collection 42in. Round Mahjong Mat for Table - Shipped Rolled",
+   "brand": "Sweet Jojo Mahjong",
+   "fym": "sweetjojomahjong.com/mahjrdmat-folk-or-round-mahjong-mat-for-table",
+   "why_out": "Dark game-room or novelty print; its photo could not be read here, so it was judged from the listing name and colors only.",
+   "why": "Dark game-room or novelty print; its photo could not be read here, so it was judged from the listing name and colors only.",
+   "added": "2026-12-28 app top 60 check"
+  },
+  {
+   "name": "Tigre Solar | 33″ | Ready to Ship",
+   "brand": "Mahjong by SI",
+   "fym": "mahjongbysi.com/rts-261211-98",
+   "why_out": "Animal print beside tortoise backs competes with them.",
+   "why": "Animal print beside tortoise backs competes with them.",
+   "added": "2026-12-28 app top 60 check"
+  },
+  {
+   "name": "Noir",
+   "brand": "Silk Mahjong",
+   "fym": "silkmahjong.com/mahjong-mat-3105518",
+   "why_out": "Dark ground with bright accents that are not on the tiles.",
+   "why": "Dark ground with bright accents that are not on the tiles.",
+   "added": "2026-12-28 app top 60 check"
+  },
+  {
+   "name": "Bella",
+   "brand": "Britt Mills",
+   "fym": "brittmillsdesign.com/bella-neoprene-mahjong-mat",
+   "why_out": "Dark ground with bright accents that are not on the tiles.",
+   "why": "Dark ground with bright accents that are not on the tiles.",
+   "added": "2026-12-28 app top 60 check"
+  },
+  {
+   "name": "Teal Rivera Leopard",
+   "brand": "Mahjong Register",
+   "fym": "mahjongregister.com/teal-rivera-leopard-33-mahjong-mat",
+   "why_out": "Black and white animal print: too graphic for these soft faces.",
+   "why": "Black and white animal print: too graphic for these soft faces.",
+   "added": "2026-12-28 app top 60 check"
+  },
+  {
+   "name": "Handbook Plaid",
+   "brand": "Tigre de Tartan",
+   "fym": "tigredetartan.com/mahjong-mat-handbook-plaid",
+   "why_out": "Close: cane centre with a red, navy and green plaid border. Plaid is already covered by three stronger ones.",
+   "why": "Close: cane centre with a red, navy and green plaid border. Plaid is already covered by three stronger ones.",
+   "added": "2026-12-28 app top 60 check",
+   "borderline": true,
+   "img": "assets/albums/leftout/miss-darling-tortoise/tigre-de-tartan-handbook-plaid.jpg"
+  },
+  {
+   "name": "Marigold",
+   "brand": "Mahjong Row & Co.",
+   "fym": "mahjongrowandco.com/marigold-mahjong-mat",
+   "why_out": "Close: brown centre with tiny marigolds, but the green border takes over.",
+   "why": "Close: brown centre with tiny marigolds, but the green border takes over.",
+   "added": "2026-12-28 app top 60 check",
+   "borderline": true,
+   "img": "assets/albums/leftout/miss-darling-tortoise/mahjong-row-co-marigold.jpg"
+  },
+  {
+   "name": "Mahjong Mat Woodlands Lore -sleek",
+   "brand": "Brewtifully",
+   "fym": "shop.brewtifully.com/mahjong-mat-woodlands-lore-copy",
+   "why_out": "Dark game-room or novelty print; its photo could not be read here, so it was judged from the listing name and colors only.",
+   "why": "Dark game-room or novelty print; its photo could not be read here, so it was judged from the listing name and colors only.",
+   "added": "2026-12-28 app top 60 check"
+  },
+  {
+   "name": "Garden at Midnight | Ready to Ship",
+   "brand": "Mahjong by SI",
+   "fym": "mahjongbysi.com/rts-261211-203",
+   "why_out": "Sold out and no clean photo on file.",
+   "why": "Sold out and no clean photo on file.",
+   "added": "2026-12-28 app top 60 check"
+  },
+  {
+   "name": "Shell-ebration",
+   "brand": "Hip Hip Mahjong",
+   "fym": "www.hiphipmahjong.com/shell-ebration-mahjong-mat",
+   "why_out": "Themed or novelty print that fights the faces.",
+   "why": "Themed or novelty print that fights the faces.",
+   "added": "2026-12-28 app top 60 check"
+  },
+  {
+   "name": "Lake House",
+   "brand": "Bougie Mahjong",
+   "fym": "bougiemahjong.com/lake-house-mahjong-mat",
+   "why_out": "Themed or novelty print that fights the faces.",
+   "why": "Themed or novelty print that fights the faces.",
+   "added": "2026-12-28 app top 60 check"
   }
  ]
 }

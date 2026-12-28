@@ -15,6 +15,12 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import racks as RK
 R = '/home/claude/mahjmatchmaker-data/'
 spec = json.load(open(sys.argv[1])); out = sys.argv[2]; os.makedirs(out, exist_ok=True); os.makedirs('/tmp/cards2', exist_ok=True)
+# Dec 28 2026 (Tiffany 2:09pm, Miss Darling round 2: "The text on all of these match cards is wrong, using the wrong font"): assets/fonts was
+# not checked out, Chrome silently drew the title and code band in Times. No font files = no cards.
+import re as _re0
+_ff = sorted({u for h in ('card2.html', 'card.html') for u in _re0.findall(r'url\(file://([^)]+)\)', open(os.path.join(os.path.dirname(os.path.abspath(__file__)), h)).read())})
+_nf = [u for u in _ff if not os.path.exists(u) or os.path.getsize(u) < 2000]
+if _nf: sys.exit('REFUSED: the card fonts are not on this machine (cards would come out in Times): ' + ', '.join(_nf) + "\n  fix: git sparse-checkout add '/assets/fonts/'")
 # Nov 8 HARD RULE (Tiffany 10:11am): no "NOT A PARTNER : NO CODE" / "NO CODE AT THIS TIME" band on a card with ANY partner piece.
 sys.path.insert(0, R + 'scripts/checks'); from card_code_band_check import check_cards as _band_check
 _bad = _band_check(spec)

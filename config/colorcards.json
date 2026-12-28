@@ -2367,7 +2367,7 @@
    "name": "Miss Darling Tortoise",
    "col": "#6b4a38",
    "brand": "Miss Mahjong",
-   "sub": "Blonde tortoise backs, soft blue-grey layer",
+   "sub": "Blonde tortoise backs, soft gray layer",
    "backs": [
     [
      "BLONDE TORTOISE",
@@ -2376,8 +2376,8 @@
      "assets/colorcards/miss-darling-tortoise/back-tortoise.jpg"
     ],
     [
-     "BLUE-GREY",
-     "#cddbe4",
+     "DOVE GRAY",
+     "#c9ccd0",
      "middle layer"
     ],
     [
@@ -2404,7 +2404,7 @@
      "#f2b29c"
     ],
     [
-     "SAGE GREY",
+     "SAGE GRAY",
      "#9bafb2"
     ],
     [
@@ -2413,17 +2413,17 @@
     ]
    ],
    "racks": [
-    "Miss Mahjong Blonde Tortoise & Brass",
-    "Miss Mahjong Cornflower Blue Scalloped"
+    "Miss Mahjong Opal & Brass",
+    "Miss Mahjong Blonde Tortoise & Brass"
    ],
    "rack_imgs": {
-    "Miss Mahjong Blonde Tortoise & Brass": "assets/racks/card/miss-mahjong-blonde-tortoise--brass.png",
-    "Miss Mahjong Cornflower Blue Scalloped": "assets/racks/card/miss-mahjong-cornflower-blue-scalloped.png"
+    "Miss Mahjong Opal & Brass": "assets/racks/card/miss-mahjong-opal--brass.png",
+    "Miss Mahjong Blonde Tortoise & Brass": "assets/racks/card/miss-mahjong-blonde-tortoise--brass.png"
    },
    "tile": "assets/tiles/album/miss-darling-tortoise.jpg",
    "tag": [
     "Bows, ginger jars and a joker in sunglasses",
-    "blonde tortoise backs, blue-grey layer"
+    "blonde tortoise backs, soft gray layer"
    ],
    "mats": [
     "China Cabinet",
