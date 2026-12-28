@@ -1,17 +1,85 @@
 {
  "_about": "Tiffany Dec 3 2:31am: brands with a higher code out in the world (from linktr.ee/MJTI, checked Dec 3). Ask = equitable code. Gmail drafts saved in mahjmatchmaker@ (NOT sent; she sends when ready). Sheet: https://claude.ai/artifact/CpvVeJvkv1kzQPBRsuwEVL tab 'Equitable code asks'. Idea (not decided): equitable code as a criterion for staying in Find Your Mat-ch. When reading a brand's sales, remember a non-equitable code can lose the sale no matter what our pages do.",
- "checked": "2026-12-03",
+ "checked": "2026-12-28 (live linktr.ee/MJTI)",
  "brands": {
-  "Averill Mahjong": {"ours": 10, "elsewhere": 20, "mjti_exclusive": true, "draft_to": "hello@averillmahjong.com"},
-  "Brewtifully": {"ours": 15, "elsewhere": 20, "mjti_exclusive": true, "draft_to": "tracy@tracydawnbrewer.com"},
-  "Bird Bam Tiles": {"ours": 10, "elsewhere": 15, "mjti_exclusive": true, "draft_to": "ambassador@birdbamtiles.com"},
-  "Let's Be Besties": {"ours": 10, "elsewhere": 15, "mjti_exclusive": true, "draft_to": "laurie@letsbebesties.com", "note": "ours mats only"},
-  "Mahj Squad": {"ours": 10, "elsewhere": 15, "mjti_exclusive": true, "draft_to": "mahjsquad@gmail.com"},
-  "Noli June": {"ours": 10, "elsewhere": 15, "mjti_exclusive": true, "draft_to": "hello@nolijune.com"},
-  "YOLO Mahjong": {"ours": 10, "elsewhere": 15, "mjti_exclusive": true, "draft_to": "hello@yolomahjong.com"},
-  "Bird & Bamboo": {"ours": 10, "elsewhere": 15, "mjti_exclusive": false, "draft_to": "emilyk@birdandbamboo.com"},
-  "Mahj & Vine": {"ours": 10, "elsewhere": 15, "mjti_exclusive": false, "draft_to": "hello@mahjandvine.com"},
-  "Spools": {"ours": 10, "elsewhere": 15, "mjti_exclusive": false, "draft_to": "keen@shopspools.com"},
-  "Bespoke Mahjong": {"ours": 10, "elsewhere": "higher codes seen online (AI Overview MJTI 20% claim)", "mjti_exclusive": false, "draft_to": "info@bespokemahjong.com", "note": "0 sales ever"}
+  "Averill Mahjong": {
+   "ours": 10,
+   "elsewhere": 20,
+   "mjti_exclusive": true,
+   "draft_to": "hello@averillmahjong.com"
+  },
+  "Brewtifully": {
+   "ours": 15,
+   "elsewhere": 20,
+   "mjti_exclusive": true,
+   "draft_to": "tracy@tracydawnbrewer.com"
+  },
+  "Bird Bam Tiles": {
+   "ours": 10,
+   "elsewhere": 15,
+   "mjti_exclusive": true,
+   "draft_to": "ambassador@birdbamtiles.com"
+  },
+  "Let's Be Besties": {
+   "ours": 10,
+   "elsewhere": 15,
+   "mjti_exclusive": true,
+   "draft_to": "laurie@letsbebesties.com",
+   "note": "ours mats only"
+  },
+  "Mahj Squad": {
+   "ours": 10,
+   "elsewhere": 15,
+   "mjti_exclusive": true,
+   "draft_to": "mahjsquad@gmail.com"
+  },
+  "Noli June": {
+   "ours": 10,
+   "elsewhere": 15,
+   "mjti_exclusive": true,
+   "draft_to": "hello@nolijune.com"
+  },
+  "YOLO Mahjong": {
+   "ours": 10,
+   "elsewhere": 15,
+   "mjti_exclusive": true,
+   "draft_to": "hello@yolomahjong.com"
+  },
+  "Bird & Bamboo": {
+   "ours": 10,
+   "elsewhere": 15,
+   "mjti_exclusive": false,
+   "draft_to": "emilyk@birdandbamboo.com"
+  },
+  "Mahj & Vine": {
+   "ours": 10,
+   "elsewhere": 15,
+   "mjti_exclusive": false,
+   "draft_to": "hello@mahjandvine.com"
+  },
+  "Spools": {
+   "ours": 10,
+   "elsewhere": 10,
+   "mjti_exclusive": false,
+   "draft_to": "keen@shopspools.com",
+   "note": "was 15% on Dec 3; 10% on Dec 28 = equal now"
+  },
+  "Bespoke Mahjong": {
+   "ours": 10,
+   "elsewhere": "higher codes seen online (AI Overview MJTI 20% claim)",
+   "mjti_exclusive": false,
+   "draft_to": "info@bespokemahjong.com",
+   "note": "MJTI list shows 10% on Dec 28 = same as ours; Tiffany Dec 18 said MJTI gets more. 0 sales ever"
+  },
+  "Sweet Jojo Mahjong": {
+   "ours": 10,
+   "elsewhere": 15,
+   "mjti_exclusive": true
+  },
+  "Mahjong by SI": {
+   "ours": 10,
+   "elsewhere": 15,
+   "mjti_exclusive": true
+  }
  }
 }
