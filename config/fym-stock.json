@@ -1,6 +1,6 @@
 {
-"_about": "FYM stock check (In stock only filter). Written by scripts/fym/auto (store read from the cloud, 2026-12-26).",
-"checked": "2026-12-26",
+"_about": "FYM stock check (In stock only filter). Written by scripts/fym/auto (store read from the cloud, 2026-12-27).",
+"checked": "2026-12-27",
 "items": {
 "m:alb2:bespoke-mahjong-cranes-and-clouds": {
 "in": true,
@@ -797,7 +797,7 @@
 "price": 180.0
 },
 "m:brittmillsdesign.com/daphne-neoprene-mahjong-mat": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 90.0
 },
@@ -4711,8 +4711,9 @@
 "price": 65.0
 },
 "m:mahjmood.com/rally-in-pink-mat-four-winds-social-collab-mat-benefitting-pink-fund": {
-"in": true,
-"how": "preorder (store says unavailable, link says arriving / pre-order)"
+"in": false,
+"how": "shopify product",
+"price": 70.0
 },
 "m:mahjmood.com/secret-garden-mat": {
 "in": true,
@@ -6200,7 +6201,7 @@
 "price": 96.0
 },
 "m:shop.andersruff.com/harbor-house-mahjong-mat": {
-"in": false,
+"in": true,
 "how": "shopify product",
 "price": 96.0
 },
@@ -6325,7 +6326,7 @@
 "price": 96.0
 },
 "m:shop.andersruff.com/secret-garden-mahjong-mat": {
-"in": false,
+"in": true,
 "how": "shopify product",
 "price": 96.0
 },
@@ -11215,7 +11216,7 @@
 "price": 450.0
 },
 "t:hol:nivalee-blue": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 299.0
 },
@@ -11240,7 +11241,7 @@
 "price": 299.0
 },
 "t:hol:tinselle-ruby": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 299.0
 },
@@ -11368,7 +11369,7 @@
 "price": 145.0
 },
 "t:mahjongstudios.com/glitter-sparkle-mahjong-tiles-american-mahjong-tile-set-166-tiles-pink": {
-"in": false,
+"in": true,
 "how": "shopify product",
 "price": 225.0
 },
@@ -11986,12 +11987,12 @@
 "t:sweetjojomahjong.com/pink-pagoda-collection-american-mahjong-tile-set-160pc-1": {
 "in": true,
 "how": "shopify product",
-"price": 249.99
+"price": 209.99
 },
 "t:sweetjojomahjong.com/pink-shabby-chic-collection-american-mahjong-tile-set-160pc": {
 "in": true,
 "how": "shopify product",
-"price": 249.99
+"price": 209.99
 },
 "t:sweetjojomahjong.com/pink-western-collection-american-mahjong-tile-set-160pc": {
 "in": true,
@@ -15122,7 +15123,7 @@
 "price": 595.0
 },
 "t:missmahjong.com/miss-heirloom-american-mahjong-starter-set-with-racks": {
-"in": false,
+"in": true,
 "how": "shopify product",
 "price": 425.0
 },

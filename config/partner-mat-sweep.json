@@ -1,6 +1,6 @@
 {
  "_about": "Partner store mat sweep (Tiffany Oct 27 2:21am: \"This is going to get very old, me chasing down mats\"). Written by builder/partner_mat_sweep.py; read by builder/fym_gate.py [100].",
- "swept_at": "2026-12-27T02:23:05+00:00",
+ "swept_at": "2026-12-28T02:22:32+00:00",
  "fym_ref": "/tmp/fymauto/build/index.html",
  "stores": {
   "ohmymahjong.com": {
@@ -6128,7 +6128,7 @@
   },
   "soireeallday.co": {
    "brand": "Soirée All Day",
-   "status": "error (not a Shopify store / no products.json?): HTTP Error 429: Too Many Requests"
+   "status": "error (not a Shopify store / no products.json?): HTTP Error 404: Not Found"
   },
   "mahjpit.co": {
    "brand": "mahjpit.co",
@@ -6357,7 +6357,7 @@
   },
   "wrenmats.com": {
    "brand": "Wren Mats",
-   "status": "error (not a Shopify store / no products.json?): HTTP Error 429: Too Many Requests"
+   "status": "error (not a Shopify store / no products.json?): HTTP Error 404: Not Found"
   },
   "faitamainstudio.com": {
    "brand": "Fait à Main",
