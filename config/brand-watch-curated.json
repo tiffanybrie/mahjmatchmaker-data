@@ -488,6 +488,24 @@
  ],
  "coming_soon": [
   {
+   "partner": true,
+   "urgency": "LATER",
+   "found": "2026-12-27T20:55",
+   "date": "",
+   "day": "",
+   "time": "Spring 2027, no exact date",
+   "brand": "Mahj Mood",
+   "new": true,
+   "tag": "tiles",
+   "what": "Mahj Mood says new tiles are coming this spring. They were shown in Stories with Plum racks on the Four Winds Social Feral Auntie mat. No name or date yet.",
+   "buy": "https://mahjmood.com",
+   "url": "https://mahjmood.com",
+   "source": "IG story Sun 12/27",
+   "source_kind": "social",
+   "source_link": "https://www.instagram.com/stories/mahj_mood/",
+   "img_note": "no screenshot saved (Chrome dropped mid-run); text-only until a clean photo"
+  },
+  {
    "brand": "Mahj Pit",
    "partner": true,
    "new": true,
@@ -10484,7 +10502,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-27T18:30",
+ "updated": "2026-12-27T20:55",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
