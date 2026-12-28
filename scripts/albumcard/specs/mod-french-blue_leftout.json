@@ -1,0 +1,562 @@
+{
+ "mod-french-blue": [
+  {
+   "name": "Fruit Stripe",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/fruit-stripe-mahjong-mat",
+   "reason": "Close: every stripe color is on the tiles, but it is very busy next to patterned faces.",
+   "why": "Close: every stripe color is on the tiles, but it is very busy next to patterned faces.",
+   "img": "assets/albums/leftout/mod-french-blue/lets-be-besties-fruit-stripe.jpg",
+   "borderline": true
+  },
+  {
+   "name": "Deco Darling",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/deco-darling-mahjong-mat",
+   "reason": "Close: right era and colors, but the pattern is strong and dark against the tile faces.",
+   "why": "Close: right era and colors, but the pattern is strong and dark against the tile faces.",
+   "img": "assets/albums/leftout/mod-french-blue/lets-be-besties-deco-darling.jpg",
+   "borderline": true
+  },
+  {
+   "name": "Somebody to Love",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/somebody-to-love-lillian-claire-designs-artist-mahjong-mat",
+   "reason": "Close: retro petals in the right colors; the cream center leaves the blue tiles on their own.",
+   "why": "Close: retro petals in the right colors; the cream center leaves the blue tiles on their own.",
+   "img": "assets/albums/leftout/mod-french-blue/lets-be-besties-somebody-to-love.jpg",
+   "borderline": true
+  },
+  {
+   "name": "Willow",
+   "brand": "Britt Mills",
+   "fym": "brittmillsdesign.com/willow-neoprene-mahjong-mat",
+   "reason": "Close: fun plates in blue, orange and green; the gray-blue ground is duller than the tiles.",
+   "why": "Close: fun plates in blue, orange and green; the gray-blue ground is duller than the tiles.",
+   "img": "assets/albums/leftout/mod-french-blue/britt-mills-willow.jpg",
+   "borderline": true
+  },
+  {
+   "name": "Starling",
+   "brand": "Oh My Mahjong",
+   "fym": "www.ohmymahjong.com/starling-mat-in-tube",
+   "reason": "Close: light blue and coral, but the green border runs more jade than the tile green.",
+   "why": "Close: light blue and coral, but the green border runs more jade than the tile green.",
+   "img": "assets/albums/leftout/mod-french-blue/oh-my-mahjong-starling.jpg",
+   "borderline": true
+  },
+  {
+   "name": "Alys",
+   "brand": "Oh My Mahjong",
+   "fym": "www.ohmymahjong.com/lily-mat-in-tube-copy",
+   "reason": "Close: bright blue and green with pink; stronger than the tile blue.",
+   "why": "Close: bright blue and green with pink; stronger than the tile blue.",
+   "img": "assets/albums/leftout/mod-french-blue/oh-my-mahjong-alys.jpg",
+   "borderline": true
+  },
+  {
+   "name": "Mid Century Pop",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/mid-century-pop-neoprene-mahjong-mat",
+   "reason": "Close: the same mat as Seasons Mid-Century in orange and green. The red one is in.",
+   "why": "Close: the same mat as Seasons Mid-Century in orange and green. The red one is in.",
+   "img": "assets/albums/leftout/mod-french-blue/lets-be-besties-mid-century-pop.jpg",
+   "borderline": true
+  },
+  {
+   "name": "Scalloped Blue and Green",
+   "brand": "YOLO Mahjong",
+   "fym": "www.yolomahjong.com/scalloped-blue-green-mahjong-mat",
+   "reason": "Close: the right blue with a soft green wave, a little plain.",
+   "why": "Close: the right blue with a soft green wave, a little plain.",
+   "img": "assets/albums/leftout/mod-french-blue/yolo-mahjong-scalloped-blue-and-green.jpg",
+   "borderline": true
+  },
+  {
+   "name": "Azure Harbor Regatta",
+   "brand": "Bougie Mahjong",
+   "fym": "bougiemahjong.com/azure-harbor-regatta-mahjong-mat",
+   "reason": "Close: blue, pink and green, but a beach scene pulls away from the mod look.",
+   "why": "Close: blue, pink and green, but a beach scene pulls away from the mod look.",
+   "img": "assets/albums/leftout/mod-french-blue/bougie-mahjong-azure-harbor-regatta.jpg",
+   "borderline": true
+  },
+  {
+   "name": "Bee Sweet",
+   "brand": "Mahjong by SI",
+   "fym": "mahjongbysi.com/rts-261211-117",
+   "reason": "Close: soft blue with a daisy and a bee; the cartoon style is not for everyone.",
+   "why": "Close: soft blue with a daisy and a bee; the cartoon style is not for everyone.",
+   "img": "assets/albums/leftout/mod-french-blue/mahjong-by-si-bee-sweet.jpg",
+   "borderline": true
+  },
+  {
+   "name": "Gingham - Americana",
+   "brand": "Miss Mahjong",
+   "fym": "missmahjong.com/gingham-americana-mahjong-playing-mat",
+   "reason": "Close: light blue gingham from Miss Mahjong; the only photo is at an angle, so I need a flat one.",
+   "why": "Close: light blue gingham from Miss Mahjong; the only photo is at an angle, so I need a flat one.",
+   "img": "assets/albums/leftout/mod-french-blue/miss-mahjong-gingham-americana.jpg",
+   "borderline": true
+  },
+  {
+   "name": "Butterfly Belle",
+   "brand": "Mahjong Register",
+   "fym": "mahjongregister.com/butterfly-belle-neoprene-mahjong-mat",
+   "reason": "Close: blue and pink butterflies; the pink is paler than the tile pink.",
+   "why": "Close: blue and pink butterflies; the pink is paler than the tile pink.",
+   "img": "assets/albums/leftout/mod-french-blue/mahjong-register-butterfly-belle.jpg",
+   "borderline": true
+  },
+  {
+   "name": "Gingham - Teal Bloom",
+   "brand": "Peace Love Mahjong",
+   "fym": "peacelovemahjong.com/mahjong-mats-plaid-striped?v=52798578917668",
+   "reason": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "why": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "img": "assets/albums/leftout/mod-french-blue/peace-love-mahjong-gingham-teal-bloom.jpg",
+   "borderline": false
+  },
+  {
+   "name": "East Meets West  · Sky blue",
+   "brand": "Bam Bird Boutique",
+   "fym": "bambirdboutique.com/east-meets-west-neoprene-mahjong-mat--sky-blue",
+   "reason": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "why": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "img": "assets/albums/leftout/mod-french-blue/bam-bird-boutique-east-meets-west-sky-blue.jpg",
+   "borderline": false
+  },
+  {
+   "name": "Border – Aqua",
+   "brand": "Peace Love Mahjong",
+   "fym": "peacelovemahjong.com/mahjong-mats-solid-borders?v=52799717736740",
+   "reason": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "why": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "img": "assets/albums/leftout/mod-french-blue/peace-love-mahjong-border-aqua.jpg",
+   "borderline": false
+  },
+  {
+   "name": "Blue Stripes",
+   "brand": "Peace Love Mahjong",
+   "fym": "peacelovemahjong.com/mahjong-mats-hanukkah?v=67570489458980",
+   "reason": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "why": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "img": "assets/albums/leftout/mod-french-blue/peace-love-mahjong-blue-stripes.jpg",
+   "borderline": false
+  },
+  {
+   "name": "Barn Owl",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/barn-owl-wanda-viola-mahjong-mat",
+   "reason": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "why": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "img": "assets/albums/leftout/mod-french-blue/lets-be-besties-barn-owl.jpg",
+   "borderline": false
+  },
+  {
+   "name": "Blue Heron",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/blue-heron-wanda-viola-artist-mahjong-mat",
+   "reason": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "why": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "img": "assets/albums/leftout/mod-french-blue/lets-be-besties-blue-heron.jpg",
+   "borderline": false
+  },
+  {
+   "name": "Blue Italian Summer",
+   "brand": "Sweet Jojo Mahjong",
+   "fym": "sweetjojomahjong.com/mahjmat-italiansummer-bu-coast-mahjong-mat-for-table",
+   "reason": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "why": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "img": "assets/albums/leftout/mod-french-blue/sweet-jojo-mahjong-blue-italian-summer.jpg",
+   "borderline": false
+  },
+  {
+   "name": "Umbrella  · Sky blue",
+   "brand": "Bam Bird Boutique",
+   "fym": "bambirdboutique.com/neoprene-umbrella-mahjong-mat--sky-blue",
+   "reason": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "why": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "img": "assets/albums/leftout/mod-french-blue/bam-bird-boutique-umbrella-sky-blue.jpg",
+   "borderline": false
+  },
+  {
+   "name": "Imperial Mat in Tube",
+   "brand": "Oh My Mahjong",
+   "fym": "ohmymahjong.com/imperial-mat-w-tube",
+   "reason": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "why": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "img": "assets/albums/leftout/mod-french-blue/oh-my-mahjong-imperial-mat-in-tube.jpg",
+   "borderline": false
+  },
+  {
+   "name": "Sky Blue Florals",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/sky-blue-florals-mahjong-mat",
+   "reason": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "why": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "img": "assets/albums/leftout/mod-french-blue/lets-be-besties-sky-blue-florals.jpg",
+   "borderline": false
+  },
+  {
+   "name": "Isla",
+   "brand": "Oh My Mahjong",
+   "fym": "www.ohmymahjong.com/isla-mat-in-tube",
+   "reason": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "why": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "img": "assets/albums/leftout/mod-french-blue/oh-my-mahjong-isla.jpg",
+   "borderline": false
+  },
+  {
+   "name": "Rebekah’s Wedding Pattern Mat",
+   "brand": "Middle & Main Mahjong",
+   "fym": "www.middleandmainmahjong.com/rebekah-s-wedding-pattern-mat",
+   "reason": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "why": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "img": "assets/albums/leftout/mod-french-blue/middle-main-mahjong-rebekah-s-wedding-pattern-mat.jpg",
+   "borderline": false
+  },
+  {
+   "name": "Bandana Social Sunday Morning",
+   "brand": "Mahjong by SI",
+   "fym": "mahjongbysi.com/west-coast-wc261211262",
+   "reason": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "why": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "img": "assets/albums/leftout/mod-french-blue/mahjong-by-si-bandana-social-sunday-morning.jpg",
+   "borderline": false
+  },
+  {
+   "name": "Celery Leopard",
+   "brand": "Mahjong by SI",
+   "fym": "mahjongbysi.com/rts-261211-255",
+   "reason": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "why": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "img": "assets/albums/leftout/mod-french-blue/mahjong-by-si-celery-leopard.jpg",
+   "borderline": false
+  },
+  {
+   "name": "Floral Scrolls",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/floral-scrolls-mahjong-mat",
+   "reason": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "why": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "img": "assets/albums/leftout/mod-french-blue/lets-be-besties-floral-scrolls.jpg",
+   "borderline": false
+  },
+  {
+   "name": "Cottage",
+   "brand": "Bird Bam Tiles",
+   "fym": "birdbamtiles.com/blue-and-white-mahjong-mat",
+   "reason": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "why": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "img": "assets/albums/leftout/mod-french-blue/bird-bam-tiles-cottage.jpg",
+   "borderline": false
+  },
+  {
+   "name": "Radiance",
+   "brand": "Oh My Mahjong",
+   "fym": "www.ohmymahjong.com/radiance-mat",
+   "reason": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "why": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "img": "assets/albums/leftout/mod-french-blue/oh-my-mahjong-radiance.jpg",
+   "borderline": false
+  },
+  {
+   "name": "Bejeweled Dream",
+   "brand": "Mahj Squad",
+   "fym": "mahjsquadshop.com/bejeweled-dream-mahjong-mat",
+   "reason": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "why": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "img": "assets/albums/leftout/mod-french-blue/mahj-squad-bejeweled-dream.jpg",
+   "borderline": false
+  },
+  {
+   "name": "Blue Dots and Stripes",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/dots-and-stripes-travel-mahjong-mat-mahj-game-tabletop-20-9-inch",
+   "reason": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "why": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "img": "assets/albums/leftout/mod-french-blue/lets-be-besties-blue-dots-and-stripes.jpg",
+   "borderline": false
+  },
+  {
+   "name": "Chinoiserie Blue and Green",
+   "brand": "Mahj & Vine",
+   "fym": "mahjandvine.com/chinoiserie-song-bird-copy",
+   "reason": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "why": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "img": "assets/albums/leftout/mod-french-blue/mahj-vine-chinoiserie-blue-and-green.jpg",
+   "borderline": false
+  },
+  {
+   "name": "Palm Estate",
+   "brand": "Anders Ruff",
+   "fym": "shop.andersruff.com/palm-estate-mahjong-mat",
+   "reason": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "why": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "img": "assets/albums/leftout/mod-french-blue/anders-ruff-palm-estate.jpg",
+   "borderline": false
+  },
+  {
+   "name": "Cottage Bloom – Blue Floral American",
+   "brand": "Bam! Let's Mahjong",
+   "fym": "www.bamletsmahjong.com/cottage-bloom-mahjong-mat-blue-floral-american-mahjong-mat",
+   "reason": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "why": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "img": "assets/albums/leftout/mod-french-blue/bam-lets-mahjong-cottage-bloom-blue-floral-american.jpg",
+   "borderline": false
+  },
+  {
+   "name": "Willow & Wings",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/willow-wings-neoprene-mahjong-mat",
+   "reason": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "why": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "img": "assets/albums/leftout/mod-french-blue/lets-be-besties-willow-wings.jpg",
+   "borderline": false
+  },
+  {
+   "name": "Pink Winds",
+   "brand": "Amanda Toppe",
+   "fym": "alb:coquette:Pink Winds",
+   "reason": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "why": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "img": "assets/albums/leftout/mod-french-blue/amanda-toppe-pink-winds.jpg",
+   "borderline": false
+  },
+  {
+   "name": "Peacock Round",
+   "brand": "YOLO Mahjong",
+   "fym": "www.yolomahjong.com/peacock-round-mahjong-mat-ship-folded",
+   "reason": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "why": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "img": "assets/albums/leftout/mod-french-blue/yolo-mahjong-peacock-round.jpg",
+   "borderline": false
+  },
+  {
+   "name": "Sandbar Compass",
+   "brand": "Mahjong by SI",
+   "fym": "mahjongbysi.com/rts-261211-149",
+   "reason": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "why": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "img": "assets/albums/leftout/mod-french-blue/mahjong-by-si-sandbar-compass.jpg",
+   "borderline": false
+  },
+  {
+   "name": "Paisley Blues",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/paisley-blues-lillian-claire-designs-artist-mahjong-mat",
+   "reason": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "why": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "img": "assets/albums/leftout/mod-french-blue/lets-be-besties-paisley-blues.jpg",
+   "borderline": false
+  },
+  {
+   "name": "Salty",
+   "brand": "Mahjong by SI",
+   "fym": "mahjongbysi.com/west-coast-wc261211154",
+   "reason": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "why": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "img": "assets/albums/leftout/mod-french-blue/mahjong-by-si-salty.jpg",
+   "borderline": false
+  },
+  {
+   "name": "Daisy Chain Reaction",
+   "brand": "Mahjong by SI",
+   "fym": "mahjongbysi.com/rts-261211-219",
+   "reason": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "why": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "img": "assets/albums/leftout/mod-french-blue/mahjong-by-si-daisy-chain-reaction.jpg",
+   "borderline": false
+  },
+  {
+   "name": "Beautiful Beginnings: A New Mahjong Player’s Mat",
+   "brand": "Middle & Main Mahjong",
+   "fym": "www.middleandmainmahjong.com/seabee-avenue-monstera-plant-mat-copy",
+   "reason": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "why": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "img": "assets/albums/leftout/mod-french-blue/middle-main-mahjong-beautiful-beginnings-a-new-mahjong-player-s-mat.jpg",
+   "borderline": false
+  },
+  {
+   "name": "Riviera Rendezvous",
+   "brand": "Mahjong by SI",
+   "fym": "mahjongbysi.com/west-coast-wc261211096",
+   "reason": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "why": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "img": "assets/albums/leftout/mod-french-blue/mahjong-by-si-riviera-rendezvous.jpg",
+   "borderline": false
+  },
+  {
+   "name": "Cobalto",
+   "brand": "Mahjong by SI",
+   "fym": "mahjongbysi.com/cobalto-mahjong-mat",
+   "reason": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "why": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "img": "assets/albums/leftout/mod-french-blue/mahjong-by-si-cobalto.jpg",
+   "borderline": false
+  },
+  {
+   "name": "Seaside Social",
+   "brand": "Mahjong by SI",
+   "fym": "mahjongbysi.com/west-coast-wc261211109",
+   "reason": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "why": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "img": "assets/albums/leftout/mod-french-blue/mahjong-by-si-seaside-social.jpg",
+   "borderline": false
+  },
+  {
+   "name": "Porch Blooms",
+   "brand": "Mahjong by SI",
+   "fym": "www.mahjongbysi.com/porch-blooms-mahjong-mat",
+   "reason": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "why": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "img": "assets/albums/leftout/mod-french-blue/mahjong-by-si-porch-blooms.jpg",
+   "borderline": false
+  },
+  {
+   "name": "Petalwing",
+   "brand": "Virora Mahjong",
+   "fym": "www.viroramahjong.com/petalwing",
+   "reason": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "why": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "img": "assets/albums/leftout/mod-french-blue/virora-mahjong-petalwing.jpg",
+   "borderline": false
+  },
+  {
+   "name": "Deep Sea Besties",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/deep-sea-besties-neoprene-mahjong-mat",
+   "reason": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "why": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "img": "assets/albums/leftout/mod-french-blue/lets-be-besties-deep-sea-besties.jpg",
+   "borderline": false
+  },
+  {
+   "name": "El Tigre",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/el-tigre-lillian-claire-designs-artist-mahjong-mat",
+   "reason": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "why": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "img": "assets/albums/leftout/mod-french-blue/lets-be-besties-el-tigre.jpg",
+   "borderline": false
+  },
+  {
+   "name": "Azulejo Celeste",
+   "brand": "Mahjong by SI",
+   "fym": "mahjongbysi.com/rts-261211-204",
+   "reason": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "why": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "img": "assets/albums/leftout/mod-french-blue/mahjong-by-si-azulejo-celeste.jpg",
+   "borderline": false
+  },
+  {
+   "name": "Pink Shabby Chic",
+   "brand": "Sweet Jojo Mahjong",
+   "fym": "sweetjojomahjong.com/pink-shabby-chic-collection-mahjong-mat-for-table-shipped-rolled",
+   "reason": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "why": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "img": "assets/albums/leftout/mod-french-blue/sweet-jojo-mahjong-pink-shabby-chic.jpg",
+   "borderline": false
+  },
+  {
+   "name": "Something Blue",
+   "brand": "Anders Ruff",
+   "fym": "shop.andersruff.com/something-blue-mahjong-mat",
+   "reason": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "why": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "img": "assets/albums/leftout/mod-french-blue/anders-ruff-something-blue.jpg",
+   "borderline": false
+  },
+  {
+   "name": "Crane Expectations",
+   "brand": "Mahjong by SI",
+   "fym": "mahjongbysi.com/rts-261211-257",
+   "reason": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "why": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "img": "assets/albums/leftout/mod-french-blue/mahjong-by-si-crane-expectations.jpg",
+   "borderline": false
+  },
+  {
+   "name": "Let's Be Refined! – Soft Blue",
+   "brand": "Let's Mahj On",
+   "fym": "www.letsmahj-on.com/lets-be-refined-mahjong-mats?v=47969268465769",
+   "reason": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "why": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "img": "assets/albums/leftout/mod-french-blue/lets-mahj-on-lets-be-refined-soft-blue.jpg",
+   "borderline": false
+  },
+  {
+   "name": "Sea of Hydrangeas",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/sea-of-hydrangeas-neoprene-mahjong-mat",
+   "reason": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "why": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "img": "assets/albums/leftout/mod-french-blue/lets-be-besties-sea-of-hydrangeas.jpg",
+   "borderline": false
+  },
+  {
+   "name": "Blue Harvest",
+   "brand": "Mahjong by SI",
+   "fym": "mahjongbysi.com/blue-harvest-mahjong-mat",
+   "reason": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "why": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "img": "assets/albums/leftout/mod-french-blue/mahjong-by-si-blue-harvest.jpg",
+   "borderline": false
+  },
+  {
+   "name": "Pastel Rainbow Round",
+   "brand": "YOLO Mahjong",
+   "fym": "www.yolomahjong.com/pastel-rainbow-round-mahjong-mat",
+   "reason": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "why": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "img": "assets/albums/leftout/mod-french-blue/yolo-mahjong-pastel-rainbow-round.jpg",
+   "borderline": false
+  },
+  {
+   "name": "Garden Hydrangea",
+   "brand": "Anders Ruff",
+   "fym": "shop.andersruff.com/garden-hydrangea-mahjong-mat",
+   "reason": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "why": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "img": "assets/albums/leftout/mod-french-blue/anders-ruff-garden-hydrangea.jpg",
+   "borderline": false
+  },
+  {
+   "name": "Funny Lady",
+   "brand": "Let's Be Besties",
+   "fym": "letsbebesties.com/funny-lady-neoprene-mahjong-mat",
+   "reason": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "why": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "img": "assets/albums/leftout/mod-french-blue/lets-be-besties-funny-lady.jpg",
+   "borderline": false
+  },
+  {
+   "name": "Hydrangea Heaven",
+   "brand": "Mahjong by SI",
+   "fym": "mahjongbysi.com/rts-261211-62",
+   "reason": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "why": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "img": "assets/albums/leftout/mod-french-blue/mahjong-by-si-hydrangea-heaven.jpg",
+   "borderline": false
+  },
+  {
+   "name": "House of Hydrangea",
+   "brand": "Anders Ruff",
+   "fym": "shop.andersruff.com/house-of-hydrangea-mahjong-mat",
+   "reason": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "why": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "img": "assets/albums/leftout/mod-french-blue/anders-ruff-house-of-hydrangea.jpg",
+   "borderline": false
+  },
+  {
+   "name": "Hydrangea",
+   "brand": "Miss Mahjong",
+   "fym": "missmahjong.com/hydrangea-mahjong-playing-mat-pre-order",
+   "reason": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "why": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
+   "img": "assets/albums/leftout/mod-french-blue/miss-mahjong-hydrangea.jpg",
+   "borderline": false
+  }
+ ]
+}
