@@ -1,4 +1,4 @@
-# Why we are "all or nothing" on the Oh My Mahjong search, Simply Mahj, and the Instagram topic pages (Main, Sun Dec 27 2026, 8:15pm to 8:45pm ET)
+# Why we are "all or nothing" on the Oh My Mahjong search, Simply Mahj, and the Instagram topic pages (Main, Sun Dec 27 2026, 8:15pm to 8:40pm ET)
 
 Her questions (phone, 8:15pm, 8:17pm with three 8:16pm screenshots, 8:20pm):
 - "Why does google seem to give so much authority to this site - https://www.simplymahj.com/discounts"
@@ -68,7 +68,7 @@ Six pages read signed out 8:21-8:26pm: oh-my-mahjong-discount-code-20, oh-my-mah
 - mahjong4friends.com/teachers: a free teacher directory, 478 teachers in 47 states, 6 in Kentucky; she is not listed; entries have website and Instagram fields; "Submit Your Info" form.
 
 ## 7. What follows (her decisions; nothing done)
-1. Stop redesigning the Oh My Mahjong page. Main's 6:50pm plan to swap the Thursday version in on Dec 28 is WITHDRAWN (told her 8:40pm). Her every-two-days refresh rule stands on the current layout until she says otherwise.
+1. Stop redesigning the Oh My Mahjong page. Main's 6:50pm plan to swap the Thursday version in on Dec 28 is WITHDRAWN (told her about 8:38pm). Her every-two-days refresh rule stands on the current layout until she says otherwise.
 2. A second pulled page that carries MAHJMATCH: SimplyCodes Help Center note (asked 2:58pm and again tonight); Wethrift (email only: her rule) and TenereTeam (account: her rule) stay closed unless she opens them.
 3. Reel test: code-first opening line on four existing reels (Juniper, Sadie Jane, Beaumont, Year of the Goat; never Coquette), exact lines to her first. Her Dec 7 "no code-first line on every NEW post" is untouched and not re-asked.
 4. Authority, January: teacher-directory listings, the Oh My Mahjong locator entry, links from her other business sites and partner brands; complete the same-brand data on every page; Facebook Page Intro.
