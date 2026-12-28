@@ -1,0 +1,6 @@
+{"_about":"Mirror of HQ doc aioCloud/check-groups (the list the Google check task reads). Change HQ and this file together. Tiffany's yes Dec 28 2026 1:50pm. Values = code page slugs without '-discount-code'. Gate: scripts/checks/google_checks_cover_partners.py.",
+"group1":["oh-my-mahjong","bam-bird-boutique","my-fair-mahjong","miss-mahjong","yellow-mountain-imports","peace-love-mahjong","britt-mills","charleston-mahjong-club"],
+"group2":["anders-ruff","mini-mahjer","maison-mahj","mac-and-miller-mahjong","tigre-de-tartan","bird-and-bamboo","virora-mahjong","sweet-jojo-mahjong","mahj-mood","hip-hip-mahjong","spools","bam-lets-mahjong"],
+"wednesday":["bloomjong","mahjong-studios","lets-be-besties","mahjong-register","royal-mahjong-society","bird-bam-tiles","lemondrop-mahjong","lets-mahj-on","mahj-pit","mahjilune","mahjong-by-si","noli-june","soiree-all-day","splash-of-color"],
+"thursday":["the-mahjong-press","wren-mats","yolo-mahjong","amanda-toppe","averill-mahjong","amahj","bespoke-mahjong","mah-jongg-maven","i-love-mahj","mahj-and-vine","mahj-squad","middle-and-main-mahjong","brewtifully"],
+"not_checked":{"mahjong-co":"partner closed","sunday-mahjong":"no code of ours to look for"}}

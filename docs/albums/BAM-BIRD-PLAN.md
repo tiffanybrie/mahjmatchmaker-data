@@ -25,21 +25,16 @@ Tiffany, Dec 18 2:48am: Bam Bird asked for all of their tile sets to be made int
 
 16 colourways: 4 live, 1 built, 11 to make (4 of those sold out today). Travel sets are left out here, the same as in Find Your Mat-ch.
 
-## Calendar (one album a week; in-stock sets first; a sold-out set waits for its restock)
+## Calendar (REPLACED Dec 28 2026 by what Tiffany told Bam Bird in her Instagram DM, 1:18pm)
 
-| Week of | Album | Why then |
-|---|---|---|
-| Jan 4 | Origami Timber | Already built. Re-run through the album steps; it also feeds the men's article. |
-| Jan 11 | Origami Azure | Same faces as Timber, so the profile and layout carry over. |
-| Jan 18 | East Meets West Emerald | In stock. |
-| Jan 25 | East Meets West Periwinkle | Same faces as Emerald. |
-| Feb 1 | Boots & Bubbles Pink Swirl | Opens the pink run. |
-| Feb 8 | Virora Petalée | Her pick for February. Album exists (40 card files); page not live; back through the current steps. |
-| Feb 15 | Classic Rose | Pink, in stock. |
-| Feb 22 | MCM Olive/Pink | Pink again, closes the run. |
-| March | Boots & Bubbles Blue Swirl, then Classic Lavender, Classic Teal, MCM Navy/Olive, East Meets West Tortoise as each restocks | |
+| When | Albums |
+|---|---|
+| January, blue | Boots & Bubbles Blue Swirl; Origami Azure + Timber as a double album; East Meets West Periwinkle if it fits |
+| February, pink (Valentine's) | Classic Rose; Boots & Bubbles Pink Swirl (her earlier pick Virora Petalée also sits here) |
+| March | MCM double album: Olive/Pink + Navy/Olive |
+| 2027, no date | Classic Tortoise gets a 2027 update; Classic Lavender, Classic Teal, East Meets West Emerald and East Meets West Tortoise Shell "will definitely be put on the calendar" |
 
-Every launch lands Tuesday to Thursday, when brands are at work, never on a holiday (the Deco albums went out on Thanksgiving and Bam Bird was not there to share). She invites the brand to collaborate on the post herself; Claude does not ask ahead.
+She likes to time them with restocks when possible; not required. All 11 not yet live have round 1 review pages or finished cards. The old week-by-week table is in git history (Dec 18).
 
 ## How we make albums faster
 

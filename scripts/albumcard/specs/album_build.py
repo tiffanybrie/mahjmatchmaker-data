@@ -30,6 +30,9 @@ NOT_FOR_TIMBER = ['Bird & Bamboo ' + n for n in ('Retro Mustard', 'Dijon', 'Mang
                   'Turquoise Blue', 'Turks Blue', 'Tiffany Dusk', 'Mermaid', 'Jade', 'Icy Mint', 'Lime Green', 'Carrot', 'Orange', 'Persimmon',
                   'True Black', 'Blackboard Black', 'Dark Navy')]  # 9:02am: no black racks on these mats; navy = Bam Bird Indigo
 SOLDOUT = {}
+# Dec 28 2026 (Tiffany): racks too short for a tile brand (config/tile-rack-fit.json), e.g. no 18.5 inch racks with Miss Mahjong tiles
+FIT = json.load(open(R + 'config/tile-rack-fit.json'))['brands'].get(CC['brand'], {}); FITBAD = []
+RLEN = json.load(open(R + 'config/rack-lengths.json'))['inches']
 
 # Nov 24 (Playbook Nov 23 rack rules): diversify rack brands; partner racks measured from their real card PNGs
 import numpy as _np
@@ -116,6 +119,8 @@ for c in A['mats']:
         for l in pick(m, exclude=list(TRACKS) + _over + mr, k=8, maxn=2):
             if l not in mr: mr.append(l); break
     if all(l in SOLDOUT for l in mr): mr = mr + ['Bird & Bamboo Light Pink']  # never only out-of-stock racks
+    _bad = [l for l in mr if any(l.startswith(b + ' ') for b in FIT.get('no_rack_brands', [])) or RLEN.get(l, 99) < FIT.get('min_len', 0)]
+    if _bad: FITBAD.append(f'{brand} {nm}: {_bad}')
     rnotes = [f'{l}: {SOLDOUT[l]}' for l in mr if l in SOLDOUT]
     for l in mr: RUSE[l] = RUSE.get(l, 0) + 1
     fn = f"{KEY}-mahjong-tiles-{slug(brand)}-{slug(nm)}-mat.jpg"; n = len(cards) + 1
@@ -132,6 +137,7 @@ json.dump({'set': CC['name'], 'status': "DRAFT: Claude's own picks, pending Tiff
            'title_color': CC['col'], 'tile': CC['tile'],
            'racks_note': CC.get('racks_note', 'tile racks = ' + ' + '.join(TRACKS)) + '; mat racks = partner racks first, picked from each mat\'s own colours (accent, not tonal), else nearest Bird & Bamboo'},
           open(W + '/manifest.json', 'w'), indent=1, ensure_ascii=False)
+if FITBAD: sys.exit('REFUSED (rack too short for these tiles, config/tile-rack-fit.json): give these mats other racks:\n  ' + '\n  '.join(FITBAD))
 print(len(cards), 'cards')
 sys.path.insert(0, R + 'scripts/checks'); import rack_colour_check as _RC
 _b = _RC.run(R + SPECF)

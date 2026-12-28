@@ -4,7 +4,7 @@
  "name": "Miss Darling Tortoise",
  "brand": "Miss Mahjong",
  "fym_slug": "miss-miss-darling-tortoise",
- "status": "REVIEW PAGE SENT Dec 20 2026 (round 1, 48 cards)",
+ "status": "REVIEW PAGE ROUND 2 SENT Dec 28 2026 2:06pm ET (51 cards: 45 everyday + 6 holiday; 8 new)",
  "product": {
   "url": "https://missmahjong.com/products/miss-darling-mahjong-tile-set-tortoise",
   "title": "Miss Darling: Mahjong Tile Set - Tortoise",
@@ -2257,7 +2257,7 @@
     "items": [
      {
       "key": "joker-sunglasses",
-      "label": "Joker: the lady in sunglasses and a red scarf"
+      "label": "Miss Darling Joker"
      },
      {
       "key": "soap-greek-key",
@@ -2328,19 +2328,159 @@
    }
   ],
   "default": 0,
-  "chosen": null
+  "chosen": 0
  },
  "review": {
   "url": "https://claude.ai/artifact/UYncotDUy1b4F6q7sPEzFY",
   "slug": "df16e9d4-b780-40a5-8241-edafe6e0a777",
   "sent": "2026-12-20T01:13-05:00",
-  "round": 1,
-  "version": "1797747191-eaeb"
+  "round": 2,
+  "version": "1798484776-a6f6",
+  "round2_sent": "2026-12-28T14:06-05:00",
+  "round1_done": "2026-12-27T23:15-05:00"
  },
  "hq_albums": {
-  "at": "2026-12-20T06:13:40Z",
-  "round": 1,
+  "at": "2026-12-28T14:14-05:00",
+  "round": 2,
   "url": "https://claude.ai/artifact/UYncotDUy1b4F6q7sPEzFY",
-  "version": 144
- }
+  "version": 165
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "applied_at": "2026-12-28T13:47:11-05:00",
+   "changes": [
+    "Your order is in, top to bottom.",
+    "Taken out: Gingerbread Gingham, Astor Place, Lacquer Red, Peony Paradise.",
+    "No Oh My Mahjong or 18.5\" racks anywhere. New racks on Bow Tied, Wicker Frame Plaid, The Hunt Club, Brownstone Bloom, Year of the Horse and Boho Western Cowgirl.",
+    "Your racks: Champagne + Slate Blue on Bees & Bows, white on Novella, Tudor + Oak on The Country House, Dark Green on Blackwatch Plaid, Walnut on Bow Tied.",
+    "Oh My Mahjong Cognac swapped for Charleston Mahjong Club's brown leatherette.",
+    "The 7 mats you put back have real cards now, marked new. Put them where you want them.",
+    "The joker is now \"Miss Darling Joker.\"",
+    "Left out shows only close calls. Cards / Grid now changes the holiday section too.",
+    "Facebook groups: no recommendations found for this set yet, so no mat carries a group label (last looked Dec 19)."
+   ],
+   "anything": "The joker needs a new name - “Miss Darling Joker”\n\nNo omm racks allowed, Miss Mahjong tiles are too big for them.  Same for any 18.5” racks",
+   "done": true,
+   "answers": {
+    "adds": [],
+    "anything": "The joker needs a new name - “Miss Darling Joker”\n\nNo omm racks allowed, Miss Mahjong tiles are too big for them.  Same for any 18.5” racks",
+    "cover": 0,
+    "done": true,
+    "faces": [
+     "joker-sunglasses",
+     "soap-greek-key",
+     "dot-7",
+     "bam-5",
+     "flower-horse"
+    ],
+    "finds": {},
+    "notes": {
+     "brewtifully-bees-and-bows": "Remove yellow rack, replace with a blue, replace cream with Bird & Bamboo ChampagneiQ",
+     "britt-mills-novella": "Replace peachy rack with white racks",
+     "etsy-wicker-frame-plaid": "No OMM racks on this album, the tiles are too large.  Replace with something else",
+     "lets-be-besties-the-country-house": "For racks use Tudor and PLM oak",
+     "mahjong-by-si-the-hunt-club": "No omm Racks",
+     "miss-mahjong-blackwatch-plaid": "Replace BBB Evergreen with Peace Love Mahjong Dark Green",
+     "miss-mahjong-bow-tied": "Remove OMM tortoise, those racks are too small for these tiles.  Replace with Bam Bird Boutique walnut",
+     "oh-my-mahjong-cognac": "There are other leatherettes I would like better with these.  Replace with Charleston Mahjong Club’s leatherette"
+    },
+    "order": {
+     "hol": [
+      "piper-chase-studios-christmas-tree-trellis",
+      "amazon-gingerbread-gingham",
+      "amazon-christmas-tree-gingham",
+      "peace-love-mahjong-nutcracker-noel-red-and-green",
+      "lets-be-besties-christmas-tradition"
+     ],
+     "main": [
+      "miss-mahjong-bow-tied",
+      "wren-mats-checkers",
+      "miss-mahjong-giverny",
+      "mahj-mood-secret-garden-mat",
+      "miss-mahjong-china-cabinet",
+      "lets-be-besties-blue-me-away",
+      "wren-mats-cottage-core",
+      "brewtifully-bees-and-bows",
+      "miss-mahjong-lattice",
+      "peace-love-mahjong-plaid-plaid-desert",
+      "miss-mahjong-blackwatch-plaid",
+      "miss-mahjong-powder-blue-garden-party",
+      "anders-ruff-heirloom-harvest-plaid",
+      "miss-mahjong-deep-green-garden-party",
+      "etsy-wicker-frame-plaid",
+      "lets-be-besties-the-country-house",
+      "anders-ruff-bluebonnet-trails-boots",
+      "middle-and-main-mahjong-martha-and-mae-vintage-quilt",
+      "mahjong-by-si-peony-keepsake",
+      "sweet-jojo-mahjong-boho-western-cowgirl",
+      "royal-mahjong-society-hydrangea",
+      "anders-ruff-hamptons-hydrangea",
+      "miss-mahjong-lasso",
+      "anders-ruff-autumn-bloom",
+      "anders-ruff-brownstone-bloom",
+      "mahj-squad-the-gamekeeper",
+      "lets-mahj-on-lets-be-refined-refined-blue",
+      "anders-ruff-mahj-ever-after",
+      "hutch-and-nook-peacock-garden",
+      "oh-my-mahjong-cognac",
+      "bird-bam-tiles-garden-party",
+      "ozark-mahjongg-winslow-1920-noir",
+      "peace-love-mahjong-vegan-leather-cognac",
+      "bespoke-mahjong-year-of-the-horse-mat-harlequin",
+      "fait-main-l-t-indien-studio-print-no-1",
+      "miss-mahjong-gingham-cornflower",
+      "mahjong-by-si-the-hunt-club",
+      "britt-mills-novella",
+      "sweet-jojo-mahjong-mjti-community-phoenix",
+      "silk-mahjong-lacquer-red",
+      "silk-mahjong-peony-paradise",
+      "lucky-daughters-astor-place",
+      "lets-be-besties-chinoiserie-tiger"
+     ]
+    },
+    "ordering_off": false,
+    "putin": [
+     "lo-britt-mills-plumage-ii",
+     "lo-mahjong-register-holly-jolly",
+     "lo-soir-e-all-day-pretty-in-pink",
+     "lo-mahjong-row-and-co-spring-awakening-porcelain-blue",
+     "lo-oh-my-mahjong-sedona",
+     "lo-luna-ek-studio-blossom-pavilion-waterscape",
+     "lo-mahjjmaven-strawberry-thief"
+    ],
+    "round": 1,
+    "set": "miss-darling-tortoise",
+    "social": {},
+    "updated": "2026-12-28T04:15:32.550Z",
+    "v": {
+     "amazon-gingerbread-gingham": "remove",
+     "lets-be-besties-chinoiserie-tiger": "keep",
+     "lucky-daughters-astor-place": "remove",
+     "silk-mahjong-lacquer-red": "remove",
+     "silk-mahjong-peony-paradise": "remove"
+    }
+   },
+   "changes_raw": [
+    "Note on Bees & Bows: “Remove yellow rack, replace with a blue, replace cream with Bird & Bamboo ChampagneiQ”",
+    "Note on Novella: “Replace peachy rack with white racks”",
+    "Note on Wicker Frame Plaid: “No OMM racks on this album, the tiles are too large.  Replace with something else”",
+    "Note on The Country House: “For racks use Tudor and PLM oak”",
+    "Note on The Hunt Club: “No omm Racks”",
+    "Note on Blackwatch Plaid: “Replace BBB Evergreen with Peace Love Mahjong Dark Green”",
+    "Note on Bow Tied: “Remove OMM tortoise, those racks are too small for these tiles.  Replace with Bam Bird Boutique walnut”",
+    "Note on Cognac: “There are other leatherettes I would like better with these.  Replace with Charleston Mahjong Club’s leatherette”",
+    "1 cards hearted (kept)",
+    "Order updated (41 positions changed); new top 3: Bow Tied, Checkers, Giverny",
+    "Taken out: Gingerbread Gingham, Astor Place, Lacquer Red, Peony Paradise",
+    "Put back in: Plumage II, Holly Jolly, Pretty in Pink, Spring Awakening – Porcelain Blue, Sedona, Blossom Pavilion Waterscape, Strawberry Thief",
+    "Your note: “The joker needs a new name - “Miss Darling Joker”\n\nNo omm racks allowed, Miss Mahjong tiles are too big for them.  Same for any 18.5” racks”"
+   ]
+  }
+ ],
+ "names": {
+  "joker": "Miss Darling Joker",
+  "_by": "Tiffany Dec 27 2026 11:15pm"
+ },
+ "review_url": "https://claude.ai/artifact/UYncotDUy1b4F6q7sPEzFY"
 }

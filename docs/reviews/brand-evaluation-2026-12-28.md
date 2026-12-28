@@ -2,7 +2,7 @@
 
 Last saved signed-out reading per brand; orders are Nov 28 to Dec 27 from HQ money. No new searches were run for this.
 46 brands have a reading: named first 32, named lower 11, not named 3. Our page is on page 1 of the regular results for 44 of 46 (not Oh My Mahjong, first on page 2; not My Fair) and is the first result for 26.
-Not covered: Bloomjong (never checked), Mahjongs (name too generic), Sunday Mahjong (no code).
+Not covered: Bloomjong (never checked), Sunday Mahjong (no code). "Mahjongs" in the Dec 18 review is NOT a brand (most likely the hub page /mahjong-discount-codes misread as one); 48 partners in all.
 
 Tier A, 6x a day (Oh My Mahjong 10x): Oh My Mahjong, Bam Bird, My Fair, Miss Mahjong, Yellow Mountain, Peace Love, Britt Mills, Charleston.
 Tier B, 2x a day: Anders Ruff, Mini Mahjer, Maison Mahj, Mac + Miller, Tigre de Tartan, Bird & Bamboo, Virora, Sweet Jojo, Mahj Mood, Hip Hip, Spools, Bam! Let's.

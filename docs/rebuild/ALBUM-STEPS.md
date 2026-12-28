@@ -51,3 +51,11 @@ The album's row in the album ledger is the list (rule 28: keep working; done / b
 
 ## Review page rule added Dec 19 2026 (Tiffany 7:54pm: "you didn't give me cards for the ones that I had told you I wanted in so I couldn't finalize the order. Correct this for next time.")
 Whenever a review page is rebuilt or updated for ANY reason while her saved answers hold put-backs ("putin") or "Missed one?" adds, those items get real cards in that same rebuild, placed at the end of her saved order and marked NEW, so she can drag them into place. Check before publishing: every id in review/<set> putin + adds has a card file in the page. A page that shows a put-back only as a Left-out thumbnail is not ready to send. (Dec 19 miss: Main added 13 new cards mid-round to Oasis and kept her 3 put-backs as flags only.)
+
+## Review page rules added Dec 28 2026 (Tiffany 1:41pm)
+1. DONE IS CHECKED. HQ doc hq/openReviews lists every open review page (slug, doc, round, doneSeen). Main reads each listed doc's `done` first on every wake and before answering an album message; done + not doneSeen = apply and build the next round that turn, then set doneSeen. Add a page the moment it is sent; raise its round after a rebuild. (Miss Darling round 1 sat Done from Dec 27 11:15pm to Dec 28 1:41pm unseen.) A scheduled version is written in docs/albums/DONE-CHECK-TASK.md and waits on her yes.
+2. GROUP LABEL. Every mat recommended in Tiles & Tablescapes or any other Facebook mahjong group says "Recommended in <group>" on its review card. Source: config/tnt-recs.json recs + other_groups[].recs; build_review.py adds it. No recs found = the page's "what changed" list says so.
+3. LEFT OUT = CLOSE CALLS ONLY. A left-out mat shows only with "borderline": true and its OWN one-line reason (what is close, why it is out). Never a generic reason, never an obvious mismatch. Her own removals always show. build_review.py enforces it.
+4. ONE VIEW. Cards / Grid switches the whole page, holiday included.
+5. NO HOLIDAY MATS on new albums from now until October 2027 (they may not be for sale). Miss Darling keeps the ones she picked. Holiday matches get added in October. Archive: https://claude.ai/artifact/9HA3zd2FfSAnVm7RAym7Cw
+6. RACK LENGTH. config/tile-rack-fit.json: no Oh My Mahjong or 18.5" racks with Miss Mahjong tiles; album_build.py refuses the card.

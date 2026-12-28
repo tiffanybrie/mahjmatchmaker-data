@@ -1,0 +1,11 @@
+{
+ "_about": "Racks that do not fit a tile brand. Tiffany Dec 27 2026 11:15pm (Miss Darling Tortoise round 1): \"No omm racks allowed, Miss Mahjong tiles are too big for them. Same for any 18.5\" racks\". album_build.py REFUSES a card that breaks this.",
+ "brands": {
+  "Miss Mahjong": {
+   "no_rack_brands": [
+    "Oh My Mahjong"
+   ],
+   "min_len": 19
+  }
+ }
+}

@@ -17,6 +17,7 @@ hub = (subprocess.run([sys.executable,str(R/"scripts/checks/hub_no_dates.py")],c
 alb = (subprocess.run([sys.executable,str(R/"scripts/checks/album_no_dates_live.py")],capture_output=True,text=True,cwd=R).stdout.strip().splitlines() or ["album_no_dates_live: no output"])[0]
 albg = (subprocess.run([sys.executable,str(R/"scripts/checks/album_builders_guarded.py")],capture_output=True,text=True,cwd=R).stdout.strip().splitlines() or ["ALBUM BUILDERS: no output"])[0]
 omm = (subprocess.run([sys.executable,str(R/"scripts/checks/omm_dates_live.py")],capture_output=True,text=True,cwd=R).stdout.strip().splitlines() or ["omm_dates_live: no output"])[0]
+gcov = (subprocess.run([sys.executable,str(R/"scripts/checks/google_checks_cover_partners.py")],capture_output=True,text=True,cwd=R).stdout.strip().splitlines() or ["google_checks_cover_partners: no output"])[0]
 def money_line():
     try:
         rep = sorted((R/"docs/reports/google-revenue").glob("20*.md"))[-1]
@@ -33,6 +34,7 @@ slots.replace("Indexing slots at","Indexing:"),
 "Codes list page: " + hub.replace("hub_no_dates: ",""),
 "Album pages: " + alb.replace("album_no_dates_live: ","") + " | " + albg,
 "Oh My Mahjong page dates: " + omm.replace("omm_dates_live: ",""),
+"Every partner in a Google check group: " + gcov.replace("google_checks_cover_partners: ",""),
 "Everything else lives in the ledgers, not here."]
 if "--no-write" not in sys.argv: (R/"docs/rebuild/front-door-draft.md").write_text("\n".join(L)+"\n")
 print("\n".join(L))

@@ -23,7 +23,6 @@ Tiffany asked on Dec 18 why so many partners have no sales, with a benchmark of 
 | Showing, but beaten by a better or earlier code | Averill, Mah Jongg Maven, Splash of Color, I Love Mahj (3rd, page 6th) | A page refresh will not beat a bigger code. Equal-code asks are her call. |
 | Showing first or second, little or no demand | Mahj Pit, Lemondrop, Bird Bam Tiles, Let's Mahj On, Mahjilune, Mahjong Studios, Mahjong by SI, Noli June, Soirée All Day, The Mahjong Press, Wren Mats, YOLO | Leave the pages alone. Fewer than 50 code searches in 28 days each, most with none reported. |
 | No code exists | Sunday Mahjong | Nothing to win on a code search. |
-| Not checked | Mahjongs | Name too generic to search cleanly; needs its search wording set. |
 
 ## At the benchmark: 4 or more orders
 
@@ -79,7 +78,6 @@ Tiffany asked on Dec 18 why so many partners have no sales, with a benchmark of 
 | Mahjilune | 0 | $0.00 | 0 | December 4 | 10% | no | named 1st; our page 1st (Dec 18 2:18-2:33am) |
 | Mahjong Studios | 0 | $0.00 | 0 | December 4 | 10% | no | named 1st; our page 6th (Dec 18 2:18-2:33am) |
 | Mahjong by SI | 0 | $0.00 | 0 | December 4 | 10% | no | named 2nd; our page 2nd (Dec 18 2:18-2:33am) |
-| Mahjongs | 0 | $0.00 | 0 | December 2 | ? | no | not checked yet |
 | Noli June | 0 | $0.00 | 0 | December 9 | 10% | yes | named 1st; our page 2nd (Dec 18 2:18-2:33am) |
 | Soirée All Day | 0 | $0.00 | 0 | December 8 | 10% | no | named 1st; our page 1st (Dec 18 2:18-2:33am) |
 | Splash of Color | 0 | $0.00 | 0 | December 7 | 15% | no | named 2nd, after an 18% code (ours is 15%); our page 1st (Dec 18 2:18-2:33am) |

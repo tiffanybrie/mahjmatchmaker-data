@@ -1,0 +1,2 @@
+# Album review Done check: scheduled task (NOT created; auto mode refused it Dec 28 2026 2:14pm; needs her yes)
+Name: Album review Done check. Times: 9:22am, 1:22pm, 5:22pm, 9:22pm ET. Cloud, no laptop. Reads HQ hq/openReviews, db_get each page's review doc; newly done (done true, round matches, updated != doneSeen) -> HQ handoffs/album-done-<set>-r<round>, that album's row on hq/albums ("You tapped Done <when>"), one message to Main; then doneSeen + lastCheckedAt. Never edits a review page, never messages Tiffany. Unreadable page = lastError, never "not done".

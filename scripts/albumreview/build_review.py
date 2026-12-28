@@ -84,6 +84,13 @@ def slug(s): return re.sub(r'[^a-z0-9]+', '-', s.lower().replace('&', 'and').rep
 
 # ---- cards
 specmat = {m['name']: m for m in spec['mats']}
+REC_GROUPS = {}
+_tr = J('config/tnt-recs.json')['sets'].get(SET) or {}
+def _addrec(rs, g):
+    for x in rs or []:
+        if isinstance(x, dict): REC_GROUPS.setdefault((slug(x.get('brand') or ''), slug(x.get('mat') or x.get('name') or '')), []).append(g)
+_addrec(_tr.get('recs'), 'Tiles & Tablescapes')
+for _g in (_tr.get('other_groups') or {}).get('groups', []): _addrec(_g.get('recs') or _g.get('mats'), _g['name'])
 cards = []
 for c in man['cards']:
     i = cid(c['file'])
@@ -92,6 +99,8 @@ for c in man['cards']:
     tags = ['NEW, added after your review'] if m.get('added_after_review') else []
     if c.get('caption_note') == 'TNT rec': tags.append('TNT rec')
     elif c.get('caption_note') and c['caption_note'] not in ('Retired', 'Holiday match'): tags.append(c['caption_note'])
+    for g_ in REC_GROUPS.get((slug(c['brand']), slug(c['mat'])), []):  # Dec 28 2026 (Tiffany): every mat recommended in a Facebook mahjong group says which group
+        tags.append(f'Recommended in {g_}')
     if c.get('retired_mat'): tags.append('Retired')
     if not c.get('partner', True): tags.append('No code at this brand (caption only)')
     if c.get('lowres'): tags.append('Small brand photo')
@@ -114,6 +123,7 @@ for m in lo_all:
     if not m.get('img'): print('left-out without photo, not shown:', m['name']); continue
     if (m['brand'], m['name']) in _NEVER: continue  # 'don't ever show me Christmas Cat again'
     if m['why'].startswith('You took it out') or m['why'].startswith('Your '): _shown.append(m); continue
+    if not m.get('borderline'): continue  # Dec 28 2026 (Tiffany 1:41pm): left out shows ONLY borderline calls, each with its own reason; never mats that obviously do not match
     _seen[m['brand']] = _seen.get(m['brand'], 0) + 1
     if _seen[m['brand']] <= (2 if m['brand'] in _BIG else 3) and sum(1 for x in _shown if not x['why'].startswith('You')) < 36: _shown.append(m)  # and 36 in all, plus her own removals
 print(f'Left out: showing {len(_shown)} of {len(lo_all)} (capped per brand)')

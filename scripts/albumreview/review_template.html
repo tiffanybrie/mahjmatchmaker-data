@@ -220,7 +220,7 @@ textarea{width:100%;min-height:140px;font:16px/1.45 var(--body);border:2px solid
   <div class="list" id="hol"></div>
 
   <h2 id="left">Left out</h2>
-  <p class="lede">Every mat Claude passed over, with the reason. <b>Put it in</b> moves it into the album next round. Extra true matches from big catalogs sit in the <b>More from</b> lists below.</p>
+  <p class="lede">Only the close calls: mats that nearly made it, and why each one didn't. <b>Put it in</b> moves it into the album next round.</p>
   <div class="list" id="leftout"></div>
 
   <div id="more"></div>
@@ -324,8 +324,8 @@ function ensureAll(){for(const sec of['main','hol']){const seen=new Set();S.orde
   for(const c of D.cards){const sec=c.hol?'hol':'main';if(!S.order[sec].includes(c.id))S.order[sec].push(c.id)}}
 /* ---------- view (per viewer, browser only) + move to # ---------- */
 let VIEW={main:'grid',hol:'grid'},SEL=null;const VKEY='albumreview-view2-'+D.set;  /* v2: grid is the default now (Nov 17) */
-try{const v=JSON.parse(localStorage.getItem(VKEY)||'null');if(v)for(const k of['main','hol'])if(v[k]==='grid'||v[k]==='cards')VIEW[k]=v[k]}catch(e){}
-function setView(sec,v){VIEW[sec]=v;if(SEL&&SEL.sec===sec)SEL=null;try{localStorage.setItem(VKEY,JSON.stringify(VIEW))}catch(e){}renderList(sec);renderSel()}
+try{const v=JSON.parse(localStorage.getItem(VKEY)||'null');if(v)for(const k of['main','hol'])if(v[k]==='grid'||v[k]==='cards')VIEW[k]=v[k];VIEW.hol=VIEW.main}catch(e){}
+function setView(sec,v){VIEW.main=VIEW.hol=v; /* Dec 28 2026 (Tiffany): one view for the whole page; holiday was stuck on the small grid */if(SEL&&SEL.sec===sec)SEL=null;try{localStorage.setItem(VKEY,JSON.stringify(VIEW))}catch(e){}renderList('main');renderList('hol');renderSel()}
 function renderSel(){const b=$('#gsel');document.querySelectorAll('.gc').forEach(x=>x.setAttribute('aria-pressed',!!SEL&&x.dataset.gid===SEL.id));
   if(!SEL){b.hidden=true;return}const n=S.order[SEL.sec].indexOf(SEL.id)+1,v=S.v[SEL.id]||'';
   $('#gselt').textContent=`#${n} ${byId[SEL.id].mat}. Keep, take out, or tap the spot it should take.`;const inp=$('#gmv');inp.dataset.mv=SEL.id;inp.dataset.sec=SEL.sec;inp.value='';
