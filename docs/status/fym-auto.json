@@ -1,19 +1,16 @@
 {
  "_about": "FYM auto release (scripts/fym/auto/RUNBOOK.md): one line per run. proof_of_run turns red after 30h without a write.",
- "date": "2026-12-27T23:23:03-05:00",
+ "date": "2026-12-28T18:23:00-05:00",
  "result": "shipped",
- "live_before": "1.25.47",
- "live_after": "1.25.48",
+ "live_before": "1.25.48",
+ "live_after": "1.25.49",
  "added": {},
- "stock": {
-  "Back in stock": 11,
-  "Now sold out": 2
- },
+ "stock": {},
  "held": 156,
  "pulled_by_photo_check": 30,
  "blocked": null,
  "last_blocked_said": null,
- "walls_last": "2026-12-23T21:24:13-05:00 batch 6 (Amahj, Sunday, Let's Mahj On, Tala, Mahjong Co., YOLO, Noli June, Averill, Brewtifully, Lemondrop)",
+ "walls_last": "2026-12-28T18:23:00-05:00 Miss Darling Tortoise (her ask)",
  "history": [
   {
    "date": "2026-12-17T13:50:59-05:00",
