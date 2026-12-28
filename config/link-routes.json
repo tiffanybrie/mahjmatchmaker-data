@@ -201,8 +201,8 @@
         "fait-a-main.com",
         "faitamainstudio.com"
       ],
-      "commission_pct": null,
-      "notes": "UpPromote partner (Oct 20) but MAHJMATCH does not apply at its cart; links stay plain; ShopMy pays 0 (not a ShopMy merchant, Nov 8)",
+      "commission_pct": 10,
+      "notes": "UpPromote partner (Oct 20), Active, 10% per order; no coupon given yet, so links carry her affiliate link (plain_affiliate, Dec 28), not a code; ShopMy pays 0",
       "source": "config/autoapply-hosts.json skip + ShopMy merchant data (apiv3 Pins/get_merchant_data, her signed-in Chrome) Nov 8 2026: a domain ShopMy does not list pays 0 through ShopMy",
       "rate_compare": "code",
       "shopmy_pct": 0
@@ -866,5 +866,13 @@
       "source": "config/code-truth.json terms.Bloomjong",
       "rate_compare": "code"
     }
+  },
+  "plain_affiliate": {
+    "faitamainstudio.com": "sca_ref=12576847.Xd2ylNIXgt2Dzbue"
+  },
+  "dead_product_links": {
+    "https://faitamainstudio.com/products/saint-remy-mat": "https://faitamainstudio.com/collections/all",
+    "https://faitamainstudio.com/products/texas-mon-amour-mat-peach": "https://faitamainstudio.com/collections/all",
+    "https://faitamainstudio.com/products/texas-mon-amour-mat": "https://faitamainstudio.com/collections/all"
   }
 }

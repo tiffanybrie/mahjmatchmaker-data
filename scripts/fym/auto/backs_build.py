@@ -95,6 +95,15 @@ for _a, _b in (('class="onmat" src="${pile(set())}"', 'class="onmat" src="${tile
     _fixn += h.count(_a); h = h.replace(_a, _b)
 # Dec 28 2026 (Tiffany 3:40pm, Miss Mahjong racks): $WORK/backs/racks.json {rack key: {"cut": single-rack png, "hx": colour, "n": name}} ->
 # TVD.rk + TVD.ro (one clean horizontal rack, usable in Table view), corrected colour and name.
+# Dec 28 2026: a partner with an affiliate link but no code yet still earns by its link (Fait a Main sat 10 weeks on plain links)
+_afn = 0; _dead = jload(REPO + 'config/link-routes.json').get('dead_product_links') or {}
+for _h, _q in (jload(REPO + 'config/link-routes.json').get('plain_affiliate') or {}).items():
+    for _t in ('mats', 'racks', 'tiles'):
+        for _v in D[_t].values():
+            _u = _v.get('u') or ''
+            if _u in _dead: _u = _v['u'] = _dead[_u]   # product page gone from the store: open the shop, not a 404
+            if _h in _u and _q not in _u: _v['u'] = _u + ('&' if '?' in _u else '?') + _q; _afn += 1
+if _afn: print('affiliate links added:', _afn)
 _rj = jload(BK + '/racks.json', {}) or {}; _rn = []
 for _k, _r in _rj.items():
     assert _k in D['racks'], _k
@@ -103,7 +112,8 @@ for _k, _r in _rj.items():
     if _r.get('rf'): D['racks'][_k]['rf'] = _r['rf']
     if _r.get('cut'):
         _im = Image.open(_r['cut']).convert('RGBA'); _im.thumbnail((900, 900), Image.LANCZOS); _f = 'rack-' + re.sub(r'[^a-z0-9]+', '-', _k.lower()) + '.webp'
-        _im.save(f'{OUT}/{TAG}/{_f}', 'WEBP', quality=88); D['tv']['ro'][_k] = PIN + f'{TAG}/{_f}'; D['tv']['rk'][_k] = 1; D['tv']['rkw'].pop(_k, None)
+        import io as _io2, base64 as _b64; _bb = _io2.BytesIO(); _im.save(_bb, 'WEBP', quality=88); D['tv']['ro'][_k] = 'data:image/webp;base64,' + _b64.b64encode(_bb.getvalue()).decode()   # inline like every other rack (gate [146] reads data: urls)
+        D['tv']['rk'][_k] = 1; D['tv']['rkw'].pop(_k, None)
     _rn.append(D['racks'][_k]['n'])
 # same day, her rule: when the mat's own brand makes a rack that fits the mat as well as the best one, use the brand's rack
 _a = "const top=all.filter(x=>x[0]<=all[0][0]+6).slice(0,3);"; _b = "const own=all.find(x=>x[0]<=all[0][0]+8&&R[x[1]].bn===M[mat].bn&&!OOS('r',x[1]));if(own)return own[1];/*Dec 28: equal fit = the mat brand's own rack*/"
@@ -126,6 +136,8 @@ for _sl, _f in _ph.items():
     if not _s: continue
     _im = Image.open(_f).convert('RGB'); _im.thumbnail((1600, 1600), Image.LANCZOS); _im.save(f'{OUT}/{TAG}/full-{_sl}.jpg', quality=88)
     D['tiles'][_s['tile']]['full'] = PIN + f'{TAG}/full-{_sl}.jpg'; _phn.append(_sl)
+    _tfp = REPO + 'builder/fym_flags/tile_photo_flags.json'; _tf = jload(_tfp)   # gate [3c]: the checked photo is the one shown
+    if _sl in _tf: _tf[_sl]['photo'] = D['tiles'][_s['tile']]['full']; _tf[_sl]['note'] = f'{NEWV}: sharper copy of the same store photo'; jsave(_tfp, _tf)
 h = h.replace(f'Find Your Mat-ch {OLDV}', f'Find Your Mat-ch {NEWV}')
 h = dump(h, i, end, D)
 # FYM split (Dec 19): a walls release ships in the split form too (rankings per set, catalog by brand), with its own c/rk + c/d files:
