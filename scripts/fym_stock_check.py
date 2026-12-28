@@ -24,6 +24,12 @@ for kind, coll in (('m', D['mats']), ('r', D['racks'])):
     for k, o in coll.items():
         if o.get('hid'): continue
         items[f'{kind}:{k}'] = o
+# Dec 28: a mat card can carry twin listings (o['tw'], e.g. Neoprene + Leatherette); the second listing is a hidden entry.
+# Read those too, so the card is sold out only when every listing is (build.py). 1.25.48: Daphne showed sold out with Leatherette in stock.
+for k, o in D['mats'].items():
+    if o.get('hid'): continue
+    for _lbl, _k2 in o.get('tw') or []:
+        if _k2 != k and _k2 in D['mats'] and f'm:{_k2}' not in items: items[f'm:{_k2}'] = D['mats'][_k2]
 vis_tiles = {s['tile'] for s in D['sets']}
 for k, o in D['tiles'].items():
     if k in vis_tiles: items[f't:{k}'] = o

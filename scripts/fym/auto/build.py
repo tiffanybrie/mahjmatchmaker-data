@@ -113,6 +113,12 @@ if STK:
         r = STK['items'].get(key)
         if not r or o.get('rt'): continue
         sure = r['how'].startswith('shopify') or r['how'].startswith('woo')
+        # Dec 28: a card with twin listings (o['tw']) is in stock if ANY listing is; sold out only when every listing is read and out
+        _tw = [x for _, x in (o.get('tw') or []) if x != key[2:]] if key[0] == 'm' else []
+        if _tw:
+            _rs = [STK['items'].get('m:' + x) for x in _tw]
+            if any(x and x['in'] for x in _rs): r = dict(r, **{'in': True}); sure = sure or any(x and x['in'] and (x['how'].startswith('shopify') or x['how'].startswith('woo')) for x in _rs)
+            elif not all(x and (x['how'].startswith('shopify') or x['how'].startswith('woo')) for x in _rs): sure = sure and r['in']   # a twin unread: never mark sold out on a guess
         was = bool(o.get('oos'))
         if sure and not r['in'] and not was:
             o['oos'] = 1
