@@ -7,3 +7,8 @@ SEO DESCRIPTION: unchanged, already "Oh My Mahjong discount code: MAHJMATCH for 
 RULES FROM HERE (told to her 6:10pm): design frozen; re-date every two days per her Dec 18 rule with `python3 scripts/omm/redate_block.py <this file> <YYYY-MM-DD> <out>` (3 long + 2 machine dates) and the SEO description date; STOP RULE: if MAHJMATCH is not named by midday the day after Google reads this save, the page is not the problem and the page is left alone.
 ROLLBACK (only on her word): site/livepatch/omm-dec27-faq-up/apply-dec27.html (70,245 chars, FNV 3182721831); then EXPECT_BOXES back to 3.
 NOT CHECKED TONIGHT: whether every item in "New or restocked" is still in stock (list is as it stood Dec 24 11am). Follow-up row in docs/OVERDUE.md.
+
+## What happened to it (Dec 27, 7:05pm)
+- Live 6:29pm to 7:00pm Dec 27 only. Never requested; Google never read it (Search Console 'Last crawl' still Dec 27, 2026, 11:02:52 AM at 6:58pm).
+- The 6:28pm check (written 6:32pm, three minutes after this went live) named MAHJMATCH first on the page Google still held, this morning's design. On Tiffany's 6:57pm "chrome is open" this morning's page went back (site/livepatch/omm-dec27-faq-up/apply-dec27.html), with no indexing request.
+- This block stays ready. If it is used again it needs that day's date first: `python3 scripts/omm/redate_block.py site/livepatch/omm-dec27-thursday-back/apply-thursday-dec27.html <YYYY-MM-DD> <out>`, then in the same commit set EXPECT_BOXES = 1 and LIVE_BLOCK in scripts/checks/omm_dates_live.py.

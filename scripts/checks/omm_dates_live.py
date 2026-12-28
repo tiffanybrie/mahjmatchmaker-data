@@ -7,13 +7,18 @@ data, and dateModified; plus the SEO description. swap.js (the month roll) only 
 exists to catch a save that leaves a lower box, the FAQ or the description on an older day.
 One fetch of the live page, signed out. Exit 1 on any mismatch or when the page was not read (not read is not a pass).
 Usage: omm_dates_live.py [--file saved.html]"""
-import re, sys, json, html, time, urllib.request, urllib.error
+import os, re, sys, json, html, time, urllib.request, urllib.error
 URL = "https://www.mahjmatchmaker.com/oh-my-mahjong-discount-code"
-# LAYOUT NOW LIVE (change this line in the same commit as any layout change): 1 = the "Thursday version"
-# (site/livepatch/omm-dec27-thursday-back, put back Sun Dec 27 2026 evening on Tiffany's 6:19pm yes: one verified box,
-# five date tokens in the block: box visible + machine date, first FAQ answer, FAQ data, dateModified; plus the SEO
-# description). 3 = the Dec 27 morning layout (site/livepatch/omm-dec27-faq-up, nine tokens).
-EXPECT_BOXES = 1
+# LAYOUT NOW LIVE (change this line in the same commit as any layout change): 3 = the Dec 27 morning layout
+# (site/livepatch/omm-dec27-faq-up, nine date tokens in the block; live 10:57am-6:29pm Dec 27 and again from 7:00pm,
+# clean copy from 7:05pm). 1 = the "Thursday version" (site/livepatch/omm-dec27-thursday-back: one verified box, five
+# date tokens in the block; it was live 6:29-7:00pm Dec 27 and was never requested or read by Google).
+EXPECT_BOXES = 3
+# THE BLOCK NOW LIVE (change this line in the same commit as any save that changes more than the dates). The live page
+# must hold this file character for character, dates aside. Added Dec 27 2026 7:10pm: the 7:00pm save left ONE stray
+# space inside a styling value ("padding:28p x 36px"), the title box lost its padding for five minutes, and every date
+# check passed it. A re-date alone (swap.js, redate_block.py) does not need this line changed: dates are masked.
+LIVE_BLOCK = "site/livepatch/omm-dec27-faq-up/apply-dec27.html"
 MON = "January February March April May June July August September October November December".split()
 LONG = re.compile(r"(?:%s) \d{1,2}, 20\d\d" % "|".join(MON))
 def iso_of(long):
@@ -67,6 +72,25 @@ if day:
     if not desc_day or desc_day.group(0) != day: bad.append("SEO description says %s" % (desc_day.group(0) if desc_day else "no date"))
 isos = sorted(set(re.findall(r"20\d\d-\d\d-\d\d", s)))
 if day and isos != [iso_of(day)]: bad.append("machine dates on page: %s" % ", ".join(isos))
+def _mask(t):
+    return re.sub(r"20\d\d-\d\d-\d\d", "<ISO>", LONG.sub("<DAY>", t))
+_root = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+try:
+    _blk = open(os.path.join(_root, LIVE_BLOCK), encoding="utf-8").read()
+except Exception:
+    _blk = None; bad.append("block file not read: %s" % LIVE_BLOCK)
+whole = False
+if _blk:
+    mb, ms = _mask(_blk), _mask(s)
+    whole = mb in ms
+    if not whole:
+        i = ms.find(mb[:120])
+        if i < 0:
+            bad.append("the live page does not hold %s at all (another block is live: point LIVE_BLOCK at it in the same commit as the save)" % LIVE_BLOCK)
+        else:
+            n = 0
+            while n < len(mb) and i + n < len(ms) and ms[i + n] == mb[n]: n += 1
+            bad.append("live block differs from %s at character %d: live has %r where the file has %r (a stray character from the editor; re-apply the block)" % (LIVE_BLOCK, n, ms[i + n - 14:i + n + 14], mb[n - 14:n + 14]))
 if bad:
     print("omm_dates_live: FAIL " + "; ".join(bad)); sys.exit(1)
-print("omm_dates_live: PASS every date place says %s (%d verified boxes, first FAQ answer, FAQ data, dateModified, SEO description; long form x%d, machine form x%d)" % (day, len(boxes), len(longs), len(re.findall(r"20\d\d-\d\d-\d\d", s))))
+print("omm_dates_live: PASS every date place says %s (%d verified boxes, first FAQ answer, FAQ data, dateModified, SEO description; long form x%d, machine form x%d); live block = %s character for character" % (day, len(boxes), len(longs), len(re.findall(r"20\d\d-\d\d-\d\d", s)), LIVE_BLOCK.split("/")[-2] + "/" + LIVE_BLOCK.split("/")[-1]))
