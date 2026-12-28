@@ -6887,7 +6887,17 @@
     "bloominghomestead x brewtifully (reel, 6:50pm ET)"
    ],
    "carry_over": "Dec 17-27 lists still unanswered"
+  },
+  {
+   "date": "2026-12-28",
+   "time_et": "14:23",
+   "list_sent": false,
+   "list_items": 0,
+   "likes_done": 0,
+   "method": "NOT RUN: two Chrome browsers connected (Windows 'Browser 1', macOS 'Browser 2') and none selected; unattended run cannot choose. No tab opened.",
+   "overdue": "Dec 28 likes + list OVERDUE",
+   "carry_over": "Dec 17-27 lists still unanswered"
   }
  ],
- "chrome_closed_notified": "2026-12-20"
+ "chrome_closed_notified": "2026-12-28"
 }
