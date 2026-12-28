@@ -1432,6 +1432,33 @@
   {
    "partner": true,
    "urgency": "NOW",
+   "found": "2026-12-28T13:52",
+   "date": "2026-12-28",
+   "day": "Mon 12/28",
+   "time": "LIVE now",
+   "brand": "Britt Mills",
+   "what": "New on their site: Maravilla Leatherette Mat.",
+   "tag": "mat",
+   "new": true,
+   "buy": "https://brittmillsdesign.com/products/maravilla-leatherette-mahjong-mat",
+   "url": "https://brittmillsdesign.com/products/maravilla-leatherette-mahjong-mat",
+   "img": "https://cdn.shopify.com/s/files/1/1184/0004/files/3205269_maravilla-leatherette-mahjong-mat_0_1.jpg?v=1798482340",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "brand_watch_autoadd (store read, no judgement step)",
+   "handles": [
+    "maravilla-leatherette-mahjong-mat"
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "maravilla-leatherette-mahjong-mat": "2026-12-28"
+    }
+   }
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
    "found": "2026-12-28T13:30",
    "date": "2026-12-28",
    "day": "Mon 12/28",
@@ -10561,7 +10588,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-28T13:35",
+ "updated": "2026-12-28T13:52",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
