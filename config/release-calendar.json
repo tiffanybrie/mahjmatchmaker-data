@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-28T18:30",
  "updatedBy": "Release calendar refresh Mon Dec 28 (scheduled)",
  "rules": {
   "timing": {
@@ -3344,6 +3344,20 @@
    "priority": 3,
    "contentTiming": "Public on IG; date TBD. Watch for the drop day.",
    "date": "2027-02"
+  },
+  {
+   "id": "lemondrop-four-mats-jan1",
+   "brand": "Lemondrop Mahjong Co.",
+   "product": "Four new mats: A Rosy Affair, Flamingo My Heart, Pretty Fly in Pink, Gilded Garden",
+   "type": "launch",
+   "window": "Fri 2027-01-01 9am MT (11am ET)",
+   "source": "brand email Mon 12/28",
+   "sourceUrl": "https://lemondropmahjongco.com/collections/mats",
+   "album": false,
+   "affiliate": true,
+   "priority": 3,
+   "contentTiming": "Affiliate sneak peek; images from the brand start Tue 12/29. Public launch Fri 1/1.",
+   "date": "2027-01-01"
   }
  ],
  "sources": {

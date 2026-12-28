@@ -1426,9 +1426,97 @@
     "kind": "email",
     "ref": "brand email Sat 12/26"
    }
+  },
+  {
+   "partner": true,
+   "urgency": "SOON",
+   "found": "2026-12-28T18:30",
+   "date": "2027-01-01",
+   "day": "Fri 1/1",
+   "time": "9am MT (11am ET)",
+   "brand": "Lemondrop Mahjong Co.",
+   "new": true,
+   "tag": "mat",
+   "what": "Four new mats launch Friday 1/1 at 9am MT: A Rosy Affair, Flamingo My Heart, Pretty Fly in Pink and Gilded Garden.",
+   "buy": "https://lemondropmahjongco.com/collections/mats",
+   "url": "https://lemondropmahjongco.com/collections/mats",
+   "source": "brand email Mon 12/28",
+   "source_kind": "email",
+   "new_proof": {
+    "kind": "email",
+    "note": "Lemondrop affiliate sneak peek email Mon 12/28 3:24pm ET"
+   },
+   "added_by": "partner watch Mon 12/28 6:23pm",
+   "hidden": true,
+   "action": "Hidden until a real photo exists: the brand's email has no downloadable image and says it starts sharing images Tue 12/29. Next run: save the brand's IG/email image to assets/launches/lemondrop-four-mats-jan1/, set img, remove hidden."
   }
  ],
  "just_dropped": [
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-28T18:30",
+   "date": "2026-12-28",
+   "day": "Mon 12/28",
+   "time": "LIVE now",
+   "brand": "Bespoke Mahjong",
+   "what": "The Springtime Safari tile set in Wild Pink Pearl is back in stock.",
+   "tag": "tiles",
+   "restock": true,
+   "buy": "https://www.bespokemahjong.com/products/springtime-safari-wild-pink-pearl",
+   "url": "https://www.bespokemahjong.com/products/springtime-safari-wild-pink-pearl",
+   "img": "https://cdn.shopify.com/s/files/1/0837/2142/1083/files/BespokeMahjong20261054.jpg?v=1796771745",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "partner watch Mon 12/28 6:23pm"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-28T18:30",
+   "date": "2026-12-28",
+   "day": "Mon 12/28",
+   "time": "LIVE now",
+   "brand": "Virora Mahjong",
+   "what": "Lilacée tiles in Yellow (4-layer) are back in stock.",
+   "tag": "tiles",
+   "restock": true,
+   "buy": "https://www.viroramahjong.com/products/yellow-lilacee",
+   "url": "https://www.viroramahjong.com/products/yellow-lilacee",
+   "img": "https://cdn.shopify.com/s/files/1/0734/6605/2791/files/20260722161042_6228_87.jpg?v=1784707873",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "partner watch Mon 12/28 6:23pm"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-28T18:30",
+   "date": "2026-12-28",
+   "day": "Mon 12/28",
+   "time": "LIVE now",
+   "brand": "Let's Be Besties",
+   "what": "New mats on their site: Eiffel Tower La Vie Wanda Viola Artist Mat and Mardi Gras Wanda Viola Artist Mat.",
+   "tag": "mat",
+   "new": true,
+   "buy": "https://letsbebesties.com/products/eiffel-tower-la-vie-wanda-viola-artist-mahjong-mat",
+   "url": "https://letsbebesties.com/products/eiffel-tower-la-vie-wanda-viola-artist-mahjong-mat",
+   "img": "https://cdn.shopify.com/s/files/1/0717/6178/9088/files/SHOPIFY-WV_Eiffel_Tower_La_Vie.png?v=1798499558",
+   "source": "store",
+   "source_kind": "store",
+   "handles": [
+    "eiffel-tower-la-vie-wanda-viola-artist-mahjong-mat",
+    "mardi-gras-wanda-viola-artist-mahjong-mat"
+   ],
+   "added_by": "partner watch Mon 12/28 6:23pm",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "eiffel-tower-la-vie-wanda-viola-artist-mahjong-mat": "2026-12-28",
+     "mardi-gras-wanda-viola-artist-mahjong-mat": "2026-12-28"
+    }
+   }
+  },
   {
    "partner": true,
    "urgency": "NOW",
@@ -10588,7 +10676,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-28T13:52",
+ "updated": "2026-12-28T18:30",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
