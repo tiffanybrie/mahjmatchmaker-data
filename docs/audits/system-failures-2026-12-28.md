@@ -1,0 +1,1 @@
+- 2026-12-28 1:58pm ET: Indexing ended short: 4 pages waiting (Charleston, Miss Mahjong, Peace Love, Hip Hip) because no Chrome browser could be selected (two connected, none chosen; unattended).
