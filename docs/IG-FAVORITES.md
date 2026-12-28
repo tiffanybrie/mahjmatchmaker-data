@@ -96,3 +96,10 @@ Method note: the favorites menu only updates after a reload, so each add was con
 - @sweetjojomahjong: still followed, favorite still not stuck (50 cap); unchanged, stays on OVERDUE. Spools: footer still has no Instagram link; not followed (never guess).
 - Sunday Mahjong read in Chrome (Planoly can't): grid shows a luxurious-mats cover, tiles, a tartan Christmas table and the small-business reel; no dates shown. Non-partner, so not on the reshare list.
 - Reshares written to hq/social (Dec 21 week): Miss Mahjong Darling Tortoise reel, Mac + Miller Ember Fire Classic Ivory carousel (warehouse closed Dec 22-Jan 3), Virora mats + racks reel, Mah Jongg Maven Raspberry Sparkle reel.
+
+## Dec 28 (Monday brand watch, Chrome signed in as @mahjmatchmaker, Following shown)
+- Bloomjong (partner, code page live since the Dec 22 week): @thebloomjong, verified from the three instagram.com/thebloomjong links on bloomjong.com (curl; one handle only). Added to ig-handles.json. Already followed from @mahjmatchmaker. Favorite NOT added: favorites are at the 50 cap (same block as @sweetjojomahjong); needs the IG app Following > Favorites view to drop one non-partner/ShopMy-only favorite. DESK OPS line added.
+- New ShopMy brands: not checked this run (scripts/checks/shopmy_sync_check.py crashed with IndexError in the cloud checkout).
+- @sweetjojomahjong, Spools: unchanged (favorite not stuck at the cap; no Instagram link on spools.com).
+- Sunday Mahjong read in Chrome (Planoly can't): newest reel 'Sunday Mahjong's Color of the Year for 2027 is...', then tiles/mats/unboxing posts. No dates shown. Non-partner, so not on the reshare list.
+- Reshares written to hq/social (Dec 28 week): Mahj Pit Little Weirds sneak peek, Middle & Main Evergreen, Mahj Mood Mahj Manor.

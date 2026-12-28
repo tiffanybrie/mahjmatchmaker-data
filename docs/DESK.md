@@ -1,5 +1,7 @@
 # The Desk
 
+- OPS: follow + favorite @thebloomjong (Bloomjong, partner): followed already; favorite blocked at the 50 cap. In the Instagram app (Following > Favorites) drop one non-partner/ShopMy-only favorite, then favorite @thebloomjong and @sweetjojomahjong (Mon Dec 28 brand watch).
+
 - Main: Stories check Sun Dec 6 12:37pm: 2 hidden sales logged (Peace Love Day 4 HOLMATS30 30% off mats; Charleston Day 3 free change purse w/ $50), both pending her yes, sheet rows added. Brand Watch rebuild NOT PUBLISHED: gate image check got 403 from jsDelivr inside the cloud sandbox (host not reachable; image itself is in the repo). Next attended chat: run `python3 scripts/site_brand_watch.py` with network access. Page content unchanged by these finds (sales hidden).
 - Main: Brand Watch publish was BLOCKED since the Dec 4 12:37pm stories run (gate [6b], Mahjong Studios 'SaveFive'): DONE Sat Dec 5, republished 5 times today, last at 8:50pm ET (commits fc9400b, 42e6ac8; gate --stores PASS); proof line in docs/ANSWERS.md.
 **BEFORE ANY POST (group, IG, FB Page): open the Brand news (live) sheet https://docs.google.com/spreadsheets/d/1Lm3mydRx3cXXYz9HTAkL2LLleQx8x5OrThr2IEXJRUM/edit (tab 'Brand news', range 'Brand news'!A:G) and include everything not yet posted; after posting, fill 'Posted where'. One post per day in the group: EDIT the day's post, never a second post (Tiffany Nov 10 12:28pm + 12:30pm + 7:39pm).**
