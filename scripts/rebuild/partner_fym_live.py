@@ -22,7 +22,7 @@ ALARM (exit 1; front door line; the sweep makes ONE hq/now item + ONE push, per 
   - the live build, the codes page or the snapshot cannot be read                          -> at once (never a silent pass)
 Owners: set "owner" + "due" on a row of partner-fym-gaps.json (the rebuild session or Main), never in a doc nobody reads.
 Usage: partner_fym_live.py [--no-write] [--html codes.html]"""
-import time, collections, datetime as dt, html, json, re, subprocess, sys, unicodedata
+import os, time, collections, datetime as dt, html, json, re, subprocess, sys, unicodedata
 sys.path.insert(0, __import__('os').path.dirname(__import__('os').path.abspath(__file__)))
 import live_fym
 
@@ -48,6 +48,14 @@ def codes_page(a):
         m = re.search(r'"@type": "ItemList".*?"itemListElement": (\[.*?\])\}', src, re.S)
         if m: break
         time.sleep(30 * (_try + 1))
+    # Dec 28: inside proof_of_run the site still rate-limited all 4 tries (front_door's run minutes later read it). The partner list
+    # changes rarely: use the last good read if it is under 24 h old, and say so; only with none does the audit fail.
+    _cp = os.path.expanduser('~/.cache/mm/codes-page.html')
+    if m and '--html' not in a:
+        os.makedirs(os.path.dirname(_cp), exist_ok=True); open(_cp, 'w').write(src)
+    elif not m and os.path.exists(_cp) and time.time() - os.path.getmtime(_cp) < 86400:
+        m = re.search(r'"@type": "ItemList".*?"itemListElement": (\[.*?\])\}', open(_cp).read(), re.S)
+        if m: print(f'NOTE: codes page rate-limited; used the read from {(time.time() - os.path.getmtime(_cp)) / 3600:.1f} h ago')
     if not m: raise RuntimeError('codes page: no ItemList (page not read)')
     return [x['name'].split(':')[0].strip() for x in json.loads(html.unescape(m.group(1)))]
 

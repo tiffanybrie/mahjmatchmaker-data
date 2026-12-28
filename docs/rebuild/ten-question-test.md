@@ -1,4 +1,4 @@
-# Ten-question test, 2026-12-28 14:27 UTC: 8 of 10 answered from the ledgers
+# Ten-question test, 2026-12-28 18:31 UTC: 8 of 10 answered from the ledgers
 
 1. PASS: Is Averill's code live?
    page live=True, code on page=True, verified December 10, 2026
@@ -15,10 +15,10 @@
 7. PASS: How many unfinished products are older than 24 hours?
    63 unfinished older than 24h
 8. PASS: Can I request indexing right now, and when is the next slot?
-   Indexing slots at Mon Dec 28 9:27AM ET: 1 of 11 in use, 10 free.
+   Indexing slots at Mon Dec 28 1:30PM ET: 0 of 11 in use, 11 free.
 9. PASS: Which scheduled jobs did not produce output today?
    2 of 10 tracked jobs red today
 10. FAIL: What did we earn yesterday, orders and dollars?
-   no 'Money: <day> closed N orders / $X' line in docs/reports/google-revenue/2026-12-27.md
+   no 'Money: <day> closed N orders / $X' line in docs/reports/google-revenue/2026-12-28.md
 
 Switch-over needs 10 of 10. Each FAIL names the ledger column still to build.
