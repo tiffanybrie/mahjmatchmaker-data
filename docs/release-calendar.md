@@ -1,6 +1,6 @@
 # Mahj Matchmaker release calendar
 
-Updated 2026-12-28T07:40 from brand sites, the Sunday release schedule, brand Instagram feeds (Planoly) and Gmail. Source of truth: `config/release-calendar.json`; regenerate with `python3 scripts/release_calendar/build_md.py`.
+Updated 2026-12-28 from brand sites, the Sunday release schedule, brand Instagram feeds (Planoly) and Gmail. Source of truth: `config/release-calendar.json`; regenerate with `python3 scripts/release_calendar/build_md.py`.
 
 **Rule (Tiffany, Oct 21):** save restock content for the buying window. Don't spend a set's content before you can buy it; post 1-2 weeks before a dated restock so people pick their mat and have the code ready when it drops.
 
@@ -128,6 +128,7 @@ Updated 2026-12-28T07:40 from brand sites, the Sunday release schedule, brand In
 | Mahj Mood | Mauve-Blush racks: restocked Dec 20, sold out again the same day, back in stock Dec 25 | restock | 2026-12-25 | no | yes | List only. | [partner watch Dec 20 9:23am + 1:23pm, Dec 25 9:23am (project](https://mahjmood.com) |
 | Mahj Mood | Pipeline: Plot Twist, Mahj Manor, Fore the Girls, Summer/Mediterranean tiles, 2nd Radiant Mood colorway, 6 fall/winter wood rack colors | launch | no dates | no | yes | DO NOT POST. Watch. Oct 28: Playing for Keeps + Lake Day now dated (own rows). | Affiliate-only email Oct 20 (NOT public) |
 | Mahj Mood | Lake Day tiles (ship Feb) + mat (ship Jan) | preorder | preorder live; tiles ship Feb, mat Jan | no | yes | No new content; record only. | [Nov 30 scan](https://mahjmood.com) |
+| Mahj Mood | Mahj Manor tile set (coral and gold marble swirl faces) | launch | 2027-02 | no | no | Public on IG; date TBD. Watch for the drop day. | [IG post Mon 12/28](https://www.instagram.com/p/Dhf2Cw3xavH/) |
 | Mahj Pit | Christmas tiles launch (red backs with folk-floral faces + gold-glitter confetti tiles; looks like the Merry Merry Holiday Tiles Limited Edition design, currently sold out on the store) | launch | 2026-11-11 | no | yes | Check store Nov 11; if it's a NEW design (not Merry Merry relisted) treat as a partner launch. Photo: assets/launches/mahjpit-christmas-tiles-teaser/. | [IG @mahjpit.co Oct 30 4:43pm ET (found Nov 5; Mahj Pit affil](https://www.instagram.com/p/DfId2tWPVhq/) |
 | Mahj Pit | Original Confetti tiles restock (Small $395 / Large $495) | restock | 2026-11-11 | no | yes | Restock of existing set; check store Nov 11. | [IG @mahjpit.co Oct 30](https://www.instagram.com/p/DfIeMuMPHrL/) |
 | Mahj Pit | Merry, Merry tiles small restock | tiles | 2026-12-03 | no | yes | record only | [IG post](https://www.instagram.com/p/DggYdEehUVP/) |

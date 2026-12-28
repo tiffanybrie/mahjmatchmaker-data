@@ -1257,25 +1257,30 @@
   {
    "partner": true,
    "urgency": "LATER",
-   "found": "2026-12-12T12:55",
+   "found": "2026-12-28T13:30",
    "date": "",
    "day": "",
-   "time": "No date yet",
+   "time": "February 2027, no exact date",
    "brand": "Mahj Mood",
    "new": true,
    "tag": "tiles",
-   "what": "Mahj Manor tiles and a book-lovers set called Plot Twist were previewed in Mahj Mood's Stories. No dates yet.",
+   "what": "Mahj Manor tiles are coming in February: coral and gold marble swirl faces, a take on classic faces. No exact date yet.",
    "buy": "https://mahjmood.com",
    "url": "https://mahjmood.com",
-   "source": "IG story Fri 12/11",
+   "source": "IG post Mon 12/28",
    "source_kind": "social",
-   "source_link": "https://www.instagram.com/stories/mahj_mood/",
+   "source_link": "https://www.instagram.com/p/Dhf2Cw3xavH/",
    "new_proof": {
-    "kind": "story",
-    "link": "https://www.instagram.com/stories/mahj_mood/",
-    "screenshot": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/mahj-mood-mahj-manor/story-teaser-2026-12-12.png"
+    "kind": "post",
+    "link": "https://www.instagram.com/p/Dhf2Cw3xavH/"
    },
-   "img_note": "story screenshot showed Instagram UI; text-only until a clean photo"
+   "history": [
+    {
+     "found": "2026-12-12T12:55",
+     "what": "Mahj Manor tiles and a book-lovers set called Plot Twist were previewed in Mahj Mood's Stories. No dates yet."
+    }
+   ],
+   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/mahj-mood-mahj-manor/feed-teaser-2026-12-28.jpg"
   },
   {
    "partner": true,
@@ -1424,6 +1429,24 @@
   }
  ],
  "just_dropped": [
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-28T13:30",
+   "date": "2026-12-28",
+   "day": "Mon 12/28",
+   "time": "LIVE now",
+   "tag": "tiles",
+   "restock": true,
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "partner watch Mon 12/28 1:23pm",
+   "brand": "Bespoke Mahjong",
+   "what": "The Garden Glow tile set is back in stock.",
+   "buy": "https://www.bespokemahjong.com/products/gardenglowtiles",
+   "url": "https://www.bespokemahjong.com/products/gardenglowtiles",
+   "img": "https://cdn.shopify.com/s/files/1/0837/2142/1083/files/BespokeMahjong20261057.jpg?v=1796771777"
+  },
   {
    "partner": true,
    "urgency": "NOW",
@@ -10538,7 +10561,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-28T09:35",
+ "updated": "2026-12-28T13:35",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T07:40",
+ "updated": "2026-12-28",
  "updatedBy": "Release calendar refresh Mon Dec 28 (scheduled)",
  "rules": {
   "timing": {
@@ -3330,6 +3330,20 @@
    "contentTiming": "Program launch for mentors, not tiles. Launch-day post only; HQ keeps the record (needs doc archived Dec 21, Main owns).",
    "contentWindowStart": "2027-01-21",
    "contentWindowEnd": "2027-01-21"
+  },
+  {
+   "id": "mm-mahj-manor-feb",
+   "brand": "Mahj Mood",
+   "product": "Mahj Manor tile set (coral and gold marble swirl faces)",
+   "type": "launch",
+   "window": "February 2027, no exact date",
+   "source": "IG post Mon 12/28",
+   "sourceUrl": "https://www.instagram.com/p/Dhf2Cw3xavH/",
+   "album": false,
+   "affiliate": false,
+   "priority": 3,
+   "contentTiming": "Public on IG; date TBD. Watch for the drop day.",
+   "date": "2027-02"
   }
  ],
  "sources": {

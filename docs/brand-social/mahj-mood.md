@@ -1,6 +1,7 @@
 # Mahj Mood (@mahj_mood): what they're pushing on Instagram
 Newest first. Read before featuring this brand (FYM-REEL-RULES rule 12). Prune items older than ~6 weeks.
 
+- Dec 28 10:41am ET IG post: Mahj Manor tiles, coral and gold marble swirl faces, 'get ready for February' (https://www.instagram.com/p/Dhf2Cw3xavH/). First dated word on the set (was Stories-only 12/12). Dec 27 Stories: other new tiles 'this spring'.
 - Dec 3 10:49am ET IG reel + subscriber email: 5 NEW 20" wooden scalloped rack colors (Mauve, Slate Blue, Mint, Greige, Almost Black) drop Fri Dec 4 10am CST, in stock, ready to ship (https://www.instagram.com/reel/DgfYK82RiLX/). Dec 2: transparent racks live.
 - Nov 10 8:54am ET IG post: FLASH SALE, buy one Mahj Mood mat get the second 1/2 off, while supplies last; 'Discount codes do not stack on sale' (https://www.instagram.com/p/DfkDtN-xu1t/). Group post drafted (docs/social/mahj-mood-flash-sale-2026-11-10.post.txt).
 - Nov 8 8:26am ET: holiday reminder, Holly Berry mat + Jade Luxe racks in stock, comment FESTIVE for links (https://www.instagram.com/p/Dfe20zPRPXH/). Same pairing as Oct 29: holiday table without holiday tiles.

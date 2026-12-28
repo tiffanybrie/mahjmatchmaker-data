@@ -1,19 +1,7 @@
-# Partner launches & restocks (2026-12-28 14:24 UTC)
+# Partner launches & restocks (2026-12-28 18:24 UTC)
 
-## Since last run: 13 to act on
-- **RESTOCK** Anders Ruff · House of Hydrangea Solo Play Mahjong Mat (travel mat) · Default Title · https://shop.andersruff.com/products/house-of-hydrangea-solo-play-mahjong-mat
-- **RESTOCK** Anders Ruff · Secret Garden Mahjong Mat (mat) · Default Title · https://shop.andersruff.com/products/secret-garden-mahjong-mat
-- **RESTOCK** Anders Ruff · Harbor House Mahjong Mat (mat) · Default Title · https://shop.andersruff.com/products/harbor-house-mahjong-mat
-- **RESTOCK** Mahjong Studios · Mahjong Rack and Pusher Set of 4 - Solid Colors Red Blue White (rack) · Red · https://mahjongstudios.com/products/mahjong-rack-and-pusher-set-of-4-solid-colors-red-blue-white
-- **RESTOCK** Virora Mahjong · Iriselle Mahjong Tiles (tiles) · Iriselle - Mint Green 4 Layers · https://www.viroramahjong.com/products/iriselle
-- **NEW** Splash of Color · Travel Gal Thin Travel American Mahjong Set (travel tiles) · https://splashofcolorco.com/products/travel-gal-thin-travel-american-mahjong-set
-- **NEW** Splash of Color · Leopard Print Thin Travel American Mahjong Set Mahjong (travel tiles) · https://splashofcolorco.com/products/leopard-print-thin-travel-american-mahjong-set-mahjong
-- **NEW** Splash of Color · Vintage Cane Back Thin Travel American Mahjong Set (travel tiles) · https://splashofcolorco.com/products/vintage-cane-back-thin-travel-american-mahjong-set
-- **NEW VARIANT** Brewtifully · Mahjong Mat SleekSurface (Made in USA) Nature’s Holiday Gifts- Multiple colorways (mat) · Premium Pebble Leatherette, Matching Snap Pouch / 31.5"x31.5" - Black Bag / Snow cloud grey, Premium Pebble Leatherette, Matching Snap Pouch / 31.5"x31.5" - Black Bag / Holly Red, Premium Pebble Leatherette, Matching Snap Pouch / 31.5"x31.5" - Black Bag / Spruce Green, Premium Pebble Leatherette, Matching Snap Pouch / 31.5"x31.5" - Black Bag / Bauble Blue, Premium Pebble Leatherette, Matching Snap Pouch / 31.5"x31.5" - Black Bag / Midnight sky black, Premium Pebble Leatherette, Matching Snap Pouch / 31.5"x31.5" - Black Bag / Holiday ballet Pink, Premium Pebble Leatherette, Matching Snap Pouch / 33.0"x33.0" - Black Bag / Snow cloud grey, Premium Pebble Leatherette, Matching Snap Pouch / 33.0"x33.0" - Black Bag / Holly Red, Premium Pebble Leatherette, Matching Snap Pouch / 33.0"x33.0" - Black Bag / Spruce Green, Premium Pebble Leatherette, Matching Snap Pouch / 33.0"x33.0" - Black Bag / Bauble Blue, Premium Pebble Leatherette, Matching Snap Pouch / 33.0"x33.0" - Black Bag / Midnight sky black, Premium Pebble Leatherette, Matching Snap Pouch / 33.0"x33.0" - Black Bag / Holiday ballet Pink · https://shop.brewtifully.com/products/mahjong-mat-sleeksurface-made-in-usa-natures-holiday-gifts-multiple-colorways
-- **NEW VARIANT** Brewtifully · These tiles are made for Mahjin’ - Vegan Leather Mahjong Mat-3 colorways (mat) · Premium Pebble Leatherette, Matching Snap Pouch / 31.50 in / 31½" Square / Brown, Premium Pebble Leatherette, Matching Snap Pouch / 31.50 in / 31½" Square / Turquoise, Premium Pebble Leatherette, Matching Snap Pouch / 31.50 in / 31½" Square / Pink, Premium Pebble Leatherette, Matching Snap Pouch / 33.46 in / 33½" Square / Brown, Premium Pebble Leatherette, Matching Snap Pouch / 33.46 in / 33½" Square / Turquoise, Premium Pebble Leatherette, Matching Snap Pouch / 33.46 in / 33½" Square / Pink · https://shop.brewtifully.com/products/these-tiles-are-made-for-mahjin-mahjong-mat-in-brown
-- **NEW VARIANT** Brewtifully · Textured leatherette mahjong mat-Multiple Designs (mat) · Spring green / Premium Pebble Leatherette, Matching Snap Pouch, November 26 / Premium Pebble Leatherette, Matching Snap Pouch · https://shop.brewtifully.com/products/33-5-textured-leatherette-mahjong-mat-with-bag-spring-green
-- **NEW VARIANT** Brewtifully · Vegan Leather Wipe Clean 31.5 square Mahjong mats (mat) · Spring green / Premium Pebble Leatherette, Matching Snap Pouch, Vintage partyware / Premium Pebble Leatherette, Matching Snap Pouch, Custom- please request your pattern / Premium Pebble Leatherette, Matching Snap Pouch · https://shop.brewtifully.com/products/vegan-leather-wipe-clean-31-5-square-mahjong-mats
-- **NEW VARIANT** Brewtifully · Various Designs Silken Rug- Style Mahjong Mat- shipped rolled- Travel Size (travel mat) · Robins egg · https://shop.brewtifully.com/products/summer-design-silken-rug-style-mahjong-mat-shipped-rolled-travel-size
+## Since last run: 1 to act on
+- **RESTOCK** Bespoke Mahjong · GARDEN GLOW (tiles) · Default Title · https://www.bespokemahjong.com/products/gardenglowtiles
 
 ## Created/published in the last 7 days (tiles, mats, racks)
 - 2026-12-28 · Splash of Color · Travel Gal Thin Travel American Mahjong Set (travel tiles) · available · https://splashofcolorco.com/products/travel-gal-thin-travel-american-mahjong-set
@@ -157,7 +145,7 @@
 - amahjline.com: ok 37 products
 - birdandbamboo.com: ok 65 products
 - birdbamtiles.com: ok 21 products
-- brittmillsdesign.com: ok 809 products
+- brittmillsdesign.com: ok 812 products
 - lemondropmahjongco.com: ok 21 products
 - letsbebesties.com: ok 834 products
 - mahjandvine.com: ok 22 products
@@ -197,7 +185,7 @@
 - www.letsmahj-on.com: ok 102 products
 - www.macandmillermahjong.com: ok 48 products
 - www.mahjongbysi.com: ok 1917 products
-- www.middleandmainmahjong.com: ok 110 products
+- www.middleandmainmahjong.com: ok 111 products
 - www.ohmymahjong.com: ok 242 products
 - www.viroramahjong.com: ok 50 products
 - www.ymimports.com: ok 435 products
