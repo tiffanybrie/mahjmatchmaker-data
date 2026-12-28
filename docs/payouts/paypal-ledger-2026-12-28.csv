@@ -1,0 +1,12 @@
+date,who,type,amount_out_of_balance_or_in,charged_to_month,note
+2026-12-22,Trader Joe's (debit card),spent,297.51,Dec,
+2026-12-22,Kroger (debit card),spent,500.52,Dec,
+2026-12-22,Kroger Fuel (debit card),spent,37.93,Dec,
+2026-12-22,Target (debit card),spent,340.64,Dec,
+2026-12-24,White Castle,spent,6.92,Dec,
+2026-12-24,Apple Store,spent,62.54,Dec,
+2026-12-24,Google,spent,2.11,Dec,
+2026-12-24,Zwilling J.A. Henckels,spent,51.16,Dec,
+2026-12-27,Bubblelicious (Square),spent,7.90,Dec,
+2026-12-27,PayPal cash back,in,0.70,Dec,
+2026-12-27,Majestic Nails (debit card hold),pending hold,150.00,Dec,Pending: not counted as spent until it posts
