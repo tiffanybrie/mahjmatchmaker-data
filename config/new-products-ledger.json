@@ -5612,7 +5612,7 @@
    "url": "https://mahjmood.com/products/rally-in-pink-mat-four-winds-social-collab-mat-benefitting-pink-fund",
    "published": "2026-12-27",
    "first_seen": "2026-12-27T18:24",
-   "brand_watch": false,
+   "brand_watch": true,
    "gallery": false,
    "hold": "",
    "men_post": false,
@@ -5625,11 +5625,50 @@
    "url": "https://mahjmood.com/products/beyond-the-ribbon-four-winds-social-collab-mat-benefitting-pink-fund-pre-order-ships-end-of-december",
    "published": "2026-12-27",
    "first_seen": "2026-12-27T18:24",
-   "brand_watch": false,
+   "brand_watch": true,
    "gallery": false,
    "hold": "",
    "men_post": false,
    "done": false
+  },
+  "splashofcolorco.com/travel-gal-thin-travel-american-mahjong-set": {
+   "brand": "Splash of Color",
+   "title": "Travel Gal Thin Travel American Mahjong Set",
+   "kind": "travel tiles",
+   "url": "https://splashofcolorco.com/products/travel-gal-thin-travel-american-mahjong-set",
+   "published": "2026-12-28",
+   "first_seen": "2026-12-28T09:24",
+   "brand_watch": null,
+   "gallery": null,
+   "hold": "big-catalog quota: 10 per coverage run (Partner coverage owner)",
+   "men_post": false,
+   "done": true
+  },
+  "splashofcolorco.com/leopard-print-thin-travel-american-mahjong-set-mahjong": {
+   "brand": "Splash of Color",
+   "title": "Leopard Print Thin Travel American Mahjong Set Mahjong",
+   "kind": "travel tiles",
+   "url": "https://splashofcolorco.com/products/leopard-print-thin-travel-american-mahjong-set-mahjong",
+   "published": "2026-12-28",
+   "first_seen": "2026-12-28T09:24",
+   "brand_watch": null,
+   "gallery": null,
+   "hold": "big-catalog quota: 10 per coverage run (Partner coverage owner)",
+   "men_post": false,
+   "done": true
+  },
+  "splashofcolorco.com/vintage-cane-back-thin-travel-american-mahjong-set": {
+   "brand": "Splash of Color",
+   "title": "Vintage Cane Back Thin Travel American Mahjong Set",
+   "kind": "travel tiles",
+   "url": "https://splashofcolorco.com/products/vintage-cane-back-thin-travel-american-mahjong-set",
+   "published": "2026-12-28",
+   "first_seen": "2026-12-28T09:24",
+   "brand_watch": null,
+   "gallery": null,
+   "hold": "big-catalog quota: 10 per coverage run (Partner coverage owner)",
+   "men_post": false,
+   "done": true
   }
  }
 }

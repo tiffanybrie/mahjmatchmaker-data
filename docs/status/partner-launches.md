@@ -1,13 +1,24 @@
-# Partner launches & restocks (2026-12-27 23:24 UTC)
+# Partner launches & restocks (2026-12-28 14:24 UTC)
 
-## Since last run: 3 to act on
-- **NEW** Mahj Mood · Rally in Pink Mat: Four Winds Social Collab Mat Benefitting PINK FUND (mat) · https://mahjmood.com/products/rally-in-pink-mat-four-winds-social-collab-mat-benefitting-pink-fund
-- **NEW** Mahj Mood · Beyond the Ribbon: Four Winds Social Collab Mat Benefitting PINK FUND (mat) · https://mahjmood.com/products/beyond-the-ribbon-four-winds-social-collab-mat-benefitting-pink-fund-pre-order-ships-end-of-december
-- **RESTOCK** Miss Mahjong · Miss Heirloom American Mahjong Starter Set with Racks (tiles) · Default Title · https://missmahjong.com/products/miss-heirloom-american-mahjong-starter-set-with-racks
+## Since last run: 13 to act on
+- **RESTOCK** Anders Ruff · House of Hydrangea Solo Play Mahjong Mat (travel mat) · Default Title · https://shop.andersruff.com/products/house-of-hydrangea-solo-play-mahjong-mat
+- **RESTOCK** Anders Ruff · Secret Garden Mahjong Mat (mat) · Default Title · https://shop.andersruff.com/products/secret-garden-mahjong-mat
+- **RESTOCK** Anders Ruff · Harbor House Mahjong Mat (mat) · Default Title · https://shop.andersruff.com/products/harbor-house-mahjong-mat
+- **RESTOCK** Mahjong Studios · Mahjong Rack and Pusher Set of 4 - Solid Colors Red Blue White (rack) · Red · https://mahjongstudios.com/products/mahjong-rack-and-pusher-set-of-4-solid-colors-red-blue-white
+- **RESTOCK** Virora Mahjong · Iriselle Mahjong Tiles (tiles) · Iriselle - Mint Green 4 Layers · https://www.viroramahjong.com/products/iriselle
+- **NEW** Splash of Color · Travel Gal Thin Travel American Mahjong Set (travel tiles) · https://splashofcolorco.com/products/travel-gal-thin-travel-american-mahjong-set
+- **NEW** Splash of Color · Leopard Print Thin Travel American Mahjong Set Mahjong (travel tiles) · https://splashofcolorco.com/products/leopard-print-thin-travel-american-mahjong-set-mahjong
+- **NEW** Splash of Color · Vintage Cane Back Thin Travel American Mahjong Set (travel tiles) · https://splashofcolorco.com/products/vintage-cane-back-thin-travel-american-mahjong-set
+- **NEW VARIANT** Brewtifully · Mahjong Mat SleekSurface (Made in USA) Nature’s Holiday Gifts- Multiple colorways (mat) · Premium Pebble Leatherette, Matching Snap Pouch / 31.5"x31.5" - Black Bag / Snow cloud grey, Premium Pebble Leatherette, Matching Snap Pouch / 31.5"x31.5" - Black Bag / Holly Red, Premium Pebble Leatherette, Matching Snap Pouch / 31.5"x31.5" - Black Bag / Spruce Green, Premium Pebble Leatherette, Matching Snap Pouch / 31.5"x31.5" - Black Bag / Bauble Blue, Premium Pebble Leatherette, Matching Snap Pouch / 31.5"x31.5" - Black Bag / Midnight sky black, Premium Pebble Leatherette, Matching Snap Pouch / 31.5"x31.5" - Black Bag / Holiday ballet Pink, Premium Pebble Leatherette, Matching Snap Pouch / 33.0"x33.0" - Black Bag / Snow cloud grey, Premium Pebble Leatherette, Matching Snap Pouch / 33.0"x33.0" - Black Bag / Holly Red, Premium Pebble Leatherette, Matching Snap Pouch / 33.0"x33.0" - Black Bag / Spruce Green, Premium Pebble Leatherette, Matching Snap Pouch / 33.0"x33.0" - Black Bag / Bauble Blue, Premium Pebble Leatherette, Matching Snap Pouch / 33.0"x33.0" - Black Bag / Midnight sky black, Premium Pebble Leatherette, Matching Snap Pouch / 33.0"x33.0" - Black Bag / Holiday ballet Pink · https://shop.brewtifully.com/products/mahjong-mat-sleeksurface-made-in-usa-natures-holiday-gifts-multiple-colorways
+- **NEW VARIANT** Brewtifully · These tiles are made for Mahjin’ - Vegan Leather Mahjong Mat-3 colorways (mat) · Premium Pebble Leatherette, Matching Snap Pouch / 31.50 in / 31½" Square / Brown, Premium Pebble Leatherette, Matching Snap Pouch / 31.50 in / 31½" Square / Turquoise, Premium Pebble Leatherette, Matching Snap Pouch / 31.50 in / 31½" Square / Pink, Premium Pebble Leatherette, Matching Snap Pouch / 33.46 in / 33½" Square / Brown, Premium Pebble Leatherette, Matching Snap Pouch / 33.46 in / 33½" Square / Turquoise, Premium Pebble Leatherette, Matching Snap Pouch / 33.46 in / 33½" Square / Pink · https://shop.brewtifully.com/products/these-tiles-are-made-for-mahjin-mahjong-mat-in-brown
+- **NEW VARIANT** Brewtifully · Textured leatherette mahjong mat-Multiple Designs (mat) · Spring green / Premium Pebble Leatherette, Matching Snap Pouch, November 26 / Premium Pebble Leatherette, Matching Snap Pouch · https://shop.brewtifully.com/products/33-5-textured-leatherette-mahjong-mat-with-bag-spring-green
+- **NEW VARIANT** Brewtifully · Vegan Leather Wipe Clean 31.5 square Mahjong mats (mat) · Spring green / Premium Pebble Leatherette, Matching Snap Pouch, Vintage partyware / Premium Pebble Leatherette, Matching Snap Pouch, Custom- please request your pattern / Premium Pebble Leatherette, Matching Snap Pouch · https://shop.brewtifully.com/products/vegan-leather-wipe-clean-31-5-square-mahjong-mats
+- **NEW VARIANT** Brewtifully · Various Designs Silken Rug- Style Mahjong Mat- shipped rolled- Travel Size (travel mat) · Robins egg · https://shop.brewtifully.com/products/summer-design-silken-rug-style-mahjong-mat-shipped-rolled-travel-size
 
 ## Created/published in the last 7 days (tiles, mats, racks)
-- 2026-12-27 · Mahj Mood · Rally in Pink Mat: Four Winds Social Collab Mat Benefitting PINK FUND (mat) · available · https://mahjmood.com/products/rally-in-pink-mat-four-winds-social-collab-mat-benefitting-pink-fund
-- 2026-12-27 · Mahj Mood · Beyond the Ribbon: Four Winds Social Collab Mat Benefitting PINK FUND (mat) · NOT available · https://mahjmood.com/products/beyond-the-ribbon-four-winds-social-collab-mat-benefitting-pink-fund-pre-order-ships-end-of-december
+- 2026-12-28 · Splash of Color · Travel Gal Thin Travel American Mahjong Set (travel tiles) · available · https://splashofcolorco.com/products/travel-gal-thin-travel-american-mahjong-set
+- 2026-12-28 · Splash of Color · Leopard Print Thin Travel American Mahjong Set Mahjong (travel tiles) · available · https://splashofcolorco.com/products/leopard-print-thin-travel-american-mahjong-set-mahjong
+- 2026-12-28 · Splash of Color · Vintage Cane Back Thin Travel American Mahjong Set (travel tiles) · available · https://splashofcolorco.com/products/vintage-cane-back-thin-travel-american-mahjong-set
 - 2026-12-26 · Let's Be Besties · Red, White & Rolled MPress Art • Design • Craft Artist Mahjong Mat (mat) · available · https://letsbebesties.com/products/red-white-rolled-mpress-art-design-craft-artist-mahjong-mat
 - 2026-12-26 · Let's Be Besties · Heart of Bling MPress Art • Design • Craft Artist Mahjong Mat (mat) · available · https://letsbebesties.com/products/heart-of-bling-mpress-art-design-craft-artist-mahjong-mat
 - 2026-12-26 · Let's Be Besties · Sunshine in Full Bloom MPress Art • Design • Craft Artist Mahjong Mat (mat) · available · https://letsbebesties.com/products/sunshine-in-full-bloom-mpress-art-design-craft-artist-mahjong-mat
@@ -141,9 +152,6 @@
 - 2026-12-22 · Mahjong by SI · Cabin Fever (mat) · available · https://www.mahjongbysi.com/products/cabin-fever-mahjong-mat
 - 2026-12-22 · Tala Mahj · Cabana Mahjong Mat - French Blue & Ivory (mat) · available · https://talamahj.com/products/cabana-mahjong-mat-french-blue-ivory
 - 2026-12-21 · Splash of Color · Miami Mahj On Ocean Drive Mahjong Mat Sleek Surface (mat) · available · https://splashofcolorco.com/products/miami-mahj-on-ocean-drive-mahjong-mat-sleek-surface
-- 2026-12-20 · Miss Mahjong · Miss Classic Jade American Mahjong Starter Set (tiles) · available · https://missmahjong.com/products/miss-classic-jade-american-mahjong-starter-set
-- 2026-12-20 · Miss Mahjong · Miss Heirloom American Mahjong Starter Set with Racks (tiles) · available · https://missmahjong.com/products/miss-heirloom-american-mahjong-starter-set-with-racks
-- 2026-12-20 · Splash of Color · Posh Poodle  American Engraved Dog Themed Mahjong Tiles  4 Layer (tiles) · available · https://splashofcolorco.com/products/posh-poodle-american-engraved-dog-themed-mahjong-tiles-4-layer
 
 ## Stores
 - amahjline.com: ok 37 products
@@ -154,7 +162,7 @@
 - letsbebesties.com: ok 834 products
 - mahjandvine.com: ok 22 products
 - mahjilune.com: ok 11 products
-- mahjmood.com: ok 56 products
+- mahjmood.com: ok 54 products
 - mahjongco.com: ok 1 products
 - mahjongregister.com: ok 94 products
 - mahjongstudios.com: ok 163 products
@@ -170,7 +178,7 @@
 - shop.andersruff.com: ok 200 products
 - shop.brewtifully.com: ok 654 products
 - soireeallday.co: not checkable (not Shopify or blocked)
-- splashofcolorco.com: ok 2253 products
+- splashofcolorco.com: ok 2256 products
 - spools.com: ok 102 products
 - sundaymahjong.com: ok 88 products
 - sweetjojomahjong.com: ok 114 products
@@ -188,9 +196,9 @@
 - www.hiphipmahjong.com: ok 74 products
 - www.letsmahj-on.com: ok 102 products
 - www.macandmillermahjong.com: ok 48 products
-- www.mahjongbysi.com: ok 1918 products
+- www.mahjongbysi.com: ok 1917 products
 - www.middleandmainmahjong.com: ok 110 products
 - www.ohmymahjong.com: ok 242 products
 - www.viroramahjong.com: ok 50 products
-- www.ymimports.com: ok 434 products
+- www.ymimports.com: ok 435 products
 - yolomahjong.com: ok 105 products

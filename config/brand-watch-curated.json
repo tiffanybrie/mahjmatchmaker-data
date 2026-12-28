@@ -1427,6 +1427,42 @@
   {
    "partner": true,
    "urgency": "NOW",
+   "found": "2026-12-28T09:30",
+   "date": "2026-12-28",
+   "day": "Mon 12/28",
+   "time": "LIVE now",
+   "tag": "mat",
+   "restock": true,
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "partner watch Mon 12/28 9:23am",
+   "brand": "Anders Ruff",
+   "what": "The Secret Garden and Harbor House mats are back in stock.",
+   "buy": "https://shop.andersruff.com/products/secret-garden-mahjong-mat",
+   "url": "https://shop.andersruff.com/products/secret-garden-mahjong-mat",
+   "img": "https://cdn.shopify.com/s/files/1/0593/2200/7719/files/Secret-Garden-Mahjong-Mat.jpg?v=1785206436"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-28T09:30",
+   "date": "2026-12-28",
+   "day": "Mon 12/28",
+   "time": "LIVE now",
+   "tag": "tiles",
+   "restock": true,
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "partner watch Mon 12/28 9:23am",
+   "brand": "Virora Mahjong",
+   "what": "Iriselle tiles in Mint Green (4-layer) are back in stock.",
+   "buy": "https://www.viroramahjong.com/products/iriselle",
+   "url": "https://www.viroramahjong.com/products/iriselle",
+   "img": "https://cdn.shopify.com/s/files/1/0734/6605/2791/files/666.jpg?v=1792658089"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
    "found": "2026-12-27T18:30",
    "date": "2026-12-27",
    "day": "Sun 12/27",
@@ -10502,7 +10538,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-28T00:05",
+ "updated": "2026-12-28T09:35",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
