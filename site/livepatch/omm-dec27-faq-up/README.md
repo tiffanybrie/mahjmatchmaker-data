@@ -1,4 +1,4 @@
-# OMM page draft, Dec 27 2026: FAQ up, article last, positive-only top (NOT LIVE; preview sent to Tiffany 9:25am)
+# OMM page draft, Dec 27 2026: FAQ up, article last, positive-only top (LIVE: saved 10:55-10:57am Dec 27 on her 10:51am yes, requested 11:03am, read by Google 11:02:52am; put back live 7:05pm Dec 27 after the Thursday swap, 1 version from here; status fixed by the Dec 27 night desk cleanup)
 Her direction Dec 27 9:03am + yes to all three at 9:14am ("show me a preview for review. Do not submit to Search Console yet").
 Built from site/livepatch/omm-dec17-fresh/apply-dec24-v2.html (the live long page). draft.html = the code block.
 ORDER: hero card (unchanged) > verified box (unchanged, same position) > "I've matched every..." sentence > New or restocked (short) > Why OMM is special to me > FAQ > albums > retired mats > where OMM shows up > Shop box > the article ("Is Oh My Mahjong worth the money?") > More brands.
