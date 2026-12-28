@@ -420,7 +420,7 @@ for _m in list(re.finditer(r'<script>/\*adds\d+\*/((?:window\.IMG\["[^"]+"\]="da
         if _k not in _rest: SUM['notes'].append(f'inline photo {_k} dropped: nothing in the page uses it'); continue
         _w, _h = Image.open(io.BytesIO(base64.b64decode(_u.split(',', 1)[1]))).size; put(_k, _u, _w, _h); IDX[_k][3] = 0; _moved += 1   # 0: the same loading placeholder as every other chunk photo
     if all(_k in IDX or _k not in _rest for _k in re.findall(r'window\.IMG\["([^"]+)"\]=', _m.group(1))):
-        h = _rest; SUM['notes'].append(f'{re.match(r"<script>/\\*(adds\\d+)", _blk).group(1)}: {_moved} inline photos moved into the photo chunk')
+        h = _rest; SUM['notes'].append(f'{re.match(r"<script>/\*(adds\d+)", _blk).group(1)}: {_moved} inline photos moved into the photo chunk')
 
 # ---------------------------------------------------------------- 4. page: new photo chunk, MC seeds, loader, rankings base, version
 cfg, ci, ce = cfg_span(h)
