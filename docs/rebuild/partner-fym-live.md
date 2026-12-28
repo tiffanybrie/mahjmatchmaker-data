@@ -1,4 +1,4 @@
-# Partners vs the LIVE Find Your Mat-ch (1.25.47, 2026-12-27 18:27Z; scripts/rebuild/partner_fym_live.py)
+# Partners vs the LIVE Find Your Mat-ch (1.25.47, 2026-12-28 01:26Z; scripts/rebuild/partner_fym_live.py)
 
 Live = visible in the live build. Store = in stock in the store snapshot (tile sets >= $150, mats, racks; no travel). Missing = in the store, not in the live build at all (shown or hidden). Curated brands follow their rules, so a "missing" count there is the ceiling, not the target.
 
@@ -12,9 +12,9 @@ ALARMS:
 - PARTNER ALARM: Bam Bird Boutique: 1 racks in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
 - PARTNER ALARM: Bespoke Mahjong: 14 tiles in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
 - PARTNER ALARM: Peace Love Mahjong: 7 mats in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
-- PARTNER ALARM: Charleston Mahjong Club: 1 tiles in the store, not in FYM; unowned for 124h (limit 48h).
+- PARTNER ALARM: Charleston Mahjong Club: 1 tiles in the store, not in FYM; unowned for 131h (limit 48h).
 - PARTNER ALARM: Charleston Mahjong Club: 1 mats in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
-- PARTNER ALARM: Tigre de Tartan: 2 mats in the store, not in FYM; unowned for 124h (limit 48h).
+- PARTNER ALARM: Tigre de Tartan: 2 mats in the store, not in FYM; unowned for 131h (limit 48h).
 - PARTNER ALARM: Britt Mills: 2 mats in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
 - PARTNER ALARM: Amanda Toppe: 9 mats in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
 - PARTNER ALARM: Mahj Mood: 5 racks in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
@@ -27,7 +27,7 @@ ALARMS:
 - PARTNER ALARM: Bam! Let's Mahjong: 6 tiles in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
 - PARTNER ALARM: Wren Mats: 1 mats in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
 - PARTNER ALARM: Hip Hip Mahjong: 1 tiles in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
-- PARTNER ALARM: Virora Mahjong: 3 tiles in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
+- PARTNER ALARM: Virora Mahjong: 1 tiles in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
 - PARTNER ALARM: Yellow Mountain Imports: 3 racks in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
 - PARTNER ALARM: Anders Ruff: 1 tiles in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
 - PARTNER ALARM: Anders Ruff: 1 mats in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
@@ -53,7 +53,7 @@ ALARMS:
 - PARTNER ALARM: Sweet Jojo Mahjong: 1 mats in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
 - PARTNER ALARM: Sweet Jojo Mahjong: 12 racks in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
 - PARTNER ALARM: Bloomjong is a partner and has NOTHING in the live Find Your Mat-ch (shopify; NONE: no job reads this store). No owner yet.
-- PARTNER ALARM: Bloomjong: no job reads the store; unowned for 124h (limit 48h).
+- PARTNER ALARM: Bloomjong: no job reads the store; unowned for 131h (limit 48h).
 
 | Brand | Live tiles / mats / racks | Store tiles / mats / racks | Missing | Platform | Store read by | Flags | Rules |
 |---|---|---|---|---|---|---|---|
@@ -66,14 +66,14 @@ ALARMS:
 | Bird Bam Tiles | 3 / 5 / 1 | 3 / 5 / 3 | 0 / 0 / 2 | Shopify | partner watch (Shopify) | 2 racks not in FYM |  |
 | Bloomjong | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | shopify | NONE: no job reads this store | NOT IN THE LIVE APP; store not read by any job |  |
 | Brewtifully | 1 / 26 / 0 | 129 / 250 / 4 | 128 / 229 / 4 | Shopify | partner watch (Shopify) | 128 tiles not in FYM; 229 mats not in FYM; 4 racks not in FYM |  |
-| Britt Mills | 0 / 53 / 0 | 0 / 77 / 0 | 0 / 2 / 0 | Shopify | partner watch (Shopify) | 2 mats not in FYM |  |
+| Britt Mills | 0 / 53 / 0 | 0 / 76 / 0 | 0 / 2 / 0 | Shopify | partner watch (Shopify) | 2 mats not in FYM |  |
 | Charleston Mahjong Club | 6 / 18 / 4 | 6 / 4 / 2 | 1 / 1 / 0 | Shopify | partner watch (Shopify) | 1 tiles not in FYM; 1 mats not in FYM |  |
 | Fait à Main | 0 / 9 / 0 | 0 / 2 / 0 | 0 / 2 / 0 | Shopify | partner watch (Shopify) | 2 mats not in FYM |  |
 | Hip Hip Mahjong | 10 / 15 / 4 | 8 / 15 / 3 | 1 / 0 / 0 | Shopify | partner watch (Shopify) | 1 tiles not in FYM |  |
 | I Love Mahj | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | unknown | NONE: no job reads this store | not in the app, excused: no mats/tiles/racks to match (Tiffany Oct 26 11:28pm) |  |
 | Let's Mahj On | 14 / 29 / 2 | 13 / 17 / 3 | 0 / 5 / 0 | Shopify | partner watch (Shopify) | 5 mats not in FYM |  |
 | Mah Jongg Maven | 25 / 0 / 0 | 104 / 31 / 32 | 85 / 31 / 32 | WooCommerce | nonshopify_watch (woo) | 85 tiles not in FYM (curated: her rules + pace); 31 mats not in FYM (curated: her rules + pace); 32 racks not in FYM (curated: her rules + pace) | Tiffany Nov 11 5:27pm: bring them in. Drop a 2-layer where a... |
-| Mahj Mood | 9 / 18 / 14 | 6 / 12 / 19 | 0 / 0 / 5 | Shopify | partner watch (Shopify) | 5 racks not in FYM |  |
+| Mahj Mood | 9 / 18 / 14 | 6 / 13 / 19 | 0 / 0 / 5 | Shopify | partner watch (Shopify) | 5 racks not in FYM |  |
 | Mahj Pit | 6 / 24 / 1 | 3 / 6 / 3 | 0 / 0 / 3 | Shopify | partner watch (Shopify) | 3 racks not in FYM |  |
 | Mahj Squad | 5 / 21 / 0 | 3 / 21 / 3 | 1 / 0 / 1 | Shopify | partner watch (Shopify) | 1 tiles not in FYM; 1 racks not in FYM |  |
 | Mahjong Register | 0 / 34 / 17 | 0 / 35 / 10 | 0 / 12 / 8 | Shopify | partner watch (Shopify) | 12 mats not in FYM; 8 racks not in FYM |  |
@@ -81,7 +81,7 @@ ALARMS:
 | Mahjong by SI | 0 / 347 / 0 | 0 / 970 / 0 | 0 / 769 / 0 | Shopify | partner watch (Shopify) | 769 mats not in FYM (curated: her rules + pace) |  |
 | Maison Mahj | 6 / 20 / 0 | 1 / 16 / 3 | 0 / 0 / 3 | Shopify | partner watch (Shopify) | 3 racks not in FYM |  |
 | Mini Mahjer | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | Shopify | partner watch (Shopify) | not in the app, excused: Tiffany Oct 26 9:13am (ANSWERS l.253): NO, no mini/travel sets in FYM; Mini Mahj |  |
-| Miss Mahjong | 10 / 30 / 16 | 10 / 29 / 9 | 2 / 0 / 0 | Shopify | partner watch (Shopify) | 2 tiles not in FYM |  |
+| Miss Mahjong | 10 / 30 / 16 | 11 / 29 / 9 | 2 / 0 / 0 | Shopify | partner watch (Shopify) | 2 tiles not in FYM |  |
 | My Fair Mahjong | 22 / 22 / 24 | 28 / 7 / 1 | 6 / 0 / 1 | Shopify | partner watch (Shopify) | 6 tiles not in FYM; 1 racks not in FYM |  |
 | Noli June | 11 / 15 / 0 | 16 / 15 / 3 | 5 / 0 / 3 | Shopify | partner watch (Shopify) | 5 tiles not in FYM; 3 racks not in FYM |  |
 | Oh My Mahjong | 39 / 74 / 12 | 27 / 33 / 9 | 1 / 0 / 0 | Shopify | partner watch (Shopify) | 1 tiles not in FYM |  |
@@ -91,7 +91,7 @@ ALARMS:
 | Sweet Jojo Mahjong | 30 / 57 / 7 | 27 / 57 / 12 | 0 / 1 / 12 | Shopify | partner watch (Shopify) | 1 mats not in FYM; 12 racks not in FYM |  |
 | The Mahjong Press | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | unknown | NONE: no job reads this store | not in the app, excused: Tiffany Nov 11 1:39pm (ANSWERS l.1390): The Mahjong Press sells mahjong CARDS, n |  |
 | Tigre de Tartan | 3 / 33 / 5 | 4 / 23 / 0 | 0 / 2 / 0 | Shopify | partner watch (Shopify) | 2 mats not in FYM |  |
-| Virora Mahjong | 17 / 15 / 14 | 10 / 13 / 6 | 3 / 0 / 0 | Shopify | partner watch (Shopify) | 3 tiles not in FYM |  |
+| Virora Mahjong | 17 / 15 / 14 | 8 / 13 / 6 | 1 / 0 / 0 | Shopify | partner watch (Shopify) | 1 tiles not in FYM |  |
 | Wren Mats | 0 / 25 / 0 | 0 / 17 / 0 | 0 / 1 / 0 | Squarespace | nonshopify_watch (squarespace) | 1 mats not in FYM |  |
 | YOLO Mahjong | 1 / 69 / 2 | 1 / 58 / 3 | 0 / 4 / 0 | Shopify | partner watch (Shopify) | 4 mats not in FYM |  |
 | Yellow Mountain Imports | 40 / 0 / 12 | 2 / 0 / 8 | 0 / 0 / 3 | Shopify | partner watch (Shopify) | 3 racks not in FYM |  |
