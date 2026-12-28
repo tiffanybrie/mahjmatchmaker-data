@@ -105,7 +105,7 @@ if _is_fast(os.path.join(B, 'index.html')):
     for _f in os.listdir(B):
         if _f not in ('index.html', 'c'): os.symlink(os.path.abspath(os.path.join(B, _f)), os.path.join(_R, _f))
     _ffl.rehydrate(B, _R); B = _R
-h = open(os.path.join(B, 'index.html')).read()
+h = open(os.path.join(B, 'index.html')).read(); _HTML0 = h  # Dec 28 2026: one copy. Nine later re-reads kept nine 410 MB copies alive and the gate ran out of memory (6 GB)
 i = h.find('const D=') + 8
 D, end = json.JSONDecoder().raw_decode(h, i)
 UI = h[:i] + h[end:]
@@ -833,7 +833,7 @@ for _k in _c79:
     if str(D['racks'].get(_k, {}).get('im', '')).startswith('rk99'): continue  # v99 single horizontal re-cut (gate [97])
     if _k in D['racks'] and not D['racks'][_k].get('hid') and not str(D['racks'][_k].get('im', '')).endswith('q95'): F.append(f"[79] {D['racks'][_k]['n']}: still shows its old rack photo (recut not applied)")
 for _k, _v in _q79.items():
-    if _k in _v96pq79 and '/*v96 poor photo never leads*/' in open(os.path.join(B, 'index.html')).read(): continue  # v96 re-scored (config/fym-rack-clean-oct26.json, gate [81])
+    if _k in _v96pq79 and '/*v96 poor photo never leads*/' in _HTML0: continue  # v96 re-scored (config/fym-rack-clean-oct26.json, gate [81])
     if _k in D['racks'] and D['racks'][_k].get('pq') != _v['pq']: F.append(f"[79] {D['racks'][_k]['n']}: photo score {D['racks'][_k].get('pq')} != by-eye {_v['pq']}")
 # [67] Oct 26 (Tiffany 9:23/9:24am): Mahjong Studios + Splash of Color pulled from FYM; only Splash mats on her own matches stay
 _k67 = {x[0] for s_ in D['sets'] for x in s_.get('m', [])}
@@ -876,7 +876,7 @@ if 'racks(rx,ry,rw,rh,{fs:STORY?23:19,maxRow:rh,rows:true,back:true,below:true})
 # Amazon mats. On every visible Holiday tile set (BACKG Holiday), the first 6 non-pick mats of the colour ranking (s.cr) hold no
 # Amazon mat while a partner holiday mat matches (sits in that set's top 30). Amazon mats carry a go.shopmy.us link, no code claim.
 try:
-    _bg74 = re.search(r'BACKG=(\{.*?\});', UI) or re.search(r'BACKG=(\{.*?\});', open(os.path.join(B, 'index.html')).read())
+    _bg74 = re.search(r'BACKG=(\{.*?\});', UI) or re.search(r'BACKG=(\{.*?\});', _HTML0)
     _hol74 = set(json.loads(_bg74.group(1)).get('Holiday', [])) if _bg74 else set()
     _O74 = D['order']
     for _s in D['sets']:
@@ -894,14 +894,14 @@ except Exception as _e: F.append(f"[74] Amazon partner-order check did not run: 
 
 # [75] Oct 26 (Tiffany 11:35): racks follow the TILE brand first, then the mat brand (Mahj Mood 90s + Anders Ruff mat led with
 # Anders Ruff clear racks). builder/fym_fix_oct25/v95_rackbrand.py
-_h75 = open(os.path.join(B, 'index.html')).read()
+_h75 = _HTML0
 if '/*v95 tile brand first*/' not in _h75 or 'ownW(b)-ownW(a)' not in _h75 or "ownW(r)===2?5:2" not in _h75:
     F.append("[75] rack order does not put the TILE brand's racks ahead of the mat brand's (run v95_rackbrand.py)")
 
 # [77] Oct 26 QA v95: Close up card draws 'Photo coming soon' sets in a band that fits (no text cut off, no TILES pill over the
 # name); card pills shrink then wrap long names before '…'; Mood board TILES label wraps (r*1.5). Etsy mats the spec hides
 # (e.g. Savannah Soiree, corner close-up) stay hidden. builder/fym_fix_oct25/v95_qafix.py + config/fym-etsy-shopmy-oct26.json
-_h77 = open(os.path.join(B, 'index.html')).read()
+_h77 = _HTML0
 for _need, _msg in (("/*v95 soon band*/soonBand(x,top,w,hT)", "Close up card crops 'Photo coming soon' into the tiles band"),
                     ("/*v95 pill fit*/", "card pills cut long names with '…' instead of shrinking/wrapping"),
                     ("'TILES',s.name,{up:true,right:true,maxW:r*1.5", "Mood board TILES label runs across the mat")):
@@ -916,7 +916,7 @@ except Exception as _e: F.append(f"[77] Etsy hidden check did not run: {_e}")
 # Aloha (YMI, white backs with yellow plumeria) has a yellow mat in its first 5 colour-ranked mats. builder/fym_fix_oct25/v95_matrank.py
 try:
     import re as _re76
-    _hg = _re76.search(r'BACKG=(\{.*?\});', open(os.path.join(B, 'index.html')).read())
+    _hg = _re76.search(r'BACKG=(\{.*?\});', _HTML0)
     _hol76 = set(json.loads(_hg.group(1)).get('Holiday', [])) if _hg else set()
     _miss = [s['name'] for s in D['sets'] if not s.get('hid') and s['name'] not in _hol76 and (D['tiles'].get(s['tile']) or {}).get('split') and not (D['tiles'].get(s['tile']) or {}).get('soon') and not s.get('bsw')]
     if _miss: F.append(f"[76] {len(_miss)} split tile sets ranked without their back colour (run v95_matrank.py): {', '.join(_miss[:6])}")
@@ -958,7 +958,7 @@ except Exception as _e: F.append(f"[78] double-sided check did not run: {_e}")
 # [80] Oct 26: every visible mat photo m/<n> must sit in a packed chunk the page loads (chunk n//12 listed in MCB and present
 # in <n//12>.webp header). v95_etsy wrote 21 mats into chunk 180 only, so m/2172-2180 fell back to 150px thumbs on cards.
 try:
-    _h80 = open(os.path.join(B, 'index.html')).read()
+    _h80 = _HTML0
     _mcb80 = re.search(r'MCB=new Set\(\[([0-9, ]+)\]\);', _h80)
     if _mcb80:
         _set80 = {int(v) for v in _mcb80.group(1).split(',')}; _hdr80 = {}
@@ -980,7 +980,7 @@ except Exception as _e: F.append(f"[80] chunk check did not run: {_e}")
 # list (top 3) unless it is her pick or the TILE brand's own rack; mat-brand lift needs pq>=3; the clean cutouts are in; Bird &
 # Bamboo "Clear" (= Clear Wood Stain) is a wood rack, not clear.
 try:
-    _h81 = open(os.path.join(B, 'index.html')).read(); _v81 = re.search(r'Version (\d+)', _h81)
+    _h81 = _HTML0; _v81 = re.search(r'Version (\d+)', _h81)
     if _v81 and int(_v81.group(1)) < 96 and '/*v96 poor photo never leads*/' not in _h81: raise StopIteration  # rule starts with v96
     _c81 = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'config', 'fym-rack-clean-oct26.json')))
     if '/*v96 poor photo never leads*/' not in _h81 or "(ownW(r)===2||(R[r].pq||3)>=3)" not in _h81: F.append("[81] rack ranking: poor-photo / mat-brand-lift rule missing (run v96_rackclean.py)")
@@ -1123,7 +1123,7 @@ try:
     import gallery_cov as _GC90
     _r90 = _GC90.compare(D, _G)
     _gv90 = re.search(r'data-fym="v(\d+)"', _GHTML)
-    _bv90 = re.search(r'Version 1\.(\d+)', open(os.path.join(B, 'index.html')).read())
+    _bv90 = re.search(r'Version 1\.(\d+)', _HTML0)
     _same90 = bool(_gv90 and _bv90 and int(_gv90.group(1)) >= 100 + int(_bv90.group(1)))  # Version 1.18 = v118
     _put90 = F.append if _same90 else W97.append
     if _r90['missing']: _put90(f"[90] {len(_r90['missing'])} of {_r90['eligible']} visible FYM mats have no card in the built gallery {os.path.basename(_GPATH)}: " + '; '.join(f"{M[k].get('bn')} | {M[k]['n']}" for k in _r90['missing'][:15]))
@@ -1277,7 +1277,7 @@ except Exception as _e: F.append(f"[100] missing partner mat check did not run: 
 # [102] Oct 29 (Tiffany 12:09/12:11pm): Aerial switch sits next to the deck in BOTH doors; the tile photo in Aerial is a
 # bottom-right inset (never centred over the mat); Shop by brand in BOTH doors says who takes MAHJMATCH and who has no discount.
 try:
-    _h102 = open(os.path.join(B, 'index.html')).read()
+    _h102 = _HTML0
     if 'const VROW=' not in _h102 or _h102.count('VROW()') < 3: F.append("[102] Up close / Aerial switch is not next to the deck in both doors (VROW missing)")
     _om = re.search(r'\.onmat\{([^}]*)\}', _h102)
     if not _om or 'translate(-50%' in _om.group(1) or 'right:' not in _om.group(1): F.append("[102] Aerial tile photo is centred over the mat (must be a bottom-right inset)")
@@ -1290,7 +1290,7 @@ except Exception as _e: F.append(f"[102] aerial/brand check did not run: {_e}")
 # colour (or, for an all-ivory back, the colour card's title colour). Also: the Shop by brand code callout is a pink feature (1:57pm).
 try:
     _cc103 = json.load(open(REPO + 'config/colorcards.json'))['sets']
-    _h103 = open(os.path.join(B, 'index.html')).read()
+    _h103 = _HTML0
     _am = re.search(r'const tc=.*?\(\(\)=>\{const h=\((\{[^}]*\})\)\[s\.name\]', _h103)
     _alb103 = set(json.loads(_am.group(1))) if _am else set()
     _al103 = {'Sunday Tile Set': 'Sunday'}
@@ -1312,7 +1312,7 @@ except Exception as _e: F.append(f"[103] title colour / callout check did not ru
 # (Mahj Mood "90s Pool Party", YMI "Aloha"). With no colour / brand / search it shows PARTNER BRAND LOGOS: Oh My Mahjong first,
 # partners before non-partners, every partner with a logo; colour results list partner sets before non-partner sets.
 try:
-    _h105 = open(os.path.join(B, 'index.html')).read()
+    _h105 = _HTML0
     if 'function blogoView()' not in _h105 or "if(S.tcol==='')return blogoView();" not in _h105:
         F.append("[105] tiles door opens on the alphabetical tile list, not the partner brand logos")
     if "q('[data-blogo]')" not in _h105: F.append("[105] tapping a brand logo does nothing (no data-blogo handler)")
@@ -1357,7 +1357,7 @@ try:
     def _g104(*a):
         return _sp104.run(['git', '-C', REPO] + list(a), capture_output=True, text=True, timeout=60).stdout
     _sp104.run(['git', '-C', REPO, 'fetch', '-q', 'origin', 'fym-site-preview:refs/remotes/origin/fym-site-preview'], capture_output=True, timeout=60)
-    _lab104 = re.findall(r'Version (\d+\.\d+)', open(os.path.join(B, 'index.html')).read())
+    _lab104 = re.findall(r'Version (\d+\.\d+)', _HTML0)
     _lab104 = _lab104[0] if _lab104 else None
     _nn104 = sorted(int(x) for x in re.findall(r'fym-v(\d+)', _g104('ls-tree', '--name-only', 'origin/fym-site-preview', 'site-app/')))
     _site104 = None
@@ -1460,7 +1460,7 @@ except Exception as _e: F.append(f"[110] step-2 search check did not run: {_e}")
 # [111] Oct 30 QA (v105): US spelling in everything a shopper reads (brand uses "color"): no "colour" in UI strings
 # (comments and the data blob are ignored; identifiers like photocolour are not words).
 try:
-    _h111 = open(os.path.join(B, 'index.html')).read(); _d0 = _h111.index('const D=') + 8
+    _h111 = _HTML0; _d0 = _h111.index('const D=') + 8
     _dD, _dE = json.JSONDecoder().raw_decode(_h111[_d0:])
     _c111 = _h111[:_d0] + _h111[_d0 + _dE:]
     _c111 = re.sub(r'/\*[\s\S]*?\*/', '', _c111); _c111 = re.sub(r'(?m)^\s*//.*$', '', _c111)
@@ -2000,7 +2000,7 @@ except Exception as _e: F.append(f"[165] album-sets-have-walls check did not run
 #       view swap sheet. Static markers + node runs the build's own PRF() with stub data. Fix: builder/fym_fix_nov07/price118.py <build>.
 #       Also prints price coverage (mats / tile sets / racks with a price).
 try:
-    _h166 = open(os.path.join(B, 'index.html')).read()
+    _h166 = _HTML0
     for _n166, _s166 in (('deck marker', '/*v118 no-price last*/'), ('card line', 'Price not listed'), ('note', 'without a listed price shown last'),
                          ('table sheet', 'rows=rows.filter(r=>r.pc!=null&&r.pc<=SW.price).concat(rows.filter(r=>r.pc==null))')):
         if _s166 not in _h166: F.append(f"[166] price filter: missing the {_n166} code (run builder/fym_fix_nov07/price118.py)")
@@ -2026,7 +2026,7 @@ except Exception as _e: F.append(f"[166] price filter check did not run: {_e}")
 try:
     sys.path.insert(0, REPO + 'builder/fym_fix_nov07')
     import doors_check as _DC167
-    _f167, _ = _DC167.check(open(os.path.join(B, 'index.html')).read())
+    _f167, _ = _DC167.check(_HTML0)
     for _x167 in _f167: F.append('[167] door parity: ' + _x167)
 except Exception as _e: F.append(f"[167] door-parity check did not run: {_e}")
 # [168] Nov 7 2026 (FYM 1.18; Tiffany 10:33pm: Lotus Cove's mat door suggested Halloween tile sets). Tiles-for-a-mat ranking:
