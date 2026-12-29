@@ -1,10 +1,18 @@
-# Partner launches & restocks (2026-12-29 14:24 UTC)
+# Partner launches & restocks (2026-12-29 18:24 UTC)
 
-## Since last run: 2 to act on
-- **RESTOCK** Virora Mahjong · Iriselle Mahjong Tiles (tiles) · Iriselle - Mint Green 4 Layers · https://www.viroramahjong.com/products/iriselle
-- **NEW VARIANT** Brewtifully · Various Designs Silken Rug- Style Mahjong Mat- shipped rolled- Travel Size (travel mat) · Red / 22", Red / 20", Teal / 22", Teal / 20", Navy / 22", Navy / 20", Green / 22", Green / 20", Plum / 22", Plum / 20", Heron on Navy / 22", Heron on Navy / 20", Heron on Green and Navy / 22", Heron on Green and Navy / 20", Robins egg / 22", Robins egg / 20" · https://shop.brewtifully.com/products/summer-design-silken-rug-style-mahjong-mat-shipped-rolled-travel-size
+## Since last run: 7 to act on
+- **RESTOCK** Mahjong Studios · Mahjong Studios - Rack and Pusher Set of 4 (rack) · 18.5" Solid Red · https://mahjongstudios.com/products/mahjong-studios-rack-and-pusher-set-of-4
+- **RESTOCK** Virora Mahjong · Christmas Collection II · NIVALEE — Glacier Blue (tiles) · Glacier Blue · https://www.viroramahjong.com/products/nivalee-glacier-blue
+- **NEW** Mahjong Register · Mahjong Register Glacier Mist | 20" Premium Acrylic Magnetic Mahjong Racks – Set of 4 (rack) · https://mahjongregister.com/products/glacier-mist-premium-acrylic-magnetic-mahjong-racks-set-4
+- **NEW** Let's Be Besties · Book Lovers Literary Edition Wanda Viola Artist Mahjong Mat (mat) · https://letsbebesties.com/products/book-lovers-literary-edition-wanda-viola-artist-mahjong-mat
+- **NEW** Let's Be Besties · Party of Two Lillian Claire Designs Artist Mahjong Mat (mat) · https://letsbebesties.com/products/party-of-two-lillian-claire-designs-artist-mahjong-mat
+- **NEW** Let's Be Besties · Birthday Cake MPress Art • Design • Craft Artist Mahjong Mat (mat) · https://letsbebesties.com/products/birthday-cake-mpress-art-design-craft-artist-mahjong-mat
+- **NEW VARIANT** Brewtifully · After Christmas Sale - Suede / Felt texture MAHJ Mat, Made in USA: Holiday & Seasonal Designs (2mm, 31.5" with Black Bag) (mat) · Dusk Woodland Critter Winter · https://shop.brewtifully.com/products/after-christmas-sale-mahj-mat-made-in-usa-holiday-seasonal-designs-2mm-31-5-with-black-bag
 
 ## Created/published in the last 7 days (tiles, mats, racks)
+- 2026-12-29 · Let's Be Besties · Book Lovers Literary Edition Wanda Viola Artist Mahjong Mat (mat) · available · https://letsbebesties.com/products/book-lovers-literary-edition-wanda-viola-artist-mahjong-mat
+- 2026-12-29 · Let's Be Besties · Party of Two Lillian Claire Designs Artist Mahjong Mat (mat) · available · https://letsbebesties.com/products/party-of-two-lillian-claire-designs-artist-mahjong-mat
+- 2026-12-29 · Let's Be Besties · Birthday Cake MPress Art • Design • Craft Artist Mahjong Mat (mat) · available · https://letsbebesties.com/products/birthday-cake-mpress-art-design-craft-artist-mahjong-mat
 - 2026-12-28 · Let's Be Besties · Eiffel Tower La Vie Wanda Viola Artist Mahjong Mat (mat) · available · https://letsbebesties.com/products/eiffel-tower-la-vie-wanda-viola-artist-mahjong-mat
 - 2026-12-28 · Let's Be Besties · Mardi Gras Wanda Viola Artist Mahjong Mat (mat) · available · https://letsbebesties.com/products/mardi-gras-wanda-viola-artist-mahjong-mat
 - 2026-12-28 · Splash of Color · Travel Gal Thin Travel American Mahjong Set (travel tiles) · available · https://splashofcolorco.com/products/travel-gal-thin-travel-american-mahjong-set
@@ -53,94 +61,12 @@
 - 2026-12-23 · Splash of Color · Down On Bourbon Street Mardi Gras Mahjong Mat Sleek Surface (mat) · available · https://splashofcolorco.com/products/down-on-bourbon-street-mardi-gras-mahjong-mat-sleek-surface
 - 2026-12-22 · Mahjong Studios · Easter Morning - Christian Mahjong Tile Set (tiles) · available · https://mahjongstudios.com/products/easter-morning-christian-mahjong-tile-set
 - 2026-12-22 · Mahjong Studios · Some Bunny - Easter Mahjong Tile Set (tiles) · available · https://mahjongstudios.com/products/some-bunny-easter-mahjong-tile-set
-- 2026-12-22 · Mahjong Studios · Royal Sparkle - Mahjong Tiles – American Mahjong Tile Set (166 Tiles) Royal Blue Sparkle (tiles) · available · https://mahjongstudios.com/products/royal-sparkle-mahjong-tiles-american-mahjong-tile-set-166-tiles-royal-blue-sparkle
 - 2026-12-22 · Let's Be Besties · Teal Butterscotch Floral Simple Middle Mahjong Mat (mat) · available · https://letsbebesties.com/products/teal-butterscotch-floral-simple-middle-mahjong-mat
 - 2026-12-22 · Let's Be Besties · Book Lover Storybook Edition Wanda Viola Artist Mahjong Mat (mat) · available · https://letsbebesties.com/products/book-lover-storybook-edition-wanda-viola-artist-mahjong-mat
 - 2026-12-22 · Splash of Color · Emerald Isle  Irish Shamrock Mahjong Mat Sleek Surface (mat) · available · https://splashofcolorco.com/products/emerald-isle-irish-shamrock-mahjong-mat-sleek-surface
 - 2026-12-22 · Splash of Color · Opalescent Dreams  Ivory and Gold Stained Glass Chinoiserie Chic Engraved American Mahjong Tiles (tiles) · available · https://splashofcolorco.com/products/opalescent-dreams-ivory-and-gold-stained-glass-chinoiserie-chic-engraved-american-mahjong-tiles
 - 2026-12-22 · Splash of Color · Edgar Allen Poe Gothic Raven Stained Glass 4 Layer Engraved American Mahjong Tiles  Blue  Green (tiles) · available · https://splashofcolorco.com/products/edgar-allen-poe-gothic-raven-stained-glass-4-layer-engraved-american-mahjong-tiles-blue-green
 - 2026-12-22 · Splash of Color · Edgar Allen Poe Gothic Raven Stained Glass Mahjong Mat Sleek Surface (mat) · available · https://splashofcolorco.com/products/edgar-allen-poe-gothic-raven-stained-glass-mahjong-mat-sleek-surface
-- 2026-12-22 · Mahjong by SI · Mahjong by SI™ Flight of the Morning Mahjong Mat | 33″ Neoprene | Ready to Ship (mat) · NOT available · https://www.mahjongbysi.com/products/rts-261222-024
-- 2026-12-22 · Mahjong by SI · Happy Holly Days Mahjong Mat | 33″ Neoprene | Ready to Ship (mat) · available · https://www.mahjongbysi.com/products/rts-261222-023
-- 2026-12-22 · Mahjong by SI · Mahjong by SI™ Cafe au Lait Tile Mahjong Mat | 33″ Neoprene | Ready to Ship (mat) · NOT available · https://www.mahjongbysi.com/products/rts-261222-022
-- 2026-12-22 · Mahjong by SI · Lavender Luck Mahjong Mat | 33″ Neoprene | Ready to Ship (mat) · NOT available · https://www.mahjongbysi.com/products/rts-261222-021
-- 2026-12-22 · Mahjong by SI · Gatsby Mahjong Mat | 33″ Neoprene | Ready to Ship (mat) · available · https://www.mahjongbysi.com/products/rts-261222-020
-- 2026-12-22 · Mahjong by SI · Lucky Dumpling Mahjong Mat | 33″ Neoprene | Ready to Ship (mat) · available · https://www.mahjongbysi.com/products/rts-261222-019
-- 2026-12-22 · Mahjong by SI · Green Bamboo Gardenni Mahjong Mat | 33″ Neoprene | Ready to Ship (mat) · NOT available · https://www.mahjongbysi.com/products/rts-261222-018
-- 2026-12-22 · Mahjong by SI · Apres All Day Mahjong Mat | 33″ Neoprene | Ready to Ship (mat) · NOT available · https://www.mahjongbysi.com/products/rts-261222-017
-- 2026-12-22 · Mahjong by SI · Mahjong by SI™ Wedgwood Whimsy Mahjong Mat | 33″ Neoprene | Ready to Ship (mat) · available · https://www.mahjongbysi.com/products/rts-261222-016
-- 2026-12-22 · Mahjong by SI · Mahjong by SI™ Wildflower Waltz Mahjong Mat | 33″ Neoprene | Ready to Ship (mat) · NOT available · https://www.mahjongbysi.com/products/rts-261222-015
-- 2026-12-22 · Mahjong by SI · Mahjong by SI™ Imperial Jewel Box Mahjong Mat | 33″ Neoprene | Ready to Ship (mat) · available · https://www.mahjongbysi.com/products/rts-261222-014
-- 2026-12-22 · Mahjong by SI · Mahjong by SI™ Wedgwood Whimsy Mahjong Mat | 20″ Travel Size Neoprene | Ready to Ship (travel mat) · available · https://www.mahjongbysi.com/products/rts-261222-013
-- 2026-12-22 · Mahjong by SI · Mahjong by SI™ Porcelain Princess Mahjong Mat | 33″ Faux Leather | Ready to Ship (mat) · available · https://www.mahjongbysi.com/products/rts-261222-012
-- 2026-12-22 · Mahjong by SI · Mahjong by SI™ Holiday House Mahjong Mat | 33″ Neoprene | Ready to Ship (mat) · NOT available · https://www.mahjongbysi.com/products/rts-261222-011
-- 2026-12-22 · Mahjong by SI · Berry and Bright Mahjong Mat | 33″ Neoprene | Ready to Ship (mat) · NOT available · https://www.mahjongbysi.com/products/rts-261222-010
-- 2026-12-22 · Mahjong by SI · Mahjong by SI™ Pretty in Pink Bows Mahjong Mat | 33″ Neoprene | Ready to Ship (mat) · available · https://www.mahjongbysi.com/products/rts-261222-009
-- 2026-12-22 · Mahjong by SI · Mahjong by SI™ Leopard Chic Mahjong Mat | 33″ Neoprene | Ready to Ship (mat) · available · https://www.mahjongbysi.com/products/rts-261222-008
-- 2026-12-22 · Mahjong by SI · Mahjong by SI™ Seigai Classic Mahjong Mat | 33″ Neoprene | Ready to Ship (mat) · NOT available · https://www.mahjongbysi.com/products/rts-261222-007
-- 2026-12-22 · Mahjong by SI · Mahjong by SI™ Safari Social Mahjong Mat | 33″ Neoprene | Ready to Ship (mat) · available · https://www.mahjongbysi.com/products/rts-261222-006
-- 2026-12-22 · Mahjong by SI · Mahjong by SI™ The Drawing Room Mahjong Mat | 20″ Travel Size Neoprene | Ready to Ship (travel mat) · available · https://www.mahjongbysi.com/products/rts-261222-005
-- 2026-12-22 · Mahjong by SI · Dawg Days Mahjong Mat | 33″ Neoprene | Ready to Ship (mat) · available · https://www.mahjongbysi.com/products/rts-261222-004
-- 2026-12-22 · Mahjong by SI · Champ de Lavande Mahjong Mat | 33″ Neoprene | Ready to Ship (mat) · available · https://www.mahjongbysi.com/products/rts-261222-003
-- 2026-12-22 · Mahjong by SI · Electric Meadow Mahjong Mat | 33″ Neoprene | Ready to Ship (mat) · NOT available · https://www.mahjongbysi.com/products/rts-261222-002
-- 2026-12-22 · Mahjong by SI · Petal Party Mahjong Mat | 33″ Neoprene | Ready to Ship (mat) · NOT available · https://www.mahjongbysi.com/products/rts-261222-001
-- 2026-12-22 · Mahjong by SI · Year of the Fire Goat (mat) · available · https://www.mahjongbysi.com/products/year-of-the-fire-goat-mahjong-mat
-- 2026-12-22 · Mahjong by SI · Woven Legacy (mat) · available · https://www.mahjongbysi.com/products/woven-legacy-mahjong-mat
-- 2026-12-22 · Mahjong by SI · The Hare Society (mat) · available · https://www.mahjongbysi.com/products/the-hare-society-mahjong-mat
-- 2026-12-22 · Mahjong by SI · The Clover Club (mat) · available · https://www.mahjongbysi.com/products/the-clover-club-mahjong-mat
-- 2026-12-22 · Mahjong by SI · Mardi Gras Maximalist (mat) · available · https://www.mahjongbysi.com/products/mardi-gras-maximalist-mahjong-mat
-- 2026-12-22 · Mahjong by SI · Colors of Courage (mat) · available · https://www.mahjongbysi.com/products/colors-of-courage-mahjong-mat
-- 2026-12-22 · Mahjong by SI · Mahjong by SI™ Piedmont After Dark (mat) · available · https://www.mahjongbysi.com/products/piedmont-after-dark-mahjong-mat
-- 2026-12-22 · Mahjong by SI · Mahjong by SI™ Red Dirt Rivalry (mat) · available · https://www.mahjongbysi.com/products/red-dirt-rivalry-mahjong-mat
-- 2026-12-22 · Mahjong by SI · Mahjong by SI™ Tangerine in the Foothills (mat) · available · https://www.mahjongbysi.com/products/tangerine-in-the-foothills-mahjong-mat
-- 2026-12-22 · Mahjong by SI · Mahjong by SI™ Gold on the Bend (mat) · available · https://www.mahjongbysi.com/products/gold-on-the-bend-mahjong-mat
-- 2026-12-22 · Mahjong by SI · Mahjong by SI™ Burnt Orange Sundown (mat) · available · https://www.mahjongbysi.com/products/burnt-orange-sundown-mahjong-mat
-- 2026-12-22 · Mahjong by SI · Mahjong by SI™ Red Clay Saturday (mat) · available · https://www.mahjongbysi.com/products/red-clay-saturday-mahjong-mat
-- 2026-12-22 · Mahjong by SI · Mahjong by SI™ High Desert Huddle (mat) · available · https://www.mahjongbysi.com/products/high-desert-huddle-mahjong-mat
-- 2026-12-22 · Mahjong by SI · Leather and Leopard Mahjong Mat (mat) · available · https://www.mahjongbysi.com/products/leopard-it-to-me
-- 2026-12-22 · Mahjong by SI · French Quarter Fleurs Mahjong Mat (mat) · available · https://www.mahjongbysi.com/products/fleur-jeter
-- 2026-12-22 · Mahjong by SI · PS I Love You Mahjong Mat (mat) · available · https://www.mahjongbysi.com/products/daisy-got-mail
-- 2026-12-22 · Mahjong by SI · Sweet Nothings Mahjong Mat (mat) · available · https://www.mahjongbysi.com/products/lace-yourself-valentine
-- 2026-12-22 · Mahjong by SI · Ribbons and Lace Mahjong Mat (mat) · available · https://www.mahjongbysi.com/products/doily-be-mine
-- 2026-12-22 · Mahjong by SI · Love in Bloom Mahjong Mat (mat) · available · https://www.mahjongbysi.com/products/bouquet-call
-- 2026-12-22 · Mahjong by SI · The Path to You (mat) · available · https://www.mahjongbysi.com/products/the-path-to-you-mahjong-mat
-- 2026-12-22 · Mahjong by SI · Marshland Melody (mat) · available · https://www.mahjongbysi.com/products/marshland-melody-mahjong-mat
-- 2026-12-22 · Mahjong by SI · Indigo Tides (mat) · available · https://www.mahjongbysi.com/products/indigo-tides-mahjong-mat
-- 2026-12-22 · Mahjong by SI · Emerald Ridge (mat) · available · https://www.mahjongbysi.com/products/emerald-ridge-mahjong-mat
-- 2026-12-22 · Mahjong by SI · Wildflower Reverie (mat) · available · https://www.mahjongbysi.com/products/wildflower-reverie-mahjong-mat
-- 2026-12-22 · Mahjong by SI · Twilight Irises (mat) · available · https://www.mahjongbysi.com/products/twilight-irises-mahjong-mat
-- 2026-12-22 · Mahjong by SI · Tropic Tempo (mat) · available · https://www.mahjongbysi.com/products/tropic-tempo-mahjong-mat
-- 2026-12-22 · Mahjong by SI · Sorbet Bouquet (mat) · available · https://www.mahjongbysi.com/products/sorbet-bouquet-mahjong-mat
-- 2026-12-22 · Mahjong by SI · Daydream Symphony (mat) · available · https://www.mahjongbysi.com/products/daydream-symphony-mahjong-mat
-- 2026-12-22 · Mahjong by SI · Blush Garden (mat) · available · https://www.mahjongbysi.com/products/blush-garden-mahjong-mat
-- 2026-12-22 · Mahjong by SI · Mahjong by SI™ Colette Mahjong Mat (mat) · available · https://www.mahjongbysi.com/products/colette-mahjong-mat
-- 2026-12-22 · Mahjong by SI · Mahjong by SI™ Sylvie Mahjong Mat (mat) · available · https://www.mahjongbysi.com/products/sylvie-mahjong-mat
-- 2026-12-22 · Mahjong by SI · Last Call at the Lodge (mat) · available · https://www.mahjongbysi.com/products/last-call-at-the-lodge-mahjong-mat
-- 2026-12-22 · Mahjong by SI · Snowday Cowgirl (mat) · available · https://www.mahjongbysi.com/products/snowday-cowgirl-mahjong-mat
-- 2026-12-22 · Mahjong by SI · Little Chickadee (mat) · available · https://www.mahjongbysi.com/products/little-chickadee-mahjong-mat
-- 2026-12-22 · Mahjong by SI · Barney Chic (mat) · available · https://www.mahjongbysi.com/products/barney-chic-mahjong-mat
-- 2026-12-22 · Mahjong by SI · Autumn Play (mat) · available · https://www.mahjongbysi.com/products/autumn-play-mahjong-mat
-- 2026-12-22 · Mahjong by SI · Mahjong by SI™ Colors of Unity Mahjong Mat (mat) · available · https://www.mahjongbysi.com/products/colors-of-unity-mahjong-mat
-- 2026-12-22 · Mahjong by SI · Mahjong by SI™ Porcelain & Peach Mahjong Mat (mat) · available · https://www.mahjongbysi.com/products/porcelain-and-peach-mahjong-mat
-- 2026-12-22 · Mahjong by SI · Mahjong by SI™ Friendsgiving Mahjong Mat (mat) · available · https://www.mahjongbysi.com/products/mahjong-by-si-friendsgiving-mahjong-mat
-- 2026-12-22 · Mahjong by SI · Mahjong by SI™ The Harvest Mahjong Mat (mat) · available · https://www.mahjongbysi.com/products/mahjong-by-si-the-harvest-mahjong-mat
-- 2026-12-22 · Mahjong by SI · Mahjong by SI™ Peace & Light Mahjong Mat (mat) · available · https://www.mahjongbysi.com/products/mahjong-by-si-peace-and-light-mahjong-mat
-- 2026-12-22 · Mahjong by SI · Dragon in Bloom (mat) · available · https://www.mahjongbysi.com/products/dragon-in-bloom-mahjong-mat
-- 2026-12-22 · Mahjong by SI · The Arrangement - Mauve (mat) · available · https://www.mahjongbysi.com/products/the-arrangement-mauve-mahjong-mat
-- 2026-12-22 · Mahjong by SI · Out of the Blue (mat) · available · https://www.mahjongbysi.com/products/out-of-the-blue-mahjong-mat
-- 2026-12-22 · Mahjong by SI · Out of the Blue Wind (mat) · available · https://www.mahjongbysi.com/products/out-of-the-blue-wind-mahjong-mat
-- 2026-12-22 · Mahjong by SI · Eight Crazy Nights (mat) · available · https://www.mahjongbysi.com/products/eight-crazy-nights-mahjong-mat
-- 2026-12-22 · Mahjong by SI · Ala Fucsia (mat) · available · https://www.mahjongbysi.com/products/ala-fucsia-mahjong-mat
-- 2026-12-22 · Mahjong by SI · Ala Rosa (mat) · available · https://www.mahjongbysi.com/products/ala-rosa-mahjong-mat
-- 2026-12-22 · Mahjong by SI · Cobalto (mat) · available · https://www.mahjongbysi.com/products/cobalto-mahjong-mat
-- 2026-12-22 · Mahjong by SI · Rugido Azul (mat) · available · https://www.mahjongbysi.com/products/rugido-azul-mahjong-mat
-- 2026-12-22 · Mahjong by SI · Rugido Jade (mat) · available · https://www.mahjongbysi.com/products/rugido-jade-mahjong-mat
-- 2026-12-22 · Mahjong by SI · Canto Esmeralda (mat) · available · https://www.mahjongbysi.com/products/canto-esmeralda-mahjong-mat
-- 2026-12-22 · Mahjong by SI · Canto Lila (mat) · available · https://www.mahjongbysi.com/products/canto-lila-mahjong-mat
-- 2026-12-22 · Mahjong by SI · Canto Salvia (mat) · available · https://www.mahjongbysi.com/products/canto-salvia-mahjong-mat
-- 2026-12-22 · Mahjong by SI · Azul Vivo (mat) · available · https://www.mahjongbysi.com/products/azul-vivo-mahjong-mat
-- 2026-12-22 · Mahjong by SI · Blue Harvest (mat) · available · https://www.mahjongbysi.com/products/blue-harvest-mahjong-mat
-- 2026-12-22 · Mahjong by SI · Cabin Fever (mat) · available · https://www.mahjongbysi.com/products/cabin-fever-mahjong-mat
 
 ## Stores
 - amahjline.com: ok 37 products
@@ -148,7 +74,7 @@
 - birdbamtiles.com: ok 21 products
 - brittmillsdesign.com: ok 810 products
 - lemondropmahjongco.com: ok 21 products
-- letsbebesties.com: ok 836 products
+- letsbebesties.com: ok 839 products
 - mahjandvine.com: ok 22 products
 - mahjilune.com: ok 11 products
 - mahjmood.com: ok 54 products

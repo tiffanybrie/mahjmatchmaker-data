@@ -1,6 +1,6 @@
 # Mahj Matchmaker release calendar
 
-Updated 2026-12-28T18:30 from brand sites, the Sunday release schedule, brand Instagram feeds (Planoly) and Gmail. Source of truth: `config/release-calendar.json`; regenerate with `python3 scripts/release_calendar/build_md.py`.
+Updated 2026-12-29T13:45 from brand sites, the Sunday release schedule, brand Instagram feeds (Planoly) and Gmail. Source of truth: `config/release-calendar.json`; regenerate with `python3 scripts/release_calendar/build_md.py`.
 
 **Rule (Tiffany, Oct 21):** save restock content for the buying window. Don't spend a set's content before you can buy it; post 1-2 weeks before a dated restock so people pick their mat and have the code ready when it drops.
 
@@ -116,6 +116,7 @@ Updated 2026-12-28T18:30 from brand sites, the Sunday release schedule, brand In
 | Mah Jongg Maven | Mah Jongg Maven x Coca-Cola Classic tile set | preorder | preorder open now ($100 deposit); ships early December | no | yes | Codes post line (5% off with MAHJMATCH). | [IG @mahjonggmaven Nov 6](https://www.instagram.com/p/DfaPJWblBLi/) |
 | Mahj & Vine | Whispering Winds debut tiles (Sky Blue first, then Tortoise Shell) | coming soon | no date (in production) | no | no | Watch. | [Instagram @mahjandvine Oct 28](https://www.instagram.com/p/DfDBWKxHd5h/) |
 | Mahj & Vine | Chinoiserie Blue & Green mat restock | restock | 'restock en route', no date | no | yes | Watch the store; restock playbook when live. | [IG @mahjandvine Nov 6](https://www.instagram.com/reel/DfZ6g55vpQs/) |
+| Mahj & Vine | Whispering Winds tiles | launch | 2027-01 | no | yes | Public on IG; launch details to follow. | [IG carousel Tue 12/29](https://www.instagram.com/p/DhiUgB_HR3y/) |
 | Mahj Mood | 20in Clear Racks restock + 8 pusher add-ons (Pearl pink/purple/light blue/light green; Scalloped Malachite/Blue Agate/Tortoise/White) | restock | 2026-10-23 10:00 | rack pairings (Malachite pushers) | yes | Story Oct 22 (tomorrow!) + drop-day story Oct 23 with code. Malachite pusher = small nod to Malachite owners only. | [Affiliate email Oct 20 + IG Oct 20-21](https://www.instagram.com/p/DeubsdRsjTR/) |
 | Mahj Mood | Luxe Jade racks launch; Amethyst restock | launch | 2026-10-30 10:00 | Jade/Malachite rack pairing | yes | Public now, OK to mention. Racks: Jade album rack pairing; no frames. | [Affiliate-only email Oct 20 (NOT public)](https://www.instagram.com/reel/DfAPQ02RMmv/) |
 | Mahj Mood | Luxe Racks: Jade Acrylic (4), $130 | launch | Fri Oct 30 10am CT | no | yes | Racks (not a tile set/mat): record only. Brand pairs them with the Holly Berry Holiday mat. | [Instagram @mahj_mood Oct 27 + store check Oct 30](https://mahjmood.com/products/luxe-racks-jade-acrylic) |

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T18:30",
+ "updated": "2026-12-29T13:45",
  "updatedBy": "Release calendar refresh Mon Dec 28 (scheduled)",
  "rules": {
   "timing": {
@@ -3385,6 +3385,20 @@
    "affiliate": true,
    "priority": 3,
    "contentTiming": "Public on IG; date TBD.",
+   "date": "2027-01"
+  },
+  {
+   "id": "mahjandvine-whispering-winds",
+   "brand": "Mahj & Vine",
+   "product": "Whispering Winds tiles",
+   "type": "launch",
+   "window": "New year 2027, no exact date",
+   "source": "IG carousel Tue 12/29",
+   "sourceUrl": "https://www.instagram.com/p/DhiUgB_HR3y/",
+   "album": false,
+   "affiliate": true,
+   "priority": 2,
+   "contentTiming": "Public on IG; launch details to follow.",
    "date": "2027-01"
   }
  ],

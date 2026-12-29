@@ -1241,7 +1241,7 @@
    "day": "",
    "date": "",
    "brand": "Mahj & Vine",
-   "what": "New Greenly mat (dogwoods with a coral center and a jeweled border), made to pair with their Whispering Winds tiles. No date yet.",
+   "what": "Whispering Winds tiles are coming, shown with the Greenly mat and coral racks. No date yet (the brand says the new year); no price yet.",
    "tag": "mat",
    "new": true,
    "source": "IG post Wed 12/2",
@@ -1463,9 +1463,93 @@
    "added_by": "partner watch Mon 12/28 6:23pm",
    "hidden": true,
    "action": "Hidden until a real photo exists: the brand's email has no downloadable image and says it starts sharing images Tue 12/29. Next run: save the brand's IG/email image to assets/launches/lemondrop-four-mats-jan1/, set img, remove hidden."
+  },
+  {
+   "partner": true,
+   "urgency": "LATER",
+   "found": "2026-12-29T13:45",
+   "brand": "Mahj & Vine",
+   "tag": "tiles",
+   "new": true,
+   "what": "Whispering Winds tiles are coming, shown with the Greenly mat and coral racks. No date yet (the brand says the new year); no price yet.",
+   "date": null,
+   "day": null,
+   "time": "No date yet",
+   "url": "https://www.instagram.com/p/DhiUgB_HR3y/",
+   "source": "IG carousel Tue 12/29 9:44am ET",
+   "source_link": "https://www.instagram.com/p/DhiUgB_HR3y/",
+   "source_kind": "social",
+   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/mahjandvine-whispering-winds-teaser/slide1.jpg",
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/p/DhiUgB_HR3y/"
+   },
+   "added_by": "partner watch Tue 12/29 1:23pm"
   }
  ],
  "just_dropped": [
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-29T13:45",
+   "date": "2026-12-29",
+   "day": "Tue 12/29",
+   "time": "LIVE now",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "partner watch Tue 12/29 1:23pm",
+   "brand": "Virora Mahjong",
+   "tag": "tiles",
+   "restock": true,
+   "what": "NIVALEE tiles in Glacier Blue (Christmas Collection II) are back in stock.",
+   "buy": "https://www.viroramahjong.com/products/nivalee-glacier-blue",
+   "url": "https://www.viroramahjong.com/products/nivalee-glacier-blue",
+   "img": "https://cdn.shopify.com/s/files/1/0734/6605/2791/files/20260930162311_12709_87.jpg?v=1790757089"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-29T13:45",
+   "date": "2026-12-29",
+   "day": "Tue 12/29",
+   "time": "LIVE now",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "partner watch Tue 12/29 1:23pm",
+   "brand": "Mahjong Register",
+   "tag": "racks",
+   "new": true,
+   "what": "New Glacier Mist 20\" premium acrylic magnetic racks (blue marbled), set of 4, are available now.",
+   "buy": "https://mahjongregister.com/products/glacier-mist-premium-acrylic-magnetic-mahjong-racks-set-4",
+   "url": "https://mahjongregister.com/products/glacier-mist-premium-acrylic-magnetic-mahjong-racks-set-4",
+   "img": "https://cdn.shopify.com/s/files/1/0877/7039/9032/files/glacier-mist-20-premium-acrylic-magnetic-mahjong-racks-blue-marbled-set-of-four.jpg?v=1798567394",
+   "new_proof": {
+    "kind": "store",
+    "note": "store created+published Tue 12/29"
+   }
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-29T13:45",
+   "date": "2026-12-29",
+   "day": "Tue 12/29",
+   "time": "LIVE now",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "partner watch Tue 12/29 1:23pm",
+   "brand": "Let's Be Besties",
+   "tag": "mat",
+   "new": true,
+   "what": "Three new artist mats are available: Book Lovers Literary Edition (Wanda Viola), Party of Two (Lillian Claire Designs) and Birthday Cake (MPress).",
+   "buy": "https://letsbebesties.com/products/book-lovers-literary-edition-wanda-viola-artist-mahjong-mat",
+   "url": "https://letsbebesties.com/products/book-lovers-literary-edition-wanda-viola-artist-mahjong-mat",
+   "img": "https://cdn.shopify.com/s/files/1/0717/6178/9088/files/SHOPIFY-WV_Book_Lover_Literary_Edition.png?v=1798562074",
+   "new_proof": {
+    "kind": "store",
+    "note": "store created+published Tue 12/29"
+   }
+  },
   {
    "partner": true,
    "urgency": "NOW",
@@ -10724,7 +10808,7 @@
    "url": "https://themahjonghouse.com/collections/the-classic-collection"
   }
  ],
- "updated": "2026-12-29T09:55",
+ "updated": "2026-12-29T13:45",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
