@@ -1,11 +1,15 @@
 {
- "at": "2026-12-22T02:27:39Z",
- "hq_html": "site/hq/hq-live.html",
- "rendered": false,
+ "at": "2026-12-29T04:10:30Z",
+ "hq_html": "../../../tmp/claude-0/-home-claude-mahjmatchmaker-data/e7fc6a18-d6c5-5233-8ff9-4650920d0d8f/scratchpad/artifact-files/5f9eff6f-cb0b-483a-a292-78d3967a86ef/index.html",
+ "rendered": true,
  "fails": [],
  "ok": [
   "S1 every listener reports its error",
   "S2 watchdog + on-tab error line present",
-  "rendered checks skipped (no --dump given)"
+  "R1 albums: 3723 chars of content",
+  "R1 money: 5929 chars of content",
+  "R1 now: 8988 chars of content",
+  "R1 social: 33932 chars of content",
+  "R3 reader album requests: 17 shown, open"
  ]
 }
