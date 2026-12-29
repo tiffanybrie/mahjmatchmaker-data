@@ -10,7 +10,7 @@ ALIAS = {  # one name per brand (money docs use several spellings)
     'middle and main mahjong': 'Middle & Main', 'middle & main': 'Middle & Main', 'middle and main': 'Middle & Main',
     'middle & main mahjong': 'Middle & Main',
     'anders ruff design co.': 'Anders Ruff', 'anders ruff': 'Anders Ruff',
-    'mac + miller': 'Mac + Miller', 'mac+miller mahjong': 'Mac + Miller',
+    'mac + miller': 'Mac + Miller', 'mac+miller mahjong': 'Mac + Miller', 'mac + miller mahjong': 'Mac + Miller',
     'amanda toppe': 'Amanda Toppe Living', 'amanda toppe living': 'Amanda Toppe Living',
     'virora': 'Virora Mahjong', 'virora mahjong': 'Virora Mahjong',
     'amahj line': 'Amahj', 'lets be besties': "Let's Be Besties",
