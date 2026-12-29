@@ -101,3 +101,4 @@
 - 2026-12-28 18:50Z SWEEP (Opus 5.5): Main's receipt only. Caught: partner check failed to read the codes page inside proof_of_run again (rate limit outlasts 3 min of retries); now falls back to the last good read under 24 h old, saying so. Still red: HER-ASKS 167h (Main), partner tile backlog; no Money line in Dec 28 revenue report yet.
 - 2026-12-29T01:44Z sweep: Chrome two-browser stall caught (IG, Google, indexing missed) -> hq/now ten + Main; brand watch to HQ 31h; partner tile backlog (my lane); FYM destination plan + ROUND 12 to Main
 - 2026-12-29T14:31Z sweep: approval search 0; Brand Watch to HQ 44h (Main's lane, OVERDUE logged by Main 00:04); partner tile backlog (rebuild lane: OMM Sorbet revive, Miss/My Fair/Bam Bird gaps next release); Chrome fixed by Main 11:05pm
+- 2026-12-29T18:36Z sweep: red 1 of 10 (partner gaps; OMM Sorbet fix + Mahjong Row/Mahjong Co. code strip in build.py 18cced2f7, ship tonight); Sunday Blues reformat started (gate: 5 fails)
