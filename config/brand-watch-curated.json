@@ -1491,6 +1491,33 @@
   {
    "partner": true,
    "urgency": "NOW",
+   "found": "2026-12-29T13:53",
+   "date": "2026-12-28",
+   "day": "Mon 12/28",
+   "time": "LIVE now",
+   "brand": "Bloomjong",
+   "what": "New on their site: The Bonbon- Genuine Leather Tile Case.",
+   "tag": "tiles",
+   "new": true,
+   "buy": "https://bloomjong.com/products/the-bonbon-genuine-leather-tile-case",
+   "url": "https://bloomjong.com/products/the-bonbon-genuine-leather-tile-case",
+   "img": "https://cdn.shopify.com/s/files/1/0976/2734/1167/files/DSC06763.jpg?v=1798478155",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "brand_watch_autoadd (store read, no judgement step)",
+   "handles": [
+    "the-bonbon-genuine-leather-tile-case"
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "the-bonbon-genuine-leather-tile-case": "2026-12-28"
+    }
+   }
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
    "found": "2026-12-29T13:45",
    "date": "2026-12-29",
    "day": "Tue 12/29",
@@ -10808,7 +10835,7 @@
    "url": "https://themahjonghouse.com/collections/the-classic-collection"
   }
  ],
- "updated": "2026-12-29T13:45",
+ "updated": "2026-12-29T13:53",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
