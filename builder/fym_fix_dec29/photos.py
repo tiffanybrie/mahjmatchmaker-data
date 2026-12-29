@@ -16,6 +16,16 @@ def apply(G):
         G['put'](FK, G['webp_uri'](big, 80), big.width, big.height); G['put'](TK, G['webp_uri'](t150, 74), t150.width, t150.height)
         G['MCSEED'][F] = G['tok'](FK, big.width, big.height)
         o.update(f=F, th=TK, w=big.width, h=big.height, fx='dec29'); n[0] += 1
+    # Table view measurements (corner affine cv, peel-corner mirror pf) belong to the OLD photo of every swapped mat: drop them and
+    # show the flat photo as a full table. Runs for all listed mats, also ones swapped by an earlier release (idempotent).
+    tv = G['TV']; n_tv = 0
+    for key in man['mats']:
+        if key not in M or M[key].get('fx') != 'dec29': continue
+        hit = [tv[x].pop(key, None) for x in ('cv', 'pf') if key in tv.get(x, {})]
+        if hit:
+            n_tv += 1
+            if tv['cls'].get(key) == 'B': tv['cls'][key] = 'A'; tv.get('why', {}).pop(key, None)
+    print('photo fixes dec29: Table view measurements cleared for', n_tv, 'mats')
     for key, fn in man['tiles'].items():
         o = T.get(key)
         if o is None or o.get('fx') == 'dec29': continue
