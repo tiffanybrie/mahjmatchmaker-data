@@ -190,3 +190,10 @@ I read the scheduled task list myself. There is no separate "live code check" ta
    it as a file.
 5. OUTREACH: she wants the outreach email redone, "really friendly and human"; rebuild drafted it for her approval (HQ snippet
    outreach-general stays as is until she says yes). Woodlands Mahjong Society email drafted for her to send from Gmail web.
+6. CHROME (sweep Dec 28 8:45pm ET): Claude in Chrome is connected in two browsers (Windows 'Browser 1', macOS 'Browser 2');
+   unattended tasks stop on "none selected" (IG engagement 2:23pm, Google checks 8:28am/noon, indexing sitting, stories 12:37pm).
+   Asked her which computer (hq/now ten + chat). Once she answers, have each Chrome task name that browser, and rerun today's
+   missed indexing sitting (4 pages) and IG likes/list.
+7. OUTREACH CORRECTION from her: no Nutcracker line, and never mention Woodlands' pause. Woodlands email = "reached out a while
+   back, you'd paused new affiliates, we've changed a lot (Find Your Mat-ch), your products are requested a lot, any opportunity
+   to partner?" Drafts sent to her in chat for approval; nothing sent.
