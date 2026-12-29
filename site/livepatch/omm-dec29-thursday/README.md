@@ -1,0 +1,7 @@
+# OMM code page: THURSDAY VERSION back, Tue Dec 29 2026 (Tiffany 5:21pm: "Put Thursday page back and let me see it before you submit it")
+apply-thursday-dec29.html = site/livepatch/omm-dec17-fresh/apply-dec24-v2.html (the Dec 24 "Thursday" block = the Dec 7 page section for section; only the New or restocked box differs) with two changes: (1) the Alys mat link removed from the New or restocked list (sold out at ohmymahjong.com, store read Dec 29 4:35pm; every other item in stock); (2) dates moved to December 29, 2026 (3 long + 2 machine). ONE verified box, 12 questions, none open.
+SEO description unchanged and already on the save day: "Oh My Mahjong discount code: MAHJMATCH for 10% off, verified December 29, 2026. From a certified Oh My Mahjong instructor, with 1,500+ mat matches across 40+ OMM tile albums."
+WHY: docs/ANSWERS.md Dec 29 4:27-4:49pm. Google's AI Overview quoted "verified December 7" Dec 8-12, so the Dec 7 page (= this layout) was the page behind the best week (Dec 8-14, 66 OMM orders, untouched 7 days). Thursday named first 6 of 6 Dec 24-26.
+NOT SUBMITTED: no sitemap resubmit and no indexing request until she has seen the page and says so.
+AFTER HER YES: sitemap resubmit, indexing task (one request), sitemap_date_check. Then leave the page alone: no automatic re-dates; look at the checks with her first.
+ROLLBACK: site/livepatch/omm-dec29-refresh/apply-dec29.html (the FAQ-up redesign, 70,249 chars, FNV 2098879386); EXPECT_BOXES back to 3.

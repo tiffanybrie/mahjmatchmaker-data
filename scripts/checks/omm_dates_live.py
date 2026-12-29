@@ -13,12 +13,12 @@ URL = "https://www.mahjmatchmaker.com/oh-my-mahjong-discount-code"
 # (site/livepatch/omm-dec27-faq-up, nine date tokens in the block; live 10:57am-6:29pm Dec 27 and again from 7:00pm,
 # clean copy from 7:05pm). 1 = the "Thursday version" (site/livepatch/omm-dec27-thursday-back: one verified box, five
 # date tokens in the block; it was live 6:29-7:00pm Dec 27 and was never requested or read by Google).
-EXPECT_BOXES = 3
+EXPECT_BOXES = 1
 # THE BLOCK NOW LIVE (change this line in the same commit as any save that changes more than the dates). The live page
 # must hold this file character for character, dates aside. Added Dec 27 2026 7:10pm: the 7:00pm save left ONE stray
 # space inside a styling value ("padding:28p x 36px"), the title box lost its padding for five minutes, and every date
 # check passed it. A re-date alone (swap.js, redate_block.py) does not need this line changed: dates are masked.
-LIVE_BLOCK = "site/livepatch/omm-dec29-refresh/apply-dec29.html"
+LIVE_BLOCK = "site/livepatch/omm-dec29-thursday/apply-thursday-dec29.html"
 MON = "January February March April May June July August September October November December".split()
 LONG = re.compile(r"(?:%s) \d{1,2}, 20\d\d" % "|".join(MON))
 def iso_of(long):
