@@ -1,4 +1,5 @@
 # Bam Bird Boutique (@bambirdboutique): what they're pushing on Instagram
+- 2026-12-29 6:00pm ET: SNEAK PEEK carousel, Funky Collection tile set (pinks, limes, corals, periwinkle, striped zebra jokers), coordinating mats and racks coming, 'Launching in January' (https://www.instagram.com/p/DhjNRQTH_0b/). Teaser saved to assets/launches/bambird-funky-collection-teaser/.
 - 2026-11-22: Classic Tote 15% off ended tonight (social, not listed); BF 15% sitewide ends midnight 11/22.
 Newest first. Read before featuring this brand (FYM-REEL-RULES rule 12). Prune items older than ~6 weeks.
 
