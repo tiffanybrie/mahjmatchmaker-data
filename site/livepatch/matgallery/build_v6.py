@@ -130,7 +130,7 @@ for r in G:
                 r[3] = o['u']; stats['link_from_fym'] += 1
             if o.get('oos'):
                 r[13] = 1; stats['sold_out'].append(f'{r[2]} | {r[1]}')
-    if r[3]:
+    if r[3] and r[2] not in AA.REMOVED:  # removed partner: stays a plain link (Dec 29)
         r[3], st = AA.autoapply(r[3])
         b = stats['autoapply'].setdefault(r[2], {}); b[st] = b.get(st, 0) + 1
 

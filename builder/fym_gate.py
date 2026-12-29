@@ -1886,7 +1886,7 @@ try:
         for _g159, _k159, _n159, _b159, _u159 in _p159: _by159[_b159] = _by159.get(_b159, 0) + 1
         F.append(f"[159] {len(_p159)} shop links of Shopify code partners do not auto-apply the code (run builder/fym_fix_nov06/autoapply_links.py <build> --write): "
                  + ', '.join(f'{b_} {n_}' for b_, n_ in sorted(_by159.items(), key=lambda kv: -kv[1])))
-    _gp159 = [r_ for r_ in _G if r_[3] and _AA159.classify(r_[3]) == 'plain']
+    _gp159 = [r_ for r_ in _G if r_[3] and r_[2] not in _AA159.REMOVED and _AA159.classify(r_[3]) == 'plain']
     if _gp159: F.append(f"[159] staged Mat Gallery has {len(_gp159)} plain code-partner shop links (rebuild with site/livepatch/matgallery/build_v6.py): " + '; '.join(f'{r_[2]} {r_[1]}' for r_ in _gp159[:8]))
 except Exception as _e: F.append(f"[159] auto-apply link check did not run: {_e}")
 # [159b] Nov 6 2026 (Tiffany 1:22am: the Mat Gallery was not kept up; live gallery still sold Dapper 2 after FYM retired it). Every FYM

@@ -19,6 +19,8 @@ from urllib.parse import urlsplit, quote
 REPO = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')) + '/'
 CFG = json.load(open(REPO + 'config/autoapply-hosts.json'))
 HOSTS, SKIP = CFG['hosts'], CFG['skip']
+# Dec 29 2026: a removed partner (config/code-truth.json removed_brands) keeps a PLAIN link on purpose (no code claim), even on a shared store.
+REMOVED = set(json.load(open(REPO + 'config/code-truth.json')).get('removed_brands') or {})
 
 
 def host_of(u):
@@ -72,7 +74,7 @@ def plain_partner_links(D):
     out = []
     for g in ('mats', 'racks', 'tiles'):
         for k, o in (D.get(g) or {}).items():
-            if classify(o.get('u')) == 'plain':
+            if o.get('bn') not in REMOVED and classify(o.get('u')) == 'plain':
                 out.append((g, k, o.get('n'), o.get('bn'), o.get('u')))
     return out
 
@@ -82,7 +84,7 @@ def convert_D(D):
     log = {}
     for g in ('mats', 'racks', 'tiles'):
         for k, o in (D.get(g) or {}).items():
-            nu, st = autoapply(o.get('u'))
+            nu, st = (o.get('u'), 'removed') if o.get('bn') in REMOVED else autoapply(o.get('u'))
             log.setdefault(o.get('bn') or '?', {}).setdefault(f'{g}:{st}', 0)
             log[o.get('bn') or '?'][f'{g}:{st}'] += 1
             if st == 'converted':

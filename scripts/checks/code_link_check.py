@@ -29,7 +29,7 @@ for g in ('mats', 'tiles', 'racks'):
     for k, v in (D.get(g) or {}).items():
         if v.get('hid'): continue
         b = v.get('bn') or ''; rt = routes.get(b, {})
-        if rt.get('route') != 'code-site': continue
+        if rt.get('route') != 'code-site' or b in (ct.get('removed_brands') or {}): continue  # removed partner: plain link on purpose
         u = v.get('u') or ''
         if not u: continue
         host = re.sub(r'^https?://(www\.)?', '', u).split('/')[0]
