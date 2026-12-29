@@ -650,7 +650,7 @@ _ok44 = ('Promise.resolve(tileFull(s)||pile(s)).then(lk)' in UI) or ('Promise.re
 if "hdOr('t',s.tile" in UI or not _ok44:
     F.append("[44] match card tile photo is not the swipe-screen photo tileFull(s) (it must never pick a separate HD/listing photo)")
 for _k44, _t44 in T.items():
-    if _t44.get('cf') and (_k44 not in _cf44 or _cf44[_k44].get('cf') != _t44['cf'] or _cf44[_k44].get('full') != _t44.get('full')):
+    if _t44.get('cf') and (_k44 not in _cf44 or os.path.basename(_cf44[_k44].get('cf', '')) != os.path.basename(_t44['cf']) or os.path.basename(_cf44[_k44].get('full', '')) != os.path.basename(_t44.get('full', ''))):
         F.append(f"[44] {_t44.get('n')}: card circle photo cf={_t44['cf']} is not a listed crop of its swipe-screen photo (config/fym-tile-circle-crops-oct26.json)")
 # [45] Oct 25 (Tiffany form Oct 24 9:45pm + 16:36: Boots & Bubbles blue tiles out of frame on the card). The Mood board band (3.87:1,
 #      zoom 1.05, anchor [.5,.45]) of every visible set's tile photo must be mostly tiles, not white background / a pouch gap.

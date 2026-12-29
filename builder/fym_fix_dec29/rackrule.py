@@ -32,4 +32,12 @@ if M not in h:
          "return ownLift([...new Set([...hr,...U,...rest])].filter(r=>S.f.r.brand||S.blk||RFIT(r)),hr,U,sc);")]:
         assert h.count(a) == 1, 'anchor moved: ' + a[:50]
         h = h.replace(a, b)
+# the small tile circle drawn on a mat (Table view) uses the card circle crop when the set has one, so the tile backs stay in it
+for a, b in [('class="onmat" src="${tileFull(s)||pile(s)}"', 'class="onmat" src="${(!T[s.tile].soon&&T[s.tile].cf)||tileFull(s)||pile(s)}"'),
+             ('class="onmat" src="${tileFull(set())||pile(set())}"', 'class="onmat" src="${(!T[set().tile].soon&&T[set().tile].cf)||tileFull(set())||pile(set())}"'),
+             # the Table view picture is painted on a canvas: Maison Mahj only, so other sets' circles stay exactly as they were
+             ("hdOr('t',s.tile,tileFull(s)||pile(s))).then(load)", "(T[s.tile].cf&&T[s.tile].bn==='Maison Mahj'?Promise.resolve(T[s.tile].cf):hdOr('t',s.tile,tileFull(s)||pile(s)))).then(load)")]:
+    if b not in h:
+        assert h.count(a) == 1, 'anchor moved: ' + a
+        h = h.replace(a, b)
 open(p, 'w', encoding='utf-8').write(h); print('rackrule dec29: sets small', lg.get(False, 0), 'large', lg.get(True, 0))

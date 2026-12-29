@@ -78,9 +78,7 @@
   "www.amazon.com/dp/B0HCZ5G7NH": "m-5dfd77ac01f9.jpg",
   "www.etsy.com/listing/4506841316/preppy-mahjong-mat-with-white-bag-pink": "m-0b8368bc7866.jpg",
   "www.etsy.com/listing/4512194679/chinese-landscape-mahjong-mat-shan-shui": "m-4d557d17290a.jpg",
-  "www.etsy.com/listing/4530894010/preppy-chinoiserie-elephant-mahjong-mat": "m-4a9cc534540a.jpg",
-  "www.etsy.com/listing/4571558388/the-gigi-katelyn-bruhn-and-bjj-collab": "m-1fb576d4447d.jpg",
-  "www.yolomahjong.com/mahjong-mat-miami-beach-vibes": "m-0d838b92ef07.jpg"
+  "www.etsy.com/listing/4571558388/the-gigi-katelyn-bruhn-and-bjj-collab": "m-1fb576d4447d.jpg"
  },
  "tiles": {
   "hol:holly-jolly-green": "t-holly-jolly-green.jpg",
@@ -140,20 +138,20 @@
  },
  "cards": {
   "maisonmahj.com/apres-mahj-tile-set": {
-   "full": "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@d4d9fc7e59b9e453be14fcdbb45a80dc95575f41/docs/audits/fym-card-second-look-2026-12-29/maison-mahj-apres-mahj.full.jpg",
-   "cf": "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@d4d9fc7e59b9e453be14fcdbb45a80dc95575f41/docs/audits/fym-card-second-look-2026-12-29/maison-mahj-apres-mahj.circle.jpg"
+   "full": "card-maison-apres-mahj-full.jpg",
+   "cf": "card-maison-apres-mahj-circle.jpg"
   },
   "maisonmahj.com/empire-state-of-mahj-tile-set": {
-   "full": "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@d4d9fc7e59b9e453be14fcdbb45a80dc95575f41/docs/audits/fym-card-second-look-2026-12-29/maison-mahj-empire-state-of-mahj.full.jpg",
-   "cf": "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@d4d9fc7e59b9e453be14fcdbb45a80dc95575f41/docs/audits/fym-card-second-look-2026-12-29/maison-mahj-empire-state-of-mahj.circle.jpg"
+   "full": "card-maison-empire-state-of-mahj-full.jpg",
+   "cf": "card-maison-empire-state-of-mahj-circle.jpg"
   },
   "maisonmahj.com/the-baja-mahj-tile-set": {
-   "full": "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@d4d9fc7e59b9e453be14fcdbb45a80dc95575f41/docs/audits/fym-card-second-look-2026-12-29/maison-mahj-the-baja-mahj.full.jpg",
-   "cf": "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@d4d9fc7e59b9e453be14fcdbb45a80dc95575f41/docs/audits/fym-card-second-look-2026-12-29/maison-mahj-the-baja-mahj.circle.jpg"
+   "full": "card-maison-the-baja-mahj-full.jpg",
+   "cf": "card-maison-the-baja-mahj-circle.jpg"
   },
   "maisonmahj.com/la-vie-en-mahj-the-complete-paris-mahjong-tile-set": {
-   "full": "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@d4d9fc7e59b9e453be14fcdbb45a80dc95575f41/docs/audits/fym-card-second-look-2026-12-29/maison-mahj-la-vie-en-mahj.full.jpg",
-   "cf": "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@d4d9fc7e59b9e453be14fcdbb45a80dc95575f41/docs/audits/fym-card-second-look-2026-12-29/maison-mahj-la-vie-en-mahj.circle.jpg"
+   "full": "card-maison-la-vie-en-mahj-full.jpg",
+   "cf": "card-maison-la-vie-en-mahj-circle.jpg"
   }
  }
 }
