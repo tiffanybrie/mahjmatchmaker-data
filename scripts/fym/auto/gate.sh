@@ -11,6 +11,12 @@ LIVEF=fym-v$(echo $LIVEV | awk -F. '{print $1$2"-"$3}')
 mkdir -p "$F/site-app/$LIVEF"
 # Dec 27: gate live on the page as served (fast-load index + its c/d files), like the new build. Gating the expanded workspace copy
 # (5.9 MB) made [179] read "live 5.89 MB, new 1.55 MB", so index.html could grow past its 1.5 MB budget without ever showing as GREW.
+# Dec 28: live shipped from another session has no local c/d files: take them from the app's home branch (else the [179] baseline is not comparable)
+if [ ! -s "$F/site-app/$LIVEF/c/d/m-all.json" ]; then HB=$(python3 -c "import json;print(json.load(open('$R/config/fym-home.json'))['branch'])" 2>/dev/null || echo fym-app)
+  git -C "$R" fetch -q --depth 1 origin "$HB" 2>/dev/null && git -C "$R" archive FETCH_HEAD "site-app/$LIVEF/c/d" 2>/dev/null | tar -x -C "$F" 2>/dev/null && echo "GATE: live c/d taken from $HB"; fi
+# Dec 28: every release folder the new build pins must be on disk (a disk cleanup deleted 27 and the gate crashed): restore missing ones from their commits
+for r in $(cat "$W/out/$NEWF/index.html" "$W/out/$NEWF"/c/d/*.json 2>/dev/null | grep -o 'mahjmatchmaker-data@[0-9a-f]\{40\}/site-app/fym-v[0-9-]*' | sort -u); do sha=${r#*@}; sha=${sha%%/*}; d=${r##*/}
+  [ -d "$F/site-app/$d" ] || { git -C "$R" archive "$sha" "site-app/$d" 2>/dev/null | tar -x -C "$F" --exclude="site-app/$d/index.html" && echo "GATE: restored $d"; }; done
 if [ -s "$W/build/index-live.html" ] && [ -s "$F/site-app/$LIVEF/c/d/m-all.json" ]; then cp "$W/build/index-live.html" "$F/site-app/$LIVEF/index.html"; echo "GATE LIVE BASELINE: served page"
 else cp "$W/build/index.html" "$F/site-app/$LIVEF/index.html"; echo "GATE LIVE BASELINE: expanded copy (served page or its c/d files missing); [179] numbers for live are not comparable"; fi
 python3 "$R/builder/fym_fix_nov30c/gate_dir.py" "$F" "$LIVEF" "$W/gate-live" >/dev/null
