@@ -15,7 +15,7 @@ Goes into the 2027 plan.
 | 5 | The Mahjong House | themahjonghouse.com (readable) | not in | coupon pages, Anthropologie | declined Nov 11: do not contact; can list without code |
 | 6 | Ozark Mahjongg | www.ozarkmahjongg.com (Wix) | allowed, 7 mats | top code autocomplete | none |
 | 7 | Luxe Mahjong | luxemahjong.com (readable) | 1 mat | coupon pages | UpPromote paused until Jan; follow up ~Jan 5 |
-| 8 | Woodlands Mahjong Society | woodlandsmahjongsociety.com (BLOCKED) | not in | private FB group 1.9K; Nutcracker mats recommended | social club (The Woodlands, TX); mats, no tile sets on record |
+| 8 | WRONG BRAND (Tiffany Dec 28 10:45pm: "It's Woodland Mahjong, not Woodland Mahjong Society... they're not known for Nutcracker mats"). Woodlands Mahjong Society | woodlandsmahjongsociety.com (BLOCKED) | not in | private FB group 1.9K; Nutcracker mats recommended | social club (The Woodlands, TX); mats, no tile sets on record |
 | 9 | Haute Mahjong | hautemahjong.com (BLOCKED?) | not in | #1 code autocomplete; Thingtesting | none found |
 | 10 | Mahj Days / My Mahjong Trove / That Mahjong Moment | mahjdays.com, mymahjongtrove.com, thatmahjongmoment.com | not in | code autocomplete | public programs (UpPromote / GoAffPro / Simple Affiliate) |
 | 11 | Lucky Daughters / Lucky Bam / Bougie | luckydaughters.com, luckybam.com, bougiemahjong.com | Bougie allowed | autocomplete; Lucky Bam 20 code impressions | Lucky Daughters said no Oct 7 |
@@ -35,3 +35,6 @@ Data gaps: no Search Console export of plain brand queries (only "code" queries)
 - Daily run: prep 10-40 min (store reads), photo checks (cached after first decision), gate ~10 min, QA 15-60 min. Fine at 2x brands.
 - Partner preference already in code: partner flag pa; big-catalog cap BCX; non-partner brands are allow-listed in
   builder/fym_flags/nonpartner_allow.json (locks.json says edit only with her approval: she approved the direction Dec 28).
+
+## CORRECTION (Dec 28 10:45pm ET, Tiffany)
+The brand she wants is **Woodland Mahjong**, NOT Woodlands Mahjong Society (a Woodlands TX club; @woodlandsmahjongsociety; Nutcracker mats). The Nov 17 outreach also went to the Society (to a made-up address, woodlandsmahjongsociety@gmail.com, which bounced). Every "Woodlands" row in our notes that names the Society, Nutcracker mats or woodlandsmahjongsociety.com is the wrong brand. Woodland Mahjong's handle and site come from her; not guessed again.
