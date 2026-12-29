@@ -1,1 +1,5 @@
-{"date":"2026-12-29","query_run_at":"2026-12-29T14:45Z","threads":[]}
+{
+ "searched_at": "2026-12-29T14:45:00Z",
+ "query": "newer_than:3d (approved OR accepted) (application OR \"account has been approved\" OR \"affiliate program\") -\"referral order\" -\"new order\" -commission -\"new referral\"",
+ "threads": []
+}
