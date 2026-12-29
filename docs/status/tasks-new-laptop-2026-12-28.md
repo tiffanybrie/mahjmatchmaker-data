@@ -1,6 +1,6 @@
 # Scheduled tasks moved to the new Windows laptop (Dec 28 2026)
 
-Tiffany's yes Dec 28 6:41pm: new copy of each of the 13, and turn off each old one ONCE ITS NEW COPY HAS RUN. As of Dec 29 12:20am no old one has been turned off (the first switch-off sat at an approval prompt when the session restarted).
+Tiffany's yes Dec 28 6:41pm: new copy of each of the 13, and turn off each old one ONCE ITS NEW COPY HAS RUN. Turned OFF Dec 29 1:29-1:32am: old Sales check, old Signed-out Google checks. The other 11 old ones are still on; Main turns each off after its copy's first good run (indexing: before Fri Jan 1 3:47pm).
 Signed in on the laptop's Chrome: UpPromote, GoAffPro, ShopMy, all 3 Gmails, Search Console, Squarespace. Signed OUT: Facebook, Instagram.
 
 | Task | Old | New | New copy so far |
