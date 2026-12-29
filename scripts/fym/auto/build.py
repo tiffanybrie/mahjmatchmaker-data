@@ -99,6 +99,37 @@ def link(c):
     return dict(u=u2, u0=u0, dc=tpl.get('dc', ''), pa=tpl['pa'], nc=tpl.get('nc', False), bn=tpl['bn'], b=tpl.get('b', tpl['bn']), ncn=tpl.get('ncn'))
 
 
+# ---------------------------------------------------------------- 0b. retired sets the brand sells again (config/fym-revived-retired.json, Dec 29)
+for _rk, _v in (jload(REPO + 'config/fym-revived-retired.json', {}) or {}).get('items', {}).items():
+    _o = T.get(_rk)
+    if not _o or not _o.get('rt'): continue
+    try:
+        _pj = json.loads(get(f"https://{_v['host']}/products/{_v['handle']}.json", 60))['product']
+    except Exception as _e:
+        SUM['notes'].append(f"{_rk}: store not read ({str(_e)[:60]}); stays retired"); continue
+    _av = any(x.get('available', True) for x in _pj.get('variants') or [])
+    _o.update(link(dict(host=_v['host'], handle=_v['handle'], brand=_v['brand'])))
+    _o['rt'] = False
+    if _av: _o.pop('oos', None); _o.pop('so', None)
+    else: _o['oos'] = 1; _o['so'] = 1
+    SUM['stock'].append({'key': 't:' + _rk, 'name': _o.get('n'), 'brand': _o.get('bn'), 'change': 'Back in stock' if _av else 'Now sold out'})
+    SUM['notes'].append(f"{_o.get('n')} ({_o.get('bn')}): retired set sold again, shop link restored to /products/{_v['handle']}")
+
+# ---------------------------------------------------------------- 0c. removed partners (config/code-truth.json removed_brands, Dec 29)
+# Tiffany Dec 28: Mahjong Row & Co. mats stay in the app (good masculine-neutral matches), tiles stay out, NO code claim:
+# shop link = the plain product page, no discount-code page, not ranked as a partner.
+_RB = (jload(REPO + 'config/code-truth.json', {}) or {}).get('removed_brands') or {}
+_n = collections.Counter()
+for _coll, _lab in ((M, 'mats'), (R, 'racks'), (T, 'tiles')):
+    for _k, _o in _coll.items():
+        if _o.get('bn') not in _RB or not (_o.get('pa') or _o.get('dc') or '/discount/' in str(_o.get('u'))): continue
+        _u = str(_o.get('u0') or _o.get('u') or '')
+        if '/discount/' in _u and 'redirect=' in _u:
+            _p = urllib.parse.urlsplit(_u); _u = f"https://{_p.netloc}" + urllib.parse.unquote(_u.split('redirect=', 1)[1]).split('?')[0]
+        if _u.startswith('http'): _u = re.sub(r'[?&]sca_ref=[^&]*', '', _u); _o['u'] = _u
+        _o['pa'] = False; _o['dc'] = ''; _o['nc'] = False; _n[_lab] += 1
+if _n: SUM['notes'].append('no longer partners (' + ', '.join(_RB) + '): code removed from ' + ', '.join(f'{v} {k}' for k, v in _n.items()))
+
 # ---------------------------------------------------------------- 1. stock
 STK = jload(W + '/stock.json')
 if STK:

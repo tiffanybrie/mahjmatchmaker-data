@@ -1,0 +1,6 @@
+{
+ "_about": "Retired tile sets (key ret:<slug>) that the brand sells again. build.py gives the retired entry its shop link back (same photo, album link and matches) and reads stock from the store. Added Dec 29 2026: OMM Sorbet relaunched at $400; the app showed it retired/sold out and prep held the new listing as 'already in the app'.",
+ "items": {
+  "ret:sorbet": {"host": "www.ohmymahjong.com", "handle": "sorbet-tiles", "brand": "Oh My Mahjong", "since": "2026-12-29"}
+ }
+}
