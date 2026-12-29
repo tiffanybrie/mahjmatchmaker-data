@@ -21,5 +21,8 @@ def apply(G):
         if o is None or o.get('fx') == 'dec29': continue
         sq = Image.open(d + fn).convert('RGB'); PK = 'xp' + G['key_id'](key)
         G['put'](PK, G['webp_uri'](sq, 72), sq.width, sq.height); o.update(pile=PK, fx='dec29'); n[1] += 1
+    for key, v in man.get('cards', {}).items():   # match card: swipe photo + its circle crop (listed in fym-tile-circle-crops, gate [44])
+        o = T.get(key)
+        if o is not None: o.update(full=v['full'], cf=v['cf'])
     print('photo fixes dec29: mats', n[0], 'tile photos', n[1])
     return n

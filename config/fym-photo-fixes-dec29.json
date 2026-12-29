@@ -130,5 +130,23 @@
   "mahjonggmaven.com/bubble-gum-solids": "t-maven-bubble-gum-pink.jpg",
   "mahjonggmaven.com/hand-painted-tangerine-orange-mahjong-tiles": "t-maven-tangerine-orange.jpg",
   "mahjonggmaven.com/the-artful-trio": "t-maven-red.jpg"
+ },
+ "cards": {
+  "maisonmahj.com/apres-mahj-tile-set": {
+   "full": "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@d4d9fc7e59b9e453be14fcdbb45a80dc95575f41/docs/audits/fym-card-second-look-2026-12-29/maison-mahj-apres-mahj.full.jpg",
+   "cf": "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@d4d9fc7e59b9e453be14fcdbb45a80dc95575f41/docs/audits/fym-card-second-look-2026-12-29/maison-mahj-apres-mahj.circle.jpg"
+  },
+  "maisonmahj.com/empire-state-of-mahj-tile-set": {
+   "full": "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@d4d9fc7e59b9e453be14fcdbb45a80dc95575f41/docs/audits/fym-card-second-look-2026-12-29/maison-mahj-empire-state-of-mahj.full.jpg",
+   "cf": "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@d4d9fc7e59b9e453be14fcdbb45a80dc95575f41/docs/audits/fym-card-second-look-2026-12-29/maison-mahj-empire-state-of-mahj.circle.jpg"
+  },
+  "maisonmahj.com/the-baja-mahj-tile-set": {
+   "full": "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@d4d9fc7e59b9e453be14fcdbb45a80dc95575f41/docs/audits/fym-card-second-look-2026-12-29/maison-mahj-the-baja-mahj.full.jpg",
+   "cf": "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@d4d9fc7e59b9e453be14fcdbb45a80dc95575f41/docs/audits/fym-card-second-look-2026-12-29/maison-mahj-the-baja-mahj.circle.jpg"
+  },
+  "maisonmahj.com/la-vie-en-mahj-the-complete-paris-mahjong-tile-set": {
+   "full": "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@d4d9fc7e59b9e453be14fcdbb45a80dc95575f41/docs/audits/fym-card-second-look-2026-12-29/maison-mahj-la-vie-en-mahj.full.jpg",
+   "cf": "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@d4d9fc7e59b9e453be14fcdbb45a80dc95575f41/docs/audits/fym-card-second-look-2026-12-29/maison-mahj-la-vie-en-mahj.circle.jpg"
+  }
  }
 }

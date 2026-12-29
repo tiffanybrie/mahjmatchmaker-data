@@ -6,7 +6,7 @@ filters to by brand still shows (with the fit note). Why it broke: Table view re
 18 inch racks. Idempotent. usage: rackrule.py <index.html>  (the unsplit page)"""
 import sys, json
 LARGE = {'Maison Mahj', 'Miss Mahjong', 'Sunday Mahjong', 'Mahj Tile House'}
-SMALL = {'Oh My Mahjong', 'LoveShackFancy x Oh My Mahjong', 'Bam Bird Boutique', 'Aurora'}
+SMALL = {'Oh My Mahjong', 'LoveShackFancy x Oh My Mahjong', 'Bam Bird Boutique', 'Aurora', 'Lemondrop Mahjong Co.'}  # Lemondrop: .9 in wide (product page, Dec 29)
 p = sys.argv[1]; h = open(p, encoding='utf-8').read()
 i = h.index('const D=') + 8; D, e = json.JSONDecoder().raw_decode(h[i:]); e += i
 T = D['tiles']; lg = {}
