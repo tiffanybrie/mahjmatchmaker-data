@@ -4,7 +4,7 @@ Updated 2026-12-28T18:30 from brand sites, the Sunday release schedule, brand In
 
 **Rule (Tiffany, Oct 21):** save restock content for the buying window. Don't spend a set's content before you can buy it; post 1-2 weeks before a dated restock so people pick their mat and have the code ready when it drops.
 
-## Next 8 weeks (Dec 28 - Feb 22)
+## Next 8 weeks (Dec 29 - Feb 23)
 
 | Post window | Brand | Product | Drop date / window | Album | Affiliate | What to post |
 |---|---|---|---|---|---|---|
@@ -241,6 +241,7 @@ Updated 2026-12-28T18:30 from brand sites, the Sunday release schedule, brand In
 | Tigre de Tartán | The House of Scalamandré x Tigre de Tartán collab (Leopardo, Zebras Chestnut x2 coming-soon mats) | launch | 2026-12-08 16:00 | no | yes | No album. Tease ~Nov 28-Dec 1, launch-day story Dec 8. Paige Spearin Apres Mahj ROUND is also coming soon: do NOT promote (no commission). TdT Black Friday giveaways Fri-Sun, no returns during promo. | [TdT IG Nov 21](https://www.instagram.com/reel/Df_3_OqBUeR/) |
 | Tigre de Tartán | Katherine Hartman x TdT Birdsong mat returns | restock | 2026-12-01 | no | yes | record only | [TdT email Mon 11/30](https://tigredetartan.com/products/katherine-hartman-x-tigre-de-tartan) |
 | Tigre de Tartán | Travel mats + racks (mini versions of favorite styles) | launch | "next year", popping up over the next few weeks; no dates (IG Dec 12-21). TdT shipping break until Jan 4 | no | yes | Skip (travel/mini; never matched to full-size mats). | [TdT IG Dec 12 + Dec 20](https://www.instagram.com/tigre_de_tartan/) |
+| Tigre de Tartán | Travel versions of best-selling designs | launch | 2027-01 | no | yes | Public on IG; date TBD. | [IG reel Mon 12/28](https://www.instagram.com/reel/Dhgt4G2s-ND/) |
 | Virora Mahjong | Petalée (new dragon design) | re-release | 2026-10-17 | Petalée | yes | In stock NOW: Petalée album post is timely this week (no reason to hold). | [Virora IG Oct 17](https://www.instagram.com/p/DekxXakAld_/) |
 | Virora Mahjong | Tinselle Emerald Green tiles (Christmas Collection I) | restock | LIVE Oct 31 | yes | yes | Holiday album set: restock story frames (assets/social/restock-tinselle-oct31/out) for Tiffany's review; never a feed post. | [restock watchlist (store check)](https://viroramahjong.com/products/tinselle-emerald-green) |
 | Virora Mahjong | Mahjong bags in Emerald Green + Pearl White (clear front, printed lining) | accessories | 2026-11-07 17:00 | no | yes | Accessory: record only. | [IG @viroramahjongofficial](https://www.instagram.com/p/DfaF8KTjAiB/) |
@@ -258,6 +259,7 @@ Updated 2026-12-28T18:30 from brand sites, the Sunday release schedule, brand In
 | Virora Mahjong | Aperisse, Nacrine, Citrelia mats (Coming Soon) | launch | no date (listed Dec 10) | no | yes | Hold until dated. | [store scan Dec 14](https://www.viroramahjong.com) |
 | Virora Mahjong | Acrylic racks & pushers (first drop) | launch | Wed Dec 9, 5pm PST | no | yes | Catalog only. | [IG Dec 9](https://www.viroramahjong.com) |
 | Virora Mahjong | Aperisse, Nacrine, Citrelia mats | launch | Wed 12/16 5pm PT | no | yes | Done. | [IG Dec 15](https://www.instagram.com/reel/Dg-hCnjCYNQ/) |
+| Virora Mahjong | Charmille tile set (pearly pink swirls, cherry red) | launch | 2027-01 | no | yes | Public teaser; date TBD. Watch for the drop day. | [IG reel Mon 12/28](https://www.instagram.com/reel/Dhg29wHgdGA/) |
 | Wren Mats | Christmas Village holiday mat (first batch in stock) | restock | LIVE Sun Nov 8 | no | yes | Partner holiday mat, already in FYM: reshare their reel + code MAHJMATCH sticker; HQ needs/launch-wren-christmas-village-nov08. | [Wren IG reel Nov 8 3:31pm ET + store JSON (both sizes availa](https://www.instagram.com/reel/Dffng5YoZQi/) |
 | YOLO Mahjong | PRISM 20in scalloped acrylic racks (Clear, Azure, Jade), preorder $128, 30% off first 50 sets with PRISM30OFF | launch | 2026-12-26 | no | yes | List only. | [YOLO store + email Dec 26](https://yolomahjong.com/products/prism-collection-20-scalloped-acrylic-mahjong-racks-set-of-4) |
 

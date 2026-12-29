@@ -3358,6 +3358,34 @@
    "priority": 3,
    "contentTiming": "Affiliate sneak peek; images from the brand start Tue 12/29. Public launch Fri 1/1.",
    "date": "2027-01-01"
+  },
+  {
+   "id": "virora-charmille-teaser",
+   "brand": "Virora Mahjong",
+   "product": "Charmille tile set (pearly pink swirls, cherry red)",
+   "type": "launch",
+   "window": "Coming soon, no date",
+   "source": "IG reel Mon 12/28",
+   "sourceUrl": "https://www.instagram.com/reel/Dhg29wHgdGA/",
+   "album": false,
+   "affiliate": true,
+   "priority": 3,
+   "contentTiming": "Public teaser; date TBD. Watch for the drop day.",
+   "date": "2027-01"
+  },
+  {
+   "id": "tdt-january-travel",
+   "brand": "Tigre de Tartán",
+   "product": "Travel versions of best-selling designs",
+   "type": "launch",
+   "window": "January 2027, no exact date",
+   "source": "IG reel Mon 12/28",
+   "sourceUrl": "https://www.instagram.com/reel/Dhgt4G2s-ND/",
+   "album": false,
+   "affiliate": true,
+   "priority": 3,
+   "contentTiming": "Public on IG; date TBD.",
+   "date": "2027-01"
   }
  ],
  "sources": {

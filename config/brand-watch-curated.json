@@ -1470,28 +1470,6 @@
    "partner": true,
    "urgency": "NOW",
    "found": "2026-12-29T09:45",
-   "date": "2026-12-29",
-   "day": "Tue 12/29",
-   "time": "LIVE now",
-   "brand": "The Mahjong House",
-   "tag": "tiles",
-   "new": true,
-   "what": "The Classic Collection is here: Coral, Dusty Blue, Red and Jade tile sets ($575 each, 168 tiles with jokers and blanks), plus double-sided Flowers and Daisy Chain mats ($135) and coordinating racks.",
-   "buy": "https://themahjonghouse.com/collections/the-classic-collection",
-   "url": "https://themahjonghouse.com/collections/the-classic-collection",
-   "img": "https://cdn.shopify.com/s/files/1/0711/9247/7915/files/ClassicCoralMahjongTiles-TheMahjongHouse_a6246295-ea03-4b15-b158-c212274c6f3f.png?v=1797292111",
-   "source": "brand email Tue 12/29 8:30am ET",
-   "source_kind": "email",
-   "new_proof": {
-    "kind": "email",
-    "note": "The Mahjong House launch email Tue 12/29; tiles listed 12/16, available 12/29"
-   },
-   "added_by": "partner watch Tue 12/29 9:23am"
-  },
-  {
-   "partner": true,
-   "urgency": "NOW",
-   "found": "2026-12-29T09:45",
    "date": "2026-12-28",
    "day": "Mon 12/28",
    "time": "LIVE now",
@@ -10738,9 +10716,15 @@
    "brand": "Sunday Mahjong",
    "what": "Not readable via Instagram API: release schedule checked Mondays",
    "url": ""
+  },
+  {
+   "date": "2026-12-29",
+   "brand": "The Mahjong House",
+   "what": "Classic Collection launched: Coral, Dusty Blue, Red and Jade tile sets ($575), double-sided mats ($135) and racks (brand email 12/29).",
+   "url": "https://themahjonghouse.com/collections/the-classic-collection"
   }
  ],
- "updated": "2026-12-29T09:50",
+ "updated": "2026-12-29T09:55",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
