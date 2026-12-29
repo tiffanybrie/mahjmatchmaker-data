@@ -1,6 +1,6 @@
 {
-"_about": "FYM stock check (In stock only filter). Written by scripts/fym/auto (store read from the cloud, 2026-12-27).",
-"checked": "2026-12-27",
+"_about": "FYM stock check (In stock only filter). Written by scripts/fym/auto (store read from the cloud, 2026-12-28).",
+"checked": "2026-12-28",
 "items": {
 "m:alb2:bespoke-mahjong-cranes-and-clouds": {
 "in": true,
@@ -36,8 +36,7 @@
 },
 "m:alb2:mary-benson-mary-benson": {
 "in": true,
-"how": "shopify product",
-"price": 87.0
+"how": "unknown (HTTP Error 404: Not Found)"
 },
 "m:alb2:my-fair-mahjong-confetti-lemon-lime": {
 "in": true,
@@ -1106,7 +1105,7 @@
 "price": 180.0
 },
 "m:brittmillsdesign.com/willow-neoprene-mahjong-mat": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 90.0
 },
@@ -1182,11 +1181,11 @@
 },
 "m:faitamainstudio.com/saint-remy-mat": {
 "in": true,
-"how": "unknown (HTTP Error 404: Not Found)"
+"how": "unknown (not a Shopify product link)"
 },
 "m:faitamainstudio.com/texas-mon-amour-mat": {
 "in": true,
-"how": "unknown (HTTP Error 404: Not Found)"
+"how": "unknown (not a Shopify product link)"
 },
 "m:faitamainstudio.com/texas-mon-amour-mat-chocolate-blue": {
 "in": false,
@@ -1200,7 +1199,7 @@
 },
 "m:faitamainstudio.com/texas-mon-amour-mat-peach": {
 "in": true,
-"how": "unknown (HTTP Error 404: Not Found)"
+"how": "unknown (not a Shopify product link)"
 },
 "m:goldenpond:midori-shadows": {
 "in": true,
@@ -10354,7 +10353,7 @@
 "price": 125.0
 },
 "r:myfairmahjong.com/wooden-racks?v=53371892990263": {
-"in": true,
+"in": false,
 "how": "shopify variant",
 "price": 125.0
 },
@@ -11967,7 +11966,7 @@
 "t:sweetjojomahjong.com/mint-green-royal-palm-collection-american-mahjong-tile-set-160pc": {
 "in": true,
 "how": "shopify product",
-"price": 249.99
+"price": 209.99
 },
 "t:sweetjojomahjong.com/navy-blue-folk-collection-american-mahjong-tile-set-160pc": {
 "in": true,
@@ -11987,12 +11986,12 @@
 "t:sweetjojomahjong.com/pink-pagoda-collection-american-mahjong-tile-set-160pc-1": {
 "in": true,
 "how": "shopify product",
-"price": 209.99
+"price": 249.99
 },
 "t:sweetjojomahjong.com/pink-shabby-chic-collection-american-mahjong-tile-set-160pc": {
 "in": true,
 "how": "shopify product",
-"price": 209.99
+"price": 249.99
 },
 "t:sweetjojomahjong.com/pink-western-collection-american-mahjong-tile-set-160pc": {
 "in": true,
@@ -12379,7 +12378,7 @@
 "price": 375.0
 },
 "t:www.bespokemahjong.com/gardenglowtiles": {
-"in": false,
+"in": true,
 "how": "shopify product",
 "price": 495.0
 },
@@ -12428,7 +12427,7 @@
 "price": 495.0
 },
 "t:www.bespokemahjong.com/springtime-safari-wild-pink-pearl": {
-"in": false,
+"in": true,
 "how": "shopify product",
 "price": 495.0
 },
@@ -12849,7 +12848,7 @@
 "price": 229.0
 },
 "t:www.viroramahjong.com/iriselle": {
-"in": false,
+"in": true,
 "how": "shopify product",
 "price": 229.0
 },
@@ -12879,7 +12878,7 @@
 "price": 229.0
 },
 "t:www.viroramahjong.com/yellow-lilacee": {
-"in": false,
+"in": true,
 "how": "shopify product",
 "price": 229.0
 },
@@ -14613,7 +14612,7 @@
 "price": 479.0
 },
 "t:nolijune.com/the-paris-jet-set-mahjong-tiles-laduree-green": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 479.0
 },

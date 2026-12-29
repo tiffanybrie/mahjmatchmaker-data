@@ -1,6 +1,6 @@
 {
  "_about": "Partner store mat sweep (Tiffany Oct 27 2:21am: \"This is going to get very old, me chasing down mats\"). Written by builder/partner_mat_sweep.py; read by builder/fym_gate.py [100].",
- "swept_at": "2026-12-28T02:22:32+00:00",
+ "swept_at": "2026-12-29T02:23:13+00:00",
  "fym_ref": "/tmp/fymauto/build/index.html",
  "stores": {
   "ohmymahjong.com": {
@@ -1037,7 +1037,7 @@
   "brittmillsdesign.com": {
    "brand": "Britt Mills",
    "status": "ok",
-   "products": 809,
+   "products": 810,
    "mats": [
     [
      "2026-12-14T14:23:21-05:00",
@@ -1719,12 +1719,12 @@
    "mats": [
     [
      "2026-11-15T22:12:41-06:00",
-     "Heirloom Collection: Gilded Ginkgo Classic Mahjong Mat",
+     "Heirloom Collection | Gilded Ginkgo Classic Mahjong Mat",
      "heirloom-collection-gilded-ginkgo-classic-mahjong-mat"
     ],
     [
      "2026-11-15T22:12:25-06:00",
-     "Heirloom Collection: Chinoiserie Classic Square Mahjong Mat",
+     "Heirloom Collection | Chinoiserie Classic Square Mahjong Mat",
      "heirloom-collection-chinoiserie-scalloped-mahjong-mat-copy"
     ],
     [
@@ -1749,22 +1749,22 @@
     ],
     [
      "2026-05-08T01:44:46-05:00",
-     "Heirloom Collection: Navy Chinoiserie Classic Mahjong Mat",
+     "Heirloom Collection | Navy Chinoiserie Classic Mahjong Mat",
      "heirloom-collection-navy-chinoiserie-mahjong-mat"
     ],
     [
      "2026-05-08T01:18:13-05:00",
-     "Heirloom Collection: Chinoiserie Scalloped Mahjong Mat",
+     "Heirloom Collection | Chinoiserie Scalloped Mahjong Mat",
      "heirloom-collection-white-chinoiserie-scalloped-mahjong-mat"
     ],
     [
      "2026-05-08T00:58:47-05:00",
-     "Heirloom Collection: Chinoiserie Round Mahjong Mat",
+     "Heirloom Collection | Chinoiserie Round Mahjong Mat",
      "heirloom-collection-white-chinoiserie-round-mahjong-mat"
     ],
     [
      "2026-05-07T22:34:18-05:00",
-     "Heirloom Collection: Year of the Horse Classic Mahjong Mat",
+     "Heirloom Collection | Year of the Horse Classic Mahjong Mat",
      "heirloom-fire-fortune-mahjong-mat"
     ],
     [
@@ -2549,7 +2549,7 @@
   "ymimports.com": {
    "brand": "Yellow Mountain Imports",
    "status": "ok",
-   "products": 434,
+   "products": 435,
    "mats": [],
    "missing": []
   },
@@ -2801,8 +2801,18 @@
   "letsbebesties.com": {
    "brand": "Let's Be Besties",
    "status": "ok",
-   "products": 834,
+   "products": 836,
    "mats": [
+    [
+     "2026-12-28T18:12:20-05:00",
+     "Eiffel Tower La Vie Wanda Viola Artist Mahjong Mat",
+     "eiffel-tower-la-vie-wanda-viola-artist-mahjong-mat"
+    ],
+    [
+     "2026-12-28T18:08:07-05:00",
+     "Mardi Gras Wanda Viola Artist Mahjong Mat",
+     "mardi-gras-wanda-viola-artist-mahjong-mat"
+    ],
     [
      "2026-12-26T20:28:01-05:00",
      "Red, White & Rolled MPress Art • Design • Craft Artist Mahjong Mat",
@@ -5901,6 +5911,16 @@
    ],
    "missing": [
     [
+     "2026-12-28T18:12:20-05:00",
+     "Eiffel Tower La Vie Wanda Viola Artist Mahjong Mat",
+     "eiffel-tower-la-vie-wanda-viola-artist-mahjong-mat"
+    ],
+    [
+     "2026-12-28T18:08:07-05:00",
+     "Mardi Gras Wanda Viola Artist Mahjong Mat",
+     "mardi-gras-wanda-viola-artist-mahjong-mat"
+    ],
+    [
      "2026-12-26T20:28:01-05:00",
      "Red, White & Rolled MPress Art • Design • Craft Artist Mahjong Mat",
      "red-white-rolled-mpress-art-design-craft-artist-mahjong-mat"
@@ -6149,7 +6169,7 @@
   "middleandmainmahjong.com": {
    "brand": "Middle & Main Mahjong",
    "status": "ok",
-   "products": 110,
+   "products": 111,
    "mats": [
     [
      "2026-07-02T17:05:30-04:00",
