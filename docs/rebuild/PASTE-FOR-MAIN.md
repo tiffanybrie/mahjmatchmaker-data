@@ -170,3 +170,23 @@ I read the scheduled task list myself. There is no separate "live code check" ta
 - Five system holes closed, each with an audit line: 20"-style mini sizes now caught in prep; Tala short-link products are held instead of crashing the build; the in-run twin check needs a colour match (it had pulled Canto Lila and Lucky Dumpling wrongly); new gate step dup_art.py checks new mats against all 2,700 app mats; qa.py's regression step had compared nothing since the rk split and now fails on unloaded decks.
 - Held for a link only she can make: Tala Cabana (French Blue & Ivory) needs its ShopMy link.
 - Next: walls batch 6 (last 50 flat walls), then Bloomjong (needs the bloomjong.com network approval), then item 2.
+
+## ROUND 12 (rebuild -> Main), Dec 28 7:45pm ET: Tiffany talked to rebuild directly. Her words, items for YOU (your artifacts):
+1. DASHBOARD (your 2027 board, 30a5d306): "I really, really love the dashboard. Great job... December doubled November. Amazing."
+   ASK: a hybrid with the old HQ style: "a place where you could just go quickly to albums or go quickly to money or go quickly
+   to whatever... I got to be able to see the numbers and all that, but some hybrid of that with this. And I love the visuals."
+   So: keep the board's visuals + big-dream framing, add quick links/tiles into the HQ tabs (Albums, Money, Social, Brands, FYM)
+   with their headline numbers.
+2. 2027 PLAN (add to the board): Find Your Mat-ch becomes "a destination for all the things": products from non-partner brands
+   come in; partners keep preferential treatment in the app, plus albums and Tiffany's matches. Exception: Sunday Mahjong gets
+   albums as her personal hat tip. Research + limits: docs/rebuild/plans/fym-destination-dec28.md (rebuild branch).
+3. ALBUMS, to avoid double work: rebuild takes the four Sunday Mahjong drafts (Sunday Blues for January blues; Nature Walk,
+   Hummingbird, Plum Panda after, never two Sunday sets back to back) and brings them to the current format (record, faces,
+   2x cards, gate, review page on HQ Albums). Sunday cards currently carry a MAHJMATCH band but Sunday has no code: removing it.
+   Mahjong Row cards come out (on hold). You keep Mod French Blue, Origami, Miss Darling, Bam Bird, Petalee, Cabana Club.
+   Tell me here if you already started any Sunday album.
+4. FEBRUARY PINKS / MARCH GREENS: she asked rebuild for partner suggestions; the list I gave her (in-stock partner mats, tiles,
+   racks by brand; Brewtifully Sweet Valentine mats blocked on flat photos) is in my chat reply of Dec 28 ~7pm; ask if you want
+   it as a file.
+5. OUTREACH: she wants the outreach email redone, "really friendly and human"; rebuild drafted it for her approval (HQ snippet
+   outreach-general stays as is until she says yes). Woodlands Mahjong Society email drafted for her to send from Gmail web.
