@@ -1,6 +1,6 @@
 # Partner ledger (rebuild step 3)
 
-Generated 2026-12-29 01:40Z from the live hub (47 code pages) plus pipeline brands. `?` = not read.
+Generated 2026-12-29 14:26Z from the live hub (47 code pages) plus pipeline brands. `?` = not read.
 
 | Brand | Page | Live | Code on page | Verified line | FAQ date | Agree | Last payout row |
 |---|---|---|---|---|---|---|---|
@@ -10,8 +10,11 @@ Generated 2026-12-29 01:40Z from the live hub (47 code pages) plus pipeline bran
 | Averill Mahjong | /averill-mahjong-discount-code | yes | True | December 10, 2026 | December 10, 2026 | True | none on record |
 | Bam Bird Boutique | /bam-bird-boutique-discount-code | yes | True | December 15, 2026 | December 15, 2026 | True | 2026-12-01 |
 | Bam Lets Mahjong | /bam-lets-mahjong-discount-code | yes | True | December 7, 2026 | Dec 7, 2026 | True | none on record |
+| Bespoke Mahjong | /bespoke-mahjong-discount-code | yes | True | December 7, 2026 | Dec 7, 2026 | True | none on record |
 | Bird And Bamboo | /bird-and-bamboo-discount-code | yes | True | December 1, 2026 | Dec 1, 2026 | True | none on record |
 | Bird Bam Tiles | /bird-bam-tiles-discount-code | yes | True | December 3, 2026 | Dec 3, 2026 | True | none on record |
+| Bloomjong | /bloomjong-discount-code | yes | True | December 22, 2026 | December 22, 2026 | True | none on record |
+| Brewtifully | /brewtifully-discount-code | yes | True | December 3, 2026 | Dec 3, 2026 | True | none on record |
 | Britt Mills | /britt-mills-discount-code | yes | True | December 1, 2026 | Dec 1, 2026 | True | 2026-12-01 |
 | Charleston Mahjong Club | /charleston-mahjong-club-discount-code | yes | True | December 28, 2026 | December 28, 2026 | True | 2026-12-14 |
 | Hip Hip Mahjong | /hip-hip-mahjong-discount-code | yes | True | December 28, 2026 | December 28, 2026 | True | 2026-11-19 |
@@ -48,7 +51,4 @@ Generated 2026-12-29 01:40Z from the live hub (47 code pages) plus pipeline bran
 | Wren Mats | /wren-mats-discount-code | yes | True | December 14, 2026 | Dec 14, 2026 | True | none on record |
 | Yellow Mountain Imports | /yellow-mountain-imports-discount-code | yes | True | December 8, 2026 | December 8, 2026 | True | 2026-12-02 |
 | Yolo Mahjong | /yolo-mahjong-discount-code | yes | True | December 4, 2026 | Dec 4, 2026 | True | none on record |
-| Bespoke Mahjong | /bespoke-mahjong-discount-code | yes | True | December 7, 2026 | Dec 7, 2026 | True | none on record |
-| Bloomjong | /bloomjong-discount-code | yes | True | December 22, 2026 | December 22, 2026 | True | none on record |
-| Brewtifully | /brewtifully-discount-code | yes | True | December 3, 2026 | Dec 3, 2026 | True | none on record |
 | Lemondrop Mahjong Co. | NOT ON HUB | NO | ? | PIPELINE: LIVE Dec 1 2026 12:58am ET: /lemondrop-mahjong-discount-code published by Main (code MAHJMATCH 10%, sca_ref link), codes-page row added (45, | - | - |  |

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29 01:40Z",
+ "generated": "2026-12-29 14:26Z",
  "hub_status": 200,
  "rows": [
   {
@@ -114,6 +114,25 @@
    "route": "see link-routes.json (not joined yet)"
   },
   {
+   "brand": "Bespoke Mahjong",
+   "page": "/bespoke-mahjong-discount-code",
+   "page_live_200": true,
+   "code_named_on_page": true,
+   "verified_line": "December 7, 2026",
+   "faq_verified": "Dec 7, 2026",
+   "verified_spots_agree": true,
+   "dates_seen_in_text": [
+    "Dec 7, 2026",
+    "December 7, 2026"
+   ],
+   "dateModified": [
+    "2026-12-07"
+   ],
+   "verified_present": true,
+   "last_payout_row": "none on record",
+   "route": "see link-routes.json (not joined yet)"
+  },
+  {
    "brand": "Bird And Bamboo",
    "page": "/bird-and-bamboo-discount-code",
    "page_live_200": true,
@@ -135,6 +154,43 @@
   {
    "brand": "Bird Bam Tiles",
    "page": "/bird-bam-tiles-discount-code",
+   "page_live_200": true,
+   "code_named_on_page": true,
+   "verified_line": "December 3, 2026",
+   "faq_verified": "Dec 3, 2026",
+   "verified_spots_agree": true,
+   "dates_seen_in_text": [
+    "Dec 3, 2026",
+    "December 3, 2026"
+   ],
+   "dateModified": [
+    "2026-12-03"
+   ],
+   "verified_present": true,
+   "last_payout_row": "none on record",
+   "route": "see link-routes.json (not joined yet)"
+  },
+  {
+   "brand": "Bloomjong",
+   "page": "/bloomjong-discount-code",
+   "page_live_200": true,
+   "code_named_on_page": true,
+   "verified_line": "December 22, 2026",
+   "faq_verified": "December 22, 2026",
+   "verified_spots_agree": true,
+   "dates_seen_in_text": [
+    "December 22, 2026"
+   ],
+   "dateModified": [
+    "2026-12-22"
+   ],
+   "verified_present": true,
+   "last_payout_row": "none on record",
+   "route": "see link-routes.json (not joined yet)"
+  },
+  {
+   "brand": "Brewtifully",
+   "page": "/brewtifully-discount-code",
    "page_live_200": true,
    "code_named_on_page": true,
    "verified_line": "December 3, 2026",
@@ -815,62 +871,6 @@
    ],
    "dateModified": [
     "2026-12-04"
-   ],
-   "verified_present": true,
-   "last_payout_row": "none on record",
-   "route": "see link-routes.json (not joined yet)"
-  },
-  {
-   "brand": "Bespoke Mahjong",
-   "page": "/bespoke-mahjong-discount-code",
-   "page_live_200": true,
-   "code_named_on_page": true,
-   "verified_line": "December 7, 2026",
-   "faq_verified": "Dec 7, 2026",
-   "verified_spots_agree": true,
-   "dates_seen_in_text": [
-    "Dec 7, 2026",
-    "December 7, 2026"
-   ],
-   "dateModified": [
-    "2026-12-07"
-   ],
-   "verified_present": true,
-   "last_payout_row": "none on record",
-   "route": "see link-routes.json (not joined yet)"
-  },
-  {
-   "brand": "Bloomjong",
-   "page": "/bloomjong-discount-code",
-   "page_live_200": true,
-   "code_named_on_page": true,
-   "verified_line": "December 22, 2026",
-   "faq_verified": "December 22, 2026",
-   "verified_spots_agree": true,
-   "dates_seen_in_text": [
-    "December 22, 2026"
-   ],
-   "dateModified": [
-    "2026-12-22"
-   ],
-   "verified_present": true,
-   "last_payout_row": "none on record",
-   "route": "see link-routes.json (not joined yet)"
-  },
-  {
-   "brand": "Brewtifully",
-   "page": "/brewtifully-discount-code",
-   "page_live_200": true,
-   "code_named_on_page": true,
-   "verified_line": "December 3, 2026",
-   "faq_verified": "Dec 3, 2026",
-   "verified_spots_agree": true,
-   "dates_seen_in_text": [
-    "Dec 3, 2026",
-    "December 3, 2026"
-   ],
-   "dateModified": [
-    "2026-12-03"
    ],
    "verified_present": true,
    "last_payout_row": "none on record",
