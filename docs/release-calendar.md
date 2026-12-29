@@ -1,6 +1,6 @@
 # Mahj Matchmaker release calendar
 
-Updated 2026-12-29T13:45 from brand sites, the Sunday release schedule, brand Instagram feeds (Planoly) and Gmail. Source of truth: `config/release-calendar.json`; regenerate with `python3 scripts/release_calendar/build_md.py`.
+Updated 2026-12-29T18:40 from brand sites, the Sunday release schedule, brand Instagram feeds (Planoly) and Gmail. Source of truth: `config/release-calendar.json`; regenerate with `python3 scripts/release_calendar/build_md.py`.
 
 **Rule (Tiffany, Oct 21):** save restock content for the buying window. Don't spend a set's content before you can buy it; post 1-2 weeks before a dated restock so people pick their mat and have the code ready when it drops.
 
@@ -68,6 +68,7 @@ Updated 2026-12-29T13:45 from brand sites, the Sunday release schedule, brand In
 | Bam Bird Boutique | January restocks (Classic Teal & Lavender, East Meets West Tortoise; MCM Navy restocked Dec 27; Classic Travel = travel, skip) + NEW tile collection + NEW table game | launch | January 2027, no date | no | yes | HOLD. Tease only when Bam Bird dates the restock (email/IG). Restock window only: no content now. | [IG Dec 14](https://www.instagram.com/reel/Dg8m87LAdVC/) |
 | Bam Bird Boutique | East Meets West Tortoise Shell + Classic Tortoise Shell tile sets | restock | Classic: live Nov 20. East Meets West: coming soon (no date) | Classic Tortoise (album shop link = East Meets West Tortoise) | yes | Classic Tortoise back in stock Nov 20: album post OK now while in stock (BBB 15% sitewide ended Nov 22; MAHJMATCH applies). East Meets West: HOLD until dated; tease 1 week before. | [bambirdboutique.com/collections/coming-soon](https://www.bambirdboutique.com/products/east-meets-west-tortoise-shell-tile-set-copy) |
 | Bam Bird Boutique | Classic Tortoise x Crate & Barrel exclusive | launch | IG Dec 3, no date | yes | yes | Album set Classic Tortoise; hold, no date. | [Bam Bird IG Dec 3](https://www.instagram.com/bambirdboutique/) |
+| Bam Bird Boutique | Funky Collection tiles (mats and racks to follow) | launch | 2027-01 | no | yes | Sneak peek public on IG; Brand Watch Coming soon. | [IG carousel Tue 12/29 6pm ET](https://www.instagram.com/p/DhjNRQTH_0b/) |
 | Bam! Let's Mahjong | White Embroidered tile bag (elephants) restock | restock | 2026-11-05 | no | yes | Accessory restock: record only. | [IG @bamletsmahjong Nov 5](https://www.instagram.com/p/DfXSHyxREr9/) |
 | Bam! Let's Mahjong | Social Butterfly Bright tiles (5 colors) + Flutter and Bloom mat | preorder | 15% pre-order savings end Dec 31 (email Dec 27 'Last Chance'); expected arrival mid-Jan 2027 or sooner | no | no | No album; hold until public. | [Bam! Let's Mahjong email Dec 27 (Shopify Email) 'Last Chance](https://www.bambirdboutique.com) |
 | Bam! Let's Mahjong | NEW mat (unnamed): white with hand-painted pink/peach rose bouquet + pink bow, lime-green wavy border, pink polka dots | coming soon | coming soon (no date) | no | yes | Watch the store; swipe book the day the listing appears (book gate). Teaser photos assets/launches/bamlets-new-mat-teaser/. | [IG @bamletsmahjong](https://www.instagram.com/p/DfZ5W0yEXtG/) |

@@ -1322,32 +1322,6 @@
    "urgency": "LATER",
    "date": null,
    "day": "",
-   "time": "Hoped for the first week of January",
-   "brand": "Mac + Miller Mahjong",
-   "tag": "tiles",
-   "new": true,
-   "what": "Golden Heirloom Travel tiles are coming, hoped for the first week of January (in-stock notifications open). No exact date yet.",
-   "buy": "https://macandmillermahjong.com",
-   "url": "https://www.instagram.com/p/Dg7wiXeTSNP/",
-   "source": "Mac + Miller emails Thu 12/17 and Fri 12/18 + store",
-   "source_kind": "social",
-   "new_proof": {
-    "kind": "post",
-    "link": "https://www.instagram.com/p/Dg7wiXeTSNP/"
-   },
-   "history": [
-    {
-     "found": "2026-12-18T13:35",
-     "what": "Mac + Miller's email Fri 12/18 confirms the drop time: Sat 12/19 at 10 AM CT. Orders placed this weekend ship before their holiday break."
-    }
-   ]
-  },
-  {
-   "partner": true,
-   "found": "2026-12-14T18:35",
-   "urgency": "LATER",
-   "date": null,
-   "day": "",
    "time": "No date yet (early 2027)",
    "brand": "Let's Mahj On",
    "tag": "mat",
@@ -1485,9 +1459,125 @@
     "link": "https://www.instagram.com/p/DhiUgB_HR3y/"
    },
    "added_by": "partner watch Tue 12/29 1:23pm"
+  },
+  {
+   "partner": true,
+   "urgency": "LATER",
+   "found": "2026-12-29T18:40",
+   "brand": "Bam Bird Boutique",
+   "tag": "tiles",
+   "new": true,
+   "what": "The Funky Collection tile set is coming in January: pinks, limes, corals and periwinkle, with striped zebra jokers. Coordinating mats and racks are coming too. No exact date yet.",
+   "date": null,
+   "day": null,
+   "time": "January, no exact date yet",
+   "url": "https://www.instagram.com/p/DhjNRQTH_0b/",
+   "source": "IG carousel Tue 12/29 6:00pm ET",
+   "source_link": "https://www.instagram.com/p/DhjNRQTH_0b/",
+   "source_kind": "social",
+   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/bambird-funky-collection-teaser/slide1.jpg",
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/p/DhjNRQTH_0b/"
+   },
+   "added_by": "partner watch Tue 12/29 6:23pm"
+  },
+  {
+   "partner": true,
+   "urgency": "LATER",
+   "found": "2026-12-29T18:40",
+   "brand": "Anders Ruff",
+   "tag": "tiles",
+   "new": true,
+   "what": "The Harbor House tile set ($475) is listed on their store as of Tue 12/29 but can't be ordered yet. No date yet.",
+   "date": null,
+   "day": null,
+   "time": "No date yet",
+   "url": "https://shop.andersruff.com/products/mahjong-tile-set-template-copy",
+   "buy": "https://shop.andersruff.com/products/mahjong-tile-set-template-copy",
+   "source": "store",
+   "source_kind": "store",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "mahjong-tile-set-template-copy": "2026-12-29"
+    }
+   },
+   "added_by": "partner watch Tue 12/29 6:23pm",
+   "img": "https://cdn.shopify.com/s/files/1/0593/2200/7719/files/harbor_house_mahjong_tile_set_coastal_american_mahj_set_2.jpg?v=1796758341"
+  },
+  {
+   "partner": true,
+   "urgency": "LATER",
+   "found": "2026-12-29T18:40",
+   "brand": "Anders Ruff",
+   "tag": "tiles",
+   "new": true,
+   "what": "The Bam Birds & The Bees tile set ($475) is listed on their store as of Tue 12/29 but can't be ordered yet. No date yet.",
+   "date": null,
+   "day": null,
+   "time": "No date yet",
+   "url": "https://shop.andersruff.com/products/bam-bird-the-bees-mahjong-tile-set",
+   "buy": "https://shop.andersruff.com/products/bam-bird-the-bees-mahjong-tile-set",
+   "source": "store",
+   "source_kind": "store",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "bam-bird-the-bees-mahjong-tile-set": "2026-12-29"
+    }
+   },
+   "added_by": "partner watch Tue 12/29 6:23pm",
+   "img": "https://cdn.shopify.com/s/files/1/0593/2200/7719/files/54D4F483-0213-4CD4-B9B5-22CB63525600.jpg?v=1796476761"
   }
  ],
  "just_dropped": [
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-29T18:40",
+   "date": "2026-12-29",
+   "day": "Tue 12/29",
+   "time": "LIVE now",
+   "brand": "Mac + Miller Mahjong",
+   "tag": "tiles",
+   "new": true,
+   "what": "The Golden Heirloom Travel Mahjong Set ($350) is in stock now.",
+   "buy": "https://www.macandmillermahjong.com/products/heirloom-travel-tile-set",
+   "url": "https://www.macandmillermahjong.com/products/heirloom-travel-tile-set",
+   "img": "https://cdn.shopify.com/s/files/1/0957/7991/4038/files/IMG_0075_3463542b-091c-4666-b7dc-660f72246fa2.jpg?v=1794937720",
+   "source": "store",
+   "source_kind": "store",
+   "history": [
+    {
+     "found": "2026-12-14T18:35",
+     "what": "Golden Heirloom Travel tiles coming, hoped for the first week of January (in-stock notifications open)."
+    }
+   ],
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/p/Dg7wiXeTSNP/"
+   },
+   "added_by": "partner watch Tue 12/29 6:23pm"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-29T18:40",
+   "date": "2026-12-29",
+   "day": "Tue 12/29",
+   "time": "LIVE now",
+   "brand": "Middle & Main Mahjong",
+   "tag": "tiles",
+   "restock": true,
+   "what": "The Charleston Tiles, a South Carolina inspired tile set, are back in stock.",
+   "buy": "https://www.middleandmainmahjong.com/products/charleston-tiles-a-south-carolina-inspired-mahjong-set",
+   "url": "https://www.middleandmainmahjong.com/products/charleston-tiles-a-south-carolina-inspired-mahjong-set",
+   "img": "https://cdn.shopify.com/s/files/1/0662/4316/6361/files/1_b1d60e20-bd97-4c2b-aa8c-6bcac44b6663.png?v=1772372208",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "partner watch Tue 12/29 6:23pm"
+  },
   {
    "partner": true,
    "urgency": "NOW",
@@ -10835,7 +10925,7 @@
    "url": "https://themahjonghouse.com/collections/the-classic-collection"
   }
  ],
- "updated": "2026-12-29T13:53",
+ "updated": "2026-12-29T18:40",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
