@@ -527,22 +527,30 @@
   {
    "partner": true,
    "urgency": "LATER",
-   "found": "2026-12-25T09:40",
+   "found": "2026-12-29T09:45",
    "date": "",
    "day": "",
    "time": "No date yet",
    "brand": "Virora Mahjong",
    "tag": "tiles",
-   "what": "Virora teased a reveal: a surprise inside a pink gift box. No name or date yet.",
+   "what": "Charmille, a new tile set with pearly pink swirls and a pop of cherry red, is coming soon. No date or price yet.",
    "buy": "https://www.viroramahjong.com",
    "url": "https://www.viroramahjong.com",
-   "source": "IG reel Thu 12/24",
+   "source": "IG reel Mon 12/28 8:07pm ET",
    "source_kind": "social",
-   "source_link": "https://www.instagram.com/reel/DhWjI5Yinwg/",
+   "source_link": "https://www.instagram.com/reel/Dhg29wHgdGA/",
    "new_proof": {
     "kind": "post",
-    "link": "https://www.instagram.com/reel/DhWjI5Yinwg/"
-   }
+    "link": "https://www.instagram.com/reel/Dhg29wHgdGA/"
+   },
+   "img": "assets/launches/virora-charmille-teaser/charmille-reel-cover.jpg",
+   "new": true,
+   "history": [
+    {
+     "found": "2026-12-25T09:40",
+     "what": "Virora teased a reveal: a surprise inside a pink gift box."
+    }
+   ]
   },
   {
    "partner": true,
@@ -665,22 +673,28 @@
    "urgency": "LATER",
    "date": "",
    "day": "",
-   "time": "No date yet",
+   "time": "January 2027, no exact date",
    "brand": "Tigre de Tartán",
    "tag": "tiles",
    "new": true,
-   "what": "Travel mahjong sets were previewed at their Manhattan pre-launch event. They will be available once they pass road test. No date or price.",
+   "what": "Travel versions of their best-selling designs are coming this January. No names, dates or prices yet.",
    "buy": "https://www.tigredetartan.com",
    "url": "https://www.tigredetartan.com",
-   "source": "IG reel Wed 12/9 11:06pm ET",
+   "source": "IG reel Mon 12/28 6:55pm ET",
    "source_kind": "social",
-   "source_link": "https://www.instagram.com/reel/DgwPz6CxIhk/",
+   "source_link": "https://www.instagram.com/reel/Dhgt4G2s-ND/",
    "partner": true,
-   "found": "2026-12-10T09:40",
+   "found": "2026-12-29T09:45",
    "new_proof": {
     "kind": "post",
     "link": "https://www.instagram.com/reel/DgwPz6CxIhk/"
-   }
+   },
+   "history": [
+    {
+     "found": "2026-12-10T09:40",
+     "what": "Travel mahjong sets were previewed at their Manhattan pre-launch event."
+    }
+   ]
   },
   {
    "partner": true,
@@ -1455,6 +1469,55 @@
   {
    "partner": true,
    "urgency": "NOW",
+   "found": "2026-12-29T09:45",
+   "date": "2026-12-29",
+   "day": "Tue 12/29",
+   "time": "LIVE now",
+   "brand": "The Mahjong House",
+   "tag": "tiles",
+   "new": true,
+   "what": "The Classic Collection is here: Coral, Dusty Blue, Red and Jade tile sets ($575 each, 168 tiles with jokers and blanks), plus double-sided Flowers and Daisy Chain mats ($135) and coordinating racks.",
+   "buy": "https://themahjonghouse.com/collections/the-classic-collection",
+   "url": "https://themahjonghouse.com/collections/the-classic-collection",
+   "img": "https://cdn.shopify.com/s/files/1/0711/9247/7915/files/ClassicCoralMahjongTiles-TheMahjongHouse_a6246295-ea03-4b15-b158-c212274c6f3f.png?v=1797292111",
+   "source": "brand email Tue 12/29 8:30am ET",
+   "source_kind": "email",
+   "new_proof": {
+    "kind": "email",
+    "note": "The Mahjong House launch email Tue 12/29; tiles listed 12/16, available 12/29"
+   },
+   "added_by": "partner watch Tue 12/29 9:23am"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-29T09:45",
+   "date": "2026-12-28",
+   "day": "Mon 12/28",
+   "time": "LIVE now",
+   "brand": "Middle & Main Mahjong",
+   "tag": "racks",
+   "new": true,
+   "what": "The Rose Pink Opaline rack and pusher set (set of 4) is available now.",
+   "buy": "https://www.middleandmainmahjong.com/products/pink-opal-mahjong-rack-and-pusher-set-of-4",
+   "url": "https://www.middleandmainmahjong.com/products/pink-opal-mahjong-rack-and-pusher-set-of-4",
+   "img": "https://cdn.shopify.com/s/files/1/0662/4316/6361/files/DSC_5658-4.jpg?v=1797370814",
+   "source": "store",
+   "source_kind": "store",
+   "handles": [
+    "pink-opal-mahjong-rack-and-pusher-set-of-4"
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "pink-opal-mahjong-rack-and-pusher-set-of-4": "2026-12-28"
+    }
+   },
+   "added_by": "partner watch Tue 12/29 9:23am"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
    "found": "2026-12-28T18:30",
    "date": "2026-12-28",
    "day": "Mon 12/28",
@@ -1583,15 +1646,15 @@
   {
    "partner": true,
    "urgency": "NOW",
-   "found": "2026-12-28T09:30",
-   "date": "2026-12-28",
-   "day": "Mon 12/28",
+   "found": "2026-12-29T09:45",
+   "date": "2026-12-29",
+   "day": "Tue 12/29",
    "time": "LIVE now",
    "tag": "tiles",
    "restock": true,
    "source": "store",
    "source_kind": "store",
-   "added_by": "partner watch Mon 12/28 9:23am",
+   "added_by": "partner watch Tue 12/29 9:23am",
    "brand": "Virora Mahjong",
    "what": "Iriselle tiles in Mint Green (4-layer) are back in stock.",
    "buy": "https://www.viroramahjong.com/products/iriselle",
@@ -10677,7 +10740,7 @@
    "url": ""
   }
  ],
- "updated": "2026-12-29T00:05",
+ "updated": "2026-12-29T09:50",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
