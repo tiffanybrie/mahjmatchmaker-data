@@ -1,11 +1,29 @@
 {
- "_about": "Racks that do not fit a tile brand. Tiffany Dec 27 2026 11:15pm (Miss Darling Tortoise round 1): \"No omm racks allowed, Miss Mahjong tiles are too big for them. Same for any 18.5\" racks\". album_build.py REFUSES a card that breaks this.",
+ "_about": "Racks that do not fit a tile brand. Tiffany Dec 29 2026 3:21am: large tiles (closer to Sunday Mahjong) get 20 inch racks ONLY; small tiles (closer to Oh My Mahjong) may use 18.5 inch or longer. A rack with no length in config/rack-lengths.json is refused for large tiles. album_build.py enforces this. NOT yet enforced in the Find Your Mat-ch app.",
  "brands": {
   "Miss Mahjong": {
    "no_rack_brands": [
     "Oh My Mahjong"
    ],
-   "min_len": 19
+   "min_len": 20
+  },
+  "Maison Mahj": {
+   "min_len": 20
+  },
+  "Sunday Mahjong": {
+   "min_len": 20
+  },
+  "Mahj Tile House": {
+   "min_len": 20
   }
- }
+ },
+ "size_to_check": [
+  "My Fair Mahjong",
+  "Peace Love Mahjong"
+ ],
+ "small_tiles": [
+  "Oh My Mahjong",
+  "Bam Bird Boutique",
+  "Aurora"
+ ]
 }

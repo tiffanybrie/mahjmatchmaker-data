@@ -131,12 +131,13 @@ for c in A['mats']:
     if 'Tiffany' not in str(c.get('mat_racks_by', '')) or 'own-brand' in str(c.get('mat_racks_by', '')):
         for j, l in enumerate(mr):
             if l.startswith(brand + ' ') or (l not in RLAB): continue
-            _own = [k for k in RLAB if k.startswith(brand + ' ') and k not in mr and k not in TRACKS and RLEN.get(k, 99) >= FIT.get('min_len', 0)
+            _own = [k for k in RLAB if k.startswith(brand + ' ') and k not in mr and k not in TRACKS and RLEN.get(k, 0) >= FIT.get('min_len', 0)
                     and brand not in FIT.get('no_rack_brands', []) and is_partner(c) and (('Tortoise' in k) == ('Tortoise' in l))]   # a solid is never traded for a tortoise
             if not _own: continue
             _k = min(_own, key=lambda k: _dE(RLAB[l], RLAB[k]))
             if _dE(RLAB[l], RLAB[_k]) < 12: print(f'own-brand rack: {brand} {nm}: {l} -> {_k}'); mr[j] = _k
-    _bad = [l for l in mr if any(l.startswith(b + ' ') for b in FIT.get('no_rack_brands', [])) or RLEN.get(l, 99) < FIT.get('min_len', 0)]
+    _bad = [l for l in mr if any(l.startswith(b + ' ') for b in FIT.get('no_rack_brands', [])) or RLEN.get(l, 0) < FIT.get('min_len', 0)]
+    _bad += [t for t in TRACKS if RLEN.get(t, 0) < FIT.get('min_len', 0) and t not in _bad]
     if _bad: FITBAD.append(f'{brand} {nm}: {_bad}')
     rnotes = [f'{l}: {SOLDOUT[l]}' for l in mr if l in SOLDOUT]
     for l in mr: RUSE[l] = RUSE.get(l, 0) + 1
