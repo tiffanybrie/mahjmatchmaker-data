@@ -54,7 +54,12 @@
    "px": [
     1200,
     1200
-   ]
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Cornflower Blue",
+    "Bird & Bamboo Gold Metallic"
+   ],
+   "mat_racks_by": "Main Dec 28 2026: the automatic pair was two near-identical racks"
   },
   {
    "group": "picks",
@@ -70,7 +75,12 @@
    "px": [
     1199,
     1200
-   ]
+   ],
+   "mat_racks": [
+    "Miss Mahjong Cornflower Blue Scalloped",
+    "Peace Love Mahjong White"
+   ],
+   "mat_racks_by": "Main Dec 28 2026: the automatic pair was two near-identical racks"
   },
   {
    "group": "picks",
@@ -86,7 +96,12 @@
    "px": [
     640,
     639
-   ]
+   ],
+   "mat_racks": [
+    "Miss Mahjong Cornflower Blue Scalloped",
+    "Miss Mahjong Iridescent Opal Scalloped"
+   ],
+   "mat_racks_by": "Main Dec 28 2026: the automatic pair was two near-identical racks"
   },
   {
    "group": "picks",
@@ -232,7 +247,13 @@
    "px": [
     635,
     640
-   ]
+   ],
+   "mat_racks": [
+    "Anders Ruff MAHJenta Pink Scalloped",
+    "Peace Love Mahjong White"
+   ],
+   "mat_racks_by": "Main Dec 28 2026: the automatic pair was two near-identical racks",
+   "trimmed": true
   },
   {
    "group": "picks",
@@ -280,7 +301,12 @@
    "px": [
     640,
     638
-   ]
+   ],
+   "mat_racks": [
+    "Anders Ruff MAHJenta Pink Scalloped",
+    "Mahjong Register Admiral Navy"
+   ],
+   "mat_racks_by": "Main Dec 28 2026: the automatic pair was two near-identical racks"
   },
   {
    "group": "picks",
@@ -364,7 +390,12 @@
     2400
    ],
    "photo_src": "https://cdn.shopify.com/s/files/1/0742/9613/1723/files/Mahjong_Mat_-_2026-11-12T151318.381.png",
-   "photo_match_d": 0.6
+   "photo_match_d": 0.6,
+   "mat_racks": [
+    "Bird & Bamboo Seafoam",
+    "Peace Love Mahjong Oak"
+   ],
+   "mat_racks_by": "Main Dec 28 2026: the automatic pair was two near-identical racks"
   },
   {
    "group": "picks",
@@ -396,7 +427,12 @@
    "px": [
     1200,
     1198
-   ]
+   ],
+   "mat_racks": [
+    "Virora Purple",
+    "Peace Love Mahjong White"
+   ],
+   "mat_racks_by": "Main Dec 28 2026: the automatic pair was two near-identical racks"
   },
   {
    "group": "picks",
@@ -431,24 +467,6 @@
    ],
    "photo_src": "https://cdn.shopify.com/s/files/1/0717/6178/9088/files/LBBCHINOISERIEGARDENWEB.png",
    "photo_match_d": 1.3
-  },
-  {
-   "group": "picks",
-   "name": "Paradise",
-   "brand": "Let's Be Besties",
-   "img": "assets/albums/boots-and-bubbles-blue-swirl/mats/let-s-be-besties-paradise.jpg",
-   "why": "Mint ground with pink and orange tropical flowers: the bam green with the faces' pink.",
-   "retired": false,
-   "fym": "letsbebesties.com/paradise-neoprene-mahjong-mat",
-   "lowres": false,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    2400,
-    2400
-   ],
-   "photo_src": "https://cdn.shopify.com/s/files/1/0717/6178/9088/files/Paradise_31_small_file.png",
-   "photo_match_d": 0.6
   },
   {
    "group": "picks",
@@ -498,7 +516,12 @@
    "px": [
     1128,
     1128
-   ]
+   ],
+   "mat_racks": [
+    "Peace Love Mahjong Pink",
+    "Peace Love Mahjong White"
+   ],
+   "mat_racks_by": "Main Dec 28 2026: the automatic pair was two near-identical racks"
   },
   {
    "group": "picks",
@@ -563,75 +586,146 @@
    "holiday": false,
    "partner": true,
    "px": [
-    640,
-    631
+    1600,
+    1576
    ],
    "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
   },
   {
    "group": "picks",
-   "name": "Bandana – Holiday Green/Pink accents",
-   "brand": "Bam Bird Boutique",
-   "img": "assets/albums/boots-and-bubbles-blue-swirl/mats/bam-bird-boutique-bandana-holiday-green-pink-accents.jpg",
-   "why": "Holiday: Bam Bird green bandana with pink accents.",
+   "name": "Amelia",
+   "brand": "Let's Be Besties",
+   "img": "assets/albums/boots-and-bubbles-blue-swirl/mats/lets-be-besties-amelia.jpg",
+   "why": "Pink peonies and blue leaves in a cobalt border, on white like the faces.",
    "retired": false,
-   "fym": "www.bambirdboutique.com/bandana-neoprene-mahjong-mat?v=53345465237813",
+   "fym": "letsbebesties.com/amelia-lillian-claire-designs-artist-mahjong-mat",
    "lowres": false,
-   "holiday": true,
+   "holiday": false,
    "partner": true,
    "px": [
-    1196,
-    1200
+    1463,
+    1463
    ],
-   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
+   "added": "Dec 28 2026: from the app's top 60 for this set, judged by sight"
   },
   {
-   "group": "holiday",
-   "name": "Ski Club Mat - Periwinkle Center",
-   "brand": "Charleston Mahjong Club",
-   "img": "assets/albums/boots-and-bubbles-blue-swirl/mats/charleston-mahjong-club-ski-club-mat-periwinkle-center.jpg",
-   "why": "Periwinkle centre in a ski toile border: the back color, on the slopes.",
+   "group": "picks",
+   "name": "Glow Gardenista",
+   "brand": "Mahjong by SI",
+   "img": "assets/albums/boots-and-bubbles-blue-swirl/mats/mahjong-by-si-glow-gardenista.jpg",
+   "why": "Hot pink flowers around a blue center.",
    "retired": false,
-   "fym": "www.charlestonmahjongclub.com/the-ski-club-mat-in-toile-w-matching-bag",
+   "fym": "mahjongbysi.com/rts-261211-44",
    "lowres": false,
-   "holiday": true,
+   "holiday": false,
    "partner": true,
    "px": [
-    1000,
-    1000
-   ]
+    1081,
+    1079
+   ],
+   "added": "Dec 28 2026: from the app's top 60 for this set, judged by sight"
   },
   {
-   "group": "holiday",
-   "name": "Winter Berry",
-   "brand": "Miss Mahjong",
-   "img": "assets/albums/boots-and-bubbles-blue-swirl/mats/miss-mahjong-winter-berry.jpg",
-   "why": "Sage green with a berry wreath: a quiet holiday green.",
+   "group": "picks",
+   "name": "Neon Nectar",
+   "brand": "Mahjong by SI",
+   "img": "assets/albums/boots-and-bubbles-blue-swirl/mats/mahjong-by-si-neon-nectar.jpg",
+   "why": "Periwinkle border with pink and green inside: the back, the pink and the green all at once.",
    "retired": false,
-   "fym": "missmahjong.com/winter-berry-mahjong-playing-mat",
-   "lowres": true,
-   "holiday": true,
+   "fym": "mahjongbysi.com/neon-nectar-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
    "partner": true,
    "px": [
-    640,
-    632
-   ]
+    1079,
+    1078
+   ],
+   "added": "Dec 28 2026: from the app's top 60 for this set, judged by sight"
   },
   {
-   "group": "holiday",
-   "name": "Winter Berry",
-   "brand": "Britt Mills",
-   "img": "assets/albums/boots-and-bubbles-blue-swirl/mats/britt-mills-winter-berry.jpg",
-   "why": "A winter floral wreath in pink and green on ivory: holiday without red plaid.",
+   "group": "picks",
+   "name": "Folk Dance Florals",
+   "brand": "Mahjong by SI",
+   "img": "assets/albums/boots-and-bubbles-blue-swirl/mats/mahjong-by-si-folk-dance-florals.jpg",
+   "why": "Folk flowers in pink on periwinkle navy.",
    "retired": false,
-   "fym": "brittmillsdesign.com/winter-berry-neoprene-mahjong-mat",
+   "fym": "mahjongbysi.com/rts-261211-279",
    "lowres": false,
-   "holiday": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    900,
+    900
+   ],
+   "added": "Dec 28 2026: from the app's top 60 for this set, judged by sight"
+  },
+  {
+   "group": "picks",
+   "name": "Twilight Irises",
+   "brand": "Mahjong by SI",
+   "img": "assets/albums/boots-and-bubbles-blue-swirl/mats/mahjong-by-si-twilight-irises.jpg",
+   "why": "Periwinkle ground with irises and green stems: the bams and the back.",
+   "retired": false,
+   "fym": "mahjongbysi.com/twilight-irises-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1079,
+    1078
+   ],
+   "added": "Dec 28 2026: from the app's top 60 for this set, judged by sight"
+  },
+  {
+   "group": "picks",
+   "name": "Mad for Plaid",
+   "brand": "Let's Be Besties",
+   "img": "assets/albums/boots-and-bubbles-blue-swirl/mats/lets-be-besties-mad-for-plaid.jpg",
+   "why": "Pink, blue and teal plaid: every face color, a little western.",
+   "retired": false,
+   "fym": "letsbebesties.com/mad-for-plaid-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1600,
+    1600
+   ],
+   "added": "Dec 28 2026: from the app's top 60 for this set, judged by sight"
+  },
+  {
+   "group": "picks",
+   "name": "Lorelei",
+   "brand": "Oh My Mahjong",
+   "img": "assets/albums/boots-and-bubbles-blue-swirl/mats/oh-my-mahjong-lorelei.jpg",
+   "why": "Pink pagodas for the pagoda craks, with aqua around them.",
+   "retired": false,
+   "fym": "www.ohmymahjong.com/lorelei-mat",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1200,
+    1191
+   ],
+   "added": "Dec 28 2026: from the app's top 60 for this set, judged by sight"
+  },
+  {
+   "group": "picks",
+   "name": "Palm Beach Pink Cabana Blue",
+   "brand": "Anders Ruff",
+   "img": "assets/albums/boots-and-bubbles-blue-swirl/mats/anders-ruff-palm-beach-pink-cabana-blue.jpg",
+   "why": "Pink center with a blue and green garden border.",
+   "retired": false,
+   "fym": "shop.andersruff.com/palm-beach-pink-cabana-blue-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
    "partner": true,
    "px": [
     1200,
     1200
-   ]
+   ],
+   "added": "Dec 28 2026: from the app's top 60 for this set, judged by sight"
   }
  ]
 }

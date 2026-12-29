@@ -4,7 +4,7 @@
  "name": "Boots & Bubbles Blue Swirl",
  "brand": "Bam Bird Boutique",
  "fym_slug": "bam-bird-boutique-boots-bubbles",
- "status": "REVIEW PAGE ROUND 1 SENT Dec 20 2026",
+ "status": "REVIEW PAGE round 1 (unopened) UPDATED Dec 28 2026 9:51pm ET: 41 cards; 8 app matches added, holiday mats parked to Oct 2027",
  "spec": "scripts/albumcard/specs/boots-and-bubbles-blue-swirl_dec19.json",
  "leftout": {
   "file": "scripts/albumcard/specs/boots-and-bubbles-blue-swirl_leftout.json",
@@ -932,12 +932,18 @@
   "slug": "fda1afeb-5475-4b75-81b8-4e56cb932c5f",
   "sent": "2026-12-20T08:59-05:00",
   "round": 1,
-  "version": "1797775167-0529"
+  "version": "1798512633-d2e2",
+  "updated": "2026-12-28T21:51-05:00"
  },
  "hq_albums": {
   "at": "2026-12-20T13:59:47Z",
   "round": 1,
   "url": "https://claude.ai/artifact/YKXqFgdXuLW96S5qmZoXx2",
   "version": 153
- }
+ },
+ "holiday": {
+  "considered": "2026-12-28",
+  "note": "Tiffany Dec 28 2026: no holiday mats on new albums until October 2027. The ones picked Dec 19-20 are parked in scripts/albumcard/specs/holiday-parked-oct2027.json."
+ },
+ "fym_top_checked": "2026-12-28: app top 60 all looked at (live 1.25.49)"
 }

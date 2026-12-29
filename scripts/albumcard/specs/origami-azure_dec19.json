@@ -856,98 +856,99 @@
    "short": "Chinoiserie Classic"
   },
   {
-   "group": "holiday",
-   "name": "Winterberry",
-   "brand": "Oh My Mahjong",
-   "img": "assets/colorcards/origami/mats/oh-my-mahjong-winterberry.jpg",
-   "why": "Aqua and navy with red berries: a holiday mat already in the backs' blues.",
-   "retired": false,
-   "fym": "www.ohmymahjong.com/winterberry-mat-in-tube",
-   "lowres": false,
-   "holiday": true,
-   "mat_racks": [
-    "Bird & Bamboo Red",
-    "Middle & Main Milk Glass Scalloped Acrylic"
-   ],
-   "racks_note": "Tiffany Nov 17 10:52am",
-   "from_timber": true,
-   "partner": true
-  },
-  {
-   "group": "holiday",
-   "name": "Holiday",
-   "brand": "Bam Bird Boutique",
-   "img": "assets/colorcards/origami/mats/bam-bird-boutique-holiday-neoprene.jpg",
-   "why": "Bam Bird's own holiday mat: pale blue with greenery and red ribbon.",
-   "retired": false,
-   "fym": "www.bambirdboutique.com/holiday-neoprene-mahjong-mat",
-   "lowres": false,
-   "holiday": true,
-   "her_pick": true,
-   "photo_note": "Nov 17: Bam Bird listing image, full size, cropped to the mat",
-   "mat_racks": [
-    "Bird & Bamboo Brick Red",
-    "Bird & Bamboo Evergreen"
-   ],
-   "racks_note": "Tiffany Nov 17 10:52am",
-   "from_timber": true,
-   "partner": true
-  },
-  {
-   "group": "holiday",
-   "name": "Yuletide",
-   "brand": "Oh My Mahjong",
-   "img": "assets/colorcards/origami/mats/oh-my-mahjong-yuletide.jpg",
-   "why": "Teal ground with green plaid and red ornaments: the back color, dressed for Christmas.",
-   "retired": false,
-   "fym": "www.ohmymahjong.com/yuletide-mat-in-tube",
-   "lowres": false,
-   "holiday": true,
-   "mat_racks": [
-    "Bird & Bamboo Forest Green",
-    "Bird & Bamboo Red"
-   ],
-   "racks_note": "Tiffany Nov 17 10:52am",
-   "from_timber": true,
-   "partner": true
-  },
-  {
-   "group": "holiday",
-   "name": "Winter Jewel",
+   "group": "picks",
+   "name": "Miracle",
    "brand": "Let's Be Besties",
-   "img": "assets/colorcards/origami/leftout/lets-be-besties-winter-jewel.jpg",
-   "why": "A white snowflake on teal: winter in the exact back color.",
+   "img": "assets/albums/origami-azure/mats/lets-be-besties-miracle.jpg",
+   "why": "Navy and gold on ivory: the gold crane line on a classic print.",
    "retired": false,
-   "fym": "letsbebesties.com/winter-jewel-neoprene-mahjong-mat",
+   "fym": "letsbebesties.com/miracle-lillian-claire-designs-artist-mahjong-mat",
    "lowres": false,
-   "holiday": true,
-   "her_pick": true,
-   "mat_racks": [
-    "Miss Mahjong Scalloped Iridescent Opal",
-    "Bird & Bamboo Ballet Pink"
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1600,
+    1600
    ],
-   "racks_note": "Tiffany Nov 17 10:52am",
-   "from_timber": true,
-   "partner": true
+   "added": "Dec 28 2026: from the app's top 60 for this set, judged by sight",
+   "mat_racks": [
+    "Bam Bird Boutique Indigo",
+    "Bird & Bamboo Gold Metallic"
+   ],
+   "mat_racks_by": "Main Dec 28 2026"
   },
   {
-   "group": "holiday",
-   "name": "Bandana – Holiday Green/Pink accents",
-   "brand": "Bam Bird Boutique",
-   "img": "assets/colorcards/origami/mats/bam-bird-boutique-bandana-holiday-green-pink-accents.jpg",
-   "why": "Bam Bird's green holiday bandana: the bam green, festive without red everywhere.",
+   "group": "picks",
+   "name": "Coastal Aqua Marble",
+   "brand": "Anders Ruff",
+   "img": "assets/albums/origami-azure/mats/anders-ruff-coastal-aqua-marble.jpg",
+   "why": "Aqua marble with gold veins, close to the glassy look of the backs.",
    "retired": false,
-   "fym": "www.bambirdboutique.com/bandana-neoprene-mahjong-mat?v=53345465237813",
+   "fym": "shop.andersruff.com/coastal-aqua-marble-mahjong-mat",
    "lowres": false,
-   "holiday": true,
-   "mat_racks": [
-    "Bird & Bamboo Forest Green",
-    "Bird & Bamboo Magenta"
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1200,
+    1200
    ],
-   "racks_note": "Tiffany Nov 17 10:52am",
-   "short": "Holiday Bandana",
-   "from_timber": true,
-   "partner": true
+   "added": "Dec 28 2026: from the app's top 60 for this set, judged by sight"
+  },
+  {
+   "group": "picks",
+   "name": "Chain Reaction Blooms",
+   "brand": "Mahjong by SI",
+   "img": "assets/albums/origami-azure/mats/mahjong-by-si-chain-reaction-blooms.jpg",
+   "why": "Teal and navy with a copper center: the back color and the koi in one mat.",
+   "retired": false,
+   "fym": "mahjongbysi.com/rts-261211-12",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1079,
+    1078
+   ],
+   "added": "Dec 28 2026: from the app's top 60 for this set, judged by sight"
+  },
+  {
+   "group": "picks",
+   "name": "Rugido Azul",
+   "brand": "Mahjong by SI",
+   "img": "assets/albums/origami-azure/mats/mahjong-by-si-rugido-azul.jpg",
+   "why": "A tiger in teal, light blue and burgundy: the tiger jokers and the plum on the faces.",
+   "retired": false,
+   "fym": "mahjongbysi.com/rugido-azul-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    900,
+    900
+   ],
+   "added": "Dec 28 2026: from the app's top 60 for this set, judged by sight"
+  },
+  {
+   "group": "picks",
+   "name": "Emperor's Aviary",
+   "brand": "Let's Be Besties",
+   "img": "assets/albums/origami-azure/mats/lets-be-besties-emperors-aviary.jpg",
+   "why": "Birds and gold branches on deep blue with a sea-glass center: the crane backs, in a mat.",
+   "retired": false,
+   "fym": "letsbebesties.com/emperors-aviary-lillian-claire-designs-artist-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1463,
+    1463
+   ],
+   "added": "Dec 28 2026: from the app's top 60 for this set, judged by sight",
+   "mat_racks": [
+    "Mahjong Register Admiral Navy",
+    "Bird & Bamboo Gold Metallic"
+   ],
+   "mat_racks_by": "Main Dec 28 2026"
   }
  ]
 }

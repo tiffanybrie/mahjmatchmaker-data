@@ -20,7 +20,8 @@
    "px": [
     1200,
     1192
-   ]
+   ],
+   "short": "Magenta"
   },
   {
    "group": "picks",
@@ -36,7 +37,8 @@
    "px": [
     1186,
     1200
-   ]
+   ],
+   "short": "Purple"
   },
   {
    "group": "picks",
@@ -52,7 +54,8 @@
    "px": [
     1200,
     1187
-   ]
+   ],
+   "short": "Sky Blue"
   },
   {
    "group": "picks",
@@ -68,7 +71,12 @@
    "px": [
     1200,
     1200
-   ]
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Cornflower Blue",
+    "Bird & Bamboo Gold Metallic"
+   ],
+   "mat_racks_by": "Main Dec 28 2026: the automatic pair was two near-identical racks"
   },
   {
    "group": "picks",
@@ -84,7 +92,12 @@
    "px": [
     1199,
     1200
-   ]
+   ],
+   "mat_racks": [
+    "Miss Mahjong Cornflower Blue Scalloped",
+    "Peace Love Mahjong White"
+   ],
+   "mat_racks_by": "Main Dec 28 2026: the automatic pair was two near-identical racks"
   },
   {
    "group": "picks",
@@ -100,7 +113,8 @@
    "px": [
     1200,
     1199
-   ]
+   ],
+   "short": "Refined Blue"
   },
   {
    "group": "picks",
@@ -134,7 +148,8 @@
     2400
    ],
    "photo_src": "https://cdn.shopify.com/s/files/1/0717/6178/9088/files/PopBloomwithinstructions31smallfile_0b6f08b5-37a1-4103-af3a-8fae86227d4a.png",
-   "photo_match_d": 0.9
+   "photo_match_d": 0.9,
+   "short": "Pop Bloom"
   },
   {
    "group": "picks",
@@ -153,24 +168,6 @@
    ],
    "photo_src": "https://cdn.shopify.com/s/files/1/0717/6178/9088/files/Shopify-WVChinoiseriePagodapng.png",
    "photo_match_d": 0.8
-  },
-  {
-   "group": "picks",
-   "name": "Tropicana",
-   "brand": "Let's Be Besties",
-   "img": "assets/albums/east-meets-west-emerald/mats/let-s-be-besties-tropicana.jpg",
-   "why": "Lime, orange, teal and pink geometry: as bright as the faces.",
-   "retired": false,
-   "fym": "letsbebesties.com/tropicana-mahjong-mat",
-   "lowres": false,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    2400,
-    2400
-   ],
-   "photo_src": "https://cdn.shopify.com/s/files/1/0717/6178/9088/files/Tropicana33smallfile.png",
-   "photo_match_d": 1.2
   },
   {
    "group": "picks",
@@ -286,7 +283,12 @@
    "px": [
     1051,
     1077
-   ]
+   ],
+   "mat_racks": [
+    "Peace Love Mahjong Chartreuse",
+    "Mahjong Register Peacock Teal"
+   ],
+   "mat_racks_by": "Main Dec 28 2026: the automatic pair was two near-identical racks"
   },
   {
    "group": "picks",
@@ -302,7 +304,12 @@
    "px": [
     1053,
     1077
-   ]
+   ],
+   "mat_racks": [
+    "Peace Love Mahjong Chartreuse",
+    "Bird & Bamboo Persimmon"
+   ],
+   "mat_racks_by": "Main Dec 28 2026: the automatic pair was two near-identical racks"
   },
   {
    "group": "picks",
@@ -319,24 +326,6 @@
     1140,
     1165
    ]
-  },
-  {
-   "group": "picks",
-   "name": "Poppies in Lime",
-   "brand": "Let's Be Besties",
-   "img": "assets/albums/east-meets-west-emerald/mats/let-s-be-besties-poppies-in-lime.jpg",
-   "why": "Lime border with pink and orange poppies: bright and floral like the flower tiles.",
-   "retired": false,
-   "fym": "letsbebesties.com/poppies-in-lime-lillian-claire-designs-artist-mahjong-mat",
-   "lowres": false,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    1463,
-    1463
-   ],
-   "photo_src": "https://cdn.shopify.com/s/files/1/0717/6178/9088/files/LBBPOPPIESINLIMEWEB.png",
-   "photo_match_d": 1.1
   },
   {
    "group": "picks",
@@ -400,7 +389,13 @@
    "px": [
     635,
     640
-   ]
+   ],
+   "mat_racks": [
+    "Anders Ruff MAHJenta Pink Scalloped",
+    "Peace Love Mahjong White"
+   ],
+   "mat_racks_by": "Main Dec 28 2026: the automatic pair was two near-identical racks",
+   "trimmed": true
   },
   {
    "group": "picks",
@@ -416,7 +411,12 @@
    "px": [
     1200,
     1198
-   ]
+   ],
+   "mat_racks": [
+    "Virora Purple",
+    "Peace Love Mahjong White"
+   ],
+   "mat_racks_by": "Main Dec 28 2026: the automatic pair was two near-identical racks"
   },
   {
    "group": "picks",
@@ -434,7 +434,12 @@
     2400
    ],
    "photo_src": "https://cdn.shopify.com/s/files/1/0742/9613/1723/files/Mahjong_Mat_-_2026-11-11T140508.522.png",
-   "photo_match_d": 0.3
+   "photo_match_d": 0.3,
+   "mat_racks": [
+    "My Fair Mahjong Magenta",
+    "Peace Love Mahjong White"
+   ],
+   "mat_racks_by": "Main Dec 28 2026: the automatic pair was two near-identical racks"
   },
   {
    "group": "picks",
@@ -498,7 +503,8 @@
    "px": [
     1200,
     1192
-   ]
+   ],
+   "short": "Bandana"
   },
   {
    "group": "picks",
@@ -530,7 +536,12 @@
    "px": [
     640,
     639
-   ]
+   ],
+   "mat_racks": [
+    "Miss Mahjong Cornflower Blue Scalloped",
+    "Miss Mahjong Iridescent Opal Scalloped"
+   ],
+   "mat_racks_by": "Main Dec 28 2026: the automatic pair was two near-identical racks"
   },
   {
    "group": "picks",
@@ -546,23 +557,13 @@
    "px": [
     621,
     640
-   ]
-  },
-  {
-   "group": "picks",
-   "name": "Watercolor Lilies",
-   "brand": "Let's Be Besties",
-   "img": "assets/albums/east-meets-west-periwinkle/mats/let-s-be-besties-watercolor-lilies.jpg",
-   "why": "Water lilies on deep blue: the backs' blue with lilac and green from the faces.",
-   "retired": false,
-   "fym": "letsbebesties.com/watercolor-lilies-leatherette",
-   "lowres": true,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    640,
-    640
-   ]
+   ],
+   "mat_racks": [
+    "Miss Mahjong Cornflower Blue Scalloped",
+    "Bam Bird Boutique Walnut"
+   ],
+   "mat_racks_by": "Main Dec 28 2026: the automatic pair was two near-identical racks",
+   "short": "Slate Blue"
   },
   {
    "group": "picks",
@@ -616,84 +617,128 @@
    "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
   },
   {
-   "group": "holiday",
-   "name": "Winter Jewel",
+   "group": "picks",
+   "name": "Blue Seaside · Floral Print",
+   "brand": "Sweet Jojo Mahjong",
+   "img": "assets/albums/east-meets-west-periwinkle/mats/sweet-jojo-mahjong-blue-seaside-floral-print.jpg",
+   "why": "Blue and orange flowers in a deep blue border: the two strongest colors on the tiles.",
+   "retired": false,
+   "fym": "sweetjojomahjong.com/mahjmat-seaside-bu-floral-mahjong-mat-for-table",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    639,
+    640
+   ],
+   "added": "Dec 28 2026: from the app's top 60 for this set, judged by sight"
+  },
+  {
+   "group": "picks",
+   "name": "Color Wave – Cobalt Center- Light Blue Scallop",
+   "brand": "My Fair Mahjong",
+   "img": "assets/albums/east-meets-west-periwinkle/mats/my-fair-mahjong-color-wave-cobalt-center-light-blue-scallop.jpg",
+   "why": "The cobalt of the backs in a soft blue wave edge.",
+   "retired": false,
+   "fym": "myfairmahjong.com/standard-mahjong-mats?v=49809801937207",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    819,
+    820
+   ],
+   "added": "Dec 28 2026: from the app's top 60 for this set, judged by sight"
+  },
+  {
+   "group": "picks",
+   "name": "Amelia",
    "brand": "Let's Be Besties",
-   "img": "assets/albums/east-meets-west-emerald/mats/let-s-be-besties-winter-jewel.jpg",
-   "why": "A jewel-tone snowflake on teal: a winter mat in cool blues and greens.",
+   "img": "assets/albums/east-meets-west-periwinkle/mats/lets-be-besties-amelia.jpg",
+   "why": "A bright bird, pink and orange blooms and a cobalt border.",
    "retired": false,
-   "fym": "letsbebesties.com/winter-jewel-neoprene-mahjong-mat",
+   "fym": "letsbebesties.com/amelia-lillian-claire-designs-artist-mahjong-mat",
    "lowres": false,
-   "holiday": true,
+   "holiday": false,
    "partner": true,
    "px": [
-    1200,
-    1200
-   ]
+    1463,
+    1463
+   ],
+   "added": "Dec 28 2026: from the app's top 60 for this set, judged by sight"
   },
   {
-   "group": "holiday",
-   "name": "Watercolor Christmas Tree",
-   "brand": "Anders Ruff",
-   "img": "assets/albums/east-meets-west-emerald/mats/anders-ruff-watercolor-christmas-tree.jpg",
-   "why": "Lime centre with a red and green border: bright, like the faces.",
+   "group": "picks",
+   "name": "Year of the Horse (Wanda Viola)",
+   "brand": "Let's Be Besties",
+   "img": "assets/albums/east-meets-west-periwinkle/mats/lets-be-besties-year-of-the-horse-wanda-viola.jpg",
+   "why": "Horses in blue, orange, pink and purple: as many colors as the faces.",
    "retired": false,
-   "fym": "shop.andersruff.com/watercolor-christmas-tree-mahjong-mat",
+   "fym": "letsbebesties.com/year-of-the-horse-wanda-viola-artist-mahjong-mat",
    "lowres": false,
-   "holiday": true,
+   "holiday": false,
    "partner": true,
    "px": [
-    1200,
-    1200
-   ]
+    1600,
+    1600
+   ],
+   "added": "Dec 28 2026: from the app's top 60 for this set, judged by sight"
   },
   {
-   "group": "holiday",
-   "name": "The Ornamental",
-   "brand": "Bird & Bamboo",
-   "img": "assets/albums/east-meets-west-periwinkle/mats/bird-bamboo-the-ornamental.jpg",
-   "why": "Cobalt with pale blue scrollwork: the exact back color, dressed for the holidays.",
+   "group": "picks",
+   "name": "Midnight Jubilee",
+   "brand": "Let's Be Besties",
+   "img": "assets/albums/east-meets-west-periwinkle/mats/lets-be-besties-midnight-jubilee.jpg",
+   "why": "Navy with bright green, pink and light blue corners.",
    "retired": false,
-   "fym": "birdandbamboo.com/the-ornamental-mahjong-mat",
+   "fym": "letsbebesties.com/midnight-jubilee-mahjong-mat",
    "lowres": false,
-   "holiday": true,
+   "holiday": false,
    "partner": true,
    "px": [
-    1200,
-    1200
-   ]
+    1600,
+    1600
+   ],
+   "added": "Dec 28 2026: from the app's top 60 for this set, judged by sight",
+   "mat_racks": [
+    "Mahjong Register Admiral Navy",
+    "Bird & Bamboo Kelly Green"
+   ],
+   "mat_racks_by": "Main Dec 28 2026: the automatic pair was two near-identical racks"
   },
   {
-   "group": "holiday",
-   "name": "Ski Club Mat - Periwinkle Center",
-   "brand": "Charleston Mahjong Club",
-   "img": "assets/albums/east-meets-west-periwinkle/mats/charleston-mahjong-club-ski-club-mat-periwinkle-center.jpg",
-   "why": "Periwinkle centre in a ski toile border: the set's own color, on the slopes.",
+   "group": "picks",
+   "name": "Flirty Leopards Mat - Cobalt Blue",
+   "brand": "Bespoke Mahjong",
+   "img": "assets/albums/east-meets-west-periwinkle/mats/bespoke-mahjong-flirty-leopards-mat-cobalt-blue.jpg",
+   "why": "Cobalt with pink leopards: the back color with a wink.",
    "retired": false,
-   "fym": "www.charlestonmahjongclub.com/the-ski-club-mat-in-toile-w-matching-bag",
-   "lowres": false,
-   "holiday": true,
+   "fym": "www.bespokemahjong.com/cobalt-blue-leopard-game-mat",
+   "lowres": true,
+   "holiday": false,
    "partner": true,
    "px": [
-    1000,
-    1000
-   ]
+    640,
+    638
+   ],
+   "added": "Dec 28 2026: from the app's top 60 for this set, judged by sight"
   },
   {
-   "group": "holiday",
-   "name": "Clara",
-   "brand": "Oh My Mahjong",
-   "img": "assets/albums/east-meets-west-periwinkle/mats/oh-my-mahjong-clara.jpg",
-   "why": "Nutcracker ballet in bright blue and pink: the backs' blue with the faces' pink.",
+   "group": "picks",
+   "name": "Ocean Pop",
+   "brand": "Let's Be Besties",
+   "img": "assets/albums/east-meets-west-periwinkle/mats/lets-be-besties-ocean-pop.jpg",
+   "why": "Bright blue with a patchwork fish in the tile colors.",
    "retired": false,
-   "fym": "www.ohmymahjong.com/clara-mat-in-tube",
+   "fym": "letsbebesties.com/ocean-pop-beachymahj-artist-mahjong-mat",
    "lowres": false,
-   "holiday": true,
+   "holiday": false,
    "partner": true,
    "px": [
-    1200,
-    1197
-   ]
+    1600,
+    1600
+   ],
+   "added": "Dec 28 2026: from the app's top 60 for this set, judged by sight"
   }
  ]
 }

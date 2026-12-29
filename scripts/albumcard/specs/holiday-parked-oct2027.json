@@ -1,0 +1,232 @@
+{
+ "_note": "Tiffany Dec 28 2026: no holiday mats on new albums until October 2027. Parked here, per album.",
+ "origami-azure": [
+  {
+   "group": "holiday",
+   "name": "Winterberry",
+   "brand": "Oh My Mahjong",
+   "img": "assets/colorcards/origami/mats/oh-my-mahjong-winterberry.jpg",
+   "why": "Aqua and navy with red berries: a holiday mat already in the backs' blues.",
+   "retired": false,
+   "fym": "www.ohmymahjong.com/winterberry-mat-in-tube",
+   "lowres": false,
+   "holiday": true,
+   "mat_racks": [
+    "Bird & Bamboo Red",
+    "Middle & Main Milk Glass Scalloped Acrylic"
+   ],
+   "racks_note": "Tiffany Nov 17 10:52am",
+   "from_timber": true,
+   "partner": true
+  },
+  {
+   "group": "holiday",
+   "name": "Holiday",
+   "brand": "Bam Bird Boutique",
+   "img": "assets/colorcards/origami/mats/bam-bird-boutique-holiday-neoprene.jpg",
+   "why": "Bam Bird's own holiday mat: pale blue with greenery and red ribbon.",
+   "retired": false,
+   "fym": "www.bambirdboutique.com/holiday-neoprene-mahjong-mat",
+   "lowres": false,
+   "holiday": true,
+   "her_pick": true,
+   "photo_note": "Nov 17: Bam Bird listing image, full size, cropped to the mat",
+   "mat_racks": [
+    "Bird & Bamboo Brick Red",
+    "Bird & Bamboo Evergreen"
+   ],
+   "racks_note": "Tiffany Nov 17 10:52am",
+   "from_timber": true,
+   "partner": true
+  },
+  {
+   "group": "holiday",
+   "name": "Yuletide",
+   "brand": "Oh My Mahjong",
+   "img": "assets/colorcards/origami/mats/oh-my-mahjong-yuletide.jpg",
+   "why": "Teal ground with green plaid and red ornaments: the back color, dressed for Christmas.",
+   "retired": false,
+   "fym": "www.ohmymahjong.com/yuletide-mat-in-tube",
+   "lowres": false,
+   "holiday": true,
+   "mat_racks": [
+    "Bird & Bamboo Forest Green",
+    "Bird & Bamboo Red"
+   ],
+   "racks_note": "Tiffany Nov 17 10:52am",
+   "from_timber": true,
+   "partner": true
+  },
+  {
+   "group": "holiday",
+   "name": "Winter Jewel",
+   "brand": "Let's Be Besties",
+   "img": "assets/colorcards/origami/leftout/lets-be-besties-winter-jewel.jpg",
+   "why": "A white snowflake on teal: winter in the exact back color.",
+   "retired": false,
+   "fym": "letsbebesties.com/winter-jewel-neoprene-mahjong-mat",
+   "lowres": false,
+   "holiday": true,
+   "her_pick": true,
+   "mat_racks": [
+    "Miss Mahjong Scalloped Iridescent Opal",
+    "Bird & Bamboo Ballet Pink"
+   ],
+   "racks_note": "Tiffany Nov 17 10:52am",
+   "from_timber": true,
+   "partner": true
+  },
+  {
+   "group": "holiday",
+   "name": "Bandana – Holiday Green/Pink accents",
+   "brand": "Bam Bird Boutique",
+   "img": "assets/colorcards/origami/mats/bam-bird-boutique-bandana-holiday-green-pink-accents.jpg",
+   "why": "Bam Bird's green holiday bandana: the bam green, festive without red everywhere.",
+   "retired": false,
+   "fym": "www.bambirdboutique.com/bandana-neoprene-mahjong-mat?v=53345465237813",
+   "lowres": false,
+   "holiday": true,
+   "mat_racks": [
+    "Bird & Bamboo Forest Green",
+    "Bird & Bamboo Magenta"
+   ],
+   "racks_note": "Tiffany Nov 17 10:52am",
+   "short": "Holiday Bandana",
+   "from_timber": true,
+   "partner": true
+  }
+ ],
+ "boots-and-bubbles-blue-swirl": [
+  {
+   "group": "picks",
+   "name": "Bandana – Holiday Green/Pink accents",
+   "brand": "Bam Bird Boutique",
+   "img": "assets/albums/boots-and-bubbles-blue-swirl/mats/bam-bird-boutique-bandana-holiday-green-pink-accents.jpg",
+   "why": "Holiday: Bam Bird green bandana with pink accents.",
+   "retired": false,
+   "fym": "www.bambirdboutique.com/bandana-neoprene-mahjong-mat?v=53345465237813",
+   "lowres": false,
+   "holiday": true,
+   "partner": true,
+   "px": [
+    1196,
+    1200
+   ],
+   "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight"
+  },
+  {
+   "group": "holiday",
+   "name": "Ski Club Mat - Periwinkle Center",
+   "brand": "Charleston Mahjong Club",
+   "img": "assets/albums/boots-and-bubbles-blue-swirl/mats/charleston-mahjong-club-ski-club-mat-periwinkle-center.jpg",
+   "why": "Periwinkle centre in a ski toile border: the back color, on the slopes.",
+   "retired": false,
+   "fym": "www.charlestonmahjongclub.com/the-ski-club-mat-in-toile-w-matching-bag",
+   "lowres": false,
+   "holiday": true,
+   "partner": true,
+   "px": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "group": "holiday",
+   "name": "Winter Berry",
+   "brand": "Miss Mahjong",
+   "img": "assets/albums/boots-and-bubbles-blue-swirl/mats/miss-mahjong-winter-berry.jpg",
+   "why": "Sage green with a berry wreath: a quiet holiday green.",
+   "retired": false,
+   "fym": "missmahjong.com/winter-berry-mahjong-playing-mat",
+   "lowres": true,
+   "holiday": true,
+   "partner": true,
+   "px": [
+    640,
+    632
+   ]
+  }
+ ],
+ "east-meets-west-periwinkle": [
+  {
+   "group": "holiday",
+   "name": "Winter Jewel",
+   "brand": "Let's Be Besties",
+   "img": "assets/albums/east-meets-west-emerald/mats/let-s-be-besties-winter-jewel.jpg",
+   "why": "A jewel-tone snowflake on teal: a winter mat in cool blues and greens.",
+   "retired": false,
+   "fym": "letsbebesties.com/winter-jewel-neoprene-mahjong-mat",
+   "lowres": false,
+   "holiday": true,
+   "partner": true,
+   "px": [
+    1200,
+    1200
+   ]
+  },
+  {
+   "group": "holiday",
+   "name": "Watercolor Christmas Tree",
+   "brand": "Anders Ruff",
+   "img": "assets/albums/east-meets-west-emerald/mats/anders-ruff-watercolor-christmas-tree.jpg",
+   "why": "Lime centre with a red and green border: bright, like the faces.",
+   "retired": false,
+   "fym": "shop.andersruff.com/watercolor-christmas-tree-mahjong-mat",
+   "lowres": false,
+   "holiday": true,
+   "partner": true,
+   "px": [
+    1200,
+    1200
+   ]
+  },
+  {
+   "group": "holiday",
+   "name": "The Ornamental",
+   "brand": "Bird & Bamboo",
+   "img": "assets/albums/east-meets-west-periwinkle/mats/bird-bamboo-the-ornamental.jpg",
+   "why": "Cobalt with pale blue scrollwork: the exact back color, dressed for the holidays.",
+   "retired": false,
+   "fym": "birdandbamboo.com/the-ornamental-mahjong-mat",
+   "lowres": false,
+   "holiday": true,
+   "partner": true,
+   "px": [
+    1200,
+    1200
+   ]
+  },
+  {
+   "group": "holiday",
+   "name": "Ski Club Mat - Periwinkle Center",
+   "brand": "Charleston Mahjong Club",
+   "img": "assets/albums/east-meets-west-periwinkle/mats/charleston-mahjong-club-ski-club-mat-periwinkle-center.jpg",
+   "why": "Periwinkle centre in a ski toile border: the set's own color, on the slopes.",
+   "retired": false,
+   "fym": "www.charlestonmahjongclub.com/the-ski-club-mat-in-toile-w-matching-bag",
+   "lowres": false,
+   "holiday": true,
+   "partner": true,
+   "px": [
+    1000,
+    1000
+   ]
+  },
+  {
+   "group": "holiday",
+   "name": "Clara",
+   "brand": "Oh My Mahjong",
+   "img": "assets/albums/east-meets-west-periwinkle/mats/oh-my-mahjong-clara.jpg",
+   "why": "Nutcracker ballet in bright blue and pink: the backs' blue with the faces' pink.",
+   "retired": false,
+   "fym": "www.ohmymahjong.com/clara-mat-in-tube",
+   "lowres": false,
+   "holiday": true,
+   "partner": true,
+   "px": [
+    1200,
+    1197
+   ]
+  }
+ ]
+}

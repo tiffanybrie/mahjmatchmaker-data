@@ -275,6 +275,9 @@ finally:
 if fails:
     sys.exit('REFUSED (review page self-test):\n  ' + '\n  '.join(fails))
 print('review page self-test: PASS')
+if not any(c.get('holiday') for c in json.load(open(R + rec['cards_dir'] + '/manifest.json'))['cards']):  # Dec 28 2026: no empty Holiday tab
+    page = page.replace('<a href="#holiday">Holiday</a>', '').replace('<h2 id="holiday">Holiday matches</h2>', '<h2 id="holiday" hidden>Holiday matches</h2>')
+    page = page.replace('<p class="lede">Christmas, Hanukkah and winter-snow mats. Same controls.</p>\n  <div class="bar2">', '<div class="bar2" style="display:none">').replace('<div class="list" id="hol">', '<div class="list" id="hol" style="display:none">')
 open(os.path.join(OUT, 'index.html'), 'w').write(page)
 json.dump(FILES, open(os.path.join(OUT, 'files.json'), 'w'), indent=0)
 print(f'ALBUM REVIEW PAGE {SET}: {OUT}/index.html  ({len(cards)} cards, {len(leftout)} left out, {len(cat)} catalog mats, {len(FILES)} files)')

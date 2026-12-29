@@ -23,7 +23,7 @@
     "Bam Bird Boutique Teal Wood"
    ],
    "mat_racks": [
-    "Bird & Bamboo Harbor Blue",
+    "Bam Bird Boutique Indigo",
     "Bird & Bamboo Dark Teal"
    ],
    "why": "Bam Bird's Deco mat in deep teal with a gold line: almost the exact back color, with the gold of the crane.",
@@ -48,8 +48,8 @@
     "Bam Bird Boutique Teal Wood"
    ],
    "mat_racks": [
-    "Bird & Bamboo Cream",
-    "Bird & Bamboo Gold Metallic"
+    "My Fair Mahjong Teal",
+    "Bird & Bamboo Moss"
    ],
    "why": "White cranes on teal with a gold sun: the crane, the back color and the gold etching together.",
    "fym": "silkmahjong.com/mahjong-mat-2994012",
@@ -274,7 +274,7 @@
    ],
    "mat_racks": [
     "Bird & Bamboo Electric Blue",
-    "Bird & Bamboo Harbor Blue"
+    "Bam Bird Boutique Indigo"
    ],
    "why": "Bam Bird's blue abstract: every blue in the backs, in brushstrokes.",
    "fym": "www.bambirdboutique.com/blue-abstract-neoprene-mahjong-mat",
@@ -298,7 +298,7 @@
     "Bam Bird Boutique Teal Wood"
    ],
    "mat_racks": [
-    "Bird & Bamboo Powder Blue",
+    "Oh My Mahjong White Acrylic",
     "Bird & Bamboo Seafoam"
    ],
    "why": "Pale aqua dragons with a teal fretwork border: light and airy against the deep azure backs.",
@@ -424,7 +424,7 @@
    ],
    "mat_racks": [
     "Bird & Bamboo Mauve",
-    "Bird & Bamboo Forest Green"
+    "Miss Mahjong Jade & Brass"
    ],
    "why": "Teal and malachite green with soft cherry blossom: tonal with the backs, pretty with the lotus tile.",
    "fym": "missmahjong.com/cherry-blossom-mahjong-playing-mat-malachite",
@@ -823,7 +823,7 @@
     "Bam Bird Boutique Teal Wood"
    ],
    "mat_racks": [
-    "Bird & Bamboo Harbor Blue",
+    "Bam Bird Boutique Indigo",
     "My Fair Mahjong Teal"
    ],
    "why": "Bam Bird's Deco Dragon in Lagoon: teal on teal, tonal with the backs.",
@@ -1073,7 +1073,7 @@
     "Bam Bird Boutique Teal Wood"
    ],
    "mat_racks": [
-    "Bird & Bamboo Gold Metallic",
+    "Bird & Bamboo Dijon",
     "Bird & Bamboo Dark Teal"
    ],
    "why": "Teal and gold art deco fans in the back colour.",
@@ -1109,127 +1109,127 @@
   },
   {
    "order": 45,
-   "group": "holiday",
-   "mat": "Winterberry",
-   "brand": "Oh My Mahjong",
+   "group": "picks",
+   "mat": "Miracle",
+   "brand": "Let's Be Besties",
    "retired_mat": false,
-   "holiday": true,
+   "holiday": false,
    "partner": true,
-   "file": "origami-azure-mahjong-tiles-oh-my-mahjong-winterberry-mat.jpg",
+   "file": "origami-azure-mahjong-tiles-lets-be-besties-miracle-mat.jpg",
    "code": "10% OFF  USE CODE : MAHJMATCH",
-   "src": "assets/colorcards/origami/mats/oh-my-mahjong-winterberry.jpg",
+   "src": "assets/albums/origami-azure/mats/lets-be-besties-miracle.jpg",
    "racks": [
     "Bam Bird Boutique Walnut",
     "Bam Bird Boutique Teal Wood"
    ],
    "mat_racks": [
-    "Bird & Bamboo Red",
-    "Middle & Main Milk Glass Scalloped Acrylic"
+    "Bam Bird Boutique Indigo",
+    "Bird & Bamboo Gold Metallic"
    ],
-   "why": "Aqua and navy with red berries: a holiday mat already in the backs' blues.",
-   "fym": "www.ohmymahjong.com/winterberry-mat-in-tube",
+   "why": "Navy and gold on ivory: the gold crane line on a classic print.",
+   "fym": "letsbebesties.com/miracle-lillian-claire-designs-artist-mahjong-mat",
    "lowres": false,
-   "caption_note": "Holiday match",
+   "caption_note": null,
    "rack_notes": []
   },
   {
    "order": 46,
-   "group": "holiday",
-   "mat": "Holiday",
-   "brand": "Bam Bird Boutique",
+   "group": "picks",
+   "mat": "Coastal Aqua Marble",
+   "brand": "Anders Ruff",
    "retired_mat": false,
-   "holiday": true,
+   "holiday": false,
    "partner": true,
-   "file": "origami-azure-mahjong-tiles-bam-bird-boutique-holiday-mat.jpg",
-   "code": "10% OFF  USE CODE : MAHJMATCH",
-   "src": "assets/colorcards/origami/mats/bam-bird-boutique-holiday-neoprene.jpg",
+   "file": "origami-azure-mahjong-tiles-anders-ruff-coastal-aqua-marble-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/origami-azure/mats/anders-ruff-coastal-aqua-marble.jpg",
    "racks": [
     "Bam Bird Boutique Walnut",
     "Bam Bird Boutique Teal Wood"
    ],
    "mat_racks": [
-    "Bird & Bamboo Brick Red",
-    "Bird & Bamboo Evergreen"
+    "Bird & Bamboo Turks Blue",
+    "Mahjong Register Peacock Teal"
    ],
-   "why": "Bam Bird's own holiday mat: pale blue with greenery and red ribbon.",
-   "fym": "www.bambirdboutique.com/holiday-neoprene-mahjong-mat",
+   "why": "Aqua marble with gold veins, close to the glassy look of the backs.",
+   "fym": "shop.andersruff.com/coastal-aqua-marble-mahjong-mat",
    "lowres": false,
-   "caption_note": "Holiday match",
+   "caption_note": null,
    "rack_notes": []
   },
   {
    "order": 47,
-   "group": "holiday",
-   "mat": "Yuletide",
-   "brand": "Oh My Mahjong",
+   "group": "picks",
+   "mat": "Chain Reaction Blooms",
+   "brand": "Mahjong by SI",
    "retired_mat": false,
-   "holiday": true,
+   "holiday": false,
    "partner": true,
-   "file": "origami-azure-mahjong-tiles-oh-my-mahjong-yuletide-mat.jpg",
+   "file": "origami-azure-mahjong-tiles-mahjong-by-si-chain-reaction-blooms-mat.jpg",
    "code": "10% OFF  USE CODE : MAHJMATCH",
-   "src": "assets/colorcards/origami/mats/oh-my-mahjong-yuletide.jpg",
+   "src": "assets/albums/origami-azure/mats/mahjong-by-si-chain-reaction-blooms.jpg",
    "racks": [
     "Bam Bird Boutique Walnut",
     "Bam Bird Boutique Teal Wood"
    ],
    "mat_racks": [
-    "Bird & Bamboo Forest Green",
-    "Bird & Bamboo Red"
+    "Mahjong Register Cane Cabana",
+    "Mahjong Register Peacock Teal"
    ],
-   "why": "Teal ground with green plaid and red ornaments: the back color, dressed for Christmas.",
-   "fym": "www.ohmymahjong.com/yuletide-mat-in-tube",
+   "why": "Teal and navy with a copper center: the back color and the koi in one mat.",
+   "fym": "mahjongbysi.com/rts-261211-12",
    "lowres": false,
-   "caption_note": "Holiday match",
+   "caption_note": null,
    "rack_notes": []
   },
   {
    "order": 48,
-   "group": "holiday",
-   "mat": "Winter Jewel",
-   "brand": "Let's Be Besties",
+   "group": "picks",
+   "mat": "Rugido Azul",
+   "brand": "Mahjong by SI",
    "retired_mat": false,
-   "holiday": true,
+   "holiday": false,
    "partner": true,
-   "file": "origami-azure-mahjong-tiles-lets-be-besties-winter-jewel-mat.jpg",
+   "file": "origami-azure-mahjong-tiles-mahjong-by-si-rugido-azul-mat.jpg",
    "code": "10% OFF  USE CODE : MAHJMATCH",
-   "src": "assets/colorcards/origami/leftout/lets-be-besties-winter-jewel.jpg",
+   "src": "assets/albums/origami-azure/mats/mahjong-by-si-rugido-azul.jpg",
    "racks": [
     "Bam Bird Boutique Walnut",
     "Bam Bird Boutique Teal Wood"
    ],
    "mat_racks": [
-    "Miss Mahjong Scalloped Iridescent Opal",
-    "Bird & Bamboo Ballet Pink"
+    "Oh My Mahjong Tortoise Shell",
+    "My Fair Mahjong Macaron Blue"
    ],
-   "why": "A white snowflake on teal: winter in the exact back color.",
-   "fym": "letsbebesties.com/winter-jewel-neoprene-mahjong-mat",
+   "why": "A tiger in teal, light blue and burgundy: the tiger jokers and the plum on the faces.",
+   "fym": "mahjongbysi.com/rugido-azul-mahjong-mat",
    "lowres": false,
-   "caption_note": "Holiday match",
+   "caption_note": null,
    "rack_notes": []
   },
   {
    "order": 49,
-   "group": "holiday",
-   "mat": "Bandana – Holiday Green/Pink accents",
-   "brand": "Bam Bird Boutique",
+   "group": "picks",
+   "mat": "Emperor's Aviary",
+   "brand": "Let's Be Besties",
    "retired_mat": false,
-   "holiday": true,
+   "holiday": false,
    "partner": true,
-   "file": "origami-azure-mahjong-tiles-bam-bird-boutique-bandana-holiday-green-pink-accents-mat.jpg",
+   "file": "origami-azure-mahjong-tiles-lets-be-besties-emperors-aviary-mat.jpg",
    "code": "10% OFF  USE CODE : MAHJMATCH",
-   "src": "assets/colorcards/origami/mats/bam-bird-boutique-bandana-holiday-green-pink-accents.jpg",
+   "src": "assets/albums/origami-azure/mats/lets-be-besties-emperors-aviary.jpg",
    "racks": [
     "Bam Bird Boutique Walnut",
     "Bam Bird Boutique Teal Wood"
    ],
    "mat_racks": [
-    "Bird & Bamboo Forest Green",
-    "Bird & Bamboo Magenta"
+    "Mahjong Register Admiral Navy",
+    "Bird & Bamboo Gold Metallic"
    ],
-   "why": "Bam Bird's green holiday bandana: the bam green, festive without red everywhere.",
-   "fym": "www.bambirdboutique.com/bandana-neoprene-mahjong-mat?v=53345465237813",
+   "why": "Birds and gold branches on deep blue with a sea-glass center: the crane backs, in a mat.",
+   "fym": "letsbebesties.com/emperors-aviary-lillian-claire-designs-artist-mahjong-mat",
    "lowres": false,
-   "caption_note": "Holiday match",
+   "caption_note": null,
    "rack_notes": []
   }
  ],
