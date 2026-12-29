@@ -33,9 +33,91 @@
  "owed": [
   "[3] Tiles & Tablescapes + other groups read",
   "[4] 6 bigger mat photos",
-  "album_fym_top.py check",
-  "faces x5",
   "build_review.py + publish",
   "HQ row + hq/openReviews"
- ]
+ ],
+ "faces": {
+  "dir": "assets/tiles/faces/mod-french-blue/clean/",
+  "source": "Cut from Peace Love listing photos 4 (close-up) and 2; nothing recoloured. Dec 28 2026.",
+  "groups": [
+   {
+    "title": "Jokers",
+    "items": [
+     {
+      "key": "joker-smiley",
+      "label": "Smiley Joker"
+     },
+     {
+      "key": "joker-record",
+      "label": "Record Joker"
+     },
+     {
+      "key": "joker-mushroom",
+      "label": "Mushroom Joker"
+     },
+     {
+      "key": "joker-sunglasses",
+      "label": "Sunglasses Joker"
+     },
+     {
+      "key": "joker-checkered-heart",
+      "label": "Checkered heart Joker"
+     }
+    ]
+   },
+   {
+    "title": "Dragon + suits",
+    "items": [
+     {
+      "key": "dragon-green-martini",
+      "label": "Green dragon: a martini"
+     },
+     {
+      "key": "dot-5",
+      "label": "5 Dot"
+     },
+     {
+      "key": "crak-8",
+      "label": "8 Crak"
+     }
+    ]
+   },
+   {
+    "title": "Flowers",
+    "items": [
+     {
+      "key": "flower-red",
+      "label": "Red mod flower"
+     },
+     {
+      "key": "flower-lemon-daisy",
+      "label": "Lemon daisy"
+     }
+    ]
+   }
+  ],
+  "picks": [
+   {
+    "key": "joker-smiley",
+    "why": "The face people will know the set by."
+   },
+   {
+    "key": "joker-mushroom",
+    "why": "Red, lemon and caramel on the blue."
+   },
+   {
+    "key": "dragon-green-martini",
+    "why": "The green, with a cocktail."
+   },
+   {
+    "key": "flower-red",
+    "why": "The mod flower the matching mats repeat."
+   },
+   {
+    "key": "dot-5",
+    "why": "Pink, green, caramel and lemon on one tile."
+   }
+  ]
+ },
+ "fym_top_checked": "2026-12-28 PASS: first 60 all in the album or left out with a reason (live app 1.25.49)"
 }
