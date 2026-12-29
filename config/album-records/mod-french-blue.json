@@ -1,0 +1,41 @@
+{
+ "_about": "Album record (Album Playbook). Started Mon Dec 28 2026 by Main.",
+ "set": "mod-french-blue",
+ "name": "Mod French Blue",
+ "brand": "Peace Love Mahjong",
+ "fym_slug": "peace-love-mahjong-mod-french-blue",
+ "status": "CARDS TEST-DRAWN Dec 28 2026 8:45pm ET (33 of 39, scratch folder only). Blocked on the Tiles & Tablescapes read (needs her Chrome); then the real cards and the review page.",
+ "tile_photo": {
+  "file": "assets/tiles/album/mod-french-blue.jpg",
+  "inset": "assets/tiles/album/mod-french-blue.jpg",
+  "source": "assets/launches/peace-love-mod-french-blue/03.jpg (Peace Love listing photo 3), cropped to bams, jokers, winds and flowers; whole layout kept in mod-french-blue-full.jpg",
+  "pile_shot": false
+ },
+ "racks_draft": [
+  "Peace Love Mahjong Oak",
+  "Peace Love Mahjong Chartreuse"
+ ],
+ "racks_note": "Oak = neutral that works with every mat; Chartreuse = the lemon-lime ink. Her call.",
+ "spec": "scripts/albumcard/specs/mod-french-blue_dec28.json",
+ "leftout": {
+  "file": "scripts/albumcard/specs/mod-french-blue_leftout.json",
+  "key": "mod-french-blue"
+ },
+ "photos_needed": {
+  "Gingham - Red": "too small",
+  "MCM – Mod Geo- Blue/Orange": "too small",
+  "Lemon Stripe": "too small",
+  "Color Wave – Blue Center- Green Scallop": "too small",
+  "Bellamy Bloom": "soft",
+  "Citrus Sherbet": "soft"
+ },
+ "proposed_launch": "Jan 5 2027 (proposal only; she sets the date)",
+ "owed": [
+  "[3] Tiles & Tablescapes + other groups read",
+  "[4] 6 bigger mat photos",
+  "album_fym_top.py check",
+  "faces x5",
+  "build_review.py + publish",
+  "HQ row + hq/openReviews"
+ ]
+}

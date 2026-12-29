@@ -3533,6 +3533,68 @@
    },
    "tile": "assets/tiles/album/sunset.jpg",
    "racks_note": "Dec 20 2026 top-up: racks as on the approved Sunset + Vivienne card (Oct 21)."
+  },
+  "mod-french-blue": {
+   "name": "Mod French Blue",
+   "col": "#4f94cc",
+   "brand": "Peace Love Mahjong",
+   "sub": "French blue tiles with mod flowers, martinis and a smiley joker",
+   "backs": [
+    [
+     "FRENCH BLUE",
+     "#a9d3f4",
+     "back + whole tile"
+    ]
+   ],
+   "faces": [
+    [
+     "TOMATO RED",
+     "#e84f2a"
+    ],
+    [
+     "GREEN",
+     "#166d43"
+    ],
+    [
+     "BUBBLEGUM PINK",
+     "#f7b9d3"
+    ],
+    [
+     "LEMON LIME",
+     "#e6f17c"
+    ],
+    [
+     "CARAMEL ORANGE",
+     "#e0922b"
+    ]
+   ],
+   "racks": [
+    "Peace Love Mahjong Oak",
+    "Peace Love Mahjong Chartreuse"
+   ],
+   "rack_imgs": {
+    "Peace Love Mahjong Oak": "assets/racks/card/peace-love-mahjong-oak.png",
+    "Peace Love Mahjong Chartreuse": "assets/racks/card/peace-love-mahjong-chartreuse.png"
+   },
+   "tile": "assets/tiles/album/mod-french-blue.jpg",
+   "tag": [
+    "Smileys, records, martinis & mod flowers",
+    "in red, green, pink & lemon on French blue"
+   ],
+   "mats": [
+    "Mod Squad",
+    "French Blue Cherries",
+    "MOD Daisies"
+   ],
+   "mat_imgs": {
+    "Mod Squad": "assets/albums/mod-french-blue/mats/peace-love-mahjong-mod-squad.jpg",
+    "French Blue Cherries": "assets/albums/mod-french-blue/mats/peace-love-mahjong-french-blue-cherries.jpg",
+    "MOD Daisies": "assets/albums/mod-french-blue/mats/lets-be-besties-mod-daisies.jpg"
+   },
+   "shop": "Shop Mod French Blue · Peace Love Mahjong",
+   "shop_m": "Shop Mod French Blue · Peace Love Mahjong",
+   "racks_note": "Dec 28 2026 draft (Main): Oak (neutral, works with every mat) + Chartreuse (the lemon-lime ink). Her call.",
+   "draft": "Dec 28 2026 (Main): colours clustered from Peace Love's listing photo 3."
   }
  },
  "_note_oct19_catchup": "Oct 19 catch-up: shangri-la, lilac-soiree, preppy-soiree, spring-love, sunday-tile-set got mat_imgs/rack_imgs and were rendered with the existing style. They use 'tag' (factual). When Tiffany approves the Papaya profile_line style, add profile_line to each set and re-run build.py <key>; nothing else changes."
