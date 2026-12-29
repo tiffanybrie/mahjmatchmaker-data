@@ -3595,6 +3595,72 @@
    "shop_m": "Shop Mod French Blue · Peace Love Mahjong",
    "racks_note": "Dec 28 2026 draft (Main): Oak (neutral, works with every mat) + Chartreuse (the lemon-lime ink). Her call.",
    "draft": "Dec 28 2026 (Main): colours clustered from Peace Love's listing photo 3."
+  },
+  "mahj-pit-confetti": {
+   "name": "The Original Confetti",
+   "col": "#2342c4",
+   "brand": "Mahj Pit",
+   "sub": "Sapphire faces, rainbow confetti backs",
+   "backs": [
+    [
+     "RAINBOW CONFETTI",
+     "#c98fae",
+     "clear back full of foil confetti"
+    ],
+    [
+     "CLEAR",
+     "#e9ecef",
+     "tile body"
+    ]
+   ],
+   "faces": [
+    [
+     "SAPPHIRE",
+     "#1426a8"
+    ],
+    [
+     "YELLOW",
+     "#ecd64a"
+    ],
+    [
+     "SEA GREEN",
+     "#2aa88c"
+    ],
+    [
+     "HOT PINK",
+     "#ea6f9d"
+    ],
+    [
+     "ORANGE",
+     "#ef8a2c"
+    ],
+    [
+     "CORAL",
+     "#dc4a63"
+    ]
+   ],
+   "racks": [
+    "Miss Mahjong Iridescent Opal Scalloped",
+    "Bird & Bamboo Sunshine"
+   ],
+   "rack_imgs": {
+    "Miss Mahjong Iridescent Opal Scalloped": "assets/racks/card/miss-mahjong-scalloped-iridescent-opal.png"
+   },
+   "tile": "assets/tiles/album/mahj-pit-confetti.jpg",
+   "tag": [
+    "Sapphire faces, party on the back",
+    "rainbow confetti in clear acrylic"
+   ],
+   "mats": [
+    "Cheers",
+    "Rochelle Didn't Make It to Midnight",
+    "Confetti Pop"
+   ],
+   "mat_imgs": {},
+   "shop": "Shop The Original Confetti · Mahj Pit",
+   "shop_m": "Shop The Original Confetti · Mahj Pit",
+   "racks_note": "Dec 28 2026 draft (Main): iridescent opal (a neutral that throws color like the confetti; the drawn clear rack is not allowed on cards, Tiffany Nov 23) + sunny yellow (the dots). Her call.",
+   "draft": "Dec 28 2026 (Main): colours by sight from Mahj Pit's own listing photos."
   }
  },
  "_note_oct19_catchup": "Oct 19 catch-up: shangri-la, lilac-soiree, preppy-soiree, spring-love, sunday-tile-set got mat_imgs/rack_imgs and were rendered with the existing style. They use 'tag' (factual). When Tiffany approves the Papaya profile_line style, add profile_line to each set and re-run build.py <key>; nothing else changes."

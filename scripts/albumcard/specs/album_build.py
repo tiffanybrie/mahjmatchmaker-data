@@ -53,6 +53,7 @@ for _n in ['Peace Love Mahjong Chartreuse', 'Peace Love Mahjong Navy', 'Peace Lo
     except Exception: pass
 RLAB = {'Bird & Bamboo ' + _k: _v for _k, _v in _MP.BBL.items()}   # every rack we can draw, by its real colour
 for _n, _e in _IDX.items():
+    if isinstance(_e, dict) and 'DO NOT USE' in str(_e.get('note')): continue  # Dec 28 2026: her Nov 23 ban on the drawn clear rack (own-brand swap had offered it)
     _f = R + 'assets/racks/card/' + os.path.basename((_e.get('file') if isinstance(_e, dict) else _e) or 'x')
     if not os.path.exists(_f): continue
     _a = _np.asarray(Image.open(_f).convert('RGBA')).reshape(-1, 4); _a = _a[_a[:, 3] > 200][:, :3]

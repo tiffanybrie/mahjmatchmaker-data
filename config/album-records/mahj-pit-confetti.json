@@ -1,0 +1,43 @@
+{
+ "_about": "Album record. Started Mon Dec 28 2026 10:15pm ET by Main. Tiffany Dec 28 1:41pm: Confetti = priority album; plan something for New Year's.",
+ "set": "mahj-pit-confetti",
+ "name": "The Original Confetti",
+ "brand": "Mahj Pit",
+ "fym_slug": "mahj-pit-original-confetti-large",
+ "fym_slug_small": "mahj-pit-original-confetti-small",
+ "spec": "scripts/albumcard/specs/mahj-pit-confetti_dec28.json",
+ "leftout": {
+  "file": "scripts/albumcard/specs/mahj-pit-confetti_leftout.json",
+  "key": "mahj-pit-confetti"
+ },
+ "status": "CARDS TEST-DRAWN Dec 28 2026 10:2xpm ET (28, scratch only). Blocked on the Tiles & Tablescapes read (needs her Chrome).",
+ "stock": "Both sizes sold out, read from mahjpit.co Dec 28 2026 10:15pm ET",
+ "tile_photo": {
+  "file": "assets/tiles/album/mahj-pit-confetti.jpg",
+  "inset": "assets/tiles/album/mahj-pit-confetti.jpg",
+  "source": "Mahj Pit listing photo 1 of the small set, cropped close: faces and confetti backs",
+  "pile_shot": true
+ },
+ "racks_draft": [
+  "Miss Mahjong Iridescent Opal Scalloped",
+  "Bird & Bamboo Sunshine"
+ ],
+ "cards_dir": "assets/cards/mahj-pit-confetti",
+ "holiday": {
+  "considered": "2026-12-28",
+  "note": "No holiday mats until October 2027 (Tiffany Dec 28). New Year's party mats lead."
+ },
+ "fym_top_checked": "2026-12-28 PASS, first 60, live 1.25.50",
+ "photos_needed": {
+  "Color Splash Mat": "sharper photo",
+  "The Royal Deco": "photo without racks"
+ },
+ "owed": [
+  "[3] Tiles & Tablescapes + other groups read",
+  "tile faces x5",
+  "colour card image",
+  "cover",
+  "build_review.py + publish",
+  "HQ"
+ ]
+}
