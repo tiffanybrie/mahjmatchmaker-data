@@ -1,16 +1,16 @@
 {
  "_about": "Tiffany Dec 2 11:06pm: 'how do I know about those things? I'm blind to that.' Every recurring scheduled task that must be ON. Main's daily read (10:20am) runs list_triggers(recurring, enabled=false) and compares with this list; any listed task that is off = top line of hq/now.brain + turned back on the same turn (or ONE tap ask if the switch is refused). A task leaves this list only on Tiffany's word, with her words in 'off_on_her_word'.",
  "must_be_on": {
-  "trig_013fnfsyFeqcoUctWwEyDG6c": "Mahji Mentor group + OMM launch check (daily 1:07pm)",
-  "trig_0193Qf5oiPJGTcEDu22Lx1iD": "Partner Instagram Stories check",
-  "trig_01YNGazyoijTGxhMw8P5KBq2": "Main hand-off worker",
-  "trig_01SLudL2UJXsDgxtqYhHLsd9": "Morning Google & Revenue report",
-  "trig_0189yQbfz1hHiwzvz7vmdYQj": "Instagram engagement (paused 'this week' Nov 23 only)",
-  "trig_01CsoRu818Xd4ErZJEza9aUn": "Sales check (7 runs)",
+  "trig_01NvCeedPFcYBNowHUQBEq5r": "Mahji Mentor group + OMM launch check (daily 1:07pm)",
+  "trig_01U3VsctNsvzLxAXNxjsG3zG": "Partner Instagram Stories check",
+  "trig_017dJQg8fKHSjPKE6Xifsye6": "Main hand-off worker",
+  "trig_016FhDPmC6Cq8QqVzTJYc3tE": "Morning Google & Revenue report",
+  "trig_01DjLrq47KLEHheLaxUnCteB": "Instagram engagement (paused 'this week' Nov 23 only)",
+  "trig_012HDdSC8vHvwpijfJZNVWLv": "Sales check (7 runs)",
   "trig_01K3c61Yfq1ovhVZka4k38qD": "Brand Watch daily calendar roll",
   "trig_01TBdZPj3caRQCdJv3Bmpcvh": "HQ messages hourly",
-  "trig_01QicmGs5GPjWVhq1AB9irwQ": "Weekly SEO strategy review",
-  "trig_018wJechiBByyqYvHTqV4ek6": "Her asks watchdog (hourly at :34; Tiffany yes Dec 5 11:33pm)"
+  "trig_01CH1Fm4Q9DPaLVrRg45q6Dk": "Weekly SEO strategy review",
+  "trig_017sExjtKm3kNuosMGK98X2b": "Her asks watchdog (hourly at :34; Tiffany yes Dec 5 11:33pm)"
  },
  "off_on_her_word": {
   "trig_01GWw2snFHb96fws6iG7MTJF": "Google code report M/W/F: Nov 23 4:04pm 'should be stopped forever. We only do signed-out searches.'",
