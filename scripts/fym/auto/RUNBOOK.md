@@ -78,6 +78,10 @@ docs/status/fym-auto.json `blocked` so Main hears it.
 - builder/fym_fix_dec18/plumage_photo12526.py (Tiffany Dec 18 6:21am): the Britt Mills Plumage neoprene mat uses the correctly
   centred Plumage photo (its own crop cut the mat's left side off).
 
+- builder/fym_fix_dec29/rackrule.py (Tiffany Dec 29 3:21am): large-format tiles get 20-inch racks only; small tiles 18.5 or longer
+  (T.lg). QA: on Apres Mahj (Maison Mahj) every suggested rack is 20 inches. builder/fym_fix_dec29/photos.py (same message): flat mats and
+  tile photos that fill the circle, applied once from config/fym-photo-fixes-dec29.json.
+
 ## Nothing new
 If prep finds no candidate and no stock change: no release. Write docs/status/fym-auto.json with `"nothing new"` and stop.
 

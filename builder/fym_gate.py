@@ -2268,6 +2268,16 @@ try:
                    and (s.get('maker') in _sh180 or (T.get(s['tile']) or {}).get('bn') in _sh180))
     if _m180: F.append(f"[180] {len(_m180)} tile sets have no tile width although their brand's own racks are short: " + '; '.join(_m180))
 except Exception as _e180: F.append(f"[180] tile width check did not run: {_e180}")
+# [181] Dec 29 2026 (her 3:21am): rack length follows tile size. Every rack has a length, every visible set a size class, large = 20 in only.
+try:
+    _L181 = {'Maison Mahj', 'Miss Mahjong', 'Sunday Mahjong', 'Mahj Tile House'}
+    _nl = [k for k, r in D['racks'].items() if not r.get('hid') and not r.get('len')]
+    if _nl: F.append(f"[181] {len(_nl)} racks have no length: " + '; '.join(_nl[:5]))
+    _nc = [s['slug'] for s in D['sets'] if vis(s) and (T.get(s['tile']) or {}).get('lg') not in (0, 1)]
+    if _nc: F.append(f"[181] {len(_nc)} tile sets have no tile size class (T.lg): " + '; '.join(_nc[:5]))
+    _wr = [s['slug'] for s in D['sets'] if vis(s) and (s.get('maker') in _L181) and (T.get(s['tile']) or {}).get('lg') == 0]
+    if _wr: F.append("[181] large-format sets classed small: " + '; '.join(_wr[:5]))
+except Exception as _e181: F.append(f"[181] rack length check did not run: {_e181}")
 if F:
     print(f"FYM GATE: FAIL ({len(F)} problems)")
     for f in F: print('  ' + f)

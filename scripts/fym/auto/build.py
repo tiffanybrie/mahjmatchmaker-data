@@ -310,6 +310,10 @@ for cid, c in CAND.items():
     if L.get('ncn'): (M if c['kind'] == 'mat' else T if c['kind'] == 'tiles' else R)[key]['ncn'] = L['ncn']
     SUM['added'].append(rec)
 
+# Her Dec 29 3:21am fixes: flat mats + tile photos that fill the circle (builder/fym_fix_dec29/photos.py; applies once)
+sys.path.insert(0, REPO + 'builder'); from fym_fix_dec29 import photos as _ph29
+_ph29.apply(globals())
+
 # gate [100]: sweep mats this run did not add get their reason on config/partner-mat-sweep-ignore.json (pulled ones are re-checked every run)
 IG = jload(REPO + 'config/partner-mat-sweep-ignore.json'); ig_ch = False
 for cid, c in CAND.items():
@@ -347,7 +351,7 @@ except Exception as _e: SUM['notes'].append('New for my tiles list not updated: 
 # HER FIXES THAT RIDE THE NEXT RELEASE (each is her own words, tested by Main, idempotent; listed in RUNBOOK.md "Her fixes").
 # A fix that cannot apply never blocks the products: it prints one loud line and the release goes on without it.
 import subprocess as _sp
-for _fx in ('builder/fym_fix_dec18/tilerack12526.py', 'builder/fym_fix_dec18/badpatches12526.py', 'builder/fym_fix_dec18/plumage_photo12526.py'):
+for _fx in ('builder/fym_fix_dec18/tilerack12526.py', 'builder/fym_fix_dec18/badpatches12526.py', 'builder/fym_fix_dec18/plumage_photo12526.py', 'builder/fym_fix_dec29/rackrule.py'):
     _r = _sp.run([sys.executable, os.path.join(REPO, _fx), P], capture_output=True, text=True)
     print(('HER FIX ' + _fx + ': ' + (_r.stdout.strip() or 'ok')) if _r.returncode == 0 else ('HER FIX NOT APPLIED (tell Main): ' + _fx + ': ' + (_r.stderr.strip()[-300:] or _r.stdout.strip()[-300:])))
 
@@ -427,6 +431,15 @@ for _m in list(re.finditer(r'<script>/\*adds\d+\*/((?:window\.IMG\["[^"]+"\]="da
         _w, _h = Image.open(io.BytesIO(base64.b64decode(_u.split(',', 1)[1]))).size; put(_k, _u, _w, _h); IDX[_k][3] = 0; _moved += 1   # 0: the same loading placeholder as every other chunk photo
     if all(_k in IDX or _k not in _rest for _k in re.findall(r'window\.IMG\["([^"]+)"\]=', _m.group(1))):
         h = _rest; SUM['notes'].append(f'{re.match(r"<script>/\*(adds\d+)", _blk).group(1)}: {_moved} inline photos moved into the photo chunk')
+
+# Dec 29: full mat photos that an old release wrote inline into the page (MC["m/..."]="data:image/webp;base64,...") move into this
+# release's photo chunk as well, so index.html stays under its 1.5 MB budget (gate [179]).
+def _mc_move(m_):
+    k_ = 'mc' + hashlib.md5(m_.group(1).encode()).hexdigest()[:10]; u_ = m_.group(2)
+    w_, hh_ = Image.open(io.BytesIO(base64.b64decode(u_.split(',', 1)[1]))).size; put(k_, u_, w_, hh_)
+    SUM['notes'].append(f'inline full photo {m_.group(1)} moved into the photo chunk')
+    return 'MC["' + m_.group(1) + '"]=' + json.dumps(tok(k_, w_, hh_)) + ';'
+h = re.sub(r'MC\["(m/\d+\.webp)"\]="(data:image/webp;base64,[^"]+)";', _mc_move, h)
 
 # ---------------------------------------------------------------- 4. page: new photo chunk, MC seeds, loader, rankings base, version
 cfg, ci, ce = cfg_span(h)
