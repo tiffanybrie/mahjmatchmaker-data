@@ -162,7 +162,8 @@ for k, r in LED.items():
     hh, hd = k.split('/', 1); forced[nohost(hh)][hd.lower()] = 'new-products ledger row (first seen ' + r.get('first_seen', '')[:10] + ')'
 for x in jload(REPO + 'config/fym-pending-queue.json', {'items': []})['items']:
     t = handle_of(x.get('url', ''))
-    if t and re.search(r'pending', x.get('status', '')): forced[nohost(t[0])][t[1]] = 'FYM pending queue (added ' + x.get('added', '') + ')'
+    # Dec 30: partner watch writes 'queued (photo flags first)', which was never read
+    if t and re.search(r'pending|^queued', x.get('status', '')): forced[nohost(t[0])][t[1]] = 'FYM pending queue (added ' + x.get('added', '') + ')'
 # the partner mat sweep (gate [100]): refresh it against the live build, then every full-size partner mat live > 2 days that is not
 # in the app and not on config/partner-mat-sweep-ignore.json is forced in, whatever its launch date (the date window alone missed them)
 if '--no-sweep' not in sys.argv:
