@@ -14,7 +14,11 @@ ALIAS = {  # one name per brand (money docs use several spellings)
     'amanda toppe': 'Amanda Toppe Living', 'amanda toppe living': 'Amanda Toppe Living',
     'virora': 'Virora Mahjong', 'virora mahjong': 'Virora Mahjong',
     'amahj line': 'Amahj', 'lets be besties': "Let's Be Besties",
+    'hip hip mahjong llc': 'Hip Hip Mahjong', 'britt mills': 'Britt Mills Design',
+    'tigre de tartan': 'Tigre de Tartán', 'splash of color': 'Splash of Color Co.', "let's mahj on": "Let's Mahj-On!",
 }
+# Not a partner since Nov 21 2026 (Tiffany): left out of every comparison, past rows included.
+DROPPED = ('mahjong row',)
 def norm(n):
     n = n.split(' (')[0].strip()
     return ALIAS.get(n.lower(), n)
@@ -29,7 +33,7 @@ for f in files:
     except ValueError: continue
     agg = collections.defaultdict(lambda: [0, 0.0])
     for b in json.load(open(f)).get('brands', []):
-        if b['brand'].startswith('ShopMy: Ambassador'): continue
+        if b['brand'].startswith('ShopMy: Ambassador') or b['brand'].lower().startswith(DROPPED): continue
         k = norm(b['brand']); agg[k][0] += b.get('orders') or 0; c_ = b.get('commission'); agg[k][1] += c_ if isinstance(c_, (int, float)) else 0  # '?' = amount unknown (Nov 8 rule): counts as an order, $0 until her screenshot
     day[d] = agg
 end = dt.date.fromisoformat(a.date) if a.date else max(dt.date.fromisoformat(d) for d in day)  # last COMPLETE day
