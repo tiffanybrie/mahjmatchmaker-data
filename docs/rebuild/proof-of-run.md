@@ -1,4 +1,4 @@
-# Proof of run, 2026-12-28 23:00 UTC
+# Proof of run, 2026-12-30 11:06 UTC
 
 Q1/Q2 here = the job's output file got a commit inside its window (git history). Q3 (is it true) = manual spot check, not yet automated.
 
