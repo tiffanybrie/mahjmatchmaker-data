@@ -6,6 +6,8 @@ CDN = 'https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@'
 import sys
 SET, BRAND, KEY = sys.argv[1:4] if len(sys.argv) > 3 else ('Beaumont', 'Oh My Mahjong', 'beaumont')
 slides = ['1', '2', '3', '4', '5', '6', '6b-play-the-field', '6c-play-the-field-2', '7']
+# a long set name must be free to wrap before "yourself" or the headline is cut off on wide screens (Year of the Goat, Dec 30)
+HEAD = f'<span class="mmx-nw">{SET} yourself</span>' if len(SET) <= 10 else f'<span class="mmx-nw">{SET}</span> yourself'
 car = ''.join(f'<div class="mmx-sl"><img src="{CDN}{SHA_SOC}/assets/social/{KEY}-launch/intro-framed/{s}.jpg" data-lb="" alt="{SET} dating profile, card {n}" loading="lazy" width="1080" height="1350"></div>' for n, s in enumerate(slides, 1))
 B = f'{CDN}{SHA_BAND}/assets/albums/fym-band/{KEY}/'
 steps = [('1', 'Tiles', f'Start with {SET}.'),
@@ -65,7 +67,7 @@ html = f'''<style>
 <section class="mmx-prof" id="{KEY}-profile"><h2>Meet {SET}</h2><p class="mmx-sub">Swipe through {SET}&rsquo;s dating profile.</p>
 <div class="mmx-car">{car}</div><div class="mmx-dots">{'<i></i>' * len(slides)}</div></section>
 <section class="mmx-fym" id="find-your-match"><div class="mmx-in">
-<div class="mmx-head"><p class="mm3-kicker">Two ways to match {SET}</p><h2>Now match <span class="mmx-nw">{SET} yourself</span></h2></div>
+<div class="mmx-head"><p class="mm3-kicker">Two ways to match {SET}</p><h2>Now match {HEAD}</h2></div>
 <div class="mmx-vis"><div class="mmx-stage">
 <img class="mmx-card a" src="{B}card-a.jpg" alt="A {SET} on-the-table match card made in Find Your Mat-ch" loading="lazy" width="480" height="853">
 <img class="mmx-card b" src="{B}card-b.jpg" alt="Another {SET} match card made in Find Your Mat-ch" loading="lazy" width="480" height="853">
