@@ -49,3 +49,8 @@ So Middle + Main Mahjong is the heaviest + most affordable + also has some featu
 - The site grows from matching tool into a knowledge base (tile sizes, rack sizes, acrylic weights, starter sets, what she would buy starting today); ties to the big book idea.
 - Her framing for this guide: first racks to buy = clear (match the most); second = tortoise (match almost everything, add sophistication and complexity to the table).
 - Curious about Bespoke's highlighter pink racks (how heavy); has never earned from Bespoke.
+
+## Re-read Dec 30 5:40pm in her Chrome (store JSON, read only)
+- Virora Orange Tortoiseshell: $109 (compare-at $120), available; "elegant scalloped edges"; detachable magnetic rack + pusher; set of four with a drawstring storage bag; NO LENGTH on the page.
+- Middle & Main Hawksbill Heritage: $98, SOLD OUT; "Extended length, 20" long acrylic racks"; magnetic wall pusher; four racks; no bag listed. Scratch & Dent version $60 (was $88), sold out.
+- Mahj Tile Haus Tortoiseshell Mahjong Racks: $195, SOLD OUT; 20", extra thick acrylic, three magnets on the playing side + three to store the pusher, velvet carrying case (no lens wipe listed). Also sells Tortoiseshell Siamese Racks $210 (20", in stock).
