@@ -1,10 +1,10 @@
-# Proof of run, 2026-12-30 17:08 UTC
+# Proof of run, 2026-12-30 23:09 UTC
 
 Q1/Q2 here = the job's output file got a commit inside its window (git history). Q3 (is it true) = manual spot check, not yet automated.
 
 | job | output | last change | status |
 |---|---|---|---|
-| Daily rebuild run | docs/rebuild/STATUS.md | 7h ago | GREEN |
+| Daily rebuild run | docs/rebuild/STATUS.md | 6h ago | GREEN |
 | Live check (code pages) | docs/status/live-check.json | no history | RED (no output ever) |
 | Brand Watch to HQ | docs/status/brand-watch-hq.json | no history | RED (no output ever) |
 | Mahj watch | docs/status/mahj-watch.json | no history | RED (no output ever) |
