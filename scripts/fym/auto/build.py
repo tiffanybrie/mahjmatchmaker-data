@@ -382,7 +382,7 @@ except Exception as _e: SUM['notes'].append('New for my tiles list not updated: 
 # HER FIXES THAT RIDE THE NEXT RELEASE (each is her own words, tested by Main, idempotent; listed in RUNBOOK.md "Her fixes").
 # A fix that cannot apply never blocks the products: it prints one loud line and the release goes on without it.
 import subprocess as _sp
-for _fx in ('builder/fym_fix_dec18/tilerack12526.py', 'builder/fym_fix_dec18/badpatches12526.py', 'builder/fym_fix_dec18/plumage_photo12526.py', 'builder/fym_fix_dec29/rackrule.py'):
+for _fx in ('builder/fym_fix_dec18/tilerack12526.py', 'builder/fym_fix_dec18/badpatches12526.py', 'builder/fym_fix_dec18/plumage_photo12526.py', 'builder/fym_fix_dec29/rackrule.py', 'builder/fym_fix_dec29b/tonal.py'):
     _r = _sp.run([sys.executable, os.path.join(REPO, _fx), P], capture_output=True, text=True)
     print(('HER FIX ' + _fx + ': ' + (_r.stdout.strip() or 'ok')) if _r.returncode == 0 else ('HER FIX NOT APPLIED (tell Main): ' + _fx + ': ' + (_r.stderr.strip()[-300:] or _r.stdout.strip()[-300:])))
 

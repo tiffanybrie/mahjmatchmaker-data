@@ -82,6 +82,11 @@ docs/status/fym-auto.json `blocked` so Main hears it.
   (T.lg). QA: on Apres Mahj (Maison Mahj) every suggested rack is 20 inches. builder/fym_fix_dec29/photos.py (same message): flat mats and
   tile photos that fill the circle, applied once from config/fym-photo-fixes-dec29.json.
 
+- builder/fym_fix_dec29b/tonal.py (Tiffany Dec 29 8:39pm): Miss Darling Tortoise walls re-cut from four real backs and tone-matched to
+  Miss Mahjong's blonde tortoise racks ("the same blonde, so they have to be tonally the same"); the Aerial tile circle always fills
+  (a wide tile photo was letterboxed). QA: Luna mat + Miss Darling Tortoise in Table view, walls and racks read as one tortoise; in Aerial
+  the circle has no white band above or below.
+
 ## Nothing new
 If prep finds no candidate and no stock change: no release. Write docs/status/fym-auto.json with `"nothing new"` and stop.
 
