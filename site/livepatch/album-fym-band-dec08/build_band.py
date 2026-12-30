@@ -1,9 +1,10 @@
 """Album page add-ons (Tiffany Dec 8 2026 1:10-1:28pm): (1) the dating-profile carousel under the colour card, (2) the Find Your Mat-ch ad band.
 Fonts: NONE set here. Headings, kicker and body inherit the album page's own type (Shrikhand h2, Bitter body, .mm3-kicker, .mm3-btn).
-Usage: python3 build_band.py  -> sections.html (Beaumont). SET / BRAND / slides / assets are the only per-album inputs."""
+Usage: python3 build_band.py ["Set name" "Brand" key]  -> band-<key>.html (band only, the file to paste) + sections.html. SET / BRAND / slides / assets are the only per-album inputs."""
 SHA_SOC = 'b53c3c56661d54363c66aa0f7f4fc74aa8a5ea45'; SHA_BAND = '784737a7d704dde44732e75b0adefdaa31e1fc5f'
 CDN = 'https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@'
-SET, BRAND, KEY = 'Beaumont', 'Oh My Mahjong', 'beaumont'
+import sys
+SET, BRAND, KEY = sys.argv[1:4] if len(sys.argv) > 3 else ('Beaumont', 'Oh My Mahjong', 'beaumont')
 slides = ['1', '2', '3', '4', '5', '6', '6b-play-the-field', '6c-play-the-field-2', '7']
 car = ''.join(f'<div class="mmx-sl"><img src="{CDN}{SHA_SOC}/assets/social/{KEY}-launch/intro-framed/{s}.jpg" data-lb="" alt="{SET} dating profile, card {n}" loading="lazy" width="1080" height="1350"></div>' for n, s in enumerate(slides, 1))
 B = f'{CDN}{SHA_BAND}/assets/albums/fym-band/{KEY}/'
