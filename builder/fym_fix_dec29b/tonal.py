@@ -21,7 +21,8 @@ if CSS not in h:
     h = h.replace(a, CSS + a); out.append('circle fills')
 i = h.index('const D=') + 8; D, e = json.JSONDecoder().raw_decode(h[i:]); e += i
 B = D['tv']['backs']
-if SL in B and FN not in str(B[SL].get('p', '')):
+if os.environ.get('FYM_HOLD_DEC29C'): out.append('dec29c walls HELD for this build (waiting on her yes)')
+elif SL in B and FN not in str(B[SL].get('p', '')):
     tags = [d for d in glob.glob(os.path.dirname(os.path.abspath(p)) + '/auto*') if os.path.isdir(d)]
     pin = re.search(r'V\d+PIN/', h)
     assert len(tags) == 1 and pin, 'release folder not as expected (auto<n>/ folder, V<n>PIN/)'
