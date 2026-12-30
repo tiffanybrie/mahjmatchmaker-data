@@ -1,0 +1,41 @@
+{
+ "mode": "flip",
+ "title": "Grinch Green",
+ "count": 4,
+ "cover": "holly-jolly-green-reel-cover.jpg",
+ "cards": [
+  {
+   "img": "cards/1.jpg",
+   "n": 1,
+   "mat": "Holiday Love Red & Green",
+   "brand": "Bespoke Mahjong"
+  },
+  {
+   "img": "cards/2.jpg",
+   "n": 2,
+   "mat": "Holly Jolly Christmas",
+   "brand": "Bam! Let's Mahjong"
+  },
+  {
+   "img": "cards/3.jpg",
+   "n": 3,
+   "mat": "Very Merry Wreath",
+   "brand": "Mahjong Register"
+  },
+  {
+   "img": "cards/4.jpg",
+   "n": 4,
+   "mat": "Candy Cane Lane",
+   "brand": "Peace Love Mahjong"
+  }
+ ],
+ "fym": {
+  "mp4": "fym-green.mp4",
+  "ref_t": 0.5,
+  "search": [
+   0,
+   5
+  ]
+ },
+ "endcard": "endcard.mp4"
+}

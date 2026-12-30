@@ -87,6 +87,7 @@ def main():
         ys, xs = np.nonzero(al); art[k] = (im.crop((xs.min(), ys.min(), xs.max() + 1, ys.max() + 1)))
         m = mask(last[y0:y1], bgrow[y0:y1, None, :]); yy, xx = np.nonzero(m)
         ref[k] = dict(h=yy.max() - yy.min() + 1, cy=y0 + (yy.max() + yy.min()) / 2, n=m.sum())
+    prev = None
     for f in fr:
         im = Image.open(T + '/e/' + f).convert('RGB'); a = np.asarray(im).astype(float)
         for k, (y0, y1) in bands.items():
@@ -105,6 +106,11 @@ def main():
             ya, yb = max(yt, 0), min(yt + h, 1920); xa, xb = max(x0, 0), min(x0 + w, 1080)
             src = ea[ya - yt:yb - yt, xa - x0:xb - x0]; al = (src[..., 3:] / 255.0) * op
             a[ya:yb, xa:xb] = a[ya:yb, xa:xb] * (1 - al) + src[..., :3] * al
+        # Dec 30 2026: one frame (the line's first) was mis-measured and flashed 'Match Year of the Goat' + navy boxes at the edges in
+        # every holiday reel. Navy at the frame edge = that frame: hold the previous good frame instead.
+        edge = a[528:652, 0:30]
+        if prev is not None and ((edge[..., 2] - edge[..., 0]) > 60).mean() > .1: a = prev
+        prev = a
         Image.fromarray(a.clip(0, 255).round().astype('uint8')).save(T + '/e/' + f)
     subprocess.check_call(['ffmpeg', '-v', 'error', '-y', '-framerate', '30', '-i', T + '/e/%04d.png', '-vf', 'format=yuv420p',
                            '-c:v', 'libx264', '-preset', 'slow', '-crf', '10', o['out'] + 'endcard.mp4'])
