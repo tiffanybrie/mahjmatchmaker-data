@@ -34,11 +34,12 @@ def fit(t, font, size, tr, maxw):
 def build(slug):
     e = REG.get(slug)
     if not e: return None, [f'{slug}: not in registers/current-assets.json']
-    brand = e.get('brand'); path = e.get('reel_cover_tall')
-    if not brand or not path: return None, [f'{slug}: no brand or no reel_cover_tall in the register']
+    brand = e.get('brand'); path = e.get('reel_cover_tall') or f'assets/covers/albums/reel-tall/{slug}.jpg'   # older sets: the file is there, the register calls its bar old-style
+    if not brand: return None, [f'{slug}: no brand in the register']
     if e.get('code_applies') is False: return None, [f'{slug}: {e.get("collab") or "this set"} takes no codes: no code cover']
     if 'tigre' in brand.lower(): return None, [f'{slug}: Tigre de Tartan is never shown next to a code']
-    src = load(path)
+    try: src = load(path)
+    except Exception: return None, [f'{slug}: no reel cover file at {path}']
     if src.size != (1080, 1920): return None, [f'{slug}: cover is {src.size}, must be 1080x1920']
     a = np.asarray(src).copy(); r, g, b = (a[..., i].astype(int) for i in range(3))
     # the panel = the big flat-ish rectangle behind the title: take its colour from just inside the frame, then its box
