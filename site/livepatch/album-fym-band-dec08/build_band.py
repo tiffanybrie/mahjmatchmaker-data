@@ -1,7 +1,7 @@
 """Album page add-ons (Tiffany Dec 8 2026 1:10-1:28pm): (1) the dating-profile carousel under the colour card, (2) the Find Your Mat-ch ad band.
 Fonts: NONE set here. Headings, kicker and body inherit the album page's own type (Shrikhand h2, Bitter body, .mm3-kicker, .mm3-btn).
 Usage: python3 build_band.py ["Set name" "Brand" key]  -> band-<key>.html (band only, the file to paste) + sections.html. SET / BRAND / slides / assets are the only per-album inputs."""
-SHA_SOC = 'b53c3c56661d54363c66aa0f7f4fc74aa8a5ea45'; SHA_BAND = 'ea6b6bb6f94e0d348ec47e898a83305edcaaa004'
+SHA_SOC = 'b53c3c56661d54363c66aa0f7f4fc74aa8a5ea45'; SHA_BAND = 'e11435fe82635b69ef9c11d517ddc69f169038a9'
 CDN = 'https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@'
 import sys
 SET, BRAND, KEY = sys.argv[1:4] if len(sys.argv) > 3 else ('Beaumont', 'Oh My Mahjong', 'beaumont')
