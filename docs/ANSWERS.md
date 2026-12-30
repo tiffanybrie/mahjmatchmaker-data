@@ -2638,3 +2638,5 @@ Tiffany: tabletop room images look AI, don't want them. Use the clean flat/aeria
 - Dec 30 2:51pm (Tiffany, screenshot of the Dec 11 Year of the Goat OMM matches card): "not enough border on this graphic ... too edge to edge with a logo ... in print media that would get sliced off. You still need a little bit of a buffer ... certain things should just not have to be mentioned." Done: MARGIN rule in post_layout_check.py (5% buffer unless a true bleed); card kept as failing test case.
 
 - Dec 30 2:52pm (Tiffany, Oasis "She's been MAT-ched!" card): lower-left text should be larger since there is space, or the phone bigger; the Find Your Mat-ch sticker tilts left while the phone tilts right; "awkward formatting gaps". Done: FILL rule in post_layout_check.py (her card is the test case) + hand-designer rules in LAYOUT-RULES.md (labels tilt with their object).
+
+- Dec 30 2:56pm (Tiffany): sent the end card that DOES look right (Beaumont dating-profile carousel, "She's been MAT-ched!", cover card centred with cards fanned behind, Comment ALBUM). Saved as the layout reference (REEL-ARSENAL section I); margin rule set to 3% so it passes on layout.

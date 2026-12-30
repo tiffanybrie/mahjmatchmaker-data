@@ -9,7 +9,7 @@ Usage: post_layout_check.py <image> [...]     exit 1 on FAIL
               12 wheel colours as accents). A flat blush/cream/pink ground = the old look = FAIL.
   2 CROWDING  the picture never runs into the headline: between the text block and the image block under it there is a
               clear band of at least 2% of the height. No band = "smashed into the text" = FAIL.
-  4 MARGIN    logos, text and picture grids keep a buffer of 5% of the short side from every edge (Tiffany Dec 30 2:51pm on
+  4 MARGIN    logos, text and picture grids keep a buffer of 3% of the short side from every edge (Tiffany Dec 30 2:51pm on
               the Year of the Goat OMM card: "not enough border ... in print media that would get sliced off"). Something
               that runs right off the edge on purpose (a bleed) is fine. Test case: goat-omm-matches-dec11.jpg (must FAIL).
   5 FILL      no empty rectangle bigger than 8.5% of the card inside the margins (Tiffany Dec 30 2:52pm on the Oasis card:
@@ -26,13 +26,13 @@ for p in sys.argv[1:]:
     med = np.median(edge, 0); flat = (np.abs(edge - med).max(1) < 14).mean()
     if flat < 0.45: print(f'PASS {p}: full-bleed picture (layout rules for designed cards do not apply)'); continue
     if med.min() < 244 or med.max() - med.min() > 6: F.append(f'GROUND: flat ground is rgb{tuple(int(x) for x in med)}, not white: the old blush/pink look. Brand suite = white ground, wheel colours as accents (docs/brand/BRAND-SUITE.md)')
-    # 4 margin: nothing designed (logo, text, picture grid) inside the outer 5% unless it bleeds right off that edge on purpose
-    strong = np.abs(a - med).max(2) > 60; m = int(round(min(W, H) * .05)); e = max(2, int(min(W, H) * .004)); tight = []
+    # 4 margin: nothing designed (logo, text, picture grid) inside the outer 3% unless it bleeds right off that edge on purpose
+    strong = np.abs(a - med).max(2) > 60; m = int(round(min(W, H) * .03)); e = max(2, int(min(W, H) * .004)); tight = []
     for name, band, lip in (('left', strong[:, e:m], strong[:, :e]), ('right', strong[:, W - m:W - e], strong[:, W - e:]), ('top', strong[e:m, :], strong[:e, :]), ('bottom', strong[H - m:H - e, :], strong[H - e:, :])):
         ax = 1 if name in ('left', 'right') else 0
         rows = band.any(ax) & ~lip.any(ax)          # content in the band on lines where nothing reaches the edge itself
         if rows.mean() > .03: tight.append(f'{name} ({rows.mean():.0%} of that side)')
-    if tight: F.append(f'MARGIN: content sits inside the outer 5% ({m}px) without bleeding off: ' + ', '.join(tight) + '. Keep a buffer; in print this would be sliced off')
+    if tight: F.append(f'MARGIN: content sits inside the outer 3% ({m}px) without bleeding off: ' + ', '.join(tight) + '. Keep a buffer; in print this would be sliced off')
     # 5 fill: the largest empty rectangle inside the margins (a hole beside or under small text)
     gh, gw = 60, 48; ins = strong[m:H - m, m:W - m]; hh, ww = ins.shape
     g = np.array([[ins[r * hh // gh:(r + 1) * hh // gh, c * ww // gw:(c + 1) * ww // gw].mean() > .004 for c in range(gw)] for r in range(gh)])
