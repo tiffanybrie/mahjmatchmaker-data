@@ -2688,3 +2688,5 @@ Tiffany: tabletop room images look AI, don't want them. Use the clean flat/aeria
 - Dec 30 5:54pm (Tiffany, with link): the brand is Woodlands Mahjong Society after all ("everybody just says Woodland Mahjong"); they have a site and a 20" scalloped tortoise rack ($150, 3 colours). Asked what the problem was reaching them. Answer on file: bounced email in Nov, resend never done, and Main wrongly wrote them off as a club in Dec. Corrected in FOR-REBUILD + tortoise WORKING.md. Research + invite draft written (RESEARCH.md, INVITE-DRAFT.md); Facebook part not done (Chrome signed out of Facebook).
 
 - Dec 30 5:57pm (Tiffany): asked if Mahjong Register has a tortoise rack. Yes: Signature Acrylic Racks in Traditional, Blonde and Emerald Tortoise, 20", scalloped magnetic pusher; added to tortoise WORKING.md and the invite list.
+
+- Dec 30 6:03pm (Tiffany): Facebook signed in on the laptop. Tiles & Tablescapes read (read only) for tortoise racks; findings in docs/blog/tortoise-racks/RESEARCH.md.

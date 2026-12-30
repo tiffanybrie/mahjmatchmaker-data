@@ -35,5 +35,15 @@ Method: web searches (not her Chrome) + one article read. Facebook groups NOT do
 - Etsy makers selling 20" acrylic tortoiseshell racks around $100.
 - Bam Bird: Lucite pushers are 18.5" long, 2.3 oz each, made to fit inside their Lucite racks.
 
-## Not done
-- Facebook groups (signed out). When she signs Chrome in to Facebook: search her joined groups (not Mah Jongg, That's It!) for tortoise rack posts, read only.
+## Facebook: Tiles & Tablescapes (read only, her Chrome, Dec 30 6:05pm; search "tortoise racks")
+Two threads asking the guide's exact question. Counts are from the comments that loaded, not every comment.
+- "What tortoise racks do you recommend?" (posted Dec 29, 57 comments). Mentions: Sunday Mahjong 10, My Fair 7, Woodlands Mahjong Society 6, Whimsey and Grace 3, Luxe Mahjong 2, Royal Mahjong 2 (clear racks, swap-in tortoise pushers), Middle & Main 2, Tigre de Tartan 2, then one each: Mahj Tile Haus, Simply Mahj, Virora, Mahj Mood, Miss Mahjong, YOLO, Mac + Miller, Call for Mahjong, Oh My Mahjong, Mahj Me Up, Amore, an Amazon set.
+- "Best / favorite tortoise racks for the money???" (Jul 19, 38 comments). Mentions: My Fair 8, Sunday 6, Woodlands 4, Mahj Mood 2 ("best value"), Tigre 2, Miss Mahjong 2, one each: Mahj Tile Haus, Simply Mahj, Call for Mahjong, Royal Mahjong, an Etsy shop.
+- What people say they care about: fits big tiles (Fun Fun and Mahj Tile Haus tiles named), shelf depth and backrest height, colour (not too red, not too dark, "in between" blonde and classic), weight/"substantial", price, bag included, in stock, hinged vs magnetic, scalloped vs straight, whole rack tortoise vs tortoise pusher on a clear rack.
+- Complaint: Sunday tortoise "scratch up so easily" (commenter unsure if all tortoise racks do).
+- Unanswered asks: a blonde, NOT scalloped rack that fits Fun Fun tiles; tortoise Siamese racks with magnetic pushers (Mahj Tile Haus sells one, $210).
+- Middle & Main: "mysteriously reasonably-priced". Virora: "high quality, nice rack bag, $98.10 with a promo code".
+- Most answers are a brand name with no reason; several are affiliates dropping codes. Nobody links a comparison.
+- TAKEAWAYS: (1) Woodlands is the #3 most-named and is not in her ten. (2) Add a "fits large tiles" test column (same big tile on every rack) and a scratch note. (3) Clear rack + tortoise pusher is a real category (Bam Bird, Royal, My Fair pushers). (4) Names new to us: Whimsey and Grace, Luxe Mahjong, Royal Mahjong, Simply Mahj, Amore, Mahj Me Up.
+- Not read: Mahjong Tablescapes, Mahjong Madness and her other groups.
+
