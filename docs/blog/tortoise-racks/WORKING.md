@@ -42,3 +42,10 @@ So Middle + Main Mahjong is the heaviest + most affordable + also has some featu
 1. Kitchen scale: weigh one rack + pusher from Middle & Main, Mahjong House and Virora (and re-check any she doubts).
 2. Two phone photos per rack (11 racks incl. the Tigre oxblood as the "too upright" example): (a) straight at the END of the rack, phone resting on the table, one tile standing on the rack; (b) straight down from above with a ruler lying next to the rack. Claude measures viewing angle from (a) and exposure area from (b).
 3. The group shot of all the racks together.
+
+## Where this goes long term (Tiffany Dec 30 5:17pm, her words condensed; NOT happening soon, tortoise is the first)
+- A series of "ultimate guides" from first-hand use: tortoise racks (first), acrylic/clear racks, wood vs acrylic racks, storage bags, tile comparison side by side (her reference: the account Talk Tiles to Me, whose graphic is getting dated), tile sets under $300 / under $200 (Sweet Jojo, Yellow Mountain), tile versatility, and the mat versatility article kept updated as an ongoing one.
+- She does not want to keep paying for products: gifting or lending, asked for through a note to the partner email list ("here are our future guides").
+- The site grows from matching tool into a knowledge base (tile sizes, rack sizes, acrylic weights, starter sets, what she would buy starting today); ties to the big book idea.
+- Her framing for this guide: first racks to buy = clear (match the most); second = tortoise (match almost everything, add sophistication and complexity to the table).
+- Curious about Bespoke's highlighter pink racks (how heavy); has never earned from Bespoke.
