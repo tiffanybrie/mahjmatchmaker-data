@@ -34,3 +34,8 @@ Her words: "We're like white, clean aesthetic, colorful, Roy G. Biv. That's our 
 4. Mix the type on a cover (Playfair italic + Caprasimo + spaced Poppins caps), never one font for everything.
 5. A match card in social comes ONLY from an album that is LIVE and finished by her. Never from a draft, a review page or a record file.
 6. Any mat we feature is checked in stock on the brand's own page the same day.
+
+## HAND-DESIGNER RULES (Tiffany Dec 30 2026 2:52pm, Oasis "She's been MAT-ched!" card: "if I were hand designing this ... This is the stuff that you do all the time")
+- A label, sticker or pill attached to an object TILTS WITH THE OBJECT: same angle, same direction (the Find Your Mat-ch pill leaned left on a phone leaning right). In a builder the label is a child of the object's rotated box, never rotated on its own.
+- Text is sized to the space it has. After laying a card out, grow the text (or the picture beside it) until no empty area over 8.5% of the card is left; never leave small text sitting above a hole. Gate: FILL in scripts/checks/post_layout_check.py.
+- 5% buffer from every edge unless it is a true bleed (MARGIN); pictures never run into the headline (CROWDING).
