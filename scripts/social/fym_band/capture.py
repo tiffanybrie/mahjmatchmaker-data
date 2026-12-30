@@ -34,6 +34,8 @@ with sync_playwright() as p:
     for m, r in PAIRS:
         pick(pg, 'mat', m); pick(pg, 'racks', r)
         pg.evaluate("()=>{const s=[...document.querySelectorAll('.deck')].filter(x=>x.offsetParent)[0];window.scrollBy(0,s.getBoundingClientRect().top-52)}"); pg.wait_for_timeout(2000)
+        # ALBUM PAGES: NO DATES EVER, so the app's 'Stock checked <date>' line is hidden before the shot
+        assert pg.evaluate("()=>{let n=0;document.querySelectorAll('body *').forEach(e=>{if(!e.children.length&&/Stock checked/i.test(e.textContent)){e.style.visibility='hidden';n++}});return n}")
         shot = Image.open(io.BytesIO(pg.screenshot())).convert('RGB').resize((468, 1012), Image.LANCZOS)
         c = Image.new('RGB', (468, 1012), 'white'); c.paste(shot.crop((0, 0, 468, 944)), (0, 68)); c.paste(BAR, (0, 0)); screens.append(c)
     b.close()
