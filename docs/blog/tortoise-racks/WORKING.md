@@ -80,3 +80,10 @@ So Middle + Main Mahjong is the heaviest + most affordable + also has some featu
 - Signature Acrylic Mahjong Racks, set of 4, 20" (handle signature-collection-acrylic-mahjong-racks-set-of-4-20-luxury-tile-holders). THREE tortoise colours, all with a scalloped magnetic pusher: Traditional Tortoise (body also calls it "Tortoise Club"), Blonde Tortoise, Emerald Tortoise. Product price range $85-$155; Emerald Tortoise variant $135, available. Per-colour price/stock for Traditional and Blonde NOT read yet.
 - Publishes Tile Exposure Area: 1.70". Says thick heavyweight acrylic; no weight number.
 - Our snapshot missed it because the tortoise colours are variants inside one product. Mahjong Register is a partner: add to the invite list (7 brands).
+
+## Dec 30 6:34pm (Tiffany) corrections to the research read
+- NOT new to us: Luxe Mahjong (affiliate program costs money, she refused; ANSWERS Nov 17), Royal Mahjong Society (PARTNER, code page live; sells clear racks with tortoise pushers = invite list), Simply Mahj (a main Google competitor, ANSWERS Dec 27), Amore Mahjong (applied Oct 17, follow-up Nov 6; PROSPECTS-2026-12). Check records before calling any brand new.
+- Her grid DOES cover big-tile fit: that is the exposure-area column. The gap is that players ask by tile ("does it fit Fun Fun?"), not by inches. ADD: show it visually, the same big tile sitting on each rack, beside the measurement.
+- Blonde, not scalloped, fits Fun Fun: she thinks Sunday Mahjong blonde (straight edge), if Fun Fun tiles fit it. To confirm in the shoot.
+- Woodlands = the biggest hole, bigger than Bam Bird (she agrees).
+- Invite drafts for Mahjong Register and Woodlands pasted to her in chat 6:40pm for her yes. Invite list now: Woodlands (non-partner, affiliate ask + rack), Mahjong Register, Royal Mahjong Society, Bam Bird, Anders Ruff, Mahj Mood, Sweet Jojo, Mahj Pit, Noli June.
