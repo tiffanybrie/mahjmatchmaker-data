@@ -4,13 +4,16 @@
    racks beside it. New patch: four REAL backs from the store's all-backs photo (missmahjong.com, 3rd product photo, 1500 px),
    straightened and joined by scripts/fym/auto/back_warp.py, then tone-matched in Lab to the blonde tortoise & brass rack cut-out the
    app draws (mean L 37 a 12 b 13). File: config/fym-fix-dec29b/patch-miss-miss-darling-tortoise-dec29b.webp.
+   Dec 29 11:46pm (Tiffany, after 1.25.54): "those tiles and racks still do not match - the colors are different". dec29c: the same four
+   real backs, every pixel recoloured through the rack cut-out's own colour ramp (darkest back pixel = darkest rack colour, lightest =
+   lightest), so the wall is made of exactly the rack's colours (patch mean #725042, rack mean #725043).
 2. "why is it that the picture for Miss Mahjong's tiles has space above it and below it on the aerial view? It needs to fill that
    entire circle." `.scard .ph img{object-fit:contain}` outranked `.onmat{object-fit:cover}`, so every WIDE tile photo was letterboxed
    in the Aerial circle (any set, not only this one). One rule puts the circle back to cover.
 Idempotent. usage: tonal.py <index.html>  (the unsplit page in the release folder; the patch is copied into its auto<n>/ folder)"""
 import sys, os, re, json, glob, shutil
 p = sys.argv[1]; h = open(p, encoding='utf-8').read(); REPO = os.path.dirname(os.path.abspath(__file__)).rsplit('/builder/', 1)[0] + '/'
-SL = 'miss-miss-darling-tortoise'; FN = 'patch-miss-miss-darling-tortoise-dec29b.webp'; BK = '#775643'; out = []
+SL = 'miss-miss-darling-tortoise'; FN = 'patch-miss-miss-darling-tortoise-dec29c.webp'; BK = '#725042'; out = []
 CSS = '.scard .ph img.onmat{object-fit:cover}/*dec29b: the Aerial tile circle is always filled*/'
 if CSS not in h:
     a = '.onmat{position:absolute;'
