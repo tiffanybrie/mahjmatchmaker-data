@@ -12,8 +12,8 @@ mkdir -p "$F/site-app/$LIVEF"
 # Dec 27: gate live on the page as served (fast-load index + its c/d files), like the new build. Gating the expanded workspace copy
 # (5.9 MB) made [179] read "live 5.89 MB, new 1.55 MB", so index.html could grow past its 1.5 MB budget without ever showing as GREW.
 # Dec 28: live shipped from another session has no local c/d files: take them from the app's home branch (else the [179] baseline is not comparable)
-if [ ! -s "$F/site-app/$LIVEF/c/d/m-all.json" ]; then HB=$(python3 -c "import json;print(json.load(open('$R/config/fym-home.json'))['branch'])" 2>/dev/null || echo fym-app)
-  git -C "$R" fetch -q --depth 1 origin "$HB" 2>/dev/null && git -C "$R" archive FETCH_HEAD "site-app/$LIVEF/c/d" 2>/dev/null | tar -x -C "$F" 2>/dev/null && echo "GATE: live c/d taken from $HB"; fi
+if [ ! -s "$F/site-app/$LIVEF/c/d/m-all.json" ] || ! ls "$F/site-app/$LIVEF"/c/a*.json >/dev/null 2>&1; then HB=$(python3 -c "import json;print(json.load(open('$R/config/fym-home.json'))['branch'])" 2>/dev/null || echo fym-app)
+  git -C "$R" fetch -q --depth 1 origin "$HB" 2>/dev/null && git -C "$R" archive FETCH_HEAD "site-app/$LIVEF" 2>/dev/null | tar -x -C "$F" --exclude="site-app/$LIVEF/index.html" 2>/dev/null && echo "GATE: live release folder taken from $HB"; fi
 # Dec 28: every release folder the new build pins must be on disk (a disk cleanup deleted 27 and the gate crashed): restore missing ones from their commits
 for r in $(cat "$W/out/$NEWF/index.html" "$W/out/$NEWF"/c/d/*.json 2>/dev/null | grep -o 'mahjmatchmaker-data@[0-9a-f]\{40\}/site-app/fym-v[0-9-]*' | sort -u); do sha=${r#*@}; sha=${sha%%/*}; d=${r##*/}
   [ -d "$F/site-app/$d" ] || { git -C "$R" archive "$sha" "site-app/$d" 2>/dev/null | tar -x -C "$F" --exclude="site-app/$d/index.html" && echo "GATE: restored $d"; }; done

@@ -1279,7 +1279,7 @@ except Exception as _e: F.append(f"[100] missing partner mat check did not run: 
 try:
     _h102 = _HTML0
     if 'const VROW=' not in _h102 or _h102.count('VROW()') < 3: F.append("[102] Up close / Aerial switch is not next to the deck in both doors (VROW missing)")
-    _om = re.search(r'\.onmat\{([^}]*)\}', _h102)
+    _om = re.search(r'(?<![\w.-])\.onmat\{(position[^}]*)\}', _h102) or re.search(r'(?<![\w.-])\.onmat\{([^}]*)\}', _h102)   # Dec 29: '.scard .ph img.onmat{object-fit:cover}' (her circle fix) is not the inset rule
     if not _om or 'translate(-50%' in _om.group(1) or 'right:' not in _om.group(1): F.append("[102] Aerial tile photo is centred over the mat (must be a bottom-right inset)")
     if "matSrc(S.dmat)}\" alt=\"${esc(MN(S.dmat))} mat\" class=\"tkm\"" not in _h102: F.append("[102] start-with-a-mat side has no Aerial view (mat full, tiles inset)")
     if 'save 10% or more with code MAHJMATCH' not in _h102 or 'no discount available' not in _h102: F.append("[102] Shop by brand does not label partner (code) vs non-partner (no discount) brands")
