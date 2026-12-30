@@ -29,6 +29,12 @@ Domino Blonde (TdT) was NOT missed: found Nov 9 1:30pm, on the page since; it la
 
 # Brand watch rules (binding; read FIRST every partner-watch run; overrides the task prompt)
 
+## 0000-A. TOP-BRAND TILE SET = TELL HER THE SAME RUN; READ THE DMs (Tiffany Dec 30 2026 1:16pm, BINDING)
+"Anytime one of our like top 5 affiliates releases a tile set, I need to know about it." The Bam Bird Funky Collection was put on Brand Watch Dec 29 6:23pm and never reached her: a miss.
+- A new tile set (sneak peek, teaser, date, preorder or live) from Oh My Mahjong, Bam Bird Boutique, My Fair Mahjong, Miss Mahjong, Anders Ruff, or any brand we owe an album = the SAME RUN writes an hq/now vip item (what, when, picture, link) AND sends one push. Brand Watch alone is not telling her.
+- EVERY RUN also reads her Instagram inbox: Planoly list_inbox_conversations (workspace 019fc27c-0bef-7533-bc3f-030acc19a135, limit 40), then get_inbox_conversation for any partner or applied-to brand with a new inbound message. Launch news follows the line above; an affiliate approval or a question to her = a vip item. READ ONLY: never reply.
+- Planoly does not show Instagram GROUP chats (Bam Bird's affiliate group chat is not in the list, checked Dec 30). Never claim that chat was read.
+
 ## 000. ONE FIND = FOUR WRITES, SAME RUN, NO CHECK-IN NEEDED (Tiffany Nov 10 10:32pm: "you can know a rule, but that doesn't mean that it's going to be followed or acted upon"; the hidden Brand Watch page is her test of whether we can keep up)
 The partner watch runs on its own schedule. A find must NEVER wait for another chat's scheduled check-in. Every partner find, in the run that finds it:
 1. **Sheet**: append a row to "Brand news (live)" (section 00). This is her scoreboard: found time, posted where.
