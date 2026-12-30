@@ -20,11 +20,11 @@ html = f'''<style>
 .mmx-sl{{flex:0 0 min(78%,380px);scroll-snap-align:center}}
 .mmx-sl img{{width:100%;height:auto;display:block;border-radius:14px;box-shadow:0 2px 10px rgba(5,70,137,.12)}}
 .mmx-dots{{display:flex;gap:6px;justify-content:center;margin-top:6px}}.mmx-dots i{{width:7px;height:7px;border-radius:50%;background:#e3d6c8}}.mmx-dots i.on{{background:#c8325f}}
-.mmx-fym{{max-width:1080px;margin:48px auto 16px;padding:0 16px}}
+.mmx-fym{{max-width:1080px;margin:48px auto 16px!important;padding:0 16px}}
 .mmx-in{{display:grid;grid-template-columns:minmax(0,500px) minmax(0,1fr);gap:16px 36px;align-items:center;background:linear-gradient(160deg,#fde7ee 0%,#fbf0e6 100%);border-radius:28px;padding:40px 44px;overflow:hidden}}
 .mmx-in>*{{min-width:0}}
 .mmx-head{{grid-column:2;grid-row:1;align-self:end}}.mmx-vis{{grid-column:1;grid-row:1/3}}.mmx-copy{{grid-column:2;grid-row:2;align-self:start}}
-.mmx-head h2{{text-align:left!important;margin:0;text-wrap:balance}}
+.mmx-head h2{{text-align:left!important;margin:0;text-wrap:balance;font-size:clamp(28px,2.7vw,40px)!important;line-height:1.15!important}}
 .mmx-vis{{max-width:540px;width:100%;margin:0 auto}}
 .mmx-stage{{position:relative;aspect-ratio:1/1.06;width:100%}}
 .mmx-card{{position:absolute;width:45%;top:14%;border-radius:10px;box-shadow:0 10px 24px rgba(29,43,79,.22);display:block}}
