@@ -24,3 +24,13 @@ Tiffany, Dec 11 2026 12:01am (a graphic designer; these are the mistakes she kee
 
 ## 5. Before sending her anything
 Run the lint, then look at every frame at full size yourself. Lint failures or a visible rule break = fix first. Her review is for taste, not for these.
+
+
+## NEW SOCIAL PIECES START FROM THE BRAND SUITE (Tiffany Dec 30 2026 1:34-1:35pm, after Meet the Mat Maker round 1)
+Her words: "We're like white, clean aesthetic, colorful, Roy G. Biv. That's our vibe."
+1. Read docs/brand/BRAND-SUITE.md BEFORE drawing. White ground, rainbow accents. NOT navy + pink text.
+2. Logo = "ribbon becomes tiles" (assets/brand/lockups-dec18/main-ribbon-becomes-tiles.png); under about 700px wide use the no-tagline cut (assets/social/mat-maker/logo-main-no-tagline.png). Never the old plain wordmark.
+3. The box on a cover uses the FRETWORK corner border from our album covers (rainbow cut: assets/social/mat-maker/fretwork-frame-rainbow.png), never a plain line.
+4. Mix the type on a cover (Playfair italic + Caprasimo + spaced Poppins caps), never one font for everything.
+5. A match card in social comes ONLY from an album that is LIVE and finished by her. Never from a draft, a review page or a record file.
+6. Any mat we feature is checked in stock on the brand's own page the same day.
