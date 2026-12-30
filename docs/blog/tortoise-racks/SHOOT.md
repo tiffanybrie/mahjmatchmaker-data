@@ -1,14 +1,26 @@
 # Tortoise rack guide: shot list and reel scripts (proposed by Claude Dec 30 2026; her words where marked)
 Draft guide (private): https://claude.ai/artifact/3ErMFe2nwZtBQ32eigvbEV
 
-## One sitting, about 45 minutes, phone only
-1. GROUP SHOT, overhead: all 10 sets in a fan or a ladder, pushers on, name cards optional. Horizontal for the blog, vertical for the reel cover. This is the picture nobody has.
-2. WEIGH-IN, overhead, 3 seconds each: one rack + pusher on the kitchen scale, number in frame. All 10 (the numbers also settle the grid).
-3. COLOUR LINE-UP, overhead: racks side by side on a white mat, classic to blonde, one slow pan left to right.
-4. SIDE PROFILE, phone resting on the table at the END of each rack, one tile standing on it (this is also the viewing-angle photo). Add the Tigre oxblood as the too-upright example.
-5. TOP DOWN with a ruler beside each rack (this is also the exposure-area photo).
-6. EXTRAS: Mahj Tile Haus gift box opening; Sunday rack bag; the Middle & Main magnets from above (not visible) vs a rack where they show.
-7. FACE TO CAMERA, three lines, filmed last (see reel 1). One take each, 5 to 8 seconds.
+## One sitting, phone only (updated Dec 30 5:43pm: individual overhead shots added, her ask)
+Set up once: a plain light surface (white foam board), window light from the side, no overhead light. Keep the same spot, the same light and the same phone height for every rack, so they can be cut out and lined up later.
+
+A. EACH RACK ALONE, straight overhead ("linear ISOs"). 11 racks = 10 + the Tigre oxblood.
+   1. Rack lying flat with its pusher on, left to right across the frame, nothing else in the shot. Phone level, directly above. One frame.
+   2. Same position, ruler laid along the front of the rack. One frame. (This is the exposure-area photo.)
+   These are the pictures every graphic is built from: Claude cuts the background out and lines them up, labels them, and builds the hero and the labelled line-up in every size.
+
+B. EACH RACK FROM THE END, at table level (the viewing-angle photo). NOT an angled shot: rest the phone on the table, pointed straight at the END of the rack, one tile standing on it. One frame each.
+
+C. THE WHOLE GROUP, in one frame (try it; if it does not look good, the graphics still work from A).
+   Stack all 10 down the frame, left ends lined up, heaviest at the top, Oh My Mahjong last. Leave a gap about three racks deep after the fifth one, shoot, then close the gap and shoot again. Each one phone tall and phone wide. A hand's width of empty surface all round.
+
+D. WEIGH-IN, overhead video, 3 seconds each: one rack + pusher on the kitchen scale, number in frame. All 10.
+
+E. COLOUR PAN, overhead video: the stacked group, one slow pass top to bottom.
+
+F. EXTRAS, a few seconds each: Mahj Tile Haus gift box opening, Sunday rack bag, Virora out of its bag, Middle & Main magnets from above.
+
+G. FACE TO CAMERA, last: three lines, 5 to 8 seconds each, one take each (see reel 1). Then the voice memo.
 
 ## Reel 1, the main one (35 to 45 seconds)
 - 0-3s FACE: "I compared 10 of the most popular tortoise mahjong racks so you don't have to." (her hook to Virora, with the count)
