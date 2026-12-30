@@ -24,7 +24,8 @@ PAIRS = {'beaumont': [('Jade', 'Carrara Rack & Pusher Set'), ('Hawthorne', 'Blon
          'sadie-jane': [('Serendipity', 'Macaron Pink'), ('Heron', 'Carrara Rack & Pusher Set'), ('Vivara', 'Cornflower Blue Scalloped'),
                         ('Chantilly', 'Macaron Purple'), ('Jade', 'Peace Love Mahjong Pink')],
          'juniper': [('Lotus Cove', 'Macaron Pink'), ('Emerald Mirage', 'Carrara Rack & Pusher Set'), ('Cherry Blossom Jade', 'Peace Love Mahjong Pink'),
-                     ('Camellia', 'Cornflower Blue Scalloped'), ('Birdie Green', 'Macaron Purple')]}[SLUG]
+                     ('Flora Belle', 'Cornflower Blue Scalloped'), ('Palm Royale', 'Macaron Purple')]}[SLUG]
+ALLBRANDS = {'juniper'}
 APPSET = {'deco-indigo': 'bam-bird-boutique-deco-indigo', 'deco-lagoon': 'bam-bird-boutique-deco', 'deco-mulberry': 'bam-bird-boutique-deco-mulberry'}.get(SLUG, SLUG)
 live = json.loads(subprocess.check_output(['gh', 'api', 'repos/tiffanybrie/mahjmatchmaker-data/contents/site-app/live.json?ref=fym-site-preview', '-H', 'Accept: application/vnd.github.raw']))
 HTML = urllib.request.urlopen(live['index']).read().decode()
@@ -32,7 +33,8 @@ def app(p):
     b = p.chromium.launch(args=['--no-sandbox']); pg = b.new_context(viewport={'width': 390, 'height': 844}, device_scale_factor=3).new_page()
     pg.route('https://fym.local/**', lambda r: r.fulfill(content_type='text/html; charset=utf-8', body=HTML))
     pg.goto(f'https://fym.local/find-your-match?set={APPSET}'); pg.wait_for_timeout(10000)
-    if pg.locator('button.sameb:visible').count(): pg.locator('button.sameb').first.click(); pg.wait_for_timeout(2500)
+    # 'Same brand as my tiles' hides every other brand's mat; albums with other brands' mats (Juniper) leave it off
+    if SLUG not in ALLBRANDS and pg.locator('button.sameb:visible').count(): pg.locator('button.sameb').first.click(); pg.wait_for_timeout(2500)
     return b, pg
 def pick(pg, tab, q):
     pg.locator(f'button.r2b[data-r2open={tab}]').first.click(); pg.wait_for_timeout(1200); pg.locator(f'[data-tvtab={tab}]').first.click(); pg.wait_for_timeout(600)
