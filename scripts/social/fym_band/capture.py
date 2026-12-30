@@ -63,6 +63,8 @@ with sync_playwright() as p:
             if len(PAIRS) == 5: break
             try: pick(pg, 'mat', m)
             except AssertionError: print('skipped, not in stock in the app:', m); b.close(); b, pg = app(p); continue
+            if pg.get_by_text('close-up photo of this mat').locator('visible=true').count(): print('skipped, only a close-up photo in the app:', m); continue
+            if not pg.get_by_text(m, exact=True).locator('visible=true').count(): print('skipped, the app did not put it on the table:', m); continue
             n = len(PAIRS)
             for r in RACKS[n:] + RACKS[:n]:
                 pick(pg, 'racks', r)
@@ -71,6 +73,7 @@ with sync_playwright() as p:
         print('PAIRS', PAIRS); b.close(); b, pg = app(p)
     for m, r in PAIRS:
         pick(pg, 'mat', m); pick(pg, 'racks', r)
+        assert pg.get_by_text(m, exact=True).locator('visible=true').count(), ('the table is not showing this mat', m)
         pg.evaluate("()=>{const s=[...document.querySelectorAll('.deck')].filter(x=>x.offsetParent)[0];window.scrollBy(0,s.getBoundingClientRect().top-52)}"); pg.wait_for_timeout(2000)
         # a rack the app itself flags as too short for this tile set must never be on an album page
         assert not pg.get_by_text('Too short for this tile set').locator('visible=true').count(), ('rack too short', m, r)
