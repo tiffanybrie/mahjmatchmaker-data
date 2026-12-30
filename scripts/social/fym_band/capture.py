@@ -1,0 +1,55 @@
+#!/usr/bin/env python3
+"""Album-page Find Your Mat-ch ad: all per-album pieces from the current app. Built for Beaumont Dec 30 2026.
+usage: capture.py <set-slug>   (PAIRS below: add the album's mats + a CONTRASTING rack each; first two become the match cards unless CARDS set)
+Renders the SAME pinned build visitors get (site-app/live.json on fym-site-preview) from jsDelivr, so it does not depend on
+mahjmatchmaker.com, which answers 429 to cloud browsers. Out: assets/albums/fym-band/<slug>/{card-a,card-b,screen-poster}.jpg + screen.mp4"""
+import sys, io, json, base64, subprocess, urllib.request
+from pathlib import Path
+from PIL import Image
+from playwright.sync_api import sync_playwright
+R = Path(__file__).resolve().parents[3]; SLUG = sys.argv[1]; OUT = R / 'assets/albums/fym-band' / SLUG; OUT.mkdir(parents=True, exist_ok=True)
+PAIRS = {'beaumont': [('Jade', 'Carrara Rack & Pusher Set'), ('Hawthorne', 'Blond Tortoise Rack and Pusher Set'), ('Hampton', 'Oh My Mahjong Tortoise Shell'),
+                      ('Palomino', 'Blue Lace Agate Rack and Pusher Set'), ('Serendipity', 'Blond Tortoise Rack and Pusher Set')]}[SLUG]
+live = json.loads(subprocess.check_output(['gh', 'api', 'repos/tiffanybrie/mahjmatchmaker-data/contents/site-app/live.json?ref=fym-site-preview', '-H', 'Accept: application/vnd.github.raw']))
+HTML = urllib.request.urlopen(live['index']).read().decode()
+def app(p):
+    b = p.chromium.launch(args=['--no-sandbox']); pg = b.new_context(viewport={'width': 390, 'height': 844}, device_scale_factor=3).new_page()
+    pg.route('https://fym.local/**', lambda r: r.fulfill(content_type='text/html; charset=utf-8', body=HTML))
+    pg.goto(f'https://fym.local/find-your-match?set={SLUG}'); pg.wait_for_timeout(10000)
+    if pg.locator('button.sameb:visible').count(): pg.locator('button.sameb').first.click(); pg.wait_for_timeout(2500)
+    return b, pg
+def pick(pg, tab, q):
+    pg.locator(f'button.r2b[data-r2open={tab}]').first.click(); pg.wait_for_timeout(1200); pg.locator(f'[data-tvtab={tab}]').first.click(); pg.wait_for_timeout(600)
+    pg.locator('#tvq').fill(q); pg.wait_for_timeout(1500)
+    ids = pg.evaluate("()=>[...document.querySelectorAll('#tvpanel button.tvit')].filter(x=>x.offsetParent).map(x=>[x.dataset.tvi,x.className,x.innerText])")
+    hit = [i for i in ids if q in i[2] and 'off' not in i[1].split()]; assert hit, (q, ids[:4])
+    pg.locator(f'#tvpanel button.tvit[data-tvi="{hit[0][0]}"]').first.click(); pg.wait_for_timeout(1500)
+    if pg.locator('[data-tvclose]:visible').count(): pg.locator('[data-tvclose]:visible').first.click(); pg.wait_for_timeout(900)
+def uri(im):
+    f = io.BytesIO(); im.save(f, 'JPEG', quality=92); return 'data:image/jpeg;base64,' + base64.b64encode(f.getvalue()).decode()
+old = Image.open(R / 'assets/albums/fym-band/beaumont/screen-poster.jpg').convert('RGB'); BAR = old.crop((0, 0, 468, 68))  # the 9:41 status bar
+screens = []
+with sync_playwright() as p:
+    b, pg = app(p)
+    for m, r in PAIRS:
+        pick(pg, 'mat', m); pick(pg, 'racks', r)
+        pg.evaluate("()=>{const s=[...document.querySelectorAll('.deck')].filter(x=>x.offsetParent)[0];window.scrollBy(0,s.getBoundingClientRect().top-52)}"); pg.wait_for_timeout(2000)
+        shot = Image.open(io.BytesIO(pg.screenshot())).convert('RGB').resize((468, 1012), Image.LANCZOS)
+        c = Image.new('RGB', (468, 1012), 'white'); c.paste(shot.crop((0, 0, 468, 944)), (0, 68)); c.paste(BAR, (0, 0)); screens.append(c)
+    b.close()
+    for k, (m, r) in zip('ab', PAIRS[:2]):
+        b, pg = app(p); pick(pg, 'mat', m); pick(pg, 'racks', r); pg.locator('button.r2make:visible').first.click(); pg.wait_for_timeout(7000)
+        d = pg.evaluate("()=>{const i=[...document.querySelectorAll('img')].filter(x=>x.offsetParent&&x.naturalHeight>1200&&x.src.startsWith('data:'))[0];return i?i.src:null}"); assert d
+        Image.open(io.BytesIO(base64.b64decode(d.split(',')[1]))).convert('RGB').resize((480, 853), Image.LANCZOS).save(OUT / f'card-{k}.jpg', quality=86); b.close()
+    screens[0].save(OUT / 'screen-poster.jpg', quality=88)
+    U = [uri(s) for s in screens]; n = len(U); HOLD, SD = 1.3, 1.4
+    PG = f'''<html><head><style>*{{margin:0}}body{{width:468px;height:1012px;overflow:hidden;position:relative;background:#fff}}.s{{position:absolute;inset:0}}</style></head><body>
+{''.join(f'<img class="s" src="{u}">' for u in U)}<div id="fly" style="position:absolute;left:12px;top:129px;width:444px;height:508px;border-radius:24px;overflow:hidden;box-shadow:0 10px 24px rgba(30,20,60,.3);transform-origin:50% 120%"><img id="fi" style="position:absolute;left:-12px;top:-129px"></div>
+<script>const S=[...document.querySelectorAll('.s')],cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),eio=x=>{{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2}};
+function render(t){{t=Math.max(0,t-{HOLD});const i=Math.floor(t/{SD})%{n},fr=(t/{SD})%1,nx=(i+1)%{n},sw=eio(cl((fr-.55)/.4));S.forEach((s,j)=>s.style.display=j==(sw>0?nx:i)?'block':'none');
+const f=document.getElementById('fly');document.getElementById('fi').src=S[i].src;f.style.display=(sw>0&&sw<1)?'block':'none';f.style.transform='translateX('+sw*660+'px) rotate('+sw*20+'deg)'}}render(0)</script></body></html>'''
+    b = p.chromium.launch(args=['--no-sandbox']); pg = b.new_page(viewport={'width': 468, 'height': 1012}); pg.set_content(PG); pg.wait_for_timeout(800)
+    ff = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'image2pipe', '-framerate', '24', '-c:v', 'mjpeg', '-i', '-', '-vf', 'format=yuv420p', '-c:v', 'libx264', '-preset', 'slow', '-crf', '27', '-movflags', '+faststart', '-an', str(OUT / 'screen.mp4')], stdin=subprocess.PIPE)
+    for f in range(round((HOLD + SD * n) * 24)): pg.evaluate('t=>render(t)', f / 24); ff.stdin.write(pg.screenshot(type='jpeg', quality=93))
+    ff.stdin.close(); assert ff.wait() == 0; b.close()
+print('ok', live['version'], (OUT / 'screen.mp4').stat().st_size)
