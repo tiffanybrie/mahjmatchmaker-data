@@ -26,8 +26,11 @@ PAIRS = {'beaumont': [('Jade', 'Carrara Rack & Pusher Set'), ('Hawthorne', 'Blon
          'juniper': [('Lotus Cove', 'Macaron Pink'), ('Emerald Mirage', 'Carrara Rack & Pusher Set'), ('Cherry Blossom Jade', 'Peace Love Mahjong Pink'),
                      ('Flora Belle', 'Cornflower Blue Scalloped'), ('Palm Royale', 'Macaron Purple')],
          'brownstone-bloom': [('Scarlett', 'Macaron Purple'), ('Walk in the Park', 'Cornflower Blue Scalloped'), ('Autumn Saffron', 'Macaron Pink'),
-                              ('Burgundy Grove', 'Peace Love Mahjong Pink'), ('Moss Grove', 'Macaron Pink')]}[SLUG]
-ALLBRANDS = {'juniper', 'brownstone-bloom'}
+                              ('Burgundy Grove', 'Peace Love Mahjong Pink'), ('Moss Grove', 'Macaron Pink')]}.get(SLUG)
+MATS = sys.argv[2].split(';') if len(sys.argv) > 2 else None
+assert PAIRS or MATS, 'add PAIRS or pass "Mat;Mat;..." from the album page'
+RACKS = ['Macaron Pink', 'Cornflower Blue Scalloped', 'Macaron Purple', 'Peace Love Mahjong Pink', 'Carrara Rack & Pusher Set']
+ALLBRANDS = {'juniper', 'brownstone-bloom', 'papaya-spritz', 'sunday-tile-set', 'coquette', 'seabreeze', 'talulah'}
 APPSET = {'deco-indigo': 'bam-bird-boutique-deco-indigo', 'deco-lagoon': 'bam-bird-boutique-deco', 'deco-mulberry': 'bam-bird-boutique-deco-mulberry'}.get(SLUG, SLUG)
 live = json.loads(subprocess.check_output(['gh', 'api', 'repos/tiffanybrie/mahjmatchmaker-data/contents/site-app/live.json?ref=fym-site-preview', '-H', 'Accept: application/vnd.github.raw']))
 HTML = urllib.request.urlopen(live['index']).read().decode()
@@ -42,7 +45,10 @@ def pick(pg, tab, q):
     pg.locator(f'button.r2b[data-r2open={tab}]').first.click(); pg.wait_for_timeout(1200); pg.locator(f'[data-tvtab={tab}]').first.click(); pg.wait_for_timeout(600)
     pg.locator('#tvq').fill(q); pg.wait_for_timeout(1500)
     ids = pg.evaluate("()=>[...document.querySelectorAll('#tvpanel button.tvit')].filter(x=>x.offsetParent).map(x=>[x.dataset.tvi,x.className,x.innerText])")
-    hit = [i for i in ids if q in i[2] and 'off' not in i[1].split()]; assert hit, (q, ids[:4])
+    hit = [i for i in ids if q in i[2] and 'off' not in i[1].split()]
+    if tab == 'mat':  # the exact mat name, and never a sold-out one ('Jade' must not pick 'Cherry Blossom Jade')
+        hit = [i for i in hit if q in [l.strip() for l in i[2].split('\n')] and 'Sold out' not in i[2]]
+    assert hit, (q, ids[:4])
     pg.locator(f'#tvpanel button.tvit[data-tvi="{hit[0][0]}"]').first.click(); pg.wait_for_timeout(1500)
     if pg.locator('[data-tvclose]:visible').count(): pg.locator('[data-tvclose]:visible').first.click(); pg.wait_for_timeout(900)
 def uri(im):
@@ -51,6 +57,18 @@ old = Image.open(R / 'assets/albums/fym-band/beaumont/screen-poster.jpg').conver
 screens = []
 with sync_playwright() as p:
     b, pg = app(p)
+    if not PAIRS:  # album mats in page order, first five in stock, each with a rack the app does not call too short
+        PAIRS = []
+        for m in MATS:
+            if len(PAIRS) == 5: break
+            try: pick(pg, 'mat', m)
+            except AssertionError: print('skipped, not in stock in the app:', m); b.close(); b, pg = app(p); continue
+            n = len(PAIRS)
+            for r in RACKS[n:] + RACKS[:n]:
+                pick(pg, 'racks', r)
+                if not pg.get_by_text('Too short for this tile set').locator('visible=true').count(): PAIRS.append((m, r)); break
+        assert len(PAIRS) >= 3, PAIRS
+        print('PAIRS', PAIRS); b.close(); b, pg = app(p)
     for m, r in PAIRS:
         pick(pg, 'mat', m); pick(pg, 'racks', r)
         pg.evaluate("()=>{const s=[...document.querySelectorAll('.deck')].filter(x=>x.offsetParent)[0];window.scrollBy(0,s.getBoundingClientRect().top-52)}"); pg.wait_for_timeout(2000)
