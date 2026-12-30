@@ -23,7 +23,9 @@ MIN = 25.0
 if '--min-seconds' in a: i = a.index('--min-seconds'); MIN = float(a[i + 1]); del a[i:i + 2]
 if not a: print(__doc__); sys.exit(2)
 F = a[0]; W, H = 540, 960
-pr = json.loads(subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=width,height,r_frame_rate,nb_frames:format=duration', '-of', 'json', F], capture_output=True, text=True).stdout)
+pr = json.loads(subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=width,height,r_frame_rate,nb_frames:format=duration', '-of', 'json', F], capture_output=True, text=True).stdout or '{}')
+if not pr.get('streams'):
+    print(json.dumps({'file': F, 'pass': False, 'fails': ['NOT READ: the file is missing or is not a video'], 'notes': []}) if J else f'FAIL  {F}: missing or not a video'); sys.exit(1)
 st = pr['streams'][0]; fps = eval(st['r_frame_rate']); dur = float(pr['format']['duration']); fails = []; notes = []
 if (st['width'], st['height']) != (1080, 1920): fails.append(f"SIZE: {st['width']}x{st['height']}, must be 1080x1920")
 if abs(fps - 30) > 0.01: fails.append(f'SIZE: {fps:.2f} fps, must be 30')
