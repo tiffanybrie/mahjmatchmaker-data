@@ -2690,3 +2690,5 @@ Tiffany: tabletop room images look AI, don't want them. Use the clean flat/aeria
 - Dec 30 5:57pm (Tiffany): asked if Mahjong Register has a tortoise rack. Yes: Signature Acrylic Racks in Traditional, Blonde and Emerald Tortoise, 20", scalloped magnetic pusher; added to tortoise WORKING.md and the invite list.
 
 - Dec 30 6:03pm (Tiffany): Facebook signed in on the laptop. Tiles & Tablescapes read (read only) for tortoise racks; findings in docs/blog/tortoise-racks/RESEARCH.md.
+
+- Dec 30 6:24pm (Tiffany, screenshot of HQ Albums): "I don't think this fits the priority order does it?" Correct: rows were from Dec 28, Blue Swirl sat above Azure, Mod French Blue (due Jan 4) was sixth, Happy Hour (hard Jan 13) and Funky (Jan 15) were missing. hq/albums rows rewritten in promise-date order; Playing for Keeps + Charmille added to February. GAP: Happy Hour, Funky, Mod French Blue, Charmille, Playing for Keeps have no row in docs/rebuild/ledger-albums; add them. RULE TO BUILD: Albums rows and hq/home promises must come from one list so they cannot disagree.
