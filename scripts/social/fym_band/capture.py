@@ -31,7 +31,7 @@ MATS = sys.argv[2].split(';') if len(sys.argv) > 2 else None
 assert PAIRS or MATS, 'add PAIRS or pass "Mat;Mat;..." from the album page'
 RACKS = ['Macaron Pink', 'Cornflower Blue Scalloped', 'Macaron Purple', 'Peace Love Mahjong Pink', 'Carrara Rack & Pusher Set']
 ALLBRANDS = {'juniper', 'brownstone-bloom', 'papaya-spritz', 'sunday-tile-set', 'coquette', 'seabreeze', 'talulah'}
-APPSET = {'deco-indigo': 'bam-bird-boutique-deco-indigo', 'deco-lagoon': 'bam-bird-boutique-deco', 'deco-mulberry': 'bam-bird-boutique-deco-mulberry'}.get(SLUG, SLUG)
+APPSET = {'sunday-tile-set': 'sunday-mahjong-sunday', 'deco-indigo': 'bam-bird-boutique-deco-indigo', 'deco-lagoon': 'bam-bird-boutique-deco', 'deco-mulberry': 'bam-bird-boutique-deco-mulberry'}.get(SLUG, SLUG)
 live = json.loads(subprocess.check_output(['gh', 'api', 'repos/tiffanybrie/mahjmatchmaker-data/contents/site-app/live.json?ref=fym-site-preview', '-H', 'Accept: application/vnd.github.raw']))
 HTML = urllib.request.urlopen(live['index']).read().decode()
 def app(p):
