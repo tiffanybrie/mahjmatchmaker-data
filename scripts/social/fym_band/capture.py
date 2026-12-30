@@ -9,7 +9,10 @@ from PIL import Image
 from playwright.sync_api import sync_playwright
 R = Path(__file__).resolve().parents[3]; SLUG = sys.argv[1]; OUT = R / 'assets/albums/fym-band' / SLUG; OUT.mkdir(parents=True, exist_ok=True)
 PAIRS = {'beaumont': [('Jade', 'Carrara Rack & Pusher Set'), ('Hawthorne', 'Blond Tortoise Rack and Pusher Set'), ('Hampton', 'Oh My Mahjong Tortoise Shell'),
-                      ('Palomino', 'Blue Lace Agate Rack and Pusher Set'), ('Serendipity', 'Blond Tortoise Rack and Pusher Set')]}[SLUG]
+                      ('Palomino', 'Blue Lace Agate Rack and Pusher Set'), ('Serendipity', 'Blond Tortoise Rack and Pusher Set')],
+         # Year of the Goat: the round-3 pairs from Dec 10 (album mats only, contrasting racks; the Goat mat keeps her own lilac pick)
+         'year-of-the-goat': [('Year of the Goat', 'Macaron Purple'), ('Anastasia', 'Cornflower Blue Scalloped'), ('Flor de Oro', 'Macaron Pink'),
+                              ('Chantilly', 'Macaron Purple'), ('Jade', 'Peace Love Mahjong Pink')]}[SLUG]
 live = json.loads(subprocess.check_output(['gh', 'api', 'repos/tiffanybrie/mahjmatchmaker-data/contents/site-app/live.json?ref=fym-site-preview', '-H', 'Accept: application/vnd.github.raw']))
 HTML = urllib.request.urlopen(live['index']).read().decode()
 def app(p):
