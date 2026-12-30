@@ -41,7 +41,8 @@ if __name__ == '__main__':
     tv = json.load(open(sys.argv[1])); tv = tv if 'ro' in tv else tv['tv']
     hdd = sys.argv[2]; H = json.load(open(hdd + '/index.json'))['r']
     od = R + 'builder/fym_fix_dec30/racks/'; os.makedirs(od, exist_ok=True)
-    man = {}; cache = {}
+    mf = R + 'config/fym-rack-sharp-dec30.json'
+    man = json.load(open(mf)) if os.path.exists(mf) else {}; cache = {}
     for k, v in tv['ro'].items():
         if not k.startswith('bb:') or k not in H: continue
         m = re.search(r'width=%27(\d+)', v)
