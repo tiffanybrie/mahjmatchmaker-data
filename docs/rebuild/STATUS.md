@@ -102,3 +102,4 @@
 - 2026-12-29T01:44Z sweep: Chrome two-browser stall caught (IG, Google, indexing missed) -> hq/now ten + Main; brand watch to HQ 31h; partner tile backlog (my lane); FYM destination plan + ROUND 12 to Main
 - 2026-12-29T14:31Z sweep: approval search 0; Brand Watch to HQ 44h (Main's lane, OVERDUE logged by Main 00:04); partner tile backlog (rebuild lane: OMM Sorbet revive, Miss/My Fair/Bam Bird gaps next release); Chrome fixed by Main 11:05pm
 - 2026-12-29T18:36Z sweep: red 1 of 10 (partner gaps; OMM Sorbet fix + Mahjong Row/Mahjong Co. code strip in build.py 18cced2f7, ship tonight); Sunday Blues reformat started (gate: 5 fails)
+- 2026-12-30T01:36Z sweep: red 1 of 10 (partner gaps; fixes ship tonight); Main's 3 Dec 28 indexing requests were her attended ask (logged); Sunday Blues helper waiting on a permission prompt

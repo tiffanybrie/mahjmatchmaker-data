@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29 18:33Z",
+ "generated": "2026-12-30 01:33Z",
  "hub_status": 200,
  "rows": [
   {
@@ -620,18 +620,36 @@
    "route": "see link-routes.json (not joined yet)"
   },
   {
+   "brand": "Noli June",
+   "page": "/noli-june-discount-code",
+   "page_live_200": true,
+   "code_named_on_page": true,
+   "verified_line": "December 9, 2026",
+   "faq_verified": "December 9, 2026",
+   "verified_spots_agree": true,
+   "dates_seen_in_text": [
+    "December 9, 2026"
+   ],
+   "dateModified": [
+    "2026-12-09"
+   ],
+   "verified_present": true,
+   "last_payout_row": "none on record",
+   "route": "see link-routes.json (not joined yet)"
+  },
+  {
    "brand": "Oh My Mahjong",
    "page": "/oh-my-mahjong-discount-code",
    "page_live_200": true,
    "code_named_on_page": true,
-   "verified_line": "December 27, 2026",
-   "faq_verified": "December 27, 2026",
+   "verified_line": "December 29, 2026",
+   "faq_verified": "December 29, 2026",
    "verified_spots_agree": true,
    "dates_seen_in_text": [
-    "December 27, 2026"
+    "December 29, 2026"
    ],
    "dateModified": [
-    "2026-12-27"
+    "2026-12-29"
    ],
    "verified_present": true,
    "last_payout_row": "2026-12-10",
@@ -656,24 +674,6 @@
    "route": "see link-routes.json (not joined yet)"
   },
   {
-   "brand": "Royal Mahjong Society",
-   "page": "/royal-mahjong-society-discount-code",
-   "page_live_200": true,
-   "code_named_on_page": true,
-   "verified_line": "December 8, 2026",
-   "faq_verified": "December 8, 2026",
-   "verified_spots_agree": true,
-   "dates_seen_in_text": [
-    "December 8, 2026"
-   ],
-   "dateModified": [
-    "2026-12-08"
-   ],
-   "verified_present": true,
-   "last_payout_row": "none on record",
-   "route": "see link-routes.json (not joined yet)"
-  },
-  {
    "brand": "Soiree All Day",
    "page": "/soiree-all-day-discount-code",
    "page_live_200": true,
@@ -689,26 +689,6 @@
    ],
    "verified_present": true,
    "last_payout_row": "none on record",
-   "route": "see link-routes.json (not joined yet)"
-  },
-  {
-   "brand": "Splash Of Color",
-   "page": "/splash-of-color-discount-code",
-   "page_live_200": true,
-   "code_named_on_page": true,
-   "verified_line": "December 7, 2026",
-   "faq_verified": "Dec 7, 2026",
-   "verified_spots_agree": true,
-   "dates_seen_in_text": [
-    "Dec 7, 2026",
-    "December 7, 2026",
-    "November 17, 2026"
-   ],
-   "dateModified": [
-    "2026-12-07"
-   ],
-   "verified_present": true,
-   "last_payout_row": "2026-12-06",
    "route": "see link-routes.json (not joined yet)"
   },
   {
@@ -859,21 +839,41 @@
    "route": "see link-routes.json (not joined yet)"
   },
   {
-   "brand": "Noli June",
-   "page": "/noli-june-discount-code",
+   "brand": "Royal Mahjong Society",
+   "page": "/royal-mahjong-society-discount-code",
    "page_live_200": true,
    "code_named_on_page": true,
-   "verified_line": "December 9, 2026",
-   "faq_verified": "December 9, 2026",
+   "verified_line": "December 8, 2026",
+   "faq_verified": "December 8, 2026",
    "verified_spots_agree": true,
    "dates_seen_in_text": [
-    "December 9, 2026"
+    "December 8, 2026"
    ],
    "dateModified": [
-    "2026-12-09"
+    "2026-12-08"
    ],
    "verified_present": true,
    "last_payout_row": "none on record",
+   "route": "see link-routes.json (not joined yet)"
+  },
+  {
+   "brand": "Splash Of Color",
+   "page": "/splash-of-color-discount-code",
+   "page_live_200": true,
+   "code_named_on_page": true,
+   "verified_line": "December 7, 2026",
+   "faq_verified": "Dec 7, 2026",
+   "verified_spots_agree": true,
+   "dates_seen_in_text": [
+    "Dec 7, 2026",
+    "December 7, 2026",
+    "November 17, 2026"
+   ],
+   "dateModified": [
+    "2026-12-07"
+   ],
+   "verified_present": true,
+   "last_payout_row": "2026-12-06",
    "route": "see link-routes.json (not joined yet)"
   },
   {
