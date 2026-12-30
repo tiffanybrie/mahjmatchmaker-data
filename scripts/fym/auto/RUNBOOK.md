@@ -87,6 +87,10 @@ docs/status/fym-auto.json `blocked` so Main hears it.
   (a wide tile photo was letterboxed). QA: Luna mat + Miss Darling Tortoise in Table view, walls and racks read as one tortoise; in Aerial
   the circle has no white band above or below.
 
+- builder/fym_fix_dec30/sharp.py (Tiffany Dec 29 8:43pm: blurry saved match card): 87 Bird & Bamboo Table view rack drawings at
+  1500px, cut from the store's own 1000px images. It runs inside build.py, after the photo fixes. QA: save a match card in Table view
+  with a Bird & Bamboo rack (e.g. Almond, Dark Blue); rack edges and peg holes are crisp and the colour matches the rack photo.
+
 ## Nothing new
 If prep finds no candidate and no stock change: no release. Write docs/status/fym-auto.json with `"nothing new"` and stop.
 

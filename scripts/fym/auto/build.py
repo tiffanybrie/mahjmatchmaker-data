@@ -344,6 +344,10 @@ for cid, c in CAND.items():
 # Her Dec 29 3:21am fixes: flat mats + tile photos that fill the circle (builder/fym_fix_dec29/photos.py; applies once)
 sys.path.insert(0, REPO + 'builder'); from fym_fix_dec29 import photos as _ph29
 _ph29.apply(globals())
+# Her Dec 29 8:43pm fix: sharp rack drawings for the saved match card (builder/fym_fix_dec30/sharp.py; applies once). Never blocks a release.
+try:
+    from fym_fix_dec30 import sharp as _sh30; _sh30.apply(globals())
+except Exception as _e: print('HER FIX NOT APPLIED (tell Main): builder/fym_fix_dec30/sharp.py:', str(_e)[:300])
 
 # gate [100]: sweep mats this run did not add get their reason on config/partner-mat-sweep-ignore.json (pulled ones are re-checked every run)
 IG = jload(REPO + 'config/partner-mat-sweep-ignore.json'); ig_ch = False
