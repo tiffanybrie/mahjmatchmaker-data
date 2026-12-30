@@ -29,6 +29,6 @@ page = f'''<html><body style="margin:0;background:#f0f2f5;font-family:Helvetica,
 <div style="padding:8px 16px;color:#65676b;font-size:13px;border-top:1px solid #ddd;margin-top:8px">👍 Like &nbsp;&nbsp; 💬 Comment &nbsp;&nbsp; ↗ Share</div></div></body></html>'''
 open('/tmp/_gp.html', 'w').write(page)
 with sync_playwright() as p:
-    b = p.chromium.launch(executable_path='/usr/bin/google-chrome'); pg = b.new_page(viewport={'width': 640, 'height': 800}, device_scale_factor=2)
+    b = p.chromium.launch(**({'executable_path': '/usr/bin/google-chrome'} if os.path.exists('/usr/bin/google-chrome') else {})); pg = b.new_page(viewport={'width': 640, 'height': 800}, device_scale_factor=2)
     pg.goto('file:///tmp/_gp.html'); pg.wait_for_timeout(800)
     pg.screenshot(path=R + f'docs/social/group-post-{d}-preview.png', full_page=True); b.close()
