@@ -1,0 +1,41 @@
+{
+ "set": "oasis",
+ "scenes": {
+  "open": [
+   0.0,
+   2.6
+  ],
+  "ph0": [
+   2.6,
+   6.6
+  ],
+  "ph1": [
+   6.6,
+   10.6
+  ],
+  "match": [
+   10.6,
+   34.9
+  ],
+  "cta": [
+   34.9,
+   38.7
+  ]
+ },
+ "body_s": 38.699999999999996,
+ "pages": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "cover": "assets/covers/albums/00-oasis-mahjong-tiles-cover.jpg",
+ "reel_cover_tall": "assets/social/oasis-launch/reel/cover.jpg",
+ "end_button": "Shop now &middot; use code MAHJMATCH",
+ "template": "scripts/social/reels/album_reel.py (= goat_r2/reel_v10_2.py)"
+}

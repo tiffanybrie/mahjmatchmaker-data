@@ -1,0 +1,75 @@
+{
+ "set": "oasis",
+ "register": {
+  "cover": "assets/covers/albums/00-oasis-mahjong-tiles-cover.jpg",
+  "reel_cover_tall": "assets/social/oasis-launch/reel/cover.jpg",
+  "card_style": "current",
+  "brand": "Oh My Mahjong",
+  "code_applies": true
+ },
+ "cards": [
+  {
+   "card": 1,
+   "style": "current",
+   "template": "current-find-your-match.png",
+   "score": 0.998,
+   "url": "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@c6a4e1429c084c359ad795285026e9a44f932082/assets/cards/oasis/oasis-mahjong-tiles-britt-mills-rosalie-mat.jpg"
+  },
+  {
+   "card": 2,
+   "style": "current",
+   "template": "current-find-your-match.png",
+   "score": 0.998,
+   "url": "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@c6a4e1429c084c359ad795285026e9a44f932082/assets/cards/oasis/oasis-mahjong-tiles-britt-mills-reba-mat.jpg"
+  },
+  {
+   "card": 3,
+   "style": "current",
+   "template": "current-find-your-match.png",
+   "score": 0.998,
+   "url": "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@c6a4e1429c084c359ad795285026e9a44f932082/assets/cards/oasis/oasis-mahjong-tiles-bird-and-bamboo-the-dahlia-mat.jpg"
+  },
+  {
+   "card": 4,
+   "style": "current",
+   "template": "current-find-your-match.png",
+   "score": 0.998,
+   "url": "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@c6a4e1429c084c359ad795285026e9a44f932082/assets/cards/oasis/oasis-mahjong-tiles-wren-mats-year-of-the-snake-mat.jpg"
+  },
+  {
+   "card": 5,
+   "style": "current",
+   "template": "current-find-your-match.png",
+   "score": 0.998,
+   "url": "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@c6a4e1429c084c359ad795285026e9a44f932082/assets/cards/oasis/oasis-mahjong-tiles-britt-mills-wren-mat.jpg"
+  },
+  {
+   "card": 6,
+   "style": "current",
+   "template": "current-find-your-match.png",
+   "score": 0.998,
+   "url": "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@c6a4e1429c084c359ad795285026e9a44f932082/assets/cards/oasis/oasis-mahjong-tiles-mahj-and-moon-pastel-garden-landscape-mat.jpg"
+  },
+  {
+   "card": 7,
+   "style": "current",
+   "template": "current-find-your-match.png",
+   "score": 0.998,
+   "url": "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@c6a4e1429c084c359ad795285026e9a44f932082/assets/cards/oasis/oasis-mahjong-tiles-soir-e-all-day-petal-party-mat.jpg"
+  },
+  {
+   "card": 8,
+   "style": "current",
+   "template": "current-find-your-match.png",
+   "score": 0.998,
+   "url": "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@c6a4e1429c084c359ad795285026e9a44f932082/assets/cards/oasis/oasis-mahjong-tiles-oh-my-mahjong-serengeti-mat.jpg"
+  },
+  {
+   "card": 9,
+   "style": "current",
+   "template": "current-find-your-match.png",
+   "score": 0.998,
+   "url": "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@c6a4e1429c084c359ad795285026e9a44f932082/assets/cards/oasis/oasis-mahjong-tiles-oh-my-mahjong-lotus-cove-mat.jpg"
+  }
+ ]
+}
