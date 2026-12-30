@@ -39,7 +39,7 @@ def app(p):
     pg.route('https://fym.local/**', lambda r: r.fulfill(content_type='text/html; charset=utf-8', body=HTML))
     pg.goto(f'https://fym.local/find-your-match?set={APPSET}'); pg.wait_for_timeout(10000)
     # 'Same brand as my tiles' hides every other brand's mat; albums with other brands' mats (Juniper) leave it off
-    if SLUG not in ALLBRANDS and pg.locator('button.sameb:visible').count(): pg.locator('button.sameb').first.click(); pg.wait_for_timeout(2500)
+    if SLUG not in ALLBRANDS and not MATS and pg.locator('button.sameb:visible').count(): pg.locator('button.sameb').first.click(); pg.wait_for_timeout(2500)
     return b, pg
 def pick(pg, tab, q):
     pg.locator(f'button.r2b[data-r2open={tab}]').first.click(); pg.wait_for_timeout(1200); pg.locator(f'[data-tvtab={tab}]').first.click(); pg.wait_for_timeout(600)
