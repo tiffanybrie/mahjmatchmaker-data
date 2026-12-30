@@ -1,6 +1,6 @@
 {
-"_about": "FYM stock check (In stock only filter). Written by scripts/fym/auto (store read from the cloud, 2026-12-28).",
-"checked": "2026-12-28",
+"_about": "FYM stock check (In stock only filter). Written by scripts/fym/auto (store read from the cloud, 2026-12-29).",
+"checked": "2026-12-29",
 "items": {
 "m:alb2:bespoke-mahjong-cranes-and-clouds": {
 "in": true,
@@ -6619,7 +6619,7 @@
 "price": 89.0
 },
 "m:sundaymahjong.com/plum-panda-premium-mahjong-mat": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 89.0
 },
@@ -8996,7 +8996,7 @@
 "price": 90.0
 },
 "m:www.ohmymahjong.com/lily-mat-in-tube-copy": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 90.0
 },
@@ -11215,7 +11215,7 @@
 "price": 450.0
 },
 "t:hol:nivalee-blue": {
-"in": false,
+"in": true,
 "how": "shopify product",
 "price": 299.0
 },
@@ -11799,8 +11799,9 @@
 "how": "retired"
 },
 "t:ret:sorbet": {
-"in": false,
-"how": "retired"
+"in": true,
+"how": "shopify product",
+"price": 400.0
 },
 "t:ret:sunset": {
 "in": false,
@@ -11936,17 +11937,17 @@
 "t:sweetjojomahjong.com/judaica-pearl-collection-american-mahjong-tile-set-160pc": {
 "in": true,
 "how": "shopify product",
-"price": 299.99
+"price": 269.99
 },
 "t:sweetjojomahjong.com/mahj-italiansummer-bu-american-mahjong-tile-set": {
 "in": true,
 "how": "shopify product",
-"price": 229.99
+"price": 249.99
 },
 "t:sweetjojomahjong.com/mahj-italiansummer-yw-american-mahjong-tile-set": {
 "in": true,
 "how": "shopify product",
-"price": 229.99
+"price": 249.99
 },
 "t:sweetjojomahjong.com/mahjmel-abstract-bu-american-mahjong-tile-set-melamine": {
 "in": true,
@@ -11966,7 +11967,7 @@
 "t:sweetjojomahjong.com/mint-green-royal-palm-collection-american-mahjong-tile-set-160pc": {
 "in": true,
 "how": "shopify product",
-"price": 209.99
+"price": 249.99
 },
 "t:sweetjojomahjong.com/navy-blue-folk-collection-american-mahjong-tile-set-160pc": {
 "in": true,
@@ -12635,7 +12636,7 @@
 "price": 325.0
 },
 "t:www.middleandmainmahjong.com/charleston-tiles-a-south-carolina-inspired-mahjong-set": {
-"in": false,
+"in": true,
 "how": "shopify product",
 "price": 325.0
 },
@@ -12838,7 +12839,7 @@
 "price": 209.0
 },
 "t:www.viroramahjong.com/florea": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 229.0
 },
@@ -14862,7 +14863,7 @@
 "price": 90.0
 },
 "m:mahjongbysi.com/rts-261211-183": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 90.0
 },
@@ -15565,6 +15566,16 @@
 "in": true,
 "how": "shopify product",
 "price": 110.0
+},
+"m:shop.andersruff.com/bam-bees-blossoms-mahjong-mat": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 96.0
+},
+"t:shop.andersruff.com/bam-bird-the-bees-mahjong-tile-set": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 475.0
 }
 }
 }

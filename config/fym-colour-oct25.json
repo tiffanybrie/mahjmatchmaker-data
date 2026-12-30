@@ -94505,6 +94505,27 @@
 ]
 ],
 "tone": "blend"
+},
+"shop.andersruff.com/bam-bees-blossoms-mahjong-mat": {
+"sw": [
+[
+"#435283",
+0.602
+],
+[
+"#657196",
+0.125
+],
+[
+"#abc4e2",
+0.119
+],
+[
+"#8b9ec0",
+0.085
+]
+],
+"tone": "muted"
 }
 },
 "sets": {
@@ -108404,6 +108425,25 @@
 "tone": null,
 "src": "store photo (auto 1.25.45)",
 "back": "#8ab5a8"
+},
+"anders-bam-birds-and-the-bees": {
+"sw": [
+[
+"#1a2b52",
+0.567
+],
+[
+"#baccd7",
+0.23
+],
+[
+"#6984a6",
+0.105
+]
+],
+"tone": null,
+"src": "store photo (auto 1.25.54)",
+"back": "#c4d8e2"
 }
 }
 }

@@ -1,6 +1,6 @@
 {
  "_about": "Partner store mat sweep (Tiffany Oct 27 2:21am: \"This is going to get very old, me chasing down mats\"). Written by builder/partner_mat_sweep.py; read by builder/fym_gate.py [100].",
- "swept_at": "2026-12-29T02:23:13+00:00",
+ "swept_at": "2026-12-30T02:23:10+00:00",
  "fym_ref": "/tmp/fymauto/build/index.html",
  "stores": {
   "ohmymahjong.com": {
@@ -237,8 +237,13 @@
   "shop.andersruff.com": {
    "brand": "Anders Ruff",
    "status": "ok",
-   "products": 200,
+   "products": 203,
    "mats": [
+    [
+     "2026-12-29T21:09:53-05:00",
+     "Bam Bees & Blossoms Mahjong Mat",
+     "bam-bees-blossoms-mahjong-mat"
+    ],
     [
      "2026-11-23T22:14:01-05:00",
      "Ivy League - Pistachio Plaid Mahjong Mat",
@@ -545,7 +550,13 @@
      "bams-bubbly-mahjong-mat"
     ]
    ],
-   "missing": []
+   "missing": [
+    [
+     "2026-12-29T21:09:53-05:00",
+     "Bam Bees & Blossoms Mahjong Mat",
+     "bam-bees-blossoms-mahjong-mat"
+    ]
+   ]
   },
   "bambirdboutique.com": {
    "brand": "Bam Bird Boutique",
@@ -716,7 +727,7 @@
   "bespokemahjong.com": {
    "brand": "Bespoke Mahjong",
    "status": "ok",
-   "products": 325,
+   "products": 324,
    "mats": [
     [
      "2026-12-04T07:49:29-06:00",
@@ -1037,7 +1048,7 @@
   "brittmillsdesign.com": {
    "brand": "Britt Mills",
    "status": "ok",
-   "products": 810,
+   "products": 812,
    "mats": [
     [
      "2026-12-14T14:23:21-05:00",
@@ -2801,8 +2812,28 @@
   "letsbebesties.com": {
    "brand": "Let's Be Besties",
    "status": "ok",
-   "products": 836,
+   "products": 840,
    "mats": [
+    [
+     "2026-12-29T20:39:51-05:00",
+     "The Big Easy Lillian Claire Designs Artist Mahjong Mat",
+     "the-big-easy-lillian-claire-designs-artist-mahjong-mat"
+    ],
+    [
+     "2026-12-29T11:34:15-05:00",
+     "Book Lovers Literary Edition Wanda Viola Artist Mahjong Mat",
+     "book-lovers-literary-edition-wanda-viola-artist-mahjong-mat"
+    ],
+    [
+     "2026-12-29T11:30:33-05:00",
+     "Party of Two Lillian Claire Designs Artist Mahjong Mat",
+     "party-of-two-lillian-claire-designs-artist-mahjong-mat"
+    ],
+    [
+     "2026-12-29T11:25:08-05:00",
+     "Birthday Cake MPress Art • Design • Craft Artist Mahjong Mat",
+     "birthday-cake-mpress-art-design-craft-artist-mahjong-mat"
+    ],
     [
      "2026-12-28T18:12:20-05:00",
      "Eiffel Tower La Vie Wanda Viola Artist Mahjong Mat",
@@ -5911,6 +5942,26 @@
    ],
    "missing": [
     [
+     "2026-12-29T20:39:51-05:00",
+     "The Big Easy Lillian Claire Designs Artist Mahjong Mat",
+     "the-big-easy-lillian-claire-designs-artist-mahjong-mat"
+    ],
+    [
+     "2026-12-29T11:34:15-05:00",
+     "Book Lovers Literary Edition Wanda Viola Artist Mahjong Mat",
+     "book-lovers-literary-edition-wanda-viola-artist-mahjong-mat"
+    ],
+    [
+     "2026-12-29T11:30:33-05:00",
+     "Party of Two Lillian Claire Designs Artist Mahjong Mat",
+     "party-of-two-lillian-claire-designs-artist-mahjong-mat"
+    ],
+    [
+     "2026-12-29T11:25:08-05:00",
+     "Birthday Cake MPress Art • Design • Craft Artist Mahjong Mat",
+     "birthday-cake-mpress-art-design-craft-artist-mahjong-mat"
+    ],
+    [
      "2026-12-28T18:12:20-05:00",
      "Eiffel Tower La Vie Wanda Viola Artist Mahjong Mat",
      "eiffel-tower-la-vie-wanda-viola-artist-mahjong-mat"
@@ -6270,7 +6321,7 @@
   },
   "amandatoppeart.com": {
    "brand": "Amanda Toppe",
-   "status": "error (not a Shopify store / no products.json?): HTTP Error 404: Not Found"
+   "status": "error (not a Shopify store / no products.json?): HTTP Error 429: Too Many Requests"
   },
   "ilovemahj.com": {
    "brand": "I Love Mahj",
