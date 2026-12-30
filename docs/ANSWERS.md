@@ -2682,3 +2682,5 @@ Tiffany: tabletop room images look AI, don't want them. Use the clean flat/aeria
 - Dec 30 5:43pm (Tiffany): shot list must include a CLEAR OVERHEAD of each rack on its own, same lighting (linear isolated shots Claude can cut out and line up for graphics), as well as trying the group shot; the hero layout (5 above, title, 5 below) is right; she does NOT love the blue-box title band on the cover: improve it. Shot list updated.
 
 - Dec 30 5:47pm (Tiffany): Virora rack is 20". Asked whether Woodland Mahjong was ever reached about an affiliate program (answer: no; Nov inquiry bounced, resend still overdue, she sends the draft per Dec 28). Wants the tortoise guide BUILDABLE: racks added over time.
+
+- Dec 30 5:51pm (Tiffany): do market research on tortoise racks (Facebook groups, Google; opportunities + gaps) BEFORE the guide; considering Bam Bird tortoise pushers (clear rack + tortoise pusher); photo needs even rows (10 or 12); future model = partner email inviting gift/loan + form + in-hand deadline; maybe this round with a Jan 15 deadline; asked the maximum count if every partner not in it said yes. Saved in tortoise WORKING.md.

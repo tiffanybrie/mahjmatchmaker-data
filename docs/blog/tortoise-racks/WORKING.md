@@ -59,3 +59,13 @@ So Middle + Main Mahjong is the heaviest + most affordable + also has some featu
 - Virora Orange Tortoiseshell IS 20" (her measurement/word).
 - Woodland Mahjong affiliate inquiry: NOT reached. Records: a mid-November inquiry to "Woodlands" bounced; her Nov 19 ask to find the right address and resend is still on docs/OVERDUE.md; no sent mail to them in mahjmatchmaker@; Dec 28 she clarified the brand is WOODLAND MAHJONG (not Woodlands Mahjong Society, a Houston club) and that she gives the handle/site and sends the draft herself. Web search Dec 30 did not turn up their site.
 - BUILDABLE GUIDE: she wants racks added over time. Build each rack as one standard block (same table row, same measurements, same photo set) so a new rack is one more block; "newly added" tag instead of a date (no dates outside code pages).
+
+## Dec 30 5:51pm (Tiffany): research first, more racks, the invite model
+- MARKET RESEARCH before starting: what people say and recommend about tortoise racks in Facebook groups, what Google shows, opportunities and gaps.
+- Bam Bird Boutique: clear acrylic racks with swappable tortoise PUSHERS ("best of both worlds": start clear, buy only pushers). She may buy the pushers and include them. Store data: Lucite Pusher $12 each (so about $48 for four); Lucite rack + pusher set $225.
+- Group photo wants even rows: 10 (5+5) or 12 (6+6). 11 does not work.
+- Mahj Mood is a candidate but often out of stock.
+- If Woodland says yes to affiliation: invite them (gift or borrow).
+- GOING FORWARD, the model for every guide: one email to all partner brands inviting gift or loan, a submission form, a deadline to be in her hands; not received by then = out; she may then buy and resell if she still wants it.
+- This round: possible in-hand deadline Jan 15 for an end-of-January guide.
+- Partner brands with a tortoise rack in store data that are NOT in the guide: Bam Bird Boutique, Anders Ruff (Classic + Blonde, $205), Mahj Mood (Scalloped, $125), Sweet Jojo (20" straight + scalloped, $109.99 with bag), Mahj Pit (Blonde, $165), Noli June (straight edge, $145), YOLO (20", $128), Mahjong Studios (several, $145-150). Charleston Mahjong Club sells only a travel tortoise rack ($60). Store data covers Shopify partners only.
