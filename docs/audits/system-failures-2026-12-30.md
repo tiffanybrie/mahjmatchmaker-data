@@ -1,0 +1,1 @@
+- 2026-12-30 2:20am watchdog: HER-ASKS "FYM LEAD PAGE" (asked Dec 19, draft rejected Dec 29 11:57pm) is over 48h and was not moved this run: the whole run went to the older line 1 (album Find Your Mat-ch band, 6 of 37 live); not blocked, the redo with no phone mock-ups has not been started.
