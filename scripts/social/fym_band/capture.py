@@ -20,7 +20,11 @@ PAIRS = {'beaumont': [('Jade', 'Carrara Rack & Pusher Set'), ('Hawthorne', 'Blon
          'deco-lagoon': [('Deco Dragon (Lagoon)', 'Peace Love Mahjong Pink'), ('Deco Dragon (Mulberry)', 'Macaron Pink'), ('Deco Dragon (Indigo)', 'Carrara Rack & Pusher Set'),
                          ('East Meets West', 'Macaron Purple'), ('Vegan Leather', 'Cornflower Blue Scalloped')],
          'deco-mulberry': [('Deco Dragon (Mulberry)', 'Macaron Pink'), ('Deco Dragon (Lagoon)', 'Peace Love Mahjong Pink'), ('Deco Dragon (Indigo)', 'Macaron Purple'),
-                           ('East Meets West', 'Carrara Rack & Pusher Set'), ('Vegan Leather', 'Cornflower Blue Scalloped')]}[SLUG]
+                           ('East Meets West', 'Carrara Rack & Pusher Set'), ('Vegan Leather', 'Cornflower Blue Scalloped')],
+         'sadie-jane': [('Serendipity', 'Macaron Pink'), ('Heron', 'Carrara Rack & Pusher Set'), ('Vivara', 'Cornflower Blue Scalloped'),
+                        ('Chantilly', 'Macaron Purple'), ('Jade', 'Peace Love Mahjong Pink')],
+         'juniper': [('Lotus Cove', 'Macaron Pink'), ('Emerald Mirage', 'Carrara Rack & Pusher Set'), ('Cherry Blossom Jade', 'Peace Love Mahjong Pink'),
+                     ('Camellia', 'Cornflower Blue Scalloped'), ('Birdie Green', 'Macaron Purple')]}[SLUG]
 APPSET = {'deco-indigo': 'bam-bird-boutique-deco-indigo', 'deco-lagoon': 'bam-bird-boutique-deco', 'deco-mulberry': 'bam-bird-boutique-deco-mulberry'}.get(SLUG, SLUG)
 live = json.loads(subprocess.check_output(['gh', 'api', 'repos/tiffanybrie/mahjmatchmaker-data/contents/site-app/live.json?ref=fym-site-preview', '-H', 'Accept: application/vnd.github.raw']))
 HTML = urllib.request.urlopen(live['index']).read().decode()
