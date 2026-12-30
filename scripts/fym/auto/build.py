@@ -349,6 +349,11 @@ try:
     from fym_fix_dec30 import sharp as _sh30; _sh30.apply(globals())
 except Exception as _e: print('HER FIX NOT APPLIED (tell Main): builder/fym_fix_dec30/sharp.py:', str(_e)[:300])
 
+# Her Dec 30 9:09am ask: the four retired album sets that were never in the app (builder/fym_fix_dec30/vault4.py; applies once). Never blocks.
+try:
+    from fym_fix_dec30 import vault4 as _v430; _v430.apply(globals())
+except Exception as _e: print('HER FIX NOT APPLIED (tell Main): builder/fym_fix_dec30/vault4.py:', str(_e)[:300])
+
 # gate [100]: sweep mats this run did not add get their reason on config/partner-mat-sweep-ignore.json (pulled ones are re-checked every run)
 IG = jload(REPO + 'config/partner-mat-sweep-ignore.json'); ig_ch = False
 for cid, c in CAND.items():

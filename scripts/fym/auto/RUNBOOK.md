@@ -64,6 +64,8 @@ how the app looks or works. A change to the app's look or behaviour is not this 
    blocked: null | "<reason>"}. The rebuild sweep's proof-of-run table goes red when it is older than 30 h.
 
 ## Her fixes (ride the next release; this job does not write them)
+- builder/fym_fix_dec30/vault4.py (Tiffany Dec 30 9:09am: "Yes, I want Shangri-La, Preppy Soiree, Lilac Soiree, and Spring Love in the app"):
+  adds the four retired Oh My Mahjong album sets once. QA: all four open from the tile search, tile circle filled, racks and walls draw.
 build.py applies each script listed in its "HER FIXES" block to the new index before the gate. Each is something Tiffany asked for in her own
 words, written and tested by Main, idempotent. A line "HER FIX NOT APPLIED" never blocks the release: ship the products and put that line in
 docs/status/fym-auto.json `blocked` so Main hears it.

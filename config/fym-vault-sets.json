@@ -1,0 +1,450 @@
+{
+ "_about": "Tiffany Dec 30 2026 9:09am: \"Yes, I want Shangri-La, Preppy Soiree, Lilac Soiree, and Spring Love in the app.\" Retired Oh My Mahjong sets with a live album that were never in the app. build.py adds each one ONCE (skips a slug already in D.sets), stored like the other retired OMM sets (ret:lola). m = the album page's own matches in album order, read from the live pages Dec 30; racks only where the album page names them.",
+ "items": {
+  "shangri-la": {
+   "name": "Shangri-La",
+   "brand": "Oh My Mahjong",
+   "photo": "assets/tiles/album/shangri-la.jpg",
+   "back": "#0d6e5c",
+   "group": "Green",
+   "album": "https://www.mahjmatchmaker.com/shangri-la-mahjong-tile-matches",
+   "m": [
+    [
+     "www.ohmymahjong.com/jade-mat-in-tube",
+     []
+    ],
+    [
+     "alb:amara:Camellia",
+     []
+    ],
+    [
+     "www.ohmymahjong.com/esme-mat-w-tube",
+     []
+    ],
+    [
+     "alb:coquette:Birdie Green",
+     []
+    ],
+    [
+     "alb:amara:Birdie Pink",
+     []
+    ],
+    [
+     "www.ohmymahjong.com/veranda-mat-in-tube",
+     []
+    ],
+    [
+     "alb:amara:Spring Fling",
+     []
+    ],
+    [
+     "www.ohmymahjong.com/elysium-mat-in-tube",
+     []
+    ],
+    [
+     "www.ohmymahjong.com/luna-w-tube",
+     []
+    ],
+    [
+     "alb:amara:Mirage",
+     []
+    ],
+    [
+     "alb:drake:SoHo",
+     []
+    ],
+    [
+     "www.ohmymahjong.com/cognac-mat",
+     []
+    ],
+    [
+     "letsbebesties.com/botanical-jewel-neoprene-mahjong-mat",
+     []
+    ],
+    [
+     "brittmillsdesign.com/emerald-mirage-neoprene-mahjong-mat",
+     []
+    ],
+    [
+     "bougiemahjong.com/emerald-society-mahjong-mat",
+     []
+    ],
+    [
+     "www.ohmymahjong.com/merriment-mat-in-tube",
+     []
+    ],
+    [
+     "www.ohmymahjong.com/yuletide-mat-in-tube",
+     []
+    ],
+    [
+     "www.ohmymahjong.com/winterberry-mat-in-tube",
+     []
+    ],
+    [
+     "splashofcolorco.com/santa-baby-s-cocktail-hour-mahjong-mat-sleek-surface",
+     []
+    ],
+    [
+     "letsbebesties.com/emerald-night-christmas-neoprene-mahjong-mat",
+     []
+    ],
+    [
+     "myfairmahjong.com/mahjong-mat-plaid-tidings",
+     []
+    ],
+    [
+     "peacelovemahjong.com/mahjong-mats-holiday?v=67570521571620",
+     []
+    ],
+    [
+     "peacelovemahjong.com/mahjong-mats-holiday?v=67570778439972",
+     []
+    ],
+    [
+     "peacelovemahjong.com/mahjong-mats-holiday?v=67570521407780",
+     []
+    ],
+    [
+     "peacelovemahjong.com/mahjong-mats-holiday?v=67570557321508",
+     []
+    ],
+    [
+     "peacelovemahjong.com/mahjong-mats-holiday?v=67570521309476",
+     []
+    ]
+   ]
+  },
+  "preppy-soiree": {
+   "name": "Preppy Soiree",
+   "brand": "Oh My Mahjong",
+   "photo": "assets/tiles/album/preppy-soiree.jpg",
+   "back": "#628dad",
+   "group": "Blue",
+   "album": "https://www.mahjmatchmaker.com/preppy-soiree-mahjong-tile-matches",
+   "m": [
+    [
+     "www.ohmymahjong.com/chantilly-mat",
+     []
+    ],
+    [
+     "www.ohmymahjong.com/jade-mat-in-tube",
+     []
+    ],
+    [
+     "www.ohmymahjong.com/hawthorne-mat-in-tube",
+     []
+    ],
+    [
+     "www.ohmymahjong.com/astor-mat-w-tube",
+     []
+    ],
+    [
+     "www.ohmymahjong.com/elysium-mat-in-tube",
+     []
+    ],
+    [
+     "www.ohmymahjong.com/luna-w-tube",
+     []
+    ],
+    [
+     "www.ohmymahjong.com/isla-mat-in-tube",
+     []
+    ],
+    [
+     "alb:emerald:Amethyst",
+     []
+    ],
+    [
+     "www.ohmymahjong.com/radiance-mat",
+     []
+    ],
+    [
+     "www.ohmymahjong.com/vivara-mat-w-tube",
+     []
+    ],
+    [
+     "alb:coquette:Peri-twinkle",
+     []
+    ],
+    [
+     "www.ohmymahjong.com/sedona-mat-in-tube",
+     []
+    ],
+    [
+     "bougiemahjong.com/cobalt-garden-mahjong-mat",
+     []
+    ],
+    [
+     "letsbebesties.com/sapphire-leaves-mahjong-mat",
+     []
+    ],
+    [
+     "www.amazon.com/dp/B0HB314FBP",
+     []
+    ],
+    [
+     "letsbebesties.com/flaming-dreidels-mahjong-mat",
+     []
+    ],
+    [
+     "peacelovemahjong.com/mahjong-mats-holiday?v=67570521473316",
+     []
+    ]
+   ]
+  },
+  "lilac-soiree": {
+   "name": "Lilac Soiree",
+   "brand": "Oh My Mahjong",
+   "photo": "assets/tiles/album/lilac-soiree.jpg",
+   "back": "#6356a2",
+   "group": "Purple",
+   "album": "https://www.mahjmatchmaker.com/lilac-soiree-mahjong-tile-matches",
+   "m": [
+    [
+     "www.ohmymahjong.com/chantilly-mat",
+     [
+      "peacelovemahjong.com/mahjong-racks-racks-pushers-set-of-4",
+      "bb:Light Pink",
+      "bb:Dark Navy",
+      "bb:Cornflower Blue",
+      "bb:Lavender"
+     ]
+    ],
+    [
+     "www.ohmymahjong.com/jade-mat-in-tube",
+     [
+      "peacelovemahjong.com/mahjong-racks-racks-pushers-set-of-4",
+      "bb:Light Pink",
+      "bb:Dark Navy",
+      "bb:French Blue",
+      "bb:Harbor Blue"
+     ]
+    ],
+    [
+     "www.ohmymahjong.com/astor-mat-w-tube",
+     [
+      "peacelovemahjong.com/mahjong-racks-racks-pushers-set-of-4",
+      "bb:Light Pink",
+      "bb:Dark Navy",
+      "bb:Dark Blue",
+      "bb:Eggplant"
+     ]
+    ],
+    [
+     "alb:amara:Birdie Pink",
+     [
+      "peacelovemahjong.com/mahjong-racks-racks-pushers-set-of-4",
+      "bb:Light Pink",
+      "bb:Dark Navy",
+      "bb:Petal Purple"
+     ]
+    ],
+    [
+     "alb:emerald:Amethyst",
+     [
+      "peacelovemahjong.com/mahjong-racks-racks-pushers-set-of-4",
+      "bb:Light Pink",
+      "bb:Dark Navy",
+      "bb:Light Blue",
+      "bb:Electric Blue"
+     ]
+    ],
+    [
+     "www.ohmymahjong.com/lorelei-mat",
+     [
+      "peacelovemahjong.com/mahjong-racks-racks-pushers-set-of-4",
+      "bb:Light Pink",
+      "bb:Dark Navy",
+      "bb:Turks Blue",
+      "bb:Petal Purple"
+     ]
+    ],
+    [
+     "alb:coquette:Peri-twinkle",
+     [
+      "peacelovemahjong.com/mahjong-racks-racks-pushers-set-of-4",
+      "bb:Light Pink",
+      "bb:Dark Navy",
+      "bb:Light Blue",
+      "bb:Powder Blue"
+     ]
+    ],
+    [
+     "alb:amara:Enchanted",
+     [
+      "peacelovemahjong.com/mahjong-racks-racks-pushers-set-of-4",
+      "bb:Light Pink",
+      "bb:Dark Navy",
+      "bb:Hot Pink",
+      "bb:Kelly Green"
+     ]
+    ],
+    [
+     "alb:glitterville:Sweet Marie",
+     [
+      "peacelovemahjong.com/mahjong-racks-racks-pushers-set-of-4",
+      "bb:Light Pink",
+      "bb:Dark Navy",
+      "bb:Magenta",
+      "bb:Peony"
+     ]
+    ]
+   ]
+  },
+  "spring-love": {
+   "name": "Spring Love",
+   "brand": "Oh My Mahjong",
+   "photo": "assets/tiles/album/spring-love.jpg",
+   "back": "#e23e62",
+   "group": "Pink",
+   "album": "https://www.mahjmatchmaker.com/spring-love-mahjong-tile-matches",
+   "m": [
+    [
+     "alb:amara:Zen Glow",
+     [
+      "www.middleandmainmahjong.com/golden-grain-beechwood-mahjong-rack-and-pusher-set-of-4",
+      "bb:Lime Green",
+      "bb:Lavender"
+     ]
+    ],
+    [
+     "www.ohmymahjong.com/vivienne-mat-in-tube",
+     [
+      "www.middleandmainmahjong.com/golden-grain-beechwood-mahjong-rack-and-pusher-set-of-4",
+      "bb:Lime Green",
+      "bb:Lavender"
+     ]
+    ],
+    [
+     "alb:amara:Goldie",
+     [
+      "www.middleandmainmahjong.com/golden-grain-beechwood-mahjong-rack-and-pusher-set-of-4",
+      "bb:Lime Green",
+      "bb:Lavender"
+     ]
+    ],
+    [
+     "alb:amara:Camellia",
+     [
+      "www.middleandmainmahjong.com/golden-grain-beechwood-mahjong-rack-and-pusher-set-of-4",
+      "bb:Lime Green",
+      "bb:Lavender"
+     ]
+    ],
+    [
+     "www.ohmymahjong.com/larkspur-mat-in-tube",
+     [
+      "www.middleandmainmahjong.com/golden-grain-beechwood-mahjong-rack-and-pusher-set-of-4",
+      "bb:Lime Green",
+      "bb:Lavender"
+     ]
+    ],
+    [
+     "alb:amara:Mirage",
+     [
+      "www.middleandmainmahjong.com/golden-grain-beechwood-mahjong-rack-and-pusher-set-of-4",
+      "bb:Lime Green",
+      "bb:Lavender"
+     ]
+    ],
+    [
+     "www.ohmymahjong.com/delilah-mat-in-tube",
+     [
+      "www.middleandmainmahjong.com/golden-grain-beechwood-mahjong-rack-and-pusher-set-of-4",
+      "bb:Lime Green",
+      "bb:Lavender"
+     ]
+    ],
+    [
+     "alb:amara:Serengeti",
+     [
+      "www.middleandmainmahjong.com/golden-grain-beechwood-mahjong-rack-and-pusher-set-of-4",
+      "bb:Lime Green",
+      "bb:Lavender"
+     ]
+    ],
+    [
+     "alb:amara:Spring Fling",
+     [
+      "www.middleandmainmahjong.com/golden-grain-beechwood-mahjong-rack-and-pusher-set-of-4",
+      "bb:Lime Green",
+      "bb:Lavender"
+     ]
+    ],
+    [
+     "alb:emerald:Amethyst",
+     [
+      "www.middleandmainmahjong.com/golden-grain-beechwood-mahjong-rack-and-pusher-set-of-4",
+      "bb:Lime Green",
+      "bb:Lavender"
+     ]
+    ],
+    [
+     "www.ohmymahjong.com/lorelei-mat",
+     [
+      "www.middleandmainmahjong.com/golden-grain-beechwood-mahjong-rack-and-pusher-set-of-4",
+      "bb:Lime Green",
+      "bb:Lavender"
+     ]
+    ],
+    [
+     "www.ohmymahjong.com/jade-mat-in-tube",
+     [
+      "www.middleandmainmahjong.com/golden-grain-beechwood-mahjong-rack-and-pusher-set-of-4",
+      "bb:Lime Green",
+      "bb:Lavender"
+     ]
+    ],
+    [
+     "alb:coquette:Birdie Green",
+     [
+      "www.middleandmainmahjong.com/golden-grain-beechwood-mahjong-rack-and-pusher-set-of-4",
+      "bb:Lime Green",
+      "bb:Lavender"
+     ]
+    ],
+    [
+     "www.ohmymahjong.com/veranda-mat-in-tube",
+     [
+      "www.middleandmainmahjong.com/golden-grain-beechwood-mahjong-rack-and-pusher-set-of-4",
+      "bb:Lime Green",
+      "bb:Lavender"
+     ]
+    ],
+    [
+     "www.yolomahjong.com/tropical-palm-beach-mahjong-mat",
+     []
+    ],
+    [
+     "www.ohmymahjong.com/clara-mat-in-tube",
+     [
+      "www.middleandmainmahjong.com/golden-grain-beechwood-mahjong-rack-and-pusher-set-of-4",
+      "bb:Lime Green",
+      "bb:Lavender"
+     ]
+    ],
+    [
+     "www.ohmymahjong.com/sugarplum-mat",
+     [
+      "www.middleandmainmahjong.com/golden-grain-beechwood-mahjong-rack-and-pusher-set-of-4",
+      "bb:Lime Green",
+      "bb:Lavender"
+     ]
+    ],
+    [
+     "www.ohmymahjong.com/yuletide-mat-in-tube",
+     [
+      "www.middleandmainmahjong.com/golden-grain-beechwood-mahjong-rack-and-pusher-set-of-4",
+      "bb:Lime Green",
+      "bb:Lavender"
+     ]
+    ],
+    [
+     "splashofcolorco.com/santa-baby-s-cocktail-hour-mahjong-mat-sleek-surface",
+     []
+    ]
+   ]
+  }
+ }
+}
