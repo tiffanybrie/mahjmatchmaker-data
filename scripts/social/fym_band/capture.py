@@ -24,8 +24,10 @@ PAIRS = {'beaumont': [('Jade', 'Carrara Rack & Pusher Set'), ('Hawthorne', 'Blon
          'sadie-jane': [('Serendipity', 'Macaron Pink'), ('Heron', 'Carrara Rack & Pusher Set'), ('Vivara', 'Cornflower Blue Scalloped'),
                         ('Chantilly', 'Macaron Purple'), ('Jade', 'Peace Love Mahjong Pink')],
          'juniper': [('Lotus Cove', 'Macaron Pink'), ('Emerald Mirage', 'Carrara Rack & Pusher Set'), ('Cherry Blossom Jade', 'Peace Love Mahjong Pink'),
-                     ('Flora Belle', 'Cornflower Blue Scalloped'), ('Palm Royale', 'Macaron Purple')]}[SLUG]
-ALLBRANDS = {'juniper'}
+                     ('Flora Belle', 'Cornflower Blue Scalloped'), ('Palm Royale', 'Macaron Purple')],
+         'brownstone-bloom': [('Scarlett', 'Macaron Purple'), ('Walk in the Park', 'Cornflower Blue Scalloped'), ('Autumn Saffron', 'Macaron Pink'),
+                              ('Burgundy Grove', 'Peace Love Mahjong Pink'), ('Moss Grove', 'Macaron Pink')]}[SLUG]
+ALLBRANDS = {'juniper', 'brownstone-bloom'}
 APPSET = {'deco-indigo': 'bam-bird-boutique-deco-indigo', 'deco-lagoon': 'bam-bird-boutique-deco', 'deco-mulberry': 'bam-bird-boutique-deco-mulberry'}.get(SLUG, SLUG)
 live = json.loads(subprocess.check_output(['gh', 'api', 'repos/tiffanybrie/mahjmatchmaker-data/contents/site-app/live.json?ref=fym-site-preview', '-H', 'Accept: application/vnd.github.raw']))
 HTML = urllib.request.urlopen(live['index']).read().decode()
@@ -52,6 +54,8 @@ with sync_playwright() as p:
     for m, r in PAIRS:
         pick(pg, 'mat', m); pick(pg, 'racks', r)
         pg.evaluate("()=>{const s=[...document.querySelectorAll('.deck')].filter(x=>x.offsetParent)[0];window.scrollBy(0,s.getBoundingClientRect().top-52)}"); pg.wait_for_timeout(2000)
+        # a rack the app itself flags as too short for this tile set must never be on an album page
+        assert not pg.get_by_text('Too short for this tile set').locator('visible=true').count(), ('rack too short', m, r)
         # ALBUM PAGES: NO DATES EVER, so the app's 'Stock checked <date>' line is hidden before the shot
         assert pg.evaluate("()=>{let n=0;document.querySelectorAll('body *').forEach(e=>{if(!e.children.length&&/Stock checked/i.test(e.textContent)){e.style.visibility='hidden';n++}});return n}")
         shot = Image.open(io.BytesIO(pg.screenshot())).convert('RGB').resize((468, 1012), Image.LANCZOS)
