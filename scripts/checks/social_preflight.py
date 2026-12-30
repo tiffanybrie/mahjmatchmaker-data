@@ -16,6 +16,8 @@ Checks:
   D  caption: has the exact phrase "<Brand> discount code MAHJMATCH"; never "before you check out"; not facts-only
      (matchmaker voice: at least 3 distinct dating/flirting markers); a no-code collab (register code_applies=false, e.g.
      LoveShackFancy x Oh My Mahjong) must say its collab pieces take no codes
+  F  every reel: scripts/checks/reel_motion_check.py PASS (every frame read: length, stutter, flash frames, colour streaks at the
+     frame edge such as the smeared end-card logo rows, end card on screen 3 s or more). Added Dec 30 2026.
   E  no image or reel frame shows a Find Your Mat-ch mat marked "(retired)" or "Sold out" (OCR, tesseract required)
 """
 import os, sys, re, json, glob, hashlib, subprocess, shutil, datetime as dt, io
@@ -107,6 +109,11 @@ for f in reels:
     cmd = ['python3', os.path.join(ROOT, 'scripts/checks/reel_feed_crop_check.py'), f] + (['--until', str(man['end_card_at'])] if man.get('end_card_at') else [])
     rc = subprocess.run(cmd, capture_output=True, text=True, cwd=ROOT)
     if rc.returncode: F.append(f'A {r}: feed crop FAIL: ' + ' | '.join(l.strip() for l in rc.stdout.splitlines()[1:4]))
+    mc = subprocess.run(['python3', os.path.join(ROOT, 'scripts/checks/reel_motion_check.py'), f, '--min-seconds', str(man.get('min_seconds', 25)), '--json'], capture_output=True, text=True, cwd=ROOT)
+    try: mj = json.loads(mc.stdout)
+    except Exception: mj = {'fails': ['motion check did not run: ' + (mc.stderr or mc.stdout)[-160:]], 'notes': []}
+    for x in mj['fails']: F.append(f'F {r}: {x}')
+    if not mj['fails']: OK.append(f'F {r}: every frame read, no stutter, flash, edge streaks; end card held' + (' | ' + ' | '.join(mj['notes']) if mj.get('notes') else ''))
     fv = os.path.splitext(f)[0] + '.feedview.jpg'
     if not os.path.exists(fv): F.append(f'A {r}: no {os.path.basename(fv)} written')
     dur = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f], capture_output=True, text=True).stdout or 0)

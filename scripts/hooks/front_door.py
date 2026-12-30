@@ -157,6 +157,12 @@ try:
 except Exception: pass
 # Nov 8 12:57pm (Tiffany: TNT recs "get missed every single time"): every album set needs a Tiles & Tablescapes search on record.
 try:
+    r=subprocess.run(['python3','scripts/checks/social_queue_check.py'],capture_output=True,text=True,timeout=20)
+    _lq=[l for l in r.stdout.splitlines() if l.strip()]
+    if _lq: out.insert(0,f'SOCIAL PIECES WITHOUT A PRE-FLIGHT PASS ({len(_lq)}; rebuild from docs/social/REEL-ARSENAL.md parts, then scripts/checks/social_preflight.py; nothing goes to HQ Social or to her before PASS):'); out[1:1]=['  - '+x for x in _lq[:14]]
+except Exception as e: out.append(f'social queue check did not run: {e}')
+
+try:
     r=subprocess.run(['python3','scripts/checks/tnt_check.py'],capture_output=True,text=True,timeout=20)
     if r.returncode: out+=[l for l in r.stdout.splitlines() if l.strip()]
 except Exception: pass

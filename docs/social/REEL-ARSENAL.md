@@ -50,3 +50,16 @@ Each is a full template library: reel, carousel, stories and middle post. A full
 
 ## Text and type
 Headlines sit on the background in the brand type (see B5), never a plain title floating above a small card. Copy says "match mock-up cards".
+
+## G. THE GATE AND THE BUILD RULES (Tiffany Dec 30 2026 1:54pm: "build the components library ... turn and burn")
+- Every part below is built ONCE as its own script that renders at final size, passes scripts/checks/reel_motion_check.py on its own, and is then reused. A reel = an ordered list of part names + the tile set's colours and cards. Log the list in the reel's README; the last 3 reels must not share the same card part.
+- Never shrink, crop or re-fit a rendered part to make a reel fit (the end card was shrunk to 0.876 and its margins filled with row colours: the streaked logo rows she reported in every round). Need a different size = render the part again at that size.
+- Nothing goes to HQ Social or to her before social_preflight.py PASS (check F = motion). registers/social-queue.json holds the result; the front door prints anything not PASS.
+- Fill the safe area: the focal thing is as large as it can be between y 170 and y 1500, never a small image with space all round.
+
+## H. Parts she asked for Dec 30 (to build, each shown to her once, then in the arsenal)
+| # | Part | What it is | Status |
+|---|---|---|---|
+| H1 | Rainbow Road album pull | the albums lined up in colour order (the rainbow road from the brand suite); we reach in and pull THIS album out. Shows the depth of Mahj Matchmaker without a word | To build |
+| H2 | Product photo dump | the catalogue filling the whole phone screen (2,700+ mats, 470 tile sets in Find Your Mat-ch 1.25.55): walls, columns moving up and down like escalators | First use: Meet the Mat Maker mat wall (scripts in /scripts/social/matmaker) |
+| H3 | Mat maker feature | Meet the Mat Maker carousel/reel for partner mat artists (Britt Mills, Amanda Toppe, Soirée All Day) | In progress; brief docs/social/BRIEF-2026-12-30-mat-maker-and-holiday-reels.md |
