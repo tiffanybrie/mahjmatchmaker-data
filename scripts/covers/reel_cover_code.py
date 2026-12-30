@@ -45,13 +45,40 @@ def build(slug):
     # the panel = the big flat-ish rectangle behind the title: take its colour from just inside the frame, then its box
     pink = (r > 215) & (g > 70) & (g < 150) & (b > 110) & (b < 185)
     rows = np.where(pink[:, 300:780].sum(1) > 250)[0]
-    if len(rows) == 0: return None, [f'{slug}: no pink bar found under our name (cover is not the current reel-cover template)']
-    by0, by1 = rows.min(), rows.max()
-    if by1 - by0 > 70: return None, [f'{slug}: pink area {by1 - by0}px tall, more than the bar: refusing (would touch our name)']
-    cols = np.where(pink[by0:by1 + 1].sum(0) > (by1 - by0) * .6)[0]; bx = (cols.min(), by0, cols.max(), by1)
-    pc = tuple(int(v) for v in np.median(a[by0 - 6:by0 - 2, bx[0] - 60:bx[0] - 20].reshape(-1, 3), 0))
-    # same template on every cover: the panel ends 14 px under the bar; the pill is one fixed size, centred
-    py1 = by1 + 14; px0, px1 = 87, 992
+    px0, px1 = 87, 992
+    if len(rows) == 0:
+        # OLDER TEMPLATE (Dec 30 2026 6:51pm, Jade + Tortoise refused): a plain white line "FIND YOUR MATCH" sits under our
+        # name where the pink bar is now. Find that line (the lowest run of white text in the middle of the panel), and the
+        # panel's bottom border (a long white rule) under it.
+        white = (r > 180) & (g > 180) & (b > 170)
+        cnt = white[:, 330:750].sum(1); on = cnt > 6; runs = []; y = 700
+        while y < 1700:
+            if on[y]:
+                y0 = y
+                while y < 1700 and (on[y] or on[min(y + 1, 1699)] or on[min(y + 2, 1699)]): y += 1
+                runs.append((y0, y - 1))
+            y += 1
+        rule = np.where(white[:, 140:940].sum(1) > 450)[0]; rule = rule[(rule > 900)]
+        if not len(rule): return None, [f'{slug}: no pink bar and no panel border found (cover is not a known reel-cover template)']
+        pyb = int(rule.max()); runs = [q for q in runs if q[1] < pyb - 8 and 14 <= q[1] - q[0] <= 60]
+        if not runs: return None, [f'{slug}: old template: no small text line found under our name']
+        by0, by1 = runs[-1]
+        seg = white[by0:by1 + 1].copy()
+        side = seg[:, 200:330].sum(1) + seg[:, 750:880].sum(1); seg[side > 120] = False   # rows of the frame's own rule beside the text: not letters
+        cc = seg.sum(0) > 0; cc[:340] = False; cc[741:] = False; xl = xr = 540
+        while xl > 200 and cc[xl - 44:xl].any(): xl -= 1      # grow out from the centre; a 44px gap ends the line (letter-spaced caps)
+        while xr < 880 and cc[xr + 1:xr + 45].any(): xr += 1
+        bx = (int(xl), int(by0), int(xr), int(by1))
+        if bx[2] - bx[0] > 400: return None, [f'{slug}: old template: the line found is {bx[2] - bx[0]}px wide, not the small line: refusing']
+        pc = tuple(int(v) for v in np.median(a[by0 - 12:by0 - 4, bx[0] - 90:bx[0] - 30].reshape(-1, 3), 0))
+        py1 = pyb
+    else:
+        by0, by1 = rows.min(), rows.max()
+        if by1 - by0 > 70: return None, [f'{slug}: pink area {by1 - by0}px tall, more than the bar: refusing (would touch our name)']
+        cols = np.where(pink[by0:by1 + 1].sum(0) > (by1 - by0) * .6)[0]; bx = (cols.min(), by0, cols.max(), by1)
+        pc = tuple(int(v) for v in np.median(a[by0 - 6:by0 - 2, bx[0] - 60:bx[0] - 20].reshape(-1, 3), 0))
+        # same template on every cover: the panel ends 14 px under the bar; the pill is one fixed size, centred
+        py1 = by1 + 14
     m = np.zeros(a.shape[:2], np.uint8); m[bx[1] - 3:bx[3] + 4, bx[0] - 3:bx[2] + 4] = 255
     im = Image.fromarray(cv2.inpaint(a, m, 7, cv2.INPAINT_TELEA)); d = ImageDraw.Draw(im)
     f = ImageFont.truetype(POP, 34); bb = f.getbbox('M'); center(d, 'MATCH ALBUM', f, (bx[1] + bx[3]) / 2 - (bb[1] + bb[3]) / 2, (251, 246, 238), 9)
