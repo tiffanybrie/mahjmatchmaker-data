@@ -2,13 +2,16 @@
 """POST LAYOUT CHECK for still social graphics (carousel cards, end cards, stories). Tiffany Dec 30 2026 2:50pm, on the
 Beaumont middle-post end card she posted unhappy: "The cards are just wrong and smashed up at the top into the text, and
 the text is like all this weird spacing ... you're still doing pink and blue everywhere with the circle dots ... You keep
-defaulting into a previous branding."  Test case kept: assets/social/_test-cases/beaumont-endcard-dec30.jpg (must FAIL).
+defaulting into a previous branding."  Test case kept: scripts/checks/test-cases/beaumont-endcard-dec30.jpg (must FAIL).
 
 Usage: post_layout_check.py <image> [...]     exit 1 on FAIL
   1 GROUND    a designed card (flat ground, not a full-bleed photo) sits on WHITE (brand suite Dec 20: white, clean, the
               12 wheel colours as accents). A flat blush/cream/pink ground = the old look = FAIL.
   2 CROWDING  the picture never runs into the headline: between the text block and the image block under it there is a
               clear band of at least 2% of the height. No band = "smashed into the text" = FAIL.
+  4 MARGIN    logos, text and picture grids keep a buffer of 5% of the short side from every edge (Tiffany Dec 30 2:51pm on
+              the Year of the Goat OMM card: "not enough border ... in print media that would get sliced off"). Something
+              that runs right off the edge on purpose (a bleed) is fine. Test case: goat-omm-matches-dec11.jpg (must FAIL).
   3 RHYTHM    the gaps between blocks are even: no empty band over 12% of the height anywhere (bottom included) = FAIL; gaps that differ by more
               than 3x are printed as 'look' for the builder to view before sending. (old wording: no empty band over 12% of the height anywhere (bottom included).
 """
@@ -21,6 +24,13 @@ for p in sys.argv[1:]:
     med = np.median(edge, 0); flat = (np.abs(edge - med).max(1) < 14).mean()
     if flat < 0.45: print(f'PASS {p}: full-bleed picture (layout rules for designed cards do not apply)'); continue
     if med.min() < 244 or med.max() - med.min() > 6: F.append(f'GROUND: flat ground is rgb{tuple(int(x) for x in med)}, not white: the old blush/pink look. Brand suite = white ground, wheel colours as accents (docs/brand/BRAND-SUITE.md)')
+    # 4 margin: nothing designed (logo, text, picture grid) inside the outer 5% unless it bleeds right off that edge on purpose
+    strong = np.abs(a - med).max(2) > 60; m = int(round(min(W, H) * .05)); e = max(2, int(min(W, H) * .004)); tight = []
+    for name, band, lip in (('left', strong[:, e:m], strong[:, :e]), ('right', strong[:, W - m:W - e], strong[:, W - e:]), ('top', strong[e:m, :], strong[:e, :]), ('bottom', strong[H - m:H - e, :], strong[H - e:, :])):
+        ax = 1 if name in ('left', 'right') else 0
+        rows = band.any(ax) & ~lip.any(ax)          # content in the band on lines where nothing reaches the edge itself
+        if rows.mean() > .03: tight.append(f'{name} ({rows.mean():.0%} of that side)')
+    if tight: F.append(f'MARGIN: content sits inside the outer 5% ({m}px) without bleeding off: ' + ', '.join(tight) + '. Keep a buffer; in print this would be sliced off')
     # ground mask: anything within 16 of the ground colour OR a pale low-contrast tint of it (old circle blobs) counts as empty
     d = np.abs(a - med).max(2); x0, x1 = int(W * .08), int(W * .92)
     cov = (d[:, x0:x1] > 30).mean(1); on = cov > 0.012
