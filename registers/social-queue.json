@@ -137,6 +137,24 @@
     "STUTTER: 1 place(s) where the picture freezes mid-motion: 18.33s",
     "STREAKS: colour smeared to the frame edge in 1 passage(s): 18.10s-24.47s"
    ]
+  },
+  {
+   "piece": "Deco Lagoon reel v3 (new opening)",
+   "kind": "reel",
+   "file": "assets/social/deco-lagoon-launch/reel/v3/deco-lagoon-reel.mp4",
+   "onHQ": true,
+   "result": "PASS",
+   "checkedAt": "2026-12-30T22:03:00Z",
+   "fails": []
+  },
+  {
+   "piece": "Deco Mulberry Find Your Mat-ch reel",
+   "kind": "reel",
+   "file": "assets/social/deco-mulberry-launch/reel/v2/deco-mulberry-fym-reel.mp4",
+   "onHQ": true,
+   "result": "PASS",
+   "checkedAt": "2026-12-30T21:57:00Z",
+   "fails": []
   }
  ]
 }
