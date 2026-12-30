@@ -544,6 +544,25 @@
  ],
  "coming_soon": [
   {
+   "date": "",
+   "day": "",
+   "time": "no date yet",
+   "brand": "Britt Mills",
+   "partner": true,
+   "what": "Plumage III is the newest collection: gifts are on the site now and the mahjong mats are not far behind. No date yet.",
+   "tag": "mats",
+   "restock": true,
+   "urgency": "SOON",
+   "found": "2026-12-30T18:55",
+   "source": "Instagram 12/30",
+   "source_kind": "instagram",
+   "hidden": true,
+   "action": "HIDDEN Nov 22: the Fri 11/20 restock is past (the restock itself is under Just dropped).",
+   "source_link": "https://www.instagram.com/reel/DhldH4kC-pb/",
+   "buy": "https://brittmillsdesign.com",
+   "url": "https://brittmillsdesign.com"
+  },
+  {
    "partner": true,
    "urgency": "LATER",
    "found": "2026-12-30T09:40",
@@ -1324,19 +1343,19 @@
   {
    "partner": true,
    "urgency": "LATER",
-   "found": "2026-12-28T13:30",
+   "found": "2026-12-30T18:55",
    "date": "",
    "day": "",
-   "time": "February 2027, no exact date",
+   "time": "late January 2027, no exact date",
    "brand": "Mahj Mood",
    "new": true,
    "tag": "tiles",
-   "what": "Mahj Manor tiles are coming in February: coral and gold marble swirl faces, a take on classic faces. No exact date yet.",
+   "what": "Mahj Manor tiles arrive late January: coral pink and gold marble swirl faces, a take on classic faces. No exact date yet.",
    "buy": "https://mahjmood.com",
    "url": "https://mahjmood.com",
-   "source": "IG post Mon 12/28",
+   "source": "IG reel Wed 12/30",
    "source_kind": "social",
-   "source_link": "https://www.instagram.com/p/Dhf2Cw3xavH/",
+   "source_link": "https://www.instagram.com/reel/DhlwpwmMank/",
    "new_proof": {
     "kind": "post",
     "link": "https://www.instagram.com/p/Dhf2Cw3xavH/"
@@ -11115,7 +11134,7 @@
    "url": "https://themahjonghouse.com/collections/the-classic-collection"
   }
  ],
- "updated": "2026-12-30T13:50",
+ "updated": "2026-12-30T18:55",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
