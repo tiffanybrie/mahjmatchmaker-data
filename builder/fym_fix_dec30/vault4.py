@@ -20,7 +20,8 @@ def apply(g):
         key = 'ret:' + sl; pk = 'ap' + key_id(key); put(pk, webp_uri(sq, 70), 170, 170)
         T[key] = dict(full=g['PIN'] + f"{g['TAG']}/{sl}.jpg", n=v['name'], bn=v['brand'], u=v['album'], dc='', pa=False, nc=False, rt=True, pile=pk,
                       src=v['photo'], tw=.87, oos=1, so=1, lg=0)
-        ms = [[k, [r for r in rs if r in R]] for k, rs in v['m'] if k in M and not M[k].get('hid')]
+        lm = D.get('lm') or {}                      # gate [36]: her own rack picks for a mat lead, then the album page's racks
+        ms = [[k, list(dict.fromkeys([*(lm.get(k) or []), *[r for r in rs if r in R]]))] for k, rs in v['m'] if k in M and not M[k].get('hid')]
         tm = next(s for s in S if s.get('tile') == 'ret:lola')
         s = {k: x for k, x in tm.items() if k not in ('cr', 'fp', 'fz', 'sb', 'hid', 'bsw')}
         s.update(slug=sl, name=v['name'], maker=v['brand'], tile=key, tc=v['back'], m=ms, album=v['album'], tag='', rank=list(tm['rank']), cr=[])
@@ -33,6 +34,12 @@ def apply(g):
                                   'change': 'Added to the app (retired set, has an album)', 'cls': None, 'img': g['jpg_uri'](th, 70), 'slug': sl})
         done.append(f"{v['name']} ({len(ms)} matches)")
     if done:
+        import sys
+        sys.path.insert(0, REPO + 'builder/fym_fix_oct21'); import album_order as _AO
+        D['ao'] = _AO.compute(D)[0]                  # gate [16]: her picks follow the live album order
+        lp = REPO + 'builder/fym_flags/locks.json'; L = g['jload'](lp)
+        for sl, v in todo.items(): L['tiles'].setdefault('ret:' + sl, {'set': v['name'], 'src': v['photo']})   # gate [1]: the album photo is locked
+        g['jsave'](lp, L)
         p = REPO + 'config/album-fym-sets.json'; A = g['jload'](p)
         for sl in todo:
             if sl in A['colorcards']: A['colorcards'][sl] = sl
