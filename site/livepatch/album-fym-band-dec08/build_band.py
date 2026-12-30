@@ -1,7 +1,7 @@
 """Album page add-ons (Tiffany Dec 8 2026 1:10-1:28pm): (1) the dating-profile carousel under the colour card, (2) the Find Your Mat-ch ad band.
 Fonts: NONE set here. Headings, kicker and body inherit the album page's own type (Shrikhand h2, Bitter body, .mm3-kicker, .mm3-btn).
 Usage: python3 build_band.py  -> sections.html (Beaumont). SET / BRAND / slides / assets are the only per-album inputs."""
-SHA_SOC = 'b53c3c56661d54363c66aa0f7f4fc74aa8a5ea45'; SHA_BAND = 'cb7ebad3085e7c9fa67d80419470efef8ecbe3ca'
+SHA_SOC = 'b53c3c56661d54363c66aa0f7f4fc74aa8a5ea45'; SHA_BAND = '5ce8b12f54c70add899fb693f4d022123ea22d72'
 CDN = 'https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@'
 SET, BRAND, KEY = 'Beaumont', 'Oh My Mahjong', 'beaumont'
 slides = ['1', '2', '3', '4', '5', '6', '6b-play-the-field', '6c-play-the-field-2', '7']
@@ -79,3 +79,7 @@ html = f'''<style>
 <script>(function(){{var c=document.querySelector('.mmx-car'),d=document.querySelectorAll('.mmx-dots i');if(!c)return;function u(){{var w=c.firstElementChild.getBoundingClientRect().width+12,k=Math.round(c.scrollLeft/w);d.forEach(function(x,i){{x.classList.toggle('on',i===k)}})}}c.addEventListener('scroll',u,{{passive:true}});u()}})();</script>
 '''
 open(__file__.rsplit('/', 1)[0] + '/sections.html', 'w').write(html)
+import re
+band = re.sub(r'<section class="mmx-prof".*?</section>\n', '', html, flags=re.S)
+band = re.sub(r'<script>.*?</script>\n', '', band, flags=re.S)
+open(__file__.rsplit('/', 1)[0] + f'/band-{KEY}.html', 'w').write(band)
