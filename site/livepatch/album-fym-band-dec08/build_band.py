@@ -8,6 +8,8 @@ SET, BRAND, KEY = sys.argv[1:4] if len(sys.argv) > 3 else ('Beaumont', 'Oh My Ma
 slides = ['1', '2', '3', '4', '5', '6', '6b-play-the-field', '6c-play-the-field-2', '7']
 # a long set name must be free to wrap before "yourself" or the headline is cut off on wide screens (Year of the Goat, Dec 30)
 HEAD = f'<span class="mmx-nw">{SET} yourself</span>' if len(SET) <= 10 else f'<span class="mmx-nw">{SET}</span> yourself'
+# same reason on phones: the one-line button spills out of the card with a long name
+BTN = '' if len(SET) <= 10 else ' style="white-space:normal;text-align:center;line-height:1.3"'
 car = ''.join(f'<div class="mmx-sl"><img src="{CDN}{SHA_SOC}/assets/social/{KEY}-launch/intro-framed/{s}.jpg" data-lb="" alt="{SET} dating profile, card {n}" loading="lazy" width="1080" height="1350"></div>' for n, s in enumerate(slides, 1))
 B = f'{CDN}{SHA_BAND}/assets/albums/fym-band/{KEY}/'
 steps = [('1', 'Tiles', f'Start with {SET}.'),
@@ -76,7 +78,7 @@ html = f'''<style>
 <div class="mmx-copy">
 <p class="mmx-lead">Below are my matches. Make your own in <strong class="mmx-nw">Find <em>Your</em> Mat&#8209;ch&trade;</strong>: see {SET} on any mat, add racks, and shop your match.</p>
 <ul class="mmx-chips">{''.join(f'<li><b>{n}</b>{t}</li>' for n, t, d in steps)}</ul>
-<p class="mmx-go"><a class="mm3-btn mm3-btn-l" href="https://www.mahjmatchmaker.com/find-your-match">Match {SET} in Find Your Mat-ch</a></p>
+<p class="mmx-go"><a class="mm3-btn mm3-btn-l"{BTN} href="https://www.mahjmatchmaker.com/find-your-match">Match {SET} in Find Your Mat-ch</a></p>
 <p class="mmx-codeline">Code <span class="mmx-code">MAHJMATCH</span> saves at <span class="mmx-nw">{BRAND}.</span></p></div>
 </div></section>
 <script>(function(){{var c=document.querySelector('.mmx-car'),d=document.querySelectorAll('.mmx-dots i');if(!c)return;function u(){{var w=c.firstElementChild.getBoundingClientRect().width+12,k=Math.round(c.scrollLeft/w);d.forEach(function(x,i){{x.classList.toggle('on',i===k)}})}}c.addEventListener('scroll',u,{{passive:true}});u()}})();</script>
