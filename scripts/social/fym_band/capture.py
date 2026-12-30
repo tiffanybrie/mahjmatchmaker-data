@@ -14,13 +14,16 @@ PAIRS = {'beaumont': [('Jade', 'Carrara Rack & Pusher Set'), ('Hawthorne', 'Blon
          'year-of-the-goat': [('Year of the Goat', 'Macaron Purple'), ('Anastasia', 'Cornflower Blue Scalloped'), ('Flor de Oro', 'Macaron Pink'),
                               ('Chantilly', 'Macaron Purple'), ('Jade', 'Peace Love Mahjong Pink')],
          'oasis': [('Elysium', 'Peace Love Mahjong Pink'), ('Lotus Cove', 'Cornflower Blue Scalloped'), ('Flor de Oro', 'Macaron Pink'),
-                   ('Jade', 'Carrara Rack & Pusher Set'), ('Lorelei', 'Macaron Pink')]}[SLUG]
+                   ('Jade', 'Carrara Rack & Pusher Set'), ('Lorelei', 'Macaron Pink')],
+         'deco-indigo': [('Deco Dragon (Mulberry)', 'Macaron Pink'), ('Deco Dragon (Indigo)', 'Carrara Rack & Pusher Set'), ('East Meets West', 'Macaron Purple'),
+                         ('Deco Dragon (Lagoon)', 'Peace Love Mahjong Pink'), ('Vegan Leather', 'Cornflower Blue Scalloped')]}[SLUG]
+APPSET = {'deco-indigo': 'bam-bird-boutique-deco-indigo', 'deco-lagoon': 'bam-bird-boutique-deco', 'deco-mulberry': 'bam-bird-boutique-deco-mulberry'}.get(SLUG, SLUG)
 live = json.loads(subprocess.check_output(['gh', 'api', 'repos/tiffanybrie/mahjmatchmaker-data/contents/site-app/live.json?ref=fym-site-preview', '-H', 'Accept: application/vnd.github.raw']))
 HTML = urllib.request.urlopen(live['index']).read().decode()
 def app(p):
     b = p.chromium.launch(args=['--no-sandbox']); pg = b.new_context(viewport={'width': 390, 'height': 844}, device_scale_factor=3).new_page()
     pg.route('https://fym.local/**', lambda r: r.fulfill(content_type='text/html; charset=utf-8', body=HTML))
-    pg.goto(f'https://fym.local/find-your-match?set={SLUG}'); pg.wait_for_timeout(10000)
+    pg.goto(f'https://fym.local/find-your-match?set={APPSET}'); pg.wait_for_timeout(10000)
     if pg.locator('button.sameb:visible').count(): pg.locator('button.sameb').first.click(); pg.wait_for_timeout(2500)
     return b, pg
 def pick(pg, tab, q):
