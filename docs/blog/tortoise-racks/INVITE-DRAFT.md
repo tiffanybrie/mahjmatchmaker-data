@@ -1,5 +1,5 @@
 # Partner invite: tortoise rack guide (DRAFT, not sent; needs her yes on this exact text)
-To, one email each: Bam Bird Boutique, Anders Ruff, Mahj Mood, Sweet Jojo, Mahj Pit, Noli June. From mahjmatchmaker@, Gmail web, her signature.
+To, one email each: Bam Bird Boutique, Anders Ruff, Mahj Mood, Sweet Jojo, Mahj Pit, Noli June, Mahjong Register (added Dec 30 5:58pm). From mahjmatchmaker@, Gmail web, her signature.
 
 Subject: Your tortoise racks in our side-by-side comparison guide?
 
