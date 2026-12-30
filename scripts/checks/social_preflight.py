@@ -18,6 +18,8 @@ Checks:
      LoveShackFancy x Oh My Mahjong) must say its collab pieces take no codes
   F  every reel: scripts/checks/reel_motion_check.py PASS (every frame read: length, stutter, flash frames, colour streaks at the
      frame edge such as the smeared end-card logo rows, end card on screen 3 s or more). Added Dec 30 2026.
+  G  every still: scripts/checks/post_layout_check.py (white brand-suite ground, never the old blush + circles; picture not
+     run into the headline; no dead band). Added Dec 30 2026 from the Beaumont end card she posted unhappy.
   E  no image or reel frame shows a Find Your Mat-ch mat marked "(retired)" or "Sold out" (OCR, tesseract required)
 """
 import os, sys, re, json, glob, hashlib, subprocess, shutil, datetime as dt, io
@@ -103,6 +105,12 @@ for f in imgs:
         cs = S.cover_style(f)
         if h not in regc and cs[0] != 'current' and 'middle' not in name:
             F.append(f'B {r}: cover is {cs[0]}-style ({cs[1]} {cs[2]}) and is not the register cover; use {E_ and (E_.get("reel_cover_tall") if tall else E_.get("cover"))}')
+for f in imgs:
+    if man.get('layout_skip') and os.path.basename(f) in man['layout_skip']: continue
+    lc = subprocess.run(['python3', os.path.join(ROOT, 'scripts/checks/post_layout_check.py'), f], capture_output=True, text=True, cwd=ROOT)
+    for l in lc.stdout.splitlines():
+        if l.startswith('  - '): F.append(f'G {os.path.relpath(f, D)}: {l[4:]}')
+OK.append(f'G {len(imgs)} image(s): white ground, picture clear of the headline, no dead band')
 OK.append(f'C/E {len(imgs)} image(s) checked against old cover/card styles, {len(retired)} retired files and OCR')
 for f in reels:
     r = os.path.relpath(f, D)
