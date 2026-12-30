@@ -30,3 +30,17 @@ Mahj Tile Haus gift box, Sunday bag, Virora. For Virora this also covers their a
 
 ## Stories (the day the guide goes live)
 Group shot with a poll (which would you pick), one weigh-in clip, one side profile, link sticker to the guide.
+
+## Group shot: how to shoot it so every format works (Dec 30 5:39pm, her ask; mock-ups in mockups/)
+She wants: all racks side by side in the same light, labelled DIGITALLY (white box labels, no physical labels), a hero with 5 racks above and 5 below a title band, and a labelled version. Racks lie horizontal and stack down the frame (10 will not fit across a phone).
+- One layout covers both: stack all 10 with their left ends lined up, pushers on the front, equal gaps (about one rack's depth). Order top to bottom = heaviest to lightest, Oh My Mahjong (the short one) last.
+- Leave a BIG gap after the fifth rack (about three racks deep). The title band sits there. Then shoot a second frame with the gap closed, for the labelled version.
+- Plain light surface with no pattern (white foam board or a plain light mat). Window light from the side; no overhead light, no phone shadow.
+- Phone directly overhead and level. Leave clear surface on all four sides (a hand's width) so the picture can be cropped tall, square and wide.
+- Take each frame twice: phone held tall, phone held wide.
+- Labels go on the LEFT end of each rack, so keep the left ends clean (no tiles or props there).
+
+## Voice plan (her question: what does she actually do on camera)
+- Face to camera = three short lines only, 5 to 8 seconds each, one take each. Everything else is overhead footage with no sound.
+- Voiceover = recorded afterwards as a phone voice memo, reading 6 to 8 short lines Claude writes from her own script words. About 25 seconds of talking for the main reel.
+- She sends the clips and the voice memo; Claude cuts the reel, lays the voice over the overhead shots, adds labels, captions and the end card, runs the motion check, and returns it with a cover.
