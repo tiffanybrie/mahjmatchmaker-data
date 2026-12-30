@@ -4,6 +4,28 @@
  "this_week": [
   {
    "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-30T13:45",
+   "date": "2026-12-30",
+   "day": "Wed 12/30",
+   "time": "5pm ET",
+   "brand": "Bird & Bamboo",
+   "tag": "racks",
+   "new": true,
+   "what": "New Imperfect Racks go on their site today at 5pm ET: stained wooden racks with a little more natural color variation, canvas rack bag included, already discounted (19, 20 and 21 inch; sets of 4 and double racks).",
+   "buy": "https://birdandbamboo.com/products/20-inch-wooden-mahjong-rack-pusher-set-w-rack-bag",
+   "url": "https://birdandbamboo.com/products/20-inch-wooden-mahjong-rack-pusher-set-w-rack-bag",
+   "source": "brand affiliate email Wed 12/30",
+   "source_kind": "email",
+   "source_link": "https://www.instagram.com/p/DhlPdZORL-j/",
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/p/DhlPdZORL-j/"
+   },
+   "img": "https://cdn.shopify.com/s/files/1/0668/7293/4552/files/Untitled_1080_x_1080_px_3.png?v=1765073074"
+  },
+  {
+   "partner": true,
    "urgency": "SOON",
    "found": "2026-12-30T09:35",
    "date": "2027-01-01",
@@ -1250,15 +1272,18 @@
   {
    "partner": true,
    "brand": "Amahj",
-   "what": "On the Mountain Stamped Set, a new tile set inspired by snowy slopes and apres-ski, is coming soon. No date yet.",
+   "what": "On the Mountain Stamped Set, a new tile set with log cabins, chairlifts, toasty marshmallows and a handsome ram, is coming this January in travel size and regular. No exact date yet.",
    "tag": "tiles",
    "new": true,
    "urgency": "LATER",
    "date": "",
    "found": "2026-12-02T13:40",
    "url": "https://amahjline.com",
-   "source": "https://www.instagram.com/reel/DgatRYmpzn_/",
-   "source_kind": "social"
+   "source": "https://www.instagram.com/reel/DhjZT-oxZQz/",
+   "source_kind": "social",
+   "time": "January, no exact date yet",
+   "source_link": "https://www.instagram.com/reel/DhjZT-oxZQz/",
+   "found_update": "2026-12-30T13:45"
   },
   {
    "partner": true,
@@ -1558,6 +1583,101 @@
   }
  ],
  "just_dropped": [
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-30T13:45",
+   "date": "2026-12-30",
+   "day": "Wed 12/30",
+   "time": "Live now",
+   "brand": "Mahjong by SI",
+   "tag": "mats",
+   "new": true,
+   "what": "Their last Midweek Drop of 2026 is five new mats, in neoprene or leatherette.",
+   "buy": "https://mahjongbysi.com",
+   "url": "https://mahjongbysi.com",
+   "source": "IG post Wed 12/30 10:05am ET",
+   "source_kind": "social",
+   "source_link": "https://www.instagram.com/p/Dhk7x8FD4ET/",
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/p/Dhk7x8FD4ET/"
+   },
+   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/mahjong-by-si-midweek-drop-dec30/post.jpg"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-30T13:45",
+   "date": "2026-12-30",
+   "day": "Wed 12/30",
+   "time": "Live now",
+   "brand": "Anders Ruff",
+   "tag": "mats",
+   "restock": true,
+   "what": "Three mats are back in stock: Mahj in Bloom, Mahj & The City and Eau de Mahj.",
+   "buy": "https://shop.andersruff.com/products/mahj-in-bloom-mahjong-mat",
+   "url": "https://shop.andersruff.com/products/mahj-in-bloom-mahjong-mat",
+   "source": "store",
+   "source_kind": "store",
+   "img": "https://cdn.shopify.com/s/files/1/0593/2200/7719/files/Mahjong-Mat-21.jpg?v=1782939199"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-30T13:45",
+   "date": "2026-12-30",
+   "day": "Wed 12/30",
+   "time": "Live now",
+   "brand": "Sweet Jojo Mahjong",
+   "tag": "tiles",
+   "new": false,
+   "what": "Both Italian Summer tile sets (Blue and Yellow) are in stock now and ship right away; pre-orders ship by the end of December.",
+   "buy": "https://sweetjojomahjong.com/products/mahj-italiansummer-bu-american-mahjong-tile-set",
+   "url": "https://sweetjojomahjong.com/products/mahj-italiansummer-bu-american-mahjong-tile-set",
+   "source": "IG post Wed 12/30 9:35am ET",
+   "source_kind": "social",
+   "source_link": "https://www.instagram.com/p/Dhk4MM2IQJ3/",
+   "img": "https://cdn.shopify.com/s/files/1/0703/0685/7037/files/ItalianSummer-BU_Mahjong_Main_LARGE_TEMP_e6e8fb20-c233-45a0-85fa-a245a447e7b6.jpg?v=1794514697",
+   "restock": true
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-30T13:25",
+   "date": "2026-12-30",
+   "day": "Wed 12/30",
+   "time": "LIVE now",
+   "brand": "Brewtifully",
+   "what": "New mats on their site: Round Quilted Topper: Spring, Dynasty, Mid Mod & More (24\", 32\" or 40\"), Round Quilted Topper: Holiday & Seasonal Designs (24\", 32\" or 40\"), Round Quilted Topper: Everyday Designs (24\", 32\" or 40\"), Round Mat with Fringe or Pom-Poms: Spring, Dynasty, Mid Mod & More (36\"), and 2 more.",
+   "tag": "mat",
+   "new": true,
+   "buy": "https://shop.brewtifully.com/products/round-quilted-mahjong-topper-spring-dynasty-mid-mod-more",
+   "url": "https://shop.brewtifully.com/products/round-quilted-mahjong-topper-spring-dynasty-mid-mod-more",
+   "img": "https://cdn.shopify.com/s/files/1/0558/4850/1302/files/Dynasty_Black_-_Round_Quilted.jpg?v=1798623050",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "brand_watch_autoadd (store read, no judgement step)",
+   "handles": [
+    "round-quilted-mahjong-topper-spring-dynasty-mid-mod-more",
+    "round-quilted-mahjong-topper-holiday-seasonal",
+    "round-quilted-mahjong-topper-everyday",
+    "round-mahjong-mat-fringe-pom-pom-spring-dynasty-mid-mod-more",
+    "round-mahjong-mat-fringe-pom-pom-holiday-seasonal",
+    "round-mahjong-mat-fringe-pom-pom-everyday"
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "round-quilted-mahjong-topper-spring-dynasty-mid-mod-more": "2026-12-30",
+     "round-quilted-mahjong-topper-holiday-seasonal": "2026-12-30",
+     "round-quilted-mahjong-topper-everyday": "2026-12-30",
+     "round-mahjong-mat-fringe-pom-pom-spring-dynasty-mid-mod-more": "2026-12-30",
+     "round-mahjong-mat-fringe-pom-pom-holiday-seasonal": "2026-12-30",
+     "round-mahjong-mat-fringe-pom-pom-everyday": "2026-12-30"
+    }
+   }
+  },
   {
    "partner": true,
    "urgency": "NOW",
@@ -9244,6 +9364,27 @@
  ],
  "sales": [
   {
+   "brand": "Bird & Bamboo",
+   "partner": true,
+   "approved": true,
+   "tag": "sale",
+   "urgency": "NOW",
+   "found": "2026-12-30T13:45",
+   "date": "2026-12-30",
+   "day": "Wed 12/30",
+   "time": "today 1pm ET through Thu 12/31 midnight ET",
+   "ends": "2026-12-31",
+   "what": "End of Year Sale: 20% off everything on their site, wooden racks included (the new Imperfect Racks are excluded). No code needed; sale ends Thu 12/31 at midnight ET.",
+   "source": "brand affiliate email Wed 12/30 + IG post",
+   "source_kind": "email",
+   "source_link": "https://www.instagram.com/p/DhlPdZORL-j/",
+   "buy": "https://birdandbamboo.com",
+   "url": "https://birdandbamboo.com",
+   "nocode": true,
+   "save_note": "Our code does not stack with this sale. Shop through our link.",
+   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/bird-and-bamboo-eoy-sale-dec30/post.jpg"
+  },
+  {
    "brand": "Sweet Jojo Mahjong",
    "partner": true,
    "approved": null,
@@ -9252,8 +9393,8 @@
    "found": "2026-12-27T09:30",
    "date": "2026-12-27",
    "day": "Sun 12/27",
-   "time": "Pink Pagoda and Shabby Pink: Sun 12/27 9am ET to Mon 12/28 9am ET",
-   "ends": "2026-12-28",
+   "time": "Pink Pagoda and Shabby Pink: Sun 12/27 9am ET to Mon 12/28 9am ET (last price drop Wed 12/30 9am ET to Thu 12/31 9am ET)",
+   "ends": "2026-12-31",
    "what": "24-hour tile set price drops, one set at a time. Sun 12/27 9am ET to Mon 12/28 9am ET: Pink Pagoda and Shabby Pink are $209.99 each (regularly $249.99). Mon 12/28: Mint Green Royal Palm $209.99. Tue 12/29: Judaica Pearl $269.99. Wed 12/30: Sage Green Vintage Paradise and Sage Green Woodland $209.99 each. Code MAHJMATCH stacks with every price drop.",
    "source": "brand email Sun 12/27",
    "source_kind": "email",
@@ -10972,7 +11113,7 @@
    "url": "https://themahjonghouse.com/collections/the-classic-collection"
   }
  ],
- "updated": "2026-12-30T09:45",
+ "updated": "2026-12-30T13:50",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
