@@ -20,6 +20,8 @@ Checks:
      frame edge such as the smeared end-card logo rows, end card on screen 3 s or more). Added Dec 30 2026.
   G  every still: scripts/checks/post_layout_check.py (white brand-suite ground, never the old blush + circles; picture not
      run into the headline; no dead band). Added Dec 30 2026 from the Beaumont end card she posted unhappy.
+  H  every grid-facing picture (reel cover, highlight post first image, dating-profile first image; preflight.json
+     "grid_faces": [...], default = files named *cover*) shows the code MAHJMATCH (OCR). Added Dec 30 2026.
   E  no image or reel frame shows a Find Your Mat-ch mat marked "(retired)" or "Sold out" (OCR, tesseract required)
 """
 import os, sys, re, json, glob, hashlib, subprocess, shutil, datetime as dt, io
@@ -111,6 +113,13 @@ for f in imgs:
     for l in lc.stdout.splitlines():
         if l.startswith('  - '): F.append(f'G {os.path.relpath(f, D)}: {l[4:]}')
 OK.append(f'G {len(imgs)} image(s): white ground, picture clear of the headline, no dead band')
+# H: every picture that shows on the profile grid carries the code where it can be read
+faces = [f for f in imgs if os.path.basename(f) in man.get('grid_faces', [])] or [f for f in imgs if 'cover' in os.path.basename(f).lower()]
+if not (E_ and E_.get('code_applies') is False) and not man.get('no_code_on_face'):
+    for f in faces:
+        t = ocr_text(Image.open(f).convert('RGB'))
+        if 'MAHJMATCH' not in t.upper().replace(' ', ''): F.append(f'H {os.path.relpath(f, D)}: this picture shows on the profile grid and does not show the code MAHJMATCH (cover, highlight post first image and profile carousel first image all carry "<Brand> discount code: MAHJMATCH")')
+    OK.append(f'H {len(faces)} grid-facing image(s) read for the code')
 OK.append(f'C/E {len(imgs)} image(s) checked against old cover/card styles, {len(retired)} retired files and OCR')
 for f in reels:
     r = os.path.relpath(f, D)
