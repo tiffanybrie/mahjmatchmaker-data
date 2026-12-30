@@ -12,7 +12,9 @@ PAIRS = {'beaumont': [('Jade', 'Carrara Rack & Pusher Set'), ('Hawthorne', 'Blon
                       ('Palomino', 'Blue Lace Agate Rack and Pusher Set'), ('Serendipity', 'Blond Tortoise Rack and Pusher Set')],
          # Year of the Goat: the round-3 pairs from Dec 10 (album mats only, contrasting racks; the Goat mat keeps her own lilac pick)
          'year-of-the-goat': [('Year of the Goat', 'Macaron Purple'), ('Anastasia', 'Cornflower Blue Scalloped'), ('Flor de Oro', 'Macaron Pink'),
-                              ('Chantilly', 'Macaron Purple'), ('Jade', 'Peace Love Mahjong Pink')]}[SLUG]
+                              ('Chantilly', 'Macaron Purple'), ('Jade', 'Peace Love Mahjong Pink')],
+         'oasis': [('Elysium', 'Peace Love Mahjong Pink'), ('Lotus Cove', 'Cornflower Blue Scalloped'), ('Flor de Oro', 'Macaron Pink'),
+                   ('Jade', 'Carrara Rack & Pusher Set'), ('Lorelei', 'Macaron Pink')]}[SLUG]
 live = json.loads(subprocess.check_output(['gh', 'api', 'repos/tiffanybrie/mahjmatchmaker-data/contents/site-app/live.json?ref=fym-site-preview', '-H', 'Accept: application/vnd.github.raw']))
 HTML = urllib.request.urlopen(live['index']).read().decode()
 def app(p):
