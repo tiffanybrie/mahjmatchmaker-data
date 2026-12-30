@@ -1,6 +1,7 @@
-# Signed-out Google checks: the LIVE instructions (trig_01TrcH2FCXreVCm8R2JMJrmF, her new laptop)
-Pasted by Tiffany Dec 30 2026 3:37pm from the task's settings (no copy had been saved when the task was rebuilt Dec 28; docs/google/GOOGLE-CHECK-PROMPT.md is the OLD task's text). RULE: whoever changes this task saves the full new text here in the same sitting.
-Change Dec 30 2026 3:4xpm (her yes 3:32pm): step 4 (d) SOCIAL POSTS added. Nothing else changed.
+# Signed-out Google checks: the instructions (pasted by Tiffany Dec 30 2026 3:37pm from the task's settings on her computer)
+LIVE TASK = trig_01LZAp2zdxr6x6cAff2UTxyA ("Google checks", the Windows PC copy, docs/status/tasks-pc-2026-12-29.md). The "new laptop" copy trig_01TrcH2FCXreVCm8R2JMJrmF is OFF.
+STATE Dec 30 3:4xpm: Main sent the text below (her paste + step 4 (d) SOCIAL POSTS, her yes 3:32pm) to trig_01TrcH2F... by mistake: that copy is disabled, so nothing changed in what runs. The LIVE PC task has NOT been changed yet: auto mode blocked Main from writing to it; waiting on her approval. Not confirmed which copy her paste came from.
+RULE: whoever changes this task saves the full new text here in the same sitting, with the task id.
 
 ```
 Mahj Matchmaker (Tiffany): SIGNED-OUT GOOGLE CODE CHECK, 10 runs a day. Tiffany Dec 9: "These are the most important checks we do. I should never have to ask whether it ran or what it found; HQ must show it." Keep usage low: do exactly this. Do not clone any repo. Do not message Tiffany except step 7. Never edit any code page, Squarespace page or other task from this task (Oh My Mahjong's drop is Main's job).
