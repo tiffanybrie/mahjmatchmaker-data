@@ -3364,14 +3364,14 @@
    "brand": "Virora Mahjong",
    "product": "Charmille tile set (pearly pink swirls, cherry red)",
    "type": "launch",
-   "window": "Coming soon, no date",
-   "source": "IG reel Mon 12/28",
-   "sourceUrl": "https://www.instagram.com/reel/Dhg29wHgdGA/",
+   "window": "Preorders open Fri 1/1 5pm PT (7pm CT)",
+   "source": "IG post Tue 12/29 9:21pm ET",
+   "sourceUrl": "https://www.instagram.com/p/DhjkT2VBfx7/",
    "album": false,
    "affiliate": true,
    "priority": 3,
-   "contentTiming": "Public teaser; date TBD. Watch for the drop day.",
-   "date": "2027-01"
+   "contentTiming": "Preorders open Fri 1/1 at 5pm PT. Product page is up, tagged coming soon.",
+   "date": "2027-01-01"
   },
   {
    "id": "tdt-january-travel",
@@ -3414,6 +3414,20 @@
    "priority": 1,
    "contentTiming": "Sneak peek public on IG; Brand Watch Coming soon.",
    "date": "2027-01"
+  },
+  {
+   "id": "plm-new-tiles-jan13",
+   "brand": "Peace Love Mahjong",
+   "product": "New tile set (cocktail-themed teaser, name not announced)",
+   "type": "launch",
+   "window": "Wed 1/13/27",
+   "source": "IG post Tue 12/29",
+   "sourceUrl": "https://www.instagram.com/p/DhgI8UnTAnh/",
+   "album": false,
+   "affiliate": true,
+   "priority": 3,
+   "contentTiming": "Public teaser 'Press for new tiles', coming 01.13.27. Watch for the name and photos.",
+   "date": "2027-01-13"
   }
  ],
  "sources": {

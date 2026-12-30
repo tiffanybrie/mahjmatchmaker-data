@@ -1,19 +1,103 @@
-# Partner launches & restocks (2026-12-29 23:24 UTC)
+# Partner launches & restocks (2026-12-30 14:24 UTC)
 
-## Since last run: 4 to act on
-- **NEW** Anders Ruff · Bam Birds & The Bees Mahjong Tile Set (tiles) · https://shop.andersruff.com/products/bam-bird-the-bees-mahjong-tile-set
-- **NEW** Anders Ruff · Harbor House Mahjong Tile Set (tiles) · https://shop.andersruff.com/products/mahjong-tile-set-template-copy
-- **RESTOCK** Mac + Miller Mahjong · Golden Heirloom Travel Mahjong Set (travel tiles) · Default Title · https://www.macandmillermahjong.com/products/heirloom-travel-tile-set
-- **RESTOCK** Middle & Main Mahjong · Charleston Tiles- A South Carolina Inspired Mahjong Set (tiles) · Default Title · https://www.middleandmainmahjong.com/products/charleston-tiles-a-south-carolina-inspired-mahjong-set
+## Since last run: 44 to act on
+- **NEW** Anders Ruff · Bam Bees & Blossoms Mahjong Mat (mat) · https://shop.andersruff.com/products/bam-bees-blossoms-mahjong-mat
+- **NEW** Mac + Miller Mahjong · Red, White, & Blues Collection Mahjong Mat (mat) · https://www.macandmillermahjong.com/products/perfectly-imperfect-collection-discounted-red-white-blues-collection-mahjong-mat-copy
+- **NEW** Virora Mahjong · Charmille mahjong tiles (tiles) · https://www.viroramahjong.com/products/charmille-mahjong-tiles
+- **RESTOCK** Virora Mahjong · Floréa  Mahjong Tiles (tiles) · Floréa - Purple 4 Layers · https://www.viroramahjong.com/products/florea
+- **NEW** Sunday Mahjong · Mini Sunday Cola Mahjong Rack Set (rack) · https://sundaymahjong.com/products/mini-sunday-cola-mahjong-rack-set
+- **RESTOCK** Sunday Mahjong · Mini Hummingbird Tile Set (travel tiles) · https://sundaymahjong.com/products/mini-hummingbird-tile-set
+- **NEW VARIANT** Sunday Mahjong · Mini Hummingbird Tile Set (travel tiles) · Tile Set, Bundle · https://sundaymahjong.com/products/mini-hummingbird-tile-set
+- **NEW** Let's Be Besties · Ripple Effect MPress Art • Design • Craft Artist Mahjong Mat (mat) · https://letsbebesties.com/products/ripple-effect-mpress-art-design-craft-artist-mahjong-mat
+- **NEW** Let's Be Besties · The Big Easy Lillian Claire Designs Artist Mahjong Mat (mat) · https://letsbebesties.com/products/the-big-easy-lillian-claire-designs-artist-mahjong-mat
+- **NEW** Splash of Color · Pink Bejeweled Travel Mahjong Tile Racks (rack) · https://splashofcolorco.com/products/pink-bejeweled-travel-mahjong-tile-racks
+- **NEW** Splash of Color · Pink Zebra Print Travel Mahjong Tile Racks 4pcs (rack) · https://splashofcolorco.com/products/pink-zebra-print-travel-mahjong-tile-racks-4pcs
+- **NEW** Brewtifully · Round Quilted Mahjong Topper: Spring, Dynasty, Mid Mod & More (24", 32" or 40") (mat) · https://shop.brewtifully.com/products/round-quilted-mahjong-topper-spring-dynasty-mid-mod-more
+- **NEW** Brewtifully · Round Quilted Mahjong Topper: Holiday & Seasonal Designs (24", 32" or 40") (mat) · https://shop.brewtifully.com/products/round-quilted-mahjong-topper-holiday-seasonal
+- **NEW** Brewtifully · Round Quilted Mahjong Topper: Everyday Designs (24", 32" or 40") (mat) · https://shop.brewtifully.com/products/round-quilted-mahjong-topper-everyday
+- **NEW** Brewtifully · Round Mahjong Mat with Fringe or Pom-Poms: Spring, Dynasty, Mid Mod & More (36") (mat) · https://shop.brewtifully.com/products/round-mahjong-mat-fringe-pom-pom-spring-dynasty-mid-mod-more
+- **NEW** Brewtifully · Round Mahjong Mat with Fringe or Pom-Poms: Holiday & Seasonal Designs (36") (mat) · https://shop.brewtifully.com/products/round-mahjong-mat-fringe-pom-pom-holiday-seasonal
+- **NEW** Brewtifully · Round Mahjong Mat with Fringe or Pom-Poms: Everyday Designs (36") (mat) · https://shop.brewtifully.com/products/round-mahjong-mat-fringe-pom-pom-everyday
+- **NEW** Brewtifully · Round Mahjong Mat: Spring, Dynasty, Mid Mod & More (34" or 42", With Bag) (mat) · https://shop.brewtifully.com/products/round-mahjong-mat-spring-dynasty-mid-mod-more
+- **NEW** Brewtifully · Round Mahjong Mat: Holiday & Seasonal Designs (34" or 42", With Bag) (mat) · https://shop.brewtifully.com/products/round-mahjong-mat-holiday-seasonal
+- **NEW** Brewtifully · Round Mahjong Mat: Everyday Designs (34" or 42", With Bag) (mat) · https://shop.brewtifully.com/products/round-mahjong-mat-everyday
+- **NEW** Brewtifully · Suede Felt Mahjong Mat, Travel Size: Spring, ReBloom & More (20.9", With Black Bag) (travel mat) · https://shop.brewtifully.com/products/suede-felt-mahjong-mat-travel-spring-rebloom-more
+- **NEW** Brewtifully · Suede Felt Mahjong Mat, Travel Size: Holiday & Seasonal Designs (20.9", With Black Bag) (travel mat) · https://shop.brewtifully.com/products/suede-felt-mahjong-mat-travel-holiday-seasonal
+- **NEW** Brewtifully · Suede Felt Mahjong Mat, Travel Size: Everyday Designs (20.9", With Black Bag) (travel mat) · https://shop.brewtifully.com/products/suede-felt-mahjong-mat-travel-everyday
+- **NEW** Brewtifully · Satin Neoprene Mahjong Mat, Full Size: Everyday Designs (31.5" or 33", With Bag) (mat) · https://shop.brewtifully.com/products/satin-neoprene-mahjong-mat-full-size-everyday
+- **NEW** Brewtifully · Satin Neoprene Mahjong Mat, Full Size: Holiday & Seasonal Designs (31.5" or 33", With Bag) (mat) · https://shop.brewtifully.com/products/satin-neoprene-mahjong-mat-full-size-holiday-seasonal
+- **NEW** Brewtifully · Satin Neoprene Mahjong Mat, Full Size: Spring, ReBloom & More (31.5" or 33", With Bag) (mat) · https://shop.brewtifully.com/products/satin-neoprene-mahjong-mat-full-size-spring-rebloom-more
+- **NEW** Brewtifully · Satin Neoprene Mahjong Mat, Travel Size: Spring, ReBloom & More (20.9", With Black Bag) (travel mat) · https://shop.brewtifully.com/products/satin-neoprene-mahjong-mat-travel-spring-rebloom-more
+- **NEW** Brewtifully · Satin Neoprene Mahjong Mat, Travel Size: Holiday & Seasonal Designs (20.9", With Black Bag) (travel mat) · https://shop.brewtifully.com/products/satin-neoprene-mahjong-mat-travel-holiday-seasonal
+- **NEW** Brewtifully · Satin Neoprene Mahjong Mat, Travel Size: Everyday Designs (20.9", With Black Bag) (travel mat) · https://shop.brewtifully.com/products/satin-neoprene-mahjong-mat-travel-everyday
+- **NEW** Brewtifully · Premium Leatherette Mahjong Mat, Full Size: Spring, ReBloom & More (33.5", Matching Pouch) (mat) · https://shop.brewtifully.com/products/premium-leatherette-mahjong-mat-spring-rebloom-more
+- **NEW** Brewtifully · Premium Leatherette Mahjong Mat, Full Size: Holiday & Seasonal Designs (33.5", Matching Pouch) (mat) · https://shop.brewtifully.com/products/premium-leatherette-mahjong-mat-holiday-seasonal
+- **NEW** Brewtifully · Premium Leatherette Mahjong Mat, Full Size: Everyday Designs (33.5", Matching Pouch) (mat) · https://shop.brewtifully.com/products/premium-leatherette-mahjong-mat-everyday
+- **NEW** Brewtifully · Intro Leatherette Mahjong Mat, Full Size: Spring, ReBloom & More (31.5" or 33", No Pouch) (mat) · https://shop.brewtifully.com/products/intro-leatherette-mahjong-mat-full-size-spring-rebloom-more
+- **NEW** Brewtifully · Intro Leatherette Mahjong Mat, Full Size: Holiday & Seasonal Designs (31.5" or 33", No Pouch) (mat) · https://shop.brewtifully.com/products/intro-leatherette-mahjong-mat-full-size-holiday-seasonal
+- **NEW** Brewtifully · Intro Leatherette Mahjong Mat, Full Size: Everyday Designs (31.5" or 33", No Pouch) (mat) · https://shop.brewtifully.com/products/intro-leatherette-mahjong-mat-full-size-everyday
+- **NEW** Brewtifully · Intro Leatherette Mahjong Mat, Travel Size: Spring, ReBloom & More (21" or 24", No Pouch) (travel mat) · https://shop.brewtifully.com/products/intro-leatherette-mahjong-mat-travel-spring-rebloom-more
+- **NEW** Brewtifully · Intro Leatherette Mahjong Mat, Travel Size: Holiday & Seasonal Designs (21" or 24", No Pouch) (travel mat) · https://shop.brewtifully.com/products/intro-leatherette-mahjong-mat-travel-holiday-seasonal
+- **NEW** Brewtifully · Intro Leatherette Mahjong Mat, Travel Size: Everyday Designs (21" or 24", No Pouch) (travel mat) · https://shop.brewtifully.com/products/intro-leatherette-mahjong-mat-travel-everyday
+- **NEW** Brewtifully · Chenille Rug Mahjong Mat, Full Size: Spring, ReBloom & More Designs (31.5" or 33", No Pouch) (mat) · https://shop.brewtifully.com/products/chenille-rug-mahjong-mat-full-size-spring-rebloom-more
+- **NEW** Brewtifully · Chenille Rug Mahjong Mat, Full Size: Holiday & Seasonal Designs (31.5" or 33", No Pouch) (mat) · https://shop.brewtifully.com/products/chenille-rug-mahjong-mat-full-size-holiday-seasonal
+- **NEW** Brewtifully · Chenille Rug Mahjong Mat, Full Size: Everyday Designs (31.5" or 33", No Pouch) (mat) · https://shop.brewtifully.com/products/chenille-rug-mahjong-mat-full-size-everyday
+- **NEW** Brewtifully · Chenille Rug Mahjong Mat, Travel Size: Spring, ReBloom & More Designs (22" or 24", No Pouch) (travel mat) · https://shop.brewtifully.com/products/chenille-rug-mahjong-mat-travel-spring-rebloom-more
+- **NEW** Brewtifully · Chenille Rug Mahjong Mat, Travel Size: Holiday & Seasonal Designs (22" or 24", No Pouch) (travel mat) · https://shop.brewtifully.com/products/chenille-rug-mahjong-mat-travel-holiday-seasonal
+- **NEW** Brewtifully · Chenille Rug Mahjong Mat, Travel Size: Everyday Designs (22" or 24", No Pouch) (travel mat) · https://shop.brewtifully.com/products/chenille-rug-mahjong-mat-travel-everyday
 
 ## Created/published in the last 7 days (tiles, mats, racks)
+- 2026-12-30 · Virora Mahjong · Charmille mahjong tiles (tiles) · NOT available · PREORDER/COMING SOON · https://www.viroramahjong.com/products/charmille-mahjong-tiles
+- 2026-12-30 · Splash of Color · Pink Bejeweled Travel Mahjong Tile Racks (rack) · available · https://splashofcolorco.com/products/pink-bejeweled-travel-mahjong-tile-racks
+- 2026-12-30 · Splash of Color · Pink Zebra Print Travel Mahjong Tile Racks 4pcs (rack) · available · https://splashofcolorco.com/products/pink-zebra-print-travel-mahjong-tile-racks-4pcs
+- 2026-12-30 · Brewtifully · Round Quilted Mahjong Topper: Spring, Dynasty, Mid Mod & More (24", 32" or 40") (mat) · available · https://shop.brewtifully.com/products/round-quilted-mahjong-topper-spring-dynasty-mid-mod-more
+- 2026-12-30 · Brewtifully · Round Quilted Mahjong Topper: Holiday & Seasonal Designs (24", 32" or 40") (mat) · available · https://shop.brewtifully.com/products/round-quilted-mahjong-topper-holiday-seasonal
+- 2026-12-30 · Brewtifully · Round Quilted Mahjong Topper: Everyday Designs (24", 32" or 40") (mat) · available · https://shop.brewtifully.com/products/round-quilted-mahjong-topper-everyday
+- 2026-12-30 · Brewtifully · Round Mahjong Mat with Fringe or Pom-Poms: Spring, Dynasty, Mid Mod & More (36") (mat) · available · https://shop.brewtifully.com/products/round-mahjong-mat-fringe-pom-pom-spring-dynasty-mid-mod-more
+- 2026-12-30 · Brewtifully · Round Mahjong Mat with Fringe or Pom-Poms: Holiday & Seasonal Designs (36") (mat) · available · https://shop.brewtifully.com/products/round-mahjong-mat-fringe-pom-pom-holiday-seasonal
+- 2026-12-30 · Brewtifully · Round Mahjong Mat with Fringe or Pom-Poms: Everyday Designs (36") (mat) · available · https://shop.brewtifully.com/products/round-mahjong-mat-fringe-pom-pom-everyday
+- 2026-12-30 · Brewtifully · Round Mahjong Mat: Spring, Dynasty, Mid Mod & More (34" or 42", With Bag) (mat) · available · https://shop.brewtifully.com/products/round-mahjong-mat-spring-dynasty-mid-mod-more
+- 2026-12-30 · Brewtifully · Round Mahjong Mat: Holiday & Seasonal Designs (34" or 42", With Bag) (mat) · available · https://shop.brewtifully.com/products/round-mahjong-mat-holiday-seasonal
+- 2026-12-30 · Brewtifully · Round Mahjong Mat: Everyday Designs (34" or 42", With Bag) (mat) · available · https://shop.brewtifully.com/products/round-mahjong-mat-everyday
+- 2026-12-30 · Brewtifully · Suede Felt Mahjong Mat, Travel Size: Spring, ReBloom & More (20.9", With Black Bag) (travel mat) · available · https://shop.brewtifully.com/products/suede-felt-mahjong-mat-travel-spring-rebloom-more
+- 2026-12-30 · Brewtifully · Suede Felt Mahjong Mat, Travel Size: Holiday & Seasonal Designs (20.9", With Black Bag) (travel mat) · available · https://shop.brewtifully.com/products/suede-felt-mahjong-mat-travel-holiday-seasonal
+- 2026-12-30 · Brewtifully · Suede Felt Mahjong Mat, Travel Size: Everyday Designs (20.9", With Black Bag) (travel mat) · available · https://shop.brewtifully.com/products/suede-felt-mahjong-mat-travel-everyday
+- 2026-12-30 · Brewtifully · Satin Neoprene Mahjong Mat, Full Size: Everyday Designs (31.5" or 33", With Bag) (mat) · available · https://shop.brewtifully.com/products/satin-neoprene-mahjong-mat-full-size-everyday
+- 2026-12-30 · Brewtifully · Satin Neoprene Mahjong Mat, Full Size: Holiday & Seasonal Designs (31.5" or 33", With Bag) (mat) · available · https://shop.brewtifully.com/products/satin-neoprene-mahjong-mat-full-size-holiday-seasonal
+- 2026-12-30 · Brewtifully · Satin Neoprene Mahjong Mat, Full Size: Spring, ReBloom & More (31.5" or 33", With Bag) (mat) · available · https://shop.brewtifully.com/products/satin-neoprene-mahjong-mat-full-size-spring-rebloom-more
+- 2026-12-30 · Brewtifully · Satin Neoprene Mahjong Mat, Travel Size: Spring, ReBloom & More (20.9", With Black Bag) (travel mat) · available · https://shop.brewtifully.com/products/satin-neoprene-mahjong-mat-travel-spring-rebloom-more
+- 2026-12-30 · Brewtifully · Satin Neoprene Mahjong Mat, Travel Size: Holiday & Seasonal Designs (20.9", With Black Bag) (travel mat) · available · https://shop.brewtifully.com/products/satin-neoprene-mahjong-mat-travel-holiday-seasonal
+- 2026-12-30 · Brewtifully · Satin Neoprene Mahjong Mat, Travel Size: Everyday Designs (20.9", With Black Bag) (travel mat) · available · https://shop.brewtifully.com/products/satin-neoprene-mahjong-mat-travel-everyday
+- 2026-12-30 · Brewtifully · Premium Leatherette Mahjong Mat, Full Size: Spring, ReBloom & More (33.5", Matching Pouch) (mat) · available · https://shop.brewtifully.com/products/premium-leatherette-mahjong-mat-spring-rebloom-more
+- 2026-12-30 · Brewtifully · Premium Leatherette Mahjong Mat, Full Size: Holiday & Seasonal Designs (33.5", Matching Pouch) (mat) · available · https://shop.brewtifully.com/products/premium-leatherette-mahjong-mat-holiday-seasonal
+- 2026-12-30 · Brewtifully · Premium Leatherette Mahjong Mat, Full Size: Everyday Designs (33.5", Matching Pouch) (mat) · available · https://shop.brewtifully.com/products/premium-leatherette-mahjong-mat-everyday
+- 2026-12-30 · Brewtifully · Intro Leatherette Mahjong Mat, Full Size: Spring, ReBloom & More (31.5" or 33", No Pouch) (mat) · available · https://shop.brewtifully.com/products/intro-leatherette-mahjong-mat-full-size-spring-rebloom-more
+- 2026-12-30 · Brewtifully · Intro Leatherette Mahjong Mat, Full Size: Holiday & Seasonal Designs (31.5" or 33", No Pouch) (mat) · available · https://shop.brewtifully.com/products/intro-leatherette-mahjong-mat-full-size-holiday-seasonal
+- 2026-12-30 · Brewtifully · Intro Leatherette Mahjong Mat, Full Size: Everyday Designs (31.5" or 33", No Pouch) (mat) · available · https://shop.brewtifully.com/products/intro-leatherette-mahjong-mat-full-size-everyday
+- 2026-12-30 · Brewtifully · Intro Leatherette Mahjong Mat, Travel Size: Spring, ReBloom & More (21" or 24", No Pouch) (travel mat) · available · https://shop.brewtifully.com/products/intro-leatherette-mahjong-mat-travel-spring-rebloom-more
+- 2026-12-30 · Brewtifully · Intro Leatherette Mahjong Mat, Travel Size: Holiday & Seasonal Designs (21" or 24", No Pouch) (travel mat) · available · https://shop.brewtifully.com/products/intro-leatherette-mahjong-mat-travel-holiday-seasonal
+- 2026-12-30 · Brewtifully · Intro Leatherette Mahjong Mat, Travel Size: Everyday Designs (21" or 24", No Pouch) (travel mat) · available · https://shop.brewtifully.com/products/intro-leatherette-mahjong-mat-travel-everyday
+- 2026-12-29 · Anders Ruff · Bam Bees & Blossoms Mahjong Mat (mat) · NOT available · https://shop.andersruff.com/products/bam-bees-blossoms-mahjong-mat
 - 2026-12-29 · Anders Ruff · Bam Birds & The Bees Mahjong Tile Set (tiles) · NOT available · https://shop.andersruff.com/products/bam-bird-the-bees-mahjong-tile-set
 - 2026-12-29 · Anders Ruff · Harbor House Mahjong Tile Set (tiles) · NOT available · https://shop.andersruff.com/products/mahjong-tile-set-template-copy
+- 2026-12-29 · Mac + Miller Mahjong · Red, White, & Blues Collection Mahjong Mat (mat) · NOT available · https://www.macandmillermahjong.com/products/perfectly-imperfect-collection-discounted-red-white-blues-collection-mahjong-mat-copy
+- 2026-12-29 · Sunday Mahjong · Mini Sunday Cola Mahjong Rack Set (rack) · NOT available · https://sundaymahjong.com/products/mini-sunday-cola-mahjong-rack-set
+- 2026-12-29 · Let's Be Besties · Ripple Effect MPress Art • Design • Craft Artist Mahjong Mat (mat) · available · https://letsbebesties.com/products/ripple-effect-mpress-art-design-craft-artist-mahjong-mat
+- 2026-12-29 · Let's Be Besties · The Big Easy Lillian Claire Designs Artist Mahjong Mat (mat) · available · https://letsbebesties.com/products/the-big-easy-lillian-claire-designs-artist-mahjong-mat
 - 2026-12-29 · Let's Be Besties · Book Lovers Literary Edition Wanda Viola Artist Mahjong Mat (mat) · available · https://letsbebesties.com/products/book-lovers-literary-edition-wanda-viola-artist-mahjong-mat
 - 2026-12-29 · Let's Be Besties · Party of Two Lillian Claire Designs Artist Mahjong Mat (mat) · available · https://letsbebesties.com/products/party-of-two-lillian-claire-designs-artist-mahjong-mat
 - 2026-12-29 · Let's Be Besties · Birthday Cake MPress Art • Design • Craft Artist Mahjong Mat (mat) · available · https://letsbebesties.com/products/birthday-cake-mpress-art-design-craft-artist-mahjong-mat
+- 2026-12-29 · Brewtifully · Chenille Rug Mahjong Mat, Full Size: Spring, ReBloom & More Designs (31.5" or 33", No Pouch) (mat) · available · https://shop.brewtifully.com/products/chenille-rug-mahjong-mat-full-size-spring-rebloom-more
+- 2026-12-29 · Brewtifully · Chenille Rug Mahjong Mat, Full Size: Holiday & Seasonal Designs (31.5" or 33", No Pouch) (mat) · available · https://shop.brewtifully.com/products/chenille-rug-mahjong-mat-full-size-holiday-seasonal
+- 2026-12-29 · Brewtifully · Chenille Rug Mahjong Mat, Full Size: Everyday Designs (31.5" or 33", No Pouch) (mat) · available · https://shop.brewtifully.com/products/chenille-rug-mahjong-mat-full-size-everyday
+- 2026-12-29 · Brewtifully · Chenille Rug Mahjong Mat, Travel Size: Spring, ReBloom & More Designs (22" or 24", No Pouch) (travel mat) · available · https://shop.brewtifully.com/products/chenille-rug-mahjong-mat-travel-spring-rebloom-more
+- 2026-12-29 · Brewtifully · Chenille Rug Mahjong Mat, Travel Size: Holiday & Seasonal Designs (22" or 24", No Pouch) (travel mat) · available · https://shop.brewtifully.com/products/chenille-rug-mahjong-mat-travel-holiday-seasonal
+- 2026-12-29 · Brewtifully · Chenille Rug Mahjong Mat, Travel Size: Everyday Designs (22" or 24", No Pouch) (travel mat) · available · https://shop.brewtifully.com/products/chenille-rug-mahjong-mat-travel-everyday
 - 2026-12-28 · Let's Be Besties · Eiffel Tower La Vie Wanda Viola Artist Mahjong Mat (mat) · available · https://letsbebesties.com/products/eiffel-tower-la-vie-wanda-viola-artist-mahjong-mat
 - 2026-12-28 · Let's Be Besties · Mardi Gras Wanda Viola Artist Mahjong Mat (mat) · available · https://letsbebesties.com/products/mardi-gras-wanda-viola-artist-mahjong-mat
+- 2026-12-28 · Splash of Color · Travel Gal Thin Travel American Mahjong Set (travel tiles) · available · https://splashofcolorco.com/products/travel-gal-thin-travel-american-mahjong-set
+- 2026-12-28 · Splash of Color · Leopard Print Thin Travel American Mahjong Set Mahjong (travel tiles) · available · https://splashofcolorco.com/products/leopard-print-thin-travel-american-mahjong-set-mahjong
+- 2026-12-28 · Splash of Color · Vintage Cane Back Thin Travel American Mahjong Set (travel tiles) · available · https://splashofcolorco.com/products/vintage-cane-back-thin-travel-american-mahjong-set
 - 2026-12-28 · Bloomjong · The Bonbon- Genuine Leather Tile Case (tiles) · available · https://bloomjong.com/products/the-bonbon-genuine-leather-tile-case
 - 2026-12-26 · Let's Be Besties · Red, White & Rolled MPress Art • Design • Craft Artist Mahjong Mat (mat) · available · https://letsbebesties.com/products/red-white-rolled-mpress-art-design-craft-artist-mahjong-mat
 - 2026-12-26 · Let's Be Besties · Heart of Bling MPress Art • Design • Craft Artist Mahjong Mat (mat) · available · https://letsbebesties.com/products/heart-of-bling-mpress-art-design-craft-artist-mahjong-mat
@@ -24,6 +108,7 @@
 - 2026-12-26 · Let's Be Besties · Wandering Egypt (Limited Edition) Wanda Viola Artist Mahjong Mat (mat) · available · https://letsbebesties.com/products/wandering-egypt-limited-edition-wanda-viola-artist-mahjong-mat
 - 2026-12-26 · Let's Be Besties · Nordic Feathered Paper with Instructions Mahjong Mat (mat) · available · https://letsbebesties.com/products/nordic-feathered-paper-with-instructions-mahjong-mat
 - 2026-12-26 · YOLO Mahjong · PRE-ORDER : PRISM Collection | 20" Scalloped Acrylic Mahjong Racks – Set of 4 (rack) · available · PREORDER/COMING SOON · https://yolomahjong.com/products/prism-collection-20-scalloped-acrylic-mahjong-racks-set-of-4
+- 2026-12-26 · Splash of Color · Argyle Fairway Country Club Watercolor Golfer Mahjong Mat Sleek Surface (mat) · available · https://splashofcolorco.com/products/argyle-fairway-country-club-watercolor-golfer-mahjong-mat-sleek-surface
 - 2026-12-26 · Brewtifully · Sweet Valentine Mahjong Mat (mat) · available · https://shop.brewtifully.com/products/sweet-valentine-mahjong-mat
 - 2026-12-26 · Brewtifully · Dear Valentine Mahjong Mat (mat) · available · https://shop.brewtifully.com/products/dear-valentine-mahjong-mat
 - 2026-12-26 · Brewtifully · Sugar Cookie Valentine Mahjong Mat (mat) · available · https://shop.brewtifully.com/products/sugar-cookie-valentine-mahjong-mat
@@ -34,11 +119,19 @@
 - 2026-12-26 · Brewtifully · After Christmas Sale - Suede / Felt texture MAHJ Mat, Made in USA (2mm, 31.5" with Black Bag) (mat) · available · https://shop.brewtifully.com/products/after-christmas-sale-mahj-mat-made-in-usa-2mm-31-5-with-black-bag
 - 2026-12-26 · Brewtifully · After Christmas Sale - Suede / Felt texture MAHJ Mat, Made in USA: Everyday Designs (2mm, 31.5" with Black Bag) (mat) · available · https://shop.brewtifully.com/products/after-christmas-sale-mahj-mat-made-in-usa-everyday-designs-2mm-31-5-with-black-bag
 - 2026-12-26 · Spools · Travel Mahjong Tiles - Traditional Monogrammed (travel tiles) · available · https://spools.com/products/travel-mahjong-tiles-traditional-monogrammed
+- 2026-12-25 · Splash of Color · Argyle Golf Lover Extended Mahjong Rack Set of 4  Scalloped Magnetic Tile Pushers (rack) · available · https://splashofcolorco.com/products/argyle-golf-lover-extended-mahjong-rack-set-of-4-scalloped-magnetic-tile-pushers
+- 2026-12-25 · Splash of Color · On The Tee Green Argyle Golf Engraved Mahjong Tiles  4 Layer (tiles) · available · https://splashofcolorco.com/products/on-the-tee-green-argyle-golf-engraved-mahjong-tiles-4-layer
+- 2026-12-25 · Splash of Color · The Fairway Social Club Golfer Mahjong Mat Sleek Surface (mat) · available · https://splashofcolorco.com/products/the-fairway-social-club-golfer-mahjong-mat-sleek-surface
+- 2026-12-25 · Splash of Color · Birdie Bam on the Green Golfer Mahjong Mat Sleek Surface (mat) · available · https://splashofcolorco.com/products/birdie-bam-on-the-green-golfer-mahjong-mat-sleek-surface
+- 2026-12-25 · Splash of Color · Mahjong Golf Tiles, Green Argyle Engraved American Mahjong Tiles  4 Layer (tiles) · available · https://splashofcolorco.com/products/mahjong-golf-tiles-green-argyle-engraved-american-mahjong-tiles-4-layer
+- 2026-12-25 · Splash of Color · Green Cheetah Club Golf Argyle American Engraved  Mahjong Tiles  4 Layer (tiles) · available · https://splashofcolorco.com/products/green-cheetah-club-golf-argyle-american-engraved-mahjong-tiles-4-layer
+- 2026-12-25 · Splash of Color · Pink Harlequin Golf Argyle American Engraved Mahjong Tiles  4 Layer (tiles) · available · https://splashofcolorco.com/products/pink-harlequin-golf-argyle-american-engraved-mahjong-tiles-4-layer
 - 2026-12-24 · Mac + Miller Mahjong · Perfectly Imperfect Sweet Dreams Collection Mahjong Tile Set (tiles) · available · https://www.macandmillermahjong.com/products/sweet-dreams-collection-mahjong-tile-set-copy
 - 2026-12-24 · Mac + Miller Mahjong · Heirloom Collection Fire + Fortune | Verdant Fortune | Bam Replacement Tile Set (12 Tiles) (tiles) · available · https://www.macandmillermahjong.com/products/heirloom-collection-verdant-fortune-bam-replacement-tile-set
 - 2026-12-24 · Let's Be Besties · Liquid Jewels with Simple Middle Mahjong Mat (mat) · available · https://letsbebesties.com/products/liquid-jewels-with-simple-middle-mahjong-mat
 - 2026-12-24 · Let's Be Besties · Liquid Jewels Mahjong Mat (mat) · available · https://letsbebesties.com/products/liquid-jewels-mahjong-mat
 - 2026-12-24 · Let's Be Besties · Tri-Color Cavalier King Charles Spaniel Wanda Viola Artist Mahjong Mat (mat) · available · https://letsbebesties.com/products/tri-color-cavalier-king-charles-spaniel-wanda-viola-artist-mahjong-mat
+- 2026-12-24 · Splash of Color · Pink Opal Paws And Pearls Dog Lover Engraved Mahjong Tiles  4 Layer (tiles) · available · https://splashofcolorco.com/products/pink-opal-paws-and-pearls-dog-lover-engraved-mahjong-tiles-4-layer
 - 2026-12-23 · Anders Ruff · Mother of Pearl Acrylic Mahjong Rack Set — Straight Pushers (rack) · NOT available · https://shop.andersruff.com/products/mother-of-pearl-acrylic-mahjong-rack-set-straight-pushers
 - 2026-12-23 · Anders Ruff · Cherry Lacquer Acrylic Mahjong Rack Set — Scalloped Pushers (rack) · NOT available · https://shop.andersruff.com/products/cherry-lacquer-acrylic-mahjong-rack-set-scalloped-pushers
 - 2026-12-23 · Anders Ruff · Regatta Navy Acrylic Mahjong Rack Set — Scalloped Pushers (rack) · NOT available · https://shop.andersruff.com/products/regatta-navy-acrylic-mahjong-rack-set-scalloped-pushers
@@ -46,6 +139,7 @@
 - 2026-12-23 · Anders Ruff · Himalayan Salt Pink Acrylic Mahjong Rack Set — Straight Pushers (rack) · NOT available · https://shop.andersruff.com/products/himalayan-salt-pink-acrylic-mahjong-rack-set-straight-pushers
 - 2026-12-23 · Anders Ruff · Classic Tortoise Acrylic Mahjong Rack Set — Straight Pushers (rack) · NOT available · https://shop.andersruff.com/products/classic-tortoise-acrylic-mahjong-rack-set-straight-pushers
 - 2026-12-23 · Virora Mahjong · Shell Blue Magnetic Acrylic Rack & Pusher Set (rack) · available · https://www.viroramahjong.com/products/shell-blue-magnetic-acrylic-pusher
+- 2026-12-23 · Splash of Color · Down On Bourbon Street Mardi Gras Mahjong Mat Sleek Surface (mat) · available · https://splashofcolorco.com/products/down-on-bourbon-street-mardi-gras-mahjong-mat-sleek-surface
 
 ## Stores
 - amahjline.com: ok 37 products
@@ -54,7 +148,7 @@
 - bloomjong.com: ok 21 products
 - brittmillsdesign.com: ok 812 products
 - lemondropmahjongco.com: ok 21 products
-- letsbebesties.com: ok 839 products
+- letsbebesties.com: ok 841 products
 - mahjandvine.com: ok 22 products
 - mahjilune.com: ok 11 products
 - mahjmood.com: ok 54 products
@@ -70,12 +164,12 @@
 - nolijune.com: ok 84 products
 - peacelovemahjong.com: ok 96 products
 - rebeccaillustrated.com: ok 1031 products
-- shop.andersruff.com: ok 202 products
-- shop.brewtifully.com: ok 654 products
+- shop.andersruff.com: ok 203 products
+- shop.brewtifully.com: ok 570 products
 - soireeallday.co: not checkable (not Shopify or blocked)
-- splashofcolorco.com: not checkable (not Shopify or blocked)
+- splashofcolorco.com: ok 2255 products
 - spools.com: ok 102 products
-- sundaymahjong.com: ok 88 products
+- sundaymahjong.com: ok 89 products
 - sweetjojomahjong.com: ok 114 products
 - talamahj.com: ok 39 products
 - themahjonghouse.com: ok 131 products
@@ -85,15 +179,15 @@
 - www.averillmahjong.com: ok 7 products
 - www.bambirdboutique.com: ok 117 products
 - www.bamletsmahjong.com: ok 69 products
-- www.bespokemahjong.com: ok 325 products
+- www.bespokemahjong.com: ok 324 products
 - www.charlestonmahjongclub.com: ok 75 products
 - www.fait-a-main.com: ok 44 products
 - www.hiphipmahjong.com: ok 74 products
 - www.letsmahj-on.com: ok 102 products
-- www.macandmillermahjong.com: ok 48 products
+- www.macandmillermahjong.com: ok 49 products
 - www.mahjongbysi.com: ok 1917 products
 - www.middleandmainmahjong.com: ok 111 products
 - www.ohmymahjong.com: ok 242 products
-- www.viroramahjong.com: ok 50 products
+- www.viroramahjong.com: ok 51 products
 - www.ymimports.com: ok 435 products
 - yolomahjong.com: ok 105 products

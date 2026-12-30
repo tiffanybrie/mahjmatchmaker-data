@@ -1,4 +1,5 @@
 # Peace Love Mahjong (@peacelovemahjong): what they're pushing on Instagram
+- 2026-12-30: IG post Tue 12/29 7pm ET: 'Press for new tiles' doorbell image, cocktail-themed caption, 'Coming 01.13.27'. Name not announced. Also posts: Dec 26-28 After-Christmas Sale (holiday items 50% off, ended), 2027 strategy tips.
 Newest first. Read before featuring this brand (FYM-REEL-RULES rule 12). Prune items older than ~6 weeks.
 
 - Nov 10 9:36am ET (affiliate email, not IG): NEW Cane Tile Clutches ($60; Lilac/Mint/Teal; holds travel tiles) + PLM Keychains ($10; logo red, logo light pink, Joker tile). Affiliates/club early access now; PUBLIC Wed 11/11 8am; PLM asks affiliates to keep them OFF social until then. Q4 affiliate masterclass coming (GoAffPro dashboard). IG same day: giveaway only.

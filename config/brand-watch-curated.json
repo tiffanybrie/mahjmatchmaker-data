@@ -4,6 +4,38 @@
  "this_week": [
   {
    "partner": true,
+   "urgency": "SOON",
+   "found": "2026-12-30T09:35",
+   "date": "2027-01-01",
+   "day": "Fri 1/1",
+   "time": "Fri 1/1 5pm PT (7pm CT) - preorders open",
+   "brand": "Virora Mahjong",
+   "tag": "tiles",
+   "what": "Charmille, a new tile set with pearly pink swirls and a pop of cherry red, opens for preorder Fri 1/1 at 5pm PT (7pm CT). $299.",
+   "buy": "https://www.viroramahjong.com/products/charmille-mahjong-tiles",
+   "url": "https://www.viroramahjong.com/products/charmille-mahjong-tiles",
+   "source": "IG post Tue 12/29 9:21pm ET",
+   "source_kind": "social",
+   "source_link": "https://www.instagram.com/p/DhjkT2VBfx7/",
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/p/DhjkT2VBfx7/"
+   },
+   "img": "assets/launches/virora-charmille-teaser/charmille-reel-cover.jpg",
+   "new": true,
+   "history": [
+    {
+     "found": "2026-12-29T09:45",
+     "what": "Charmille, a new tile set with pearly pink swirls and a pop of cherry red, was shown with no date yet."
+    },
+    {
+     "found": "2026-12-25T09:40",
+     "what": "Virora teased a reveal: a surprise inside a pink gift box."
+    }
+   ]
+  },
+  {
+   "partner": true,
    "urgency": "NOW",
    "found": "2026-12-18T00:58",
    "date": "2026-12-18",
@@ -490,6 +522,28 @@
   {
    "partner": true,
    "urgency": "LATER",
+   "found": "2026-12-30T09:40",
+   "date": "2027-01-13",
+   "day": "Wed 1/13",
+   "time": "Wed 1/13 (set not named yet)",
+   "brand": "Peace Love Mahjong",
+   "tag": "tiles",
+   "what": "Peace Love Mahjong teased a new tile set (a cocktail-themed post: \"something shaken, something stirred, something worth shuffling\") coming Wed 1/13/27. The name isn't announced yet.",
+   "buy": "https://peacelovemahjong.com/collections/Mahjongtiles",
+   "url": "https://peacelovemahjong.com/collections/Mahjongtiles",
+   "source": "IG post Tue 12/29 7pm ET",
+   "source_kind": "social",
+   "source_link": "https://www.instagram.com/p/DhgI8UnTAnh/",
+   "new": true,
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/p/DhgI8UnTAnh/"
+   },
+   "img": "assets/launches/peace-love-cocktail-teaser/teaser-2026-12-29.jpg"
+  },
+  {
+   "partner": true,
+   "urgency": "LATER",
    "found": "2026-12-27T20:55",
    "date": "",
    "day": "",
@@ -523,34 +577,6 @@
     "kind": "post",
     "link": "https://www.instagram.com/p/DhZEA4klqGD/"
    }
-  },
-  {
-   "partner": true,
-   "urgency": "LATER",
-   "found": "2026-12-29T09:45",
-   "date": "",
-   "day": "",
-   "time": "No date yet",
-   "brand": "Virora Mahjong",
-   "tag": "tiles",
-   "what": "Charmille, a new tile set with pearly pink swirls and a pop of cherry red, is coming soon. No date or price yet.",
-   "buy": "https://www.viroramahjong.com",
-   "url": "https://www.viroramahjong.com",
-   "source": "IG reel Mon 12/28 8:07pm ET",
-   "source_kind": "social",
-   "source_link": "https://www.instagram.com/reel/Dhg29wHgdGA/",
-   "new_proof": {
-    "kind": "post",
-    "link": "https://www.instagram.com/reel/Dhg29wHgdGA/"
-   },
-   "img": "assets/launches/virora-charmille-teaser/charmille-reel-cover.jpg",
-   "new": true,
-   "history": [
-    {
-     "found": "2026-12-25T09:40",
-     "what": "Virora teased a reveal: a surprise inside a pink gift box."
-    }
-   ]
   },
   {
    "partner": true,
@@ -1532,6 +1558,27 @@
   }
  ],
  "just_dropped": [
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-30T09:35",
+   "date": "2026-12-29",
+   "day": "Tue 12/29",
+   "time": "Available now (since Tue 12/29)",
+   "brand": "Sunday Mahjong",
+   "tag": "tiles",
+   "new": true,
+   "what": "Mini Hummingbird travel tiles are available now: tile set $495, or a $554 bundle with the new Mini Cola racks (save $100). The Mini Cola rack set ($159) is listed but not orderable yet.",
+   "buy": "https://sundaymahjong.com/products/mini-hummingbird-tile-set",
+   "url": "https://sundaymahjong.com/products/mini-hummingbird-tile-set",
+   "img": "https://cdn.shopify.com/s/files/1/0946/7458/3873/files/Mini-Hummingbird.2.jpg?v=1792278312",
+   "source": "email Tue 12/29 8:17pm ET",
+   "source_kind": "email",
+   "new_proof": {
+    "kind": "email",
+    "note": "Sunday Mahjong email 'Mini Hummingbird Tiles are here'"
+   }
+  },
   {
    "partner": true,
    "urgency": "NOW",
@@ -10925,7 +10972,7 @@
    "url": "https://themahjonghouse.com/collections/the-classic-collection"
   }
  ],
- "updated": "2026-12-30T00:03",
+ "updated": "2026-12-30T09:45",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",

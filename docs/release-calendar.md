@@ -4,7 +4,7 @@ Updated 2026-12-29T18:40 from brand sites, the Sunday release schedule, brand In
 
 **Rule (Tiffany, Oct 21):** save restock content for the buying window. Don't spend a set's content before you can buy it; post 1-2 weeks before a dated restock so people pick their mat and have the code ready when it drops.
 
-## Next 8 weeks (Dec 29 - Feb 23)
+## Next 8 weeks (Dec 30 - Feb 24)
 
 | Post window | Brand | Product | Drop date / window | Album | Affiliate | What to post |
 |---|---|---|---|---|---|---|
@@ -16,8 +16,10 @@ Updated 2026-12-29T18:40 from brand sites, the Sunday release schedule, brand In
 | 2027-01-01 to 2027-01-31 | Middle & Main | Evergreen tile set (mountain-inspired) | debut 'next month' (January 2027), no date | no | yes | No album yet. Hold; swipe book / launch post only on the day M&M dates it. No newsletter from M&M (still a gap). |
 | 2027-01-01 to 2027-01-31 | Virora Mahjong | Two new tile sets in January (one with a special tile base on a short preorder, one standard base in stock at launch) + large-scallop acrylic racks in existing colors | January 2027, no date | no | yes | HOLD. Virora codes: personal 10% code is MAHJMATCH. Tease only when Virora gives a launch date/time (usually IG 2-3 days ahead). |
 | 2027-01-01 | Lemondrop Mahjong Co. | Four new mats: A Rosy Affair, Flamingo My Heart, Pretty Fly in Pink, Gilded Garden | 2027-01-01 | no | yes | Affiliate sneak peek; images from the brand start Tue 12/29. Public launch Fri 1/1. |
+| 2027-01-01 | Virora Mahjong | Charmille tile set (pearly pink swirls, cherry red) | 2027-01-01 | no | yes | Preorders open Fri 1/1 at 5pm PT. Product page is up, tagged coming soon. |
 | 2027-01-05 to 2027-01-31 | Sunday Mahjong | Sunday Blues tiles | final restock "After the holidays" (schedule Dec 21: est. Jan 5 2027); Dec 14 email says "one more restock in late January, then Sunday Blues retires"; limited, no preorder | Sunday Blues | no | HOLD: no exact date. Sunday Blues is retiring after this run, so the tease angle is "last chance, pick your mat now". Schedule the tease the day Sunday announces the drop date/time (7-10 days out, or same day if closer); launch-day story with the album link. Nothing in Planoly yet. |
 | 2027-01-07 | Peace Love Mahjong | Happy Hour tiles (two colorways) launch party | Thu Jan 7 2027, 6-8pm, The Charleston Club Dallas (members exclusive) | no | yes | DO NOT POST. Hold until PLM announces publicly. |
+| 2027-01-13 | Peace Love Mahjong | New tile set (cocktail-themed teaser, name not announced) | 2027-01-13 | no | yes | Public teaser 'Press for new tiles', coming 01.13.27. Watch for the name and photos. |
 | 2027-01-15 | Sunday Mahjong | Butter tiles (final 250 of 500) | preorder (first 250) closed, ships late Dec/early Jan; final 250 regular release mid to late Jan 2027, no restock | no | no | Album candidate before January (no album yet). |
 | 2027-01-18 to 2027-02-03 | Sunday Mahjong | Nature Walk tiles | larger restock late Jan / early Feb 2027 (schedule Dec 21: est Jan 28); small restocks as sets arrive | Nature Walk | no | HOLD album content; tease 7-10 days before once Sunday dates it (earliest tease ~Jan 18 if Jan 28 holds). |
 | 2027-01-20 | Noli June | Aquarius Collection: 4 new mats + matching tablecloths | 2027-01-20 | no | yes | List only. |
@@ -211,6 +213,7 @@ Updated 2026-12-29T18:40 from brand sites, the Sunday release schedule, brand In
 | Peace Love Mahjong | Black Friday sale (tiles, mats, racks) | sale | 2026-11-16 | no | yes | Partner sale: include in the weekly codes post the week of Nov 16 + one story on Nov 16 (holiday mats/tiles from PLM). | [PLM IG Nov 13 (Dfr5C4gTR1b) + Nov 16 (Dfsah0DzSuk)](https://www.instagram.com/p/Dfsah0DzSuk/) |
 | Peace Love Mahjong | Spirit of Christmas tiles + mats | restock | 2026-11-20 | no | yes | Holiday content OK while in stock. | [PLM IG](https://www.instagram.com/p/Df-VLWMpadU/) |
 | Peace Love Mahjong | Happy Hour tiles (two colorways) launch party | launch | Thu Jan 7 2027, 6-8pm, The Charleston Club Dallas (members exclusive) | no | yes | DO NOT POST. Hold until PLM announces publicly. | [GoAffPro email Dec 7](https://peacelovemahjong.com) |
+| Peace Love Mahjong | New tile set (cocktail-themed teaser, name not announced) | launch | 2027-01-13 | no | yes | Public teaser 'Press for new tiles', coming 01.13.27. Watch for the name and photos. | [IG post Tue 12/29](https://www.instagram.com/p/DhgI8UnTAnh/) |
 | Peace Love Mahjong | Vegan Leather mat in Navy | launch | coming soon | no | yes | DO NOT POST until live. | [Affiliate email Oct 20 ('SHHH')](https://peacelovemahjong.com/products/leather-mat-with-mat-tube) |
 | Royal Mahjong Society | Crown Jewels tile set + mat + Studio Series travel | launch | 2026-11-01 | no | yes | New launch: launch watch / new-album rules own it. Travel version skipped. | [Royal Mahjong Society email Nov 1](https://www.theroyalmahjongsociety.com/) |
 | Soirée All Day | Holiday mats (Toasty & Tipsy, Poinsettia Party, Home for the Holidays, Color Me Merry, Pretty in Pink) + Star of David Hanukkah mat + Mahjong Card Holders | launch | 2026-10-20 | swipe books exist (HQ Albums tab) | yes | Holiday mats: Holiday section only. Holiday social starts Nov 1 (Planoly). | [Soirée affiliate email Oct 20 2:58pm ET](https://www.soireeallday.co/the-mahjong-collection) |
@@ -256,12 +259,12 @@ Updated 2026-12-29T18:40 from brand sites, the Sunday release schedule, brand In
 | Virora Mahjong | Lilacée Yellow back + 20% off | restock | 2026-11-25 | no | yes | record only | [Virora email](https://www.viroramahjong.com) |
 | Virora Mahjong | Shell Blue magnetic acrylic rack & pusher set | launch | 2026-12-23 | no | yes | List only. | [store diff + Virora IG; partner watch Dec 23 9:23am + Dec 25](https://www.viroramahjong.com/products/shell-blue-magnetic-acrylic-pusher) |
 | Virora Mahjong | Two new tile sets in January (one with a special tile base on a short preorder, one standard base in stock at launch) + large-scallop acrylic racks in existing colors | launch | January 2027, no date | no | yes | HOLD. Virora codes: personal 10% code is MAHJMATCH. Tease only when Virora gives a launch date/time (usually IG 2-3 days ahead). | [VIRORA affiliate email Dec 22 'Pomelia Is Here! New Arrivals](https://www.instagram.com/reel/DhWjI5Yinwg/) |
+| Virora Mahjong | Charmille tile set (pearly pink swirls, cherry red) | launch | 2027-01-01 | no | yes | Preorders open Fri 1/1 at 5pm PT. Product page is up, tagged coming soon. | [IG post Tue 12/29 9:21pm ET](https://www.instagram.com/p/DhjkT2VBfx7/) |
 | Virora Mahjong | Nivalee Glacier Blue (Christmas II) preorder | preorder | ships from Nov 15 | no | yes | Holiday tile set; holiday mats only. | [Virora IG Oct 14 + Oct 20](https://www.instagram.com/reel/DesfzYXCEEQ/) |
 | Virora Mahjong | Pomélia tiles (Coming Soon) | launch | Sun 12/20 5pm PST (8pm ET) | no | yes | Done. Catalog only. | [Virora IG reel Thu 12/17](https://www.instagram.com/reel/DhMP-PSGfz1/) |
 | Virora Mahjong | Aperisse, Nacrine, Citrelia mats (Coming Soon) | launch | no date (listed Dec 10) | no | yes | Hold until dated. | [store scan Dec 14](https://www.viroramahjong.com) |
 | Virora Mahjong | Acrylic racks & pushers (first drop) | launch | Wed Dec 9, 5pm PST | no | yes | Catalog only. | [IG Dec 9](https://www.viroramahjong.com) |
 | Virora Mahjong | Aperisse, Nacrine, Citrelia mats | launch | Wed 12/16 5pm PT | no | yes | Done. | [IG Dec 15](https://www.instagram.com/reel/Dg-hCnjCYNQ/) |
-| Virora Mahjong | Charmille tile set (pearly pink swirls, cherry red) | launch | 2027-01 | no | yes | Public teaser; date TBD. Watch for the drop day. | [IG reel Mon 12/28](https://www.instagram.com/reel/Dhg29wHgdGA/) |
 | Wren Mats | Christmas Village holiday mat (first batch in stock) | restock | LIVE Sun Nov 8 | no | yes | Partner holiday mat, already in FYM: reshare their reel + code MAHJMATCH sticker; HQ needs/launch-wren-christmas-village-nov08. | [Wren IG reel Nov 8 3:31pm ET + store JSON (both sizes availa](https://www.instagram.com/reel/Dffng5YoZQi/) |
 | YOLO Mahjong | PRISM 20in scalloped acrylic racks (Clear, Azure, Jade), preorder $128, 30% off first 50 sets with PRISM30OFF | launch | 2026-12-26 | no | yes | List only. | [YOLO store + email Dec 26](https://yolomahjong.com/products/prism-collection-20-scalloped-acrylic-mahjong-racks-set-of-4) |
 

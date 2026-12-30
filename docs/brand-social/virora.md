@@ -1,4 +1,5 @@
 # Virora Mahjong (@viroramahjongofficial): what they're pushing on Instagram
+- 2026-12-30: IG post Tue 12/29 9:21pm ET reveals Charmille tiles (secret garden under the tiles, little butterfly): preorders open Fri 1/1 at 5pm PST. Product page up at $299, tagged coming soon.
 Newest first. Read before featuring this brand (FYM-REEL-RULES rule 12). Prune items older than ~6 weeks.
 
 - 2026-12-18: Floréa tiles (Purple, 4 layers) back in stock (store diff). Pomélia launch Sun 12/20 5pm PST unchanged.
