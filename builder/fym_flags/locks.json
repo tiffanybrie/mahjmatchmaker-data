@@ -366,6 +366,22 @@
    "src": "assets/tiles/album/oasis.jpg",
    "full": "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@a17e8e15916247a2f3f82968025a0c77d158365f/site-app/fym-v123-3/t1233/oasis.jpg",
    "pile": "p1233335ffbcfac"
+  },
+  "ret:shangri-la": {
+   "set": "Shangri-La",
+   "src": "assets/tiles/album/shangri-la.jpg"
+  },
+  "ret:preppy-soiree": {
+   "set": "Preppy Soiree",
+   "src": "assets/tiles/album/preppy-soiree.jpg"
+  },
+  "ret:lilac-soiree": {
+   "set": "Lilac Soiree",
+   "src": "assets/tiles/album/lilac-soiree.jpg"
+  },
+  "ret:spring-love": {
+   "set": "Spring Love",
+   "src": "assets/tiles/album/spring-love.jpg"
   }
  },
  "sets": {

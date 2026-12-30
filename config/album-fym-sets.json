@@ -1,10 +1,10 @@
 {
  "_about": "Nov 7 2026 (Tiffany 8:13pm): which FYM set (D.sets slug) each album-in-progress belongs to. Read by builder/fym_gate.py [165]: every album set (each config/colorcards.json 'sets' key and each site/livepatch/*album*/ dir) must be listed here, and every non-null slug must have walls (a back in D.tv.backs). null = not a set in FYM (retired vault set) with the reason. A new album = add its line here when the album work starts, and give the set its walls FIRST (builder/table_view/back_colors_nov07.py).",
  "colorcards": {
-  "shangri-la": null,
-  "lilac-soiree": null,
-  "preppy-soiree": null,
-  "spring-love": null,
+  "shangri-la": "shangri-la",
+  "lilac-soiree": "lilac-soiree",
+  "preppy-soiree": "preppy-soiree",
+  "spring-love": "spring-love",
   "papaya-spritz": "oh-my-mahjong-papaya-spritz",
   "sunday-tile-set": "sunday-mahjong-sunday",
   "brownstone-bloom": "anders-ruff-brownstone-bloom",

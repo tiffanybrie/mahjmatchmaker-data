@@ -108444,6 +108444,122 @@
 "tone": null,
 "src": "store photo (auto 1.25.54)",
 "back": "#c4d8e2"
+},
+"shangri-la": {
+"sw": [
+[
+"#166555",
+0.306
+],
+[
+"#b5c2be",
+0.234
+],
+[
+"#132729",
+0.183
+],
+[
+"#6d7a7d",
+0.131
+],
+[
+"#e187a1",
+0.086
+],
+[
+"#272873",
+0.059
+]
+],
+"tone": null,
+"src": "album tile photo (vault set)",
+"back": "#0d6e5c"
+},
+"preppy-soiree": {
+"sw": [
+[
+"#6087a6",
+0.45
+],
+[
+"#344b66",
+0.211
+],
+[
+"#181d2d",
+0.146
+],
+[
+"#b2bbd3",
+0.129
+],
+[
+"#997cbd",
+0.054
+]
+],
+"tone": null,
+"src": "album tile photo (vault set)",
+"back": "#628dad"
+},
+"lilac-soiree": {
+"sw": [
+[
+"#c3b1b7",
+0.306
+],
+[
+"#483fa2",
+0.246
+],
+[
+"#8176b2",
+0.188
+],
+[
+"#2c1f3e",
+0.181
+],
+[
+"#cd4f77",
+0.066
+]
+],
+"tone": null,
+"src": "album tile photo (vault set)",
+"back": "#6356a2"
+},
+"spring-love": {
+"sw": [
+[
+"#ef5d7a",
+0.405
+],
+[
+"#bba9ca",
+0.163
+],
+[
+"#ad2742",
+0.153
+],
+[
+"#431920",
+0.111
+],
+[
+"#bbcc9b",
+0.085
+],
+[
+"#866269",
+0.083
+]
+],
+"tone": null,
+"src": "album tile photo (vault set)",
+"back": "#e23e62"
 }
 }
 }
