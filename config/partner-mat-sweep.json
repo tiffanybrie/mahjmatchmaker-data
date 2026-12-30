@@ -1,7 +1,7 @@
 {
  "_about": "Partner store mat sweep (Tiffany Oct 27 2:21am: \"This is going to get very old, me chasing down mats\"). Written by builder/partner_mat_sweep.py; read by builder/fym_gate.py [100].",
- "swept_at": "2026-12-30T02:23:10+00:00",
- "fym_ref": "/tmp/fymauto/build/index.html",
+ "swept_at": "2026-12-30T23:50:45+00:00",
+ "fym_ref": "live.json 1.25.55 site-app/fym-v125-55",
  "stores": {
   "ohmymahjong.com": {
    "brand": "Oh My Mahjong",
@@ -237,7 +237,7 @@
   "shop.andersruff.com": {
    "brand": "Anders Ruff",
    "status": "ok",
-   "products": 203,
+   "products": 206,
    "mats": [
     [
      "2026-12-29T21:09:53-05:00",
@@ -550,18 +550,12 @@
      "bams-bubbly-mahjong-mat"
     ]
    ],
-   "missing": [
-    [
-     "2026-12-29T21:09:53-05:00",
-     "Bam Bees & Blossoms Mahjong Mat",
-     "bam-bees-blossoms-mahjong-mat"
-    ]
-   ]
+   "missing": []
   },
   "bambirdboutique.com": {
    "brand": "Bam Bird Boutique",
    "status": "ok",
-   "products": 117,
+   "products": 115,
    "mats": [
     [
      "2026-12-07T21:49:53-06:00",
@@ -727,7 +721,7 @@
   "bespokemahjong.com": {
    "brand": "Bespoke Mahjong",
    "status": "ok",
-   "products": 324,
+   "products": 322,
    "mats": [
     [
      "2026-12-04T07:49:29-06:00",
@@ -960,7 +954,7 @@
   "birdandbamboo.com": {
    "brand": "Bird & Bamboo",
    "status": "ok",
-   "products": 65,
+   "products": 67,
    "mats": [
     [
      "2025-10-17T17:43:38-04:00",
@@ -1048,7 +1042,7 @@
   "brittmillsdesign.com": {
    "brand": "Britt Mills",
    "status": "ok",
-   "products": 812,
+   "products": 835,
    "mats": [
     [
      "2026-12-14T14:23:21-05:00",
@@ -1726,8 +1720,13 @@
   "macandmillermahjong.com": {
    "brand": "Mac + Miller Mahjong",
    "status": "ok",
-   "products": 48,
+   "products": 49,
    "mats": [
+    [
+     "2026-12-29T20:30:37-06:00",
+     "Red, White, & Blues Collection Mahjong Mat",
+     "perfectly-imperfect-collection-discounted-red-white-blues-collection-mahjong-mat-copy"
+    ],
     [
      "2026-11-15T22:12:41-06:00",
      "Heirloom Collection | Gilded Ginkgo Classic Mahjong Mat",
@@ -1791,6 +1790,11 @@
    ],
    "missing": [
     [
+     "2026-12-29T20:30:37-06:00",
+     "Red, White, & Blues Collection Mahjong Mat",
+     "perfectly-imperfect-collection-discounted-red-white-blues-collection-mahjong-mat-copy"
+    ],
+    [
      "2026-11-05T13:49:57-06:00",
      "Perfectly Imperfect Laissez Les Bons Temps Rouler Collection Mahjong Mat",
      "laissez-les-bons-temps-rouler-collection-mahjong-mat-perfectly-imperfect"
@@ -1812,7 +1816,7 @@
   "mahjmood.com": {
    "brand": "Mahj Mood",
    "status": "ok",
-   "products": 54,
+   "products": 53,
    "mats": [
     [
      "2026-12-17T18:51:30-06:00",
@@ -2477,7 +2481,7 @@
   "viroramahjong.com": {
    "brand": "Virora Mahjong",
    "status": "ok",
-   "products": 50,
+   "products": 51,
    "mats": [
     [
      "2026-12-10T22:03:10-08:00",
@@ -2812,8 +2816,18 @@
   "letsbebesties.com": {
    "brand": "Let's Be Besties",
    "status": "ok",
-   "products": 840,
+   "products": 842,
    "mats": [
+    [
+     "2026-12-30T13:59:10-05:00",
+     "Prism Petals with Simple Middle Mahjong Mat",
+     "prism-petals-with-simple-middle-mahjong-mat"
+    ],
+    [
+     "2026-12-29T21:50:35-05:00",
+     "Ripple Effect MPress Art • Design • Craft Artist Mahjong Mat",
+     "ripple-effect-mpress-art-design-craft-artist-mahjong-mat"
+    ],
     [
      "2026-12-29T20:39:51-05:00",
      "The Big Easy Lillian Claire Designs Artist Mahjong Mat",
@@ -5942,6 +5956,16 @@
    ],
    "missing": [
     [
+     "2026-12-30T13:59:10-05:00",
+     "Prism Petals with Simple Middle Mahjong Mat",
+     "prism-petals-with-simple-middle-mahjong-mat"
+    ],
+    [
+     "2026-12-29T21:50:35-05:00",
+     "Ripple Effect MPress Art • Design • Craft Artist Mahjong Mat",
+     "ripple-effect-mpress-art-design-craft-artist-mahjong-mat"
+    ],
+    [
      "2026-12-29T20:39:51-05:00",
      "The Big Easy Lillian Claire Designs Artist Mahjong Mat",
      "the-big-easy-lillian-claire-designs-artist-mahjong-mat"
@@ -6199,7 +6223,7 @@
   },
   "soireeallday.co": {
    "brand": "Soirée All Day",
-   "status": "error (not a Shopify store / no products.json?): HTTP Error 404: Not Found"
+   "status": "error (not a Shopify store / no products.json?): HTTP Error 429: Too Many Requests"
   },
   "mahjpit.co": {
    "brand": "mahjpit.co",
@@ -6220,7 +6244,7 @@
   "middleandmainmahjong.com": {
    "brand": "Middle & Main Mahjong",
    "status": "ok",
-   "products": 111,
+   "products": 110,
    "mats": [
     [
      "2026-07-02T17:05:30-04:00",
