@@ -192,14 +192,19 @@ SEARCH_ONLY = set(RULES.get('search_only_brands', ['Splash of Color', 'Mahjong S
 STK_NEW = {}
 
 
+_SNO = json.load(open(os.path.join(REPO, 'config/fym-set-name-overrides.json'))) if os.path.exists(os.path.join(REPO, 'config/fym-set-name-overrides.json')) else {}
 def short_set_name(n):
+    if n in _SNO: return _SNO[n]
     # store titles like 'Social Butterfly American Mahjong Tile Set – Bright Colorway · Blue Skies' -> 'Social Butterfly · Blue Skies'
     base, _, var = n.partition(' · ')
     base = re.sub(r'\s*\b(american\s+)?mah[- ]?jj?ongg?\s+(tile\s+)?set\b|\s*\btile\s+set\b', '', base, flags=re.I).strip(' -–—|')
     full = base + (' · ' + var if var else '')
     if len(full) > 48 and re.search(r'\s[–—-]\s', base): base = re.split(r'\s[–—-]\s', base)[0].strip(); full = base + (' · ' + var if var else '')
-    if full.count('(') != full.count(')'): full = re.sub(r'[()]', '', full)
+    if len(full) > 48: full = re.sub(r'\s*\bmah[- ]?jj?ongg?\s+tiles?(\s+set)?\b', '', full, flags=re.I).strip(' -–—|')
+    # Dec 30: bracketed notes ('(Floral Garden Style) (Single Layer)') go first when the name is too long; then cut; then no half bracket
+    while len(full) > 48 and re.search(r'\s*\([^()]*\)', full): full = re.sub(r'\s*\([^()]*\)(?!.*\()', '', full, count=1).strip()
     while len(full) > 48 and ' ' in full: full = full.rsplit(' ', 1)[0].rstrip(' -–—·,')
+    if full.count('(') != full.count(')'): full = re.sub(r'\s*\([^)]*$', '', full).replace(')', '').strip(' -–—·,')
     return full
 
 
@@ -222,6 +227,10 @@ for cid, c in CAND.items():
     except (AssertionError, StopIteration) as _le:
         SUM['held'].append({'kind': c['kind'], 'brand': c['brand'], 'name': c['name'], 'why': 'no affiliate link form for this store (needs its own link): ' + str(_le)[:80], 'url': f"https://{c['host']}/products/{c['handle']}"}); continue
     name = MW.scrub(d.get('name') or re.sub(r'\s*\((pre-?order)\)\s*|\s*-\s*pre-?order', '', c['name'], flags=re.I).strip())
+    # Dec 30 (QA hold 1.25.56): a long product title plus a colourway ('Round Mahjong Mat with Fringe or Pom-Poms: Everyday Designs (36") · Dear Diary Lilac')
+    # showed 30 identical cut-off card titles. A mat whose name is too long for the card is named by its colourway.
+    if c['kind'] == 'mat' and not d.get('name') and ' · ' in name and len(name) > 40: name = name.rsplit(' · ', 1)[1].strip()
+    if c['kind'] == 'mat' and name in _SNO: name = _SNO[name]
     key = c['key']; im = photo(c, d.get('photo', 'a'))
     if d.get('crop'): x0, y0, x1, y1 = d['crop']; im = im.crop((int(x0 * im.width), int(y0 * im.height), int(x1 * im.width), int(y1 * im.height)))   # e.g. ONE rack out of a group shot
     im = trim(im)
@@ -459,6 +468,11 @@ for s2 in D['sets']:
         if y is not None: s2['cr'].remove(y); s2['cr'].insert(s2['cr'].index(ok_[3]) + 1 if ok_[3] != y else 0, y)
 RK = {'rank': [s2.pop('rank') for s2 in D['sets']], 'cr': [s2.pop('cr') for s2 in D['sets']]}
 json.dump(RK, open(OUT + '/c/rk.json', 'w'), separators=(',', ':'))
+# Dec 30 (gate [180] on 1.25.56, Virora Charmille): a new set's tile width comes from config/fym-rack-fit-nov01.json like the old ones
+_RF = json.load(open(REPO + 'config/fym-rack-fit-nov01.json'))['sets']
+for _s in D['sets']:
+    _x = _RF.get(_s['slug']); _t = D['tiles'].get(_s['tile'])
+    if _x and _x.get('tw') and _t is not None and _t.get('tw') is None: _t['tw'] = _x['tw']; SUM['notes'].append(f"{_s['slug']}: tile width {_x['tw']} in from the product page")
 h = dump(h, i, end, D)
 # Dec 27: photos that old one-off releases wrote straight into the page (<script>/*addsNNNNN*/window.IMG["k"]="data:..."</script>,
 # 1.25.18 and 1.25.21: 61 KB) move into this release's photo chunk, like every other photo, so index.html stays under its 1.5 MB

@@ -321,35 +321,26 @@
   "name": "Year of the Fire Goat Mahjong Mat"
  },
  "dcd70cc9b6": {
-  "sig": "3c8f6163d59ea666",
+  "sig": "58aba4a7768b53e4",
   "d": {
    "ok": false,
-   "why": "only Azure photo is an angled close-up with the racks cut off at the edges; no whole rack on a plain light background"
+   "why": "no photo of the racks on a plain light background"
   },
   "name": "PRE-ORDER : PRISM Collection | 20\" Scalloped Acrylic Mahjong Racks – Set of 4 · "
  },
  "e9e5fcd98e": {
-  "sig": "3c8f6163d59ea666",
+  "sig": "bfb9f4255864b26e",
   "d": {
    "ok": false,
-   "why": "white/clear rack on white: no clean cut-out"
+   "why": "clear rack on white: no clean cut-out"
   },
   "name": "PRE-ORDER : PRISM Collection | 20\" Scalloped Acrylic Mahjong Racks – Set of 4 · "
  },
  "15c508bf5f": {
-  "sig": "3c8f6163d59ea666",
+  "sig": "6e5486bf1544ec04",
   "d": {
-   "ok": true,
-   "photo": "a",
-   "rf": "green",
-   "pq": 4,
-   "len": 20,
-   "crop": [
-    0.655,
-    0.03,
-    0.93,
-    0.92
-   ]
+   "ok": false,
+   "why": "no photo of the racks on a plain light background (translucent racks on a board over blue)"
   },
   "name": "PRE-ORDER : PRISM Collection | 20\" Scalloped Acrylic Mahjong Racks – Set of 4 · "
  },
@@ -381,5 +372,615 @@
    "back": "#c4d8e2"
   },
   "name": "Bam Birds & The Bees Mahjong Tile Set"
+ },
+ "f6525423bc": {
+  "sig": "82865f17e0fe24db",
+  "d": {
+   "ok": true,
+   "photo": "c",
+   "back": "#e8e7e2",
+   "crop": [
+    0.2,
+    0.165,
+    0.82,
+    0.775
+   ]
+  },
+  "name": "Grateful Dead x Bespoke Mahjong XL Mega Tiles - COSMIC WHITE"
+ },
+ "81d63fc05b": {
+  "sig": "86995c60192d99b0",
+  "d": {
+   "ok": true,
+   "photo": "c",
+   "back": "#cc84a0",
+   "crop": [
+    0.2,
+    0.135,
+    0.84,
+    0.775
+   ]
+  },
+  "name": "Grateful Dead x Bespoke Mahjong XL Mega Tiles - ROSE PINK"
+ },
+ "e120f5a251": {
+  "sig": "24f914394bdbba8f",
+  "d": {
+   "ok": true,
+   "photo": "c",
+   "back": "#eeede8",
+   "crop": [
+    0.24,
+    0.16,
+    0.81,
+    0.72
+   ]
+  },
+  "name": "Springtime Safari - BRIGHT WHITE"
+ },
+ "d62a5e3690": {
+  "sig": "1722d8deada62873",
+  "d": {
+   "ok": true,
+   "photo": "c",
+   "back": "#f2f1ec"
+  },
+  "name": "Springtime Safari - SAFARI GLOW"
+ },
+ "63fe62b39a": {
+  "sig": "f5bf2db4185d2efa",
+  "d": {
+   "ok": true,
+   "photo": "a",
+   "cls": "A"
+  },
+  "name": "Round Mahjong Mat with Fringe or Pom-Poms: Everyday Designs (36\") · Dear Diary L"
+ },
+ "674eb72ceb": {
+  "sig": "80f28f7f5cee0ab8",
+  "d": {
+   "ok": true,
+   "photo": "a",
+   "cls": "A"
+  },
+  "name": "Round Mahjong Mat with Fringe or Pom-Poms: Everyday Designs (36\") · Farmers Mark"
+ },
+ "9436a164f3": {
+  "sig": "ec4206cfc807c07d",
+  "d": {
+   "ok": true,
+   "photo": "a",
+   "cls": "A"
+  },
+  "name": "Round Mahjong Mat with Fringe or Pom-Poms: Everyday Designs (36\") · Hope in Blue"
+ },
+ "c57b0945fa": {
+  "sig": "6ec022692e16a5b3",
+  "d": {
+   "ok": true,
+   "photo": "a",
+   "cls": "A"
+  },
+  "name": "Round Mahjong Mat with Fringe or Pom-Poms: Everyday Designs (36\") · Ocean Tide P"
+ },
+ "0aabdd6d85": {
+  "sig": "f4405e57166c15d7",
+  "d": {
+   "ok": true,
+   "photo": "a",
+   "cls": "A"
+  },
+  "name": "Round Mahjong Mat with Fringe or Pom-Poms: Everyday Designs (36\") · Ocean Tide P"
+ },
+ "cb6ce881b0": {
+  "sig": "f5bf2db4185d2efa",
+  "d": {
+   "ok": true,
+   "photo": "a",
+   "cls": "A"
+  },
+  "name": "Round Mahjong Mat with Fringe or Pom-Poms: Everyday Designs (36\") · Octopus - Pa"
+ },
+ "ec2f13af1d": {
+  "sig": "5db0216d4600766a",
+  "d": {
+   "ok": true,
+   "photo": "a",
+   "cls": "A"
+  },
+  "name": "Round Mahjong Mat with Fringe or Pom-Poms: Everyday Designs (36\") · Octopus - Re"
+ },
+ "765b65495e": {
+  "sig": "a5843f8b3622f1dd",
+  "d": {
+   "ok": true,
+   "photo": "a",
+   "cls": "A"
+  },
+  "name": "Round Mahjong Mat with Fringe or Pom-Poms: Everyday Designs (36\") · Stitched Her"
+ },
+ "43f82e1be1": {
+  "sig": "4d662871fdc2900b",
+  "d": {
+   "ok": true,
+   "photo": "a",
+   "cls": "A"
+  },
+  "name": "Round Mahjong Mat with Fringe or Pom-Poms: Everyday Designs (36\") · Watercolor H"
+ },
+ "cd3367aa9c": {
+  "sig": "e1a0ee45cc11c11b",
+  "d": {
+   "ok": true,
+   "photo": "a",
+   "cls": "A"
+  },
+  "name": "Round Mahjong Mat with Fringe or Pom-Poms: Everyday Designs (36\") · Yellow Secre"
+ },
+ "0139b8e674": {
+  "sig": "88b5e82abecef51d",
+  "d": {
+   "ok": true,
+   "photo": "a",
+   "cls": "A",
+   "hol": true
+  },
+  "name": "Round Mahjong Mat with Fringe or Pom-Poms: Holiday & Seasonal Designs (36\") · Ar"
+ },
+ "ad24067241": {
+  "sig": "2b933c8239ce443c",
+  "d": {
+   "ok": true,
+   "photo": "a",
+   "cls": "A",
+   "hol": true
+  },
+  "name": "Round Mahjong Mat with Fringe or Pom-Poms: Holiday & Seasonal Designs (36\") · Ar"
+ },
+ "a76c994316": {
+  "sig": "4348097dc0c99efb",
+  "d": {
+   "ok": true,
+   "photo": "a",
+   "cls": "A",
+   "hol": true
+  },
+  "name": "Round Mahjong Mat with Fringe or Pom-Poms: Holiday & Seasonal Designs (36\") · Ar"
+ },
+ "291b1b9259": {
+  "sig": "0f0df707b146bd6c",
+  "d": {
+   "ok": true,
+   "photo": "a",
+   "cls": "A",
+   "hol": true
+  },
+  "name": "Round Mahjong Mat with Fringe or Pom-Poms: Holiday & Seasonal Designs (36\") · Ar"
+ },
+ "573353f3fb": {
+  "sig": "c437ae41af3459e5",
+  "d": {
+   "ok": true,
+   "photo": "a",
+   "cls": "A",
+   "hol": true
+  },
+  "name": "Round Mahjong Mat with Fringe or Pom-Poms: Holiday & Seasonal Designs (36\") · Ar"
+ },
+ "bd7dc78e26": {
+  "sig": "c63ced8ea389e282",
+  "d": {
+   "ok": true,
+   "photo": "a",
+   "cls": "A",
+   "hol": true
+  },
+  "name": "Round Mahjong Mat with Fringe or Pom-Poms: Holiday & Seasonal Designs (36\") · Ar"
+ },
+ "ea20b2433b": {
+  "sig": "cb07938e996e36b0",
+  "d": {
+   "ok": true,
+   "photo": "a",
+   "cls": "A"
+  },
+  "name": "Round Mahjong Mat with Fringe or Pom-Poms: Holiday & Seasonal Designs (36\") · Pa"
+ },
+ "73a3cac2b8": {
+  "sig": "93a835c787964f72",
+  "d": {
+   "ok": true,
+   "photo": "a",
+   "cls": "A"
+  },
+  "name": "Round Mahjong Mat with Fringe or Pom-Poms: Holiday & Seasonal Designs (36\") · Pu"
+ },
+ "1bde7a1ccb": {
+  "sig": "0d6b92b0ede38120",
+  "d": {
+   "ok": true,
+   "photo": "a",
+   "cls": "A"
+  },
+  "name": "Round Mahjong Mat with Fringe or Pom-Poms: Holiday & Seasonal Designs (36\") · Sp"
+ },
+ "5c80d39bb4": {
+  "sig": "037a65d37437488d",
+  "d": {
+   "ok": true,
+   "photo": "a",
+   "cls": "A"
+  },
+  "name": "Round Mahjong Mat with Fringe or Pom-Poms: Holiday & Seasonal Designs (36\") · Su"
+ },
+ "3193734da7": {
+  "sig": "7c116ee485bab5ac",
+  "d": {
+   "ok": true,
+   "photo": "a",
+   "cls": "A"
+  },
+  "name": "Round Mahjong Mat with Fringe or Pom-Poms: Holiday & Seasonal Designs (36\") · Su"
+ },
+ "4527bd7ccd": {
+  "sig": "f84692eeed1fb2be",
+  "d": {
+   "ok": true,
+   "photo": "a",
+   "cls": "A"
+  },
+  "name": "Round Mahjong Mat with Fringe or Pom-Poms: Holiday & Seasonal Designs (36\") · Su"
+ },
+ "7186fc9472": {
+  "sig": "79d2d35f892a2a92",
+  "d": {
+   "ok": true,
+   "photo": "a",
+   "cls": "A"
+  },
+  "name": "Round Mahjong Mat with Fringe or Pom-Poms: Holiday & Seasonal Designs (36\") · Su"
+ },
+ "af8b56b5dc": {
+  "sig": "df26ba6bbd94f3a7",
+  "d": {
+   "ok": true,
+   "photo": "a",
+   "cls": "A",
+   "hol": true
+  },
+  "name": "Round Mahjong Mat with Fringe or Pom-Poms: Holiday & Seasonal Designs (36\") · Wi"
+ },
+ "717943ca4d": {
+  "sig": "d6f426475d7022f2",
+  "d": {
+   "ok": true,
+   "photo": "a",
+   "cls": "A"
+  },
+  "name": "Round Mahjong Mat with Fringe or Pom-Poms: Spring, Dynasty, Mid Mod & More (36\")"
+ },
+ "c54f945df2": {
+  "sig": "719f8cc6e49553f9",
+  "d": {
+   "ok": true,
+   "photo": "a",
+   "cls": "A"
+  },
+  "name": "Round Mahjong Mat with Fringe or Pom-Poms: Spring, Dynasty, Mid Mod & More (36\")"
+ },
+ "ba2523d221": {
+  "sig": "df5dc26381b469e8",
+  "d": {
+   "ok": true,
+   "photo": "a",
+   "cls": "A"
+  },
+  "name": "Round Mahjong Mat with Fringe or Pom-Poms: Spring, Dynasty, Mid Mod & More (36\")"
+ },
+ "9af2bfd3af": {
+  "sig": "3bbbec55b2e4a0af",
+  "d": {
+   "ok": true,
+   "photo": "a",
+   "cls": "A"
+  },
+  "name": "Round Mahjong Mat with Fringe or Pom-Poms: Spring, Dynasty, Mid Mod & More (36\")"
+ },
+ "4b8f800365": {
+  "sig": "000b56fd0ea41fdb",
+  "d": {
+   "ok": true,
+   "photo": "a",
+   "cls": "A"
+  },
+  "name": "Round Mahjong Mat with Fringe or Pom-Poms: Spring, Dynasty, Mid Mod & More (36\")"
+ },
+ "f8029d3d53": {
+  "sig": "d6f426475d7022f2",
+  "d": {
+   "ok": true,
+   "photo": "a",
+   "cls": "A"
+  },
+  "name": "Round Mahjong Mat with Fringe or Pom-Poms: Spring, Dynasty, Mid Mod & More (36\")"
+ },
+ "0348e9387b": {
+  "sig": "1c100aabb53b7f03",
+  "d": {
+   "ok": true,
+   "photo": "a",
+   "cls": "A"
+  },
+  "name": "Round Mahjong Mat with Fringe or Pom-Poms: Spring, Dynasty, Mid Mod & More (36\")"
+ },
+ "4fac778634": {
+  "sig": "107bd0499d9c2358",
+  "d": {
+   "ok": true,
+   "photo": "e",
+   "back": "#d4a47a",
+   "back_photo": "b",
+   "back_box": [
+    0.417,
+    0.438,
+    0.642,
+    0.754
+   ]
+  },
+  "name": "4 Layer American Mahjong Tiles Set Bold floral"
+ },
+ "917bc6c9c2": {
+  "sig": "791a96baa3217daa",
+  "d": {
+   "ok": true,
+   "photo": "e",
+   "back": "#336166",
+   "back_photo": "b",
+   "back_box": [
+    0.417,
+    0.438,
+    0.642,
+    0.754
+   ]
+  },
+  "name": "4 Layer American Mahjong Tiles Set Folk art floral"
+ },
+ "c93bce4aef": {
+  "sig": "ba8494177132482b",
+  "d": {
+   "ok": true,
+   "photo": "e",
+   "back": "#a9a193",
+   "back_photo": "b",
+   "back_box": [
+    0.417,
+    0.438,
+    0.642,
+    0.754
+   ]
+  },
+  "name": "4 layer American Mahjong Tiles Set Painted Bunny"
+ },
+ "dff855ccd5": {
+  "sig": "f2c35c2f2acf73d0",
+  "d": {
+   "ok": true,
+   "photo": "a",
+   "back": "#573720",
+   "back_photo": "b",
+   "back_box": [
+    0.22,
+    0.09,
+    0.5,
+    0.179
+   ]
+  },
+  "name": "American Mahjong Tiles (Traditional Porcelain Style) Rise and Shine-Resort faces"
+ },
+ "f2f37ec89f": {
+  "sig": "6110e058f4955fa9",
+  "d": {
+   "ok": true,
+   "photo": "a",
+   "back": "#4b3422"
+  },
+  "name": "American Mahjong Tiles Nene Traditional- multiple colorways · Brown"
+ },
+ "7e64f026c1": {
+  "sig": "6110e058f4955fa9",
+  "d": {
+   "ok": true,
+   "photo": "a",
+   "back": "#28524a"
+  },
+  "name": "American Mahjong Tiles Nene Traditional- multiple colorways · Green"
+ },
+ "305c4e919b": {
+  "sig": "6110e058f4955fa9",
+  "d": {
+   "ok": true,
+   "photo": "b",
+   "back": "#6f3322"
+  },
+  "name": "American Mahjong Tiles Nene Traditional- multiple colorways · Rust"
+ },
+ "79f0f2c356": {
+  "sig": "fcb388e34271e5c6",
+  "d": {
+   "ok": true,
+   "photo": "a",
+   "back": "#b8c8ce",
+   "back_photo": "a",
+   "back_box": [
+    0.535,
+    0.392,
+    0.636,
+    0.5
+   ],
+   "hol": true
+  },
+  "name": "ApresSki Winter American Mahjong Tiles with skiers"
+ },
+ "481ddd51c8": {
+  "sig": "b570a8648952d4fe",
+  "d": {
+   "ok": true,
+   "photo": "b",
+   "back": "#2c5b75",
+   "back_photo": "b",
+   "back_box": [
+    0.505,
+    0.412,
+    0.604,
+    0.517
+   ]
+  },
+  "name": "Bright blue Mahjong Tiles Set (Floral Garden Style) (Single Layer)"
+ },
+ "31bdad950d": {
+  "sig": "3db8e12824a88ac6",
+  "d": {
+   "ok": true,
+   "photo": "h",
+   "back": "#316046",
+   "back_photo": "h",
+   "back_box": [
+    0.503,
+    0.412,
+    0.604,
+    0.513
+   ]
+  },
+  "name": "Green Mahjong Tiles Set (Floral Garden Style) (Single Layer)"
+ },
+ "2caf7b6920": {
+  "sig": "d8e65b67841c02e7",
+  "d": {
+   "ok": true,
+   "photo": "a",
+   "back": "#8a798a",
+   "back_photo": "a",
+   "back_box": [
+    0.505,
+    0.412,
+    0.604,
+    0.515
+   ]
+  },
+  "name": "Lilac Mahjong Tiles Set (Floral Garden Style) (Single Layer)"
+ },
+ "d78fe51237": {
+  "sig": "33aaffb6bcec6705",
+  "d": {
+   "ok": true,
+   "photo": "a",
+   "back": "#a9a149",
+   "back_photo": "c",
+   "back_box": [
+    0.47,
+    0.37,
+    0.615,
+    0.55
+   ]
+  },
+  "name": "Modern Folk American Mahjong Tiles 4Layer Acrylic in multiple designs · Blue & G"
+ },
+ "1f6f14f1ab": {
+  "sig": "72469d57b9a79af0",
+  "d": {
+   "ok": true,
+   "photo": "a",
+   "back": "#a9a149",
+   "back_photo": "c",
+   "back_box": [
+    0.47,
+    0.37,
+    0.615,
+    0.55
+   ]
+  },
+  "name": "Modern Folk American Mahjong Tiles 4Layer Acrylic in multiple designs · Pink & G"
+ },
+ "bf0852d217": {
+  "sig": "83178ec58f56945a",
+  "d": {
+   "ok": true,
+   "photo": "b",
+   "back": "#e2ba69",
+   "back_photo": "b",
+   "back_box": [
+    0.505,
+    0.412,
+    0.62,
+    0.515
+   ]
+  },
+  "name": "Yellow Mahjong Tiles Set (Floral Garden Style) (Single Layer)"
+ },
+ "d3546b67bd": {
+  "sig": "f2421127efdb2067",
+  "d": {
+   "ok": false,
+   "why": "art print of the mat design (10-12 inch poster), not a mahjong mat"
+  },
+  "name": "Maravilla Mahjong Mat Art Print"
+ },
+ "8c61e48a90": {
+  "sig": "de444c903a204dfe",
+  "d": {
+   "ok": false,
+   "why": "art print of the mat design (10-12 inch poster), not a mahjong mat"
+  },
+  "name": "Plumage III Mahjong Mat Art Print"
+ },
+ "973ce84029": {
+  "sig": "49a90fb4584812a2",
+  "d": {
+   "ok": false,
+   "why": "art print poster of the design, not a mahjong mat"
+  },
+  "name": "Plumage Mahjong Mat Art Print"
+ },
+ "ea6d222f0b": {
+  "sig": "502e23222258a440",
+  "d": {
+   "ok": false,
+   "why": "art print poster of the design, not a mahjong mat"
+  },
+  "name": "Poppy Mahjong Mat Art Print"
+ },
+ "35f05bfec1": {
+  "sig": "43933e8c8a15e21e",
+  "d": {
+   "ok": true,
+   "photo": "a",
+   "cls": "A"
+  },
+  "name": "Red, White, & Blues Collection The Beach Buzz Mahjong Mat"
+ },
+ "65d179186e": {
+  "sig": "4edbc55ef9530b14",
+  "d": {
+   "ok": true,
+   "photo": "a",
+   "back": "#e28eb4",
+   "back_photo": "a",
+   "back_box": [
+    0.533,
+    0.607,
+    0.64,
+    0.747
+   ]
+  },
+  "name": "Miss Cowgirl: Mahjong Tile Set - OG Pink"
+ },
+ "a04ae80c22": {
+  "sig": "ccf7ac4906ad55b2",
+  "d": {
+   "ok": true,
+   "photo": "b",
+   "back": "#f9d1cf"
+  },
+  "name": "Charmille mahjong tiles"
  }
 }

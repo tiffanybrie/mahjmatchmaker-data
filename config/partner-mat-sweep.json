@@ -1,7 +1,7 @@
 {
  "_about": "Partner store mat sweep (Tiffany Oct 27 2:21am: \"This is going to get very old, me chasing down mats\"). Written by builder/partner_mat_sweep.py; read by builder/fym_gate.py [100].",
- "swept_at": "2026-12-30T23:50:45+00:00",
- "fym_ref": "live.json 1.25.55 site-app/fym-v125-55",
+ "swept_at": "2026-12-31T02:22:49+00:00",
+ "fym_ref": "/tmp/fymauto/build/index.html",
  "stores": {
   "ohmymahjong.com": {
    "brand": "Oh My Mahjong",
@@ -1720,8 +1720,13 @@
   "macandmillermahjong.com": {
    "brand": "Mac + Miller Mahjong",
    "status": "ok",
-   "products": 49,
+   "products": 50,
    "mats": [
+    [
+     "2026-12-30T18:24:36-06:00",
+     "Red, White, & Blues Collection The Beach Buzz Mahjong Mat",
+     "red-white-blues-collection-mahjong-mat-copy"
+    ],
     [
      "2026-12-29T20:30:37-06:00",
      "Red, White, & Blues Collection Mahjong Mat",
@@ -1790,6 +1795,11 @@
    ],
    "missing": [
     [
+     "2026-12-30T18:24:36-06:00",
+     "Red, White, & Blues Collection The Beach Buzz Mahjong Mat",
+     "red-white-blues-collection-mahjong-mat-copy"
+    ],
+    [
      "2026-12-29T20:30:37-06:00",
      "Red, White, & Blues Collection Mahjong Mat",
      "perfectly-imperfect-collection-discounted-red-white-blues-collection-mahjong-mat-copy"
@@ -1816,7 +1826,7 @@
   "mahjmood.com": {
    "brand": "Mahj Mood",
    "status": "ok",
-   "products": 53,
+   "products": 54,
    "mats": [
     [
      "2026-12-17T18:51:30-06:00",
@@ -6345,7 +6355,7 @@
   },
   "amandatoppeart.com": {
    "brand": "Amanda Toppe",
-   "status": "error (not a Shopify store / no products.json?): HTTP Error 429: Too Many Requests"
+   "status": "error (not a Shopify store / no products.json?): HTTP Error 404: Not Found"
   },
   "ilovemahj.com": {
    "brand": "I Love Mahj",
@@ -6452,7 +6462,7 @@
   },
   "wrenmats.com": {
    "brand": "Wren Mats",
-   "status": "error (not a Shopify store / no products.json?): HTTP Error 404: Not Found"
+   "status": "error (not a Shopify store / no products.json?): HTTP Error 429: Too Many Requests"
   },
   "faitamainstudio.com": {
    "brand": "Fait à Main",

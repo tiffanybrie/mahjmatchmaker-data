@@ -4391,6 +4391,13 @@
    "tw": 0.87,
    "src": "product page, read Dec 20 2026 (tile width = the face width the page lists)",
    "fits_18_5": true
+  },
+  "virora-charmille": {
+   "maker": "Virora Mahjong",
+   "name": "Charmille",
+   "tw": 0.9,
+   "src": "product page (2\" x 0.9\" x 0.6\", read Dec 30)",
+   "fits_18_5": true
   }
  }
 }
