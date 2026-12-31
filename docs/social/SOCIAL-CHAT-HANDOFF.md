@@ -30,7 +30,7 @@ Tiffany split the work on Dec 30 7:27pm: "Having social and having the albums on
 - She will start showing her face on social; a Jan 1 face video is unlikely.
 
 ## Open list, in order
-1. FIRST YEAR IN MATCHES reel: due to her Thu Dec 31. Builder scripts/social/firstyear/build.py; Main is finishing and sending this one tonight. Social takes any fixes after that.
+1. FIRST YEAR IN MATCHES reel: REJECTED by her Dec 30 8:22pm (see docs/ANSWERS.md, same time). Do not reuse scripts/social/firstyear/build.py as is. If it is rebuilt: only from the pinned launch reel's real parts in REEL-ARSENAL, the wordmark from the logo file (never typed), the brand suite throughout, and it must SHOW something new about Find Your Mat-ch, not recycled screens. One still frame to her before any video.
 2. Middle cards: she has the goat-middle-code.jpg sample; on her yes do Oasis and Deco Indigo the same way (image posts cannot be swapped: new post, remove old).
 3. Remaining reel covers with the code, all in one sitting (scripts/covers/reel_cover_code.py).
 4. The 11 Christmas reels are marked NOT READY in HQ Social; rebuild them. Holiday grid = pinned holiday reel + 11 reels.
