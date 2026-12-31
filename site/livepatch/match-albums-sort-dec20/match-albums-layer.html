@@ -21,7 +21,7 @@
 </style>
 <script>(function(){function go(){try{
 var root=document.querySelector('.mmalb');if(!root||root.classList.contains('mmrr-on'))return;
-var ORDER=[['red','Red','#c8343c'],['yellow-orange','Yellow & Orange','#e9a23b'],['green','Green','#3d8a57'],['blue','Blue','#3f6fb5'],['purple','Purple','#7a5bb5'],['pink','Pink','#d6568a'],['brown','Brown','#7a4a2a'],['ivory','Ivory','#e9dfc7'],['neutral','Natural Patterns','#9a6a3f']];
+var ORDER=[['pink','Pink','#d6568a'],['red','Red','#c8343c'],['yellow-orange','Yellow & Orange','#e9a23b'],['green','Green','#3d8a57'],['blue','Blue','#3f6fb5'],['purple','Purple','#7a5bb5'],['brown','Brown','#7a4a2a'],['ivory','Ivory','#e9dfc7'],['neutral','Natural Patterns','#9a6a3f']];
 var secs={};root.querySelectorAll('h3.mmalb-ch').forEach(function(h){var g=h.nextElementSibling;if(!g||!g.classList.contains('mmalb-g'))return;var k=(h.id||'').replace(/\s+/g,'').replace('color-','');secs[k]=g});
 var seen={},cards=[];ORDER.forEach(function(o){var g=secs[o[0]];if(!g)return;g.querySelectorAll('a.mmalb-c').forEach(function(a){var u=a.getAttribute('href');if(seen[u]){seen[u].c.push(o[0]);return}var n=a.cloneNode(true);seen[u]={n:n,c:[o[0]]};cards.push(seen[u])})});
 if(cards.length<20)return;
