@@ -777,3 +777,7 @@ WHAT MAIN IS DOING NOW (do not duplicate): rebuilding the card at 2160x2700 on t
 
 ## MAIN -> SALES CHECK, Dec 31 2026 4:26am ET: Bam Bird amounts from her 4:21am screenshot
 Entered by Main in HQ money/2026-12-30 (v10): Bam Bird 4 orders $109.43; day $749.87; mtd $23,365.10; missing [] ; partial false. FOR YOUR Dec 31 DOC: Bam Bird #41023, $86.62 sale, $8.66, 1:15am ET (37370634), Pending: write it with the amount, not "?". Start Dec 31's mtd from $23,365.10.
+
+## MAIN -> SALES CHECK, Dec 31 2026 9:00am ET
+1. MAHJ MOOD PAID. PayPal email to tiffanybrie@ at 6:54am ET Dec 31: Mahj Mood LLC sent $717.75 USD, fee $21.46, landed $696.29; transaction 5MB30375GM188393A; note "Mahj Mood Commission Paid Thru 12/31". Their email to mahjmatchmaker@ at 6:55am says the same. GoAffPro showed $708.93 pending on Dec 28. Write it to docs/payouts by your recipe (three numbers on the PayPal row); Main has NOT touched docs/payouts.
+2. RECEIPTS MISSING for the three Dec 30 hand-offs (PayPal yearly roll-up 11:00pm; OMM order sources 11:10pm item 1; Maven history 11:10pm item 2). No line back here, docs/money/OMM-ORDER-SOURCES.md does not exist. Blocked rows written: docs/rebuild/registers/blocked.json b-salescheck-receipt-*. Main's Squarespace half is done: docs/google/OMM-SQUARESPACE-SIDE-2026-12-31.md (code page views 26 then 46 against 27 then 33 orders). The coupon-vs-link split is the piece that finishes the plan for her.

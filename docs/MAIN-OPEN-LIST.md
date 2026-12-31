@@ -60,3 +60,14 @@ Every row is OPEN (Claude can do it), BLOCKED (one named unblocker) or SCHEDULED
 - OPEN (Dec 31 2:38am): partner checklist gaps. Bloomjong newsletter sign-up (Main, mahjmatchmaker@); Mahj Pit newsletter; I Love Mahj link route; Instagram follow/favorite for 12 brands = BLOCKED on Instagram sign-in in Chrome (her code to the number ending 9589). Add the card line to the onboarding Google Doc.
 - BLOCKED (Dec 31 2:55am): coupon sites (docs/google/COUPON-SITES.md). Unblocker = Tiffany: Wethrift email from hello@crestwoodcabinetco.com (draft ready in chat), DiscountReactor form (CAPTCHA). Main: read Dealspotr.
 - WAITING ON HER: Sloperama note, with or without the phone line in the signature.
+
+## MORNING PASS Dec 31 2026 8:47-9:15am ET
+- HQ talk: 0 new. Needs home-vision-board, gmail-reply-signature, google-alarm-to-google-tab: no answer yet (nothing changed in Gmail or the Google task).
+- (a) Receipts: none from the sales check for the three Dec 30 hand-offs = 3 blocked rows for the sender (registers/blocked.json). Not a question for her.
+- (b) Row 3: Squarespace half DONE (docs/google/OMM-SQUARESPACE-SIDE-2026-12-31.md). BLOCKED on the sales check's coupon-vs-link split before the ONE plan goes to her.
+- (c) Row 9: DONE for the listings (WORKING.md Dec 31 block): My Fair = "Tortoiseshell" and "Appaloosa", both $150 (her script says $125); Royal has NO tortoise pusher in store data. Fit test still open (needs the racks in hand).
+- (d) Row 8: STILL OPEN. hq/now albumFocus refreshed by hand from this file's SCHEDULED block (it was dated Dec 28 and hidden). The HQ page file in the repo (site/hq/hq-live.html) has no Promises block to feed; find where Promises is drawn before building the one list.
+- (e) Inbox, to the top of HQ: Mahj Mood YES to the tortoise set (reply drafted, need tortoise-mahj-mood-reply-2026-12-31); Mandy / Color & Pour asks four things before approving (reply drafted, need color-pour-mandy-reply-2026-12-31); Tanel Ott contact form asks to post mat concepts in the group (need tanel-ott-group-ask-2026-12-31). Mahj Mood PAID $717.75 (sales check told). Woodlands = holiday auto-reply. Daily Cheer, Fun Fun: no reply.
+- Joanna (Anders Ruff): the scheduled thank-you went out 8:00am (Gmail Sent). Watch for her answer.
+- Search Console, Manual actions (read only, 9:02am, tiffanybrie@ property https://www.mahjmatchmaker.com/): "No issues detected".
+- /brand-watch last crawl still Dec 22 12:37:11 AM at 9:03am (requested 2:26am): not read yet; the indexing task reads it again at its next sitting.

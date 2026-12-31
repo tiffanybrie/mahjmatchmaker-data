@@ -16,5 +16,32 @@
   "who_can": "Main",
   "owner_type": "main",
   "shown": false
+ },
+ {
+  "id": "b-salescheck-receipt-paypal-yearly",
+  "what": "HANDOFF RECEIPT MISSING: PayPal payouts per calendar year roll-up (Main -> sales check, FOR-REBUILD Dec 30 11:00pm). No receipt line and no roll-up on the Payout Tracker as of Dec 31 8:48am ET.",
+  "since": "2026-12-31T04:00:00Z",
+  "unblock": "Sales check writes the file / roll-up and one receipt line under the hand-off in docs/FOR-REBUILD.md",
+  "who_can": "Sales check (laptop task)",
+  "owner_type": "claude",
+  "shown": false
+ },
+ {
+  "id": "b-salescheck-receipt-omm-sources",
+  "what": "HANDOFF RECEIPT MISSING: docs/money/OMM-ORDER-SOURCES.md (coupon vs link split per week, Main -> sales check, FOR-REBUILD Dec 30 11:10pm item 1). File does not exist Dec 31 8:48am ET. Blocks the ONE plan to Tiffany on where OMM orders come from; Main's side is in docs/google/OMM-SQUARESPACE-SIDE-2026-12-31.md.",
+  "since": "2026-12-31T04:10:00Z",
+  "unblock": "Sales check writes the file / roll-up and one receipt line under the hand-off in docs/FOR-REBUILD.md",
+  "who_can": "Sales check (laptop task)",
+  "owner_type": "claude",
+  "shown": false
+ },
+ {
+  "id": "b-salescheck-receipt-maven-history",
+  "what": "HANDOFF RECEIPT MISSING: Mah Jongg Maven portal Referrals + Payouts rows kept each run (Main -> sales check, FOR-REBUILD Dec 30 11:10pm item 2). No receipt line Dec 31 8:48am ET.",
+  "since": "2026-12-31T04:10:00Z",
+  "unblock": "Sales check writes the file / roll-up and one receipt line under the hand-off in docs/FOR-REBUILD.md",
+  "who_can": "Sales check (laptop task)",
+  "owner_type": "claude",
+  "shown": false
  }
 ]
