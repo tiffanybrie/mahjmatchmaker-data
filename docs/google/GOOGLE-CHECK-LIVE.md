@@ -1,5 +1,6 @@
 # Signed-out Google checks: the instructions (pasted by Tiffany Dec 30 2026 3:37pm from the task's settings on her computer)
 LIVE TASK = trig_01LZAp2zdxr6x6cAff2UTxyA ("Google checks", the Windows PC copy, docs/status/tasks-pc-2026-12-29.md). The "new laptop" copy trig_01TrcH2FCXreVCm8R2JMJrmF is OFF.
+STATE Dec 30 6:42pm+ (header corrected by Main Dec 30 11:10pm): Tiffany said yes at 6:42pm to changing the Google checks task; per the answers log the LIVE task's prompt was then replaced with the text below including step 4 (d) SOCIAL POSTS, and the 9:28pm run logged social_posts. The 3:4xpm line under this one is history (the first send went to the disabled copy).
 STATE Dec 30 3:4xpm: Main sent the text below (her paste + step 4 (d) SOCIAL POSTS, her yes 3:32pm) to trig_01TrcH2F... by mistake: that copy is disabled, so nothing changed in what runs. The LIVE PC task has NOT been changed yet: auto mode blocked Main from writing to it; waiting on her approval. Not confirmed which copy her paste came from.
 RULE: whoever changes this task saves the full new text here in the same sitting, with the task id.
 

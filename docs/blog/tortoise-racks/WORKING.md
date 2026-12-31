@@ -87,3 +87,8 @@ So Middle + Main Mahjong is the heaviest + most affordable + also has some featu
 - Blonde, not scalloped, fits Fun Fun: she thinks Sunday Mahjong blonde (straight edge), if Fun Fun tiles fit it. To confirm in the shoot.
 - Woodlands = the biggest hole, bigger than Bam Bird (she agrees).
 - Invite drafts for Mahjong Register and Woodlands pasted to her in chat 6:40pm for her yes. Invite list now: Woodlands (non-partner, affiliate ask + rack), Mahjong Register, Royal Mahjong Society, Bam Bird, Anders Ruff, Mahj Mood, Sweet Jojo, Mahj Pit, Noli June.
+
+## Leads read Dec 30 2026 11:08pm (Main; web search results, NOT yet read on the brand pages themselves)
+- My Fair Mahjong: their own product page (myfairmahjong.com/products/acrylic-mahjong-racks, $125) carries a shop reply to a review naming "Appaloosa Blonde Tortoise racks"; Dillard's lists "My Fair Mahjong Tortoise Premium Acrylic Racks, Set of 4". So there may be TWO tortoise colourways (Tortoise and Appaloosa Blonde Tortoise). CONFIRM the variant names on the listing's colour picker before the guide names either; the invite list line says "Premium Acrylic Racks in tortoise".
+- Oh My Mahjong: a NEW listing "Blond Tortoise Rack and Pusher Set", $110, marked Coming Soon (ohmymahjong.com/products/blond-tortoise-rack-and-pusher-set): 4 acrylic racks with attached pushers. The guide list has "Oh My Mahjong - Tortoise Shell" only: decide with Tiffany whether Blond joins (it is not out yet). OMM page is hands off; this touches the guide only.
+- Still to read: Royal's pusher name.
