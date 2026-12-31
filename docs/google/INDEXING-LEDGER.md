@@ -183,3 +183,4 @@ Not yet compiled: Nov 24 to Dec 2. Dec 3 lines marked UNCONFIRMED were logged as
 | 2026-12-30 16:36 | /brewtifully-discount-code | Main (her Chrome) | READ ONLY | no request; URL is on Google, indexed; last crawl Dec 27 2026 8:32:55am (the Dec 3 UNCONFIRMED request is now confirmed by the index) |
 | 2026-12-30 16:36 | /spools-discount-code | Main (her Chrome) | READ ONLY | no request; URL is on Google, indexed; last crawl Dec 22 2026 6:03:21pm |
 | 2026-12-31 02:26 | /brand-watch | indexing task | OK | Real edit saved by Main (product feed + code list, live Dec 31 2:12am); Tiffany's yes 2:07am. Last crawl before: Dec 22, 2026, 12:37:11 AM. 'Indexing requested', her Chrome. 0 of 11 slots in use before. One request, nothing else. |
+| 2026-12-31 02:27 | /oh-my-mahjong-discount-code | indexing task | READ ONLY | No request (hands off; Dec 31 1:38am edit deliberately not requested). Last crawl: Dec 29, 2026, 7:04:33 PM (Googlebot smartphone, fetch successful). |
