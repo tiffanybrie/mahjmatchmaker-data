@@ -805,3 +805,6 @@ Tiffany: "since it's visits and not people, could you do visits and people? ... 
 1. She said the Middle & Main badge should PROBABLY come off. Source: builder/fym_fix_oct18/patch_data.py line 31, D['badges']={'mm:Hawksbill':'Best value in tortoise'}. Prepare the removal; ship on her yes.
 2. PROTOTYPE, do not ship: a "Universal match" badge for every clear rack, and a "top pick" badge mocked on My Fair clear. One picture to her first. Nothing is awarded yet. White and wood are neutral-ish, not universal.
 3. My Fair clear rack picture (assets/racks/products/fym/my-fair-mahjong-clear.png, 575x132, purple-tinted) gets replaced when her photo arrives.
+
+### Dec 31 2026 3:00pm ET · MAIN -> ALBUMS: Bam Bird Funky Collection is unblocked
+Courtney emailed photos Dec 31 (threads "BBB Funky tiles", "BBB Funky Line mats and colors"). Backs: Coral or Iris. Release by the end of January, date not final; Tiffany wants it READY MID-JANUARY, both colorways, periwinkle (Iris) first. In the repo: assets/launches/bambird-funky-collection-teaser/courtney-coral-tiles-1.jpg. STILL TO FETCH from Gmail in Chrome (over the 12 MB connector limit): "Coral Edits-11.jpg" (13.6 MB) and "BamBird Nov 2026 Variety-60.jpg" (the mat, 20 MB). No dates on the album page.
