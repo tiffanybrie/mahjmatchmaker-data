@@ -33,6 +33,7 @@ async def run(port):
         b = await p.chromium.launch(executable_path='/opt/pw-browsers/chromium')
         ctx = await b.new_context(viewport={'width': 390, 'height': 844}); 
         page = await ctx.new_page(); errs = []; page.on('pageerror', lambda e: errs.append(str(e)[:200]))
+        await page.route('https://script.google.com/**', lambda r: r.abort())  # never count Claude's captures as Find Your Mat-ch visits
         await page.goto('https://www.mahjmatchmaker.com/find-your-match', wait_until='load', timeout=180000); await page.wait_for_timeout(12000)
         pg = None
         for f in page.frames:

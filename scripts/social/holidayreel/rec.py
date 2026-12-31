@@ -7,6 +7,7 @@ FR = []; marks = []
 with sync_playwright() as p:
     b = p.chromium.launch(); ctx = b.new_context(viewport={'width': 390, 'height': 844}, device_scale_factor=2)
     pg = ctx.new_page(); pg.goto('https://www.mahjmatchmaker.com/find-your-match', timeout=90000); pg.wait_for_timeout(10000)
+    pg.route('https://script.google.com/**', lambda r: r.abort())  # never count Claude's captures as Find Your Mat-ch visits
     f = pg.frames[1]
     f.evaluate("()=>{const s=document.createElement('style');s.textContent='.swh{display:none!important}';document.head.appendChild(s)}")
     f.evaluate("()=>{const a=[...document.querySelectorAll('a,button')].find(x=>x.offsetParent&&/^No thanks$/.test(x.innerText.trim()));if(a)a.click()}")

@@ -192,6 +192,7 @@ with sync_playwright() as p:
         if only and k not in only:
             continue
         pg = b.new_page(viewport={'width': w, 'height': h}, device_scale_factor=1)
+        pg.route('https://script.google.com/**', lambda r: r.abort())  # never count Claude's captures as Find Your Mat-ch visits
         hp = TMP + k + '.html'; open(hp, 'w').write(page(w, h, inner))
         pg.goto('file://' + hp); pg.evaluate('document.fonts.ready'); pg.wait_for_timeout(700)
         # overflow check: anything poking outside the canvas

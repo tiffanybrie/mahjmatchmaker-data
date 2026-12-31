@@ -226,6 +226,7 @@ async def main():
         for name, story, h, out, (w, hh) in jobs:
             if only and not any(o in name for o in only): continue
             pg = await b.new_page(viewport={'width': w, 'height': hh}, device_scale_factor=2)
+            await pg.route('https://script.google.com/**', lambda r: r.abort())  # never count Claude's captures as Find Your Mat-ch visits
             hp = f'{TMP}{"s-" if story else ""}{name}.html'; open(hp, 'w').write(h)
             await pg.goto('file://' + hp); await pg.wait_for_load_state('networkidle'); await pg.evaluate('document.fonts.ready'); await pg.wait_for_timeout(250)
             png = hp[:-5] + '.png'; await pg.screenshot(path=png); await pg.close()

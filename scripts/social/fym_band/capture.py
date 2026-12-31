@@ -35,7 +35,7 @@ APPSET = {'sunday-tile-set': 'sunday-mahjong-sunday', 'deco-indigo': 'bam-bird-b
 live = json.loads(subprocess.check_output(['gh', 'api', 'repos/tiffanybrie/mahjmatchmaker-data/contents/site-app/live.json?ref=fym-site-preview', '-H', 'Accept: application/vnd.github.raw']))
 HTML = urllib.request.urlopen(live['index']).read().decode()
 def app(p):
-    b = p.chromium.launch(args=['--no-sandbox']); pg = b.new_context(viewport={'width': 390, 'height': 844}, device_scale_factor=3).new_page()
+    b = p.chromium.launch(args=['--no-sandbox']); pg = b.new_context(viewport={'width': 390, 'height': 844}, device_scale_factor=3).new_page(); pg.route('https://script.google.com/**', lambda r: r.abort())
     pg.route('https://fym.local/**', lambda r: r.fulfill(content_type='text/html; charset=utf-8', body=HTML))
     pg.goto(f'https://fym.local/find-your-match?set={APPSET}'); pg.wait_for_timeout(10000)
     # 'Same brand as my tiles' hides every other brand's mat; albums with other brands' mats (Juniper) leave it off

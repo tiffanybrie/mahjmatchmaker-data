@@ -57,7 +57,7 @@ async def local(route):
 async def page(b, url, w):
     ctx = await b.new_context(viewport={'width': w, 'height': 844 if w < 500 else 900})
     await ctx.route('**/*', local)   # never wait on the network: the release's files are not published yet
-    pg = await ctx.new_page(); errs = []
+    pg = await ctx.new_page(); await pg.route('https://script.google.com/**', lambda r: r.abort()); errs = []
     pg.on('pageerror', lambda e: errs.append(str(e)[:300]))
     await pg.goto(url, wait_until='load', timeout=180000); await pg.wait_for_timeout(9000)
     return ctx, pg, errs

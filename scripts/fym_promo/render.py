@@ -92,6 +92,7 @@ async def go():
 
         async def shot(html, out, sel='#c', omit=True, scale=1):
             pg = await b.new_page(viewport={'width': 1400, 'height': 1600}, device_scale_factor=scale)
+            await pg.route('https://script.google.com/**', lambda r: r.abort())  # never count Claude's captures as Find Your Mat-ch visits
             f = f'{TMP}/t.html'; open(f, 'w').write(html)
             await pg.goto('file://' + f, wait_until='load'); await pg.evaluate('document.fonts.ready'); await pg.wait_for_timeout(300)
             await pg.locator(sel).screenshot(path=out, omit_background=omit)

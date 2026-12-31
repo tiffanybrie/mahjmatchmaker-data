@@ -43,6 +43,7 @@ async def main():
         for act in ('door', 'tile'):
             ctx = await b.new_context(viewport={'width': 390, 'height': 844}); await ctx.route('**/*', local)
             pg = await ctx.new_page(); pg.on('pageerror', lambda e: errs.append(str(e)[:200]))
+            await pg.route('https://script.google.com/**', lambda r: r.abort())  # never count Claude's captures as Find Your Mat-ch visits
             await pg.goto(f'http://127.0.0.1:{PORT}/index.html', wait_until='load', timeout=180000); await pg.wait_for_timeout(1500)
             js = ("()=>{const t=performance.now();const b=document.createElement('button');"
                   + ("b.dataset.door='mat'" if act == 'door' else "b.dataset.tile=String(D.sets.findIndex(s=>!s.hid))")

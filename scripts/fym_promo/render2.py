@@ -113,6 +113,7 @@ async def go():
             y0, y1 = crop
             Image.open(f"{SRC}/{screen}.png").crop((0, y0 * 3, 1170, y1 * 3)).save(f'{TMP}/crop{tag}.png')
             pg = await b.new_page(viewport={'width': W, 'height': 1200}, device_scale_factor=1)
+            await pg.route('https://script.google.com/**', lambda r: r.abort())  # never count Claude's captures as Find Your Mat-ch visits
             f = f'{TMP}/t{tag}.html'; open(f, 'w').write(html(tag, crop, labels))
             await pg.goto('file://' + f, wait_until='load'); await pg.evaluate('document.fonts.ready'); await pg.wait_for_timeout(400)
             await pg.evaluate('go()'); await pg.wait_for_timeout(150)
@@ -134,6 +135,7 @@ async def go():
             e = em.resize((ew, round(em.height * ew / em.width)), Image.LANCZOS)
             e.save(f'{EM}/tut{i}.jpg', quality=52, optimize=True, progressive=True)
             pg = await b.new_page(viewport={'width': 1200, 'height': 400})
+            await pg.route('https://script.google.com/**', lambda r: r.abort())  # never count Claude's captures as Find Your Mat-ch visits
             f = f'{TMP}/h{i}.html'; open(f, 'w').write(step_head(i, s['title']))
             await pg.goto('file://' + f, wait_until='load'); await pg.evaluate('document.fonts.ready'); await pg.wait_for_timeout(200)
             await pg.locator('#c').screenshot(path=f'{EM}/hl-tut{i}.png', omit_background=True); await pg.close()

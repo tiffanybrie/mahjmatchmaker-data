@@ -6,6 +6,7 @@ async def main():
   async with async_playwright() as p:
     b=await p.chromium.launch(args=['--no-sandbox']); ctx=await b.new_context(viewport={'width':390,'height':844},device_scale_factor=3,is_mobile=True,has_touch=True)
     pg=await ctx.new_page(); await pg.goto('https://www.mahjmatchmaker.com/find-your-match?set=oasis',wait_until='domcontentloaded'); fr=await frame(pg); await pg.wait_for_timeout(6000); await fr.evaluate(HELP); await fr.evaluate("__clk('No thanks')"); await pg.wait_for_timeout(2500)
+    await pg.route('https://script.google.com/**', lambda r: r.abort())  # never count Claude's captures as Find Your Mat-ch visits
     fe=await fr.frame_element(); await fe.screenshot(path='/home/claude/oasis1/fym/s00.png')
     async def tapq(js):
         pos=await fr.evaluate(js)

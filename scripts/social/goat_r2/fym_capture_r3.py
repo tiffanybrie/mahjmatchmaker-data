@@ -17,6 +17,7 @@ PAIRS = [('Year of the Goat', None), ('Anastasia', 'Miss Mahjong Cornflower Blue
 with sync_playwright() as p:
     b = p.chromium.launch(args=['--no-sandbox']); ctx = b.new_context(viewport={'width': 390, 'height': 844}, device_scale_factor=3)
     pg = ctx.new_page(); pg.goto('https://www.mahjmatchmaker.com/find-your-match?set=year-of-the-goat', timeout=90000); pg.wait_for_timeout(10000)
+    pg.route('https://script.google.com/**', lambda r: r.abort())  # never count Claude's captures as Find Your Mat-ch visits
     f = pg.frames[1]
     try: f.locator('button:visible,a:visible').filter(has_text='No thanks').first.click(timeout=1500)
     except Exception: pass

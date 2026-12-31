@@ -165,6 +165,11 @@ try:
     r=subprocess.run(['python3','scripts/checks/partner_card_check.py'],capture_output=True,text=True,timeout=20)
     if r.returncode: out[0:0]=[l for l in r.stdout.splitlines() if l.strip()]
 except Exception: pass
+# Dec 31 2026 1:16pm (Tiffany: do Claude's screenshots count as Find Your Mat-ch visits? They did: Dec 30 showed 346, about 315 Claude's).
+try:
+    r=subprocess.run(['python3','scripts/checks/fym_capture_notrack.py'],capture_output=True,text=True,timeout=30)
+    if r.returncode: out[0:0]=[l for l in r.stdout.splitlines() if l.strip()]
+except Exception: pass
 # Nov 8 12:57pm (Tiffany: TNT recs "get missed every single time"): every album set needs a Tiles & Tablescapes search on record.
 try:
     r=subprocess.run(['python3','scripts/checks/social_queue_check.py'],capture_output=True,text=True,timeout=20)

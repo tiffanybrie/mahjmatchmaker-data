@@ -5,7 +5,7 @@ def app():
     with sync_playwright() as p:
         b=p.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--no-sandbox','--force-device-scale-factor=3'])
         c=b.new_context(viewport={'width':390,'height':844},device_scale_factor=3,is_mobile=True,has_touch=True)
-        pg=c.new_page(); pg.goto('https://www.mahjmatchmaker.com/find-your-match',timeout=90000,wait_until='domcontentloaded'); 
+        pg=c.new_page(); pg.route('https://script.google.com/**', lambda r: r.abort()); pg.goto('https://www.mahjmatchmaker.com/find-your-match',timeout=90000,wait_until='domcontentloaded'); 
         f=None
         for _ in range(80):
             pg.wait_for_timeout(1000)

@@ -85,6 +85,7 @@ with sync_playwright() as p:
     b=p.chromium.launch()
     for name,html,w,h in [('brand-watch-profile-post-1080x1350',feed(),1080,1350),('brand-watch-story-reel-1080x1920',story(),1080,1920),('highlight-brand-watch',cover(),1080,1920)]:
         pg=b.new_page(viewport={'width':w,'height':h},device_scale_factor=1)
+        pg.route('https://script.google.com/**', lambda r: r.abort())  # never count Claude's captures as Find Your Mat-ch visits
         pg.set_content(html); pg.wait_for_timeout(600)
         ext='png' if name.startswith('highlight') else 'jpg'
         kw={'type':'png'} if ext=='png' else {'type':'jpeg','quality':93}
@@ -92,5 +93,6 @@ with sync_playwright() as p:
     H=os.path.join(REPO,'assets/social/highlights/style-C')
     files=[(f'{H}/01-find-your-match.png','Find Match'),(f'{H}/02-new-tiles.png','New Tiles'),(f'{H}/03-albums.png','Albums'),(f'{H}/06-codes.png','Codes'),(f'{OUT}/highlight-brand-watch.png','Brand Watch'),(f'{H}/07-fb-group.png','FB Group')]
     pg=b.new_page(viewport={'width':1080,'height':260}); pg.set_content(row(files)); pg.wait_for_timeout(300)
+    pg.route('https://script.google.com/**', lambda r: r.abort())  # never count Claude's captures as Find Your Mat-ch visits
     pg.screenshot(path=f'{OUT}/preview-highlight-row.png'); b.close()
 print('ok')
