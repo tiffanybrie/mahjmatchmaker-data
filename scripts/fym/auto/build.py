@@ -130,6 +130,21 @@ for _coll, _lab in ((M, 'mats'), (R, 'racks'), (T, 'tiles')):
         _o['pa'] = False; _o['dc'] = ''; _o['nc'] = False; _n[_lab] += 1
 if _n: SUM['notes'].append('no longer partners (' + ', '.join(_RB) + '): code removed from ' + ', '.join(f'{v} {k}' for k, v in _n.items()))
 
+# ---------------------------------------------------------------- 0d. affiliate link params (Tiffany Dec 30 9:40pm "Yes, add it")
+# Every FYM link to a brand whose affiliate program tags the URL gets that tag. Mah Jongg Maven: ?sld=52.
+_AFP = {'mahjonggmaven.com': ('sld', '52')}
+_na = 0
+for _coll in (M, R, T):
+    for _o in _coll.values():
+        _u = _o.get('u')
+        if not isinstance(_u, str) or not _u.startswith('http'): continue
+        _h = urllib.parse.urlsplit(_u).netloc.lower().removeprefix('www.')
+        if _h in _AFP:
+            _kq, _vq = _AFP[_h]
+            if re.search(r'[?&]' + _kq + '=', _u): continue
+            _o['u'] = _u + ('&' if '?' in _u else '?') + f'{_kq}={_vq}'; _na += 1
+if _na: SUM['notes'].append(f'affiliate tag added to {_na} shop links (Mah Jongg Maven ?sld=52)')
+
 # ---------------------------------------------------------------- 1. stock
 STK = jload(W + '/stock.json')
 if STK:
