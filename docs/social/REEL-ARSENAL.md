@@ -51,7 +51,7 @@ Each is a full template library: reel, carousel, stories and middle post. A full
 
 ## Text and type
 MATCH CARDS SHOWN = HER TOP PICKS (Tiffany Dec 30 11:03pm): take them from the top of each live album page in page order, never at random; mix tile sets, mat brands and colours; close-ups only in the current card style. Puller: scripts/social/firstyear_v2/recap/pull.py + dl.py.
-BRAND-WIDE POSTS TAG NO BRANDS in the caption (Dec 30 11:16pm): five tags out of nearly 50 partners reads as favouritism.
+BRAND-WIDE POSTS TAG EVERY BRAND SHOWN, up to 20 in the caption, and thank the partner brands (Tiffany Dec 31 11:55am: "reshares is our most powerful lever for visibility"). Never a chosen handful (Dec 30 11:16pm: five of nearly 50 reads as favouritism).
 NO FULL STOP ON A HEADLINE, on any graphic, cover or reel (Tiffany Dec 30 10:27pm, "permanently correct"). An exclamation point is fine. No comma in "Happy New Year Matchmakers!". Gate: scripts/checks/headline_punctuation.py, run by social_preflight.py on preflight.json "source".
 A page with a counter needs time after the count: people watch the number first. Cards on it are big, hand-picked (short, readable names, no plain mats) and move slowly, about 45 px a second (same message).
 Headlines sit on the background in the brand type (see B5), never a plain title floating above a small card. Copy says "match mock-up cards".
