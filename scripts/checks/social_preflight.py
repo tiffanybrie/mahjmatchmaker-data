@@ -50,7 +50,8 @@ man = json.load(open(os.path.join(D, 'preflight.json'))) if os.path.exists(os.pa
 REG = json.load(open(os.path.join(ROOT, 'registers/current-assets.json')))['sets']
 slug = man.get('set') or next((s for s in sorted(REG, key=len, reverse=True) if s in os.path.basename(D)), None)
 E_ = REG.get(slug) if slug else None
-if not E_: F.append(f'C set unknown: name it in preflight.json "set" (a slug in registers/current-assets.json); folder {os.path.basename(D)}')
+if not E_ and man.get('brand_wide'): OK.append('brand-wide piece (preflight.json "brand_wide": true): no tile set; every other check still runs; the caption must carry "discount code MAHJMATCH"')
+elif not E_: F.append(f'C set unknown: name it in preflight.json "set" (a slug in registers/current-assets.json); folder {os.path.basename(D)}')
 else: OK.append(f'set {slug} (brand {E_.get("brand")}{", collab " + E_["collab"] if E_.get("collab") else ""}; album cards {E_.get("card_style")})')
 fs = files()
 imgs = [f for f in fs if re.search(r'\.(jpg|jpeg|png|webp)$', f, re.I)]
@@ -105,7 +106,7 @@ for f in imgs:
             rc = subprocess.run(['python3', os.path.join(ROOT, 'scripts/checks/reel_cover_check.py'), f], capture_output=True, text=True, cwd=ROOT)
             if rc.returncode: F.append(f'B {r}: reel_cover_check FAIL: {rc.stdout.strip()[-160:]}')
         cs = S.cover_style(f)
-        if h not in regc and cs[0] != 'current' and 'middle' not in name:
+        if h not in regc and cs[0] != 'current' and 'middle' not in name and not (man.get('brand_wide') and cs[0] != 'old'):   # a brand-wide piece has no register cover; an OLD-style one still fails
             F.append(f'B {r}: cover is {cs[0]}-style ({cs[1]} {cs[2]}) and is not the register cover; use {E_ and (E_.get("reel_cover_tall") if tall else E_.get("cover"))}')
 for f in imgs:
     if man.get('layout_skip') and os.path.basename(f) in man['layout_skip']: continue
@@ -149,6 +150,7 @@ for c in caps:
     if not os.path.exists(c): F.append(f'D caption {os.path.relpath(c, D)} missing'); continue
     t = open(c).read(); r = os.path.relpath(c, D)
     brand = (E_ or {}).get('brand')
+    if man.get('brand_wide') and 'discount code MAHJMATCH' not in t: F.append(f'D {r}: brand-wide piece is missing the phrase "discount code MAHJMATCH"')
     if brand and f'{brand} discount code MAHJMATCH' not in t: F.append(f'D {r}: missing the exact phrase "{brand} discount code MAHJMATCH"')
     if re.search(r'before you check\s*out', t, re.I): F.append(f'D {r}: contains "before you check out" (Tiffany: "I hate the \'before you check out\' part")')
     hits = sorted({v for v in VOICE if re.search(r'(?<![a-z])' + re.escape(v) + r'(?![a-z])', t, re.I)})

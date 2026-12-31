@@ -1,0 +1,44 @@
+# Social chat: start here (handoff from Main, Wed Dec 30 2026, 7:35pm ET)
+
+Tiffany split the work on Dec 30 7:27pm: "Having social and having the albums on the same thing is just really hard ... I guess we do need to do it now, the split that is."
+
+## Who owns what
+- SOCIAL chat (you): reels, reel covers, carousels, stories, highlights, grid plan, captions, the weekly Facebook group post draft, the pinned reel, colour-series content (January Blues, the Valentine pinks), social logging read-outs.
+- MAIN chat: albums (build, review pages, ledger), code pages, Google and indexing, money, partner onboarding, brand emails, Brand Watch, Find Your Mat-ch, the tortoise rack guide, HQ itself.
+- Chrome: Main owns her Chrome. Social asks Main by a written line in docs/FOR-REBUILD.md under "SOCIAL -> MAIN"; she never carries messages. One agent drives Chrome at a time.
+- Handoff place both ways: HQ (Social tab rows + registers/social-queue.json) and docs/FOR-REBUILD.md. Main tells Social when an album is final; Social tells Main when a piece needs Planoly or Chrome.
+- Read first every turn: CLAUDE.md, docs/social/REEL-ARSENAL.md, docs/brand/BRAND-SUITE.md, docs/social/OMM-PROFILE-TEMPLATE.md, memory files social-design-rules and mahj-matchmaker-social.
+
+## Rules that have cost her before (do not relearn them)
+- Nothing reaches her or HQ Social before `scripts/checks/social_preflight.py <folder>` prints PASS; every reel through `scripts/checks/reel_motion_check.py` (at least 25s, end card at least 3.0s).
+- A reel is a mashup of named parts from REEL-ARSENAL, rendered at 1080x1920, never shrunk. Build from her approved pieces. She sees ONE sample before a batch. She does not want "12 rounds".
+- New graphics use the brand suite only: white ground, 12 wheel colours, fretwork, main logo. No blush ground, circle blobs or pink box.
+- The code is on every grid-facing picture: "<Brand> discount code: MAHJMATCH". Exceptions: Coquette (no-code collab), Tigre de Tartán.
+- Never speak for her as excited about a product. Never reword her captions. She says Claude "tends to write kind of stiff": write plainly and warm.
+- Nothing is posted without her approval. Nothing scheduled in Planoly without her yes. Grid clean-up posts go to the Instagram profile only.
+- Pinterest is paused. No holiday mats on new albums until October 2027. The pinned holiday Find Your Mat-ch reel is never deleted.
+- She only reads the chat she is in; put what needs her in the reply, with pictures, not just names.
+
+## Decided today (Dec 30)
+- Reel-only per album on the grid, with a featured row for the current launch whose extra pieces are hidden or archived later (7:09pm).
+- Oh My Mahjong matches: two buckets (7:12pm), written in OMM-PROFILE-TEMPLATE.md.
+- Reel cover design: option A, white code pill. Covers swapped by her so far: Sadie Jane, Papaya Spritz, Juniper; Deco is hers to do Dec 31. Jade and Tortoise covers sent.
+- Colour series are themes, not strict months. "January Blues" is the name; February's has no name yet. Each series has its own intro piece that ties it together and can recap. Other launches butt in with normal content, then the series resumes. A theme ends at its holiday.
+- January Blues opens with Mod French Blue (album promised Mon Jan 4). Sunday Blues is NOT finished (fails 6 album checks) and joins later.
+- Valentine pinks open the week of Jan 18: Playing for Keeps first, then Charmille; ends on Valentine's Day.
+- Her idea (7:14pm): open a series with a "from the vault" round-up of existing sets in that colour, as stories saved to a highlight. Build only from approved covers; show her one frame first.
+- She will start showing her face on social; a Jan 1 face video is unlikely.
+
+## Open list, in order
+1. FIRST YEAR IN MATCHES reel: due to her Thu Dec 31. Builder scripts/social/firstyear/build.py; Main is finishing and sending this one tonight. Social takes any fixes after that.
+2. Middle cards: she has the goat-middle-code.jpg sample; on her yes do Oasis and Deco Indigo the same way (image posts cannot be swapped: new post, remove old).
+3. Remaining reel covers with the code, all in one sitting (scripts/covers/reel_cover_code.py).
+4. The 11 Christmas reels are marked NOT READY in HQ Social; rebuild them. Holiday grid = pinned holiday reel + 11 reels.
+5. Evergreen pinned reel for slot 2 (code + Find Your Mat-ch incl. collections + albums); storyboard first, her go before building.
+6. Refresh the all-codes post (the Nov 7 one still says "updated Nov").
+7. Write docs/social/GRID-PLAN-2027.md from the decisions above.
+8. January Blues intro piece + blue "from the vault" stories.
+9. A written "this is how we build a reel" doc she can see (Google Doc).
+10. Weekly group post: draft to her Monday, posts Tuesday.
+
+Needs from her: nothing to start. First thing she will be asked: yes or changes on the goat middle-card sample.

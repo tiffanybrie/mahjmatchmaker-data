@@ -155,6 +155,16 @@
    "result": "PASS",
    "checkedAt": "2026-12-30T21:57:00Z",
    "fails": []
+  },
+  {
+   "id": "2026-12-31-first-year-in-matches",
+   "piece": "First Year in Matches reel + cover",
+   "folder": "/home/claude/outbox/fy/send",
+   "builder": "scripts/social/firstyear/build.py",
+   "preflight": "PASS",
+   "at": "2026-12-30T20:15:00-05:00",
+   "hq": "posts/2026-12-31-first-year-in-matches",
+   "status": "with her for review"
   }
  ]
 }
