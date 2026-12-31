@@ -549,13 +549,58 @@ _n = lambda k: len(_items[k])
 _calhtml = (f'<section class="bw2-calw" id="calendar"><h2 class="bw2-h2">On the calendar this week</h2><div class="bw2-cal">{"".join(_ev(i) for i in _items["cal"])}</div></section>' if _items['cal'] else '')
 _grp = ''.join(f'<section class="bw2-sec" id="{gid}" data-k="{k}">' + ''.join(f'<span id="{a}"></span>' for a in anchors) + f'<div class="bw2-sech">{lab} <span class="bw2-n">{_n(k)}</span></div><div class="bw2-rows">{"".join(_row(i, k) for i in _items[k])}</div></section>' for k, lab, gid, anchors in _GROUPS if _items[k])
 _tabs = ''.join(f'<a class="bw2-tab{" on" if k == "all" else ""}" href="#{ {"all": "bw-main", "new": "new-this-week", "sale": "sales", "soon": "coming-soon", "back": "back-in-stock"}[k] }" data-k="{k}">{n}<span>{sum(_n(g) for g in ("new", "sale", "soon", "back")) if k == "all" else _n(k)}</span></a>' for k, n in _TABS)
-_brands = sorted({(i['slug'], i['brand']) for L in _items.values() for i in L}, key=lambda t: t[1].lower().replace('the ', ''))
+# --- LATEST FROM OUR TOP BRANDS (Tiffany Dec 31 2026 1:55am + 2:00am "You've just kind of got to do it"): an always-on product feed under the
+# news. The five newest listings at each of the top five stores, read from config/partner-products-snapshot.json (the partner watch's own
+# store read, refreshed every run), so Oh My Mahjong is ALWAYS on this page and always in the brand filter, news or no news. Honest labels
+# only: the date shown is the store's own publish date ("Listed Dec 14"), never "NEW" (a relisted 2024 product is not new; Dec 5 rule).
+# Oh My Mahjong is listed once, first. Each brand name links to our code page for that brand. Section spec: site/livepatch/brand-watch/FEED.md
+_FEED_BRANDS = [('Oh My Mahjong', 'www.ohmymahjong.com', '/oh-my-mahjong-discount-code'), ('Bam Bird Boutique', 'www.bambirdboutique.com', '/bam-bird-boutique-discount-code'),
+                ('Miss Mahjong', 'missmahjong.com', '/miss-mahjong-discount-code'), ('My Fair Mahjong', 'myfairmahjong.com', '/my-fair-mahjong-discount-code'),
+                ('Anders Ruff', 'shop.andersruff.com', '/anders-ruff-discount-code')]
+_FEED_N = 5
+_FEED_SKIP = re.compile(r'printable|digital|gift card|e-?gift|\bframe\b|builder|caddy|sample|replacement|sticker|\bcard\b|shipping|insurance|keepsake|loveshackfancy|\bLSF\b', re.I)   # LoveShackFancy items are left out: the code does not apply to them (Tiffany Dec 29: that note is 'a hit against our code')
+_KLAB = {'tiles': 'Tile set', 'mat': 'Mat', 'rack': 'Racks', 'travel tiles': 'Travel tiles', 'travel mat': 'Travel mat'}
+def _ftitle(t):
+    t = re.sub(r'\s*\|\s*', ' · ', re.sub(r'\s+', ' ', re.sub(r'^\(?pre-?order\)?[\s:·-]*', '', t, flags=re.I))).strip(' ·')
+    return t if any(c.islower() for c in t) else ' '.join(w if (w.isupper() and len(w) <= 3) or not w.isalpha() else w.capitalize() for w in t.split(' '))
+def _fdate(iso):
+    try: _d = datetime.date.fromisoformat(iso[:10]); return f'{_d:%b} {_d.day}' + (f', {_d.year}' if _d.year != _t.year else '')
+    except Exception: return ''
+_feed_items = []
+for _fb, _fh, _fcp in _FEED_BRANDS:
+    _P = SNAP.get(_fh) or {}
+    _L = sorted(((pr.get('published') or '', hd, pr) for hd, pr in _P.items() if (pr.get('avail') or pr.get('pre')) and pr.get('img') and (pr.get('kind') or '') in _KLAB
+                 and not _FEED_SKIP.search((pr.get('title') or '') + ' ' + hd) and not pr.get('collective')), key=lambda t: (t[0], t[1]), reverse=True)[:_FEED_N]
+    for _pub, _hd, _pr in _L:
+        _x = {'brand': _fb, 'what': _pr['title'], 'buy': f'https://{_fh}/products/{_hd}', 'partner': True, 'tag': {'tiles': 'tiles', 'mat': 'mat', 'rack': 'rack'}.get((_pr.get('kind') or '').replace('travel ', ''), '')}
+        _lk, _ = shop(_x); _sv, _q = saving_pill(_fb) if (_lk and _lk[1]) else ('', '')
+        _im = _pr['img'] + ('&' if '?' in _pr['img'] else '?') + 'width=240'
+        _feed_items.append({'brand': _fb, 'slug': bslug(_fb), 'cp': _fcp, 'title': _ftitle(_pr['title']), 'kind': _KLAB[_pr['kind']], 'date': _fdate(_pub), 'href': _lk[0] if _lk else f'https://{_fh}/products/{_hd}',
+                            'btn': (_lk[2] if _lk and len(_lk) > 2 else 'Shop'), 'img': _im, 'save': _sv, 'pre': bool((_pr.get('pre') and not _pr.get('avail')) or re.match(r'\(?pre-?order', _pr['title'], re.I))})
+with _cf.ThreadPoolExecutor(12) as _ex: _fchk = dict(zip([i['img'] for i in _feed_items], _ex.map(_imgok, [i['img'] for i in _feed_items])))
+_feed_items = [i for i in _feed_items if _fchk[i['img']] == 'ok']   # a product whose photo does not load is left out of the feed (no blank boxes)
+def _frow(i):
+    meta = ''.join([f'<span class="bw2-pill">{e(i["kind"])}</span>', ('<span class="bw2-pill">Pre-order</span>' if i['pre'] else ''), (f'<span class="bw2-pill">Listed {e(i["date"])}</span>' if i['date'] else ''),
+                    (f'<span class="bw2-pill bw2-pct">{e(i["save"])}</span>' if i['save'] else ''), f'<a class="bw2-go" href="{e(i["href"])}" target="_blank" rel="noopener">{e(i["btn"])}</a>'])
+    return (f'<article class="bw2-row bw2-frow" data-b="{i["slug"]}"><div class="bw2-th"><img src="{e(i["img"])}" alt="{e(i["brand"] + " " + i["title"])}" width="84" height="84" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></div>'
+            f'<div class="bw2-tx"><div class="bw2-br">{e(i["brand"])}</div><div class="bw2-hd">{e(i["title"])}</div><div class="bw2-meta">{meta}</div></div></article>')
+_feedhtml = ''
+if _feed_items:
+    _fg = ''
+    for _fb, _fh, _fcp in _FEED_BRANDS:
+        _rows = [i for i in _feed_items if i['brand'] == _fb]
+        if _rows: _fg += (f'<div class="bw2-fb" data-b="{bslug(_fb)}"><h3 class="bw2-fbh">{e(_fb)} <a href="{_fcp}">{e(_fb)} discount code: {e(bcode(_fb))}</a></h3>'
+                          f'<div class="bw2-rows">{"".join(_frow(i) for i in _rows)}</div></div>')
+    _feedhtml = ('<section class="bw2-feed" id="latest-from-top-brands"><h2 class="bw2-h2">Latest from our top brands</h2>'
+                 f'<p class="bw2-feedp">The {_FEED_N} newest listings and restocks at each store, read from the stores every day. Code <b>MAHJMATCH</b> saves 10% or more on all of them.</p>' + _fg + '</section>')
+    print('BRAND WATCH feed:', {b: sum(1 for i in _feed_items if i['brand'] == b) for b, _, _ in _FEED_BRANDS})
+_brands = sorted({(i['slug'], i['brand']) for L in _items.values() for i in L} | {(i['slug'], i['brand']) for i in _feed_items}, key=lambda t: t[1].lower().replace('the ', ''))
 _opts = ''.join(f'<option value="{k}">{e(n)}</option>' for k, n in _brands)
 block = (_style + f'\n<div class="bw" id="bw-top"><div class="bw-week">{e(d.get("week_label",""))}</div><h1>Partner Brand Watch</h1>\n'
          f'<p class="bw-updated">Last updated {e(stamp(d.get("updated")))}</p>\n'
-         '<div class="bw2-code">Code <b>MAHJMATCH</b> saves at checkout. The saving is shown on each item.</div>\n'
+         '<div class="bw2-code">Code <b>MAHJMATCH</b> saves 10% or more at checkout at brands like Oh My Mahjong, Bam Bird Boutique, My Fair Mahjong and many more. The saving is shown on each item. <a href="/mahjong-discount-codes">See every partner brand code</a>.</div>\n'
          + _calhtml + f'<div class="bw2-bar"><nav class="bw2-tabs" aria-label="Sections">{_tabs}</nav><label class="bw2-filter"><span>Filter by brand</span><select id="bw-brand"><option value="">All brands</option>{_opts}</select></label></div>'
-         '<div id="bw-main">' + _grp + '</div></div>\n' + _script)
+         '<div id="bw-main">' + _grp + '</div>' + _feedhtml + '</div>\n' + _script)
 open(_BW + 'block-built.html', 'w').write(block)
 print('block-built.html', len(block), 'bytes;', block.count('<article'), 'articles;', {k: _n(k) for k in _items}, len(_brands), 'brands in the filter')
 # Nov 30 (Tiffany 12:37pm: "how do you not know what version is published and when it was last updated?"): the live /brand-watch page sat on

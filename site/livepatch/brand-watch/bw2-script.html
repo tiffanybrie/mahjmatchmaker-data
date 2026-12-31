@@ -8,7 +8,8 @@ secs.forEach(function(s){var k=s.getAttribute('data-k'),rows=[].slice.call(s.que
 rows.forEach(function(r){r.hidden=!((!B||r.getAttribute('data-b')===B)&&vis.indexOf(r)<lim)});
 s.querySelector('.bw2-n').textContent=vis.length;var sm=s.querySelector('.bw2-showmore');sm.hidden=!(show&&vis.length>lim);sm.textContent='Show all '+vis.length});
 tabs.forEach(function(t){var k=t.getAttribute('data-k');t.className='bw2-tab'+(k===K?' on':'');t.querySelector('span').textContent=k==='all'?tot:(cnt[k]||0)});
-var n=0;evs.forEach(function(v){var h=!!B&&v.getAttribute('data-b')!==B;v.hidden=h;if(!h)n++});if(calw)calw.hidden=!n}
+var n=0;evs.forEach(function(v){var h=!!B&&v.getAttribute('data-b')!==B;v.hidden=h;if(!h)n++});if(calw)calw.hidden=!n;
+var fn=0;[].slice.call(root.querySelectorAll('.bw2-fb')).forEach(function(g){var h=!!B&&g.getAttribute('data-b')!==B;g.hidden=h;if(!h)fn++});var fd=root.querySelector('.bw2-feed');if(fd)fd.hidden=!fn||K!=='all'}
 root.addEventListener('click',function(e){var t=e.target.closest?e.target.closest('.bw2-tab'):null;
 if(t){e.preventDefault();K=t.getAttribute('data-k');draw();var bar=root.querySelector('.bw2-bar');if(bar&&bar.getBoundingClientRect().top<0)bar.scrollIntoView();return}
 var o=e.target.closest('.bw2-showmore');if(o){OPEN[o.getAttribute('data-o')]=1;draw();return}
