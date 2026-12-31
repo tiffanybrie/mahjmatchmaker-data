@@ -1,0 +1,1188 @@
+{
+ "set": "Mod French Blue",
+ "status": "DRAFT: Claude's own picks, pending Tiffany's review",
+ "groups": {
+  "picks": "Mat matches for Mod French Blue",
+  "yours": "Your adds"
+ },
+ "cards": [
+  {
+   "order": 1,
+   "group": "picks",
+   "mat": "Mod Squad",
+   "brand": "Peace Love Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "mod-french-blue-mahjong-tiles-peace-love-mahjong-mod-squad-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mod-french-blue/mats/peace-love-mahjong-mod-squad.jpg",
+   "racks": [
+    "Peace Love Mahjong Oak",
+    "Peace Love Mahjong Chartreuse"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Glowstick",
+    "Peace Love Mahjong Red"
+   ],
+   "why": "Lemon-lime ground with big tomato red and soft blue flowers: the red, blue and chartreuse on the tiles in one mat. Same brand, same mod look.",
+   "fym": "peacelovemahjong.com/mahjong-mats-flowers?v=52799162253604",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 2,
+   "group": "picks",
+   "mat": "French Blue Cherries",
+   "brand": "Peace Love Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "mod-french-blue-mahjong-tiles-peace-love-mahjong-french-blue-cherries-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mod-french-blue/mats/peace-love-mahjong-french-blue-cherries.jpg",
+   "racks": [
+    "Peace Love Mahjong Oak",
+    "Peace Love Mahjong Chartreuse"
+   ],
+   "mat_racks": [
+    "Miss Mahjong Cornflower Blue Scalloped",
+    "Peace Love Mahjong White"
+   ],
+   "why": "French blue with a wavy red border and red cherries: the tile backs, and the cherry on the joker.",
+   "fym": "peacelovemahjong.com/mahjong-mats-patterns?v=52799368167716",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 3,
+   "group": "picks",
+   "mat": "MOD Daisies",
+   "brand": "Let's Be Besties",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "mod-french-blue-mahjong-tiles-lets-be-besties-mod-daisies-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mod-french-blue/mats/lets-be-besties-mod-daisies.jpg",
+   "racks": [
+    "Peace Love Mahjong Oak",
+    "Peace Love Mahjong Chartreuse"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Forest Green",
+    "Miss Mahjong Cornflower Blue Scalloped"
+   ],
+   "why": "Blue, pink and red daisies on green: it could have been drawn for these flower tiles.",
+   "fym": "letsbebesties.com/mod-daisies-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 4,
+   "group": "picks",
+   "mat": "Border – French Blue",
+   "brand": "Peace Love Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "mod-french-blue-mahjong-tiles-peace-love-mahjong-border-french-blue-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mod-french-blue/mats/peace-love-mahjong-border-french-blue.jpg",
+   "racks": [
+    "Peace Love Mahjong Oak",
+    "Peace Love Mahjong Chartreuse"
+   ],
+   "mat_racks": [
+    "Bam Bird Boutique Slate Blue",
+    "Peace Love Mahjong White"
+   ],
+   "why": "Named French Blue, like the tiles, with a pink and green border.",
+   "fym": "peacelovemahjong.com/mahjong-mats-solid-borders?v=52799171461412",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 5,
+   "group": "picks",
+   "mat": "Seasons Mid-Century",
+   "brand": "Let's Be Besties",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "mod-french-blue-mahjong-tiles-lets-be-besties-seasons-mid-century-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mod-french-blue/mats/lets-be-besties-seasons-mid-century.jpg",
+   "racks": [
+    "Peace Love Mahjong Oak",
+    "Peace Love Mahjong Chartreuse"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Macaron Blue",
+    "Bird & Bamboo Cherry Red"
+   ],
+   "why": "Light blue with red, green and yellow mid-century shapes: the same blue and the same era as the tiles.",
+   "fym": "letsbebesties.com/seasons-mid-century-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 6,
+   "group": "picks",
+   "mat": "Cherry Bloom",
+   "brand": "Peace Love Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "mod-french-blue-mahjong-tiles-peace-love-mahjong-cherry-bloom-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mod-french-blue/mats/peace-love-mahjong-cherry-bloom.jpg",
+   "racks": [
+    "Peace Love Mahjong Oak",
+    "Peace Love Mahjong Chartreuse"
+   ],
+   "mat_racks": [
+    "Peace Love Mahjong Red",
+    "Peace Love Mahjong Light Pink"
+   ],
+   "why": "One big pink daisy on tomato red: it pulls the red and the flower tiles forward.",
+   "fym": "peacelovemahjong.com/mahjong-mats-flowers?v=52799189975332",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 7,
+   "group": "picks",
+   "mat": "Gingham - Blue Bird",
+   "brand": "Peace Love Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "mod-french-blue-mahjong-tiles-peace-love-mahjong-gingham-blue-bird-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mod-french-blue/mats/peace-love-mahjong-gingham-blue-bird.jpg",
+   "racks": [
+    "Peace Love Mahjong Oak",
+    "Peace Love Mahjong Chartreuse"
+   ],
+   "mat_racks": [
+    "Miss Mahjong Cornflower Blue Scalloped",
+    "My Fair Mahjong Macaron Blue"
+   ],
+   "why": "Blue gingham with a dark green border: quiet blue under bright faces.",
+   "fym": "peacelovemahjong.com/mahjong-mats-plaid-striped?v=52798578852132",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 8,
+   "group": "picks",
+   "mat": "Primary Florals",
+   "brand": "Let's Be Besties",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "mod-french-blue-mahjong-tiles-lets-be-besties-primary-florals-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mod-french-blue/mats/lets-be-besties-primary-florals.jpg",
+   "racks": [
+    "Peace Love Mahjong Oak",
+    "Peace Love Mahjong Chartreuse"
+   ],
+   "mat_racks": [
+    "Virora Purple",
+    "Bird & Bamboo Brick Red"
+   ],
+   "why": "Light blue with folk flowers in red, yellow and green: every main tile color.",
+   "fym": "letsbebesties.com/primary-florals-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 9,
+   "group": "picks",
+   "mat": "Desert Blooms",
+   "brand": "Peace Love Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "mod-french-blue-mahjong-tiles-peace-love-mahjong-desert-blooms-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mod-french-blue/mats/peace-love-mahjong-desert-blooms.jpg",
+   "racks": [
+    "Peace Love Mahjong Oak",
+    "Peace Love Mahjong Chartreuse"
+   ],
+   "mat_racks": [
+    "Peace Love Mahjong Light Pink",
+    "Peace Love Mahjong Dark Green"
+   ],
+   "why": "Oversized blue and blush flowers with deep green stems: the softer side of the set.",
+   "fym": "peacelovemahjong.com/mahjong-mats-flowers?v=52799162286372",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 10,
+   "group": "picks",
+   "mat": "Automne Provençal",
+   "brand": "Fait à Main",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": false,
+   "file": "mod-french-blue-mahjong-tiles-fait-main-automne-proven-al-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/mod-french-blue/mats/fait-main-automne-proven-al.jpg",
+   "racks": [
+    "Peace Love Mahjong Oak",
+    "Peace Love Mahjong Chartreuse"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Orange",
+    "Miss Mahjong Cornflower Blue Scalloped"
+   ],
+   "why": "Blue and red stripes with little red flowers: vintage, like the tiles.",
+   "fym": "faitamainstudio.com/automne-provencal",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 11,
+   "group": "picks",
+   "mat": "Gingham - Red",
+   "brand": "Peace Love Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "mod-french-blue-mahjong-tiles-peace-love-mahjong-gingham-red-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mod-french-blue/mats/peace-love-mahjong-gingham-red.jpg",
+   "racks": [
+    "Peace Love Mahjong Oak",
+    "Peace Love Mahjong Chartreuse"
+   ],
+   "mat_racks": [
+    "Peace Love Mahjong Red",
+    "Bird & Bamboo Pink Coral"
+   ],
+   "why": "Red gingham with a blue border: a picnic table for the mushrooms and cherries.",
+   "fym": "peacelovemahjong.com/mahjong-mats-plaid-striped?v=54791990968612",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 12,
+   "group": "picks",
+   "mat": "Whimsy Plaid - Seaside Spritz",
+   "brand": "Peace Love Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "mod-french-blue-mahjong-tiles-peace-love-mahjong-whimsy-plaid-seaside-spritz-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mod-french-blue/mats/peace-love-mahjong-whimsy-plaid-seaside-spritz.jpg",
+   "racks": [
+    "Peace Love Mahjong Oak",
+    "Peace Love Mahjong Chartreuse"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Macaron Blue",
+    "Bird & Bamboo Butter"
+   ],
+   "why": "Blue and yellow plaid with a wavy blue border and pink dots: sunny and light.",
+   "fym": "peacelovemahjong.com/mahjong-mats-plaid-striped?v=52798578753828",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 13,
+   "group": "picks",
+   "mat": "Border – Lemon",
+   "brand": "Peace Love Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "mod-french-blue-mahjong-tiles-peace-love-mahjong-border-lemon-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mod-french-blue/mats/peace-love-mahjong-border-lemon.jpg",
+   "racks": [
+    "Peace Love Mahjong Oak",
+    "Peace Love Mahjong Chartreuse"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Glowstick",
+    "Mahjong Register Peacock Teal"
+   ],
+   "why": "Lemon with thin blue and pink borders: the smiley face yellow, turned up.",
+   "fym": "peacelovemahjong.com/mahjong-mats-solid-borders?v=52799171559716",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 14,
+   "group": "picks",
+   "mat": "Retro Cocktail",
+   "brand": "Mahj & Moon",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": false,
+   "file": "mod-french-blue-mahjong-tiles-mahj-and-moon-retro-cocktail-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/mod-french-blue/mats/mahj-moon-retro-cocktail.jpg",
+   "racks": [
+    "Peace Love Mahjong Oak",
+    "Peace Love Mahjong Chartreuse"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Macaron Pink",
+    "Bird & Bamboo Cream"
+   ],
+   "why": "A retro cocktail print in pink and blue: a nod to the martini tiles.",
+   "fym": "mahjandmoon.com/retro-cocktail-mahjong-mat",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 15,
+   "group": "picks",
+   "mat": "Dark Teal Cocktail Hour",
+   "brand": "Peace Love Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "mod-french-blue-mahjong-tiles-peace-love-mahjong-dark-teal-cocktail-hour-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mod-french-blue/mats/peace-love-mahjong-dark-teal-cocktail-hour.jpg",
+   "racks": [
+    "Peace Love Mahjong Oak",
+    "Peace Love Mahjong Chartreuse"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Forest Green",
+    "Peace Love Mahjong White"
+   ],
+   "why": "Deep green with a coral cocktail in the middle: the martini tile, on a mat.",
+   "fym": "peacelovemahjong.com/mahjong-mats-patterns?v=52799368134948",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 16,
+   "group": "picks",
+   "mat": "Stripes - Blue & Green",
+   "brand": "Peace Love Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "mod-french-blue-mahjong-tiles-peace-love-mahjong-stripes-blue-and-green-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mod-french-blue/mats/peace-love-mahjong-stripes-blue-green.jpg",
+   "racks": [
+    "Peace Love Mahjong Oak",
+    "Peace Love Mahjong Chartreuse"
+   ],
+   "mat_racks": [
+    "Miss Mahjong Cornflower Blue Scalloped",
+    "Peace Love Mahjong Dark Green"
+   ],
+   "why": "Blue and dark green stripes: two tile colors and nothing else.",
+   "fym": "peacelovemahjong.com/mahjong-mats-plaid-striped?v=52798579114276",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 17,
+   "group": "picks",
+   "mat": "Butterfly",
+   "brand": "Wren Mats",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "mod-french-blue-mahjong-tiles-wren-mats-butterfly-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mod-french-blue/mats/wren-mats-butterfly.jpg",
+   "racks": [
+    "Peace Love Mahjong Oak",
+    "Peace Love Mahjong Chartreuse"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Macaron Pink",
+    "Bird & Bamboo Forest Green"
+   ],
+   "why": "Butterflies in blue, pink, yellow and green squares: the butterfly joker has company.",
+   "fym": "www.wrenmats.com/watercolor-floral-wz34m",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 18,
+   "group": "picks",
+   "mat": "Migration in Pink & Light Blue",
+   "brand": "Charleston Mahjong Club",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "mod-french-blue-mahjong-tiles-charleston-mahjong-club-migration-in-pink-and-light-blue-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mod-french-blue/mats/charleston-mahjong-club-migration-in-pink-light-blue.jpg",
+   "racks": [
+    "Peace Love Mahjong Oak",
+    "Peace Love Mahjong Chartreuse"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Macaron Pink",
+    "Bird & Bamboo Kelly Green"
+   ],
+   "why": "Pale blue with a kelly green line and a pink border: soft, with the green that ties to the tiles.",
+   "fym": "www.charlestonmahjongclub.com/the-migration-mat-in-pink-with-matching-mat-bag",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 19,
+   "group": "picks",
+   "mat": "Duck Camp",
+   "brand": "Mahjong Moxie",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": false,
+   "file": "mod-french-blue-mahjong-tiles-mahjong-moxie-duck-camp-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/mod-french-blue/mats/mahjong-moxie-duck-camp.jpg",
+   "racks": [
+    "Peace Love Mahjong Oak",
+    "Peace Love Mahjong Chartreuse"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Kelly Green",
+    "My Fair Mahjong Macaron Blue"
+   ],
+   "why": "Light blue and orange diamond with a deep green center: the blue, green and orange on the tiles.",
+   "fym": "alb2:mahjong-moxie-duck-camp",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 20,
+   "group": "picks",
+   "mat": "Chartreuse Cherries",
+   "brand": "Peace Love Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "mod-french-blue-mahjong-tiles-peace-love-mahjong-chartreuse-cherries-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mod-french-blue/mats/peace-love-mahjong-chartreuse-cherries.jpg",
+   "racks": [
+    "Peace Love Mahjong Oak",
+    "Peace Love Mahjong Chartreuse"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Glowstick",
+    "Bird & Bamboo Persimmon"
+   ],
+   "why": "Chartreuse with red cherries: bright, and right on theme.",
+   "fym": "peacelovemahjong.com/mahjong-mats-patterns?v=52799193973028",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 21,
+   "group": "picks",
+   "mat": "Kate's Gala",
+   "brand": "Let's Be Besties",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "mod-french-blue-mahjong-tiles-lets-be-besties-kates-gala-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mod-french-blue/mats/lets-be-besties-kates-gala.jpg",
+   "racks": [
+    "Peace Love Mahjong Oak",
+    "Peace Love Mahjong Chartreuse"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Matcha",
+    "Bird & Bamboo Powder Blue"
+   ],
+   "why": "Light blue center, pink petals, green leaves and orange dots.",
+   "fym": "letsbebesties.com/kates-gala-lillian-claire-designs-artist-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 22,
+   "group": "picks",
+   "mat": "Lemon Love",
+   "brand": "Peace Love Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "mod-french-blue-mahjong-tiles-peace-love-mahjong-lemon-love-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mod-french-blue/mats/peace-love-mahjong-lemon-love.jpg",
+   "racks": [
+    "Peace Love Mahjong Oak",
+    "Peace Love Mahjong Chartreuse"
+   ],
+   "mat_racks": [
+    "Peace Love Mahjong Light Pink",
+    "Virora Maldives Green"
+   ],
+   "why": "Lemons on pink and green stripes: cheerful, with the yellow and green from the tiles.",
+   "fym": "peacelovemahjong.com/mahjong-mats-patterns?v=52799173132580",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 23,
+   "group": "picks",
+   "mat": "Pastel Wildflower Gingham",
+   "brand": "Mahj & Moon",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": false,
+   "file": "mod-french-blue-mahjong-tiles-mahj-and-moon-pastel-wildflower-gingham-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/mod-french-blue/mats/mahj-moon-pastel-wildflower-gingham.jpg",
+   "racks": [
+    "Peace Love Mahjong Oak",
+    "Peace Love Mahjong Chartreuse"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Macaron Pink",
+    "Bird & Bamboo Glowstick"
+   ],
+   "why": "Little blue and yellow flowers around pink gingham with a blue frame.",
+   "fym": "mahjandmoon.com/pastel-wildflower-gingham-mahjong-mat",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 24,
+   "group": "picks",
+   "mat": "Marigold Confetti",
+   "brand": "Mahjong by SI",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "mod-french-blue-mahjong-tiles-mahjong-by-si-marigold-confetti-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mod-french-blue/mats/mahjong-by-si-marigold-confetti.jpg",
+   "racks": [
+    "Peace Love Mahjong Oak",
+    "Peace Love Mahjong Chartreuse"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Dijon",
+    "Bird & Bamboo Forest Green"
+   ],
+   "why": "A confetti of blue, pink, green and orange inside a golden yellow border.",
+   "fym": "mahjongbysi.com/marigold-confetti-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 25,
+   "group": "picks",
+   "mat": "Bright Abstract",
+   "brand": "Bam Bird Boutique",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "mod-french-blue-mahjong-tiles-bam-bird-boutique-bright-abstract-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mod-french-blue/mats/bam-bird-boutique-bright-abstract.jpg",
+   "racks": [
+    "Peace Love Mahjong Oak",
+    "Peace Love Mahjong Chartreuse"
+   ],
+   "mat_racks": [
+    "Bam Bird Boutique Slate Blue",
+    "Bird & Bamboo Avocado"
+   ],
+   "why": "Loose stripes of blue, chartreuse and pink: all the brights without a pattern to compete.",
+   "fym": "www.bambirdboutique.com/bright-abstract-neoprene-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 26,
+   "group": "picks",
+   "mat": "Lemon Grove Social",
+   "brand": "Mahjong by SI",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "mod-french-blue-mahjong-tiles-mahjong-by-si-lemon-grove-social-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mod-french-blue/mats/mahjong-by-si-lemon-grove-social.jpg",
+   "racks": [
+    "Peace Love Mahjong Oak",
+    "Peace Love Mahjong Chartreuse"
+   ],
+   "mat_racks": [
+    "Miss Mahjong Cornflower Blue Scalloped",
+    "Bird & Bamboo Matcha"
+   ],
+   "why": "Lemons and leaves around a blue center.",
+   "fym": "mahjongbysi.com/west-coast-wc261211157",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 27,
+   "group": "picks",
+   "mat": "Chinoiserie Citrus Grove",
+   "brand": "Mahj & Vine",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "mod-french-blue-mahjong-tiles-mahj-and-vine-chinoiserie-citrus-grove-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mod-french-blue/mats/mahj-vine-chinoiserie-citrus-grove.jpg",
+   "racks": [
+    "Peace Love Mahjong Oak",
+    "Peace Love Mahjong Chartreuse"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo French Blue",
+    "My Fair Mahjong Macaron Pink"
+   ],
+   "why": "Oranges, pink flowers and leaves around a light blue center.",
+   "fym": "mahjandvine.com/citrus-grove",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 28,
+   "group": "picks",
+   "mat": "Border – Red",
+   "brand": "Peace Love Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "mod-french-blue-mahjong-tiles-peace-love-mahjong-border-red-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mod-french-blue/mats/peace-love-mahjong-border-red.jpg",
+   "racks": [
+    "Peace Love Mahjong Oak",
+    "Peace Love Mahjong Chartreuse"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Orange",
+    "Peace Love Mahjong Pink"
+   ],
+   "why": "Tomato red with a pink and yellow daisy border.",
+   "fym": "peacelovemahjong.com/mahjong-mats-solid-borders?v=52799171625252",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 29,
+   "group": "picks",
+   "mat": "Coastal Charm",
+   "brand": "Anders Ruff",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "mod-french-blue-mahjong-tiles-anders-ruff-coastal-charm-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/mod-french-blue/mats/anders-ruff-coastal-charm.jpg",
+   "racks": [
+    "Peace Love Mahjong Oak",
+    "Peace Love Mahjong Chartreuse"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Macaron Blue",
+    "Bam Bird Boutique Indigo"
+   ],
+   "why": "Light blue with red and navy seaside charms: a coastal way to use the red.",
+   "fym": "shop.andersruff.com/coastal-charm-mahjong-mat",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 30,
+   "group": "picks",
+   "mat": "East Meets West – Sky blue",
+   "brand": "Bam Bird Boutique",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "mod-french-blue-mahjong-tiles-bam-bird-boutique-east-meets-west-sky-blue-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mod-french-blue/mats/bam-bird-boutique-east-meets-west-sky-blue.jpg",
+   "racks": [
+    "Peace Love Mahjong Oak",
+    "Peace Love Mahjong Chartreuse"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Macaron Blue",
+    "Miss Mahjong Chartreuse Scalloped"
+   ],
+   "why": "Clear sky blue with a thin chartreuse edge: a solid that lets the faces do the talking.",
+   "fym": "www.bambirdboutique.com/east-meets-west-neoprene-mat?v=49857170669877",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 31,
+   "group": "picks",
+   "mat": "Rainbow Row",
+   "brand": "Rebecca Illustrated",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": false,
+   "file": "mod-french-blue-mahjong-tiles-rebecca-illustrated-rainbow-row-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/mod-french-blue/mats/rebecca-illustrated-rainbow-row.jpg",
+   "racks": [
+    "Peace Love Mahjong Oak",
+    "Peace Love Mahjong Chartreuse"
+   ],
+   "mat_racks": [
+    "Peace Love Mahjong Pink",
+    "Bird & Bamboo Pistachio"
+   ],
+   "why": "Pink houses, palms and light blue in a yellow border.",
+   "fym": "rebecca:rainbow-row",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 32,
+   "group": "picks",
+   "mat": "Lemon Stripe",
+   "brand": "Mahj & Moon",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": false,
+   "file": "mod-french-blue-mahjong-tiles-mahj-and-moon-lemon-stripe-mat.jpg",
+   "code": "SAVE WITH CODE : MAHJMATCH",
+   "src": "assets/albums/mod-french-blue/mats/mahj-moon-lemon-stripe.jpg",
+   "racks": [
+    "Peace Love Mahjong Oak",
+    "Peace Love Mahjong Chartreuse"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Sunshine",
+    "Virora Pink"
+   ],
+   "why": "Lemon stripes in pink, blue and green.",
+   "fym": "mahjandmoon.com/lemon-stripe-mahjong-mat",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 33,
+   "group": "picks",
+   "mat": "Colorful Chinoiserie",
+   "brand": "Britt Mills",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "mod-french-blue-mahjong-tiles-britt-mills-colorful-chinoiserie-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mod-french-blue/mats/britt-mills-colorful-chinoiserie.jpg",
+   "racks": [
+    "Peace Love Mahjong Oak",
+    "Peace Love Mahjong Chartreuse"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo French Blue",
+    "Bird & Bamboo Pink Coral"
+   ],
+   "why": "Blue and white with a coral border: the blue goes classic, the coral keeps it warm.",
+   "fym": "brittmillsdesign.com/colorful-chinoiserie-britt-mills-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 34,
+   "group": "picks",
+   "mat": "Citrus Sherbet",
+   "brand": "Peace Love Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "mod-french-blue-mahjong-tiles-peace-love-mahjong-citrus-sherbet-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mod-french-blue/mats/peace-love-mahjong-citrus-sherbet.jpg",
+   "racks": [
+    "Peace Love Mahjong Oak",
+    "Peace Love Mahjong Chartreuse"
+   ],
+   "mat_racks": [
+    "Bam Bird Boutique Dusty Lilac Wood",
+    "Mahjong Register Cane Cabana"
+   ],
+   "why": "Orange and pink flowers on soft green with yellow centers.",
+   "fym": "peacelovemahjong.com/mahjong-mats-flowers?v=52799162384676",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 35,
+   "group": "picks",
+   "mat": "Plaid - Spring Breeze",
+   "brand": "Peace Love Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "mod-french-blue-mahjong-tiles-peace-love-mahjong-plaid-spring-breeze-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mod-french-blue/mats/peace-love-mahjong-plaid-spring-breeze.jpg",
+   "racks": [
+    "Peace Love Mahjong Oak",
+    "Peace Love Mahjong Chartreuse"
+   ],
+   "mat_racks": [
+    "Bam Bird Boutique Teal Wood",
+    "Bam Bird Boutique Dusty Lilac Wood"
+   ],
+   "why": "Aqua plaid with pink, orange and yellow lines.",
+   "fym": "peacelovemahjong.com/mahjong-mats-plaid-striped?v=52798578786596",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 36,
+   "group": "picks",
+   "mat": "Petal Party",
+   "brand": "Mahjong by SI",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "mod-french-blue-mahjong-tiles-mahjong-by-si-petal-party-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mod-french-blue/mats/mahjong-by-si-petal-party.jpg",
+   "racks": [
+    "Peace Love Mahjong Oak",
+    "Peace Love Mahjong Chartreuse"
+   ],
+   "mat_racks": [
+    "Virora Pink",
+    "Mahjong Register Cane Cabana"
+   ],
+   "why": "Pink dots, blue flowers and an orange ring: playful, and busy in a good way.",
+   "fym": "mahjongbysi.com/petal-party-mahjong-mat",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 37,
+   "group": "picks",
+   "mat": "Color Wave – Blue Center- Green Scallop",
+   "brand": "My Fair Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "mod-french-blue-mahjong-tiles-my-fair-mahjong-color-wave-blue-center-green-scallop-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mod-french-blue/mats/my-fair-mahjong-color-wave-blue-center-green-scallop.jpg",
+   "racks": [
+    "Peace Love Mahjong Oak",
+    "Peace Love Mahjong Chartreuse"
+   ],
+   "mat_racks": [
+    "Miss Mahjong Cornflower Blue Scalloped",
+    "My Fair Mahjong Macaron Green"
+   ],
+   "why": "Soft blue with an aqua wave edge: simple and bright.",
+   "fym": "myfairmahjong.com/standard-mahjong-mats?v=48312719868215",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 38,
+   "group": "picks",
+   "mat": "Coral Stripe",
+   "brand": "Wren Mats",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "mod-french-blue-mahjong-tiles-wren-mats-coral-stripe-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mod-french-blue/mats/wren-mats-coral-stripe.jpg",
+   "racks": [
+    "Peace Love Mahjong Oak",
+    "Peace Love Mahjong Chartreuse"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Pink Coral",
+    "Bird & Bamboo Powder Blue"
+   ],
+   "why": "Coral stripes around a pale blue center: the tile blue with a warm red-pink edge.",
+   "fym": "www.wrenmats.com/i18cdm49yz6l87cyxjoqfcwilfjn8o",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 39,
+   "group": "picks",
+   "mat": "Blue Stripe",
+   "brand": "Wren Mats",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "mod-french-blue-mahjong-tiles-wren-mats-blue-stripe-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mod-french-blue/mats/wren-mats-blue-stripe.jpg",
+   "racks": [
+    "Peace Love Mahjong Oak",
+    "Peace Love Mahjong Chartreuse"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Powder Blue",
+    "Bird & Bamboo Periwinkle Blue"
+   ],
+   "why": "Fine blue pinstripes and a pale blue center: a quiet tonal match that lets the faces do the talking.",
+   "fym": "www.wrenmats.com/blue-travel-mat-4bk7w",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 40,
+   "group": "picks",
+   "mat": "Color Wave – Pink Center- Blue Scallop",
+   "brand": "My Fair Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "mod-french-blue-mahjong-tiles-my-fair-mahjong-color-wave-pink-center-blue-scallop-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mod-french-blue/mats/my-fair-mahjong-color-wave-pink-center-blue-scallop.jpg",
+   "racks": [
+    "Peace Love Mahjong Oak",
+    "Peace Love Mahjong Chartreuse"
+   ],
+   "mat_racks": [
+    "Anders Ruff MAHJenta Pink Scalloped",
+    "Miss Mahjong Cornflower Blue Scalloped"
+   ],
+   "why": "Hot pink with a soft blue wave edge: the bubblegum pink on the faces, framed in the tile blue.",
+   "fym": "myfairmahjong.com/standard-mahjong-mats?v=48312719769911",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 41,
+   "group": "picks",
+   "mat": "Border – Mango",
+   "brand": "Peace Love Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "mod-french-blue-mahjong-tiles-peace-love-mahjong-border-mango-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mod-french-blue/mats/peace-love-mahjong-border-mango.jpg",
+   "racks": [
+    "Peace Love Mahjong Oak",
+    "Peace Love Mahjong Chartreuse"
+   ],
+   "mat_racks": [
+    "Peace Love Mahjong Light Pink",
+    "Bird & Bamboo Coral"
+   ],
+   "why": "Peace Love's own mango mat with a blue and green border: the warm orange on the faces against blue tiles.",
+   "fym": "peacelovemahjong.com/mahjong-mats-solid-borders?v=52799171592484",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 42,
+   "group": "picks",
+   "mat": "Retro Waves",
+   "brand": "Mahj & Moon",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "mod-french-blue-mahjong-tiles-mahj-and-moon-retro-waves-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mod-french-blue/mats/mahj-moon-retro-waves.jpg",
+   "racks": [
+    "Peace Love Mahjong Oak",
+    "Peace Love Mahjong Chartreuse"
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Persimmon",
+    "My Fair Mahjong Macaron Pink"
+   ],
+   "why": "A swirling 70s pattern in orange, pink and blue: the same retro mood as the mod faces.",
+   "fym": "mahjandmoon.com/retro-waves-mahjong-mat",
+   "lowres": true,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 43,
+   "group": "picks",
+   "mat": "Shady Lady Umbrella Mat - Cabana Stripe Sunset",
+   "brand": "Mahj & Vine",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "mod-french-blue-mahjong-tiles-mahj-and-vine-shady-lady-umbrella-mat-cabana-stripe-sunset-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mod-french-blue/mats/mahj-vine-shady-lady-umbrella-cabana-stripe-sunset.jpg",
+   "racks": [
+    "Peace Love Mahjong Oak",
+    "Peace Love Mahjong Chartreuse"
+   ],
+   "mat_racks": [
+    "Peace Love Mahjong Pink",
+    "Bird & Bamboo Orange"
+   ],
+   "why": "Wide pink and coral stripes with one lemon-lime line: bold and simple under busy faces.",
+   "fym": "mahjandvine.com/shady-lady-umbrella-mat-sunset",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 44,
+   "group": "picks",
+   "mat": "Water's Edge",
+   "brand": "My Fair Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "mod-french-blue-mahjong-tiles-my-fair-mahjong-waters-edge-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mod-french-blue/mats/my-fair-mahjong-waters-edge.jpg",
+   "racks": [
+    "Peace Love Mahjong Oak",
+    "Peace Love Mahjong Chartreuse"
+   ],
+   "mat_racks": [
+    "My Fair Mahjong Macaron Blue",
+    "Bird & Bamboo Electric Blue"
+   ],
+   "why": "Layered blue waves at the corners and a clear blue center: tonal, with a mod shape.",
+   "fym": "myfairmahjong.com/mat-waters-edge",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 45,
+   "group": "picks",
+   "mat": "Prism Blue",
+   "brand": "My Fair Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "mod-french-blue-mahjong-tiles-my-fair-mahjong-prism-blue-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mod-french-blue/mats/my-fair-mahjong-prism-blue.jpg",
+   "racks": [
+    "Peace Love Mahjong Oak",
+    "Peace Love Mahjong Chartreuse"
+   ],
+   "mat_racks": [
+    "Miss Mahjong Cornflower Blue Scalloped",
+    "Bird & Bamboo Cornflower Blue"
+   ],
+   "why": "Blue-on-blue geometric border: graphic like the faces, all in the tile color.",
+   "fym": "myfairmahjong.com/mahjong-mat-prism-33-x-33?v=50899700384055",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 46,
+   "group": "picks",
+   "mat": "Bandana – Blue/Pink accents",
+   "brand": "Bam Bird Boutique",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "mod-french-blue-mahjong-tiles-bam-bird-boutique-bandana-blue-pink-accents-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mod-french-blue/mats/bam-bird-boutique-bandana-blue-pink-accents.jpg",
+   "racks": [
+    "Peace Love Mahjong Oak",
+    "Peace Love Mahjong Chartreuse"
+   ],
+   "mat_racks": [
+    "Bam Bird Boutique Slate Blue",
+    "Bird & Bamboo Ocean Slate"
+   ],
+   "why": "Soft blue bandana print with small pink accents: tonal with a little of the pink from the faces.",
+   "fym": "www.bambirdboutique.com/bandana-neoprene-mahjong-mat?v=53345465205045",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  },
+  {
+   "order": 47,
+   "group": "picks",
+   "mat": "Vivara",
+   "brand": "Oh My Mahjong",
+   "retired_mat": false,
+   "holiday": false,
+   "partner": true,
+   "file": "mod-french-blue-mahjong-tiles-oh-my-mahjong-vivara-mat.jpg",
+   "code": "10% OFF  USE CODE : MAHJMATCH",
+   "src": "assets/albums/mod-french-blue/mats/oh-my-mahjong-vivara.jpg",
+   "racks": [
+    "Peace Love Mahjong Oak",
+    "Peace Love Mahjong Chartreuse"
+   ],
+   "mat_racks": [
+    "Oh My Mahjong Hot Pink",
+    "Oh My Mahjong White Acrylic"
+   ],
+   "why": "Blue ground with pink florals and a thin green line: the tile blue plus two of the face colors. A Tiles & Tablescapes pick for the same faces in chartreuse.",
+   "fym": "www.ohmymahjong.com/vivara-mat-w-tube",
+   "lowres": false,
+   "caption_note": null,
+   "rack_notes": []
+  }
+ ],
+ "title_color": "#4f94cc",
+ "tile": "assets/tiles/album/mod-french-blue.jpg",
+ "racks_note": "Dec 28 2026 draft (Main): Oak (neutral, works with every mat) + Chartreuse (the lemon-lime ink). Her call.; mat racks = partner racks first, picked from each mat's own colours (accent, not tonal), else nearest Bird & Bamboo"
+}

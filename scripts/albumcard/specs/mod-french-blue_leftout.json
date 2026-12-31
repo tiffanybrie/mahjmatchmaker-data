@@ -118,7 +118,7 @@
    "borderline": false
   },
   {
-   "name": "East Meets West  · Sky blue",
+   "name": "East Meets West  \u00b7 Sky blue",
    "brand": "Bam Bird Boutique",
    "fym": "bambirdboutique.com/east-meets-west-neoprene-mahjong-mat--sky-blue",
    "reason": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
@@ -127,7 +127,7 @@
    "borderline": false
   },
   {
-   "name": "Border – Aqua",
+   "name": "Border \u2013 Aqua",
    "brand": "Peace Love Mahjong",
    "fym": "peacelovemahjong.com/mahjong-mats-solid-borders?v=52799717736740",
    "reason": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
@@ -172,7 +172,7 @@
    "borderline": false
   },
   {
-   "name": "Umbrella  · Sky blue",
+   "name": "Umbrella  \u00b7 Sky blue",
    "brand": "Bam Bird Boutique",
    "fym": "bambirdboutique.com/neoprene-umbrella-mahjong-mat--sky-blue",
    "reason": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
@@ -208,7 +208,7 @@
    "borderline": false
   },
   {
-   "name": "Rebekah’s Wedding Pattern Mat",
+   "name": "Rebekah\u2019s Wedding Pattern Mat",
    "brand": "Middle & Main Mahjong",
    "fym": "www.middleandmainmahjong.com/rebekah-s-wedding-pattern-mat",
    "reason": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
@@ -298,7 +298,7 @@
    "borderline": false
   },
   {
-   "name": "Cottage Bloom – Blue Floral American",
+   "name": "Cottage Bloom \u2013 Blue Floral American",
    "brand": "Bam! Let's Mahjong",
    "fym": "www.bamletsmahjong.com/cottage-bloom-mahjong-mat-blue-floral-american-mahjong-mat",
    "reason": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
@@ -370,7 +370,7 @@
    "borderline": false
   },
   {
-   "name": "Beautiful Beginnings: A New Mahjong Player’s Mat",
+   "name": "Beautiful Beginnings: A New Mahjong Player\u2019s Mat",
    "brand": "Middle & Main Mahjong",
    "fym": "www.middleandmainmahjong.com/seabee-avenue-monstera-plant-mat-copy",
    "reason": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
@@ -478,7 +478,7 @@
    "borderline": false
   },
   {
-   "name": "Let's Be Refined! – Soft Blue",
+   "name": "Let's Be Refined! \u2013 Soft Blue",
    "brand": "Let's Mahj On",
    "fym": "www.letsmahj-on.com/lets-be-refined-mahjong-mats?v=47969268465769",
    "reason": "The app suggests it for the blue; by eye it has none of the set's red, green, pink or yellow, or a stronger blue mat is already in.",
@@ -559,7 +559,7 @@
    "borderline": false
   },
   {
-   "name": "MCM – Mod Geo- Blue/Orange",
+   "name": "MCM \u2013 Mod Geo- Blue/Orange",
    "brand": "Bam Bird Boutique",
    "fym": "www.bambirdboutique.com/deco-neoprene-mahjong-mat-copy?v=53324522979637",
    "reason": "Close: the blue and orange geo suits the faces, but Bam Bird's only photo of this colorway is too small to make a clear card.",
@@ -617,6 +617,23 @@
    "borderline": true,
    "img": "assets/albums/leftout/mod-french-blue/oh-my-mahjong-zen-glow.jpg",
    "added": "2026-12-30"
+  },
+  {
+   "group": "picks",
+   "name": "Bellamy Bloom",
+   "brand": "Anders Ruff",
+   "img": "assets/albums/mod-french-blue/mats/anders-ruff-bellamy-bloom.jpg",
+   "why": "close call: the only photo we can get is too soft for a card (card_sharpness refused it Dec 30)",
+   "retired": false,
+   "fym": "shop.andersruff.com/bellamy-bloom-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    940,
+    940
+   ],
+   "photo_source": "brand full-size photo, Dec 30 2026"
   }
  ]
 }
