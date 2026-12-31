@@ -28,9 +28,15 @@ def spaced(txt, y, font, fill, sp):
 logo = Image.open(R + 'assets/brand/mahjmatchmaker-wordmark-notag.png').convert('RGBA'); k = 980 / logo.width
 logo = logo.resize((980, int(logo.height * k)), Image.LANCZOS)
 fav = Image.open(R + 'assets/brand/favicon-tile-hearts-256.png').convert('RGBA').resize((236, 236), Image.LANCZOS)
-gx = (W - (logo.width + 40 + fav.width)) // 2
-c.paste(logo, (gx, 150 + (236 - logo.height) // 2), logo); c.paste(fav, (gx + logo.width + 40, 150), fav)
-spaced('MATCHING MAHJONG TILES, MATS & RACKS', 408, F('Medium', 40), NAVY, 9)
+# Tiffany Dec 31 2:50am: the tagline sat off centre from the logo and "it all feels too separated". The logo is centred on the card,
+# the tagline is centred under it, and the tile hearts tuck in at the logo's right end as part of the same mark.
+lx = (W - (logo.width + 186)) // 2; ly = 196      # logo + tucked tiles are one mark, centred on the card
+c.paste(logo, (lx, ly), logo); fav = fav.resize((200, 200), Image.LANCZOS); c.paste(fav, (lx + logo.width - 6, ly - 74), fav)
+_cx = lx + logo.width / 2
+def spaced_at(txt, y, font, fill, sp, cx):
+    w = sum(d.textlength(ch, font=font) + sp for ch in txt) - sp; x = cx - w / 2
+    for ch in txt: d.text((x, y), ch, font=font, fill=fill); x += d.textlength(ch, font=font) + sp
+spaced_at('MATCHING MAHJONG TILES, MATS & RACKS', 372, F('Medium', 40), NAVY, 9, W / 2)
 # wheel stripe under the header and above the footer
 def stripe(y, h=14):
     sw = (W - 300) / 12
