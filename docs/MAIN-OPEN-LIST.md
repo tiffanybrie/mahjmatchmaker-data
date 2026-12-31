@@ -36,3 +36,12 @@ Every row is OPEN (Claude can do it), BLOCKED (one named unblocker) or SCHEDULED
 - google-alarm-to-google-tab-2026-12-30: change the Google check task so alarms go to the Google tab, not the red box.
 
 ## Dec 30 11:20pm (Tiffany): DROP MAHJ PIT from the tortoise guide ('It's one less thing'). The invite had already gone to help@mahjpit.co at 11:00pm and cannot be unsent: NO follow-up, no nudge, not counted toward the 16; if they reply offering racks, put it to her on HQ as a plan with a Yes, do not accept on her behalf.
+
+## AFFILIATE FOLLOW-UP LANE (Tiffany Dec 30 11:50pm: "a big part of your job now"). One list, checked against the inbox every morning; a reply never sits unread.
+- OPEN: build the four-column page on HQ Affiliates (waiting / said no / never answered / not yet asked) from config/hq-applyList-nov12.json + the Dec 22 sends + tonight's read; refresh the stale Nov 12 list.
+- OPEN: mark Lucky Daughters = NO (Dec 23), Amore = not now, revisit 2027 (Dec 22) in HQ brands.
+- BLOCKED on her yes: nudge note to The Daily Cheer (thedailycheermahjong@gmail.com; they launch Jan 10), Fun Fun Mahjong, Color & Pour. Show ONE note first.
+- SCHEDULED Jan 12+: follow-ups to Mod Mahj, Haus of Charleston, Ozark Mahjongg, Sunday Mahjong.
+- OPEN: It's a Mahjong Life reply on her Nov 8 thread; Mahj Tile Haus Instagram DM (needs Instagram signed in); Haute + Bougie contact forms (failed Dec 22).
+- OPEN: Facebook Page cover still says "Find your match · 10.27": new cover is a design piece = Social chat; hand off, do not build here.
+- BLOCKED on her: Instagram sign-in in Chrome (login code goes to a number ending 9589); likes + Stories checks stay dead until then.
