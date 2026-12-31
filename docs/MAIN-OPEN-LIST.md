@@ -45,3 +45,10 @@ Every row is OPEN (Claude can do it), BLOCKED (one named unblocker) or SCHEDULED
 - OPEN: It's a Mahjong Life reply on her Nov 8 thread; Mahj Tile Haus Instagram DM (needs Instagram signed in); Haute + Bougie contact forms (failed Dec 22).
 - OPEN: Facebook Page cover still says "Find your match · 10.27": new cover is a design piece = Social chat; hand off, do not build here.
 - BLOCKED on her: Instagram sign-in in Chrome (login code goes to a number ending 9589); likes + Stories checks stay dead until then.
+
+## OMM CODE PAGE, plan from Dec 31 12:50am (needs her yes before any of it starts; nothing touches the code page)
+- HANDS OFF through about Jan 26 (3-4 weeks from the Dec 29 revert): no edits, no re-dates, no indexing request. Already the rule; now has an end date to review.
+- LINKS (the main limit): teacher directories card on HQ (her answer pending); ask the partner brands she talks to (Bam Bird, Virora, Peace Love) for a link to the code page or Find Your Mat-ch; Pinterest pins to the code page when Pinterest restarts.
+- THIRD PARTIES NAMING THE CODE: coupon sites (SimplyCodes note not before Jan 3; her rules in memory coupon-sites) and the code printed on the Instagram grid (Social).
+- LATER, her call: a SEPARATE honest-review blog post that links to the code page (her words, dictated; Claude never speaks for her on products).
+- TO VERIFY: read Mockingbird Magnolia's review page and code page side by side with ours (AI Mode's description is unverified).
