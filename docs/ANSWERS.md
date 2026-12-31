@@ -2823,3 +2823,5 @@ Tiffany: tabletop room images look AI, don't want them. Use the clean flat/aeria
 
 - Thu Dec 31 2026 2:58pm ET Tiffany (Bam Bird screenshot): 6 orders today, $130.97; HQ money/2026-12-31 updated ($337.01 from 16 orders; month $23,702.11; Bam! Let's still ?).
 - Thu Dec 31 2026 3:15pm ET Main: holiday removed from home + links pages (live-checked). Sunday Blues album gate PASS, but the review page is NOT built: the app's top 60 for the set has 51 mats never looked at, and the 22 new finds picked Nov 21 never became cards. NEXT: look at the rest, build the new-find cards, publish the review page. January Blues plan: docs/plans/january-blues.md.
+
+- Thu Dec 31 2026 3:30pm ET Main: Sunday Blues review page SENT round 1 (https://claude.ai/artifact/AzseJbLJc3s3jxF1H2YW64; 65 cards = 54 yeses + 11 new finds; on HQ Albums v171). January Blues home feature drawn (site/livepatch/january-blues, preview only). Blue tiles article refresh drafted (docs/blog/blue-tiles/REFRESH-DRAFT.md). All three wait on her. Album racks proved 20 inch: Peace Love pages say 20", Bird & Bamboo sells a 20" version (config/rack-lengths.json).

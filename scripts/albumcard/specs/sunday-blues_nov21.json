@@ -568,6 +568,208 @@
    "retired": false,
    "tnt": false,
    "order": 54
+  },
+  {
+   "group": "new",
+   "name": "Blue Gingham Premium",
+   "brand": "Sunday Mahjong",
+   "img": "assets/albums/sunday-blues/mats/sunday-mahjong-blue-gingham.jpg",
+   "why": "Sunday's own mat: navy gingham in an ivory frame, the two tile colors.",
+   "retired": false,
+   "tnt": false,
+   "fym": "sundaymahjong.com/blue-gingham-premium-mahjong-mat",
+   "holiday": false,
+   "mat_racks": [
+    "Bird & Bamboo Cadet",
+    "Bird & Bamboo Cream"
+   ],
+   "mat_racks_by": "Main Dec 31 2026, colors read off the mat",
+   "card": "assets/cards/sunday-blues/sunday-blues-mahjong-tiles-sunday-mahjong-blue-gingham-premium-mat.jpg",
+   "order": 55
+  },
+  {
+   "group": "new",
+   "name": "Blue Rattan Premium",
+   "brand": "Sunday Mahjong",
+   "img": "assets/albums/sunday-blues/mats/sunday-mahjong-blue-rattan.jpg",
+   "why": "Sunday's own mat: navy with orange rattan. Sold out right now.",
+   "retired": false,
+   "tnt": false,
+   "fym": "sundaymahjong.com/rattan-premium-mahjong-mat-blue",
+   "holiday": false,
+   "mat_racks": [
+    "Peace Love Mahjong Acrylic Burl",
+    "Bird & Bamboo Cadet"
+   ],
+   "mat_racks_by": "Main Dec 31 2026, colors read off the mat",
+   "card": "assets/cards/sunday-blues/sunday-blues-mahjong-tiles-sunday-mahjong-blue-rattan-premium-mat.jpg",
+   "order": 56
+  },
+  {
+   "group": "new",
+   "name": "Blue Abstract · Floral Print",
+   "brand": "Sweet Jojo Mahjong",
+   "img": "assets/albums/sunday-blues/mats/sweet-jojo-blue-abstract-floral.jpg",
+   "why": "Ivory center, deep blue border and gold line, like the tile faces.",
+   "retired": false,
+   "tnt": false,
+   "fym": "sweetjojomahjong.com/mahjmat-abstract-bu-elephant-mahjong-mat-for-table",
+   "holiday": false,
+   "short": "Blue Abstract Floral",
+   "mat_racks": [
+    "Bird & Bamboo Coral",
+    "Bird & Bamboo Butter"
+   ],
+   "mat_racks_by": "Main Dec 31 2026, colors read off the mat",
+   "card": "assets/cards/sunday-blues/sunday-blues-mahjong-tiles-sweet-jojo-mahjong-blue-abstract-floral-print-mat.jpg",
+   "order": 57
+  },
+  {
+   "group": "new",
+   "name": "Blue Abstract",
+   "brand": "Sweet Jojo Mahjong",
+   "img": "assets/albums/sunday-blues/mats/sweet-jojo-blue-abstract.jpg",
+   "why": "Deep blue border with ivory, gold and rust shapes.",
+   "retired": false,
+   "tnt": false,
+   "fym": "sweetjojomahjong.com/mahjmat-abstract-bu-geo-mahjong-mat-for-table",
+   "holiday": false,
+   "mat_racks": [
+    "Bird & Bamboo Brick Red",
+    "Bird & Bamboo Butter"
+   ],
+   "mat_racks_by": "Main Dec 31 2026, colors read off the mat",
+   "card": "assets/cards/sunday-blues/sunday-blues-mahjong-tiles-sweet-jojo-mahjong-blue-abstract-mat.jpg",
+   "order": 58
+  },
+  {
+   "group": "new",
+   "name": "Orange Folk",
+   "brand": "Sweet Jojo Mahjong",
+   "img": "assets/albums/sunday-blues/mats/sweet-jojo-orange-folk.jpg",
+   "why": "Navy ground with rust flowers: the backs disappear into it and the ivory faces stand out.",
+   "retired": false,
+   "tnt": false,
+   "fym": "sweetjojomahjong.com/orange-folk-collection-mahjong-mat-for-table-shipped-rolled",
+   "holiday": false,
+   "mat_racks": [
+    "Bird & Bamboo Evergreen",
+    "Mahjong Register Admiral Navy"
+   ],
+   "mat_racks_by": "Main Dec 31 2026, colors read off the mat",
+   "card": "assets/cards/sunday-blues/sunday-blues-mahjong-tiles-sweet-jojo-mahjong-orange-folk-mat.jpg",
+   "order": 59
+  },
+  {
+   "group": "new",
+   "name": "Lake Day",
+   "brand": "Mahj Mood",
+   "img": "assets/albums/sunday-blues/mats/mahj-mood-lake-day.jpg",
+   "why": "Navy lake toile on ivory.",
+   "retired": false,
+   "tnt": false,
+   "fym": "mahjmood.com/lake-day-mahjong-mat-pre-order-ships-january",
+   "holiday": false,
+   "mat_racks": [
+    "Mahjong Register Admiral Navy",
+    "Bird & Bamboo Cream"
+   ],
+   "mat_racks_by": "Main Dec 31 2026, colors read off the mat",
+   "card": "assets/cards/sunday-blues/sunday-blues-mahjong-tiles-mahj-mood-lake-day-mat.jpg",
+   "order": 60
+  },
+  {
+   "group": "new",
+   "name": "Chinoiserie Classic",
+   "brand": "Mac + Miller Mahjong",
+   "img": "assets/albums/sunday-blues/mats/mac-and-miller-chinoiserie-classic.jpg",
+   "why": "Navy willow trees and cranes, like the 1 Bam crane.",
+   "retired": false,
+   "tnt": false,
+   "fym": "www.macandmillermahjong.com/heirloom-collection-navy-chinoiserie-mahjong-mat",
+   "holiday": false,
+   "short": "Chinoiserie Classic",
+   "mat_racks": [
+    "Mahjong Register Admiral Navy",
+    "Bird & Bamboo Icy Mint"
+   ],
+   "mat_racks_by": "Main Dec 31 2026, colors read off the mat",
+   "card": "assets/cards/sunday-blues/sunday-blues-mahjong-tiles-mac-miller-mahjong-chinoiserie-classic-mat.jpg",
+   "order": 61
+  },
+  {
+   "group": "new",
+   "name": "Spring Awakening – Porcelain Blue",
+   "brand": "Mahjong Row & Co.",
+   "img": "assets/albums/sunday-blues/mats/mahjong-row-spring-awakening-porcelain.jpg",
+   "why": "Blue border, ivory plaid and a gold frame like the one on every tile.",
+   "retired": false,
+   "tnt": false,
+   "fym": "mahjongrowandco.com/spring-awakening-porcelain-blue-mat",
+   "holiday": false,
+   "short": "Porcelain Blue",
+   "mat_racks": [
+    "Bird & Bamboo French Blue",
+    "Bird & Bamboo Cream"
+   ],
+   "mat_racks_by": "Main Dec 31 2026, colors read off the mat",
+   "card": "assets/cards/sunday-blues/sunday-blues-mahjong-tiles-mahjong-row-and-co-spring-awakening-porcelain-blue-mat.jpg",
+   "order": 62
+  },
+  {
+   "group": "new",
+   "name": "Miracle",
+   "brand": "Let's Be Besties",
+   "img": "assets/albums/sunday-blues/mats/lets-be-besties-miracle.jpg",
+   "why": "Navy, ivory and gold: the exact tile palette.",
+   "retired": false,
+   "tnt": false,
+   "fym": "letsbebesties.com/miracle-lillian-claire-designs-artist-mahjong-mat",
+   "holiday": false,
+   "mat_racks": [
+    "Mahjong Register Admiral Navy",
+    "Bird & Bamboo Cream"
+   ],
+   "mat_racks_by": "Main Dec 31 2026, colors read off the mat",
+   "card": "assets/cards/sunday-blues/sunday-blues-mahjong-tiles-lets-be-besties-miracle-mat.jpg",
+   "order": 63
+  },
+  {
+   "group": "new",
+   "name": "Butterscotch Floral Simple Middle",
+   "brand": "Let's Be Besties",
+   "img": "assets/albums/sunday-blues/mats/lets-be-besties-butterscotch-floral.jpg",
+   "why": "Navy center with a butterscotch gold frame.",
+   "retired": false,
+   "tnt": false,
+   "fym": "letsbebesties.com/butterscotch-floral-simple-middle-mahjong-mat",
+   "holiday": false,
+   "short": "Butterscotch Floral",
+   "mat_racks": [
+    "Bird & Bamboo Retro Mustard",
+    "Bird & Bamboo Coral"
+   ],
+   "mat_racks_by": "Main Dec 31 2026, colors read off the mat",
+   "card": "assets/cards/sunday-blues/sunday-blues-mahjong-tiles-lets-be-besties-butterscotch-floral-simple-middle-mat.jpg",
+   "order": 64
+  },
+  {
+   "group": "new",
+   "name": "Palomino",
+   "brand": "Oh My Mahjong",
+   "img": "assets/albums/sunday-blues/mats/oh-my-mahjong-palomino.jpg",
+   "why": "Cognac houndstooth with bright blue flowers: warm against the navy.",
+   "retired": false,
+   "tnt": false,
+   "fym": "www.ohmymahjong.com/palomino-mat-in-tube",
+   "holiday": false,
+   "mat_racks": [
+    "Peace Love Mahjong Acrylic Burl",
+    "Bird & Bamboo Wine"
+   ],
+   "mat_racks_by": "Main Dec 31 2026, colors read off the mat",
+   "card": "assets/cards/sunday-blues/sunday-blues-mahjong-tiles-oh-my-mahjong-palomino-mat.jpg",
+   "order": 65
   }
  ]
 }

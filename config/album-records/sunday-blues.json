@@ -377,5 +377,41 @@
    }
   ]
  },
- "fym_slug": "sunday-mahjong-sunday-blues"
+ "fym_slug": "sunday-mahjong-sunday-blues",
+ "new_finds_by_sight_dec31": {
+  "at": "2026-12-31T15:15:00-05:00",
+  "by": "Main",
+  "looked_at": 51,
+  "became_cards": 11,
+  "note": "All 51 of the app's top matches not yet judged were looked at beside the tiles."
+ },
+ "covers": {
+  "options": [
+   {
+    "img": "assets/covers/drafts-dec19/sunday-blues-cover.jpg",
+    "label": "Navy BACK color panel",
+    "note": "Dec 31 2026: your cover rule (the square is the tile back color); Sunday Mahjong logo."
+   }
+  ],
+  "default": 0,
+  "chosen": null
+ },
+ "review": {
+  "url": "https://claude.ai/artifact/AzseJbLJc3s3jxF1H2YW64",
+  "slug": "50f6da50-36ba-408b-8d32-206878559621",
+  "sent": "2026-12-31T15:17:00-05:00",
+  "round": 1
+ },
+ "owed": [
+  "49 older cards are 1x (1080 wide): re-render the ones she keeps at 2x before launch",
+  "12 cards clip the label \"Bird & Bamboo Blackboard Black\" at the right edge: fix in the same re-render",
+  "better tile faces (crane, turtle joker, fans are under watermarks)"
+ ],
+ "proposed_launch": "2027-01-04",
+ "hq_albums": {
+  "at": "2026-12-31T20:17:07Z",
+  "round": 1,
+  "url": "https://claude.ai/artifact/AzseJbLJc3s3jxF1H2YW64",
+  "version": 171
+ }
 }
