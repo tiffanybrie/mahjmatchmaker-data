@@ -1,8 +1,8 @@
 # Pre-flight: assets/social/first-year-v2
 
 Result: PASS
-Checked: 2026-12-31T04:25:48Z by scripts/checks/social_preflight.py
-Files digest: 426592f041fa11762006894a520be733ccbff7f2d9e704c2e0abf7976cba76e2
+Checked: 2026-12-31T04:53:59Z by scripts/checks/social_preflight.py
+Files digest: cc6850fcb3110eb1d3a3456a20542d56767a9ed15d167a75803759656e51f9f3
 Files: 4 (1 images, 1 reels)
 
 HQ Social writers: run `social_preflight.py --verify <folder>` and refuse the folder unless it prints PASS.
