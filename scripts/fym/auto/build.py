@@ -539,6 +539,22 @@ seed = 'MC["m/990001.webp"]='; assert h.count(seed) == 1
 h = h.replace(seed, ''.join('MC[' + json.dumps(f) + ']=' + json.dumps(v) + ';' for f, v in MCSEED.items()) + seed, 1)
 assert h.count('Find Your Mat-ch ' + OLDV) >= 1
 h = h.replace('Find Your Mat-ch ' + OLDV, 'Find Your Mat-ch ' + NEWV)
+# Dec 31 (her 1:16pm ask via Main 1:35pm): count PEOPLE as well as visits, and never count our own loads.
+# The sheet keeps one 12-character id per event (Apps Script slices to 12), so the id carries both without a redeploy:
+# 6 chars visit (new each page load) + 'p' + 5 chars person (kept in localStorage mm_vid; no name/email/IP).
+# summary!D = people per day = unique last 5 chars of 12-char ids with 'p' at position 7.
+# ?notrack=1 (or localStorage mm_notrack=1, set by it; ?notrack=0 clears) = send nothing.
+_TOLD = "const TRK={q:[],sid:Math.random().toString(36).slice(2,10)};"
+_TNEW = ("const TRK=(function(){var r=function(n){var s='';while(s.length<n)s+=Math.random().toString(36).slice(2);return s.slice(0,n);},v='',off=false;"
+         "try{var qs=location.search||'';try{if(window.parent!==window)qs+='&'+parent.location.search.slice(1);}catch(e){}var qp=new URLSearchParams(qs).get('notrack');if(qp==='1')localStorage.setItem('mm_notrack','1');if(qp==='0')localStorage.removeItem('mm_notrack');"
+         "off=localStorage.getItem('mm_notrack')==='1';v=localStorage.getItem('mm_vid')||'';if(!/^[a-z0-9]{5}$/.test(v)){v=r(5);localStorage.setItem('mm_vid',v);}}catch(e){v=v||r(5);}"
+         "return {q:[],sid:r(6)+'p'+v,off:off};})();")
+if _TOLD in h:
+    h = h.replace(_TOLD, _TNEW, 1)
+    h = h.replace("function trk(t,o){if(!TRK_URL)return;", "function trk(t,o){if(!TRK_URL||TRK.off)return;", 1)
+    h = h.replace("function trkFlush(){if(!TRK_URL||!TRK.q.length)return;", "function trkFlush(){if(!TRK_URL||TRK.off||!TRK.q.length)return;", 1)
+    SUM['notes'].append('visit counter: now counts people as well as visits; ?notrack=1 turns counting off on a device')
+assert 'TRK.off' in h and "+'p'+v" in h, 'visit counter patch missing'
 open(P, 'w', encoding='utf-8').write(h)
 # FYM split step 1 (Dec 18): rankings by tile set: c/rk/s<i>.json + mat-door c/rk/m<b>.json; the app no longer fetches the whole rk.json
 sys.path.insert(0, REPO + 'builder'); import fym_rksplit; fym_rksplit.split(OUT)
