@@ -11,5 +11,6 @@
 7. LAST CARD plugs BOTH the album and Find Your Mat-ch (the carousel spends its length on Find Your Mat-ch, then Beaumont's end card only named the album). Hybrid end card = REEL-ARSENAL I2 (not solved yet); fallback two cards (I3).
 8. New branding throughout (white ground, wheel colours, brand-suite logo, no unreadable tagline). All checks in social_preflight.py.
 
-## OPEN, hers to decide: OMM with OMM only, or all the best matches?
+## DECIDED Dec 30 2026 7:12pm (Tiffany: "I'm with you on the ... reasoning for the 2 buckets"): TWO BUCKETS. Oh My Mahjong mats first, then the best matches from any partner, in one carousel. Keep sending the collab invite; do not design around a reshare.
+## (history) hers to decide: OMM with OMM only, or all the best matches?
 Her words: initially OMM-with-OMM for the best chance of a reshare; "I'm starting to not believe that OMM's going to reshare us"; "I don't like being forced to match ... we're the matchmaker. We want to find all the matches"; does not want to be "an OMM fangirl". Oasis has OMM in one bucket and the rest in another; Beaumont had OMM only. Asked Claude to help think it through. Main's recommendation is in docs/ANSWERS.md Dec 30 3:15pm.
