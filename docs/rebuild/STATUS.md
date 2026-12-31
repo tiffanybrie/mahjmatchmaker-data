@@ -105,3 +105,4 @@
 - 2026-12-30T01:36Z sweep: red 1 of 10 (partner gaps; fixes ship tonight); Main's 3 Dec 28 indexing requests were her attended ask (logged); Sunday Blues helper waiting on a permission prompt
 - 2026-12-30T14:32Z sweep: approvals searched (0, recorded live); red 1 of 10 = partner gaps (OMM 1, Miss Mahjong 2, My Fair 6 tiles + 1 rack) carried to the FYM partner backlog; FYM 1.25.54 live last night
 - 2026-12-30T18:28Z sweep: Instagram signed out in her Windows Chrome, 2 story checks skipped (Dec 29 eve, Dec 30 12:37pm); not put on hq/now (sign-in = homework rule), asked in the report; red 1 of 10 partner gaps unchanged; FYM 1.25.55 shipped by Main 12:24pm
+- 2026-12-31T01:27Z sweep: nothing new red; Main's Miss Darling colour rides tonight's 9:13pm FYM release; partner gaps unchanged; 0 indexing slots in use
