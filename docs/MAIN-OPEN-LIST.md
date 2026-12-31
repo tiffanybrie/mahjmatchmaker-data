@@ -2,13 +2,13 @@
 Every row is OPEN (Claude can do it), BLOCKED (one named unblocker) or SCHEDULED (date). Work top down; update this file in the same turn a row changes.
 
 ## OPEN, Claude's to do, needs nothing from her
-1. Home vision board mock-up (her 10:02pm: "feels light ... where's the App Store stuff"). ONE picture first: 2027 goals with visuals (albums faster, Find Your Mat-ch in the App Store, social, blog guides, catalog/book, new brands, household name, mat line, findyourmatch.com). Source: memory goals-2027 + docs/fym/AUDIT-AND-LAUNCH-PITCH.
+1. MOCK-UP SENT Dec 30 11:04pm (docs/hq/mockups/vision-board-2027-mockup.jpg; red box item + need home-vision-board-2026-12-30 with the picture and a Yes; known weakness told to her: half the squares are words, not pictures). BLOCKED on her yes/changes. Home vision board mock-up (her 10:02pm: "feels light ... where's the App Store stuff"). ONE picture first: 2027 goals with visuals (albums faster, Find Your Mat-ch in the App Store, social, blog guides, catalog/book, new brands, household name, mat line, findyourmatch.com). Source: memory goals-2027 + docs/fym/AUDIT-AND-LAUNCH-PITCH.
 2. DONE Dec 30 11:00pm: red box swept (hq/now v796: Google alarm, Kim (she had answered), Peace Love (answered) all off; Next priorities rewritten); hq_fresh_check.py now fails a red-box item with no yes+nid, an alarm, or one older than 3 days (tested on tonight's old red box). STILL OPEN inside it: the Google alarm is pushed into vip by the Google check task and will come back; moving it needs a change to that task's instructions = her yes (rule 9). Put that to her on HQ as a plan with a Yes.
 3. Where are Oh My Mahjong orders coming from while AI Overview does not name MAHJMATCH (her 10:06pm: "things don't look good"). Read Squarespace referrers + UpPromote link vs code split; report as a plan, not news.
 4. HANDED OFF Dec 30 11:00pm (docs/FOR-REBUILD.md, MAIN -> SALES CHECK; check for a receipt next turn): Payout record: running count + total of PayPal payouts per calendar year, fees and returns marked (promised 10:47pm, for the 2027 1099-K). Goes to the sales check via docs/FOR-REBUILD.md; money docs are the sales check's.
 5. Mah Jongg Maven: dashboard shows full history she asked for (8:36pm "I still want a dashboard"); backlog before Dec 21 stays "?".
-6. Gmail reply signature lands below the quoted thread: check the setting before the next brand REPLY.
-7. Mahj Pit tortoise invite: no email address; look on their site contact page / Instagram bio, then send the approved text.
+6. READ Dec 30 11:02pm: the setting 'Insert signature before quoted text in replies' is OFF. Turning it on = her yes (account setting): on HQ as a plan with a Yes. Gmail reply signature lands below the quoted thread: check the setting before the next brand REPLY.
+7. DONE Dec 30 11:00pm (sent to help@mahjpit.co; they are on break until 1/11). Mahj Pit tortoise invite: no email address; look on their site contact page / Instagram bio, then send the approved text.
 8. docs/google/GOOGLE-CHECK-LIVE.md header fix; one list feeding HQ Albums tab and Promises.
 9. Tortoise guide: My Fair tortoise colour name, Royal's pusher name, visual big-tile-fit test.
 10. DONE Dec 30 11:00pm (needs/w9-bam-lets-dec08 done; config/affiliate-accounts.json has the Brewtifully portal). W-9s: log all four DONE (Bam! Let's emailed; My Fair, Brewtifully saved by her; Noli June submitted by her, her word 10:52pm). Brewtifully login https://af.uppromote.com/tracy-2833/login -> config/affiliate-accounts.json. Remove any W-9 item from HQ.
@@ -30,3 +30,7 @@ Every row is OPEN (Claude can do it), BLOCKED (one named unblocker) or SCHEDULED
 - Miss Darling round 2. Bam Bird (3) + Splash (1) order amounts. Add Peace Love to the tortoise invites? Buy Bam Bird pushers?
 - Read-only check of which top brands have a W-9 on file + total all 2026 from PayPal (offered 10:43pm, no answer; she says OMM's is uploaded).
 - Brewtifully bookmark in her Chrome "affiliate logins" folder (Claude cannot reach Chrome's bookmarks).
+
+## Added Dec 30 11:04pm: on HQ as plans with a Yes (needs)
+- gmail-reply-signature-2026-12-30: turn on 'Insert signature before quoted text in replies'.
+- google-alarm-to-google-tab-2026-12-30: change the Google check task so alarms go to the Google tab, not the red box.
