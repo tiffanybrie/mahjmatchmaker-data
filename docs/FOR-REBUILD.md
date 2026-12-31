@@ -756,3 +756,11 @@ MAIN -> REBUILD (Dec 30 8:45pm, two answers from Tiffany in HQ, 8:11-8:12pm):
 MAIN -> SALES CHECK (Dec 30 9:30pm, replaces the 8:25pm Maven note): Maven has a readable portal in her laptop Chrome: https://mahjonggmaven.com/affiliates/ (Solid Affiliate; signed in Dec 30). Dashboard today: 4 referrals, $62.27 unpaid, $0.00 paid. Read it each run with the "New Referral Earned" emails. Tiffany's rule stands for the BACKLOG: orders before tracking started (code live Jan 23 2026) are unknown, so Maven's all-time owed stays "?" until Debbie adds them; show the tracked $62.27 as "tracked since Dec 21" beside the "?".
 
 MAIN -> REBUILD (Dec 30 10:05pm, Tiffany 9:40pm "Yes, add it"): MAH JONGG MAVEN AFFILIATE LINK. Every Find Your Mat-ch link to mahjonggmaven.com (product "Shop" links and the brand link) gets ?sld=52 appended (or &sld=52 if the URL already has a query). The Maven code page already has it on all 23 links (Dec 30). Her rule for rainbow order, same message thread: PINK FIRST, then red (albums page fixed Dec 30 9:50pm); if FYM or the Mat Gallery sorts by colour anywhere with pink after purple, fix it the same way.
+
+## MAIN -> SALES CHECK, Dec 30 2026 11:00pm ET: PayPal payouts per calendar year (for the 2027 1099-K)
+Tiffany (10:47pm): she will pass PayPal's 1099-K line in 2027 ($20,000 AND 200 payments; she counted 59 payouts in under 3 months). Please add to the payout record, in your own docs (docs/payouts is yours, Main will not edit it):
+1. A per-year roll-up: count of payouts and gross dollars BY ACCOUNT (PayPal, Venmo, bank/Wise, Zelle, store credit), from payments.csv. Only PayPal rows count toward PayPal's 200.
+2. For each PayPal row keep three numbers: gross sent, PayPal fee, net landed (the Dec 24 Virora row already has them in its note: $74.43 sent, $2.23 fee, $72.20 landed). Returned payments marked as returned, not deleted.
+3. 2026 back-fill: the record starts Oct 6 2026 and shows none before; say so on the roll-up ("2026 = Oct 6 to Dec 31") rather than leaving a blank that reads as a full year.
+4. Show the roll-up on the Payout Tracker (one line per year). No HQ payout numbers (rule 11a).
+Also, hq_fresh_check now FAILS 'MONEY STALE: money/2026-12-30.lastCheck is 2:30PM ET' at 11pm: is the evening sales check running? Main read the Money tab at ~10pm for her but does not write lastCheck (money has one owner).
