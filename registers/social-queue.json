@@ -4,139 +4,101 @@
   {
    "piece": "Christmas reel: cmc-apres-ski",
    "kind": "reel",
-   "file": "cmc-apres-ski-reel.mp4",
+   "file": "assets/social/christmas-2026/v5/cmc-apres-ski/cmc-apres-ski-reel.mp4",
    "onHQ": true,
-   "result": "FAIL",
-   "checkedAt": "2026-12-30T18:58:33Z",
-   "fails": [
-    "SIZE: 22.8 s long, shorter than 25 s (card-only short reels are not the format; build on the Dear Santa structure)",
-    "STUTTER: 2 place(s) where the picture freezes mid-motion: 9.67s, 16.60s",
-    "STREAKS: colour smeared to the frame edge in 1 passage(s): 16.37s-22.73s"
-   ]
+   "result": "PASS",
+   "checkedAt": "2026-12-31T08:48:16Z",
+   "fails": []
   },
   {
    "piece": "Christmas reel: dear-santa",
    "kind": "reel",
-   "file": "dear-santa-reel.mp4",
+   "file": "assets/social/christmas-2026/v5/dear-santa/dear-santa-reel.mp4",
    "onHQ": true,
-   "result": "FAIL",
-   "checkedAt": "2026-12-30T18:58:33Z",
-   "fails": [
-    "STUTTER: 8 place(s) where the picture freezes mid-motion: 13.97s, 14.37s, 15.43s, 15.57s, 15.70s, 16.97s, 17.10s, 25.63s",
-    "STREAKS: colour smeared to the frame edge in 1 passage(s): 25.40s-31.77s"
-   ]
+   "result": "PASS",
+   "checkedAt": "2026-12-31T08:48:16Z",
+   "fails": []
   },
   {
    "piece": "Christmas reel: december-1994",
    "kind": "reel",
-   "file": "december-1994-reel.mp4",
+   "file": "assets/social/christmas-2026/v5/december-1994/december-1994-reel.mp4",
    "onHQ": true,
-   "result": "FAIL",
-   "checkedAt": "2026-12-30T18:58:33Z",
-   "fails": [
-    "STUTTER: 1 place(s) where the picture freezes mid-motion: 25.63s",
-    "STREAKS: colour smeared to the frame edge in 1 passage(s): 25.40s-31.77s"
-   ]
+   "result": "PASS",
+   "checkedAt": "2026-12-31T08:48:16Z",
+   "fails": []
   },
   {
    "piece": "Christmas reel: holly-jolly-green",
    "kind": "reel",
-   "file": "holly-jolly-green-reel.mp4",
+   "file": "assets/social/christmas-2026/v5/holly-jolly-green/holly-jolly-green-reel.mp4",
    "onHQ": true,
-   "result": "FAIL",
-   "checkedAt": "2026-12-30T18:58:33Z",
-   "fails": [
-    "SIZE: 18.9 s long, shorter than 25 s (card-only short reels are not the format; build on the Dear Santa structure)",
-    "STUTTER: 2 place(s) where the picture freezes mid-motion: 9.47s, 12.77s",
-    "STREAKS: colour smeared to the frame edge in 1 passage(s): 12.53s-18.90s"
-   ]
+   "result": "PASS",
+   "checkedAt": "2026-12-31T08:48:16Z",
+   "fails": []
   },
   {
    "piece": "Christmas reel: holly-jolly-pink",
    "kind": "reel",
-   "file": "holly-jolly-pink-reel.mp4",
+   "file": "assets/social/christmas-2026/v5/holly-jolly-pink/holly-jolly-pink-reel.mp4",
    "onHQ": true,
-   "result": "FAIL",
-   "checkedAt": "2026-12-30T18:58:33Z",
-   "fails": [
-    "STUTTER: 1 place(s) where the picture freezes mid-motion: 25.63s",
-    "STREAKS: colour smeared to the frame edge in 1 passage(s): 25.40s-31.77s"
-   ]
+   "result": "PASS",
+   "checkedAt": "2026-12-31T08:48:16Z",
+   "fails": []
   },
   {
    "piece": "Christmas reel: holly-jolly-red",
    "kind": "reel",
-   "file": "holly-jolly-red-reel.mp4",
+   "file": "assets/social/christmas-2026/v5/holly-jolly-red/holly-jolly-red-reel.mp4",
    "onHQ": true,
-   "result": "FAIL",
-   "checkedAt": "2026-12-30T18:58:33Z",
-   "fails": [
-    "STUTTER: 8 place(s) where the picture freezes mid-motion: 15.03s, 15.17s, 15.30s, 16.63s, 16.77s, 16.90s, 18.17s, 26.83s",
-    "STREAKS: colour smeared to the frame edge in 1 passage(s): 26.60s-32.97s"
-   ]
+   "result": "PASS",
+   "checkedAt": "2026-12-31T08:48:16Z",
+   "fails": []
   },
   {
    "piece": "Christmas reel: nivalee-blue",
    "kind": "reel",
-   "file": "nivalee-blue-reel.mp4",
+   "file": "assets/social/christmas-2026/v5/nivalee-blue/nivalee-blue-reel.mp4",
    "onHQ": true,
-   "result": "FAIL",
-   "checkedAt": "2026-12-30T18:58:33Z",
-   "fails": [
-    "SIZE: 21.3 s long, shorter than 25 s (card-only short reels are not the format; build on the Dear Santa structure)",
-    "STUTTER: 2 place(s) where the picture freezes mid-motion: 9.67s, 15.10s",
-    "STREAKS: colour smeared to the frame edge in 1 passage(s): 14.87s-21.23s"
-   ]
+   "result": "PASS",
+   "checkedAt": "2026-12-31T08:48:16Z",
+   "fails": []
   },
   {
    "piece": "Christmas reel: nutcracker-ballet",
    "kind": "reel",
-   "file": "nutcracker-ballet-reel.mp4",
+   "file": "assets/social/christmas-2026/v5/nutcracker-ballet/nutcracker-ballet-reel.mp4",
    "onHQ": true,
-   "result": "FAIL",
-   "checkedAt": "2026-12-30T18:58:33Z",
-   "fails": [
-    "STUTTER: 1 place(s) where the picture freezes mid-motion: 25.63s",
-    "STREAKS: colour smeared to the frame edge in 1 passage(s): 25.40s-31.77s"
-   ]
+   "result": "PASS",
+   "checkedAt": "2026-12-31T08:48:16Z",
+   "fails": []
   },
   {
    "piece": "Christmas reel: rackin-rudolph",
    "kind": "reel",
-   "file": "rackin-rudolph-reel.mp4",
+   "file": "assets/social/christmas-2026/v5/rackin-rudolph/rackin-rudolph-reel.mp4",
    "onHQ": true,
-   "result": "FAIL",
-   "checkedAt": "2026-12-30T18:58:33Z",
-   "fails": [
-    "STUTTER: 1 place(s) where the picture freezes mid-motion: 25.63s",
-    "STREAKS: colour smeared to the frame edge in 1 passage(s): 25.40s-31.77s"
-   ]
+   "result": "PASS",
+   "checkedAt": "2026-12-31T08:48:16Z",
+   "fails": []
   },
   {
    "piece": "Christmas reel: tinselle-emerald",
    "kind": "reel",
-   "file": "tinselle-emerald-reel.mp4",
+   "file": "assets/social/christmas-2026/v5/tinselle-emerald/tinselle-emerald-reel.mp4",
    "onHQ": true,
-   "result": "FAIL",
-   "checkedAt": "2026-12-30T18:58:33Z",
-   "fails": [
-    "SIZE: 24.5 s long, shorter than 25 s (card-only short reels are not the format; build on the Dear Santa structure)",
-    "STUTTER: 1 place(s) where the picture freezes mid-motion: 18.33s",
-    "STREAKS: colour smeared to the frame edge in 1 passage(s): 18.10s-24.47s"
-   ]
+   "result": "PASS",
+   "checkedAt": "2026-12-31T08:48:16Z",
+   "fails": []
   },
   {
    "piece": "Christmas reel: tinselle-ruby",
    "kind": "reel",
-   "file": "tinselle-ruby-reel.mp4",
+   "file": "assets/social/christmas-2026/v5/tinselle-ruby/tinselle-ruby-reel.mp4",
    "onHQ": true,
-   "result": "FAIL",
-   "checkedAt": "2026-12-30T18:58:33Z",
-   "fails": [
-    "SIZE: 24.5 s long, shorter than 25 s (card-only short reels are not the format; build on the Dear Santa structure)",
-    "STUTTER: 1 place(s) where the picture freezes mid-motion: 18.33s",
-    "STREAKS: colour smeared to the frame edge in 1 passage(s): 18.10s-24.47s"
-   ]
+   "result": "PASS",
+   "checkedAt": "2026-12-31T08:48:16Z",
+   "fails": []
   },
   {
    "piece": "Deco Lagoon reel v3 (new opening)",
@@ -173,8 +135,9 @@
    "file": "assets/social/first-year-v2/first-year-in-matches-reel.mp4",
    "onHQ": true,
    "result": "PASS",
-   "checkedAt": "2026-12-31T04:25:00Z",
-   "fails": []
+   "checkedAt": "2026-12-31T08:48:16Z",
+   "fails": [],
+   "note": "1:15 cut: 4-brand cards, Mine zoom, mock-up card, Brand Watch off the phone, 2027 lead-in"
   }
  ]
 }

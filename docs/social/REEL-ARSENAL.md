@@ -76,3 +76,15 @@ Headlines sit on the background in the brand type (see B5), never a plain title 
 | I1 | Album sneak peek: cover card centred, match cards fanned behind, Comment ALBUM (Beaumont dating-profile end card; scripts/social/tileprofile/intro.py; picture scripts/checks/test-cases/GOOD-beaumont-profile-endcard.jpg) | ONLY when plugging the album alone. Her words: "spatially correct", "a little sneak peek version"; downside: shows little of the cards and does not plug Find Your Mat-ch | She is OK with it as an option. NOT the model for every end card |
 | I2 | HYBRID: album match cards + the Find Your Mat-ch phone on one card | the default end of every album post | NOT SOLVED. Both tries failed on formatting: Beaumont middle post (cards smashed into the headline, headline lost against the ground, no white border on the cards) and Oasis (small text over a hole, pill tilted against the phone). Needs a real template: headline that stands off the ground, cards with a white border, phone and cards sized to fill, label tilting with the phone. Show her before use |
 | I3 | Two cards: I1 as the album card, then a separate Find Your Mat-ch card | fallback if one hybrid card cannot be made clean | Her suggestion; allowed |
+
+## J. Parts added Dec 31 2026 (Social)
+| # | Part | Source | Status |
+|---|---|---|---|
+| J1 | "Mine" zoom: the whole phone, then push in 2.7x on one card, dim the rest, tap, it turns green, pull back to the collection | scripts/social/firstyear_v2/recap/new_scenes.js | Built to her ask Dec 31 2:23am; shown to her |
+| J2 | Own pieces -> match card: tiles, mat and racks marked Mine fly together into the finished card | same file | shown to her |
+| J3 | Brand Watch in a browser window: words alone first (1.9 s), then one kind of news at a time with two big photos | same file | shown to her |
+| J4 | Year rollover 2026 -> 2027, then the app icon peeks up and pops out | scripts/social/firstyear_v2/recap/lead.js | shown to her |
+| J5 | Album cards five ways: flip, swipe, wall, columns, deal (no two neighbours alike) | scripts/social/christmas_v5/holi.html, plan.json | 11 Christmas reels, gate PASS; her look pending |
+
+RULES from her Dec 31 notes: never plug Year of the Goat as an example; spread examples over different partner brands (Oh My Mahjong, Bam Bird, Miss Mahjong, Anders Ruff, My Fair Mahjong first); after two scenes in the phone, leave the phone; zoom in on the button you name; words alone first, pictures after; the opening picture never returns near the end.
+Holiday reels run: `python3 scripts/social/christmas_v5/full.py <set>` (cap.py + cap2.py record the live app first).

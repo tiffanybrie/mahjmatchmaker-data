@@ -130,7 +130,7 @@ if not (E_ and E_.get('code_applies') is False) and not man.get('no_code_on_face
 OK.append(f'C/E {len(imgs)} image(s) checked against old cover/card styles, {len(retired)} retired files and OCR')
 for f in reels:
     r = os.path.relpath(f, D)
-    cmd = ['python3', os.path.join(ROOT, 'scripts/checks/reel_feed_crop_check.py'), f] + (['--until', str(man['end_card_at'])] if man.get('end_card_at') else [])
+    cmd = ['python3', os.path.join(ROOT, 'scripts/checks/reel_feed_crop_check.py'), f] + (['--until', str(man['end_card_at'])] if man.get('end_card_at') else []) + (['--cover-until', str(man['cover_until'])] if man.get('cover_until') else [])
     rc = subprocess.run(cmd, capture_output=True, text=True, cwd=ROOT)
     if rc.returncode: F.append(f'A {r}: feed crop FAIL: ' + ' | '.join(l.strip() for l in rc.stdout.splitlines()[1:4]))
     mc = subprocess.run(['python3', os.path.join(ROOT, 'scripts/checks/reel_motion_check.py'), f, '--min-seconds', str(man.get('min_seconds', 25)), '--json'], capture_output=True, text=True, cwd=ROOT)
@@ -148,6 +148,11 @@ for f in reels:
             look(Image.open(io.BytesIO(raw)).convert('RGB'), f'{r} @{t:.1f}s', frame=True); n += 1
         t += 1.0
     OK.append(f'A/C/E {r}: {n} frames checked')
+    # Dec 31 2026: a Christmas reel passed with an end card whose words were hidden behind its own background. The end card has to say who we are.
+    raw = subprocess.run(['ffmpeg', '-v', 'error', '-ss', str(max(0, dur - 1.2)), '-i', f, '-frames:v', '1', '-f', 'image2pipe', '-vcodec', 'png', '-'], capture_output=True).stdout
+    ec = re.sub(r'[^A-Z]', '', ocr_text(Image.open(io.BytesIO(raw)).convert('RGB'), True).upper()) if raw else ''
+    if not any(w in ec for w in ('MAHJMATCH', 'FINDYOUR', 'MATCHMAKER')): F.append(f'F {r}: END CARD BLANK: no Mahj Matchmaker, Find Your Mat-ch or code can be read on the last scene')
+    else: OK.append(f'F {r}: end card words read')
 # I: headlines carry no full stop (Tiffany Dec 30 2026); preflight.json "source": repo path(s) of the page the piece is rendered from
 for src in ([man['source']] if isinstance(man.get('source'), str) else man.get('source', [])):
     hp = subprocess.run(['python3', os.path.join(ROOT, 'scripts/checks/headline_punctuation.py'), os.path.join(ROOT, src)], capture_output=True, text=True, cwd=ROOT)

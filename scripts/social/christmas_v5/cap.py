@@ -1,0 +1,43 @@
+import sys,os,json,re
+from app0 import *
+SETS={'dear-santa':('Anders Ruff','Dear Santa'),'rackin-rudolph':('Hip Hip Mahjong',"Rackin' Rudolph"),'nutcracker-ballet':('Mahj Squad','Nutcracker Ballet'),'holly-jolly-red':('Holly Jolly','Rudolph Red'),'holly-jolly-green':('Holly Jolly','Grinch Green'),'holly-jolly-pink':('Holly Jolly','Sugarplum Pink'),'sunday-mahjong-december-1994':('December 1994','December 1994'),'tinselle-emerald':('Tinselle','Emerald Green'),'tinselle-ruby':('Tinselle','Ruby Red'),'nivalee-blue':('Nivalee','Glacier Blue'),'cmc-apres-ski':('Après Ski','Après Ski Club')}
+CSS=".swh,.r2swh,#coach,#tourq,.tourq,.r2dot{display:none!important}*{caret-color:transparent!important}input{text-decoration:none!important}"
+def cap(p,slug):
+    q,bt=SETS[slug]; key=slug.replace('sunday-mahjong-',''); O=f'app/{key}/'; os.makedirs(O,exist_ok=True); b,g=openapp(p,3); meta={}
+    g.evaluate("()=>{const a=[...document.querySelectorAll('a,button')].find(x=>x.offsetParent&&/^No thanks$/.test(x.innerText.trim()));if(a)a.click()}"); g.add_style_tag(content=CSS); g.evaluate("document.querySelectorAll('input').forEach(i=>i.spellcheck=false)")
+    g.wait_for_timeout(1200); g.screenshot(path=O+'start.png')
+    i=g.locator('input[placeholder*=Search]').first; i.click(); g.wait_for_timeout(700)
+    Y=None
+    for n,c in enumerate(q):
+        i.type(c); g.wait_for_timeout(1300 if n==len(q)-1 else 450)
+        g.evaluate("()=>{const e=[...document.querySelectorAll('input')].find(x=>/Search/.test(x.placeholder)&&x.offsetParent);e.spellcheck=false;scrollTo(0,e.getBoundingClientRect().top+scrollY-200)}"); g.wait_for_timeout(500 if n<len(q)-1 else 3000)
+        g.screenshot(path=O+f'type{n:02d}.png')
+    meta['nt']=len(q); meta['search']=i.bounding_box()
+    t=g.locator('button[data-tile]:visible',has_text=bt)
+    t=[x for x in t.all() if D_ok(x)][0] if False else t.first
+    meta['tile']=t.bounding_box(); t.click(); g.wait_for_timeout(5000)
+    g.set_viewport_size({'width':390,'height':1300}); g.wait_for_timeout(1000)
+    g.locator('#s-mats .insb:visible').first.click(); g.wait_for_timeout(3500)
+    meta['deck']=g.evaluate("matDeck().slice(0,6)"); meta['set']=g.evaluate("D.sets[S.set].slug")
+    # up close, tile band + mat together
+    g.evaluate("S.mode='close';renderAll()"); g.wait_for_timeout(4500)
+    TOP="document.querySelector('#s-mats .scard[id^=top-]')"
+    def st(name,off):
+        g.evaluate(f"scrollTo(0,{TOP}.getBoundingClientRect().top+scrollY-{off})"); g.wait_for_timeout(3500)
+        r=g.evaluate(f"""()=>{{const c={TOP},R=e=>{{const r=e.getBoundingClientRect();return [r.x,r.y,r.width,r.height]}};const f=s=>[...document.querySelectorAll('#s-mats '+s)].filter(b=>b.offsetParent);return {{card:R(c),id:c.dataset.id,yes:f('button.yes').map(R)[0],no:f('button.no').map(R)[0],her:f('button.her').map(R)[0],imgs:[...c.querySelectorAll('img')].map(i=>i.naturalWidth),txt:c.innerText.slice(0,120)}}}}"""); g.screenshot(path=O+name+'.png'); meta[name]=r; return r
+    BAD=re.compile('Persimmon|Orange|Sold out|Retired',re.I); seen=[]
+    g.evaluate("S.mode='table';renderAll()"); g.wait_for_timeout(4500); k=0
+    for tr in range(14):
+        r=st(f'table{k}',52)
+        ok=not BAD.search(r['txt']) and (k==0 or r['id']!=meta[f'table{k-1}']['id'])
+        if ok: k+=1
+        if k==4: break
+        cur=r['id']; g.locator('#s-mats button.no:visible').first.dispatch_event('pointerdown'); g.wait_for_timeout(500)
+        if g.evaluate(TOP+".dataset.id")==cur: g.locator('#s-mats button.no:visible').first.click()
+        g.wait_for_timeout(3000)
+    meta['n']=k
+    g.evaluate("[...document.querySelectorAll('#s-mats button.her')].filter(b=>b.offsetParent)[0].click()"); g.wait_for_timeout(4000); st('picks',52); g.evaluate("S.mode='close';renderAll()"); g.wait_for_timeout(4500); st('close0',215)
+    json.dump(meta,open(O+'meta.json','w'),indent=0); print(slug,meta['set'],[meta[f'table{k}']['id'].split('/')[-1][:34] for k in range(meta['n'])],[re.sub('.*shown:.(.*?).Change.*',r'\\1',meta[f'table{k}']['txt'],flags=re.S) for k in range(meta['n'])],meta['picks']['txt'][:40].replace('\n',' ')); b.close()
+if __name__=='__main__':
+    with sync_playwright() as p:
+        for s in sys.argv[1:]: cap(p,s)

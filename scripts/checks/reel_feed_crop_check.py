@@ -10,12 +10,13 @@ from PIL import Image
 f = sys.argv[1]; until = float(sys.argv[sys.argv.index('--until') + 1]) if '--until' in sys.argv else None
 dur = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f], capture_output=True, text=True).stdout)
 end = until or dur; bad = []; tiles = []; t = 0.5
+COVER = float(sys.argv[sys.argv.index('--cover-until') + 1]) if '--cover-until' in sys.argv else 0   # opening = the reel's own full-bleed cover photo (a photo on a plain table reads as a 'plain ground'): only its picture may run up there
 while t < end:
     raw = subprocess.run(['ffmpeg', '-v', 'error', '-ss', str(t), '-i', f, '-frames:v', '1', '-f', 'image2pipe', '-vcodec', 'png', '-'], capture_output=True).stdout
     import io; im = Image.open(io.BytesIO(raw)).convert('RGB'); a = np.asarray(im).astype(int)
     bg = np.median(np.concatenate([a[40:60, 40:200].reshape(-1, 3), a[1860:1880, 40:200].reshape(-1, 3)]), axis=0)
     plain = np.abs(a[40:60, 40:200] - bg).sum(2).mean() < 12 and np.abs(a[1860:1880, 880:1040] - bg).sum(2).mean() < 12
-    if plain:
+    if plain and t >= COVER:
         top = (np.abs(a[100:320] - bg).sum(2) > 70).mean(); bot = (np.abs(a[1640:1840] - bg).sum(2) > 70).mean()
         if top > 0.002: bad.append(f'{t:.1f}s: content above y320 ({top:.1%} of the band): hidden under the account name in the feed')
         if bot > 0.002: bad.append(f'{t:.1f}s: content below y1640 ({bot:.1%}): cut off in the feed / under the link lane')

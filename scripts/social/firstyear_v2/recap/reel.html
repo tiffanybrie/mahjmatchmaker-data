@@ -59,7 +59,7 @@ scene(5.8,d=>{const g=el(d,'','inset:0');const c=[0,1,2,3,4,5,6,7].map(i=>img(g,
  (o,t,L)=>{o.y(t,L);T(o.g,`scale(${1+.014*t})`);o.c.forEach((e,i)=>{const q=(t-.05*i)/.35;O(e,cl(q*2));T(e,`scale(${.8+.2*eo(q)})`)});O(o.veil,.4*eo((t-.9)/.5));T(o.pl,`scale(${eb((t-.3)/.4)})`);o.B.forEach((e,i)=>{const v=(t-1.15-.27*i)/.38;O(e,cl(v*4));T(e,`scale(${.3+.7*eb(v)}) translateY(${3*Math.sin(t*2+i)}px)`)})});
 // ---------- October: the launch, and what we kept adding
 const PS=['jade','malachite'];const SEG=1.62,P0=3.7,TV=SEG*2+1.1,CO=4.1;
-scene(P0+TV+CO*2,d=>{const y=year(d,'OCTOBER 2026',.76,.83),y2=year(d,'NOVEMBER + DECEMBER',.83,.94);const ch=[...d.children];
+scene(P0+TV,d=>{const y=year(d,'OCTOBER 2026',.76,.83),y2=year(d,'NOVEMBER + DECEMBER',.83,.86);const ch=[...d.children];
  const a=el(d,'','inset:0');const h1=el(a,'h','top:492px;font-size:100px;line-height:112px','We launched');const f=img(a,'fym.png','left:90px;top:622px;width:900px');const sb=el(a,'','left:0;width:1080px;top:786px;text-align:center;white-space:nowrap;font:62px/80px F;color:#1d4584','and <span class=yo style="display:inline-block;margin:0 15px 0 12px;color:#c73461;transform-origin:50% 62%">you</span> became the matchmaker');
  const H=['Then we added <span class=r>table view</span>','Then we added <span class=r>accounts</span>','And quickly make <span class=r>mock-ups</span>'].map((x,i)=>{const e=el(d,'h','top:474px;font-size:66px;line-height:84px',x);el(e,'','left:0;width:1080px;top:84px;font:52px/66px F;color:#1d4584',['to see it all on your table','so you can save what you own','from your own personal collection'][i]);return e});
  const ph=el(d,'','left:93px;top:560px;width:894px;height:1799px;transform-origin:50% 0;filter:drop-shadow(0 24px 40px rgba(20,30,70,.22))');const k=894/1328;img(ph,'phone.png','left:0;top:0;width:894px');
@@ -67,18 +67,52 @@ scene(P0+TV+CO*2,d=>{const y=year(d,'OCTOBER 2026',.76,.83),y2=year(d,'NOVEMBER 
  const G=PS.map(s=>{const g=el(sc,'',`inset:0`);return{g,f:SEQ[s].map(x=>img(g,x,`left:0;top:0;width:${1170*k}px;display:none`))}});
  const last=['anders-ruff-brownstone-bloom'].map(n=>{const e=el(sc,'','inset:0');img(e,SEQ[n][0],`left:0;top:0;width:${1170*k}px`);return e})[0];
  const C=['col1.jpg','col2.jpg'].map(n=>{const e=el(sc,'','inset:0;overflow:hidden;background:#fff');const m=img(e,n,`left:0;top:0;width:${1170*k}px`);return{e,m}});return{yo:sb.querySelector('.yo'),sb,y,y2,ch,a,h1,f,H,ph,G,last,C,w:1170*k}},
- (o,t)=>{const v=t-P0,X=x=>o.w*(1-eio(x/.26)),T1=TV,T2=TV+CO;o.y(t,P0);o.y2(Math.max(v,0),TV+CO*2);
+ (o,t)=>{const v=t-P0,X=x=>o.w*(1-eio(x/.26)),T1=TV,T2=TV+CO;o.y(t,P0);o.y2(Math.max(v,0),TV);
   o.ch[0].style.display=v<0?'':'none';o.ch[1].style.display=v<0?'none':'';o.a.style.display=v<0?'':'none';O(o.h1,cl(t/.15));T(o.h1,`translateY(${(1-eo(t/.4))*40}px) scale(${1+.012*t})`);O(o.f,cl((t-.3)/.15));O(o.sb,cl((t-1.15)/.3));{const p=t-1.8;T(o.yo,`scale(${p<0?1:p<.2?1+.46*eo(p/.2):1.15+.31*Math.exp(-(p-.2)*7)*Math.cos((p-.2)*9)}) rotate(${p<0?0:-5*Math.exp(-p*4)*Math.sin(p*12)}deg)`)}T(o.sb,`translateY(${(1-eo((t-1.15)/.5))*30}px)`);T(o.f,`scale(${.8+.2*eb((t-.3)/.4)+.008*t})`);
   const hi=v<0?-1:v<T1?0:v<T2?1:2;o.H.forEach((e,i)=>e.style.display=i==hi?'':'none');if(hi>=0){const z=v-[0,T1,T2][hi];T(o.H[hi],`scale(${.9+.1*eb(z/.3)})`)}
   T(o.ph,`translateY(${(1-eo((t-1.12)/.8))*1100+114+240*(1-eio((v+.35)/.6))}px) scale(${1+.0022*t})`);
   o.G.forEach((q,i)=>{const s=v-i*SEG;const on=i==0?v<SEG+.3:(s>=0&&s<SEG+.3);q.g.style.display=on?'':'none';T(q.g,`translateX(${i==0?0:X(s)}px)`);const j=Math.max(0,Math.min(q.f.length-1,Math.floor((s-.5)*30)));q.f.forEach((e,z)=>e.style.display=z==j?'':'none')});
   const s=v-2*SEG;o.last.style.display=s>=0&&v<T1+.3?'':'none';T(o.last,`translateX(${X(s)}px)`);
   o.C.forEach((c,i)=>{const z=v-[T1,T2][i];c.e.style.display=z>=0?'':'none';T(c.e,`translateX(${X(z)}px)`);T(c.m,`translateY(${i==0?-500*eio((z-.5)/1.3)-10*z:-500-10*z}px)`)})});
-// ---------- Brand Watch: the real page, in the phone the app was just in
-scene(3.6,d=>{const y=year(d,'NOVEMBER + DECEMBER',.94,.965);const h=el(d,'h','top:474px;font-size:66px;line-height:84px','We launched <span class=r>Brand Watch</span>');el(h,'','left:0;width:1080px;top:84px;font:50px/66px F;color:#1d4584;white-space:nowrap','new drops, restocks + sales in one place');
- const ph=el(d,'','left:93px;top:560px;width:894px;height:1799px;transform-origin:50% 0;filter:drop-shadow(0 24px 40px rgba(20,30,70,.22))');const k=894/1328;img(ph,'phone.png','left:0;top:0;width:894px');
- const sc=el(ph,'',`left:${79*k}px;top:${232*k}px;width:${1170*k}px;height:${2370*k}px;overflow:hidden;background:#fff`);const m=img(sc,'bw.jpg',`left:0;top:0;width:${1170*k}px`);return{y,h,ph,m,w:1170*k}},
- (o,t,L)=>{o.y(t,L);T(o.h,`scale(${.9+.1*eb(t/.3)})`);T(o.ph,`translateY(114px) scale(${1.0356+.0022*t})`);T(o.m,`translate(${o.w*(1-eio(t/.26))}px,${-1310*eio((t-1.0)/2.1)-14*t}px)`)});
+// ---------- accounts: tap "Mine", up close
+const GR='#2b8071';
+scene(5.0,d=>{const y=year(d,'NOVEMBER + DECEMBER',.86,.89);const ph=el(d,'','left:93px;top:560px;width:894px;height:1799px;transform-origin:0 0;filter:drop-shadow(0 24px 40px rgba(20,30,70,.22))');const k=894/1328,w=1170*k,pt=w/390;img(ph,'phone.png','left:0;top:0;width:894px');
+ const sc=el(ph,'',`left:${79*k}px;top:${232*k}px;width:${w}px;height:${2370*k}px;overflow:hidden;background:#fff`);img(sc,SEQ['anders-ruff-brownstone-bloom'][0],`left:0;top:0;width:${w}px`);
+ const L=['ac-g0','ac-g1','ac-c0'].map(n=>{const e=el(sc,'','inset:0;background:#fff');img(e,n+'.jpg',`left:0;top:0;width:${w}px`);return e});
+ const dim=el(sc,'',`left:${15.5*pt}px;top:${132.8*pt}px;width:${56*pt}px;height:${27*pt}px;border-radius:${14*pt}px;box-shadow:0 0 0 3000px rgba(24,36,66,.5)`);
+ const rg=el(sc,'',`left:${15.5*pt}px;top:${132.8*pt}px;width:${56*pt}px;height:${27*pt}px;border-radius:${14*pt}px;border:4px solid ${GR}`);
+ const tap=el(sc,'',`left:${42*pt-34}px;top:${146.3*pt-34}px;width:68px;height:68px;border-radius:50%;background:rgba(214,96,140,.35);border:4px solid #d6608c`);
+ const pl=el(d,'pl','left:80px;top:478px;width:920px;height:196px;border-radius:46px');
+ const h=el(d,'h','top:474px;font-size:66px;line-height:84px','Then we added <span class=r>accounts</span>');el(h,'','left:0;width:1080px;top:84px;font:52px/66px F;color:#1d4584','so you can save what you own');
+ d.appendChild(d.querySelector('.chip'));return{y,ph,L,dim,rg,tap,pl,h,w,pt,k}},
+ (o,t,L)=>{o.y(t,L);T(o.h,`translateY(${18*eio((t-.95)/.6)*(1-eio((t-3.15)/.55))}px) scale(${.9+.1*eb(t/.3)})`);o.h.style.transformOrigin='50% 40%';
+  const z=eio((t-.95)/.75)*(1-eio((t-3.15)/.6)),s0=1.0356,s=s0+z*(2.75-s0),ox=(1-s0)*447,px=(79*o.k+76*o.pt),py=(232*o.k+205*o.pt);
+  const X=(1-z)*ox+z*(600-93-px*s),Y=(1-z)*114+z*(1165-560-py*s);T(o.ph,`translate(${X}px,${Y+.0*t}px) scale(${s+.010*t*z+.0022*t})`);
+  const pq=eo((t-.95)/.3)*(1-eo((t-3.45)/.25));O(o.pl,pq);T(o.pl,`scale(${.94+.06*pq})`);
+  o.L.forEach((e,i)=>{const at=[0,2.12,3.62][i];e.style.display=t>=at?'':'none';if(i==2)T(e.firstChild,`translateY(${-250*o.pt*eio((t-4.0)/.6)}px)`);if(i!=1)T(e,`translateX(${o.w*(1-eio((t-at)/.3))}px)`)});
+  const sp=eo((t-1.5)/.25)*(1-eo((t-2.95)/.25));O(o.dim,sp);o.dim.style.display=sp>0?'':'none';
+  const r=(t-2.12)/.6;o.rg.style.display=r>0&&r<1?'':'none';O(o.rg,1-r);T(o.rg,`scale(${1+.9*eo(r)})`);
+  const v=t-2.08;o.tap.style.display=v>-.3&&v<.3?'':'none';O(o.tap,v<0?cl((v+.3)/.1):1-v/.3);T(o.tap,`scale(${v<0?1.4-.4*cl((v+.3)/.28):1+.9*eo(v/.3)})`)});
+// ---------- mock-ups: your own tiles, mat + racks become a match card
+scene(4.15,d=>{const y=year(d,'NOVEMBER + DECEMBER',.89,.92);const h=el(d,'h','top:474px;font-size:66px;line-height:84px','And quickly make <span class=r>mock-ups</span>');el(h,'','left:0;width:1080px;top:84px;font:52px/66px F;color:#1d4584','from your own personal collection');
+ const mine=(e,x)=>el(e,'',`left:${x}px;top:-26px;width:190px;height:64px;border-radius:40px;background:${GR};color:#fff;text-align:center;font:600 34px/62px Poppins;box-shadow:0 6px 16px rgba(20,30,70,.25)`,'✓ Mine');
+ const A=el(d,'','left:90px;top:760px;width:410px;height:410px');img(A,'mk-tiles.jpg','left:0;top:0;width:410px;height:410px;border-radius:50%;border:9px solid #fff;box-shadow:0 14px 34px rgba(20,30,70,.3)');mine(A,110);
+ const B=el(d,'','left:540px;top:760px;width:450px;height:450px');img(B,'mk-mat.jpg','left:0;top:0;width:450px;height:450px;border-radius:14px;box-shadow:0 14px 34px rgba(20,30,70,.3)');mine(B,130);
+ const C=el(d,'','left:120px;top:1370px;width:840px;height:126px');img(C,'mk-rack.jpg','left:0;top:0;width:840px;height:126px;border-radius:14px;box-shadow:0 14px 34px rgba(20,30,70,.3)');mine(C,325);
+ const K=img(d,'mk-card.jpg','left:176px;top:664px;width:728px;height:910px;border-radius:30px;box-shadow:0 22px 60px rgba(15,25,60,.4)');return{y,h,P:[A,B,C],K}},
+ (o,t,L)=>{o.y(t,L);T(o.h,`scale(${.9+.1*eb(t/.3)})`);const TO=[[245,177],[-225,157],[0,-291]];o.P.forEach((e,i)=>{const u=(t-.1-.14*i)/.4,q=eio((t-1.35)/.42);O(e,cl(u*4)*(1-cl((q-.82)/.18)));e.style.display=q<1?'':'none';T(e,`translate(${TO[i][0]*q}px,${TO[i][1]*q+6*Math.sin(t*3+i)*(1-q)}px) scale(${eb(u)*(1-.55*q)}) rotate(${(i-1)*8*q}deg)`)});
+  const v=t-1.68;O(o.K,cl(v/.08));T(o.K,`scale(${v<0?.4:.4+.6*eb(v/.45)+.008*v}) rotate(${(1-eo(v/.5))*-5}deg)`)});
+// ---------- Brand Watch: said first, then shown, one thing at a time
+const BWP=[['New drops','#d6608c',['Mah Jongg Maven','Noli June']],['Restocks','#2f6fc4',['Anders Ruff','Bespoke Mahjong']],['Sales','#e0463f',['Brewtifully','Let’s Be Besties']],['Coming soon','#2b8071',['Virora Mahjong','Anders Ruff']]],BT=1.9,BD=1.55;
+scene(BT+BD*4,d=>{const y=year(d,'NOVEMBER + DECEMBER',.92,.965);
+ const a=el(d,'','inset:0');const h1=el(a,'h','top:640px;font-size:92px;line-height:100px','We launched');const h2=el(a,'h r','top:742px;font-size:138px;line-height:176px;color:#d6608c;position:absolute!important','Brand Watch');const h3=el(a,'','left:0;width:1080px;top:948px;text-align:center;font:60px/76px F;color:#1d4584;white-space:nowrap','The latest from<br>45+ mahjong brands');
+ const live=(p,x,y,s)=>{const e=el(p,'',`left:${x}px;top:${y}px;width:560px;height:96px;border-radius:60px;background:#1d4584;transform:scale(${s})`);const dt=el(e,'','left:44px;top:35px;width:26px;height:26px;border-radius:50%;background:#7fe0b0');el(e,'','left:88px;top:0;width:450px;font:600 42px/94px Poppins;color:#fff;white-space:nowrap','Updated every day');return{e,dt}};const lv=live(a,260,1144,1);
+ const b=el(d,'','inset:0');const hh=el(b,'h','top:474px;font-size:55px;line-height:92px','<span class=r>Brand Watch</span>, updated every day');const wd=el(b,'','left:50px;top:586px;width:980px;height:985px;background:#fff;border-radius:40px;box-shadow:0 18px 50px rgba(15,25,60,.30);overflow:hidden');
+ const bar=el(wd,'','left:0;top:0;width:980px;height:84px;background:#eef2f8');['#e5534b','#f4cd4b','#57b06f'].forEach((c,i)=>el(bar,'',`left:${32+i*38}px;top:30px;width:24px;height:24px;border-radius:50%;background:${c}`));el(bar,'','left:170px;top:14px;width:770px;height:56px;border-radius:30px;background:#fff;text-align:center;font:500 34px/54px Poppins;color:#1d4584','mahjmatchmaker.com/brand-watch');
+ const G=BWP.map(([n,c,br],i)=>{const g=el(wd,'','left:0;top:84px;width:980px;height:901px;background:#fff');el(g,'',`left:0;width:980px;top:16px;text-align:center;font:100px/124px C;color:${c};white-space:nowrap`,n);const I=[0,1].map(j=>{const f=el(g,'',`left:${40+j*460}px;top:154px;width:440px;height:640px;border-radius:26px;overflow:hidden;box-shadow:0 8px 24px rgba(20,30,70,.2)`);const m=img(f,`bw-${i*2+j}.jpg`,'left:0;top:0;width:440px;height:640px;object-fit:cover');el(g,'',`left:${40+j*460}px;top:806px;width:440px;text-align:center;font:600 37px/60px Poppins;color:#1d4584;white-space:nowrap`,br[j]);return m});return{g,I}});return{y,a,h1,h2,h3,lv,b,hh,wd,G}},
+ (o,t,L)=>{o.y(t,L);const q=eio((t-BT+.12)/.3),up=(e,at,s=1)=>{const u=(t-at)/.4;O(e,cl(u*3));T(e,`translateY(${40*(1-eo(u))}px) scale(${1+.008*t})`)};up(o.h1,.02);O(o.h2,cl((t-.2)/.08));T(o.h2,`scale(${.6+.4*eb((t-.2)/.42)+.01*t})`);up(o.h3,.5);O(o.lv.e,cl((t-.85)/.08));T(o.lv.e,`scale(${.5+.5*eb((t-.85)/.4)})`);T(o.lv.dt,`scale(${1+.28*Math.sin(t*7)})`);
+  T(o.a,`translateY(${-160*q}px)`);O(o.a,1-q);o.a.style.display=q<1?'':'none';const w=eo((t-BT)/.5);o.b.style.display=t>=BT-.02?'':'none';O(o.hh,cl((t-BT)/.2));T(o.hh,`scale(${.9+.1*eb((t-BT)/.3)})`);T(o.wd,`translateY(${(1-w)*1100}px)`);
+  o.G.forEach(({g,I},i)=>{const at=BT+BD*i,v=t-at,x=i?1-eio((v+.16)/.34):0;g.style.display=i==0||v>-.17?'':'none';T(g,`translateX(${980*x}px)`);I.forEach((m,j)=>T(m,`scale(${1.02+.035*Math.max(v+.2,0)})`))})});
 // ---------- holidays
 scene(3.1,d=>{const y=year(d,'NOVEMBER + DECEMBER',.965,1);const C=[];for(let c=0;c<3;c++){const g=el(d,'',`left:${-78+c*415}px;top:0`);for(let i=0;i<8;i++)img(g,`h-${HOL[(c*4+i)%12]}.jpg`,`left:0;top:${i*519}px;width:405px;height:506px`,'cov');C.push(g)}
  const pl=el(d,'pl','left:100px;top:730px;width:880px;height:380px');el(pl,'h','width:880px;top:62px;font-size:96px;line-height:126px','A very matched<br><span class=r>holiday season</span>');return{y,C,pl}},
@@ -90,13 +124,21 @@ scene(5.8,d=>{const y=year(d,'2026',1,1);const h=el(d,'h','top:476px;font-size:7
  const ph=el(b,'','left:806px;top:-4px;width:168px;height:340px;filter:drop-shadow(0 12px 20px rgba(20,30,70,.3))');const k=168/1328;img(ph,'phone.png','left:0;top:0;width:168px');const sc=el(ph,'',`left:${79*k}px;top:${232*k}px;width:${1170*k}px;height:${2300*k}px;overflow:hidden;background:#fff;border-radius:0 0 12px 12px`);img(sc,SEQ['jade'][0],`left:0;top:0;width:${1170*k}px`);return{y,h,Rr,n,tx,ph}},
  (o,t,L)=>{o.y(L,L);O(o.h,cl(t/.15));T(o.h,`scale(${1+.006*t})`);o.Rr.forEach((e,i)=>{const u=(t-.2-.42*i)/.42;O(e,cl(u*3));T(e,`translateX(${(1-eo(u))*(i%2?220:-220)}px) scale(${1+.006*t})`)});
   const v=t-1.95;O(o.n,cl(v/.1));T(o.n,`scale(${eb(v/.4)+.006*t})`);O(o.tx,cl((v-.2)/.2));T(o.tx,`translateX(${(1-eo((v-.2)/.4))*120}px)`);O(o.ph,cl((v-.5)/.1));T(o.ph,`translateX(${(1-eb((v-.5)/.5))*300}px) rotate(${7+1.5*Math.sin(t*2.4)}deg)`)});
-// ---------- thank you, on the wheel
-scene(3.8,d=>wheel(d,h=>{img(h,'logo.png','left:340px;top:690px;width:400px');el(h,'h','top:806px;font-size:84px;line-height:92px','Thanks for a<br><span class=r>great 2026!</span>');el(h,'','left:0;width:1080px;top:1024px;text-align:center;font:50px/62px F;color:#1d4584','Looking forward to<br>an amazing 2027')}),
- (o,t)=>{spin(o,30+13*t,1.0+.012*t);T(o.h,`scale(${.9+.1*eb(t/.4)})`)});
-// ---------- what is next
-scene(4.0,d=>{const y=year(d,'COMING UP IN 2027',0,0,false);{const q=d.querySelector('.chip');q.style.background='#d6608c';q.style.boxShadow='none';q.style.borderRadius='46px';q.firstChild.style.color='#fff'}const h=el(d,'h','top:476px;font-size:112px;line-height:120px','Find us in the<br><span class=r>App Store</span>');const ic=img(d,'icon.png','left:270px;top:770px;width:540px;height:540px;border-radius:120px;box-shadow:0 26px 60px rgba(20,30,70,.26)');
- const f=img(d,'fym.png','left:190px;top:1372px;width:700px');const p=el(d,'pill','left:190px;top:1488px;width:700px;height:120px;line-height:120px;font-size:52px','Late January 2027');return{h,ic,f,p}},
- (o,t)=>{O(o.h,cl(t/.12));T(o.h,`scale(${1+.008*t})`);T(o.ic,`scale(${.5+.5*eb((t-.1)/.5)+.012*t}) rotate(${(1-eo((t-.1)/.7))*-10}deg)`);O(o.ic,cl((t-.05)/.15));O(o.f,cl((t-.6)/.3));T(o.f,`scale(${1+.008*t})`);T(o.p,`scale(${eb((t-.95)/.4)+.008*t})`);O(o.p,cl((t-.9)/.1))});
+// ---------- the year turns over: 2026 rolls to 2027 (never the opening wheel again: it reads as the end)
+scene(3.7,d=>{const R=[0,1].map(r=>{const g=el(d,'',`left:0;top:${r?1300:-60}px`);for(let i=0;i<14;i++)img(g,`${ORDER[(i*3+r*19)%ORDER.length]}.jpg`,`left:${i*276}px;top:0;width:260px;height:325px`,'cov');return g});
+ const a=el(d,'h','top:470px;font-size:98px;line-height:112px','Thanks for a<br>great'),b=el(d,'h','top:476px;font-size:74px;line-height:98px','We’re looking forward to<br><span class=r>great things</span> in');
+ const n=el(d,'','left:0;top:740px;width:1080px;height:400px');const C=['#e5534b','#f5a03d','#57b06f'];['2','0','2'].forEach((c,i)=>el(n,'',`left:${88+i*228}px;top:0;width:220px;height:400px;text-align:center;font:350px/400px C;color:${C[i]}`,c));
+ const w=el(n,'','left:772px;top:0;width:220px;height:400px;overflow:hidden');const x=el(w,'','left:0;top:0;width:220px;height:800px');['6','7'].forEach((c,i)=>el(x,'',`left:0;top:${i*400}px;width:220px;height:400px;text-align:center;font:350px/400px C;color:${i?'#d6608c':'#2f6fc4'}`,c));return{R,a,b,n,x}},
+ (o,t)=>{o.R.forEach((g,r)=>T(g,`translateX(${r?-900+t*95:-60-t*95}px)`));O(o.a,cl(t/.12)*(1-cl((t-1.38)/.14)));T(o.a,`translateY(${-60*eio((t-1.35)/.35)}px) scale(${.92+.08*eb(t/.35)})`);
+  const u=(t-1.54)/.4;O(o.b,cl(u*2.5));T(o.b,`translateY(${60*(1-eo(u))}px)`);const q=t-1.5;T(o.x,`translateY(${-400*(q<=0?0:eb(q/.6))}px)`);T(o.n,`scale(${.8+.2*eb(t/.4)+.07*Math.exp(-Math.pow((t-1.95)/.16,2))+.006*t})`)});
+// ---------- sneak peek: the app icon peeks up, then pops all the way out
+scene(4.1,d=>{const y=year(d,'SNEAK PEEK',0,0,false);{const q=d.querySelector('.chip');q.style.background='#d6608c';q.style.boxShadow='none';q.style.borderRadius='46px';q.firstChild.style.color='#fff'}
+ const h0=el(d,'h','top:500px;font-size:124px;line-height:136px','Coming<br>in <span class=r>2027</span>');const h=el(d,'h','top:470px;font-size:112px;line-height:120px','Find us in the<br><span class=r>App Store</span>');
+ const m=el(d,'','left:0;top:745px;width:1080px;height:600px;overflow:hidden');const ic=img(m,'icon.png','left:270px;top:25px;width:540px;height:540px;border-radius:120px;box-shadow:0 16px 34px rgba(20,30,70,.26)');const ln=el(d,'','left:190px;top:1341px;width:700px;height:10px;border-radius:6px;background:linear-gradient(90deg,'+W.join(',')+')');
+ const f=img(d,'fym.png','left:190px;top:1376px;width:700px');const p=el(d,'pill','left:190px;top:1486px;width:700px;height:116px;line-height:116px;font-size:52px','Late January 2027');return{h0,h,ic,ln,f,p}},
+ (o,t)=>{const k=1.35;O(o.h0,cl(t/.12)*(1-cl((t-k)/.15)));T(o.h0,`scale(${.85+.15*eb(t/.35)+.01*t}) translateY(${-50*eio((t-k)/.3)}px)`);O(o.h,cl((t-k-.12)/.15));T(o.h,`scale(${.85+.15*eb((t-k-.1)/.35)+.006*t})`);
+  O(o.ln,1-cl((t-k-.15)/.2));T(o.ln,`scaleX(${eo(t/.4)})`);const pk=eb((t-.35)/.45),up=eb((t-k)/.5),bob=t<k?10*Math.sin(t*7)*cl((t-.5)/.3):0;T(o.ic,`translateY(${600-215*pk-385*up+bob}px) rotate(${(t<k?-5*pk:-5*(1-eo((t-k)/.4)))}deg) scale(${1+.008*Math.max(t-k,0)})`);
+  O(o.f,cl((t-k-.45)/.25));T(o.f,`scale(${1+.008*t})`);T(o.p,`scale(${eb((t-k-.7)/.4)+.008*t})`);O(o.p,cl((t-k-.65)/.1))});
 // ---------- end card
 scene(5.96,d=>{const lg=img(d,'logo.png','left:200px;top:330px;width:680px');const h=el(d,'h','top:470px;font-size:104px;line-height:112px','Happy New Year<br><span class=r>Matchmakers!</span>');const f=img(d,'fym.png','left:170px;top:722px;width:740px');
  const l=el(d,'h','top:806px;font:58px/72px F;color:#1d4584','Keep mat-ching!');const p=el(d,'pill','left:170px;top:896px;width:740px;height:104px;line-height:104px;font-size:46px','Discount code: MAHJMATCH');
