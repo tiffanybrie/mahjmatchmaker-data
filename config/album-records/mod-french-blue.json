@@ -4,12 +4,14 @@
  "name": "Mod French Blue",
  "brand": "Peace Love Mahjong",
  "fym_slug": "peace-love-mahjong-mod-french-blue",
- "status": "CARDS TEST-DRAWN Dec 28 2026 8:45pm ET (33 of 39, scratch folder only). Blocked on the Tiles & Tablescapes read (needs her Chrome); then the real cards and the review page.",
+ "status": "READY TO DRAW Dec 30 2026 19:07: 48 mats (39 picks - 1 dropped for a too-small photo + 9 from the pull + Vivara), 5 bigger photos in, group reads and catalog refresh done. BLOCKED on her yes to the tile photo (sent in chat); then gen2, build_review.py, publish, HQ row.",
  "tile_photo": {
   "file": "assets/tiles/album/mod-french-blue.jpg",
   "inset": "assets/tiles/album/mod-french-blue.jpg",
   "source": "assets/launches/peace-love-mod-french-blue/03.jpg (Peace Love listing photo 3), cropped to bams, jokers, winds and flowers; whole layout kept in mod-french-blue-full.jpg",
-  "pile_shot": false
+  "pile_shot": false,
+  "asked_at": "2026-12-30T19:07-05:00",
+  "approved_at": null
  },
  "racks_draft": [
   "Peace Love Mahjong Oak",
@@ -21,20 +23,11 @@
   "file": "scripts/albumcard/specs/mod-french-blue_leftout.json",
   "key": "mod-french-blue"
  },
- "photos_needed": {
-  "Gingham - Red": "too small",
-  "MCM – Mod Geo- Blue/Orange": "too small",
-  "Lemon Stripe": "too small",
-  "Color Wave – Blue Center- Green Scallop": "too small",
-  "Bellamy Bloom": "soft",
-  "Citrus Sherbet": "soft"
- },
+ "photos_needed": {},
  "proposed_launch": "Jan 5 2027 (proposal only; she sets the date)",
  "owed": [
-  "[3] Tiles & Tablescapes + other groups read",
-  "[4] 6 bigger mat photos",
-  "build_review.py + publish",
-  "HQ row + hq/openReviews"
+  "her yes on the tile photo",
+  "her review"
  ],
  "faces": {
   "dir": "assets/tiles/faces/mod-french-blue/clean/",
@@ -1190,11 +1183,21 @@
     "lowres": false
    }
   ],
-  "pulled_at": "2026-12-30T18:48:28-05:00",
-  "size_fym": 0,
+  "pulled_at": "2026-12-30T19:01:40-05:00",
+  "size_fym": 2023,
   "size": 49,
   "sources": [
    "New since the last FYM build: ShopMy (every collection, incl. her Amazon pins) + partner-store sweep"
+  ],
+  "pulled_by": "scripts/albumreview/pull.py",
+  "no_photo": 0,
+  "shortlist": 152,
+  "contrast_colours": [
+   "TOMATO RED",
+   "GREEN",
+   "BUBBLEGUM PINK",
+   "LEMON LIME",
+   "CARAMEL ORANGE"
   ]
  },
  "catalog_checked": {
@@ -1258,5 +1261,47 @@
    "config/partner-mat-sweep.json"
   ],
   "partner_swept_at": "2026-12-30T23:50:45+00:00"
- }
+ },
+ "discovery": {
+  "at": "2026-12-30T19:07-05:00",
+  "searches": [
+   {
+    "where": "Tiles & Tablescapes, Mahjong Tablescapes, Mahjong Madness (her Chrome, read only)",
+    "terms": "mod french blue; peace love mod blue mat; chartreuse mod mood (no post pairs a mat with Mod French Blue; sister-colourway thread read)"
+   },
+   {
+    "where": "scripts/albumreview/pull.py colour pull over the whole app (2,072 mats, 49 new from partner stores)",
+    "terms": "152 shortlisted, 128 not yet in the album or Left out: all looked at on 5 sheets"
+   }
+  ],
+  "new_finds": [
+   "Oh My Mahjong Vivara (group lead)"
+  ],
+  "misses_added": [
+   "Wren Mats Coral Stripe",
+   "Wren Mats Blue Stripe",
+   "My Fair Mahjong Color Wave Pink Center Blue Scallop",
+   "Peace Love Mahjong Border Mango",
+   "Mahj & Moon Retro Waves",
+   "Mahj & Vine Shady Lady Umbrella Cabana Stripe Sunset",
+   "My Fair Mahjong Water's Edge",
+   "My Fair Mahjong Prism Blue",
+   "Bam Bird Boutique Bandana Blue/Pink accents"
+  ],
+  "close_calls_left_out": [
+   "Virora Navelia",
+   "Amahj On The Water",
+   "Bam! Let's Mahjong Garden Party Sky Blue",
+   "Bespoke Vintage Floral",
+   "Oh My Mahjong Zen Glow (retired)",
+   "Bam Bird MCM Mod Geo Blue/Orange (photo too small)"
+  ],
+  "note": "Let's Be Besties new-catalog mats in the pull were not added (her hold on that catalog); holiday mats skipped (none until October 2027)."
+ },
+ "holiday": {
+  "considered": "2026-12-30",
+  "note": "Tiffany Dec 28 2026: no holiday mats on new albums until October 2027."
+ },
+ "colorcard_img": "assets/colorcards/mod-french-blue/00-mod-french-blue-mahjong-tiles-color-guide-mobile.jpg",
+ "cards_dir": "assets/cards/mod-french-blue"
 }

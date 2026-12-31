@@ -183,14 +183,14 @@
    "why": "Red gingham with a blue border: a picnic table for the mushrooms and cherries.",
    "retired": false,
    "fym": "peacelovemahjong.com/mahjong-mats-plaid-striped?v=54791990968612",
-   "lowres": true,
+   "lowres": false,
    "holiday": false,
    "partner": true,
    "px": [
-    486,
-    487
+    1221,
+    1223
    ],
-   "photo_needed": "too small (needs the brand full-size photo, Dec 28 2026)"
+   "photo_source": "brand full-size photo, Dec 30 2026"
   },
   {
    "group": "picks",
@@ -228,23 +228,6 @@
     "Mahjong Register Peacock Teal"
    ],
    "mat_racks_by": "Main Dec 28 2026: the automatic pair was two near-identical racks"
-  },
-  {
-   "group": "picks",
-   "name": "MCM – Mod Geo- Blue/Orange",
-   "brand": "Bam Bird Boutique",
-   "img": "assets/albums/mod-french-blue/mats/bam-bird-boutique-mcm-mod-geo-blue-orange.jpg",
-   "why": "Retro geometric dots in blue with pops of orange around a pale blue center.",
-   "retired": false,
-   "fym": "www.bambirdboutique.com/deco-neoprene-mahjong-mat-copy?v=53324522979637",
-   "lowres": true,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    368,
-    366
-   ],
-   "photo_needed": "too small (needs the brand full-size photo, Dec 28 2026)"
   },
   {
    "group": "picks",
@@ -576,10 +559,10 @@
    "holiday": false,
    "partner": false,
    "px": [
-    550,
-    553
+    784,
+    806
    ],
-   "photo_needed": "too small (needs the brand full-size photo, Dec 28 2026)"
+   "photo_source": "brand full-size photo, Dec 30 2026"
   },
   {
    "group": "picks",
@@ -593,10 +576,10 @@
    "holiday": false,
    "partner": true,
    "px": [
-    948,
-    951
+    940,
+    940
    ],
-   "photo_needed": "soft (needs the brand full-size photo, Dec 28 2026)"
+   "photo_source": "brand full-size photo, Dec 30 2026"
   },
   {
    "group": "picks",
@@ -631,10 +614,10 @@
    "holiday": false,
    "partner": true,
    "px": [
-    1149,
-    1175
+    1162,
+    1183
    ],
-   "photo_needed": "soft (needs the brand full-size photo, Dec 28 2026)"
+   "photo_source": "brand full-size photo, Dec 30 2026"
   },
   {
    "group": "picks",
@@ -676,14 +659,184 @@
    "why": "Soft blue with an aqua wave edge: simple and bright.",
    "retired": false,
    "fym": "myfairmahjong.com/standard-mahjong-mats?v=48312719868215",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    820,
+    821
+   ],
+   "photo_source": "brand full-size photo, Dec 30 2026"
+  },
+  {
+   "group": "picks",
+   "name": "Coral Stripe",
+   "brand": "Wren Mats",
+   "img": "assets/albums/mod-french-blue/mats/wren-mats-coral-stripe.jpg",
+   "why": "Coral stripes around a pale blue center: the tile blue with a warm red-pink edge.",
+   "retired": false,
+   "fym": "www.wrenmats.com/i18cdm49yz6l87cyxjoqfcwilfjn8o",
    "lowres": true,
    "holiday": false,
    "partner": true,
    "px": [
-    486,
-    487
+    623,
+    640
    ],
-   "photo_needed": "too small (needs the brand full-size photo, Dec 28 2026)"
+   "added": "2026-12-30 pull"
+  },
+  {
+   "group": "picks",
+   "name": "Blue Stripe",
+   "brand": "Wren Mats",
+   "img": "assets/albums/mod-french-blue/mats/wren-mats-blue-stripe.jpg",
+   "why": "Fine blue pinstripes and a pale blue center: a quiet tonal match that lets the faces do the talking.",
+   "retired": false,
+   "fym": "www.wrenmats.com/blue-travel-mat-4bk7w",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    640,
+    640
+   ],
+   "added": "2026-12-30 pull"
+  },
+  {
+   "group": "picks",
+   "name": "Color Wave – Pink Center- Blue Scallop",
+   "brand": "My Fair Mahjong",
+   "img": "assets/albums/mod-french-blue/mats/my-fair-mahjong-color-wave-pink-center-blue-scallop.jpg",
+   "why": "Hot pink with a soft blue wave edge: the bubblegum pink on the faces, framed in the tile blue.",
+   "retired": false,
+   "fym": "myfairmahjong.com/standard-mahjong-mats?v=48312719769911",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    832,
+    832
+   ],
+   "added": "2026-12-30 pull"
+  },
+  {
+   "group": "picks",
+   "name": "Border – Mango",
+   "brand": "Peace Love Mahjong",
+   "img": "assets/albums/mod-french-blue/mats/peace-love-mahjong-border-mango.jpg",
+   "why": "Peace Love's own mango mat with a blue and green border: the warm orange on the faces against blue tiles.",
+   "retired": false,
+   "fym": "peacelovemahjong.com/mahjong-mats-solid-borders?v=52799171592484",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1060,
+    1085
+   ],
+   "added": "2026-12-30 pull"
+  },
+  {
+   "group": "picks",
+   "name": "Retro Waves",
+   "brand": "Mahj & Moon",
+   "img": "assets/albums/mod-french-blue/mats/mahj-moon-retro-waves.jpg",
+   "why": "A swirling 70s pattern in orange, pink and blue: the same retro mood as the mod faces.",
+   "retired": false,
+   "fym": "mahjandmoon.com/retro-waves-mahjong-mat",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    771,
+    815
+   ],
+   "added": "2026-12-30 pull"
+  },
+  {
+   "group": "picks",
+   "name": "Shady Lady Umbrella Mat - Cabana Stripe Sunset",
+   "brand": "Mahj & Vine",
+   "img": "assets/albums/mod-french-blue/mats/mahj-vine-shady-lady-umbrella-cabana-stripe-sunset.jpg",
+   "why": "Wide pink and coral stripes with one lemon-lime line: bold and simple under busy faces.",
+   "retired": false,
+   "fym": "mahjandvine.com/shady-lady-umbrella-mat-sunset",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1200,
+    1200
+   ],
+   "added": "2026-12-30 pull"
+  },
+  {
+   "group": "picks",
+   "name": "Water's Edge",
+   "brand": "My Fair Mahjong",
+   "img": "assets/albums/mod-french-blue/mats/my-fair-mahjong-waters-edge.jpg",
+   "why": "Layered blue waves at the corners and a clear blue center: tonal, with a mod shape.",
+   "retired": false,
+   "fym": "myfairmahjong.com/mat-waters-edge",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    864,
+    862
+   ],
+   "added": "2026-12-30 pull"
+  },
+  {
+   "group": "picks",
+   "name": "Prism Blue",
+   "brand": "My Fair Mahjong",
+   "img": "assets/albums/mod-french-blue/mats/my-fair-mahjong-prism-blue.jpg",
+   "why": "Blue-on-blue geometric border: graphic like the faces, all in the tile color.",
+   "retired": false,
+   "fym": "myfairmahjong.com/mahjong-mat-prism-33-x-33?v=50899700384055",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    864,
+    862
+   ],
+   "added": "2026-12-30 pull"
+  },
+  {
+   "group": "picks",
+   "name": "Bandana – Blue/Pink accents",
+   "brand": "Bam Bird Boutique",
+   "img": "assets/albums/mod-french-blue/mats/bam-bird-boutique-bandana-blue-pink-accents.jpg",
+   "why": "Soft blue bandana print with small pink accents: tonal with a little of the pink from the faces.",
+   "retired": false,
+   "fym": "www.bambirdboutique.com/bandana-neoprene-mahjong-mat?v=53345465205045",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1200,
+    1192
+   ],
+   "added": "2026-12-30 pull"
+  },
+  {
+   "group": "picks",
+   "name": "Vivara",
+   "brand": "Oh My Mahjong",
+   "img": "assets/albums/mod-french-blue/mats/oh-my-mahjong-vivara.jpg",
+   "why": "Blue ground with pink florals and a thin green line: the tile blue plus two of the face colors. A Tiles & Tablescapes pick for the same faces in chartreuse.",
+   "retired": false,
+   "fym": "www.ohmymahjong.com/vivara-mat-w-tube",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1196,
+    1200
+   ],
+   "added": "2026-12-30 group lead"
   }
  ]
 }

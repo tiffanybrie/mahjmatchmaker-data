@@ -55,6 +55,12 @@ def image_bytes(fs):
     out = {}
     for c, group in want.items():
         cands = [f'{sha}:{p}mc/{c}.webp' for s, sha, p in rules if c in s]
+        try:   # Dec 30 2026: the branch head no longer carries fym-v72; live.json 'base' pins the commit that does
+            bm = re.search(r'@([0-9a-f]{40})/(site-app/[^/]+)/', json.loads(_git(f'{BRANCH}:site-app/live.json'))['base'])
+            if not _git(f'{bm.group(1)}:{bm.group(2)}/mc/{c}.webp'):
+                subprocess.run(['git', '-C', R, 'fetch', '-q', '--depth', '1', '--filter=blob:none', 'github', bm.group(1)], capture_output=True)
+            cands.append(f'{bm.group(1)}:{bm.group(2)}/mc/{c}.webp')
+        except Exception: pass
         cands += [f'{BRANCH}:{v}/mc/{c}.webp'] + [f'{BRANCH}:site-app/{o}/mc/{c}.webp' for o in ('fym-v72', 'fym-oct21d', 'fym-v71')]
         for spec in cands:
             b = _git(spec)
