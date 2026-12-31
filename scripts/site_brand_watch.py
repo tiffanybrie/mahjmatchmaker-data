@@ -594,13 +594,27 @@ if _feed_items:
     _feedhtml = ('<section class="bw2-feed" id="latest-from-top-brands"><h2 class="bw2-h2">Latest from our top brands</h2>'
                  f'<p class="bw2-feedp">The {_FEED_N} newest listings and restocks at each store, read from the stores every day. Code <b>MAHJMATCH</b> saves 10% or more on all of them.</p>' + _fg + '</section>')
     print('BRAND WATCH feed:', {b: sum(1 for i in _feed_items if i['brand'] == b) for b, _, _ in _FEED_BRANDS})
+# --- PARTNER BRAND CODES, SHORT LIST (Tiffany Dec 31 2026 2:07am: the code image "the same way that we show it on the discount code page",
+# then "relisting the codes by name with each brand and what the exact discount code is under that image ... an abbreviated version").
+# The list is config/brand-watch-codes.json (scripts/watch/brand_watch_codes.py: the live hub's own vetted line per brand, word for word).
+# Each brand name links to our code page for that brand. The image is the hub's partner graphic (_CODES_IMG: change it when the hub's changes).
+_CODES_IMG = 'https://images.squarespace-cdn.com/content/v1/69b1d01289d0f8016ee3d508/5dda627f-cd2c-4b6a-874c-af7b072996b3/Partner+Brands+Dec+9+2026.jpg'
+_codeshtml = ''
+try: _BC = json.load(open(R + 'config/brand-watch-codes.json'))['brands']
+except Exception: _BC = []
+if _BC:
+    _li = ''.join(f'<li><a href="{e(b["url"])}"' + (' target="_blank" rel="noopener"' if b['url'].startswith('http') else '') + f'>{e(b["brand"])}</a><span>{e(b["phrase"])}</span></li>' for b in _BC)
+    _cimg = (f'<img class="bw2-cimg" src="{_CODES_IMG}?format=1500w" alt="Mahj Matchmaker partner brands: mahjong discount code MAHJMATCH works at {len(_BC)} mahjong brands including Oh My Mahjong, Bam Bird Boutique, Miss Mahjong and My Fair Mahjong" width="1500" height="1500" loading="lazy" decoding="async" onerror="this.remove()">' if _imgok(_CODES_IMG + '?format=1500w') == 'ok' else '')
+    _codeshtml = ('<section class="bw2-codes" id="partner-brand-codes"><h2 class="bw2-h2">Mahjong discount codes for every partner brand</h2>'
+                  f'<p class="bw2-feedp">One code, <b>MAHJMATCH</b>, at {len(_BC)} mahjong brands. Each brand name opens its code page with what the code covers.</p>' + _cimg + f'<ul class="bw2-clist">{_li}</ul></section>')
+    print('BRAND WATCH codes list:', len(_BC), 'brands; image', 'shown' if _cimg else 'LEFT OUT (did not load)')
 _brands = sorted({(i['slug'], i['brand']) for L in _items.values() for i in L} | {(i['slug'], i['brand']) for i in _feed_items}, key=lambda t: t[1].lower().replace('the ', ''))
 _opts = ''.join(f'<option value="{k}">{e(n)}</option>' for k, n in _brands)
 block = (_style + f'\n<div class="bw" id="bw-top"><div class="bw-week">{e(d.get("week_label",""))}</div><h1>Partner Brand Watch</h1>\n'
          f'<p class="bw-updated">Last updated {e(stamp(d.get("updated")))}</p>\n'
          '<div class="bw2-code">Code <b>MAHJMATCH</b> saves 10% or more at checkout at brands like Oh My Mahjong, Bam Bird Boutique, My Fair Mahjong and many more. The saving is shown on each item. <a href="/mahjong-discount-codes">See every partner brand code</a>.</div>\n'
          + _calhtml + f'<div class="bw2-bar"><nav class="bw2-tabs" aria-label="Sections">{_tabs}</nav><label class="bw2-filter"><span>Filter by brand</span><select id="bw-brand"><option value="">All brands</option>{_opts}</select></label></div>'
-         '<div id="bw-main">' + _grp + '</div>' + _feedhtml + '</div>\n' + _script)
+         '<div id="bw-main">' + _grp + '</div>' + _feedhtml + _codeshtml + '</div>\n' + _script)
 open(_BW + 'block-built.html', 'w').write(block)
 print('block-built.html', len(block), 'bytes;', block.count('<article'), 'articles;', {k: _n(k) for k in _items}, len(_brands), 'brands in the filter')
 # Nov 30 (Tiffany 12:37pm: "how do you not know what version is published and when it was last updated?"): the live /brand-watch page sat on

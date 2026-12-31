@@ -9,3 +9,9 @@ Tiffany Dec 31 1:55am (her idea) + 2:00am ("I don't really have time for the moc
 - Main's two changes to her idea, told to her 1:57am: not tuned to rank for "oh my mahjong discount code" (the code page keeps that job); Oh My Mahjong listed once.
 - GOOGLE: the live page swaps this block in by script; what Google reads without script is the PASTED copy (page-block-loader.html). Paste it after the first publish. ONE indexing request, by the indexing task, her yes Dec 31 2:01am.
 - TAKE IT DOWN: set _FEED_BRANDS = [] in scripts/site_brand_watch.py and build.
+
+## Partner brand codes, short list (LIVE Thu Dec 31 2026; Tiffany 2:07am)
+Her words: the code image "the same way that we show it on the discount code page ... to live below the product feeds", then "relisting the codes by name with each brand and what the exact discount code is under that image ... an abbreviated version"; the page becomes "a hybrid": latest products from all partner brands + discount codes. Not replacing /mahjong-discount-codes in the nav.
+- Under the feed: h2 "Mahjong discount codes for every partner brand", the hub's partner graphic, then one line per brand: brand name (links to OUR code page for that brand) + the hub's own vetted line, word for word ("10% off with MAHJMATCH (excludes racks)").
+- Data: config/brand-watch-codes.json, written by scripts/watch/brand_watch_codes.py from the LIVE hub's ItemList. RUN IT when a partner is added or removed or terms change (onboarding step). Never: Yellow Mountain, a brand with no code yet, a typed code beside Tigre de Tartan.
+- Image: _CODES_IMG in scripts/site_brand_watch.py = the hub's graphic (Partner Brands Dec 9 2026). When the hub graphic is replaced, change it there.
