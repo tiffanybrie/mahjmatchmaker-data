@@ -10,3 +10,5 @@ Rules: memory areas/coupon-sites. Reply address hello@crestwoodcabinetco.com, ne
 | TenereTeam, CouponBirds, HotDeals/Coupert, Knoji, CouponFollow | none found for ohmymahjong.com in two searches | - | - | no Oh My Mahjong page seen; look again in her signed-out Google checks |
 
 Submitted tonight: 0. Needs her: 2 (Wethrift email, DiscountReactor form). Not read: Dealspotr.
+
+HER RULE Dec 31 2:56am: only coupon sites Google has used as a source for the OMM code in our signed-out checks, first (TenereTeam, SimplyCodes, others in docs/google/tiffany-checks); DiscountReactor DROPPED. More teacher directories come before more coupon sites. Wethrift email can go from the adorenstudio@ Gmail with From = hello@crestwoodcabinetco.com.
