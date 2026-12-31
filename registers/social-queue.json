@@ -166,6 +166,15 @@
    "hq": "posts/2026-12-31-first-year-in-matches",
    "status": "PULLED by Tiffany Dec 30 8:22pm (do not post)",
    "her_review": "REJECTED"
+  },
+  {
+   "piece": "First Year in Matches reel",
+   "kind": "reel",
+   "file": "assets/social/first-year-v2/first-year-in-matches-reel.mp4",
+   "onHQ": false,
+   "result": "PASS",
+   "checkedAt": "2026-12-31T03:20:00Z",
+   "fails": []
   }
  ]
 }

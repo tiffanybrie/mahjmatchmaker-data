@@ -75,7 +75,15 @@ def build(slug):
     else:
         by0, by1 = rows.min(), rows.max()
         if by1 - by0 > 70: return None, [f'{slug}: pink area {by1 - by0}px tall, more than the bar: refusing (would touch our name)']
-        cols = np.where(pink[by0:by1 + 1].sum(0) > (by1 - by0) * .6)[0]; bx = (cols.min(), by0, cols.max(), by1)
+        on = pink[by0:by1 + 1].sum(0) > (by1 - by0) * .35; xl = xr = 540
+        # only the bar itself, grown out from the centre (Dec 30 2026: Juniper has a pink flower tile beside the panel at the same height;
+        # it was taken for part of the bar and the frame's bottom right corner was painted over)
+        while xl > 150 and on[max(xl - 26, 0):xl].any(): xl -= 1
+        while xr < 930 and on[xr + 1:xr + 27].any(): xr += 1
+        while not on[xl]: xl += 1
+        while not on[xr]: xr -= 1
+        bx = (int(xl), by0, int(xr), by1)
+        if not 250 < bx[2] - bx[0] < 420: return None, [f'{slug}: the pink bar reads {bx[2] - bx[0]}px wide, not the 380px bar: refusing']
         pc = tuple(int(v) for v in np.median(a[by0 - 6:by0 - 2, bx[0] - 60:bx[0] - 20].reshape(-1, 3), 0))
         # same template on every cover: the panel ends 14 px under the bar; the pill is one fixed size, centred
         py1 = by1 + 14

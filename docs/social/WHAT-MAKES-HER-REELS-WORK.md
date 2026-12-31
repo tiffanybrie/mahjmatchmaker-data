@@ -13,14 +13,8 @@ Watched at 2 frames a second plus cut detection: pinned launch reel (fym-pinned-
 
 Why the rejected version failed: app clips lifted from another reel with no story, a typed wordmark, facts on empty cards, new branding only in the corners.
 
-# FIRST YEAR IN MATCHES v2: storyboard (opening frame sent to her; reel NOT built until she says yes to the frame)
-1. Album covers swing in as a rainbow arch, "Our first year in matches." (= the cover)
-2. The arch closes into a full wall of covers in rainbow order.
-3. Find Your Mat-ch lockup FROM THE FILE (assets/brand/fym-lockup), then a white phone comes in.
-4. Phone stays still while whole tables change on it: real Table view picks recorded from the live app (scripts/social/firstyear_v2/shots.py). No wheel or rainbow beside a match (brand suite section 5).
-5. One set followed through: tap your tiles, swipe mats, heart one, racks on the table.
-6. My collection: add what you own, see it on your table.
-7. The match card from step 5, then the shop list with the code.
-8. End card: approved layout and motion, new branding.
+# FIRST YEAR IN MATCHES: as built Dec 30 (the FYM-tutorial storyboard was rejected; this is the recap)
+Arch of covers + code -> a few tile sets -> cover flip into the 51-album wall -> 2,000+ matches -> 45+ brands + code -> 15 blog articles -> Find Your Mat-ch launch, table view, add what you own, account -> holidays -> full tally -> App Store, late January 2027 -> end card.
+End card rows run at the Christmas reel's measured speed (150, 172, 195, 217, 240, 262 px a second) with 46 partner logos (Tigre de Tartan and Yellow Mountain left out by rule). Source: scripts/social/firstyear_v2/recap/. Pinned second through January.
 Live app read Dec 30 (first picks in Table view): Goldie, Vivara, Esme, Astor and Liberty are marked retired, so do not use Sunset, Taylor, Palm Royale, Glitterville, Emerald, Lola or Nantucket first picks. Usable: Amara, Solara, Limoncello, Jade, Oasis, Juniper, Osler, Preppy Soiree, Gemma, Sadie Jane, Lagoon, Jasmine (recheck stock on build day).
 Builder notes: make.py and still.py use paths under /home/claude/w; the site must be reachable for shots.py.
