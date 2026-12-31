@@ -58,3 +58,5 @@ Every row is OPEN (Claude can do it), BLOCKED (one named unblocker) or SCHEDULED
 
 - SAMPLE SENT 2:40am, WAITING ON HER YES (HQ vip partner-card-2026-12-31): partner code graphic is soft on both /mahjong-discount-codes and /brand-watch (source is 1080x1350). Rebuild at 2160x2700 from logo files on the brand suite; ONE sample to her on HQ with a Yes; on yes it replaces the hub graphic and Brand Watch follows by itself.
 - OPEN (Dec 31 2:38am): partner checklist gaps. Bloomjong newsletter sign-up (Main, mahjmatchmaker@); Mahj Pit newsletter; I Love Mahj link route; Instagram follow/favorite for 12 brands = BLOCKED on Instagram sign-in in Chrome (her code to the number ending 9589). Add the card line to the onboarding Google Doc.
+- BLOCKED (Dec 31 2:55am): coupon sites (docs/google/COUPON-SITES.md). Unblocker = Tiffany: Wethrift email from hello@crestwoodcabinetco.com (draft ready in chat), DiscountReactor form (CAPTCHA). Main: read Dealspotr.
+- WAITING ON HER: Sloperama note, with or without the phone line in the signature.
