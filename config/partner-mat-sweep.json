@@ -1,7 +1,7 @@
 {
  "_about": "Partner store mat sweep (Tiffany Oct 27 2:21am: \"This is going to get very old, me chasing down mats\"). Written by builder/partner_mat_sweep.py; read by builder/fym_gate.py [100].",
- "swept_at": "2026-12-31T02:22:49+00:00",
- "fym_ref": "/tmp/fymauto/build/index.html",
+ "swept_at": "2026-12-31T19:57:46+00:00",
+ "fym_ref": "live.json 1.25.56 site-app/fym-v125-56",
  "stores": {
   "ohmymahjong.com": {
    "brand": "Oh My Mahjong",
@@ -1794,11 +1794,6 @@
     ]
    ],
    "missing": [
-    [
-     "2026-12-30T18:24:36-06:00",
-     "Red, White, & Blues Collection The Beach Buzz Mahjong Mat",
-     "red-white-blues-collection-mahjong-mat-copy"
-    ],
     [
      "2026-12-29T20:30:37-06:00",
      "Red, White, & Blues Collection Mahjong Mat",
@@ -6462,7 +6457,7 @@
   },
   "wrenmats.com": {
    "brand": "Wren Mats",
-   "status": "error (not a Shopify store / no products.json?): HTTP Error 429: Too Many Requests"
+   "status": "error (not a Shopify store / no products.json?): HTTP Error 404: Not Found"
   },
   "faitamainstudio.com": {
    "brand": "Fait à Main",

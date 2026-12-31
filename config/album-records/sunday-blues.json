@@ -15,7 +15,8 @@
   "Rebuild on the Album Playbook (Nov 8). Her Oct 29 swipe yeses (56 cards, assets/cards/sunday-blues) are kept as yeses (A YES IS A YES); the 31 post-swipe mats become New finds.",
   "Tile-side racks: one pair on every card. Mat-side racks: rotate, max 6 cards per rack.",
   "Held for Sunday's ~Thanksgiving restock (config/release-calendar.json sunday-blues-rerelease); launch kit built before go-live (CLAUDE.md ALBUM LAUNCH = ANNOUNCED).",
-  "Dec 31 2026 album-format pass (Claude): Holy Mahj (Tigre de Tartan, retired) and Vanderbilt (OMM, retired Nov 11) moved from her yeses to Left out by the retired rule; 54 swipe yeses remain. Re-rendered at 2x from brand full-size photos: Linen Blossom, Deco Dragon (Indigo), Deco (was 'Deco Neoprene'), The Polo Club, MCM Geo Bloom Blue (racks and code band unchanged from her Oct 29 cards). Mahjong Row & Co. mats stay (Midnight Garden, Marigold, Spring Awakening Warm Honey)."
+  "Dec 31 2026 album-format pass (Claude): Holy Mahj (Tigre de Tartan, retired) and Vanderbilt (OMM, retired Nov 11) moved from her yeses to Left out by the retired rule; 54 swipe yeses remain. Re-rendered at 2x from brand full-size photos: Linen Blossom, Deco Dragon (Indigo), Deco (was 'Deco Neoprene'), The Polo Club, MCM Geo Bloom Blue (racks and code band unchanged from her Oct 29 cards). Mahjong Row & Co. mats stay (Midnight Garden, Marigold, Spring Awakening Warm Honey).",
+  "Dec 31 2026: catalog check found 48 store mats not in the app (47 Let's Be Besties, 1 Fait a Main); their photos would not download (403), so NOT looked at for this album. Most are custom/with-instructions versions; blue names to look at: Porcelain Garden, Ocean Jewel, Ocean Florals. Tile set is SOLD OUT at sundaymahjong.com (read Dec 31 3pm ET)."
  ],
  "spec": "scripts/albumcard/specs/sunday-blues_nov21.json",
  "leftout": {
@@ -215,9 +216,10 @@
  "pool": {
   "size": 1574,
   "sources": [
-   "config/fym-mats-snapshot.json (Find Your Mat-ch catalog, live build)"
+   "config/fym-mats-snapshot.json (Find Your Mat-ch catalog, live build)",
+   "New since the last FYM build: ShopMy (every collection, incl. her Amazon pins) + partner-store sweep"
   ],
-  "pulled_at": "2026-11-21T18:17:12-05:00",
+  "pulled_at": "2026-12-31T14:55:28-05:00",
   "shortlist": 155,
   "pulled_by": "scripts/albumreview/pull.py",
   "no_photo": 0,
@@ -225,7 +227,8 @@
    "GOLD",
    "HONEY GOLD"
   ],
-  "size_fym": 1574
+  "size_fym": 1574,
+  "new_candidates": []
  },
  "colorcard_img": "assets/colorcards/sunday-blues/00-sunday-blues-mahjong-tiles-color-guide-mobile.jpg",
  "her_picks_ok": [
@@ -254,5 +257,125 @@
   "new_finds": [],
   "misses_added": [],
   "note": "Light search Dec 31 2026. Mahjong by SI's mats are still sold at Target (so Gatsby and Highland Heritage Plaid stay, though mahjongco.com no longer lists them). No new partner mat to bring in."
- }
+ },
+ "catalog_checked": {
+  "at": "2026-12-31T14:55:28-05:00",
+  "shopmy_new": 0,
+  "partner_new": 48,
+  "added": [],
+  "problems": [
+   "Let's Be Besties | Prism Petals with Simple Middle Mahjong Mat: HTTP Error 403: Forbidden",
+   "Let's Be Besties | Ripple Effect MPress Art • Design • Craft Artist Mahjong Mat: HTTP Error 403: Forbidden",
+   "Let's Be Besties | The Big Easy Lillian Claire Designs Artist Mahjong Mat: HTTP Error 403: Forbidden",
+   "Let's Be Besties | Party of Two Lillian Claire Designs Artist Mahjong Mat: HTTP Error 403: Forbidden",
+   "Let's Be Besties | Birthday Cake MPress Art • Design • Craft Artist Mahjong Mat: HTTP Error 403: Forbidden",
+   "Let's Be Besties | Eiffel Tower La Vie Wanda Viola Artist Mahjong Mat: HTTP Error 403: Forbidden",
+   "Let's Be Besties | Mardi Gras Wanda Viola Artist Mahjong Mat: HTTP Error 403: Forbidden",
+   "Let's Be Besties | Red, White & Rolled MPress Art • Design • Craft Artist Mahjong Mat: HTTP Error 403: Forbidden",
+   "Let's Be Besties | Heart of Bling MPress Art • Design • Craft Artist Mahjong Mat: HTTP Error 403: Forbidden",
+   "Let's Be Besties | Sunshine in Full Bloom MPress Art • Design • Craft Artist Mahjong Mat: HTTP Error 403: Forbidden",
+   "Let's Be Besties | Tulip Temptation MPress Art • Design • Craft Artist Mahjong Mat: HTTP Error 403: Forbidden",
+   "Let's Be Besties | Painted Plumes Mahjong Mat: HTTP Error 403: Forbidden",
+   "Let's Be Besties | Joyful Dragon Wanda Viola Artist Mahjong Mat: HTTP Error 403: Forbidden",
+   "Let's Be Besties | Wandering Egypt (Limited Edition) Wanda Viola Artist Mahjong Mat: HTTP Error 403: Forbidden",
+   "Let's Be Besties | Nordic Feathered Paper with Instructions Mahjong Mat: HTTP Error 403: Forbidden",
+   "Let's Be Besties | Fall Flowers Mahjong Mat: HTTP Error 403: Forbidden",
+   "Let's Be Besties | Tobacco Leaves with Spanish Instructions Mahjong Mat: HTTP Error 403: Forbidden",
+   "Let's Be Besties | Day of the Dead with Spanish Instructions Mahjong Mat: HTTP Error 403: Forbidden",
+   "Let's Be Besties | Fall Pop Garden with Instructions Mahjong Mat: HTTP Error 403: Forbidden",
+   "Let's Be Besties | A Few of My Favorite Things Custom Mahjong Mat: HTTP Error 403: Forbidden",
+   "Let's Be Besties | Safari Garden with Instructions Mahjong Mat: HTTP Error 403: Forbidden",
+   "Let's Be Besties | Fall Flowers with Instructions Mahjong Mat: HTTP Error 403: Forbidden",
+   "Let's Be Besties | Tropical Travels Monogram Mahjong Mat: HTTP Error 403: Forbidden",
+   "Let's Be Besties | Tobacco Leaves with Instructions Mahjong Mat: HTTP Error 403: Forbidden",
+   "Let's Be Besties | Amalfi Fish with Instructions Mahjong Mat: HTTP Error 403: Forbidden",
+   "Let's Be Besties | Year of the Horse OHBoN Studios Artist Mahjong Mat: HTTP Error 403: Forbidden",
+   "Let's Be Besties | Sage Mosaic Custom Mahjong Mat: HTTP Error 403: Forbidden",
+   "Let's Be Besties | Orange Splatter Star OHBoN Studios Artist Mahjong Mat: HTTP Error 403: Forbidden",
+   "Let's Be Besties | Porcelain Garden with Instructions OHBoN Studios Artist Mahjong Mat: HTTP Error 403: Forbidden",
+   "Let's Be Besties | Ocean Jewel with Instructions OHBoN Studios Artist Mahjong Mat: HTTP Error 403: Forbidden",
+   "Let's Be Besties | Pink Trellis with Instructions OHBoN Studios Artist Mahjong Mat: HTTP Error 403: Forbidden",
+   "Let's Be Besties | Monogram Custom Mahjong Mat: HTTP Error 403: Forbidden",
+   "Let's Be Besties | Year of the Horse Medallion OHBoN Studios Artist Mahjong Mat: HTTP Error 403: Forbidden",
+   "Let's Be Besties | Triple Crown with Instructions OHBoN Studios Artist Mahjong Mat: HTTP Error 403: Forbidden",
+   "Let's Be Besties | Golfing OHBoN Studios Artist Mahjong Mat: HTTP Error 403: Forbidden",
+   "Let's Be Besties | London Calling with Instructions Mahjong Mat: HTTP Error 403: Forbidden",
+   "Let's Be Besties | Tobacco Leaves Mahjong Mat: HTTP Error 403: Forbidden",
+   "Let's Be Besties | College Custom Mahjong Mat: HTTP Error 403: Forbidden",
+   "Let's Be Besties | Tripoley Game Mat – 31.5\" Square: HTTP Error 403: Forbidden",
+   "Let's Be Besties | Custom Mahjong Mat: HTTP Error 403: Forbidden",
+   "Let's Be Besties | Canasta Game Mat Tabletop: HTTP Error 403: Forbidden",
+   "Let's Be Besties | Canasta Suits Game Mat: HTTP Error 403: Forbidden",
+   "Let's Be Besties | Champagne Toast with Instructions Mahjong Mat: HTTP Error 403: Forbidden",
+   "Let's Be Besties | Floral Monogram Custom Mahjong Mat: HTTP Error 403: Forbidden",
+   "Let's Be Besties | Pet Plays with Instructions Custom Mahjong Mat: HTTP Error 403: Forbidden",
+   "Let's Be Besties | Ocean Florals with Instructions Mahjong Mat: HTTP Error 403: Forbidden",
+   "Let's Be Besties | Pet Plays Custom Mahjong Mat: HTTP Error 403: Forbidden",
+   "Fait à Main | White Couch Design x Tigre de Tartán Mahjong Mat — Artwork by Luisa Rangel de Alba: HTTP Error 403: Forbidden"
+  ],
+  "reports": [
+   "config/shopmy-crosscheck-dec31.json",
+   "config/partner-mat-sweep.json"
+  ],
+  "partner_swept_at": "2026-12-31T19:57:46+00:00"
+ },
+ "faces": {
+  "dir": "assets/tiles/faces/sunday-blues/clean/",
+  "source": "Cut from Sunday Mahjong listing photos 1 and 3. Only faces with no Sunday watermark over them; nothing retouched. Her clean photos or Sunday's would be better: the crane, turtle joker and fan winds are all behind a watermark. Dec 31 2026.",
+  "groups": [
+   {
+    "title": "Dragon + flower",
+    "items": [
+     {
+      "key": "dragon-red",
+      "label": "Red dragon"
+     },
+     {
+      "key": "flower-lotus",
+      "label": "Lotus flower"
+     }
+    ]
+   },
+   {
+    "title": "Suits",
+    "items": [
+     {
+      "key": "dot-1",
+      "label": "1 Dot"
+     },
+     {
+      "key": "crak-8",
+      "label": "8 Crak"
+     },
+     {
+      "key": "bam-5",
+      "label": "5 Bam"
+     }
+    ]
+   }
+  ],
+  "picks": [
+   {
+    "key": "dragon-red",
+    "why": "The most detailed face in the set."
+   },
+   {
+    "key": "flower-lotus",
+    "why": "Every blue in the set on one tile."
+   },
+   {
+    "key": "dot-1",
+    "why": "The mid blue, big and simple."
+   },
+   {
+    "key": "bam-5",
+    "why": "The sky blue."
+   },
+   {
+    "key": "crak-8",
+    "why": "Navy brushwork on ivory with the gold frame."
+   }
+  ]
+ },
+ "fym_slug": "sunday-mahjong-sunday-blues"
 }
