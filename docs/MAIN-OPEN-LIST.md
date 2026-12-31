@@ -27,10 +27,12 @@ Every row is OPEN (Claude can do it), BLOCKED (one named unblocker) or SCHEDULED
 - Debbie (Maven): her reply; then ask which coupon is tied to the account.
 
 ## HERS TO DECIDE, not urgent (put on HQ as plans with a Yes, never asked in chat twice)
-- Miss Darling round 2. Bam Bird (3) + Splash (1) order amounts. Add Peace Love to the tortoise invites? Buy Bam Bird pushers?
+- Miss Darling round 2. Bam Bird (3) + Splash (1) order amounts. (DROPPED by Tiffany Dec 30 11:20pm: Peace Love tortoise invite question (no Peace Love tortoise rack in our records; their rack on file is Oak); Bam Bird pushers (she will not buy until Bam Bird answers the gifting ask).)
 - Read-only check of which top brands have a W-9 on file + total all 2026 from PayPal (offered 10:43pm, no answer; she says OMM's is uploaded).
 - Brewtifully bookmark in her Chrome "affiliate logins" folder (Claude cannot reach Chrome's bookmarks).
 
 ## Added Dec 30 11:04pm: on HQ as plans with a Yes (needs)
 - gmail-reply-signature-2026-12-30: turn on 'Insert signature before quoted text in replies'.
 - google-alarm-to-google-tab-2026-12-30: change the Google check task so alarms go to the Google tab, not the red box.
+
+## Dec 30 11:20pm (Tiffany): DROP MAHJ PIT from the tortoise guide ('It's one less thing'). The invite had already gone to help@mahjpit.co at 11:00pm and cannot be unsent: NO follow-up, no nudge, not counted toward the 16; if they reply offering racks, put it to her on HQ as a plan with a Yes, do not accept on her behalf.
