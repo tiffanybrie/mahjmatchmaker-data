@@ -34,6 +34,14 @@
 Her words (Nov 4 2:24pm): "every dollar that we've tracked in the money tab is either just not been paid out yet, or this is
 how much of it has been paid out, this is where it went... nobody just doesn't pay... when should we expect to get paid?"
 
+## DECEMBER MONEY STAYS WHOLE (Tiffany Dec 31 2026 11:33-11:35am, standing)
+Her words: "I don't want to move out any December money ... I'd rather you be conservative. I just want to make sure I'm not spending December's money yet ... until you tell me, okay, now you're using December's money, and keep my balance for how much of December's money I've cut into."
+- Every payout pass and every PayPal read works out: DECEMBER LANDED (every PayPal payment dated Dec 1 on, minus its sep/oct/nov parts; anything not split to a month counts as December) and the PAYPAL BALANCE (pending card charges counted as gone). BUFFER = balance - December landed.
+- BUFFER > 0: say "safe to move: $<buffer>" and "December money used: $0". Never round the buffer up.
+- BUFFER <= 0: tell her THE SAME DAY, first line, "you are now using December's money", and keep a running line "December money used so far: $<-buffer>" on the Payout Tracker and in each money report until it is back to 0.
+- Same rule rolls forward each month (January money once January payouts start landing).
+- Dec 31 11:35am: balance about $1,497 (worked from the Dec 28 read $3,824.10 + $1,179.81 in - $3,175.00 transfer - $304.82 new spending - $26.88 pending; NOT read from PayPal), December landed $1,140.21, buffer about $357, December money used $0.
+
 ## Rules she set
 - Payouts are CASH, almost always PayPal (a handful may be Venmo). The ONLY store-credit brand is Maison Mahj.
   Any other payout as store credit / gift card = flag (Nov 3: Peace Love Mahjong $402.88 as GoAffPro Store Gift Card;

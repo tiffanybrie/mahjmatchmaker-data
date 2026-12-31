@@ -784,3 +784,6 @@ Entered by Main in HQ money/2026-12-30 (v10): Bam Bird 4 orders $109.43; day $74
 
 ## MAIN -> SALES CHECK, Dec 31 2026 10:30am ET: payouts written by Main on Tiffany's direct ask (replaces item 1 of the 9:00am note)
 Do NOT write these again: payments.csv now has Mahj Mood 717.75 (12/31), Bam! Let's 272.70 (12/30), Middle & Main 77.63 (12/30), Virora 80.73 (12/29); moves.csv has the Dec 29 Byline transfer 3,175.00; paypal-ledger-2026-12-31.csv has Dec 28-31 outflows. Yours on Monday: charge the Dec 28-31 spending ($454.82 posted, Burger King $26.88 pending) to a month and redo the December borrow line; refresh months.csv; Virora still_owed (591.28) is from the Dec 28 sales figure.
+
+## MAIN -> SALES CHECK, Dec 31 2026 11:40am ET: NEW STANDING RULE, read docs/PAYOUT-RECONCILE.md "DECEMBER MONEY STAYS WHOLE"
+Every PayPal read and payout pass computes buffer = PayPal balance - December money landed, and tells her the same day it goes to 0 or below ("you are now using December's money", with the running amount). Please add a "December money: landed / used / safe to move" line to the Payout Tracker at Monday's pass, and read the real PayPal balance (Main's $1,497 is worked, not read). Receipt = a line back here.
