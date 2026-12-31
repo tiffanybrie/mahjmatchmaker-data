@@ -17,3 +17,11 @@ Found so far (1:35am search):
 - StyleBlueprint "Your Ultimate Louisville Mahjong Guide" (styleblueprint.com/everyday/louisville-mahjong-classes-and-events/, by Lennie Omalza): a note asking to be added
 - Done by her: Teach Mahjong profile. OMM website locator: Instagram only.
 Her other idea: build our own teacher directory. Main's advice: ONE real directory on mahjmatchmaker.com (teachers link to their listing = real links); never separate sites built to link to her (that is a link network). Risk to weigh: Oh My Mahjong sells directory listings at $29.99/mo.
+
+## Certificate on the lessons page (LIVE Thu Dec 31 2026 1:54am ET; her yes 1:46am "you can add the certificate there. Make sure you use alt images to our benefit")
+/private-mahjong-lessons: ONE new Code block in the first section, under the form. Nothing else on the page changed.
+- Image: assets/instructor/tiffany-emery-certified-mahji-mentor-oh-my-mahjong-instructor-certificate.jpg (jsDelivr, pinned @bd1b08e5), 1320x1035.
+- Alt: "Certified Mahji Mentor certificate from Oh My Mahjong awarded to Tiffany Emery, certified Oh My Mahjong instructor teaching private mahjong lessons in Louisville, Kentucky, signed by Megan Trottier"
+- Caption: "Certified Mahji Mentor by Oh My Mahjong"
+- EDITOR NOTE (Fluid Engine): block drags and arrow keys did NOT work through the Chrome tools; the block sits where Squarespace dropped it (left, 4 columns) and is centred by its own CSS: `.fe-block:has(#mm-cert){grid-column:10 / 18 !important}` at 768px and up; rows grow to fit. First attempt was discarded with Exit Without Saving after key presses landed outside the editor (nothing saved). Always confirm the editor has focus before Backspace.
+- Not requested for indexing yet: goes on the indexing task's waiting list (not a code page).
