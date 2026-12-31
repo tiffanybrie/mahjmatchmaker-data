@@ -4,12 +4,11 @@ Updated 2026-12-29T18:40 from brand sites, the Sunday release schedule, brand In
 
 **Rule (Tiffany, Oct 21):** save restock content for the buying window. Don't spend a set's content before you can buy it; post 1-2 weeks before a dated restock so people pick their mat and have the code ready when it drops.
 
-## Next 8 weeks (Dec 30 - Feb 24)
+## Next 8 weeks (Dec 31 - Feb 25)
 
 | Post window | Brand | Product | Drop date / window | Album | Affiliate | What to post |
 |---|---|---|---|---|---|---|
 | 2026-11-03 | Noli June | FA LA LADIES winter collection: 4 mats (Marlene, Shirley, Ruth, Rochelle; $215) + 4 tablecloths + 4 dice dishes | 2026-11-03 06:00 | no | yes | Partner (Shopify Collabs, MAHJMATCH 10% off $100+). Noli emails creator links 5am CT Tue. Add the 4 mats to FYM/gallery when public (MATCH-INBOX). Swipe book the day listings go public (check config/swipe-books.json first). Sweater Weather $197 -> $215 Tue. |
-| 2026-12-26 to 2026-12-30 | Noli June | Sweater Weather + FA LA LADIES collections (mats, tablecloths, dice dishes) go to the Winter Archive | 2026-12-31 | no | yes | Optional last-chance story with MAHJMATCH Dec 26-30; mats only. Never a feed post. |
 | 2026-12-27 | Bam! Let's Mahjong | Social Butterfly Bright tiles (5 colors) + Flutter and Bloom mat | 15% pre-order savings end Dec 31 (email Dec 27 'Last Chance'); expected arrival mid-Jan 2027 or sooner | no | no | No album; hold until public. |
 | 2026-12-27 | Sweet Jojo Mahjong | 24-hour tile set price drops, a different set each day (affiliate email); stacks with code MAHJMATCH | 2026-12-27 | no | yes | Brand Watch carries it. No feed post. |
 | 2027-01-01 | Bam Bird Boutique | January restocks (Classic Teal & Lavender, East Meets West Tortoise; MCM Navy restocked Dec 27; Classic Travel = travel, skip) + NEW tile collection + NEW table game | January 2027, no date | no | yes | HOLD. Tease only when Bam Bird dates the restock (email/IG). Restock window only: no content now. |

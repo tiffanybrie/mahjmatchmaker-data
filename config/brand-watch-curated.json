@@ -531,19 +531,13 @@
    "date": "2027-01-01",
    "day": "Fri 1/1",
    "time": "Fri 1/1, time not given",
-   "what": "Anders Ruff says its first drop of 2027 arrives Fri 1/1 (no name yet). Their Travel Bams & Bubbly Getaway Tile Set ($595, suitcase-style travel set) is already listed on the store but can't be ordered yet.",
-   "buy": "https://shop.andersruff.com/products/travel-bams-bubbly-getaway-tile-set",
-   "url": "https://shop.andersruff.com/products/travel-bams-bubbly-getaway-tile-set",
-   "img": "https://cdn.shopify.com/s/files/1/0593/2200/7719/files/bams_bubbly_mahjong_travel_set.jpg?v=1798679964",
-   "source": "brand email Thu 12/31 + store",
+   "what": "Anders Ruff says its first drop of 2027 arrives Fri 1/1 (no name yet).",
+   "buy": "https://shop.andersruff.com/collections/bams-and-bubbly-mahjong",
+   "url": "https://shop.andersruff.com/collections/bams-and-bubbly-mahjong",
+   "source": "brand email Thu 12/31",
    "source_kind": "email",
    "added_by": "partner watch Thu 12/31 9:23am",
-   "new_proof": {
-    "kind": "store",
-    "dates": {
-     "travel-bams-bubbly-getaway-tile-set": "2026-12-30"
-    }
-   }
+   "img": "https://cdn.shopify.com/s/files/1/0593/2200/7719/files/bams_bubbly_mahjong_travel_set.jpg?v=1798679964"
   },
   {
    "date": "",
@@ -1542,7 +1536,7 @@
    "brand": "Bam Bird Boutique",
    "tag": "tiles",
    "new": true,
-   "what": "The Funky Collection tile set is coming in January: pinks, limes, corals and periwinkle, with striped zebra jokers. Coordinating mats and racks are coming too. No exact date yet.",
+   "what": "The Funky Collection tile set is coming in January: pinks, limes, corals and periwinkle, with striped zebra jokers. Tiles come with Coral or Iris backs, and a coordinating mat is coming too. The release date is not final yet.",
    "date": null,
    "day": null,
    "time": "January, no exact date yet",
@@ -1555,10 +1549,77 @@
     "kind": "post",
     "link": "https://www.instagram.com/p/DhjNRQTH_0b/"
    },
-   "added_by": "partner watch Tue 12/29 6:23pm"
+   "added_by": "partner watch Tue 12/29 6:23pm",
+   "found_update": "2026-12-31T13:35"
   }
  ],
  "just_dropped": [
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-31T13:35",
+   "date": "2026-12-31",
+   "day": "Thu 12/31",
+   "time": "Out now",
+   "brand": "Anders Ruff",
+   "tag": "tiles",
+   "new": true,
+   "what": "The Travel Bams & Bubbly Getaway Tile Set ($595, suitcase-style travel set) is out now, along with a travel-size Bams & Bubbly mat.",
+   "buy": "https://shop.andersruff.com/products/travel-bams-bubbly-getaway-tile-set",
+   "url": "https://shop.andersruff.com/products/travel-bams-bubbly-getaway-tile-set",
+   "img": "https://cdn.shopify.com/s/files/1/0593/2200/7719/files/bams_bubbly_mahjong_travel_set.jpg?v=1798679964",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "partner watch Thu 12/31 1:23pm",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "travel-bams-bubbly-getaway-tile-set": "2026-12-30"
+    }
+   },
+   "history": [
+    {
+     "found": "2026-12-31T09:50",
+     "what": "Listed on their store but could not be ordered yet; Anders Ruff said its first drop of 2027 arrives Fri 1/1."
+    }
+   ]
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-31T13:35",
+   "date": "2026-12-31",
+   "day": "Thu 12/31",
+   "time": "In stock now",
+   "brand": "Anders Ruff",
+   "tag": "mat",
+   "restock": true,
+   "what": "The Brownstone Bloom mat is back in stock.",
+   "buy": "https://shop.andersruff.com/products/brownstone-bloom-mahjong-mat",
+   "url": "https://shop.andersruff.com/products/brownstone-bloom-mahjong-mat",
+   "img": "https://cdn.shopify.com/s/files/1/0593/2200/7719/files/brownstone-bloom-mat_5d0e78a6-4944-49c7-add6-448d6f7a0b0e.jpg?v=1786563522",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "partner watch Thu 12/31 1:23pm"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-31T13:35",
+   "date": "2026-12-31",
+   "day": "Thu 12/31",
+   "time": "In stock now",
+   "brand": "Middle & Main Mahjong",
+   "tag": "tiles",
+   "restock": true,
+   "what": "The Rosewood Rummy Tiles are back in stock.",
+   "buy": "https://www.middleandmainmahjong.com/products/rummy-tiles-mahogany-sage",
+   "url": "https://www.middleandmainmahjong.com/products/rummy-tiles-mahogany-sage",
+   "img": "https://cdn.shopify.com/s/files/1/0662/4316/6361/files/DSC_1900-2.jpg?v=1788135766",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "partner watch Thu 12/31 1:23pm"
+  },
   {
    "partner": true,
    "urgency": "NOW",
@@ -11291,7 +11352,7 @@
    "url": "https://themahjonghouse.com/collections/the-classic-collection"
   }
  ],
- "updated": "2026-12-31T09:50",
+ "updated": "2026-12-31T13:35",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",

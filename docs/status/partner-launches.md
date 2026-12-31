@@ -1,67 +1,24 @@
-# Partner launches & restocks (2026-12-31 14:24 UTC)
+# Partner launches & restocks (2026-12-31 18:24 UTC)
 
-## Since last run: 57 to act on
-- **NEW** Anders Ruff · Travel Bams & Bubbly™️ Getaway Tile Set (travel tiles) · https://shop.andersruff.com/products/travel-bams-bubbly-getaway-tile-set
-- **NEW** Anders Ruff · Travel Bams & Bubbly™️ Mahjong Mat (travel mat) · https://shop.andersruff.com/products/travel-size-bams-bubbly™️-mahjong-mat
-- **NEW** Anders Ruff · Travel Press for Mahjong Mat (travel mat) · https://shop.andersruff.com/products/travel-size-press-for-mahjong-mat
-- **RESTOCK** Anders Ruff · Bam Birds & The Bees Mahjong Tile Set (tiles) · Default Title · https://shop.andersruff.com/products/bam-bird-the-bees-mahjong-tile-set
-- **PREORDER** Anders Ruff · Bam Birds & The Bees Mahjong Tile Set (tiles) · https://shop.andersruff.com/products/bam-bird-the-bees-mahjong-tile-set
-- **RESTOCK** Anders Ruff · Harbor House Mahjong Tile Set (tiles) · Default Title · https://shop.andersruff.com/products/mahjong-tile-set-template-copy
-- **PREORDER** Anders Ruff · Harbor House Mahjong Tile Set (tiles) · https://shop.andersruff.com/products/mahjong-tile-set-template-copy
-- **RESTOCK** Bam Bird Boutique · Wooden Mahjong Rack & Pusher Set (rack) · Walnut, Indigo, Olive Green · https://www.bambirdboutique.com/products/wooden-mahjong-rack-pusher-set
-- **NEW** Bird & Bamboo · Imperfect DOUBLE Wood Stained Mahjong Racks & Pushers with Rack Bag (rack) · https://birdandbamboo.com/products/imperfect-double-wood-stained-mahjong-racks-pushers-with-rack-bag
-- **NEW** Bird & Bamboo · "Imperfect" Wood Stained Mahjong Rack & Pusher Set w/ Rack Bag (rack) · https://birdandbamboo.com/products/imperfect-wood-stained-mahjong-rack-pusher-set-w-rack-bag
-- **NEW VARIANT** Britt Mills · Charcoal Blooms Leatherette Mahjong Mat (mat) · Leatherette / Travel Size - 19.5"x19.5", Leatherette / 31.5"x31.5" · https://brittmillsdesign.com/products/charcoal-blooms-leatherette-mahjong-mat
-- **NEW VARIANT** Britt Mills · Everly Leatherette Mahjong Mat (mat) · Leatherette / Travel Size - 19.5"x19.5", Leatherette / 31.5"x31.5" · https://brittmillsdesign.com/products/everly-leatherette-mahjong-mat
-- **NEW VARIANT** Britt Mills · Grace Leatherette Mahjong Mat (mat) · Leatherette / Travel Size - 19.5"x19.5", Leatherette / 31.5"x31.5" · https://brittmillsdesign.com/products/grace-leatherette-mahjong-mat
-- **NEW VARIANT** Britt Mills · Plumage II Leatherette Mahjong Mat (mat) · Leatherette / Travel Size - 19.5"x19.5", Leatherette / 31.5"x31.5" · https://brittmillsdesign.com/products/plumage-ii-leatherette-mahjong-mat
-- **NEW VARIANT** Britt Mills · Grayson Leatherette Mahjong Mat (mat) · Leatherette / Travel Size - 19.5"x19.5", Leatherette / 31.5"x31.5" · https://brittmillsdesign.com/products/grayson-leatherette-mahjong-mat
-- **NEW VARIANT** Britt Mills · Plumage Leatherette Mahjong Mat (mat) · Leatherette / Travel Size - 19.5"x19.5", Leatherette / 31.5"x31.5" · https://brittmillsdesign.com/products/plumage-leatherette-mahjong-mat
-- **NEW VARIANT** Britt Mills · Mallard Manor Leatherette Mahjong Mat (mat) · Leatherette / Travel Size - 19.5"x19.5", Leatherette / 31.5"x31.5" · https://brittmillsdesign.com/products/mallard-manor-leatherette-mahjong-mat
-- **NEW VARIANT** Britt Mills · Isla Leatherette Mahjong Mat (mat) · Leatherette / Travel Size - 19.5"x19.5", Leatherette / 31.5"x31.5" · https://brittmillsdesign.com/products/isla-leatherette-mahjong-mat
-- **NEW VARIANT** Britt Mills · Calista Leatherette Mahjong Mat (mat) · Leatherette / Travel Size - 19.5"x19.5", Leatherette / 31.5"x31.5" · https://brittmillsdesign.com/products/calista-leatherette-mahjong-mat
-- **NEW VARIANT** Britt Mills · Colorful Chinoiserie Leatherette Mahjong Mat (mat) · Leatherette / Travel Size - 19.5"x19.5", Leatherette / 31.5"x31.5" · https://brittmillsdesign.com/products/colorful-chinoiserie-leatherette-mahjong-mat
-- **NEW VARIANT** Britt Mills · Daphne Leatherette Mahjong Mat (mat) · Leatherette / Travel Size - 19.5"x19.5", Leatherette / 31.5"x31.5" · https://brittmillsdesign.com/products/daphne-leatherette-mahjong-mat
-- **NEW VARIANT** Britt Mills · Aria Leatherette Mahjong Mat (mat) · Leatherette / Travel Size - 19.5"x19.5", Leatherette / 31.5"x31.5" · https://brittmillsdesign.com/products/aria-leatherette-mahjong-mat
-- **NEW VARIANT** Britt Mills · Bella Leatherette Mahjong Mat (mat) · Leatherette / Travel Size - 19.5"x19.5", Leatherette / 31.5"x31.5" · https://brittmillsdesign.com/products/bella-leatherette-mahjong-mat
-- **NEW VARIANT** Britt Mills · Crimson Harvest Leatherette Mahjong Mat (mat) · Leatherette / Travel Size - 19.5"x19.5", Leatherette / 31.5"x31.5" · https://brittmillsdesign.com/products/crimson-harvest-leatherette-mahjong-mat
-- **NEW VARIANT** Britt Mills · House Print Leatherette Mahjong Mat (mat) · Leatherette / Travel Size - 19.5"x19.5", Leatherette / 31.5"x31.5" · https://brittmillsdesign.com/products/house-print-leatherette-mahjong-mat
-- **NEW VARIANT** Britt Mills · Emerald Mirage Leatherette Mahjong Mat (mat) · Leatherette / Travel Size - 19.5"x19.5", Leatherette / 31.5"x31.5" · https://brittmillsdesign.com/products/in-the-jungle-leatherette-mahjong-mat
-- **NEW VARIANT** Britt Mills · Peacock Garden Leatherette Mahjong Mat (mat) · Leatherette / Travel Size - 19.5"x19.5", Leatherette / 31.5"x31.5" · https://brittmillsdesign.com/products/peacock-garden-leatherette-mahjong-mat
-- **NEW VARIANT** Britt Mills · Rosalie Leatherette Mahjong Mat (mat) · Leatherette / Travel Size - 19.5"x19.5", Leatherette / 31.5"x31.5" · https://brittmillsdesign.com/products/rosalie-leatherette-mahjong-mat
-- **NEW VARIANT** Britt Mills · Mia Leatherette Mahjong Mat (mat) · Leatherette / Travel Size - 19.5"x19.5", Leatherette / 31.5"x31.5" · https://brittmillsdesign.com/products/mia-leatherette-mahjong-mat
-- **NEW VARIANT** Britt Mills · Willow Leatherette Mahjong Mat (mat) · Leatherette / Travel Size - 19.5"x19.5", Leatherette / 31.5"x31.5" · https://brittmillsdesign.com/products/willow-leatherette-mahjong-mat
-- **NEW VARIANT** Britt Mills · Merrywood Leatherette Mahjong Mat (mat) · Leatherette / Travel Size - 19.5"x19.5", Leatherette / 31.5"x31.5" · https://brittmillsdesign.com/products/merrywood-leatherette-mahjong-mat
-- **NEW VARIANT** Britt Mills · Haven Leatherette Mahjong Mat (mat) · Leatherette / Travel Size - 19.5"x19.5", Leatherette / 31.5"x31.5" · https://brittmillsdesign.com/products/haven-leatherette-mahjong-mat
-- **NEW VARIANT** Britt Mills · Huntley Leatherette Mahjong Mat (mat) · Leatherette / Travel Size - 19.5"x19.5", Leatherette / 31.5"x31.5" · https://brittmillsdesign.com/products/huntley-leatherette-mahjong-mat
-- **NEW VARIANT** Britt Mills · Dabney Leatherette Mahjong Mat (mat) · Leatherette / Travel Size - 19.5"x19.5", Leatherette / 31.5"x31.5" · https://brittmillsdesign.com/products/dabney-leatherette-mahjong-mat
-- **NEW VARIANT** Britt Mills · Novella Leatherette Mahjong Mat (mat) · Leatherette / Travel Size - 19.5"x19.5", Leatherette / 31.5"x31.5" · https://brittmillsdesign.com/products/novella-leatherette-mahjong-mat
-- **NEW VARIANT** Britt Mills · Enchanted Leatherette Mahjong Mat (mat) · Leatherette / Travel Size - 19.5"x19.5", Leatherette / 31.5"x31.5" · https://brittmillsdesign.com/products/enchanted-leatherette-mahjong-mat
-- **NEW VARIANT** Britt Mills · Revelry Leatherette Mahjong Mat (mat) · Leatherette / Travel Size - 19.5"x19.5", Leatherette / 31.5"x31.5" · https://brittmillsdesign.com/products/revelry-leatherette-mahjong-mat
-- **NEW VARIANT** Britt Mills · SOIRÉE Leatherette Mahjong Mat (mat) · Leatherette / Travel Size - 19.5"x19.5", Leatherette / 31.5"x31.5" · https://brittmillsdesign.com/products/soiree-leatherette-mahjong-mat
-- **NEW VARIANT** Britt Mills · Winter Berry Leatherette Mahjong Mat (mat) · Leatherette / Travel Size - 19.5"x19.5", Leatherette / 31.5"x31.5" · https://brittmillsdesign.com/products/winter-berry-leatherette-mahjong-mat
-- **NEW VARIANT** Britt Mills · Legacy Leatherette Mahjong Mat (mat) · Leatherette / Travel Size - 19.5"x19.5", Leatherette / 31.5"x31.5" · https://brittmillsdesign.com/products/legacy-leatherette-mahjong-mat
-- **NEW VARIANT** Britt Mills · Walk in the Park Leatherette Mahjong Mat (mat) · Leatherette / Travel Size - 19.5"x19.5", Leatherette / 31.5"x31.5" · https://brittmillsdesign.com/products/walk-in-the-park-leatherette-mahjong-mat
-- **NEW VARIANT** Britt Mills · Quinn Leatherette Mahjong Mat (mat) · Leatherette / Travel Size - 19.5"x19.5", Leatherette / 31.5"x31.5" · https://brittmillsdesign.com/products/quinn-leatherette-mahjong-mat
-- **NEW VARIANT** Britt Mills · Savannah Leatherette Mahjong Mat (mat) · Leatherette / Travel Size - 19.5"x19.5", Leatherette / 31.5"x31.5" · https://brittmillsdesign.com/products/savannah-leatherette-mahjong-mat
-- **NEW VARIANT** Britt Mills · Nutcracker Leatherette Mahjong Mat (mat) · Leatherette / Travel Size - 19.5"x19.5", Leatherette / 31.5"x31.5" · https://brittmillsdesign.com/products/nutcracker-leatherette-mahjong-mat
-- **NEW VARIANT** Britt Mills · Eden Leatherette Mahjong Mat (mat) · Leatherette / Travel Size - 19.5"x19.5", Leatherette / 31.5"x31.5" · https://brittmillsdesign.com/products/eden-leatherette-mahjong-mat
-- **NEW** Mac + Miller Mahjong · Red, White, & Blues Collection The Beach Buzz Mahjong Mat (mat) · https://www.macandmillermahjong.com/products/red-white-blues-collection-mahjong-mat-copy
-- **RESTOCK** Mac + Miller Mahjong · Red, White, & Blues Collection Mahjong Mat (mat) · Default Title · https://www.macandmillermahjong.com/products/perfectly-imperfect-collection-discounted-red-white-blues-collection-mahjong-mat-copy
-- **NEW** Mahj Mood · Velvet White Travel Rack Bag (rack) · https://mahjmood.com/products/velvet-travel-rack-bag
-- **NEW VARIANT** Virora Mahjong · Charmille mahjong tiles (tiles) · Pearl Pink · https://www.viroramahjong.com/products/charmille-mahjong-tiles
-- **RESTOCK** Virora Mahjong · Sylvaria Mahjong Tiles (tiles) · Sylvaria - Yellow-Green 4 Layers · https://www.viroramahjong.com/products/sylvaria
-- **NEW** Let's Be Besties · Prism Petals with Simple Middle Mahjong Mat (mat) · https://letsbebesties.com/products/prism-petals-with-simple-middle-mahjong-mat
-- **NEW** Splash of Color · Pink Zebra Pring 20 Inch Extended Mahjong Rack Set of 4  Scalloped Magnetic Tile Pusher (rack) · https://splashofcolorco.com/products/pink-zebra-pring-20-inch-extended-mahjong-rack-set-of-4-scalloped-magnetic-tile-pusher
-- **NEW** Splash of Color · Vintage Pink Cane Posh Pearls And Paws Dog Themed Engraved Mahjong Tiles (tiles) · https://splashofcolorco.com/products/vintage-pink-cane-posh-pearls-and-paws-dog-themed-engraved-mahjong-tiles
-- **NEW** Mahjong by SI · Mahjong by SI™ Lemon Drop Delight Mahjong Mat (mat) · https://www.mahjongbysi.com/products/lemon-drop-delight-mahjong-mat
-- **NEW VARIANT** Brewtifully · Premium Leatherette Mahjong Mat, Full Size: Spring, ReBloom & More (33.5", Matching Pouch) (mat) · 33.5" x 33.5" / Spring - Turquoise · https://shop.brewtifully.com/products/premium-leatherette-mahjong-mat-spring-rebloom-more
-- **NEW** Spools · Travel Mahjong Tiles - Texas (travel tiles) · https://spools.com/products/travel-mahjong-tiles-texas
-- **NEW** Spools · Travel Mahjong Tiles - Groovy (travel tiles) · https://spools.com/products/travel-mahjong-tiles-groovy
+## Since last run: 10 to act on
+- **RESTOCK** Anders Ruff · Travel Bams & Bubbly™️ Getaway Tile Set (travel tiles) · Default Title · https://shop.andersruff.com/products/travel-bams-bubbly-getaway-tile-set
+- **RESTOCK** Anders Ruff · Brownstone Bloom Mahjong Mat (mat) · Default Title · https://shop.andersruff.com/products/brownstone-bloom-mahjong-mat
+- **RESTOCK** Mahj Mood · Velvet Rack Bags: Mahj Mood X Larasmahjongedit COLLAB (rack) · White · https://mahjmood.com/products/velvet-rack-bags-mahj-mood-x-larasmahjongedit-collab
+- **RESTOCK** Middle & Main Mahjong · Rosewood Rummy Tiles (tiles) · Default Title · https://www.middleandmainmahjong.com/products/rummy-tiles-mahogany-sage
+- **NEW** Splash of Color · The Leisurely Leopard Monkey Business Custom Round Mahjong Mat (mat) · https://splashofcolorco.com/products/the-leisurely-leopard-monkey-business-custom-round-mahjong-mat
+- **NEW** Splash of Color · Edgar Allan Poe Stained Glass Round Mahjong Mat | 42-Inch (mat) · https://splashofcolorco.com/products/edgar-allen-poe-stained-glass-custom-round-mahjong-mat
+- **NEW** Splash of Color · Pink Vintage Cane 20' Extended Mahjong Rack Set of 4  Scalloped Magnetic Tile Pusher (rack) · https://splashofcolorco.com/products/pink-vintage-cane-20-extended-mahjong-rack-set-of-4-scalloped-magnetic-tile-pusher
+- **NEW** Splash of Color · The Leisurely Leopard Monkey Business Sleek Mahjong Mat (mat) · https://splashofcolorco.com/products/the-leisurely-leopard-monkey-business-sleek-mahjong-mat
+- **NEW VARIANT** Brewtifully · Premium Leatherette Mahjong Mat, Full Size: Holiday & Seasonal Designs (33.5", Matching Pouch) (mat) · 33.5" x 33.5" / Strawberry Summer Season on Green · https://shop.brewtifully.com/products/premium-leatherette-mahjong-mat-holiday-seasonal
+- **NEW VARIANT** Brewtifully · Premium Leatherette Mahjong Mat, Full Size: Everyday Designs (33.5", Matching Pouch) (mat) · 33.5" x 33.5" / Chinoiserie - Midnight, 33.5" x 33.5" / Chinoiserie - Deep Forest, 33.5" x 33.5" / Chinoiserie - Majestic Purple, 33.5" x 33.5" / Stitched Heron - Gold, 33.5" x 33.5" / Stitched Heron - Rust · https://shop.brewtifully.com/products/premium-leatherette-mahjong-mat-everyday
 
 ## Created/published in the last 7 days (tiles, mats, racks)
+- 2026-12-31 · Splash of Color · The Leisurely Leopard Monkey Business Custom Round Mahjong Mat (mat) · available · https://splashofcolorco.com/products/the-leisurely-leopard-monkey-business-custom-round-mahjong-mat
+- 2026-12-31 · Splash of Color · Edgar Allan Poe Stained Glass Round Mahjong Mat | 42-Inch (mat) · available · https://splashofcolorco.com/products/edgar-allen-poe-stained-glass-custom-round-mahjong-mat
+- 2026-12-31 · Splash of Color · Pink Vintage Cane 20' Extended Mahjong Rack Set of 4  Scalloped Magnetic Tile Pusher (rack) · available · https://splashofcolorco.com/products/pink-vintage-cane-20-extended-mahjong-rack-set-of-4-scalloped-magnetic-tile-pusher
+- 2026-12-31 · Splash of Color · The Leisurely Leopard Monkey Business Sleek Mahjong Mat (mat) · available · https://splashofcolorco.com/products/the-leisurely-leopard-monkey-business-sleek-mahjong-mat
 - 2026-12-31 · Splash of Color · Pink Zebra Pring 20 Inch Extended Mahjong Rack Set of 4  Scalloped Magnetic Tile Pusher (rack) · available · https://splashofcolorco.com/products/pink-zebra-pring-20-inch-extended-mahjong-rack-set-of-4-scalloped-magnetic-tile-pusher
-- 2026-12-30 · Anders Ruff · Travel Bams & Bubbly™️ Getaway Tile Set (travel tiles) · NOT available · https://shop.andersruff.com/products/travel-bams-bubbly-getaway-tile-set
+- 2026-12-30 · Anders Ruff · Travel Bams & Bubbly™️ Getaway Tile Set (travel tiles) · available · https://shop.andersruff.com/products/travel-bams-bubbly-getaway-tile-set
 - 2026-12-30 · Anders Ruff · Travel Bams & Bubbly™️ Mahjong Mat (travel mat) · available · PREORDER/COMING SOON · https://shop.andersruff.com/products/travel-size-bams-bubbly™️-mahjong-mat
 - 2026-12-30 · Anders Ruff · Travel Press for Mahjong Mat (travel mat) · available · https://shop.andersruff.com/products/travel-size-press-for-mahjong-mat
 - 2026-12-30 · Bird & Bamboo · Imperfect DOUBLE Wood Stained Mahjong Racks & Pushers with Rack Bag (rack) · available · https://birdandbamboo.com/products/imperfect-double-wood-stained-mahjong-racks-pushers-with-rack-bag
@@ -156,7 +113,6 @@
 - 2026-12-24 · Let's Be Besties · Liquid Jewels with Simple Middle Mahjong Mat (mat) · available · https://letsbebesties.com/products/liquid-jewels-with-simple-middle-mahjong-mat
 - 2026-12-24 · Let's Be Besties · Liquid Jewels Mahjong Mat (mat) · available · https://letsbebesties.com/products/liquid-jewels-mahjong-mat
 - 2026-12-24 · Let's Be Besties · Tri-Color Cavalier King Charles Spaniel Wanda Viola Artist Mahjong Mat (mat) · available · https://letsbebesties.com/products/tri-color-cavalier-king-charles-spaniel-wanda-viola-artist-mahjong-mat
-- 2026-12-24 · Splash of Color · Pink Opal Paws And Pearls Dog Lover Engraved Mahjong Tiles  4 Layer (tiles) · available · https://splashofcolorco.com/products/pink-opal-paws-and-pearls-dog-lover-engraved-mahjong-tiles-4-layer
 
 ## Stores
 - amahjline.com: ok 37 products
@@ -184,7 +140,7 @@
 - shop.andersruff.com: ok 206 products
 - shop.brewtifully.com: ok 570 products
 - soireeallday.co: not checkable (not Shopify or blocked)
-- splashofcolorco.com: ok 2255 products
+- splashofcolorco.com: ok 2263 products
 - spools.com: ok 105 products
 - sundaymahjong.com: ok 88 products
 - sweetjojomahjong.com: ok 114 products
