@@ -118,7 +118,13 @@ OK.append(f'G {len(imgs)} image(s): white ground, picture clear of the headline,
 faces = [f for f in imgs if os.path.basename(f) in man.get('grid_faces', [])] or [f for f in imgs if 'cover' in os.path.basename(f).lower()]
 if not (E_ and E_.get('code_applies') is False) and not man.get('no_code_on_face'):
     for f in faces:
-        t = ocr_text(Image.open(f).convert('RGB'))
+        _im = Image.open(f).convert('RGB'); t = ocr_text(_im)
+        if 'MAHJMATCH' not in t.upper().replace(' ', ''):   # busy cover (album wheel): read the middle of the card on its own, then its bands
+            _w, _h = _im.size
+            for _k in range(20, 90, 2):   # one-block reading (psm 6) of a thin band at a time; still has to read the word itself
+                _c = _im.crop((int(_w*.2), int(_h*_k/100), int(_w*.8), int(_h*(_k+7)/100))).convert('L'); _bb = io.BytesIO(); _c.save(_bb, 'PNG')
+                t += ' ' + (subprocess.run([OCR, 'stdin', 'stdout', '--psm', '6'], input=_bb.getvalue(), capture_output=True).stdout.decode('utf-8', 'replace') if OCR else '')
+                if 'MAHJMATCH' in t.upper().replace(' ', ''): break
         if 'MAHJMATCH' not in t.upper().replace(' ', ''): F.append(f'H {os.path.relpath(f, D)}: this picture shows on the profile grid and does not show the code MAHJMATCH (cover, highlight post first image and profile carousel first image all carry "<Brand> discount code: MAHJMATCH")')
     OK.append(f'H {len(faces)} grid-facing image(s) read for the code')
 OK.append(f'C/E {len(imgs)} image(s) checked against old cover/card styles, {len(retired)} retired files and OCR')
@@ -142,6 +148,11 @@ for f in reels:
             look(Image.open(io.BytesIO(raw)).convert('RGB'), f'{r} @{t:.1f}s', frame=True); n += 1
         t += 1.0
     OK.append(f'A/C/E {r}: {n} frames checked')
+# I: headlines carry no full stop (Tiffany Dec 30 2026); preflight.json "source": repo path(s) of the page the piece is rendered from
+for src in ([man['source']] if isinstance(man.get('source'), str) else man.get('source', [])):
+    hp = subprocess.run(['python3', os.path.join(ROOT, 'scripts/checks/headline_punctuation.py'), os.path.join(ROOT, src)], capture_output=True, text=True, cwd=ROOT)
+    if hp.returncode: F += ['I ' + l for l in (hp.stdout.splitlines() or [hp.stderr.strip()[-160:]])]
+    else: OK.append(f'I {src}: no full stop on a headline')
 caps = [os.path.join(D, man['caption'])] if man.get('caption') else [f for f in fs if re.search(r'caption[^/]*\.txt$', f, re.I)]
 VOICE = ['she', 'her', 'date', 'dating', 'dates', 'flirt', 'single', 'relationship', 'crush', 'swipe', 'heart', 'commit', 'love',
          'hard to get', 'set her up', 'match her', 'playing', 'wink', '😉', '😂', '💕', '💘', 'sorry', 'complicated', 'exclusive', 'chemistry', 'soulmate']

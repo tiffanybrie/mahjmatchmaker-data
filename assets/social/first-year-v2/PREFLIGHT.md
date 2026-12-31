@@ -1,8 +1,8 @@
 # Pre-flight: assets/social/first-year-v2
 
 Result: PASS
-Checked: 2026-12-31T03:09:49Z by scripts/checks/social_preflight.py
-Files digest: 62c41dfbe62f2aab31bf4f99a3262e30939929cbd3d5f1a41fe4c72348e38186
+Checked: 2026-12-31T03:52:06Z by scripts/checks/social_preflight.py
+Files digest: 7f8ffc118d79e6e432a91b1d76f57194b84f82546a4c438970bf525cee37784d
 Files: 4 (1 images, 1 reels)
 
 HQ Social writers: run `social_preflight.py --verify <folder>` and refuse the folder unless it prints PASS.
@@ -12,6 +12,7 @@ HQ Social writers: run `social_preflight.py --verify <folder>` and refuse the fo
 - G 1 image(s): white ground, picture clear of the headline, no dead band
 - H 1 grid-facing image(s) read for the code
 - C/E 1 image(s) checked against old cover/card styles, 0 retired files and OCR
-- F first-year-in-matches-reel.mp4: every frame read, no stutter, flash, edge streaks; end card held | JUMP (look at these): 28 sudden leap(s) inside motion: 6.77s, 6.90s, 7.03s, 7.17s, 7.27s, 7.53s, 7.67s, 7.77s, 7.90s, 8.03s, 8.13s, 8.27s
-- A/C/E first-year-in-matches-reel.mp4: 51 frames checked
+- F first-year-in-matches-reel.mp4: every frame read, no stutter, flash, edge streaks; end card held | JUMP (look at these): 9 sudden leap(s) inside motion: 26.23s, 26.27s, 26.30s, 26.33s, 26.37s, 27.90s, 27.93s, 27.97s, 30.97s
+- A/C/E first-year-in-matches-reel.mp4: 56 frames checked
+- I scripts/social/firstyear_v2/recap/reel.html: no full stop on a headline
 - D caption.txt: 4 voice markers (heart, love, playing, swipe)

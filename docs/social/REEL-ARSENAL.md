@@ -36,6 +36,7 @@ Each is a full template library: reel, carousel, stories and middle post. A full
 
 ## C. Depth / catalog
 | C1 | Edge-to-edge walls of mats, tile sets and covers with count boxes | holiday intro v5 | APPROVED |
+| C3 | The album WHEEL: every album in colour order on the 12 spectrum colours, turning round a white hub with a 12-colour ring; words and code sit still in the hub | scripts/social/firstyear_v2/recap/reel.html (function wheel) | APPROVED Dec 30 10:27pm ("Yes. I like that. I think that's fun"); ring added at her ask |
 | C2 | "We've been busy matching" boom-boom flashes of albums | assets/reels/intro/weve-been-busy-matching-v4.mp4 | Her catalog-depth favourite |
 
 ## D. Openers / identity
@@ -49,6 +50,8 @@ Each is a full template library: reel, carousel, stories and middle post. A full
 "Master Reels - Mahj Matchmaker" (DAG5uqyPb6U, 48 pages), "MM Template" 1-32, "Lagoon Reel" (DAG-Tcny6qE), "REEL SAFE ZONE" overlay (DAHajMsH4AY). Read these with the Canva tools and pull components from them.
 
 ## Text and type
+NO FULL STOP ON A HEADLINE, on any graphic, cover or reel (Tiffany Dec 30 10:27pm, "permanently correct"). An exclamation point is fine. No comma in "Happy New Year Matchmakers!". Gate: scripts/checks/headline_punctuation.py, run by social_preflight.py on preflight.json "source".
+A page with a counter needs time after the count: people watch the number first. Cards on it are big, hand-picked (short, readable names, no plain mats) and move slowly, about 45 px a second (same message).
 Headlines sit on the background in the brand type (see B5), never a plain title floating above a small card. Copy says "match mock-up cards".
 
 ## G. THE GATE AND THE BUILD RULES (Tiffany Dec 30 2026 1:54pm: "build the components library ... turn and burn")
