@@ -21,3 +21,8 @@ Generated 2026-12-10 17:12Z. Beaumont is row 1. `yes/no` = read from the live si
 | Sunday Blues |  | no | no | exempt (no brand page) | no | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
 | House Tigers, Oyster |  | no | no | exempt (no brand page) | no | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
 | Year of the Goat |  | no | no | exempt (no brand page) | no | no | no | ? | yes | yes | yes | yes | no | no | no | ? | ? | ? | no | ? | no |
+| Charmille | February pinks (ready week of 2027-01-18) | no | ? | exempt (no brand page) | no | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
+| Funky Collection | 2027-01-15 (ready by) | no | ? | exempt (no brand page) | no | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
+| Happy Hour (navy) | 2027-01-13 (hard date, Peace Love launch) | no | ? | exempt (no brand page) | no | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
+| Mod French Blue | 2027-01-04 (promised before Happy Hour) | no | ? | exempt (no brand page) | no | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
+| Playing for Keeps | February pinks, first (ready week of 2027-01-18) | no | ? | exempt (no brand page) | no | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
