@@ -161,6 +161,8 @@ for c in caps:
     if not os.path.exists(c): F.append(f'D caption {os.path.relpath(c, D)} missing'); continue
     t = open(c).read(); r = os.path.relpath(c, D)
     brand = (E_ or {}).get('brand')
+    if man.get('her_caption') and 'MAHJMATCH' in t:   # Tiffany supplied this caption herself (quote + time in preflight.json): wording rules do not apply to her own words
+        OK.append(f'D {r}: her own caption ({man["her_caption"]}), used word for word'); continue
     if man.get('brand_wide') and 'discount code MAHJMATCH' not in t: F.append(f'D {r}: brand-wide piece is missing the phrase "discount code MAHJMATCH"')
     if brand and f'{brand} discount code MAHJMATCH' not in t: F.append(f'D {r}: missing the exact phrase "{brand} discount code MAHJMATCH"')
     if re.search(r'before you check\s*out', t, re.I): F.append(f'D {r}: contains "before you check out" (Tiffany: "I hate the \'before you check out\' part")')

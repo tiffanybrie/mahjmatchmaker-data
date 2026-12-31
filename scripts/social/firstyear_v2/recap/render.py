@@ -10,7 +10,7 @@ hero=['nantucket','papaya-spritz','tortoise','sunday-tile-set','limoncello','jad
 oo=[k for k in o if k!='cypress-forest']; oo=oo[2:]+oo[:1]
 rest=[k for k in oo if k not in hero]; soft=['pearlescent','talulah','luminaire','palm-royale','birdie','taylor','year-of-the-goat','heritage-2-0','la-fete','sadie-jane','willow','moonlight','coquette']
 mid=[k for k in rest if k not in soft]; idx={round(i*len(mid)/18)%len(mid) for i in range(18)}; m1=[mid[i] for i in sorted(idx)]; out=sorted([k for k in rest if k not in m1],key=oo.index)
-h=h.replace('__M1__',json.dumps(m1)).replace('__OUT__',json.dumps(out)).replace('__MATS__',MATS)
+h=h.replace('__M1__',json.dumps(m1)).replace('__OUT__',json.dumps(out)).replace('__MATS__',MATS).replace('__NW__',str(len([x for x in os.listdir(W+'a') if x.startswith('w-')])))
 open(W+'r.html','w').write(h)
 def go(times,out,scale=1,q=95):
     with sync_playwright() as p:
