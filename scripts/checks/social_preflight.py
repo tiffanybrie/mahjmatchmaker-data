@@ -148,6 +148,7 @@ for f in reels:
             look(Image.open(io.BytesIO(raw)).convert('RGB'), f'{r} @{t:.1f}s', frame=True); n += 1
         t += 1.0
     OK.append(f'A/C/E {r}: {n} frames checked')
+    if dur > 60 and not man.get('story_split_at'): F.append(f'A {r}: {dur:.0f}s is over the 60 s story limit: put story_split_at (a scene change before 60) in preflight.json and TELL HER when it is delivered')
     # Dec 31 2026: a Christmas reel passed with an end card whose words were hidden behind its own background. The end card has to say who we are.
     raw = subprocess.run(['ffmpeg', '-v', 'error', '-ss', str(max(0, dur - 1.2)), '-i', f, '-frames:v', '1', '-f', 'image2pipe', '-vcodec', 'png', '-'], capture_output=True).stdout
     ec = re.sub(r'[^A-Z]', '', ocr_text(Image.open(io.BytesIO(raw)).convert('RGB'), True).upper()) if raw else ''

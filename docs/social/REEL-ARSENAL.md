@@ -88,3 +88,5 @@ Headlines sit on the background in the brand type (see B5), never a plain title 
 
 RULES from her Dec 31 notes: never plug Year of the Goat as an example; spread examples over different partner brands (Oh My Mahjong, Bam Bird, Miss Mahjong, Anders Ruff, My Fair Mahjong first); after two scenes in the phone, leave the phone; zoom in on the button you name; words alone first, pictures after; the opening picture never returns near the end.
 Holiday reels run: `python3 scripts/social/christmas_v5/full.py <set>` (cap.py + cap2.py record the live app first).
+
+STORY LENGTH (Tiffany Dec 31 12:43pm: "I can't believe you didn't flag this"): one Instagram story plays 60 seconds at most. Any reel over 60 s is flagged WHEN IT IS DELIVERED, BEFORE she adds music, with the cut point named (a scene change before 0:60) so she exports both parts from Edits in one sitting. Default: keep reels under 60 s.
