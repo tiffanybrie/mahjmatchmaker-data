@@ -3,28 +3,6 @@
  "this_week": [
   {
    "partner": true,
-   "urgency": "NOW",
-   "found": "2026-12-30T13:45",
-   "date": "2026-12-30",
-   "day": "Wed 12/30",
-   "time": "5pm ET",
-   "brand": "Bird & Bamboo",
-   "tag": "racks",
-   "new": true,
-   "what": "New Imperfect Racks go on their site today at 5pm ET: stained wooden racks with a little more natural color variation, canvas rack bag included, already discounted (19, 20 and 21 inch; sets of 4 and double racks).",
-   "buy": "https://birdandbamboo.com/products/20-inch-wooden-mahjong-rack-pusher-set-w-rack-bag",
-   "url": "https://birdandbamboo.com/products/20-inch-wooden-mahjong-rack-pusher-set-w-rack-bag",
-   "source": "brand affiliate email Wed 12/30",
-   "source_kind": "email",
-   "source_link": "https://www.instagram.com/p/DhlPdZORL-j/",
-   "new_proof": {
-    "kind": "post",
-    "link": "https://www.instagram.com/p/DhlPdZORL-j/"
-   },
-   "img": "https://cdn.shopify.com/s/files/1/0668/7293/4552/files/Untitled_1080_x_1080_px_3.png?v=1765073074"
-  },
-  {
-   "partner": true,
    "urgency": "SOON",
    "found": "2026-12-30T09:35",
    "date": "2027-01-01",
@@ -42,7 +20,7 @@
     "kind": "post",
     "link": "https://www.instagram.com/p/DhjkT2VBfx7/"
    },
-   "img": "assets/launches/virora-charmille-teaser/charmille-reel-cover.jpg",
+   "img": "https://cdn.shopify.com/s/files/1/0734/6605/2791/files/20261230093734_1278_92_38ef7b2e-64d6-4961-b0c5-58a00a89c518.png?v=1798614434",
    "new": true,
    "history": [
     {
@@ -53,10 +31,36 @@
      "found": "2026-12-25T09:40",
      "what": "Virora teased a reveal: a surprise inside a pink gift box."
     }
-   ]
+   ],
+   "img_was": "assets/launches/virora-charmille-teaser/charmille-reel-cover.jpg",
+   "img_note": "Tiffany Dec 30 4:54pm: the reel-cover picture (a hand over tile backs) was wrong; use the product page's first photo of the tiles."
   }
  ],
  "coming_soon": [
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-31T09:50",
+   "brand": "Anders Ruff",
+   "tag": "tiles",
+   "new": true,
+   "date": "2027-01-01",
+   "day": "Fri 1/1",
+   "time": "Fri 1/1, time not given",
+   "what": "Anders Ruff says its first drop of 2027 arrives Fri 1/1 (no name yet). Their Travel Bams & Bubbly Getaway Tile Set ($595, suitcase-style travel set) is already listed on the store but can't be ordered yet.",
+   "buy": "https://shop.andersruff.com/products/travel-bams-bubbly-getaway-tile-set",
+   "url": "https://shop.andersruff.com/products/travel-bams-bubbly-getaway-tile-set",
+   "img": "https://cdn.shopify.com/s/files/1/0593/2200/7719/files/bams_bubbly_mahjong_travel_set.jpg?v=1798679964",
+   "source": "brand email Thu 12/31 + store",
+   "source_kind": "email",
+   "added_by": "partner watch Thu 12/31 9:23am",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "travel-bams-bubbly-getaway-tile-set": "2026-12-30"
+    }
+   }
+  },
   {
    "partner": true,
    "urgency": "LATER",
@@ -629,19 +633,19 @@
   {
    "partner": true,
    "urgency": "LATER",
-   "found": "2026-12-28T13:30",
+   "found": "2026-12-30T18:55",
    "date": "",
    "day": "",
-   "time": "February 2027, no exact date",
+   "time": "late January 2027, no exact date",
    "brand": "Mahj Mood",
    "new": true,
    "tag": "tiles",
-   "what": "Mahj Manor tiles are coming in February: coral and gold marble swirl faces, a take on classic faces. No exact date yet.",
+   "what": "Mahj Manor tiles arrive late January: coral pink and gold marble swirl faces, a take on classic faces. No exact date yet.",
    "buy": "https://mahjmood.com",
    "url": "https://mahjmood.com",
-   "source": "IG post Mon 12/28",
+   "source": "IG reel Wed 12/30",
    "source_kind": "social",
-   "source_link": "https://www.instagram.com/p/Dhf2Cw3xavH/",
+   "source_link": "https://www.instagram.com/reel/DhlwpwmMank/",
    "new_proof": {
     "kind": "post",
     "link": "https://www.instagram.com/p/Dhf2Cw3xavH/"
@@ -766,7 +770,8 @@
    "source_kind": "email",
    "new": true,
    "buy": "https://nolijune.com/collections/mahjong-mats",
-   "img": "https://cdn.shopify.com/s/files/1/1035/9898/1201/collections/soiree_main_2000.jpg?v=1784747495",
+   "noimg": true,
+   "noimg_why": "Tiffany Dec 31 1:45am: the photo was Noli June's Soiree Sue mat, not new; Aquarius designs are not shown yet",
    "new_proof": {
     "kind": "email",
     "ref": "brand email Sat 12/26"
@@ -815,57 +820,172 @@
     "link": "https://www.instagram.com/p/DhjNRQTH_0b/"
    },
    "added_by": "partner watch Tue 12/29 6:23pm"
-  },
+  }
+ ],
+ "just_dropped": [
   {
    "partner": true,
-   "urgency": "LATER",
-   "found": "2026-12-29T18:40",
+   "urgency": "NOW",
+   "found": "2026-12-31T09:50",
+   "date": "2026-12-31",
+   "day": "Thu 12/31",
+   "time": "Open for preorder now",
    "brand": "Anders Ruff",
    "tag": "tiles",
    "new": true,
-   "what": "The Harbor House tile set ($475) is listed on their store as of Tue 12/29 but can't be ordered yet. No date yet.",
-   "date": null,
-   "day": null,
-   "time": "No date yet",
-   "url": "https://shop.andersruff.com/products/mahjong-tile-set-template-copy",
-   "buy": "https://shop.andersruff.com/products/mahjong-tile-set-template-copy",
-   "source": "store",
-   "source_kind": "store",
-   "new_proof": {
-    "kind": "store",
-    "dates": {
-     "mahjong-tile-set-template-copy": "2026-12-29"
-    }
-   },
-   "added_by": "partner watch Tue 12/29 6:23pm",
-   "img": "https://cdn.shopify.com/s/files/1/0593/2200/7719/files/harbor_house_mahjong_tile_set_coastal_american_mahj_set_2.jpg?v=1796758341"
-  },
-  {
-   "partner": true,
-   "urgency": "LATER",
-   "found": "2026-12-29T18:40",
-   "brand": "Anders Ruff",
-   "tag": "tiles",
-   "new": true,
-   "what": "The Bam Birds & The Bees tile set ($475) is listed on their store as of Tue 12/29 but can't be ordered yet. No date yet.",
-   "date": null,
-   "day": null,
-   "time": "No date yet",
-   "url": "https://shop.andersruff.com/products/bam-bird-the-bees-mahjong-tile-set",
+   "what": "The Bam Birds & The Bees tile set ($475) is open for preorder now. Preorders ship around Feb 14.",
    "buy": "https://shop.andersruff.com/products/bam-bird-the-bees-mahjong-tile-set",
+   "url": "https://shop.andersruff.com/products/bam-bird-the-bees-mahjong-tile-set",
+   "img": "https://cdn.shopify.com/s/files/1/0593/2200/7719/files/54D4F483-0213-4CD4-B9B5-22CB63525600.jpg?v=1796476761",
    "source": "store",
    "source_kind": "store",
+   "added_by": "partner watch Thu 12/31 9:23am",
    "new_proof": {
     "kind": "store",
     "dates": {
      "bam-bird-the-bees-mahjong-tile-set": "2026-12-29"
     }
    },
-   "added_by": "partner watch Tue 12/29 6:23pm",
-   "img": "https://cdn.shopify.com/s/files/1/0593/2200/7719/files/54D4F483-0213-4CD4-B9B5-22CB63525600.jpg?v=1796476761"
-  }
- ],
- "just_dropped": [
+   "history": [
+    {
+     "found": "2026-12-29T18:40",
+     "what": "Listed on their store but could not be ordered yet."
+    }
+   ]
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-31T09:50",
+   "date": "2026-12-31",
+   "day": "Thu 12/31",
+   "time": "Open for preorder now",
+   "brand": "Anders Ruff",
+   "tag": "tiles",
+   "new": true,
+   "what": "The Harbor House tile set ($475) is open for preorder now. Preorders ship around Feb 14.",
+   "buy": "https://shop.andersruff.com/products/mahjong-tile-set-template-copy",
+   "url": "https://shop.andersruff.com/products/mahjong-tile-set-template-copy",
+   "img": "https://cdn.shopify.com/s/files/1/0593/2200/7719/files/harbor_house_mahjong_tile_set_coastal_american_mahj_set_2.jpg?v=1796758341",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "partner watch Thu 12/31 9:23am",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "mahjong-tile-set-template-copy": "2026-12-29"
+    }
+   },
+   "history": [
+    {
+     "found": "2026-12-29T18:40",
+     "what": "Listed on their store but could not be ordered yet."
+    }
+   ]
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-31T09:24",
+   "date": "2026-12-30",
+   "day": "Wed 12/30",
+   "time": "LIVE now",
+   "brand": "Spools",
+   "what": "New on their site: Travel Tiles - Groovy.",
+   "tag": "tiles",
+   "new": true,
+   "buy": "https://spools.com/products/travel-mahjong-tiles-groovy",
+   "url": "https://spools.com/products/travel-mahjong-tiles-groovy",
+   "img": "https://cdn.shopify.com/s/files/1/0635/1323/1443/files/Groovy-Studio-01-Faces.jpg?v=1798682497",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "brand_watch_autoadd (store read, no judgement step)",
+   "handles": [
+    "travel-mahjong-tiles-groovy"
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "travel-mahjong-tiles-groovy": "2026-12-30"
+    }
+   }
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-31T09:24",
+   "date": "2026-12-30",
+   "day": "Wed 12/30",
+   "time": "LIVE now",
+   "brand": "Mahjong by SI",
+   "what": "New on their site: Lemon Drop Delight Mat.",
+   "tag": "mat",
+   "new": true,
+   "buy": "https://www.mahjongbysi.com/products/lemon-drop-delight-mahjong-mat",
+   "url": "https://www.mahjongbysi.com/products/lemon-drop-delight-mahjong-mat",
+   "img": "https://cdn.shopify.com/s/files/1/0688/5182/6771/files/download_254bf84b-7b16-432b-b7ef-099665e2ae57.png?v=1798652301",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "brand_watch_autoadd (store read, no judgement step)",
+   "handles": [
+    "lemon-drop-delight-mahjong-mat"
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "lemon-drop-delight-mahjong-mat": "2026-12-30"
+    }
+   }
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-31T09:24",
+   "date": "2026-12-30",
+   "day": "Wed 12/30",
+   "time": "LIVE now",
+   "brand": "Mac + Miller Mahjong",
+   "what": "New on their site: Red, White, & Blues Collection The Beach Buzz Mat.",
+   "tag": "mat",
+   "new": true,
+   "buy": "https://www.macandmillermahjong.com/products/red-white-blues-collection-mahjong-mat-copy",
+   "url": "https://www.macandmillermahjong.com/products/red-white-blues-collection-mahjong-mat-copy",
+   "img": "https://cdn.shopify.com/s/files/1/0957/7991/4038/files/13._JPG_RWB_Plane_Thick_Square_1.jpg?v=1798598410",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "brand_watch_autoadd (store read, no judgement step)",
+   "handles": [
+    "red-white-blues-collection-mahjong-mat-copy"
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "red-white-blues-collection-mahjong-mat-copy": "2026-12-29"
+    }
+   }
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-30T13:45",
+   "date": "2026-12-30",
+   "day": "Wed 12/30",
+   "time": "Live now (since Wed 12/30 5pm ET)",
+   "brand": "Bird & Bamboo",
+   "tag": "racks",
+   "new": true,
+   "what": "New Imperfect Racks are on their site now: stained wooden racks with a little more natural color variation, canvas rack bag included, already discounted (19, 20 and 21 inch; sets of 4 and double racks).",
+   "buy": "https://birdandbamboo.com/products/20-inch-wooden-mahjong-rack-pusher-set-w-rack-bag",
+   "url": "https://birdandbamboo.com/products/20-inch-wooden-mahjong-rack-pusher-set-w-rack-bag",
+   "source": "brand affiliate email Wed 12/30",
+   "source_kind": "email",
+   "source_link": "https://www.instagram.com/p/DhlPdZORL-j/",
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/p/DhlPdZORL-j/"
+   },
+   "img": "https://cdn.shopify.com/s/files/1/0668/7293/4552/files/Untitled_1080_x_1080_px_3.png?v=1765073074"
+  },
   {
    "partner": true,
    "urgency": "NOW",
@@ -1529,77 +1649,6 @@
   {
    "partner": true,
    "urgency": "NOW",
-   "found": "2026-12-23T18:35",
-   "date": "2026-12-23",
-   "day": "Wed 12/23",
-   "time": "In stock now",
-   "brand": "Anders Ruff",
-   "tag": "mats",
-   "new": true,
-   "what": "The Bams & Barrels and Harbor House mats are back in stock ($96 each).",
-   "buy": "https://shop.andersruff.com/products/bams-barrels-mahjong-mat",
-   "url": "https://shop.andersruff.com/products/bams-barrels-mahjong-mat",
-   "source": "store",
-   "source_kind": "store"
-  },
-  {
-   "partner": true,
-   "urgency": "NOW",
-   "found": "2026-12-23T18:35",
-   "date": "2026-12-23",
-   "day": "Wed 12/23",
-   "time": "In stock now",
-   "brand": "Maison Mahj",
-   "tag": "tiles",
-   "new": true,
-   "what": "The La Vie en Mahj tile set ($595) and The Paris Mat, La Vie en Mahj Edition ($95) are back in stock in a limited return.",
-   "buy": "https://maisonmahj.com/products/la-vie-en-mahj-the-complete-paris-mahjong-tile-set",
-   "url": "https://maisonmahj.com/products/la-vie-en-mahj-the-complete-paris-mahjong-tile-set",
-   "source": "store",
-   "source_kind": "store"
-  },
-  {
-   "partner": true,
-   "urgency": "NOW",
-   "found": "2026-12-23T11:40",
-   "date": "2026-12-23",
-   "day": "Wed 12/23",
-   "time": "In stock now",
-   "brand": "Bird & Bamboo",
-   "tag": "racks",
-   "new": true,
-   "what": "A new Oxblood color is available now on the 20 inch wooden rack and pusher set with rack bag ($135 standard, $150 scalloped).",
-   "buy": "https://birdandbamboo.com/products/20-inch-wooden-mahjong-rack-pusher-set-w-rack-bag",
-   "url": "https://birdandbamboo.com/products/20-inch-wooden-mahjong-rack-pusher-set-w-rack-bag",
-   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/bird-and-bamboo-oxblood-rack/oxblood-rack-story.jpg",
-   "source": "IG story",
-   "source_kind": "social",
-   "new_proof": {
-    "kind": "story",
-    "link": "https://www.instagram.com/stories/bird_and_bamboo/",
-    "screenshot": "assets/launches/bird-and-bamboo-oxblood-rack/oxblood-rack-story.jpg"
-   }
-  },
-  {
-   "partner": true,
-   "urgency": "NOW",
-   "found": "2026-12-23T09:35",
-   "date": "2026-12-23",
-   "day": "Wed 12/23",
-   "time": "In stock now",
-   "brand": "Anders Ruff",
-   "tag": "mat",
-   "restock": true,
-   "source": "store",
-   "source_kind": "store",
-   "what": "Ten mats are back in stock: Butterflies & Blooms, Blushing Blooms, Limoncello Tile, Hamptons Hydrangea, Garden Hydrangea, A Mahjong Soirée, Moss Grove, Coastal Aqua Marble, and the Van Gogh Sunflowers & Irises and Rozen & Roses reversibles.",
-   "buy": "https://shop.andersruff.com/collections/mahjong-mats",
-   "url": "https://shop.andersruff.com/products/hamptons-hydrangea-mahjong-mat",
-   "img": "https://cdn.shopify.com/s/files/1/0593/2200/7719/files/Hamptons-Hydrangea-Mahjong-Mat.jpg?v=1785524560"
-  },
-  {
-   "partner": true,
-   "urgency": "NOW",
    "found": "2026-12-25T09:40",
    "date": "2026-12-25",
    "day": "Fri 12/25",
@@ -1622,6 +1671,45 @@
   }
  ],
  "sales": [
+  {
+   "brand": "Anders Ruff",
+   "partner": true,
+   "approved": true,
+   "tag": "sale",
+   "urgency": "NOW",
+   "found": "2026-12-31T09:50",
+   "date": "2026-12-31",
+   "day": "Thu 12/31",
+   "time": "Thu 12/31 and Fri 1/1, ends Fri 1/1 at 11:59pm ET",
+   "ends": "2027-01-01",
+   "what": "New Year sale: $20.27 off orders of $150 or more with their code ARDC2027, Dec 31 and Jan 1 only.",
+   "source": "brand email Thu 12/31 + IG reel",
+   "source_kind": "email",
+   "source_link": "https://www.instagram.com/reel/DhnZIbNM4F3/",
+   "buy": "https://shop.andersruff.com/",
+   "url": "https://shop.andersruff.com/",
+   "nocode": true,
+   "affiliate_terms": "Anders Ruff email Dec 31: their own code ARDC2027; stacking with MAHJMATCH not stated.",
+   "save_note": "Use their code ARDC2027 at checkout; shop through our link."
+  },
+  {
+   "brand": "Virora Mahjong",
+   "partner": true,
+   "approved": true,
+   "tag": "sale",
+   "urgency": "NOW",
+   "found": "2026-12-31T09:50",
+   "date": "2026-12-31",
+   "day": "Thu 12/31",
+   "time": "while supplies last; design retires around Jan 30",
+   "ends": "2027-01-30",
+   "what": "The Coralia mat is $39 in a year-end clearance, $35.10 with the extra 10% code. The design retires around Jan 30.",
+   "source": "brand affiliate email Thu 12/31",
+   "source_kind": "email",
+   "buy": "https://www.viroramahjong.com/products/coralia",
+   "url": "https://www.viroramahjong.com/products/coralia",
+   "affiliate_terms": "Virora email Dec 31: personalized affiliate code takes an additional 10% off the $39 clearance price."
+  },
   {
    "brand": "Bird & Bamboo",
    "partner": true,
@@ -1991,7 +2079,7 @@
    "url": "https://themahjonghouse.com/collections/the-classic-collection"
   }
  ],
- "updated": "2026-12-30T13:50",
+ "updated": "2026-12-31T09:50",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
@@ -2009,6 +2097,15 @@
  ],
  "_order_note": "`order` (Nov 22 2026) sorts brand cards inside a section, low first; items without it are 50 and keep the builder's usual order. Black Friday: 11-19 = MAHJMATCH works on top of the sale, 21-29 = not confirmed yet, 31-39 = the brand has no working MAHJMATCH code yet, 90 = the sale does not stack with MAHJMATCH (bottom). Give every new Black Friday item one of these.",
  "auto": [
+  {
+   "date": "2026-12-31",
+   "brand": "Oh My Mahjong",
+   "partner": true,
+   "kind": "collab",
+   "what": "2026, what a year…🥂 From dream collaborations and bestselling books to new ways to play and a community that continues to grow, this year has been one for the b",
+   "url": "https://www.instagram.com/p/DhnLaxfEX37/",
+   "src": "instagram"
+  },
   {
    "date": "2026-12-30",
    "brand": "Oh My Mahjong",
@@ -2035,6 +2132,51 @@
    "what": "Thank you for making our year sparkle! ✨ Your support means the world to us. Use code THANKYOU27 for 27% off now through 12/31 as a little thank-you from Betty ",
    "url": "https://www.instagram.com/reel/DhlL4RWSRRL/",
    "src": "instagram"
+  },
+  {
+   "date": "2026-12-30",
+   "brand": "Bam! Let's Mahjong",
+   "partner": true,
+   "kind": "sale",
+   "what": "A little birdie told us… 💕🐦\n\nHow adorable is our Bird Bam from our new Social Butterfly Collection?! With her fabulous feathers, vibrant colors and playful pers",
+   "url": "https://www.instagram.com/reel/DhlUG-YRxK9/",
+   "src": "instagram"
+  },
+  {
+   "date": "2026-12-30",
+   "brand": "Bam! Let's Mahjong",
+   "partner": true,
+   "kind": "launch",
+   "what": "2026… What a beautifully blessed year it has been! 🤍\n\nAs I reflect on this past year, my heart is overflowing with gratitude. My faith remains at the center of ",
+   "url": "https://www.instagram.com/reel/DhlCFInx815/",
+   "src": "instagram"
+  },
+  {
+   "date": "2026-12-30",
+   "brand": "Noli June",
+   "partner": true,
+   "kind": "sale",
+   "what": "2027, lets rage 🤘 Comment “TUESDAY” and I’ll send you a 10% off code on your next purchase 🥂\n\nTable: Our Sue Adores a Scallop Mahjong Table, NOW TAKING ORDERS, ",
+   "url": "https://www.instagram.com/reel/Dhk8ce2zqRN/",
+   "src": "instagram"
+  },
+  {
+   "date": "2026-12-30",
+   "brand": "Bam Bird Boutique",
+   "partner": true,
+   "kind": "collab",
+   "what": "Turns out we did a few things this year after all…😂\n\nLooking back month by month, it’s safe to say we kept ourselves busy!! From events and pop-ups to mahjong l",
+   "url": "https://www.instagram.com/reel/Dhl0VtugdZ1/",
+   "src": "instagram"
+  },
+  {
+   "date": "2026-12-30",
+   "brand": "Mahj Mood",
+   "partner": true,
+   "kind": "launch",
+   "what": "Velvet White Travel Rack Bag",
+   "url": "https://mahjmood.com/products/velvet-travel-rack-bag",
+   "src": "store"
   },
   {
    "date": "2026-12-29",
@@ -2172,24 +2314,6 @@
    "src": "instagram"
   },
   {
-   "date": "2026-12-23",
-   "brand": "Brewtifully",
-   "partner": true,
-   "kind": "drop date",
-   "what": "⏰️Last minute layered gift for the mahjong player in your life! \n\n🀄 For every $100 digital gift card you purchase, get a FREE chenille rug mahjong mat! I have a",
-   "url": "https://www.instagram.com/reel/DhTIz9_SItU/",
-   "src": "instagram"
-  },
-  {
-   "date": "2026-12-23",
-   "brand": "Bam! Let's Mahjong",
-   "partner": true,
-   "kind": "sale",
-   "what": "Something beautiful is about to flutter your way! 🦋🌷\n\nOur Social Butterfly Collection is arriving soon, and we couldn’t be more excited! From whimsical butterfl",
-   "url": "https://www.instagram.com/p/DhTFtwDEZA_/",
-   "src": "instagram"
-  },
-  {
    "brand": "Mahjong Studios",
    "what": "Black Friday: 30% off with Mahjong Studios' own Black Friday code, shown on their site now, plus free US shipping over $49.",
    "partner": true,
@@ -2249,12 +2373,21 @@
    "kind": "sale"
   },
   {
+   "date": "2026-12-31",
+   "brand": "Splash of Color",
+   "partner": true,
+   "kind": "launch",
+   "what": "Pink Zebra Pring 20 Inch Extended Mahjong Rack Set of 4  Scalloped Magnetic Tile Pusher",
+   "url": "https://splashofcolorco.com/products/pink-zebra-pring-20-inch-extended-mahjong-rack-set-of-4-scalloped-magnetic-tile-pusher",
+   "src": "store"
+  },
+  {
    "date": "2026-12-30",
    "brand": "Splash of Color",
    "partner": true,
    "kind": "launch",
-   "what": "2 new listings: Pink Bejeweled Travel Mahjong Tile Racks; Pink Zebra Print Travel Mahjong Tile Racks 4pcs",
-   "url": "https://splashofcolorco.com/products/pink-bejeweled-travel-mahjong-tile-racks",
+   "what": "3 new listings: Vintage Pink Cane Posh Pearls And Paws Dog Themed Engraved Mahjong Tiles; Pink Bejeweled Travel Mahjong Tile Racks; Pink Zebra Print Travel Mahjong Tile Racks 4pcs",
+   "url": "https://splashofcolorco.com/products/vintage-pink-cane-posh-pearls-and-paws-dog-themed-engraved-mahjong-tiles",
    "src": "store"
   },
   {
@@ -2292,15 +2425,6 @@
    "what": "Pink Opal Paws And Pearls Dog Lover Engraved Mahjong Tiles  4 Layer",
    "url": "https://splashofcolorco.com/products/pink-opal-paws-and-pearls-dog-lover-engraved-mahjong-tiles-4-layer",
    "src": "store"
-  },
-  {
-   "date": "2026-12-23",
-   "brand": "Splash of Color",
-   "partner": true,
-   "kind": "launch",
-   "what": "Down On Bourbon Street Mardi Gras Mahjong Mat Sleek Surface",
-   "url": "https://splashofcolorco.com/products/down-on-bourbon-street-mardi-gras-mahjong-mat-sleek-surface",
-   "src": "store"
   }
  ],
  "np_brands": [
@@ -2314,9 +2438,9 @@
   "Bougie Mahjong",
   "Piper Chase Studios"
  ],
- "updatedAt": "2026-12-30T18:30:21+00:00",
+ "updatedAt": "2026-12-31T14:28:11+00:00",
  "sources": {
-  "store_run": "2026-12-30T18:24:44+00:00",
-  "ig_run": "2026-12-30T18:29:17.762241+00:00"
+  "store_run": "2026-12-31T14:24:43+00:00",
+  "ig_run": "2026-12-31T14:28:08.950698+00:00"
  }
 }

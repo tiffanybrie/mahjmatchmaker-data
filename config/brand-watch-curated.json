@@ -522,6 +522,30 @@
  ],
  "coming_soon": [
   {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-31T09:50",
+   "brand": "Anders Ruff",
+   "tag": "tiles",
+   "new": true,
+   "date": "2027-01-01",
+   "day": "Fri 1/1",
+   "time": "Fri 1/1, time not given",
+   "what": "Anders Ruff says its first drop of 2027 arrives Fri 1/1 (no name yet). Their Travel Bams & Bubbly Getaway Tile Set ($595, suitcase-style travel set) is already listed on the store but can't be ordered yet.",
+   "buy": "https://shop.andersruff.com/products/travel-bams-bubbly-getaway-tile-set",
+   "url": "https://shop.andersruff.com/products/travel-bams-bubbly-getaway-tile-set",
+   "img": "https://cdn.shopify.com/s/files/1/0593/2200/7719/files/bams_bubbly_mahjong_travel_set.jpg?v=1798679964",
+   "source": "brand email Thu 12/31 + store",
+   "source_kind": "email",
+   "added_by": "partner watch Thu 12/31 9:23am",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "travel-bams-bubbly-getaway-tile-set": "2026-12-30"
+    }
+   }
+  },
+  {
    "date": "",
    "day": "",
    "time": "no date yet",
@@ -1532,57 +1556,150 @@
     "link": "https://www.instagram.com/p/DhjNRQTH_0b/"
    },
    "added_by": "partner watch Tue 12/29 6:23pm"
-  },
+  }
+ ],
+ "just_dropped": [
   {
    "partner": true,
-   "urgency": "LATER",
-   "found": "2026-12-29T18:40",
+   "urgency": "NOW",
+   "found": "2026-12-31T09:50",
+   "date": "2026-12-31",
+   "day": "Thu 12/31",
+   "time": "Open for preorder now",
    "brand": "Anders Ruff",
    "tag": "tiles",
    "new": true,
-   "what": "The Harbor House tile set ($475) is listed on their store as of Tue 12/29 but can't be ordered yet. No date yet.",
-   "date": null,
-   "day": null,
-   "time": "No date yet",
-   "url": "https://shop.andersruff.com/products/mahjong-tile-set-template-copy",
-   "buy": "https://shop.andersruff.com/products/mahjong-tile-set-template-copy",
-   "source": "store",
-   "source_kind": "store",
-   "new_proof": {
-    "kind": "store",
-    "dates": {
-     "mahjong-tile-set-template-copy": "2026-12-29"
-    }
-   },
-   "added_by": "partner watch Tue 12/29 6:23pm",
-   "img": "https://cdn.shopify.com/s/files/1/0593/2200/7719/files/harbor_house_mahjong_tile_set_coastal_american_mahj_set_2.jpg?v=1796758341"
-  },
-  {
-   "partner": true,
-   "urgency": "LATER",
-   "found": "2026-12-29T18:40",
-   "brand": "Anders Ruff",
-   "tag": "tiles",
-   "new": true,
-   "what": "The Bam Birds & The Bees tile set ($475) is listed on their store as of Tue 12/29 but can't be ordered yet. No date yet.",
-   "date": null,
-   "day": null,
-   "time": "No date yet",
-   "url": "https://shop.andersruff.com/products/bam-bird-the-bees-mahjong-tile-set",
+   "what": "The Bam Birds & The Bees tile set ($475) is open for preorder now. Preorders ship around Feb 14.",
    "buy": "https://shop.andersruff.com/products/bam-bird-the-bees-mahjong-tile-set",
+   "url": "https://shop.andersruff.com/products/bam-bird-the-bees-mahjong-tile-set",
+   "img": "https://cdn.shopify.com/s/files/1/0593/2200/7719/files/54D4F483-0213-4CD4-B9B5-22CB63525600.jpg?v=1796476761",
    "source": "store",
    "source_kind": "store",
+   "added_by": "partner watch Thu 12/31 9:23am",
    "new_proof": {
     "kind": "store",
     "dates": {
      "bam-bird-the-bees-mahjong-tile-set": "2026-12-29"
     }
    },
-   "added_by": "partner watch Tue 12/29 6:23pm",
-   "img": "https://cdn.shopify.com/s/files/1/0593/2200/7719/files/54D4F483-0213-4CD4-B9B5-22CB63525600.jpg?v=1796476761"
-  }
- ],
- "just_dropped": [
+   "history": [
+    {
+     "found": "2026-12-29T18:40",
+     "what": "Listed on their store but could not be ordered yet."
+    }
+   ]
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-31T09:50",
+   "date": "2026-12-31",
+   "day": "Thu 12/31",
+   "time": "Open for preorder now",
+   "brand": "Anders Ruff",
+   "tag": "tiles",
+   "new": true,
+   "what": "The Harbor House tile set ($475) is open for preorder now. Preorders ship around Feb 14.",
+   "buy": "https://shop.andersruff.com/products/mahjong-tile-set-template-copy",
+   "url": "https://shop.andersruff.com/products/mahjong-tile-set-template-copy",
+   "img": "https://cdn.shopify.com/s/files/1/0593/2200/7719/files/harbor_house_mahjong_tile_set_coastal_american_mahj_set_2.jpg?v=1796758341",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "partner watch Thu 12/31 9:23am",
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "mahjong-tile-set-template-copy": "2026-12-29"
+    }
+   },
+   "history": [
+    {
+     "found": "2026-12-29T18:40",
+     "what": "Listed on their store but could not be ordered yet."
+    }
+   ]
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-31T09:24",
+   "date": "2026-12-30",
+   "day": "Wed 12/30",
+   "time": "LIVE now",
+   "brand": "Spools",
+   "what": "New on their site: Travel Tiles - Groovy.",
+   "tag": "tiles",
+   "new": true,
+   "buy": "https://spools.com/products/travel-mahjong-tiles-groovy",
+   "url": "https://spools.com/products/travel-mahjong-tiles-groovy",
+   "img": "https://cdn.shopify.com/s/files/1/0635/1323/1443/files/Groovy-Studio-01-Faces.jpg?v=1798682497",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "brand_watch_autoadd (store read, no judgement step)",
+   "handles": [
+    "travel-mahjong-tiles-groovy"
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "travel-mahjong-tiles-groovy": "2026-12-30"
+    }
+   }
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-31T09:24",
+   "date": "2026-12-30",
+   "day": "Wed 12/30",
+   "time": "LIVE now",
+   "brand": "Mahjong by SI",
+   "what": "New on their site: Lemon Drop Delight Mat.",
+   "tag": "mat",
+   "new": true,
+   "buy": "https://www.mahjongbysi.com/products/lemon-drop-delight-mahjong-mat",
+   "url": "https://www.mahjongbysi.com/products/lemon-drop-delight-mahjong-mat",
+   "img": "https://cdn.shopify.com/s/files/1/0688/5182/6771/files/download_254bf84b-7b16-432b-b7ef-099665e2ae57.png?v=1798652301",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "brand_watch_autoadd (store read, no judgement step)",
+   "handles": [
+    "lemon-drop-delight-mahjong-mat"
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "lemon-drop-delight-mahjong-mat": "2026-12-30"
+    }
+   }
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-31T09:24",
+   "date": "2026-12-30",
+   "day": "Wed 12/30",
+   "time": "LIVE now",
+   "brand": "Mac + Miller Mahjong",
+   "what": "New on their site: Red, White, & Blues Collection The Beach Buzz Mat.",
+   "tag": "mat",
+   "new": true,
+   "buy": "https://www.macandmillermahjong.com/products/red-white-blues-collection-mahjong-mat-copy",
+   "url": "https://www.macandmillermahjong.com/products/red-white-blues-collection-mahjong-mat-copy",
+   "img": "https://cdn.shopify.com/s/files/1/0957/7991/4038/files/13._JPG_RWB_Plane_Thick_Square_1.jpg?v=1798598410",
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "brand_watch_autoadd (store read, no judgement step)",
+   "handles": [
+    "red-white-blues-collection-mahjong-mat-copy"
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "red-white-blues-collection-mahjong-mat-copy": "2026-12-29"
+    }
+   }
+  },
   {
    "partner": true,
    "urgency": "NOW",
@@ -9386,6 +9503,45 @@
  ],
  "sales": [
   {
+   "brand": "Anders Ruff",
+   "partner": true,
+   "approved": true,
+   "tag": "sale",
+   "urgency": "NOW",
+   "found": "2026-12-31T09:50",
+   "date": "2026-12-31",
+   "day": "Thu 12/31",
+   "time": "Thu 12/31 and Fri 1/1, ends Fri 1/1 at 11:59pm ET",
+   "ends": "2027-01-01",
+   "what": "New Year sale: $20.27 off orders of $150 or more with their code ARDC2027, Dec 31 and Jan 1 only.",
+   "source": "brand email Thu 12/31 + IG reel",
+   "source_kind": "email",
+   "source_link": "https://www.instagram.com/reel/DhnZIbNM4F3/",
+   "buy": "https://shop.andersruff.com/",
+   "url": "https://shop.andersruff.com/",
+   "nocode": true,
+   "affiliate_terms": "Anders Ruff email Dec 31: their own code ARDC2027; stacking with MAHJMATCH not stated.",
+   "save_note": "Use their code ARDC2027 at checkout; shop through our link."
+  },
+  {
+   "brand": "Virora Mahjong",
+   "partner": true,
+   "approved": true,
+   "tag": "sale",
+   "urgency": "NOW",
+   "found": "2026-12-31T09:50",
+   "date": "2026-12-31",
+   "day": "Thu 12/31",
+   "time": "while supplies last; design retires around Jan 30",
+   "ends": "2027-01-30",
+   "what": "The Coralia mat is $39 in a year-end clearance, $35.10 with the extra 10% code. The design retires around Jan 30.",
+   "source": "brand affiliate email Thu 12/31",
+   "source_kind": "email",
+   "buy": "https://www.viroramahjong.com/products/coralia",
+   "url": "https://www.viroramahjong.com/products/coralia",
+   "affiliate_terms": "Virora email Dec 31: personalized affiliate code takes an additional 10% off the $39 clearance price."
+  },
+  {
    "brand": "Bird & Bamboo",
    "partner": true,
    "approved": true,
@@ -11135,7 +11291,7 @@
    "url": "https://themahjonghouse.com/collections/the-classic-collection"
   }
  ],
- "updated": "2026-12-31T00:03",
+ "updated": "2026-12-31T09:50",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
