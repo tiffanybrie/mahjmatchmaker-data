@@ -1,28 +1,32 @@
 # Tortoise rack guide: invite emails (DRAFTS, nothing sent; each needs her yes on this exact text)
 Rewritten Dec 30 2026 7:25pm ET after her notes: all candidate brands, not two; every invite lists the brands already in the guide. From mahjmatchmaker@, Gmail web, her signature. In hand by Fri Jan 15 2027. Shipping address added Dec 30 7:14pm (her message). STILL NEEDED: a contact address for Woodlands; Royal's tortoise pusher product name.
 
-## Woodlands Mahjong Society (NOT A PARTNER: affiliate question + racks) — DRAFT 2, Dec 30 8:45pm, after her 8:38pm notes (sell Mahj Matchmaker: albums + Find Your Mat-ch, no "discount codes" line; "tortoise racks", any of their three; the list of racks in the guide goes under the signature)
+## Woodlands Mahjong Society (NOT A PARTNER) — DRAFT 3, Dec 30 8:55pm, from her dictated wording at 8:49pm. Links are real hyperlinks on the words (never pasted addresses): "whole library here" -> https://www.mahjmatchmaker.com/mahjong-tile-matches ; "Find Your Mat-ch" -> https://www.mahjmatchmaker.com/find-your-match
 Subject: Your tortoise racks + an affiliate question
 
-Hi,
+Hi there!
 
-I'm Tiffany from Mahj Matchmaker. We match mats, racks and tiles through mock-up match albums, and you can see the whole library here: mahjmatchmaker.com/mahjong-tile-matches. We also recently launched Find Your Mat-ch, a mat matching tool that's heading to the App Store soon and is already getting a lot of use on our website.
+I'm Tiffany from Mahj Matchmaker. We match mats, racks and tiles through mock-up match albums, and you can see the [whole library here]. We also recently launched [Find Your Mat-ch], a mat matching tool that's heading to the App Store soon and is already getting a lot of use on our website.
 
-Two things. First, do you have an affiliate program? I'd love to add Woodlands to our partner brands and get you loaded into Find Your Mat-ch.
+Two quick questions.
 
-Second, we're building a side-by-side comparison of tortoise racks, every set weighed, measured and photographed the same way. Yours come up again and again when players ask which to buy, and the piece wouldn't be complete without them.
+First, are you currently accepting new affiliates to your affiliate program? If so, I'd love to be a part of it and get your products added to Find Your Mat-ch.
 
-Would you be open to gifting or lending your tortoise racks? Any that you'd like in the piece are welcome. If I had to pick one, it would be whichever is closest to Virora's scalloped orange tortoise, since readers will compare those two directly. I'd need them in hand by Friday, January 15, and a loaned set comes straight back after the shoot.
+Second, we're building a side-by-side comparison of tortoise racks, every set weighed, measured and photographed the same way. It will be promoted as an evergreen piece on our blog and across Pinterest, Instagram, Reels, Stories and more, and it will keep getting updates. This is the first in a series of guides built on products we've experienced firsthand, with badges awarded inside the Find Your Mat-ch app for things like "Best Value Tortoise Rack" and "Most Unique." The goal is to give buyers added confidence as they browse the many products on the market.
 
-Shipping address:
-Tiffany Emery
-7600 Keller Way
-Crestwood, KY 40014
+I've polled Facebook groups on their favorite tortoise racks and yours have come up multiple times, so I'd love to have you included. Would you be open to gifting or lending your tortoise racks? I know you have three colorways, and we'd include as many as you'd like. I'd need them in hand by Friday, January 15, and if they're sent on loan, they'll come straight back to you after the shoot.
+
+If this works for you, please let me know what arrangements you'd like to set up. I've included my shipping information below, along with a list of the brands and products currently represented. We're adding brands through the 15th, and I won't take more than 16 into the first run. As mentioned, the article is evergreen, so we'll keep updating it as products come on and off the market, to keep it the most helpful, current and accurate guide for our readers.
 
 Thank you,
 Tiffany
 
-Racks in the comparison so far:
+Shipping:
+Tiffany Emery
+7600 Keller Way
+Crestwood, KY 40014
+
+Currently in the comparison:
 - Virora Orange Tortoiseshell (scalloped)
 - Tigre de Tartán Blonde Tortoise (scalloped)
 - Sunday Mahjong Classic Tortoise
