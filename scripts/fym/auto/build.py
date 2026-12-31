@@ -80,7 +80,10 @@ def pm(c, price):
 
 def link(c):
     """the store's own affiliate link form, taken from an existing product of the same store"""
-    tpl = next(o for coll in (M, T, R) for o in coll.values() if not o.get('hid') and not o.get('rt') and (o.get('pa') or o.get('bn') == c['brand']) and handle_of(o.get('u0') or o.get('u')) and nohost(handle_of(o.get('u0') or o.get('u'))[0]) == nohost(c['host']) and o.get('u'))
+    tpl = next((o for coll in (M, T, R) for o in coll.values() if not o.get('hid') and not o.get('rt') and (o.get('pa') or o.get('bn') == c['brand']) and handle_of(o.get('u0') or o.get('u')) and nohost(handle_of(o.get('u0') or o.get('u'))[0]) == nohost(c['host']) and o.get('u')), None)
+    if tpl is None:   # Dec 31: first products of a new partner (fym_seeds.py)
+        sys.path.insert(0, REPO + 'scripts/fym/auto'); from fym_seeds import seed_templates
+        tpl = seed_templates(REPO, set())[nohost(c['host'])]
     old = handle_of(tpl.get('u0') or tpl['u'])[1]; u = tpl['u']
     q = '?variant=' + str(c['variant']) if c.get('variant') else ''
     if '/discount/' in u and 'redirect=' in u:

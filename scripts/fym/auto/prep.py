@@ -64,6 +64,9 @@ for coll in ('mats', 'tiles', 'racks'):
         t = handle_of(o.get('u0') or o['u']) or handle_of(o['u'])
         if not t: continue
         hh = nohost(t[0]); TPL.setdefault(hh, dict(bn=o['bn'], b=o.get('b', o['bn']), u=o['u'], u0=o.get('u0') or '', handle=t[1], dc=o.get('dc', ''), pa=o['pa'], nc=o.get('nc', False), host=t[0], ncn=o.get('ncn')))
+# Dec 31: a partner with no product in the app yet has no template above, so its store was never scanned (Bloomjong).
+sys.path.insert(0, REPO + 'scripts/fym/auto'); from fym_seeds import seed_templates
+for _hh, _t in seed_templates(REPO, set(TPL), tuple((ct.get('removed_brands') or {}))).items(): TPL[_hh] = _t; print('  new partner store seeded:', _t['bn'], _hh)
 RULES = jload(REPO + 'scripts/fym/auto/rules.json')
 SKIP = re.compile(RULES['skip_regex'], re.I)
 CARRY = jload(REPO + 'config/fym-auto-carry.json', {}) or {}
