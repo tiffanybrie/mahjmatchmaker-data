@@ -56,4 +56,5 @@ Every row is OPEN (Claude can do it), BLOCKED (one named unblocker) or SCHEDULED
 
 - WATCH TASKS THAT RAN BUT READ NOTHING (Dec 27-30): Mahji Mentor group, Instagram likes, Stories. OPEN: a check that turns 'not read' two runs in a row into a red-box item with one action for her (a sign-in), instead of a log line. Mentor group read by Main Dec 31 12:55am: nothing new.
 
-- OPEN (Dec 31 2:28am, her note): partner code graphic is soft on both /mahjong-discount-codes and /brand-watch (source is 1080x1350). Rebuild at 2160x2700 from logo files on the brand suite; ONE sample to her on HQ with a Yes; on yes it replaces the hub graphic and Brand Watch follows by itself.
+- SAMPLE SENT 2:40am, WAITING ON HER YES (HQ vip partner-card-2026-12-31): partner code graphic is soft on both /mahjong-discount-codes and /brand-watch (source is 1080x1350). Rebuild at 2160x2700 from logo files on the brand suite; ONE sample to her on HQ with a Yes; on yes it replaces the hub graphic and Brand Watch follows by itself.
+- OPEN (Dec 31 2:38am): partner checklist gaps. Bloomjong newsletter sign-up (Main, mahjmatchmaker@); Mahj Pit newsletter; I Love Mahj link route; Instagram follow/favorite for 12 brands = BLOCKED on Instagram sign-in in Chrome (her code to the number ending 9589). Add the card line to the onboarding Google Doc.
