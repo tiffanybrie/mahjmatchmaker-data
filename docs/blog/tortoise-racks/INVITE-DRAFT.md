@@ -1,7 +1,7 @@
 # Tortoise rack guide: invite emails (DRAFTS, nothing sent; each needs her yes on this exact text)
-Rewritten Dec 30 2026 7:25pm ET after her notes: all candidate brands, not two; every invite lists the brands already in the guide. From mahjmatchmaker@, Gmail web, her signature. In hand by Fri Jan 15 2027. Shipping address added Dec 30 7:14pm (her message). STILL NEEDED: a contact address for Woodlands; Royal's tortoise pusher product name.
+Rewritten Dec 30 2026 7:25pm ET after her notes: all candidate brands, not two; every invite lists the brands already in the guide. From mahjmatchmaker@, Gmail web, her signature. In hand by Fri Jan 15 2027. Shipping address added Dec 30 7:14pm (her message). STILL NEEDED: Royal's tortoise pusher product name.
 
-## Woodlands Mahjong Society (NOT A PARTNER) — DRAFT 3, Dec 30 8:55pm, from her dictated wording at 8:49pm. Links are real hyperlinks on the words (never pasted addresses): "whole library here" -> https://www.mahjmatchmaker.com/mahjong-tile-matches ; "Find Your Mat-ch" -> https://www.mahjmatchmaker.com/find-your-match
+## Woodlands Mahjong Society (NOT A PARTNER; TO: alexandshea@woodlandsmahjongsociety.com, founders Alex Lumpee + Shea Richter) — DRAFT 3, Dec 30 8:55pm, from her dictated wording at 8:49pm. Links are real hyperlinks on the words (never pasted addresses): "whole library here" -> https://www.mahjmatchmaker.com/mahjong-tile-matches ; "Find Your Mat-ch" -> https://www.mahjmatchmaker.com/find-your-match
 Subject: Your tortoise racks + an affiliate question
 
 Hi there!
