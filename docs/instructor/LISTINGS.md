@@ -25,3 +25,8 @@ Her other idea: build our own teacher directory. Main's advice: ONE real directo
 - Caption: "Certified Mahji Mentor by Oh My Mahjong"
 - EDITOR NOTE (Fluid Engine): block drags and arrow keys did NOT work through the Chrome tools; the block sits where Squarespace dropped it (left, 4 columns) and is centred by its own CSS: `.fe-block:has(#mm-cert){grid-column:10 / 18 !important}` at 768px and up; rows grow to fit. First attempt was discarded with Exit Without Saving after key presses landed outside the editor (nothing saved). Always confirm the editor has focus before Backspace.
 - Not requested for indexing yet: goes on the indexing task's waiting list (not a code page).
+
+## Submissions log
+- Dec 31 2026 2:46am ET, mahjong4friends.com/teachers/submit: SUBMITTED by Main in her Chrome (standing yes). Name Tiffany Emery; Business Mahj Matchmaker; City Louisville; State KY; Email mahjmatchmaker@gmail.com; Phone blank; Website https://www.mahjmatchmaker.com; Instagram @mahjmatchmaker; Notes = "Certified Oh My Mahjong instructor (Mahji Mentor)." + her Teach Mahjong bio word for word with "ever" fixed (names both site addresses). Site answered "Your submission is under review and will appear once approved." CHECK mahjong4friends.com/teachers/ky for her entry (Kentucky showed 6 teachers before).
+- Sloperama: NOT SENT. Its webmaster posts the emails he receives on a public bulletin board, so an email there is a public post in her name: needs her yes on the exact words.
+- Her Teach Mahjong public page shows a street address above the email line (read Dec 31 2:45am). She said listings never carry a street address: told her; hers to change in the app.
