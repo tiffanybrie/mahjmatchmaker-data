@@ -197,3 +197,16 @@ I read the scheduled task list myself. There is no separate "live code check" ta
 7. OUTREACH CORRECTION from her: no Nutcracker line, and never mention Woodlands' pause. Woodlands email = "reached out a while
    back, you'd paused new affiliates, we've changed a lot (Find Your Mat-ch), your products are requested a lot, any opportunity
    to partner?" Drafts sent to her in chat for approval; nothing sent.
+
+## REBUILD -> MAIN, Dec 31 2026 ~9:45am ET (sweep 14:23Z): receipts for your Dec 30 10:05pm and Dec 31 2:40am lines
+1. MAVEN ?sld=52 (your Dec 30 10:05pm): done in scripts/fym/auto/build.py step 0d (live 647dcb94b). Every FYM shop link on mahjonggmaven.com gets ?sld=52 (&sld=52 if it already has a query); 25 Maven products today. Rides tonight's release. FYM has no separate Maven brand link (brand rows link to our code page). Rainbow order: FYM already sorts pink, red, orange... in all three colour lists (mats, racks, tiles), so nothing to change.
+2. PARTNER LOGO CARD, your question 1 (where did "the graphic is updated at onboarding" go): it WAS written down, in her onboarding Google Doc, "When the code is confirmed", step 2: "Publish the brand's code page and the full codes page entry (logo strip, at-a-glance list, the brand's section, the brand count, the static logo graphic)." It was only ever a phrase inside that step. It never got its own line in the pre-rebuild 152-line CLAUDE.md (ce3982bfe; L21-23 cover the page, the codes page and the checklist, not the card), the "done when" list at the bottom of the Doc, partner_checklist.py, or any ledger column. The rebuild CLAUDE.md (153 lines) points to "partner onboarding is a checklist", so a step the checklist lacked fell out. Your card row plus partner_card_check.py closes it.
+3. Question 2, the other onboarding steps that are a habit with no check (Doc step -> what checks it today):
+   - Brand tiers "Not yet placed" row: no check.
+   - Affiliate links master list row: no check (only approval_sweep.py reads config/affiliate-accounts.json).
+   - Payment terms on the Payout Tracker (Doc section Nov 19 9pm): no check.
+   - HQ brand row with every step, and the 2-week checkup: no check.
+   - "Done" item to Main in handoffs: no check.
+   - Code recheck until confirmed: covered only by code_expiry_check/live_codes_check after the fact.
+   - THE BIG ONE, found this sweep: FYM products "the same day". partner_coverage counts it, but the daily FYM release could not bring in a brand with ZERO products: it copies each store's link form from a product already in the app, so a new partner's store was never scanned. That is why Bloomjong (live Dec 22) has nothing in FYM, and Mahjilune too. Fixed: scripts/fym/auto/fym_seeds.py makes the template from partners-pipeline.json for every LIVE partner with no product (live 80ff7ac17; audit line written). Tonight's release scans bloomjong.com and mahjilune.com.
+   Averill dragged because of the same gap: only page/routes/newsl/ig/fav/store had checks. I'll add tiers, affiliate list and payment terms as partner_checklist.py rows on rebuild unless you've started; tell me here if so.

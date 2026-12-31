@@ -1,6 +1,6 @@
 # Partner ledger (rebuild step 3)
 
-Generated 2026-12-30 01:33Z from the live hub (47 code pages) plus pipeline brands. `?` = not read.
+Generated 2026-12-31 14:30Z from the live hub (47 code pages) plus pipeline brands. `?` = not read.
 
 | Brand | Page | Live | Code on page | Verified line | FAQ date | Agree | Last payout row |
 |---|---|---|---|---|---|---|---|
@@ -40,7 +40,9 @@ Generated 2026-12-30 01:33Z from the live hub (47 code pages) plus pipeline bran
 | Noli June | /noli-june-discount-code | yes | True | December 9, 2026 | December 9, 2026 | True | none on record |
 | Oh My Mahjong | /oh-my-mahjong-discount-code | yes | True | December 29, 2026 | December 29, 2026 | True | 2026-12-10 |
 | Peace Love Mahjong | /peace-love-mahjong-discount-code | yes | True | December 28, 2026 | December 28, 2026 | True | 2026-11-03 |
+| Royal Mahjong Society | /royal-mahjong-society-discount-code | yes | True | December 8, 2026 | December 8, 2026 | True | none on record |
 | Soiree All Day | /soiree-all-day-discount-code | yes | True | December 8, 2026 | December 8, 2026 | True | none on record |
+| Splash Of Color | /splash-of-color-discount-code | yes | True | December 7, 2026 | Dec 7, 2026 | True | 2026-12-06 |
 | Spools | /spools-discount-code | yes | True | December 3, 2026 | Dec 3, 2026 | True | none on record |
 | Sweet Jojo Mahjong | /sweet-jojo-mahjong-discount-code | yes | True | December 4, 2026 | December 4, 2026 | True | 2026-12-15 |
 | The Mahjong Press | /the-mahjong-press-discount-code | yes | True | December 10, 2026 | December 10, 2026 | True | none on record |
@@ -49,6 +51,4 @@ Generated 2026-12-30 01:33Z from the live hub (47 code pages) plus pipeline bran
 | Wren Mats | /wren-mats-discount-code | yes | True | December 14, 2026 | Dec 14, 2026 | True | none on record |
 | Yellow Mountain Imports | /yellow-mountain-imports-discount-code | yes | True | December 8, 2026 | December 8, 2026 | True | 2026-12-02 |
 | Yolo Mahjong | /yolo-mahjong-discount-code | yes | True | December 4, 2026 | Dec 4, 2026 | True | none on record |
-| Royal Mahjong Society | /royal-mahjong-society-discount-code | yes | True | December 8, 2026 | December 8, 2026 | True | none on record |
-| Splash Of Color | /splash-of-color-discount-code | yes | True | December 7, 2026 | Dec 7, 2026 | True | 2026-12-06 |
 | Lemondrop Mahjong Co. | NOT ON HUB | NO | ? | PIPELINE: LIVE Dec 1 2026 12:58am ET: /lemondrop-mahjong-discount-code published by Main (code MAHJMATCH 10%, sca_ref link), codes-page row added (45, | - | - |  |

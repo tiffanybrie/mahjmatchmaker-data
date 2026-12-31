@@ -106,3 +106,4 @@
 - 2026-12-30T14:32Z sweep: approvals searched (0, recorded live); red 1 of 10 = partner gaps (OMM 1, Miss Mahjong 2, My Fair 6 tiles + 1 rack) carried to the FYM partner backlog; FYM 1.25.54 live last night
 - 2026-12-30T18:28Z sweep: Instagram signed out in her Windows Chrome, 2 story checks skipped (Dec 29 eve, Dec 30 12:37pm); not put on hq/now (sign-in = homework rule), asked in the report; red 1 of 10 partner gaps unchanged; FYM 1.25.55 shipped by Main 12:24pm
 - 2026-12-31T01:27Z sweep: nothing new red; Main's Miss Darling colour rides tonight's 9:13pm FYM release; partner gaps unchanged; 0 indexing slots in use
+- 2026-12-31T14:30Z sweep: caught Bloomjong empty in FYM since Dec 22 (release could not scan a partner with 0 products) -> fixed in fym_seeds.py (live 80ff7ac17); Maven ?sld=52 in FYM links (647dcb94b); answered Main's logo card questions; red 1 of 10 (partner gaps); Q10 money line missing for Dec 30 (sales check's)
