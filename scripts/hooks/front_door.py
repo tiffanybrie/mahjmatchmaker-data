@@ -160,6 +160,11 @@ try:
     r=subprocess.run(['python3','scripts/checks/brand_watch_codes_tied.py'],capture_output=True,text=True,timeout=100)
     if r.returncode: out[0:0]=[l for l in r.stdout.splitlines() if l.strip()]
 except Exception: pass
+# Dec 31 2026 2:34am (Tiffany: Bloomjong "got a page, got a code ... but this card didn't change"): hub brands == partner logo card.
+try:
+    r=subprocess.run(['python3','scripts/checks/partner_card_check.py'],capture_output=True,text=True,timeout=20)
+    if r.returncode: out[0:0]=[l for l in r.stdout.splitlines() if l.strip()]
+except Exception: pass
 # Nov 8 12:57pm (Tiffany: TNT recs "get missed every single time"): every album set needs a Tiles & Tablescapes search on record.
 try:
     r=subprocess.run(['python3','scripts/checks/social_queue_check.py'],capture_output=True,text=True,timeout=20)

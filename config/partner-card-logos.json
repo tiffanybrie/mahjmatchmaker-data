@@ -1,0 +1,281 @@
+{
+ "_about": "One logo file per partner for the partner card (scripts/hubgraphic/card_v2.py). Pulled from each brand's own site header Dec 31 2026. A brand on the codes hub with no entry here FAILS the card build and the front door.",
+ "logos": {
+  "Oh My Mahjong": {
+   "file": "oh-my-mahjong.png",
+   "w": 1400,
+   "h": 1013,
+   "source": "https://ohmymahjong.com"
+  },
+  "Miss Mahjong": {
+   "file": "miss-mahjong.png",
+   "w": 1400,
+   "h": 340,
+   "source": "https://missmahjong.com"
+  },
+  "My Fair Mahjong": {
+   "file": "my-fair-mahjong.png",
+   "w": 1324,
+   "h": 1123,
+   "source": "https://myfairmahjong.com"
+  },
+  "Bam Bird Boutique": {
+   "file": "bam-bird-boutique.png",
+   "w": 1379,
+   "h": 491,
+   "source": "https://bambirdboutique.com"
+  },
+  "Bespoke Mahjong": {
+   "file": "bespoke-mahjong.png",
+   "w": 1076,
+   "h": 282,
+   "source": "https://bespokemahjong.com"
+  },
+  "Peace Love Mahjong": {
+   "file": "peace-love-mahjong.png",
+   "w": 360,
+   "h": 78,
+   "source": "https://peacelovemahjong.com"
+  },
+  "Charleston Mahjong Club": {
+   "file": "charleston-mahjong-club.png",
+   "w": 1400,
+   "h": 1120,
+   "source": "https://charlestonmahjongclub.com"
+  },
+  "Tigre de Tartan": {
+   "file": "tigre-de-tartan.png",
+   "w": 1368,
+   "h": 1309,
+   "source": "https://tigredetartan.com"
+  },
+  "Britt Mills": {
+   "file": "britt-mills.png",
+   "w": 1400,
+   "h": 503,
+   "source": "https://brittmillsdesign.com"
+  },
+  "Amanda Toppe": {
+   "file": "amanda-toppe.png",
+   "w": 487,
+   "h": 384,
+   "source": "https://amandatoppeart.com"
+  },
+  "Amahj": {
+   "file": "amahj.png",
+   "w": 442,
+   "h": 250,
+   "source": "https://amahjline.com"
+  },
+  "Mac + Miller Mahjong": {
+   "file": "mac-miller-mahjong.png",
+   "w": 1400,
+   "h": 952,
+   "source": "https://macandmillermahjong.com"
+  },
+  "Middle & Main Mahjong": {
+   "file": "middle-main-mahjong.png",
+   "w": 919,
+   "h": 268,
+   "source": "https://middleandmainmahjong.com"
+  },
+  "Mahj Mood": {
+   "file": "mahj-mood.png",
+   "w": 684,
+   "h": 205,
+   "source": "https://mahjmood.com"
+  },
+  "Mahj Squad": {
+   "file": "mahj-squad.png",
+   "w": 1400,
+   "h": 819,
+   "source": "https://mahjsquadshop.com"
+  },
+  "Bird & Bamboo": {
+   "file": "bird-bamboo.png",
+   "w": 1400,
+   "h": 336,
+   "source": "https://birdandbamboo.com"
+  },
+  "Let's Mahj On": {
+   "file": "let-s-mahj-on.png",
+   "w": 1400,
+   "h": 474,
+   "source": "https://letsmahj-on.com"
+  },
+  "Splash of Color": {
+   "file": "splash-of-color.png",
+   "w": 798,
+   "h": 533,
+   "source": "https://splashofcolorco.com"
+  },
+  "Bam! Let's Mahjong": {
+   "file": "bam-let-s-mahjong.png",
+   "w": 720,
+   "h": 297,
+   "source": "https://bamletsmahjong.com"
+  },
+  "Mini Mahjer": {
+   "file": "mini-mahjer.png",
+   "w": 1332,
+   "h": 750,
+   "source": "https://minimahjer.com"
+  },
+  "Wren Mats": {
+   "file": "wren-mats.png",
+   "w": 882,
+   "h": 884,
+   "source": "https://wrenmats.com"
+  },
+  "Mahj & Vine": {
+   "file": "mahj-vine.png",
+   "w": 1267,
+   "h": 1164,
+   "source": "https://mahjandvine.com"
+  },
+  "Hip Hip Mahjong": {
+   "file": "hip-hip-mahjong.png",
+   "w": 212,
+   "h": 142,
+   "source": "https://hiphipmahjong.com"
+  },
+  "Virora Mahjong": {
+   "file": "virora-mahjong.png",
+   "w": 979,
+   "h": 240,
+   "source": "repo virora.png"
+  },
+  "I Love Mahj": {
+   "file": "i-love-mahj.png",
+   "w": 1318,
+   "h": 150,
+   "source": "https://ilovemahj.com"
+  },
+  "Anders Ruff": {
+   "file": "anders-ruff.png",
+   "w": 360,
+   "h": 347,
+   "source": "https://shop.andersruff.com"
+  },
+  "Mahjong Studios": {
+   "file": "mahjong-studios.png",
+   "w": 1400,
+   "h": 209,
+   "source": "https://mahjongstudios.com"
+  },
+  "The Mahjong Press": {
+   "file": "the-mahjong-press.png",
+   "w": 1400,
+   "h": 437,
+   "source": "https://themahjongpress.com"
+  },
+  "The Royal Mahjong Society": {
+   "file": "the-royal-mahjong-society.png",
+   "w": 1400,
+   "h": 406,
+   "source": "https://theroyalmahjongsociety.com"
+  },
+  "Soirée All Day": {
+   "file": "soir-e-all-day.png",
+   "w": 1037,
+   "h": 740,
+   "source": "https://soireeallday.co"
+  },
+  "Mahjong Register": {
+   "file": "mahjong-register.png",
+   "w": 1390,
+   "h": 617,
+   "source": "https://mahjongregister.com"
+  },
+  "Let's Be Besties": {
+   "file": "let-s-be-besties.png",
+   "w": 1400,
+   "h": 749,
+   "source": "https://letsbebesties.com"
+  },
+  "YOLO Mahjong": {
+   "file": "yolo-mahjong.png",
+   "w": 450,
+   "h": 250,
+   "source": "https://yolomahjong.com"
+  },
+  "Maison Mahj": {
+   "file": "maison-mahj.png",
+   "w": 786,
+   "h": 489,
+   "source": "repo maison-mahj.png"
+  },
+  "Noli June": {
+   "file": "noli-june.png",
+   "w": 1192,
+   "h": 1400,
+   "source": "https://nolijune.com"
+  },
+  "Mahj Pit": {
+   "file": "mahj-pit.png",
+   "w": 1400,
+   "h": 184,
+   "source": "repo mahj-pit.png"
+  },
+  "Mah Jongg Maven": {
+   "file": "mah-jongg-maven.png",
+   "w": 1400,
+   "h": 510,
+   "source": "repo mah-jongg-maven.png"
+  },
+  "Mahjong by SI": {
+   "file": "mahjong-by-si.png",
+   "w": 1400,
+   "h": 1380,
+   "source": "https://mahjongbysi.com"
+  },
+  "Averill Mahjong": {
+   "file": "averill-mahjong.png",
+   "w": 500,
+   "h": 162,
+   "source": "https://averillmahjong.com"
+  },
+  "Brewtifully": {
+   "file": "brewtifully.png",
+   "w": 391,
+   "h": 296,
+   "source": "repo brewtifully.png"
+  },
+  "Spools": {
+   "file": "spools.png",
+   "w": 263,
+   "h": 215,
+   "source": "https://spools.com"
+  },
+  "Lemondrop Mahjong Co.": {
+   "file": "lemondrop-mahjong-co.png",
+   "w": 948,
+   "h": 567,
+   "source": "https://lemondropmahjongco.com"
+  },
+  "Bird Bam Tiles": {
+   "file": "bird-bam-tiles.png",
+   "w": 1205,
+   "h": 1400,
+   "source": "https://birdbamtiles.com"
+  },
+  "Mahjilune": {
+   "file": "mahjilune.png",
+   "w": 1356,
+   "h": 1400,
+   "source": "https://mahjilune.com"
+  },
+  "Sweet Jojo Mahjong": {
+   "file": "sweet-jojo-mahjong.png",
+   "w": 500,
+   "h": 389,
+   "source": "https://sweetjojomahjong.com"
+  },
+  "Bloomjong": {
+   "file": "bloomjong.png",
+   "w": 1400,
+   "h": 1095,
+   "source": "https://bloomjong.com"
+  }
+ }
+}
