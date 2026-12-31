@@ -557,7 +557,7 @@ _tabs = ''.join(f'<a class="bw2-tab{" on" if k == "all" else ""}" href="#{ {"all
 _FEED_BRANDS = [('Oh My Mahjong', 'www.ohmymahjong.com', '/oh-my-mahjong-discount-code'), ('Bam Bird Boutique', 'www.bambirdboutique.com', '/bam-bird-boutique-discount-code'),
                 ('Miss Mahjong', 'missmahjong.com', '/miss-mahjong-discount-code'), ('My Fair Mahjong', 'myfairmahjong.com', '/my-fair-mahjong-discount-code'),
                 ('Anders Ruff', 'shop.andersruff.com', '/anders-ruff-discount-code')]
-_FEED_N = 5
+_FEED_N = 6   # six fills the two-column grid evenly
 _FEED_SKIP = re.compile(r'printable|digital|gift card|e-?gift|\bframe\b|builder|caddy|sample|replacement|sticker|\bcard\b|shipping|insurance|keepsake|loveshackfancy|\bLSF\b', re.I)   # LoveShackFancy items are left out: the code does not apply to them (Tiffany Dec 29: that note is 'a hit against our code')
 _KLAB = {'tiles': 'Tile set', 'mat': 'Mat', 'rack': 'Racks', 'travel tiles': 'Travel tiles', 'travel mat': 'Travel mat'}
 def _ftitle(t):
