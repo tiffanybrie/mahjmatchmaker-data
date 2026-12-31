@@ -40,7 +40,8 @@ Every row is OPEN (Claude can do it), BLOCKED (one named unblocker) or SCHEDULED
 ## AFFILIATE FOLLOW-UP LANE (Tiffany Dec 30 11:50pm: "a big part of your job now"). One list, checked against the inbox every morning; a reply never sits unread.
 - OPEN: build the four-column page on HQ Affiliates (waiting / said no / never answered / not yet asked) from config/hq-applyList-nov12.json + the Dec 22 sends + tonight's read; refresh the stale Nov 12 list.
 - OPEN: mark Lucky Daughters = NO (Dec 23), Amore = not now, revisit 2027 (Dec 22) in HQ brands.
-- BLOCKED on her yes: nudge note to The Daily Cheer (thedailycheermahjong@gmail.com; they launch Jan 10), Fun Fun Mahjong, Color & Pour. Show ONE note first.
+- DONE Dec 31 1:02-1:03am: check-in notes sent to The Daily Cheer, Fun Fun Mahjong and Color & Pour (Mandy) on her "you can send the nudge note". Watch the inbox every morning; a reply goes to the top of HQ the same day. No second nudge without her word.
+- OPEN (morning): read Search Console > Manual actions, read only, and tell her what it says.
 - SCHEDULED Jan 12+: follow-ups to Mod Mahj, Haus of Charleston, Ozark Mahjongg, Sunday Mahjong.
 - OPEN: It's a Mahjong Life reply on her Nov 8 thread; Mahj Tile Haus Instagram DM (needs Instagram signed in); Haute + Bougie contact forms (failed Dec 22).
 - OPEN: Facebook Page cover still says "Find your match · 10.27": new cover is a design piece = Social chat; hand off, do not build here.
