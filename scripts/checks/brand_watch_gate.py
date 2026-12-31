@@ -204,6 +204,10 @@ except Exception as _e: fails.append(f'[15] could not read the built block: {_e}
 for _sec in ('this_week', 'just_dropped', 'coming_soon'):
     for _x in d[_sec]:
         if _x.get('hidden') or _x.get('img_checked'): continue
+        # Dec 31 2026 (Tiffany 1:45am): Noli June's Aquarius teaser showed Soiree Sue, an old mat, because `img` was the store's
+        # collection banner. A not-out-yet item never borrows a banner photo: use the brand's own photo of THIS item, or noimg: true.
+        if _sec == 'coming_soon' and _x.get('partner') and '/collections/' in (_x.get('img') or ''):
+            fails.append(f'[15] {_x["brand"]}: coming-soon photo is a store collection banner (an old product), not the new item: {_x.get("img")}')
         if re.search(r'/assets/launches/.*(story|screenshot|ig-)', _x.get('img') or '', re.I):
             warns.append(f'[15] {_x["brand"]}: photo is a story screenshot, look at it once and set img_checked: {_x.get("img")}')
 if '--front' in sys.argv:

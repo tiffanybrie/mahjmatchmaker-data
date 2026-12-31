@@ -1459,7 +1459,8 @@
    "source_kind": "email",
    "new": true,
    "buy": "https://nolijune.com/collections/mahjong-mats",
-   "img": "https://cdn.shopify.com/s/files/1/1035/9898/1201/collections/soiree_main_2000.jpg?v=1784747495",
+   "noimg": true,
+   "noimg_why": "Tiffany Dec 31 1:45am: the photo was Noli June's Soiree Sue mat, not new; Aquarius designs are not shown yet",
    "new_proof": {
     "kind": "email",
     "ref": "brand email Sat 12/26"
