@@ -748,6 +748,24 @@
    "key": "www.yolomahjong.com/orange-black-abstract-square-mahjong-mat-ship-rolled-up",
    "why": "by sight: carries the gold/orange side only and reads too bright or too warm next to the navy backs",
    "by": "Main by sight Nov 21 2026"
+  },
+  {
+   "name": "Holy Mahj",
+   "brand": "Tigre de Tartan",
+   "key": "alb2:tigre-de-tartan-holy-mahj",
+   "why": "Your Oct 29 swipe-book yes, but retired: Find Your Mat-ch lists it as Holy Mahj (retired) and Tigre de Tartan no longer sells it. Left out by the retired rule (checked Dec 31 2026).",
+   "retired": true,
+   "by": "Claude Dec 31 2026 (album format pass)",
+   "was_yes": true
+  },
+  {
+   "name": "Vanderbilt",
+   "brand": "Oh My Mahjong",
+   "key": "www.ohmymahjong.com/vanderbilt-mat-w-tube",
+   "why": "Your Oct 29 swipe-book yes, but retired: you confirmed OMM Vanderbilt retired Nov 11 (config/mat-retired-nov11.json) and OMM's store no longer lists it (404, Dec 31 2026). Left out by the retired rule.",
+   "retired": true,
+   "by": "Claude Dec 31 2026 (album format pass)",
+   "was_yes": true
   }
  ]
 }

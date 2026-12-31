@@ -165,32 +165,6 @@
   },
   {
    "order": 7,
-   "vote_id": "ret-tdt-holy-mahj",
-   "mat": "Holy Mahj",
-   "mat_full": "Holy Mahj (Bluest Blooms, retired)",
-   "brand": "Tigre de Tartan",
-   "tnt_rec": true,
-   "non_partner_tnt": false,
-   "retired_mat": true,
-   "file": "sunday-blues-mahjong-tiles-tigre-de-tartan-holy-mahj-mat.jpg",
-   "code": "10% OFF  USE CODE : MAHJMATCH",
-   "src": "/tmp/claude-0/-home-claude/05549d34-8fe3-5ca9-a6a5-308991cb9a78/scratchpad/sunday/pub/mz/ret-tdt-holy-mahj.jpg",
-   "fym_key": "alb2:tigre-de-tartan-holy-mahj",
-   "racks": [
-    "Peace Love Mahjong Navy",
-    "Peace Love Mahjong Oak"
-   ],
-   "mat_racks": [
-    "Bird & Bamboo Matcha",
-    "Bird & Bamboo Lavender"
-   ],
-   "mat_reg": null,
-   "caption_note": null,
-   "twins_merged": [],
-   "flag": null
-  },
-  {
-   "order": 8,
    "vote_id": "np-bougie-linen-blossom",
    "mat": "Linen Blossom",
    "mat_full": "Linen Blossom",
@@ -200,8 +174,8 @@
    "retired_mat": false,
    "file": "sunday-blues-mahjong-tiles-bougie-mahjong-linen-blossom-mat.jpg",
    "code": "10% OFF  USE CODE : MAHJMATCH",
-   "src": "/tmp/claude-0/-home-claude/05549d34-8fe3-5ca9-a6a5-308991cb9a78/scratchpad/sunday/pub/mz/np-bougie-linen-blossom.jpg",
-   "fym_key": null,
+   "src": "assets/albums/sunday-blues/mats/bougie-mahjong-linen-blossom.jpg",
+   "fym_key": "bougiemahjong.com/linen-blossom-mahjong-mat",
    "racks": [
     "Peace Love Mahjong Navy",
     "Peace Love Mahjong Oak"
@@ -213,10 +187,12 @@
    "mat_reg": null,
    "caption_note": null,
    "twins_merged": [],
-   "flag": null
+   "flag": null,
+   "rendered": "2x (2160x2700), Dec 31 2026",
+   "note": "Re-rendered Dec 31 2026 at 2x from Bougie's 4724px flat photo (front-mat-linen-blossom.png); soft painted art, allowed in config/card-sharpness-ok.json"
   },
   {
-   "order": 9,
+   "order": 8,
    "vote_id": "sundayma-coastal-grandma-premium-mahjong-mat",
    "mat": "Coastal Grandma Premium",
    "mat_full": "Coastal Grandma Premium",
@@ -242,7 +218,7 @@
    "flag": null
   },
   {
-   "order": 10,
+   "order": 9,
    "vote_id": "sundayma-blue-diamond-premium-mahjong-mat",
    "mat": "Blue Diamond Premium",
    "mat_full": "Blue Diamond Premium",
@@ -268,7 +244,7 @@
    "flag": null
   },
   {
-   "order": 11,
+   "order": 10,
    "vote_id": "sundayma-vegan-leather-premium-mahjong-mat",
    "mat": "Vegan Leather Premium",
    "mat_full": "Vegan Leather Premium",
@@ -294,7 +270,7 @@
    "flag": null
   },
   {
-   "order": 12,
+   "order": 11,
    "vote_id": "sundayma-gaylord-premium-mahjong-mat",
    "mat": "Gaylord Premium",
    "mat_full": "Gaylord Premium",
@@ -320,7 +296,7 @@
    "flag": null
   },
   {
-   "order": 13,
+   "order": 12,
    "vote_id": "sundayma-sunday-premium-mahjong-mat",
    "mat": "Sunday Premium",
    "mat_full": "Sunday Premium",
@@ -346,7 +322,7 @@
    "flag": null
   },
   {
-   "order": 14,
+   "order": 13,
    "vote_id": "sundayma-rattan-premium-mahjong-mat",
    "mat": "Rattan",
    "mat_full": "Rattan",
@@ -372,7 +348,7 @@
    "flag": null
   },
   {
-   "order": 15,
+   "order": 14,
    "vote_id": "sundayma-festive-plaid-premium-mahjong-mat",
    "mat": "Festive Plaid Premium",
    "mat_full": "Festive Plaid Premium",
@@ -398,7 +374,7 @@
    "flag": null
   },
   {
-   "order": 16,
+   "order": 15,
    "vote_id": "fx-double-sided-mat-double-the-fun-bespoke-x-brooks-e5ec9",
    "mat": "Oxford Classic Navy",
    "mat_full": "Bespoke x Brooks Brothers Oxford Classic (Side B: Navy)",
@@ -424,7 +400,7 @@
    "flag": null
   },
   {
-   "order": 17,
+   "order": 16,
    "vote_id": "fx-deco-neoprene-mahjong-mat-copy-2-v-6766309828229-0652f",
    "mat": "Deco Dragon (Indigo)",
    "mat_full": "Deco Dragon (Indigo)",
@@ -434,7 +410,7 @@
    "retired_mat": false,
    "file": "sunday-blues-mahjong-tiles-bam-bird-boutique-deco-dragon-indigo-mat.jpg",
    "code": "10% OFF  USE CODE : MAHJMATCH",
-   "src": "/tmp/claude-0/-home-claude/05549d34-8fe3-5ca9-a6a5-308991cb9a78/scratchpad/sunday/pub/mz/fx-deco-neoprene-mahjong-mat-copy-2-v-6766309828229-0652f.jpg",
+   "src": "assets/albums/sunday-blues/mats/bam-bird-boutique-deco-dragon-indigo.jpg",
    "fym_key": "www.bambirdboutique.com/deco-neoprene-mahjong-mat-copy-2?v=67663098282293",
    "racks": [
     "Peace Love Mahjong Navy",
@@ -447,10 +423,12 @@
    "mat_reg": null,
    "caption_note": null,
    "twins_merged": [],
-   "flag": null
+   "flag": null,
+   "rendered": "2x (2160x2700), Dec 31 2026",
+   "note": "Re-rendered Dec 31 2026 at 2x from Bam Bird's 4000x6000 Indigo variant photo (BamBird_Origami_and_others-181.jpg)"
   },
   {
-   "order": 18,
+   "order": 17,
    "vote_id": "fx-origami-leather-mat-v-51358452613429-b1174",
    "mat": "Navy Vegan Leather",
    "mat_full": "Vegan Leather – Navy",
@@ -476,7 +454,7 @@
    "flag": null
   },
   {
-   "order": 19,
+   "order": 18,
    "vote_id": "cc-harbor-house-mahjong-mat",
    "mat": "Harbor House",
    "mat_full": "Harbor House",
@@ -502,33 +480,7 @@
    "flag": null
   },
   {
-   "order": 20,
-   "vote_id": "cc-vanderbilt-mat-w-tube",
-   "mat": "Vanderbilt",
-   "mat_full": "Vanderbilt",
-   "brand": "Oh My Mahjong",
-   "tnt_rec": false,
-   "non_partner_tnt": false,
-   "retired_mat": false,
-   "file": "sunday-blues-mahjong-tiles-oh-my-mahjong-vanderbilt-mat.jpg",
-   "code": "10% OFF  USE CODE : MAHJMATCH",
-   "src": "/tmp/claude-0/-home-claude/05549d34-8fe3-5ca9-a6a5-308991cb9a78/scratchpad/sunday/pub/mx/1.jpg",
-   "fym_key": "www.ohmymahjong.com/vanderbilt-mat-w-tube",
-   "racks": [
-    "Peace Love Mahjong Navy",
-    "Peace Love Mahjong Oak"
-   ],
-   "mat_racks": [
-    "Bird & Bamboo Dark Navy",
-    "Bird & Bamboo Retro Mustard"
-   ],
-   "mat_reg": null,
-   "caption_note": null,
-   "twins_merged": [],
-   "flag": null
-  },
-  {
-   "order": 21,
+   "order": 19,
    "vote_id": "cc-jade-mat-in-tube",
    "mat": "Jade",
    "mat_full": "Jade",
@@ -554,7 +506,7 @@
    "flag": null
   },
   {
-   "order": 22,
+   "order": 20,
    "vote_id": "cc-man-of-the-house-mahjong-mat",
    "mat": "Man of the House",
    "mat_full": "Man of the House",
@@ -580,7 +532,7 @@
    "flag": null
   },
   {
-   "order": 23,
+   "order": 21,
    "vote_id": "fx-the-blues-c9df1",
    "mat": "The Blues",
    "mat_full": "The Blues",
@@ -606,7 +558,7 @@
    "flag": null
   },
   {
-   "order": 24,
+   "order": 22,
    "vote_id": "cc-lucy-neoprene-mahjong-mat",
    "mat": "Calista",
    "mat_full": "Calista Neoprene",
@@ -632,7 +584,7 @@
    "flag": null
   },
   {
-   "order": 25,
+   "order": 23,
    "vote_id": "fx-peacock-garden-leatherette-mahjong-mat-f98f1",
    "mat": "Peacock Garden",
    "mat_full": "Peacock Garden Leatherette",
@@ -660,7 +612,7 @@
    "flag": null
   },
   {
-   "order": 26,
+   "order": 24,
    "vote_id": "cc-midnight-garden-mat",
    "mat": "Midnight Garden",
    "mat_full": "Midnight Garden",
@@ -686,7 +638,7 @@
    "flag": null
   },
   {
-   "order": 27,
+   "order": 25,
    "vote_id": "fx-enchanted-neoprene-mahjong-mat-arriving-late-nov-0f84b",
    "mat": "Enchanted",
    "mat_full": "Enchanted",
@@ -712,7 +664,7 @@
    "flag": null
   },
   {
-   "order": 28,
+   "order": 26,
    "vote_id": "fx-midnight-meadow-mahjong-mat-with-suede-fringe-91795",
    "mat": "Midnight Wildflowers",
    "mat_full": "Midnight Wildflowers with Camel Fringe",
@@ -737,7 +689,7 @@
    "flag": null
   },
   {
-   "order": 29,
+   "order": 27,
    "vote_id": "fx-mahjong-by-si-highland-house-mahjong-mat-79125",
    "mat": "Highland Heritage Plaid",
    "mat_full": "Highland Heritage Plaid",
@@ -763,7 +715,7 @@
    "flag": null
   },
   {
-   "order": 30,
+   "order": 28,
    "vote_id": "fx-the-mariner-mahjong-mat-7ef4a",
    "mat": "The Mariner",
    "mat_full": "The Mariner",
@@ -789,7 +741,7 @@
    "flag": null
   },
   {
-   "order": 31,
+   "order": 29,
    "vote_id": "fx-citrus-chinoiserie-mahjong-mat-11800",
    "mat": "Citrus Chinoiserie",
    "mat_full": "Citrus Chinoiserie",
@@ -815,7 +767,7 @@
    "flag": null
   },
   {
-   "order": 32,
+   "order": 30,
    "vote_id": "fx-the-speakeasy-mahjong-mat-336b6",
    "mat": "The Speakeasy",
    "mat_full": "The Speakeasy",
@@ -841,7 +793,7 @@
    "flag": null
   },
   {
-   "order": 33,
+   "order": 31,
    "vote_id": "md-brittmillsdesign-com-dabney-neoprene-mahjong-mat-arriving-late-october",
    "mat": "Dabney",
    "mat_full": "Dabney",
@@ -868,7 +820,7 @@
    "flag": null
   },
   {
-   "order": 34,
+   "order": 32,
    "vote_id": "fx-midnight-peacock-mahjong-mat-c9bdd",
    "mat": "Midnight Peacock",
    "mat_full": "Midnight Peacock",
@@ -894,7 +846,7 @@
    "flag": null
   },
   {
-   "order": 35,
+   "order": 33,
    "vote_id": "fx-blue-heritage-toile-mahjong-mat-d58ff",
    "mat": "Blue Heritage Toile",
    "mat_full": "Blue Heritage Toile",
@@ -920,17 +872,17 @@
    "flag": null
   },
   {
-   "order": 36,
+   "order": 34,
    "vote_id": "cc-deco-neoprene-mahjong-mat",
-   "mat": "Deco Neoprene",
-   "mat_full": "Deco Neoprene",
+   "mat": "Deco",
+   "mat_full": "Deco",
    "brand": "Bam Bird Boutique",
    "tnt_rec": false,
    "non_partner_tnt": false,
    "retired_mat": false,
-   "file": "sunday-blues-mahjong-tiles-bam-bird-boutique-deco-neoprene-mat.jpg",
+   "file": "sunday-blues-mahjong-tiles-bam-bird-boutique-deco-mat.jpg",
    "code": "10% OFF  USE CODE : MAHJMATCH",
-   "src": "/tmp/claude-0/-home-claude/05549d34-8fe3-5ca9-a6a5-308991cb9a78/scratchpad/sunday/pub/mx/20.jpg",
+   "src": "assets/albums/sunday-blues/mats/bam-bird-boutique-deco.jpg",
    "fym_key": "www.bambirdboutique.com/deco-neoprene-mahjong-mat",
    "racks": [
     "Peace Love Mahjong Navy",
@@ -942,10 +894,12 @@
    "mat_reg": null,
    "caption_note": null,
    "twins_merged": [],
-   "flag": null
+   "flag": null,
+   "rendered": "2x (2160x2700), Dec 31 2026",
+   "note": "Renamed from 'Deco Neoprene' (material word out of the title, Dec 10 rule); re-rendered Dec 31 2026 at 2x from Bam Bird's flat 3517x5276 photo"
   },
   {
-   "order": 37,
+   "order": 35,
    "vote_id": "fx-deco-neoprene-mahjong-mat-copy-v-53324522946869-3708a",
    "mat": "MCM Geo Bloom Blue",
    "mat_full": "MCM – Geo Bloom- Blue",
@@ -955,8 +909,8 @@
    "retired_mat": false,
    "file": "sunday-blues-mahjong-tiles-bam-bird-boutique-mcm-geo-bloom-blue-mat.jpg",
    "code": "10% OFF  USE CODE : MAHJMATCH",
-   "src": "/tmp/claude-0/-home-claude/05549d34-8fe3-5ca9-a6a5-308991cb9a78/scratchpad/sunday/pub/mz/fx-deco-neoprene-mahjong-mat-copy-v-53324522946869-3708a.jpg",
-   "fym_key": "www.bambirdboutique.com/deco-neoprene-mahjong-mat-copy?v=53324522946869",
+   "src": "assets/albums/sunday-blues/mats/bam-bird-boutique-mcm-geo-bloom-blue.jpg",
+   "fym_key": "www.bambirdboutique.com/mcm-neoprene-mahjong-mats?v=geo-bloom-blue",
    "racks": [
     "Peace Love Mahjong Navy",
     "Peace Love Mahjong Oak"
@@ -968,10 +922,12 @@
    "mat_reg": null,
    "caption_note": null,
    "twins_merged": [],
-   "flag": null
+   "flag": null,
+   "rendered": "2x (2160x2700), Dec 31 2026",
+   "note": "Re-rendered Dec 31 2026 at 2x from Bam Bird's 3834x5751 photo (mcm-neoprene-mahjong-mats listing image 21; corner crop, turned 180 degrees so the leaf border runs top and left as on the old card). The old listing handle is gone; the mat is sold under mcm-neoprene-mahjong-mats (Geo Bloom- Blue)."
   },
   {
-   "order": 38,
+   "order": 36,
    "vote_id": "c-marigold-mahjong-mat",
    "mat": "Marigold",
    "mat_full": "Marigold",
@@ -996,7 +952,7 @@
    "flag": null
   },
   {
-   "order": 39,
+   "order": 37,
    "vote_id": "fx-winslow-1920-original-navy-blue-mat-c4857",
    "mat": "Winslow 1920 Navy",
    "mat_full": "Winslow 1920 Navy",
@@ -1022,7 +978,7 @@
    "flag": null
   },
   {
-   "order": 40,
+   "order": 38,
    "vote_id": "cc-wren-neoprene-mahjong-mat",
    "mat": "Wren",
    "mat_full": "Wren",
@@ -1048,7 +1004,7 @@
    "flag": null
   },
   {
-   "order": 41,
+   "order": 39,
    "vote_id": "fx-leather-mat-with-mat-tube-v-67801473777956-4ce01",
    "mat": "Slate Blue Vegan Leather",
    "mat_full": "Vegan Leather – Slate Blue",
@@ -1073,7 +1029,7 @@
    "flag": null
   },
   {
-   "order": 42,
+   "order": 40,
    "vote_id": "fx-coastal-aqua-marble-mahjong-mat-e2a8f",
    "mat": "Coastal Aqua Marble",
    "mat_full": "Coastal Aqua Marble",
@@ -1099,7 +1055,7 @@
    "flag": null
   },
   {
-   "order": 43,
+   "order": 41,
    "vote_id": "cc-flourish-neoprene-mahjong-mat",
    "mat": "Flourish",
    "mat_full": "Flourish Neoprene",
@@ -1125,7 +1081,7 @@
    "flag": null
   },
   {
-   "order": 44,
+   "order": 42,
    "vote_id": "cc-ruby-neoprene-mahjong-mat",
    "mat": "Ruby",
    "mat_full": "Ruby",
@@ -1151,7 +1107,7 @@
    "flag": null
   },
   {
-   "order": 45,
+   "order": 43,
    "vote_id": "fx-lets-be-refined-mahjong-mats-v-47969268465769-7c689",
    "mat": "Let's Be Refined Soft Blue",
    "mat_full": "Let's Be Refined! – Soft Blue",
@@ -1176,7 +1132,7 @@
    "flag": null
   },
   {
-   "order": 46,
+   "order": 44,
    "vote_id": "fx-coming-soon-the-polo-club-mahjong-mat-8c677",
    "mat": "The Polo Club",
    "mat_full": "The Polo Club",
@@ -1186,7 +1142,7 @@
    "retired_mat": false,
    "file": "sunday-blues-mahjong-tiles-luxe-mahjong-the-polo-club-mat.jpg",
    "code": "10% OFF  USE CODE : MAHJMATCH",
-   "src": "/tmp/claude-0/-home-claude/05549d34-8fe3-5ca9-a6a5-308991cb9a78/scratchpad/sunday/pub/mz/fx-coming-soon-the-polo-club-mahjong-mat-8c677.jpg",
+   "src": "assets/albums/sunday-blues/mats/luxe-mahjong-the-polo-club.jpg",
    "fym_key": "luxemahjong.com/coming-soon-the-polo-club-mahjong-mat",
    "racks": [
     "Peace Love Mahjong Navy",
@@ -1199,10 +1155,12 @@
    "mat_reg": null,
    "caption_note": null,
    "twins_merged": [],
-   "flag": null
+   "flag": null,
+   "rendered": "2x (2160x2700), Dec 31 2026",
+   "note": "Re-rendered Dec 31 2026 at 2x from Luxe's 3024x4032 flat corner photo (listing image 8); the old 1170px flat render was soft"
   },
   {
-   "order": 47,
+   "order": 45,
    "vote_id": "cc-hawthorne-mat-in-tube",
    "mat": "Hawthorne",
    "mat_full": "Hawthorne",
@@ -1228,7 +1186,7 @@
    "flag": null
   },
   {
-   "order": 48,
+   "order": 46,
    "vote_id": "fx-heron-landing-mat-c15b0",
    "mat": "Heron Landing",
    "mat_full": "Heron Landing",
@@ -1254,7 +1212,7 @@
    "flag": null
   },
   {
-   "order": 49,
+   "order": 47,
    "vote_id": "fx-bandana-neoprene-mahjong-mat-v-53345465205045-2a65c",
    "mat": "Bandana Blue & Pink",
    "mat_full": "Bandana – Blue/Pink accents",
@@ -1280,7 +1238,7 @@
    "flag": null
   },
   {
-   "order": 50,
+   "order": 48,
    "vote_id": "fx-preorder-moonlit-crane-premium-mahjong-mat-33-es-0c52d",
    "mat": "Buttercup Cherie Premium",
    "mat_full": "Buttercup Cherie Premium",
@@ -1306,7 +1264,7 @@
    "flag": null
   },
   {
-   "order": 51,
+   "order": 49,
    "vote_id": "fx-double-sided-mat-double-the-fun-bespoke-x-brooks-1ccb3",
    "mat": "Oxford Stripe",
    "mat_full": "Bespoke x Brooks Brothers Oxford Classic (Side A: Oxford Stripe)",
@@ -1332,7 +1290,7 @@
    "flag": null
   },
   {
-   "order": 52,
+   "order": 50,
    "vote_id": "fx-blue-koi-chinoiserie-mahjong-mat-043a6",
    "mat": "Blue Koi Chinoiserie",
    "mat_full": "Blue Koi Chinoiserie",
@@ -1358,7 +1316,7 @@
    "flag": null
   },
   {
-   "order": 53,
+   "order": 51,
    "vote_id": "fx-leatherette-blue-octagon-pattern-no-53-13c20",
    "mat": "Blue Octagon Pattern no. 53",
    "mat_full": "Blue Octagon Pattern no. 53",
@@ -1384,7 +1342,7 @@
    "flag": null
   },
   {
-   "order": 54,
+   "order": 52,
    "vote_id": "fx-lets-be-refined-mahjong-mats-v-47969268531305-91a6b",
    "mat": "Let's Be Refined Blue & Soft Blue",
    "mat_full": "Let's Be Refined! – Refined Blue/Soft Blue Border",
@@ -1410,7 +1368,7 @@
    "flag": null
   },
   {
-   "order": 55,
+   "order": 53,
    "vote_id": "fx-gatsby-mahjong-mat-33c43",
    "mat": "Gatsby",
    "mat_full": "Gatsby",
@@ -1436,7 +1394,7 @@
    "flag": null
   },
   {
-   "order": 56,
+   "order": 54,
    "vote_id": "spring-awakening-warm-honey-mat",
    "mat": "Spring Awakening Warm Honey",
    "mat_full": "Spring Awakening Warm Honey",

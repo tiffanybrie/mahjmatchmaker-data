@@ -69,24 +69,15 @@
   },
   {
    "group": "yes",
-   "name": "Holy Mahj",
-   "brand": "Tigre de Tartan",
-   "card": "assets/cards/sunday-blues/sunday-blues-mahjong-tiles-tigre-de-tartan-holy-mahj-mat.jpg",
-   "why": "Her Oct 29 swipe-book yes",
-   "retired": true,
-   "tnt": true,
-   "order": 7,
-   "name_full": "Holy Mahj (Bluest Blooms, retired)"
-  },
-  {
-   "group": "yes",
    "name": "Linen Blossom",
    "brand": "Bougie Mahjong",
    "card": "assets/cards/sunday-blues/sunday-blues-mahjong-tiles-bougie-mahjong-linen-blossom-mat.jpg",
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": true,
-   "order": 8
+   "order": 7,
+   "img": "assets/albums/sunday-blues/mats/bougie-mahjong-linen-blossom.jpg",
+   "rerender": "Re-rendered Dec 31 2026 at 2x from Bougie's 4724px flat photo (front-mat-linen-blossom.png); soft painted art, allowed in config/card-sharpness-ok.json"
   },
   {
    "group": "yes",
@@ -96,7 +87,7 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 9
+   "order": 8
   },
   {
    "group": "yes",
@@ -106,7 +97,7 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 10
+   "order": 9
   },
   {
    "group": "yes",
@@ -116,7 +107,7 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 11
+   "order": 10
   },
   {
    "group": "yes",
@@ -126,7 +117,7 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 12
+   "order": 11
   },
   {
    "group": "yes",
@@ -136,7 +127,7 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 13
+   "order": 12
   },
   {
    "group": "yes",
@@ -146,7 +137,7 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 14
+   "order": 13
   },
   {
    "group": "yes",
@@ -156,7 +147,7 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 15
+   "order": 14
   },
   {
    "group": "yes",
@@ -166,7 +157,7 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 16,
+   "order": 15,
    "name_full": "Bespoke x Brooks Brothers Oxford Classic (Side B: Navy)"
   },
   {
@@ -177,7 +168,9 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 17
+   "order": 16,
+   "img": "assets/albums/sunday-blues/mats/bam-bird-boutique-deco-dragon-indigo.jpg",
+   "rerender": "Re-rendered Dec 31 2026 at 2x from Bam Bird's 4000x6000 Indigo variant photo (BamBird_Origami_and_others-181.jpg)"
   },
   {
    "group": "yes",
@@ -187,7 +180,7 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 18,
+   "order": 17,
    "name_full": "Vegan Leather – Navy"
   },
   {
@@ -198,17 +191,7 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 19
-  },
-  {
-   "group": "yes",
-   "name": "Vanderbilt",
-   "brand": "Oh My Mahjong",
-   "card": "assets/cards/sunday-blues/sunday-blues-mahjong-tiles-oh-my-mahjong-vanderbilt-mat.jpg",
-   "why": "Her Oct 29 swipe-book yes",
-   "retired": false,
-   "tnt": false,
-   "order": 20
+   "order": 18
   },
   {
    "group": "yes",
@@ -218,7 +201,7 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 21
+   "order": 19
   },
   {
    "group": "yes",
@@ -228,7 +211,7 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 22
+   "order": 20
   },
   {
    "group": "yes",
@@ -238,7 +221,7 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 23
+   "order": 21
   },
   {
    "group": "yes",
@@ -248,7 +231,7 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 24,
+   "order": 22,
    "name_full": "Calista Neoprene"
   },
   {
@@ -259,7 +242,7 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 25,
+   "order": 23,
    "name_full": "Peacock Garden Leatherette"
   },
   {
@@ -270,7 +253,7 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 26
+   "order": 24
   },
   {
    "group": "yes",
@@ -280,7 +263,7 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 27
+   "order": 25
   },
   {
    "group": "yes",
@@ -290,7 +273,7 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 28,
+   "order": 26,
    "name_full": "Midnight Wildflowers with Camel Fringe"
   },
   {
@@ -301,7 +284,7 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 29
+   "order": 27
   },
   {
    "group": "yes",
@@ -311,7 +294,7 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 30
+   "order": 28
   },
   {
    "group": "yes",
@@ -321,7 +304,7 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 31
+   "order": 29
   },
   {
    "group": "yes",
@@ -331,7 +314,7 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 32
+   "order": 30
   },
   {
    "group": "yes",
@@ -341,7 +324,7 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 33
+   "order": 31
   },
   {
    "group": "yes",
@@ -351,7 +334,7 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 34
+   "order": 32
   },
   {
    "group": "yes",
@@ -361,17 +344,19 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 35
+   "order": 33
   },
   {
    "group": "yes",
-   "name": "Deco Neoprene",
+   "name": "Deco",
    "brand": "Bam Bird Boutique",
-   "card": "assets/cards/sunday-blues/sunday-blues-mahjong-tiles-bam-bird-boutique-deco-neoprene-mat.jpg",
+   "card": "assets/cards/sunday-blues/sunday-blues-mahjong-tiles-bam-bird-boutique-deco-mat.jpg",
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 36
+   "order": 34,
+   "img": "assets/albums/sunday-blues/mats/bam-bird-boutique-deco.jpg",
+   "rerender": "Renamed from 'Deco Neoprene' (material word out of the title, Dec 10 rule); re-rendered Dec 31 2026 at 2x from Bam Bird's flat 3517x5276 photo"
   },
   {
    "group": "yes",
@@ -381,8 +366,10 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 37,
-   "name_full": "MCM – Geo Bloom- Blue"
+   "order": 35,
+   "name_full": "MCM – Geo Bloom- Blue",
+   "img": "assets/albums/sunday-blues/mats/bam-bird-boutique-mcm-geo-bloom-blue.jpg",
+   "rerender": "Re-rendered Dec 31 2026 at 2x from Bam Bird's 3834x5751 photo (mcm-neoprene-mahjong-mats listing image 21; corner crop, turned 180 degrees so the leaf border runs top and left as on the old card). The old listing handle is gone; the mat is sold under mcm-neoprene-mahjong-mats (Geo Bloom- Blue)."
   },
   {
    "group": "yes",
@@ -392,7 +379,7 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 38
+   "order": 36
   },
   {
    "group": "yes",
@@ -402,7 +389,7 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 39
+   "order": 37
   },
   {
    "group": "yes",
@@ -412,7 +399,7 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 40
+   "order": 38
   },
   {
    "group": "yes",
@@ -422,7 +409,7 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 41,
+   "order": 39,
    "name_full": "Vegan Leather – Slate Blue"
   },
   {
@@ -433,7 +420,7 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 42
+   "order": 40
   },
   {
    "group": "yes",
@@ -443,7 +430,7 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 43,
+   "order": 41,
    "name_full": "Flourish Neoprene"
   },
   {
@@ -454,7 +441,7 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 44
+   "order": 42
   },
   {
    "group": "yes",
@@ -464,7 +451,7 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 45,
+   "order": 43,
    "name_full": "Let's Be Refined! – Soft Blue"
   },
   {
@@ -475,7 +462,9 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 46
+   "order": 44,
+   "img": "assets/albums/sunday-blues/mats/luxe-mahjong-the-polo-club.jpg",
+   "rerender": "Re-rendered Dec 31 2026 at 2x from Luxe's 3024x4032 flat corner photo (listing image 8); the old 1170px flat render was soft"
   },
   {
    "group": "yes",
@@ -485,7 +474,7 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 47
+   "order": 45
   },
   {
    "group": "yes",
@@ -495,7 +484,7 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 48
+   "order": 46
   },
   {
    "group": "yes",
@@ -505,7 +494,7 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 49,
+   "order": 47,
    "name_full": "Bandana – Blue/Pink accents"
   },
   {
@@ -516,7 +505,7 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 50
+   "order": 48
   },
   {
    "group": "yes",
@@ -526,7 +515,7 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 51,
+   "order": 49,
    "name_full": "Bespoke x Brooks Brothers Oxford Classic (Side A: Oxford Stripe)"
   },
   {
@@ -537,7 +526,7 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 52
+   "order": 50
   },
   {
    "group": "yes",
@@ -547,7 +536,7 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 53
+   "order": 51
   },
   {
    "group": "yes",
@@ -557,7 +546,7 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 54,
+   "order": 52,
    "name_full": "Let's Be Refined! – Refined Blue/Soft Blue Border"
   },
   {
@@ -568,7 +557,7 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 55
+   "order": 53
   },
   {
    "group": "yes",
@@ -578,7 +567,7 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 56
+   "order": 54
   }
  ]
 }

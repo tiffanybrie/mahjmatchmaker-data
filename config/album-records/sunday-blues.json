@@ -14,7 +14,8 @@
  "notes": [
   "Rebuild on the Album Playbook (Nov 8). Her Oct 29 swipe yeses (56 cards, assets/cards/sunday-blues) are kept as yeses (A YES IS A YES); the 31 post-swipe mats become New finds.",
   "Tile-side racks: one pair on every card. Mat-side racks: rotate, max 6 cards per rack.",
-  "Held for Sunday's ~Thanksgiving restock (config/release-calendar.json sunday-blues-rerelease); launch kit built before go-live (CLAUDE.md ALBUM LAUNCH = ANNOUNCED)."
+  "Held for Sunday's ~Thanksgiving restock (config/release-calendar.json sunday-blues-rerelease); launch kit built before go-live (CLAUDE.md ALBUM LAUNCH = ANNOUNCED).",
+  "Dec 31 2026 album-format pass (Claude): Holy Mahj (Tigre de Tartan, retired) and Vanderbilt (OMM, retired Nov 11) moved from her yeses to Left out by the retired rule; 54 swipe yeses remain. Re-rendered at 2x from brand full-size photos: Linen Blossom, Deco Dragon (Indigo), Deco (was 'Deco Neoprene'), The Polo Club, MCM Geo Bloom Blue (racks and code band unchanged from her Oct 29 cards). Mahjong Row & Co. mats stay (Midnight Garden, Marigold, Spring Awakening Warm Honey)."
  ],
  "spec": "scripts/albumcard/specs/sunday-blues_nov21.json",
  "leftout": {
@@ -230,5 +231,28 @@
  "her_picks_ok": [
   "Linen Blossom"
  ],
- "her_picks_ok_source": "in her 56 swipe-book yeses (TNT rec)"
+ "her_picks_ok_source": "in her 56 swipe-book yeses (TNT rec)",
+ "discovery": {
+  "at": "2026-12-31T14:45:00-05:00",
+  "searches": [
+   {
+    "where": "Google",
+    "terms": "navy and ivory mahjong mat gold border",
+    "hits": "OMM Vanderbilt (retired by OMM, still at a few gift shops: Presence of Piermont, 13 Hublane); Mahjong by SI navy mats at Target (Navy or Never, Gilt Edge, Indigo Garden, Anchors Aweigh); Etsy prints"
+   },
+   {
+    "where": "Google / Etsy",
+    "terms": "navy chinoiserie mahjong mat etsy",
+    "hits": "Etsy blue pagoda / koi / lotus chinoiserie prints (non-partner print shops, ~$50-90); nothing better than the catalog navy chinoiserie mats already in the pool"
+   },
+   {
+    "where": "Google",
+    "terms": "Sunday Mahjong Sunday Blues tiles matching mat",
+    "hits": "Sunday sells no Blues-specific mat; its own mats (Blue Gingham, Blue Rattan, Premium line) are already in the album or New finds"
+   }
+  ],
+  "new_finds": [],
+  "misses_added": [],
+  "note": "Light search Dec 31 2026. Mahjong by SI's mats are still sold at Target (so Gatsby and Highland Heritage Plaid stay, though mahjongco.com no longer lists them). No new partner mat to bring in."
+ }
 }
