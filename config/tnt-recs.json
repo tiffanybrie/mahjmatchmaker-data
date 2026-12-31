@@ -2420,28 +2420,30 @@
     "Etsy Preppy Tiger",
     "Beachy Mahj Octopus (Etsy)"
    ],
-   "other_groups": [
-    {
-     "group": "Mahjong Tablescapes",
-     "scanned": "2026-12-30",
-     "terms": [
-      "peace love mahjong mod french blue"
-     ],
-     "posts_seen": 30,
-     "recs": [],
-     "note": "No pairing post for Mod French Blue. Posts are Peace Love racks with other tiles, rack-fit questions, and Beachy Mahj's octopus mat with the Mod tiles. One 'I've ordered these fun tiles but need mat suggestions' post (tiles not named in the preview; not opened)."
-    },
-    {
-     "group": "Mahjong Madness - Buy/Sell/Trade/Tablescapes/Advice",
-     "scanned": "2026-12-30",
-     "terms": [
-      "peace love mahjong mod french blue"
-     ],
-     "posts_seen": 28,
-     "recs": [],
-     "note": "Buy/sell posts only (several Mod French Blue sets for sale or wanted; one sold 'with coordinating mat'). No mat recs."
-    }
-   ]
+   "other_groups": {
+    "scanned": "2026-12-30",
+    "how": "Claude in her Chrome, read only; group search 'peace love mahjong mod french blue' in each; post previews read, about 30 posts each, not to the end",
+    "terms": [
+     "peace love mahjong mod french blue"
+    ],
+    "groups": [
+     {
+      "name": "Mahjong Tablescapes",
+      "url": "https://www.facebook.com/groups/793859083054812/",
+      "found": "No pairing post for Mod French Blue. Posts are Peace Love racks with other tiles, rack-fit questions, and Beachy Mahj's octopus mat with the Mod tiles. One 'I've ordered these fun tiles but need mat suggestions' post (tiles not named in the preview; not opened).",
+      "members": "not read",
+      "posts_seen": 30
+     },
+     {
+      "name": "Mahjong Madness - Buy/Sell/Trade/Tablescapes/Advice",
+      "url": "https://www.facebook.com/groups/1271377164695791/",
+      "found": "Buy/sell posts only (several Mod French Blue sets for sale or wanted; one sold 'with coordinating mat'). No mat recs.",
+      "members": "not read",
+      "posts_seen": 28
+     }
+    ],
+    "note": "No mat recommendations for Mod French Blue in either group. Mahjong Community, The Mahj Lounge and Mahjong Table were not searched this time."
+   }
   }
  }
 }
