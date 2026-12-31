@@ -19,7 +19,7 @@ body{{margin:0;width:1080px;height:1350px;overflow:hidden;background:#000;positi
 h1{{font:400 {fs}px/1.0 Caprasimo;margin:14px 0 0;text-shadow:0 2px 10px rgba(0,0,0,.35)}}
 .our{{position:absolute;left:50%;transform:translateX(-50%);top:915px;width:560px}}
 .bar{{position:absolute;left:50%;transform:translateX(-50%);top:1010px;width:380px}}
-.p,.f,.c,.our,.bar{{z-index:1}}{'.f,.our{filter:brightness(0) invert(16%) sepia(52%) saturate(2400%) hue-rotate(317deg)}h1{text-shadow:none}' if dark else ''}</style></head><body><div class="bg"></div><div class="p"></div><div class="f"></div>
+.p,.f,.c,.our,.bar{{z-index:1}}{('.f,.our{'+os.environ.get('COVER_DARK_FILTER','filter:brightness(0) invert(16%) sepia(52%) saturate(2400%) hue-rotate(317deg)')+'}h1{text-shadow:none}') if dark else ''}</style></head><body><div class="bg"></div><div class="p"></div><div class="f"></div>
 <div class="c"><img class="lg" src="{os.path.abspath(logo)}"><h1>{title}</h1></div>
 <img class="our" src="{H}/ourlogo.png"><img class="bar" src="{os.path.join(HERE, 'tagbar_fym.png')}"></body></html>'''
 d = tempfile.mkdtemp(); hf = os.path.join(d, 'cover.html'); open(hf, 'w').write(html)
