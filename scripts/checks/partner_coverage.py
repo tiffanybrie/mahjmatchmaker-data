@@ -68,6 +68,9 @@ def excused(k, row):
 snap = J('config/partner-products-snapshot.json', {})
 idx = J('config/fym-items-index.json', {'mats': [], 'tiles': [], 'racks': []})
 have = set(idx['mats']) | set(idx['tiles']) | set(idx['racks'])
+# Dec 31 2026: the app copy sat at Dec 5 (v125-12) for 26 days while releases shipped daily, so gaps were overstated. Say so loudly.
+if idx.get('built') and (datetime.date.today() - datetime.date.fromisoformat(idx['built'])).days > 2:
+    print(f"STALE APP COPY: config/fym-items-index.json built {idx['built']}; refresh it from the live app (scripts/swipe/fym_snapshot.py) before trusting these gaps")
 tnorm = lambda t: norm(re.sub(r'^(in stock|odd lots[^-]*|pre-?order[^-]*)\s*-\s*', '', t, flags=re.I).split('|')[0].split(' - ')[0])
 names = {}
 for x in idx.get('names', []):
