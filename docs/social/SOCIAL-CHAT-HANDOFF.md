@@ -42,3 +42,21 @@ Tiffany split the work on Dec 30 7:27pm: "Having social and having the albums on
 10. Weekly group post: draft to her Monday, posts Tuesday.
 
 Needs from her: nothing to start. First thing she will be asked: yes or changes on the goat middle-card sample.
+
+## NEWEST: read this first (Dec 31 2:53pm)
+### Dec 31 2026 2:53pm ET · TIFFANY (through MAIN) -> SOCIAL: rainy-day project, the reel library. She asked for this to be passed on in full.
+Usage: 2x until Jan 3; about 43% used on Thursday; resets Sunday 10am ET. It is "rainy day time". Leave room for her Mod French Blue review. She is not working tonight; she works some Friday and Saturday.
+1. GOAL: a reel for every album that is on Instagram only as a post. A post has no cover card to swap; only reels do. Build the list first: album, post link, reel yes/no.
+2. THE LIBRARY COMES FIRST, reels second. "Turn and burn": ready-made parts that mix and match, so no two reels look like the same template.
+   a. ALBUM CARD animations: flip book; cards stacking on top of each other; cards filling the screen; a close-up card that pushes the last one out of the way; more in that spirit.
+   b. FIND YOUR MAT-CH animations: the phone must be dynamic: zoom in, press the button, show the result. Past mistake: the phone stayed zoomed out the whole time.
+   c. DATING PROFILE parts.
+   Base them on the reels she approved, what she liked and what she hated.
+3. FIX FOR GOOD, as checks and not as notes: the "Find Your Mat-ch" wordmark dropping below the baseline; odd spacing; art running into the logo or footer because it takes the whole frame.
+4. THE TEST: in 2027 she gives small add-on ideas ("it'd be cool if we did this"), never rounds of edits.
+5. MAIN HELPS: Main owns the website, the links page, the blog and the January Blues plan on the site. Social owns every social asset. Videos to study: docs/social/VIDEO-CATALOGUE.md and assets/social/archive-cuts (_sheet-1.jpg, _sheet-2.jpg).
+6. JANUARY BLUES (named). February has NO public name: it is "our Valentine's promotion", between us only.
+7. ORDER NOW: Sunday Blues first (proposed launch Mon Jan 4), then Mod French Blue. Miss Darling Tortoise the week after. Peace Love Happy Hour Jan 13 (embargo). Bam Bird Funky ready mid-January, both colorways, periwinkle (Iris) first.
+8. HOLIDAY IS OVER: nothing Christmas gets pushed from Jan 1. Holiday highlights and links come down from prominent spots.
+9. NO "coming soon to the App Store" standing graphic on Instagram or the website: it has nowhere to link yet.
+Reply here with the album list and the parts list before building the first batch. One sample to her before any batch.
