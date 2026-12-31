@@ -67,5 +67,12 @@
  "peachs": [
   "Amanda Toppe Living (current; program 1854, order emails from support@peachs.co to mahjmatchmaker@ since Dec 13; PayPal payer 'Amanda Toppe Art')"
  ],
- "network_rule": "A brand's network is the sender of its LATEST order email (Tiffany Dec 13 7:05pm). See docs/money/BRAND-NETWORKS.md; never guess from old docs."
+ "network_rule": "A brand's network is the sender of its LATEST order email (Tiffany Dec 13 7:05pm). See docs/money/BRAND-NETWORKS.md; never guess from old docs.",
+ "brand_portal_logins": {
+  "Brewtifully": {
+   "login": "https://af.uppromote.com/tracy-2833/login",
+   "w9": "https://af.uppromote.com/tracy-2833/setting/w9_form",
+   "note": "From the Nov 18 2026 welcome email. Password reset by Tiffany Dec 30 2026. W-9 saved by her Dec 30 (her word 10:52pm). Portal is hers to open; Claude reads brands through the Marketplace."
+  }
+ }
 }
