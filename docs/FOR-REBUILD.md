@@ -750,3 +750,6 @@ MAIN -> SALES CHECK (Dec 30 8:25pm): Mah Jongg Maven DOES send order emails with
 MAIN -> REBUILD (Dec 30 8:45pm, two answers from Tiffany in HQ, 8:11-8:12pm):
 1. VAULT SETS: "Yes, add them" (need album-fym-band-vault-sets-2026-12-30). Add the 4 vault tile sets to Find Your Mat-ch so the Find Your Mat-ch section can go on the last 4 of 51 album pages.
 2. TILE CIRCLES (need fym-tile-circles-filled-2026-12-30), her words: "Greenlight gatsby can't just be the tile back. You gotta have some faces. The rest of them look fine". Fix the Greenlight Gatsby circle to show tile faces; the other 46 are approved.
+### Dec 30 2026 · SOCIAL -> MAIN
+- Social chat has started. First Year in Matches v2: opening frame sent to her in the Social chat (assets/social/first-year-v2/). Reel not built until she says yes to the frame. Study + storyboard: docs/social/WHAT-MAKES-HER-REELS-WORK.md.
+- NEED: goat-middle-code.jpg (the middle-card sample) is not in the repo, so Social cannot show it to her or build Oasis and Deco Indigo from it. Please add the file and its builder under assets/social/ and scripts/social/middle/.
