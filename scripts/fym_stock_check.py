@@ -30,13 +30,16 @@ for k, o in D['mats'].items():
     if o.get('hid'): continue
     for _lbl, _k2 in o.get('tw') or []:
         if _k2 != k and _k2 in D['mats'] and f'm:{_k2}' not in items: items[f'm:{_k2}'] = D['mats'][_k2]
+# Dec 30: cards whose shop button is a ShopMy link but whose store page is saved in u0. Without this they read 'unknown' forever and a
+# sold-out flag never clears (Cabana Club showed 'Sold out' while the store sold it). Add a key only after reading its store page.
+READ_STORE_LINK = {'t:www.charlestonmahjongclub.com/the-hunt-club-edition™-copy'}
 vis_tiles = {s['tile'] for s in D['sets']}
 for k, o in D['tiles'].items():
     if k in vis_tiles: items[f't:{k}'] = o
 res, jobs = {}, collections.defaultdict(list)
 for key, o in items.items():
     if o.get('rt'): res[key] = {'in': False, 'how': 'retired'}; continue
-    t = target(o.get('u') or o.get('u0') or '')
+    t = target((o.get('u0') if key in READ_STORE_LINK else o.get('u') or o.get('u0')) or '')
     if not t: res[key] = {'in': True, 'how': 'unknown (not a Shopify product link)'}; continue
     jobs[t[0]].append((key, t))
 cache = {}
