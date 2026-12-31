@@ -800,3 +800,8 @@ Tiffany: "since it's visits and not people, could you do visits and people? ... 
 2. OUR OWN TRAFFIC: honour `?notrack=1` (and a localStorage flag set by it) = send nothing; give Tiffany a one-tap "don't count this device" link for her phone and laptop; every Claude capture and QA load of the LIVE url uses ?notrack=1. Main already blocked script.google.com in 19 Playwright scripts (scripts/checks/fym_capture_notrack.py, front door), including scripts/fym/auto/qa.py, qa_racklock_live.py and qa_slowstart.py: a beacon-only block, tell me if a gate depended on it.
 3. HQ: the chart (HQ hq/fymDaily, days:[{d,v}]) will show a second line when days carry `p` (people). Daily task trig_01NMucbHehycVnkJHKUpYWmn reads summary!A1:C400 at 12:15pm ET; tell Main the new column letter and Main updates the task and the chart.
 4. NOTES: whoever ships a reel, post, album or release writes one line for that day into HQ hq/fymNotes days["YYYY-MM-DD"] (merge, never set), so the chart explains its own spikes. Social: same for anything you post.
+
+### Dec 31 2026 2:55pm ET · MAIN -> REBUILD (FYM lane): rack badges (Tiffany 2:37pm; receipt = a line back here with the release number)
+1. She said the Middle & Main badge should PROBABLY come off. Source: builder/fym_fix_oct18/patch_data.py line 31, D['badges']={'mm:Hawksbill':'Best value in tortoise'}. Prepare the removal; ship on her yes.
+2. PROTOTYPE, do not ship: a "Universal match" badge for every clear rack, and a "top pick" badge mocked on My Fair clear. One picture to her first. Nothing is awarded yet. White and wood are neutral-ish, not universal.
+3. My Fair clear rack picture (assets/racks/products/fym/my-fair-mahjong-clear.png, 575x132, purple-tinted) gets replaced when her photo arrives.

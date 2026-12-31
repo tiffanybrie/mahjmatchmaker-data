@@ -98,3 +98,12 @@ So Middle + Main Mahjong is the heaviest + most affordable + also has some featu
 - ROYAL MAHJONG SOCIETY (theroyalmahjongsociety.com/products.json): the store lists only "Mahjong Rack - Clear" and "Mahjong Racks - White", $52, 18.5", ATTACHED pushers, with a logo canvas bag. NO tortoise pusher product or variant in the store data. Our Dec 30 invite to Royal said "your clear racks with the tortoise pushers": that product is not in their store data. Photos not checked. If Royal replies, ask them what they would send before counting them in the guide; do not name a Royal tortoise pusher anywhere.
 - FIRST YES: Mahj Mood replied Dec 31 6:47am ET: "more than happy to send a set" (Scalloped Tortoise racks and pushers); asks her to confirm the shipping address. Reply drafted for her yes (HQ need tortoise-mahj-mood-reply-2026-12-31). Counts toward the 16.
 - Woodlands: holiday auto-reply only (Dec 30 10:02pm). No reply yet from Mahjong Register, Royal, Bam Bird, Anders Ruff, Sweet Jojo, YOLO, Noli June (inbox read Dec 31 8:49am).
+
+## Dec 31 2026 2:37pm ET (Tiffany): who is in, and what is on the way
+- BAM BIRD BOUTIQUE IS IN: a sample of the NEW version of the Lucite racks (launching soon). It is a LOAN; Tiffany ships it back. Courtney sends it when she is back in the office next week. Tiffany asked for callouts, boxing, accessories (rack bag, cloth) and any price change; sneak peek before it goes live. Travel racks declined.
+- MY FAIR, ordered by Tiffany Dec 31: Wavy-Tortoiseshell pusher add-on + Wavy-Appaloosa pusher add-on ($55 each, $49.50 with code; $113.08 total; estimated delivery Thu Jan 7).
+- NEW ROWS: My Fair clear rack + Wavy-Tortoiseshell pusher; My Fair clear rack + Wavy-Appaloosa pusher; My Fair Tortoiseshell racks (already row 1).
+- Price check for the My Fair rows (store read Dec 31): Tortoiseshell set $150 (her grid and script say $125: her words, she decides); clear $125 + pushers $55 = $180 for the clear + tortoise look.
+- PHOTO OWED BY TIFFANY: My Fair clear rack. The best picture on file is 575x132 and purple-tinted.
+- PUBLICATION: she told Courtney "late January / early Feb". Virora was told January 2027. Raise with her if it slips past Jan 31.
+- BADGES, PROTOTYPE ONLY, nothing awarded: "Universal match" for clear racks (clear is the only truly universal one; wood and white are neutral-ish); My Fair is her likely top pick for clear.
