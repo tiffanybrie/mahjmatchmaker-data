@@ -1,20 +1,18 @@
 # Tortoise rack guide: invite emails (DRAFTS, nothing sent; each needs her yes on this exact text)
 Rewritten Dec 30 2026 7:25pm ET after her notes: all candidate brands, not two; every invite lists the brands already in the guide. From mahjmatchmaker@, Gmail web, her signature. In hand by Fri Jan 15 2027. Shipping address added Dec 30 7:14pm (her message). STILL NEEDED: a contact address for Woodlands; Royal's tortoise pusher product name.
 
-## Woodlands Mahjong Society (NOT A PARTNER: affiliate question + set)
+## Woodlands Mahjong Society (NOT A PARTNER: affiliate question + racks) — DRAFT 2, Dec 30 8:45pm, after her 8:38pm notes (sell Mahj Matchmaker: albums + Find Your Mat-ch, no "discount codes" line; "tortoise racks", any of their three; the list of racks in the guide goes under the signature)
 Subject: Your tortoise racks + an affiliate question
 
-Hi [name],
+Hi,
 
-I'm Tiffany from Mahj Matchmaker. We match mats, racks and tiles, and share partner discount codes with our readers.
+I'm Tiffany from Mahj Matchmaker. We match mats, racks and tiles through mock-up match albums, and you can see the whole library here: mahjmatchmaker.com/mahjong-tile-matches. We also recently launched Find Your Mat-ch, a mat matching tool that's heading to the App Store soon and is already getting a lot of use on our website.
 
-Two things. First, do you have an affiliate program? I'd love to add Woodlands to our partner brands.
+Two things. First, do you have an affiliate program? I'd love to add Woodlands to our partner brands and get you loaded into Find Your Mat-ch.
 
-Second, we're building a side-by-side comparison of tortoise mahjong racks: every set weighed, measured and photographed the same way. Your tortoiseshell racks come up again and again when players ask which to buy, and the guide wouldn't be complete without them.
+Second, we're building a side-by-side comparison of tortoise racks, every set weighed, measured and photographed the same way. Yours come up again and again when players ask which to buy, and the piece wouldn't be complete without them.
 
-Already in the guide: Oh My Mahjong, Miss Mahjong, Sunday Mahjong, My Fair Mahjong, The Mahjong House, Tigre de Tartán, Middle & Main, Mahj Tile Haus and Virora.
-
-Would you be open to gifting or lending your Tortoiseshell Acrylic Mahjong Racks (Classic or Blonde)? I'd need it in hand by Friday, January 15, and a loaned set comes straight back after the shoot.
+Would you be open to gifting or lending your tortoise racks? Any that you'd like in the piece are welcome. If I had to pick one, it would be whichever is closest to Virora's scalloped orange tortoise, since readers will compare those two directly. I'd need them in hand by Friday, January 15, and a loaned set comes straight back after the shoot.
 
 Shipping address:
 Tiffany Emery
@@ -23,6 +21,18 @@ Crestwood, KY 40014
 
 Thank you,
 Tiffany
+
+Racks in the comparison so far:
+- Virora Orange Tortoiseshell (scalloped)
+- Tigre de Tartán Blonde Tortoise (scalloped)
+- Sunday Mahjong Classic Tortoise
+- Sunday Mahjong Light Tortoise
+- Miss Mahjong Dark Tortoise Classic
+- Middle & Main Hawksbill Heritage
+- Mahj Tile Haus Tortoiseshell
+- My Fair Mahjong tortoise
+- The Mahjong House tortoise
+- Oh My Mahjong Tortoise Shell
 
 ## Bam Bird Boutique (partner)
 Subject: Your tortoise racks in our side-by-side comparison guide?
