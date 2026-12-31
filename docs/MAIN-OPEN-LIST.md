@@ -48,7 +48,9 @@ Every row is OPEN (Claude can do it), BLOCKED (one named unblocker) or SCHEDULED
 
 ## OMM CODE PAGE, plan from Dec 31 12:50am (needs her yes before any of it starts; nothing touches the code page)
 - HANDS OFF through about Jan 26 (3-4 weeks from the Dec 29 revert): no edits, no re-dates, no indexing request. Already the rule; now has an end date to review.
-- LINKS (the main limit): teacher directories card on HQ (her answer pending); ask the partner brands she talks to (Bam Bird, Virora, Peace Love) for a link to the code page or Find Your Mat-ch; Pinterest pins to the code page when Pinterest restarts.
+- LINKS (the main limit): teacher directories card on HQ (her answer pending); (DROPPED Dec 31 12:52am, her rule: partner brands never link to us, never ask them) other real outside links: instructor directories such as mahjong4friends.com (Kentucky listing), local Louisville press and event listings; Pinterest pins to the code page when Pinterest restarts.
 - THIRD PARTIES NAMING THE CODE: coupon sites (SimplyCodes note not before Jan 3; her rules in memory coupon-sites) and the code printed on the Instagram grid (Social).
 - LATER, her call: a SEPARATE honest-review blog post that links to the code page (her words, dictated; Claude never speaks for her on products).
 - TO VERIFY: read Mockingbird Magnolia's review page and code page side by side with ours (AI Mode's description is unverified).
+
+- WATCH TASKS THAT RAN BUT READ NOTHING (Dec 27-30): Mahji Mentor group, Instagram likes, Stories. OPEN: a check that turns 'not read' two runs in a row into a red-box item with one action for her (a sign-in), instead of a log line. Mentor group read by Main Dec 31 12:55am: nothing new.
