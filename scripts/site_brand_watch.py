@@ -600,11 +600,17 @@ if _feed_items:
 # Each brand name links to our code page for that brand. The image is the hub's partner graphic (_CODES_IMG: change it when the hub's changes).
 _CODES_IMG = 'https://images.squarespace-cdn.com/content/v1/69b1d01289d0f8016ee3d508/5dda627f-cd2c-4b6a-874c-af7b072996b3/Partner+Brands+Dec+9+2026.jpg'
 _codeshtml = ''
-try: _BC = json.load(open(R + 'config/brand-watch-codes.json'))['brands']
+# TIED TO THE HUB (Tiffany Dec 31 2:28am): every build re-reads the live codes hub first, so the list and the graphic can never be a step somebody forgot.
+# If the hub cannot be read (429, timeout) the last good file is kept and the build goes on.
+try:
+    _r = subprocess.run([sys.executable, R + 'scripts/watch/brand_watch_codes.py'], capture_output=True, text=True, timeout=90)
+    print('BRAND WATCH codes sync:', (_r.stdout.strip() or _r.stderr.strip())[:160])
+except Exception as _x: print('BRAND WATCH codes sync: not run, last file kept:', str(_x)[:120])
+try: _BCJ = json.load(open(R + 'config/brand-watch-codes.json')); _BC = _BCJ['brands']; _CODES_IMG = _BCJ.get('image') or _CODES_IMG
 except Exception: _BC = []
 if _BC:
     _li = ''.join(f'<li><a href="{e(b["url"])}"' + (' target="_blank" rel="noopener"' if b['url'].startswith('http') else '') + f'>{e(b["brand"])}</a><span>{e(b["phrase"])}</span></li>' for b in _BC)
-    _cimg = (f'<img class="bw2-cimg" src="{_CODES_IMG}?format=1500w" alt="Mahj Matchmaker partner brands: mahjong discount code MAHJMATCH works at {len(_BC)} mahjong brands including Oh My Mahjong, Bam Bird Boutique, Miss Mahjong and My Fair Mahjong" width="1500" height="1500" loading="lazy" decoding="async" onerror="this.remove()">' if _imgok(_CODES_IMG + '?format=1500w') == 'ok' else '')
+    _cimg = (f'<img class="bw2-cimg" src="{_CODES_IMG}?format=1500w" alt="Mahj Matchmaker partner brands: mahjong discount code MAHJMATCH works at {len(_BC)} mahjong brands including Oh My Mahjong, Bam Bird Boutique, Miss Mahjong and My Fair Mahjong" width="1080" height="1350" loading="lazy" decoding="async" onerror="this.remove()">' if _imgok(_CODES_IMG + '?format=1500w') == 'ok' else '')
     _codeshtml = ('<section class="bw2-codes" id="partner-brand-codes"><h2 class="bw2-h2">Mahjong discount codes for every partner brand</h2>'
                   f'<p class="bw2-feedp">One code, <b>MAHJMATCH</b>, at {len(_BC)} mahjong brands. Each brand name opens its code page with what the code covers.</p>' + _cimg + f'<ul class="bw2-clist">{_li}</ul></section>')
     print('BRAND WATCH codes list:', len(_BC), 'brands; image', 'shown' if _cimg else 'LEFT OUT (did not load)')

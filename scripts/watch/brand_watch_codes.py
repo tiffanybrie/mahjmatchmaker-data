@@ -2,7 +2,7 @@
 """Brand-by-brand code list for the bottom of /brand-watch (Tiffany Dec 31 2026 2:07am: "relisting the codes by name with each brand
 and what the exact discount code is ... an abbreviated version"). Reads the brand list from the LIVE codes hub (/mahjong-discount-codes,
 its ItemList) and each brand's code + saving from config/code-truth.json. Writes config/brand-watch-codes.json, which
-scripts/site_brand_watch.py prints. Run it whenever a partner is added, removed or its terms change (partner onboarding step).
+scripts/site_brand_watch.py prints. scripts/site_brand_watch.py runs it at the start of every build (three times a day), so the list AND the graphic follow the hub with no step to remember.
 Never lists: Yellow Mountain Imports (never on Brand Watch), a brand with no code, a typed code for Tigre de Tartan (image only)."""
 import json, re, subprocess, sys, os, html, unicodedata
 R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))) + '/'
@@ -36,5 +36,13 @@ for n, u in items:
     if t.get('code_visible') == 'image_only': phrase = re.sub(r'\s*with (code )?MAHJMATCH\b', '', phrase, flags=re.I).strip() + ', code on the brand page'   # Tigre: never a typed code beside the name
     url = u if 'mahjmatchmaker.com' not in u and u.startswith('http') else '/' + u.split('mahjmatchmaker.com/')[-1].lstrip('/')
     out.append({'brand': name, 'url': url, 'phrase': phrase})
-json.dump({'_about': 'Built by scripts/watch/brand_watch_codes.py from the live codes hub + config/code-truth.json. Do not hand-edit.', 'brands': out}, open(R + 'config/brand-watch-codes.json', 'w'), indent=1, ensure_ascii=False)
+# THE GRAPHIC IS TIED TO THE HUB (Tiffany Dec 31 2026 2:28am: "Anytime you update the one graphic, you have to update the second graphic. Or maybe tie them together"):
+# the partner graphic on Brand Watch is whichever one the live codes hub shows. Change it on the hub and the next Brand Watch build carries it.
+from collections import Counter
+_g = Counter(re.findall(r'https://images\.squarespace-cdn\.com/content/v1/[^"\s?]*Partner\+Brands[^"\s?]*', s)).most_common(1)
+try: _prev = json.load(open(R + 'config/brand-watch-codes.json')).get('image')
+except Exception: _prev = None
+image = _g[0][0] if _g else _prev
+if not _g: print('brand_watch_codes: hub graphic NOT READ, keeping', _prev)
+json.dump({'_about': 'Built by scripts/watch/brand_watch_codes.py from the live codes hub + config/code-truth.json. Do not hand-edit.', 'image': image, 'brands': out}, open(R + 'config/brand-watch-codes.json', 'w'), indent=1, ensure_ascii=False)
 print(len(out), 'brands written;', 'skipped:', skipped)
