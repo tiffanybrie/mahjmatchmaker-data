@@ -1,14 +1,14 @@
 {
- "checked_at": "2026-12-28T19:11:44Z",
+ "checked_at": "2026-12-31T15:14:08Z",
  "hq_payouts_ids": [],
  "tracker": {
   "slug": "baa7efe7-9730-4fbe-a016-e5943a8ba34d",
   "url": "https://claude.ai/artifact/Q3r6wMhYLqoyJSYnfKmtH2",
   "datasets": {
    "brands": {
-    "version": 38,
-    "updated_at": "2026-12-28T19:12:00Z",
-    "url": "/_blob/5df10b4f1123500c4ced5def10f063bf",
+    "version": 40,
+    "updated_at": "2026-12-31T15:30:00Z",
+    "url": "/_blob/15387d79df65931791f9bf1fd7874477",
     "file": "brands.csv"
    },
    "months": {
@@ -18,15 +18,15 @@
     "file": "months.csv"
    },
    "moves": {
-    "version": 10,
-    "updated_at": "2026-12-28T19:12:00Z",
-    "url": "/_blob/1577dfc26066de1744b9ebcf6e1f71cd",
+    "version": 11,
+    "updated_at": "2026-12-31T15:30:00Z",
+    "url": "/_blob/109922be98f0f8571f14d502faf8370d",
     "file": "moves.csv"
    },
    "payments": {
-    "version": 24,
-    "updated_at": "2026-12-28T19:12:00Z",
-    "url": "/_blob/a92873b05f659ef8eacf995c3b5b4f07",
+    "version": 26,
+    "updated_at": "2026-12-31T15:30:00Z",
+    "url": "/_blob/0b93f77d6128999eff02cd4766aa9a55",
     "file": "payments.csv"
    },
    "paypal": {
