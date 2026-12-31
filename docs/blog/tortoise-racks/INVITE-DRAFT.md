@@ -1,5 +1,5 @@
 # Tortoise rack guide: invite emails (DRAFTS, nothing sent; each needs her yes on this exact text)
-Rewritten Dec 30 2026 7:25pm ET after her notes: all candidate brands, not two; every invite lists the brands already in the guide. From mahjmatchmaker@, Gmail web, her signature. In hand by Fri Jan 15 2027. STILL NEEDED: her shipping address; a contact address for Woodlands; Royal's tortoise pusher product name.
+Rewritten Dec 30 2026 7:25pm ET after her notes: all candidate brands, not two; every invite lists the brands already in the guide. From mahjmatchmaker@, Gmail web, her signature. In hand by Fri Jan 15 2027. Shipping address added Dec 30 7:14pm (her message). STILL NEEDED: a contact address for Woodlands; Royal's tortoise pusher product name.
 
 ## Woodlands Mahjong Society (NOT A PARTNER: affiliate question + set)
 Subject: Your tortoise racks + an affiliate question
@@ -17,7 +17,9 @@ Already in the guide: Oh My Mahjong, Miss Mahjong, Sunday Mahjong, My Fair Mahjo
 Would you be open to gifting or lending your Tortoiseshell Acrylic Mahjong Racks (Classic or Blonde)? I'd need it in hand by Friday, January 15, and a loaned set comes straight back after the shoot.
 
 Shipping address:
-[address]
+Tiffany Emery
+7600 Keller Way
+Crestwood, KY 40014
 
 Thank you,
 Tiffany
@@ -36,7 +38,9 @@ Already in the guide: Oh My Mahjong, Miss Mahjong, Sunday Mahjong, My Fair Mahjo
 It will be an evergreen article on our site with a Reel and Stories, built to grow as new racks join. If you'd like to be in it, you're welcome to gift or lend a set of your Lucite racks with the tortoise pushers. A loaned set comes straight back after the shoot. To make the first edition I'd need it in hand by Friday, January 15.
 
 Shipping address:
-[address]
+Tiffany Emery
+7600 Keller Way
+Crestwood, KY 40014
 
 No pressure if the timing doesn't work. Later arrivals can be added in an update.
 
@@ -57,7 +61,9 @@ Already in the guide: Oh My Mahjong, Miss Mahjong, Sunday Mahjong, My Fair Mahjo
 It will be an evergreen article on our site with a Reel and Stories, built to grow as new racks join. If you'd like to be in it, you're welcome to gift or lend your Signature racks in Tortoise Club. A loaned set comes straight back after the shoot. To make the first edition I'd need it in hand by Friday, January 15.
 
 Shipping address:
-[address]
+Tiffany Emery
+7600 Keller Way
+Crestwood, KY 40014
 
 No pressure if the timing doesn't work. Later arrivals can be added in an update.
 
@@ -78,7 +84,9 @@ Already in the guide: Oh My Mahjong, Miss Mahjong, Sunday Mahjong, My Fair Mahjo
 It will be an evergreen article on our site with a Reel and Stories, built to grow as new racks join. If you'd like to be in it, you're welcome to gift or lend your clear racks with the tortoiseshell pushers. A loaned set comes straight back after the shoot. To make the first edition I'd need it in hand by Friday, January 15.
 
 Shipping address:
-[address]
+Tiffany Emery
+7600 Keller Way
+Crestwood, KY 40014
 
 No pressure if the timing doesn't work. Later arrivals can be added in an update.
 
@@ -99,7 +107,9 @@ Already in the guide: Oh My Mahjong, Miss Mahjong, Sunday Mahjong, My Fair Mahjo
 It will be an evergreen article on our site with a Reel and Stories, built to grow as new racks join. If you'd like to be in it, you're welcome to gift or lend your Classic or Blonde Tortoise Acrylic Rack Set. A loaned set comes straight back after the shoot. To make the first edition I'd need it in hand by Friday, January 15.
 
 Shipping address:
-[address]
+Tiffany Emery
+7600 Keller Way
+Crestwood, KY 40014
 
 No pressure if the timing doesn't work. Later arrivals can be added in an update.
 
@@ -120,7 +130,9 @@ Already in the guide: Oh My Mahjong, Miss Mahjong, Sunday Mahjong, My Fair Mahjo
 It will be an evergreen article on our site with a Reel and Stories, built to grow as new racks join. If you'd like to be in it, you're welcome to gift or lend your Scalloped Tortoise Acrylic Racks and Pushers. A loaned set comes straight back after the shoot. To make the first edition I'd need it in hand by Friday, January 15.
 
 Shipping address:
-[address]
+Tiffany Emery
+7600 Keller Way
+Crestwood, KY 40014
 
 No pressure if the timing doesn't work. Later arrivals can be added in an update.
 
@@ -141,7 +153,9 @@ Already in the guide: Oh My Mahjong, Miss Mahjong, Sunday Mahjong, My Fair Mahjo
 It will be an evergreen article on our site with a Reel and Stories, built to grow as new racks join. If you'd like to be in it, you're welcome to gift or lend your 20-inch Brown Tortoise Shell scalloped racks. A loaned set comes straight back after the shoot. To make the first edition I'd need it in hand by Friday, January 15.
 
 Shipping address:
-[address]
+Tiffany Emery
+7600 Keller Way
+Crestwood, KY 40014
 
 No pressure if the timing doesn't work. Later arrivals can be added in an update.
 
@@ -162,7 +176,9 @@ Already in the guide: Oh My Mahjong, Miss Mahjong, Sunday Mahjong, My Fair Mahjo
 It will be an evergreen article on our site with a Reel and Stories, built to grow as new racks join. If you'd like to be in it, you're welcome to gift or lend your Blonde Tortoise Pusher House Racks. A loaned set comes straight back after the shoot. To make the first edition I'd need it in hand by Friday, January 15.
 
 Shipping address:
-[address]
+Tiffany Emery
+7600 Keller Way
+Crestwood, KY 40014
 
 No pressure if the timing doesn't work. Later arrivals can be added in an update.
 
@@ -183,7 +199,9 @@ Already in the guide: Oh My Mahjong, Miss Mahjong, Sunday Mahjong, My Fair Mahjo
 It will be an evergreen article on our site with a Reel and Stories, built to grow as new racks join. If you'd like to be in it, you're welcome to gift or lend your Tortoiseshell Straight Edge Racks. A loaned set comes straight back after the shoot. To make the first edition I'd need it in hand by Friday, January 15.
 
 Shipping address:
-[address]
+Tiffany Emery
+7600 Keller Way
+Crestwood, KY 40014
 
 No pressure if the timing doesn't work. Later arrivals can be added in an update.
 
@@ -204,7 +222,9 @@ Already in the guide: Oh My Mahjong, Miss Mahjong, Sunday Mahjong, My Fair Mahjo
 It will be an evergreen article on our site with a Reel and Stories, built to grow as new racks join. If you'd like to be in it, you're welcome to gift or lend your 20-inch Tortoiseshell Acrylic Racks. A loaned set comes straight back after the shoot. To make the first edition I'd need it in hand by Friday, January 15.
 
 Shipping address:
-[address]
+Tiffany Emery
+7600 Keller Way
+Crestwood, KY 40014
 
 No pressure if the timing doesn't work. Later arrivals can be added in an update.
 
