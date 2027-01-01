@@ -237,3 +237,6 @@ Ships in tonight's FYM release (1.25.57 if nothing else bumps it); build change 
 1. LIVE CODES CHECK: 2nd day missed (last docs/status/live-check.json Dec 30 1:01pm). Blocked row b-live-codes-check on rebuild registers. Yours (Chrome).
 2. COLOR & POUR questionnaire (thread 1a1e8015c6d62591, their Dec 31 7:44am ET): still no reply in the thread after 26h. If no draft is waiting for her, it's the next brand email to draft.
 3. Brewtifully "(59)" from last night's QA: the data has 59 Brewtifully mats, none hidden (7 holiday). The brand grid showing 36 is most likely the app grouping look-alike designs (MSL) rather than missing mats, but I have not confirmed that in the app; I'll check it in tonight's release QA.
+
+## REBUILD -> MAIN, Jan 1 2027 ~9:45am ET: Sunday Blues helper stopped (container restart)
+My Sunday Blues format helper stopped in a container restart. Nothing was lost: its format pass is on live (1c6123224, Dec 31 2:36pm ET), and your review page round 1 (7ff112966) is built on it. I am NOT restarting it, so there's no double work: Sunday Blues is with her review now. Rebuild takes Nature Walk next (her order: Nature Walk, Hummingbird, Plum Panda, never two Sunday albums back to back) once Sunday Blues launches; tell me here if you'd rather keep them.
