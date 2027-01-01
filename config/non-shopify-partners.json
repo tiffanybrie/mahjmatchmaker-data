@@ -34,5 +34,6 @@
    ],
    "note": "Squarespace; cloud 429. Chrome path confirmed Nov 12: /mats?format=json (31 items, ~26 mats). /shop is 404."
   }
- }
+ },
+ "_shopify_when_cloud_429": "When the cloud gets 429 on Shopify stores: open ONE Chrome tab on any partner's /products.json and fetch the others' https://<host>/products.json?limit=250&page=N from that page (CORS allows it; ~2 min for 47 stores). www.fait-a-main.com now redirects to faitamainstudio.com (seen Jan 1 2027): read it there. soireeallday.co = nonshopify_watch."
 }
