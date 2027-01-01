@@ -1468,29 +1468,6 @@
   },
   {
    "partner": true,
-   "urgency": "NOW",
-   "found": "2026-12-28T18:30",
-   "date": "2027-01-01",
-   "day": "Fri 1/1",
-   "time": "9am MT (11am ET)",
-   "brand": "Lemondrop Mahjong Co.",
-   "new": true,
-   "tag": "mat",
-   "what": "Four new mats launch Friday 1/1 at 9am MT: A Rosy Affair, Flamingo My Heart, Pretty Fly in Pink and Gilded Garden.",
-   "buy": "https://lemondropmahjongco.com/collections/mats",
-   "url": "https://lemondropmahjongco.com/collections/mats",
-   "source": "brand email Mon 12/28",
-   "source_kind": "email",
-   "new_proof": {
-    "kind": "email",
-    "note": "Lemondrop affiliate sneak peek email Mon 12/28 3:24pm ET"
-   },
-   "added_by": "partner watch Mon 12/28 6:23pm",
-   "hidden": true,
-   "action": "Hidden until a real photo exists: the brand's email has no downloadable image and says it starts sharing images Tue 12/29. Next run: save the brand's IG/email image to assets/launches/lemondrop-four-mats-jan1/, set img, remove hidden."
-  },
-  {
-   "partner": true,
    "urgency": "LATER",
    "found": "2026-12-29T13:45",
    "brand": "Mahj & Vine",
@@ -1539,27 +1516,47 @@
   {
    "partner": true,
    "urgency": "NOW",
-   "found": "2026-12-31T09:50",
-   "brand": "Anders Ruff",
-   "tag": "tiles",
-   "new": true,
+   "found": "2027-01-01T13:30",
    "date": "2027-01-01",
    "day": "Fri 1/1",
-   "time": "Today, Fri 1/1",
-   "what": "Anders Ruff's first drop of 2027 is today, Fri 1/1 (no name yet).",
-   "buy": "https://shop.andersruff.com/collections/bams-and-bubbly-mahjong",
-   "url": "https://shop.andersruff.com/collections/bams-and-bubbly-mahjong",
-   "source": "brand email Thu 12/31",
-   "source_kind": "email",
-   "added_by": "partner watch Thu 12/31 9:23am",
-   "img": "https://cdn.shopify.com/s/files/1/0593/2200/7719/files/bams_bubbly_mahjong_travel_set.jpg?v=1798679964",
+   "time": "Out now, Fri 1/1",
+   "brand": "Lemondrop Mahjong Co.",
+   "new": true,
+   "tag": "mat",
+   "what": "Lemondrop's four new mats are out now: A Rosy Affair, Flamingo My Heart, Pretty Fly in Pink and Gilded Garden.",
+   "buy": "https://lemondropmahjongco.com/products/flamingo-my-heart-mat",
+   "url": "https://lemondropmahjongco.com/products/flamingo-my-heart-mat",
+   "source": "store products.json Fri 1/1 1:30pm ET",
+   "source_kind": "store",
+   "new_proof": {
+    "kind": "email",
+    "note": "Lemondrop affiliate sneak peek email Mon 12/28 3:24pm ET"
+   },
+   "added_by": "partner watch Fri 1/1 1:23pm",
+   "img": "https://cdn.shopify.com/s/files/1/0803/6797/6698/files/flamingo-my-heart-mat-mahjong-422.webp?v=1798409660",
    "history": [
     {
-     "found": "2026-12-31T09:50",
-     "what": "Anders Ruff said its first drop of 2027 arrives Fri 1/1 (no name yet)."
+     "found": "2026-12-28T18:30",
+     "what": "Lemondrop said four new mats arrive Fri 1/1 at 9am MT."
     }
-   ],
-   "action": "Jan 1 roll: dated today, moved to Just dropped per the gate (today = launched). Store check blocked (429), so not yet confirmed what is live; the 9:23am partner watch should confirm."
+   ]
+  },
+  {
+   "partner": true,
+   "urgency": "LATER",
+   "found": "2027-01-01T13:30",
+   "brand": "YOLO Mahjong",
+   "tag": "rack",
+   "restock": true,
+   "date": "2027-01-01",
+   "day": "Fri 1/1",
+   "time": "Out now",
+   "what": "Out now: pre-orders are open for the next batch of Metallic Gold Wooden Racks (20 in, set of 4 with pushers). The first batch sold out.",
+   "buy": "https://yolomahjong.com",
+   "url": "https://www.instagram.com/reel/DhosfBizPYj/",
+   "source": "YOLO Instagram reel Thu 12/31 ~8:48pm ET",
+   "source_kind": "social",
+   "added_by": "partner watch Fri 1/1 1:23pm"
   },
   {
    "partner": true,
@@ -11402,7 +11399,7 @@
    "url": "https://themahjonghouse.com/collections/the-classic-collection"
   }
  ],
- "updated": "2027-01-01T09:45",
+ "updated": "2027-01-01T13:40",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
