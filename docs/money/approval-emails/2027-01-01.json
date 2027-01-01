@@ -1,0 +1,20 @@
+{
+ "searched_at": "2027-01-01T14:30:00Z",
+ "query": "newer_than:3d (approved OR accepted) (application OR \"account has been approved\" OR \"affiliate program\") -\"referral order\" -\"new order\" -commission -\"new referral\"",
+ "threads": [
+  {
+   "id": "1a1e8015c6d62591",
+   "subject": "Re: Affiliate program: Mahj Matchmaker",
+   "from": "Color & Pour (Mandy)",
+   "last": "2026-12-31T12:44:25Z",
+   "snippet": "affiliate questionnaire; not an approval; still unanswered"
+  },
+  {
+   "id": "19be374f0891d44c",
+   "subject": "Re: Affiliate program",
+   "from": "Mah Jongg Maven",
+   "last": "2026-12-31T02:42:33Z",
+   "snippet": "existing partner"
+  }
+ ]
+}
