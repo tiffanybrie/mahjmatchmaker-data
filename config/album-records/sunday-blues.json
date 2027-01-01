@@ -403,6 +403,7 @@
   "round": 1
  },
  "owed": [
+  "TILE RACKS REOPENED (Tiffany Jan 1 2027 3:19pm): Peace Love Navy is OUT on every card (the photo reads almost black). Peace Love Oak stays. Options 1-15 sent (assets/albums/sunday-blues-rack-options). No card is re-rendered and the review page is not republished until she picks.",
   "49 older cards are 1x (1080 wide): re-render the ones she keeps at 2x before launch",
   "12 cards clip the label \"Bird & Bamboo Blackboard Black\" at the right edge: fix in the same re-render",
   "better tile faces (crane, turtle joker, fans are under watermarks)"
@@ -413,5 +414,12 @@
   "round": 1,
   "url": "https://claude.ai/artifact/AzseJbLJc3s3jxF1H2YW64",
   "version": 171
+ },
+ "round1_mat_rack_notes": {
+  "charleston-mahjong-club-brown-vegan-leather": "Remove retro mustard And add in another wood rack option",
+  "oh-my-mahjong-heron": "The racks for the Heron mat should be Miss Mahjong irridescent opal scalloped and sorbet.",
+  "sunday-mahjong-golden-gingham-premium": "Remove retro mustard",
+  "tigre-de-tartan-handbook-plaid": "Remove BB cream rack and pull green or blue from mat",
+  "_source": "her notes on the review page db review/sunday-blues v31, Jan 1 2027 3:18pm; her card order is saved there too"
  }
 }
