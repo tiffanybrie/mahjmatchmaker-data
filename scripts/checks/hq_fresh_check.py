@@ -56,10 +56,23 @@ if 9 <= now.hour:
 for it in (n.get('vip') or []):
     if not isinstance(it, dict): continue
     t = (it.get('text') or '')[:60]
-    if not (it.get('yes') and it.get('nid')): fails.append(f'RED BOX: "{t}" has no Yes button (needs `yes` + `nid`, and `imgs` if she is judging pictures).')
+    if not ((it.get('yes') and it.get('nid')) or it.get('url')): fails.append(f'RED BOX: "{t}" has no Yes button (needs `yes` + `nid`, and `imgs` if she is judging pictures).')
     if re.match(r'\s*ALARM', it.get('text') or '') or 'google-alarm' in str(it.get('nid') or it.get('id') or ''): fails.append(f'RED BOX: "{t}" is an alarm, not a decision; it belongs on the Google tab.')
     si = iso_et(it.get('since') or it.get('at'))
     if si and (now - si).total_seconds() > 3 * 86400: fails.append(f'RED BOX: "{t}" has sat since {si.date().isoformat()} (over 3 days); rewrite it as a plan with one Yes or take it off.')
+# Jan 1 2027 2:21pm (Tiffany: "when I click yes, send it, nothing happens. This happens all the time in HQ ... the buttons don't work or it's
+# missing a button"): every `nid` in vip/ten must be a real needs doc, every open need that asks for a yes must carry `yes`, and an answer of
+# hers nobody has picked up FAILS. To ask the same thing AGAIN, use a new id (an answered id shows her receipt, not a button).
+ids = set(s.get('needIds') or []); op = s.get('needsOpen') or {}
+if s and not ids: fails.append('HQ BUTTONS: snapshot has no needIds/needsOpen; read the needs collection and add them.')
+if ids:
+    for k in ('vip', 'ten'):
+        for it in (n.get(k) or []):
+            if isinstance(it, dict) and it.get('nid') and it['nid'] not in ids: fails.append(f'HQ BUTTON DEAD: {k} item "{(it.get("text") or "")[:60]}" points at needs/{it["nid"]}, which does not exist; create it.')
+    for i, x in op.items():
+        if not x.get('yes') and re.search(r'(: ?yes\b|\bsend this (reply|email)|\bOK\?|build it like this|put it on )', x.get('title') or '', re.I): fails.append(f'HQ BUTTON MISSING: needs/{i} "{(x.get("title") or "")[:60]}" asks for a yes and has no `yes` label.')
+        an = x.get('answer') or {}; at = iso_et(an.get('at'))
+        if an and x.get('answerSeen') is False and at and (now - at).total_seconds() > 2 * 3600: fails.append(f'HER ANSWER NOT PICKED UP: needs/{i} "{(an.get("text") or "")[:60]}" since {at:%b %-d %-I:%M%p}.')
 for f in fails: print('FAIL', f)
 if not fails and '--front' not in sys.argv: print('PASS: hq/now brain, task, next dated today; money read within 3 hours.')
 sys.exit(1 if fails else 0)

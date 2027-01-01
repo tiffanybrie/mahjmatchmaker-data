@@ -1,1 +1,1136 @@
-{"readAt": "2026-12-31T03:56:39Z", "by": "Main hand-off worker Dec 18 3:10pm", "now": {"albumFocus": [{"due": "Ready for you", "text": "Miss Darling Tortoise round 2"}, {"due": "Before Jan 13", "text": "Peace Love Mod French Blue"}, {"due": "Ready by Jan 6, launches Jan 13", "text": "Peace Love Happy Hour, navy (promised, keep private until launch)"}, {"due": "Late January", "text": "Tortoise rack comparison, once Virora's racks arrive"}], "albumFocusAt": "2026-12-28T20:35:00Z", "archivedTen": [{"archivedAt": "2026-12-28T06:50:00-05:00", "id": "asks-watchdog-repo-dec27", "reason": "Tiffany Dec 6 10:38am: \"Watchdog task: no delete/recreate/prompt edits\" (docs/ANSWERS.md). 7th re-creation of the same plumbing card (earlier: watchdog-repo-access-dec26, -dec24, -dec19, -dec17, asks-watchdog-repo-dec22, -write-dec09). Claude plumbing, never her list (CLAUDE.md Dec 9 rule); Main fixes it via docs/OVERDUE.md. Do not re-add."}, {"archivedAt": "2026-12-27T06:47:00-05:00", "id": "watchdog-repo-access-dec26", "reason": "Tiffany Dec 6 10:38am: \"Watchdog task: no delete/recreate/prompt edits\" (docs/ANSWERS.md). 6th re-creation of the same plumbing card (earlier: watchdog-repo-access-dec24, -dec19, -dec17, -write-dec09). Claude plumbing, never her list (CLAUDE.md Dec 9 rule); Main fixes it via docs/OVERDUE.md. Do not re-add."}, {"archivedAt": "2026-12-25T06:50:00-05:00", "id": "watchdog-repo-access-dec24", "reason": "Tiffany Dec 6 10:38am: \"Watchdog task: no delete/recreate/prompt edits\" (docs/ANSWERS.md); the card asked her to replace the watchdog task, the 5th re-creation of the same card (watchdog-repo-dec19, -access-dec17, -write-dec09, asks-watchdog-repo-dec22, -2026-12-23). Closed because she had already answered. Claude plumbing, never her list (CLAUDE.md Dec 9 rule); Main fixes it (handoffs/2026-12-25-hq-cleanup-claude-jobs, docs/OVERDUE.md). Do not re-add."}, {"archivedAt": "2026-12-21T06:50:00-05:00", "id": "lsf-line-dec20", "reason": "Tiffany Dec 20 11:06pm: \"c take it out\" (docs/ANSWERS.md; Main removed the LoveShackFancy note from the Oh My Mahjong page ~11:35pm, live-checked, waiting on the indexing list). Closed because she had already answered. Not re-added."}, {"archivedAt": "2026-12-21T06:50:00-05:00", "id": "indexing-short-dec20", "reason": "Indexing is Claude plumbing, never her list (CLAUDE.md; same as indexing-short-dec19, which she tapped Done Dec 20 12:51am). Card itself said 'Nothing needed from you'. Main owns it: first slot frees ~11:08pm Mon Dec 21, Monday 3:47pm sitting. Do not re-add."}, {"archivedAt": "2026-12-20T06:50:00-05:00", "id": "indexing-short-dec19", "reason": "Tiffany tapped Done on it Dec 20 12:51am ET (talk t1797745888657831). Closed because she had already answered. Indexing is Claude plumbing (CLAUDE.md: Main owns the indexing task; next sitting Mon Dec 21 3:47pm ET), never her list. Do not re-add."}, {"archivedAt": "2026-12-20T06:50:00-05:00", "id": "redflag-macmiller-denied-dec19", "reason": "Tiffany tapped Done on it Dec 19 12:58pm ET (talk t1797703092029765). Closed because she had already answered. A NEW denial writes a new red flag; this one is not re-added."}, {"archivedAt": "2026-12-19T06:50:00-05:00", "id": "watchdog-repo-dec19", "reason": "Tiffany Dec 6 10:38am: \"Watchdog task: no delete/recreate/prompt edits\" (docs/ANSWERS.md); same card as watchdog-repo-access-dec17 re-created under a new id (Dec 9 rule: Claude plumbing, never her list). Closed because she had already answered; fix stays with Main (handoffs/2026-12-19-hq-cleanup-claude-jobs). Do not re-add."}, {"archivedAt": "2026-12-19T06:50:00-05:00", "id": "britt-mills-denied-dec18", "reason": "Britt Mills replied Dec 18 1:12pm ET: system mistake on orders 12/16-12/17, reverted, commissions back on track. Tiffany Dec 18 2:01pm ET (Gmail Sent): \"All good girl, thank you! Happy holidays!\". Closed because she had already answered. Claude keeps watching for new denials (docs/money/BRAND-NETWORKS.md rule); a new denial writes a new red flag. Do not re-add this one."}, {"archivedAt": "2026-12-18T06:50:00-05:00", "id": "watchdog-repo-access-dec17", "reason": "Tiffany Dec 6 10:38am: \"Watchdog task: no delete/recreate/prompt edits\" (docs/ANSWERS.md); the card asked her to replace the watchdog task. Closed because she had already answered. Claude plumbing, never her list (Dec 9 rule); hq/now fyi Dec 18 6:05am says the save is fixed. Do not re-add."}, {"archivedAt": "2026-12-17T06:55:00-05:00", "id": "omm-red-alert-lsf-iris-dec14", "reason": "Tiffany Dec 17 12:26am ET tapped Done on the OMM LoveShackFancy red alert (talk t1797485182143694). Closed because she had already answered. Iris follow-up is Main's job (handoffs/2026-12-17-hq-cleanup-claude-jobs). Do not re-add."}, {"archivedAt": "2026-12-17T06:55:00-05:00", "id": "laptop-closed", "reason": "Laptop is back on (Google check tasks ran again from 12:34am ET Dec 17; watchdog ran 6:34am). Claude plumbing, not her list; superseded."}, {"archivedAt": "2026-12-16T06:50:00-05:00", "id": "handoff-2026-12-01-old-main-to-main-month-roll", "reason": "Tiffany Dec 14 5:34pm: confused why 'Indexing ended short' and the month-roll note were on her Now tab, 'it is Claude's job'; removed then. Re-added a 4th time; removed again Dec 16. Claude plumbing (docs/OVERDUE.md). Do not re-add."}, {"archivedAt": "2026-12-13T19:21:00-05:00", "id": "goat-launch-fb-email-dec11", "reason": "Tiffany Dec 13 7:21pm: not announcing the Year of the Goat album in the Facebook group (price complaints, and it would be too late now). Delete it from her dashboard. Do not re-add."}, {"archivedAt": "2026-12-12T06:50:00-05:00", "id": "goat-launch-graphics-dec10", "reason": "Tiffany Dec 12 12:25am ET tapped Done on the Year of the Goat launch kit review (talk t1797053102967890). Closed because she had already answered; the page, carousel, stories and middle post went live on her Dec 11 6:47pm yes."}, {"archivedAt": "2026-12-12T06:50:00-05:00", "id": "omm-year-of-the-goat-dec10", "reason": "Tiffany Dec 12 12:24am ET tapped Done on the OMM Year of the Goat news card (talk t1797053043935234); OMM news rule: she tapped it seen. Closed because she had already answered."}, {"archivedAt": "2026-12-12T06:50:00-05:00", "id": "handoff-2026-12-01-old-main-to-main-month-roll", "reason": "Claude plumbing (code page month roll), never her item; re-added a third time after the Dec 9 and Dec 11 removals. Main does it (docs/OVERDUE.md month-roll lines). Do not re-add."}, {"archivedAt": "2026-12-11T06:47:00-05:00", "id": "oasis-round2-review-dec10", "reason": "Tiffany Dec 10 ~8:25am ET tapped Done on the Oasis round 2 review (review/oasis v116, round 2, done:true). Closed because she had already answered; applying round 2 is Main's job (handoffs/2026-12-11-hq-cleanup-claude-jobs)."}, {"archivedAt": "2026-12-10T06:52:00-05:00", "id": "google-10aday-approve-dec09", "reason": "Tiffany Dec 9 8:59pm: AI Overview only; top 10 brands 6x/day, OMM 10x/day. Task change is Claude plumbing."}, {"archivedAt": "2026-12-09T11:36:00-05:00", "id": "hero-phone-check-dec09", "reason": "Tiffany Dec 9 11:34am: the hero is not live yet; re-add only after Claude confirms it on the live site."}, {"archivedAt": "2026-12-09T11:10:00-05:00", "id": "watchdog-repo-write-dec09", "reason": "Tiffany Dec 9 11:08am: remove it, it shouldn't be there."}, {"archivedAt": "2026-12-09T10:36:00-05:00", "id": "sale-questions-dec08", "reason": "Tiffany Dec 9 10:30am: sales go in the sale section without asking."}, {"archivedAt": "2026-12-09T10:36:00-05:00", "id": "paypal-unknown-payers", "reason": "Tiffany Dec 9: Kathrine Zell = Let's Mahj On; only Oct-Dec onward is reconciled."}, {"archivedAt": "2026-12-22T06:50:00-05:00", "id": "social-review-dec09", "reason": "Closed because she had already answered. Tiffany Dec 22 12:53am: \"no album reviews, no social from her; Mahj Matchmaker is getting a back burner\" (ANSWERS). Not re-added; she reopens."}, {"archivedAt": "2026-12-22T06:50:00-05:00", "id": "oasis-social-kit-review-dec20", "reason": "Closed because she had already answered. Tiffany Dec 22 12:53am: \"no album reviews, no social from her; Mahj Matchmaker is getting a back burner\" (ANSWERS). Not re-added; she reopens."}, {"archivedAt": "2026-12-22T06:50:00-05:00", "id": "sunset-more-mats-dec20", "reason": "Closed because she had already answered. Tiffany Dec 22 12:53am: \"no album reviews, no social from her; Mahj Matchmaker is getting a back burner\" (ANSWERS). Not re-added; she reopens."}, {"archivedAt": "2026-12-22T06:50:00-05:00", "id": "partner-outreach-batch-dec10", "reason": "Closed because she had already answered. Tiffany Dec 22 1:00am: \"You can do outreach\" (ANSWERS). Not re-added; she reopens."}, {"archivedAt": "2026-12-22T06:50:00-05:00", "id": "indexing-short-dec22", "reason": "Indexing is Claude plumbing, never her list (CLAUDE.md \"NEVER ON HER LIST\"; same as indexing-short-dec19/dec20). Main owns it. Do not re-add."}, {"archivedAt": "2026-12-22T06:50:00-05:00", "id": "handoff-2026-12-01-old-main-to-main-month-roll", "reason": "Claude job (Mahj Pit and Splash code pages carry two dates); Main fixes at next save; never her list. Do not re-add."}, {"archivedAt": "2026-12-23T06:50:00-05:00", "id": "group-post-approve-2026-12-22", "reason": "Tuesday Dec 22 passed unposted (event passed; nothing posts without her yes). Not re-asked as is. Whether next Tuesday's draft comes to her is Main's call under her Dec 22 12:53am \"no social from her\" (handoffs/2026-12-23-hq-cleanup-claude-jobs). Do not re-add."}, {"archivedAt": "2026-12-23T06:50:00-05:00", "id": "asks-watchdog-repo-dec22", "reason": "Claude plumbing, never her list (CLAUDE.md Dec 9 rule): the hourly asks check needs mahjmatchmaker-data added to its task; Main fixes it (docs/OVERDUE.md). Do not re-add."}, {"archivedAt": "2026-12-23T06:50:00-05:00", "id": "indexing-short-dec22", "reason": "Re-added Dec 22 11:07pm after the Dec 22 removal. Indexing is Claude plumbing, never her list (CLAUDE.md). Main owns it. Do not re-add."}, {"archivedAt": "2026-12-23T06:50:00-05:00", "id": "fym-app-supabase-signin-dec21", "reason": "Merged into vip fym-app-accounts-dec21 (one card for the 3 phone-app accounts). Not answered, not closed."}, {"archivedAt": "2026-12-23T06:50:00-05:00", "id": "fym-app-apple-dev-dec21", "reason": "Merged into vip fym-app-accounts-dec21. Not answered, not closed."}, {"archivedAt": "2026-12-23T06:50:00-05:00", "id": "fym-app-google-play-dec21", "reason": "Merged into vip fym-app-accounts-dec21. Not answered, not closed."}, {"archivedAt": "2026-12-23T06:50:00-05:00", "id": "w9-bam-lets-dec08", "reason": "Moved to This week: needs/w9-bam-lets-dec08 (Today holds 5 at most). Still hers, not answered."}, {"archivedAt": "2026-12-23T06:50:00-05:00", "id": "bloomjong-live-dec22", "reason": "Moved to This week: needs/bloomjong-percent-dec22 (Today holds 5 at most). Still hers, not answered."}, {"archivedAt": "2026-12-24T06:50:00-05:00", "id": "watchdog-repo-2026-12-23", "reason": "Claude plumbing, never her list (CLAUDE.md \"NEVER ON HER LIST\"; same card as asks-watchdog-repo-dec22, watchdog-repo-write-dec09). Main fixes it (handoffs/2026-12-24-hq-cleanup-claude-jobs, docs/OVERDUE.md). Do not re-add."}, {"archivedAt": "2026-12-29T06:50:00-05:00", "id": "chrome-which-computer-2026-12-29", "reason": "Closed because she had already answered. Tiffany Dec 28 10:20pm: \"Windows laptop\"; 10:35pm: \"The mac is in the shop for repair, everything will switch back to the mac when I get it back\" (ANSWERS). She cannot turn the Mac extension off; tasks pick the Windows browser by name (Main, handoffs/2026-12-29-hq-cleanup-claude-jobs). Do not re-add."}, {"archivedAt": "2026-12-29T06:50:00-05:00", "id": "handoff-2026-12-01-old-main-to-main-month-roll", "reason": "Claude plumbing, never her list (CLAUDE.md). Re-added a 5th time; month roll stays on docs/OVERDUE.md for Main. Do not re-add."}, {"archivedAt": "2026-12-29T06:50:00-05:00", "id": "maven-debbie-reply-dec15", "reason": "Moved to This week: needs/maven-debbie-reply-dec15 (Today holds 5 at most). Still hers, not answered (no reply in Gmail Sent)."}, {"archivedAt": "2026-12-30T06:48:00-05:00", "id": "handoff-2026-12-01-old-main-to-main-month-roll", "reason": "Plumbing, never on her list (CLAUDE.md Dec 9 rule; removed Dec 22 and Dec 29 too, re-added again). Main owns it in docs/OVERDUE.md; OMM page is also hands off since Dec 29 (Tiffany: \"A small edit like that, Google did not like it\"). Do not re-add."}, {"archivedAt": "2026-12-30T06:48:00-05:00", "id": "laptop-signin-meta-2026-12-29", "reason": "Moved to This week: needs/laptop-signin-meta-2026-12-29 (Today holds 5 at most). Still hers, not answered."}, {"archivedAt": "2026-12-30T06:48:00-05:00", "id": "album-fym-band-vault-sets-2026-12-30", "reason": "Moved to This week: needs/album-fym-band-vault-sets-2026-12-30 (Today holds 5 at most). Still hers, not answered."}, {"archivedAt": "2026-12-30T06:48:00-05:00", "id": "fym-tile-circles-filled-2026-12-30", "reason": "Moved to This week: needs/fym-tile-circles-filled-2026-12-30 (Today holds 5 at most). Still hers, not answered."}], "brain": {"at": "2026-12-30T23:47:00Z", "date": "2026-12-30", "head": "Wed Dec 30, 6:47pm ET. GOOGLE: Oh My Mahjong's AI Overview did NOT name MAHJMATCH in any of today's 8 checks (8:28am, 9:28am, 11:29am, 12:29pm, 2:28pm, 3:28pm, 5:29pm and 6:28pm ET), and our page is not on page 1 (3rd on page 2 through 12:29pm, 2nd on page 2 from 2:28pm). Of the other top brands, Bam Bird, My Fair, Miss Mahjong, Yellow Mountain, Britt Mills and Charleston named MAHJMATCH in all 5 checks; Peace Love named it in none. MONEY: Tue Dec 29 closed at $405.72 from 18 orders; today so far $349.47 from 13 orders (6:04pm ET check); 4 amounts still unknown (3 Bam Bird Boutique today, 1 Splash of Color Co. from Dec 29).", "lines": [{"label": "Google: OMM", "text": "\"Oh My Mahjong discount code\", 8 checks today, signed out: 8:28am, 9:28am, 11:29am, 12:29pm, 2:28pm, 3:28pm, 5:29pm and 6:28pm ET. AI Overview: MAHJMATCH NOT named in any of the 8 (9 to 12 codes listed, MJTI first, then 10% codes like TM10, MAJMOM and MOCKINGBIRD10; Mahj Matchmaker not cited). Google rank (web position): not on page 1 in all 8; 3rd on page 2 at 8:28am, 9:28am, 11:29am and 12:29pm, 2nd on page 2 (after an Instagram video result) at 2:28pm, 3:28pm, 5:29pm and 6:28pm. No date label on our preview text. AI Mode: not checked."}, {"label": "Google: other brands", "text": "Five checks each today (8:28am, 11:29am, 12:29pm, 2:28pm, 5:29pm ET). AI Overview named MAHJMATCH in every check: Bam Bird Boutique (4th, then 1st four times; web #2), My Fair Mahjong (1st, 1st, 2nd, 1st, 1st; web not on page 1), Miss Mahjong (2nd, 2nd, 1st, 1st, 2nd; web #1), Yellow Mountain Imports (as MAHJMATCH10-YMI-2025; 5th, 5th, 5th, 6th, 3rd; web #5), Britt Mills Design (1st each time; web #4, #3 at 5:31pm), Charleston Mahjong Club (1st each time; web #3). Slipped: none. Not named in any check: Peace Love Mahjong (web #6, #7 at 2:30pm). Group 2, two checks (11:29am, 5:29pm): named 1st both times for Anders Ruff (web #1), Mini Mahjer (web #1, then #3), Maison Mahj (web #2, then #1), Mac + Miller (web #1), Bird & Bamboo (web #3, then #2), Virora (web #1), Sweet Jojo (web #4, then #5), Mahj Mood (web #1), Hip Hip (web #1), Bam! Let's Mahjong (web #1); Tigre de Tartan 2nd then 1st (web #3); not named in either for Spools (web #3). Weekly group, one check at 12:29pm: named 1st for Mahjong Studios (web #5), Let's Be Besties (web #1), Bird Bam Tiles (web #2), Lemondrop (web #1), Let's Mahj On (web #1), Mahj Pit (web #2), Mahjilune (web #1), Mahjong by SI (web #1), Noli June (web #1), Soirée All Day (web #1), Splash of Color (web #2); 2nd for Bloomjong (web #1), Mahjong Register (web #1), Royal Mahjong Society (web #6). AI Mode: not checked for any brand."}, {"label": "Money", "text": "Tue Dec 29 closed (close-out read 12:04-12:11am ET): $405.72 from 18 orders, 1 amount unknown. Oh My Mahjong $147.60 (4, one a $0.00 order), Bam Bird Boutique $117.56 (4), Peace Love Mahjong $41.27 (2), Mini Mahjer $24.98 (1), Yellow Mountain $22.41 (1), Anders Ruff $21.51 (1), Britt Mills $18.87 (3), My Fair $11.52 (1), Splash of Color Co. ? (1 order, needs her screenshot). 1 refund row noted, not netted (Bam Bird #40222, -$7.20). Wed Dec 30 so far (6:04pm ET check, PARTIAL): $349.47 from 13 orders: Oh My Mahjong $231.30 (2), Anders Ruff $25.64 (2), Virora $24.66 (1), Mini Mahjer $22.81 (1), Sweet Jojo $22.50 (1), Mah Jongg Maven $13.44 (1), Peace Love $4.62 store credit (1), Mac+Miller $4.50 (1), Bam Bird Boutique ? (3 orders, no amounts, needs her screenshot). 1 refund row noted, not netted (Mac+Miller #3819, -$38.25); no denials. Month to date $22,964.70 (unknown amounts not in it)."}]}, "detail": "Next: Find Your Mat-ch notes and the Social queue brought up to date, story highlights, the Google checks task change (waiting on your yes).", "fyi": [{"at": "2026-12-30T17:55:00Z", "nid": "fym-blurry-card-fixed-2026-12-30", "text": "Your blurry saved match card is fixed and live in Find Your Mat-ch: the rack pictures are sharp now (checked on Bird & Bamboo and Bam Bird wood). A few racks with no clean store photo are unchanged."}, {"at": "2026-12-29T18:14:00Z", "nid": "omm-google-drop-2026-12-29", "text": "Google dropped MAHJMATCH from the Oh My Mahjong AI Overview at 1:10pm ET (was named at 11:01pm ET Monday)."}, {"at": "2026-12-29T15:05:00Z", "nid": "fym-card-fixed-2026-12-29", "text": "Your Find Your Mat-ch card is fixed and live: large tiles get only 20\" racks, the four Maison Mahj tiles show their backs with no black edge, and 78 mats are now flat. About 60 mats still have the turned-up corner; Claude is still working on those."}, {"at": "2026-12-29T04:20:00Z", "nid": "board-tiles-2026-12-28", "text": "Your 2027 board now has quick tiles for Money, Albums, Find Your Mat-ch, Social, Brands and Google, with their numbers. Each one opens that part of HQ.", "url": "https://claude.ai/artifact/71RKzkXvS7rVxDAwkhei6t"}, {"at": "2026-12-31T00:32:00Z", "nid": "mains-list", "text": "Main's list: 72 open, 2 finished today (Brand Watch live-page check, Cabana Club link), oldest waiting since Nov 19."}, {"at": "2026-12-29T20:18:00Z", "nid": "traffic-spike-answer-2026-12-29", "text": "Your late-October traffic spike: most likely Oh My Mahjong's moving sale, which opened Oct 28, on top of launch week. Search sent 334 visits that day, about 50 is what it had been. Flat since: social sends about 2 of every 100 visits, and search stopped climbing at Thanksgiving. Orders still more than doubled in early December."}, {"at": "2026-12-28T19:24:00Z", "nid": "fym-weekly-2026-12-28", "text": "Find Your Mat-ch last week (Mon Dec 21 to Sun Dec 27, Christmas week): 233 visits (down from 361 the week before), 142 match cards, 6 shop clicks. Busiest day was Sun 12/27 with 66. Instagram sent 0 people (nobody commented MATCH this week). Nothing for you to do; Main checks why visits dipped."}, {"at": "2026-12-28T19:36:30Z", "nid": "omm-google-drop-2026-12-28", "text": "Google dropped MAHJMATCH from the Oh My Mahjong AI Overview at 2:29 ET (was named at 12:28 ET)."}, {"at": "2026-12-30T20:30:00Z", "nid": "laptop-closed", "text": "New laptop jobs have all run on time since this morning. One job is stopped: the daily ShopMy pickup last ran Monday, and missed Tuesday and today, because it is still set to the MacBook in the repair shop. It needs a new-laptop copy, which is on Main's list. Nothing needed from you."}, {"at": "2026-12-30T12:45:00Z", "nid": "handoffs-over-day", "text": "Hand-offs open over a day: 69 (oldest: sort the project files into CURRENT/OLD, since Nov 19, waiting on the main chat)"}, {"at": "2026-12-31T00:30:00Z", "label": "", "nid": "bambird-funky-tiles-2026-12-30", "since": "2026-12-30T18:30:00Z", "text": "Bam Bird Boutique: the Funky Collection tile set launches in January (pinks, limes, corals, periwinkle, striped zebra jokers; matching mats and racks to follow). No exact date yet. Posted Tue 12/29 6pm ET; Brand Watch has it under Coming soon.", "url": "https://www.instagram.com/p/DhjNRQTH_0b/", "why": "They offered to email you pictures for the album (your reply is in the DM); photos will come to mahjmatchmaker@gmail.com."}], "fyiAt": "2026-12-29T15:05:00Z", "next": ["Mod French Blue review ready", "Tortoise guide", "OMM December payment"], "nextAt": "2026-12-31T04:00:00Z", "task": "New HQ is live (Home, one question at a time, Promises). Lagoon reel rebuilt and passing; Mulberry passing.", "taskAt": "2026-12-31T04:00:00Z", "ten": [{"added": "2026-12-30T05:10:00Z", "at": "2026-12-30T05:50:00Z", "img": "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@e75d75a84e4dab6bdb81ab83506eb352a36ff722/docs/social/group-post-2026-12-30-preview.png", "label": "See the post", "nid": "group-post-approve-2026-12-30", "options": ["Yes, post it", "I have changes"], "quick": true, "text": "The group post, draft 3: yes or changes?", "updatedAt": "2026-12-30T05:50:00Z", "url": "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@e75d75a84e4dab6bdb81ab83506eb352a36ff722/docs/social/group-post-2026-12-30-preview.png", "why": "Fixed the spammy part: brands are named plainly and the code MAHJMATCH appears once near the end. Nothing posts without your yes."}, {"added": "2026-12-30T05:50:00Z", "at": "2026-12-30T14:30:00Z", "nid": "omm-directories-city-line-2026-12-30", "options": ["Yes, and I take students", "Yes, but no students right now", "Change the line"], "quick": true, "text": "Teacher directories: OK to use this line, and are you taking students?", "updatedAt": "2026-12-30T14:30:00Z", "why": "Got Louisville, Kentucky. The line under your name would be: Certified Oh My Mahjong instructor in Louisville, Kentucky, and founder of Mahj Matchmaker. People use these lists to book lessons, so the listing should say if you are not taking students."}, {"added": "2026-12-30T08:43:00Z", "at": "2026-12-30T08:43:00Z", "img": "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@14f27b994832befe3c98cb0002839bde8bfcc2b7/docs/fym/lead-page-preview.jpg", "label": "See the page", "nid": "fym-lead-page-draft2-2026-12-30", "options": ["Yes, put it on the site", "I have changes"], "quick": true, "text": "Find Your Mat-ch app page, new version with no phone mock-ups: yes or changes?", "updatedAt": "2026-12-30T08:43:00Z", "url": "https://claude.ai/artifact/NsxMVWQh1x1rJMNRLRZFFt", "why": "It shows real match cards and tables made in the app. Nothing goes on the website without your yes."}], "tenAt": "2026-12-30T14:30:00Z", "tenNote": "Cleaned Dec 30. Today holds 5: 3 questions, the Splash amount and the Oh My Mahjong alarm; the rest is under This week.", "updatedAt": "2026-12-31T01:12:00Z", "vip": [{"nid": "home-vision-board-2026-12-30", "text": "Home as a 2027 vision board", "yes": "Yes, build Home like this", "since": "2026-12-31T04:04:00Z"}]}, "moneyToday": {"date": "2026-12-18", "lastCheck": "2026-12-18T19:30:00Z", "total": 929.04, "sales": 23, "partial": true}}
+{
+ "readAt": "2027-01-01T19:27:55Z",
+ "by": "Main",
+ "now": {
+  "albumFocus": [
+   {
+    "due": "Review page ready, proposed launch Monday, January 4",
+    "text": "Sunday Blues"
+   },
+   {
+    "due": "Your review Sunday, proposed launch Thursday, January 7",
+    "text": "Peace Love Mod French Blue: your review page is ready"
+   },
+   {
+    "due": "Launches January 13",
+    "text": "Peace Love Happy Hour, navy (promised, private until launch; photos not here yet)"
+   },
+   {
+    "due": "Ready by mid-January",
+    "text": "Bam Bird Funky Collection, periwinkle first, then coral"
+   },
+   {
+    "due": "After Mod French Blue",
+    "text": "Miss Darling Tortoise round 2"
+   }
+  ],
+  "albumFocusAt": "2026-12-31T20:20:00Z",
+  "archivedTen": [
+   {
+    "archivedAt": "2026-12-28T06:50:00-05:00",
+    "id": "asks-watchdog-repo-dec27",
+    "reason": "Tiffany Dec 6 10:38am: \"Watchdog task: no delete/recreate/prompt edits\" (docs/ANSWERS.md). 7th re-creation of the same plumbing card (earlier: watchdog-repo-access-dec26, -dec24, -dec19, -dec17, asks-watchdog-repo-dec22, -write-dec09). Claude plumbing, never her list (CLAUDE.md Dec 9 rule); Main fixes it via docs/OVERDUE.md. Do not re-add."
+   },
+   {
+    "archivedAt": "2026-12-27T06:47:00-05:00",
+    "id": "watchdog-repo-access-dec26",
+    "reason": "Tiffany Dec 6 10:38am: \"Watchdog task: no delete/recreate/prompt edits\" (docs/ANSWERS.md). 6th re-creation of the same plumbing card (earlier: watchdog-repo-access-dec24, -dec19, -dec17, -write-dec09). Claude plumbing, never her list (CLAUDE.md Dec 9 rule); Main fixes it via docs/OVERDUE.md. Do not re-add."
+   },
+   {
+    "archivedAt": "2026-12-25T06:50:00-05:00",
+    "id": "watchdog-repo-access-dec24",
+    "reason": "Tiffany Dec 6 10:38am: \"Watchdog task: no delete/recreate/prompt edits\" (docs/ANSWERS.md); the card asked her to replace the watchdog task, the 5th re-creation of the same card (watchdog-repo-dec19, -access-dec17, -write-dec09, asks-watchdog-repo-dec22, -2026-12-23). Closed because she had already answered. Claude plumbing, never her list (CLAUDE.md Dec 9 rule); Main fixes it (handoffs/2026-12-25-hq-cleanup-claude-jobs, docs/OVERDUE.md). Do not re-add."
+   },
+   {
+    "archivedAt": "2026-12-21T06:50:00-05:00",
+    "id": "lsf-line-dec20",
+    "reason": "Tiffany Dec 20 11:06pm: \"c take it out\" (docs/ANSWERS.md; Main removed the LoveShackFancy note from the Oh My Mahjong page ~11:35pm, live-checked, waiting on the indexing list). Closed because she had already answered. Not re-added."
+   },
+   {
+    "archivedAt": "2026-12-21T06:50:00-05:00",
+    "id": "indexing-short-dec20",
+    "reason": "Indexing is Claude plumbing, never her list (CLAUDE.md; same as indexing-short-dec19, which she tapped Done Dec 20 12:51am). Card itself said 'Nothing needed from you'. Main owns it: first slot frees ~11:08pm Mon Dec 21, Monday 3:47pm sitting. Do not re-add."
+   },
+   {
+    "archivedAt": "2026-12-20T06:50:00-05:00",
+    "id": "indexing-short-dec19",
+    "reason": "Tiffany tapped Done on it Dec 20 12:51am ET (talk t1797745888657831). Closed because she had already answered. Indexing is Claude plumbing (CLAUDE.md: Main owns the indexing task; next sitting Mon Dec 21 3:47pm ET), never her list. Do not re-add."
+   },
+   {
+    "archivedAt": "2026-12-20T06:50:00-05:00",
+    "id": "redflag-macmiller-denied-dec19",
+    "reason": "Tiffany tapped Done on it Dec 19 12:58pm ET (talk t1797703092029765). Closed because she had already answered. A NEW denial writes a new red flag; this one is not re-added."
+   },
+   {
+    "archivedAt": "2026-12-19T06:50:00-05:00",
+    "id": "watchdog-repo-dec19",
+    "reason": "Tiffany Dec 6 10:38am: \"Watchdog task: no delete/recreate/prompt edits\" (docs/ANSWERS.md); same card as watchdog-repo-access-dec17 re-created under a new id (Dec 9 rule: Claude plumbing, never her list). Closed because she had already answered; fix stays with Main (handoffs/2026-12-19-hq-cleanup-claude-jobs). Do not re-add."
+   },
+   {
+    "archivedAt": "2026-12-19T06:50:00-05:00",
+    "id": "britt-mills-denied-dec18",
+    "reason": "Britt Mills replied Dec 18 1:12pm ET: system mistake on orders 12/16-12/17, reverted, commissions back on track. Tiffany Dec 18 2:01pm ET (Gmail Sent): \"All good girl, thank you! Happy holidays!\". Closed because she had already answered. Claude keeps watching for new denials (docs/money/BRAND-NETWORKS.md rule); a new denial writes a new red flag. Do not re-add this one."
+   },
+   {
+    "archivedAt": "2026-12-18T06:50:00-05:00",
+    "id": "watchdog-repo-access-dec17",
+    "reason": "Tiffany Dec 6 10:38am: \"Watchdog task: no delete/recreate/prompt edits\" (docs/ANSWERS.md); the card asked her to replace the watchdog task. Closed because she had already answered. Claude plumbing, never her list (Dec 9 rule); hq/now fyi Dec 18 6:05am says the save is fixed. Do not re-add."
+   },
+   {
+    "archivedAt": "2026-12-17T06:55:00-05:00",
+    "id": "omm-red-alert-lsf-iris-dec14",
+    "reason": "Tiffany Dec 17 12:26am ET tapped Done on the OMM LoveShackFancy red alert (talk t1797485182143694). Closed because she had already answered. Iris follow-up is Main's job (handoffs/2026-12-17-hq-cleanup-claude-jobs). Do not re-add."
+   },
+   {
+    "archivedAt": "2026-12-17T06:55:00-05:00",
+    "id": "laptop-closed",
+    "reason": "Laptop is back on (Google check tasks ran again from 12:34am ET Dec 17; watchdog ran 6:34am). Claude plumbing, not her list; superseded."
+   },
+   {
+    "archivedAt": "2026-12-16T06:50:00-05:00",
+    "id": "handoff-2026-12-01-old-main-to-main-month-roll",
+    "reason": "Tiffany Dec 14 5:34pm: confused why 'Indexing ended short' and the month-roll note were on her Now tab, 'it is Claude's job'; removed then. Re-added a 4th time; removed again Dec 16. Claude plumbing (docs/OVERDUE.md). Do not re-add."
+   },
+   {
+    "archivedAt": "2026-12-13T19:21:00-05:00",
+    "id": "goat-launch-fb-email-dec11",
+    "reason": "Tiffany Dec 13 7:21pm: not announcing the Year of the Goat album in the Facebook group (price complaints, and it would be too late now). Delete it from her dashboard. Do not re-add."
+   },
+   {
+    "archivedAt": "2026-12-12T06:50:00-05:00",
+    "id": "goat-launch-graphics-dec10",
+    "reason": "Tiffany Dec 12 12:25am ET tapped Done on the Year of the Goat launch kit review (talk t1797053102967890). Closed because she had already answered; the page, carousel, stories and middle post went live on her Dec 11 6:47pm yes."
+   },
+   {
+    "archivedAt": "2026-12-12T06:50:00-05:00",
+    "id": "omm-year-of-the-goat-dec10",
+    "reason": "Tiffany Dec 12 12:24am ET tapped Done on the OMM Year of the Goat news card (talk t1797053043935234); OMM news rule: she tapped it seen. Closed because she had already answered."
+   },
+   {
+    "archivedAt": "2026-12-12T06:50:00-05:00",
+    "id": "handoff-2026-12-01-old-main-to-main-month-roll",
+    "reason": "Claude plumbing (code page month roll), never her item; re-added a third time after the Dec 9 and Dec 11 removals. Main does it (docs/OVERDUE.md month-roll lines). Do not re-add."
+   },
+   {
+    "archivedAt": "2026-12-11T06:47:00-05:00",
+    "id": "oasis-round2-review-dec10",
+    "reason": "Tiffany Dec 10 ~8:25am ET tapped Done on the Oasis round 2 review (review/oasis v116, round 2, done:true). Closed because she had already answered; applying round 2 is Main's job (handoffs/2026-12-11-hq-cleanup-claude-jobs)."
+   },
+   {
+    "archivedAt": "2026-12-10T06:52:00-05:00",
+    "id": "google-10aday-approve-dec09",
+    "reason": "Tiffany Dec 9 8:59pm: AI Overview only; top 10 brands 6x/day, OMM 10x/day. Task change is Claude plumbing."
+   },
+   {
+    "archivedAt": "2026-12-09T11:36:00-05:00",
+    "id": "hero-phone-check-dec09",
+    "reason": "Tiffany Dec 9 11:34am: the hero is not live yet; re-add only after Claude confirms it on the live site."
+   },
+   {
+    "archivedAt": "2026-12-09T11:10:00-05:00",
+    "id": "watchdog-repo-write-dec09",
+    "reason": "Tiffany Dec 9 11:08am: remove it, it shouldn't be there."
+   },
+   {
+    "archivedAt": "2026-12-09T10:36:00-05:00",
+    "id": "sale-questions-dec08",
+    "reason": "Tiffany Dec 9 10:30am: sales go in the sale section without asking."
+   },
+   {
+    "archivedAt": "2026-12-09T10:36:00-05:00",
+    "id": "paypal-unknown-payers",
+    "reason": "Tiffany Dec 9: Kathrine Zell = Let's Mahj On; only Oct-Dec onward is reconciled."
+   },
+   {
+    "archivedAt": "2026-12-22T06:50:00-05:00",
+    "id": "social-review-dec09",
+    "reason": "Closed because she had already answered. Tiffany Dec 22 12:53am: \"no album reviews, no social from her; Mahj Matchmaker is getting a back burner\" (ANSWERS). Not re-added; she reopens."
+   },
+   {
+    "archivedAt": "2026-12-22T06:50:00-05:00",
+    "id": "oasis-social-kit-review-dec20",
+    "reason": "Closed because she had already answered. Tiffany Dec 22 12:53am: \"no album reviews, no social from her; Mahj Matchmaker is getting a back burner\" (ANSWERS). Not re-added; she reopens."
+   },
+   {
+    "archivedAt": "2026-12-22T06:50:00-05:00",
+    "id": "sunset-more-mats-dec20",
+    "reason": "Closed because she had already answered. Tiffany Dec 22 12:53am: \"no album reviews, no social from her; Mahj Matchmaker is getting a back burner\" (ANSWERS). Not re-added; she reopens."
+   },
+   {
+    "archivedAt": "2026-12-22T06:50:00-05:00",
+    "id": "partner-outreach-batch-dec10",
+    "reason": "Closed because she had already answered. Tiffany Dec 22 1:00am: \"You can do outreach\" (ANSWERS). Not re-added; she reopens."
+   },
+   {
+    "archivedAt": "2026-12-22T06:50:00-05:00",
+    "id": "indexing-short-dec22",
+    "reason": "Indexing is Claude plumbing, never her list (CLAUDE.md \"NEVER ON HER LIST\"; same as indexing-short-dec19/dec20). Main owns it. Do not re-add."
+   },
+   {
+    "archivedAt": "2026-12-22T06:50:00-05:00",
+    "id": "handoff-2026-12-01-old-main-to-main-month-roll",
+    "reason": "Claude job (Mahj Pit and Splash code pages carry two dates); Main fixes at next save; never her list. Do not re-add."
+   },
+   {
+    "archivedAt": "2026-12-23T06:50:00-05:00",
+    "id": "group-post-approve-2026-12-22",
+    "reason": "Tuesday Dec 22 passed unposted (event passed; nothing posts without her yes). Not re-asked as is. Whether next Tuesday's draft comes to her is Main's call under her Dec 22 12:53am \"no social from her\" (handoffs/2026-12-23-hq-cleanup-claude-jobs). Do not re-add."
+   },
+   {
+    "archivedAt": "2026-12-23T06:50:00-05:00",
+    "id": "asks-watchdog-repo-dec22",
+    "reason": "Claude plumbing, never her list (CLAUDE.md Dec 9 rule): the hourly asks check needs mahjmatchmaker-data added to its task; Main fixes it (docs/OVERDUE.md). Do not re-add."
+   },
+   {
+    "archivedAt": "2026-12-23T06:50:00-05:00",
+    "id": "indexing-short-dec22",
+    "reason": "Re-added Dec 22 11:07pm after the Dec 22 removal. Indexing is Claude plumbing, never her list (CLAUDE.md). Main owns it. Do not re-add."
+   },
+   {
+    "archivedAt": "2026-12-23T06:50:00-05:00",
+    "id": "fym-app-supabase-signin-dec21",
+    "reason": "Merged into vip fym-app-accounts-dec21 (one card for the 3 phone-app accounts). Not answered, not closed."
+   },
+   {
+    "archivedAt": "2026-12-23T06:50:00-05:00",
+    "id": "fym-app-apple-dev-dec21",
+    "reason": "Merged into vip fym-app-accounts-dec21. Not answered, not closed."
+   },
+   {
+    "archivedAt": "2026-12-23T06:50:00-05:00",
+    "id": "fym-app-google-play-dec21",
+    "reason": "Merged into vip fym-app-accounts-dec21. Not answered, not closed."
+   },
+   {
+    "archivedAt": "2026-12-23T06:50:00-05:00",
+    "id": "w9-bam-lets-dec08",
+    "reason": "Moved to This week: needs/w9-bam-lets-dec08 (Today holds 5 at most). Still hers, not answered."
+   },
+   {
+    "archivedAt": "2026-12-23T06:50:00-05:00",
+    "id": "bloomjong-live-dec22",
+    "reason": "Moved to This week: needs/bloomjong-percent-dec22 (Today holds 5 at most). Still hers, not answered."
+   },
+   {
+    "archivedAt": "2026-12-24T06:50:00-05:00",
+    "id": "watchdog-repo-2026-12-23",
+    "reason": "Claude plumbing, never her list (CLAUDE.md \"NEVER ON HER LIST\"; same card as asks-watchdog-repo-dec22, watchdog-repo-write-dec09). Main fixes it (handoffs/2026-12-24-hq-cleanup-claude-jobs, docs/OVERDUE.md). Do not re-add."
+   },
+   {
+    "archivedAt": "2026-12-29T06:50:00-05:00",
+    "id": "chrome-which-computer-2026-12-29",
+    "reason": "Closed because she had already answered. Tiffany Dec 28 10:20pm: \"Windows laptop\"; 10:35pm: \"The mac is in the shop for repair, everything will switch back to the mac when I get it back\" (ANSWERS). She cannot turn the Mac extension off; tasks pick the Windows browser by name (Main, handoffs/2026-12-29-hq-cleanup-claude-jobs). Do not re-add."
+   },
+   {
+    "archivedAt": "2026-12-29T06:50:00-05:00",
+    "id": "handoff-2026-12-01-old-main-to-main-month-roll",
+    "reason": "Claude plumbing, never her list (CLAUDE.md). Re-added a 5th time; month roll stays on docs/OVERDUE.md for Main. Do not re-add."
+   },
+   {
+    "archivedAt": "2026-12-29T06:50:00-05:00",
+    "id": "maven-debbie-reply-dec15",
+    "reason": "Moved to This week: needs/maven-debbie-reply-dec15 (Today holds 5 at most). Still hers, not answered (no reply in Gmail Sent)."
+   },
+   {
+    "archivedAt": "2026-12-30T06:48:00-05:00",
+    "id": "handoff-2026-12-01-old-main-to-main-month-roll",
+    "reason": "Plumbing, never on her list (CLAUDE.md Dec 9 rule; removed Dec 22 and Dec 29 too, re-added again). Main owns it in docs/OVERDUE.md; OMM page is also hands off since Dec 29 (Tiffany: \"A small edit like that, Google did not like it\"). Do not re-add."
+   },
+   {
+    "archivedAt": "2026-12-30T06:48:00-05:00",
+    "id": "laptop-signin-meta-2026-12-29",
+    "reason": "Moved to This week: needs/laptop-signin-meta-2026-12-29 (Today holds 5 at most). Still hers, not answered."
+   },
+   {
+    "archivedAt": "2026-12-30T06:48:00-05:00",
+    "id": "album-fym-band-vault-sets-2026-12-30",
+    "reason": "Moved to This week: needs/album-fym-band-vault-sets-2026-12-30 (Today holds 5 at most). Still hers, not answered."
+   },
+   {
+    "archivedAt": "2026-12-30T06:48:00-05:00",
+    "id": "fym-tile-circles-filled-2026-12-30",
+    "reason": "Moved to This week: needs/fym-tile-circles-filled-2026-12-30 (Today holds 5 at most). Still hers, not answered."
+   }
+  ],
+  "brain": {
+   "at": "2027-01-01T18:45:34Z",
+   "date": "2027-01-01",
+   "head": "Fri Jan 1, 1:45pm ET. GOOGLE: Oh My Mahjong's AI Overview did NOT name MAHJMATCH in any of today's 4 checks (8:28am, 9:28am, 11:28am, 12:28pm ET), and our page was not on page 1 in any (3rd on page 2 each time). Of the other top brands, Bam Bird, Miss Mahjong, Yellow Mountain, Britt Mills and Charleston named MAHJMATCH in all 3 checks; My Fair slipped (named at 8:28am and 11:28am, not at 12:28pm) and Peace Love named it in none. MONEY: Thu Dec 31 closed at $508.73 known from 26 orders; today so far $203.63 from 9 orders (12:04pm ET check); amounts still unknown: 5 from Dec 31 (Bam Bird 4, Bam! Let's 1) and 1 today (Hip Hip).",
+   "lines": [
+    {
+     "label": "Google: OMM",
+     "text": "\"Oh My Mahjong discount code\", 4 checks today, signed out: 8:28am, 9:28am, 11:28am and 12:28pm ET. AI Overview: MAHJMATCH NOT named in any of the 4 (10, 8, 8 and 14 codes listed; MJTI, MONROE20 and 10% codes like TM10, MOCKINGBIRD10, MAGNOLIAS, MAJMOM; Mahj Matchmaker not cited). Google rank (web position): not on page 1 in any check; 3rd on page 2 every time. A 901bam Instagram post on page 2 shows MAHJMATCH. AI Mode: not checked."
+    },
+    {
+     "label": "Google: other brands",
+     "text": "Top brands, 3 checks each today (8:28am, 11:28am, 12:28pm ET). AI Overview named MAHJMATCH in every check: Bam Bird Boutique (2nd, 2nd, then 1st at 12:28pm; web #3), Miss Mahjong (1st each time; web #1), Yellow Mountain Imports (as MAHJMATCH10-YMI-2025: 2nd, then 1st, 1st; web #3), Britt Mills Design (1st; web #3), Charleston Mahjong Club (1st; web #3, then #4 at 12:28pm). Slipped: My Fair Mahjong (2nd at 8:28am and 11:28am, not named at 12:28pm; web #9). Not named in any check: Peace Love Mahjong (web #6). Group 2, one check (11:32-11:34am): named 1st for Anders Ruff (web #1), Mini Mahjer (web #1), Maison Mahj (web #1), Bird & Bamboo (web #2), Virora (web #1), Sweet Jojo (web #5), Mahj Mood (web #1), Hip Hip (web #1); 2nd for Mac + Miller (web #1) and Bam! Let's (web #1); 3rd for Tigre de Tartan (web #3). Not named: Spools (web #3). AI Mode: not checked for any brand."
+    },
+    {
+     "label": "Money",
+     "text": "Thu Dec 31 close-out (just after midnight ET): $508.73 known from 26 orders, 5 amounts still ? so the day stays open. Oh My Mahjong $212.40 (5), Bam Bird Boutique $130.97 (10, 4 of them ?), My Fair $69.12 (3), YOLO $46.08 (1), Bird & Bamboo $21.60 (2), Virora $9.81 (1), Miss Mahjong $7.20 (1), Peace Love $6.60 store credit (1), Charleston $4.95 (1), Bam! Let's Mahjong ? (1). No refunds or denials. December month: $23,873.83 known. Fri Jan 1 so far (12:04pm ET check, PARTIAL): $203.63 from 9 orders: Oh My Mahjong $89.28 (2; the 10:11am order is the first at 10%), Mahj Mood $35.10 (1), Miss Mahjong $33.75 (1), Lemondrop $19.80 (2), Britt Mills $14.45 (1), Bird & Bamboo $11.25 (1), Hip Hip Mahjong ? (1, needs her screenshot). No refunds or denials. January to date $203.63 (the unknown amount not in it)."
+    },
+    {
+     "label": "Code pages",
+     "text": "Thu Dec 31, 2:26am ET: requested today: /brand-watch (accepted; not a code page). Code-page standard check not run in this one-page sitting. Waiting: /private-mahjong-lessons. Next sitting Fri Jan 1 3:47pm ET."
+    }
+   ]
+  },
+  "detail": "Next on my side: the Home vision board mock-up, the Mah Jongg Maven history view, and where Oh My Mahjong orders are coming from.",
+  "fyi": [
+   {
+    "at": "2026-12-31T18:35:00Z",
+    "nid": "anders-getaway-tiles-live-2026-12-31",
+    "text": "Anders Ruff: the Travel Bams & Bubbly Getaway Tile Set ($595, suitcase-style travel set) can now be ordered. It went live on their site by 1:27pm ET today, with a travel-size Bams & Bubbly mat. Their email says one more drop arrives Fri 1/1.",
+    "url": "https://shop.andersruff.com/products/travel-bams-bubbly-getaway-tile-set"
+   },
+   {
+    "at": "2026-12-31T14:50:00Z",
+    "nid": "anders-ruff-tile-sets-2026-12-31",
+    "text": "Anders Ruff opened preorders today for two new tile sets, Bam Birds & The Bees and Harbor House ($475 each, ship about Feb 14). Their email says a new drop arrives Fri 1/1.",
+    "url": "https://shop.andersruff.com/products/bam-bird-the-bees-mahjong-tile-set"
+   },
+   {
+    "at": "2026-12-31T05:47:00Z",
+    "nid": "fym-miss-darling-colour-2026-12-31",
+    "text": "Miss Darling Tortoise is live in Find Your Mat-ch: the walls and racks are now the same beige-and-brown tortoise."
+   },
+   {
+    "at": "2026-12-30T17:55:00Z",
+    "nid": "fym-blurry-card-fixed-2026-12-30",
+    "text": "Your blurry saved match card is fixed and live in Find Your Mat-ch: the rack pictures are sharp now (checked on Bird & Bamboo and Bam Bird wood). A few racks with no clean store photo are unchanged."
+   },
+   {
+    "at": "2026-12-29T18:14:00Z",
+    "nid": "omm-google-drop-2026-12-29",
+    "text": "Google dropped MAHJMATCH from the Oh My Mahjong AI Overview at 1:10pm ET (was named at 11:01pm ET Monday)."
+   },
+   {
+    "at": "2026-12-29T15:05:00Z",
+    "nid": "fym-card-fixed-2026-12-29",
+    "text": "Your Find Your Mat-ch card is fixed and live: large tiles get only 20\" racks, the four Maison Mahj tiles show their backs with no black edge, and 78 mats are now flat. About 60 mats still have the turned-up corner; Claude is still working on those."
+   },
+   {
+    "at": "2026-12-29T04:20:00Z",
+    "nid": "board-tiles-2026-12-28",
+    "text": "Your 2027 board now has quick tiles for Money, Albums, Find Your Mat-ch, Social, Brands and Google, with their numbers. Each one opens that part of HQ.",
+    "url": "https://claude.ai/artifact/71RKzkXvS7rVxDAwkhei6t"
+   },
+   {
+    "at": "2027-01-01T17:18:50Z",
+    "nid": "mains-list",
+    "text": "Main's list: 76 open, 0 finished today (1 part done: Find Your Mat-ch stock check fix), oldest waiting since Nov 19."
+   },
+   {
+    "at": "2026-12-29T20:18:00Z",
+    "nid": "traffic-spike-answer-2026-12-29",
+    "text": "Your late-October traffic spike: most likely Oh My Mahjong's moving sale, which opened Oct 28, on top of launch week. Search sent 334 visits that day, about 50 is what it had been. Flat since: social sends about 2 of every 100 visits, and search stopped climbing at Thanksgiving. Orders still more than doubled in early December."
+   },
+   {
+    "at": "2026-12-28T19:24:00Z",
+    "nid": "fym-weekly-2026-12-28",
+    "text": "Find Your Mat-ch last week (Mon Dec 21 to Sun Dec 27, Christmas week): 233 visits (down from 361 the week before), 142 match cards, 6 shop clicks. Busiest day was Sun 12/27 with 66. Instagram sent 0 people (nobody commented MATCH this week). Nothing for you to do; Main checks why visits dipped."
+   },
+   {
+    "at": "2026-12-28T19:36:30Z",
+    "nid": "omm-google-drop-2026-12-28",
+    "text": "Google dropped MAHJMATCH from the Oh My Mahjong AI Overview at 2:29 ET (was named at 12:28 ET)."
+   },
+   {
+    "at": "2026-12-31T20:35:00Z",
+    "nid": "laptop-closed",
+    "text": "The new laptop was away from this morning until about 1:15pm today: 4 jobs missed. The 8:28am, 9:28am and 11:28am Google code checks and the 10:04am sales check didn't run; both jobs have run since. The daily ShopMy pickup is still stopped (last ran Monday) because it is set to the MacBook in the repair shop. It needs a new-laptop copy, which is on Main's list. Nothing needed from you."
+   },
+   {
+    "at": "2027-01-01T18:45:00Z",
+    "nid": "handoffs-over-day",
+    "text": "Hand-offs open over a day: 74 (oldest: sort the project files into CURRENT/OLD, since Nov 19, waiting on the main chat)"
+   },
+   {
+    "at": "2026-12-31T00:30:00Z",
+    "label": "",
+    "nid": "bambird-funky-tiles-2026-12-30",
+    "since": "2026-12-30T18:30:00Z",
+    "text": "Bam Bird Boutique: the Funky Collection tile set launches in January (pinks, limes, corals, periwinkle, striped zebra jokers; matching mats and racks to follow). No exact date yet. Posted Tue 12/29 6pm ET; Brand Watch has it under Coming soon.",
+    "url": "https://www.instagram.com/p/DhjNRQTH_0b/",
+    "why": "They offered to email you pictures for the album (your reply is in the DM); photos will come to mahjmatchmaker@gmail.com."
+   }
+  ],
+  "fyiAt": "2026-12-31T18:35:00Z",
+  "next": [
+   "Sunday Blues: your review page is ready (65 cards). Proposed launch Monday, January 4.",
+   "Mod French Blue: your review on Sunday; proposed launch Thursday, January 7, before Happy Hour.",
+   "Tortoise guide: Mahj Mood and Bam Bird are in; your My Fair pushers are due about January 7; racks due in hand by Friday, January 15."
+  ],
+  "nextAt": "2027-01-01T19:30:00Z",
+  "task": "Fixed the HQ buttons: a tap now stays on screen as a green receipt. Your Mahj Mood reply went out at 2:22pm.",
+  "taskAt": "2027-01-01T19:30:00Z",
+  "ten": [],
+  "tenAt": "2026-12-31T19:58:00Z",
+  "tenNote": "Cleaned Jan 1. Closed because she had already answered: the Oh My Mahjong Google alarm (she tapped Done Dec 30 8:32pm). Merged the My Fair clear-rack photo into its need card. Alert-drops archived as info only.",
+  "updatedAt": "2027-01-01T18:45:34Z",
+  "vip": [
+   {
+    "at": "2026-12-31T04:15:00Z",
+    "id": "apple-developer-account-2026-12-30",
+    "label": "Start the Apple sign-up",
+    "since": "2026-12-31T04:05:00Z",
+    "text": "THIS WEEK: open the Apple Developer account ($99 a year)",
+    "url": "https://developer.apple.com/programs/enroll/",
+    "why": "The recap reel tells everyone late January 2027, so this has to be done by Sunday, January 3. Pick Individual. Use your legal name exactly as it is on your ID; it will show as the seller in the App Store. Tap Done when you have paid."
+   },
+   {
+    "at": "2026-12-31T19:55:00Z",
+    "id": "laptop-signin-meta-2026-12-29",
+    "label": "Open Instagram",
+    "nid": "laptop-signin-meta-2026-12-29",
+    "since": "2026-12-29T05:18:00Z",
+    "text": "ASAP: sign in to Instagram (@mahjmatchmaker) in Chrome on the laptop",
+    "url": "https://www.instagram.com/",
+    "why": "Nobody is managing engagement on Instagram until this is done: the likes, the partner Stories check and the brand follows have been off since Dec 28. The code goes to the number ending 9589, or use a backup code. Tap Done when you are in."
+   },
+   {
+    "at": "2026-12-31T14:10:00Z",
+    "id": "color-pour-mandy-reply-2026-12-31",
+    "label": "",
+    "nid": "color-pour-mandy-reply-2026-12-31",
+    "since": "2026-12-31T12:44:00Z",
+    "text": "Color & Pour (Mandy) asked about you before approving. Send this reply?",
+    "url": "",
+    "why": "\"Hi Mandy! Thanks so much for getting back to me! Happy to share. I'm Tiffany, a certified Oh My Mahjong instructor in Louisville, Kentucky, and the founder of Mahj Matchmaker. I match mahjong tiles, mats and racks across brands so players can see what goes together before they buy, and I share the discount codes for the brands I partner with. Where I'd share Color & Pour: my Facebook group, Mahj Matchmaker, where I share match albums and answer matching questions; Instagram, @mahjmatchmaker; my website, mahjmatchmaker.com, including Find Your Mat-ch, my free matching tool; and my private lessons here in Louisville. If approved, I'd love the code MAHJMATCH. It's the same code I use with all of my partner brands, so my community already knows it. Thanks so much, and Happy New Year! Tiffany\"",
+    "yes": "Yes, send it"
+   },
+   {
+    "at": "2026-12-31T04:04:00Z",
+    "id": "home-vision-board-2026-12-30",
+    "imgs": [
+     "/_blob/6d1c9e3a0746e150c4b981ef8bd4184a"
+    ],
+    "label": "",
+    "nid": "home-vision-board-2026-12-30",
+    "since": "2026-12-31T04:04:00Z",
+    "text": "Home as a 2027 vision board: all ten goals on one screen. Build it like this?",
+    "url": "",
+    "why": "You said Home feels light. Half the squares are still words: tell me which need a real picture.",
+    "yes": "Yes, build Home like this"
+   },
+   {
+    "at": "2026-12-31T07:57:00Z",
+    "id": "partner-card-2026-12-31",
+    "imgs": [
+     "/_blob/d7afa360077790886c18cb063d59fa5e"
+    ],
+    "label": "",
+    "nid": "partner-card-2026-12-31",
+    "since": "2026-12-31T07:40:00Z",
+    "text": "New partner brands card: all 46 brands, new branding, sharp. Put it on the discount codes page?",
+    "url": "",
+    "why": "The old card was missing 7 brands and was soft. On your yes it replaces the card on the codes page, and Brand Watch follows by itself.",
+    "yes": "Yes, put this card on the codes page"
+   }
+  ]
+ },
+ "moneyToday": {
+  "brands": [
+   {
+    "brand": "Oh My Mahjong",
+    "commission": 201.15,
+    "note": "UpPromote Marketplace, Approved: #325811 $441.00 sale, $88.20, 12:38am ET (37393466). #325843 $10.80 sale, $1.08, 10:11am ET (37400830). #325887 $360.00 sale, $36.00, 12:14pm ET (37403501). #325889 $99.00 sale, $9.90, 12:32pm ET (37403864). #325899 $43.20 sale, $4.32, 12:52pm ET (37404269). #325924 $562.50 sale, $61.65, 2:00pm ET (37405661).",
+    "orders": 6
+   },
+   {
+    "brand": "Mahj Mood",
+    "commission": 35.1,
+    "note": "GoAffPro Dashboard + email: #7081 $366.90 order, $35.10, 2:54am ET.",
+    "orders": 1
+   },
+   {
+    "brand": "Miss Mahjong",
+    "commission": 33.75,
+    "note": "GoAffPro Dashboard + email: 28906 $381.59 order, $33.75, 7:57am ET.",
+    "orders": 1
+   },
+   {
+    "brand": "Lemondrop Mahjong Co",
+    "commission": 19.8,
+    "note": "UpPromote Marketplace, Pending: #2718 $126.00 sale, $12.60, 9:58am ET (37400584). #2721 $72.00 sale, $7.20, 11:07am ET (37402110).",
+    "orders": 2
+   },
+   {
+    "brand": "Britt Mills Design",
+    "commission": 14.45,
+    "note": "UpPromote Marketplace, Pending: #17944 $144.50 sale, $14.45, 11:56am ET (37403154).",
+    "orders": 1
+   },
+   {
+    "brand": "Bird & Bamboo",
+    "commission": 11.25,
+    "note": "UpPromote Marketplace, Approved: #10782 $112.50 sale, $11.25, 9:01am ET (37399588).",
+    "orders": 1
+   },
+   {
+    "brand": "Hip Hip Mahjong LLC",
+    "commission": null,
+    "note": "tiffanybrie@ order email 8:13am ET; no amount, needs her screenshot.",
+    "orders": 1,
+    "unknownOrders": 1
+   }
+  ],
+  "date": "2027-01-01",
+  "dateLabel": "Fri Jan 1",
+  "denied": [],
+  "lastCheck": "2027-01-01T19:06:30Z",
+  "missing": [
+   {
+    "brand": "Hip Hip Mahjong LLC",
+    "count": 1
+   }
+  ],
+  "mtd": 315.5,
+  "note": "Light run 2:04pm ET: 13 orders, $315.50 known, 1 amount unknown (Hip Hip). 1 refund row today, -$13.32 (Charleston Mahjong Club #7417, -$133.17 sale, 12:52pm ET), shown beside the total, not counted as a sale. No denials (Marketplace back to Dec 17, no denial emails). Month to date restarts with January. ShopMy not read (no Mini Mahjer order). OMM rate: #325843 ($10.80 sale, $1.08, 10:11am ET Jan 1) is the first row at 10%; #325811 at 12:38am still paid 20%.",
+  "partial": true,
+  "refunds": [
+   {
+    "amount": -13.32,
+    "at": "12:52pm ET",
+    "brand": "Charleston Mahjong Club",
+    "order": "#7417",
+    "referral": "37404295",
+    "sale": -133.17,
+    "status": "Pending"
+   }
+  ],
+  "sales": 13,
+  "tableUrl": "https://claude.ai/artifact/FxUMVAiUbgQJ2ddScssD6b",
+  "total": 315.5
+ },
+ "needsOpen": {
+  "alert-drops-2027-01-01": {
+   "status": "open",
+   "yes": "Yes, leave the page",
+   "title": "My plan: leave the Oh My Mahjong page alone, even though Google didn't name us today. OK?"
+  },
+  "amounts-2026-12-29": {
+   "status": "open",
+   "title": "Send me today's amounts: Splash of Color Co. (1)"
+  },
+  "amounts-2026-12-31": {
+   "status": "open",
+   "title": "Send me today's amounts: Bam Bird Boutique (4), Bam! Let's Mahjong (1)"
+  },
+  "amounts-2027-01-01": {
+   "status": "open",
+   "title": "Send me today's amounts: Hip Hip Mahjong LLC (1)"
+  },
+  "color-pour-mandy-reply-2026-12-31": {
+   "status": "open",
+   "yes": "Yes, send it",
+   "title": "Color & Pour (Mandy) wants a little about you before approving: send this reply?"
+  },
+  "fym-badge-mm-hawksbill-2026-12-31": {
+   "status": "open",
+   "yes": "Yes, take it off",
+   "title": "Take the \"Best value in tortoise\" badge off the Middle & Main Hawksbill rack in Find Your Mat-ch?"
+  },
+  "fym-lead-page-draft2-2026-12-30": {
+   "status": "open",
+   "yes": "Yes, put it on the site",
+   "title": "Find Your Mat-ch app page, new version with no phone mock-ups: yes or changes?"
+  },
+  "fym-picks-off-2026-12-31": {
+   "status": "open",
+   "yes": "Yes, make it live",
+   "title": "Find Your Mat-ch: with your picks OFF, should the app look like picture 2?"
+  },
+  "gmail-reply-signature-2026-12-30": {
+   "status": "open",
+   "yes": "Yes, turn it on",
+   "title": "Gmail: put your signature above the quoted email on replies?"
+  },
+  "google-alarm-to-google-tab-2026-12-30": {
+   "status": "open",
+   "yes": "Yes, change the task",
+   "title": "Move Google alarms out of the red box and onto the Google tab?"
+  },
+  "group-post-approve-2026-12-30": {
+   "status": "open",
+   "yes": "Yes, post it",
+   "title": "The group post, draft 3: yes or changes?"
+  },
+  "home-vision-board-2026-12-30": {
+   "status": "open",
+   "yes": "Yes, build Home like this",
+   "title": "Home as a 2027 vision board: build it like this?"
+  },
+  "inbox": {
+   "status": "open",
+   "answer": {
+    "at": "2026-10-15T18:27:11.210Z",
+    "text": "Papaya swipe book complete.   Send me rack picker and also visual of all my top matches, followed by best matches followed by everything else so I can check the album order."
+   },
+   "answerSeen": true,
+   "title": "Anything else for Claude"
+  },
+  "laptop-signin-meta-2026-12-29": {
+   "status": "open",
+   "answerSeen": false,
+   "title": "Sign in to Instagram (@mahjmatchmaker) in Chrome on the laptop"
+  },
+  "partner-card-2026-12-31": {
+   "status": "open",
+   "yes": "Yes, put this card on the codes page",
+   "title": "New partner brands card: all 46 brands, new branding, sharp. Put it on the discount codes page?"
+  },
+  "photo-my-fair-clear-rack-2026-12-31": {
+   "status": "open",
+   "answerSeen": false,
+   "title": "Take a photo of your My Fair clear rack"
+  },
+  "tanel-ott-group-ask-2026-12-31": {
+   "status": "open",
+   "yes": "Yes, send the no",
+   "title": "A mat designer (Tanel Ott) asked to post concept images in your group for feedback: send a polite no?"
+  },
+  "tortoise-racks-measure-2026-12-30": {
+   "status": "open",
+   "title": "Tortoise rack guide: 3 things only you can do"
+  }
+ },
+ "needIds": [
+  "aerial-size-oct31",
+  "album-card-fixes-oct13",
+  "album-counts",
+  "album-fym-band-vault-sets-2026-12-30",
+  "album-review-pages-dec20",
+  "albums-review-deco-nov12",
+  "alert-2026-12-09-tigre",
+  "alert-2026-12-17-drop",
+  "alert-2026-12-26-drop",
+  "alert-ai-2026-11-02",
+  "alert-ai-answers-2026-10-31",
+  "alert-ai-overview-2026-10-29",
+  "alert-ai-overview-losses-2026-11-22",
+  "alert-aio-anders-ruff-2026-11-23",
+  "alert-brand-drop-2026-11-01",
+  "alert-brand-drop-2026-11-02",
+  "alert-brand-drop-2026-11-03",
+  "alert-brand-drop-2026-11-04",
+  "alert-brand-drop-2026-11-16",
+  "alert-brand-drop-2026-11-23",
+  "alert-brand-drop-2026-11-29",
+  "alert-brand-drop-2026-12-01",
+  "alert-brand-drop-2026-12-02",
+  "alert-brand-drop-2026-12-03",
+  "alert-brand-drops-2026-12-15",
+  "alert-brand-drops-2026-12-18",
+  "alert-brandwatch-2026-12-03",
+  "alert-brandwatch-2026-12-04",
+  "alert-brandwatch-codepages-2026-12-12",
+  "alert-code-pages-2026-12-13",
+  "alert-codes-squarespace-2026-11-15",
+  "alert-drop-2026-11-22",
+  "alert-drop-2026-12-20",
+  "alert-drop-2026-12-22",
+  "alert-drop-2026-12-23",
+  "alert-drop-peace-love-2026-12-13",
+  "alert-drops-2026-12-27",
+  "alert-drops-2026-12-28",
+  "alert-drops-2026-12-29",
+  "alert-drops-2026-12-30",
+  "alert-drops-2026-12-31",
+  "alert-drops-2027-01-01",
+  "alert-google-2026-11-04",
+  "alert-google-2026-11-09",
+  "alert-google-2026-11-10",
+  "alert-google-2026-11-11",
+  "alert-google-2026-11-14",
+  "alert-google-2026-11-17",
+  "alert-google-2026-12-02",
+  "alert-google-anders-britt-2026-11-19",
+  "alert-google-cloud-checks-2026-12-28",
+  "alert-google-omm-2026-12-22",
+  "alert-google-revenue-2026-11-12",
+  "alert-google-revenue-2026-11-16",
+  "alert-google-revenue-2026-11-20",
+  "alert-google-revenue-2026-11-21",
+  "alert-google-revenue-2026-12-14",
+  "alert-google-revenue-2026-12-15",
+  "alert-google-revenue-2026-12-17",
+  "alert-google-revenue-2026-12-23",
+  "alert-google-revenue-2026-12-24",
+  "alert-google-revenue-2026-12-29",
+  "alert-google-revenue-2026-12-30",
+  "alert-google-revenue-2026-12-31",
+  "alert-google-sales-2026-11-13",
+  "alert-indexing-2026-10-30",
+  "alert-indexing-2026-11-01",
+  "alert-mahjsquad-2026-11-15",
+  "alert-money-blind-2026-12-20",
+  "alert-myfair-drop-2026-11-02",
+  "alert-myfair-drop-2026-11-08",
+  "alert-omm-2026-12-27",
+  "alert-omm-ai-2026-11-03",
+  "alert-omm-aio-2026-11-24",
+  "alert-omm-and-mahj-pit-2026-12-05",
+  "alert-omm-google-2026-12-10",
+  "alert-omm-google-2026-12-11",
+  "alert-omm-google-2026-12-17",
+  "alert-omm-google-2026-12-21",
+  "alert-report-2026-12-06",
+  "alert-revenue-2026-12-01",
+  "alert-revenue-2026-12-18",
+  "alert-revenue-bam-bird-boutique-2026-11-05",
+  "alert-revenue-bird-and-bamboo-2026-11-05",
+  "alert-revenue-brands-2026-11-08",
+  "alert-revenue-brands-2026-11-30",
+  "alert-revenue-brands-2026-12-13",
+  "alert-revenue-brands-2026-12-19",
+  "alert-revenue-britt-mills-2026-11-05",
+  "alert-revenue-day-2026-12-20",
+  "alert-revenue-mahj-mood-2026-11-05",
+  "alert-revenue-mahj-squad-2026-11-05",
+  "alert-revenue-mahjong-co-2026-11-05",
+  "alert-revenue-mahjong-row-2026-11-06",
+  "alert-revenue-miss-mahjong-2026-11-05",
+  "alert-revenue-my-fair-mahjong-2026-11-05",
+  "alert-revenue-oh-my-mahjong-2026-11-05",
+  "alert-revenue-peace-love-mahjong-2026-11-05",
+  "alert-revenue-total-2026-12-26",
+  "alert-revenue-virora-mahjong-2026-11-05",
+  "alert-sales-2026-11-01",
+  "alert-sales-2026-11-02",
+  "alert-search-clicks-2026-12-07",
+  "alert-search-console-2026-11-08",
+  "alert-searchconsole-2026-12-26",
+  "alert-searchconsole-clicks-2026-12-08",
+  "alert-seo-clicks-2026-12-09",
+  "alert-site-and-brands-2026-12-19",
+  "alert-site-drop-2026-10-29",
+  "alert-site-drop-2026-10-30",
+  "alert-site-drop-2026-10-31",
+  "alert-site-drop-2026-11-09",
+  "alert-site-drop-2026-11-12",
+  "alert-site-drop-2026-11-24",
+  "alert-sitemap-indexing-2026-11-18",
+  "alert-tdt-2026-12-03",
+  "alert-virora-drop-2026-11-21",
+  "amazon-holiday-picks-2026-10-26",
+  "amazon-picks-2026-11-03",
+  "amazon-remove-old-boards-oct21",
+  "amazon-storefront-link",
+  "amounts-2026-10-11",
+  "amounts-2026-10-12",
+  "amounts-2026-10-13",
+  "amounts-2026-10-14",
+  "amounts-2026-10-15",
+  "amounts-2026-10-16",
+  "amounts-2026-10-17",
+  "amounts-2026-10-18",
+  "amounts-2026-10-19",
+  "amounts-2026-10-20",
+  "amounts-2026-10-21",
+  "amounts-2026-10-23",
+  "amounts-2026-10-24",
+  "amounts-2026-10-25",
+  "amounts-2026-10-26",
+  "amounts-2026-10-27",
+  "amounts-2026-10-28",
+  "amounts-2026-10-29",
+  "amounts-2026-10-30",
+  "amounts-2026-11-01",
+  "amounts-2026-11-04",
+  "amounts-2026-11-05",
+  "amounts-2026-11-09",
+  "amounts-2026-11-10",
+  "amounts-2026-11-11",
+  "amounts-2026-11-12",
+  "amounts-2026-11-13",
+  "amounts-2026-11-14",
+  "amounts-2026-11-15",
+  "amounts-2026-11-16",
+  "amounts-2026-11-17",
+  "amounts-2026-11-18",
+  "amounts-2026-11-19",
+  "amounts-2026-11-20",
+  "amounts-2026-11-21",
+  "amounts-2026-11-22",
+  "amounts-2026-11-23",
+  "amounts-2026-11-29",
+  "amounts-2026-11-30",
+  "amounts-2026-12-01",
+  "amounts-2026-12-02",
+  "amounts-2026-12-03",
+  "amounts-2026-12-04",
+  "amounts-2026-12-05",
+  "amounts-2026-12-06",
+  "amounts-2026-12-07",
+  "amounts-2026-12-08",
+  "amounts-2026-12-09",
+  "amounts-2026-12-10",
+  "amounts-2026-12-11",
+  "amounts-2026-12-12",
+  "amounts-2026-12-13",
+  "amounts-2026-12-14",
+  "amounts-2026-12-15",
+  "amounts-2026-12-17",
+  "amounts-2026-12-18",
+  "amounts-2026-12-19",
+  "amounts-2026-12-20",
+  "amounts-2026-12-21",
+  "amounts-2026-12-22",
+  "amounts-2026-12-24",
+  "amounts-2026-12-26",
+  "amounts-2026-12-27",
+  "amounts-2026-12-28",
+  "amounts-2026-12-29",
+  "amounts-2026-12-30",
+  "amounts-2026-12-31",
+  "amounts-2027-01-01",
+  "apply-kit-oct31",
+  "bama-mahj-oct31",
+  "bb-layer-matchups",
+  "bb-mat-tiles",
+  "black-friday-page-2026",
+  "black-tiles-starter",
+  "black-tiles-swipe",
+  "bloomjong-code-2026-12-15",
+  "bloomjong-percent-dec22",
+  "brand-candidates-oct31",
+  "brand-page-reviews",
+  "brand-style-sheet",
+  "brandlock-direction-oct29",
+  "brownstone-retired-omm-2026-11-01",
+  "brownstone-shortlist",
+  "brownstone-tile-pick",
+  "catalog-calls-oct27",
+  "catalog-check-oct16",
+  "check-tdt-chartreuse-nov01",
+  "chrome-profiles",
+  "claudemd-noanswer-oct29",
+  "code-drop-2026-11-08",
+  "code-drop-2026-11-10",
+  "code-drop-2026-11-11",
+  "code-drop-2026-11-12",
+  "code-drop-2026-11-14",
+  "code-drop-2026-11-16",
+  "code-pages-2-edits",
+  "codes-2026-10-21",
+  "codes-post-2026-10-29",
+  "codes-post-2026-11-02",
+  "codes-post-2026-11-09",
+  "codes-post-2026-11-16",
+  "color-catalog-pass",
+  "color-pour-mandy-reply-2026-12-31",
+  "content-bank-2026-10-31",
+  "dapper-explainer-nov01",
+  "december-1994",
+  "easy-button-nov07",
+  "email-change-2026-11-17",
+  "email-move",
+  "email-templates-approve",
+  "email-tool-pick",
+  "emily",
+  "etsy-affiliate-reapply",
+  "fait-a-main-link",
+  "fait-a-main-onboard",
+  "fall-looks-mahjong-row",
+  "fall-table-mahjong-row",
+  "fall-table-mahjong-row-2",
+  "fb-drafts",
+  "fb-group-intros-edit",
+  "fb-group-week-2026-11-09",
+  "fleur",
+  "fym-accounts-oct31",
+  "fym-badge-mm-hawksbill-2026-12-31",
+  "fym-copy",
+  "fym-emily-link",
+  "fym-handoff-review-2026-11-19",
+  "fym-hidden-review",
+  "fym-lead-page-draft2-2026-12-30",
+  "fym-mahjong-line-2026-11-19",
+  "fym-new-mats-2026-10-19",
+  "fym-new-mats-2026-10-26",
+  "fym-new-mats-2026-11-02",
+  "fym-new-mats-2026-11-09",
+  "fym-new-mats-2026-11-16",
+  "fym-omm-retired-photos",
+  "fym-picks-off-2026-12-31",
+  "fym-questionable-oct21",
+  "fym-swipe",
+  "fym-swipe-review",
+  "fym-tile-circles-filled-2026-12-30",
+  "fym-tracking-sheet",
+  "fym-zoom-review",
+  "gameplan-oct13",
+  "gatsby-swipe-oct23",
+  "gmail-reply-signature-2026-12-30",
+  "goldie-photo",
+  "google-2day-peace-love-mahjong",
+  "google-alarm-to-google-tab-2026-12-30",
+  "graymalin-mat-oct30",
+  "group-post-approve-2026-12-22",
+  "group-post-approve-2026-12-30",
+  "heritage-photo-audit",
+  "holiday-album-draft",
+  "holiday-brand-reels-2026-11-01",
+  "holiday-fym-reel-2026-11-01",
+  "holiday-intro-2026-11-01",
+  "holiday-late-mats-oct26",
+  "holiday-launch",
+  "holiday-look",
+  "holiday-picks",
+  "holiday-posts-approve-2026-11-17",
+  "holiday-racks",
+  "holiday-round-2",
+  "holiday-round-3",
+  "holiday-tiles",
+  "holiday-unclear-oct21",
+  "holiday-vault-2026-11-01",
+  "holymahj-queenbee-nov01",
+  "home-vision-board-2026-12-30",
+  "hub-logos-v3",
+  "ig-bio",
+  "inbox",
+  "inbox-questions-nov01",
+  "indexing-missed-2026-11-01",
+  "juniper-claude-picks-nov04",
+  "juniper-drop-2026-11-11",
+  "laptop-signin-meta-2026-12-29",
+  "larkspur-cards",
+  "launch-art-deco-dayz-4layer-american-mahjong-tiles-blue-green-and-carry-case",
+  "launch-art-deco-dayz-mahjong-mat-sleek-surface",
+  "launch-bambird-plaid-oct28",
+  "launch-bespoke-sunshine-glow",
+  "launch-cmc-hunt-club-oct30",
+  "launch-copy-oct21",
+  "launch-email-andersruff-green-light-gatsby",
+  "launch-email-hiphip-rackin-rudolph",
+  "launch-email-mahjmood-clear-racks",
+  "launch-email-omm-sparrow-shufflers",
+  "launch-email-plm-vegan-leather-mats",
+  "launch-email-soiree-holiday-mats",
+  "launch-enchanted-leatherette-mahjong-mat",
+  "launch-fri-nov6-drops",
+  "launch-isla-neoprene-mahjong-mat-arriving-late-november",
+  "launch-juniper-mahjong-tiles",
+  "launch-larkspur",
+  "launch-lmo-lets-golf",
+  "launch-lotus-cove-mat-in-tube",
+  "launch-mahjong-book-lover-literacy-4layer-american-mahjong-tiles-blue-green-with-carry-case",
+  "launch-mat-restocks-nov09",
+  "launch-mfm-confetti-calm-blue",
+  "launch-miss-catrina-restock-oct27",
+  "launch-miss-muertos-mats",
+  "launch-mregister-holly-jolly-oct29",
+  "launch-noli-june-falaladies",
+  "launch-novella-leatherette-mahjong-mat",
+  "launch-odyssey-tiles-travel-bundle",
+  "launch-omm-5-mats-dec2",
+  "launch-omm-dec7-mentor-dibs",
+  "launch-omm-loveshackfancy-restock",
+  "launch-omm-madness-season",
+  "launch-omm-mentor-bf-cm-2026",
+  "launch-omm-moving-sale",
+  "launch-omm-nantucket",
+  "launch-omm-oasis-beaumont-nov23",
+  "launch-omm-pearlescent-nov07",
+  "launch-omm-poppins-mat",
+  "launch-omm-year-of-the-goat",
+  "launch-papaya-spritz",
+  "launch-peace-and-tranquility-garden-4-layer-american-mahjong-tiles-blue-green-and-carry-case",
+  "launch-peace-and-tranquility-mahjong-mat-sleek-surface",
+  "launch-peony-parasol-chinoiserie-chic-american-engraved-layered-mahjong-tiles",
+  "launch-peony-parasol-mahjong-mat-sleek-surface",
+  "launch-plan-asks-oct27",
+  "launch-poppins-mat-in-tube",
+  "launch-psychedelic-tie-dye-4-layer-american-mahjong-tiles-blue-green-with-carry-case",
+  "launch-reel-redo-nov03",
+  "launch-reel-redo-oct29",
+  "launch-restock-miss-classic-malachite-jade",
+  "launch-restock-sunday-blues",
+  "launch-restock-tile-haus-palm-royale",
+  "launch-revelry-leatherette-mahjong-mat",
+  "launch-sadie-jane-serendipity",
+  "launch-santa-baby-s-cocktail-hour-mahjong-mat-sleek-surface",
+  "launch-switch-computer-oct27",
+  "launch-tdt-beechwood-estate-sale-oct27",
+  "launch-tdt-domino-blonde",
+  "launch-virora-florielle-nov07",
+  "launch-virora-lilacee-nov10",
+  "launch-virora-tinselle-emerald",
+  "launch-virora-tinselle-emerald-oct31",
+  "launch-vivienne-mat-in-tube",
+  "launch-wren-christmas-village-nov08",
+  "launches-ig",
+  "launches-week",
+  "lbb-paypal",
+  "let-s-be-besties-onboard",
+  "linkfix-brands-2026-11-17",
+  "live-yes-6-albums-oct18",
+  "live-yes-fb-cover-v6",
+  "live-yes-holiday-cards-logo",
+  "live-yes-homepage-oct21",
+  "live-yes-omm-page-oct21",
+  "live-yes-retired-labels",
+  "live-yes-xmas-article",
+  "live-yes-xmas-article-v3",
+  "mahjong-co-page",
+  "mahjong-register-onboard",
+  "mahjong-row-feature",
+  "main-routines-goahead-2026-11-19",
+  "marketplace-signed-out",
+  "mat-alert-poppins-2026-10-30",
+  "mat-color-cards",
+  "maven-debbie-reply-dec15",
+  "missed-mats-nov07",
+  "mod-french-blue-tile-photo-2026-12-30",
+  "morning-report-partial-2026-10-30",
+  "mrc-affiliate-signin-oct29",
+  "new-arrivals-2026-11-02",
+  "new-arrivals-2026-11-09",
+  "new-arrivals-2026-11-16",
+  "new-arrivals-post-nov23",
+  "newsletter",
+  "newsletters-email-change-send-2026-11-19",
+  "nonpartner-gate-oct29",
+  "oct10-amounts",
+  "oct9-amounts",
+  "old-chat",
+  "omm-retired-holiday-mats",
+  "overdue-site-pastes-oct27",
+  "pane-visible",
+  "pane-visible-2",
+  "partner-card-2026-12-31",
+  "partner-coverage-overdue",
+  "partner-email-copy-oct26",
+  "partner-feedback-watch-end",
+  "partner-watch-oct26",
+  "pattern-bam-bird-2026-10-29",
+  "pattern-bird-and-bamboo-2026-10-25",
+  "payout-mahj-mood-followup-2026-11-19",
+  "petalee-swipe",
+  "photo-my-fair-clear-rack-2026-12-31",
+  "photo-white-lotus-tortoise",
+  "pick-motm-tile-photos",
+  "planoly-addon-trial",
+  "planoly-facebook-permissions-nov23",
+  "planoly-ig-drafts-oct21",
+  "planoly-ig-facebook-reconnect",
+  "planoly-limit",
+  "planoly-review-oct22-27",
+  "plm-holiday-mats",
+  "plm-holiday-tiles",
+  "policy-amanda-toppe-bf-2026-11-18",
+  "policy-charleston-code-2026-11-18",
+  "policy-macmiller-bf-2026-11-17",
+  "policy-myfair-bf-2026-11-02",
+  "policy-noli-bf-2026-11-15",
+  "policy-noli-link-2026-11-19",
+  "policy-royal-bf-2026-11-14",
+  "policy-tigre-bf-2026-11-17",
+  "policy-virora-bf-2026-11-18",
+  "preview-app-first-oct26",
+  "q4-content-plan-oct21",
+  "quick-calls-2026-11-08",
+  "rack-cutouts",
+  "rack-picks",
+  "raven-wiggle-2026-10-28",
+  "reel-coquette",
+  "reel-cypress-rose",
+  "reel-holiday-launch",
+  "reel-osler",
+  "reel-pippa",
+  "reel-seabreeze",
+  "reel-smith",
+  "reel-smith-color-story",
+  "reel-smith-swipe",
+  "reel-talulah",
+  "reenable-blocked-2026-11-18",
+  "report-missed-2026-11-01",
+  "report-missed-2026-11-08",
+  "report-missed-2026-11-09",
+  "report-missed-2026-11-21",
+  "report-missed-2026-11-25",
+  "report-missed-2026-11-30",
+  "report-missed-2026-12-01",
+  "report-missed-2026-12-02",
+  "report-missed-2026-12-16",
+  "report-missed-2026-12-25",
+  "report-missed-2026-12-31",
+  "report-partial-2026-11-01",
+  "review-new-cards-oct18",
+  "review-spirit-peony-cards",
+  "royal-code",
+  "royal-firstlook",
+  "royal-onboard",
+  "royal-publish",
+  "rules-audit-2026-10-30",
+  "sadie-jane-carousel-ok-nov23",
+  "sales-check-rules-2026-12-18",
+  "screenshots-2026-11-11",
+  "set-order-2026-10-28",
+  "shop-by-color",
+  "shop-by-color-3",
+  "shop-experience-pages-review",
+  "shopmy-delete-2-links",
+  "shopmy-polish-oct21",
+  "sig-v2-oct29",
+  "site-colors-after-launch",
+  "site-maint-2026-11",
+  "site-maint-2026-11-b",
+  "site-menu-fym-oct21",
+  "small-fixes",
+  "sneak-amahj-stamped",
+  "sneak-amanda-toppe-lila",
+  "sneak-anders-ruff-bridal-collab",
+  "sneak-bam-lets-mahjong-new-mat",
+  "sneak-charleston-mahjong-club-cabana-club",
+  "sneak-lets-be-besties-artist-collective",
+  "sneak-lets-mahj-on-new-lineup",
+  "sneak-mahjong-row-sloane-foxhill",
+  "sneak-noli-june-falaladies",
+  "social-ig-list-2026-11-19",
+  "social-plan-2026-10-28",
+  "social-week-2026-11-02",
+  "social-week-2026-11-09",
+  "social-week-2026-11-16",
+  "social-week-oct21",
+  "soiree-commission",
+  "squarespace-signin-nov16",
+  "storage-old-videos-2026-12-31",
+  "store-accounts-dec20",
+  "sunday-blues-tile-photo",
+  "sunday-moody-mats",
+  "sunday-page",
+  "sunday-set",
+  "sunday-sets-tinselle",
+  "sunday-tile-boxes",
+  "sunday-tile-photos",
+  "supabase-settings-nov01",
+  "sweetjojo-w9-2026-11-02",
+  "table-accessories",
+  "tableview-sizecheck-oct28",
+  "tableview-storyboard-nov01",
+  "talk-and-ama-2026-11-01",
+  "tanel-ott-group-ask-2026-12-31",
+  "thin-albums-swipe-oct21",
+  "tile-graphics",
+  "tinselle-pass",
+  "tortoise-mahj-mood-reply-2026-12-31",
+  "tortoise-pile-photo",
+  "tortoise-racks-measure-2026-12-30",
+  "two-mats-holiday-nov01",
+  "usage-plan-oct27",
+  "vault-omm-sets",
+  "vip-sunday-fym-oct25",
+  "vivienne-album-order-oct21",
+  "vivienne-mat-edit-approve",
+  "w9-bam-lets-dec08",
+  "watch-plm-chartreuse",
+  "whats-live-ledger",
+  "wiggle-animations",
+  "workwith-v3-2026-11-01",
+  "yellow-chip-review-oct31",
+  "ymi-ivory-photos-oct30",
+  "yolo-mahjong-link"
+ ]
+}
