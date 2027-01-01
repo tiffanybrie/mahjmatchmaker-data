@@ -203,7 +203,7 @@ nav .xtra{display:none}nav.open .xtra{display:inline-block}#moreBtn{color:var(--
     <button role="tab" class="xtra" id="t-done" aria-selected="false" data-p="done">Done · 24h</button>
     <button role="tab" class="xtra" id="t-later" aria-selected="false" data-p="later">Parking lot</button>
   </nav>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bitter:wght@700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bitter:wght@700;800&family=Caprasimo&display=swap">
 <style>
 /* Dec 30 2026 (Tiffany 4:46pm: "I love the dashboard. Make it happen. Approved."): Home view + six-slot bar along the bottom on every screen size. */
 nav[role=tablist]{position:fixed;left:0;right:0;bottom:0;z-index:40;margin:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0;overflow:visible;background:var(--panel);border-top:1px solid var(--line);padding:4px 4px calc(8px + env(safe-area-inset-bottom,0px));box-shadow:0 -4px 14px rgba(0,0,0,.08);max-height:60vh;overflow-y:auto}
@@ -232,6 +232,15 @@ body.onhome header h1{display:none}body.onhome header{margin-bottom:8px}
 .hm-bars .b{height:26px;border-radius:7px;color:#0b2547;display:flex;align-items:center;justify-content:flex-end;padding:0 8px;box-sizing:border-box;min-width:86px;white-space:nowrap}
 .hm-pill{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:58px;box-sizing:border-box;background:#fde3ec;color:#0b2547;border-radius:16px;padding:8px 18px;border:0;width:100%;font:inherit;cursor:pointer;text-align:left}
 .hm-pill b{font-family:Bitter,var(--display);font-weight:800;font-size:20px}.hm-pill span{font-size:15px;font-weight:700;text-align:right}
+/* Jan 1 2027 (Tiffany 3:08pm 'Yes, build Home like this'): Home = her 2027 vision board. Squares + facts live in hq/home.board; pictures in b/. */
+.vb{display:grid;gap:12px}.vb-rb{height:10px;border-radius:5px;background:linear-gradient(90deg,#f56c8c 0 8.33%,#e5534b 0 16.66%,#f28a6a 0 25%,#f5a03d 0 33.33%,#f4cd4b 0 41.66%,#b9cf5c 0 50%,#57b06f 0 58.33%,#2fb0a2 0 66.66%,#5fb4e6 0 75%,#2f6fc4 0 83.33%,#7f6bcb 0 91.66%,#c67cc4 0)}
+.vb-hd{display:flex;align-items:center;gap:12px}.vb-hd img{width:62px;height:62px;object-fit:contain}.hm .vb-hd h2{margin:0;font:400 44px/1 Caprasimo,Bitter,serif;color:#1d4584}.vb-hd p{margin:4px 0 0;font-size:14.5px;line-height:1.35;color:var(--ink)}
+.vb-big{border-radius:18px;background:#1d4584;color:#fff;padding:14px 16px}.vb-big b{display:block;font:400 21px/1.2 Caprasimo,Bitter,serif}.vb-big span{display:block;margin-top:5px;font-size:14.5px;line-height:1.35}
+.vb-g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}@media(min-width:820px){.vb-g{grid-template-columns:repeat(5,minmax(0,1fr))}}
+.vb-t{border:0;border-top:9px solid var(--c);border-radius:18px;overflow:hidden;background:#faf9f7;color:#0b2547;padding:0;text-align:left;font:inherit;cursor:pointer;display:flex;flex-direction:column;box-shadow:0 3px 12px rgba(31,58,107,.12)}
+.vb-t img{display:block;width:100%;aspect-ratio:503/182;object-fit:contain;background:#fff}.vb-t .x{padding:9px 11px 13px;display:grid;gap:7px;justify-items:start}.vb-t b{font:400 18px/1.15 Caprasimo,Bitter,serif;color:#1d4584}
+.vb-t .s{font-size:13.5px;font-weight:600;line-height:1.25;padding:5px 10px;border-radius:14px;background:#fff;border:2px solid var(--c);color:#1f3a6b}.vb-t[aria-expanded=true]{outline:3px solid #1d4584}
+.vb-d{grid-column:1/-1;background:#fff;color:#0b2547;border:3px solid var(--c);border-radius:18px;padding:14px 16px;display:grid;gap:9px}.hm .vb-d h3{margin:0;font:400 22px/1.15 Caprasimo,Bitter,serif;color:#1d4584}.vb-d p{margin:0;font-size:15.5px;line-height:1.4}.vb-d .k{font-weight:700}.vb-d .bt{display:flex;flex-wrap:wrap;gap:8px}.vb-d .bt button,.vb-d .bt a{min-height:46px;border-radius:12px;padding:10px 16px;border:0;font:inherit;font-weight:700;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;background:#1d4584;color:#fff}.vb-d .bt .c{background:#e8eef7;color:#1d4584}
 .hm h2{margin:4px 0 0;font-size:22px;line-height:1.2;color:var(--ink)}
 .hm-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .hm-tile{border:0;padding:0;border-radius:18px;overflow:hidden;display:flex;flex-direction:column;text-align:left;font:inherit;color:#0b2547;cursor:pointer}
@@ -481,22 +490,26 @@ var QS=(function(){ var _q=[], _run=false, _slow=window.__hqSlow=[]; function _p
     const sd=el('p','side',side); sd.style.whiteSpace='pre-line'; top.append(lf,sd); m.append(top);
     const cm=t.slice(0,7); const [yy,mo]=cm.split('-').map(Number); const pd=new Date(yy,mo-2,1); const pm=pd.getFullYear()+'-'+String(pd.getMonth()+1).padStart(2,'0');
     const A=hmMonth(pm), B=hmMonth(cm); const mx=Math.max(A.t,B.t,1); const mn=ym=>new Date(ym+'-15T12:00:00').toLocaleString('en-US',{month:'short'});
-    const bars=el('div','hm-bars'); [[pm,A,'#8fbbe8'],[cm,B,'#f7b6c8']].forEach(([ym,o,c])=>{ const r=el('div','r'); r.append(el('span','m',mn(ym))); const b=el('span','b',o.n?hmUSD(o.t):'no days on record'); b.style.background=c; b.style.width=Math.max(8,Math.round(100*o.t/mx))+'%'; r.append(b); bars.append(r); }); m.append(bars); box.append(m);
+    const bars=el('div','hm-bars'); [[pm,A,'#8fbbe8'],[cm,B,'#f7b6c8']].forEach(([ym,o,c])=>{ const r=el('div','r'); r.append(el('span','m',mn(ym))); const b=el('span','b',o.n?hmUSD(o.t):'no days on record'); b.style.background=c; b.style.width=o.n?Math.max(8,Math.round(100*o.t/mx))+'%':'auto'; if(!o.n) b.style.minWidth='150px'; r.append(b); bars.append(r); }); m.append(bars); box.append(m);
     const N=hmOpen(); const q=N.all.filter(x=>x.yes||x.quick).length; const p=el('button','hm-pill'); p.type='button'; p.addEventListener('click',()=>hmGo('now'));
     p.append(el('b',null,N.all.length?(q?(q+(q===1?' quick answer':' quick answers')):(N.all.length+' waiting on you')):'Nothing waiting on you'), el('span',null,N.all.length?(q&&N.all.length>q?(N.all.length+' in all'):'One at a time'):'All clear')); box.append(p);
-    box.append(el('h2',null,'What do you feel like doing?'));
-    const H=state.home||{}; const T=H.tiles||{}; const g=el('div','hm-grid');
-    const P=((H.promises||[]).filter(x=>x.date&&x.date>=t).sort((a,b)=>a.date.localeCompare(b.date)))[0];
-    const R=(state.posts||[]).filter(x=>(x.status||'review')==='review').length;
-    const RW=(state.albums&&state.albums.rows)||[]; const ay=RW.filter(r=>r.you);
-    const fq=N.all.filter(x=>/fym|mat-?ch/i.test((x.id||'')+' '+(x.title||''))).length;
+    const H=state.home||{}; const P=((H.promises||[]).filter(x=>x.date&&x.date>=t).sort((a,b)=>a.date.localeCompare(b.date)))[0];
     const fd=d=>new Date(d+'T12:00:00').toLocaleDateString('en-US',{month:'short',day:'numeric'});
-    [['promises','Promises','#ffe9a8',P?((P.short||P.name)+' is '+fd(P.date)):'Nothing dated ahead'],
-     ['social','Social','#fbd3e0',state.posts==null?'Open to see what is ready':(R?(R+(R===1?' post waiting':' posts waiting')+' for your yes'):'Nothing waiting for your yes')],
-     ['albums','Albums','#cfe2f7',state.albums==null?'Open to see the albums':(ay.length?(ay.length===1?(ay[0].name+' needs you'):(ay.length+' need you')):'Nothing needs you')],
-     ['builder','Find Your Mat-ch','#cdebd5',fq?(fq+(fq===1?' question':' questions')+' for you'):'Nothing needs you']
-    ].forEach(([tab,name,bg,line])=>{ const b=el('button','hm-tile'); b.type='button'; b.style.background=bg; b.addEventListener('click',()=>hmGo(tab==='builder'&&fq?'now':tab)); const im=(T[tab]||{}).img; if(im){ const i=document.createElement('img'); i.src=im; i.alt=''; i.loading='lazy'; b.append(i); } const x=el('span','t'); x.append(el('b',null,name), el('span','l',line)); b.append(x); g.append(b); });
-    box.append(g);
+    const R=(state.posts||[]).filter(x=>(x.status||'review')==='review').length; const ay=((state.albums&&state.albums.rows)||[]).filter(r=>r.you);
+    /* squares that can be read live say what is true right now; the rest say the fact written in hq/home.board */
+    const live={albums:ay.length?(ay.length===1?(ay[0].name+': your review'):(ay.length+' need your review')):'', social:R?(R+(R===1?' post':' posts')+' ready for your yes'):''};
+    const B2=Array.isArray(H.board)?H.board:[]; const v=el('div','vb'); v.append(el('div','vb-rb')); const hd=el('div','vb-hd'); const wi=document.createElement('img'); wi.src='b/wheel.png'; wi.alt=''; const ht=el('div'); ht.append(el('h2',null,'2027'), el('p',null,"Your vision board. Tap a square for where it stands and what's next.")); hd.append(wi,ht); v.append(hd);
+    if(P){ const q2=el('button','hm-pill'); q2.type='button'; q2.style.background='#ffe9a8'; q2.addEventListener('click',()=>hmGo('promises')); q2.append(el('b',null,'Next promise'), el('span',null,(P.short||P.name)+', '+fd(P.date))); v.append(q2); }
+    const bg=el('div','vb-big'); bg.append(el('b',null,'Affiliate income pays for all of it'), el('span',null,H.boardLine||"January's target, in your words: beat November and keep growing.")); v.append(bg);
+    const g=el('div','vb-g'); v.append(g);
+    const close=()=>{ const d=g.querySelector('.vb-d'); if(d) d.remove(); g.querySelectorAll('.vb-t').forEach(x=>x.setAttribute('aria-expanded','false')); };
+    const open=(sq,b)=>{ close(); renderHome._open=sq.id; b.setAttribute('aria-expanded','true'); const d=el('div','vb-d'); d.style.setProperty('--c',sq.c); d.append(el('h3',null,sq.title)); const ln=(k,x)=>{ if(!x) return; const p=el('p'); p.append(el('span','k',k+' '), document.createTextNode(x)); d.append(p); };
+      ln('Where it stands:',(live[sq.id]?live[sq.id]+'. ':'')+(sq.stands||'')); ln("What's next:",sq.next); ln('Needs from you:',sq.needs||'nothing'); if(sq.at) d.append(el('p','hm-stamp','Written '+fd(sq.at)));
+      const bt=el('div','bt'); if(sq.link){ const a=el('a',null,sq.linkLabel||'Open it'); a.href=sq.link; a.target='_blank'; a.rel='noopener'; bt.append(a); } if(sq.tab){ const o=el('button',sq.link?'c':'',sq.tabLabel||'Open it'); o.type='button'; o.addEventListener('click',()=>hmGo(sq.tab)); bt.append(o); } const c=el('button','c','Close'); c.type='button'; c.addEventListener('click',()=>{ renderHome._open=''; close(); }); bt.append(c); d.append(bt);
+      const T=[...g.querySelectorAll('.vb-t')]; const cols=Math.max(1,getComputedStyle(g).gridTemplateColumns.split(' ').length); const i=T.indexOf(b); const last=T[Math.min(T.length-1,(Math.floor(i/cols)+1)*cols-1)]; last.after(d); };
+    B2.forEach(sq=>{ const b=el('button','vb-t'); b.type='button'; b.style.setProperty('--c',sq.c); b.setAttribute('aria-expanded','false'); const i=document.createElement('img'); i.src=sq.img; i.alt=''; const x=el('span','x'); x.append(el('b',null,sq.title), el('span','s',live[sq.id]||sq.status)); b.append(i,x); b.addEventListener('click',()=>{ if(b.getAttribute('aria-expanded')==='true'){ renderHome._open=''; close(); } else open(sq,b); }); g.append(b); });
+    if(!B2.length) g.append(el('p','muted','The board is loading.'));
+    box.append(v); const ro=B2.findIndex(x=>x.id===renderHome._open); if(ro>=0){ const b=g.querySelectorAll('.vb-t')[ro]; if(b) open(B2[ro],b); }
     const lc=today&&today.lastCheck; box.append(el('p','hm-stamp','Money, posts, albums and questions are read live'+(lc?'; sales last checked '+ago(lc):'')+'.'));
   }
   function renderOne(){ const box=document.getElementById('oneCard'); if(!box) return; const ae=document.activeElement; if(ae&&box.contains(ae)&&ae.dataset&&ae.dataset.busy) return; if(typingIn(box)){ clearTimeout(renderOne._t); renderOne._t=setTimeout(renderOne,1500); return; } box.textContent=''; const N=hmOpen(); { const nw=state.now||{}; const inVip=new Set((Array.isArray(nw.vip)?nw.vip:[]).map(x=>x&&(x.nid||x.id)).filter(Boolean)); const have=new Set((state.needs||[]).map(x=>x.id)); let gone=new Set(); (state.talk||[]).forEach(t=>{ if(t&&t.ref&&t.ref.id&&(t.kind==='did'||t.ref.kind==='ten')) gone.add(String(t.ref.id)); }); const extra=(Array.isArray(nw.ten)?nw.ten:[]).filter(x=>x&&x.nid&&!have.has(x.nid)&&!inVip.has(x.nid)&&!sentFor(x.nid)&&!gone.has(String(x.nid))).map(x=>({id:x.nid,title:x.text,why:x.why,options:x.options,yes:x.yes||(Array.isArray(x.options)?x.options[0]:''),img:x.img,link:x.url,linkLabel:x.label})); let sk=[]; try{ sk=JSON.parse(sessionStorage.getItem('hqSkip')||'[]'); }catch(e){} N.all=extra.concat(N.all.filter(x=>!inVip.has(x.id)&&!sentFor(x.id))); N.left=N.all.filter(x=>!sk.includes(x.id)); } const c=el('div','one'); if(renderOne._last){ c.append(el('p','gotit','✓ Got it: “'+renderOne._last.a+'” for “'+renderOne._last.t+'”')); if(!N.all.length){ box.append(c); return; } } if(!N.all.length) return;

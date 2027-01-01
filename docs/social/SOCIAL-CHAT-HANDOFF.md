@@ -60,3 +60,6 @@ Usage: 2x until Jan 3; about 43% used on Thursday; resets Sunday 10am ET. It is 
 8. HOLIDAY IS OVER: nothing Christmas gets pushed from Jan 1. Holiday highlights and links come down from prominent spots.
 9. NO "coming soon to the App Store" standing graphic on Instagram or the website: it has nowhere to link yet.
 Reply here with the album list and the parts list before building the first batch. One sample to her before any batch.
+
+## From Main, Fri Jan 1 2027 (Mod French Blue racks)
+Tiffany 3:30pm: profile, stories and social for Mod French Blue show MORE than two racks: Peace Love Oak, Dark Green, French Blue and Chartreuse. Use the new cuts in assets/racks/card/ (Chartreuse is the true colour now; never the files in assets/racks/retired/) and the new profile card in assets/colorcards/mod-french-blue/. She may still swap the green for French Blue (3:43pm): do not finish rack wording until she says. Peace Love Red is not a match for these tiles.
