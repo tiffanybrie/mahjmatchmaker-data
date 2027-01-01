@@ -51,6 +51,9 @@ kept = sum(1 for v in (A.get('v') or {}).values() if v == 'keep')
 if kept: ch.append(f'{kept} cards hearted (kept)')
 # order
 if not A.get('ordering_off') and A.get('order'):
+    for _i in A['order'].get('main', []) + A['order'].get('hol', []):   # Jan 1 2027: a mat she has already placed is no longer 'New since you finished'
+        _m = byname.get(card2mat.get(_i))
+        if _m: _m.pop('added_after_review', None)
     seq = [card2mat.get(i) for i in (A['order'].get('main', []) + A['order'].get('hol', []))]
     seq = [s for s in seq if s in byname]
     before = [m['name'] for m in spec['mats']]

@@ -210,8 +210,8 @@
   "note": "All 135 shortlisted mats not already in her 56 yeses looked at on 5 contact sheets next to the tile photo; 22 new-find + 6 holiday candidates kept, 107 in Left out with a reason. Main finding: navy + ivory wants deep navy grounds, ivory frames and gold or cognac; bright aqua, periwinkle and orange read off."
  },
  "holiday": {
-  "considered": "2026-11-21",
-  "note": "Holiday rows of the pull looked at next to the tiles: 6 kept as candidates (Hanukkah Glow, Winter Jewel, Blue Stripes, 2 Mahjong Register snowflake lodges, Blue & White Snowflake). Her swipe had 0 holiday yeses."
+  "considered": "2027-01-01",
+  "note": "Her Jan 1 5:46pm ask: a holiday section because Festive Plaid is in. App holiday mats looked at by eye next to the tiles; 9 added. Left out: Bougie Chinoiserie Christmas Conservatory (Bougie only through her own picks), Tartan Toile Noel and Hiverelle (her earlier no), Midnight Woodland (Mahj & Moon: every brand photo has tiles on it or cuts a corner off), Christmas Village (grey and pink, not these blues)."
  },
  "pool": {
   "size": 1574,
@@ -325,18 +325,18 @@
  },
  "faces": {
   "dir": "assets/tiles/faces/sunday-blues/clean/",
-  "source": "Cut from Sunday Mahjong listing photos 1 and 3. Only faces with no Sunday watermark over them; nothing retouched. Her clean photos or Sunday's would be better: the crane, turtle joker and fan winds are all behind a watermark. Dec 31 2026.",
+  "source": "1 Dot and 8 Crak recut Jan 1 2027 from Sunday's own photo, squared to the gold frame, rim redrawn in plain cream. Lotus, red dragon and 5 Bam are still the soft Dec 31 cuts: placeholders until a clear photo with permission arrives (turtle joker, both lettered dragons, soap, flower, bird bam, fan winds).",
   "groups": [
    {
     "title": "Dragon + flower",
     "items": [
      {
       "key": "dragon-red",
-      "label": "Red dragon"
+      "label": "Red dragon (placeholder, waiting on a clear photo)"
      },
      {
       "key": "flower-lotus",
-      "label": "Lotus flower"
+      "label": "Lotus flower (placeholder, waiting on a clear photo)"
      }
     ]
    },
@@ -353,7 +353,7 @@
      },
      {
       "key": "bam-5",
-      "label": "5 Bam"
+      "label": "5 Bam (placeholder, waiting on a clear photo)"
      }
     ]
    }
@@ -409,8 +409,10 @@
   "url": "https://claude.ai/artifact/AzseJbLJc3s3jxF1H2YW64",
   "slug": "50f6da50-36ba-408b-8d32-206878559621",
   "sent": "2026-12-31T15:17:00-05:00",
-  "round": 2,
-  "round2_sent": "2027-01-01T17:07:33-05:00"
+  "round": 3,
+  "round2_sent": "2027-01-01T17:07:33-05:00",
+  "round3_sent": "2027-01-01T18:03:00-05:00",
+  "version": "1798844565-4a86"
  },
  "owed": [
   "TILE RACKS REOPENED (Tiffany Jan 1 2027 3:19pm): Peace Love Navy is OUT on every card (the photo reads almost black). Peace Love Oak stays. Options 1-15 sent (assets/albums/sunday-blues-rack-options). No card is re-rendered and the review page is not republished until she picks.",
@@ -420,10 +422,10 @@
  ],
  "proposed_launch": "2027-01-04",
  "hq_albums": {
-  "at": "2027-01-01T22:08:06Z",
-  "round": 2,
+  "at": "2027-01-01T23:03:21Z",
+  "round": 3,
   "url": "https://claude.ai/artifact/AzseJbLJc3s3jxF1H2YW64",
-  "version": 173
+  "version": 176
  },
  "round1_mat_rack_notes": {
   "charleston-mahjong-club-brown-vegan-leather": "Remove retro mustard And add in another wood rack option",
@@ -549,6 +551,166 @@
     "social": {},
     "updated": "2027-01-01T21:50:26.594Z",
     "v": {}
+   }
+  },
+  {
+   "round": 2,
+   "applied_at": "2027-01-01T17:47:25-05:00",
+   "changes": [
+    "Order is yours: Carson Vintage first, then Marigold and Highland Heritage Plaid.",
+    "Out: the 14 mats you took off.",
+    "In: your 5 adds (both gold leathers, both sides of Deco Deep & Gold, Deco Dragon Lagoon). They sit at the end of the list for you to place, and I picked their racks from the mat colors.",
+    "New Holiday section: Festive Plaid plus 9 Christmas, snow and Hanukkah mats in these blues. Yes or no on each.",
+    "Dreidel Delight is sold out right now.",
+    "1 Dot and 8 Crak are recut: no black corner, the whole tile shows.",
+    "Still to come on faces: turtle joker, both dragons with their letters, soap, flower, bird bam, and the fan winds. They need a clear photo we have permission to use."
+   ],
+   "anything": "You didn't give any other holiday recommendations for Sunday Blues, I think because that's our new rule, however because Festive Plaid is already in I guess we should do a section for this one?",
+   "done": true,
+   "answers": {
+    "adds": [
+     {
+      "b": "Bam Bird Boutique",
+      "k": "www.bambirdboutique.com/origami-leather-mat?v=52200887910709",
+      "n": "Vegan Leather – Gold"
+     },
+     {
+      "b": "Mahjong Register",
+      "k": "mahjongregister.com/pre-order-gold-leatherette-mahjong-mat-33-x-33-estimated-ship-oct-9th-copy",
+      "n": "Gold"
+     },
+     {
+      "b": "The Mahjong House",
+      "k": "themahjonghouse.com/tmh-rbtm1?side=pattern",
+      "n": "Deco Deep & Gold (Pattern Side)"
+     },
+     {
+      "b": "The Mahjong House",
+      "k": "themahjonghouse.com/tmh-rbtm1?side=star-border",
+      "n": "Deco Deep & Gold (Star Border Side)"
+     },
+     {
+      "b": "Bam Bird Boutique",
+      "k": "www.bambirdboutique.com/deco-neoprene-mahjong-mat-copy-2?v=67663098315061",
+      "n": "Deco Dragon (Lagoon)"
+     }
+    ],
+    "anything": "You didn't give any other holiday recommendations for Sunday Blues, I think because that's our new rule, however because Festive Plaid is already in I guess we should do a section for this one?",
+    "cover": 0,
+    "done": true,
+    "faces": [
+     "flower-lotus",
+     "dot-1",
+     "bam-5",
+     "crak-8"
+    ],
+    "finds": {},
+    "notes": {},
+    "order": {
+     "hol": [
+      "sunday-mahjong-festive-plaid"
+     ],
+     "main": [
+      "ozark-mahjongg-carson-vintage",
+      "mahjong-row-and-co-marigold",
+      "mahjong-by-si-highland-heritage-plaid",
+      "silk-mahjong-porcelain-blue",
+      "tala-mahj-pavilion",
+      "tala-mahj-sonoma",
+      "tala-mahj-montecito",
+      "bam-bird-boutique-deco-dragon-indigo",
+      "luxe-mahjong-the-polo-club",
+      "mahjong-row-and-co-spring-awakening-porcelain-blue",
+      "mahjong-row-and-co-spring-awakening-warm-honey",
+      "bougie-mahjong-navy-club",
+      "ozark-mahjongg-winslow-1920-navy",
+      "mahjong-moxie-heron-landing",
+      "sunday-mahjong-blue-gingham",
+      "sunday-mahjong-blue-diamond",
+      "sunday-mahjong-blue-rattan",
+      "mahjong-by-si-gatsby",
+      "sunday-mahjong-golden-gingham",
+      "charleston-mahjong-club-brown-vegan-leather",
+      "sunday-mahjong-vegan-leather",
+      "piper-chase-studios-leopard-toile",
+      "bougie-mahjong-northpoint-club",
+      "mac-miller-mahjong-chinoiserie-classic",
+      "tala-mahj-veranda",
+      "bam-bird-boutique-mcm-geo-bloom-blue",
+      "bespoke-mahjong-oxford-stripe",
+      "bespoke-mahjong-oxford-classic-navy",
+      "bam-bird-boutique-navy-vegan-leather",
+      "mahj-mood-lake-day",
+      "lets-mahj-on-lets-be-refined-blue-and-soft-blue",
+      "bam-bird-boutique-deco",
+      "peace-love-mahjong-slate-blue-vegan-leather",
+      "mahj-and-moon-blue-heritage-toile",
+      "mahj-and-moon-blue-koi-chinoiserie",
+      "wren-mats-the-blues",
+      "lets-mahj-on-lets-be-refined-soft-blue",
+      "lets-be-besties-blue-octagon-pattern-no-53",
+      "oh-my-mahjong-hawthorne",
+      "mahjong-register-buttercup-cherie-premium",
+      "lets-be-besties-miracle",
+      "bam-bird-boutique-bandana-blue-and-pink",
+      "anders-ruff-midnight-peacock",
+      "sunday-mahjong-rattan",
+      "sunday-mahjong-sunday",
+      "lets-be-besties-the-speakeasy",
+      "lets-be-besties-the-mariner",
+      "tigre-de-tartan-handbook-plaid",
+      "sunday-mahjong-bold-blooms",
+      "mahjong-row-and-co-midnight-garden",
+      "sunday-mahjong-coastal-grandma",
+      "sweet-jojo-mahjong-blue-abstract-floral-print",
+      "britt-mills-dabney",
+      "sunday-mahjong-gaylord",
+      "sweet-jojo-mahjong-orange-folk",
+      "oh-my-mahjong-jade",
+      "bespoke-mahjong-year-of-the-dragon-periwinkle",
+      "britt-mills-calista",
+      "sweet-jojo-mahjong-blue-abstract",
+      "oh-my-mahjong-palomino",
+      "britt-mills-enchanted",
+      "bougie-mahjong-linen-blossom",
+      "anders-ruff-harbor-house",
+      "hip-hip-mahjong-man-of-the-house",
+      "mahj-and-moon-citrus-chinoiserie",
+      "britt-mills-wren",
+      "anders-ruff-coastal-aqua-marble",
+      "britt-mills-ruby",
+      "britt-mills-flourish",
+      "tala-mahj-midnight-wildflowers",
+      "bougie-mahjong-cobalt-garden",
+      "luxe-mahjong-midnight-romance",
+      "bougie-mahjong-riviera-leopard",
+      "britt-mills-peacock-garden",
+      "lets-be-besties-butterscotch-floral-simple-middle",
+      "oh-my-mahjong-heron"
+     ]
+    },
+    "ordering_off": false,
+    "putin": [],
+    "round": 2,
+    "set": "sunday-blues",
+    "social": {},
+    "updated": "2027-01-01T22:46:38.394Z",
+    "v": {
+     "anders-ruff-coastal-aqua-marble": "remove",
+     "bougie-mahjong-cobalt-garden": "remove",
+     "bougie-mahjong-linen-blossom": "remove",
+     "britt-mills-calista": "remove",
+     "britt-mills-enchanted": "remove",
+     "britt-mills-flourish": "remove",
+     "britt-mills-ruby": "remove",
+     "britt-mills-wren": "remove",
+     "hip-hip-mahjong-man-of-the-house": "remove",
+     "luxe-mahjong-midnight-romance": "remove",
+     "mahj-and-moon-citrus-chinoiserie": "remove",
+     "oh-my-mahjong-palomino": "remove",
+     "sweet-jojo-mahjong-blue-abstract": "remove",
+     "tala-mahj-midnight-wildflowers": "remove"
+    }
    }
   }
  ],
