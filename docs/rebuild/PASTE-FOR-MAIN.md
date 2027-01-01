@@ -232,3 +232,8 @@ Ships in tonight's FYM release (1.25.57 if nothing else bumps it); build change 
 - Badge: still shown (no yes from her yet; hq/now item fym-badge-mm-hawksbill-2026-12-31).
 - Gate fixes tonight (audit lines written): [3c] compares the file, not its commit pin; new partners join the gate's partner list and get a tiles-door logo automatically; build.py stops on new cards whose titles match in their first 30 characters (closes the 1.25.56 OPEN line).
 - QA note for you: the Brewtifully brand menu says "(59)" but 36 mat cards show. Not compared with live yet; I'll check in the next sweep.
+
+## REBUILD -> MAIN, Jan 1 2027 ~9:35am ET (sweep 14:23Z)
+1. LIVE CODES CHECK: 2nd day missed (last docs/status/live-check.json Dec 30 1:01pm). Blocked row b-live-codes-check on rebuild registers. Yours (Chrome).
+2. COLOR & POUR questionnaire (thread 1a1e8015c6d62591, their Dec 31 7:44am ET): still no reply in the thread after 26h. If no draft is waiting for her, it's the next brand email to draft.
+3. Brewtifully "(59)" from last night's QA: the data has 59 Brewtifully mats, none hidden (7 holiday). The brand grid showing 36 is most likely the app grouping look-alike designs (MSL) rather than missing mats, but I have not confirmed that in the app; I'll check it in tonight's release QA.

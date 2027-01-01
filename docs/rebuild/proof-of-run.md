@@ -1,17 +1,17 @@
-# Proof of run, 2027-01-01 01:29 UTC
+# Proof of run, 2027-01-01 14:28 UTC
 
 Q1/Q2 here = the job's output file got a commit inside its window (git history). Q3 (is it true) = manual spot check, not yet automated.
 
 | job | output | last change | status |
 |---|---|---|---|
-| Daily rebuild run | docs/rebuild/STATUS.md | 7h ago | GREEN |
-| Live check (code pages) | docs/status/live-check.json | 31h ago | RED (window 30h) |
-| Brand Watch to HQ | docs/status/brand-watch-hq.json | 11h ago | GREEN |
-| Mahj watch | docs/status/mahj-watch.json | 2h ago | GREEN |
-| Partner launches status | docs/status/partner-launches.json | 2h ago | GREEN |
-| Indexing ledger (Main stopgap) | docs/google/INDEXING-LEDGER.md | 18h ago | GREEN |
-| Her asks list kept current | docs/HER-ASKS.md | 20h ago | GREEN |
-| FYM auto release (daily) | docs/status/fym-auto.json | 20h ago | GREEN |
+| Daily rebuild run | docs/rebuild/STATUS.md | 9h ago | GREEN |
+| Live check (code pages) | docs/status/live-check.json | 44h ago | RED (window 30h) |
+| Brand Watch to HQ | docs/status/brand-watch-hq.json | 24h ago | GREEN |
+| Mahj watch | docs/status/mahj-watch.json | 15h ago | GREEN |
+| Partner launches status | docs/status/partner-launches.json | 15h ago | GREEN |
+| Indexing ledger (Main stopgap) | docs/google/INDEXING-LEDGER.md | 31h ago | GREEN |
+| Her asks list kept current | docs/HER-ASKS.md | 33h ago | GREEN |
+| FYM auto release (daily) | docs/status/fym-auto.json | 9h ago | GREEN |
 | Walls backlog (Table view backs) | scripts/rebuild/backs_ledger.py | 0 alarm(s) | GREEN |
 | Partners vs live app | scripts/rebuild/partner_fym_live.py | 50 alarm(s) | RED (PARTNER ALARM: Oh My Mahjong: 1 tiles in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is p) |
 
