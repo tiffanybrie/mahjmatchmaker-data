@@ -15,7 +15,7 @@ if tex and not os.environ.get('SOFT_BACK_OK'):
     _g = _cv.cvtColor(_cv.resize(_i, None, fx=_k, fy=_k, interpolation=_cv.INTER_AREA if _k < 1 else _cv.INTER_CUBIC), _cv.COLOR_BGR2GRAY).astype(float)
     _s = _n.abs(_cv.GaussianBlur(_g, (0, 0), 1) - _cv.GaussianBlur(_g, (0, 0), 3)).mean()
     if _s < .6: sys.exit(f'REFUSED (soft cover panel, sharpness {_s:.2f} < 0.6): {panel} was stretched. Use tile backs at their own size (see scripts/covers/tile_back_panel.py).')
-pcss = f'background:linear-gradient(rgba(0,0,0,{shade}),rgba(0,0,0,{shade})),url("{os.path.abspath(panel)}") center/cover' if tex else f'background:rgba({panel},.9)'
+pcss = f'background:linear-gradient(rgba(0,0,0,{shade}),rgba(0,0,0,{shade})),url("{os.path.abspath(panel)}") center/cover' if tex else f'background:rgba({panel},{os.environ.get("PANEL_ALPHA", ".9")})'
 fs = (96 if max(len(x) for x in title.split('<br>')) > 10 else 112) if '<br>' in title else 124
 html = f'''<html><head><link href="file://{os.path.abspath(os.path.join(HERE, "..", "..", "assets", "fonts", "css", "mm-39787744.css"))}" rel="stylesheet"><style>
 body{{margin:0;width:1080px;height:1350px;overflow:hidden;background:#000;position:relative}}

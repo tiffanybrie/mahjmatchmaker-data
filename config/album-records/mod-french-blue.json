@@ -1321,24 +1321,29 @@
   "url": "https://claude.ai/artifact/WpKL5dAY3i4wMR81HWqh9g",
   "slug": "f1744621-c8ad-4b12-9e24-d61565c85567",
   "sent": "2026-12-30T22:23:16-05:00",
-  "round": 1
+  "round": 2,
+  "round2_sent": "2027-01-01T17:40-05:00",
+  "version": "1798843201-8c7f"
  },
  "hq_albums": {
-  "at": "2026-12-31T03:23:48Z",
-  "round": 1,
+  "at": "2027-01-01T22:40:21Z",
+  "round": 2,
   "url": "https://claude.ai/artifact/WpKL5dAY3i4wMR81HWqh9g",
-  "version": 170
+  "version": 175
  },
  "rounds": [
   {
    "round": 1,
    "applied_at": "2027-01-01T16:49:38-05:00",
    "changes": [
-    "Order updated (45 positions changed); new top 3: Mod Squad, Primary Florals, Chartreuse Cherries",
-    "Taken out: Coastal Charm, Bright Abstract, Colorful Chinoiserie, Migration in Pink & Light Blue, Lemon Stripe, Pastel Wildflower Gingham, Retro Cocktail, Chinoiserie Citrus Grove, Shady Lady Umbrella Mat - Cabana Stripe Sunset, Lemon Grove Social, Marigold Confetti, Duck Camp, Color Wave – Pink Center- Blue Scallop, Vivara, Citrus Sherbet, Dark Teal Cocktail Hour, Desert Blooms, Lemon Love, Plaid - Spring Breeze, Rainbow Row, Butterfly",
-    "Put back in: Fruit Stripe, Scalloped Blue and Green, MCM – Mod Geo- Blue/Orange, On The Water",
-    "Added from the catalog: MCM – Geo Bloom- Blue, MCM – Geo Bloom- Green, MCM – Mod Geo- Blue/Pink, MCM – Mod Geo- Blue/Orange, MOD Flowers, Retro Plaid Premium, Blue Diamond Premium, Blue Gingham Premium, Blue Rattan Premium, Bold Blooms Premium, Gaylord Premium, Golden Gingham Premium, Green Gingham Premium, Plum Panda Premium, Rattan, Spring Blooms Premium, Sunday Premium, Vegan Leather (Forrest), Vegan Leather (Ruby)",
-    "Your note: “The logo on the cover card, you lost the heart in front inside the flame. You need to fix it so that that never happens. These are the kind of corrections I don’t have time to give and shouldn’t have to give.  They are errors\n\nI took out a lot of your choices because they were too floral / pink for ”"
+    "Your 26 keepers are first, in your order. Your 21 removals are gone and your 4 put-backs are in.",
+    "All 19 mats you added have cards, including every Sunday Mahjong mat.",
+    "New retro, 70s and funky mats come after yours, to place or take out. They start at Rainbow Sun.",
+    "8 Etsy mats are in: Disco Daisy Daydream, Retro Floral, Groovy Wave, Mod Tiles, Retro Geometric, Flower Power, Retro Starburst and Mid Century Arches.",
+    "Five more Let's Be Besties mats fit too: Retro Riviera, Riviera Simple Middle, Oopsy Daisy, Flower Power and Soap Mod Mood. I held them so one brand doesn't take over. Add any you like from the catalog on this page.",
+    "Amazon could not be searched: Claude is blocked from that site.",
+    "Cover: the heart is back in the flame, and a check now stops any cover without it.",
+    "\"Premium\" is gone from the Sunday mats."
    ],
    "anything": "The logo on the cover card, you lost the heart in front inside the flame. You need to fix it so that that never happens. These are the kind of corrections I don’t have time to give and shouldn’t have to give.  They are errors\n\nI took out a lot of your choices because they were too floral / pink for this tile set which has a definite retro vibe.  Do another look for mats that fit funky, 70s, retro aesthetic.  I added all of Sunday Mahjong’s mats so I can see how they match up, they aren’t all necessarily matches but their vibe is retro cool so worth looking at.  Make up the match cards and lmk when round 2 is ready.  I don’t see Etsy and Amazon represented either.",
    "done": true,
@@ -1540,5 +1545,14 @@
     }
    }
   }
- ]
+ ],
+ "her_picks_ok": [
+  "Fruit Stripe",
+  "Kate's Gala",
+  "MOD Daisies",
+  "MOD Flowers",
+  "Primary Florals",
+  "Seasons Mid-Century"
+ ],
+ "her_picks_ok_note": "Jan 1 2027: her round 1 keeps, put-back and add."
 }
