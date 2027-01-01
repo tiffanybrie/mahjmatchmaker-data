@@ -381,6 +381,11 @@ try:
     from fym_fix_dec30 import vault4 as _v430; _v430.apply(globals())
 except Exception as _e: print('HER FIX NOT APPLIED (tell Main): builder/fym_fix_dec30/vault4.py:', str(_e)[:300])
 
+# Her Jan 1 2027 3:30 + 3:33pm asks: Peace Love Chartreuse (not neon) + Red, Bird & Bamboo off-whites (not grey). Applies once. Never blocks.
+try:
+    from fym_fix_jan01 import rackcolor as _rc01; _rc01.apply(globals())
+except Exception as _e: print('HER FIX NOT APPLIED (tell Main): builder/fym_fix_jan01/rackcolor.py:', str(_e)[:300])
+
 # gate [100]: sweep mats this run did not add get their reason on config/partner-mat-sweep-ignore.json (pulled ones are re-checked every run)
 IG = jload(REPO + 'config/partner-mat-sweep-ignore.json'); ig_ch = False
 for cid, c in CAND.items():

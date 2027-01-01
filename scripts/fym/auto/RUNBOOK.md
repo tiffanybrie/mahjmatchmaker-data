@@ -149,3 +149,4 @@ a yes for a new brand); then say exactly what, once. After the HQ item is writte
   tree is only that release folder; live.json stays on fym-site-preview. setup.sh lays the fym-app folders into $FYM_FSP for the gate.
 
 - A publish that stops at warm (jsDelivr 429/403) leaves live untouched. Resume it without re-pushing: `FYM_RESUME_A=<assets sha> FYM_RESUME_B=<index sha> python3 scripts/fym/auto/publish.py <repo>` (the shas are the 'A assets' / 'B index' lines of the stopped run). publish.py refuses a home branch that holds anything outside site-app/fym-v*/.
+- builder/fym_fix_jan01/rackcolor.py (Tiffany Jan 1 2027 3:30 + 3:33pm): Peace Love Chartreuse (straight + wavy) and Red in the store's own colour, Bird & Bamboo Cream / White / Almond no longer grey: small picture, big picture and Table view. QA: open those six racks in the picker and on the table, and compare with assets/racks/card/. If the log says HER FIX NOT APPLIED, tell Main the same hour.

@@ -1,0 +1,47 @@
+{
+ "_about": "Tiffany Jan 1 2027 3:30pm: Peace Love racks in Peace Love's own photo colour; 3:33pm: Bird & Bamboo off-whites drawn grey, now the painted sample colour. Applied by builder/fym_fix_jan01/rackcolor.py",
+ "racks": {
+  "plm:Chartreuse": {
+   "sm": "plmchartreusestore-sm.webp",
+   "hd": "plmchartreusestore-hd.webp",
+   "tv": "plmchartreusestore-tv.webp",
+   "hx": "#eeef66",
+   "im": "rk98plmchartreusestorehd"
+  },
+  "plm:Red": {
+   "sm": "plmredstore-sm.webp",
+   "hd": "plmredstore-hd.webp",
+   "tv": "plmredstore-tv.webp",
+   "hx": "#e91516",
+   "im": "rk97plmredstore"
+  },
+  "peacelovemahjong.com/wavy-mahjong-rack-pusher-set-chartrusse": {
+   "sm": "plmwavychartreusestore-sm.webp",
+   "hd": "plmwavychartreusestore-hd.webp",
+   "hx": "#ccea7a",
+   "im": "rk99plmwavychartreusestore"
+  },
+  "bb:Cream": {
+   "sm": "bbcreampaint-sm.webp",
+   "hd": "bbcreampaint-hd.webp",
+   "tv": "bbcreampaint-tv.webp",
+   "hx": "#f7f0df",
+   "im": "rj01bbcream"
+  },
+  "bb:White": {
+   "sm": "bbwhitepaint-sm.webp",
+   "hd": "bbwhitepaint-hd.webp",
+   "tv": "bbwhitepaint-tv.webp",
+   "hx": "#f6f6f3",
+   "im": "rj01bbwhite"
+  },
+  "bb:Almond": {
+   "sm": "bbalmondpaint-sm.webp",
+   "hd": "bbalmondpaint-hd.webp",
+   "tv": "bbalmondpaint-tv.webp",
+   "hx": "#efe3d1",
+   "im": "rj01bbalmond"
+  }
+ },
+ "cdn": "PENDING"
+}
