@@ -1,0 +1,963 @@
+{
+ "read_at": "2027-01-01T17:15:37-0500",
+ "not_read": [
+  "AMahj (Expecting value: line 1 column 1 (char 0))",
+  "Anders Ruff (HTTP Error 406: Not Acceptable)",
+  "Let's Mahj On (<urlopen error Tunnel connection failed: 502 Bad Gateway>)",
+  "Royal Mahjong Society (HTTP Error 404: Not Found)",
+  "Brewtifully (<urlopen error [Errno 104] Connection reset by peer>)",
+  "Ozark Mah Jongg (Expecting value: line 1 column 1 (char 0))"
+ ],
+ "drops": {
+  "averillmahjong.com/monets-garden-mahjong-mat": {
+   "name": "The Averill Mahjong Mat — Monet's Garden",
+   "was": 69.99,
+   "now": 39.99,
+   "pct": 43,
+   "url": "https://averillmahjong.com/products/monets-garden-mahjong-mat",
+   "brand": "Averill Mahjong",
+   "big": false,
+   "first_seen": "2027-01-01"
+  },
+  "bespokemahjong.com/bespoke-x-grateful-dead-tile-bag-traditional-size-copy": {
+   "name": "Grateful Dead x Bespoke Mahjong Tile Bag - Mega XL Size",
+   "was": 125.0,
+   "now": 50.0,
+   "pct": 60,
+   "url": "https://bespokemahjong.com/products/bespoke-x-grateful-dead-tile-bag-traditional-size-copy",
+   "brand": "Bespoke Mahjong",
+   "big": false,
+   "first_seen": "2027-01-01"
+  },
+  "bespokemahjong.com/bespoke-x-brooks-brothers-tile-bag-traditional-size": {
+   "name": "Grateful Dead x Bespoke Mahjong Tile Bag - Traditional Size",
+   "was": 95.0,
+   "now": 50.0,
+   "pct": 47,
+   "url": "https://bespokemahjong.com/products/bespoke-x-brooks-brothers-tile-bag-traditional-size",
+   "brand": "Bespoke Mahjong",
+   "big": false,
+   "first_seen": "2027-01-01"
+  },
+  "bespokemahjong.com/bespoke-x-grateful-dead-travel-tiles-kit-cosmic-white-tiles": {
+   "name": "Grateful Dead x Bespoke Mahjong Travel Tiles Kit - COSMIC WHITE PEARL",
+   "was": 500.0,
+   "now": 375.0,
+   "pct": 25,
+   "url": "https://bespokemahjong.com/products/bespoke-x-grateful-dead-travel-tiles-kit-cosmic-white-tiles",
+   "brand": "Bespoke Mahjong",
+   "big": false,
+   "first_seen": "2027-01-01"
+  },
+  "bespokemahjong.com/double-sided-mat-double-the-fun-bespoke-x-grateful-dead-skull": {
+   "name": "Grateful Dead x Bespoke Mahjong DOUBLE-SIDED MAT - WE ARE EVERYWHERE",
+   "was": 165.0,
+   "now": 65.0,
+   "pct": 61,
+   "url": "https://bespokemahjong.com/products/double-sided-mat-double-the-fun-bespoke-x-grateful-dead-skull",
+   "brand": "Bespoke Mahjong",
+   "big": false,
+   "first_seen": "2027-01-01"
+  },
+  "bespokemahjong.com/double-sided-mat-double-the-fun-bespoke-x-grateful-dead-sunshine-galaxy-copy": {
+   "name": "Grateful Dead x Bespoke Mahjong DOUBLE-SIDED MAT - TIE DYE DREAM",
+   "was": 165.0,
+   "now": 65.0,
+   "pct": 61,
+   "url": "https://bespokemahjong.com/products/double-sided-mat-double-the-fun-bespoke-x-grateful-dead-sunshine-galaxy-copy",
+   "brand": "Bespoke Mahjong",
+   "big": false,
+   "first_seen": "2027-01-01"
+  },
+  "bespokemahjong.com/double-sided-mat-double-the-fun-bespoke-x-grateful-dead-dancing-bears-copy": {
+   "name": "Grateful Dead x Bespoke Mahjong DOUBLE-SIDED MAT - SUNSHINE TO STARLIGHT",
+   "was": 165.0,
+   "now": 65.0,
+   "pct": 61,
+   "url": "https://bespokemahjong.com/products/double-sided-mat-double-the-fun-bespoke-x-grateful-dead-dancing-bears-copy",
+   "brand": "Bespoke Mahjong",
+   "big": false,
+   "first_seen": "2027-01-01"
+  },
+  "bespokemahjong.com/double-sided-mat-double-the-fun-bespoke-x-corey-paige-electric-love-mat-copy": {
+   "name": "Grateful Dead x Bespoke Mahjong DOUBLE-SIDED MAT - DANCING BEARS",
+   "was": 165.0,
+   "now": 100.0,
+   "pct": 39,
+   "url": "https://bespokemahjong.com/products/double-sided-mat-double-the-fun-bespoke-x-corey-paige-electric-love-mat-copy",
+   "brand": "Bespoke Mahjong",
+   "big": false,
+   "first_seen": "2027-01-01"
+  },
+  "bespokemahjong.com/bespoke-x-grateful-dead-tile-shufflers": {
+   "name": "Grateful Dead x Bespoke Mahjong Tile Shufflers",
+   "was": 25.0,
+   "now": 10.0,
+   "pct": 60,
+   "url": "https://bespokemahjong.com/products/bespoke-x-grateful-dead-tile-shufflers",
+   "brand": "Bespoke Mahjong",
+   "big": false,
+   "first_seen": "2027-01-01"
+  },
+  "bespokemahjong.com/bespoke-x-grateful-dead-xl-mega-tiles-stealie-light-blue": {
+   "name": "Grateful Dead x Bespoke Mahjong XL Mega Tiles - STEALIE BLUE",
+   "was": 615.0,
+   "now": 395.0,
+   "pct": 36,
+   "url": "https://bespokemahjong.com/products/bespoke-x-grateful-dead-xl-mega-tiles-stealie-light-blue",
+   "brand": "Bespoke Mahjong",
+   "big": false,
+   "first_seen": "2027-01-01"
+  },
+  "bespokemahjong.com/bespoke-x-grateful-dead-xl-mega-tiles-dancing-bears-light-pink": {
+   "name": "Grateful Dead x Bespoke Mahjong XL Mega Tiles - ROSE PINK",
+   "was": 615.0,
+   "now": 395.0,
+   "pct": 36,
+   "url": "https://bespokemahjong.com/products/bespoke-x-grateful-dead-xl-mega-tiles-dancing-bears-light-pink",
+   "brand": "Bespoke Mahjong",
+   "big": false,
+   "first_seen": "2027-01-01"
+  },
+  "bespokemahjong.com/bespoke-x-grateful-dead-xl-mega-tiles-cosmic-white": {
+   "name": "Grateful Dead x Bespoke Mahjong XL Mega Tiles - COSMIC WHITE",
+   "was": 615.0,
+   "now": 395.0,
+   "pct": 36,
+   "url": "https://bespokemahjong.com/products/bespoke-x-grateful-dead-xl-mega-tiles-cosmic-white",
+   "brand": "Bespoke Mahjong",
+   "big": false,
+   "first_seen": "2027-01-01"
+  },
+  "bespokemahjong.com/preppy-pink-garden-copy": {
+   "name": "LUCKY CHARMS MAT PART DEUX",
+   "was": 90.0,
+   "now": 65.0,
+   "pct": 28,
+   "url": "https://bespokemahjong.com/products/preppy-pink-garden-copy",
+   "brand": "Bespoke Mahjong",
+   "big": false,
+   "first_seen": "2027-01-01"
+  },
+  "bespokemahjong.com/double-sided-mat-double-the-fun-girl-talk-mat-copy": {
+   "name": "DOUBLE-SIDED MAT | Double the Fun/Table Talk",
+   "was": 130.0,
+   "now": 90.0,
+   "pct": 31,
+   "url": "https://bespokemahjong.com/products/double-sided-mat-double-the-fun-girl-talk-mat-copy",
+   "brand": "Bespoke Mahjong",
+   "big": false,
+   "first_seen": "2027-01-01"
+  },
+  "bespokemahjong.com/regular-non-pearl-tiles-acrylic-box": {
+   "name": "Non-Pearl Tiles Acrylic Display Box",
+   "was": 105.0,
+   "now": 49.0,
+   "pct": 53,
+   "url": "https://bespokemahjong.com/products/regular-non-pearl-tiles-acrylic-box",
+   "brand": "Bespoke Mahjong",
+   "big": false,
+   "first_seen": "2027-01-01"
+  },
+  "bespokemahjong.com/year-of-the-dragon-black-copy": {
+   "name": "DOUBLE-SIDED MAT | Double the Fun/Floral Mat",
+   "was": 130.0,
+   "now": 90.0,
+   "pct": 31,
+   "url": "https://bespokemahjong.com/products/year-of-the-dragon-black-copy",
+   "brand": "Bespoke Mahjong",
+   "big": false,
+   "first_seen": "2027-01-01"
+  },
+  "bespokemahjong.com/preorder-double-sided-mat-double-the-fun-year-of-the-horse-mat-harlequin-copy": {
+   "name": "DOUBLE-SIDED MAT | Double the Fun/YEAR OF THE HORSE MAT - BUBBLEGUM",
+   "was": 130.0,
+   "now": 90.0,
+   "pct": 31,
+   "url": "https://bespokemahjong.com/products/preorder-double-sided-mat-double-the-fun-year-of-the-horse-mat-harlequin-copy",
+   "brand": "Bespoke Mahjong",
+   "big": false,
+   "first_seen": "2027-01-01"
+  },
+  "birdandbamboo.com/imperfect-double-wood-stained-mahjong-racks-pushers-with-rack-bag": {
+   "name": "Imperfect DOUBLE Wood Stained Mahjong Racks & Pushers with Rack Bag / 19\" Double Racks, Set of 2 / Provincial",
+   "was": 150.0,
+   "now": 95.0,
+   "pct": 37,
+   "url": "https://birdandbamboo.com/products/imperfect-double-wood-stained-mahjong-racks-pushers-with-rack-bag",
+   "brand": "Bird & Bamboo",
+   "big": false,
+   "first_seen": "2027-01-01"
+  },
+  "birdandbamboo.com/imperfect-wood-stained-mahjong-rack-pusher-set-w-rack-bag": {
+   "name": "\"Imperfect\" Wood Stained Mahjong Rack & Pusher Set w/ Rack Bag / 19 Inch / Standard / Provincial",
+   "was": 125.0,
+   "now": 80.0,
+   "pct": 36,
+   "url": "https://birdandbamboo.com/products/imperfect-wood-stained-mahjong-rack-pusher-set-w-rack-bag",
+   "brand": "Bird & Bamboo",
+   "big": false,
+   "first_seen": "2027-01-01"
+  },
+  "lemondropmahjongco.com/velvet-mahjong-rack-storage-bag-slightly-smaller-size": {
+   "name": "Velvet Mahjong Rack Storage Bag (slightly smaller size) / Amethyst",
+   "was": 20.0,
+   "now": 15.0,
+   "pct": 25,
+   "url": "https://lemondropmahjongco.com/products/velvet-mahjong-rack-storage-bag-slightly-smaller-size",
+   "brand": "Lemondrop Mahjong",
+   "big": false,
+   "first_seen": "2027-01-01"
+  },
+  "mahjongregister.com/palm-beach-pink-leopard-neoprene-mahjong-mat": {
+   "name": "Palm Beach Pink Leopard Mahjong Mat – Neoprene 33\"",
+   "was": 85.0,
+   "now": 65.0,
+   "pct": 24,
+   "url": "https://mahjongregister.com/products/palm-beach-pink-leopard-neoprene-mahjong-mat",
+   "brand": "Mahjong Register",
+   "big": false,
+   "first_seen": "2027-01-01"
+  },
+  "mahjongregister.com/teal-rivera-leopard-33-mahjong-mat": {
+   "name": "Teal Riviera Leopard Mahjong Mat – Neoprene 33\"",
+   "was": 85.0,
+   "now": 65.0,
+   "pct": 24,
+   "url": "https://mahjongregister.com/products/teal-rivera-leopard-33-mahjong-mat",
+   "brand": "Mahjong Register",
+   "big": false,
+   "first_seen": "2027-01-01"
+  },
+  "missmahjong.com/miss-classic-jade-american-mahjong-starter-set": {
+   "name": "Miss Classic Jade American Mahjong Starter Set",
+   "was": 718.0,
+   "now": 595.0,
+   "pct": 17,
+   "url": "https://missmahjong.com/products/miss-classic-jade-american-mahjong-starter-set",
+   "brand": "Miss Mahjong",
+   "big": true,
+   "first_seen": "2027-01-01"
+  },
+  "missmahjong.com/miss-heirloom-american-mahjong-starter-set-with-racks": {
+   "name": "Miss Heirloom American Mahjong Starter Set with Racks",
+   "was": 793.0,
+   "now": 425.0,
+   "pct": 46,
+   "url": "https://missmahjong.com/products/miss-heirloom-american-mahjong-starter-set-with-racks",
+   "brand": "Miss Mahjong",
+   "big": true,
+   "first_seen": "2027-01-01"
+  },
+  "missmahjong.com/joy-to-your-world-mahjong-playing-mat": {
+   "name": "Joy To Your World Mahjong Playing Mat",
+   "was": 80.0,
+   "now": 40.0,
+   "pct": 50,
+   "url": "https://missmahjong.com/products/joy-to-your-world-mahjong-playing-mat",
+   "brand": "Miss Mahjong",
+   "big": true,
+   "first_seen": "2027-01-01"
+  },
+  "missmahjong.com/winter-berry-mahjong-playing-mat": {
+   "name": "Winter Berry Mahjong Playing Mat",
+   "was": 80.0,
+   "now": 40.0,
+   "pct": 50,
+   "url": "https://missmahjong.com/products/winter-berry-mahjong-playing-mat",
+   "brand": "Miss Mahjong",
+   "big": true,
+   "first_seen": "2027-01-01"
+  },
+  "missmahjong.com/classic-tile-bag-copy": {
+   "name": "Miss Catrina Tile Bag",
+   "was": 60.0,
+   "now": 42.0,
+   "pct": 30,
+   "url": "https://missmahjong.com/products/classic-tile-bag-copy",
+   "brand": "Miss Mahjong",
+   "big": true,
+   "first_seen": "2027-01-01"
+  },
+  "missmahjong.com/papel-picado-mahjong-playing-mat": {
+   "name": "Papel Picado Mahjong Playing Mat",
+   "was": 80.0,
+   "now": 56.0,
+   "pct": 30,
+   "url": "https://missmahjong.com/products/papel-picado-mahjong-playing-mat",
+   "brand": "Miss Mahjong",
+   "big": true,
+   "first_seen": "2027-01-01"
+  },
+  "missmahjong.com/toile-de-los-muertos": {
+   "name": "Toile de los Muertos Mahjong Playing Mat",
+   "was": 80.0,
+   "now": 56.0,
+   "pct": 30,
+   "url": "https://missmahjong.com/products/toile-de-los-muertos",
+   "brand": "Miss Mahjong",
+   "big": true,
+   "first_seen": "2027-01-01"
+  },
+  "missmahjong.com/el-ultimo-refresco-mahjong-playing-mat": {
+   "name": "El Último Refresco Mahjong Playing Mat",
+   "was": 175.0,
+   "now": 122.5,
+   "pct": 30,
+   "url": "https://missmahjong.com/products/el-ultimo-refresco-mahjong-playing-mat",
+   "brand": "Miss Mahjong",
+   "big": true,
+   "first_seen": "2027-01-01"
+  },
+  "missmahjong.com/miss-catrina-mahjong-tile-set": {
+   "name": "Miss Catrina: Mahjong Tile Set",
+   "was": 425.0,
+   "now": 297.5,
+   "pct": 30,
+   "url": "https://missmahjong.com/products/miss-catrina-mahjong-tile-set",
+   "brand": "Miss Mahjong",
+   "big": true,
+   "first_seen": "2027-01-01"
+  },
+  "nolijune.com/mint-and-white-nutcracker-mahjong-tiles-with-tile-bag-15-off-all-thanksgiving-week": {
+   "name": "Mint and White Nutcracker Mahjong Tiles with Tile Bag",
+   "was": 300.0,
+   "now": 255.0,
+   "pct": 15,
+   "url": "https://nolijune.com/products/mint-and-white-nutcracker-mahjong-tiles-with-tile-bag-15-off-all-thanksgiving-week",
+   "brand": "Noli June",
+   "big": false,
+   "first_seen": "2027-01-01"
+  },
+  "spools.com/nautical-mahjong": {
+   "name": "YOUR LOGO on our Nautical Mahjong Tiles / TCYC / Blue",
+   "was": 399.99,
+   "now": 300.0,
+   "pct": 25,
+   "url": "https://spools.com/products/nautical-mahjong",
+   "brand": "Spools",
+   "big": false,
+   "first_seen": "2027-01-01"
+  },
+  "sundaymahjong.com/mini-hummingbird-tile-set": {
+   "name": "Mini Hummingbird Tile Set / Bundle",
+   "was": 654.0,
+   "now": 554.0,
+   "pct": 15,
+   "url": "https://sundaymahjong.com/products/mini-hummingbird-tile-set",
+   "brand": "Sunday Mahjong",
+   "big": true,
+   "first_seen": "2027-01-01"
+  },
+  "sweetjojomahjong.com/mint-green-jester-collection-american-mahjong-tile-set-160pc": {
+   "name": "Mint Green Jester Collection American Mahjong Tile Set (160pc) 1.26in. Layered Acrylic with Travel Bag",
+   "was": 249.99,
+   "now": 199.99,
+   "pct": 20,
+   "url": "https://sweetjojomahjong.com/products/mint-green-jester-collection-american-mahjong-tile-set-160pc",
+   "brand": "Sweet Jojo Mahjong",
+   "big": false,
+   "first_seen": "2027-01-01"
+  },
+  "sweetjojomahjong.com/pink-western-collection-american-mahjong-tile-set-160pc": {
+   "name": "Pink Western Collection American Mahjong Tile Set (160pc) 1.26in. Layered Acrylic with Travel Bag",
+   "was": 249.99,
+   "now": 209.99,
+   "pct": 16,
+   "url": "https://sweetjojomahjong.com/products/pink-western-collection-american-mahjong-tile-set-160pc",
+   "brand": "Sweet Jojo Mahjong",
+   "big": false,
+   "first_seen": "2027-01-01"
+  },
+  "sweetjojomahjong.com/purple-secret-garden-collection-american-mahjong-tile-set-160pc": {
+   "name": "Purple Secret Garden Collection American Mahjong Tile Set (160pc) 1.26in. Layered Acrylic with Travel Bag",
+   "was": 249.99,
+   "now": 209.99,
+   "pct": 16,
+   "url": "https://sweetjojomahjong.com/products/purple-secret-garden-collection-american-mahjong-tile-set-160pc",
+   "brand": "Sweet Jojo Mahjong",
+   "big": false,
+   "first_seen": "2027-01-01"
+  },
+  "sweetjojomahjong.com/american-mahjong-tile-set-160pc-blue": {
+   "name": "Blue Tiger Collection American Mahjong Tile Set (160pc)",
+   "was": 179.99,
+   "now": 150.99,
+   "pct": 16,
+   "url": "https://sweetjojomahjong.com/products/american-mahjong-tile-set-160pc-blue",
+   "brand": "Sweet Jojo Mahjong",
+   "big": false,
+   "first_seen": "2027-01-01"
+  },
+  "sweetjojomahjong.com/american-mahjong-tile-set-160pc-green": {
+   "name": "Green Hat Collection American Mahjong Tile Set (160pc)",
+   "was": 179.99,
+   "now": 150.99,
+   "pct": 16,
+   "url": "https://sweetjojomahjong.com/products/american-mahjong-tile-set-160pc-green",
+   "brand": "Sweet Jojo Mahjong",
+   "big": false,
+   "first_seen": "2027-01-01"
+  },
+  "www.charlestonmahjongclub.com/otg-x-cmc-bundle": {
+   "name": "OTG x CMC Bag Bundle: No. 8 Tile & No. 5 Clutch Bags",
+   "was": 150.0,
+   "now": 130.0,
+   "pct": 13,
+   "url": "https://www.charlestonmahjongclub.com/products/otg-x-cmc-bundle",
+   "brand": "Charleston Mahjong Club",
+   "big": false,
+   "first_seen": "2027-01-01"
+  },
+  "www.macandmillermahjong.com/sweet-dreams-collection-mahjong-mat-copy": {
+   "name": "Perfectly Imperfect Sweet Dreams Collection Mahjong Mat",
+   "was": 75.0,
+   "now": 53.0,
+   "pct": 29,
+   "url": "https://www.macandmillermahjong.com/products/sweet-dreams-collection-mahjong-mat-copy",
+   "brand": "Mac + Miller Mahjong",
+   "big": true,
+   "first_seen": "2027-01-01"
+  },
+  "www.ohmymahjong.com/green-aqua-jong-pool-mat": {
+   "name": "Green Aqua Jong Pool Mat",
+   "was": 350.0,
+   "now": 175.0,
+   "pct": 50,
+   "url": "https://www.ohmymahjong.com/products/green-aqua-jong-pool-mat",
+   "brand": "Oh My Mahjong",
+   "big": true,
+   "first_seen": "2027-01-01"
+  },
+  "www.ohmymahjong.com/pink-aqua-jong-mat": {
+   "name": "Pink Aqua Jong Pool Mat",
+   "was": 350.0,
+   "now": 175.0,
+   "pct": 50,
+   "url": "https://www.ohmymahjong.com/products/pink-aqua-jong-mat",
+   "brand": "Oh My Mahjong",
+   "big": true,
+   "first_seen": "2027-01-01"
+  },
+  "www.viroramahjong.com/shell-blue-magnetic-acrylic-pusher": {
+   "name": "Shell Blue Magnetic Acrylic Rack & Pusher Set / Shell Blue",
+   "was": 120.0,
+   "now": 109.0,
+   "pct": 9,
+   "url": "https://www.viroramahjong.com/products/shell-blue-magnetic-acrylic-pusher",
+   "brand": "Virora Mahjong",
+   "big": true,
+   "first_seen": "2027-01-01"
+  },
+  "www.viroramahjong.com/pearl-white-magnetic-acrylic-pusher": {
+   "name": "Pearl White Magnetic Acrylic Rack & Pusher Set / Pearl White",
+   "was": 120.0,
+   "now": 109.0,
+   "pct": 9,
+   "url": "https://www.viroramahjong.com/products/pearl-white-magnetic-acrylic-pusher",
+   "brand": "Virora Mahjong",
+   "big": true,
+   "first_seen": "2027-01-01"
+  },
+  "www.viroramahjong.com/aperisse": {
+   "name": "Aperisse Mahjong Mat",
+   "was": 49.0,
+   "now": 45.0,
+   "pct": 8,
+   "url": "https://www.viroramahjong.com/products/aperisse",
+   "brand": "Virora Mahjong",
+   "big": true,
+   "first_seen": "2027-01-01"
+  },
+  "www.viroramahjong.com/nacrine": {
+   "name": "Nacrine Mahjong Mat",
+   "was": 49.0,
+   "now": 45.0,
+   "pct": 8,
+   "url": "https://www.viroramahjong.com/products/nacrine",
+   "brand": "Virora Mahjong",
+   "big": true,
+   "first_seen": "2027-01-01"
+  },
+  "www.viroramahjong.com/citrelia": {
+   "name": "Citrelia Mahjong Mat",
+   "was": 49.0,
+   "now": 45.0,
+   "pct": 8,
+   "url": "https://www.viroramahjong.com/products/citrelia",
+   "brand": "Virora Mahjong",
+   "big": true,
+   "first_seen": "2027-01-01"
+  },
+  "www.viroramahjong.com/classic-tortoiseshell-magnetic-acrylic-pusher": {
+   "name": "Classic Tortoiseshell Magnetic Acrylic Rack & Pusher Set / Classic Tortoiseshell",
+   "was": 120.0,
+   "now": 109.0,
+   "pct": 9,
+   "url": "https://www.viroramahjong.com/products/classic-tortoiseshell-magnetic-acrylic-pusher",
+   "brand": "Virora Mahjong",
+   "big": true,
+   "first_seen": "2027-01-01"
+  },
+  "www.viroramahjong.com/orange-tortoiseshell-magnetic-acrylic-pusher": {
+   "name": "Orange Tortoiseshell Magnetic Acrylic Rack & Pusher Set / Orange Tortoiseshell",
+   "was": 120.0,
+   "now": 109.0,
+   "pct": 9,
+   "url": "https://www.viroramahjong.com/products/orange-tortoiseshell-magnetic-acrylic-pusher",
+   "brand": "Virora Mahjong",
+   "big": true,
+   "first_seen": "2027-01-01"
+  },
+  "www.viroramahjong.com/pearl-pink-magnetic-acrylic-pusher": {
+   "name": "Pearl Pink Magnetic Acrylic Rack & Pusher Set / Pearl Pink",
+   "was": 120.0,
+   "now": 109.0,
+   "pct": 9,
+   "url": "https://www.viroramahjong.com/products/pearl-pink-magnetic-acrylic-pusher",
+   "brand": "Virora Mahjong",
+   "big": true,
+   "first_seen": "2027-01-01"
+  },
+  "www.viroramahjong.com/nivalee-glacier-blue": {
+   "name": "Christmas Collection II · NIVALEE — Glacier Blue / Glacier Blue",
+   "was": 329.0,
+   "now": 299.0,
+   "pct": 9,
+   "url": "https://www.viroramahjong.com/products/nivalee-glacier-blue",
+   "brand": "Virora Mahjong",
+   "big": true,
+   "first_seen": "2027-01-01"
+  },
+  "www.viroramahjong.com/tinselle-emerald-green": {
+   "name": "Christmas Collection I · Tinselle — Emerald Green / Emerald Green -4 Layers",
+   "was": 329.0,
+   "now": 299.0,
+   "pct": 9,
+   "url": "https://www.viroramahjong.com/products/tinselle-emerald-green",
+   "brand": "Virora Mahjong",
+   "big": true,
+   "first_seen": "2027-01-01"
+  },
+  "www.viroramahjong.com/hinged-mahjong-rack-pusher-set": {
+   "name": "Hinged Mahjong Rack & Pusher Set / Ivory White",
+   "was": 55.0,
+   "now": 45.0,
+   "pct": 18,
+   "url": "https://www.viroramahjong.com/products/hinged-mahjong-rack-pusher-set",
+   "brand": "Virora Mahjong",
+   "big": true,
+   "first_seen": "2027-01-01"
+  },
+  "www.viroramahjong.com/christmas-collection-ii-nivalee": {
+   "name": "Christmas Collection II · NIVALEE — Emerald Green / Emerald Green -4 Layers",
+   "was": 329.0,
+   "now": 299.0,
+   "pct": 9,
+   "url": "https://www.viroramahjong.com/products/christmas-collection-ii-nivalee",
+   "brand": "Virora Mahjong",
+   "big": true,
+   "first_seen": "2027-01-01"
+  },
+  "www.viroramahjong.com/limoncea": {
+   "name": "Limoncea Mahjong Mat",
+   "was": 49.0,
+   "now": 45.0,
+   "pct": 8,
+   "url": "https://www.viroramahjong.com/products/limoncea",
+   "brand": "Virora Mahjong",
+   "big": true,
+   "first_seen": "2027-01-01"
+  },
+  "www.viroramahjong.com/limoncea-with-flower": {
+   "name": "Limoncea Mahjong Mat",
+   "was": 49.0,
+   "now": 45.0,
+   "pct": 8,
+   "url": "https://www.viroramahjong.com/products/limoncea-with-flower",
+   "brand": "Virora Mahjong",
+   "big": true,
+   "first_seen": "2027-01-01"
+  },
+  "www.viroramahjong.com/navelia": {
+   "name": "Navelia Mahjong Mat",
+   "was": 49.0,
+   "now": 45.0,
+   "pct": 8,
+   "url": "https://www.viroramahjong.com/products/navelia",
+   "brand": "Virora Mahjong",
+   "big": true,
+   "first_seen": "2027-01-01"
+  },
+  "www.viroramahjong.com/lridoria": {
+   "name": "Lridoria Mahjong Mat",
+   "was": 49.0,
+   "now": 45.0,
+   "pct": 8,
+   "url": "https://www.viroramahjong.com/products/lridoria",
+   "brand": "Virora Mahjong",
+   "big": true,
+   "first_seen": "2027-01-01"
+  },
+  "www.viroramahjong.com/aurelia": {
+   "name": "Aurelia Mahjong Mat",
+   "was": 49.0,
+   "now": 45.0,
+   "pct": 8,
+   "url": "https://www.viroramahjong.com/products/aurelia",
+   "brand": "Virora Mahjong",
+   "big": true,
+   "first_seen": "2027-01-01"
+  },
+  "www.viroramahjong.com/coralia": {
+   "name": "Coralia Mahjong Mat",
+   "was": 49.0,
+   "now": 39.0,
+   "pct": 20,
+   "url": "https://www.viroramahjong.com/products/coralia",
+   "brand": "Virora Mahjong",
+   "big": true,
+   "first_seen": "2027-01-01"
+  },
+  "www.viroramahjong.com/parrotia": {
+   "name": "Parrotia Mahjong Mat",
+   "was": 49.0,
+   "now": 45.0,
+   "pct": 8,
+   "url": "https://www.viroramahjong.com/products/parrotia",
+   "brand": "Virora Mahjong",
+   "big": true,
+   "first_seen": "2027-01-01"
+  },
+  "www.viroramahjong.com/roseveil": {
+   "name": "Roseveil Mahjong Mat",
+   "was": 49.0,
+   "now": 45.0,
+   "pct": 8,
+   "url": "https://www.viroramahjong.com/products/roseveil",
+   "brand": "Virora Mahjong",
+   "big": true,
+   "first_seen": "2027-01-01"
+  },
+  "www.viroramahjong.com/liliora": {
+   "name": "Liliora Mahjong Mat",
+   "was": 49.0,
+   "now": 45.0,
+   "pct": 8,
+   "url": "https://www.viroramahjong.com/products/liliora",
+   "brand": "Virora Mahjong",
+   "big": true,
+   "first_seen": "2027-01-01"
+  },
+  "www.soireeallday.co/the-mahjong-collection/p/bird-bam-cheers-bundle": {
+   "name": "Bird Bam Cheers Paper Bundle",
+   "was": 63.0,
+   "now": 47.0,
+   "pct": 25,
+   "url": "https://www.soireeallday.co/the-mahjong-collection/p/bird-bam-cheers-bundle",
+   "brand": "Soirée All Day",
+   "big": false,
+   "first_seen": "2027-01-01"
+  },
+  "www.wrenmats.com/mats/p/7jyl017326ffcjt7c2oo44pgt4u5p5-a4wz3-6r2y3": {
+   "name": "The Nutcracker Mat",
+   "was": 70.0,
+   "now": 60.0,
+   "pct": 14,
+   "url": "https://www.wrenmats.com/mats/p/7jyl017326ffcjt7c2oo44pgt4u5p5-a4wz3-6r2y3",
+   "brand": "Wren Mats",
+   "big": false,
+   "first_seen": "2027-01-01"
+  },
+  "www.wrenmats.com/mats/p/fc4w3h7pft4wq6gvomnopyc41rknz3": {
+   "name": "Christmas Village Mat",
+   "was": 70.0,
+   "now": 60.0,
+   "pct": 14,
+   "url": "https://www.wrenmats.com/mats/p/fc4w3h7pft4wq6gvomnopyc41rknz3",
+   "brand": "Wren Mats",
+   "big": false,
+   "first_seen": "2027-01-01"
+  },
+  "www.wrenmats.com/mats/p/7jyl017326ffcjt7c2oo44pgt4u5p5-a4wz3-cpyhw": {
+   "name": "Winter Wreath Mat",
+   "was": 70.0,
+   "now": 60.0,
+   "pct": 14,
+   "url": "https://www.wrenmats.com/mats/p/7jyl017326ffcjt7c2oo44pgt4u5p5-a4wz3-cpyhw",
+   "brand": "Wren Mats",
+   "big": false,
+   "first_seen": "2027-01-01"
+  },
+  "www.wrenmats.com/mats/p/omm0ra41r5aa22tx7yqi8tc3t6uiec": {
+   "name": "Gingham and Wine Mat",
+   "was": 70.0,
+   "now": 60.0,
+   "pct": 14,
+   "url": "https://www.wrenmats.com/mats/p/omm0ra41r5aa22tx7yqi8tc3t6uiec",
+   "brand": "Wren Mats",
+   "big": false,
+   "first_seen": "2027-01-01"
+  },
+  "www.wrenmats.com/mats/p/3amygp8zy5kl2w9em6hb14uo0mkes6": {
+   "name": "Mulberry and Sage Mat",
+   "was": 70.0,
+   "now": 60.0,
+   "pct": 14,
+   "url": "https://www.wrenmats.com/mats/p/3amygp8zy5kl2w9em6hb14uo0mkes6",
+   "brand": "Wren Mats",
+   "big": false,
+   "first_seen": "2027-01-01"
+  },
+  "www.wrenmats.com/mats/p/o38vd0wgy28795bx3627e56suycza9": {
+   "name": "Green and Blue Mat",
+   "was": 70.0,
+   "now": 60.0,
+   "pct": 14,
+   "url": "https://www.wrenmats.com/mats/p/o38vd0wgy28795bx3627e56suycza9",
+   "brand": "Wren Mats",
+   "big": false,
+   "first_seen": "2027-01-01"
+  },
+  "www.wrenmats.com/mats/p/t4eyv0rb7euouw482trf20qmrqtpw7-krskj": {
+   "name": "Cottage Core Mat",
+   "was": 70.0,
+   "now": 60.0,
+   "pct": 14,
+   "url": "https://www.wrenmats.com/mats/p/t4eyv0rb7euouw482trf20qmrqtpw7-krskj",
+   "brand": "Wren Mats",
+   "big": false,
+   "first_seen": "2027-01-01"
+  },
+  "www.wrenmats.com/mats/p/r6gb4fmm7f90wueoqyiy6qqw4qbmqm": {
+   "name": "Checkers Mat",
+   "was": 70.0,
+   "now": 60.0,
+   "pct": 14,
+   "url": "https://www.wrenmats.com/mats/p/r6gb4fmm7f90wueoqyiy6qqw4qbmqm",
+   "brand": "Wren Mats",
+   "big": false,
+   "first_seen": "2027-01-01"
+  },
+  "www.wrenmats.com/mats/p/hz3q4rry2k1ulk8hmjnx8sv0sj2ews": {
+   "name": "Neutral stripe",
+   "was": 70.0,
+   "now": 60.0,
+   "pct": 14,
+   "url": "https://www.wrenmats.com/mats/p/hz3q4rry2k1ulk8hmjnx8sv0sj2ews",
+   "brand": "Wren Mats",
+   "big": false,
+   "first_seen": "2027-01-01"
+  },
+  "www.wrenmats.com/mats/p/dancing-poppies-mat": {
+   "name": "dancing poppies mat",
+   "was": 70.0,
+   "now": 60.0,
+   "pct": 14,
+   "url": "https://www.wrenmats.com/mats/p/dancing-poppies-mat",
+   "brand": "Wren Mats",
+   "big": false,
+   "first_seen": "2027-01-01"
+  },
+  "www.wrenmats.com/mats/p/blue-gingham-mat": {
+   "name": "blue gingham mat",
+   "was": 70.0,
+   "now": 60.0,
+   "pct": 14,
+   "url": "https://www.wrenmats.com/mats/p/blue-gingham-mat",
+   "brand": "Wren Mats",
+   "big": false,
+   "first_seen": "2027-01-01"
+  },
+  "www.wrenmats.com/mats/p/the-pink-mat-rye8z": {
+   "name": "The Green Gingham Mat",
+   "was": 70.0,
+   "now": 60.0,
+   "pct": 14,
+   "url": "https://www.wrenmats.com/mats/p/the-pink-mat-rye8z",
+   "brand": "Wren Mats",
+   "big": false,
+   "first_seen": "2027-01-01"
+  },
+  "www.wrenmats.com/mats/p/the-blues": {
+   "name": "the blues",
+   "was": 70.0,
+   "now": 60.0,
+   "pct": 14,
+   "url": "https://www.wrenmats.com/mats/p/the-blues",
+   "brand": "Wren Mats",
+   "big": false,
+   "first_seen": "2027-01-01"
+  },
+  "www.wrenmats.com/mats/p/watercolor-floral": {
+   "name": "watercolor floral",
+   "was": 70.0,
+   "now": 60.0,
+   "pct": 14,
+   "url": "https://www.wrenmats.com/mats/p/watercolor-floral",
+   "brand": "Wren Mats",
+   "big": false,
+   "first_seen": "2027-01-01"
+  },
+  "www.wrenmats.com/mats/p/watercolor-floral-wz34m": {
+   "name": "Butterfly Mat",
+   "was": 70.0,
+   "now": 60.0,
+   "pct": 14,
+   "url": "https://www.wrenmats.com/mats/p/watercolor-floral-wz34m",
+   "brand": "Wren Mats",
+   "big": false,
+   "first_seen": "2027-01-01"
+  },
+  "www.wrenmats.com/mats/p/i18cdm49yz6l87cyxjoqfcwilfjn8o": {
+   "name": "Coral Stripe",
+   "was": 70.0,
+   "now": 60.0,
+   "pct": 14,
+   "url": "https://www.wrenmats.com/mats/p/i18cdm49yz6l87cyxjoqfcwilfjn8o",
+   "brand": "Wren Mats",
+   "big": false,
+   "first_seen": "2027-01-01"
+  },
+  "www.wrenmats.com/mats/p/watercolor-floral-wz34m-m4836": {
+   "name": "Sitting Sea Side Mat",
+   "was": 70.0,
+   "now": 60.0,
+   "pct": 14,
+   "url": "https://www.wrenmats.com/mats/p/watercolor-floral-wz34m-m4836",
+   "brand": "Wren Mats",
+   "big": false,
+   "first_seen": "2027-01-01"
+  },
+  "www.wrenmats.com/mats/p/blue-travel-mat-4bk7w": {
+   "name": "Blue Stripe Mat",
+   "was": 70.0,
+   "now": 60.0,
+   "pct": 14,
+   "url": "https://www.wrenmats.com/mats/p/blue-travel-mat-4bk7w",
+   "brand": "Wren Mats",
+   "big": false,
+   "first_seen": "2027-01-01"
+  },
+  "www.wrenmats.com/mats/p/p9ob8cc76b42z6nqkxq8rutq17mu42": {
+   "name": "Pink Umbrella Table Mat",
+   "was": 70.0,
+   "now": 60.0,
+   "pct": 14,
+   "url": "https://www.wrenmats.com/mats/p/p9ob8cc76b42z6nqkxq8rutq17mu42",
+   "brand": "Wren Mats",
+   "big": false,
+   "first_seen": "2027-01-01"
+  },
+  "www.wrenmats.com/mats/p/qomxa24nlmlftgx6yaprq4x3orqj8i": {
+   "name": "Yellow Umbrella table mat",
+   "was": 70.0,
+   "now": 60.0,
+   "pct": 14,
+   "url": "https://www.wrenmats.com/mats/p/qomxa24nlmlftgx6yaprq4x3orqj8i",
+   "brand": "Wren Mats",
+   "big": false,
+   "first_seen": "2027-01-01"
+  },
+  "www.wrenmats.com/mats/p/0kam5qvgncmooixxnmb05lcuhaqp68": {
+   "name": "Palm Beach",
+   "was": 70.0,
+   "now": 60.0,
+   "pct": 14,
+   "url": "https://www.wrenmats.com/mats/p/0kam5qvgncmooixxnmb05lcuhaqp68",
+   "brand": "Wren Mats",
+   "big": false,
+   "first_seen": "2027-01-01"
+  },
+  "www.wrenmats.com/mats/p/year-of-the-snake-mat": {
+   "name": "Year of the Snake Mat",
+   "was": 70.0,
+   "now": 60.0,
+   "pct": 14,
+   "url": "https://www.wrenmats.com/mats/p/year-of-the-snake-mat",
+   "brand": "Wren Mats",
+   "big": false,
+   "first_seen": "2027-01-01"
+  },
+  "www.wrenmats.com/mats/p/bright-orangey-red-and-blue-art": {
+   "name": "Bright Orangey Red and Blue Art",
+   "was": 70.0,
+   "now": 60.0,
+   "pct": 14,
+   "url": "https://www.wrenmats.com/mats/p/bright-orangey-red-and-blue-art",
+   "brand": "Wren Mats",
+   "big": false,
+   "first_seen": "2027-01-01"
+  },
+  "www.wrenmats.com/mats/p/yellow-and-blue-mat": {
+   "name": "Yellow and Bird Bam",
+   "was": 70.0,
+   "now": 60.0,
+   "pct": 14,
+   "url": "https://www.wrenmats.com/mats/p/yellow-and-blue-mat",
+   "brand": "Wren Mats",
+   "big": false,
+   "first_seen": "2027-01-01"
+  },
+  "brittmillsdesign.com/nutcracker-neoprene-mahjong-mat-arriving-late-october": {
+   "name": "Nutcracker Neoprene Mahjong Mat / 32\" x 32\"",
+   "was": 90.0,
+   "now": 76.0,
+   "pct": 16,
+   "url": "https://brittmillsdesign.com/products/nutcracker-neoprene-mahjong-mat-arriving-late-october",
+   "brand": "Britt Mills",
+   "big": false,
+   "first_seen": "2027-01-01"
+  },
+  "brittmillsdesign.com/huntley-neoprene-mahjong-mat-arriving-late-october": {
+   "name": "Huntley Neoprene Mahjong Mat / 32\" x 32\"",
+   "was": 90.0,
+   "now": 76.0,
+   "pct": 16,
+   "url": "https://brittmillsdesign.com/products/huntley-neoprene-mahjong-mat-arriving-late-october",
+   "brand": "Britt Mills",
+   "big": false,
+   "first_seen": "2027-01-01"
+  },
+  "brittmillsdesign.com/dabney-neoprene-mahjong-mat-arriving-late-october": {
+   "name": "Dabney Neoprene Mahjong Mat / 32\" x 32\"",
+   "was": 90.0,
+   "now": 76.0,
+   "pct": 16,
+   "url": "https://brittmillsdesign.com/products/dabney-neoprene-mahjong-mat-arriving-late-october",
+   "brand": "Britt Mills",
+   "big": false,
+   "first_seen": "2027-01-01"
+  },
+  "brittmillsdesign.com/merrywood-neoprene-mahjong-mat-arriving-late-october": {
+   "name": "Merrywood Neoprene Mahjong Mat / 32\" x 32\"",
+   "was": 90.0,
+   "now": 76.0,
+   "pct": 16,
+   "url": "https://brittmillsdesign.com/products/merrywood-neoprene-mahjong-mat-arriving-late-october",
+   "brand": "Britt Mills",
+   "big": false,
+   "first_seen": "2027-01-01"
+  },
+  "brittmillsdesign.com/lucy-neoprene-mahjong-mat": {
+   "name": "Calista Neoprene Mahjong Mat / 32\" x 32\"",
+   "was": 90.0,
+   "now": 76.0,
+   "pct": 16,
+   "url": "https://brittmillsdesign.com/products/lucy-neoprene-mahjong-mat",
+   "brand": "Britt Mills",
+   "big": false,
+   "first_seen": "2027-01-01"
+  },
+  "brittmillsdesign.com/flora-neoprene-mahjong-mat": {
+   "name": "Flora Neoprene Mahjong Mat / 32\" x 32\"",
+   "was": 90.0,
+   "now": 76.0,
+   "pct": 16,
+   "url": "https://brittmillsdesign.com/products/flora-neoprene-mahjong-mat",
+   "brand": "Britt Mills",
+   "big": false,
+   "first_seen": "2027-01-01"
+  }
+ }
+}

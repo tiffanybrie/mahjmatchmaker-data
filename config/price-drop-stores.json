@@ -1,0 +1,202 @@
+{
+ "_about": "Stores read by scripts/checks/price_drops.py. big = she hears about its markdowns the same day. Yellow Mountain left out (not promoted). paths = a Squarespace store.",
+ "stores": [
+  {
+   "brand": "AMahj",
+   "domain": "amahj.com"
+  },
+  {
+   "brand": "Anders Ruff",
+   "domain": "andersruff.com"
+  },
+  {
+   "brand": "Averill Mahjong",
+   "domain": "averillmahjong.com"
+  },
+  {
+   "brand": "Bespoke Mahjong",
+   "domain": "bespokemahjong.com"
+  },
+  {
+   "brand": "Bird & Bamboo",
+   "domain": "birdandbamboo.com"
+  },
+  {
+   "brand": "Hip Hip Mahjong",
+   "domain": "hiphipmahjong.com"
+  },
+  {
+   "brand": "Lemondrop Mahjong",
+   "domain": "lemondropmahjongco.com"
+  },
+  {
+   "brand": "Let's Mahj On",
+   "domain": "letsmahjon.com"
+  },
+  {
+   "brand": "Mahj Mood",
+   "domain": "mahjmood.com"
+  },
+  {
+   "brand": "Mahjong by SI",
+   "domain": "mahjongbysi.com"
+  },
+  {
+   "brand": "Mahjong Register",
+   "domain": "mahjongregister.com"
+  },
+  {
+   "brand": "Mahj Pit",
+   "domain": "mahjpit.co"
+  },
+  {
+   "brand": "Maison Mahj",
+   "domain": "maisonmahj.com",
+   "big": true
+  },
+  {
+   "brand": "Mini Mahjer",
+   "domain": "minimahjer.com"
+  },
+  {
+   "brand": "Miss Mahjong",
+   "domain": "missmahjong.com",
+   "big": true
+  },
+  {
+   "brand": "My Fair Mahjong",
+   "domain": "myfairmahjong.com",
+   "big": true
+  },
+  {
+   "brand": "Noli June",
+   "domain": "nolijune.com"
+  },
+  {
+   "brand": "Peace Love Mahjong",
+   "domain": "peacelovemahjong.com",
+   "big": true
+  },
+  {
+   "brand": "Royal Mahjong Society",
+   "domain": "royalmahjongsociety.com"
+  },
+  {
+   "brand": "Spools",
+   "domain": "spools.com"
+  },
+  {
+   "brand": "Sunday Mahjong",
+   "domain": "sundaymahjong.com",
+   "big": true
+  },
+  {
+   "brand": "Sweet Jojo Mahjong",
+   "domain": "sweetjojomahjong.com"
+  },
+  {
+   "brand": "Tala Mahj",
+   "domain": "talamahj.com"
+  },
+  {
+   "brand": "The Mahjong Press",
+   "domain": "themahjongpress.com"
+  },
+  {
+   "brand": "Tigre de Tartan",
+   "domain": "tigredetartan.com"
+  },
+  {
+   "brand": "Bam Bird Boutique",
+   "domain": "www.bambirdboutique.com",
+   "big": true
+  },
+  {
+   "brand": "Bam! Let's Mahjong",
+   "domain": "www.bamletsmahjong.com"
+  },
+  {
+   "brand": "Charleston Mahjong Club",
+   "domain": "www.charlestonmahjongclub.com"
+  },
+  {
+   "brand": "Let's Be Besties",
+   "domain": "www.letsbebesties.com"
+  },
+  {
+   "brand": "Mac + Miller Mahjong",
+   "domain": "www.macandmillermahjong.com",
+   "big": true
+  },
+  {
+   "brand": "Mahjong Moxie",
+   "domain": "www.mahjongmoxie.com"
+  },
+  {
+   "brand": "Mahj Squad",
+   "domain": "www.mahjsquad.com"
+  },
+  {
+   "brand": "Middle & Main Mahjong",
+   "domain": "www.middleandmainmahjong.com",
+   "big": true
+  },
+  {
+   "brand": "Oh My Mahjong",
+   "domain": "www.ohmymahjong.com",
+   "big": true
+  },
+  {
+   "brand": "Virora Mahjong",
+   "domain": "www.viroramahjong.com",
+   "big": true
+  },
+  {
+   "brand": "YOLO Mahjong",
+   "domain": "www.yolomahjong.com"
+  },
+  {
+   "brand": "Soirée All Day",
+   "domain": "www.soireeallday.co",
+   "paths": [
+    "/the-mahjong-collection"
+   ]
+  },
+  {
+   "brand": "Wren Mats",
+   "domain": "www.wrenmats.com",
+   "paths": [
+    "/mats",
+    "/shop-tiles"
+   ]
+  },
+  {
+   "brand": "Splash of Color",
+   "domain": "splashofcolorco.com"
+  },
+  {
+   "brand": "Brewtifully",
+   "domain": "brewtifully.com"
+  },
+  {
+   "brand": "Mahj & Vine",
+   "domain": "mahjandvine.com"
+  },
+  {
+   "brand": "Ozark Mah Jongg",
+   "domain": "ozarkmahjong.com"
+  },
+  {
+   "brand": "Britt Mills",
+   "domain": "brittmillsdesign.com"
+  },
+  {
+   "brand": "Mahj & Moon",
+   "domain": "mahjandmoon.com"
+  },
+  {
+   "brand": "Bougie Mahjong",
+   "domain": "bougiemahjong.com"
+  }
+ ]
+}

@@ -9568,6 +9568,23 @@
  ],
  "sales": [
   {
+   "brand": "Miss Mahjong",
+   "partner": true,
+   "approved": true,
+   "tag": "sale",
+   "urgency": "NOW",
+   "found": "2027-01-01T17:20",
+   "date": "2027-01-01",
+   "day": "Fri 1/1",
+   "time": "marked down now, no end date given",
+   "what": "Markdowns in their store: the Winter Berry and Joy To Your World mats are $40 (regularly $80), Papel Picado and Toile de los Muertos mats are $56 (regularly $80), El Último Refresco is $122.50 (regularly $175), and the Miss Catrina tile set is $297.50 (regularly $425).",
+   "source": "missmahjong.com store prices, read Fri 1/1 5:20pm ET",
+   "source_kind": "store",
+   "buy": "https://missmahjong.com/products/winter-berry-mahjong-playing-mat",
+   "url": "https://missmahjong.com/products/winter-berry-mahjong-playing-mat",
+   "affiliate_terms": "Store markdown prices. Whether MAHJMATCH also comes off a marked-down item is not stated by the brand."
+  },
+  {
    "brand": "Sweet Jojo Mahjong",
    "partner": true,
    "approved": true,
