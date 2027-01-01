@@ -95553,6 +95553,369 @@
 ]
 ],
 "tone": "blend"
+},
+"bloomjong.com/alpine-paws-double-sided-leatherette-mat": {
+"sw": [
+[
+"#e7e2e6",
+0.449
+],
+[
+"#d4ccc8",
+0.189
+],
+[
+"#010101",
+0.123
+],
+[
+"#b0b3a2",
+0.085
+],
+[
+"#c0d5e8",
+0.069
+],
+[
+"#d2b3a5",
+0.048
+]
+],
+"tone": "pastel"
+},
+"bloomjong.com/double-sided-leatherette-american-mahjong-88270": {
+"sw": [
+[
+"#d4cfce",
+0.36
+],
+[
+"#c8c3c3",
+0.245
+],
+[
+"#b6bfc7",
+0.118
+],
+[
+"#cac7b7",
+0.095
+],
+[
+"#050505",
+0.083
+],
+[
+"#838484",
+0.039
+],
+[
+"#bbc29f",
+0.035
+]
+],
+"tone": "pastel"
+},
+"bloomjong.com/farmers-market-mahjong-mat-double-sided-43793": {
+"sw": [
+[
+"#e1e0de",
+0.282
+],
+[
+"#918882",
+0.199
+],
+[
+"#cab8b0",
+0.133
+],
+[
+"#6d5d50",
+0.118
+],
+[
+"#1c1a16",
+0.098
+],
+[
+"#bba37c",
+0.069
+],
+[
+"#875635",
+0.069
+],
+[
+"#e0ba60",
+0.031
+]
+],
+"tone": "muted"
+},
+"bloomjong.com/mahj-the-halls-double-sided-neoprene-mat": {
+"sw": [
+[
+"#e3d7dd",
+0.334
+],
+[
+"#9cb175",
+0.193
+],
+[
+"#e5c2bd",
+0.154
+],
+[
+"#cfc4b3",
+0.123
+],
+[
+"#bdc49d",
+0.091
+],
+[
+"#e3a094",
+0.057
+],
+[
+"#aa9168",
+0.033
+]
+],
+"tone": "muted"
+},
+"bloomjong.com/meet-me-at-the-nutcracker-double-sided-leatherette-mat": {
+"sw": [
+[
+"#e1d7d7",
+0.565
+],
+[
+"#d0bfb3",
+0.229
+],
+[
+"#c0ad80",
+0.061
+],
+[
+"#988878",
+0.056
+],
+[
+"#b1afc4",
+0.034
+],
+[
+"#d09091",
+0.03
+]
+],
+"tone": "pastel"
+},
+"shop.brewtifully.com/sweet-valentine-mahjong-mat--hot-pink": {
+"sw": [
+[
+"#cb435d",
+0.311
+],
+[
+"#ebe1cb",
+0.181
+],
+[
+"#c5ad8f",
+0.118
+],
+[
+"#8b6a45",
+0.113
+],
+[
+"#c55d6e",
+0.111
+],
+[
+"#ce848e",
+0.098
+],
+[
+"#cd5c52",
+0.044
+]
+],
+"tone": "muted"
+},
+"shop.brewtifully.com/sweet-valentine-mahjong-mat--jewel-box-blue": {
+"sw": [
+[
+"#709895",
+0.348
+],
+[
+"#eadfc8",
+0.195
+],
+[
+"#b9a482",
+0.119
+],
+[
+"#787c82",
+0.101
+],
+[
+"#876840",
+0.097
+],
+[
+"#b1a9a9",
+0.089
+]
+],
+"tone": "muted"
+},
+"shop.brewtifully.com/sweet-valentine-mahjong-mat--rose-red": {
+"sw": [
+[
+"#791b1f",
+0.323
+],
+[
+"#ebe1ca",
+0.184
+],
+[
+"#c3aa8d",
+0.122
+],
+[
+"#896943",
+0.11
+],
+[
+"#82383c",
+0.108
+],
+[
+"#ab6e72",
+0.096
+]
+],
+"tone": "muted"
+},
+"shop.brewtifully.com/woodlands-lore-mahjong-mat": {
+"sw": [
+[
+"#30211f",
+0.267
+],
+[
+"#3f3331",
+0.198
+],
+[
+"#d3c2a3",
+0.128
+],
+[
+"#f1e9d4",
+0.125
+],
+[
+"#9f896e",
+0.087
+],
+[
+"#896337",
+0.086
+],
+[
+"#4d3f28",
+0.071
+],
+[
+"#173840",
+0.038
+]
+],
+"tone": "muted"
+},
+"shop.brewtifully.com/year-of-the-fire-goat-mahjong-mat": {
+"sw": [
+[
+"#5f342c",
+0.178
+],
+[
+"#d5c4a7",
+0.153
+],
+[
+"#3e7d71",
+0.134
+],
+[
+"#f1ead5",
+0.123
+],
+[
+"#8a5f3c",
+0.12
+],
+[
+"#a5977a",
+0.106
+],
+[
+"#b3935f",
+0.094
+],
+[
+"#806256",
+0.092
+]
+],
+"tone": "muted"
+},
+"tigredetartan.com/paige-spearin-queen-bee-mahjong-mat": {
+"sw": [
+[
+"#a4cef9",
+0.313
+],
+[
+"#a5c1d3",
+0.165
+],
+[
+"#78bafd",
+0.114
+],
+[
+"#9eafaa",
+0.112
+],
+[
+"#97aa5c",
+0.097
+],
+[
+"#728537",
+0.075
+],
+[
+"#92a47a",
+0.067
+],
+[
+"#d9e5ec",
+0.056
+]
+],
+"tone": "bright"
 }
 },
 "sets": {
@@ -110858,6 +111221,1661 @@
 "tone": null,
 "src": "store photo (auto 1.25.56)",
 "back": "#e28eb4"
+},
+"bloomjong-a-very-merry-mahj-cracker-mahjong-tiles": {
+"sw": [
+[
+"#d9d1cc",
+0.43
+],
+[
+"#c3bab5",
+0.297
+],
+[
+"#e0b7b4",
+0.109
+],
+[
+"#9d978d",
+0.077
+],
+[
+"#d38984",
+0.066
+]
+],
+"tone": null,
+"src": "store photo (auto 1.25.57)",
+"back": "#db3539"
+},
+"bloomjong-collection-a-morning-in-giverny": {
+"sw": [
+[
+"#d6cfc8",
+0.568
+],
+[
+"#c4bab3",
+0.205
+],
+[
+"#b4bba1",
+0.078
+],
+[
+"#a39186",
+0.073
+]
+],
+"tone": null,
+"src": "store photo (auto 1.25.57)",
+"back": "#4c5b42"
+},
+"bloomjong-collection-farmers-market": {
+"sw": [
+[
+"#fb62a9",
+0.229
+],
+[
+"#b4dcd2",
+0.203
+],
+[
+"#ecd6a7",
+0.19
+],
+[
+"#e3b0ba",
+0.185
+],
+[
+"#acca95",
+0.129
+],
+[
+"#de564d",
+0.064
+]
+],
+"tone": null,
+"src": "store photo (auto 1.25.57)",
+"back": "#fc62ab"
+},
+"brewtifully-alpine-slopes-christmas-snowman-portrait": {
+"sw": [
+[
+"#b5b6ba",
+0.308
+],
+[
+"#7b6455",
+0.177
+],
+[
+"#2e1f14",
+0.174
+],
+[
+"#cb8f62",
+0.154
+],
+[
+"#933823",
+0.136
+],
+[
+"#354782",
+0.05
+]
+],
+"tone": null,
+"src": "store photo (auto 1.25.57)",
+"back": "#9aa5cf"
+},
+"brewtifully-alpine-slopes-christmas-teal-penguins": {
+"sw": [
+[
+"#b3b7ba",
+0.302
+],
+[
+"#77695a",
+0.179
+],
+[
+"#2e1f14",
+0.174
+],
+[
+"#ca8e62",
+0.16
+],
+[
+"#913823",
+0.139
+]
+],
+"tone": null,
+"src": "store photo (auto 1.25.57)",
+"back": "#32a2a9"
+},
+"brewtifully-christmas-cardinal-american-traditional-red-and": {
+"sw": [
+[
+"#c5b4a6",
+0.2
+],
+[
+"#1e170f",
+0.187
+],
+[
+"#652e1f",
+0.185
+],
+[
+"#a42f26",
+0.168
+],
+[
+"#a86f53",
+0.137
+],
+[
+"#515643",
+0.124
+]
+],
+"tone": null,
+"src": "store photo (auto 1.25.57)",
+"back": "#7d4125"
+},
+"brewtifully-dragon-s-coven-halloween-with-batty": {
+"sw": [
+[
+"#cabbab",
+0.233
+],
+[
+"#783016",
+0.19
+],
+[
+"#c66323",
+0.169
+],
+[
+"#303744",
+0.161
+],
+[
+"#948177",
+0.132
+],
+[
+"#f1ad53",
+0.115
+]
+],
+"tone": null,
+"src": "store photo (auto 1.25.57)",
+"back": "#213057"
+},
+"brewtifully-heritage-hanukkah-peaceful-holiday": {
+"sw": [
+[
+"#2a4754",
+0.251
+],
+[
+"#d5cbbc",
+0.246
+],
+[
+"#969187",
+0.163
+],
+[
+"#12212d",
+0.151
+],
+[
+"#c9944a",
+0.095
+],
+[
+"#594c37",
+0.093
+]
+],
+"tone": null,
+"src": "store photo (auto 1.25.57)",
+"back": "#183547"
+},
+"brewtifully-heritage-hanukkah-geode-series-blue-gold-vein": {
+"sw": [
+[
+"#d5cbbb",
+0.248
+],
+[
+"#335364",
+0.209
+],
+[
+"#989384",
+0.178
+],
+[
+"#142330",
+0.16
+],
+[
+"#584f3a",
+0.103
+],
+[
+"#ca974d",
+0.102
+]
+],
+"tone": null,
+"src": "store photo (auto 1.25.57)",
+"back": "#30535f"
+},
+"brewtifully-heritage-hanukkah-mahjong-tiles-img1592": {
+"sw": [
+[
+"#1a2e3c",
+0.306
+],
+[
+"#d0c8be",
+0.244
+],
+[
+"#9b9080",
+0.143
+],
+[
+"#494c41",
+0.134
+],
+[
+"#ca944b",
+0.094
+],
+[
+"#5d6a8e",
+0.079
+]
+],
+"tone": null,
+"src": "store photo (auto 1.25.57)",
+"back": "#183547"
+},
+"brewtifully-jimothy-american-mahjong-tiles": {
+"sw": [
+[
+"#57504e",
+0.406
+],
+[
+"#7f7f7b",
+0.231
+],
+[
+"#b1bab4",
+0.196
+],
+[
+"#59855c",
+0.108
+]
+],
+"tone": null,
+"src": "store photo (auto 1.25.57)",
+"back": "#5e5453"
+},
+"brewtifully-preppy-pink-christmas-abstract-back-options": {
+"sw": [
+[
+"#8e7058",
+0.29
+],
+[
+"#201a10",
+0.222
+],
+[
+"#ccb09e",
+0.213
+],
+[
+"#573218",
+0.161
+],
+[
+"#a3a364",
+0.065
+]
+],
+"tone": null,
+"src": "store photo (auto 1.25.57)",
+"back": "#937059"
+},
+"brewtifully-preppy-pink-christmas-abstract-back-options-2": {
+"sw": [
+[
+"#1f1a0f",
+0.221
+],
+[
+"#cbb49d",
+0.207
+],
+[
+"#9b7961",
+0.184
+],
+[
+"#5c6b3f",
+0.181
+],
+[
+"#5a3219",
+0.159
+]
+],
+"tone": null,
+"src": "store photo (auto 1.25.57)",
+"back": "#51653c"
+},
+"brewtifully-preppy-pink-christmas-abstract-back-options-2-2": {
+"sw": [
+[
+"#a67c65",
+0.222
+],
+[
+"#1f190e",
+0.215
+],
+[
+"#5a381e",
+0.198
+],
+[
+"#cdb6a2",
+0.183
+],
+[
+"#ab9e59",
+0.134
+]
+],
+"tone": null,
+"src": "store photo (auto 1.25.57)",
+"back": "#b59d58"
+},
+"brewtifully-preppy-pink-christmas-abstract-back-options-2-2-2": {
+"sw": [
+[
+"#20190e",
+0.22
+],
+[
+"#5e3b21",
+0.206
+],
+[
+"#9c8962",
+0.188
+],
+[
+"#ceb6a3",
+0.182
+],
+[
+"#a96165",
+0.158
+]
+],
+"tone": null,
+"src": "store photo (auto 1.25.57)",
+"back": "#a35a60"
+},
+"brewtifully-preppy-pink-christmas-abstract-back-options-2-2-2-2": {
+"sw": [
+[
+"#9f7f64",
+0.297
+],
+[
+"#1f190e",
+0.217
+],
+[
+"#5b381e",
+0.195
+],
+[
+"#d0b6a4",
+0.181
+],
+[
+"#a0a465",
+0.061
+],
+[
+"#9b231a",
+0.051
+]
+],
+"tone": null,
+"src": "store photo (auto 1.25.57)",
+"back": "#ab8b6f"
+},
+"brewtifully-preppy-pink-christmas-abstract-back-options-2-2-2-2-2": {
+"sw": [
+[
+"#ccad9d",
+0.228
+],
+[
+"#201a0f",
+0.224
+],
+[
+"#5e391e",
+0.185
+],
+[
+"#88796c",
+0.184
+],
+[
+"#a69a63",
+0.128
+],
+[
+"#9e261c",
+0.051
+]
+],
+"tone": null,
+"src": "store photo (auto 1.25.57)",
+"back": "#a5957b"
+},
+"brewtifully-scandi-folk-art-christmas-green-sweater": {
+"sw": [
+[
+"#e3cbbe",
+0.315
+],
+[
+"#cdaa91",
+0.285
+],
+[
+"#af7e63",
+0.135
+],
+[
+"#ab955e",
+0.102
+],
+[
+"#645e33",
+0.087
+],
+[
+"#a29588",
+0.077
+]
+],
+"tone": null,
+"src": "store photo (auto 1.25.57)",
+"back": "#5b6f46"
+},
+"brewtifully-scandi-folk-art-christmas-pink-neon-pagodas-and": {
+"sw": [
+[
+"#e3cabe",
+0.328
+],
+[
+"#c6aa90",
+0.295
+],
+[
+"#9b7e61",
+0.136
+],
+[
+"#a99258",
+0.091
+],
+[
+"#ce8b7b",
+0.078
+],
+[
+"#5e5c2f",
+0.072
+]
+],
+"tone": null,
+"src": "store photo (auto 1.25.57)",
+"back": "#51653c"
+},
+"brewtifully-scandi-folk-art-christmas-pink-neon-pagodas-and-2": {
+"sw": [
+[
+"#e3cbbe",
+0.316
+],
+[
+"#caac93",
+0.297
+],
+[
+"#a48567",
+0.145
+],
+[
+"#ad9658",
+0.099
+],
+[
+"#cb8677",
+0.081
+],
+[
+"#6c5a2d",
+0.062
+]
+],
+"tone": null,
+"src": "store photo (auto 1.25.57)",
+"back": "#ba9657"
+},
+"brewtifully-scandi-folk-art-christmas-pink-neon-pagodas-and-2-2": {
+"sw": [
+[
+"#dfcbc0",
+0.31
+],
+[
+"#c0a699",
+0.277
+],
+[
+"#a58373",
+0.164
+],
+[
+"#ca7d7c",
+0.122
+],
+[
+"#a8b277",
+0.087
+]
+],
+"tone": null,
+"src": "store photo (auto 1.25.57)",
+"back": "#be8f7f"
+},
+"brewtifully-scandi-folk-art-christmas-pink-neon-pagodas-and-2-2-2": {
+"sw": [
+[
+"#e2cbbf",
+0.312
+],
+[
+"#cdab94",
+0.3
+],
+[
+"#a4866b",
+0.142
+],
+[
+"#ae9860",
+0.097
+],
+[
+"#ba726a",
+0.083
+],
+[
+"#6e5c2e",
+0.067
+]
+],
+"tone": null,
+"src": "store photo (auto 1.25.57)",
+"back": "#a45a60"
+},
+"brewtifully-scandi-folk-art-christmas-pink-neon-pagodas-and-2-2-2-2": {
+"sw": [
+[
+"#e3cbbf",
+0.311
+],
+[
+"#cbac94",
+0.294
+],
+[
+"#a38568",
+0.163
+],
+[
+"#ac965d",
+0.093
+],
+[
+"#cc8879",
+0.074
+],
+[
+"#6d5b2d",
+0.064
+]
+],
+"tone": null,
+"src": "store photo (auto 1.25.57)",
+"back": "#ac896e"
+},
+"brewtifully-scandi-folk-art-christmas-pink-and-green-swirl": {
+"sw": [
+[
+"#ddc8bd",
+0.356
+],
+[
+"#b89d90",
+0.304
+],
+[
+"#baa456",
+0.103
+],
+[
+"#cc7b7b",
+0.092
+],
+[
+"#866e4d",
+0.081
+],
+[
+"#9db57f",
+0.064
+]
+],
+"tone": null,
+"src": "store photo (auto 1.25.57)",
+"back": "#b9a161"
+},
+"brewtifully-scandi-folk-art-christmas-preppy-lattice": {
+"sw": [
+[
+"#decabf",
+0.324
+],
+[
+"#bca396",
+0.279
+],
+[
+"#a3836d",
+0.176
+],
+[
+"#a8b47a",
+0.081
+],
+[
+"#847849",
+0.077
+],
+[
+"#d68587",
+0.063
+]
+],
+"tone": null,
+"src": "store photo (auto 1.25.57)",
+"back": "#b08f79"
+},
+"brewtifully-scandi-folk-art-christmas-pink-sweater": {
+"sw": [
+[
+"#dcc8bc",
+0.359
+],
+[
+"#b59c8f",
+0.282
+],
+[
+"#a85c62",
+0.151
+],
+[
+"#a8b277",
+0.086
+],
+[
+"#7d6a48",
+0.063
+],
+[
+"#d79294",
+0.059
+]
+],
+"tone": null,
+"src": "store photo (auto 1.25.57)",
+"back": "#a96167"
+},
+"brewtifully-western-christmas-mahjong-tiles-brown-boots": {
+"sw": [
+[
+"#d8bfb3",
+0.268
+],
+[
+"#754b30",
+0.255
+],
+[
+"#af856c",
+0.207
+],
+[
+"#39211b",
+0.172
+],
+[
+"#d96d81",
+0.051
+]
+],
+"tone": null,
+"src": "store photo (auto 1.25.57)",
+"back": "#7f5b2f"
+},
+"brewtifully-western-christmas-mahjong-tiles-green-boots": {
+"sw": [
+[
+"#d6bfb2",
+0.281
+],
+[
+"#653b27",
+0.204
+],
+[
+"#b18368",
+0.197
+],
+[
+"#627555",
+0.15
+],
+[
+"#301f1d",
+0.117
+],
+[
+"#da6d82",
+0.051
+]
+],
+"tone": null,
+"src": "store photo (auto 1.25.57)",
+"back": "#566b4b"
+},
+"brewtifully-western-christmas-mahjong-tiles-pink-boots": {
+"sw": [
+[
+"#d9c2b5",
+0.252
+],
+[
+"#7a4e39",
+0.232
+],
+[
+"#b48a73",
+0.201
+],
+[
+"#39211a",
+0.174
+],
+[
+"#cc717d",
+0.094
+]
+],
+"tone": null,
+"src": "store photo (auto 1.25.57)",
+"back": "#a86a67"
+},
+"brewtifully-western-christmas-mahjong-tiles-teal-boots": {
+"sw": [
+[
+"#d7c1b4",
+0.267
+],
+[
+"#b68a70",
+0.189
+],
+[
+"#734730",
+0.183
+],
+[
+"#361f17",
+0.159
+],
+[
+"#587666",
+0.152
+],
+[
+"#da6d82",
+0.051
+]
+],
+"tone": null,
+"src": "store photo (auto 1.25.57)",
+"back": "#436f65"
+},
+"brewtifully-witch-s-familiar-halloween-pink-and-green-abstract": {
+"sw": [
+[
+"#4d2c1f",
+0.33
+],
+[
+"#180f0a",
+0.274
+],
+[
+"#b4a15f",
+0.139
+],
+[
+"#9e6956",
+0.138
+],
+[
+"#d6afa8",
+0.086
+]
+],
+"tone": null,
+"src": "store photo (auto 1.25.57)",
+"back": "#b29850"
+},
+"brewtifully-witch-s-familiar-pink-and-purple-abstract": {
+"sw": [
+[
+"#211612",
+0.299
+],
+[
+"#5f4740",
+0.265
+],
+[
+"#cebdb7",
+0.187
+],
+[
+"#b36333",
+0.093
+],
+[
+"#c98294",
+0.088
+],
+[
+"#c4b36f",
+0.069
+]
+],
+"tone": null,
+"src": "store photo (auto 1.25.57)",
+"back": "#8c686e"
+},
+"brewtifully-witch-s-familiar-yarn-knots-and-cats-halloween": {
+"sw": [
+[
+"#201511",
+0.285
+],
+[
+"#5c443b",
+0.262
+],
+[
+"#cebeb8",
+0.179
+],
+[
+"#aeaf6e",
+0.109
+],
+[
+"#b96a36",
+0.098
+],
+[
+"#d68b9e",
+0.068
+]
+],
+"tone": null,
+"src": "store photo (auto 1.25.57)",
+"back": "#95a85e"
+},
+"yellow-chinese-mahjong-bone-and-bamboo-tiles": {
+"sw": [
+[
+"#d9d0c3",
+0.734
+],
+[
+"#8a9aaa",
+0.078
+],
+[
+"#aac6ac",
+0.066
+]
+],
+"tone": null,
+"src": "store photo (auto 1.25.57)",
+"back": "#eca54a"
+},
+"bloomjong-a-morning-in-giverny": {
+"sw": [
+[
+"#d6cfc8",
+0.568
+],
+[
+"#c4bab3",
+0.205
+],
+[
+"#b4bba1",
+0.078
+],
+[
+"#a39186",
+0.073
+]
+],
+"tone": null,
+"src": "store photo (auto 1.25.57)",
+"back": "#4c5b42"
+},
+"bloomjong-farmers-market": {
+"sw": [
+[
+"#fb62a9",
+0.229
+],
+[
+"#b4dcd2",
+0.203
+],
+[
+"#ecd6a7",
+0.19
+],
+[
+"#e3b0ba",
+0.185
+],
+[
+"#acca95",
+0.129
+],
+[
+"#de564d",
+0.064
+]
+],
+"tone": null,
+"src": "store photo (auto 1.25.57)",
+"back": "#fc62ab"
+},
+"brewtifully-christmas-cardinal-traditional-red-and-green": {
+"sw": [
+[
+"#c5b4a6",
+0.2
+],
+[
+"#1e170f",
+0.187
+],
+[
+"#652e1f",
+0.185
+],
+[
+"#a42f26",
+0.168
+],
+[
+"#a86f53",
+0.137
+],
+[
+"#515643",
+0.124
+]
+],
+"tone": null,
+"src": "store photo (auto 1.25.57)",
+"back": "#7d4125"
+},
+"brewtifully-heritage-hanukkah-teal-medallion": {
+"sw": [
+[
+"#1a2e3c",
+0.306
+],
+[
+"#d0c8be",
+0.244
+],
+[
+"#9b9080",
+0.143
+],
+[
+"#494c41",
+0.134
+],
+[
+"#ca944b",
+0.094
+],
+[
+"#5d6a8e",
+0.079
+]
+],
+"tone": null,
+"src": "store photo (auto 1.25.57)",
+"back": "#183547"
+},
+"brewtifully-preppy-pink-christmas-deep-pink-green-marble": {
+"sw": [
+[
+"#8e7058",
+0.29
+],
+[
+"#201a10",
+0.222
+],
+[
+"#ccb09e",
+0.213
+],
+[
+"#573218",
+0.161
+],
+[
+"#a3a364",
+0.065
+]
+],
+"tone": null,
+"src": "store photo (auto 1.25.57)",
+"back": "#937059"
+},
+"brewtifully-preppy-pink-christmas-green-sweater": {
+"sw": [
+[
+"#1f1a0f",
+0.221
+],
+[
+"#cbb49d",
+0.207
+],
+[
+"#9b7961",
+0.184
+],
+[
+"#5c6b3f",
+0.181
+],
+[
+"#5a3219",
+0.159
+]
+],
+"tone": null,
+"src": "store photo (auto 1.25.57)",
+"back": "#51653c"
+},
+"brewtifully-preppy-pink-christmas-pink-green-white-marble": {
+"sw": [
+[
+"#a67c65",
+0.222
+],
+[
+"#1f190e",
+0.215
+],
+[
+"#5a381e",
+0.198
+],
+[
+"#cdb6a2",
+0.183
+],
+[
+"#ab9e59",
+0.134
+]
+],
+"tone": null,
+"src": "store photo (auto 1.25.57)",
+"back": "#b59d58"
+},
+"brewtifully-preppy-pink-christmas-pink-sweater": {
+"sw": [
+[
+"#20190e",
+0.22
+],
+[
+"#5e3b21",
+0.206
+],
+[
+"#9c8962",
+0.188
+],
+[
+"#ceb6a3",
+0.182
+],
+[
+"#a96165",
+0.158
+]
+],
+"tone": null,
+"src": "store photo (auto 1.25.57)",
+"back": "#a35a60"
+},
+"brewtifully-preppy-pink-christmas-preppy": {
+"sw": [
+[
+"#9f7f64",
+0.297
+],
+[
+"#1f190e",
+0.217
+],
+[
+"#5b381e",
+0.195
+],
+[
+"#d0b6a4",
+0.181
+],
+[
+"#a0a465",
+0.061
+],
+[
+"#9b231a",
+0.051
+]
+],
+"tone": null,
+"src": "store photo (auto 1.25.57)",
+"back": "#ab8b6f"
+},
+"brewtifully-preppy-pink-christmas-terrazzo-multi-color": {
+"sw": [
+[
+"#ccad9d",
+0.228
+],
+[
+"#201a0f",
+0.224
+],
+[
+"#5e391e",
+0.185
+],
+[
+"#88796c",
+0.184
+],
+[
+"#a69a63",
+0.128
+],
+[
+"#9e261c",
+0.051
+]
+],
+"tone": null,
+"src": "store photo (auto 1.25.57)",
+"back": "#a5957b"
+},
+"brewtifully-scandi-folk-art-christmas-pink-pagodas-and": {
+"sw": [
+[
+"#dfcbc0",
+0.31
+],
+[
+"#c0a699",
+0.277
+],
+[
+"#a58373",
+0.164
+],
+[
+"#ca7d7c",
+0.122
+],
+[
+"#a8b277",
+0.087
+]
+],
+"tone": null,
+"src": "store photo (auto 1.25.57)",
+"back": "#be8f7f"
+},
+"brewtifully-alpine-slopes-snowman-portrait": {
+"sw": [
+[
+"#b5b6ba",
+0.308
+],
+[
+"#7b6455",
+0.177
+],
+[
+"#2e1f14",
+0.174
+],
+[
+"#cb8f62",
+0.154
+],
+[
+"#933823",
+0.136
+],
+[
+"#354782",
+0.05
+]
+],
+"tone": null,
+"src": "store photo (auto 1.25.57)",
+"back": "#9aa5cf"
+},
+"brewtifully-alpine-slopes-teal-penguins": {
+"sw": [
+[
+"#b3b7ba",
+0.302
+],
+[
+"#77695a",
+0.179
+],
+[
+"#2e1f14",
+0.174
+],
+[
+"#ca8e62",
+0.16
+],
+[
+"#913823",
+0.139
+]
+],
+"tone": null,
+"src": "store photo (auto 1.25.57)",
+"back": "#32a2a9"
+},
+"brewtifully-heritage-hanukkah-geode-blue-gold-vein": {
+"sw": [
+[
+"#d5cbbb",
+0.248
+],
+[
+"#335364",
+0.209
+],
+[
+"#989384",
+0.178
+],
+[
+"#142330",
+0.16
+],
+[
+"#584f3a",
+0.103
+],
+[
+"#ca974d",
+0.102
+]
+],
+"tone": null,
+"src": "store photo (auto 1.25.57)",
+"back": "#30535f"
+},
+"brewtifully-scandi-christmas-green-sweater": {
+"sw": [
+[
+"#e3cbbe",
+0.315
+],
+[
+"#cdaa91",
+0.285
+],
+[
+"#af7e63",
+0.135
+],
+[
+"#ab955e",
+0.102
+],
+[
+"#645e33",
+0.087
+],
+[
+"#a29588",
+0.077
+]
+],
+"tone": null,
+"src": "store photo (auto 1.25.57)",
+"back": "#5b6f46"
+},
+"brewtifully-scandi-christmas-pink-pagodas-and-birds": {
+"sw": [
+[
+"#dfcbc0",
+0.31
+],
+[
+"#c0a699",
+0.277
+],
+[
+"#a58373",
+0.164
+],
+[
+"#ca7d7c",
+0.122
+],
+[
+"#a8b277",
+0.087
+]
+],
+"tone": null,
+"src": "store photo (auto 1.25.57)",
+"back": "#be8f7f"
+},
+"brewtifully-scandi-christmas-pink-and-green-swirl": {
+"sw": [
+[
+"#ddc8bd",
+0.356
+],
+[
+"#b89d90",
+0.304
+],
+[
+"#baa456",
+0.103
+],
+[
+"#cc7b7b",
+0.092
+],
+[
+"#866e4d",
+0.081
+],
+[
+"#9db57f",
+0.064
+]
+],
+"tone": null,
+"src": "store photo (auto 1.25.57)",
+"back": "#b9a161"
+},
+"brewtifully-scandi-christmas-preppy-lattice": {
+"sw": [
+[
+"#decabf",
+0.324
+],
+[
+"#bca396",
+0.279
+],
+[
+"#a3836d",
+0.176
+],
+[
+"#a8b47a",
+0.081
+],
+[
+"#847849",
+0.077
+],
+[
+"#d68587",
+0.063
+]
+],
+"tone": null,
+"src": "store photo (auto 1.25.57)",
+"back": "#b08f79"
+},
+"brewtifully-scandi-christmas-pink-sweater": {
+"sw": [
+[
+"#dcc8bc",
+0.359
+],
+[
+"#b59c8f",
+0.282
+],
+[
+"#a85c62",
+0.151
+],
+[
+"#a8b277",
+0.086
+],
+[
+"#7d6a48",
+0.063
+],
+[
+"#d79294",
+0.059
+]
+],
+"tone": null,
+"src": "store photo (auto 1.25.57)",
+"back": "#a96167"
+},
+"brewtifully-western-christmas-brown-boots": {
+"sw": [
+[
+"#d8bfb3",
+0.268
+],
+[
+"#754b30",
+0.255
+],
+[
+"#af856c",
+0.207
+],
+[
+"#39211b",
+0.172
+],
+[
+"#d96d81",
+0.051
+]
+],
+"tone": null,
+"src": "store photo (auto 1.25.57)",
+"back": "#7f5b2f"
+},
+"brewtifully-western-christmas-green-boots": {
+"sw": [
+[
+"#d6bfb2",
+0.281
+],
+[
+"#653b27",
+0.204
+],
+[
+"#b18368",
+0.197
+],
+[
+"#627555",
+0.15
+],
+[
+"#301f1d",
+0.117
+],
+[
+"#da6d82",
+0.051
+]
+],
+"tone": null,
+"src": "store photo (auto 1.25.57)",
+"back": "#566b4b"
+},
+"brewtifully-western-christmas-pink-boots": {
+"sw": [
+[
+"#d9c2b5",
+0.252
+],
+[
+"#7a4e39",
+0.232
+],
+[
+"#b48a73",
+0.201
+],
+[
+"#39211a",
+0.174
+],
+[
+"#cc717d",
+0.094
+]
+],
+"tone": null,
+"src": "store photo (auto 1.25.57)",
+"back": "#a86a67"
+},
+"brewtifully-western-christmas-teal-boots": {
+"sw": [
+[
+"#d7c1b4",
+0.267
+],
+[
+"#b68a70",
+0.189
+],
+[
+"#734730",
+0.183
+],
+[
+"#361f17",
+0.159
+],
+[
+"#587666",
+0.152
+],
+[
+"#da6d82",
+0.051
+]
+],
+"tone": null,
+"src": "store photo (auto 1.25.57)",
+"back": "#436f65"
 }
 }
 }

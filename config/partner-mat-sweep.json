@@ -1,7 +1,7 @@
 {
  "_about": "Partner store mat sweep (Tiffany Oct 27 2:21am: \"This is going to get very old, me chasing down mats\"). Written by builder/partner_mat_sweep.py; read by builder/fym_gate.py [100].",
- "swept_at": "2026-12-31T19:57:46+00:00",
- "fym_ref": "live.json 1.25.56 site-app/fym-v125-56",
+ "swept_at": "2027-01-01T02:38:56+00:00",
+ "fym_ref": "/tmp/fymauto/build/index.html",
  "stores": {
   "ohmymahjong.com": {
    "brand": "Oh My Mahjong",
@@ -2342,8 +2342,13 @@
   "tigredetartan.com": {
    "brand": "Tigre de Tartan",
    "status": "ok",
-   "products": 133,
+   "products": 134,
    "mats": [
+    [
+     "2026-12-31T20:04:49-06:00",
+     "Paige Spearin “Queen Bee” Mahjong Mat",
+     "paige-spearin-queen-bee-mahjong-mat"
+    ],
     [
      "2026-11-23T00:51:42-06:00",
      "Scalamandré × Tigre de Tartán · Mahjong Mat Leopardo",
@@ -2466,6 +2471,11 @@
     ]
    ],
    "missing": [
+    [
+     "2026-12-31T20:04:49-06:00",
+     "Paige Spearin “Queen Bee” Mahjong Mat",
+     "paige-spearin-queen-bee-mahjong-mat"
+    ],
     [
      "2026-11-23T00:23:33-06:00",
      "Scalamandré × Tigre de Tartán · Mahjong Mat ROUND Chi'en Dragon, Persimmon",
@@ -2821,8 +2831,18 @@
   "letsbebesties.com": {
    "brand": "Let's Be Besties",
    "status": "ok",
-   "products": 842,
+   "products": 844,
    "mats": [
+    [
+     "2026-12-31T15:47:21-05:00",
+     "Year of the Goat Wanda Viola Artist Mahjong Mat",
+     "year-of-the-goat-wanda-viola-artist-mahjong-mat"
+    ],
+    [
+     "2026-12-31T15:07:26-05:00",
+     "Kaleidoscope Lillian Claire Designs Artist Mahjong Mat",
+     "kaleidoscope-lillian-claire-designs-artist-mahjong-mat"
+    ],
     [
      "2026-12-30T13:59:10-05:00",
      "Prism Petals with Simple Middle Mahjong Mat",
@@ -5961,6 +5981,16 @@
    ],
    "missing": [
     [
+     "2026-12-31T15:47:21-05:00",
+     "Year of the Goat Wanda Viola Artist Mahjong Mat",
+     "year-of-the-goat-wanda-viola-artist-mahjong-mat"
+    ],
+    [
+     "2026-12-31T15:07:26-05:00",
+     "Kaleidoscope Lillian Claire Designs Artist Mahjong Mat",
+     "kaleidoscope-lillian-claire-designs-artist-mahjong-mat"
+    ],
+    [
      "2026-12-30T13:59:10-05:00",
      "Prism Petals with Simple Middle Mahjong Mat",
      "prism-petals-with-simple-middle-mahjong-mat"
@@ -6457,7 +6487,7 @@
   },
   "wrenmats.com": {
    "brand": "Wren Mats",
-   "status": "error (not a Shopify store / no products.json?): HTTP Error 404: Not Found"
+   "status": "error (not a Shopify store / no products.json?): HTTP Error 429: Too Many Requests"
   },
   "faitamainstudio.com": {
    "brand": "Fait à Main",

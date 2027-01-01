@@ -40,6 +40,9 @@ how the app looks or works. A change to the app's look or behaviour is not this 
    white and on navy: approve only when each cut-out has clean edges, no leftover background box, no missing rack parts. All clean:
    `python3 builder/fym_rack_images.py /tmp/fymauto/gate-new-full --approve`. Any bad: set that rack `ok: false` ("rack cut-out not clean") in
    decisions.json, rebuild, then approve the rest the same way. Re-run gate.sh.
+   (Dec 31: after the gate's dup_art step pulls a twin, REBUILD ONLY: never re-run merge_decisions.py, which rewrites decisions.json
+   from the sheets and undoes the pull. Renames for look-alike titles go in decisions.json as "name"; build.py stops on new cards that
+   read the same in their first 30 characters.)
 4. INDEPENDENT QA: start a subagent (Agent tool, general-purpose) that did not build it. Prompt: "Independent QA of the FYM auto release in
    /tmp/fymauto. Run `python3 /tmp/fymrepo/scripts/fym/auto/qa.py /tmp/fymauto/gate-new /tmp/fymauto/gate-live`, then open every PNG in
    /tmp/fymauto/qa with the Read tool and look: every added product shows a real photo of that product, the start screen and cards look

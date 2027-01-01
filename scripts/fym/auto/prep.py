@@ -67,6 +67,10 @@ for coll in ('mats', 'tiles', 'racks'):
 # Dec 31: a partner with no product in the app yet has no template above, so its store was never scanned (Bloomjong).
 sys.path.insert(0, REPO + 'scripts/fym/auto'); from fym_seeds import seed_templates
 for _hh, _t in seed_templates(REPO, set(TPL), tuple((ct.get('removed_brands') or {}))).items(): TPL[_hh] = _t; print('  new partner store seeded:', _t['bn'], _hh)
+# ...and the gate's partner list (builder/fym_flags/nonpartner_allow.json 'partners') learns the brand the same run (1.25.57 gate [9]/[10]).
+_NPA = jload(REPO + 'builder/fym_flags/nonpartner_allow.json')
+_new = [t['bn'] for t in TPL.values() if t.get('seed') and t['bn'] not in _NPA['partners']]
+if _new: _NPA['partners'] += _new; jsave(REPO + 'builder/fym_flags/nonpartner_allow.json', _NPA); print('  gate partner list +', _new)
 RULES = jload(REPO + 'scripts/fym/auto/rules.json')
 SKIP = re.compile(RULES['skip_regex'], re.I)
 CARRY = jload(REPO + 'config/fym-auto-carry.json', {}) or {}

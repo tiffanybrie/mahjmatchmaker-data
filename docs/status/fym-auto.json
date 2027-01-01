@@ -1,34 +1,23 @@
 {
  "_about": "FYM auto release (scripts/fym/auto/RUNBOOK.md): one line per run. proof_of_run turns red after 30h without a write.",
- "date": "2026-12-31T00:45:34-05:00",
+ "date": "2027-01-01T00:19:50-05:00",
  "result": "shipped",
- "live_before": "1.25.55",
- "live_after": "1.25.56",
+ "live_before": "1.25.56",
+ "live_after": "1.25.57",
  "added": {
-  "Tile set": 20,
-  "Mat": 31
+  "Mat": 9,
+  "Tile set": 30
  },
  "stock": {
-  "Now sold out": 7,
-  "Back in stock": 11
+  "Back in stock": 2,
+  "Now sold out": 14
  },
- "held": 170,
- "pulled_by_photo_check": 33,
+ "held": 179,
+ "pulled_by_photo_check": 36,
  "blocked": null,
  "last_blocked_said": null,
  "walls_last": "2026-12-28T18:23:00-05:00 Miss Darling Tortoise (her ask)",
  "history": [
-  {
-   "date": "2026-12-18T01:02:16-05:00",
-   "result": "shipped",
-   "live_after": "1.25.24",
-   "added": {
-    "Tile set": 4,
-    "Mat": 85,
-    "Rack": 7
-   },
-   "blocked": null
-  },
   {
    "date": "2026-12-18T01:52:02-05:00",
    "result": "shipped",
@@ -253,6 +242,16 @@
    "added": {
     "Tile set": 20,
     "Mat": 31
+   },
+   "blocked": null
+  },
+  {
+   "date": "2027-01-01T00:19:50-05:00",
+   "result": "shipped",
+   "live_after": "1.25.57",
+   "added": {
+    "Mat": 9,
+    "Tile set": 30
    },
    "blocked": null
   }

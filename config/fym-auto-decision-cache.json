@@ -66,7 +66,7 @@
   "sig": "5fea4145a541a84f",
   "d": {
    "ok": false,
-   "why": "only photos are a single tile in a hand and a 'coming soon' graphic; no photo of the set"
+   "why": "Only a close-up of one tile in a hand and a coming-soon graphic; no photo of the set."
   },
   "name": "Alice Mahjong Tile Set"
  },
@@ -74,7 +74,7 @@
   "sig": "37ba68dd0006c362",
   "d": {
    "ok": false,
-   "why": "automatic table bundle; photos show the table and design graphics, not the tiles"
+   "why": "Table bundle: only a design graphic and table photos, no photo of the tiles."
   },
   "name": "COMING SOON - FLIRTY LEOPARDS"
  },
@@ -82,7 +82,7 @@
   "sig": "d8f5a970f0e2583c",
   "d": {
    "ok": false,
-   "why": "automatic table bundle; photos show the table and design graphics, not the tiles"
+   "why": "Table bundle: only a design graphic and table photos, no photo of the tiles."
   },
   "name": "IN STOCK - ARGYLE GIRL"
  },
@@ -252,71 +252,89 @@
   "sig": "ea739aecc6af42df",
   "d": {
    "ok": false,
-   "why": "lifestyle shot only; no flat top-down photo"
+   "why": "Only lifestyle/close-up shots; no photo shows the whole round mat."
   },
   "name": "Scalamandré × Tigre de Tartán · Mahjong Mat ROUND Chi'en Dragon, Persimmon"
  },
  "3fa0f9adfb": {
   "sig": "d386e8adeb789d21",
   "d": {
-   "ok": false,
-   "why": "white/clear rack on white: no clean cut-out"
+   "ok": true,
+   "photo": "a",
+   "rf": "clear",
+   "pq": 4,
+   "len": 18
   },
   "name": "Clear Magnetic Acrylic Rack & Pusher Set"
  },
  "cb8602e2a8": {
   "sig": "36f6adcb6a444b7a",
   "d": {
-   "ok": false,
-   "why": "white/clear rack on white: no clean cut-out"
+   "ok": true,
+   "photo": "a",
+   "rf": "pearl",
+   "pq": 4,
+   "len": 18
   },
   "name": "Pearl White Magnetic Acrylic Rack & Pusher Set"
  },
  "bd4f928c0f": {
   "sig": "d0677ff1e7fc6eca",
   "d": {
-   "ok": false,
-   "why": "lifestyle shot only; no flat top-down photo (every photo is the mat at an angle on a styled table)"
+   "ok": true,
+   "photo": "a",
+   "cls": "C",
+   "why": "angled table shot with tiles on it; no flat, top-down photo of this mat yet."
   },
   "name": "Sweet Valentine Mahjong Mat · Hot Pink"
  },
  "44fc9df310": {
   "sig": "d0677ff1e7fc6eca",
   "d": {
-   "ok": false,
-   "why": "lifestyle shot only; no flat top-down photo (every photo is the mat at an angle on a styled table)"
+   "ok": true,
+   "photo": "a",
+   "cls": "C",
+   "why": "angled table shot with tiles on it; no flat, top-down photo of this mat yet."
   },
   "name": "Sweet Valentine Mahjong Mat · Jewel Box Blue"
  },
  "6ba04b7c93": {
   "sig": "d0677ff1e7fc6eca",
   "d": {
-   "ok": false,
-   "why": "lifestyle shot only; no flat top-down photo (every photo is the mat at an angle on a styled table)"
+   "ok": true,
+   "photo": "a",
+   "cls": "C",
+   "why": "angled table shot with tiles on it; no flat, top-down photo of this mat yet."
   },
   "name": "Sweet Valentine Mahjong Mat · Rose Red"
  },
  "027d94b06f": {
   "sig": "d0677ff1e7fc6eca",
   "d": {
-   "ok": false,
-   "why": "lifestyle shot only; no flat top-down photo (every photo is the mat at an angle on a styled table)"
+   "ok": true,
+   "photo": "a",
+   "cls": "C",
+   "why": "angled table shot with tiles on it; no flat, top-down photo of this mat yet."
   },
   "name": "Sweet Valentine Mahjong Mat · Soft Pink"
  },
  "b471a0ae1d": {
   "sig": "7b2bb98dbb0d5051",
   "d": {
-   "ok": false,
-   "why": "lifestyle shot only; no flat top-down photo (angled table shots; the only flat view is inside a size-info ad graphic)"
+   "ok": true,
+   "photo": "a",
+   "cls": "C",
+   "why": "angled table shot with tiles on it; no flat, top-down photo of this mat yet."
   },
   "name": "Woodlands Lore Mahjong Mat"
  },
  "f59c84ea99": {
   "sig": "1e7650cd5cd4515f",
   "d": {
-   "ok": false,
-   "why": "lifestyle shot only; no flat top-down photo (angled table shots; flat view only inside a size-info ad graphic; close-up is partial)"
+   "ok": true,
+   "photo": "a",
+   "cls": "C",
+   "why": "angled table shot with tiles on it; no flat, top-down photo of this mat yet."
   },
   "name": "Year of the Fire Goat Mahjong Mat"
  },
@@ -324,7 +342,7 @@
   "sig": "58aba4a7768b53e4",
   "d": {
    "ok": false,
-   "why": "no photo of the racks on a plain light background"
+   "why": "No photo of the racks on a plain light background (blue backdrop / lifestyle shots only)."
   },
   "name": "PRE-ORDER : PRISM Collection | 20\" Scalloped Acrylic Mahjong Racks – Set of 4 · "
  },
@@ -332,7 +350,7 @@
   "sig": "bfb9f4255864b26e",
   "d": {
    "ok": false,
-   "why": "clear rack on white: no clean cut-out"
+   "why": "No photo of the racks on a plain light background (blue-edged backdrop / lifestyle shots only)."
   },
   "name": "PRE-ORDER : PRISM Collection | 20\" Scalloped Acrylic Mahjong Racks – Set of 4 · "
  },
@@ -340,7 +358,7 @@
   "sig": "6e5486bf1544ec04",
   "d": {
    "ok": false,
-   "why": "no photo of the racks on a plain light background (translucent racks on a board over blue)"
+   "why": "No photo of the racks on a plain light background (blue-edged backdrop / lifestyle shots only)."
   },
   "name": "PRE-ORDER : PRISM Collection | 20\" Scalloped Acrylic Mahjong Racks – Set of 4 · "
  },
@@ -348,7 +366,7 @@
   "sig": "8595801394978bd1",
   "d": {
    "ok": true,
-   "photo": "a",
+   "photo": "b",
    "rf": "pink",
    "pq": 4,
    "len": 20
@@ -921,7 +939,7 @@
   "sig": "f2421127efdb2067",
   "d": {
    "ok": false,
-   "why": "art print of the mat design (10-12 inch poster), not a mahjong mat"
+   "why": "Art print poster of a mat design, not an actual mat."
   },
   "name": "Maravilla Mahjong Mat Art Print"
  },
@@ -929,7 +947,7 @@
   "sig": "de444c903a204dfe",
   "d": {
    "ok": false,
-   "why": "art print of the mat design (10-12 inch poster), not a mahjong mat"
+   "why": "Art print poster of a mat design, not an actual mat."
   },
   "name": "Plumage III Mahjong Mat Art Print"
  },
@@ -937,7 +955,7 @@
   "sig": "49a90fb4584812a2",
   "d": {
    "ok": false,
-   "why": "art print poster of the design, not a mahjong mat"
+   "why": "Art print poster of a mat design, not an actual mat."
   },
   "name": "Plumage Mahjong Mat Art Print"
  },
@@ -945,7 +963,7 @@
   "sig": "502e23222258a440",
   "d": {
    "ok": false,
-   "why": "art print poster of the design, not a mahjong mat"
+   "why": "Art print poster of a mat design, not an actual mat."
   },
   "name": "Poppy Mahjong Mat Art Print"
  },
@@ -982,5 +1000,524 @@
    "back": "#f9d1cf"
   },
   "name": "Charmille mahjong tiles"
+ },
+ "fbe41ed31c": {
+  "sig": "e60630270772add0",
+  "d": {
+   "ok": true,
+   "photo": "a",
+   "cls": "A",
+   "hol": true
+  },
+  "name": "Alpine Paws Double-Sided Leatherette Mat"
+ },
+ "639356a5e1": {
+  "sig": "0e1567657eb85be5",
+  "d": {
+   "ok": true,
+   "photo": "a",
+   "cls": "A"
+  },
+  "name": "Double-Sided Leatherette American Mahjong Mat, The Garden Path"
+ },
+ "35a1a9330a": {
+  "sig": "455e13266dbe9ac7",
+  "d": {
+   "ok": true,
+   "photo": "d",
+   "cls": "C",
+   "why": "only angled, cropped shots; no flat, top-down photo of the whole mat yet."
+  },
+  "name": "Farmers Market Mahjong Mat | Double-Sided American Mahjong Mat"
+ },
+ "6f357d2f27": {
+  "sig": "61f9f69df2c685e0",
+  "d": {
+   "ok": true,
+   "photo": "a",
+   "cls": "A",
+   "hol": true
+  },
+  "name": "Mahj the Halls Double-Sided Neoprene Mat"
+ },
+ "27533bcf29": {
+  "sig": "f952acff9434cd1b",
+  "d": {
+   "ok": true,
+   "photo": "a",
+   "cls": "A",
+   "hol": true
+  },
+  "name": "Meet Me at the Nutcracker Double-Sided Leatherette Mat"
+ },
+ "45cbf5c4db": {
+  "sig": "ba5a0be94f3b5175",
+  "d": {
+   "ok": true,
+   "photo": "a",
+   "back": "#db3539",
+   "hol": true
+  },
+  "name": "A Very Merry Mahj-Cracker Mahjong Tiles"
+ },
+ "a23f91881d": {
+  "sig": "7ec4c6457cd470a0",
+  "d": {
+   "ok": true,
+   "photo": "a",
+   "back": "#4c5b42",
+   "back_photo": "a",
+   "back_box": [
+    0.585,
+    0.75,
+    0.868,
+    0.87
+   ]
+  },
+  "name": "Mahjong Set Collection, A Morning in Giverny"
+ },
+ "d2191b9ba4": {
+  "sig": "b43e3d8ccccd307a",
+  "d": {
+   "ok": true,
+   "photo": "b",
+   "back": "#fc62ab",
+   "back_photo": "b",
+   "back_box": [
+    0.745,
+    0.556,
+    0.906,
+    0.7
+   ]
+  },
+  "name": "Mahjong Set Collection, Farmers Market"
+ },
+ "f26da67ead": {
+  "sig": "aa3ad705891e2450",
+  "d": {
+   "ok": false,
+   "why": "only photo showing the whole set is a store ad graphic; every other photo is a table scene"
+  },
+  "name": "Alpine Slopes Christmas Mahjong Tiles Geode series in blue"
+ },
+ "662b279d67": {
+  "sig": "7b25c5eb8a2a9ba3",
+  "d": {
+   "ok": true,
+   "photo": "a",
+   "back": "#9aa5cf",
+   "hol": true
+  },
+  "name": "Alpine Slopes Christmas Mahjong Tiles Snowman Portrait"
+ },
+ "1c8a1f4bb9": {
+  "sig": "8edc43daee7cd253",
+  "d": {
+   "ok": true,
+   "photo": "a",
+   "back": "#32a2a9",
+   "hol": true
+  },
+  "name": "Alpine Slopes Christmas Mahjong Tiles Teal penguins"
+ },
+ "041c64d431": {
+  "sig": "56395bd91d1be692",
+  "d": {
+   "ok": true,
+   "photo": "a",
+   "back": "#7d4125",
+   "hol": true
+  },
+  "name": "Christmas Cardinal American Mahjong Tiles Traditional Red and Green"
+ },
+ "bfa7121f0e": {
+  "sig": "bd017461e8868546",
+  "d": {
+   "ok": true,
+   "photo": "a",
+   "back": "#213057"
+  },
+  "name": "Dragon's Coven Halloween Mahjong Tiles with Batty"
+ },
+ "2f6a94554a": {
+  "sig": "e77f308c5e366916",
+  "d": {
+   "ok": true,
+   "photo": "a",
+   "back": "#183547",
+   "back_photo": "a",
+   "back_box": [
+    0.225,
+    0.225,
+    0.79,
+    0.37
+   ],
+   "hol": true
+  },
+  "name": "Heritage Hanukkah Mahjong Tiles -Peaceful Holiday"
+ },
+ "a84013c9a4": {
+  "sig": "cb61f89df53eeeff",
+  "d": {
+   "ok": true,
+   "photo": "a",
+   "back": "#30535f",
+   "back_photo": "a",
+   "back_box": [
+    0.225,
+    0.225,
+    0.79,
+    0.37
+   ],
+   "hol": true
+  },
+  "name": "Heritage Hanukkah Mahjong Tiles Geode series blue gold vein"
+ },
+ "f6c9b6c02a": {
+  "sig": "4ef8e4d46234a53b",
+  "d": {
+   "ok": true,
+   "photo": "a",
+   "back": "#183547",
+   "back_photo": "a",
+   "back_box": [
+    0.225,
+    0.225,
+    0.79,
+    0.37
+   ],
+   "hol": true
+  },
+  "name": "Heritage Hanukkah Mahjong Tiles IMG1592"
+ },
+ "8654eea322": {
+  "sig": "4569de95148d6f5b",
+  "d": {
+   "ok": true,
+   "photo": "a",
+   "back": "#5e5453"
+  },
+  "name": "Jimothy American Mahjong Tiles"
+ },
+ "5b60cc9fc5": {
+  "sig": "2410823c29648e2d",
+  "d": {
+   "ok": false,
+   "why": "dark phone photos of a local-pickup bundle (mat + tiles in case); tiles and colours not clearly visible."
+  },
+  "name": "Jimothy mahjong set- includes donation to PAWS- local Seattle area pick up only"
+ },
+ "6f18616f31": {
+  "sig": "b201ba35816abe8b",
+  "d": {
+   "ok": true,
+   "photo": "a",
+   "back": "#937059",
+   "hol": true
+  },
+  "name": "Preppy Pink Christmas Mahjong Tiles -Abstract back options · Deep pink green mar"
+ },
+ "258e34baa9": {
+  "sig": "8eb0b41c116c9668",
+  "d": {
+   "ok": true,
+   "photo": "a",
+   "back": "#51653c",
+   "hol": true
+  },
+  "name": "Preppy Pink Christmas Mahjong Tiles -Abstract back options · Green sweater"
+ },
+ "20448d18be": {
+  "sig": "1d27ec2ca852359b",
+  "d": {
+   "ok": true,
+   "photo": "a",
+   "back": "#b59d58",
+   "hol": true
+  },
+  "name": "Preppy Pink Christmas Mahjong Tiles -Abstract back options · Pink green white ma"
+ },
+ "a618320778": {
+  "sig": "bccdcb75d550429f",
+  "d": {
+   "ok": true,
+   "photo": "a",
+   "back": "#a35a60",
+   "hol": true
+  },
+  "name": "Preppy Pink Christmas Mahjong Tiles -Abstract back options · Pink sweater"
+ },
+ "0ff2bafe0c": {
+  "sig": "cf12d1cdcc61e702",
+  "d": {
+   "ok": true,
+   "photo": "a",
+   "back": "#ab8b6f",
+   "hol": true
+  },
+  "name": "Preppy Pink Christmas Mahjong Tiles -Abstract back options · Preppy"
+ },
+ "3bf3a8e772": {
+  "sig": "355b5ba2d537aa42",
+  "d": {
+   "ok": true,
+   "photo": "a",
+   "back": "#a5957b",
+   "hol": true
+  },
+  "name": "Preppy Pink Christmas Mahjong Tiles -Abstract back options · Terrazzo multi colo"
+ },
+ "3488db11a4": {
+  "sig": "f83c851061ec4f4b",
+  "d": {
+   "ok": true,
+   "photo": "a",
+   "back": "#5b6f46",
+   "hol": true
+  },
+  "name": "Scandi Folk Art Christmas Mahjong Tiles Green Sweater"
+ },
+ "8bc8bd2a81": {
+  "sig": "3ca50546757818a1",
+  "d": {
+   "ok": true,
+   "photo": "a",
+   "back": "#51653c",
+   "hol": true
+  },
+  "name": "Scandi Folk Art Christmas Mahjong Tiles Pink Neon pagodas and birds · Green swea"
+ },
+ "bed697c424": {
+  "sig": "afcdcc4e8c5e9cfe",
+  "d": {
+   "ok": true,
+   "photo": "a",
+   "back": "#ba9657",
+   "hol": true
+  },
+  "name": "Scandi Folk Art Christmas Mahjong Tiles Pink Neon pagodas and birds · Pink and g"
+ },
+ "f05199e13a": {
+  "sig": "70211a0e2682aedd",
+  "d": {
+   "ok": true,
+   "photo": "d",
+   "back": "#be8f7f",
+   "back_photo": "d",
+   "back_box": [
+    0.19,
+    0.63,
+    0.37,
+    0.84
+   ],
+   "hol": true
+  },
+  "name": "Scandi Folk Art Christmas Mahjong Tiles Pink Neon pagodas and birds · Pink pagod"
+ },
+ "4cf266c23b": {
+  "sig": "392610aa50deedf9",
+  "d": {
+   "ok": true,
+   "photo": "a",
+   "back": "#a45a60",
+   "hol": true
+  },
+  "name": "Scandi Folk Art Christmas Mahjong Tiles Pink Neon pagodas and birds · Pink sweat"
+ },
+ "8ca097b1f0": {
+  "sig": "3bf9eee9345d0e67",
+  "d": {
+   "ok": true,
+   "photo": "a",
+   "back": "#ac896e",
+   "hol": true
+  },
+  "name": "Scandi Folk Art Christmas Mahjong Tiles Pink Neon pagodas and birds · Preppy lat"
+ },
+ "3b5d856ae1": {
+  "sig": "824b3be69af85401",
+  "d": {
+   "ok": true,
+   "photo": "d",
+   "back": "#b9a161",
+   "back_photo": "d",
+   "back_box": [
+    0.19,
+    0.63,
+    0.37,
+    0.84
+   ],
+   "hol": true
+  },
+  "name": "Scandi Folk Art Christmas Mahjong Tiles Pink and Green Swirl"
+ },
+ "340f9c7fe1": {
+  "sig": "55eb5c6a5244c5a3",
+  "d": {
+   "ok": true,
+   "photo": "d",
+   "back": "#b08f79",
+   "back_photo": "d",
+   "back_box": [
+    0.19,
+    0.63,
+    0.37,
+    0.84
+   ],
+   "hol": true
+  },
+  "name": "Scandi Folk Art Christmas Mahjong Tiles Preppy lattice"
+ },
+ "9e0fb3cddb": {
+  "sig": "cbff3334257f67f1",
+  "d": {
+   "ok": true,
+   "photo": "d",
+   "back": "#a96167",
+   "back_photo": "d",
+   "back_box": [
+    0.19,
+    0.63,
+    0.37,
+    0.84
+   ],
+   "hol": true
+  },
+  "name": "Scandi Folk Art Christmas Mahjong Tiles pink sweater"
+ },
+ "26553e8092": {
+  "sig": "6d04b7f67a777026",
+  "d": {
+   "ok": false,
+   "why": "this is a floor lamp, not a mahjong tile set."
+  },
+  "name": "Tripod Floor Lamp (Made in USA) Mahjong Tile"
+ },
+ "5053e5a98b": {
+  "sig": "9deb8654a585f33d",
+  "d": {
+   "ok": true,
+   "photo": "d",
+   "back": "#7f5b2f",
+   "back_photo": "d",
+   "back_box": [
+    0.31,
+    0.05,
+    0.43,
+    0.25
+   ],
+   "hol": true
+  },
+  "name": "Western Christmas Mahjong Tiles Brown Boots"
+ },
+ "21e5ace41c": {
+  "sig": "20867141db690165",
+  "d": {
+   "ok": true,
+   "photo": "d",
+   "back": "#566b4b",
+   "hol": true
+  },
+  "name": "Western Christmas Mahjong Tiles Green Boots"
+ },
+ "306a28cd3f": {
+  "sig": "4ee62d154d239142",
+  "d": {
+   "ok": true,
+   "photo": "d",
+   "back": "#a86a67",
+   "back_photo": "d",
+   "back_box": [
+    0.31,
+    0.05,
+    0.43,
+    0.25
+   ],
+   "hol": true
+  },
+  "name": "Western Christmas Mahjong Tiles Pink Boots"
+ },
+ "ef648bf7a5": {
+  "sig": "4569de14f01257b6",
+  "d": {
+   "ok": true,
+   "photo": "d",
+   "back": "#436f65",
+   "back_photo": "d",
+   "back_box": [
+    0.31,
+    0.05,
+    0.43,
+    0.25
+   ],
+   "hol": true
+  },
+  "name": "Western Christmas Mahjong Tiles Teal Boots"
+ },
+ "bc896bc3ff": {
+  "sig": "cc247b35b1b582a2",
+  "d": {
+   "ok": true,
+   "photo": "d",
+   "back": "#b29850"
+  },
+  "name": "Witch's Familiar Halloween Mahjong Tiles Pink & Green abstract"
+ },
+ "5261f93d07": {
+  "sig": "386ef25558758f87",
+  "d": {
+   "ok": true,
+   "photo": "f",
+   "back": "#8c686e",
+   "back_photo": "d",
+   "back_box": [
+    0.66,
+    0.15,
+    0.95,
+    0.4
+   ]
+  },
+  "name": "Witch's Familiar Pink & Purple abstract Halloween Mahjong Tiles"
+ },
+ "92b46ac026": {
+  "sig": "88cf7687c5696a2e",
+  "d": {
+   "ok": true,
+   "photo": "e",
+   "back": "#95a85e",
+   "back_photo": "c",
+   "back_box": [
+    0.66,
+    0.15,
+    0.95,
+    0.4
+   ]
+  },
+  "name": "Witch's Familiar yarn knots and cats Halloween Mahjong Tiles"
+ },
+ "218d30fa09": {
+  "sig": "d77043512ffa4d98",
+  "d": {
+   "ok": true,
+   "photo": "a",
+   "cls": "A"
+  },
+  "name": "Paige Spearin “Queen Bee” Mahjong Mat"
+ },
+ "9d67de17ab": {
+  "sig": "cb9fa266e66e60f5",
+  "d": {
+   "ok": true,
+   "photo": "g",
+   "back": "#eca54a",
+   "back_photo": "h",
+   "back_box": [
+    0.23,
+    0.05,
+    0.775,
+    0.955
+   ]
+  },
+  "name": "Chinese Mahjong Bone and Bamboo Tiles - Vintage \"Qilin Kirin\" Set"
  }
 }

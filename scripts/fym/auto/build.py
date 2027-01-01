@@ -491,6 +491,17 @@ _RF = json.load(open(REPO + 'config/fym-rack-fit-nov01.json'))['sets']
 for _s in D['sets']:
     _x = _RF.get(_s['slug']); _t = D['tiles'].get(_s['tile'])
     if _x and _x.get('tw') and _t is not None and _t.get('tw') is None: _t['tw'] = _x['tw']; SUM['notes'].append(f"{_s['slug']}: tile width {_x['tw']} in from the product page")
+# Dec 31 (QA held 1.25.56 three times and 1.25.57 once for this): two NEW cards of one kind must not show the same title
+# (or the same first 30 characters, what a 390 px card shows) within a brand. Stops the build; rename in decisions.json
+# ("name") or pull the duplicate listing. Audit 1.25.56 'STILL OPEN' line.
+_seen = collections.defaultdict(list)
+for _x in D['sets']:
+    if (T.get(_x.get('tile')) or {}).get('add') == ADD and not _x.get('hid'): _seen[('tiles', _x.get('maker'), _x['name'].lower()[:30])].append(_x['name'])
+for _k, _o in M.items():
+    if _o.get('add') == ADD and not _o.get('hid'): _seen[('mat', _o.get('bn'), str(_o.get('n', '')).lower()[:30])].append(_o.get('n'))
+_dup = {k: v for k, v in _seen.items() if len(v) > 1}
+if _dup:
+    sys.exit('BUILD STOP: new cards that read the same at phone width: ' + '; '.join(f"{k[1]} {k[0]}: {' | '.join(v)}" for k, v in _dup.items()))
 # Dec 31: rack badges come off only by config/fym-badges.json 'remove' (her yes).
 for _bk in (jload(REPO + 'config/fym-badges.json', {}) or {}).get('remove', []):
     if _bk in (D.get('badges') or {}): D['badges'].pop(_bk); SUM['notes'].append(f'badge removed: {_bk}')
@@ -542,6 +553,29 @@ seed = 'MC["m/990001.webp"]='; assert h.count(seed) == 1
 h = h.replace(seed, ''.join('MC[' + json.dumps(f) + ']=' + json.dumps(v) + ';' for f, v in MCSEED.items()) + seed, 1)
 assert h.count('Find Your Mat-ch ' + OLDV) >= 1
 h = h.replace('Find Your Mat-ch ' + OLDV, 'Find Your Mat-ch ' + NEWV)
+# Dec 31 (1.25.57 gate [105]): a new partner's logo goes on the tiles door the release its first tile set arrives, from the
+# partner card logo set (config/partner-card-logos.json, pulled from each brand's own site header).
+def _blogo_add(h):
+    m = re.search(r'const BLOGO=(\{.*?\});const BLORD=(\[.*?\]);', h)
+    if not m: return h
+    bl, bo = json.loads(m.group(1)), json.loads(m.group(2))
+    logos = (jload(REPO + 'config/partner-card-logos.json', {}) or {}).get('logos') or {}
+    makers = {x['maker'] for x in D['sets'] if not x.get('hid')}
+    pas = {o.get('bn') for X in (M, R, T) for o in X.values() if o.get('pa') and not o.get('hid')}
+    add = []
+    for b in sorted((makers & pas) - set(bl)):
+        f = logos.get(b); f = (f.get('file') if isinstance(f, dict) else f) or ''
+        fp = next((c for c in (REPO + 'assets/brand/partner-logos/card/' + f, REPO + f) if f and os.path.exists(c)), '')
+        if not fp: continue
+        im = Image.open(fp).convert('RGBA'); bb = im.getchannel('A').getbbox()
+        if bb: im = im.crop(bb)
+        im.thumbnail((360, 110)); buf = io.BytesIO(); im.save(buf, 'WEBP', quality=88)
+        bl[b] = 'data:image/webp;base64,' + base64.b64encode(buf.getvalue()).decode(); bo.append(b); add.append(b)
+    if add:
+        SUM['notes'].append('brand logo added to the tiles door: ' + ', '.join(add))
+        h = h[:m.start()] + 'const BLOGO=' + json.dumps(bl, ensure_ascii=False) + ';const BLORD=' + json.dumps(bo, ensure_ascii=False) + ';' + h[m.end():]
+    return h
+h = _blogo_add(h)
 # Dec 31 (her 1:16pm ask via Main 1:35pm): count PEOPLE as well as visits, and never count our own loads.
 # The sheet keeps one 12-character id per event (Apps Script slices to 12), so the id carries both without a redeploy:
 # 6 chars visit (new each page load) + 'p' + 5 chars person (kept in localStorage mm_vid; no name/email/IP).

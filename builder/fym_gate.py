@@ -160,13 +160,16 @@ for mid, f in mflags.items():
         F.append(f"[3] mat {m['n']} ({m.get('bn')}): visible but photo flagged {f.get('flag')}")
 # 3c. Oct 21 (QA: room shots / props on the mat / logo tile photos): a cleaned photo pinned in the flags ('photo') must stay in the build
 #     while visible (no refresh may bring the old lifestyle shot back); locked mats still on a flagged photo are listed as a warning
+# Dec 31: compare the FILE, not the commit it is pinned at (the same photo re-pinned at a later commit was a false NEW, 1.25.57).
+import re as _re3c
+_p3c = lambda u: _re3c.sub(r'^https://cdn\.jsdelivr\.net/gh/[^/]+/[^@]+@[0-9a-f]{7,40}/', '', str(u or ''))
 for mid, f in mflags.items():
     m = M.get(mid)
-    if m and f.get('photo') and not m.get('hid') and m.get('f') != f['photo']:
+    if m and f.get('photo') and not m.get('hid') and _p3c(m.get('f')) != _p3c(f['photo']):
         F.append(f"[3c] mat {m['n']} ({m.get('bn')}): shows {m.get('f')} but its cleaned photo is {f['photo']} (mat_photo_flags.json)")
 for s in D['sets']:
     f = tflags.get(s['slug']); t = T.get(s['tile'], {})
-    if f and f.get('photo') and f.get('flag') == 'ok' and vis(s) and (t.get('fo') or t.get('full')) != f['photo']:
+    if f and f.get('photo') and f.get('flag') == 'ok' and vis(s) and _p3c(t.get('fo') or t.get('full')) != _p3c(f['photo']):
         F.append(f"[3c] {s['name']} ({s['maker']}): tile photo {t.get('full')} but its cleaned photo is {f['photo']} (tile_photo_flags.json)")
 # Oct 21 pm (Tiffany, CLAUDE.md rule 6): the FYM photo bar is LOW. Props / tiles / racks / a room around the mat are fine
 # (flag ok_fym_props, no warning). Only a locked mat whose photo is flagged unusable (wrong product, packaging, corner close-up:

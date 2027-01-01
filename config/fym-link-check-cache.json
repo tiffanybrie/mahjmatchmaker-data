@@ -39,6 +39,11 @@
 "t": 1798684673,
 "v": null
 },
+"domain:bloomjong.com": {
+"s": 200,
+"t": 1798772870,
+"v": null
+},
 "domain:bougiemahjong.com": {
 "s": 200,
 "t": 1798684673,
@@ -389,7 +394,7 @@
 },
 "https://amahjline.com/products/signature-set-white": {
 "s": 404,
-"t": 1798692371
+"t": 1798772324
 },
 "https://amahjline.com/products/squiggle-amahj-game-mat": {
 "s": 200,
@@ -485,7 +490,7 @@
 },
 "https://bespokemahjong.com/products/cheetah-couture-instructional-mat-copy": {
 "s": 404,
-"t": 1798692371
+"t": 1798772324
 },
 "https://bespokemahjong.com/products/cobalt-blue-leopard-game-mat": {
 "s": 200,
@@ -625,7 +630,7 @@
 },
 "https://bespokemahjong.com/products/pearlcream": {
 "s": 404,
-"t": 1798692371
+"t": 1798772324
 },
 "https://bespokemahjong.com/products/pop-diva": {
 "s": 200,
@@ -910,6 +915,38 @@
 "https://birdbamtiles.com/products/the-heritage-collection-mahjong-tile-set": {
 "s": 200,
 "t": 1798689363
+},
+"https://bloomjong.com/products/a-very-merry-mahj-cracker-mahjong-tiles-1": {
+"s": 200,
+"t": 1798772870
+},
+"https://bloomjong.com/products/alpine-paws-double-sided-leatherette-mat": {
+"s": 200,
+"t": 1798772870
+},
+"https://bloomjong.com/products/amercican-mahjong-set-collection-farmers-00599": {
+"s": 200,
+"t": 1798772870
+},
+"https://bloomjong.com/products/american-mahjong-set-a-morning-in-giverny-78308": {
+"s": 200,
+"t": 1798772870
+},
+"https://bloomjong.com/products/double-sided-leatherette-american-mahjong-88270": {
+"s": 200,
+"t": 1798772870
+},
+"https://bloomjong.com/products/farmers-market-mahjong-mat-double-sided-43793": {
+"s": 200,
+"t": 1798772870
+},
+"https://bloomjong.com/products/mahj-the-halls-double-sided-neoprene-mat": {
+"s": 200,
+"t": 1798772870
+},
+"https://bloomjong.com/products/meet-me-at-the-nutcracker-double-sided-leatherette-mat": {
+"s": 200,
+"t": 1798772870
 },
 "https://bougiemahjong.com/products/amethyst-luxe-mahjong-mat": {
 "s": 200,
@@ -1849,7 +1886,7 @@
 },
 "https://letsbebesties.com/products/blue-and-coral-floral-mahjong-mat": {
 "s": 404,
-"t": 1798689363
+"t": 1798772324
 },
 "https://letsbebesties.com/products/blue-and-cranberry-tie-dye-mahjong-mat": {
 "s": 200,
@@ -1913,7 +1950,7 @@
 },
 "https://letsbebesties.com/products/blue-willow-chinoiserie-mahjong-mat": {
 "s": 404,
-"t": 1798689363
+"t": 1798772324
 },
 "https://letsbebesties.com/products/blueberry-hill-lillian-claire-designs-artist-mahjong-mat": {
 "s": 200,
@@ -2277,7 +2314,7 @@
 },
 "https://letsbebesties.com/products/deep-sea-besties-neoprene-mahjong-mat": {
 "s": 404,
-"t": 1798689363
+"t": 1798772324
 },
 "https://letsbebesties.com/products/denim-darling-stm-artist-mahjong-mat": {
 "s": 200,
@@ -2401,7 +2438,7 @@
 },
 "https://letsbebesties.com/products/fall-barn-quilt-neoprene-mahjong-mat": {
 "s": 404,
-"t": 1798689363
+"t": 1798772324
 },
 "https://letsbebesties.com/products/fall-pheasant-wanda-viola-artist-mahjong-mat": {
 "s": 200,
@@ -2653,7 +2690,7 @@
 },
 "https://letsbebesties.com/products/green-blooms-neoprene-mahjong-mat": {
 "s": 404,
-"t": 1798689363
+"t": 1798772324
 },
 "https://letsbebesties.com/products/green-bright-floral-mahjong-mat": {
 "s": 200,
@@ -2673,7 +2710,7 @@
 },
 "https://letsbebesties.com/products/grinches-mahj-neoprene-mahjong-mat": {
 "s": 404,
-"t": 1798689363
+"t": 1798772324
 },
 "https://letsbebesties.com/products/groovy-vibes-mahjong-mat": {
 "s": 200,
@@ -2777,7 +2814,7 @@
 },
 "https://letsbebesties.com/products/indigo-wings-neoprene-mahjong-mat": {
 "s": 404,
-"t": 1798689363
+"t": 1798772324
 },
 "https://letsbebesties.com/products/irish-cream-lillian-claire-designs-artist-mahjong-mat": {
 "s": 200,
@@ -2793,7 +2830,7 @@
 },
 "https://letsbebesties.com/products/jade-dynasty-mahjong-mat": {
 "s": 404,
-"t": 1798692371
+"t": 1798772324
 },
 "https://letsbebesties.com/products/jemma-lillian-claire-designs-artist-mahjong-mat": {
 "s": 200,
@@ -2997,7 +3034,7 @@
 },
 "https://letsbebesties.com/products/merry-gnome-mas-neoprene-mahjong-mat": {
 "s": 404,
-"t": 1798689363
+"t": 1798772324
 },
 "https://letsbebesties.com/products/metro-botanicals-lillian-claire-designs-artist-mahjong-mat": {
 "s": 200,
@@ -3049,7 +3086,7 @@
 },
 "https://letsbebesties.com/products/morning-meadow-neoprene-mahjong-mat": {
 "s": 404,
-"t": 1798689363
+"t": 1798772324
 },
 "https://letsbebesties.com/products/morocco-lillian-claire-designs-artist-mahjong-mat": {
 "s": 200,
@@ -3077,7 +3114,7 @@
 },
 "https://letsbebesties.com/products/nantucket-floral-mahjong-mat": {
 "s": 404,
-"t": 1798689363
+"t": 1798772324
 },
 "https://letsbebesties.com/products/navy-and-red-pop-mahjong-mat": {
 "s": 200,
@@ -3221,7 +3258,7 @@
 },
 "https://letsbebesties.com/products/palm-court-neoprene-mahjong-mat": {
 "s": 404,
-"t": 1798689363
+"t": 1798772324
 },
 "https://letsbebesties.com/products/palm-fronds-neoprene-mahjong-mat": {
 "s": 200,
@@ -3293,7 +3330,7 @@
 },
 "https://letsbebesties.com/products/petals-after-dark-neoprene-mahjong-mat": {
 "s": 404,
-"t": 1798689363
+"t": 1798772324
 },
 "https://letsbebesties.com/products/petals-and-pungs-lillian-claire-designs-artist-mahjong-mat": {
 "s": 200,
@@ -3369,7 +3406,7 @@
 },
 "https://letsbebesties.com/products/pink-paris-watercolor-mahjong-mat": {
 "s": 404,
-"t": 1798689363
+"t": 1798772324
 },
 "https://letsbebesties.com/products/pink-pizzazz-mahjong-mat": {
 "s": 200,
@@ -3433,7 +3470,7 @@
 },
 "https://letsbebesties.com/products/primary-arabesque-neoprene-mahjong-mat": {
 "s": 404,
-"t": 1798689363
+"t": 1798772324
 },
 "https://letsbebesties.com/products/primary-floral-red-and-white-mahjong-mat": {
 "s": 200,
@@ -3513,7 +3550,7 @@
 },
 "https://letsbebesties.com/products/red-and-blue-paisley-bandana-mahjong-mat": {
 "s": 404,
-"t": 1798692371
+"t": 1798772324
 },
 "https://letsbebesties.com/products/red-chartreuse-boho-rug-wanda-viola-artist-mahjong-mat": {
 "s": 200,
@@ -3553,7 +3590,7 @@
 },
 "https://letsbebesties.com/products/rooster-sphere-mahjong-mat": {
 "s": 404,
-"t": 1798692371
+"t": 1798772324
 },
 "https://letsbebesties.com/products/rose-bunches-mahjong-mat-mahj-game-tabletop": {
 "s": 200,
@@ -3697,7 +3734,7 @@
 },
 "https://letsbebesties.com/products/snowflake-holiday-mahjong-mat": {
 "s": 404,
-"t": 1798689363
+"t": 1798772324
 },
 "https://letsbebesties.com/products/soap-mod-mood-mahjong-mat": {
 "s": 200,
@@ -3737,7 +3774,7 @@
 },
 "https://letsbebesties.com/products/spill-the-tea-plaid-mahjong-mat": {
 "s": 404,
-"t": 1798689363
+"t": 1798772324
 },
 "https://letsbebesties.com/products/spinning-dreidel-ohbon-studios-artist-mahjong-mat": {
 "s": 200,
@@ -3885,7 +3922,7 @@
 },
 "https://letsbebesties.com/products/the-ruby-dragon-mahjong-mat": {
 "s": 404,
-"t": 1798692371
+"t": 1798772324
 },
 "https://letsbebesties.com/products/the-speakeasy-mahjong-mat": {
 "s": 200,
@@ -3997,7 +4034,7 @@
 },
 "https://letsbebesties.com/products/watercolor-lilies-leatherette": {
 "s": 404,
-"t": 1798692371
+"t": 1798772324
 },
 "https://letsbebesties.com/products/watercolor-pink-blooms-artist-collab-mahjong-mat": {
 "s": 200,
@@ -4973,7 +5010,7 @@
 },
 "https://mahjongstudios.com/products/christmas-kiss-american-mahjong-tile-set-160-tiles-red-bundle": {
 "s": 404,
-"t": 1798692371
+"t": 1798772324
 },
 "https://mahjongstudios.com/products/essential-mahjong-tiles": {
 "s": 200,
@@ -5425,7 +5462,7 @@
 },
 "https://marybensonart.com/products/mahjong-mat-winter-preorder": {
 "s": 404,
-"t": 1798689363
+"t": 1798772324
 },
 "https://missmahjong.com/": {
 "s": 200,
@@ -5961,11 +5998,11 @@
 },
 "https://ohmymahjong.com/products/acrylic-rack-and-pusher-set": {
 "s": 404,
-"t": 1798692884
+"t": 1798772324
 },
 "https://ohmymahjong.com/products/agate-rack-and-pusher-set": {
 "s": 404,
-"t": 1798692371
+"t": 1798772324
 },
 "https://ohmymahjong.com/products/amara-mahjong-tiles": {
 "s": 200,
@@ -5977,11 +6014,11 @@
 },
 "https://ohmymahjong.com/products/anthro-birdie-green-mat-w-tube": {
 "s": 404,
-"t": 1798692371
+"t": 1798772324
 },
 "https://ohmymahjong.com/products/anthro-capri-mat-w-tube": {
 "s": 404,
-"t": 1798692371
+"t": 1798772324
 },
 "https://ohmymahjong.com/products/astor-mat-w-tube": {
 "s": 404,
@@ -6009,7 +6046,7 @@
 },
 "https://ohmymahjong.com/products/carrara-rack-pusher-set": {
 "s": 404,
-"t": 1798692371
+"t": 1798772324
 },
 "https://ohmymahjong.com/products/chantilly-mat": {
 "s": 200,
@@ -6061,7 +6098,7 @@
 },
 "https://ohmymahjong.com/products/garden-party-mat-in-tube": {
 "s": 404,
-"t": 1798692371
+"t": 1798772324
 },
 "https://ohmymahjong.com/products/gatsby-tile-set": {
 "s": 200,
@@ -6101,7 +6138,7 @@
 },
 "https://ohmymahjong.com/products/imperial-mat-w-tube": {
 "s": 404,
-"t": 1798692371
+"t": 1798772324
 },
 "https://ohmymahjong.com/products/isla-mat-in-tube": {
 "s": 200,
@@ -6117,7 +6154,7 @@
 },
 "https://ohmymahjong.com/products/jasmine-tile-set": {
 "s": 404,
-"t": 1798692371
+"t": 1798772324
 },
 "https://ohmymahjong.com/products/jubilee-mahjong-tiles": {
 "s": 200,
@@ -6137,7 +6174,7 @@
 },
 "https://ohmymahjong.com/products/larkspur-mat-in-tube": {
 "s": 404,
-"t": 1798692371
+"t": 1798772324
 },
 "https://ohmymahjong.com/products/liberty-mat-w-tube": {
 "s": 404,
@@ -6169,7 +6206,7 @@
 },
 "https://ohmymahjong.com/products/luminaire-tiles": {
 "s": 404,
-"t": 1798692371
+"t": 1798772324
 },
 "https://ohmymahjong.com/products/luna-w-tube": {
 "s": 200,
@@ -6205,11 +6242,11 @@
 },
 "https://ohmymahjong.com/products/papaya-spritz-mahjong-tiles": {
 "s": 404,
-"t": 1798692371
+"t": 1798772324
 },
 "https://ohmymahjong.com/products/pearlescent-tile-set": {
 "s": 404,
-"t": 1798692371
+"t": 1798772324
 },
 "https://ohmymahjong.com/products/penelope-mat-in-tube": {
 "s": 200,
@@ -6221,7 +6258,7 @@
 },
 "https://ohmymahjong.com/products/pippa-mahjong-tiles": {
 "s": 404,
-"t": 1798692884
+"t": 1798772324
 },
 "https://ohmymahjong.com/products/plume-and-bloom-mat-in-tube": {
 "s": 200,
@@ -6257,7 +6294,7 @@
 },
 "https://ohmymahjong.com/products/seabreeze-mahjong-tiles": {
 "s": 404,
-"t": 1798692371
+"t": 1798772324
 },
 "https://ohmymahjong.com/products/sedona-mat-in-tube": {
 "s": 200,
@@ -6815,6 +6852,14 @@
 "s": 200,
 "t": 1798689363
 },
+"https://shop.brewtifully.com/products/alpine-slopes-christmas-mahjong-tiles-snowman-portrait": {
+"s": 200,
+"t": 1798772870
+},
+"https://shop.brewtifully.com/products/alpine-slopes-christmas-mahjong-tiles-teal-penguins": {
+"s": 200,
+"t": 1798772870
+},
 "https://shop.brewtifully.com/products/american-mahjong-tiles-nene-traditional-multiple-colorways": {
 "s": 200,
 "t": 1798685203
@@ -6858,6 +6903,30 @@
 "https://shop.brewtifully.com/products/brewtifully-affiliate-mahj-mat-collaboration-what-holds-us": {
 "s": 200,
 "t": 1798253069
+},
+"https://shop.brewtifully.com/products/christmas-cardinal-american-mahjong-tiles-traditional-red-and-green": {
+"s": 200,
+"t": 1798772870
+},
+"https://shop.brewtifully.com/products/dragons-coven-halloween-mahjong-tiles-with-batty": {
+"s": 200,
+"t": 1798772870
+},
+"https://shop.brewtifully.com/products/heritage-hanukkah-mahjong-tiles-geode-series-blue-gold-vein": {
+"s": 200,
+"t": 1798772870
+},
+"https://shop.brewtifully.com/products/heritage-hanukkah-mahjong-tiles-img1592": {
+"s": 200,
+"t": 1798772870
+},
+"https://shop.brewtifully.com/products/heritage-hanukkah-mahjong-tiles-peaceful-holiday": {
+"s": 200,
+"t": 1798772870
+},
+"https://shop.brewtifully.com/products/jimothy-american-mahjong-tiles": {
+"s": 200,
+"t": 1798772870
 },
 "https://shop.brewtifully.com/products/mahjong-mat-chenille-silken-rug-or-leatherette-year-of-the-fire-goat": {
 "s": 200,
@@ -6935,6 +7004,10 @@
 "s": 200,
 "t": 1798685203
 },
+"https://shop.brewtifully.com/products/preppy-pink-christmas-mahjong-tiles-abstract-back-options": {
+"s": 200,
+"t": 1798772870
+},
 "https://shop.brewtifully.com/products/round-mahjong-mat-fringe-pom-pom-everyday": {
 "s": 200,
 "t": 1798685203
@@ -6946,6 +7019,66 @@
 "https://shop.brewtifully.com/products/round-mahjong-mat-fringe-pom-pom-spring-dynasty-mid-mod-more": {
 "s": 200,
 "t": 1798685203
+},
+"https://shop.brewtifully.com/products/scandi-folk-art-christmas-mahjong-tiles-green-sweater": {
+"s": 200,
+"t": 1798772870
+},
+"https://shop.brewtifully.com/products/scandi-folk-art-christmas-mahjong-tiles-pink-and-green-swirl": {
+"s": 200,
+"t": 1798772870
+},
+"https://shop.brewtifully.com/products/scandi-folk-art-christmas-mahjong-tiles-pink-neon-pagodas-and-birds": {
+"s": 200,
+"t": 1798772870
+},
+"https://shop.brewtifully.com/products/scandi-folk-art-christmas-mahjong-tiles-pink-sweater": {
+"s": 200,
+"t": 1798772870
+},
+"https://shop.brewtifully.com/products/scandi-folk-art-christmas-mahjong-tiles-preppy-lattice": {
+"s": 200,
+"t": 1798772870
+},
+"https://shop.brewtifully.com/products/sweet-valentine-mahjong-mat": {
+"s": 200,
+"t": 1798772870
+},
+"https://shop.brewtifully.com/products/western-christmas-mahjong-tiles-brown-boots": {
+"s": 200,
+"t": 1798772870
+},
+"https://shop.brewtifully.com/products/western-christmas-mahjong-tiles-green-boots": {
+"s": 200,
+"t": 1798772870
+},
+"https://shop.brewtifully.com/products/western-christmas-mahjong-tiles-pink-boots": {
+"s": 200,
+"t": 1798772870
+},
+"https://shop.brewtifully.com/products/western-christmas-mahjong-tiles-teal-boots": {
+"s": 200,
+"t": 1798772870
+},
+"https://shop.brewtifully.com/products/witchs-familiar-halloween-mahjong-tiles-pink-green-abstract": {
+"s": 200,
+"t": 1798772870
+},
+"https://shop.brewtifully.com/products/witchs-familiar-pink-purple-and-abstract-halloween-mahjong-tiles": {
+"s": 200,
+"t": 1798772870
+},
+"https://shop.brewtifully.com/products/witchs-familiar-yarn-knots-and-cats-halloween-mahjong-tiles": {
+"s": 200,
+"t": 1798772870
+},
+"https://shop.brewtifully.com/products/woodlands-lore-mahjong-mat": {
+"s": 200,
+"t": 1798772870
+},
+"https://shop.brewtifully.com/products/year-of-the-fire-goat-mahjong-mat": {
+"s": 200,
+"t": 1798772870
 },
 "https://silkmahjong.com/products/mahjong-mat-2993989": {
 "s": 200,
@@ -7113,7 +7246,7 @@
 },
 "https://sundaymahjong.com/products/plum-panda-tile-set-1": {
 "s": 404,
-"t": 1798692371
+"t": 1798772324
 },
 "https://sundaymahjong.com/products/rattan-premium-mahjong-mat": {
 "s": 200,
@@ -7161,7 +7294,7 @@
 },
 "https://sweetjojomahjong.com/products/18in-dark-brown-wooden-mahjong-racks-with-pushers-travel-bag-set-of-4": {
 "s": 404,
-"t": 1798692884
+"t": 1798772324
 },
 "https://sweetjojomahjong.com/products/18in-white-wooden-mahjong-racks-with-pushers-travel-bag-set-of-4": {
 "s": 200,
@@ -7759,6 +7892,10 @@
 "s": 200,
 "t": 1798689363
 },
+"https://tigredetartan.com/products/paige-spearin-queen-bee-mahjong-mat": {
+"s": 200,
+"t": 1798772870
+},
 "https://tigredetartan.com/products/paige-spearin-shell-yeah-mahjong-mat": {
 "s": 200,
 "t": 1798689363
@@ -7881,7 +8018,7 @@
 },
 "https://www.bambirdboutique.com/products/classic-neoprene-mahjong-mat-copy": {
 "s": 404,
-"t": 1798692371
+"t": 1798772324
 },
 "https://www.bambirdboutique.com/products/deco-neoprene-mahjong-mat": {
 "s": 200,
@@ -7889,7 +8026,7 @@
 },
 "https://www.bambirdboutique.com/products/deco-neoprene-mahjong-mat-copy": {
 "s": 404,
-"t": 1798692371
+"t": 1798772324
 },
 "https://www.bambirdboutique.com/products/deco-neoprene-mahjong-mat-copy-2": {
 "s": 200,
@@ -7905,7 +8042,7 @@
 },
 "https://www.bambirdboutique.com/products/east-meets-west-neoprene-mat": {
 "s": 404,
-"t": 1798692371
+"t": 1798772324
 },
 "https://www.bambirdboutique.com/products/east-meets-west-tile-set": {
 "s": 200,
@@ -8533,7 +8670,7 @@
 },
 "https://www.macandmillermahjong.com/products/laissez-les-bons-temps-rouler-tile-set-pre-order-ships-march-2026": {
 "s": 404,
-"t": 1798692371
+"t": 1798772324
 },
 "https://www.macandmillermahjong.com/products/let-the-good-times-toile-mat": {
 "s": 200,
@@ -8805,7 +8942,7 @@
 },
 "https://www.mahjongbysi.com/products/mahjong-mat-vintage-oxblood-leather-sclp": {
 "s": 404,
-"t": 1798692371
+"t": 1798772324
 },
 "https://www.mahjongbysi.com/products/mardi-gras-belle-mahjong-mat": {
 "s": 200,
@@ -10193,7 +10330,7 @@
 },
 "https://www.soireeallday.co/the-mahjong-collection/mahjong-mats/p/holiday-chintz-mahjong-mat": {
 "s": 404,
-"t": 1798694108
+"t": 1798772870
 },
 "https://www.soireeallday.co/the-mahjong-collection/p/bird-bam-cheers-mahjong-mat": {
 "s": 200,
@@ -10425,7 +10562,7 @@
 },
 "https://www.wrenmats.com/mats/p/7jyl017326ffcjt7c2oo44pgt4u5p5-a4wz3": {
 "s": 404,
-"t": 1798692371
+"t": 1798772870
 },
 "https://www.wrenmats.com/mats/p/7jyl017326ffcjt7c2oo44pgt4u5p5-a4wz3-6r2y3": {
 "s": 200,
@@ -10581,7 +10718,7 @@
 },
 "https://www.ymimports.com/products/hb-cb005-c": {
 "s": 200,
-"t": 1795357417
+"t": 1798772870
 },
 "https://www.ymimports.com/products/nb-mp004-a": {
 "s": 200,
@@ -10913,7 +11050,7 @@
 },
 "https://www.yolomahjong.com/products/pastel-chinese-garden-mahjong-mat": {
 "s": 404,
-"t": 1798692884
+"t": 1798772324
 },
 "https://www.yolomahjong.com/products/pastel-coastal-beach-mahjong-mat": {
 "s": 200,
@@ -10945,7 +11082,7 @@
 },
 "https://www.yolomahjong.com/products/pastel-rainbow-round-mahjong-mat": {
 "s": 404,
-"t": 1798692371
+"t": 1798772324
 },
 "https://www.yolomahjong.com/products/peacock-round-mahjong-mat-ship-folded": {
 "s": 200,

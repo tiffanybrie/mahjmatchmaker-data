@@ -384,13 +384,11 @@
 },
 "m:bougiemahjong.com/azure-harbor-regatta-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:bougiemahjong.com/black-tie-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:bougiemahjong.com/blue-hydrangea-terrace-mahjong-mat": {
 "in": true,
@@ -404,8 +402,7 @@
 },
 "m:bougiemahjong.com/blushing-zebra-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:bougiemahjong.com/buffalo-plaid-snow-day-mahjong-mat": {
 "in": true,
@@ -442,8 +439,7 @@
 },
 "m:bougiemahjong.com/country-club-christmas-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:bougiemahjong.com/electric-bloom-mahjong-mat": {
 "in": true,
@@ -481,8 +477,7 @@
 },
 "m:bougiemahjong.com/gilded-peacock-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:bougiemahjong.com/grand-prix-estate-mahjong-mat": {
 "in": true,
@@ -682,8 +677,7 @@
 },
 "m:bougiemahjong.com/peppermint-chinoiserie-christmas-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:bougiemahjong.com/pink-reef-mahjong-mat": {
 "in": true,
@@ -782,8 +776,7 @@
 },
 "m:brittmillsdesign.com/dabney-leatherette-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 98.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:brittmillsdesign.com/dabney-neoprene-mahjong-mat-arriving-late-october": {
 "in": true,
@@ -806,7 +799,7 @@
 "price": 98.0
 },
 "m:brittmillsdesign.com/eden-neoprene-mahjong-mat": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 90.0
 },
@@ -866,9 +859,8 @@
 "price": 98.0
 },
 "m:brittmillsdesign.com/house-print-neoprene-mahjong-mat": {
-"in": false,
-"how": "shopify product",
-"price": 90.0
+"in": true,
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:brittmillsdesign.com/huntley-leatherette-mahjong-mat": {
 "in": true,
@@ -972,8 +964,7 @@
 },
 "m:brittmillsdesign.com/peacock-garden-neoprene-mahjong-mat-arriving-late-october": {
 "in": true,
-"how": "shopify product",
-"price": 90.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:brittmillsdesign.com/plumage-ii-leatherette-mahjong-mat": {
 "in": true,
@@ -991,8 +982,7 @@
 },
 "m:brittmillsdesign.com/quinn-britt-mills-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 90.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:brittmillsdesign.com/quinn-leatherette-mahjong-mat": {
 "in": true,
@@ -1194,8 +1184,7 @@
 },
 "m:faitamainstudio.com/texas-mon-amour-mat-green": {
 "in": true,
-"how": "shopify product",
-"price": 175.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:faitamainstudio.com/texas-mon-amour-mat-peach": {
 "in": true,
@@ -1274,8 +1263,7 @@
 },
 "m:hutchandnook.com/mahjong-mat-summer-blossom": {
 "in": true,
-"how": "shopify product",
-"price": 49.99
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:hutchandnook.com/mahjong-mat-winged-wonders": {
 "in": true,
@@ -3695,8 +3683,7 @@
 },
 "m:letsbebesties.com/tartan-tweed-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 60.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:letsbebesties.com/tea-time-lillian-claire-designs-artist-mahjong-mat": {
 "in": true,
@@ -3784,8 +3771,7 @@
 },
 "m:letsbebesties.com/the-speakeasy-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 60.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:letsbebesties.com/tidal-glass-mahjong-mat": {
 "in": true,
@@ -3833,8 +3819,7 @@
 },
 "m:letsbebesties.com/tropicana-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 60.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:letsbebesties.com/uga-bulldog-artist-collab-mahjong-mat": {
 "in": true,
@@ -4567,8 +4552,7 @@
 },
 "m:mahjandvine.com/pre-order-chinoiserie-elephant-copy": {
 "in": true,
-"how": "shopify product",
-"price": 70.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:mahjandvine.com/pre-order-coral-orchard-copy": {
 "in": true,
@@ -4603,57 +4587,57 @@
 "m:mahjilune.com/19th-hole": {
 "in": true,
 "how": "shopify product",
-"price": 98.0
+"price": 97.0
 },
 "m:mahjilune.com/cheers": {
 "in": true,
 "how": "shopify product",
-"price": 108.0
+"price": 107.0
 },
 "m:mahjilune.com/lucky-lantern": {
 "in": true,
 "how": "shopify product",
-"price": 108.0
+"price": 107.0
 },
 "m:mahjilune.com/martini": {
 "in": true,
 "how": "shopify product",
-"price": 98.0
+"price": 97.0
 },
 "m:mahjilune.com/nutcracker": {
 "in": true,
 "how": "shopify product",
-"price": 108.0
+"price": 107.0
 },
 "m:mahjilune.com/oyster-hour": {
 "in": true,
 "how": "shopify product",
-"price": 98.0
+"price": 97.0
 },
 "m:mahjilune.com/peacock": {
 "in": true,
 "how": "shopify product",
-"price": 98.0
+"price": 97.0
 },
 "m:mahjilune.com/riviera": {
 "in": true,
 "how": "shopify product",
-"price": 98.0
+"price": 97.0
 },
 "m:mahjilune.com/seahorse": {
 "in": true,
 "how": "shopify product",
-"price": 98.0
+"price": 97.0
 },
 "m:mahjilune.com/snow-day": {
 "in": true,
 "how": "shopify product",
-"price": 108.0
+"price": 107.0
 },
 "m:mahjilune.com/sweetheart": {
 "in": true,
 "how": "shopify product",
-"price": 108.0
+"price": 107.0
 },
 "m:mahjmood.com/90s-girl-mat": {
 "in": false,
@@ -4662,7 +4646,7 @@
 },
 "m:mahjmood.com/beyond-the-ribbon-four-winds-social-collab-mat-benefitting-pink-fund-pre-order-ships-end-of-december": {
 "in": true,
-"how": "preorder (store says unavailable, link says arriving / pre-order)"
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:mahjmood.com/color-splash-mat": {
 "in": true,
@@ -4706,8 +4690,7 @@
 },
 "m:mahjmood.com/playing-for-keeps-mat": {
 "in": true,
-"how": "shopify product",
-"price": 65.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:mahjmood.com/rally-in-pink-mat-four-winds-social-collab-mat-benefitting-pink-fund": {
 "in": false,
@@ -4745,8 +4728,7 @@
 },
 "m:mahjongco.com/mahjong-by-si-highland-house-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 50.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:mahjongco.com/mahjong-by-si-the-hunt-club-mahjong-mat": {
 "in": true,
@@ -4804,8 +4786,7 @@
 },
 "m:mahjongregister.com/letters-to-santa-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 85.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:mahjongregister.com/moonlit-crane-neoprene-mahjong-mat": {
 "in": true,
@@ -4889,8 +4870,7 @@
 },
 "m:mahjongregister.com/pre-order-letters-to-santa-double-sided-leatherette-mahjong-mat-31-5-x-31-5-copy": {
 "in": true,
-"how": "shopify product",
-"price": 95.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:mahjongregister.com/pre-order-letters-to-santa-premium-mahjong-mat-33-estimated-ship-sep-25th-2026-copy": {
 "in": true,
@@ -4958,14 +4938,13 @@
 "price": 85.0
 },
 "m:mahjongregister.com/pretty-in-plum-neoprene-mahjong-mat": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 85.0
 },
 "m:mahjongregister.com/rosewater-wine-double-sided-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 95.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:mahjongregister.com/savannah-stripe-safari-club-collection-33-mahjong-mat": {
 "in": true,
@@ -4979,8 +4958,7 @@
 },
 "m:mahjongregister.com/snowflake-reindeer-lodge-double-sided-leatherette-mahjong-mat-31-5-x-31-5-copy": {
 "in": true,
-"how": "shopify product",
-"price": 115.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:mahjongregister.com/sunday-sherbert-double-sided-leatherette-mahjong-mat-31-5-x-31-5-copy": {
 "in": true,
@@ -5044,8 +5022,7 @@
 },
 "m:mahjongrowandco.com/marlowe-green-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:mahjongrowandco.com/mocha-bloom-light-mat": {
 "in": true,
@@ -5093,9 +5070,8 @@
 "price": 98.0
 },
 "m:mahjpit.co/evergreen-mat": {
-"in": false,
-"how": "shopify product",
-"price": 98.0
+"in": true,
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:mahjpit.co/flower-shop": {
 "in": false,
@@ -5104,8 +5080,7 @@
 },
 "m:mahjpit.co/inky-mat": {
 "in": true,
-"how": "shopify product",
-"price": 98.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:mahjpit.co/lamarie-mat": {
 "in": false,
@@ -5119,8 +5094,7 @@
 },
 "m:mahjpit.co/mahjong-mat-ditsy-christmas-maraschino-w-rules": {
 "in": true,
-"how": "shopify product",
-"price": 175.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:mahjpit.co/mahjong-mat-domino-oxblood": {
 "in": true,
@@ -5138,7 +5112,7 @@
 "price": 98.0
 },
 "m:mahjpit.co/pixel-pusher-mat": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 98.0
 },
@@ -5205,7 +5179,7 @@
 "m:mahjsquadshop.com/blue-christmas-mahjong-mat": {
 "in": true,
 "how": "shopify product",
-"price": 90.0
+"price": 58.5
 },
 "m:mahjsquadshop.com/bronte-collection-thornfield-hall": {
 "in": true,
@@ -5230,7 +5204,7 @@
 "m:mahjsquadshop.com/claras-dream": {
 "in": true,
 "how": "shopify product",
-"price": 90.0
+"price": 58.5
 },
 "m:mahjsquadshop.com/green-malachite-mahjong-mat-emerald-green-and-jewel-neoprene-mahjongg-mat-jewel-tone-mahj-mat-malachite-stone-mahj-ongg-mat-1": {
 "in": true,
@@ -5284,8 +5258,7 @@
 },
 "m:mahjsquadshop.com/the-study-mat": {
 "in": true,
-"how": "shopify product",
-"price": 90.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:mahjsquadshop.com/vintage-rose-mahjong-mat-pink-mahj-mat-floral-neoprene-mahjongg-mat": {
 "in": true,
@@ -5323,19 +5296,16 @@
 "price": 95.0
 },
 "m:maisonmahj.com/the-archway-mat": {
-"in": false,
-"how": "shopify product",
-"price": 95.0
+"in": true,
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:maisonmahj.com/the-chalet-mat": {
 "in": true,
-"how": "shopify product",
-"price": 95.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:maisonmahj.com/the-downtown-martini-mat-espresso": {
 "in": true,
-"how": "shopify product",
-"price": 95.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:maisonmahj.com/the-emerald-martini-nyc-mat": {
 "in": false,
@@ -5379,8 +5349,7 @@
 },
 "m:maisonmahj.com/the-maison-ribbon-mat": {
 "in": true,
-"how": "shopify product",
-"price": 95.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:maisonmahj.com/the-mayfair-stripe-mat": {
 "in": true,
@@ -5409,8 +5378,7 @@
 },
 "m:maisonmahj.com/the-winter-garland-mat": {
 "in": true,
-"how": "shopify product",
-"price": 95.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:missmahjong.com/after-party-mahjong-playing-mat": {
 "in": true,
@@ -5439,8 +5407,7 @@
 },
 "m:missmahjong.com/canopy-mahjong-playing-mat": {
 "in": true,
-"how": "shopify product",
-"price": 70.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:missmahjong.com/cherry-blossom-mahjong-playing-mat-jade": {
 "in": true,
@@ -5483,7 +5450,7 @@
 "price": 70.0
 },
 "m:missmahjong.com/giverny-mahjong-playing-mat": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 80.0
 },
@@ -5539,8 +5506,7 @@
 },
 "m:missmahjong.com/pressed-flowers-mahjong-playing-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:missmahjong.com/toile-de-los-muertos": {
 "in": true,
@@ -5679,13 +5645,11 @@
 },
 "m:nolijune.com/marlene-ate-gelato-three-times-a-day": {
 "in": true,
-"how": "shopify product",
-"price": 215.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:nolijune.com/marlene-put-out-a-spread-on-the-eighth-night": {
 "in": true,
-"how": "shopify product",
-"price": 215.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:nolijune.com/rochelle-didnt-make-it-to-midnight": {
 "in": true,
@@ -5704,8 +5668,7 @@
 },
 "m:nolijune.com/ruth-took-the-last-run-in-the-dark": {
 "in": true,
-"how": "shopify product",
-"price": 215.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:nolijune.com/shirley-ran-off-with-the-scuba-instructor": {
 "in": true,
@@ -5714,8 +5677,7 @@
 },
 "m:nolijune.com/shirley-wore-a-parka-to-the-beach": {
 "in": true,
-"how": "shopify product",
-"price": 215.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:nolijune.com/soiree-at-sues": {
 "in": true,
@@ -5758,23 +5720,19 @@
 },
 "m:peacelovemahjong.com/leather-mat-with-mat-tube?v=67801473679652": {
 "in": true,
-"how": "shopify variant",
-"price": 100.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:peacelovemahjong.com/leather-mat-with-mat-tube?v=67801473745188": {
 "in": true,
-"how": "shopify variant",
-"price": 100.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:peacelovemahjong.com/leather-mat-with-mat-tube?v=67801473777956": {
 "in": true,
-"how": "shopify variant",
-"price": 100.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:peacelovemahjong.com/leather-mat-with-mat-tube?v=67801473810724": {
-"in": false,
-"how": "shopify variant",
-"price": 100.0
+"in": true,
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:peacelovemahjong.com/mahjong-mats-flowers?v=52799162253604": {
 "in": true,
@@ -5913,38 +5871,31 @@
 },
 "m:peacelovemahjong.com/mahjong-mats-patterns?v=52799173099812": {
 "in": true,
-"how": "shopify variant",
-"price": 70.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:peacelovemahjong.com/mahjong-mats-patterns?v=52799173132580": {
 "in": true,
-"how": "shopify variant",
-"price": 70.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:peacelovemahjong.com/mahjong-mats-patterns?v=52799193973028": {
 "in": true,
-"how": "shopify variant",
-"price": 70.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:peacelovemahjong.com/mahjong-mats-patterns?v=52799194005796": {
 "in": true,
-"how": "shopify variant",
-"price": 70.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:peacelovemahjong.com/mahjong-mats-patterns?v=52799194038564": {
 "in": true,
-"how": "shopify variant",
-"price": 70.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:peacelovemahjong.com/mahjong-mats-patterns?v=52799368134948": {
 "in": true,
-"how": "shopify variant",
-"price": 70.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:peacelovemahjong.com/mahjong-mats-patterns?v=52799368167716": {
 "in": true,
-"how": "shopify variant",
-"price": 70.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:peacelovemahjong.com/mahjong-mats-plaid-striped?v=52798578721060": {
 "in": true,
@@ -5998,48 +5949,39 @@
 },
 "m:peacelovemahjong.com/mahjong-mats-solid-borders?v=52799171395876": {
 "in": true,
-"how": "shopify variant",
-"price": 70.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:peacelovemahjong.com/mahjong-mats-solid-borders?v=52799171461412": {
 "in": true,
-"how": "shopify variant",
-"price": 70.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:peacelovemahjong.com/mahjong-mats-solid-borders?v=52799171494180": {
 "in": true,
-"how": "shopify variant",
-"price": 70.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:peacelovemahjong.com/mahjong-mats-solid-borders?v=52799171526948": {
 "in": true,
-"how": "shopify variant",
-"price": 70.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:peacelovemahjong.com/mahjong-mats-solid-borders?v=52799171559716": {
 "in": true,
-"how": "shopify variant",
-"price": 70.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:peacelovemahjong.com/mahjong-mats-solid-borders?v=52799171592484": {
 "in": true,
-"how": "shopify variant",
-"price": 70.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:peacelovemahjong.com/mahjong-mats-solid-borders?v=52799171625252": {
 "in": true,
-"how": "shopify variant",
-"price": 70.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:peacelovemahjong.com/mahjong-mats-solid-borders?v=52799717736740": {
 "in": true,
-"how": "shopify variant",
-"price": 70.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:peacelovemahjong.com/mahjong-mats-solid-borders?v=52799717769508": {
 "in": true,
-"how": "shopify variant",
-"price": 70.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:rebecca:rainbow-row": {
 "in": true,
@@ -6070,7 +6012,7 @@
 "how": "unknown (not a Shopify product link)"
 },
 "m:shop.andersruff.com/a-mahjong-soiree-mahjong-mat": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 96.0
 },
@@ -6085,14 +6027,13 @@
 "price": 96.0
 },
 "m:shop.andersruff.com/bams-barrels-mahjong-mat": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 96.0
 },
 "m:shop.andersruff.com/bams-bees-mahjong-mat": {
-"in": false,
-"how": "shopify product",
-"price": 96.0
+"in": true,
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:shop.andersruff.com/bams-bubbly-mahjong-mat": {
 "in": true,
@@ -6116,8 +6057,7 @@
 },
 "m:shop.andersruff.com/boston-mahj-party-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 96.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:shop.andersruff.com/botanical-garden-mahjong-mat": {
 "in": true,
@@ -6125,7 +6065,7 @@
 "price": 96.0
 },
 "m:shop.andersruff.com/brownstone-bloom-mahjong-mat": {
-"in": false,
+"in": true,
 "how": "shopify product",
 "price": 96.0
 },
@@ -6165,7 +6105,7 @@
 "price": 96.0
 },
 "m:shop.andersruff.com/eau-de-mahj-mahjong-mat": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 96.0
 },
@@ -6200,7 +6140,7 @@
 "price": 96.0
 },
 "m:shop.andersruff.com/harbor-house-mahjong-mat": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 96.0
 },
@@ -6236,8 +6176,7 @@
 },
 "m:shop.andersruff.com/mahj-ever-after-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 96.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:shop.andersruff.com/mahj-in-bloom-mahjong-mat": {
 "in": true,
@@ -6245,7 +6184,7 @@
 "price": 96.0
 },
 "m:shop.andersruff.com/mahj-the-city-mahjong-mat": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 96.0
 },
@@ -6256,8 +6195,7 @@
 },
 "m:shop.andersruff.com/moss-grove-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 96.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:shop.andersruff.com/nantucket-manor-mahjong-mat": {
 "in": true,
@@ -6315,7 +6253,7 @@
 "price": 96.0
 },
 "m:shop.andersruff.com/saddles-silk-mahjong-mat": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 96.0
 },
@@ -6524,8 +6462,7 @@
 },
 "m:splashofcolorco.com/alpine-ski-lodge-mahjong-winter-play-mat": {
 "in": true,
-"how": "shopify product",
-"price": 75.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:splashofcolorco.com/art-deco-mahjong-mat-lady-luck-s-teal-lounge": {
 "in": true,
@@ -6548,8 +6485,7 @@
 },
 "m:splashofcolorco.com/santa-baby-s-cocktail-hour-mahjong-mat-sleek-surface": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:spools.com/mahjong-mat-garden-party-by-a-la-mahj": {
 "in": true,
@@ -6583,8 +6519,7 @@
 },
 "m:sundaymahjong.com/blue-gingham-premium-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 89.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:sundaymahjong.com/bold-blooms-premium-mahjong-mat": {
 "in": false,
@@ -6622,9 +6557,8 @@
 "price": 89.0
 },
 "m:sundaymahjong.com/rattan-premium-mahjong-mat": {
-"in": false,
-"how": "shopify product",
-"price": 79.0
+"in": true,
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:sundaymahjong.com/rattan-premium-mahjong-mat-blue": {
 "in": false,
@@ -6722,8 +6656,7 @@
 },
 "m:sweetjojomahjong.com/mahjmat-abstract-bu-geo-mahjong-mat-for-table": {
 "in": true,
-"how": "shopify product",
-"price": 59.99
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:sweetjojomahjong.com/mahjmat-birdhat-gr-mahjong-mat-for-table": {
 "in": true,
@@ -6737,8 +6670,7 @@
 },
 "m:sweetjojomahjong.com/mahjmat-celestialpearl-wh-sun-mahjong-mat-for-table": {
 "in": true,
-"how": "shopify product",
-"price": 59.99
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:sweetjojomahjong.com/mahjmat-christmas-bur-snow-mahjong-mat-for-table": {
 "in": true,
@@ -6752,8 +6684,7 @@
 },
 "m:sweetjojomahjong.com/mahjmat-italiansummer-bu-lemon-mahjong-mat-for-table": {
 "in": true,
-"how": "shopify product",
-"price": 59.99
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:sweetjojomahjong.com/mahjmat-magnolia-gr-iv-mahjong-mat-for-table": {
 "in": true,
@@ -6787,13 +6718,11 @@
 },
 "m:sweetjojomahjong.com/mahjmat-peony-bk-wh-mahjong-mat-for-table": {
 "in": true,
-"how": "shopify product",
-"price": 59.99
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:sweetjojomahjong.com/mahjmat-seaside-bu-dock-mahjong-mat-for-table": {
 "in": true,
-"how": "shopify product",
-"price": 59.99
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:sweetjojomahjong.com/mahjmat-seaside-bu-floral-mahjong-mat-for-table": {
 "in": true,
@@ -6802,8 +6731,7 @@
 },
 "m:sweetjojomahjong.com/mahjmat-seaside-bu-port-mahjong-mat-for-table": {
 "in": true,
-"how": "shopify product",
-"price": 59.99
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:sweetjojomahjong.com/mahjmat-tig-bu-mahjong-mat-for-table": {
 "in": true,
@@ -6832,8 +6760,7 @@
 },
 "m:sweetjojomahjong.com/mint-green-royal-palm-collection-mahjong-mat-for-table-shipped-rolled-copy": {
 "in": true,
-"how": "shopify product",
-"price": 59.99
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:sweetjojomahjong.com/mjti-community-collection-floral-mahjong-mat-for-table-shipped-rolled": {
 "in": true,
@@ -6857,8 +6784,7 @@
 },
 "m:sweetjojomahjong.com/peony-floral-garden-lavender-purple-ivory-collection-mahjong-mat-for-table-with-rules-shipped-rolled": {
 "in": true,
-"how": "shopify product",
-"price": 59.99
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:sweetjojomahjong.com/peony-floral-garden-pink-ivory-collection-mahjong-mat-for-table-with-rules-shipped-rolled": {
 "in": true,
@@ -7005,8 +6931,7 @@
 },
 "m:theroyalmahjongsociety.com/shore-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 75.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:tigredetartan.com/jardin-de-los-jefes-printed-needlepoint-canvas-14-mesh": {
 "in": true,
@@ -7065,8 +6990,7 @@
 },
 "m:tigredetartan.com/mahjong-mat-hearts-horseshoes-2": {
 "in": true,
-"how": "shopify product",
-"price": 175.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:tigredetartan.com/mahjong-mat-mantel-mates": {
 "in": true,
@@ -7275,8 +7199,7 @@
 },
 "m:www.bambirdboutique.com/blue-abstract-neoprene-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:www.bambirdboutique.com/boots-bubbles-neoprene-mahjong-mat": {
 "in": true,
@@ -7309,18 +7232,15 @@
 },
 "m:www.bambirdboutique.com/deco-neoprene-mahjong-mat-copy-2?v=67663098282293": {
 "in": true,
-"how": "shopify variant",
-"price": 80.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:www.bambirdboutique.com/deco-neoprene-mahjong-mat-copy-2?v=67663098315061": {
 "in": true,
-"how": "shopify variant",
-"price": 80.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:www.bambirdboutique.com/deco-neoprene-mahjong-mat-copy-2?v=67663098347829": {
 "in": true,
-"how": "shopify variant",
-"price": 80.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:www.bambirdboutique.com/deco-neoprene-mahjong-mat-copy?v=53324522881333": {
 "in": true,
@@ -7356,8 +7276,7 @@
 },
 "m:www.bambirdboutique.com/fall-simply-scalloped-neoprene-mahjong-mat-copy": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:www.bambirdboutique.com/holiday-neoprene-mahjong-mat": {
 "in": true,
@@ -7492,12 +7411,12 @@
 "m:www.bespokemahjong.com/a-very-merry-getaway-double-sided-mat": {
 "in": true,
 "how": "shopify product",
-"price": 80.0
+"price": 50.0
 },
 "m:www.bespokemahjong.com/a-very-merry-getaway-double-sided-mat#side-b": {
 "in": true,
 "how": "shopify product",
-"price": 80.0
+"price": 50.0
 },
 "m:www.bespokemahjong.com/argyle-girl": {
 "in": true,
@@ -7553,13 +7472,11 @@
 },
 "m:www.bespokemahjong.com/double-sided-mat-double-the-fun-bespoke-x-corey-paige-electric-love-mat-copy": {
 "in": true,
-"how": "shopify product",
-"price": 100.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:www.bespokemahjong.com/double-sided-mat-double-the-fun-bespoke-x-corey-paige-electric-love-mat-copy#side-b": {
 "in": true,
-"how": "shopify product",
-"price": 100.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:www.bespokemahjong.com/double-sided-mat-double-the-fun-bespoke-x-grateful-dead-dancing-bears-copy": {
 "in": true,
@@ -7699,22 +7616,22 @@
 "m:www.bespokemahjong.com/holidayloveblue": {
 "in": true,
 "how": "shopify product",
-"price": 80.0
+"price": 72.5
 },
 "m:www.bespokemahjong.com/holidayloveblue#side-b": {
 "in": true,
 "how": "shopify product",
-"price": 80.0
+"price": 72.5
 },
 "m:www.bespokemahjong.com/holidayloveredgreen": {
 "in": true,
 "how": "shopify product",
-"price": 80.0
+"price": 72.5
 },
 "m:www.bespokemahjong.com/holidayloveredgreen#side-b": {
 "in": true,
 "how": "shopify product",
-"price": 80.0
+"price": 72.5
 },
 "m:www.bespokemahjong.com/lucky-charms-mat": {
 "in": true,
@@ -7729,7 +7646,7 @@
 "m:www.bespokemahjong.com/mahjholidaymat": {
 "in": true,
 "how": "shopify product",
-"price": 67.5
+"price": 45.0
 },
 "m:www.bespokemahjong.com/preorder-double-sided-mat-double-the-fun-year-of-the-horse-mat-harlequin-copy": {
 "in": true,
@@ -7748,8 +7665,7 @@
 },
 "m:www.bespokemahjong.com/preorder-sapphire-blue-garden-mat-copy": {
 "in": true,
-"how": "shopify product",
-"price": 90.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:www.bespokemahjong.com/preorder-year-of-the-horse-mat-pleated": {
 "in": true,
@@ -7808,8 +7724,7 @@
 },
 "m:www.bespokemahjong.com/year-of-the-dragon-mat-periwinkle": {
 "in": true,
-"how": "shopify product",
-"price": 90.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:www.bespokemahjong.com/year-of-the-dragon-mat-plum": {
 "in": true,
@@ -8604,8 +8519,7 @@
 },
 "m:www.hiphipmahjong.com/so-bam-grateful-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:www.hiphipmahjong.com/the-house-mahjong-mat": {
 "in": true,
@@ -8748,8 +8662,7 @@
 },
 "m:www.macandmillermahjong.com/let-the-good-times-toile-mat": {
 "in": true,
-"how": "shopify product",
-"price": 79.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:www.macandmillermahjong.com/mg-flower-mat-name-tbd": {
 "in": true,
@@ -8758,13 +8671,11 @@
 },
 "m:www.mahjong-moxie.com/heron-landing-mat": {
 "in": true,
-"how": "shopify product",
-"price": 80.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:www.mahjongbysi.com/apricot-hour-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 50.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:www.mahjongbysi.com/blushing-pines-mahjong-mat": {
 "in": true,
@@ -8773,8 +8684,7 @@
 },
 "m:www.mahjongbysi.com/cecily-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 50.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:www.mahjongbysi.com/fall-lanterns-mahjong-mat": {
 "in": true,
@@ -8808,8 +8718,7 @@
 },
 "m:www.mahjongbysi.com/peony-salon-estate-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 50.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:www.mahjongbysi.com/peony-salon-keepsake-mahjong-mat": {
 "in": true,
@@ -8967,8 +8876,7 @@
 },
 "m:www.ohmymahjong.com/heron-mat-in-tube": {
 "in": true,
-"how": "shopify product",
-"price": 90.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:www.ohmymahjong.com/isla-mat-in-tube": {
 "in": true,
@@ -8989,9 +8897,8 @@
 "how": "retired"
 },
 "m:www.ohmymahjong.com/lily-mat-in-tube": {
-"in": false,
-"how": "shopify product",
-"price": 90.0
+"in": true,
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:www.ohmymahjong.com/lily-mat-in-tube-copy": {
 "in": false,
@@ -9035,8 +8942,7 @@
 },
 "m:www.ohmymahjong.com/poppins-mat-in-tube": {
 "in": true,
-"how": "shopify product",
-"price": 90.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:www.ohmymahjong.com/preppy-soiree-mat-in-tube": {
 "in": true,
@@ -9111,8 +9017,7 @@
 },
 "m:www.viroramahjong.com/coralia": {
 "in": true,
-"how": "shopify product",
-"price": 39.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:www.viroramahjong.com/hiverelle": {
 "in": false,
@@ -9141,8 +9046,7 @@
 },
 "m:www.viroramahjong.com/lridoria": {
 "in": true,
-"how": "shopify product",
-"price": 45.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:www.viroramahjong.com/navelia": {
 "in": true,
@@ -9269,8 +9173,7 @@
 },
 "m:www.yolomahjong.com/blue-coral-watercolor-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 74.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:www.yolomahjong.com/blush-ripple-mahjong-mat": {
 "in": true,
@@ -9298,13 +9201,11 @@
 },
 "m:www.yolomahjong.com/christmas-holly-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 49.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:www.yolomahjong.com/christmas-knit-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 49.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:www.yolomahjong.com/classic-christmas-plaid-mahjong-mat": {
 "in": true,
@@ -9488,8 +9389,7 @@
 },
 "m:www.yolomahjong.com/pink-black-polka-dot-square-mahjong-mat-ship-rolled-up": {
 "in": true,
-"how": "shopify product",
-"price": 79.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:www.yolomahjong.com/pink-hydrangea-mahjong-mat": {
 "in": true,
@@ -9523,8 +9423,7 @@
 },
 "m:www.yolomahjong.com/sage-pink-watercolor-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 74.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:www.yolomahjong.com/sage-ripple-mahjong-mat": {
 "in": true,
@@ -9568,8 +9467,7 @@
 },
 "m:yolo:pink-tiger": {
 "in": true,
-"how": "shopify product",
-"price": 74.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:yolomahjong.com/coastal-blue-ripple-mahjong-mat": {
 "in": true,
@@ -10093,8 +9991,7 @@
 },
 "r:mahjmood.com/moss-green-wooden-racks-with-scalloped-pushers": {
 "in": true,
-"how": "shopify product",
-"price": 99.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "r:mahjmood.com/navy-blue-acrylic-rack-and-pusher-set-of-4": {
 "in": false,
@@ -10403,7 +10300,7 @@
 },
 "r:peacelovemahjong.com/wavy-mahjong-rack-pusher-set-pink": {
 "in": true,
-"how": "unknown (HTTP Error 404: Not Found)"
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "r:peacelovemahjong.com/wavy-mahjong-rack-pusher-set-purple": {
 "in": true,
@@ -10498,7 +10395,7 @@
 "price": 205.0
 },
 "r:shop.andersruff.com/mahjenta-pink-acrylic-mahjong-rack-set-scalloped-pushers": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 170.0
 },
@@ -10514,8 +10411,7 @@
 },
 "r:shop.andersruff.com/tortoise-acrylic-rack-set-straight-pushers": {
 "in": true,
-"how": "shopify product",
-"price": 205.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "r:sundaymahjong.com/blonde-tortoise-mahjong-rack-set": {
 "in": true,
@@ -10539,8 +10435,7 @@
 },
 "r:sundaymahjong.com/tortoise-mahjong-rack-set": {
 "in": true,
-"how": "shopify product",
-"price": 169.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "r:sweetjojomahjong.com/18in-dark-brown-wooden-mahjong-racks-with-pushers-travel-bag-set-of-4": {
 "in": true,
@@ -10616,8 +10511,7 @@
 },
 "r:tigredetartan.com/rich-raisin-beech-wood-straight-mahjong-racks-with-pushers-custom-storage-bag": {
 "in": true,
-"how": "shopify product",
-"price": 175.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "r:vr:My Fair Mahjong:Appaloosa": {
 "in": true,
@@ -10815,8 +10709,7 @@
 },
 "r:www.bespokemahjong.com/the-ultimate-rack-bright-white": {
 "in": true,
-"how": "shopify product",
-"price": 250.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "r:www.bespokemahjong.com/the-ultimate-rack-clear": {
 "in": false,
@@ -10840,8 +10733,7 @@
 },
 "r:www.bespokemahjong.com/the-ultimate-rack-red": {
 "in": true,
-"how": "shopify product",
-"price": 250.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "r:www.bespokemahjong.com/the-ultimate-rack-turquoise": {
 "in": true,
@@ -10865,9 +10757,8 @@
 "how": "unknown (not a Shopify product link)"
 },
 "r:www.hiphipmahjong.com/hostess-with-the-mostest-racks": {
-"in": false,
-"how": "shopify product",
-"price": 225.0
+"in": true,
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "r:www.hiphipmahjong.com/santa-baby-racks": {
 "in": true,
@@ -10880,7 +10771,7 @@
 "price": 210.0
 },
 "r:www.hiphipmahjong.com/trust-fund-racks": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 210.0
 },
@@ -10891,8 +10782,7 @@
 },
 "r:www.letsmahj-on.com/luxe-acrylic-scalloped-mahjong-rack-pink": {
 "in": true,
-"how": "shopify product",
-"price": 165.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "r:www.middleandmainmahjong.com/blue-and-white-chinoiserie-mahjong-rack-and-pusher-set-of-4-copy": {
 "in": true,
@@ -10926,7 +10816,7 @@
 },
 "r:www.ohmymahjong.com/acrylic-rack-and-pusher-set": {
 "in": true,
-"how": "unknown (HTTP Error 404: Not Found)"
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "r:www.ohmymahjong.com/agate-rack-and-pusher-set": {
 "in": true,
@@ -11194,8 +11084,7 @@
 },
 "t:hol:dear-santa": {
 "in": true,
-"how": "shopify product",
-"price": 450.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "t:hol:holly-jolly-green": {
 "in": true,
@@ -11213,7 +11102,7 @@
 "price": 450.0
 },
 "t:hol:nivalee-blue": {
-"in": false,
+"in": true,
 "how": "shopify product",
 "price": 299.0
 },
@@ -11264,8 +11153,7 @@
 },
 "t:mahjmood.com/imperfect-serenity-mood-tiles": {
 "in": true,
-"how": "shopify product",
-"price": 120.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "t:mahjmood.com/lake-day-pre-order-ships-february": {
 "in": true,
@@ -11294,8 +11182,7 @@
 },
 "t:mahjmood.com/the-eloise-collection-pre-order-estimated-delivery-january": {
 "in": true,
-"how": "shopify product",
-"price": 390.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "t:mahjongco.com/kaleidoscope-mahjong-tiles": {
 "in": false,
@@ -11614,8 +11501,7 @@
 },
 "t:myfairmahjong.com/anywhere": {
 "in": true,
-"how": "shopify product",
-"price": 350.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "t:myfairmahjong.com/california": {
 "in": true,
@@ -11644,8 +11530,7 @@
 },
 "t:myfairmahjong.com/jubilee-midnight-blue": {
 "in": true,
-"how": "shopify product",
-"price": 395.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "t:myfairmahjong.com/jubilee-pearl-white": {
 "in": true,
@@ -11654,13 +11539,11 @@
 },
 "t:myfairmahjong.com/legacy-wave-lavender-haze": {
 "in": true,
-"how": "shopify product",
-"price": 380.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "t:myfairmahjong.com/lumera": {
 "in": true,
-"how": "shopify product",
-"price": 350.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "t:myfairmahjong.com/motor-city": {
 "in": true,
@@ -11704,8 +11587,7 @@
 },
 "t:myfairmahjong.com/texas-white-tile": {
 "in": true,
-"how": "shopify product",
-"price": 350.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "t:myfairmahjong.com/the-play-series-grand-ocean-blue": {
 "in": true,
@@ -11811,13 +11693,11 @@
 },
 "t:shop.andersruff.com/bams-bubbly-mahjong-tiles": {
 "in": true,
-"how": "shopify product",
-"price": 450.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "t:shop.andersruff.com/brownstone-bloom-mahjong-tile-set": {
 "in": true,
-"how": "shopify product",
-"price": 475.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "t:shop.andersruff.com/eau-de-mahj-mahjong-tile-set": {
 "in": true,
@@ -11865,7 +11745,7 @@
 },
 "t:sundaymahjong.com/plum-panda-tile-set-1": {
 "in": true,
-"how": "unknown (HTTP Error 404: Not Found)"
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "t:sundaymahjong.com/sunday-blues-tile-set": {
 "in": false,
@@ -12015,12 +11895,12 @@
 "t:sweetjojomahjong.com/sage-green-vintage-paradise-collection-american-mahjong-tile-set-160pc": {
 "in": true,
 "how": "shopify product",
-"price": 209.99
+"price": 249.99
 },
 "t:sweetjojomahjong.com/sage-green-woodland-collection-american-mahjong-tile-set-160pc": {
 "in": true,
 "how": "shopify product",
-"price": 209.99
+"price": 249.99
 },
 "t:sweetjojomahjong.com/sky-blue-coastal-paradise-collection-american-mahjong-tile-set-160pc": {
 "in": true,
@@ -12343,8 +12223,7 @@
 },
 "t:www.bespokemahjong.com/bespoke-x-grateful-dead-xl-mega-tiles-stealie-light-blue": {
 "in": true,
-"how": "shopify product",
-"price": 395.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "t:www.bespokemahjong.com/bespoke-x-gray-malin-getaway-dogs-mahjong-tiles-aspen-blue": {
 "in": true,
@@ -12372,9 +12251,9 @@
 "price": 450.0
 },
 "t:www.bespokemahjong.com/coming-this-november-mahjong-its-a-vibe-glitter-glow-green": {
-"in": true,
+"in": false,
 "how": "shopify product",
-"price": 375.0
+"price": 247.5
 },
 "t:www.bespokemahjong.com/gardenglowtiles": {
 "in": true,
@@ -12549,8 +12428,7 @@
 },
 "t:www.letsmahj-on.com/lets-be-merry": {
 "in": true,
-"how": "shopify product",
-"price": 385.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "t:www.letsmahj-on.com/lets-cocktail-tile-set": {
 "in": false,
@@ -12564,8 +12442,7 @@
 },
 "t:www.letsmahj-on.com/lets-garden-party-tile-set": {
 "in": true,
-"how": "shopify product",
-"price": 385.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "t:www.letsmahj-on.com/lets-get-nautical-tile-set": {
 "in": true,
@@ -12589,13 +12466,11 @@
 },
 "t:www.letsmahj-on.com/lets-golf-celedon-mist-copy": {
 "in": true,
-"how": "shopify product",
-"price": 385.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "t:www.letsmahj-on.com/lets-stir-things-up": {
 "in": true,
-"how": "shopify product",
-"price": 385.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "t:www.letsmahj-on.com/lets-wander-tile-set": {
 "in": true,
@@ -12626,8 +12501,7 @@
 },
 "t:www.macandmillermahjong.com/sweet-dreams-collection-tile-set": {
 "in": true,
-"how": "shopify product",
-"price": 425.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "t:www.middleandmainmahjong.com/barrier-island-tiles-a-southern-shoreline-inspired-mahjong-set": {
 "in": true,
@@ -12723,8 +12597,7 @@
 },
 "t:www.ohmymahjong.com/juniper-mahjong-tiles": {
 "in": true,
-"how": "shopify product",
-"price": 475.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "t:www.ohmymahjong.com/la-fete-mahjong-tiles": {
 "in": true,
@@ -12733,8 +12606,7 @@
 },
 "t:www.ohmymahjong.com/lagoon-tile-set": {
 "in": true,
-"how": "shopify product",
-"price": 400.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "t:www.ohmymahjong.com/luminaire-tiles": {
 "in": true,
@@ -12742,8 +12614,7 @@
 },
 "t:www.ohmymahjong.com/moonlight-mahjong-tiles": {
 "in": true,
-"how": "shopify product",
-"price": 400.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "t:www.ohmymahjong.com/nantucket-tiles": {
 "in": true,
@@ -12838,7 +12709,7 @@
 "price": 209.0
 },
 "t:www.viroramahjong.com/florea": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 229.0
 },
@@ -12868,7 +12739,7 @@
 "price": 199.0
 },
 "t:www.viroramahjong.com/sylvaria": {
-"in": true,
+"in": false,
 "how": "shopify product",
 "price": 229.0
 },
@@ -13345,9 +13216,8 @@
 "price": 100.0
 },
 "m:mahjongbysi.com/west-coast-wc261211005": {
-"in": false,
-"how": "shopify product",
-"price": 110.0
+"in": true,
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:mahjongbysi.com/west-coast-wc261211262": {
 "in": false,
@@ -13355,9 +13225,8 @@
 "price": 90.0
 },
 "m:mahjongbysi.com/west-coast-wc261211097": {
-"in": false,
-"how": "shopify product",
-"price": 100.0
+"in": true,
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:mahjongbysi.com/west-coast-wc261211120": {
 "in": false,
@@ -13370,9 +13239,8 @@
 "price": 90.0
 },
 "m:mahjongbysi.com/west-coast-wc261211-11076-2": {
-"in": false,
-"how": "shopify product",
-"price": 90.0
+"in": true,
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:mahjongbysi.com/west-coast-wc261211-11076-5": {
 "in": false,
@@ -13520,7 +13388,7 @@
 },
 "m:ohmymahjong.com/garden-party-mat-in-tube": {
 "in": true,
-"how": "unknown (HTTP Error 404: Not Found)"
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "t:sundaymahjong.com/sunday-tile-set-unlabeled-dragons": {
 "in": false,
@@ -13902,8 +13770,7 @@
 },
 "m:ohmymahjong.com/loveshackfancy-fleur-mahjong-mat": {
 "in": true,
-"how": "shopify product",
-"price": 100.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:shop.brewtifully.com/mahjong-mat-chenille-silken-rug-or-leatherette-year-of-the-fire-goat": {
 "in": true,
@@ -13983,8 +13850,7 @@
 },
 "r:viroramahjong.com/pearl-pink-magnetic-acrylic-pusher": {
 "in": true,
-"how": "shopify product",
-"price": 109.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "t:amahjline.com/primary-signature-rummy-tile-set": {
 "in": true,
@@ -14028,13 +13894,11 @@
 },
 "t:nolijune.com/blue-chinoiserie-mahjong-tiles": {
 "in": true,
-"how": "shopify product",
-"price": 350.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "t:nolijune.com/palm-springs-mahjong-tiles": {
 "in": true,
-"how": "shopify product",
-"price": 370.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "t:nolijune.com/the-country-club-set-mahjong-tiles-winning-white": {
 "in": true,
@@ -14043,8 +13907,7 @@
 },
 "t:ohmymahjong.com/loveshackfancy-coquette-mahjong-tiles": {
 "in": true,
-"how": "shopify product",
-"price": 550.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "t:macandmillermahjong.com/ember-fire-mahjong-tile-set-heirloom-collection-fire-fortune-copy": {
 "in": true,
@@ -14308,8 +14171,7 @@
 },
 "t:myfairmahjong.com/cafe-series": {
 "in": true,
-"how": "shopify product",
-"price": 375.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "t:nolijune.com/parisian-mahjong-tile-set": {
 "in": true,
@@ -15119,8 +14981,7 @@
 },
 "t:missmahjong.com/miss-heirloom-american-mahjong-starter-set-with-racks": {
 "in": true,
-"how": "shopify product",
-"price": 425.0
+"how": "unknown (HTTP Error 429: Too Many Requests)"
 },
 "m:mahjongbysi.com/rts-261211-14": {
 "in": false,
@@ -15590,13 +15451,273 @@
 },
 "t:bespokemahjong.com/springtimesafariwhite": {
 "in": false,
-"how": "shopify product (auto add)",
+"how": "shopify product",
 "price": 475.0
 },
 "t:viroramahjong.com/charmille-mahjong-tiles": {
 "in": false,
-"how": "shopify product (auto add)",
+"how": "shopify product",
 "price": 299.0
+},
+"m:macandmillermahjong.com/red-white-blues-collection-mahjong-mat-copy": {
+"in": true,
+"how": "shopify product",
+"price": 79.0
+},
+"m:shop.brewtifully.com/round-mahjong-mat-fringe-pom-pom-everyday--dear-diary-lilac": {
+"in": true,
+"how": "shopify variant",
+"price": 65.0
+},
+"m:shop.brewtifully.com/round-mahjong-mat-fringe-pom-pom-everyday--farmers-market": {
+"in": true,
+"how": "shopify variant",
+"price": 65.0
+},
+"m:shop.brewtifully.com/round-mahjong-mat-fringe-pom-pom-everyday--hope-in-blue": {
+"in": true,
+"how": "shopify variant",
+"price": 65.0
+},
+"m:shop.brewtifully.com/round-mahjong-mat-fringe-pom-pom-everyday--ocean-tide-pool-plum-sunset": {
+"in": true,
+"how": "shopify variant",
+"price": 65.0
+},
+"m:shop.brewtifully.com/round-mahjong-mat-fringe-pom-pom-everyday--ocean-tide-pool-sea-foam-green": {
+"in": true,
+"how": "shopify variant",
+"price": 65.0
+},
+"m:shop.brewtifully.com/round-mahjong-mat-fringe-pom-pom-everyday--octopus-pastel": {
+"in": true,
+"how": "shopify variant",
+"price": 65.0
+},
+"m:shop.brewtifully.com/round-mahjong-mat-fringe-pom-pom-everyday--octopus-red-on-teal": {
+"in": true,
+"how": "shopify variant",
+"price": 65.0
+},
+"m:shop.brewtifully.com/round-mahjong-mat-fringe-pom-pom-everyday--stitched-heron-navy": {
+"in": true,
+"how": "shopify variant",
+"price": 65.0
+},
+"m:shop.brewtifully.com/round-mahjong-mat-fringe-pom-pom-everyday--watercolor-heaven-and-earth": {
+"in": true,
+"how": "shopify variant",
+"price": 65.0
+},
+"m:shop.brewtifully.com/round-mahjong-mat-fringe-pom-pom-everyday--yellow-secret-garden": {
+"in": true,
+"how": "shopify variant",
+"price": 65.0
+},
+"m:shop.brewtifully.com/round-mahjong-mat-fringe-pom-pom-holiday-seasonal--around-christmas-black": {
+"in": true,
+"how": "shopify variant",
+"price": 65.0
+},
+"m:shop.brewtifully.com/round-mahjong-mat-fringe-pom-pom-holiday-seasonal--around-christmas-burgundy": {
+"in": true,
+"how": "shopify variant",
+"price": 65.0
+},
+"m:shop.brewtifully.com/round-mahjong-mat-fringe-pom-pom-holiday-seasonal--around-christmas-grey": {
+"in": true,
+"how": "shopify variant",
+"price": 65.0
+},
+"m:shop.brewtifully.com/round-mahjong-mat-fringe-pom-pom-holiday-seasonal--around-christmas-pink": {
+"in": true,
+"how": "shopify variant",
+"price": 65.0
+},
+"m:shop.brewtifully.com/round-mahjong-mat-fringe-pom-pom-holiday-seasonal--around-christmas-teal": {
+"in": true,
+"how": "shopify variant",
+"price": 65.0
+},
+"m:shop.brewtifully.com/round-mahjong-mat-fringe-pom-pom-holiday-seasonal--patriotic-2026": {
+"in": true,
+"how": "shopify variant",
+"price": 65.0
+},
+"m:shop.brewtifully.com/round-mahjong-mat-fringe-pom-pom-holiday-seasonal--purple-pumpkin-hex": {
+"in": true,
+"how": "shopify variant",
+"price": 65.0
+},
+"m:shop.brewtifully.com/round-mahjong-mat-fringe-pom-pom-holiday-seasonal--spooky-dessert": {
+"in": true,
+"how": "shopify variant",
+"price": 65.0
+},
+"m:shop.brewtifully.com/round-mahjong-mat-fringe-pom-pom-holiday-seasonal--summer-flamingo-green": {
+"in": true,
+"how": "shopify variant",
+"price": 65.0
+},
+"m:shop.brewtifully.com/round-mahjong-mat-fringe-pom-pom-holiday-seasonal--summer-flamingo-pink": {
+"in": true,
+"how": "shopify variant",
+"price": 65.0
+},
+"m:shop.brewtifully.com/round-mahjong-mat-fringe-pom-pom-holiday-seasonal--summer-navy": {
+"in": true,
+"how": "shopify variant",
+"price": 65.0
+},
+"m:shop.brewtifully.com/round-mahjong-mat-fringe-pom-pom-holiday-seasonal--summer-red": {
+"in": true,
+"how": "shopify variant",
+"price": 65.0
+},
+"m:shop.brewtifully.com/round-mahjong-mat-fringe-pom-pom-holiday-seasonal--winter-s-warmth": {
+"in": true,
+"how": "shopify variant",
+"price": 65.0
+},
+"m:shop.brewtifully.com/round-mahjong-mat-fringe-pom-pom-spring-dynasty-mid-mod-more--dynasty-black": {
+"in": true,
+"how": "shopify variant",
+"price": 65.0
+},
+"m:shop.brewtifully.com/round-mahjong-mat-fringe-pom-pom-spring-dynasty-mid-mod-more--dynasty-teal": {
+"in": true,
+"how": "shopify variant",
+"price": 65.0
+},
+"m:shop.brewtifully.com/round-mahjong-mat-fringe-pom-pom-spring-dynasty-mid-mod-more--mid-mod-red-and-blue-center": {
+"in": true,
+"how": "shopify variant",
+"price": 65.0
+},
+"m:shop.brewtifully.com/round-mahjong-mat-fringe-pom-pom-spring-dynasty-mid-mod-more--mid-mod-yellow-and-blue-center": {
+"in": true,
+"how": "shopify variant",
+"price": 65.0
+},
+"m:shop.brewtifully.com/round-mahjong-mat-fringe-pom-pom-spring-dynasty-mid-mod-more--neon-summer-nights-green": {
+"in": true,
+"how": "shopify variant",
+"price": 65.0
+},
+"m:shop.brewtifully.com/round-mahjong-mat-fringe-pom-pom-spring-dynasty-mid-mod-more--neon-summer-nights-plum": {
+"in": true,
+"how": "shopify variant",
+"price": 65.0
+},
+"m:shop.brewtifully.com/round-mahjong-mat-fringe-pom-pom-spring-dynasty-mid-mod-more--spring-green-no-directions": {
+"in": true,
+"how": "shopify variant",
+"price": 65.0
+},
+"t:bespokemahjong.com/bespoke-x-grateful-dead-xl-mega-tiles-cosmic-white": {
+"in": true,
+"how": "shopify product",
+"price": 395.0
+},
+"t:bespokemahjong.com/bespoke-x-grateful-dead-xl-mega-tiles-dancing-bears-light-pink": {
+"in": true,
+"how": "shopify product",
+"price": 395.0
+},
+"t:bespokemahjong.com/coming-soon-springtime-safari-safari-glow": {
+"in": true,
+"how": "shopify product",
+"price": 495.0
+},
+"t:missmahjong.com/cowgirl-mahjong-tile-set": {
+"in": true,
+"how": "shopify product",
+"price": 425.0
+},
+"t:shop.brewtifully.com/4-layer-american-mahjong-tiles-set-bold-floral": {
+"in": true,
+"how": "shopify product",
+"price": 350.0
+},
+"t:shop.brewtifully.com/4-layer-american-mahjong-tiles-set-folk-art-floral": {
+"in": true,
+"how": "shopify product",
+"price": 350.0
+},
+"t:shop.brewtifully.com/4layer-american-mahjong-tiles-set-painted-bunny": {
+"in": true,
+"how": "shopify product",
+"price": 350.0
+},
+"t:shop.brewtifully.com/american-mahjong-tiles-nene-traditional-multiple-colorways--brown": {
+"in": true,
+"how": "shopify variant",
+"price": 350.0
+},
+"t:shop.brewtifully.com/american-mahjong-tiles-nene-traditional-multiple-colorways--green": {
+"in": true,
+"how": "shopify variant",
+"price": 350.0
+},
+"t:shop.brewtifully.com/american-mahjong-tiles-nene-traditional-multiple-colorways--rust": {
+"in": true,
+"how": "shopify variant",
+"price": 350.0
+},
+"t:shop.brewtifully.com/american-mahjong-tiles-traditional-porcelain-style-rise-and-shine-resort-faces-multiple-colorways": {
+"in": true,
+"how": "shopify product",
+"price": 350.0
+},
+"t:shop.brewtifully.com/apresski-winter-american-mahjong-tiles-with-skiers": {
+"in": true,
+"how": "shopify product",
+"price": 350.0
+},
+"t:shop.brewtifully.com/mahjong-tiles-set-floral-garden-style-single-layer-bright-blue": {
+"in": true,
+"how": "shopify product",
+"price": 350.0
+},
+"t:shop.brewtifully.com/mahjong-tiles-set-floral-garden-style-single-layer-green": {
+"in": true,
+"how": "shopify product",
+"price": 350.0
+},
+"t:shop.brewtifully.com/mahjong-tiles-set-floral-garden-style-single-layer-lilac": {
+"in": true,
+"how": "shopify product",
+"price": 350.0
+},
+"t:shop.brewtifully.com/mahjong-tiles-set-floral-garden-style-single-layer-yellow": {
+"in": true,
+"how": "shopify product",
+"price": 350.0
+},
+"t:shop.brewtifully.com/modern-folk-american-mahjong-tiles-4layer-acrylic-in-multiple-designs--blue-and-green": {
+"in": true,
+"how": "shopify variant",
+"price": 350.0
+},
+"t:shop.brewtifully.com/modern-folk-american-mahjong-tiles-4layer-acrylic-in-multiple-designs--pink-and-green": {
+"in": true,
+"how": "shopify variant",
+"price": 350.0
+},
+"t:bloomjong.com/american-mahjong-set-a-morning-in-giverny-78308": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 480.0
+},
+"t:bloomjong.com/amercican-mahjong-set-collection-farmers-00599": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 407.0
+},
+"t:ymimports.com/hb-cb005-c": {
+"in": false,
+"how": "shopify product (auto add)",
+"price": 329.98
 }
 }
 }
