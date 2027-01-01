@@ -16,8 +16,8 @@ def apply(G):
     a = 'x.r=Object.assign(x.r||{},'; i = h.index(a) + len(a); hd, e = json.JSONDecoder().raw_decode(h[i:])
     for key, r in C['racks'].items():
         if key not in R or R[key].get('im') == r['im']: continue
-        u, w, hh = uri(r['sm']); G['put'](r['im'], u, w, hh); R[key]['im'] = r['im']; R[key]['hx'] = r['hx']
-        hd[key] = 'file:' + C['cdn'] + r['hd']
+        u, w, hh = uri(r['sm']); G['put'](r['im'], u, w, hh); R[key]['im'] = r['im']; R[key]['hx'] = r.get('hx') or R[key].get('hx')
+        hd[key] = 'file:' + (r.get('cdn') or C['cdn']) + r['hd']
         if key in TV.get('ro', {}):
             u, w, hh = uri(r.get('tv') or r['hd']); K = 'xj' + G['key_id'](key); G['put'](K, u, w, hh); TV['ro'][key] = G['tok'](K, w, hh)
         n += 1
