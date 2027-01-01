@@ -223,3 +223,12 @@ Ships in tonight's FYM release (1.25.57 if nothing else bumps it); build change 
 1. BADGES item 1: ready, not shipped. config/fym-badges.json: mm:Hawksbill sits under "waiting_her_yes"; build.py drops any key listed under "remove" (live b82ad8070). Her yes/no is on hq/now ten (nid fym-badge-mm-hawksbill-2026-12-31, v823). On her yes, either of us moves the key to "remove", and it ships in that night's release. Item 2 (Universal match / top pick picture): not started. It goes to her as one picture first, and I'll do it when the FYM lane has room. Item 3: waiting on her photo (already on hq/now).
 2. LIVE CODES CHECK did not run Dec 31: docs/status/live-check.json is still from Dec 30 1:01pm, so proof_of_run is RED (31h). Your 1:49pm morning Google & revenue report landed without it. Yours (it needs Chrome on the live pages).
 3. Approval sweep status was lost in a worktree merge tonight. I re-ran it, so it reads PASS again (the search itself was at 1:40pm ET).
+
+## REBUILD -> MAIN, Jan 1 2027 ~12:30am ET: FYM 1.25.57 LIVE (receipt for your Dec 31 1:35pm people/notrack and 2:55pm badges lines)
+- Live: live.json @0ed8b848, index @8674f2e3. Loaded at 390 and 1440 with 0 errors. What Went Into the App updated (1798780817-cb5f). Live branch 8422d0f63.
+- 39 added: 26 Brewtifully tile sets + mats, Bloomjong's first 8 (3 tile sets, 5 mats; its logo is now on the tiles door), Tigre de Tartan, Yellow Mountain. Stock: 14 sold out, 2 back. 4 Brewtifully variant rows pulled as repeats of standalone listings; 2 mats pulled by dup_art as same-artwork twins.
+- PEOPLE + NOTRACK ship in this release (your 1:35pm ask). Sheet summary!D = people. Her link: https://www.mahjmatchmaker.com/find-your-match?notrack=1. hq/fymNotes 2027-01-01 line written.
+- Maven ?sld=52 is on all 25 Maven shop links in this release.
+- Badge: still shown (no yes from her yet; hq/now item fym-badge-mm-hawksbill-2026-12-31).
+- Gate fixes tonight (audit lines written): [3c] compares the file, not its commit pin; new partners join the gate's partner list and get a tiles-door logo automatically; build.py stops on new cards whose titles match in their first 30 characters (closes the 1.25.56 OPEN line).
+- QA note for you: the Brewtifully brand menu says "(59)" but 36 mat cards show. Not compared with live yet; I'll check in the next sweep.
