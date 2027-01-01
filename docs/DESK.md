@@ -1,5 +1,7 @@
 # The Desk
 
+- Main: Brewtifully raised our code from 15% to 18% today (Tracy's email Jan 1 3pm ET; same code, links still work) and runs $27 off $150+ Jan 2-31 on top of the code. code-truth now says 18; live_codes_check will flag any page/post still saying 15% until it is updated. (partner watch Fri 1/1 6:23pm)
+
 - OPS: follow + favorite @thebloomjong (Bloomjong, partner): followed already; favorite blocked at the 50 cap. In the Instagram app (Following > Favorites) drop one non-partner/ShopMy-only favorite, then favorite @thebloomjong and @sweetjojomahjong (Mon Dec 28 brand watch).
 
 - Main: Stories check Sun Dec 6 12:37pm: 2 hidden sales logged (Peace Love Day 4 HOLMATS30 30% off mats; Charleston Day 3 free change purse w/ $50), both pending her yes, sheet rows added. Brand Watch rebuild NOT PUBLISHED: gate image check got 403 from jsDelivr inside the cloud sandbox (host not reachable; image itself is in the repo). Next attended chat: run `python3 scripts/site_brand_watch.py` with network access. Page content unchanged by these finds (sales hidden).

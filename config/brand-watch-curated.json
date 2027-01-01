@@ -522,6 +522,26 @@
  ],
  "coming_soon": [
   {
+   "partner": true,
+   "urgency": "LATER",
+   "found": "2027-01-01T18:40",
+   "date": "",
+   "day": "",
+   "time": "No date yet",
+   "brand": "Mac + Miller Mahjong",
+   "tag": "tiles",
+   "new": true,
+   "what": "A Midnight Tide colorway of the Red, White, & Blues tile set appeared on their site today. It can't be ordered yet, and there's no price or date. The Shoreline Blue set in the same collection is sold out.",
+   "buy": "https://www.macandmillermahjong.com/collections/all",
+   "url": "https://www.macandmillermahjong.com/products/perfectly-imperfect-red-white-blues-collection-tile-set-midnight-tide-copy",
+   "img": "https://cdn.shopify.com/s/files/1/0957/7991/4038/files/IMG_7527.jpg?v=1798839071",
+   "source": "store listing",
+   "source_kind": "store",
+   "handles": [
+    "perfectly-imperfect-red-white-blues-collection-tile-set-midnight-tide-copy"
+   ]
+  },
+  {
    "date": "",
    "day": "",
    "time": "no date yet",
@@ -9568,6 +9588,27 @@
  ],
  "sales": [
   {
+   "brand": "Brewtifully",
+   "partner": true,
+   "approved": true,
+   "tag": "sale",
+   "bf": false,
+   "what": "New Year deal: from Fri 1/2 through Sun 1/31, orders of $150 or more get $27 off after the code is applied (automatic at checkout, no second code). The MAHJMATCH discount is now 18% (was 15%).",
+   "day": "Fri 1/2",
+   "date": "2027-01-02",
+   "time": "Fri 1/2 - Sun 1/31",
+   "ends": "2027-01-31",
+   "found": "2027-01-01T18:30",
+   "urgency": "NOW",
+   "source": "Brewtifully affiliate email Fri 1/1 3pm ET",
+   "source_kind": "email",
+   "affiliate_terms": "Stacks with our code: the $27 comes off automatically after the code. Code raised from 15% to 18% on 1/1 (Tracy Dawn Brewer email).",
+   "buy": "https://shop.brewtifully.com",
+   "url": "https://shop.brewtifully.com",
+   "img": "https://cdn.shopify.com/s/files/1/0558/4850/1302/files/6455bb73134074ffb28a746885870687.jpg?v=1788043686",
+   "action": "Email-sourced (brand sent to affiliates). code-truth Brewtifully 18 updated Jan 1."
+  },
+  {
    "brand": "Miss Mahjong",
    "partner": true,
    "approved": true,
@@ -11416,7 +11457,7 @@
    "url": "https://themahjonghouse.com/collections/the-classic-collection"
   }
  ],
- "updated": "2027-01-01T13:40",
+ "updated": "2027-01-01T18:41",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
