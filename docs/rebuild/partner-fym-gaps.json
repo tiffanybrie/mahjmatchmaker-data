@@ -5,10 +5,14 @@
    "brand": "Oh My Mahjong",
    "first_seen": "2026-12-12T00:43+00:00",
    "what": "1 tiles in the store, not in FYM",
-   "last_seen": "2027-01-01T14:27+00:00",
+   "last_seen": "2027-01-01T18:28+00:00",
    "owner": "FYM auto release (daily scheduled job, rebuild session builds it)",
    "due": "2026-12-19",
-   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page."
+   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page.",
+   "items": [
+    "Sorbet Mahjong Tiles (www.ohmymahjong.com/products/sorbet-tiles)"
+   ],
+   "closed": "2027-01-01T18:29+00:00"
   },
   "ohmymj:miss-mats": {
    "brand": "Oh My Mahjong",
@@ -24,19 +28,30 @@
    "brand": "Miss Mahjong",
    "first_seen": "2026-12-12T00:43+00:00",
    "what": "1 tiles in the store, not in FYM",
-   "last_seen": "2027-01-01T14:27+00:00",
+   "last_seen": "2027-01-01T18:30+00:00",
    "owner": "FYM auto release (daily scheduled job, rebuild session builds it)",
    "due": "2026-12-19",
-   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page."
+   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page.",
+   "items": [
+    "Miss Classic: Mahjong Tile Set - Jade (missmahjong.com/products/miss-classic-mahjong-tile-set-jade)"
+   ]
   },
   "myfairmj:miss-tiles": {
    "brand": "My Fair Mahjong",
    "first_seen": "2026-12-12T00:43+00:00",
    "what": "6 tiles in the store, not in FYM",
-   "last_seen": "2027-01-01T14:27+00:00",
+   "last_seen": "2027-01-01T18:30+00:00",
    "owner": "FYM auto release (daily scheduled job, rebuild session builds it)",
    "due": "2026-12-19",
-   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page."
+   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page.",
+   "items": [
+    "CRYSTAL CONFETTI  |  Citrus Green  |  Mahjong with a Sprinkle of Color and Joy (myfairmahjong.com/products/crystal-confetti-lemon-lime)",
+    "CRYSTAL CONFETTI  |  Purple  |  Mahjong with a Sprinkle of Color and Joy (myfairmahjong.com/products/crystal-confetti-purple)",
+    "CRYSTAL CONFETTI  |  Sorbet Pink  |  Mahjong with a Sprinkle of Color and Joy (myfairmahjong.com/products/confetti-sorbet-pink)",
+    "CRYSTAL PRISM  |  Pink  |  Mahjong with Bold Angles and Vibrant Vibes (myfairmahjong.com/products/crystal-prism-pink)",
+    "THE PLAY SERIES  |  GRAND  |  Mahjong with Something to Say  |  Cotton Candy Pink (myfairmahjong.com/products/the-play-series-grand-cotton-candy-pink)",
+    "THE TEXAS SERIES | Mahjong with Lone Star Flair  |  Rodeo Pink Tile (myfairmahjong.com/products/texas)"
+   ]
   },
   "myfairmj:miss-mats": {
    "brand": "My Fair Mahjong",
@@ -52,46 +67,73 @@
    "brand": "My Fair Mahjong",
    "first_seen": "2026-12-12T00:43+00:00",
    "what": "1 racks in the store, not in FYM",
-   "last_seen": "2027-01-01T14:27+00:00",
+   "last_seen": "2027-01-01T18:28+00:00",
    "owner": "FYM auto release (daily scheduled job, rebuild session builds it)",
    "due": "2026-12-19",
-   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page."
+   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page.",
+   "items": [
+    "MAHJONG RACKS  |  Wooden  |  4 Racks + 4 Magnetic Pushers (myfairmahjong.com/products/wooden-racks)"
+   ],
+   "closed": "2027-01-01T18:29+00:00"
   },
   "bambirdboutique:miss-tiles": {
    "brand": "Bam Bird Boutique",
    "first_seen": "2026-12-12T00:43+00:00",
    "what": "1 tiles in the store, not in FYM",
-   "last_seen": "2027-01-01T14:27+00:00",
+   "last_seen": "2027-01-01T18:28+00:00",
    "owner": "FYM auto release (daily scheduled job, rebuild session builds it)",
    "due": "2026-12-19",
-   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page."
+   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page.",
+   "items": [
+    "East Meets West Mahjong Tile Set (www.bambirdboutique.com/products/east-meets-west-tile-set)"
+   ],
+   "closed": "2027-01-01T18:29+00:00"
   },
   "bambirdboutique:miss-mats": {
    "brand": "Bam Bird Boutique",
    "first_seen": "2026-12-12T00:43+00:00",
-   "what": "7 mats in the store, not in FYM",
-   "last_seen": "2027-01-01T14:27+00:00",
+   "what": "1 mats in the store, not in FYM",
+   "last_seen": "2027-01-01T18:30+00:00",
    "owner": "FYM auto release (daily scheduled job, rebuild session builds it)",
    "due": "2026-12-19",
-   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page."
+   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page.",
+   "items": [
+    "Game Mat Band (www.bambirdboutique.com/products/game-mat-band)"
+   ]
   },
   "bambirdboutique:miss-racks": {
    "brand": "Bam Bird Boutique",
    "first_seen": "2026-12-12T00:43+00:00",
    "what": "1 racks in the store, not in FYM",
-   "last_seen": "2027-01-01T14:27+00:00",
+   "last_seen": "2027-01-01T18:30+00:00",
    "owner": "FYM auto release (daily scheduled job, rebuild session builds it)",
    "due": "2026-12-19",
-   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page."
+   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page.",
+   "items": [
+    "Lucite Pusher (does not include racks) (www.bambirdboutique.com/products/lucite-pusher)"
+   ]
   },
   "bespokemj:miss-tiles": {
    "brand": "Bespoke Mahjong",
    "first_seen": "2026-12-12T00:43+00:00",
    "what": "11 tiles in the store, not in FYM",
-   "last_seen": "2027-01-01T14:27+00:00",
+   "last_seen": "2027-01-01T18:30+00:00",
    "owner": "FYM auto release (daily scheduled job, rebuild session builds it)",
    "due": "2026-12-19",
-   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page."
+   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page.",
+   "items": [
+    "LUCKY CHARMS - ASPEN GLOW (www.bespokemahjong.com/products/aspenglow)",
+    "LUCKY CHARMS - HAMPTONS PEARL BLUE (www.bespokemahjong.com/products/lucky-charms-hamptonsbluepearl)",
+    "Lucky Charms Mega Tiles (www.bespokemahjong.com/products/lucky-charms-mega-tiles)",
+    "Pop Diva Mega Tiles (www.bespokemahjong.com/products/pop-diva-mega-tiles)",
+    "SPECIAL ORDER - BESPOKE x COREY PAIGE ELECTRIC LOVE (www.bespokemahjong.com/products/corey-paige-electric-love)",
+    "SPECIAL ORDER - BESPOKE x COREY PAIGE GRAFFITI STREET STYLE (www.bespokemahjong.com/products/special-order-bespoke-x-corey-paige-graffiti-street-style)",
+    "SPECIAL ORDER - THE PALM BEACH TABLE - GRATEFUL DEAD x BESPOKE MAHJONG - PINK DANCING BEARS (www.bespokemahjong.com/products/special-order-the-palm-beach-table-bespoke-x-grateful-dead-pink-dancing-bears-copy-copy)",
+    "SPECIAL ORDER - THE PALM BEACH TABLE - GRATEFUL DEAD x BESPOKE MAHJONG - TIE DYE DANCING BEARS (www.bespokemahjong.com/products/special-order-the-palm-beach-table-bespoke-x-grateful-dead-tie-dye-dancing-bears-copy)",
+    "SPECIAL ORDER - THE PALM BEACH TABLE - GRATEFUL DEAD x BESPOKE MAHJONG - TIE DYE DREAM (www.bespokemahjong.com/products/special-order-the-palm-beach-table-bespoke-x-grateful-dead-tie-dye-dream)",
+    "SPECIAL ORDER - THE PALM BEACH TABLE - GRATEFUL DEAD x BESPOKE MAHJONG - WE ARE EVERYWHERE (www.bespokemahjong.com/products/special-order-the-palm-beach-table-bespoke-x-grateful-dead-we-are-everywhere)",
+    "SPECIAL ORDER - THE PALM BEACH TABLE - GRATEFUL DEAD x BESPOKE MAHJONG - WE ARE EVERYWHERE SKULL (www.bespokemahjong.com/products/special-order-the-palm-beach-table-bespoke-x-grateful-dead-we-are-everywhere-skull)"
+   ]
   },
   "bespokemj:miss-mats": {
    "brand": "Bespoke Mahjong",
@@ -107,10 +149,20 @@
    "brand": "Peace Love Mahjong",
    "first_seen": "2026-12-12T00:43+00:00",
    "what": "7 mats in the store, not in FYM",
-   "last_seen": "2027-01-01T14:27+00:00",
+   "last_seen": "2027-01-01T18:28+00:00",
    "owner": "FYM auto release (daily scheduled job, rebuild session builds it)",
    "due": "2026-12-19",
-   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page."
+   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page.",
+   "items": [
+    "Mahjong Mats - Borders (peacelovemahjong.com/products/mahjong-mats-solid-borders)",
+    "Mahjong Mats - Flowers (peacelovemahjong.com/products/mahjong-mats-flowers)",
+    "Mahjong Mats - Hanukkah (peacelovemahjong.com/products/mahjong-mats-hanukkah)",
+    "Mahjong Mats - Holiday (peacelovemahjong.com/products/mahjong-mats-holiday)",
+    "Mahjong Mats - Hot Tips (peacelovemahjong.com/products/mahjong-mats-hot-tips)",
+    "Mahjong Mats - Patterns & Icons (peacelovemahjong.com/products/mahjong-mats-patterns)",
+    "Mahjong Mats - Plaid & Stripes (peacelovemahjong.com/products/mahjong-mats-plaid-striped)"
+   ],
+   "closed": "2027-01-01T18:29+00:00"
   },
   "peacelovemj:miss-racks": {
    "brand": "Peace Love Mahjong",
@@ -126,28 +178,46 @@
    "brand": "Charleston Mahjong Club",
    "first_seen": "2026-12-12T00:43+00:00",
    "what": "1 mats in the store, not in FYM",
-   "last_seen": "2027-01-01T14:27+00:00",
+   "last_seen": "2027-01-01T18:30+00:00",
    "owner": "FYM auto release (daily scheduled job, rebuild session builds it)",
    "due": "2026-12-19",
-   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page."
+   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page.",
+   "items": [
+    "Reversible Vegan Leather Game Mat (www.charlestonmahjongclub.com/products/vegan-leather-reversible-game-mat)"
+   ]
   },
   "brittmills:miss-mats": {
    "brand": "Britt Mills",
    "first_seen": "2026-12-12T00:43+00:00",
    "what": "2 mats in the store, not in FYM",
-   "last_seen": "2027-01-01T14:27+00:00",
+   "last_seen": "2027-01-01T18:30+00:00",
    "owner": "FYM auto release (daily scheduled job, rebuild session builds it)",
    "due": "2026-12-19",
-   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page."
+   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page.",
+   "items": [
+    "Meet me at the Mahjong Table Mahjong Magnet (brittmillsdesign.com/products/meet-me-at-the-mahjong-table-mahjong-magnet)",
+    "Willow Pet Food Mat (brittmillsdesign.com/products/willow-pet-food-mat)"
+   ]
   },
   "amandatoppe:miss-mats": {
    "brand": "Amanda Toppe",
    "first_seen": "2026-12-12T00:43+00:00",
    "what": "9 mats in the store, not in FYM",
-   "last_seen": "2027-01-01T14:27+00:00",
+   "last_seen": "2027-01-01T18:30+00:00",
    "owner": "FYM auto release (daily scheduled job, rebuild session builds it)",
    "due": "2026-12-19",
-   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page."
+   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page.",
+   "items": [
+    "Blue Willow Mahjong Mat (amandatoppeart.com/products/blue-willow)",
+    "City Queen Mahjong Mat (amandatoppeart.com/products/city-queen-mahjong-mat)",
+    "Hydrangea Bliss Mahjong Mat (amandatoppeart.com/products/hydrangea-bliss-mahjong-mat)",
+    "Limelight Mahjong Mat (amandatoppeart.com/products/limelight)",
+    "Petalwood Mahjong Mat (amandatoppeart.com/products/petalwood-mahjong-mat)",
+    "Pink Orchids Mahjong Mat (amandatoppeart.com/products/pink-orchids-mahjong-mat)",
+    "Pink Winds Mahjong Mat (amandatoppeart.com/products/pink-winds-mahjong-mat)",
+    "Serenity Mahjong Mat (amandatoppeart.com/products/serenity-mahjong-mat)",
+    "Sparrow's Nest Mahjong Mat (amandatoppeart.com/products/sparrows-nest-mahjong-mat)"
+   ]
   },
   "middleandmainmj:miss-racks": {
    "brand": "Middle & Main Mahjong",
@@ -163,19 +233,30 @@
    "brand": "Mahj Mood",
    "first_seen": "2026-12-12T00:43+00:00",
    "what": "5 racks in the store, not in FYM",
-   "last_seen": "2027-01-01T14:27+00:00",
+   "last_seen": "2027-01-01T18:30+00:00",
    "owner": "FYM auto release (daily scheduled job, rebuild session builds it)",
    "due": "2026-12-19",
-   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page."
+   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page.",
+   "items": [
+    "Mint Acrylic Scalloped Pusher Add Ons (4) (mahjmood.com/products/mint-acrylic-scalloped-pusher-add-ons-4)",
+    "Pearl Acrylic Pusher Add Ons (4) (mahjmood.com/products/pearl-acrylic-pusher-add-ons-4)",
+    "Pink Acrylic Scalloped Pusher Add Ons (4) (mahjmood.com/products/pink-acrylic-scalloped-pusher-add-ons)",
+    "Tortoise Acrylic Scalloped Pusher Add Ons (4) (mahjmood.com/products/tortoise-acrylic-scalloped-pusher-add-ons)",
+    "White Acrylic Scalloped PUSHER Add Ons (mahjmood.com/products/white-acrylic-scalloped-pusher-add-ons)"
+   ]
   },
   "mahjsquad:miss-tiles": {
    "brand": "Mahj Squad",
    "first_seen": "2026-12-12T00:43+00:00",
    "what": "1 tiles in the store, not in FYM",
-   "last_seen": "2027-01-01T14:27+00:00",
+   "last_seen": "2027-01-01T18:28+00:00",
    "owner": "FYM auto release (daily scheduled job, rebuild session builds it)",
    "due": "2026-12-19",
-   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page."
+   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page.",
+   "items": [
+    "Parisian Mahjong Tile Set (mahjsquadshop.com/products/parisian-tile-set-preorder)"
+   ],
+   "closed": "2027-01-01T18:29+00:00"
   },
   "mahjsquad:miss-mats": {
    "brand": "Mahj Squad",
@@ -191,55 +272,163 @@
    "brand": "Mahj Squad",
    "first_seen": "2026-12-12T00:43+00:00",
    "what": "1 racks in the store, not in FYM",
-   "last_seen": "2027-01-01T14:27+00:00",
+   "last_seen": "2027-01-01T18:30+00:00",
    "owner": "FYM auto release (daily scheduled job, rebuild session builds it)",
    "due": "2026-12-19",
-   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page."
+   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page.",
+   "items": [
+    "Luxury Vegan Leather Mahjong Rack Carrier | Presale (mahjsquadshop.com/products/vegan-leather-mahjong-rack-carrier)"
+   ]
   },
   "birdandbamboo:miss-racks": {
    "brand": "Bird & Bamboo",
    "first_seen": "2026-12-12T00:43+00:00",
    "what": "2 racks in the store, not in FYM",
-   "last_seen": "2027-01-01T14:27+00:00",
+   "last_seen": "2027-01-01T18:30+00:00",
    "owner": "FYM auto release (daily scheduled job, rebuild session builds it)",
    "due": "2026-12-19",
-   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page."
+   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page.",
+   "items": [
+    "Set of 4 Scalloped Magnetic Pushers *Add-ON* (birdandbamboo.com/products/set-of-4-scalloped-magnetic-pushers-add-on)",
+    "Set of 4 Standard Magnetic Pushers *Add-ON* (birdandbamboo.com/products/set-of-4-standard-magnetic-pushers-add-on)"
+   ]
   },
   "letsmahjon:miss-mats": {
    "brand": "Let's Mahj On",
    "first_seen": "2026-12-12T00:43+00:00",
    "what": "5 mats in the store, not in FYM",
-   "last_seen": "2027-01-01T14:27+00:00",
+   "last_seen": "2027-01-01T18:28+00:00",
    "owner": "FYM auto release (daily scheduled job, rebuild session builds it)",
    "due": "2026-12-19",
-   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page."
+   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page.",
+   "items": [
+    "LMO Floral Border Mats-Clearance (www.letsmahj-on.com/products/lmo-floral-border-mat)",
+    "Let's Be Refined! Mahjong Mats (www.letsmahj-on.com/products/lets-be-refined-mahjong-mats)",
+    "Signature Dragon Mats-Clearance (www.letsmahj-on.com/products/signature-dragon-mat)",
+    "Signature Logo Mats (www.letsmahj-on.com/products/signature-logo-mats)",
+    "Signature Logo Mats-Clearance (www.letsmahj-on.com/products/signature-logo-mat)"
+   ],
+   "closed": "2027-01-01T18:29+00:00"
   },
   "splashoflor:miss-mats": {
    "brand": "Splash of Color",
    "first_seen": "2026-12-12T00:43+00:00",
-   "what": "513 mats in the store, not in FYM",
-   "last_seen": "2027-01-01T14:27+00:00",
+   "what": "484 mats in the store, not in FYM",
+   "last_seen": "2027-01-01T18:30+00:00",
    "owner": "FYM auto release (daily scheduled job, rebuild session builds it)",
    "due": "2026-12-19",
-   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page."
+   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page.",
+   "items": [
+    "Alice In Wonderland Fairytale Mahjong Mat (splashofcolorco.com/products/alice-in-wonderland-fairytale-mahjong-mat)",
+    "All American Pie USA Patriotic Scalloped Mahjong (splashofcolorco.com/products/all-american-pie-usa-patriotic-scalloped-mahjong)",
+    "All I Want For Christmas Is Mahjong,Mahjong Mat Sleek Surface (splashofcolorco.com/products/all-i-want-for-christmas-is-mahjong-mahjong-mat-sleek-surface)",
+    "Amalfi Turtles Round Mahjong Mat (splashofcolorco.com/products/amalfi-turtles-round-mahjong-mat)",
+    "America The Beautiful 1776–2026 Mahjong Mat (splashofcolorco.com/products/america-the-beautiful-1776-2026-mahjong-mat)",
+    "American Pie USA Patriotic Mahjong Mat (splashofcolorco.com/products/american-pie-usa-patriotic-mahjong-mat)",
+    "April Showers Asian Geisha Cherry Blossoms Vintage Inspired Mahjong Mat (splashofcolorco.com/products/april-showers-asian-geisha-cherry-blossoms-vintage-inspired-mahjong-mat)",
+    "Art Deco Citrus Palm Springs Playfield Mahjong Mat (splashofcolorco.com/products/art-deco-citrus-palm-springs-playfield-mahjong-mat)",
+    "Art Deco Dayz Mahjong Mat Sleek Surface (splashofcolorco.com/products/art-deco-dayz-mahjong-mat-sleek-surface)",
+    "Art Deco Floral Bouquet Mahjong Mat (splashofcolorco.com/products/art-deco-floral-bouquet-mahjong-mat)",
+    "Art Deco Floral Nouveau Design Mahjong Mat (splashofcolorco.com/products/art-deco-floral-nouveau-design-mahjong-mat)",
+    "Art Deco Gilded Golden, Blue Speakeasy Collection Mahjong Mat (splashofcolorco.com/products/art-deco-gilded-golden-blue-speakeasy-collection-mahjong-mat)",
+    "Art Deco Gold Leaf Mahjong Mat (splashofcolorco.com/products/art-deco-gold-leaf-mahjong-mat)",
+    "Art Deco Golden Gilded Brocade Mahjong Mat (splashofcolorco.com/products/art-deco-golden-gilded-brocade-mahjong-mat)",
+    "Art Deco Green Speak Easy Modern Mahjong Mat 33\"x33\" (splashofcolorco.com/products/art-deco-green-speak-easy-modern-mahjong-mat-33x33)",
+    "Art Deco Hollywood Regency Mahjong Mat (splashofcolorco.com/products/art-deco-hollywood-regency-mahjong-mat)",
+    "Art Deco Mahjong Mat Speakeasy Collection (splashofcolorco.com/products/art-deco-mahjong-mat-speakeasy-collection)",
+    "Art Deco Old World Florida Flamingo Row Mahjong Mat (splashofcolorco.com/products/art-deco-old-world-florida-flamingo-row-mahjong-mat)",
+    "Art Deco Speakeasy Cocktail Mahjong Mat (splashofcolorco.com/products/art-deco-speakeasy-cocktail-mahjong-mat)",
+    "Aruba Oceanic Scalloped Mahjong Mat (splashofcolorco.com/products/aruba-oceanic-scalloped-mahjong-mat)",
+    "Asian Blue Chinoiserie Mahjong in the Moon Garden Mahjong Mat (splashofcolorco.com/products/asian-blue-chinoiserie-mahjong-in-the-moon-garden-mahjong-mat)",
+    "Asian Cherry Blossom Round Mahjong Mat (splashofcolorco.com/products/asian-cherry-blossom-round-mahjong-mat)",
+    "Asian Chinese Lanterns Mahjong Mat (splashofcolorco.com/products/asian-chinese-lanterns-mahjong-mat)",
+    "Asian Chinoiserie Dragon Embroidery Mahjong Mat, Faux Needle Point Mahj Mat (splashofcolorco.com/products/asian-chinoiserie-dragon-embroidery-mahjong-mat-faux-needle-point-mahj-mat)",
+    "Asian Chinoiserie Gardens, Pagoda, Lantern Lavender And Blue Mahjong Mat (splashofcolorco.com/products/asian-chinoiserie-gardens-pagoda-lantern-lavender-and-blue-mahjong-mat)",
+    "Asian Chinoiserie Ginger Jar Round Mahjong Mat (splashofcolorco.com/products/asian-chinoiserie-ginger-jar-round-mahjong-mat)",
+    "Asian Chinoiserie Pagoda Black, Red Green Mahjong Mat (splashofcolorco.com/products/asian-chinoiserie-pagoda-black-red-green-mahjong-mat)",
+    "Asian Chinoiserie Tobacco Leaf Mahjong Mat (splashofcolorco.com/products/asian-chinoiserie-tobacco-leaf-mahjong-mat)",
+    "Asian Chinoiserie Tobacco Leaf Scalloped Mahjong Mat (splashofcolorco.com/products/asian-chinoiserie-tobacco-leaf-scalloped-mahjong-mat)",
+    "Asian Chinoiserie Tobacco Leaf Vibrant Floral Mahjong Mat (splashofcolorco.com/products/asian-chinoiserie-tobacco-leaf-vibrant-floral-mahjong-mat)",
+    "Asian Chinoiserie Tropical Pastel Scalloped Mahjong Mat (splashofcolorco.com/products/scalloped-mahjong-mat-31-5x31-5-ship-folded-2)",
+    "Asian Floral Geisha Girl Mahjong Mat 33\"x33 (splashofcolorco.com/products/asian-floral-geisha-girl-mahjong-mat-33x33)",
+    "Asian Inspired Cherry Blossom Mahjong Elegant Floral Table Runner (splashofcolorco.com/products/asian-inspired-cherry-blossom-mahjong-elegant-floral-table-runner)",
+    "Asian Pagoda Gardens Chinoiserie Mahjong Mat (splashofcolorco.com/products/asian-pagoda-gardens-chinoiserie-mahjong-mat)",
+    "BVI British Virgin Islands Tropical Mahjong Mat (splashofcolorco.com/products/bvi-british-virgin-islands-tropical-mahjong-mat)",
+    "Baby Blue Floral Hydrangea Mahjong Mat (splashofcolorco.com/products/baby-blue-floral-hydrangea-mahjong-mat)",
+    "Baby Blue Floral Hydrangea Mahjong Mat 33\"x33\" (splashofcolorco.com/products/baby-blue-floral-hydrangea-mahjong-mat-33x33)",
+    "Bejeweled Boho Watercolor Round Mahjong Mat (splashofcolorco.com/products/round-mahjong-mat)",
+    "Bejeweled Watercolor, Fuchsia, Orange And Gold Flecked Mahjong Mat (splashofcolorco.com/products/bejeweled-watercolor-fuchsia-orange-and-gold-flecked-mahjong-mat)",
+    "Bel Mar Heritage Florida Nostalgia Mahjong Mat (splashofcolorco.com/products/bel-mar-heritage-florida-nostalgia-mahjong-mat)"
+   ]
   },
   "splashoflor:miss-racks": {
    "brand": "Splash of Color",
    "first_seen": "2026-12-12T00:43+00:00",
    "what": "42 racks in the store, not in FYM",
-   "last_seen": "2027-01-01T14:27+00:00",
+   "last_seen": "2027-01-01T18:30+00:00",
    "owner": "FYM auto release (daily scheduled job, rebuild session builds it)",
    "due": "2026-12-19",
-   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page."
+   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page.",
+   "items": [
+    "Aqua Tidal Wave Extended Mahjong Rack Set of 4  Scalloped Magnetic Tile Pusher 20' (splashofcolorco.com/products/aqua-tidal-wave-extended-mahjong-rack-set-of-4-scalloped-magnetic-tile-pusher-20)",
+    "Art Deco Blue Extended Mahjong Rack Set of 4  Scalloped Magnetic Tile Pusher 20' (splashofcolorco.com/products/art-deco-blue-extended-mahjong-rack-set-of-4-scalloped-magnetic-tile-pusher-20)",
+    "Art Deco Dayz Extended Mahjong Rack Set of 4  Scalloped Magnetic Tile Pusher (splashofcolorco.com/products/art-deco-dayz-extended-mahjong-rack-set-of-4-scalloped-magnetic-tile-pusher)",
+    "Bubblegum Pink Extended Mahjong Rack Set of 4  Scalloped Magnetic Tile Pusher 20' (splashofcolorco.com/products/bubblegum-pink-extended-mahjong-rack-set-of-4-scalloped-magnetic-tile-pusher-20)",
+    "Candycane Christmas Extended Mahjong Rack Set of 4  Scalloped Magnetic Tile Pusher 20' (splashofcolorco.com/products/candycane-christmas-extended-mahjong-rack-set-of-4-scalloped-magnetic-tile-pusher-20)",
+    "Christmas Plaid Play Extended Mahjong Rack Set of 4  Scalloped Magnetic Tile Pusher (splashofcolorco.com/products/christmas-plaid-play-extended-mahjong-rack-set-of-4-scalloped-magnetic-tile-pusher)",
+    "Dark Jade Marbled Extended Mahjong Rack Set of 4  Scalloped Magnetic Tile Pusher 20' (splashofcolorco.com/products/dark-jade-marbled-extended-mahjong-rack-set-of-4-scalloped-magnetic-tile-pusher-20)",
+    "Emerald Green Extended Mahjong Rack Set of 4  Scalloped Magnetic Tile Pusher (splashofcolorco.com/products/emerald-green-extended-mahjong-rack-set-of-4-scalloped-magnetic-tile-pusher)",
+    "Faux Leatherette Extended Mahjong Rack Set of 4  Scalloped Magnetic Tile Pusher (splashofcolorco.com/products/faux-leatherette-print-extended-mahjong-rack-set-of-4-scalloped-magnetic-tile-pusher)",
+    "Floral Jungle Love Extended Mahjong Rack Set of 4  Scalloped Magnetic Tile Pusher 20' (splashofcolorco.com/products/floral-jungle-love-extended-mahjong-rack-set-of-4-scalloped-magnetic-tile-pusher-20)",
+    "Funny Mahjong Apron Gift, Don't Stare At My Rack Waterproof Apron with Pockets (splashofcolorco.com/products/funny-mahjong-apron-gift-dont-stare-at-my-rack-waterproof-apron-with-pockets)",
+    "Funny Mahjong Don't Stare At My Rack SS Tumbler Gift (splashofcolorco.com/products/20oz-straight-stainless-steel-tumbler-with-straw-made-in-usa-1)",
+    "Funny Mahjong Lover Don't Stare At My Rack Waterproof Apron with Pockets (splashofcolorco.com/products/funny-mahjong-lover-dont-stare-at-my-rack-waterproof-apron-with-pockets)",
+    "Funny Mahjong Table Lamp Don't Stare At My Rack LED Cordless (splashofcolorco.com/products/funny-mahjong-table-lamp-dont-stare-at-my-rack-led-cordless)",
+    "Funny Mahjong, Don't Stare At My Rack Chair Covers Custom Chair Cover (splashofcolorco.com/products/funny-mahjong-dont-stare-at-my-rack-chair-covers-custom-chair-cover)",
+    "Gilded Dynasty Extended Mahjong Rack Set of 4  Scalloped Magnetic Tile Pusher (splashofcolorco.com/products/gilded-dynasty-extended-mahjong-rack-set-of-4-scalloped-magnetic-tile-pusher)",
+    "Green SnakeskinExtended Mahjong Rack Set of 4  Scalloped Magnetic Tile Pusher 20' (splashofcolorco.com/products/green-snakeskinextended-mahjong-rack-set-of-4-scalloped-magnetic-tile-pusher-20)",
+    "Jade Green Extended Mahjong Rack Set of 4  Scalloped Magnetic Tile Pusher  20' (splashofcolorco.com/products/jade-green-extended-mahjong-rack-set-of-4-scalloped-magnetic-tile-pusher-20)",
+    "Leaopard Print Wild Thing Extended Mahjong Rack Set of 4  Scalloped Magnetic Tile Pusher (splashofcolorco.com/products/leaopard-print-wild-thing-extended-mahjong-rack-set-of-4-scalloped-magnetic-tile-pusher)",
+    "Leopard Luxe Hot Pink Extended Mahjong Rack Set of 4  Scalloped Magnetic Tile Pusher 20' (splashofcolorco.com/products/leopard-luxe-hot-pink-extended-mahjong-rack-set-of-4-scalloped-magnetic-tile-pusher-20)",
+    "Leopard Luxe Red And Gold Glitter Extended Mahjong Rack Set of 4  Scalloped Magnetic Tile Pusher 20' (splashofcolorco.com/products/leopard-luxe-red-and-gold-glitter-extended-mahjong-rack-set-of-4-scalloped-magnetic-tile-pusher-20)",
+    "Lime Green Cheetah Print Extended Mahjong Rack Set of 4  Scalloped Magnetic Tile Pusher (splashofcolorco.com/products/lime-green-cheetah-print-extended-mahjong-rack-set-of-4-scalloped-magnetic-tile-pusher)",
+    "Mad About Plaid Extended Mahjong Rack Set of 4  Scalloped Magnetic Tile Pusher 20' (splashofcolorco.com/products/mad-about-plaid-extended-mahjong-rack-set-of-4-scalloped-magnetic-tile-pusher-20)",
+    "Misty Blue Extended Mahjong Rack Set of 4  Scalloped Magnetic Tile Pusher (splashofcolorco.com/products/misty-blue-extended-mahjong-rack-set-of-4-scalloped-magnetic-tile-pusher)",
+    "Modtastic Modern Extended Mahjong Rack Set of 4  Scalloped Magnetic Tile Pusher 20' (splashofcolorco.com/products/modtastic-modern-extended-mahjong-rack-set-of-4-scalloped-magnetic-tile-pusher-20)",
+    "Orange Sherbet Extended Mahjong Rack Set of 4  Scalloped Magnetic Tile Pusher  20' (splashofcolorco.com/products/orange-sherbet-extended-mahjong-rack-set-of-4-scalloped-magnetic-tile-pusher-20)",
+    "Pearls Of Mahj Extended Mahjong Rack Set of 4  Scalloped Magnetic Tile Pusher (splashofcolorco.com/products/pearls-of-mahj-extended-mahjong-rack-set-of-4-scalloped-magnetic-tile-pusher)",
+    "Pink Marbled Extended Mahjong Rack Set of 4  Scalloped Magnetic Tile Pusher 20' (splashofcolorco.com/products/pink-marbled-extended-mahjong-rack-set-of-4-scalloped-magnetic-tile-pusher-20)",
+    "Preppy Pink And White Striped Extended Mahjong Rack Set of 4  Scalloped Magnetic Tile Pusher (splashofcolorco.com/products/preppy-pink-and-white-striped-extended-mahjong-rack-set-of-4-scalloped-magnetic-tile-pusher)",
+    "Psychadelic Boom Extended Mahjong Rack Set of 4  Scalloped Magnetic Tile Pusher (splashofcolorco.com/products/psychadelic-boom-extended-mahjong-rack-set-of-4-scalloped-magnetic-tile-pusher)",
+    "Purple Haze Extended Mahjong Rack Set of 4  Scalloped Magnetic Tile Pusher 20' (splashofcolorco.com/products/purple-haze-extended-mahjong-rack-set-of-4-scalloped-magnetic-tile-pusher-20)",
+    "Putting On The Glitz Red Extended Mahjong Rack Set of 4  Scalloped Magnetic Tile Pusher (splashofcolorco.com/products/putting-on-the-glitz-red-extended-mahjong-rack-set-of-4-scalloped-magnetic-tile-pusher)",
+    "Red Glaze Extended Mahjong Rack Set of 4  Scalloped Magnetic Tile Pusher 20' (splashofcolorco.com/products/red-glaze-extended-mahjong-rack-set-of-4-scalloped-magnetic-tile-pusher-20)",
+    "Royal Blue Extended Mahjong Rack Set of 4  Scalloped Magnetic Tile Pusher 20' (splashofcolorco.com/products/royal-blue-extended-mahjong-rack-set-of-4-scalloped-magnetic-tile-pusher-20)",
+    "Sunny Chinoiserie Floral Watercolor Extended Mahjong Rack Set of 4  Scalloped Magnetic Tile Pusher 20' (splashofcolorco.com/products/sunny-chinoiserie-floral-watercolor-extended-mahjong-rack-set-of-4-scalloped-magnetic-tile-pusher-20)",
+    "Sunshine Yellow Extended Mahjong Rack Set of 4  Scalloped Magnetic Tile Pusher 20' (splashofcolorco.com/products/sunshine-yellow-extended-mahjong-rack-set-of-4-scalloped-magnetic-tile-pusher-20)",
+    "Teal Blue Extended Mahjong Rack Set of 4  Scalloped Magnetic Tile Pusher (splashofcolorco.com/products/teal-blue-extended-mahjong-rack-set-of-4-scalloped-magnetic-tile-pusher)",
+    "Tie Dye Extended Mahjong Rack Set of 4  Scalloped Magnetic Tile Pusher (splashofcolorco.com/products/tie-dye-extended-mahjong-rack-set-of-4-scalloped-magnetic-tile-pusher)",
+    "Tobacco Leaf Designed Extended Mahjong Rack Set of 4  Scalloped Magnetic Tile Pusher 20' (splashofcolorco.com/products/tobacco-leaf-designed-extended-mahjong-rack-set-of-4-scalloped-magnetic-tile-pusher-20)",
+    "Vintage Cane Design Extended Mahjong Rack Set of 4  Scalloped Magnetic Tile Pusher 20' (splashofcolorco.com/products/vintage-cane-design-extended-mahjong-rack-set-of-4-scalloped-magnetic-tile-pusher-20)"
+   ]
   },
   "bamletsmj:miss-tiles": {
    "brand": "Bam! Let's Mahjong",
    "first_seen": "2026-12-12T00:43+00:00",
    "what": "6 tiles in the store, not in FYM",
-   "last_seen": "2027-01-01T14:27+00:00",
+   "last_seen": "2027-01-01T18:28+00:00",
    "owner": "FYM auto release (daily scheduled job, rebuild session builds it)",
    "due": "2026-12-19",
-   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page."
+   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page.",
+   "items": [
+    "Garden Party American Mahjong Tile Set (www.bamletsmahjong.com/products/mahjong-tiles-garden-party)",
+    "Grandmillennial American Mahjong Tile Set (www.bamletsmahjong.com/products/mahjong-tiles-grandmillennial)",
+    "Holly Jolly Christmas American Mahjong Tiles (www.bamletsmahjong.com/products/holly-jolly-christmas-mahjong-tiles)",
+    "Nantucket American Mahjong Tile Set (www.bamletsmahjong.com/products/the-nantucket-tile-collection)",
+    "Palm Royale American Mahjong Tile Set (www.bamletsmahjong.com/products/the-palm-royale-tile-collection)",
+    "Social Butterfly American Mahjong Tile Set – Bright Colorway (www.bamletsmahjong.com/products/social-butterfly-mahjong-tile-collection-bright-colorway)"
+   ],
+   "closed": "2027-01-01T18:29+00:00"
   },
   "bamletsmj:miss-mats": {
    "brand": "Bam! Let's Mahjong",
@@ -265,19 +454,26 @@
    "brand": "Wren Mats",
    "first_seen": "2026-12-12T00:43+00:00",
    "what": "1 mats in the store, not in FYM",
-   "last_seen": "2027-01-01T14:27+00:00",
+   "last_seen": "2027-01-01T18:30+00:00",
    "owner": "FYM auto release (daily scheduled job, rebuild session builds it)",
    "due": "2026-12-19",
-   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page."
+   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page.",
+   "items": [
+    "The Pool Mat (wrenmats.com/products/the-pool-mat)"
+   ]
   },
   "hiphipmj:miss-tiles": {
    "brand": "Hip Hip Mahjong",
    "first_seen": "2026-12-12T00:43+00:00",
    "what": "1 tiles in the store, not in FYM",
-   "last_seen": "2027-01-01T14:27+00:00",
+   "last_seen": "2027-01-01T18:28+00:00",
    "owner": "FYM auto release (daily scheduled job, rebuild session builds it)",
    "due": "2026-12-19",
-   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page."
+   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page.",
+   "items": [
+    "Rackin’ Rudolph Tiles (www.hiphipmahjong.com/products/rackin-rudolph-tiles)"
+   ],
+   "closed": "2027-01-01T18:29+00:00"
   },
   "hiphipmj:miss-racks": {
    "brand": "Hip Hip Mahjong",
@@ -293,10 +489,14 @@
    "brand": "Virora Mahjong",
    "first_seen": "2026-12-12T00:43+00:00",
    "what": "1 tiles in the store, not in FYM",
-   "last_seen": "2027-01-01T14:27+00:00",
+   "last_seen": "2027-01-01T18:28+00:00",
    "owner": "FYM auto release (daily scheduled job, rebuild session builds it)",
    "due": "2026-12-19",
-   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page."
+   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page.",
+   "items": [
+    "Christmas Collection I · Tinselle — Emerald Green (www.viroramahjong.com/products/tinselle-emerald-green)"
+   ],
+   "closed": "2027-01-01T18:29+00:00"
   },
   "viroramj:miss-racks": {
    "brand": "Virora Mahjong",
@@ -312,37 +512,56 @@
    "brand": "Yellow Mountain Imports",
    "first_seen": "2026-12-12T00:43+00:00",
    "what": "3 racks in the store, not in FYM",
-   "last_seen": "2027-01-01T14:27+00:00",
+   "last_seen": "2027-01-01T18:30+00:00",
    "owner": "FYM auto release (daily scheduled job, rebuild session builds it)",
    "due": "2026-12-19",
-   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page."
+   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page.",
+   "items": [
+    "American Mahjong Tile Pushers - Set of 4, 18-Inch Clear Transparent Acrylic Mahjong Pushers (www.ymimports.com/products/ch-pp006-a)",
+    "American Mahjong Tile Pushers - Set of 4, 18-Inch Multi-Color Acrylic Mahjong Pushers (www.ymimports.com/products/ch-pp005-a)",
+    "Domino Accessories Combo - 10” Beechwood Racks (Set of 4) & 60-Sheet Scorepad for Mexican Train and Chickenfoot (www.ymimports.com/products/us-dm002-a-ym-dm001-a-pb)"
+   ]
   },
   "andersruff:miss-tiles": {
    "brand": "Anders Ruff",
    "first_seen": "2026-12-12T00:43+00:00",
-   "what": "2 tiles in the store, not in FYM",
-   "last_seen": "2027-01-01T14:27+00:00",
+   "what": "1 tiles in the store, not in FYM",
+   "last_seen": "2027-01-01T18:30+00:00",
    "owner": "FYM auto release (daily scheduled job, rebuild session builds it)",
    "due": "2026-12-19",
-   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page."
+   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page.",
+   "items": [
+    "Harbor House Mahjong Tile Set (shop.andersruff.com/products/mahjong-tile-set-template-copy)"
+   ]
   },
   "andersruff:miss-mats": {
    "brand": "Anders Ruff",
    "first_seen": "2026-12-12T00:43+00:00",
    "what": "1 mats in the store, not in FYM",
-   "last_seen": "2027-01-01T14:27+00:00",
+   "last_seen": "2027-01-01T18:30+00:00",
    "owner": "FYM auto release (daily scheduled job, rebuild session builds it)",
    "due": "2026-12-19",
-   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page."
+   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page.",
+   "items": [
+    "Merry Money – Christmas Auction Game & Play Money Printable (shop.andersruff.com/products/merry-money-christmas-auction-game-play-money-printable)"
+   ]
   },
   "andersruff:miss-racks": {
    "brand": "Anders Ruff",
    "first_seen": "2026-12-12T00:43+00:00",
    "what": "6 racks in the store, not in FYM",
-   "last_seen": "2027-01-01T14:27+00:00",
+   "last_seen": "2027-01-01T18:30+00:00",
    "owner": "FYM auto release (daily scheduled job, rebuild session builds it)",
    "due": "2026-12-19",
-   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page."
+   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page.",
+   "items": [
+    "The Rack Caddy - Champagne Toast (shop.andersruff.com/products/the-rack-caddy-champagne-toast)",
+    "The Rack Caddy - MAHJenta Pink (shop.andersruff.com/products/the-rack-caddy-mahjenta-pink)",
+    "The Rack Caddy - Pistachio Green (shop.andersruff.com/products/the-rack-caddy-pistachio-green)",
+    "The Rack Caddy - Regatta Navy (shop.andersruff.com/products/the-rack-caddy-regatta-navy)",
+    "The Rack Caddy - Seaglass (shop.andersruff.com/products/the-rack-caddy-seaglass)",
+    "The Rack Caddy - Tuxedo Black (shop.andersruff.com/products/the-rack-caddy-tuxedo-black)"
+   ]
   },
   "mjstudios:missing": {
    "brand": "Mahjong Studios",
@@ -388,19 +607,44 @@
    "brand": "Mahjong Register",
    "first_seen": "2026-12-12T00:43+00:00",
    "what": "12 mats in the store, not in FYM",
-   "last_seen": "2027-01-01T14:27+00:00",
+   "last_seen": "2027-01-01T18:28+00:00",
    "owner": "FYM auto release (daily scheduled job, rebuild session builds it)",
    "due": "2026-12-19",
-   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page."
+   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page.",
+   "items": [
+    "Colette's Kaleidoscope Double-Sided Mahjong Mat – Leatherette 31.5\" (mahjongregister.com/products/colette-s-kaleidoscope-double-sided-leatherette-mahjong-mat)",
+    "Coral & Aqua Double-Sided Leatherette Mahjong Mat – 33\" (mahjongregister.com/products/coral-aqua-double-sided-leatherette-mahjong-mat)",
+    "Emerald Teal & Celadon Green Double-Sided Leatherette Mahjong Mat – 33\" (mahjongregister.com/products/emerald-teal-celadon-green-double-sided-leatherette-mahjong-mat)",
+    "Holly Jolly Double-Sided Mahjong Mat – Leatherette 31.5\" (mahjongregister.com/products/holly-jolly-double-sided-leatherette-mahjong-mat)",
+    "Letters to Santa Double-Sided Mahjong Mat – Leatherette 31.5\" (mahjongregister.com/products/letters-to-santa-double-sided-leatherette-mahjong-mat)",
+    "Lovely Lavender Double-Sided Mahjong Mat – Leatherette 31.5\" (mahjongregister.com/products/lovely-lavender-double-sided-leatherette-mahjong-mat)",
+    "Navy Leatherette Mahjong Mat – 33\" (mahjongregister.com/products/navy-leatherette-mahjong-mat)",
+    "Purple & Coral Pink Double-Sided Leatherette Mahjong Mat – 33\" (mahjongregister.com/products/purple-coral-pink-double-sided-leatherette-mahjong-mat)",
+    "Seafoam Green & Slate Blue Double-Sided Leatherette Mahjong Mat – 33\" (mahjongregister.com/products/seafoam-green-slate-blue-double-sided-leatherette-mahjong-mat)",
+    "Snowflake Reindeer Lodge Double-Sided Mahjong Mat – Leatherette 31.5\" (mahjongregister.com/products/snowflake-reindeer-lodge-double-sided-leatherette-mahjong-mat)",
+    "Sunday Sherbert Double-Sided Mahjong Mat – Leatherette 31.5\" (mahjongregister.com/products/sunday-sherbert-double-sided-leatherette-mahjong-mat)",
+    "Very Merry Wreath Double-Sided Mahjong Mat – Leatherette 31.5\" (mahjongregister.com/products/very-merry-wreath-double-sided-leatherette-mahjong-mat)"
+   ],
+   "closed": "2027-01-01T18:29+00:00"
   },
   "mjregister:miss-racks": {
    "brand": "Mahjong Register",
    "first_seen": "2026-12-12T00:43+00:00",
-   "what": "9 racks in the store, not in FYM",
-   "last_seen": "2027-01-01T14:27+00:00",
+   "what": "8 racks in the store, not in FYM",
+   "last_seen": "2027-01-01T18:30+00:00",
    "owner": "FYM auto release (daily scheduled job, rebuild session builds it)",
    "due": "2026-12-19",
-   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page."
+   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page.",
+   "items": [
+    "Celestial Scalloped Acrylic Mahjong Racks – Set of 4 (mahjongregister.com/products/celestial-scalloped-acrylic-mahjong-racks-set-of-4)",
+    "Gold Hardware Acrylic Mahjong Racks – Set of 4, 20\" Straight Edge (mahjongregister.com/products/gold-hardware-acrylic-mahjong-racks-set-of-4)",
+    "Mahjong Register Glacier Mist | 20\" Premium Acrylic Magnetic Mahjong Racks – Set of 4 (mahjongregister.com/products/glacier-mist-premium-acrylic-magnetic-mahjong-racks-set-4)",
+    "Midnight Moss | 20\" Premium Acrylic Magnetic Mahjong Racks – Set of 4 (mahjongregister.com/products/midnight-moss-20-premium-acrylic-magnetic-mahjong-racks-set-of-4)",
+    "Pearlized Scalloped Acrylic Mahjong Racks – Set of 4, 20\" (mahjongregister.com/products/pearlized-scalloped-acrylic-mahjong-racks-set-of-4)",
+    "Purple Haze | 20\" Premium Acrylic Magnetic Mahjong Racks – Set of 4 (mahjongregister.com/products/raspberry-quartz-20-premium-acrylic-magnetic-mahjong-racks-set-of-4-copy)",
+    "Raspberry Quartz | 20\" Premium Acrylic Magnetic Mahjong Racks – Set of 4 (mahjongregister.com/products/midnight-moss-20-premium-acrylic-magnetic-mahjong-racks-set-of-4-copy)",
+    "Solid Wood Mahjong Racks | 20\" Magnetic Pusher | Set of 4 – Blue, Mint, Green, Black & White (mahjongregister.com/products/solid-wood-mahjong-racks-magnetic-pusher-set-of-4)"
+   ]
   },
   "letsbebesties:miss-mats": {
    "brand": "Let's Be Besties",
@@ -425,29 +669,46 @@
   "yolomj:miss-mats": {
    "brand": "YOLO Mahjong",
    "first_seen": "2026-12-12T00:43+00:00",
-   "what": "4 mats in the store, not in FYM",
-   "last_seen": "2027-01-01T14:27+00:00",
+   "what": "3 mats in the store, not in FYM",
+   "last_seen": "2027-01-01T18:30+00:00",
    "owner": "FYM auto release (daily scheduled job, rebuild session builds it)",
    "due": "2026-12-19",
-   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page."
+   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page.",
+   "items": [
+    "Mahjong Social Club doormat | Polyester game room mat, Mahjong tile design (yolomahjong.com/products/mahjong-social-club-doormat)",
+    "Mahjong Starts Here doormat | Polyester game room mat, Mahjong tile design (yolomahjong.com/products/mahjong-starts-here-doormat)",
+    "Pastel Hydrangea Custom Round Mahjong Mat (Ship Folded) (yolomahjong.com/products/pastel-hydrangea-custom-round-mahjong-mat-ship-folded)"
+   ]
   },
   "maisonmahj:miss-racks": {
    "brand": "Maison Mahj",
    "first_seen": "2026-12-12T00:43+00:00",
    "what": "3 racks in the store, not in FYM",
-   "last_seen": "2027-01-01T14:27+00:00",
+   "last_seen": "2027-01-01T18:30+00:00",
    "owner": "FYM auto release (daily scheduled job, rebuild session builds it)",
    "due": "2026-12-19",
-   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page."
+   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page.",
+   "items": [
+    "Acrylic Racks (Set of 4) (maisonmahj.com/products/racks)",
+    "Dark Wood Racks (Set of 4) (maisonmahj.com/products/dark-wood-racks-set-of-4)",
+    "Ombré Acrylic Racks (Set of 4) (maisonmahj.com/products/ombre-acrylic-racks-set-of-4)"
+   ]
   },
   "nolijune:miss-tiles": {
    "brand": "Noli June",
    "first_seen": "2026-12-12T00:43+00:00",
    "what": "5 tiles in the store, not in FYM",
-   "last_seen": "2027-01-01T14:27+00:00",
+   "last_seen": "2027-01-01T18:30+00:00",
    "owner": "FYM auto release (daily scheduled job, rebuild session builds it)",
    "due": "2026-12-19",
-   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page."
+   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page.",
+   "items": [
+    "Martini Mahjong Tile Set (nolijune.com/products/martini-mahjong-tile-set)",
+    "Mazel Mahjong Tile Set (nolijune.com/products/mazel-mahjong-tile-set)",
+    "Sweetheart Mahjong Tile Set (nolijune.com/products/sweetheart-mahjong-tile-set)",
+    "THE CHINOISERIE SET -  MAHJONG TILES: LUXE LILAC (nolijune.com/products/the-chinoiserie-set-mahjong-tiles-luxe-lilac)",
+    "THE RIVIERA JET SET -  MAHJONG TILES:  PORTOFINO BLUE (nolijune.com/products/the-riviera-jet-set-mahjong-tiles-portofino-blue)"
+   ]
   },
   "nolijune:miss-mats": {
    "brand": "Noli June",
@@ -463,64 +724,229 @@
    "brand": "Noli June",
    "first_seen": "2026-12-12T00:43+00:00",
    "what": "3 racks in the store, not in FYM",
-   "last_seen": "2027-01-01T14:27+00:00",
+   "last_seen": "2027-01-01T18:30+00:00",
    "owner": "FYM auto release (daily scheduled job, rebuild session builds it)",
    "due": "2026-12-19",
-   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page."
+   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page.",
+   "items": [
+    "LARGE MAHJONG RACKS - SET OF 4 (nolijune.com/products/large-mahjong-racks-set-of-4)",
+    "Scallop Acrylic Mahjong Racks (nolijune.com/products/scallop-acrylic-mahjong-racks)",
+    "Tortoiseshell Straight Edge Mahjong Racks (nolijune.com/products/tortoiseshell-straight-edge-mahjong-racks)"
+   ]
   },
   "mahjpit:miss-racks": {
    "brand": "Mahj Pit",
    "first_seen": "2026-12-12T00:43+00:00",
    "what": "3 racks in the store, not in FYM",
-   "last_seen": "2027-01-01T14:27+00:00",
+   "last_seen": "2027-01-01T18:30+00:00",
    "owner": "FYM auto release (daily scheduled job, rebuild session builds it)",
    "due": "2026-12-19",
-   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page."
+   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page.",
+   "items": [
+    "Blonde Tortoise Pusher House Racks - Set of 4 (mahjpit.co/products/blonde-tortoise-pusher-tag-a-long-racks-set-of-4)",
+    "Nude Bamboo  - Set of 4 (mahjpit.co/products/nude-bamboo-set-of-4)",
+    "Retro Racks - Set of 4 (mahjpit.co/products/blonde-tortoise-pusher-house-racks-set-of-4-copy)"
+   ]
   },
   "mahjonggmaven:miss-tiles": {
    "brand": "Mah Jongg Maven",
    "first_seen": "2026-12-12T00:43+00:00",
    "what": "85 tiles in the store, not in FYM",
-   "last_seen": "2027-01-01T14:27+00:00",
+   "last_seen": "2027-01-01T18:30+00:00",
    "owner": "FYM auto release (daily scheduled job, rebuild session builds it)",
    "due": "2026-12-19",
-   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page."
+   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page.",
+   "items": [
+    "2  Layer Blue Wave Engraved & Hand Painted Mah Jongg Set- Jewel tone Ink (mahjonggmaven.com/products/2-layer-blue-wave-engraved-hand-painted-mah-jongg-set-jewel-tone-ink)",
+    "2 Layer Black- Engraved & Hand Painted American Mah Jongg tile set (mahjonggmaven.com/products/2-layer-black-engraved-hand-painted-american-mah-jongg-tile-set)",
+    "2 Layer Gold Sparkle, Engraved & Hand Painted American Mah Jongg set (mahjonggmaven.com/products/2-layer-silver-sparkle-engraved-hand-painted-american-mah-jongg-set)",
+    "2 Layer Lavender -Engraved and Hand Painted American Mah Jongg tile set (mahjonggmaven.com/products/2-layer-lavender-engraved-hand-painted-american-mah-jongg-tile-set)",
+    "2 Layer Light Pink- Engraved & Handpainted American Mah Jongg tile set (mahjonggmaven.com/products/2-layer-light-pink-engraved-handpainted-american-mah-jongg-tile-set)",
+    "2 Layer Magenta  Sparkle Mahjongg tile set- Engraved and Hand Painted (mahjonggmaven.com/products/2-layer-lavender-sparkle-mahjongg-tile-set-engraved-and-hand-painted)",
+    "2 Layer Mauve- Engraved and  Handpainted American Mah Jongg tile set (mahjonggmaven.com/products/2-layer-mauve-engraved-handpainted-american-mah-jongg-tile-set)",
+    "2 Layer Purple- Engraved and Handpainted American Mah Jongg tile set (mahjonggmaven.com/products/2-layer-purple-engraved-handpainted-american-mah-jongg-tile-set)",
+    "2 Layer Turquoise- Engraved and  Hand Painted American Mah Jongg tile set (mahjonggmaven.com/products/2-layer-turquoise-engraved-hand-painted-american-mah-jongg-tile-set)",
+    "2 Layer – Red , Engraved and  Hand Painted American MahJongg tile set (mahjonggmaven.com/products/9-color-choices-2-layer-engraved-and-hand-painted-american-mahjongg-tile-set)",
+    "2 Layer- Dark Pink, Engraved and Hand Painted American Mah Jongg set (mahjonggmaven.com/products/2-layer-dark-pink-engraved-hand-painted-american-mah-jongg-set)",
+    "2 layer Navy Large Number Mahjong tile set (mahjonggmaven.com/products/2-layer-navy-large-number-mahjong-tile-set)",
+    "2-Layer Raspberry Pink Sparkle Mah Jongg Tile Set – Engraved and Hand Painted (mahjonggmaven.com/products/2-layer-dark-pink-sparkle-mah-jongg-tile-set-engraved-and-hand-painted)",
+    "3 Layer  Light Green Sparkle  Engaved & Handpainted tiles (mahjonggmaven.com/products/hand-painted-three-layer-sparkle-tiles)",
+    "3 Layer  Royal Purple Jelly style   Engraved & Hand Painted American Mah Jongg tile set- Turquoise, Pink, Blue ink (mahjonggmaven.com/products/3-layer-royal-purple-engraved-hand-painted-american-mah-jongg-tile-set-turquoise-pink-blue-ink)",
+    "3 Layer -Light Blue/Lavender/White Hand Painted, Engraved American MahJong tile set (mahjonggmaven.com/products/3-layer-light-blue-lavender-white-hand-painted-engraved-american-mahjong-tile-set)",
+    "3 Layer Amythyst Sparkle Mah Jongg tiles with Pink, Turquoise, Light Blue ink (mahjonggmaven.com/products/3-layer-amythyst-sparkle-mah-jongg-tiles-with-pink-turquoise-light-blue-ink)",
+    "3 Layer Black/Blue Gray/White Engraed and Hand Painted American Mah Jongg tiles (mahjonggmaven.com/products/3-layer-black-blue-gray-white-engraed-and-hand-painted-american-mah-jongg-tiles)",
+    "3 Layer Blue Wave Engraved & Hand Painted Mah Jongg Set (mahjonggmaven.com/products/3-layer-blue-wave-engraved-hand-painted-mah-jongg-set)",
+    "3 Layer Candy Apple Red Sparkle , Engraved and  Hand Painted Mah Jongg set (mahjonggmaven.com/products/3-layer-candy-apple-red-sparkle-engraved-and-hand-painted-mah-jongg-set)",
+    "3 Layer Cranberry  PInk Jelly Engraved & Hand Painted American Mah Jongg set with Turquoise, Pink, Blue Ink (mahjonggmaven.com/products/3-layer-cranberry-pink-engraved-hand-painted-american-mah-jongg-set-with-turquoise-pink-blue-ink)",
+    "3 Layer Cranberry Jelly tiles with Flamingo’s  American Mah Jongg set (mahjonggmaven.com/products/3-layer-cranberry-tiles-with-flamingos-american-mah-jongg-set)",
+    "3 Layer Dark Blue Sparkle Engraved and Hand Painted American Mah Jongg tile set (2 ink colors available) (mahjonggmaven.com/products/dark-blue-sparkle-engraved-hand-painted-american-mah-jongg-tile-set-with-turquoise-pink-blue-ink)",
+    "3 Layer Granite inspired Mah Jongg tile design  (4 colors) Engraved and Hand Painted tiles American (mahjonggmaven.com/products/3-layer-granite-inspired-mah-jongg-tile-design-4-colors-engraved-and-hand-painted-tiles-american)",
+    "3 Layer Green Engraved & Hand Painted American Mah Jongg tile set (mahjonggmaven.com/products/3-layer-green-engraved-hand-painted-american-mah-jongg-tile-set)",
+    "3 Layer Jewel Color Mosaic tile set (mahjonggmaven.com/products/3-layer-rainbow-mosaic-glass-tile-set)",
+    "3 Layer Light Blue  MahJong tile set  with Customized Jokers (mahjonggmaven.com/products/3-layer-light-blue-mahjong-tile-set-with-customized-jokers)",
+    "3 Layer Light Pink /Silver Sparkle Mah Jongg tiles Engraved and Hand Painted American set (mahjonggmaven.com/products/3-layer-light-pink-silver-mah-jongg-tiles-engraved-and-hand-painted-american-set)",
+    "3 Layer Light Pink Sparkle Engraved and Hand Painted American Mah Jongg tile set (2 ink colors available) (mahjonggmaven.com/products/3-layer-light-pink-sparkle-engraved-and-hand-painted-american-mah-jongg-tile-set-2-ink-colors-available)",
+    "3 Layer Lilac Sparkle Mahjong tiles with light jewel tone ink (mahjonggmaven.com/products/3-layer-sparkle-mahjong-tile-set-with-jewel-tone-ink)",
+    "3 Layer Midnight Blue tiles with Turquoise/Pink/Royal Blue ink -American Mah Jongg set (mahjonggmaven.com/products/3-layer-deep-lake-blue-tiles-with-turquoise-pink-royal-blue-ink-american-mah-jongg-set)",
+    "3 Layer Navy Green & White Mah Jongg set (mahjonggmaven.com/products/3-layer-navy-green-white-mah-jongg-set)",
+    "3 Layer Navy/Pink/White Engraved and Hand Painted American Mah Jongg tiles (mahjonggmaven.com/products/3-layer-navy-pink-white-engraved-and-hand-painted-american-mah-jongg-tiles-2)",
+    "3 Layer Pink Leopard Mah Jongg Set | Engraved & Hand Painted Tiles (mahjonggmaven.com/products/3-layer-pink-leopard-mah-jongg-set)",
+    "3 Layer Pink/Yellow/White American Mah Jongg set. Engraved and Hand Painted (mahjonggmaven.com/products/3-layer-pink-yellow-white-american-mah-jongg-set-engraved-and-hand-painted)",
+    "3 Layer Purple- Engraved & Hand Painted American Mah Jongg tile set (mahjonggmaven.com/products/3-layer-purple-engraved-hand-painted-american-mah-jongg-tile-set)",
+    "3 Layer Purple/Lavender/White  Engraved and Hand Painted American Mah Jongg set (mahjonggmaven.com/products/violet-veil-trio)",
+    "3 Layer Red Pink & White Mah Jongg Set (mahjonggmaven.com/products/3-layer-red-pink-white-mah-jongg-set-mah-jongg-maven)",
+    "3 Layer Red White & Blue Mah Jongg Set (mahjonggmaven.com/products/3-layer-red-white-blue-mah-jongg-set)",
+    "3 Layer Red/White/Blue Engraved & Handpainted Mah jongg tile set (mahjonggmaven.com/products/3-layer-red-white-blue-engraved-handpainted-mah-jongg-tile-set)"
+   ]
   },
   "mahjonggmaven:miss-mats": {
    "brand": "Mah Jongg Maven",
    "first_seen": "2026-12-12T00:43+00:00",
    "what": "31 mats in the store, not in FYM",
-   "last_seen": "2027-01-01T14:27+00:00",
+   "last_seen": "2027-01-01T18:30+00:00",
    "owner": "FYM auto release (daily scheduled job, rebuild session builds it)",
    "due": "2026-12-19",
-   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page."
+   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page.",
+   "items": [
+    "32″ x 32″ Mahjongg Game Mat – 5 great colors available & Customization available too! (mahjonggmaven.com/products/34-x-34-mah-jongg-game-mats)",
+    "Black Mah Jongg Mat with Colorful Hearts Design (mahjonggmaven.com/products/black-mah-jongg-mat-with-colorful-hearts-design)",
+    "Black Mah Jongg mat with flower design (mahjonggmaven.com/products/black-mah-jongg-mat-with-flower-design)",
+    "Blue Peacock Design Mah Jongg mat- Light Blue (mahjonggmaven.com/products/peacock-design-mat-on-light-blue)",
+    "Blues, Greens and Light Blue Mah Jongg  Heart Design  mat (mahjonggmaven.com/products/blues-greens-and-light-blue-mah-jongg-heart-design-mat)",
+    "Coca-Cola® Bottle Mah Jongg Mat – Black Center 34 x 34 (mahjonggmaven.com/products/coca-cola-bottle-mah-jongg-mat-black-center-34-x-34)",
+    "Coca-Cola® Classic Icon Collection Mah Jongg Mat – Green Center (mahjonggmaven.com/products/coca-cola-classic-icon-collection-mah-jongg-mat-green-center)",
+    "Coca-Cola® Script Logo Mah Jongg Mat – Red Center 34 x 34 (mahjonggmaven.com/products/coca-cola-script-logo-mah-jongg-mat-red-center-34-x-34)",
+    "Coca-Cola®Classic Icon Collection Mah Jongg Mat – Red  Center (mahjonggmaven.com/products/coca-cola-classic-icon-collection-mah-jongg-mat-red-center)",
+    "Colorful  floral mat with Pink center 34 x 34 (mahjonggmaven.com/products/mahj-in-bloom-floral-mat-with-pink-center-34-x-34)",
+    "Colorful Floral mat with Olive Green center 34 x 34 (mahjonggmaven.com/products/mahj-in-bloom-floral-mat-with-green-center-34-x-34)",
+    "Colorful Jewel Tone Design Mah Jongg mat with Black background (mahjonggmaven.com/products/colorful-jewel-tone-design-mat-with-black-background)",
+    "Colorful Orange, Pink, Green, Blue with black background Mah Jongg Mat (mahjonggmaven.com/products/colorful-orange-pink-green-blue-with-black-background-mah-jongg-mat)",
+    "Colorful Spring flowers with light  cream color  background  Mah Jongg Mat (mahjonggmaven.com/products/yellow-mah-jongg-mat-with-flowers-design)",
+    "Colorful Tie Dye Mah Jongg Game Mat 34x 34 (mahjonggmaven.com/products/colorful-tye-dye-mah-jongg-game-mat-34x-34)",
+    "Dreidel Hanukkah Mah Jongg Mat (mahjonggmaven.com/products/dreidel-hanukkah-mah-jongg-mat)",
+    "Jewel tone colorful  Flower Mah Jongg mat with light blue background 34×34 (mahjonggmaven.com/products/jewel-tones-flower-mat-with-light-blue-background-34x34)",
+    "Koi Mat with Directionals (mahjonggmaven.com/products/koi-mat-with-directionals)",
+    "Leopard Design Mah Jongg Mat 34×34 (mahjonggmaven.com/products/leopard-design-mah-jongg-mat-34x34)",
+    "Mah Jongg Table Mat (mahjonggmaven.com/products/mah-jongg-table-mat)",
+    "Menorah Hanukkah Mah Jongg Mat (mahjonggmaven.com/products/menorah-hanukkah-mah-jongg-mat)",
+    "Orange Golden Cornflower Dark Blue  Mah Jongg Game Mat. 34 x 34 (mahjonggmaven.com/products/golden-cornflower-mah-jongg-game-mat-34-x-34)",
+    "Pale Blue Mah Jongg mat with Red, Pink & Blue Chinese Umbrellas Chinese Umbrella’s (mahjonggmaven.com/products/pale-blue-mah-jongg-mat-with-red-pink-blue-chinese-umbrellas-chinese-umbrellas)",
+    "Peace, Love Mah Jongg Game Mat 34x 34 (mahjonggmaven.com/products/peace-love-mah-jongg-game-mat-34x-34)",
+    "Peacock and Tulip Mat- Blue and  with Pink center Chinese Shou  (lucky) symbol (mahjonggmaven.com/products/peacock-tulip-mat-blue-and-pink-with-chinese-shou-symbol)",
+    "Pink Flower mat with Navy center 34×34 Mah Jongg mat (mahjonggmaven.com/products/pink-flower-mat-with-navy-center-34x34-mah-jongg-mat)",
+    "Pink Heart mat with directionals (mahjonggmaven.com/products/pink-heart-mat-with-directionals)",
+    "Pink Swirl Mah Jongg mat (mahjonggmaven.com/products/pink-swirl-mah-jongg-mat)",
+    "Pink, Orange and Green fun design  Mah Jongg Mat 34×34 (mahjonggmaven.com/products/pink-orange-and-green-fun-design-mah-jongg-mat-34x34)",
+    "Pinks, Orange & Blue design with Black Background  Mah Jongg Mat -34×34 (mahjonggmaven.com/products/pinks-orange-blue-design-mah-jongg-mat-34x34)",
+    "Shades of Pink Flowers Mah Jongg Mat- light blue background (mahjonggmaven.com/products/shades-of-pink-flowers-mah-jongg-mat-light-blue-background)"
+   ]
   },
   "mahjonggmaven:miss-racks": {
    "brand": "Mah Jongg Maven",
    "first_seen": "2026-12-12T00:43+00:00",
    "what": "32 racks in the store, not in FYM",
-   "last_seen": "2027-01-01T14:27+00:00",
+   "last_seen": "2027-01-01T18:30+00:00",
    "owner": "FYM auto release (daily scheduled job, rebuild session builds it)",
    "due": "2026-12-19",
-   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page."
+   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page.",
+   "items": [
+    "Black Mahjong Racks With Attached Pushers (mahjonggmaven.com/products/black-mahjong-racks-with-attached-pushers)",
+    "Black Sparkle Mahjong Racks With Attached Pushers (mahjonggmaven.com/products/black-sparkle-mahjong-racks-with-attached-pushers)",
+    "Black Transparent Mahjong Racks with attached pushers (mahjonggmaven.com/products/black-transparent-mahjong-racks-with-attached-pushers)",
+    "Clear Acrylic  Pusher for Siamese MahJongg (mahjonggmaven.com/products/asian-pusher)",
+    "Clear Acrylic Mahjong Racks With Attached Pushers (mahjonggmaven.com/products/clear-mahjong-racks-with-attached-pushers)",
+    "Clear Acrylic Sparkle Mahjong Racks With Attached Pushers (mahjonggmaven.com/products/__trashed-18)",
+    "Crystal Clear Mahjong Racks with Chip holders  (Set of 4) (mahjonggmaven.com/products/crystal-clear-racks-set-of-4)",
+    "Custom handcrafted Wooden Mahjong Rack  made from Poplar  wood – 3 colors (Natural, Gray, Warm Brown) (mahjonggmaven.com/products/custom-made-wooden-rack-set)",
+    "Dark Blue Acrylic Mahjong Racks With Attached Pushers (mahjonggmaven.com/products/dark-blue-mahjong-racks-with-attached-pushers)",
+    "Dark Green Mahjong Racks With Attached Pushers (mahjonggmaven.com/products/dark-green-mahjong-racks-with-attached-pushers)",
+    "Hand crafted  Oak wooden Mahjong racks ( 3 colors available: Natural, Warm Brown, Gray Brown-see pictures) (mahjonggmaven.com/products/hand-made-oak-wooden-racks-3-colors-available-natural-medium-dark-see-pictures)",
+    "Hand crafted wooden Siamese Pusher- various styles (mahjonggmaven.com/products/hand-crafted-18-inch-wooden-pusher-with-chinese-flowers)",
+    "Jewel Tone Mahjong Pushers Set of 4 (mahjonggmaven.com/products/jewel-tone-mahjong-pushers-set-of-4)",
+    "Jewel Tone Mahjong Racks With Attached Pushers (mahjonggmaven.com/products/jewel-tone-mahjong-racks-with-attached-pushers)",
+    "Lavender Transparent Mah Jongg Racks with Attached pusehrs (mahjonggmaven.com/products/lavender-transparent-mah-jongg-racks-with-attached-pusehrs)",
+    "Light brown  (wood) MahJongg Racks (Set of 4) (mahjonggmaven.com/products/rosewood-mah-jongg-racks-set-of-4)",
+    "Luxury 20 inch White Pearl and Clear Mahjongg Heavy Acrylic racks with Straight edge Magnetic Pushers (mahjonggmaven.com/products/luxury-20-inch-pearl-mahjongg-racks-with-straight-edge-magnetic-pushers)",
+    "Luxury Acrylic Siamese Mah Jongg Racks Clear and White Pearl Finish- Sturdy, Stylish, Fabulous (mahjonggmaven.com/products/luxury-acrylic-siamese-mah-jongg-racks-sturdy-stylish-fabulous)",
+    "MahJongg hat- Dot, Bam Crack(with back pony cap design) (mahjonggmaven.com/products/mah-jongg-dot-bam-crack-hat-with-back-pony-cap-design)",
+    "Mahjong Helping Hands ( Clear Pushers) for Racks with Chipholders (Set of 4) (mahjonggmaven.com/products/helping-hands-pushers-set-of-4)",
+    "Mahjong Siamese Racks with Attached Pushers (Set of 2) (mahjonggmaven.com/products/siamese-racks-with-attached-pushers-set-of-2)",
+    "Orange Citrus Red Mahjong Racks with attached Pushers (set of 4) (mahjonggmaven.com/products/orange-citrus-red-mahjong-racks-with-attached-pushers-set-of-4)",
+    "Pink Transparent MahJongg Racks with Attached Pushers (mahjonggmaven.com/products/pink-transparent-racks-with-attached-pushers)",
+    "Purple Racks With Attached Helping Hands (mahjonggmaven.com/products/purple-racks-with-attached-helping-hands)",
+    "Purple Transparent Mahjong Racks With Attached Pushers (mahjonggmaven.com/products/lavender-mahjong-racks-with-attached-pushers)",
+    "Rack Wraps – Mah Jongg rack protectors (mahjonggmaven.com/products/rack-wraps-mah-jongg-rack-protectors)",
+    "Set of 4 Jewel Tone Mahjong Racks (mahjonggmaven.com/products/set-of-4-jewel-tone-crystal-racks)",
+    "Single -Raplacmeent Mahjong Rack (mahjonggmaven.com/products/single-rack)",
+    "Single Jewel Tone rack with Chip Holder (mahjonggmaven.com/products/single-jewel-tone-rack-with-chip-holder)",
+    "Turquoise MahJongg Racks with Attached Pushers (mahjonggmaven.com/products/turquoise-racks-with-attached-helping-hands-pushers)",
+    "White MahJongg Racks with Pushers (mahjonggmaven.com/products/white-racks-with-pushers)",
+    "Wood Siamese Mahjong Racks (2)  with 1 Clear Acrylic pusher (mahjonggmaven.com/products/siamese-mahjongg-wooden-racks-with-2-pushers-2-racks)"
+   ]
   },
   "mjbysi:miss-mats": {
    "brand": "Mahjong by SI",
    "first_seen": "2026-12-12T00:43+00:00",
-   "what": "769 mats in the store, not in FYM",
-   "last_seen": "2027-01-01T14:27+00:00",
+   "what": "764 mats in the store, not in FYM",
+   "last_seen": "2027-01-01T18:30+00:00",
    "owner": "FYM auto release (daily scheduled job, rebuild session builds it)",
    "due": "2026-12-19",
-   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page."
+   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page.",
+   "items": [
+    "Ala Dorada (www.mahjongbysi.com/products/ala-dorada-mahjong-mat)",
+    "Aleteo (www.mahjongbysi.com/products/aleteo-mahjong-mat)",
+    "All in Good Fun (www.mahjongbysi.com/products/all-in-good-fun-mahjong-mat)",
+    "Alligator Sunshine (www.mahjongbysi.com/products/alligator-sunshine-mahjong-mat)",
+    "Alpine (www.mahjongbysi.com/products/alpine-mahjong-mat)",
+    "Alpine Blooms (www.mahjongbysi.com/products/alpine-blooms-mahjong-mat)",
+    "Amen Corner (www.mahjongbysi.com/products/amen-corner-mahjong-mat)",
+    "Americana Blossoms (www.mahjongbysi.com/products/americana-blossoms-mahjong-mat)",
+    "Apres All Day (www.mahjongbysi.com/products/apres-all-day-mahjong-mat)",
+    "Après Society (www.mahjongbysi.com/products/apres-society-mahjong-mat)",
+    "Aves del Alma (www.mahjongbysi.com/products/aves-del-alma-mahjong-mat)",
+    "Azulejo (www.mahjongbysi.com/products/azulejo-mahjong-mat)",
+    "Azulejo Celeste (www.mahjongbysi.com/products/azulejo-celeste-mahjong-mat)",
+    "Azulito (www.mahjongbysi.com/products/azulito-mahjong-mat)",
+    "BWild Card (www.mahjongbysi.com/products/bwild-card-mahjong-mat)",
+    "Baby Blue Blooms (www.mahjongbysi.com/products/baby-blue-blooms-mahjong-mat)",
+    "Bam Birthday (www.mahjongbysi.com/products/bam-birthday-mahjong-mat)",
+    "Bamboo Blossoms (www.mahjongbysi.com/products/bamboo-blossoms-mahjong-mat)",
+    "Bamboo Blossoms | Scallop SI Signature™ faux leather (www.mahjongbysi.com/products/bamboo-blossoms-scalloped-faux-leather-mahjong-mat)",
+    "Bamboozled in Pink (www.mahjongbysi.com/products/bamboozled-in-pink-mahjong-mat)",
+    "Bayou Royale (www.mahjongbysi.com/products/bayou-royale-mahjong-mat)",
+    "Behemian Floral (www.mahjongbysi.com/products/bohemian-floral-mahjong-mat)",
+    "Berry and Bright Mahjong Mat (www.mahjongbysi.com/products/berry-and-bright-mahjong-mat)",
+    "Between the Blooms (www.mahjongbysi.com/products/between-the-blooms-mahjong-mat)",
+    "Big Blue Bleachers (www.mahjongbysi.com/products/big-blue-bleachers-mahjong-mat)",
+    "Big Energy (www.mahjongbysi.com/products/big-energy-mahjong-mat)",
+    "Birds of a Feather (www.mahjongbysi.com/products/birds-of-a-feather-mahjong-mat)",
+    "Block Party Brilliance (www.mahjongbysi.com/products/block-party-brilliance-mahjong-mat)",
+    "Bloomin Dots (www.mahjongbysi.com/products/bloomin-dots-mahjong-mat)",
+    "Blue Arbors (www.mahjongbysi.com/products/blue-arbors-mahjong-mat)",
+    "Blue Bamboo (www.mahjongbysi.com/products/blue-bamboo-mahjong-mat)",
+    "Blue Baroque Bouquet (www.mahjongbysi.com/products/blue-baroque-bouquet-mahjong-mat)",
+    "Blue Jasmine (www.mahjongbysi.com/products/blue-jasmine-mahjong-mat)",
+    "Bluebird Day (www.mahjongbysi.com/products/bluebird-day-mahjong-mat)",
+    "Bluebird Gathering (www.mahjongbysi.com/products/bluebird-gathering-mahjong-mat)",
+    "Blush Tartan Elegance (www.mahjongbysi.com/products/mahjong-mat-blush-tartan-elegance-sclp)",
+    "Blushing Meadow (www.mahjongbysi.com/products/blushing-meadow-mahjong-mat)",
+    "Botanical Babe (www.mahjongbysi.com/products/botanical-babe-mahjong-mat)",
+    "Botanical Blush Wreath (www.mahjongbysi.com/products/mahjong-mat-botanical-blush-wreath-round)",
+    "Botanical Frame Lattice (www.mahjongbysi.com/products/mahjong-mat-botanical-frame-lattice-sclp)"
+   ]
   },
   "faitamain:miss-mats": {
    "brand": "Fait à Main",
    "first_seen": "2026-12-12T00:43+00:00",
    "what": "2 mats in the store, not in FYM",
-   "last_seen": "2027-01-01T14:27+00:00",
+   "last_seen": "2027-01-01T18:30+00:00",
    "owner": "FYM auto release (daily scheduled job, rebuild session builds it)",
    "due": "2026-12-19",
-   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page."
+   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page.",
+   "items": [
+    "TEXAS MON AMOUR MAT GREEN (www.fait-a-main.com/products/texas-mon-amour-mat-green)",
+    "White Couch Design x Tigre de Tartán Mahjong Mat — Artwork by Luisa Rangel de Alba (www.fait-a-main.com/products/white-couch-design-x-tigre-de-tartan-mahjong-mat-artwork-by-luisa-rangel-de-alba)"
+   ]
   },
   "faitamain:miss-racks": {
    "brand": "Fait à Main",
@@ -545,84 +971,221 @@
   "brewtifully:miss-tiles": {
    "brand": "Brewtifully",
    "first_seen": "2026-12-12T00:43+00:00",
-   "what": "98 tiles in the store, not in FYM",
-   "last_seen": "2027-01-01T14:27+00:00",
+   "what": "94 tiles in the store, not in FYM",
+   "last_seen": "2027-01-01T18:30+00:00",
    "owner": "FYM auto release (daily scheduled job, rebuild session builds it)",
    "due": "2026-12-19",
-   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page."
+   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page.",
+   "items": [
+    "12 Days of Christmas American Mahjong Tiles (shop.brewtifully.com/products/12-days-of-christmas-american-mahjong-tiles)",
+    "12 Holi-days Days Glam Holiday Christmas Mahjong Tiles (shop.brewtifully.com/products/12-holi-days-days-glam-holiday-christmas-mahjong-tiles)",
+    "4th of July sky American Mahjong Tiles (shop.brewtifully.com/products/4th-of-july-sky-american-mahjong-tiles)",
+    "A little Bug American Mahjong Tiles (shop.brewtifully.com/products/a-little-bug-american-mahjong-tiles)",
+    "Abstract Gothic Dessert Halloween Mahjong Tiles (shop.brewtifully.com/products/abstract-gothic-dessert-halloween-mahjong-tiles)",
+    "Abstract landscape American Mahjong Tiles (shop.brewtifully.com/products/abstract-landscape-american-mahjong-tiles)",
+    "Adventure Awaits American Mahjong Tiles (shop.brewtifully.com/products/adventure-awaits-american-mahjong-tiles)",
+    "Afternoon at the Sound American Mahjong Tiles (shop.brewtifully.com/products/afternoon-at-the-sound-american-mahjong-tiles)",
+    "Alice’s Day Out American Mahjong Tiles (shop.brewtifully.com/products/alice-s-day-out-american-mahjong-tiles)",
+    "Alpine Slopes Christmas Mahjong Tiles Geode series in blue (shop.brewtifully.com/products/alpine-slopes-christmas-mahjong-tiles-geode-series-in-blue)",
+    "American Mahjong Tiles (Traditional Porcelain Style) Blue sunflower (shop.brewtifully.com/products/american-mahjong-tiles-traditional-porcelain-style-img9936-img9937)",
+    "American Mahjong Tiles (Traditional Porcelain Style) Burgundy Sunflower (shop.brewtifully.com/products/american-mahjong-tiles-traditional-porcelain-style-img9936-img9944)",
+    "American Mahjong Tiles (Traditional Porcelain Style) Geode Series 1 Red fires (shop.brewtifully.com/products/american-mahjong-tiles-traditional-porcelain-style-geodeseries1white-marble-geodeseries1red-fires-img9936)",
+    "American Mahjong Tiles (Traditional Porcelain Style) Geode Series 1 white marble (shop.brewtifully.com/products/american-mahjong-tiles-traditional-porcelain-style-geodeseries1white-marble-geode-series-blue-gold-vein-img9936)",
+    "American Mahjong Tiles (Traditional Porcelain Style) Geode series  blue gold vein (shop.brewtifully.com/products/american-mahjong-tiles-traditional-porcelain-style-geode-series-blue-gold-vein-img9936)",
+    "American Mahjong Tiles (Traditional Porcelain Style) GeodeSeries1 green IMG9936 (shop.brewtifully.com/products/american-mahjong-tiles-traditional-porcelain-style-geodeseries1-green-img9936)",
+    "At the Pond American Mahjong Tiles (shop.brewtifully.com/products/at-the-pond-american-mahjong-tiles)",
+    "Baby Fox American Mahjong Tiles (shop.brewtifully.com/products/baby-fox-american-mahjong-tiles)",
+    "Bam Bird Gathering American Mahjong Tiles (shop.brewtifully.com/products/bam-bird-gathering-american-mahjong-tiles)",
+    "Batty folk art Gothic Dessert Halloween Mahjong Tiles multi layer (shop.brewtifully.com/products/batty-folk-art-gothic-dessert-halloween-mahjong-tiles-multi-layer)",
+    "Beach Architecture American Mahjong Tiles (shop.brewtifully.com/products/beach-architecture-american-mahjong-tiles)",
+    "Bird on a wire American Mahjong Tiles (shop.brewtifully.com/products/bird-on-a-wire-american-mahjong-tiles)",
+    "Bobcat and their dog American Mahjong Tiles (shop.brewtifully.com/products/bobcat-and-their-dog-american-mahjong-tiles)",
+    "Candy is Dandy American Mahjong Tiles (shop.brewtifully.com/products/candy-is-dandy-american-mahjong-tiles)",
+    "Childhood American Mahjong Tiles (shop.brewtifully.com/products/childhood-american-mahjong-tiles)",
+    "Chill Dude Snowman American Mahjong Tiles (shop.brewtifully.com/products/chill-dude-snowman-american-mahjong-tiles)",
+    "Chinoiserie Robin’s Egg Blue  American Mahjong Tiles (shop.brewtifully.com/products/chinoiserie-robin-s-egg-blue-american-mahjong-tiles)",
+    "Christmas Morn American Mahjong Tiles (shop.brewtifully.com/products/christmas-morn-american-mahjong-tiles)",
+    "Coastal Crab American Mahjong Tiles (shop.brewtifully.com/products/coastal-crab-american-mahjong-tiles)",
+    "Country Road American Mahjong Tiles (shop.brewtifully.com/products/country-road-american-mahjong-tiles)",
+    "Custom designed back American Mahjong tiles with traditional Chinese faces (shop.brewtifully.com/products/custom-designed-back-american-mahjong-tiles-with-traditional-chinese-faces)",
+    "Dream Gingerbread House American Mahjong Tiles (shop.brewtifully.com/products/dream-gingerbread-house-american-mahjong-tiles)",
+    "English Garden American Mahjong Tiles (shop.brewtifully.com/products/english-garden-american-mahjong-tiles)",
+    "Festive Paper Flowers American Mahjong Tiles (shop.brewtifully.com/products/festive-paper-flowers-american-mahjong-tiles)",
+    "Folk Batty American Mahjong Tiles (shop.brewtifully.com/products/folk-batty-american-mahjong-tiles)",
+    "Folk Dragon American Mahjong Tiles (shop.brewtifully.com/products/folk-dragon-american-mahjong-tiles)",
+    "Folk spider American Mahjong Tiles (shop.brewtifully.com/products/folk-spider-american-mahjong-tiles)",
+    "Folkier dragon American Mahjong Tiles (shop.brewtifully.com/products/folkier-dragon-american-mahjong-tiles)",
+    "Folksie Spider Pumpkin Hex Halloween Mahjong Tiles (shop.brewtifully.com/products/folksie-spider-pumpkin-hex-halloween-mahjong-tiles)",
+    "Gardening American Mahjong Tiles (shop.brewtifully.com/products/gardening-american-mahjong-tiles)"
+   ]
   },
   "brewtifully:miss-mats": {
    "brand": "Brewtifully",
    "first_seen": "2026-12-12T00:43+00:00",
-   "what": "154 mats in the store, not in FYM",
-   "last_seen": "2027-01-01T14:27+00:00",
+   "what": "151 mats in the store, not in FYM",
+   "last_seen": "2027-01-01T18:30+00:00",
    "owner": "FYM auto release (daily scheduled job, rebuild session builds it)",
    "due": "2026-12-19",
-   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page."
+   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page.",
+   "items": [
+    "2026 Matching Lamp for your Mat- LED Cordless Table Lamp for Mahjong (shop.brewtifully.com/products/2026-spring-design-led-cordless-table-lamp)",
+    "2026 Penguin Winter Collection (Made in the USA) - 2mm (shop.brewtifully.com/products/2026-penguin-winter-collection-2mm)",
+    "2026 Penguin Winter Collection (Made in the USA) - 3mm (shop.brewtifully.com/products/2026-penguin-winter-collection-3mm)",
+    "2026 Summer Design Collection (Made in the USA) - 2mm (shop.brewtifully.com/products/2026-summer-design-collection-2mm)",
+    "2026 Summer Design Collection (Made in the USA) - 3mm (shop.brewtifully.com/products/2026-summer-design-collection-3mm)",
+    "2026 Summer Special Mat- Monogram personalization (shop.brewtifully.com/products/2026-summer-special-mat-monogram-personalization)",
+    "All About Mats: Substrates, Printing & Affiliate Programs (shop.brewtifully.com/products/basic-mats-how-to-print-your-own-mahjong-mat)",
+    "Apple pickin’ - Mahjong Mat soft/smooth 33\"x33\" (Ship Rolled up) - Special price Autumn Season Mat (shop.brewtifully.com/products/apple-pickin-mahjong-mat-33x33-ship-rolled-up-special-price-autumn-season-mat)",
+    "Apple-pickin’ - Soft/smooth  Mahjong Mat 2mm or 3mm  31.5\"x31.5\" (Ship Rolled up) -Special price Autumn Season Mat (shop.brewtifully.com/products/apple-pickin-soft-smooth-mahjong-mat-2mm-or-3mm-31-5x31-5-ship-rolled-up-special-price-autumn-season-mat)",
+    "Bam bird folk art Mahjong Mat 31.5\"x31.5\" (Ship Rolled up) (shop.brewtifully.com/products/bam-bird-folk-art-mahjong-mat-31-5x31-5-ship-rolled-up)",
+    "Bam, it’s a birthday! Mahjong Mat 31.5\"x31.5\" (Ship Rolled up) (shop.brewtifully.com/products/bam-it-s-a-birthday-mahjong-mat-31-5x31-5-ship-rolled-up)",
+    "Bam-bam 'zon-Mahjong Mat 31.5\"x31.5\" (Ship Folded) (shop.brewtifully.com/products/bam-bam-mahjong-mat-31-5x31-5-ship-folded)",
+    "Beach inspired ‘zon Mahjong Mat 31.5\"x31.5\" (Ship Folded) (shop.brewtifully.com/products/beach-inspired-zon-mahjong-mat-31-5x31-5-ship-folded)",
+    "Bird circus Mahjong Mat 31.5\"x31.5\" (Ship Rolled up) (shop.brewtifully.com/products/bird-circus-mahjong-mat-31-5x31-5-ship-rolled-up)",
+    "Black in White- Mahjong Mat 31.5\"x31.5\" (Ship Rolled up) (shop.brewtifully.com/products/mahjong-mat-31-5x31-5-ship-rolled-up-10)",
+    "Bold floral Mahjong Mat 31.5\"x31.5\" (Ship Rolled up) (shop.brewtifully.com/products/bold-floral-mahjong-mat-31-5x31-5-ship-rolled-up)",
+    "Breakfast is butter with Mahjong Mahjong Mat Larger size: 33\"x33\" (Ship Rolled up) (shop.brewtifully.com/products/breakfast-is-butter-with-mahjong-mahjong-mat-33x33-ship-rolled-up)",
+    "Candy is Dandy Collection (Made in the USA) - 2mm (shop.brewtifully.com/products/candy-is-dandy-collection-2mm)",
+    "Candy is Dandy Collection (Made in the USA) - 3mm (shop.brewtifully.com/products/candy-is-dandy-collection-3mm)",
+    "Chinoiserie Collection (Made in the USA) - 2mm (shop.brewtifully.com/products/chinoiserie-collection-2mm)",
+    "Chinoiserie Collection (Made in the USA) - 3mm (shop.brewtifully.com/products/chinoiserie-collection-3mm)",
+    "Christmas in pink  Mahjong Mat 31.5\"x31.5\" (Ship Rolled up) (shop.brewtifully.com/products/christmas-in-pink-mahjong-mat-31-5x31-5-ship-rolled-up)",
+    "Coffee Time Mahjong Mat 31.5\"x31.5\" (Ship Rolled up) (shop.brewtifully.com/products/coffee-time-mahjong-mat-31-5x31-5-ship-rolled-up)",
+    "Cranes-Mahjong Mat 31.5\"x31.5\" (Ship Rolled up) (shop.brewtifully.com/products/cranes-mahjong-mat-31-5x31-5-ship-rolled-up)",
+    "Custom Coffee Time -CRKMahjong Mat 31.5\"x31.5\" (Ship Rolled up) (shop.brewtifully.com/products/custom-coffee-time-crkmahjong-mat-31-5x31-5-ship-rolled-up)",
+    "Custom Mod Mat 31.5\"x31.5\" (Ship Rolled up) (shop.brewtifully.com/products/custom-mod-mahjong-mat-31-5x31-5-ship-rolled-up)",
+    "Dear Diary- lilac Mahjong Mat 31.5\"x31.5\" (Ship Rolled up) (shop.brewtifully.com/products/dear-diary-lilac-mahjong-mat-31-5x31-5-ship-rolled-up)",
+    "Down on the farm Custom Mahjong Mat 31.5\"x31.5\" (Ship Rolled up) (shop.brewtifully.com/products/down-on-the-farm-custom-mahjong-mat-31-5x31-5-ship-rolled-up)",
+    "Farmers Market Mahjong Mat 31.5\"x31.5\" (Ship Rolled up) (shop.brewtifully.com/products/farmers-market-mahjong-mat-31-5x31-5-ship-rolled-up)",
+    "Folk Art - choice of colorway-Mahjong Mat 31.5\"x31.5\" (Ship Rolled up) (shop.brewtifully.com/products/folk-art-choice-of-colorway-mahjong-mat-31-5x31-5-ship-rolled-up)",
+    "Folk Art Christmas series Mahjong Mat 31.5\"x31.5\" (Ship Rolled up) (shop.brewtifully.com/products/folk-art-christmas-series-mahjong-mat-31-5x31-5-ship-rolled-up)",
+    "Folk Art Series-Mahjong Mat 31.5\"x31.5\" (Ship Rolled up) (shop.brewtifully.com/products/folk-art-series-mahjong-mat-31-5x31-5-ship-rolled-up)",
+    "Folk Birds in 4 color options Mahjong Mat 31.5\"x31.5\" (Ship Rolled up) (shop.brewtifully.com/products/folk-birds-on-navy-night-mahjong-mat-31-5x31-5-ship-rolled-up)",
+    "Folk Dragon Mahjong Mat 31.5\"x31.5\" (Ship Rolled up) (shop.brewtifully.com/products/folk-dragon-mahjong-mat-31-5x31-5-ship-rolled-up)",
+    "Folk art Halloween-Mahjong Mat 31.5\"x31.5\" (Ship Rolled up) (shop.brewtifully.com/products/folk-art-halloween-mahjong-mat-31-5x31-5-ship-rolled-up)",
+    "Folk art Home Series-Mahjong Mat 31.5\"x31.5\" (Ship Rolled up) (shop.brewtifully.com/products/folk-art-home-series-mahjong-mat-31-5x31-5-ship-rolled-up)",
+    "Folk art critter series - Mahjong Mat 31.5\"x31.5\" (Ship Rolled up) (shop.brewtifully.com/products/folk-art-critter-series-mahjong-mat-31-5x31-5-ship-rolled-up)",
+    "Folk art floral series - Mahjong Mat 31.5\"x31.5\" (Ship Rolled up) (shop.brewtifully.com/products/folk-art-floral-series-mahjong-mat-31-5x31-5-ship-rolled-up)",
+    "Folk art spider Mahjong Mat 31.5\"x31.5\" (Ship Rolled up) (shop.brewtifully.com/products/folk-art-spider-mahjong-mat-31-5x31-5-ship-rolled-up)",
+    "Get your goose Custom Mahjong Mat 31.5\"x31.5\" (Ship Rolled up) (shop.brewtifully.com/products/get-your-goose-custom-mahjong-mat-31-5x31-5-ship-rolled-up)"
+   ]
   },
   "brewtifully:miss-racks": {
    "brand": "Brewtifully",
    "first_seen": "2026-12-12T00:43+00:00",
    "what": "4 racks in the store, not in FYM",
-   "last_seen": "2027-01-01T14:27+00:00",
+   "last_seen": "2027-01-01T18:30+00:00",
    "owner": "FYM auto release (daily scheduled job, rebuild session builds it)",
    "due": "2026-12-19",
-   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page."
+   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page.",
+   "items": [
+    "4 Artistic White on Black Mahjong Tile Pusher Racks (shop.brewtifully.com/products/4-artistic-mahjong-tile-pusher-racks)",
+    "Extended Mahjong Rack Set of 4  Scalloped Magnetic Tile Pusher Bamboo (shop.brewtifully.com/products/extended-mahjong-rack-set-of-4-scalloped-magnetic-tile-pusher-bamboo)",
+    "Extended Mahjong Rack Set of 4  Scalloped Magnetic Tile Pusher Brown Rattan (shop.brewtifully.com/products/extended-mahjong-rack-set-of-4-scalloped-magnetic-tile-pusher-brown-rattan)",
+    "Extended Mahjong Rack Set of 4  Scalloped Magnetic Tile Pusher Choice of Pattern (shop.brewtifully.com/products/extended-mahjong-rack-set-of-4-scalloped-magnetic-tile-pusher-choice)"
+   ]
   },
   "spools:miss-tiles": {
    "brand": "Spools",
    "first_seen": "2026-12-12T00:43+00:00",
    "what": "1 tiles in the store, not in FYM",
-   "last_seen": "2027-01-01T14:27+00:00",
+   "last_seen": "2027-01-01T18:30+00:00",
    "owner": "FYM auto release (daily scheduled job, rebuild session builds it)",
    "due": "2026-12-19",
-   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page."
+   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page.",
+   "items": [
+    "YOUR LOGO on our Nautical Mahjong Tiles (spools.com/products/nautical-mahjong)"
+   ]
   },
   "spools:miss-mats": {
    "brand": "Spools",
    "first_seen": "2026-12-12T00:43+00:00",
    "what": "15 mats in the store, not in FYM",
-   "last_seen": "2027-01-01T14:27+00:00",
+   "last_seen": "2027-01-01T18:30+00:00",
    "owner": "FYM auto release (daily scheduled job, rebuild session builds it)",
    "due": "2026-12-19",
-   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page."
+   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page.",
+   "items": [
+    "Coral Reef OHBoN Studios Artist Mahjong Mat (spools.com/products/coral-reef-ohbon-studios-artist-mahjong-mat)",
+    "Disco Dot with Simple Middle Mahjong Mat (spools.com/products/disco-dot-with-simple-middle-mahjong-mat)",
+    "Emerald Night Christmas Mahjong Mat (spools.com/products/emerald-night-christmas-mahjong-mat)",
+    "Florida Flamingo Mahjong Mat (spools.com/products/florida-flamingo-mahjong-mat)",
+    "Forest Haze OHBoN Studios Artist Mahjong Mat (spools.com/products/forest-haze-ohbon-studios-artist-mahjong-mat)",
+    "Garland Christmas Mahjong Mat (spools.com/products/garland-christmas-mahjong-mat)",
+    "Giraffe Pattern OHBoN Studios Artist Mahjong Mat (spools.com/products/giraffe-pattern-ohbon-studios-artist-mahjong-mat)",
+    "Hanukkah Glow Mahjong Mat (spools.com/products/hanukkah-glow-mahjong-mat)",
+    "Ocean Jewel OHBoN Studios Artist Mahjong Mat (spools.com/products/ocean-jewel-ohbon-studios-artist-mahjong-mat)",
+    "Ocean Jewel with Instructions OHBoN Studios Artist Mahjong Mat (spools.com/products/ocean-jewel-with-instructions-ohbon-studios-artist-mahjong-mat)",
+    "Pickleball with Instructions Mahjong Mat (spools.com/products/pickleball-with-instructions-mahjong-mat)",
+    "Purple Peacock Circle Mahjong Mat (spools.com/products/purple-peacock-circle-mahjong-mat)",
+    "Save the TaTas Mahjong Mat (spools.com/products/save-the-tatas-mahjong-mat)",
+    "Willow & Wings Mahjong Mat (spools.com/products/willow-wings-mahjong-mat)",
+    "Winter Jewel Mahjong Mat (spools.com/products/winter-jewel-mahjong-mat)"
+   ]
   },
   "lemondropmj:miss-mats": {
    "brand": "Lemondrop Mahjong Co.",
    "first_seen": "2026-12-12T00:43+00:00",
-   "what": "1 mats in the store, not in FYM",
-   "last_seen": "2026-12-27T01:26+00:00",
+   "what": "4 mats in the store, not in FYM",
+   "last_seen": "2027-01-01T18:30+00:00",
    "owner": "FYM auto release (daily scheduled job, rebuild session builds it)",
    "due": "2026-12-19",
    "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page.",
-   "closed": "2026-12-27T14:26+00:00"
+   "items": [
+    "A Rosy Affair Mat (lemondropmahjongco.com/products/a-rosy-affair-mat)",
+    "Flamingo My Heart Mat (lemondropmahjongco.com/products/flamingo-my-heart-mat)",
+    "Gilded Garden Mat (lemondropmahjongco.com/products/gilded-garden-mat)",
+    "Pretty Fly in Pink Mat (lemondropmahjongco.com/products/pretty-fly-in-pink-mat)"
+   ]
   },
   "birdbamtiles:miss-racks": {
    "brand": "Bird Bam Tiles",
    "first_seen": "2026-12-12T00:43+00:00",
    "what": "2 racks in the store, not in FYM",
-   "last_seen": "2027-01-01T14:27+00:00",
+   "last_seen": "2027-01-01T18:30+00:00",
    "owner": "FYM auto release (daily scheduled job, rebuild session builds it)",
    "due": "2026-12-19",
-   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page."
+   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page.",
+   "items": [
+    "Blue Acrylic Scalloped Racks & Pushers | Set of 4 (birdbamtiles.com/products/blue-acrylic-scalloped-racks-pushers-set-of-4)",
+    "Clear Acrylic Scalloped Racks & Pushers | Set of 4 (birdbamtiles.com/products/clear-scalloped-acrylic-mahjong-racks)"
+   ]
   },
   "sweetjojomj:miss-mats": {
    "brand": "Sweet Jojo Mahjong",
    "first_seen": "2026-12-12T00:43+00:00",
    "what": "1 mats in the store, not in FYM",
-   "last_seen": "2027-01-01T14:27+00:00",
+   "last_seen": "2027-01-01T18:28+00:00",
    "owner": "FYM auto release (daily scheduled job, rebuild session builds it)",
    "due": "2026-12-19",
-   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page."
+   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page.",
+   "items": [
+    "Boho Floral Wildflower Black and Orange Collection Mahjong Mat for Table - Shipped Rolled (sweetjojomahjong.com/products/boho-floral-wildflower-black-orange-mahjong-mat-for-table-shipped-rolled)"
+   ],
+   "closed": "2027-01-01T18:29+00:00"
   },
   "sweetjojomj:miss-racks": {
    "brand": "Sweet Jojo Mahjong",
    "first_seen": "2026-12-12T00:43+00:00",
    "what": "12 racks in the store, not in FYM",
-   "last_seen": "2027-01-01T14:27+00:00",
+   "last_seen": "2027-01-01T18:30+00:00",
    "owner": "FYM auto release (daily scheduled job, rebuild session builds it)",
    "due": "2026-12-19",
-   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page."
+   "note": "First run ships 1.25.23 Dec 17; rows the rules exclude (search-only caps, Mahjong Studios mats, Splash tile sets, mini/travel) are logged as held with a reason on the What Went Into the App page.",
+   "items": [
+    "(20in.) Brown Tortoise Shell Premium Acrylic Mahjong Racks with Pushers & Travel Bag - Set of 4 (sweetjojomahjong.com/products/mahjrack20-acst-tort-dkbr-acrylic-mahjong-racks-with-pushers)",
+    "(20in.) Brown Tortoise Shell Premium Acrylic Scalloped Mahjong Racks with Pushers & Travel Bag - Set of 4 (sweetjojomahjong.com/products/mahjrack20-acsc-tort-dkbr-acrylic-mahjong-racks-with-pushers)",
+    "(20in.) Clear Premium Acrylic Mahjong Racks with Pushers & Travel Bag - Set of 4 (sweetjojomahjong.com/products/mahjrack20-acst-clear-acrylic-mahjong-racks-with-pushers)",
+    "(20in.) Clear Premium Acrylic Scalloped Mahjong Racks with Pushers & Travel Bag - Set of 4 (sweetjojomahjong.com/products/mahjrack20-acsc-clear-acrylic-mahjong-racks-with-pushers)",
+    "(20in.) Off White Pearl Premium Acrylic Mahjong Racks with Pushers & Travel Bag - Set of 4 (sweetjojomahjong.com/products/mahjrack20-acst-pearl-cream-acrylic-mahjong-racks-with-pushers)",
+    "(20in.) Off White Pearl Premium Acrylic Scalloped Mahjong Racks with Pushers & Travel Bag - Set of 4 (sweetjojomahjong.com/products/mahjrack20-acsc-pearl-cream-acrylic-mahjong-racks-with-pushers)",
+    "(20in.) Pink Pearl Premium Acrylic Mahjong Racks with Pushers & Travel Bag - Set of 4 (sweetjojomahjong.com/products/mahjrack20-acst-pearl-pk-acrylic-mahjong-racks-with-pushers)",
+    "(20in.) Pink Pearl Premium Acrylic Scalloped Mahjong Racks with Pushers & Travel Bag - Set of 4 (sweetjojomahjong.com/products/mahjrack20-acsc-pearl-pk-acrylic-mahjong-racks-with-pushers)",
+    "(20in.) Rattan Premium Acrylic Mahjong Racks with Pushers & Travel Bag - Set of 4 (sweetjojomahjong.com/products/mahjrack20-acst-rattan-acrylic-mahjong-racks-with-pushers)",
+    "(20in.) Rattan Premium Acrylic Scalloped Mahjong Racks with Pushers & Travel Bag - Set of 4 (sweetjojomahjong.com/products/mahjrack20-acsc-rattan-acrylic-mahjong-racks-with-pushers)",
+    "(20in.) White Pearl Premium Acrylic Mahjong Racks with Pushers & Travel Bag - Set of 4 (sweetjojomahjong.com/products/mahjrack20-acst-pearl-wh-acrylic-mahjong-racks-with-pushers)",
+    "(20in.) White Pearl Premium Acrylic Scalloped Mahjong Racks with Pushers & Travel Bag - Set of 4 (sweetjojomahjong.com/products/mahjrack20-acsc-pearl-wh-acrylic-mahjong-racks-with-pushers)"
+   ]
   },
   "viroramj:miss-mats": {
    "brand": "Virora Mahjong",
@@ -638,13 +1201,21 @@
    "brand": "Charleston Mahjong Club",
    "first_seen": "2026-12-22T14:32+00:00",
    "what": "1 tiles in the store, not in FYM",
-   "last_seen": "2027-01-01T14:27+00:00"
+   "last_seen": "2027-01-01T18:30+00:00",
+   "items": [
+    "BACK IN STOCK! The Après Ski Club Edition ™ (www.charlestonmahjongclub.com/products/apres-ski-edition-tile-set)"
+   ]
   },
   "tigredetartan:miss-mats": {
    "brand": "Tigre de Tartan",
    "first_seen": "2026-12-22T14:32+00:00",
    "what": "2 mats in the store, not in FYM",
-   "last_seen": "2027-01-01T14:27+00:00"
+   "last_seen": "2027-01-01T18:28+00:00",
+   "items": [
+    "Mahjong Mat, DOMINO FADED CAROLINA (tigredetartan.com/products/mahjong-mat-domino-faded-carolina)",
+    "Mahjong Mat, DOMINO OXBLOOD (tigredetartan.com/products/mahjong-mat-domino-oxblood)"
+   ],
+   "closed": "2027-01-01T18:29+00:00"
   },
   "macandmillermj:miss-racks": {
    "brand": "Mac + Miller Mahjong",
@@ -692,7 +1263,15 @@
    "brand": "Bloomjong",
    "first_seen": "2026-12-30T01:36+00:00",
    "what": "6 racks in the store, not in FYM",
-   "last_seen": "2027-01-01T14:27+00:00"
+   "last_seen": "2027-01-01T18:30+00:00",
+   "items": [
+    "Honeycomb Confetti Racks (bloomjong.com/products/honeycomb-confetti-racks)",
+    "Opalescent Scalloped Racks (bloomjong.com/products/opalescent-scalloped-racks)",
+    "Pink Lemonade Confetti Racks (bloomjong.com/products/pink-lemonade-confetti-racks)",
+    "Poolside Confetti Racks (bloomjong.com/products/poolside-confetti-racks)",
+    "Rosewater Confetti Racks (bloomjong.com/products/rosewater-confetti-racks)",
+    "Sea Glass Racks (bloomjong.com/products/sea-glass-wave-shaped-magnetic-mahjong-racks)"
+   ]
   }
  }
 }

@@ -1,4 +1,4 @@
-# Ten-question test, 2027-01-01 14:26 UTC: 8 of 10 answered from the ledgers
+# Ten-question test, 2027-01-01 18:25 UTC: 8 of 10 answered from the ledgers
 
 1. PASS: Is Averill's code live?
    page live=True, code on page=True, verified December 10, 2026
@@ -19,6 +19,6 @@
 9. PASS: Which scheduled jobs did not produce output today?
    2 of 10 tracked jobs red today
 10. FAIL: What did we earn yesterday, orders and dollars?
-   no 'Money: <day> closed N orders / $X' line in docs/reports/google-revenue/2026-12-31.md
+   no 'Money: <day> closed N orders / $X' line in docs/reports/google-revenue/2027-01-01.md
 
 Switch-over needs 10 of 10. Each FAIL names the ledger column still to build.

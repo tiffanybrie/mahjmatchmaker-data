@@ -103,6 +103,18 @@ def main(a):
     live = collections.defaultdict(lambda: collections.Counter())
     hn = lambda k: k.replace('www.', '', 1) if k.startswith('www.') else k
     keys = {hn(k) for k in set(T) | set(D['mats']) | set(D.get('racks', {}))}
+    # Jan 1: an item kept under an old key (e.g. ret:sorbet, a retired card brought back Dec 29 with the relaunch's link) counts
+    # by the store listing it links to: its saved store link (u0) or the product inside a discount link's redirect.
+    # Without this, OMM Sorbet showed as 'in the store, not in FYM' for weeks while the app sold it.
+    from urllib.parse import urlsplit, unquote
+    for _grp in (T, D['mats'], D.get('racks', {})):
+        for _o in _grp.values():
+            if not isinstance(_o, dict): continue
+            for _u in (_o.get('u0'), _o.get('u')):
+                if not _u: continue
+                _sp = urlsplit(_u); _path = _sp.path
+                if '/discount/' in _path and 'redirect=' in _sp.query: _path = unquote(_sp.query.split('redirect=', 1)[1].split('&', 1)[0])
+                if '/products/' in _path: keys.add(hn(_sp.netloc.lower()) + '/' + _path.split('/products/', 1)[1].strip('/').split('/')[0])
     for s in D['sets']:
         if not (s.get('hid') or T.get(s['tile'], {}).get('hid')): live[N(s.get('maker'))]['tiles'] += 1
     for kind, coll in (('mats', D['mats']), ('racks', D.get('racks', {}))):
@@ -138,6 +150,7 @@ def main(a):
         d = dom_of.get(k)
         items = snap.get(d, {}) if d else {}
         st, miss, skipped = collections.Counter(), collections.Counter(), collections.Counter()
+        missn = collections.defaultdict(list)   # Jan 1: name the missing items (she asked 'which OMM set is missing?' and the ledger had only counts)
         for h, x in items.items():
             kd = {'tiles': 'tiles', 'mat': 'mats', 'rack': 'racks'}.get(x.get('kind'))
             if not kd or not x.get('avail') or BAD.search(_pkg(x.get('title', '') + ' ' + h.replace('-', ' '))): continue
@@ -146,7 +159,7 @@ def main(a):
             st[kd] += 1
             if hn(f'{d}/{h}') not in keys:
                 if _excused(d, h, x): skipped[kd] += 1   # Dec 23: held/rejected by the release with a written reason (carry/dupes)
-                else: miss[kd] += 1
+                else: miss[kd] += 1; missn[kd].append(f"{x.get('title') or h} ({d}/products/{h})")
         plat = nonshop[d]['platform'] if d in nonshop else ('Shopify' if d else (xplat.get(k, (None, None))[1] or 'unknown'))
         reader = ('nonshopify_watch (' + nonshop[d]['method'] + ')') if d in nonshop else ('partner watch (Shopify)' if d else 'NONE: no job reads this store')
         rule = curated.get(k, {}).get('tile_rules') or curated.get(k, {}).get('rule') or ''
@@ -167,6 +180,7 @@ def main(a):
             gid = f'{k}:{g[0]}'; seen.add(gid)
             row = gaps['gaps'].setdefault(gid, {'brand': p['brand'], 'first_seen': NOW.isoformat(timespec='minutes')})
             row['what'] = g[1]; row['last_seen'] = NOW.isoformat(timespec='minutes')
+            if g[0].startswith('miss-'): row['items'] = sorted(missn[g[0][5:]])[:40]
             age = (NOW - _aw(row['first_seen'])).total_seconds() / 3600
             if g[0] == 'missing' and not row.get('owner'):
                 A.append(f"PARTNER ALARM: {p['brand']} is a partner and has NOTHING in the live Find Your Mat-ch ({plat}; {reader}). No owner yet.")
