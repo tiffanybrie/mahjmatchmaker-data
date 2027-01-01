@@ -1,11 +1,11 @@
-# Partner launches & restocks (2026-12-31 23:24 UTC)
+# Partner launches & restocks (2027-01-01 14:24 UTC)
 
 ## Since last run: 0 to act on
 
 ## Created/published in the last 7 days (tiles, mats, racks)
 
 ## Stores
-- amahjline.com: not checkable (not Shopify or blocked)
+- amahjline.com: ok 37 products
 - birdandbamboo.com: not checkable (not Shopify or blocked)
 - birdbamtiles.com: not checkable (not Shopify or blocked)
 - bloomjong.com: not checkable (not Shopify or blocked)
@@ -16,23 +16,23 @@
 - mahjilune.com: not checkable (not Shopify or blocked)
 - mahjmood.com: not checkable (not Shopify or blocked)
 - mahjongco.com: not checkable (not Shopify or blocked)
-- mahjongregister.com: ok 94 products
-- mahjongstudios.com: not checkable (not Shopify or blocked)
+- mahjongregister.com: not checkable (not Shopify or blocked)
+- mahjongstudios.com: ok 163 products
 - mahjpit.co: not checkable (not Shopify or blocked)
 - mahjsquadshop.com: not checkable (not Shopify or blocked)
-- maisonmahj.com: ok 45 products
+- maisonmahj.com: not checkable (not Shopify or blocked)
 - minimahjer.com: not checkable (not Shopify or blocked)
 - missmahjong.com: not checkable (not Shopify or blocked)
 - myfairmahjong.com: not checkable (not Shopify or blocked)
 - nolijune.com: not checkable (not Shopify or blocked)
-- peacelovemahjong.com: not checkable (not Shopify or blocked)
+- peacelovemahjong.com: ok 96 products
 - rebeccaillustrated.com: not checkable (not Shopify or blocked)
 - shop.andersruff.com: not checkable (not Shopify or blocked)
 - shop.brewtifully.com: not checkable (not Shopify or blocked)
 - soireeallday.co: not checkable (not Shopify or blocked)
 - splashofcolorco.com: not checkable (not Shopify or blocked)
 - spools.com: not checkable (not Shopify or blocked)
-- sundaymahjong.com: ok 88 products
+- sundaymahjong.com: not checkable (not Shopify or blocked)
 - sweetjojomahjong.com: not checkable (not Shopify or blocked)
 - talamahj.com: not checkable (not Shopify or blocked)
 - themahjonghouse.com: not checkable (not Shopify or blocked)
@@ -41,7 +41,7 @@
 - tigredetartan.com: not checkable (not Shopify or blocked)
 - www.averillmahjong.com: not checkable (not Shopify or blocked)
 - www.bambirdboutique.com: not checkable (not Shopify or blocked)
-- www.bamletsmahjong.com: ok 69 products
+- www.bamletsmahjong.com: not checkable (not Shopify or blocked)
 - www.bespokemahjong.com: not checkable (not Shopify or blocked)
 - www.charlestonmahjongclub.com: not checkable (not Shopify or blocked)
 - www.fait-a-main.com: not checkable (not Shopify or blocked)

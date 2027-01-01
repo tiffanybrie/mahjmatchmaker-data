@@ -4,11 +4,11 @@
  "this_week": [
   {
    "partner": true,
-   "urgency": "SOON",
+   "urgency": "NOW",
    "found": "2026-12-30T09:35",
    "date": "2027-01-01",
    "day": "Fri 1/1",
-   "time": "Fri 1/1 5pm PT (7pm CT) - preorders open",
+   "time": "TONIGHT Fri 1/1 5pm PT (8pm ET): preorders open",
    "brand": "Virora Mahjong",
    "tag": "tiles",
    "what": "Charmille, a new tile set with pearly pink swirls and a pop of cherry red, opens for preorder Fri 1/1 at 5pm PT (7pm CT). $299.",
@@ -1468,7 +1468,7 @@
   },
   {
    "partner": true,
-   "urgency": "SOON",
+   "urgency": "NOW",
    "found": "2026-12-28T18:30",
    "date": "2027-01-01",
    "day": "Fri 1/1",
@@ -9571,6 +9571,24 @@
  ],
  "sales": [
   {
+   "brand": "Sweet Jojo Mahjong",
+   "partner": true,
+   "approved": true,
+   "tag": "sale",
+   "urgency": "NOW",
+   "found": "2027-01-01T09:45",
+   "date": "2027-01-01",
+   "day": "Fri 1/1",
+   "time": "live now through Wed 1/6 at 9am ET",
+   "ends": "2027-01-06",
+   "what": "New Year price drop: the Green Hat and Blue Tiger tile sets are $150.99 each (regularly $179.99). Code MAHJMATCH takes another 10% off, for $135.89 each.",
+   "source": "brand affiliate email Fri 1/1",
+   "source_kind": "email",
+   "buy": "https://sweetjojomahjong.com/?sca_ref=12665306.DKXh0PCIjG055V",
+   "url": "https://sweetjojomahjong.com/american-mahjong-tile-set-160pc-green",
+   "affiliate_terms": "Sweet Jojo email Jan 1 (Riley): affiliate code gives an additional 10% off the sale price; applies only to the Green Hat and Blue Tiger tile sets."
+  },
+  {
    "brand": "Anders Ruff",
    "partner": true,
    "approved": true,
@@ -11235,6 +11253,25 @@
    "approved": null,
    "hidden": true,
    "action": "HIDDEN Jan 1: the sale ended 2026-12-31."
+  },
+  {
+   "brand": "Mahj Squad",
+   "partner": true,
+   "approved": null,
+   "tag": "sale",
+   "urgency": "NOW",
+   "found": "2027-01-01T09:45",
+   "date": "2026-12-31",
+   "day": "Thu 12/31",
+   "time": "live now, no end date given",
+   "ends": "",
+   "what": "After-Christmas sale: 35% off the remaining Mint Nutcracker tile sets and Christmas mats while they last.",
+   "source": "IG post Thu 12/31 12:50pm ET",
+   "source_kind": "social",
+   "source_link": "https://www.instagram.com/p/DhnzSyiBHsE/",
+   "buy": "https://mahjsquad.com",
+   "url": "https://mahjsquad.com",
+   "nocode": true
   }
  ],
  "nonpartners": [
@@ -11365,7 +11402,7 @@
    "url": "https://themahjonghouse.com/collections/the-classic-collection"
   }
  ],
- "updated": "2027-01-01T00:05",
+ "updated": "2027-01-01T09:45",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
