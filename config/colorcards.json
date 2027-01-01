@@ -676,29 +676,34 @@
    "brand": "Sunday Mahjong",
    "tile": "assets/tiles/album/sunday-blues.png",
    "tag": [
-    "10 mats she's said yes to",
-    "so far (swipe in progress)"
+    "Ivory faces framed in gold,",
+    "with navy, cornflower & sky aqua"
    ],
    "mats": [
-    "Blue Diamond",
-    "Spring Awakening Warm Honey",
+    "Handbook Plaid",
+    "Bold Blooms",
     "Golden Gingham"
    ],
    "mat_imgs": {
-    "Blue Diamond": "assets/colorcards/sunday-blues/mats/blue-diamond-sunday-mahjong.jpg",
-    "Spring Awakening Warm Honey": "assets/colorcards/sunday-blues/mats/spring-awakening-warm-honey-mahjong-row-co.jpg",
-    "Golden Gingham": "assets/colorcards/sunday-blues/mats/golden-gingham-sunday-mahjong.jpg"
+    "Handbook Plaid": "assets/albums/sunday-blues/mats/tigre-de-tartan-handbook-plaid.jpg",
+    "Bold Blooms": "assets/albums/sunday-blues/mats/sunday-mahjong-bold-blooms-premium.jpg",
+    "Golden Gingham": "assets/albums/sunday-blues/mats/sunday-mahjong-golden-gingham-premium.jpg"
    },
    "rack_imgs": {
-    "Peace Love Mahjong Navy": "assets/racks/card/peace-love-mahjong-navy.png",
-    "Bam Bird Boutique Walnut": "assets/racks/card/bam-bird-boutique-walnut.png",
-    "Middle & Main Hawksbill Heritage Tortoise": "assets/racks/card/middle--main-hawksbill-heritage-tortoise.png"
+    "Peace Love Mahjong Oak": "assets/racks/card/peace-love-mahjong-oak.png",
+    "Bird & Bamboo Cream": "assets/racks/card/bird-bamboo-cream.png",
+    "Bam Bird Boutique Walnut": "assets/racks/card/bam-bird-boutique-walnut.png"
    },
    "shop": "Shop Sunday Blues · Sunday Mahjong",
    "shop_m": "Shop Sunday Blues · Sunday Mahjong",
-   "racks_source": "PROPOSAL (no Rack Picks final list yet; Claude picked by colour, pending her OK)",
-   "mats_source": "her swipe-book YES votes so far (db sundaysets), picked by colour; not final album picks",
-   "_oct29": "Colour card BEFORE the swipe (doc 86b), built Oct 29 after the book went out without one. Colours measured from the canonical album pile (saturated-ink medians by hue family) and checked by eye."
+   "racks_source": "Tiffany Jan 1 2027 4:02pm: Oak + Bird & Bamboo Cream are a yes; Walnut kept on the profile from the card she had",
+   "mats_source": "top of her own saved card order (review page, Jan 1 2027)",
+   "_oct29": "Colour card BEFORE the swipe (doc 86b), built Oct 29 after the book went out without one. Colours measured from the canonical album pile (saturated-ink medians by hue family) and checked by eye.",
+   "profile_racks": [
+    "Peace Love Mahjong Oak",
+    "Bird & Bamboo Cream",
+    "Bam Bird Boutique Walnut"
+   ]
   },
   "plum-panda": {
    "name": "Plum Panda",

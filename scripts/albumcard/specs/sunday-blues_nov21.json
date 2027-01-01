@@ -14,7 +14,14 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": true,
-   "order": 1
+   "order": 1,
+   "img": "assets/albums/sunday-blues/mats/oh-my-mahjong-heron.jpg",
+   "fym": "www.ohmymahjong.com/heron-mat-in-tube",
+   "mat_racks": [
+    "Miss Mahjong Iridescent Opal Scalloped",
+    "Miss Mahjong Peach Sorbet Scalloped"
+   ],
+   "mat_racks_by": "Tiffany note Jan 1 2027 3:18pm"
   },
   {
    "group": "yes",
@@ -24,7 +31,14 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": true,
-   "order": 2
+   "order": 2,
+   "img": "assets/albums/sunday-blues/mats/tigre-de-tartan-handbook-plaid.jpg",
+   "fym": "tigredetartan.com/mahjong-mat-handbook-plaid",
+   "mat_racks": [
+    "Bird & Bamboo Evergreen",
+    "Peace Love Mahjong Acrylic Burl"
+   ],
+   "mat_racks_by": "Tiffany note Jan 1 2027 3:18pm"
   },
   {
    "group": "yes",
@@ -34,7 +48,14 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": true,
-   "order": 3
+   "order": 3,
+   "img": "assets/albums/sunday-blues/mats/charleston-mahjong-club-brown-vegan-leather.jpg",
+   "fym": "charlestonmahjongclub.com/new-brown-vegan-leather-mahjong-mat-w-carrying-bag-copy",
+   "mat_racks": [
+    "Peace Love Mahjong Acrylic Burl",
+    "Bam Bird Boutique Walnut"
+   ],
+   "mat_racks_by": "Tiffany note Jan 1 2027 3:18pm"
   },
   {
    "group": "yes",
@@ -44,7 +65,14 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": true,
-   "order": 4
+   "order": 4,
+   "img": "assets/albums/sunday-blues/mats/sunday-mahjong-bold-blooms-premium.jpg",
+   "fym": "sundaymahjong.com/bold-blooms-premium-mahjong-mat",
+   "mat_racks": [
+    "Bird & Bamboo Red",
+    "Bird & Bamboo Dark Navy"
+   ],
+   "mat_racks_by": "Tiffany saw round 1, no change asked"
   },
   {
    "group": "yes",
@@ -54,7 +82,14 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": true,
-   "order": 5
+   "order": 5,
+   "img": "assets/albums/sunday-blues/mats/sunday-mahjong-golden-gingham-premium.jpg",
+   "fym": "sundaymahjong.com/golden-gingham-premium-mahjong-mat",
+   "mat_racks": [
+    "Peace Love Mahjong Acrylic Burl",
+    "Bam Bird Boutique Walnut"
+   ],
+   "mat_racks_by": "Tiffany note Jan 1 2027 3:18pm"
   },
   {
    "group": "yes",
@@ -65,7 +100,14 @@
    "retired": false,
    "tnt": true,
    "order": 6,
-   "name_full": "Year of the Dragon - Periwinkle"
+   "name_full": "Year of the Dragon - Periwinkle",
+   "img": "assets/albums/sunday-blues/mats/bespoke-mahjong-year-of-the-dragon-periwinkle.jpg",
+   "fym": "www.bespokemahjong.com/year-of-the-dragon-periwinkle",
+   "mat_racks": [
+    "Bird & Bamboo Radish",
+    "Bird & Bamboo Pistachio"
+   ],
+   "mat_racks_by": "Tiffany saw round 1, no change asked"
   },
   {
    "group": "yes",
@@ -77,7 +119,13 @@
    "tnt": true,
    "order": 7,
    "img": "assets/albums/sunday-blues/mats/bougie-mahjong-linen-blossom.jpg",
-   "rerender": "Re-rendered Dec 31 2026 at 2x from Bougie's 4724px flat photo (front-mat-linen-blossom.png); soft painted art, allowed in config/card-sharpness-ok.json"
+   "rerender": "Re-rendered Dec 31 2026 at 2x from Bougie's 4724px flat photo (front-mat-linen-blossom.png); soft painted art, allowed in config/card-sharpness-ok.json",
+   "fym": "bougiemahjong.com/linen-blossom-mahjong-mat",
+   "mat_racks": [
+    "Bird & Bamboo Yellow",
+    "Peace Love Mahjong Acrylic Burl"
+   ],
+   "mat_racks_by": "Tiffany saw round 1, no change asked"
   },
   {
    "group": "yes",
@@ -87,7 +135,14 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 8
+   "order": 8,
+   "img": "assets/albums/sunday-blues/mats/sunday-mahjong-coastal-grandma-premium.jpg",
+   "fym": "sundaymahjong.com/coastal-grandma-premium-mahjong-mat",
+   "mat_racks": [
+    "Peace Love Mahjong Acrylic Burl",
+    "Bam Bird Boutique Walnut"
+   ],
+   "mat_racks_by": "Main Jan 1: was Cream, same as the new tile rack (Tiffany picks stand elsewhere)"
   },
   {
    "group": "yes",
@@ -97,7 +152,14 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 9
+   "order": 9,
+   "img": "assets/albums/sunday-blues/mats/sunday-mahjong-blue-diamond-premium.jpg",
+   "fym": "sundaymahjong.com/blue-diamond-premium-mahjong-mat",
+   "mat_racks": [
+    "Bird & Bamboo Cadet",
+    "Bird & Bamboo French Blue"
+   ],
+   "mat_racks_by": "Tiffany saw round 1, no change asked"
   },
   {
    "group": "yes",
@@ -107,7 +169,20 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 10
+   "order": 10,
+   "img": "assets/albums/sunday-blues/mats/sunday-mahjong-vegan-leather-premium.jpg",
+   "fym": "sundaymahjong.com/vegan-leather-premium-mahjong-mat",
+   "mat_racks": [
+    "Peace Love Mahjong Acrylic Burl",
+    "Bird & Bamboo Retro Mustard"
+   ],
+   "mat_racks_by": "Tiffany saw round 1, no change asked",
+   "box": [
+    0,
+    0,
+    972,
+    999
+   ]
   },
   {
    "group": "yes",
@@ -117,7 +192,14 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 11
+   "order": 11,
+   "img": "assets/albums/sunday-blues/mats/sunday-mahjong-gaylord-premium.jpg",
+   "fym": "sundaymahjong.com/gaylord-premium-mahjong-mat",
+   "mat_racks": [
+    "Bird & Bamboo Seafoam",
+    "Bird & Bamboo Evergreen"
+   ],
+   "mat_racks_by": "Tiffany saw round 1, no change asked"
   },
   {
    "group": "yes",
@@ -127,7 +209,14 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 12
+   "order": 12,
+   "img": "assets/albums/sunday-blues/mats/sunday-mahjong-sunday-premium.jpg",
+   "fym": "sundaymahjong.com/sunday-premium-mahjong-mat",
+   "mat_racks": [
+    "Bird & Bamboo Forest Green",
+    "Bird & Bamboo Pistachio"
+   ],
+   "mat_racks_by": "Tiffany saw round 1, no change asked"
   },
   {
    "group": "yes",
@@ -137,7 +226,14 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 13
+   "order": 13,
+   "img": "assets/albums/sunday-blues/mats/sunday-mahjong-rattan.jpg",
+   "fym": "sundaymahjong.com/rattan-premium-mahjong-mat",
+   "mat_racks": [
+    "Peace Love Mahjong Acrylic Burl",
+    "Bird & Bamboo Matcha"
+   ],
+   "mat_racks_by": "Tiffany saw round 1, no change asked"
   },
   {
    "group": "yes",
@@ -147,7 +243,14 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 14
+   "order": 14,
+   "img": "assets/albums/sunday-blues/mats/sunday-mahjong-festive-plaid-premium.jpg",
+   "fym": "sundaymahjong.com/festive-plaid-premium-mahjong-mat",
+   "mat_racks": [
+    "Bird & Bamboo Radish",
+    "Bird & Bamboo Brick Red"
+   ],
+   "mat_racks_by": "Tiffany saw round 1, no change asked"
   },
   {
    "group": "yes",
@@ -158,7 +261,14 @@
    "retired": false,
    "tnt": false,
    "order": 15,
-   "name_full": "Bespoke x Brooks Brothers Oxford Classic (Side B: Navy)"
+   "name_full": "Bespoke x Brooks Brothers Oxford Classic (Side B: Navy)",
+   "img": "assets/albums/sunday-blues/mats/bespoke-mahjong-oxford-classic-navy.jpg",
+   "fym": "www.bespokemahjong.com/double-sided-mat-double-the-fun-bespoke-x-brooks-brothers-oxford-classic#side-b",
+   "mat_racks": [
+    "Bird & Bamboo Blackboard Black",
+    "Bird & Bamboo Cadet"
+   ],
+   "mat_racks_by": "Tiffany saw round 1, no change asked"
   },
   {
    "group": "yes",
@@ -170,7 +280,13 @@
    "tnt": false,
    "order": 16,
    "img": "assets/albums/sunday-blues/mats/bam-bird-boutique-deco-dragon-indigo.jpg",
-   "rerender": "Re-rendered Dec 31 2026 at 2x from Bam Bird's 4000x6000 Indigo variant photo (BamBird_Origami_and_others-181.jpg)"
+   "rerender": "Re-rendered Dec 31 2026 at 2x from Bam Bird's 4000x6000 Indigo variant photo (BamBird_Origami_and_others-181.jpg)",
+   "fym": "www.bambirdboutique.com/deco-neoprene-mahjong-mat-copy-2?v=67663098282293",
+   "mat_racks": [
+    "Bird & Bamboo Blackboard Black",
+    "Bird & Bamboo Harbor Blue"
+   ],
+   "mat_racks_by": "Tiffany saw round 1, no change asked"
   },
   {
    "group": "yes",
@@ -181,7 +297,14 @@
    "retired": false,
    "tnt": false,
    "order": 17,
-   "name_full": "Vegan Leather – Navy"
+   "name_full": "Vegan Leather – Navy",
+   "img": "assets/albums/sunday-blues/mats/bam-bird-boutique-navy-vegan-leather.jpg",
+   "fym": "www.bambirdboutique.com/origami-leather-mat?v=51358452613429",
+   "mat_racks": [
+    "Bird & Bamboo Blackboard Black",
+    "Bird & Bamboo Cadet"
+   ],
+   "mat_racks_by": "Tiffany saw round 1, no change asked"
   },
   {
    "group": "yes",
@@ -191,7 +314,14 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 18
+   "order": 18,
+   "img": "assets/albums/sunday-blues/mats/anders-ruff-harbor-house.jpg",
+   "fym": "shop.andersruff.com/harbor-house-mahjong-mat",
+   "mat_racks": [
+    "Bird & Bamboo Tiffany Dusk",
+    "Bird & Bamboo Dark Navy"
+   ],
+   "mat_racks_by": "Tiffany saw round 1, no change asked"
   },
   {
    "group": "yes",
@@ -201,7 +331,14 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 19
+   "order": 19,
+   "img": "assets/albums/sunday-blues/mats/oh-my-mahjong-jade.jpg",
+   "fym": "www.ohmymahjong.com/jade-mat-in-tube",
+   "mat_racks": [
+    "Bird & Bamboo French Blue",
+    "Bird & Bamboo Harbor Blue"
+   ],
+   "mat_racks_by": "Tiffany saw round 1, no change asked"
   },
   {
    "group": "yes",
@@ -211,7 +348,14 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 20
+   "order": 20,
+   "img": "assets/albums/sunday-blues/mats/hip-hip-mahjong-man-of-the-house.jpg",
+   "fym": "www.hiphipmahjong.com/man-of-the-house-mahjong-mat",
+   "mat_racks": [
+    "Bird & Bamboo Radish",
+    "Bird & Bamboo Dark Teal"
+   ],
+   "mat_racks_by": "Tiffany saw round 1, no change asked"
   },
   {
    "group": "yes",
@@ -221,7 +365,14 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 21
+   "order": 21,
+   "img": "assets/albums/sunday-blues/mats/wren-mats-the-blues.jpg",
+   "fym": "www.wrenmats.com/the-blues",
+   "mat_racks": [
+    "Bird & Bamboo Cadet",
+    "Bird & Bamboo Cornflower Blue"
+   ],
+   "mat_racks_by": "Tiffany saw round 1, no change asked"
   },
   {
    "group": "yes",
@@ -232,7 +383,14 @@
    "retired": false,
    "tnt": false,
    "order": 22,
-   "name_full": "Calista Neoprene"
+   "name_full": "Calista Neoprene",
+   "img": "assets/albums/sunday-blues/mats/britt-mills-calista.jpg",
+   "fym": "brittmillsdesign.com/lucy-neoprene-mahjong-mat",
+   "mat_racks": [
+    "Bird & Bamboo Pistachio",
+    "Bird & Bamboo Blackboard Black"
+   ],
+   "mat_racks_by": "Tiffany saw round 1, no change asked"
   },
   {
    "group": "yes",
@@ -243,7 +401,14 @@
    "retired": false,
    "tnt": false,
    "order": 23,
-   "name_full": "Peacock Garden Leatherette"
+   "name_full": "Peacock Garden Leatherette",
+   "img": "assets/albums/sunday-blues/mats/britt-mills-peacock-garden.jpg",
+   "fym": "brittmillsdesign.com/peacock-garden-leatherette-mahjong-mat",
+   "mat_racks": [
+    "Bird & Bamboo Blackboard Black",
+    "Bird & Bamboo Avocado"
+   ],
+   "mat_racks_by": "Tiffany saw round 1, no change asked"
   },
   {
    "group": "yes",
@@ -253,7 +418,14 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 24
+   "order": 24,
+   "img": "assets/albums/sunday-blues/mats/mahjong-row-and-co-midnight-garden.jpg",
+   "fym": "mahjongrowandco.com/midnight-garden-mat",
+   "mat_racks": [
+    "Bird & Bamboo Blackboard Black",
+    "Peace Love Mahjong Acrylic Burl"
+   ],
+   "mat_racks_by": "Tiffany saw round 1, no change asked"
   },
   {
    "group": "yes",
@@ -263,7 +435,14 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 25
+   "order": 25,
+   "img": "assets/albums/sunday-blues/mats/britt-mills-enchanted.jpg",
+   "fym": "brittmillsdesign.com/enchanted-neoprene-mahjong-mat-arriving-late-november",
+   "mat_racks": [
+    "Bird & Bamboo Cadet",
+    "Bird & Bamboo Carrot"
+   ],
+   "mat_racks_by": "Tiffany saw round 1, no change asked"
   },
   {
    "group": "yes",
@@ -274,7 +453,13 @@
    "retired": false,
    "tnt": false,
    "order": 26,
-   "name_full": "Midnight Wildflowers with Camel Fringe"
+   "name_full": "Midnight Wildflowers with Camel Fringe",
+   "img": "assets/albums/sunday-blues/mats/tala-mahj-midnight-wildflowers.jpg",
+   "fym": "talamahj.com/midnight-meadow-mahjong-mat-with-suede-fringe",
+   "mat_racks": [
+    "Peace Love Mahjong Acrylic Burl"
+   ],
+   "mat_racks_by": "Tiffany saw round 1, no change asked"
   },
   {
    "group": "yes",
@@ -284,7 +469,14 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 27
+   "order": 27,
+   "img": "assets/albums/sunday-blues/mats/mahjong-by-si-highland-heritage-plaid.jpg",
+   "fym": "mahjongco.com/mahjong-by-si-highland-house-mahjong-mat",
+   "mat_racks": [
+    "Bird & Bamboo Evergreen",
+    "Bird & Bamboo Blackboard Black"
+   ],
+   "mat_racks_by": "Tiffany saw round 1, no change asked"
   },
   {
    "group": "yes",
@@ -294,7 +486,14 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 28
+   "order": 28,
+   "img": "assets/albums/sunday-blues/mats/lets-be-besties-the-mariner.jpg",
+   "fym": "letsbebesties.com/the-mariner-mahjong-mat",
+   "mat_racks": [
+    "Bird & Bamboo Evergreen",
+    "Bird & Bamboo Harbor Blue"
+   ],
+   "mat_racks_by": "Tiffany saw round 1, no change asked"
   },
   {
    "group": "yes",
@@ -304,7 +503,14 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 29
+   "order": 29,
+   "img": "assets/albums/sunday-blues/mats/mahj-and-moon-citrus-chinoiserie.jpg",
+   "fym": "mahjandmoon.com/citrus-chinoiserie-mahjong-mat",
+   "mat_racks": [
+    "Bird & Bamboo Dark Blue",
+    "Bird & Bamboo Jade"
+   ],
+   "mat_racks_by": "Tiffany saw round 1, no change asked"
   },
   {
    "group": "yes",
@@ -314,7 +520,14 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 30
+   "order": 30,
+   "img": "assets/albums/sunday-blues/mats/lets-be-besties-the-speakeasy.jpg",
+   "fym": "letsbebesties.com/the-speakeasy-mahjong-mat",
+   "mat_racks": [
+    "Bird & Bamboo Blackboard Black",
+    "Bird & Bamboo Red"
+   ],
+   "mat_racks_by": "Tiffany saw round 1, no change asked"
   },
   {
    "group": "yes",
@@ -324,7 +537,13 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 31
+   "order": 31,
+   "img": "assets/albums/sunday-blues/mats/britt-mills-dabney.jpg",
+   "fym": "brittmillsdesign.com/dabney-neoprene-mahjong-mat-arriving-late-october",
+   "mat_racks": [
+    "Bird & Bamboo Mauve"
+   ],
+   "mat_racks_by": "Tiffany saw round 1, no change asked"
   },
   {
    "group": "yes",
@@ -334,7 +553,14 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 32
+   "order": 32,
+   "img": "assets/albums/sunday-blues/mats/anders-ruff-midnight-peacock.jpg",
+   "fym": "shop.andersruff.com/midnight-peacock-mahjong-mat",
+   "mat_racks": [
+    "Bird & Bamboo Evergreen",
+    "Bird & Bamboo Jade"
+   ],
+   "mat_racks_by": "Tiffany saw round 1, no change asked"
   },
   {
    "group": "yes",
@@ -344,7 +570,14 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 33
+   "order": 33,
+   "img": "assets/albums/sunday-blues/mats/mahj-and-moon-blue-heritage-toile.jpg",
+   "fym": "mahjandmoon.com/blue-heritage-toile-mahjong-mat",
+   "mat_racks": [
+    "Bird & Bamboo Harbor Blue",
+    "Bird & Bamboo Tiffany Dusk"
+   ],
+   "mat_racks_by": "Tiffany saw round 1, no change asked"
   },
   {
    "group": "yes",
@@ -356,7 +589,12 @@
    "tnt": false,
    "order": 34,
    "img": "assets/albums/sunday-blues/mats/bam-bird-boutique-deco.jpg",
-   "rerender": "Renamed from 'Deco Neoprene' (material word out of the title, Dec 10 rule); re-rendered Dec 31 2026 at 2x from Bam Bird's flat 3517x5276 photo"
+   "rerender": "Renamed from 'Deco Neoprene' (material word out of the title, Dec 10 rule); re-rendered Dec 31 2026 at 2x from Bam Bird's flat 3517x5276 photo",
+   "fym": "www.bambirdboutique.com/deco-neoprene-mahjong-mat",
+   "mat_racks": [
+    "Bird & Bamboo Harbor Blue"
+   ],
+   "mat_racks_by": "Tiffany saw round 1, no change asked"
   },
   {
    "group": "yes",
@@ -369,7 +607,13 @@
    "order": 35,
    "name_full": "MCM – Geo Bloom- Blue",
    "img": "assets/albums/sunday-blues/mats/bam-bird-boutique-mcm-geo-bloom-blue.jpg",
-   "rerender": "Re-rendered Dec 31 2026 at 2x from Bam Bird's 3834x5751 photo (mcm-neoprene-mahjong-mats listing image 21; corner crop, turned 180 degrees so the leaf border runs top and left as on the old card). The old listing handle is gone; the mat is sold under mcm-neoprene-mahjong-mats (Geo Bloom- Blue)."
+   "rerender": "Re-rendered Dec 31 2026 at 2x from Bam Bird's 3834x5751 photo (mcm-neoprene-mahjong-mats listing image 21; corner crop, turned 180 degrees so the leaf border runs top and left as on the old card). The old listing handle is gone; the mat is sold under mcm-neoprene-mahjong-mats (Geo Bloom- Blue).",
+   "fym": "www.bambirdboutique.com/mcm-neoprene-mahjong-mats?v=geo-bloom-blue",
+   "mat_racks": [
+    "Bird & Bamboo Icy Mint",
+    "Bird & Bamboo French Blue"
+   ],
+   "mat_racks_by": "Tiffany saw round 1, no change asked"
   },
   {
    "group": "yes",
@@ -379,7 +623,13 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 36
+   "order": 36,
+   "img": "assets/albums/sunday-blues/mats/mahjong-row-and-co-marigold.jpg",
+   "fym": "mahjongrowandco.com/marigold-mahjong-mat",
+   "mat_racks": [
+    "Bird & Bamboo Wine"
+   ],
+   "mat_racks_by": "Tiffany saw round 1, no change asked"
   },
   {
    "group": "yes",
@@ -389,7 +639,14 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 37
+   "order": 37,
+   "img": "assets/albums/sunday-blues/mats/ozark-mahjongg-winslow-1920-navy.jpg",
+   "fym": "ozarkmahjong.com/winslow-1920-original-navy-blue-mat",
+   "mat_racks": [
+    "Bird & Bamboo White",
+    "Bird & Bamboo Blackboard Black"
+   ],
+   "mat_racks_by": "Tiffany saw round 1, no change asked"
   },
   {
    "group": "yes",
@@ -399,7 +656,14 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 38
+   "order": 38,
+   "img": "assets/albums/sunday-blues/mats/britt-mills-wren.jpg",
+   "fym": "brittmillsdesign.com/wren-neoprene-mahjong-mat",
+   "mat_racks": [
+    "Bird & Bamboo Blackboard Black",
+    "Bird & Bamboo Evergreen"
+   ],
+   "mat_racks_by": "Tiffany saw round 1, no change asked"
   },
   {
    "group": "yes",
@@ -410,7 +674,13 @@
    "retired": false,
    "tnt": false,
    "order": 39,
-   "name_full": "Vegan Leather – Slate Blue"
+   "name_full": "Vegan Leather – Slate Blue",
+   "img": "assets/albums/sunday-blues/mats/peace-love-mahjong-slate-blue-vegan-leather.jpg",
+   "fym": "peacelovemahjong.com/leather-mat-with-mat-tube?v=67801473777956",
+   "mat_racks": [
+    "Bird & Bamboo Cornflower Blue"
+   ],
+   "mat_racks_by": "Tiffany saw round 1, no change asked"
   },
   {
    "group": "yes",
@@ -420,7 +690,14 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 40
+   "order": 40,
+   "img": "assets/albums/sunday-blues/mats/anders-ruff-coastal-aqua-marble.jpg",
+   "fym": "shop.andersruff.com/coastal-aqua-marble-mahjong-mat",
+   "mat_racks": [
+    "Bird & Bamboo Turks Blue",
+    "Bird & Bamboo Pistachio"
+   ],
+   "mat_racks_by": "Tiffany saw round 1, no change asked"
   },
   {
    "group": "yes",
@@ -431,7 +708,14 @@
    "retired": false,
    "tnt": false,
    "order": 41,
-   "name_full": "Flourish Neoprene"
+   "name_full": "Flourish Neoprene",
+   "img": "assets/albums/sunday-blues/mats/britt-mills-flourish.jpg",
+   "fym": "brittmillsdesign.com/flourish-neoprene-mahjong-mat",
+   "mat_racks": [
+    "Bird & Bamboo Mulberry",
+    "Peace Love Mahjong Acrylic Burl"
+   ],
+   "mat_racks_by": "Tiffany saw round 1, no change asked"
   },
   {
    "group": "yes",
@@ -441,7 +725,14 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 42
+   "order": 42,
+   "img": "assets/albums/sunday-blues/mats/britt-mills-ruby.jpg",
+   "fym": "brittmillsdesign.com/ruby-neoprene-mahjong-mat",
+   "mat_racks": [
+    "Bird & Bamboo Jade",
+    "Bird & Bamboo Blackboard Black"
+   ],
+   "mat_racks_by": "Tiffany saw round 1, no change asked"
   },
   {
    "group": "yes",
@@ -452,7 +743,13 @@
    "retired": false,
    "tnt": false,
    "order": 43,
-   "name_full": "Let's Be Refined! – Soft Blue"
+   "name_full": "Let's Be Refined! – Soft Blue",
+   "img": "assets/albums/sunday-blues/mats/lets-mahj-on-lets-be-refined-soft-blue.jpg",
+   "fym": "www.letsmahj-on.com/lets-be-refined-mahjong-mats?v=47969268465769",
+   "mat_racks": [
+    "Bird & Bamboo Ocean Slate"
+   ],
+   "mat_racks_by": "Tiffany saw round 1, no change asked"
   },
   {
    "group": "yes",
@@ -464,7 +761,13 @@
    "tnt": false,
    "order": 44,
    "img": "assets/albums/sunday-blues/mats/luxe-mahjong-the-polo-club.jpg",
-   "rerender": "Re-rendered Dec 31 2026 at 2x from Luxe's 3024x4032 flat corner photo (listing image 8); the old 1170px flat render was soft"
+   "rerender": "Re-rendered Dec 31 2026 at 2x from Luxe's 3024x4032 flat corner photo (listing image 8); the old 1170px flat render was soft",
+   "fym": "luxemahjong.com/coming-soon-the-polo-club-mahjong-mat",
+   "mat_racks": [
+    "Bird & Bamboo Blackboard Black",
+    "Bird & Bamboo Evergreen"
+   ],
+   "mat_racks_by": "Tiffany saw round 1, no change asked"
   },
   {
    "group": "yes",
@@ -474,7 +777,14 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 45
+   "order": 45,
+   "img": "assets/albums/sunday-blues/mats/oh-my-mahjong-hawthorne.jpg",
+   "fym": "www.ohmymahjong.com/hawthorne-mat-in-tube",
+   "mat_racks": [
+    "Bird & Bamboo Dark Blue",
+    "Bird & Bamboo Wine"
+   ],
+   "mat_racks_by": "Tiffany saw round 1, no change asked"
   },
   {
    "group": "yes",
@@ -484,7 +794,14 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 46
+   "order": 46,
+   "img": "assets/albums/sunday-blues/mats/mahjong-moxie-heron-landing.jpg",
+   "fym": "www.mahjong-moxie.com/heron-landing-mat",
+   "mat_racks": [
+    "Bird & Bamboo Dark Navy",
+    "Bird & Bamboo Pistachio"
+   ],
+   "mat_racks_by": "Tiffany saw round 1, no change asked"
   },
   {
    "group": "yes",
@@ -495,7 +812,14 @@
    "retired": false,
    "tnt": false,
    "order": 47,
-   "name_full": "Bandana – Blue/Pink accents"
+   "name_full": "Bandana – Blue/Pink accents",
+   "img": "assets/albums/sunday-blues/mats/bam-bird-boutique-bandana-blue-and-pink.jpg",
+   "fym": "www.bambirdboutique.com/bandana-neoprene-mahjong-mat?v=53345465205045",
+   "mat_racks": [
+    "Bird & Bamboo Ocean Slate",
+    "Bird & Bamboo Lavender"
+   ],
+   "mat_racks_by": "Tiffany saw round 1, no change asked"
   },
   {
    "group": "yes",
@@ -505,7 +829,14 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 48
+   "order": 48,
+   "img": "assets/albums/sunday-blues/mats/mahjong-register-buttercup-cherie-premium.jpg",
+   "fym": "mahjongregister.com/preorder-moonlit-crane-premium-mahjong-mat-33-estimated-ship-oct-30th",
+   "mat_racks": [
+    "Bird & Bamboo Butter",
+    "Bird & Bamboo French Blue"
+   ],
+   "mat_racks_by": "Tiffany saw round 1, no change asked"
   },
   {
    "group": "yes",
@@ -516,7 +847,14 @@
    "retired": false,
    "tnt": false,
    "order": 49,
-   "name_full": "Bespoke x Brooks Brothers Oxford Classic (Side A: Oxford Stripe)"
+   "name_full": "Bespoke x Brooks Brothers Oxford Classic (Side A: Oxford Stripe)",
+   "img": "assets/albums/sunday-blues/mats/bespoke-mahjong-oxford-stripe.jpg",
+   "fym": "www.bespokemahjong.com/double-sided-mat-double-the-fun-bespoke-x-brooks-brothers-oxford-classic",
+   "mat_racks": [
+    "Bird & Bamboo Ocean Slate",
+    "Bird & Bamboo Lavender"
+   ],
+   "mat_racks_by": "Tiffany saw round 1, no change asked"
   },
   {
    "group": "yes",
@@ -526,7 +864,14 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 50
+   "order": 50,
+   "img": "assets/albums/sunday-blues/mats/mahj-and-moon-blue-koi-chinoiserie.jpg",
+   "fym": "mahjandmoon.com/blue-koi-chinoiserie-mahjong-mat",
+   "mat_racks": [
+    "Bird & Bamboo Cadet",
+    "Bird & Bamboo Ocean Slate"
+   ],
+   "mat_racks_by": "Tiffany saw round 1, no change asked"
   },
   {
    "group": "yes",
@@ -536,7 +881,15 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 51
+   "order": 51,
+   "img": "assets/albums/sunday-blues/mats/lets-be-besties-blue-octagon-pattern-no-53.jpg",
+   "fym": "letsbebesties.com/leatherette-blue-octagon-pattern-no-53",
+   "mat_racks": [
+    "Bird & Bamboo Ocean Slate",
+    "Bird & Bamboo Harbor Blue"
+   ],
+   "mat_racks_by": "Tiffany saw round 1, no change asked",
+   "short": "Blue Octagon"
   },
   {
    "group": "yes",
@@ -547,7 +900,14 @@
    "retired": false,
    "tnt": false,
    "order": 52,
-   "name_full": "Let's Be Refined! – Refined Blue/Soft Blue Border"
+   "name_full": "Let's Be Refined! – Refined Blue/Soft Blue Border",
+   "img": "assets/albums/sunday-blues/mats/lets-mahj-on-lets-be-refined-blue-and-soft-blue.jpg",
+   "fym": "www.letsmahj-on.com/lets-be-refined-mahjong-mats?v=47969268531305",
+   "mat_racks": [
+    "Bird & Bamboo Periwinkle Blue",
+    "Bird & Bamboo Ocean Slate"
+   ],
+   "mat_racks_by": "Tiffany saw round 1, no change asked"
   },
   {
    "group": "yes",
@@ -557,7 +917,14 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 53
+   "order": 53,
+   "img": "assets/albums/sunday-blues/mats/mahjong-by-si-gatsby.jpg",
+   "fym": "mahjongco.com/gatsby-mahjong-mat",
+   "mat_racks": [
+    "Bird & Bamboo Harbor Blue",
+    "Bird & Bamboo Evergreen"
+   ],
+   "mat_racks_by": "Main Jan 1: was Cream, same as the new tile rack (Tiffany picks stand elsewhere)"
   },
   {
    "group": "yes",
@@ -567,7 +934,15 @@
    "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "order": 54
+   "order": 54,
+   "img": "assets/albums/sunday-blues/mats/mahjong-row-and-co-spring-awakening-warm-honey.jpg",
+   "fym": "mahjongrowandco.com/spring-awakening-warm-honey-mat",
+   "mat_racks": [
+    "Bird & Bamboo French Blue",
+    "Bird & Bamboo Almond"
+   ],
+   "mat_racks_by": "Main Jan 1: was Cream, same as the new tile rack (Tiffany picks stand elsewhere)",
+   "short": "Warm Honey"
   },
   {
    "group": "new",
@@ -581,9 +956,9 @@
    "holiday": false,
    "mat_racks": [
     "Bird & Bamboo Cadet",
-    "Bird & Bamboo Cream"
+    "Bird & Bamboo Dark Navy"
    ],
-   "mat_racks_by": "Main Dec 31 2026, colors read off the mat",
+   "mat_racks_by": "Main Jan 1: was Cream, same as the new tile rack (Tiffany picks stand elsewhere)",
    "card": "assets/cards/sunday-blues/sunday-blues-mahjong-tiles-sunday-mahjong-blue-gingham-premium-mat.jpg",
    "order": 55
   },
@@ -601,7 +976,7 @@
     "Peace Love Mahjong Acrylic Burl",
     "Bird & Bamboo Cadet"
    ],
-   "mat_racks_by": "Main Dec 31 2026, colors read off the mat",
+   "mat_racks_by": "Tiffany saw round 1, no change asked",
    "card": "assets/cards/sunday-blues/sunday-blues-mahjong-tiles-sunday-mahjong-blue-rattan-premium-mat.jpg",
    "order": 56
   },
@@ -620,7 +995,7 @@
     "Bird & Bamboo Coral",
     "Bird & Bamboo Butter"
    ],
-   "mat_racks_by": "Main Dec 31 2026, colors read off the mat",
+   "mat_racks_by": "Tiffany saw round 1, no change asked",
    "card": "assets/cards/sunday-blues/sunday-blues-mahjong-tiles-sweet-jojo-mahjong-blue-abstract-floral-print-mat.jpg",
    "order": 57
   },
@@ -638,7 +1013,7 @@
     "Bird & Bamboo Brick Red",
     "Bird & Bamboo Butter"
    ],
-   "mat_racks_by": "Main Dec 31 2026, colors read off the mat",
+   "mat_racks_by": "Tiffany saw round 1, no change asked",
    "card": "assets/cards/sunday-blues/sunday-blues-mahjong-tiles-sweet-jojo-mahjong-blue-abstract-mat.jpg",
    "order": 58
   },
@@ -656,7 +1031,7 @@
     "Bird & Bamboo Evergreen",
     "Mahjong Register Admiral Navy"
    ],
-   "mat_racks_by": "Main Dec 31 2026, colors read off the mat",
+   "mat_racks_by": "Tiffany saw round 1, no change asked",
    "card": "assets/cards/sunday-blues/sunday-blues-mahjong-tiles-sweet-jojo-mahjong-orange-folk-mat.jpg",
    "order": 59
   },
@@ -672,9 +1047,9 @@
    "holiday": false,
    "mat_racks": [
     "Mahjong Register Admiral Navy",
-    "Bird & Bamboo Cream"
+    "Mahj Mood Greige"
    ],
-   "mat_racks_by": "Main Dec 31 2026, colors read off the mat",
+   "mat_racks_by": "Tiffany saw round 1, no change asked",
    "card": "assets/cards/sunday-blues/sunday-blues-mahjong-tiles-mahj-mood-lake-day-mat.jpg",
    "order": 60
   },
@@ -693,7 +1068,7 @@
     "Mahjong Register Admiral Navy",
     "Bird & Bamboo Icy Mint"
    ],
-   "mat_racks_by": "Main Dec 31 2026, colors read off the mat",
+   "mat_racks_by": "Tiffany saw round 1, no change asked",
    "card": "assets/cards/sunday-blues/sunday-blues-mahjong-tiles-mac-miller-mahjong-chinoiserie-classic-mat.jpg",
    "order": 61
   },
@@ -710,9 +1085,9 @@
    "short": "Porcelain Blue",
    "mat_racks": [
     "Bird & Bamboo French Blue",
-    "Bird & Bamboo Cream"
+    "Bird & Bamboo Almond"
    ],
-   "mat_racks_by": "Main Dec 31 2026, colors read off the mat",
+   "mat_racks_by": "Main Jan 1: was Cream, same as the new tile rack (Tiffany picks stand elsewhere)",
    "card": "assets/cards/sunday-blues/sunday-blues-mahjong-tiles-mahjong-row-and-co-spring-awakening-porcelain-blue-mat.jpg",
    "order": 62
   },
@@ -728,9 +1103,9 @@
    "holiday": false,
    "mat_racks": [
     "Mahjong Register Admiral Navy",
-    "Bird & Bamboo Cream"
+    "Bird & Bamboo Harbor Blue"
    ],
-   "mat_racks_by": "Main Dec 31 2026, colors read off the mat",
+   "mat_racks_by": "Main Jan 1: was Cream, same as the new tile rack (Tiffany picks stand elsewhere)",
    "card": "assets/cards/sunday-blues/sunday-blues-mahjong-tiles-lets-be-besties-miracle-mat.jpg",
    "order": 63
   },
@@ -749,7 +1124,7 @@
     "Bird & Bamboo Retro Mustard",
     "Bird & Bamboo Coral"
    ],
-   "mat_racks_by": "Main Dec 31 2026, colors read off the mat",
+   "mat_racks_by": "Tiffany saw round 1, no change asked",
    "card": "assets/cards/sunday-blues/sunday-blues-mahjong-tiles-lets-be-besties-butterscotch-floral-simple-middle-mat.jpg",
    "order": 64
   },
@@ -767,7 +1142,7 @@
     "Peace Love Mahjong Acrylic Burl",
     "Bird & Bamboo Wine"
    ],
-   "mat_racks_by": "Main Dec 31 2026, colors read off the mat",
+   "mat_racks_by": "Tiffany saw round 1, no change asked",
    "card": "assets/cards/sunday-blues/sunday-blues-mahjong-tiles-oh-my-mahjong-palomino-mat.jpg",
    "order": 65
   }

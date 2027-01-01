@@ -1,17 +1,17 @@
 {
- "_about": "Racks that do not fit a tile brand. Tiffany Dec 29 2026 3:21am: large tiles (closer to Sunday Mahjong) get 20 inch racks ONLY; small tiles (closer to Oh My Mahjong) may use 18.5 inch or longer. A rack with no length in config/rack-lengths.json is refused for large tiles. album_build.py enforces this. NOT yet enforced in the Find Your Mat-ch app.",
+ "_about": "Racks that do not fit a tile brand. Tiffany Dec 29 2026 3:21am: large tiles (closer to Sunday Mahjong) get 20 inch racks ONLY; small tiles (closer to Oh My Mahjong) may use 18.5 inch or longer. A rack with no length in config/rack-lengths.json is refused for large tiles. album_build.py enforces this. NOT yet enforced in the Find Your Mat-ch app. | JAN 1 2027 (Tiffany 4:01pm asked for the math on 19 inch racks): Sunday and Miss Mahjong tiles are listed by the brands at exactly 1 inch wide, so a 19-tile wall = 19.0 inches and a 19 inch rack fits it flush (Miss Mahjong's own guide says 19 is right for a 152-tile game, 20 for all 160). 19 allowed for these two; 18.5 never; tiles wider than 1 inch need 20.",
  "brands": {
   "Miss Mahjong": {
    "no_rack_brands": [
     "Oh My Mahjong"
    ],
-   "min_len": 20
+   "min_len": 19
   },
   "Maison Mahj": {
    "min_len": 20
   },
   "Sunday Mahjong": {
-   "min_len": 20
+   "min_len": 19
   },
   "Mahj Tile House": {
    "min_len": 20
