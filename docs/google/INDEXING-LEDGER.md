@@ -194,3 +194,4 @@ Not yet compiled: Nov 24 to Dec 2. Dec 3 lines marked UNCONFIRMED were logged as
 | 2027-01-01 16:26 | /hip-hip-mahjong-discount-code | indexing task | OK | Month roll, saved Jan 1, sitemap resubmitted 4:16pm. Last crawl before: Dec 28, 2026 2:05:37pm. 'Indexing requested', her Chrome. |
 | 2027-01-01 16:28 | /mahj-mood-discount-code | indexing task | OK | Month roll, saved Jan 1, sitemap resubmitted 4:16pm. Last crawl before: Dec 30, 2026 9:47:23am. 'Indexing requested', her Chrome. Dates-only edit (curiosity-line test sentence kept). |
 | 2027-01-01 16:29 | /virora-mahjong-discount-code | indexing task | OK | Month roll, saved Jan 1, sitemap resubmitted 4:16pm. Last crawl before: Dec 31, 2026 10:32:11am. 'Indexing requested', her Chrome. 9th of the sitting; 2 spots kept open. |
+| 2027-01-01 16:30 | /oh-my-mahjong-discount-code | indexing task | READ ONLY | No request (hands off). Last crawl: Dec 31, 2026, 8:11:43 PM. |
