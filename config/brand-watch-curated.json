@@ -522,24 +522,6 @@
  ],
  "coming_soon": [
   {
-   "partner": true,
-   "urgency": "NOW",
-   "found": "2026-12-31T09:50",
-   "brand": "Anders Ruff",
-   "tag": "tiles",
-   "new": true,
-   "date": "2027-01-01",
-   "day": "Fri 1/1",
-   "time": "Fri 1/1, time not given",
-   "what": "Anders Ruff says its first drop of 2027 arrives Fri 1/1 (no name yet).",
-   "buy": "https://shop.andersruff.com/collections/bams-and-bubbly-mahjong",
-   "url": "https://shop.andersruff.com/collections/bams-and-bubbly-mahjong",
-   "source": "brand email Thu 12/31",
-   "source_kind": "email",
-   "added_by": "partner watch Thu 12/31 9:23am",
-   "img": "https://cdn.shopify.com/s/files/1/0593/2200/7719/files/bams_bubbly_mahjong_travel_set.jpg?v=1798679964"
-  },
-  {
    "date": "",
    "day": "",
    "time": "no date yet",
@@ -1557,6 +1539,31 @@
   {
    "partner": true,
    "urgency": "NOW",
+   "found": "2026-12-31T09:50",
+   "brand": "Anders Ruff",
+   "tag": "tiles",
+   "new": true,
+   "date": "2027-01-01",
+   "day": "Fri 1/1",
+   "time": "Today, Fri 1/1",
+   "what": "Anders Ruff's first drop of 2027 is today, Fri 1/1 (no name yet).",
+   "buy": "https://shop.andersruff.com/collections/bams-and-bubbly-mahjong",
+   "url": "https://shop.andersruff.com/collections/bams-and-bubbly-mahjong",
+   "source": "brand email Thu 12/31",
+   "source_kind": "email",
+   "added_by": "partner watch Thu 12/31 9:23am",
+   "img": "https://cdn.shopify.com/s/files/1/0593/2200/7719/files/bams_bubbly_mahjong_travel_set.jpg?v=1798679964",
+   "history": [
+    {
+     "found": "2026-12-31T09:50",
+     "what": "Anders Ruff said its first drop of 2027 arrives Fri 1/1 (no name yet)."
+    }
+   ],
+   "action": "Jan 1 roll: dated today, moved to Just dropped per the gate (today = launched). Store check blocked (429), so not yet confirmed what is live; the 9:23am partner watch should confirm."
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
    "found": "2026-12-31T13:35",
    "date": "2026-12-31",
    "day": "Thu 12/31",
@@ -1567,7 +1574,7 @@
    "what": "The Travel Bams & Bubbly Getaway Tile Set ($595, suitcase-style travel set) is out now, along with a travel-size Bams & Bubbly mat.",
    "buy": "https://shop.andersruff.com/products/travel-bams-bubbly-getaway-tile-set",
    "url": "https://shop.andersruff.com/products/travel-bams-bubbly-getaway-tile-set",
-   "img": "https://cdn.shopify.com/s/files/1/0593/2200/7719/files/bams_bubbly_mahjong_travel_set.jpg?v=1798679964",
+   "img": "https://cdn.shopify.com/s/files/1/0593/2200/7719/files/bams_bubbly_travel_mahjong_set_getaway_set.jpg?v=1798740794",
    "source": "store",
    "source_kind": "store",
    "added_by": "partner watch Thu 12/31 1:23pm",
@@ -9621,7 +9628,9 @@
    "url": "https://birdandbamboo.com",
    "nocode": true,
    "save_note": "Our code does not stack with this sale. Shop through our link.",
-   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/bird-and-bamboo-eoy-sale-dec30/post.jpg"
+   "img": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/bird-and-bamboo-eoy-sale-dec30/post.jpg",
+   "hidden": true,
+   "action": "HIDDEN Jan 1: the sale ended 2026-12-31."
   },
   {
    "brand": "Sweet Jojo Mahjong",
@@ -9698,7 +9707,9 @@
    "buy": "https://letsbebesties.com/collections/mahjong-mats",
    "url": "https://letsbebesties.com",
    "affiliate_terms": "Brand's own code GiftForMe; stacking with MAHJMATCH not stated, so no code line.",
-   "img": "https://cdn.shopify.com/s/files/1/0717/6178/9088/files/Liquid_Jewels_small_file.png?v=1798154262"
+   "img": "https://cdn.shopify.com/s/files/1/0717/6178/9088/files/Liquid_Jewels_small_file.png?v=1798154262",
+   "hidden": true,
+   "action": "HIDDEN Jan 1: the sale ended 2026-12-31."
   },
   {
    "brand": "Bespoke Mahjong",
@@ -11221,7 +11232,9 @@
    "source_link": "https://www.bamletsmahjong.com/products/social-butterfly-mahjong-tile-collection-bright-colorway",
    "buy": "https://www.bamletsmahjong.com/products/social-butterfly-mahjong-tile-collection-bright-colorway",
    "nocode": true,
-   "approved": null
+   "approved": null,
+   "hidden": true,
+   "action": "HIDDEN Jan 1: the sale ended 2026-12-31."
   }
  ],
  "nonpartners": [
@@ -11352,7 +11365,7 @@
    "url": "https://themahjonghouse.com/collections/the-classic-collection"
   }
  ],
- "updated": "2026-12-31T13:35",
+ "updated": "2027-01-01T00:05",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
