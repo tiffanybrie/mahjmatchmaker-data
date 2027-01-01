@@ -491,6 +491,9 @@ _RF = json.load(open(REPO + 'config/fym-rack-fit-nov01.json'))['sets']
 for _s in D['sets']:
     _x = _RF.get(_s['slug']); _t = D['tiles'].get(_s['tile'])
     if _x and _x.get('tw') and _t is not None and _t.get('tw') is None: _t['tw'] = _x['tw']; SUM['notes'].append(f"{_s['slug']}: tile width {_x['tw']} in from the product page")
+# Dec 31: rack badges come off only by config/fym-badges.json 'remove' (her yes).
+for _bk in (jload(REPO + 'config/fym-badges.json', {}) or {}).get('remove', []):
+    if _bk in (D.get('badges') or {}): D['badges'].pop(_bk); SUM['notes'].append(f'badge removed: {_bk}')
 h = dump(h, i, end, D)
 # Dec 27: photos that old one-off releases wrote straight into the page (<script>/*addsNNNNN*/window.IMG["k"]="data:..."</script>,
 # 1.25.18 and 1.25.21: 61 KB) move into this release's photo chunk, like every other photo, so index.html stays under its 1.5 MB
