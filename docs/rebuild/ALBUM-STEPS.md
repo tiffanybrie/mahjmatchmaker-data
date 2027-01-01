@@ -67,3 +67,9 @@ Whenever a review page is rebuilt or updated for ANY reason while her saved answ
 - Greys count as a match: pull.py's score ignores greys and creams, so a gray toile scored zero. The app check above covers it.
 - Racks: neutral that works with every mat leads; the brand's own styled pairing (e.g. Pistachio, Peony) is for social posts so the brand will share.
 - Read her page's `anything` box and `putin` before every rebuild, even when Done is not tapped.
+
+## Non-partner look, every album (Tiffany Jan 1 2027 4:36pm: "I rarely see a Tala Mahj mat ... check to see if that's true")
+True: of 274 good non-partner matches picked by eye on Jan 1, 244 had never been looked at, and the Dec 20 batch carried one copy-paste reason. So:
+1. Before a review page is built, look at ALL year-round non-partner mats (ShopMy: Tala Mahj, Etsy, Amazon, Mahj & Moon, Betty June, Luna EK and the rest) on picture sheets beside the tiles, not only the color shortlist.
+2. Each one left out on sight gets its own reason. One sentence pasted on many rows is not a look.
+3. Picks of Jan 1 for 24 albums: config/nonpartner-run-jan01.py (numbers in config/nonpartner-run-jan01-idx.json). Albums in the works take them as cards in their next round, marked NEW; posted albums only what she hearts on https://claude.ai/artifact/1Aj6nNi7JUWUCZ5vya2R1a (db review/missed-mats).

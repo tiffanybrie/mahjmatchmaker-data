@@ -385,6 +385,10 @@ except Exception as _e: print('HER FIX NOT APPLIED (tell Main): builder/fym_fix_
 try:
     from fym_fix_jan01 import rackcolor as _rc01; _rc01.apply(globals())
 except Exception as _e: print('HER FIX NOT APPLIED (tell Main): builder/fym_fix_jan01/rackcolor.py:', str(_e)[:300])
+# Her Jan 1 2027 4:31pm rule: no "Premium" on a Sunday Mahjong mat name. Runs every release (new Sunday mats too). Never blocks.
+try:
+    from fym_fix_jan01 import sundaynames as _sn01; _sn01.apply(globals())
+except Exception as _e: print('HER FIX NOT APPLIED (tell Main): builder/fym_fix_jan01/sundaynames.py:', str(_e)[:300])
 
 # gate [100]: sweep mats this run did not add get their reason on config/partner-mat-sweep-ignore.json (pulled ones are re-checked every run)
 IG = jload(REPO + 'config/partner-mat-sweep-ignore.json'); ig_ch = False

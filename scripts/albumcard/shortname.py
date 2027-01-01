@@ -18,6 +18,7 @@ _sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..
 from material_words import scrub as _scrub_material  # Tiffany Dec 10 2026: never "neoprene"/"leatherette" in a title, at ANY length
 def short_mat(nm, mx=MAX):
     nm = _scrub_material(OV.get(nm, nm))
+    nm = _clean(re.sub(r'\bpremium\b', '', nm, flags=re.I)) or nm  # Jan 1 2027 (Tiffany): 'you don't need to call their mats premium ... we're looking at the design'; never on a card, at any length
     if nm in OV: return _scrub_material(OV[nm])
     s = nm.strip()
     if len(s) <= mx: return s

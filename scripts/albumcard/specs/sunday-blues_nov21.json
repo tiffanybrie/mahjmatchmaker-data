@@ -49,13 +49,15 @@
    "retired": false,
    "tnt": true,
    "order": 3,
-   "img": "assets/albums/sunday-blues/mats/charleston-mahjong-club-brown-vegan-leather.jpg",
+   "img": "assets/albums/sunday-blues/mats/charleston-brown-vegan-leather-sharp.jpg",
    "fym": "charlestonmahjongclub.com/new-brown-vegan-leather-mahjong-mat-w-carrying-bag-copy",
    "mat_racks": [
     "Peace Love Mahjong Acrylic Burl",
     "Bam Bird Boutique Walnut"
    ],
-   "mat_racks_by": "Tiffany note Jan 1 2027 3:18pm"
+   "mat_racks_by": "Tiffany note Jan 1 2027 3:18pm",
+   "box": null,
+   "lowres": false
   },
   {
    "group": "yes",
@@ -170,19 +172,16 @@
    "retired": false,
    "tnt": false,
    "order": 10,
-   "img": "assets/albums/sunday-blues/mats/sunday-mahjong-vegan-leather-premium.jpg",
+   "img": "assets/albums/sunday-blues/mats/sunday-mahjong-chestnut-vegan-leather-flat.jpg",
    "fym": "sundaymahjong.com/vegan-leather-premium-mahjong-mat",
    "mat_racks": [
-    "Peace Love Mahjong Acrylic Burl",
-    "Bird & Bamboo Retro Mustard"
+    "Bam Bird Boutique Walnut",
+    "Peace Love Mahjong Acrylic Burl"
    ],
-   "mat_racks_by": "Tiffany saw round 1, no change asked",
-   "box": [
-    0,
-    0,
-    972,
-    999
-   ]
+   "mat_racks_by": "Main Jan 1 2027: wood tones for the leather (was Retro Mustard)",
+   "box": null,
+   "short": "Vegan Leather",
+   "photo_note": "Jan 1 2027: Sunday's own overhead photo, loose tiles removed, squared up, colour set to their table photo (the tone Tiffany likes)"
   },
   {
    "group": "yes",
@@ -236,7 +235,7 @@
    "mat_racks_by": "Tiffany saw round 1, no change asked"
   },
   {
-   "group": "yes",
+   "group": "holiday",
    "name": "Festive Plaid Premium",
    "brand": "Sunday Mahjong",
    "card": "assets/cards/sunday-blues/sunday-blues-mahjong-tiles-sunday-mahjong-festive-plaid-premium-mat.jpg",
@@ -250,7 +249,8 @@
     "Bird & Bamboo Radish",
     "Bird & Bamboo Brick Red"
    ],
-   "mat_racks_by": "Tiffany saw round 1, no change asked"
+   "mat_racks_by": "Tiffany saw round 1, no change asked",
+   "holiday": true
   },
   {
    "group": "yes",

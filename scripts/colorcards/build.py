@@ -142,23 +142,21 @@ def line2(S): return S.get('profile_line') or S.get('tag') or ['', '']
 def rack_panel(c, S, x0, x1, y, rowh=150, fs=20):
     """Rack rows: small brand · colour label, then the rack. Returns y after the last row."""
     d = ImageDraw.Draw(c); w = x1 - x0
-    if len(S['racks']) >= 4 and all((S.get('rack_imgs') or {}).get(n) for n in S['racks']):  # Jan 1 2027: 4+ racks = same length, left edge lined up, as big as the row allows
-        rowh = int(rowh * 1.05); lh = int(fs * 1.35); I = []
-        for n in S['racks']:
-            im = Image.open(R + S['rack_imgs'][n]).convert('RGBA'); I.append(im.crop(im.getbbox()))
-        u = int(min([w] + [(rowh - lh - 8) * im.width / im.height for im in I]))
-        for n, im in zip(S['racks'], I):
-            b, col = rack_label(n); t = (b.upper() + '  ·  ' if b else ''); f8 = P('Poppins-Bold.ttf', fs * .8)
-            d.text((x0 + 2, y), t, font=f8, fill=(160, 120, 140)); d.text((x0 + 2 + d.textlength(t, font=f8), y - 3), col, font=P('Poppins-Medium.ttf', fs * 1.15), fill=NAVY)
-            r = im.resize((u, round(im.height * u / im.width)), Image.LANCZOS); c.paste(r, (x0, y + lh), r); d = ImageDraw.Draw(c); y += rowh
-        return y
+    # Jan 1 2027 (Tiffany 4:28pm, Sunday Blues card: "your racks are not sized the same. Peace Love is a 20-inch. Bird and Bamboo is a 20-inch ... Bam Bird is a 19-inch,
+    # so a little bit shorter, but not as short as you show it"): every rack is drawn at its real length (config/rack-lengths.json), left edges lined up, as big as the row allows.
+    L = json.load(open(R + 'config/rack-lengths.json'))['inches']; top = max([L.get(n, 20) for n in S['racks']] or [20]); rel = {n: L.get(n, 20) / top for n in S['racks']}
+    miss = [n for n in S['racks'] if n not in L]
+    if miss: print('NOTE no rack length on file, drawn as 20 inch:', miss)
+    lh = int(fs * 1.55); I = {}
     for n in S['racks']:
-        b, col = rack_label(n); col = S.get('rack_labels', {}).get(n, col)  # Dec 19: optional short rack caption so a long name stays inside the panel
-        d.text((x0 + 2, y), (b.upper() + '  ·  ' if b else ''), font=P('Poppins-Bold.ttf', fs * .8), fill=(160, 120, 140))
-        bw = d.textlength((b.upper() + '  ·  ' if b else ''), font=P('Poppins-Bold.ttf', fs * .8))
-        d.text((x0 + 2 + bw, y - 3), col, font=P('Poppins-Medium.ttf', fs * 1.15), fill=NAVY)
-        st = rack_strip(S, n, w, int(rowh * .42), max(int(rowh * .42), rowh - int(fs * 1.9) - int(fs * 1.4))); c.paste(st, (x0 + (w - st.width) // 2, y + int(fs * 1.9)), st); d = ImageDraw.Draw(c)
-        y += rowh
+        q = (S.get('rack_imgs') or {}).get(n)
+        if q: im = Image.open(R + q).convert('RGBA'); I[n] = im.crop(im.getbbox())
+        else: I[n] = rack_strip(S, n, 1000, 132)
+    u = int(min([w] + [(rowh - lh - 10) * im.width / im.height / rel[n] for n, im in I.items()]))
+    for n in S['racks']:
+        b, col = rack_label(n); col = S.get('rack_labels', {}).get(n, col); t = (b.upper() + '  ·  ' if b else ''); f8 = P('Poppins-Bold.ttf', fs * .8); im = I[n]
+        d.text((x0 + 2, y), t, font=f8, fill=(160, 120, 140)); d.text((x0 + 2 + d.textlength(t, font=f8), y - 3), col, font=P('Poppins-Medium.ttf', fs * 1.15), fill=NAVY)
+        ww = round(u * rel[n]); r = im.resize((ww, round(im.height * ww / im.width)), Image.LANCZOS); c.paste(r, (x0, y + lh), r); d = ImageDraw.Draw(c); y += rowh
     return y
 
 def mats_row(c, S, x0, y, n, gap, fs):
