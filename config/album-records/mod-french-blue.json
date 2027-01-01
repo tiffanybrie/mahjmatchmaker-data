@@ -1315,7 +1315,7 @@
    }
   ],
   "default": 0,
-  "chosen": null
+  "chosen": 0
  },
  "review": {
   "url": "https://claude.ai/artifact/WpKL5dAY3i4wMR81HWqh9g",
@@ -1328,5 +1328,217 @@
   "round": 1,
   "url": "https://claude.ai/artifact/WpKL5dAY3i4wMR81HWqh9g",
   "version": 170
- }
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "applied_at": "2027-01-01T16:49:38-05:00",
+   "changes": [
+    "Order updated (45 positions changed); new top 3: Mod Squad, Primary Florals, Chartreuse Cherries",
+    "Taken out: Coastal Charm, Bright Abstract, Colorful Chinoiserie, Migration in Pink & Light Blue, Lemon Stripe, Pastel Wildflower Gingham, Retro Cocktail, Chinoiserie Citrus Grove, Shady Lady Umbrella Mat - Cabana Stripe Sunset, Lemon Grove Social, Marigold Confetti, Duck Camp, Color Wave – Pink Center- Blue Scallop, Vivara, Citrus Sherbet, Dark Teal Cocktail Hour, Desert Blooms, Lemon Love, Plaid - Spring Breeze, Rainbow Row, Butterfly",
+    "Put back in: Fruit Stripe, Scalloped Blue and Green, MCM – Mod Geo- Blue/Orange, On The Water",
+    "Added from the catalog: MCM – Geo Bloom- Blue, MCM – Geo Bloom- Green, MCM – Mod Geo- Blue/Pink, MCM – Mod Geo- Blue/Orange, MOD Flowers, Retro Plaid Premium, Blue Diamond Premium, Blue Gingham Premium, Blue Rattan Premium, Bold Blooms Premium, Gaylord Premium, Golden Gingham Premium, Green Gingham Premium, Plum Panda Premium, Rattan, Spring Blooms Premium, Sunday Premium, Vegan Leather (Forrest), Vegan Leather (Ruby)",
+    "Your note: “The logo on the cover card, you lost the heart in front inside the flame. You need to fix it so that that never happens. These are the kind of corrections I don’t have time to give and shouldn’t have to give.  They are errors\n\nI took out a lot of your choices because they were too floral / pink for ”"
+   ],
+   "anything": "The logo on the cover card, you lost the heart in front inside the flame. You need to fix it so that that never happens. These are the kind of corrections I don’t have time to give and shouldn’t have to give.  They are errors\n\nI took out a lot of your choices because they were too floral / pink for this tile set which has a definite retro vibe.  Do another look for mats that fit funky, 70s, retro aesthetic.  I added all of Sunday Mahjong’s mats so I can see how they match up, they aren’t all necessarily matches but their vibe is retro cool so worth looking at.  Make up the match cards and lmk when round 2 is ready.  I don’t see Etsy and Amazon represented either.",
+   "done": true,
+   "answers": {
+    "adds": [
+     {
+      "b": "Bam Bird Boutique",
+      "k": "www.bambirdboutique.com/deco-neoprene-mahjong-mat-copy?v=53324522946869",
+      "n": "MCM – Geo Bloom- Blue"
+     },
+     {
+      "b": "Bam Bird Boutique",
+      "k": "www.bambirdboutique.com/deco-neoprene-mahjong-mat-copy?v=53324522914101",
+      "n": "MCM – Geo Bloom- Green"
+     },
+     {
+      "b": "Bam Bird Boutique",
+      "k": "www.bambirdboutique.com/deco-neoprene-mahjong-mat-copy?v=53324523012405",
+      "n": "MCM – Mod Geo- Blue/Pink"
+     },
+     {
+      "b": "Bam Bird Boutique",
+      "k": "www.bambirdboutique.com/deco-neoprene-mahjong-mat-copy?v=53324522979637",
+      "n": "MCM – Mod Geo- Blue/Orange"
+     },
+     {
+      "b": "Let's Be Besties",
+      "k": "letsbebesties.com/mod-flowers-neoprene-mahjong-mat",
+      "n": "MOD Flowers"
+     },
+     {
+      "b": "Sunday Mahjong",
+      "k": "sundaymahjong.com/retro-plaid",
+      "n": "Retro Plaid Premium"
+     },
+     {
+      "b": "Sunday Mahjong",
+      "k": "sundaymahjong.com/blue-diamond-premium-mahjong-mat",
+      "n": "Blue Diamond Premium"
+     },
+     {
+      "b": "Sunday Mahjong",
+      "k": "sundaymahjong.com/blue-gingham-premium-mahjong-mat",
+      "n": "Blue Gingham Premium"
+     },
+     {
+      "b": "Sunday Mahjong",
+      "k": "sundaymahjong.com/rattan-premium-mahjong-mat-blue",
+      "n": "Blue Rattan Premium"
+     },
+     {
+      "b": "Sunday Mahjong",
+      "k": "sundaymahjong.com/bold-blooms-premium-mahjong-mat",
+      "n": "Bold Blooms Premium"
+     },
+     {
+      "b": "Sunday Mahjong",
+      "k": "sundaymahjong.com/gaylord-premium-mahjong-mat",
+      "n": "Gaylord Premium"
+     },
+     {
+      "b": "Sunday Mahjong",
+      "k": "sundaymahjong.com/golden-gingham-premium-mahjong-mat",
+      "n": "Golden Gingham Premium"
+     },
+     {
+      "b": "Sunday Mahjong",
+      "k": "sundaymahjong.com/green-gingham-premium-mahjong-mat",
+      "n": "Green Gingham Premium"
+     },
+     {
+      "b": "Sunday Mahjong",
+      "k": "sundaymahjong.com/plum-panda-premium-mahjong-mat",
+      "n": "Plum Panda Premium"
+     },
+     {
+      "b": "Sunday Mahjong",
+      "k": "sundaymahjong.com/rattan-premium-mahjong-mat",
+      "n": "Rattan"
+     },
+     {
+      "b": "Sunday Mahjong",
+      "k": "sundaymahjong.com/spring-blooms-premium-mahjong-mat",
+      "n": "Spring Blooms Premium"
+     },
+     {
+      "b": "Sunday Mahjong",
+      "k": "sundaymahjong.com/sunday-premium-mahjong-mat",
+      "n": "Sunday Premium"
+     },
+     {
+      "b": "Sunday Mahjong",
+      "k": "sundaymahjong.com/vegan-leather-premium-mahjong-mat?v=forrest",
+      "n": "Vegan Leather (Forrest)"
+     },
+     {
+      "b": "Sunday Mahjong",
+      "k": "sundaymahjong.com/vegan-leather-premium-mahjong-mat?v=ruby",
+      "n": "Vegan Leather (Ruby)"
+     }
+    ],
+    "anything": "The logo on the cover card, you lost the heart in front inside the flame. You need to fix it so that that never happens. These are the kind of corrections I don’t have time to give and shouldn’t have to give.  They are errors\n\nI took out a lot of your choices because they were too floral / pink for this tile set which has a definite retro vibe.  Do another look for mats that fit funky, 70s, retro aesthetic.  I added all of Sunday Mahjong’s mats so I can see how they match up, they aren’t all necessarily matches but their vibe is retro cool so worth looking at.  Make up the match cards and lmk when round 2 is ready.  I don’t see Etsy and Amazon represented either.",
+    "cover": 0,
+    "done": true,
+    "faces": [
+     "joker-smiley",
+     "joker-mushroom",
+     "dragon-green-martini",
+     "flower-red",
+     "dot-5"
+    ],
+    "finds": {},
+    "notes": {},
+    "order": {
+     "hol": [],
+     "main": [
+      "peace-love-mahjong-mod-squad",
+      "lets-be-besties-primary-florals",
+      "peace-love-mahjong-chartreuse-cherries",
+      "lets-be-besties-seasons-mid-century",
+      "peace-love-mahjong-border-red",
+      "peace-love-mahjong-cherry-bloom",
+      "lets-be-besties-mod-daisies",
+      "fait-main-automne-proven-al",
+      "peace-love-mahjong-gingham-red",
+      "mahj-and-moon-retro-waves",
+      "mahj-and-moon-retro-cocktail",
+      "peace-love-mahjong-stripes-blue-and-green",
+      "wren-mats-butterfly",
+      "charleston-mahjong-club-migration-in-pink-and-light-blue",
+      "peace-love-mahjong-border-french-blue",
+      "mahjong-by-si-petal-party",
+      "my-fair-mahjong-color-wave-blue-center-green-scallop",
+      "peace-love-mahjong-french-blue-cherries",
+      "peace-love-mahjong-gingham-blue-bird",
+      "my-fair-mahjong-prism-blue",
+      "bam-bird-boutique-bandana-blue-pink-accents",
+      "peace-love-mahjong-whimsy-plaid-seaside-spritz",
+      "peace-love-mahjong-border-mango",
+      "lets-be-besties-kates-gala",
+      "peace-love-mahjong-border-lemon",
+      "mahj-and-moon-pastel-wildflower-gingham",
+      "mahjong-by-si-marigold-confetti",
+      "bam-bird-boutique-bright-abstract",
+      "mahjong-by-si-lemon-grove-social",
+      "mahj-and-vine-chinoiserie-citrus-grove",
+      "anders-ruff-coastal-charm",
+      "bam-bird-boutique-east-meets-west-sky-blue",
+      "peace-love-mahjong-desert-blooms",
+      "peace-love-mahjong-dark-teal-cocktail-hour",
+      "rebecca-illustrated-rainbow-row",
+      "mahj-and-moon-lemon-stripe",
+      "britt-mills-colorful-chinoiserie",
+      "peace-love-mahjong-citrus-sherbet",
+      "wren-mats-coral-stripe",
+      "wren-mats-blue-stripe",
+      "my-fair-mahjong-color-wave-pink-center-blue-scallop",
+      "mahj-and-vine-shady-lady-umbrella-mat-cabana-stripe-sunset",
+      "my-fair-mahjong-waters-edge",
+      "oh-my-mahjong-vivara",
+      "mahjong-moxie-duck-camp",
+      "peace-love-mahjong-lemon-love",
+      "peace-love-mahjong-plaid-spring-breeze"
+     ]
+    },
+    "ordering_off": false,
+    "putin": [
+     "lo-lets-be-besties-fruit-stripe",
+     "lo-yolo-mahjong-scalloped-blue-and-green",
+     "lo-bam-bird-boutique-mcm-mod-geo-blue-orange",
+     "lo-amahj-on-the-water"
+    ],
+    "round": 1,
+    "set": "mod-french-blue",
+    "social": {},
+    "updated": "2027-01-01T20:58:48.080Z",
+    "v": {
+     "anders-ruff-coastal-charm": "remove",
+     "bam-bird-boutique-bright-abstract": "remove",
+     "britt-mills-colorful-chinoiserie": "remove",
+     "charleston-mahjong-club-migration-in-pink-and-light-blue": "remove",
+     "mahj-and-moon-lemon-stripe": "remove",
+     "mahj-and-moon-pastel-wildflower-gingham": "remove",
+     "mahj-and-moon-retro-cocktail": "remove",
+     "mahj-and-vine-chinoiserie-citrus-grove": "remove",
+     "mahj-and-vine-shady-lady-umbrella-mat-cabana-stripe-sunset": "remove",
+     "mahjong-by-si-lemon-grove-social": "remove",
+     "mahjong-by-si-marigold-confetti": "remove",
+     "mahjong-moxie-duck-camp": "remove",
+     "my-fair-mahjong-color-wave-pink-center-blue-scallop": "remove",
+     "oh-my-mahjong-vivara": "remove",
+     "peace-love-mahjong-citrus-sherbet": "remove",
+     "peace-love-mahjong-dark-teal-cocktail-hour": "remove",
+     "peace-love-mahjong-desert-blooms": "remove",
+     "peace-love-mahjong-lemon-love": "remove",
+     "peace-love-mahjong-plaid-spring-breeze": "remove",
+     "rebecca-illustrated-rainbow-row": "remove",
+     "wren-mats-butterfly": "remove"
+    }
+   }
+  }
+ ]
 }

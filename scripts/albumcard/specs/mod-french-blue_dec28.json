@@ -23,33 +23,12 @@
   },
   {
    "group": "picks",
-   "name": "French Blue Cherries",
-   "brand": "Peace Love Mahjong",
-   "img": "assets/albums/mod-french-blue/mats/peace-love-mahjong-french-blue-cherries.jpg",
-   "why": "French blue with a wavy red border and red cherries: the tile backs, and the cherry on the joker.",
-   "retired": false,
-   "fym": "peacelovemahjong.com/mahjong-mats-patterns?v=52799368167716",
-   "lowres": false,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    1054,
-    1078
-   ],
-   "mat_racks": [
-    "Miss Mahjong Cornflower Blue Scalloped",
-    "Peace Love Mahjong White"
-   ],
-   "mat_racks_by": "Main Dec 28 2026: the automatic pair was two near-identical racks"
-  },
-  {
-   "group": "picks",
-   "name": "MOD Daisies",
+   "name": "Primary Florals",
    "brand": "Let's Be Besties",
-   "img": "assets/albums/mod-french-blue/mats/lets-be-besties-mod-daisies.jpg",
-   "why": "Blue, pink and red daisies on green: it could have been drawn for these flower tiles.",
+   "img": "assets/albums/mod-french-blue/mats/lets-be-besties-primary-florals.jpg",
+   "why": "Light blue with folk flowers in red, yellow and green: every main tile color.",
    "retired": false,
-   "fym": "letsbebesties.com/mod-daisies-mahjong-mat",
+   "fym": "letsbebesties.com/primary-florals-mahjong-mat",
    "lowres": false,
    "holiday": false,
    "partner": true,
@@ -60,22 +39,22 @@
   },
   {
    "group": "picks",
-   "name": "Border \u2013 French Blue",
+   "name": "Chartreuse Cherries",
    "brand": "Peace Love Mahjong",
-   "img": "assets/albums/mod-french-blue/mats/peace-love-mahjong-border-french-blue.jpg",
-   "why": "Named French Blue, like the tiles, with a pink and green border.",
+   "img": "assets/albums/mod-french-blue/mats/peace-love-mahjong-chartreuse-cherries.jpg",
+   "why": "Chartreuse with red cherries: bright, and right on theme.",
    "retired": false,
-   "fym": "peacelovemahjong.com/mahjong-mats-solid-borders?v=52799171461412",
+   "fym": "peacelovemahjong.com/mahjong-mats-patterns?v=52799193973028",
    "lowres": false,
    "holiday": false,
    "partner": true,
    "px": [
-    1056,
-    1081
+    1053,
+    1077
    ],
    "mat_racks": [
-    "Bam Bird Boutique Slate Blue",
-    "Peace Love Mahjong White"
+    "Bird & Bamboo Glowstick",
+    "Bird & Bamboo Persimmon"
    ],
    "mat_racks_by": "Main Dec 28 2026: the automatic pair was two near-identical racks"
   },
@@ -97,6 +76,27 @@
   },
   {
    "group": "picks",
+   "name": "Border – Red",
+   "brand": "Peace Love Mahjong",
+   "img": "assets/albums/mod-french-blue/mats/peace-love-mahjong-border-red.jpg",
+   "why": "Tomato red with a pink and yellow daisy border.",
+   "retired": false,
+   "fym": "peacelovemahjong.com/mahjong-mats-solid-borders?v=52799171625252",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1051,
+    1073
+   ],
+   "mat_racks": [
+    "Bird & Bamboo Orange",
+    "Anders Ruff Rosé Pink Pearl"
+   ],
+   "mat_racks_by": "Main Dec 28 2026: the automatic pair was two near-identical racks"
+  },
+  {
+   "group": "picks",
    "name": "Cherry Bloom",
    "brand": "Peace Love Mahjong",
    "img": "assets/albums/mod-french-blue/mats/peace-love-mahjong-cherry-bloom.jpg",
@@ -113,28 +113,12 @@
   },
   {
    "group": "picks",
-   "name": "Gingham - Blue Bird",
-   "brand": "Peace Love Mahjong",
-   "img": "assets/albums/mod-french-blue/mats/peace-love-mahjong-gingham-blue-bird.jpg",
-   "why": "Blue gingham with a dark green border: quiet blue under bright faces.",
-   "retired": false,
-   "fym": "peacelovemahjong.com/mahjong-mats-plaid-striped?v=52798578852132",
-   "lowres": false,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    1140,
-    1167
-   ]
-  },
-  {
-   "group": "picks",
-   "name": "Primary Florals",
+   "name": "MOD Daisies",
    "brand": "Let's Be Besties",
-   "img": "assets/albums/mod-french-blue/mats/lets-be-besties-primary-florals.jpg",
-   "why": "Light blue with folk flowers in red, yellow and green: every main tile color.",
+   "img": "assets/albums/mod-french-blue/mats/lets-be-besties-mod-daisies.jpg",
+   "why": "Blue, pink and red daisies on green: it could have been drawn for these flower tiles.",
    "retired": false,
-   "fym": "letsbebesties.com/primary-florals-mahjong-mat",
+   "fym": "letsbebesties.com/mod-daisies-mahjong-mat",
    "lowres": false,
    "holiday": false,
    "partner": true,
@@ -145,24 +129,8 @@
   },
   {
    "group": "picks",
-   "name": "Desert Blooms",
-   "brand": "Peace Love Mahjong",
-   "img": "assets/albums/mod-french-blue/mats/peace-love-mahjong-desert-blooms.jpg",
-   "why": "Oversized blue and blush flowers with deep green stems: the softer side of the set.",
-   "retired": false,
-   "fym": "peacelovemahjong.com/mahjong-mats-flowers?v=52799162286372",
-   "lowres": false,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    1174,
-    1200
-   ]
-  },
-  {
-   "group": "picks",
-   "name": "Automne Proven\u00e7al",
-   "brand": "Fait \u00e0 Main",
+   "name": "Automne Provençal",
+   "brand": "Fait à Main",
    "img": "assets/albums/mod-french-blue/mats/fait-main-automne-proven-al.jpg",
    "why": "Blue and red stripes with little red flowers: vintage, like the tiles.",
    "retired": false,
@@ -194,6 +162,164 @@
   },
   {
    "group": "picks",
+   "name": "Retro Waves",
+   "brand": "Mahj & Moon",
+   "img": "assets/albums/mod-french-blue/mats/mahj-moon-retro-waves.jpg",
+   "why": "A swirling 70s pattern in orange, pink and blue: the same retro mood as the mod faces.",
+   "retired": false,
+   "fym": "mahjandmoon.com/retro-waves-mahjong-mat",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    771,
+    815
+   ],
+   "added": "2026-12-30 pull"
+  },
+  {
+   "group": "picks",
+   "name": "Stripes - Blue & Green",
+   "brand": "Peace Love Mahjong",
+   "img": "assets/albums/mod-french-blue/mats/peace-love-mahjong-stripes-blue-green.jpg",
+   "why": "Blue and dark green stripes: two tile colors and nothing else.",
+   "retired": false,
+   "fym": "peacelovemahjong.com/mahjong-mats-plaid-striped?v=52798579114276",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1150,
+    1174
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Border – French Blue",
+   "brand": "Peace Love Mahjong",
+   "img": "assets/albums/mod-french-blue/mats/peace-love-mahjong-border-french-blue.jpg",
+   "why": "Named French Blue, like the tiles, with a pink and green border.",
+   "retired": false,
+   "fym": "peacelovemahjong.com/mahjong-mats-solid-borders?v=52799171461412",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1056,
+    1081
+   ],
+   "mat_racks": [
+    "Bam Bird Boutique Slate Blue",
+    "Peace Love Mahjong White"
+   ],
+   "mat_racks_by": "Main Dec 28 2026: the automatic pair was two near-identical racks"
+  },
+  {
+   "group": "picks",
+   "name": "Petal Party",
+   "brand": "Mahjong by SI",
+   "img": "assets/albums/mod-french-blue/mats/mahjong-by-si-petal-party.jpg",
+   "why": "Pink dots, blue flowers and an orange ring: playful, and busy in a good way.",
+   "retired": false,
+   "fym": "mahjongbysi.com/petal-party-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1080,
+    1080
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Color Wave – Blue Center- Green Scallop",
+   "brand": "My Fair Mahjong",
+   "img": "assets/albums/mod-french-blue/mats/my-fair-mahjong-color-wave-blue-center-green-scallop.jpg",
+   "why": "Soft blue with an aqua wave edge: simple and bright.",
+   "retired": false,
+   "fym": "myfairmahjong.com/standard-mahjong-mats?v=48312719868215",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    820,
+    821
+   ],
+   "photo_source": "brand full-size photo, Dec 30 2026"
+  },
+  {
+   "group": "picks",
+   "name": "French Blue Cherries",
+   "brand": "Peace Love Mahjong",
+   "img": "assets/albums/mod-french-blue/mats/peace-love-mahjong-french-blue-cherries.jpg",
+   "why": "French blue with a wavy red border and red cherries: the tile backs, and the cherry on the joker.",
+   "retired": false,
+   "fym": "peacelovemahjong.com/mahjong-mats-patterns?v=52799368167716",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1054,
+    1078
+   ],
+   "mat_racks": [
+    "Miss Mahjong Cornflower Blue Scalloped",
+    "Peace Love Mahjong White"
+   ],
+   "mat_racks_by": "Main Dec 28 2026: the automatic pair was two near-identical racks"
+  },
+  {
+   "group": "picks",
+   "name": "Gingham - Blue Bird",
+   "brand": "Peace Love Mahjong",
+   "img": "assets/albums/mod-french-blue/mats/peace-love-mahjong-gingham-blue-bird.jpg",
+   "why": "Blue gingham with a dark green border: quiet blue under bright faces.",
+   "retired": false,
+   "fym": "peacelovemahjong.com/mahjong-mats-plaid-striped?v=52798578852132",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1140,
+    1167
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Prism Blue",
+   "brand": "My Fair Mahjong",
+   "img": "assets/albums/mod-french-blue/mats/my-fair-mahjong-prism-blue.jpg",
+   "why": "Blue-on-blue geometric border: graphic like the faces, all in the tile color.",
+   "retired": false,
+   "fym": "myfairmahjong.com/mahjong-mat-prism-33-x-33?v=50899700384055",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    864,
+    862
+   ],
+   "added": "2026-12-30 pull"
+  },
+  {
+   "group": "picks",
+   "name": "Bandana – Blue/Pink accents",
+   "brand": "Bam Bird Boutique",
+   "img": "assets/albums/mod-french-blue/mats/bam-bird-boutique-bandana-blue-pink-accents.jpg",
+   "why": "Soft blue bandana print with small pink accents: tonal with a little of the pink from the faces.",
+   "retired": false,
+   "fym": "www.bambirdboutique.com/bandana-neoprene-mahjong-mat?v=53345465205045",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1200,
+    1192
+   ],
+   "added": "2026-12-30 pull"
+  },
+  {
+   "group": "picks",
    "name": "Whimsy Plaid - Seaside Spritz",
    "brand": "Peace Love Mahjong",
    "img": "assets/albums/mod-french-blue/mats/peace-love-mahjong-whimsy-plaid-seaside-spritz.jpg",
@@ -210,7 +336,40 @@
   },
   {
    "group": "picks",
-   "name": "Border \u2013 Lemon",
+   "name": "Border – Mango",
+   "brand": "Peace Love Mahjong",
+   "img": "assets/albums/mod-french-blue/mats/peace-love-mahjong-border-mango.jpg",
+   "why": "Peace Love's own mango mat with a blue and green border: the warm orange on the faces against blue tiles.",
+   "retired": false,
+   "fym": "peacelovemahjong.com/mahjong-mats-solid-borders?v=52799171592484",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1060,
+    1085
+   ],
+   "added": "2026-12-30 pull"
+  },
+  {
+   "group": "picks",
+   "name": "Kate's Gala",
+   "brand": "Let's Be Besties",
+   "img": "assets/albums/mod-french-blue/mats/lets-be-besties-kates-gala.jpg",
+   "why": "Light blue center, pink petals, green leaves and orange dots.",
+   "retired": false,
+   "fym": "letsbebesties.com/kates-gala-lillian-claire-designs-artist-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1463,
+    1463
+   ]
+  },
+  {
+   "group": "picks",
+   "name": "Border – Lemon",
    "brand": "Peace Love Mahjong",
    "img": "assets/albums/mod-french-blue/mats/peace-love-mahjong-border-lemon.jpg",
    "why": "Lemon with thin blue and pink borders: the smiley face yellow, turned up.",
@@ -231,288 +390,7 @@
   },
   {
    "group": "picks",
-   "name": "Retro Cocktail",
-   "brand": "Mahj & Moon",
-   "img": "assets/albums/mod-french-blue/mats/mahj-moon-retro-cocktail.jpg",
-   "why": "A retro cocktail print in pink and blue: a nod to the martini tiles.",
-   "retired": false,
-   "fym": "mahjandmoon.com/retro-cocktail-mahjong-mat",
-   "lowres": true,
-   "holiday": false,
-   "partner": false,
-   "px": [
-    640,
-    640
-   ]
-  },
-  {
-   "group": "picks",
-   "name": "Dark Teal Cocktail Hour",
-   "brand": "Peace Love Mahjong",
-   "img": "assets/albums/mod-french-blue/mats/peace-love-mahjong-dark-teal-cocktail-hour.jpg",
-   "why": "Deep green with a coral cocktail in the middle: the martini tile, on a mat.",
-   "retired": false,
-   "fym": "peacelovemahjong.com/mahjong-mats-patterns?v=52799368134948",
-   "lowres": false,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    1058,
-    1082
-   ],
-   "mat_racks": [
-    "Bird & Bamboo Forest Green",
-    "Peace Love Mahjong White"
-   ],
-   "mat_racks_by": "Main Dec 28 2026: the automatic pair was two near-identical racks"
-  },
-  {
-   "group": "picks",
-   "name": "Stripes - Blue & Green",
-   "brand": "Peace Love Mahjong",
-   "img": "assets/albums/mod-french-blue/mats/peace-love-mahjong-stripes-blue-green.jpg",
-   "why": "Blue and dark green stripes: two tile colors and nothing else.",
-   "retired": false,
-   "fym": "peacelovemahjong.com/mahjong-mats-plaid-striped?v=52798579114276",
-   "lowres": false,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    1150,
-    1174
-   ]
-  },
-  {
-   "group": "picks",
-   "name": "Butterfly",
-   "brand": "Wren Mats",
-   "img": "assets/albums/mod-french-blue/mats/wren-mats-butterfly.jpg",
-   "why": "Butterflies in blue, pink, yellow and green squares: the butterfly joker has company.",
-   "retired": false,
-   "fym": "www.wrenmats.com/watercolor-floral-wz34m",
-   "lowres": true,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    640,
-    640
-   ]
-  },
-  {
-   "group": "picks",
-   "name": "Migration in Pink & Light Blue",
-   "brand": "Charleston Mahjong Club",
-   "img": "assets/albums/mod-french-blue/mats/charleston-mahjong-club-migration-in-pink-light-blue.jpg",
-   "why": "Pale blue with a kelly green line and a pink border: soft, with the green that ties to the tiles.",
-   "retired": false,
-   "fym": "www.charlestonmahjongclub.com/the-migration-mat-in-pink-with-matching-mat-bag",
-   "lowres": false,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    1125,
-    1125
-   ],
-   "mat_racks": [
-    "My Fair Mahjong Macaron Pink",
-    "Bird & Bamboo Kelly Green"
-   ],
-   "mat_racks_by": "Main Dec 28 2026: the automatic pair was two near-identical racks"
-  },
-  {
-   "group": "picks",
-   "name": "Duck Camp",
-   "brand": "Mahjong Moxie",
-   "img": "assets/albums/mod-french-blue/mats/mahjong-moxie-duck-camp.jpg",
-   "why": "Light blue and orange diamond with a deep green center: the blue, green and orange on the tiles.",
-   "retired": false,
-   "fym": "alb2:mahjong-moxie-duck-camp",
-   "lowres": true,
-   "holiday": false,
-   "partner": false,
-   "px": [
-    640,
-    630
-   ]
-  },
-  {
-   "group": "picks",
-   "name": "Chartreuse Cherries",
-   "brand": "Peace Love Mahjong",
-   "img": "assets/albums/mod-french-blue/mats/peace-love-mahjong-chartreuse-cherries.jpg",
-   "why": "Chartreuse with red cherries: bright, and right on theme.",
-   "retired": false,
-   "fym": "peacelovemahjong.com/mahjong-mats-patterns?v=52799193973028",
-   "lowres": false,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    1053,
-    1077
-   ],
-   "mat_racks": [
-    "Bird & Bamboo Glowstick",
-    "Bird & Bamboo Persimmon"
-   ],
-   "mat_racks_by": "Main Dec 28 2026: the automatic pair was two near-identical racks"
-  },
-  {
-   "group": "picks",
-   "name": "Kate's Gala",
-   "brand": "Let's Be Besties",
-   "img": "assets/albums/mod-french-blue/mats/lets-be-besties-kates-gala.jpg",
-   "why": "Light blue center, pink petals, green leaves and orange dots.",
-   "retired": false,
-   "fym": "letsbebesties.com/kates-gala-lillian-claire-designs-artist-mahjong-mat",
-   "lowres": false,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    1463,
-    1463
-   ]
-  },
-  {
-   "group": "picks",
-   "name": "Lemon Love",
-   "brand": "Peace Love Mahjong",
-   "img": "assets/albums/mod-french-blue/mats/peace-love-mahjong-lemon-love.jpg",
-   "why": "Lemons on pink and green stripes: cheerful, with the yellow and green from the tiles.",
-   "retired": false,
-   "fym": "peacelovemahjong.com/mahjong-mats-patterns?v=52799173132580",
-   "lowres": false,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    1178,
-    1200
-   ]
-  },
-  {
-   "group": "picks",
-   "name": "Pastel Wildflower Gingham",
-   "brand": "Mahj & Moon",
-   "img": "assets/albums/mod-french-blue/mats/mahj-moon-pastel-wildflower-gingham.jpg",
-   "why": "Little blue and yellow flowers around pink gingham with a blue frame.",
-   "retired": false,
-   "fym": "mahjandmoon.com/pastel-wildflower-gingham-mahjong-mat",
-   "lowres": true,
-   "holiday": false,
-   "partner": false,
-   "px": [
-    776,
-    777
-   ]
-  },
-  {
-   "group": "picks",
-   "name": "Marigold Confetti",
-   "brand": "Mahjong by SI",
-   "img": "assets/albums/mod-french-blue/mats/mahjong-by-si-marigold-confetti.jpg",
-   "why": "A confetti of blue, pink, green and orange inside a golden yellow border.",
-   "retired": false,
-   "fym": "mahjongbysi.com/marigold-confetti-mahjong-mat",
-   "lowres": false,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    1079,
-    1078
-   ]
-  },
-  {
-   "group": "picks",
-   "name": "Bright Abstract",
-   "brand": "Bam Bird Boutique",
-   "img": "assets/albums/mod-french-blue/mats/bam-bird-boutique-bright-abstract.jpg",
-   "why": "Loose stripes of blue, chartreuse and pink: all the brights without a pattern to compete.",
-   "retired": false,
-   "fym": "www.bambirdboutique.com/bright-abstract-neoprene-mahjong-mat",
-   "lowres": false,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    1187,
-    1200
-   ]
-  },
-  {
-   "group": "picks",
-   "name": "Lemon Grove Social",
-   "brand": "Mahjong by SI",
-   "img": "assets/albums/mod-french-blue/mats/mahjong-by-si-lemon-grove-social.jpg",
-   "why": "Lemons and leaves around a blue center.",
-   "retired": false,
-   "fym": "mahjongbysi.com/west-coast-wc261211157",
-   "lowres": false,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    1082,
-    1081
-   ]
-  },
-  {
-   "group": "picks",
-   "name": "Chinoiserie Citrus Grove",
-   "brand": "Mahj & Vine",
-   "img": "assets/albums/mod-french-blue/mats/mahj-vine-chinoiserie-citrus-grove.jpg",
-   "why": "Oranges, pink flowers and leaves around a light blue center.",
-   "retired": false,
-   "fym": "mahjandvine.com/citrus-grove",
-   "lowres": true,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    640,
-    640
-   ],
-   "mat_racks": [
-    "Bird & Bamboo French Blue",
-    "My Fair Mahjong Macaron Pink"
-   ],
-   "mat_racks_by": "Main Dec 28 2026: the automatic pair was two near-identical racks"
-  },
-  {
-   "group": "picks",
-   "name": "Border \u2013 Red",
-   "brand": "Peace Love Mahjong",
-   "img": "assets/albums/mod-french-blue/mats/peace-love-mahjong-border-red.jpg",
-   "why": "Tomato red with a pink and yellow daisy border.",
-   "retired": false,
-   "fym": "peacelovemahjong.com/mahjong-mats-solid-borders?v=52799171625252",
-   "lowres": false,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    1051,
-    1073
-   ],
-   "mat_racks": [
-    "Bird & Bamboo Orange",
-    "Anders Ruff Ros\u00e9 Pink Pearl"
-   ],
-   "mat_racks_by": "Main Dec 28 2026: the automatic pair was two near-identical racks"
-  },
-  {
-   "group": "picks",
-   "name": "Coastal Charm",
-   "brand": "Anders Ruff",
-   "img": "assets/albums/mod-french-blue/mats/anders-ruff-coastal-charm.jpg",
-   "why": "Light blue with red and navy seaside charms: a coastal way to use the red.",
-   "retired": false,
-   "fym": "shop.andersruff.com/coastal-charm-mahjong-mat",
-   "lowres": true,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    638,
-    640
-   ]
-  },
-  {
-   "group": "picks",
-   "name": "East Meets West \u2013 Sky blue",
+   "name": "East Meets West – Sky blue",
    "brand": "Bam Bird Boutique",
    "img": "assets/albums/mod-french-blue/mats/bam-bird-boutique-east-meets-west-sky-blue.jpg",
    "why": "Clear sky blue with a thin chartreuse edge: a solid that lets the faces do the talking.",
@@ -530,126 +408,6 @@
     "Miss Mahjong Chartreuse Scalloped"
    ],
    "mat_racks_by": "Main Dec 28 2026: the automatic pair was two near-identical racks"
-  },
-  {
-   "group": "picks",
-   "name": "Rainbow Row",
-   "brand": "Rebecca Illustrated",
-   "img": "assets/albums/mod-french-blue/mats/rebecca-illustrated-rainbow-row.jpg",
-   "why": "Pink houses, palms and light blue in a yellow border.",
-   "retired": false,
-   "fym": "rebecca:rainbow-row",
-   "lowres": false,
-   "holiday": false,
-   "partner": false,
-   "px": [
-    900,
-    900
-   ]
-  },
-  {
-   "group": "picks",
-   "name": "Lemon Stripe",
-   "brand": "Mahj & Moon",
-   "img": "assets/albums/mod-french-blue/mats/mahj-moon-lemon-stripe.jpg",
-   "why": "Lemon stripes in pink, blue and green.",
-   "retired": false,
-   "fym": "mahjandmoon.com/lemon-stripe-mahjong-mat",
-   "lowres": true,
-   "holiday": false,
-   "partner": false,
-   "px": [
-    784,
-    806
-   ],
-   "photo_source": "brand full-size photo, Dec 30 2026"
-  },
-  {
-   "group": "picks",
-   "name": "Colorful Chinoiserie",
-   "brand": "Britt Mills",
-   "img": "assets/albums/mod-french-blue/mats/britt-mills-colorful-chinoiserie.jpg",
-   "why": "Blue and white with a coral border: the blue goes classic, the coral keeps it warm.",
-   "retired": false,
-   "fym": "brittmillsdesign.com/colorful-chinoiserie-britt-mills-mahjong-mat",
-   "lowres": false,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    1200,
-    1200
-   ],
-   "mat_racks": [
-    "Bird & Bamboo French Blue",
-    "Bird & Bamboo Pink Coral"
-   ],
-   "mat_racks_by": "Main Dec 28 2026: the automatic pair was two near-identical racks"
-  },
-  {
-   "group": "picks",
-   "name": "Citrus Sherbet",
-   "brand": "Peace Love Mahjong",
-   "img": "assets/albums/mod-french-blue/mats/peace-love-mahjong-citrus-sherbet.jpg",
-   "why": "Orange and pink flowers on soft green with yellow centers.",
-   "retired": false,
-   "fym": "peacelovemahjong.com/mahjong-mats-flowers?v=52799162384676",
-   "lowres": false,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    1162,
-    1183
-   ],
-   "photo_source": "brand full-size photo, Dec 30 2026"
-  },
-  {
-   "group": "picks",
-   "name": "Plaid - Spring Breeze",
-   "brand": "Peace Love Mahjong",
-   "img": "assets/albums/mod-french-blue/mats/peace-love-mahjong-plaid-spring-breeze.jpg",
-   "why": "Aqua plaid with pink, orange and yellow lines.",
-   "retired": false,
-   "fym": "peacelovemahjong.com/mahjong-mats-plaid-striped?v=52798578786596",
-   "lowres": false,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    1129,
-    1156
-   ]
-  },
-  {
-   "group": "picks",
-   "name": "Petal Party",
-   "brand": "Mahjong by SI",
-   "img": "assets/albums/mod-french-blue/mats/mahjong-by-si-petal-party.jpg",
-   "why": "Pink dots, blue flowers and an orange ring: playful, and busy in a good way.",
-   "retired": false,
-   "fym": "mahjongbysi.com/petal-party-mahjong-mat",
-   "lowres": false,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    1080,
-    1080
-   ]
-  },
-  {
-   "group": "picks",
-   "name": "Color Wave \u2013 Blue Center- Green Scallop",
-   "brand": "My Fair Mahjong",
-   "img": "assets/albums/mod-french-blue/mats/my-fair-mahjong-color-wave-blue-center-green-scallop.jpg",
-   "why": "Soft blue with an aqua wave edge: simple and bright.",
-   "retired": false,
-   "fym": "myfairmahjong.com/standard-mahjong-mats?v=48312719868215",
-   "lowres": false,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    820,
-    821
-   ],
-   "photo_source": "brand full-size photo, Dec 30 2026"
   },
   {
    "group": "picks",
@@ -687,74 +445,6 @@
   },
   {
    "group": "picks",
-   "name": "Color Wave \u2013 Pink Center- Blue Scallop",
-   "brand": "My Fair Mahjong",
-   "img": "assets/albums/mod-french-blue/mats/my-fair-mahjong-color-wave-pink-center-blue-scallop.jpg",
-   "why": "Hot pink with a soft blue wave edge: the bubblegum pink on the faces, framed in the tile blue.",
-   "retired": false,
-   "fym": "myfairmahjong.com/standard-mahjong-mats?v=48312719769911",
-   "lowres": false,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    832,
-    832
-   ],
-   "added": "2026-12-30 pull"
-  },
-  {
-   "group": "picks",
-   "name": "Border \u2013 Mango",
-   "brand": "Peace Love Mahjong",
-   "img": "assets/albums/mod-french-blue/mats/peace-love-mahjong-border-mango.jpg",
-   "why": "Peace Love's own mango mat with a blue and green border: the warm orange on the faces against blue tiles.",
-   "retired": false,
-   "fym": "peacelovemahjong.com/mahjong-mats-solid-borders?v=52799171592484",
-   "lowres": false,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    1060,
-    1085
-   ],
-   "added": "2026-12-30 pull"
-  },
-  {
-   "group": "picks",
-   "name": "Retro Waves",
-   "brand": "Mahj & Moon",
-   "img": "assets/albums/mod-french-blue/mats/mahj-moon-retro-waves.jpg",
-   "why": "A swirling 70s pattern in orange, pink and blue: the same retro mood as the mod faces.",
-   "retired": false,
-   "fym": "mahjandmoon.com/retro-waves-mahjong-mat",
-   "lowres": true,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    771,
-    815
-   ],
-   "added": "2026-12-30 pull"
-  },
-  {
-   "group": "picks",
-   "name": "Shady Lady Umbrella Mat - Cabana Stripe Sunset",
-   "brand": "Mahj & Vine",
-   "img": "assets/albums/mod-french-blue/mats/mahj-vine-shady-lady-umbrella-cabana-stripe-sunset.jpg",
-   "why": "Wide pink and coral stripes with one lemon-lime line: bold and simple under busy faces.",
-   "retired": false,
-   "fym": "mahjandvine.com/shady-lady-umbrella-mat-sunset",
-   "lowres": false,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    1200,
-    1200
-   ],
-   "added": "2026-12-30 pull"
-  },
-  {
-   "group": "picks",
    "name": "Water's Edge",
    "brand": "My Fair Mahjong",
    "img": "assets/albums/mod-french-blue/mats/my-fair-mahjong-waters-edge.jpg",
@@ -771,55 +461,777 @@
    "added": "2026-12-30 pull"
   },
   {
-   "group": "picks",
-   "name": "Prism Blue",
-   "brand": "My Fair Mahjong",
-   "img": "assets/albums/mod-french-blue/mats/my-fair-mahjong-prism-blue.jpg",
-   "why": "Blue-on-blue geometric border: graphic like the faces, all in the tile color.",
+   "group": "yours",
+   "name": "Fruit Stripe",
+   "brand": "Let's Be Besties",
+   "img": "assets/albums/leftout/mod-french-blue/lets-be-besties-fruit-stripe.jpg",
+   "why": "Your pick from Left out (round 1). Claude had said: Close: every stripe color is on the tiles, but it is very busy next to patterned faces.",
    "retired": false,
-   "fym": "myfairmahjong.com/mahjong-mat-prism-33-x-33?v=50899700384055",
+   "fym": "letsbebesties.com/fruit-stripe-mahjong-mat",
    "lowres": false,
    "holiday": false,
-   "partner": true,
-   "px": [
-    864,
-    862
-   ],
-   "added": "2026-12-30 pull"
+   "her_pick": true,
+   "added_after_review": "2027-01-01"
   },
   {
-   "group": "picks",
-   "name": "Bandana \u2013 Blue/Pink accents",
+   "group": "yours",
+   "name": "Scalloped Blue and Green",
+   "brand": "YOLO Mahjong",
+   "img": "assets/albums/leftout/mod-french-blue/yolo-mahjong-scalloped-blue-and-green.jpg",
+   "why": "Your pick from Left out (round 1). Claude had said: Close: the right blue with a soft green wave, a little plain.",
+   "retired": false,
+   "fym": "www.yolomahjong.com/scalloped-blue-green-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "her_pick": true,
+   "added_after_review": "2027-01-01"
+  },
+  {
+   "group": "yours",
+   "name": "MCM – Mod Geo- Blue/Orange",
    "brand": "Bam Bird Boutique",
-   "img": "assets/albums/mod-french-blue/mats/bam-bird-boutique-bandana-blue-pink-accents.jpg",
-   "why": "Soft blue bandana print with small pink accents: tonal with a little of the pink from the faces.",
+   "img": "assets/albums/mod-french-blue/mats/bam-bird-mcm-mod-geo-blue-orange.jpg",
+   "why": "Your pick from Left out (round 1). Claude had said: Close: the blue and orange geo suits the faces, but Bam Bird's only photo of this colorway is too small to make a clear card.",
    "retired": false,
-   "fym": "www.bambirdboutique.com/bandana-neoprene-mahjong-mat?v=53345465205045",
+   "fym": "www.bambirdboutique.com/deco-neoprene-mahjong-mat-copy?v=53324522979637",
    "lowres": false,
    "holiday": false,
-   "partner": true,
-   "px": [
-    1200,
-    1192
-   ],
-   "added": "2026-12-30 pull"
+   "her_pick": true,
+   "added_after_review": "2027-01-01",
+   "short": "Mod Geo Blue/Orange"
+  },
+  {
+   "group": "yours",
+   "name": "On The Water",
+   "brand": "Amahj",
+   "img": "assets/albums/leftout/mod-french-blue/amahj-on-the-water.jpg",
+   "why": "Your pick from Left out (round 1). Claude had said: Close: tomato red center and blue stripes fit, but the fish theme pulls away from the retro faces.",
+   "retired": false,
+   "fym": "amahjline.com/on-the-water-mahjong-game-mat",
+   "lowres": false,
+   "holiday": false,
+   "her_pick": true,
+   "added_after_review": "2027-01-01"
+  },
+  {
+   "group": "yours",
+   "name": "MCM – Geo Bloom- Blue",
+   "brand": "Bam Bird Boutique",
+   "img": "assets/albums/mod-french-blue/mats/bam-bird-mcm-geo-bloom-blue.jpg",
+   "why": "Your add from the catalog search (round 1).",
+   "retired": false,
+   "fym": "www.bambirdboutique.com/deco-neoprene-mahjong-mat-copy?v=53324522946869",
+   "lowres": true,
+   "holiday": false,
+   "her_pick": true,
+   "added_after_review": "2027-01-01",
+   "short": "Geo Bloom Blue"
+  },
+  {
+   "group": "yours",
+   "name": "MCM – Geo Bloom- Green",
+   "brand": "Bam Bird Boutique",
+   "img": "assets/albums/mod-french-blue/mats/bam-bird-mcm-geo-bloom-green.jpg",
+   "why": "Your add from the catalog search (round 1).",
+   "retired": false,
+   "fym": "www.bambirdboutique.com/deco-neoprene-mahjong-mat-copy?v=53324522914101",
+   "lowres": true,
+   "holiday": false,
+   "her_pick": true,
+   "added_after_review": "2027-01-01",
+   "short": "Geo Bloom Green"
+  },
+  {
+   "group": "yours",
+   "name": "MCM – Mod Geo- Blue/Pink",
+   "brand": "Bam Bird Boutique",
+   "img": "assets/albums/mod-french-blue/mats/bam-bird-mcm-mod-geo-blue-pink.jpg",
+   "why": "Your add from the catalog search (round 1).",
+   "retired": false,
+   "fym": "www.bambirdboutique.com/deco-neoprene-mahjong-mat-copy?v=53324523012405",
+   "lowres": true,
+   "holiday": false,
+   "her_pick": true,
+   "added_after_review": "2027-01-01",
+   "short": "Mod Geo Blue/Pink"
+  },
+  {
+   "group": "yours",
+   "name": "MOD Flowers",
+   "brand": "Let's Be Besties",
+   "img": "assets/albums/mod-french-blue/adds/lets-be-besties-mod-flowers.jpg",
+   "why": "Your add from the catalog search (round 1).",
+   "retired": false,
+   "fym": "letsbebesties.com/mod-flowers-neoprene-mahjong-mat",
+   "lowres": true,
+   "holiday": false,
+   "her_pick": true,
+   "added_after_review": "2027-01-01"
+  },
+  {
+   "group": "yours",
+   "name": "Retro Plaid",
+   "brand": "Sunday Mahjong",
+   "img": "assets/albums/mod-french-blue/adds/sunday-mahjong-retro-plaid-premium.jpg",
+   "why": "Your add from the catalog search (round 1).",
+   "retired": false,
+   "fym": "sundaymahjong.com/retro-plaid",
+   "lowres": false,
+   "holiday": false,
+   "her_pick": true,
+   "added_after_review": "2027-01-01"
+  },
+  {
+   "group": "yours",
+   "name": "Blue Diamond",
+   "brand": "Sunday Mahjong",
+   "img": "assets/albums/sunday-blues/mats/sunday-mahjong-blue-diamond-premium.jpg",
+   "why": "Your add from the catalog search (round 1).",
+   "retired": false,
+   "fym": "sundaymahjong.com/blue-diamond-premium-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "her_pick": true,
+   "added_after_review": "2027-01-01",
+   "box": null
+  },
+  {
+   "group": "yours",
+   "name": "Blue Gingham",
+   "brand": "Sunday Mahjong",
+   "img": "assets/albums/sunday-blues/mats/sunday-mahjong-blue-gingham.jpg",
+   "why": "Your add from the catalog search (round 1).",
+   "retired": false,
+   "fym": "sundaymahjong.com/blue-gingham-premium-mahjong-mat",
+   "lowres": true,
+   "holiday": false,
+   "her_pick": true,
+   "added_after_review": "2027-01-01",
+   "box": null
+  },
+  {
+   "group": "yours",
+   "name": "Blue Rattan",
+   "brand": "Sunday Mahjong",
+   "img": "assets/albums/sunday-blues/mats/sunday-mahjong-blue-rattan.jpg",
+   "why": "Your add from the catalog search (round 1).",
+   "retired": false,
+   "fym": "sundaymahjong.com/rattan-premium-mahjong-mat-blue",
+   "lowres": true,
+   "holiday": false,
+   "her_pick": true,
+   "added_after_review": "2027-01-01",
+   "box": null
+  },
+  {
+   "group": "yours",
+   "name": "Bold Blooms",
+   "brand": "Sunday Mahjong",
+   "img": "assets/albums/sunday-blues/mats/sunday-mahjong-bold-blooms-premium.jpg",
+   "why": "Your add from the catalog search (round 1).",
+   "retired": false,
+   "fym": "sundaymahjong.com/bold-blooms-premium-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "her_pick": true,
+   "added_after_review": "2027-01-01",
+   "box": null
+  },
+  {
+   "group": "yours",
+   "name": "Gaylord",
+   "brand": "Sunday Mahjong",
+   "img": "assets/albums/sunday-blues/mats/sunday-mahjong-gaylord-premium.jpg",
+   "why": "Your add from the catalog search (round 1).",
+   "retired": false,
+   "fym": "sundaymahjong.com/gaylord-premium-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "her_pick": true,
+   "added_after_review": "2027-01-01",
+   "box": null
+  },
+  {
+   "group": "yours",
+   "name": "Golden Gingham",
+   "brand": "Sunday Mahjong",
+   "img": "assets/albums/sunday-blues/mats/sunday-mahjong-golden-gingham-premium.jpg",
+   "why": "Your add from the catalog search (round 1).",
+   "retired": false,
+   "fym": "sundaymahjong.com/golden-gingham-premium-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "her_pick": true,
+   "added_after_review": "2027-01-01",
+   "box": null
+  },
+  {
+   "group": "yours",
+   "name": "Green Gingham",
+   "brand": "Sunday Mahjong",
+   "img": "assets/albums/mod-french-blue/adds/sunday-mahjong-green-gingham-premium.jpg",
+   "why": "Your add from the catalog search (round 1).",
+   "retired": false,
+   "fym": "sundaymahjong.com/green-gingham-premium-mahjong-mat",
+   "lowres": true,
+   "holiday": false,
+   "her_pick": true,
+   "added_after_review": "2027-01-01"
+  },
+  {
+   "group": "yours",
+   "name": "Plum Panda",
+   "brand": "Sunday Mahjong",
+   "img": "assets/albums/mod-french-blue/adds/sunday-mahjong-plum-panda-premium.jpg",
+   "why": "Your add from the catalog search (round 1).",
+   "retired": false,
+   "fym": "sundaymahjong.com/plum-panda-premium-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "her_pick": true,
+   "added_after_review": "2027-01-01"
+  },
+  {
+   "group": "yours",
+   "name": "Rattan",
+   "brand": "Sunday Mahjong",
+   "img": "assets/albums/sunday-blues/mats/sunday-mahjong-rattan.jpg",
+   "why": "Your add from the catalog search (round 1).",
+   "retired": false,
+   "fym": "sundaymahjong.com/rattan-premium-mahjong-mat",
+   "lowres": true,
+   "holiday": false,
+   "her_pick": true,
+   "added_after_review": "2027-01-01",
+   "box": null
+  },
+  {
+   "group": "yours",
+   "name": "Spring Blooms",
+   "brand": "Sunday Mahjong",
+   "img": "assets/albums/mod-french-blue/adds/sunday-mahjong-spring-blooms-premium.jpg",
+   "why": "Your add from the catalog search (round 1).",
+   "retired": false,
+   "fym": "sundaymahjong.com/spring-blooms-premium-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "her_pick": true,
+   "added_after_review": "2027-01-01"
+  },
+  {
+   "group": "yours",
+   "name": "Sunday",
+   "brand": "Sunday Mahjong",
+   "img": "assets/albums/sunday-blues/mats/sunday-mahjong-sunday-premium.jpg",
+   "why": "Your add from the catalog search (round 1).",
+   "retired": false,
+   "fym": "sundaymahjong.com/sunday-premium-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "her_pick": true,
+   "added_after_review": "2027-01-01",
+   "box": null
+  },
+  {
+   "group": "yours",
+   "name": "Vegan Leather (Forrest)",
+   "brand": "Sunday Mahjong",
+   "img": "assets/albums/mod-french-blue/mats/sunday-vegan-leather-forest.jpg",
+   "why": "Your add from the catalog search (round 1).",
+   "retired": false,
+   "fym": "sundaymahjong.com/vegan-leather-premium-mahjong-mat?v=forrest",
+   "lowres": true,
+   "holiday": false,
+   "her_pick": true,
+   "added_after_review": "2027-01-01",
+   "short": "Forest Leather"
+  },
+  {
+   "group": "yours",
+   "name": "Vegan Leather (Ruby)",
+   "brand": "Sunday Mahjong",
+   "img": "assets/albums/mod-french-blue/mats/sunday-vegan-leather-ruby.jpg",
+   "why": "Your add from the catalog search (round 1).",
+   "retired": false,
+   "fym": "sundaymahjong.com/vegan-leather-premium-mahjong-mat?v=ruby",
+   "lowres": true,
+   "holiday": false,
+   "her_pick": true,
+   "added_after_review": "2027-01-01",
+   "short": "Ruby Leather"
   },
   {
    "group": "picks",
-   "name": "Vivara",
-   "brand": "Oh My Mahjong",
-   "img": "assets/albums/mod-french-blue/mats/oh-my-mahjong-vivara.jpg",
-   "why": "Blue ground with pink florals and a thin green line: the tile blue plus two of the face colors. A Tiles & Tablescapes pick for the same faces in chartreuse.",
+   "name": "Rainbow Sun",
+   "brand": "Let's Be Besties",
+   "img": "assets/albums/mod-french-blue/mats/let-s-be-besties-rainbow-sun.jpg",
+   "why": "A 70s sunburst in the same orange, red, green and blue as the tiles.",
    "retired": false,
-   "fym": "www.ohmymahjong.com/vivara-mat-w-tube",
+   "fym": "letsbebesties.com/rainbow-sun-neoprene-mahjong-mat",
    "lowres": false,
    "holiday": false,
    "partner": true,
-   "px": [
-    1196,
-    1200
-   ],
-   "added": "2026-12-30 group lead"
+   "added_after_review": "2027-01-01"
+  },
+  {
+   "group": "picks",
+   "name": "Rainbow Retro Pop Art",
+   "brand": "YOLO Mahjong",
+   "img": "assets/albums/mod-french-blue/mats/yolo-mahjong-rainbow-retro-pop-art.jpg",
+   "why": "Pop art rainbow on black and white. Loud, like the smiley and the record.",
+   "retired": false,
+   "fym": "www.yolomahjong.com/rainbow-retro-pop-art-square-mahjong-mat-ship-rolled-up",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "added_after_review": "2027-01-01"
+  },
+  {
+   "group": "picks",
+   "name": "Mid Century Floral",
+   "brand": "Let's Be Besties",
+   "img": "assets/albums/mod-french-blue/mats/let-s-be-besties-mid-century-floral.jpg",
+   "why": "Mid century daisies in orange, pink and blue on grass green: the tile flowers, bigger.",
+   "retired": false,
+   "fym": "letsbebesties.com/mid-century-floral-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "added_after_review": "2027-01-01"
+  },
+  {
+   "group": "picks",
+   "name": "Groovy Vibes",
+   "brand": "Let's Be Besties",
+   "img": "assets/albums/mod-french-blue/mats/let-s-be-besties-groovy-vibes.jpg",
+   "why": "Groovy 60s shapes with one big mod flower.",
+   "retired": false,
+   "fym": "letsbebesties.com/groovy-vibes-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "added_after_review": "2027-01-01"
+  },
+  {
+   "group": "picks",
+   "name": "Retro Palm Burst",
+   "brand": "Let's Be Besties",
+   "img": "assets/albums/mod-french-blue/mats/let-s-be-besties-retro-palm-burst.jpg",
+   "why": "Atomic starburst in lime, green and navy.",
+   "retired": false,
+   "fym": "letsbebesties.com/retro-palm-burst-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "added_after_review": "2027-01-01"
+  },
+  {
+   "group": "picks",
+   "name": "Martini",
+   "brand": "YOLO Mahjong",
+   "img": "assets/albums/mod-french-blue/mats/yolo-mahjong-martini.jpg",
+   "why": "Orange and pink marble with martinis, like the dragon tiles.",
+   "retired": false,
+   "fym": "www.yolomahjong.com/mahjong-mat-martini-mahjong-mat-pink-orange",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "added_after_review": "2027-01-01"
+  },
+  {
+   "group": "picks",
+   "name": "Martini Shaken",
+   "brand": "Let's Be Besties",
+   "img": "assets/albums/mod-french-blue/mats/let-s-be-besties-martini-shaken.jpg",
+   "why": "Olive martinis for the martini tiles.",
+   "retired": false,
+   "fym": "letsbebesties.com/martini-shaken-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "added_after_review": "2027-01-01"
+  },
+  {
+   "group": "picks",
+   "name": "Retro Riviera",
+   "brand": "Let's Be Besties",
+   "img": "assets/albums/mod-french-blue/mats/let-s-be-besties-retro-riviera.jpg",
+   "why": "Swirls in red, navy, brown and cream, straight out of 1974.",
+   "retired": false,
+   "fym": "letsbebesties.com/retro-riviera-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "added_after_review": "2027-01-01"
+  },
+  {
+   "group": "picks",
+   "name": "Retro Riviera Simple Middle",
+   "brand": "Let's Be Besties",
+   "img": "assets/albums/mod-french-blue/mats/let-s-be-besties-retro-riviera-simple-middle.jpg",
+   "why": "The same 1974 swirl with a red playing area.",
+   "retired": false,
+   "fym": "letsbebesties.com/retro-riviera-simple-middle-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "added_after_review": "2027-01-01"
+  },
+  {
+   "group": "picks",
+   "name": "Blue Abstract",
+   "brand": "Sweet Jojo Mahjong",
+   "img": "assets/albums/mod-french-blue/mats/sweet-jojo-mahjong-blue-abstract.jpg",
+   "why": "Bauhaus circles and stars in red, blue and olive.",
+   "retired": false,
+   "fym": "sweetjojomahjong.com/mahjmat-abstract-bu-geo-mahjong-mat-for-table",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "added_after_review": "2027-01-01"
+  },
+  {
+   "group": "picks",
+   "name": "Oopsy Daisy",
+   "brand": "Let's Be Besties",
+   "img": "assets/albums/mod-french-blue/mats/let-s-be-besties-oopsy-daisy.jpg",
+   "why": "Chunky retro daisies with a blue edge.",
+   "retired": false,
+   "fym": "letsbebesties.com/oopsy-daisy-lillian-claire-designs-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "added_after_review": "2027-01-01"
+  },
+  {
+   "group": "picks",
+   "name": "Stay Groovy",
+   "brand": "Let's Be Besties",
+   "img": "assets/albums/mod-french-blue/mats/let-s-be-besties-stay-groovy.jpg",
+   "why": "It says Stay Groovy. The purple is the stretch.",
+   "retired": false,
+   "fym": "letsbebesties.com/stay-groovy-beachymahj-artist-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "added_after_review": "2027-01-01"
+  },
+  {
+   "group": "picks",
+   "name": "Flower Power",
+   "brand": "Let's Be Besties",
+   "img": "assets/albums/mod-french-blue/mats/let-s-be-besties-flower-power.jpg",
+   "why": "Mod pansies in red and pink with an olive frame.",
+   "retired": false,
+   "fym": "letsbebesties.com/flower-power-lillian-claire-designs-artist-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "added_after_review": "2027-01-01"
+  },
+  {
+   "group": "picks",
+   "name": "Hot Tips Vintage Blooms",
+   "brand": "Peace Love Mahjong",
+   "img": "assets/albums/mod-french-blue/mats/peace-love-mahjong-hot-tips-vintage-blooms.jpg",
+   "why": "Peace Love's own vintage bloom on green.",
+   "retired": false,
+   "fym": "peacelovemahjong.com/mahjong-mats-hot-tips?v=52799151112484",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "added_after_review": "2027-01-01",
+   "short": "Vintage Blooms"
+  },
+  {
+   "group": "picks",
+   "name": "Daisy Dance",
+   "brand": "Mahjong by SI",
+   "img": "assets/albums/mod-french-blue/mats/mahjong-by-si-daisy-dance.jpg",
+   "why": "Painted daisies in orange and pink with a stripe edge.",
+   "retired": false,
+   "fym": "mahjongbysi.com/daisy-dance-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "added_after_review": "2027-01-01"
+  },
+  {
+   "group": "picks",
+   "name": "Red White & Bloom",
+   "brand": "Mahjong by SI",
+   "img": "assets/albums/mod-french-blue/mats/mahjong-by-si-red-white---bloom.jpg",
+   "why": "Red and blue folk flowers on white.",
+   "retired": false,
+   "fym": "mahjongbysi.com/rts-261211-1",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "added_after_review": "2027-01-01"
+  },
+  {
+   "group": "picks",
+   "name": "Mid Mod Red & Blue",
+   "brand": "Brewtifully",
+   "img": "assets/albums/mod-french-blue/mats/brewtifully-mid-mod-red---blue.jpg",
+   "why": "A round mid mod flower in yellow, red and teal.",
+   "retired": false,
+   "fym": "shop.brewtifully.com/round-mahjong-mat-fringe-pom-pom-spring-dynasty-mid-mod-more--mid-mod-red-and-blue-center",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "added_after_review": "2027-01-01"
+  },
+  {
+   "group": "picks",
+   "name": "Soap Mod Mood",
+   "brand": "Let's Be Besties",
+   "img": "assets/albums/mod-french-blue/mats/let-s-be-besties-soap-mod-mood.jpg",
+   "why": "Mod loops and petals, the soft version.",
+   "retired": false,
+   "fym": "letsbebesties.com/soap-mod-mood-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "added_after_review": "2027-01-01"
+  },
+  {
+   "group": "picks",
+   "name": "Blue Abstract · Floral Print",
+   "brand": "Sweet Jojo Mahjong",
+   "img": "assets/albums/mod-french-blue/mats/sweet-jojo-mahjong-blue-abstract---floral-print.jpg",
+   "why": "The Bauhaus look with an open middle.",
+   "retired": false,
+   "fym": "sweetjojomahjong.com/mahjmat-abstract-bu-elephant-mahjong-mat-for-table",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "added_after_review": "2027-01-01"
+  },
+  {
+   "group": "picks",
+   "name": "Peace, Love + Mod",
+   "brand": "Brewtifully",
+   "img": "assets/albums/mod-french-blue/mats/brewtifully-peace--love---mod.jpg",
+   "why": "Smileys, mushrooms and a record on green: the closest match to the tile art of anything out there.",
+   "retired": false,
+   "fym": "shop.brewtifully.com/mahjong-mat-sleeksurface-made-in-usa-mahj-oh-peace-love-mod",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "added_after_review": "2027-01-01"
+  },
+  {
+   "group": "picks",
+   "name": "Disco Daisy Daydream",
+   "brand": "Etsy",
+   "img": "assets/albums/mod-french-blue/mats/etsy-disco-daisy-daydream.jpg",
+   "why": "Records, martinis, a disco ball and daisies: nearly every tile is on this mat. Etsy shop: MahjAuraStudio.",
+   "retired": false,
+   "fym": null,
+   "lowres": false,
+   "holiday": false,
+   "partner": false,
+   "added_after_review": "2027-01-01",
+   "link": "https://www.etsy.com/listing/4611074160",
+   "etsy_shop": "MahjAuraStudio"
+  },
+  {
+   "group": "picks",
+   "name": "Retro Floral",
+   "brand": "Etsy",
+   "img": "assets/albums/mod-french-blue/mats/etsy-retro-floral.jpg",
+   "why": "70s kitchen flowers in orange, red and teal with a checkered edge. Etsy shop: MaisonBloomMAHJONG.",
+   "retired": false,
+   "fym": null,
+   "lowres": false,
+   "holiday": false,
+   "partner": false,
+   "added_after_review": "2027-01-01",
+   "link": "https://www.etsy.com/listing/4573084037",
+   "etsy_shop": "MaisonBloomMAHJONG"
+  },
+  {
+   "group": "picks",
+   "name": "Groovy Wave",
+   "brand": "Etsy",
+   "img": "assets/albums/mod-french-blue/mats/etsy-groovy-wave.jpg",
+   "why": "Burnt orange and teal 70s wallpaper waves. Etsy shop: emelytreasure088.",
+   "retired": false,
+   "fym": null,
+   "lowres": false,
+   "holiday": false,
+   "partner": false,
+   "added_after_review": "2027-01-01",
+   "link": "https://www.etsy.com/listing/4651695303",
+   "etsy_shop": "emelytreasure088"
+  },
+  {
+   "group": "picks",
+   "name": "Retro Geometric",
+   "brand": "Etsy",
+   "img": "assets/albums/mod-french-blue/mats/etsy-retro-geometric.jpg",
+   "why": "Mid century arches in green, orange and pink. Etsy shop: WrenAndKin.",
+   "retired": false,
+   "fym": null,
+   "lowres": false,
+   "holiday": false,
+   "partner": false,
+   "added_after_review": "2027-01-01",
+   "link": "https://www.etsy.com/listing/4611855174",
+   "etsy_shop": "WrenAndKin"
+  },
+  {
+   "group": "picks",
+   "name": "Flower Power",
+   "brand": "Etsy",
+   "img": "assets/albums/mod-french-blue/mats/etsy-flower-power.jpg",
+   "why": "Orange and pink waves with big daisies in the corners. Etsy shop: DoorIntoTheForest.",
+   "retired": false,
+   "fym": null,
+   "lowres": false,
+   "holiday": false,
+   "partner": false,
+   "added_after_review": "2027-01-01",
+   "link": "https://www.etsy.com/listing/4635666594",
+   "etsy_shop": "DoorIntoTheForest"
+  },
+  {
+   "group": "picks",
+   "name": "Retro Starburst",
+   "brand": "Etsy",
+   "img": "assets/albums/mod-french-blue/mats/etsy-retro-starburst.jpg",
+   "why": "A lime sun with pink, orange and blue rays. Etsy shop: FoxWillowCollective.",
+   "retired": false,
+   "fym": null,
+   "lowres": false,
+   "holiday": false,
+   "partner": false,
+   "added_after_review": "2027-01-01",
+   "link": "https://www.etsy.com/listing/4578558883",
+   "etsy_shop": "FoxWillowCollective"
+  },
+  {
+   "group": "picks",
+   "name": "Mod Tiles",
+   "brand": "Etsy",
+   "img": "assets/albums/mod-french-blue/mats/etsy-mod-tiles.jpg",
+   "why": "Half circles in navy, olive, coral and lilac. Etsy shop: emelytreasure088.",
+   "retired": false,
+   "fym": null,
+   "lowres": false,
+   "holiday": false,
+   "partner": false,
+   "added_after_review": "2027-01-01",
+   "link": "https://www.etsy.com/listing/4554997427",
+   "etsy_shop": "emelytreasure088"
+  },
+  {
+   "group": "picks",
+   "name": "Mid Century Arches",
+   "brand": "Etsy",
+   "img": "assets/albums/mod-french-blue/mats/etsy-mid-century-arches.jpg",
+   "why": "Navy, olive and soft blue arches. The quietest of the Etsy ones. Etsy shop: TrendshopShop.",
+   "retired": false,
+   "fym": null,
+   "lowres": false,
+   "holiday": false,
+   "partner": false,
+   "added_after_review": "2027-01-01",
+   "link": "https://www.etsy.com/listing/4639512000",
+   "etsy_shop": "TrendshopShop"
+  },
+  {
+   "group": "picks",
+   "name": "Le Drip",
+   "brand": "Fait à Main",
+   "img": "assets/albums/mod-french-blue/mats/fait-à-main-le-drip.jpg",
+   "why": "Crayon stripes in every tile color.",
+   "retired": false,
+   "fym": "faitamainstudio.com/le-drip-mat-summer-colors",
+   "lowres": false,
+   "holiday": false,
+   "partner": false,
+   "added_after_review": "2027-01-01"
+  },
+  {
+   "group": "picks",
+   "name": "On Holiday",
+   "brand": "Betty June & Jeannette",
+   "img": "assets/albums/mod-french-blue/mats/betty-june---jeannette-on-holiday.jpg",
+   "why": "Psychedelic swirls in green, pink, orange and blue.",
+   "retired": false,
+   "fym": "www.etsy.com/listing/4587515423/on-holiday",
+   "lowres": false,
+   "holiday": false,
+   "partner": false,
+   "added_after_review": "2027-01-01"
+  },
+  {
+   "group": "picks",
+   "name": "Green Retro",
+   "brand": "Mahj & Moon",
+   "img": "assets/albums/mod-french-blue/mats/mahj---moon-green-retro.jpg",
+   "why": "Pure 70s swirl in bright green.",
+   "retired": false,
+   "fym": "mahjandmoon.com/green-retro-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "partner": false,
+   "added_after_review": "2027-01-01"
+  },
+  {
+   "group": "picks",
+   "name": "The Flower Market",
+   "brand": "Maison Mahj",
+   "img": "assets/albums/mod-french-blue/mats/maison-mahj-the-flower-market.jpg",
+   "why": "Blue checkerboard with a walking bouquet: the right blue and a sense of humor.",
+   "retired": false,
+   "fym": "maisonmahj.com/the-flower-market-mat",
+   "lowres": false,
+   "holiday": false,
+   "partner": false,
+   "added_after_review": "2027-01-01"
+  },
+  {
+   "group": "picks",
+   "name": "Day Dreamer",
+   "brand": "Betty June & Jeannette",
+   "img": "assets/albums/mod-french-blue/mats/betty-june---jeannette-day-dreamer.jpg",
+   "why": "A big mod flower in green, white and soft lilac.",
+   "retired": false,
+   "fym": "www.etsy.com/listing/4568403187/day-dreamer-blue-and-green",
+   "lowres": false,
+   "holiday": false,
+   "partner": false,
+   "added_after_review": "2027-01-01"
+  },
+  {
+   "group": "picks",
+   "name": "Kristen",
+   "brand": "Betty June & Jeannette",
+   "img": "assets/albums/mod-french-blue/mats/betty-june---jeannette-kristen.jpg",
+   "why": "Folk flowers in red, navy and white stripes.",
+   "retired": false,
+   "fym": "www.etsy.com/listing/4512477822/kristen-usa",
+   "lowres": false,
+   "holiday": false,
+   "partner": false,
+   "added_after_review": "2027-01-01"
+  },
+  {
+   "group": "picks",
+   "name": "Cabana French Blue",
+   "brand": "Tala Mahj",
+   "img": "assets/albums/mod-french-blue/mats/tala-mahj-cabana-french-blue.jpg",
+   "why": "Watercolor stripes in the exact French blue. Not retro, but the color is the match.",
+   "retired": false,
+   "fym": null,
+   "lowres": false,
+   "holiday": false,
+   "partner": false,
+   "added_after_review": "2027-01-01",
+   "link": "https://talamahj.com/products/cabana-mahjong-mat-french-blue-ivory"
   }
  ]
 }

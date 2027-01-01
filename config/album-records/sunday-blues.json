@@ -232,7 +232,11 @@
  },
  "colorcard_img": "assets/colorcards/sunday-blues/00-sunday-blues-mahjong-tiles-color-guide-mobile.jpg",
  "her_picks_ok": [
-  "Linen Blossom"
+  "Cobalt Garden",
+  "Linen Blossom",
+  "Navy Club",
+  "Northpoint Club",
+  "Riviera Leopard"
  ],
  "her_picks_ok_source": "in her 56 swipe-book yeses (TNT rec)",
  "discovery": {
@@ -356,10 +360,6 @@
   ],
   "picks": [
    {
-    "key": "dragon-red",
-    "why": "The most detailed face in the set."
-   },
-   {
     "key": "flower-lotus",
     "why": "Every blue in the set on one tile."
    },
@@ -375,7 +375,16 @@
     "key": "crak-8",
     "why": "Navy brushwork on ivory with the gold frame."
    }
-  ]
+  ],
+  "her": {
+   "round": 1,
+   "keys": [
+    "flower-lotus",
+    "dot-1",
+    "bam-5",
+    "crak-8"
+   ]
+  }
  },
  "fym_slug": "sunday-mahjong-sunday-blues",
  "new_finds_by_sight_dec31": {
@@ -394,13 +403,14 @@
    }
   ],
   "default": 0,
-  "chosen": null
+  "chosen": 0
  },
  "review": {
   "url": "https://claude.ai/artifact/AzseJbLJc3s3jxF1H2YW64",
   "slug": "50f6da50-36ba-408b-8d32-206878559621",
   "sent": "2026-12-31T15:17:00-05:00",
-  "round": 1
+  "round": 2,
+  "round2_sent": "2027-01-01T17:07:33-05:00"
  },
  "owed": [
   "TILE RACKS REOPENED (Tiffany Jan 1 2027 3:19pm): Peace Love Navy is OUT on every card (the photo reads almost black). Peace Love Oak stays. Options 1-15 sent (assets/albums/sunday-blues-rack-options). No card is re-rendered and the review page is not republished until she picks.",
@@ -410,10 +420,10 @@
  ],
  "proposed_launch": "2027-01-04",
  "hq_albums": {
-  "at": "2026-12-31T20:17:07Z",
-  "round": 1,
+  "at": "2027-01-01T22:08:06Z",
+  "round": 2,
   "url": "https://claude.ai/artifact/AzseJbLJc3s3jxF1H2YW64",
-  "version": 171
+  "version": 173
  },
  "round1_mat_rack_notes": {
   "charleston-mahjong-club-brown-vegan-leather": "Remove retro mustard And add in another wood rack option",
@@ -421,5 +431,126 @@
   "sunday-mahjong-golden-gingham-premium": "Remove retro mustard",
   "tigre-de-tartan-handbook-plaid": "Remove BB cream rack and pull green or blue from mat",
   "_source": "her notes on the review page db review/sunday-blues v31, Jan 1 2027 3:18pm; her card order is saved there too"
- }
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "applied_at": "2027-01-01T16:51:55-05:00",
+   "changes": [
+    "Note on Brown Vegan Leather: “Remove retro mustard And add in another wood rack option”",
+    "Note on The Polo Club: “You're way too zoomed in on this mat, same for MCM mat, this is going beyond our normal crop”",
+    "Note on Heron: “The racks for the Heron mat should be Miss Mahjong irridescent opal scalloped and sorbet.”",
+    "Note on Golden Gingham: “Remove retro mustard”",
+    "Note on Handbook Plaid: “Remove BB cream rack and pull green or blue from mat”",
+    "Order updated (65 positions changed); new top 3: Deco Dragon (Indigo), Highland Heritage Plaid, Spring Awakening – Porcelain Blue",
+    "12 NEW cards at the end to place: the non-partner mats that should have been there, led by four Tala Mahj mats (all four Tala are sold out right now).",
+    "Polo Club and the MCM mat show the whole mat now, at the normal crop.",
+    "Charleston Brown Vegan Leather uses a sharp photo. Sunday's vegan leather is a flat square now, with the loose tiles taken off.",
+    "\"Premium\" is gone from every Sunday mat, and the Sunday mat is just Sunday.",
+    "Festive Plaid moved to the holiday section.",
+    "Color card: the 20 inch racks are the same length, and the 19 inch Walnut is just a bit shorter.",
+    "Faces: flower-lotus, dot-1, bam-5, crak-8 (4)"
+   ],
+   "anything": "",
+   "done": true,
+   "answers": {
+    "adds": [],
+    "anything": "",
+    "cover": 0,
+    "done": true,
+    "faces": [
+     "flower-lotus",
+     "dot-1",
+     "bam-5",
+     "crak-8"
+    ],
+    "finds": {},
+    "notes": {
+     "charleston-mahjong-club-brown-vegan-leather": "Remove retro mustard And add in another wood rack option",
+     "luxe-mahjong-the-polo-club": "You're way too zoomed in on this mat, same for MCM mat, this is going beyond our normal crop",
+     "oh-my-mahjong-heron": "The racks for the Heron mat should be Miss Mahjong irridescent opal scalloped and sorbet.",
+     "sunday-mahjong-golden-gingham-premium": "Remove retro mustard",
+     "tigre-de-tartan-handbook-plaid": "Remove BB cream rack and pull green or blue from mat"
+    },
+    "order": {
+     "hol": [],
+     "main": [
+      "bam-bird-boutique-deco-dragon-indigo",
+      "mahjong-by-si-highland-heritage-plaid",
+      "mahjong-row-and-co-spring-awakening-porcelain-blue",
+      "sunday-mahjong-blue-gingham-premium",
+      "sunday-mahjong-blue-diamond-premium",
+      "ozark-mahjongg-winslow-1920-navy",
+      "sunday-mahjong-blue-rattan-premium",
+      "sunday-mahjong-golden-gingham-premium",
+      "luxe-mahjong-the-polo-club",
+      "mahjong-moxie-heron-landing",
+      "mahjong-row-and-co-marigold",
+      "bespoke-mahjong-oxford-stripe",
+      "bespoke-mahjong-oxford-classic-navy",
+      "mahjong-row-and-co-spring-awakening-warm-honey",
+      "mac-miller-mahjong-chinoiserie-classic",
+      "bam-bird-boutique-mcm-geo-bloom-blue",
+      "lets-be-besties-the-speakeasy",
+      "anders-ruff-midnight-peacock",
+      "tigre-de-tartan-handbook-plaid",
+      "oh-my-mahjong-hawthorne",
+      "sunday-mahjong-rattan",
+      "sunday-mahjong-bold-blooms-premium",
+      "mahjong-by-si-gatsby",
+      "lets-be-besties-the-mariner",
+      "sunday-mahjong-coastal-grandma-premium",
+      "sunday-mahjong-sunday-premium",
+      "sunday-mahjong-festive-plaid-premium",
+      "mahj-and-moon-blue-heritage-toile",
+      "bam-bird-boutique-navy-vegan-leather",
+      "peace-love-mahjong-slate-blue-vegan-leather",
+      "charleston-mahjong-club-brown-vegan-leather",
+      "sunday-mahjong-vegan-leather-premium",
+      "wren-mats-the-blues",
+      "mahjong-row-and-co-midnight-garden",
+      "lets-mahj-on-lets-be-refined-blue-and-soft-blue",
+      "bam-bird-boutique-deco",
+      "lets-mahj-on-lets-be-refined-soft-blue",
+      "bam-bird-boutique-bandana-blue-and-pink",
+      "mahjong-register-buttercup-cherie-premium",
+      "mahj-and-moon-blue-koi-chinoiserie",
+      "lets-be-besties-blue-octagon-pattern-no-53",
+      "sweet-jojo-mahjong-blue-abstract-floral-print",
+      "sweet-jojo-mahjong-blue-abstract",
+      "sweet-jojo-mahjong-orange-folk",
+      "mahj-mood-lake-day",
+      "lets-be-besties-miracle",
+      "lets-be-besties-butterscotch-floral-simple-middle",
+      "oh-my-mahjong-palomino",
+      "britt-mills-calista",
+      "britt-mills-peacock-garden",
+      "oh-my-mahjong-jade",
+      "britt-mills-enchanted",
+      "bespoke-mahjong-year-of-the-dragon-periwinkle",
+      "oh-my-mahjong-heron",
+      "britt-mills-dabney",
+      "bougie-mahjong-linen-blossom",
+      "sunday-mahjong-gaylord-premium",
+      "anders-ruff-harbor-house",
+      "hip-hip-mahjong-man-of-the-house",
+      "mahj-and-moon-citrus-chinoiserie",
+      "britt-mills-wren",
+      "anders-ruff-coastal-aqua-marble",
+      "britt-mills-ruby",
+      "britt-mills-flourish",
+      "tala-mahj-midnight-wildflowers"
+     ]
+    },
+    "ordering_off": false,
+    "putin": [],
+    "round": 1,
+    "set": "sunday-blues",
+    "social": {},
+    "updated": "2027-01-01T21:50:26.594Z",
+    "v": {}
+   }
+  }
+ ],
+ "her_picks_ok_note": "Jan 1 2027 4:50pm, after seeing all 12 on the picture page: \"You can add the ones you missed into the next round of Sunday Blues.\" This album only."
 }

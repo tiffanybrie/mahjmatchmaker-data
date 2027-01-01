@@ -168,7 +168,8 @@ def check(s):
     fz = rec.get('faces') or {}
     picks = [p['key'] if isinstance(p, dict) else p for p in fz.get('picks', [])]
     # 5 = Claude's pre-picks; her own picks on the review page are final at any count >= 5 (A YES IS A YES; Deco Lagoon: 7, Nov 8)
-    if len(picks) < 5: bad.append(f'[7] faces not pre-picked: need 5, record has {len(picks)}')
+    # Jan 1 2027 (Sunday Blues): she kept 4 of the 5; her own count is final at any number, the 5 is only for Claude's pre-picks
+    if len(picks) < (1 if fz.get('her') else 5): bad.append(f'[7] faces not pre-picked: need 5, record has {len(picks)}')
     miss = [k for k in picks if not os.path.exists(R + fz.get('dir', '') + k + '.png')]
     if miss: bad.append('[7] face images missing: ' + ', '.join(miss))
     proof['faces'] = picks
