@@ -17,6 +17,10 @@ def recolor(blank,hexc):
     ratio=lum/ref                                   # shading relative to the rack's base tone
     t=np.array([int(hexc[i:i+2],16) for i in (1,3,5)])/255.
     shade=np.clip(0.55+0.45*ratio,0.35,1.5)         # soften contrast so the colour stays true
+    if t.min()>.78 and t.max()-t.min()<.16:          # Jan 1 2027 (Tiffany: cream "looks gray"): an off-white keeps its paint colour, and its shadows go warm, never gray
+        shade=np.clip(0.82+0.18*ratio,0.72,1.04); k=np.clip((1-shade)/.28,0,1)[...,None]
+        warm=t*np.array([.90,.85,.76]); out=np.clip(t*(1-k)+warm*k,0,1)
+        res=np.dstack([out*255,al]).astype('uint8'); return Image.fromarray(res,'RGBA')
     out=np.clip(t[None,None,:]*shade[...,None],0,1)
     # lift highlights toward white a little on bright pixels
     hi=np.clip(ratio-1.0,0,1)[...,None]*0.5

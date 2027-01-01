@@ -670,9 +670,8 @@
     ]
    ],
    "racks": [
-    "Peace Love Mahjong Navy",
-    "Bam Bird Boutique Walnut",
-    "Middle & Main Hawksbill Heritage Tortoise"
+    "Bird & Bamboo Cream",
+    "Peace Love Mahjong Oak"
    ],
    "brand": "Sunday Mahjong",
    "tile": "assets/tiles/album/sunday-blues.png",
@@ -3569,11 +3568,13 @@
     ]
    ],
    "racks": [
-    "Peace Love Mahjong Oak",
-    "Peace Love Mahjong Chartreuse"
+    "Peace Love Mahjong Dark Green",
+    "Peace Love Mahjong Oak"
    ],
    "rack_imgs": {
     "Peace Love Mahjong Oak": "assets/racks/card/peace-love-mahjong-oak.png",
+    "Peace Love Mahjong Dark Green": "assets/racks/card/peace-love-mahjong-dark-green.png",
+    "Peace Love Mahjong French Blue": "assets/racks/card/peace-love-mahjong-french-blue.png",
     "Peace Love Mahjong Chartreuse": "assets/racks/card/peace-love-mahjong-chartreuse.png"
    },
    "tile": "assets/tiles/album/mod-french-blue.jpg",
@@ -3593,8 +3594,14 @@
    },
    "shop": "Shop Mod French Blue · Peace Love Mahjong",
    "shop_m": "Shop Mod French Blue · Peace Love Mahjong",
-   "racks_note": "Dec 28 2026 draft (Main): Oak (neutral, works with every mat) + Chartreuse (the lemon-lime ink). Her call.",
-   "draft": "Dec 28 2026 (Main): colours clustered from Peace Love's listing photo 3."
+   "racks_note": "Tiffany Jan 1 2027 3:30pm: Peace Love Oak again; second = \"hunter green might be better\" than chartreuse (Peace Love calls it Dark Green). Profile/stories show more racks: add Chartreuse and French Blue. Red checked: the rack is a cool true red, the tiles are tomato.",
+   "draft": "Dec 28 2026 (Main): colours clustered from Peace Love's listing photo 3.",
+   "profile_racks": [
+    "Peace Love Mahjong Oak",
+    "Peace Love Mahjong Dark Green",
+    "Peace Love Mahjong French Blue",
+    "Peace Love Mahjong Chartreuse"
+   ]
   },
   "mahj-pit-confetti": {
    "name": "The Original Confetti",

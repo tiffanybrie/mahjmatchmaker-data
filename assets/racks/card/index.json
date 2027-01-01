@@ -47,9 +47,10 @@
   },
   "Peace Love Mahjong Chartreuse": {
    "file": "assets/racks/card/peace-love-mahjong-chartreuse.png",
-   "source": "/tmp/mb/plm/r_Chartreuse.png",
+   "source": "Peace Love's own rack colour photo RackswithNewColors (cdn.shopify.com/.../0812/7230/8004), cut Jan 1 2027 by scripts/albumcard/plm_rack_recut.py, NO colour change",
    "kind": "flat",
-   "rack_frac": 1.0
+   "rack_frac": 1.0,
+   "note": "Tiffany Jan 1 2027 3:30pm: the old picture was too neon, \"recut the rack from Peace Love's own photo so we get the correct color\". Soft yellow-green (238,239,102). Supersedes every earlier chartreuse call. Never recolour."
   },
   "Peace Love Mahjong Dark Green": {
    "file": "assets/racks/card/peace-love-mahjong-dark-green.png",
@@ -66,9 +67,10 @@
   },
   "Peace Love Mahjong Red": {
    "file": "assets/racks/card/peace-love-mahjong-red.png",
-   "source": "/tmp/mb/plm/r_Red.png",
+   "source": "Peace Love's own rack colour photo RackswithNewColors (cdn.shopify.com/.../0812/7230/8004), cut Jan 1 2027 by scripts/albumcard/plm_rack_recut.py, NO colour change",
    "kind": "flat",
-   "rack_frac": 1.0
+   "rack_frac": 1.0,
+   "note": "Jan 1 2027: the old cut lost the bottom half of the rack; recut whole from the same photo."
   },
   "Peace Love Mahjong Navy": {
    "file": "assets/racks/card/peace-love-mahjong-navy.png",
@@ -490,6 +492,12 @@
    "file": "assets/racks/card/mahj-mood-greige-wood-scalloped.png",
    "source": "mahjmood.com/products/wooden-racks-with-scalloped-pushers (IMG_3254, scripts/racks/cut_mahjmood_wood_dec28.py)",
    "kind": "cut",
+   "rack_frac": 1.0
+  },
+  "Peace Love Mahjong French Blue": {
+   "file": "assets/racks/card/peace-love-mahjong-french-blue.png",
+   "source": "Peace Love's own rack colour photo RackswithNewColors (cdn.shopify.com/.../0812/7230/8004), cut Jan 1 2027 by scripts/albumcard/plm_rack_recut.py, NO colour change",
+   "kind": "flat",
    "rack_frac": 1.0
   }
  },

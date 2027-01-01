@@ -448,24 +448,30 @@
  },
  {
   "name": "White",
-  "hex": "#D9DDDE",
+  "hex": "#F6F6F3",
   "fam": "neutral",
   "url": "https://birdandbamboo.com/products/20-inch-wooden-mahjong-rack-pusher-set-w-rack-bag?variant=46772184318104&sca_ref=10077785.SRjgzyw39OU7C",
-  "seen": ""
+  "seen": "",
+  "hex_old": "#D9DDDE",
+  "hex_src": "Bird & Bamboo's own painted-wood sample photo, white balanced on its White sample (Tiffany Jan 1 2027 3:33pm: the cream rack looked gray)"
  },
  {
   "name": "Cream",
-  "hex": "#D1CABE",
+  "hex": "#F7F0DF",
   "fam": "neutral",
   "url": "https://birdandbamboo.com/products/20-inch-wooden-mahjong-rack-pusher-set-w-rack-bag?variant=48843070013592&sca_ref=10077785.SRjgzyw39OU7C",
-  "seen": "In my albums: Gatsby, Smith"
+  "seen": "In my albums: Gatsby, Smith",
+  "hex_old": "#D1CABE",
+  "hex_src": "Bird & Bamboo's own painted-wood sample photo, white balanced on its White sample (Tiffany Jan 1 2027 3:33pm: the cream rack looked gray)"
  },
  {
   "name": "Almond",
-  "hex": "#CAC1B6",
+  "hex": "#EFE3D1",
   "fam": "neutral",
   "url": "https://birdandbamboo.com/products/20-inch-wooden-mahjong-rack-pusher-set-w-rack-bag?variant=48859237777560&sca_ref=10077785.SRjgzyw39OU7C",
-  "seen": "In my albums: Gatsby, Gemma, Glitterville and 20 more"
+  "seen": "In my albums: Gatsby, Gemma, Glitterville and 20 more",
+  "hex_old": "#CAC1B6",
+  "hex_src": "Bird & Bamboo's own painted-wood sample photo, white balanced on its White sample (Tiffany Jan 1 2027 3:33pm: the cream rack looked gray)"
  },
  {
   "name": "Pebble",

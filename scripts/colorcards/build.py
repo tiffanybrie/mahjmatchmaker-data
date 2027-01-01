@@ -142,6 +142,16 @@ def line2(S): return S.get('profile_line') or S.get('tag') or ['', '']
 def rack_panel(c, S, x0, x1, y, rowh=150, fs=20):
     """Rack rows: small brand · colour label, then the rack. Returns y after the last row."""
     d = ImageDraw.Draw(c); w = x1 - x0
+    if len(S['racks']) >= 4 and all((S.get('rack_imgs') or {}).get(n) for n in S['racks']):  # Jan 1 2027: 4+ racks = same length, left edge lined up, as big as the row allows
+        rowh = int(rowh * 1.05); lh = int(fs * 1.35); I = []
+        for n in S['racks']:
+            im = Image.open(R + S['rack_imgs'][n]).convert('RGBA'); I.append(im.crop(im.getbbox()))
+        u = int(min([w] + [(rowh - lh - 8) * im.width / im.height for im in I]))
+        for n, im in zip(S['racks'], I):
+            b, col = rack_label(n); t = (b.upper() + '  ·  ' if b else ''); f8 = P('Poppins-Bold.ttf', fs * .8)
+            d.text((x0 + 2, y), t, font=f8, fill=(160, 120, 140)); d.text((x0 + 2 + d.textlength(t, font=f8), y - 3), col, font=P('Poppins-Medium.ttf', fs * 1.15), fill=NAVY)
+            r = im.resize((u, round(im.height * u / im.width)), Image.LANCZOS); c.paste(r, (x0, y + lh), r); d = ImageDraw.Draw(c); y += rowh
+        return y
     for n in S['racks']:
         b, col = rack_label(n); col = S.get('rack_labels', {}).get(n, col)  # Dec 19: optional short rack caption so a long name stays inside the panel
         d.text((x0 + 2, y), (b.upper() + '  ·  ' if b else ''), font=P('Poppins-Bold.ttf', fs * .8), fill=(160, 120, 140))
@@ -166,7 +176,11 @@ def desktop(S, out):
     ts = title(d, S, 60, 104, 690, 128)
     dy = 0 if ts >= 120 else int((120 - ts) * 1.1)  # long names set smaller: pull the brand lines up to close the gap
     d.text((66, 300 - dy), 'by ' + S['brand'], font=lora(44), fill=NAVY)
-    d.text((66, 365 - dy), S['sub'], font=lora(29), fill=GREY)
+    _sl, _w = [''], S['sub'].split()   # Jan 1 2027: a long subtitle ran under the tile circle; wrap it beside the circle
+    for _x in _w:
+        if d.textlength((_sl[-1] + ' ' + _x).strip(), font=lora(29)) > 620 and _sl[-1]: _sl.append(_x)
+        else: _sl[-1] = (_sl[-1] + ' ' + _x).strip()
+    for _i, _t in enumerate(_sl): d.text((66, 369 - dy + _i * 38), _t, font=lora(29), fill=GREY)
     label(c, d, 70, 445, lab('backs'), P('Poppins-Bold.ttf', 26), NAVY, 6); d = ImageDraw.Draw(c)
     for i, (n, h, role, *tx) in enumerate(S['backs']):
         x = 70 + i * 190; d.rounded_rectangle((x, 482, x + 170, 652), radius=16, fill=hx(h), outline=EDGE if pale(h) else None, width=3)
@@ -250,6 +264,7 @@ def mobile(S, out):
 if __name__ == '__main__':
     a = [x for x in sys.argv[1:] if not x.startswith('--profile=')]; pv = [x.split('=')[1] for x in sys.argv[1:] if x.startswith('--profile=')]
     key = a[0]; S = json.load(open(R + 'config/colorcards.json'))['sets'][key]
+    if S.get('profile_racks'): S['racks'] = S['profile_racks']  # Jan 1 2027 (Tiffany: 'the dating profile needs more than just the 2 racks'): cards keep 2, the profile and stories show these
     out = a[1] if len(a) > 1 else R + f'assets/colorcards/{key}/'
     os.makedirs(out, exist_ok=True)
     if pv:  # --profile=a or --profile=b : the dating-PROFILE versions (Oct 19 DRAFT), written next to the classic files

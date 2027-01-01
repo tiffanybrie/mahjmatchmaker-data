@@ -22,7 +22,16 @@ h1{{font:400 {fs}px/1.0 Caprasimo;margin:14px 0 0;text-shadow:0 2px 10px rgba(0,
 .p,.f,.c,.our,.bar{{z-index:1}}{('.f,.our{'+os.environ.get('COVER_DARK_FILTER','filter:brightness(0) invert(16%) sepia(52%) saturate(2400%) hue-rotate(317deg)')+'}h1{text-shadow:none}') if dark else ''}</style></head><body><div class="bg"></div><div class="p"></div><div class="f"></div>
 <div class="c"><img class="lg" src="{os.path.abspath(logo)}"><h1>{title}</h1></div>
 <img class="our" src="{H}/ourlogo.png"><img class="bar" src="{os.path.join(HERE, 'tagbar_fym.png')}"></body></html>'''
-d = tempfile.mkdtemp(); hf = os.path.join(d, 'cover.html'); open(hf, 'w').write(html)
+# Jan 1 2027 (Tiffany, Mod French Blue review: "you lost the heart in front inside the flame. You need to fix it so that that never happens"):
+# the dark filter painted the WHOLE wordmark one colour, heart included. The wordmark is never filtered now: its letters take the ink, the heart stays pink.
+d = tempfile.mkdtemp(); OUR = H + '/ourlogo.png'
+if dark:
+    import numpy as _np; from PIL import Image as _I, ImageColor as _C
+    _w = _np.asarray(_I.open(os.path.join(HERE, '..', '..', 'assets', 'brand', 'mahjmatchmaker-wordmark-notag.png')).convert('RGBA')).copy()
+    _h = (_w[..., 0].astype(int) - _w[..., 2] > 40) & (_w[..., 3] > 0); assert _h.sum() > 100, 'no heart in the wordmark file'
+    _w[~_h, :3] = _C.getrgb(ink); OUR = os.path.join(d, 'our.png'); _I.fromarray(_w).save(OUR)
+html = html.replace(H + '/ourlogo.png', OUR).replace('.f,.our{', '.f{')
+hf = os.path.join(d, 'cover.html'); open(hf, 'w').write(html)
 NP = subprocess.run(['npm', 'root', '-g'], capture_output=True, text=True).stdout.strip()
 subprocess.run(['node', os.path.join(HERE, '..', 'albumcard', 'shot.js'), hf, os.path.abspath(out)], check=True, env={**os.environ, 'NODE_PATH': NP, 'SHOT_H': '1350'}, stdout=subprocess.DEVNULL)
 print(out)
