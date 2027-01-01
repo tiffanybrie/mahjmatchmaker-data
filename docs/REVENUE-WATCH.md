@@ -100,6 +100,8 @@ Read from the GoAffPro dashboard API in her Chrome (aggregate per week + order f
 - Dec 2 11:15pm AMANDA TOPPE LINK: her "portal" is GoAffPro (amandatoppeliving.goaffpro.com), not Peaches. GoAffPro stores page gives Referral Link https://www.amandatoppeliving.com/?ref=mahjmatchmaker + code MAHJMATCH = exactly what we use; amandatoppeart.com loads the GoAffPro tracker. No link change needed. Her 0 since Nov 10 is real (BF sitewide 20%, codes do not stack).
 - Dec 2 11:05pm TIFFANY FOUND IT (Mahji Mentor group post): OMM 20% runs THROUGH THE END OF THE YEAR (Dec 31, 2026). Nov 25 in the notes was WRONG. OMM back to 10% from Jan 1, 2027. Rate watch stays (first 10% row = drop date).
 
+- Jan 1 2027 OMM RATE WATCH CLOSED: first 10% row is Jan 1 (#325843, $10.80 sale, $1.08, 10:11am ET). #325811 (12:38am ET) still paid 20%. Compare OMM dollars to December with this in mind; compare order counts.
+
 ## STATUS LADDER (Tiffany Dec 3 2026 2:47pm)
 Not "never sells" for 0 orders in 30 days. Every partner brand gets one status from brand_watch.py: never ever sold (since the first money doc) / not sold in 7+, 14+, 30+ days / holding / growing / DECLINING (this week under 80% of the average of the 4 weeks before). Weekly order average should hold or rise; a falling one is (a) noticed in the daily brain and (b) investigated the same day with a written cause (code, Google, brand sale, tracking, season). Mini Mahjer moved to ShopMy Dec 3: its UpPromote rows are no longer a sales signal; read ShopMy.
 
