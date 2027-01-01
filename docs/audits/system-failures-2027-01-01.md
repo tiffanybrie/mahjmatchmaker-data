@@ -1,0 +1,3 @@
+- Indexing ended short, Fri Jan 1 2027 (indexing task): 9 month-roll pages requested (0 refused); about 37 code pages and /private-mahjong-lessons still waiting. Reason: Google's limit of about 11 requests per rolling 24 hours, 2 kept in reserve by her rule. Next sitting Sat Jan 2 3:47pm ET.
+- Same sitting: sitemap_date_check --top FAIL on the 9 pages 15 minutes after the saves (sitemap still December): re-run at the next sales check and Sat morning.
+- Same sitting: code_page_standard_check did not finish from the cloud run (rate limited; stopped): not a pass.
