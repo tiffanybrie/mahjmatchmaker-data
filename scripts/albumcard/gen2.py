@@ -9,7 +9,7 @@ colour bars under the B&B logo; any other brand's pick is its real photo under t
 Without mat_racks, falls back to the old chart (card['bb'] B&B picks not drawn).
 Oct 15 evening (Tiffany): tile set brand logo flag left of the tile photo = spec/card 'tile_brand' (default Oh My Mahjong);
 no rack-brand logos on the MAT side (B&B bars and other racks are named in full instead)."""
-import json, sys, os, io, base64, subprocess
+import json, sys, os, io, re, base64, subprocess
 from PIL import Image
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import racks as RK
@@ -154,6 +154,10 @@ for c in spec['cards']:
     from shortname import short_title  # Nov 25 (Tiffany): long mat names shrank the title until unreadable
     from material_words import bad as _mw_bad  # Dec 10 2026 (Tiffany): never "neoprene"/"leatherette" in a title
     if _mw_bad(short_title(c['title'])): sys.exit(f"REFUSED (material_words, Tiffany Dec 10): card title {short_title(c['title'])!r} carries {_mw_bad(short_title(c['title']))}")
+    if re.search(r'[\s]*[–—-]\s*$', short_title(c['title'])): sys.exit(f"REFUSED (title ends in a dash): {short_title(c['title'])!r}: set 'short' on the mat")
+    # Jan 1 2027 (Tiffany, Miss Darling review): "NEVER label the MATCH CARD with "MJTI Community" or any other ... The label is for the TILE SET and the MAT NAME ONLY."
+    if re.search(r"\b(MJTI|TNT|Tiles (?:&|and) Tablescapes|Facebook)\b|\bcommunity\s*[·:\-]|\b(?:rec|pick) ·", c['title'], re.I):
+        sys.exit(f"REFUSED (group label on a match card, Tiffany Jan 1 2027): {c['title']!r}. The card says the tile set + the mat name only; where a rec came from is a note to her on the review page.")
     data = {'title': short_title(c['title']), 'col': c['col'], 'mat': c.get('mat') or MAT, 'tile': (uri(R + c['tile_file'], 'PNG', maxs=900) if (c.get('tile_mode') == 'loose' or c['tile_file'] in LOOSE_FILES) else uri(R + c['tile_file'], q=92, maxs=(1800 if os.environ.get('SHOT_SCALE','1')!='1' else 900))) if not c['tile_file'].startswith('data:') else c['tile_file'], 'loose': c.get('tile_mode') == 'loose' or c['tile_file'] in LOOSE_FILES,
             'racks': drawn, 'bb': chart[:3], 'mr': other[:3 if not chart else 2], 'bblogo': BBLOGO, 'navy': NAVY,
             'code': c.get('code', spec.get('code', '10% OFF  USE CODE : MAHJMATCH')), 'hol': c.get('hol', False), 'flame': c.get('flame'),

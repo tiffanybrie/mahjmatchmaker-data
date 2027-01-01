@@ -4,7 +4,7 @@
  "name": "Miss Darling Tortoise",
  "brand": "Miss Mahjong",
  "fym_slug": "miss-miss-darling-tortoise",
- "status": "REVIEW PAGE ROUND 2 SENT Dec 28 2026 2:06pm ET (51 cards: 45 everyday + 6 holiday; 8 new)",
+ "status": "REVIEW PAGE ROUND 3 SENT Jan 1 2027 4:27pm ET (59 cards: 53 everyday + 6 holiday; 1 new)",
  "product": {
   "url": "https://missmahjong.com/products/miss-darling-mahjong-tile-set-tortoise",
   "title": "Miss Darling: Mahjong Tile Set - Tortoise",
@@ -2323,8 +2323,8 @@
   "options": [
    {
     "img": "assets/covers/drafts-dec19/miss-darling-tortoise-cover.jpg",
-    "label": "Blonde tortoise BACK panel (clipped from the tile photo)",
-    "note": "Dec 19 2026: your cover rule (back colour, or the back pattern itself for tortoise). scripts/covers/album_cover_back.py, texture assets/covers/backs/miss-darling-blonde-tortoise.jpg."
+    "label": "Real blonde tortoise tile backs, sharp",
+    "note": "Jan 1 2027: rebuilt from 13 real tile backs in Miss Mahjong's own photo at their own size. The old one was a single back stretched four times."
    }
   ],
   "default": 0,
@@ -2334,20 +2334,23 @@
   "url": "https://claude.ai/artifact/UYncotDUy1b4F6q7sPEzFY",
   "slug": "df16e9d4-b780-40a5-8241-edafe6e0a777",
   "sent": "2026-12-20T01:13-05:00",
-  "round": 2,
-  "version": "1798491772-9ebb",
+  "round": 3,
+  "version": "1798838824-e386",
   "round2_sent": "2026-12-28T14:06-05:00",
   "round1_done": "2026-12-27T23:15-05:00",
   "round2b_sent": "2026-12-28T15:32-05:00",
   "round2b": "68 cards: right font (assets/fonts missing had drawn Times), her 15 app adds + 2 put-backs, gray layer, Opal & Brass main rack, 33 mat racks re-picked; app top 60 all looked at",
   "round2c_sent": "2026-12-28T16:02-05:00",
-  "round2c": "65 cards: her 3:39pm notes (Lattice Cornflower, Checkers taupe = B&B Bronze, Secret Garden = Mahj Mood Greige + Almost Black, China Cabinet Peony + Pistachio), her 3 removals, Miss Mahjong racks on her own mats, no dark tortoise next to blonde tiles"
+  "round2c": "65 cards: her 3:39pm notes (Lattice Cornflower, Checkers taupe = B&B Bronze, Secret Garden = Mahj Mood Greige + Almost Black, China Cabinet Peony + Pistachio), her 3 removals, Miss Mahjong racks on her own mats, no dark tortoise next to blonde tiles",
+  "round2_done": "2027-01-01T16:12-05:00",
+  "round3_sent": "2027-01-01T16:27-05:00",
+  "round3": "59 cards: sharp cover, no group names on cards, Bluebonnet Trails, 7 out, Hunter Green & Navy in"
  },
  "hq_albums": {
-  "at": "2026-12-28T14:14-05:00",
-  "round": 2,
+  "at": "2027-01-01T21:27:53Z",
+  "round": 3,
   "url": "https://claude.ai/artifact/UYncotDUy1b4F6q7sPEzFY",
-  "version": 165
+  "version": 172
  },
  "rounds": [
   {
@@ -2480,6 +2483,135 @@
     "Put back in: Plumage II, Holly Jolly, Pretty in Pink, Spring Awakening – Porcelain Blue, Sedona, Blossom Pavilion Waterscape, Strawberry Thief",
     "Your note: “The joker needs a new name - “Miss Darling Joker”\n\nNo omm racks allowed, Miss Mahjong tiles are too big for them.  Same for any 18.5” racks”"
    ]
+  },
+  {
+   "round": 2,
+   "applied_at": "2027-01-01T16:19:45-05:00",
+   "changes": [
+    "Note on Secret Garden Mat: “Find rack that matches the tan background and the charcoal toile.  Mahj Mood may make one”",
+    "Note on China Cabinet: “Use Miss Mahjong Peony and Pistachio racks for the mat.  Your rack picks were good though.”",
+    "Note on Lattice: “Miss Mahjong mat so use Miss Mahjong racks where you can.  Cornflower blue at the very least.”",
+    "Note on Checkers: “Find a rack that matches the darker taupe of the checkers”",
+    "Order updated (65 positions changed); new top 3: China Cabinet, Giverny, Plaid - Plaid Desert",
+    "Taken out: Mahj Ever After, Year of the Horse Mat - Harlequin, Garden Party, The Hunt Club, Autumn Saffron, The Espresso City, Sedona",
+    "Put back in: Hunter Green & Navy Double-Sided Leatherette",
+    "Your note: “The cover card for the set has a rectangle background with a low resolution of the tortoise pattern.  It needs to be  a higher resolution\n\nNEVER label the MATCH CARD with \"MJTI Community\" or any other.  I meant let ME know that's where the recommendation came from just on this page.  DO NOT put that”",
+    "New cover: the tortoise is now real tile backs laid side by side, sharp.",
+    "Group names never go on a card: \"MJTI Community\" is off, the mat is just Phoenix. A check now blocks any group name.",
+    "Bluebonnet Trails is the whole title now, in full-size type.",
+    "Shortened two more long titles: Spring Awakening Blue and Refined Blue.",
+    "Martha & Mae Vintage Quilt: Cornflower Blue rack instead of Virora Purple (Virora gives no rack length)."
+   ],
+   "anything": "The cover card for the set has a rectangle background with a low resolution of the tortoise pattern.  It needs to be  a higher resolution\n\nNEVER label the MATCH CARD with \"MJTI Community\" or any other.  I meant let ME know that's where the recommendation came from just on this page.  DO NOT put that on the card as a label.  The label is for the TILE SET and the MAT NAME ONLY.\n\nThe text on bluebonnet trails card is too small, just call the mat “bluebonnet trails”",
+   "done": true,
+   "answers": {
+    "adds": [],
+    "anything": "The cover card for the set has a rectangle background with a low resolution of the tortoise pattern.  It needs to be  a higher resolution\n\nNEVER label the MATCH CARD with \"MJTI Community\" or any other.  I meant let ME know that's where the recommendation came from just on this page.  DO NOT put that on the card as a label.  The label is for the TILE SET and the MAT NAME ONLY.\n\nThe text on bluebonnet trails card is too small, just call the mat “bluebonnet trails”",
+    "cover": 0,
+    "done": true,
+    "faces": [
+     "joker-sunglasses",
+     "soap-greek-key",
+     "dot-7",
+     "bam-5",
+     "flower-horse"
+    ],
+    "finds": {},
+    "notes": {
+     "mahj-mood-secret-garden-mat": "Find rack that matches the tan background and the charcoal toile.  Mahj Mood may make one",
+     "miss-mahjong-china-cabinet": "Use Miss Mahjong Peony and Pistachio racks for the mat.  Your rack picks were good though.",
+     "miss-mahjong-lattice": "Miss Mahjong mat so use Miss Mahjong racks where you can.  Cornflower blue at the very least.",
+     "wren-mats-checkers": "Find a rack that matches the darker taupe of the checkers"
+    },
+    "order": {
+     "hol": [
+      "amazon-christmas-tree-gingham",
+      "soir-e-all-day-pretty-in-pink",
+      "piper-chase-studios-christmas-tree-trellis",
+      "peace-love-mahjong-nutcracker-noel-red-and-green",
+      "lets-be-besties-christmas-tradition",
+      "mahjong-register-holly-jolly"
+     ],
+     "main": [
+      "miss-mahjong-china-cabinet",
+      "miss-mahjong-giverny",
+      "peace-love-mahjong-plaid-plaid-desert",
+      "mahjong-row-and-co-sloane-floral",
+      "wren-mats-cottage-core",
+      "miss-mahjong-bow-tied",
+      "hutch-and-nook-peacock-garden",
+      "sweet-jojo-mahjong-boho-floral-wildflower-burgundy-red-and-orange",
+      "mahjong-row-and-co-ellington-navy",
+      "britt-mills-dabney",
+      "mahjong-row-and-co-foxhill-plaid",
+      "wren-mats-checkers",
+      "mahjong-row-and-co-spring-awakening-porcelain-blue",
+      "miss-mahjong-lattice",
+      "fait-main-saint-r-my",
+      "mahjong-row-and-co-mocha-bloom-light",
+      "middle-and-main-mahjong-martha-and-mae-vintage-quilt",
+      "mahjong-by-si-peony-keepsake",
+      "miss-mahjong-blackwatch-plaid",
+      "anders-ruff-brownstone-bloom",
+      "anders-ruff-hamptons-hydrangea",
+      "royal-mahjong-society-hydrangea",
+      "anders-ruff-bluebonnet-trails-boots",
+      "mahjong-by-si-the-lodge",
+      "ozark-mahjongg-winslow-1920-noir",
+      "ozark-mahjongg-winslow-1920-navy",
+      "miss-mahjong-lasso",
+      "luna-ek-studio-blossom-pavilion-waterscape",
+      "mahj-mood-secret-garden-mat",
+      "sweet-jojo-mahjong-mjti-community-phoenix",
+      "lets-mahj-on-lets-be-refined-refined-blue",
+      "lets-be-besties-blue-me-away",
+      "miss-mahjong-gingham-cornflower",
+      "britt-mills-novella",
+      "piper-chase-studios-autumn-lace-wreath",
+      "britt-mills-plumage-ii",
+      "brewtifully-bees-and-bows",
+      "fait-main-l-t-indien-studio-print-no-1",
+      "mahjjmaven-strawberry-thief",
+      "betty-june-and-jeannette-kristen-sweater-weather",
+      "oh-my-mahjong-hawthorne",
+      "miss-mahjong-powder-blue-garden-party",
+      "anders-ruff-heirloom-harvest-plaid",
+      "miss-mahjong-deep-green-garden-party",
+      "etsy-wicker-frame-plaid",
+      "lets-be-besties-the-country-house",
+      "sweet-jojo-mahjong-boho-western-cowgirl",
+      "anders-ruff-autumn-bloom",
+      "anders-ruff-mahj-ever-after",
+      "charleston-mahjong-club-brown-vegan-leather",
+      "bird-bam-tiles-garden-party",
+      "peace-love-mahjong-vegan-leather-cognac",
+      "bespoke-mahjong-year-of-the-horse-mat-harlequin",
+      "mahjong-by-si-the-hunt-club",
+      "mahjong-row-and-co-autumn-saffron",
+      "oh-my-mahjong-sedona",
+      "miss-mahjong-toile-de-los-muertos",
+      "maison-mahj-the-espresso-city",
+      "mahj-squad-the-gamekeeper"
+     ]
+    },
+    "ordering_off": false,
+    "putin": [
+     "lo-mahjong-register-hunter-green-and-navy-double-sided-leatherette"
+    ],
+    "round": 2,
+    "set": "miss-darling-tortoise",
+    "social": {},
+    "updated": "2027-01-01T21:12:31.968Z",
+    "v": {
+     "anders-ruff-mahj-ever-after": "remove",
+     "bespoke-mahjong-year-of-the-horse-mat-harlequin": "remove",
+     "bird-bam-tiles-garden-party": "remove",
+     "mahjong-by-si-the-hunt-club": "remove",
+     "mahjong-row-and-co-autumn-saffron": "remove",
+     "maison-mahj-the-espresso-city": "remove",
+     "oh-my-mahjong-sedona": "remove"
+    }
+   }
   }
  ],
  "names": {

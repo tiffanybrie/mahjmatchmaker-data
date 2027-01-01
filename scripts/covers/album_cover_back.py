@@ -7,6 +7,14 @@ HERE = os.path.dirname(os.path.abspath(__file__)); H = os.path.join(HERE, 'holid
 a = sys.argv[1:]; bg, logo, lh, title, panel, out = a[:6]; pos = a[6] if len(a) > 6 else '50% 50%'; ink = a[7] if len(a) > 7 else '#fbf6ee'; shade = a[8] if len(a) > 8 else '0'
 dark = len(a) > 9 and a[9] == 'dark'  # Dec 19: light backs (ivory, cream): frame + wordmark drawn in the ink colour instead of white
 tex = os.path.exists(panel)
+if tex and not os.environ.get('SOFT_BACK_OK'):
+    # Jan 1 2027 (Tiffany, Miss Darling cover: "a soft, low resolution picture of the tile pattern. It needs to be clearer"): one tile back stretched 4x
+    # has no fine detail left. Measured at panel size; the blurry one scored 0.47, sharp ones 1.3 to 6. Fix: lay several real backs side by side.
+    import cv2 as _cv, numpy as _n
+    _i = _cv.imread(panel); _k = max(906 / _i.shape[1], 788 / _i.shape[0])
+    _g = _cv.cvtColor(_cv.resize(_i, None, fx=_k, fy=_k, interpolation=_cv.INTER_AREA if _k < 1 else _cv.INTER_CUBIC), _cv.COLOR_BGR2GRAY).astype(float)
+    _s = _n.abs(_cv.GaussianBlur(_g, (0, 0), 1) - _cv.GaussianBlur(_g, (0, 0), 3)).mean()
+    if _s < .6: sys.exit(f'REFUSED (soft cover panel, sharpness {_s:.2f} < 0.6): {panel} was stretched. Use tile backs at their own size (see scripts/covers/tile_back_panel.py).')
 pcss = f'background:linear-gradient(rgba(0,0,0,{shade}),rgba(0,0,0,{shade})),url("{os.path.abspath(panel)}") center/cover' if tex else f'background:rgba({panel},.9)'
 fs = (96 if max(len(x) for x in title.split('<br>')) > 10 else 112) if '<br>' in title else 124
 html = f'''<html><head><link href="file://{os.path.abspath(os.path.join(HERE, "..", "..", "assets", "fonts", "css", "mm-39787744.css"))}" rel="stylesheet"><style>
