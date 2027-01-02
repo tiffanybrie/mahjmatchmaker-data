@@ -26,12 +26,12 @@ const head=(d,html)=>{el(d,'','left:0;top:0;width:1080px;height:456px;background
 const AT=`left:${CX}px;top:${CY}px;`;
 scene('cover',B*4,d=>img(d,`c/${K}-tall.jpg`,'left:0;top:0;width:1080px;height:1920px'),(o,t)=>T(o,`scale(${1+.024*t})`));
 // 1 her own lines, a beat each: the question, then the answer lands
-scene('gag',B*12,d=>{const fr=el(d,'card','left:60px;top:334px;width:960px;height:740px;overflow:hidden;border-radius:40px');const ph=img(fr,'sb/p1.jpg','left:0;top:0;width:2478px;transform-origin:0 0'),p4=img(fr,'sb/p4.jpg','left:0;top:0;width:2478px;transform-origin:0 0');
+scene('gag',B*12,d=>{const fr=el(d,'card','left:60px;top:334px;width:960px;height:740px;overflow:hidden;border-radius:40px');const ph=img(fr,'sb/round.jpg','left:0;top:0;width:1200px;transform-origin:0 0'),p4=img(fr,'sb/wide.jpg','left:0;top:0;width:2000px;transform-origin:0 0');
  const X=[['Red dragons?','#d8413a','Blue'],['Green dragons?','#2f8f5b','Also blue'],['Commitment issues?','#1d4584','Not with color']].map(([q,c,a])=>({q:fitw(el(d,'h',`top:1110px;font-size:104px;line-height:120px;color:${c}`,q),930),a:fitw(el(d,'h','top:1240px;font-size:172px;line-height:190px;color:#2f6fc4',a),930)}));ribbon(d,1452,700);return{ph,p4,X}},
  (o,t)=>{const k=Math.min(2,Math.floor(t/(4*B)+1e-6)),z=t-k*4*B;o.X.forEach((e,i)=>{const on=i==k;e.q.style.display=on?'':'none';e.a.style.display=on&&z>=2*B-1e-6?'':'none';if(on){T(e.q,`scale(${.86+.14*eb((z+.05)/.22)})`);T(e.a,`scale(${.6+.4*eb((z-2*B+.06)/.24)})`)}});
   // the camera on her real tiles: the blue red dragon, then her whole pile
-  const cam=(e,cx,cy,s)=>T(e,`translate(${480-cx*s}px,${380-cy*s}px) scale(${s})`);o.p4.style.display=k==2?'':'none';o.ph.style.display=k<2?'':'none';
-  if(k==0)cam(o.ph,1480,890,1.02+.035*z);else if(k==1)cam(o.ph,1239-90*z,900,.50+.035*z);else cam(o.p4,1239+60*z,1100,.46+.03*z)});
+  const cam=(e,cx,cy,s)=>T(e,`translate(${480-cx*s}px,${370-cy*s}px) scale(${s})`);o.p4.style.display=k==2?'':'none';o.ph.style.display=k<2?'':'none';
+  if(k==0)cam(o.ph,572,690,1.45+.05*z);else if(k==1)cam(o.ph,600,640-10*z,.86+.03*z);else cam(o.p4,760+95*z,372,1.06+.01*z)});
 // 2 same tiles, same table: the mat and the racks change on the beat
 const TB=['carson','highland','indigo','porcelain','blooms','heron','gingham','diamond','rattan','golden'],TL=[2,2,1,1,1,1,1,1,1,2],TA=TL.map((_,i)=>TL.slice(0,i).reduce((a,x)=>a+x,0)*B);
 scene('play',B*13,d=>{const q=TB.map(n=>{const e=el(d,'card','left:35px;top:478px;width:1010px;height:1014px;overflow:hidden;border-radius:30px');img(e,`sb/${n}.jpg`,'left:0;top:0;width:1010px;height:1014px');return e});
