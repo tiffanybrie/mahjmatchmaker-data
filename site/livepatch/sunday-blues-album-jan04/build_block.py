@@ -90,11 +90,37 @@ def CAROUSEL():   # her approved slides (Jan 2 2027 1:27am), first person, last 
     return ('<style>.mm3-car{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 4px 14px;-webkit-overflow-scrolling:touch}'
             '.mm3-car img{flex:0 0 min(78vw,360px);width:min(78vw,360px);height:auto;border-radius:14px;scroll-snap-align:center;box-shadow:0 8px 22px rgba(6,40,90,.14)}</style>'
             '<section id="dating-profile" style="max-width:1100px;margin:26px auto 10px;padding:0 16px"><h2>Meet Sunday Blues</h2>'
-            f'<p class="mm3-sub">Swipe through the dating profile.</p><div class="mm3-car">{imgs}</div></section>')
+            f'<p class="mm3-sub">The dating profile. Swipe to read all 9.</p><div class="mm3-car">{imgs}</div></section>')
 
 
 main = [s for s in spec if not s.get('holiday')]; hol = [s for s in spec if s.get('holiday')]
 assert len(main) + len(hol) == len(spec) == len(man)
+SBCSS = """<style>
+#sunday-blues-album .sb-note{font-size:15px;margin:14px 0 0}#sunday-blues-album .sb-note a{color:#b0466b;text-decoration:underline}
+#sunday-blues-album .sb-top{max-width:980px;margin:56px auto 8px;padding:0 20px;text-align:center}
+#sunday-blues-album .sb-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin:22px 0 18px}
+#sunday-blues-album .sb-3 figure{margin:0}#sunday-blues-album .sb-3 img{width:100%;height:auto;display:block;border-radius:12px;box-shadow:0 6px 18px rgba(31,58,107,.16)}
+#sunday-blues-album .sb-3 figcaption{font-size:15px;line-height:1.3;margin-top:10px;color:#4a5a78}#sunday-blues-album .sb-3 b{display:block;color:#1f3a6b}
+#sunday-blues-album .mm3-car{scrollbar-width:thin}
+@media (max-width:767px){
+#sunday-blues-album .mm3-hero{display:block!important;text-align:center!important;padding:0!important;margin:0!important}
+#sunday-blues-album .mm3-hero-img{width:100%!important;margin:0 0 20px!important}
+#sunday-blues-album .mm3-hero-img img{width:100%!important;height:auto!important;aspect-ratio:1/1;object-fit:cover!important;border-radius:18px!important;box-shadow:0 10px 26px rgba(31,58,107,.20)!important}
+#sunday-blues-album .mm3-hero-t,#sunday-blues-album .mm3-hero .mm3-kicker,#sunday-blues-album .mm3-hero h1,#sunday-blues-album .mm3-hero .mm3-intro p,#sunday-blues-album .mm3-hero .mm3-cta{text-align:center!important}
+#sunday-blues-album .mm3-hero .mm3-kicker{font-size:13px!important}
+#sunday-blues-album .mm3-hero h1{font-size:34px!important;line-height:1.08!important;margin:6px 0 10px!important;text-wrap:balance}
+#sunday-blues-album .mm3-hero .mm3-intro p{font-size:17px!important;line-height:1.45!important;margin:0 0 18px!important;text-wrap:pretty}
+#sunday-blues-album .mm3-hero .mm3-cta{display:block!important;margin:0 0 12px!important}
+#sunday-blues-album .mm3-hero .mm3-cta a.mm3-btn{display:block!important;width:100%!important;box-sizing:border-box;text-align:center!important;font-size:18px!important;line-height:1.2!important;padding:17px 12px!important;border-radius:999px!important;white-space:nowrap}
+#sunday-blues-album .mm3-hero .mm3-cta a.sb-2{background:#fff!important;color:#1f3a6b!important;border:2px solid #1f3a6b!important;padding:15px 12px!important}
+#sunday-blues-album .sb-note{font-size:15px;line-height:1.4;margin:4px 0 0}
+#sunday-blues-album h2{font-size:28px!important;line-height:1.14!important;text-wrap:balance}
+#sunday-blues-album .sb-top{margin:44px auto 0!important;padding:0!important}
+#sunday-blues-album .sb-3{gap:10px;margin:16px 0 14px}#sunday-blues-album .sb-3 figcaption{font-size:13px;margin-top:8px}#sunday-blues-album .sb-3 img{border-radius:9px}
+#sunday-blues-album .sb-top>p{font-size:16px!important;line-height:1.5!important}
+#sunday-blues-album #dating-profile{margin:44px -4px 0!important;padding:0!important}
+#sunday-blues-album .mm3-car img{flex:0 0 88%!important;width:88%!important}
+}</style>"""
 mfigs = ''.join(figure(n, s, False) for n, s in enumerate(main, 1)); hfigs = ''.join(figure(n, s, True) for n, s in enumerate(hol, 1))
 nb = len({s['brand'] for s in spec}); t3 = main[:3]
 top = f"My top mat picks for Sunday Mahjong's Sunday Blues tiles are {t3[0]['name']} by {t3[0]['brand']}, {t3[1]['name']} by {t3[1]['brand']}, and {t3[2]['name']} by {t3[2]['brand']}."
@@ -105,24 +131,22 @@ CC = CDN + 'assets/colorcards/sunday-blues/00-sunday-blues-mahjong-tiles-'; PG =
 SETPICS = [('1', 'Sunday Blues tiles up close: the crane, a dragon, the winds and craks on ivory faces framed in gold'), ('2', 'A pile of Sunday Blues tiles with navy backs and ivory faces'), ('3', 'The turtle joker, a dragon and the crane from the Sunday Blues tile set')]
 setgal = ''.join(f'<figure class="mm3-g"><img src="{PG}{k}.jpg" data-lb="" alt="{e(a)}" loading="lazy"><figcaption><p>{e(a)}</p></figcaption></figure>' for k, a in SETPICS)
 rk = "Bird & Bamboo's Cream racks pick up the ivory faces, and Peace Love Mahjong's Oak racks warm up the gold. Bam Bird Boutique's Walnut is a deeper wood, and Mahjong Register's Admiral Navy matches the backs."
-body = (f'<div class="mm3" id="sunday-blues-album"><header class="mm3-hero mm3-hero-2"><div class="mm3-hero-img"><img src="{CDN}assets/covers/drafts-dec19/sunday-blues-cover.jpg" data-lb="" alt="Sunday Mahjong Sunday Blues mahjong tiles" fetchpriority="high" width="1080" height="1350"></div>'
+body = (SBCSS + f'<div class="mm3" id="sunday-blues-album"><header class="mm3-hero mm3-hero-2"><div class="mm3-hero-img"><img src="{CDN}assets/covers/drafts-dec19/sunday-blues-cover.jpg" data-lb="" alt="Sunday Mahjong Sunday Blues mahjong tiles" fetchpriority="high" width="1080" height="1350"></div>'
  '<div class="mm3-hero-t"><p class="mm3-kicker">Sunday Mahjong</p><h1>Sunday Blues Mahjong Tile Matches</h1><div class="mm3-intro">'
- "<p>Sunday Mahjong's Sunday Blues tiles were designed by artist and illustrator Josh Avren. They have navy backs and ivory faces framed in gold, and the whole set is drawn in blues: even the red and green dragons are blue, marked R and G.</p>"
- "<p>My top matches come first, then a holiday section. Sunday Mahjong doesn't offer a discount code, so each card shows the code for the mat's brand when there is one.</p></div>"
- f'<p class="mm3-cta"><a class="mm3-btn mm3-btn-l" href="{TILE_URL}" target="_blank" rel="noopener">See Sunday Blues at Sunday Mahjong</a>'
- '<span>See <a href="/sunday-mahjong-discount-code">whether Sunday Mahjong has a discount code</a></span></p></div></header>'
- '<section class="mm3-faq" style="max-width:860px;margin:28px auto 8px;padding:0 20px;text-align:center"><h2>What mats match Sunday Blues mahjong tiles?</h2>'
- f'<p>{e(top)} Below are {len(spec)} Sunday Blues mat matches from {nb} brands: {len(main)} everyday matches and {len(hol)} for the holidays, each with rack picks and a link to shop.</p></section>'
+ "<p>Navy backs, ivory faces framed in gold, and every shade of blue, drawn by artist Josh Avren. Even the red and green dragons are blue.</p></div>"
+ f'<p class="mm3-cta"><a class="mm3-btn mm3-btn-l sb-2" href="{TILE_URL}" target="_blank" rel="noopener">Shop the Sunday Blues tiles</a></p>'
+ '<p class="sb-note">Sunday Mahjong has <a href="/sunday-mahjong-discount-code">no discount code</a>. When a mat\'s brand has one, it\'s on the card.</p></div></header>'
+ '<section class="mm3-faq sb-top"><h2>What mats match Sunday Blues mahjong tiles?</h2>'
+ + '<div class="sb-3">' + ''.join(f'<figure><img src="{CDN}assets/cards/sunday-blues/{man[(x["brand"], x["name"])]["file"]}" data-lb="" alt="{e("Sunday Blues mahjong tiles with " + x["brand"] + " " + x["name"] + " mat")}" width="750" height="938"><figcaption><b>{e(x["name"])}</b>{e(x["brand"])}</figcaption></figure>' for x in t3) + '</div>'
+ + f'<p>{e(top)} See all {len(spec)} matches from {nb} brands below, each with rack picks.</p></section>'
  '<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
    {"@type": "Question", "name": "What mats match Sunday Blues mahjong tiles?", "acceptedAnswer": {"@type": "Answer", "text": top}},
    {"@type": "Question", "name": "What racks match Sunday Blues mahjong tiles?", "acceptedAnswer": {"@type": "Answer", "text": rk}}]}) + '</script>'
- '<section class="mm3-guides" id="the-set"><h2>The Sunday Blues tiles</h2><p class="mm3-sub" style="max-width:860px;margin:0 auto 14px">The joker is a turtle, the 1 bam is a crane, the flower is a lotus, and each wind is a fan. Navy, cornflower and sky aqua do all the work, with gold around every face.</p>'
- f'<div class="mm3-gg">{setgal}</div></section>'
+ '<!--PROFILE-CAROUSEL-->'
  '<section class="mm3-guides"><h2>Colors &amp; racks</h2><div class="mm3-gg">'
  f'<figure class="mm3-g"><picture><source media="(max-width: 640px)" srcset="{CC}color-guide-mobile.jpg"><img src="{CC}tile-edit-moodboard.jpg" data-lb="" alt="Sunday Blues mahjong tiles color card: navy backs, ivory faces, and blues with gold, with rack and mat matches" loading="lazy"></picture>'
- f'<figcaption><strong>The Tile Edit</strong><p>Navy backs, ivory faces, and artwork in navy, steel blue, cornflower and sky aqua with gold. {e(rk)}</p></figcaption></figure>'
+ f'<figcaption><strong>The Tile Edit</strong><p>Navy backs, ivory faces, and artwork in every blue from midnight to sky, with gold. {e(rk)}</p></figcaption></figure>'
  '<style>.mm3-gg>.mm3-g:has(img[src*="tile-edit-moodboard"]){grid-column:1/-1}.mm3-gg>.mm3-g:has(img[src*="tile-edit-moodboard"]) figcaption{max-width:860px;margin:0 auto;padding:20px 26px 12px;font-size:16px}</style></div></section>\n'
- '<!--PROFILE-CAROUSEL-->'
  f'<section id="mat-matches"><h2>Mat matches for Sunday Blues</h2><p class="mm3-sub">My favorite mats for Sunday Blues, top picks first. Tap any photo to see it bigger.</p><div class="mm3-grid">{mfigs}</div></section>'
  f'{HOLCSS}<section class="mm3-hol" id="holiday-matches"><h2>Holiday matches for Sunday Blues</h2><p class="mm3-sub">Christmas, Hanukkah and winter mats for Sunday Blues, with rack picks. See more on the <a href="/holiday-mahjong-matches">Holiday Matches</a> page.</p><div class="mm3-grid">{hfigs}</div></section>'
  '<p class="mm3-foot">Code <strong>MAHJMATCH</strong> saves at our partner brands. Try <a href="/find-your-match">Find Your Mat-ch</a>, browse more <a href="/mahjong-tile-matches">tile match albums</a> or see our <a href="/mahjong-discount-codes">mahjong discount codes</a>.</p></div>')

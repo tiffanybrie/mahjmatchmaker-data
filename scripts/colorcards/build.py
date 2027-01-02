@@ -117,7 +117,7 @@ def rack_strip(S, name, w, h, maxh=None):
     return im
 
 def rack_label(name):
-    for b in ('Peace Love Mahjong', 'Bird & Bamboo', 'Middle & Main', 'Miss Mahjong', 'Oh My Mahjong', 'Bam Bird Boutique', 'Mahjong Row & Co.', 'Tigre de Tartán'):
+    for b in ('Peace Love Mahjong', 'Bird & Bamboo', 'Middle & Main', 'Miss Mahjong', 'Oh My Mahjong', 'Bam Bird Boutique', 'Mahjong Register', 'Mahjong Row & Co.', 'Tigre de Tartán'):
         if name.startswith(b + ' '): return b, name[len(b) + 1:]
     return '', name
 
