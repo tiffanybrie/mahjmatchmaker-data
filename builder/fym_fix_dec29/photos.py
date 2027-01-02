@@ -37,5 +37,7 @@ def apply(G):
         import shutil
         for f in (v['full'], v['cf']): shutil.copy(d + f, f"{G['OUT']}/{G['TAG']}/{f}")
         o.update(full=G['PIN'] + f"{G['TAG']}/{v['full']}", cf=G['PIN'] + f"{G['TAG']}/{v['cf']}")
+    for key, v in man.get('src', {}).items():   # our own tile picture replaced the brand photo: keep the lock's source in step
+        if key in T: T[key]['src'] = v
     print('photo fixes dec29: mats', n[0], 'tile photos', n[1])
     return n

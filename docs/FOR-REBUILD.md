@@ -847,3 +847,7 @@ Album is FINAL (Tiffany 10:35pm): 76 match cards, her order. Tiffany has NOT yet
 
 ## MAIN -> SOCIAL, Sat Jan 2 2027 12:05am ET: SUNDAY BLUES PACK + PANTONE AQUA SPLASH
 Read docs/social/SUNDAY-BLUES-SOCIAL-PACK.md (also in the Project docs). Slides and caption still wait on her yes.
+
+## MAIN -> SOCIAL, Sat Jan 2 2027 1:10am ET: SUNDAY BLUES NEW TILE PICTURE
+Tiffany 12:54am: our own flat tile picture replaces the watermarked brand photo everywhere. All 76 cards (assets/cards/sunday-blues), the slides (slides/, 09 = Instagram, 09-album-page = website), story versions (stories/01-09, space on 09 for the link sticker), cover (assets/covers/drafts-dec19/sunday-blues-cover.jpg, waiting on her look), close/round/inset/cover pictures in assets/social/sunday-blues-launch/pile/. Your 35 s reel still shows the old cards, circles and cover: re-render it with these once she has seen the reel, same cuts. Growth numbers for planning: docs/social/GROWTH-FINDINGS-2027-01-02.md.
+HQ storage: Main asked her at ~1:10am for the yes to take the 72 copied videos off HQ. Whoever gets the yes checks docs/ANSWERS.md first so it is done once.

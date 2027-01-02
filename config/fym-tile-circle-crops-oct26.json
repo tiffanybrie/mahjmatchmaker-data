@@ -36,6 +36,12 @@
    "cf": "card-maison-la-vie-en-mahj-circle.jpg",
    "source": "the store photo used before, white tray and dark edge cropped off",
    "why": "Tiffany Dec 29 3:21am: no black box; the circle shows the back of the tile"
+  },
+  "sundaymahjong.com/sunday-blues-tile-set": {
+   "full": "card-sunday-blues-flat-full.jpg",
+   "cf": "card-sunday-blues-flat-circle.jpg",
+   "source": "our own flat lay from single tile cut-outs (scripts/social/tileprofile/pile.py round + close)",
+   "why": "Tiffany Jan 2 2027 12:54am: new matching graphic for the circle; the straight rows one for the close-up view"
   }
  }
 }

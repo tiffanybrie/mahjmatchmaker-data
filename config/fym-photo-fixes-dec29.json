@@ -141,7 +141,8 @@
   "mahjonggmaven.com/emerald-green-engraved-hand-painted-mah-jongg-set": "t-maven-emerald-jade-green.jpg",
   "mahjonggmaven.com/bubble-gum-solids": "t-maven-bubble-gum-pink.jpg",
   "mahjonggmaven.com/hand-painted-tangerine-orange-mahjong-tiles": "t-maven-tangerine-orange.jpg",
-  "mahjonggmaven.com/the-artful-trio": "t-maven-red.jpg"
+  "mahjonggmaven.com/the-artful-trio": "t-maven-red.jpg",
+  "sundaymahjong.com/sunday-blues-tile-set": "t-sunday-blues-flat.jpg"
  },
  "cards": {
   "maisonmahj.com/apres-mahj-tile-set": {
@@ -159,10 +160,17 @@
   "maisonmahj.com/la-vie-en-mahj-the-complete-paris-mahjong-tile-set": {
    "full": "card-maison-la-vie-en-mahj-full.jpg",
    "cf": "card-maison-la-vie-en-mahj-circle.jpg"
+  },
+  "sundaymahjong.com/sunday-blues-tile-set": {
+   "full": "card-sunday-blues-flat-full.jpg",
+   "cf": "card-sunday-blues-flat-circle.jpg"
   }
  },
  "redo": {
   "viroramahjong.com/aperisse": "dec29c",
   "www.amazon.com/dp/B0HCJ6FVP4": "dec29c"
+ },
+ "src": {
+  "sundaymahjong.com/sunday-blues-tile-set": "assets/tiles/album/sunday-blues-flat.jpg"
  }
 }

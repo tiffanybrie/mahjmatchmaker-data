@@ -4,12 +4,12 @@
  "name": "Sunday Blues",
  "brand": "Sunday Mahjong",
  "tile_photo": {
-  "file": "assets/tiles/album/sunday-blues.png",
-  "inset": "assets/tiles/album/sunday-blues.png",
-  "source": "Crop of Sunday Mahjong listing image Sunday-Blues-4.jpg (sundaymahjong.com/products/sunday-blues-tile-set). Every brand photo carries Sunday's own watermark; this crop is the cleanest.",
+  "file": "assets/tiles/album/sunday-blues-flat.jpg",
+  "inset": "assets/tiles/album/sunday-blues-flat.jpg",
+  "source": "Our own flat lay, built from single tile cut-outs (scripts/social/tileprofile/pile.py)",
   "asked_at": "2026-11-08T22:40:00-05:00",
-  "approved_at": "2026-11-08T23:10:00-05:00",
-  "approval_note": "Tiffany in chat Nov 8 ~11:10pm: 'The Sunday Blues photo is approved.' Step 0 done."
+  "approved_at": "2027-01-02T00:54:00-05:00",
+  "approval_note": "Tiffany Jan 2 2027 12:54am: the new tile picture goes onto the cards and into Find Your Mat-ch ('This is our new find your match matching graphic when it's a circle')."
  },
  "notes": [
   "Rebuild on the Album Playbook (Nov 8). Her Oct 29 swipe yeses (56 cards, assets/cards/sunday-blues) are kept as yeses (A YES IS A YES); the 31 post-swipe mats become New finds.",
