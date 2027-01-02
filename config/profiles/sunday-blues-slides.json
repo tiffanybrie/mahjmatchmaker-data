@@ -60,6 +60,11 @@
     "assets/tiles/faces/sunday-blues/cut/dragon-red.png",
     "",
     ""
+   ],
+   [
+    "assets/tiles/faces/sunday-blues/cut/dragon-green.png",
+    "",
+    ""
    ]
   ],
   "callout": [
@@ -68,12 +73,12 @@
     [
      "R",
      "Red dragon",
-     "Look for the R"
+     "Dark blue"
     ],
     [
      "G",
      "Green dragon",
-     "Look for the G"
+     "Light blue"
     ]
    ]
   ],

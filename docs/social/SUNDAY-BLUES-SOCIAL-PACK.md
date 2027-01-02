@@ -3,7 +3,7 @@ Tiffany, 11:59pm: make sure Social can see everything Main gave her on Sunday Bl
 
 ## Status, honestly
 - ALBUM: finished by Tiffany Jan 1, 10:35pm (76 match cards, order final). The page is built, NOT live. Main proposed Mon Jan 4; she has not given a yes to the date. Page address once live: /sunday-blues-mahjong-tile-matches
-- PROFILE SLIDES, round 3 (NINE slides now): sent Jan 2, about 12:20am. WAITING ON HER YES, and she is looking for a green dragon photo. Do not post or cut into stories until she approves.
+- PROFILE SLIDES, round 4 (nine slides, FIRST PERSON: My colors, Racks I'm into): sent Jan 2, 12:35am. WAITING ON HER YES. Do not post or cut into stories until she approves.
 - CAPTION: her opening is final; the rest is a draft waiting on her yes.
 - REEL: Social's. Main is not building one.
 
@@ -35,10 +35,10 @@ She sent Pantone's post on Jan 1, 11:59pm, and wants it worked in. She plans to 
 ## Rules for this set
 - Sunday Mahjong is an honorary partner: no discount code, never message them, never imply MAHJMATCH works there.
 - It is an EXISTING set in a new album, not a tile launch.
-- Blue Diamond is "her soulmate". Never call it an official pair. There is no pair mat.
+- Blue Diamond is the soulmate. Tiffany found on Sunday's social (Jan 2) that it WAS designed to go with this set; she wants no change to the slides.
 - No scalloped racks with these tiles. Racks: Bird & Bamboo Cream, Peace Love Oak, Bam Bird Walnut, Mahjong Register Admiral Navy.
 - No rainbow edge on the cards (navy edge; rainbow only under the picture on slide 1 and in the logo).
-- There is no green dragon picture. Do not fake one or use Stacy's photo.
+- Both dragons are cut out now: red = dark blue with an R, green = light blue with a G (dragon-red.png, dragon-green.png). Do not use Stacy's photo.
 - Use the cut-outs or our own tile picture, not the watermarked photos. Never erase a watermark.
 
 ## Coming from her: overhead video
