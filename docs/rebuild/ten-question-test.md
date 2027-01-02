@@ -1,4 +1,4 @@
-# Ten-question test, 2027-01-01 18:25 UTC: 8 of 10 answered from the ledgers
+# Ten-question test, 2027-01-02 01:24 UTC: 8 of 10 answered from the ledgers
 
 1. PASS: Is Averill's code live?
    page live=True, code on page=True, verified December 10, 2026
@@ -17,7 +17,7 @@
 8. PASS: Can I request indexing right now, and when is the next slot?
    SECOND SUBMITTER: Dec 28 13:59 /charleston-mahjong-club-discount-code requested by Main (attended, Tiffany's 1:50pm "start the indexing run now"; the indexing task could not pick between two connected Chromes); only the indexing task may request.
 9. PASS: Which scheduled jobs did not produce output today?
-   2 of 10 tracked jobs red today
+   3 of 10 tracked jobs red today
 10. FAIL: What did we earn yesterday, orders and dollars?
    no 'Money: <day> closed N orders / $X' line in docs/reports/google-revenue/2027-01-01.md
 

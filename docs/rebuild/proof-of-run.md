@@ -1,18 +1,18 @@
-# Proof of run, 2027-01-01 18:26 UTC
+# Proof of run, 2027-01-02 01:26 UTC
 
 Q1/Q2 here = the job's output file got a commit inside its window (git history). Q3 (is it true) = manual spot check, not yet automated.
 
 | job | output | last change | status |
 |---|---|---|---|
-| Daily rebuild run | docs/rebuild/STATUS.md | 4h ago | GREEN |
-| Live check (code pages) | docs/status/live-check.json | 48h ago | RED (window 30h) |
-| Brand Watch to HQ | docs/status/brand-watch-hq.json | 28h ago | GREEN |
-| Mahj watch | docs/status/mahj-watch.json | 4h ago | GREEN |
-| Partner launches status | docs/status/partner-launches.json | 4h ago | GREEN |
-| Indexing ledger (Main stopgap) | docs/google/INDEXING-LEDGER.md | 35h ago | GREEN |
-| Her asks list kept current | docs/HER-ASKS.md | 37h ago | GREEN |
-| FYM auto release (daily) | docs/status/fym-auto.json | 13h ago | GREEN |
+| Daily rebuild run | docs/rebuild/STATUS.md | 7h ago | GREEN |
+| Live check (code pages) | docs/status/live-check.json | 55h ago | RED (window 30h) |
+| Brand Watch to HQ | docs/status/brand-watch-hq.json | 35h ago | RED (window 30h) |
+| Mahj watch | docs/status/mahj-watch.json | 2h ago | GREEN |
+| Partner launches status | docs/status/partner-launches.json | 2h ago | GREEN |
+| Indexing ledger (Main stopgap) | docs/google/INDEXING-LEDGER.md | 4h ago | GREEN |
+| Her asks list kept current | docs/HER-ASKS.md | 44h ago | GREEN |
+| FYM auto release (daily) | docs/status/fym-auto.json | 20h ago | GREEN |
 | Walls backlog (Table view backs) | scripts/rebuild/backs_ledger.py | 0 alarm(s) | GREEN |
-| Partners vs live app | scripts/rebuild/partner_fym_live.py | 50 alarm(s) | RED (PARTNER ALARM: Oh My Mahjong: 1 tiles in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is p) |
+| Partners vs live app | scripts/rebuild/partner_fym_live.py | 40 alarm(s) | RED (PARTNER ALARM: Miss Mahjong: 1 tiles in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is pa) |
 
-Red: 2 of 10.
+Red: 3 of 10.
