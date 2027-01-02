@@ -24,84 +24,98 @@
    [
     "Midnight",
     "#2b3347",
-    "my dragon"
+    "my red dragon"
    ],
    [
     "Denim",
     "#416e98",
-    "crane wings"
+    "my crane"
    ],
    [
     "Royal",
     "#497bb4",
-    "the 1 dot"
+    "my 1 dot"
    ],
    [
-    "Steel",
-    "#7e97b0",
-    "the craks"
+    "Bright blue",
+    "#72b3d4",
+    "my green dragon"
    ],
    [
     "Sky",
     "#8ec9de",
-    "the fans"
+    "my fans"
    ],
    [
     "Aqua",
     "#9ac6c8",
-    "the dots"
+    "my dots"
+   ],
+   [
+    "Steel",
+    "#7e97b0",
+    "my craks"
+   ],
+   [
+    "Blue-gray",
+    "#869098",
+    "my lotuses"
    ]
   ]
  },
  "faces": {
   "line": "Drawn by artist Josh Avren, in every shade of blue",
-  "big": [
+  "say": "My red and green dragons are both blue, but are easily identifiable by the R (red dragon) and G (green dragon) in the upper left corner of the tile.",
+  "grid": [
    [
     "assets/tiles/faces/sunday-blues/cut/dragon-red.png",
-    "",
-    ""
+    "My red dragon",
+    "is dark blue"
    ],
    [
     "assets/tiles/faces/sunday-blues/cut/dragon-green.png",
-    "",
-    ""
-   ]
-  ],
-  "callout": [
-   "My red and green dragons are both blue",
-   [
-    [
-     "R",
-     "Red dragon",
-     "Dark blue"
-    ],
-    [
-     "G",
-     "Green dragon",
-     "Light blue"
-    ]
-   ]
-  ],
-  "small": [
+    "My green dragon",
+    "is light blue"
+   ],
    [
     "assets/tiles/faces/sunday-blues/cut/joker.png",
-    "The joker",
+    "My joker",
     "is a turtle"
    ],
    [
     "assets/tiles/faces/sunday-blues/cut/bam-1.png",
-    "The 1 bam",
+    "My 1 bam",
     "is a crane"
    ],
    [
     "assets/tiles/faces/sunday-blues/cut/flower.png",
-    "My flowers",
-    "are lotuses"
+    "My flower",
+    "is a lotus"
    ],
    [
     "assets/tiles/faces/sunday-blues/cut/wind-north.png",
     "My winds",
-    "are all fans"
+    "are fans"
+   ],
+   [
+    "assets/tiles/faces/sunday-blues/cut/dot-1.png",
+    "My 1 dot",
+    "is royal blue"
+   ],
+   [
+    "assets/tiles/faces/sunday-blues/cut/dot-8.png",
+    "My 8 dot",
+    "is two blues"
+   ],
+   [
+    "assets/tiles/faces/sunday-blues/cut/bam-7.png",
+    "My bams",
+    "are bamboo"
+   ],
+   [
+    "assets/tiles/faces/sunday-blues/cut/crak-8.png",
+    "My craks",
+    "are two blues"
    ]
   ]
  },

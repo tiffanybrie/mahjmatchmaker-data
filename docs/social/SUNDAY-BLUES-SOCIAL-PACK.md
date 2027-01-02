@@ -3,7 +3,7 @@ Tiffany, 11:59pm: make sure Social can see everything Main gave her on Sunday Bl
 
 ## Status, honestly
 - ALBUM: finished by Tiffany Jan 1, 10:35pm (76 match cards, order final). The page is built, NOT live. Main proposed Mon Jan 4; she has not given a yes to the date. Page address once live: /sunday-blues-mahjong-tile-matches
-- PROFILE SLIDES, round 4 (nine slides, FIRST PERSON: My colors, Racks I'm into): sent Jan 2, 12:35am. WAITING ON HER YES. Do not post or cut into stories until she approves.
+- PROFILE SLIDES, round 5 (nine slides, FIRST PERSON: My colors, Racks I'm into): sent Jan 2, about 12:45am. WAITING ON HER YES. Do not post or cut into stories until she approves.
 - CAPTION: her opening is final; the rest is a draft waiting on her yes.
 - REEL: Social's. Main is not building one.
 
