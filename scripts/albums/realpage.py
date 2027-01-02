@@ -1,7 +1,7 @@
 """Render our block inside the REAL site page (live Sunday Tile Set page, its code block swapped in the response)."""
 import sys,re
 from playwright.sync_api import sync_playwright
-NEW=open('/home/claude/mahjmatchmaker-data/site/livepatch/sunday-blues-album-jan04/sunday-blues-codeblock.html').read()
+NEW=open(sys.argv[1] if len(sys.argv)>1 else '/home/claude/mahjmatchmaker-data/site/livepatch/sunday-blues-album-jan04/sunday-blues-codeblock.html').read()
 def run(w,h,mob,out,parts):
     c=b.new_context(viewport={'width':w,'height':h},device_scale_factor=2 if mob else 1,is_mobile=mob,user_agent='Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Version/18.0 Mobile/15E148 Safari/604.1' if mob else 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/130 Safari/537.36'); g=c.new_page(); g.route('**/script.google.com/**',lambda r:r.abort())
     def sw(r):

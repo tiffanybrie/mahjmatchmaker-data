@@ -45,7 +45,7 @@ for _k in ('deco-lagoon_nov07', 'deco-mulberry_nov07', 'deco-indigo_nov07', 'sun
     for _x in _xs:
         if _x.get('url'): OTHERURL.setdefault(_x['name'], _x['url'])
 
-RALIAS = {'Bam Bird Boutique Slate Blue': 'Bam Bird Boutique Slate Blue Wood', 'Bam Bird Boutique Indigo': 'Bam Bird Boutique Indigo Wood', 'Bam Bird Boutique Olive': 'Bam Bird Boutique Olive Green Wood', 'Peace Love Mahjong Acrylic Burl': 'Peace Love Mahjong Acrylic Burlwood'}
+RALIAS = {'Virora Pink': 'Virora Pink Magnetic Wood', 'Virora Purple': 'Virora Purple Magnetic Wood', 'Virora Maldives Green': 'Virora Maldives Green Magnetic Wood', 'Bam Bird Boutique Slate Blue': 'Bam Bird Boutique Slate Blue Wood', 'Bam Bird Boutique Indigo': 'Bam Bird Boutique Indigo Wood', 'Bam Bird Boutique Olive': 'Bam Bird Boutique Olive Green Wood', 'Peace Love Mahjong Acrylic Burl': 'Peace Love Mahjong Acrylic Burlwood'}
 def rack(n):
     v = RN.get(n) or RN.get(RALIAS.get(n, ''))
     if not v: MISSR.append(n); return e(n)
@@ -54,7 +54,7 @@ def figure(n, s, hol):
     c = man[(s['brand'], s['name'])]
     m = D['mats'].get(c.get('fym') or s.get('fym') or '') or D['mats'].get(FIXKEY.get(s['name']) or '') or next((v for v in D['mats'].values() if v.get('n') == s['name'] and v.get('bn') == s['brand']), None)
     brand, mat, retired = s['brand'], s['name'], bool(s.get('retired') or c.get('retired_mat'))
-    u = (m.get('u') if m else None) or NEWURL.get(mat) or s.get('url') or OTHERURL.get(mat)
+    u = (m.get('u') if m else None) or NEWURL.get(mat) or s.get('url') or s.get('link') or OTHERURL.get(mat)
     
     if not u and brand == 'Oh My Mahjong' and (m or s.get('retired')): retired = True; u = 'x'
     if not u: print(f'SET ASIDE (no link): {mat}'); return ''
