@@ -5,40 +5,6 @@
   {
    "partner": true,
    "urgency": "NOW",
-   "found": "2026-12-30T09:35",
-   "date": "2027-01-01",
-   "day": "Fri 1/1",
-   "time": "TONIGHT Fri 1/1 5pm PT (8pm ET): preorders open",
-   "brand": "Virora Mahjong",
-   "tag": "tiles",
-   "what": "Charmille, a new tile set with pearly pink swirls and a pop of cherry red, opens for preorder Fri 1/1 at 5pm PT (7pm CT). $299.",
-   "buy": "https://www.viroramahjong.com/products/charmille-mahjong-tiles",
-   "url": "https://www.viroramahjong.com/products/charmille-mahjong-tiles",
-   "source": "IG post Tue 12/29 9:21pm ET",
-   "source_kind": "social",
-   "source_link": "https://www.instagram.com/p/DhjkT2VBfx7/",
-   "new_proof": {
-    "kind": "post",
-    "link": "https://www.instagram.com/p/DhjkT2VBfx7/"
-   },
-   "img": "https://cdn.shopify.com/s/files/1/0734/6605/2791/files/20261230093734_1278_92_38ef7b2e-64d6-4961-b0c5-58a00a89c518.png?v=1798614434",
-   "new": true,
-   "history": [
-    {
-     "found": "2026-12-29T09:45",
-     "what": "Charmille, a new tile set with pearly pink swirls and a pop of cherry red, was shown with no date yet."
-    },
-    {
-     "found": "2026-12-25T09:40",
-     "what": "Virora teased a reveal: a surprise inside a pink gift box."
-    }
-   ],
-   "img_was": "assets/launches/virora-charmille-teaser/charmille-reel-cover.jpg",
-   "img_note": "Tiffany Dec 30 4:54pm: the reel-cover picture (a hand over tile backs) was wrong; use the product page's first photo of the tiles."
-  },
-  {
-   "partner": true,
-   "urgency": "NOW",
    "found": "2026-12-18T00:58",
    "date": "2026-12-18",
    "day": "Fri 12/18",
@@ -1534,6 +1500,41 @@
   }
  ],
  "just_dropped": [
+  {
+   "partner": true,
+   "urgency": "NOW",
+   "found": "2026-12-30T09:35",
+   "date": "2027-01-01",
+   "day": "Fri 1/1",
+   "time": "Out now, preorder open since Fri 1/1 5pm PT",
+   "brand": "Virora Mahjong",
+   "tag": "tiles",
+   "what": "Charmille, a new tile set with pearly pink swirls and a pop of cherry red, opened for preorder Fri 1/1 at 5pm PT (7pm CT) and is on their site now. $299.",
+   "buy": "https://www.viroramahjong.com/products/charmille-mahjong-tiles",
+   "url": "https://www.viroramahjong.com/products/charmille-mahjong-tiles",
+   "source": "IG post Tue 12/29 9:21pm ET",
+   "source_kind": "social",
+   "source_link": "https://www.instagram.com/p/DhjkT2VBfx7/",
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/p/DhjkT2VBfx7/"
+   },
+   "img": "https://cdn.shopify.com/s/files/1/0734/6605/2791/files/20261230093734_1278_92_38ef7b2e-64d6-4961-b0c5-58a00a89c518.png?v=1798614434",
+   "new": true,
+   "history": [
+    {
+     "found": "2026-12-29T09:45",
+     "what": "Charmille, a new tile set with pearly pink swirls and a pop of cherry red, was shown with no date yet."
+    },
+    {
+     "found": "2026-12-25T09:40",
+     "what": "Virora teased a reveal: a surprise inside a pink gift box."
+    }
+   ],
+   "img_was": "assets/launches/virora-charmille-teaser/charmille-reel-cover.jpg",
+   "img_note": "Tiffany Dec 30 4:54pm: the reel-cover picture (a hand over tile backs) was wrong; use the product page's first photo of the tiles.",
+   "roll": "Daily roll Jan 2: launch date passed, reworded as out now."
+  },
   {
    "partner": true,
    "urgency": "NOW",
@@ -9663,7 +9664,9 @@
    "url": "https://shop.andersruff.com/",
    "nocode": true,
    "affiliate_terms": "Anders Ruff email Dec 31: their own code ARDC2027; stacking with MAHJMATCH not stated.",
-   "save_note": "Use their code ARDC2027 at checkout; shop through our link."
+   "save_note": "Use their code ARDC2027 at checkout; shop through our link.",
+   "hidden": true,
+   "action": "HIDDEN Jan 2: sale ended Fri 1/1 11:59pm ET."
   },
   {
    "brand": "Virora Mahjong",
@@ -11458,7 +11461,7 @@
    "url": "https://themahjonghouse.com/collections/the-classic-collection"
   }
  ],
- "updated": "2027-01-01T18:41",
+ "updated": "2027-01-02T00:03",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",
