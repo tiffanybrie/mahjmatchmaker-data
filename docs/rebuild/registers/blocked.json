@@ -24,6 +24,8 @@
   "unblock": "Main (or the morning Google & revenue run that used to carry it) runs scripts/checks/live_codes_check.py on the live pages and commits docs/status/live-check.json",
   "who_can": "Main (Chrome on the live pages)",
   "owner_type": "claude",
-  "cleared": null
+  "cleared": "2027-01-02T18:30Z",
+  "done": true,
+  "proof": "origin/live docs/status/live-check.json at 2027-01-02T12:14:33 (48 pages)"
  }
 ]

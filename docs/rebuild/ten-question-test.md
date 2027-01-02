@@ -1,4 +1,4 @@
-# Ten-question test, 2027-01-02 14:34 UTC: 9 of 10 answered from the ledgers
+# Ten-question test, 2027-01-02 18:27 UTC: 9 of 10 answered from the ledgers
 
 1. PASS: Is Averill's code live?
    page live=True, code on page=True, verified December 10, 2026
@@ -17,8 +17,8 @@
 8. PASS: Can I request indexing right now, and when is the next slot?
    SECOND SUBMITTER: Dec 28 13:59 /charleston-mahjong-club-discount-code requested by Main (attended, Tiffany's 1:50pm "start the indexing run now"; the indexing task could not pick between two connected Chromes); only the indexing task may request.
 9. PASS: Which scheduled jobs did not produce output today?
-   2 of 10 tracked jobs red today
+   1 of 10 tracked jobs red today
 10. PASS: What did we earn yesterday, orders and dollars?
-   Thu Dec 31: 26 orders / $508.73 + ? (read from 2027-01-01.md; a daily written line, not yet a ledger with per-brand rows or the '+ ?' split)
+   Fri Jan 1: 34 orders / $747.96 + ? (read from 2027-01-02.md; a daily written line, not yet a ledger with per-brand rows or the '+ ?' split)
 
 Switch-over needs 10 of 10. Each FAIL names the ledger column still to build.
