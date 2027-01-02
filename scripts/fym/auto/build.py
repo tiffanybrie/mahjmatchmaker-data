@@ -453,6 +453,11 @@ try:
     sys.path.insert(0, REPO + 'builder'); from fym_fix_jan02 import tour as _tr02
     _pg = open(P, encoding='utf-8').read(); _pg = _tr02.apply(_pg); open(P, 'w', encoding='utf-8').write(_pg); print('HER FIX tour locked')
 except Exception as _e: print('HER FIX NOT APPLIED (tell Main): builder/fym_fix_jan02/tour.py:', str(_e)[:300])
+# Shoppers read one plain line, never our photo notes (Jan 2 2027 customer walk)
+try:
+    from fym_fix_jan02 import notes as _nt02
+    _pg = open(P, encoding='utf-8').read(); _pg = _nt02.apply(_pg); open(P, 'w', encoding='utf-8').write(_pg); print('FIX plain photo notes')
+except Exception as _e: print('FIX NOT APPLIED (tell Main): builder/fym_fix_jan02/notes.py:', str(_e)[:300])
 
 
 # ---------------------------------------------------------------- 3. rankings (same rankers as every hand-made release)
