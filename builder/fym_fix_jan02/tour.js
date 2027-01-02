@@ -11,9 +11,9 @@ const rackKey=()=>{const i=inSec('.r2b[data-r2open=racks] img');return (i?i.src.
 TSTEPS.length=0;TSTEPS.push(
  {k:'door',t:'Where do you want to start?',p:'Tap Start with tiles if you have tiles, or Start with a mat if you have a mat.',b:()=>$q('#s-tiles .door'),a:'#s-tiles .door [data-door]',done:()=>!!TOUR.f.door},
  {k:'brand',t:'Pick a brand',p:'Tap any brand. Next time you can also shop by color or search by name.',b:()=>$q('#tgrid'),a:'#tgrid .blg,#tgrid [data-blogo]',skip:()=>S.door==='mat'||!first('#tgrid .blg,#tgrid [data-blogo]'),done:()=>S.set!=null||!!TOUR.f.brand},
- {k:'grid',t:'Pick your tiles',p:'Tap any tile set.',b:()=>$q('#tgrid'),a:'#tgrid [data-tile]',skip:()=>S.door==='mat',done:()=>S.set!=null},
+ {k:'grid',t:'Pick your tiles',p:'Tap any tile set.',b:()=>$q('#tgrid'),a:'#tgrid [data-tile],#tgrid .blg,#tgrid [data-blogo]',no:t=>!!t.closest('[data-own],[data-star]'),skip:()=>S.door==='mat',done:()=>S.set!=null},
  {k:'mgrid',t:'Pick your mat',p:'Tap any mat. Next time you can also shop by color or search by name.',b:()=>$q('#mdgrid'),a:'#mdgrid button',skip:()=>S.door!=='mat',done:()=>!!S.dmat},
- {k:'swipe',t:'Now swipe',p:()=>'Swipe right \u2665 if you love '+(S.door==='mat'?'the tiles':'the mat')+', left \u2715 if it\u2019s not the one. Heart one to go on.',b:top,a:()=>{const s=sec();return s?[...s.querySelectorAll('.scard[id^="top-"],.acts button,.sbx,.sbx *')]:[];},hand2:1,done:()=>(S.door==='mat'?S.tliked.length>0:S.liked.length>0)},
+ {k:'swipe',t:'Now swipe',p:()=>'Swipe right \u2665 if you love '+(S.door==='mat'?'the tiles':'the mat')+', left \u2715 if it\u2019s not the one. Heart one to go on.',b:top,a:()=>{const s=sec();return s?[...s.querySelectorAll('.scard[id^="top-"],.acts button,.sbx,.sbx *')]:[];},no:t=>{const c=t.closest('button,a,[role=button],[data-lbx]');return !!c&&!c.matches('.r2yn,[data-no],[data-yes],[data-tno],[data-tyes]');},hand2:1,done:()=>(S.door==='mat'?S.tliked.length>0:S.liked.length>0)},
  {k:'vtable',t:'Table view',p:'Your tiles, mat and racks on a table, seen from above.',on:mode('table'),b:photo,next:'Next'},
  {k:'vclose',t:'Up close',p:'Your tiles and the mat, big, one above the other, so you can compare the colors.',on:mode('close'),b:()=>{const t=top();return t&&(t.closest('.cmp')||t.closest('.deck')||t);},next:'Next'},
  {k:'vaerial',t:'Aerial',p:'Just the mat from above, with your tiles in the circle.',on:mode('aerial'),b:photo,next:'Next'},
@@ -25,7 +25,7 @@ TSTEPS.length=0;TSTEPS.push(
  {k:'mine',t:'Your hearts',p:'Everything you heart and every card you make is saved up here.',b:()=>first('.tbx [data-mystars]'),next:'Done \u2665'});
 tourTarget=s=>{const b=typeof s.b==='function'?s.b():first(s.b);return b||undefined;};
 const allowed=s=>{if(!s||s.next||!s.a)return[];return typeof s.a==='function'?s.a():[...document.querySelectorAll(s.a)];};
-const ok=t=>{if(!TOUR.on||TOUR.auto||!t||!t.closest)return true;if(t.closest('#coach'))return true;return allowed(TSTEPS[TOUR.step]).some(x=>x===t||x.contains(t));};
+const ok=t=>{if(!TOUR.on||TOUR.auto||!t||!t.closest)return true;if(t.closest('#coach'))return true;const s=TSTEPS[TOUR.step];if(s&&s.no&&s.no(t))return false;return allowed(s).some(x=>x===t||x.contains(t));};
 const nudge=()=>{const c=$('coach');if(!c)return;c.classList.remove('tnud');void c.offsetWidth;c.classList.add('tnud');};
 window.__tourGate=(ev,e)=>{if(!TOUR.on)return;
  if(ev==='keydown'){if(e.key==='Escape'){tourEnd(true);return;}if(!/^(Enter| |Spacebar|ArrowLeft|ArrowRight)$/.test(e.key))return;if(ok(document.activeElement)&&document.activeElement!==document.body)return;}
@@ -55,7 +55,7 @@ tourPaint=()=>{let c=$('coach');if(!TOUR.on){if(c)c.remove();return;}const s=TST
  TOUR.shown=TOUR.step;TOUR.log.push(s.k);born=Date.now();moved=0;key='';still=0;document.querySelectorAll('.swh').forEach(e=>e.remove());if(s.on)s.on();
  if(!c){c=document.createElement('div');c.id='coach';c.className='coach';c.setAttribute('role','dialog');c.setAttribute('aria-live','polite');document.body.appendChild(c);}
  const all=TSTEPS.filter(x=>!(S.door==='mat'?/^(brand|grid)$/:/^mgrid$/).test(x.k)),n=all.indexOf(s)+1;c.style.opacity='0';c.dataset.step=s.k;
- c.innerHTML='<b>'+s.t+'</b>'+(typeof s.p==='function'?s.p():s.p)+'<div class="cr"><span>'+n+' of '+all.length+'</span><span><button type="button" class="sk" data-tour-skip>Skip tour</button> '+(s.next?'<button type="button" data-tour-next>'+s.next+'</button>':'')+'</span></div>';
+ c.innerHTML='<b>'+s.t+'</b>'+(typeof s.p==='function'?s.p():s.p)+'<div class="cr"><span>'+(s.k==='door'?'Step 1':n+' of '+all.length)+'</span><span><button type="button" class="sk" data-tour-skip>Skip tour</button> '+(s.next?'<button type="button" data-tour-next>'+s.next+'</button>':'')+'</span></div>';
  if(s.hand2)setTimeout(()=>{const t=top();if(!TOUR.on||TSTEPS[TOUR.step]!==s||!t||!t.parentElement)return;const w=document.createElement('div');w.className='swh';w.setAttribute('aria-hidden','true');w.innerHTML='<span class="swx">\u2715</span><i></i><span class="swy">\u2665</span>';t.parentElement.appendChild(w);},500);
  document.documentElement.classList.add('tourlock');clearInterval(tick);tick=setInterval(place,50);};
 const _end=tourEnd;tourEnd=function(sk){clearInterval(tick);document.documentElement.classList.remove('tourlock');const d=$('tspot');if(d)d.remove();TOUR.auto=1;try{if(panel())closeP();if(S.mode!=='table'&&!S.made){const b=first('[data-mode="table"]');if(b)b.click();}}catch(e){}TOUR.auto=0;_end.call(this,sk);};
