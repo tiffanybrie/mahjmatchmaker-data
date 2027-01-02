@@ -163,24 +163,24 @@
   "line": "Some of our favorites from other brands",
   "mats": [
    [
+    "Peace, Love + Mod",
+    "Brewtifully",
+    "assets/social/mod-french-blue-launch/tables/plmod.jpg"
+   ],
+   [
     "Somebody to Love",
     "Let's Be Besties",
     "assets/social/mod-french-blue-launch/tables/love.jpg"
    ],
    [
-    "Petal Party",
-    "Mahjong by SI",
-    "assets/social/mod-french-blue-launch/tables/petal.jpg"
+    "Primary Florals",
+    "Let's Be Besties",
+    "assets/social/mod-french-blue-launch/tables/primary.jpg"
    ],
    [
     "Seasons Mid-Century",
     "Let's Be Besties",
     "assets/social/mod-french-blue-launch/tables/seasons.jpg"
-   ],
-   [
-    "Retro Waves",
-    "Mahj & Moon",
-    "assets/social/mod-french-blue-launch/tables/waves.jpg"
    ]
   ]
  },
@@ -189,8 +189,8 @@
   "left": "52 match mock-up cards",
   "cover": "assets/covers/drafts-dec19/mod-french-blue-cover-white.jpg",
   "cards": [
-   "assets/cards/mod-french-blue/mod-french-blue-mahjong-tiles-peace-love-mahjong-cherry-bloom-mat.jpg",
-   "assets/cards/mod-french-blue/mod-french-blue-mahjong-tiles-lets-be-besties-mod-daisies-mat.jpg"
+   "assets/cards/mod-french-blue/mod-french-blue-mahjong-tiles-peace-love-mahjong-mod-squad-mat.jpg",
+   "assets/cards/mod-french-blue/mod-french-blue-mahjong-tiles-brewtifully-peace-love-mod-mat.jpg"
   ],
   "screen": "assets/social/mod-french-blue-launch/tables/app-screen.jpg",
   "code": "Code <b style='color:#1d4584'>MAHJMATCH</b> saves at our partner brands",
@@ -237,9 +237,8 @@
  "more": {
   "n": 43,
   "mats": [
-   "assets/albums/mod-french-blue/mats/x4-brewtifully-peace--love---mod.jpg",
-   "assets/albums/mod-french-blue/mats/lets-be-besties-primary-florals.jpg",
    "assets/albums/mod-french-blue/mats/x4-lets-be-besties-fruit-stripe.jpg",
+   "assets/albums/mod-french-blue/mats/mahjong-by-si-petal-party.jpg",
    "assets/albums/mod-french-blue/mats/etsy-retro-geometric.jpg",
    "assets/albums/mod-french-blue/mats/lets-be-besties-mod-daisies.jpg",
    "assets/albums/mod-french-blue/mats/fait-main-automne-proven-al.jpg",
@@ -255,6 +254,7 @@
    "assets/albums/mod-french-blue/mats/peace-love-mahjong-gingham-blue-bird.jpg",
    "assets/albums/mod-french-blue/mats/x4-let-s-be-besties-mid-century-floral.jpg",
    "assets/albums/sunday-blues/mats/sunday-mahjong-golden-gingham-premium.jpg",
+   "assets/albums/mod-french-blue/mats/mahj-moon-retro-waves.jpg",
    "assets/albums/mod-french-blue/mats/my-fair-mahjong-prism-blue.jpg",
    "assets/albums/mod-french-blue/mats/bam-bird-boutique-bandana-blue-pink-accents.jpg",
    "assets/albums/mod-french-blue/mats/x4-lets-be-besties-mod-flowers.jpg",
@@ -282,6 +282,7 @@
    "assets/albums/mod-french-blue/adds/sunday-mahjong-plum-panda-premium.jpg"
   ],
   "cols": 6,
-  "rows": 7
+  "rows": 7,
+  "inorder": true
  }
 }
