@@ -3,16 +3,17 @@ Tiffany, 11:59pm: make sure Social can see everything Main gave her on Sunday Bl
 
 ## Status, honestly
 - ALBUM: finished by Tiffany Jan 1, 10:35pm (76 match cards, order final). The page is built, NOT live. Main proposed Mon Jan 4; she has not given a yes to the date. Page address once live: /sunday-blues-mahjong-tile-matches
-- PROFILE SLIDES, round 2: sent Jan 1, 11:31pm. WAITING ON HER YES. Do not post or cut into stories until she approves.
+- PROFILE SLIDES, round 3 (NINE slides now): sent Jan 2, about 12:20am. WAITING ON HER YES, and she is looking for a green dragon photo. Do not post or cut into stories until she approves.
 - CAPTION: her opening is final; the rest is a draft waiting on her yes.
 - REEL: Social's. Main is not building one.
 
 ## Files
-- 8 slides (1080x1350): assets/social/sunday-blues-launch/slides/01.jpg to 08.jpg
+- 9 slides (1080x1350): assets/social/sunday-blues-launch/slides/01.jpg to 09.jpg (08 = the +67 more matches page)
 - Her own words, final, word for word: docs/social/sunday-blues-copy.md
 - Caption draft: assets/social/sunday-blues-launch/caption-ig.txt
 - Single tile cut-outs (red dragon, joker, 1 bam, flower, north wind, 8 dot, 1 dot, 7 bam, 8 crak): assets/tiles/faces/sunday-blues/cut/
-- Our own tile picture, wide and round: assets/social/sunday-blues-launch/pile/
+- The winds read with the fan at the TOP and the letters at the bottom.
+- Our own tile picture (straight flat lay, real tile back), wide and round: assets/social/sunday-blues-launch/pile/
 - Color card: assets/colorcards/sunday-blues/
 - Match cards in her order: assets/cards/sunday-blues/
 - Slide builder, if a story size is needed: scripts/social/tileprofile/suite_profile.py with config/profiles/sunday-blues-slides.json
