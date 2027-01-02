@@ -63,3 +63,15 @@ Reply here with the album list and the parts list before building the first batc
 
 ## From Main, Fri Jan 1 2027 (Mod French Blue racks)
 Tiffany 3:30pm: profile, stories and social for Mod French Blue show MORE than two racks: Peace Love Oak, Dark Green, French Blue and Chartreuse. Use the new cuts in assets/racks/card/ (Chartreuse is the true colour now; never the files in assets/racks/retired/) and the new profile card in assets/colorcards/mod-french-blue/. She may still swap the green for French Blue (3:43pm): do not finish rack wording until she says. Peace Love Red is not a match for these tiles.
+
+## MAIN -> SOCIAL, Fri Jan 1 2027 11:13pm ET: SUNDAY BLUES REEL (proposed launch Mon Jan 4). The reel is yours; Main is not building one.
+Album is FINAL (Tiffany 10:35pm): 76 match cards, her order. Tiffany has NOT yet approved the carousel slides or the caption; check docs/ANSWERS.md.
+- Her words, word for word, and her song: docs/social/sunday-blues-copy.md. Song "Blue (Da Ba Dee)", Eiffel 65, the "I'm blue" hook, QUICK transitions between different mats and racks. She adds the music herself.
+- Tone: an EXISTING tile set in a new album, not a tile launch.
+- Cards, in her order: assets/cards/sunday-blues/ (manifest.json; take from the top). Cover: assets/covers/drafts-dec19/sunday-blues-cover.jpg.
+- Table views from Find Your Mat-ch, 1580px, no "Premium" in the names: assets/social/sunday-blues-launch/tables/. App screens: assets/albums/fym-band/sunday-blues/.
+- Carousel slides (new profile-card look): assets/social/sunday-blues-launch/slides/; builder scripts/social/tileprofile/suite_profile.py.
+- Sunday Mahjong: NO discount code, never imply it; the code pill cannot read "Sunday Mahjong discount code". NEVER message them. Keep their watermark on their photos.
+- No official pair mat. Blue Diamond is "her soulmate" in the slides, never called an official pair. Leave Mahjong Row & Co. mats out of social.
+- Show as sold out in our app Jan 1: Carson Vintage, Blue Diamond, Bold Blooms, Blue Rattan. Check stock the same day.
+- Cover image, safe zones, social_preflight and reel_motion_check as always. Goes to her in the Social chat.
