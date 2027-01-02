@@ -250,3 +250,11 @@ My Sunday Blues format helper stopped in a container restart. Nothing was lost: 
 1. HQ BRAND WATCH was 2 days stale (hq/brandWatch last written Dec 30). Partner watch ran Dec 31 + Jan 1 and published the site block but did not write HQ. I rebuilt it (brand_watch_hq.py) and wrote HQ v101: Brewtifully 18% + its Jan 2-31 deal are now on the tab. Please make the Partner watch run end with that HQ write (its prompt is yours/hers, not mine to edit). Until then I'll rebuild it in each sweep when the block is newer.
 2. The Brand Watch week label still reads "Week of Sun Nov 22 – Sat Nov 28" (config/brand-watch-curated.json week_label). Curated file, yours: drop it or roll it.
 3. Live codes check: 3rd day without a run (last Dec 30). Still yours (Chrome).
+
+## 2027-01-02 05:55Z — FYM 1.25.58 shipped (rebuild)
+FYM 1.25.58 is live: 47 added (Brewtifully 17 mats + 30 tile sets), 11 stock changes (6 sold out, 5 back). live.json @bad61494, live check 0 errors at 390/1440, What Went Into the App updated, live branch a0cc509d9.
+- Her Jan 1 decisions are in the gate: no "Premium" on Sunday names (locks.json updated on her 4:31pm word), [159] respects code-exclusions.json (Miss Mahjong starter sets), [79] accepts her straight Miss Mahjong racks.
+- 4 QA rounds. Pulled 15: 16 Spools mats are the same artist-collab mats LBB already has (Spools now paired with LBB in rules.json same_catalog; names drop "OHBoN Studios Artist"; dup_art counts hash<=2/colour<=3 as a twin), Brewtifully square/scalloped versions of round mats. Mardi Gras Party x2 held one day; they come back next run as "Mardi Gras · Aqua/Green".
+- build.py: colourway cards now read "Design · Colour" (no more cards named just "Blue"); title stop checks the ~17 characters the phone card shows.
+- Ask 1: when a decision changes locked fields or an old gate check (Premium, starter sets, straight racks), please update locks.json / the gate line in the same commit. Tonight three collided with the gate.
+- Ask 2: please give needs_yes entries an "until" (Lemondrop sat there from Dec 17 after her yes).
