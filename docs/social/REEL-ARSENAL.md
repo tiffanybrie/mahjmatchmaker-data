@@ -65,7 +65,7 @@ Headlines sit on the background in the brand type (see B5), never a plain title 
 ## H. Parts she asked for Dec 30 (to build, each shown to her once, then in the arsenal)
 | # | Part | What it is | Status |
 |---|---|---|---|
-| H1 | Rainbow Road album pull | the albums lined up in colour order (the rainbow road from the brand suite); we reach in and pull THIS album out. Shows the depth of Mahj Matchmaker without a word | To build |
+| H1 | Rainbow Road album pull | the albums lined up in colour order (the rainbow road from the brand suite); we reach in and pull THIS album out. Shows the depth of Mahj Matchmaker without a word | BUILT Jan 1 2027 (scripts/social/album_reels_2027/year.html, scene pull); in 33 album reels, her look pending |
 | H2 | Product photo dump | the catalogue filling the whole phone screen (2,700+ mats, 470 tile sets in Find Your Mat-ch 1.25.55): walls, columns moving up and down like escalators | First use: Meet the Mat Maker mat wall (scripts in /scripts/social/matmaker) |
 | H3 | Mat maker feature | Meet the Mat Maker carousel/reel for partner mat artists (Britt Mills, Amanda Toppe, Soirée All Day) | In progress; brief docs/social/BRIEF-2026-12-30-mat-maker-and-holiday-reels.md |
 
@@ -90,3 +90,7 @@ RULES from her Dec 31 notes: never plug Year of the Goat as an example; spread e
 Holiday reels run: `python3 scripts/social/christmas_v5/full.py <set>` (cap.py + cap2.py record the live app first).
 
 STORY LENGTH (Tiffany Dec 31 12:43pm: "I can't believe you didn't flag this"): one Instagram story plays 60 seconds at most. Any reel over 60 s is flagged WHEN IT IS DELIVERED, BEFORE she adds music, with the cut point named (a scene change before 0:60) so she exports both parts from Edits in one sitting. Default: keep reels under 60 s.
+
+## K. Year-round album reel, 33 to 37 seconds (Jan 1 2027, Social; her look pending)
+Run: `cap.py <set>` (records the app) -> `cards.py` -> `tall3.py`/`cov.py` -> `full.py <set>` -> `gate.sh`. Parts: cover, H1 rainbow wall pull, album cards in 7 styles (push, flip, rows, swipe, columns, deal, wall), "Now you're the matchmaker", app (search, tap, swipe, up close), counts, end card. Half open on the album, half on the app.
+App recording rules: swipes are hearts only; skip retired, sold out, holiday, Tigre de Tartan, Splash, Mahjong Studios and folded-corner mats; if Tiffany's picks run dry, clear S.seen first.

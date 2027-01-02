@@ -130,7 +130,7 @@ if not (E_ and E_.get('code_applies') is False) and not man.get('no_code_on_face
 OK.append(f'C/E {len(imgs)} image(s) checked against old cover/card styles, {len(retired)} retired files and OCR')
 for f in reels:
     r = os.path.relpath(f, D)
-    cmd = ['python3', os.path.join(ROOT, 'scripts/checks/reel_feed_crop_check.py'), f] + (['--until', str(man['end_card_at'])] if man.get('end_card_at') else []) + (['--cover-until', str(man['cover_until'])] if man.get('cover_until') else [])
+    cmd = ['python3', os.path.join(ROOT, 'scripts/checks/reel_feed_crop_check.py'), f] + (['--until', str(man['end_card_at'])] if man.get('end_card_at') else []) + (['--cover-until', str(man['cover_until'])] if man.get('cover_until') else []) + (['--phone', f"{man['phone'][0]}-{man['phone'][1]}"] if man.get('phone') else [])
     rc = subprocess.run(cmd, capture_output=True, text=True, cwd=ROOT)
     if rc.returncode: F.append(f'A {r}: feed crop FAIL: ' + ' | '.join(l.strip() for l in rc.stdout.splitlines()[1:4]))
     mc = subprocess.run(['python3', os.path.join(ROOT, 'scripts/checks/reel_motion_check.py'), f, '--min-seconds', str(man.get('min_seconds', 25)), '--json'], capture_output=True, text=True, cwd=ROOT)

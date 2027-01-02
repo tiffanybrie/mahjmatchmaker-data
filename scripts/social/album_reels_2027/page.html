@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Album reels to post</title>
+<meta name="claude:search" content="33 Mahj Matchmaker match album reels, numbered in posting order, each with its video, cover, caption and song idea. Save the reel, save the cover, copy the caption. A reel posting checklist in rainbow order.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Caprasimo&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1d4584;--rose:#c9457a;--line:#dfe6f0}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:12px}
+body{margin:0;background:#fff;color:#1f3a6b;color-scheme:light;font:16px/1.5 system-ui,sans-serif;overflow-x:clip}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.bar{height:10px;background:linear-gradient(90deg,#7f6bcb,#c67cc4,#f56c8c,#e5534b,#f5a03d,#f4cd4b,#b9cf5c,#57b06f,#2fb0a2,#5fb4e6,#2f6fc4)}
+main{max-width:1000px;margin:auto;padding:24px 16px 60px}
+h1{font:400 36px/1.05 Caprasimo,Georgia,serif;color:var(--ink);margin:0 0 10px}
+h2{font:400 25px/1.15 Caprasimo,Georgia,serif;color:var(--ink);margin:0 0 6px}
+p{margin:0 0 12px;max-width:62ch}
+nav{display:grid;grid-template-columns:repeat(auto-fill,minmax(58px,1fr));gap:6px;margin:16px 0 8px}
+nav a{display:block;position:relative;border-radius:8px;overflow:hidden;aspect-ratio:3/4;background:#eef2f8}
+nav img{width:100%;height:100%;object-fit:cover;display:block}
+nav b{position:absolute;left:3px;top:3px;background:#fff;color:var(--ink);border-radius:20px;font-size:13px;line-height:20px;min-width:20px;text-align:center;padding:0 4px}
+article{display:grid;grid-template-columns:minmax(0,270px) minmax(0,1fr);gap:22px;padding:28px 0;border-top:1px solid var(--line)}
+@media(max-width:620px){article{grid-template-columns:minmax(0,1fr)}video{max-width:300px}}
+video{display:block;width:100%;aspect-ratio:9/16;background:#eef2f8;border-radius:16px;object-fit:cover}
+.r{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+button{font:600 16px system-ui;min-height:46px;padding:0 18px;border-radius:30px;border:2px solid var(--ink);background:#fff;color:var(--ink);cursor:pointer}
+button.m{background:var(--ink);color:#fff}button:disabled{opacity:.55}
+button:focus-visible,a:focus-visible{outline:3px solid var(--rose);outline-offset:2px}
+.c{white-space:pre-wrap;overflow-wrap:anywhere;background:#f6f8fc;border-radius:12px;padding:14px;font-size:15px;margin:0}
+output{display:block;min-height:22px;font-size:14px;color:#47597c}
+</style></head><body><div class="bar"></div><main>
+<h1>Album reels to post</h1>
+<p>Post number 1 first and 33 last, so your profile runs blue at the top down to purple, three to a row. Nothing here needs to go up in one sitting.</p>
+<p><b>For each one:</b> save the reel and cover, add the song, set the cover, paste the caption, turn on “Post only to profile”, and leave Facebook, Threads and Stories off. Then archive the old picture post for that set.</p>
+<nav id="n" aria-label="Jump to a reel"></nav><div id="g"></div></main>
+<script>{
+const R=/*DATA*/[];
+const $=(t,p={},...k)=>{const e=Object.assign(document.createElement(t),p);e.append(...k);return e};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.poster=e.target.dataset.p;e.target.src=e.target.dataset.s;io.unobserve(e.target)}}),{rootMargin:'300px'});
+for(const r of R){
+ const a=$('a',{href:'#'+r.k,ariaLabel:r.i+', '+r.n},$('img',{src:r.c,alt:'',loading:'lazy'}),$('b',{textContent:r.i}));document.getElementById('n').append(a);
+ const v=$('video',{controls:true,playsInline:true,preload:'none'});v.dataset.s=r.v;v.dataset.p=r.c;io.observe(v);
+ const o=$('output');
+ const save=(label,u,f,m)=>{const b=$('button',{textContent:label,type:'button',className:m});b.onclick=async()=>{b.disabled=true;o.textContent='Getting the file…';try{const d=await claude.use('downloads');if(!d)throw 0;const x=await(await fetch(u)).blob();await d.save({filename:f,data:x});o.textContent='Saved.'}catch(e){const c=e&&e.code;o.textContent=c==='declined'?'':c==='rate_limited'?'One at a time. Try again in a moment.':'That did not save here. Press and hold the picture, or open this page in your browser.'}b.disabled=false};return b};
+ const num=String(r.i).padStart(2,'0');
+ const cp=$('button',{textContent:'Copy caption',type:'button'});cp.onclick=()=>navigator.clipboard.writeText(r.t).then(()=>o.textContent='Caption copied.',()=>o.textContent='Could not copy. Press and hold the caption below.');
+ document.getElementById('g').append($('article',{id:r.k},v,$('div',{},$('h2',{textContent:r.i+'. '+r.n}),$('p',{},$('b',{textContent:'Song: '}),'“'+r.s+'” by '+r.a+' · '+r.d+' seconds'),$('div',{className:'r'},save('Save reel',r.v,num+' '+r.f+' reel.mp4','m'),save('Save cover',r.c,num+' '+r.f+' cover.jpg',''),cp),o,$('p',{className:'c',textContent:r.t}))));
+}
+if(location.hash)document.getElementById(location.hash.slice(1))?.scrollIntoView();
+addEventListener('hashchange',()=>document.getElementById(location.hash.slice(1))?.scrollIntoView());
+}</script></body></html>

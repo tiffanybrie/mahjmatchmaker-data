@@ -14,5 +14,5 @@ D=f'/home/claude/mahjmatchmaker-data/assets/social/album-reels-2027/{k}'; os.mak
 subprocess.run(['ffmpeg','-v','error','-y','-framerate','30','-i',fd+'/%05d.jpg','-c:v','libx264','-preset','veryfast','-crf','20','-pix_fmt','yuv420p','-movflags','+faststart','-r','30',f'{D}/{k}-reel.mp4'],check=True)
 shutil.copy(f'cv/{k}-cover.jpg',D); import cap_txt; open(D+'/caption.txt','w').write(cap_txt.cap(k)[0])
 with sync_playwright() as p: b,g=openp(p,k); st=g.evaluate('STARTS'); tot=g.evaluate('TOTAL'); b.close()
-json.dump({'set':k,'brand_wide':True,'layout_skip':[f'{k}-cover.jpg'],'end_card_at':round(st[-1][1]-.1,1),'source':'scripts/social/album_reels_2027/year.html','style':spec(k)['style'],'first':spec(k)['first'],'length':round(tot,1)},open(D+'/preflight.json','w')); shutil.rmtree(fd)
+json.dump({'set':k,'brand_wide':True,'layout_skip':[f'{k}-cover.jpg'],'end_card_at':round(st[-1][1]-.1,1),'source':'scripts/social/album_reels_2027/year.html','phone':next([x[1],st[i+1][1]] for i,x in enumerate(st) if x[0]=='app'),'style':spec(k)['style'],'first':spec(k)['first'],'length':round(tot,1)},open(D+'/preflight.json','w')); shutil.rmtree(fd)
 print(k,round(tot,1),'s, took',round(time.time()-t0),os.path.getsize(f'{D}/{k}-reel.mp4')//1000000,'MB',flush=True)

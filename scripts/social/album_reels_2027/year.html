@@ -30,14 +30,14 @@ const line=(name,a,b)=>scene(name,1.7,d=>[el(d,'h',`top:790px;font-size:108px;li
 // ---- the rainbow wall: every album in colour order; this one is pulled out of it
 scene('pull',3.0,d=>{const g=el(d,'','inset:0');const R=[];const L=P.wall,c0=L.indexOf(K);for(let r=0;r<6;r++){const q=el(g,'',`left:0;top:${-30+r*330}px`);for(let c=-3;c<9;c++){const k=L[(c0+(c-2)+(r-3)*7+L.length*9)%L.length];if(!(r==3&&c==2))img(q,`a/c-${k}.jpg`,`left:${c*262-112}px;top:0;width:250px;height:312.5px;border-radius:16px;box-shadow:0 6px 18px rgba(25,40,80,.20)`)}R.push(q)}
   const v=el(d,'','inset:0;background:#fff');const c=el(d,'card','left:412px;top:960px;width:250px;height:312.5px;border-radius:16px;transform-origin:0 0;overflow:hidden');img(c,`c/${K}-cover.jpg`,'left:0;top:0;width:250px;height:312.5px');const pl=el(d,'card','left:110px;top:334px;width:860px;height:236px');const h=el(pl,'h','width:860px;top:34px;font-size:82px;line-height:88px',`Pulled from our<br><span style="color:${A}">${P.albums} match albums</span>`);return{R,v,c,pl}},
- (o,t)=>{o.R.forEach((q,r)=>{const e=170*Math.pow(cl(1-t/1.15),1.6);T(q,`translateX(${(r%2?-1:1)*(r==3?e:e+ (t>1.15?-(t-1.15)*26:0))}px)`)});const s0=-170*Math.pow(cl(1-t/1.15),1.6);const u=eio((t-1.15)/.75);O(o.v,.72*u);const z=lerp(1,3.2,u);T(o.c,`translate(${lerp(s0,140-412,u)}px,${lerp(0,606-960,u)}px) scale(${z*(1+.01*Math.max(t-1.9,0))})`);T(o.pl,`scale(${eb((t-.15)/.4)})`)});
+ (o,t)=>{o.R.forEach((q,r)=>{const e=170*Math.pow(cl(1-t/1.15),1.6);T(q,`translateX(${(r%2?-1:1)*(r==3?e:e+ (t>1.15?-(t-1.15)*26:0))}px)`)});const s0=-170*Math.pow(cl(1-t/1.15),1.6);const u=eio((t-1.15)/.75);O(o.v,.88*u);const z=lerp(1,3.2,u);T(o.c,`translate(${lerp(s0,140-412,u)}px,${lerp(0,606-960,u)}px) scale(${z*(1+.01*Math.max(t-1.9,0))})`);T(o.pl,`scale(${eb((t-.15)/.4)})`)});
 // ---- the album's match cards, seven ways
 const ALB={ wall(){ // the whole album falls in as a wall, then big cards land one after another on top
   const n=N,MT=[1.5,3.0,4.5,6.0];scene('album',7.7,d=>{head(d,TITLE);const g=el(d,'','left:0;top:0;width:1080px;height:2300px');const c=[];for(let i=0;i<28;i++)c.push(img(g,cd(i%n),`left:${8+(i%4)*268}px;top:${-40+(i>>2)*334}px;width:260px;height:325px;border-radius:14px;box-shadow:0 5px 16px rgba(20,35,70,.2)`));const v=el(d,'','inset:0;background:#fff');return{g,c,v,Z:MT.map((_,k)=>page(d,k,CW,`${AT}`))}},
-  (o,t)=>{T(o.g,`translateY(${-26*t}px)`);o.c.forEach((e,i)=>{const u=(t-.04*(i>>2)-.05*(i%4))/.4;O(e,cl(u*2.5));T(e,`translateY(${-90*(1-eo(u))}px)`)});O(o.v,.62*eio((t-1.35)/.5));
+  (o,t)=>{T(o.g,`translateY(${-26*t}px)`);o.c.forEach((e,i)=>{const u=(t+.14-.04*(i>>2)-.05*(i%4))/.4;O(e,cl(u*2.5));T(e,`translateY(${-90*(1-eo(u))}px)`)});O(o.v,.62*eio((t-1.35)/.5));
    o.Z.forEach((e,k)=>{const v=t-MT[k],w=k<3?t-MT[k+1]:-1;e.style.display=v>0&&w<.5?'':'none';const i=eb(v/.45),q=eio(w/.45);O(e,cl(v/.12));T(e,`translateY(${(1-i)*700}px) translateX(${-1150*q}px) rotate(${(1-i)*7-q*10}deg) scale(${1+.010*Math.max(v,0)})`)})})},
  flip(){ // cover first, then each match turns like the page of a book
-  const n=Math.min(N,6),B=1.15,D=1.12;scene('album',B+D*n+.55,d=>{head(d,TITLE);d.style.perspective='2600px';const q=[];for(let k=n;k>=0;k--)q[k]=k?page(d,k-1,CW,`${AT};transform-origin:0 50%`):count(d,CW,`${AT};transform-origin:0 50%`);return q},
+  const n=Math.min(N,6),B=1.15,D=1.12;scene('album',B+D*n+.55,d=>{head(d,TITLE);d.style.perspective='14000px';const q=[];for(let k=n;k>=0;k--)q[k]=k?page(d,k-1,860,`left:110px;top:476px;;transform-origin:0 50%`):count(d,860,`left:110px;top:476px;;transform-origin:0 50%`);return q},
   (o,t)=>o.forEach((e,k)=>{const u=eio((t-B-D*k)/.62),near=t>B+D*(k-1)-.05;e.style.display=near&&u<.999&&!(k==n&&false)||k==n&&near?'':'none';const r=k==n?0:-u*104;T(e,`rotateY(${r}deg) scale(${1+.010*Math.max(t-B-D*(k-1),0)})`);O(e,k<n?1-cl((u-.8)/.2):1)}))},
  swipe(){ // a dating-app deck: every match gets the heart and flies off to the right
   const n=Math.min(N,6),B=1.0,D=1.2;scene('album',B+D*n+.35,d=>{head(d,TITLE);const q=[];for(let k=n;k>=0;k--){const e=k?page(d,k-1,CW,`${AT}`):count(d,CW,`${AT}`);const s=el(e,'','left:270px;top:390px;width:360px;height:360px;border-radius:50%;background:#fff;box-shadow:0 16px 40px rgba(20,35,70,.35)');el(s,'',`left:0;top:0;width:360px;height:360px;text-align:center;font:230px/372px Arial;color:#d8315f`,'♥');q[k]={e,s}}return q},
@@ -53,7 +53,7 @@ const ALB={ wall(){ // the whole album falls in as a wall, then big cards land o
   (o,t)=>o.forEach((e,k)=>{const a=k?eio((t-B-D*(k-1))/.5):1,b=k<n?eio((t-B-D*k)/.5):0;e.style.display=a>0&&b<1?'':'none';const dir=[[1,0],[0,1],[-1,0],[1,0],[0,1],[-1,0],[1,0]],I=dir[k],X=dir[k+1]||[1,0];const sq=.06*Math.sin(Math.PI*cl((t-B-D*(k-1))/.5))+.06*Math.sin(Math.PI*cl((t-B-D*k)/.5));
    T(e,`translate(${I[0]*(1-a)*1080-X[0]*b*1080}px,${I[1]*(1-a)*1560-X[1]*b*1560}px) scale(${1-sq+.010*Math.max(t-B-D*(k-1),0)*(b?0:1)})`)}))},
  deal(){ // cards are dealt one by one onto a pile, each at its own angle
-  const n=Math.max(4,Math.min(N,6)),B=1.1,D=1.22;const R=[-3.2,2.6,-1.8,3.4,-2.6,1.6],X=[-20,22,-8,14,-18,6];scene('album',B+D*n+.5,d=>(head(d,TITLE),[count(d,CW,`${AT}`),...Array.from({length:n},(_,k)=>page(d,k,CW,`${AT}`))]),
+  const n=Math.max(4,Math.min(N,6)),B=1.1,D=1.22;const R=[-3.2,2.6,-1.8,3.4,-2.6,1.6],X=[-20,22,-8,14,-18,6];scene('album',B+D*n+.5,d=>(head(d,TITLE),[count(d,860,`left:110px;top:476px;`),...Array.from({length:n},(_,k)=>page(d,k,860,`left:110px;top:476px;`))]),
   (o,t)=>o.forEach((e,k)=>{const v=t-B-D*(k-1);e.style.display=k==0||v>0?'':'none';if(!k){T(e,`scale(${1+.01*Math.min(t,3)})`);return}const u=eb(v/.5),s=k%2?1:-1;O(e,cl(v/.1));const r=k==n?0:R[k-1],x=k==n?0:X[k-1];T(e,`translate(${(1-u)*s*1100+x}px,${(1-u)*380+(k%3)*10-10}px) rotate(${r+(1-u)*s*22}deg) scale(${lerp(1.12,1,eo(v/.5))+.006*Math.max(v,0)})`)}))}};
 // ---- the live app on the white phone
 const G=894/1328,PT=1170*G/390,SX=79*G,SY=232*G;            // points -> px on the phone
@@ -95,9 +95,9 @@ scene('app',END,d=>{
   const rise=(1-eo(t/.6))*1000;
   // the camera: push right in on the thing being pressed, then pull back to see what it did
   const S0=[SX,SY],foc=[];const f=(a,b,Z,px,py)=>foc.push([a,b,Z,SX+px*PT,SY+py*PT]);
-  {const s=M.search,y0=M.sy[Math.max(0,Math.min(NT-1,ci))];f(TY+.45,SE+.1,1.22,195,y0+70);const q=M.tile;f(SE+.25,DK-.08,1.75,q.x+q.width/2+40,q.y+q.height/2);f(PAN+.55,UP-.7,1.45,her[0]+her[2]/2+60,her[1]+Y/PT+her[3]/2);f(UP+.45,99,1.10,195,330)}
+  {const s=M.search,y0=M.sy[Math.max(0,Math.min(NT-1,ci))];f(TY+.45,SE+.1,1.12,195,y0+70);const q=M.tile;f(SE+.42,DK-.3,1.7,q.x+q.width/2+40,q.y+q.height/2);f(PAN+.55,UP-.7,1.45,her[0]+her[2]/2+60,her[1]+Y/PT+her[3]/2);f(UP+.45,99,1.10,195,330)}
   for(let i=0;i<3;i++)f(SW[i]-.5,SW[i]+.25,1.07,195,270);
-  let z=1+.004*t,tx=(1-z)*447,ty=0;for(const [a,b,Z,px,py] of foc){const u=eio((t-a)/.5)*(1-eio((t-b)/.45));if(u>0){const zz=lerp(z,Z,u),gx=Math.min(0+60,Math.max(447-px*zz,894*(1-zz)-60)),gy=Math.min(0,620-py*zz);tx=lerp(tx,gx,u);ty=lerp(ty,gy,u);z=zz}}
+  let z=1+.004*t,tx=(1-z)*447,ty=0;for(const [a,b,Z,px,py] of foc){const u=eio((t-a)/.75)*(1-eio((t-b)/.6));if(u>0){const zz=lerp(z,Z+(b<50?.06:.02)*Math.max(t-a,0),u),gx=Math.min(0+60,Math.max(447-px*zz,894*(1-zz)-60)),gy=Math.min(0,620-py*zz);tx=lerp(tx,gx,u);ty=lerp(ty,gy,u);z=zz}}
   T(o.ph,`translate(${tx}px,${ty+rise}px) scale(${z})`)});
 line('line1','Need inspiration?','Browse the album');line('line2','Now you’re','the matchmaker');ALB[P.style]();
 // ---- counts

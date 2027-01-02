@@ -23,12 +23,12 @@ def cap(k):
     l=f"{emo} {nm(k)} Mahjong Tiles by {maker}\n{maker} discount code MAHJMATCH saves 10%\n\n"
     o,p2=('him','his') if he else ('her','her'); N=nm(k); T=f"{a[0]}, {a[1]} and {a[2]}"; i=ORDER.index(k); c=s['cnt']
     V=[f"We’ve been playing matchmaker! {N} has {c} mat-ches in {p2} album, with rack picks for every date. First up: {T}.",
-       f"{N}’s dating pool is {c} mats deep 😉 We picked the racks, too. First up: {T}.",
-       f"{N} is all mat-ched up! There are {c} match mock-up cards in {p2} album, starting with {T}."]
+       f"{N}’s dating pool is {c} mats deep 😉 We’ve been playing matchmaker with the racks, too. First up: {T}.",
+       f"{N} is all mat-ched up! We’ve been playing matchmaker, and there are {c} match mock-up cards in {p2} album, with a rack pick for every date. First up: {T}."]
     R=[f"Retired, but never off the market 😉 If {N} lives in your collection, we’ve been playing matchmaker: {c} mats, starting with {T}.",
-       f"{N} is from the vault, and still a catch! If you own {o}, {p2} album has {c} mat-ches with rack picks for every date. First up: {T}.",
-       f"ICYMI: {N} may be retired, but {p2} dating pool is {c} mats deep. First up: {T}."]
-    l+=(R if k in RET else V)[i%3]
+       f"{N} is from the vault, and still a catch! We’ve been playing matchmaker: if you own {o}, {p2} album has {c} mat-ches with rack picks for every date. First up: {T}.",
+       f"ICYMI: {N} may be retired, but {p2} dating pool is {c} mats deep. We’ve been playing matchmaker! First up: {T}."]
+    l+='💕 '+(R if k in RET else V)[i%3]
     t=[hd(b) for b in brands(k)]; miss=[b for b in brands(k) if not hd(b)]
     l+="\n\nComment ALBUM and we’ll send you TWO links: our match albums AND Find Your Mat-ch™, where you can match your own tiles, mats and racks!\n\n"+' '.join(dict.fromkeys(x for x in t if x))+"\n#Mahjong #MahjongTiles #MahjongMat #MahjMatch #Affiliate"
     return l,miss,(p or {}).get('permalink')

@@ -1,0 +1,2 @@
+cd /home/claude/mahjmatchmaker-data
+while :; do n=0; for s in $(cd /home/claude/w/y; python3 -c "from mk import ORDER;print(*ORDER)"); do D=assets/social/album-reels-2027/$s; [ -f $D/preflight.json ] || { n=1; continue; }; [ -f /home/claude/w/y/pf/$s.txt ] && continue; (cd /home/claude/w/y; python3 -c "import cap_txt;open('/home/claude/mahjmatchmaker-data/$D/caption.txt','w').write(cap_txt.cap('$s')[0])"); python3 scripts/checks/social_preflight.py $D > /home/claude/w/y/pf/$s.txt 2>&1; done; [ $n = 0 ] && break; sleep 20; done

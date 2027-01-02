@@ -138,6 +138,336 @@
    "checkedAt": "2026-12-31T08:48:16Z",
    "fails": [],
    "note": "1:15 cut: 4-brand cards, Mine zoom, mock-up card, Brand Watch off the phone, 2027 lead-in"
+  },
+  {
+   "piece": "Album reel 1 of 33: Gemma",
+   "kind": "reel",
+   "file": "assets/social/album-reels-2027/gemma/gemma-reel.mp4",
+   "onHQ": true,
+   "result": "PASS",
+   "checkedAt": "2027-01-02T03:55:19Z",
+   "fails": [],
+   "note": "video lives on https://claude.ai/artifact/HsiPU7hApji96zEtfD7NSA#gemma (not in git); she posts it"
+  },
+  {
+   "piece": "Album reel 2 of 33: Lilac Soirée",
+   "kind": "reel",
+   "file": "assets/social/album-reels-2027/lilac-soiree/lilac-soiree-reel.mp4",
+   "onHQ": true,
+   "result": "PASS",
+   "checkedAt": "2027-01-02T03:55:19Z",
+   "fails": [],
+   "note": "video lives on https://claude.ai/artifact/HsiPU7hApji96zEtfD7NSA#lilac-soiree (not in git); she posts it"
+  },
+  {
+   "piece": "Album reel 3 of 33: Taylor",
+   "kind": "reel",
+   "file": "assets/social/album-reels-2027/taylor/taylor-reel.mp4",
+   "onHQ": true,
+   "result": "PASS",
+   "checkedAt": "2027-01-02T03:55:19Z",
+   "fails": [],
+   "note": "video lives on https://claude.ai/artifact/HsiPU7hApji96zEtfD7NSA#taylor (not in git); she posts it"
+  },
+  {
+   "piece": "Album reel 4 of 33: Dandy",
+   "kind": "reel",
+   "file": "assets/social/album-reels-2027/dandy/dandy-reel.mp4",
+   "onHQ": true,
+   "result": "PASS",
+   "checkedAt": "2027-01-02T03:55:19Z",
+   "fails": [],
+   "note": "video lives on https://claude.ai/artifact/HsiPU7hApji96zEtfD7NSA#dandy (not in git); she posts it"
+  },
+  {
+   "piece": "Album reel 5 of 33: Glitterville",
+   "kind": "reel",
+   "file": "assets/social/album-reels-2027/glitterville/glitterville-reel.mp4",
+   "onHQ": true,
+   "result": "PASS",
+   "checkedAt": "2027-01-02T03:55:19Z",
+   "fails": [],
+   "note": "video lives on https://claude.ai/artifact/HsiPU7hApji96zEtfD7NSA#glitterville (not in git); she posts it"
+  },
+  {
+   "piece": "Album reel 6 of 33: Spring Love",
+   "kind": "reel",
+   "file": "assets/social/album-reels-2027/spring-love/spring-love-reel.mp4",
+   "onHQ": true,
+   "result": "PASS",
+   "checkedAt": "2027-01-02T03:55:19Z",
+   "fails": [],
+   "note": "video lives on https://claude.ai/artifact/HsiPU7hApji96zEtfD7NSA#spring-love (not in git); she posts it"
+  },
+  {
+   "piece": "Album reel 7 of 33: Pearlescent",
+   "kind": "reel",
+   "file": "assets/social/album-reels-2027/pearlescent/pearlescent-reel.mp4",
+   "onHQ": true,
+   "result": "PASS",
+   "checkedAt": "2027-01-02T03:55:19Z",
+   "fails": [],
+   "note": "video lives on https://claude.ai/artifact/HsiPU7hApji96zEtfD7NSA#pearlescent (not in git); she posts it"
+  },
+  {
+   "piece": "Album reel 8 of 33: La Fête",
+   "kind": "reel",
+   "file": "assets/social/album-reels-2027/la-fete/la-fete-reel.mp4",
+   "onHQ": true,
+   "result": "PASS",
+   "checkedAt": "2027-01-02T03:55:19Z",
+   "fails": [],
+   "note": "video lives on https://claude.ai/artifact/HsiPU7hApji96zEtfD7NSA#la-fete (not in git); she posts it"
+  },
+  {
+   "piece": "Album reel 9 of 33: Nantucket",
+   "kind": "reel",
+   "file": "assets/social/album-reels-2027/nantucket/nantucket-reel.mp4",
+   "onHQ": true,
+   "result": "PASS",
+   "checkedAt": "2027-01-02T03:55:19Z",
+   "fails": [],
+   "note": "video lives on https://claude.ai/artifact/HsiPU7hApji96zEtfD7NSA#nantucket (not in git); she posts it"
+  },
+  {
+   "piece": "Album reel 10 of 33: Solara",
+   "kind": "reel",
+   "file": "assets/social/album-reels-2027/solara/solara-reel.mp4",
+   "onHQ": true,
+   "result": "PASS",
+   "checkedAt": "2027-01-02T03:55:19Z",
+   "fails": [],
+   "note": "video lives on https://claude.ai/artifact/HsiPU7hApji96zEtfD7NSA#solara (not in git); she posts it"
+  },
+  {
+   "piece": "Album reel 11 of 33: Sunset",
+   "kind": "reel",
+   "file": "assets/social/album-reels-2027/sunset/sunset-reel.mp4",
+   "onHQ": true,
+   "result": "PASS",
+   "checkedAt": "2027-01-02T03:55:19Z",
+   "fails": [],
+   "note": "video lives on https://claude.ai/artifact/HsiPU7hApji96zEtfD7NSA#sunset (not in git); she posts it"
+  },
+  {
+   "piece": "Album reel 12 of 33: Sierra",
+   "kind": "reel",
+   "file": "assets/social/album-reels-2027/sierra/sierra-reel.mp4",
+   "onHQ": true,
+   "result": "PASS",
+   "checkedAt": "2027-01-02T03:55:19Z",
+   "fails": [],
+   "note": "video lives on https://claude.ai/artifact/HsiPU7hApji96zEtfD7NSA#sierra (not in git); she posts it"
+  },
+  {
+   "piece": "Album reel 13 of 33: Glow Wild",
+   "kind": "reel",
+   "file": "assets/social/album-reels-2027/glow-wild/glow-wild-reel.mp4",
+   "onHQ": true,
+   "result": "PASS",
+   "checkedAt": "2027-01-02T03:55:19Z",
+   "fails": [],
+   "note": "video lives on https://claude.ai/artifact/HsiPU7hApji96zEtfD7NSA#glow-wild (not in git); she posts it"
+  },
+  {
+   "piece": "Album reel 14 of 33: Talulah",
+   "kind": "reel",
+   "file": "assets/social/album-reels-2027/talulah/talulah-reel.mp4",
+   "onHQ": true,
+   "result": "PASS",
+   "checkedAt": "2027-01-02T03:55:19Z",
+   "fails": [],
+   "note": "video lives on https://claude.ai/artifact/HsiPU7hApji96zEtfD7NSA#talulah (not in git); she posts it"
+  },
+  {
+   "piece": "Album reel 15 of 33: Smith",
+   "kind": "reel",
+   "file": "assets/social/album-reels-2027/smith/smith-reel.mp4",
+   "onHQ": true,
+   "result": "PASS",
+   "checkedAt": "2027-01-02T03:55:19Z",
+   "fails": [],
+   "note": "video lives on https://claude.ai/artifact/HsiPU7hApji96zEtfD7NSA#smith (not in git); she posts it"
+  },
+  {
+   "piece": "Album reel 16 of 33: Heritage 2.0",
+   "kind": "reel",
+   "file": "assets/social/album-reels-2027/heritage-2-0/heritage-2-0-reel.mp4",
+   "onHQ": true,
+   "result": "PASS",
+   "checkedAt": "2027-01-02T03:55:19Z",
+   "fails": [],
+   "note": "video lives on https://claude.ai/artifact/HsiPU7hApji96zEtfD7NSA#heritage-2-0 (not in git); she posts it"
+  },
+  {
+   "piece": "Album reel 17 of 33: Heritage",
+   "kind": "reel",
+   "file": "assets/social/album-reels-2027/heritage/heritage-reel.mp4",
+   "onHQ": true,
+   "result": "PASS",
+   "checkedAt": "2027-01-02T03:55:19Z",
+   "fails": [],
+   "note": "video lives on https://claude.ai/artifact/HsiPU7hApji96zEtfD7NSA#heritage (not in git); she posts it"
+  },
+  {
+   "piece": "Album reel 18 of 33: Sorbet",
+   "kind": "reel",
+   "file": "assets/social/album-reels-2027/sorbet/sorbet-reel.mp4",
+   "onHQ": true,
+   "result": "PASS",
+   "checkedAt": "2027-01-02T03:55:19Z",
+   "fails": [],
+   "note": "video lives on https://claude.ai/artifact/HsiPU7hApji96zEtfD7NSA#sorbet (not in git); she posts it"
+  },
+  {
+   "piece": "Album reel 19 of 33: Pippa",
+   "kind": "reel",
+   "file": "assets/social/album-reels-2027/pippa/pippa-reel.mp4",
+   "onHQ": true,
+   "result": "PASS",
+   "checkedAt": "2027-01-02T03:55:19Z",
+   "fails": [],
+   "note": "video lives on https://claude.ai/artifact/HsiPU7hApji96zEtfD7NSA#pippa (not in git); she posts it"
+  },
+  {
+   "piece": "Album reel 20 of 33: Limoncello",
+   "kind": "reel",
+   "file": "assets/social/album-reels-2027/limoncello/limoncello-reel.mp4",
+   "onHQ": true,
+   "result": "PASS",
+   "checkedAt": "2027-01-02T03:55:19Z",
+   "fails": [],
+   "note": "video lives on https://claude.ai/artifact/HsiPU7hApji96zEtfD7NSA#limoncello (not in git); she posts it"
+  },
+  {
+   "piece": "Album reel 21 of 33: Palm Royale",
+   "kind": "reel",
+   "file": "assets/social/album-reels-2027/palm-royale/palm-royale-reel.mp4",
+   "onHQ": true,
+   "result": "PASS",
+   "checkedAt": "2027-01-02T03:55:19Z",
+   "fails": [],
+   "note": "video lives on https://claude.ai/artifact/HsiPU7hApji96zEtfD7NSA#palm-royale (not in git); she posts it"
+  },
+  {
+   "piece": "Album reel 22 of 33: Willow",
+   "kind": "reel",
+   "file": "assets/social/album-reels-2027/willow/willow-reel.mp4",
+   "onHQ": true,
+   "result": "PASS",
+   "checkedAt": "2027-01-02T03:55:19Z",
+   "fails": [],
+   "note": "video lives on https://claude.ai/artifact/HsiPU7hApji96zEtfD7NSA#willow (not in git); she posts it"
+  },
+  {
+   "piece": "Album reel 23 of 33: Malachite",
+   "kind": "reel",
+   "file": "assets/social/album-reels-2027/malachite/malachite-reel.mp4",
+   "onHQ": true,
+   "result": "PASS",
+   "checkedAt": "2027-01-02T03:55:19Z",
+   "fails": [],
+   "note": "video lives on https://claude.ai/artifact/HsiPU7hApji96zEtfD7NSA#malachite (not in git); she posts it"
+  },
+  {
+   "piece": "Album reel 24 of 33: Jasmine",
+   "kind": "reel",
+   "file": "assets/social/album-reels-2027/jasmine/jasmine-reel.mp4",
+   "onHQ": true,
+   "result": "PASS",
+   "checkedAt": "2027-01-02T03:55:19Z",
+   "fails": [],
+   "note": "video lives on https://claude.ai/artifact/HsiPU7hApji96zEtfD7NSA#jasmine (not in git); she posts it"
+  },
+  {
+   "piece": "Album reel 25 of 33: Shangri-La",
+   "kind": "reel",
+   "file": "assets/social/album-reels-2027/shangri-la/shangri-la-reel.mp4",
+   "onHQ": true,
+   "result": "PASS",
+   "checkedAt": "2027-01-02T03:55:19Z",
+   "fails": [],
+   "note": "video lives on https://claude.ai/artifact/HsiPU7hApji96zEtfD7NSA#shangri-la (not in git); she posts it"
+  },
+  {
+   "piece": "Album reel 26 of 33: Seabreeze",
+   "kind": "reel",
+   "file": "assets/social/album-reels-2027/seabreeze/seabreeze-reel.mp4",
+   "onHQ": true,
+   "result": "PASS",
+   "checkedAt": "2027-01-02T03:55:19Z",
+   "fails": [],
+   "note": "video lives on https://claude.ai/artifact/HsiPU7hApji96zEtfD7NSA#seabreeze (not in git); she posts it"
+  },
+  {
+   "piece": "Album reel 27 of 33: Birdie",
+   "kind": "reel",
+   "file": "assets/social/album-reels-2027/birdie/birdie-reel.mp4",
+   "onHQ": true,
+   "result": "PASS",
+   "checkedAt": "2027-01-02T03:55:19Z",
+   "fails": [],
+   "note": "video lives on https://claude.ai/artifact/HsiPU7hApji96zEtfD7NSA#birdie (not in git); she posts it"
+  },
+  {
+   "piece": "Album reel 28 of 33: Gatsby",
+   "kind": "reel",
+   "file": "assets/social/album-reels-2027/gatsby/gatsby-reel.mp4",
+   "onHQ": true,
+   "result": "PASS",
+   "checkedAt": "2027-01-02T03:55:19Z",
+   "fails": [],
+   "note": "video lives on https://claude.ai/artifact/HsiPU7hApji96zEtfD7NSA#gatsby (not in git); she posts it"
+  },
+  {
+   "piece": "Album reel 29 of 33: Preppy Soirée",
+   "kind": "reel",
+   "file": "assets/social/album-reels-2027/preppy-soiree/preppy-soiree-reel.mp4",
+   "onHQ": true,
+   "result": "PASS",
+   "checkedAt": "2027-01-02T03:55:19Z",
+   "fails": [],
+   "note": "video lives on https://claude.ai/artifact/HsiPU7hApji96zEtfD7NSA#preppy-soiree (not in git); she posts it"
+  },
+  {
+   "piece": "Album reel 30 of 33: Luminaire",
+   "kind": "reel",
+   "file": "assets/social/album-reels-2027/luminaire/luminaire-reel.mp4",
+   "onHQ": true,
+   "result": "PASS",
+   "checkedAt": "2027-01-02T03:55:19Z",
+   "fails": [],
+   "note": "video lives on https://claude.ai/artifact/HsiPU7hApji96zEtfD7NSA#luminaire (not in git); she posts it"
+  },
+  {
+   "piece": "Album reel 31 of 33: Moonlight",
+   "kind": "reel",
+   "file": "assets/social/album-reels-2027/moonlight/moonlight-reel.mp4",
+   "onHQ": true,
+   "result": "PASS",
+   "checkedAt": "2027-01-02T03:55:19Z",
+   "fails": [],
+   "note": "video lives on https://claude.ai/artifact/HsiPU7hApji96zEtfD7NSA#moonlight (not in git); she posts it"
+  },
+  {
+   "piece": "Album reel 32 of 33: Lola",
+   "kind": "reel",
+   "file": "assets/social/album-reels-2027/lola/lola-reel.mp4",
+   "onHQ": true,
+   "result": "PASS",
+   "checkedAt": "2027-01-02T03:55:19Z",
+   "fails": [],
+   "note": "video lives on https://claude.ai/artifact/HsiPU7hApji96zEtfD7NSA#lola (not in git); she posts it"
+  },
+  {
+   "piece": "Album reel 33 of 33: Osler",
+   "kind": "reel",
+   "file": "assets/social/album-reels-2027/osler/osler-reel.mp4",
+   "onHQ": true,
+   "result": "PASS",
+   "checkedAt": "2027-01-02T03:55:19Z",
+   "fails": [],
+   "note": "video lives on https://claude.ai/artifact/HsiPU7hApji96zEtfD7NSA#osler (not in git); she posts it"
   }
  ]
 }
