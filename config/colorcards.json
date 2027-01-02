@@ -2417,12 +2417,16 @@
     ]
    ],
    "racks": [
+    "Miss Mahjong Blonde Tortoise & Brass",
     "Miss Mahjong Opal & Brass",
-    "Miss Mahjong Blonde Tortoise & Brass"
+    "Miss Mahjong Pistachio Scalloped",
+    "Miss Mahjong Peony Scalloped"
    ],
    "rack_imgs": {
+    "Miss Mahjong Blonde Tortoise & Brass": "assets/racks/card/miss-mahjong-blonde-tortoise--brass.png",
     "Miss Mahjong Opal & Brass": "assets/racks/card/miss-mahjong-opal--brass.png",
-    "Miss Mahjong Blonde Tortoise & Brass": "assets/racks/card/miss-mahjong-blonde-tortoise--brass.png"
+    "Miss Mahjong Pistachio Scalloped": "assets/racks/card/miss-mahjong-pistachio-scalloped.png",
+    "Miss Mahjong Peony Scalloped": "assets/racks/card/miss-mahjong-peony-scalloped.png"
    },
    "tile": "assets/tiles/album/miss-darling-tortoise.jpg",
    "tag": [
@@ -2442,8 +2446,11 @@
    "shop": "Shop Miss Darling Tortoise · Miss Mahjong",
    "shop_m": "Shop Miss Darling Tortoise · Miss Mahjong",
    "draft": "Dec 19 2026 (Main, night queue): colours read from Miss Mahjong's own listing photos (assets/launches/miss-mahjong-miss-darling-tortoise/, 5 photos); back + layer named in the brand's words ('blonde tortoise backs', 'soft blue-grey middle layer'). Face colours by sight + sampled. Top 3 = the first three of the brand's own 'Looks lovely with' list, a placeholder until the by-sight pass.",
-   "racks_note": "Dec 19 draft: Miss Mahjong tiles are large (20in racks), so both tile racks are Miss Mahjong's own: Blonde Tortoise and Brass (the back) + Cornflower Blue Scalloped (the cobalt in the faces). Her call.",
-   "title_min": 40
+   "racks_note": "Tiffany Jan 1 2027 8:46pm: 'Yes you can redo the cards with the 4 racks. And the coloring is now perfect and shows the back coordination perfectly.'",
+   "title_min": 40,
+   "straight_racks": {
+    "w": 408
+   }
   },
   "la-vie-en-mahj": {
    "name": "La Vie en Mahj",

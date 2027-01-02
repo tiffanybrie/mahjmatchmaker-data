@@ -139,13 +139,13 @@
   },
   "Miss Mahjong Jade & Brass": {
    "file": "assets/racks/card/miss-mahjong-jade--brass.png",
-   "source": "assets/racks/cutouts/miss-mahjong-jade-and-brass-1.png",
+   "source": "missmahjong.com overhead photo (jade), squared up, not recoloured, Jan 1 2027",
    "kind": "cut",
    "rack_frac": 1.0
   },
   "Miss Mahjong Brass & Tortoise": {
    "file": "assets/racks/card/miss-mahjong-brass--tortoise.png",
-   "source": "assets/racks/cutouts/miss-mahjong-brass-and-tortoise-1.png",
+   "source": "missmahjong.com overhead photo (dark tortoise & brass), squared up, not recoloured, Jan 1 2027",
    "kind": "cut",
    "rack_frac": 1.0
   },
@@ -189,7 +189,7 @@
   },
   "Miss Mahjong Blonde Tortoise & Brass": {
    "file": "assets/racks/card/miss-mahjong-blonde-tortoise--brass.png",
-   "source": "assets/racks/cutouts/miss-mahjong-blonde-tortoise-and-brass-2.png",
+   "source": "missmahjong.com overhead photo (blonde & brass), squared up, not recoloured, Jan 1 2027",
    "kind": "cut",
    "rack_frac": 1.0
   },
@@ -462,7 +462,7 @@
   },
   "Miss Mahjong Dark Tortoise": {
    "file": "assets/racks/card/miss-mahjong-dark-tortoise-classic.png",
-   "source": "missmahjong.com/products/dark-tortoise-classic-acrylic-racks (straight-on listing photo, scripts/racks/cut_missmahjong_dec28.py)",
+   "source": "missmahjong.com overhead photo (dark tortoise), squared up, not recoloured, Jan 1 2027",
    "kind": "cut",
    "rack_frac": 1.0
   },
@@ -500,6 +500,12 @@
    "file": "assets/racks/card/peace-love-mahjong-french-blue.png",
    "source": "Peace Love's own rack colour photo RackswithNewColors (cdn.shopify.com/.../0812/7230/8004), cut Jan 1 2027 by scripts/albumcard/plm_rack_recut.py, NO colour change",
    "kind": "flat",
+   "rack_frac": 1.0
+  },
+  "Miss Mahjong Blonde Tortoise": {
+   "file": "assets/racks/card/miss-mahjong-blonde-tortoise.png",
+   "source": "missmahjong.com overhead photo, squared up, not recoloured, Jan 1 2027",
+   "kind": "cut",
    "rack_frac": 1.0
   }
  },

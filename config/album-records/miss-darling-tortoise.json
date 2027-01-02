@@ -45,10 +45,12 @@
   "note": "Back = blonde tortoise (clipped from photo 1); middle layer soft blue-grey; faces red, cobalt blue, green, blush peach, sage grey, brown."
  },
  "racks_draft": [
+  "Miss Mahjong Blonde Tortoise & Brass",
   "Miss Mahjong Opal & Brass",
-  "Miss Mahjong Blonde Tortoise & Brass"
+  "Miss Mahjong Pistachio Scalloped",
+  "Miss Mahjong Peony Scalloped"
  ],
- "racks_note": "Dec 28 2:33pm Tiffany: cornflower is wrong here (the blue is cobalt); leaning opal, neutrals. Opal & Brass main (cool pearl), Blonde Tortoise & Brass second. Both sold out Dec 28. Peony/Pistachio = social posts only (Miss Mahjong shows them with the tiles).",
+ "racks_note": "Tiffany Jan 1 2027 8:46pm: 'Yes you can redo the cards with the 4 racks. And the coloring is now perfect and shows the back coordination perfectly.'",
  "cover": {
   "rule": "back colour / clipped back texture (Tiffany Dec 19 9:31pm)",
   "texture": "assets/covers/backs/miss-darling-blonde-tortoise.jpg",
@@ -2334,7 +2336,7 @@
   "url": "https://claude.ai/artifact/UYncotDUy1b4F6q7sPEzFY",
   "slug": "df16e9d4-b780-40a5-8241-edafe6e0a777",
   "sent": "2026-12-20T01:13-05:00",
-  "round": 5,
+  "round": 6,
   "version": "1798852335-2a37",
   "round2_sent": "2026-12-28T14:06-05:00",
   "round1_done": "2026-12-27T23:15-05:00",
@@ -2350,7 +2352,9 @@
   "round4": "59 cards: cover like Jade/Malachite, faces recut, 5 rack swaps, her order",
   "round5_sent": "2027-01-01T19:05:00-05:00",
   "round5b_sent": "2027-01-01T20:12:00-05:00",
-  "round5b": "split tile photo on all 61 cards; order and racks unchanged"
+  "round5b": "split tile photo on all 61 cards; order and racks unchanged",
+  "round6": "four straight racks on all 61 cards (her 8:46pm yes)",
+  "round6_sent": "2027-01-01T20:52:00-05:00"
  },
  "hq_albums": {
   "at": "2027-01-02T00:04:59Z",
@@ -2732,13 +2736,10 @@
    "round": 4,
    "applied_at": "2027-01-01T18:58:33-05:00",
    "changes": [
-    "New tile photo on every card: 15 faces with the tortoise backs in rows below, same style as Cameo Blue. Your order and racks are untouched.",
-    "Order is yours. Two cards are new from your Left out picks: Rattan and Vegan Leather – Metallic. They're at the end for you to place.",
-    "Every rack change you asked for is in: PLM dark green on Christmas Tree Gingham, cane on Hamptons Hydrangea, gold metallic on Bees & Bows, retro mustard on Novella, PLM oak on Brown Vegan Leather, Cognac and Strawberry Thief, PLM white on Refined Blue and Plaid Desert, almond on The Gamekeeper, wine on Bow Tied, opal scalloped on Lasso, Tudor on Toile de los Muertos, PLM red on Pretty in Pink, and magenta on Phoenix.",
-    "The Lodge now has Mahjong Register's Admiral Navy.",
-    "Christmas Tree Gingham: the folded black corner is gone.",
-    "Powder Blue Garden Party: the Cornflower Blue rack now shows straight on, like the yellow one. The Peach Sorbet rack got the same fix.",
-    "Boho Western Cowgirl: yes, mauve is the closest pink. Mahj Mood's Mauve is brighter than this border. Mahj Mood's Greige matches the cream center, so it replaced the walnut. I'm checking Mahj Mood racks on every album now."
+    "Four straight Miss Mahjong racks on all 61 cards: Blonde Tortoise & Brass, Opal & Brass, Pistachio and Peony.",
+    "The blonde rack is cut from Miss Mahjong's new overhead photo, with no recoloring, so it matches the tile backs.",
+    "Two cards got new mat racks so none repeats the four: China Cabinet has Peace Love Dark Green and Bird & Bamboo French Blue, and Lattice has Peace Love Light Pink with the Cornflower Blue.",
+    "Your order and every other mat rack are unchanged."
    ],
    "anything": "",
    "done": true,

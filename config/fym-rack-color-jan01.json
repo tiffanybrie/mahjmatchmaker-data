@@ -64,11 +64,10 @@
    "cdn": "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@30a4b67aa9c4cd40917aa5d6ef55d42b9784b2e4/builder/fym_fix_jan01/racks/"
   },
   "missmahjong.com/dark-tortoise-and-brass-acrylic-racks": {
-   "im": "rk98cleanmissmahjongbrasstortoise",
+   "im": "rk98mmstraightdarktortoiseandbrass",
    "picture_only": true,
-   "sm": "cleanmissmahjongbrasstortoise-sm.webp",
-   "hd": "cleanmissmahjongbrasstortoise-hd.webp",
-   "cdn": "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@30a4b67aa9c4cd40917aa5d6ef55d42b9784b2e4/builder/fym_fix_jan01/racks/"
+   "sm": "mmstraightdarktortoiseandbrass-sm.webp",
+   "hd": "mmstraightdarktortoiseandbrass-hd.webp"
   },
   "tigredetartan.com/rich-raisin-beech-wood-straight-mahjong-racks-with-pushers-custom-storage-bag": {
    "im": "rk98cleantigredetartanrichraisin",
@@ -85,11 +84,10 @@
    "cdn": "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@30a4b67aa9c4cd40917aa5d6ef55d42b9784b2e4/builder/fym_fix_jan01/racks/"
   },
   "missmahjong.com/blonde-tortoise-classic-acrylic-racks": {
-   "im": "rk98cleanmmblonde",
+   "im": "rk98mmstraightblondetortoiseclassic",
    "picture_only": true,
-   "sm": "cleanmmblonde-sm.webp",
-   "hd": "cleanmmblonde-hd.webp",
-   "cdn": "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@30a4b67aa9c4cd40917aa5d6ef55d42b9784b2e4/builder/fym_fix_jan01/racks/"
+   "sm": "mmstraightblondetortoiseclassic-sm.webp",
+   "hd": "mmstraightblondetortoiseclassic-hd.webp"
   },
   "sundaymahjong.com/blonde-tortoise-mahjong-rack-set": {
    "im": "rk98cleansblonde",
@@ -104,6 +102,78 @@
    "sm": "cleanstort-sm.webp",
    "hd": "cleanstort-hd.webp",
    "cdn": "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@30a4b67aa9c4cd40917aa5d6ef55d42b9784b2e4/builder/fym_fix_jan01/racks/"
+  },
+  "missmahjong.com/blonde-tortoise-and-brass-acrylic-racks": {
+   "im": "rk98mmstraightblondetortoiseandbrass",
+   "picture_only": true,
+   "sm": "mmstraightblondetortoiseandbrass-sm.webp",
+   "hd": "mmstraightblondetortoiseandbrass-hd.webp"
+  },
+  "missmahjong.com/dark-tortoise-classic-acrylic-racks": {
+   "im": "rk98mmstraightdarktortoiseclassic",
+   "picture_only": true,
+   "sm": "mmstraightdarktortoiseclassic-sm.webp",
+   "hd": "mmstraightdarktortoiseclassic-hd.webp"
+  },
+  "missmahjong.com/jade-and-brass-acrylic-racks": {
+   "im": "rk98mmstraightjadeandbrass",
+   "picture_only": true,
+   "sm": "mmstraightjadeandbrass-sm.webp",
+   "hd": "mmstraightjadeandbrass-hd.webp"
+  },
+  "missmahjong.com/opal-and-brass-acrylic-racks": {
+   "im": "rk98mmstraightopalandbrass",
+   "picture_only": true,
+   "sm": "mmstraightopalandbrass-sm.webp",
+   "hd": "mmstraightopalandbrass-hd.webp"
+  },
+  "missmahjong.com/iridescent-opal-scalloped-acrylic-racks": {
+   "im": "rk98mmstraightiridescentopalscalloped",
+   "picture_only": true,
+   "sm": "mmstraightiridescentopalscalloped-sm.webp",
+   "hd": "mmstraightiridescentopalscalloped-hd.webp"
+  },
+  "missmahjong.com/chartreuse-scalloped-acrylic-racks": {
+   "im": "rk98mmstraightchartreusescalloped",
+   "picture_only": true,
+   "sm": "mmstraightchartreusescalloped-sm.webp",
+   "hd": "mmstraightchartreusescalloped-hd.webp"
+  },
+  "missmahjong.com/pistachio-scalloped-acrylic-racks": {
+   "im": "rk98mmstraightpistachioscalloped",
+   "picture_only": true,
+   "sm": "mmstraightpistachioscalloped-sm.webp",
+   "hd": "mmstraightpistachioscalloped-hd.webp"
+  },
+  "missmahjong.com/butter-yellow-scalloped-acrylic-racks": {
+   "im": "rk98mmstraightbutteryellowscalloped",
+   "picture_only": true,
+   "sm": "mmstraightbutteryellowscalloped-sm.webp",
+   "hd": "mmstraightbutteryellowscalloped-hd.webp"
+  },
+  "missmahjong.com/peony-scalloped-acrylic-racks": {
+   "im": "rk98mmstraightpeonyscalloped",
+   "picture_only": true,
+   "sm": "mmstraightpeonyscalloped-sm.webp",
+   "hd": "mmstraightpeonyscalloped-hd.webp"
+  },
+  "missmahjong.com/bombshell-pink-scalloped-acrylic-racks": {
+   "im": "rk98mmstraightbombshellpinkscalloped",
+   "picture_only": true,
+   "sm": "mmstraightbombshellpinkscalloped-sm.webp",
+   "hd": "mmstraightbombshellpinkscalloped-hd.webp"
+  },
+  "missmahjong.com/peach-sorbet-scalloped-acrylic-racks": {
+   "im": "rk98mmstraightpeachsorbetscalloped",
+   "picture_only": true,
+   "sm": "mmstraightpeachsorbetscalloped-sm.webp",
+   "hd": "mmstraightpeachsorbetscalloped-hd.webp"
+  },
+  "missmahjong.com/cornflower-blue-scalloped-acrylic-racks": {
+   "im": "rk98mmstraightcornflowerbluescalloped",
+   "picture_only": true,
+   "sm": "mmstraightcornflowerbluescalloped-sm.webp",
+   "hd": "mmstraightcornflowerbluescalloped-hd.webp"
   }
  },
  "cdn": "https://cdn.jsdelivr.net/gh/tiffanybrie/mahjmatchmaker-data@f2ad50fa773deda3f8de13b20f12f2a4da038c54/builder/fym_fix_jan01/racks/"
