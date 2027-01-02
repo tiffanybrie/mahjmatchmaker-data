@@ -844,3 +844,6 @@ Album is FINAL (Tiffany 10:35pm): 76 match cards, her order. Tiffany has NOT yet
 - No official pair mat. Blue Diamond is "her soulmate" in the slides, never called an official pair. Leave Mahjong Row & Co. mats out of social.
 - Show as sold out in our app Jan 1: Carson Vintage, Blue Diamond, Bold Blooms, Blue Rattan. Check stock the same day.
 - Cover image, safe zones, social_preflight and reel_motion_check as always. Goes to her in the Social chat.
+
+## MAIN -> SOCIAL, Sat Jan 2 2027 12:05am ET: SUNDAY BLUES PACK + PANTONE AQUA SPLASH
+Read docs/social/SUNDAY-BLUES-SOCIAL-PACK.md (also in the Project docs). Slides and caption still wait on her yes.

@@ -1,3 +1,5 @@
+# READ FIRST (Sat Jan 2 2027, 12:05am ET): docs/social/SUNDAY-BLUES-SOCIAL-PACK.md = everything on Sunday Blues, the promotion plan, and Pantone's Color of the Year (Aqua Splash). It replaces older Sunday Blues lines below.
+
 # Social chat: start here (handoff from Main, Wed Dec 30 2026, 7:35pm ET)
 
 Tiffany split the work on Dec 30 7:27pm: "Having social and having the albums on the same thing is just really hard ... I guess we do need to do it now, the split that is."
@@ -24,7 +26,7 @@ Tiffany split the work on Dec 30 7:27pm: "Having social and having the albums on
 - Oh My Mahjong matches: two buckets (7:12pm), written in OMM-PROFILE-TEMPLATE.md.
 - Reel cover design: option A, white code pill. Covers swapped by her so far: Sadie Jane, Papaya Spritz, Juniper; Deco is hers to do Dec 31. Jade and Tortoise covers sent.
 - Colour series are themes, not strict months. "January Blues" is the name; February's has no name yet. Each series has its own intro piece that ties it together and can recap. Other launches butt in with normal content, then the series resumes. A theme ends at its holiday.
-- January Blues opens with Mod French Blue (album promised Mon Jan 4). Sunday Blues is NOT finished (fails 6 album checks) and joins later.
+- January Blues opens with Sunday Blues (finished Jan 1; Mon Jan 4 proposed), then Mod French Blue (Thu Jan 7 proposed). [Updated Jan 2 2027]
 - Valentine pinks open the week of Jan 18: Playing for Keeps first, then Charmille; ends on Valentine's Day.
 - Her idea (7:14pm): open a series with a "from the vault" round-up of existing sets in that colour, as stories saved to a highlight. Build only from approved covers; show her one frame first.
 - She will start showing her face on social; a Jan 1 face video is unlikely.
