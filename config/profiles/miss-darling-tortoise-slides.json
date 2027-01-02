@@ -1,0 +1,313 @@
+{
+ "name": "Miss Darling Tortoise",
+ "name_size": 82,
+ "brand": "Miss Mahjong",
+ "voice": "my",
+ "pages": 9,
+ "colors": {
+  "photo": "assets/social/miss-darling-tortoise-launch/tables/tiles-row.jpg",
+  "pos": "50% 50%",
+  "line": "Tortoise in the back, a whole estate sale in the front",
+  "backs": [
+   [
+    "Blonde Tortoise",
+    "url(file:///home/claude/mahjmatchmaker-data/assets/colorcards/miss-darling-tortoise/back-tortoise.jpg) center/cover"
+   ],
+   [
+    "Blue-gray layer",
+    "#c9ccd0"
+   ],
+   [
+    "White",
+    "#f6f6f7"
+   ]
+  ],
+  "faces": [
+   [
+    "Red",
+    "#b5393b",
+    "my red horse"
+   ],
+   [
+    "Cobalt",
+    "#3f66a6",
+    "my soap"
+   ],
+   [
+    "Green",
+    "#3f8a52",
+    "my green horse"
+   ],
+   [
+    "Blush",
+    "#f2b29c",
+    "my bows"
+   ],
+   [
+    "Sage Gray",
+    "#9bafb2",
+    "my pearls"
+   ],
+   [
+    "Brown",
+    "#7d5843",
+    "my bangle"
+   ]
+  ]
+ },
+ "faces": {
+  "line": "Bows, pearls, horses and cross-stitch",
+  "rings": false,
+  "say": "My dragons are horses. The red dragon is a red horse and the green dragon is a green horse. My craks are bows, and the number is in the corner.",
+  "say2": "My winds are cross-stitched letters: N, E, W, S.",
+  "grid": [
+   [
+    "assets/tiles/faces/miss-darling-tortoise/card/joker.png",
+    "My joker",
+    "has blue glasses"
+   ],
+   [
+    "assets/tiles/faces/miss-darling-tortoise/card/dragon-red-horse.png",
+    "My red dragon",
+    "is a red horse"
+   ],
+   [
+    "assets/tiles/faces/miss-darling-tortoise/card/dragon-green-horse.png",
+    "My green dragon",
+    "is a green horse"
+   ],
+   [
+    "assets/tiles/faces/miss-darling-tortoise/card/soap.png",
+    "My soap",
+    "is a blue Greek key"
+   ],
+   [
+    "assets/tiles/faces/miss-darling-tortoise/card/crak-8.png",
+    "My craks",
+    "are red + blush bows"
+   ],
+   [
+    "assets/tiles/faces/miss-darling-tortoise/card/bam-1-bird.png",
+    "My 1 bam",
+    "is a green bird"
+   ],
+   [
+    "assets/tiles/faces/miss-darling-tortoise/card/dot-7.png",
+    "My dots",
+    "are bangles"
+   ],
+   [
+    "assets/tiles/faces/miss-darling-tortoise/card/flower-tulips.png",
+    "My flowers",
+    "are red tulips"
+   ],
+   [
+    "assets/tiles/faces/miss-darling-tortoise/card/wind-west.png",
+    "My west wind",
+    "is green"
+   ],
+   [
+    "assets/tiles/faces/miss-darling-tortoise/card/wind-north.png",
+    "My north wind",
+    "is blue"
+   ]
+  ]
+ },
+ "racks_line": "All four by Miss Mahjong, same as me",
+ "racks": [
+  [
+   "Blonde Tortoise & Brass",
+   "Miss Mahjong",
+   "assets/racks/card/miss-mahjong-blonde-tortoise--brass.png",
+   "Matches my backs"
+  ],
+  [
+   "Opal & Brass",
+   "Miss Mahjong",
+   "assets/racks/card/miss-mahjong-opal--brass.png",
+   "Matches my pearls"
+  ],
+  [
+   "Pistachio Scalloped",
+   "Miss Mahjong",
+   "assets/racks/card/miss-mahjong-pistachio-scalloped.png",
+   "Matches my green horse"
+  ],
+  [
+   "Peony Scalloped",
+   "Miss Mahjong",
+   "assets/racks/card/miss-mahjong-peony-scalloped.png",
+   "Matches my bows"
+  ]
+ ],
+ "soulmate": {
+  "title": "My soulmate",
+  "mat": "China Cabinet",
+  "brand": "Miss Mahjong",
+  "img": "assets/social/miss-darling-tortoise-launch/tables/china.jpg"
+ },
+ "own": {
+  "title": "More Miss Mahjong matches",
+  "size": 64,
+  "line": "Mats by Miss Mahjong",
+  "mats": [
+   [
+    "Bow Tied",
+    "",
+    "assets/social/miss-darling-tortoise-launch/tables/bow.jpg"
+   ],
+   [
+    "Lattice",
+    "",
+    "assets/social/miss-darling-tortoise-launch/tables/lattice.jpg"
+   ],
+   [
+    "Giverny",
+    "",
+    "assets/social/miss-darling-tortoise-launch/tables/giverny.jpg"
+   ],
+   [
+    "Blackwatch Plaid",
+    "",
+    "assets/social/miss-darling-tortoise-launch/tables/black.jpg"
+   ]
+  ]
+ },
+ "field": {
+  "line": "Some of our favorites from other brands",
+  "mats": [
+   [
+    "Cottage Core",
+    "Wren Mats",
+    "assets/social/miss-darling-tortoise-launch/tables/cottage.jpg"
+   ],
+   [
+    "Sloane Floral",
+    "Mahjong Row & Co.",
+    "assets/social/miss-darling-tortoise-launch/tables/sloane.jpg"
+   ],
+   [
+    "Saint-Rémy",
+    "Fait à Main",
+    "assets/social/miss-darling-tortoise-launch/tables/remy.jpg"
+   ],
+   [
+    "Martha & Mae Vintage Quilt",
+    "Middle & Main Mahjong",
+    "assets/social/miss-darling-tortoise-launch/tables/martha.jpg"
+   ]
+  ]
+ },
+ "end": {
+  "line": "See my matches, or play matchmaker yourself",
+  "left": "61 match mock-up cards",
+  "cover": "assets/covers/drafts-dec19/miss-darling-tortoise-cover.jpg",
+  "cards": [
+   "assets/cards/miss-darling-tortoise/miss-darling-tortoise-mahjong-tiles-miss-mahjong-china-cabinet-mat.jpg",
+   "assets/cards/miss-darling-tortoise/miss-darling-tortoise-mahjong-tiles-wren-mats-cottage-core-mat.jpg"
+  ],
+  "screen": "assets/social/miss-darling-tortoise-launch/tables/app-screen.jpg",
+  "code": "Code <b style='color:#1d4584'>MAHJMATCH</b> saves at our partner brands",
+  "places": {
+   "album-page": [
+    "Browse all 61 matches <span style=\"color:#c8325f\">below</span>",
+    "Code <b style='color:#1d4584'>MAHJMATCH</b> saves at our partner brands"
+   ]
+  }
+ },
+ "profile": {
+  "photo": "assets/social/miss-darling-tortoise-launch/tables/tiles-row.jpg",
+  "pos": "50% 50%",
+  "interests": [
+   "Estate sales",
+   "Cross-stitch",
+   "Bangles",
+   "Horses",
+   "Ginger jars",
+   "Playing the field"
+  ],
+  "boxes": [
+   [
+    "Two truths and a lie",
+    "I love horses. I wear pearls. I hate bows."
+   ],
+   [
+    "Red flags",
+    "Anyone who says tortoise is a neutral. It’s a personality."
+   ],
+   [
+    "Dating philosophy",
+    "Sunglasses on. Bows tied."
+   ]
+  ]
+ },
+ "edge": "#1d4584",
+ "accents": [
+  "#b5393b",
+  "#3f66a6",
+  "#3f8a52",
+  "#f2b29c",
+  "#7d5843"
+ ],
+ "more": {
+  "n": 52,
+  "mats": [
+   "assets/albums/miss-darling-tortoise/mats/mahjong-row-co-foxhill-plaid.jpg",
+   "assets/albums/miss-darling-tortoise/mats/sweet-jojo-mahjong-boho-floral-wildflower-burgundy.jpg",
+   "assets/albums/miss-darling-tortoise/mats/mahjong-row-co-ellington-navy.jpg",
+   "assets/albums/miss-darling-tortoise/mats/wren-mats-checkers.jpg",
+   "assets/albums/miss-darling-tortoise/mats/anders-ruff-brownstone-bloom.jpg",
+   "assets/albums/miss-darling-tortoise/mats/peace-love-mahjong-plaid-plaid-desert.jpg",
+   "assets/albums/miss-darling-tortoise/mats/mahjong-row-spring-awakening-porcelain-blue.jpg",
+   "assets/albums/miss-darling-tortoise/mats/mahjong-register-hunter-green-navy.jpg",
+   "assets/albums/miss-darling-tortoise/mats/britt-mills-dabney.jpg",
+   "assets/albums/miss-darling-tortoise/mats/mahjong-row-co-mocha-bloom-light.jpg",
+   "assets/albums/miss-darling-tortoise/mats/mahj-squad-the-gamekeeper.jpg",
+   "assets/albums/miss-darling-tortoise/mats/mahjong-by-si-peony-keepsake.jpg",
+   "assets/albums/miss-darling-tortoise/mats/peace-love-mahjong-vegan-leather-cognac.jpg",
+   "assets/albums/sunday-blues/mats/charleston-brown-vegan-leather-sharp.jpg",
+   "assets/albums/miss-darling-tortoise/mats/anders-ruff-autumn-bloom.jpg",
+   "assets/albums/miss-darling-tortoise/mats/sweet-jojo-mahjong-boho-western-cowgirl.jpg",
+   "assets/albums/miss-darling-tortoise/mats/let-s-be-besties-the-country-house.jpg",
+   "assets/albums/miss-darling-tortoise/mats/oh-my-mahjong-hawthorne.jpg",
+   "assets/albums/miss-darling-tortoise/mats/anders-ruff-heirloom-harvest-plaid.jpg",
+   "assets/albums/miss-darling-tortoise/mats/etsy-wicker-frame-plaid.jpg",
+   "assets/albums/miss-darling-tortoise/mats/hutch-nook-peacock-garden.jpg",
+   "assets/albums/miss-darling-tortoise/mats/anders-ruff-hamptons-hydrangea.jpg",
+   "assets/albums/miss-darling-tortoise/mats/royal-mahjong-society-hydrangea.jpg",
+   "assets/albums/miss-darling-tortoise/mats/anders-ruff-bluebonnet-trails-boots.jpg",
+   "assets/albums/miss-darling-tortoise/mats/mahjong-by-si-the-lodge.jpg",
+   "assets/albums/miss-darling-tortoise/mats/ozark-mahjongg-winslow-1920-noir.jpg",
+   "assets/albums/miss-darling-tortoise/mats/ozark-mahjongg-winslow-1920-navy.jpg",
+   "assets/albums/miss-darling-tortoise/mats/miss-mahjong-lasso.jpg",
+   "assets/albums/miss-darling-tortoise/mats/luna-ek-studio-blossom-pavilion-waterscape.jpg",
+   "assets/albums/miss-darling-tortoise/mats/mahj-mood-secret-garden-mat.jpg",
+   "assets/albums/miss-darling-tortoise/mats/sweet-jojo-mahjong-mjti-community-phoenix.jpg",
+   "assets/albums/miss-darling-tortoise/mats/let-s-mahj-on-let-s-be-refined-refined-blue.jpg",
+   "assets/albums/miss-darling-tortoise/mats/let-s-be-besties-blue-me-away.jpg",
+   "assets/albums/miss-darling-tortoise/mats/miss-mahjong-gingham-cornflower.jpg",
+   "assets/albums/miss-darling-tortoise/mats/britt-mills-novella.jpg",
+   "assets/albums/miss-darling-tortoise/mats/piper-chase-studios-autumn-lace-wreath.jpg",
+   "assets/albums/miss-darling-tortoise/mats/britt-mills-plumage-ii.jpg",
+   "assets/albums/miss-darling-tortoise/mats/brewtifully-bees-bows.jpg",
+   "assets/albums/miss-darling-tortoise/mats/fait-main-l-t-indien-studio-print-no-1.jpg",
+   "assets/albums/miss-darling-tortoise/mats/mahjjmaven-strawberry-thief.jpg",
+   "assets/albums/miss-darling-tortoise/mats/betty-june-jeannette-kristen-sweater-weather.jpg",
+   "assets/albums/miss-darling-tortoise/mats/miss-mahjong-powder-blue-garden-party.jpg",
+   "assets/albums/miss-darling-tortoise/mats/miss-mahjong-deep-green-garden-party.jpg",
+   "assets/albums/miss-darling-tortoise/mats/miss-mahjong-toile-de-los-muertos.jpg",
+   "assets/albums/miss-darling-tortoise/mats/peace-love-mahjong-vegan-leather-metallic.jpg",
+   "assets/albums/miss-darling-tortoise/mats/sunday-mahjong-rattan.jpg",
+   "assets/albums/miss-darling-tortoise/mats/amazon-christmas-tree-gingham.jpg",
+   "assets/albums/leftout/miss-darling-tortoise/soir-e-all-day-pretty-in-pink.jpg",
+   "assets/albums/miss-darling-tortoise/mats/piper-chase-studios-christmas-tree-trellis.jpg",
+   "assets/albums/miss-darling-tortoise/mats/peace-love-mahjong-nutcracker-noel-red-green.jpg",
+   "assets/albums/miss-darling-tortoise/mats/let-s-be-besties-christmas-tradition.jpg",
+   "assets/albums/miss-darling-tortoise/mats/mahjong-register-holly-jolly.jpg"
+  ],
+  "inorder": true,
+  "cols": 7,
+  "rows": 7,
+  "lead": "See my match album for all 61"
+ }
+}
