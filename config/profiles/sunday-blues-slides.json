@@ -3,9 +3,9 @@
  "brand": "Sunday Mahjong",
  "pages": 8,
  "colors": {
-  "photo": "assets/albums/sunday-blues/page/sunday-blues-tiles-4.jpg",
-  "pos": "50% 30%",
-  "line": "Navy on the outside, ivory and gold on the inside",
+  "photo": "assets/social/sunday-blues-launch/pile/sunday-blues-tiles-wide.jpg",
+  "pos": "50% 50%",
+  "line": "Navy outside. Every shade of blue inside.",
   "backs": [
    [
     "Navy",
@@ -22,61 +22,96 @@
   ],
   "faces": [
    [
-    "Steel blue",
-    "#597994"
+    "Midnight",
+    "#2b3347",
+    "her dragon"
    ],
    [
-    "Cornflower",
-    "#7199b2"
+    "Denim",
+    "#416e98",
+    "crane wings"
    ],
    [
-    "Dusty teal",
-    "#769ca8"
+    "Royal",
+    "#497bb4",
+    "the 1 dot"
    ],
    [
-    "Sky aqua",
-    "#87b9c0"
+    "Steel",
+    "#7e97b0",
+    "the craks"
+   ],
+   [
+    "Sky",
+    "#8ec9de",
+    "the fans"
+   ],
+   [
+    "Aqua",
+    "#9ac6c8",
+    "the dots"
    ]
   ]
  },
  "faces": {
-  "photo": "assets/albums/sunday-blues/page/sunday-blues-tiles-1.jpg",
-  "pos": "50% 55%",
-  "line": "Drawn by artist Josh Avren in blues and gold",
-  "list": [
+  "line": "Drawn by artist Josh Avren. Even the dragons are blue.",
+  "big": [
    [
+    "assets/tiles/faces/sunday-blues/cut/dragon-red.png",
+    "The red dragon",
+    "is blue"
+   ],
+   [
+    "assets/tiles/faces/sunday-blues/cut/joker.png",
     "The joker",
     "is a turtle"
+   ]
+  ],
+  "callout": [
+   "Her dragons",
+   [
+    [
+     "R",
+     "Red dragon",
+     "Blue, with an R"
+    ],
+    [
+     "G",
+     "Green dragon",
+     "Blue too, with a G"
+    ]
+   ]
+  ],
+  "small": [
+   [
+    "assets/tiles/faces/sunday-blues/cut/bam-1.png",
+    "1 bam",
+    "a crane"
    ],
    [
-    "The 1 bam",
-    "is a crane"
+    "assets/tiles/faces/sunday-blues/cut/flower.png",
+    "Flowers",
+    "are lotuses"
    ],
    [
-    "The flower",
-    "is a lotus"
-   ],
-   [
-    "The winds",
+    "assets/tiles/faces/sunday-blues/cut/wind-north.png",
+    "Winds",
     "are all fans"
    ],
    [
-    "The red dragon",
-    "is blue, marked R"
-   ],
-   [
-    "The green dragon",
-    "is blue, marked G"
+    "assets/tiles/faces/sunday-blues/cut/dot-8.png",
+    "Dots",
+    "in two blues"
    ]
   ]
  },
- "racks_line": "Three ways to frame all that navy",
+ "racks_line": "Four ways to frame all that navy",
  "racks": [
   [
    "Cream",
    "Bird & Bamboo",
    "assets/racks/card/bird-bamboo-cream.png",
-   "Picks up her ivory faces"
+   "Picks up her ivory"
   ],
   [
    "Oak",
@@ -88,14 +123,20 @@
    "Walnut",
    "Bam Bird Boutique",
    "assets/racks/card/bam-bird-boutique-walnut.png",
-   "A deeper wood for her navy backs"
+   "A deeper wood"
+  ],
+  [
+   "Admiral Navy",
+   "Mahjong Register",
+   "assets/racks/card/mahjong-register-admiral-navy.png",
+   "Navy on navy, head to toe"
   ]
  ],
  "soulmate": {
   "title": "Her soulmate",
   "mat": "Blue Diamond",
   "brand": "Sunday Mahjong",
-  "img": "/home/claude/sbs/t/diamond.jpg"
+  "img": "/home/claude/sbs/t2/diamond.jpg"
  },
  "own": {
   "title": "More Sunday matches",
@@ -105,22 +146,22 @@
    [
     "Bold Blooms",
     "",
-    "/home/claude/sbs/t/blooms.jpg"
+    "/home/claude/sbs/t2/blooms.jpg"
    ],
    [
     "Blue Gingham",
     "",
-    "/home/claude/sbs/t/gingham.jpg"
+    "/home/claude/sbs/t2/gingham.jpg"
    ],
    [
     "Blue Rattan",
     "",
-    "/home/claude/sbs/t/rattan.jpg"
+    "/home/claude/sbs/t2/rattan.jpg"
    ],
    [
     "Golden Gingham",
     "",
-    "/home/claude/sbs/t/golden.jpg"
+    "/home/claude/sbs/t2/golden.jpg"
    ]
   ]
  },
@@ -130,22 +171,22 @@
    [
     "Carson Vintage",
     "Ozark Mahjongg",
-    "/home/claude/sbs/t/carson.jpg"
+    "/home/claude/sbs/t2/carson.jpg"
    ],
    [
     "Highland Heritage Plaid",
     "Mahjong by SI",
-    "/home/claude/sbs/t/highland.jpg"
+    "/home/claude/sbs/t2/highland.jpg"
    ],
    [
     "Deco Dragon (Indigo)",
     "Bam Bird Boutique",
-    "/home/claude/sbs/t/indigo.jpg"
+    "/home/claude/sbs/t2/indigo.jpg"
    ],
    [
     "Porcelain Blue",
     "Silk Mahjong",
-    "/home/claude/sbs/t/porcelain.jpg"
+    "/home/claude/sbs/t2/porcelain.jpg"
    ]
   ]
  },
@@ -161,8 +202,8 @@
   "code": "Code <b style='color:#1d4584'>MAHJMATCH</b> saves at our partner brands"
  },
  "profile": {
-  "photo": "assets/albums/sunday-blues/page/sunday-blues-tiles-3.jpg",
-  "pos": "50% 70%",
+  "photo": "assets/social/sunday-blues-launch/pile/sunday-blues-tiles-wide.jpg",
+  "pos": "50% 50%",
   "interests": [
    "Monochromatic wardrobes",
    "Breaking traditions",
@@ -183,5 +224,13 @@
     "Why settle for one shade when you can have them all?"
    ]
   ]
- }
+ },
+ "edge": "#1d4584",
+ "accents": [
+  "#1f3a6b",
+  "#416e98",
+  "#497bb4",
+  "#5fa9c9",
+  "#b38749"
+ ]
 }

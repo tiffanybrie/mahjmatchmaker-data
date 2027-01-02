@@ -642,43 +642,45 @@
    ],
    "faces": [
     [
-     "NAVY",
-     "#2b4158"
+     "MIDNIGHT",
+     "#2b3347"
     ],
     [
-     "STEEL BLUE",
-     "#597994"
+     "DENIM",
+     "#416e98"
     ],
     [
-     "CORNFLOWER",
-     "#7199b2"
+     "ROYAL",
+     "#497bb4"
     ],
     [
-     "DUSTY TEAL",
-     "#769ca8"
+     "STEEL",
+     "#7e97b0"
     ],
     [
-     "SKY AQUA",
-     "#87b9c0"
+     "SKY",
+     "#8ec9de"
+    ],
+    [
+     "AQUA",
+     "#9ac6c8"
     ],
     [
      "GOLD",
      "#b38749"
-    ],
-    [
-     "HONEY GOLD",
-     "#d7ac65"
     ]
    ],
    "racks": [
     "Bird & Bamboo Cream",
-    "Peace Love Mahjong Oak"
+    "Peace Love Mahjong Oak",
+    "Bam Bird Boutique Walnut",
+    "Mahjong Register Admiral Navy"
    ],
    "brand": "Sunday Mahjong",
-   "tile": "assets/tiles/album/sunday-blues.png",
+   "tile": "assets/social/sunday-blues-launch/pile/sunday-blues-tiles-round.jpg",
    "tag": [
-    "Ivory faces framed in gold,",
-    "with navy, cornflower & sky aqua"
+    "Every shade of blue,",
+    "framed in gold"
    ],
    "mats": [
     "Carson Vintage",
@@ -693,18 +695,21 @@
    "rack_imgs": {
     "Peace Love Mahjong Oak": "assets/racks/card/peace-love-mahjong-oak.png",
     "Bird & Bamboo Cream": "assets/racks/card/bird-bamboo-cream.png",
-    "Bam Bird Boutique Walnut": "assets/racks/card/bam-bird-boutique-walnut.png"
+    "Bam Bird Boutique Walnut": "assets/racks/card/bam-bird-boutique-walnut.png",
+    "Mahjong Register Admiral Navy": "assets/racks/card/mahjong-register-admiral-navy.png"
    },
    "shop": "Shop Sunday Blues · Sunday Mahjong",
    "shop_m": "Shop Sunday Blues · Sunday Mahjong",
-   "racks_source": "Tiffany Jan 1 2027 4:02pm: Oak + Bird & Bamboo Cream are a yes; Walnut kept on the profile from the card she had",
+   "racks_source": "Tiffany Jan 1 2027: Oak + Cream yes (4:02pm), Walnut kept, Navy added (11:17pm: four racks)",
    "mats_source": "first three of her final order (round 3 Done, Jan 1 2027 7:12pm)",
    "_oct29": "Colour card BEFORE the swipe (doc 86b), built Oct 29 after the book went out without one. Colours measured from the canonical album pile (saturated-ink medians by hue family) and checked by eye.",
    "profile_racks": [
     "Peace Love Mahjong Oak",
     "Bird & Bamboo Cream",
-    "Bam Bird Boutique Walnut"
-   ]
+    "Bam Bird Boutique Walnut",
+    "Mahjong Register Admiral Navy"
+   ],
+   "_colors_source": "Jan 1 2027 11:17pm Tiffany: blues were too close together and missed the bright wing blue; remeasured from the cut-out faces"
   },
   "plum-panda": {
    "name": "Plum Panda",
