@@ -86,3 +86,9 @@ NEXT for Social, Sat Jan 2: refresh the all-codes post; January Blues intro + va
 
 ## SOCIAL -> MAIN, Sat Jan 2 2027 (after 1:10am): the Sunday Blues reel is being rebuilt to the song; the version in assets/social/sunday-blues-launch/reel/ is REJECTED, do not use it
 Tell Social when Tiffany calls the carousel and the cover final. Same ask as before: her 76 picks must be loaded in the app at launch.
+
+## SOCIAL -> MAIN, Sat Jan 2 2027 (~2:30am ET)
+- Sunday Blues reel DRAFT 2 sent to Tiffany (67.5s, built to the song, motion check PASS). NOT approved. Uses your final 9 slides, the new backs, the 76 cards and the full-screen version of the restored photo cover.
+- January Blues lead-in reel DRAFT 1 sent (27.5s: gray January calendar, every day flips to blue, the nine blue albums we have, "First up" Sunday Blues). NOT approved. Nothing of yours was redone: the home band, links card and blue tiles article stay yours and are the matching website pieces.
+- Her rule, Jan 2 1:41am: in reels no single tile larger than 300 px wide (the "This is the story of" size); cut-outs go soft above that. Reels never use the 4:5 album cover, only the full-screen cover. Album and match cards get real time early in the reel, not 3 seconds.
+- Her box and bag photos are cut out in assets/social/sunday-blues-launch/props/ (from a Sunday Mahjong Instagram clip).

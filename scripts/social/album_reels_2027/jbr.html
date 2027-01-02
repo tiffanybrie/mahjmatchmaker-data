@@ -1,0 +1,58 @@
+<!doctype html><meta charset=utf8><style>
+@font-face{font-family:C;src:url(a/cap.ttf)}@font-face{font-family:F;src:url(a/pf.ttf)}
+*{box-sizing:border-box}body{margin:0;width:1080px;height:1920px;overflow:hidden;position:relative;background:#fff}
+.s{position:absolute;inset:0;overflow:hidden;display:none;background:#fff}.s img,.s div{position:absolute}
+.h{left:0;width:1080px;text-align:center;font-family:C;color:#1d4584;white-space:nowrap}
+.card{background:#fff;border-radius:34px;box-shadow:0 18px 50px rgba(20,35,70,.30)}
+.y{font-family:F;color:#d6608c}
+</style><body><script>
+const P=__SPEC__,A=P.acc,K=P.k,NAVY='#1d4584',RED='#d6608c';
+const W=['#e5534b','#f28a6a','#f5a03d','#f4cd4b','#b9cf5c','#57b06f','#2fb0a2','#5fb4e6','#2f6fc4','#7f6bcb','#c67cc4','#f56c8c'];
+const cl=x=>Math.min(Math.max(x,0),1),eo=x=>1-Math.pow(1-cl(x),3),eio=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2},eb=x=>{x=cl(x);const c=1.4;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)},lerp=(a,b,u)=>a+(b-a)*u;
+const el=(p,cls,css,html)=>{const e=document.createElement('div');if(cls)e.className=cls;e.style.cssText=css;if(html!=null)e.innerHTML=html;p.appendChild(e);return e};
+const img=(p,src,css,cls)=>{const e=document.createElement('img');e.src=src;if(cls)e.className=cls;e.style.cssText=css;p.appendChild(e);return e};
+const T=(e,t)=>e.style.transform=t,O=(e,o)=>e.style.opacity=o;
+const cd=i=>`c/${K}-${i}.jpg`,ap=n=>`app/${K}/${n}.png`,nn=i=>String(i+1).padStart(2,'0');
+const B=14/30;const S=[];const scene=(name,len,build,anim)=>{const d=document.createElement('div');d.className='s';document.body.appendChild(d);S.push({name,len,d,anim,st:build(d)})};
+
+// text that always fits: shrink only when the line is wider than the room it has
+const fitw=(e,max)=>{const r=document.createElement('canvas').getContext('2d');let z=parseFloat(e.style.fontSize);e.dataset.fit=max;return e};
+const ribbon=(p,y,w=700)=>el(p,'',`left:${540-w/2}px;top:${y}px;width:${w}px;height:12px;border-radius:6px;background:linear-gradient(90deg,${W.map((c,i)=>`${c} ${i/12*100}% ${(i+1)/12*100}%`).join(',')})`);
+const N=P.n6,TITLE=`<span style="color:${A}">${P.cnt}</span> ${P.name} mat matches`;
+// one album match card, big: the live card on a white mount
+const CW=900,CX=90,CY=470;const page=(p,j,w,css)=>{const k=w/900;const e=el(p,'card',`width:${w}px;height:${1125*k}px;${css}`);img(e,cd(j%N),`left:${12*k}px;top:${12*k}px;width:${876*k}px;height:${1101*k}px;border-radius:${24*k}px;object-fit:cover`);return e};
+const count=(p,w,css)=>{const k=w/900;const e=el(p,'card',`width:${w}px;height:${1125*k}px;${css}`);img(e,`c/${K}-cover.jpg`,`left:${12*k}px;top:${12*k}px;width:${876*k}px;height:${1101*k}px;border-radius:${24*k}px;object-fit:cover`);return e};
+const head=(d,html)=>{el(d,'','left:0;top:0;width:1080px;height:456px;background:linear-gradient(#fff 94%,rgba(255,255,255,0));z-index:40');const h=fitw(el(d,'h','top:330px;font-size:76px;line-height:86px;z-index:41',html),930);ribbon(d,426,560).style.zIndex=41;return h};
+const AT=`left:${CX}px;top:${CY}px;`;
+// ---------- SUNDAY BLUES, led by the song. All times are song seconds. BT = one beat at 128 a minute; DROP = the beat drop
+const BT=.46875,DROP=36.53,at=n=>DROP+n*BT;
+const C={mid:'#2b3347',den:'#416e98',roy:'#497bb4',bri:'#72b3d4',sky:'#8ec9de',aqu:'#9ac6c8',ste:'#7e97b0',gry:'#869098',nav:'#283445'};
+const TT=(d,t,top,size,col,max=930)=>fitw(el(d,'h',`top:${top}px;font-size:${size}px;line-height:${size*1.14}px;color:${col}`,t),max);
+const tile=(d,n,w,x,y)=>{const e=el(d,'',`left:${x-w/2}px;top:${y-w*.667}px;width:${w}px;height:${w*1.3333}px;filter:drop-shadow(0 ${w*.03}px ${w*.045}px rgba(10,20,45,.45))`);img(e,`sb/${n}.png`,'left:0;top:0;width:100%');return e};
+const pop=(e,z,d=.3)=>{e.style.display=z>-1e-6?'':'none';T(e,`scale(${.55+.45*eb((z+.05)/d)})`)};
+const show=(e,b)=>e.style.display=b?'':'none';
+
+const TILE_MAX=300; // Tiffany, Jan 2 1:41am: no tile ever larger than in "This is the story of"
+const slide=(d,n,w,x,y)=>{const k=w/968;const e=el(d,'',`left:${x-w/2}px;top:${y-w*1.2645/2}px;width:${w}px;height:${w*1.2645}px;border-radius:${46*k}px;overflow:hidden;box-shadow:0 22px 60px rgba(10,20,45,.38);background:#fff`);img(e,`sb/s${n}.jpg`,`left:${-56*k}px;top:${-56*k}px;width:${1080*k}px`);return e};
+const deal=(e,z,i)=>{show(e,z>=-1e-6);T(e,`translateY(${260*(1-eo((z+.05)/.24))}px) rotate(${(i%2?2.2:-2.2)*eo(z/.3)}deg) scale(${1+.014*Math.max(z,0)})`)};
+
+const b=.674; // Mr. Blue Sky, 89 beats a minute (178 counted double)
+const DAYS=31,OFF=5,CW7=132,G7=138; // January 2027 starts on a Friday
+const SW=[C.den,C.roy,C.bri,C.sky,C.aqu,C.ste,C.mid];
+const PIC=[0,1,2,3,-1,4,5,6,-1,7,8,-1,9,10,11,-1,12,13,-1,14,15,-1,16,17,-1,18,19,-1,0,6,-1];
+const cal=d=>{const p=el(d,'card','left:45px;top:560px;width:990px;height:1010px;border-radius:40px;background:#fff');const hd=el(p,'','left:0;top:0;width:990px;height:150px;border-radius:40px 40px 0 0;background:#7d858d');el(hd,'h','width:990px;top:26px;font-size:84px;line-height:96px;color:#fff','January');const q=[];for(let i=0;i<DAYS;i++){const g=i+OFF,x=15+(g%7)*G7,y=168+Math.floor(g/7)*G7;const c=el(p,'',`left:${x}px;top:${y}px;width:${CW7}px;height:${CW7}px`);const f=el(c,'',`inset:0;border-radius:18px;background:#e4e6e9`);el(f,'h',`width:${CW7}px;top:36px;font-size:50px;line-height:60px;color:#9aa1a8`,i+1);const k=PIC[i],v=el(c,'',`inset:0;border-radius:18px;overflow:hidden;background:${SW[i%7]}`);if(k>=0)img(v,`jb/d/${k}.jpg`,'left:0;top:0;width:100%;height:100%');else el(v,'h',`width:${CW7}px;top:36px;font-size:50px;line-height:60px;color:#fff`,i+1);q.push({c,f,v,g})}return{p,hd,q}};
+scene('hook',4*b,d=>{d.style.background='#b9bec4';const k=cal(d);k.q.forEach(x=>show(x.v,false));return{...k,a:TT(d,'Got the January blues?',400,96,'#4c545c',970)}},(o,t)=>{T(o.p,`translateY(${10*Math.sin(t*2.2)}px) rotate(${-1.2+.5*t}deg)`)});
+scene('flip',7*b,d=>({d,...cal(d),a:TT(d,'So do we',370,150,'#fff')}),(o,t)=>{T(o.p,`translateY(${10*Math.sin((t+4*b)*2.2)*Math.max(0,1-t*2)}px) rotate(${(-1.2+.5*4*b)*Math.max(0,1-t*2)}deg) scale(${1+.006*t})`);const on=t>=b*.5;o.d.style.background=t<.02?'#b9bec4':C.roy;o.hd.style.background=C.nav;pop(o.a,t+.1);o.q.forEach(x=>{const z=t-.25-(x.g%7)*.11-Math.floor(x.g/7)*.2,s=z>=0,w=Math.max(.03,Math.abs(1-cl((z+.1)/.2)*2));show(x.f,!s);show(x.v,s);T(x.c,`scaleX(${w}) scale(${1+.10*Math.exp(-Math.max(z,0)*6)*(s?1:0)})`)})});
+scene('title',4*b,d=>{d.style.background=C.bri;const r=[C.nav,C.den,C.roy,C.sky,C.aqu,C.ste].map((c,i)=>el(d,'',`left:-60px;top:${1180+i*125}px;width:1200px;height:127px;background:${c}`));return{r,a:TT(d,'January Blues',600,190,'#fff',980),c:TT(d,'New year, new tile series',840,74,C.nav)}},(o,t)=>{pop(o.a,t+.1);pop(o.c,t-b);o.r.forEach((e,i)=>T(e,`translateX(${(i%2?1:-1)*1300*(1-eo((t-.12*i+.05)/.35))}px)`))});
+const V=['gatsby','osler','deco-indigo','moonlight','lola','preppy-soiree','lagoon','deco-lagoon','seabreeze'];
+scene('vault',9*b,d=>{const q=V.map(k=>{const e=el(d,'','left:0;top:0;width:1080px;height:1920px;overflow:hidden');img(e,`jb/t-${k}.jpg`,'left:0;top:0;width:1080px;height:1920px');return e});return q},(o,t)=>o.forEach((e,k)=>{const z=t-k*b;show(e,z>=-.14&&(k==o.length-1||z<b+.15));T(e,`translateX(${k?1080*(1-eio((z+.14)/.28)):0}px)`);T(e.firstChild,`scale(${1+.03*Math.max(z,0)})`)}));
+scene('first',7*b,d=>{d.style.background=C.roy;const q=['dragon-red','joker','dragon-green'].map((n,i)=>tile(d,n,290,222+i*318,1080));const a=TT(d,'First up',560,190,'#fff');const e=el(d,'','left:0;top:0;width:1080px;height:1920px;overflow:hidden');img(e,'sb/tall.jpg','left:0;top:0;width:1080px;height:1920px');return{e,q,a}},(o,t)=>{pop(o.a,t+.1);o.q.forEach((e,i)=>pop(e,t-b*(.5+i*.5)));const z=t-2.5*b;show(o.e,z>=-.14);T(o.e,`translateY(${1920*(1-eio((z+.14)/.28))}px)`);T(o.e.firstChild,`scale(${1+.02*Math.max(z,0)})`)});
+scene('end',6.6,d=>{const lg=img(d,'a/logo.png','left:200px;top:300px;width:680px');const h=img(d,'a/fym.png','left:150px;top:470px;width:780px');
+ const l=el(d,'h','top:572px;font:54px/70px F;color:#1d4584','Match tiles, mats & racks across brands');const p=el(d,'',`left:110px;top:674px;width:860px;height:126px;border-radius:70px;background:#1d4584;color:#fff;text-align:center;font:39px/124px C;white-space:nowrap`,'MAHJMATCH saves at our partner brands');const q=el(d,'',`left:160px;top:830px;width:760px;height:104px;border-radius:60px;border:5px solid ${NAVY};color:${NAVY};text-align:center;font:43px/92px C;white-space:nowrap;background:#fff`,'Comment MATCH for the link');
+ const g=el(d,'','left:0;top:996px;width:1080px;height:924px;overflow:hidden');const R=[];for(let r=0;r<7;r++){const w=el(g,'',`left:0;top:${14+r*140}px`);for(let c=0;c<21;c++){const b=el(w,'',`left:${c*208}px;width:190px;height:120px;background:#fff;border-radius:22px;box-shadow:0 4px 16px rgba(20,30,70,.13)`);img(b,`a/l-${String((r+6*(c%8))%46).padStart(2,'0')}.png`,'inset:0;margin:auto;max-width:152px;max-height:88px')}R.push(w)}return{lg,h,l,p,q,g,R}},
+ (o,t)=>{const up=(e,a)=>{const u=eo((t-a)/.5);O(e,u);T(e,`translateY(${60*(1-u)}px)`)};T(o.lg,`scale(${.86+.14*eb(t/.45)})`);up(o.h,.2);up(o.l,.5);T(o.p,`scale(${t>1.7?1+.03*Math.sin((t-1.7)*Math.PI*2):eb((t-.8)/.5)})`);O(o.q,cl((t-1.15)/.15));T(o.q,`scale(${eb((t-1.1)/.45)})`);O(o.g,cl((t-.3)/.5));o.R.forEach((q,r)=>{const w=8*208,x=(t*150*(1+.12*r))%w;T(q,`translateX(${r%2?-w+x:-x}px)`)})});
+const Q=['hook','flip','title','vault','first','end'].map(n=>S.find(s=>s.name==n));
+window.FIT=()=>document.querySelectorAll('[data-fit]').forEach(e=>{const d=e.closest('.s'),o=d.style.display;d.style.display='block';const r=document.createRange();r.selectNodeContents(e);const w=r.getBoundingClientRect().width;if(w>+e.dataset.fit)e.style.fontSize=parseFloat(e.style.fontSize)*e.dataset.fit/w+'px';d.style.display=o});
+window.TOTAL=Q.reduce((a,s)=>a+s.len,0);window.STARTS=Q.map((s,i)=>[s.name,+Q.slice(0,i).reduce((a,x)=>a+x.len,0).toFixed(3)]);
+window.render=t=>{let a=0;Q.forEach((s,i)=>{const on=t>=a-1e-6&&(t<a+s.len-1e-6||i==Q.length-1);s.d.style.display=on?'block':'none';if(on){s.anim(s.st,t-a,s.len);if(/title|first/.test(s.name))s.d.style.transform=`scale(${1+.016*(t-a)})`}a+=s.len})};
+</script>
