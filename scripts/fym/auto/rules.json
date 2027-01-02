@@ -31,7 +31,6 @@
  },
  "_big_note": "PAUSED Dec 26 2026 9:08pm ET (Tiffany: \"wherever you are in that needs to be paused and we need to have a discussion about it\"; covers Splash of Color, Mahjong by SI, Let's Be Besties): per_release is 0 for all three, so every new item from them is held. Do NOT raise it without her word. Was 50. Earlier note: per_release 50: Tiffany Nov 12 'take 50 of everything' + Nov 17 'no more than 50 new items from one brand per release, until she says otherwise' (docs/FYM-PHOTO-PROTOCOL.md). Ledger / pending-queue items go first, then newest.",
  "needs_yes": [
-  "Lemondrop Mahjong Co.",
   "Dreamframer Art",
   "The Mahjong Line"
  ],
@@ -41,6 +40,12 @@
   ],
   "Mahjong Co.": [
    "Mahjong by SI"
+  ],
+  "Spools": [
+   "Let's Be Besties"
+  ],
+  "Let's Be Besties": [
+   "Spools"
   ]
  },
  "priority": [
@@ -63,5 +68,7 @@
   "Splash of Color",
   "Mahjong Studios"
  ],
- "_search_only_about": "Mats and racks of these brands go in hidden (search only); gate [67]. Splash of Color tile sets are never added."
+ "_search_only_about": "Mats and racks of these brands go in hidden (search only); gate [67]. Splash of Color tile sets are never added.",
+ "_needs_yes_note": "Jan 1 2027: Lemondrop Mahjong Co. removed (code MahjMatch confirmed in config/code-truth.json, code page live since Dec 1, products already in the app; the Dec 17 hold predates the confirmation). The Mahjong Line + Dreamframer stay until each brand gets its email first (her Dec 28 rule).",
+ "_same_catalog_note": "Jan 1 2027: Spools and Let's Be Besties sell the same artist-collab mats (independent QA 1.25.58 found 16 Spools copies of LBB cards); a same-named listing at either store is held as already in the app."
 }

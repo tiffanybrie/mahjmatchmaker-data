@@ -113,6 +113,7 @@ def nname(s):
     s = re.sub(r'^\s*mahjong by si\b', '', s)
     s = re.sub(r'\d+(\.\d+)?\s*(\u2033|"|in\b|inch(es)?\b|\'\')', ' ', s)
     s = re.sub(r'\b(ready to ship|round|square|faux leather|large|small)\b', ' ', s)
+    s = re.sub(r'\b(ohbon studios artist|artist collab|artist)\b', ' ', s)   # Jan 1 2027: Spools titles add the artist credit; LBB titles don't
     return re.sub(r'[^a-z0-9]', '', re.sub(STOPW, '', s))
 NAMES = collections.defaultdict(dict)   # brand -> normalized name -> key (visible or hidden): renamed listings come back under a new handle
 for coll in ('mats', 'racks', 'tiles'):
@@ -141,7 +142,9 @@ def card_rows(hh, tpl, p, why_forced=None):
     dup = next((NAMES[bb].get(nname(title)) for bb in [tpl['bn']] + RULES.get('same_catalog', {}).get(tpl['bn'], []) if NAMES[bb].get(nname(title))), None)
     if f"{hh}/{p['handle'].lower()}" in DUPES: held.append('already in the app (same design, ' + DUPES[f"{hh}/{p['handle'].lower()}"][:60] + ')')
     if dup and len(nname(title)) > 3: held.append('already in the app under another listing (' + dup + ')')
-    opt = next((o for o in p.get('options') or [] if re.search(r'colou?r|design|pattern|style|print|theme', o.get('name', ''), re.I)), None)
+    # Jan 1 2027: Brewtifully labels its 2mm/3mm thickness option 'Color'; a 'colour' option whose values are all measurements is not a colour
+    opt = next((o for o in p.get('options') or [] if re.search(r'colou?r|design|pattern|style|print|theme', o.get('name', ''), re.I)
+                and not all(re.fullmatch(r'\s*[\d.]+\s*(mm|cm|in|inch|")?(\s*x\s*[\d.]+\s*(mm|cm|in|inch|")?)?\s*', str(vv), re.I) for vv in (o.get('values') or ['x']))), None)
     vimgs = {}
     if opt and len(variants) > 1:
         oi = (p['options'].index(opt) + 1)

@@ -247,7 +247,17 @@ for cid, c in CAND.items():
     name = MW.scrub(d.get('name') or re.sub(r'\s*\((pre-?order)\)\s*|\s*-\s*pre-?order', '', c['name'], flags=re.I).strip())
     # Dec 30 (QA hold 1.25.56): a long product title plus a colourway ('Round Mahjong Mat with Fringe or Pom-Poms: Everyday Designs (36") · Dear Diary Lilac')
     # showed 30 identical cut-off card titles. A mat whose name is too long for the card is named by its colourway.
-    if c['kind'] == 'mat' and not d.get('name') and ' · ' in name and len(name) > 40: name = name.rsplit(' · ', 1)[1].strip()
+    # Jan 1 2027 (QA hold 1.25.58): that rule left 8 cards named only "Blue", "Apricot", "Modern Aqua". Tidy the design name first
+    # (sizes, shipping notes, "Mahjong Mat"); keep "Design · Colour" when the tidy design is short, else the colourway as before.
+    def _tidy(t):
+        t = re.sub(r'\([^)]*\)', ' ', t); t = re.sub(r'\d+(\.\d+)?\s*["\u2033]\s*x\s*\d+(\.\d+)?\s*["\u2033]?', ' ', t)
+        t = re.sub(r'\b(larger|large)\b(\s*size)?\s*:?|\bmahjong mat\b|\b\d\s*mm( or \d\s*mm)?\b|\bsoft/smooth\b|-\s*special price.*$', ' ', t, flags=re.I)
+        return re.sub(r'\s{2,}', ' ', re.sub(r'^[\s\-\u2013\u2014:]+|[\s\-\u2013\u2014:]+$', '', t)).strip()
+    if c['kind'] == 'mat' and not d.get('name') and len(name) > 40:
+        _b, _, _v = name.rpartition(' · ') if ' · ' in name else (name, '', '')
+        _tb = _tidy(_b)
+        if _v: name = (_tb + ' · ' + _v) if 0 < len(_tb) <= 24 else _v
+        elif 0 < len(_tb) < len(name): name = _tb
     if c['kind'] == 'mat' and name in _SNO: name = _SNO[name]
     key = c['key']; im = photo(c, d.get('photo', 'a'))
     if d.get('crop'): x0, y0, x1, y1 = d['crop']; im = im.crop((int(x0 * im.width), int(y0 * im.height), int(x1 * im.width), int(y1 * im.height)))   # e.g. ONE rack out of a group shot
@@ -511,7 +521,8 @@ _seen = collections.defaultdict(list)
 for _x in D['sets']:
     if (T.get(_x.get('tile')) or {}).get('add') == ADD and not _x.get('hid'): _seen[('tiles', _x.get('maker'), _x['name'].lower()[:30])].append(_x['name'])
 for _k, _o in M.items():
-    if _o.get('add') == ADD and not _o.get('hid'): _seen[('mat', _o.get('bn'), str(_o.get('n', '')).lower()[:30])].append(_o.get('n'))
+    # Jan 1 2027 (QA 1.25.58 round 3): the swipe card shows ~17 characters of a mat title at 390 px (147 px, 16px Bitter bold), not 30
+    if _o.get('add') == ADD and not _o.get('hid'): _seen[('mat', _o.get('bn'), str(_o.get('n', '')).lower()[:17])].append(_o.get('n'))
 _dup = {k: v for k, v in _seen.items() if len(v) > 1}
 if _dup:
     sys.exit('BUILD STOP: new cards that read the same at phone width: ' + '; '.join(f"{k[1]} {k[0]}: {' | '.join(v)}" for k, v in _dup.items()))

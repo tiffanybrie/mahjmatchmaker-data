@@ -110,9 +110,14 @@ def main():
     D, ref = load_fym(fym); have = fym_index(D)
     partners = set(json.load(open(REPO + 'builder/fym_flags/nonpartner_allow.json'))['partners'])
     stores = list(json.load(open(REPO + 'config/launch-watch-seen.json')).keys()) + [s for s in EXTRA_STORES]
+    # Jan 1 2027: a store missing from BRAND took its domain as the brand ('spools.com') and was skipped as 'not a partner'
+    # (Spools, Bloomjong). Fall back to the brand the live app already files that store's products under.
+    _HB = {}
+    for _k, _o in list(D.get('mats', {}).items()) + list(D.get('tiles', {}).items()):
+        if isinstance(_o, dict) and _o.get('bn') and '/' in _k: _HB.setdefault(re.sub(r'^(www\.|shop\.)', '', _k.split('/')[0].lower()), _o['bn'])
     res = {}
     for dom in dict.fromkeys(stores):
-        brand = BRAND.get(dom, dom)
+        brand = BRAND.get(dom) or _HB.get(re.sub(r'^(www\.|shop\.)', '', dom)) or dom
         if dom in EXCLUDED: res[dom] = {'brand': brand, 'status': 'excluded: ' + EXCLUDED[dom]}; continue
         if brand not in partners: res[dom] = {'brand': brand, 'status': 'skipped: not a partner (builder/fym_flags/nonpartner_allow.json partners)'}; continue
         try: ps = products(dom)

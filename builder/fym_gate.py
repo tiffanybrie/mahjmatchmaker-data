@@ -834,7 +834,7 @@ _q79 = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '
 for _k in _c79:
     if _k in json.load(open(REPO + 'config/fym-rack-split-oct26.json'))['replace'] and str(D['racks'].get(_k, {}).get('im', '')).startswith('rk98'): continue  # v98 newer single-rack photo (gate [92])
     if str(D['racks'].get(_k, {}).get('im', '')).startswith('rk99'): continue  # v99 single horizontal re-cut (gate [97])
-    if _k in D['racks'] and not D['racks'][_k].get('hid') and not str(D['racks'][_k].get('im', '')).endswith('q95'): F.append(f"[79] {D['racks'][_k]['n']}: still shows its old rack photo (recut not applied)")
+    if _k in D['racks'] and not D['racks'][_k].get('hid') and not str(D['racks'][_k].get('im', '')).endswith('q95') and not str(D['racks'][_k].get('im', '')).startswith('rk98mmstraight'): F.append(f"[79] {D['racks'][_k]['n']}: still shows its old rack photo (recut not applied)")  # Jan 1 2027: her 8:47pm straight Miss Mahjong racks (builder/fym_fix_jan01/missmahjong_straight.py) supersede the Oct 26 recut
 for _k, _v in _q79.items():
     if _k in _v96pq79 and '/*v96 poor photo never leads*/' in _HTML0: continue  # v96 re-scored (config/fym-rack-clean-oct26.json, gate [81])
     if _k in D['racks'] and D['racks'][_k].get('pq') != _v['pq']: F.append(f"[79] {D['racks'][_k]['n']}: photo score {D['racks'][_k].get('pq')} != by-eye {_v['pq']}")
@@ -1884,6 +1884,14 @@ try:
     sys.path.insert(0, REPO + 'builder/fym_fix_nov06')
     import autoapply_links as _AA159
     _p159 = _AA159.plain_partner_links(D)
+    # Jan 1 2027: products where MAHJMATCH does not apply (config/code-exclusions.json, her 7:53pm note on Miss Mahjong starter sets)
+    # carry the affiliate ref on purpose; they are not plain-link misses.
+    _cx159 = json.load(open(REPO + 'config/code-exclusions.json')).get('hosts', {}) if os.path.exists(REPO + 'config/code-exclusions.json') else {}
+    def _ex159(u):
+        from urllib.parse import urlsplit as _us
+        _h = _us(u or '').netloc.lower().replace('www.', '', 1)
+        return any(r_.get('match', '\x00') in (u or '') and (not r_.get('ref') or r_['ref'] in (u or '')) for r_ in _cx159.get(_h, []))
+    _p159 = [r_ for r_ in _p159 if not _ex159(r_[4])]
     if _p159:
         _by159 = {}
         for _g159, _k159, _n159, _b159, _u159 in _p159: _by159[_b159] = _by159.get(_b159, 0) + 1

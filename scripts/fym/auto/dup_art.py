@@ -51,7 +51,8 @@ for k, (n, dh, c, hh, sf) in NEW.items():
     for k2, (n2, dh2, c2, hh2, sf2) in OLD.items():
         b = int((dh != dh2).sum()); cd = float(np.abs(c - c2).mean())
         hd = float(np.abs(hh - hh2).sum()) if min(sf, sf2) > 0.03 else 0.0   # near-grey mats: hue means nothing
-        if b <= 14 and cd < 12 and hd < 0.9 and (best is None or cd < best[1]): best = (b, cd, n2, k2)
+        # Jan 1 2027 (QA 1.25.58): Purple Peacock Circle was hash 1 / colour 1.1 and still escaped on hue; near-identical pixels are a twin
+        if ((b <= 14 and cd < 12 and hd < 0.9) or (b <= 2 and cd <= 3)) and (best is None or cd < best[1]): best = (b, cd, n2, k2)
         elif cd < 18: near.append((round(cd, 1), b, n, n2))
     if best: twins.append((k, n) + best)
 print(f'DUPART: {len(NEW)} added mats compared with {len(OLD)} app mats; twins {len(twins)}; near misses {len(near)}')
