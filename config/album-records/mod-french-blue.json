@@ -92,10 +92,6 @@
   ],
   "picks": [
    {
-    "key": "joker-smiley",
-    "why": "The face people will know the set by."
-   },
-   {
     "key": "joker-mushroom",
     "why": "Red, lemon and caramel on the blue."
    },
@@ -110,8 +106,42 @@
    {
     "key": "dot-5",
     "why": "Pink, green, caramel and lemon on one tile."
+   },
+   {
+    "key": "joker-smiley",
+    "why": "The face people will know the set by."
+   },
+   {
+    "key": "joker-record",
+    "why": "Your pick."
+   },
+   {
+    "key": "joker-checkered-heart",
+    "why": "Your pick."
+   },
+   {
+    "key": "joker-sunglasses",
+    "why": "Your pick."
+   },
+   {
+    "key": "flower-lemon-daisy",
+    "why": "Your pick."
    }
-  ]
+  ],
+  "her": {
+   "round": 2,
+   "keys": [
+    "joker-mushroom",
+    "dragon-green-martini",
+    "flower-red",
+    "dot-5",
+    "joker-smiley",
+    "joker-record",
+    "joker-checkered-heart",
+    "joker-sunglasses",
+    "flower-lemon-daisy"
+   ]
+  }
  },
  "fym_top_checked": "2026-12-28 PASS: first 60 all in the album or left out with a reason (live app 1.25.49)",
  "pool": {
@@ -1544,6 +1574,156 @@
      "wren-mats-butterfly": "remove"
     }
    }
+  },
+  {
+   "round": 2,
+   "applied_at": "2027-01-02T01:34:05-05:00",
+   "changes": [
+    "Your order is in, top to bottom. Your 26 removals are gone.",
+    "One new card: Somebody to Love, the one you put back. It sits last: drag it where you want it, then tap Done.",
+    "Your 9 faces are saved.",
+    "Color card: top three are now Mod Squad, Peace, Love + Mod and Primary Florals."
+   ],
+   "anything": "",
+   "done": true,
+   "answers": {
+    "adds": [],
+    "anything": "",
+    "cover": 0,
+    "done": true,
+    "faces": [
+     "joker-mushroom",
+     "dragon-green-martini",
+     "flower-red",
+     "dot-5",
+     "joker-smiley",
+     "joker-record",
+     "joker-checkered-heart",
+     "joker-sunglasses",
+     "flower-lemon-daisy"
+    ],
+    "finds": {},
+    "notes": {},
+    "order": {
+     "hol": [],
+     "main": [
+      "peace-love-mahjong-mod-squad",
+      "brewtifully-peace-love-mod",
+      "lets-be-besties-primary-florals",
+      "peace-love-mahjong-chartreuse-cherries",
+      "lets-be-besties-seasons-mid-century",
+      "lets-be-besties-fruit-stripe",
+      "peace-love-mahjong-border-red",
+      "peace-love-mahjong-cherry-bloom",
+      "lets-be-besties-mod-daisies",
+      "fait-main-automne-proven-al",
+      "sunday-mahjong-blue-diamond",
+      "sunday-mahjong-retro-plaid",
+      "peace-love-mahjong-gingham-red",
+      "mahj-and-moon-retro-waves",
+      "peace-love-mahjong-stripes-blue-and-green",
+      "peace-love-mahjong-border-french-blue",
+      "mahjong-by-si-petal-party",
+      "my-fair-mahjong-color-wave-blue-center-green-scallop",
+      "peace-love-mahjong-french-blue-cherries",
+      "maison-mahj-the-flower-market",
+      "etsy-retro-geometric",
+      "peace-love-mahjong-gingham-blue-bird",
+      "lets-be-besties-mid-century-floral",
+      "sunday-mahjong-golden-gingham",
+      "my-fair-mahjong-prism-blue",
+      "bam-bird-boutique-bandana-blue-pink-accents",
+      "lets-be-besties-mod-flowers",
+      "bam-bird-boutique-mcm-geo-bloom-blue",
+      "amahj-on-the-water",
+      "sunday-mahjong-blue-rattan",
+      "bam-bird-boutique-mcm-mod-geo-blue-orange",
+      "etsy-retro-floral",
+      "peace-love-mahjong-whimsy-plaid-seaside-spritz",
+      "peace-love-mahjong-border-mango",
+      "lets-be-besties-kates-gala",
+      "sunday-mahjong-bold-blooms",
+      "peace-love-mahjong-border-lemon",
+      "bam-bird-boutique-east-meets-west-sky-blue",
+      "wren-mats-coral-stripe",
+      "lets-be-besties-rainbow-sun",
+      "sunday-mahjong-green-gingham",
+      "wren-mats-blue-stripe",
+      "sunday-mahjong-gaylord",
+      "sweet-jojo-mahjong-blue-abstract-floral-print",
+      "mahjong-by-si-red-white-and-bloom",
+      "my-fair-mahjong-waters-edge",
+      "yolo-mahjong-rainbow-retro-pop-art",
+      "yolo-mahjong-scalloped-blue-and-green",
+      "sunday-mahjong-vegan-leather-forrest",
+      "sunday-mahjong-sunday",
+      "sunday-mahjong-rattan",
+      "bam-bird-boutique-mcm-geo-bloom-green",
+      "bam-bird-boutique-mcm-mod-geo-blue-pink",
+      "sunday-mahjong-blue-gingham",
+      "sunday-mahjong-spring-blooms",
+      "sunday-mahjong-vegan-leather-ruby",
+      "sunday-mahjong-plum-panda",
+      "lets-be-besties-groovy-vibes",
+      "lets-be-besties-retro-palm-burst",
+      "yolo-mahjong-martini",
+      "lets-be-besties-martini-shaken",
+      "sweet-jojo-mahjong-blue-abstract",
+      "lets-be-besties-stay-groovy",
+      "peace-love-mahjong-hot-tips-vintage-blooms",
+      "mahjong-by-si-daisy-dance",
+      "brewtifully-mid-mod-red-and-blue",
+      "etsy-disco-daisy-daydream",
+      "etsy-groovy-wave",
+      "etsy-flower-power",
+      "etsy-retro-starburst",
+      "etsy-mod-tiles",
+      "etsy-mid-century-arches",
+      "fait-main-le-drip",
+      "betty-june-and-jeannette-on-holiday",
+      "mahj-and-moon-green-retro",
+      "betty-june-and-jeannette-day-dreamer",
+      "betty-june-and-jeannette-kristen",
+      "tala-mahj-cabana-french-blue"
+     ]
+    },
+    "ordering_off": false,
+    "putin": [
+     "lo-lets-be-besties-somebody-to-love"
+    ],
+    "round": 2,
+    "set": "mod-french-blue",
+    "social": {},
+    "updated": "2027-01-02T06:24:32.710Z",
+    "v": {
+     "bam-bird-boutique-mcm-geo-bloom-green": "remove",
+     "bam-bird-boutique-mcm-mod-geo-blue-pink": "remove",
+     "betty-june-and-jeannette-day-dreamer": "remove",
+     "betty-june-and-jeannette-kristen": "remove",
+     "betty-june-and-jeannette-on-holiday": "remove",
+     "brewtifully-mid-mod-red-and-blue": "remove",
+     "etsy-disco-daisy-daydream": "remove",
+     "etsy-flower-power": "remove",
+     "etsy-groovy-wave": "remove",
+     "etsy-mid-century-arches": "remove",
+     "etsy-mod-tiles": "remove",
+     "etsy-retro-starburst": "remove",
+     "fait-main-le-drip": "remove",
+     "lets-be-besties-groovy-vibes": "remove",
+     "lets-be-besties-martini-shaken": "remove",
+     "lets-be-besties-retro-palm-burst": "remove",
+     "lets-be-besties-stay-groovy": "remove",
+     "mahj-and-moon-green-retro": "remove",
+     "mahjong-by-si-daisy-dance": "remove",
+     "peace-love-mahjong-hot-tips-vintage-blooms": "remove",
+     "sunday-mahjong-blue-gingham": "remove",
+     "sunday-mahjong-spring-blooms": "remove",
+     "sunday-mahjong-vegan-leather-ruby": "remove",
+     "sweet-jojo-mahjong-blue-abstract": "remove",
+     "tala-mahj-cabana-french-blue": "remove",
+     "yolo-mahjong-martini": "remove"
+    }
+   }
   }
  ],
  "her_picks_ok": [
@@ -1552,7 +1732,8 @@
   "MOD Daisies",
   "MOD Flowers",
   "Primary Florals",
-  "Seasons Mid-Century"
+  "Seasons Mid-Century",
+  "Somebody to Love"
  ],
  "her_picks_ok_note": "Jan 1 2027: her round 1 keeps, put-back and add."
 }

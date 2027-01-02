@@ -2450,13 +2450,13 @@
    ],
    "mats": [
     "China Cabinet",
-    "Bow Tied",
-    "Blackwatch Plaid"
+    "Cottage Core",
+    "Bow Tied"
    ],
    "mat_imgs": {
     "China Cabinet": "assets/mats/gallery/miss-mahjong--china-cabinet.webp",
-    "Bow Tied": "assets/mats/gallery/miss-mahjong--bow-tied.webp",
-    "Blackwatch Plaid": "assets/mats/gallery/miss-mahjong--blackwatch-plaid.webp"
+    "Cottage Core": "assets/albums/miss-darling-tortoise/mats/wren-mats-cottage-core.jpg",
+    "Bow Tied": "assets/mats/gallery/miss-mahjong--bow-tied.webp"
    },
    "shop": "Shop Miss Darling Tortoise · Miss Mahjong",
    "shop_m": "Shop Miss Darling Tortoise · Miss Mahjong",
@@ -3611,13 +3611,13 @@
    ],
    "mats": [
     "Mod Squad",
-    "French Blue Cherries",
-    "MOD Daisies"
+    "Peace, Love + Mod",
+    "Primary Florals"
    ],
    "mat_imgs": {
     "Mod Squad": "assets/albums/mod-french-blue/mats/peace-love-mahjong-mod-squad.jpg",
-    "French Blue Cherries": "assets/albums/mod-french-blue/mats/peace-love-mahjong-french-blue-cherries.jpg",
-    "MOD Daisies": "assets/albums/mod-french-blue/mats/lets-be-besties-mod-daisies.jpg"
+    "Peace, Love + Mod": "assets/albums/mod-french-blue/mats/x4-brewtifully-peace--love---mod.jpg",
+    "Primary Florals": "assets/albums/mod-french-blue/mats/lets-be-besties-primary-florals.jpg"
    },
    "shop": "Shop Mod French Blue · Peace Love Mahjong",
    "shop_m": "Shop Mod French Blue · Peace Love Mahjong",

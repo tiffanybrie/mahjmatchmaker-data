@@ -51,6 +51,29 @@
   },
   {
    "group": "picks",
+   "name": "Bow Tied",
+   "brand": "Miss Mahjong",
+   "img": "assets/albums/miss-darling-tortoise/mats/miss-mahjong-bow-tied.jpg",
+   "why": "Taupe ground, soft gray plaid lines and brown bows: the back, the layer and the bows on the tiles in one mat. Miss Mahjong pairs it with this set.",
+   "retired": false,
+   "fym": "missmahjong.com/bow-tied-mahjong-playing-mat",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    640,
+    633
+   ],
+   "photo_note": "brand feed had no larger copy of the flat photo (first images are angled or lifestyle shots); needs a hand-picked full-size flat photo",
+   "her_note": "Hmmm, lets try b&b wine instead of tudor  xx  z a",
+   "mat_racks": [
+    "Miss Mahjong Jade & Brass",
+    "Bam Bird Boutique Walnut"
+   ],
+   "mat_racks_by": "Tiffany yes Jan 1 2027 10:19pm (true-colour Jade & Brass)"
+  },
+  {
+   "group": "picks",
    "name": "Sloane Floral",
    "brand": "Mahjong Row & Co.",
    "img": "assets/albums/miss-darling-tortoise/mats/mahjong-row-co-sloane-floral.jpg",
@@ -93,29 +116,6 @@
    ],
    "added_by": "Tiffany Dec 28 2026 2:17-2:30pm, from Find Your Mat-ch",
    "mat_racks_by": "Main Dec 28 2026, re-picked from the mat colours by eye"
-  },
-  {
-   "group": "picks",
-   "name": "Bow Tied",
-   "brand": "Miss Mahjong",
-   "img": "assets/albums/miss-darling-tortoise/mats/miss-mahjong-bow-tied.jpg",
-   "why": "Taupe ground, soft gray plaid lines and brown bows: the back, the layer and the bows on the tiles in one mat. Miss Mahjong pairs it with this set.",
-   "retired": false,
-   "fym": "missmahjong.com/bow-tied-mahjong-playing-mat",
-   "lowres": true,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    640,
-    633
-   ],
-   "photo_note": "brand feed had no larger copy of the flat photo (first images are angled or lifestyle shots); needs a hand-picked full-size flat photo",
-   "her_note": "Hmmm, lets try b&b wine instead of tudor  xx  z a",
-   "mat_racks": [
-    "Miss Mahjong Jade & Brass",
-    "Bam Bird Boutique Walnut"
-   ],
-   "mat_racks_by": "Tiffany yes Jan 1 2027 10:19pm (true-colour Jade & Brass)"
   },
   {
    "group": "picks",
@@ -1155,6 +1155,40 @@
    "mat_racks_by": "Tiffany note Jan 1 2027 6:54pm"
   },
   {
+   "group": "yours",
+   "name": "Vegan Leather – Metallic",
+   "brand": "Peace Love Mahjong",
+   "img": "assets/albums/miss-darling-tortoise/mats/peace-love-mahjong-vegan-leather-metallic.jpg",
+   "why": "Your pick from Left out (round 4). Claude had said: Close: the gold is near the blonde in the backs. Out because two plain leathers are already in.",
+   "retired": false,
+   "fym": "peacelovemahjong.com/leather-mat-with-mat-tube?v=67801473810724",
+   "lowres": false,
+   "holiday": false,
+   "her_pick": true,
+   "mat_racks": [
+    "Peace Love Mahjong Oak",
+    "Bam Bird Boutique Walnut"
+   ],
+   "mat_racks_by": "Main Jan 1 2027, by eye from the mat"
+  },
+  {
+   "group": "yours",
+   "name": "Rattan",
+   "brand": "Sunday Mahjong",
+   "img": "assets/albums/miss-darling-tortoise/mats/sunday-mahjong-rattan.jpg",
+   "why": "Your pick from Left out (round 4). Claude had said: Close: rattan and moss green suit the backs. Out because nothing in it picks up the blue-grey layer.",
+   "retired": false,
+   "fym": "sundaymahjong.com/rattan-premium-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "her_pick": true,
+   "mat_racks": [
+    "Peace Love Mahjong Acrylic Burl",
+    "Bird & Bamboo Matcha"
+   ],
+   "mat_racks_by": "Tiffany kept these on Sunday Blues"
+  },
+  {
    "group": "holiday",
    "name": "Christmas Tree Gingham",
    "brand": "Amazon",
@@ -1274,42 +1308,6 @@
     "Bird & Bamboo Magenta",
     "Peace Love Mahjong Light Pink"
    ]
-  },
-  {
-   "group": "yours",
-   "name": "Vegan Leather – Metallic",
-   "brand": "Peace Love Mahjong",
-   "img": "assets/albums/miss-darling-tortoise/mats/peace-love-mahjong-vegan-leather-metallic.jpg",
-   "why": "Your pick from Left out (round 4). Claude had said: Close: the gold is near the blonde in the backs. Out because two plain leathers are already in.",
-   "retired": false,
-   "fym": "peacelovemahjong.com/leather-mat-with-mat-tube?v=67801473810724",
-   "lowres": false,
-   "holiday": false,
-   "her_pick": true,
-   "mat_racks": [
-    "Peace Love Mahjong Oak",
-    "Bam Bird Boutique Walnut"
-   ],
-   "mat_racks_by": "Main Jan 1 2027, by eye from the mat",
-   "added_after_review": "2027-01-01"
-  },
-  {
-   "group": "yours",
-   "name": "Rattan",
-   "brand": "Sunday Mahjong",
-   "img": "assets/albums/miss-darling-tortoise/mats/sunday-mahjong-rattan.jpg",
-   "why": "Your pick from Left out (round 4). Claude had said: Close: rattan and moss green suit the backs. Out because nothing in it picks up the blue-grey layer.",
-   "retired": false,
-   "fym": "sundaymahjong.com/rattan-premium-mahjong-mat",
-   "lowres": false,
-   "holiday": false,
-   "her_pick": true,
-   "mat_racks": [
-    "Peace Love Mahjong Acrylic Burl",
-    "Bird & Bamboo Matcha"
-   ],
-   "mat_racks_by": "Tiffany kept these on Sunday Blues",
-   "added_after_review": "2027-01-01"
   }
  ]
 }

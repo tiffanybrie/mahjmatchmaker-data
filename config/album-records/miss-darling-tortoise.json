@@ -2852,11 +2852,114 @@
     "updated": "2027-01-01T23:54:31.831Z",
     "v": {}
    }
+  },
+  {
+   "round": 5,
+   "applied_at": "2027-01-02T01:33:58-05:00",
+   "changes": [
+    "Your final order is in: 55 mats, then 6 holiday mats.",
+    "Color card: top three are now China Cabinet, Cottage Core and Bow Tied."
+   ],
+   "anything": "",
+   "done": true,
+   "answers": {
+    "adds": [],
+    "anything": "",
+    "cover": 0,
+    "done": true,
+    "faces": [
+     "joker-sunglasses",
+     "soap-greek-key",
+     "dot-7",
+     "bam-5",
+     "flower-horse"
+    ],
+    "finds": {},
+    "notes": {},
+    "order": {
+     "hol": [
+      "amazon-christmas-tree-gingham",
+      "soir-e-all-day-pretty-in-pink",
+      "piper-chase-studios-christmas-tree-trellis",
+      "peace-love-mahjong-nutcracker-noel-red-and-green",
+      "lets-be-besties-christmas-tradition",
+      "mahjong-register-holly-jolly"
+     ],
+     "main": [
+      "miss-mahjong-china-cabinet",
+      "wren-mats-cottage-core",
+      "miss-mahjong-bow-tied",
+      "mahjong-row-and-co-sloane-floral",
+      "fait-main-saint-r-my",
+      "middle-and-main-mahjong-martha-and-mae-vintage-quilt",
+      "mahjong-row-and-co-foxhill-plaid",
+      "sweet-jojo-mahjong-boho-floral-wildflower-burgundy-red-and-orange",
+      "mahjong-row-and-co-ellington-navy",
+      "wren-mats-checkers",
+      "anders-ruff-brownstone-bloom",
+      "miss-mahjong-lattice",
+      "peace-love-mahjong-plaid-plaid-desert",
+      "mahjong-row-and-co-spring-awakening-porcelain-blue",
+      "mahjong-register-hunter-green-and-navy",
+      "britt-mills-dabney",
+      "miss-mahjong-giverny",
+      "mahjong-row-and-co-mocha-bloom-light",
+      "miss-mahjong-blackwatch-plaid",
+      "mahj-squad-the-gamekeeper",
+      "mahjong-by-si-peony-keepsake",
+      "peace-love-mahjong-vegan-leather-cognac",
+      "charleston-mahjong-club-brown-vegan-leather",
+      "anders-ruff-autumn-bloom",
+      "sweet-jojo-mahjong-boho-western-cowgirl",
+      "lets-be-besties-the-country-house",
+      "oh-my-mahjong-hawthorne",
+      "anders-ruff-heirloom-harvest-plaid",
+      "etsy-wicker-frame-plaid",
+      "hutch-and-nook-peacock-garden",
+      "anders-ruff-hamptons-hydrangea",
+      "royal-mahjong-society-hydrangea",
+      "anders-ruff-bluebonnet-trails",
+      "mahjong-by-si-the-lodge",
+      "ozark-mahjongg-winslow-1920-noir",
+      "ozark-mahjongg-winslow-1920-navy",
+      "miss-mahjong-lasso",
+      "luna-ek-studio-blossom-pavilion-waterscape",
+      "mahj-mood-secret-garden-mat",
+      "sweet-jojo-mahjong-phoenix",
+      "lets-mahj-on-lets-be-refined-refined-blue",
+      "lets-be-besties-blue-me-away",
+      "miss-mahjong-gingham-cornflower",
+      "britt-mills-novella",
+      "piper-chase-studios-autumn-lace-wreath",
+      "britt-mills-plumage-ii",
+      "brewtifully-bees-and-bows",
+      "fait-main-l-t-indien-studio-print-no-1",
+      "mahjjmaven-strawberry-thief",
+      "betty-june-and-jeannette-kristen-sweater-weather",
+      "miss-mahjong-powder-blue-garden-party",
+      "miss-mahjong-deep-green-garden-party",
+      "miss-mahjong-toile-de-los-muertos",
+      "peace-love-mahjong-vegan-leather-metallic",
+      "sunday-mahjong-rattan"
+     ]
+    },
+    "ordering_off": false,
+    "putin": [],
+    "round": 5,
+    "set": "miss-darling-tortoise",
+    "social": {},
+    "updated": "2027-01-02T06:30:15.976Z",
+    "v": {}
+   }
   }
  ],
  "names": {
   "joker": "Miss Darling Joker",
   "_by": "Tiffany Dec 27 2026 11:15pm"
  },
- "review_url": "https://claude.ai/artifact/UYncotDUy1b4F6q7sPEzFY"
+ "review_url": "https://claude.ai/artifact/UYncotDUy1b4F6q7sPEzFY",
+ "final": {
+  "at": "2027-01-02T01:30:00-05:00",
+  "words": "I just went through the Tortoise album again, and I think we're good to go on that one."
+ }
 }
