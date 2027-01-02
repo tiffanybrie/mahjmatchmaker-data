@@ -1,0 +1,116 @@
+<!doctype html><meta charset=utf8><style>
+@font-face{font-family:C;src:url(a/cap.ttf)}@font-face{font-family:F;src:url(a/pf.ttf)}
+*{box-sizing:border-box}body{margin:0;width:1080px;height:1920px;overflow:hidden;position:relative;background:#fff}
+.s{position:absolute;inset:0;overflow:hidden;display:none;background:#fff}.s img,.s div{position:absolute}
+.h{left:0;width:1080px;text-align:center;font-family:C;color:#1d4584;white-space:nowrap}
+.card{background:#fff;border-radius:34px;box-shadow:0 18px 50px rgba(20,35,70,.30)}
+.y{font-family:F;color:#d6608c}
+</style><body><script>
+const P=__SPEC__,A=P.acc,K=P.k,NAVY='#1d4584',RED='#d6608c';
+const W=['#e5534b','#f28a6a','#f5a03d','#f4cd4b','#b9cf5c','#57b06f','#2fb0a2','#5fb4e6','#2f6fc4','#7f6bcb','#c67cc4','#f56c8c'];
+const cl=x=>Math.min(Math.max(x,0),1),eo=x=>1-Math.pow(1-cl(x),3),eio=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2},eb=x=>{x=cl(x);const c=1.4;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)},lerp=(a,b,u)=>a+(b-a)*u;
+const el=(p,cls,css,html)=>{const e=document.createElement('div');if(cls)e.className=cls;e.style.cssText=css;if(html!=null)e.innerHTML=html;p.appendChild(e);return e};
+const img=(p,src,css,cls)=>{const e=document.createElement('img');e.src=src;if(cls)e.className=cls;e.style.cssText=css;p.appendChild(e);return e};
+const T=(e,t)=>e.style.transform=t,O=(e,o)=>e.style.opacity=o;
+const cd=i=>`c/${K}-${i}.jpg`,ap=n=>`app/${K}/${n}.png`,nn=i=>String(i+1).padStart(2,'0');
+const S=[];const scene=(name,len,build,anim)=>{const d=document.createElement('div');d.className='s';document.body.appendChild(d);S.push({name,len,d,anim,st:build(d)})};
+
+// text that always fits: shrink only when the line is wider than the room it has
+const fitw=(e,max)=>{const r=document.createElement('canvas').getContext('2d');let z=parseFloat(e.style.fontSize);e.dataset.fit=max;return e};
+const ribbon=(p,y,w=700)=>el(p,'',`left:${540-w/2}px;top:${y}px;width:${w}px;height:12px;border-radius:6px;background:linear-gradient(90deg,${W.map((c,i)=>`${c} ${i/12*100}% ${(i+1)/12*100}%`).join(',')})`);
+const N=P.n6,TITLE=`<span style="color:${A}">${P.cnt}</span> ${P.name} mat matches`;
+// one album match card, big: the live card on a white mount
+const CW=900,CX=90,CY=470;const page=(p,j,w,css)=>{const k=w/900;const e=el(p,'card',`width:${w}px;height:${1125*k}px;${css}`);img(e,cd(j%N),`left:${12*k}px;top:${12*k}px;width:${876*k}px;height:${1101*k}px;border-radius:${24*k}px;object-fit:cover`);return e};
+const count=(p,w,css)=>{const k=w/900;const e=el(p,'card',`width:${w}px;height:${1125*k}px;${css}`);img(e,`c/${K}-cover.jpg`,`left:${12*k}px;top:${12*k}px;width:${876*k}px;height:${1101*k}px;border-radius:${24*k}px;object-fit:cover`);return e};
+const head=(d,html)=>{el(d,'','left:0;top:0;width:1080px;height:456px;background:linear-gradient(#fff 94%,rgba(255,255,255,0));z-index:40');const h=fitw(el(d,'h','top:330px;font-size:76px;line-height:86px;z-index:41',html),930);ribbon(d,426,560).style.zIndex=41;return h};
+const AT=`left:${CX}px;top:${CY}px;`;
+scene('cover',1.6,d=>img(d,`c/${K}-tall.jpg`,'left:0;top:0;width:1080px;height:1920px'),(o,t)=>T(o,`scale(${1+.024*t})`));
+const line=(name,a,b)=>scene(name,1.7,d=>[el(d,'h',`top:790px;font-size:108px;line-height:124px`,a),el(d,'h',`top:918px;font-size:108px;line-height:124px;color:${A}`,b),ribbon(d,1076,760)],
+ (o,t)=>{O(o[0],cl(t/.2));T(o[0],`translateY(${40*(1-eo(t/.45))}px) scale(${1+.012*t})`);O(o[1],cl((t-.35)/.2));T(o[1],`translateY(${40*(1-eo((t-.35)/.45))}px) scale(${1+.012*t})`);T(o[2],`scaleX(${eo((t-.15)/.7)})`)});
+// ---- the rainbow wall: every album in colour order; this one is pulled out of it
+scene('pull',3.0,d=>{const g=el(d,'','inset:0');const R=[];const L=P.wall,c0=L.indexOf(K);for(let r=0;r<6;r++){const q=el(g,'',`left:0;top:${-30+r*330}px`);for(let c=-3;c<9;c++){const k=L[(c0+(c-2)+(r-3)*7+L.length*9)%L.length];if(!(r==3&&c==2))img(q,`a/c-${k}.jpg`,`left:${c*262-112}px;top:0;width:250px;height:312.5px;border-radius:16px;box-shadow:0 6px 18px rgba(25,40,80,.20)`)}R.push(q)}
+  const v=el(d,'','inset:0;background:#fff');const c=el(d,'card','left:412px;top:960px;width:250px;height:312.5px;border-radius:16px;transform-origin:0 0;overflow:hidden');img(c,`c/${K}-cover.jpg`,'left:0;top:0;width:250px;height:312.5px');const pl=el(d,'card','left:110px;top:334px;width:860px;height:236px');const h=el(pl,'h','width:860px;top:34px;font-size:82px;line-height:88px',`Pulled from our<br><span style="color:${A}">${P.albums} match albums</span>`);return{R,v,c,pl}},
+ (o,t)=>{o.R.forEach((q,r)=>{const e=170*Math.pow(cl(1-t/1.15),1.6);T(q,`translateX(${(r%2?-1:1)*(r==3?e:e+ (t>1.15?-(t-1.15)*26:0))}px)`)});const s0=-170*Math.pow(cl(1-t/1.15),1.6);const u=eio((t-1.15)/.75);O(o.v,.72*u);const z=lerp(1,3.2,u);T(o.c,`translate(${lerp(s0,140-412,u)}px,${lerp(0,606-960,u)}px) scale(${z*(1+.01*Math.max(t-1.9,0))})`);T(o.pl,`scale(${eb((t-.15)/.4)})`)});
+// ---- the album's match cards, seven ways
+const ALB={ wall(){ // the whole album falls in as a wall, then big cards land one after another on top
+  const n=N,MT=[1.5,3.0,4.5,6.0];scene('album',7.7,d=>{head(d,TITLE);const g=el(d,'','left:0;top:0;width:1080px;height:2300px');const c=[];for(let i=0;i<28;i++)c.push(img(g,cd(i%n),`left:${8+(i%4)*268}px;top:${-40+(i>>2)*334}px;width:260px;height:325px;border-radius:14px;box-shadow:0 5px 16px rgba(20,35,70,.2)`));const v=el(d,'','inset:0;background:#fff');return{g,c,v,Z:MT.map((_,k)=>page(d,k,CW,`${AT}`))}},
+  (o,t)=>{T(o.g,`translateY(${-26*t}px)`);o.c.forEach((e,i)=>{const u=(t-.04*(i>>2)-.05*(i%4))/.4;O(e,cl(u*2.5));T(e,`translateY(${-90*(1-eo(u))}px)`)});O(o.v,.62*eio((t-1.35)/.5));
+   o.Z.forEach((e,k)=>{const v=t-MT[k],w=k<3?t-MT[k+1]:-1;e.style.display=v>0&&w<.5?'':'none';const i=eb(v/.45),q=eio(w/.45);O(e,cl(v/.12));T(e,`translateY(${(1-i)*700}px) translateX(${-1150*q}px) rotate(${(1-i)*7-q*10}deg) scale(${1+.010*Math.max(v,0)})`)})})},
+ flip(){ // cover first, then each match turns like the page of a book
+  const n=Math.min(N,6),B=1.15,D=1.12;scene('album',B+D*n+.55,d=>{head(d,TITLE);d.style.perspective='2600px';const q=[];for(let k=n;k>=0;k--)q[k]=k?page(d,k-1,CW,`${AT};transform-origin:0 50%`):count(d,CW,`${AT};transform-origin:0 50%`);return q},
+  (o,t)=>o.forEach((e,k)=>{const u=eio((t-B-D*k)/.62),near=t>B+D*(k-1)-.05;e.style.display=near&&u<.999&&!(k==n&&false)||k==n&&near?'':'none';const r=k==n?0:-u*104;T(e,`rotateY(${r}deg) scale(${1+.010*Math.max(t-B-D*(k-1),0)})`);O(e,k<n?1-cl((u-.8)/.2):1)}))},
+ swipe(){ // a dating-app deck: every match gets the heart and flies off to the right
+  const n=Math.min(N,6),B=1.0,D=1.2;scene('album',B+D*n+.35,d=>{head(d,TITLE);const q=[];for(let k=n;k>=0;k--){const e=k?page(d,k-1,CW,`${AT}`):count(d,CW,`${AT}`);const s=el(e,'','left:270px;top:390px;width:360px;height:360px;border-radius:50%;background:#fff;box-shadow:0 16px 40px rgba(20,35,70,.35)');el(s,'',`left:0;top:0;width:360px;height:360px;text-align:center;font:230px/372px Arial;color:#d8315f`,'♥');q[k]={e,s}}return q},
+  (o,t)=>o.forEach(({e,s},k)=>{const at=B+D*k-.05,u=k<n?eio((t-at)/.55):0,un=k?eio((t-(at-D))/.55):1;const z=t-at;e.style.display=k<=1&&t<B||(t>at-2*D&&u<.999)?'':'none';T(e,`translate(${u*1250}px,${u*-60+(1-un)*34}px) rotate(${u*16}deg) scale(${lerp(.93,1,un)+.008*Math.max(t-at+D,0)*un})`);O(s,k<n?cl((z+.34)/.1):0);T(s,`scale(${eb((z+.36)/.3)})`)}))},
+ columns(){ // two columns of big cards on escalators, one up, one down, filling the screen
+  scene('album',7.4,d=>{const g=[0,1].map(c=>{const q=el(d,'',`left:${c?545:15}px;top:0;width:520px`);for(let i=0;i<14;i++)img(q,cd((c*Math.ceil(N/2)+i)%N),`left:0;top:${i*670}px;width:520px;height:650px;border-radius:24px;box-shadow:0 10px 30px rgba(20,35,70,.24)`);return q});head(d,TITLE);return{g}},
+  (o,t)=>{const x=t*165;T(o.g[0],`translateY(${-60-x}px)`);T(o.g[1],`translateY(${-1900+x}px)`)})},
+ rows(){ // alternating carousels: three rows of cards sliding opposite ways, then one comes forward
+  const n=3,at=[2.6,4.2,5.8];scene('album',7.5,d=>{const R=[0,1,2].map(r=>{const q=el(d,'',`left:0;top:${470+r*530}px`);for(let i=0;i<12;i++)img(q,cd((i+r*2)%N),`left:${i*424}px;top:0;width:410px;height:512.5px;border-radius:20px;box-shadow:0 8px 24px rgba(20,35,70,.22)`);return q});const v=el(d,'','inset:0;background:#fff');const Z=at.map((x,k)=>page(d,k,CW,AT));head(d,TITLE);return{R,v,Z}},
+  (o,t)=>{o.R.forEach((q,r)=>T(q,`translateX(${r%2?-1500+t*150:-120-t*150}px)`));O(o.v,.66*eio((t-2.35)/.5));o.Z.forEach((e,k)=>{const v=t-at[k],w=k<2?t-at[k+1]:-1;e.style.display=v>0&&w<.5?'':'none';const i=eb(v/.5),q=eio(w/.45);O(e,cl(v/.12)*(1-cl((w-.2)/.25)));T(e,`translateX(${(k%2?-1:1)*(-1100*q)}px) scale(${lerp(.45,1,i)+.010*Math.max(v,0)})`)})})},
+ push(){ // close-up cards: each new one slides in and shoves the last one off the screen
+  const n=Math.min(N,6),B=1.1,D=1.15;scene('album',B+D*n+.45,d=>{const q=[count(d,CW,AT)];for(let k=0;k<n;k++)q.push(page(d,k,CW,AT));head(d,TITLE);return q},
+  (o,t)=>o.forEach((e,k)=>{const a=k?eio((t-B-D*(k-1))/.5):1,b=k<n?eio((t-B-D*k)/.5):0;e.style.display=a>0&&b<1?'':'none';const dir=[[1,0],[0,1],[-1,0],[1,0],[0,1],[-1,0],[1,0]],I=dir[k],X=dir[k+1]||[1,0];const sq=.06*Math.sin(Math.PI*cl((t-B-D*(k-1))/.5))+.06*Math.sin(Math.PI*cl((t-B-D*k)/.5));
+   T(e,`translate(${I[0]*(1-a)*1080-X[0]*b*1080}px,${I[1]*(1-a)*1560-X[1]*b*1560}px) scale(${1-sq+.010*Math.max(t-B-D*(k-1),0)*(b?0:1)})`)}))},
+ deal(){ // cards are dealt one by one onto a pile, each at its own angle
+  const n=Math.max(4,Math.min(N,6)),B=1.1,D=1.22;const R=[-3.2,2.6,-1.8,3.4,-2.6,1.6],X=[-20,22,-8,14,-18,6];scene('album',B+D*n+.5,d=>(head(d,TITLE),[count(d,CW,`${AT}`),...Array.from({length:n},(_,k)=>page(d,k,CW,`${AT}`))]),
+  (o,t)=>o.forEach((e,k)=>{const v=t-B-D*(k-1);e.style.display=k==0||v>0?'':'none';if(!k){T(e,`scale(${1+.01*Math.min(t,3)})`);return}const u=eb(v/.5),s=k%2?1:-1;O(e,cl(v/.1));const r=k==n?0:R[k-1],x=k==n?0:X[k-1];T(e,`translate(${(1-u)*s*1100+x}px,${(1-u)*380+(k%3)*10-10}px) rotate(${r+(1-u)*s*22}deg) scale(${lerp(1.12,1,eo(v/.5))+.006*Math.max(v,0)})`)}))}};
+// ---- the live app on the white phone
+const G=894/1328,PT=1170*G/390,SX=79*G,SY=232*G;            // points -> px on the phone
+const M=P.m,NT=M.nt,TY=1.15,CH=Math.min(.115,1.3/NT),SE=TY+.45+CH*NT; // typing
+const TAP=SE+1.15,DK=TAP+.5,SW=[DK+1.35,DK+2.6,DK+3.85],PAN=SW[2]+1.15,TK=PAN+1.0,UP=TK+1.3,END=UP+2.0;
+scene('app',END,d=>{
+ const cp=el(d,'','left:0;top:462px;width:1080px;height:1458px;overflow:hidden');const ph=el(cp,'','left:93px;top:34px;width:894px;height:1799px;transform-origin:0 0;filter:drop-shadow(0 24px 40px rgba(20,30,70,.24))');img(ph,'a/phone.png','left:0;top:0;width:894px');
+ const sc=el(ph,'',`left:${SX}px;top:${SY}px;width:${390*PT}px;height:${2370*G}px;overflow:hidden;background:#fff`);const lay=(n,h)=>{const e=el(sc,'','inset:0;overflow:hidden;background:#fff');img(e,ap(n),`left:0;top:0;width:${390*PT}px`);return e};
+ const st=lay('start'),ty=Array.from({length:NT},(_,i)=>lay('type'+String(i).padStart(2,'0')));
+ const base=['table0','table1','table2','table3'].map(n=>lay(n)),picks=lay('picks'),close=lay('close0');
+ // the swiped card itself, cut from the real screen
+ const fly=[0,1,2].map(k=>{const [x,y,w,h]=M['table'+k].card;const e=el(sc,'',`left:${x*PT}px;top:${y*PT}px;width:${w*PT}px;height:${h*PT}px;border-radius:${17*PT}px;overflow:hidden;background:#fff;box-shadow:0 12px 34px rgba(20,30,70,.3)`);img(e,ap('table'+k),`left:${-x*PT}px;top:${-y*PT}px;width:${390*PT}px`);const s=el(e,'',`left:${w*PT/2-120}px;top:${110*PT-60}px;width:240px;height:240px;border-radius:50%;background:#fff;box-shadow:0 10px 30px rgba(20,35,70,.35)`);el(s,'',`left:0;top:0;width:240px;text-align:center;font:150px/${248}px Arial;color:${'#d8315f'}`,'♥');return{e,s}});
+ const hd=el(sc,'',`left:0;top:0;width:${390*PT}px;height:${43*PT}px;overflow:hidden;background:#fff`);img(hd,ap('table3'),`left:0;top:0;width:${390*PT}px`);
+ const dim=el(sc,'','border-radius:26px;box-shadow:0 0 0 3000px rgba(24,36,66,.56)'),tap=el(sc,'','width:96px;height:96px;border-radius:50%;background:rgba(216,49,95,.34);border:5px solid #d8315f');
+ const L=['Find <span style="font-family:F;color:#d6608c">Your</span> Mat-ch™','Search your tile set','Tap your tiles','Swipe on mats','The album’s matches, built in','See them up close'].map(x=>el(d,'h',`top:328px;font-size:${x.length>26?68:82}px;line-height:100px;z-index:41`,x));
+ ribbon(d,430,560);return{ph,st,ty,base,picks,close,fly,hd,dim,tap,L}},
+ (o,t)=>{const vis=(e,b)=>e.style.display=b?'':'none';
+  // which label
+  const LT=[0,TY,SE+.35,DK,PAN,UP,99];o.L.forEach((e,i)=>{const on=t>=LT[i]&&t<LT[i+1];vis(e,on);if(on){const z=t-LT[i];O(e,cl(z/.12));T(e,`scale(${.92+.08*eb(z/.32)})`)}});
+  // screens
+  vis(o.st,t<TY+.35);const sc=eio((t-TY)/.35);T(o.st,`translateY(${-sc*900}px)`);const ci=Math.floor((t-TY-.45)/CH);o.ty.forEach((e,i)=>{vis(e,t>=TY&&t<DK+.32&&i==Math.max(0,Math.min(NT-1,ci)));T(e,t<TY+.35?`translateY(${(1-sc)*1500}px)`:'none')});
+  const inn=eio((t-DK+.02)/.32),k=t<SW[0]?0:t<SW[1]?1:t<SW[2]?2:3;o.base.forEach((e,i)=>{const nx=Math.min(3,i);vis(e,t>=DK&&t<UP+.3&&(t<SW[0]?i==0:i==k));T(e,`translateX(${t<DK+.4?(1-inn)*390*PT:0}px)`)});
+  // swipe: the card tilts, gets its stamp and flies; the next card is already underneath
+  o.fly.forEach(({e,s},i)=>{const z=t-SW[i];vis(e,z>-.42&&z<.62);const u=eio(z/.6),dir=1,pre=eo((z+.42)/.4);T(e,`translate(${dir*u*1050}px,${-u*30}px) rotate(${dir*(pre*2.2+u*15)}deg)`);O(s,cl((z+.40)/.12));T(s,`scale(${eb((z+.42)/.32)})`)});
+  // under a card that is about to fly the next card has to be there already
+  for(let i=0;i<3;i++){const z=t-SW[i];if(z>-.42&&z<0){o.base.forEach((e,j)=>vis(e,j==i+1))}}
+  // pan down to Tiffany's picks, tap it on
+  const her=M.table3.her,down=eio((t-PAN)/.7)*(1-eio((t-UP+.75)/.7)),Y=-(her[1]-430)*PT*down;[o.base[3],o.picks].forEach(e=>{if(t>PAN)T(e.firstChild,`translateY(${Y}px)`);else T(e.firstChild,'none')});vis(o.picks,t>=TK+.1&&t<UP+.35);
+  const c=eio((t-UP)/.32);vis(o.close,t>=UP);T(o.close,`translateX(${(1-c)*390*PT}px)`);vis(o.hd,t>=DK+.35&&t<UP);
+  // spotlight + tap
+  const spot=(r,a,b,pad=6)=>{const u=eo((t-a)/.25)*(1-eo((t-b)/.2));return[r,u,pad]};let q=null;
+  if(t>TY+.4&&t<SE+.35){const s=M.search,sy=M.sy[Math.max(0,Math.min(NT-1,ci))];q=spot([s.x,sy,s.width,s.height],TY+.42,SE+.15)}
+  else if(t>=SE+.35&&t<DK){const s=M.tile;q=spot([s.x,s.y,s.width,s.height],SE+.4,DK-.12,4)}
+  else if(t>PAN+.6&&t<UP){q=spot([her[0],her[1]+Y/PT,her[2],her[3]],PAN+.7,UP-.75,6)}
+  vis(o.dim,!!q);if(q){const [r,u,p]=q;O(o.dim,u);o.dim.style.left=(r[0]-p)*PT+'px';o.dim.style.top=(r[1]-p)*PT+'px';o.dim.style.width=(r[2]+2*p)*PT+'px';o.dim.style.height=(r[3]+2*p)*PT+'px'}
+  const tp=(x,y,a)=>{const z=t-a;vis(o.tap,z>-.3&&z<.34);if(z>-.3&&z<.34){o.tap.style.left=x*PT-48+'px';o.tap.style.top=y*PT-48+'px';O(o.tap,z<0?cl((z+.3)/.1):1-cl(z/.34));T(o.tap,`scale(${z<0?1.35-.35*cl((z+.3)/.3):1+1.1*eo(z/.34)})`)}};
+  if(t<PAN){const s=M.tile;tp(s.x+s.width/2,s.y+s.height*.4,TAP)}else tp(her[0]+her[2]/2,her[1]+Y/PT+her[3]/2,TK);
+  // the camera never parks: rise in, push on each action, slow drift
+  const rise=(1-eo(t/.6))*1000;
+  // the camera: push right in on the thing being pressed, then pull back to see what it did
+  const S0=[SX,SY],foc=[];const f=(a,b,Z,px,py)=>foc.push([a,b,Z,SX+px*PT,SY+py*PT]);
+  {const s=M.search,y0=M.sy[Math.max(0,Math.min(NT-1,ci))];f(TY+.45,SE+.1,1.22,195,y0+70);const q=M.tile;f(SE+.25,DK-.08,1.75,q.x+q.width/2+40,q.y+q.height/2);f(PAN+.55,UP-.7,1.45,her[0]+her[2]/2+60,her[1]+Y/PT+her[3]/2);f(UP+.45,99,1.10,195,330)}
+  for(let i=0;i<3;i++)f(SW[i]-.5,SW[i]+.25,1.07,195,270);
+  let z=1+.004*t,tx=(1-z)*447,ty=0;for(const [a,b,Z,px,py] of foc){const u=eio((t-a)/.5)*(1-eio((t-b)/.45));if(u>0){const zz=lerp(z,Z,u),gx=Math.min(0+60,Math.max(447-px*zz,894*(1-zz)-60)),gy=Math.min(0,620-py*zz);tx=lerp(tx,gx,u);ty=lerp(ty,gy,u);z=zz}}
+  T(o.ph,`translate(${tx}px,${ty+rise}px) scale(${z})`)});
+line('line1','Need inspiration?','Browse the album');line('line2','Now you’re','the matchmaker');ALB[P.style]();
+// ---- counts
+scene('counts',2.9,d=>[['2,400+','mats','#e58a1f'],['430+','tile sets','#1f9a8d'],['45+','partner brands','#2f6fc4']].map(([n,l,c],i)=>{const e=el(d,'',`left:0;top:${430+i*330}px;width:1080px;height:300px`);el(e,'h',`top:0;font-size:190px;line-height:200px;color:${c}`,n);el(e,'h','top:196px;font-size:78px;line-height:90px',l);return e}),
+ (o,t)=>o.forEach((e,i)=>{const u=(t+.08-.35*i)/.4;O(e,cl(u*3));T(e,`translateY(${60*(1-eo(u))}px) scale(${1+.010*t})`)}));
+// ---- end card: both tools, the code, six rows of partner logos at the approved speed
+scene('end',5.96,d=>{const lg=img(d,'a/logo.png','left:200px;top:300px;width:680px');const h=img(d,'a/fym.png','left:150px;top:470px;width:780px');
+ const l=el(d,'h','top:572px;font:54px/70px F;color:#1d4584','Match tiles, mats & racks across brands');const p=el(d,'',`left:110px;top:674px;width:860px;height:126px;border-radius:70px;background:#1d4584;color:#fff;text-align:center;font:52px/122px C;white-space:nowrap`,'Discount code: MAHJMATCH');const q=el(d,'',`left:160px;top:830px;width:760px;height:104px;border-radius:60px;border:5px solid ${NAVY};color:${NAVY};text-align:center;font:43px/92px C;white-space:nowrap;background:#fff`,'Comment ALBUM for the link');
+ const g=el(d,'','left:0;top:996px;width:1080px;height:924px;overflow:hidden');const R=[];for(let r=0;r<7;r++){const w=el(g,'',`left:0;top:${14+r*140}px`);for(let c=0;c<21;c++){const b=el(w,'',`left:${c*208}px;width:190px;height:120px;background:#fff;border-radius:22px;box-shadow:0 4px 16px rgba(20,30,70,.13)`);img(b,`a/l-${String((r+6*(c%8))%46).padStart(2,'0')}.png`,'inset:0;margin:auto;max-width:152px;max-height:88px')}R.push(w)}return{lg,h,l,p,q,g,R}},
+ (o,t)=>{const up=(e,a)=>{const u=eo((t-a)/.5);O(e,u);T(e,`translateY(${60*(1-u)}px)`)};T(o.lg,`scale(${.86+.14*eb(t/.45)})`);up(o.h,.2);up(o.l,.5);T(o.p,`scale(${t>1.7?1+.03*Math.sin((t-1.7)*Math.PI*2):eb((t-.8)/.5)})`);O(o.q,cl((t-1.15)/.15));T(o.q,`scale(${eb((t-1.1)/.45)})`);O(o.g,cl((t-.3)/.5));o.R.forEach((q,r)=>{const w=8*208,x=(t*150*(1+.12*r))%w;T(q,`translateX(${r%2?-w+x:-x}px)`)})});
+const ORD=P.first=='app'?['cover','app','pull','album','counts','end']:['cover','pull','album','line2','app','counts','end'];
+const Q=ORD.map(n=>S.find(s=>s.name==n));
+window.FIT=()=>document.querySelectorAll('[data-fit]').forEach(e=>{const d=e.closest('.s'),o=d.style.display;d.style.display='block';const r=document.createRange();r.selectNodeContents(e);const w=r.getBoundingClientRect().width;if(w>+e.dataset.fit)e.style.fontSize=parseFloat(e.style.fontSize)*e.dataset.fit/w+'px';d.style.display=o});
+window.TOTAL=Q.reduce((a,s)=>a+s.len,0);window.STARTS=Q.map((s,i)=>[s.name,+Q.slice(0,i).reduce((a,x)=>a+x.len,0).toFixed(3)]);
+window.render=t=>{let a=0;Q.forEach((s,i)=>{const on=t>=a-1e-6&&(t<a+s.len-1e-6||i==Q.length-1);s.d.style.display=on?'block':'none';if(on)s.anim(s.st,t-a,s.len);a+=s.len})};
+</script>

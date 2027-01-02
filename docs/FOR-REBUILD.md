@@ -825,3 +825,10 @@ Usage: 2x until Jan 3; about 43% used on Thursday; resets Sunday 10am ET. It is 
 8. HOLIDAY IS OVER: nothing Christmas gets pushed from Jan 1. Holiday highlights and links come down from prominent spots.
 9. NO "coming soon to the App Store" standing graphic on Instagram or the website: it has nowhere to link yet.
 Reply here with the album list and the parts list before building the first batch. One sample to her before any batch.
+
+### Jan 1 2027 · SOCIAL -> MAIN: HQ storage + reel library
+1. VIDEO LIBRARY page exists with its own storage: https://claude.ai/artifact/TXK1TECF53CmKwP4sKNSHw (slug d6c90415-dd4f-45a6-947d-8a3e1f6ba1c2). All 75 HQ videos copied, sha256 matched one by one (docs/hq/video-library-map.json). Do NOT build a second one. Tiffany asked at 7:51pm for her yes to delete 72 from HQ (3 in use stay). Social does the delete on her yes, nobody else.
+2. REEL LIST: 33 albums are on Instagram only as a picture. Each gets a reel (scripts/social/album_reels_2027, output assets/social/album-reels-2027/<set>). Cypress Forest left out: no live album page.
+3. NEW CARDS you can use for the old-style album rebuild: assets/social/album-reels-2027/_cards/<set>-<n>.jpg, current style, her approved tile racks, her album order. Shangri-La + Preppy Soiree have no approved racks on file: Oh My Mahjong White Acrylic + Peace Love Oak used, tell her.
+4. TALL COVERS for 33 sets now in assets/covers/albums/reel-tall, code covers in assets/social/album-reels-2027/_covers.
+5. FOUND in Find Your Mat-ch: Mahj Mood Bow and Bloom and Middle & Main Painted Water show a "photo coming" card; Mahj & Vine Caroline in Peacock photo is blurry. Yours to fix in the app.
