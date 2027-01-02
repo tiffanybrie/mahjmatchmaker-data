@@ -1160,11 +1160,20 @@
     "lowres": false
    }
   ],
-  "pulled_at": "2027-01-01T18:09:07-05:00",
-  "size_fym": 0,
+  "pulled_at": "2027-01-01T19:33:11-05:00",
+  "size_fym": 2454,
   "size": 52,
   "sources": [
    "New since the last FYM build: ShopMy (every collection, incl. her Amazon pins) + partner-store sweep"
+  ],
+  "pulled_by": "scripts/albumreview/pull.py",
+  "no_photo": 0,
+  "shortlist": 179,
+  "contrast_colours": [
+   "CHERRY RED",
+   "BALLET PINK",
+   "CHARTREUSE",
+   "OLIVE"
   ]
  },
  "covers": {
@@ -1540,6 +1549,10 @@
    {
     "where": "52 new partner-store mats",
     "terms": "looked at on one sheet"
+   },
+   {
+    "where": "pull.py, 2,506 mats, 0 without a photo",
+    "terms": "165 misses looked at on 6 sheets; 3 added"
    }
   ],
   "new_finds": [],
@@ -1552,7 +1565,10 @@
    "Wedgwood Whimsy",
    "Gingham Cornflower",
    "Pinky Promise",
-   "Garden Hydrangea"
+   "Garden Hydrangea",
+   "French Blue Cherries",
+   "Automne Provençal",
+   "Scalloped Blue and Green"
   ],
   "close_calls_left_out": [
    "Cobalto",

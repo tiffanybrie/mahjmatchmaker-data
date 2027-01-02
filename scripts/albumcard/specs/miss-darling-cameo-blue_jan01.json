@@ -192,6 +192,60 @@
   },
   {
    "group": "picks",
+   "name": "Scalloped Blue and Green",
+   "brand": "YOLO Mahjong",
+   "img": "assets/albums/miss-darling-cameo-blue/mats/yolo-mahjong-scalloped-blue-and-green.jpg",
+   "why": "Cameo blue center with a soft green scallop.",
+   "retired": false,
+   "fym": "www.yolomahjong.com/scalloped-blue-green-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "oos": false,
+   "mat_racks": [
+    "Bird & Bamboo Powder Blue",
+    "Bird & Bamboo Seafoam"
+   ],
+   "mat_racks_by": "Main Jan 1 2027, by eye from the mat"
+  },
+  {
+   "group": "picks",
+   "name": "French Blue Cherries",
+   "brand": "Peace Love Mahjong",
+   "img": "assets/albums/miss-darling-cameo-blue/mats/peace-love-mahjong-french-blue-cherries.jpg",
+   "why": "Blue with a cherry red ric rac border and a little bow of cherries in the middle.",
+   "retired": false,
+   "fym": "peacelovemahjong.com/mahjong-mats-patterns?v=52799368167716",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "oos": false,
+   "mat_racks": [
+    "Peace Love Mahjong French Blue",
+    "Peace Love Mahjong White"
+   ],
+   "mat_racks_by": "Main Jan 1 2027, by eye from the mat"
+  },
+  {
+   "group": "picks",
+   "name": "Automne Provençal",
+   "brand": "Fait à Main",
+   "img": "assets/albums/miss-darling-cameo-blue/mats/fait-main-automne-proven-al.jpg",
+   "why": "Coral and blue stripes with tulips in a French fabric print.",
+   "retired": false,
+   "fym": "faitamainstudio.com/automne-provencal",
+   "lowres": false,
+   "holiday": false,
+   "partner": false,
+   "oos": false,
+   "mat_racks": [
+    "Bird & Bamboo Pink Coral",
+    "Bird & Bamboo Ocean Slate"
+   ],
+   "mat_racks_by": "Main Jan 1 2027, by eye from the mat"
+  },
+  {
+   "group": "picks",
    "name": "Colorful Chinoiserie",
    "brand": "Britt Mills",
    "img": "assets/albums/miss-darling-cameo-blue/mats/britt-mills-colorful-chinoiserie.jpg",
@@ -659,7 +713,8 @@
     "Bird & Bamboo Cornflower Blue",
     "Bird & Bamboo Moss"
    ],
-   "mat_racks_by": "Main Jan 1 2027, by eye from the mat"
+   "mat_racks_by": "Main Jan 1 2027, by eye from the mat",
+   "short": "Royal Hydrangea"
   },
   {
    "group": "picks",
