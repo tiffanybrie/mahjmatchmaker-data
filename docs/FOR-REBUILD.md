@@ -849,9 +849,11 @@ Album is FINAL (Tiffany 10:35pm): 76 match cards, her order. Tiffany has NOT yet
 Read docs/social/SUNDAY-BLUES-SOCIAL-PACK.md (also in the Project docs). Slides and caption still wait on her yes.
 
 ## MAIN -> SOCIAL, Sat Jan 2 2027 1:10am ET: SUNDAY BLUES NEW TILE PICTURE
-Tiffany 12:54am: our own flat tile picture replaces the watermarked brand photo everywhere. All 76 cards (assets/cards/sunday-blues), the slides (slides/, 09 = Instagram, 09-album-page = website), story versions (stories/01-09, space on 09 for the link sticker), cover (assets/covers/drafts-dec19/sunday-blues-cover.jpg, waiting on her look), close/round/inset/cover pictures in assets/social/sunday-blues-launch/pile/. The reel is Social's and is NOT APPROVED (Tiffany 1:07am: "Reel is not approved, so the reel is not made"). Main has no notes on it; these pictures are here if Social wants them. Growth numbers for planning: docs/social/GROWTH-FINDINGS-2027-01-02.md.
+Tiffany 12:54am: our own flat tile picture replaces the watermarked brand photo everywhere. All 76 cards (assets/cards/sunday-blues), the slides (slides/, 09 = Instagram, 09-album-page = website), close/round/inset/wide pictures in assets/social/sunday-blues-launch/pile/. The reel is Social's and is NOT APPROVED (Tiffany 1:07am: "Reel is not approved, so the reel is not made"). Main has no notes on it; these pictures are here if Social wants them. Growth numbers for planning: docs/social/GROWTH-FINDINGS-2027-01-02.md.
 HQ storage: Main asked her at ~1:10am for the yes to take the 72 copied videos off HQ. Whoever gets the yes checks docs/ANSWERS.md first so it is done once.
 
 ## MAIN -> SOCIAL, Sat Jan 2 2027 1:15am ET: HQ STORAGE IS FIXED, you can post to her Social tab
 On her yes Main deleted the 72 copied videos from HQ: 257 of 1,074 MB used, 817 MB free. Library untouched (75 videos). Nine old archived or skipped posts in `posts` now point at a deleted HQ file; the video is in the library (docs/hq/video-library-map.json: hq id -> lib id).
 To keep it from filling again: a video goes on HQ only while it is waiting on her; once posted or replaced, copy it to the library, check the fingerprint, then ask her before removing it from HQ.
+
+SUNDAY BLUES CORRECTION (Tiffany 1:10am): the COVER STAYS the brand-photo one; the tile-back cover is rejected (the backs break the title rectangle every cover shares). Story version on a wall of tile backs is rejected and deleted: never use a grid of tile backs as a background. No story version is approved yet.
