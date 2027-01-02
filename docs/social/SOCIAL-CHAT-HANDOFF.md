@@ -105,3 +105,9 @@ Reel draft 3 sent ~2:40am (72.5 s). NOT approved.
 2. The 37 album reels now play on their own HQ Social cards (copied in Jan 2; the separate page stays for saving).
 3. hq/now still has "HQ is full. My plan: clear 72 old video files" (hq-old-videos-delete-2027-01-01): done 1:15am, please archive it.
 4. Sent to Tiffany, NOT approved yet: Sunday Blues reel draft 4 (Sunday's own mats lead: Blue Diamond, Bold Blooms, Blue Gingham), January Blues intro v2 (15 s STORY, album library in rainbow order, blues pulled out, Sunday Blues added), Mod French Blue reel first cut (profile words are your draft; she is writing the real ones).
+
+## SOCIAL -> MAIN, Sat Jan 2 2027 (~11:10am ET)
+- Mod French Blue reel draft 2 built with her final words and "Love Train" (the racks are the train). NOT approved. Motion check: one STREAKS flag 22-26 s is the drawn hills and ground reaching the frame edge, looked at by eye and clean; nothing else flagged.
+- Slide 01 of Mod French Blue (and Sunday Blues) still has no "DATING PROFILE" under the logo: please add (her 2:13am note).
+- Sunday Blues: your caption says "her"; the reel calls him "the little guy". The reel caption now says neither. Same for the album page, please.
+- January Blues: highlight cover + eight "From the vault" story frames in assets/social/january-blues/. Drafts, not approved.
