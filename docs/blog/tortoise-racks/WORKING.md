@@ -117,6 +117,7 @@ So Middle + Main Mahjong is the heaviest + most affordable + also has some featu
 - BRANDS: Virora, Tigre de Tartan, Sunday, Miss Mahjong, Middle & Main, Mahj Tile Haus, My Fair, Mahjong House, Oh My Mahjong, Woodlands, Mahj Mood, Bam Bird = 12 of her 16 cap.
 - HER PLAN IF IT GETS TOO BIG: split into a BLONDE guide and an AMBER guide. Blondes now: Tigre de Tartan, Sunday Light, Woodlands Blonde, My Fair Appaloosa pusher (+2 if Miss Mahjong says yes).
 - NOT ASKED, read in stores Jan 1: Oh My Mahjong Blond Tortoise ($110, in stock now), Tigre de Tartan Tortoise scalloped ($175, in stock), Virora Classic Tortoiseshell ($109).
+  - SUPERSEDED by the 7:37pm block below: Tigre has only ONE scalloped tortoise and she owns it; Virora will not be asked; OMM Blond only if gifted or loaned.
 
 
 ## Jan 1 2027 7:29pm ET (Tiffany, dictated): WHY TORTOISE COLOR IS HARD TO JUDGE ONLINE. Goes in the "why we're doing this" section of the article and the reel script
@@ -124,3 +125,14 @@ So Middle + Main Mahjong is the heaviest + most affordable + also has some featu
 - So racks tend to look DARKER in person than in product photos. Many look more orange online than they really are (some truly are a brighter orange); blondes can look lighter than they really are.
 - Her point, close to her words: tortoise racks are difficult to shop for because they are difficult to photograph accurately; they show color in different ways in different lighting. "That's why we're trying to put all these racks under the same lighting conditions and show them side by side."
 - FOR THE SHOOT: same light for every rack; one shot flat on the mat from above (how you see it while playing) AND one shot with light passing through, so the article can show the difference.
+
+
+## Jan 1 2027 7:37pm ET (Tiffany, dictated): Tigre, Virora Classic, Oh My Mahjong Blond, and the TONE of the piece
+- TIGRE DE TARTAN: only ONE scalloped tortoise exists. She owns it and calls it blonde. The store's "Tortoise scalloped" ($175 on Jan 1; her grid says $150, re-check before publishing) IS the one in her hands. Not a missing rack.
+- VIRORA: do NOT ask for the Classic. They know about the piece and chose what to send. Note in the guide AND the matrix that Virora also makes a Classic Tortoiseshell ($109, Jan 1), mentioned only, not photographed or measured.
+- OH MY MAHJONG BLOND: she will not buy it. Only in if OMM gifts or lends a set. She does not love the pattern: PRIVATE, never in the guide, an email or a caption. One OMM section covers both colors; no separate write-up.
+- NOT A RANKING. The question is "which racks are best FOR YOU?", by: color tones you are matching, price, gifting/unboxing, viewing angle, exposure area for your tiles.
+- OMM = the contrast, never a slam. Best for you if: you have OMM-size tiles; you want light and easy to travel with; you use the Rack and Roll bag (earlier editions fit only 18.5"; the latest has an extended button for longer racks); you like an attached pusher (one less thing to remember, especially new players: it shows which way to push the wall).
+- WORDING CHECK (Main): OMM's own Blond listing says "durable acrylic", so do not print "lightweight plastic" / "not acrylic". Say "lighter-weight" against "thick solid acrylic", with the scale number.
+- DISCLOSE in the guide: which racks were gifted, loaned or bought; affiliate links; that she is a certified OMM instructor (Mahji Mentor).
+- Draft to Elizabeth (Mahji Mentor Manager, teach@ohmymahjong.com) shown to Tiffany Jan 1, waiting on her yes.
