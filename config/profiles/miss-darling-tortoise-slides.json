@@ -1,6 +1,6 @@
 {
  "name": "Miss Darling Tortoise",
- "name_size": 82,
+ "name_size": 90,
  "brand": "Miss Mahjong",
  "voice": "my",
  "pages": 9,
@@ -224,22 +224,24 @@
    "Bangles",
    "Horses",
    "Ginger jars",
+   "Bows on everything",
    "Playing the field"
   ],
   "boxes": [
    [
     "Two truths and a lie",
-    "I love horses. I wear pearls. I hate bows."
+    "I love horses. I wear pearls. I don’t do bows."
    ],
    [
     "Red flags",
-    "Anyone who says tortoise is a neutral. It’s a personality."
+    "Anyone who calls tortoise just a neutral."
    ],
    [
     "Dating philosophy",
-    "Sunglasses on. Bows tied."
+    "Sunglasses on, bows tied, options open."
    ]
-  ]
+  ],
+  "right": 72
  },
  "edge": "#1d4584",
  "accents": [
