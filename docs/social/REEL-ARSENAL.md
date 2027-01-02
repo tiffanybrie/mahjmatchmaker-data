@@ -94,3 +94,7 @@ STORY LENGTH (Tiffany Dec 31 12:43pm: "I can't believe you didn't flag this"): o
 ## K. Year-round album reel, 33 to 37 seconds (Jan 1 2027, Social; her look pending)
 Run: `cap.py <set>` (records the app) -> `cards.py` -> `tall3.py`/`cov.py` -> `full.py <set>` -> `gate.sh`. Parts: cover, H1 rainbow wall pull, album cards in 7 styles (push, flip, rows, swipe, columns, deal, wall), "Now you're the matchmaker", app (search, tap, swipe, up close), counts, end card. Half open on the album, half on the app.
 App recording rules: swipes are hearts only; skip retired, sold out, holiday, Tigre de Tartan, Splash, Mahjong Studios and folded-corner mats; if Tiffany's picks run dry, clear S.seen first.
+
+## L. NEW ALBUMS USE K, ONE COMMAND (Jan 2 2027; Tiffany 2:00pm: the Sunday Blues reel was NOT a new template)
+`python3 new_reel.py <set>` with one row in newsets.json: cards in her album order (never edited), live app recorded with her top picks (the brand's own mats first), K's parts, both checks. Done for Mod French Blue (flip, album first, 37.5 s) and Miss Darling Tortoise (swipe, app first, 35.9 s, album still a draft).
+ONE-OFFS, NOT TEMPLATES: sb3.html (Sunday Blues, led by her song) and mfb.html (Mod French Blue draft 2, withdrawn). Plan: docs/social/SOCIAL-PLAYBOOK-2027.md.

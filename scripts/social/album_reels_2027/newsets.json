@@ -1,0 +1,71 @@
+{
+ "mod-french-blue": {
+  "name": "Mod French Blue",
+  "n": 52,
+  "tc": "#2f6fc4",
+  "style": "flip",
+  "first": "album",
+  "cta": "Comment MATCH for both links",
+  "pd": 0.1,
+  "app_slug": "peace-love-mahjong-mod-french-blue",
+  "seq": [
+   [
+    1,
+    "plm:Dark Green"
+   ],
+   [
+    3,
+    "plm:Chartreuse"
+   ],
+   [
+    4,
+    "peacelovemahjong.com/mahjong-racks-racks-pushers-set-of-4"
+   ],
+   [
+    2,
+    "peacelovemahjong.com/mahjong-racks-racks-pushers-set-of-4"
+   ],
+   [
+    5,
+    "plm:Dark Green"
+   ]
+  ],
+  "skip": []
+ },
+ "miss-darling-tortoise": {
+  "name": "Miss Darling Tortoise",
+  "n": 61,
+  "tc": "#6b4a38",
+  "style": "swipe",
+  "first": "app",
+  "cta": "Comment MATCH for both links",
+  "pd": 0,
+  "app_slug": "miss-miss-darling-tortoise",
+  "seq": [
+   [
+    1,
+    "missmahjong.com/blonde-tortoise-and-brass-acrylic-racks"
+   ],
+   [
+    3,
+    "missmahjong.com/pistachio-scalloped-acrylic-racks"
+   ],
+   [
+    2,
+    "missmahjong.com/peony-scalloped-acrylic-racks"
+   ],
+   [
+    5,
+    "missmahjong.com/blonde-tortoise-and-brass-acrylic-racks"
+   ],
+   [
+    6,
+    "missmahjong.com/opal-and-brass-acrylic-racks"
+   ]
+  ],
+  "short": {
+   "6": "Martha & Mae Quilt"
+  },
+  "draft": true
+ }
+}

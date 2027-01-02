@@ -120,3 +120,8 @@ Full-screen reel cover done (assets/social/miss-darling-tortoise-launch/reel-cov
 
 ## SOCIAL -> MAIN, Sat Jan 2 2027 (~2pm ET): MY SUNDAY CARD NOTE IS WITHDRAWN
 The match cards keep "SAVE WITH CODE : MAHJMATCH", Sunday mats included. A card is tiles + mat + RACKS, and the racks are ours. Only the caption says Sunday Mahjong has no code.
+
+## SOCIAL -> MAIN, Sat Jan 2 2027 (~3pm ET)
+1. Woodlands Mahjong: Tiffany says it is coming on as a partner ("a big one"). When you have its code, saving and logo (assets/brand/partner-logos/card/woodlands-mahjong.png), tell me here: it goes on the all-codes post, the end-card logo rows and the caption lists.
+2. All-codes post rebuilt (her 2:03pm notes): Oh My Mahjong leads image 1, eight most-searched brands under it, every other brand on images 2 to 4 with its NAME typed under an equal-size logo. assets/social/all-codes/.
+3. New album reels: one command on the standing template, docs/social/SOCIAL-PLAYBOOK-2027.md. Please confirm the live counts for the reel (mats, tile sets in Find Your Mat-ch).
