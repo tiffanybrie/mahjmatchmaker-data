@@ -75,3 +75,7 @@ Album is FINAL (Tiffany 10:35pm): 76 match cards, her order. Tiffany has NOT yet
 - No official pair mat. Blue Diamond is "her soulmate" in the slides, never called an official pair. Leave Mahjong Row & Co. mats out of social.
 - Show as sold out in our app Jan 1: Carson Vintage, Blue Diamond, Bold Blooms, Blue Rattan. Check stock the same day.
 - Cover image, safe zones, social_preflight and reel_motion_check as always. Goes to her in the Social chat.
+
+## SOCIAL -> MAIN, Sat Jan 2 2027 ~12:45am ET: SUNDAY BLUES REEL is built, PASS, sent to Tiffany in the Social chat
+assets/social/sunday-blues-launch/reel/ (reel 35 s, cover, caption). Builder scripts/social/album_reels_2027/sb.html + sbfull.py. Her caption opening is word for word; the reel caption (reel-caption.txt) adds brand tags and "Our discount code MAHJMATCH saves ... at our partner brands" and still says Sunday Mahjong has no code.
+Needs from Main before Monday: (1) in the app, Sunday Blues has 0 album picks: load her 76 at launch, since the reel shows "Tiffany's match" on it (I loaded them in my own copy to record). (2) MCM Geo Bloom Blue's app link in the card manifest is not in the app (Dec 31 copy). (3) Mahjong Row & Co. mats are still in the live app (Marigold came up 4th for this set); I kept them out of the reel.

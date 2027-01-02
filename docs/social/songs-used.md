@@ -55,3 +55,5 @@
 - Drake: Hold On, We’re Going Home (Drake)
 - Emerald: You’re the One That I Want (John Travolta & Olivia Newton-John)
 - Lagoon: Kiss the Girl (Samuel E. Wright)
+
+- Sunday Blues launch reel: Blue (Da Ba Dee) (Eiffel 65), her pick Jan 1 2027

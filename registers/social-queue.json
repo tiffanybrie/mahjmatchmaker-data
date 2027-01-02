@@ -508,6 +508,16 @@
    "checkedAt": "2027-01-02T04:26:58Z",
    "fails": [],
    "note": "video lives on https://claude.ai/artifact/HsiPU7hApji96zEtfD7NSA#osler (not in git); she posts it"
+  },
+  {
+   "piece": "Sunday Blues launch reel",
+   "kind": "reel",
+   "file": "assets/social/sunday-blues-launch/reel/sunday-blues-reel.mp4",
+   "onHQ": true,
+   "result": "PASS",
+   "checkedAt": "2027-01-02T04:38:19Z",
+   "fails": [],
+   "note": "35 s, cut on a 14-frame beat (128.6 a minute) for Blue (Da Ba Dee); waiting on her look"
   }
  ]
 }
