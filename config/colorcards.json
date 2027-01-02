@@ -529,13 +529,14 @@
    },
    "mats": [
     "Brownstone Bloom",
-    "Autumn Saffron",
+    "Scarlett",
     "Mocha Bloom Light"
    ],
    "mat_imgs": {
     "Brownstone Bloom": "assets/colorcards/brownstone-bloom/mats/brownstone-bloom-anders-ruff.jpg",
     "Autumn Saffron": "assets/colorcards/brownstone-bloom/mats/autumn-saffron-mahjong-row-co.jpg",
-    "Mocha Bloom Light": "assets/colorcards/brownstone-bloom/mats/mocha-bloom-light-mahjong-row-co.jpg"
+    "Mocha Bloom Light": "assets/colorcards/brownstone-bloom/mats/mocha-bloom-light-mahjong-row-co.jpg",
+    "Scarlett": "assets/colorcards/deco/mats/britt-mills-scarlett.jpg"
    },
    "shop": "Code MAHJMATCH on partner mats & racks",
    "shop_m": "Code MAHJMATCH on partner mats & racks",
@@ -1553,8 +1554,8 @@
    ],
    "mats": [
     "Art Deco Gold Fans",
-    "Deco Dragon (Mulberry)",
-    "Trent Midnight"
+    "Deco Deep & Gold",
+    "Deco Dragon (Mulberry)"
    ],
    "mat_imgs": {
     "Peacock Garden": "assets/colorcards/deco/mats/britt-mills-peacock-garden.jpg",
@@ -1671,7 +1672,8 @@
     "Blue Blooms": "assets/albums/deco-indigo/adds/peace-love-mahjong-blue-blooms.jpg",
     "Blue Stripes": "assets/albums/deco-indigo/adds/peace-love-mahjong-blue-stripes.jpg",
     "Snowflake Reindeer Lodge Double-Sided Leatherette": "assets/colorcards/deco/mats/mahjong-register-snowflake-reindeer-lodge-double-sided-leatherette.jpg",
-    "Love & Light": "assets/colorcards/deco/mats/peace-love-mahjong-love-and-light.jpg"
+    "Love & Light": "assets/colorcards/deco/mats/peace-love-mahjong-love-and-light.jpg",
+    "Deco Deep & Gold": "assets/albums/sunday-blues/adds/the-mahjong-house-deco-deep-and-gold-pattern-side.jpg"
    },
    "shop": "Shop Deco · Bam Bird Boutique",
    "shop_m": "Shop Deco · Bam Bird Boutique",
@@ -1856,7 +1858,7 @@
    "name": "Sadie Jane",
    "col": "#37709a",
    "brand": "Oh My Mahjong",
-   "sub": "Blush pink backs with denim and pale blue stripe layers",
+   "sub": "Blush backs, denim & pale blue stripes",
    "backs": [
     [
      "BLUSH PINK",
@@ -1913,18 +1915,22 @@
    ],
    "mats": [
     "Serendipity",
-    "Petalwing",
-    "Pink & Blue Grandmillennial"
+    "Heron",
+    "Vivara"
    ],
    "mat_imgs": {
     "Serendipity": "assets/colorcards/sadie-jane/mats/serendipity.jpg",
     "Petalwing": "assets/colorcards/sadie-jane/mats/virora-mahjong-petalwing.jpg",
-    "Pink & Blue Grandmillennial": "assets/albums/sadie-jane/adds/mahj-and-moon-pink-blue-grandmillennial.jpg"
+    "Pink & Blue Grandmillennial": "assets/albums/sadie-jane/adds/mahj-and-moon-pink-blue-grandmillennial.jpg",
+    "Grandmillennial": "assets/albums/sadie-jane/adds/mahj-and-moon-pink-blue-grandmillennial.jpg",
+    "Heron": "assets/colorcards/sadie-jane/mats/heron.jpg",
+    "Vivara": "assets/colorcards/sadie-jane/mats/oh-my-mahjong-vivara.jpg"
    },
    "shop": "Shop Sadie Jane · Oh My Mahjong",
    "shop_m": "Shop Sadie Jane · Oh My Mahjong",
    "draft": "Nov 23 2026: racks = her Ballet Pink + French Blue; top 3 mats = the first three for-sale mats in her review order at 1pm (Serendipity, Heron, Vivara; Peri-twinkle is retired so it is skipped). Re-check against her FINAL order after she taps Done. | Nov 23 6:55pm: top 3 = her FINAL album order (Serendipity, Petalwing, Pink & Blue Grandmillennial).",
-   "racks_by": "Tiffany Nov 22 2026 1:10am: 'My rack choice is ballet pink with the French blue.' (Ballet Pink colour reset to blush #F5D6E0 the same night)"
+   "racks_by": "Tiffany Nov 22 2026 1:10am: 'My rack choice is ballet pink with the French blue.' (Ballet Pink colour reset to blush #F5D6E0 the same night)",
+   "mats_source": "the page's first section is Oh My Mahjong matches; its first three that are not retired (Jan 1 2027)"
   },
   "beaumont": {
    "name": "Beaumont",

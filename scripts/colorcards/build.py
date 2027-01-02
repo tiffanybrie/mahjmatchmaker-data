@@ -181,9 +181,10 @@ def desktop(S, out):
     for _i, _t in enumerate(_sl): d.text((66, 369 - dy + _i * 38), _t, font=lora(29), fill=GREY)
     label(c, d, 70, 445, lab('backs'), P('Poppins-Bold.ttf', 26), NAVY, 6); d = ImageDraw.Draw(c)
     for i, (n, h, role, *tx) in enumerate(S['backs']):
-        x = 70 + i * 190; d.rounded_rectangle((x, 482, x + 170, 652), radius=16, fill=hx(h), outline=EDGE if pale(h) else None, width=3)
-        if tx: _tex(c, tx[0], (x, 482, x + 170, 652), 16); d = ImageDraw.Draw(c)
-        d.text((x + 85, 675), n, font=P('Poppins-Medium.ttf', 21), fill=NAVY, anchor='mm'); d.text((x + 85, 704), role, font=P('Poppins-Regular.ttf', 18), fill=(90, 90, 100), anchor='mm')
+        _w, _g = (128, 150) if len(S['backs']) >= 4 else (170, 190)  # Jan 1 2027: a 4th swatch ran under the tile circle (Sadie Jane)
+        x = 70 + i * _g; d.rounded_rectangle((x, 482, x + _w, 652), radius=16, fill=hx(h), outline=EDGE if pale(h) else None, width=3)
+        if tx: _tex(c, tx[0], (x, 482, x + _w, 652), 16); d = ImageDraw.Draw(c)
+        d.text((x + _w // 2, 675), n, font=P('Poppins-Medium.ttf', 21 if _w > 150 else 17), fill=NAVY, anchor='mm'); d.text((x + _w // 2, 704), role, font=P('Poppins-Regular.ttf', 18 if _w > 150 else 16), fill=(90, 90, 100), anchor='mm')
     label(c, d, 70, 757, lab('faces'), P('Poppins-Bold.ttf', 26), NAVY, 6); d = ImageDraw.Draw(c)
     F = S['faces']; per = 3 if len(F) > 4 else 2 if len(F) == 4 else 3
     if len(F) > 6:  # Oct 29: 7-8 faces (Sunday sets) = 4 per row, smaller dots, so 2 rows fit
