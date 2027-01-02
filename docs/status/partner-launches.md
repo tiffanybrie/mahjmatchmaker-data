@@ -1,31 +1,28 @@
-# Partner launches & restocks (2027-01-01 23:24 UTC)
+# Partner launches & restocks (2027-01-02 14:24 UTC)
 
-## Since last run: 1 to act on
-- **NEW** Mac + Miller Mahjong · Red, White, & Blues Collection Tile Set | Midnight Tide (tiles) · https://www.macandmillermahjong.com/products/perfectly-imperfect-red-white-blues-collection-tile-set-midnight-tide-copy
+## Since last run: 0 to act on
 
 ## Created/published in the last 7 days (tiles, mats, racks)
-- 2027-01-01 · Mac + Miller Mahjong · Red, White, & Blues Collection Tile Set | Midnight Tide (tiles) · NOT available · https://www.macandmillermahjong.com/products/perfectly-imperfect-red-white-blues-collection-tile-set-midnight-tide-copy
-- 2026-12-30 · Bird & Bamboo · Imperfect DOUBLE Wood Stained Mahjong Racks & Pushers with Rack Bag (rack) · available · https://birdandbamboo.com/products/imperfect-double-wood-stained-mahjong-racks-pushers-with-rack-bag
-- 2026-12-30 · Bird & Bamboo · "Imperfect" Wood Stained Mahjong Rack & Pusher Set w/ Rack Bag (rack) · available · https://birdandbamboo.com/products/imperfect-wood-stained-mahjong-rack-pusher-set-w-rack-bag
-- 2026-12-30 · Mac + Miller Mahjong · Red, White, & Blues Collection The Beach Buzz Mahjong Mat (mat) · available · https://www.macandmillermahjong.com/products/red-white-blues-collection-mahjong-mat-copy
-- 2026-12-29 · Mac + Miller Mahjong · Red, White, & Blues Collection Mahjong Mat (mat) · available · https://www.macandmillermahjong.com/products/perfectly-imperfect-collection-discounted-red-white-blues-collection-mahjong-mat-copy
+- 2026-12-30 · Spools · Travel Mahjong Tiles - Texas (travel tiles) · available · https://spools.com/products/travel-mahjong-tiles-texas
+- 2026-12-30 · Spools · Travel Mahjong Tiles - Groovy (travel tiles) · available · https://spools.com/products/travel-mahjong-tiles-groovy
+- 2026-12-26 · Spools · Travel Mahjong Tiles - Traditional Monogrammed (travel tiles) · available · https://spools.com/products/travel-mahjong-tiles-traditional-monogrammed
 
 ## Stores
 - amahjline.com: not checkable (not Shopify or blocked)
-- birdandbamboo.com: ok 67 products
-- birdbamtiles.com: ok 21 products
+- birdandbamboo.com: not checkable (not Shopify or blocked)
+- birdbamtiles.com: not checkable (not Shopify or blocked)
 - bloomjong.com: not checkable (not Shopify or blocked)
 - brittmillsdesign.com: not checkable (not Shopify or blocked)
 - lemondropmahjongco.com: not checkable (not Shopify or blocked)
 - letsbebesties.com: not checkable (not Shopify or blocked)
-- mahjandvine.com: not checkable (not Shopify or blocked)
+- mahjandvine.com: ok 22 products
 - mahjilune.com: not checkable (not Shopify or blocked)
 - mahjmood.com: not checkable (not Shopify or blocked)
 - mahjongco.com: not checkable (not Shopify or blocked)
 - mahjongregister.com: not checkable (not Shopify or blocked)
 - mahjongstudios.com: not checkable (not Shopify or blocked)
 - mahjpit.co: not checkable (not Shopify or blocked)
-- mahjsquadshop.com: ok 63 products
+- mahjsquadshop.com: not checkable (not Shopify or blocked)
 - maisonmahj.com: not checkable (not Shopify or blocked)
 - minimahjer.com: not checkable (not Shopify or blocked)
 - missmahjong.com: not checkable (not Shopify or blocked)
@@ -37,7 +34,7 @@
 - shop.brewtifully.com: not checkable (not Shopify or blocked)
 - soireeallday.co: not checkable (not Shopify or blocked)
 - splashofcolorco.com: not checkable (not Shopify or blocked)
-- spools.com: not checkable (not Shopify or blocked)
+- spools.com: ok 105 products
 - sundaymahjong.com: not checkable (not Shopify or blocked)
 - sweetjojomahjong.com: not checkable (not Shopify or blocked)
 - talamahj.com: not checkable (not Shopify or blocked)
@@ -53,10 +50,10 @@
 - www.fait-a-main.com: not checkable (not Shopify or blocked)
 - www.hiphipmahjong.com: not checkable (not Shopify or blocked)
 - www.letsmahj-on.com: not checkable (not Shopify or blocked)
-- www.macandmillermahjong.com: ok 52 products
+- www.macandmillermahjong.com: not checkable (not Shopify or blocked)
 - www.mahjongbysi.com: not checkable (not Shopify or blocked)
 - www.middleandmainmahjong.com: not checkable (not Shopify or blocked)
 - www.ohmymahjong.com: not checkable (not Shopify or blocked)
 - www.viroramahjong.com: not checkable (not Shopify or blocked)
-- www.ymimports.com: not checkable (not Shopify or blocked)
+- www.ymimports.com: ok 435 products
 - yolomahjong.com: not checkable (not Shopify or blocked)
