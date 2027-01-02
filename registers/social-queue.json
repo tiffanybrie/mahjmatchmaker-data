@@ -513,11 +513,11 @@
    "piece": "Sunday Blues launch reel",
    "kind": "reel",
    "file": "assets/social/sunday-blues-launch/reel/sunday-blues-reel.mp4",
-   "onHQ": true,
-   "result": "PASS",
+   "onHQ": false,
+   "result": "DRAFT",
    "checkedAt": "2027-01-02T04:38:19Z",
    "fails": [],
-   "note": "35 s, cut on a 14-frame beat (128.6 a minute) for Blue (Da Ba Dee); waiting on her look"
+   "note": "v2 rejected by Tiffany Jan 2 1:07am; song-led rebuild, draft 1 sent, waiting on her photos + final carousel"
   }
  ]
 }
