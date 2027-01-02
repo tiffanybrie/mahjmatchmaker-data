@@ -17,7 +17,7 @@
 - Day 10 Tinselle Ruby: Christmas (Baby Please Come Home) (Darlene Love), Merry Christmas Everyone (Shakin' Stevens), Step Into Christmas (Elton John)
 - Day 12 Apres Ski Club: Baby, It's Cold Outside (Ella Fitzgerald & Louis Jordan), Cozy Little Christmas (Katy Perry), Have Yourself a Merry Little Christmas (Judy Garland)
 
-## 33 album reels, songs SUGGESTED Jan 1 2027 (never suggest again)
+## 37 album reels, songs SUGGESTED Jan 1 2027 (never suggest again)
 - Gemma: Diamonds (Rihanna)
 - Lilac Soirée: Lavender Haze (Taylor Swift)
 - Taylor: Love Story (Taylor Swift)
@@ -51,3 +51,7 @@
 - Moonlight: Moondance (Van Morrison)
 - Lola: Whatever Lola Wants (Sarah Vaughan)
 - Osler: I’m Yours (Jason Mraz)
+- Amara: Lovefool (The Cardigans)
+- Drake: Hold On, We’re Going Home (Drake)
+- Emerald: You’re the One That I Want (John Travolta & Olivia Newton-John)
+- Lagoon: Kiss the Girl (Samuel E. Wright)

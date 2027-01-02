@@ -1,9 +1,10 @@
-# posting order: 1 first (bottom of profile), 33 last (top). Each 3 = one grid row, purple up to blue. Browns by COVER colour.
+# posting order: 1 first (bottom of profile), 37 last (top). Purple up to blue, browns by COVER colour.
 POST=[
 ('gemma', 'Diamonds', 'Rihanna'),
 ('lilac-soiree', 'Lavender Haze', 'Taylor Swift'),
 ('taylor', 'Love Story', 'Taylor Swift'),
 ('dandy', 'Sugar', 'Maroon 5'),
+('amara', 'Lovefool', 'The Cardigans'),
 ('glitterville', 'Material Girl', 'Madonna'),
 ('spring-love', 'Can’t Take My Eyes Off You', 'Frankie Valli'),
 ('pearlescent', 'Chapel of Love', 'The Dixie Cups'),
@@ -21,10 +22,13 @@ POST=[
 ('pippa', 'Yellow', 'Coldplay'),
 ('limoncello', 'That’s Amore', 'Dean Martin'),
 ('palm-royale', 'Kokomo', 'The Beach Boys'),
+('drake', 'Hold On, We’re Going Home', 'Drake'),
 ('willow', 'willow', 'Taylor Swift'),
 ('malachite', 'I Only Have Eyes for You', 'The Flamingos'),
+('emerald', 'You’re the One That I Want', 'John Travolta & Olivia Newton-John'),
 ('jasmine', 'A Whole New World', 'Peabo Bryson & Regina Belle'),
 ('shangri-la', 'Heaven Is a Place on Earth', 'Belinda Carlisle'),
+('lagoon', 'Kiss the Girl', 'Samuel E. Wright'),
 ('seabreeze', 'Beyond the Sea', 'Bobby Darin'),
 ('birdie', 'Birds of a Feather', 'Billie Eilish'),
 ('gatsby', 'It Had to Be You', 'Harry Connick Jr.'),

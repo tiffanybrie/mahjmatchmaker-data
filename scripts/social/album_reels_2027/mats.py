@@ -13,11 +13,11 @@ with sync_playwright() as p:
         L=[]
         for k in o[:40]:
             x=I[k]
-            if not x.get('n') or not x.get('pa') or x.get('nc') or x.get('hol') or re.search('Mahjong Studios|Splash|Sunday Mahjong|Yellow Mountain|Tigre',x.get('bn','')) or re.search('Vegan Leather|Cognac|Caroline in Peacock|Bow and Bloom|Painted Water',x['n']): continue
+            if not x.get('n') or not x.get('pa') or x.get('nc') or x.get('hol') or re.search('Mahjong Studios|Splash|Sunday Mahjong|Yellow Mountain|Tigre',x.get('bn','')) or re.search('Vegan Leather|Cognac|Caroline in Peacock|Bow and Bloom|Painted Water|Watercolor Blooms|Passion Pink|Origami Berry',x['n']): continue
             L.append(dict(rt=bool(x.get('rt') or 'retired' in x['n'].lower()),k=k,n=x['n'].replace(' (retired)',''),b=x['bn'],f=x['f'],w=x['w'],h=x['h'],rk=rk[k]))
-        A=[x for x in L if not x['rt']][:9]; L=A if len(A)>=6 else sorted(A+[x for x in L if x['rt']][:6-len(A)],key=lambda x:o.index(x['k']))
-        out[s]=dict(n=len(o),tc=d[s][1]['tc'],maker=d[s][1]['maker'],L=L[:9]); print(s,len(o),[(x['n'],x['b'][:12],x['w']) for x in L[:9]])
-        for x in L[:9]: need[x['k']]=x['f']
+        A=[x for x in L if not x['rt']][:13]; L=A if len(A)>=6 else sorted(A+[x for x in L if x['rt']][:6-len(A)],key=lambda x:o.index(x['k']))
+        out[s]=dict(n=len(o),tc=d[s][1]['tc'],maker=d[s][1]['maker'],L=L[:13]); print(s,len(o),[(x['n'],x['b'][:12],x['w']) for x in L[:9]])
+        for x in L[:13]: need[x['k']]=x['f']
     json.dump(out,open('../y/sets.json','w'))
     for k,f in need.items():
         fn='../y/mats/'+re.sub('[^a-z0-9]+','-',k.lower())[-90:]+'.png'

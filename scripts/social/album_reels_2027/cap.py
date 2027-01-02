@@ -28,7 +28,7 @@ def cap(p,slug):
     def st(name,off):
         g.evaluate(f"scrollTo(0,{TOP}.getBoundingClientRect().top+scrollY-{off})"); g.wait_for_timeout(3500)
         r=g.evaluate(f"""()=>{{const c={TOP},R=e=>{{const r=e.getBoundingClientRect();return [r.x,r.y,r.width,r.height]}};const f=s=>[...document.querySelectorAll('#s-mats '+s)].filter(b=>b.offsetParent);return {{card:R(c),id:c.dataset.id,yes:f('button.yes').map(R)[0],no:f('button.no').map(R)[0],her:f('button.her').map(R)[0],imgs:[...c.querySelectorAll('img')].map(i=>i.naturalWidth),txt:c.innerText.slice(0,120)}}}}"""); g.screenshot(path=O+name+'.png'); meta[name]=r; return r
-    BAD=re.compile('Persimmon|Orange|Sold out|Retired|Tigre|Corner view|Splash|Mahjong Studios',re.I); seen=[]
+    BAD=re.compile('Persimmon|Orange|Sold out|Retired|Tigre|Corner view|Splash|Mahjong Studios|Not available',re.I); seen=[]
     g.evaluate("S.mode='table';renderAll()"); g.wait_for_timeout(4500); k=0
     for tr in range(14):
         r=st(f'table{k}',52) if g.evaluate('()=>!!'+TOP) else None

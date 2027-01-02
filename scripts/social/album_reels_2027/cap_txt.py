@@ -18,7 +18,7 @@ def brands(k):
     return list(dict.fromkeys(L))
 def cap(k):
     p=next((x for x in IG if (x['caption'] or '') and not x['isReel'] and re.search(re.escape(nm(k))+r' Tiles[ :(]',x['caption'])),None); c=p['caption'] if p else ''
-    emo=re.match(r'^[^\w\s]+',c); emo=emo[0] if emo else '🀄'; he='matched with him' in c; s=spec(k); maker=S[k]['maker']
+    emo=re.match(r'^[^\w\s]+',c); emo=emo[0] if emo else {'lagoon':'🩵','drake':'🦆','amara':'💗','emerald':'💚'}.get(k,'🀄'); he='matched with him' in c; s=spec(k); maker=S[k]['maker']
     P=[x for i,x in enumerate(picks(k)) if os.path.exists(f'new/{k}-{i}.png')][:3]; a=[CC.short(x['n']) for x in P]
     l=f"{emo} {nm(k)} Mahjong Tiles by {maker}\n{maker} discount code MAHJMATCH saves 10%\n\n"
     o,p2=('him','his') if he else ('her','her'); N=nm(k); T=f"{a[0]}, {a[1]} and {a[2]}"; i=ORDER.index(k); c=s['cnt']

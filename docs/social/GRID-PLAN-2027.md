@@ -12,9 +12,9 @@
 - Rainbow order by tile back colour. Grid clean-up goes to the PROFILE ONLY: no Facebook, Stories or Threads. She posts these herself. (Dec 30, Jan 1)
 - New tile sets and restocks get a real post, not a silent one. Every Oh My Mahjong set should have at least one real post. (Dec 30)
 
-## Catch-up batch (built Jan 1-2 2027)
-33 albums were a picture with no reel. Each now has a reel and cover: assets/social/album-reels-2027/<set>. She posts the reel to the profile, then removes or archives the old picture, in the order of the HQ Social numbers.
-Not in the batch: Cypress Forest (no live album page). Lagoon, Drake, Amara and Emerald have 2025 reels with the old look: next batch.
+## Catch-up batch (built Jan 1 2027)
+37 reels: 33 albums that were a picture with no reel, plus Lagoon, Drake, Amara and Emerald (2025 reels with the old look). Post number 1 to 37 in order: purple at the bottom, blue at the top, which runs straight into January Blues. Order and songs: assets/social/album-reels-2027/reels.json. Videos: https://claude.ai/artifact/HsiPU7hApji96zEtfD7NSA. She posts each to the profile, then archives the old picture or reel.
+Not in the batch: Cypress Forest (no live album page).
 
 ## Themes
 - JANUARY BLUES (public name): Sunday Blues first, then Mod French Blue. Opens with its own intro piece; "from the vault" blues go to stories and a highlight.

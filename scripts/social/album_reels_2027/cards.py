@@ -13,7 +13,7 @@ fn=lambda k:'mats/'+re.sub('[^a-z0-9]+','-',k.lower())[-90:]+'.png'
 def picks(s):
     L=[x for x in S[s]['L'] if os.path.exists(fn(x['k']))]; big=[x for x in L if min(Image.open(fn(x['k'])).size)>=860]; return (big if len(big)>=4 else L)[:8]
 def spec(s):
-    C=[]; t=[r for r in (F.get(s) or []) if 'Tigre' not in r] or {'shangri-la':['Oh My Mahjong White Acrylic','Peace Love Mahjong Oak'],'preppy-soiree':['Oh My Mahjong White Acrylic','Peace Love Mahjong Oak']}.get(s)
+    C=[]; t=[r.replace('Mahjong Row & Co. Scalloped Tortoise','Oh My Mahjong Tortoise Shell') if s=='amara' else r for r in (F.get(s) or []) if 'Tigre' not in r] or {'shangri-la':['Oh My Mahjong White Acrylic','Peace Love Mahjong Oak'],'preppy-soiree':['Oh My Mahjong White Acrylic','Peace Love Mahjong Oak']}.get(s)
     for i,x in enumerate(picks(s)):
         bb=['Bird & Bamboo '+r[3:] for r in x['rk'] if r.startswith('bb:') and r[3:] in BB]
         racks=(t or bb)[:3]; mr=[b for b in bb if b not in racks][:2]
