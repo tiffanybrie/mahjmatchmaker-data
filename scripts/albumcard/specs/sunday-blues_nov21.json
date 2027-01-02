@@ -61,43 +61,6 @@
    "mat_racks_by": "Tiffany saw round 1, no change asked"
   },
   {
-   "group": "yours",
-   "name": "Gold",
-   "brand": "Mahjong Register",
-   "img": "assets/albums/sunday-blues/mats/mahjong-register-gold.jpg",
-   "why": "Your add from the catalog search (round 2).",
-   "retired": false,
-   "fym": "mahjongregister.com/pre-order-gold-leatherette-mahjong-mat-33-x-33-estimated-ship-oct-9th-copy",
-   "lowres": false,
-   "holiday": false,
-   "her_pick": true,
-   "mat_racks": [
-    "Mahjong Register Cane Cabana",
-    "Bam Bird Boutique Walnut"
-   ],
-   "mat_racks_by": "Tiffany kept these round 3",
-   "her_note": "also add a card for PLM's gold mat and I'll decide if I like it or Mahjong Register's more"
-  },
-  {
-   "group": "yours",
-   "name": "Vegan Leather – Metallic",
-   "brand": "Peace Love Mahjong",
-   "short": "Metallic Gold Leather",
-   "img": "assets/albums/sunday-blues/mats/peace-love-mahjong-vegan-leather-metallic.jpg",
-   "why": "You asked to see it next to Mahjong Register Gold.",
-   "retired": false,
-   "fym": "peacelovemahjong.com/leather-mat-with-mat-tube?v=67801473810724",
-   "lowres": false,
-   "holiday": false,
-   "her_pick": true,
-   "added_after_review": "2027-01-01",
-   "mat_racks": [
-    "Mahjong Register Cane Cabana",
-    "Bam Bird Boutique Walnut"
-   ],
-   "mat_racks_by": "same racks as Mahjong Register Gold, so only the mat differs"
-  },
-  {
    "group": "new",
    "name": "Porcelain Blue",
    "brand": "Silk Mahjong",
@@ -278,23 +241,39 @@
    "mat_racks_by": "Tiffany saw round 1, no change asked"
   },
   {
-   "group": "new",
-   "name": "Blue Abstract · Floral Print",
-   "brand": "Sweet Jojo Mahjong",
-   "img": "assets/albums/sunday-blues/mats/sweet-jojo-blue-abstract-floral.jpg",
-   "why": "Ivory center, deep blue border and gold line, like the tile faces.",
+   "group": "yours",
+   "name": "Vegan Leather – Metallic",
+   "brand": "Peace Love Mahjong",
+   "short": "Metallic Gold Leather",
+   "img": "assets/albums/sunday-blues/mats/peace-love-mahjong-vegan-leather-metallic.jpg",
+   "why": "You asked to see it next to Mahjong Register Gold.",
+   "retired": false,
+   "fym": "peacelovemahjong.com/leather-mat-with-mat-tube?v=67801473810724",
+   "lowres": false,
+   "holiday": false,
+   "her_pick": true,
+   "mat_racks": [
+    "Mahjong Register Cane Cabana",
+    "Bam Bird Boutique Walnut"
+   ],
+   "mat_racks_by": "same racks as Mahjong Register Gold, so only the mat differs"
+  },
+  {
+   "group": "yes",
+   "name": "Heron Landing",
+   "brand": "Mahjong Moxie",
+   "card": "assets/cards/sunday-blues/sunday-blues-mahjong-tiles-mahjong-moxie-heron-landing-mat.jpg",
+   "why": "Her Oct 29 swipe-book yes",
    "retired": false,
    "tnt": false,
-   "fym": "sweetjojomahjong.com/mahjmat-abstract-bu-elephant-mahjong-mat-for-table",
-   "holiday": false,
-   "short": "Blue Abstract Floral",
+   "order": 46,
+   "img": "assets/albums/sunday-blues/mats/mahjong-moxie-heron-landing.jpg",
+   "fym": "www.mahjong-moxie.com/heron-landing-mat",
    "mat_racks": [
-    "Bird & Bamboo Coral",
-    "Bird & Bamboo Butter"
+    "Bird & Bamboo Dark Navy",
+    "Bird & Bamboo Pistachio"
    ],
-   "mat_racks_by": "Tiffany saw round 1, no change asked",
-   "card": "assets/cards/sunday-blues/sunday-blues-mahjong-tiles-sweet-jojo-mahjong-blue-abstract-floral-print-mat.jpg",
-   "order": 57
+   "mat_racks_by": "Tiffany saw round 1, no change asked"
   },
   {
    "group": "new",
@@ -315,6 +294,43 @@
    "added_round": 2
   },
   {
+   "group": "new",
+   "name": "Northpoint Club",
+   "brand": "Bougie Mahjong",
+   "img": "assets/albums/sunday-blues/mats/x4-bougie-mahjong-northpoint-club.jpg",
+   "why": "Ivory with a navy and gold compass.",
+   "retired": false,
+   "fym": "bougiemahjong.com/northpoint-club-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "partner": false,
+   "mat_racks": [
+    "Mahjong Register Admiral Navy",
+    "Mahjong Register Cane Cabana"
+   ],
+   "mat_racks_by": "Main Jan 1 2027, by eye from the mat",
+   "added_round": 2
+  },
+  {
+   "group": "new",
+   "name": "Blue Abstract · Floral Print",
+   "brand": "Sweet Jojo Mahjong",
+   "img": "assets/albums/sunday-blues/mats/sweet-jojo-blue-abstract-floral.jpg",
+   "why": "Ivory center, deep blue border and gold line, like the tile faces.",
+   "retired": false,
+   "tnt": false,
+   "fym": "sweetjojomahjong.com/mahjmat-abstract-bu-elephant-mahjong-mat-for-table",
+   "holiday": false,
+   "short": "Blue Abstract Floral",
+   "mat_racks": [
+    "Bird & Bamboo Coral",
+    "Bird & Bamboo Butter"
+   ],
+   "mat_racks_by": "Tiffany saw round 1, no change asked",
+   "card": "assets/cards/sunday-blues/sunday-blues-mahjong-tiles-sweet-jojo-mahjong-blue-abstract-floral-print-mat.jpg",
+   "order": 57
+  },
+  {
    "group": "yes",
    "name": "Winslow 1920 Navy",
    "brand": "Ozark Mahjongg",
@@ -328,23 +344,6 @@
    "mat_racks": [
     "Bird & Bamboo White",
     "Bird & Bamboo Blackboard Black"
-   ],
-   "mat_racks_by": "Tiffany saw round 1, no change asked"
-  },
-  {
-   "group": "yes",
-   "name": "Heron Landing",
-   "brand": "Mahjong Moxie",
-   "card": "assets/cards/sunday-blues/sunday-blues-mahjong-tiles-mahjong-moxie-heron-landing-mat.jpg",
-   "why": "Her Oct 29 swipe-book yes",
-   "retired": false,
-   "tnt": false,
-   "order": 46,
-   "img": "assets/albums/sunday-blues/mats/mahjong-moxie-heron-landing.jpg",
-   "fym": "www.mahjong-moxie.com/heron-landing-mat",
-   "mat_racks": [
-    "Bird & Bamboo Dark Navy",
-    "Bird & Bamboo Pistachio"
    ],
    "mat_racks_by": "Tiffany saw round 1, no change asked"
   },
@@ -496,24 +495,6 @@
   },
   {
    "group": "new",
-   "name": "Northpoint Club",
-   "brand": "Bougie Mahjong",
-   "img": "assets/albums/sunday-blues/mats/x4-bougie-mahjong-northpoint-club.jpg",
-   "why": "Ivory with a navy and gold compass.",
-   "retired": false,
-   "fym": "bougiemahjong.com/northpoint-club-mahjong-mat",
-   "lowres": false,
-   "holiday": false,
-   "partner": false,
-   "mat_racks": [
-    "Mahjong Register Admiral Navy",
-    "Mahjong Register Cane Cabana"
-   ],
-   "mat_racks_by": "Main Jan 1 2027, by eye from the mat",
-   "added_round": 2
-  },
-  {
-   "group": "new",
    "name": "Chinoiserie Classic",
    "brand": "Mac + Miller Mahjong",
    "img": "assets/albums/sunday-blues/mats/mac-and-miller-chinoiserie-classic.jpg",
@@ -658,6 +639,24 @@
    "mat_racks_by": "Tiffany saw round 1, no change asked",
    "card": "assets/cards/sunday-blues/sunday-blues-mahjong-tiles-mahj-mood-lake-day-mat.jpg",
    "order": 60
+  },
+  {
+   "group": "yours",
+   "name": "Gold",
+   "brand": "Mahjong Register",
+   "img": "assets/albums/sunday-blues/mats/mahjong-register-gold.jpg",
+   "why": "Your add from the catalog search (round 2).",
+   "retired": false,
+   "fym": "mahjongregister.com/pre-order-gold-leatherette-mahjong-mat-33-x-33-estimated-ship-oct-9th-copy",
+   "lowres": false,
+   "holiday": false,
+   "her_pick": true,
+   "mat_racks": [
+    "Mahjong Register Cane Cabana",
+    "Bam Bird Boutique Walnut"
+   ],
+   "mat_racks_by": "Tiffany kept these round 3",
+   "her_note": "also add a card for PLM's gold mat and I'll decide if I like it or Mahjong Register's more"
   },
   {
    "group": "yes",
