@@ -1,0 +1,8 @@
+{
+ "_about": "Products at partner stores where MAHJMATCH does not apply, by store host. Brand Watch shows them with no '% off' and links them with our affiliate ref, not the discount link. Add a line when Tiffany or the brand says so. Never test a code in a cart.",
+ "hosts": {
+  "missmahjong.com": [
+   {"match": "starter-set", "ref": "ref=mahjmatch", "why": "Tiffany Jan 1 2027 7:53pm ET: our code doesn't work on the starter sets (already a bundle price)"}
+  ]
+ }
+}

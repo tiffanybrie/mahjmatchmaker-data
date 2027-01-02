@@ -72,7 +72,20 @@ def bcode(brand):   # Nov 11 4:41pm: each brand's OWN code (Yellow Mountain = MA
     k = _ckey(brand); k2 = _ckey(_CTA.get(k, brand))
     t = next((v for kk, v in (_CT.get('terms') or {}).items() if _ckey(kk) in (k, k2)), {}) or {}
     return t.get('code') if t.get('code') and ' ' not in str(t.get('code')) else 'MAHJMATCH'
+# Jan 1 2027 7:53pm (Tiffany): Miss Mahjong's starter sets showed '10% off' here but our code does not work on them. config/code-exclusions.json
+# lists such products: no '% off', and the link carries our affiliate ref instead of the discount link.
+try: _EXCL = json.load(open(R + 'config/code-exclusions.json'))['hosts']
+except FileNotFoundError: _EXCL = {}
+def excluded(u):
+    u = (u or '').replace('%2F', '/'); m = re.search(r'/products/([^/?#%]+)', u)
+    for h, L in _EXCL.items():
+        if m and h in u:
+            for r in L:
+                if r['match'] in m.group(1): return f'https://{h}/products/{m.group(1)}?{r["ref"]}'
+    return None
 def shop(x):
+    _ex = excluded(x.get('buy') or x.get('url'))
+    if _ex: return (_ex, False), None
     if x.get('nocode') and x.get('buy'): return (x['buy'], False), None   # Nov 13: a sale our code can't be used with (Bespoke BF Nov 12-22): plain link, no code line
     r = route(x['brand']); hosts = r.get('store_hosts') or []; BC = quote(bcode(x['brand']))
     b = x.get('buy') or ''
@@ -592,7 +605,7 @@ if _feed_items:
         if _rows: _fg += (f'<div class="bw2-fb" data-b="{bslug(_fb)}"><h3 class="bw2-fbh">{e(_fb)} <a href="{_fcp}">{e(_fb)} discount code: {e(bcode(_fb))}</a></h3>'
                           f'<div class="bw2-rows">{"".join(_frow(i) for i in _rows)}</div></div>')
     _feedhtml = ('<section class="bw2-feed" id="latest-from-top-brands"><h2 class="bw2-h2">Latest from our top brands</h2>'
-                 f'<p class="bw2-feedp">The {_FEED_N} newest listings and restocks at each store, read from the stores every day. Code <b>MAHJMATCH</b> saves 10% or more on all of them.</p>' + _fg + '</section>')
+                 f'<p class="bw2-feedp">The {_FEED_N} newest listings and restocks at each store, read from the stores every day. Code <b>MAHJMATCH</b> works on every item marked with a discount.</p>' + _fg + '</section>')
     print('BRAND WATCH feed:', {b: sum(1 for i in _feed_items if i['brand'] == b) for b, _, _ in _FEED_BRANDS})
 # --- PARTNER BRAND CODES, SHORT LIST (Tiffany Dec 31 2026 2:07am: the code image "the same way that we show it on the discount code page",
 # then "relisting the codes by name with each brand and what the exact discount code is under that image ... an abbreviated version").

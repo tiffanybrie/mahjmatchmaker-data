@@ -389,6 +389,10 @@ except Exception as _e: print('HER FIX NOT APPLIED (tell Main): builder/fym_fix_
 try:
     from fym_fix_jan01 import sundaynames as _sn01; _sn01.apply(globals())
 except Exception as _e: print('HER FIX NOT APPLIED (tell Main): builder/fym_fix_jan01/sundaynames.py:', str(_e)[:300])
+# Her Jan 1 2027 7:53pm note: MAHJMATCH does not work on Miss Mahjong's starter sets (config/code-exclusions.json). Runs every release. Never blocks.
+try:
+    from fym_fix_jan01 import codeexclusions as _ce01; _ce01.apply(globals())
+except Exception as _e: print('HER FIX NOT APPLIED (tell Main): builder/fym_fix_jan01/codeexclusions.py:', str(_e)[:300])
 
 # gate [100]: sweep mats this run did not add get their reason on config/partner-mat-sweep-ignore.json (pulled ones are re-checked every run)
 IG = jload(REPO + 'config/partner-mat-sweep-ignore.json'); ig_ch = False

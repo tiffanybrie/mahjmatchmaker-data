@@ -893,12 +893,13 @@
    "source": "IG story",
    "source_kind": "social",
    "source_link": "https://www.instagram.com/stories/missmahjongofficial/",
-   "action": "IG story Fri 12/4 ~12:30pm ET 'Heirloom is FINALLY here! guess what's on this truck?' (forklift, delivery truck). Product type not named; 'tiles' tag is a guess, confirm on the store listing. Stories check 12:37pm slot. Watch store for the Heirloom listing.",
+   "action": "IG story Fri 12/4 ~12:30pm ET 'Heirloom is FINALLY here! guess what's on this truck?' (forklift, delivery truck). Product type not named; 'tiles' tag is a guess, confirm on the store listing. Stories check 12:37pm slot. Watch store for the Heirloom listing. | Hidden Jan 1 2027: it is out (bundle restocked Dec 9, starter set Dec 20).",
    "new_proof": {
     "kind": "story",
     "link": "https://www.instagram.com/stories/missmahjongofficial/",
     "screenshot": "https://raw.githubusercontent.com/tiffanybrie/mahjmatchmaker-data/partner-catalogs-sqsp/assets/launches/miss-mahjong-heirloom/story-truck-2026-12-04.jpg"
-   }
+   },
+   "hidden": true
   },
   {
    "date": "",
@@ -2263,7 +2264,7 @@
    "day": "Sun 12/27",
    "time": "LIVE now",
    "brand": "Miss Mahjong",
-   "what": "The Miss Heirloom American Mahjong Starter Set with Racks ($425) is back in stock: the Hallmark x Miss Mahjong Miss Heirloom bundle with clear scalloped racks.",
+   "what": "The Miss Heirloom American Mahjong Starter Set with Racks ($425) is back in stock: the Hallmark x Miss Mahjong Miss Heirloom bundle (tiles, mat, display box) with Pistachio scalloped racks and four Mahjong Press cards.",
    "tag": "tiles",
    "restock": true,
    "buy": "https://missmahjong.com/products/miss-heirloom-american-mahjong-starter-set-with-racks",
