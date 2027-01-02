@@ -1,0 +1,287 @@
+{
+ "name": "Mod French Blue",
+ "brand": "Peace Love Mahjong",
+ "voice": "my",
+ "pages": 9,
+ "colors": {
+  "photo": "assets/social/mod-french-blue-launch/tables/tiles-row.jpg",
+  "pos": "50% 50%",
+  "line": "French blue all over, with five mod colors inside",
+  "backs": [
+   [
+    "French Blue, front and back",
+    "#a9d3f4"
+   ]
+  ],
+  "faces": [
+   [
+    "Tomato Red",
+    "#e84f2a",
+    "my mushroom"
+   ],
+   [
+    "Green",
+    "#166d43",
+    "my record"
+   ],
+   [
+    "Bubblegum",
+    "#f7b9d3",
+    "my 5 dot"
+   ],
+   [
+    "Lemon Lime",
+    "#e6f17c",
+    "my smiley"
+   ],
+   [
+    "Caramel",
+    "#e0922b",
+    "my checked heart"
+   ]
+  ]
+ },
+ "faces": {
+  "line": "Mod flowers, martinis and a smiley joker",
+  "rings": false,
+  "say": "My dragons are martinis. The red dragon is a red martini and the green dragon is a green martini, so there’s nothing to memorize.",
+  "say2": "My jokers are all different, but each one says JOKER.",
+  "grid": [
+   [
+    "assets/tiles/faces/mod-french-blue/card/dragon-red-martini.png",
+    "My red dragon",
+    "is a red martini"
+   ],
+   [
+    "assets/tiles/faces/mod-french-blue/card/dragon-green-martini.png",
+    "My green dragon",
+    "is a green martini"
+   ],
+   [
+    "assets/tiles/faces/mod-french-blue/card/joker-smiley.png",
+    "My smiley joker",
+    "is lemon lime"
+   ],
+   [
+    "assets/tiles/faces/mod-french-blue/card/joker-record.png",
+    "My record joker",
+    "is green and lemon"
+   ],
+   [
+    "assets/tiles/faces/mod-french-blue/card/joker-mushroom.png",
+    "My mushroom",
+    "is red and caramel"
+   ],
+   [
+    "assets/tiles/faces/mod-french-blue/card/joker-checkered-heart.png",
+    "My heart joker",
+    "is pink and caramel"
+   ],
+   [
+    "assets/tiles/faces/mod-french-blue/card/joker-sunglasses.png",
+    "My sunglasses",
+    "wear four colors"
+   ],
+   [
+    "assets/tiles/faces/mod-french-blue/card/dot-5.png",
+    "My 5 dot",
+    "is pink and green"
+   ],
+   [
+    "assets/tiles/faces/mod-french-blue/card/flower-red.png",
+    "My red flower",
+    "has lemon dots"
+   ],
+   [
+    "assets/tiles/faces/mod-french-blue/card/flower-lemon-daisy.png",
+    "My daisy",
+    "is lemon and red"
+   ]
+  ]
+ },
+ "racks_line": "All four by Peace Love Mahjong, same as me",
+ "racks": [
+  [
+   "Oak",
+   "Peace Love Mahjong",
+   "assets/racks/card/peace-love-mahjong-oak.png",
+   "Warms up my blue"
+  ],
+  [
+   "Dark Green",
+   "Peace Love Mahjong",
+   "assets/racks/card/peace-love-mahjong-dark-green.png",
+   "Matches my martini"
+  ],
+  [
+   "French Blue",
+   "Peace Love Mahjong",
+   "assets/racks/card/peace-love-mahjong-french-blue.png",
+   "My shade of blue"
+  ],
+  [
+   "Chartreuse",
+   "Peace Love Mahjong",
+   "assets/racks/card/peace-love-mahjong-chartreuse.png",
+   "Matches my smiley"
+  ]
+ ],
+ "soulmate": {
+  "title": "My soulmate",
+  "mat": "Mod Squad",
+  "brand": "Peace Love Mahjong",
+  "img": "assets/social/mod-french-blue-launch/tables/squad.jpg"
+ },
+ "own": {
+  "title": "More Peace Love matches",
+  "size": 70,
+  "line": "Mats by Peace Love Mahjong",
+  "mats": [
+   [
+    "Chartreuse Cherries",
+    "",
+    "assets/social/mod-french-blue-launch/tables/cherries.jpg"
+   ],
+   [
+    "Cherry Bloom",
+    "",
+    "assets/social/mod-french-blue-launch/tables/bloom.jpg"
+   ],
+   [
+    "Border – Red",
+    "",
+    "assets/social/mod-french-blue-launch/tables/red.jpg"
+   ],
+   [
+    "French Blue Cherries",
+    "",
+    "assets/social/mod-french-blue-launch/tables/fbc.jpg"
+   ]
+  ]
+ },
+ "field": {
+  "line": "Some of our favorites from other brands",
+  "mats": [
+   [
+    "Somebody to Love",
+    "Let's Be Besties",
+    "assets/social/mod-french-blue-launch/tables/love.jpg"
+   ],
+   [
+    "Petal Party",
+    "Mahjong by SI",
+    "assets/social/mod-french-blue-launch/tables/petal.jpg"
+   ],
+   [
+    "Seasons Mid-Century",
+    "Let's Be Besties",
+    "assets/social/mod-french-blue-launch/tables/seasons.jpg"
+   ],
+   [
+    "Retro Waves",
+    "Mahj & Moon",
+    "assets/social/mod-french-blue-launch/tables/waves.jpg"
+   ]
+  ]
+ },
+ "end": {
+  "line": "See my matches, or play matchmaker yourself",
+  "left": "52 match mock-up cards",
+  "cover": "assets/covers/drafts-dec19/mod-french-blue-cover-white.jpg",
+  "cards": [
+   "assets/cards/mod-french-blue/mod-french-blue-mahjong-tiles-peace-love-mahjong-cherry-bloom-mat.jpg",
+   "assets/cards/mod-french-blue/mod-french-blue-mahjong-tiles-lets-be-besties-mod-daisies-mat.jpg"
+  ],
+  "screen": "assets/social/mod-french-blue-launch/tables/app-screen.jpg",
+  "code": "Code <b style='color:#1d4584'>MAHJMATCH</b> saves at our partner brands",
+  "places": {
+   "album-page": [
+    "Browse all 52 matches <span style=\"color:#c8325f\">below</span>",
+    "Code <b style='color:#1d4584'>MAHJMATCH</b> saves at our partner brands"
+   ]
+  }
+ },
+ "profile": {
+  "photo": "assets/social/mod-french-blue-launch/tables/tiles-row.jpg",
+  "pos": "50% 50%",
+  "interests": [
+   "Vinyl collections",
+   "Martinis",
+   "Mod flowers",
+   "Checkered hearts",
+   "Playing the field"
+  ],
+  "boxes": [
+   [
+    "Two truths and a lie",
+    "I own records. I love a martini. I’m moody."
+   ],
+   [
+    "Red flags",
+    "Only the kind that comes in a martini glass."
+   ],
+   [
+    "Dating philosophy",
+    "Peace, love and a really good mat."
+   ]
+  ]
+ },
+ "edge": "#1d4584",
+ "accents": [
+  "#e84f2a",
+  "#166d43",
+  "#e0922b",
+  "#f08fb8",
+  "#5f9fd0"
+ ],
+ "more": {
+  "n": 43,
+  "mats": [
+   "assets/albums/mod-french-blue/mats/x4-brewtifully-peace--love---mod.jpg",
+   "assets/albums/mod-french-blue/mats/lets-be-besties-primary-florals.jpg",
+   "assets/albums/mod-french-blue/mats/x4-lets-be-besties-fruit-stripe.jpg",
+   "assets/albums/mod-french-blue/mats/etsy-retro-geometric.jpg",
+   "assets/albums/mod-french-blue/mats/lets-be-besties-mod-daisies.jpg",
+   "assets/albums/mod-french-blue/mats/fait-main-automne-proven-al.jpg",
+   "assets/albums/mod-french-blue/mats/etsy-retro-floral.jpg",
+   "assets/albums/leftout/mod-french-blue/amahj-on-the-water.jpg",
+   "assets/albums/sunday-blues/mats/sunday-mahjong-blue-diamond-premium.jpg",
+   "assets/albums/mod-french-blue/adds/sunday-mahjong-retro-plaid-premium.jpg",
+   "assets/albums/mod-french-blue/mats/bam-bird-boutique-east-meets-west-sky-blue.jpg",
+   "assets/albums/mod-french-blue/mats/peace-love-mahjong-border-french-blue.jpg",
+   "assets/albums/mod-french-blue/mats/my-fair-mahjong-color-wave-blue-center-green-scallop.jpg",
+   "assets/albums/mod-french-blue/mats/maison-mahj-the-flower-market.jpg",
+   "assets/albums/mod-french-blue/mats/peace-love-mahjong-stripes-blue-green.jpg",
+   "assets/albums/mod-french-blue/mats/peace-love-mahjong-gingham-blue-bird.jpg",
+   "assets/albums/mod-french-blue/mats/x4-let-s-be-besties-mid-century-floral.jpg",
+   "assets/albums/sunday-blues/mats/sunday-mahjong-golden-gingham-premium.jpg",
+   "assets/albums/mod-french-blue/mats/my-fair-mahjong-prism-blue.jpg",
+   "assets/albums/mod-french-blue/mats/bam-bird-boutique-bandana-blue-pink-accents.jpg",
+   "assets/albums/mod-french-blue/mats/x4-lets-be-besties-mod-flowers.jpg",
+   "assets/albums/mod-french-blue/mats/bam-bird-mcm-geo-bloom-blue.jpg",
+   "assets/albums/mod-french-blue/mats/x4-sunday-mahjong-blue-rattan.jpg",
+   "assets/albums/mod-french-blue/mats/bam-bird-mcm-mod-geo-blue-orange.jpg",
+   "assets/albums/mod-french-blue/mats/peace-love-mahjong-whimsy-plaid-seaside-spritz.jpg",
+   "assets/albums/mod-french-blue/mats/peace-love-mahjong-border-mango.jpg",
+   "assets/albums/mod-french-blue/mats/lets-be-besties-kates-gala.jpg",
+   "assets/albums/sunday-blues/mats/sunday-mahjong-bold-blooms-premium.jpg",
+   "assets/albums/mod-french-blue/mats/peace-love-mahjong-border-lemon.jpg",
+   "assets/albums/mod-french-blue/mats/wren-mats-coral-stripe.jpg",
+   "assets/albums/mod-french-blue/mats/x4-let-s-be-besties-rainbow-sun.jpg",
+   "assets/albums/mod-french-blue/mats/x4-sunday-mahjong-green-gingham-premium.jpg",
+   "assets/albums/mod-french-blue/mats/wren-mats-blue-stripe.jpg",
+   "assets/albums/sunday-blues/mats/sunday-mahjong-gaylord-premium.jpg",
+   "assets/albums/mod-french-blue/mats/x4-sweet-jojo-mahjong-blue-abstract---floral-print.jpg",
+   "assets/albums/mod-french-blue/mats/x4-mahjong-by-si-red-white---bloom.jpg",
+   "assets/albums/mod-french-blue/mats/my-fair-mahjong-waters-edge.jpg",
+   "assets/albums/mod-french-blue/mats/x4-yolo-mahjong-rainbow-retro-pop-art.jpg",
+   "assets/albums/mod-french-blue/mats/x4-yolo-mahjong-scalloped-blue-and-green.jpg",
+   "assets/albums/mod-french-blue/mats/sunday-vegan-leather-forest.jpg",
+   "assets/albums/sunday-blues/mats/sunday-mahjong-sunday-premium.jpg",
+   "assets/albums/mod-french-blue/mats/x4-sunday-mahjong-rattan.jpg",
+   "assets/albums/mod-french-blue/adds/sunday-mahjong-plum-panda-premium.jpg"
+  ],
+  "cols": 6,
+  "rows": 7
+ }
+}
