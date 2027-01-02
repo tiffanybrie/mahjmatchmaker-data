@@ -409,10 +409,11 @@
   "url": "https://claude.ai/artifact/AzseJbLJc3s3jxF1H2YW64",
   "slug": "50f6da50-36ba-408b-8d32-206878559621",
   "sent": "2026-12-31T15:17:00-05:00",
-  "round": 3,
+  "round": 4,
   "round2_sent": "2027-01-01T17:07:33-05:00",
   "round3_sent": "2027-01-01T18:03:00-05:00",
-  "version": "1798844565-4a86"
+  "version": "1798844565-4a86",
+  "round4_sent": "2027-01-01T19:17:00-05:00"
  },
  "owed": [
   "TILE RACKS REOPENED (Tiffany Jan 1 2027 3:19pm): Peace Love Navy is OUT on every card (the photo reads almost black). Peace Love Oak stays. Options 1-15 sent (assets/albums/sunday-blues-rack-options). No card is re-rendered and the review page is not republished until she picks.",
@@ -422,10 +423,10 @@
  ],
  "proposed_launch": "2027-01-04",
  "hq_albums": {
-  "at": "2027-01-01T23:03:21Z",
-  "round": 3,
+  "at": "2027-01-02T00:16:08Z",
+  "round": 4,
   "url": "https://claude.ai/artifact/AzseJbLJc3s3jxF1H2YW64",
-  "version": 176
+  "version": 178
  },
  "round1_mat_rack_notes": {
   "charleston-mahjong-club-brown-vegan-leather": "Remove retro mustard And add in another wood rack option",
@@ -710,6 +711,128 @@
      "oh-my-mahjong-palomino": "remove",
      "sweet-jojo-mahjong-blue-abstract": "remove",
      "tala-mahj-midnight-wildflowers": "remove"
+    }
+   }
+  },
+  {
+   "round": 3,
+   "applied_at": "2027-01-01T19:13:07-05:00",
+   "changes": [
+    "Order is yours, holiday section too.",
+    "Out: Bam Bird's gold leather and Let's Be Besties Chinoiserie Christmas.",
+    "New: Peace Love's gold leather, to compare with Mahjong Register Gold. X the one you like less.",
+    "Heron has a new crop that shows the blue corner, the navy branches and the blue on the crane."
+   ],
+   "anything": "",
+   "done": true,
+   "answers": {
+    "adds": [],
+    "anything": "",
+    "cover": 0,
+    "done": true,
+    "faces": [
+     "flower-lotus",
+     "dot-1",
+     "bam-5",
+     "crak-8"
+    ],
+    "finds": {},
+    "notes": {
+     "mahjong-register-gold": "also add a card for PLM's gold mat and I'll decide if I like it or Mahjong Register's more",
+     "oh-my-mahjong-heron": "Is there a crop of this mat that better shows the blue coordination?"
+    },
+    "order": {
+     "hol": [
+      "mahjong-register-snowflake-reindeer-lodge",
+      "mahjong-register-snowflake-lodge",
+      "peace-love-mahjong-frosted-flowers",
+      "peace-love-mahjong-love-and-light",
+      "mahjong-by-si-dreidel-delight",
+      "mahjong-by-si-dreidel-and-dove",
+      "sunday-mahjong-festive-plaid",
+      "britt-mills-winter-berry",
+      "betty-june-and-jeannette-chinoiserie-cheer",
+      "lets-be-besties-chinoiserie-christmas"
+     ],
+     "main": [
+      "ozark-mahjongg-carson-vintage",
+      "mahjong-by-si-highland-heritage-plaid",
+      "bam-bird-boutique-deco-dragon-indigo",
+      "mahjong-register-gold",
+      "silk-mahjong-porcelain-blue",
+      "mahjong-row-and-co-marigold",
+      "tala-mahj-pavilion",
+      "tala-mahj-sonoma",
+      "tala-mahj-montecito",
+      "luxe-mahjong-the-polo-club",
+      "the-mahjong-house-deco-deep-and-gold-pattern-side",
+      "bam-bird-boutique-vegan-leather-gold",
+      "mahjong-row-and-co-spring-awakening-porcelain-blue",
+      "mahjong-row-and-co-spring-awakening-warm-honey",
+      "sunday-mahjong-bold-blooms",
+      "sweet-jojo-mahjong-blue-abstract-floral-print",
+      "bougie-mahjong-navy-club",
+      "ozark-mahjongg-winslow-1920-navy",
+      "mahjong-moxie-heron-landing",
+      "sunday-mahjong-blue-gingham",
+      "sunday-mahjong-blue-diamond",
+      "sunday-mahjong-blue-rattan",
+      "mahjong-by-si-gatsby",
+      "sunday-mahjong-golden-gingham",
+      "charleston-mahjong-club-brown-vegan-leather",
+      "sunday-mahjong-vegan-leather",
+      "piper-chase-studios-leopard-toile",
+      "bougie-mahjong-northpoint-club",
+      "mac-miller-mahjong-chinoiserie-classic",
+      "tala-mahj-veranda",
+      "bam-bird-boutique-mcm-geo-bloom-blue",
+      "the-mahjong-house-deco-deep-and-gold-star-border-side",
+      "bespoke-mahjong-oxford-stripe",
+      "bespoke-mahjong-oxford-classic-navy",
+      "bam-bird-boutique-navy-vegan-leather",
+      "mahj-mood-lake-day",
+      "lets-mahj-on-lets-be-refined-blue-and-soft-blue",
+      "bam-bird-boutique-deco",
+      "mahj-and-moon-blue-koi-chinoiserie",
+      "peace-love-mahjong-slate-blue-vegan-leather",
+      "mahj-and-moon-blue-heritage-toile",
+      "wren-mats-the-blues",
+      "lets-mahj-on-lets-be-refined-soft-blue",
+      "lets-be-besties-blue-octagon-pattern-no-53",
+      "oh-my-mahjong-hawthorne",
+      "mahjong-register-buttercup-cherie-premium",
+      "lets-be-besties-miracle",
+      "bam-bird-boutique-bandana-blue-and-pink",
+      "anders-ruff-midnight-peacock",
+      "sunday-mahjong-rattan",
+      "sunday-mahjong-sunday",
+      "bam-bird-boutique-deco-dragon-lagoon",
+      "lets-be-besties-the-speakeasy",
+      "lets-be-besties-the-mariner",
+      "tigre-de-tartan-handbook-plaid",
+      "mahjong-row-and-co-midnight-garden",
+      "sunday-mahjong-coastal-grandma",
+      "britt-mills-dabney",
+      "sweet-jojo-mahjong-orange-folk",
+      "sunday-mahjong-gaylord",
+      "oh-my-mahjong-jade",
+      "bespoke-mahjong-year-of-the-dragon-periwinkle",
+      "anders-ruff-harbor-house",
+      "bougie-mahjong-riviera-leopard",
+      "britt-mills-peacock-garden",
+      "lets-be-besties-butterscotch-floral-simple-middle",
+      "oh-my-mahjong-heron"
+     ]
+    },
+    "ordering_off": false,
+    "putin": [],
+    "round": 3,
+    "set": "sunday-blues",
+    "social": {},
+    "updated": "2027-01-02T00:12:33.529Z",
+    "v": {
+     "bam-bird-boutique-vegan-leather-gold": "remove",
+     "lets-be-besties-chinoiserie-christmas": "remove"
     }
    }
   }

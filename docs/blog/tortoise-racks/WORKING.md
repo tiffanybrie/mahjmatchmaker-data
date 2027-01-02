@@ -107,3 +107,13 @@ So Middle + Main Mahjong is the heaviest + most affordable + also has some featu
 - PHOTO OWED BY TIFFANY: My Fair clear rack. The best picture on file is 575x132 and purple-tinted.
 - PUBLICATION: she told Courtney "late January / early Feb". Virora was told January 2027. Raise with her if it slips past Jan 31.
 - BADGES, PROTOTYPE ONLY, nothing awarded: "Universal match" for clear racks (clear is the only truly universal one; wood and white are neutral-ish); My Fair is her likely top pick for clear.
+
+
+## Jan 1 2027 7:45pm ET: RACK COUNT (Tiffany 7:25-7:26pm) = 17 CONFIRMED, 12 BRANDS
+- IN HAND (10): Virora Orange Tortoiseshell; Tigre de Tartan Blonde; Sunday Classic; Sunday Light; Miss Mahjong Dark Classic; Middle & Main Hawksbill Heritage; Mahj Tile Haus; My Fair Tortoiseshell; The Mahjong House; Oh My Mahjong Tortoise Shell (18.5").
+- COMING (7): My Fair clear + Wavy-Tortoiseshell pusher, My Fair clear + Wavy-Appaloosa pusher (about Jan 7); Woodlands Classic, Amber, Blonde (said yes Jan 1, gifted); Mahj Mood Scalloped (said yes Dec 31, address sent Jan 1); Bam Bird Lucite (loan, ships week of Jan 4).
+- POSSIBLE: Miss Mahjong +3 (Blonde Classic, Blonde & Brass, Dark & Brass; all three out of stock when read Jan 1) = 20. Invite drafted to Morgan Sandifer, morgan@missmahjong.com, waiting on Tiffany's yes.
+- NO ANSWER YET: Mahjong Register, Anders Ruff, Sweet Jojo, YOLO, Noli June, Royal. Mahj Pit dropped.
+- BRANDS: Virora, Tigre de Tartan, Sunday, Miss Mahjong, Middle & Main, Mahj Tile Haus, My Fair, Mahjong House, Oh My Mahjong, Woodlands, Mahj Mood, Bam Bird = 12 of her 16 cap.
+- HER PLAN IF IT GETS TOO BIG: split into a BLONDE guide and an AMBER guide. Blondes now: Tigre de Tartan, Sunday Light, Woodlands Blonde, My Fair Appaloosa pusher (+2 if Miss Mahjong says yes).
+- NOT ASKED, read in stores Jan 1: Oh My Mahjong Blond Tortoise ($110, in stock now), Tigre de Tartan Tortoise scalloped ($175, in stock), Virora Classic Tortoiseshell ($109).

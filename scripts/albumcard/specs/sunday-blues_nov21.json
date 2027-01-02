@@ -27,22 +27,6 @@
   },
   {
    "group": "yes",
-   "name": "Marigold",
-   "brand": "Mahjong Row & Co.",
-   "card": "assets/cards/sunday-blues/sunday-blues-mahjong-tiles-mahjong-row-and-co-marigold-mat.jpg",
-   "why": "Her Oct 29 swipe-book yes",
-   "retired": false,
-   "tnt": false,
-   "order": 36,
-   "img": "assets/albums/sunday-blues/mats/mahjong-row-and-co-marigold.jpg",
-   "fym": "mahjongrowandco.com/marigold-mahjong-mat",
-   "mat_racks": [
-    "Bird & Bamboo Wine"
-   ],
-   "mat_racks_by": "Tiffany saw round 1, no change asked"
-  },
-  {
-   "group": "yes",
    "name": "Highland Heritage Plaid",
    "brand": "Mahjong by SI",
    "card": "assets/cards/sunday-blues/sunday-blues-mahjong-tiles-mahjong-by-si-highland-heritage-plaid-mat.jpg",
@@ -57,6 +41,61 @@
     "Bird & Bamboo Blackboard Black"
    ],
    "mat_racks_by": "Tiffany saw round 1, no change asked"
+  },
+  {
+   "group": "yes",
+   "name": "Deco Dragon (Indigo)",
+   "brand": "Bam Bird Boutique",
+   "card": "assets/cards/sunday-blues/sunday-blues-mahjong-tiles-bam-bird-boutique-deco-dragon-indigo-mat.jpg",
+   "why": "Her Oct 29 swipe-book yes",
+   "retired": false,
+   "tnt": false,
+   "order": 16,
+   "img": "assets/albums/sunday-blues/mats/bam-bird-boutique-deco-dragon-indigo.jpg",
+   "rerender": "Re-rendered Dec 31 2026 at 2x from Bam Bird's 4000x6000 Indigo variant photo (BamBird_Origami_and_others-181.jpg)",
+   "fym": "www.bambirdboutique.com/deco-neoprene-mahjong-mat-copy-2?v=67663098282293",
+   "mat_racks": [
+    "Bird & Bamboo Blackboard Black",
+    "Bird & Bamboo Harbor Blue"
+   ],
+   "mat_racks_by": "Tiffany saw round 1, no change asked"
+  },
+  {
+   "group": "yours",
+   "name": "Gold",
+   "brand": "Mahjong Register",
+   "img": "assets/albums/sunday-blues/mats/mahjong-register-gold.jpg",
+   "why": "Your add from the catalog search (round 2).",
+   "retired": false,
+   "fym": "mahjongregister.com/pre-order-gold-leatherette-mahjong-mat-33-x-33-estimated-ship-oct-9th-copy",
+   "lowres": false,
+   "holiday": false,
+   "her_pick": true,
+   "mat_racks": [
+    "Mahjong Register Cane Cabana",
+    "Bam Bird Boutique Walnut"
+   ],
+   "mat_racks_by": "Tiffany kept these round 3",
+   "her_note": "also add a card for PLM's gold mat and I'll decide if I like it or Mahjong Register's more"
+  },
+  {
+   "group": "yours",
+   "name": "Vegan Leather – Metallic",
+   "brand": "Peace Love Mahjong",
+   "short": "Metallic Gold Leather",
+   "img": "assets/albums/sunday-blues/mats/peace-love-mahjong-vegan-leather-metallic.jpg",
+   "why": "You asked to see it next to Mahjong Register Gold.",
+   "retired": false,
+   "fym": "peacelovemahjong.com/leather-mat-with-mat-tube?v=67801473810724",
+   "lowres": false,
+   "holiday": false,
+   "her_pick": true,
+   "added_after_review": "2027-01-01",
+   "mat_racks": [
+    "Mahjong Register Cane Cabana",
+    "Bam Bird Boutique Walnut"
+   ],
+   "mat_racks_by": "same racks as Mahjong Register Gold, so only the mat differs"
   },
   {
    "group": "new",
@@ -75,6 +114,22 @@
    ],
    "mat_racks_by": "Main Jan 1 2027, by eye from the mat",
    "added_round": 2
+  },
+  {
+   "group": "yes",
+   "name": "Marigold",
+   "brand": "Mahjong Row & Co.",
+   "card": "assets/cards/sunday-blues/sunday-blues-mahjong-tiles-mahjong-row-and-co-marigold-mat.jpg",
+   "why": "Her Oct 29 swipe-book yes",
+   "retired": false,
+   "tnt": false,
+   "order": 36,
+   "img": "assets/albums/sunday-blues/mats/mahjong-row-and-co-marigold.jpg",
+   "fym": "mahjongrowandco.com/marigold-mahjong-mat",
+   "mat_racks": [
+    "Bird & Bamboo Wine"
+   ],
+   "mat_racks_by": "Tiffany saw round 1, no change asked"
   },
   {
    "group": "new",
@@ -132,24 +187,6 @@
   },
   {
    "group": "yes",
-   "name": "Deco Dragon (Indigo)",
-   "brand": "Bam Bird Boutique",
-   "card": "assets/cards/sunday-blues/sunday-blues-mahjong-tiles-bam-bird-boutique-deco-dragon-indigo-mat.jpg",
-   "why": "Her Oct 29 swipe-book yes",
-   "retired": false,
-   "tnt": false,
-   "order": 16,
-   "img": "assets/albums/sunday-blues/mats/bam-bird-boutique-deco-dragon-indigo.jpg",
-   "rerender": "Re-rendered Dec 31 2026 at 2x from Bam Bird's 4000x6000 Indigo variant photo (BamBird_Origami_and_others-181.jpg)",
-   "fym": "www.bambirdboutique.com/deco-neoprene-mahjong-mat-copy-2?v=67663098282293",
-   "mat_racks": [
-    "Bird & Bamboo Blackboard Black",
-    "Bird & Bamboo Harbor Blue"
-   ],
-   "mat_racks_by": "Tiffany saw round 1, no change asked"
-  },
-  {
-   "group": "yes",
    "name": "The Polo Club",
    "brand": "Luxe Mahjong",
    "card": "assets/cards/sunday-blues/sunday-blues-mahjong-tiles-luxe-mahjong-the-polo-club-mat.jpg",
@@ -167,6 +204,24 @@
    "mat_racks_by": "Tiffany saw round 1, no change asked",
    "her_note": "You're way too zoomed in on this mat, same for MCM mat, this is going beyond our normal crop",
    "box": null
+  },
+  {
+   "group": "yours",
+   "name": "Deco Deep & Gold (Pattern Side)",
+   "brand": "The Mahjong House",
+   "img": "assets/albums/sunday-blues/mats/mahjong-house-deco-pattern.jpg",
+   "why": "Your add from the catalog search (round 2).",
+   "retired": false,
+   "fym": "themahjonghouse.com/tmh-rbtm1?side=pattern",
+   "lowres": false,
+   "holiday": false,
+   "her_pick": true,
+   "mat_racks": [
+    "Bam Bird Boutique Lagoon Wood",
+    "Bam Bird Boutique Walnut"
+   ],
+   "mat_racks_by": "Main Jan 1 2027, by eye from the mat",
+   "short": "Deco Deep & Gold Pattern"
   },
   {
    "group": "new",
@@ -204,6 +259,42 @@
    ],
    "mat_racks_by": "Main Jan 1: was Cream, same as the new tile rack (Tiffany picks stand elsewhere)",
    "short": "Spring Awakening Honey"
+  },
+  {
+   "group": "yes",
+   "name": "Bold Blooms",
+   "brand": "Sunday Mahjong",
+   "card": "assets/cards/sunday-blues/sunday-blues-mahjong-tiles-sunday-mahjong-bold-blooms-premium-mat.jpg",
+   "why": "Her Oct 29 swipe-book yes",
+   "retired": false,
+   "tnt": true,
+   "order": 4,
+   "img": "assets/albums/sunday-blues/mats/sunday-mahjong-bold-blooms-premium.jpg",
+   "fym": "sundaymahjong.com/bold-blooms-premium-mahjong-mat",
+   "mat_racks": [
+    "Bird & Bamboo Red",
+    "Bird & Bamboo Dark Navy"
+   ],
+   "mat_racks_by": "Tiffany saw round 1, no change asked"
+  },
+  {
+   "group": "new",
+   "name": "Blue Abstract · Floral Print",
+   "brand": "Sweet Jojo Mahjong",
+   "img": "assets/albums/sunday-blues/mats/sweet-jojo-blue-abstract-floral.jpg",
+   "why": "Ivory center, deep blue border and gold line, like the tile faces.",
+   "retired": false,
+   "tnt": false,
+   "fym": "sweetjojomahjong.com/mahjmat-abstract-bu-elephant-mahjong-mat-for-table",
+   "holiday": false,
+   "short": "Blue Abstract Floral",
+   "mat_racks": [
+    "Bird & Bamboo Coral",
+    "Bird & Bamboo Butter"
+   ],
+   "mat_racks_by": "Tiffany saw round 1, no change asked",
+   "card": "assets/cards/sunday-blues/sunday-blues-mahjong-tiles-sweet-jojo-mahjong-blue-abstract-floral-print-mat.jpg",
+   "order": 57
   },
   {
    "group": "new",
@@ -479,6 +570,24 @@
    "box": null
   },
   {
+   "group": "yours",
+   "name": "Deco Deep & Gold (Star Border Side)",
+   "brand": "The Mahjong House",
+   "img": "assets/albums/sunday-blues/mats/mahjong-house-deco-star.jpg",
+   "why": "Your add from the catalog search (round 2).",
+   "retired": false,
+   "fym": "themahjonghouse.com/tmh-rbtm1?side=star-border",
+   "lowres": false,
+   "holiday": false,
+   "her_pick": true,
+   "mat_racks": [
+    "Bam Bird Boutique Lagoon Wood",
+    "Bird & Bamboo Dark Navy"
+   ],
+   "mat_racks_by": "Main Jan 1 2027, by eye from the mat",
+   "short": "Deco Deep & Gold Star"
+  },
+  {
    "group": "yes",
    "name": "Oxford Stripe",
    "brand": "Bespoke Mahjong",
@@ -587,6 +696,23 @@
   },
   {
    "group": "yes",
+   "name": "Blue Koi Chinoiserie",
+   "brand": "Mahj & Moon",
+   "card": "assets/cards/sunday-blues/sunday-blues-mahjong-tiles-mahj-and-moon-blue-koi-chinoiserie-mat.jpg",
+   "why": "Her Oct 29 swipe-book yes",
+   "retired": false,
+   "tnt": false,
+   "order": 50,
+   "img": "assets/albums/sunday-blues/mats/mahj-and-moon-blue-koi-chinoiserie.jpg",
+   "fym": "mahjandmoon.com/blue-koi-chinoiserie-mahjong-mat",
+   "mat_racks": [
+    "Bird & Bamboo Cadet",
+    "Bird & Bamboo Ocean Slate"
+   ],
+   "mat_racks_by": "Tiffany saw round 1, no change asked"
+  },
+  {
+   "group": "yes",
    "name": "Slate Blue Vegan Leather",
    "brand": "Peace Love Mahjong",
    "card": "assets/cards/sunday-blues/sunday-blues-mahjong-tiles-peace-love-mahjong-slate-blue-vegan-leather-mat.jpg",
@@ -616,23 +742,6 @@
    "mat_racks": [
     "Bird & Bamboo Harbor Blue",
     "Bird & Bamboo Tiffany Dusk"
-   ],
-   "mat_racks_by": "Tiffany saw round 1, no change asked"
-  },
-  {
-   "group": "yes",
-   "name": "Blue Koi Chinoiserie",
-   "brand": "Mahj & Moon",
-   "card": "assets/cards/sunday-blues/sunday-blues-mahjong-tiles-mahj-and-moon-blue-koi-chinoiserie-mat.jpg",
-   "why": "Her Oct 29 swipe-book yes",
-   "retired": false,
-   "tnt": false,
-   "order": 50,
-   "img": "assets/albums/sunday-blues/mats/mahj-and-moon-blue-koi-chinoiserie.jpg",
-   "fym": "mahjandmoon.com/blue-koi-chinoiserie-mahjong-mat",
-   "mat_racks": [
-    "Bird & Bamboo Cadet",
-    "Bird & Bamboo Ocean Slate"
    ],
    "mat_racks_by": "Tiffany saw round 1, no change asked"
   },
@@ -810,6 +919,23 @@
    "mat_racks_by": "Tiffany saw round 1, no change asked"
   },
   {
+   "group": "yours",
+   "name": "Deco Dragon (Lagoon)",
+   "brand": "Bam Bird Boutique",
+   "img": "assets/albums/sunday-blues/mats/bam-bird-deco-dragon-lagoon.jpg",
+   "why": "Your add from the catalog search (round 2).",
+   "retired": false,
+   "fym": "www.bambirdboutique.com/deco-neoprene-mahjong-mat-copy-2?v=67663098315061",
+   "lowres": false,
+   "holiday": false,
+   "her_pick": true,
+   "mat_racks": [
+    "Bam Bird Boutique Lagoon Wood",
+    "Bam Bird Boutique Indigo"
+   ],
+   "mat_racks_by": "Main Jan 1 2027, by eye from the mat"
+  },
+  {
    "group": "yes",
    "name": "The Speakeasy",
    "brand": "Let's Be Besties",
@@ -863,23 +989,6 @@
   },
   {
    "group": "yes",
-   "name": "Bold Blooms",
-   "brand": "Sunday Mahjong",
-   "card": "assets/cards/sunday-blues/sunday-blues-mahjong-tiles-sunday-mahjong-bold-blooms-premium-mat.jpg",
-   "why": "Her Oct 29 swipe-book yes",
-   "retired": false,
-   "tnt": true,
-   "order": 4,
-   "img": "assets/albums/sunday-blues/mats/sunday-mahjong-bold-blooms-premium.jpg",
-   "fym": "sundaymahjong.com/bold-blooms-premium-mahjong-mat",
-   "mat_racks": [
-    "Bird & Bamboo Red",
-    "Bird & Bamboo Dark Navy"
-   ],
-   "mat_racks_by": "Tiffany saw round 1, no change asked"
-  },
-  {
-   "group": "yes",
    "name": "Midnight Garden",
    "brand": "Mahjong Row & Co.",
    "card": "assets/cards/sunday-blues/sunday-blues-mahjong-tiles-mahjong-row-and-co-midnight-garden-mat.jpg",
@@ -913,25 +1022,6 @@
    "mat_racks_by": "Main Jan 1: was Cream, same as the new tile rack (Tiffany picks stand elsewhere)"
   },
   {
-   "group": "new",
-   "name": "Blue Abstract · Floral Print",
-   "brand": "Sweet Jojo Mahjong",
-   "img": "assets/albums/sunday-blues/mats/sweet-jojo-blue-abstract-floral.jpg",
-   "why": "Ivory center, deep blue border and gold line, like the tile faces.",
-   "retired": false,
-   "tnt": false,
-   "fym": "sweetjojomahjong.com/mahjmat-abstract-bu-elephant-mahjong-mat-for-table",
-   "holiday": false,
-   "short": "Blue Abstract Floral",
-   "mat_racks": [
-    "Bird & Bamboo Coral",
-    "Bird & Bamboo Butter"
-   ],
-   "mat_racks_by": "Tiffany saw round 1, no change asked",
-   "card": "assets/cards/sunday-blues/sunday-blues-mahjong-tiles-sweet-jojo-mahjong-blue-abstract-floral-print-mat.jpg",
-   "order": 57
-  },
-  {
    "group": "yes",
    "name": "Dabney",
    "brand": "Britt Mills",
@@ -944,23 +1034,6 @@
    "fym": "brittmillsdesign.com/dabney-neoprene-mahjong-mat-arriving-late-october",
    "mat_racks": [
     "Bird & Bamboo Mauve"
-   ],
-   "mat_racks_by": "Tiffany saw round 1, no change asked"
-  },
-  {
-   "group": "yes",
-   "name": "Gaylord",
-   "brand": "Sunday Mahjong",
-   "card": "assets/cards/sunday-blues/sunday-blues-mahjong-tiles-sunday-mahjong-gaylord-premium-mat.jpg",
-   "why": "Her Oct 29 swipe-book yes",
-   "retired": false,
-   "tnt": false,
-   "order": 11,
-   "img": "assets/albums/sunday-blues/mats/sunday-mahjong-gaylord-premium.jpg",
-   "fym": "sundaymahjong.com/gaylord-premium-mahjong-mat",
-   "mat_racks": [
-    "Bird & Bamboo Seafoam",
-    "Bird & Bamboo Evergreen"
    ],
    "mat_racks_by": "Tiffany saw round 1, no change asked"
   },
@@ -981,6 +1054,23 @@
    "mat_racks_by": "Tiffany saw round 1, no change asked",
    "card": "assets/cards/sunday-blues/sunday-blues-mahjong-tiles-sweet-jojo-mahjong-orange-folk-mat.jpg",
    "order": 59
+  },
+  {
+   "group": "yes",
+   "name": "Gaylord",
+   "brand": "Sunday Mahjong",
+   "card": "assets/cards/sunday-blues/sunday-blues-mahjong-tiles-sunday-mahjong-gaylord-premium-mat.jpg",
+   "why": "Her Oct 29 swipe-book yes",
+   "retired": false,
+   "tnt": false,
+   "order": 11,
+   "img": "assets/albums/sunday-blues/mats/sunday-mahjong-gaylord-premium.jpg",
+   "fym": "sundaymahjong.com/gaylord-premium-mahjong-mat",
+   "mat_racks": [
+    "Bird & Bamboo Seafoam",
+    "Bird & Bamboo Evergreen"
+   ],
+   "mat_racks_by": "Tiffany saw round 1, no change asked"
   },
   {
    "group": "yes",
@@ -1098,14 +1188,122 @@
    "retired": false,
    "tnt": true,
    "order": 1,
-   "img": "assets/albums/sunday-blues/mats/oh-my-mahjong-heron.jpg",
+   "img": "assets/albums/sunday-blues/mats/oh-my-mahjong-heron-full.jpg",
    "fym": "www.ohmymahjong.com/heron-mat-in-tube",
    "mat_racks": [
     "Miss Mahjong Iridescent Opal Scalloped",
     "Miss Mahjong Peach Sorbet Scalloped"
    ],
    "mat_racks_by": "Tiffany note Jan 1 2027 3:18pm",
-   "her_note": "The racks for the Heron mat should be Miss Mahjong irridescent opal scalloped and sorbet."
+   "her_note": "Is there a crop of this mat that better shows the blue coordination?",
+   "box": [
+    0,
+    10,
+    1290,
+    1336
+   ]
+  },
+  {
+   "group": "holiday",
+   "name": "Snowflake Reindeer Lodge",
+   "brand": "Mahjong Register",
+   "img": "assets/albums/sunday-blues/mats/hol-snowflake-reindeer.jpg",
+   "why": "Navy plaid, reindeer and snowflakes.",
+   "retired": false,
+   "fym": "mahjongregister.com/pre-order-letters-to-santa-double-sided-leatherette-mahjong-mat-31-5-x-31-5-copy",
+   "lowres": false,
+   "holiday": true,
+   "mat_racks": [
+    "Mahjong Register Admiral Navy",
+    "Peace Love Mahjong French Blue"
+   ],
+   "mat_racks_by": "Main Jan 1 2027, by eye from the mat",
+   "oos": false
+  },
+  {
+   "group": "holiday",
+   "name": "Snowflake Lodge",
+   "brand": "Mahjong Register",
+   "img": "assets/albums/sunday-blues/mats/hol-snowflake-lodge.jpg",
+   "why": "Navy plaid and toile snowflakes with reindeer.",
+   "retired": false,
+   "fym": "mahjongregister.com/snowflake-lodge-neoprene-mahjong-mat",
+   "lowres": false,
+   "holiday": true,
+   "mat_racks": [
+    "Mahjong Register Admiral Navy",
+    "Bam Bird Boutique Slate Blue"
+   ],
+   "mat_racks_by": "Main Jan 1 2027, by eye from the mat",
+   "oos": false
+  },
+  {
+   "group": "holiday",
+   "name": "Frosted Flowers",
+   "brand": "Peace Love Mahjong",
+   "img": "assets/albums/sunday-blues/mats/hol-frosted-flowers.jpg",
+   "why": "Navy, sky blue and ivory: every blue in the set.",
+   "retired": false,
+   "fym": "peacelovemahjong.com/mahjong-mats-hanukkah?v=67570489491748",
+   "lowres": false,
+   "holiday": true,
+   "mat_racks": [
+    "Peace Love Mahjong French Blue",
+    "Bird & Bamboo Dark Blue"
+   ],
+   "mat_racks_by": "Main Jan 1 2027, by eye from the mat",
+   "oos": false
+  },
+  {
+   "group": "holiday",
+   "name": "Love & Light",
+   "brand": "Peace Love Mahjong",
+   "img": "assets/albums/sunday-blues/mats/hol-love-and-light.jpg",
+   "why": "Deep navy Hanukkah mat with sky blue and a little gold.",
+   "retired": false,
+   "fym": "peacelovemahjong.com/mahjong-mats-hanukkah?v=67570489524516",
+   "lowres": false,
+   "holiday": true,
+   "mat_racks": [
+    "Bam Bird Boutique Indigo",
+    "Mahjong Register Cane Cabana"
+   ],
+   "mat_racks_by": "Main Jan 1 2027, by eye from the mat",
+   "oos": false
+  },
+  {
+   "group": "holiday",
+   "name": "Dreidel Delight",
+   "brand": "Mahjong by SI",
+   "img": "assets/albums/sunday-blues/mats/hol-dreidel-delight.jpg",
+   "why": "Navy, sky blue and gold dreidels and menorahs.",
+   "retired": false,
+   "fym": "mahjongbysi.com/rts-261211-232",
+   "lowres": false,
+   "holiday": true,
+   "mat_racks": [
+    "Mahjong Register Admiral Navy",
+    "Mahjong Register Cane Cabana"
+   ],
+   "mat_racks_by": "Main Jan 1 2027, by eye from the mat",
+   "oos": true
+  },
+  {
+   "group": "holiday",
+   "name": "Dreidel & Dove",
+   "brand": "Mahjong by SI",
+   "img": "assets/albums/sunday-blues/mats/hol-dreidel-dove.jpg",
+   "why": "Blue on blue doves and dreidels with gold ribbon.",
+   "retired": false,
+   "fym": "mahjongbysi.com/rts-261211-100",
+   "lowres": false,
+   "holiday": true,
+   "mat_racks": [
+    "Bam Bird Boutique Indigo",
+    "Mahjong Register Cane Cabana"
+   ],
+   "mat_racks_by": "Main Jan 1 2027, by eye from the mat",
+   "oos": false
   },
   {
    "group": "holiday",
@@ -1126,111 +1324,18 @@
    "holiday": true
   },
   {
-   "group": "yours",
-   "name": "Vegan Leather – Gold",
-   "brand": "Bam Bird Boutique",
-   "img": "assets/albums/sunday-blues/mats/bam-bird-gold-leather.jpg",
-   "why": "Your add from the catalog search (round 2).",
-   "retired": false,
-   "fym": "www.bambirdboutique.com/origami-leather-mat?v=52200887910709",
-   "lowres": false,
-   "holiday": false,
-   "her_pick": true,
-   "mat_racks": [
-    "Bam Bird Boutique Walnut",
-    "Peace Love Mahjong Acrylic Burl"
-   ],
-   "mat_racks_by": "Main Jan 1 2027, by eye from the mat",
-   "added_after_review": "2027-01-01"
-  },
-  {
-   "group": "yours",
-   "name": "Gold",
-   "brand": "Mahjong Register",
-   "img": "assets/albums/sunday-blues/mats/mahjong-register-gold.jpg",
-   "why": "Your add from the catalog search (round 2).",
-   "retired": false,
-   "fym": "mahjongregister.com/pre-order-gold-leatherette-mahjong-mat-33-x-33-estimated-ship-oct-9th-copy",
-   "lowres": false,
-   "holiday": false,
-   "her_pick": true,
-   "mat_racks": [
-    "Mahjong Register Cane Cabana",
-    "Bam Bird Boutique Walnut"
-   ],
-   "mat_racks_by": "Main Jan 1 2027, by eye from the mat",
-   "added_after_review": "2027-01-01"
-  },
-  {
-   "group": "yours",
-   "name": "Deco Deep & Gold (Pattern Side)",
-   "brand": "The Mahjong House",
-   "img": "assets/albums/sunday-blues/mats/mahjong-house-deco-pattern.jpg",
-   "why": "Your add from the catalog search (round 2).",
-   "retired": false,
-   "fym": "themahjonghouse.com/tmh-rbtm1?side=pattern",
-   "lowres": false,
-   "holiday": false,
-   "her_pick": true,
-   "mat_racks": [
-    "Bam Bird Boutique Lagoon Wood",
-    "Bam Bird Boutique Walnut"
-   ],
-   "mat_racks_by": "Main Jan 1 2027, by eye from the mat",
-   "short": "Deco Deep & Gold Pattern",
-   "added_after_review": "2027-01-01"
-  },
-  {
-   "group": "yours",
-   "name": "Deco Deep & Gold (Star Border Side)",
-   "brand": "The Mahjong House",
-   "img": "assets/albums/sunday-blues/mats/mahjong-house-deco-star.jpg",
-   "why": "Your add from the catalog search (round 2).",
-   "retired": false,
-   "fym": "themahjonghouse.com/tmh-rbtm1?side=star-border",
-   "lowres": false,
-   "holiday": false,
-   "her_pick": true,
-   "mat_racks": [
-    "Bam Bird Boutique Lagoon Wood",
-    "Bird & Bamboo Dark Navy"
-   ],
-   "mat_racks_by": "Main Jan 1 2027, by eye from the mat",
-   "short": "Deco Deep & Gold Star",
-   "added_after_review": "2027-01-01"
-  },
-  {
-   "group": "yours",
-   "name": "Deco Dragon (Lagoon)",
-   "brand": "Bam Bird Boutique",
-   "img": "assets/albums/sunday-blues/mats/bam-bird-deco-dragon-lagoon.jpg",
-   "why": "Your add from the catalog search (round 2).",
-   "retired": false,
-   "fym": "www.bambirdboutique.com/deco-neoprene-mahjong-mat-copy-2?v=67663098315061",
-   "lowres": false,
-   "holiday": false,
-   "her_pick": true,
-   "mat_racks": [
-    "Bam Bird Boutique Lagoon Wood",
-    "Bam Bird Boutique Indigo"
-   ],
-   "mat_racks_by": "Main Jan 1 2027, by eye from the mat",
-   "added_after_review": "2027-01-01"
-  },
-  {
    "group": "holiday",
-   "name": "Chinoiserie Christmas",
-   "brand": "Let's Be Besties",
-   "img": "assets/albums/sunday-blues/mats/hol-chinoiserie-wreath.jpg",
-   "why": "A blue and white toile border with a boxwood wreath and red bow.",
+   "name": "Winter Berry",
+   "brand": "Britt Mills",
+   "img": "assets/albums/sunday-blues/mats/hol-winter-berry-britt.jpg",
+   "why": "Cobalt berries, evergreen and a little pink around a soft ivory center.",
    "retired": false,
-   "fym": "letsbebesties.com/chinoiserie-christmas-lillian-claire-designs-artist-mahjong-mat",
+   "fym": "brittmillsdesign.com/winter-berry-neoprene-mahjong-mat",
    "lowres": false,
    "holiday": true,
-   "added_after_review": "2027-01-01",
    "mat_racks": [
-    "Mahjong Register Admiral Navy",
-    "Bird & Bamboo Evergreen"
+    "Bam Bird Boutique Slate Blue",
+    "Bird & Bamboo Moss"
    ],
    "mat_racks_by": "Main Jan 1 2027, by eye from the mat",
    "oos": false
@@ -1245,136 +1350,9 @@
    "fym": "www.etsy.com/listing/4537268829/chinoiserie-cheer-mahjong-mat",
    "lowres": false,
    "holiday": true,
-   "added_after_review": "2027-01-01",
    "mat_racks": [
     "Bird & Bamboo Moss",
     "Bird & Bamboo French Blue"
-   ],
-   "mat_racks_by": "Main Jan 1 2027, by eye from the mat",
-   "oos": false
-  },
-  {
-   "group": "holiday",
-   "name": "Winter Berry",
-   "brand": "Britt Mills",
-   "img": "assets/albums/sunday-blues/mats/hol-winter-berry-britt.jpg",
-   "why": "Cobalt berries, evergreen and a little pink around a soft ivory center.",
-   "retired": false,
-   "fym": "brittmillsdesign.com/winter-berry-neoprene-mahjong-mat",
-   "lowres": false,
-   "holiday": true,
-   "added_after_review": "2027-01-01",
-   "mat_racks": [
-    "Bam Bird Boutique Slate Blue",
-    "Bird & Bamboo Moss"
-   ],
-   "mat_racks_by": "Main Jan 1 2027, by eye from the mat",
-   "oos": false
-  },
-  {
-   "group": "holiday",
-   "name": "Snowflake Reindeer Lodge",
-   "brand": "Mahjong Register",
-   "img": "assets/albums/sunday-blues/mats/hol-snowflake-reindeer.jpg",
-   "why": "Navy plaid, reindeer and snowflakes.",
-   "retired": false,
-   "fym": "mahjongregister.com/pre-order-letters-to-santa-double-sided-leatherette-mahjong-mat-31-5-x-31-5-copy",
-   "lowres": false,
-   "holiday": true,
-   "added_after_review": "2027-01-01",
-   "mat_racks": [
-    "Mahjong Register Admiral Navy",
-    "Peace Love Mahjong French Blue"
-   ],
-   "mat_racks_by": "Main Jan 1 2027, by eye from the mat",
-   "oos": false
-  },
-  {
-   "group": "holiday",
-   "name": "Snowflake Lodge",
-   "brand": "Mahjong Register",
-   "img": "assets/albums/sunday-blues/mats/hol-snowflake-lodge.jpg",
-   "why": "Navy plaid and toile snowflakes with reindeer.",
-   "retired": false,
-   "fym": "mahjongregister.com/snowflake-lodge-neoprene-mahjong-mat",
-   "lowres": false,
-   "holiday": true,
-   "added_after_review": "2027-01-01",
-   "mat_racks": [
-    "Mahjong Register Admiral Navy",
-    "Bam Bird Boutique Slate Blue"
-   ],
-   "mat_racks_by": "Main Jan 1 2027, by eye from the mat",
-   "oos": false
-  },
-  {
-   "group": "holiday",
-   "name": "Frosted Flowers",
-   "brand": "Peace Love Mahjong",
-   "img": "assets/albums/sunday-blues/mats/hol-frosted-flowers.jpg",
-   "why": "Navy, sky blue and ivory: every blue in the set.",
-   "retired": false,
-   "fym": "peacelovemahjong.com/mahjong-mats-hanukkah?v=67570489491748",
-   "lowres": false,
-   "holiday": true,
-   "added_after_review": "2027-01-01",
-   "mat_racks": [
-    "Peace Love Mahjong French Blue",
-    "Bird & Bamboo Dark Blue"
-   ],
-   "mat_racks_by": "Main Jan 1 2027, by eye from the mat",
-   "oos": false
-  },
-  {
-   "group": "holiday",
-   "name": "Love & Light",
-   "brand": "Peace Love Mahjong",
-   "img": "assets/albums/sunday-blues/mats/hol-love-and-light.jpg",
-   "why": "Deep navy Hanukkah mat with sky blue and a little gold.",
-   "retired": false,
-   "fym": "peacelovemahjong.com/mahjong-mats-hanukkah?v=67570489524516",
-   "lowres": false,
-   "holiday": true,
-   "added_after_review": "2027-01-01",
-   "mat_racks": [
-    "Bam Bird Boutique Indigo",
-    "Mahjong Register Cane Cabana"
-   ],
-   "mat_racks_by": "Main Jan 1 2027, by eye from the mat",
-   "oos": false
-  },
-  {
-   "group": "holiday",
-   "name": "Dreidel Delight",
-   "brand": "Mahjong by SI",
-   "img": "assets/albums/sunday-blues/mats/hol-dreidel-delight.jpg",
-   "why": "Navy, sky blue and gold dreidels and menorahs.",
-   "retired": false,
-   "fym": "mahjongbysi.com/rts-261211-232",
-   "lowres": false,
-   "holiday": true,
-   "added_after_review": "2027-01-01",
-   "mat_racks": [
-    "Mahjong Register Admiral Navy",
-    "Mahjong Register Cane Cabana"
-   ],
-   "mat_racks_by": "Main Jan 1 2027, by eye from the mat",
-   "oos": true
-  },
-  {
-   "group": "holiday",
-   "name": "Dreidel & Dove",
-   "brand": "Mahjong by SI",
-   "img": "assets/albums/sunday-blues/mats/hol-dreidel-dove.jpg",
-   "why": "Blue on blue doves and dreidels with gold ribbon.",
-   "retired": false,
-   "fym": "mahjongbysi.com/rts-261211-100",
-   "lowres": false,
-   "holiday": true,
-   "added_after_review": "2027-01-01",
-   "mat_racks": [
-    "Bam Bird Boutique Indigo",
-    "Mahjong Register Cane Cabana"
    ],
    "mat_racks_by": "Main Jan 1 2027, by eye from the mat",
    "oos": false

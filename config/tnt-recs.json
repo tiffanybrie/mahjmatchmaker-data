@@ -2527,8 +2527,37 @@
    "questions_no_rec": [],
    "note": "Lilac finds for the Lilac album: Amanda Toppe Lila (with green glass racks), House of Hearts Imago.",
    "other_groups": {
-    "scanned": "",
-    "note": "not read yet"
+    "scanned": "2027-01-01",
+    "how": "Claude in Chrome, read only",
+    "terms": [
+     "miss darling"
+    ],
+    "groups": [
+     {
+      "name": "Mahjong Community",
+      "url": "https://www.facebook.com/groups/mahjongcommunity/",
+      "members": "123K",
+      "found": "nothing that names the set"
+     },
+     {
+      "name": "The Mahj Lounge",
+      "url": "https://www.facebook.com/groups/1514161333186568/",
+      "members": "46K",
+      "found": "nothing that names the set"
+     },
+     {
+      "name": "The Mahjong Table - buy, sell, share",
+      "url": "https://www.facebook.com/groups/1628897271459610/",
+      "members": "37K",
+      "found": "13 posts, buying and selling the set; the one mat named is Miss Mahjong Hydrangea"
+     },
+     {
+      "name": "Ask the Mah Jongg Teacher",
+      "url": "https://www.facebook.com/groups/AsktheMahJonggTeacher/",
+      "members": "33K",
+      "found": "nothing that names the set"
+     }
+    ]
    }
   }
  }

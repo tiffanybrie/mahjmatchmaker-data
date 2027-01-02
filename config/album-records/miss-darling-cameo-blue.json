@@ -3,7 +3,7 @@
  "set": "miss-darling-cameo-blue",
  "name": "Miss Darling Cameo Blue",
  "brand": "Miss Mahjong",
- "fym_slug": "",
+ "fym_slug": "miss-mahjong-miss-darling-cameo-blue",
  "status": "building round 1",
  "product": {
   "url": "https://missmahjong.com/products/miss-darling-mahjong-tile-set",
@@ -11,9 +11,11 @@
  },
  "tile_photo": {
   "file": "assets/tiles/album/miss-darling-cameo-blue.jpg",
-  "inset": "assets/tiles/album/miss-darling-cameo-blue.jpg",
+  "inset": "assets/tiles/album/miss-darling-cameo-blue-inset.jpg",
   "source": "Miss Mahjong listing photo 1 (rows of faces and backs)",
-  "pile_shot": false
+  "pile_shot": false,
+  "asked_at": "2027-01-01T19:30:00-05:00",
+  "asked_how": "On the review page, round 1 (The tile shot on every card)"
  },
  "racks_draft": [
   "Miss Mahjong Cornflower Blue Scalloped",
@@ -1519,5 +1521,53 @@
    "config/partner-mat-sweep.json"
   ],
   "partner_swept_at": "2027-01-01T23:11:21+00:00"
- }
+ },
+ "discovery": {
+  "at": "2027-01-01T19:30:00-05:00",
+  "searches": [
+   {
+    "where": "Tiles & Tablescapes (her Chrome, read only)",
+    "terms": "miss darling: 37 posts, 7 threads opened; Mahjong Community, Mahj Lounge, Mahjong Table, Ask the Mah Jongg Teacher too"
+   },
+   {
+    "where": "colour pull over every everyday mat in the app (2,101)",
+    "terms": "top 312 looked at on 3 sheets, 109 again at larger size"
+   },
+   {
+    "where": "the app's own first 60 for this set",
+    "terms": "46 not yet judged looked at; 9 added, 37 left out with a reason"
+   },
+   {
+    "where": "52 new partner-store mats",
+    "terms": "looked at on one sheet"
+   }
+  ],
+  "new_finds": [],
+  "misses_added": [
+   "Seaside Sorbet Stripe",
+   "Pretty in Pink Bows",
+   "Rebekah's Wedding Pattern",
+   "House of Hydrangea",
+   "Chinoiserie Denim",
+   "Wedgwood Whimsy",
+   "Gingham Cornflower",
+   "Pinky Promise",
+   "Garden Hydrangea"
+  ],
+  "close_calls_left_out": [
+   "Cobalto",
+   "Hope Chest",
+   "Martha & Mae Vintage Quilt",
+   "Hamptons Hydrangea",
+   "Sky Blue Florals",
+   "Cottage Garden Stripe",
+   "Coastal Charm",
+   "Peony Keepsake"
+  ]
+ },
+ "bysight": {
+  "done": "2027-01-01",
+  "note": "421 mats looked at next to the tile photo."
+ },
+ "fym_top_checked": "2027-01-01"
 }

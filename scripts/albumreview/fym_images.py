@@ -70,6 +70,16 @@ def image_bytes(fs):
             for f in group:
                 if f in d and f not in out: out[f] = d[f]
             if all(f in out for f in group): break
+    miss = [f for f in fs if f not in out]
+    if miss:   # Jan 1 2027: photos added by the nightly releases live in the page's own chunk files, not in mc/ (537 of 2,101 mats had "no photo")
+        import tempfile, glob
+        t = tempfile.mkdtemp(); open(t + '/i.html', 'w').write(h)
+        sys.path.insert(0, R + 'scripts/fym/auto'); from common import load
+        h, _, _, D = load(t + '/i.html'); open(t + '/i.html', 'w').write(h); byf = {m['f']: k for k, m in D['mats'].items() if m.get('f')}
+        K = {f.replace('/', '__').rsplit('.', 1)[0]: byf[f] for f in miss if f in byf}; json.dump(K, open(t + '/k.json', 'w'))
+        if K:
+            subprocess.run([sys.executable, R + 'scripts/albumcard/fym_mat_photos.py', t + '/i.html', t + '/o', t + '/k.json'], capture_output=True)
+            for p in glob.glob(t + '/o/*'): out[os.path.basename(p).rsplit('.', 1)[0].replace('__', '/') + '.webp'] = open(p, 'rb').read()
     return out
 
 

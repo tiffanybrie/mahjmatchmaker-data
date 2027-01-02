@@ -3731,7 +3731,7 @@
     "Miss Mahjong Cornflower Blue Scalloped": "assets/racks/card/miss-mahjong-cornflower-blue-scalloped.png",
     "Miss Mahjong Iridescent Opal Scalloped": "assets/racks/card/miss-mahjong-scalloped-iridescent-opal.png"
    },
-   "tile": "assets/tiles/album/miss-darling-cameo-blue.jpg",
+   "tile": "assets/tiles/album/miss-darling-cameo-blue-inset.jpg",
    "tag": [
     "Bows, blue and white plates, roses on bamboo",
     "cameo blue backs, white cross-stitch"
@@ -3749,7 +3749,8 @@
    "shop": "Shop Miss Darling Cameo Blue · Miss Mahjong",
    "shop_m": "Shop Miss Darling Cameo Blue · Miss Mahjong",
    "title_min": 40,
-   "draft": "Jan 1 2027 (Main): colours sampled from Miss Mahjong's own listing photos."
+   "draft": "Jan 1 2027 (Main): colours sampled from Miss Mahjong's own listing photos.",
+   "tile_pile": "assets/tiles/album/miss-darling-cameo-blue.jpg"
   }
  },
  "_note_oct19_catchup": "Oct 19 catch-up: shangri-la, lilac-soiree, preppy-soiree, spring-love, sunday-tile-set got mat_imgs/rack_imgs and were rendered with the existing style. They use 'tag' (factual). When Tiffany approves the Papaya profile_line style, add profile_line to each set and re-run build.py <key>; nothing else changes."
