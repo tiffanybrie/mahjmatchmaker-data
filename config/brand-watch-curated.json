@@ -1519,6 +1519,35 @@
   {
    "partner": true,
    "urgency": "NOW",
+   "found": "2027-01-02T13:54",
+   "date": "2027-01-02",
+   "day": "Sat 1/2",
+   "time": "LIVE now",
+   "brand": "Tigre de Tartán",
+   "what": "New mat on their site: Paige Spearin “Queen Bee” Mat.",
+   "tag": "mat",
+   "new": true,
+   "buy": "https://tigredetartan.com/products/paige-spearin-queen-bee-mahjong-mat",
+   "url": "https://tigredetartan.com/products/paige-spearin-queen-bee-mahjong-mat",
+   "img": null,
+   "source": "store",
+   "source_kind": "store",
+   "added_by": "brand_watch_autoadd (store read, no judgement step)",
+   "handles": [
+    "house-hearts-neon-pink-oversized-american-mahjong-tile-set",
+    "paige-spearin-queen-bee-mahjong-mat"
+   ],
+   "new_proof": {
+    "kind": "store",
+    "dates": {
+     "house-hearts-neon-pink-oversized-american-mahjong-tile-set": "2027-01-01",
+     "paige-spearin-queen-bee-mahjong-mat": "2026-12-31"
+    }
+   }
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
    "found": "2027-01-02T13:50",
    "date": "2027-01-02",
    "day": "Sat 1/2",
@@ -1537,7 +1566,16 @@
     "link": "https://www.instagram.com/reel/Dhr5zh5AZAn/"
    },
    "img": "assets/launches/brewtifully-12-new-mats-teaser/ig-2027-01-02.jpg",
-   "added_by": "partner watch Sat 1/2 1:23pm"
+   "added_by": "partner watch Sat 1/2 1:23pm",
+   "handles": [
+    "buy-myself-flowers-mahjong-mat",
+    "love-imprinted-mahjong-mat",
+    "march-promise-mahjong-mat",
+    "motivation-conversation-valentine-mahjong-mat",
+    "suede-felt-mahjong-mat-full-size-spring-rebloom-more",
+    "throwing-stones-mahjong-mat",
+    "what-holds-us-mahjong-mat"
+   ]
   },
   {
    "partner": true,
@@ -11500,7 +11538,7 @@
    "url": "https://themahjonghouse.com/collections/the-classic-collection"
   }
  ],
- "updated": "2027-01-02T13:50",
+ "updated": "2027-01-02T13:54",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",

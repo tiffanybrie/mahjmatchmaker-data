@@ -107,9 +107,12 @@ STOPW = r'\b(mahjong|mahj|mat|mats|tiles?|tile set|set|racks?|pushers?|with|the|
 # Dec 18: the scheduled run's QA held 14 mats that were the same design as one already in the app under a longer store title
 # ("Mahjong by SI(TM) X Mahjong Mat | 33" Neoprene | Ready to Ship" vs "X"; Splash square vs round of one design). Strip the brand
 # prefix, everything after the first "|", sizes, shape and "ready to ship" before comparing.
-def nname(s):
+# Jan 2 2027 (partner coverage): My Fair puts the COLOURWAY after "|" ("CRYSTAL CONFETTI | Sorbet Pink | ..."), so cutting there
+# held every new colour as "already in the app". Their titles are compared whole.
+PIPE_KEEPS_COLOUR = {'My Fair Mahjong'}
+def nname(s, brand=None):
     s = (s or '').lower().replace('\u2122', '').replace('\u00ae', '')
-    s = s.split('|')[0]
+    if brand not in PIPE_KEEPS_COLOUR: s = s.split('|')[0]
     s = re.sub(r'^\s*mahjong by si\b', '', s)
     s = re.sub(r'\d+(\.\d+)?\s*(\u2033|"|in\b|inch(es)?\b|\'\')', ' ', s)
     s = re.sub(r'\b(ready to ship|round|square|faux leather|large|small)\b', ' ', s)
@@ -118,7 +121,7 @@ def nname(s):
 NAMES = collections.defaultdict(dict)   # brand -> normalized name -> key (visible or hidden): renamed listings come back under a new handle
 for coll in ('mats', 'racks', 'tiles'):
     for k, o in D[coll].items():
-        if o.get('n'): NAMES[o.get('bn')][nname(o['n'])] = k
+        if o.get('n'): NAMES[o.get('bn')][nname(o['n'], o.get('bn'))] = k
 def add(c):
     cid = key_id(c['key']); c['id'] = cid
     if cid not in CANDS: CANDS[cid] = c
@@ -139,9 +142,10 @@ def card_rows(hh, tpl, p, why_forced=None):
     if tpl['bn'] in RULES['mats_never'] and k == 'mat': held.append('never: ' + tpl['bn'] + ' mats (search-only brand, tiles and racks only)')
     if re.search(r'coming[ -]soon', title + ' ' + p['handle'], re.I) and not avail: held.append('not on sale yet (coming soon)')
     if not imgs: held.append('no product photo in the store')
-    dup = next((NAMES[bb].get(nname(title)) for bb in [tpl['bn']] + RULES.get('same_catalog', {}).get(tpl['bn'], []) if NAMES[bb].get(nname(title))), None)
+    _nm = nname(title, tpl['bn'])
+    dup = next((NAMES[bb].get(_nm) for bb in [tpl['bn']] + RULES.get('same_catalog', {}).get(tpl['bn'], []) if NAMES[bb].get(_nm)), None)
     if f"{hh}/{p['handle'].lower()}" in DUPES: held.append('already in the app (same design, ' + DUPES[f"{hh}/{p['handle'].lower()}"][:60] + ')')
-    if dup and len(nname(title)) > 3: held.append('already in the app under another listing (' + dup + ')')
+    if dup and len(_nm) > 3: held.append('already in the app under another listing (' + dup + ')')
     # Jan 1 2027: Brewtifully labels its 2mm/3mm thickness option 'Color'; a 'colour' option whose values are all measurements is not a colour
     opt = next((o for o in p.get('options') or [] if re.search(r'colou?r|design|pattern|style|print|theme', o.get('name', ''), re.I)
                 and not all(re.fullmatch(r'\s*[\d.]+\s*(mm|cm|in|inch|")?(\s*x\s*[\d.]+\s*(mm|cm|in|inch|")?)?\s*', str(vv), re.I) for vv in (o.get('values') or ['x']))), None)

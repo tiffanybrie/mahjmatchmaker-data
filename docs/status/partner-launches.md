@@ -1,11 +1,13 @@
-# Partner launches & restocks (2027-01-02 18:25 UTC)
+# Partner launches & restocks (2027-01-02 18:51 UTC)
 
-## Since last run: 0 to act on
+## Since last run: 1 to act on
+- **PREORDER** YOLO Mahjong · PRE-ORDER : Metallic Gold Wooden Rack - 20" Set of 4 (rack) · https://yolomahjong.com/products/journey-to-the-west-golden-wooden-rack-20
 
-## Created/published in the last 7 days (tiles, mats, racks)
+## Created/published in the last 14 days (tiles, mats, racks)
+- 2026-12-26 · YOLO Mahjong · PRE-ORDER : PRISM Collection | 20" Scalloped Acrylic Mahjong Racks – Set of 4 (rack) · available · PREORDER/COMING SOON · https://yolomahjong.com/products/prism-collection-20-scalloped-acrylic-mahjong-racks-set-of-4
 
 ## Stores
-- amahjline.com: not checkable (not Shopify or blocked)
+- amahjline.com: ok 37 products
 - birdandbamboo.com: not checkable (not Shopify or blocked)
 - birdbamtiles.com: not checkable (not Shopify or blocked)
 - bloomjong.com: not checkable (not Shopify or blocked)
@@ -20,7 +22,7 @@
 - mahjongstudios.com: not checkable (not Shopify or blocked)
 - mahjpit.co: not checkable (not Shopify or blocked)
 - mahjsquadshop.com: not checkable (not Shopify or blocked)
-- maisonmahj.com: ok 45 products
+- maisonmahj.com: not checkable (not Shopify or blocked)
 - minimahjer.com: not checkable (not Shopify or blocked)
 - missmahjong.com: not checkable (not Shopify or blocked)
 - myfairmahjong.com: not checkable (not Shopify or blocked)
@@ -33,15 +35,15 @@
 - splashofcolorco.com: not checkable (not Shopify or blocked)
 - spools.com: not checkable (not Shopify or blocked)
 - sundaymahjong.com: not checkable (not Shopify or blocked)
-- sweetjojomahjong.com: ok 114 products
+- sweetjojomahjong.com: not checkable (not Shopify or blocked)
 - talamahj.com: not checkable (not Shopify or blocked)
 - themahjonghouse.com: not checkable (not Shopify or blocked)
 - themahjongpress.com: not checkable (not Shopify or blocked)
 - theroyalmahjongsociety.com: not checkable (not Shopify or blocked)
 - tigredetartan.com: not checkable (not Shopify or blocked)
 - www.averillmahjong.com: not checkable (not Shopify or blocked)
-- www.bambirdboutique.com: ok 115 products
-- www.bamletsmahjong.com: ok 69 products
+- www.bambirdboutique.com: not checkable (not Shopify or blocked)
+- www.bamletsmahjong.com: not checkable (not Shopify or blocked)
 - www.bespokemahjong.com: not checkable (not Shopify or blocked)
 - www.charlestonmahjongclub.com: not checkable (not Shopify or blocked)
 - www.fait-a-main.com: not checkable (not Shopify or blocked)
@@ -53,4 +55,4 @@
 - www.ohmymahjong.com: ok 237 products
 - www.viroramahjong.com: not checkable (not Shopify or blocked)
 - www.ymimports.com: not checkable (not Shopify or blocked)
-- yolomahjong.com: not checkable (not Shopify or blocked)
+- yolomahjong.com: ok 105 products
