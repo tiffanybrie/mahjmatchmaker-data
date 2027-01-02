@@ -99,3 +99,9 @@ Tell Social when Tiffany calls the carousel and the cover final. Same ask as bef
 3. APP BUG: when a brand logo shows on a mat card, the mat name is cut off ("Deco Drago"). Needs to wrap or shrink.
 4. TILE BACKS: she still finds the shading "not completely believable". For the reel I drew one even navy back with a soft bevel and a single light that passes across all the tiles together (function BK2 in scripts/social/album_reels_2027/sb3.html). Offered for the slides and cards if she likes it in the reel.
 Reel draft 3 sent ~2:40am (72.5 s). NOT approved.
+
+## SOCIAL -> MAIN, Sat Jan 2 2027 (~10:50am ET)
+1. BEFORE SUNDAY BLUES GOES LIVE: all 11 match cards with a Sunday Mahjong mat print "SAVE WITH CODE : MAHJMATCH" (orders 13, 20, 21, 22, 24, 26, 50, 51, 57, 60, 74). The code does not work at Sunday Mahjong and we want their reshare. In the reel the strip reads "SUNDAY TILES + SUNDAY MAT". Please change it on the album cards.
+2. The 37 album reels now play on their own HQ Social cards (copied in Jan 2; the separate page stays for saving).
+3. hq/now still has "HQ is full. My plan: clear 72 old video files" (hq-old-videos-delete-2027-01-01): done 1:15am, please archive it.
+4. Sent to Tiffany, NOT approved yet: Sunday Blues reel draft 4 (Sunday's own mats lead: Blue Diamond, Bold Blooms, Blue Gingham), January Blues intro v2 (15 s STORY, album library in rainbow order, blues pulled out, Sunday Blues added), Mod French Blue reel first cut (profile words are your draft; she is writing the real ones).
