@@ -13,7 +13,7 @@ CSS = f"""@font-face{{font-family:Cap;src:url(file://{F}Caprasimo.ttf)}}@font-fa
 .bars{{position:absolute;top:52px;left:72px;right:72px;display:flex;gap:10px}}.bars i{{flex:1;height:9px;border-radius:9px;background:#eceef2}}
 .k{{position:absolute;top:84px;left:72px;right:72px;font:700 21px Bit;letter-spacing:.16em;text-transform:uppercase;color:#5a6b85;display:flex;justify-content:space-between}}
 h1{{position:absolute;top:120px;left:72px;right:72px;font:400 92px/1.04 Cap;color:{NAVY};white-space:nowrap}}.s{{position:absolute;left:72px;right:72px;font:italic 36px/1.3 PF;color:{INK}}}
-.ft{{position:absolute;bottom:46px;left:0;right:0;text-align:center}}.ft img{{height:74px}}.b{{position:absolute}}.c{{border-radius:22px;overflow:hidden;box-shadow:0 10px 28px rgba(20,40,80,.16)}}.c img,.f{{width:100%;height:100%;object-fit:cover;display:block}}
+.ft{{position:absolute;bottom:38px;left:0;right:0;text-align:center}}.ft img{{height:74px}}.b{{position:absolute}}.c{{border-radius:22px;overflow:hidden;box-shadow:0 10px 28px rgba(20,40,80,.16)}}.c img,.f{{width:100%;height:100%;object-fit:cover;display:block}}
 .lb{{font:700 27px/1.25 Bit;color:{NAVY}}}.sm{{font:400 23px/1.3 Bit;color:#5a6b85}}"""
 def page(i, t, body, sub='', size=92):
     bars = ''.join(f'<i style="{"background:" + W12[(j * 12) // (N - 1)] if j < i - 1 else ""}"></i>' for j in range(N - 1))
@@ -44,6 +44,12 @@ if q:
 with sync_playwright() as p:
     b = p.chromium.launch(args=['--allow-file-access-from-files']); g = b.new_page(viewport={'width': 1080, 'height': 1350}, device_scale_factor=2)
     for k, h in P.items():
+        # the dating-app CARD (Tiffany Jan 1 2027 11:10pm: "I can't see the edge of it ... Is it still designed to look like a profile card?"): rounded, rainbow edge, shadow, X and heart
+        a, b_ = h.split('<body>'); inner = b_.rsplit('</body>', 1)[0]
+        btn = ('<div style="position:absolute;left:58px;bottom:26px;width:104px;height:104px;border-radius:50%;background:#fff;box-shadow:0 6px 18px rgba(20,40,80,.24);display:grid;place-items:center"><svg width="44" height="44" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19" stroke="#1d4584" stroke-width="3.2" stroke-linecap="round"/></svg></div>'
+               '<div style="position:absolute;right:58px;bottom:26px;width:104px;height:104px;border-radius:50%;background:#f56c8c;box-shadow:0 6px 18px rgba(20,40,80,.24);display:grid;place-items:center"><svg width="54" height="54" viewBox="0 0 24 24"><path d="M12 21.5C5.5 16.6 2 13.2 2 8.9 2 5.9 4.4 3.5 7.3 3.5c1.9 0 3.6 1 4.7 2.5 1.1-1.5 2.8-2.5 4.7-2.5 2.9 0 5.3 2.4 5.3 5.4 0 4.3-3.5 7.7-10 12.6z" fill="#fff"/></svg></div>')
+        h = (a + '<body style="background:#fcfcfd"><div style="position:absolute;left:40px;top:42px;width:1000px;height:1266px;border-radius:58px;background:linear-gradient(135deg,' + ','.join(W12) + ');box-shadow:0 14px 34px rgba(20,40,80,.20)"></div>'
+             '<div style="position:absolute;left:49px;top:51px;width:982px;height:1248px;border-radius:50px;background:#fff;overflow:hidden"><div style="position:absolute;left:5px;top:12px;width:1080px;height:1350px;transform:scale(.9);transform-origin:0 0"><div style="position:absolute;inset:0;' + ('margin:-14px -6px 0' if k == 1 else '') + '">' + inner + btn + '</div></div></div></body></html>')
         t = f'{O}/_{k}.html'; open(t, 'w').write(h); g.goto('file://' + os.path.abspath(t)); g.wait_for_timeout(700)
         bad = g.evaluate("[...document.images].filter(i=>!i.naturalWidth).length"); ov = g.evaluate("(()=>{const h=document.querySelector('h1');return !!h&&h.scrollWidth>h.clientWidth})()"); print(k, 'broken', bad, 'title too wide', ov)
         g.screenshot(path=f'{O}/{k:02d}.png'); os.remove(t)

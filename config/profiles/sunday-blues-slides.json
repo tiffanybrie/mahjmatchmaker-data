@@ -92,14 +92,14 @@
   ]
  ],
  "soulmate": {
-  "mat": "Carson Vintage",
-  "brand": "Ozark Mahjongg",
-  "img": "/home/claude/sbs/t/carson.jpg",
-  "title": "Her top match"
+  "title": "Her soulmate",
+  "mat": "Blue Diamond",
+  "brand": "Sunday Mahjong",
+  "img": "/home/claude/sbs/t/diamond.jpg"
  },
  "own": {
-  "title": "Her Sunday matches",
-  "size": 88,
+  "title": "More Sunday matches",
+  "size": 82,
   "line": "Mats by Sunday Mahjong",
   "mats": [
    [
@@ -113,9 +113,9 @@
     "/home/claude/sbs/t/gingham.jpg"
    ],
    [
-    "Blue Diamond",
+    "Blue Rattan",
     "",
-    "/home/claude/sbs/t/diamond.jpg"
+    "/home/claude/sbs/t/rattan.jpg"
    ],
    [
     "Golden Gingham",
@@ -127,6 +127,11 @@
  "field": {
   "line": "Some of our favorites from other brands",
   "mats": [
+   [
+    "Carson Vintage",
+    "Ozark Mahjongg",
+    "/home/claude/sbs/t/carson.jpg"
+   ],
    [
     "Highland Heritage Plaid",
     "Mahjong by SI",
@@ -141,11 +146,6 @@
     "Porcelain Blue",
     "Silk Mahjong",
     "/home/claude/sbs/t/porcelain.jpg"
-   ],
-   [
-    "Heron Landing",
-    "Mahjong Moxie",
-    "/home/claude/sbs/t/heron.jpg"
    ]
   ]
  },
