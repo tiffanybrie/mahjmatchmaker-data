@@ -83,14 +83,14 @@ def figure(n, s, hol):
             f'<span class="mm3-n">{n:02d}</span><h3>{SET} + {e(s.get('short') or mat)}</h3><span class="mm3-by">Mat by {by}{ret}</span>{take}'
             f'<div class="mm3-l">{btn}{code}</div><div class="mm3-rk" style="margin-top:8px;font-size:.82em;line-height:1.55">{cap}</div></figcaption></figure>')
 
-def CAROUSEL(key, setname, slides):
-    imgs = ''.join(f'<img src="{CDN}assets/social/{key}-launch/intro-framed/{s}.jpg" data-lb="" alt="{setname} dating profile, slide {i+1}" loading="lazy">' for i, s in enumerate(slides))
+def CAROUSEL():   # her approved slides (Jan 2 2027 1:27am), first person, last one made for this page
+    L = ['Sunday Blues dating profile', 'My colors', 'My faces', 'Racks I\'m into', 'My soulmate: Blue Diamond', 'More Sunday matches', 'I like to play the field', '67 more matches', 'I\'ve been MAT-ched']
+    F = ['01', '02', '03', '04', '05', '06', '07', '08', '09-album-page']
+    imgs = ''.join(f'<img src="{CDN}assets/social/sunday-blues-launch/slides/{f}.jpg" data-lb="" alt="{e("Sunday Blues mahjong tiles: " + t)}" loading="lazy" width="1080" height="1350">' for f, t in zip(F, L))
     return ('<style>.mm3-car{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 4px 14px;-webkit-overflow-scrolling:touch}'
             '.mm3-car img{flex:0 0 min(78vw,360px);width:min(78vw,360px);height:auto;border-radius:14px;scroll-snap-align:center;box-shadow:0 8px 22px rgba(6,40,90,.14)}</style>'
-            f'<section id="dating-profile" style="max-width:1100px;margin:26px auto 10px;padding:0 16px"><h2>Meet {setname}</h2>'
-            f'<p class="mm3-sub">Her dating profile: swipe through to meet her colors, her best features, the racks she is into and her soulmate mat.</p>'
-            f'<div class="mm3-car">{imgs}</div></section>')
-
+            '<section id="dating-profile" style="max-width:1100px;margin:26px auto 10px;padding:0 16px"><h2>Meet Sunday Blues</h2>'
+            f'<p class="mm3-sub">Swipe through the dating profile.</p><div class="mm3-car">{imgs}</div></section>')
 
 
 main = [s for s in spec if not s.get('holiday')]; hol = [s for s in spec if s.get('holiday')]
@@ -104,7 +104,7 @@ HOLCSS = open(R + 'site/livepatch/missed-album-picks-nov07/holcss.html').read().
 CC = CDN + 'assets/colorcards/sunday-blues/00-sunday-blues-mahjong-tiles-'; PG = CDN + 'assets/albums/sunday-blues/page/sunday-blues-tiles-'
 SETPICS = [('1', 'Sunday Blues tiles up close: the crane, a dragon, the winds and craks on ivory faces framed in gold'), ('2', 'A pile of Sunday Blues tiles with navy backs and ivory faces'), ('3', 'The turtle joker, a dragon and the crane from the Sunday Blues tile set')]
 setgal = ''.join(f'<figure class="mm3-g"><img src="{PG}{k}.jpg" data-lb="" alt="{e(a)}" loading="lazy"><figcaption><p>{e(a)}</p></figcaption></figure>' for k, a in SETPICS)
-rk = "Bird & Bamboo's Cream racks pick up the ivory faces, and Peace Love Mahjong's Oak racks warm up the gold."
+rk = "Bird & Bamboo's Cream racks pick up the ivory faces, and Peace Love Mahjong's Oak racks warm up the gold. Bam Bird Boutique's Walnut is a deeper wood, and Mahjong Register's Admiral Navy matches the backs."
 body = (f'<div class="mm3" id="sunday-blues-album"><header class="mm3-hero mm3-hero-2"><div class="mm3-hero-img"><img src="{CDN}assets/covers/drafts-dec19/sunday-blues-cover.jpg" data-lb="" alt="Sunday Mahjong Sunday Blues mahjong tiles" fetchpriority="high" width="1080" height="1350"></div>'
  '<div class="mm3-hero-t"><p class="mm3-kicker">Sunday Mahjong</p><h1>Sunday Blues Mahjong Tile Matches</h1><div class="mm3-intro">'
  "<p>Sunday Mahjong's Sunday Blues tiles were designed by artist and illustrator Josh Avren. They have navy backs and ivory faces framed in gold, and the whole set is drawn in blues: even the red and green dragons are blue, marked R and G.</p>"
@@ -126,6 +126,7 @@ body = (f'<div class="mm3" id="sunday-blues-album"><header class="mm3-hero mm3-h
  f'<section id="mat-matches"><h2>Mat matches for Sunday Blues</h2><p class="mm3-sub">My favorite mats for Sunday Blues, top picks first. Tap any photo to see it bigger.</p><div class="mm3-grid">{mfigs}</div></section>'
  f'{HOLCSS}<section class="mm3-hol" id="holiday-matches"><h2>Holiday matches for Sunday Blues</h2><p class="mm3-sub">Christmas, Hanukkah and winter mats for Sunday Blues, with rack picks. See more on the <a href="/holiday-mahjong-matches">Holiday Matches</a> page.</p><div class="mm3-grid">{hfigs}</div></section>'
  '<p class="mm3-foot">Code <strong>MAHJMATCH</strong> saves at our partner brands. Try <a href="/find-your-match">Find Your Mat-ch</a>, browse more <a href="/mahjong-tile-matches">tile match albums</a> or see our <a href="/mahjong-discount-codes">mahjong discount codes</a>.</p></div>')
+body = body.replace('<!--PROFILE-CAROUSEL-->', CAROUSEL(), 1)
 band = open(R + 'site/livepatch/album-fym-band-dec08/band-sunday-tile-set.html').read()
 band = re.sub(r'mahjmatchmaker-data@[0-9a-f]{40}/assets/albums/fym-band/sunday-tile-set', f'mahjmatchmaker-data@{SHA}/assets/albums/fym-band/sunday-blues', band)
 band = band.replace('match Sunday</p>', 'match Sunday Blues</p>').replace('Now match <span class="mmx-nw">Sunday yourself</span>', 'Now match Sunday Blues <span class="mmx-nw">yourself</span>').replace('A Sunday on', 'A Sunday Blues on').replace('Another Sunday match', 'Another Sunday Blues match').replace('Sunday tiles in', 'Sunday Blues tiles in').replace('see Sunday on', 'see Sunday Blues on').replace('Match Sunday in', 'Match them in').replace('href="https://www.mahjmatchmaker.com/find-your-match"', 'href="https://www.mahjmatchmaker.com/find-your-match?set=sunday-mahjong-sunday-blues"')

@@ -27,8 +27,8 @@
  "photos_needed": {},
  "proposed_launch": "Jan 5 2027 (proposal only; she sets the date)",
  "owed": [
-  "her yes on the tile photo",
-  "her review"
+  "her place for Somebody to Love, then Done",
+  "profile slides"
  ],
  "faces": {
   "dir": "assets/tiles/faces/mod-french-blue/clean/",
@@ -1351,9 +1351,11 @@
   "url": "https://claude.ai/artifact/WpKL5dAY3i4wMR81HWqh9g",
   "slug": "f1744621-c8ad-4b12-9e24-d61565c85567",
   "sent": "2026-12-30T22:23:16-05:00",
-  "round": 2,
+  "round": 3,
   "round2_sent": "2027-01-01T17:40-05:00",
-  "version": "1798843201-8c7f"
+  "version": "1798843201-8c7f",
+  "round2_done": "2027-01-02T01:24:32-05:00",
+  "round3_sent": "2027-01-02T01:47-05:00"
  },
  "hq_albums": {
   "at": "2027-01-01T22:40:21Z",
