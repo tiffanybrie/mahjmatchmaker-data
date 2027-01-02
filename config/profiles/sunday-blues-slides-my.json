@@ -1,0 +1,300 @@
+{
+ "name": "Sunday Blues",
+ "brand": "Sunday Mahjong",
+ "pages": 9,
+ "colors": {
+  "photo": "assets/social/sunday-blues-launch/pile/sunday-blues-tiles-wide.jpg",
+  "pos": "50% 50%",
+  "line": "Navy outside. Every shade of blue inside.",
+  "backs": [
+   [
+    "Navy",
+    "#283445"
+   ],
+   [
+    "Ivory",
+    "#ede1c4"
+   ],
+   [
+    "Gold",
+    "#b38749"
+   ]
+  ],
+  "faces": [
+   [
+    "Midnight",
+    "#2b3347",
+    "my dragon"
+   ],
+   [
+    "Denim",
+    "#416e98",
+    "crane wings"
+   ],
+   [
+    "Royal",
+    "#497bb4",
+    "the 1 dot"
+   ],
+   [
+    "Steel",
+    "#7e97b0",
+    "the craks"
+   ],
+   [
+    "Sky",
+    "#8ec9de",
+    "the fans"
+   ],
+   [
+    "Aqua",
+    "#9ac6c8",
+    "the dots"
+   ]
+  ]
+ },
+ "faces": {
+  "line": "Drawn by artist Josh Avren, in every shade of blue",
+  "big": [
+   [
+    "assets/tiles/faces/sunday-blues/cut/dragon-red.png",
+    "",
+    ""
+   ]
+  ],
+  "callout": [
+   "My red and green dragons are both blue",
+   [
+    [
+     "R",
+     "Red dragon",
+     "Look for the R"
+    ],
+    [
+     "G",
+     "Green dragon",
+     "Look for the G"
+    ]
+   ]
+  ],
+  "small": [
+   [
+    "assets/tiles/faces/sunday-blues/cut/joker.png",
+    "The joker",
+    "is a turtle"
+   ],
+   [
+    "assets/tiles/faces/sunday-blues/cut/bam-1.png",
+    "The 1 bam",
+    "is a crane"
+   ],
+   [
+    "assets/tiles/faces/sunday-blues/cut/flower.png",
+    "My flowers",
+    "are lotuses"
+   ],
+   [
+    "assets/tiles/faces/sunday-blues/cut/wind-north.png",
+    "My winds",
+    "are all fans"
+   ]
+  ]
+ },
+ "racks_line": "Four ways to frame all that navy",
+ "racks": [
+  [
+   "Cream",
+   "Bird & Bamboo",
+   "assets/racks/card/bird-bamboo-cream.png",
+   "Picks up my ivory"
+  ],
+  [
+   "Oak",
+   "Peace Love Mahjong",
+   "assets/racks/card/peace-love-mahjong-oak.png",
+   "Warms up my gold"
+  ],
+  [
+   "Walnut",
+   "Bam Bird Boutique",
+   "assets/racks/card/bam-bird-boutique-walnut.png",
+   "A deeper wood"
+  ],
+  [
+   "Admiral Navy",
+   "Mahjong Register",
+   "assets/racks/card/mahjong-register-admiral-navy.png",
+   "Navy on navy, head to toe"
+  ]
+ ],
+ "soulmate": {
+  "title": "My soulmate",
+  "mat": "Blue Diamond",
+  "brand": "Sunday Mahjong",
+  "img": "/home/claude/sbs/t2/diamond.jpg"
+ },
+ "own": {
+  "title": "More Sunday matches",
+  "size": 82,
+  "line": "Mats by Sunday Mahjong",
+  "mats": [
+   [
+    "Bold Blooms",
+    "",
+    "/home/claude/sbs/t2/blooms.jpg"
+   ],
+   [
+    "Blue Gingham",
+    "",
+    "/home/claude/sbs/t2/gingham.jpg"
+   ],
+   [
+    "Blue Rattan",
+    "",
+    "/home/claude/sbs/t2/rattan.jpg"
+   ],
+   [
+    "Golden Gingham",
+    "",
+    "/home/claude/sbs/t2/golden.jpg"
+   ]
+  ]
+ },
+ "field": {
+  "line": "Some of our favorites from other brands",
+  "mats": [
+   [
+    "Carson Vintage",
+    "Ozark Mahjongg",
+    "/home/claude/sbs/t2/carson.jpg"
+   ],
+   [
+    "Highland Heritage Plaid",
+    "Mahjong by SI",
+    "/home/claude/sbs/t2/highland.jpg"
+   ],
+   [
+    "Deco Dragon (Indigo)",
+    "Bam Bird Boutique",
+    "/home/claude/sbs/t2/indigo.jpg"
+   ],
+   [
+    "Porcelain Blue",
+    "Silk Mahjong",
+    "/home/claude/sbs/t2/porcelain.jpg"
+   ]
+  ]
+ },
+ "end": {
+  "line": "See my matches, or play matchmaker yourself",
+  "left": "76 match mock-up cards",
+  "cover": "assets/covers/drafts-dec19/sunday-blues-cover.jpg",
+  "cards": [
+   "assets/cards/sunday-blues/sunday-blues-mahjong-tiles-mahjong-by-si-highland-heritage-plaid-mat.jpg",
+   "assets/cards/sunday-blues/sunday-blues-mahjong-tiles-ozark-mahjongg-carson-vintage-mat.jpg"
+  ],
+  "screen": "assets/albums/fym-band/sunday-blues/screen-poster.jpg",
+  "code": "Code <b style='color:#1d4584'>MAHJMATCH</b> saves at our partner brands"
+ },
+ "profile": {
+  "photo": "assets/social/sunday-blues-launch/pile/sunday-blues-tiles-wide.jpg",
+  "pos": "50% 50%",
+  "interests": [
+   "Monochromatic wardrobes",
+   "Breaking traditions",
+   "Gold accents",
+   "Playing the field"
+  ],
+  "boxes": [
+   [
+    "Two truths and a lie",
+    "I’m blue. My dragons are blue. I’m hard to read."
+   ],
+   [
+    "Red flags",
+    "I don’t believe in red flags. Or green ones."
+   ],
+   [
+    "Dating philosophy",
+    "Why settle for one shade when you can have them all?"
+   ]
+  ]
+ },
+ "edge": "#1d4584",
+ "accents": [
+  "#1f3a6b",
+  "#416e98",
+  "#497bb4",
+  "#5fa9c9",
+  "#b38749"
+ ],
+ "more": {
+  "n": 67,
+  "mats": [
+   "assets/albums/sunday-blues/mats/x4-tala-mahj-pavilion.jpg",
+   "assets/albums/sunday-blues/mats/x4-tala-mahj-sonoma.jpg",
+   "assets/albums/sunday-blues/mats/x4-tala-mahj-montecito.jpg",
+   "assets/albums/sunday-blues/mats/x4-polo-club.jpg",
+   "assets/albums/sunday-blues/mats/mahjong-house-deco-pattern.jpg",
+   "assets/albums/sunday-blues/mats/peace-love-mahjong-vegan-leather-metallic.jpg",
+   "assets/albums/sunday-blues/mats/mahjong-moxie-heron-landing.jpg",
+   "assets/albums/sunday-blues/mats/x4-bougie-mahjong-navy-club.jpg",
+   "assets/albums/sunday-blues/mats/x4-bougie-mahjong-northpoint-club.jpg",
+   "assets/albums/sunday-blues/mats/sweet-jojo-blue-abstract-floral.jpg",
+   "assets/albums/sunday-blues/mats/ozark-mahjongg-winslow-1920-navy.jpg",
+   "assets/albums/sunday-blues/mats/mahjong-by-si-gatsby.jpg",
+   "assets/albums/sunday-blues/mats/charleston-brown-vegan-leather-sharp.jpg",
+   "assets/albums/sunday-blues/mats/sunday-mahjong-chestnut-vegan-leather-flat.jpg",
+   "assets/albums/sunday-blues/mats/x4-piper-chase-studios-leopard-toile.jpg",
+   "assets/albums/sunday-blues/mats/mac-and-miller-chinoiserie-classic.jpg",
+   "assets/albums/sunday-blues/mats/x4-tala-mahj-veranda.jpg",
+   "assets/albums/sunday-blues/mats/bam-bird-mcm-geo-bloom-blue-full.jpg",
+   "assets/albums/sunday-blues/mats/mahjong-house-deco-star.jpg",
+   "assets/albums/sunday-blues/mats/bespoke-mahjong-oxford-stripe.jpg",
+   "assets/albums/sunday-blues/mats/bespoke-mahjong-oxford-classic-navy.jpg",
+   "assets/albums/sunday-blues/mats/bam-bird-boutique-navy-vegan-leather.jpg",
+   "assets/albums/sunday-blues/mats/mahj-mood-lake-day.jpg",
+   "assets/albums/sunday-blues/mats/mahjong-register-gold.jpg",
+   "assets/albums/sunday-blues/mats/lets-mahj-on-lets-be-refined-blue-and-soft-blue.jpg",
+   "assets/albums/sunday-blues/mats/bam-bird-boutique-deco.jpg",
+   "assets/albums/sunday-blues/mats/mahj-and-moon-blue-koi-chinoiserie.jpg",
+   "assets/albums/sunday-blues/mats/peace-love-mahjong-slate-blue-vegan-leather.jpg",
+   "assets/albums/sunday-blues/mats/mahj-and-moon-blue-heritage-toile.jpg",
+   "assets/albums/sunday-blues/mats/wren-mats-the-blues.jpg",
+   "assets/albums/sunday-blues/mats/lets-mahj-on-lets-be-refined-soft-blue.jpg",
+   "assets/albums/sunday-blues/mats/lets-be-besties-blue-octagon-pattern-no-53.jpg",
+   "assets/albums/sunday-blues/mats/oh-my-mahjong-hawthorne.jpg",
+   "assets/albums/sunday-blues/mats/mahjong-register-buttercup-cherie-premium.jpg",
+   "assets/albums/sunday-blues/mats/lets-be-besties-miracle.jpg",
+   "assets/albums/sunday-blues/mats/bam-bird-boutique-bandana-blue-and-pink.jpg",
+   "assets/albums/sunday-blues/mats/anders-ruff-midnight-peacock.jpg",
+   "assets/albums/sunday-blues/mats/sunday-mahjong-rattan.jpg",
+   "assets/albums/sunday-blues/mats/sunday-mahjong-sunday-premium.jpg",
+   "assets/albums/sunday-blues/mats/bam-bird-deco-dragon-lagoon.jpg",
+   "assets/albums/sunday-blues/mats/lets-be-besties-the-speakeasy.jpg",
+   "assets/albums/sunday-blues/mats/lets-be-besties-the-mariner.jpg",
+   "assets/albums/sunday-blues/mats/tigre-de-tartan-handbook-plaid.jpg",
+   "assets/albums/sunday-blues/mats/sunday-mahjong-coastal-grandma-premium.jpg",
+   "assets/albums/sunday-blues/mats/britt-mills-dabney.jpg",
+   "assets/albums/sunday-blues/mats/sweet-jojo-orange-folk.jpg",
+   "assets/albums/sunday-blues/mats/sunday-mahjong-gaylord-premium.jpg",
+   "assets/albums/sunday-blues/mats/oh-my-mahjong-jade.jpg",
+   "assets/albums/sunday-blues/mats/bespoke-mahjong-year-of-the-dragon-periwinkle.jpg",
+   "assets/albums/sunday-blues/mats/anders-ruff-harbor-house.jpg",
+   "assets/albums/sunday-blues/mats/x4-bougie-mahjong-riviera-leopard.jpg",
+   "assets/albums/sunday-blues/mats/britt-mills-peacock-garden.jpg",
+   "assets/albums/sunday-blues/mats/lets-be-besties-butterscotch-floral.jpg",
+   "assets/albums/sunday-blues/mats/oh-my-mahjong-heron-full.jpg",
+   "assets/albums/sunday-blues/mats/hol-snowflake-reindeer.jpg",
+   "assets/albums/sunday-blues/mats/hol-snowflake-lodge.jpg",
+   "assets/albums/sunday-blues/mats/hol-frosted-flowers.jpg",
+   "assets/albums/sunday-blues/mats/hol-love-and-light.jpg",
+   "assets/albums/sunday-blues/mats/hol-dreidel-delight.jpg",
+   "assets/albums/sunday-blues/mats/hol-dreidel-dove.jpg",
+   "assets/albums/sunday-blues/mats/sunday-mahjong-festive-plaid-premium.jpg",
+   "assets/albums/sunday-blues/mats/hol-winter-berry-britt.jpg",
+   "assets/albums/sunday-blues/mats/hol-chinoiserie-cheer.jpg"
+  ]
+ },
+ "voice": "my"
+}
