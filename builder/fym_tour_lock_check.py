@@ -9,7 +9,7 @@ if os.path.isdir(B):
     H = type('Q', (http.server.SimpleHTTPRequestHandler,), {'log_message': lambda *a: None}); srv = http.server.ThreadingHTTPServer(('127.0.0.1', 0), functools.partial(H, directory=B)); threading.Thread(target=srv.serve_forever, daemon=True).start()
     URL, BODY = f'http://127.0.0.1:{srv.server_port}/index.html', None
 else: URL, BODY = 'https://fym.local/find-your-match', open(B, encoding='utf-8').read()
-ST = "()=>JSON.stringify([TOUR.step,S.set,S.dmat,S.door,S.mode,S.liked,S.tliked,S.rpick,!!S.made,S.f.t.brand,location.href])"
+ST = "()=>JSON.stringify([TOUR.step,S.set,S.dmat,S.door,S.mode,S.liked,S.tliked,S.rpick,!!S.made,S.f.t.brand,location.href,!!(document.querySelector('#tvpanel')&&document.querySelector('#tvpanel').getClientRects().length),document.querySelectorAll('.scard').length,document.body.style.overflow])"
 INFO = """()=>{const c=document.getElementById('coach');if(!TOUR.on||!c)return null;const s=TSTEPS[TOUR.step],V=x=>x&&x.getClientRects().length,L=s.next||!s.a?[]:(typeof s.a==='function'?[tourTarget(s)]:[...document.querySelectorAll(s.a)]).filter(V).slice(0,40).map(x=>{const r=x.getBoundingClientRect();return [r.left,r.top,r.right,r.bottom]}),q=c.getBoundingClientRect(),t=tourTarget(s),r=t&&t.getBoundingClientRect();
  return {k:s.k,L,q:[q.left,q.top,q.right,q.bottom],next:!!s.next,op:c.style.opacity,r:r&&[r.left,r.top,r.right,r.bottom],mode:S.mode,txt:c.innerText}}"""
 LIT = "([x,y])=>{const e=document.elementFromPoint(x,y);if(!e||!TOUR.on||e.closest('#coach'))return 1;const q=document.getElementById('coach').getBoundingClientRect();if(x>q.left-26&&x<q.right+26&&y>q.top-26&&y<q.bottom+26)return 1;const s=TSTEPS[TOUR.step];if(s.next||!s.a)return 0;const L=typeof s.a==='function'?s.a():[...document.querySelectorAll(s.a)];if(L.some(z=>z===e||z.contains(e)))return 1;/* a phone rounds a tap in a gap to the nearest lit tile: that is fine */return L.some(z=>{const r=z.getBoundingClientRect();return x>r.left-26&&x<r.right+26&&y>r.top-26&&y<r.bottom+26})?1:0}"
@@ -44,10 +44,14 @@ with sync_playwright() as p:
                 x, y = random.randint(3, w - 4), random.randint(3, h - 4); t += 1
                 if g.evaluate(LIT, [x, y]): continue
                 tap(x, y); n += 1
-            g.wait_for_timeout(250)
+            if k == 'swipe':   # Jan 2 QA: full screen, the pencils, Change, hearts and the photo itself opened things the tour then locked
+                for bx in g.evaluate("()=>{const c=[...document.querySelectorAll('.scard[id^=\"top-\"]')].find(x=>x.getClientRects().length);return [...c.querySelectorAll('button,[role=button]')].filter(x=>!x.matches('.r2yn,[data-no],[data-yes],[data-tno],[data-tyes]')).concat([...c.querySelectorAll('.ph')]).map(x=>{const r=x.getBoundingClientRect();return [r.left+r.width/2,r.top+r.height/2]}).filter(z=>{const e=document.elementFromPoint(z[0],z[1]);return e&&!e.closest('#coach,.r2yn,[data-no],[data-yes],[data-tno],[data-tyes]')})}"):
+                    tap(bx[0], bx[1]); g.wait_for_timeout(120)
+            g.wait_for_timeout(500)
             if g.evaluate(ST) != s0: F(f'{k}: a tap outside the lit thing did something'); break
             i = g.evaluate(INFO)
             if i['next']: g.locator('#coach [data-tour-next]').click()
+            elif k == 'grid': z = g.evaluate("()=>{const r=document.querySelector('#tgrid [data-tile]').getBoundingClientRect();return [r.left+r.width/2,r.top+r.height/2]}"); tap(z[0], z[1])   # 'All brands' is lit too; a tile set is what goes on
             elif k == 'swipe':
                 r = i['r']; x, y = (r[0] + r[2]) / 2, max(r[1], 60) + 130; g.mouse.move(x, y); g.mouse.down(); [g.mouse.move(x + a * 22, y) for a in range(1, 12)]; g.mouse.up()
             else:

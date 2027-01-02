@@ -29,7 +29,7 @@ const ok=t=>{if(!TOUR.on||TOUR.auto||!t||!t.closest)return true;if(t.closest('#c
 const nudge=()=>{const c=$('coach');if(!c)return;c.classList.remove('tnud');void c.offsetWidth;c.classList.add('tnud');};
 window.__tourGate=(ev,e)=>{if(!TOUR.on)return;
  if(ev==='keydown'){if(e.key==='Escape'){tourEnd(true);return;}if(!/^(Enter| |Spacebar|ArrowLeft|ArrowRight)$/.test(e.key))return;if(ok(document.activeElement)&&document.activeElement!==document.body)return;}
- else if(ok(e.target))return;
+ else if(ok(e.target)&&!(ev==='click'&&(TSTEPS[TOUR.step]||{}).hand2&&!TOUR.auto&&!e.target.closest('#coach,.r2yn,[data-no],[data-yes],[data-tno],[data-tyes]')))return; /* on the swipe step a tap on the photo does nothing: it opened the racks panel */
  e.stopImmediatePropagation();if(!/^(touch|pointer)/.test(ev)&&e.cancelable)e.preventDefault();if(ev==='click')nudge();};
 addEventListener('click',e=>{if(!TOUR.on||TOUR.auto||!e.target.closest)return;if(e.target.closest('#tgrid .blg,#tgrid [data-blogo]'))TOUR.f.brand=1;if(e.target.closest('#tvpanel button.tvit'))TOUR.f.rack=1;},true);
 coachPlace=()=>{};tourHold=()=>{};
@@ -59,6 +59,7 @@ tourPaint=()=>{let c=$('coach');if(!TOUR.on){if(c)c.remove();return;}const s=TST
  if(s.hand2)setTimeout(()=>{const t=top();if(!TOUR.on||TSTEPS[TOUR.step]!==s||!t||!t.parentElement)return;const w=document.createElement('div');w.className='swh';w.setAttribute('aria-hidden','true');w.innerHTML='<span class="swx">\u2715</span><i></i><span class="swy">\u2665</span>';t.parentElement.appendChild(w);},500);
  document.documentElement.classList.add('tourlock');clearInterval(tick);tick=setInterval(place,50);};
 const _end=tourEnd;tourEnd=function(sk){clearInterval(tick);document.documentElement.classList.remove('tourlock');const d=$('tspot');if(d)d.remove();TOUR.auto=1;try{if(panel())closeP();if(S.mode!=='table'&&!S.made){const b=first('[data-mode="table"]');if(b)b.click();}}catch(e){}TOUR.auto=0;_end.call(this,sk);};
+if(window.R2OPEN){const _ro=window.R2OPEN;window.R2OPEN=function(){if(TOUR.on&&!TOUR.auto&&!/^rack/.test((TSTEPS[TOUR.step]||{}).k))return;return _ro.apply(this,arguments);};} /* a tap on the photo opens the tile, mat or rack list on pointerup */
 const _st=tourStart;tourStart=function(){TOUR.shown=-1;_st.apply(this,arguments);};
 const st=document.createElement('style');st.textContent='#tspot{position:fixed;z-index:9998;pointer-events:none;border-radius:18px;box-shadow:0 0 0 3px #fff,0 0 0 300vmax rgba(18,24,52,.58);transition:opacity .15s}#coach{z-index:9999}#coach:not([data-step=offer]){transition:opacity .18s}#coach.tnud{animation:tnud .34s}@keyframes tnud{25%{transform:translateX(-7px)}60%{transform:translateX(6px)}}html.tourlock .swh.cue{display:none!important}#coach .sk{background:transparent;color:#fff;text-decoration:underline}';document.head.appendChild(st);
 })();
