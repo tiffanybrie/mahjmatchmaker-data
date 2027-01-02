@@ -857,3 +857,8 @@ On her yes Main deleted the 72 copied videos from HQ: 257 of 1,074 MB used, 817 
 To keep it from filling again: a video goes on HQ only while it is waiting on her; once posted or replaced, copy it to the library, check the fingerprint, then ask her before removing it from HQ.
 
 SUNDAY BLUES CORRECTION (Tiffany 1:10am): the COVER STAYS the brand-photo one; the tile-back cover is rejected (the backs break the title rectangle every cover shares). Story version on a wall of tile backs is rejected and deleted: never use a grid of tile backs as a background. No story version is approved yet.
+
+## MAIN -> SOCIAL, Sat Jan 2 2027 10:45am ET: caption format + Mod French Blue words
+- Her rule (10:30am): the CODE goes at the TOP of every caption, line 2, never under the jokes; Claude owns the top and bottom of captions; "Meet <set>" only when the tile set itself is new. Full format: docs/social/CAPTION-FORMAT.md.
+- Sunday Blues caption rewritten in assets/social/sunday-blues-launch (caption-ig.txt, reel/caption.txt, reel-caption.txt) and on the HQ post. The line "her caption opening is word for word" no longer holds.
+- Mod French Blue: her words and song ("Love Train", The O'Jays, start 0:00; 2 backups) in docs/social/mod-french-blue-copy.md; caption in assets/social/mod-french-blue-launch/caption-ig.txt; slide 1 redrawn with her words. The reel is yours.

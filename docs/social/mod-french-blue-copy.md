@@ -5,7 +5,7 @@ MY TYPE: Big blooms. Bold colors. Absolutely no wallflowers. 🌼
 DATING HISTORY: A checkered past. Still smiling. 🙂
 DATING PHILOSOPHY: Make love, not boring mat-ches. ✌️
 REEL SONG: "Love Train" — The O'Jays (1972), start at 0:00. Backups: "Love Machine" — The Miracles (1975); "Aquarius/Let the Sunshine In" — The 5th Dimension (1969).
-CAPTION OPENING (approved, keep intact):
+CAPTION OPENING as ChatGPT gave it (NOT locked: top and bottom follow docs/social/CAPTION-FORMAT.md, Tiffany Jan 2 10:30am; final text in assets/social/mod-french-blue-launch/caption-ig.txt):
 🌼 Mod French Blue by Peace Love Mahjong is officially all matched up!
 Flower power. A checkered past. And absolutely no wallflowers. ✌️
 Turns out the dating pool is looking pretty groovy.
