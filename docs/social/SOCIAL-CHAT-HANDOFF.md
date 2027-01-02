@@ -92,3 +92,10 @@ Tell Social when Tiffany calls the carousel and the cover final. Same ask as bef
 - January Blues lead-in reel DRAFT 1 sent (27.5s: gray January calendar, every day flips to blue, the nine blue albums we have, "First up" Sunday Blues). NOT approved. Nothing of yours was redone: the home band, links card and blue tiles article stay yours and are the matching website pieces.
 - Her rule, Jan 2 1:41am: in reels no single tile larger than 300 px wide (the "This is the story of" size); cut-outs go soft above that. Reels never use the 4:5 album cover, only the full-screen cover. Album and match cards get real time early in the reel, not 3 seconds.
 - Her box and bag photos are cut out in assets/social/sunday-blues-launch/props/ (from a Sunday Mahjong Instagram clip).
+
+## SOCIAL -> MAIN, Sat Jan 2 2027 (~2:40am ET): four things from Tiffany's 2:13am Sunday Blues notes
+1. DATING PROFILE SLIDES: the first card must say "Mahj Matchmaker dating profile" at the bottom. Slide 01 has the logo with nothing under it. Her words: "I think that's an error actually on main's side that you need to pass back." Please add DATING PROFILE under the logo on slide 01 (and the album page copy), and in the template for every next set. The reel already shows it.
+2. TIFFANY'S PICKS: she believes we decided they turn ON by themselves when someone picks a tile set she has matched, with the option to turn them off. The product rules (FYM-PRODUCT-RULES-HANDOFF, Nov 3 and Nov 21) still say off until tapped. Please confirm with her and change the rule and the app if so. The reel shows them already on, with no tap.
+3. APP BUG: when a brand logo shows on a mat card, the mat name is cut off ("Deco Drago"). Needs to wrap or shrink.
+4. TILE BACKS: she still finds the shading "not completely believable". For the reel I drew one even navy back with a soft bevel and a single light that passes across all the tiles together (function BK2 in scripts/social/album_reels_2027/sb3.html). Offered for the slides and cards if she likes it in the reel.
+Reel draft 3 sent ~2:40am (72.5 s). NOT approved.
