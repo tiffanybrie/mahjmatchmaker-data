@@ -72,7 +72,15 @@ const rk=document.getElementById('racks');const n=Math.min(4,D.racks.length);
 // BODY (r.body = trough x0..x1 as image fractions) is r.len/18.5 x BL px long and every body starts at the same point XB on its
 // slot line, so two 18.5" racks end at the same place. Racks without a length keep the old fixed width L.
 const BL=599,XB=-91;
-D.racks.slice(0,4).forEach((r,i)=>{const d=document.createElement('div');d.className='rk';
+// Jan 1 2027 8:06pm (Tiffany, Miss Darling Cameo Blue): spec 'straight_racks' = the brand's own rack colours laid straight across, name under each,
+// all the same width and ending left of the tile brand logo. Only for sets whose brand makes racks in the set's exact colours.
+const ST=D.straight;
+if(ST){const W=ST.w||408,x=ST.x??-62,gap=ST.gap||7,ps=31;let y=1234;const S=D.racks.slice(0,4);
+ for(let i=S.length-1;i>=0;i--){const r=S[i],H=W/(r.ar||6),d=document.createElement('div');d.className='rk';y-=ps;
+  d.innerHTML=`<img src="${r.img}" style="width:${W}px;height:${H}px;filter:drop-shadow(0 6px 6px rgba(0,0,0,.38))"><b style="bottom:auto;top:${H-3}px;left:${10-x}px;margin:0;font-size:18px;padding:4px 13px 3px">${r.label.replace('Miss Mahjong ','')}</b>`;
+  y-=H-3;d.style.cssText=`left:${x}px;top:${y}px;width:${W}px;height:${H}px`;rk.appendChild(d);y-=gap}
+ const g=document.createElement('div');g.className='grp';g.textContent='MATCH THE TILES';g.style.left=LX+'px';g.style.top=(y-40)+'px';rk.appendChild(g)}
+else D.racks.slice(0,4).forEach((r,i)=>{const d=document.createElement('div');d.className='rk';
  const TLN=D.true_len&&r.len&&r.body,Wd=TLN?(r.len/18.5*BL)/(r.body[1]-r.body[0]):L;
  const H=Wd/(r.ar||8),fr=r.frac||1,cy=H-H*fr/2,y=YB-(n-1-i)*DY[n];
  if(TLN){const p=r.body[0]*Wd,yp=y-(XB-X0)*T;  // pivot = body's left end, on the same slanted slot line as before
@@ -82,7 +90,7 @@ D.racks.slice(0,4).forEach((r,i)=>{const d=document.createElement('div');d.class
  const u=(LX+18-X0)/C;  // rack-local x where the label starts: its rotated top-left corner lands at the card's left edge
  d.style.left=X0+'px';d.style.top=(y-cy)+'px';d.style.width=L+'px';d.style.height=H+'px';d.style.transformOrigin=`0 ${cy}px`;d.style.transform=`rotate(${ANG}deg)`;
  d.innerHTML=`<img src="${r.img}" style="width:${L}px;height:${H}px"><b style="left:${u}px;bottom:${fr*100}%">${r.label}</b>`;rk.appendChild(d)});
-if(n){const g=document.createElement('div');g.className='grp';g.textContent='MATCH THE TILES';g.style.left=LX+'px';
+if(n&&!ST){const g=document.createElement('div');g.className='grp';g.textContent='MATCH THE TILES';g.style.left=LX+'px';
  const yt=YB-(n-1)*DY[n]-(LX-X0)*T;  // top rack's centre line at the card's left edge
  const Ht=L/(D.racks[0].ar||8),ft=D.racks[0].frac||1;g.style.top=(yt-Ht*ft/2-46-150)+'px';rk.appendChild(g)}
 if(D.hol){const tb=document.createElement('div');tb.style.cssText=`position:absolute;top:0;left:0;width:1080px;height:132px;background:${D.col}`;document.body.insertBefore(tb,t);

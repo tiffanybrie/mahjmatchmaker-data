@@ -161,7 +161,7 @@ for c in spec['cards']:
     data = {'title': short_title(c['title']), 'col': c['col'], 'mat': c.get('mat') or MAT, 'tile': (uri(R + c['tile_file'], 'PNG', maxs=900) if (c.get('tile_mode') == 'loose' or c['tile_file'] in LOOSE_FILES) else uri(R + c['tile_file'], q=92, maxs=(1800 if os.environ.get('SHOT_SCALE','1')!='1' else 900))) if not c['tile_file'].startswith('data:') else c['tile_file'], 'loose': c.get('tile_mode') == 'loose' or c['tile_file'] in LOOSE_FILES,
             'racks': drawn, 'bb': chart[:3], 'mr': other[:3 if not chart else 2], 'bblogo': BBLOGO, 'navy': NAVY,
             'code': c.get('code', spec.get('code', '10% OFF  USE CODE : MAHJMATCH')), 'hol': c.get('hol', False), 'flame': c.get('flame'),
-            'tlogo': tlogo(c.get('tile_brand', spec.get('tile_brand', 'Oh My Mahjong'))), 'true_len': bool(spec.get('true_len'))}
+            'tlogo': tlogo(c.get('tile_brand', spec.get('tile_brand', 'Oh My Mahjong'))), 'true_len': bool(spec.get('true_len')), 'straight': c.get('straight_racks', spec.get('straight_racks'))}
     hf = f"/tmp/cards2/{c['slug']}.html"; open(hf, 'w').write(tpl.replace('__DATA__', json.dumps(data)))
     jobs.append((hf, os.path.join(out, c['file'])))
 NP = subprocess.run(['npm', 'root', '-g'], capture_output=True, text=True).stdout.strip()

@@ -22,18 +22,18 @@
  "pair_mat": null,
  "tile_photo": {
   "file": "assets/tiles/album/miss-darling-tortoise.jpg",
-  "source": "assets/launches/miss-mahjong-miss-darling-tortoise/01.jpg (Miss Mahjong listing photo 1: faces and backs laid flat; no packaging)",
+  "source": "Split: 15 faces straightened from Miss Mahjong's block photo (02.png) + tile backs below (03.png)",
   "pile_shot": false,
   "basis": "The listing has no pile shot; photo 1 shows faces, backs and the layer together. Nothing recoloured.",
   "asked_at": "2026-12-20T00:24:00-05:00",
-  "approved_at": "2026-12-20T00:25:00-05:00",
+  "approved_at": "2027-01-01T20:04:00-05:00",
   "candidates": [
    "01.jpg faces + backs flat lay",
    "02.png stacked on blocks",
    "04.png on Pistachio racks",
    "05.png on Peony racks"
   ],
-  "approved_words": "'Miss Mahjong tortoise tile shot is approved'",
+  "approved_words": "'definitely I think the answer is B for the tortoise. Same style as Cameo. That just needs to be our go-to Miss Mahjong style from now on'",
   "sent_as": "4 sheets in the Main chat Dec 20 12:24am (tile photo + colour card with racks)",
   "inset": "assets/tiles/album/miss-darling-tortoise.jpg"
  },
@@ -2335,7 +2335,7 @@
   "slug": "df16e9d4-b780-40a5-8241-edafe6e0a777",
   "sent": "2026-12-20T01:13-05:00",
   "round": 5,
-  "version": "1798848251-2c20",
+  "version": "1798852335-2a37",
   "round2_sent": "2026-12-28T14:06-05:00",
   "round1_done": "2026-12-27T23:15-05:00",
   "round2b_sent": "2026-12-28T15:32-05:00",
@@ -2348,7 +2348,9 @@
   "round3_done": "2027-01-01T17:16-05:00",
   "round4_sent": "2027-01-01T17:33-05:00",
   "round4": "59 cards: cover like Jade/Malachite, faces recut, 5 rack swaps, her order",
-  "round5_sent": "2027-01-01T19:05:00-05:00"
+  "round5_sent": "2027-01-01T19:05:00-05:00",
+  "round5b_sent": "2027-01-01T20:12:00-05:00",
+  "round5b": "split tile photo on all 61 cards; order and racks unchanged"
  },
  "hq_albums": {
   "at": "2027-01-02T00:04:59Z",
@@ -2730,6 +2732,7 @@
    "round": 4,
    "applied_at": "2027-01-01T18:58:33-05:00",
    "changes": [
+    "New tile photo on every card: 15 faces with the tortoise backs in rows below, same style as Cameo Blue. Your order and racks are untouched.",
     "Order is yours. Two cards are new from your Left out picks: Rattan and Vegan Leather – Metallic. They're at the end for you to place.",
     "Every rack change you asked for is in: PLM dark green on Christmas Tree Gingham, cane on Hamptons Hydrangea, gold metallic on Bees & Bows, retro mustard on Novella, PLM oak on Brown Vegan Leather, Cognac and Strawberry Thief, PLM white on Refined Blue and Plaid Desert, almond on The Gamekeeper, wine on Bow Tied, opal scalloped on Lasso, Tudor on Toile de los Muertos, PLM red on Pretty in Pink, and magenta on Phoenix.",
     "The Lodge now has Mahjong Register's Admiral Navy.",
