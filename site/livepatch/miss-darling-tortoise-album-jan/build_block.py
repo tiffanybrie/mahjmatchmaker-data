@@ -45,7 +45,7 @@ for _k in ('deco-lagoon_nov07', 'deco-mulberry_nov07', 'deco-indigo_nov07', 'sun
     for _x in _xs:
         if _x.get('url'): OTHERURL.setdefault(_x['name'], _x['url'])
 
-RALIAS = {'Bam Bird Boutique Slate Blue': 'Bam Bird Boutique Slate Blue Wood', 'Bam Bird Boutique Indigo': 'Bam Bird Boutique Indigo Wood', 'Bam Bird Boutique Olive': 'Bam Bird Boutique Olive Green Wood', 'Peace Love Mahjong Acrylic Burl': 'Peace Love Mahjong Acrylic Burlwood'}
+RALIAS = {'Miss Mahjong Scalloped Iridescent Opal': 'Miss Mahjong Iridescent Opal Scalloped', 'Bam Bird Boutique Slate Blue': 'Bam Bird Boutique Slate Blue Wood', 'Bam Bird Boutique Indigo': 'Bam Bird Boutique Indigo Wood', 'Bam Bird Boutique Olive': 'Bam Bird Boutique Olive Green Wood', 'Peace Love Mahjong Acrylic Burl': 'Peace Love Mahjong Acrylic Burlwood'}
 def rack(n):
     v = RN.get(n) or RN.get(RALIAS.get(n, ''))
     if not v: MISSR.append(n); return e(n)
