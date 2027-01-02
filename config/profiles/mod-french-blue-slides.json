@@ -205,26 +205,29 @@
   "photo": "assets/social/mod-french-blue-launch/tables/tiles-row.jpg",
   "pos": "50% 50%",
   "interests": [
-   "Vinyl collections",
-   "Martinis",
-   "Mod flowers",
-   "Checkered hearts",
-   "Playing the field"
+   "Disco",
+   "Vinyl records",
+   "Flower power",
+   "Gin martinis"
   ],
   "boxes": [
    [
-    "Two truths and a lie",
-    "I own records. I love a martini. I’m moody."
+    "My type",
+    "Big blooms. Bold colors. Absolutely no wallflowers. 🌼"
    ],
    [
-    "Red flags",
-    "Only the kind that comes in a martini glass."
+    "Dating history",
+    "A checkered past. Still smiling. 🙂"
    ],
    [
     "Dating philosophy",
-    "Peace, love and a really good mat."
+    "Make love, not boring mat-ches. ✌️"
    ]
-  ]
+  ],
+  "right": 60,
+  "chip": 33,
+  "boxtop": 826,
+  "say": 47
  },
  "edge": "#1d4584",
  "accents": [
