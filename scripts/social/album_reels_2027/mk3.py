@@ -1,3 +1,5 @@
+import subprocess,sys
+if subprocess.call([sys.executable,'/home/claude/mahjmatchmaker-data/scripts/checks/reel_cards_unaltered.py','sunday-blues','c']): sys.exit('STOP: a match card was altered')
 import json
 def mk():
     m=json.load(open('app/sunday-blues/meta.json'))

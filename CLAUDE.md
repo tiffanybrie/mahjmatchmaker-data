@@ -2,6 +2,18 @@
 Tiffany Dec 7: "Switch it tomorrow"; Main SWITCHOVER ACK Dec 9 11:58am ET. These rules replace the 153-line CLAUDE.md. Nothing was thrown away: the full text is kept word for word in docs/archive/CLAUDE-md-2026-12-09.md (as of switch-over) and docs/rebuild/rules-history-CLAUDE-md-2026-12-07.md (the "L" numbers below point there). When a line here is short, read the cited lines: their detail still applies unless a rule here replaces it. Work lists live in the ledgers (docs/rebuild/ledger-*.md, registers/*.json), not in this file. The album step list is docs/rebuild/ALBUM-STEPS.md.
 UNDO: restore this file from docs/archive/CLAUDE-md-2026-12-09.md.
 
+## MATCH CARDS ALWAYS CARRY OUR CODE (Tiffany, Jan 2 2027 1:58pm, said at least 5 times; NEVER remove or shorten this block)
+- A match card is TILES + MAT + RACKS. MAHJMATCH is printed on EVERY match card unless there is not ONE item on it where our code works. A Sunday Mahjong tile set or mat does NOT take the code off: the racks (or the mat) still earn it.
+- The CAPTION is where we say a brand (e.g. Sunday Mahjong) has no code. Never the card.
+- Never edit, cover or reword the code line on a finished album card, in a reel, post, story or on the site. Never tell another chat to.
+- Checks: scripts/checks/card_code_band_check.py (album cards) and scripts/checks/reel_cards_unaltered.py (every reel, before it renders).
+
+## ONE ALBUM REEL TEMPLATE (Tiffany, Jan 2 2027 2:00pm; NEVER remove or shorten this block)
+- Every album reel is made with the EXISTING album reel builder (scripts/social/album_reels_2027/mk.py + year.html, parts from docs/social/REEL-ARSENAL.md). Turn and burn: swap the set's cover, cards, app footage and colors; do not invent scenes.
+- The Sunday Blues reel (sb3.html) was a ONE-OFF built around her song. It is NOT a template. Nothing from it is reused unless she asks for a song-led reel for that set.
+- Her goal: reels as fast as possible with as few edits from her as possible. Reinventing = more rounds for her.
+- No tile is shown larger than its real photo allows: check the source photo's pixels per tile first; upscaled tiles are a FAIL.
+
 ## How we work
 1. Her asks first, oldest first; a yes is a yes; no answer is not a no; blocked is not dropped; nothing slips; never stop working (L3, 66, 68, 69, 19, 8).
 2. Fix the step, not just the miss; every reported bug gets a check the same day (L4, 97).

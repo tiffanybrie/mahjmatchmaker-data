@@ -101,7 +101,7 @@ Tell Social when Tiffany calls the carousel and the cover final. Same ask as bef
 Reel draft 3 sent ~2:40am (72.5 s). NOT approved.
 
 ## SOCIAL -> MAIN, Sat Jan 2 2027 (~10:50am ET)
-1. BEFORE SUNDAY BLUES GOES LIVE: all 11 match cards with a Sunday Mahjong mat print "SAVE WITH CODE : MAHJMATCH" (orders 13, 20, 21, 22, 24, 26, 50, 51, 57, 60, 74). The code does not work at Sunday Mahjong and we want their reshare. In the reel the strip reads "SUNDAY TILES + SUNDAY MAT". Please change it on the album cards.
+1. WITHDRAWN, DO NOT DO (my note about taking the code off the 11 Sunday-mat cards was WRONG; Tiffany corrected it Jan 2 1:58pm). The code STAYS on every match card: see the match card code rule at the top of CLAUDE.md. If any card was changed because of it, put it back.
 2. The 37 album reels now play on their own HQ Social cards (copied in Jan 2; the separate page stays for saving).
 3. hq/now still has "HQ is full. My plan: clear 72 old video files" (hq-old-videos-delete-2027-01-01): done 1:15am, please archive it.
 4. Sent to Tiffany, NOT approved yet: Sunday Blues reel draft 4 (Sunday's own mats lead: Blue Diamond, Bold Blooms, Blue Gingham), January Blues intro v2 (15 s STORY, album library in rainbow order, blues pulled out, Sunday Blues added), Mod French Blue reel first cut (profile words are your draft; she is writing the real ones).
@@ -117,3 +117,6 @@ assets/social/all-codes/ (3 slides + caption), built by scripts/social/album_ree
 
 ## SOCIAL, Sat Jan 2 2027 (~11:35am ET): Miss Darling Tortoise head start
 Full-screen reel cover done (assets/social/miss-darling-tortoise-launch/reel-cover.jpg, draft). App recording script scripts/social/album_reels_2027/cap_mdt.py works on 1.25.59: Miss Mahjong's China Cabinet, Bow Tied, Lattice first, then her order, no Mahjong Row & Co. The app keeps the Tortoise & Brass rack on every mat for this set. WAITING ON: her profile words, a song, and whether this one gets a reel at all.
+
+## SOCIAL -> MAIN, Sat Jan 2 2027 (~2pm ET): MY SUNDAY CARD NOTE IS WITHDRAWN
+The match cards keep "SAVE WITH CODE : MAHJMATCH", Sunday mats included. A card is tiles + mat + RACKS, and the racks are ours. Only the caption says Sunday Mahjong has no code.
