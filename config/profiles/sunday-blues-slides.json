@@ -94,7 +94,8 @@
  "soulmate": {
   "mat": "Carson Vintage",
   "brand": "Ozark Mahjongg",
-  "img": "/home/claude/sbs/t/carson.jpg"
+  "img": "/home/claude/sbs/t/carson.jpg",
+  "title": "Her top match"
  },
  "own": {
   "title": "Her Sunday matches",
@@ -150,7 +151,7 @@
  },
  "end": {
   "line": "See her matches, or play matchmaker yourself",
-  "left": "70+ match mock-up cards",
+  "left": "76 match mock-up cards",
   "cover": "assets/covers/drafts-dec19/sunday-blues-cover.jpg",
   "cards": [
    "assets/cards/sunday-blues/sunday-blues-mahjong-tiles-mahjong-by-si-highland-heritage-plaid-mat.jpg",
@@ -158,5 +159,29 @@
   ],
   "screen": "assets/albums/fym-band/sunday-blues/screen-poster.jpg",
   "code": "Code <b style='color:#1d4584'>MAHJMATCH</b> saves at our partner brands"
+ },
+ "profile": {
+  "photo": "assets/albums/sunday-blues/page/sunday-blues-tiles-3.jpg",
+  "pos": "50% 70%",
+  "interests": [
+   "Monochromatic wardrobes",
+   "Breaking traditions",
+   "Gold accents",
+   "Playing the field"
+  ],
+  "boxes": [
+   [
+    "Two truths and a lie",
+    "I’m blue. My dragons are blue. I’m hard to read."
+   ],
+   [
+    "Red flags",
+    "I don’t believe in red flags. Or green ones."
+   ],
+   [
+    "Dating philosophy",
+    "Why settle for one shade when you can have them all?"
+   ]
+  ]
  }
 }
