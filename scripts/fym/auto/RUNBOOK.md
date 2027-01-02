@@ -67,6 +67,7 @@ how the app looks or works. A change to the app's look or behaviour is not this 
    blocked: null | "<reason>"}. The rebuild sweep's proof-of-run table goes red when it is older than 30 h.
 
 ## Her fixes (ride the next release; this job does not write them)
+- builder/fym_fix_jan02/tour.py + tour.js (Tiffany Jan 1 2027 10:26pm: the tutorial "lets you click other things while the navy box is still up", it jumps around, and the three views are not shown well): one thing lit at a time, nothing else works, one step each for Table view, Up close and Aerial, same path from tiles or a mat (the old one dead-ended from a mat). Gate [35] runs builder/fym_tour_lock_check.py. QA: open the tour on the preview from both doors.
 - builder/fym_fix_dec30/vault4.py (Tiffany Dec 30 9:09am: "Yes, I want Shangri-La, Preppy Soiree, Lilac Soiree, and Spring Love in the app"):
   adds the four retired Oh My Mahjong album sets once. QA: all four open from the tile search, tile circle filled, racks and walls draw.
 build.py applies each script listed in its "HER FIXES" block to the new index before the gate. Each is something Tiffany asked for in her own

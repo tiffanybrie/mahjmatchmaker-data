@@ -25,6 +25,8 @@ def apply(G):
         if hit:
             n_tv += 1
             if tv['cls'].get(key) == 'B': tv['cls'][key] = 'A'; tv.get('why', {}).pop(key, None)
+    for key in man.get('flat_now', []):   # Jan 2 2027: a mat that had no flat photo has one now, so it joins Table view
+        if key in M and tv['cls'].get(key) == 'C': tv['cls'][key] = 'A'; tv.get('why', {}).pop(key, None)
     print('photo fixes dec29: Table view measurements cleared for', n_tv, 'mats')
     for key, fn in man['tiles'].items():
         o = T.get(key)

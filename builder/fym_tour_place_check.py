@@ -16,6 +16,8 @@ srv = subprocess.Popen([sys.executable, '-m', 'http.server', str(port), '--bind'
 URL = f'http://localhost:{port}/index.html'
 import re as _re
 _H = open(os.path.join(B, 'index.html')).read()
+if 'id="tour-lock"' in _H:   # Jan 2 2027: the locked tour has its own walk
+    srv.terminate(); sys.exit(subprocess.call([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fym_tour_lock_check.py'), B] + sys.argv[2:3]))
 V114 = '/*v114 tour*/' in _H
 if not V114:
     ORDER = ['tiles', 'mats', 'pick', 'add', 'racks', 'rpick', 'make', 'share', 'shop']

@@ -403,6 +403,9 @@ except Exception as _e: print('HER FIX NOT APPLIED (tell Main): builder/fym_fix_
 try:
     from fym_fix_jan01 import codeexclusions as _ce01; _ce01.apply(globals())
 except Exception as _e: print('HER FIX NOT APPLIED (tell Main): builder/fym_fix_jan01/codeexclusions.py:', str(_e)[:300])
+try:
+    from fym_fix_jan02 import names as _nm02; _nm02.apply(globals())
+except Exception as _e: print('HER FIX NOT APPLIED (tell Main): builder/fym_fix_jan02/names.py:', str(_e)[:300])
 
 # gate [100]: sweep mats this run did not add get their reason on config/partner-mat-sweep-ignore.json (pulled ones are re-checked every run)
 IG = jload(REPO + 'config/partner-mat-sweep-ignore.json'); ig_ch = False
@@ -444,6 +447,12 @@ import subprocess as _sp
 for _fx in ('builder/fym_fix_dec18/tilerack12526.py', 'builder/fym_fix_dec18/badpatches12526.py', 'builder/fym_fix_dec18/plumage_photo12526.py', 'builder/fym_fix_dec29/rackrule.py', 'builder/fym_fix_dec29b/tonal.py'):
     _r = _sp.run([sys.executable, os.path.join(REPO, _fx), P], capture_output=True, text=True)
     print(('HER FIX ' + _fx + ': ' + (_r.stdout.strip() or 'ok')) if _r.returncode == 0 else ('HER FIX NOT APPLIED (tell Main): ' + _fx + ': ' + (_r.stderr.strip()[-300:] or _r.stdout.strip()[-300:])))
+
+# Her Jan 1 2027 10:26pm fix: the tour is locked, one thing at a time (builder/fym_fix_jan02/tour.js). Never blocks a release.
+try:
+    sys.path.insert(0, REPO + 'builder'); from fym_fix_jan02 import tour as _tr02
+    _pg = open(P, encoding='utf-8').read(); _pg = _tr02.apply(_pg); open(P, 'w', encoding='utf-8').write(_pg); print('HER FIX tour locked')
+except Exception as _e: print('HER FIX NOT APPLIED (tell Main): builder/fym_fix_jan02/tour.py:', str(_e)[:300])
 
 
 # ---------------------------------------------------------------- 3. rankings (same rankers as every hand-made release)

@@ -85,7 +85,8 @@
   "splashofcolorco.com/mediterranean-olive-old-world-tuscan-mahjong-mat": "m-3790e6ad2f37.jpg",
   "viroramahjong.com/aperisse": "m-f12363b6476e.jpg",
   "www.amazon.com/dp/B0HCJ6FVP4": "m-d58cc37f9e3e.jpg",
-  "www.amazon.com/dp/B0H2XW7LJF": "m-aa712ac37ae8.jpg"
+  "www.amazon.com/dp/B0H2XW7LJF": "m-aa712ac37ae8.jpg",
+  "shop.brewtifully.com/mahjong-mat-sleeksurface-made-in-usa-mahj-oh-peace-love-mod": "m-peace-love-mod-flat.jpg"
  },
  "tiles": {
   "hol:holly-jolly-green": "t-holly-jolly-green.jpg",
@@ -142,7 +143,9 @@
   "mahjonggmaven.com/bubble-gum-solids": "t-maven-bubble-gum-pink.jpg",
   "mahjonggmaven.com/hand-painted-tangerine-orange-mahjong-tiles": "t-maven-tangerine-orange.jpg",
   "mahjonggmaven.com/the-artful-trio": "t-maven-red.jpg",
-  "sundaymahjong.com/sunday-blues-tile-set": "t-sunday-blues-flat.jpg"
+  "sundaymahjong.com/sunday-blues-tile-set": "t-sunday-blues-flat.jpg",
+  "peacelovemahjong.com/mod-french-blue-mahjong-tiles-tile-pouch": "t-mod-french-blue-close.jpg",
+  "missmahjong.com/miss-darling-mahjong-tile-set-tortoise": "t-miss-darling-tortoise-house.jpg"
  },
  "cards": {
   "maisonmahj.com/apres-mahj-tile-set": {
@@ -164,6 +167,14 @@
   "sundaymahjong.com/sunday-blues-tile-set": {
    "full": "card-sunday-blues-flat-full.jpg",
    "cf": "card-sunday-blues-flat-circle.jpg"
+  },
+  "peacelovemahjong.com/mod-french-blue-mahjong-tiles-tile-pouch": {
+   "full": "card-mod-french-blue-close-full.jpg",
+   "cf": "card-mod-french-blue-close-circle.jpg"
+  },
+  "missmahjong.com/miss-darling-mahjong-tile-set-tortoise": {
+   "full": "card-miss-darling-tortoise-house-full.jpg",
+   "cf": "card-miss-darling-tortoise-house-circle.jpg"
   }
  },
  "redo": {
@@ -171,6 +182,11 @@
   "www.amazon.com/dp/B0HCJ6FVP4": "dec29c"
  },
  "src": {
-  "sundaymahjong.com/sunday-blues-tile-set": "assets/tiles/album/sunday-blues-flat.jpg"
- }
+  "sundaymahjong.com/sunday-blues-tile-set": "assets/tiles/album/sunday-blues-flat.jpg",
+  "peacelovemahjong.com/mod-french-blue-mahjong-tiles-tile-pouch": "assets/launches/peace-love-mod-french-blue/02.jpg",
+  "missmahjong.com/miss-darling-mahjong-tile-set-tortoise": "assets/tiles/album/miss-darling-tortoise.jpg"
+ },
+ "flat_now": [
+  "shop.brewtifully.com/mahjong-mat-sleeksurface-made-in-usa-mahj-oh-peace-love-mod"
+ ]
 }
