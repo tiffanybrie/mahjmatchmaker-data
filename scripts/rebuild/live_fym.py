@@ -37,7 +37,23 @@ def live_D():
         ds = live_branch_module('builder/fym_dsplit.py', 'fym_dsplit_live')
         for c in set(re.findall(r'mahjmatchmaker-data@([0-9a-f]{40})/', h)):
             if git('cat-file', '-e', c).returncode: git('fetch', '-q', '--depth', '1', '--filter=blob:none', 'origin', c, timeout=240)
-        h = ds.full_html(h)
+        # Jan 2 2027: full_html fetched each c/d/*.json from raw.githubusercontent one by one and got HTTP 429 (partner and backs
+        # alarms both went blind). The commits are already fetched above, so serve raw.githubusercontent URLs from git instead.
+        import urllib.request as _ur, io as _io
+        _orig = _ur.urlopen
+        def _git_open(req, *a, **k):
+            url = getattr(req, 'full_url', req)
+            mm = re.match(r'https://raw\.githubusercontent\.com/[^/]+/[^/]+/([0-9a-f]{40})/(.+)$', str(url))
+            if mm:
+                g = git('show', f'{mm.group(1)}:{mm.group(2)}')
+                if not g.returncode:
+                    b = _io.BytesIO(g.stdout); b.status = 200; b.getcode = lambda: 200
+                    b.__enter__ = lambda *x: b; b.__exit__ = lambda *x: False
+                    return b
+            return _orig(req, *a, **k)
+        _ur.urlopen = _git_open
+        try: h = ds.full_html(h)
+        finally: _ur.urlopen = _orig
         if 'FYMLAZY.dfull(' in h: raise RuntimeError('live build is split and could not be joined (builder/fym_dsplit.full_html)')
     i = h.find('const D=')
     if i < 0: raise RuntimeError('live build has no const D=')

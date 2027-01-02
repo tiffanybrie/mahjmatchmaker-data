@@ -59,6 +59,8 @@ def money():
     # Dec 11: the report writes either "Money: Thu Dec 10 closed 45 orders / $1,030" or "SALES: Dec 10 CLOSED 45 orders / $1,029.89";
     # both answer the question (the strict pattern made Q10 a false FAIL on Dec 11).
     m = re.search(r"(?:Money|SALES)(?:\s*\([A-Za-z ,]+\))?:\s*((?:[A-Za-z]{3} )?[A-Za-z]{3} \d+) closed (\d+) orders(?: /|,) \$([\d,.]+)([^.]*)", t, re.I) or re.search(r"(?:Money|SALES)\s*\(((?:[A-Za-z]{3} )?[A-Za-z]{3} \d+),? (?:closed|reconciled)\):\s*(\d+) orders(?: /|,) \$([\d,.]+)([^.]*)", t, re.I)  # Dec 12: "SALES (Fri Dec 11 reconciled): 37 orders / $873.44"
+    # Jan 2 2027: the report now writes "SALES: Thu Dec 31 = 26 orders, $508.73 known, 5 unknown" (Q10 false FAIL Dec 30 to Jan 2)
+    m = m or re.search(r"SALES:\s*((?:[A-Za-z]{3} )?[A-Za-z]{3} \d+) = (\d+) orders, \$([\d,.]+)([^.]*)", t)
     if not m: return False, f"no 'Money: <day> closed N orders / $X' line in {latest}"
     unknown = "?" in m[4] or bool(re.match(r"\s*known\b", m[4]))  # Dec 13: "$901.47 known" = a floor, some amounts still "?"
     # Dec 13: the answer must be about YESTERDAY. The morning report lands ~12:30pm ET, so before 1pm the day before yesterday still counts.

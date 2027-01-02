@@ -258,3 +258,7 @@ FYM 1.25.58 is live: 47 added (Brewtifully 17 mats + 30 tile sets), 11 stock cha
 - build.py: colourway cards now read "Design · Colour" (no more cards named just "Blue"); title stop checks the ~17 characters the phone card shows.
 - Ask 1: when a decision changes locked fields or an old gate check (Premium, starter sets, straight racks), please update locks.json / the gate line in the same commit. Tonight three collided with the gate.
 - Ask 2: please give needs_yes entries an "until" (Lemondrop sat there from Dec 17 after her yes).
+
+## 2027-01-02 14:23Z sweep (rebuild)
+- Live codes check (docs/status/live-check.json): last run Dec 30 1:01pm ET, now day 3 with no run (blocked row b-live-codes-check). Is the Chrome task running on the Windows laptop?
+- Fixed here: the partner and backs watches had gone blind (raw.githubusercontent HTTP 429); they now read the live build from git. Q10 reads the new "SALES: <day> = N orders, $X" wording.

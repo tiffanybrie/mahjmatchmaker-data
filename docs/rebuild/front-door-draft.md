@@ -6,49 +6,9 @@ Albums: 39 launch-gate failure(s) across 10 album(s): Beaumont; Deco (Indigo); D
 Code pages: 48 live in the partner ledger; 0 without a FAQ date.
 Products: 63 unfinished older than 24h (product ledger).
 SECOND SUBMITTER: Dec 28 13:59 /charleston-mahjong-club-discount-code requested by Main (attended, Tiffany's 1:50pm "start the indexing run now"; the indexing task could not pick between two connected Chromes); only the indexing task may request.
-PARTNERS vs LIVE FYM 1.25.57: 48 partners; 0 not in the app; 40 open gaps (2 unowned); 40 alarm(s)
-PARTNER ALARM: Miss Mahjong: 1 tiles in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
-PARTNER ALARM: My Fair Mahjong: 6 tiles in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
-PARTNER ALARM: Bam Bird Boutique: 1 mats in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
-PARTNER ALARM: Bam Bird Boutique: 1 racks in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
-PARTNER ALARM: Bespoke Mahjong: 11 tiles in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
-PARTNER ALARM: Charleston Mahjong Club: 1 tiles in the store, not in FYM; unowned for 251h (limit 48h).
-PARTNER ALARM: Charleston Mahjong Club: 1 mats in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
-PARTNER ALARM: Britt Mills: 2 mats in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
-PARTNER ALARM: Amanda Toppe: 9 mats in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
-PARTNER ALARM: Mahj Mood: 5 racks in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
-PARTNER ALARM: Mahj Squad: 1 racks in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
-PARTNER ALARM: Bird & Bamboo: 2 racks in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
-PARTNER ALARM: Splash of Color: 484 mats in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
-PARTNER ALARM: Splash of Color: 42 racks in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
-PARTNER ALARM: Wren Mats: 1 mats in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
-PARTNER ALARM: Yellow Mountain Imports: 3 racks in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
-PARTNER ALARM: Anders Ruff: 1 tiles in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
-PARTNER ALARM: Anders Ruff: 1 mats in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
-PARTNER ALARM: Anders Ruff: 6 racks in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
-PARTNER ALARM: Mahjong Register: 8 racks in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
-PARTNER ALARM: Let's Be Besties: 2 mats in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
-PARTNER ALARM: YOLO Mahjong: 3 mats in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
-PARTNER ALARM: Maison Mahj: 3 racks in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
-PARTNER ALARM: Noli June: 5 tiles in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
-PARTNER ALARM: Noli June: 3 racks in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
-PARTNER ALARM: Mahj Pit: 3 racks in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
-PARTNER ALARM: Mah Jongg Maven: 85 tiles in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
-PARTNER ALARM: Mah Jongg Maven: 31 mats in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
-PARTNER ALARM: Mah Jongg Maven: 32 racks in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
-PARTNER ALARM: Mahjong by SI: 764 mats in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
-PARTNER ALARM: Fait à Main: 2 mats in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
-PARTNER ALARM: Brewtifully: 94 tiles in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
-PARTNER ALARM: Brewtifully: 157 mats in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
-PARTNER ALARM: Brewtifully: 4 racks in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
-PARTNER ALARM: Spools: 1 tiles in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
-PARTNER ALARM: Spools: 15 mats in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
-PARTNER ALARM: Lemondrop Mahjong Co.: 4 mats in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
-PARTNER ALARM: Bird Bam Tiles: 2 racks in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
-PARTNER ALARM: Sweet Jojo Mahjong: 12 racks in the store, not in FYM; owner FYM auto release (daily scheduled job, rebuild session builds it) is past due (2026-12-19).
-PARTNER ALARM: Bloomjong: 6 racks in the store, not in FYM; unowned for 72h (limit 48h).
-BACKS: 0 live sets still on flat walls (Dec 12: 303); active batch none (starts 2026-12-13T15:00:00+00:00); 0 alarm(s)
+PARTNER ALARM: the live partner audit could not run (HTTP Error 429: Too Many Requests); partners vs Find Your Mat-ch is NOT being watched
+BACKS ALARM: cannot read the live build (HTTP Error 429: Too Many Requests); the walls backlog is not being watched
 Google screenshots: PASS: 5 day(s) of her checks, every README image present; checker screenshots: not required yet (Google check task prompt not yet changed; docs/google/screens/RULE-LIVE absent)
-Approvals: searched 11h ago, 0 not onboarded
+Approvals: searched 24h ago, 0 not onboarded
 APPROVAL SEARCH DUE: Gmail search_threads (mahjmatchmaker@) query = `python3 scripts/checks/approval_sweep.py --query` on the live branch; save threads to docs/money/approval-emails/<date>.json there, run approval_sweep.py on it, commit + push live.
 Everything else lives in the ledgers, not here.

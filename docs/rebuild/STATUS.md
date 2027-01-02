@@ -113,3 +113,4 @@
 - 2027-01-01T14:35Z sweep: quiet; approvals searched (2, PASS); live codes check missed a 2nd day -> blocked row + Main; Color & Pour reply still owed; red 2 of 10 (partner gaps, live check)
 - 2027-01-01T18:40Z sweep: her 'which OMM set is missing' answered (Sorbet, in the app since Dec 29: false alarm); partner check now matches by linked listing + names items; alarms 50->39
 - 2027-01-02T01:35Z sweep: HQ Brand Watch 2 days stale -> rebuilt + written (v101); week label stale (Main); live check day 3; partner alarms 40
+- 2027-01-02 14:23Z sweep: approvals PASS; partner/backs watches read live build from git (429 fix); Q10 new sales wording; live codes check day 3 sent to Main.
