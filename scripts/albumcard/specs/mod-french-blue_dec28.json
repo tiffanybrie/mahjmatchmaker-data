@@ -45,27 +45,6 @@
   },
   {
    "group": "picks",
-   "name": "Primary Florals",
-   "brand": "Let's Be Besties",
-   "img": "assets/albums/mod-french-blue/mats/lets-be-besties-primary-florals.jpg",
-   "why": "Light blue with folk flowers in red, yellow and green: every main tile color.",
-   "retired": false,
-   "fym": "letsbebesties.com/primary-florals-mahjong-mat",
-   "lowres": false,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    1600,
-    1600
-   ],
-   "mat_racks": [
-    "Virora Purple",
-    "Bird & Bamboo Brick Red"
-   ],
-   "mat_racks_by": "as on her round 2 card"
-  },
-  {
-   "group": "picks",
    "name": "Chartreuse Cherries",
    "brand": "Peace Love Mahjong",
    "img": "assets/albums/mod-french-blue/mats/peace-love-mahjong-chartreuse-cherries.jpg",
@@ -84,6 +63,65 @@
     "Bird & Bamboo Persimmon"
    ],
    "mat_racks_by": "Main Dec 28 2026: the automatic pair was two near-identical racks"
+  },
+  {
+   "group": "picks",
+   "name": "Cherry Bloom",
+   "brand": "Peace Love Mahjong",
+   "img": "assets/albums/mod-french-blue/mats/peace-love-mahjong-cherry-bloom.jpg",
+   "why": "One big pink daisy on tomato red: it pulls the red and the flower tiles forward.",
+   "retired": false,
+   "fym": "peacelovemahjong.com/mahjong-mats-flowers?v=52799189975332",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1054,
+    1079
+   ],
+   "mat_racks": [
+    "Peace Love Mahjong Red",
+    "Peace Love Mahjong Light Pink"
+   ],
+   "mat_racks_by": "as on her round 2 card"
+  },
+  {
+   "group": "yours",
+   "name": "Somebody to Love",
+   "brand": "Let's Be Besties",
+   "img": "assets/albums/mod-french-blue/mats/lets-be-besties-somebody-to-love.jpg",
+   "why": "Big retro petals in blue, green, red-orange and pink, with a seafoam border.",
+   "retired": false,
+   "fym": "letsbebesties.com/somebody-to-love-lillian-claire-designs-artist-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "her_pick": true,
+   "mat_racks": [
+    "Bird & Bamboo Seafoam",
+    "Bird & Bamboo Persimmon"
+   ],
+   "mat_racks_by": "Main Jan 2 2027, by eye from the mat"
+  },
+  {
+   "group": "picks",
+   "name": "Primary Florals",
+   "brand": "Let's Be Besties",
+   "img": "assets/albums/mod-french-blue/mats/lets-be-besties-primary-florals.jpg",
+   "why": "Light blue with folk flowers in red, yellow and green: every main tile color.",
+   "retired": false,
+   "fym": "letsbebesties.com/primary-florals-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1600,
+    1600
+   ],
+   "mat_racks": [
+    "Virora Purple",
+    "Bird & Bamboo Brick Red"
+   ],
+   "mat_racks_by": "as on her round 2 card"
   },
   {
    "group": "picks",
@@ -146,24 +184,64 @@
   },
   {
    "group": "picks",
-   "name": "Cherry Bloom",
-   "brand": "Peace Love Mahjong",
-   "img": "assets/albums/mod-french-blue/mats/peace-love-mahjong-cherry-bloom.jpg",
-   "why": "One big pink daisy on tomato red: it pulls the red and the flower tiles forward.",
+   "name": "Petal Party",
+   "brand": "Mahjong by SI",
+   "img": "assets/albums/mod-french-blue/mats/mahjong-by-si-petal-party.jpg",
+   "why": "Pink dots, blue flowers and an orange ring: playful, and busy in a good way.",
    "retired": false,
-   "fym": "peacelovemahjong.com/mahjong-mats-flowers?v=52799189975332",
+   "fym": "mahjongbysi.com/petal-party-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    1080,
+    1080
+   ],
+   "mat_racks": [
+    "Virora Pink",
+    "Mahjong Register Cane Cabana"
+   ],
+   "mat_racks_by": "as on her round 2 card"
+  },
+  {
+   "group": "picks",
+   "name": "Retro Geometric",
+   "brand": "Etsy",
+   "img": "assets/albums/mod-french-blue/mats/etsy-retro-geometric.jpg",
+   "why": "Mid century arches in green, orange and pink. Etsy shop: WrenAndKin.",
+   "retired": false,
+   "fym": null,
+   "lowres": false,
+   "holiday": false,
+   "partner": false,
+   "link": "https://www.etsy.com/listing/4611855174",
+   "etsy_shop": "WrenAndKin",
+   "mat_racks": [
+    "Peace Love Mahjong White",
+    "Mahjong Register Cane Cabana"
+   ],
+   "mat_racks_by": "as on her round 2 card"
+  },
+  {
+   "group": "picks",
+   "name": "French Blue Cherries",
+   "brand": "Peace Love Mahjong",
+   "img": "assets/albums/mod-french-blue/mats/peace-love-mahjong-french-blue-cherries.jpg",
+   "why": "French blue with a wavy red border and red cherries: the tile backs, and the cherry on the joker.",
+   "retired": false,
+   "fym": "peacelovemahjong.com/mahjong-mats-patterns?v=52799368167716",
    "lowres": false,
    "holiday": false,
    "partner": true,
    "px": [
     1054,
-    1079
+    1078
    ],
    "mat_racks": [
-    "Peace Love Mahjong Red",
-    "Peace Love Mahjong Light Pink"
+    "Miss Mahjong Cornflower Blue Scalloped",
+    "Peace Love Mahjong White"
    ],
-   "mat_racks_by": "as on her round 2 card"
+   "mat_racks_by": "Main Dec 28 2026: the automatic pair was two near-identical racks"
   },
   {
    "group": "picks",
@@ -208,6 +286,42 @@
    "mat_racks_by": "as on her round 2 card"
   },
   {
+   "group": "picks",
+   "name": "Retro Floral",
+   "brand": "Etsy",
+   "img": "assets/albums/mod-french-blue/mats/etsy-retro-floral.jpg",
+   "why": "70s kitchen flowers in orange, red and teal with a checkered edge. Etsy shop: MaisonBloomMAHJONG.",
+   "retired": false,
+   "fym": null,
+   "lowres": false,
+   "holiday": false,
+   "partner": false,
+   "link": "https://www.etsy.com/listing/4573084037",
+   "etsy_shop": "MaisonBloomMAHJONG",
+   "mat_racks": [
+    "Bird & Bamboo Yellow",
+    "Bird & Bamboo Cherry Red"
+   ],
+   "mat_racks_by": "as on her round 2 card"
+  },
+  {
+   "group": "yours",
+   "name": "On The Water",
+   "brand": "Amahj",
+   "img": "assets/albums/leftout/mod-french-blue/amahj-on-the-water.jpg",
+   "why": "Your pick from Left out (round 1). Claude had said: Close: tomato red center and blue stripes fit, but the fish theme pulls away from the retro faces.",
+   "retired": false,
+   "fym": "amahjline.com/on-the-water-mahjong-game-mat",
+   "lowres": false,
+   "holiday": false,
+   "her_pick": true,
+   "mat_racks": [
+    "Bird & Bamboo Cherry Red",
+    "My Fair Mahjong Macaron Blue"
+   ],
+   "mat_racks_by": "as on her round 2 card"
+  },
+  {
    "group": "yours",
    "name": "Blue Diamond",
    "brand": "Sunday Mahjong",
@@ -244,68 +358,24 @@
   },
   {
    "group": "picks",
-   "name": "Gingham - Red",
-   "brand": "Peace Love Mahjong",
-   "img": "assets/albums/mod-french-blue/mats/peace-love-mahjong-gingham-red.jpg",
-   "why": "Red gingham with a blue border: a picnic table for the mushrooms and cherries.",
+   "name": "East Meets West – Sky blue",
+   "brand": "Bam Bird Boutique",
+   "img": "assets/albums/mod-french-blue/mats/bam-bird-boutique-east-meets-west-sky-blue.jpg",
+   "why": "Clear sky blue with a thin chartreuse edge: a solid that lets the faces do the talking.",
    "retired": false,
-   "fym": "peacelovemahjong.com/mahjong-mats-plaid-striped?v=54791990968612",
+   "fym": "www.bambirdboutique.com/east-meets-west-neoprene-mat?v=49857170669877",
    "lowres": false,
    "holiday": false,
    "partner": true,
    "px": [
-    1221,
-    1223
-   ],
-   "photo_source": "brand full-size photo, Dec 30 2026",
-   "mat_racks": [
-    "Peace Love Mahjong Red",
-    "Bird & Bamboo Pink Coral"
-   ],
-   "mat_racks_by": "as on her round 2 card"
-  },
-  {
-   "group": "picks",
-   "name": "Retro Waves",
-   "brand": "Mahj & Moon",
-   "img": "assets/albums/mod-french-blue/mats/mahj-moon-retro-waves.jpg",
-   "why": "A swirling 70s pattern in orange, pink and blue: the same retro mood as the mod faces.",
-   "retired": false,
-   "fym": "mahjandmoon.com/retro-waves-mahjong-mat",
-   "lowres": true,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    771,
-    815
-   ],
-   "added": "2026-12-30 pull",
-   "mat_racks": [
-    "Bird & Bamboo Persimmon",
-    "My Fair Mahjong Macaron Pink"
-   ],
-   "mat_racks_by": "as on her round 2 card"
-  },
-  {
-   "group": "picks",
-   "name": "Stripes - Blue & Green",
-   "brand": "Peace Love Mahjong",
-   "img": "assets/albums/mod-french-blue/mats/peace-love-mahjong-stripes-blue-green.jpg",
-   "why": "Blue and dark green stripes: two tile colors and nothing else.",
-   "retired": false,
-   "fym": "peacelovemahjong.com/mahjong-mats-plaid-striped?v=52798579114276",
-   "lowres": false,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    1150,
-    1174
+    1200,
+    1187
    ],
    "mat_racks": [
-    "Peace Love Mahjong French Blue",
-    "Bird & Bamboo Evergreen"
+    "My Fair Mahjong Macaron Blue",
+    "Miss Mahjong Chartreuse Scalloped"
    ],
-   "mat_racks_by": "as on her round 2 card"
+   "mat_racks_by": "Main Dec 28 2026: the automatic pair was two near-identical racks"
   },
   {
    "group": "picks",
@@ -327,27 +397,6 @@
     "Peace Love Mahjong White"
    ],
    "mat_racks_by": "Main Dec 28 2026: the automatic pair was two near-identical racks"
-  },
-  {
-   "group": "picks",
-   "name": "Petal Party",
-   "brand": "Mahjong by SI",
-   "img": "assets/albums/mod-french-blue/mats/mahjong-by-si-petal-party.jpg",
-   "why": "Pink dots, blue flowers and an orange ring: playful, and busy in a good way.",
-   "retired": false,
-   "fym": "mahjongbysi.com/petal-party-mahjong-mat",
-   "lowres": false,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    1080,
-    1080
-   ],
-   "mat_racks": [
-    "Virora Pink",
-    "Mahjong Register Cane Cabana"
-   ],
-   "mat_racks_by": "as on her round 2 card"
   },
   {
    "group": "picks",
@@ -373,27 +422,6 @@
   },
   {
    "group": "picks",
-   "name": "French Blue Cherries",
-   "brand": "Peace Love Mahjong",
-   "img": "assets/albums/mod-french-blue/mats/peace-love-mahjong-french-blue-cherries.jpg",
-   "why": "French blue with a wavy red border and red cherries: the tile backs, and the cherry on the joker.",
-   "retired": false,
-   "fym": "peacelovemahjong.com/mahjong-mats-patterns?v=52799368167716",
-   "lowres": false,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    1054,
-    1078
-   ],
-   "mat_racks": [
-    "Miss Mahjong Cornflower Blue Scalloped",
-    "Peace Love Mahjong White"
-   ],
-   "mat_racks_by": "Main Dec 28 2026: the automatic pair was two near-identical racks"
-  },
-  {
-   "group": "picks",
    "name": "The Flower Market",
    "brand": "Maison Mahj",
    "img": "assets/albums/mod-french-blue/mats/maison-mahj-the-flower-market.jpg",
@@ -411,20 +439,22 @@
   },
   {
    "group": "picks",
-   "name": "Retro Geometric",
-   "brand": "Etsy",
-   "img": "assets/albums/mod-french-blue/mats/etsy-retro-geometric.jpg",
-   "why": "Mid century arches in green, orange and pink. Etsy shop: WrenAndKin.",
+   "name": "Stripes - Blue & Green",
+   "brand": "Peace Love Mahjong",
+   "img": "assets/albums/mod-french-blue/mats/peace-love-mahjong-stripes-blue-green.jpg",
+   "why": "Blue and dark green stripes: two tile colors and nothing else.",
    "retired": false,
-   "fym": null,
+   "fym": "peacelovemahjong.com/mahjong-mats-plaid-striped?v=52798579114276",
    "lowres": false,
    "holiday": false,
-   "partner": false,
-   "link": "https://www.etsy.com/listing/4611855174",
-   "etsy_shop": "WrenAndKin",
+   "partner": true,
+   "px": [
+    1150,
+    1174
+   ],
    "mat_racks": [
-    "Peace Love Mahjong White",
-    "Mahjong Register Cane Cabana"
+    "Peace Love Mahjong French Blue",
+    "Bird & Bamboo Evergreen"
    ],
    "mat_racks_by": "as on her round 2 card"
   },
@@ -481,6 +511,28 @@
    "mat_racks": [
     "Peace Love Mahjong Acrylic Burl",
     "Bam Bird Boutique Walnut"
+   ],
+   "mat_racks_by": "as on her round 2 card"
+  },
+  {
+   "group": "picks",
+   "name": "Retro Waves",
+   "brand": "Mahj & Moon",
+   "img": "assets/albums/mod-french-blue/mats/mahj-moon-retro-waves.jpg",
+   "why": "A swirling 70s pattern in orange, pink and blue: the same retro mood as the mod faces.",
+   "retired": false,
+   "fym": "mahjandmoon.com/retro-waves-mahjong-mat",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    771,
+    815
+   ],
+   "added": "2026-12-30 pull",
+   "mat_racks": [
+    "Bird & Bamboo Persimmon",
+    "My Fair Mahjong Macaron Pink"
    ],
    "mat_racks_by": "as on her round 2 card"
   },
@@ -565,23 +617,6 @@
   },
   {
    "group": "yours",
-   "name": "On The Water",
-   "brand": "Amahj",
-   "img": "assets/albums/leftout/mod-french-blue/amahj-on-the-water.jpg",
-   "why": "Your pick from Left out (round 1). Claude had said: Close: tomato red center and blue stripes fit, but the fish theme pulls away from the retro faces.",
-   "retired": false,
-   "fym": "amahjline.com/on-the-water-mahjong-game-mat",
-   "lowres": false,
-   "holiday": false,
-   "her_pick": true,
-   "mat_racks": [
-    "Bird & Bamboo Cherry Red",
-    "My Fair Mahjong Macaron Blue"
-   ],
-   "mat_racks_by": "as on her round 2 card"
-  },
-  {
-   "group": "yours",
    "name": "Blue Rattan",
    "brand": "Sunday Mahjong",
    "img": "assets/albums/mod-french-blue/mats/x4-sunday-mahjong-blue-rattan.jpg",
@@ -613,25 +648,6 @@
    "mat_racks": [
     "Mahjong Register Peacock Teal",
     "Bam Bird Boutique Indigo"
-   ],
-   "mat_racks_by": "as on her round 2 card"
-  },
-  {
-   "group": "picks",
-   "name": "Retro Floral",
-   "brand": "Etsy",
-   "img": "assets/albums/mod-french-blue/mats/etsy-retro-floral.jpg",
-   "why": "70s kitchen flowers in orange, red and teal with a checkered edge. Etsy shop: MaisonBloomMAHJONG.",
-   "retired": false,
-   "fym": null,
-   "lowres": false,
-   "holiday": false,
-   "partner": false,
-   "link": "https://www.etsy.com/listing/4573084037",
-   "etsy_shop": "MaisonBloomMAHJONG",
-   "mat_racks": [
-    "Bird & Bamboo Yellow",
-    "Bird & Bamboo Cherry Red"
    ],
    "mat_racks_by": "as on her round 2 card"
   },
@@ -735,27 +751,6 @@
    "mat_racks": [
     "Bird & Bamboo Glowstick",
     "Mahjong Register Peacock Teal"
-   ],
-   "mat_racks_by": "Main Dec 28 2026: the automatic pair was two near-identical racks"
-  },
-  {
-   "group": "picks",
-   "name": "East Meets West – Sky blue",
-   "brand": "Bam Bird Boutique",
-   "img": "assets/albums/mod-french-blue/mats/bam-bird-boutique-east-meets-west-sky-blue.jpg",
-   "why": "Clear sky blue with a thin chartreuse edge: a solid that lets the faces do the talking.",
-   "retired": false,
-   "fym": "www.bambirdboutique.com/east-meets-west-neoprene-mat?v=49857170669877",
-   "lowres": false,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    1200,
-    1187
-   ],
-   "mat_racks": [
-    "My Fair Mahjong Macaron Blue",
-    "Miss Mahjong Chartreuse Scalloped"
    ],
    "mat_racks_by": "Main Dec 28 2026: the automatic pair was two near-identical racks"
   },
@@ -1015,23 +1010,6 @@
     "Bird & Bamboo Eggplant"
    ],
    "mat_racks_by": "as on her round 2 card"
-  },
-  {
-   "group": "yours",
-   "name": "Somebody to Love",
-   "brand": "Let's Be Besties",
-   "img": "assets/albums/mod-french-blue/mats/lets-be-besties-somebody-to-love.jpg",
-   "why": "Big retro petals in blue, green, red-orange and pink, with a seafoam border.",
-   "retired": false,
-   "fym": "letsbebesties.com/somebody-to-love-lillian-claire-designs-artist-mahjong-mat",
-   "lowres": false,
-   "holiday": false,
-   "her_pick": true,
-   "mat_racks": [
-    "Bird & Bamboo Seafoam",
-    "Bird & Bamboo Persimmon"
-   ],
-   "mat_racks_by": "Main Jan 2 2027, by eye from the mat"
   }
  ]
 }

@@ -27,7 +27,7 @@
  "photos_needed": {},
  "proposed_launch": "Jan 5 2027 (proposal only; she sets the date)",
  "owed": [
-  "her place for Somebody to Love, then Done",
+  "her cover pick",
   "profile slides"
  ],
  "faces": {
@@ -1342,6 +1342,11 @@
     "img": "assets/covers/drafts-dec19/mod-french-blue-cover.jpg",
     "label": "French Blue BACK colour panel",
     "note": "Dec 30 2026: your cover rule (the square is the tile back colour); Peace Love logo, navy ink."
+   },
+   {
+    "img": "assets/covers/drafts-dec19/mod-french-blue-cover-white.jpg",
+    "label": "White",
+    "note": "Her ask Jan 2 2027."
    }
   ],
   "default": 0,
@@ -1724,6 +1729,103 @@
      "sweet-jojo-mahjong-blue-abstract": "remove",
      "tala-mahj-cabana-french-blue": "remove",
      "yolo-mahjong-martini": "remove"
+    }
+   }
+  },
+  {
+   "round": 3,
+   "applied_at": "2027-01-02T02:03:13-05:00",
+   "changes": [
+    "Order updated (51 positions changed); new top 3: Mod Squad, Peace, Love + Mod, Chartreuse Cherries",
+    "Taken out: Gingham - Red",
+    "Your note: “Show me cover card with white rectangle instead of blue to see which I like better”"
+   ],
+   "anything": "Show me cover card with white rectangle instead of blue to see which I like better",
+   "done": true,
+   "answers": {
+    "adds": [],
+    "anything": "Show me cover card with white rectangle instead of blue to see which I like better",
+    "cover": 0,
+    "done": true,
+    "faces": [
+     "joker-mushroom",
+     "dragon-green-martini",
+     "flower-red",
+     "dot-5",
+     "joker-smiley",
+     "joker-record",
+     "joker-checkered-heart",
+     "joker-sunglasses",
+     "flower-lemon-daisy"
+    ],
+    "finds": {},
+    "notes": {},
+    "order": {
+     "hol": [],
+     "main": [
+      "peace-love-mahjong-mod-squad",
+      "brewtifully-peace-love-mod",
+      "peace-love-mahjong-chartreuse-cherries",
+      "peace-love-mahjong-cherry-bloom",
+      "lets-be-besties-somebody-to-love",
+      "lets-be-besties-primary-florals",
+      "lets-be-besties-seasons-mid-century",
+      "lets-be-besties-fruit-stripe",
+      "peace-love-mahjong-border-red",
+      "mahjong-by-si-petal-party",
+      "etsy-retro-geometric",
+      "peace-love-mahjong-french-blue-cherries",
+      "lets-be-besties-mod-daisies",
+      "fait-main-automne-proven-al",
+      "etsy-retro-floral",
+      "amahj-on-the-water",
+      "sunday-mahjong-blue-diamond",
+      "sunday-mahjong-retro-plaid",
+      "peace-love-mahjong-gingham-red",
+      "bam-bird-boutique-east-meets-west-sky-blue",
+      "peace-love-mahjong-border-french-blue",
+      "my-fair-mahjong-color-wave-blue-center-green-scallop",
+      "maison-mahj-the-flower-market",
+      "peace-love-mahjong-stripes-blue-and-green",
+      "peace-love-mahjong-gingham-blue-bird",
+      "lets-be-besties-mid-century-floral",
+      "sunday-mahjong-golden-gingham",
+      "mahj-and-moon-retro-waves",
+      "my-fair-mahjong-prism-blue",
+      "bam-bird-boutique-bandana-blue-pink-accents",
+      "lets-be-besties-mod-flowers",
+      "bam-bird-boutique-mcm-geo-bloom-blue",
+      "sunday-mahjong-blue-rattan",
+      "bam-bird-boutique-mcm-mod-geo-blue-orange",
+      "peace-love-mahjong-whimsy-plaid-seaside-spritz",
+      "peace-love-mahjong-border-mango",
+      "lets-be-besties-kates-gala",
+      "sunday-mahjong-bold-blooms",
+      "peace-love-mahjong-border-lemon",
+      "wren-mats-coral-stripe",
+      "lets-be-besties-rainbow-sun",
+      "sunday-mahjong-green-gingham",
+      "wren-mats-blue-stripe",
+      "sunday-mahjong-gaylord",
+      "sweet-jojo-mahjong-blue-abstract-floral-print",
+      "mahjong-by-si-red-white-and-bloom",
+      "my-fair-mahjong-waters-edge",
+      "yolo-mahjong-rainbow-retro-pop-art",
+      "yolo-mahjong-scalloped-blue-and-green",
+      "sunday-mahjong-vegan-leather-forrest",
+      "sunday-mahjong-sunday",
+      "sunday-mahjong-rattan",
+      "sunday-mahjong-plum-panda"
+     ]
+    },
+    "ordering_off": false,
+    "putin": [],
+    "round": 3,
+    "set": "mod-french-blue",
+    "social": {},
+    "updated": "2027-01-02T06:54:29.752Z",
+    "v": {
+     "peace-love-mahjong-gingham-red": "remove"
     }
    }
   }
