@@ -149,7 +149,7 @@ for c in A['mats']:
     man.append({'order': n, 'group': c['group'], 'mat': nm, 'brand': brand, 'retired_mat': c['retired'], 'holiday': hol, 'partner': is_partner(c), 'file': fn,
                 'code': code, 'src': c['img'], 'racks': TRACKS, 'mat_racks': mr, 'why': c['why'], 'fym': c.get('fym'), 'lowres': c.get('lowres'),
                 'caption_note': note, 'rack_notes': rnotes})
-json.dump({'_note': f'{KEY} album DRAFT', 'cards': cards, 'max_racks': 4, 'tile_brand': CC['brand'],
+json.dump({'_note': f'{KEY} album DRAFT', 'cards': cards, 'max_racks': 4, 'tile_brand': CC['brand'], **({'straight_racks': CC['straight_racks']} if CC.get('straight_racks') else {}),
            'navy': 'assets/brand/card_navy_logo_v4.png', 'true_len': False}, open(W + '/spec.json', 'w'))
 json.dump({'set': CC['name'], 'status': "DRAFT: Claude's own picks, pending Tiffany's review", 'groups': A['groups'], 'cards': man,
            'title_color': CC['col'], 'tile': CC['tile'],

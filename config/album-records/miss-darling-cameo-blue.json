@@ -4,7 +4,7 @@
  "name": "Miss Darling Cameo Blue",
  "brand": "Miss Mahjong",
  "fym_slug": "miss-mahjong-miss-darling-cameo-blue",
- "status": "building round 1",
+ "status": "round 1 with her",
  "product": {
   "url": "https://missmahjong.com/products/miss-darling-mahjong-tile-set",
   "read": "2027-01-01"
@@ -21,9 +21,11 @@
  },
  "racks_draft": [
   "Miss Mahjong Cornflower Blue Scalloped",
-  "Miss Mahjong Iridescent Opal Scalloped"
+  "Miss Mahjong Iridescent Opal Scalloped",
+  "Miss Mahjong Peony Scalloped",
+  "Miss Mahjong Chartreuse Scalloped"
  ],
- "racks_note": "Cornflower = the back; Iridescent Opal = the neutral. Both Miss Mahjong's own length. Her call.",
+ "racks_note": "Her yes Jan 1 8:18pm: all four Miss Mahjong racks, laid straight.",
  "spec": "scripts/albumcard/specs/miss-darling-cameo-blue_jan01.json",
  "leftout": {
   "file": "scripts/albumcard/specs/miss-darling-cameo-blue_leftout.json",
@@ -1187,7 +1189,9 @@
    }
   ],
   "default": 0,
-  "chosen": 0
+  "chosen": 0,
+  "chosen_at": "2027-01-01T20:19:00-05:00",
+  "chosen_words": "'yes, that is the final Cameo blue cover'"
  },
  "colorcard_img": "assets/colorcards/miss-darling-cameo-blue/00-miss-darling-cameo-blue-mahjong-tiles-color-guide-mobile.jpg",
  "cards_dir": "assets/cards/miss-darling-cameo-blue",
@@ -1587,5 +1591,12 @@
   "done": "2027-01-01",
   "note": "421 mats looked at next to the tile photo."
  },
- "fym_top_checked": "2027-01-01"
+ "fym_top_checked": "2027-01-01",
+ "review": {
+  "url": "https://claude.ai/artifact/FZG3W6UA8sonVWN4kUrQ5K",
+  "slug": "75e10335-c1a0-4d0e-9831-3a759d019bae",
+  "sent": "2027-01-01T20:28:00-05:00",
+  "round": 1,
+  "version": "1798853273-5e36"
+ }
 }

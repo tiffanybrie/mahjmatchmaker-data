@@ -3725,11 +3725,15 @@
    ],
    "racks": [
     "Miss Mahjong Cornflower Blue Scalloped",
-    "Miss Mahjong Iridescent Opal Scalloped"
+    "Miss Mahjong Iridescent Opal Scalloped",
+    "Miss Mahjong Peony Scalloped",
+    "Miss Mahjong Chartreuse Scalloped"
    ],
    "rack_imgs": {
     "Miss Mahjong Cornflower Blue Scalloped": "assets/racks/card/miss-mahjong-cornflower-blue-scalloped.png",
-    "Miss Mahjong Iridescent Opal Scalloped": "assets/racks/card/miss-mahjong-scalloped-iridescent-opal.png"
+    "Miss Mahjong Iridescent Opal Scalloped": "assets/racks/card/miss-mahjong-scalloped-iridescent-opal.png",
+    "Miss Mahjong Peony Scalloped": "assets/racks/card/miss-mahjong-peony-scalloped.png",
+    "Miss Mahjong Chartreuse Scalloped": "assets/racks/card/miss-mahjong-chartreuse-scalloped.png"
    },
    "tile": "assets/tiles/album/miss-darling-cameo-blue-inset.jpg",
    "tag": [
@@ -3750,7 +3754,10 @@
    "shop_m": "Shop Miss Darling Cameo Blue · Miss Mahjong",
    "title_min": 40,
    "draft": "Jan 1 2027 (Main): colours sampled from Miss Mahjong's own listing photos.",
-   "tile_pile": "assets/tiles/album/miss-darling-cameo-blue.jpg"
+   "tile_pile": "assets/tiles/album/miss-darling-cameo-blue.jpg",
+   "straight_racks": {
+    "w": 408
+   }
   }
  },
  "_note_oct19_catchup": "Oct 19 catch-up: shangri-la, lilac-soiree, preppy-soiree, spring-love, sunday-tile-set got mat_imgs/rack_imgs and were rendered with the existing style. They use 'tag' (factual). When Tiffany approves the Papaya profile_line style, add profile_line to each set and re-run build.py <key>; nothing else changes."
