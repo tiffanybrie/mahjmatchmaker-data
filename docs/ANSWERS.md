@@ -2983,3 +2983,5 @@ Start that paragraph with "In other news". Too wordy; do NOT give the reasons ra
 - 3:10AM (Main): Miss Darling Tortoise page is ON the site, turned OFF (/miss-darling-tortoise-mahjong-tile-matches, 404 to visitors), new layout, 61 cards.
 
 - Sat Jan 2 2027 ~4:10am ET Main, overnight: Miss Darling Tortoise page on the site, turned OFF (/miss-darling-tortoise-mahjong-tile-matches). App 1.25.59 in the gate: locked tour (her Jan 1 10:26pm ask), Table view photo for Peace, Love + Mod, plain photo notes. Customer walk found: 15 of the first 36 mats under Start with a mat > Most matched are holiday mats. PROPOSAL to her (app look, needs her yes): holiday mats go to the end of that list until October. Not asked yet.
+
+- Sat Jan 2 2027 6:35am ET Main: app 1.25.59 LIVE. Her Jan 1 10:26pm tutorial ask DONE (locked, one thing at a time, both doors reach the end). Also: Sunday Blues Table view had a store watermark (fixed), Peace, Love + Mod works in Table view, plain photo notes. To tell her, with the walk-through picture.
