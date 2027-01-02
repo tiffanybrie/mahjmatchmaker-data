@@ -31,6 +31,26 @@
   },
   {
    "group": "picks",
+   "name": "Cottage Core",
+   "brand": "Wren Mats",
+   "img": "assets/albums/miss-darling-tortoise/mats/wren-mats-cottage-core.jpg",
+   "why": "Red, green and blush cottage plaid for the face colours.",
+   "retired": false,
+   "fym": "www.wrenmats.com/t4eyv0rb7euouw482trf20qmrqtpw7-krskj",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    640,
+    640
+   ],
+   "mat_racks": [
+    "Middle & Main Scalloped Beechwood",
+    "Bird & Bamboo Moss"
+   ]
+  },
+  {
+   "group": "picks",
    "name": "Sloane Floral",
    "brand": "Mahjong Row & Co.",
    "img": "assets/albums/miss-darling-tortoise/mats/mahjong-row-co-sloane-floral.jpg",
@@ -49,52 +69,8 @@
     "Bam Bird Boutique Slate Blue"
    ],
    "added_by": "Tiffany Dec 28 2026 2:17-2:30pm, from Find Your Mat-ch",
-   "added_after_review": "2026-12-28 (your add, 2:17-2:30pm)",
    "mat_racks_by": "Tiffany Jan 1 2027 round 3 (Checkers: her \"taupe tone\", Main picked Tudor by eye)",
    "her_note": "swap Cadet for BBB slate, I think may match?"
-  },
-  {
-   "group": "picks",
-   "name": "Bow Tied",
-   "brand": "Miss Mahjong",
-   "img": "assets/albums/miss-darling-tortoise/mats/miss-mahjong-bow-tied.jpg",
-   "why": "Taupe ground, soft gray plaid lines and brown bows: the back, the layer and the bows on the tiles in one mat. Miss Mahjong pairs it with this set.",
-   "retired": false,
-   "fym": "missmahjong.com/bow-tied-mahjong-playing-mat",
-   "lowres": true,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    640,
-    633
-   ],
-   "photo_note": "brand feed had no larger copy of the flat photo (first images are angled or lifestyle shots); needs a hand-picked full-size flat photo",
-   "her_note": "I know the jade & brass rack should work but it keeps jumping out at me as just too bright, because the green is so subtle in this mat.  Maybe B&B Tudor?",
-   "mat_racks": [
-    "Bam Bird Boutique Walnut",
-    "Bird & Bamboo Tudor"
-   ],
-   "mat_racks_by": "Tiffany Jan 1 2027 round 3 (Checkers: her \"taupe tone\", Main picked Tudor by eye)"
-  },
-  {
-   "group": "picks",
-   "name": "Cottage Core",
-   "brand": "Wren Mats",
-   "img": "assets/albums/miss-darling-tortoise/mats/wren-mats-cottage-core.jpg",
-   "why": "Red, green and blush cottage plaid for the face colours.",
-   "retired": false,
-   "fym": "www.wrenmats.com/t4eyv0rb7euouw482trf20qmrqtpw7-krskj",
-   "lowres": true,
-   "holiday": false,
-   "partner": true,
-   "px": [
-    640,
-    640
-   ],
-   "mat_racks": [
-    "Middle & Main Scalloped Beechwood",
-    "Bird & Bamboo Moss"
-   ]
   },
   {
    "group": "picks",
@@ -116,8 +92,30 @@
     "Bird & Bamboo Wine"
    ],
    "added_by": "Tiffany Dec 28 2026 2:17-2:30pm, from Find Your Mat-ch",
-   "added_after_review": "2026-12-28 (your add, 2:17-2:30pm)",
    "mat_racks_by": "Main Dec 28 2026, re-picked from the mat colours by eye"
+  },
+  {
+   "group": "picks",
+   "name": "Bow Tied",
+   "brand": "Miss Mahjong",
+   "img": "assets/albums/miss-darling-tortoise/mats/miss-mahjong-bow-tied.jpg",
+   "why": "Taupe ground, soft gray plaid lines and brown bows: the back, the layer and the bows on the tiles in one mat. Miss Mahjong pairs it with this set.",
+   "retired": false,
+   "fym": "missmahjong.com/bow-tied-mahjong-playing-mat",
+   "lowres": true,
+   "holiday": false,
+   "partner": true,
+   "px": [
+    640,
+    633
+   ],
+   "photo_note": "brand feed had no larger copy of the flat photo (first images are angled or lifestyle shots); needs a hand-picked full-size flat photo",
+   "her_note": "Hmmm, lets try b&b wine instead of tudor  xx  z a",
+   "mat_racks": [
+    "Bam Bird Boutique Walnut",
+    "Bird & Bamboo Wine"
+   ],
+   "mat_racks_by": "Tiffany note Jan 1 2027 6:54pm"
   },
   {
    "group": "picks",
@@ -159,8 +157,7 @@
     "Bam Bird Boutique Walnut",
     "Bird & Bamboo Wine"
    ],
-   "added_by": "Tiffany Dec 28 2026 2:17-2:30pm, from Find Your Mat-ch",
-   "added_after_review": "2026-12-28 (your add, 2:17-2:30pm)"
+   "added_by": "Tiffany Dec 28 2026 2:17-2:30pm, from Find Your Mat-ch"
   },
   {
    "group": "picks",
@@ -182,7 +179,6 @@
     "Bird & Bamboo Mauve"
    ],
    "added_by": "Tiffany round 2 put back",
-   "added_after_review": "2026-12-28 (you put it back in)",
    "mat_racks_by": "Main Dec 28 2026, re-picked from the mat colours by eye"
   },
   {
@@ -205,7 +201,6 @@
     "Bird & Bamboo Radish"
    ],
    "added_by": "Tiffany Dec 28 2026 2:17-2:30pm, from Find Your Mat-ch",
-   "added_after_review": "2026-12-28 (your add, 2:17-2:30pm)",
    "mat_racks_by": "Main Dec 28 2026, re-picked from the mat colours by eye"
   },
   {
@@ -289,11 +284,11 @@
     1185
    ],
    "mat_racks": [
-    "Peace Love Mahjong French Blue",
+    "Peace Love Mahjong White",
     "Peace Love Mahjong Dark Green"
    ],
-   "mat_racks_by": "Tiffany Jan 1 2027 round 3 (Checkers: her \"taupe tone\", Main picked Tudor by eye)",
-   "her_note": "Light pink is wrong here.  PLM french blue may work better than slate?  Not sure.   and then should do PLM dark green"
+   "mat_racks_by": "Tiffany note Jan 1 2027 6:54pm",
+   "her_note": "No french blue didnt work, add PLM white"
   },
   {
    "group": "yours",
@@ -310,7 +305,6 @@
     "Bird & Bamboo French Blue",
     "Bird & Bamboo Champagne Metallic"
    ],
-   "added_after_review": true,
    "partner": false,
    "mat_racks_by": "Main Dec 28 2026, re-picked from the mat colours by eye",
    "short": "Spring Awakening Blue"
@@ -332,7 +326,6 @@
     "Bam Bird Boutique Walnut"
    ],
    "mat_racks_by": "Main Jan 1 2027: olive for the mat, walnut for the tortoise",
-   "added_after_review": "2027-01-01",
    "fym_note": "double-sided leatherette 33 in"
   },
   {
@@ -355,7 +348,6 @@
     "Peace Love Mahjong Acrylic Burl"
    ],
    "added_by": "Tiffany Dec 28 2026 2:17-2:30pm, from Find Your Mat-ch",
-   "added_after_review": "2026-12-28 (your add, 2:17-2:30pm)",
    "mat_racks_by": "Main Dec 28 2026, re-picked from the mat colours by eye"
   },
   {
@@ -400,7 +392,6 @@
     "Peace Love Mahjong White"
    ],
    "added_by": "Tiffany Dec 28 2026 2:17-2:30pm, from Find Your Mat-ch",
-   "added_after_review": "2026-12-28 (your add, 2:17-2:30pm)",
    "mat_racks_by": "Main Dec 28 2026, re-picked from the mat colours by eye"
   },
   {
@@ -444,10 +435,11 @@
    "photo_src": "https://cdn.shopify.com/s/files/1/0659/3200/1489/files/the-gamekeeper-mahjong-mat-mats-593.webp",
    "photo_match_d": 9.6,
    "mat_racks": [
-    "Bird & Bamboo Champagne Metallic",
+    "Bird & Bamboo Almond",
     "Bam Bird Boutique Walnut"
    ],
-   "mat_racks_by": "Main Dec 28 2026, re-picked from the mat colours by eye"
+   "mat_racks_by": "Tiffany note Jan 1 2027 6:54pm",
+   "her_note": "Rack color should be bird and bamboo almond"
   },
   {
    "group": "picks",
@@ -489,10 +481,11 @@
    ],
    "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight",
    "mat_racks": [
-    "Bam Bird Boutique Walnut",
+    "Peace Love Mahjong Oak",
     "Peace Love Mahjong Acrylic Burl"
    ],
-   "mat_racks_by": "Main Dec 28 2026, re-picked from the mat colours by eye"
+   "mat_racks_by": "Tiffany note Jan 1 2027 6:54pm",
+   "her_note": "Replace walnut rack with PLM oak"
   },
   {
    "group": "picks",
@@ -508,11 +501,11 @@
    "her_pick": true,
    "mat_racks": [
     "Bam Bird Boutique Walnut",
-    "Mahjong Register Cane Cabana"
+    "Peace Love Mahjong Oak"
    ],
-   "added_after_review": true,
-   "mat_racks_by": "Main Dec 28 2026, re-picked from the mat colours by eye",
-   "box": null
+   "mat_racks_by": "Tiffany note Jan 1 2027 6:54pm",
+   "box": null,
+   "her_note": "Replace cane cabana with PLM oak"
   },
   {
    "group": "picks",
@@ -551,10 +544,11 @@
    ],
    "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight",
    "mat_racks": [
-    "Bam Bird Boutique Walnut",
+    "Mahj Mood Greige",
     "Bird & Bamboo Mauve"
    ],
-   "mat_racks_by": "Main Dec 28 2026, re-picked from the mat colours by eye"
+   "mat_racks_by": "Tiffany note Jan 1 2027 6:54pm",
+   "her_note": "Is mauve the closest pink?  You also never seem to use Mahj Mood racks, be sure we are considering them when they match"
   },
   {
    "group": "picks",
@@ -598,7 +592,6 @@
     "Bird & Bamboo Wine"
    ],
    "added_by": "Tiffany round 2 put back",
-   "added_after_review": "2026-12-28 (you put it back in)",
    "mat_racks_by": "Main Dec 28 2026, re-picked from the mat colours by eye"
   },
   {
@@ -680,9 +673,10 @@
    "added": "Dec 20: found by scripts/albumreview/pull.py (miss sheet), judged by sight",
    "mat_racks": [
     "Bird & Bamboo Cornflower Blue",
-    "Peace Love Mahjong Oak"
+    "Mahjong Register Cane Cabana"
    ],
-   "mat_racks_by": "Main Dec 28 2026, re-picked from the mat colours by eye"
+   "mat_racks_by": "Tiffany note Jan 1 2027 6:54pm",
+   "her_note": "Maybe use the cane rack instead?"
   },
   {
    "group": "picks",
@@ -744,11 +738,11 @@
    ],
    "mat_racks": [
     "Bam Bird Boutique Walnut",
-    "Bird & Bamboo Dark Navy"
+    "Mahjong Register Admiral Navy"
    ],
    "added_by": "Tiffany Dec 28 2026 2:17-2:30pm, from Find Your Mat-ch",
-   "added_after_review": "2026-12-28 (your add, 2:17-2:30pm)",
-   "mat_racks_by": "Main Dec 28 2026, re-picked from the mat colours by eye"
+   "mat_racks_by": "Tiffany note Jan 1 2027 6:54pm",
+   "her_note": "Use mahjong register navy"
   },
   {
    "group": "picks",
@@ -791,7 +785,6 @@
     "Bird & Bamboo Pebble"
    ],
    "added_by": "Tiffany Dec 28 2026 2:17-2:30pm, from Find Your Mat-ch",
-   "added_after_review": "2026-12-28 (your add, 2:17-2:30pm)",
    "mat_racks_by": "Main Dec 28 2026, re-picked from the mat colours by eye"
   },
   {
@@ -811,9 +804,10 @@
    ],
    "mat_racks": [
     "Miss Mahjong Cornflower Blue Scalloped",
-    "Bird & Bamboo French Blue"
+    "Miss Mahjong Iridescent Opal Scalloped"
    ],
-   "mat_racks_by": "Main Dec 28 2026: own-brand racks first (Tiffany 3:40pm)"
+   "mat_racks_by": "Tiffany note Jan 1 2027 6:54pm",
+   "her_note": "Replace french blue with irridescent opal scalloped"
   },
   {
    "group": "yours",
@@ -829,8 +823,7 @@
    "mat_racks": [
     "Bird & Bamboo Misty Spruce",
     "Bird & Bamboo Cream"
-   ],
-   "added_after_review": true
+   ]
   },
   {
    "group": "picks",
@@ -871,10 +864,11 @@
    ],
    "photo_note": "brand feed had no larger copy of the flat photo (first images are angled or lifestyle shots); needs a hand-picked full-size flat photo",
    "mat_racks": [
-    "Bird & Bamboo Champagne Metallic",
+    "Bird & Bamboo Magenta",
     "Bird & Bamboo French Blue"
    ],
-   "mat_racks_by": "Main Dec 28 2026, re-picked from the mat colours by eye"
+   "mat_racks_by": "Tiffany note Jan 1 2027 6:54pm",
+   "her_note": "Replace champagne metallic with bb magenta"
   },
   {
    "group": "picks",
@@ -893,10 +887,11 @@
    ],
    "mat_racks": [
     "Bird & Bamboo French Blue",
-    "Bird & Bamboo Cadet"
+    "Peace Love Mahjong White"
    ],
-   "mat_racks_by": "Main Dec 28 2026, re-picked from the mat colours by eye",
-   "short": "Refined Blue"
+   "mat_racks_by": "Tiffany note Jan 1 2027 6:54pm",
+   "short": "Refined Blue",
+   "her_note": "Replace cadet with plm white"
   },
   {
    "group": "picks",
@@ -957,12 +952,12 @@
     1200,
     1192
    ],
-   "her_note": "Replace peachy rack with white racks",
+   "her_note": "Replace red rack with retro mustard",
    "mat_racks": [
     "Peace Love Mahjong White",
-    "Bird & Bamboo Red"
+    "Bird & Bamboo Retro Mustard"
    ],
-   "mat_racks_by": "Tiffany Dec 27 2026 round 1 note"
+   "mat_racks_by": "Tiffany note Jan 1 2027 6:54pm"
   },
   {
    "group": "picks",
@@ -983,8 +978,7 @@
     "Bird & Bamboo Cream",
     "Bam Bird Boutique Walnut"
    ],
-   "added_by": "Tiffany Dec 28 2026 2:17-2:30pm, from Find Your Mat-ch",
-   "added_after_review": "2026-12-28 (your add, 2:17-2:30pm)"
+   "added_by": "Tiffany Dec 28 2026 2:17-2:30pm, from Find Your Mat-ch"
   },
   {
    "group": "yours",
@@ -1001,7 +995,6 @@
     "Bam Bird Boutique Olive",
     "Bird & Bamboo Pink Coral"
    ],
-   "added_after_review": true,
    "partner": true
   },
   {
@@ -1021,12 +1014,12 @@
    ],
    "photo_src": "https://cdn.shopify.com/s/files/1/0558/4850/1302/files/IMG_2796.jpg",
    "photo_match_d": 0.7,
-   "her_note": "Remove yellow rack, replace with a blue, replace cream with Bird & Bamboo ChampagneiQ",
+   "her_note": "Replace champagne metallic with gold metallic",
    "mat_racks": [
-    "Bird & Bamboo Champagne Metallic",
+    "Bird & Bamboo Gold Metallic",
     "Bam Bird Boutique Slate Blue"
    ],
-   "mat_racks_by": "Tiffany Dec 27 2026 round 1 note"
+   "mat_racks_by": "Tiffany note Jan 1 2027 6:54pm"
   },
   {
    "group": "picks",
@@ -1064,11 +1057,11 @@
    "holiday": false,
    "her_pick": true,
    "mat_racks": [
-    "Bird & Bamboo Dark Navy",
+    "Peace Love Mahjong Oak",
     "Peace Love Mahjong Acrylic Burl"
    ],
-   "added_after_review": true,
-   "mat_racks_by": "Main Dec 28 2026, re-picked from the mat colours by eye"
+   "mat_racks_by": "Tiffany note Jan 1 2027 6:54pm",
+   "her_note": "Replace dark navy with plm oak"
   },
   {
    "group": "picks",
@@ -1091,7 +1084,6 @@
    ],
    "added_by": "Tiffany Dec 28 2026 2:17-2:30pm, from Find Your Mat-ch",
    "photo_note": "folded top-right corner repaired by mirroring the top-left (rule Nov 23); the design is symmetric",
-   "added_after_review": "2026-12-28 (your add, 2:17-2:30pm)",
    "mat_racks_by": "Main Dec 28 2026, re-picked from the mat colours by eye"
   },
   {
@@ -1114,7 +1106,8 @@
     "Miss Mahjong Cornflower Blue Scalloped",
     "Miss Mahjong Butter Yellow Scalloped"
    ],
-   "mat_racks_by": "Main Dec 28 2026: own-brand racks first (Tiffany 3:40pm)"
+   "mat_racks_by": "Main Dec 28 2026: own-brand racks first (Tiffany 3:40pm)",
+   "her_note": "If we have a straight rack for the Miss Mahjong yellow, why don’t we have the same thing"
   },
   {
    "group": "picks",
@@ -1155,10 +1148,11 @@
    ],
    "mat_racks": [
     "Bird & Bamboo Graphite",
-    "Bird & Bamboo Pebble"
+    "Bird & Bamboo Tudor"
    ],
    "added_by": "Tiffany Dec 28 2026 2:17-2:30pm, from Find Your Mat-ch",
-   "added_after_review": "2026-12-28 (your add, 2:17-2:30pm)"
+   "her_note": "Replace pebble with Tudor",
+   "mat_racks_by": "Tiffany note Jan 1 2027 6:54pm"
   },
   {
    "group": "holiday",
@@ -1176,9 +1170,11 @@
     640
    ],
    "mat_racks": [
-    "Peace Love Mahjong White",
+    "Peace Love Mahjong Dark Green",
     "Bird & Bamboo Pink Coral"
-   ]
+   ],
+   "her_note": "Replace white rack with plm dark green.  Fix corner",
+   "mat_racks_by": "Tiffany note Jan 1 2027 6:54pm"
   },
   {
    "group": "holiday",
@@ -1192,10 +1188,11 @@
    "holiday": true,
    "her_pick": true,
    "mat_racks": [
-    "Bird & Bamboo Peony",
+    "Peace Love Mahjong Red",
     "Peace Love Mahjong Light Pink"
    ],
-   "added_after_review": true
+   "her_note": "Replace peony with plm red",
+   "mat_racks_by": "Tiffany note Jan 1 2027 6:54pm"
   },
   {
    "group": "holiday",
@@ -1276,8 +1273,43 @@
    "mat_racks": [
     "Bird & Bamboo Magenta",
     "Peace Love Mahjong Light Pink"
+   ]
+  },
+  {
+   "group": "yours",
+   "name": "Vegan Leather – Metallic",
+   "brand": "Peace Love Mahjong",
+   "img": "assets/albums/miss-darling-tortoise/mats/peace-love-mahjong-vegan-leather-metallic.jpg",
+   "why": "Your pick from Left out (round 4). Claude had said: Close: the gold is near the blonde in the backs. Out because two plain leathers are already in.",
+   "retired": false,
+   "fym": "peacelovemahjong.com/leather-mat-with-mat-tube?v=67801473810724",
+   "lowres": false,
+   "holiday": false,
+   "her_pick": true,
+   "mat_racks": [
+    "Peace Love Mahjong Oak",
+    "Bam Bird Boutique Walnut"
    ],
-   "added_after_review": true
+   "mat_racks_by": "Main Jan 1 2027, by eye from the mat",
+   "added_after_review": "2027-01-01"
+  },
+  {
+   "group": "yours",
+   "name": "Rattan",
+   "brand": "Sunday Mahjong",
+   "img": "assets/albums/miss-darling-tortoise/mats/sunday-mahjong-rattan.jpg",
+   "why": "Your pick from Left out (round 4). Claude had said: Close: rattan and moss green suit the backs. Out because nothing in it picks up the blue-grey layer.",
+   "retired": false,
+   "fym": "sundaymahjong.com/rattan-premium-mahjong-mat",
+   "lowres": false,
+   "holiday": false,
+   "her_pick": true,
+   "mat_racks": [
+    "Peace Love Mahjong Acrylic Burl",
+    "Bird & Bamboo Matcha"
+   ],
+   "mat_racks_by": "Tiffany kept these on Sunday Blues",
+   "added_after_review": "2027-01-01"
   }
  ]
 }

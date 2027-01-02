@@ -121,13 +121,15 @@
    "file": "assets/racks/card/miss-mahjong-peach-sorbet-scalloped.png",
    "source": "assets/racks/cutouts/miss-mahjong-peach-sorbet-scalloped-1.png",
    "kind": "cut",
-   "rack_frac": 1.0
+   "rack_frac": 1.0,
+   "note": "straight view: Butter Yellow shape (same rack) in this rack's own measured colour; angled original kept beside it"
   },
   "Miss Mahjong Cornflower Blue Scalloped": {
    "file": "assets/racks/card/miss-mahjong-cornflower-blue-scalloped.png",
    "source": "assets/racks/cutouts/miss-mahjong-cornflower-blue-scalloped-1.png",
    "kind": "cut",
-   "rack_frac": 1.0
+   "rack_frac": 1.0,
+   "note": "straight view: Butter Yellow shape (same rack) in this rack's own measured colour; angled original kept beside it"
   },
   "Miss Mahjong Opal & Brass": {
    "file": "assets/racks/card/miss-mahjong-opal--brass.png",

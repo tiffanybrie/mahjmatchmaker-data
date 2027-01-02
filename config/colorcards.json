@@ -3673,6 +3673,83 @@
    "shop_m": "Shop The Original Confetti · Mahj Pit",
    "racks_note": "Dec 28 2026 draft (Main): iridescent opal (a neutral that throws color like the confetti; the drawn clear rack is not allowed on cards, Tiffany Nov 23) + sunny yellow (the dots). Her call.",
    "draft": "Dec 28 2026 (Main): colours by sight from Mahj Pit's own listing photos."
+  },
+  "miss-darling-cameo-blue": {
+   "name": "Miss Darling Cameo Blue",
+   "col": "#1f3a70",
+   "brand": "Miss Mahjong",
+   "sub": "Cameo blue backs with white cross-stitch",
+   "backs": [
+    [
+     "CAMEO BLUE",
+     "#adc7e6",
+     "back",
+     "assets/colorcards/miss-darling-cameo-blue/back.jpg"
+    ],
+    [
+     "SOFT OMBRE BLUE",
+     "#d5e2f3",
+     "middle layer"
+    ],
+    [
+     "WHITE",
+     "#fbfbfc",
+     "face layer"
+    ]
+   ],
+   "faces": [
+    [
+     "CHERRY RED",
+     "#ec5a55"
+    ],
+    [
+     "BALLET PINK",
+     "#f6b9b0"
+    ],
+    [
+     "NAVY",
+     "#42537f"
+    ],
+    [
+     "SKY BLUE",
+     "#74b0df"
+    ],
+    [
+     "CHARTREUSE",
+     "#c9cc52"
+    ],
+    [
+     "OLIVE",
+     "#5d6650"
+    ]
+   ],
+   "racks": [
+    "Miss Mahjong Cornflower Blue Scalloped",
+    "Miss Mahjong Iridescent Opal Scalloped"
+   ],
+   "rack_imgs": {
+    "Miss Mahjong Cornflower Blue Scalloped": "assets/racks/card/miss-mahjong-cornflower-blue-scalloped.png",
+    "Miss Mahjong Iridescent Opal Scalloped": "assets/racks/card/miss-mahjong-scalloped-iridescent-opal.png"
+   },
+   "tile": "assets/tiles/album/miss-darling-cameo-blue.jpg",
+   "tag": [
+    "Bows, blue and white plates, roses on bamboo",
+    "cameo blue backs, white cross-stitch"
+   ],
+   "mats": [
+    "Hydrangea",
+    "China Cabinet",
+    "Lattice"
+   ],
+   "mat_imgs": {
+    "Hydrangea": "assets/mats/gallery/miss-mahjong--hydrangea.webp",
+    "China Cabinet": "assets/mats/gallery/miss-mahjong--china-cabinet.webp",
+    "Lattice": "assets/mats/gallery/miss-mahjong--lattice.webp"
+   },
+   "shop": "Shop Miss Darling Cameo Blue · Miss Mahjong",
+   "shop_m": "Shop Miss Darling Cameo Blue · Miss Mahjong",
+   "title_min": 40,
+   "draft": "Jan 1 2027 (Main): colours sampled from Miss Mahjong's own listing photos."
   }
  },
  "_note_oct19_catchup": "Oct 19 catch-up: shangri-la, lilac-soiree, preppy-soiree, spring-love, sunday-tile-set got mat_imgs/rack_imgs and were rendered with the existing style. They use 'tag' (factual). When Tiffany approves the Papaya profile_line style, add profile_line to each set and re-run build.py <key>; nothing else changes."
