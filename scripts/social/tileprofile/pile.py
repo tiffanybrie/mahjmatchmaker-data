@@ -11,10 +11,10 @@ rows={'wide':[['back','bam-1','dragon-red',G,'joker','flower','back'],['back','d
       'close':[['bam-1','dragon-red',G,'joker','flower'],['dot-1','crak-8','bam-7','dot-8','wind-north'],['back']*5]}[lay]
 BW,BH,tw,gap={'wide':(2000,880,262,14),'round':(1200,1200,212,14),'inset':(827,994,206,13),'close':(1400,1330,262,15)}[lay]; th=tw*1.5
 n=len(rows[0]); gw=n*tw+(n-1)*gap; gh=len(rows)*th+(len(rows)-1)*gap; x0=(BW-gw)/2; y0=(BH-gh)/2
-B4=['back','back-2','back-3','back-4']
-def t(k,x,y,i,j):   # backs: four pictures taken from three real backs, turned and mirrored so no two neighbours carry the same reflection (Tiffany Jan 2 2027 1:10am)
+BN=len([f for f in os.listdir(C) if f.startswith('back-')]); used=[0]
+def t(k,x,y,i,j):   # every back in a picture is a different one (scripts/faces/sunday_blues_backs.py)
     tr=''
-    if k=='back': q=(i*3+j*5+(i*j)%3); k=B4[(i+2*j)%4]; tr=f"transform:scale({-1 if q%2 else 1},{-1 if (q//2)%2 else 1})"
+    if k=='back': used[0]+=1; k=f'back-{(used[0]*7)%BN+1:02d}'
     return f'<div style="position:absolute;left:{x:.1f}px;top:{y:.1f}px;width:{tw}px;height:{th}px;filter:drop-shadow(0 5px 6px rgba(20,30,50,.38))"><img src="file://{C}{k}.png" style="position:absolute;left:-6.25%;top:0;width:112.5%;height:100%;{tr}"></div>'
 h=f'<body style="margin:0;width:{BW}px;height:{BH}px;overflow:hidden;position:relative;background:#dfe7ee">'+''.join(t(k,x0+i*(tw+gap),y0+j*(th+gap),i,j) for j,r in enumerate(rows) for i,k in enumerate(r))
 with sync_playwright() as p:
