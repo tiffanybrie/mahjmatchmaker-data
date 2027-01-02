@@ -13,11 +13,13 @@ PAIRS = {'beaumont': [('Jade', 'Carrara Rack & Pusher Set'), ('Hawthorne', 'Blon
          # Year of the Goat: the round-3 pairs from Dec 10 (album mats only, contrasting racks; the Goat mat keeps her own lilac pick)
          'year-of-the-goat': [('Year of the Goat', 'Macaron Purple'), ('Anastasia', 'Cornflower Blue Scalloped'), ('Flor de Oro', 'Macaron Pink'),
                               ('Chantilly', 'Macaron Purple'), ('Jade', 'Peace Love Mahjong Pink')],
-         'sunday-blues': [('Highland Heritage Plaid', 'Dark Green'), ('Deco Dragon (Indigo)', 'Iridescent Opal Scalloped'), ('Gatsby', 'Oak'),
-                          ('Handbook Plaid', 'Dark Green'), ('Midnight Peacock', 'Oak')],
-         # her album order, top down (Tiffany Jan 2 2027 2:22am); #2 Peace, Love + Mod joins when its flat photo is in the app
-         'mod-french-blue': [('Mod Squad', 'Peace Love Mahjong Dark Green'), ('Chartreuse Cherries', 'Peace Love Mahjong French Blue'), ('Cherry Bloom', 'Peace Love Mahjong Oak'),
-                             ('Somebody to Love', 'Peace Love Mahjong Dark Green'), ('Primary Florals', 'Peace Love Mahjong Oak')],
+         # her album order from the top, in her album's own racks (never scalloped with Sunday Blues)
+         'sunday-blues': [('Highland Heritage Plaid', 'Peace Love Mahjong Oak'), ('Deco Dragon (Indigo)', 'Bird & Bamboo Cream'),
+                          ('Porcelain Blue', 'Peace Love Mahjong Oak'), ('Marigold', 'Bird & Bamboo Cream'),
+                          ('The Polo Club', 'Peace Love Mahjong Oak')],   # sold out on Jan 2: Carson Vintage (#1) and the three Tala mats (#6 to #8)
+         # her album order, top down (Tiffany Jan 2 2027 2:22am)
+         'mod-french-blue': [('Mod Squad', 'Peace Love Mahjong Dark Green'), ('MAHJ OH Peace, Love + MOD', 'Peace Love Mahjong Oak'), ('Chartreuse Cherries', 'Peace Love Mahjong French Blue'),
+                             ('Cherry Bloom', 'Peace Love Mahjong Oak'), ('Somebody to Love', 'Peace Love Mahjong Dark Green')],
          'miss-darling-tortoise': [('China Cabinet', 'Miss Mahjong Pistachio'), ('Cottage Core', 'Miss Mahjong Peony'), ('Bow Tied', 'Miss Mahjong Peony'),
                                    ('Sloane Floral', 'Miss Mahjong Opal & Brass'), ('Martha & Mae Vintage Quilt', 'Miss Mahjong Pistachio')],   # her order, top down; Saint-Rémy (#5) is sold out
          'oasis': [('Elysium', 'Peace Love Mahjong Pink'), ('Lotus Cove', 'Cornflower Blue Scalloped'), ('Flor de Oro', 'Macaron Pink'),
