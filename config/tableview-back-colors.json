@@ -2541,5 +2541,11 @@
  "brewtifully-western-christmas-teal-boots": {
   "back": "#436f65",
   "src": "auto release 1.25.57: back colour read from the store photo by the photo check"
+ },
+ "miss-mahjong-miss-darling-lilac": {
+  "back": "#c9b0d8",
+  "type": "pattern",
+  "src": "Jan 1 2027: one real back cut from Miss Mahjong's listing photo 6",
+  "patch": "assets/table-view/backs/miss-mahjong-miss-darling-lilac.webp"
  }
 }

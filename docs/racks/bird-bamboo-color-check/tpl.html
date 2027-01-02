@@ -1,0 +1,64 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Bird &amp; Bamboo color check</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--n:#1b4582;--t:#22304d;--l:#dfe5ee;color-scheme:light}
+*{box-sizing:border-box}body{margin:0;background:#fff;color:var(--t);font:400 16px/1.5 Poppins,system-ui,sans-serif}
+main{max-width:860px;margin:0 auto;padding:22px 16px 90px}
+h1{font:400 30px/1.15 Caprasimo,serif;color:var(--n);margin:0 0 8px}h2{font:400 22px/1.2 Caprasimo,serif;color:var(--n);margin:34px 0 4px}
+p{margin:0 0 10px}.tip{background:#f5f8fc;border-radius:14px;padding:14px 16px;margin:14px 0}
+.row{border-top:1px solid var(--l);padding:14px 0}.top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:8px}
+.nm{font-weight:600}.nm small{display:block;font-weight:400;font-size:13px;color:#5b6780}
+.pair{display:grid;grid-template-columns:84px minmax(0,1fr);gap:14px;align-items:center}.pair img{width:84px;height:58px;object-fit:cover;border-radius:6px;display:block}
+.pair canvas{width:100%;height:auto;aspect-ratio:1056/160;display:block}
+.btns{display:flex;gap:8px;flex:none}button{font:600 14px/1 Poppins,sans-serif;border:1.5px solid var(--n);background:#fff;color:var(--n);border-radius:10px;min-height:44px;padding:0 14px;cursor:pointer}
+button[aria-pressed=true]{background:var(--n);color:#fff}button.ok[aria-pressed=true]{background:#2c7a51;border-color:#2c7a51}button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #8db4ea;outline-offset:2px}
+.adj{background:#f5f8fc;border-radius:14px;padding:12px 14px;margin-top:12px;display:grid;gap:10px}.adj[hidden]{display:none}
+.adj label{display:grid;grid-template-columns:62px 1fr 62px;gap:10px;align-items:center;font-size:14px}.adj label span:last-child{text-align:right}input[type=range]{width:100%;height:32px;accent-color:var(--n)}
+textarea{width:100%;min-height:46px;border:1px solid #b9c5d8;border-radius:10px;padding:10px;font:400 16px/1.4 Poppins,sans-serif;color:var(--t);background:#fff}
+.ph{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.ph img{height:72px;border-radius:8px}.ph input{position:absolute;opacity:0;width:1px;height:1px}.ph .up{font-weight:600;font-size:14px;border:1.5px solid var(--n);color:var(--n);background:#fff;border-radius:10px;min-height:44px;display:inline-flex;align-items:center;padding:0 14px;cursor:pointer}
+.bar{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--l);padding:10px 16px calc(10px + env(safe-area-inset-bottom));font-weight:600;font-size:15px;display:flex;justify-content:center;gap:18px;flex-wrap:wrap}
+.old{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px;margin-top:12px}.old img{width:100%;display:block}.old figcaption{font-size:13px}.old figure{margin:0}summary{font-weight:600;color:var(--n);min-height:44px;display:flex;align-items:center;cursor:pointer}
+@media(max-width:560px){.top{flex-wrap:wrap}.pair{grid-template-columns:70px minmax(0,1fr);gap:10px}.pair img{width:70px;height:50px}}
+</style></head><body><main>
+<h1>Bird &amp; Bamboo color check</h1>
+<p>In the same order as their Painted Wood Samples photo. Left is their sample. Right is our new rack.</p>
+<div class="tip"><b>Before you start:</b> stand by a window in daylight, turn your screen up, and turn off Night Shift and True Tone. Compare to the sample in your hand, not the little picture. Their photo came out lighter than real life.</div>
+<p>If it’s right, tap <b>Right</b>. If it’s off, tap <b>Off</b>, then slide until it matches or add a photo of your sample. It saves by itself.</p>
+<div id="list"></div>
+<h2>The old version</h2><details><summary>Show the racks as they look in the app today</summary><div class="old" id="old"></div></details>
+</main><div class="bar" aria-live="polite"><span id="cnt"></span><span id="st"></span></div>
+<script>
+const ROWS=/*ROWS*/,OLD=/*OLD*/,sl=n=>n.toLowerCase().replace(/[^a-z]+/g,'-').replace(/^-|-$/g,'');
+const all=ROWS.flatMap(r=>r[1]),ST={},UI={};let db=null,as=null,MAP=null;
+const lum=t=>t[0]*.299+t[1]*.587+t[2]*.114,cl=(v,a,b)=>v<a?a:v>b?b:v;
+function hx(h){return[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)/255)}
+function adj(h,s){let t=hx(h);if(!s)return t;const L=lum(t);t=t.map(v=>L+(v-L)*(1+(s.c||0)/60));const w=(s.w||0)/300;t=[t[0]+w,t[1]+w*.15,t[2]-w];const d=(s.l||0)/130;t=t.map(v=>d>=0?v+(1-v)*d:v*(1+d));return t.map(v=>cl(v,0,1))}
+const toHex=t=>'#'+t.map(v=>Math.round(v*255).toString(16).padStart(2,'0')).join('');
+function paint(cv,t,kind){const x=cv.getContext('2d'),W=1056,H=160,o=x.createImageData(W,H),m=MAP,L=lum(t),n=W*H;
+ const lo=L>.75?.46:L>.35?.85:.95,up=(L>.75?.35:L>.35?.8:1.1)*(kind==='metal'?1.5:1),gr=kind==='wood'?.11:L>.5?.006:.016,ex=L>.55?t.map(v=>.75+1.5*(1-v)):[1,1,1],hg=L>.35?.55:.3,tn=[-.28,.02,.1];
+ for(let i=0,p=0;i<n;i++,p+=4){const r=m[p]/100;let s=r<1?1-(1-r)*lo:1+(r-1)*up;s*=1+(m[p+1]-128)/34*gr;if(kind==='metal')s*=1+(((i*7919)%101)/101-.5)*.05;
+  const c=cl(s,.02,1),h=cl(s-1,0,1),e=L<.35?cl(r-1.05,0,.5)*.35:0;
+  for(let k=0;k<3;k++){let v=t[k]*(ex[k]===1?c:Math.pow(c,ex[k]));if(L>.75)v*=1-(1-c)*tn[k];v+=(1-v)*h*hg;if(e)v+=e*(1-v);o.data[p+k]=cl(v,0,1)*255}o.data[p+3]=m[p+2]}
+ x.putImageData(o,0,0)}
+const draw=k=>{const u=UI[k];if(MAP&&u.vis)paint(u.cv,adj(u.r[1],(ST[k]||{}).s),u.r[2])};
+function el(t,c,x){const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+let tm={};function save(k){const d={...ST[k],name:UI[k].r[0],from:UI[k].r[1],hex:toHex(adj(UI[k].r[1],ST[k].s)),at:new Date().toISOString()};count();if(!db){msg('Not saving yet. Give it a second.');return}clearTimeout(tm[k]);msg('Saving…');tm[k]=setTimeout(()=>db.doc('colors/'+k).set(d).then(()=>msg('Saved')).catch(()=>msg('That didn’t save. Tap it again.')),350)}
+const msg=s=>document.getElementById('st').textContent=s;
+function count(){const a=Object.values(ST),ok=a.filter(x=>x.v==='right').length,off=a.filter(x=>x.v==='off').length;document.getElementById('cnt').textContent=`${ok} right, ${off} off, ${all.length-ok-off} to go`}
+function show(k){const u=UI[k],s=ST[k]||{};u.ok.setAttribute('aria-pressed',s.v==='right');u.no.setAttribute('aria-pressed',s.v==='off');u.ad.hidden=s.v!=='off';for(const q of'lwc')if(document.activeElement!==u[q])u[q].value=(s.s||{})[q]||0;if(document.activeElement!==u.nt)u.nt.value=s.note||'';u.pi.replaceChildren(...(s.photos||[]).map(i=>{const g=el('img');g.src='/_blob/'+encodeURIComponent(i);g.alt='Your photo of '+u.r[0];return g}));draw(k)}
+const L=document.getElementById('list');let io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const k=e.target.dataset.k;if(!UI[k].vis){UI[k].vis=1;draw(k)}}}),{rootMargin:'600px'});
+for(const[t,R]of ROWS){L.append(el('h2','',t));for(const r of R){const k=sl(r[0]),d=el('div','row');d.dataset.k=k;const top=el('div','top'),nm=el('div','nm',r[0]);if(r[3])nm.append(el('small','','Not in our app yet'));
+ const b=el('div','btns'),ok=el('button','ok','Right'),no=el('button','','Off');b.append(ok,no);top.append(nm,b);
+ const pr=el('div','pair'),im=el('img');im.src='s/'+k+'.webp';im.alt='Their '+r[0]+' sample';im.loading='lazy';const cv=el('canvas');cv.width=1056;cv.height=160;cv.setAttribute('role','img');cv.setAttribute('aria-label','Our '+r[0]+' rack');pr.append(im,cv);
+ const ad=el('div','adj');const mk=(a,z)=>{const l=el('label'),i=el('input');i.type='range';i.min=-60;i.max=60;i.value=0;i.setAttribute('aria-label',r[0]+': '+a+' to '+z);l.append(el('span','',a),i,el('span','',z));ad.append(l);return i};
+ const l=mk('Darker','Lighter'),w=mk('Cooler','Warmer'),c=mk('Duller','Brighter');const nt=el('textarea');nt.placeholder='Anything to add?';nt.setAttribute('aria-label','Note about '+r[0]);ad.append(nt);
+ const ph=el('div','ph'),up=el('label','up','Add a photo of your sample'),fi=el('input');fi.type='file';fi.accept='image/*';up.append(fi);const pi=el('div','ph');const rs=el('button','','Start over');ph.append(up,rs);ad.append(ph,pi);
+ d.append(top,pr,ad);L.append(d);UI[k]={r,cv,ok,no,ad,l,w,c,nt,pi};io.observe(d);
+ const S=()=>ST[k]||(ST[k]={});ok.onclick=()=>{S().v=S().v==='right'?'':'right';show(k);save(k)};no.onclick=()=>{S().v=S().v==='off'?'':'off';show(k);save(k)};
+ for(const[q,i]of[['l',l],['w',w],['c',c]]){i.oninput=()=>{S().s={...(S().s||{}),[q]:+i.value};draw(k)};i.onchange=()=>save(k)}
+ nt.onchange=()=>{S().note=nt.value;save(k)};rs.onclick=()=>{S().s={};show(k);save(k)};
+ fi.onchange=async()=>{const f=fi.files[0];if(!f)return;if(!as){msg('Photos can’t be added right now. Send it in the chat.');return}msg('Adding your photo…');try{const bm=await createImageBitmap(f),z=Math.min(1,1600/Math.max(bm.width,bm.height)),q=el('canvas');q.width=bm.width*z;q.height=bm.height*z;q.getContext('2d').drawImage(bm,0,0,q.width,q.height);const bl=await new Promise(y=>q.toBlob(y,'image/jpeg',.92));const a=await as.upload(bl);S().photos=[...(S().photos||[]),a.id];show(k);save(k)}catch(e){msg('That photo didn’t go through. Send it in the chat.')}fi.value=''};show(k)}}
+const O=document.getElementById('old');for(const n of OLD){const f=el('figure'),i=el('img');i.loading='lazy';i.src='o/'+sl(n)+'.webp';i.alt='';f.append(i,el('figcaption','',n));O.append(f)}
+const mi=new Image();mi.onload=()=>{const c=el('canvas');c.width=1056;c.height=160;const x=c.getContext('2d');x.drawImage(mi,0,0);MAP=x.getImageData(0,0,1056,160).data;Object.keys(UI).forEach(draw)};mi.src='map.png';count();
+if(window.claude&&claude.use){claude.use('assets').then(a=>as=a);claude.use('db').then(async d=>{if(!d){msg('Saving is off in this view');return}const s=await d.collection('colors').get();s.docs.forEach(x=>{if(UI[x.id]&&!ST[x.id])ST[x.id]=JSON.parse(JSON.stringify(x.data()))});db=d;Object.keys(ST).forEach(show);count();msg('')}).catch(()=>msg('Couldn’t load your answers. Reload the page.'))}
+</script></body></html>

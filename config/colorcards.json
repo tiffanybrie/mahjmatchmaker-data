@@ -3765,6 +3765,87 @@
    "straight_racks": {
     "w": 408
    }
+  },
+  "miss-darling-lilac": {
+   "name": "Miss Darling Lilac",
+   "col": "#5a4a8a",
+   "brand": "Miss Mahjong",
+   "sub": "Lilac backs with white cross-stitch",
+   "backs": [
+    [
+     "LILAC",
+     "#c5a8d5",
+     "back",
+     "assets/colorcards/miss-darling-lilac/back.jpg"
+    ],
+    [
+     "CORNFLOWER BLUE",
+     "#4f74cf",
+     "middle layer"
+    ],
+    [
+     "WHITE",
+     "#fbfbfc",
+     "face layer"
+    ]
+   ],
+   "faces": [
+    [
+     "HOT PINK",
+     "#d160ae"
+    ],
+    [
+     "BALLET PINK",
+     "#f0b3aa"
+    ],
+    [
+     "BLUE",
+     "#5b78c8"
+    ],
+    [
+     "LIME",
+     "#b9c45f"
+    ],
+    [
+     "GARDEN GREEN",
+     "#55703a"
+    ]
+   ],
+   "racks": [
+    "Miss Mahjong Iridescent Opal Scalloped",
+    "Miss Mahjong Cornflower Blue Scalloped",
+    "Miss Mahjong Peony Scalloped",
+    "Miss Mahjong Chartreuse Scalloped"
+   ],
+   "rack_imgs": {
+    "Miss Mahjong Cornflower Blue Scalloped": "assets/racks/card/miss-mahjong-cornflower-blue-scalloped.png",
+    "Miss Mahjong Iridescent Opal Scalloped": "assets/racks/card/miss-mahjong-scalloped-iridescent-opal.png",
+    "Miss Mahjong Peony Scalloped": "assets/racks/card/miss-mahjong-peony-scalloped.png",
+    "Miss Mahjong Chartreuse Scalloped": "assets/racks/card/miss-mahjong-chartreuse-scalloped.png"
+   },
+   "tile": "assets/tiles/album/miss-darling-lilac-inset.jpg",
+   "tag": [
+    "Bows, blue and white plates, roses on bamboo",
+    "lilac backs, white cross-stitch"
+   ],
+   "mats": [
+    "Lila",
+    "Lavender Garden Party",
+    "Violet Vines Wisteria"
+   ],
+   "mat_imgs": {
+    "Lila": "assets/albums/miss-darling-lilac/mats/amanda-toppe-lila.jpg",
+    "Lavender Garden Party": "assets/albums/miss-darling-lilac/mats/miss-mahjong-lavender-garden-party.jpg",
+    "Violet Vines Wisteria": "assets/albums/miss-darling-lilac/mats/middle-main-mahjong-violet-vines-wisteria.jpg"
+   },
+   "shop": "Shop Miss Darling Lilac · Miss Mahjong",
+   "shop_m": "Shop Miss Darling Lilac · Miss Mahjong",
+   "title_min": 40,
+   "draft": "Jan 1 2027 (Main): colours sampled from Miss Mahjong's own listing photos.",
+   "tile_pile": "assets/tiles/album/miss-darling-lilac.jpg",
+   "straight_racks": {
+    "w": 408
+   }
   }
  },
  "_note_oct19_catchup": "Oct 19 catch-up: shangri-la, lilac-soiree, preppy-soiree, spring-love, sunday-tile-set got mat_imgs/rack_imgs and were rendered with the existing style. They use 'tag' (factual). When Tiffany approves the Papaya profile_line style, add profile_line to each set and re-run build.py <key>; nothing else changes."

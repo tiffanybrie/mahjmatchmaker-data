@@ -1,0 +1,1492 @@
+{
+ "_about": "Album record (Album Playbook). Started Fri Jan 1 2027 by Main.",
+ "set": "miss-darling-lilac",
+ "name": "Miss Darling Lilac",
+ "brand": "Miss Mahjong",
+ "fym_slug": "miss-mahjong-miss-darling-lilac",
+ "status": "round 1 with her",
+ "product": {
+  "url": "https://missmahjong.com/products/miss-darling-mahjong-tile-set-lilac",
+  "read": "2027-01-01"
+ },
+ "tile_photo": {
+  "file": "assets/tiles/album/miss-darling-lilac.jpg",
+  "inset": "assets/tiles/album/miss-darling-lilac-inset.jpg",
+  "pile_shot": false,
+  "source": "15 faces over tile backs, cut from Miss Mahjong's own listing photos",
+  "approved_words": "House style set Jan 1 2027 for Cameo Blue: 'Lilac gets the same'",
+  "approved_at": "2027-01-01T19:56:00-05:00"
+ },
+ "racks_draft": [
+  "Miss Mahjong Iridescent Opal Scalloped",
+  "Miss Mahjong Cornflower Blue Scalloped",
+  "Miss Mahjong Peony Scalloped",
+  "Miss Mahjong Chartreuse Scalloped"
+ ],
+ "racks_note": "House style: four straight Miss Mahjong racks.",
+ "spec": "scripts/albumcard/specs/miss-darling-lilac_jan01.json",
+ "leftout": {
+  "file": "scripts/albumcard/specs/miss-darling-lilac_leftout.json",
+  "key": "miss-darling-lilac"
+ },
+ "holiday": {
+  "considered": "2027-01-01",
+  "note": "Tiffany Dec 28 2026: no holiday mats on new albums until October 2027."
+ },
+ "pool": {
+  "new_candidates": [
+   {
+    "name": "Dot Couture MPress Art • Design • Craft Artist Mahjong Mat",
+    "brand": "Let's Be Besties",
+    "img": "assets/albums/catalog-new/lets-be-besties--dot-couture-mpress-art-design-craft-artist-mahjong-mat.jpg",
+    "colours": {
+     "teal": 63.4,
+     "blue": 18.6,
+     "green": 12.5,
+     "purple": 2.3,
+     "pink": 1.7,
+     "neutral": 1.5
+    },
+    "holiday_guess": false,
+    "source": "Partner store · Let's Be Besties",
+    "link": "https://letsbebesties.com/products/dot-couture-mpress-art-design-craft-artist-mahjong-mat",
+    "product_url": "https://letsbebesties.com/products/dot-couture-mpress-art-design-craft-artist-mahjong-mat",
+    "lowres": false
+   },
+   {
+    "name": "Navy Gatsby Glow Mahjong Mat",
+    "brand": "Let's Be Besties",
+    "img": "assets/albums/catalog-new/lets-be-besties--navy-gatsby-glow-mahjong-mat.jpg",
+    "colours": {
+     "blue": 63.1,
+     "yellow": 13.2,
+     "brown": 10.5,
+     "purple": 6.9,
+     "neutral": 3.4,
+     "dark": 1.4,
+     "earthy": 1.4,
+     "red": 0.2
+    },
+    "holiday_guess": false,
+    "source": "Partner store · Let's Be Besties",
+    "link": "https://letsbebesties.com/products/navy-gatsby-glow-mahjong-mat",
+    "product_url": "https://letsbebesties.com/products/navy-gatsby-glow-mahjong-mat",
+    "lowres": false
+   },
+   {
+    "name": "Year of the Goat Wanda Viola Artist Mahjong Mat",
+    "brand": "Let's Be Besties",
+    "img": "assets/albums/catalog-new/lets-be-besties--year-of-the-goat-wanda-viola-artist-mahjong-mat.jpg",
+    "colours": {
+     "blue": 25.0,
+     "green": 17.5,
+     "orange": 15.2,
+     "brown": 14.1,
+     "pink": 14.0,
+     "neutral": 7.4,
+     "earthy": 4.5,
+     "yellow": 0.9,
+     "red": 0.5,
+     "teal": 0.4,
+     "purple": 0.3,
+     "dark": 0.2
+    },
+    "holiday_guess": false,
+    "source": "Partner store · Let's Be Besties",
+    "link": "https://letsbebesties.com/products/year-of-the-goat-wanda-viola-artist-mahjong-mat",
+    "product_url": "https://letsbebesties.com/products/year-of-the-goat-wanda-viola-artist-mahjong-mat",
+    "lowres": false
+   },
+   {
+    "name": "Kaleidoscope Lillian Claire Designs Artist Mahjong Mat",
+    "brand": "Let's Be Besties",
+    "img": "assets/albums/catalog-new/lets-be-besties--kaleidoscope-lillian-claire-designs-artist-mahjong-mat.jpg",
+    "colours": {
+     "blue": 57.3,
+     "yellow": 23.3,
+     "green": 7.6,
+     "earthy": 7.2,
+     "neutral": 2.4,
+     "orange": 1.5,
+     "teal": 0.7
+    },
+    "holiday_guess": false,
+    "source": "Partner store · Let's Be Besties",
+    "link": "https://letsbebesties.com/products/kaleidoscope-lillian-claire-designs-artist-mahjong-mat",
+    "product_url": "https://letsbebesties.com/products/kaleidoscope-lillian-claire-designs-artist-mahjong-mat",
+    "lowres": false
+   },
+   {
+    "name": "Prism Petals with Simple Middle Mahjong Mat",
+    "brand": "Let's Be Besties",
+    "img": "assets/albums/catalog-new/lets-be-besties--prism-petals-with-simple-middle-mahjong-mat.jpg",
+    "colours": {
+     "blue": 59.4,
+     "purple": 20.7,
+     "pink": 13.6,
+     "teal": 5.9,
+     "green": 0.5
+    },
+    "holiday_guess": false,
+    "source": "Partner store · Let's Be Besties",
+    "link": "https://letsbebesties.com/products/prism-petals-with-simple-middle-mahjong-mat",
+    "product_url": "https://letsbebesties.com/products/prism-petals-with-simple-middle-mahjong-mat",
+    "lowres": false
+   },
+   {
+    "name": "Ripple Effect MPress Art • Design • Craft Artist Mahjong Mat",
+    "brand": "Let's Be Besties",
+    "img": "assets/albums/catalog-new/lets-be-besties--ripple-effect-mpress-art-design-craft-artist-mahjong-mat.jpg",
+    "colours": {
+     "blue": 82.5,
+     "dark": 8.5,
+     "teal": 6.5,
+     "green": 1.5,
+     "neutral": 0.8,
+     "purple": 0.2,
+     "pink": 0.0
+    },
+    "holiday_guess": false,
+    "source": "Partner store · Let's Be Besties",
+    "link": "https://letsbebesties.com/products/ripple-effect-mpress-art-design-craft-artist-mahjong-mat",
+    "product_url": "https://letsbebesties.com/products/ripple-effect-mpress-art-design-craft-artist-mahjong-mat",
+    "lowres": false
+   },
+   {
+    "name": "The Big Easy Lillian Claire Designs Artist Mahjong Mat",
+    "brand": "Let's Be Besties",
+    "img": "assets/albums/catalog-new/lets-be-besties--the-big-easy-lillian-claire-designs-artist-mahjong-mat.jpg",
+    "colours": {
+     "neutral": 27.4,
+     "pink": 19.4,
+     "green": 15.7,
+     "blue": 12.2,
+     "brown": 6.4,
+     "orange": 6.1,
+     "purple": 5.0,
+     "earthy": 2.9,
+     "red": 2.0,
+     "teal": 1.4,
+     "yellow": 1.4,
+     "dark": 0.1
+    },
+    "holiday_guess": false,
+    "source": "Partner store · Let's Be Besties",
+    "link": "https://letsbebesties.com/products/the-big-easy-lillian-claire-designs-artist-mahjong-mat",
+    "product_url": "https://letsbebesties.com/products/the-big-easy-lillian-claire-designs-artist-mahjong-mat",
+    "lowres": false
+   },
+   {
+    "name": "Party of Two Lillian Claire Designs Artist Mahjong Mat",
+    "brand": "Let's Be Besties",
+    "img": "assets/albums/catalog-new/lets-be-besties--party-of-two-lillian-claire-designs-artist-mahjong-mat.jpg",
+    "colours": {
+     "pink": 50.5,
+     "orange": 18.0,
+     "red": 10.6,
+     "neutral": 8.4,
+     "yellow": 6.2,
+     "green": 2.4,
+     "brown": 2.0,
+     "blue": 1.0,
+     "earthy": 1.0,
+     "purple": 0.0
+    },
+    "holiday_guess": false,
+    "source": "Partner store · Let's Be Besties",
+    "link": "https://letsbebesties.com/products/party-of-two-lillian-claire-designs-artist-mahjong-mat",
+    "product_url": "https://letsbebesties.com/products/party-of-two-lillian-claire-designs-artist-mahjong-mat",
+    "lowres": false
+   },
+   {
+    "name": "Birthday Cake MPress Art • Design • Craft Artist Mahjong Mat",
+    "brand": "Let's Be Besties",
+    "img": "assets/albums/catalog-new/lets-be-besties--birthday-cake-mpress-art-design-craft-artist-mahjong-mat.jpg",
+    "colours": {
+     "blue": 32.9,
+     "red": 17.9,
+     "green": 14.8,
+     "yellow": 11.4,
+     "dark": 7.2,
+     "brown": 7.0,
+     "earthy": 4.8,
+     "neutral": 2.8,
+     "orange": 0.4,
+     "pink": 0.4,
+     "teal": 0.3,
+     "purple": 0.1
+    },
+    "holiday_guess": false,
+    "source": "Partner store · Let's Be Besties",
+    "link": "https://letsbebesties.com/products/birthday-cake-mpress-art-design-craft-artist-mahjong-mat",
+    "product_url": "https://letsbebesties.com/products/birthday-cake-mpress-art-design-craft-artist-mahjong-mat",
+    "lowres": false
+   },
+   {
+    "name": "Eiffel Tower La Vie Wanda Viola Artist Mahjong Mat",
+    "brand": "Let's Be Besties",
+    "img": "assets/albums/catalog-new/lets-be-besties--eiffel-tower-la-vie-wanda-viola-artist-mahjong-mat.jpg",
+    "colours": {
+     "blue": 37.8,
+     "teal": 19.9,
+     "green": 7.5,
+     "pink": 7.4,
+     "yellow": 6.1,
+     "purple": 5.8,
+     "orange": 5.4,
+     "red": 3.2,
+     "brown": 2.6,
+     "neutral": 2.1,
+     "dark": 1.2,
+     "earthy": 1.1
+    },
+    "holiday_guess": false,
+    "source": "Partner store · Let's Be Besties",
+    "link": "https://letsbebesties.com/products/eiffel-tower-la-vie-wanda-viola-artist-mahjong-mat",
+    "product_url": "https://letsbebesties.com/products/eiffel-tower-la-vie-wanda-viola-artist-mahjong-mat",
+    "lowres": false
+   },
+   {
+    "name": "Mardi Gras Wanda Viola Artist Mahjong Mat",
+    "brand": "Let's Be Besties",
+    "img": "assets/albums/catalog-new/lets-be-besties--mardi-gras-wanda-viola-artist-mahjong-mat.jpg",
+    "colours": {
+     "blue": 39.1,
+     "yellow": 18.0,
+     "green": 12.2,
+     "neutral": 10.2,
+     "brown": 8.2,
+     "dark": 5.8,
+     "purple": 4.9,
+     "earthy": 1.0,
+     "orange": 0.5,
+     "pink": 0.2,
+     "teal": 0.1,
+     "red": 0.0
+    },
+    "holiday_guess": false,
+    "source": "Partner store · Let's Be Besties",
+    "link": "https://letsbebesties.com/products/mardi-gras-wanda-viola-artist-mahjong-mat",
+    "product_url": "https://letsbebesties.com/products/mardi-gras-wanda-viola-artist-mahjong-mat",
+    "lowres": false
+   },
+   {
+    "name": "Red, White & Rolled MPress Art • Design • Craft Artist Mahjong Mat",
+    "brand": "Let's Be Besties",
+    "img": "assets/albums/catalog-new/lets-be-besties--red-white-and-rolled-mpress-art-design-craft-artist-mahjong-mat.jpg",
+    "colours": {
+     "blue": 40.6,
+     "red": 23.5,
+     "neutral": 19.5,
+     "brown": 6.6,
+     "dark": 5.9,
+     "purple": 1.6,
+     "earthy": 1.1,
+     "orange": 0.5,
+     "pink": 0.5,
+     "yellow": 0.1,
+     "green": 0.0
+    },
+    "holiday_guess": false,
+    "source": "Partner store · Let's Be Besties",
+    "link": "https://letsbebesties.com/products/red-white-rolled-mpress-art-design-craft-artist-mahjong-mat",
+    "product_url": "https://letsbebesties.com/products/red-white-rolled-mpress-art-design-craft-artist-mahjong-mat",
+    "lowres": false
+   },
+   {
+    "name": "Heart of Bling MPress Art • Design • Craft Artist Mahjong Mat",
+    "brand": "Let's Be Besties",
+    "img": "assets/albums/catalog-new/lets-be-besties--heart-of-bling-mpress-art-design-craft-artist-mahjong-mat.jpg",
+    "colours": {
+     "red": 47.9,
+     "brown": 24.9,
+     "pink": 9.6,
+     "neutral": 5.3,
+     "purple": 4.7,
+     "orange": 3.4,
+     "dark": 2.2,
+     "earthy": 1.0,
+     "blue": 0.9,
+     "green": 0.1,
+     "yellow": 0.1
+    },
+    "holiday_guess": false,
+    "source": "Partner store · Let's Be Besties",
+    "link": "https://letsbebesties.com/products/heart-of-bling-mpress-art-design-craft-artist-mahjong-mat",
+    "product_url": "https://letsbebesties.com/products/heart-of-bling-mpress-art-design-craft-artist-mahjong-mat",
+    "lowres": false
+   },
+   {
+    "name": "Sunshine in Full Bloom MPress Art • Design • Craft Artist Mahjong Mat",
+    "brand": "Let's Be Besties",
+    "img": "assets/albums/catalog-new/lets-be-besties--sunshine-in-full-bloom-mpress-art-design-craft-artist-mahjong-mat.jpg",
+    "colours": {
+     "yellow": 37.9,
+     "blue": 18.8,
+     "orange": 18.6,
+     "brown": 14.1,
+     "dark": 3.6,
+     "green": 2.5,
+     "pink": 1.7,
+     "earthy": 1.0,
+     "teal": 1.0,
+     "neutral": 0.8
+    },
+    "holiday_guess": false,
+    "source": "Partner store · Let's Be Besties",
+    "link": "https://letsbebesties.com/products/sunshine-in-full-bloom-mpress-art-design-craft-artist-mahjong-mat",
+    "product_url": "https://letsbebesties.com/products/sunshine-in-full-bloom-mpress-art-design-craft-artist-mahjong-mat",
+    "lowres": false
+   },
+   {
+    "name": "Tulip Temptation MPress Art • Design • Craft Artist Mahjong Mat",
+    "brand": "Let's Be Besties",
+    "img": "assets/albums/catalog-new/lets-be-besties--tulip-temptation-mpress-art-design-craft-artist-mahjong-mat.jpg",
+    "colours": {
+     "purple": 41.7,
+     "blue": 20.8,
+     "green": 17.1,
+     "orange": 5.2,
+     "red": 4.1,
+     "pink": 4.0,
+     "dark": 3.5,
+     "neutral": 1.7,
+     "yellow": 0.7,
+     "brown": 0.6,
+     "earthy": 0.5,
+     "teal": 0.1
+    },
+    "holiday_guess": false,
+    "source": "Partner store · Let's Be Besties",
+    "link": "https://letsbebesties.com/products/tulip-temptation-mpress-art-design-craft-artist-mahjong-mat",
+    "product_url": "https://letsbebesties.com/products/tulip-temptation-mpress-art-design-craft-artist-mahjong-mat",
+    "lowres": false
+   },
+   {
+    "name": "Painted Plumes Mahjong Mat",
+    "brand": "Let's Be Besties",
+    "img": "assets/albums/catalog-new/lets-be-besties--painted-plumes-mahjong-mat.jpg",
+    "colours": {
+     "pink": 22.7,
+     "blue": 15.9,
+     "purple": 12.8,
+     "orange": 11.7,
+     "green": 9.6,
+     "red": 7.8,
+     "earthy": 5.1,
+     "yellow": 4.9,
+     "neutral": 3.7,
+     "dark": 2.6,
+     "brown": 1.9,
+     "teal": 1.3
+    },
+    "holiday_guess": false,
+    "source": "Partner store · Let's Be Besties",
+    "link": "https://letsbebesties.com/products/painted-plumes-mahjong-mat",
+    "product_url": "https://letsbebesties.com/products/painted-plumes-mahjong-mat",
+    "lowres": false
+   },
+   {
+    "name": "Joyful Dragon Wanda Viola Artist Mahjong Mat",
+    "brand": "Let's Be Besties",
+    "img": "assets/albums/catalog-new/lets-be-besties--joyful-dragon-wanda-viola-artist-mahjong-mat.jpg",
+    "colours": {
+     "green": 36.9,
+     "blue": 14.3,
+     "pink": 13.4,
+     "neutral": 6.8,
+     "teal": 6.8,
+     "dark": 6.6,
+     "brown": 6.4,
+     "orange": 2.7,
+     "yellow": 2.2,
+     "red": 2.0,
+     "earthy": 1.8,
+     "purple": 0.1
+    },
+    "holiday_guess": false,
+    "source": "Partner store · Let's Be Besties",
+    "link": "https://letsbebesties.com/products/joyful-dragon-wanda-viola-artist-mahjong-mat",
+    "product_url": "https://letsbebesties.com/products/joyful-dragon-wanda-viola-artist-mahjong-mat",
+    "lowres": false
+   },
+   {
+    "name": "Wandering Egypt (Limited Edition) Wanda Viola Artist Mahjong Mat",
+    "brand": "Let's Be Besties",
+    "img": "assets/albums/catalog-new/lets-be-besties--wandering-egypt-limited-edition-wanda-viola-artist-mahjong-mat.jpg",
+    "colours": {
+     "pink": 34.6,
+     "green": 16.9,
+     "blue": 8.2,
+     "brown": 7.7,
+     "purple": 7.7,
+     "orange": 6.4,
+     "earthy": 4.4,
+     "neutral": 3.9,
+     "dark": 3.6,
+     "yellow": 3.0,
+     "red": 2.3,
+     "teal": 1.3
+    },
+    "holiday_guess": false,
+    "source": "Partner store · Let's Be Besties",
+    "link": "https://letsbebesties.com/products/wandering-egypt-limited-edition-wanda-viola-artist-mahjong-mat",
+    "product_url": "https://letsbebesties.com/products/wandering-egypt-limited-edition-wanda-viola-artist-mahjong-mat",
+    "lowres": false
+   },
+   {
+    "name": "Nordic Feathered Paper with Instructions Mahjong Mat",
+    "brand": "Let's Be Besties",
+    "img": "assets/albums/catalog-new/lets-be-besties--nordic-feathered-paper-with-instructions-mahjong-mat.jpg",
+    "colours": {
+     "neutral": 81.8,
+     "blue": 16.3,
+     "dark": 1.8,
+     "green": 0.0,
+     "teal": 0.0,
+     "yellow": 0.0
+    },
+    "holiday_guess": false,
+    "source": "Partner store · Let's Be Besties",
+    "link": "https://letsbebesties.com/products/nordic-feathered-paper-with-instructions-mahjong-mat",
+    "product_url": "https://letsbebesties.com/products/nordic-feathered-paper-with-instructions-mahjong-mat",
+    "lowres": false
+   },
+   {
+    "name": "Fall Flowers Mahjong Mat",
+    "brand": "Let's Be Besties",
+    "img": "assets/albums/catalog-new/lets-be-besties--fall-flowers-mahjong-mat.jpg",
+    "colours": {
+     "brown": 45.2,
+     "orange": 27.6,
+     "yellow": 13.0,
+     "neutral": 4.8,
+     "red": 3.4,
+     "pink": 3.1,
+     "dark": 2.0,
+     "earthy": 0.8
+    },
+    "holiday_guess": false,
+    "source": "Partner store · Let's Be Besties",
+    "link": "https://letsbebesties.com/products/fall-flowers-mahjong-mat",
+    "product_url": "https://letsbebesties.com/products/fall-flowers-mahjong-mat",
+    "lowres": false
+   },
+   {
+    "name": "Tobacco Leaves with Spanish Instructions Mahjong Mat",
+    "brand": "Let's Be Besties",
+    "img": "assets/albums/catalog-new/lets-be-besties--tobacco-leaves-with-spanish-instructions-mahjong-mat.jpg",
+    "colours": {
+     "blue": 47.6,
+     "pink": 15.6,
+     "green": 15.1,
+     "neutral": 7.1,
+     "purple": 6.1,
+     "red": 2.1,
+     "dark": 1.7,
+     "teal": 1.5,
+     "brown": 1.4,
+     "earthy": 1.0,
+     "orange": 0.6,
+     "yellow": 0.3
+    },
+    "holiday_guess": false,
+    "source": "Partner store · Let's Be Besties",
+    "link": "https://letsbebesties.com/products/tobacco-leaves-with-spanish-directions-neoprene-mahjong-mat",
+    "product_url": "https://letsbebesties.com/products/tobacco-leaves-with-spanish-directions-neoprene-mahjong-mat",
+    "lowres": false
+   },
+   {
+    "name": "Day of the Dead with Spanish Instructions Mahjong Mat",
+    "brand": "Let's Be Besties",
+    "img": "assets/albums/catalog-new/lets-be-besties--day-of-the-dead-with-spanish-instructions-mahjong-mat.jpg",
+    "colours": {
+     "dark": 34.2,
+     "brown": 17.2,
+     "purple": 15.0,
+     "neutral": 7.1,
+     "green": 6.4,
+     "blue": 6.3,
+     "teal": 4.0,
+     "pink": 3.1,
+     "red": 2.4,
+     "yellow": 1.8,
+     "orange": 1.7,
+     "earthy": 0.9
+    },
+    "holiday_guess": false,
+    "source": "Partner store · Let's Be Besties",
+    "link": "https://letsbebesties.com/products/day-of-the-dead-with-spanish-instructions-mahjong-mat",
+    "product_url": "https://letsbebesties.com/products/day-of-the-dead-with-spanish-instructions-mahjong-mat",
+    "lowres": false
+   },
+   {
+    "name": "Fall Pop Garden with Instructions Mahjong Mat",
+    "brand": "Let's Be Besties",
+    "img": "assets/albums/catalog-new/lets-be-besties--fall-pop-garden-with-instructions-mahjong-mat.jpg",
+    "colours": {
+     "orange": 40.9,
+     "pink": 14.7,
+     "brown": 12.5,
+     "purple": 8.6,
+     "green": 7.9,
+     "red": 5.8,
+     "yellow": 3.7,
+     "earthy": 2.0,
+     "neutral": 1.2,
+     "blue": 1.1,
+     "dark": 0.8,
+     "teal": 0.7
+    },
+    "holiday_guess": false,
+    "source": "Partner store · Let's Be Besties",
+    "link": "https://letsbebesties.com/products/fall-pop-garden-with-instructions-mahjong-mat",
+    "product_url": "https://letsbebesties.com/products/fall-pop-garden-with-instructions-mahjong-mat",
+    "lowres": false
+   },
+   {
+    "name": "A Few of My Favorite Things Custom Mahjong Mat",
+    "brand": "Let's Be Besties",
+    "img": "assets/albums/catalog-new/lets-be-besties--a-few-of-my-favorite-things-custom-mahjong-mat.jpg",
+    "colours": {
+     "green": 43.6,
+     "blue": 30.4,
+     "brown": 4.9,
+     "teal": 4.7,
+     "neutral": 4.6,
+     "yellow": 3.0,
+     "red": 2.3,
+     "orange": 2.2,
+     "pink": 2.1,
+     "earthy": 1.8,
+     "dark": 0.4
+    },
+    "holiday_guess": false,
+    "source": "Partner store · Let's Be Besties",
+    "link": "https://letsbebesties.com/products/a-few-of-my-favorite-things-custom-mahjong-mat",
+    "product_url": "https://letsbebesties.com/products/a-few-of-my-favorite-things-custom-mahjong-mat",
+    "lowres": false
+   },
+   {
+    "name": "Safari Garden with Instructions Mahjong Mat",
+    "brand": "Let's Be Besties",
+    "img": "assets/albums/catalog-new/lets-be-besties--safari-garden-with-instructions-mahjong-mat.jpg",
+    "colours": {
+     "pink": 51.1,
+     "blue": 22.0,
+     "green": 9.7,
+     "purple": 9.6,
+     "teal": 6.7,
+     "neutral": 0.8,
+     "yellow": 0.0
+    },
+    "holiday_guess": false,
+    "source": "Partner store · Let's Be Besties",
+    "link": "https://letsbebesties.com/products/safari-garden-with-instructions-neoprene-mahjong-mat",
+    "product_url": "https://letsbebesties.com/products/safari-garden-with-instructions-neoprene-mahjong-mat",
+    "lowres": false
+   },
+   {
+    "name": "Fall Flowers with Instructions Mahjong Mat",
+    "brand": "Let's Be Besties",
+    "img": "assets/albums/catalog-new/lets-be-besties--fall-flowers-with-instructions-mahjong-mat.jpg",
+    "colours": {
+     "brown": 38.1,
+     "dark": 18.4,
+     "orange": 14.1,
+     "red": 9.9,
+     "neutral": 8.0,
+     "yellow": 6.7,
+     "pink": 3.4,
+     "earthy": 1.4,
+     "blue": 0.0,
+     "green": 0.0
+    },
+    "holiday_guess": false,
+    "source": "Partner store · Let's Be Besties",
+    "link": "https://letsbebesties.com/products/fall-flowers-with-directions-neoprene-mahjong-mat",
+    "product_url": "https://letsbebesties.com/products/fall-flowers-with-directions-neoprene-mahjong-mat",
+    "lowres": false
+   },
+   {
+    "name": "Tropical Travels Monogram Mahjong Mat",
+    "brand": "Let's Be Besties",
+    "img": "assets/albums/catalog-new/lets-be-besties--tropical-travels-monogram-mahjong-mat.jpg",
+    "colours": {
+     "green": 42.6,
+     "pink": 33.1,
+     "blue": 10.2,
+     "teal": 8.2,
+     "neutral": 1.8,
+     "brown": 1.0,
+     "earthy": 0.9,
+     "yellow": 0.9,
+     "purple": 0.8,
+     "orange": 0.4,
+     "red": 0.1
+    },
+    "holiday_guess": false,
+    "source": "Partner store · Let's Be Besties",
+    "link": "https://letsbebesties.com/products/tropical-travels-personalized-neoprene-mahjong-mat",
+    "product_url": "https://letsbebesties.com/products/tropical-travels-personalized-neoprene-mahjong-mat",
+    "lowres": false
+   },
+   {
+    "name": "Tobacco Leaves with Instructions Mahjong Mat",
+    "brand": "Let's Be Besties",
+    "img": "assets/albums/catalog-new/lets-be-besties--tobacco-leaves-with-instructions-mahjong-mat.jpg",
+    "colours": {
+     "brown": 22.4,
+     "dark": 18.4,
+     "blue": 12.3,
+     "pink": 11.5,
+     "neutral": 10.9,
+     "green": 10.4,
+     "red": 7.7,
+     "earthy": 2.1,
+     "orange": 2.0,
+     "teal": 1.2,
+     "purple": 0.8,
+     "yellow": 0.1
+    },
+    "holiday_guess": false,
+    "source": "Partner store · Let's Be Besties",
+    "link": "https://letsbebesties.com/products/tobacco-leaves-with-directions-neoprene-mahjong-mat",
+    "product_url": "https://letsbebesties.com/products/tobacco-leaves-with-directions-neoprene-mahjong-mat",
+    "lowres": false
+   },
+   {
+    "name": "Amalfi Fish with Instructions Mahjong Mat",
+    "brand": "Let's Be Besties",
+    "img": "assets/albums/catalog-new/lets-be-besties--amalfi-fish-with-instructions-mahjong-mat.jpg",
+    "colours": {
+     "blue": 56.2,
+     "yellow": 30.8,
+     "neutral": 7.3,
+     "green": 4.8,
+     "earthy": 0.5,
+     "pink": 0.3,
+     "orange": 0.0,
+     "teal": 0.0
+    },
+    "holiday_guess": false,
+    "source": "Partner store · Let's Be Besties",
+    "link": "https://letsbebesties.com/products/amalfi-fish-with-directions-neoprene-mahjong-mat",
+    "product_url": "https://letsbebesties.com/products/amalfi-fish-with-directions-neoprene-mahjong-mat",
+    "lowres": false
+   },
+   {
+    "name": "Year of the Horse OHBoN Studios Artist Mahjong Mat",
+    "brand": "Let's Be Besties",
+    "img": "assets/albums/catalog-new/lets-be-besties--year-of-the-horse-ohbon-studios-artist-mahjong-mat.jpg",
+    "colours": {
+     "brown": 31.4,
+     "pink": 21.5,
+     "neutral": 18.8,
+     "earthy": 11.0,
+     "red": 10.3,
+     "blue": 4.2,
+     "purple": 1.4,
+     "green": 1.2,
+     "dark": 0.2,
+     "teal": 0.0
+    },
+    "holiday_guess": false,
+    "source": "Partner store · Let's Be Besties",
+    "link": "https://letsbebesties.com/products/year-of-the-horse-ohbon-studios-artist-mahjong-mat",
+    "product_url": "https://letsbebesties.com/products/year-of-the-horse-ohbon-studios-artist-mahjong-mat",
+    "lowres": false
+   },
+   {
+    "name": "Sage Mosaic Custom Mahjong Mat",
+    "brand": "Let's Be Besties",
+    "img": "assets/albums/catalog-new/lets-be-besties--sage-mosaic-custom-mahjong-mat.jpg",
+    "colours": {
+     "blue": 51.4,
+     "neutral": 21.7,
+     "purple": 15.8,
+     "pink": 9.5,
+     "green": 1.6
+    },
+    "holiday_guess": false,
+    "source": "Partner store · Let's Be Besties",
+    "link": "https://letsbebesties.com/products/sage-mosaic-personalized-neoprene-mahjong-mat",
+    "product_url": "https://letsbebesties.com/products/sage-mosaic-personalized-neoprene-mahjong-mat",
+    "lowres": false
+   },
+   {
+    "name": "Orange Splatter Star OHBoN Studios Artist Mahjong Mat",
+    "brand": "Let's Be Besties",
+    "img": "assets/albums/catalog-new/lets-be-besties--orange-splatter-star-ohbon-studios-artist-mahjong-mat.jpg",
+    "colours": {
+     "brown": 31.5,
+     "orange": 23.3,
+     "pink": 13.6,
+     "neutral": 12.3,
+     "red": 11.0,
+     "earthy": 4.9,
+     "yellow": 1.3,
+     "blue": 0.9,
+     "dark": 0.6,
+     "green": 0.6,
+     "teal": 0.1,
+     "purple": 0.0
+    },
+    "holiday_guess": false,
+    "source": "Partner store · Let's Be Besties",
+    "link": "https://letsbebesties.com/products/orange-splatter-star-artist-collab-leatherette-mahjong-mat",
+    "product_url": "https://letsbebesties.com/products/orange-splatter-star-artist-collab-leatherette-mahjong-mat",
+    "lowres": false
+   },
+   {
+    "name": "Porcelain Garden with Instructions OHBoN Studios Artist Mahjong Mat",
+    "brand": "Let's Be Besties",
+    "img": "assets/albums/catalog-new/lets-be-besties--porcelain-garden-with-instructions-ohbon-studios-artist-mahjong-mat.jpg",
+    "colours": {
+     "neutral": 66.6,
+     "brown": 14.5,
+     "pink": 9.2,
+     "dark": 5.7,
+     "earthy": 2.7,
+     "red": 0.9,
+     "green": 0.4
+    },
+    "holiday_guess": false,
+    "source": "Partner store · Let's Be Besties",
+    "link": "https://letsbebesties.com/products/porcelain-garden-with-instructions-ohbon-studios-artist-mahjong-mat",
+    "product_url": "https://letsbebesties.com/products/porcelain-garden-with-instructions-ohbon-studios-artist-mahjong-mat",
+    "lowres": false
+   },
+   {
+    "name": "Ocean Jewel with Instructions OHBoN Studios Artist Mahjong Mat",
+    "brand": "Let's Be Besties",
+    "img": "assets/albums/catalog-new/lets-be-besties--ocean-jewel-with-instructions-ohbon-studios-artist-mahjong-mat.jpg",
+    "colours": {
+     "blue": 72.1,
+     "green": 15.0,
+     "teal": 5.4,
+     "neutral": 4.4,
+     "purple": 2.5,
+     "pink": 0.4,
+     "red": 0.3
+    },
+    "holiday_guess": false,
+    "source": "Partner store · Let's Be Besties",
+    "link": "https://letsbebesties.com/products/ocean-jewel-with-instructions-ohbon-studios-artist-mahjong-mat",
+    "product_url": "https://letsbebesties.com/products/ocean-jewel-with-instructions-ohbon-studios-artist-mahjong-mat",
+    "lowres": false
+   },
+   {
+    "name": "Pink Trellis with Instructions OHBoN Studios Artist Mahjong Mat",
+    "brand": "Let's Be Besties",
+    "img": "assets/albums/catalog-new/lets-be-besties--pink-trellis-with-instructions-ohbon-studios-artist-mahjong-mat.jpg",
+    "colours": {
+     "pink": 46.3,
+     "neutral": 21.3,
+     "green": 19.6,
+     "red": 7.3,
+     "brown": 3.9,
+     "earthy": 1.3,
+     "purple": 0.4,
+     "orange": 0.0,
+     "yellow": 0.0
+    },
+    "holiday_guess": false,
+    "source": "Partner store · Let's Be Besties",
+    "link": "https://letsbebesties.com/products/pink-trellis-with-instructions-ohbon-studios-artist-mahjong-mat",
+    "product_url": "https://letsbebesties.com/products/pink-trellis-with-instructions-ohbon-studios-artist-mahjong-mat",
+    "lowres": false
+   },
+   {
+    "name": "Monogram Custom Mahjong Mat",
+    "brand": "Let's Be Besties",
+    "img": "assets/albums/catalog-new/lets-be-besties--monogram-custom-mahjong-mat.jpg",
+    "colours": {
+     "pink": 43.9,
+     "neutral": 19.4,
+     "brown": 18.5,
+     "dark": 4.3,
+     "purple": 4.1,
+     "blue": 3.8,
+     "teal": 3.5,
+     "green": 1.6,
+     "red": 0.6,
+     "earthy": 0.2,
+     "orange": 0.0
+    },
+    "holiday_guess": false,
+    "source": "Partner store · Let's Be Besties",
+    "link": "https://letsbebesties.com/products/custom-monogram-mahjong-mat",
+    "product_url": "https://letsbebesties.com/products/custom-monogram-mahjong-mat",
+    "lowres": false
+   },
+   {
+    "name": "Year of the Horse Medallion OHBoN Studios Artist Mahjong Mat",
+    "brand": "Let's Be Besties",
+    "img": "assets/albums/catalog-new/lets-be-besties--year-of-the-horse-medallion-ohbon-studios-artist-mahjong-mat.jpg",
+    "colours": {
+     "brown": 25.9,
+     "pink": 19.9,
+     "neutral": 18.6,
+     "red": 16.8,
+     "earthy": 9.9,
+     "blue": 5.4,
+     "purple": 1.9,
+     "green": 1.1,
+     "dark": 0.5
+    },
+    "holiday_guess": false,
+    "source": "Partner store · Let's Be Besties",
+    "link": "https://letsbebesties.com/products/year-of-the-horse-medallion-ohbon-studios-artist-mahjong-mat",
+    "product_url": "https://letsbebesties.com/products/year-of-the-horse-medallion-ohbon-studios-artist-mahjong-mat",
+    "lowres": false
+   },
+   {
+    "name": "Triple Crown with Instructions OHBoN Studios Artist Mahjong Mat",
+    "brand": "Let's Be Besties",
+    "img": "assets/albums/catalog-new/lets-be-besties--triple-crown-with-instructions-ohbon-studios-artist-mahjong-mat.jpg",
+    "colours": {
+     "green": 73.5,
+     "neutral": 14.4,
+     "brown": 5.2,
+     "yellow": 3.3,
+     "orange": 1.0,
+     "blue": 0.7,
+     "earthy": 0.6,
+     "pink": 0.5,
+     "red": 0.5,
+     "dark": 0.3,
+     "purple": 0.0
+    },
+    "holiday_guess": false,
+    "source": "Partner store · Let's Be Besties",
+    "link": "https://letsbebesties.com/products/triple-crown-with-instructions-ohbon-studios-artist-mahjong-mat",
+    "product_url": "https://letsbebesties.com/products/triple-crown-with-instructions-ohbon-studios-artist-mahjong-mat",
+    "lowres": false
+   },
+   {
+    "name": "Golfing OHBoN Studios Artist Mahjong Mat",
+    "brand": "Let's Be Besties",
+    "img": "assets/albums/catalog-new/lets-be-besties--golfing-ohbon-studios-artist-mahjong-mat.jpg",
+    "colours": {
+     "green": 42.4,
+     "neutral": 23.6,
+     "dark": 17.0,
+     "brown": 13.4,
+     "yellow": 1.1,
+     "pink": 1.0,
+     "earthy": 0.5,
+     "orange": 0.5,
+     "blue": 0.3,
+     "red": 0.1,
+     "teal": 0.1
+    },
+    "holiday_guess": false,
+    "source": "Partner store · Let's Be Besties",
+    "link": "https://letsbebesties.com/products/golfing-ohbon-studios-artist-mahjong-mat",
+    "product_url": "https://letsbebesties.com/products/golfing-ohbon-studios-artist-mahjong-mat",
+    "lowres": false
+   },
+   {
+    "name": "London Calling with Instructions Mahjong Mat",
+    "brand": "Let's Be Besties",
+    "img": "assets/albums/catalog-new/lets-be-besties--london-calling-with-instructions-mahjong-mat.jpg",
+    "colours": {
+     "red": 45.5,
+     "blue": 45.0,
+     "purple": 3.9,
+     "dark": 3.6,
+     "neutral": 1.0,
+     "pink": 0.9,
+     "teal": 0.0,
+     "yellow": 0.0
+    },
+    "holiday_guess": false,
+    "source": "Partner store · Let's Be Besties",
+    "link": "https://letsbebesties.com/products/london-calling-with-instructions-neoprene-mahjong-mat",
+    "product_url": "https://letsbebesties.com/products/london-calling-with-instructions-neoprene-mahjong-mat",
+    "lowres": false
+   },
+   {
+    "name": "Tobacco Leaves Mahjong Mat",
+    "brand": "Let's Be Besties",
+    "img": "assets/albums/catalog-new/lets-be-besties--tobacco-leaves-mahjong-mat.jpg",
+    "colours": {
+     "brown": 31.2,
+     "blue": 18.9,
+     "pink": 13.2,
+     "neutral": 12.6,
+     "green": 7.9,
+     "dark": 6.9,
+     "red": 4.5,
+     "earthy": 1.3,
+     "orange": 1.1,
+     "purple": 1.1,
+     "teal": 1.1,
+     "yellow": 0.2
+    },
+    "holiday_guess": false,
+    "source": "Partner store · Let's Be Besties",
+    "link": "https://letsbebesties.com/products/tobacco-leaves-mahjong-mat",
+    "product_url": "https://letsbebesties.com/products/tobacco-leaves-mahjong-mat",
+    "lowres": false
+   },
+   {
+    "name": "College Custom Mahjong Mat",
+    "brand": "Let's Be Besties",
+    "img": "assets/albums/catalog-new/lets-be-besties--college-custom-mahjong-mat.jpg",
+    "colours": {
+     "red": 25.6,
+     "neutral": 17.7,
+     "blue": 13.9,
+     "purple": 11.4,
+     "dark": 10.5,
+     "brown": 9.1,
+     "yellow": 6.6,
+     "orange": 3.1,
+     "pink": 1.9,
+     "teal": 0.1,
+     "earthy": 0.0,
+     "green": 0.0
+    },
+    "holiday_guess": false,
+    "source": "Partner store · Let's Be Besties",
+    "link": "https://letsbebesties.com/products/custom-mahjong-mat-college-personalized",
+    "product_url": "https://letsbebesties.com/products/custom-mahjong-mat-college-personalized",
+    "lowres": false
+   },
+   {
+    "name": "Tripoley Game Mat – 31.5\" Square",
+    "brand": "Let's Be Besties",
+    "img": "assets/albums/catalog-new/lets-be-besties--tripoley-game-mat-31-5-square.jpg",
+    "colours": {
+     "green": 66.0,
+     "brown": 20.7,
+     "neutral": 5.4,
+     "dark": 4.7,
+     "pink": 1.7,
+     "red": 1.6,
+     "earthy": 0.1
+    },
+    "holiday_guess": false,
+    "source": "Partner store · Let's Be Besties",
+    "link": "https://letsbebesties.com/products/tripoley-game-mat-tabletop-31-5-inch",
+    "product_url": "https://letsbebesties.com/products/tripoley-game-mat-tabletop-31-5-inch",
+    "lowres": false
+   },
+   {
+    "name": "Custom Mahjong Mat",
+    "brand": "Let's Be Besties",
+    "img": "assets/albums/catalog-new/lets-be-besties--custom-mahjong-mat.jpg",
+    "colours": {
+     "green": 43.8,
+     "pink": 25.3,
+     "blue": 17.3,
+     "teal": 5.7,
+     "purple": 4.8,
+     "neutral": 1.3,
+     "yellow": 0.8,
+     "brown": 0.3,
+     "dark": 0.2,
+     "earthy": 0.2,
+     "orange": 0.2,
+     "red": 0.1
+    },
+    "holiday_guess": false,
+    "source": "Partner store · Let's Be Besties",
+    "link": "https://letsbebesties.com/products/custom-mahjong-mat-personalized-mahjong-mat",
+    "product_url": "https://letsbebesties.com/products/custom-mahjong-mat-personalized-mahjong-mat",
+    "lowres": false
+   },
+   {
+    "name": "Canasta Game Mat Tabletop",
+    "brand": "Let's Be Besties",
+    "img": "assets/albums/catalog-new/lets-be-besties--canasta-game-mat-tabletop.jpg",
+    "colours": {
+     "green": 47.5,
+     "brown": 33.9,
+     "dark": 10.3,
+     "red": 2.7,
+     "earthy": 1.8,
+     "neutral": 1.8,
+     "pink": 1.6,
+     "blue": 0.4,
+     "teal": 0.0,
+     "yellow": 0.0
+    },
+    "holiday_guess": false,
+    "source": "Partner store · Let's Be Besties",
+    "link": "https://letsbebesties.com/products/canasta-game-mat-tabletop-31-5-inch",
+    "product_url": "https://letsbebesties.com/products/canasta-game-mat-tabletop-31-5-inch",
+    "lowres": false
+   },
+   {
+    "name": "Canasta Suits Game Mat",
+    "brand": "Let's Be Besties",
+    "img": "assets/albums/catalog-new/lets-be-besties--canasta-suits-game-mat.jpg",
+    "colours": {
+     "green": 75.3,
+     "dark": 11.6,
+     "neutral": 5.0,
+     "red": 4.3,
+     "brown": 2.7,
+     "earthy": 1.1
+    },
+    "holiday_guess": false,
+    "source": "Partner store · Let's Be Besties",
+    "link": "https://letsbebesties.com/products/canasta-suits-game-mat-tabletop-31-5-inch",
+    "product_url": "https://letsbebesties.com/products/canasta-suits-game-mat-tabletop-31-5-inch",
+    "lowres": false
+   },
+   {
+    "name": "Champagne Toast with Instructions Mahjong Mat",
+    "brand": "Let's Be Besties",
+    "img": "assets/albums/catalog-new/lets-be-besties--champagne-toast-with-instructions-mahjong-mat.jpg",
+    "colours": {
+     "pink": 89.5,
+     "green": 4.9,
+     "neutral": 3.1,
+     "blue": 1.2,
+     "yellow": 0.4,
+     "brown": 0.3,
+     "red": 0.3,
+     "orange": 0.2,
+     "earthy": 0.1,
+     "purple": 0.0
+    },
+    "holiday_guess": false,
+    "source": "Partner store · Let's Be Besties",
+    "link": "https://letsbebesties.com/products/champagne-toast-with-instructions-mahjong-mat",
+    "product_url": "https://letsbebesties.com/products/champagne-toast-with-instructions-mahjong-mat",
+    "lowres": false
+   },
+   {
+    "name": "Floral Monogram Custom Mahjong Mat",
+    "brand": "Let's Be Besties",
+    "img": "assets/albums/catalog-new/lets-be-besties--floral-monogram-custom-mahjong-mat.jpg",
+    "colours": {
+     "blue": 54.2,
+     "neutral": 22.0,
+     "brown": 18.8,
+     "dark": 4.1,
+     "purple": 0.5,
+     "pink": 0.4,
+     "earthy": 0.1
+    },
+    "holiday_guess": false,
+    "source": "Partner store · Let's Be Besties",
+    "link": "https://letsbebesties.com/products/custom-monogram-mat-personalized-with-monogram-and-colors",
+    "product_url": "https://letsbebesties.com/products/custom-monogram-mat-personalized-with-monogram-and-colors",
+    "lowres": false
+   },
+   {
+    "name": "Pet Plays with Instructions Custom Mahjong Mat",
+    "brand": "Let's Be Besties",
+    "img": "assets/albums/catalog-new/lets-be-besties--pet-plays-with-instructions-custom-mahjong-mat.jpg",
+    "colours": {
+     "blue": 72.5,
+     "brown": 13.1,
+     "dark": 11.7,
+     "neutral": 1.9,
+     "earthy": 0.5,
+     "green": 0.3,
+     "orange": 0.0,
+     "purple": 0.0,
+     "red": 0.0
+    },
+    "holiday_guess": false,
+    "source": "Partner store · Let's Be Besties",
+    "link": "https://letsbebesties.com/products/doodle-plays-mahj-custom-with-directions-mahjong-mat",
+    "product_url": "https://letsbebesties.com/products/doodle-plays-mahj-custom-with-directions-mahjong-mat",
+    "lowres": false
+   },
+   {
+    "name": "Ocean Florals with Instructions Mahjong Mat",
+    "brand": "Let's Be Besties",
+    "img": "assets/albums/catalog-new/lets-be-besties--ocean-florals-with-instructions-mahjong-mat.jpg",
+    "colours": {
+     "blue": 55.1,
+     "teal": 16.0,
+     "green": 7.6,
+     "red": 5.4,
+     "pink": 4.0,
+     "dark": 3.6,
+     "neutral": 3.6,
+     "orange": 1.8,
+     "brown": 1.6,
+     "purple": 1.2,
+     "earthy": 0.1
+    },
+    "holiday_guess": false,
+    "source": "Partner store · Let's Be Besties",
+    "link": "https://letsbebesties.com/products/ocean-florals-with-directions-mahjong-mat",
+    "product_url": "https://letsbebesties.com/products/ocean-florals-with-directions-mahjong-mat",
+    "lowres": false
+   },
+   {
+    "name": "Pet Plays Custom Mahjong Mat",
+    "brand": "Let's Be Besties",
+    "img": "assets/albums/catalog-new/lets-be-besties--pet-plays-custom-mahjong-mat.jpg",
+    "colours": {
+     "green": 55.6,
+     "red": 12.4,
+     "orange": 10.1,
+     "brown": 9.9,
+     "neutral": 3.0,
+     "earthy": 2.8,
+     "dark": 2.4,
+     "pink": 1.8,
+     "yellow": 1.2,
+     "blue": 0.9,
+     "purple": 0.0,
+     "teal": 0.0
+    },
+    "holiday_guess": false,
+    "source": "Partner store · Let's Be Besties",
+    "link": "https://letsbebesties.com/products/doodle-plays-mahj-custom-mahjong-mat",
+    "product_url": "https://letsbebesties.com/products/doodle-plays-mahj-custom-mahjong-mat",
+    "lowres": false
+   },
+   {
+    "name": "White Couch Design x Tigre de Tartán Mahjong Mat — Artwork by Luisa Rangel de Alba",
+    "brand": "Fait à Main",
+    "img": "assets/albums/catalog-new/fait-main--white-couch-design-x-tigre-de-tart-n-mahjong-mat-artwork-by-luisa-rangel-de-alba.jpg",
+    "colours": {
+     "pink": 97.1,
+     "orange": 2.9
+    },
+    "holiday_guess": false,
+    "source": "Partner store · Fait à Main",
+    "link": "https://faitamainstudio.com/products/white-couch-design-x-tigre-de-tartan-mahjong-mat-artwork-by-luisa-rangel-de-alba",
+    "product_url": "https://faitamainstudio.com/products/white-couch-design-x-tigre-de-tartan-mahjong-mat-artwork-by-luisa-rangel-de-alba",
+    "lowres": false
+   }
+  ],
+  "pulled_at": "2027-01-01T21:39:40-05:00",
+  "pulled_by": "scripts/albumreview/pull.py",
+  "no_photo": 0,
+  "shortlist": 271,
+  "contrast_colours": [
+   "LIME",
+   "GARDEN GREEN"
+  ],
+  "size_fym": 2454,
+  "size": 52,
+  "sources": [
+   "New since the last FYM build: ShopMy (every collection, incl. her Amazon pins) + partner-store sweep"
+  ]
+ },
+ "colorcard_img": "assets/colorcards/miss-darling-lilac/00-miss-darling-lilac-mahjong-tiles-color-guide-mobile.jpg",
+ "cards_dir": "assets/cards/miss-darling-lilac",
+ "notes": [],
+ "rounds": [],
+ "owed": [
+  "her review"
+ ],
+ "faces": {
+  "dir": "assets/tiles/faces/miss-darling-lilac/clean/",
+  "source": "Cut from Miss Mahjong's own listing photos and squared up; only the white was evened out. These are the faces their photos show straight on.",
+  "groups": [
+   {
+    "title": "Jokers",
+    "items": [
+     {
+      "key": "joker-lady",
+      "label": "Lady in sunglasses"
+     },
+     {
+      "key": "joker-hat",
+      "label": "Garden hat"
+     },
+     {
+      "key": "joker-champagne",
+      "label": "Champagne tower"
+     },
+     {
+      "key": "joker-tassel",
+      "label": "Key and tassel"
+     },
+     {
+      "key": "joker-urn",
+      "label": "Topiary urn"
+     }
+    ]
+   },
+   {
+    "title": "Flowers",
+    "items": [
+     {
+      "key": "flower-hydrangea",
+      "label": "Hydrangeas"
+     },
+     {
+      "key": "flower-tulip-vase",
+      "label": "Tulips"
+     },
+     {
+      "key": "flower-roses-pink",
+      "label": "Pink roses"
+     },
+     {
+      "key": "flower-roses-blue",
+      "label": "Blue roses"
+     },
+     {
+      "key": "flower-bud-vase",
+      "label": "Bud vase"
+     }
+    ]
+   },
+   {
+    "title": "Dragons",
+    "items": [
+     {
+      "key": "dragon-red",
+      "label": "Red Dragon"
+     },
+     {
+      "key": "soap",
+      "label": "Soap"
+     }
+    ]
+   },
+   {
+    "title": "Winds",
+    "items": [
+     {
+      "key": "wind-north",
+      "label": "North"
+     },
+     {
+      "key": "wind-east",
+      "label": "East"
+     },
+     {
+      "key": "wind-west",
+      "label": "West"
+     },
+     {
+      "key": "wind-south",
+      "label": "South"
+     }
+    ]
+   },
+   {
+    "title": "Bams",
+    "items": [
+     {
+      "key": "bam-1",
+      "label": "1 Bam"
+     },
+     {
+      "key": "bam-4",
+      "label": "4 Bam"
+     },
+     {
+      "key": "bam-7",
+      "label": "7 Bam"
+     },
+     {
+      "key": "bam-9",
+      "label": "9 Bam"
+     }
+    ]
+   },
+   {
+    "title": "Craks",
+    "items": [
+     {
+      "key": "crak-1",
+      "label": "1 Crak"
+     },
+     {
+      "key": "crak-4",
+      "label": "4 Crak"
+     },
+     {
+      "key": "crak-6",
+      "label": "6 Crak"
+     },
+     {
+      "key": "crak-8",
+      "label": "8 Crak"
+     }
+    ]
+   },
+   {
+    "title": "Dots",
+    "items": [
+     {
+      "key": "dot-1",
+      "label": "1 Dot"
+     },
+     {
+      "key": "dot-3",
+      "label": "3 Dot"
+     },
+     {
+      "key": "dot-5",
+      "label": "5 Dot"
+     }
+    ]
+   }
+  ],
+  "picks": [
+   {
+    "key": "joker-lady",
+    "why": "Blue headscarf and green sunglasses: the face people will know the set by."
+   },
+   {
+    "key": "dragon-red",
+    "why": "A hot pink horse wearing a bow."
+   },
+   {
+    "key": "crak-8",
+    "why": "Bows on bows, in two pinks."
+   },
+   {
+    "key": "flower-hydrangea",
+    "why": "Blue hydrangeas in a striped pink vase."
+   },
+   {
+    "key": "bam-9",
+    "why": "Pink roses climbing the bamboo."
+   }
+  ]
+ },
+ "covers": {
+  "options": [
+   {
+    "img": "assets/covers/drafts-dec19/miss-darling-lilac-cover.jpg",
+    "label": "Half backs, half faces, see-through white box",
+    "note": "Same layout as your final Cameo Blue cover."
+   }
+  ],
+  "default": 0
+ },
+ "catalog_checked": {
+  "at": "2027-01-01T18:09:07-05:00",
+  "shopmy_new": 0,
+  "partner_new": 52,
+  "added": [
+   "Let's Be Besties · Dot Couture MPress Art • Design • Craft Artist Mahjong Mat",
+   "Let's Be Besties · Navy Gatsby Glow Mahjong Mat",
+   "Let's Be Besties · Year of the Goat Wanda Viola Artist Mahjong Mat",
+   "Let's Be Besties · Kaleidoscope Lillian Claire Designs Artist Mahjong Mat",
+   "Let's Be Besties · Prism Petals with Simple Middle Mahjong Mat",
+   "Let's Be Besties · Ripple Effect MPress Art • Design • Craft Artist Mahjong Mat",
+   "Let's Be Besties · The Big Easy Lillian Claire Designs Artist Mahjong Mat",
+   "Let's Be Besties · Party of Two Lillian Claire Designs Artist Mahjong Mat",
+   "Let's Be Besties · Birthday Cake MPress Art • Design • Craft Artist Mahjong Mat",
+   "Let's Be Besties · Eiffel Tower La Vie Wanda Viola Artist Mahjong Mat",
+   "Let's Be Besties · Mardi Gras Wanda Viola Artist Mahjong Mat",
+   "Let's Be Besties · Red, White & Rolled MPress Art • Design • Craft Artist Mahjong Mat",
+   "Let's Be Besties · Heart of Bling MPress Art • Design • Craft Artist Mahjong Mat",
+   "Let's Be Besties · Sunshine in Full Bloom MPress Art • Design • Craft Artist Mahjong Mat",
+   "Let's Be Besties · Tulip Temptation MPress Art • Design • Craft Artist Mahjong Mat",
+   "Let's Be Besties · Painted Plumes Mahjong Mat",
+   "Let's Be Besties · Joyful Dragon Wanda Viola Artist Mahjong Mat",
+   "Let's Be Besties · Wandering Egypt (Limited Edition) Wanda Viola Artist Mahjong Mat",
+   "Let's Be Besties · Nordic Feathered Paper with Instructions Mahjong Mat",
+   "Let's Be Besties · Fall Flowers Mahjong Mat",
+   "Let's Be Besties · Tobacco Leaves with Spanish Instructions Mahjong Mat",
+   "Let's Be Besties · Day of the Dead with Spanish Instructions Mahjong Mat",
+   "Let's Be Besties · Fall Pop Garden with Instructions Mahjong Mat",
+   "Let's Be Besties · A Few of My Favorite Things Custom Mahjong Mat",
+   "Let's Be Besties · Safari Garden with Instructions Mahjong Mat",
+   "Let's Be Besties · Fall Flowers with Instructions Mahjong Mat",
+   "Let's Be Besties · Tropical Travels Monogram Mahjong Mat",
+   "Let's Be Besties · Tobacco Leaves with Instructions Mahjong Mat",
+   "Let's Be Besties · Amalfi Fish with Instructions Mahjong Mat",
+   "Let's Be Besties · Year of the Horse OHBoN Studios Artist Mahjong Mat",
+   "Let's Be Besties · Sage Mosaic Custom Mahjong Mat",
+   "Let's Be Besties · Orange Splatter Star OHBoN Studios Artist Mahjong Mat",
+   "Let's Be Besties · Porcelain Garden with Instructions OHBoN Studios Artist Mahjong Mat",
+   "Let's Be Besties · Ocean Jewel with Instructions OHBoN Studios Artist Mahjong Mat",
+   "Let's Be Besties · Pink Trellis with Instructions OHBoN Studios Artist Mahjong Mat",
+   "Let's Be Besties · Monogram Custom Mahjong Mat",
+   "Let's Be Besties · Year of the Horse Medallion OHBoN Studios Artist Mahjong Mat",
+   "Let's Be Besties · Triple Crown with Instructions OHBoN Studios Artist Mahjong Mat",
+   "Let's Be Besties · Golfing OHBoN Studios Artist Mahjong Mat",
+   "Let's Be Besties · London Calling with Instructions Mahjong Mat",
+   "Let's Be Besties · Tobacco Leaves Mahjong Mat",
+   "Let's Be Besties · College Custom Mahjong Mat",
+   "Let's Be Besties · Tripoley Game Mat – 31.5\" Square",
+   "Let's Be Besties · Custom Mahjong Mat",
+   "Let's Be Besties · Canasta Game Mat Tabletop",
+   "Let's Be Besties · Canasta Suits Game Mat",
+   "Let's Be Besties · Champagne Toast with Instructions Mahjong Mat",
+   "Let's Be Besties · Floral Monogram Custom Mahjong Mat",
+   "Let's Be Besties · Pet Plays with Instructions Custom Mahjong Mat",
+   "Let's Be Besties · Ocean Florals with Instructions Mahjong Mat",
+   "Let's Be Besties · Pet Plays Custom Mahjong Mat",
+   "Fait à Main · White Couch Design x Tigre de Tartán Mahjong Mat — Artwork by Luisa Rangel de Alba"
+  ],
+  "problems": [],
+  "reports": [
+   "config/shopmy-crosscheck-jan01.json",
+   "config/partner-mat-sweep.json"
+  ],
+  "partner_swept_at": "2027-01-01T23:11:21+00:00"
+ },
+ "bysight": {
+  "done": "2027-01-01",
+  "note": "614 mats looked at next to the tile photo."
+ },
+ "fym_top_checked": "2027-01-01",
+ "discovery": {
+  "at": "2027-01-01T22:15:00-05:00",
+  "searches": [
+   {
+    "where": "pull.py, 2,506 mats, 0 without a photo",
+    "terms": "271 looked at on 10 sheets"
+   },
+   {
+    "where": "the app's own first 60 for this set",
+    "terms": "38 not in the pull looked at"
+   },
+   {
+    "where": "the Cameo Blue picks",
+    "terms": "67 looked at again with lilac backs"
+   },
+   {
+    "where": "year-round non-partner mats with lilac, pink, blue or green",
+    "terms": "238 looked at on 3 sheets"
+   },
+   {
+    "where": "52 new partner-store mats",
+    "terms": "looked at on one sheet; none added"
+   },
+   {
+    "where": "Tiles & Tablescapes (read for Cameo Blue and Lilac together, earlier Jan 1)",
+    "terms": "miss darling: Lila and Imago named for Lilac"
+   }
+  ],
+  "new_finds": [],
+  "misses_added": [],
+  "close_calls_left_out": [
+   "Pink & Blue Paisley",
+   "Chantilly",
+   "Daphne",
+   "Retro Waves Blue",
+   "Classic Lavender",
+   "Tropical Leopard",
+   "Lavender Flowers",
+   "Lobster Coastal",
+   "Crown of Lilacs",
+   "City Queen",
+   "Peony Floral Garden Lavender Purple and Ivory",
+   "Preppy Pink Garden",
+   "Allie (Purple)",
+   "Lilac + Green Squiggle",
+   "Garden Party"
+  ]
+ },
+ "review": {
+  "url": "https://claude.ai/artifact/63SXuYdeLtJDoEe2DyyUDZ",
+  "slug": "28d4ea80-99df-4cf9-83e4-5903c1900924",
+  "sent": "2027-01-01T21:58:00-05:00",
+  "round": 1,
+  "version": "1798858671-96b6"
+ }
+}
