@@ -1519,6 +1519,29 @@
   {
    "partner": true,
    "urgency": "NOW",
+   "found": "2027-01-02T13:50",
+   "date": "2027-01-02",
+   "day": "Sat 1/2",
+   "time": "Out now, Sat 1/2",
+   "brand": "Brewtifully",
+   "new": true,
+   "tag": "mat",
+   "what": "Brewtifully shows 12 new mats: Pearl the pigeon, two with church-hankie designs (one scalloped), grocery-store flowers, a retro gelatin dessert, Mardi Gras masks and Valentine hearts.",
+   "buy": "https://shop.brewtifully.com/products/round-quilted-mahjong-topper-spring-dynasty-mid-mod-more",
+   "url": "https://shop.brewtifully.com",
+   "source": "IG reel Sat 1/2 3:07am ET",
+   "source_kind": "social",
+   "source_link": "https://www.instagram.com/reel/Dhr5zh5AZAn/",
+   "new_proof": {
+    "kind": "post",
+    "link": "https://www.instagram.com/reel/Dhr5zh5AZAn/"
+   },
+   "img": "assets/launches/brewtifully-12-new-mats-teaser/ig-2027-01-02.jpg",
+   "added_by": "partner watch Sat 1/2 1:23pm"
+  },
+  {
+   "partner": true,
+   "urgency": "NOW",
    "found": "2026-12-30T09:35",
    "date": "2027-01-01",
    "day": "Fri 1/1",
@@ -11477,7 +11500,7 @@
    "url": "https://themahjonghouse.com/collections/the-classic-collection"
   }
  ],
- "updated": "2027-01-02T09:50",
+ "updated": "2027-01-02T13:50",
  "never_show": [
   {
    "brand": "Royal Mahjong Society",

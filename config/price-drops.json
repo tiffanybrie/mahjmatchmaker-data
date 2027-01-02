@@ -1,11 +1,10 @@
 {
- "read_at": "2027-01-02T09:27:12-0500",
+ "read_at": "2027-01-02T13:26:47-0500",
  "not_read": [
   "AMahj (Expecting value: line 1 column 1 (char 0))",
   "Anders Ruff (HTTP Error 406: Not Acceptable)",
   "Let's Mahj On (<urlopen error Tunnel connection failed: 502 Bad Gateway>)",
   "Royal Mahjong Society (HTTP Error 404: Not Found)",
-  "Soirée All Day (HTTP Error 429: Too Many Requests)",
   "Brewtifully (<urlopen error [Errno 104] Connection reset by peer>)",
   "Ozark Mah Jongg (Expecting value: line 1 column 1 (char 0))"
  ],
@@ -549,6 +548,16 @@
    "brand": "Virora Mahjong",
    "big": true,
    "first_seen": "2027-01-01"
+  },
+  "www.viroramahjong.com/hiverelle": {
+   "name": "Hiverelle Mahjong Mat",
+   "was": 49.0,
+   "now": 45.0,
+   "pct": 8,
+   "url": "https://www.viroramahjong.com/products/hiverelle",
+   "brand": "Virora Mahjong",
+   "big": true,
+   "first_seen": "2027-01-02"
   },
   "www.viroramahjong.com/christmas-collection-ii-nivalee": {
    "name": "Christmas Collection II · NIVALEE — Emerald Green / Emerald Green -4 Layers",
