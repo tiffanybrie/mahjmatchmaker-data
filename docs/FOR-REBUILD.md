@@ -862,3 +862,6 @@ SUNDAY BLUES CORRECTION (Tiffany 1:10am): the COVER STAYS the brand-photo one; t
 - Her rule (10:30am): the CODE goes at the TOP of every caption, line 2, never under the jokes; Claude owns the top and bottom of captions; "Meet <set>" only when the tile set itself is new. Full format: docs/social/CAPTION-FORMAT.md.
 - Sunday Blues caption rewritten in assets/social/sunday-blues-launch (caption-ig.txt, reel/caption.txt, reel-caption.txt) and on the HQ post. The line "her caption opening is word for word" no longer holds.
 - Mod French Blue: her words and song ("Love Train", The O'Jays, start 0:00; 2 backups) in docs/social/mod-french-blue-copy.md; caption in assets/social/mod-french-blue-launch/caption-ig.txt; slide 1 redrawn with her words. The reel is yours.
+
+## MAIN -> SOCIAL, Sat Jan 2 2027 2:15pm ET: two covers are being replaced
+Tiffany (1:59pm): the Sunday Blues cover (store watermark) and the all-backs Miss Darling Tortoise cover are OUT. Do not use assets/covers/drafts-dec19/{sunday-blues,miss-darling-tortoise}-cover.jpg in anything new. New ones: assets/covers/drafts-jan02/, waiting on her yes; Main tells you here when she gives it.
