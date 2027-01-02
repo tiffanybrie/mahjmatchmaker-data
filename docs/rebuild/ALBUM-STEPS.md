@@ -21,6 +21,7 @@ The album's row in the album ledger is the list (rule 28: keep working; done / b
    REQUIRED before anything in step 6 reaches her (added Dec 11 2026, docs/social/LAYOUT-RULES.md): `python3 scripts/social/layout_lint.py --format story|reel|story-link|feed <every image and video>` must PASS (builders write the text line boxes with scripts/social/textfit.py), videos go through scripts/social/reels/encode_hq.py, and every reel ships with reel-for-story.mp4 + its link-sticker preview. A FAIL is fixed first; her review is for taste.
 7. social_approved_by_her (review on the card).
 
+- colorcard_top3_final (Tiffany Jan 1 2027 10:35pm, REQUIRED last step): after her final order, set the color card's three mats to the first three of her order, rebuild the card, then `python3 scripts/checks/colorcard_top3.py <set>` must PASS before the album goes live. Interim rounds may leave it alone.
 - album_page_undated: the page carries no dates, year, launch wording or launch pill anywhere (Tiffany Dec 9 3:10pm, permanent); `python3 scripts/checks/album_launch_wording.py` PASS. WRITTEN EVERGREEN from the first draft (Tiffany Dec 18 5:45am): no launch note in the pill, intro, takes, FAQ data or footer, because nobody comes back to change it (Juniper and Sadie Jane carried theirs five weeks). After the page is live: `python3 scripts/checks/album_no_dates_live.py` PASS. The launch date lives in this ledger, never on the page.
 
 ## C. Ready to launch (she decides)

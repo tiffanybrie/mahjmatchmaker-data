@@ -1,0 +1,162 @@
+{
+ "name": "Sunday Blues",
+ "brand": "Sunday Mahjong",
+ "pages": 8,
+ "colors": {
+  "photo": "assets/albums/sunday-blues/page/sunday-blues-tiles-4.jpg",
+  "pos": "50% 30%",
+  "line": "Navy on the outside, ivory and gold on the inside",
+  "backs": [
+   [
+    "Navy",
+    "#283445"
+   ],
+   [
+    "Ivory",
+    "#ede1c4"
+   ],
+   [
+    "Gold",
+    "#b38749"
+   ]
+  ],
+  "faces": [
+   [
+    "Steel blue",
+    "#597994"
+   ],
+   [
+    "Cornflower",
+    "#7199b2"
+   ],
+   [
+    "Dusty teal",
+    "#769ca8"
+   ],
+   [
+    "Sky aqua",
+    "#87b9c0"
+   ]
+  ]
+ },
+ "faces": {
+  "photo": "assets/albums/sunday-blues/page/sunday-blues-tiles-1.jpg",
+  "pos": "50% 55%",
+  "line": "Drawn by artist Josh Avren in blues and gold",
+  "list": [
+   [
+    "The joker",
+    "is a turtle"
+   ],
+   [
+    "The 1 bam",
+    "is a crane"
+   ],
+   [
+    "The flower",
+    "is a lotus"
+   ],
+   [
+    "The winds",
+    "are all fans"
+   ],
+   [
+    "The red dragon",
+    "is blue, marked R"
+   ],
+   [
+    "The green dragon",
+    "is blue, marked G"
+   ]
+  ]
+ },
+ "racks_line": "Three ways to frame all that navy",
+ "racks": [
+  [
+   "Cream",
+   "Bird & Bamboo",
+   "assets/racks/card/bird-bamboo-cream.png",
+   "Picks up her ivory faces"
+  ],
+  [
+   "Oak",
+   "Peace Love Mahjong",
+   "assets/racks/card/peace-love-mahjong-oak.png",
+   "Warms up her gold"
+  ],
+  [
+   "Walnut",
+   "Bam Bird Boutique",
+   "assets/racks/card/bam-bird-boutique-walnut.png",
+   "A deeper wood for her navy backs"
+  ]
+ ],
+ "soulmate": {
+  "mat": "Carson Vintage",
+  "brand": "Ozark Mahjongg",
+  "img": "/home/claude/sbs/t/carson.jpg"
+ },
+ "own": {
+  "title": "Her Sunday matches",
+  "size": 88,
+  "line": "Mats by Sunday Mahjong",
+  "mats": [
+   [
+    "Bold Blooms",
+    "",
+    "/home/claude/sbs/t/blooms.jpg"
+   ],
+   [
+    "Blue Gingham",
+    "",
+    "/home/claude/sbs/t/gingham.jpg"
+   ],
+   [
+    "Blue Diamond",
+    "",
+    "/home/claude/sbs/t/diamond.jpg"
+   ],
+   [
+    "Golden Gingham",
+    "",
+    "/home/claude/sbs/t/golden.jpg"
+   ]
+  ]
+ },
+ "field": {
+  "line": "Some of our favorites from other brands",
+  "mats": [
+   [
+    "Highland Heritage Plaid",
+    "Mahjong by SI",
+    "/home/claude/sbs/t/highland.jpg"
+   ],
+   [
+    "Deco Dragon (Indigo)",
+    "Bam Bird Boutique",
+    "/home/claude/sbs/t/indigo.jpg"
+   ],
+   [
+    "Porcelain Blue",
+    "Silk Mahjong",
+    "/home/claude/sbs/t/porcelain.jpg"
+   ],
+   [
+    "Heron Landing",
+    "Mahjong Moxie",
+    "/home/claude/sbs/t/heron.jpg"
+   ]
+  ]
+ },
+ "end": {
+  "line": "See her matches, or play matchmaker yourself",
+  "left": "70+ match mock-up cards",
+  "cover": "assets/covers/drafts-dec19/sunday-blues-cover.jpg",
+  "cards": [
+   "assets/cards/sunday-blues/sunday-blues-mahjong-tiles-mahjong-by-si-highland-heritage-plaid-mat.jpg",
+   "assets/cards/sunday-blues/sunday-blues-mahjong-tiles-ozark-mahjongg-carson-vintage-mat.jpg"
+  ],
+  "screen": "assets/albums/fym-band/sunday-blues/screen-poster.jpg",
+  "code": "Code <b style='color:#1d4584'>MAHJMATCH</b> saves at our partner brands"
+ }
+}
