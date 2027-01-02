@@ -29,11 +29,11 @@ lead=cv2.imread('lead.png').astype(float)
 def photo(bg,ytop,x0,y1,k):  # lead photo fills ytop..1350, photo bottom row y1, scale k
     hh=(1350-ytop)/k; c=lead[int(y1-hh):int(y1),int(x0):int(x0+1080/k)]; bg[ytop*S:]=cv2.resize(c,(W,H-ytop*S),interpolation=cv2.INTER_CUBIC)
 # A: big backs on top, lead photo below
-a=backs(0,675,352,461,-164,-195); a[675*S:]=255; photo(a,675,300,628,1.06); cv2.imwrite('bgA.png',a)
+a=backs(0,675,352,461,-164,-195); a[675*S:]=255; photo(a,675,312,616,1.1); cv2.imwrite('bgA.png',a)
 # B: backs only, Malachite size
 b=backs(0,1350,352,461,-164,-176); cv2.imwrite('bgB.png',b)
 # C: big backs on top, big faces below
 c=backs(0,700,352,461,-164,-195); c[700*S:]=np.array([196,178,164.])
-for r,names in enumerate([['bam-9','dot-3','crak-9','flower-roses-1','soap'],['dot-1','joker-lady-1','crak-2','bam-9','wind-south']]):
+for r,names in enumerate([['bam-9','dot-3','crak-9','flower-roses-1','soap'],['dot-1','joker-lady-2','crak-2','bam-9','wind-south']]):
     for i,n in enumerate(names): put(c,face(n),-55+i*243,1350-2*322+r*322+4-(0),238,317,17)
 cv2.imwrite('bgC.png',c)
