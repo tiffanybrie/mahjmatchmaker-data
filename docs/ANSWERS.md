@@ -2873,3 +2873,5 @@ Tiffany: tabletop room images look AI, don't want them. Use the clean flat/aeria
 - Jan 1 2027 7:22PM ET (Tiffany) WOODLANDS: thrilled, loves them, has never used their products. Email must say: thank you, so generous to gift; we need little, we load from their Shopify site, clean photos, auto stock updates; Brand Watch perk; ask only for images we can't fix. Site read: 105 products, mats clean, racks usable (Navy/Plum/Violet unclear), tile sets lack full face layouts (all but Township, Beyond). Draft 2 shown 7:3xPM, waiting on her yes. Once the affiliate code is live: full Brand Onboarding Procedure.
 
 - Jan 1 2027 7:25-7:26PM ET (Tiffany) TORTOISE GUIDE: email Miss Mahjong (already in with Dark Tortoise Classic; gift or lend other colors by Jan 15; else a future update); HQ updated with the count: 17 racks, 12 brands, up to 20; fallback = split blondes and ambers. Mahj Mood reply already sent Jan 1 2:22pm.
+
+- Jan 1 2027 7:29PM ET (Tiffany) TORTOISE GUIDE note: backlit product photos make tortoise look more orange / lighter than it looks flat on a mat; goes in the why section. Saved in docs/blog/tortoise-racks/WORKING.md + SHOOT.md.

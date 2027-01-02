@@ -117,3 +117,10 @@ So Middle + Main Mahjong is the heaviest + most affordable + also has some featu
 - BRANDS: Virora, Tigre de Tartan, Sunday, Miss Mahjong, Middle & Main, Mahj Tile Haus, My Fair, Mahjong House, Oh My Mahjong, Woodlands, Mahj Mood, Bam Bird = 12 of her 16 cap.
 - HER PLAN IF IT GETS TOO BIG: split into a BLONDE guide and an AMBER guide. Blondes now: Tigre de Tartan, Sunday Light, Woodlands Blonde, My Fair Appaloosa pusher (+2 if Miss Mahjong says yes).
 - NOT ASKED, read in stores Jan 1: Oh My Mahjong Blond Tortoise ($110, in stock now), Tigre de Tartan Tortoise scalloped ($175, in stock), Virora Classic Tortoiseshell ($109).
+
+
+## Jan 1 2027 7:29pm ET (Tiffany, dictated): WHY TORTOISE COLOR IS HARD TO JUDGE ONLINE. Goes in the "why we're doing this" section of the article and the reel script
+- Brands often photograph tortoise backlit, with light passing through it. That shows the true color when light comes through, but on your table the rack sits flat on a mat and you look down at it: no light passes through.
+- So racks tend to look DARKER in person than in product photos. Many look more orange online than they really are (some truly are a brighter orange); blondes can look lighter than they really are.
+- Her point, close to her words: tortoise racks are difficult to shop for because they are difficult to photograph accurately; they show color in different ways in different lighting. "That's why we're trying to put all these racks under the same lighting conditions and show them side by side."
+- FOR THE SHOOT: same light for every rack; one shot flat on the mat from above (how you see it while playing) AND one shot with light passing through, so the article can show the difference.

@@ -56,3 +56,5 @@ She wants: all racks side by side in the same light, labelled DIGITALLY (white b
 - Face to camera = three short lines only, 5 to 8 seconds each, one take each. Everything else is overhead footage with no sound.
 - Voiceover = recorded afterwards as a phone voice memo, reading 6 to 8 short lines Claude writes from her own script words. About 25 seconds of talking for the main reel.
 - She sends the clips and the voice memo; Claude cuts the reel, lays the voice over the overhead shots, adds labels, captions and the end card, runs the motion check, and returns it with a cover.
+
+- Added Jan 1 2027 (from her 7:29pm note): per rack, same light: (1) flat on a mat from straight above, (2) held up with light coming through it. The pair shows why product photos look more orange or lighter than the rack does on the table.
