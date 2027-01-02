@@ -114,3 +114,6 @@ Reel draft 3 sent ~2:40am (72.5 s). NOT approved.
 
 ## SOCIAL, Sat Jan 2 2027 (~11:25am ET): all-codes post refreshed (draft, not approved)
 assets/social/all-codes/ (3 slides + caption), built by scripts/social/album_reels_2027/all_codes_post.py from config/brand-watch-codes.json + code-truth.json: rerun it when a code changes. 45 brands; Tigre de Tartan left off on purpose (never beside a typed code in a graphic). MAIN: brand-watch-codes.json still says Brewtifully 15%; it is 18% since Jan 1, so check the live codes page and her brand page.
+
+## SOCIAL, Sat Jan 2 2027 (~11:35am ET): Miss Darling Tortoise head start
+Full-screen reel cover done (assets/social/miss-darling-tortoise-launch/reel-cover.jpg, draft). App recording script scripts/social/album_reels_2027/cap_mdt.py works on 1.25.59: Miss Mahjong's China Cabinet, Bow Tied, Lattice first, then her order, no Mahjong Row & Co. The app keeps the Tortoise & Brass rack on every mat for this set. WAITING ON: her profile words, a song, and whether this one gets a reel at all.
