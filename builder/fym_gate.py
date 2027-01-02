@@ -162,7 +162,7 @@ for mid, f in mflags.items():
 #     while visible (no refresh may bring the old lifestyle shot back); locked mats still on a flagged photo are listed as a warning
 # Dec 31: compare the FILE, not the commit it is pinned at (the same photo re-pinned at a later commit was a false NEW, 1.25.57).
 import re as _re3c
-_p3c = lambda u: _re3c.sub(r'^https://cdn\.jsdelivr\.net/gh/[^/]+/[^@]+@[0-9a-f]{7,40}/', '', str(u or ''))
+_p3c = lambda u: _re3c.sub(r'^(?:V\d+PIN/|site-app/fym-v[\d-]+/)', '', _re3c.sub(r'^https://cdn\.jsdelivr\.net/gh/[^/]+/[^@]+@[0-9a-f]{7,40}/', '', str(u or '')))  # Jan 2: V123PIN/x and its pinned address are the same file
 for mid, f in mflags.items():
     m = M.get(mid)
     if m and f.get('photo') and not m.get('hid') and _p3c(m.get('f')) != _p3c(f['photo']):
